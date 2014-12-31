@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.110"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/52061/rm"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/52066/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9821"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinaziun tar la lescha davart l'assicuranza d'edifizis dal
 chantun Grischun (ordinaziun tar la lescha davart
 l'assicuranza d'edifizis; OAE)
-dals 26-10-2010 (versiun dals 01-01-2011)
+dals 26-10-2010 (versiun dals 01-01-2015)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1),
 relaschada da la regenza ils 26 d'october 2010
@@ -189,7 +189,13 @@ immediatamain.
 3
 Edifizis cun ina valur actuala da 30 pertschient e main vegnan exclus dals privels
 da donns elementars "orcan" e "pais da la naiv".
-
+4
+L'exclusiun e la readmissiun d'in edifizi da la respectivamain a la garanzia tras
+l'assicuranza ston vegnir communitgadas a la proprietaria u al proprietari sco er a las
+credituras ed als crediturs ipotecars a maun d'ina disposiziun contestabla. Sa basond
+sin la disposiziun cun vigur legala sto l'exclusiun concernent il bain immobigliar
+pertutgà vegnir menziunada en il register funsil. En cas da la readmissiun sto la
+menziun vegnir stizzada. *
 3
 
 830.110
@@ -206,15 +212,14 @@ Art. 11
 Excepziuns da l'assicuranza da la valur da nov
 1
 In motiv impurtant per l'excepziun da l'assicuranza da la valur da nov è avant
-maun:
+maun: *
 a)
 sch'in edifizi na correspunda betg a las prescripziuns da la polizia da
 construcziun u da fieu ubain a las reglas da la scienza da construcziun;
 b)
 sche l'edifizi na vegn betg pli reconstruì suenter in donn total;
-c)
-sch'in edifizi na vegn betg pli utilisà en il senn da ses intent e sch'il proprietari
-n'al tgira betg pli.
+c) * sch'in edifizi na vegn betg pli utilisà en il senn da ses intent u sch'il
+mantegniment da l'edifizi vegn negligì.
 Art. 12
 Eruida da datas
 1
@@ -229,10 +234,11 @@ Senza stimaziun uffiziala pon vegnir integrads en l'assicuranza respectivamain
 fixadas da nov las valurs d'assicuranza:
 a)
 d'edifizis pitschens cun ina valur da nov da main che 20 000 francs;
-b)
-da midadas e da renovaziuns d'edifizis fin maximalmain 300 000 francs,
-sch'ils custs na surpassan betg 15 pertschient da la valur da nov da l'ultima
-stimaziun uffiziala.
+b) * da midadas e da renovaziuns d'edifizis cun custs che augmentan la valur da
+maximalmain 100 000 francs, independentamain da la valur da l'edifizi;
+c) * da midadas e da renovaziuns d'edifizis cun custs che augmentan la valur da
+maximalmain 500 000 francs, sch'ils custs na surpassan betg 15 pertschient da
+la valur da nov indexada da l'ultima stimaziun uffiziala.
 Art. 14
 Indexaziun
 1
@@ -244,7 +250,6 @@ Midada considerabla da l'utilisaziun
 1
 Ina midada considerabla da l'utilisaziun è avant maun, sch'il giudicament da las
 ristgas chaschuna ina midada da la classa da supplement.
-
 4
 
 830.110
@@ -254,124 +259,80 @@ Art. 16
 Classas d'edifizis
 1. divisiun
 1
-En il rom da la stimaziun uffiziala vegnan ils edifizis dividids sin basa da la moda
-da construir en trais classas d'edifizis areguard il privel da fieu:
-a)
-1. classa: edifizis massivs
-b)
-2. classa: edifizis maschadads
-c)
-3. classa: edifizis betg massivs
+En il rom da la stimaziun uffiziala vegnan ils edifizis dividids areguard il privel da
+donns en las classas d'edifizis A u B. *
+a) * …
+b) * …
+c) * …
 2
-Per fixar las classas d'edifizis èn decisivas las paraids exteriuras respectivamain las
-miraglias exteriuras da l'edifizi. La combustibilitad d'ina part da l'edifizi u d'in
-material da construcziun sa drizza tenor las prescripziuns per la protecziun cunter
-incendis.
+…*
 3
-Parts da construcziun combustiblas che na dattan betg sustegn da paraids exteriuras
-(mantels da fatschada) e che n'importan betg dapli ch'in terz da la surfatscha da la
-paraid visibla (parts pli grondas: 2. classa), sco er ischs, roms da fanestras, barcuns,
-tavlegiadas internas combustiblas da paraids exteriuras ed isolaziuns exteriuras
-liadas na vegnan betg resguardadas per fixar la classa da l'edifizi.
+…*
 Art. 17
-2. edifizis massivs
+2. classa d'edifizis A *
 1
-Tar l'emprima classa tutgan edifizis, nua che las paraids exteriuras da l'edifizi n'èn
-dal tuttafatg betg combustiblas.
+Tar la classa d'edifizis A tutgan tut ils edifizis, nua che las paraids da sustegn
+exteriuras da l'edifizi èn combustiblas per maximalmain in terz. *
 Art. 18
-3. edifizis maschadads
+3. classa d'edifizis B *
 1
-Tar la segunda classa tutgan tut ils edifizis che na fan betg part da l'emprima u da la
-terza classa.
+Tar la classa d'edifizis B tutgan tut ils ulteriurs edifizis. *
 2
-Edifizis massivs e maschadads ch'èn agiuntads ad edifizis betg massivs senza in
-mir-spartafieu tutgan tar la segunda classa.
-Art. 19
-4. edifizis betg massivs
-1
-Tar la terza classa tutgan:
-a)
-edifizis, nua che las paraids da sustegn exteriuras da l'edifizi èn combustiblas
-per passa in terz;
-b)
-edifizis cun tetgs loms; cuplas da glisch, indrizs da glischs en lingia, glischs
-da surengiu e chaussas sumegliantas combustiblas na vegnan betg
-resguardadas.
+…*
+Art. 19 *
 
-5
+…
 
-830.110
 Art. 20
-Classas da supplement
+Premia per ristgas elementaras *
 1
-Per edifizis ch'èn exponids ad in privel pli grond da donns elementars pervia da lur
-utilisaziun e pervia da lur situaziun vegnan furmadas las suandantas classas da
-supplement:
-a)
-classa da supplement 1: edifizis cun ina ristga levamain pli gronda;
-b)
-classa da supplement 2: edifizis cun ina ristga modestamain pli gronda;
-c)
-classa da supplement 3: edifizis cun ina ristga fitg gronda;
+Edifizis ch'èn exponids ad in privel pli grond da donns elementars pervia da lur
+moda da construcziun e pervia da lur posiziun vegnan suttamess ad ina premia da
+ristga. *
+a) * …
+b) * …
+c) * …
 2
-En las disposiziuns cumplementars tar l'ordinaziun attribuescha l'assicuranza
-d'edifizis ils edifizis a las classas da supplement.
+En las disposiziuns cumplementaras tar l'ordinaziun designescha l'assicuranza
+d'edifizis ils edifizis ch'èn suttamess ad ina premia per ristgas elementaras. *
 Art. 21
 
 Premias
 1. en general
 1
 Per mintga edifizi vegn calculada ina premia inclusiv la taxa da prevenziun. Ella sa
-cumpona da la premia da basa e d'ina eventuala premia supplementara.
+cumpona da la premia da basa e d'ina eventuala premia per ristgas elementaras. *
 Art. 22
 2. premia da basa
 1
 La premia da basa importa per mintga 1000 francs da la summa d'assicuranza:
-a)
-per la classa d'edifizis 1: 30 raps
-b)
-per la classa d'edifizis 2: 35 raps
-c)
-per la classa d'edifizis 3: 50 raps
+a) * per la classa d'edifizis A: 29 raps
+5
+
+830.110
+b) * per la classa d'edifizis B: 49 raps
+c) * …
 2
 En la premia da basa è cuntegnida ina taxa da prevenziun da 10 raps per mintga
 1000 francs da la summa d'assicuranza.
 Art. 23
 3. premia supplementara
 1
-La premia supplementara importa per mintga 1000 francs da la summa
-d'assicuranza:
-a)
-per la classa da supplement 1: 30 raps
-b)
-per la classa da supplement 2: 60 raps
-c)
-per la classa da supplement 3: 90 raps
+La premia per ristgas elementaras importa 30 raps per mintga 1000 francs da la
+summa d'assicuranza. *
+a) * …
+b) * …
+c) * …
 2
-Sche l'edifizi è exponì a differents privels da fieu, vegn el qualifitgà tenor il privel
-pli grond da quels.
+…*
 3
-Sche tant il privel da donns elementars sco er il privel da fieu èn pli gronds, è
-l'edifizi suttamess ad in supplement separà per mintgin da quests privels.
+…*
 4
-Las premias supplementaras vegnan calculadas a partir da la fin da la construcziun.
-Art. 24
-Reducziun da la premia supplementara
-1
-La premia supplementara vegn reducida:
-a)
-sch'igl èn vegnidas prendidas mesiras effectivas per prevegnir a donns u per
-cumbatter donns;
-b)
-sche locals ch'èn suttamess a supplements cuvran passa la mesadad da
-l'edifizi.
-6
+…*
+Art. 24 *
 
-830.110
-2
+…
 
-La reducziun maximala per las premias supplementaras importa 80 pertschient. La
-cumissiun administrativa fixescha ils detagls.
 Art. 25
 
 Premia minimala
@@ -397,14 +358,20 @@ departament da finanzas e vischnancas.
 Art. 28
 Premia da l'assicuranza per il temp da construcziun
 1
-La premia inclusiv la taxa da prevenziun per il temp da construcziun sto vegnir
-pajada a partir dal cumenzament da las lavurs da construcziun. Ella vegn fixada
-suenter che la stimaziun uffiziala è avant maun.
+La premia per il temp da construcziun inclusiv la taxa da prevenziun sto vegnir
+pajada a partir dal cumenzament fin a la fin da la construcziun. Ella vegn fixada
+suenter che la stimaziun uffiziala è avant maun. Sco fin da la construcziun vala il
+termin da retratga da l'edifizi. *
 2
 Ella vegn calculada a dus terzs da la valur d'assicuranza.
+6
+
+830.110
 3
+
 En cas d'in temp da construcziun da passa 4 onns fa l'assicuranza d'edifizis in quint
-intermediar.
+intermediar. Per quest intent po ella incumbensar l'uffizi da stimaziun da far
+in'expertisa per eruir la valur da nov e la valur actuala d'edifizis en construcziun. *
 4
 Il debitur da las premias è il proprietari da l'edifizi il mument da la stimaziun.
 Art. 29
@@ -413,11 +380,11 @@ Debitur da las premias
 Il quint da premias sto vegnir pajà da quella persuna ch'è proprietaria da l'edifizi il
 mument da la facturaziun.
 2
-En cas da proprietad en condomini è l'entir edifizi assicurà.
+La premia vegn messa a quint en total per edifizi. *
+3
+En cas da proprietad en condomini è la cuminanza da proprietaris en condomini la
+debitura da la premia. *
 
-7
-
-830.110
 6. Cas da donn
 Art. 30
 Stimaziun dal donn
@@ -425,6 +392,12 @@ Stimaziun dal donn
 Sche almain la mesadad d'in edifizi è donnegià, vegn il donn stimà a maun da las
 restanzas duvrablas. Per valitar las restanzas duvrablas èsi decisiv, quant enavant che
 las restanzas pudessan vegnir utilisadas per reconstruir in edifizi da medem gener.
+2
+L'uffizi da stimaziun sustegna l'assicuranza d'edifizis en cas da donns mesauns e
+gronds. El prenda encunter annunzias da donns assicurads da l'assicuranza d'edifizis,
+eruescha quels ed elavurescha ils cas da donns. L'indemnisaziun vegn calculada
+tenor las tariffas da cumpensaziun per servetschs da l'administraziun chantunala a
+terzas persunas. *
 Art. 31
 Nagina reconstrucziun e midada da l'intent
 1
@@ -444,7 +417,12 @@ Tschains da l'indemnisaziun per il donn
 Donns da passa 20 000 francs vegnan tschainsids. Ils tschains vegnan pajads per la
 valur actuala. Prestaziuns supplementaras tenor l'artitgel 39 da la lescha na vegnan
 betg tschainsidas.
+
+7
+
+830.110
 2
+
 L'indemnisaziun per il donn vegn tschainsida a partir dal di ch'il proprietari
 annunzia il donn fin che l'indemnisaziun vegn pajada, maximalmain dentant per 3
 onns.
@@ -459,87 +437,496 @@ La divisiun dals edifizis en classas d'edifizis e da supplement tenor las dispos
 executivas vertentas, inclusiv eventualas reducziuns per las premias supplementaras,
 valan fin a la proxima stimaziun uffiziala respectivamain fin che l'assicuranza
 d'edifizis fa in nov giudicament da las ristgas.
+Art. 34a *
+
+Disposiziuns transitoricas tar la revisiun parziala dals 25 da
+november 2014
+1
+Tut ils quints da premias ch'èn vegnids fatgs a partir dal 1. da schaner 2015 inclusiv
+ils quints da premias per las assicuranzas per il temp da construcziun vegnan
+calculads tenor il nov reglament da tariffas.
 Art. 35
 Entrada en vigur, aboliziun dal dretg vertent
 1
 Questa ordinaziun entra en vigur ensemen cun la lescha davart l'assicuranza
 d'edifizis dal chantun Grischun dals 15 da zercladur 20101).
-
-1)
-
-8
-
-1. da schaner 2011
-
-830.110
 2
-
 Ils suandants relaschs vegnan abolids per quest termin:
 a)
 disposiziuns executivas tar la lescha davart l'assicuranza d'edifizis dal chantun
-Grischun dals 19 da settember 20001);
+Grischun dals 19 da settember 20002);
 b)
 ordinaziun davart la finanziaziun da l'assicuranza d'edifizis en il chantun
-Grischun dals 7 da settember 19702);
+Grischun dals 7 da settember 19703);
 c)
 reglament da gestiun per la cumissiun administrativa da l'institut d'assicuranza
-d'edifizis dal chantun Grischun dals 21 da december 1993 3);
+d'edifizis dal chantun Grischun dals 21 da december 1993 4);
 d)
 ordinaziun davart la cunfinaziun tranter l'assicuranza d'edifizis e l'assicuranza
-da bains movibels dals 11 da schaner 19714);
+da bains movibels dals 11 da schaner 19715);
 e)
-ordinaziun davart la stimaziun da donns dals 10 da december 1970 5).
+ordinaziun davart la stimaziun da donns dals 10 da december 1970 6).
 
 1)
 2)
 3)
 4)
 5)
+6)
 
+8
+
+1. da schaner 2011
 CUL 2000, 3894; DG 830.120
 CUL 1970, 392; DG 830.200
 CUL 1993, 2915; DG 830.300
 CUL 1971, DG 830.400
 CUL 1990, 2420; DG 830.500
 
-9
-
 830.110
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 26-10-2010
-
-10
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
 
 Entrada en vigur
 01-01-2011
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
 
 Element
 relasch
+Art. 9 al. 4
+Art. 11 al. 1
+Art. 11 al. 1, c)
+Art. 13 al. 1, b)
+Art. 13 al. 1, c)
+Art. 16 al. 1
+Art. 16 al. 1, a)
+Art. 16 al. 1, b)
+Art. 16 al. 1, c)
+Art. 16 al. 2
+Art. 16 al. 3
+Art. 17
+Art. 17 al. 1
+Art. 18
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 19
+Art. 20
+Art. 20 al. 1
+Art. 20 al. 1, a)
+Art. 20 al. 1, b)
+Art. 20 al. 1, c)
+Art. 20 al. 2
+Art. 21 al. 1
+Art. 22 al. 1, a)
+Art. 22 al. 1, b)
+Art. 22 al. 1, c)
+Art. 23 al. 1
+Art. 23 al. 1, a)
+Art. 23 al. 1, b)
+Art. 23 al. 1, c)
+Art. 23 al. 2
+Art. 23 al. 3
+Art. 23 al. 4
+Art. 24
+Art. 28 al. 1
+Art. 28 al. 3
+Art. 29 al. 2
+Art. 29 al. 3
+Art. 30 al. 2
+Art. 34a
 
 Modificaziun
 emprima versiun
+integraziun
+midada
+midada
+midada
+integraziun
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada dal titel
+midada
+midada dal titel
+midada
+aboliziun
+aboliziun
+midada dal titel
+midada
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+midada
+midada
+aboliziun
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+midada
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
--
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+
+9
 
 830.110
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 9 al. 4
+Art. 11 al. 1
+Art. 11 al. 1, c)
+Art. 13 al. 1, b)
+Art. 13 al. 1, c)
+Art. 16 al. 1
+Art. 16 al. 1, a)
+Art. 16 al. 1, b)
+Art. 16 al. 1, c)
+Art. 16 al. 2
+Art. 16 al. 3
+Art. 17
+Art. 17 al. 1
+Art. 18
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 19
+Art. 20
+Art. 20 al. 1
+Art. 20 al. 1, a)
+Art. 20 al. 1, b)
+Art. 20 al. 1, c)
+Art. 20 al. 2
+Art. 21 al. 1
+Art. 22 al. 1, a)
+Art. 22 al. 1, b)
+Art. 22 al. 1, c)
+Art. 23 al. 1
+Art. 23 al. 1, a)
+Art. 23 al. 1, b)
+Art. 23 al. 1, c)
+Art. 23 al. 2
+Art. 23 al. 3
+Art. 23 al. 4
+Art. 24
+Art. 28 al. 1
+Art. 28 al. 3
+Art. 29 al. 2
+Art. 29 al. 3
+Art. 30 al. 2
+Art. 34a
+
+10
 
 Conclus
 26-10-2010
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
 
 Entrada en vigur
 01-01-2011
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
 
 Modificaziun
 emprima versiun
+integraziun
+midada
+midada
+midada
+integraziun
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada dal titel
+midada
+midada dal titel
+midada
+aboliziun
+aboliziun
+midada dal titel
+midada
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+midada
+midada
+aboliziun
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+midada
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
--
-
-11
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032

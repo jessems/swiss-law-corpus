@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.110"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/52061/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/52066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9821"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung zum Gesetz über die Gebäudeversicherung im
 Kanton Graubünden (VO zum
 Gebäudeversicherungsgesetz; VOzGebVG)
-Vom 26. Oktober 2010 (Stand 1. Januar 2011)
+Vom 26. Oktober 2010 (Stand 1. Januar 2015)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 26. Oktober 2010
@@ -38,7 +38,8 @@ ungenügend dimensionierte Kanalisationsleitungen, Rückstau in der Kanalisation
 Grundwasser, Rückschwallwasser, Frostschäden, Eisbildung auf Dächern;
 c)
 künstliche Erdbewegungen oder andere direkte oder indirekte menschliche
-Einwirkungen, fehlerhafte Arbeit oder Konstruktion, ungeeignete Fundamente, mangelhaften Gebäudeunterhalt, Abrutschen von Schnee und Eis von Dächern ohne geeignete Rückhaltevorrichtungen.
+Einwirkungen, fehlerhafte Arbeit oder Konstruktion, ungeeignete Fundamente, mangelhaften Gebäudeunterhalt, Abrutschen von Schnee und Eis von
+Dächern ohne geeignete Rückhaltevorrichtungen.
 1)
 
 BR 110.100
@@ -173,32 +174,34 @@ In besonderen Fällen mit erheblicher Gefahr kann der Ausschluss sofort verfügt
 werden.
 3
 Gebäude mit einem Zeitwert von 30 Prozent und weniger werden von den Elementarschadengefahren Sturmwind und Schneedruck ausgeschlossen.
+4
+Ausschluss und Wiederaufnahme eines Gebäudes von der beziehungsweise in die
+Versicherungsdeckung sind dem Eigentümer und den Grundpfandgläubigern mittels
+anfechtbarer Verfügung zu eröffnen. Gestützt auf die rechtskräftige Verfügung ist der
+Ausschluss bezüglich des betroffenen Grundstücks im Grundbuch anzumerken. Bei
+der Wiederaufnahme ist die Anmerkung zu löschen. *
 
+3
+
+830.110
 4. Versicherungsverhältnis
 Art. 10
 Beginn und Ende der Versicherung
 1
 Die Erneuerung eines Gebäudes ist wesentlich, wenn sich dadurch der Versicherungswert um mindestens 5 Prozent erhöht.
-
-3
-
-830.110
 2
-
 Der Gebäudewert hat sich wesentlich vermindert, wenn der Versicherungswert um
 mehr als 20 Prozent gesunken ist.
 Art. 11
 Ausnahmen von der Neuwertversicherung
 1
-Ein wichtiger Grund für die Ausnahme von der Neuwertversicherung liegt vor,
+Ein wichtiger Grund für die Ausnahme von der Neuwertversicherung liegt vor: *
 a)
 wenn ein Gebäude nicht den bau- oder feuerpolizeilichen Vorschriften oder
 den Regeln der Baukunde entspricht;
 b)
 wenn das Gebäude nach einem Totalschaden nicht wieder aufgebaut wird;
-c)
-wenn ein Gebäude nicht mehr im Sinne seines Zwecks genutzt wird und vom
-Eigentümer aus dessen Obhut entlassen worden ist.
+c) * wenn ein Gebäude nicht mehr im Sinne seines Zwecks genutzt oder die In standhaltung des Gebäudes vernachlässigt wird.
 Art. 12
 Datenermittlung
 1
@@ -210,9 +213,10 @@ Ermittlung des Versicherungswertes ohne Schätzung
 Ohne amtliche Schätzung können in die Versicherung aufgenommen beziehungsweise die Versicherungswerte neu festgelegt werden:
 a)
 Kleinbauten mit einem Neuwert von weniger als 20 000 Franken;
-b)
-Um- und Erneuerungsbauten bis maximal 300 000 Franken, sofern die Kosten
-nicht 15 Prozent des Neuwertes der letzten amtlichen Schätzung überschreiten.
+b) * Um- und Erneuerungsbauten mit wertvermehrenden Kosten von maximal
+100 000 Franken, unabhängig vom Wert des Gebäudes;
+c) * Um- und Erneuerungsbauten mit wertvermehrenden Kosten von maximal
+500 000 Franken, sofern die Kosten nicht 15 Prozent des indexierten Neuwertes der letzten amtlichen Schätzung überschreiten.
 Art. 14
 Indexierung
 1
@@ -233,113 +237,73 @@ Art. 16
 Gebäudeklassen
 1. Einteilung
 1
-Die Gebäude werden im Rahmen der amtlichen Schätzung auf Grund ihrer Bauart
-hinsichtlich des Feuerrisikos in drei Gebäudeklassen eingeteilt:
-a)
-1. Klasse: massive Gebäude
-b)
-2. Klasse: gemischte Gebäude
-c)
-3. Klasse: nichtmassive Gebäude
+Die Gebäude werden im Rahmen der amtlichen Schätzung hinsichtlich des Schadenrisikos in die Gebäudeklassen A oder B eingeteilt. *
+a) * …
+b) * …
+c) * …
 2
-Für die Festlegung der Gebäudeklassen sind die Aussenwände beziehungsweise die
-Aussenhülle des Gebäudes massgebend. Die Brennbarkeit eines Gebäudeteils oder
-eines Baustoffes richtet sich nach den Brandschutzvorschriften.
+…*
 3
-Brennbare, nicht tragende Bauteile von Aussenwänden (Fassadenverkleidungen),
-wenn sie nicht mehr als ein Drittel je sichtbare Wandfläche ausmachen (höhere Anteile 2. Klasse), sowie Türen, Fenstereinfassungen, Fensterläden, brennbare Innenverkleidungen von Aussenwänden und verputzte Aussenisolationen fallen für die
-Festlegung der Gebäudeklasse ausser Betracht.
+…*
 Art. 17
-2. Massive Gebäude
+2. Gebäudeklasse A *
 1
-Zur 1. Klasse gehören Gebäude, deren Umfassungswände in vollem Umfange nicht
-brennbar sind.
+Zur Gebäudeklasse A gehören alle Gebäude, deren tragende Umfassungswände zu
+maximal einem Drittel brennbar sind. *
 Art. 18
-3. Gemischte Gebäude
+3. Gebäudeklasse B *
 1
-Zur 2. Klasse gehören alle Bauten, die nicht unter die 1. oder die 3. Klasse fallen.
+Zur Gebäudeklasse B gehören alle übrigen Gebäude. *
 2
-Massive und gemischte Gebäude, die ohne Brandmauer an nichtmassive Gebäude
-angebaut sind, gehören zur 2. Klasse.
-Art. 19
-4. Nicht massive Gebäude
-1
-Zur 3. Klasse gehören:
-a)
-Gebäude, deren tragende Umfassungswände zu mehr als einem Drittel brennbar sind;
-b)
-Gebäude mit weicher Bedachung. Brennbare Lichtkuppeln, Lichtbänder,
-Oberlichter und dergleichen fallen ausser Betracht.
+…*
+Art. 19 *
+
+…
+
 Art. 20
-Zuschlagsklassen
+Elementarrisikoprämie *
 1
-Für Gebäude, die aufgrund ihrer Nutzung oder Lage einer erhöhten Feuer- oder
-Elementarschadengefahr ausgesetzt sind, werden folgende Zuschlagsklassen gebildet:
-a)
-Zuschlagsklasse 1: Gebäude mit leicht erhöhtem Risiko;
-b)
-Zuschlagsklasse 2: Gebäude, mit mässig erhöhtem Risiko;
-c)
-Zuschlagsklasse 3: Gebäude mit stark erhöhtem Risiko.
-5
-
-830.110
+Gebäude, die aufgrund ihrer Bauweise oder Lage einer erhöhten Elementarschadengefahr ausgesetzt sind, werden mit einer Risikoprämie belegt. *
+a) * …
+b) * …
+c) * …
 2
-
-Die Gebäudeversicherung weist die Gebäude in den ergänzenden Bestimmungen
-zur Verordnung den Zuschlagsklassen zu.
+Die Gebäudeversicherung bezeichnet in den ergänzenden Bestimmungen zur Verordnung die mit einer Elementarrisikoprämie belegten Gebäude. *
 Art. 21
 
 Prämien
 1. Allgemeines
 1
-Für jedes Gebäude wird eine Prämie einschliesslich der Präventionsabgabe berechnet. Sie setzt sich zusammen aus der Grundprämie und einer allfälligen Zuschlagsprämie.
+Für jedes Gebäude wird eine Prämie einschliesslich der Präventionsabgabe berechnet. Sie setzt sich zusammen aus der Grundprämie und einer allfälligen Elementarrisikoprämie. *
 Art. 22
 2. Grundprämie
 1
 Die Grundprämie beträgt je tausend Franken Versicherungssumme:
-a)
-für die Gebäudeklasse 1: 30 Rappen
-b)
-für die Gebäudeklasse 2: 35 Rappen
-c)
-für die Gebäudeklasse 3: 50 Rappen
+a) * für die Gebäudeklasse A: 29 Rappen
+5
+
+830.110
+b) * für die Gebäudeklasse B: 49 Rappen
+c) * …
 2
 In der Grundprämie ist eine Präventionsabgabe von zehn Rappen je tausend Franken Versicherungssumme enthalten.
 Art. 23
 3. Zuschlagsprämie
 1
-Die Zuschlagsprämie beträgt je tausend Franken Versicherungssumme:
-a)
-für die Zuschlagsklasse 1: 30 Rappen
-b)
-für die Zuschlagsklasse 2: 60 Rappen
-c)
-für die Zuschlagsklasse 3: 90 Rappen
+Die Elementarrisikoprämie beträgt 30 Rappen je tausend Franken Versicherungssumme. *
+a) * …
+b) * …
+c) * …
 2
-Ist das Gebäude verschiedenen Feuerrisiken ausgesetzt, wird es nach dem höchsten
-dieser Risiken eingestuft.
+…*
 3
-Ist sowohl die Feuer- als auch die Elementarschadengefahr erhöht, ist das Gebäude
-für jedes dieser Risiken getrennt zuschlagspflichtig.
+…*
 4
-Die Zuschlagsprämien werden ab Bauende berechnet.
-Art. 24
-Ermässigung auf die Zuschlagsprämie
-1
-Die Zuschlagsprämie wird ermässigt,
-a)
-wenn wirkungsvolle schadenverhütende oder schadenbekämpfende Massnahmen getroffen worden sind;
-b)
-wenn die zuschlagpflichtigen Räume weniger als die Hälfte des Gebäudes
-ausmachen.
-2
-Die maximal mögliche Ermässigung auf den Zuschlagsprämien beträgt 80 Prozent.
-Die Verwaltungskommission regelt die Einzelheiten.
+…*
+Art. 24 *
 
-6
+…
 
-830.110
 Art. 25
 
 Mindestprämie
@@ -362,12 +326,18 @@ Gemeinden festgelegten Ansätzen in Rechnung.
 Art. 28
 Prämie für die Bauzeitversicherung
 1
-Die Prämie einschliesslich der Präventionsabgabe für die Bauzeit ist ab Baubeginn
-zu entrichten. Sie wird nach Vorliegen der amtlichen Schätzung festgelegt.
+Die Prämie für die Bauzeit einschliesslich der Präventionsabgabe ist ab Baubeginn
+bis Bauende zu entrichten. Sie wird nach Vorliegen der amtlichen Schätzung festge legt. Als Bauende gilt der Zeitpunkt, ab dem das Gebäude bezugsbereit ist. *
 2
 Sie wird auf zwei Dritteln des Versicherungswertes berechnet.
+
+6
+
+830.110
 3
-Bei einer Bauzeit von über vier Jahren stellt die Gebäudeversicherung eine Zwischenrechnung.
+
+Bei einer Bauzeit von über vier Jahren stellt die Gebäudeversicherung eine Zwischenrechnung. Sie kann dazu beim Amt für Schätzungswesen ein Gutachten für das
+Bestimmen des Neu- und Zeitwertes für im Bau befindliche Gebäude in Auftrag geben. *
 4
 Prämienschuldner ist der Eigentümer im Zeitpunkt der Schätzung.
 Art. 29
@@ -376,7 +346,9 @@ Prämienschuldner
 Die Prämienrechnung hat zu begleichen, wer im Zeitpunkt der Rechnungsstellung
 Eigentümer des Gebäudes ist.
 2
-Bei Stockwerkeigentum ist das Gebäude gesamthaft versichert.
+Die Prämie wird pro Gebäude gesamthaft in Rechnung gestellt. *
+3
+Prämienschuldnerin bei Stockwerkeigentum ist die Gemeinschaft der Stockwerkeigentümer. *
 
 6. Schadenfall
 Art. 30
@@ -385,10 +357,10 @@ Ermittlung des Schadens
 Ist ein Gebäude zu mindestens der Hälfte beschädigt, wird der Schaden anhand der
 brauchbaren Überreste ermittelt. Bei der Bewertung der brauchbaren Überreste ist
 massgebend, inwieweit die Überreste für den Wiederaufbau eines gleichartigen Gebäudes verwendet werden könnten.
-
-7
-
-830.110
+2
+Das Amt für Schätzungswesen unterstützt die Gebäudeversicherung bei mittleren
+und grossen Schadenereignissen. Es nimmt Meldungen von versicherten Schäden
+von der Gebäudeversicherung entgegen, ermittelt diese und bearbeitet die Schadenfälle. Die Entschädigung richtet sich nach den Verrechnungsansätzen für Dienstleis tungen der kantonalen Verwaltung an Dritte. *
 Art. 31
 Nichtwiederherstellung und Zweckänderung
 1
@@ -407,7 +379,12 @@ Verzinsung der Schadenentschädigung
 Verzinst werden Schäden von über 20 000 Franken. Zinszahlungen werden auf den
 Zeitwert geleistet. Nebenleistungen gemäss Artikel 39 des Gesetzes werden nicht
 verzinst.
+
+7
+
+830.110
 2
+
 Die Verzinsung wird vom Tage der Schadenmeldung des Eigentümers an bis zur
 Auszahlung der Entschädigung maximal jedoch für drei Jahre geleistet.
 3
@@ -420,6 +397,10 @@ Art. 34
 Die auf Grund der bisherigen Ausführungsbestimmungen erfolgte Einteilung der
 Gebäude in Gebäude- und Zuschlagsklassen einschliesslich allfällige Ermässigungen
 auf den Zuschlagsprämien gelten bis zur nächsten amtlichen Schätzung beziehungsweise bis zu einer Risikoneubeurteilung durch die Gebäudeversicherung.
+Art. 34a *
+Übergangsbestimmung zur Teilrevision vom 25. November 2014
+1
+Alle ab 1. Januar 2015 erstellten Prämienrechnungen einschliesslich der Prämienrechnungen für die Bauzeitversicherungen werden nach der neuen Tarifordnung berechnet.
 Art. 35
 Inkrafttreten, Aufhebung bisherigen Rechts
 1
@@ -431,13 +412,21 @@ a)
 Ausführungsbestimmungen zum Gesetz über die Gebäudeversicherung im
 Kanton Graubünden vom 19. September 20002);
 b)
-Verordnung über die Finanzierung der Gebäudeversicherung im Kanton Graubünden vom 7. September 19703);
+Verordnung über die Finanzierung der Gebäudeversicherung im Kanton
+Graubünden vom 7. September 19703);
 c)
 Geschäftsreglement für die Verwaltungskommission der Gebäudeversicherungsanstalt des Kantons Graubünden vom 21. Dezember 19934);
+d)
+Verordnung über die Abgrenzung zwischen Gebäude- und Fahrhabeversicherung vom 11. Januar 19715);
+e)
+Verordnung über die Schadenschätzung vom 10. Dezember 19706).
+
 1)
 2)
 3)
 4)
+5)
+6)
 
 8
 
@@ -445,58 +434,453 @@ Geschäftsreglement für die Verwaltungskommission der Gebäudeversicherungsanst
 AGS 2000, 3894; BR 830.120
 AGS 1970, 392; BR 830.200
 AGS 1993, 2915; BR 830.300
-
-830.110
-d)
-e)
-
-5)
-6)
-
-Verordnung über die Abgrenzung zwischen Gebäude- und Fahrhabeversicherung vom 11. Januar 19715);
-Verordnung über die Schadenschätzung vom 10. Dezember 19706).
-
 AGS 1971, BR 830.400
 AGS 1990, 2420; BR 830.500
-
-9
 
 830.110
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 26.10.2010
-
-10
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
 
 Inkrafttreten
 01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 Erlass
+Art. 9 Abs. 4
+Art. 11 Abs. 1
+Art. 11 Abs. 1, c)
+Art. 13 Abs. 1, b)
+Art. 13 Abs. 1, c)
+Art. 16 Abs. 1
+Art. 16 Abs. 1, a)
+Art. 16 Abs. 1, b)
+Art. 16 Abs. 1, c)
+Art. 16 Abs. 2
+Art. 16 Abs. 3
+Art. 17
+Art. 17 Abs. 1
+Art. 18
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 19
+Art. 20
+Art. 20 Abs. 1
+Art. 20 Abs. 1, a)
+Art. 20 Abs. 1, b)
+Art. 20 Abs. 1, c)
+Art. 20 Abs. 2
+Art. 21 Abs. 1
+Art. 22 Abs. 1, a)
+Art. 22 Abs. 1, b)
+Art. 22 Abs. 1, c)
+Art. 23 Abs. 1
+Art. 23 Abs. 1, a)
+Art. 23 Abs. 1, b)
+Art. 23 Abs. 1, c)
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+Art. 23 Abs. 4
+Art. 24
+Art. 28 Abs. 1
+Art. 28 Abs. 3
+Art. 29 Abs. 2
+Art. 29 Abs. 3
+Art. 30 Abs. 2
+Art. 34a
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
--
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+
+9
 
 830.110
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 9 Abs. 4
+Art. 11 Abs. 1
+Art. 11 Abs. 1, c)
+Art. 13 Abs. 1, b)
+Art. 13 Abs. 1, c)
+Art. 16 Abs. 1
+Art. 16 Abs. 1, a)
+Art. 16 Abs. 1, b)
+Art. 16 Abs. 1, c)
+Art. 16 Abs. 2
+Art. 16 Abs. 3
+Art. 17
+Art. 17 Abs. 1
+Art. 18
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 19
+Art. 20
+Art. 20 Abs. 1
+Art. 20 Abs. 1, a)
+Art. 20 Abs. 1, b)
+Art. 20 Abs. 1, c)
+Art. 20 Abs. 2
+Art. 21 Abs. 1
+Art. 22 Abs. 1, a)
+Art. 22 Abs. 1, b)
+Art. 22 Abs. 1, c)
+Art. 23 Abs. 1
+Art. 23 Abs. 1, a)
+Art. 23 Abs. 1, b)
+Art. 23 Abs. 1, c)
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+Art. 23 Abs. 4
+Art. 24
+Art. 28 Abs. 1
+Art. 28 Abs. 3
+Art. 29 Abs. 2
+Art. 29 Abs. 3
+Art. 30 Abs. 2
+Art. 34a
+
+10
 
 Beschluss
 26.10.2010
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
 
 Inkrafttreten
 01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
--
-
-11
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
