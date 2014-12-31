@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2014-11-05"
-source: "https://www.lexfind.ch/tolv/169795/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/169796/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -180,8 +180,7 @@ a) le secrétariat général, qui comprend :
 6° la direction administrative,
 7° la cellule communication,
 8° le délégué aux violences domestiques,
-9° le service de la promotion économique, (4)
-10° le service du commerce; (4)
+9° le service de la promotion économique; (4)
 b) le corps de police, qui comprend :
 1° la gendarmerie,
 2° la police judiciaire,
@@ -194,13 +193,13 @@ b) le corps de police, qui comprend :
 9° la direction des ressources humaines,
 10° l’inspection générale des services;
 c) l'office cantonal de la détention, qui comprend :
-1° le service de l'application des peines et mesures,
-2° le service de probation et d'insertion,
-3° la prison de Champ-Dollon,
-4° l'établissement fermé de La Brenaz,
-5° l'établissement fermé de Favra,
-6° l'établissement fermé de Curabilis, (2)
-7° (6)
+1° la direction générale, (9)
+2° le service de l'application des peines et mesures, (9)
+3° le service de probation et d'insertion, (9)
+4° la prison de Champ-Dollon, (9)
+5° l'établissement fermé de La Brenaz, (9)
+6° l'établissement fermé de Favra, (9)
+7° l'établissement fermé de Curabilis, (9)
 8° l'établissement de Villars, (2)
 9° l'établissement ouvert Le Vallon, (2)
 10° l'établissement ouvert de Montfleury, (2)
@@ -210,8 +209,8 @@ d) l'office cantonal de la population et des migrations, qui comprend :
 
 2° le service Suisses,
 3° le service étrangers,
-4° le service asile et départs,
-5° le service de l’état civil;
+4° le service asile et départ, (9)
+5° le service état civil et légalisations; (9)
 e) l'office cantonal de la protection de la population et des affaires militaires, qui comprend :
 1° le service de la protection de la population et de l’obligation de servir,
 2° le centre d’instruction feu et protection civile,
@@ -221,7 +220,8 @@ f) l’office cantonal de l’inspection et des relations du travail, qui compre
 1° le service de la main-d’œuvre étrangère,
 2° le service de l’inspection du travail,
 3° le service du travail au noir,
-4° le registre du commerce;(4)
+4° le service du commerce, (9)
+5° le registre du commerce;(9)
 g) (4)
 h) la direction générale des systèmes d’information, qui comprend :
 1° la direction des services aux clients,
@@ -238,7 +238,7 @@ f) la Fondation d’aide aux entreprises (FAE);
 g) l’Office pour la promotion de l’industrie et des technologies (OPI);
 h) les offices communaux de l'état civil;
 i) l'état-major civil cantonal de la défense;
-j) les corps officiels de musique d'Elite et de Landwehr.
+j) le corps de musique officiel de Landwehr. (10)
 Art. 6 Aménagement, logement et énergie (DALE)
 1 Le département de l’aménagement, du logement et de l’énergie comprend :
 a) le secrétariat général, qui comprend :
@@ -309,9 +309,9 @@ e) la direction générale de l’environnement, qui comprend :
 4° le service de management environnemental,
 5° le service de toxicologie de l’environnement bâti; (1)
 f) la direction générale de l’eau, qui comprend :
+
 1° le service de la planification de l’eau,
 2° le service de l’écologie de l’eau,
-
 3° le service de la renaturation des cours d’eau;
 g) la direction générale de la nature et du paysage, qui comprend :
 1° la direction de la biodiversité,
@@ -426,8 +426,14 @@ Entrée en vigueur
 02.07.2014
 
 29.10.2014
+17.12.2014
 
 05.11.2014
+01.01.2015
+
+17.12.2014
+
+01.01.2015
 
 Modifications :
 1. n.t. : 7/1e 1°;
@@ -442,3 +448,7 @@ a. : 7/1e 5° (d. : 7/1e 6° >> 7/1e 5°)
 n.t. : 4/1k;
 a. : 4/1a 2°, 4/1a 9°, 4/1a 10° (d. : 4/1a 3°‑8° >> 4/1a 2°-7°)
 8. n. : 6/1g; a. : 6/1b 5°
+9. n. : (d. : 5/1c 1°-6° >> 5/1c 2°-7°) 5/1c 1°, ( d. : 5/1f 4° >> 5/1f 5°) 5/1f 4°;
+n.t. : 5/1d 4°, 5/1d 5°;
+a. : 5/1a 10°
+10. n.t. : 5/2j
