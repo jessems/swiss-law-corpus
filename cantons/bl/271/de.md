@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "271"
 title: "Gesetz über die Verfassungs- und Verwaltungsprozessordnung"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/10240/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/10246/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2788"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Verfassungs- und Verwaltungsprozessordnung
 (Verwaltungsprozessordnung, VPO)
-Vom 16. Dezember 1993 (Stand 1. April 2014)
+Vom 16. Dezember 1993 (Stand 1. Januar 2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 87 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
@@ -50,7 +50,7 @@ g.
 Beschwerden gegen selbständig anfechtbare prozess- und verfahrensleitende Verfügungen gemäss Artikel 52 Absatz 1 des Bundesgesetzes vom
 6. Oktober 20003) über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG).
 
-1) SGS 100, GS 29.276
+1) GS 29.276, SGS 100
 2) In der Volksabstimmung vom 12. Juni 1994 angenommen.
 3) SR 830.1
 
@@ -64,7 +64,7 @@ GS 31.847
 
 h. *
 
-Streitigkeiten im Verfahren gemäss Artikel 281 Absatz 3 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 1) (Zivilprozessordnung, ZPO), sofern die Parteien nicht unterschiedliche Anträge stellen.
+Streitigkeiten im Verfahren gemäss Artikel 281 Absatz 3 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 2) (Zivilprozessordnung, ZPO), sofern die Parteien nicht unterschiedliche Anträge stellen.
 4
 Ist ein Rechtsmittel offensichtlich unbegründet, so kann das Kantonsgericht
 bei Einstimmigkeit im Zirkulationsverfahren entscheiden. *
@@ -103,7 +103,7 @@ schriftlich einzureichen. Sie müssen ein klar umschriebenes Begehren sowie
 die Unterschrift der Parteien oder der sie vertretenden Person enthalten. Wird
 eine Verfügung oder ein Entscheid angefochten, so ist eine Kopie davon beizulegen.
 
-1) SR 272
+2) SR 272
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -199,8 +199,8 @@ die offensichtliche Unzulässigkeit der Beschwerde;
 b.
 ein öffentliches Interesse, welches den sofortigen Vollzug einer belastenden Verfügung erfordert;
 c.
-ein privates Interesse an der sofortigen Wirksamkeit einer begünstigenden Verfügung, sofern dadurch der Ausgang des Verfahrens nicht
-beeinflusst wird oder eine summarische Prüfung ergibt, dass die Beschwerde oder Klage offensichtlich unbegründet ist.
+ein privates Interesse an der sofortigen Wirksamkeit einer begünstigenden Verfügung, sofern dadurch der Ausgang des Verfahrens nicht beeinflusst wird oder eine summarische Prüfung ergibt, dass die Beschwerde
+oder Klage offensichtlich unbegründet ist.
 3
 *
 ...
@@ -371,7 +371,7 @@ andere Träger öffentlicher Aufgaben haben Anspruch auf eine Parteientschädigu
 3
 Bei Beschwerden in Steuersachen kann der ganz oder teilweise obsiegenden
 Partei für den Beizug eines Vertreters bzw. einer Vertreterin eine angemessene Parteientschädigung zulasten der Gegenpartei zugesprochen werden. *
-1) SGS 175, GS 29.677
+1) GS 29.677, SGS 175
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -398,12 +398,12 @@ Rechte notwendig erscheint.
 § 23
 Erläuterung, Revision und Wiederherstellung von Fristen
 1
-Für die Erläuterung und die Revision der Urteile sowie für die Wiederherstellung von Fristen gelten sinngemäss die Bestimmungen des Verwaltungsverfahrensgesetzes2). Eine Revision kann nur aus den in § 40 Absatz 2 Buchstaben a und c des Verwaltungsverfahrensgesetzes genannten Gründen verlangt werden.
+Für die Erläuterung und die Revision der Urteile sowie für die Wiederherstellung von Fristen gelten sinngemäss die Bestimmungen des Verwaltungsverfahrensgesetzes2). Eine Revision kann nur aus den in § 40 Absatz 2 Buchstaben a
+und c des Verwaltungsverfahrensgesetzes genannten Gründen verlangt werden.
 § 24
 Vollstreckung
 1
-Die Justiz-, Polizei- und Militärdirektion ist für die Vollstreckung rechtskräftiger
-Urteile zuständig. *
+Die Sicherheitsdirektion ist für die Vollstreckung rechtskräftiger Urteile zuständig. *
 2
 Der Regierungsrat regelt das Vollstreckungsverfahren.
 3
@@ -423,7 +423,7 @@ Beschwerden wegen Verletzung der Volksrechte,
 d.
 Beschwerden wegen Verletzung der Gemeindeautonomie,
 1) SR 272
-2) SGS 175, GS 29.677
+2) GS 29.677, SGS 175
 3) SR 281.1
 
 * Änderungstabellen am Schluss des Erlasses
@@ -563,10 +563,8 @@ Urteile der Gerichte in Zivil- und Strafsachen,
 f.
 Entscheide der Aufsichtsbehörde über Schuldbetreibung und Konkurs,
 g. * Entscheide der Beschwerdeinstanz im Sinne von Artikel 20 StPO1)
-(§ 15 Absatz 2 EG StPO2)),
-*
-h.
-Nutzungspläne des Kantons und der Gemeinden.
+(§ 15 Absatz 2 EG StPO}}),
+h. * Nutzungspläne des Kantons und der Gemeinden.
 § 33
 Beschwerdebefugnis
 1
@@ -593,7 +591,6 @@ Die Rüge der Verletzung verfassungsmässiger Rechte wird vom Verwaltungsbzw. Ve
 verwaltungsrechtlicher bzw. sozialversicherungsrechtlicher Natur ist.
 
 1) SR 312.0
-2) SR 312.0
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -651,8 +648,8 @@ Beschwerdegrundes schriftlich beim Verfassungsgericht einzureichen.
 2
 Betrifft die Beschwerde den Geltungsbereich des Gesetzes über die politischen Rechte2), ist sie innert 3 Tagen beim Verfassungsgericht einzureichen. *
 
-1) SGS 120, GS 27.820
-2) SGS 120, GS 27.820
+1) GS 27.820, SGS 120
+2) GS 27.820, SGS 120
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -666,7 +663,7 @@ GS 31.847
 Wirkung der Beschwerdeeinreichung
 1
 Die Einreichung der Beschwerde hat keine aufschiebende Wirkung, wenn sie
-den Geltungsbereich des Gesetzes über die politischen Rechte 1) betrifft. Auf
+den Geltungsbereich des Gesetzes über die politischen Rechte 3) betrifft. Auf
 Antrag oder von Amtes wegen kann die präsidierende Person die aufschiebende Wirkung anordnen.
 
 2.4 Beschwerde wegen Verletzung der Gemeindeautonomie
@@ -693,7 +690,7 @@ die Betroffenen beim Verfassungsgericht Klage einreichen.
 Die Klage ist schriftlich einzureichen. Es findet eine mündliche Verhandlung
 statt.
 
-1) SGS 120, GS 27.820
+3) GS 27.820, SGS 120
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -853,7 +850,7 @@ c. * bei Streitigkeiten aus öffentlich-rechtlichen Arbeitsverträgen.
 d. * bei Streitigkeiten aus öffentlich-rechtlichen Verträgen im Zusammenhang
 mit Erschliessungsabgaben.
 
-1) SGS 105, GS 36.732
+1) GS 36.732, SGS 105
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -959,8 +956,8 @@ den Einspracheentscheid berührt ist und ein schutzwürdiges Interesse an deren 
 
 SR 832.10
 SR 272
-SGS 838, GS 36.1200
-SGS 362, GS 32.474
+GS 36.1200, SGS 838
+GS 32.474, SGS 362
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1052,7 +1049,7 @@ und Beamten (Verantwortlichkeitsgesetz) wird wie folgt geändert: ...2)
 § 66
 Änderung des Gerichtsverfassungsgesetzes
 1
-Das Gesetz vom 30. Oktober 19413) betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...4)
+Das Gesetz vom 30. Oktober 19413) betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ... 4)
 
 1)
 2)
@@ -1090,7 +1087,7 @@ wird wie folgt geändert: ...6)
 § 70
 Änderung des Felderregulierungsgesetzes
 1
-Das Gesetz vom 2. September 18957) betreffend Felderregulierungen und Anlegung von Feldwegen (Felderregulierungsgesetz) wird wie folgt geändert: ...8)
+Das Gesetz vom 2. September 18957) betreffend Felderregulierungen und Anlegung von Feldwegen (Felderregulierungsgesetz) wird wie folgt geändert: ... 8)
 § 71
 Änderung des Gemeindegesetzes
 1
@@ -2082,6 +2079,26 @@ geändert
 
 wg. GS 37.1049
 
+13.02.2014
+
+01.01.2015
+
+§ 24 Abs. 1
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.067
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.847
@@ -2391,6 +2408,16 @@ geändert
 
 GS 34.203
 
+§ 24 Abs. 1
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
+
 § 25 Abs. 1
 
 22.02.2001
@@ -2471,16 +2498,6 @@ totalrevidiert
 
 GS 33.331
 
-§ 29
-
-08.01.1998
-
-01.01.1999
-
-totalrevidiert
-
-GS 33.332
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.847
@@ -2497,6 +2514,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 29
+
+08.01.1998
+
+01.01.1999
+
+totalrevidiert
+
+GS 33.332
 
 § 30 Abs. 2
 
@@ -2898,16 +2925,6 @@ totalrevidiert
 
 GS 36.678
 
-Titel 4.2
-
-25.03.1996
-
-01.01.1996
-
-geändert
-
-GS 32.477
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.847
@@ -2924,6 +2941,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+Titel 4.2
+
+25.03.1996
+
+01.01.1996
+
+geändert
+
+GS 32.477
 
 § 60 Abs. 1
 
@@ -2985,6 +3012,16 @@ aufgehoben
 
 GS 37.106
 
+Anhang 1
+
+13.02.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.067
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.847
@@ -3018,6 +3055,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+13.02.2014
+
+2014.067
+
+01.01.2015
+
+LRV 2013-198
 
 22.03.2012
 
