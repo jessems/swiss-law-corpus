@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.200"
 title: "Finanzhaushaltsverordnung für die Gemeinden"
 lang: "it"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/52400/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/52411/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9860"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.200
 
 Ordinanza sulla gestione finanziaria per i comuni
-del 25 settembre 2012 (stato 1 dicembre 2012)
+del 25 settembre 2012 (stato 1 gennaio 2015)
 
 emanata dal Governo il 25 settembre 2012
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -540,39 +540,17 @@ quota del debito lordo;
 g)
 quota degli investimenti.
 2
-Per il calcolo di questi indicatori finanziari valgono le seguenti definizioni:
-a)
-Grado di autofinanziamento: il grado di autofinanziamento è l'autofinanziamento espresso in per cento dell'investimento netto.
-b)
-Quota degli interessi: la quota degli interessi è la differenza tra oneri per interessi e proventi per interessi espressa in per cento del ricavo corrente (ricavo
-d'esercizio senza contributi da riversare, ricavi finanziari, prelevamenti da fondi e finanziamenti speciali, ricavi straordinari e compensazioni interne).
-c)
-Debito netto in franchi per abitante: il debito netto è il capitale di terzi dedotti
-i beni patrimoniali, diviso per il numero di abitanti secondo STATPOP.
+Per il calcolo di questi indicatori finanziari valgono le definizioni per i comuni armonizzate a livello nazionale. *
+a) * …
+b) * …
+c) * …
+d) * …
+e) * …
+f) * …
+g) * …
 10
 
 710.200
-d)
-
-e)
-
-f)
-
-g)
-
-Quota di autofinanziamento: la quota di autofinanziamento è l'autofinanziamento espresso in per cento del ricavo corrente (ricavo d'esercizio senza contributi da riversare, ricavi finanziari, prelevamenti da fondi e finanziamenti
-speciali, ricavi straordinari e compensazioni interne).
-Quota degli oneri finanziari: la quota degli oneri finanziari è costituita dagli
-oneri per interessi netti e dagli ammortamenti ordinari espressi in per cento del
-ricavo corrente (ricavo d'esercizio senza contributi da riversare, ricavi finanziari, prelevamenti da fondi e finanziamenti speciali, ricavi straordinari e compensazioni interne).
-Quota del debito lordo: la quota del debito lordo corrisponde ai debiti lordi
-espressi in per cento del ricavo corrente (ricavo d'esercizio senza contributi da
-riversare, ricavi finanziari, prelevamenti da fondi e finanziamenti speciali, ricavi straordinari e compensazioni interne).
-Quota degli investimenti: la quota degli investimenti corrisponde agli investimenti lordi (senza investimenti straordinari e contributi da riversare) espressi
-in per cento della spesa totale consolidata (spesa corrente senza ammortamenti
-sui beni amministrativi, senza contributi da riversare, senza versamenti in fondi e finanziamenti speciali, senza spese straordinarie, senza compensazioni interne; con l'aggiunta degli investimenti lordi, senza investimenti straordinari e
-senza contributi da riversare).
-
 7. Disposizioni finali
 Art. 31
 Nuova valutazione dei beni patrimoniali
@@ -582,7 +560,7 @@ valutazione conformemente all'articolo 20.
 2
 Nel bilancio di apertura, l'utile o la perdita risultanti dalla nuova valutazione vanno
 attribuiti alla "riserva di nuova valutazione dei beni patrimoniali". Alla fine del primo anno d'esercizio, il saldo della riserva di nuova valutazione viene trasferito sul
-conto "altro capitale proprio" e quindi sciolto.
+conto "eccedenza di bilancio/disavanzo di bilancio" e quindi sciolto. *
 Art. 32
 Nuova valutazione dei beni amministrativi
 1
@@ -593,67 +571,188 @@ Investimenti importanti attuati nei 5 anni precedenti l'introduzione del MCA2 o
 quelli la cui durata di utilizzo residua supera considerevolmente la fase transitoria di
 12 anni possono essere trattati a parte. In questo caso vanno sottoposti a nuova valu tazione e ammortizzati in modo lineare sull'arco della durata di utilizzo residua conformemente alla categoria di investimento. Se i beni amministrativi vengono trattati
 a parte, ciò va indicato nell'allegato.
-
-11
-
-710.200
 3
-
 Nel bilancio di apertura, l'utile risultante dalla nuova valutazione va attribuito alla
-"riserva di rivalutazione dal passaggio al MCA2" e al termine del primo anno il saldo va trasferito sul conto "altro capitale proprio".
+"riserva di rivalutazione dal passaggio al MCA2" e al termine del primo anno il saldo va trasferito sul conto "eccedenza di bilancio/disavanzo di bilancio". *
 Art. 33
 Nuova valutazione di accantonamenti e delimitazioni contabili
 1
 Gli accantonamenti e le delimitazioni contabili vanno sottoposti a nuova valutazione al momento del passaggio al MCA2.
 2
 Nel bilancio di apertura, l'utile o la perdita risultanti dalla nuova valutazione vanno
-attribuiti alla "riserva di rivalutazione dal passaggio al MCA2" e al termine del primo anno il saldo va trasferito sul conto "altro capitale proprio".
+attribuiti alla "riserva di rivalutazione dal passaggio al MCA2" e al termine del primo anno il saldo va trasferito sul conto "eccedenza di bilancio/disavanzo di
+bilancio". *
+Art. 33a *
+Rapporto sull'adeguamento del bilancio
+1
+Le variazioni nel bilancio al momento del passaggio al MCA2 vanno integrate e
+commentate in un rapporto. L'Ufficio per i comuni mette a disposizione un modello.
+2
+Il rapporto viene posto a conoscenza dell'assemblea comunale o del consiglio comunale prima della prima presentazione dei conti secondo il MCA2.
 Art. 34
 Entrata in vigore
 1
 La presente ordinanza entra in vigore il 1° dicembre 2012.
 
-12
+11
 
 710.200
 
 Tabella modifiche - Secondo decisione
 Decisione
 25.09.2012
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+
+12
 
 Entrata in vigore
 01.12.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Elemento
 atto normativo
+Art. 30 cpv. 2
+Art. 30 cpv. 2, a)
+Art. 30 cpv. 2, b)
+Art. 30 cpv. 2, c)
+Art. 30 cpv. 2, d)
+Art. 30 cpv. 2, e)
+Art. 30 cpv. 2, f)
+Art. 30 cpv. 2, g)
+Art. 31 cpv. 2
+Art. 32 cpv. 3
+Art. 33 cpv. 2
+Art. 33a
 
 Cambiamento
 prima versione
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+introduzione
 
 Rimando AGS
--
-
-13
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
 
 710.200
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
-
-14
+Art. 30 cpv. 2
+Art. 30 cpv. 2, a)
+Art. 30 cpv. 2, b)
+Art. 30 cpv. 2, c)
+Art. 30 cpv. 2, d)
+Art. 30 cpv. 2, e)
+Art. 30 cpv. 2, f)
+Art. 30 cpv. 2, g)
+Art. 31 cpv. 2
+Art. 32 cpv. 3
+Art. 33 cpv. 2
+Art. 33a
 
 Decisione
 25.09.2012
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
 
 Entrata in vigore
 01.12.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Cambiamento
 prima versione
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+introduzione
 
 Rimando AGS
--
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+
+13
 
 710.200-A1
 
