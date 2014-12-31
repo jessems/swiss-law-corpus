@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2014-11-12"
-source: "https://www.lexfind.ch/tolv/176296/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/176297/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -217,7 +217,7 @@ i) copie certifiée conforme de l’acte constitutif de la servitude de passage,
 fonds d’autrui ou attestation d’un notaire certifiant qu’il a mandat irrévocable des parties d’instrumenter un tel acte
 (1 ex.);(66)
 
-j) feuille de calcul de la taxe d’écoulement (2 ex.);(66)
+j) feuille de calcul de la taxe unique de raccordement;(118)
 k) les coupes nécessaires à la compréhension du projet de construction. Ces coupes doivent être cotées, notamment
 en ce qui concerne la hauteur du gabarit entre le niveau du sol adjacent naturel et le niveau supérieur de la dalle de
 couverture, tant sur rue que sur cour, les vides d’étages et les saillies (5 ex.);(66)
@@ -371,7 +371,7 @@ envisagées; les emplacements réservés pour de nouvelles plantations doivent p
 f) plan des canalisations d’évacuation des eaux usées et pluviales existantes et à construire, jusqu’aux points de
 déversement aux collecteurs en indiquant les diamètres et niveaux (3 ex.);(66)
 
-g) feuille de calcul de la taxe d’écoulement si agrandissement de la construction (2 ex.);(66)
+g) feuille de calcul de la taxe unique de raccordement si agrandissement de la construction;(118)
 h) plans, coupes et façades nécessaires à la compréhension du projet (3 ex.); sur ces plans, les parties à démolir sont
 en jaune et les parties à construire ou à transformer sont en rouge;(66)
 i) un relevé des niveaux du terrain naturel existant établi par un ingénieur-géomètre officiel (3 ex.);(66)
@@ -1810,8 +1810,10 @@ s’il s’agit de constructions basses ou en cas d’accord entre voisins.
 Chapitre VIII Emoluments
 Art. 254 Principe
 
-1 Le département perçoit lors de la constitution des dossiers et pour toute autorisation qu’il délivre en application de la loi et
-de ses règlements d’application, les émoluments calculés selon les dispositions du présent chapitre.
+1 Le département perçoit, lors de la constitution des dossiers et pour toute autorisation qu’il délivre en application de la loi et
+de ses règlements d’application, les émoluments calculés selon les dispositions du présent chapitre. L'émolument relatif aux
+remises de copies et aux recherches de documents est calculé conformément aux articles 10 et 10A du règlement sur les
+émoluments de l'administration cantonale, du 15 septembre 1975.(117)
 Exonération
 
 2 Exceptionnellement, l’émolument peut être réduit jusqu’à 50% pour des projets d’intérêt général, en particulier lorsque
@@ -1827,465 +1829,57 @@ chapitre II du titre VI de la loi.
 Art. 256 Saillies sur voie publique
 Les saillies sur le domaine public font l’objet de redevances prévues par les lois sur le domaine public, les routes et les cours
 d’eau.
-Art. 257 Base du tarif
-1 Pour les réponses aux demandes préalables, les autorisations de construire et les autorisations d’occuper des maisons
+Art. 257(117) Tarif des émoluments
 
-destinées à l’habitation, au commerce ou à l’industrie, l’émolument est fixe ou proportionnel à la surface de plancher utile
-dont l’édification est projetée; l’émolument de base est calculé par unité de surface de 10 m2 ; il est indivisible.
-2 Pour les autorisations de construire et la mise en service de dépôts de liquides inflammables, l’émolument est fixe ou
+Enregistrement d’une demande
 
-proportionnel à la contenance des réservoirs dont l’édification est projetée; l’émolument de base est calculé par unité de
-volume de 1000 litres; il est indivisible.
-3 Dans tous les autres cas, l’émolument est fixe.
-Art. 258 Mode de calcul
-1 La surface des planchers utile prise en compte pour le calcul de l’émolument est égale au produit de l’aire de projection au
-sol du bâtiment qui fait l’objet de l’autorisation par le nombre d’étages, rez-de-chaussée et sous-sol compris.
-2 Toutefois, lorsque l’autorisation concerne la transformation, la rénovation ou l’agrandissement d’une construction, la
-surface prise en compte est celle des locaux transformés, rénovés ou nouveaux.
-3 Lorsque la transformation ou la rénovation est de peu d’importance ou que la surface ne peut être déterminée,
+1 Pour l'enregistrement d'une demande d'autorisation de construire, l'émolument s'élève à 250 F. Aucune demande
+d’autorisation n’est enregistrée tant que l’émolument y relatif n’a pas été acquitté.
+Emoluments d’autorisation
 
-l’émolument est fixe.
-4 La contenance des réservoirs prise en compte pour le calcul de l’émolument est égale au volume intérieur réel de ceux-ci.
-Art. 259 Tarif
-Le tarif des émoluments est le suivant :
-1 Emoluments d’enregistrement de dossier :
-Demande
-préalable
+2 Les émoluments des alinéas 3 à 8 sont perçus sans préjudice de l'émolument d'enregistrement prévu à l'alinéa 1. La
 
-Demande
-définitive
+délivrance d'un permis d'habiter ou d'occuper consécutive à une autorisation de construire n'entraîne pas de perception d'un
+émolument complémentaire.
+Autorisations de construire et de démolir
 
-Demande
-démolition
+3 Pour les décisions sur demandes d'autorisation de construire, l’émolument est, sous réserve des alinéas 4 à 9,
 
-110 F
+proportionnel à la surface de plancher utile dont l’édification, cas échéant la démolition, est projetée; l’émolument de base
+s'élève à 50 F par unité de surface de 10 m2; il est indivisible.
+Dépôts de liquides inflammables
 
-220 F
+4 Pour les autorisations de construire et la mise en service de dépôts de liquides inflammables, l’émolument est, sous
 
-110 F
+réserve de dispositions contraires, proportionnel à la contenance des réservoirs dont l’édification, cas échéant la démolition,
+est projetée; l’émolument de base s'élève à 5 F par unité de volume de 1 000 litres; il est indivisible.
+Ascenseurs et monte-charges
 
-Demande complémentaire
+5 Pour les autorisations de construire d'ascenseurs et monte-charges, l'émolument s'élève à 180 F.
+Autorisations complémentaires
 
-55 F
+6 Pour les autorisations de construire complémentaires, l'émolument est fixé en fonction de l'importance de la modification
+apportée au projet initial. Il s'élève entre 10% et 50% de l'émolument perçu pour l'autorisation initiale.
+Travaux de transformation, de rénovation ou d’assainissement
 
-110 F
+7 Lorsque l'autorisation délivrée porte sur des travaux de transformation, de rénovation ou d'assainissement, sans création
 
-55 F
+de surface de plancher utile supplémentaire, l'émolument d'autorisation s'élève à 25 F par unité de surface concernée par les
+travaux.
+Suite à une demande préalable, de renseignement ou de démolition
 
-B. Villas et habitations rurales
+8 Lorsque l'autorisation de construire est délivrée à la suite d'une demande de démolition, d'une demande préalable ou d'une
+demande de renseignement, l'émolument d'autorisation par unité s'élève à 25 F.
+Prorogations
 
-55 F
+9 Les décisions de prorogation d'autorisations de construire sont soumises à un émolument qui s'élève de 180 à 1 800 F
+selon l'objet.
 
-110 F
+Renonciation
 
-55 F
-
-Demande complémentaire
-
-55 F
-
-55 F
-
-55 F
-
-55 F
-
-55 F
-
-55 F
-
-55 F
-
-55 F
-
-55 F
-
-A. Immeubles d’habitation, commerciaux, bâtiments
-industriels
-
-C. Autres requêtes
-Demande complémentaire
-
-Aucune demande d’autorisation n’est enregistrée tant que l’émolument y relatif n’a pas été acquitté.(93)
-2 Emoluments d’autorisation :
-
-I. Maisons destinées à l’habitation, au commerce ou à l’industrie
-A. Demandes préalables :
-Objet
-
-Par unité
-
-Min.
-
-1. Immeubles d’habitation, villas, habitations rurales
-
-1,70 F
-
-550 F
-
-—
-
-2. Bâtiments industriels
-
-1,70 F 1 100 F
-
-—
-
-3. Bâtiments commerciaux
-
-3,30 F 2 200 F
-
-—
-
-4. Constructions basses, garages, entrepôts, constructions agricoles
-
-0,80 F
-
-—
-
-330 F
-
-Fixe
-
-5. Constructions de peu d’importance
-
-—
-
-— 110 F
-
-6. Autres autorisations
-
-—
-
-— 110 F
-
-B. Demandes définitives :
-
-Objet
-
-Par unité
-
-1. Immeubles d’habitation, villas, habitations rurales
-
-Min.
-
-Fixe
-
-11 F 1 100 F
-
-—
-
-– surtaxe en zone de développement :
-1.1 Immeubles d’habitation
-
-8,80 F
-
-550 F
-
-—
-
-– jusqu’à 25 unités
-
-8,80 F
-
-220 F
-
-—
-
-– au-delà de 25 unités
-
-13,20 F 1 100 F
-
-—
-
-6,60 F 1 650 F
-
-—
-
-4,40 F
-
-220 F
-
-—
-
-22 F 4 400 F
-
-—
-
-11 F 1 100 F
-
-—
-
-1.2 Villas
-
-2. Bâtiments industriels
-– surtaxe en zone de développement
-3. Bâtiments commerciaux
-– surtaxe en zone de développement
-4. Constructions basses, garages, entrepôts, constructions agricoles
-– surtaxe en zone de développement
-
-5,50 F
-
-330 F
-
-—
-
-4,40 F
-
-110 F
-
-—
-
-5. Constructions de peu d’importance
-
-—
-
-— 110 F
-
-6. Clôtures, murs de clôture, portails
-
-—
-
-—
-
-55 F
-
-3,30 F
-
-110 F
-
-—
-
-11 F
-
-110 F
-
-—
-
-0,60 F
-
-110 F
-
-—
-
-7. Parc de stationnement à ciel ouvert
-8. Piscines
-9. Aménagements extérieurs et remblayages
-10. Collecteurs d’eaux usées et pluviales
-
-—
-
-11. Transformations
-12. Autres autorisations
-
-— 110 F
-
-11 F
-
-110 F
-
-—
-
-—
-
-—
-
-55 F
-
-En cas de constructions mixtes (commerce, logements), le tarif utilisé est celui de la partie la plus importante.
-C. Demandes de démolition :
-Objet
-
-Par unité Min. Fixe
-
-1. Immeubles d’habitation jusqu’à 4 logements
-– plus de 4 logements
-
-—
-
-— 110 F
-
-—
-
-— 550 F
-
-2. Immeubles industriels
-
-—
-
-— 220 F
-
-3. Immeubles commerciaux
-
-—
-
-— 550 F
-
-4. Constructions de peu d’importance, constructions agricoles, divers
-
-—
-
-—
-
-55 F
-
-D. Demandes d’autorisation d’occuper ou d’habiter :
-Objet
-1. Immeubles d’habitation, villas,
-habitations rurales
-
-Par unité
-
-Min.
-
-Fixe
-
-50% des émoluments fixés sous lettre B demandes définitives, à l’exclusion de
-la surtaxe « zone de développement » arrondis à la dizaine de F supérieure
-
-2. Bâtiments industriels
-3. Bâtiments commerciaux
-4. Constructions basses, garages,
-constructions agricoles, entrepôts
-5. Constructions de peu d’importance
-E. Demandes accélérées d’autorisation de construire,
-
-—
-
-—
-
-55 F
-
-suivant l’objet de 110 à 1 100 F
-II. Dépôts de liquides inflammables
-A. Autorisations de construire :
-Objet
-
-Par unité
-
-Min.
-
-1. Réservoirs de 0 à 50 m3
-
-Fixe
-
-4,40 F
-
-55 F
-
-—
-
-de 51 à 500 m3
-
-1,70 F
-
-220 F
-
-—
-
-plus de 500 m3
-
-0,20 F
-
-825 F
-
-—
-
-—
-
-—
-
-55 F
-
-2. Colonnes de distribution (simples ou
-doubles)
-B. Mises en service et dépôts :
-
-50% des émoluments fixés sous lettre A autorisations de construire,
-minimum 55 F
-
-III. Ascenseurs et monte-charges
-A. Autorisations de construire :
-Objet
-
-Par unité Min. Fixe
-
-1. Jusqu’à 50 kg de charge
-
-—
-
-—
-
-55 F
-
-2. De plus de 50 kg à 450 kg de charge
-
-—
-
-— 110 F
-
-3. De plus de 450 kg de charge
-
-—
-
-— 220 F
-
-4. Escaliers (par élément) et tapis roulants
-
-—
-
-—
-
-55 F
-
-IV. Divers
-1. Plaques de contrôle
-
-—
-
-—
-
-27,50 F
-
-2. Visites supplémentaires
-
-—
-
-—
-
-82,50 F
-
-3. Double d’autorisation
-(par document)
-
-—
-
-—
-
-11 F
-
-4. Autorisations complémentaires définitives
-ou préalables
-
-de 10 à 50% de la taxe perçue primitivement y compris la surtaxe
-« zone de développement »
-
-5. Prorogations d’autorisations de construire suivant
-l’objet
-
-de 110 à 1 100 F(93)
-
-3 Un émolument de 220 F est perçu lorsqu’un dossier est mal présenté ou manifestement incomplet et que, pour ce motif, il
-doit être renvoyé au requérant.(93)
-4 Lorsqu’une demande implique l’octroi d’une dérogation ou lorsqu’elle nécessite un examen relativement long ou complexe,
-l’émolument est fixé dans chaque cas.(15)
-5 Lorsque l’instruction d’une demande entraîne des frais particuliers, tels que notamment des frais ou débours provoqués à
-
-une mise à l’enquête publique ou le recours à une expertise, le département peut exiger que l’émolument d’enregistrement
-du dossier soit complété. Dans tous les cas, les frais liés à la production de pièces, documents ou rapports exigés par les lois
-ou les règlements sont à la charge du requérant. En cas d’enquête publique, les frais de publication sont facturés directement
-au requérant par l’administration de la Feuille d’avis officielle.(56)
+10 Lorsque le requérant renonce, en cours d'instruction, à sa demande d'autorisation de construire, l'émolument perçu est
+calculé selon les principes fixés aux alinéas 3 à 8. Selon les circonstances, il peut être réduit. L'autorité statue librement.
+[Art. 258, 259](117)
 
 Chapitre IX Mesures administratives
 Section 1 Evacuation des dépôts inesthétiques et dangereux
@@ -2306,10 +1900,11 @@ propriétaire.
 Frais divers, émolument, amende
 
 2 La restitution de ces choses est subordonnée au paiement des frais d’évacuation et de gardiennage, d’un émolument fixe
-
 de 16,50 F et, le cas échéant, de l’amende.(93)
+
 Art. 263 Interpellation
 1 A l’échéance du délai fixé à l’article 261, alinéa 1, les propriétaires intéressés sont invités, par avis inséré dans la Feuille
+
 d’avis officielle, à retirer les choses conservées dans les 10 jours à compter de la publication.
 Elimination
 
@@ -2359,8 +1954,13 @@ Art. 269(114) Dispositions transitoires
 
 Modifications du 28 juillet 2010
 
-Les modifications s’appliquent à toute construction ou installation, neuve ou modifiée, dont le chantier s’est ouvert après le
+1 Les modifications s’appliquent à toute construction ou installation, neuve ou modifiée, dont le chantier s’est ouvert après le
 31 août 2010.
+
+Modifications du 5 novembre 2014
+
+2 Toutes les demandes d’autorisation déposées avant le 1er janvier 2015 sont soumises aux émoluments des articles 254 à
+259 dans leur teneur précédente.(117)
 
 ANNEXES : Croquis I à X.
 
@@ -3142,3 +2742,15 @@ a. : 9/6
 05.11.2014
 
 12.11.2014
+
+117. n. : 269/2; n.t. : 254/1, 257; a. : 258, 259
+
+05.11.2014
+
+01.01.2015
+
+118. n.t. : 9/2j, 10B/2g
+
+26.11.2014
+
+01.01.2015
