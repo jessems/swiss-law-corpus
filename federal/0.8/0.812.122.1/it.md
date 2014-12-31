@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20140901-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 22 settembre 19922
 Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 1° settembre 2014)
+(Stato 1° gennaio 2015)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione
@@ -43,10 +43,10 @@ particolare, nel garantire un corretto e leale svolgimento delle manifestazioni 
 riconoscendo che detti poteri e organizzazioni devono collaborare a tutti i livelli;
 ricordando le risoluzioni sul doping adottate dalla Conferenza dei ministri europei
 responsabili dello sport ed in particolare la Risoluzione n. 1 adottata alla 6a Conferenza a Reykjavik nel 1989;
+
 RU 1993 1238; FF 1992 II 1137
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1993 1237
 3
@@ -558,15 +558,14 @@ Conv. contro il doping
 0.812.122.1
 Allegato5
 
-Elenco dei divieti 2014/Codice mondiale contro il doping: agenti
+Elenco dei divieti 2015/Codice mondiale contro il doping: agenti
 dopanti e metodi di doping vietati in permanenza (in e fuori
 competizione)
 
 5
 
-L’all. non è pubblicato nella RU; l’«Elenco dei divieti 2014/Codice mondiale contro il
-doping: agenti dopanti e metodi di doping vietati in permanenza (in e fuori competizione)» è ottenibile presso l’Ufficio federale dello sport, 2532 Macolin (vedi RU 2013 841,
-2014 895 2945).
+L’all. non è pubblicato nella RU (RU 2015 413). L’all. è ottenibile presso l’Ufficio
+federale dello sport, 2532 Macolin.
 
 11
 
@@ -574,7 +573,7 @@ doping: agenti dopanti e metodi di doping vietati in permanenza (in e fuori comp
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Campo d'applicazione il 19 dicembre 20116
+Campo d’applicazione il 19 dicembre 20116
 Stati partecipanti
 
 Ratifica
@@ -603,8 +602,8 @@ Estonia
 Finlandia
 Francia*
 Dipartimenti europei e
-d'oltremare e territori
-d'oltremare*
+d’oltremare e territori
+d’oltremare*
 Georgia
 Germania
 Grecia
