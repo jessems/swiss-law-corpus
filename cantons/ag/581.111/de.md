@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "581.111"
 title: "Verordnung zum Feuerwehrgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/3373/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/3375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1020"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Feuerwehrgesetz (Feuerwehrverordnung, FwV)
-Vom 4. Dezember 1996 (Stand 1. Januar 2013)
+Vom 4. Dezember 1996 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 40 des Feuerwehrgesetzes (FwG) vom 23. März 1971 1),
@@ -22,11 +22,12 @@ beschliesst:
 1. Allgemeines
 § 1
 Aufgebot der Feuerwehr (§ 1 FwG)
-1
 Ein Aufgebot der Feuerwehr zur Aufrechterhaltung der öffentlichen Ordnung bei
 Volksaufläufen und Unruhen ist nicht zulässig.
 2
 Zieht der Gemeinderat bei besonderen Vorkommnissen oder Veranstaltungen einzelne Abteilungen der Feuerwehr bei, unterstehen diese dem Feuerwehrkommando.
+1
+
 § 2
 Kostentragung (§ 6a Abs. 1 FwG)
 1
@@ -64,14 +65,13 @@ Betriebsfeuerwehren können in ihr ebenfalls vertreten sein.
 
 § 5
 Obliegenheiten der Feuerwehrkommission (§ 6 FwG)
+1
 Die Aargauische Gebäudeversicherung erlässt Richtlinien zu den einzelnen Obliegenheiten der Feuerwehrkommission, insbesondere betreffend Führung der Kontrollen, Schaffung von Dienstbüchlein, Meldewesen, Kommandoakten und deren Übergabe. *
 2
 Der alljährliche Bericht der Kommission betreffend Dienstbereitschaft ist der Aargauischen Gebäudeversicherung zusammen mit dem Mitbericht des Gemeinderates
 bis Ende Januar zuzustellen. *
 3
 Über die Verhandlungen der Feuerwehrkommission ist ein Protokoll zu führen.
-1
-
 § 6
 Betriebsfeuerwehren und Löschgruppen (§ 20 FwG)
 1
@@ -113,6 +113,7 @@ Der Pflichtersatz wird zusammen mit den ordentlichen Steuern nach den für diese
 geltenden Vorschriften bezogen.
 § 8
 Befreiung vom Pflichtersatz (§ 10 FwG)
+1
 Die Dienstuntauglichkeit infolge feuerwehrdienstlich verursachter Umstände ist
 durch den Vertrauensarzt abzuklären.
 2
@@ -120,10 +121,9 @@ Bei der Herabsetzung des Pflichtersatzes ist der in anderen Gemeinden und Kanton
 3
 Die Herabsetzung des Pflichtersatzes bei Ehegatten und in eingetragener Partnerschaft lebenden Personen richtet sich nach der Summe der von beiden geleisteten
 Dienstjahre. *
-1
-
 § 9
 Rekrutierung, Einteilung und Entlassung (§ 11 FwG)
+1
 Rekrutierung und Einteilung haben, sofern erforderlich, auf Beginn des Jahres zu
 erfolgen. Desgleichen sind Beförderungen, Versetzungen und Entlassungen in der
 Regel auf diesen Zeitpunkt vorzunehmen. Neu in die Gemeinde zugezogene Feuerwehrpflichtige können jederzeit eingeteilt werden.
@@ -131,8 +131,6 @@ Regel auf diesen Zeitpunkt vorzunehmen. Neu in die Gemeinde zugezogene Feuerwehr
 Feuerwehrpflichtige dürfen zu den Ersatzpflichtigen eingeteilt werden, sofern der
 Bedarf an aktiven Dienst Leistenden gedeckt ist oder bestehende organisatorische
 Verhältnisse dies erfordern.
-1
-
 3
 
 581.111
@@ -141,9 +139,9 @@ Verhältnisse dies erfordern.
 Bei wiederholtem Dienstversäumnis oder aus disziplinarischen Gründen kann der
 Gemeinderat Dienstpflichtige entlassen. Nach der Entlassung sind sie im Rahmen
 des Gesetzes ersatzpflichtig.
-
 § 10
 Nichtbefolgung des Aufgebots (§ 14 FwG)
+1
 Als genügende Entschuldigung für die Nichtbefolgung von Aufgeboten gelten
 Krankheit und Militärdienst, dringende Ortsabwesenheit, schwere Krankheit oder
 Todesfall in der Familie sowie andere wichtige Gründe.
@@ -151,12 +149,10 @@ Todesfall in der Familie sowie andere wichtige Gründe.
 Dienstversäumnis kann auch in verspätetem Erscheinen zu den Übungen bestehen.
 3
 Für die vom Gemeinderat ausgefällten Ordnungsbussen gilt das im Gemeindeorganisationsgesetz 1) geregelte Straf- und Beschwerdeverfahren.
-1
 
 4. Lösch- und Rettungseinrichtungen
 § 11
 Lösch- und Rettungseinrichtungen (§ 17 FwG)
-1
 Innerhalb der Bauzonen kommen nur Hydrantenanlagen als Löscheinrichtungen in
 Frage.
 2
@@ -176,6 +172,11 @@ Anzahl zur Verfügung zu stellen ist. *
 6
 Die Aargauische Gebäudeversicherung kann die Normierung oder Typenprüfung
 von Lösch- oder Rettungseinrichtungen und Geräten verlangen. Sie ist auch berechtigt, alle Neuanschaffungen einer fachmännischen Kontrolle zu unterziehen. *
+7
+Bei Gefahr von Bränden, die nicht mit Wasser gelöscht werden können, sind die
+erforderlichen Geräte und Speziallöschmittel von Gemeinden oder Betrieben auf
+ihre Kosten bereitzustellen.
+1
 
 1)
 
@@ -184,12 +185,6 @@ von Lösch- oder Rettungseinrichtungen und Geräten verlangen. Sie ist auch bere
 Heute: Gemeindegesetz (SAR 171.100)
 
 581.111
-7
-
-Bei Gefahr von Bränden, die nicht mit Wasser gelöscht werden können, sind die
-erforderlichen Geräte und Speziallöschmittel von Gemeinden oder Betrieben auf
-ihre Kosten bereitzustellen.
-
 § 12
 Einsatzbereitschaft (§ 18 FwG)
 Die Benützung von Feuerwehrfahrzeugen und -material zu anderen Zwecken ist
@@ -210,7 +205,8 @@ sowie welche Bauten und Räume zur Aufnahme einer grösseren Zahl von Personen
 dienen.
 2
 Die Kontrolle der Funktionsbereitschaft der besonderen Löscheinrichtungen, wie
-insbesondere von Löschposten und Handfeuerlöschern, hat nach der Brandschutzrichtlinie «Löscheinrichtungen», Ausgabe 2003, der Vereinigung Kantonaler Feuerversicherungen (VKF) zu erfolgen. *
+insbesondere von Löschposten und Handfeuerlöschern, hat nach der Brandschutzrichtlinie «Löscheinrichtungen» 1), 01.01.2015/18-15de, der Vereinigung Kantonaler
+Feuerversicherungen (VKF) zu erfolgen. *
 3
 Landwirtschaftliche Siedlungsbetriebe sind gewerblichen Betrieben gleichgestellt.
 1
@@ -218,7 +214,6 @@ Landwirtschaftliche Siedlungsbetriebe sind gewerblichen Betrieben gleichgestellt
 5. Ausbildung der Feuerwehr und Gradzuteilung
 § 14
 Anforderungen an die Ausbildungskurse
-1
 Die Aargauische Gebäudeversicherung legt die einheitlichen Anforderungen an die
 Ausbildung fest. *
 2
@@ -232,13 +227,17 @@ Der Besuch kantonaler Ausbildungskurse setzt eine genügende feuerwehrtechnische
 4
 Gemeinden und Betriebe mit Betriebsfeuerwehren oder Löschgruppen haben für
 den Besuch der Ausbildungs- und Weiterbildungskurse zu sorgen.
+1
+
+1)
+
+Anhang 10 zur Brandschutzverordnung (BSV) vom 23. März 2005 (SAR 585.113)
 
 5
 
 581.111
 § 15
 Ernennung von Chargierten (§ 6 Ziff. 5 lit. e FwG)
-1
 Die Ernennung von Chargierten darf nur erfolgen, wenn die vorgeschriebenen
 Kurse mit Erfolg bestanden wurden. In Ausnahmefällen können Chargen oder
 Kommandos vorübergehend ohne Verleihung des Grades übertragen werden. In
@@ -256,6 +255,7 @@ c)
 Chargierte, soweit möglich, den Atemschutztruppführerkurs und den Maschinistenkurs,
 d)
 Spezialisten und Spezialistinnen die entsprechenden Kurse.
+1
 
 6
 
@@ -263,39 +263,42 @@ Spezialisten und Spezialistinnen die entsprechenden Kurse.
 
 § 16
 Dienstgrade (§ 6 Ziff. 5 lit. e FwG)
-1
 Es gelten folgende Dienstgrade:
+
+1
+
 Dienstgrad
 
 Chef/Chefin
 
 Stellvertretung
 
-Chef / Chefin in der Abteilung Feuerwehrwesen der Aargauischen Gebäudeversicherung *
+Chef / Chefin in der Abteilung Feuerwehrwesen der
+Aargauischen Gebäudeversicherung *
 
 Oberst / Oberstleutnant
 
 Oberstleutnant / Major
 
-Kommandant / Kommandantin Stützpunktfeuerwehr A *
-
-Major
+Kommandant / Kommandan- Major
+tin Stützpunktfeuerwehr A *
 
 Hauptmann (Hptm)
 
-Kommandant / Kommandantin Stützpunktfeuerwehr B und Gemeindefeuerwehr *
-
-Hptm
+Kommandant / Kommandan- Hptm
+tin Stützpunktfeuerwehr B
+und Gemeindefeuerwehr *
 
 Oberleutnant (Oblt)
 
-Kommandant / Kommandantin Betriebsfeuerwehr
-
-Hptm
+Kommandant / Kommandan- Hptm
+tin Betriebsfeuerwehr
 
 Oblt
 
-Detachementschef / -chefin von Stützpunktfeuerwehren A *
+Detachementschef / -chefin
+von Stützpunktfeuerwehren
+A*
 
 Hptm
 
@@ -313,53 +316,54 @@ Oblt
 
 Lt
 
-Offizier / Offizierin des Stabes, sofern
-er bzw. sie nicht aus früheren Funktionen einen höheren Grad bekleidet
-
-Lt/Oblt
-
+Offizier / Offizierin des Sta- Lt/Oblt
+bes, sofern er bzw. sie nicht
+aus früheren Funktionen
+einen höheren Grad bekleidet
 Zugchef / -chefin
 
 Lt/Oblt
 
-Unteroffizier bzw.
-Unteroffizierin mit
-Offizierskurs/Lt
+Unteroffizier bzw. Unteroffizierin mit Offizierskurs/Lt
 
 Chef / Chefin Betriebslöschgruppe
 
 Lt/Oblt
 
-Unteroffizier bzw.
-Unteroffizierin/Lt
+Unteroffizier bzw. Unteroffizierin/Lt
 
-Ausbildungs- / Dienstchef bzw. -chefin Lt/Oblt
+Ausbildungs- / Dienstchef
+bzw. -chefin
 
-Wachtmeister
-(Wm)/Lt
+Lt/Oblt
+
+Wachtmeister (Wm)/Lt
 
 Chef / Chefin einer Gruppe
 
-Korporal (Kpl)
-
 Kpl/Wm
 
-§ 17 * Beförderung (§ 6 Ziff. 5 lit. e FwG)
-1
-Die Beförderung setzt Bewährung im Feuerwehrdienst sowie ausreichende Ausbildung und Erfahrung voraus. Die Aargauische Gebäudeversicherung erlässt Richtlinien.
+Korporal (Kpl)
 
 7
 
 581.111
+§ 17 * Beförderung (§ 6 Ziff. 5 lit. e FwG)
+Die Beförderung setzt Bewährung im Feuerwehrdienst sowie ausreichende Ausbildung und Erfahrung voraus. Die Aargauische Gebäudeversicherung erlässt Richtlinien.
+
+1
+
 § 18
 Altersgrenze für Chargierte
-1
 Chargierte sind nach Vollendung des 60. Altersjahres aus dem aktiven Feuerwehrdienst zu entlassen.
 2
 Ausnahmen sind möglich, wenn die berufliche Stellung direkt mit der Funktion in
 der Feuerwehr verbunden ist.
+1
+
 § 19
 Übungen (§ 24 FwG)
+1
 Der von der Feuerwehrkommission aufgestellte Übungsplan ist vor Beginn der
 Übungstätigkeit der Aargauischen Gebäudeversicherung und dem Kreisexperten
 bzw. der Kreisexpertin zur Kenntnis zu bringen. Die Zahl der Übungen hat sich nach
@@ -375,34 +379,29 @@ kann mit der Hauptübung kombiniert werden.
 4
 Übungen mit Feuerwehren von Nachbargemeinden und Stützpunkten sind periodisch durchzuführen. In Gemeinden mit Betriebsfeuerwehren ist jährlich mindestens
 mit einer derselben eine gemeinsame Übung durchzuführen.
-1
-
 § 20
 Vororientierung von Eigentümer- und Mieterschaft (§ 25 FwG)
+1
 Die Eigentümer- oder Mieterschaft beanspruchter Sachen ist soweit möglich vor
 einer Übung vom Feuerwehrkommando zu avisieren. Dabei ist auf schutzwürdige
 Interessen der Betroffenen Rücksicht zu nehmen.
 
-1
-
 6. Instruktionsdienst und Inspektion
 § 21 * Voraussetzungen der Ausbildung und Tätigkeit (§ 22 FwG)
-1
 Die Aargauische Gebäudeversicherung legt die Voraussetzungen für den Besuch
 von Instruktorenkursen in einem Anforderungsprofil fest.
+1
+
+8
+
+581.111
 § 22
 Instruktionsdienst, Voraussetzungen (§ 22 FwG)
 Die Ernennung zum Instruktor bzw. zur Instruktorin erfolgt nach bestandenem
 Ausbildungskurs durch die Aargauische Gebäudeversicherung. *
 2
 Instruktoren und Instruktorinnen behalten den Grad, den sie in der Feuerwehr bekleiden.
-1
-
-8
-
-581.111
 3
-
 Der Instruktionsdienst setzt grundsätzlich den aktiven Dienst in einer Gemeindeoder Betriebsfeuerwehr voraus.
 4
 Nach dem Ausscheiden aus dem aktiven Dienst kann der Instruktionsdienst mit
@@ -411,14 +410,15 @@ weitergeführt werden. *
 5
 Er muss nach Vollendung des 55. Altersjahres beendet werden. Vorbehalten bleibt
 die Instruktionstätigkeit von in der Aargauischen Gebäudeversicherung beschäftigten Personen. Im Übrigen kann der Instruktionsdienst für Spezialaufgaben im Einvernehmen mit der Aargauischen Gebäudeversicherung bis zur Pensionierung verlängert werden. *
-§ 23
-Versicherung (§ 12 FwG)
-Die Versicherung der Instruktoren und Instruktorinnen beim Schweizerischen Feuerwehrverband ist grundsätzlich Sache der Wohngemeinde.
-
 1
 
+§ 23
+Versicherung (§ 12 FwG)
+1
+Die Versicherung der Instruktoren und Instruktorinnen beim Schweizerischen Feuerwehrverband ist grundsätzlich Sache der Wohngemeinde.
 § 24
 Inspektionen (§ 23 FwG)
+1
 Die Aargauische Gebäudeversicherung teilt den Kanton nach geografischen Gebieten und Dienstbereichen in Inspektionskreise ein, in denen von der Aargauischen
 Gebäudeversicherung ernannte Experten bzw. Expertinnen die Dienstbereitschaft
 sowie den Ausbildungsstand der Feuerwehren überprüfen. *
@@ -437,18 +437,15 @@ usw.)
 alle 5 Jahre
 3
 Über jede Inspektion wird den Betroffenen ein Bericht zur Stellungnahme zugestellt.
-1
-
 § 25
 Ernennung von Experten (§ 23 FwG)
+1
 Die Aargauische Gebäudeversicherung ernennt für jeden Inspektionskreis nach
 geografischem Gebiet einen Kreisexperten bzw. eine Kreisexpertin und dessen bzw.
 deren Stellvertretung sowie pro Dienstbereich eine Kantonsexpertin bzw. einen Kantonsexperten und dessen bzw. deren Stellvertretung. *
 2
 Für Spezialdienste und Fachgebiete können weitere Experten bzw. Expertinnen
 ernannt werden.
-1
-
 9
 
 581.111
@@ -486,8 +483,8 @@ höchste anwesende Chargierte.
 Ereignet sich in einem Betrieb mit eigener Feuerwehr ein Schaden, führt der
 Kommandant bzw. die Kommandantin der Betriebsfeuerwehr den Befehl. Hilfeleistende haben sich zu unterstellen.
 3
-Die Stützpunktfeuerwehr unterstellt sich dem jeweils zuständigen Feuerwehrkommando. Bei einem Einsatz der Ölwehr und bei Chemieereignissen obliegt
-die Einsatzleitung in der Regel der Stützpunktfeuerwehr A. *
+Die Stützpunktfeuerwehr unterstellt sich dem jeweils zuständigen Feuerwehrkommando. Bei einem Einsatz der Ölwehr und bei Chemieereignissen obliegt die
+Einsatzleitung in der Regel der Stützpunktfeuerwehr A. *
 4
 Ist mehr als eine Stützpunktfeuerwehr A am Einsatz beteiligt, obliegt die Einsatzleitung dem zuerst eintreffenden Stützpunkt. *
 5
@@ -520,20 +517,21 @@ Material kein Ersatz gefordert werden.
 5
 Auswärtige Feuerwehren sind vor der eigenen zu entlassen, sobald es die Verhältnisse auf dem Schadenplatz erlauben.
 § 29a * Arten und Aufgaben der Stützpunktfeuerwehren (§ 35 FwG)
+1
 Stützpunktfeuerwehren A leisten zusätzliche Hilfeleistung im originären Einsatz
 und im Bereich der Ölwehr und werden für die Strassenrettung auf dem Kantonsund Nationalstrassennetz eingesetzt.
 2
 Stützpunktfeuerwehren B werden für die Strassenrettung auf dem Kantonsstrassennetz eingesetzt.
-1
-
 § 30 * Aufgebot der Stützpunktfeuerwehr A (§ 35 FwG)
-1
 Bei Brand- und Wehrdiensten kann die Einsatzleitung den Stützpunkt A der Region alarmieren. Sonderregelungen mit Nachbarstützpunkten sind möglich.
 2
 Das Aufgebot von Stützpunktfeuerwehren A ausserhalb der eigenen Region kann
 durch die Einsatzleitung des zuständigen Stützpunktes A, die Aargauische Gebäudeversicherung oder den kantonalen Führungsstab erfolgen.
+1
+
 § 31
 Publikation, Inkrafttreten, Aufhebung bisherigen Rechts (§ 40 FwG)
+1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren und tritt am
 1. Januar 1997 in Kraft.
 2
@@ -544,7 +542,6 @@ Die Verordnung zum Gesetz über das Feuerwehrwesen vom 18. Dezember
 2.
 das Reglement des Verwaltungsrates der Gebäudeversicherungsanstalt über
 die Ausbildung von Feuerwehrinstruktoren, Chargierten und Spezialisten sowie die Durchführung von Einführungs- und Wiederholungskursen, Rapporten, Inspektionen und Übungskontrollen vom 15. Mai 1973 2).
-1
 
 1)
 2)
@@ -557,13 +554,13 @@ Nicht in der AGS publiziert.
 581.111
 § 32
 Anpassung der Reglemente
-1
 Die Gemeinden bzw. Betriebe haben ihr Feuerwehrreglement anzupassen oder neu
 zu fassen und dem Amt zur Genehmigung zu unterbreiten. Dabei sind die Betriebsfeuerwehr- und Löschgruppenreglemente vor der Zustellung an das Amt auf Antrag
 der Feuerwehrkommission auch durch den Gemeinderat zu genehmigen.
 2
 Die revidierten Reglemente sind spätestens auf den 1. Januar 1999 in Kraft zu
 setzen.
+1
 
 Aarau, den 4. Dezember 1996
 
@@ -645,6 +642,7 @@ Inkrafttreten
 02.05.2007
 03.11.2010
 27.06.2012
+05.11.2014
 
 01.01.2008
 01.01.2008
@@ -665,6 +663,7 @@ Inkrafttreten
 01.01.2008
 01.01.2012
 01.01.2013
+01.01.2015
 
 Element
 § 8 Abs. 3
@@ -712,6 +711,7 @@ Gemeindefeuerwehr"
 § 30
 § 22 Abs. 5
 § 11 Abs. 4
+§ 13 Abs. 2
 
 Änderung
 geändert
@@ -780,6 +780,7 @@ eingefügt
 totalrevidiert
 geändert
 geändert
+geändert
 
 AGS 2007 S. 193
 AGS 2007 S. 193
@@ -800,6 +801,7 @@ AGS 2007 S. 193
 AGS 2007 S. 193
 AGS 2011/6-2
 AGS 2012/6-10
+AGS 2014/6-17
 
 13
 
@@ -819,6 +821,7 @@ Element
 § 11 Abs. 4
 § 11 Abs. 5
 § 11 Abs. 6
+§ 13 Abs. 2
 § 13 Abs. 2
 § 14 Abs. 1
 § 14 Abs. 2
@@ -869,6 +872,7 @@ Beschluss
 02.05.2007
 02.05.2007
 02.05.2007
+05.11.2014
 02.05.2007
 02.05.2007
 02.05.2007
@@ -888,12 +892,14 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2015
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -926,6 +932,7 @@ AGS 2012/6-10
 AGS 2007 S. 193
 AGS 2007 S. 193
 AGS 2007 S. 193
+AGS 2014/6-17
 AGS 2007 S. 193
 AGS 2007 S. 193
 AGS 2007 S. 193
