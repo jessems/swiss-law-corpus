@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinanza del 10 novembre 2004 relativa alla Convenzione di Rotterdam sulla procedura di assenso preliminare in conoscenza di causa per taluni prodotti chimici nel commercio internazionale (Ordinanza PIC, OPICChim)"
 short: "OPICChim"
 lang: "it"
-version: "2012-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20120801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20120801-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla Convenzione di Rotterdam sulla procedura
 di assenso preliminare in conoscenza di causa per taluni
 prodotti chimici nel commercio internazionale
 (Ordinanza PIC, OPICChim)
-del 10 novembre 2004 (Stato 1° agosto 2012)
+del 10 novembre 2004 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoverso 2 lettere a e d nonché 38 della legge del
@@ -53,6 +53,9 @@ Campo d’applicazione
 
 categorie di cui all’allegato III della Convenzione PIC (pesticidi, formulati pesticidi
 altamente pericolosi o prodotti chimici industriali) e che:
+a.
+
+in Svizzera sono proibiti o soggetti a rigorose restrizioni per motivi di protezione della salute o dell’ambiente (appendice 1); oppure
 
 RU 2004 4787
 1
@@ -65,14 +68,9 @@ RS 0.916.21
 1
 
 814.82
+b.
 
 Protezione dell’equilibrio ecologico
-
-a.
-
-in Svizzera sono proibiti o soggetti a rigorose restrizioni per motivi di protezione della salute o dell’ambiente (appendice 1); oppure
-
-b.
 
 sottostanno alla procedura PIC (appendice 2).
 
@@ -159,9 +157,9 @@ La designazione dell’unità amministrativa è stata adattata in applicazione d
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto
 conto in tutto il presente testo.
 
-814.82
+O PIC
 
-Ordinanza PIC
+814.82
 
 g.
 
@@ -322,7 +320,7 @@ RS 946.202.1
 
 814.82
 
-Ordinanza PIC
+O PIC
 
 Sezione 3: Compiti delle autorità
 Art. 8
@@ -457,7 +455,7 @@ www.pic.int/Countries/
 
 814.82
 
-Ordinanza PIC
+O PIC
 
 Art. 17
 
@@ -505,7 +503,7 @@ Appendice 111
 Sostanze e preparati vietati o soggetti a rigorose restrizioni
 in Svizzera
 Le sostanze e i preparati che in questa appendice sono contrassegnati con il simbolo #, sottostanno anche alla procedura PIC (appendice 2).
-Sostanza/preparato
+Sostanza / preparato
 
 Numero/i CAS
 rilevante/i
@@ -591,14 +589,14 @@ Composti 2-tricloro 2,4,5 fenossipropionici
 
 8
 
-Nuovo testo giusta il n. I dell’O dell’UFAM del 4 lug. 2012, in vigore dal 1° ago. 2012
-(RU 2012 3855).
+Nuovo testo giusta il n. I dell’O dell’UFAM del 1° dic. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4503).
 
 814.82
 
-Ordinanza PIC
+O PIC
 
-Sostanza/preparato
+Sostanza / preparato
 
 Numero/i CAS
 rilevante/i
@@ -609,12 +607,12 @@ Prodotto chimico
 industriale
 
 Amianto:
-– Actinolite #
-– Antofillite #
-– Amosite #
-– Crocidolite #
-– Tremolite #
-– Crisotile
+– actinolite #
+– antofillite #
+– amosite #
+– crocidolite #
+– tremolite #
+– crisotile
 
 77536-66-4
 77536-67-5
@@ -762,7 +760,7 @@ Pesticida
 
 814.82
 
-Sostanza/preparato
+Sostanza / preparato
 
 Protezione dell’equilibrio ecologico
 
@@ -860,7 +858,8 @@ di C
 Prodotto chimico
 industriale
 
-HCFC: tutti i clorofluorocarburi parzialmente alogenati con fino a 3 atomi di C
+HCFC: tutti i clorofluorocarburi parzialmente
+alogenati con fino a 3 atomi di C
 
 Prodotto chimico
 industriale
@@ -925,9 +924,9 @@ Pesticida
 
 814.82
 
-Ordinanza PIC
+O PIC
 
-Sostanza/preparato
+Sostanza / preparato
 
 Numero/i CAS
 rilevante/i
@@ -963,18 +962,18 @@ Pesticida,
 Prodotto chimico
 industriale
 
-Ottabromodifenil etere
+Ottabromodifeniletere #
 
 Prodotto chimico
 industriale
 
-Octilfenolo
+Ottilfenolo
 
 Pesticida,
 Prodotto chimico
 industriale
 
-Octilfenolo e prodotti di etossilazione
+Ottilfenolo e prodotti di etossilazione
 
 Pesticida,
 Prodotto chimico
@@ -992,7 +991,7 @@ Paratione #
 
 Pesticida
 
-Pentabromodifenil etere
+Pentabromodifeniletere #
 
 Prodotto chimico
 industriale
@@ -1009,7 +1008,7 @@ industriale
 Perfluorottano sulfonati (PFOS)
 C8F17SO2X dove X significa OH, sale
 metallico (O–M+), alogenuro, ammide,
-e altri derivati compresi i polimeri
+e altri derivati compresi i polimeri #
 
 1763-23-1
 2795-39-3
@@ -1048,7 +1047,7 @@ industriale
 
 Protezione dell’equilibrio ecologico
 
-Sostanza/preparato
+Sostanza / preparato
 
 Numero/i CAS
 rilevante/i
@@ -1173,7 +1172,7 @@ Pesticida
 
 814.82
 
-Ordinanza PIC
+O PIC
 
 Appendice 212
 (art. 2 cpv. 1 lett. b)
@@ -1208,6 +1207,12 @@ Pesticida
 Aldrina
 
 309-00-2
+
+Pesticida
+
+Azinfos-metile
+
+86-50-0
 
 Pesticida
 
@@ -1326,8 +1331,8 @@ Pesticida
 
 12
 
-Nuovo testo giusta il n. I dell’O dell’UFAM del 4 lug. 2012, in vigore dal 1° ago. 2012
-(RU 2012 3855).
+Nuovo testo giusta il n. I dell’O dell’UFAM del 1° dic. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4503).
 
 13
 
@@ -1382,16 +1387,7 @@ compresi:
 – cloruro di stagno tributile
 – linoleato di stagno tributile
 – naftenato di stagno tributile
-Formulati di polveri nebulizzabili che
-contengono una miscela:
-– di benomile a una concentrazione uguale
-o superiore a 7 %
-– di carbofurano a una concentrazione
-uguale o superiore a 10 %
-– di tirame a una concentrazione uguale
-o superiore a 15 %
 
-Pesticida
 56-35-9
 1983-10-4
 2155-70-6
@@ -1399,11 +1395,21 @@ Pesticida
 1461-22-9
 24124-25-2
 85409-17-2
+
+Formulati di polveri nebulizzabili che
+contengono una miscela:
+– di benomile a una concentrazione uguale
+17804-35-2
+o superiore a 7 %
+– di carbofurano a una concentrazione
+1563-66-2
+uguale o superiore a 10 %
+– di tirame a una concentrazione uguale
+137-26-8
+o superiore a 15 %
+
 Formulato pesticida
 altamente pericoloso
-17804-35-2
-1563-66-2
-137-26-8
 
 Methamidophos
 (formulati liquidi solubili della sostanza
@@ -1430,22 +1436,28 @@ con oltre 1000 g/l di ingrediente attivo)
 Formulato pesticida
 altamente pericoloso
 
-Methylparathion
+14
+
+814.82
+
+O PIC
+
+Sostanza/preparato
+
+Numero/i CAS
+rilevante/i
+
+Categoria
+
 298-00-0
+Methylparathion
 (alcuni formulati di concentrati emulsionabili
 (EC) con 19,5 % o più di ingrediente attivo e
 polveri contenenti 1,5 % o più di ingrediente
 attivo)
-14
 
 Formulato pesticida
 altamente pericoloso
-
-814.82
-
-Ordinanza PIC
-
-Sostanza/preparato
 
 Amianto:
 – actinolite
@@ -1454,8 +1466,17 @@ Amianto:
 – crocidolite
 – tremolite
 
-Numero/i CAS
-rilevante/i
+Prodotto chimico
+industriale
+
+Ottabromodifeniletere commerciale,
+incluse le seguenti sostanze:
+– esabromodifeniletere
+– eptabromodifeniletere
+Pentabromodifeniletere commerciale,
+incluse le seguenti sostanze:
+– tetrabromodifeniletere
+– pentabromodifeniletere
 
 77536-66-4
 77536-67-5
@@ -1463,10 +1484,63 @@ rilevante/i
 12001-28-4
 77536-68-6
 
-Categoria
+Prodotto chimico
+industriale
+36483-60-0
+68928-80-3
+Prodotto chimico
+industriale
+40088-47-9
+32534-81-9
+
+Acido perfluorottano solfonico, perfluorottani
+sulfonati, perfluorottani sulfonamidi e
+perfluorottani sulfonili, incluse le seguenti
+sostanze:
+– acido perfluorottano solfonico
+1763-23-1
+2795-39-3
+– perfluorottano sulfonato di potassio
+29457-72-5
+– perfluorottano sulfonato di litio
+29081-56-9
+– perfluorottano sulfonato di ammonio
+– perfluorottano sulfonato di
+70225-14-8
+dietanolammonio
+– perfluorottano sulfonato di
+56773-42-3
+tetraetilammonio
+– perfluorottano sulfonato di
+251099-16-8
+didecildimetilammonio
+4151-50-2
+– N-etil perfluorottano sulfonamide
+31506-32-8
+– N-metil perfluorottano sulfonamide
+– N-etil-N-(2-idrossietil)
+1691-99-2
+perfluorottano sulfonamide
+– N-(2- idrossietil)-N24448-09-7
+metilperfluorottano sulfonamide
+307-35-7
+– fluoruro di perfluorottano sulfonile
 
 Prodotto chimico
 industriale
+
+15
+
+814.82
+
+Protezione dell’equilibrio ecologico
+
+Sostanza/preparato
+
+Numero/i CAS
+rilevante/i
+
+Categoria
 
 Bifenili polibromurati (PBB)
 
@@ -1518,19 +1592,13 @@ industriale
 *
 
 Solo i numeri CAS dei composti d’origine sono indicati. Per ottenere un elenco degli
-altri numeri CAS adeguati, ci si può riferire al documento d’orientamento di decisione
+altri numeri CAS adeguati, ci si potrà riferire al documento d’orientamento di decisione
 pertinente (Decision Guidance Document, DGD)13.
 
 13
 
 I testi di questi documenti sono ottenibili a pagamento presso l’UFAM, 3003 Berna,
-oppure possono essere visionati gratuitamente o letti sul sito Internet:
-www.pic.int/TheConvention/Chemicals/DecisionGuidanceDocuments/
-
-15
-
-814.82
+oppure possono essere visionati gratuitamente o letti sul sito Internet: www.pic.int > The
+Convention > Chemicals.
 
 16
-
-Protezione dell’equilibrio ecologico
