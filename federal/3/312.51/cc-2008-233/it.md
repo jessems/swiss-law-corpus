@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/233"
 title: "Ordinanza del 27 febbraio 2008 concernente l'aiuto alle vittime di reati (OAVI)"
 short: "OAVI"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/233/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-233-20090101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/233/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-233-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’aiuto alle vittime di reati
 312.51
 
 (OAVI)
-del 27 febbraio 2008 (Stato 1° gennaio 2009)
+del 27 febbraio 2008 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 23 marzo 20071 concernente l’aiuto alle vittime di reati
@@ -59,7 +59,9 @@ Economie domestiche di più persone
 l’articolo 10 capoverso 1 lettera a numero 2 LPC3 e le franchigie per i coniugi
 secondo l’articolo 11 capoverso 1 lettere a e c LPC si applicano anche ai partner
 registrati o ad altre persone che convivono stabilmente.
+2 I redditi determinanti di coniugi, partner registrati o di persone che convivono
 
+stabilmente sono sommati.
 RU 2008 1627
 1
 RS 312.5
@@ -74,15 +76,10 @@ RS 831.30
 
 Procedura penale
 
-2 I redditi determinanti di coniugi, partner registrati o di persone che convivono
-
-stabilmente sono sommati.
 3 Se l’avente diritto è minorenne o in formazione, i suoi redditi determinanti sono
-
 sommati a quelli dei genitori che vivono nella stessa economia domestica.
-4
+4 Se le circostanze lo giustificano, i redditi dell’autore del reato che vive nella stessa
 
-Se le circostanze lo giustificano, i redditi dell’autore del reato che vive nella stessa
 economia domestica non sono presi in considerazione.
 
 Sezione 2: Calcolo dei contributi alle spese
@@ -94,8 +91,8 @@ destinato alla copertura del fabbisogno vitale (doppio dell’importo LPC4) e il
 da terzi (spese) è calcolato come segue:
 Contributo alle spese = spese –
 
-(redditi determinanti – 2 x importo LPC) x spese
-2 x importo LPC
+(redditi determinanti – 2 × importo LPC) × spese
+2 × importo LPC
 
 Sezione 3:
 Contributo forfettario per prestazioni fornite dai consultori in assenza
@@ -114,9 +111,15 @@ b.
 
 aveva il suo domicilio civile nell’altro Cantone quando si è rivolta al consultorio.
 
-2 Il contributo forfettario ammonta a 825 franchi. L’Ufficio federale di giustizia
+2 Il contributo forfettario ammonta a 1206 franchi5. Il Dipartimento federale di
+giustizia e polizia (DFGP) fissa il contributo ogni cinque anni civili.6 Sono determinanti:
 
-(UFG) fissa il contributo ogni cinque anni civili. Sono determinanti:
+4
+5
+6
+
+2
+
 a.
 
 il numero dei casi trattati dai consultori secondo l’ultima statistica sull’aiuto
@@ -126,17 +129,17 @@ b.
 
 gli oneri dei Cantoni, per l’anno precedente, per le spese d’esercizio dei consultori e le spese per l’aiuto immediato e l’aiuto a più lungo termine.
 
-3 Su richiesta, i Cantoni forniscono all’UFG i dati necessari per determinare le spese.
-
-4
-
-2
-
 RS 831.30
+Nuovo contributo giusta il n. I dell’O del DFGP del 27 ago. 2014, in vigore dal 1° gen.
+2015 (RU 2014 2775).
+Nuovo testo del secondo per. giusta il n. I dell’O del 27 ago. 2014, in vigore dal
+1° gen. 2015 (RU 2014 2775).
 
-Aiuto alle vittime di reati . O
+Aiuto alle vittime di reati. O
 
 312.51
+
+3 Su richiesta, i Cantoni forniscono all’UFG i dati necessari per determinare le spese.
 
 Sezione 4: Indennizzo da parte del Cantone
 Art. 5
@@ -151,9 +154,9 @@ Calcolo dell’indennizzo
 (art. 20 cpv. 2 lett. b LAV)
 
 Se i redditi determinanti dell’avente diritto si situano tra l’importo destinato alla
-copertura del fabbisogno vitale (importo LPC5) e il quadruplo di tale importo, l’indennizzo è calcolato come segue:
-Indennizzo = danno – (redditi determinanti – importo LPC) x danno
-3 x importo LPC
+copertura del fabbisogno vitale (importo LPC7) e il quadruplo di tale importo, l’indennizzo è calcolato come segue:
+Indennizzo = danno – (redditi determinanti – importo LPC) × danno
+3 × importo LPC
 Art. 7
 
 Rimborso dell’acconto
@@ -190,7 +193,7 @@ altre persone incaricate dell’aiuto alle vittime.
 
 importi forfettari, che in media coprono al massimo due terzi dei costi del programma di formazione.
 
-5
+7
 
 RS 831.30
 
@@ -223,33 +226,30 @@ Art. 11
 Cooperazione internazionale
 
 L’UFG è l’autorità centrale designata secondo l’articolo 12 della Convenzione
-europea del 24 novembre 19836 relativa al risarcimento delle vittime di reati violenti.
+europea del 24 novembre 19838 relativa al risarcimento delle vittime di reati violenti.
 
 Sezione 6: Disposizioni finali
 Art. 12
 
 Abrogazione e modifica del diritto previgente
 
-1 L’ordinanza del 18 novembre 19927 concernente l’aiuto alle vittime di reati è abro-
+1 L’ordinanza del 18 novembre 19929 concernente l’aiuto alle vittime di reati è abro-
 
 gata.
-2 L’ordinanza del 24 ottobre 19798 concernente la giustizia penale militare è modifi-
+2 ...10
 
-cata come segue:
-Art. 42a
-Abrogato
 Art. 13
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
-6
-7
 8
+9
+10
 
 4
 
 RS 0.312.5
 [RU 1992 2479, 1997 2824]
-RS 322.2
+La mod. può essere consultata alla RU 2008 1627.
