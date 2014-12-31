@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.73.1"
 title: "Gesetz über die Pensionskasse des Staatspersonals"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/24031/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/24033/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5411"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Loi
 du 12 mai 2011
 
 sur la Caisse de prévoyance du personnel de l’Etat (LCP)
+
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle
 vieillesse, survivants et invalidité (LPP) et ses dispositions d’exécution ;
@@ -27,19 +28,17 @@ Décrète :
 CHAPITRE 1
 Dispositions générales
 Art. 1
-
 Statut juridique
-
 1 La Caisse de prévoyance du personnel de l’Etat (ci-après : la Caisse) est
-
 un établissement de droit public doté de la personnalité morale. Son siège
 est à Fribourg.
 2 Elle est inscrite dans le registre de la prévoyance professionnelle auprès
 de l’autorité de surveillance compétente.
 3 Elle peut être inscrite au registre du commerce.
-
 Art. 2
+
 But
+
 La Caisse a pour but d’assurer des prestations en cas de retraite,
 d’invalidité et de décès dans le cadre de la prévoyance professionnelle.
 Pour atteindre ce but, elle instaure plusieurs régimes de prévoyance à
@@ -49,11 +48,14 @@ primauté différente.
 
 Caisse de prévoyance du personnel de l'Etat – L
 
+Art. 3
+
 122.73.1
 
-Art. 3
 Relation avec la LPP
+
 1 La Caisse participe à l’assurance obligatoire prévue par la loi fédérale sur
+
 la prévoyance professionnelle vieillesse, survivants et invalidité (LPP).
 2 Elle fournit des prestations conformément à la présente loi et à ses
 règlements, mais au moins les prestations prévues par la LPP.
@@ -82,11 +84,8 @@ l’employeur.
 CHAPITRE 2
 Bases financières
 Art. 5
-
 Fortune et comptes
-
 1 La fortune nette de prévoyance de la Caisse est égale à l’ensemble des
-
 actifs à la date du bilan, évalués à leur valeur de marché et diminués des
 engagements non actuariels et des passifs de régularisation. Elle est
 alimentée par l’excédent de l’exercice.
@@ -99,18 +98,18 @@ différents régimes de prévoyance.
 
 Caisse de prévoyance du personnel de l'Etat – L
 
+Art. 6
+
 122.73.1
 
-Art. 6
 Placement de la fortune
+
 La fortune de la Caisse doit être placée conformément aux dispositions de
 la LPP de manière à assurer la sécurité, la rentabilité, la répartition
 appropriée des risques et des liquidités suffisantes. La sécurité prime la
 rentabilité.
 Art. 7
-
 Régimes de prévoyance
-
 La Caisse applique les régimes de prévoyance suivants :
 a) un régime principal fonctionnant en primauté des prestations, fondé sur
 la somme revalorisée des salaires assurés de carrière (« régime de
@@ -125,12 +124,9 @@ prévu à la lettre a.
 Art. 8
 Systèmes financiers
 1 Le système financier du régime de pensions est un système financier
-mixte qui a pour but de garantir, avec la fortune nette de prévoyance
-correspondante, un fonds de réserves actuarielles égal au moins à 70 % du
-total des engagements actuariels, mais au moins 100 % des engagements
-actuariels en faveur des bénéficiaires de pensions. Dans un délai maximal
-de quarante ans, le fonds de réserves actuarielles doit être égal au moins à
-80 % du total des engagements actuariels.
+mixte fonctionnant en capitalisation partielle. Il est régi conformément aux
+articles 72a et 72b LPP. Le taux de couverture de 80 % des engagements
+totaux de la Caisse doit être atteint au plus tard le 1er janvier 2052.
 2 Le système financier des régimes de prévoyance fonctionnant en primauté
 de cotisations est celui de la capitalisation intégrale. Il a pour but de
 garantir, avec la fortune nette de prévoyance correspondante, un fonds de
@@ -143,6 +139,13 @@ de prévoyance.
 bénéficiaires se fait en prenant en considération l’adaptation au
 renchérissement acquise. Ce calcul ne tient pas compte de l’indexation
 future des pensions et des rentes.
+Art. 9
+
+Equilibre financier
+
+1 Les systèmes financiers de la Caisse doivent être gérés dans le respect du
+
+principe de l’équilibre financier.
 
 3
 
@@ -150,11 +153,8 @@ Caisse de prévoyance du personnel de l'Etat – L
 
 122.73.1
 
-Art. 9
-Equilibre financier
-1 Les systèmes financiers de la Caisse doivent être gérés dans le respect du
-principe de l’équilibre financier.
 2 L’équilibre financier est mesuré par le degré d’équilibre. Celui-ci est égal
+
 au rapport, à une date donnée, entre la fortune nette de prévoyance et le
 fonds de réserves actuarielles propres au régime de prévoyance concerné.
 3 L’équilibre financier de la Caisse est jugé satisfaisant lorsque le degré
@@ -194,31 +194,35 @@ Conseil d’Etat peut consulter la Fédération des associations du personnel
 des services publics du canton de Fribourg (ci-après : la FEDE) et
 l’Association des magistrats et des cadres supérieurs de l’Etat de Fribourg.
 L’article 14 est en outre réservé.
+4 Le comité informe l’autorité de surveillance et tient compte de l’avis de
+celle-ci sur les mesures d’assainissement à prendre.
+
 4
 
 Caisse de prévoyance du personnel de l'Etat – L
 
+Art. 11
+
 122.73.1
 
-4 Le comité informe l’autorité de surveillance et tient compte de l’avis de
-
-celle-ci sur les mesures d’assainissement à prendre.
-
-Art. 11
 Garantie de l’Etat
-1 L’Etat garantit le paiement des prestations prévues par l’article 72c al. 1
-LPP, jusqu’à concurrence de 30 % des engagements actuariels au
-maximum. Avant la mise en œuvre de la garantie de l’Etat, la Caisse est
-tenue de prendre toutes les mesures nécessaires pour maintenir ou, le cas
-échéant, rétablir son équilibre financier tel qu'il est prévu à l’article 9.
+
+1 L’Etat garantit les prestations prévues par l’article 72c al. 1 LPP dans la
+
+mesure où elles ne sont pas entièrement financées sur la base des taux de
+couverture initiaux visés à l’article 72a LPP.
 2 En cas de mise en œuvre de la garantie, les institutions externes versent à
 l’Etat la part qui les concerne. La réglementation de la Caisse fixe les règles
 de calcul.
 CHAPITRE 3
 Cotisations
 Art. 12
+
 Bases de calcul des cotisations
-1 Le montant des cotisations des personnes assurées et des employeurs
+
+1
+
+Le montant des cotisations des personnes assurées et des employeurs
 affiliés est déterminé sur la base du salaire assuré. Celui-ci est égal au
 salaire déterminant AVS tel qu'il est défini par la réglementation de la
 Caisse, diminué d’un montant de coordination.
@@ -241,21 +245,18 @@ l’employeur.
 3 Dans le régime complémentaire pour les cadres, la cotisation et la
 répartition entre l’employeur et les personnes assurées sont déterminées par
 le Conseil d’Etat.
-
+4 La réglementation de la Caisse fixe les règles relatives à la perception des
+cotisations.
+Art. 14
+b) En cas de découvert
+1 Lorsque des cotisations doivent être perçues au titre de mesure
+d’assainissement au sens de l’article 10, le Conseil d’Etat peut fixer, pour
 5
 
 Caisse de prévoyance du personnel de l'Etat – L
 
 122.73.1
 
-4 La réglementation de la Caisse fixe les règles relatives à la perception des
-
-cotisations.
-
-Art. 14
-b) En cas de découvert
-1 Lorsque des cotisations doivent être perçues au titre de mesure
-d’assainissement au sens de l’article 10, le Conseil d’Etat peut fixer, pour
 une durée limitée, des cotisations supplémentaires à celles qui sont prévues
 à l’article 13, sur la proposition du comité.
 2 Lorsque le taux des cotisations supplémentaires dépasse au total 2 %, le
@@ -263,11 +264,8 @@ Conseil d’Etat soumet cette augmentation au Grand Conseil pour adoption.
 CHAPITRE 4
 Prestations
 Art. 15
-
 But de rente
-
 1 La Caisse verse aux personnes qui y sont assurées et à leurs survivants des
-
 prestations qui, cumulées avec les prestations de l’assurance-vieillesse,
 survivants et invalidité fédérale (AVS/AI), leur permettent de maintenir
 leur niveau de vie de manière appropriée, lors de la réalisation d’un cas
@@ -294,21 +292,18 @@ rachats effectués par les personnes assurées.
 législation sur le personnel de l’Etat.
 3 La participation des institutions externes pour leur personnel est régie par
 le contrat d’affiliation.
-
+CHAPITRE 5
+Organisation
+Art. 18
+Organes
+Les organes de la Caisse sont :
+a) le comité, composé paritairement conformément à l’article 51 LPP ;
 6
 
 Caisse de prévoyance du personnel de l'Etat – L
 
 122.73.1
 
-CHAPITRE 5
-Organisation
-Art. 18
-
-Organes
-
-Les organes de la Caisse sont :
-a) le comité, composé paritairement conformément à l’article 51 LPP ;
 b) l’administration.
 Art. 19
 
@@ -342,13 +337,6 @@ avec voix consultative.
 représentant les personnes salariées et un membre représentant
 l’employeur. Le comité peut toutefois prévoir un autre mode d’attribution
 de la présidence.
-
-7
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 Art. 20
 b) Tâches générales
 1 Le comité est l’organe dirigeant suprême ; il exerce la surveillance et le
@@ -356,6 +344,13 @@ contrôle sur la gestion et représente la Caisse à l’extérieur. Il exerce
 notamment les attributions suivantes :
 a) il élit son président ou sa présidente ;
 b) il conclut des conventions d’affiliation ;
+
+7
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 c) il engage le personnel de l’administration de la Caisse ;
 d) il désigne les personnes qui ont le pouvoir de représentation de la
 Caisse en matière financière ;
@@ -376,8 +371,12 @@ m) il fixe la rémunération de ses membres.
 2 Dans le cadre de ses attributions, le comité peut confier certaines tâches à
 des tiers.
 Art. 21
+
 c) Compétences réglementaires
-1 Le comité est chargé d’édicter les dispositions réglementaires qui
+
+1
+
+Le comité est chargé d’édicter les dispositions réglementaires qui
 définissent en particulier :
 a) l’organisation de la Caisse ;
 b) les placements ;
@@ -385,18 +384,18 @@ c) les conditions, l’étendue, l’acquisition et la perte de l’assurance, a
 que les restrictions qui l’assortissent ;
 d) les droits et obligations liés à l’assurance ;
 e) l’obligation de cotiser et les conditions y relatives ;
-8
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 f) les prestations de la Caisse, leur adaptation au renchérissement, leur
 cession, leur mise en gage, les versements anticipés, le remboursement,
 les demandes de restitution, la compensation et l’imputation ;
 g) le salaire déterminant AVS et le salaire assuré ;
 h) les conditions et modalités du rachat ;
 i) les conditions et modalités d’octroi d’une rente anticipée ;
+8
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 j) la diminution des prestations par suite de surindemnisation ;
 k) les droits et obligations de l’employeur ;
 l) l’obligation d’informer de l’employeur ;
@@ -412,12 +411,14 @@ u) les conditions de l’affiliation des institutions externes.
 2 La réglementation adoptée par le comité est publiée sur le site Internet de
 la Caisse.
 Art. 22
+
 Administration
+
 1 Le personnel de l’administration de la Caisse est soumis aux dispositions
+
 légales relatives au personnel de l’Etat. Sur le plan budgétaire, ce personnel
 n’est pas compté dans l’effectif du personnel de l’Etat.
 2 L’administration de la Caisse exerce les attributions suivantes :
-
 a) elle verse les prestations dues ;
 b) elle exécute les décisions du comité ;
 c) elle tient les comptes de la Caisse ;
@@ -425,13 +426,6 @@ d) elle est chargée de la mise en œuvre de la réglementation de la Caisse.
 3 La personne qui dirige l’administration, ou, sur délégation de celle-ci, la
 personne désignée pour la remplacer, participe avec voix consultative aux
 séances du comité.
-
-9
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 CHAPITRE 6
 Règles de fonctionnement
 Art. 23
@@ -442,7 +436,14 @@ Incompatibilité
 
 d’une entreprise à but lucratif traitant directement ou indirectement avec la
 Caisse sont tenus d’en informer le comité.
+9
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 2 Le comité décide si ce mandat ou cet engagement est compatible avec la
+
 fonction de membre du comité.
 3 En cas d’incompatibilité, le comité avise l’autorité ou l’organe compétent
 pour la désignation d’une personne remplaçante.
@@ -455,8 +456,11 @@ administrative (CPJA) sont applicables par analogie aux membres du
 comité et de l’administration ainsi qu’à l’organe de révision et à l’expert ou
 l’experte agréé-e.
 Art. 25
+
 Secret de fonction et responsabilité
+
 1 Les membres du comité, des commissions et de l’administration ainsi que
+
 les organes de révision et les experts et expertes sont soumis au secret de
 fonction au sens de l’article 60 de la loi du 17 octobre 2001 sur le personnel
 de l’Etat (LPers).
@@ -467,18 +471,12 @@ qu’ils causent à la Caisse intentionnellement ou par négligence. L’article
 Art. 26
 Transmission des documents
 1 Le comité transmet au Conseil d’Etat le rapport de gestion, les comptes
-annuels, le rapport de l’organe de révision et le rapport de l’expert ou
-l’experte agréé-e, aux fins d’information.
+annuels, le rapport de l’organe de révision et le rapport de l’expert ou de
+l’experte agréé-e. Le Conseil d’Etat prend acte de ces documents.
 2 Le Conseil d’Etat transmet au Grand Conseil le rapport de gestion, les
 comptes annuels, le rapport de l’organe de révision et les conclusions du
-rapport de l’expert ou l’experte agréé-e, aux fins d’information.
-
-10
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
+rapport de l’expert ou de l’experte agréé-e. Le Grand Conseil prend acte de
+ces documents.
 CHAPITRE 7
 Contrôle et contentieux
 Art. 27
@@ -492,9 +490,17 @@ comptes des personnes assurées, de la gestion et des placements de la
 Caisse.
 2 Il établit, à l’intention du comité, un rapport écrit sur le résultat de ses
 vérifications.
+10
+
+Caisse de prévoyance du personnel de l'Etat – L
+
 Art. 28
 
+122.73.1
+
 Expert ou experte
+
+1
 
 L’expert ou l’experte agréé-e selon l’article 52e LPP est chargé-e de
 déterminer périodiquement :
@@ -502,10 +508,7 @@ a) si la Caisse offre en tout temps la garantie qu’elle peut remplir ses
 engagements ;
 b) si les dispositions réglementaires de nature actuarielle, relatives aux
 prestations et au financement, sont conformes aux prescriptions légales.
-1
-
 2 Il ou elle soumet des recommandations au comité concernant notamment :
-
 a) le niveau du taux d’intérêt technique et des autres bases techniques ;
 b) les mesures à prendre en cas de découvert.
 Art. 29
@@ -519,35 +522,36 @@ annoncées, ainsi que les motifs, à la Caisse, selon l’article 102 CPJA.
 CHAPITRE 8
 Dispositions finales
 Art. 30
-
 Cotisations
-
 1 Lors de l’entrée en vigueur de la présente loi, la cotisation due à la Caisse,
-
 dans le régime de pensions, est fixée à 21,5 % du salaire assuré, dont 9 % à
 la charge de la personne assurée et 12,5 % à la charge de l’employeur.
+2 Deux ans après l’entrée en vigueur de la présente loi, la cotisation due à la
+Caisse est celle qui est prévue par l’article 13 al. 1.
+Art. 31
+
+Abrogation
+
+La loi du 29 septembre 1993 sur la Caisse de prévoyance du personnel de
+l’Etat (RSF 122.73.1) est abrogée.
+Art. 32
+
+Modification
+
+La loi du 17 octobre 2001 sur le personnel de l’Etat (LPers) (RSF 122.70.1)
+est modifiée comme il suit :
+...
 
 11
 
 Caisse de prévoyance du personnel de l'Etat – L
 
+Art. 33
+
 122.73.1
 
-2 Deux ans après l’entrée en vigueur de la présente loi, la cotisation due à la
-
-Caisse est celle qui est prévue par l’article 13 al. 1.
-
-Art. 31
-Abrogation
-La loi du 29 septembre 1993 sur la Caisse de prévoyance du personnel de
-l’Etat (RSF 122.73.1) est abrogée.
-Art. 32
-Modification
-La loi du 17 octobre 2001 sur le personnel de l’Etat (LPers) (RSF 122.70.1)
-est modifiée comme il suit :
-...
-Art. 33
 Dérogations
+
 Le Conseil d’Etat est habilité à adopter provisoirement des dispositions
 dérogatoires à la présente loi dans la mesure où la législation fédérale
 l’exige.
@@ -555,10 +559,10 @@ Art. 34
 
 Referendum et entrée en vigueur
 
-La présente loi est soumise au referendum législatif. Elle n’est pas
-soumise au referendum financier.
 1
 
+La présente loi est soumise au referendum législatif. Elle n’est pas
+soumise au referendum financier.
 2 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
 1)
 
