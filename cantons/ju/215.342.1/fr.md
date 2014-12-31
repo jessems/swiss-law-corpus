@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "215.342.1"
 title: "Décret relatif à la mise à jour des documents cadastraux"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/45393/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/45396/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8463"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ format: "pdf"
 
 Décret
 relatif à la mise à jour des documents cadastraux1)
+(Abrogé le 29 avril 2015)
 du 6 décembre 1978
 
 L'Assemblée constituante de la République et Canton du Jura,
@@ -23,6 +24,7 @@ civil suisse,
 arrête :
 
 SECTION 1 : De l'organisation
+
 I. Approbation,
 principe de tenue
 
@@ -162,9 +164,9 @@ intéressés, tant pour son suppléant (art. 8) et ses employés que pour soimê
 Dès le commencement de la mise à jour continue des documents
 cadastraux approuvés par la Confédération, l'Etat est garant,
 conformément à la législation en matière de responsabilité des autorités
-et des fonctionnaires, du dommage résultant de la violation des susdites
-obligations par le géomètre-conservateur ou son personnel. L'Etat a
-dans tous les cas son recours contre le géomètre-conservateur.
+et du personnel de l'Etat, du dommage résultant de la violation des
+susdites obligations par le géomètre-conservateur ou son personnel.
+L'Etat a dans tous les cas son recours contre le géomètre-conservateur.8)
 3
 
 Le géomètre fournit un cautionnement dont le montant est fixé par le
@@ -174,8 +176,12 @@ instruments
 
 Art. 11 Les locaux, instruments et ustensiles nécessaires sont fournis
 par le géomètre-conservateur.
-SECTION 2 : Des devoirs et attributions du géomètre-conservateur
 
+3
+
+215.342.1
+
+SECTION 2 : Des devoirs et attributions du géomètre-conservateur
 I. En général
 
 Art. 12 1 Le géomètre-conservateur exécute continûment les travaux de
@@ -183,11 +189,6 @@ mise à jour dont il est chargé. Il prend toutes les mesures propres à
 assurer la conservation et l'amélioration des documents cadastraux et
 des abornements. Il est tenu de vérifier personnellement les travaux
 exécutés par ses employés.
-
-3
-
-215.342.1
-
 2
 
 Les travaux doivent se faire conformément aux règles fédérales et
@@ -243,6 +244,11 @@ c) Concordance
 Art. 17
 Le conservateur du registre foncier et le géomètreconservateur répondent de la concordance exacte entre ledit registre et
 les documents cadastraux.
+
+4
+
+215.342.1
+
 2
 
 Ils doivent se donner gratuitement les indications verbales ou écrites
@@ -256,11 +262,6 @@ Les différends s'élevant à ce sujet entre le conservateur du registre
 foncier et le géomètre-conservateur sont vidés par le Service de
 l'aménagement du territoire, sous réserve de recours au Département de
 l'Environnement et de l'Equipement qui statue à titre définitif.
-
-4
-
-215.342.1
-
 4. Règles
 techniques
 a) Abornement
@@ -297,6 +298,11 @@ aux parcelles primitives (parcelles-mères).
 
 Dans tous les cas, la numérotation doit se faire eu égard au registre
 foncier et selon les décisions du conservateur de ce registre.
+
+5
+
+215.342.1
+
 d) Levé des
 bâtiments, etc.
 
@@ -315,11 +321,6 @@ suite de l'édification ou de la suppression de constructions fait l'objet d'un
 acte de disposition, l'inscription ne peut avoir lieu qu'une fois les
 modifications voulues apportées au plan parcellaire. Le conservateur du
 registre foncier avise le géomètre-conservateur dans chaque cas.
-
-5
-
-215.342.1
-
 e) Mise à jour
 des plans
 
@@ -351,6 +352,11 @@ communes, le remplacement des plans endommagés.
 
 Le droit conféré aux autorités de surveillance et à leurs organes par
 l'article 27 du présent décret est réservé.
+
+6
+
+215.342.1
+
 SECTION 3 : De la garde des documents cadastraux et du droit d'en
 disposer
 1. Garde des
@@ -374,11 +380,6 @@ doubles communaux des registres et états cadastraux.
 
 Il est cependant loisible au Service de l'aménagement du territoire d'en
 ordonner autrement lorsque les conditions l'exigent.
-
-6
-
-215.342.1
-
 b) Assurance
 des documents
 
@@ -413,6 +414,10 @@ et carnets de calculs originaux et de mise à jour, sont toujours à la
 disposition des autorités de surveillance et de leurs organes à toutes fins
 officielles.
 
+7
+
+215.342.1
+
 3. Délivrance ou
 communication
 aux tiers
@@ -442,11 +447,6 @@ Service de l'aménagement du territoire, qui prendra les mesures
 nécessaires, le cas échéant, et auquel il est loisible, entendu le
 géomètre-conservateur, de proposer des mesures disciplinaires au
 Gouvernement.
-
-7
-
-215.342.1
-
 2
 
 Le géomètre-conservateur présentera chaque année au Service de
@@ -470,6 +470,11 @@ géomètre-conservateur en lui fixant un délai pour produire sa réponse
 par écrit. Il ordonnera les autres actes d'instruction nécessaires puis
 statuera sur la plainte. La décision réglera en même temps la question
 des frais.
+
+8
+
+215.342.1
+
 III. Mesures
 disciplinaires
 
@@ -484,6 +489,7 @@ professionnels, les mesures disciplinaires suivantes :
 La destitution entraîne la résiliation du contrat. Le géomètreconservateur n'a cependant droit à aucune indemnité de ce chef, pas
 plus de la part de l'autre partie contractante que de l'Etat.
 SECTION 5 : Des émoluments et de la subvention fédérale
+
 I. Principe
 
 Art. 34 Tous les travaux du cadastre à effectuer par le géomètreconservateur se font moyennant finance. Le tarif des émoluments, lequel
@@ -500,11 +506,6 @@ Art. 35 1 L'Etat supporte tous les frais de la surveillance du cadastre,
 ainsi que ceux de la reconfection des doubles de plans du registre
 foncier conservés au bureau dudit registre et ceux de l'assurance des
 documents (art. 25 du présent décret).
-
-8
-
-215.342.1
-
 2
 
 Les autres frais sont à la charge des communes. Il est néanmoins
@@ -524,6 +525,10 @@ subvention servira en première ligne à couvrir les frais des travaux ciaprès 
 d'ensemble et du plan polygonométrique conservés chez le
 géomètre;
 2. conservation des points polygonométriques;
+
+9
+
+215.342.1
 3. travaux complémentaires au sens de l'ordonnance du Conseil fédéral
 du 12 mai 1971 sur la mensuration cadastrale4);
 4. renouvellement des plans et registres cadastraux, à l'exception de
@@ -556,12 +561,8 @@ Art. 38 Le géomètre-conservateur est tenu de donner au Service de
 l'aménagement du territoire toutes les indications nécessaires pour
 obtenir la subvention fédérale. Une ordonnance du Gouvernement en
 réglera le détail.
-
-9
-
-215.342.1
-
 SECTION 6 : Obligations particulières des communes
+
 I. Dépôts de
 bornes
 
@@ -582,6 +583,10 @@ nouveau, il sera procédé à une revision complète de l'abornement.
 3
 
 Les revisions se font sous la direction du géomètre-conservateur.
+
+10
+
+215.342.1
 
 4
 
@@ -618,11 +623,6 @@ l'approbation que pour la mise à jour continue qui la suivra. Si la
 sommation demeure vaine, le Gouvernement désignera, sur la
 proposition du Service de l'aménagement du territoire, le géomètre à
 charger du travail.
-
-10
-
-215.342.1
-
 3
 
 L'approbation cantonale ne sera accordée qu'après vérification officielle
@@ -647,6 +647,10 @@ l'aménagement du territoire.
 2
 
 Celui-ci informe les communes intéressées.
+
+11
+
+215.342.1
 
 3. Contrats
 existants
@@ -675,19 +679,13 @@ instructions voulues concernant le service technique du cadastre.
 
 IV. Transfert du
 service de mise
-à jour à des
-fonctionnaires de
-l'Etat
+à jour à l'Etat
 
-Art. 47 Dans le cas où, par la suite, un acte législatif confierait la mise à
-jour des documents cadastraux à des fonctionnaires de l'Etat, des
-contrats de service passés en vertu du présent décret deviendraient nuls,
-sans cependant que le géomètre-conservateur ait droit de ce chef à
-aucune indemnité de la part de l'Etat ni de la commune.
-
-11
-
-215.342.1
+Art. 478) Dans le cas où, par la suite, un acte législatif confierait la mise
+à jour des documents cadastraux à des employés de l'Etat, des contrats
+de service passés en vertu du présent décret deviendraient nuls, sans
+cependant que le géomètre-conservateur ait droit de ce chef à aucune
+indemnité de la part de l'Etat ni de la commune.
 
 V. Entrée en
 vigueur
@@ -715,13 +713,16 @@ RSJU 211.1
 5)
 6)
 7)
+8)
 
 RS 211.432.23
 RS 211.432.2
 
 RSJU 176.11
 RS 281.1
-er
-1 janvier 1979
+1er janvier 1979
+Nouvelle teneur selon le ch. XIX de la loi du 1er octobre 2014 portant modification
+des actes législatifs liés au changement de statut des magistrats, fonctionnaires,
+employés de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 
 12
