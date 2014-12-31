@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/95057/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/95059/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 
 Loi
 sur l'organisation des Conseils et les rapports entre
-les pouvoirs
+les pouvoirs (LOCRP)
 du 28 mars 1996
 Le Grand Conseil du canton du Valais
 vu les articles 30 et suivants, 100 à 102 et 104 de la Constitution cantonale;
@@ -1361,13 +1361,23 @@ déposée sous la forme d'une motion d'ordre, d'une motion ou d'une résolution
 transmises à l'organe compétent du Grand Conseil.
 3
 Le premier des signataires est considéré comme l'auteur de l'intervention.
-Art. 105 Examen préalable
+Art. 105
+
+Examen préalable et incidences financières 8
+
 1
+
 Les interventions parlementaires sont soumises à un examen de recevabilité
 par un organe désigné par le règlement. Le règlement peut prévoir des
 mesures pour contenir les abus.
 2
 En cas de contestation, le Grand Conseil tranche.
+3
+Les impacts financiers des interventions parlementaires sont évalués dès que
+possible par le Conseil d'Etat, au plus tard lors du traitement, et doivent être
+accompagnés d'un tableau actualisé présentant les incidences financières (coût
+et financement) de l'ensemble des motions et postulats acceptés par le Grand
+Conseil depuis le 1er mai 2013.8
 Art. 106 4 Urgence
 1
 
@@ -1378,7 +1388,9 @@ Le bureau décide, après avoir entendu le Conseil d'Etat, si l'intervention doi
 être traitée d'urgence.
 3
 Si l'urgence est décidée, l'intervention est traitée durant la même session.
-Art. 107 Etat des interventions
+
+171.1
+- 23 Art. 107 Etat des interventions
 1
 Les interventions parlementaires sont traitées dans les délais fixés par le
 règlement du Grand Conseil.
@@ -1386,12 +1398,10 @@ règlement du Grand Conseil.
 Le Conseil d'Etat consacre, chaque année, une rubrique spéciale de son
 rapport de gestion sur l'état des interventions parlementaires encore pendantes
 et sur la suite donnée à celles acceptées par le Grand Conseil.
-
-171.1
-- 23 Des initiatives, motions et postulats parlementaires qui sont réalisés ou ne
+3
+Des initiatives, motions et postulats parlementaires qui sont réalisés ou ne
 sont plus à traiter sont, à cette occasion, classés ou déclarés caducs par le
 Grand Conseil.
-3
 
 b) Initiative parlementaire
 Art. 108 Définition
@@ -1433,21 +1443,22 @@ L'interpellation ne peut viser qu'un seul sujet.
 3
 Aucun vote ne peut intervenir à la suite de la discussion d'une interpellation.
 
+171.1
+- 24 -
+
 f) Résolution
 Art. 113 1 Définition
 1
 
 La résolution est une requête écrite visant à ce que le Grand Conseil exprime
 son opinion sur des événements importants.
-
-171.1
-- 24 Une proposition susceptible d'être l'objet d'une initiative parlementaire, d'une
+2
+Une proposition susceptible d'être l'objet d'une initiative parlementaire, d'une
 motion et d'un postulat ne peut tendre au vote d'une résolution.
 3
 En cas d'événements politiques particulièrement graves pour le canton, le
 président du Grand Conseil, en accord avec le bureau et le Conseil d'Etat, peut
 proposer un projet de résolution ayant le caractère d'un message au pays.
-2
 
 g) Question écrite
 Art. 114 Définition
@@ -1488,20 +1499,15 @@ Art. 117 Tâches du Conseil d'Etat
 1
 Le Conseil d'Etat transmet au Grand Conseil l'initiative populaire avec un
 message et des propositions dans l'année qui suit l'entrée en force de la
-décision du Grand Conseil statuant sur sa recevabilité ou dans l'année qui suit
+
+171.1
+- 25 décision du Grand Conseil statuant sur sa recevabilité ou dans l'année qui suit
 la transmission du préavis de la commission de justice.
 2
 Lorsque le Conseil d'Etat propose le rejet de l'initiative, il peut soumettre un
 contre-projet à l'appréciation du Grand Conseil. Dans ce cas, le délai peut être
 prolongé de six mois par le Grand Conseil.
-
-171.1
-- 25 Art. 118
-
-4
-
-Initiative rédigée
-
+Art. 118 4 Initiative rédigée
 1
 
 Lorsque l'initiative rédigée de toutes pièces est déclarée valable, le Grand
@@ -1548,15 +1554,14 @@ Lorsqu'il n'adhère pas à une initiative de type unique munie de moins de six
 mille signatures, le Grand Conseil peut la déclarer irrecevable si l'initiative ne
 peut être réalisée au niveau d'une loi ou d'un acte administratif sans déroger à
 la Constitution.
-Art. 122 Délais
+
+171.1
+- 26 Art. 122 Délais
 1
 Le Grand Conseil adopte, dans le délai de deux ans, les textes d'une initiative
 conçue en termes généraux acceptée par le peuple.
 2
 Si l'initiative porte sur la révision totale, ce délai est prolongé de deux ans.
-
-171.1
-- 26 -
 
 b) Référendum extraordinaire
 Art. 123 Mise en oeuvre
@@ -1601,6 +1606,9 @@ En cas de besoin et pour permettre d'accélerer la procédure de naturalisation,
 les demandes de naturalisation peuvent être également traitées à d'autres
 sessions.
 
+171.1
+- 27 -
+
 Titre 2:
 
 Rapports entre le Grand Conseil et les autorités
@@ -1613,9 +1621,7 @@ compétence de ce dernier par l'intermédiaire du Conseil d'Etat.
 2
 En cas de divergences sur le budget entre le Conseil d'Etat et le Tribunal
 cantonal, ce dernier peut saisir directement le Grand Conseil par son
-
-171.1
-- 27 président. Celui-ci peut être autorisé à participer, avec voix consultative, aux
+président. Celui-ci peut être autorisé à participer, avec voix consultative, aux
 séances du Grand Conseil.
 3
 Le même droit de participation est accordé au président du Tribunal cantonal
@@ -1657,10 +1663,15 @@ du supérieur hiérarchique du fonctionnaire ou du conseiller d'Etat
 compétent;
 d) exiger de l'Inspection des finances les renseignements nécessaires à
 l'exécution de leurs tâches et lui confier des mandats de contrôle spéciaux.
-Art. 130bis 2
-1
+
+171.1
+- 28 Art. 130bis
+
+2
 
 Commission de gestion
+
+1
 
 La commission de gestion examine la gestion du Conseil d'Etat. Elle est
 chargée plus spécialement de l'examen des rapports de gestion périodiques du
@@ -1669,12 +1680,9 @@ ne soumet pas à l'examen d'une autre commission.
 2
 Elle examine en particulier l'état des motions et des postulats encore
 pendants.
-
-171.1
-- 28 Les prescriptions et décisions des autorités ou des services ne peuvent être ni
-annulées, ni modifiées par la commission de gestion ou par le Grand Conseil.
 3
-
+Les prescriptions et décisions des autorités ou des services ne peuvent être ni
+annulées, ni modifiées par la commission de gestion ou par le Grand Conseil.
 Art. 131 Commission de justice
 1
 Dans le cadre de l'exercice de la haute surveillance, la commission de justice
@@ -1718,18 +1726,16 @@ civile suisse.
 Tant que le rapport n'a pas été publié, toutes les personnes qui ont pris part
 aux séances et auditions sont tenues de conserver le silence. Après le dépôt du
 rapport les dispositions sur la confidentialité des séances de commission
-restent applicables.
+
+171.1
+- 29 restent applicables.
 4
 La commission peut décider en cours d'enquête de donner une information
 sur ses travaux.
 5
 La commission dénonce les faits découverts lors de son enquête qui peuvent
 être constitutifs d'une infraction pénale poursuivie d'office.
-
-171.1
-- 29 Art. 133bis
-
-1
+Art. 133bis 1
 
 Droit des personnes concernées
 
@@ -1782,14 +1788,14 @@ Art. 136 1 Consultation des documents
 Dans la mesure où l'exercice de la haute surveillance l'exige, les
 commissions de haute surveillance et leurs sections peuvent consulter des
 dossiers soumis au secret de fonction, après que le rapport au sens de l'article
-135, alinéa 2 a été présenté et après que le Conseil d'Etat ou le président du
+
+171.1
+- 30 135, alinéa 2 a été présenté et après que le Conseil d'Etat ou le président du
 Tribunal cantonal a été entendu.
 2
 Les autorités ne peuvent pas invoquer le secret de fonction pour refuser la
 consultation de ces dossiers.
-
-171.1
-- 30 Art. 137 Cas particulier
+Art. 137 Cas particulier
 1
 La libération du secret de fonction au sens de l'article 135 est superflue
 lorsque la commission d'enquête parlementaire demande à se faire
@@ -1809,7 +1815,12 @@ Titre 1:
 
 Publication - législation
 
-Art. 138 1 Publication des actes du Grand Conseil
+Art. 138
+
+1
+
+Publication des actes du Grand Conseil
+
 1
 
 Le Conseil d'Etat organise les publications officielles par la voie du Bulletin
@@ -1841,7 +1852,9 @@ Lors de la réimpression de textes législatifs, la Chancellerie est autorisée 
 inscrire dans les textes existants la nouvelle désignation des fondements
 légaux en vigueur au moment du tirage et le nouvel intitulé des unités
 administratives adopté par le Conseil d'Etat.
-Art. 140 Entrée en vigueur des actes législatifs
+
+171.1
+- 31 Art. 140 Entrée en vigueur des actes législatifs
 1
 Le Conseil d'Etat décide la publication des actes législatifs (promulgation) et
 les met en vigueur par voie d'arrêté sauf si l'acte lui-même contient toutes
@@ -1849,9 +1862,7 @@ dispositions à cet effet.
 2
 Dans la règle, les actes législatifs ne peuvent être mis en vigueur avant leur
 publication.
-
-171.1
-- 31 Art. 141 Règlement
+Art. 141 Règlement
 Par voie réglementaire, le Conseil d'Etat édicte toutes les autres prescriptions
 sur les publications officielles et sur les actes législatifs et administratifs
 cantonaux.
@@ -1896,18 +1907,66 @@ principe, être entreprises parallèlement à toute réforme législative.
 Art. 145 Référendum et entrée en vigueur
 1
 La présente loi est soumise au référendum facultatif.
-2
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi en même
+
+171.1
+- 32 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi en même
 temps que le règlement du Grand Conseil adapté au nouveau droit.
+2
+
 Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le 28
 mars 1996.
 Le président du Grand Conseil: Jean-René Fournier
 Les secrétaires: Florian Boisset, Herbert Marty
+Intitulé et modifications
 
-171.1
-- 32 Intitulé et modifications
-L sur l'organisation des Conseils et les
-rapports entre les pouvoirs du 28 mars 1996
+RO/VS 1997, 7
+
+Entrée en
+vigueur
+01.03.1997
+
+BO No 33/2001
+
+01.05.2002
+
+RO/VS 2005, 43
+
+1.5.2005
+
+RO/VS 2008, 9
+
+1.1.2008
+
+RO/VS 2009, 60
+
+1.3.2009
+
+BO No 13/2009
+
+1.1.2011
+
+BO No 28/2010
+a.: abrogé: n.: nouveau: n.t.: nouvelle teneur
+7
+Modification du 15 février 2013 (Loi sur la
+BO No 9/2013, BO
+protection de la population et la gestion des
+No 52/2013
+situations particulières et extraordinaires du 15
+février 2013, art. 45)
+8
+Modification du 12 mars 2014 (Décret
+BO No15/2014; BO
+concernant la première phase de l'examen des
+No 41/2014
+tâches et des structures de l'Etat du 12 mars
+2014 (ETS 1), chiff. 1)
+
+1.1.2011
+
+Loi sur l'organisation des Conseils et les
+rapports entre les pouvoirs (LOCRP) du 28
+mars 1996
 1
 Modification du 28 juin 2001: n.: art. 70bis,
 71bis, 133bis, 133ter; n.t.: art. 2, 12, 16, 18, 24
@@ -1929,47 +1988,11 @@ Modification du 11 février 2009: a.: art. 3; n.
 t.: art. 129, 133
 6
 Modification du 16 juin 2010: n.t.: art. 100
-a.: abrogé: n.: nouveau: n.t.: nouvelle teneur
-7
-Modification du 15 février 2013 (Loi sur la
-protection de la population et la gestion des
-situations particulières et extraordinaires du 15
-février 2013, art. 45)
 
 Powered by TCPDF (www.tcpdf.org)
 
 Publication
-RO/VS 1997, 7
 
-Entrée en
-vigueur
-1.3.1997
+01.01.2014
 
-BO No 33/2001
-
-1..5.2002
-
-RO/VS 2005, 43
-
-1.5.2005
-
-RO/VS 2008, 9
-
-1.1.2008
-
-RO/VS 2009, 60
-
-1.3.2009
-
-BO No 13/2009
-
-1.1.2011
-
-BO No 28/2010
-
-1.1.2011
-
-BO No 9/2013, BO
-No 52/2013
-
-01.01.14
+01.01.2015
