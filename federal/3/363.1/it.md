@@ -4,8 +4,8 @@ sr: "363.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/812"
 title: "Ordinanza del 3 dicembre 2004 sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (Ordinanza sui profili del DNA)"
 lang: "it"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-812-20081205-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-812-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 sull’utilizzo di profili del DNA nel procedimento penale e
 per l’identificazione di persone sconosciute o scomparse
 (Ordinanza sui profili del DNA)
-del 3 dicembre 2004 (Stato 5 dicembre 2008)
+del 3 dicembre 2004 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 22 della legge federale del 20 giugno 20031 sull’utilizzo di profili del
@@ -22,7 +22,7 @@ DNA nel procedimento penale e per l’identificazione di persone sconosciute o
 scomparse (Legge sui profili del DNA),
 ordina:
 
-Sezione 1
+Sezione 1:
 
 Campioni forensi del DNA e analisi
 
@@ -30,7 +30,7 @@ Art. 1
 
 Procedure, mezzi tecnici e modo di procedere
 
-Il Dipartimento federale di giustizia e polizia (Dipartimento) stabilisce:
+Il Dipartimento federale di giustizia e polizia (DFGP) stabilisce:2
 a.
 
 le procedure e i mezzi tecnici per il prelievo dei campioni;
@@ -39,18 +39,18 @@ b.
 
 le caratteristiche qualitative necessarie per il prelievo dei campioni.
 
-Art. 22
+Art. 23
 
 Laboratori di analisi e loro riconoscimento
 
 1 Le analisi forensi del DNA sono effettuate unicamente da laboratori di genetica
 
 forense (laboratori) riconosciuti.
-2 Su richiesta, il Dipartimento può riconoscere i laboratori se:
+2 Su richiesta, il DFGP4 può riconoscere i laboratori se:
 
 a.
 
-sono accreditati nel settore della genetica forense dal Servizio d’accreditamento svizzero (SAS) in base all’ordinanza del 17 giugno 19963 sull’accreditamento e sulla designazione (OAccD);
+sono accreditati nel settore della genetica forense dal Servizio d’accreditamento svizzero (SAS) in base all’ordinanza del 17 giugno 19965 sull’accreditamento e sulla designazione (OAccD);
 
 b.
 
@@ -59,16 +59,21 @@ adempiono in ogni momento le esigenze di prestazione e di qualità;
 c.
 
 nel corso degli ultimi dodici mesi hanno partecipato con successo ad almeno
-quattro esami d’idoneità (esperimenti collettivi); il Dipartimento definisce le
-condizioni per il riconoscimento di questi esperimenti collettivi;
+quattro esami d’idoneità (esperimenti collettivi); il DFGP definisce le condizioni per il riconoscimento di questi esperimenti collettivi;
 
 RU 2004 5285
 1
 RS 363
 2
+Nuovo testo giusta il n. I dell’O del 22 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3467).
+3
 Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
 (RU 2005 3337).
-3
+4
+Nuova espr. giusta il n. I dell’O del 22 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3467). Di detta mod. é tenuto conto in tutto il presente testo.
+5
 RS 946.512
 
 1
@@ -93,14 +98,19 @@ f.
 i membri della direzione del laboratorio possono esercitarne la gestione
 effettiva e responsabile presso la rispettiva sede.
 
-3 Il Dipartimento definisce le esigenze di prestazione e di qualità di cui al capoverso 2
+3 Il DFGP definisce le esigenze di prestazione e di qualità di cui al capoverso 2 lettera
 
-lettera b.
-Art. 2a4
+b.
+Art. 2a6
 
 Documenti da allegare alla richiesta di riconoscimento
 
 Alla richiesta di riconoscimento devono essere allegati i documenti seguenti:
+
+6
+
+2
+
 a.
 
 l’accreditamento secondo l’articolo 2 capoverso 2 lettera a;
@@ -150,30 +160,20 @@ k.
 
 la prova che la sicurezza dei dati è garantita.
 
-Art. 35
+Introdotto dal n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005 (RU 2005 3337).
+
+O sui profili del DNA
+
+Art. 37
+
+363.1
 
 Controllo
 
 1 L’Ufficio federale di polizia (fedpol) verifica se i lavoratori rispettano le prescri-
 
-zioni sulle analisi forensi del DNA e quelle sulla protezione e la sicurezza dei dati.6 A
+zioni sulle analisi forensi del DNA e quelle sulla protezione e la sicurezza dei dati.8 A
 tal fine può effettuare sul posto controlli e ispezioni con o senza preavviso.
-4
-5
-6
-
-2
-
-Introdotto dal n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005 (RU 2005 3337).
-Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
-(RU 2005 3337).
-Nuovo testo giusta il n. I 14 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
-d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
-
-Ordinanza sui profili del DNA
-
-363.1
-
 2 Può richiedere gratuitamente al laboratorio le informazioni e i documenti di cui ha
 
 bisogno e sollecitare tutta l’assistenza necessaria. In particolare può esigere che gli
@@ -183,55 +183,52 @@ dell’accreditamento.
 3 Per adempiere i suoi compiti può accedere ai terreni, alle imprese e ai locali.
 4 Verifica almeno ogni tre anni il rispetto delle esigenze di prestazione e di qualità e ne
 
-fa rapporto al Dipartimento.
-Art. 3a7
+fa rapporto al DFGP.
+Art. 3a9
 Fedpol può chiedere la collaborazione del SAS per adempiere i propri compiti.
-Art. 48
+Art. 410
 
 Revoca del riconoscimento
 
-Il Dipartimento può revocare il riconoscimento in ogni momento se il laboratorio non
+Il DFGP può revocare il riconoscimento in ogni momento se il laboratorio non
 possiede più i requisiti necessari.
-Art. 4a9
+Art. 4a11
 
 Emolumenti
 
 1 Gli emolumenti per il riconoscimento e il controllo (art. 2–4) sono retti dall’ordi-
 
-nanza generale dell’8 settembre 200410 sugli emolumenti.
+nanza generale dell’8 settembre 200412 sugli emolumenti.
 2 Gli emolumenti per le attività del SAS svolte nel quadro della presente ordinanza
 
-sono retti dall’ordinanza del 10 marzo 200611 sugli emolumenti della Segreteria di
+sono retti dall’ordinanza del 10 marzo 200613 sugli emolumenti della Segreteria di
 Stato dell’economia nel campo dell’accreditamento.
 Art. 5
 
 Obbligo di comunicazione
 
-I laboratori comunicano al Dipartimento, entro 30 giorni, ogni modifica delle indicazioni fornite per soddisfare alle premesse del proprio riconoscimento.
-Art. 6
-
-Conservazione e distruzione del materiale delle analisi
-
-1 I laboratori distruggono, unitamente ai campioni di cui all’articolo 9 capoverso 2
-
-della legge sui profili del DNA, anche il DNA estratto e i prodotti intermedi dell’allestimento dei profili.
-2 I laboratori rispediscono immediatamente all’autorità committente il materiale di
-
-base di una traccia non utilizzato per l’allestimento di un profilo del DNA a scopi
+I laboratori comunicano al DFGP, entro 30 giorni, ogni modifica delle indicazioni
+fornite per soddisfare alle premesse del proprio riconoscimento.
 7
-
 8
 9
+
 10
 11
+12
+13
 
+Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
+(RU 2005 3337).
+Nuovo testo giusta il n. I 14 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
+d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
 Introdotto dall’art. 22 dell’O del 14 feb. 2007 sull’allestimento di profili del DNA in
-materia civile e amministrativa (RS 810.122.2). Nuovo testo giusta il n. I 14 dell’O del
+materia civile e amministrativa (RU 2007 669). Nuovo testo giusta il n. I 14 dell’O del
 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
 Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
 (RU 2005 3337).
 Introdotto dall’art. 22 dell’O del 14 feb. 2007 sull’allestimento di profili del DNA in
-materia civile e amministrativa, in vigore dal 1° apr. 2007 (RS 810.122.2).
+materia civile e amministrativa, in vigore dal 1° apr. 2007 (RU 2007 669).
 RS 172.041.1
 RS 946.513.7
 
@@ -241,67 +238,93 @@ RS 946.513.7
 
 Coordinamento e prestazioni di servizio della polizia
 
-forensi (profilo). Essi conservano come materiale probatorio per cinque anni il DNA
-estratto dalla traccia che non è stato utilizzato nell’analisi, a meno che l’autorità
-giudiziaria competente non abbia stabilito una durata di conservazione maggiore.12
-Art. 7
+Art. 6
 
-Ufficio di coordinamento
+Conservazione e distruzione del materiale delle analisi
 
-1 Il Dipartimento designa uno dei laboratori riconosciuti quale Ufficio di coordina-
+1 I laboratori distruggono, unitamente ai campioni di cui all’articolo 9 capoverso 2
 
-mento.
-2 I compiti dell’Ufficio di coordinamento sono i seguenti:
+della legge sui profili del DNA, anche il DNA estratto e i prodotti intermedi
+dell’allestimento dei profili.
+2 I laboratori rispediscono immediatamente all’autorità committente il materiale di
+
+base di una traccia non utilizzato per l’allestimento di un profilo del DNA a scopi
+forensi (profilo). Essi conservano come materiale probatorio il DNA estratto dalla
+traccia che non è stato utilizzato nell’analisi e lo distruggono 15 anni dopo la ricezione
+del campione nel laboratorio, eccetto in caso di reati imprescrittibili. La durata di
+conservazione di 15 anni può essere prorogata dalla polizia o dal pubblico ministero al
+massimo fino alla scadenza del termine di prescrizione dell’azione penale.14
+Art. 6a15
+
+Utilizzo dei profili di tracce non registrati nel sistema d’informazione
+
+1 Il laboratorio può eseguire, su incarico speciale, un confronto dei profili di tracce
+
+contenuti nei dati di analisi di laboratorio, che non sono stati registrati nel sistema
+d’informazione basato sui profili del DNA (sistema d’informazione), con altri profili
+del DNA di persone o tracce (confronto in laboratorio).
+2 Il confronto in laboratorio può essere eseguito per:
 
 a.
 
-verificare se i profili allestiti dai laboratori adempiono i criteri qualitativi e le
-ulteriori prescrizioni del fedpol;
+identificare una persona tramite un profilo di tracce non idoneo per un confronto nel sistema d’informazione;
 
 b.
 
-inserire i profili nel sistema d’informazione basato sui profili del DNA
-(sistema d’informazione) e verificare se essi coincidono con i profili del DNA
-già registrati nel sistema d’informazione. Esso trasmette il risultato del confronto al Servizio del sistema automatico d’identificazione delle impronte
-digitali (Servizi AFIS DNA) del fedpol;
+identificare o scagionare persone nell’ambito di un’indagine a tappeto;
 
 c.
 
-collaborare con il fedpol in caso di richieste internazionali;
+isolare le tracce di persone autorizzate ad accedere al luogo di reato;
 
 d.
 
-rappresentare gli interessi dei laboratori riconosciuti nei confronti della Confederazione.
+eliminare profili identici.
 
-3 L’Ufficio di coordinamento tratta i suoi dati nel sistema d’informazione mediante
+3 Prima di eseguire il confronto in laboratorio, il laboratorio accerta se il profilo del
 
-una procedura di richiamo informatizzata.
+DNA della persona da confrontare con il profilo di tracce presente in loco dispone di
+uno stato attivo nel sistema d’informazione.
+Art. 716
 
-Sezione 2
+Sezione 2:
 
 Sistema d’informazione basato sui profili del DNA
 
-Art. 8
+Art. 817
 
 Principio
 
-1 Il fedpol è detentore del sistema d’informazione ai sensi della legge federale del 19
+1 Fedpol è detentore del sistema d’informazione ai sensi della legge federale del
 
-giugno 199213 sulla protezione dei dati.
-2 I Servizi AFIS DNA del fedpol gestiscono il sistema d’informazione.
-3 Fedpol emana un regolamento per il trattamento.14
+19 giugno 199218 sulla protezione dei dati ed è responsabile della sua intera gestione.
+14
+15
+16
+17
+18
+
+4
+
+Nuovo testo giusta il n. I dell’O del 22 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3467).
+Introdotto dal n. I dell’O del 22 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3467).
+Abrogato dal n. I dell’O del 22 ott. 2014, con effetto dal 1° gen. 2015 (RU 2014 3467).
+Nuovo testo giusta il n. I dell’O del 22 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3467).
+RS 235.1
+
+O sui profili del DNA
+
+363.1
+
+2 Emana un regolamento per il trattamento.
 
 Art. 9
 
 Dati trattati nel sistema d’informazione
 
-Nel sistema d’informazione sono trattate le seguenti categorie di dati:
-
-12
-13
-14
-
-4
+1 Nel sistema d’informazione sono trattate le seguenti categorie di dati:
 
 a.
 
@@ -314,13 +337,6 @@ numero del file;
 c.
 
 profilo;
-Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
-(RU 2005 3337).
-RS 235.1
-Nuovo testo giusta il n. I 14 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
-d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
-
-Ordinanza sui profili del DNA
 
 d.
 
@@ -346,11 +362,66 @@ i.
 
 indicazioni sul trattamento.
 
-Art. 10
+2 Nel sistema d’informazione sono registrati soltanto i profili che adempiono i requi-
 
-Procedura
+siti stabiliti da fedpol.19
+Art. 9a20
+
+Ufficio di coordinamento
+
+1 Il DFGP designa uno dei laboratori riconosciuti come Ufficio di coordinamento.
+2 L’Ufficio di coordinamento svolge i compiti seguenti:
+
+a.
+
+verifica se i profili allestiti dai laboratori adempiono le prescrizioni di fedpol;
+
+b.
+
+gestisce il sistema d’informazione a livello operativo;
+
+c.
+
+collabora con fedpol in caso di richieste internazionali;
+
+d.
+
+rappresenta gli interessi dei laboratori riconosciuti nei confronti della Confederazione.
+
+3 Su incarico speciale, esso confronta inoltre il profilo del DNA di una traccia che non
+
+adempie i criteri per la registrazione nel sistema d’informazione.
+4 Deve disporre di un sistema di gestione della qualità; fedpol ne controlla l’attua-
+
+zione.
+5 Riscuote gli emolumenti seguenti:
+
+19
+20
+
+a.
+
+per il trattamento di uno striscio della mucosa orale: 20 franchi;
+
+b.
+
+per il trattamento di una traccia: 40 franchi;
+
+c.
+
+per il trattamento di un profilo proveniente dall’estero: 20 franchi.
+
+Introdotto dal n. I dell’O del 22 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3467).
+Introdotto dal n. I dell’O del 22 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3467).
+
+5
 
 363.1
+Art. 10
+
+Coordinamento e prestazioni di servizio della polizia
+
+Procedura
 
 1 L’autorità committente comunica ai Servizi AFIS DNA il numero di controllo con le
 
@@ -358,15 +429,15 @@ generalità note o con le informazioni sul luogo del reato. Invia a un laborator
 riconosciuto il relativo materiale, con il numero di controllo, affinché sia analizzato.
 2 I Servizi AFIS DNA trattano il numero di controllo, i dati concernenti le persone o le
 
-tracce e le informazioni sul luogo del reato nel sistema d’informazione IPAS.15
+tracce e le informazioni sul luogo del reato nel sistema d’informazione IPAS.21
 3 Il laboratorio allestisce il profilo e lo trasmette con il numero di controllo esclusi-
 
-vamente all’Ufficio di coordinamento, affinché sia inserito nel sistema d’informazione e confrontato.16
-4 L’Ufficio di coordinamento trasmette il risultato del confronto ai Servizi AFIS
+vamente all’Ufficio di coordinamento.22
+4 L’Ufficio di coordinamento inserisce il profilo nel sistema d’informazione, verifica
 
-DNA.
+se coincide con uno dei profili già registrati nel sistema d’informazione e trasmette il
+risultato del confronto ai Servizi AFIS DNA.23
 5 Tramite il numero di controllo, i Servizi AFIS DNA collegano il profilo o le tracce
-
 con risultato positivo, comunicati loro dall’Ufficio di coordinamento, ai dati concernenti le persone o le tracce e le informazioni sul luogo del reato presenti in IPAS.
 Essi mettono a disposizione dell’autorità committente e delle altre autorità eventualmente coinvolte il risultato del confronto.
 6 Nel corso dell’intera procedura, la pratica deve contenere le seguenti indicazioni:
@@ -389,30 +460,33 @@ un numero di identificazione. I dati personali non vengono trasmessi.
 
 d’informazione. Per escludere contaminazioni di profili o tracce può confrontare i
 profili registrati nel sistema d’informazione con quelli registrati nell’indice.
-15
-16
-
-Nuovo testo giusta il n. I 14 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
-d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
-Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
-(RU 2005 3337).
-
-5
-
-363.1
-
-Coordinamento e prestazioni di servizio della polizia
-
 4 Le autorità ordinano la cancellazione del profilo dall’indice non appena l’attività
 della persona in questione non ne richiede più la registrazione.
 
-Sezione 3
+21
+22
+23
+
+6
+
+Nuovo testo giusta il n. I 14 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
+d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+Nuovo testo giusta il n. I dell’O del 22 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3467).
+Nuovo testo giusta il n. I dell’O del 22 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3467).
+
+O sui profili del DNA
+
+Sezione 3:
 
 Cancellazione d’ufficio dei profili del DNA
 
 Art. 12
 
 Comunicazione della cancellazione
+
+363.1
 
 1 Non appena le condizioni legali per la cancellazione dei profili secondo gli artico-
 
@@ -448,9 +522,9 @@ Trattamento delle comunicazioni di cancellazione
 
 Se le condizioni legali per la cancellazione sono adempite, i Servizi AFIS DNA
 cancellano, sulla base della comunicazione, i dati in IPAS in virtù dell’articolo 16
-capoverso 2 dell’ordinanza IPAS del 21 novembre 2001 17 . Contemporaneamente
+capoverso 2 dell’ordinanza IPAS del 21 novembre 2001 24 . Contemporaneamente
 dispongono la cancellazione del profilo nel sistema d’informazione.
-Art. 1418
+Art. 1425
 
 Decorrenza dei termini
 
@@ -464,21 +538,29 @@ Per le cancellazioni subordinate a consenso in virtù dell’articolo 17 della l
 profili del DNA, l’autorità committente chiede la cancellazione ai Servizi AFIS DNA
 solo quando dispone del necessario consenso dell’autorità giudiziaria.
 
-17
-18
-
-6
+24
+25
 
 [RU 2002 111, 2004 4813 all. n. 10, 2006 945. RU 2008 5043 art. 14]. Vedi ora l’O del 15
 ott. 2008 (RS 361.2).
 Nuovo testo giusta il n. I 14 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
 d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
 
-Ordinanza sui profili del DNA
-
-Art. 16
+7
 
 363.1
+Art. 15a26
+
+Coordinamento e prestazioni di servizio della polizia
+
+Cancellazione di un profilo in caso di disgiunzione o riunione
+di un procedimento penale
+
+Se un procedimento penale è disgiunto o riunito con quello di un altro Cantone o di
+un’altra autorità in virtù dell’articolo 30 del Codice di procedura penale27, il Cantone
+o l’autorità che, nel quadro di tale procedimento, ha ordinato l’allestimento di un
+profilo del DNA rimane responsabile della cancellazione di tale profilo.
+Art. 16
 
 Cancellazione di profili esteri nell’ambito della collaborazione
 internazionale
@@ -486,28 +568,28 @@ internazionale
 1 Fedpol è l’autorità competente, ai sensi dell’articolo 7 della legge sui profili del
 
 DNA, a ordinare il confronto con i profili esteri richiesto alla Svizzera nell’ambito
-della collaborazione internazionale.19
+della collaborazione internazionale.28
 2 Se un profilo estero è munito di una data di cancellazione, quest’ultima viene
 
 registrata in IPAS.
 
-Sezione 4
+Sezione 4:
 
 Protezione dei dati e sicurezza dei dati
 
 Art. 17
 
-Protezione dei dati e segreto d’ufficio20
+Protezione dei dati e segreto d’ufficio29
 
 1 Il trattamento dei dati in base alla presente ordinanza è retto dalle disposizioni della
 
-legge federale del 19 giugno 199221 sulla protezione dei dati.
+legge federale del 19 giugno 199230 sulla protezione dei dati.
 2 Chiunque tratta dati nel sistema d’informazione si accerta della loro esattezza.
 3 I collaboratori dei laboratori sono tenuti al segreto conformemente all’articolo 35
 
 della legge federale del 19 giugno 1992 sulla protezione dei dati. Se occupano una
 funzione ufficiale, sono inoltre soggetti al segreto d’ufficio ai sensi dell’articolo 320
-del Codice penale22.23
+del Codice penale31.32
 Art. 18
 
 Pianificazione e statistica
@@ -516,6 +598,32 @@ Pianificazione e statistica
 
 mizzati.
 2 I dati utilizzati e pubblicati a fini statistici devono essere anonimizzati.
+
+26
+27
+28
+29
+30
+31
+32
+
+8
+
+Introdotto dal n. I dell’O del 22 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3467).
+RS 312.0
+Nuovo testo giusta il n. I 14 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
+d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
+(RU 2005 3337).
+RS 235.1
+RS 311.0
+Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
+(RU 2005 3337).
+
+O sui profili del DNA
+
+363.1
+
 3 Il fedpol mette a disposizione dell’Ufficio federale di statistica, in forma anoni-
 
 mizzata, i dati del sistema d’informazione necessari all’adempimento dei suoi compiti.
@@ -525,33 +633,8 @@ Sicurezza dei dati
 
 1 La sicurezza dei dati è disciplinata dagli articoli 20–23 dell’ordinanza del 14 giugno
 
-1993 24 relativa alla legge federale sulla protezione dei dati, dall’ordinanza del
-26 settembre 200325 sull’informatica nell’Amministrazione federale e dalle raccomandazioni dell’Organo di strategia informatica della Confederazione.
-19
-20
-21
-22
-23
-24
-25
-
-Nuovo testo giusta il n. I 14 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
-d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
-Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
-(RU 2005 3337).
-RS 235.1
-RS 311.0
-Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
-(RU 2005 3337).
-RS 235.11
-RS 172.010.58
-
-7
-
-363.1
-
-Coordinamento e prestazioni di servizio della polizia
-
+1993 33 relativa alla legge federale sulla protezione dei dati, dall’ordinanza del
+26 settembre 200334 sull’informatica nell’Amministrazione federale e dalle raccomandazioni dell’Organo di strategia informatica della Confederazione.
 2 I Cantoni garantiscono la sicurezza dei dati nel loro settore conformemente alle
 
 disposizioni di cui al capoverso 1. Sono fatte salve disposizioni cantonali più restrittive in materia di protezione dei dati.
@@ -560,7 +643,7 @@ disposizioni di cui al capoverso 1. Sono fatte salve disposizioni cantonali più
 adottano i provvedimenti organizzativi e tecnici atti a garantire la sicurezza dei dati
 personali.
 
-Sezione 5
+Sezione 5:
 
 Disposizioni finali
 
@@ -568,16 +651,12 @@ Art. 20
 
 Esecuzione
 
-Il Dipartimento e i Cantoni eseguono la presente ordinanza nei loro rispettivi settori.
+Il DFGP e i Cantoni eseguono la presente ordinanza nei loro rispettivi settori.
 Art. 21
 
 Modifica del diritto vigente
 
-L’ordinanza IPAS del 21 novembre 200126 è modificata come segue:
-Art. 16 cpv. 1
-...
-L’allegato 1 è modificato come segue:
-...
+...35
 Art. 22
 
 Disposizioni transitorie
@@ -585,8 +664,8 @@ Disposizioni transitorie
 1 Entro il 31 dicembre 2009 i Cantoni comunicano al fedpol la data di cancellazione
 
 per ogni profilo del DNA registrato nel sistema d’informazione e allestito in base
-all’ordinanza SIDNA del 31 maggio 200027.
-2 In casi motivati, il Dipartimento può concedere una proroga.
+all’ordinanza SIDNA del 31 maggio 200036.
+2 In casi motivati, il DFGP può concedere una proroga.
 
 Art. 23
 
@@ -594,10 +673,20 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2005.
 
-26
-27
+33
+34
+35
+36
 
-8
-
-[RU 2002 111, 2004 4813 all. n. 10, 2006 945. RU 2008 5043 art. 14]
+RS 235.11
+RS 172.010.58
+Le mod. possono essere consultate alla RU 2004 5285.
 [RU 2000 1715, 2002 111 art. 19 n. 1]
+
+9
+
+363.1
+
+10
+
+Coordinamento e prestazioni di servizio della polizia
