@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.5"
 title: "Ergänzungsleistungsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/73786/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/73790/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14601"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 351.5
 
 Ergänzungsleistungsgesetz
-vom 22. September 1991 (Stand 1. Januar 2014)
+vom 22. September 1991 (Stand 1. Januar 2015)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 18. Dezember 19901 Kenntnis genommen und
@@ -42,7 +42,10 @@ Art. 3*
 b) besondere Fälle
 
 An persönliche Auslagen werden als Jahrespauschale angerechnet:
-a) bei Aufenthalt in einem Altersheim oder einem Invalidenwohnheim ein Drittel des für Alleinstehende geltenden Betrages für den allgemeinen Lebensbedarf nach Art. 10 Abs. 1 Bst. a Ziff. 1 des Bundesgesetzes über die Ergänzungsleistungen;5
+a)* bei Aufenthalt in einem Betagtenheim oder einem Wohnheim für Menschen
+mit Behinderung ein Drittel des für Alleinstehende geltenden Betrages für den
+allgemeinen Lebensbedarf nach Art. 10 Abs. 1 Bst. a Ziff. 1 des Bundesgesetzes
+über die Ergänzungsleistungen vom 6. Oktober 20065;
 1
 
 1
@@ -55,15 +58,16 @@ ABl 1991, 305.
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.3.
 Abgekürzt ELG. nGS 34–30. Vom Grossen Rat erlassen am 8. Mai 1991; in der Volksabstim mung angenommen worden und rechtsgültig geworden am 22. September 1991; vom Bundesrat genehmigt am 29. November 1991; in Vollzug ab 1. Januar 1992.
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.3.
-Referendumsvorlage siehe BBl 2006, 8389.
+SR 831.30.
 
 nGS 34–30
 
 351.5
-b) bei Aufenthalt in einem Pflegeheim oder einem Spital ein Viertel des für Alleinstehende geltenden Betrages für den allgemeinen Lebensbedarf nach
-Art. 10 Abs. 1 Bst. a Ziff. 1 des Bundesgesetzes über die Ergänzungsleistungen.6
-Dem Altersrentner in Heim oder Spital wird der anrechenbare Vermögensverzehr
-auf einen Fünftel erhöht.
+b)* bei Aufenthalt in einem Pflegeheim oder einem Spital ein Viertel des für Alleinstehende geltenden Betrages für den allgemeinen Lebensbedarf nach
+Art. 10 Abs. 1 Bst. a Ziff. 1 des Bundesgesetzes über die Ergänzungsleistungen
+vom 6. Oktober 20066.
+Dem Bezüger in Heim oder Spital wird der anrechenbare Vermögensverzehr auf
+einen Fünftel erhöht.*
 2
 
 Art. 4*
@@ -106,7 +110,7 @@ Als Höchstbeträge gelten die in Art. 14 Abs. 3 bis 5 des Bundesgesetzes über 
 
 Die Regierung regelt die Einzelheiten durch Verordnung.
 
-Referendumsvorlage siehe BBl 2006, 8389.
+SR 831.30.
 Referendumsvorlage siehe BBl 2006, 8389.
 Referendumsvorlage siehe BBl 2006, 8389.
 
@@ -410,6 +414,9 @@ Bestimmung
 Erlass
 Art. 2
 Art. 3
+Art. 3, Abs. 1, a)
+Art. 3, Abs. 1, b)
+Art. 3, Abs. 2
 Art. 4
 Art. 4bis
 Art. 5
@@ -440,6 +447,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -464,6 +474,9 @@ nGS-Fundstelle
 34–30
 43–40
 43–40
+2014-069
+2014-069
+2014-069
 39–114
 43–40
 39–114
@@ -491,6 +504,9 @@ Erlassdatum
 22.09.1991
 23.09.2007
 23.09.2007
+05.08.2014
+05.08.2014
+05.08.2014
 26.09.2004
 23.09.2007
 26.09.2004
@@ -518,6 +534,9 @@ Vollzugsbeginn
 01.01.1992
 keine Angabe
 keine Angabe
+01.01.2015
+01.01.2015
+01.01.2015
 keine Angabe
 keine Angabe
 keine Angabe
@@ -548,9 +567,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-aufgehoben
 
 nGS-Fundstelle
 34–30
@@ -559,9 +575,6 @@ nGS-Fundstelle
 29–84
 29–84
 29–84
-29–84
-29–84
-32–94
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -571,17 +584,11 @@ Erlassdatum
 13.01.1994
 13.01.1994
 13.01.1994
-13.01.1994
-13.01.1994
-06.11.1997
 
 8
 
 Vollzugsbeginn
 01.01.1992
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -595,12 +602,12 @@ Art. 10, Abs. 1
 Art. 10, Abs. 3
 Art. 11
 Art. 14, Abs. 3
-Art. 15, Abs. 1
-Art. 15, Abs. 2
-Art. 17
 
 351.5
 Erlassdatum
+13.01.1994
+13.01.1994
+06.11.1997
 14.01.1999
 14.01.1999
 14.01.1999
@@ -617,6 +624,9 @@ Erlassdatum
 23.09.2007
 27.09.2009
 28.01.2014
+05.08.2014
+05.08.2014
+05.08.2014
 
 Vollzugsbeginn
 keine Angabe
@@ -634,9 +644,18 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
 
 Bestimmung
+Art. 15, Abs. 1
+Art. 15, Abs. 2
+Art. 17
 Art. 7
 Art. 9, Abs. 2
 Art. 12
@@ -653,9 +672,15 @@ Art. 6
 Art. 8
 Art. 16
 Art. 15a
+Art. 3, Abs. 1, a)
+Art. 3, Abs. 1, b)
+Art. 3, Abs. 2
 
 Änderungstyp
 geändert
+geändert
+aufgehoben
+geändert
 eingefügt
 geändert
 eingefügt
@@ -671,8 +696,14 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
+29–84
+29–84
+32–94
 34–29
 34–29
 34–29
@@ -689,5 +720,8 @@ nGS-Fundstelle
 43–40
 44–108
 2014-028
+2014-069
+2014-069
+2014-069
 
 9
