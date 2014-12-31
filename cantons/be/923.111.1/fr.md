@@ -3,40 +3,161 @@ jurisdiction: "BE"
 number: "923.111.1"
 title: "Direktionsverordnung über die Fischerei"
 lang: "fr"
-version: "2009-11-01"
-source: "https://www.lexfind.ch/tolv/100130/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/100149/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19550"
 format: "pdf"
 ---
 
-923.111.1
-22 septembre 1995
+1
 
-Ordonnance de Direction sur la pêche (ODPê)
-Conformément à l'article 5 de la loi sur les publications officielles [RSB 103.1], le présent acte législatif est
-publié sous la forme d'un renvoi.
-Il peut être obtenu à
+923.111.1
+
+Ordonnance de Direction
+sur la pêche (ODPê)
+du 22.09.1995 (état au 01.01.2015)
+
+Conformément à l'article 5 de la loi sur les publications officielles 1), le présent
+acte législatif est publié sous la forme d'un renvoi.
+Il peut être obtenu à:
 l'Inspection de la pêche du canton de Berne
 Schwand
 3110 Münsingen
-Les personnes qui obtiennent une patente de pêche à la ligne reçoivent le règlement sur la pêche qui
-contient les dispositions applicables à la pêche à la ligne extraites de l'ordonnance de Direction sur la
-pêche.
-Appendice
-22.9.1995 OD
-ROB 95–119; en vigueur dès le 1. 1. 1996
-Modifications
-31.8.1999 OD
-ROB 99–82; en vigueur dès le 1. 1. 2000
-3.7.2002 OD
-ROB 02–60; en vigueur dès le 1. 1. 2003
-21.10.2003 OD
-ROB 03–93; en vigueur dès le 1. 1. 2004
-8.6.2005 OD
-ROB 05–70; en vigueur dès le 1. 1. 2006
-20.10.2006 OD
-ROB 06–112; en vigueur dès le 1. 1. 2007
-14.10.2008 OD
-ROB 08–113; en vigueur dès le 1. 1. 2009
-27.8.2009 OD
-ROB 09–94; en vigueur dès le 1. 11. 2009
+Les personnes qui obtiennent une patente de pêche à la ligne reçoivent le
+règlement sur la pêche qui contient les dispositions applicables à la pêche à la
+ligne extraites de l'ordonnance de Direction sur la pêche. *
+
+1)
+
+RSB 103.1
+* Tableaux des modifications à la fin du document
+95-119
+
+923.111.1
+
+2
+
+Tableau des modifications par date de décision
+Décision
+22.09.1995
+31.08.1999
+03.07.2002
+21.10.2003
+08.06.2005
+20.10.2006
+14.10.2008
+27.08.2009
+22.10.2014
+
+Entrée en
+vigueur
+01.01.1996
+01.01.2000
+01.01.2003
+01.01.2004
+01.01.2006
+01.01.2007
+01.01.2009
+01.11.2009
+01.01.2015
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+Préambule
+Préambule
+Préambule
+Préambule
+Préambule
+Préambule
+Préambule
+Préambule
+
+première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+95-119
+99-82
+02-60
+03-93
+05-70
+06-112
+08-113
+09-94
+14-86 |15-14
+
+3
+
+923.111.1
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+Préambule
+Préambule
+Préambule
+Préambule
+Préambule
+Préambule
+Préambule
+Préambule
+
+22.09.1995
+31.08.1999
+03.07.2002
+21.10.2003
+08.06.2005
+20.10.2006
+14.10.2008
+27.08.2009
+22.10.2014
+
+Entrée en
+vigueur
+01.01.1996
+01.01.2000
+01.01.2003
+01.01.2004
+01.01.2006
+01.01.2007
+01.01.2009
+01.11.2009
+01.01.2015
+
+Modification
+
+Référence ROB
+
+première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+95-119
+99-82
+02-60
+03-93
+05-70
+06-112
+08-113
+09-94
+14-86 |15-14
