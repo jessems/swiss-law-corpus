@@ -3,593 +3,1396 @@ jurisdiction: "BE"
 number: "860.611.1"
 title: "Direktionsverordnung über die Bemessung der Sozialhilfeleistungen für Personen des Asylbereichs"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/132630/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/132646/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23626"
 format: "pdf"
 ---
 
+1
+
 860.611.1
-29 avril 2010
 
 Ordonnance de Direction
-sur le calcul de l'aide sociale pour les personnes relevant du domaine
-de l'asile
+sur le calcul de l'aide sociale pour les personnes relevant du domaine de
+l'asile
+du 29.04.2010 (état au 01.01.2015)
+
 La Direction de la police et des affaires militaires du canton de Berne,
-vu l'article 5 de la loi du 20 janvier 2009 portant introduction de la loi fédérale sur l'asile et de la loi fédérale
-sur les étrangers (LiLFAE) [RSB 122.20] et l'article 10 de l'ordonnance du 14 octobre 2009 portant
-introduction de la loi fédérale sur l'asile et de la loi fédérale sur les étrangers (OiLFAE) [RSB 122.201],
+vu l’article 5 de la loi du 20 janvier 2009 portant introduction de la loi fédérale
+sur l’asile et de la loi fédérale sur les étrangers (LiLFAE) 1) et l’article 10 de
+l’ordonnance du 14 octobre 2009 portant introduction de la loi fédérale sur
+l’asile et de la loi fédérale sur les étrangers (OiLFAE)2),
 arrête:
-1. Généralités
+
+1 Généralités
 Art. 1
 Objet
-La présente ordonnance de Direction règle le calcul des prestations d'aide sociale allouées aux
-personnes relevant du domaine de l'asile.
+1
+La présente ordonnance de Direction règle le calcul des prestations d’aide
+sociale allouées aux personnes relevant du domaine de l’asile.
 Art. 2
 Prestations visées
-1 Seules les prestations d'aide sociale entrant dans la catégorie des prestations d'assistance prévues par
+1
+Seules les prestations d’aide sociale entrant dans la catégorie des prestations
+d’assistance prévues par la loi fédérale du 24 juin 1977 sur la compétence en
+matière d’assistance des personnes dans le besoin (LF en matière
+d’assistance, LAS)3) sont allouées.
+2
 
-la loi fédérale du 24 juin 1977 sur la compétence en matière d'assistance des personnes dans le besoin
-(LF en matière d'assistance, LAS) [RS 851.1] sont allouées.
-2 En particulier, aucune aide sociale n'est allouée pour le règlement de dettes.
-3 Aucune prestation n'est servie avec effet rétroactif.
+En particulier, aucune aide sociale n’est allouée pour le règlement de dettes.
 
-Art. 3
-Durée de la prise en charge
-Le Service des migrations du canton de Berne prend en charge les coûts de l'aide sociale jusqu'au jour où
-la personne concernée a droit à une autorisation de séjour relevant du droit des étrangers.
-Art. 4
-Subsidiarité
-Les personnes relevant du domaine de l'asile ne reçoivent des prestations d'aide sociale que lorsqu'elles
-ne peuvent subvenir elles-mêmes à leur entretien et qu'une aide de tiers n'est pas possible ou ne peut être
-fournie suffisamment tôt.
-Art. 5
-Octroi de l'aide
-1 L'aide sociale est octroyée sur demande.
-2 L'octroi de l'aide sociale peut aussi être assorti de conditions et charges et soumis à des directives, dans
+3
 
-la mesure où elles permettent d'éviter, de supprimer ou d'atténuer le dénuement.
-Art. 6
-Devoirs
-1 Les personnes relevant du domaine de l'asile sollicitant l'aide sociale individuelle doivent donner aux
+Aucune prestation n’est servie avec effet rétroactif.
 
-organisations partenaires en matière d'asile (OPASI) les informations requises sur leur situation
-personnelle et économique et leur communiquer spontanément tout changement.
-2 Elles sont tenues
+Art. 3 *
+Durée de la prise en charge de l'aide sociale
+1
+L'Office de la population et des migrations (OPM) prend en charge les coûts
+de l'aide sociale pour les personnes nécessiteuses relevant du domaine de
+l'asile; la prise en charge commence dès leur assignation, ou, pour les
+nouveau-nés de ces personnes, dès la naissance.
+
+1)
+
+RSB 122.20
+RSB 122.201
+3)
+RS 851.1
+* Tableaux des modifications à la fin du document
+10-40
+2)
+
+860.611.1
+2
 
 a
-
-de respecter les directives des OPASI,
-
 b
-
-de veiller à éviter, supprimer ou atténuer le dénuement,
-
 c
-
-d'accepter un travail convenable, soit adapté à leur âge, leur état de santé, leur situation
-personnelle et leurs aptitudes.
-
-Art. 7
-Remboursement
-Les personnes ayant indûment bénéficié des prestations d'aide sociale sont tenues de les rembourser. Le
-remboursement peut se faire par réduction ou suspension de l'aide sociale.
-Art. 8
-Communication des données
-Les OPASI sont tenues de transmettre au Service des migrations les données et informations dont il a
-besoin pour accomplir ses tâches. En particulier, elles doivent annoncer de leur propre chef les personnes
-soupçonnées d'avoir bénéficié de prestations sociales de manière illicite.
-2. Calcul des coûts
-2.1 Frais d'assistance
-Art. 9
-Principe
-1 Le canton indemnise les OPASI sous forme de forfaits pour les frais d'assistance des personnes
-
-relevant du droit d'asile.
-2 Le montant du forfait est fixé dans les contrats de prestations.
-3 Le forfait couvre tous les frais de la vie courante, dans la mesure où une autre indemnisation n'est pas
-
-prévue.
-Art. 10
-Types de forfaits
-1 L'assistance se fait selon trois types de forfaits:
-
-a
-
-forfait ordinaire,
-
-b
-
-forfait «plus»: augmentation qui récompense des prestations particulières,
-
-c
-
-forfait minimum: rétrogradation qui sanctionne le comportement ou répond à des motifs relevant
-de la procédure.
-
-2 Les personnes relevant du droit d'asile qu'il faut assister reçoivent des versements par jour et par
-
-personne selon les annexes 1 et 2.
-3 Le montant de l'assistance ne doit pas être inférieur au forfait minimum. L'article 6 LiLFAE est réservé.
-
-Art. 11
-Exécution des peines et mesures
-Le canton ne verse pas de forfait d'assistance pendant l'exécution des peines et mesures, la détention
-avant jugement ou la détention administrative.
-Art. 12
-Séjour hospitalier
-En cas de séjour à l'hôpital ou en clinique ou de privation de liberté à des fins d'assistance, le forfait
-d'assistance n'est pas versé au-delà du 30e jour.
-Art. 13
-Hébergement dans la famille
-En cas d'hébergement dans la famille, le canton ne verse le forfait d'assistance qu'en l'absence d'une
-obligation d'entretien relevant du droit de la famille.
-
-2.2 Frais d'hébergement
-Art. 14
-Principe
-1 Le canton indemnise les OPASI pour leurs frais d'hébergement de personnes relevant du droit d'asile.
-2 Le montant du forfait d'hébergement est fixé dans les contrats de prestations.
-
-Art. 15
-Forfait d'hébergement
-1 Le forfait d'hébergement se compose d'un forfait pour le loyer et d'un forfait pour les autres frais.
-2 Le forfait pour le loyer comprend
-
-a
-
-le coût du loyer,
-
-b
-
-un supplément couvrant le risque de vacance.
-
-3 Le forfait pour les autres frais comprend
-
-a
-
-les frais de chauffage et les charges relevant du droit de bail et les autres frais accessoires,
-
-b
-
-les dépenses pour l'entretien ordinaire et extraordinaire du bâtiment,
-
-c
-
-les frais de remise en état après la fin de la location,
-
 d
-
-les dépenses pour les travaux d'adaptation du bâtiment,
-
 e
-
-les dépenses pour l'équipement initial du logement ainsi que pour son entretien et son
-remplacement,
 
 f
 
-tous les autres frais liés au bâtiment et à l'équipement résultant de la location et de l'utilisation
-des locaux.
-
-Art. 16
-Formes d'hébergement particulières
-1 Une demande de garantie de prise en charge des frais devra être adressée au canton pour le
-
-financement de mesures particulières prises pour l'hébergement qui sont indiquées pour des raisons
-médicales ou tutélaires.
-2 L'octroi de la garantie n'est possible que si une indication impérative d'ordre médical ou tutélaire est
-
-donnée et prouvée.
-3 L'octroi de la garantie n'est en principe possible que si le placement se fait dans une institution qui est
-
-reconnue et subventionnée par le canton.
-Art. 17
-Exécution des peines et mesures
-Le canton ne verse pas de forfait d'hébergement pendant l'exécution des peines et mesures, la détention
-avant jugement ou la détention administrative.
-Art. 18
-Séjour hospitalier
-En cas de séjour à l'hôpital ou en clinique ou de privation de liberté à des fins d'assistance, le forfait
-d'hébergement n'est pas versé au-delà du 30e jour.
-Art. 19
-Hébergement dans la parenté
-En cas d'hébergement dans la parenté, le canton ne verse aucun forfait d'hébergement. Des exceptions
-motivées sont réservées, dans la mesure où l'OPASI peut attester de ses frais et qu'il n'existe pas
-d'obligation d'entretien relevant du droit de la famille.
-2.3 Frais médicaux
-
-Art. 20
-Assurance-maladie
-1 Chaque personne relevant du domaine de l'asile est assurée par le Service des migrations pour
-
-l'assurance obligatoire de soins aussi longtemps qu'elle bénéficie de l'aide sociale.
-2 Lorsque les personnes deviennent financièrement autonomes ou qu'un autre service leur verse l'aide
-
-sociale, les délais habituels de résiliation de l'assurance-maladie s'appliquent conformément à la loi
-fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) [RS 832.10]. Le Service des migrations prend
-en charge les coûts au plus tard jusqu'à la fin du mois concerné.
-Art. 21
-Soins médicaux spéciaux
-Dans la mesure où des assureurs ou d'autres institutions n'ont pas l'obligation d'assumer ce genre de
-frais, le canton rembourse les frais effectifs uniquement pour
-a
-
-les prestations médicalement indispensables,
-
-b
-
-l'enseignement spécialisé pour mineurs qui, du fait de leur invalidité, ne peuvent suivre l'école
-obligatoire,
-
-c
-
-l'encadrement de mineurs impotents (de manière similaire à l'allocation pour impotent), et
-
-d
-
-les soins dentaires nécessaires et les honoraires des médecins-dentistes-conseils.
-
-Art. 22
-Frais non pris en charge
-Le canton ne prend pas en charge
-a
-
-les soins qui ne font pas partie des prestations de base des assurances sociales, notamment les
-médicaments non remboursés et les moyens auxiliaires non prescrits par un médecin,
-
-b
-
-les prestations d'un fournisseur qui n'est pas reconnu par les assurances sociales,
-
-c
-
-les dépenses issues des différences de tarif à la suite d'un traitement hors du canton
-conformément à l'article 41, alinéa 3 LAMal,
-
-d
-
-les traitements qui ne respectent pas les prescriptions prévues par le système du médecin de
-premier recours.
-
-Art. 23
-Soins dentaires
-1 Le canton prend en charge les frais des soins dentaires nécessaires qui ne sont pas couverts par
-
-l'assurance obligatoire des soins ou par d'autres assureurs.
-2 Les frais relatifs aux soins dentaires ne sont financés qu'à la condition que le traitement soit simple,
-
-efficient et approprié.
-3 Si les frais dépassent le montant de 500 francs par an, une demande de garantie de prise en charge doit
-
-être adressée au préalable au canton.
-3. Décompte et surveillance financière
-Art. 24
-Décompte
-Le décompte entre canton et OPASI s'effectue chaque trimestre.
-Art. 25
-Révision
-Le canton peut soumettre en tout temps les décomptes contrôlés sur le plan matériel à une révision, sous
-réserve du délai de prescription prévu par la loi du 16 septembre 1992 sur les subventions cantonales
-(LCSu) [RSB 641.1].
-Art. 26
-
-Obligation de renseigner
-Quiconque reçoit une aide du canton doit, lors de contrôles effectués dans le cadre de la surveillance
-financière, présenter sur demande les dossiers et pièces comptables requis pour l'examen, donner les
-renseignements nécessaires et permettre l'accès aux locaux.
-Art. 27
-Obligation de rembourser
-1 Pour le remboursement faisant suite au contrôle matériel et à la révision, le deux parties s'efforceront de
-
-trouver un arrangement.
-2 Si aucune solution à l'amiable n'est trouvée, les prétentions de remboursement sont constatées par une
-
-décision formelle après octroi du droit d'être entendu. Dès l'entrée en force de la décision, la somme à
-rembourser est compensée avec l'avoir actuel ou futur de l'OPASI.
-Art. 28
-Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er juillet 2010.
-Berne, le 29 avril 2010
-Le directeur de la police
-et des affaires militaires: Käser
-Annexe 1
-relatif à l'article 10, alinéa 2
-Les personnes séjournant dans les centres de transit reçoivent des versements selon le tarif ci-dessous.
-Taille du ménage en
-personnes
-
-Forfait ordinaire par
-ménage en CHF
-
-Forfait ordinaire par
-personne en CHF
-
-Forfait minimal par
-personne en CHF
-
-1
-
-9.50
-
-9.50
-
-8.00
+g
 
 2
 
-18.00
+La prise en charge continue jusqu'au jour où
+le délai de départ prononcé par une décision de renvoi entrée en force
+arrive à échéance;
+la personne quitte définitivement la Suisse ou part sans annoncer son
+départ aux autorités compétentes;
+l'admission provisoire prend fin ou la décision de lever cette mesure entre
+en force, mais au plus tard sept ans après l'entrée de la personne en
+Suisse;
+la personne obtient le statut de réfugiée, mais qu'elle n'est toutefois
+admise que provisoirement sans bénéficier de l'asile;
+la protection temporaire prend fin ou la décision de lever cette mesure
+entre en force, mais au plus tard jusqu'au moment où une autorisation de
+séjour doit être délivrée conformément à l'article 74, alinéa 2 de la loi
+fédérale du 26 juin 1998 sur l'asile (LAsi)1);
+la personne concernée reçoit une autorisation de séjour relevant du droit
+des étrangers ou un tel droit naît conformément aux articles 42, alinéa 1,
+ou 43, alinéa 1 ou 3 de la loi fédérale du 16 décembre 2005 sur les
+étrangers (LEtr)2), à l'article 60 LAsi ou à l'Accord du 21 juin 1999 entre la
+Confédération suisse, d'une part, et la Communauté européenne et ses
+États membres, d'autre part, sur la libre circulation des personnes 3), ou
+la personne concernée décède.
 
-9.00
+Art. 3a *
+Durée de la prise en charge de l'aide d'urgence
+1
+L'OPM prend en charge les coûts de l'aide d'urgence pour les personnes
+nécessiteuses à compter du jour où la demande relative à l'aide d'urgence a
+été acceptée, ou, pour les nouveaunés de personnes assignées, à compter de
+la naissance.
+2
 
-7.50
+a
+b
+c
+
+1)
+2)
+3)
+
+La prise en charge continue jusqu'au jour où
+la personne quitte définitivement la Suisse ou part sans annoncer son
+départ aux autorités compétentes;
+la personne est arrêtée par la police en vue de l'exécution du renvoi;
+la personne reçoit une autorisation de séjour relevant du droit des
+étrangers ou un tel droit naît conformément aux articles 42, alinéa 1 ou
+43, alinéa 1 ou 3 LEtr ou à l'Accord du 21 juin 1999 entre la Confédération
+suisse, d'une part, et la Communauté européenne et ses États membres,
+d'autre part, sur la libre circulation des personnes, ou
+RS 142.31
+RS 142.20
+RS 0.142.112.681
 
 3
 
-25.50
+860.611.1
 
-8.50
+d
 
-7.00
+la personne concernée décède.
+
+Art. 4
+Subsidiarité
+1
+Les personnes relevant du domaine de l’asile ne reçoivent des prestations
+d’aide sociale que lorsqu’elles ne peuvent subvenir elles-mêmes à leur
+entretien et qu’une aide de tiers n’est pas possible ou ne peut être fournie
+suffisamment tôt.
+Art. 5
+Octroi de l’aide
+1
+L’aide sociale est octroyée sur demande.
+2
+
+L’octroi de l’aide sociale peut aussi être assorti de conditions et charges et
+soumis à des directives, dans la mesure où elles permettent d’éviter, de
+supprimer ou d’atténuer le dénuement.
+Art. 6
+Devoirs
+1
+Les personnes relevant du domaine de l’asile sollicitant l’aide sociale
+individuelle doivent donner aux services d'aide sociale en matière d'asile les
+informations requises sur leur situation personnelle et économique et leur
+communiquer spontanément tout changement. *
+2
+
+Elles sont tenues
+
+a*
+b
+c
+
+de respecter les directives des services d'aide sociale en matière d'asile,
+de veiller à éviter, supprimer ou atténuer le dénuement,
+d’accepter un travail convenable, soit adapté à leur âge, leur état de
+santé, leur situation personnelle et leurs aptitudes.
+
+Art. 7
+Remboursement
+1
+Les personnes ayant indûment bénéficié des prestations d’aide sociale sont
+tenues de les rembourser. Le remboursement peut se faire par réduction ou
+suspension de l’aide sociale.
+Art. 8 *
+Communication des données
+1
+Les services d'aide sociale en matière d'asile sont tenus de transmettre à
+l'OPM les données et informations dont il a besoin pour accomplir ses tâches.
+En particulier, ils doivent annoncer de leur propre chef les personnes
+soupçonnées d'avoir bénéficié de prestations sociales de manière illicite.
+
+860.611.1
 
 4
 
-32.00
+2 Calcul des coûts
+2.1 … *
+Art. 9 *
+Forfait global d'aide sociale
+1
+L'OPM verse aux services d'aide sociale en matière d'asile sous contrat un
+forfait global d'aide sociale par jour et par personne concernée. Le montant du
+forfait global peut diverger selon que cette dernière réside dans une structure
+d'hébergement collectif (première phase) ou dans un appartement privé
+(seconde phase).
+2
 
-8.00
+Le forfait global est fixé d'après le montant du forfait global versé par la
+Confédération au canton de Berne en vertu des articles 20 à 23 de
+l'ordonnance 2 du 11 août 1999 sur l'asile relative au financement (ordonnance
+2 sur l'asile, OA 2)1).
+3
 
-6.50
+Pour le calcul du forfait global, le montant mensuel versé par la Confédération
+est converti en un montant journalier. Celui-ci se compose de la somme des
+parts prévues par le forfait global fédéral pour les dépenses liées au loyer, à
+l'aide sociale et à l'encadrement.
+4
+
+Si l'OPM prend en charge le loyer, la part correspondante est déduite du
+forfait global prévu à l'alinéa 3.
+5
+
+Lors du calcul du forfait global versé aux services d'aide sociale en matière
+d'asile, l'OPM peut diverger comme suit du montant des parts attribuées par la
+Confédération au canton:
+a
+
+Le forfait global pour les personnes en première phase peut être majoré
+de 20 pour cent au maximum.
+b
+Le forfait global pour les personnes en seconde phase peut être réduit de
+20 pour cent au maximum et modulé en fonction de la commune de
+séjour de la personne concernée.
+6
+Le forfait global permet aux services d'aide sociale en matière d'asile de
+couvrir l'ensemble des dépenses calculées au plus juste, si aucune autre
+indemnisation n'est prévue.
+Art. 9a *
+Forfait global d'aide d'urgence
+1
+L'OPM verse aux services d'aide sociale en matière d'asile un forfait global
+d'aide d'urgence par jour et par personne concernée.
+
+1)
+
+RS 142.312
 
 5
 
-38.50
+860.611.1
 
-7.70
+2
 
-6.20
+La composition du forfait global d'aide d'urgence est analogue à celle du
+forfait global visé à l'article 9, alinéas 3 et 4; la part relative à l'aide sociale est
+toutefois dans tous les cas soumise au taux minimal selon l'annexe 1.
+Art. 9b *
+Adaptation du forfait global
+1
+À l'issue de la publication annuelle de l'adaptation des taux forfaitaires par
+l'Office fédéral des migrations, l'OPM informe immédiatement par écrit les
+services d'aide sociale en matière d'asile quant au montant des forfaits
+globaux.
+2
+
+En cas de variation des forfaits fédéraux, l'OPM informe les services d'aide
+sociale en matière d'asile du nouveau montant des forfaits prévus aux articles
+9 et 9a après la publication de l'acte législatif correspondant par la
+Confédération.
+Art. 10 *
+Utilisation du forfait global
+1
+Conformément aux dispositions figurant aux annexes 1 et 2, les services
+d'aide sociale en matière d'asile versent à chaque personne concernée la part
+du forfait fédéral prévue pour l'aide sociale sous forme d'un montant quotidien
+en espèces.
+2
+
+Le montant visé à l'alinéa 1 a trois niveaux:
+
+a
+b
+c
+
+ordinaire: cas normal;
+majoré: des prestations particulières sont récompensées;
+diminué: rétrogradation qui sanctionne le comportement ou répond à des
+motifs relevant de la procédure.
+3
+Les personnes ayant droit à l'aide d'urgence en vertu de l'article 82 LAsi
+peuvent uniquement bénéficier du forfait diminué selon l'alinéa 2, lettre c.
+4
+
+Le montant prévu aux alinéas 1 et 2 sert à couvrir l'ensemble des dépenses
+des personnes concernées en matière de nourriture, de vêtements et de
+produits d'hygiène.
+5
+
+Avec la différence entre la part du forfait global fédéral prévue pour l'aide
+sociale et le versement en espèces selon l'alinéa 1, les services d'aide sociale
+en matière d'asile financent des prestations selon les circonstances pour
+l'ensemble des personnes relevant du droit de l'asile qui leur sont attribuées.
+6
+
+Le montant prévu à l'alinéa 1 ne doit pas être inférieur au forfait diminué, sous
+réserve de l'article 6 LiLFAE.
+7
+
+Les services d'aide sociale en matière d'asile disposent librement du solde du
+forfait global pour remplir leurs tâches contractuelles.
+
+860.611.1
 
 6
 
-44.40
+Art. 11 *
+Privation de liberté
+1
+Le forfait global n'est pas versé pendant l'exécution d'une peine privative de
+liberté.
+Art. 12 *
+Séjour hospitalier
+1
+Le forfait global est versé en cas de séjour à l'hôpital ou en clinique.
+Art. 13 *
+Hébergement chez des tiers
+1
+L'OPM édicte des directives pour les personnes hébergées chez des tiers et
+non dans les structures d'accueil ordinaires.
 
-7.40
+2.2 … *
+Art. 14 *
 
-5.90
+…
+
+Art. 15 *
+Loyer
+1
+La montant du forfait global destiné à couvrir le loyer conformément à l'article
+9, alinéa 3 se compose d'une part pour le loyer proprement dit et d'une part
+pour les autres frais.
+2
+
+La part pour le loyer proprement dit comprend un supplément couvrant le
+risque de vacance.
+3
+
+a
+b
+c
+d
+e
+f
+
+La part pour les autres frais comprend
+les frais de chauffage et les charges relevant du droit de bail et les autres
+frais accessoires,
+les dépenses pour l'entretien ordinaire et extraordinaire du bâtiment,
+les frais de remise en état après la fin de la location,
+les dépenses pour les travaux d'adaptation du bâtiment,
+les dépenses pour l'équipement initial du logement ainsi que pour son
+entretien et son remplacement,
+tous les autres frais liés au bâtiment et à l'équipement résultant de la
+location et de l'utilisation des locaux.
+
+Art. 16 *
+
+Formes d'hébergement et mesures particulières relevant du
+domaine de l'asile
+1
+Les services d'aide sociale en matière d'asile peuvent adresser au préalable
+une demande de garantie de prise en charge des frais à l'OPM si, pour des
+raisons médicales ou de protection volontaire de l'enfant et de l'adulte, un
+hébergement en dehors des structures d'accueil ordinaires ou une mesure
+particulière accompagnant l'hébergement au sein de ces structures s'impose.
 
 7
 
-49.70
+860.611.1
 
-7.10
+2
 
-5.60
+L'OPM n'octroie la garantie de prise en charge qu'en cas de nécessité
+attestée et si les coûts relatifs à l'hébergement en dehors des structures
+d'accueil ordinaires sont inférieurs à 250 francs par personne et par jour.
+3
+
+L'hébergement en dehors des structures d'accueil ordinaires a lieu en règle
+générale dans des institutions soumises à l'autorisation et à la surveillance du
+canton.
+Art. 17 *
+
+…
+
+Art. 18 *
+
+…
+
+Art. 19 *
+
+…
+
+2.3 … *
+Art. 20
+Assurance-maladie
+1
+Chaque personne relevant du domaine de l'asile est assurée par l'OPM pour
+l'assurance obligatoire de soins. *
+2
+
+Lorsque les personnes deviennent financièrement autonomes ou qu’un autre
+service leur verse l’aide sociale, les délais habituels de résiliation de
+l’assurance-maladie s’appliquent conformément à la loi fédérale du 18 mars
+1994 sur l’assurance-maladie (LAMal)1). L'OPM prend en charge les coûts au
+plus tard jusqu’à la fin du mois concerné. *
+Art. 21
+Soins médicaux spéciaux
+1
+Dans la mesure où des assureurs ou d’autres institutions n’ont pas l’obligation
+d’assumer ce genre de frais, l'OPM rembourse les frais effectifs uniquement
+pour *
+a
+b
+c
+d
+
+1)
+
+les prestations médicalement indispensables,
+l’enseignement spécialisé pour mineurs qui, du fait de leur invalidité, ne
+peuvent suivre l’école obligatoire,
+l’encadrement de mineurs impotents (de manière similaire à l’allocation
+pour impotent), et
+les soins dentaires nécessaires et les honoraires des médecins-dentistesconseils.
+
+RS 832.10
+
+860.611.1
 
 8
 
-54.40
+Art. 22
+Frais non pris en charge
+1
+L'OPM ne prend pas en charge *
+a*
 
-6.80
+b
+c
+d*
 
-5.30
+les soins qui ne font pas partie des prestations de base des assurances
+sociales, notamment les moyens et appareils qui ne sont pas mentionnés
+dans l'annexe 2 (Liste des moyens et appareils, LiMA) de l'ordonnance du
+DFI du 29 septembre 1995 sur les prestations dans l'assurance
+obligatoire des soins en cas de maladie (ordonnance sur les prestations
+de l'assurance des soins, OPAS)1); sur demande de garantie de prise en
+charge des frais, l'OPM peut toutefois déroger à ce principe et, à titre
+d'exception, prendre en charge les coûts à partir d'un montant de 500
+francs afin d'éviter des cas de rigueur;
+les prestations d'un fournisseur qui n'est pas reconnu par les assurances
+sociales,
+les dépenses issues des différences de tarif à la suite d'un traitement hors
+du canton conformément à l'article 41, alinéa 3 LAMal,
+les traitements qui ont été effectués sans décision de transfert par un
+médecin de premier recours; l'OPM définit par voie de directive les
+exceptions à ce principe.
+
+Art. 23
+Soins dentaires
+1
+L'OPM prend en charge les frais des soins dentaires nécessaires qui ne sont
+pas couverts par l’assurance obligatoire des soins ou par d’autres assureurs. *
+2
+
+Les frais relatifs aux soins dentaires ne sont financés qu’à la condition que le
+traitement soit simple, efficient et approprié.
+3
+
+Si les frais dépassent le montant de 500 francs par an, une demande de
+garantie de prise en charge doit être adressée au préalable à l'OPM. *
+
+3 Décompte et surveillance financière
+Art. 24 *
+Décompte
+1
+Le décompte entre l'OPM et les services d'aide sociale en matière d'asile
+s'effectue une fois par année.
+
+1)
+
+RS 832.112.31
 
 9
 
-59.40
+860.611.1
 
-6.60
+Art. 25
+Révision
+1
+L'OPM peut soumettre en tout temps les décomptes contrôlés sur le plan
+matériel à une révision, sous réserve du délai de prescription prévu par la loi
+du 16 septembre 1992 sur les subventions cantonales (LCSu) 2). *
+Art. 26
+Obligation de renseigner
+1
+Quiconque reçoit une aide du canton doit, lors de contrôles effectués dans le
+cadre de la surveillance financière, présenter sur demande les dossiers et
+pièces comptables requis pour l’examen, donner les renseignements
+nécessaires et permettre l’accès aux locaux.
+Art. 27
+Obligation de rembourser
+1
+Pour le remboursement faisant suite au contrôle matériel et à la révision, le
+deux parties s’efforceront de trouver un arrangement.
+2
 
-5.10
+Si aucune solution à l’amiable n’est trouvée, les prétentions de
+remboursement sont constatées par une décision formelle après octroi du droit
+d’être entendu. Dès l’entrée en force de la décision, la somme à rembourser
+est compensée avec l’avoir actuel ou futur du service d'aide sociale en matière
+d'asile. *
+Art. 28
+Entrée en vigueur
+1
+La présente ordonnance entre en vigueur le 1er juillet 2010.
 
-10
-
-64.00
-
-6.40
-
-4.90
-
-11
-
-70.40
-
-6.40
-
-4.90
-
-12
-
-76.80
-
-6.40
-
-4.90
-
-13
-
-83.20
-
-6.40
-
-4.90
-
-Le forfait «plus» est remplacé par la possibilité de recevoir de l'argent de poche pour un travail quotidien
-fourni au bénéfice du centre.
-Annexe 2
-relatif à l'article 10, alinéa 2
-Les personnes hébergées dans les communes et encadrées par les OPASI reçoivent des versements
-selon le tarif ci-dessous.
+A1 Annexe 1: relative aux articles 9a, alinéa 2 et 10, alinéa 1 *
+Art. A1-1 *
+1
+Les personnes en première phase reçoivent des versements selon le tarif cidessous:
 Taille du
-ménage en
-personnes
+ménage
+(personnes
+)
 
-Forfait ordinaire Forfait ordinaire Forfait «plus» Forfait «plus»
-par ménage en par personne
-par ménage en par personne
-CHF
-en CHF
-CHF
-en CHF
+Forfait
+diminué
+par
+personne
+(CHF)
 
-Forfait minimal
-par personne
-en CHF
+Forfait
+diminué
+par
+ménage
+(CHF)
+
+Forfait
+ordinaire
+par
+personne
+(CHF)
+
+Forfait
+ordinaire
+par
+ménage
+(CHF)
+
+Forfait
+majoré par
+personne
+(CHF)
+
+Forfait
+majoré par
+ménage
+(CHF)
 
 1
 
-12.50
-
-8.50
-
-12.50
-
-13.50
-
-13.50
-
-2
-
-23.00
-
-11.50
-
-25.00
-
-12.50
-
-8.50
-
-3
-
-31.50
-
-10.50
-
-34.50
-
-11.50
-
-8.50
-
-4
-
-38.00
-
-9.50
-
-42.00
-
-10.50
+8.00
 
 8.00
 
-5
-
-45.00
-
-9.00
-
-50.00
-
-10.00
-
-7.50
-
-6
-
-51.00
-
-8.50
-
-57.00
+9.50
 
 9.50
 
+10.50
+
+10.50
+
+2
+
+7.50
+
+15.00
+
+9.00
+
+18.00
+
+10.00
+
+20.00
+
+2)
+
+RSB 641.1
+
+860.611.1
+
+10
+
+Taille du
+ménage
+(personnes
+)
+
+Forfait
+diminué
+par
+personne
+(CHF)
+
+Forfait
+diminué
+par
+ménage
+(CHF)
+
+Forfait
+ordinaire
+par
+personne
+(CHF)
+
+Forfait
+ordinaire
+par
+ménage
+(CHF)
+
+Forfait
+majoré par
+personne
+(CHF)
+
+Forfait
+majoré par
+ménage
+(CHF)
+
+3
+
 7.00
 
+21.00
+
+8.50
+
+25.50
+
+9.50
+
+28.50
+
+4
+
+6.50
+
+26.00
+
+8.00
+
+32.00
+
+9.00
+
+36.00
+
+5
+
+6.00
+
+30.00
+
+7.50
+
+37.50
+
+8.50
+
+42.50
+
+6
+
+6.00
+
+36.00
+
+7.50
+
+45.00
+
+8.50
+
+51.00
+
 7
+
+5.50
+
+38.50
+
+7.00
+
+49.00
+
+8.00
+
+56.00
+
+8
+
+5.50
+
+44.00
+
+7.00
 
 56.00
 
 8.00
 
-63.00
-
-9.00
-
-6.50
-
-8
-
-60.00
-
-7.50
-
-68.00
-
-8.50
-
-6.50
+64.00
 
 9
 
-67.50
+5.00
+
+45.00
+
+6.50
+
+58.50
 
 7.50
 
-76.50
-
-8.50
-
-6.50
+67.50
 
 10
 
-75.00
+5.00
+
+50.00
+
+6.50
+
+65.00
 
 7.50
 
-85.00
+75.00
+
+A2 Annexe 2: relative à l'article 10, alinéa 1 *
+Art. A2-1 *
+1
+Les personnes en seconde phase et encadrées par les services d'aide
+sociale en matière d'asile reçoivent des versements selon le tarif cidessous.
+Taille du
+ménage
+(personnes
+)
+
+Forfait
+diminué
+par
+personne
+(CHF)
+
+Forfait
+diminué
+par
+ménage
+(CHF)
+
+Forfait
+ordinaire
+par
+personne
+(CHF)
+
+Forfait
+ordinaire
+par
+ménage
+(CHF)
+
+Forfait
+majoré par
+personne
+(CHF)
+
+Forfait
+majoré par
+ménage
+(CHF)
+
+1
 
 8.50
 
-6.50
+8.50
+
+12.50
+
+12.50
+
+13.50
+
+13.50
+
+2
+
+8.50
+
+17.00
+
+11.50
+
+23.00
+
+12.50
+
+25.00
+
+3
+
+8.50
+
+25.50
+
+10.50
+
+31.50
+
+11.50
+
+34.50
+
+4
+
+8.00
+
+32.00
+
+9.50
+
+38.00
+
+10.50
+
+42.00
+
+5
+
+7.50
+
+37.50
+
+9.00
+
+45.00
+
+10.00
+
+50.00
+
+6
+
+7.00
+
+42.00
+
+8.50
+
+51.00
+
+9.50
+
+57.00
 
 11
 
-82.50
+860.611.1
+
+Taille du
+ménage
+(personnes
+)
+
+Forfait
+diminué
+par
+personne
+(CHF)
+
+Forfait
+diminué
+par
+ménage
+(CHF)
+
+Forfait
+ordinaire
+par
+personne
+(CHF)
+
+Forfait
+ordinaire
+par
+ménage
+(CHF)
+
+Forfait
+majoré par
+personne
+(CHF)
+
+Forfait
+majoré par
+ménage
+(CHF)
+
+7
+
+6.50
+
+45.50
+
+8.00
+
+56.00
+
+9.00
+
+63.00
+
+8
+
+6.50
+
+52.00
 
 7.50
 
-93.50
+60.00
 
 8.50
 
+68.00
+
+9
+
 6.50
+
+58.50
+
+7.50
+
+67.50
+
+8.50
+
+76.50
+
+10
+
+6.50
+
+65.00
+
+7.50
+
+75.00
+
+8.50
+
+85.00
+
+Berne, le 29 avril 2010
+
+Le directeur de la police et des affaires
+militaires: Käser
+
+860.611.1
 
 12
 
-90.00
+Tableau des modifications par date de décision
+Décision
+29.04.2010
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
 
-7.50
+Entrée en
+vigueur
+01.07.2010
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
-102.00
+Elément
 
-8.50
+Modification
 
-6.50
+Référence ROB
+
+Texte législatif
+Art. 3
+Art. 3a
+Art. 6 al. 1
+Art. 6 al. 2, a
+Art. 8
+Titre 2.1
+Art. 9
+Art. 9a
+Art. 9b
+Art. 10
+Art. 11
+Art. 12
+Art. 13
+Titre 2.2
+Art. 14
+Art. 15
+Art. 16
+Art. 17
+Art. 18
+Art. 19
+Titre 2.3
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 21 al. 1
+Art. 22 al. 1
+Art. 22 al. 1, a
+Art. 22 al. 1, d
+Art. 23 al. 1
+Art. 23 al. 3
+Art. 24
+Art. 25 al. 1
+Art. 27 al. 2
+Titre A1
+Art. A1-1
+Titre A2
+Art. A2-1
+
+première version
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+10-40
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
 
 13
 
-97.50
+860.611.1
 
-7.50
+Tableau des modifications par disposition
+Elément
 
-110.50
+Décision
 
-8.50
+Texte législatif
+Art. 3
+Art. 3a
+Art. 6 al. 1
+Art. 6 al. 2, a
+Art. 8
+Titre 2.1
+Art. 9
+Art. 9a
+Art. 9b
+Art. 10
+Art. 11
+Art. 12
+Art. 13
+Titre 2.2
+Art. 14
+Art. 15
+Art. 16
+Art. 17
+Art. 18
+Art. 19
+Titre 2.3
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 21 al. 1
+Art. 22 al. 1
+Art. 22 al. 1, a
+Art. 22 al. 1, d
+Art. 23 al. 1
+Art. 23 al. 3
+Art. 24
+Art. 25 al. 1
+Art. 27 al. 2
+Titre A1
+Art. A1-1
+Titre A2
+Art. A2-1
 
-6.50
+29.04.2010
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
 
-Appendice
-29.4.2010 OD
-ROB 10–40; en vigueur dès le 1. 7. 2010
+Entrée en
+vigueur
+01.07.2010
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Modification
+
+Référence ROB
+
+première version
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+10-40
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
