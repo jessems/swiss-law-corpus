@@ -4,8 +4,8 @@ sr: "941.216"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/163"
 title: "Verordnung des EJPD vom 9. März 2010 über audiometrische Messmittel (Audiometrieverordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/163/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-163-20130101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/163/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-163-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ Verordnung des EJPD
 941.216
 
 (Audiometrieverordnung)
-vom 9. März 2010 (Stand am 1. Januar 2013)
+vom 9. März 2010 (Stand am 1. Januar 2015)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 16 Absatz 2, 17 Absatz 2,
 24 Absatz 3 und 33 der Messmittelverordnung vom 15. Februar 20061
 (Messmittelverordnung),2
 verordnet:
+
 Art. 1
 
 Gegenstand
@@ -142,7 +143,7 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 ang
 Audiometrieverordnung
 
 941.216
-Anhang
+Anhang4
 (Art. 4)
 
 Anforderungen an die Eichung von Audiometern
@@ -172,12 +173,15 @@ Eichung von Audiometern
 
 2.1
 
-Es werden zwei Eichverfahren mit der Bezeichnungen «A» und «B» unterschieden (siehe Tabellen 1–4). Die Audiometer werden jährlich, alternierend
-nach Verfahren A und B geeicht. Neue Audiometer werden zuerst nach Verfahren B geeicht. Eine Eichung umfasst Messungen mit:
-– Kopfhörer und künstlichem Ohr (für die Luftleitung): Tabelle 1;
-– Knochenhörer und Mastoid (für die Knochenleitung): Tabelle 2;
-– Lautsprecher in der Kabine (für das Freifeld): Tabelle 3;
-– rein elektrischen Signalen (Linearität): Tabelle 4.
+Es werden gemäss den Tabellen 1–4 zwei Eichverfahren mit den Bezeichnungen «A» und «B» unterschieden. Bei jeder Installation, sei es erstmalig
+nach der Beschaffung oder erneut nach einer Neuinstallation wie bei einem
+Umzug, werden Audiometer nach beiden Verfahren geeicht. Danach werden
+sie jährlich, alternierend nach Verfahren A und B, beginnend mit Verfahren A, geeicht. Eine Eichung umfasst Messungen:
+– mit Kopfhörer und künstlichem Ohr für die Luftleitung: Tabelle 1;
+– mit Knochenhörer und Mastoid für die Knochenleitung: Tabelle 2;
+– mit Lautsprecher in der Kabine für das Freifeld: Tabelle 3;
+– mit rein elektrischen Signalen zur Überprüfung der Linearität:
+Tabelle 4.
 
 2.2
 
@@ -186,6 +190,11 @@ Zusätzlich sind für die Sprach-Audiometrie die folgenden Prüfungen vorzunehme
 – Kalibrierung der Pegel im Kuppler und im freien Schallfeld für alle verwendeten Tonträger; Falls nötig wird eine Liste mit Einstellwerten für
 die einzelnen Tonträger erstellt;
 – Überprüfung der Störgeräusche in der Kabine, Kontrolle der Lüftungsgeräusche;
+
+4
+
+Bereinigt gemäss Ziff. I der V des EJPD vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4549).
 
 3
 

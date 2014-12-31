@@ -4,8 +4,8 @@ sr: "941.216"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/163"
 title: "Ordinanza del DFGP del 9 marzo 2010 sugli strumenti di misurazione audiometrici (Ordinanza sull'audiometria)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/163/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-163-20130101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/163/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-163-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ sugli strumenti di misurazione audiometrici
 941.216
 
 (Ordinanza sull’audiometria)
-del 9 marzo 2010 (Stato 1° gennaio 2013)
+del 9 marzo 2010 (Stato 1° gennaio 2015)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 visti gli articoli 5 capoverso 2, 8 capoverso 2, 16 capoverso 2, 17 capoverso 2,
 24 capoverso 3 e 33 dell’ordinanza del 15 febbraio 20061 sugli strumenti
 di misurazione (ordinanza sugli strumenti di misurazione),2
 ordina:
+
 Art. 1
 
 Oggetto
@@ -137,10 +138,10 @@ presente ordinanza possono continuare a essere usati, per quanto soddisfino i re
 
 2
 
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
-Ordinanza sull’audiometria
+O sull’audiometria
 
 Art. 9
 
@@ -156,11 +157,12 @@ La presente ordinanza entra in vigore il 1° aprile 2010.
 
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato
+Allegato4
 (art. 4)
 
 Requisiti applicabili alla verificazione di audiometri e
 di cabine d’audiometria
+
 1
 
 Introduzione
@@ -187,8 +189,11 @@ Verificazione di audiometri
 2.1
 
 Si distinguono due procedimenti di verificazione denominati «A» e «B»
-(vedere tabelle 1–4). Gli audiometri sono verificati ogni anno, alternativamente secondo il procedimento A o B. I nuovi audiometri sono dapprima
-verificati secondo il procedimento B. Una verificazione comprende misurazioni con:
+(vedere tabelle 1–4). In caso di installazione gli audiometri sono verificati
+secondo i due procedimenti (la prima volta dopo l’acquisto oppure in seguito
+a una nuova installazione come ad esempio in occasione di un trasloco). In
+seguito sono verificati ogni anno, alternativamente secondo il procedimento
+A o B, iniziando dal procedimento A. Una verificazione comprende misurazioni con:
 – cuffia e orecchio artificiale (per la conduzione aerea): tabella 1;
 – auricolare per conduzione ossea e mastoide (per la conduzione ossea):
 tabella 2;
@@ -202,17 +207,24 @@ con cuffia quanto nel campo sonoro libero:
 – verifica dell’apparecchio per la riproduzione di suoni;
 – calibrazione del livello nel dispositivo d’accoppiamento e nel campo
 sonoro libero per tutti i supporti di registrazione sonora utilizzati; se
-necessario, viene allestita una lista con i valori di regolazione per i singoli supporti di registrazione sonora:
-– verifica dei rumori di disturbo nella cabina, controllo dei rumori dovuti
-alla ventilazione;
 
 4
 
+4
+
+Aggiornato dal n. I dell’O del DFGP del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4549).
+
 941.216
 
-Ordinanza sull’audiometria
+O sull’audiometria
 
+–
 2.3
+
+necessario, viene allestita una lista con i valori di regolazione per i singoli supporti di registrazione sonora:
+verifica dei rumori di disturbo nella cabina, controllo dei rumori dovuti
+alla ventilazione;
 
 Per la verificazione del segnale vocale il livello viene indicato in dB SPL.
 La misurazione viene effettuata nella modalità Impulso e con ponderazione lineare della frequenza. Viene calcolata la media delle misurazioni di
@@ -396,7 +408,7 @@ Facoltativo
 
 941.216
 
-Ordinanza sull’audiometria
+O sull’audiometria
 
 Tabella 3
 Campo libero: misurazioni effettuate con altoparlante nella cabina
@@ -486,9 +498,9 @@ B
 
 941.216
 
-3
-
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+3
 
 Verificazione di cabine d’audiometria
 
