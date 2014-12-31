@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "912.5"
 title: "Einführungsgesetz zur Bundesgesetzgebung über das Kindes- und Erwachsenenschutzrecht"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.5/versions/1480/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.5/versions/1811/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17113"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Bundesgesetzgebung über das Kindes- und Erwachsenensc
 
 (EG-KES)
 
-vom 24.04.2012 (Stand 01.01.2014)
+vom 24.04.2012 (Stand 01.01.2015)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -132,16 +132,19 @@ als Gesetz:[^2]
 <sup>1</sup> Einzelzuständigkeit im Kindesschutzverfahren besteht für:
 
 - a) Antragstellung auf Neuregelung der elterlichen Sorge (Art. 134 Abs. 1 ZGB);
-- b) Genehmigung von Unterhaltsverträgen sowie Neuregelung der elterlichen Sorge bei Einigkeit der Eltern (Art. 134 Abs. 3 und Art. 287 ZGB);
+- b)\* Genehmigung von Unterhaltsverträgen sowie Neuregelung der elterlichen Sorge bei Einigkeit der Eltern oder wenn ein Elternteil verstorben ist (Art. 134 Abs. 3 und Art. 287 ZGB);
 - c) Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2 Bst. b der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^17]);
 - d) Zustimmung zur Adoption des bevormundeten Kindes (Art. 265 Abs. 3 ZGB);
 - e) Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (Art. 265 a Abs. 2 ZGB);
-- f) Übertragung der elterlichen Sorge auf den Vater (Art. 298 Abs. 2 ZGB) oder von einem Elternteil auf den anderen auf gemeinsamen Antrag der unverheirateten Eltern (Abs. 3);
-- g) Übertragung der gemeinsamen elterlichen Sorge auf gemeinsamen Antrag (Art. 298 a Abs. 1 ZGB);
-- h) Ernennung des Beistandes zur Vaterschaftsabklärung (Art. 309 Abs. 1 und Abs. 2 ZGB);
+- f)\* Übertragung der elterlichen Sorge auf den Vater (Art. 298 b Abs. 4 ZGB);
+- g)\* …
+- h)\* Ernennung des Beistandes zur Wahrung des Unterhaltsanspruchs des Kindes und zur Vaterschaftsabklärung (Art. 308 Abs. 2 ZGB);
 - i) Anordnung der Inventaraufnahme sowie der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und Art. 322 Abs. 2 ZGB) sowie Entgegennahme des Kindesvermögensinventars nach Tod eines Elternteils (Art. 318 Abs. 2 ZGB);
+- i<sup>bis</sup>)\* Prüfung und Genehmigung der Rechnung und des Berichts (Art. 415 Abs. 1 und 2) sowie der Schlussrechnung und des Schlussberichts (Art. 425 Abs. 2);
+- i<sup>ter</sup>)\* Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes und Übernahme der Massnahme (Art. 442 Abs. 5 und Art. 444 Abs. 2 ZGB);
 - j) Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1<sup>bis</sup> ZGB);
 - k) Vollstreckung (Art. 450 g ZGB).
+- l)\* Ausübung des Strafantragsrechts (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^18]).
 
 ###### Art. 19 c) Erwachsenenschutzverfahren
 
@@ -155,8 +158,8 @@ als Gesetz:[^2]
 - f) Prüfung und Genehmigung der Rechnung und des Berichts (Art. 415 Abs. 1 und 2, Art. 425 Abs. 2 ZGB);
 - g) Vollstreckung (Art. 450 g ZGB);
 - h) Auskunftserteilung über das Vorliegen und die Wirkungen einer Massnahme des Erwachsenenschutzes (Art. 451 Abs. 2 ZGB) und Gewährung des Akteneinsichtsrechts (Art. 449 b ZGB);
-- i) Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 und 444 ZGB);
-- j) Ausübung des Strafantragsrechts (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^18]).
+- i)\* Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes und Übernahme der Massnahme (Art. 442 Abs. 5 und Art. 444 Abs. 2 ZGB);
+- j) Ausübung des Strafantragsrechts (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^19]).
 
 ###### Art. 20 d) Vorsorgliche Massnahmen
 
@@ -194,9 +197,19 @@ als Gesetz:[^2]
 
 <sup>2</sup> Die Verfahrenskosten werden in der Verfügung über die Hauptsache festgelegt.
 
-###### Art. 26 Mitteilung an andere Behörden und Stellen
+###### Art. 26 Mitteilung an andere Behörden und Stellen a) Grundsatz\*
 
 <sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde informiert andere Behörden und Stellen über angeordnete Kindes- und Erwachsenenschutzmassnahmen, soweit diese zur Erfüllung ihrer gesetzlichen oder öffentlichen Aufgaben auf die Information angewiesen sind und das öffentliche Interesse an der Information gegenüber den Persönlichkeitsrechten der betroffenen Personen überwiegt.
+
+###### Art. 26a\* b) Einwohneramt
+
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde informiert unmittelbar nach Rechtskraft des Entscheids das Einwohneramt am Wohnsitz der betroffenen Person über:
+
+- a) die Errichtung, Übernahme oder Aufhebung einer umfassenden Beistandschaft oder einer Beistandschaft, mit welcher die Handlungsfähigkeit eingeschränkt wird;
+- b) das Wirksamwerden eines Vorsorgeauftrags sowie sein Erlöschen, wenn der Kindes- und Erwachsenenschutzbehörde dieser Umstand bekannt ist;
+- c) die Errichtung, Übernahme oder Aufhebung einer Vormundschaft.
+
+<sup>2</sup> Die Kindes- und Erwachsenenschutzbehörde informiert bei einem Wohnsitzwechsel einer Person, die unter Beistandschaft steht oder für die ein Vorsorgeauftrag wirksam ist, das neu zuständige Einwohneramt über die errichtete Beistandschaft oder den Vorsorgeauftrag nach Abs. 1 dieser Bestimmung.
 
 ## (3.3.) 3. Verfahren vor den gerichtlichen Beschwerdeinstanzen
 
@@ -292,35 +305,35 @@ als Gesetz:[^2]
 
 # (6.) VI. Schlussbestimmungen
 
-###### Art. 41 [^19]
+###### Art. 41 [^20]
 
-###### Art. 42 [^20]
+###### Art. 42 [^21]
 
-###### Art. 43 [^21]
+###### Art. 43 [^22]
 
-###### Art. 44 [^22]
+###### Art. 44 [^23]
 
-###### Art. 45 [^23]
+###### Art. 45 [^24]
 
-###### Art. 46 [^24]
+###### Art. 46 [^25]
 
-###### Art. 47 [^25]
+###### Art. 47 [^26]
 
-###### Art. 48 [^26]
+###### Art. 48 [^27]
 
-###### Art. 49 [^27]
+###### Art. 49 [^28]
 
-###### Art. 50 [^28]
+###### Art. 50 [^29]
 
-###### Art. 51 [^29]
+###### Art. 51 [^30]
 
-###### Art. 52 [^30]
+###### Art. 52 [^31]
 
-###### Art. 53 [^31]
+###### Art. 53 [^32]
 
-###### Art. 54 [^32]
+###### Art. 54 [^33]
 
-###### Art. 55 [^33]
+###### Art. 55 [^34]
 
 ###### Art. 56 Vollzugsbeginn
 
@@ -335,6 +348,16 @@ nGS 47–149
 | Erlass | Grunderlass | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 9, Abs. 1 | geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 9, Abs. 2 | geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 18, Abs. 1, b) | geändert | 2015-017 | 18.11.2014 | 01.01.2015 |
+| Art. 18, Abs. 1, f) | geändert | 2015-017 | 18.11.2014 | 01.01.2015 |
+| Art. 18, Abs. 1, g) | aufgehoben | 2015-017 | 18.11.2014 | 01.01.2015 |
+| Art. 18, Abs. 1, h) | geändert | 2015-017 | 18.11.2014 | 01.01.2015 |
+| Art. 18, Abs. 1, i<sup>bis</sup>) | eingefügt | 2015-017 | 18.11.2014 | 01.01.2015 |
+| Art. 18, Abs. 1, i<sup>ter</sup>) | eingefügt | 2015-017 | 18.11.2014 | 01.01.2015 |
+| Art. 18, Abs. 1, l) | eingefügt | 2015-017 | 18.11.2014 | 01.01.2015 |
+| Art. 19, Abs. 1, i) | geändert | 2015-017 | 18.11.2014 | 01.01.2015 |
+| Art. 26 | Artikeltitel geändert | 2015-017 | 18.11.2014 | 01.01.2015 |
+| Art. 26a | eingefügt | 2015-017 | 18.11.2014 | 01.01.2015 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -343,6 +366,16 @@ nGS 47–149
 | 24.04.2012 | 01.01.2013 | Erlass | Grunderlass | 47–149 |
 | 28.01.2014 | 01.01.2014 | Art. 9, Abs. 1 | geändert | 2014-028 |
 | 28.01.2014 | 01.01.2014 | Art. 9, Abs. 2 | geändert | 2014-028 |
+| 18.11.2014 | 01.01.2015 | Art. 18, Abs. 1, b) | geändert | 2015-017 |
+| 18.11.2014 | 01.01.2015 | Art. 18, Abs. 1, f) | geändert | 2015-017 |
+| 18.11.2014 | 01.01.2015 | Art. 18, Abs. 1, g) | aufgehoben | 2015-017 |
+| 18.11.2014 | 01.01.2015 | Art. 18, Abs. 1, h) | geändert | 2015-017 |
+| 18.11.2014 | 01.01.2015 | Art. 18, Abs. 1, i<sup>bis</sup>) | eingefügt | 2015-017 |
+| 18.11.2014 | 01.01.2015 | Art. 18, Abs. 1, i<sup>ter</sup>) | eingefügt | 2015-017 |
+| 18.11.2014 | 01.01.2015 | Art. 18, Abs. 1, l) | eingefügt | 2015-017 |
+| 18.11.2014 | 01.01.2015 | Art. 19, Abs. 1, i) | geändert | 2015-017 |
+| 18.11.2014 | 01.01.2015 | Art. 26 | Artikeltitel geändert | 2015-017 |
+| 18.11.2014 | 01.01.2015 | Art. 26a | eingefügt | 2015-017 |
 
 [^1]: ABl 2011, 2846 ff.
 [^2]: Abgekürzt EG-KES. Vom Kantonsrat erlassen am 21. Februar 2012; nach unbenützter Referendumsfrist rechtsgültig geworden am 24. April 2012; Art. 2 bis 4 in Vollzug ab 1. Juli 2012, übrige Bestimmungen in Vollzug ab 1. Januar 2013.
@@ -362,7 +395,7 @@ nGS 47–149
 [^16]: SR 272.
 [^17]: SR 272.
 [^18]: SR 311.0.
-[^19]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^19]: SR 311.0.
 [^20]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^22]: Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -377,3 +410,4 @@ nGS 47–149
 [^31]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^32]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^33]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^34]: Änderungen bisherigen Rechts werden nicht aufgeführt.
