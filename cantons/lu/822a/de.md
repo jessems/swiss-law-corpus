@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822a"
 title: "Personalreglement für die Luzerner Psychiatrie"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/61737/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/61745/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11662"
 format: "pdf"
 ---
@@ -12,70 +12,87 @@ format: "pdf"
 Nr. 822a
 Personalreglement
 für die Luzerner Psychiatrie
-vom 22. November 2007* (Stand 1. Juli 2014)
+vom 22. November 2007 (Stand 1. Januar 2015)
 
 Der Spitalrat der Luzerner Psychiatrie,
 gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006 1,
 beschliesst:
 
-I. Allgemeine Bestimmung
-§1
+1 Allgemeine Bestimmung
+§ 1
 
 Geltungsbereich
-
+Dieses Reglement ordnet das Arbeitsverhältnis der Angestellten der Luzerner
+Psychiatrie.
 1
 
-Dieses Reglement ordnet das Arbeitsverhältnis der Angestellten der Luzerner Psychiatrie.
 2
-Insoweit dieses Reglement keine Bestimmungen enthält, ist das Personalrecht des Kantons Luzern anzuwenden. Ausgenommen von der Anwendung sind gemäss Spitalgesetz
-§ 30, die §§ 3, 42, 43 und 69 des Personalgesetzes vom 26. Juni 2001 2.
 
-II. Personalpolitik
-§2
+Insoweit dieses Reglement keine Bestimmungen enthält, ist das Personalrecht des
+Kantons Luzern anzuwenden. Ausgenommen von der Anwendung sind gemäss Spitalgesetz § 30, die §§ 3, 42, 43 und 69 des Personalgesetzes vom 26. Juni 20012.
+
+2 Personalpolitik
+§ 2
 
 Grundsätze der Personalpolitik
 Die Personalpolitik orientiert sich am Leistungsauftrag der Luzerner Psychiatrie, an
-den Anforderungen an die Qualität und die Wirtschaftlichkeit, den Bedürfnissen der
-Mitarbeitenden und am Arbeitsmarkt.
+den Anforderungen an die Qualität und die Wirtschaftlichkeit, den Bedürfnissen der Mitarbeitenden und am Arbeitsmarkt.
 1
 
-* G 2007 620
 1
-SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 2
-SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
+*
+
+SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 2007 620
+
+2
 2
 
 Nr. 822a
 
-2
 Die folgenden Grundsätze der Personalpolitik sind massgebend für die Gestaltung der
 Führung und der Zusammenarbeit in der Luzerner Psychiatrie:
-a. Die Überzeugung der Luzerner Psychiatrie ist: Es sind die Menschen, die mit ihren
-Leistungen die Luzerner Psychiatrie und ihren Erfolg ausmachen.
-b. Die Mitarbeitenden der Luzerner Psychiatrie sind eigenverantwortliche Persönlichkeiten, die selbständig mitdenken, im Sinne der Luzerner Psychiatrie handeln und
-eine hohe Leistungsbereitschaft zeigen. Sie sind gesprächsbereit, konfliktfähig und
-offen für Neues. Sie nutzen den ihnen zur Verfügung gestellten Freiraum und nehmen ihre Verantwortung wahr.
-c. Die Luzerner Psychiatrie ist ein fairer und verlässlicher Arbeitgeber, der den Mitarbeitenden herausfordernde Arbeit zu attraktiven Anstellungsbedingungen bietet. So
-können kompetente Mitarbeitende gewonnen und erhalten werden.
-d. Die Luzerner Psychiatrie pflegt einen kooperativen Führungsstil. Die Zusammenarbeit basiert auf Vertrauen, Respekt, Wertschätzung und Loyalität.
-e. Die offene, konstruktive Dialog- und Feedbackkultur trägt zum guten Arbeitsklima
-bei. Es wird direkt und stufengerecht informiert.
-f. Damit das Potenzial der Mitarbeitenden genutzt und entwickelt werden kann, werden diese entsprechend ihren Fähigkeiten und Eignungen eingesetzt und gefördert.
+a.
+Die Überzeugung der Luzerner Psychiatrie ist: Es sind die Menschen, die mit ihren Leistungen die Luzerner Psychiatrie und ihren Erfolg ausmachen.
+b.
+Die Mitarbeitenden der Luzerner Psychiatrie sind eigenverantwortliche Persönlichkeiten, die selbständig mitdenken, im Sinne der Luzerner Psychiatrie handeln
+und eine hohe Leistungsbereitschaft zeigen. Sie sind gesprächsbereit, konfliktfähig und offen für Neues. Sie nutzen den ihnen zur Verfügung gestellten Freiraum und nehmen ihre Verantwortung wahr.
+c.
+Die Luzerner Psychiatrie ist ein fairer und verlässlicher Arbeitgeber, der den Mitarbeitenden herausfordernde Arbeit zu attraktiven Anstellungsbedingungen bietet.
+So können kompetente Mitarbeitende gewonnen und erhalten werden.
+d.
+Die Luzerner Psychiatrie pflegt einen kooperativen Führungsstil. Die Zusammenarbeit basiert auf Vertrauen, Respekt, Wertschätzung und Loyalität.
+e.
+Die offene, konstruktive Dialog- und Feedbackkultur trägt zum guten Arbeitsklima bei. Es wird direkt und stufengerecht informiert.
+f.
+Damit das Potenzial der Mitarbeitenden genutzt und entwickelt werden kann, werden diese entsprechend ihren Fähigkeiten und Eignungen eingesetzt und gefördert.
 Bei Vorgesetzten legt die Luzerner Psychiatrie besonderen Wert auf die kontinuierliche Entwicklung der Management- und Führungskompetenzen.
-g. Bei den Mitarbeitenden wird Veränderungs- und Entwicklungsbereitschaft vorausgesetzt und sie werden darin unterstützt.
-h. Die Luzerner Psychiatrie investiert in die Berufsbildung und die Ausbildung von
+g.
+Bei den Mitarbeitenden wird Veränderungs- und Entwicklungsbereitschaft vorausgesetzt und sie werden darin unterstützt.
+h.
+Die Luzerner Psychiatrie investiert in die Berufsbildung und die Ausbildung von
 Fachpersonal im Sinne eines Beitrags zur Sicherung des Berufsnachwuchses.
-i. Erfahrenen älteren Mitarbeitenden in der letzten Berufsphase werden ihren Fähigkeiten und Erfahrungen entsprechende Arbeitsbedingungen geboten. Dabei sind die Interessen der Mitarbeitenden und die Bedürfnisse der Luzerner Psychiatrie zu berücksichtigen.
-j. Die persönliche Integrität der Mitarbeitenden wird gewahrt und ihre Gesundheit geschützt.
-k. Die Luzerner Psychiatrie unterstützt die Eingliederung von Mitarbeitenden mit reduzierter Leistungsfähigkeit.
-l. Die Luzerner Psychiatrie sorgt dafür, dass Frauen und Männer die gleichen Chancen
-für die berufliche Entwicklung haben. Auf Mitarbeitende, die Familienpflichten
-wahrnehmen, wird im Rahmen der betrieblichen Möglichkeiten Rücksicht genommen.
-m. Mitarbeitenden, die die Luzerner Psychiatrie verlassen, wird dieselbe Wertschätzung
-entgegengebracht, die sie bis dahin erfahren haben.
-n. Die Luzerner Psychiatrie pflegt mit dem Personal ein sozialpartnerschaftliches Verhältnis.
+i.
+Erfahrenen älteren Mitarbeitenden in der letzten Berufsphase werden ihren Fähigkeiten und Erfahrungen entsprechende Arbeitsbedingungen geboten. Dabei sind
+die Interessen der Mitarbeitenden und die Bedürfnisse der Luzerner Psychiatrie zu
+berücksichtigen.
+j.
+Die persönliche Integrität der Mitarbeitenden wird gewahrt und ihre Gesundheit
+geschützt.
+k.
+Die Luzerner Psychiatrie unterstützt die Eingliederung von Mitarbeitenden mit reduzierter Leistungsfähigkeit.
+l.
+Die Luzerner Psychiatrie sorgt dafür, dass Frauen und Männer die gleichen Chancen für die berufliche Entwicklung haben. Auf Mitarbeitende, die Familienpflichten wahrnehmen, wird im Rahmen der betrieblichen Möglichkeiten Rücksicht genommen.
+m.
+Mitarbeitenden, die die Luzerner Psychiatrie verlassen, wird dieselbe Wertschätzung entgegengebracht, die sie bis dahin erfahren haben.
+n.
+Die Luzerner Psychiatrie pflegt mit dem Personal ein sozialpartnerschaftliches
+Verhältnis.
 Die Umsetzung dieser Grundsätze ist Aufgabe aller Vorgesetzten und Mitarbeitenden.
 Der Spitalrat, die Direktorin oder der Direktor und die Geschäftsleitung überwachen die
 Einhaltung.
@@ -84,45 +101,47 @@ Nr. 822a
 
 3
 
-III. Arbeitsverhältnis
-§3
+3 Arbeitsverhältnis
+§ 3
 
 Art und Begründung der Anstellung
-
+Die Anstellungen können durch Wahl oder, wenn betriebliche Gründe individuelle Abmachungen nahelegen, durch öffentlich-rechtlichen Vertrag erfolgen.
 1
 
-Die Anstellungen können durch Wahl oder, wenn betriebliche Gründe individuelle
-Abmachungen nahelegen, durch öffentlich-rechtlichen Vertrag erfolgen.
 2
 
 In besonderen Fällen kann die Luzerner Psychiatrie anstelle des öffentlich-rechtlichen
 Arbeitsverhältnisses zivilrechtliche Arbeitsverträge abschliessen für:
-a. Zusatzanstellungen sowie fremdfinanzierte Stellen,
-b. Aushilfen,
-c. befristete Anstellungen,
-d. Praktika mit Ausbildungsvereinbarungen,
-e. Belegärztinnen und -ärzte sowie Médecins adjoints.
+a.
+Zusatzanstellungen sowie fremdfinanzierte Stellen,
+b.
+Aushilfen,
+c.
+befristete Anstellungen,
+d.
+Praktika mit Ausbildungsvereinbarungen,
+e.
+Belegärztinnen und -ärzte sowie Médecins adjoints.
 
-IV. Rechte
-§4
+4 Rechte
+§ 4
 
 Dienstaltersgeschenk
-
+Die Angestellten erhalten nach 10 und 15 Dienstjahren 5 Arbeitstage, nach 20, 25 und
+35 Dienstjahren 10 Arbeitstage sowie nach 30 und 40 Dienstjahren 20 Arbeitstage besoldeten Urlaub. In Ausnahmefällen kann das Dienstaltersgeschenk im gegenseitigen Einvernehmen in Form von Geld ausgerichtet werden.
 1
 
-Die Angestellten erhalten nach 10 und 15 Dienstjahren 5 Arbeitstage, nach 20, 25 und
-35 Dienstjahren 10 Arbeitstage sowie nach 30 und 40 Dienstjahren 20 Arbeitstage besoldeten Urlaub. In Ausnahmefällen kann das Dienstaltersgeschenk im gegenseitigen
-Einvernehmen in Form von Geld ausgerichtet werden.
-
 2
+
 Die Dienstjahre werden längstens bis zum 65. Altersjahr berücksichtigt. Wurde das
 Arbeitsverhältnis unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt.
 3
 
 Bei Teilzeitbeschäftigung, Beendigung oder Nichterneuerung des Arbeitsverhältnisses
-wegen Arbeitsunfähigkeit und beim Altersrücktritt, besteht ein anteilsmässiger Anspruch auf das Dienstaltersgeschenk.
+wegen Arbeitsunfähigkeit und beim Altersrücktritt, besteht ein anteilsmässiger Anspruch
+auf das Dienstaltersgeschenk.
 
-§5
+§ 5
 1
 
 Personalhilfsfonds
@@ -132,38 +151,38 @@ Die Luzerner Psychiatrie führt einen Personalhilfsfonds.
 
 Aus dem Fonds können bei sozialer Not, in Härtefällen, als Prozesshilfe oder zur Deckung schwerwiegender materieller Schäden finanzielle Leistungen gewährt werden.
 
-§6
-1
+§ 6
 
 Führung des Personalhilfsfonds
-
 Die Sozialversicherungsprämien werden jeweils von der Besoldung abgezogen. Soweit
 sie zufolge Leistungen Dritter bei Arbeitsverhinderung den Sozialversicherungen nicht
 geschuldet sind, werden sie teilweise für Massnahmen zugunsten des Personals verwendet und teilweise dem Personalhilfsfonds zugewiesen. Der Spitalrat bestimmt jährlich
 die Anteile.
+1
 
 4
 
 Nr. 822a
 
 2
+
 Die Direktorin oder der Direktor wählt auf Amtsdauer eine Fonds-Kommission. Diese
 besteht aus je einer Vertretung des Personaldienstes und der Personalkommission sowie
 einer Vertretung des zuständigen Bereichs.
 3
+
 Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche
 um Leistungen bis 10 000 Franken entscheidet die Leitung des Personaldienstes, bis
 50 000 Franken die Direktorin oder der Direktor und über höhere Leistungen der Spitalrat. Die Entscheide werden vom Personaldienst vollzogen.
 
-§7
+§ 7
 
 Leistungen des Personalhilfsfonds
-
-1
-
 Unter den Voraussetzungen des § 5 dieses Reglements, können den Angestellten oder
 den Bezügerinnen und Bezügern einer Alters- oder Invalidenrente der zuständigen Vorsorgeeinrichtung zinslose Darlehen gewährt oder Geldleistungen ausgerichtet werden.
 Die Kombination beider Leistungsarten ist möglich.
+1
+
 2
 
 Art und Höhe der Leistungen richten sich insbesondere nach dem Grund des Gesuchs,
@@ -171,59 +190,52 @@ nach der wirtschaftlichen Lage der Gesuchstellerin oder des Gesuchstellers, nach
 persönlichen Umständen, nach der bisherigen Dauer des Arbeitsverhältnisses und nach
 den zukünftigen Erwerbsmöglichkeiten.
 
-§ 7a 3
+§ 7a *
 1
 
 Ordentlicher Ferienanspruch und Ferienbezug
-
 Die Angestellten haben jedes Kalenderjahr Anspruch auf folgende Ferien:
 
 Massgebendes Alter:
 
-bis 20
-ab 21
-ab 50
-ab 60
-
 Ferienanspruch:
 
+bis 20
 30 Arbeitstage
+ab 21
 25 Arbeitstage
+ab 50
 30 Arbeitstage
+ab 60
 34 Arbeitstage
-
 2
-Die Ferien müssen grundsätzlich im laufenden Kalenderjahr bezogen werden. Die
-Vorgesetzten können der oder dem Angestellten die Übertragung eines Restanspruchs
-bis Ende Juni des folgenden Jahres aus besonderen Gründen bewilligen.
+Die Ferien müssen grundsätzlich im laufenden Kalenderjahr bezogen werden. Die Vorgesetzten können der oder dem Angestellten die Übertragung eines Restanspruchs bis
+Ende Juni des folgenden Jahres aus besonderen Gründen bewilligen.
 3
 
 Im Übrigen gelten die Bestimmungen des kantonalen Personalrechts zu den Ferien.
 
-§ 7b 4
+§ 7b *
 
 Arbeitsfreie Tage
-
 Arbeitsfrei sind:
-a. Sonntage,
-b. Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten, Stephanstag.
-3
-4
+a.
+Sonntage,
+b.
+Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten, Stephanstag.
+1
 
-Eingefügt durch Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).
-Eingefügt durch Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).
+§ 7c *
+
+Arbeitszeitsaldo
+Ein positiver oder negativer Arbeitszeitsaldo errechnet sich aus der Differenz zwischen
+der tatsächlich geleisteten und der täglichen Soll-Arbeitszeit.
+1
 
 Nr. 822a
 
-§ 7c 5
-
 5
-Arbeitszeitsaldo
 
-1
-
-Ein positiver oder negativer Arbeitszeitsaldo errechnet sich aus der Differenz zwischen
-der tatsächlich geleisteten und der täglichen Soll-Arbeitszeit.
 2
 
 Der positive Arbeitszeitsaldo darf Ende Jahr 75 Stunden nicht überschreiten. Ein höherer Saldo ist weder vom Dezember auf den Januar übertragbar noch wird er ausbezahlt.
@@ -231,11 +243,12 @@ In begründeten Fällen kann die Direktion Ausnahmen bewilligen.
 3
 
 Der negative Arbeitszeitsaldo darf Ende Jahr 50 Stunden nicht überschreiten.
+
 In begründeten Fällen kann die Direktion Ausnahmen oder im Einvernehmen mit den
 Angestellten unbesoldeten Urlaub bewilligen.
 
-V. Verschiedene Bestimmungen
-§8
+5 Verschiedene Bestimmungen
+§ 8
 
 Personalkommission und Personalorganisationen
 Das Mitspracherecht der Angestellten in Personalangelegenheiten ist mittels Personalkommission, deren Mitglieder Mitarbeitende der Luzerner Psychiatrie sind, gewährleistet.
@@ -245,73 +258,156 @@ Das Mitspracherecht der Angestellten in Personalangelegenheiten ist mittels Pers
 
 Die Zusammenarbeit mit den Personalorganisationen ist gemäss § 61 des Personalgesetzes geregelt.
 
-§9
+§ 9
 
 Schlichtungsstelle
 Die Bestimmungen des Personalgesetzes über die Schlichtungsstelle sind für die Angestellten der Luzerner Psychiatrie sinngemäss anwendbar.
+1
 
 § 10
+1
 
 Besondere Versicherung für leitende Angestellte
 Der Spitalrat kann eine Zusatzvorsorge für leitende Angestellte abschliessen.
 
-VI. Zuständigkeit
+6 Zuständigkeit
 § 11
 
 Wahl und Entlassung
-
-1
-
 Zuständig für die Anstellung und die Entlassung von Chefärztinnen und -ärzten ist der
 Spitalrat auf Antrag der Direktorin oder des Direktors.
+1
 
-5
+2
 
-Eingefügt durch Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).
+Für die Anstellung und Entlassung aller übrigen Mitarbeitenden ist die Direktorin oder
+der Direktor zuständig. Sie oder er kann die Kompetenz mit Ausnahme der Co-Chefärztinnen und -ärzte sowie der Leitenden Ärztinnen und Ärzte dem Personaldienst delegieren.
 
 6
 
 Nr. 822a
 
-2
-Für die Anstellung und Entlassung aller übrigen Mitarbeitenden ist die Direktorin oder
-der Direktor zuständig. Sie oder er kann die Kompetenz mit Ausnahme der CoChefärztinnen und -ärzte sowie der Leitenden Ärztinnen und Ärzte dem Personaldienst
-delegieren.
-
 § 12
 
 Übrige Personalentscheide
-
 Zuständige Behörde für die übrigen Personalentscheide ist die Direktorin oder der Direktor. Sie oder er kann die Befugnis an den Personaldienst delegieren.
+1
 
-VII. Sonderbestimmungen
+7 Sonderbestimmungen
 § 13
+1
 
 Ärztliches Personal
-
 Für das ärztliche Personal gelten im Weiteren die Bestimmungen gemäss Anhang.
 
-VIII. Schlussbestimmungen
+8 Schlussbestimmungen
 § 14
+1
+
 Inkrafttreten
 Das Personalreglement tritt am 1. Januar 2008 in Kraft. Es ist zu veröffentlichen.
-
-Luzern, 22. November 2007
-Im Namen des Spitalrates der Luzerner Psychiatrie
-Der Präsident: Walter Bachmann
-Der Sekretär: Thomas Lemp
 
 Nr. 822a
 
 7
-Anhang
+
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+§ 7a
+§ 7b
+§ 7c
+Anhang 1
+Anhang 1
+
+Beschlussdatum
+22.11.2007
+21.11.2013
+21.11.2013
+21.11.2013
+13.11.2014
+18.12.2014
+
+Inkrafttreten
+01.01.2008
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2015
+01.01.2015
+
+Änderung
+Erstfassung
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+
+Fundstelle G
+G 2007 620
+G 2013 592
+G 2013 592
+G 2013 592
+G 2014 386
+G 2015 14
+
+8
+
+Nr. 822a
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+22.11.2007
+21.11.2013
+21.11.2013
+21.11.2013
+13.11.2014
+18.12.2014
+
+Inkrafttreten
+01.01.2008
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2015
+01.01.2015
+
+Element
+Erlass
+§ 7a
+§ 7b
+§ 7c
+Anhang 1
+Anhang 1
+
+Änderung
+Erstfassung
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+
+Fundstelle G
+G 2007 620
+G 2013 592
+G 2013 592
+G 2013 592
+G 2014 386
+G 2015 14
+
+Nr. 822a-A1
+
+1
+Anhang 1
+(Stand 01.01.2015)
 
 Sonderbestimmungen für Ärztinnen und Ärzte
 A. Chef-, Co-Chef- und Leitende Ärztinnen und Ärzte
 1 Allgemeine Bestimmungen
 1.1 Art, Begründung und Beendigung der Anstellung
 1
-
 Das Anstellungsverhältnis zwischen der Luzerner Psychiatrie und den Chefärztinnen
 und -ärzten, den Co-Chefärztinnen und -ärzten und den Leitenden Ärztinnen und Ärzten
 ist ein unbefristetes öffentlich-rechtliches Arbeitsverhältnis im Sinne von § 5 des Personalgesetzes. Es wird durch Wahl und deren Annahme begründet (§ 8 Personalgesetz).
@@ -325,16 +421,15 @@ Die Chefärztinnen und -ärzte führen ihren Fachbereich nach den Grundsätzen d
 
 2.2 Stellenbeschreibung
 1
-
 Die Chefärztinnen und -ärzte erstellen in Absprache mit der Direktion ihre Stellenbeschreibung mit einem Organisationsschema für ihren Verantwortungsbereich. Darin sind
 insbesondere die Stellvertretungen zu regeln.
 2
+Die Stellenbeschreibung mit Organisationsschema ist von der Direktorin oder dem
+Direktor zu genehmigen.
 
-Die Stellenbeschreibung mit Organisationsschema ist von der Direktorin oder dem Direktor zu genehmigen.
+2
 
-8
-
-Nr. 822a
+Nr. 822a-A1
 
 2.3 Fachliche Verantwortung
 Die Chefärztinnen und -ärzte sind verantwortlich für die fachgerechte ärztliche Untersuchung, Behandlung und Betreuung der Patientinnen und Patienten ihres Zuständigkeitsbereiches, ungeachtet der Pflegeklasse.
@@ -367,7 +462,6 @@ Die Chefärztinnen und -ärzte können in ihrem Verantwortungsbereich Forschungs
 Beanspruchen sie die betriebliche Infrastruktur und das Personal in grösserem Umfang,
 haben sie die Bewilligung der Direktorin oder des Direktors einzuholen.
 4
-
 Forschungsvorhaben am Menschen unterliegen den Richtlinien der Schweizerischen
 Akademie der Medizinischen Wissenschaften.
 
@@ -377,9 +471,9 @@ Akademie der Medizinischen Wissenschaften.
 Die Chefärztinnen und -ärzte sind verantwortlich für die Aus-, Weiter- und Fortbildung
 der ihnen unterstellten Ärztinnen und Ärzte, sowie der Unterassistentinnen und assistenten.
 
-Nr. 822a
+Nr. 822a-A1
 
-9
+3
 
 2
 
@@ -415,9 +509,9 @@ oder dem Direktor unterstellt.
 Die Arbeits- und Präsenzzeit der Chefärztinnen und -ärzte richtet sich in zumutbarem
 Rahmen nach den betrieblichen Bedürfnissen.
 
-10
+4
 
-Nr. 822a
+Nr. 822a-A1
 
 2.14 Besoldung
 1
@@ -467,15 +561,14 @@ b. die Absolvierung von Diensten, sofern die dafür aufgewendete Zeit nicht durc
 Freizeit im gleichen Ausmass ausgeglichen werden kann; der Hintergrunddienst ist
 mit dem Grundlohn gemäss 2.15 abgegolten.
 
-Nr. 822a
+Nr. 822a-A1
 
-11
+5
 
 2
 
 Die Summe aller Zulagen einer Chefärztin oder eines Chefarztes darf pro Jahr gesamthaft 30 000 Franken nicht übersteigen.
 3
-
 Erfüllt die Chefärztin oder der Chefarzt die besondere Funktion oder die zusätzlich
 übertragenen Dienste nicht mehr persönlich, entfällt die Zulage im darauf folgenden
 Monat.
@@ -484,38 +577,34 @@ Monat.
 Die Chefärztinnen und -ärzte erhalten keine zusätzlichen Vergütungen für geleistete
 Überstunden, Nacht- und Sonntagsarbeit sowie für Pikettdienste.
 
-2.19 6
+2.19
 
-2.20 7 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+2.20 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Für die berufliche Alters-, Hinterlassenen- und Invalidenversicherung der Chefärztinnen
-und -ärzte gelten § 63 des Personalgesetzes 8 und das Reglement über die Luzerner Pensionskasse vom 12. Dezember 2013 9.
+und -ärzte gelten § 63 des Personalgesetzes 1 und das Reglement über die Luzerner Pensionskasse vom 12. Dezember 2013 2.
 
 2.21 Ferien
 1
 
-Die Chefärztinnen und -ärzte haben Anspruch auf 34 Arbeitstage Ferien pro Kalenderjahr. 10
+Die Chefärztinnen und -ärzte haben Anspruch auf 34 Arbeitstage Ferien pro Kalenderjahr.
+
 2
 
 Sie haben den Ferienbezug der Direktorin oder dem Direktor rechtzeitig mitzuteilen.
 
 2.22 Haftpflichtversicherung
-Die Luzerner Psychiatrie schliesst für die Tätigkeit der Chefärztinnen und -ärzte und ihrer Mitarbeiterinnen und Mitarbeiter eine Haftpflichtversicherung ab. Darin eingeschlossen ist die Haftpflicht für rechtswidrige Schädigungen aus privatärztlicher Tätigkeit.
+Die Luzerner Psychiatrie schliesst für die Tätigkeit der Chefärztinnen und -ärzte und
+ihrer Mitarbeiterinnen und Mitarbeiter eine Haftpflichtversicherung ab. Darin eingeschlossen ist die Haftpflicht für rechtswidrige Schädigungen aus privatärztlicher Tätigkeit.
+
+1
+2
+
+SRL Nr. 51
+SRL Nr. 135
 
 6
 
-Aufgehoben durch Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).
-Fassung gemäss Änderung vom 10. April 2014, in Kraft seit dem 1. Juli 2014 (G 2014 196).
-SRL Nr. 51
-9
-SRL Nr. 135
-10
-Fassung gemäss Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).
-7
-8
-
-12
-
-Nr. 822a
+Nr. 822a-A1
 
 3 Co-Chefärztinnen und -ärzte sowie Leitende Ärztinnen und
 Ärzte
@@ -530,7 +619,8 @@ den Grundsätzen der medizinischen Wissenschaft, der Wirksamkeit, der Zweckmäss
 Die Chefärztin oder der Chefarzt erstellt in Absprache mit der Co-Chefärztin oder dem
 Co-Chefarzt beziehungsweise der Leitenden Ärztin oder dem Leitenden Arzt deren Stellenbeschreibungen. Darin sind insbesondere die Stellvertretungen zu regeln. Die Stellenbeschreibung ist dem Antrag auf die Wahl beizulegen.
 2
-Die Stellenbeschreibung mit Organisationsschema ist von der Direktorin oder dem Direktor zu genehmigen.
+Die Stellenbeschreibung mit Organisationsschema ist von der Direktorin oder dem
+Direktor zu genehmigen.
 
 3.3 Fachliche Verantwortung
 Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte sind in ihrem
@@ -543,12 +633,13 @@ Stellenbeschreibung bleiben vorbehalten.
 Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte sind verantwortlich für die Tätigkeit der ihnen zugeteilten Ärztinnen und Ärzte sowie der Unterassistentinnen und -assistenten.
 
 2
+
 Sie sind verantwortlich für die Tätigkeit des ihnen zugeteilten medizinischen Fachund Hilfspersonals sowie des Pflegepersonals, soweit es sich um medizinische Belange
 handelt.
 
-Nr. 822a
+Nr. 822a-A1
 
-13
+7
 
 3.5 Aus-, Weiter- und Fortbildung
 1
@@ -575,6 +666,7 @@ und der Leitenden Ärztinnen und Ärzte vor der zuständigen Stelle und geben gl
 
 Die Co-Chefärztinnen und -ärzte haben für die Erfüllung ihrer Funktion Anspruch auf
 einen jährlichen festen Grundlohn von 190000 Franken, Indexstand 104,4 Punkte gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100).
+
 2
 
 Die Leitenden Ärztinnen und Ärzte haben für die Erfüllung ihrer Funktion Anspruch
@@ -592,15 +684,16 @@ c. die Leistungserwartung.
 
 Die administrativ vorgesetzte Stelle legt mit den Co-Chefärztinnen und -ärzten oder
 den Leitenden Ärztinnen oder Ärzten jährlich die zu erreichenden Ziele schriftlich fest.
+
 3
 
 Ergibt das jährliche Beurteilungs- und Fördergespräch mit der administrativ vorgesetzten Stelle, dass die Co-Chefärztin oder der Co-Chefarzt oder die Leitende Ärztin oder
 Arzt die Ziele gemäss Absatz 2 nicht erreicht hat, kann die Direktorin oder der Direktor
 bis maximal 20 Prozent weniger als den festgelegten variablen Lohn auszahlen.
 
-14
+8
 
-Nr. 822a
+Nr. 822a-A1
 
 4
 
@@ -615,18 +708,17 @@ wesentlich, kann ihn die Direktorin oder der Direktor anpassen.
 
 3.9 Ferien
 1
-
-Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte haben Anspruch auf 34 Arbeitstage Ferien pro Kalenderjahr. 11
+Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte haben Anspruch auf 34 Arbeitstage Ferien pro Kalenderjahr.
 2
 
 Sie haben den Ferienbezug mit der Chefärztin oder dem Chefarzt abzusprechen.
 
-3.10 12 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+3.10 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte sind bei der
 Vorsorgestiftung des Verbandes der Schweizerischen Assistenz- und Oberärztinnen und
 -ärzte (VSAO) versichert.
 
-3.11 13 Rechtsverweis
+3.11 Rechtsverweis
 Im Übrigen gelten für die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und
 Ärzte die allgemeinen Rechte und Pflichten für Chefärztinnen und -ärzte gemäss den
 Ziffern 2.5, 2.8–2.10, 2.13, 2.17–2.18 und 2.22 des Abschnitts A dieses Anhangs.
@@ -638,28 +730,20 @@ Ziffern 2.5, 2.8–2.10, 2.13, 2.17–2.18 und 2.22 des Abschnitts A dieses Anha
 Bewilligungsinhaberinnen und -inhaber im Sinn der nachfolgenden Bestimmungen
 sind Chefärztinnen und -ärzte, Co-Chefärztinnen und -ärzte und Leitende Ärztinnen und
 Ärzte.
-
 2
+
 Der Spitalrat erteilt die Bewilligung zur privatärztlichen Tätigkeit. Damit erhalten die
 Bewilligungsinhaberinnen und -inhaber die Befugnis, im Namen und auf Rechnung der
-
-11
-12
-13
-
-Fassung gemäss Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).
-Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 403).
-Fassung gemäss Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).
-
-Nr. 822a
-
-15
-
 Luzerner Psychiatrie privatärztliche Leistungen zu erbringen. Die Bewilligung kann
 sachlich und zeitlich eingeschränkt werden.
 3
 
 Die privatärztliche Tätigkeit erstreckt sich auf
+
+Nr. 822a-A1
+
+9
+
 a. die stationäre Behandlung von Patientinnen und Patienten der I. und II. Klasse der
 Privatabteilung,
 b. die ambulante Behandlung von Patientinnen und Patienten der privaten Sprechstunde, der Konsilien und konsiliarischen Beratungen,
@@ -674,6 +758,7 @@ Räumen, mit den Einrichtungen und dem Personal ihres Zuständigkeitsbereiches a
 Die Gebühren für die medizin-technischen und die ärztlichen Leistungen, die im Zusammenhang mit der privatärztlichen Tätigkeit erbracht werden, stehen dem Betrieb zu.
 Die Bewilligungsinhaberinnen und -inhaber werden für die persönlich erbrachten privatärztlichen Leistungen mit dem variablen Lohn gemäss Abschnitt 2.16 bzw. 3.8 entschädigt. Für die Berechnung der Gebühren gilt das Tarifreglement der Luzerner Psychiatrie.
 6
+
 Die Verwaltung der Luzerner Psychiatrie stellt für alle Leistungen aus der privatärztlichen Tätigkeit Rechnung und besorgt das Inkasso. Die Bewilligungsinhaberinnen und inhaber haben ihr sofort nach Abschluss der Behandlung oder des Gutachtens die erbrachten Leistungen auf dem offiziellen Formular zu melden.
 
 B. Oberärztinnen und -ärzte
@@ -692,15 +777,14 @@ von fünf Jahren verlängert, hat es die Wirkung eines unbefristeten Arbeitsverh
 In der Regel gelten die ersten drei Monate des befristeten und des unbefristeten Arbeitsverhältnisses als Probezeit. Die Probezeit entfällt in der Regel bei der Verlängerung
 oder Umgestaltung.
 
-16
-
-Nr. 822a
-
 4
-
 Das Arbeitsverhältnis kann in besonderen Fällen mit öffentlich-rechtlichem Vertrag
 begründet werden. Dieser kann hinsichtlich des Besoldungsanspruchs, der Vergütungen,
 der Arbeitszeit, der Ferien, der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses vom Personalreglement und vom Personalgesetz abweichen.
+
+10
+
+Nr. 822a-A1
 
 2 Rechte und Pflichten
 2.1 Stellenbeschreibung
@@ -709,7 +793,7 @@ oder eines Oberarztes beizulegen.
 
 2.2 Besoldung
 Die Besoldung richtet sich nach der Besoldungsordnung für das Staatspersonal vom
-24. Juni 2002 14 sowie der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 15, sofern in diesem Reglement nichts anderes geregelt ist.
+24. Juni 2002 3 sowie der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 4, sofern in diesem Reglement nichts anderes geregelt ist.
 
 2.3 Einreihung und Lohnfestlegung
 1
@@ -727,16 +811,6 @@ können auch in pauschaler Form entrichtet werden.
 Auf den gemäss 2.3 festgelegten Lohn wird aufgrund der längeren Arbeitszeit eine
 Funktionszulage von in der Regel 20 Prozent gewährt.
 
-14
-15
-
-SRL Nr. 73. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 73a. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 822a
-
-17
-
 2.5 Lohnveränderung
 1
 
@@ -746,6 +820,15 @@ Besoldungsverordnung für das Staatspersonal fest.
 Kann aufgrund der Beschäftigungsdauer keine Beurteilung vorgenommen werden,
 setzt die Direktorin oder der Direktor die Lohnveränderung innerhalb der Lohnklasse
 nach der Entwicklung der nutzbaren Erfahrung fest.
+3
+4
+
+SRL Nr. 73. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 73a. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 822a-A1
+
+11
 
 2.6 Vergütungen
 Die §§ 16–19 der Besoldungsverordnung für das Staatspersonal kommen mit Ausnahme
@@ -754,10 +837,8 @@ von § 16 Absätze 2 und 3 sowie § 19 Absätze 1–3 nicht zur Anwendung.
 2.7 Arbeitszeit
 1
 
-Die Arbeitszeit und der Pikettdienst richten sich nach den Bestimmungen der Personalverordnung vom 24. September 2002 16 und der Besoldungsverordnung für das
-Staatspersonal, sofern nichts anderes geregelt ist.
+Die Arbeitszeit und der Pikettdienst richten sich nach den Bestimmungen der Personalverordnung vom 24. September 2002 5 und der Besoldungsverordnung für das Staatspersonal, sofern nichts anderes geregelt ist.
 2
-
 Die allgemeine wöchentliche Arbeitszeit beträgt im Jahresdurchschnitt 50 Stunden.
 Ende Kalenderjahr wird ein Arbeitszeitsaldo in dem Ausmass geschuldet beziehungsweise gutgeschrieben, um das die durchschnittliche Jahresarbeitszeit von 45 Stunden pro
 Woche unterschritten beziehungsweise von 55 Stunden pro Woche übertroffen wird. Die
@@ -766,7 +847,6 @@ Direktorin oder der Direktor kann bezüglich Arbeitszeit Sonderbestimmungen erla
 
 Die allfällige Ausgleichung des positiven oder negativen Arbeitszeitsaldos über die
 Besoldung berechnet sich auf der Basis der allgemeinen wöchentlichen Arbeitszeit.
-
 4
 
 Die individuelle Arbeitszeit richtet sich nach den Dienstplänen.
@@ -775,7 +855,6 @@ Die individuelle Arbeitszeit richtet sich nach den Dienstplänen.
 
 Innert vier Wochen sind höchstens zwei Pikettdienste am Arbeitsplatz zu leisten. Darüber hinaus geleistete Pikettdienste am Arbeitsplatz gelten als Arbeitszeit.
 6
-
 Die Zeitgutschrift für eine besoldete Abwesenheit beträgt pro Arbeitstag ein Fünftel
 der allgemeinen wöchentlichen Arbeitszeit.
 
@@ -783,22 +862,23 @@ der allgemeinen wöchentlichen Arbeitszeit.
 Interne und externe Weiter- und Fortbildungen, die zur Erlangung oder Erhaltung eines
 Facharzttitels notwendig sind, gelten als Arbeitszeit.
 
-16
+2.9 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+Die Oberärztinnen und -ärzte sind bei der Vorsorgestiftung des Verbandes der schweizerischen Assistenz- und Oberärztinnen und -ärzte (VSAO) versichert.
+
+5
 
 SRL Nr. 52
 
-18
+12
 
-Nr. 822a
-
-2.9 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-Die Oberärztinnen und -ärzte sind bei der Vorsorgestiftung des Verbandes der schweizerischen Assistenz- und Oberärztinnen und -ärzte (VSAO) versichert.
+Nr. 822a-A1
 
 C. Spitalfachärztinnen und -ärzte
 1 Allgemeines
 1.1 Spitalfachärztin und -facharzt
-Die Spitalfachärztin oder der Spitalfacharzt wird für Dienstleistungen in einem bestimmten Fachgebiet auf unbestimmte Zeit gewählt. Die Wahl setzt in der Regel eine
-abgeschlossene ärztliche Fachausbildung voraus.
+Die Spitalfachärztin oder der Spitalfacharzt wird für Dienstleistungen in einem
+bestimmten Fachgebiet gewählt. Die Wahl kann auf bestimmte oder unbestimmte Zeit
+erfolgen. Sie setzt in der Regel eine abgeschlossene ärztliche Fachausbildung voraus.
 
 1.2 Art und Begründung der Anstellung
 Das Anstellungsverhältnis zwischen der Luzerner Psychiatrie und der Spitalfachärztin
@@ -815,9 +895,13 @@ eines Spitalfacharztes beizulegen.
 Die Besoldung der Spitalfachärztinnen und -ärzte richtet sich nach den Funktionsketten
 «Spezialisierte Fachbearbeitung» und «Leitung spezialisierter Fachbereich» des Anhangs 1 der Besoldungsverordnung für das Staatspersonal.
 
-Nr. 822a
+2.3 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+Die Spitalfachärztinnen und -ärzte sind bei der Vorsorgestiftung des Verbandes der
+Schweizerischen Assistenz- und Oberärztinnen und -ärzte (VSAO) versichert.
 
-19
+Nr. 822a-A1
+
+13
 
 D. Assistenzärztinnen und -ärzte
 1 Allgemeines
@@ -833,9 +917,8 @@ Arbeitsverhältnis umgewandelt werden.
 
 2 Rechte und Pflichten
 2.1 Besoldung
-Die Besoldung richtet sich nach der Besoldungsordnung für das Staatspersonal vom 24.
-Juni 2002 sowie der Besoldungsverordnung für das Staatspersonal vom 24. September
-2002.
+Die Besoldung richtet sich nach der Besoldungsordnung für das Staatspersonal vom
+24. Juni 2002 sowie der Besoldungsverordnung für das Staatspersonal vom 24. September 2002.
 
 2.2 Einreihung und Lohnfestlegung
 1
@@ -856,15 +939,11 @@ Die Lohnveränderung richtet sich nach den Vorgaben des Spitalrates.
 
 2
 
-... 17
+...
 
-17
+14
 
-Aufgehoben durch Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 403).
-
-20
-
-Nr. 822a
+Nr. 822a-A1
 
 2.5 Vergütungen
 1
@@ -872,7 +951,6 @@ Nr. 822a
 Die Vergütungen richten sich nach den zwingenden Vorschriften des Arbeitsgesetzes.
 Die §§ 16–19 der Besoldungsverordnung für das Staatspersonal kommen mit Ausnahme
 von § 16 Absätze 2 und 3 sowie § 19 Absätze 1 und 2 nicht zur Anwendung.
-
 2
 
 Arbeitsbereitschaft in der Klinik gilt als Arbeitszeit. Die Wahlbehörde kann im Wahlbeschluss festlegen, dass für arbeitsfreie Zeit ab einer halben Stunde bei Arbeitsbereitschaft in der Klinik der Lohn um einen bestimmten Prozentsatz reduziert wird, höchstens aber um 30 Prozent.
@@ -892,7 +970,8 @@ Bei Beendigung des Arbeitsverhältnisses ist ein Arbeitszeitsaldo in dem Ausmass
 unterschreitet beziehungsweise 50 Stunden pro Woche übertrifft.
 4
 
-Der Wert einer Über- beziehungsweise Minderstunde berechnet sich auf der Basis einer 46-Stunden-Woche.
+Der Wert einer Über- beziehungsweise Minderstunde berechnet sich auf der Basis
+einer 46-Stunden-Woche.
 
 5
 
