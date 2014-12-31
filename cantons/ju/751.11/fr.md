@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "751.11"
 title: "Loi concernant l'entretien et la correction des eaux"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/47252/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/47256/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8878"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ format: "pdf"
 
 Loi
 concernant l'entretien et la correction des eaux
+(Abrogée le 28 octobre 2015, avec effet au 1er février 2016)
 du 26 octobre 1978
 
 L'Assemblée constituante de la République et Canton du Jura,
@@ -55,12 +56,12 @@ dommage, d'amarrer les bateaux et radeaux aussi dans d'autres endroits
 que ceux désignés par l'autorité.
 2
 
-L'Office des eaux et de la protection de la nature fixe la direction et la
-largeur du chemin de halage, ainsi que les conditions de son usage.
-L'établissement et l'entretien de ce chemin sont à la charge de l'Etat, sauf
-dans les cas où il existe des obligations de droit privé. S'il est établi de
-nouveaux chemins de halage, les propriétaires riverains auront droit à
-une indemnité pour la cession de leur terrain.
+L'Office de l'environnement10) fixe la direction et la largeur du chemin de
+halage, ainsi que les conditions de son usage. L'établissement et
+l'entretien de ce chemin sont à la charge de l'Etat, sauf dans les cas où il
+existe des obligations de droit privé. S'il est établi de nouveaux chemins
+de halage, les propriétaires riverains auront droit à une indemnité pour la
+cession de leur terrain.
 Art. 5 Les flotteurs peuvent circuler sur les bords des rivières sur
 lesquelles le flottage à bûches perdues se pratique, en tant que cela est
 nécessaire pour dégager et dévaler le bois de flottage; mais ils sont tenus
@@ -88,30 +89,30 @@ particuliers assujettis à l'entretien des digues.
 
 751.11
 
-Art. 7 L'Office des eaux et de la protection de la nature fixe, pour autant
-que les besoins l'exigent, les ports et les lieux d'abordage sur les rives
-des eaux publiques, ainsi que les passages et issues. Les propriétaires
-obligés de céder leur terrain, ou auxquels une servitude serait imposée à
-cet effet, auront droit à un entier dédommagement.
+Art. 7 L'Office de l'environnement10) fixe, pour autant que les besoins
+l'exigent, les ports et les lieux d'abordage sur les rives des eaux
+publiques, ainsi que les passages et issues. Les propriétaires obligés de
+céder leur terrain, ou auxquels une servitude serait imposée à cet effet,
+auront droit à un entier dédommagement.
 SECTION 2 : Surveillance et entretien
 Art. 8 1 L'entretien et l'usage des eaux du domaine public sont placés
 sous la surveillance de l'Etat.
 2
 
-Dans les endroits où cela paraîtra nécessaire, l'Office des eaux et de la
-protection de la nature, sur la proposition de l'administration des travaux
+Dans les endroits où cela paraîtra nécessaire, l'Office de
+l'environnement10), sur la proposition de l'administration des travaux
 publics, fixera la largeur normale des lits de rivières et le système des
 travaux de défense à exécuter.
 Art. 9 1 Les constructions et ouvrages qui exercent de l'influence sur le
 niveau et le cours des eaux, soit sur la sûreté du lit ou des bords, ou qui
 modifient les lignes actuelles des rives, ne peuvent être rétablis sans
-l'autorisation de l'Office des eaux et de la protection de la nature.
+l'autorisation de l'Office de l'environnement10).
 2
 
 Pour tous les ouvrages et constructions à l'usage de l'industrie (travaux
 hydrauliques, rouages, canaux d'usines), de même que pour
 l'établissement de ponts, passerelles et bacs, une autorisation de l'Office
-des eaux et de la protection de la nature est également nécessaire.
+de l'environnement10) est également nécessaire.
 3
 
 Cette autorité pourra ordonner la démolition, aux frais des
@@ -124,8 +125,7 @@ exploitation est défendue par l'autorité.
 Art. 10 1 Les terrains boisés bordant les rives, et les autres fonds dont le
 produit en bois sert à l'entretien des travaux hydrauliques, soit en vertu de
 titres, soit en vertu de l'usage, ne peuvent être détournés de leur
-destination sans la permission de l'Office des eaux et de la protection de
-la nature.
+destination sans la permission de l'Office de l'environnement10).
 
 3
 
@@ -140,15 +140,14 @@ l'organisation du Gouvernement et de l'administration.
 3
 
 Les fonds riverains garnis de bois, qui jusqu'à présent n'ont pas eu cette
-destination, peuvent y être affectés par ordre de l'Office des eaux et de la
-protection de la nature, de même que les terrains pris sur le lit d'une
-rivière. Il sera toutefois accordé une indemnité aux possesseurs de droits
-privés.
+destination, peuvent y être affectés par ordre de l'Office de
+l'environnement10), de même que les terrains pris sur le lit d'une rivière. Il
+sera toutefois accordé une indemnité aux possesseurs de droits privés.
 4
 
-Si la défense des rives d'un cours d'eau l'exige, l'Office des eaux et de
-la protection de la nature peut arrêter que d'autres héritages riverains
-seront encore destinés à la plantation de bois de digues et que leurs
+Si la défense des rives d'un cours d'eau l'exige, l'Office de
+l'environnement10) peut arrêter que d'autres héritages riverains seront
+encore destinés à la plantation de bois de digues et que leurs
 propriétaires seront expropriés à cet effet.
 5
 
@@ -160,7 +159,7 @@ nature.
 Les dispositions du présent article sont aussi applicables aux fonds
 riverains boisés qui appartiennent à l'Etat.
 Art. 11 Les capitaux et fonds dont le produit est affecté à l'entretien des
-travaux de défense ne peuvent, sans l' autorisation du Département de
+travaux de défense ne peuvent, sans l'autorisation du Département de
 l'Environnement et de l'Equipement, être détournés de leur destination.
 Leur administration est placée sous la surveillance de l'Etat.
 Art. 12 1 L'obligation de faire des travaux de défense sur les rives et de
@@ -273,9 +272,14 @@ Art. 21 Les règlements et cadastres seront établis par les conseils
 communaux respectifs, qui mettront les intéressés à même de faire leurs
 propositions. Si l'arrondissement de digues comprend plusieurs
 communes, le règlement sera établi par une commission dont chaque
-conseil communal nommera deux membres. L'Office des eaux et de la
-protection de la nature peut, au besoin, se charger de diriger les
-délibérations.
+conseil
+communal
+nommera
+deux
+membres.
+L'Office
+de
+l'environnement10) peut, au besoin, se charger de diriger les délibérations.
 Art. 22 1 La sanction des règlements et cadastres appartient au
 Département de l'Environnement et de l'Equipement, qui pourra, après
 avoir entendu le conseil communal, y introduire tels changements et
@@ -291,8 +295,7 @@ adopter un règlement et un cadastre basés sur cette enquête.
 Art. 23 Les charges concernant l'entretien des digues ou arrière-digues
 ne peuvent être transmises à des tiers, si elles sont créées par la
 présente loi. Celles qui reposent sur des titres privés ne sont
-transmissibles qu'avec l'assentiment de l'Office des eaux et de la
-protection de la nature.
+transmissibles qu'avec l'assentiment de l'Office de l'environnement10).
 Art. 24 La commune est responsable envers l'Etat de l'entretien des
 digues ou arrière-digues, sauf son recours contre les arrondissements de
 digues et contre les redevables.
@@ -306,6 +309,7 @@ Le maître-digueur pourra surveiller plusieurs arrondissements.
 7
 
 751.11
+
 3
 
 La nomination des maîtres-digueurs est soumise à l'approbation du
@@ -323,7 +327,6 @@ sera à la charge des arrondissements intéressés. Ce salaire, qui est une
 conséquence de l'obligation d'entretien, sera, au besoin, fixé par le
 Département de l'Environnement et de l'Equipement.
 SECTION 4 : Mode de procéder en cas de contestation de retard
-
 Art. 26 1 Toutes les charges et servitudes créées par les articles 4 à 25
 inclusivement de la présente loi, ou par un règlement adopté et
 sanctionné en vertu de ses dispositions, seront considérées comme
@@ -356,33 +359,32 @@ est fixé par le juge compétent en matière d'expropriation.
 
 Art. 27 1 Toute personne intéressée à l'entretien d'une rivière ou d'une
 eau du domaine public peut, en cas de négligence dans cet entretien,
-demander à l'Office des eaux et de la protection de la nature l'intervention
-de l'autorité. Elle a le droit de former la même demande, lorsque, sans y
-être autorisé par l'autorité compétente, quelqu'un a fait des constructions
-ou opéré, sur les bords ou dans le lit de la rivière, des changements
-qu'elle estime lui être préjudiciables ou lorsque des travaux autorisés sont
-mal exécutés.
+demander à l'Office de l'environnement10) l'intervention de l'autorité. Elle a
+le droit de former la même demande, lorsque, sans y être autorisé par
+l'autorité compétente, quelqu'un a fait des constructions ou opéré, sur les
+bords ou dans le lit de la rivière, des changements qu'elle estime lui être
+préjudiciables ou lorsque des travaux autorisés sont mal exécutés.
 2
 
 Les maîtres-digueurs et les autorités communales, de même que toutes
 les autorités, les fonctionnaires ou employés préposés aux travaux
 hydrauliques, sont tenus de faire la même demande, dès qu'ils ont
 connaissance de l'état des choses.
-Art. 28 1 Si la demande émane d'un particulier intéressé, l'Office des
-eaux et de la protection de la nature entendra aussi l'autorité ou le
-fonctionnaire auquel il appartiendrait de réclamer l'accomplissement de la
-prestation dans le cas où la demande serait fondée.
+Art. 289) 1 Si la demande émane d'un particulier intéressé, l'Office de
+l'environnement entendra aussi l'autorité, le fonctionnaire ou l'employé
+auquel il appartiendrait de réclamer l'accomplissement de la prestation
+dans le cas où la demande serait fondée.
 2
 
-Si ce fonctionnaire ou cette autorité adhère à la demande, il sera
-considéré comme demandeur.
+Le cas échéant, le fonctionnaire, l'employé ou l'autorité qui adhère à la
+demande sera considéré comme demandeur.
 3
 
-S'il n'y adhère pas, le réclamant pourra poursuivre l'accomplissement de
-la prestation comme demandeur privé.
+A défaut d'adhésion à la demande, le réclamant pourra poursuivre
+l'accomplissement de la prestation comme demandeur privé.
 Art. 29 Au lieu d'ordonner des avances de fonds dans les contestations
-relatives à l'entretien des digues ou arrière-digues, l'Office des eaux et de
-la protection de la nature prescrira directement, si les circonstances le
+relatives à l'entretien des digues ou arrière-digues, l'Office de
+l'environnement10) prescrira directement, si les circonstances le
 permettent, l'accomplissement de la prestation; s'il n'est pas encore
 définitivement constaté qu'elle incombe à d'autres redevables, il la mettra
 à la charge de la commune, sans préjudice du droit réservé à celle-ci de
@@ -393,13 +395,15 @@ Art. 30 1 A tout jugement administratif prescrivant, soit provisoirement,
 soit définitivement, l'accomplissement d'une prestation, pourra être jointe
 la commination d'une peine pécuniaire en rapport avec les circonstances
 pour chaque jour, semaine ou mois de retard.
+
+9
+
+751.11
+
 2
 
 Cette peine sera encourue dès que le retard aura eu lieu et sera
 officiellement constaté.
-9
-
-751.11
 3
 
 La peine sera infligée sans préjudice de l'obligation de réparer le
@@ -426,31 +430,29 @@ Art. 33 1 Les constructions ou travaux quelconques qui exercent
 l'influence sur le cours ou le niveau des eaux ou sur la sûreté du lit ou des
 bords, ne peuvent être établis qu'avec la permission des autres
 propriétaires riverains intéressés ou, s'il n'en existe pas, avec
-l'autorisation de l'Office des eaux et de la protection de la nature. Cette
-autorisation ne sera accordée que dans le cas où les constructions ou
-travaux ne laisseraient prévoir aucun danger pour les autres propriétaires,
-et sous réserve des droits de ceux-ci à la jouissance de l'eau, de même
-que des droits des tiers.
+l'autorisation de l'Office de l'environnement10). Cette autorisation ne sera
+accordée que dans le cas où les constructions ou travaux ne laisseraient
+prévoir aucun danger pour les autres propriétaires, et sous réserve des
+droits de ceux-ci à la jouissance de l'eau, de même que des droits des
+tiers.
 2
 
 Les constructions et travaux destinés à l'usage de l'industrie (travaux
 hydrauliques, rouages et canaux d'usine) ne peuvent être établis qu'avec
-la permission de l'Office des eaux et de la protection de la nature.
+la permission de l'Office de l'environnement10).
 Art. 34 1 Tout propriétaire riverain doit contribuer, en proportion de la
 longueur de ses rives, au curage, à l'entretien et à la réparation du lit et
 des rives5).
+10
+
+751.11
 2
 
 Sont réservées les conventions privées qui dérogent à ce principe.
 
-10
-
-751.11
-
 Art. 35 Les différends concernant les droits et les obligations résultant
 des articles 31 à 34 sont du ressort des tribunaux. Sont exceptées les
-décisions de l'Office des eaux et de la protection de la nature prévues par
-l'article 33.
+décisions de l'Office de l'environnement10) prévues par l'article 33.
 SECTION 2 : Eaux du domaine privé placées sous la surveillance de
 l'Etat
 Art. 36 1 Le Département de l'Environnement et de l'Equipement peut
@@ -463,9 +465,10 @@ négliger leur entretien.
 
 Toute personne menacée ou lésée dans ses intérêts par un cours d'eau
 de cette espèce a le droit de proposer qu'il soit placé sous la surveillance
-de l'Etat. Les autorités communales, les fonctionnaires de l'administration
-forestière et tous les fonctionnaires et autorités chargés de surveiller la
-police des eaux sont tenus de faire cette même proposition.
+de l'Etat. Les autorités communales, les fonctionnaires et employés de
+l'administration forestière et tous les fonctionnaires, employés et autorités
+chargés de surveiller la police des eaux sont tenus de faire cette même
+proposition.9)
 Art. 37 Les dispositions des articles 8 à 30 inclusivement sont
 applicables aux eaux privées placées sous la surveillance de l'Etat
 comme aux eaux du domaine public.
@@ -482,17 +485,17 @@ menacées.
 
 Sont comprises dans les travaux de défense à exécuter, les plantations
 d'arbres sur les berges des rives.
+
+11
+
+751.11
+
 3
 
 Dans les règlements relatifs aux digues, on pourra aussi placer sous
 une surveillance spéciale les bois qui existent déjà sur les berges des
 rives, et défendre, sous peine d'amende, toute extirpation ou modification
 de ces bois qui favoriserait la capture des digues (art. 45).
-
-11
-
-751.11
-
 CHAPITRE III : Dispositions diverses
 Art. 39 1 Dans les cas de danger imminent d'inondation, toutes les
 communes et les particuliers du voisinage sont tenus de prêter
@@ -500,9 +503,8 @@ immédiatement secours, tant en travaux manuels qu'en voiturages, pour
 exécuter les ouvrages qu'exige l'éloignement du danger.
 2
 
-En l'absence d'un fonctionnaire de l'Office des eaux et de la protection
-de la nature, les autorités communales se chargeront de la direction des
-travaux.
+En l'absence d'un employé de l'Office de l'environnement, les autorités
+communales se chargeront de la direction des travaux.9)
 3
 
 Dans tous les cas semblables, ces dernières fourniront les hommes et
@@ -525,27 +527,25 @@ Il sera déposé à chaque Recette et Administration de district un extrait
 de la carte fluviale pour la partie qui concerne le district, et il y sera établi
 et tenu un recueil des règlements, instructions et arrêtés concernant les
 eaux du district.
-Art. 41 1 L'Office des eaux et de la protection de la nature devra visiter
-au moins une fois par un, et aussi souvent que les circonstances
-l'exigeront ou qu'il en sera requis par l'autorité supérieure, les eaux qui
-font partie du domaine public ou qui sont placées sous la surveillance de
-l'autorité; en règle générale, la visite annuelle aura lieu dans le courant de
-septembre ou d'octobre.
-2
-
-Dans chaque commune ou arrondissement de digues, des délégués de
-la commune et le maître-digueur participeront à la visite.
+Art. 41 1 L'Office de l'environnement10) devra visiter au moins une fois
+par un, et aussi souvent que les circonstances l'exigeront ou qu'il en sera
+requis par l'autorité supérieure, les eaux qui font partie du domaine public
+ou qui sont placées sous la surveillance de l'autorité; en règle générale, la
+visite annuelle aura lieu dans le courant de septembre ou d'octobre.
 
 12
 
 751.11
 
+2
+
+Dans chaque commune ou arrondissement de digues, des délégués de
+la commune et le maître-digueur participeront à la visite.
 3
 
-L'Office des eaux et de la protection de la nature adressera au
-Département de l'Environnement et de l'Equipement un rapport sur l'état
-des eaux, ainsi que sur les constructions ou réparations qu'il estimera
-nécessaires.
+L'Office de l'environnement10) adressera au Département de
+l'Environnement et de l'Equipement un rapport sur l'état des eaux, ainsi
+que sur les constructions ou réparations qu'il estimera nécessaires.
 4
 
 Le résultat de la visite, en ce qui concerne les travaux et réparations à
@@ -579,20 +579,20 @@ constructions ou travaux le long d'eaux publiques ou placées sous la
 surveillance de l'Etat, qui y auront fait des changements sans avoir
 obtenu la permission requise par la loi, ou qui, contrairement aux
 défenses, auront extrait des matériaux du lit d'une rivière;
-b) ceux qui, contrairement à l'article 10, auront, sans permission, enlevé
-à sa destination du bois destiné à l'entretien de travaux
-d'endiguement;
 
 13
 
 751.11
+b) ceux qui, contrairement à l'article 10, auront, sans permission, enlevé
+à sa destination du bois destiné à l'entretien de travaux
+d'endiguement;
 c) ceux qui, contrairement à l'article 33 et sans l'autorisation de l'Office
-des eaux et de la protection de la nature, auront exécuté des
-constructions et travaux destinés à l'usage d'une industrie, ou changé
-des constructions et travaux de cette nature déjà existants;
-d) ceux qui, en cas de danger imminent d'inondation et au mépris de
-l'article 39, ne se seront pas conformés aux ordres des autorités et
-fonctionnaires.
+de l'environnement10), auront exécuté des constructions et travaux
+destinés à l'usage d'une industrie, ou changé des constructions et
+travaux de cette nature déjà existants;
+d)9) ceux qui, en cas de danger imminent d'inondation et au mépris de
+l'article 39, ne se seront pas conformés aux ordres des autorités,
+fonctionnaires et employés publics.
 Art. 45 Toute contravention aux ordonnances, arrêtés ou ordres de
 l'autorité ayant pour objet l'exécution ou le maintien de la présente loi,
 sera punie d'une amende de 1 à 100 francs, pourvu que l'ordonnance,
@@ -612,11 +612,6 @@ maximum de 50 francs, et alors le juge ne pourra prononcer une amende
 plus forte que celle qui a été édictée.
 Art. 47 Le contrevenant sera toujours condamné à la réparation du
 dommage causé.
-
-14
-
-751.11
-
 Art. 48 Le Gouvernement fixe la date de l'entrée en vigueur7) de la
 présente loi.
 Delémont, le 26 octobre 1978
@@ -625,27 +620,36 @@ AU NOM DE L'ASSEMBLEE CONSTITUANTE
 DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
+14
+
+751.11
 
 1)
-2)
-
-3)
-4)
-5)
-6)
-7)
-8)
 
 RSJU 101
 Introduit par l'art. 78 de la loi du 20 mai 1998 sur les forêts, en vigueur depuis le 1er
 janvier 1999 (RSJU 921.11)
+3)
 RSJU 175.1
+4)
 Voir art. 641 et suivants et 667 et suivants du Code civil suisse (RS 210)
+5)
 Voir art. 704 et suivants du Code civil suisse (RS 210)
+6)
 RSJU 923.11
+7)
 1er janvier 1979
+8)
 Abrogé par le ch. XIX de la loi du 23 mai 2012 portant modification des actes législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
 l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
+9)
+Nouvelle teneur selon le ch. XXXII de la loi du 1er octobre 2014 portant modification
+des actes législatifs liés au changement de statut des magistrats, fonctionnaires, employés de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
+10)
+Nouvelle dénomination selon la modification du 20 juin 2007 du décret d'organisation
+du Gouvernement et de l'administration cantonale, en vigueur depuis le 1er janvier
+2008 (RSJU 172.111)
+2)
 
 15
 
