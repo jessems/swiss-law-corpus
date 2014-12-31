@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/185/versions/911/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/185/versions/1567/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2942"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzausgleichsgesetz
 
 (FAG)
 
-Vom 25.06.2009 (Stand 01.01.2013)
+Vom 25.06.2009 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -33,10 +33,10 @@ beschliesst:[^2]
 
 ###### § 2 Regelungsbereich
 
-<sup>1</sup> Dieses Gesetz regelt
+<sup>1</sup> Dieses Gesetz regelt:
 
-- a. den Finanzausgleich unter den Einwohnergemeinden,
-- b. die Äufnung des Ausgleichsfonds durch die Einwohnergemeinden sowie die Beiträge daraus an die Einwohnergemeinden,
+- a. den Finanzausgleich unter den Einwohnergemeinden;
+- b. die Äufnung des Ausgleichsfonds durch die Einwohnergemeinden sowie die Beiträge daraus an die Einwohnergemeinden;
 - c. die Abgeltung von Sonderlasten der Einwohnergemeinden durch den Kanton.
 
 ###### § 3 Konsultativkommission
@@ -55,7 +55,7 @@ beschliesst:[^2]
 
 <sup>3</sup> Die Steuerkraft einer Einwohnergemeinde ist die Summe ihrer mit den fiktiven Steuerfüssen und -sätzen umgerechneten Steuererträge geteilt durch ihre Einwohnerzahl.
 
-<sup>4</sup> Das Ausgleichsniveau ist 93,5% des Dreijahresdurchschnitts der Steuerkräfte aller Einwohnergemeinden.
+<sup>4</sup> Das Ausgleichsniveau ist 93,5% des 3-Jahres-Durchschnitts der Steuerkräfte aller Einwohnergemeinden.
 
 ###### § 5 Horizontaler Ausgleich
 
@@ -91,7 +91,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Alle Einwohnergemeinden entrichten jährlich einen Beitrag nach Massgabe ihrer Einwohnerzahl in einen kantonalen Fonds (kurz: Ausgleichsfonds).
 
-<sup>2</sup> Der Regierungsrat legt den Beitrag jährlich nach Massgabe des zu erwartenden Bedarfs fest. Der Beitrag darf 30 Fr. pro Einwohnerin oder Einwohner nicht übersteigen.
+<sup>2</sup> Der Regierungsrat legt den Beitrag jährlich nach Massgabe des zu erwartenden Bedarfs fest. Der Beitrag darf CHF 30 pro Einwohnerin oder Einwohner nicht übersteigen.
 
 <sup>3</sup> Aus dem Ausgleichsfonds werden die Zusatz- und die Einzelbeiträge ausgerichtet.
 
@@ -103,9 +103,9 @@ beschliesst:[^2]
 
 <sup>2</sup> Für folgende Bereiche werden Sonderlasten abgegolten:
 
-- a. Bildung,
-- b. Sozialhilfe,
-- c. Nicht-Siedlungsfläche,
+- a. Bildung;
+- b. Sozialhilfe;
+- c. Nicht-Siedlungsfläche;
 - d. kumulierte Sonderlasten.
 
 ###### § 11 Bildung
@@ -148,19 +148,28 @@ beschliesst:[^2]
 
 <sup>3</sup> Die Summe der auszurichtenden Beiträge beträgt 20% der Summe der gemäss den §§ 11-14 berechneten Abgeltungen. Die für diese Abgeltungen auszurichtenden Beiträge werden anteilsmässig vermindert.
 
-# 4 Kompensationsleistung \*
+# 4 Kompensationsleistungen \*
 
 ###### § 15a \* Leistung der Einwohnergemeinden
 
-<sup>1</sup> Zur Kompensation von Aufgabenverschiebungen leisten die Einwohnergemeinden dem Kanton
+<sup>1</sup> Zur Kompensation der Aufgabenverschiebungen «Realschulbautenübernahme» und «Kindes- und Erwachsenenschutzbehörde» leisten die Einwohnergemeinden dem Kanton jährlich CHF 7'550'000. \*
 
-- a. im Jahr 2011 5'586'250 Fr.,
-- b. \* im Jahr 2012 13'407'000 Fr.,
-- c. \* in den folgenden Jahren je 7'550'000 Franken.
+- a. \* …
+- b. \* …
+- c. \* …
 
-<sup>1<sup>bis</sup></sup> Zur Korrektur der Kompensationszahlungen 2011 und 2012 erstattet der Kanton den Einwohnergemeinden insgesamt 6'300'000 Franken zurück. \*
+<sup>1<sup>bis</sup></sup> … \*
 
 <sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
+
+###### § 15b \* Leistung des Kantons, Primarschule
+
+<sup>1</sup> Zur Kompensation der Aufgabenverschiebung «6. Primarschuljahr» leistet der Kanton den Einwohnergemeinden:
+
+- a. im Jahr 2015 CHF 14'537'500,
+- b. in den folgenden Jahren jährlich CHF 34'890'000.
+
+<sup>2</sup> Der Anteil einer Einwohnergemeinde richtet sich nach deren Anzahl Primarschülerinnen und -schüler.
 
 # 5 Schlussbestimmungen
 
@@ -188,7 +197,7 @@ GS 36.1176
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/472)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/1835)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -202,6 +211,14 @@ GS 36.1176
 | 08.03.2012 | 01.01.2013 | § 15a Abs. 1, Bst. b. | geändert | wg. GS 37.893 |
 | 30.05.2013 | 01.01.2013 | § 15a Abs. 1, Bst. c. | geändert | GS 38.228 |
 | 30.05.2013 | 01.01.2013 | § 15a Abs. 1<sup>bis</sup> | eingefügt | GS 38.228 |
+| 18.09.2014 | 01.01.2015 | Titel 4 | geändert | GS 2014.119 |
+| 18.09.2014 | 01.01.2015 | § 15a Abs. 1 | geändert | GS 2014.119 |
+| 18.09.2014 | 01.01.2015 | § 15a Abs. 1, Bst. a. | aufgehoben | GS 2014.119 |
+| 18.09.2014 | 01.01.2015 | § 15a Abs. 1, Bst. b. | aufgehoben | GS 2014.119 |
+| 18.09.2014 | 01.01.2015 | § 15a Abs. 1, Bst. c. | aufgehoben | GS 2014.119 |
+| 18.09.2014 | 01.01.2015 | § 15a Abs. 1<sup>bis</sup> | aufgehoben | GS 2014.119 |
+| 18.09.2014 | 01.01.2015 | § 15b | eingefügt | GS 2014.119 |
+| 18.09.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.119 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -211,13 +228,21 @@ GS 36.1176
 | § 5 Abs. 2 | 17.11.2011 | 01.01.2012 | eingefügt | GS 37.816 |
 | § 6 Abs. 3 | 17.11.2011 | 01.01.2012 | eingefügt | GS 37.816 |
 | Titel 4 | 10.02.2011 | 01.08.2011 | eingefügt | GS 37.509 |
+| Titel 4 | 18.09.2014 | 01.01.2015 | geändert | GS 2014.119 |
 | § 15a | 10.02.2011 | 01.08.2011 | eingefügt | GS 37.509 |
+| § 15a Abs. 1 | 18.09.2014 | 01.01.2015 | geändert | GS 2014.119 |
+| § 15a Abs. 1, Bst. a. | 18.09.2014 | 01.01.2015 | aufgehoben | GS 2014.119 |
 | § 15a Abs. 1, Bst. b. | 08.03.2012 | 01.01.2013 | geändert | wg. GS 37.893 |
+| § 15a Abs. 1, Bst. b. | 18.09.2014 | 01.01.2015 | aufgehoben | GS 2014.119 |
 | § 15a Abs. 1, Bst. c. | 30.05.2013 | 01.01.2013 | geändert | GS 38.228 |
+| § 15a Abs. 1, Bst. c. | 18.09.2014 | 01.01.2015 | aufgehoben | GS 2014.119 |
 | § 15a Abs. 1<sup>bis</sup> | 30.05.2013 | 01.01.2013 | eingefügt | GS 38.228 |
+| § 15a Abs. 1<sup>bis</sup> | 18.09.2014 | 01.01.2015 | aufgehoben | GS 2014.119 |
+| § 15b | 18.09.2014 | 01.01.2015 | eingefügt | GS 2014.119 |
+| Anhang 1 | 18.09.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.119 |
 
 [^1]: GS 29.276, SGS 100
-[^2]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 27. August 2009.
+[^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 27. August 2009.
 [^3]: GS 29.89, SGS 480
 [^4]: GS 36.1180
 [^5]: GS 25.130, SGS 833
