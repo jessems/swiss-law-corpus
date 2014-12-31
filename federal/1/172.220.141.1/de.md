@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/190"
 title: "Vorsorgereglement vom 15. Juni 2007 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks Bund (VRAB)"
 short: "VRAB"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-190-20130701-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-190-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Vorsorgereglement
 für die Angestellten und die Rentenbeziehenden
 des Vorsorgewerks Bund
 (VRAB)
-vom 15. Juni 2007 (Stand am 1. Juli 2013)
+vom 15. Juni 2007 (Stand am 1. Januar 2015)
 
 Das paritätische Organ des Vorsorgewerks Bund (POB),
 gestützt auf Artikel 32c Absatz 3 des Bundespersonalgesetzes vom 24. März 20001,
@@ -69,7 +69,7 @@ BBl 2008 5915
 172.220.141.1
 Art. 3a3
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Vorsorgepläne für Angehörige der besonderen Personalkategorien
 
@@ -131,8 +131,8 @@ der Beiträge an den Sicherheitsfonds BVG bildet Gegenstand einer separaten ansc
 Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt
 am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 Art. 10
 
@@ -209,7 +209,7 @@ am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
 
 172.220.141.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 tiert PUBLICA die Abklärungen betreffend den Leistungsanspruch und entscheidet
 erst nach Eingang der erforderlichen Informationen über den Anspruch.
@@ -258,8 +258,8 @@ des 21. Altersjahres werden sie auch für das Alter versichert.
 
 4
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 Art. 15
 
@@ -326,7 +326,7 @@ Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 
 172.220.141.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 3 Beschränkt PUBLICA gestützt auf Absatz 1 die Versicherungsdeckung, so erlischt
 
@@ -400,8 +400,8 @@ Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 Aufgehoben durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 24. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (BBl 2010 9039).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 Art. 18a12
 
@@ -468,7 +468,7 @@ genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
 
 172.220.141.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 4 Der Arbeitgeber kann den massgebenden Jahreslohn zum Voraus aufgrund des
 
@@ -527,8 +527,8 @@ Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
 am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
 
@@ -576,19 +576,19 @@ Total
 55–70
 
 5,85
-7,00
+7,25
+9,40
+12,50
+
+6,90
 9,00
-12,00
+14,30
+18,75
 
-5,85
-7,90
 12,75
-16,70
-
-11,70
-14,90
-21,75
-28,70
+16,25
+23,70
+31,25
 
 Kaderplan 1, für angestellte Personen ab Lohnklasse 24 bis und mit Lohnklasse 29:
 Altersstaffelung
@@ -611,27 +611,27 @@ Total
 45–54
 55–70
 
-5,85
-7,00
-9,25
-12,25
+5,95
+7,25
+9,70
+12,80
 
-5,85
-7,90
-15,15
-19,05
+6,80
+9,00
+16,90
+21,30
 
-11,70
-14,90
-24,40
-31,30
+12,75
+16,25
+26,60
+34,10
 
 9
 
 172.220.141.1
 c.
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Kaderplan 2, für angestellte Personen ab Lohnklasse 30:
 Altersstaffelung
@@ -654,20 +654,20 @@ Total
 45–54
 55–70
 
-7,15
-8,25
-9,75
-12,75
+7,40
+8,55
+10.25
+13,35
 
-7,15
-9,25
-17,35
-21,25
+8,20
+10,50
+19,25
+23,70
 
-14,30
-17,50
-27,10
-34,00.18
+15,60
+19,05
+29,50
+37,05.18
 
 3 Das Alter für die Festlegung der Sparbeiträge und damit der Altersgutschriften
 
@@ -702,21 +702,20 @@ Verdienst der versicherten Person.22
 
 Sparbeitrags, die Änderung der Höhe oder den vollständigen Verzicht darauf.23
 6 Die Mutation wird jeweils auf den ersten Tag des Folgemonats nach der Meldung
-
 wirksam. Eine erneute Mutation wird frühestens ein halbes Jahr nach der letzten
 Mutation wirksam.24
+
 18
 19
 20
 21
 22
 23
-24
 
 10
 
-Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt
-am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
+Fassung gemäss Ziff. I des Beschlusses des POB vom 15. Okt. 2013, vom BR genehmigt
+am 20. Aug. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2947).
 Aufgehoben durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 24. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (BBl 2010 9039).
 Fassung gemäss Beschluss des POB vom 13. Aug. und 2. Sept. 2009, vom BR genehmigt
@@ -727,11 +726,9 @@ Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
 Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
 am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
-am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
 
@@ -789,13 +786,15 @@ sen Monat kein Beitrag geschuldet. Erfolgt der Austritt der versicherten Person 
 
 und Weiterführung der Vorsorge bei Reduktion des massgebenden Jahreslohnes
 (Art. 29a) sinngemäss.28
-
+24
 25
 
 26
 27
 28
 
+Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
+am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 Ausdruck gemäss Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt
 am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783). Die Änd. ist im ganzen
 Erlass berücksichtigt.
@@ -810,7 +809,7 @@ Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 
 172.220.141.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 4 Beim Tod der versicherten Person ist der Beitrag für den gesamten Monat geschul-
 
@@ -870,8 +869,8 @@ am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
 
@@ -939,7 +938,7 @@ Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 172.220.141.1
 Art. 33
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Meldungen des Einkaufs an die Steuerbehörden
 
@@ -1006,8 +1005,8 @@ Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
 
@@ -1075,7 +1074,7 @@ am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 
 172.220.141.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 e.40 den Rückzahlungen der für Wohneigentum vorbezogenen Beträge oder der
 Einzahlung des aus der Pfandverwertung des Vorsorgeguthabens erzielten
@@ -1149,8 +1148,8 @@ am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
 Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt
 am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
 
@@ -1182,7 +1181,8 @@ geschiedenen Ehegatten oder der geschiedenen Ehegattin übertragen wurde
 
 c.
 
-der Anteil des Guthabens aus freiwilligen Sparbeiträgen, der infolge Teilpensionierung in eine Altersleistung umgewandelt wurde (Art. 38 Abs. 3);
+der Anteil des Sondersparguthabens, der infolge Teilpensionierung in eine
+Altersleistung umgewandelt wurde (Art. 38 Abs. 3);
 
 d.49 der Anteil des Sondersparguthabens, der infolge Teilinvalidität als Kapitalabfindung bezogen wurde (Art. 55 Abs. 1 Bst. b).
 Art. 36b50
@@ -1230,7 +1230,7 @@ genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
 172.220.141.1
 Art. 37
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Beginn und Ende des Anspruchs auf eine Altersleistung
 
@@ -1264,8 +1264,8 @@ schäftigungsgrad in einem oder mehreren Schritten, so hat sie für jede Redukti
 Anspruch auf eine der Reduktion des Beschäftigungsgrades entsprechende Teilaltersleistung.53 Der Teilpensionierungsgrad entspricht der Reduktion des Beschäftigungsgrades.
 2 …54
 3 Das Altersguthaben (Art. 36) sowie ein Sondersparguthaben (Art. 36a) werden bei
-Teilpensionierung anteilmässig in eine Teilaltersleistung nach Artikel 39 umgewandelt. Die verbleibenden Teile des Altersguthabens und eines Guthabens aus freiwilligen Sparbeiträgen werden weitergeführt. Der verbleibende versicherte Verdienst
-wird nach den Bestimmungen über die Teilzeitbeschäftigung (Art. 21) berechnet.55
+Teilpensionierung anteilmässig in eine Teilaltersleistung nach Artikel 39 umgewandelt. Die verbleibenden Teile des Altersguthabens und eines Sondersparguthabens
+werden weitergeführt. Der verbleibende versicherte Verdienst wird nach den Bestimmungen über die Teilzeitbeschäftigung (Art. 21) berechnet.55
 
 51
 52
@@ -1286,8 +1286,8 @@ Aufgehoben durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
 am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
 
@@ -1349,7 +1349,7 @@ am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
 
 172.220.141.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Unterschrift voraus. Statt die Unterschrift beglaubigen zu lassen, kann der Ehegatte
 oder die Ehegattin bei PUBLICA die Zustimmungserklärung persönlich unter Vorlage eines amtlichen Personalausweises unterschreiben.
@@ -1405,8 +1405,8 @@ am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
 Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
 
@@ -1494,7 +1494,7 @@ Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
 
 172.220.141.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 2 Erfüllt
 
@@ -1518,8 +1518,9 @@ Anspruch auf Lebenspartnerrente
 
 1 Beim Tod der versicherten oder rentenbeziehenden Person hat die überlebende
 
-Lebenspartnerin oder der überlebende Lebenspartner Anspruch auf eine Lebenspartnerrente, wenn sie oder er keine Ehegattenrente oder keine aus einem anderen Vorsorgefall bereits laufende Lebenspartnerrente einer Vorsorgeeinrichtung der 2. Säule
-bezieht und:
+Lebenspartnerin oder der überlebende Lebenspartner Anspruch auf eine Lebenspartnerrente, wenn sie oder er keine Ehegattenrente oder keine aus einem anderen
+Vorsorgefall bereits laufende Lebenspartnerrente einer Vorsorgeeinrichtung der 2.
+Säule bezieht und:
 a.69 das 40. Altersjahr vollendet hat und mit der verstorbenen Person mindestens
 in den letzten fünf Jahren vor dem Tod ununterbrochen eine Lebenspartnerschaft geführt hat; oder
 b.
@@ -1547,8 +1548,8 @@ Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
 
@@ -1615,7 +1616,7 @@ beim Tod einer versicherten Person, die das 65. Altersjahr noch nicht erreicht h
 
 172.220.141.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 b.
 
@@ -1678,8 +1679,8 @@ Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
 am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
 
@@ -1741,7 +1742,7 @@ Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 172.220.141.1
 c.
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 beim Tod einer versicherten Person, die das 65. Altersjahr vollendet hat:
 – einen Sechstel der im Zeitpunkt des Todes von der versicherten Person
@@ -1810,8 +1811,8 @@ Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
 Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
 
@@ -1875,7 +1876,7 @@ am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 172.220.141.1
 Art. 52a81
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Ende des Anspruchs
 
@@ -1945,8 +1946,8 @@ am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
 am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
 
@@ -1979,8 +1980,7 @@ des gemäss Absatz 2 gebildeten Altersguthabens, der durch das Ende des Anspruch
 auf die Invalidenrente wieder aktiv wird.85
 Art. 5586
 
-Behandlung eines Guthabens aus freiwilligen Sparbeiträgen
-bei Invalidität
+Behandlung eines Sondersparguthabens bei Invalidität
 
 1 Bei Teilinvalidität kann die anspruchsberechtigte Person ein Sondersparguthaben
 
@@ -2003,11 +2003,14 @@ Art. 56
 Umfang des Anspruchs auf eine Invalidenrente
 
 Die invalide Person hat Anspruch auf:
+a.
 
 84
 85
 86
 
+eine Viertelsrente bei einer Invalidität im Sinne des IVG von mindestens
+40 Prozent;
 Fassung des letzten Satzes gemäss Beschluss des POB vom 8. Sept. 2010, vom BR
 genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
 Eingefügt durch Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
@@ -2019,12 +2022,7 @@ am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 
 172.220.141.1
 
-Bundespersonal
-
-a.
-
-eine Viertelsrente bei einer Invalidität im Sinne des IVG von mindestens
-40 Prozent;
+Bundesrat und Bundesverwaltung
 
 b.
 
@@ -2077,6 +2075,10 @@ nicht berücksichtigt.89
 
 teilweise bezahlten Urlaubs, ist für die Berechnung der Invalidenrente der letzte
 versicherte Verdienst vor Beginn des Urlaubs massgebend.
+6 Für die Berechnung der Hinterlassenenrenten nach den Artikeln 46 Absatz 1 Buch-
+
+stabe a und Artikel 48 Absatz 1 Buchstabe a sind der versicherte Verdienst und das
+Altersguthaben im Zeitpunkt des Todes massgebend.
 
 87
 88
@@ -2091,16 +2093,12 @@ am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 Fassung des letzten Satzes gemäss Beschluss des POB vom 8. Sept. 2010, vom BR
 genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
+
+Art. 58
 
 172.220.141.1
-
-6 Für die Berechnung der Hinterlassenenrenten nach den Artikeln 46 Absatz 1 Buch-
-
-stabe a und Artikel 48 Absatz 1 Buchstabe a sind der versicherte Verdienst und das
-Altersguthaben im Zeitpunkt des Todes massgebend.
-Art. 58
 
 Anspruch auf Invaliden-Kinderrente
 
@@ -2137,6 +2135,7 @@ Vorschriften festgelegten Anteile an der Finanzierung der effektiv verlangten Ü
 ihren Anteil finanzieren will:90
 
 90
+91
 
 a.
 
@@ -2145,20 +2144,22 @@ die sie gemäss Artikel 39 Anspruch hat (Anhang 4, Ziffer I, Tabelle 1 oder 2);
 
 b.
 
-mit einem Auskauf der Kürzung nach Buchstabe a (Anhang 4, Ziffer II);
-oder
+mit einem Auskauf der Kürzung nach Buchstabe a (Anhang 4, Ziffer II); oder
+
+c.
+
+mit einer bei Erreichen des AHV-Alters beginnenden lebenslänglichen Kürzung der Altersrente und der damit verbundenen Leistungen, auf die sie gemäss Artikel 39 Anspruch hat (Anhang 5, Ziffer I, Tabelle 1 oder 2).91
 
 Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
 am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
+14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
 
 31
 
 172.220.141.1
-c.
 
-Bundespersonal
-
-mit einer bei Erreichen des AHV-Alters beginnenden lebenslänglichen Kürzung der Altersrente und der damit verbundenen Leistungen, auf die sie gemäss Artikel 39 Anspruch hat (Anhang 5, Ziffer I, Tabelle 1 oder 2).91
+Bundesrat und Bundesverwaltung
 
 4bis Trifft die Mitteilung der versicherten Person weniger als drei Monate vor dem
 Bezug der Überbrückungsrente bei PUBLICA ein, so werden ihr die Verwaltungskosten gemäss Kostenreglement in Rechnung gestellt.92
@@ -2209,15 +2210,16 @@ auf eine Rente besteht.
 3 Eine teilweise Berufsinvalidität liegt vor, wenn eine versicherte Person aus ge-
 
 sundheitlichen Gründen:
-91
+a.
+
 92
 93
 94
 
 32
 
-Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
-14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
+nicht mehr fähig ist, ihre bisherige oder eine andere zumutbare Beschäftigung auszuüben und gemäss Entscheid der IV ein Teilrentenanspruch besteht; oder
+
 Eingefügt durch Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
 am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
@@ -2225,16 +2227,12 @@ Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
 Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
-
-172.220.141.1
-
-a.
-
-nicht mehr fähig ist, ihre bisherige oder eine andere zumutbare Beschäftigung auszuüben und gemäss Entscheid der IV ein Teilrentenanspruch besteht; oder
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 b.
+
+172.220.141.1
 
 nur noch teilweise fähig ist, ihre bisherige oder eine andere zumutbare Beschäftigung auszuüben und gemäss Entscheid der IV entweder kein Anspruch oder nur ein den Berufsinvaliditätsgrad nach Artikel 63 Absatz 6
 nicht übersteigender Teilrentenanspruch besteht.
@@ -2264,14 +2262,10 @@ Artikel 47 Absatz 3 nicht mehr erfüllt sind. Artikel 47 Absatz 4 gilt auch für
 8 Entsprechend dem Berufsinvaliditätsgrad (Art. 63 Abs. 6) besteht Anspruch auf
 
 Beitrags- und Prämienbefreiung sowie Äufnung des Altersguthabens in sinngemässer Anwendung der Artikel 53 und 54.
-8bis Für die Behandlung eines Guthabens aus freiwilligen Sparbeiträgen gilt Artikel 55 sinngemäss.96
+8bis Für die Behandlung eines Sondersparguthabens gilt Artikel 55 sinngemäss.96
 9 Der Arbeitgeber überweist PUBLICA das notwendige Deckungskapital für die
 
 Finanzierung:
-
-95
-96
-
 a.
 
 der Leistungen infolge Berufsinvalidität; und
@@ -2279,6 +2273,23 @@ der Leistungen infolge Berufsinvalidität; und
 b.
 
 der dem Berufsinvaliditätsgrad (Art. 63 Abs. 6) entsprechenden Sparbeitragsbefreiung.
+
+Art. 63
+
+Art und Höhe der Berufsinvalidenleistung
+
+1 Die Berufsinvalidenleistung setzt sich zusammen aus:
+
+95
+96
+
+a.
+
+einer Berufsinvalidenrente;
+
+b.
+
+einer IV-Ersatzrente.
 
 Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
@@ -2288,21 +2299,8 @@ am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 33
 
 172.220.141.1
-Art. 63
 
-Bundespersonal
-
-Art und Höhe der Berufsinvalidenleistung
-
-1 Die Berufsinvalidenleistung setzt sich zusammen aus:
-
-a.
-
-einer Berufsinvalidenrente;
-
-b.
-
-einer IV-Ersatzrente.
+Bundesrat und Bundesverwaltung
 
 2 Die jährliche ganze Berufsinvalidenrente entspricht der jährlichen ganzen Invali-
 
@@ -2326,31 +2324,48 @@ IV zugesprochene Teilrente wird dabei dazugerechnet.
 
 3. Abschnitt: Sozialplanleistungen
 Art. 6497
-1 Beendet
+1 Wird das Arbeitsverhältnis einer versicherten Person gemäss den arbeitsrechtlichen Bestimmungen nach Sozialplan beendet, so entsteht ein Anspruch auf eine
+lebenslängliche Altersrente und eine vom Arbeitgeber vollständig finanzierte Überbrückungsrente gemäss Artikel 61.
+2 Hat die versicherte Person bei Beginn des Anspruchs auf Altersleistungen das 60.,
 
-ein Arbeitgeber des Vorsorgewerks Bund das Arbeitsverhältnis einer
-versicherten Person, die das 58. Altersjahr vollendet hat, ohne dass sie an der Beendigung des Arbeitsverhältnisses ein Verschulden trifft, so entsteht ein Anspruch auf
-eine lebenslängliche Altersrente und eine vom Arbeitgeber finanzierte Überbrückungsrente gemäss Artikel 61.
+aber noch nicht das 63. Altersjahr vollendet, so erhält sie die Altersrente, die ihr im
+Falle der Pensionierung bei Vollendung des 63. Altersjahres zustünde. Als Altersguthaben werden angerechnet:
+a.
 
-2 Die Höhe der Altersrente richtet sich nach Artikel 63 Absatz 2. Für die Finanzie-
+das Altersguthaben nach Artikel 36, das die versicherte Person bis zum
+Beginn des Anspruchs auf Altersleistungen erworben hat; und
 
-rung der Altersrente und der Überbrückungsrente gilt Artikel 62 Absatz 9 sinngemäss. Ein Sondersparguthaben kann zur Erhöhung der Altersrente verwendet werden.
-3 Das
+b.
 
-Altersguthaben und ein Sondersparguthaben können in Anwendung von
-Artikel 40 als einmalige Kapitalabfindung bezogen werden.
+die Summe der Altersgutschriften nach Artikel 24 ab Beginn des Anspruchs
+auf Altersleistungen bis zur Vollendung des 63. Altersjahres; massgebend
+für die Höhe der Altersgutschriften ist der versicherte Verdienst unmittelbar
+vor Beginn des Anspruchs auf Altersleistungen.
+
+3 Hat die versicherte Person bei Beginn des Anspruchs auf Altersleistungen das
+
+63. Altersjahr vollendet, so erhält sie die Altersrente nach Artikel 39.
+4 Ein Sondersparguthaben kann zur Erhöhung der nach Absatz 2 und 3 festgelegten
+
+Altersrente verwendet werden. Das Altersguthaben und ein Sondersparguthaben
+können in Anwendung von Artikel 40 als einmalige Kapitalabfindung bezogen
+werden.
 
 97
 
 34
 
-Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
-am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Okt. 2014, vom BR genehmigt
+am 5. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4569).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
+
+5 Für die Finanzierung der Altersrente nach Absatz 2 und der Überbrückungsrente
+
+gilt Artikel 62 Absatz 9 sinngemäss.
 
 8. Kapitel: Gemeinsame Bestimmungen zu den Leistungen
 Art. 65
@@ -2402,7 +2417,13 @@ Verhältnis zu den gesetzlichen Leistungen
 
 Sind die Leistungen nach diesem Reglement für eine gemäss BVG obligatorisch
 versicherte Person kleiner als die Leistungen nach BVG, so werden letztere ausgerichtet.
+
+35
+
+172.220.141.1
 Art. 68
+
+Bundesrat und Bundesverwaltung
 
 Leistungen nach dem Austritt aus PUBLICA
 
@@ -2410,13 +2431,6 @@ Leistungen nach dem Austritt aus PUBLICA
 
 sich die Leistungen nach den reglementarischen Bestimmungen, die im Zeitpunkt
 des Anspruchsbeginns Geltung hatten.
-
-35
-
-172.220.141.1
-
-Bundespersonal
-
 2 Ändern sich die Leistungsvoraussetzungen nach der erstmaligen Zusprechung der
 
 Leistung, so werden die Leistungsansprüche gestützt auf die im Zeitpunkt der erneuten Beurteilung des Anspruchs geltenden Bestimmungen beurteilt.
@@ -2464,25 +2478,22 @@ Rückerstattung von zu Unrecht bezogenen Leistungen
 1 Wer eine Leistung von PUBLICA entgegennimmt, auf die er oder sie keinen
 
 Anspruch hat, muss sie samt Zinsen (Anhang 1 Ziff. 4) zurückerstatten.99
-2 In Härtefällen oder aus verwaltungsökonomischen Gründen kann PUBLICA auf
-
-die Rückforderung von Leistungen ganz oder teilweise verzichten. Die Kassenkommission regelt die Einzelheiten in einem Härtefallreglement.
 98
-99
 
 36
 
 Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
 am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
-24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
-
-Art. 73
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
+
+2 In Härtefällen oder aus verwaltungsökonomischen Gründen kann PUBLICA auf
+
+die Rückforderung von Leistungen ganz oder teilweise verzichten. Die Kassenkommission regelt die Einzelheiten in einem Härtefallreglement.
+Art. 73
 
 Verjährung
 
@@ -2530,6 +2541,19 @@ Hinterlassenen- und Invalidenleistungen von PUBLICA werden gekürzt,
 soweit sie zusammen mit anderen anrechenbaren Einkünften gleicher Art und
 Zweckbestimmung 100 Prozent des mutmasslich entgangenen Verdienstes übersteigen.100
 
+99
+
+Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
+24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+100 Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt
+am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
+
+37
+
+172.220.141.1
+
+Bundesrat und Bundesverwaltung
+
 2 Zahlt die UV oder die MV eine Invalidenrente über das ordentliche Rücktrittsalter
 
 hinaus, so wird die ab diesem Datum zahlbare Altersrente von PUBLICA wie eine
@@ -2538,18 +2562,7 @@ Invalidenrente behandelt.
 
 a.
 
-100
-
 Leistungen der AHV und IV;
-
-Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt
-am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
-
-37
-
-172.220.141.1
-
-Bundespersonal
 
 b.
 
@@ -2573,12 +2586,11 @@ Leistungen von privaten Versicherungen, an deren Kosten der Arbeitgeber
 mindestens zur Hälfte beigetragen hat;
 
 g.101 weiterhin erzielte oder zumutbarerweise noch erzielbare Erwerbs- oder Ersatzeinkommen von Bezügerinnen und Bezügern von Invalidenleistungen,
-mit Ausnahme des Zusatzeinkommens, das während der Teilnahme an
-Massnahmen zur Wiedereingliederung nach Artikel 8a IVG erzielt wird.
+mit Ausnahme des Zusatzeinkommens, das während der Teilnahme an Massnahmen zur Wiedereingliederung nach Artikel 8a IVG erzielt wird.
 3bis Ebenfalls zu den anrechenbaren Einkünften im Sinne von Absatz 1 zählt der
-nach Artikel 43 Absatz 2 oder nach Artikel 55 Absatz 1 Buchstabe b oder Absatz 2
-als einmalige Kapitalabfindung bezogene Teil des Sondersparguthabens, der den
-zusätzlichen Sparbeiträgen des Arbeitgebers nach Artikel 36a Absatz 2 Buchstabe abis entspricht.102
+nach Artikel 43 Absatz 2 oder nach Artikel 55 Absatz 1 Buchstabe b oder 2 als
+einmalige Kapitalabfindung bezogene Teil des Sondersparguthabens, der den zusätzlichen Sparbeiträgen des Arbeitgebers nach Artikel 36a Absatz 2 Buchstabe abis und
+der einmaligen Gutschrift nach Artikel 36a Absatz 2 Buchstabe ater entspricht.102
 4 Nach Erreichen des AHV-Alters gelten auch Altersleistungen in- und ausländi-
 
 scher Sozialversicherungen und Vorsorgeeinrichtungen als anrechenbare Einkünfte.
@@ -2591,34 +2603,29 @@ Anpassung der laufenden Hinterlassenen- und Invalidenrenten an die Preisentwickl
 5 Leistungen aus privaten Versicherungen, für welche die versicherte Person die
 
 Prämien selber bezahlt hat, Hilflosenentschädigungen, Abfindungen, Genugtuungssummen und ähnliche Leistungen werden nicht als anrechenbare Einkünfte angerechnet.
+101
+
+Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
+am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+102 Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt
+am 14. Juni 2013 (AS 2013 1783). Fassung gemäss Ziff. I des Beschlusses des POB
+vom 21. Okt. 2014, vom BR genehmigt am 5. Dez. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4569).
+103 SR 831.426.3
+104 Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt
+am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
+
+38
+
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
+
+172.220.141.1
+
 6 Die Hinterlassenenleistungen von PUBLICA und die zusätzlichen anrechenbaren
 
 Einkünfte der Hinterlassenen nach Absatz 3, 3bis oder 4 werden gesamthaft berücksichtigt. Allfällige einmalige Kapitalabfindungen werden in versicherungstechnisch
 gleichwertige Renten umgewandelt. Die Kürzung wird proportional auf die einzelnen Renten angerechnet.105
-
-101
-102
-103
-104
-105
-
-38
-
-Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
-am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt
-am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
-SR 831.426.3
-Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt
-am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
-Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt
-am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
-
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
-
-172.220.141.1
-
 7 Der infolge Überentschädigung nicht ausbezahlte Teil der versicherten Leistungen
 
 verfällt dem Vorsorgewerk Bund.
@@ -2657,22 +2664,23 @@ Art. 80
 Anspruch bei Beendigung des Arbeitsverhältnisses
 vor dem 1. Januar nach Vollendung des 21. Altersjahres
 
-Endet das Arbeitsverhältnis einer versicherten Person vor dem 1. Januar nach
-Vollendung des 21. Altersjahres, so entsteht kein Anspruch auf eine Austrittsleistung, es sei denn, die versicherte Person habe eine Austrittsleistung in PUBLICA
-eingebracht. In diesem Fall hat sie Anspruch auf die eingebrachte Austrittsleistung,
-einschliesslich Zins (Anhang 1 Ziff. 5).106
+Endet das Arbeitsverhältnis einer versicherten Person vor dem 1. Januar nach Vollendung des 21. Altersjahres, so entsteht kein Anspruch auf eine Austrittsleistung, es
+sei denn, die versicherte Person habe eine Austrittsleistung in PUBLICA ein-
 
-106
+105
 
-Fassung des letzten Satzes gemäss Beschluss des POB vom 8. Sept. 2010, vom BR
-genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt
+am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
 
 39
 
 172.220.141.1
-Art. 81
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
+
+gebracht. In diesem Fall hat sie Anspruch auf die eingebrachte Austrittsleistung,
+einschliesslich Zins (Anhang 1 Ziff. 5).106
+Art. 81
 
 Anspruch bei vollständiger Beendigung des Arbeitsverhältnisses
 vor Vollendung des 60. Altersjahres
@@ -2716,23 +2724,23 @@ gefall eintritt, so verbleibt das ganze bis zu diesem Zeitpunkt angesparte Alter
 der Reduktion des Beschäftigungsgrades die Überweisung des dem Umfang dieser
 Reduktion entsprechenden Anteils des Altersguthabens schriftlich geltend machen.
 Für die Überweisung dieses Anteils gelten die Absätze 1 und 3 sinngemäss. Vorbehalten bleibt die Weiterführung der Vorsorge nach Artikel 18c für versicherte Personen, die das 58. Altersjahr vollendet und das 60. Altersjahr noch nicht vollendet
-haben. Bei Reduktionen des Beschäftigungsgrades nach dem vollendeten 60. Altersjahr gilt Artikel 84a.108
 
-107
+106
 
-Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
-24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-108 Vierter und fünfter Satz eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR
+Fassung des letzten Satzes gemäss Beschluss des POB vom 8. Sept. 2010, vom BR
 genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+107 Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
+24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
 
 40
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
-
-Art. 83
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
+
+haben. Bei Reduktionen des Beschäftigungsgrades nach dem vollendeten 60. Altersjahr gilt Artikel 84a.108
+Art. 83
 
 Barauszahlung
 
@@ -2783,12 +2791,17 @@ unter Vorlage eines amtlichen Personalausweises unterschreiben.
 letzten drei Jahre vor der Barauszahlung einen Einkauf geleistet, bleiben allfällige
 gesetzliche Auszahlungsbeschränkungen vorbehalten.
 
+108
+
+Vierter und fünfter Satz eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR
+genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+
 41
 
 172.220.141.1
 Art. 84
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Anspruch bei ganzer oder teilweiser Beendigung des
 Arbeitsverhältnisses nach Vollendung des 60. Altersjahres109
@@ -2833,11 +2846,11 @@ Art. 85
 
 Berechnung
 
-1 Die Austrittsleistung wird aufgrund von Artikel 15 FZG (Ansprüche im Beitrags-
+1 Die
 
-primat) berechnet und entspricht dem Betrag des im Zeitpunkt der Beendigung des
-Arbeitsverhältnisses vorhandenen Altersguthabens nach Artikel 36. In jedem Fall
-besteht jedoch mindestens Anspruch auf die Austrittsleistung nach Artikel 17 FZG
+Austrittsleistung wird aufgrund von Artikel 15 FZG (Ansprüche im Beitragsprimat) berechnet und entspricht dem Betrag des im Zeitpunkt der Beendigung
+des Arbeitsverhältnisses vorhandenen Altersguthabens nach Artikel 36. In jedem
+Fall besteht jedoch mindestens Anspruch auf die Austrittsleistung nach Artikel 17
 
 109
 110
@@ -2861,13 +2874,13 @@ am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
 am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
 
-beziehungsweise auf das Altersguthaben nach Artikel 15 BVG, wenn dieses die
-Austrittsleistung nach Artikel 17 FZG übersteigt.
+FZG beziehungsweise auf das Altersguthaben nach Artikel 15 BVG, wenn dieses
+die Austrittsleistung nach Artikel 17 FZG übersteigt.
 2 Der Mindestbetrag nach Artikel 17 FZG setzt sich unter Abzug von Vorbezügen
 
 für Wohneigentum, von aus der Pfandverwertung des Vorsorgeguthabens erzielten
@@ -2902,12 +2915,6 @@ nach Artikel 17 FZG nicht als Arbeitnehmerbeiträge.118
 6 Die nach Absatz 1 berechnete Austrittsleistung wird um ein Sondersparguthaben
 (Art. 36a) erhöht.119
 
-Art. 86
-
-Berichtigung von Austrittsleistungen
-
-Hat PUBLICA eine zu tiefe Austrittsleistung erbracht, so richtet sich der Zins auf
-der Nachzahlung nach Artikel 7 FZV (Anhang 1 Ziff. 7).120
 115
 116
 117
@@ -2933,9 +2940,15 @@ Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 43
 
 172.220.141.1
-Art. 87
+Art. 86
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
+
+Berichtigung von Austrittsleistungen
+
+Hat PUBLICA eine zu tiefe Austrittsleistung erbracht, so richtet sich der Zins auf
+der Nachzahlung nach Artikel 7 FZV (Anhang 1 Ziff. 7).120
+Art. 87
 
 Beteiligung des Arbeitgebers am Einkauf
 
@@ -2995,13 +3008,6 @@ Art. 89
 Erhaltung des Vorsorgeschutzes in besonderen Fällen
 
 Wechselt die versicherte Person vom Vorsorgewerk Bund zu einem anderen Vorsorgewerk von PUBLICA, so rechnet PUBLICA in jedem Fall wie im Freizügigkeitsfall ab.
-Art. 90
-
-Rücküberweisung der Austrittsleistung an PUBLICA
-
-1 Muss PUBLICA Hinterlassenen- oder Invalidenleistungen erbringen, nachdem sie
-
-die Austrittsleistung an die neue Vorsorgeeinrichtung oder eine Freizügigkeitseinrichtung überwiesen hat, so ist ihr diese Austrittsleistung samt Zins (Anhang 1
 
 120
 
@@ -3012,11 +3018,18 @@ Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 
 44
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
+
+Art. 90
 
 172.220.141.1
 
+Rücküberweisung der Austrittsleistung an PUBLICA
+
+1 Muss PUBLICA Hinterlassenen- oder Invalidenleistungen erbringen, nachdem sie
+
+die Austrittsleistung an die neue Vorsorgeeinrichtung oder eine Freizügigkeitseinrichtung überwiesen hat, so ist ihr diese Austrittsleistung samt Zins (Anhang 1
 Ziff. 8) soweit zurückzuerstatten, als dies zur Auszahlung der Hinterlassenen- oder
 Invalidenleistungen nötig ist.122
 2 Wurde die Austrittsleistung an die invalide Person oder an ihre Hinterlassenen
@@ -3060,10 +3073,6 @@ Austrittsleistung beziehen.
 5 Eine versicherte Person, die das 50. Altersjahr überschritten hat, darf höchstens
 
 den grösseren der beiden nachfolgenden Beträge beziehen:
-a.
-
-den bei Vollendung des 50. Altersjahres ausgewiesenen Betrag der Austrittsleistung, erhöht um die seither vorgenommenen Rückzahlungen und vermindert um den Betrag, der seither aufgrund von Vorbezügen oder Pfandverwertungen für das Wohneigentum eingesetzt worden ist;
-
 122
 
 Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
@@ -3076,9 +3085,14 @@ genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
 45
 
 172.220.141.1
-b.
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
+
+a.
+
+den bei Vollendung des 50. Altersjahres ausgewiesenen Betrag der Austrittsleistung, erhöht um die seither vorgenommenen Rückzahlungen und vermindert um den Betrag, der seither aufgrund von Vorbezügen oder Pfandverwertungen für das Wohneigentum eingesetzt worden ist;
+
+b.
 
 die Hälfte der Differenz zwischen der Austrittsleistung im Zeitpunkt des
 Vorbezugs und der für das Wohneigentum in diesem Zeitpunkt bereits eingesetzten Freizügigkeitsleistung.
@@ -3142,6 +3156,14 @@ soweit die Pfandsumme betroffen ist, erforderlich für:
 
 46
 
+Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
+24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
+
+172.220.141.1
+
 a.
 
 die Barauszahlung der Austrittsleistung;
@@ -3150,15 +3172,7 @@ b.
 
 die Auszahlung der Vorsorgeleistung;
 
-Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
-24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
-
 c.
-
-172.220.141.1
 
 die Übertragung eines Teils der Austrittsleistung infolge Scheidung auf eine
 Vorsorgeeinrichtung des Ehegatten oder der Ehegattin der versicherten Person.
@@ -3204,20 +3218,15 @@ Berechnung des verbleibenden Leistungsanspruchs
 
 ein Sondersparguthaben und, soweit erforderlich, das Altersguthaben entsprechend
 herabgesetzt. Das Altersguthaben nach BVG wird im selben Verhältnis wie das
-Altersguthaben nach diesem Reglement herabgesetzt. Die versicherten Leistungen
-werden entsprechend gekürzt.126
-
-126
-
-Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
-am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 
 47
 
 172.220.141.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
+Altersguthaben nach diesem Reglement herabgesetzt. Die versicherten Leistungen
+werden entsprechend gekürzt.126
 2 Um eine Einbusse des Vorsorgeschutzes durch eine Leistungskürzung bei Tod
 
 oder Invalidität zu vermeiden, informiert PUBLICA die versicherte Person über die
@@ -3255,26 +3264,28 @@ an die Vorsorgeeinrichtung des Ehegatten oder der Ehegattin übertragen oder auf
 scheidungsrechtliche Ansprüche, welche die Vorsorge sicherstellen, angerechnet
 wird, so kann die versicherte Person sich im Rahmen der übertragenen Austrittsleistung wieder einkaufen. Artikel 32 Absatz 4 ist anwendbar.128
 
-12. Kapitel: Rechtspflege
-Art. 101
-1 Für Streitigkeiten zwischen PUBLICA, Arbeitgebern und Anspruchsberechtigten
-
-sind die von den Kantonen nach Artikel 73 BVG bezeichneten Gerichte zuständig.
-Diese sind auch zuständig für Streitigkeiten gemäss Artikel 73 Absatz 1 Buchstaben a–d BVG.
-127
+126
 
 Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
+am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+127 Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
 am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 128 Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
 
 48
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
 
+12. Kapitel: Rechtspflege
+Art. 101
+1 Für Streitigkeiten zwischen PUBLICA, Arbeitgebern und Anspruchsberechtigten
+
+sind die von den Kantonen nach Artikel 73 BVG bezeichneten Gerichte zuständig.
+Diese sind auch zuständig für Streitigkeiten gemäss Artikel 73 Absatz 1 Buchstaben a–d BVG.
 2 Gerichtsstand ist der schweizerische Sitz oder Wohnsitz des oder der Beklagten
 
 oder der Ort des Betriebes, bei dem die versicherte Person angestellt wurde.
@@ -3321,12 +3332,19 @@ umgewandelt.
 
 unter bisherigem Recht entstandene Renten, die nach Absatz 1 überführt
 worden sind, gilt das vorliegende Reglement in Bezug auf:
+a.
 
 129
 
-a.
-
 die Anpassung der Renten an die Preisentwicklung (Art. 75);
+Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
+14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
+
+49
+
+172.220.141.1
+
+Bundesrat und Bundesverwaltung
 
 b.
 
@@ -3346,25 +3364,14 @@ die Erhebung allfälliger Sanierungsbeiträge (Art. 34 und 35);
 e.
 
 die Überentschädigungsberechnung (Art. 77):
-Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
-14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
-
-49
-
-172.220.141.1
-1.
-2.
-3.
+1. beim Tod der rentenbeziehenden Person,
+2. wenn die rentenbeziehende Person das ordentliche AHV-Alter erreicht,
+oder
+3. bei der Neuberechnung des Leistungsanspruchs durch die MV, UV oder
+eine andere Sozialversicherung.
 
 Art. 104130
 
-Bundespersonal
-
-beim Tod der rentenbeziehenden Person,
-wenn die rentenbeziehende Person das ordentliche AHV-Alter erreicht,
-oder
-bei der Neuberechnung des Leistungsanspruchs durch die MV, UV oder
-eine andere Sozialversicherung.
 Fester Zuschlag, Überbrückungsrente und IV-Ersatzrente nach
 bisherigem Recht
 
@@ -3384,7 +3391,8 @@ oder
 
 c.
 
-mit Wirkung nach dem Inkrafttreten dieses Reglements eine IV-Rente erstmals zugesprochen, der Anspruch auf eine IV-Rente geändert oder der Berufsinvaliditätsgrad aufgrund der Feststellungen des MedicalService herabgesetzt oder erhöht wird.
+mit Wirkung nach dem Inkrafttreten dieses Reglements eine IV-Rente erstmals zugesprochen, der Anspruch auf eine IV-Rente geändert oder der
+Berufsinvaliditätsgrad aufgrund der Feststellungen des MedicalService herabgesetzt oder erhöht wird.
 
 2 Erlischt gemäss Absatz 1 Buchstabe c der Anspruch auf den festen Zuschlag, so
 
@@ -3394,16 +3402,11 @@ IV-Ersatzrente nach diesem Reglement. Dasselbe gilt, wenn die Person keinen
 Anspruch auf einen festen Zuschlag hatte und der Anspruch auf eine IV-Rente
 erstmals und mit Wirkung nach dem Inkrafttreten dieses Reglements herabgesetzt
 wird.
-3 Wird der Berufsinvaliditätsgrad infolge eines Entscheids der IV oder des Medical-
+3 Wird der Berufsinvaliditätsgrad infolge eines Entscheids der IV oder des Medi-
 
-Service mit Wirkung nach dem Inkrafttreten dieses Reglements herabgesetzt, so
+calService mit Wirkung nach dem Inkrafttreten dieses Reglements herabgesetzt, so
 wird die Höhe der unter bisherigem Recht entstandenen IV-Ersatzrente entsprechend
 der Herabsetzung des Berufsinvaliditätsgrades gekürzt.
-4 Der Anspruch auf die unter bisherigem Recht entstandene IV-Ersatzrente erlischt,
-
-wenn die rentenbeziehende Person stirbt, spätestens aber wenn sie das ordentliche
-AHV-Alter erreicht.
-
 130
 
 50
@@ -3411,12 +3414,16 @@ AHV-Alter erreicht.
 Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
-
-Art. 105131
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
+
+4 Der Anspruch auf die unter bisherigem Recht entstandene IV-Ersatzrente erlischt,
+
+wenn die rentenbeziehende Person stirbt, spätestens aber wenn sie das ordentliche
+AHV-Alter erreicht.
+Art. 105131
 
 Überführte Invalidenrenten
 
@@ -3452,31 +3459,25 @@ Wird eine Person, die eine vor dem 1. Juni 2003 entstandene Invalidenrente oder
 eine vor dem 1. Juli 2008 entstandene PUBLICA-Berufsinvalidenrente oder
 PUBLICA-Invalidenrente (Art. 105 Abs. 1 oder 2) bezieht, mit Wirkung nach dem
 Inkrafttreten dieses Reglements wiedereingegliedert, so wird auf den Vortag des
-Inkrafttretens dieses Reglements eine Austrittsleistung nach Artikel 46 PKBV 1
-beziehungsweise Artikel 27 Absatz 3 PKBV 2 berechnet.135 Dieser Betrag wird in
 131
-132
-133
-134
-135
 
 Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
-Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
+132 Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
 am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
+133 Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am
 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
-Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
-24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
+134 Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
 
 51
 
 172.220.141.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
+Inkrafttretens dieses Reglements eine Austrittsleistung nach Artikel 46 PKBV 1
+beziehungsweise Artikel 27 Absatz 3 PKBV 2 berechnet.135 Dieser Betrag wird in
 dem ab Inkrafttreten dieses Reglements nach Artikel 54 Absatz 2 weiter geäufneten
 Altersguthaben für die Berechnung der Austrittsleistung berücksichtigt (Art. 54
 Abs. 4).
@@ -3520,24 +3521,27 @@ infolge Scheidung führen zu einer versicherungstechnischen Kürzung des Garanti
 das Altersguthaben der versicherten Person aus Gründen nach Absatz 4
 reduziert und erfolgt vor dem Rücktritt eine vollständige Rückerstattung oder ein
 vollständiger Wiedereinkauf, so lebt der ursprüngliche Garantieanspruch wieder auf.
-Ansonsten erfolgt eine versicherungstechnische Kürzung des ursprünglichen Garantieanspruchs im Umfang der nicht erfolgten Rückerstattung oder des nicht erfolgten
-Wiedereinkaufs.
+Ansonsten erfolgt eine versicherungstechnische Kürzung des ursprünglichen Garan-
 
-136
+135
 
 Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
+24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+136 Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
 137 Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
 
 52
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
-
-Art. 108a138
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
+
+tieanspruchs im Umfang der nicht erfolgten Rückerstattung oder des nicht erfolgten
+Wiedereinkaufs.
+Art. 108a138
 
 Übergangsbestimmung zur Änderung vom 8. September 2010
 
@@ -3563,13 +3567,21 @@ sinngemäss nach Artikel 103 Absatz 2.
 denen Hinterlassenenrenten richtet sich sinngemäss nach Artikel 103 Absatz 4
 Buchstabe b, sofern eine Person, die eine zwischen dem 1. Juli 2008 und dem Inkrafttreten dieser Änderung entstandene Altersrente bezieht, vor Erreichen des
 AHV-Alters stirbt.
+Art. 108c141
 
-2. Abschnitt: Inkrafttreten
-Art. 109
-1 Dieses Vorsorgereglement tritt zusammen mit dem Anschlussvertrag in Kraft.
-2 Änderungen des Vorsorgereglements stellen eine Änderung des Anschlussvertrags
+Übergangsbestimmung zur Änderung vom 15. Oktober 2013
 
-dar. Sie bedürfen zu ihrer Gültigkeit der Zustimmung der Vertragspartner des Anschlussvertrags und des paritätischen Organs.
+1 Die bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der zwi-
+
+schen dem 1. Juli 2012 und dem Inkrafttreten der Änderung vom 15. Oktober 2013
+entstandenen Altersrenten infolge Bezugs einer Überbrückungsrente richtet sich
+sinngemäss nach Artikel 103 Absatz 2.
+2 Die Kürzung der nach dem Inkrafttreten der Änderung vom 15. Oktober 2013
+
+entstandenen Hinterlassenenrenten richtet sich sinngemäss nach Artikel 103 Absatz
+4 Buchstabe b, sofern eine Person, die eine zwischen dem 1. Juli 2012 und dem
+Inkrafttreten dieser Änderung entstandene Altersrente bezieht, vor Erreichen des
+AHV-Alters stirbt.
 
 138
 
@@ -3579,14 +3591,30 @@ Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am
 am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 140 Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt
 am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
+141 Eingefügt durch Ziff. I des Beschlusses des POB vom 15. Okt. 2013, vom BR genehmigt
+am 20. Aug. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2947).
 
 53
 
 172.220.141.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
-Anhänge141
+2. Abschnitt: Inkrafttreten
+Art. 109
+1 Dieses Vorsorgereglement tritt zusammen mit dem Anschlussvertrag in Kraft.
+2 Änderungen des Vorsorgereglements stellen eine Änderung des Anschlussvertrags
+
+dar. Sie bedürfen zu ihrer Gültigkeit der Zustimmung der Vertragspartner des Anschlussvertrags und des paritätischen Organs.
+
+54
+
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
+
+172.220.141.1
+
+Anhänge142
 Anhang 1
 
 Zinsen
@@ -3617,11 +3645,16 @@ II. Kürzung der Hinterlassenenrenten
 Anhang 6
 
 Überbrückungsrente
-I. Bei Erreichen des AHV-Alters beginnende lebenslängliche
-Kürzung der vor dem 1. Juli 2008 entstandenen monatlichen Altersrente wegen bezogener Überbrückungsrente
+I. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der vor 1. Juli 2008 entstandenen, monatlichen
+Altersrente wegen bezogener Überbrückungsrente
 II. Bei Erreichen des AHV-Alters beginnende lebenslängliche
-Kürzung der zwischen dem 1. Juli 2008 und dem 30. Juni 2012
-entstandenen monatlichen Altersrente wegen bezogener Überbrückungsrente
+Kürzung der zwischen 1. Juli 2008 und 30. Juni 2012
+entstandenen, monatlichen Altersrente wegen bezogener
+Überbrückungsrente
+III. Bei Erreichen des AHV-Alters beginnende lebenslängliche
+Kürzung der zwischen 1. Juli 2012 und 31. Dezember 2014
+entstandenen, monatlichen Altersrente wegen bezogener
+Überbrückungsrente
 
 Anhang 6a
 
@@ -3632,19 +3665,20 @@ Anhang 7
 
 Abkürzungsverzeichnis
 
-141
-
-54
+142
 
 Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt
-am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
+am 19. Okt. 2011 (AS 2012 2069). Bereinigt gemäss Ziff. I des Beschlusses des POB
+vom 15. Okt. 2013, vom BR genehmigt am 20. Aug. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 2947).
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+55
 
 172.220.141.1
 
-Anhang 1142
+Bundesrat und Bundesverwaltung
+
+Anhang 1143
 (Art. 8)
 
 Zinsen
@@ -3725,21 +3759,21 @@ Zins bei Rücküberweisung von Austrittsleistungen
 Der BVG-Mindestzins ab 1. Januar 2013 beträgt: offen.
 Verzinsung der Altersguthaben im Vorjahr: 1,50 %.
 
-142
+143
+
+56
 
 Fassung gemäss Ziff. II des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt
 am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 
-55
-
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund. Vorsorgereglement
 
 172.220.141.1
 
 Einkauf
 
-Anhang 2143 144
-(Art. 32)
+Anhang 2144
+(Art. 32 Abs. 1)
 
 Max. AGH = maximales Altersguthaben nach Artikel 36
 Max. SGH = maximales Sondersparguthaben nach Artikel 36a
@@ -3763,7 +3797,7 @@ Kader_2 (+2 %)
 
 Alter
 
-Alter max. SGH
+Alter max.SGH
 (in % vV)
 
 Alter max. SGH
@@ -3772,7 +3806,7 @@ Alter max. SGH
 Alter max. AGH
 (in % vV)
 
-Alter max. SGH
+Alter max.SGH
 (in % vV)
 
 Alter max. SGH
@@ -3807,34 +3841,39 @@ Alter max. SGH
 39
 40
 41
-143
+42
+43
+44
 144
 
-56
+57
 
 max. AGH
 (in % vV)
 
 0.00 %
-11.70 %
-22.96 %
-33.81 %
-44.25 %
-54.31 %
-63.98 %
-73.88 %
-83.50 %
-91.85 %
-101.93 %
-111.70 %
-121.28 %
-130.68 %
-144.33 %
-157.85 %
-171.24 %
-186.15 %
-201.04 %
-217.90 %
+12.75 %
+25.03 %
+36.84 %
+48.22 %
+59.18 %
+69.73 %
+80.51 %
+90.99 %
+101.18 %
+111.08 %
+121.73 %
+132.17 %
+142.41 %
+157.30 %
+172.04 %
+186.65 %
+202.90 %
+219.15 %
+237.54 %
+256.10 %
+277.40 %
+299.12 %
 
 22
 23
@@ -3856,27 +3895,33 @@ max. AGH
 39
 40
 41
+42
+43
+44
 
 0.00 %
 2.00 %
 3.93 %
 5.78 %
-7.57 %
+7.56 %
 9.28 %
 10.94 %
 12.63 %
 14.27 %
 15.87 %
-17.43 %
-19.10 %
-20.74 %
+17.42 %
+19.09 %
+20.73 %
 22.34 %
 24.13 %
-25.90 %
+25.89 %
 27.65 %
 29.65 %
 31.65 %
 33.96 %
+36.29 %
+39.00 %
+41.77 %
 
 22
 23
@@ -3898,27 +3943,33 @@ max. AGH
 39
 40
 41
+42
+43
+44
 
 0.00 %
 4.00 %
-7.86 %
+7.85 %
 11.56 %
 15.13 %
-18.56 %
+18.57 %
 21.88 %
 25.26 %
 28.55 %
 31.74 %
 34.85 %
 38.19 %
-41.47 %
+41.46 %
 44.68 %
 48.25 %
 51.79 %
-55.30 %
-59.30 %
-63.30 %
+55.29 %
+59.29 %
+63.29 %
 67.91 %
+72.57 %
+78.00 %
+83.54 %
 
 22
 23
@@ -3940,27 +3991,33 @@ max. AGH
 39
 40
 41
+42
+43
+44
 
 0.00 %
-11.70 %
-23.04 %
-34.03 %
-44.68 %
-54.43 %
-63.96 %
-74.19 %
-83.35 %
-92.62 %
-101.83 %
-109.58 %
-117.38 %
-126.71 %
-139.25 %
-150.13 %
-161.02 %
-171.96 %
-182.76 %
-195.18 %
+12.75 %
+25.11 %
+37.08 %
+48.68 %
+59.32 %
+69.70 %
+80.85 %
+90.83 %
+100.93 %
+110.97 %
+119.41 %
+127.91 %
+138.08 %
+151.76 %
+163.63 %
+175.51 %
+187.44 %
+199.22 %
+212.77 %
+226.36 %
+240.02 %
+251.41 %
 
 22
 23
@@ -3982,14 +4039,17 @@ max. AGH
 39
 40
 41
+42
+43
+44
 
 0.00 %
 2.00 %
 3.94 %
-5.81 %
-7.63 %
-9.31 %
-10.94 %
+5.82 %
+7.64 %
+9.30 %
+10.93 %
 12.68 %
 14.25 %
 15.83 %
@@ -4003,6 +4063,9 @@ max. AGH
 27.29 %
 28.64 %
 30.25 %
+31.87 %
+33.51 %
+34.83 %
 
 22
 23
@@ -4024,27 +4087,33 @@ max. AGH
 39
 40
 41
+42
+43
+44
 
 0.00 %
 4.00 %
-7.87 %
+7.88 %
 11.63 %
 15.27 %
 18.61 %
 21.87 %
-25.37 %
+25.36 %
 28.50 %
 31.66 %
 34.81 %
 37.46 %
-40.12 %
+40.13 %
 43.32 %
-46.52 %
+46.51 %
 49.17 %
 51.86 %
 54.58 %
-57.27 %
-60.51 %
+57.28 %
+60.50 %
+63.75 %
+67.02 %
+69.66 %
 
 22
 23
@@ -4066,27 +4135,33 @@ max. AGH
 39
 40
 41
+42
+43
+44
 
 0.00 %
-14.30 %
-28.16 %
-41.59 %
-54.60 %
-66.53 %
-78.18 %
-90.68 %
-101.87 %
-113.20 %
-124.46 %
-133.93 %
-143.46 %
-154.87 %
-169.49 %
-182.09 %
-194.73 %
-207.44 %
-219.99 %
-234.51 %
+15.60 %
+30.72 %
+45.37 %
+59.57 %
+72.57 %
+85.29 %
+98.92 %
+111.13 %
+123.49 %
+135.77 %
+146.10 %
+156.50 %
+168.94 %
+184.85 %
+198.56 %
+212.31 %
+226.14 %
+239.79 %
+255.60 %
+271.45 %
+287.39 %
+300.62 %
 
 22
 23
@@ -4108,6 +4183,9 @@ max. AGH
 39
 40
 41
+42
+43
+44
 
 0.00 %
 1.00 %
@@ -4117,18 +4195,21 @@ max. AGH
 4.65 %
 5.47 %
 6.34 %
-7.13 %
+7.12 %
 7.92 %
 8.70 %
-9.36 %
+9.37 %
 10.03 %
 10.83 %
 11.63 %
 12.29 %
 12.96 %
-13.64 %
+13.65 %
 14.32 %
 15.13 %
+15.94 %
+16.75 %
+17.41 %
 
 22
 23
@@ -4150,35 +4231,39 @@ max. AGH
 39
 40
 41
+42
+43
+44
 
 0.00 %
 2.00 %
 3.94 %
-5.81 %
+5.82 %
 7.64 %
 9.30 %
 10.93 %
 12.68 %
 14.25 %
 15.83 %
-17.40 %
+17.41 %
 18.73 %
 20.06 %
 21.66 %
-23.25 %
+23.26 %
 24.58 %
 25.93 %
 27.29 %
 28.64 %
 30.25 %
+31.87 %
+33.51 %
+34.83 %
 
-Fassung gemäss Ziff. II des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 979).
-Ausdruck gemäss Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783). Die
-Änd. ist im ganzen Text berücksichtigt.
+Fassung gemäss Ziff. II des Beschlusses des POB vom 15. Okt. 2013, vom BR genehmigt am 20. Aug. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2947).
+
+Bundesrat und Bundesverwaltung
 
 172.220.141.1
-
-Bundespersonal
 
 Standard (+0 %)
 
@@ -4200,7 +4285,7 @@ Kader_2 (+2 %)
 
 Alter
 
-Alter max. SGH
+Alter max.SGH
 (in % vV)
 
 Alter max. SGH
@@ -4209,7 +4294,7 @@ Alter max. SGH
 Alter max. AGH
 (in % vV)
 
-Alter max. SGH
+Alter max.SGH
 (in % vV)
 
 Alter max. SGH
@@ -4227,35 +4312,29 @@ Alter max. SGH
 max. AGH
 (in % vV)
 
-42 234.93 %
-43 254.46 %
-44 274.37 %
-45 294.68 %
-46 322.24 %
-47 350.33 %
-48 378.99 %
-49 408.21 %
-50 438.00 %
-51 468.38 %
-52 499.36 %
-53 530.95 %
-54 563.16 %
-55 596.01 %
-56 636.45 %
-57 677.69 %
-58 719.75 %
-59 762.63 %
-60 806.36 %
-61 850.94 %
-62 896.41 %
-63 942.77 %
-64 990.05 %
-65 1038.26 %
-66 1087.42 %
+45 321.26 %
+46 351.29 %
+47 381.91 %
+48 413.14 %
+49 444.98 %
+50 477.45 %
+51 510.55 %
+52 544.31 %
+53 578.74 %
+54 613.84 %
+55 649.64 %
+56 693.69 %
+57 738.61 %
+58 784.41 %
+59 831.12 %
+60 878.75 %
+61 927.31 %
+62 976.83 %
+63 1027.33 %
+64 1078.82 %
+65 1131.33 %
+66 1184.87%
 
-42
-43
-44
 45
 46
 47
@@ -4279,35 +4358,29 @@ max. AGH
 65
 66
 
-36.29 %
-39.00 %
-41.77 %
 44.59 %
 47.47 %
 50.41 %
 53.40 %
 56.45 %
-59.56 %
+59.57 %
 62.74 %
-65.97 %
-69.27 %
+65.98 %
+69.28 %
 72.64 %
 76.07 %
 79.57 %
 83.14 %
-86.77 %
-90.48 %
-94.26 %
+86.78 %
+90.49 %
+94.27 %
 98.13 %
 102.06 %
-106.08 %
+106.07 %
 110.16 %
 114.33 %
-118.58 %
+118.59 %
 
-42
-43
-44
 45
 46
 47
@@ -4331,14 +4404,11 @@ max. AGH
 65
 66
 
-72.57 %
-78.00 %
-83.54 %
 89.19 %
 94.94 %
-100.82 %
+100.81 %
 106.80 %
-112.90 %
+112.91 %
 119.13 %
 125.48 %
 131.95 %
@@ -4349,47 +4419,41 @@ max. AGH
 166.28 %
 173.55 %
 180.97 %
-188.53 %
-196.26 %
+188.54 %
+196.25 %
 204.12 %
-212.15 %
+212.14 %
 220.32 %
 228.66 %
 237.17 %
 
-42 207.64 %
-43 220.16 %
-44 230.60 %
-45 241.20 %
-46 262.35 %
-47 280.81 %
-48 299.31 %
-49 319.46 %
-50 350.16 %
-51 381.46 %
-52 413.38 %
-53 445.92 %
-54 479.11 %
-55 512.95 %
-56 554.35 %
-57 596.58 %
-58 639.63 %
-59 683.54 %
-60 728.31 %
-61 773.96 %
-62 820.51 %
-63 867.97 %
-64 916.38 %
-65 965.73 %
-66 1016.06 %
+45 262.96 %
+46 286.03 %
+47 306.14 %
+48 326.32 %
+49 348.28 %
+50 381.75 %
+51 415.87 %
+52 450.66 %
+53 486.14 %
+54 522.32 %
+55 559.21 %
+56 604.33 %
+57 650.34 %
+58 697.26 %
+59 745.10 %
+60 793.88 %
+61 843.62 %
+62 894.34 %
+63 946.07 %
+64 998.81 %
+65 1052.59 %
+66 1107.43 %
 
 Ein Einkauf ist bis zur Vollendung des 65. Altersjahres möglich.
 
-57
+58
 
-42
-43
-44
 45
 46
 47
@@ -4413,198 +4477,13 @@ Ein Einkauf ist bis zur Vollendung des 65. Altersjahres möglich.
 65
 66
 
-31.88 %
-33.51 %
-34.83 %
 36.18 %
-37.70 %
-38.84 %
-40.02 %
-41.46 %
-44.27 %
-47.14 %
-50.07 %
-53.06 %
-56.10 %
-59.21 %
-62.38 %
-65.60 %
-68.90 %
-72.25 %
-75.68 %
-79.17 %
-82.73 %
-86.37 %
-90.06 %
-93.84 %
-97.69 %
-
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-
-63.75 %
-67.02 %
-69.66 %
-72.35 %
-75.39 %
-77.68 %
-80.05 %
-82.91 %
-88.54 %
-94.29 %
-100.14 %
-106.12 %
-112.21 %
-118.42 %
-124.76 %
-131.21 %
-137.80 %
-144.51 %
-151.36 %
-158.34 %
-165.46 %
-172.73 %
-180.13 %
-187.68 %
-195.38 %
-
-42 249.08 %
-43 263.72 %
-44 275.88 %
-45 288.23 %
-46 311.45 %
-47 331.50 %
-48 351.64 %
-49 373.75 %
-50 408.21 %
-51 443.35 %
-52 479.19 %
-53 515.73 %
-54 552.99 %
-55 590.99 %
-56 636.63 %
-57 683.18 %
-58 730.64 %
-59 779.04 %
-60 828.39 %
-61 878.71 %
-62 930.03 %
-63 982.35 %
-64 1035.71 %
-65 1090.12 %
-66 1145.60 %
-
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-
-15.94 %
-16.76 %
-17.42 %
-18.09 %
-18.85 %
-19.42 %
-20.01 %
-20.72 %
-22.14 %
-23.58 %
-25.04 %
-26.53 %
-28.06 %
-29.61 %
-31.19 %
-32.80 %
-34.45 %
-36.13 %
-37.84 %
-39.59 %
-41.36 %
-43.18 %
-45.03 %
-46.92 %
-48.84 %
-
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-
-31.87 %
-33.51 %
-34.83 %
-36.18 %
-37.70 %
+37.69 %
 38.84 %
 40.02 %
 41.45 %
 44.27 %
-47.15 %
+47.14 %
 50.07 %
 53.06 %
 56.11 %
@@ -4618,12 +4497,174 @@ Ein Einkauf ist bis zur Vollendung des 65. Altersjahres möglich.
 82.73 %
 86.36 %
 90.06 %
-93.83 %
-97.68 %
+93.84 %
+97.69 %
+
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+
+72.36 %
+75.39 %
+77.68 %
+80.05 %
+82.91 %
+88.54 %
+94.29 %
+100.15 %
+106.12 %
+112.21 %
+118.42 %
+124.76 %
+131.21 %
+137.80 %
+144.51 %
+151.36 %
+158.34 %
+165.46 %
+172.72 %
+180.13 %
+187.68 %
+195.38 %
+
+45 314.05 %
+46 339.33 %
+47 361.14 %
+48 383.06 %
+49 407.12 %
+50 444.64 %
+51 482.91 %
+52 521.92 %
+53 561.71 %
+54 602.27 %
+55 643.64 %
+56 693.37 %
+57 744.09 %
+58 795.80 %
+59 848.53 %
+60 902.30 %
+61 957.13 %
+62 1013.04 %
+63 1070.05 %
+64 1128.18 %
+65 1187.46 %
+66 1247.91 %
+
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+
+18.09 %
+18.85 %
+19.42 %
+20.01 %
+20.73 %
+22.14 %
+23.57 %
+25.04 %
+26.53 %
+28.05 %
+29.61 %
+31.19 %
+32.80 %
+34.45 %
+36.13 %
+37.84 %
+39.59 %
+41.37 %
+43.18 %
+45.03 %
+46.92 %
+48.84 %
+
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+
+36.18 %
+37.69 %
+38.84 %
+40.02 %
+41.45 %
+44.27 %
+47.14 %
+50.07 %
+53.06 %
+56.11 %
+59.21 %
+62.38 %
+65.61 %
+68.90 %
+72.26 %
+75.68 %
+79.17 %
+82.73 %
+86.36 %
+90.06 %
+93.84 %
+97.69 %
 
 172.220.141.1
 
-Bundespersonal
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 Beispiel:
 Alter
@@ -4644,13 +4685,13 @@ Standard (+4 %)
 
 Max. AGH
 
-Max. GHfS*
+Max. SGH*
 
-Max. GHfS*
+Max. SGH*
 
-438.00 %
+477.45%
 
-59.56 %**
+59.57%**
 
 119.13 %**
 
@@ -4661,32 +4702,32 @@ maximales Altersguthaben nach Artikel 36
 Zusätzliches maximales Sondersparguthaben mit 2 % resp. 4 % im Vergleich
 zum maximalen Altersguthaben (ohne freiwillige Sparbeiträge)
 Max. AGH Standardplan (ohne freiwillige Sparbeiträge) im Alter 50:
-Fr. 438 000.00
-(Fr. 100 000.00 × 438.00 %)
+Fr. 477 450.00
+(Fr. 100 000.00 × 477.45 %)
 Geäufnetes Altersguthaben im Alter 50:
 – Fr. 350 000.00
 Differenz:
-Fr. 88 000.00
+Fr. 127 450.00
 Maximaler Einkauf im Alter 50, Standard (0 %):
-Fr. 88 000.00
+Fr. 127 450.00
 Max. AGH Standardplan (ohne freiwillige Sparbeiträge) im Alter 50:
-Fr. 438 000.00
-Fr. 59 560.00
+Fr. 477 450.00
+Fr. 59 570.00
 Max. SGH Standardplan (+2 %) im Alter 50:
-(Fr. 100 000.00 × 59.56 %)
+(Fr. 100 000.00 × 59.57 %)
 Geäufnetes Altersguthaben im Alter 50:
 – Fr. 350 000.00
 Differenz:
-Fr. 147 560.00
-Fr. 147 560.00
+Fr. 187 020.00
+Fr. 187 020.00
 Maximaler Einkauf im Alter 50. Standard (+2 %):
-Zusätzliches max. AGH aus freiwilligen Sparbeiträgen Standardplan
-(+2 %) im Vergleich zum maximalen Altersguthaben Standardplan
+Zusätzliches max. Sondersparguthaben Standardplan
+(+2 %) im Vergleich zum max. Altersguthaben Standardplan
 (ohne freiwillige Sparbeiträge)
 
-Fr. 59 560.00
+Fr. 59 570.00
 
-Fr. 438 000.00
+Fr. 477 450.00
 Max. AGH Standardplan (ohne freiwillige Sparbeiträge) im Alter 50:
 Fr. 119 130.00
 Max. SGH Standardplan (+4 %) im Alter 50:
@@ -4694,29 +4735,31 @@ Max. SGH Standardplan (+4 %) im Alter 50:
 Geäufnetes Altersguthaben im Alter 50:
 – Fr. 350 000.00
 Differenz:
-Fr. 207 130.00
-Fr. 207 130.00
+Fr. 246 580.00
+Fr. 246 580.00
 Maximaler Einkauf im Alter 50, Standard (+4 %):
-Zusätzliches max. Sondersparguthaben Standardplan (+4 %) im Vergleich zum maximalen Altersguthaben Standardplan
+Zusätzliches max. Sondersparguthaben Standardplan (+4 %)
+im Vergleich zum max. Altersguthaben Standardplan
 (ohne freiwillige Sparbeiträge)
-
-58
 
 Fr. 119 130.00
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+59
 
 172.220.141.1
 
+Bundesrat und Bundesverwaltung
+
 Anhang 3145
-(Art. 39, 46 und 57)
+(Art. 39 Abs. 2 und 57 Abs. 1)
 
 Umwandlungssätze
 Alter
 
 Umwandlungssatz
 
+58
+59
 60
 61
 62
@@ -4731,39 +4774,43 @@ Frauen*
 69
 70
 
+4,80 %
+4,90 %
+5,01 %
+5,12 %
+5,24 %
+5,37 %
+5,45 %
 5,51 %
-5,62 %
-5,74 %
-5,87 %
-5,95 %
-6,00 %
-6,15 %
-6,15 %
-6,30 %
-6,47 %
-6,65 %
-6,84 %
-7,04 %
+5,65 %
+5,65 %
+5,82 %
+5,98 %
+6,16 %
+6,35 %
+6,56 %
 
 * Art. 41a Abs. 2 BPG
 
 145
 
-Fassung gemäss Ziff. II des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt
-am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
+60
 
-59
+Fassung gemäss Ziff. II des Beschlusses des POB vom 15. Okt. 2013, vom BR genehmigt
+am 20. Aug. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2947).
 
 172.220.141.1
 
-Bundespersonal
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 Anhang 4146
 (Art. 60 Abs. 4 Bst. a und b)
 
 Überbrückungsrente
-I. Sofort beginnende lebenslängliche Kürzung der monatlichen Altersrente
-wegen bezogener Überbrückungsrente (Art. 60 Abs. 4 Bst. a)
+I. Sofort beginnende lebenslängliche Kürzung der monatlichen
+Altersrente wegen bezogener Überbrückungsrente
+(Art. 60 Abs. 4 Bst. a)
 Tabelle 1: AHV-Alter 65
 
 Alter bei
@@ -4789,63 +4836,47 @@ Monat
 
 5
 
-249.25
-207.05
-161.40
-112.00
-58.40
+230.30
+191.05
+148.75
+103.10
+53.65
 0.00
 
-245.75
-203.25
-157.30
-107.55
-53.55
-0.00
-
-242.20
-199.45
-153.15
-103.05
-48.65
-0.00
-
-238.70
-195.65
-149.05
-98.60
-43.80
-0.00
-
-235.20
-191.85
+227.05
+187.55
 144.95
-94.15
-38.95
+99.00
+49.20
 0.00
 
-231.65
-188.05
-140.80
-89.65
-34.05
+223.75
+184.00
+141.15
+94.85
+44.70
 0.00
 
-Alter bei
-Bezugsbeginn
+220.50
+180.50
+137.35
+90.75
+40.25
+0.00
 
-Monat
+217.20
+176.95
+133.55
+86.60
+35.75
+0.00
 
-146
-
-60
-
-60
-61
-62
-63
-64
-65
+213.95
+173.45
+129.75
+82.50
+31.30
+0.00
 
 6
 
@@ -4859,55 +4890,70 @@ Monat
 
 11
 
-228.15
-184.25
-136.70
-85.20
-29.20
+210.70
+169.90
+125.95
+78.40
+26.85
 0.00
 
-224.65
-180.40
-132.60
-80.75
-24.35
+207.40
+166.40
+122.10
+74.25
+22.35
 0.00
 
-221.10
-176.60
-128.45
-76.25
-19.45
+204.15
+162.85
+118.30
+70.15
+17.90
 0.00
 
-217.60
-172.80
-124.35
-71.80
-14.60
+200.85
+159.35
+114.50
+66.00
+13.40
 0.00
 
-214.10
-169.00
-120.25
-67.35
-9.75
+197.60
+155.80
+110.70
+61.90
+8.95
 0.00
 
-210.55
-165.20
-116.10
-62.85
-4.85
+194.30
+152.30
+106.90
+57.75
+4.45
 0.00
 
-Fassung gemäss Ziff. II des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt
-am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
+Alter bei
+Bezugsbeginn
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Monat
+
+146
+
+60
+61
+62
+63
+64
+65
+
+Fassung gemäss Ziff. II des Beschlusses des POB vom 15. Okt. 2013, vom BR genehmigt
+am 20. Aug. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2947).
+
+61
 
 172.220.141.1
+
+Bundesrat und Bundesverwaltung
 
 Tabelle 2: AHV-Alter 64
 
@@ -4933,51 +4979,41 @@ Monat
 
 5
 
-213.10
-166.25
-115.45
-60.20
+197.35
+153.80
+106.65
+55.55
 0.00
 
-209.20
-162.00
-110.85
-55.20
+193.70
+149.85
+102.40
+50.90
 0.00
 
-205.30
-157.80
-106.25
-50.15
+190.10
+145.95
+98.15
+46.30
 0.00
 
-201.40
-153.55
-101.65
-45.15
+186.45
+142.00
+93.90
+41.65
 0.00
 
-197.50
-149.30
-97.05
-40.15
+182.85
+138.10
+89.60
+37.05
 0.00
 
-193.60
-145.10
-92.45
-35.10
+179.20
+134.15
+85.35
+32.40
 0.00
-
-Alter bei
-Bezugsbeginn
-
-Monat
-60
-61
-62
-63
-64
 
 6
 
@@ -4991,41 +5027,51 @@ Monat
 
 11
 
-189.70
-140.85
-87.85
-30.10
+175.60
+130.25
+81.10
+27.80
 0.00
 
-185.75
-136.60
-83.20
-25.10
+171.95
+126.30
+76.85
+23.15
 0.00
 
-181.85
-132.40
-78.60
-20.05
+168.30
+122.35
+72.60
+18.50
 0.00
 
-177.95
-128.15
-74.00
-15.05
+164.70
+118.45
+68.35
+13.90
 0.00
 
-174.05
-123.90
-69.40
-10.05
+161.05
+114.50
+64.05
+9.25
 0.00
 
-170.15
-119.70
-64.80
-5.00
+157.45
+110.60
+59.80
+4.65
 0.00
+
+Alter bei
+Bezugsbeginn
+
+Monat
+60
+61
+62
+63
+64
 
 Erklärung:
 1. Die Beträge in den Tabellen 1 und 2 entsprechen der Rentenkürzung pro
@@ -5041,24 +5087,25 @@ Berechnung:
 Betrag gemäss Tabelle 1 oder 2 × Anteil des Arbeitnehmers × (ÜR pro Monat/
 1000) = lebenslängliche Kürzung der Altersrente pro Monat.
 
-61
-
-172.220.141.1
-
-Bundespersonal
+62
 
 a.
 
 AHV-Alter 65:
-249.25 × 0.5 × 2.32 = Fr. 289.15
+230.30 × 0.5 × 2.32 = Fr. 267.15
 
 b.
 
 AHV-Alter 64:
-213.10 × 0.5 × 2.32 = Fr. 247.20
+197.35 × 0.5 × 2.32 = Fr. 228.95
 
-II. Auskauf der Kürzung der monatlichen Altersrente bei sofort beginnender
-lebenslänglicher Kürzung (Art. 60 Abs. 4 Bst. b)
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
+
+172.220.141.1
+
+II. Auskauf der Kürzung der monatlichen Altersrente bei sofort
+beginnender lebenslänglicher Kürzung (Art. 60 Abs. 4 Bst. b)
 Barwerte für den Auskauf der Rentenkürzung
 Alter
 
@@ -5073,19 +5120,19 @@ Frauen
 64
 65
 
-18.218
-17.878
-17.529
-17.171
-16.805
-16.429
+20.064
+19.646
+19.220
+18.786
+18.344
+17.893
 
-17.447
-17.080
-16.704
-16.318
-15.923
-15.518
+19.099
+18.656
+18.203
+17.741
+17.271
+16.792
 
 Beispiel 2:
 Die versicherte Person geht mit 60 Jahren in Pension und bezieht die Überbrückungsrente.
@@ -5094,23 +5141,21 @@ Die versicherte Person möchte die lebenslängliche Kürzung der Altersrente ver
 Berechnung:
 (Faktor gemäss Ziffer II × monatliche Kürzung [gem. Bsp. 1] × 12) = Anteil des
 Arbeitnehmers = Einmaleinlage
-
-62
-
 a.
 
 AHV-Alter 65:
-18.218 × 289.15 × 12 = Fr. 63 212.80
+20.064 × 267.15 × 12 = Fr. 64 321.15
 
 b.
 
 AHV-Alter 64:
-17.447 × 247.20 × 12 = Fr. 51 754.80
+19.099 × 228.95 × 12 = Fr. 52 472.60
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+63
 
 172.220.141.1
+
+Bundesrat und Bundesverwaltung
 
 Anhang 5147
 (Art. 60 Abs. 4 Bst. c und 5)
@@ -5144,42 +5189,1042 @@ Monat
 
 5
 
+304.70
+239.70
+176.75
+115.85
+56.95
+0.00
+
+299.30
+234.45
+171.70
+110.95
+52.20
+0.00
+
+293.85
+229.20
+166.60
+106.05
+47.45
+0.00
+
+288.45
+223.95
+161.55
+101.15
+42.70
+0.00
+
+283.05
+218.70
+156.45
+96.20
+37.95
+0.00
+
+277.60
+213.45
+151.40
+91.30
+33.20
+0.00
+
+Alter bei
+Bezugsbeginn
+
+Monat
+60
+61
+62
+63
+64
+65
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+272.20
+208.25
+146.30
+86.40
+28.50
+0.00
+
+266.80
+203.00
+141.25
+81.50
+23.75
+0.00
+
+261.35
+197.75
+136.15
+76.60
+19.00
+0.00
+
+255.95
+192.50
+131.10
+71.70
+14.25
+0.00
+
+250.55
+187.25
+126.00
+66.75
+9.50
+0.00
+
+245.10
+182.00
+120.95
+61.85
+4.75
+0.00
+
+Tabelle 2: AHV-Alter 64
+Monat
+Alter
+bei
+Bezugsb i
+
+60
+61
+
+147
+
+64
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+246.95
+182.35
+
+241.55
+177.15
+
+236.20
+171.90
+
+230.80
+166.70
+
+225.40
+161.45
+
+220.05
+156.25
+
+Fassung gemäss Ziff. II des Beschlusses des POB vom 15. Okt. 2013, vom BR genehmigt
+am 20. Aug. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2947).
+
+172.220.141.1
+
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
+
+Monat
+62
+63
+64
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+119.65
+58.90
+0.00
+
+114.60
+54.00
+0.00
+
+109.55
+49.10
+0.00
+
+104.45
+44.20
+0.00
+
+99.40
+39.25
+0.00
+
+94.35
+34.35
+0.00
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+214.65
+151.00
+89.30
+29.45
+0.00
+
+209.25
+145.80
+84.20
+24.55
+0.00
+
+203.90
+140.55
+79.15
+19.65
+0.00
+
+198.50
+135.35
+74.10
+14.75
+0.00
+
+193.10
+130.10
+69.05
+9.80
+0.00
+
+187.75
+124.90
+63.95
+4.90
+0.00
+
+Alter bei
+Bezugsbeginn
+
+Monat
+60
+61
+62
+63
+64
+
+Erklärung:
+1. Die Beträge in den Tabellen 1 und 2 entsprechen der Rentenkürzung pro 1000
+Franken bezogener Überbrückungsrente, wenn die Bezügerin oder der Bezüger die
+Überbrückungsrente voll selbst finanziert.
+2. Wird nach Massgabe der arbeitsrechtlichen Bestimmungen der BPV eine Beteiligung des Arbeitgebers an der Finanzierung vorgesehen, so sind die Beträge in den
+Tabellen 1 und 2 mit dem prozentualen Anteil der versicherten Person an der Finanzierung zu gewichten.
+Beispiel 1:
+Die Überbrückungsrente beträgt Fr. 27 840.– pro Jahr (Fr. 2320.– pro Monat). Sie
+wird ab dem 60. Altersjahr beansprucht. Der Arbeitgeber finanziert 50 Prozent der
+Kosten.
+Berechnung:
+Betrag gemäss Tabelle 1 oder 2 × Anteil des Arbeitnehmers × (ÜR pro Monat/
+1000) = lebenslängliche Kürzung der Altersrente pro Monat.
+a.
+
+AHV-Alter 65:
+304.70 × 0.5 × 2.32 = Fr. 353.45
+
+b.
+
+AHV-Alter 64:
+246.95 × 0.5 × 2.32 = Fr. 286.45
+
+65
+
+172.220.141.1
+
+Bundesrat und Bundesverwaltung
+
+II. Kürzung der Hinterlassenenrenten (Art. 60 Abs. 5)
+Kürzungssatz auf der ab Erreichen des AHV-Alters
+lebenslänglichen Kürzung bei Tod vor Erreichen
+des AHV-Alters
+Alter bei Bezugsbeginn
+der Altersrente
+60
+61
+62
+63
+64
+65
+
+a. AHV-Alter 65
+
+b. AHV-Alter 64
+
+4,9 %
+5,1 %
+5,3 %
+5,5 %
+5,8 %
+0,0 %
+
+5,0 %
+5,2 %
+5,4 %
+5,7 %
+0,0 %
+
+Berechnungsbeispiel:
+Ein Versicherter geht mit Alter 60 in Pension und hat Anspruch auf eine Altersrente
+von Fr. 6000.– pro Monat. Er bezieht eine Überbrückungsrente von monatlich
+Fr. 2320.–. Im Alter von 63 stirbt er.
+Berechnung/Kürzung der Ehegatten-, Lebenspartnerrente:
+1. Das Pensionierungsalter legt den lebenslänglichen Kürzungssatz fest.
+ Für Alter 60 bei Männern beträgt er 4,9 %.
+2. Dieser Satz ist mit der Anzahl Jahre, die zwischen dem Tod und dem AHV-Alter
+liegen, zu multiplizieren.
+ Der Versicherte ist im Alter 63 verstorben, die Differenz zwischen dem Alter
+bei Tod und dem AHV-Alter beträgt 2 Jahre.
+ Der Kürzungssatz auf der lebenslänglichen Kürzung der monatlichen Altersrente bei Erreichen des AHV-Alters beträgt 2 × 4,9 %. = 9,8 %.
+3. Der Betrag der lebenslänglichen Kürzung der monatlichen Altersrente bei Erreichen des AHV-Alters ist um diesem Satz zu kürzen.
+ Die monatliche Kürzung im AHV-Alter bei Pensionierung im Alter 60 beträgt Fr. 353.45 (gemäss Anhang 5 I Beispiel 1 Bst. a) und wird um Fr. 34.65
+(9,8 % von 353.45) reduziert. Die definitive Kürzung beträgt somit Fr. 318.80.
+4. Die gekürzte Altersrente beträgt also Fr. 5681.20 (Fr. 6000.– minus Fr. 318.80),
+die Hinterlassenenrente Fr. 3787.45 (⅔ der gekürzten Altersrente).
+
+66
+
+172.220.141.1
+
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
+
+Anhang 6148
+(Art. 103 Abs. 2, 108b Abs. 1 und 108c Abs. 1)
+
+Überbrückungsrente
+I. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung
+der vor dem 1. Juli 2008 entstandenen monatlichen Altersrente
+wegen bezogener Überbrückungsrente (Art. 103 Abs. 2)
+Tabelle 1: AHV-Alter 65
+
+Alter bei
+Bezugsbeginn
+
+Monat
+60
+61
+62
+63
+64
+65
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+196.40
+153.10
+111.90
+72.65
+35.35
+0.00
+
+192.80
+149.65
+108.65
+69.55
+32.40
+0.00
+
+189.20
+146.25
+105.35
+66.45
+29.45
+0.00
+
+185.60
+142.80
+102.10
+63.35
+26.50
+0.00
+
+181.95
+139.35
+98.80
+60.20
+23.55
+0.00
+
+178.35
+135.95
+95.55
+57.10
+20.60
+0.00
+
+Alter bei
+Bezugsbeginn
+
+Monat
+60
+61
+62
+63
+64
+65
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+174.75
+132.50
+92.30
+54.00
+17.70
+0.00
+
+171.15
+129.05
+89.00
+50.90
+14.75
+0.00
+
+167.55
+125.65
+85.75
+47.80
+11.80
+0.00
+
+163.95
+122.20
+82.45
+44.70
+8.85
+0.00
+
+160.30
+118.75
+79.20
+41.55
+5.90
+0.00
+
+156.70
+115.35
+75.90
+38.45
+2.95
+0.00
+
+Tabelle 2: AHV-Alter 64
+Monat
+Alter
+bei
+Bezugsb i
+
+60
+61
+
+148
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+149.30
+109.15
+
+145.95
+105.95
+
+142.60
+102.80
+
+139.25
+99.60
+
+135.90
+96.40
+
+132.55
+93.20
+
+Fassung gemäss Ziff. II des Beschlusses des POB vom 15. Okt. 2013, vom BR genehmigt
+am 20. Aug. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2947).
+
+67
+
+172.220.141.1
+
+Bundesrat und Bundesverwaltung
+
+Monat
+62
+63
+64
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+70.90
+34.55
+0.00
+
+67.85
+31.65
+0.00
+
+64.85
+28.80
+0.00
+
+61.80
+25.90
+0.00
+
+58.80
+23.05
+0.00
+
+55.75
+20.15
+0.00
+
+Monat
+
+Alter bei
+Bezugsbeginn
+
+60
+61
+62
+63
+64
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+129.25
+90.05
+52.75
+17.30
+0.00
+
+125.90
+86.85
+49.70
+14.40
+0.00
+
+122.55
+83.65
+46.65
+11.50
+0.00
+
+119.20
+80.45
+43.65
+8.65
+0.00
+
+115.85
+77.30
+40.60
+5.75
+0.00
+
+112.50
+74.10
+37.60
+2.90
+0.00
+
+Erklärung:
+Die Beträge in den Tabellen 1 und 2 entsprechen der Rentenkürzung pro
+1000 Franken bezogener Überbrückungsrente gemäss dem bisherigen Recht bei
+hälftiger Finanzierung durch den Bezüger oder die Bezügerin.
+Beispiel:
+Die Überbrückungsrente beträgt Fr. 26 520.– pro Jahr (Fr. 2210.– pro Monat). Sie
+wird ab dem 60. Altersjahr beansprucht.
+Berechnung:
+Faktor gemäss Tabelle 1 oder 2 × (ÜR pro Monat/1000) = lebenslängliche Kürzung
+der Altersrente pro Monat.
+
+68
+
+a.
+
+AHV-Alter 65:
+196.40 × 2.21 = Fr. 434.05
+
+b.
+
+AHV-Alter 64:
+149.30 × 2.21 = Fr. 329.95
+
+172.220.141.1
+
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
+
+II. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung
+der zwischen dem 1. Juli 2008 und dem 30. Juni 2012 entstandenen
+monatlichen Altersrente wegen bezogener Überbrückungsrente
+(Art. 108b A
+Tabelle 1: AHV-Alter 65
+
+Alter bei
+Bezugsbeginn
+
+Monat
+60
+61
+62
+63
+64
+65
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+368.20
+287.90
+210.85
+137.30
+67.00
+0.00
+
+361.50
+281.50
+204.70
+131.45
+61.40
+0.00
+
+354.80
+275.05
+198.60
+125.60
+55.85
+0.00
+
+348.15
+268.65
+192.45
+119.75
+50.25
+0.00
+
+341.45
+262.20
+186.35
+113.85
+44.65
+0.00
+
+334.75
+255.80
+180.20
+108.00
+39.10
+0.00
+
+Alter bei
+Bezugsbeginn
+
+Monat
+60
+61
+62
+63
+64
+65
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+328.05
+249.40
+174.10
+102.15
+33.50
+0.00
+
+321.35
+242.95
+167.95
+96.30
+27.90
+0.00
+
+314.65
+236.55
+161.80
+90.45
+22.35
+0.00
+
+308.00
+230.10
+155.70
+84.60
+16.75
+0.00
+
+301.30
+223.70
+149.55
+78.70
+11.15
+0.00
+
+294.60
+217.25
+143.45
+72.85
+5.60
+0.00
+
+Tabelle 2: AHV-Alter 64
+
+Alter bei
+Bezugsbeginn
+
+Monat
+60
+61
+62
+63
+64
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+280.30
+205.50
+133.85
+65.40
+0.00
+
+274.05
+199.55
+128.15
+59.95
+0.00
+
+267.85
+193.55
+122.45
+54.50
+0.00
+
+261.60
+187.60
+116.75
+49.05
+0.00
+
+255.35
+181.60
+111.05
+43.60
+0.00
+
+249.15
+175.65
+105.35
+38.15
+0.00
+
+69
+
+172.220.141.1
+
+Bundesrat und Bundesverwaltung
+
+Monat
+
+Alter bei
+Bezugsbeginn
+
+60
+61
+62
+63
+64
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+242.90
+169.70
+99.65
+32.70
+0.00
+
+236.65
+163.70
+93.90
+27.25
+0.00
+
+230.45
+157.75
+88.20
+21.80
+0.00
+
+224.20
+151.75
+82.50
+16.35
+0.00
+
+217.95
+145.80
+76.80
+10.90
+0.00
+
+211.75
+139.80
+71.10
+5.45
+0.00
+
+Erklärung:
+1. Die Beträge in den Tabellen 1 und 2 entsprechen der Rentenkürzung pro 1000
+Franken bezogener Überbrückungsrente, wenn die Bezügerin oder der Bezüger die
+Überbrückungsrente voll selbst finanziert.
+2. Wird nach Massgabe der arbeitsrechtlichen Bestimmungen der BPV eine Beteiligung des Arbeitgebers an der Finanzierung vorgesehen, so sind die Beträge in den
+Tabellen 1 und 2 mit dem prozentualen Anteil der versicherten Person an der Finanzierung zu gewichten.
+Beispiel:
+Die Überbrückungsrente beträgt Fr. 26 520.– pro Jahr (Fr. 2210.– pro Monat). Sie
+wird ab dem 60. Altersjahr beansprucht. Der Arbeitgeber finanziert 50 Prozent der
+Kosten.
+Berechnung:
+Betrag gemäss Tabelle 1 oder 2 × Anteil des Arbeitnehmers × (ÜR pro Monat/
+1000) = lebenslängliche Kürzung der Altersrente pro Monat.
+a.
+
+AHV-Alter 65:
+368.20 × 0.5 × 2.21 = Fr. 406.85
+
+b.
+
+AHV-Alter 64:
+280.30 × 0.5 × 2.21 = Fr. 309.75
+
+III. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung
+der zwischen 1. Juli 2012 und 31. Dezember 2014 entstandenen,
+monatlichen Altersrente wegen bezogener Überbrückungsrente
+(Art. 108c Abs. 1)
+Tabelle 1: AHV-Alter 65
+
+bei
+Bezug
+sbe
+
+Monat
+
+70
+
+60
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
 338.25
+
+332.15
+
+326.05
+
+319.95
+
+313.85
+
+307.75
+
+172.220.141.1
+
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
+
+Monat
+61
+62
+63
+64
+65
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
 265.10
 194.75
 127.15
 62.25
 0.00
 
-332.15
 259.25
 189.10
 121.75
 57.05
 0.00
 
-326.05
 253.40
 183.50
 116.35
 51.90
 0.00
 
-319.95
 247.50
 177.85
 110.95
 46.70
 0.00
 
-313.85
 241.65
 172.20
 105.50
 41.50
 0.00
 
-307.75
 235.80
 166.60
 100.10
@@ -5244,24 +6289,12 @@ Alter bei
 Bezugsbeginn
 
 Monat
-
-147
-
 60
 61
 62
 63
 64
 65
-
-Fassung gemäss Ziff. II des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt
-am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
-
-63
-
-172.220.141.1
-
-Bundespersonal
 
 Tabelle 2: AHV-Alter 64
 
@@ -5381,6 +6414,12 @@ Monat
 63
 64
 
+71
+
+172.220.141.1
+
+Bundesrat und Bundesverwaltung
+
 Erklärung:
 1. Die Beträge in den Tabellen 1 und 2 entsprechen der Rentenkürzung pro 1000
 Franken bezogener Überbrückungsrente, wenn die Bezügerin oder der Bezüger die
@@ -5395,7 +6434,7 @@ Berechnung:
 Betrag gemäss Tabelle 1 oder 2 × Anteil des Arbeitnehmers × (ÜR pro Monat/
 1000) = lebenslängliche Kürzung der Altersrente pro Monat.
 
-64
+72
 
 a.
 
@@ -5407,656 +6446,13 @@ b.
 AHV-Alter 64:
 271.95 × 0.5 × 2.32 = Fr. 315.45
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
-
 172.220.141.1
 
-II. Kürzung der Hinterlassenenrenten (Art. 60 Abs. 5)
-Kürzungssatz auf der ab Erreichen des AHV-Alters
-lebenslänglichen Kürzung bei Tod vor Erreichen
-des AHV-Alters
-Alter bei Bezugsbeginn
-der Altersrente
-60
-61
-62
-63
-64
-65
-
-a. AHV-Alter 65
-
-b. AHV-Alter 64
-
-5,3 %
-5,5 %
-5,7 %
-6,0 %
-6,2 %
-0,0 %
-
-5,4 %
-5,6 %
-5,9 %
-6,2 %
-0,0 %
-
-Berechnungsbeispiel:
-Ein Versicherter geht mit Alter 60 in Pension und hat Anspruch auf eine Altersrente
-von Fr. 6000.– pro Monat. Er bezieht eine Überbrückungsrente von monatlich
-Fr. 2320.–. Im Alter von 63 stirbt er.
-Berechnung/Kürzung der Ehegatten-, Lebenspartnerrente:
-1. Das Pensionierungsalter legt den lebenslänglichen Kürzungssatz fest.
- Für Alter 60 bei Männern beträgt er 5,3 %.
-2. Dieser Satz ist mit der Anzahl Jahre, die zwischen dem Tod und dem AHV-Alter
-liegen, zu multiplizieren.
- Der Versicherte ist im Alter 63 verstorben, die Differenz zwischen dem Alter
-bei Tod und dem AHV-Alter beträgt 2 Jahre.
- Der Kürzungssatz auf der lebenslänglichen Kürzung der monatlichen Altersrente bei Erreichen des AHV-Alters beträgt 2 × 5,3 %. = 10,6 %.
-3. Der Betrag der lebenslänglichen Kürzung der monatlichen Altersrente bei Erreichen des AHV-Alters ist um diesem Satz zu kürzen.
- Die monatliche Kürzung im AHV-Alter bei Pensionierung im Alter 60
-beträgt Fr. 392.35 (gemäss Anhang 5 I Beispiel 1 Bst. a) und wird um Fr. 41.60
-(10,6 % von 392.35) reduziert. Die definitive Kürzung beträgt somit Fr. 350.75.
-4. Die gekürzte Altersrente beträgt also Fr. 5649.25 (Fr. 6000.– minus Fr. 350.75),
-die Hinterlassenenrente Fr. 3766.15 (⅔ der gekürzten Altersrente).
-
-65
-
-172.220.141.1
-
-Bundespersonal
-
-Anhang 6148
-(Art. 103 Abs. 2 und 108b Abs. 1)
-
-Überbrückungsrente
-I. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung
-der vor dem 1. Juli 2008 entstandenen monatlichen Altersrente
-wegen bezogener Überbrückungsrente (Art. 103 Abs. 2)
-Tabelle 1: AHV-Alter 65
-
-Alter bei
-Bezugsbeginn
-
-Monat
-60
-61
-62
-63
-64
-65
-
-0
-
-1
-
-2
-
-3
-
-4
-
-5
-
-196.40
-153.10
-111.90
-72.65
-35.35
-0.00
-
-192.80
-149.65
-108.65
-69.55
-32.40
-0.00
-
-189.20
-146.25
-105.35
-66.45
-29.45
-0.00
-
-185.60
-142.80
-102.10
-63.35
-26.50
-0.00
-
-181.95
-139.35
-98.80
-60.20
-23.55
-0.00
-
-178.35
-135.95
-95.55
-57.10
-20.60
-0.00
-
-Alter bei
-Bezugsbeginn
-
-Monat
-
-148
-
-66
-
-60
-61
-62
-63
-64
-65
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-174.75
-132.50
-92.30
-54.00
-17.70
-0.00
-
-171.15
-129.05
-89.00
-50.90
-14.75
-0.00
-
-167.55
-125.65
-85.75
-47.80
-11.80
-0.00
-
-163.95
-122.20
-82.45
-44.70
-8.85
-0.00
-
-160.30
-118.75
-79.20
-41.55
-5.90
-0.00
-
-156.70
-115.35
-75.90
-38.45
-2.95
-0.00
-
-Fassung gemäss Ziff. II des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt
-am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
-
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
-
-172.220.141.1
-
-Tabelle 2: AHV-Alter 64
-Monat
-
-Alter bei
-Bezugsbeginn
-
-60
-61
-62
-63
-64
-
-0
-
-1
-
-2
-
-3
-
-4
-
-5
-
-149.30
-109.15
-70.90
-34.55
-0.00
-
-145.95
-105.95
-67.85
-31.65
-0.00
-
-142.60
-102.80
-64.85
-28.80
-0.00
-
-139.25
-99.60
-61.80
-25.90
-0.00
-
-135.90
-96.40
-58.80
-23.05
-0.00
-
-132.55
-93.20
-55.75
-20.15
-0.00
-
-Monat
-
-Alter bei
-Bezugsbeginn
-
-60
-61
-62
-63
-64
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-129.25
-90.05
-52.75
-17.30
-0.00
-
-125.90
-86.85
-49.70
-14.40
-0.00
-
-122.55
-83.65
-46.65
-11.50
-0.00
-
-119.20
-80.45
-43.65
-8.65
-0.00
-
-115.85
-77.30
-40.60
-5.75
-0.00
-
-112.50
-74.10
-37.60
-2.90
-0.00
-
-Erklärung:
-Die Beträge in den Tabellen 1 und 2 entsprechen der Rentenkürzung pro
-1000 Franken bezogener Überbrückungsrente gemäss dem bisherigen Recht bei
-hälftiger Finanzierung durch den Bezüger oder die Bezügerin.
-Beispiel:
-Die Überbrückungsrente beträgt Fr. 26 520.– pro Jahr (Fr. 2210.– pro Monat). Sie
-wird ab dem 60. Altersjahr beansprucht.
-Berechnung:
-Faktor gemäss Tabelle 1 oder 2 × (ÜR pro Monat/1000) = lebenslängliche Kürzung
-der Altersrente pro Monat.
-a.
-
-AHV-Alter 65:
-196.40 x 2.21 = Fr. 434.05
-
-b.
-
-AHV-Alter 64:
-149.30 x 2.21 = Fr. 329.95
-
-67
-
-172.220.141.1
-
-Bundespersonal
-
-II. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der
-zwischen dem 1. Juli 2008 und dem 30. Juni 2012 entstandenen monatlichen
-Altersrente wegen bezogener Überbrückungsrente (Art. 108b Abs. 1)
-Tabelle 1: AHV-Alter 65
-
-Alter bei
-Bezugsbeginn
-
-Monat
-60
-61
-62
-63
-64
-65
-
-0
-
-1
-
-2
-
-3
-
-4
-
-5
-
-368.20
-287.90
-210.85
-137.30
-67.00
-0.00
-
-361.50
-281.50
-204.70
-131.45
-61.40
-0.00
-
-354.80
-275.05
-198.60
-125.60
-55.85
-0.00
-
-348.15
-268.65
-192.45
-119.75
-50.25
-0.00
-
-341.45
-262.20
-186.35
-113.85
-44.65
-0.00
-
-334.75
-255.80
-180.20
-108.00
-39.10
-0.00
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-328.05
-249.40
-174.10
-102.15
-33.50
-0.00
-
-321.35
-242.95
-167.95
-96.30
-27.90
-0.00
-
-314.65
-236.55
-161.80
-90.45
-22.35
-0.00
-
-308.00
-230.10
-155.70
-84.60
-16.75
-0.00
-
-301.30
-223.70
-149.55
-78.70
-11.15
-0.00
-
-294.60
-217.25
-143.45
-72.85
-5.60
-0.00
-
-Alter bei
-Bezugsbeginn
-
-Monat
-60
-61
-62
-63
-64
-65
-
-Tabelle 2: AHV-Alter 64
-
-Alter bei
-Bezugsbeginn
-
-Monat
-
-68
-
-60
-61
-62
-63
-64
-
-0
-
-1
-
-2
-
-3
-
-4
-
-5
-
-280.30
-205.50
-133.85
-65.40
-0.00
-
-274.05
-199.55
-128.15
-59.95
-0.00
-
-267.85
-193.55
-122.45
-54.50
-0.00
-
-261.60
-187.60
-116.75
-49.05
-0.00
-
-255.35
-181.60
-111.05
-43.60
-0.00
-
-249.15
-175.65
-105.35
-38.15
-0.00
-
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
-
-172.220.141.1
-
-Monat
-
-Alter bei
-Bezugsbeginn
-
-60
-61
-62
-63
-64
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-242.90
-169.70
-99.65
-32.70
-0.00
-
-236.65
-163.70
-93.90
-27.25
-0.00
-
-230.45
-157.75
-88.20
-21.80
-0.00
-
-224.20
-151.75
-82.50
-16.35
-0.00
-
-217.95
-145.80
-76.80
-10.90
-0.00
-
-211.75
-139.80
-71.10
-5.45
-0.00
-
-Erklärung:
-1. Die Beträge in den Tabellen 1 und 2 entsprechen der Rentenkürzung pro 1000
-Franken bezogener Überbrückungsrente, wenn die Bezügerin oder der Bezüger die
-Überbrückungsrente voll selbst finanziert.
-2. Wird nach Massgabe der arbeitsrechtlichen Bestimmungen der BPV eine Beteiligung des Arbeitgebers an der Finanzierung vorgesehen, so sind die Beträge in den
-Tabellen 1 und 2 mit dem prozentualen Anteil der versicherten Person an der Finanzierung zu gewichten.
-Beispiel:
-Die Überbrückungsrente beträgt Fr. 26 520.– pro Jahr (Fr. 2210.– pro Monat). Sie
-wird ab dem 60. Altersjahr beansprucht. Der Arbeitgeber finanziert 50 Prozent der
-Kosten.
-Berechnung:
-Betrag gemäss Tabelle 1 oder 2 × Anteil des Arbeitnehmers × (ÜR pro Monat/
-1000) = lebenslängliche Kürzung der Altersrente pro Monat.
-a.
-
-AHV-Alter 65:
-368.20 × 0.5 × 2.21 = Fr. 406.85
-
-b.
-
-AHV-Alter 64:
-280.30 × 0.5 × 2.21 = Fr. 309.75
-
-69
-
-172.220.141.1
-
-Bundespersonal
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 Anhang 6a149
-(Art. 3a und 36a Abs. 1 und 2 Bst. abis)
+(Art. 3a, 36 Abs. 2 Bst. a sowie 36a Abs. 1 und 2 Bst. abis)
 
 Vorsorgepläne
 für Angehörige der besonderen Personalkategorien
@@ -6081,11 +6477,12 @@ I. Sparbeiträge
 
 a.
 
+Standardplan, für angestellte Personen bis und mit Lohnklasse 23:
+
+b.
+
 149
 
-70
-
-Standardplan, für angestellte Personen bis und mit Lohnklasse 23:
 Altersstaffelung
 (Beitragsklasse)
 
@@ -6111,34 +6508,24 @@ Arbeitgebers (%)
 55–65
 
 5,85
-7,00
+7,25
+9,40
+12,50
+
+6,90
 9,00
-12,00
+14,30
+18,75
 
-5,85
-7,90
 12,75
-16,70
-
-11,70
-14,90
-21,75
-28,70
+16,25
+23,70
+31,25
 
 6,00
 6,00
 6,00
 6,00
-
-Eingefügt durch Ziff. II Abs. 1 des Beschlusses des POB vom 21. Mai 2013, vom BR
-genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
-
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
-
-b.
-
-172.220.141.1
 
 Kaderplan 1, für angestellte Personen ab Lohnklasse 24 bis und mit Lohnklasse 29:
 Altersstaffelung
@@ -6163,26 +6550,60 @@ Arbeitgebers (%)
 22–34
 35–44
 45–54
+
+5,95
+7,25
+9,70
+
+6,80
+9,00
+16,90
+
+12,75
+16,25
+26,60
+
+6,00
+6,00
+6,00
+
+Eingefügt durch Ziff. II Abs. 1 des Beschlusses des POB vom 21. Mai 2013 (AS 2013
+1783). Fassung gemäss Ziff. II des Beschlusses des POB vom 15. Okt. 2013, vom BR
+genehmigt am 20. Aug. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2947).
+
+73
+
+172.220.141.1
+
+Bundesrat und Bundesverwaltung
+
+Altersstaffelung
+(Beitragsklasse)
+
+Sparbeitrag der
+angestellten Person
+(%)
+
+Sparbeitrag des
+Arbeitgebers
+(%)
+
+Altersgutschriften
+Total
+(%)
+
+Zusätzlicher
+Sparbeitrag des
+Arbeitgebers (%)
+
 55–65
 
-5,85
-7,00
-9,25
-12,25
+12,80
 
-5,85
-7,90
-15,15
-19,05
+21,30
 
-11,70
-14,90
-24,40
-31,30
+34,10
 
-6,00
-6,00
-6,00
 6,00
 
 2 Für die Vorsorgepläne Grenzwachtkorps gelten folgende Sparbeiträge:
@@ -6217,19 +6638,19 @@ Arbeitgebers (%)
 55–65
 
 5,85
-7,00
+7,25
+9,40
+12,50
+
+6,90
 9,00
-12,00
+14,30
+18,75
 
-5,85
-7,90
 12,75
-16,70
-
-11,70
-14,90
-21,75
-28,70
+16,25
+23,70
+31,25
 
 2,80
 2,80
@@ -6261,20 +6682,20 @@ Arbeitgebers (%)
 45–54
 55–65
 
-5,85
-7,00
-9,25
-12,25
+5,95
+7,25
+9,70
+12,80
 
-5,85
-7,90
-15,15
-19,05
+6,80
+9,00
+16,90
+21,30
 
-11,70
-14,90
-24,40
-31,30
+12,75
+16,25
+26,60
+34,10
 
 2,80
 2,80
@@ -6284,17 +6705,9 @@ Arbeitgebers (%)
 3 Für die Vorsorgepläne für versetzungspflichtige Angestellte des EDA und für das
 
 Rotationspersonal der DEZA gelten folgende Sparbeiträge:
-
-71
-
-172.220.141.1
 a.
 
-b.
-
-c.
-
-Bundespersonal
+74
 
 Standardplan, für angestellte Personen bis und mit Lohnklasse 23:
 Altersstaffelung
@@ -6322,24 +6735,33 @@ Arbeitgebers (%)
 55–65
 
 5,85
-7,00
+7,25
+9,40
+12,50
+
+6,90
 9,00
-12,00
+14,30
+18,75
 
-5,85
-7,90
 12,75
-16,70
-
-11,70
-14,90
-21,75
-28,70
+16,25
+23,70
+31,25
 
 10,00
 10,00
 10,00
 10,00
+
+172.220.141.1
+
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
+
+b.
+
+c.
 
 Kaderplan 1 für angestellte Personen ab Lohnklasse 24 bis und mit Lohnklasse 29:
 Altersstaffelung
@@ -6366,20 +6788,20 @@ Arbeitgebers (%)
 45–54
 55–65
 
-5,85
-7,00
-9,25
-12,25
+5,95
+7,25
+9,70
+12,80
 
-5,85
-7,90
-15,15
-19,05
+6,80
+9,00
+16,90
+21,30
 
-11,70
-14,90
-24,40
-31,30
+12,75
+16,25
+26,60
+34,10
 
 10,00
 10,00
@@ -6411,20 +6833,20 @@ Arbeitgebers (%)
 45–54
 55–65
 
-7,15
-8,25
-9,75
-12,75
+7,40
+8,55
+10.25
+13,35
 
-7,15
-9,25
-17,35
-21,25
+8,20
+10,50
+19,25
+23,70
 
-14,30
-17,50
-27,10
-34,00
+15,60
+19,05
+29,50
+37,05
 
 10,00
 10,00
@@ -6435,6 +6857,7 @@ Arbeitgebers (%)
 
 zusätzlichen Sparbeiträge des Arbeitgebers werden dem Sondersparguthaben
 (Art. 36a) gutgeschrieben.
+
 II. Freiwilliger Sparbeitrag
 1 Die versicherte Person kann zusätzlich zu den Sparbeiträgen nach Ziffer I freiwil-
 
@@ -6443,21 +6866,11 @@ lige Sparbeiträge leisten.
 
 im Standardplan und Kaderplan 1 kann die versicherte Person zwischen einem
 freiwilligen Sparbeitrag von zwei oder vier Prozent wählen.
-
-72
-
-172.220.141.1
-
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
-
 3 Für die Versicherung in den Vorsorgeplänen für versetzungspflichtige Angestellte
 
 des EDA und für das Rotationspersonal der DEZA kann die versicherte Person
 zwischen folgenden freiwilligen Sparbeiträgen wählen:
 a.
-
-b.
 
 im Standardplan und Kaderplan 1 je nach Alter:
 Altersstaffelung
@@ -6477,6 +6890,13 @@ Variante 2
 
 1,0
 2,0
+
+75
+
+172.220.141.1
+b.
+
+Bundesrat und Bundesverwaltung
 
 im Kaderplan 2 zwischen einem freiwilligen Sparbeitrag von einem oder
 zwei Prozent.
@@ -6522,34 +6942,62 @@ vV) ZSAG vV) + 2 %
 46
 47
 48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+
+76
 
 0.00
-11.70
-23.63
-35.80
-48.20
-59.41
-70.63
-78.53
-89.38
-99.47
-109.24
-119.60
-128.30
-138.48
-148.71
-161.14
-175.17
-188.64
-204.44
-219.36
-235.67
-249.66
-267.88
-288.06
-315.49
-340.51
-367.15
+12.75
+25.75
+39.01
+52.53
+64.75
+76.97
+85.58
+97.40
+108.40
+119.04
+131.05
+142.19
+154.51
+167.77
+182.84
+199.28
+215.31
+233.39
+250.79
+269.45
+286.18
+306.68
+328.97
+359.15
+387.37
+417.12
+448.61
+481.15
+514.33
+548.16
+582.66
+617.84
+653.72
+697.85
+742.85
+788.74
+835.53
+883.24
+931.90
 
 0.00
 0.00
@@ -6559,25 +7007,38 @@ vV) ZSAG vV) + 2 %
 11.94
 17.84
 22.88
-28.64
+28.63
 34.12
 39.46
-44.98
-49.84
-55.26
-59.39
-64.40
-70.06
-75.49
-81.85
-87.86
-94.42
-100.05
-107.39
-115.50
-123.77
-131.06
-138.94
+45.21
+50.65
+56.50
+61.41
+66.97
+73.05
+78.96
+85.64
+92.06
+98.94
+105.12
+112.68
+120.90
+129.28
+136.91
+145.05
+153.75
+162.78
+171.99
+181.38
+190.95
+200.72
+210.67
+220.82
+231.17
+241.73
+252.49
+263.47
+274.66
 
 0.00
 2.00
@@ -6585,27 +7046,40 @@ vV) ZSAG vV) + 2 %
 6.12
 14.24
 22.10
-29.91
+29.92
 36.31
 43.91
 51.12
 58.13
-65.42
-71.77
-78.93
-84.26
-90.86
-98.37
-105.57
-114.08
-122.09
-130.87
-138.36
-148.21
-159.13
-170.26
-180.03
-190.61
+65.77
+72.96
+80.74
+87.18
+94.56
+102.66
+110.55
+119.49
+128.07
+137.31
+145.55
+155.71
+166.78
+178.07
+188.31
+199.25
+210.97
+223.12
+235.52
+248.16
+261.05
+274.20
+287.60
+301.26
+315.20
+329.41
+343.90
+358.68
+373.75
 
 max. SGH
 (in % des
@@ -6614,7 +7088,7 @@ vV) + 4 %
 0.00
 4.00
 8.08
-12.23
+12.24
 22.48
 32.25
 41.99
@@ -6622,22 +7096,35 @@ vV) + 4 %
 59.19
 68.13
 76.80
-85.87
-93.70
-102.60
-109.14
-117.32
-126.69
-135.66
-146.31
-156.33
-167.32
-176.68
-189.03
-202.75
-216.75
-229.00
-242.28
+86.32
+95.26
+104.98
+112.95
+122.15
+132.28
+142.13
+153.34
+164.09
+175.67
+185.99
+198.74
+212.66
+226.85
+239.70
+253.45
+268.18
+283.46
+299.05
+314.94
+331.15
+347.67
+364.52
+381.71
+399.23
+417.09
+435.31
+453.89
+472.83
 
 Alter max. AGH max. SGH max. SGH
 (in %
@@ -6672,34 +7159,60 @@ vV) ZSAG vV) + 2 %
 46
 47
 48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
 
 0.00
-11.70
-23.63
-35.80
-48.20
-59.41
-70.63
-77.50
-87.45
-96.35
-104.86
-114.98
-124.07
-134.51
-145.24
-157.98
-172.22
-185.94
-201.85
-216.95
-233.37
-247.61
-265.87
-286.01
-316.04
-343.85
-373.26
+12.75
+25.75
+39.01
+52.53
+64.75
+76.97
+85.58
+97.40
+108.40
+119.04
+131.05
+142.19
+154.51
+167.77
+182.84
+199.28
+215.31
+233.39
+250.79
+269.45
+286.18
+306.68
+328.97
+362.05
+393.21
+425.95
+460.50
+496.17
+532.55
+569.64
+607.47
+646.04
+685.37
+732.97
+781.52
+831.02
+881.49
+932.96
+985.44
 
 0.00
 0.00
@@ -6708,26 +7221,39 @@ vV) ZSAG vV) + 2 %
 6.00
 11.94
 17.84
-22.63
-28.10
-33.21
-38.11
-43.53
-48.54
-54.06
-58.37
-63.51
-69.24
-74.77
-81.18
-87.26
-93.87
-99.60
-106.96
-115.06
-123.33
-130.66
-138.57
+22.88
+28.63
+34.12
+39.46
+45.21
+50.65
+56.50
+61.41
+66.97
+73.05
+78.96
+85.64
+92.06
+98.94
+105.12
+112.68
+120.90
+129.28
+136.91
+145.05
+153.75
+162.78
+171.99
+181.38
+190.95
+200.72
+210.67
+220.82
+231.17
+241.73
+252.49
+263.47
+274.66
 
 0.00
 2.00
@@ -6735,27 +7261,40 @@ vV) ZSAG vV) + 2 %
 6.12
 14.24
 22.10
-29.91
-35.88
-43.05
-49.68
-56.03
-63.19
-69.75
-77.05
-82.65
-89.43
-97.05
-104.39
-112.96
-121.07
-129.92
-137.55
-147.42
-158.32
-169.45
-179.27
-189.89
+29.92
+36.31
+43.91
+51.12
+58.13
+65.77
+72.96
+80.74
+87.18
+94.56
+102.66
+110.55
+119.49
+128.07
+137.31
+145.55
+155.71
+166.78
+178.07
+188.31
+199.25
+210.97
+223.12
+235.52
+248.16
+261.05
+274.20
+287.60
+301.26
+315.20
+329.41
+343.90
+358.68
+373.75
 
 max. SGH
 (in % des
@@ -6764,200 +7303,48 @@ vV) + 4 %
 0.00
 4.00
 8.08
-12.23
+12.24
 22.48
 32.25
 41.99
-49.12
-58.00
-66.15
-73.96
-82.84
-90.96
-100.05
-106.93
-115.35
-124.86
-134.00
-144.74
-154.89
-165.96
-175.49
-187.88
-201.58
-215.56
-227.88
-241.20
-
-73
+49.73
+59.19
+68.13
+76.80
+86.32
+95.26
+104.98
+112.95
+122.15
+132.28
+142.13
+153.34
+164.09
+175.67
+185.99
+198.74
+212.66
+226.85
+239.70
+253.45
+268.18
+283.46
+299.05
+314.94
+331.15
+347.67
+364.52
+381.71
+399.23
+417.09
+435.31
+453.89
+472.83
 
 172.220.141.1
 
-Bundespersonal
-
-Standard
-
-Kader_1
-
-Alter max. AGH max. SGH max. SGH
-(in %
-(in % des (in % des
-des vV)
-vV) ZSAG vV) + 2 %
-
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-
-395.64
-425.18
-455.31
-486.03
-517.36
-549.30
-581.88
-622.04
-663.00
-704.76
-747.35
-790.78
-835.06
-
-147.49
-156.40
-165.48
-174.74
-184.18
-193.82
-203.63
-213.65
-223.85
-234.27
-244.88
-255.70
-266.74
-
-max. SGH
-(in % des
-vV) + 4 %
-
-202.11
-214.10
-226.31
-238.78
-251.48
-264.44
-277.64
-291.12
-304.85
-318.86
-333.14
-347.70
-362.56
-
-256.73
-271.79
-287.15
-302.81
-318.77
-335.06
-351.65
-368.59
-385.85
-403.45
-421.40
-439.70
-458.37
-
-Alter max. AGH max. SGH max. SGH
-(in %
-(in % des (in % des
-des vV)
-vV) ZSAG vV) + 2 %
-
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-
-404.54
-436.91
-469.92
-503.58
-537.90
-572.90
-608.59
-651.88
-696.02
-741.04
-786.94
-833.75
-881.47
-
-147.11
-156.01
-165.09
-174.34
-183.78
-193.40
-203.21
-213.21
-223.42
-233.82
-244.42
-255.24
-266.27
-
-201.38
-213.34
-225.55
-237.99
-250.68
-263.62
-276.82
-290.27
-304.00
-317.98
-332.25
-346.79
-361.63
-
-max. SGH
-(in % des
-vV) + 4 %
-
-255.64
-270.68
-286.01
-301.64
-317.59
-333.85
-350.43
-367.33
-384.58
-402.15
-420.07
-438.35
-456.99
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 Beispiel:
 Alter Altersguthaben
@@ -6976,11 +7363,11 @@ max. SGH**
 
 Fr. 100 000.00
 
-425.18 %
+481.15 %
 
-156.40 %*
+162.78 %*
 
-214.10 %** 271.79 %**
+223.12 %** 283.46 %**
 
 Fr. 350 000.00
 
@@ -7009,47 +7396,46 @@ Geäufnetes Altersguthaben im Alter 50:
 Differenz:
 Maximaler Einkauf im Alter 50. Standard (SGH):
 
-74
-
-Fr. 425 180.00
-(Fr. 100 000.00 × 425.18 %)
+Fr. 481 150.00
+(Fr. 100 000.00 × 481.15 %)
 – Fr. 350 000.00
-Fr. 75 180.00
-Fr. 75 180.00
-Fr. 425 180.00
-Fr. 156 400.00
-(Fr. 100 000.00 × 156.40 %)
+Fr. 131 150.00
+Fr. 131 150.00
+Fr. 481 150.00
+Fr. 162 780.00
+(Fr. 100 000.00 × 162.78 %)
 – Fr. 350 000.00
-Fr. 231 580.00
-Fr. 231 580.00
-
-172.220.141.1
-
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Fr. 293 930.00
+Fr. 293 930.00
 
 Maximaler Einkauf im Standardplan, wenn zusätzliche Sparbeiträge
 des Arbeitgebers geleistet werden, im Vergleich zum maximalen Einkauf
 im Standardplan
 
-Fr. 156 400.00
+Fr. 162 780.00
 
+Fr. 481 150.00
 Max. AGH Standardplan (ohne freiwillige Sparbeiträge) im Alter 50:
-Fr. 425 180.00
+Fr. 223 120.00
 Max. SGH Standardplan (+2 %) im Alter 50:
-Fr. 214 100.00
-(Fr. 100 000.00 × 214.10 %)
+(Fr. 100 000.00 × 223.12 %)
 Geäufnetes Altersguthaben im Alter 50:
 – Fr. 350 000.00
 Differenz:
-Fr. 289 280.00
+Fr. 354 270.00
 Maximaler Einkauf im Alter 50, Standard SGH (+2 %):
-Fr. 289 280.00
+Fr. 354 270.00
 Maximaler Einkauf im Standardplan, wenn zusätzliche Sparbeiträge
 des Arbeitgebers und freiwillige Sparbeiträge von 2 % geleistet werden,
 im Vergleich zum maximalen Einkauf im Standardplan
 
-Fr. 214 100.00
+Fr. 223 120.00
+
+77
+
+172.220.141.1
+
+Bundesrat und Bundesverwaltung
 
 2 Während
 
@@ -7094,298 +7480,6 @@ vV) ZSAG vV) + 2 %
 47
 48
 49
-
-0.00
-11.70
-23.63
-35.80
-48.20
-58.73
-68.04
-77.32
-88.84
-100.45
-111.99
-123.84
-133.38
-145.47
-160.93
-177.36
-195.46
-213.28
-232.26
-250.67
-270.47
-290.70
-311.33
-332.01
-360.29
-389.14
-418.56
-448.24
-
-0.00
-2.80
-5.66
-8.56
-11.54
-14.05
-16.28
-18.51
-21.26
-24.04
-26.81
-29.64
-31.92
-34.81
-37.75
-40.91
-44.44
-47.91
-51.62
-55.20
-59.09
-63.05
-67.09
-71.13
-75.34
-79.62
-83.99
-88.39
-
-0.00
-4.80
-9.70
-14.68
-19.78
-24.09
-27.91
-31.72
-36.45
-41.21
-45.95
-50.81
-54.72
-59.68
-64.72
-70.13
-76.19
-82.13
-88.49
-94.64
-101.29
-108.08
-115.01
-121.94
-129.15
-136.49
-143.98
-151.52
-
-max. SGH
-(in % des
-vV) + 4 %
-
-0.00
-6.80
-13.73
-20.80
-28.02
-34.13
-39.54
-44.94
-51.63
-58.38
-65.09
-71.98
-77.52
-84.54
-91.68
-99.35
-107.94
-116.35
-125.37
-134.07
-143.49
-153.12
-162.93
-172.76
-182.96
-193.37
-203.97
-214.65
-
-Alter max. AGH max. SGH max. SGH
-(in %
-(in % des (in % des
-des vV)
-vV) ZSAG vV) + 2 %
-
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-
-0.00
-11.70
-23.63
-35.80
-48.20
-58.73
-68.04
-77.32
-88.84
-100.45
-111.99
-123.84
-133.38
-145.47
-160.93
-177.36
-195.46
-213.28
-232.26
-250.67
-270.47
-290.70
-311.33
-332.01
-362.94
-394.49
-426.67
-459.16
-
-0.00
-2.80
-5.66
-8.56
-11.54
-14.05
-16.28
-18.51
-21.26
-24.04
-26.81
-29.64
-31.92
-34.81
-37.75
-40.91
-44.44
-47.91
-51.62
-55.20
-59.09
-63.05
-67.09
-71.13
-75.34
-79.62
-83.99
-88.38
-
-0.00
-4.80
-9.70
-14.68
-19.78
-24.09
-27.91
-31.72
-36.45
-41.21
-45.95
-50.81
-54.72
-59.68
-64.72
-70.13
-76.19
-82.13
-88.49
-94.64
-101.29
-108.08
-115.01
-121.94
-129.15
-136.50
-143.98
-151.51
-
-max. SGH
-(in % des
-vV) + 4 %
-
-0.00
-6.80
-13.73
-20.80
-28.02
-34.13
-39.54
-44.94
-51.63
-58.38
-65.09
-71.98
-77.52
-84.54
-91.68
-99.35
-107.94
-116.35
-125.37
-134.07
-143.49
-153.12
-162.93
-172.76
-182.96
-193.37
-203.97
-214.64
-
-75
-
-172.220.141.1
-
-Bundespersonal
-
-Standard
-
-Kader_1
-
-Alter max. AGH max. SGH max. SGH
-(in %
-(in % des (in % des
-des vV)
-vV) ZSAG vV) + 2 %
-
 50
 51
 52
@@ -7399,20 +7493,76 @@ vV) ZSAG vV) + 2 %
 60
 61
 
-478.64
-509.72
-541.48
-573.90
-606.96
-640.67
-681.99
-724.13
-767.10
-810.92
-855.60
-901.15
+0.00
+12.75
+25.75
+39.01
+52.53
+64.00
+74.15
+84.26
+96.81
+109.46
+122.04
+134.95
+145.35
+158.52
+175.39
+193.31
+213.04
+232.48
+253.17
+273.25
+294.84
+316.90
+339.39
+361.94
+392.77
+424.21
+456.26
+488.61
+521.73
+555.61
+590.22
+625.55
+661.58
+698.31
+743.32
+789.22
+836.02
+883.75
+932.41
+982.03
 
-92.88
+0.00
+2.80
+5.66
+8.57
+11.54
+14.05
+16.28
+18.50
+21.26
+24.04
+26.80
+29.64
+31.92
+34.81
+37.75
+40.91
+44.44
+47.91
+51.62
+55.20
+59.08
+63.05
+67.09
+71.14
+75.34
+79.62
+83.99
+88.38
+92.89
 97.50
 102.21
 107.03
@@ -7422,26 +7572,82 @@ vV) ZSAG vV) + 2 %
 127.25
 132.56
 137.97
-143.48
+143.49
 149.12
 
 max. SGH
 (in % des
 vV) + 4 %
 
+0.00
+4.80
+9.69
+14.69
+19.77
+24.09
+27.91
+31.72
+36.45
+41.21
+45.95
+50.81
+54.72
+59.68
+64.71
+70.13
+76.19
+82.13
+88.50
+94.64
+101.29
+108.08
+115.01
+121.95
+129.15
+136.49
+143.98
+151.51
 159.23
 167.14
 175.22
-183.48
+183.47
 191.89
 200.47
 209.22
-218.15
+218.14
 227.24
 236.52
-245.97
+245.98
 255.63
 
+0.00
+6.80
+13.73
+20.80
+28.01
+34.13
+39.54
+44.94
+51.63
+58.38
+65.09
+71.98
+77.52
+84.55
+91.67
+99.35
+107.94
+116.35
+125.37
+134.07
+143.49
+153.12
+162.93
+172.76
+182.96
+193.36
+203.97
+214.64
 225.58
 236.78
 248.23
@@ -7450,8 +7656,8 @@ vV) + 4 %
 284.00
 296.40
 309.04
-321.93
-335.06
+321.92
+335.07
 348.47
 362.14
 
@@ -7461,45 +7667,129 @@ Alter max. AGH max. SGH max. SGH
 des vV)
 vV) ZSAG vV) + 2 %
 
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
+22
+0.00
+23
+12.75
+24
+25.75
+25
+39.01
+26
+52.53
+27
+64.00
+28
+74.15
+29
+84.26
+30
+96.81
+31 109.46
+32 122.04
+33 134.95
+34 145.35
+35 158.52
+36 175.39
+37 193.31
+38
+213.04
+39
+232.48
+40
+253.17
+41
+273.25
+42 294.84
+43 316.90
+44 339.39
+45 361.94
+46 395.67
+47 430.06
+48 465.14
+49 500.56
+50 536.81
+51 573.87
+52 611.75
+53 650.40
+54 689.82
+55 730.01
+56 778.49
+57 827.93
+58 878.35
+59 929.75
+60 982.17
+61 1035.63
 
-492.41
-526.41
-561.15
-596.61
-632.76
-669.63
-714.13
-759.50
-805.76
-852.94
-901.05
-950.10
-
-92.88
+0.00
+2.80
+5.66
+8.57
+11.54
+14.05
+16.28
+18.50
+21.26
+24.04
+26.80
+29.64
+31.92
+34.81
+37.75
+40.91
+44.44
+47.91
+51.62
+55.20
+59.08
+63.05
+67.09
+71.14
+75.34
+79.62
+83.99
+88.38
+92.89
 97.50
 102.21
-107.02
+107.03
 111.94
 116.94
-122.04
+122.05
 127.25
 132.56
 137.97
 143.49
 149.12
 
+0.00
+4.80
+9.69
+14.69
+19.77
+24.09
+27.91
+31.72
+36.45
+41.21
+45.95
+50.81
+54.72
+59.68
+64.71
+70.13
+76.19
+82.13
+88.50
+94.64
+101.29
+108.08
+115.01
+121.95
+129.15
+136.49
+143.98
+151.51
 159.23
 167.14
 175.22
@@ -7517,15 +7807,43 @@ max. SGH
 (in % des
 vV) + 4 %
 
+0.00
+6.80
+13.73
+20.80
+28.01
+34.13
+39.54
+44.94
+51.63
+58.38
+65.09
+71.98
+77.52
+84.55
+91.67
+99.35
+107.94
+116.35
+125.37
+134.07
+143.49
+153.12
+162.93
+172.76
+182.96
+193.36
+203.97
+214.64
 225.58
 236.78
 248.23
 259.92
-271.85
+271.84
 284.00
-296.39
-309.03
-321.93
+296.40
+309.04
+321.92
 335.07
 348.47
 362.14
@@ -7547,16 +7865,23 @@ max. SGH**
 
 Fr. 100 000.00
 
-478.64 %
+521.73 %
 
-92.88 %*
+92.89 %*
 
 159.23 %** 225.58 %**
+
+78
 
 Fr. 350 000.00
 
 max. SGH**
 (+4 %)
+
+172.220.141.1
+
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 Max. AGH =
 Max. SGH* =
@@ -7580,22 +7905,17 @@ Geäufnetes Altersguthaben im Alter 50:
 Differenz:
 Maximaler Einkauf im Alter 50. Standard (SGH):
 
-76
-
-Fr. 478 640.00
-(Fr. 100 000.00 × 478.64%)
+Fr. 521 730.00
+(Fr. 100 000.00 × 521.73%)
 – Fr. 350 000.00
-Fr. 128 640.00
-Fr. 128 640.00
-Fr. 478 640.00
-Fr. 92 880.00
-(Fr. 100 000.00 × 92.88 %)
+Fr. 171 730.00
+Fr. 171 730.00
+Fr. 521 730.00
+Fr. 92 890.00
+(Fr. 100 000.00 × 92.89 %)
 – Fr. 350 000.00
-Fr. 221 520.00
-Fr. 221 520.00
-
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Fr. 264 620.00
+Fr. 264 620.00
 
 Maximaler Einkauf im Standardplan, wenn zusätzliche Sparbeiträge
 des Arbeitgebers geleistet werden, im Vergleich zum maximalen Einkauf
@@ -7606,16 +7926,14 @@ Geäufnetes Altersguthaben im Alter 50:
 Differenz:
 Maximaler Einkauf im Alter 50, Standard SGH (+2 %):
 
-172.220.141.1
+Fr. 92 890.00
 
-Fr. 92 880.00
-
-Fr. 478 640.00
+Fr. 521 730.00
 Fr. 159 230.00
 (Fr. 100 000.00 × 159.23 %)
 – Fr. 350 000.00
-Fr. 287 870.00
-Fr. 287 870.00
+Fr. 330 960.00
+Fr. 330 960.00
 
 Maximaler Einkauf im Standardplan, wenn zusätzliche Sparbeiträge
 des Arbeitgebers und freiwillige Sparbeiträge von 2 % geleistet werden,
@@ -7623,11 +7941,11 @@ im Vergleich zum maximalen Einkauf im Standardplan
 
 Fr. 159 230.00
 
-77
+79
 
 172.220.141.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 3 Während der Versicherung in einem der Vorsorgepläne für versetzungspflichtige Angestellte des EDA und für das Rotationspersonal der DEZA
 ist innerhalb der vom BVG festgelegten Grenzen ein Einkauf bis zur Vollendung des 65. Altersjahres gemäss folgender Tabelle möglich:
@@ -7679,35 +7997,35 @@ vV) ZSAG vV) + 1 %
 47
 48
 
-78
+80
 
 0.00
-11.70
-22.96
-33.81
-44.25
-54.31
-63.98
-73.28
-82.22
-91.08
-99.89
-108.67
-117.44
-126.21
-138.21
-150.17
-162.11
-174.07
-184.79
-195.60
-206.49
-220.52
-239.76
-250.34
-267.91
-285.53
-309.14
+12.75
+25.03
+36.84
+48.22
+59.18
+69.73
+79.86
+89.60
+99.26
+108.85
+118.42
+127.97
+137.54
+150.62
+163.67
+176.70
+189.74
+201.44
+213.22
+225.11
+240.41
+261.39
+272.92
+292.07
+311.27
+337.00
 
 0.00
 0.00
@@ -7720,18 +8038,18 @@ vV) ZSAG vV) + 1 %
 0.00
 10.00
 19.68
-29.10
+29.11
 38.32
 47.37
-46.27
+46.28
 45.29
-44.41
+44.40
 43.59
 42.55
-41.60
-40.76
+41.61
+40.75
 40.58
-41.39
+41.38
 40.63
 39.96
 49.34
@@ -7739,23 +8057,23 @@ vV) ZSAG vV) + 1 %
 
 0.00
 1.00
-1.97
+1.96
 2.89
 3.78
 4.64
 5.47
 6.26
 7.03
-17.79
+17.78
 28.22
 38.39
-48.35
+48.36
 58.15
-57.81
-57.58
-57.46
+57.82
+57.59
+57.45
 57.41
-57.04
+57.03
 56.77
 56.61
 57.37
@@ -7767,23 +8085,23 @@ vV) ZSAG vV) + 1 %
 
 0.00
 1.00
-1.97
+1.96
 2.89
 3.78
 4.64
 5.47
 6.26
 7.03
-17.79
+17.78
 28.22
 38.39
-48.35
+48.36
 58.15
-57.81
-57.58
-57.46
+57.82
+57.59
+57.45
 57.41
-57.04
+57.03
 56.77
 56.61
 57.37
@@ -7822,32 +8140,32 @@ vV) ZSAG vV) + 1 %
 48
 
 0.00
-11.70
-23.04
-34.03
-44.68
-54.43
-63.96
-74.19
-83.35
-92.62
-101.83
-111.17
-118.00
-127.10
-139.42
-143.40
-155.30
-167.20
-179.12
-186.80
-198.70
-210.65
-227.47
-240.40
-263.86
-293.46
-323.65
+12.75
+25.11
+37.08
+48.68
+59.32
+69.70
+80.85
+90.83
+100.93
+110.97
+121.15
+128.59
+138.51
+151.94
+156.29
+169.28
+182.26
+195.25
+203.63
+216.61
+229.65
+247.99
+262.09
+287.67
+319.94
+352.85
 
 0.00
 0.00
@@ -7866,22 +8184,22 @@ vV) ZSAG vV) + 1 %
 46.20
 42.58
 41.69
-40.89
+40.88
 40.15
 38.53
-37.91
+37.92
 37.35
 37.69
 37.37
-37.23
+37.22
 47.96
 58.90
 
 0.00
 1.00
 1.97
-2.90
-3.81
+2.91
+3.82
 4.65
 5.47
 6.34
@@ -7889,27 +8207,27 @@ vV) ZSAG vV) + 1 %
 17.92
 28.43
 38.78
-48.07
+48.08
 58.02
 57.84
 54.31
-54.18
+54.17
 54.13
 54.16
-52.97
-53.12
+52.98
+53.13
 53.34
 54.83
 55.35
 56.14
-68.25
-80.58
+68.24
+80.59
 
 0.00
 1.00
 1.97
-2.90
-3.81
+2.91
+3.82
 4.65
 5.47
 6.34
@@ -7917,21 +8235,21 @@ vV) ZSAG vV) + 1 %
 17.92
 28.43
 38.78
-48.07
+48.08
 58.02
 57.84
 54.31
-54.18
+54.17
 54.13
 54.16
-52.97
-53.12
+52.98
+53.13
 53.34
 54.83
 55.35
 57.14
-70.27
-83.64
+70.26
+83.65
 
 22
 23
@@ -7962,32 +8280,32 @@ vV) ZSAG vV) + 1 %
 48
 
 0.00
-14.30
-28.16
-41.59
-54.60
-66.53
-78.18
-90.68
-101.87
-113.20
-124.46
-135.19
-145.91
-156.64
-170.61
-184.55
-198.48
-212.44
-226.44
-240.49
-247.19
-259.01
-278.54
-290.26
-311.79
-338.27
-359.64
+15.60
+30.72
+45.37
+59.57
+72.57
+85.29
+98.92
+111.13
+123.49
+135.77
+147.48
+159.17
+170.88
+186.07
+201.24
+216.41
+231.60
+246.83
+262.12
+269.39
+282.26
+303.52
+316.27
+339.70
+368.53
+391.78
 
 0.00
 0.00
@@ -8000,13 +8318,13 @@ vV) ZSAG vV) + 1 %
 0.00
 10.00
 19.73
-29.16
+29.17
 38.39
-47.46
+47.45
 46.38
-45.41
+45.42
 44.54
-43.75
+43.74
 43.02
 42.37
 40.46
@@ -8014,8 +8332,8 @@ vV) ZSAG vV) + 1 %
 39.84
 39.02
 38.27
-48.20
-57.37
+48.19
+57.38
 
 0.00
 1.00
@@ -8025,25 +8343,25 @@ vV) ZSAG vV) + 1 %
 4.65
 5.47
 6.34
-7.13
+7.12
 17.92
 28.43
-38.61
-48.59
+38.62
+48.60
 58.41
 58.09
-57.87
+57.88
 57.76
 57.73
 57.78
 57.90
-56.29
-56.01
+56.30
+56.00
 57.44
 57.25
 57.15
 68.04
-77.88
+77.89
 
 max. SGH
 (in % des
@@ -8052,35 +8370,34 @@ vV) + 2 %
 0.00
 2.00
 3.94
-5.81
+5.82
 7.64
 9.30
 10.93
 12.68
 14.25
 25.83
-37.13
+37.14
 48.07
 58.80
-69.37
-69.79
-70.33
-70.99
+69.36
+69.80
+70.34
+70.98
 71.72
 72.53
 73.43
 72.13
-72.48
+72.47
 75.04
 75.48
 76.04
 87.89
-98.39
+98.40
 
 172.220.141.1
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund. Vorsorgereglement
 
 Standard
 
@@ -8102,45 +8419,26 @@ vV) ZSAG vV) Var. 1 vV) Var. 2
 des vV)
 vV) ZSAG vV) + 1 %
 
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
+49 367.34
+50 398.27
+51 429.82
+52 461.99
+53 494.80
+54 528.24
+55 562.35
+56 604.68
+57 647.85
+58 691.86
+59 736.75
+60 782.51
+61 829.18
+62 876.77
+63 925.30
+64 974.78
+65 1025.24
+66 1076.69
 
-79
-
-336.98
-365.37
-394.32
-423.84
-453.94
-484.64
-515.94
-554.80
-594.43
-634.85
-676.06
-718.08
-760.93
-804.62
-849.18
-894.61
-940.94
-988.18
+81
 
 70.84
 82.23
@@ -8151,74 +8449,74 @@ vV) ZSAG vV) + 1 %
 101.47
 113.47
 125.71
-138.18
-150.90
+138.19
+150.91
 163.88
 167.11
 170.40
 173.76
-177.18
-180.67
-184.23
+177.19
+180.68
+184.24
 
-93.57
+93.56
 106.41
 119.50
 122.86
 126.28
-129.76
-133.32
+129.77
+133.33
 146.95
 160.85
-175.01
-189.46
+175.02
+189.47
 204.20
 209.22
 214.35
-219.56
-224.89
-230.32
-235.86
+219.57
+224.90
+230.33
+235.87
 
 97.62
-111.55
+111.54
 125.74
 130.22
 134.79
 139.44
 144.19
 159.03
-174.17
-189.59
+174.16
+189.60
 205.33
 221.38
 227.74
 234.23
 240.84
 247.59
-254.46
+254.47
 261.48
 
-49 354.42
-50 385.81
-51 417.81
-52 450.44
-53 483.72
-54 517.65
-55 552.25
-56 594.43
-57 637.44
-58 681.30
-59 726.03
-60 771.64
-61 818.14
-62 865.56
-63 913.92
-64 963.22
-65 1013.50
-66 1064.77
+49 386.40
+50 420.61
+51 455.50
+52 491.08
+53 527.35
+54 564.34
+55 602.07
+56 648.03
+57 694.90
+58 742.69
+59 791.42
+60 841.12
+61 891.79
+62 943.46
+63 996.16
+64 1049.88
+65 1104.67
+66 1160.54
 
-70.07
+70.06
 81.44
 93.05
 94.88
@@ -8229,15 +8527,15 @@ vV) ZSAG vV) + 1 %
 124.80
 137.26
 149.96
-162.91
+162.92
 166.13
 169.40
 172.74
-176.15
+176.14
 179.62
-183.16
+183.15
 
-93.18
+93.17
 106.01
 119.10
 122.45
@@ -8245,26 +8543,26 @@ vV) ZSAG vV) + 1 %
 129.34
 132.89
 146.51
-160.40
-174.56
+160.39
+174.55
 188.99
-203.71
+203.72
 208.73
 213.84
-219.05
-224.38
-229.80
-235.33
+219.06
+224.37
+229.79
+235.32
 
-97.30
+97.29
 111.21
 125.40
-129.88
+129.87
 134.43
 139.08
 143.82
 158.66
-173.79
+173.78
 189.21
 204.93
 220.97
@@ -8275,51 +8573,32 @@ vV) ZSAG vV) + 1 %
 254.02
 261.03
 
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-
-381.10
-402.69
-427.81
-463.34
-477.22
-497.75
-528.20
-549.25
-575.89
-615.74
-661.87
-681.71
-706.77
-749.83
-798.60
-848.34
-899.05
-950.77
+49 415.14
+50 438.64
+51 465.98
+52 504.66
+53 519.76
+54 542.11
+55 575.26
+56 598.21
+57 627.24
+58 670.66
+59 720.92
+60 742.54
+61 769.86
+62 816.77
+63 869.92
+64 924.11
+65 979.37
+66 1035.71
 
 66.48
 75.52
-85.15
+85.14
 86.82
 84.35
-83.19
-83.75
+83.18
+83.74
 91.69
 100.46
 111.48
@@ -8343,19 +8622,19 @@ vV) ZSAG vV) + 1 %
 127.82
 140.12
 153.88
-161.58
+161.59
 160.47
 163.52
 167.75
 172.05
-176.45
+176.44
 180.92
 
 max. SGH
 (in % des
 vV) + 2 %
 
-108.86
+108.85
 119.28
 130.69
 135.27
@@ -8364,19 +8643,19 @@ vV) + 2 %
 136.47
 145.13
 155.18
-168.75
+168.76
 184.08
 192.14
 191.62
-196.07
+196.08
 201.94
 207.92
 214.02
-220.23
+220.24
 
 172.220.141.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Beispiel:
 Alter Altersguthaben
@@ -8398,13 +8677,13 @@ max. SGH**
 
 Fr. 100 000.00
 
-365.37 %
+398.27 %
 
 82.23 %*
 
 106.41%**
 
-111.55 %**
+111.54 %**
 
 Fr. 350 000.00
 
@@ -8430,17 +8709,17 @@ Geäufnetes Altersguthaben im Alter 50:
 Differenz:
 Maximaler Einkauf im Alter 50. Standard (SGH):
 
-Fr. 365 370.00
-(Fr. 100 000.00 × 365.37 %)
+Fr. 398 270.00
+(Fr. 100 000.00 × 398.27 %)
 – Fr. 350 000.00
-Fr. 15 370.00
-Fr. 15 370.00
-Fr. 365 370.00
+Fr. 48 270.00
+Fr. 48 270.00
+Fr. 398 270.00
 Fr. 82 230.00
 (Fr. 100 000.00 × 82.23 %)
 – Fr. 350 000.00
-Fr. 97 600.00
-Fr. 97 600.00
+Fr. 130 500.00
+Fr. 130 500.00
 
 Maximaler Einkauf im Standardplan, wenn zusätzliche Sparbeiträge
 des Arbeitgebers geleistet werden, im Vergleich zum maximalen Einkauf
@@ -8451,25 +8730,25 @@ Geäufnetes Altersguthaben im Alter 50:
 Differenz:
 Maximaler Einkauf im Alter 50, Standard SGH (Var. 1):
 
-Fr. 365 370.00
+Fr. 398 270.00
 Fr. 106 410.00
 (Fr. 100 000.00 × 106.41 %)
 – Fr. 350 000.00
-Fr. 121 780.00
-Fr. 121 780.00
+Fr. 154 680.00
+Fr. 154 680.00
 
 Maximaler Einkauf im Standardplan, wenn zusätzliche Sparbeiträge
 des Arbeitgebers und freiwillige Sparbeiträge (Var. 1) geleistet werden,
 im Vergleich zum maximalen Einkauf im Standardplan
 
-80
+82
 
 Fr. 82 230.00
 
 Fr. 106 410.00
 
-Vorsorgereglement für die Angestellten und die Rentenbeziehenden
-des Vorsorgewerks Bund
+Angestellte und Rentenbeziehende des Vorsorgewerks Bund.
+Vorsorgereglement
 
 172.220.141.1
 
@@ -8527,7 +8806,6 @@ IVG
 max.
 MV
 MVG
-
 150
 
 Fassung gemäss Ziff. II des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt
@@ -8535,7 +8813,7 @@ am 19. Okt. 2011 (AS 2012 2069). Bereinigt gemäss Ziff. II Abs. 2 des Beschluss
 POB vom 21. Mai 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli
 2013 (AS 2013 1783).
 
-81
+83
 
 172.220.141.1
 
@@ -8555,9 +8833,9 @@ WEFV
 ZGB
 ZSAG
 
-82
+84
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Bundesgesetz vom 18. Juni 2004 über die eingetragene
 Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz), SR 211.231

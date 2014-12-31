@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/190"
 title: "Regolamento di previdenza del 15 giugno 2007 per gli impiegati e i beneficiari di rendite della Cassa di previdenza della Confederazione (RPIC)"
 short: "RPIC"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-190-20130701-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-190-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Cassa di previdenza della Confederazione
 172.220.141.1
 
 (RPIC)
-del 15 giugno 2007 (Stato 1° luglio 2013)
+del 15 giugno 2007 (Stato 1° gennaio 2015)
 
 L’organo paritetico della Cassa di previdenza della Confederazione (OPC),
 visto l’articolo 32c capoverso 3 della legge del 24 marzo 20001
@@ -73,7 +73,7 @@ FF 2008 5165
 172.220.141.1
 Art. 3a3
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Piani previdenziali per le persone appartenenti a particolari categorie
 di personale
@@ -134,8 +134,8 @@ affiliazione separata tra i datori di lavoro e PUBLICA.
 
 2
 
-Introdotto dal n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il 14 giu. 2013
-ed in vigore dal 1° lug. 2013 (RU 2013 1783).
+Introdotto dal n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il 14 giu.
+2013, vigore dal 1° lug. 2013 (RU 2013 1783).
 
 Impiegati e beneficiari di rendite della Cassa di previdenza
 della Confederazione. R
@@ -206,13 +206,13 @@ di prestazioni viola gli obblighi di informazione e di comunicazione che le inco
 Introdotto quale rettifica ai sensi dell’art. 10 cpv. 1 della L sulle pubblicazioni ufficiali
 del 18 giu. 2004 (RS 170.512) dopo l’approvazione da parte del CF.
 Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
-19 ott. 2011 ed in vigore dal 1° lug. 2012 (RU 2012 2069).
+19 ott. 2011, vigore dal 1° lug. 2012 (RU 2012 2069).
 
 3
 
 172.220.141.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 decide in merito a tale diritto soltanto ad avvenuta ricezione delle informazioni
 necessarie.
@@ -333,7 +333,7 @@ in vigore dal 1° gen. 2011 (FF 2010 8025).
 
 172.220.141.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 dell’obbligo di denuncia. In un simile caso PUBLICA esige la restituzione delle
 prestazioni sovraobbligatorie qualora le abbia già fornite.
@@ -470,7 +470,7 @@ Nuovo testo del per. giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal
 
 172.220.141.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 4 Il datore di lavoro può stabilire anticipatamente lo stipendio annuo determinante
 
@@ -557,8 +557,6 @@ a.
 
 b.
 
-c.
-
 piano standard, per gli impiegati fino alla classe di stipendio 23 compresa:
 Graduazione delle età
 (classe di contributo)
@@ -581,19 +579,19 @@ vecchiaia
 55–70
 
 5,85
-7,00
+7,25
+9,40
+12,50
+
+6,90
 9,00
-12,00
+14,30
+18,75
 
-5,85
-7,90
 12,75
-16,70
-
-11,70
-14,90
-21,75
-28,70
+16,25
+23,70
+31,25
 
 piano per i quadri 1, per gli impiegati delle classi di stipendio 24–29:
 Graduazione delle età
@@ -607,8 +605,8 @@ Contributo di risparmio
 del datore di lavoro
 (%)
 
-Totale degli accrediti
-di vecchiaia
+Totale degli accrediti di
+vecchiaia
 (%)
 
 22–34
@@ -616,20 +614,27 @@ di vecchiaia
 45–54
 55–70
 
-5,85
-7,0
-9,25
-12,25
+5,95
+7,25
+9,70
+12,80
 
-5,85
-7,90
-15,15
-19,05
+6,80
+9,00
+16,90
+21,30
 
-11,70
-14,90
-24,40
-31,30
+12,75
+16,25
+26,60
+34,10
+
+9
+
+172.220.141.1
+c.
+
+Consiglio federale e Amministrazione federale
 
 piano per i quadri 2, per gli impiegati a partire dalla classe di stipendio 30:
 Graduazione delle età
@@ -643,54 +648,29 @@ Contributo di risparmio
 del datore di lavoro
 (%)
 
-Totale degli accrediti
-di vecchiaia
+Totale degli accrediti di
+vecchiaia
 (%)
 
 22–34
 35–44
-
-7,15
-8,25
-
-7,15
-9,25
-
-14,30
-17,50
-
-9
-
-172.220.141.1
-
-Personale federale
-
-Graduazione delle età
-(classe di contributo)
-
-Contributo di risparmio
-dell’impiegato
-(%)
-
-Contributo di risparmio
-del datore di lavoro
-(%)
-
-Totale degli accrediti
-di vecchiaia
-(%)
-
 45–54
 55–70
 
-9,75
-12,75
+7,40
+8,55
+10.25
+13,35
 
-17,35
-21,25
+8,20
+10,50
+19,25
+23,70
 
-27,10
-34,00.
+15,60
+19,05
+29,50
+37,05.
 
 18
 
@@ -726,23 +706,18 @@ buto volontario di risparmio, la modifica della sua entità o la rinuncia comple
 
 comunicazione. Un’ulteriore mutazione ha effetto al più presto sei mesi dopo la
 mutazione precedente.23
-7 I contributi volontari di risparmio sono accreditati all’avere di risparmio speciale24
 
-(art. 36a).25
 18
 19
 20
 21
 22
 23
-24
-
-25
 
 10
 
-Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
-19 ott. 2011 ed in vigore dal 1° lug. 2012 (RU 2012 2069).
+Nuovo testo giusta il n. I della Dec. dell’OPC del 15 ott. 2013, approvata dal CF il
+20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2947).
 Abrogato dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, con
 effetto dal 1° gen. 2011 (FF 2010 8025).
 Nuovo testo giusta la Dec. dell’OPC del 13 ago. e 2 set. 2009, approvata dal CF il
@@ -753,18 +728,16 @@ Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-Nuova espr. giusta il n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il
-14 giu. 2013 ed in vigore dal 1° lug. 2013 (RU 2013 1783). Di detta mod. é tenuto conto
-in tutto il presente testo.
-Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
-15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
 
 Impiegati e beneficiari di rendite della Cassa di previdenza
 della Confederazione. R
 
-Art. 26
-
 172.220.141.1
+
+7 I contributi volontari di risparmio sono accreditati all’avere di risparmio speciale24
+
+(art. 36a).25
+Art. 26
 
 Premio di rischio
 
@@ -817,19 +790,17 @@ dopo, è dovuto l’intero contributo mensile.
 3 La normativa ai sensi dei capoversi 1 e 2 si applica per analogia al congedo non
 
 pagato (art. 29) e al mantenimento della previdenza in caso di riduzione dello stipendio annuo determinante (art. 29a).27
-4 In caso di decesso della persona assicurata è dovuto il contributo per tutto il mese.
+24
 
-Art. 29
-
-Congedo
-
-1 Senza avviso contrario del datore di lavoro, durante un congedo non pagato o un
-
-congedo parzialmente pagato l’assicurazione rimane immutata almeno per due mesi.
-
+25
 26
 27
 
+Nuova espr. giusta il n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il
+14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1783). Di detta mod. é tenuto conto in
+tutto il presente testo.
+Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
+15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
 in vigore dal 1° gen. 2011 (FF 2010 8025).
 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
@@ -839,8 +810,17 @@ in vigore dal 1° gen. 2011 (FF 2010 8025).
 
 172.220.141.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
+4 In caso di decesso della persona assicurata è dovuto il contributo per tutto il mese.
+
+Art. 29
+
+Congedo
+
+1 Senza avviso contrario del datore di lavoro, durante un congedo non pagato o un
+
+congedo parzialmente pagato l’assicurazione rimane immutata almeno per due mesi.
 2 La persona assicurata può mantenere l’assicurazione a contare dal terzo mese di
 
 congedo anche per i soli rischi di decesso e di invalidità. In questo caso l’avere di
@@ -887,13 +867,8 @@ moltiplicato per dodici, calcolato al massimo sugli ultimi dodici mesi.
 
 dall’ammissione nell’assicurazione, l’entità del primo riscatto. Trascorso questo
 termine l’importo minimo del riscatto ammonta a 2000 franchi. Se la somma residua
-possibile di riscatto è inferiore a 2000 franchi l’intero importo deve essere pagato in
-un solo versamento.30
-2bis I riscatti sono accreditati all’avere di vecchiaia (art. 36) fino al rispettivo importo
-massimo. I riscatti superiori a tale importo sono invece accreditati a un avere di
 28
 29
-30
 
 12
 
@@ -901,14 +876,16 @@ Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
 Introdotto dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
 in vigore dal 1° gen. 2011 (FF 2010 8025).
-Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
-19 ott. 2011 ed in vigore dal 1° lug. 2012 (RU 2012 2069).
 
 Impiegati e beneficiari di rendite della Cassa di previdenza
 della Confederazione. R
 
 172.220.141.1
 
+possibile di riscatto è inferiore a 2000 franchi l’intero importo deve essere pagato in
+un solo versamento.30
+2bis I riscatti sono accreditati all’avere di vecchiaia (art. 36) fino al rispettivo importo
+massimo. I riscatti superiori a tale importo sono invece accreditati a un avere di
 vecchiaia proveniente da contributi volontari di risparmio (art. 36a) fino al rispettivo
 importo massimo. Ogni importo eccedente viene rimborsato.31
 3 I beneficiari di prestazioni di vecchiaia che non hanno ancora compiuto il 65° anno
@@ -947,11 +924,14 @@ mento diretto unico.
 
 pagato per finanziare l’aumento della rendita di vecchiaia è rimborsato.
 
+30
 31
 32
 
 33
 
+Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
+19 ott. 2011, vigore dal 1° lug. 2012 (RU 2012 2069).
 Introdotto dal n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il 15 mar. 2013,
 in vigore dal 1° gen. 2013 (RU 2013 979).
 Per. introdotto dalla Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009
@@ -965,7 +945,7 @@ in vigore dal 1° gen. 2011 (FF 2010 8025).
 172.220.141.1
 Art. 33
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Comunicazione dei riscatti alle autorità fiscali
 
@@ -1097,7 +1077,7 @@ f.
 
 da eventuali accrediti complementari;
 Nuovo testo giusta il n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il
-14 giu. 2013 ed in vigore dal 1° lug. 2013 (RU 2013 1783).
+14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1783).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
@@ -1107,7 +1087,7 @@ in vigore dal 1° gen. 2011 (FF 2010 8025).
 
 172.220.141.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 g.
 
@@ -1169,18 +1149,18 @@ Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-Introdotta dal n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il 19 ott. 2011
-ed in vigore dal 1° lug. 2012 (RU 2012 2069).
+Introdotta dal n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il 19 ott. 2011,
+in vigore dal 1° lug. 2012 (RU 2012 2069).
 Abrogati dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
 con effetto dal 1° gen. 2011 (FF 2010 8025).
 Introdotto dal n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il 15 mar. 2013,
 in vigore dal 1° gen. 2013 (RU 2013 979).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il
-14 giu. 2013 ed in vigore dal 1° lug. 2013 (RU 2013 1783).
-Introdotta dal n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il 14 giu. 2013
-ed in vigore dal 1° lug. 2013 (RU 2013 1783).
-Introdotta dal n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il 14 giu. 2013
-ed in vigore dal 1° lug. 2013 (RU 2013 1783).
+14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1783).
+Introdotta dal n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il 14 giu.
+2013, in vigore dal 1° lug. 2013 (RU 2013 1783).
+Introdotta dal n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il 14 giu.
+2013, in vigore dal 1° lug. 2013 (RU 2013 1783).
 
 Impiegati e beneficiari di rendite della Cassa di previdenza
 della Confederazione. R
@@ -1254,8 +1234,8 @@ anno di età.
 48
 49
 
-Introdotta dal n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il 14 giu. 2013
-ed in vigore dal 1° lug. 2013 (RU 2013 1783).
+Introdotta dal n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il 14 giu.
+2013, in vigore dal 1° lug. 2013 (RU 2013 1783).
 Originario art. 36a. Introdotto dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il
 24 nov. 2010, in vigore dal 1° gen. 2011 (FF 2010 8025).
 
@@ -1263,7 +1243,7 @@ Originario art. 36a. Introdotto dalla Dec. dell’OPC dell’8 set. 2010, approv
 
 172.220.141.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 2 Esso si estingue alla fine del mese nel corso del quale il beneficiario della rendita
 
@@ -1381,15 +1361,15 @@ Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
-19 ott. 2011 ed in vigore dal 1° lug. 2012 (RU 2012 2069).
+19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2069).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
-19 ott. 2011 ed in vigore dal 1° lug. 2012 (RU 2012 2069).
+19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2069).
 
 19
 
 172.220.141.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 5bis Le quote dell’avere di vecchiaia che il datore di lavoro ha finanziato all’assicurato al momento del pensionamento sono esclusi dal prelievo di capitale conformemente alle disposizioni del diritto del lavoro.60
 6 Se sono stati effettuati riscatti (art. 32), nel corso dei tre anni successivi le presta-
@@ -1444,8 +1424,8 @@ c.
 è diventata invalida quando era ancora minorenne (art. 8 cpv. 2 LPGA), presentava un’incapacità al lavoro compresa fra il 20 e il 40 per cento all’inizio
 dell’attività lucrativa ed era assicurata allorché l’incapacità al lavoro la cui
 
-Introdotto dal n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il 19 ott. 2011
-ed in vigore dal 1° lug. 2012 (RU 2012 2069).
+Introdotto dal n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il 19 ott. 2011,
+in vigore dal 1° lug. 2012 (RU 2012 2069).
 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
 in vigore dal 1° gen. 2011 (FF 2010 8025).
 
@@ -1540,7 +1520,7 @@ in vigore dal 1° gen. 2011 (FF 2010 8025).
 
 172.220.141.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 superstite ha ricevuto la liquidazione, tale liquidazione è computata nella rendita per
 coniugi.
@@ -1678,7 +1658,7 @@ diritto è più giovane della persona defunta di oltre 15 anni.
 
 172.220.141.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 3 La rendita per coniugi secondo l’articolo 44 capoverso 5 corrisponde al massimo
 
@@ -1813,7 +1793,7 @@ in vigore dal 1° feb. 2009 (FF 2009 2287).
 172.220.141.1
 a.
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 le persone fisiche che erano assistite in misura considerevole dalla persona
 assicurata;
@@ -1873,7 +1853,7 @@ b.
 in seguito a un’infermità congenita presentava un’incapacità al lavoro compresa fra il 20 e il 40 per cento all’inizio dell’attività lucrativa ed era assicu-
 
 Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
-19 ott. 2011 ed in vigore dal 1° lug. 2012 (RU 2012 2069).
+19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2069).
 Nuovo testo giusta giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF
 il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
 Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
@@ -1956,7 +1936,7 @@ in vigore dal 1° gen. 2013 (RU 2013 979).
 172.220.141.1
 Art. 52b81
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Diritto in caso di riduzione o soppressione della rendita AI
 
@@ -2103,7 +2083,7 @@ Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal
 172.220.141.1
 Art. 57
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Calcolo della rendita di invalidità
 
@@ -2241,7 +2221,7 @@ in vigore dal 1° gen. 2013 (RU 2013 979).
 
 172.220.141.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 5 In caso di decesso prima del raggiungimento dell’età AVS di un beneficiario della
 
@@ -2391,7 +2371,7 @@ in vigore dal 1° gen. 2013 (RU 2013 979).
 
 172.220.141.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 2 La rendita annuale intera di invalidità professionale corrisponde alla rendita annua-
 
@@ -2414,19 +2394,52 @@ tiene conto di un’eventuale rendita parziale assegnata dall’AI.
 
 Sezione 3: Prestazioni del piano sociale
 Art. 6496
-1 Se un datore di lavoro della Cassa di previdenza della Confederazione scioglie il
+1 Se il rapporto di lavoro con una persona assicurata cessa conformemente alle
 
-rapporto di lavoro con una persona assicurata che ha compiuto il 58° anno di età,
-senza che questa ne abbia colpa, è dato diritto a una rendita di vecchiaia a vita e a
-una rendita transitoria ai sensi dell’articolo 61, finanziata dal datore di lavoro.
-2 L’entità della rendita di vecchiaia è retta dall’articolo 63 capoverso 2. L’articolo 62
+disposizioni di diritto del lavoro secondo il piano sociale, nasce il diritto a una
+rendita di vecchiaia vitalizia e a una rendita transitoria ai sensi dell’articolo 61
+finanziata integralmente dal datore di lavoro.
+2 Se al momento della nascita del diritto alle prestazioni di vecchiaia ha compiuto il
 
-capoverso 9 si applica per analogia al finanziamento della rendita di vecchiaia e
-della rendita transitoria. Un avere di risparmio speciale può essere impiegato per
-aumentare l’avere di vecchiaia.
-3 L’avere di vecchiaia e un avere di risparmio speciale possono essere prelevati sotto
+60° anno di età, ma non ancora il 63°, la persona assicurata riceve la rendita di
+vecchiaia che le spetterebbe in caso di pensionamento al compimento del 63° anno
+di età. Sono computati come avere di vecchiaia:
+a.
 
-forma di liquidazione unica in capitale in applicazione dell’articolo 40.
+l’avere di vecchiaia ai sensi dell’articolo 36 che la persona assicurata ha
+acquisito fino alla nascita del diritto alle prestazioni di vecchiaia; e
+
+b.
+
+la somma degli accrediti di vecchiaia secondo l’articolo 24 a contare dalla
+nascita del diritto alle prestazioni di vecchiaia fino al compimento del 63°
+anno di età. Ai fini dell’entità degli accrediti di vecchiaia è determinante il
+guadagno assicurato immediatamente prima della nascita del diritto alle prestazioni di vecchiaia.
+
+3 Se ha compiuto il 63° anno di età nel momento in cui è nato il diritto alle presta-
+
+zioni di vecchiaia, la persona assicurata percepisce una rendita di vecchiaia ai sensi
+dell’articolo 39.
+4 Un avere di risparmio speciale può essere impiegato per aumentare la rendita di
+
+vecchiaia stabilita nei capoversi 2 e 3. L’avere di vecchiaia e un avere di risparmio
+speciale possono essere prelevati sotto forma di liquidazione unica in capitale in
+applicazione dell’articolo 40.
+96
+
+34
+
+Nuovo testo giusta il n. I della Dec. dell’OPC del 21 ott. 2014, approvata dal CF il
+5 dic. 2014, in vigore dal 1° gen. 2015 (RU 2014 4569).
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
+
+172.220.141.1
+
+5 Per il finanziamento della rendita di vecchiaia di cui al capoverso 2 e della rendita
+
+transitoria si applica per analogia l’articolo 62 capoverso 9.
 
 Capitolo 8: Disposizioni comuni concernenti le prestazioni
 Art. 65
@@ -2439,19 +2452,6 @@ vincolate della Cassa di previdenza della Confederazione o di PUBLICA, non posso
 2 In caso di uscita di un datore di lavoro o di un’unità amministrativa da PUBLICA o
 
 da una cassa di previdenza oppure in caso di cambiamento di statuto (art. 32f LPers)
-
-96
-
-34
-
-Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
-15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
-
-172.220.141.1
-
 la procedura nonché i diritti delle persone assicurate e dei beneficiari di rendite sono
 retti dalle disposizioni legali e dal regolamento di liquidazione parziale.
 Art. 66
@@ -2491,7 +2491,13 @@ Rapporto con le prestazioni legali
 Se per la persona assicurata obbligatoriamente in virtù della LPP le prestazioni
 secondo il presente regolamento sono inferiori alle prestazioni secondo la LPP, sono
 versate queste ultime prestazioni.
+
+35
+
+172.220.141.1
 Art. 68
+
+Consiglio federale e Amministrazione federale
 
 Prestazioni dopo l’uscita da PUBLICA
 
@@ -2511,12 +2517,7 @@ Se PUBLICA è tenuta a fornire una prestazione anticipata perché l’istituto d
 perché l’avente diritto era assicurato da ultimo presso PUBLICA (art. 26 cpv. 4
 LPP), il diritto è limitato alle prestazioni minime LPP. Se risulta a posteriori che
 PUBLICA non era tenuta a fornire la prestazione, gli importi anticipati sono reclamati con interesse all’istituto di previdenza tenuto a fornire la prestazione.
-35
-
-172.220.141.1
 Art. 70
-
-Personale federale
 
 Pagamento delle prestazioni
 
@@ -2543,7 +2544,20 @@ fissata in maniera inesatta.
 
 tamente al pagamento delle prestazioni arretrate in seguito alla rettifica senza interesse. Se PUBLICA è posta in mora, paga gli interessi di mora secondo l’allegato
 1.97
+
+97
+
+36
+
+Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
+15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
+
 Art. 72
+
+172.220.141.1
 
 Restituzione delle prestazioni ricevute indebitamente
 
@@ -2572,22 +2586,7 @@ di vita.
 
 spondente. Se questo non è rinviato interamente compilato a PUBLICA entro il
 termine impartito, il pagamento della rendita è sospeso senza altra comunicazione.
-97
-98
-
-36
-
-Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
-15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
-
 Art. 75
-
-172.220.141.1
 
 Adeguamento all’evoluzione dei prezzi
 
@@ -2615,6 +2614,17 @@ Sovraindennizzo
 
 mente agli altri proventi computabili di medesimo genere e destinazione, superano il
 100 per cento del salario di cui l’assicurato è presumibilmente privato.99
+98
+
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+
+37
+
+172.220.141.1
+
+Consiglio federale e Amministrazione federale
+
 2 Se l’assicurazione contro gli infortuni o l’assicurazione militare versa una rendita
 
 di invalidità oltre l’età del pensionamento, la rendita di vecchiaia di PUBLICA
@@ -2648,23 +2658,10 @@ le prestazioni di assicurazioni private ai cui costi il datore di lavoro ha cont
 g.100 ulteriori redditi da attività lucrativa o sostitutivi conseguiti o ragionevolmente ancora conseguibili del beneficiario di prestazioni di invalidità, ad
 eccezione del reddito supplementare conseguito durante la partecipazione ai
 provvedimenti di reintegrazione ai sensi dell’articolo 8a LAI.
-
-99
-
-Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
-19 ott. 2011 ed in vigore dal 1° lug. 2012 (RU 2012 2069).
-100 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
-15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-
-37
-
-172.220.141.1
-
-Personale federale
-
-3bis Nei proventi computabili di cui al capoverso 1 rientra anche la parte riscossa
-come liquidazione unica in capitale ai sensi dell’articolo 43 capoverso 2 oppure ai
-sensi dell’articolo 55 capoverso 1 lettera b o capoverso 2 che corrisponde ai contributi supplementari di risparmio del datore di lavoro secondo l’articolo 36a capoverso 2 lettera abis.101
+3bis Nei proventi computabili di cui al capoverso 1 rientra anche la parte dell’avere di
+risparmio speciale riscossa come liquidazione unica in capitale ai sensi dell’articolo 43 capoverso 2 oppure ai sensi dell’articolo 55 capoverso 1 lettera b o capoverso 2 che corrisponde ai contributi supplementari di risparmio del datore di lavoro
+secondo l’articolo 36a capoverso 2 lettera abis e all’accredito unico secondo
+l’articolo 36a capoverso 2 lettera ater.101
 4 Dopo il raggiungimento dell’età di pensionamento AVS sono considerati proventi
 
 computabili anche le prestazioni di vecchiaia provenienti da assicurazioni sociali e
@@ -2678,6 +2675,31 @@ invalidità all’evoluzione dei prezzi.103
 5 Le prestazioni di assicurazioni private i cui premi sono stati pagati personalmente
 
 dalla persona assicurata, gli assegni per grandi invalidi, le indennità, gli importi per
+
+99
+100
+101
+
+102
+103
+
+38
+
+Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
+19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2069).
+Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
+15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
+Introdotto dal n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il 14 giu. 2013
+(RU 2013 1783). Nuovo testo giusta il n. I della Dec. dell’OPC del 21 ott. 2014, approvata dal CF il 5 dic. 2014, in vigore dal 1° gen. 2015 (RU 2014 4569).
+RS 831.426.3
+Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
+19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2069).
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
+
+172.220.141.1
+
 riparazione morale e le altre prestazioni analoghe non sono presi in considerazione
 come proventi computabili.
 6 Si tiene conto globalmente delle prestazioni per superstiti di PUBLICA e degli altri
@@ -2697,25 +2719,7 @@ LAVS/LAI.
 9 Nei casi di rigore si può rinunciare in tutto o in parte alla riduzione delle presta-
 
 zioni di PUBLICA. La Commissione della Cassa disciplina i dettagli in un regolamento per i casi di rigore.
-
-101
-
-Introdotto dal n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il 14 giu. 2013
-ed in vigore dal 1° lug. 2013 (RU 2013 1783).
-102 RS 831.426.3
-103 Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
-19 ott. 2011 ed in vigore dal 1° lug. 2012 (RU 2012 2069).
-104 Nuovo testo giusta il n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il
-14 giu. 2013 ed in vigore dal 1° lug. 2013 (RU 2013 1783).
-
-38
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
-
 Art. 78
-
-172.220.141.1
 
 Diritti nei confronti di terzi responsabili
 
@@ -2734,6 +2738,17 @@ una prestazione non espressamente prevista dal presente regolamento, ma corrispo
 2 La Commissione della Cassa disciplina in un regolamento per i casi di rigore i
 
 dettagli concernenti la definizione del caso di rigore, l’entità e la durata della prestazione.
+
+104
+
+Nuovo testo giusta il n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il
+14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1783).
+
+39
+
+172.220.141.1
+
+Consiglio federale e Amministrazione federale
 
 Capitolo 9: Prestazioni di uscita
 Art. 80
@@ -2765,18 +2780,6 @@ Forma di ottenimento della protezione previdenziale
 1 La prestazione di uscita della persona assicurata è trasferita all’istituto di previ-
 
 denza del nuovo datore di lavoro se la persona assicurata conclude un nuovo rapporto di lavoro prima del compimento del 60° anno di età.
-
-105
-
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-
-39
-
-172.220.141.1
-
-Personale federale
-
 2 Non appena è a conoscenza dell’uscita della persona assicurata, PUBLICA lo
 
 invita a fornirle le indicazioni necessarie al trasferimento della prestazione di uscita.
@@ -2797,6 +2800,20 @@ LFLP (all. 1 n. 6).106
 6 Se la persona assicurata riduce il suo grado di occupazione senza che subentri un
 
 evento di previdenza, la totalità dell’avere di vecchiaia risparmiato fino a quel momento rimane presso PUBLICA. Entro il termine di tre mesi dalla riduzione del
+105
+
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+106 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+
+40
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
+
+172.220.141.1
+
 grado di occupazione la persona assicurata può nondimeno fare valere per scritto il
 trasferimento della quota di avere di vecchiaia corrispondente a tale riduzione. Al
 trasferimento di questa quota si applicano per analogia i capoversi 1 e 3. È fatto
@@ -2828,9 +2845,6 @@ la prestazione di uscita è inferiore al contributo annuo che ha versato.
 2 La persona assicurata deve fornire la prova dell’esistenza di un motivo di paga-
 
 mento in contanti. Deve in particolare esibire:
-
-106
-
 a.
 
 una conferma del controllo degli abitanti in caso di partenza definitiva dalla
@@ -2840,18 +2854,6 @@ b.
 
 una conferma della cassa di compensazione AVS in caso di inizio di
 un’attività lucrativa indipendente.
-
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-107 Quarto e quinto per. introdotti dalla Dec. dell’OPC dell’8 set. 2010, approvata dal
-CF il 24 nov. 2010, in vigore dal 1° gen. 2011 (FF 2010 8025).
-
-40
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
-
-172.220.141.1
 
 3 In caso di dubbio PUBLICA può esigere ulteriori prove.
 4 La persona assicurata non può esigere un pagamento in contanti pari all’avere di
@@ -2870,6 +2872,18 @@ un’attività lucrativa indipendente.
 uscita presuppone il consenso scritto del coniuge, con firma autenticata. Invece di
 fare autenticare la firma, il coniuge può firmare personalmente presso PUBLICA la
 dichiarazione di consenso, presentando un documento ufficiale di identità.
+
+107
+
+Quarto e quinto per. introdotti dalla Dec. dell’OPC dell’8 set. 2010, approvata dal
+CF il 24 nov. 2010, in vigore dal 1° gen. 2011 (FF 2010 8025).
+
+41
+
+172.220.141.1
+
+Consiglio federale e Amministrazione federale
+
 7 Sono fatte salve eventuali limitazioni legali di pagamento se negli ultimi tre anni
 
 precedenti il pagamento in contanti la persona assicurata ha effettuato un riscatto per
@@ -2899,22 +2913,7 @@ c.109 il trasferimento della prestazione di uscita a un istituto di libero passa
 mento della prestazione di uscita di cui al capoverso 1 lettera a solo se sono ammessi
 nell’assicurazione secondo il regolamento dell’istituto di previdenza del nuovo
 datore di lavoro e la loro previdenza è protratta secondo l’articolo 33b LPP.110
-
-108
-
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-109 Introdotta dalla Dec. dell’OPC del 2 e 15 set. 2009, nonché del 20 ott. 2009, approvate
-dal CF l’11 nov. 2009, in vigore dal 1° gen. 2010 (FF 2009 7381).
-110 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-
-41
-
-172.220.141.1
 Art. 84a111
-
-Personale federale
 
 Diritto in caso di riduzione dello stipendio annuo determinante dopo
 il compimento del 60° anno di età
@@ -2935,6 +2934,33 @@ Calcolo
 1 La prestazione di uscita è calcolata in base all’articolo 15 LFLP (diritti nel primato
 
 dei contributi) e corrisponde all’importo dell’avere di vecchiaia ai sensi dell’articolo 36 esistente al momento della cessazione del rapporto di lavoro. In ogni caso è
+108
+109
+110
+111
+112
+113
+
+42
+
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+Introdotta dalla Dec. dell’OPC del 2 e 15 set. 2009, nonché del 20 ott. 2009, approvate
+dal CF l’11 nov. 2009, in vigore dal 1° gen. 2010 (FF 2009 7381).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+Introdotto dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
+15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
+Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
+15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
+
+172.220.141.1
+
 dato almeno diritto alla prestazione di uscita secondo l’articolo 17 LFLP o all’avere
 di vecchiaia secondo l’articolo 15 LPP, qualora quest’ultimo superi la prestazione di
 uscita secondo l’articolo 17 LFLP.
@@ -2961,36 +2987,10 @@ con interesse, secondo l’articolo 36b capoversi 3 e 4 lettera b (all. 1 n. 2).
 
 LFLP. Durante un periodo di copertura insufficiente esso può essere ridotto al tasso
 con cui viene rimunerato l’avere di vecchiaia.115
-
-111
-112
-113
-114
-115
-
-42
-
-Introdotto dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
-15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
-15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
-15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
-
-172.220.141.1
-
 4 Non sono computati (art. 17 cpv. 2 lett. f LFLP) i contributi eventualmente prele-
 
 vati per colmare la copertura insufficiente (art. 34). …116
 5 Se in caso di congedo non pagato di cui all’articolo 18a o di mantenimento della
-
 previdenza di cui all’articolo 18c la persona assicurata ha pagato i contributi di
 risparmio e il premio di rischio del datore di lavoro, tali contributi e tale premio non
 sono considerati contributi del lavoratore per il calcolo della prestazione di uscita
@@ -2998,7 +2998,33 @@ secondo l’articolo 17 LFLP.117
 6 La prestazione di uscita calcolata secondo il capoverso 1 è aumentata di un avere
 
 di risparmio speciale (art. 36a).118
+
+114
+115
+116
+
+117
+118
+
+Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
+15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+Introdotto dalla Dec. dell’OPC del 2 e 15 set. 2009, approvate dal CF l’11 nov. 2009
+(FF 2009 7381). Abrogato dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il
+24 nov. 2010, con effetto dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+Introdotto dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010
+(FF 2010 8025). Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012,
+approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
+
+43
+
+172.220.141.1
 Art. 86
+
+Consiglio federale e Amministrazione federale
 
 Rettifica delle prestazioni di uscita
 
@@ -3035,26 +3061,10 @@ c.
 
 l’entità dell’avere di vecchiaia secondo l’articolo 15 LPP;
 
-116
-
-Introdotto dalla Dec. dell’OPC del 2 e 15 set. 2009, approvate dal CF l’11 nov. 2009
-(FF 2009 7381). Abrogato dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il
-24 nov. 2010, con effetto dal 1° gen. 2011 (FF 2010 8025).
-117 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-118 Introdotto dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010
-(FF 2010 8025). Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012,
-approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-119 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-
-43
-
-172.220.141.1
-
-Personale federale
-
 d. 120 …
+
+119
+
 e.
 
 l’entità dei prelievi anticipati per la promozione della proprietà d’abitazioni
@@ -3079,7 +3089,19 @@ i.
 se del caso l’entità della prestazione di uscita trasferita nel quadro di un
 divorzio.
 
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+120 Abrogata dalla Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, con
+effetto dal 1° feb. 2009 (FF 2009 2287).
+
+44
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
+
 Art. 89
+
+172.220.141.1
 
 Conservazione della protezione previdenziale in casi particolari
 
@@ -3114,20 +3136,6 @@ prestazione di uscita.
 2 PUBLICA può prelevare emolumenti amministrativi sui prelievi anticipati e la
 
 costituzione in pegno per il finanziamento della proprietà d’abitazioni. Essi sono
-120
-
-Abrogata dalla Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, con
-effetto dal 1° feb. 2009 (FF 2009 2287).
-121 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-
-44
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
-
-172.220.141.1
-
 stabiliti nel regolamento dei costi e comunicati preliminarmente alla persona assicurata su sua richiesta.122
 Art. 92
 
@@ -3140,6 +3148,20 @@ ad uso proprio sono trattate nell’ordine della loro ricezione.
 
 minimo non si applica all’acquisto di quote di partecipazione a cooperative di
 costruzione e di partecipazioni analoghe.
+
+121
+
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+122 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+
+45
+
+172.220.141.1
+
+Consiglio federale e Amministrazione federale
+
 3 Il prelievo anticipato può essere fatto valere ogni cinque anni fino al compimento
 
 del 62° anno di età.123 Se prima dell’ammissione a PUBLICA la persona assicurata
@@ -3173,20 +3195,7 @@ identità.
 7 Per il rimanente si applicano le corrispondenti disposizioni legali sulla promozione
 
 della proprietà d’abitazioni mediante i fondi della previdenza professionale.
-
-122
-
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-123 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-
-45
-
-172.220.141.1
 Art. 93
-
-Personale federale
 
 Rimborso
 
@@ -3221,6 +3230,20 @@ al pagamento in contanti della prestazione di uscita.
 
 accreditato con valuta esatta all’avere di vecchiaia secondo l’articolo 36 capoverso 2
 lettera e. L’importo minimo del rimborso è di 20 000 franchi. Se il saldo del prelievo
+123
+
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+124 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+
+46
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
+
+172.220.141.1
+
 anticipato non ancora restituito è inferiore all’importo minimo, il rimborso deve
 essere effettuato in una rata unica.
 Art. 94
@@ -3259,20 +3282,7 @@ di uscita.
 6 Per il rimanente si applicano le corrispondenti disposizioni legali sulla promozione
 
 della proprietà d’abitazioni mediante i fondi della previdenza professionale.
-
-124
-
-46
-
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
-
 Art. 95
-
-172.220.141.1
 
 Documenti da presentare
 
@@ -3296,6 +3306,13 @@ lettera b OPPA.
 3 Il capoverso 2 si applica per analogia al pagamento in seguito alla realizzazione del
 
 pegno costituito sulla prestazione di previdenza.
+
+47
+
+172.220.141.1
+
+Consiglio federale e Amministrazione federale
+
 4 Se, per motivi di liquidità, il pagamento non è possibile o non può essere ragione-
 
 volmente preteso entro sei mesi, PUBLICA stabilisce un ordine di priorità che deve
@@ -3323,17 +3340,6 @@ Il diritto al rimborso delle imposte pagate decade dopo tre anni dal rimborso de
 prelievo anticipato o del ricavo della realizzazione del pegno a un istituto della
 previdenza professionale. Il rimborso non può essere dedotto dal reddito imponibile.
 
-125
-
-Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
-15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-
-47
-
-172.220.141.1
-
-Personale federale
-
 Capitolo 11: Divorzio
 Art. 99
 
@@ -3354,6 +3360,21 @@ assicurate.
 
 misura pari all’importo corrispondente. L’avere di vecchiaia ai sensi della LPP è
 ridotto nella stessa proporzione dell’avere di vecchiaia ai sensi del presente regolamento.126
+
+125
+
+Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
+15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
+126 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
+15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
+
+48
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
+
+172.220.141.1
+
 3 Se il tribunale decide che una parte della prestazione di uscita della persona assicu-
 
 rata deve essere trasferita all’istituto di previdenza del coniuge oppure che essa deve
@@ -3372,20 +3393,6 @@ presso la quale la persona assicurata era impiegata.
 3 Le decisioni dei tribunali cantonali possono essere impugnate con ricorso al Tribu-
 
 nale federale (art. 86 cpv. 1 lett. d LTF).
-
-126
-
-Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
-15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-127 Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
-in vigore dal 1° feb. 2009 (FF 2009 2287).
-
-48
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
-
-172.220.141.1
 
 Capitolo 13: Disposizioni finali
 Sezione 1: Disposizioni transitorie
@@ -3416,8 +3423,21 @@ Prestazioni assicurative secondo il diritto previgente
 1 Tutte le rendite, i supplementi fissi, le rendite transitorie e le rendite AI di sostitu-
 
 zione, fondati sul diritto previgente, sono trasferiti per lo stesso importo.
-2 La riduzione delle rendite di vecchiaia consecutive all’ottenimento di una rendita
 
+127
+
+Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
+in vigore dal 1° feb. 2009 (FF 2009 2287).
+128 Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
+in vigore dal 1° feb. 2009 (FF 2009 2287).
+
+49
+
+172.220.141.1
+
+Consiglio federale e Amministrazione federale
+
+2 La riduzione delle rendite di vecchiaia consecutive all’ottenimento di una rendita
 transitoria secondo il diritto previgente è retta dal diritto previgente (all. 6).
 3 Le rendite assegnate in seguito a scioglimento amministrativo del rapporto di
 
@@ -3426,9 +3446,6 @@ Statuti della CPC sono convertite in rendite di vecchiaia di uguale entità al r
 4 Il presente regolamento si applica alle rendite fondate sul diritto previgente e
 
 trasferite ai sensi del capoverso 1 per quanto concerne:
-
-128
-
 a.
 
 l’adeguamento delle rendite all’evoluzione dei prezzi (art. 75);
@@ -3453,27 +3470,22 @@ il calcolo del sovraindennizzo (art. 77):
 1. in caso di decesso del beneficiario della rendita,
 2. al raggiungimento dell’età ordinaria AVS da parte del beneficiario della
 rendita, oppure
-
-Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
-in vigore dal 1° feb. 2009 (FF 2009 2287).
-
-49
-
-172.220.141.1
-3.
+3. in caso di nuovo calcolo del diritto alle prestazioni da parte dell’assicurazione militare, dell’assicurazione contro gli infortuni o di un’altra
+assicurazione sociale.
 
 Art. 104129
 
-Personale federale
-
-in caso di nuovo calcolo del diritto alle prestazioni da parte dell’assicurazione militare, dell’assicurazione contro gli infortuni o di un’altra
-assicurazione sociale.
 Supplemento fisso, rendita transitoria e rendita AI di sostituzione
 secondo il diritto previgente
 
 1 Il diritto al supplemento fisso e alla rendita transitoria fondato sul diritto previgente
 
 si estingue:
+
+129
+
+50
+
 a.
 
 quando il beneficiario della rendita decede, ma al più tardi quando raggiunge
@@ -3493,6 +3505,13 @@ quando, con effetto a contare dall’entrata in vigore del presente regolamento,
 è assegnata per la prima volta una rendita AI, il diritto a una rendita AI è
 modificato oppure il grado di invalidità professionale è aumentato o ridotto
 in base alle constatazioni del MedicalService.
+Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il
+14 gen. 2009, in vigore dal 1° feb. 2009 (FF 2009 2287).
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
+
+172.220.141.1
 
 2 Se il diritto a un supplemento fisso si estingue secondo il capoverso 1 lettera c, la
 
@@ -3516,20 +3535,6 @@ Trasferimento di rendite di invalidità
 1 Le rendite di invalidità insorte prima del 1° giugno 2003 e le rendite di invalidità
 
 professionale di PUBLICA insorte prima dell’entrata in vigore del presente regolamento sono trasferite a rendite di invalidità professionale di pari importo.
-129
-
-Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il
-14 gen. 2009, in vigore dal 1° feb. 2009 (FF 2009 2287).
-130 Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
-in vigore dal 1° feb. 2009 (FF 2009 2287).
-
-50
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
-
-172.220.141.1
-
 2 Le rendite di invalidità di PUBLICA insorte prima dell’entrata in vigore del pre-
 
 sente regolamento sono trasferite a rendite di invalidità di pari importo.
@@ -3551,6 +3556,20 @@ effetto a contare dall’entrata in vigore del presente regolamento, l’entità
 è ridotta in maniera corrispondente alla riduzione del diritto alla rendita. L’entità
 delle rendite di invalidità insorta prima del 1° giugno 2003 rimane immutata se, con
 effetto a contare dall’entrata in vigore del presente regolamento, è assegnata per la
+
+130
+
+Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
+in vigore dal 1° feb. 2009 (FF 2009 2287).
+131 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
+15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
+
+51
+
+172.220.141.1
+
+Consiglio federale e Amministrazione federale
+
 prima volta una rendita AI o viene modificato per la prima volta il diritto a una
 rendita AI.
 Art. 106132
@@ -3566,24 +3585,7 @@ capoverso 3 OCPC 2 viene calcolata per il giorno precedente l’entrata in vigor
 presente regolamento.134 Per il calcolo della prestazione di uscita (art. 54 cpv. 4)
 questo importo è preso in considerazione nell’avere di vecchiaia accumulato
 dall’entrata in vigore del presente regolamento secondo l’articolo 54 capoverso 2.
-
-131
-
-Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
-15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-132 Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
-in vigore dal 1° feb. 2009 (FF 2009 2287).
-133 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-134 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-
-51
-
-172.220.141.1
 Art. 107
-
-Personale federale
 
 Riassunzione di beneficiari di rendite di vecchiaia trasferite135
 
@@ -3613,6 +3615,30 @@ l’entrata in vigore del presente regolamento.
 2 Il diritto alla garanzia non è preso in considerazione e decade nel calcolo dell’avere
 
 di vecchiaia ai sensi dell’articolo 107 capoverso 3.
+132
+133
+134
+135
+136
+
+52
+
+Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
+in vigore dal 1° feb. 2009 (FF 2009 2287).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
+
+172.220.141.1
+
 3I
 
 riscatti, i rimborsi di prelievi anticipati per la promozione della proprietà
@@ -3636,23 +3662,6 @@ Disposizioni transitorie relative alla modifica dell’8 settembre 2010
 1 Per gli assicurati che al momento della riduzione del grado di occupazione hanno
 
 mantenuto la protezione previdenziale secondo il diritto previgente, dopo l’entrata in
-
-135
-
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-136 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-137 Introdotto dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-
-52
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
-
-172.220.141.1
-
 vigore della presente modifica si applicano le disposizioni concernenti il mantenimento della previdenza di cui all’articolo 18c (art. 29a e art. 85 cpv. 5).
 2 La rimunerazione applicabile al calcolo della prestazione di uscita (art. 36b cpv. 4
 lett. b) nel 2011 è retta dal tasso di interesse stabilito alla fine del 2010.138
@@ -3670,6 +3679,37 @@ vecchiaia insorte tra il 1° luglio 2008 e l’entrata in vigore della modifica 
 fica del 21 giugno 2011 è retta dall’articolo 103 capoverso 4 lettera b, se la persona
 che beneficia di una rendita di vecchiaia insorta tra il 1° luglio 2008 e l’entrata in
 vigore della presente modifica decede prima del raggiungimento dell’età AVS.
+Art. 108c140
+
+Disposizioni transitorie della modifica del 15 ottobre 2013
+
+1 La riduzione a vita a partire dal raggiungimento dell’età AVS delle rendite di
+
+vecchiaia insorte tra il 1° luglio 2012 e l’entrata in vigore della modifica del
+
+137
+
+Introdotto dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+in vigore dal 1° gen. 2011 (FF 2010 8025).
+138 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
+15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
+139 Introdotto dal n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il 19 ott. 2011,
+in vigore dal 1° lug. 2012 (RU 2012 2069).
+140 Introdotto dal n. I della Dec. dell’OPC del 15 ott. 2013, approvata dal CF il 20 ago. 2014,
+in vigore dal 1° gen. 2015 (RU 2014 2947).
+
+53
+
+172.220.141.1
+
+Consiglio federale e Amministrazione federale
+
+15 ottobre 2013, dovuta all’ottenimento di una rendita transitoria, è retta per analogia dall’articolo 103 capoverso 2.
+2 La riduzione delle rendite per superstiti insorte dopo l’entrata in vigore della modi-
+
+fica del 15 ottobre 2013 è retta dall’articolo 103 capoverso 4 lettera b, se la persona
+che beneficia di una rendita di vecchiaia insorta tra il 1° luglio 2012 e l’entrata in
+vigore della presente modifica decede prima del raggiungimento dell’età AVS.
 
 Sezione 2: Entrata in vigore
 Art. 109
@@ -3681,20 +3721,7 @@ affiliazione.
 tratto di affiliazione. La loro validità è subordinata al consenso della parte contraente
 al contratto di affiliazione e dell’organo paritetico.
 
-138
-
-Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
-15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-139 Introdotto dal n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il 19 ott. 2011
-ed in vigore dal 1° lug. 2012 (RU 2012 2069).
-
-53
-
-172.220.141.1
-
-Personale federale
-
-Allegati140
+Allegati141
 Allegato 1
 
 Interessi
@@ -3727,14 +3754,28 @@ Allegato 6
 
 Rendita transitoria
 I. Riduzione a vita della rendita mensile di vecchiaia insorta prima
-del 1° luglio 2008 a partire
-dal raggiungimento dell’età AVS a causa dell’ottenimento
-di una rendita transitoria
-II. Riduzione a vita della rendita mensile di vecchiaia insorta
-tra il 1° luglio 2008 e il 30 giugno 2012 a partire
-dal raggiungimento dell’età AVS a causa dell’ottenimento
-di una rendita transitoria
+del 1° luglio 2008 a partire dal raggiungimento dell’età AVS a
+causa dell’ottenimento di una rendita transitoria
+II. Riduzione a vita della rendita mensile di vecchiaia insorta tra il
 
+141
+
+54
+
+Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011 (RU 2012 2069).
+Aggiornata dal n. I della Dec. dell’OPC del 15 ott. 2013, approvata dal CF il
+20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2947).
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
+
+172.220.141.1
+
+1° luglio 2008 e il 30 giugno 2012 a partire dal raggiungimento
+dell’età AVS a causa dell’ottenimento di una rendita transitoria
+III. Riduzione a vita della rendita mensile di vecchiaia insorta tra il
+1° luglio 2012 e il 31 dicembre 2014 a partire dal raggiungimento
+dell’età AVS a causa dell’ottenimento di una rendita transitoria
 Allegato 6a
 
 Piani previdenziali per le persone appartenenti a particolari categorie
@@ -3744,19 +3785,13 @@ Allegato 7
 
 Elenco delle abbreviazioni
 
-140
-
-54
-
-Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
-19 ott. 2011 ed in vigore dal 1° lug. 2012 (RU 2012 2069).
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
+55
 
 172.220.141.1
 
-Allegato 1141
+Consiglio federale e Amministrazione federale
+
+Allegato 1142
 (art. 8)
 
 Interessi
@@ -3842,106 +3877,106 @@ di uscita
 Nel 2013 l’interesse minimo LPP ammonta a: da definire.
 Remunerazione dell’avere di vecchiaia nell’anno precedente: 1,50%.
 
-141
+142
+
+56
 
 Nuovo testo giusta il n. II della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
 
-55
-
 172.220.141.1
 
-Personale federale
+Impiegati e beneficiari di rendite della Cassa di previdenza della Confederazione. R
 
-Allegato 2142
+Allegato 2143
 (art. 32 cpv. 1)
 
 Riscatto
 AV max. = importo massimo dell’avere di vecchiaia secondo l’articolo 36
-ARS143 max. = importo massimo dell’avere di risparmio speciale ai sensi dell’articolo 36a
-Standard (+0 %)
+ARS max. = importo massimo dell’avere di risparmio speciale ai sensi dell’articolo 36a
+Standard (+ 0%)
 
-Standard (+2 %)
+Standard (+ 2%)
 
-Standard (+4 %)
+Standard (+ 4%)
 
-Quadri_1 (+0 %)
+Quadri_1 (+ 0%)
 
-Quadri_1 (+2 %)
+Quadri_1 (+ 2%)
 
-Quadri_1 (+4 %)
+Quadri_1 (+ 4%)
 
-Quadri_2 (+0 %)
+Quadri_2 (+ 0%)
 
-Quadri_2 (+1 %)
+Quadri_2 (+ 1%)
 
-Quadri_2 (+2 %)
+Quadri_2 (+ 2%)
 
 Età
+
+Età
+
+Età
+
+Età
+
+Età
+
+Età
+
+Età
+
+Età
+
+Età
+
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+143
 
 AV max.
 (in % GA)
 
-Età
-
-Età
-
-Età
-
-Età
-
-Età
-
-Età
-
-Età
-
-Età
-
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-
 0,00%
-11,70%
-22,96%
-33,81%
-44,25%
-54,31%
-63,98%
-73,88%
-83,50%
-91,85%
-101,93%
-111,70%
-121,28%
-130,68%
-144,33%
-157,85%
-171,24%
-
-142
-143
-
-Nuovo testo giusta il n. II della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-Nuova espr. giusta il n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il 14 giu. 2013 ed in vigore dal 1° lug. 2013 (RU 2013 1783). Di detta mod. é
-tenuto conto in tutto il presente testo.
-
-56
+12,75%
+25,03%
+36,84%
+48,22%
+59,18%
+69,73%
+80,51%
+90,99%
+101,18%
+111,08%
+121,73%
+132,17%
+142,41%
+157,30%
+172,04%
+186,65%
+202,90%
+219,15%
+237,54%
+256,10%
 
 22
 23
@@ -3960,6 +3995,10 @@ tenuto conto in tutto il presente testo.
 36
 37
 38
+39
+40
+41
+42
 
 ARS max.
 (in % GA)
@@ -3968,19 +4007,23 @@ ARS max.
 2,00%
 3,93%
 5,78%
-7,57%
+7,56%
 9,28%
 10,94%
 12,63%
 14,27%
 15,87%
-17,43%
-19,10%
-20,74%
+17,42%
+19,09%
+20,73%
 22,34%
 24,13%
-25,90%
+25,89%
 27,65%
+29,65%
+31,65%
+33,96%
+36,29%
 
 22
 23
@@ -3999,27 +4042,35 @@ ARS max.
 36
 37
 38
+39
+40
+41
+42
 
 ARS max.
 (in % GA)
 
 0,00%
 4,00%
-7,86%
+7,85%
 11,56%
 15,13%
-18,56%
+18,57%
 21,88%
 25,26%
 28,55%
 31,74%
 34,85%
 38,19%
-41,47%
+41,46%
 44,68%
 48,25%
 51,79%
-55,30%
+55,29%
+59,29%
+63,29%
+67,91%
+72,57%
 
 22
 23
@@ -4038,27 +4089,35 @@ ARS max.
 36
 37
 38
+39
+40
+41
+42
 
 AV max.
 (in % GA)
 
 0,00%
-11,70%
-23,04%
-34,03%
-44,68%
-54,43%
-63,96%
-74,19%
-83,35%
-92,62%
-101,83%
-109,58%
-117,38%
-126,71%
-139,25%
-150,13%
-161,02%
+12,75%
+25,11%
+37,08%
+48,68%
+59,32%
+69,70%
+80,85%
+90,83%
+100,93%
+110,97%
+119,41%
+127,91%
+138,08%
+151,76%
+163,63%
+175,51%
+187,44%
+199,22%
+212,77%
+226,36%
 
 22
 23
@@ -4077,6 +4136,10 @@ AV max.
 36
 37
 38
+39
+40
+41
+42
 
 ARS max.
 (in % GA)
@@ -4084,10 +4147,10 @@ ARS max.
 0,00%
 2,00%
 3,94%
-5,81%
-7,63%
-9,31%
-10,94%
+5,82%
+7,64%
+9,30%
+10,93%
 12,68%
 14,25%
 15,83%
@@ -4098,6 +4161,10 @@ ARS max.
 23,26%
 24,58%
 25,93%
+27,29%
+28,64%
+30,25%
+31,87%
 
 22
 23
@@ -4116,27 +4183,35 @@ ARS max.
 36
 37
 38
+39
+40
+41
+42
 
 ARS max.
 (in % GA)
 
 0,00%
 4,00%
-7,87%
+7,88%
 11,63%
 15,27%
 18,61%
 21,87%
-25,37%
+25,36%
 28,50%
 31,66%
 34,81%
 37,46%
-40,12%
+40,13%
 43,32%
-46,52%
+46,51%
 49,17%
 51,86%
+54,58%
+57,28%
+60,50%
+63,75%
 
 22
 23
@@ -4155,27 +4230,35 @@ ARS max.
 36
 37
 38
+39
+40
+41
+42
 
 AV max.
 (in % GA)
 
 0,00%
-14,30%
-28,16%
-41,59%
-54,60%
-66,53%
-78,18%
-90,68%
-101,87%
-113,20%
-124,46%
-133,93%
-143,46%
-154,87%
-169,49%
-182,09%
-194,73%
+15,60%
+30,72%
+45,37%
+59,57%
+72,57%
+85,29%
+98,92%
+111,13%
+123,49%
+135,77%
+146,10%
+156,50%
+168,94%
+184,85%
+198,56%
+212,31%
+226,14%
+239,79%
+255,60%
+271,45%
 
 22
 23
@@ -4194,6 +4277,10 @@ AV max.
 36
 37
 38
+39
+40
+41
+42
 
 ARS max.
 (in % GA)
@@ -4206,15 +4293,19 @@ ARS max.
 4,65%
 5,47%
 6,34%
-7,13%
+7,12%
 7,92%
 8,70%
-9,36%
+9,37%
 10,03%
 10,83%
 11,63%
 12,29%
 12,96%
+13,65%
+14,32%
+15,13%
+15,94%
 
 22
 23
@@ -4233,104 +4324,133 @@ ARS max.
 36
 37
 38
+39
+40
+41
+42
 
 ARS max.
 (in % GA)
 
-0.00%
-2.00%
-3.94%
-5.81%
-7.64%
-9.30%
-10.93%
-12.68%
-14.25%
-15.83%
-17.40%
-18.73%
-20.06%
-21.66%
-23.25%
-24.58%
-25.93%
+0,00%
+2,00%
+3,94%
+5,82%
+7,64%
+9,30%
+10,93%
+12,68%
+14,25%
+15,83%
+17,41%
+18,73%
+20,06%
+21,66%
+23,26%
+24,58%
+25,93%
+27,29%
+28,64%
+30,25%
+31,87%
+
+Nuovo testo giusta il n. II della Dec. dell’OPC del 15 ott. 2013, approvata dal CF il 20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2947).
+
+57
 
 172.220.141.1
 
-Cassa di previdenza della Conf. R di previdenza
+Consiglio federale e Amministrazione federale
 
-Standard (+0 %)
+Standard (+ 0%)
 
-Standard (+2 %)
+Standard (+ 2%)
 
-Standard (+4 %)
+Standard (+ 4%)
 
-Quadri_1 (+0 %)
+Quadri_1 (+ 0%)
 
-Quadri_1 (+2 %)
+Quadri_1 (+ 2%)
 
-Quadri_1 (+4 %)
+Quadri_1 (+ 4%)
 
-Quadri_2 (+0 %)
+Quadri_2 (+ 0%)
 
-Quadri_2 (+1 %)
+Quadri_2 (+ 1%)
 
-Quadri_2 (+2 %)
-
-Età
-
-Età
-
-Età
-
-Età
-
-Età
-
-Età
-
-Età
-
-Età
+Quadri_2 (+ 2%)
 
 Età
 
 AV max.
 (in % GA)
 
-39 186,15%
-40 201,04%
-41 217,90%
-42 234,93%
-43 254,46%
-44 274,37%
-45 294,68%
-46 322,24%
-47 350,33%
-48 378,99%
-49 408,21%
-50 438,00%
-51 468,38%
-52 499,36%
-53 530,95%
-54 563,16%
-55 596,01%
-56 636,45%
-57 677,69%
-58 719,75%
-59 762,63%
-60 806,36%
-61 850,94%
-62 896,41%
-63 942,77%
-64 990,05%
-65 1038,26%
-66 1087,42%
+Età
 
-39
-40
-41
-42
+Età
+
+Età
+
+Età
+
+Età
+
+Età
+
+Età
+
+Età
+
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+
+277,40%
+299,12%
+321,26%
+351,29%
+381,91%
+413,14%
+444,98%
+477,45%
+510,55%
+544,31%
+578,74%
+613,84%
+649,64%
+693,69%
+738,61%
+784,41%
+831,12%
+878,75%
+927,31%
+976,83%
+1027,33%
+1078,82%
+1131,33%
+1184,87%
+
 43
 44
 45
@@ -4359,10 +4479,6 @@ AV max.
 ARS max.
 (in % GA)
 
-29,65%
-31,65%
-33,96%
-36,29%
 39,00%
 41,77%
 44,59%
@@ -4370,28 +4486,24 @@ ARS max.
 50,41%
 53,40%
 56,45%
-59,56%
+59,57%
 62,74%
-65,97%
-69,27%
+65,98%
+69,28%
 72,64%
 76,07%
 79,57%
 83,14%
-86,77%
-90,48%
-94,26%
+86,78%
+90,49%
+94,27%
 98,13%
 102,06%
-106,08%
+106,07%
 110,16%
 114,33%
-118,58%
+118,59%
 
-39
-40
-41
-42
 43
 44
 45
@@ -4420,17 +4532,13 @@ ARS max.
 ARS max.
 (in % GA)
 
-59,30%
-63,30%
-67,91%
-72,57%
 78,00%
 83,54%
 89,19%
 94,94%
-100,82%
+100,81%
 106,80%
-112,90%
+112,91%
 119,13%
 125,48%
 131,95%
@@ -4441,50 +4549,46 @@ ARS max.
 166,28%
 173,55%
 180,97%
-188,53%
-196,26%
+188,54%
+196,25%
 204,12%
-212,15%
+212,14%
 220,32%
 228,66%
 237,17%
 
+43 240,02%
+44 251,41%
+45 262,96%
+46 286,03%
+47 306,14%
+48 326,32%
+49 348,28%
+50 381,75%
+51 415,87%
+52 450,66%
+53 486,14%
+54 522,32%
+55 559,21%
+56 604,33%
+57 650,34%
+58 697,26%
+59 745,10%
+60 793,88%
+61 843,62%
+62 894,34%
+63 946,07%
+64 998,81%
+65 1052,59%
+66 1107,43%
+
+Il riscatto è possibile fino al compimento del 65° anno di età.
+
+58
+
 AV max.
 (in % GA)
 
-39 171,96%
-40 182,76%
-41 195,18%
-42 207,64%
-43 220,16%
-44 230,60%
-45 241,20%
-46 262,35%
-47 280,81%
-48 299,31%
-49 319,46%
-50 350,16%
-51 381,46%
-52 413,38%
-53 445,92%
-54 479,11%
-55 512,95%
-56 554,35%
-57 596,58%
-58 639,63%
-59 683,54%
-60 728,31%
-61 773,96%
-62 820,51%
-63 867,97%
-64 916,38%
-65 965,73%
-66 1016,06%
-
-39
-40
-41
-42
 43
 44
 45
@@ -4513,39 +4617,31 @@ AV max.
 ARS max.
 (in % GA)
 
-27,29%
-28,64%
-30,25%
-31,88%
 33,51%
 34,83%
 36,18%
-37,70%
+37,69%
 38,84%
 40,02%
-41,46%
+41,45%
 44,27%
 47,14%
 50,07%
 53,06%
-56,10%
+56,11%
 59,21%
 62,38%
-65,60%
+65,61%
 68,90%
-72,25%
+72,26%
 75,68%
 79,17%
 82,73%
-86,37%
+86,36%
 90,06%
 93,84%
 97,69%
 
-39
-40
-41
-42
 43
 44
 45
@@ -4574,20 +4670,16 @@ ARS max.
 ARS max.
 (in % GA)
 
-54,58%
-57,27%
-60,51%
-63,75%
 67,02%
 69,66%
-72,35%
+72,36%
 75,39%
 77,68%
 80,05%
 82,91%
 88,54%
 94,29%
-100,14%
+100,15%
 106,12%
 112,21%
 118,42%
@@ -4598,47 +4690,64 @@ ARS max.
 151,36%
 158,34%
 165,46%
-172,73%
+172,72%
 180,13%
 187,68%
 195,38%
 
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+
 AV max.
 (in % GA)
 
-39 207,44%
-40 219,99%
-41 234,51%
-42 249,08%
-43 263,72%
-44 275,88%
-45 288,23%
-46 311,45%
-47 331,50%
-48 351,64%
-49 373,75%
-50 408,21%
-51 443,35%
-52 479,19%
-53 515,73%
-54 552,99%
-55 590,99%
-56 636,63%
-57 683,18%
-58 730,64%
-59 779,04%
-60 828,39%
-61 878,71%
-62 930,03%
-63 982,35%
-64 1035,71%
-65 1090,12%
-66 1145,60%
+287,39%
+300,62%
+314,05%
+339,33%
+361,14%
+383,06%
+407,12%
+444,64%
+482,91%
+521,92%
+561,71%
+602,27%
+643,64%
+693,37%
+744,09%
+795,80%
+848,53%
+902,30%
+957,13%
+1013,04%
+1070,05%
+1128,18%
+1187,46%
+1247,91%
 
-39
-40
-41
-42
 43
 44
 45
@@ -4667,22 +4776,18 @@ AV max.
 ARS max.
 (in % GA)
 
-13,64%
-14,32%
-15,13%
-15,94%
-16,76%
-17,42%
+16,75%
+17,41%
 18,09%
 18,85%
 19,42%
 20,01%
-20,72%
+20,73%
 22,14%
-23,58%
+23,57%
 25,04%
 26,53%
-28,06%
+28,05%
 29,61%
 31,19%
 32,80%
@@ -4690,16 +4795,12 @@ ARS max.
 36,13%
 37,84%
 39,59%
-41,36%
+41,37%
 43,18%
 45,03%
 46,92%
 48,84%
 
-39
-40
-41
-42
 43
 44
 45
@@ -4728,42 +4829,35 @@ ARS max.
 ARS max.
 (in % GA)
 
-27.29%
-28.64%
-30.25%
-31.87%
-33.51%
-34.83%
-36.18%
-37.70%
-38.84%
-40.02%
-41.45%
-44.27%
-47.15%
-50.07%
-53.06%
-56.11%
-59.21%
-62.38%
-65.61%
-68.90%
-72.26%
-75.68%
-79.17%
-82.73%
-86.36%
-90.06%
-93.83%
-97.68%
-
-Il riscatto è possibile fino al compimento del 65° anno di età.
-
-57
+33,51%
+34,83%
+36,18%
+37,69%
+38,84%
+40,02%
+41,45%
+44,27%
+47,14%
+50,07%
+53,06%
+56,11%
+59,21%
+62,38%
+65,61%
+68,90%
+72,26%
+75,68%
+79,17%
+82,73%
+86,36%
+90,06%
+93,84%
+97,69%
 
 172.220.141.1
 
-Cassa di previdenza della Conf. R di previdenza
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
 
 Esempio:
 Età
@@ -4784,9 +4878,9 @@ Fr. 100 000.00
 
 Standard (0%)
 
-Standard (+2%)
+Standard (+ 2%)
 
-Standard (+4%)
+Standard (+ 4%)
 
 AV max.
 
@@ -4794,67 +4888,64 @@ ARS max.*
 
 ARS max.*
 
-438.00 %
+477,45%
 
-59.56 %**
+59,57%**
 
-119.13 %**
+119,13%**
 
 importo massimo dell’avere di vecchiaia ai sensi dell’articolo 36
-importo massimo dell’avere di risparmio speciale ai sensi dell’articolo36a
-importo supplementare massimo dell’avere di risparmio speciale del 2 % o
-del 4 % rispetto all’importo massimo dell’avere di vecchiaia (senza contributi
+importo massimo dell’avere di risparmio speciale ai sensi dell’articolo 36a
+importo supplementare massimo dell’avere di risparmio speciale del 2% o del
+4% rispetto all’importo massimo dell’avere di vecchiaia (senza contributi
 volontari di risparmio)
 
 AV max. piano standard (senza contributi volontari di risparmio)
 all’età di 50 anni:
 Avere di vecchiaia accumulato all’età di 50 anni:
 Differenza:
-Riscatto massimo all’età di 50 anni, standard (0 %):
+Riscatto massimo all’età di 50 anni, standard (0%):
 AV max. piano standard (senza contributi volontari di risparmio)
 all’età di 50 anni:
-ARS max. piano standard (+2%) all’età di 50 anni:
+ARS max. piano standard (+ 2%) all’età di 50 anni:
 Avere di vecchiaia accumulato all’età di 50 anni:
 Differenza:
-Riscatto massimo all’età di 50 anni, standard (+2%):
+Riscatto massimo all’età di 50 anni, standard (+ 2%):
 
-Fr. 438 000.00
-(Fr. 100 000.00 × 438.00 %)
+Fr. 477 450.00
+(Fr. 100 000.00 × 477,45%)
 – Fr. 350 000.00
-Fr. 88 000.00
-Fr. 88 000.00
-
-Fr. 438 000.00
-Fr. 59 560.00
-(Fr. 100 000.00 × 59.56 %)
+Fr. 127 450.00
+Fr. 127 450.00
+Fr. 477 450.00
+Fr. 59 570.00
+(Fr. 100 000.00 × 59,57%)
 – Fr. 350 000.00
-Fr. 147 560.00
-Fr. 147 560.00
+Fr. 187 020.00
+Fr. 187 020.00
 
-AV max. supplementare proveniente da contributi volontari
-di risparmio nel piano standard (+2%) rispetto all’importo massimo
-dell’avere di vecchiaia nel piano standard (senza contributi volontari di
-risparmio)
+AV max. supplementare proveniente da contributi volontari di risparmio nel piano standard (+ 2%) rispetto all’importo massimo dell’avere
+di vecchiaia nel piano standard (senza contributi volontari di risparmio)
 AV max. piano standard (senza contributi volontari di risparmio)
 all’età di 50 anni:
-ARS max. piano standard (+4%) all’età di 50 anni:
+ARS max. piano standard (+ 4%) all’età di 50 anni:
 Avere di vecchiaia accumulato all’età di 50 anni:
 Differenza:
-Riscatto massimo all’età di 50 anni, standard (+4%):
+Riscatto massimo all’età di 50 anni, standard (+ 4%):
 
-Fr. 59 560.00
+Fr. 59 570.00
+Fr. 477 450.00
 
-Fr. 438 000.00
 Fr. 119 130.00
-(Fr. 100 000.00 × 119.13 %)
+(Fr. 100 000.00 × 119,13%)
 – Fr. 350 000.00
-Fr. 207 130.00
-Fr. 207 130.00
+Fr. 246 580.00
+Fr. 246 580.00
 
 AV max. supplementare proveniente da contributi volontari
 di risparmio nel piano standard (+4 %) rispetto all’importo massimo
-dell’avere di vecchiaia nel piano standard (senza contributi volontari di
-risparmio)
+dell’avere di vecchiaia nel piano standard (senza contributi volontari
+di risparmio)
 
 Fr. 119 130.00
 
@@ -4862,16 +4953,18 @@ Fr. 119 130.00
 
 172.220.141.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Allegato 3144
-(art. 39, 46 e 47)
+(art. 39 cpv. 2 e 57 cpv. 1)
 
 Tassi di conversione
 Età
 
 Tasso di conversione
 
+58
+59
 60
 61
 62
@@ -4886,39 +4979,43 @@ donne*
 69
 70
 
+4,80 %
+4,90 %
+5,01 %
+5,12 %
+5,24 %
+5,37 %
+5,45 %
 5,51 %
-5,62 %
-5,74 %
-5,87 %
-5,95 %
-6,00 %
-6,15 %
-6,15 %
-6,30 %
-6,47 %
-6,65 %
-6,84 %
-7,04 %
+5,65 %
+5,65 %
+5,82 %
+5,98 %
+6,16 %
+6,35 %
+6,56 %
 
 * Art. 41a cpv. 2 LPers
 
 144
 
-Nuovo testo giusta il n. II della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
-19 ott. 2011 ed in vigore dal 1° lug. 2012 (RU 2012 2069).
-
 60
+
+Nuovo testo giusta il n. II della Dec. dell’OPC del 15 ott. 2013, approvata dal CF il
+20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2947).
 
 172.220.141.1
 
-Cassa di previdenza della Conf. R di previdenza
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
 
 Allegato 4145
 (art. 60 cpv. 4 lett. a e b)
 
 Rendita transitoria
-I. Riduzione a vita immediata della rendita mensile di vecchiaia all’inizio
-dell’ottenimento di una rendita transitoria (art. 60 cpv. 4 lett. a)
+I. Riduzione a vita immediata della rendita mensile di vecchiaia
+all’inizio dell’ottenimento di una rendita transitoria
+(art. 60 cpv. 4 lett. a)
 Tabella 1: età AVS 65
 
 Età all’inizio
@@ -4945,46 +5042,100 @@ Mese
 
 5
 
-249.25
-207.05
-161.40
-112.00
-58.40
+230.30
+191.05
+148.75
+103.10
+53.65
 0.00
 
-245.75
-203.25
-157.30
-107.55
-53.55
-0.00
-
-242.20
-199.45
-153.15
-103.05
-48.65
-0.00
-
-238.70
-195.65
-149.05
-98.60
-43.80
-0.00
-
-235.20
-191.85
+227.05
+187.55
 144.95
-94.15
-38.95
+99.00
+49.20
 0.00
 
-231.65
-188.05
-140.80
-89.65
-34.05
+223.75
+184.00
+141.15
+94.85
+44.70
+0.00
+
+220.50
+180.50
+137.35
+90.75
+40.25
+0.00
+
+217.20
+176.95
+133.55
+86.60
+35.75
+0.00
+
+213.95
+173.45
+129.75
+82.50
+31.30
+0.00
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+210.70
+169.90
+125.95
+78.40
+26.85
+0.00
+
+207.40
+166.40
+122.10
+74.25
+22.35
+0.00
+
+204.15
+162.85
+118.30
+70.15
+17.90
+0.00
+
+200.85
+159.35
+114.50
+66.00
+13.40
+0.00
+
+197.60
+155.80
+110.70
+61.90
+8.95
+0.00
+
+194.30
+152.30
+106.90
+57.75
+4.45
 0.00
 
 Età all’inizio
@@ -5002,68 +5153,14 @@ Mese
 64
 65
 
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-228.15
-184.25
-136.70
-85.20
-29.20
-0.00
-
-224.65
-180.40
-132.60
-80.75
-24.35
-0.00
-
-221.10
-176.60
-128.45
-76.25
-19.45
-0.00
-
-217.60
-172.80
-124.35
-71.80
-14.60
-0.00
-
-214.10
-169.00
-120.25
-67.35
-9.75
-0.00
-
-210.55
-165.20
-116.10
-62.85
-4.85
-0.00
-
-Nuovo testo giusta il n. II della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
-19 ott. 2011 ed in vigore dal 1° lug. 2012 (RU 2012 2069).
+Nuovo testo giusta il n. II della Dec. dell’OPC del 15 ott. 2013, approvata dal CF il
+20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2947).
 
 61
 
 172.220.141.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Tabella 2: età AVS 64
 
@@ -5090,41 +5187,52 @@ Mese
 
 5
 
-213.10
-166.25
-115.45
-60.20
+197.35
+153.80
+106.65
+55.55
 0.00
 
-209.20
-162.00
-110.85
-55.20
+193.70
+149.85
+102.40
+50.90
 0.00
 
-205.30
-157.80
-106.25
-50.15
+190.10
+145.95
+98.15
+46.30
 0.00
 
-201.40
-153.55
-101.65
-45.15
+186.45
+142.00
+93.90
+41.65
 0.00
 
-197.50
-149.30
-97.05
-40.15
+182.85
+138.10
+89.60
+37.05
 0.00
 
-193.60
-145.10
-92.45
-35.10
+179.20
+134.15
+85.35
+32.40
 0.00
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
 
 6
 
@@ -5138,52 +5246,41 @@ Mese
 
 11
 
-189.70
-140.85
-87.85
-30.10
+175.60
+130.25
+81.10
+27.80
 0.00
 
-185.75
-136.60
-83.20
-25.10
+171.95
+126.30
+76.85
+23.15
 0.00
 
-181.85
-132.40
-78.60
-20.05
+168.30
+122.35
+72.60
+18.50
 0.00
 
-177.95
-128.15
-74.00
-15.05
+164.70
+118.45
+68.35
+13.90
 0.00
 
-174.05
-123.90
-69.40
-10.05
+161.05
+114.50
+64.05
+9.25
 0.00
 
-170.15
-119.70
-64.80
-5.00
+157.45
+110.60
+59.80
+4.65
 0.00
-
-Età all’inizio
-dell’ottenimento
-della rendita
-
-Mese
-60
-61
-62
-63
-64
 
 Spiegazione:
 1. Gli importi che figurano nelle tabelle 1 e 2 corrispondono alla riduzione della
@@ -5198,19 +5295,21 @@ costi complessivi.
 Calcolo:
 Importo secondo le tabelle 1 o 2 × quota del lavoratore × (RT al mese/1000)
 = riduzione a vita della rendita mensile di vecchiaia.
+
+62
+
 a.
 
 età AVS 65:
-249.25 × 0.5 × 2.32 = fr. 289.15
+230.30 × 0.5 × 2.32 = fr. 267.15
 
 b.
 
 età AVS 64:
-213.10 × 0.5 × 2.32 = fr. 247.20
+197.35 × 0.5 × 2.32 = fr. 228.95
 
-62
-
-Cassa di previdenza della Conf. R di previdenza
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
 
 172.220.141.1
 
@@ -5230,19 +5329,19 @@ donne
 64
 65
 
-18.218
-17.878
-17.529
-17.171
-16.805
-16.429
+20.064
+19.646
+19.220
+18.786
+18.344
+17.893
 
-17.447
-17.080
-16.704
-16.318
-15.923
-15.518
+19.099
+18.656
+18.203
+17.741
+17.271
+16.792
 
 Esempio 2:
 L’assicurato va in pensione all’età di 60 anni e ottiene una rendita transitoria.
@@ -5255,26 +5354,977 @@ Calcolo:
 a.
 
 età AVS 65:
-18.218 × 289.15 × 12 = fr. 63 212.80
+20.064 × 267.15 × 12 = fr. 64 321.15
 
 b.
 
 età AVS 64:
-17.447 × 247.20 × 12 = fr. 51 754.80
+19.099 × 228.95 × 12 = fr. 52 472.60
 
 63
 
 172.220.141.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Allegato 5146
-(art. 60 cpv. 4 lett. c e cpv. 5)
+(art. 60 cpv. 4 lett. c e 5)
 
 Rendita transitoria
 I. Riduzione a vita della rendita mensile di vecchiaia a partire dal
 raggiungimento dell’età AVS a causa dell’ottenimento di una rendita
 transitoria (art. 60 cpv. 4 lett. c)
+Tabella 1: età AVS 65
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+65
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+304.70
+239.70
+176.75
+115.85
+56.95
+0.00
+
+299.30
+234.45
+171.70
+110.95
+52.20
+0.00
+
+293.85
+229.20
+166.60
+106.05
+47.45
+0.00
+
+288.45
+223.95
+161.55
+101.15
+42.70
+0.00
+
+283.05
+218.70
+156.45
+96.20
+37.95
+0.00
+
+277.60
+213.45
+151.40
+91.30
+33.20
+0.00
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+272.20
+208.25
+146.30
+86.40
+28.50
+0.00
+
+266.80
+203.00
+141.25
+81.50
+23.75
+0.00
+
+261.35
+197.75
+136.15
+76.60
+19.00
+0.00
+
+255.95
+192.50
+131.10
+71.70
+14.25
+0.00
+
+250.55
+187.25
+126.00
+66.75
+9.50
+0.00
+
+245.10
+182.00
+120.95
+61.85
+4.75
+0.00
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+
+146
+
+64
+
+60
+61
+62
+63
+64
+65
+
+Nuovo testo giusta il n. II della Dec. dell’OPC del 15 ott. 2013, approvata dal CF il
+20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2947).
+
+172.220.141.1
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
+
+Tabella 2: età AVS 64
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+246.95
+182.35
+119.65
+58.90
+0.00
+
+241.55
+177.15
+114.60
+54.00
+0.00
+
+236.20
+171.90
+109.55
+49.10
+0.00
+
+230.80
+166.70
+104.45
+44.20
+0.00
+
+225.40
+161.45
+99.40
+39.25
+0.00
+
+220.05
+156.25
+94.35
+34.35
+0.00
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+214.65
+151.00
+89.30
+29.45
+0.00
+
+209.25
+145.80
+84.20
+24.55
+0.00
+
+203.90
+140.55
+79.15
+19.65
+0.00
+
+198.50
+135.35
+74.10
+14.75
+0.00
+
+193.10
+130.10
+69.05
+9.80
+0.00
+
+187.75
+124.90
+63.95
+4.90
+0.00
+
+Spiegazione:
+1. Gli importi che figurano nelle tabelle 1 e 2 corrispondono alla riduzione della
+rendita per 1000 franchi di rendita transitoria ottenuta, se il beneficiario della rendita
+transitoria la finanzia personalmente per intero.
+2. Se è prevista una partecipazione del datore di lavoro al finanziamento conformemente alle disposizioni dell’OPers, gli importi nelle tabelle 1 e 2 devono essere
+ponderati in funzione della quota percentuale dell’assicurato al finanziamento
+Esempio 1:
+La rendita transitoria ammonta a 27 840 franchi all’anno (fr. 2320.– al mese). È
+richiesta a contare dal 60° anno di età. Il datore di lavoro finanzia il 50 per cento dei
+costi.
+Calcolo:
+Importo secondo le tabelle 1 o 2 × quota del lavoratore × (RT al mese/1000)
+= riduzione a vita della rendita mensile di vecchiaia.
+a.
+
+età AVS 65:
+304.70 × 0.5 × 2.32 = fr. 353.45
+
+b.
+
+età AVS 64:
+246.95 × 0.5 × 2.32 = fr. 286.45
+65
+
+172.220.141.1
+
+Consiglio federale e Amministrazione federale
+
+II. Riduzione della rendita per superstiti (art. 60 cpv. 5)
+Tasso di riduzione della riduzione a vita a contare
+dal raggiungimento dell’età AVS in caso di decesso prima
+del raggiungimento dell’età AVS
+Età all’ottenimento della
+rendita di vecchiaia
+60
+61
+62
+63
+64
+65
+
+a. età AVS 65
+
+b. età AVS 64
+
+4,9 %
+5,1 %
+5,3 %
+5,5 %
+5,8 %
+0,0 %
+
+5,0 %
+5,2 %
+5,4 %
+5,7 %
+0,0 %
+
+Esempio di calcolo:
+Un assicurato va in pensione all’età di 60 anni e ha diritto a una rendita di vecchiaia
+di fr. 6000.– al mese. Ottiene una rendita transitoria di fr. 2320.– al mese.
+L’assicurato muore all’età di 63 anni.
+Calcolo/riduzione della rendita per coniugi / conviventi:
+1. L’età di pensionamento stabilisce il tasso di riduzione a vita.
+ Nel caso di un uomo di 60 anni esso ammonta al 4,9%.
+2. Questo tasso va moltiplicato per il numero di anni che intercorrono tra il decesso
+e l’età AVS.
+ L’assicurato è deceduto all’età di 63 anni; la differenza tra l’età al decesso e
+l’età AVS è di 2 anni.
+ Il tasso di riduzione della riduzione a vita della rendita mensile di vecchiaia al
+raggiungimento dell’età AVS ammonta a 2 × 4,9%. = 9,8%.
+3. L’importo della riduzione a vita della rendita mensile di vecchiaia al raggiungimento dell’età AVS va diminuito in funzione di questo tasso.
+ La riduzione mensile all’età AVS in caso di pensionamento all’età di 60 anni
+ammonta a fr. 353.45 (secondo l’all. 5 n. I, es. 1 lett. a) e viene ridotta di
+fr. 34.65 (9,8% di fr. 353.45). La riduzione definitiva ammonta pertanto a
+fr. 318.80.
+4. La rendita di vecchiaia ridotta ammonta quindi a fr. 5681.20 (fr. 6000 –
+fr. 318.80), la rendita per superstiti a fr. 3787.45 (⅔ della rendita di vecchiaia
+ridotta).
+
+66
+
+172.220.141.1
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
+
+Allegato 6147
+(art. 103 cpv. 2, 108b cpv. 1 e 108c cpv. 1)
+
+Rendita transitoria
+I. Riduzione a vita della rendita mensile di vecchiaia insorta prima
+del 1° luglio 2008 a partire dal raggiungimento dell’età AVS a
+causa dell’ottenimento di una rendita transitoria (art. 103 cpv. 2)
+Tabella 1: età AVS 65
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+65
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+196.40
+153.10
+111.90
+72.65
+35.35
+0.00
+
+192.80
+149.65
+108.65
+69.55
+32.40
+0.00
+
+189.20
+146.25
+105.35
+66.45
+29.45
+0.00
+
+185.60
+142.80
+102.10
+63.35
+26.50
+0.00
+
+181.95
+139.35
+98.80
+60.20
+23.55
+0.00
+
+178.35
+135.95
+95.55
+57.10
+20.60
+0.00
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+174.75
+132.50
+92.30
+54.00
+17.70
+0.00
+
+171.15
+129.05
+89.00
+50.90
+14.75
+0.00
+
+167.55
+125.65
+85.75
+47.80
+11.80
+0.00
+
+163.95
+122.20
+82.45
+44.70
+8.85
+0.00
+
+160.30
+118.75
+79.20
+41.55
+5.90
+0.00
+
+156.70
+115.35
+75.90
+38.45
+2.95
+0.00
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+
+147
+
+60
+61
+62
+63
+64
+65
+
+Nuovo testo giusta il n. II della Dec. dell’OPC del 15 ott. 2013, approvata dal CF il
+20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2947).
+
+67
+
+172.220.141.1
+
+Consiglio federale e Amministrazione federale
+
+Tabella 2: età AVS 64
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+149.30
+109.15
+70.90
+34.55
+0.00
+
+145.95
+105.95
+67.85
+31.65
+0.00
+
+142.60
+102.80
+64.85
+28.80
+0.00
+
+139.25
+99.60
+61.80
+25.90
+0.00
+
+135.90
+96.40
+58.80
+23.05
+0.00
+
+132.55
+93.20
+55.75
+20.15
+0.00
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+129.25
+90.05
+52.75
+17.30
+0.00
+
+125.90
+86.85
+49.70
+14.40
+0.00
+
+122.55
+83.65
+46.65
+11.50
+0.00
+
+119.20
+80.45
+43.65
+8.65
+0.00
+
+115.85
+77.30
+40.60
+5.75
+0.00
+
+112.50
+74.10
+37.60
+2.90
+0.00
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+
+Spiegazione:
+Gli importi che figurano nelle tabelle 1 e 2 corrispondono alla riduzione della rendita
+per 1000 franchi di rendita transitoria ottenuta secondo il diritto previgente e finanziata per metà dal beneficiario.
+Esempio:
+La rendita transitoria ammonta a 26 520 franchi all’anno (fr. 2210.– al mese). È
+richiesta a contare dal 60° anno di età.
+Calcolo:
+Fattore secondo le tabelle 1 o 2 × (RT al mese/1000) = riduzione a vita della rendita
+mensile di vecchiaia.
+
+68
+
+a.
+
+Età AVS 65:
+196.40 × 2.21 = fr. 434.05
+
+b.
+
+Età AVS 64:
+149.30 × 2.21 = fr. 329.95
+
+172.220.141.1
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
+
+II. Riduzione a vita della rendita mensile di vecchiaia insorta
+tra il 1° luglio 2008 e il 30 giugno 2012 a partire dal raggiungimento
+dell’età AVSa causa dell’ottenimento di una rendita transitoria
+(art. 108b cpv. 1)
+Tabella 1: età AVS 65
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+65
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+368.20
+287.90
+210.85
+137.30
+67.00
+0.00
+
+361.50
+281.50
+204.70
+131.45
+61.40
+0.00
+
+354.80
+275.05
+198.60
+125.60
+55.85
+0.00
+
+348.15
+268.65
+192.45
+119.75
+50.25
+0.00
+
+341.45
+262.20
+186.35
+113.85
+44.65
+0.00
+
+334.75
+255.80
+180.20
+108.00
+39.10
+0.00
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+328.05
+249.40
+174.10
+102.15
+33.50
+0.00
+
+321.35
+242.95
+167.95
+96.30
+27.90
+0.00
+
+314.65
+236.55
+161.80
+90.45
+22.35
+0.00
+
+308.00
+230.10
+155.70
+84.60
+16.75
+0.00
+
+301.30
+223.70
+149.55
+78.70
+11.15
+0.00
+
+294.60
+217.25
+143.45
+72.85
+5.60
+0.00
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+65
+
+69
+
+172.220.141.1
+
+Consiglio federale e Amministrazione federale
+
+Tabella 2: età AVS 64
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+280.30
+205.50
+133.85
+65.40
+0.00
+
+274.05
+199.55
+128.15
+59.95
+0.00
+
+267.85
+193.55
+122.45
+54.50
+0.00
+
+261.60
+187.60
+116.75
+49.05
+0.00
+
+255.35
+181.60
+111.05
+43.60
+0.00
+
+249.15
+175.65
+105.35
+38.15
+0.00
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+242.90
+169.70
+99.65
+32.70
+0.00
+
+236.65
+163.70
+93.90
+27.25
+0.00
+
+230.45
+157.75
+88.20
+21.80
+0.00
+
+224.20
+151.75
+82.50
+16.35
+0.00
+
+217.95
+145.80
+76.80
+10.90
+0.00
+
+211.75
+139.80
+71.10
+5.45
+0.00
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+
+Spiegazione:
+1. Gli importi che figurano nelle tabelle 1 e 2 corrispondono alla riduzione della
+rendita per fr. 1000.– di rendita transitoria ottenuta, se la persona beneficiaria della
+rendita transitoria la finanzia personalmente per intero.
+2. Se è prevista una partecipazione del datore di lavoro al finanziamento conformemente alle disposizioni dell’OPers, gli importi nelle tabelle 1 e 2 devono essere
+ponderati in funzione della quota percentuale dell’assicurato al finanziamento
+Esempio 1:
+La rendita transitoria ammonta a fr. 26 520.– all’anno (fr. 2210.– al mese). È richiesta a contare dal 60° anno di età. Il datore di lavoro finanzia il 50 per cento dei costi.
+Calcolo:
+Importo secondo le tabelle 1 o 2 × quota del datore di lavoro × (RT al mese/1000)
+= riduzione a vita della rendita mensile di vecchiaia.
+
+70
+
+a.
+
+età AVS 65:
+368.20 × 0.5 × 2.21 = fr. 406.85
+
+b.
+
+età AVS 64:
+280.30 × 0.5 × 2.21 = fr. 309.75
+
+172.220.141.1
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
+
+III. Riduzione a vita della rendita mensile di vecchiaia insorta
+tra il 1° luglio 2012 e il 31 dicembre 2014 a partire dal raggiungimento
+dell’età AVS a causa dell’ottenimento di una rendita transitoria
+(art. 108c cpv. 1)
 Tabella 1: età AVS 65
 
 Età all’inizio
@@ -5343,21 +6393,6 @@ Mese
 36.30
 0.00
 
-Età all’inizio
-dell’ottenimento
-della rendita
-
-Mese
-
-146
-
-60
-61
-62
-63
-64
-65
-
 6
 
 7
@@ -5412,14 +6447,23 @@ Mese
 5.20
 0.00
 
-Nuovo testo giusta il n. II della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
-19 ott. 2011 ed in vigore dal 1° lug. 2012 (RU 2012 2069).
+Età all’inizio
+dell’ottenimento
+della rendita
 
+Mese
+60
+61
+62
+63
 64
+65
+
+71
 
 172.220.141.1
 
-Cassa di previdenza della Conf. R di previdenza
+Consiglio federale e Amministrazione federale
 
 Tabella 2: età AVS 64
 
@@ -5554,6 +6598,9 @@ costi.
 Calcolo:
 Importo secondo le tabelle 1 o 2 × quota del lavoratore × (RT al mese/1000)
 = riduzione a vita della rendita mensile di vecchiaia.
+
+72
+
 a.
 
 età AVS 65:
@@ -5564,660 +6611,13 @@ b.
 età AVS 64:
 271.95 × 0.5 × 2.32 = fr. 315.45
 
-65
-
 172.220.141.1
 
-Personale federale
-
-II. Riduzione della rendita per superstiti (art. 60 cpv. 5)
-Tasso di riduzione della riduzione a vita a contare
-dal raggiungimento dell’età AVS in caso di decesso prima
-del raggiungimento dell’età AVS
-Età all’ottenimento della
-rendita di vecchiaia
-60
-61
-62
-63
-64
-65
-
-a. età AVS 65
-
-b. età AVS 64
-
-5,3 %
-5,5 %
-5,7 %
-6,0 %
-6,2 %
-0,0 %
-
-5,4 %
-5,6 %
-5,9 %
-6,2 %
-0,0 %
-
-Esempio di calcolo:
-Un assicurato va in pensione all’età di 60 anni e ha diritto a una rendita di vecchiaia
-di fr. 6000.– al mese. Ottiene una rendita transitoria di fr. 2320.– al mese. L’assicurato muore all’età di 63 anni.
-Calcolo/riduzione della rendita per coniugi/ conviventi:
-1. L’età di pensionamento stabilisce il tasso di riduzione a vita.
- Nel caso di un uomo di 60 anni esso ammonta al 5,3 %.
-2. Questo tasso va moltiplicato per il numero di anni che intercorrono tra il decesso
-e l’età AVS.
- L’assicurato è deceduto all’età di 63 anni; la differenza tra l’età al decesso e
-l’età AVS è di 2 anni.
- Il tasso di riduzione della riduzione a vita della rendita mensile di vecchiaia al
-raggiungimento dell’età AVS ammonta a 2 × 5,3 %. = 10,6 %.
-3. L’importo della riduzione a vita della rendita mensile di vecchiaia al raggiungimento dell’età AVS va diminuito in funzione di questo tasso.
- La riduzione mensile all’età AVS in caso di pensionamento all’età di 60 anni
-ammonta a fr. 392.35 (secondo l’all. 5 n. I, es. 1 lett. a) e viene ridotta di
-fr. 41.60 (10,6 % di fr. 392.35). La riduzione definitiva ammonta pertanto a
-fr. 350.75.
-4. La rendita di vecchiaia ridotta ammonta quindi a fr. 5649.25 (fr. 6000 –
-fr. 350.75), la rendita per superstiti a fr. 3766.15 (⅔ della rendita di vecchiaia
-ridotta).
-
-66
-
-172.220.141.1
-
-Cassa di previdenza della Conf. R di previdenza
-
-Allegato 6147
-(art. 103 cpv. 2 e 108b cpv. 1)
-
-Rendita transitoria
-I. Riduzione a vita della rendita mensile di vecchiaia insorta prima
-del 1° luglio 2008 a partire dal raggiungimento dell’età AVS a
-causa dell’ottenimento di una rendita transitoria (art. 103 cpv. 2)
-Tabella 1: età AVS 65
-
-Età all’inizio
-dell’ottenimento
-della rendita
-
-Mese
-60
-61
-62
-63
-64
-65
-
-0
-
-1
-
-2
-
-3
-
-4
-
-5
-
-196.40
-153.10
-111.90
-72.65
-35.35
-0.00
-
-192.80
-149.65
-108.65
-69.55
-32.40
-0.00
-
-189.20
-146.25
-105.35
-66.45
-29.45
-0.00
-
-185.60
-142.80
-102.10
-63.35
-26.50
-0.00
-
-181.95
-139.35
-98.80
-60.20
-23.55
-0.00
-
-178.35
-135.95
-95.55
-57.10
-20.60
-0.00
-
-Età all’inizio
-dell’ottenimento
-della rendita
-
-Mese
-
-147
-
-60
-61
-62
-63
-64
-65
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-174.75
-132.50
-92.30
-54.00
-17.70
-0.00
-
-171.15
-129.05
-89.00
-50.90
-14.75
-0.00
-
-167.55
-125.65
-85.75
-47.80
-11.80
-0.00
-
-163.95
-122.20
-82.45
-44.70
-8.85
-0.00
-
-160.30
-118.75
-79.20
-41.55
-5.90
-0.00
-
-156.70
-115.35
-75.90
-38.45
-2.95
-0.00
-
-Nuovo testo giusta il n. II della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
-19 ott. 2011 ed in vigore dal 1° lug. 2012 (RU 2012 2069).
-
-67
-
-172.220.141.1
-
-Personale federale
-
-Tabella 2: età AVS 64
-
-Età all’inizio
-dell’ottenimento
-della rendita
-
-Mese
-60
-61
-62
-63
-64
-
-0
-
-1
-
-2
-
-3
-
-4
-
-5
-
-149.30
-109.15
-70.90
-34.55
-0.00
-
-145.95
-105.95
-67.85
-31.65
-0.00
-
-142.60
-102.80
-64.85
-28.80
-0.00
-
-139.25
-99.60
-61.80
-25.90
-0.00
-
-135.90
-96.40
-58.80
-23.05
-0.00
-
-132.55
-93.20
-55.75
-20.15
-0.00
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-129.25
-90.05
-52.75
-17.30
-0.00
-
-125.90
-86.85
-49.70
-14.40
-0.00
-
-122.55
-83.65
-46.65
-11.50
-0.00
-
-119.20
-80.45
-43.65
-8.65
-0.00
-
-115.85
-77.30
-40.60
-5.75
-0.00
-
-112.50
-74.10
-37.60
-2.90
-0.00
-
-Età all’inizio
-dell’ottenimento
-della rendita
-
-Mese
-60
-61
-62
-63
-64
-
-Spiegazione:
-Gli importi che figurano nelle tabelle 1 e 2 corrispondono alla riduzione della rendita
-per 1000 franchi di rendita transitoria ottenuta secondo il diritto previgente e finanziata per metà dal beneficiario.
-Esempio:
-La rendita transitoria ammonta a 26 520 franchi all’anno (fr. 2210.– al mese). È
-richiesta a contare dal 60° anno di età.
-Calcolo:
-Fattore secondo le tabelle 1 o 2 × (RT al mese/1000) = riduzione a vita della rendita
-mensile di vecchiaia.
-a.
-
-Età AVS 65:
-196.40 x 2.21 = fr. 434.05
-
-b.
-
-Età AVS 64:
-149.30 x 2.21 = fr. 329.95
-
-68
-
-172.220.141.1
-
-Cassa di previdenza della Conf. R di previdenza
-
-II. Riduzione a vita della rendita mensile di vecchiaia insorta tra il
-1° luglio 2008 e il 30 giugno 2012 a partire dal raggiungimento
-dell’età AVS a causa dell’ottenimento di una rendita transitoria
-(art. 108b cpv. 1)
-Tabella 1: età AVS 65
-
-Età all’inizio
-dell’ottenimento
-della rendita
-
-Mese
-60
-61
-62
-63
-64
-65
-
-0
-
-1
-
-2
-
-3
-
-4
-
-5
-
-368.20
-287.90
-210.85
-137.30
-67.00
-0.00
-
-361.50
-281.50
-204.70
-131.45
-61.40
-0.00
-
-354.80
-275.05
-198.60
-125.60
-55.85
-0.00
-
-348.15
-268.65
-192.45
-119.75
-50.25
-0.00
-
-341.45
-262.20
-186.35
-113.85
-44.65
-0.00
-
-334.75
-255.80
-180.20
-108.00
-39.10
-0.00
-
-Età all’inizio
-dell’ottenimento
-della rendita
-
-Mese
-60
-61
-62
-63
-64
-65
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-328.05
-249.40
-174.10
-102.15
-33.50
-0.00
-
-321.35
-242.95
-167.95
-96.30
-27.90
-0.00
-
-314.65
-236.55
-161.80
-90.45
-22.35
-0.00
-
-308.00
-230.10
-155.70
-84.60
-16.75
-0.00
-
-301.30
-223.70
-149.55
-78.70
-11.15
-0.00
-
-294.60
-217.25
-143.45
-72.85
-5.60
-0.00
-
-Tabella 2: età AVS 64
-
-Età all’inizio
-dell’ottenimento
-della rendita
-
-Mese
-60
-61
-62
-63
-64
-
-0
-
-1
-
-2
-
-3
-
-4
-
-5
-
-280.30
-205.50
-133.85
-65.40
-0.00
-
-274.05
-199.55
-128.15
-59.95
-0.00
-
-267.85
-193.55
-122.45
-54.50
-0.00
-
-261.60
-187.60
-116.75
-49.05
-0.00
-
-255.35
-181.60
-111.05
-43.60
-0.00
-
-249.15
-175.65
-105.35
-38.15
-0.00
-
-69
-
-172.220.141.1
-
-Personale federale
-
-Età all’inizio
-dell’ottenimento
-della rendita
-
-Mese
-60
-61
-62
-63
-64
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-242.90
-169.70
-99.65
-32.70
-0.00
-
-236.65
-163.70
-93.90
-27.25
-0.00
-
-230.45
-157.75
-88.20
-21.80
-0.00
-
-224.20
-151.75
-82.50
-16.35
-0.00
-
-217.95
-145.80
-76.80
-10.90
-0.00
-
-211.75
-139.80
-71.10
-5.45
-0.00
-
-Spiegazione:
-1. Gli importi che figurano nelle tabelle 1 e 2 corrispondono alla riduzione della
-rendita per fr. 1000.– di rendita transitoria ottenuta, se la persona beneficiaria della
-rendita transitoria la finanzia personalmente per intero.
-2. Se è prevista una partecipazione del datore di lavoro al finanziamento conformemente alle disposizioni dell’OPers, gli importi nelle tabelle 1 e 2 devono essere
-ponderati in funzione della quota percentuale dell’assicurato al finanziamento
-Esempio 1:
-La rendita transitoria ammonta a fr. 26 520.– all’anno (fr. 2210.– al mese). È richiesta a contare dal 60° anno di età. Il datore di lavoro finanzia il 50 per cento dei costi.
-Calcolo:
-Importo secondo le tabelle 1 o 2 × quota del datore di lavoro × (RT al mese/1000)
-= riduzione a vita della rendita mensile di vecchiaia.
-a.
-
-età AVS 65:
-368.20 × 0.5 × 2.21 = fr. 406.85
-
-b.
-
-età AVS 64:
-280.30 × 0.5 × 2.21 = fr. 309.75
-
-70
-
-172.220.141.1
-
-Cassa di previdenza della Conf. R di previdenza
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
 
 Allegato 6a148
-(art. 3a e 36a cpv. 1 e 2 lett. abis)
+(art. 3a, 36 cpv. 2 lett. a e 36a cpv. 1 e 2 lett. abis)
 
 Piani previdenziali per le persone appartenenti a particolari
 categorie di personale
@@ -6253,12 +6653,10 @@ b.
 148
 
 Graduazione
-delle età
-(classe di contributo)
-
 Contributo
+delle età
 di risparmio
-dell’impiegato
+(classe di contributo) dell’impiegato
 (%)
 
 Contributo
@@ -6273,90 +6671,89 @@ vecchiaia
 
 Contributo
 supplementare di
-risparmio del datore di
-lavoro (%)
+risparmio del
+datore di lavoro
+(%)
 
 22–34
 35–44
 45–54
 55–65
 
-5,85
-7,00
+6,90
 9,00
-12,00
+14,30
+18,75
+
+12,75
+16,25
+23,70
+31,25
+
+6,00
+6,00
+6,00
+6,00
 
 5,85
-7,90
-12,75
-16,70
-
-11,70
-14,90
-21,75
-28,70
-
-6,00
-6,00
-6,00
-6,00
+7,25
+9,40
+12,50
 
 piano per i quadri 1, per gli impiegati delle classi di stipendio 24–29:
 Graduazione
+Contributo
 delle età
-(classe di contributo)
+di risparmio
+(classe di contributo) dell’impiegato
+(%)
 
 Contributo
-di risparmio
-dell’impiegato
+di risparmio del
+datore di lavoro
+(%)
+
+Totale degli
+accrediti di
+vecchiaia
+(%)
+
+Contributo
+supplementare di
+risparmio del
+datore di lavoro
 (%)
 
 22–34
 35–44
 
-5,85
-7,00
+6,80
+9,00
 
-Contributo
-di risparmio del
-datore di lavoro
-(%)
-
-5,85
-7,90
-
-Totale degli
-accrediti di
-vecchiaia
-(%)
-
-Contributo
-supplementare di
-risparmio del datore di
-lavoro (%)
-
-11,70
-14,90
+12,75
+16,25
 
 6,00
 6,00
+
+5,95
+7,25
 
 Introdotto dal n. II cpv. 1 della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il
-14 giu. 2013 ed in vigore dal 1° lug. 2013 (RU 2013 1783).
+14 giu. 2013 (RU 2013 1783). Nuovo testo giusta il n. II della Dec. dell’OPC del 15 ott.
+2013, approvata dal CF il 20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2947).
 
-71
+73
 
 172.220.141.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Graduazione
-delle età
-(classe di contributo)
-
 Contributo
+delle età
 di risparmio
-dell’impiegato
+(classe di contributo) dell’impiegato
 (%)
 
 Contributo
@@ -6371,23 +6768,24 @@ vecchiaia
 
 Contributo
 supplementare di
-risparmio del datore di
-lavoro (%)
+risparmio del
+datore di lavoro
+(%)
 
 45–54
 55–65
 
-9,25
-12,25
+16,90
+21,30
 
-15,15
-19,05
-
-24,40
-31,30
+26,60
+34,10
 
 6,00
 6,00
+
+9,70
+12,80
 
 2 Ai piani previdenziali del Corpo delle guardie di confine si applicano i seguenti
 
@@ -6398,12 +6796,10 @@ b.
 
 piano standard, per gli impiegati fino alla classe di stipendio 23 compresa:
 Graduazione
-delle età
-(classe di contributo)
-
 Contributo
+delle età
 di risparmio
-dell’impiegato
+(classe di contributo) dell’impiegato
 (%)
 
 Contributo
@@ -6418,42 +6814,41 @@ vecchiaia
 
 Contributo
 supplementare di
-risparmio del datore di
-lavoro (%)
+risparmio del
+datore di lavoro
+(%)
 
 22–34
 35–44
 45–54
 55–65
 
-5,85
-7,00
+6,90
 9,00
-12,00
+14,30
+18,75
+
+12,75
+16,25
+23,70
+31,25
+
+2,80
+2,80
+2,80
+2,80
 
 5,85
-7,90
-12,75
-16,70
-
-11,70
-14,90
-21,75
-28,70
-
-2,80
-2,80
-2,80
-2,80
+7,25
+9,40
+12,50
 
 piano per i quadri 1, per gli impiegati delle classi di stipendio 24–29:
 Graduazione
-delle età
-(classe di contributo)
-
 Contributo
+delle età
 di risparmio
-dell’impiegato
+(classe di contributo) dell’impiegato
 (%)
 
 Contributo
@@ -6468,46 +6863,47 @@ vecchiaia
 
 Contributo
 supplementare di
-risparmio del datore di
-lavoro (%)
+risparmio del
+datore di lavoro
+(%)
 
 22–34
 35–44
 45–54
 55–65
 
-5,85
-7,00
-9,25
-12,25
+6,80
+9,00
+16,90
+21,30
 
-5,85
-7,90
-15,15
-19,05
-
-11,70
-14,90
-24,40
-31,30
+12,75
+16,25
+26,60
+34,10
 
 2,80
 2,80
 2,80
 2,80
+
+5,95
+7,25
+9,70
+12,80
 
 3 Ai piani previdenziali degli impiegati del DFAE soggetti all’obbligo del trasferimento e del personale della DSC soggetto a rotazione si applicano i seguenti contributi di risparmio:
 
 a.
 
+74
+
 piano standard, per gli impiegati fino alla classe di stipendio 23 compresa:
 Graduazione
-delle età
-(classe di contributo)
-
 Contributo
+delle età
 di risparmio
-dell’impiegato
+(classe di contributo) dell’impiegato
 (%)
 
 Contributo
@@ -6522,52 +6918,44 @@ vecchiaia
 
 Contributo
 supplementare di
-risparmio del datore di
-lavoro (%)
+risparmio del
+datore di lavoro
+(%)
 
 22–34
 35–44
 45–54
-55–65
 
-5,85
-7,00
+6,90
 9,00
-12,00
+14,30
+
+12,75
+16,25
+23,70
+
+10,00
+10,00
+10,00
 
 5,85
-7,90
-12,75
-16,70
-
-11,70
-14,90
-21,75
-28,70
-
-10,00
-10,00
-10,00
-10,00
-
-72
+7,25
+9,40
 
 172.220.141.1
 
-Cassa di previdenza della Conf. R di previdenza
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
 
 b.
 
 c.
 
-piano per i quadri 1, per gli impiegati delle classi di stipendio 24–29:
 Graduazione
-delle età
-(classe di contributo)
-
 Contributo
+delle età
 di risparmio
-dell’impiegato
+(classe di contributo) dell’impiegato
 (%)
 
 Contributo
@@ -6582,42 +6970,75 @@ vecchiaia
 
 Contributo
 supplementare di
-risparmio del datore di
-lavoro (%)
+risparmio del
+datore di lavoro
+(%)
+
+55–65
+
+18,75
+
+31,25
+
+10,00
+
+12,50
+
+piano per i quadri 1, per gli impiegati delle classi di stipendio 24–29:
+Graduazione
+Contributo
+delle età
+di risparmio
+(classe di contributo) dell’impiegato
+(%)
+
+Contributo
+di risparmio del
+datore di lavoro
+(%)
+
+Totale degli
+accrediti di
+vecchiaia
+(%)
+
+Contributo
+supplementare di
+risparmio del
+datore di lavoro
+(%)
 
 22–34
 35–44
 45–54
 55–65
 
-5,85
-7,00
-9,25
-12,25
+6,80
+9,00
+16,90
+21,30
 
-5,85
-7,90
-15,15
-19,05
-
-11,70
-14,90
-24,40
-31,30
+12,75
+16,25
+26,60
+34,10
 
 10,00
 10,00
 10,00
 10,00
+
+5,95
+7,25
+9,70
+12,80
 
 piano per i quadri 2, per gli impiegati a partire dalla classe di stipendio 30:
 Graduazione
-delle età
-(classe di contributo)
-
 Contributo
+delle età
 di risparmio
-dell’impiegato
+(classe di contributo) dell’impiegato
 (%)
 
 Contributo
@@ -6632,40 +7053,41 @@ vecchiaia
 
 Contributo
 supplementare di
-risparmio del datore di
-lavoro (%)
+risparmio del
+datore di lavoro
+(%)
 
 22–34
 35–44
 45–54
 55–65
 
-7,15
-8,25
-9,75
-12,75
+8,20
+10,50
+19,25
+23,70
 
-7,15
-9,25
-17,35
-21,25
-
-14,30
-17,50
-27,10
-34,00
+15,60
+19,05
+29,50
+37,05
 
 10,00
 10,00
 10,00
 10,00
 
-4
+7,40
+8,55
+10.25
+13,35
 
-Gli accrediti di vecchiaia sono conteggiati nell’avere di vecchiaia (art. 36). I contributi supplementari di risparmio del datore di lavoro sono conteggiati nell’avere di
+4 Gli accrediti di vecchiaia sono conteggiati nell’avere di vecchiaia (art. 36). I con-
+
+tributi supplementari di risparmio del datore di lavoro sono conteggiati nell’avere di
 risparmio speciale (art. 36a).
-II. Contributo volontario di risparmio
 
+II. Contributo volontario di risparmio
 1 La persona assicurata può versare contributi volontari di risparmio a titolo di
 
 complemento ai contributi di risparmio di cui alla cifra I.
@@ -6681,6 +7103,14 @@ la persona assicurata può optare tra i seguenti contributi volontari di risparm
 a.
 
 nel piano standard o nel piano per i quadri 1 a seconda delle classi di età:
+75
+
+172.220.141.1
+
+b.
+
+Consiglio federale e Amministrazione federale
+
 Graduazione delle età
 (classe di contributo)
 
@@ -6700,13 +7130,6 @@ Variante 2
 1,0
 2,0
 
-73
-
-172.220.141.1
-b.
-
-Personale federale
-
 nel piano per i quadri 2 tra un contributo volontario di risparmio dell’uno o
 del due per cento.
 
@@ -6716,201 +7139,46 @@ III. Riscatto
 professione è possibile effettuare un riscatto entro i limiti stabiliti della LPP fino al
 compimento del 60° anno di età secondo la seguente tabella:
 Standard
-Età
 
 Quadri_1
 
-AV max.
+Età
+
+AV max,
 (in % del
 GA)
 
-ARS max.
+ARS max,
 (in % del
-GA) CSDL
+GA)
+CSDL
 
-ARS max.
+ARS max,
 (in % del
 GA) + 2%
 
-ARS max.
+ARS max,
 (in % del
 GA) + 4%
 
 Età
 
-AV max.
+AV max,
 (in % del
 GA)
 
-ARS max. ARS max. ARS max.
+ARS max,
 (in % del
-(in % del (in % del
-GA) CSDL GA) + 2% GA) + 4%
+GA)
+CDSL
 
-22
-0,00%
-23 11,70%
-24 23,63%
-25 35,80%
-26 48,20%
-27 59,41%
-28 70,63%
-29 78,53%
-30 89,38%
-31 99,47%
-32 109,24%
-33 119,60%
-34 128,30%
-35 138,48%
-36 148,71%
-37 161,14%
-38 175,17%
-39 188,64%
-40 204,44%
-41 219,36%
-42 235,67%
-43 249,66%
-44 267,88%
-45 288,06%
-46 315,49%
-47 340,51%
-48 367,15%
-49 395,64%
-50 425,18%
-51 455,31%
-52 486,03%
-53 517,36%
-54 549,30%
-55 581,88%
-56 622,04%
-57 663,00%
-58 704,76%
-59 747,35%
-60 790,78%
-61 835,06%
+ARS max,
+(in % del
+GA) + 2%
 
-0,00%
-0,00%
-0,00%
-0,00%
-6,00%
-11,94%
-17,84%
-22,88%
-28,64%
-34,12%
-39,46%
-44,98%
-49,84%
-55,26%
-59,39%
-64,40%
-70,06%
-75,49%
-81,85%
-87,86%
-94,42%
-100,05%
-107,39%
-115,50%
-123,77%
-131,06%
-138,94%
-147,49%
-156,40%
-165,48%
-174,74%
-184,18%
-193,82%
-203,63%
-213,65%
-223,85%
-234,27%
-244,88%
-255,70%
-266,74%
-
-0,00%
-2,00%
-4,04%
-6,12%
-14,24%
-22,10%
-29,91%
-36,31%
-43,91%
-51,12%
-58,13%
-65,42%
-71,77%
-78,93%
-84,26%
-90,86%
-98,37%
-105,57%
-114,08%
-122,09%
-130,87%
-138,36%
-148,21%
-159,13%
-170,26%
-180,03%
-190,61%
-202,11%
-214,10%
-226,31%
-238,78%
-251,48%
-264,44%
-277,64%
-291,12%
-304,85%
-318,86%
-333,14%
-347,70%
-362,56%
-
-0,00%
-4,00%
-8,08%
-12,23%
-22,48%
-32,25%
-41,99%
-49,73%
-59,19%
-68,13%
-76,80%
-85,87%
-93,70%
-102,60%
-109,14%
-117,32%
-126,69%
-135,66%
-146,31%
-156,33%
-167,32%
-176,68%
-189,03%
-202,75%
-216,75%
-229,00%
-242,28%
-256,73%
-271,79%
-287,15%
-302,81%
-318,77%
-335,06%
-351,65%
-368,59%
-385,85%
-403,45%
-421,40%
-439,70%
-458,37%
+ARS max,
+(in % del
+GA) + 4%
 
 22
 23
@@ -6947,124 +7215,448 @@ GA) CSDL GA) + 2% GA) + 4%
 54
 55
 56
+
+0,00
+12,75
+25,75
+39,01
+52,53
+64,75
+76,97
+85,58
+97,40
+108,40
+119,04
+131,05
+142,19
+154,51
+167,77
+182,84
+199,28
+215,31
+233,39
+250,79
+269,45
+286,18
+306,68
+328,97
+359,15
+387,37
+417,12
+448,61
+481,15
+514,33
+548,16
+582,66
+617,84
+653,72
+697,85
+
+0,00
+0,00
+0,00
+0,00
+6,00
+11,94
+17,84
+22,88
+28,63
+34,12
+39,46
+45,21
+50,65
+56,50
+61,41
+66,97
+73,05
+78,96
+85,64
+92,06
+98,94
+105,12
+112,68
+120,90
+129,28
+136,91
+145,05
+153,75
+162,78
+171,99
+181,38
+190,95
+200,72
+210,67
+220,82
+
+0,00
+2,00
+4,04
+6,12
+14,24
+22,10
+29,92
+36,31
+43,91
+51,12
+58,13
+65,77
+72,96
+80,74
+87,18
+94,56
+102,66
+110,55
+119,49
+128,07
+137,31
+145,55
+155,71
+166,78
+178,07
+188,31
+199,25
+210,97
+223,12
+235,52
+248,16
+261,05
+274,20
+287,60
+301,26
+
+0,00
+4,00
+8,08
+12,24
+22,48
+32,25
+41,99
+49,73
+59,19
+68,13
+76,80
+86,32
+95,26
+104,98
+112,95
+122,15
+132,28
+142,13
+153,34
+164,09
+175,67
+185,99
+198,74
+212,66
+226,85
+239,70
+253,45
+268,18
+283,46
+299,05
+314,94
+331,15
+347,67
+364,52
+381,71
+
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+
+0,00
+12,75
+25,75
+39,01
+52,53
+64,75
+76,97
+85,58
+97,40
+108,40
+119,04
+131,05
+142,19
+154,51
+167,77
+182,84
+199,28
+215,31
+233,39
+250,79
+269,45
+286,18
+306,68
+328,97
+362,05
+393,21
+425,95
+460,50
+496,17
+532,55
+569,64
+607,47
+646,04
+685,37
+732,97
+
+0,00
+0,00
+0,00
+0,00
+6,00
+11,94
+17,84
+22,88
+28,63
+34,12
+39,46
+45,21
+50,65
+56,50
+61,41
+66,97
+73,05
+78,96
+85,64
+92,06
+98,94
+105,12
+112,68
+120,90
+129,28
+136,91
+145,05
+153,75
+162,78
+171,99
+181,38
+190,95
+200,72
+210,67
+220,82
+
+0,00
+2,00
+4,04
+6,12
+14,24
+22,10
+29,92
+36,31
+43,91
+51,12
+58,13
+65,77
+72,96
+80,74
+87,18
+94,56
+102,66
+110,55
+119,49
+128,07
+137,31
+145,55
+155,71
+166,78
+178,07
+188,31
+199,25
+210,97
+223,12
+235,52
+248,16
+261,05
+274,20
+287,60
+301,26
+
+0,00
+4,00
+8,08
+12,24
+22,48
+32,25
+41,99
+49,73
+59,19
+68,13
+76,80
+86,32
+95,26
+104,98
+112,95
+122,15
+132,28
+142,13
+153,34
+164,09
+175,67
+185,99
+198,74
+212,66
+226,85
+239,70
+253,45
+268,18
+283,46
+299,05
+314,94
+331,15
+347,67
+364,52
+381,71
+
+76
+
+172.220.141.1
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
+
+Standard
+
+Quadri_1
+
+Età
+
+AV max,
+(in % del
+GA)
+
+ARS max,
+(in % del
+GA)
+CSDL
+
+ARS max,
+(in % del
+GA) + 2%
+
+ARS max,
+(in % del
+GA) + 4%
+
+Età
+
+AV max,
+(in % del
+GA)
+
+ARS max,
+(in % del
+GA)
+CDSL
+
+ARS max,
+(in % del
+GA) + 2%
+
+ARS max,
+(in % del
+GA) + 4%
+
 57
 58
 59
 60
 61
 
-0,00%
-11,70%
-23,63%
-35,80%
-48,20%
-59,41%
-70,63%
-77,50%
-87,45%
-96,35%
-104,86%
-114,98%
-124,07%
-134,51%
-145,24%
-157,98%
-172,22%
-185,94%
-201,85%
-216,95%
-233,37%
-247,61%
-265,87%
-286,01%
-316,04%
-343,85%
-373,26%
-404,54%
-436,91%
-469,92%
-503,58%
-537,90%
-572,90%
-608,59%
-651,88%
-696,02%
-741,04%
-786,94%
-833,75%
-881,47%
+742,85
+788,74
+835,53
+883,24
+931,90
 
-0,00% 0,00%
-0,00%
-0,00% 2,00%
-4,00%
-0,00% 4,04%
-8,08%
-0,00% 6,12% 12,23%
-6,00% 14,24% 22,48%
-11,94% 22,10% 32,25%
-17,84% 29,91% 41,99%
-22,63% 35,88% 49,12%
-28,10% 43,05% 58,00%
-33,21% 49,68% 66,15%
-38,11% 56,03% 73,96%
-43,53% 63,19% 82,84%
-48,54% 69,75% 90,96%
-54,06% 77,05% 100,05%
-58,37% 82,65% 106,93%
-63,51% 89,43% 115,35%
-69,24% 97,05% 124,86%
-74,77% 104,39% 134,00%
-81,18% 112,96% 144,74%
-87,26% 121,07% 154,89%
-93,87% 129,92% 165,96%
-99,60% 137,55% 175,49%
-106,96% 147,42% 187,88%
-115,06% 158,32% 201,58%
-123,33% 169,45% 215,56%
-130,66% 179,27% 227,88%
-138,57% 189,89% 241,20%
-147,11% 201,38% 255,64%
-156,01% 213,34% 270,68%
-165,09% 225,55% 286,01%
-174,34% 237,99% 301,64%
-183,78% 250,68% 317,59%
-193,40% 263,62% 333,85%
-203,21% 276,82% 350,43%
-213,21% 290,27% 367,33%
-223,42% 304,00% 384,58%
-233,82% 317,98% 402,15%
-244,42% 332,25% 420,07%
-255,24% 346,79% 438,35%
-266,27% 361,63% 456,99%
+231,17
+241,73
+252,49
+263,47
+274,66
 
-74
+315,20
+329,41
+343,90
+358,68
+373,75
 
-172.220.141.1
+399,23
+417,09
+435,31
+453,89
+472,83
 
-Cassa di previdenza della Conf. R di previdenza
+57
+58
+59
+60
+61
+
+781,52
+831,02
+881,49
+932,96
+985,44
+
+231,17
+241,73
+252,49
+263,47
+274,66
+
+315,20
+329,41
+343,90
+358,68
+373,75
+
+399,23
+417,09
+435,31
+453,89
+472,83
 
 Esempio:
 Età
 
 Avere di vecchiaia
 
-Guadagno
-assicurato
-
-50
-
-Fr. 350 000.00
-
-Fr. 100 000.00
-
-AV max.
-
-425,18%
+Guadagno assicurato AV max.
 
 ARS max.*
-
-156,40%*
 
 ARS max.**
 (+2%)
@@ -7072,8 +7664,19 @@ ARS max.**
 ARS max.**
 (+4%)
 
-214,10%** 271,79%*
-*
+50
+
+Fr. 350 000.00
+
+Fr. 100 000.00
+
+162,78%*
+
+223,12%**
+
+283.46%**
+
+481,15%
 
 AV max. =
 * ARS max. =
@@ -7083,8 +7686,7 @@ avere supplementare massimo di risparmio speciale ai sensi dell’articolo 36a
 capoverso 1, in seguito al versamento dei contributi supplementari di risparmio del datore di lavoro, rispetto all’importo massimo dell’avere di vecchiaia
 ** ARS max. = avere supplementare massimo di risparmio speciale in seguito al versamento
 dei contributi supplementari di risparmio del datore di lavoro nonché dei
-contributi volontari di risparmio del 2% o del 4%, rispetto all’importo
-massimo dell’avere di vecchiaia
+contributi volontari di risparmio del 2% o del 4%, rispetto all’importo massimo dell’avere di vecchiaia
 
 AV max. piano standard all’età di 50 anni:
 Avere di vecchiaia accumulato all’età di 50 anni:
@@ -7092,53 +7694,51 @@ Differenza:
 Riscatto massimo all’età di 50 anni, standard:
 AV max. piano standard all’età di 50 anni:
 ARS max. piano standard all’età di 50 anni:
-
 Avere di vecchiaia accumulato all’età di 50 anni:
 Differenza:
 Riscatto massimo all’età di 50 anni, standard (ARS):
 
-Fr. 425 180.00
-(Fr. 100 000.00 × 425,18%)
-– Fr.
-350 000.00
-Fr. 75 180.00
-Fr. 75 180.00
-Fr. 425 180.00
-Fr.
-156 400.00
-(Fr. 100 000.00 × 156,40%)
+Fr. 481 150.00
+(Fr. 100 000.00 × 481,15%)
 – Fr. 350 000.00
-Fr. 231 580.00
-Fr. 231 580.00
+Fr. 131 150.00
+Fr. 131 150.00
+Fr. 481 150.00
+Fr. 162 780.00
+(Fr. 100 000.00 × 162,78%)
+– Fr. 350 000.00
+Fr. 293 930.00
+Fr. 293 930.00
 
-Riscatto massimo nel piano standard se vengono versati contributi
-supplementari di risparmio del datore di lavoro, rispetto al riscatto
-massimo nel piano standard
-
-Fr. 156 400.00
-
-AV max. piano standard (senza contributi volontari di risparmio) all’età di 50 Fr. 425 180.00
+Riscatto massimo nel piano standard se vengono versati contributi supplementari di risparmio del datore di lavoro, rispetto al riscatto massimo
+nel piano standard
+AV max. piano standard (senza contributi volontari di risparmio) all’età di 50
 anni:
-ARS max. piano standard (+2%) all’età di 50 anni:
-Fr. 214 100.00
-(Fr. 100 000.00 × 214,10%)
-Avere di vecchiaia accumulato all’età di 50 anni:
-– Fr. 350 000.00
-Differenza:
-Fr. 289 280.00
-Riscatto massimo all’età di 50 anni, standard ARS (+2%):
-Fr. 289 280.00
-Riscatto massimo nel piano standard se vengono versati contributi
-supplementari di risparmio del datore di lavoro e contributi volontari
-di risparmio del 2% rispetto al riscatto massimo nel piano standard
 
-Fr. 214 100.00
+Fr. 162 780.00
+Fr. 481 150.00
 
-75
+77
 
 172.220.141.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
+
+ARS max. piano standard (+2%) all’età di 50 anni:
+Avere di vecchiaia accumulato all’età di 50 anni:
+Differenza:
+Riscatto massimo all’età di 50 anni, standard ARS (+2%):
+
+Fr. 223 120.00
+(Fr. 100 000.00 × 223,12%)
+– Fr. 350 000.00
+Fr. 354 270.00
+Fr. 354 270.00
+
+Riscatto massimo nel piano standard se vengono versati contributi supplementari di risparmio del datore di lavoro e contributi volontari di
+risparmio del 2% rispetto al riscatto massimo nel piano standard
+
+Fr. 223 120.00
 
 2 Durante l’assicurazione in uno dei piani di previdenza dei membri del Corpo delle
 
@@ -7150,361 +7750,41 @@ Quadri_1
 
 Età
 
-AV max.
+AV max,
 (in % del
 GA)
 
-ARS max.
+ARS max,
 (in % del
-GA) CSDL
+GA)
+CSDL
 
-ARS max.
+ARS max,
 (in % del
 GA) + 2%
 
-max. SGH Età
-(in % des
-vV) + 4%
+ARS max,
+(in % del
+GA) + 4%
 
-AV max.
+Età
+
+AV max,
 (in % del
 GA)
 
-ARS max.
+ARS max,
 (in % del
-GA) CSDL
+GA)
+CSDL
 
-ARS max. max. SGH
-(in % del (in % des
-GA) + 2% vV) + 4%
+ARS max,
+(in % del
+GA) + 2%
 
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-
-0,00%
-11,70%
-23,63%
-35,80%
-48,20%
-58,73%
-68,04%
-77,32%
-88,84%
-100,45%
-111,99%
-123,84%
-133,38%
-145,47%
-160,93%
-177,36%
-195,46%
-213,28%
-232,26%
-250,67%
-270,47%
-290,70%
-311,33%
-332,01%
-360,29%
-389,14%
-418,56%
-448,24%
-478,64%
-509,72%
-541,48%
-573,90%
-606,96%
-640,67%
-681,99%
-724,13%
-767,10%
-810,92%
-855,60%
-901,15%
-
-0,00%
-2,80%
-5,66%
-8,56%
-11,54%
-14,05%
-16,28%
-18,51%
-21,26%
-24,04%
-26,81%
-29,64%
-31,92%
-34,81%
-37,75%
-40,91%
-44,44%
-47,91%
-51,62%
-55,20%
-59,09%
-63,05%
-67,09%
-71,13%
-75,34%
-79,62%
-83,99%
-88,39%
-92,88%
-97,50%
-102,21%
-107,03%
-111,94%
-116,94%
-122,05%
-127,25%
-132,56%
-137,97%
-143,48%
-149,12%
-
-0,00%
-4,80%
-9,70%
-14,68%
-19,78%
-24,09%
-27,91%
-31,72%
-36,45%
-41,21%
-45,95%
-50,81%
-54,72%
-59,68%
-64,72%
-70,13%
-76,19%
-82,13%
-88,49%
-94,64%
-101,29%
-108,08%
-115,01%
-121,94%
-129,15%
-136,49%
-143,98%
-151,52%
-159,23%
-167,14%
-175,22%
-183,48%
-191,89%
-200,47%
-209,22%
-218,15%
-227,24%
-236,52%
-245,97%
-255,63%
-
-0,00%
-6,80%
-13,73%
-20,80%
-28,02%
-34,13%
-39,54%
-44,94%
-51,63%
-58,38%
-65,09%
-71,98%
-77,52%
-84,54%
-91,68%
-99,35%
-107,94%
-116,35%
-125,37%
-134,07%
-143,49%
-153,12%
-162,93%
-172,76%
-182,96%
-193,37%
-203,97%
-214,65%
-225,58%
-236,78%
-248,23%
-259,92%
-271,84%
-284,00%
-296,40%
-309,04%
-321,93%
-335,06%
-348,47%
-362,14%
-
-0,00%
-11,70%
-23,63%
-35,80%
-48,20%
-58,73%
-68,04%
-77,32%
-88,84%
-100,45%
-111,99%
-123,84%
-133,38%
-145,47%
-160,93%
-177,36%
-195,46%
-213,28%
-232,26%
-250,67%
-270,47%
-290,70%
-311,33%
-332,01%
-362,94%
-394,49%
-426,67%
-459,16%
-492,41%
-526,41%
-561,15%
-596,61%
-632,76%
-669,63%
-714,13%
-759,50%
-805,76%
-852,94%
-901,05%
-950,10%
-
-0,00%
-2,80%
-5,66%
-8,56%
-11,54%
-14,05%
-16,28%
-18,51%
-21,26%
-24,04%
-26,81%
-29,64%
-31,92%
-34,81%
-37,75%
-40,91%
-44,44%
-47,91%
-51,62%
-55,20%
-59,09%
-63,05%
-67,09%
-71,13%
-75,34%
-79,62%
-83,99%
-88,38%
-92,88%
-97,50%
-102,21%
-107,02%
-111,94%
-116,94%
-122,04%
-127,25%
-132,56%
-137,97%
-143,49%
-149,12%
-
-0,00% 0,00%
-4,80% 6,80%
-9,70% 13,73%
-14,68% 20,80%
-19,78% 28,02%
-24,09% 34,13%
-27,91% 39,54%
-31,72% 44,94%
-36,45% 51,63%
-41,21% 58,38%
-45,95% 65,09%
-50,81% 71,98%
-54,72% 77,52%
-59,68% 84,54%
-64,72% 91,68%
-70,13% 99,35%
-76,19% 107,94%
-82,13% 116,35%
-88,49% 125,37%
-94,64% 134,07%
-101,29% 143,49%
-108,08% 153,12%
-115,01% 162,93%
-121,94% 172,76%
-129,15% 182,96%
-136,50% 193,37%
-143,98% 203,97%
-151,51% 214,64%
-159,23% 225,58%
-167,14% 236,78%
-175,22% 248,23%
-183,47% 259,92%
-191,89% 271,85%
-200,47% 284,00%
-209,22% 296,39%
-218,14% 309,03%
-227,24% 321,93%
-236,52% 335,07%
-245,98% 348,47%
-255,63% 362,14%
+ARS max,
+(in % del
+GA) + 4%
 
 22
 23
@@ -7540,40 +7820,442 @@ GA) + 2% vV) + 4%
 53
 54
 55
-56
-57
-58
-59
-60
-61
 
-76
+0,00
+12,75
+25,75
+39,01
+52,53
+64,00
+74,15
+84,26
+96,81
+109,46
+122,04
+134,95
+145,35
+158,52
+175,39
+193,31
+213,04
+232,48
+253,17
+273,25
+294,84
+316,90
+339,39
+361,94
+392,77
+424,21
+456,26
+488,61
+521,73
+555,61
+590,22
+625,55
+661,58
+698,31
+
+0,00
+2,80
+5,66
+8,57
+11,54
+14,05
+16,28
+18,50
+21,26
+24,04
+26,80
+29,64
+31,92
+34,81
+37,75
+40,91
+44,44
+47,91
+51,62
+55,20
+59,08
+63,05
+67,09
+71,14
+75,34
+79,62
+83,99
+88,38
+92,89
+97,50
+102,21
+107,03
+111,94
+116,94
+
+0,00
+4,80
+9,69
+14,69
+19,77
+24,09
+27,91
+31,72
+36,45
+41,21
+45,95
+50,81
+54,72
+59,68
+64,71
+70,13
+76,19
+82,13
+88,50
+94,64
+101,29
+108,08
+115,01
+121,95
+129,15
+136,49
+143,98
+151,51
+159,23
+167,14
+175,22
+183,47
+191,89
+200,47
+
+0,00
+6,80
+13,73
+20,80
+28,01
+34,13
+39,54
+44,94
+51,63
+58,38
+65,09
+71,98
+77,52
+84,55
+91,67
+99,35
+107,94
+116,35
+125,37
+134,07
+143,49
+153,12
+162,93
+172,76
+182,96
+193,36
+203,97
+214,64
+225,58
+236,78
+248,23
+259,92
+271,84
+284,00
+
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+
+0,00
+12,75
+25,75
+39,01
+52,53
+64,00
+74,15
+84,26
+96,81
+109,46
+122,04
+134,95
+145,35
+158,52
+175,39
+193,31
+213,04
+232,48
+253,17
+273,25
+294,84
+316,90
+339,39
+361,94
+395,67
+430,06
+465,14
+500,56
+536,81
+573,87
+611,75
+650,40
+689,82
+730,01
+
+0,00
+2,80
+5,66
+8,57
+11,54
+14,05
+16,28
+18,50
+21,26
+24,04
+26,80
+29,64
+31,92
+34,81
+37,75
+40,91
+44,44
+47,91
+51,62
+55,20
+59,08
+63,05
+67,09
+71,14
+75,34
+79,62
+83,99
+88,38
+92,89
+97,50
+102,21
+107,03
+111,94
+116,94
+
+0,00
+4,80
+9,69
+14,69
+19,77
+24,09
+27,91
+31,72
+36,45
+41,21
+45,95
+50,81
+54,72
+59,68
+64,71
+70,13
+76,19
+82,13
+88,50
+94,64
+101,29
+108,08
+115,01
+121,95
+129,15
+136,49
+143,98
+151,51
+159,23
+167,14
+175,22
+183,47
+191,89
+200,47
+
+0,00
+6,80
+13,73
+20,80
+28,01
+34,13
+39,54
+44,94
+51,63
+58,38
+65,09
+71,98
+77,52
+84,55
+91,67
+99,35
+107,94
+116,35
+125,37
+134,07
+143,49
+153,12
+162,93
+172,76
+182,96
+193,36
+203,97
+214,64
+225,58
+236,78
+248,23
+259,92
+271,84
+284,00
+
+78
 
 172.220.141.1
 
-Cassa di previdenza della Conf. R di previdenza
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
+
+Standard
+
+Quadri_1
+
+Età
+
+AV max,
+(in % del
+GA)
+
+ARS max,
+(in % del
+GA)
+CSDL
+
+ARS max,
+(in % del
+GA) + 2%
+
+ARS max,
+(in % del
+GA) + 4%
+
+56
+57
+58
+59
+60
+61
+
+743,32
+789,22
+836,02
+883,75
+932,41
+982,03
+
+122,05
+127,25
+132,56
+137,97
+143,49
+149,12
+
+209,22
+218,14
+227,24
+236,52
+245,98
+255,63
+
+296,40
+309,04
+321,92
+335,07
+348,47
+362,14
+
+Età
+
+AV max,
+(in % del
+GA)
+
+ARS max,
+(in % del
+GA)
+CSDL
+
+ARS max,
+(in % del
+GA) + 2%
+
+ARS max,
+(in % del
+GA) + 4%
+
+56 778,49
+57 827,93
+58 878,35
+59 929,75
+60 982,17
+61 1035,63
+
+122,05
+127,25
+132,56
+137,97
+143,49
+149,12
+
+209,22
+218,14
+227,24
+236,52
+245,98
+255,63
+
+296,40
+309,04
+321,92
+335,07
+348,47
+362,14
 
 Esempio:
 Età
 
 Avere di vecchiaia
 
-Guadagno
-assicurato
-
-50
-
-Fr. 350 000.00
-
-Fr. 100 000.00
-
-AV max.
-
-478,64%
+Guadagno assicurato AV max.
 
 ARS max.*
-
-92,88%*
 
 ARS max.**
 (+2%)
@@ -7581,8 +8263,19 @@ ARS max.**
 ARS max.**
 (+4%)
 
-159,23%** 225,58%*
-*
+50
+
+Fr. 350 000.00
+
+Fr. 100 000.00
+
+92,89%*
+
+159,23%**
+
+225,58%**
+
+521,73%
 
 AV max. =
 * ARS max. =
@@ -7592,8 +8285,7 @@ avere supplementare massimo di risparmio speciale ai sensi dell’articolo 36a
 capoverso 1, in seguito al versamento dei contributi supplementari di risparmio del datore di lavoro, rispetto all’importo massimo dell’avere di vecchiaia
 ** ARS max. = avere supplementare massimo di risparmio speciale in seguito al versamento
 dei contributi supplementari di risparmio del datore di lavoro nonché dei
-contributi volontari di risparmio del 2% o del 4%, rispetto all’importo
-massimo dell’avere di vecchiaia
+contributi volontari di risparmio del 2% o del 4%, rispetto all’importo massimo dell’avere di vecchiaia
 
 AV max. piano standard all’età di 50 anni:
 Avere di vecchiaia accumulato all’età di 50 anni:
@@ -7601,54 +8293,60 @@ Differenza:
 Riscatto massimo all’età di 50 anni, standard:
 AV max. piano standard all’età di 50 anni:
 ARS max. piano standard all’età di 50 anni:
-
 Avere di vecchiaia accumulato all’età di 50 anni:
 Differenza:
 Riscatto massimo all’età di 50 anni, standard (ARS):
 
-Fr. 478 640.00
-(Fr. 100 000.00 × 478,64%)
-– Fr.
-350 000.00
-Fr. 128 640.00
-Fr. 128 640.00
-Fr. 478 640.00
-Fr.
-92 880.00
-(Fr. 100 000.00 × 92,88%)
+Fr. 521 730.00
+(Fr. 100 000.00 × 521,73%)
 – Fr. 350 000.00
-Fr. 221 520.00
-Fr. 221 520.00
+Fr. 171 730.00
+Fr. 171 730.00
+Fr. 521 730.00
+Fr. 92 890.00
+(Fr. 100 000.00 × 92,89 %)
+– Fr. 350 000.00
+Fr. 264 620.00
+Fr. 264 620.00
 
 Riscatto massimo nel piano standard, se vengono versati contributi
 supplementari di risparmio del datore di lavoro, rispetto al riscatto
 massimo nel piano standard
+
+Fr. 92 890.00
+
 AV max. piano standard all’età di 50 anni:
+
+Fr. 521 730.00
+
+79
+
+172.220.141.1
+
+Consiglio federale e Amministrazione federale
+
 ARS max. piano standard (+2%) all’età di 50 anni:
 Avere di vecchiaia accumulato all’età di 50 anni:
 Differenza:
 Riscatto massimo all’età di 50 anni, standard ARS (+2%):
 
-Fr. 92 880.00
-
-Fr. 478 640.00
 Fr. 159 230.00
 (Fr. 100 000.00 × 159,23%)
 – Fr. 350 000.00
-Fr. 287 870.00
-Fr. 287 870.00
+Fr. 330 960.00
+Fr. 330 960.00
 
 Riscatto massimo nel piano standard, se vengono versati contributi
 supplementari di risparmio del datore di lavoro e contributi volontari di
-risparmio del +2%, rispetto al riscatto massimo nel piano standard
+risparmio del 2%, rispetto al riscatto massimo nel piano standard
+
+80
 
 Fr. 159 230.00
 
-77
-
 172.220.141.1
 
-Personale federale
+Impiegati e beneficiari di rendite della Cassa di previdenza della Confederazione. R
 
 3 Durante l’assicurazione in uno dei piani di previdenza degli impiegati del DFAE soggetti all’obbligo del trasferimento e del personale della DSC
 
@@ -7689,135 +8387,123 @@ GA)
 45
 46
 47
-48
 
-0,00%
-11,70%
-22,96%
-33,81%
-44,25%
-54,31%
-63,98%
-73,28%
-82,22%
-91,08%
-99,89%
-108,67%
-117,44%
-126,21%
-138,21%
-150,17%
-162,11%
-174,07%
-184,79%
-195,60%
-206,49%
-220,52%
-239,76%
-250,34%
-267,91%
-285.53%
-309,14%
+0,00
+12,75
+25,03
+36,84
+48,22
+59,18
+69,73
+79,86
+89,60
+99,26
+108,85
+118,42
+127,97
+137,54
+150,62
+163,67
+176,70
+189,74
+201,44
+213,22
+225,11
+240,41
+261,39
+272,92
+292,07
+311,27
 
-ARS max. ARS max.
+81
+
+ARS max. ARS max. ARS max. Età
 (in % del (in % del
-GA) CSDL GA) var. 1
-
-0,00%
-0,00%
-0,00%
-0,00%
-0,00%
-0,00%
-0,00%
-0,00%
-0,00%
-10,00%
-19,68%
-29,10%
-38,32%
-47,37%
-46,27%
-45,29%
-44,41%
-43,59%
-42,55%
-41,60%
-40,76%
-40,58%
-41,39%
-40,63%
-39,96%
-49.34%
-59,66%
-
-0,00%
-1,00%
-1,97%
-2,89%
-3,78%
-4,64%
-5,47%
-6,26%
-7,03%
-17,79%
-28,22%
-38,39%
-48,35%
-58,15%
-57,81%
-57,58%
-57,46%
-57,41%
-57,04%
-56,77%
-56,61%
-57,37%
-59,50%
-59,42%
-59,43%
-69.52%
-80,97%
-
-Quadri_2
-
-ARS max.
-(in % del
-GA) var. 2
-
-Età
-
-AV max.
 (in % del
 GA)
+GA) var. 1 GA) var. 2
+CSDL
 
-0,00%
-1,00%
-1,97%
-2,89%
-3,78%
-4,64%
-5,47%
-6,26%
-7,03%
-17,79%
-28,22%
-38,39%
-48,35%
-58,15%
-57,81%
-57,58%
-57,46%
-57,41%
-57,04%
-56,77%
-56,61%
-57,37%
-59,50%
-59,42%
-60,43%
-71.50%
-83,97%
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+10,00
+19,68
+29,11
+38,32
+47,37
+46,28
+45,29
+44,40
+43,59
+42,55
+41,61
+40,75
+40,58
+41,38
+40,63
+39,96
+49,34
+
+0,00
+1,00
+1,96
+2,89
+3,78
+4,64
+5,47
+6,26
+7,03
+17,78
+28,22
+38,39
+48,36
+58,15
+57,82
+57,59
+57,45
+57,41
+57,03
+56,77
+56,61
+57,37
+59,50
+59,42
+59,43
+69,52
+
+0,00
+1,00
+1,96
+2,89
+3,78
+4,64
+5,47
+6,26
+7,03
+17,78
+28,22
+38,39
+48,36
+58,15
+57,82
+57,59
+57,45
+57,41
+57,03
+56,77
+56,61
+57,37
+59,50
+59,42
+60,43
+71,50
 
 22
 23
@@ -7845,530 +8531,580 @@ GA)
 45
 46
 47
-48
-
-0,00%
-11,70%
-23,04%
-34,03%
-44,68%
-54,43%
-63,96%
-74,19%
-83,35%
-92,62%
-101,83%
-111,17%
-118,00%
-127,10%
-139,42%
-143,40%
-155,30%
-167,20%
-179,12%
-186,80%
-198,70%
-210,65%
-227,47%
-240,40%
-263,86%
-293.46%
-323,65%
-
-ARS max. ARS max.
-(in % del (in % del
-GA) CSDL GA) var. 1
-
-0,00%
-0,00%
-0,00%
-0,00%
-0,00%
-0,00%
-0,00%
-0,00%
-0,00%
-10,00%
-19,73%
-29,27%
-37,99%
-47,16%
-46,20%
-42,58%
-41,69%
-40,89%
-40,15%
-38,53%
-37,91%
-37,35%
-37,69%
-37,37%
-37,23%
-47.96%
-58,90%
-
-0,00%
-1,00%
-1,97%
-2,90%
-3,81%
-4,65%
-5,47%
-6,34%
-7,12%
-17,92%
-28,43%
-38,78%
-48,07%
-58,02%
-57,84%
-54,31%
-54,18%
-54,13%
-54,16%
-52,97%
-53,12%
-53,34%
-54,83%
-55,35%
-56,14%
-68.25%
-80,58%
-
-ARS max.
-(in % del
-GA) var. 2
-
-0,00%
-1,00%
-1,97%
-2,90%
-3,81%
-4,65%
-5,47%
-6,34%
-7,12%
-17,92%
-28,43%
-38,78%
-48,07%
-58,02%
-57,84%
-54,31%
-54,18%
-54,13%
-54,16%
-52,97%
-53,12%
-53,34%
-54,83%
-55,35%
-57,14%
-70.27%
-83,64%
-
-Età
-
-AV max. ARS max. ARS max. ARS max.
-(in % del (in % del (in % del (in % del
-GA)
-GA) CSDL GA) + 1% GA) + 2%
-
-22 0,00%
-23 14,30%
-24 28,16%
-25 41,59%
-26 54,60%
-27 66,53%
-28 78,18%
-29 90,68%
-30 101,87%
-31 113,20%
-32 124,46%
-33 135,19%
-34 145,91%
-35 156,64%
-36 170,61%
-37 184,55%
-38 198,48%
-39 212,44%
-40 226,44%
-41 240,49%
-42 247,19%
-43 259,01%
-44 278,54%
-45 290,26%
-46 311,79%
-47 338.27%
-48 359,64%
-
-0,00%
-0,00%
-0,00%
-0,00%
-0,00%
-0,00%
-0,00%
-0,00%
-0,00%
-10,00%
-19,73%
-29,16%
-38,39%
-47,46%
-46,38%
-45,41%
-44,54%
-43,75%
-43,02%
-42,37%
-40,46%
-39,54%
-39,84%
-39,02%
-38,27%
-48.20%
-57,37%
-
-0,00%
-1,00%
-1,97%
-2,91%
-3,82%
-4,65%
-5,47%
-6,34%
-7,13%
-17,92%
-28,43%
-38,61%
-48,59%
-58,41%
-58,09%
-57,87%
-57,76%
-57,73%
-57,78%
-57,90%
-56,29%
-56,01%
-57,44%
-57,25%
-57,15%
-68.04%
-77,88%
-
-0,00%
-2,00%
-3,94%
-5,81%
-7,64%
-9,30%
-10,93%
-12,68%
-14,25%
-25,83%
-37,13%
-48,07%
-58,80%
-69,37%
-69,79%
-70,33%
-70,99%
-71,72%
-72,53%
-73,43%
-72,13%
-72,48%
-75,04%
-75,48%
-76,04%
-87.89%
-98,39%
-
-78
-
-172.220.141.1
-
-Cassa di previdenza della Conf. R di previdenza
-
-Standard
-
-Quadri_1
 
 Quadri_2
 
-Età
+AV max.
+(in % del
+GA)
+
+0,00
+12,75
+25,11
+37,08
+48,68
+59,32
+69,70
+80,85
+90,83
+100,93
+110,97
+121,15
+128,59
+138,51
+151,94
+156,29
+169,28
+182,26
+195,25
+203,63
+216,61
+229,65
+247,99
+262,09
+287,67
+319,94
+
+ARS max. ARS max. ARS max. Età
+(in % del (in % del
+(in % del
+GA)
+GA) var. 1 GA) var. 2
+CSDL
+
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+10,00
+19,73
+29,27
+37,99
+47,16
+46,20
+42,58
+41,69
+40,88
+40,15
+38,53
+37,92
+37,35
+37,69
+37,37
+37,22
+47,96
+
+0,00
+1,00
+1,97
+2,91
+3,82
+4,65
+5,47
+6,34
+7,12
+17,92
+28,43
+38,78
+48,08
+58,02
+57,84
+54,31
+54,17
+54,13
+54,16
+52,98
+53,13
+53,34
+54,83
+55,35
+56,14
+68,24
+
+0,00
+1,00
+1,97
+2,91
+3,82
+4,65
+5,47
+6,34
+7,12
+17,92
+28,43
+38,78
+48,08
+58,02
+57,84
+54,31
+54,17
+54,13
+54,16
+52,98
+53,13
+53,34
+54,83
+55,35
+57,14
+70,26
+
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
 
 AV max.
 (in % del
 GA)
 
-ARS max. ARS max.
-(in % del (in % del
-GA) CSDL GA) var. 1
-
-ARS max.
-(in % del
-GA) var. 2
-
-Età
-
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-
-336,98%
-365,37%
-394,32%
-423,84%
-453,94%
-484,64%
-515,94%
-554,80%
-594,43%
-634,85%
-676,06%
-718,08%
-760,93%
-804,62%
-849,18%
-894,61%
-940,94%
-988,18%
-
-70,84%
-82,23%
-93,85%
-95,70%
-97,59%
-99,51%
-101,47%
-113,47%
-125,71%
-138,18%
-150,90%
-163,88%
-167,11%
-170,40%
-173,76%
-177,18%
-180,67%
-184,23%
-
-97,62%
-111,55%
-125,74%
-130,22%
-134,79%
-139,44%
-144,19%
-159,03%
-174,17%
-189,59%
-205,33%
-221,38%
-227,74%
-234,23%
-240,84%
-247,59%
-254,46%
-261,48%
-
-49 354,42%
-50 385,81%
-51 417,81%
-52 450,44%
-53 483,72%
-54 517,65%
-55 552,25%
-56 594,43%
-57 637,44%
-58 681,30%
-59 726,03%
-60 771,64%
-61 818,14%
-62 865,56%
-63 913,92%
-64 963,22%
-65 1013,50%
-66 1064,77%
-
-79
-
-93,57%
-106,41%
-119,50%
-122,86%
-126,28%
-129,76%
-133,32%
-146,95%
-160,85%
-175,01%
-189,46%
-204,20%
-209,22%
-214,35%
-219,56%
-224,89%
-230,32%
-235,86%
-
-AV max.
-(in % del
-GA)
+0,00
+15,60
+30,72
+45,37
+59,57
+72,57
+85,29
+98,92
+111,13
+123,49
+135,77
+147,48
+159,17
+170,88
+186,07
+201,24
+216,41
+231,60
+246,83
+262,12
+269,39
+282,26
+303,52
+316,27
+339,70
+368,53
 
 ARS max. ARS max.
 (in % del (in % del
-GA) CSDL GA) var. 1
+GA)
+GA) + 1%
+CSDL
+
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+10,00
+19,73
+29,17
+38,39
+47,45
+46,38
+45,42
+44,54
+43,74
+43,02
+42,37
+40,46
+39,54
+39,84
+39,02
+38,27
+48,19
+
+0,00
+1,00
+1,97
+2,91
+3,82
+4,65
+5,47
+6,34
+7,12
+17,92
+28,43
+38,62
+48,60
+58,41
+58,09
+57,88
+57,76
+57,73
+57,78
+57,90
+56,30
+56,00
+57,44
+57,25
+57,15
+68,04
 
 ARS max.
 (in % del
-GA) var. 2
+GA) + 2%
 
-70,07%
-81,44%
-93,05%
-94,88%
-96,75%
-98,66%
-100,60%
-112,58%
-124,80%
-137,26%
-149,96%
-162,91%
-166,13%
-169,40%
-172,74%
-176,15%
-179,62%
-183,16%
-
-97,30%
-111,21%
-125,40%
-129,88%
-134,43%
-139,08%
-143,82%
-158,66%
-173,79%
-189,21%
-204,93%
-220,97%
-227,33%
-233,81%
-240,41%
-247,15%
-254,02%
-261,03%
-
-93,18%
-106,01%
-119,10%
-122,45%
-125,86%
-129,34%
-132,89%
-146,51%
-160,40%
-174,56%
-188,99%
-203,71%
-208,73%
-213,84%
-219,05%
-224,38%
-229,80%
-235,33%
-
-Età
-
-AV max. ARS max. ARS max. ARS max.
-(in % del (in % del (in % del (in % del
-GA)
-GA) CSDL GA) + 1% GA) + 2%
-
-49 381,10% 66,48% 87,67%
-50 402,69% 75,52% 97,40%
-51 427,81% 85,15% 107,92%
-52 463,34% 86,82% 111,05%
-53 477,22% 84,35% 108,88%
-54 497,75% 83,19% 108,38%
-55 528,20% 83,75% 110,11%
-56 549,25% 91,69% 118,41%
-57 575,89% 100,46% 127,82%
-58 615,74% 111,48% 140,12%
-59 661,87% 123,68% 153,88%
-60 681,71% 131,03% 161,58%
-61 706,77% 129,31% 160,47%
-62 749,83% 130,97% 163,52%
-63 798,60% 133,55% 167,75%
-64 848,34% 136,18% 172,05%
-65 899,05% 138,87% 176,45%
-66 950,77% 141,60% 180,92%
-
-108,86%
-119,28%
-130,69%
-135,27%
-133,41%
-133,57%
-136,47%
-145,13%
-155,18%
-168,75%
-184,08%
-192,14%
-191,62%
-196,07%
-201,94%
-207,92%
-214,02%
-220,23%
+0,00
+2,00
+3,94
+5,82
+7,64
+9,30
+10,93
+12,68
+14,25
+25,83
+37,14
+48,07
+58,80
+69,36
+69,80
+70,34
+70,98
+71,72
+72,53
+73,43
+72,13
+72,47
+75,04
+75,48
+76,04
+87,89
 
 172.220.141.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
+
+Standard
+Età
+
+AV max.
+(in % del
+GA)
+
+48 337,00
+49 367,34
+50 398,27
+51 429,82
+52 461,99
+53 494,80
+54 528,24
+55 562,35
+56 604,68
+57 647,85
+58 691,86
+59 736,75
+60 782,51
+61 829,18
+62 876,77
+63 925,30
+64 974,78
+65 1025,24
+66 1076,69
+
+Quadri_1
+ARS max. ARS max. ARS max. Età
+(in % del
+(in % del
+(in % del
+GA)
+GA) var. 1 GA) var. 2
+CSDL
+
+59,66
+70,84
+82,23
+93,85
+95,70
+97,59
+99,51
+101,47
+113,47
+125,71
+138,19
+150,91
+163,88
+167,11
+170,40
+173,76
+177,19
+180,68
+184,24
+
+80,97
+93,56
+106,41
+119,50
+122,86
+126,28
+129,77
+133,33
+146,95
+160,85
+175,02
+189,47
+204,20
+209,22
+214,35
+219,57
+224,90
+230,33
+235,87
+
+83,97
+97,62
+111,54
+125,74
+130,22
+134,79
+139,44
+144,19
+159,03
+174,16
+189,60
+205,33
+221,38
+227,74
+234,23
+240,84
+247,59
+254,47
+261,48
+
+AV max.
+(in % del
+GA)
+
+48 352,85
+49 386,40
+50 420,61
+51 455,50
+52 491,08
+53 527,35
+54 564,34
+55 602,07
+56 648,03
+57 694,90
+58 742,69
+59 791,42
+60 841,12
+61 891,79
+62 943,46
+63 996,16
+64 1049,88
+65 1104,67
+66 1160,54
+
+Quadri_2
+ARS max. ARS max. ARS max. Età
+(in % del
+(in % del
+(in % del
+GA)
+GA) var. 1 GA) var. 2
+CSDL
+
+58,90
+70,06
+81,44
+93,05
+94,88
+96,75
+98,66
+100,60
+112,58
+124,80
+137,26
+149,96
+162,92
+166,13
+169,40
+172,74
+176,14
+179,62
+183,15
+
+80,59
+93,17
+106,01
+119,10
+122,45
+125,86
+129,34
+132,89
+146,51
+160,39
+174,55
+188,99
+203,72
+208,73
+213,84
+219,06
+224,37
+229,79
+235,32
+
+83,65
+97,29
+111,21
+125,40
+129,87
+134,43
+139,08
+143,82
+158,66
+173,78
+189,21
+204,93
+220,97
+227,33
+233,81
+240,41
+247,15
+254,02
+261,03
+
+AV max.
+(in % del
+GA)
+
+48 391,78
+49 415,14
+50 438,64
+51 465,98
+52 504,66
+53 519,76
+54 542,11
+55 575,26
+56 598,21
+57 627,24
+58 670,66
+59 720,92
+60 742,54
+61 769,86
+62 816,77
+63 869,92
+64 924,11
+65 979,37
+66 1035,71
+
+ARS max. ARS max.
+(in % del
+(in % del
+GA)
+GA) + 1%
+CSDL
+
+57,38
+66,48
+75,52
+85,14
+86,82
+84,35
+83,18
+83,74
+91,69
+100,46
+111,48
+123,68
+131,03
+129,31
+130,97
+133,55
+136,18
+138,87
+141,60
+
+77,89
+87,67
+97,40
+107,92
+111,05
+108,88
+108,38
+110,11
+118,41
+127,82
+140,12
+153,88
+161,59
+160,47
+163,52
+167,75
+172,05
+176,44
+180,92
+
+ARS max.
+(in % del
+GA) + 2%
+
+98,40
+108,85
+119,28
+130,69
+135,27
+133,41
+133,57
+136,47
+145,13
+155,18
+168,76
+184,08
+192,14
+191,62
+196,08
+201,94
+207,92
+214,02
+220,24
+
+82
+
+172.220.141.1
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
 
 Esempio:
 Età
 
 Avere di vecchiaia
 
-Guadagno
-assicurato
-
-50
-
-Fr. 350 000.00
-
-Fr. 100 000.00
-
-AV max.
-
-365,37%
+Guadagno assicurato AV max.
 
 ARS max.*
-
-82,23%*
 
 ARS max.**
 (var. 1)
@@ -8376,8 +9112,19 @@ ARS max.**
 ARS max.**
 (var. 2)
 
-106,41%** 111,55%*
-*
+50
+
+Fr. 350 000.00
+
+Fr. 100 000.00
+
+82,23%*
+
+106,41%**
+
+111,54%**
+
+398,27%
 
 AV max. =
 * ARS max. =
@@ -8387,8 +9134,7 @@ avere supplementare massimo di risparmio speciale ai sensi dell’articolo 36a
 capoverso 1, in seguito al versamento dei contributi supplementari di risparmio del datore di lavoro, rispetto all’importo massimo dell’avere di vecchiaia
 ** ARS max. = avere supplementare massimo di risparmio speciale in seguito al versamento
 dei contributi supplementari di risparmio del datore di lavoro nonché dei
-contributi volontari di risparmio del 1% o del 2%, rispetto all’importo
-massimo dell’avere di vecchiaia
+contributi volontari di risparmio del 2% o del 4%, rispetto all’importo massimo dell’avere di vecchiaia
 
 AV max. piano standard all’età di 50 anni:
 Avere di vecchiaia accumulato all’età di 50 anni:
@@ -8396,24 +9142,21 @@ Differenza:
 Riscatto massimo all’età di 50 anni, standard:
 AV max. piano standard all’età di 50 anni:
 ARS max. piano standard all’età di 50 anni:
-
 Avere di vecchiaia accumulato all’età di 50 anni:
 Differenza:
 Riscatto massimo all’età di 50 anni, standard (ARS):
 
-Fr. 365 370.00
-(Fr. 100 000.00 × 365,37%)
-– Fr.
-350 000.00
-Fr. 15 370.00
-Fr. 15 370.00
-Fr. 365 370.00
-Fr.
-82 230.00
+Fr. 398 270.00
+(Fr. 100 000.00 × 398,27%)
+– Fr. 350 000.00
+Fr. 48 270.00
+Fr. 48 270.00
+Fr. 398 270.00
+Fr. 82 230.00
 (Fr. 100 000.00 × 82,23%)
 – Fr. 350 000.00
-Fr. 97 600.00
-Fr. 97 600.00
+Fr. 130 500.00
+Fr. 130 500.00
 
 Riscatto massimo nel piano standard, se vengono versati contributi
 supplementari di risparmio del datore di lavoro, rispetto al riscatto
@@ -8426,12 +9169,12 @@ Riscatto massimo all’età di 50 anni, standard ARS (var. 1):
 
 Fr. 82 230.00
 
-Fr. 365 370.00
+Fr. 398 270.00
 Fr. 106 410.00
 (Fr. 100 000.00 × 106,41%)
 – Fr. 350 000.00
-Fr. 121 780.00
-Fr. 121 780.00
+Fr. 154 680.00
+Fr. 154 680.00
 
 Riscatto massimo nel piano standard, se vengono versati contributi
 supplementari di risparmio del datore di lavoro e contributi volontari
@@ -8439,11 +9182,12 @@ di risparmio (var. 1), rispetto al riscatto massimo nel piano standard
 
 Fr. 106 410.00
 
-80
-
-Cassa di previdenza della Conf. R di previdenza
+83
 
 172.220.141.1
+
+Consiglio federale e Amministrazione federale
+
 Allegato 7149
 (art. 5)
 
@@ -8471,6 +9215,8 @@ LPP
 LTF
 
 149
+
+84
 
 Assicurazione per l’invalidità
 Assicurazione contro gli infortuni
@@ -8506,11 +9252,10 @@ RS 173.110
 
 Nuovo testo giusta il n. II della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
 19 ott. 2011 (RU 2012 2069). Aggiornato dal n. II cpv. 2 della Dec. dell’OPC del 21 mag.
-2013, approvata dal CF il 14 giu. 2013 ed in vigore dal 1° lug. 2013 (RU 2013 1783).
+2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1783).
 
-81
-
-172.220.141.1
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R
 
 LUD
 Max.
@@ -8527,7 +9272,7 @@ Statuti della CFA
 Statuti della CPC
 Var.
 
-Personale federale
+172.220.141.1
 
 Legge federale del 18 giugno 2004 sull’unione domestica
 registrata di coppie omosessuali (Legge sull’unione domestica registrata), RS 211.231
@@ -8556,4 +9301,10 @@ Ordinanza del 24 agosto 1994 sulla Cassa pensioni della
 Confederazione, RU 1995 533
 Variante
 
-82
+85
+
+172.220.141.1
+
+86
+
+Consiglio federale e Amministrazione federale
