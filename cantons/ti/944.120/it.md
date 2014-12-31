@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "944.120"
 title: "Regolamento del Fondo Swisslos"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/130635/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/130638/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23218"
 format: "pdf"
 ---
 
-11.1.3.1.2
+944.120
+
 Regolamento
 del Fondo Swisslos
 (del 7 novembre 2012)
@@ -37,8 +38,10 @@ destinata al Fondo Swisslos (in seguito Fondo) degli importi assegnati al Canton
 Società cooperativa Swisslos Lotteria intercantonale.
 2Il Fondo è gestito dal Dipartimento dell’educazione, della cultura e dello sport (in seguito
 Dipartimento) per il tramite dell’Ufficio fondi Swisslos e Sport-toto (in seguito Ufficio fondi).
-1Il Fondo serve a finanziare o sussidiare opere di pubblica utilità e d’interesse generale.
+1Il Fondo serve a finanziare o sostenere opere di pubblica utilità e d’interesse
 Art. 2
+1
+generale.
 2Per opere di pubblica utilità e opere d’interesse generale s’intendono:
 a) i progetti e le attività culturali d’importanza regionale e cantonale;
 b) i progetti e le attività sociali d’interesse collettivo liberamente accessibili e, di regola,
@@ -48,51 +51,56 @@ pubblica.
 3La quota parte dei proventi da destinare ai singoli settori di cui all’art. 2, cpv. 2, lett. a), b) e c) è
 determinata annualmente in sede di preventivo tenendo conto della disponibilità della riserva del
 Fondo.
-4Una quota parte del Fondo può essere assegnata annualmente al Fondo Sport-toto per il
-sussidiamento d’impianti sportivi secondo le norme dello specifico regolamento.
-1I beneficiari dei sussidi sono, di regola, associazioni, gruppi, persone o enti residenti o
-Art. 3
-con sede in Ticino.
-2Non sussiste alcun diritto all’ottenimento di sussidi dal Fondo.
+4Una quota parte del Fondo può essere assegnata annualmente al Fondo Sport-toto per
+l’erogazione di contributi previsti dallo specifico regolamento.2
+
+Art. 2a3 1Le disposizioni del presente regolamento sono coordinate con le norme della legge sul
+sostegno alla cultura del 16 dicembre 2013 e del suo regolamento d’applicazione.
+2La legge sul sostegno alla cultura del 16 dicembre 2013 e il suo regolamento d’applicazione sono
+preminenti e le norme del presente regolamento si applicano a titolo suppletorio.
+1I beneficiari dei contributi sono, di regola, associazioni, gruppi, persone o enti residenti
+Art. 34
+o con sede in Ticino.
+2Non sussiste alcun diritto all’ottenimento di contributi dal Fondo.
 
 Capitolo secondo
-Attività e progetti sussidiabili
-1I sussidi possono essere erogati unicamente per progetti e attività con una stretta
-Art. 4
-attinenza con il Ticino, rispettivamente destinati a far conoscere la cultura ticinese negli altri
-Cantoni.
-2I sussidi possono inoltre essere accordati in termini complementari, ma non sostitutivi, a favore di
-oggetti per i quali sono previsti interventi dello Stato sotto altra forma.
-3Per progetti o attività a dimensione nazionale il sussidio può essere accordato solo nella misura
-in cui sussiste la partecipazione finanziaria di un importante numero di Cantoni.
-4Non possono essere concessi sussidi dal Fondo per l’adempimento d’obbligazioni legali di diritto
-pubblico.
-5Non sono sussidiabili i progetti e le attività con scopo di lucro e quelle che hanno un carattere
-politico, sindacale o religioso predominante. Di regola, non sono inoltre sussidiabili le attività per la
-raccolta di fondi, le attività nell’ambito della formazione continua e della formazione professionale
-e le manifestazioni legate all’attività di istituti scolastici o universitari.
+Attività e progetti soggetti a contributi5
+Cpv. modificato dal R 16.12.2014; in vigore dal 1.1.2015 - BU 2014, 561.
+Cpv. modificato dal R 16.12.2014; in vigore dal 1.1.2015 - BU 2014, 561.
+3 Art. introdotto dal R 16.12.2014; in vigore dal 1.1.2015 - BU 2014, 561.
+4 Art. modificato dal R 16.12.2014; in vigore dal 1.1.2015 - BU 2014, 561.
+5 Titolo modificato dal R 16.12.2014; in vigore dal 1.1.2015 - BU 2014, 561.
+1
+2
 
 1
 
-Art. 5
+944.120
 
-Sussidi speciali possono essere concessi se interessi pubblici particolari lo giustificano.
+1I contributi possono essere erogati unicamente per progetti e attività con una stretta
+Art. 46
+attinenza con il Ticino, rispettivamente destinati a far conoscere la cultura ticinese negli altri
+Cantoni.
+2I contributi possono inoltre essere accordati in termini complementari, ma non sostitutivi, a favore
+di oggetti per i quali sono previsti interventi dello Stato sotto altra forma.
+3Per progetti o attività a dimensione nazionale il contributo può essere accordato solo nella misura
+in cui sussiste la partecipazione finanziaria di un importante numero di Cantoni.
+4Non possono essere concessi contributi dal Fondo per l’adempimento di obbligazioni legali di
+diritto pubblico.
+5Non sono soggetti a contributi i progetti e le attività con scopo di lucro, quelli promossi
+direttamente da società commerciali, le fiere campionarie o similari, come pure i progetti e le
+attività che hanno un carattere politico, sindacale o religioso predominante. Di regola, non sono
+inoltre soggetti a contributi i progetti e le attività per la raccolta di fondi, quelli nell’ambito della
+formazione continua e della formazione professionale e quelli legati all’attività di istituti scolastici o
+universitari.
 
-Art. 6
-Gli interventi a favore di progetti o attività culturali sono destinati alla produzione, alla
-valorizzazione e alla diffusione di opere appartenenti in particolare ai seguenti settori:
-–
-musica
-–
-teatro e danza
-–
-cinema / videoarte
-–
-belle arti / fotografia
-–
-letteratura
-–
-ricerca scientifica.
+Art. 57
+Contributi speciali possono essere concessi se interessi pubblici particolari lo
+giustificano.
+Art. 68
+
+Gli interventi a favore di progetti o attività culturali sono coordinati ai sensi dell’art. 2a.
+
 Art. 7
 Gli interventi a favore di progetti e attività sociali sono destinati al sostegno di iniziative
 promosse da organizzazioni, segnatamente volte alla prevenzione, all’integrazione (lotta
@@ -102,69 +110,71 @@ Gli interventi a favore di progetti e attività d’importanza regionale e canto
 forte valenza di utilità pubblica sono destinati in particolare alla promozione di iniziative a sostegno
 della collettività, alla tutela dei diritti delle persone, alla salvaguardia e valorizzazione
 dell’ambiente.
-Art. 9
-I sussidi sono assegnati nel rispetto delle norme del presente regolamento e sulla base
-di specifici criteri di valutazione:
-–
-impostazione professionale, obiettivi e qualità del progetto;
-–
-contenuti innovativi rispetto al contesto cantonale, regionale o locale;
-–
-pertinenza del preventivo finanziario e solidità del piano di finanziamento.
+Art. 99
+I contributi sono assegnati nel rispetto delle norme del presente regolamento e sulla
+base dei seguenti criteri di valutazione:
+a) impostazione professionale, obiettivi e qualità del progetto;
+b) contenuti innovativi rispetto al contesto cantonale, regionale o locale;
+c) pertinenza del preventivo finanziario e solidità del piano di finanziamento.
 Capitolo terzo
 Procedure e competenze
-1Le domande di sussidio devono essere presentate preventivamente e per iscritto,
-Art. 10
+Art. 1010 1Le richieste di contributo devono essere presentate preventivamente e per iscritto,
 secondo le direttive stabilite dal Dipartimento o dall’Ufficio fondi.
-2La domanda deve, in particolare, contenere:
-–
-informazioni sui richiedenti (statuti, organigramma, ecc.);
-–
-descrizione dettagliata del progetto con indicazioni degli obiettivi perseguiti e dei destinatari;
-–
-preventivo dei costi dettagliato nonché piano di finanziamento con le indicazioni relative a tutti
-i sussidi di terzi secondo le aspettative e i sussidi già assicurati.
-3I sussidi sono versati di regola dopo l’esecuzione del progetto o dell’attività in base a un rapporto
-e consuntivo finale. A giudizio dell’Ufficio fondi possono essere versati acconti sull’ammontare dei
-sussidi stabiliti.
-4I sussidi si calcolano di regola sulla base delle possibilità finanziarie dei richiedenti e possono
+2La richiesta deve in particolare contenere:
+a) le informazioni sui richiedenti (statuti, organigramma, ecc.);
+b) la descrizione dettagliata del progetto con indicazioni degli obiettivi perseguiti e dei
+destinatari;
+c) il preventivo dei costi dettagliato nonché il piano di finanziamento con le indicazioni relative a
+tutti i sostegni di terzi secondo le aspettative e i contributi già assicurati.
+3I contributi sono versati di regola dopo l’esecuzione del progetto o dell’attività in base a un
+rapporto e a un consuntivo finali. A giudizio dell’Ufficio fondi possono essere versati acconti
+sull’ammontare dei contributi stabiliti.
+4I contributi si calcolano di regola sulla base delle possibilità finanziarie dei richiedenti e possono
 essere subordinati alle prestazioni dei comuni, di altre corporazioni di diritto pubblico e di istituzioni
 nonché a prestazioni proprie adeguate.
-5I sussidi possono essere legati a condizioni e subordinati all’adempimento di oneri e termini. Se
-manca un’indicazione esplicita del termine, la decisione di sussidio vale al massimo tre anni.
+5I contributi possono essere legati a condizioni e subordinati all’adempimento di oneri e termini. Se
+manca un’indicazione esplicita del termine, la decisione di contributo vale al massimo tre anni.
+Art. modificato dal R 16.12.2014; in vigore dal 1.1.2015 - BU 2014, 561.
+Art. modificato dal R 16.12.2014; in vigore dal 1.1.2015 - BU 2014, 561.
+8 Art. modificato dal R 16.12.2014; in vigore dal 1.1.2015 - BU 2014, 561.
+9 Art. modificato dal R 16.12.2014; in vigore dal 1.1.2015 - BU 2014, 561.
+10 Art. modificato dal R 16.12.2014; in vigore dal 1.1.2015 - BU 2014, 561.
+6
+7
 
-Art. 11
-Per l’esame delle domande di sussidio l’Ufficio fondi si avvale, di regola, del preavviso
+2
+
+944.120
+
+Art. 1111 Per l’esame delle richieste di contributo l’Ufficio fondi si avvale, di regola, del preavviso
 delle Commissioni consultive preposte o dei Dipartimenti competenti.
-Art. 12
-I beneficiari dei sussidi sono tenuti a indicare, in modo conveniente, il sostegno del
-Fondo, sugli stampati e nei contatti con i mezzi di comunicazione, secondo le direttive stabilite
-dall’Ufficio fondi.
-1Le competenze decisionali sugli importi dei sussidi sono attribuite come segue:
-Art. 13
-a) al capoufficio fino a fr. 10’000.–;
+Art. 1212 I beneficiari di contributi sono tenuti ad esplicitare convenientemente in tutte le forme di
+comunicazione il sostegno del Fondo secondo le direttive stabilite dall’Ufficio fondi.
+Art. 1313 1Le competenze decisionali sugli importi dei contributi sono attribuite come segue:
+a) al capoufficio fino a fr. 10’000.-;
 b) al caposezione e al capoufficio per importi superiori a fr. 10’000.– e fino a fr. 30’000.–;
 c) al direttore del Dipartimento e al capoufficio per importi superiori a fr. 30’000.– e fino a fr.
 100’000.–;
 d) al Consiglio di Stato per importi superiori a fr. 100’000.–.
-2Contro le decisioni in materia di sussidio è data facoltà di reclamo all’autorità che ha emanato la
+2Contro le decisioni in materia di contributo è data facoltà di reclamo all’autorità che ha emanato la
 decisione entro 15 giorni dall’intimazione. Contro la decisione su reclamo è data facoltà di ricorso
 al Consiglio di Stato. La decisione del Consiglio di Stato è definitiva.
-
-2
-
 Capitolo quarto
 Disposizioni transitorie e finali
-1I sussidi decisi sino al 31 dicembre 2012 sono disciplinati dalla risoluzione governativa
-Art. 14
-n. 8968 del 6 novembre 1979 che disciplina la destinazione dei proventi della Lotteria
+Art. 1414 1I contributi decisi sino al 31 dicembre 2012 sono disciplinati dalla risoluzione
+governativa n. 8968 del 6 novembre 1979 che disciplina la destinazione dei proventi della Lotteria
 intercantonale.
-2Le domande pendenti al 31 dicembre 2012 sono disciplinate dal presente regolamento.
-
+2Le richieste pendenti al 31 dicembre 2012 sono disciplinate dal presente regolamento.
 Art. 15
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
 esecutivi del Cantone Ticino ed entra il vigore il 1° gennaio 2013.
-
 Pubblicato nel BU 2012, 517.
+
+Art. modificato dal R 16.12.2014; in vigore dal 1.1.2015 - BU 2014, 561.
+Art. modificato dal R 16.12.2014; in vigore dal 1.1.2015 - BU 2014, 561.
+13 Art. modificato dal R 16.12.2014; in vigore dal 1.1.2015 - BU 2014, 561.
+14 Art. modificato dal R 16.12.2014; in vigore dal 1.1.2015 - BU 2014, 561.
+11
+12
 
 3
