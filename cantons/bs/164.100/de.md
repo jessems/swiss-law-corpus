@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.100"
 title: "Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/180618/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/180620/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32079"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Lohngesetz
 Gesetz betreffend Einreihung und Entlöhnung der
 Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
 (Lohngesetz)
-Vom 18. Januar 1995 (Stand 1. Januar 2014)
+Vom 18. Januar 1995 (Stand 1. Januar 2015)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -625,7 +625,7 @@ Anhang 1
 164.100
 
 Anhang 1 1)
-Lohntabelle 2014
+Lohnansätze ab dem 1. Januar 2015
 (Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf CHF –.25)
 Lohnklasse
 
@@ -868,7 +868,7 @@ CHF
 327’255.50
 
 Anhang 1: Lohnansätze um real 0,5% erhöht gemäss GRB vom 12. 12. 2001
-(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 17. 12. 2013.
+(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 16. 12. 2014.
 1
 
 Lohngesetz
