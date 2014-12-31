@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "910.11.1"
 title: "RÈGLEMENT sur la promotion de l'économie agricole"
 lang: "fr"
-version: "2013-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/835cf26e-b115-4eab-8689-6cb6de0f6b45/html"
+version: "2015-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/18a30552-82db-4672-9dff-f45c6951dc7f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18729"
 format: "portal-html"
 ---
@@ -397,15 +397,15 @@ arrête
 
 <sup>4</sup> L'organisation désignée bénéficie d'une aide financière destinée à couvrir une part des frais d'organisation des marchés publics surveillés, y compris les frais d'assurance, de transport et ceux relatifs à l'attribution des aides individuelles octroyées en vertu de la présente section. Elle est tenue de remettre au service ses comptes, un programme d'actions et son budget dans le courant du premier trimestre de l'année.
 
-<sup>5</sup> L'aide financière est fixée à 42 francs par tête de bétail détenue dans une exploitation vaudoise et amenée sur le marché public surveillé. Le nombre maximum de têtes de bétail est fixé chaque année par le service, dans la limite des disponibilités budgétaires.
+<sup>5</sup> L'aide financière est fixée à 42 francs par tête de bétail détenue dans une exploitation vaudoise et amenée sur le marché public surveillé. Elle est de 19.50 francs par tête pour la catégorie veaux d'engrais. Le nombre maximum de têtes de bétail est fixé chaque année par le service, dans la limite des disponibilités budgétaires.
 
 ###### Art. 41 Aides individuelles aux détenteurs de bétail (art. 30 al. 3 LVLAgr)[^16]
 
-<sup>1</sup> Les détenteurs de bétail dont l'exploitation est située dans la région de montagne du territoire cantonal reçoivent une aide individuelle unique maximale de 300 francs par bête conduite et commercialisée sur un marché public surveillé.
+<sup>1</sup> Les détenteurs de bétail dont l'exploitation est située dans la région de montagne du territoire cantonal reçoivent une aide individuelle unique maximale de 350 francs par bête conduite et commercialisée sur un marché public surveillé.
 
 <sup>2</sup> Dans cette limite et sur proposition de l'organisation désignée, le service peut adapter le montant de l'aide en fonction de la situation du marché, du type d'animal et des disponibilités budgétaires. Il publie le tarif en vigueur.
 
-<sup>3</sup> Le service peut décider, selon l'état du marché et sur proposition de l'organisation désignée, d'allouer durant une période limitée des aides individuelles d'au maximum 200 francs aux détenteurs de bétail des autres zones de production à l'occasion de campagnes spéciales destinées à dégager le marché public surveillé ou à prévenir son engorgement en fonction des variations saisonnières.
+<sup>3</sup> Le service peut décider, selon l'état du marché et sur proposition de l'organisation désignée, d'allouer durant une période limitée des aides individuelles d'au maximum 250 francs aux détenteurs de bétail des autres zones de production à l'occasion de campagnes spéciales destinées à dégager le marché public surveillé ou à prévenir son engorgement en fonction des variations saisonnières.
 
 <sup>4</sup> Le détenteur de bétail qui reprend une bête n'ayant pas trouvé preneur ou qui retourne sur son exploitation pour une durée de plus de 3 jours ne touche aucune aide individuelle.
 
@@ -456,10 +456,12 @@ arrête
 
 <sup>1</sup> Une aide individuelle forfaitaire par pâquier normal (ci-après : PN), d'un montant maximum de 1'000 francs par année et par alpage, peut être octroyée aux exploitants d'alpages pour :
 
-- a. l'élaboration d'un plan d'exploitation au sens de l'ordonnance fédérale sur les contributions d'estivage, 20 francs par PN ;
+- a. l'élaboration d'un plan d'exploitation au sens de l'ordonnance fédérale sur les paiements directs, 20 francs par PN ;
 - b. les frais de contrôle et d'entretien des installations spécifiques aux alpages, destinées à la protection ou à l'amélioration de la qualité des eaux, 20 francs par PN.
 
 <sup>2</sup> Un PN correspond à l'estivage pendant 100 jours d'une UGB consommant des fourrages grossiers.
+
+<sup>3</sup> En dérogation à l'article 12 du présent règlement, les exploitants d'alpages sis sur territoire vaudois mais dont le domicile se situe en dehors du canton peuvent également bénéficier de cette aide.
 
 ## Section II Gestion des estivages (Gest'Alpe) (art. 34 LVLAgr)
 
@@ -549,8 +551,8 @@ arrête
 [^12]: Loi fédérale du 28.08.1992 sur la protection des marques et des indications de provenance (RS 232.11)
 [^13]: Ordonnance du 07.12.1998 sur l’élevage (RS 916.310)
 [^14]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
-[^15]: Historique: Modif. 1 du 05.06.2013 (Modification Al. 5; entrée en vigueur au 01.07.2013) / Modif. 2 du 04.03.2015 (Modification Al. 5; entrée en vigueur au 01.01.2015; Introduction Art. 48, Al. 3; entrée en vigueur au 01.01.2015)
-[^16]: Historique: Modif. 1 du 05.06.2013 (Modification Al. 1,4; entrée en vigueur au 01.07.2013) / Modif. 2 du 04.03.2015 (Modification Al. 1,3; entrée en vigueur au 01.01.2015; Introduction Art. 48, Al. 3; entrée en vigueur au 01.01.2015) / Modif. 5 du 21.04.2021 (Introduction Art. 13, Al. 3-6; entrée en vigueur au 01.05.2021; Introduction Al. 1bis; entrée en vigueur au 01.05.2021)
+[^15]: Historique: Modif. 1 du 05.06.2013 (Modification Al. 5; entrée en vigueur au 01.07.2013) / Modif. 2 du 04.03.2015 (Modification Al. 5; entrée en vigueur au 01.01.2015)
+[^16]: Historique: Modif. 1 du 05.06.2013 (Modification Al. 1,4; entrée en vigueur au 01.07.2013) / Modif. 2 du 04.03.2015 (Modification Al. 1,3; entrée en vigueur au 01.01.2015) / Modif. 5 du 21.04.2021 (Introduction Art. 13, Al. 3-6; entrée en vigueur au 01.05.2021; Introduction Al. 1bis; entrée en vigueur au 01.05.2021)
 [^17]: Ordonnance du 07.12.1998 sur le cadastre de la production agricole et la délimitation de zones (RS 912.1)
 [^18]: Historique: Modif. 1 du 05.06.2013 (Abrogation Art. 46; entrée en vigueur au 01.07.2013)
 [^19]: Historique: Modif. 2 du 04.03.2015 (Modification Al. 1; entrée en vigueur au 01.01.2015; Introduction Al. 3; entrée en vigueur au 01.01.2015)
