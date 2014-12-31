@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "121.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2013-05-07"
-source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/4155/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/4344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15058"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsgesetz
 
-Vom 24.09.1989 (Stand 07.05.2013)
+Vom 24.09.1989 (Stand 01.01.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -247,7 +247,7 @@ beschliesst:
 
 <sup>2</sup> Ratsmitgliedern, die besondere Aufgaben erfüllen, kann die Ratsleitung eine Sonderentschädigung ausrichten.\*
 
-<sup>3</sup> Ratsmitglieder, welchen wegen des Kantonsratsmandates regelmässige finanzielle Einbussen oder Aufwendungen erwachsen, erhalten eine angemessene Entschädigung. Die Ratsleitung entscheidet endgültig über entsprechende Anträge.\*
+<sup>3</sup> Ratsmitglieder, welchen wegen des Kantonsratsmandates regelmässige Aufwendungen erwachsen, erhalten eine angemessene Entschädigung. Die Ratsleitung entscheidet endgültig über entsprechende Anträge.\*
 
 <sup>4</sup> Das Geschäftsreglement regelt die Einzelheiten.
 
@@ -697,6 +697,7 @@ GS 91, 464
 | 12.12.2012 | 07.05.2013 | § 45<sup>sexies</sup> | eingefügt | GS 2012, 83 |
 | 12.12.2012 | 07.05.2013 | § 45<sup>septies</sup> | eingefügt | GS 2012, 83 |
 | 12.12.2012 | 07.05.2013 | § 45<sup>octies</sup> | eingefügt | GS 2012, 83 |
+| 03.09.2014 | 01.01.2015 | § 28 Abs. 3 | geändert | GS 2014, 40 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -725,6 +726,7 @@ GS 91, 464
 | § 28 Abs. 1 | 04.12.2007 | 01.01.2008 | geändert | - |
 | § 28 Abs. 2 | 19.06.2002 | 03.05.2005 | geändert | - |
 | § 28 Abs. 3 | 19.06.2002 | 03.05.2005 | geändert | - |
+| § 28 Abs. 3 | 03.09.2014 | 01.01.2015 | geändert | GS 2014, 40 |
 | § 29 Abs. 1, d) | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
 | § 29 Abs. 1, e) | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
 | § 31 Abs. 1, d) | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
