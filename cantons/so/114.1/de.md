@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "114.1"
 title: "Informations- und Datenschutzgesetz"
 lang: "de"
-version: "2008-11-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/114.1/versions/3652/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/114.1/versions/4387/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15899"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Informations- und Datenschutzgesetz
 
 (InfoDG)
 
-Vom 21.02.2001 (Stand 01.11.2008)
+Vom 21.02.2001 (Stand 01.01.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -246,7 +246,7 @@ beschliesst:
 
 <sup>1</sup> Personendaten dürfen bekannt gegeben werden, wenn dafür eine Rechtsgrundlage nach § 15 besteht.
 
-<sup>2</sup> Name, Vorname, Geburtsdatum und Adresse einer Person dürfen auf Anfrage auch bekannt gegeben werden, wenn die Voraussetzungen von Absatz 1 nicht erfüllt sind. Diese Personendaten dürfen auf Anfrage systematisch bekannt gegeben werden, wenn sie ausschliesslich zu schützenswerten ideellen Zwecken verwendet werden.\*
+<sup>2</sup> …\*
 
 <sup>3</sup> Personendaten dürfen andern Behörden ohne Anfrage gemeldet und Behörden oder Privaten durch ein Abrufverfahren zugänglich gemacht werden, wenn das in einem Gesetz oder in einer Verordnung ausdrücklich vorgesehen ist. Besonders schützenswerte Personendaten und Persönlichkeitsprofile dürfen nur durch ein Abrufverfahren zugänglich gemacht werden, wenn ein Gesetz es ausdrücklich vorsieht.
 
@@ -268,7 +268,7 @@ beschliesst:
 
 ###### § 22 Bekanntgeben von Personendaten durch die Einwohnerkontrolle
 
-<sup>1</sup> Die Einwohnerkontrolle erteilt Privaten Auskunft über Namen, Vornamen, Geschlecht, Geburtsdatum, Heimatort und Staatsangehörigkeit, Adresse, Zuzugs- und Wegzugsort sowie Datum von Zu- und Wegzug einzelner Personen. Der Zivilstand wird bekannt gegeben, wenn ein schützenswertes Interesse glaubhaft gemacht wird.
+<sup>1</sup> Die Einwohnerkontrolle erteilt Privaten Auskunft über Namen, Vornamen, Geschlecht, Geburtsdatum, Heimatort und Staatsangehörigkeit, Adresse, Zuzugs- und Wegzugsort sowie Datum von Zu- und Wegzug einzelner Personen. Der Zivilstand und das Todesdatum werden bekannt gegeben, wenn ein schützenswertes Interesse glaubhaft gemacht wird.\*
 
 <sup>2</sup> Systematisch geordnet dürfen diese Daten nur bekannt gegeben werden, wenn sie ausschliesslich zu schützenswerten ideellen Zwecken verwendet werden.
 
@@ -513,6 +513,8 @@ GS 96, 30
 | 13.05.2008 | 01.11.2008 | § 38 Abs. 2 | geändert | - |
 | 13.05.2008 | 01.11.2008 | § 38 Abs. 3 | eingefügt | - |
 | 13.05.2008 | 01.11.2008 | § 42 | totalrevidiert | - |
+| 05.11.2014 | 01.01.2015 | § 21 Abs. 2 | aufgehoben | GS 2014, 59 |
+| 05.11.2014 | 01.01.2015 | § 22 Abs. 1 | geändert | GS 2014, 59 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -525,8 +527,10 @@ GS 96, 30
 | § 16<sup>bis</sup> | 15.05.2007 | 01.11.2008 | eingefügt | - |
 | § 16<sup>ter</sup> | 15.05.2007 | 01.11.2008 | eingefügt | - |
 | § 21 Abs. 2 | 25.01.2006 | 01.01.2007 | geändert | - |
+| § 21 Abs. 2 | 05.11.2014 | 01.01.2015 | aufgehoben | GS 2014, 59 |
 | § 21 Abs. 5 | 25.01.2006 | 01.01.2007 | geändert | - |
 | § 21<sup>bis</sup> | 13.05.2008 | 01.11.2008 | eingefügt | - |
+| § 22 Abs. 1 | 05.11.2014 | 01.01.2015 | geändert | GS 2014, 59 |
 | § 31 | 13.05.2008 | 01.11.2008 | totalrevidiert | - |
 | § 32 Abs. 1, f) | 13.05.2008 | 01.11.2008 | geändert | - |
 | § 32 Abs. 1, h) | 13.05.2008 | 01.11.2008 | eingefügt | - |
