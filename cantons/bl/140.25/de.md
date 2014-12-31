@@ -3,21 +3,22 @@ jurisdiction: "BL"
 number: "140.25"
 title: "Verordnung über die Genehmigung der Gemeindereglemente"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/12937/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/12942/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3191"
 format: "pdf"
 ---
 
-140.25
-
 1
+
+140.25
 
 Verordnung
 über die Genehmigung der Gemeindereglemente
-Vom 9. März 1999 (Stand 1. September 2007)
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12a des Dekretes vom 6. Juni 19831) zum Verwaltungsorganisationsgesetz, beschliesst:
+Vom 9. März 1999 (Stand 1. Januar 2015)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 12a des Dekretes vom 6. Juni 19831) zum Verwaltungsorganisationsgesetz,
+beschliesst:
 § 1
 1
 Der Regierungsrat ist Genehmigungsbehörde der:
@@ -49,56 +50,55 @@ Baurechtsreglemente;
 h.
 Benützungs- und Gebührenreglemente für Gebäude, Anlagen und Einrichtungen, soweit deren Erlass in die Zuständigkeit der Gesamtheit der
 Stimmberechtigten oder des Einwohnerrates fällt,
-i. * Behörden- und Kommissionsreglemente;
+*
+i.
+Behörden- und Kommissionsreglemente;
 k.
 Verwaltungs- und Organisationsreglemente.
-*
-l.
-Fondsreglemente
-§ 3
-1
-Die Volkswirtschafts- und Sanitätsdirektion ist Genehmigungsbehörde der
-kommunalen:
-a. * Reglemente für Innovationsförderungen,
+l. * Fondsreglemente
+
 1) GS 28.448, SGS 140.1
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0634
 
+2
+
 140.25
 
-2
+§ 3
+1
+Die Volkswirtschafts- und Gesundheitsdirektion ist Genehmigungsbehörde
+der kommunalen: *
+a. * Reglemente für Innovationsförderungen,
 b.
-c.
-d.
-e.
-f.
-g.
-h.
-i.
-k.
-l.
-m.
-n.
-o. *
-p. *
-
 Revierverbandsverträge,
+c.
 Friedhof- und Begräbnisreglemente,
+d.
 Reittierreglemente,
+e.
 Flurreglemente,
+f.
 Wohnungsabnahmereglemente,
+g.
 Marktreglemente,
+h.
 Wohnbauförderungsreglemente,
+i.
 Kinder- und Jugendzahnpflegereglemente,
+k.
 Mietzinsbeitragsreglemente,
+l.
 Waldnutzungsreglemente,
-Gabholzreglemente,1)
+m. Gabholzreglemente,1)
+n.
 Reglemente über Beiträge an Pflegende im Spitexbereich,
+*
+o.
 Hundereglemente.
-Betriebs- und Nutzungsreglemente für Hütten, die einem Rodungsverfahren unterstellt gewesen sind.
-
+p. * Betriebs- und Nutzungsreglemente für Hütten, die einem Rodungsverfahren unterstellt gewesen sind.
 § 4
 1
 Die Bau- und Umweltschutzdirektion ist Genehmigungsbehörde der kommunalen:
@@ -120,17 +120,14 @@ h.
 Energiereglemente.
 § 5
 1
-Die Justiz-, Polizei- und Militärdirektion ist Genehmigungsbehörde der kommunalen:
+Die Sicherheitsdirektion ist Genehmigungsbehörde der kommunalen: *
 a.
 Polizeireglemente,
-b. * ...
+*
+b.
+...
 c.
 Reklamereglemente,
-d.
-Einbürgerungsreglemente,
-e.
-Parkierreglemente,
-f. * ...
 1) Berichtigung vom 5. Mai 2004 (GS 35.133).
 
 * Änderungstabellen am Schluss des Erlasses
@@ -140,10 +137,16 @@ GS 33.0634
 140.25
 
 3
+d.
+e.
+f. *
 g.
 h.
 i. *
 
+Einbürgerungsreglemente,
+Parkierreglemente,
+...
 Katastrophenorganisationsreglemente,1)
 Reglemente über das Banntagsschiessen. 2)
 Reglemente über die Videoüberwachung.
@@ -185,13 +188,9 @@ Vor der Genehmigung eines Gemeindereglementes hat die Direktion die Stellungnahm
 2
 Können sich die an der Genehmigung beteiligten Direktionen nicht einigen,
 entscheidet der Regierungsrat über die Genehmigung.
-§ 9
-1
-Die Verordnung vom 17. Februar 1987 3) über die Genehmigung der Gemeindereglemente wird aufgehoben.
 
 1) Berichtigung vom 5. Mai 2004 (GS 35.133).
 2) Berichtigung vom 5. Mai 2004 (GS 35.133).
-3) GS 29.397, SGS 140.25
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -201,9 +200,14 @@ GS 33.0634
 
 140.25
 
+§ 9
+1
+Die Verordnung vom 17. Februar 1987 3) über die Genehmigung der Gemeindereglemente wird aufgehoben.
 § 10
 1
 Diese Verordnung tritt am 1. Juli 1999 in Kraft.
+
+3) GS 29.397, SGS 140.25
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -334,6 +338,26 @@ eingefügt
 
 GS 36.135
 
+28.10.2014
+
+01.01.2015
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2014.107
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0634
@@ -393,6 +417,16 @@ eingefügt
 
 GS 34.271
 
+§ 3 Abs. 1
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
+
 § 3 Abs. 1, lit. a.
 
 08.02.2000
@@ -422,6 +456,16 @@ GS 34.1226
 eingefügt
 
 GS 35.985
+
+§ 5 Abs. 1
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
 
 § 5 Abs. 1, lit. b.
 
