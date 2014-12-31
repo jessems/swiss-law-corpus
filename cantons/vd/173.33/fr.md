@@ -3,1001 +3,131 @@ jurisdiction: "VD"
 number: "173.33"
 title: "LOI sur la rémunération et les pensions des juges cantonaux"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/98215/fr"
+version: "2015-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.33?id=9ffbaafe-633d-4c86-a04c-03a2dd7ac390"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19250"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 06.12.1967, entrée en vigueur le 01.01.1968 - Etat au 01.01.2009 (en vigueur)
-
 LOI
-sur la rémunération et les pensions des juges cantonaux8, 11
-(Lr-JC)
 
-173.33
+sur la rémunération et les pensions des juges cantonaux
+
+(Lr-JC)
 
 du 6 décembre 1967
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu l'article 24 de la loi d'organisation judiciaire du 16 décembre 1947 A
-vu l'article 7 de la loi sur l'organisation du ministère public du 30 novembre 1954 B
+vu l'article 24 de la loi d'organisation judiciaire du 16 décembre 1947[^1]
+
+vu l'article 7 de la loi sur l'organisation du ministère public du 30 novembre 1954[^2]
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Art. 1
-Salaire 1, 2, 4, 8, 9, 10, 11, 13
-1
-Les juges cantonaux exerçant leur fonction à temps complet reçoivent un salaire annuel correspondant à 113.5 pour cent
-du salaire maximum découlant des articles 49, alinéas 2 et 3 (sans application de l’art. 51), de la loi du 9 juin 1947 sur le
-statut général des fonctions publiques cantonales A, en tenant compte du renchérissement (cf. art. 25, al. 1 et 2 LPers B). Les
-juges cantonaux qui exercent leur fonction à temps partiel reçoivent un salaire proportionnel à celui prévu pour les juges
-cantonaux exerçant leur fonction à temps complet.
-2
+###### Art. 1 Salaire[^3]
 
-Les articles 28 et 30 à 33 de la loi sur le personnel de l'Etat de Vaud s'appliquent par analogie.
+<sup>1</sup> Les juges cantonaux exerçant leur fonction à temps complet reçoivent un salaire annuel correspondant à 113.5 pour cent du salaire maximum découlant des articles 49, alinéas 2 et 3 (sans application de l'art. 51), de la loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales[^4] , en tenant compte du renchérissement (cf. art. 25, al. 1 et 2 LPers[^4] ). Les juges cantonaux qui exercent leur fonction à temps partiel reçoivent un salaire proportionnel à celui prévu pour les juges cantonaux exerçant leur fonction à temps complet.
 
-3
+<sup>2</sup> Les articles 28 et 30 à 33 de la loi sur le personnel de l'Etat de Vaud s'appliquent par analogie.
 
-Les frais de représentation et de déplacement des juges cantonaux sont prévus au budget.
+<sup>3</sup> Les frais de représentation et de déplacement des juges cantonaux sont prévus au budget.
 
-Art. 2 14
-1
+###### Art. 2[^5]
 
-Le président du Tribunal cantonal reçoit une indemnité annuelle de cinq mille francs.
+<sup>1</sup> Le président du Tribunal cantonal reçoit une indemnité annuelle de cinq mille francs.
 
-Art. 2a
-Prévoyance professionnelle 8, 10, 11, 13
-1
-Les juges cantonaux sont affiliés à la Caisse de pensions de l’Etat de Vaud.
-Art. 2b 8, 10
+###### Art. 2a Prévoyance professionnelle[^6]
 
-…
+<sup>1</sup> Les juges cantonaux sont affiliés à la Caisse de pensions de l'Etat de Vaud.
 
-Art. 3
-Indemnité en cas de non réélection 3, 6, 7, 8, 13
-1
-Le juge cantonal qui n’est pas réélu sans sa faute et sans avoir droit à une pension immédiate obtient une indemnité de
-départ calculée comme suit :
-–
-–
+###### Art. 2b …[^7]
 
-une année du salaire annuel prévu à l’article 1 s’il a siégé moins de cinq ans consécutivement ;
-deux ans du salaire annuel prévu à l’article 1 s’il a siégé plus de cinq ans consécutivement.
+###### Art. 3 Indemnité en cas de non réélection[^8]
 
-173.33
+<sup>1</sup> Le juge cantonal qui n'est pas réélu sans sa faute et sans avoir droit à une pension immédiate obtient une indemnité de départ calculée comme suit :
 
-L. rémunération des juges cantonaux
+- une année du salaire annuel prévu à l'article 1 s'il a siégé moins de cinq ans consécutivement ;
+- deux ans du salaire annuel prévu à l'article 1 s'il a siégé plus de cinq ans consécutivement.
 
-2
+<sup>2</sup> …
 
-…
+###### Art. 4 …[^9]
 
-Art. 4 7, 8, 11, 13 …
-Art. 4a 3, 8
+###### Art. 4a …[^10]
 
-…
+###### Art. 5 …[^11]
 
-Art. 5 3, 8
+###### Art. 6 …[^12]
 
-…
+###### Art. 6a …[^13]
 
-Art. 6
+###### Art. 6b …[^14]
 
-8, 12, 13
+###### Art. 7 …[^15]
 
-…
+###### Art. 7a …[^16]
 
-Art. 6a 8, 12, 13 …
-Art. 6b 8, 12, 13 …
-Art. 7 3, 8, 13
+###### Art. 8 …[^17]
 
-…
+###### Art. 9 …[^18]
 
-Art. 7a 3, 5, 8 …
-13
-Art. 8 3, 8, 11, 12, …
+###### Art. 10 …[^19]
 
-Art. 9 8, 11, 13 …
-Art. 10 3, 8, 11, 13…
-Art. 11 3, 8, 10, 13…
-13
-Art. 11a 3, 8, 10,…
+###### Art. 11 …[^20]
 
-Art. 12 6, 8
+###### Art. 11a …[^21]
 
-…
+###### Art. 12 …[^22]
 
-Art. 13
-1
+###### Art. 13
 
-La présente loi entrera en vigueur le 1er janvier 1968.
+<sup>1</sup> La présente loi entrera en vigueur le 1er janvier 1968.
 
-Art. 14 8
+###### Art. 14 …[^23]
 
-…
+###### Art. 15 Dispositions transitoires et finales[^24]
 
-Art. 15
-Dispositions transitoires et finales 8
-1
-Les pensions qui ont pris cours avant le 1er janvier 1985, ainsi que celles qui en découleront sont servies sans
-modification conformément à la législation abrogée sous laquelle elles sont nées.
-2
+<sup>1</sup> Les pensions qui ont pris cours avant le 1er janvier 1985, ainsi que celles qui en découleront sont servies sans modification conformément à la législation abrogée sous laquelle elles sont nées.
 
-L'article 9 leur est applicable.
+<sup>2</sup> L'article 9 leur est applicable.
 
-Art. 15a
-Dispositions transitoires de la révision du 12 juin 2007 13
-1
-Les pensions qui ont pris cours avant la date d’entrée en vigueur de la modification du 12 juin 2007 ainsi que celles qui en
-découleront sont servies conformément aux dispositions abrogées sous lesquelles elles sont nées.
-2
+###### Art. 15a Dispositions transitoires de la révision du 12 juin 2007[^25]
 
-Les dispositions abrogées par la modification du 12 juin 2007 restent applicables aux juges cantonaux déjà en fonction
-avant l’entrée en vigueur de celle-ci.
-Art. 16
-1
+<sup>1</sup> Les pensions qui ont pris cours avant la date d'entrée en vigueur de la modification du 12 juin 2007 ainsi que celles qui en découleront sont servies conformément aux dispositions abrogées sous lesquelles elles sont nées.
 
-Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
+<sup>2</sup> Les dispositions abrogées par la modification du 12 juin 2007 restent applicables aux juges cantonaux déjà en fonction avant l'entrée en vigueur de celle-ci, sous réserve de l'alinéa 3 ci-après.
 
-Entrée en vigueur : 01.01.1968
+<sup>3</sup> Les juges cantonaux qui étaient en fonction avant l'entrée en vigueur de la modification du 12 juin 2007 versent à l'Etat une cotisation de 10 pour cent de leur salaire à titre de participation à leur prévoyance professionnelle.
 
-en vigueur
-Etat au 01.01.2009
+###### Art. 16
 
-Tableau des modifications ( Lr-JC )
+<sup>1</sup> Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 
-173.33
-
-Loi sur la rémunération et les pensions des juges cantonaux (LrJC)
-du 06.12.1967
-
-(RA/FAO 1967 347)
-
-EMPL :
-29.11.1967 am 520
-
-1er débat :
-29.11.1967 am 537
-
-2ème débat :
-06.12.1967 pm 749
-
-173.33-01
-
-modif. en
-
-(RA/FAO 1971 329)
-
-ev le 01.01.1968
-
-(RA/FAO 1967 347)
-
-ev le 01.01.1972
-
-(RA/FAO 1971 329)
-
-bloc le 08.12.1971
-EMPL :
-06.12.1971 pm 259
-
-1er débat :
-06.12.1971 pm 300
-
-2ème débat :
-08.12.1971 pm 621
-
-Art.
-1
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-1a
-
-173.33-02
-
-modif. en
-
-(RA/FAO 1974 293)
-
-historique
-
-ev le 01.01.1975
-
-(RA/FAO 1974 293)
-
-bloc le 27.11.1974
-EMPL :
-18.11.1974 pm 75
-
-1er débat :
-18.11.1974 pm 121
-
-2ème débat :
-27.11.1974 am 404
-
-Art.
-1
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-1a
-
-historique
-
-173.33-03
-
-modif. en
-
-EMPL :
-16.05.1978 pm 492
-
-1er débat :
-16.05.1978 pm 507
-
-2ème débat :
-24.05.1978 am 834
-
-Art.
-3
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-4a
-
-Introduction
-
-historique
-
-5
-
-Modification
-
-historique
-
-7
-
-Modification
-
-historique
-
-7a
-
-Introduction
-
-historique
-
-8
-
-Modification
-
-historique
-
-10
-
-Modification
-
-historique
-
-11
-
-Modification
-
-historique
-
-11a
-
-Introduction
-
-historique
-
-(RA/FAO 1978 148)
-
-ev le 26.07.1978
-
-(RA/FAO 1978 148)
-
-bloc le 24.05.1978
-
-Alinéa(s)
-
-173.33-04
-
-modif. en
-
-(RA/FAO 1979 62)
-
-ev le 01.07.1979
-
-(RA/FAO 1979 62)
-
-bloc le 26.02.1979
-EMPL :
-20.02.1979 pm 2128
-
-1er débat :
-20.02.1979 pm 2166
-
-2ème débat :
-26.02.1979 am 2281
-
-Art.
-1
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-1a
-
-173.33-05
-
-modif. en
-
-(RA/FAO 1979 473)
-
-historique
-
-ev le 01.01.1980
-
-(RA/FAO 1979 473)
-
-bloc le 26.11.1979
-EMPL :
-21.11.1979 am 220
-
-1er débat :
-21.11.1979 am 226
-
-2ème débat :
-26.11.1979 pm 327
-
-Art.
-7a
-
-En vigueur le
-
-Etat
-Introduction
-
-Alinéa(s)
-2
-
-historique
-
-173.33-06
-
-modif. en
-
-(RA/FAO 1979 594)
-
-ev le 01.01.1981
-
-(RA/FAO 1979 594)
-
-bloc le 12.12.1979
-EMPL :
-05.12.1979 am 788
-
-1er débat :
-10.12.1979 pm 969
-
-2ème débat :
-12.12.1979 am 995
-
-Art.
-3
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-Modification
-
-historique
-
-Alinéa(s)
-
-12
-
-173.33-07
-
-modif. en
-
-(RA/FAO 1980 266)
-
-ev le 01.01.1981
-
-(RA/FAO 1980 266)
-
-bloc le 17.09.1980
-EMPL :
-10.09.1980 pm 1363
-
-1er débat :
-10.09.1980 pm 1412
-
-2ème débat :
-17.09.1980 am 1647
-
-Art.
-3
-
-Alinéa(s)
-2
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-4
-
-1
-
-Modification
-
-historique
-
-173.33-08
-
-modif. en
-
-(RA/FAO 1984 195)
-
-ev le 01.01.1985
-3ème débat :
-18.06.1984 am 1780
-
-(RA/FAO 1984 195)
-
-bloc le 18.06.1984
-EMPL :
-30.05 1984 pm 1042
-
-1er débat :
-30.5.84pm 1322,5.6.84
-am1396,pm1425,12.6.84
-pm1522
-
-2ème débat :
-13.06.1984 am 1669,
-13.06.1984 pm 1699
-
-Art.
-Titre
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-1
-
-Modification
-
-historique
-
-2a
-
-Introduction
-
-historique
-
-2b
-
-Introduction
-
-historique
-
-Alinéa(s)
-
-3
-
-2
-
-Abrogation
-
-historique
-
-3
-
-1 b,c
-
-Modification
-
-historique
-
-4
-
-Modification
-
-historique
-
-4a
-
-Abrogation
-
-historique
-
-5
-
-Abrogation
-
-historique
-
-6a
-
-Introduction
-
-historique
-
-6b
-
-Introduction
-
-historique
-
-6
-
-Modification
-
-historique
-
-7
-
-Modification
-
-historique
-
-7a
-
-Abrogation
-
-historique
-
-8
-
-Modification
-
-historique
-
-9
-
-Modification
-
-historique
-
-10
-
-Modification
-
-historique
-
-11a
-
-Modification
-
-historique
-
-11
-
-Abrogation
-
-historique
-
-12
-
-Abrogation
-
-historique
-
-14
-
-Abrogation
-
-historique
-
-15
-
-Modification
-
-historique
-
-173.33-09
-
-modif. en
-
-(RA/FAO 1987 221)
-
-ev le 01.01.1987
-
-(RA/FAO 1987 221)
-
-bloc le 02.06.1987
-EMPL :
-25.05.1987 pm 913
-
-1er débat :
-25.05.1987 pm 936
-
-2ème débat :
-02.06.1987 am 1203
-
-Art.
-1
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-1
-
-173.33-10
-
-modif. en
-
-EMPL :
-22.05.1990 am 621
-
-1er débat :
-22.05.1990 am 658
-
-(RA/FAO 1990 187)
-
-bloc le 29.05.1990
-2ème débat :
-29.05.1990 am 831
-
-historique
-
-ev le 01.04.1990
-
-(RA/FAO 1990 187)
-
-Art.
-
-Alinéa(s)
-
-1
-
-1
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-2a
-
-Modification
-
-historique
-
-2b
-
-Abrogation
-
-historique
-
-11
-
-Modification
-
-historique
-
-11a
-
-Modification
-
-historique
-
-173.33-11
-
-modif. en
-
-EMPL :
-08.12.2004 pm 5995
-
-1er débat :
-08.12.2004 pm 6145, 6146
-
-2ème débat :
-18.01.2005 am 6974
-
-Art.
-Titre
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-1
-
-Modification
-
-historique
-
-2a
-
-Modification
-
-historique
-
-(RA/FAO 04.02.2005)
-
-ev le 01.03.2005
-
-(RA/FAO 24.03.2005)
-
-bloc le 18.01.2005
-
-Alinéa(s)
-
-4
-
-1
-
-Modification
-
-historique
-
-8
-
-1
-
-Modification
-
-historique
-
-Modification
-
-historique
-
-Modification
-
-historique
-
-9
-10
-
-1
-
-173.33-12
-
-modif. en
-
-(RA/FAO 29.12.2006)
-
-ev le 01.01.2007
-
-(RA/FAO 20.02.2007)
-
-bloc le 19.12.2006
-EMPL :
-13.12.2006 am 6638
-
-1er débat :
-13.12.2006 am 6794
-
-2ème débat :
-19.12.2006 am 7105
-
-Art.
-6
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-Modification
-
-historique
-
-Alinéa(s)
-1,3
-
-6a
-6b
-
-1
-
-Modification
-
-historique
-
-8
-
-1
-
-Modification
-
-historique
-
-173.33-13
-
-modif. en
-
-(RA/FAO 29.06.2007)
-
-ev le 01.01.2008
-
-(RA/FAO 21.08.2007)
-
-bloc le 12.06.2007
-Actes liés
-Art.
-1
-
-Alinéa(s)
-1
-
-Etat
-Modification
-
-historique
-
-2a
-
-Modification
-
-historique
-
-3
-
-Modification
-
-historique
-
-4
-
-Abrogation
-
-historique
-
-6
-
-Abrogation
-
-historique
-
-6a
-
-Abrogation
-
-historique
-
-6b
-
-Abrogation
-
-historique
-
-7
-
-Abrogation
-
-historique
-
-8
-
-Abrogation
-
-historique
-
-9
-
-Abrogation
-
-historique
-
-10
-
-Abrogation
-
-historique
-
-11
-
-Abrogation
-
-historique
-
-11a
-
-Abrogation
-
-historique
-
-15a
-
-Introduction
-
-historique
-
-173.33-14
-
-En vigueur le
-
-modif. en
-
-(RA/FAO 30.12.2008)
-
-ev le 01.01.2009
-
-(RA/FAO 27.02.2009)
-
-bloc le 17.12.2008
-Actes liés
-Art.
-2
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-Tableau des commentaires (Lr-JC)
-
-173.33
-
-en vigueur
-
-lien vers acte en vigueur
-
-Loi sur la rémunération et les pensions des juges cantonaux (Lr-JC)
-du 06.12.1967
-
-Préambule
-Comm. A : Actuellement loi du 12.12.1979 d'organisation judiciaire (RSV 173.01)
-Comm. B : Actuellement Loi du 19.05.2009 sur le Ministère public ( RSV 173.21)
-
-Art. 1
-
-lien vers article
-
-Comm. A : Actuellement loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
-Comm. B : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
-
-Art. 3
-
-lien vers article
-
-Comm. A : Loi du 12.12.1979 d'organisation judiciaire (RSV 173.01)
+[^1]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
+[^2]: Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
+[^3]: Historique: Modif. 1 du 08.12.1971 (Modification Al. 1 a; entrée en vigueur au 01.01.1972) / Modif. 2 du 27.11.1974 (Modification Al. 1 a; entrée en vigueur au 01.01.1975) / Modif. 4 du 26.02.1979 (Modification Al. 1 a; entrée en vigueur au 01.07.1979) / Modif. 8 du 18.06.1984 (Modification Art. 1; entrée en vigueur au 01.01.1985) / Modif. 9 du 02.06.1987 (Modification Al. 1; entrée en vigueur au 01.01.1987) / Modif. 10 du 29.05.1990 (Modification Al. 1; entrée en vigueur au 01.04.1990) / Modif. 11 du 18.01.2005 (Modification Art. 1; entrée en vigueur au 01.03.2005) / Modif. 13 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008)
+[^4]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^5]: Historique: Modif. 14 du 17.12.2008 (Modification Art. 2; entrée en vigueur au 01.01.2009)
+[^6]: Historique: Modif. 8 du 18.06.1984 (Introduction Art. 2a; entrée en vigueur au 01.01.1985) / Modif. 10 du 29.05.1990 (Modification Art. 2a; entrée en vigueur au 01.04.1990) / Modif. 11 du 18.01.2005 (Modification Art. 2a; entrée en vigueur au 01.03.2005) / Modif. 13 du 12.06.2007 (Modification Art. 2a; entrée en vigueur au 01.01.2008)
+[^7]: Historique: Modif. 8 du 18.06.1984 (Introduction Art. 2b; entrée en vigueur au 01.01.1985) / Modif. 10 du 29.05.1990 (Abrogation Art. 2b; entrée en vigueur au 01.04.1990)
+[^8]: Historique: Modif. 3 du 24.05.1978 (Modification Art. 3; entrée en vigueur au 26.07.1978) / Modif. 6 du 12.12.1979 (Modification Art. 3; entrée en vigueur au 01.01.1981) / Modif. 7 du 17.09.1980 (Modification Al. 2; entrée en vigueur au 01.01.1981) / Modif. 8 du 18.06.1984 (Abrogation Al. 2; entrée en vigueur au 01.01.1985; Modification Al. 1 b,c; entrée en vigueur au 01.01.1985) / Modif. 13 du 12.06.2007 (Modification Art. 3; entrée en vigueur au 01.01.2008)
+[^9]: Historique: Modif. 7 du 17.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981) / Modif. 8 du 18.06.1984 (Modification Art. 4; entrée en vigueur au 01.01.1985) / Modif. 11 du 18.01.2005 (Modification Al. 1; entrée en vigueur au 01.03.2005) / Modif. 13 du 12.06.2007 (Abrogation Art. 4; entrée en vigueur au 01.01.2008)
+[^10]: Historique: Modif. 3 du 24.05.1978 (Introduction Art. 4a; entrée en vigueur au 26.07.1978) / Modif. 8 du 18.06.1984 (Abrogation Art. 4a; entrée en vigueur au 01.01.1985)
+[^11]: Historique: Modif. 3 du 24.05.1978 (Modification Art. 5; entrée en vigueur au 26.07.1978) / Modif. 8 du 18.06.1984 (Abrogation Art. 5; entrée en vigueur au 01.01.1985)
+[^12]: Historique: Modif. 8 du 18.06.1984 (Modification Art. 6; entrée en vigueur au 01.01.1985) / Modif. 12 du 19.12.2006 (Modification Al. 1,3; entrée en vigueur au 01.01.2007) / Modif. 13 du 12.06.2007 (Abrogation Art. 6; entrée en vigueur au 01.01.2008)
+[^13]: Historique: Modif. 8 du 18.06.1984 (Introduction Art. 6a; entrée en vigueur au 01.01.1985) / Modif. 12 du 19.12.2006 (Modification Art. 6a; entrée en vigueur au 01.01.2007) / Modif. 13 du 12.06.2007 (Abrogation Art. 6a; entrée en vigueur au 01.01.2008)
+[^14]: Historique: Modif. 8 du 18.06.1984 (Introduction Art. 6b; entrée en vigueur au 01.01.1985) / Modif. 12 du 19.12.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 13 du 12.06.2007 (Abrogation Art. 6b; entrée en vigueur au 01.01.2008)
+[^15]: Historique: Modif. 3 du 24.05.1978 (Modification Art. 7; entrée en vigueur au 26.07.1978) / Modif. 8 du 18.06.1984 (Modification Art. 7; entrée en vigueur au 01.01.1985) / Modif. 13 du 12.06.2007 (Abrogation Art. 7; entrée en vigueur au 01.01.2008)
+[^16]: Historique: Modif. 3 du 24.05.1978 (Introduction Art. 7a; entrée en vigueur au 26.07.1978) / Modif. 5 du 26.11.1979 (Introduction Al. 2; entrée en vigueur au 01.01.1980) / Modif. 8 du 18.06.1984 (Abrogation Art. 7a; entrée en vigueur au 01.01.1985)
+[^17]: Historique: Modif. 3 du 24.05.1978 (Modification Art. 8; entrée en vigueur au 26.07.1978) / Modif. 8 du 18.06.1984 (Modification Art. 8; entrée en vigueur au 01.01.1985) / Modif. 11 du 18.01.2005 (Modification Al. 1; entrée en vigueur au 01.03.2005) / Modif. 12 du 19.12.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 13 du 12.06.2007 (Abrogation Art. 8; entrée en vigueur au 01.01.2008)
+[^18]: Historique: Modif. 8 du 18.06.1984 (Modification Art. 9; entrée en vigueur au 01.01.1985) / Modif. 11 du 18.01.2005 (Modification Art. 9; entrée en vigueur au 01.03.2005) / Modif. 13 du 12.06.2007 (Abrogation Art. 9; entrée en vigueur au 01.01.2008)
+[^19]: Historique: Modif. 3 du 24.05.1978 (Modification Art. 10; entrée en vigueur au 26.07.1978) / Modif. 8 du 18.06.1984 (Modification Art. 10; entrée en vigueur au 01.01.1985) / Modif. 11 du 18.01.2005 (Modification Al. 1; entrée en vigueur au 01.03.2005) / Modif. 13 du 12.06.2007 (Abrogation Art. 10; entrée en vigueur au 01.01.2008)
+[^20]: Historique: Modif. 3 du 24.05.1978 (Modification Art. 11; entrée en vigueur au 26.07.1978) / Modif. 8 du 18.06.1984 (Abrogation Art. 11; entrée en vigueur au 01.01.1985) / Modif. 10 du 29.05.1990 (Modification Art. 11; entrée en vigueur au 01.04.1990) / Modif. 13 du 12.06.2007 (Abrogation Art. 11; entrée en vigueur au 01.01.2008)
+[^21]: Historique: Modif. 3 du 24.05.1978 (Introduction Art. 11a; entrée en vigueur au 26.07.1978) / Modif. 8 du 18.06.1984 (Modification Art. 11a; entrée en vigueur au 01.01.1985) / Modif. 10 du 29.05.1990 (Modification Art. 11a; entrée en vigueur au 01.04.1990) / Modif. 13 du 12.06.2007 (Abrogation Art. 11a; entrée en vigueur au 01.01.2008)
+[^22]: Historique: Modif. 6 du 12.12.1979 (Modification Art. 12; entrée en vigueur au 01.01.1981) / Modif. 8 du 18.06.1984 (Abrogation Art. 12; entrée en vigueur au 01.01.1985)
+[^23]: Historique: Modif. 8 du 18.06.1984 (Abrogation Art. 14; entrée en vigueur au 01.01.1985)
+[^24]: Historique: Modif. 8 du 18.06.1984 (Modification Art. 15; entrée en vigueur au 01.01.1985)
+[^25]: Historique: Modif. 13 du 12.06.2007 (Introduction Art. 15a; entrée en vigueur au 01.01.2008) / Modif. 15 du 11.11.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015; Introduction Al. 3; entrée en vigueur au 01.01.2015)
