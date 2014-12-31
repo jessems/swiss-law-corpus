@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.430"
 title: "Gebührentarif der IWB Industrielle Werke Basel für die elektrische Energie"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/14647/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/14649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3495"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Elektrische Energie: Gebührentarif
 
 Gebührentarif der IWB Industrielle Werke Basel für die
 elektrische Energie 1)
-Vom 4. Juli 2011 (Stand 1. Januar 2014)
+Vom 4. Juli 2011 (Stand 1. Januar 2015)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über
 die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar 2009 2),
@@ -91,17 +91,17 @@ die elektrische Energie in unterschiedlicher ökologischer Qualität an.
 Diese haben die Möglichkeit, aus verschiedenen Produkten auszuwählen.
 2
 Machen die Endverbraucherinnen und Endverbraucher von der
-Wahlmöglichkeit keinen Gebrauch, erhalten sie das Produkt Vollversorgung IWB'Strom classic. 3)
+Wahlmöglichkeit keinen Gebrauch, erhalten sie das Produkt Vollversorgung IWB Strom. 3)
 3
 Mehrerlöse aus den ökologischen Produkten werden in einen eigens
 durch die IWB geführten, zweckgebundenen Fonds eingebracht. Über
 den Fonds und die Verwendung der darin befindlichen Gelder wird in
 einem jährlichen Rechenschaftsbericht als Ergänzung zum Jahresbericht informiert.
 4
-Segmentkriterien IWB'Strom classic: 4)
+Segmentkriterien IWB Strom: 4)
 1
 
-Segmentname
+Segmentnamen
 
 Kriterium
 
@@ -125,12 +125,12 @@ big
 
 Jahresverbrauch pro Verbrauchsstätte: ≥1 GWh bis <10 GWh
 
-§ 6 Abs. 2 in der Fassung des VR-Beschlusses vom 12. 7. 2013 (wirksam seit 1.
-1. 2014). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+§ 6 Abs. 2 in der Fassung des VR-Beschlusses vom 27. 6. 2014 (wirksam seit 1.
+1. 2015). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
 Siehe diesbezüglich Anhang.
 4)
-§ 6 Abs. 4 in der Fassung des VR-Beschlusses vom 12. 7. 2013 (wirksam seit 1.
-1. 2014). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+§ 6 Abs. 4 in der Fassung des VR-Beschlusses vom 27. 6. 2014 (wirksam seit 1.
+1. 2015). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
 Siehe diesbezüglich Anhang.
 3)
 
@@ -140,13 +140,19 @@ Siehe diesbezüglich Anhang.
 
 Elektrische Energie: Gebührentarif
 
-Segmentname
+Segmentnamen
 
 Kriterium
 
 big plus
 
 Jahresverbrauch pro Verbrauchsstätte: ≥10 GWh
+
+Wärme
+
+Elektrischer Energietarif für unterbrechbare, fest angeschlossene
+Verbraucher Jahresverbrauch pro Verbrauchsstätte: 0 M
+Wh bis < 100 MWh
 
 Bei fehlenden Messwerten oder bei Unterjährigkeit wird für die Berechnung des massgeblichen Jahresverbrauchs der effektiv an der Verbrauchsstätte abgelesene Verbrauch linear auf 12 Monate hochgerechnet.
 6
@@ -157,12 +163,20 @@ der Segmentzuteilung kann eine Zuteilung in das richtige Segment
 unabhängig der Jahresverbrauchsanalyse erfolgen.
 7
 Verbrauchsstätten von Baustellen und temporären Anlagen werden
-dem Segment small zugewiesen. 5)
+dem Segment small zugewiesen.
 8
-Die Definition der Verbrauchsstätte richtet sich nach dem Bundesrecht.
+Beansprucht eine Verbrauchsstätte den Tarif „IWB Strom Wärme“, so
+kann dies nur in Kombination mit dem Netznutzungstarif „unterbrechbare Verbraucher“ und unter Einhaltung der technischen Werkvorschriften TAB bewilligt werden. Ebenfalls darf in diesem Fall die
+Kundin oder der Kunde mit ihren oder seinen unterbrechbaren Verbrauchern (z.B. Wärmepumpen, Grossboiler usw.) weder direkt noch
+durch Vermittlung einer Drittperson am Regelleistungs- bzw. am Regelenergiemarkt teilnehmen. 5)
+9
+Beim Tarif für unterbrechbare Verbraucher wird der Netzzugang bis
+zu dreimal täglich für bis zu zwei Stunden durch IWB unterbrochen.
+Der Zeitpunkt und die Dauer der Unterbrechungen werden durch
+IWB bestimmt. 6)
 5
 
-§ 7. 6)
+§ 7. 7)
 
 Tarife
 
@@ -175,6 +189,26 @@ small
 
 8,15 Rp./kWh
 
+§ 6 Abs. 8 in der Fassung des VR-Beschlusses vom 27. 6. 2014 (wirksam seit 1.
+1. 2015). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+6)
+§ 6 Abs. 9 beigefügt durch VR-Beschluss vom 27. 6. 2014 (wirksam seit 1. 1.
+2015). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+7)
+§ 7 in der Fassung des VR-Beschlusses vom 27. 6. 2014 (wirksam seit 1. 1.
+2015). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+5)
+
+3
+
+772.430
+
+Energie- und Wasserversorgung
+
+Einfachtarif
 small plus
 
 6,95 Rp./kWh
@@ -195,7 +229,11 @@ big plus
 
 -
 
-§ 8. 7)
+Wärme
+
+6.80 Rp./kWh
+
+§ 8. 8)
 Der Doppeltarif beträgt:
 
 1
@@ -215,29 +253,6 @@ small plus
 7,80 Rp./kWh
 
 6,10 Rp./kWh
-
-§ 6 Abs. 7 in der Fassung des VR-Beschlusses vom 12. 7. 2013 (wirksam seit 1.
-1. 2014). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
-Siehe diesbezüglich Anhang.
-6)
-§ 7 in der Fassung des VR-Beschlusses vom 12. 7. 2013 (wirksam seit 1. 1.
-2014). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
-Siehe diesbezüglich Anhang.
-7)
-§ 8 in der Fassung des VR-Beschlusses vom 12. 7. 2013 (wirksam seit 1. 1.
-2014). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
-Siehe diesbezüglich Anhang.
-5)
-
-3
-
-772.430
-
-Energie- und Wasserversorgung
-
-Normaltarif
-
-Spartarif
 
 medium
 
@@ -283,6 +298,18 @@ einer stark von der Norm abweichenden Bezugscharakteristik Energielieferverträg
 Die IWB verkaufen ihre Ökostromzertifikate auf vertraglicher Basis.
 1
 
+8)
+
+4
+
+§ 8 in der Fassung des VR-Beschlusses vom 12. 7. 2013 (wirksam seit 1. 1.
+2014). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+
+Elektrische Energie: Gebührentarif
+
+772.430
+
 B. Kunden mit eingefordertem Netzzugang
 § 11.
 
@@ -306,13 +333,7 @@ nachkommt.
 Die IWB können dieser Endverbraucherin, resp. diesem Endverbraucher eine vertragliche Belieferung anbieten.
 1
 
-4
-
-Elektrische Energie: Gebührentarif
-
 § 13.
-
-772.430
 
 Tarif
 
@@ -334,9 +355,16 @@ nach dem 1. Januar 2012, welcher mit den in dieser Verordnung festgelegten Tarif
 1
 
 Schlussbestimmung
-Der Gebührentarif ist zu publizieren. Er wird per 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt wird der Gebührentarif der Industriellen Werke Basel für die elektrische Energie vom 28. Juni 2010 aufgehoben.
 
 5
+
+772.430
+
+Energie- und Wasserversorgung
+
+Der Gebührentarif ist zu publizieren. Er wird per 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt wird der Gebührentarif der Industriellen Werke Basel für die elektrische Energie vom 28. Juni 2010 aufgehoben.
+
+6
 
 Elektrische Energie: Gebührentarif
 
@@ -354,6 +382,17 @@ gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode.
 Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2014, der zu
 den damals gültigen Tarifen in Rechnung gestellt wird, und in einen
 Anteil nach dem 1. Januar 2014, welcher mit den in dieser Änderung
+festgelegten Tarifen in Rechnung gestellt wird.
+
+Übergangsbestimmung aus Abschn. II des VR-Beschlusses vom
+27. 6. 2014 (wirksam seit 1. 1. 2015) betreffend § 6 Abs. 2, 4, 8 und
+9, § 7:
+Die Verrechnung von Bezügen, die vor und nach Wirksamwerden
+dieser Änderung getätigt wurden, beruht auf der Annahme eines
+gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode.
+Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2015, der zu
+den damals gültigen Tarifen in Rechnung gestellt wird, und in einen
+Anteil nach dem 1. Januar 2015, welcher mit den in dieser Änderung
 festgelegten Tarifen in Rechnung gestellt wird.
 
 1
