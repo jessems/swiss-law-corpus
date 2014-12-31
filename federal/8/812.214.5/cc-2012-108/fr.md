@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/108"
 title: "Ordonnance du 2 décembre 2011 sur les émoluments de l'Institut suisse des produits thérapeutiques (Ordonnance sur les émoluments des produits thérapeutiques, OEPT)"
 short: "OEPT"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/108/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-108-20130101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/108/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-108-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ Ordonnance
 sur les émoluments de l’Institut suisse des produits
 thérapeutiques
 (Ordonnance sur les émoluments des produits thérapeutiques, OEPT)
-du 2 décembre 2011 (Etat le 1er janvier 2013)
+du 2 décembre 2011 (Etat le 1er janvier 2015)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’institut),
 vu l’art. 72, let. f, de la loi du 15 décembre 2000 sur les produits thérapeutiques
 (LPTh)1,
 arrête:
+
 Art. 1
 
 Emoluments de procédure et taxes de vente
@@ -65,7 +66,6 @@ procédure.
 
 le marché qui met des médicaments ou des transplants standardisés autorisés sur le
 marché en Suisse.
-
 RO 2012 705
 1
 RS 812.21
@@ -174,9 +174,9 @@ Art. 9
 
 Taxes de vente
 
-1 L’institut fixe les taxes de vente par décision sur la base de la déclaration du titulai-
+1 L’institut fixe les taxes de vente par décision sur la base de la déclaration du titu-
 
-re de l’autorisation de mise sur le marché.
+laire de l’autorisation de mise sur le marché.
 2 Le titulaire de l’autorisation de mise sur le marché est tenu de produire une décla-
 
 ration pour chaque année civile. Il y indique le nombre d’emballages de médicaments et d’unités de transplants standardisés mis par lui sur le marché à chaque
@@ -277,11 +277,65 @@ RS 172.041.1
 Ordonnance sur les émoluments des produits thérapeutiques
 
 812.214.5
-Annexe 17
+Annexe 1
+(art. 4, al. 1)
+
+Emoluments de procédure pour médicaments et transplants
+standardisés
+A. Accès au marché
+I. Emoluments pour autorisation de mise sur le marché
+Francs
+
+1.
+
+Emoluments pour autorisation de mise sur le marché
+
+1.1
+
+Autorisation de mise sur le marché de médicaments à usage
+humain (hors médicaments complémentaires et phytomédicaments) et de transplants standardisés
+a. Nouveau principe actif
+b. Médicament biosimilaire selon l’art. 12, al. 4, de l’ordonnance
+de l’Institut suisse des produits thérapeutiques du 22 juin 2006
+sur l’autorisation simplifiée de médicaments et l’autorisation
+de médicaments sur annonce (OASMéd)7
+c. Principe actif connu avec innovation
+d. Principe actif connu sans innovation
+
+1.2
 
 7
 
-Cette annexe n’est pas encore en vigueur (cf. art. 16 al. 2).
+Autorisation de mise sur le marché de médicaments complémentaires et de phytomédicaments et examen de documentations de
+base
+a. Médicament complémentaire et phytomédicament avec indication: nouveau principe actif
+b. Médicament complémentaire et phytomédicament avec indication: principe actif connu
+c. Médicament homéopathique, anthroposophique ou asiatique
+sans indication
+d. Dossier maître pour médicaments homéopathiques ou anthroposophiques
+e. Dossier de base pour médicaments homéopathiques,
+anthroposophiques ou asiatiques
+f. Médicament homéopathique ou anthroposophique sans indication sur présentation d’un dossier réduit
+g. Annonce d’un médicament homéopathique, anthroposophique
+ou asiatique sans indication, par série de 20 annonces ou fraction de série
+h. Documentation de qualité d’un médicament asiatique
+
+70 000.–
+
+70 000.–
+28 000.–
+15 000.–
+
+6 000.–
+3 000.–
+1 500.–
+1 000.–
+1 000.–
+500.–
+200.–
+3 000.–
+
+RS 812.212.23
 
 5
 
@@ -289,22 +343,420 @@ Cette annexe n’est pas encore en vigueur (cf. art. 16 al. 2).
 
 Substances thérapeutiques
 
+Francs
+
+1.3
+
+1.4
+
+1.5
+
+Autorisation de mise sur le marché de médicaments vétérinaires
+a. Nouveau principe actif
+b. Principe actif connu
+c. Médicament complémentaire et phytomédicament avec indication
+d. Annonce selon l’art. 39 OASMéd
+e. Annonce d’un médicament homéopathique ou anthroposophique sans indication, par série de 20 annonces ou fraction
+de série
+Autorisation de mise sur le marché de catégories particulières de
+médicaments ou de médicaments selon une procédure particulière
+a. Préparation à base d’allergènes
+b. Préparation parente à base d’allergènes
+c. Médicament importé (art. 14, al. 2, LPTh)
+d. Médicament à usage humain en co-marketing
+e. Médicament complémentaire ou phytomédicament en comarketing
+f. Médicament à usage vétérinaire en co-marketing
+g. Echantillon de médicament
+Autorisation de mise sur le marché à durée limitée de médicaments contre des maladies mortelles (art. 9, al. 4, LPTh)
+a. Médicament à usage humain ou transplants standardisés
+b. Médicament à usage vétérinaire
+
+2.
+
+Emoluments pour modifications essentielles (art. 12 de
+l’ordonnance du 17 oct. 2001 sur les médicaments; OMéd8)
+
+2.1
+
+Modifications essentielles de médicaments à usage humain (hors
+médicaments complémentaires et phytomédicaments) et de transplants standardisés
+a. Modification d’un organisme génétiquement modifié dans un
+médicament ou de principes actifs fabriqués à l’aide de technologies ou de procédés recombinants
+b. Modification du principe actif
+c. Modification de la forme galénique
+d. Modification ou adjonction d’une indication
+e. Modification ou adjonction d’un dosage
+f. Modification ou adjonction d’une recommandation posologique
+g. Modification ou adjonction d’un mode d’application
+
+8
+
+6
+
+RS 812.212.21
+
+8 000.–
+3 000.–
+1 500.–
+500.–
+200.–
+
+3 000.–
+1 000.–
+4 000.–
+2 500.–
+500.–
+500.–
+1 000.–
+
+15 000.–
+2 000.–
+
+70 000.–
+25 000.–
+20 000.–
+20 000.–
+15 000.–
+10 000.–
+10 000.–
+
+Ordonnance sur les émoluments des produits thérapeutiques
+
+812.214.5
+
+Francs
+
+2.2
+
+Modification essentielle de médicaments complémentaires et de
+phytomédicaments avec indication
+
+3 000.–
+
+2.3
+
+Modification essentielle de médicaments vétérinaires
+
+2 000.–
+
+3.
+
+Emoluments pour modifications soumises à approbation ou à
+l’obligation d’annoncer
+
+3.1
+
+Modifications soumises à approbation avec expertise scientifique
+a. Modification majeure de l’information sur le médicament
+(modifications pertinentes pour la sécurité ou modification de
+plus de 2 rubriques)
+b. Modification mineure de l’information sur le médicament
+(modification de 2 rubriques au plus ou modification seulement de l’information destinée aux patients)
+c. Modification majeure de la qualité
+d. Modification mineure de la qualité
+e. Passage de 3 à 5 ans de la protection complémentaire du premier requérant
+
+3.2
+
+3.3
+
+Modifications soumises à approbation sans expertise scientifique
+a. Modification des données et des textes figurant sur le récipient et le matériel d’emballage d’un médicament (sauf notice
+d’emballage)
+b. Autres modifications sans expertise scientifique
+Modification soumise à l’obligation d’annoncer
+
+5 000.–
+1 500.–
+4 000.–
+1 500.–
+4 000.–
+
+500.–
+1 000.–
+500.–
+
+4.
+
+Emoluments pour d’autres demandes
+
+4.1
+
+Demande d’une autorisation de mise sur le marché en procédure
+rapide pour un médicament à usage humain ou pour des transplants standardisés
+
+5 000.–
+
+Reconnaissance du statut de médicament ou transplant standardisé
+important pour des maladies rares
+a. Médicament à usage humain et transplants standardisés
+b. Médicament à usage vétérinaire
+
+3 000.–
+300.–
+
+Transfert dans une autre catégorie de remise
+a. Médicament à usage humain
+b. Médicament complémentaire ou phytomédicament
+
+8 000.–
+2 000.–
+
+4.2
+
+4.3
+
+5.
+
+Emoluments pour prolongations et renonciations
+
+5.1
+
+Prolongation de l’autorisation de mise sur le marché
+a. d’un médicament
+b. d’un médicament complémentaire ou d’un phytomédicament
+
+500.–
+200.–
+
+7
+
+812.214.5
+
+Substances thérapeutiques
+
+Francs
+
+5.2
+
+c. d’une annonce d’un médicament homéopathique,
+anthroposophique ou asiatique sans indication, par série de
+20 annonces ou fraction de série
+d. de transplants standardisés
+e. d’une préparation à base d’allergènes
+f. d’un médicament à usage vétérinaire
+
+200.–
+200.–
+200.–
+200.–
+
+Renonciation à l’autorisation de mise sur le marché
+
+200.–
+
+II. Emoluments pour libérations de lots
+Francs
+
+1.
+2.
+
+Emoluments pour l’examen des spécifications de la qualité dans
+le cadre d’une libération de lots
+
+2 000.–
+
+Emoluments pour l’examen d’un pool plasmatique dans le cadre
+d’une libération de lots
+
+300.–
+
+III. Emoluments pour essais cliniques
+Francs
+
+1.
+
+2.
+
+8
+
+Emoluments pour l’autorisation d’un essai clinique
+a. de thérapie génique somatique ou portant sur des médicaments contenant des microorganismes génétiquement modifiés
+b. de thérapie génique somatique avec des transplants standardisés contenant des microorganismes génétiquement modifiés
+c. de médicaments (notification)
+d. de transplants standardisés (notification)
+Emoluments pour des modifications d’un essai clinique
+a. de thérapie génique somatique ou portant sur des médicaments contenant des microorganismes génétiquement modifiés
+b. de thérapie génique somatique avec des transplants standardisés contenant des microorganismes génétiquement modifiés
+c. de transplants standardisés
+
+5 000.–
+2 000.–
+1 000.–
+1 000.–
+
+1 000.–
+500.–
+200.–
+
+Ordonnance sur les émoluments des produits thérapeutiques
+
+812.214.5
+
+IV. Emoluments pour autorisations d’exploitation
+Francs
+
+1.
+
+2.
+
+Emoluments pour l’octroi d’autorisations d’exploitation pour
+a. la fabrication de médicaments ou de transplants standardisés
+b. le commerce de gros de médicaments ou de transplants standardisés
+c. l’importation ou l’exportation de médicaments ou de transplants standardisés prêts à l’emploi
+d. le commerce de médicaments ou de transplants standardisés à
+l’étranger à partir de la Suisse
+e. le prélèvement de sang destiné aux transfusions ou à la fabrication de médicaments au sens de l’art. 34 LPTh
+f. le maniement de substances soumises à contrôle
+g. l’adjonction de médicaments vétérinaires aux aliments à l’aide
+des propres installations d’exploitation
+Emoluments pour la modification d’autorisations d’exploitation
+pour
+a. la fabrication de médicaments ou de transplants standardisés
+b. le commerce de gros de médicaments ou de transplants standardisés
+c. l’importation ou l’exportation de médicaments ou de transplants standardisés prêts à l’emploi
+d. le commerce de médicaments ou de transplants standardisés à
+l’étranger à partir de la Suisse
+e. le prélèvement de sang destiné aux transfusions ou à la fabrication de médicaments au sens de l’art. 34 LPTh
+f. le maniement de substances soumises à contrôle
+g. l’adjonction de médicaments vétérinaires aux aliments à l’aide
+des propres installations d’exploitation
+
+500.–
+500.–
+500.–
+500.–
+500.–
+500.–
+500.–
+
+200.–
+200.–
+200.–
+200.–
+200.–
+200.–
+200.–
+
+3.
+
+Emoluments pour l’importation ou l’exportation
+
+3.1
+
+Importation de médicaments, de transplants standardisés, de sang
+ou de produits sanguins
+
+100.–
+
+Importation ou exportation de substances soumises à contrôle
+a. Importation ou exportation générale
+b. Importation ou exportation unique
+
+200.–
+100.–
+
+3.2
+
+9
+
+812.214.5
+
+Substances thérapeutiques
+
+V. Emoluments pour certificats
+Francs
+
+1.
+
+Emoluments pour certificat d’autorisation d’exploitation
+
+100.–
+
+2.
+
+Emoluments pour certificat de produit
+
+200.–
+
+3.
+
+Emoluments pour certificat de libération de lots
+
+100.–
+
+4.
+
+Emoluments pour autres confirmations
+a. Annexe à un certificat
+b. Confirmations générales
+
+100.–
+100.–
+
+B. Contrôles
+I. Emoluments pour inspections
+Francs
+
+Emoluments pour inspection par heure et par inspecteur
+
+200.–
+
+II. Emoluments pour le contrôle des charges d’une autorisation de mise
+sur le marché
+Francs
+
+1.
+2.
+
+3.
+4.
+
+10
+
+Emoluments pour un rapport PSUR (Periodic Safety Update
+Report)
+
+1 500.–
+
+Emoluments pour des charges relatives aux parties préclinique ou
+clinique
+a. Médicament à usage humain
+b. Transplant standardisé
+c. Médicament à usage vétérinaire
+
+4 000.–
+1 000.–
+750.–
+
+Emoluments pour le dossier maître de plasma ou d’un antigène de
+vaccin
+
+3 000.–
+
+Emoluments par charge relative à la qualité
+
+500.–
+
+Ordonnance sur les émoluments des produits thérapeutiques
+
+812.214.5
 Annexe 2
 (art. 5, al. 1)
 
 Suppléments et réductions d’émoluments
 A. Suppléments d’émoluments
-1. Procédure rapide d’autorisation de mise sur le marché pour un médicament
-à usage humain ou des transplants standardisés
+1. Procédure rapide d’autorisation de mise sur le marché pour un
+médicament à usage humain ou des transplants standardisés
 Pour les demandes d’autorisation de mise sur le marché en procédure
-rapide (art. 5 OMéd8), les émoluments pour les autorisations de mise
+rapide (art. 5 OMéd9), les émoluments pour les autorisations de mise
 sur le marché et pour les modifications essentielles selon l’art. 12 OMéd
 augmentent de:
 
 50 %
 
-2. Procédure avec annonce préalable pour un médicament à usage humain
-contenant un nouveau principe actif
+2. Procédure avec annonce préalable pour un médicament à usage
+humain contenant un nouveau principe actif
 Pour les demandes suivantes déposées après une annonce préalable et
 traitées dans un délai réduit de 20%, les émoluments augmentent de:
 –
@@ -324,32 +776,31 @@ humain ou vétérinaire sont réduits après leur reconnaissance comme
 médicament important contre des maladies rares (Orphan drug, MUMS)
 de:
 
-8
-
-6
-
-RS 812.212.21
+9
 
 100 %
 
-Ordonnance sur les émoluments des produits thérapeutiques
+RS 812.212.21
+
+11
 
 812.214.5
+
+Substances thérapeutiques
 
 2. Transplants standardisés
 1.
 
 2.
 
-Pour les transplants standardisés, les émoluments pour les
-autorisations de mise sur le marché, pour les modifications
-essentielles et pour les demandes suivantes sont réduits de:
+Pour les transplants standardisés, les émoluments pour les autorisations de mise sur le marché, pour les modifications essentielles
+et pour les demandes suivantes sont réduits de:
 – procédure rapide d’autorisation de mise sur le marché
-– reconnaissance du statut de transplant standardisé important contre des maladies rares
+– reconnaissance du statut de transplant standardisé important
+contre des maladies rares
 – transfert dans une autre catégorie de remise
-Pour les transplants standardisés, les émoluments pour les
-modifications soumises à approbation ou à l’obligation
-d’annoncer sont réduits de:
+Pour les transplants standardisés, les émoluments pour les modifications soumises à approbation ou à l’obligation d’annoncer sont
+réduits de:
 
 90 %
 
@@ -364,15 +815,16 @@ l’obligation d’annoncer sont réduits de:
 
 4. Préparations à base d’allergènes
 1.
-2.
 
 Pour les préparations à base d’allergènes destinées au diagnostic
 in vivo, les émoluments de procédure sont réduits de:
 
 90 %
 
-Pour les préparations à base d’allergènes, les émoluments pour
-les modifications soumises à approbation ou à l’obligation
+2.
+
+Pour les préparations à base d’allergènes, les émoluments pour les
+modifications soumises à approbation ou à l’obligation
 d’annoncer sont réduits de:
 
 50 %
@@ -380,25 +832,24 @@ d’annoncer sont réduits de:
 5. Produits radiopharmaceutiques
 1.
 
-2.
-
-Pour les produits radiopharmaceutiques, les émoluments pour
-les autorisations de mise sur le marché et pour les modifications
-essentielles sont réduits de:
+Pour les produits radiopharmaceutiques, les émoluments pour les
+autorisations de mise sur le marché et pour les modifications essentielles sont réduits de:
 
 90 %
 
-Pour les produits radiopharmaceutiques, les émoluments pour
-les modifications soumises à approbation ou à l’obligation
+2.
+
+Pour les produits radiopharmaceutiques, les émoluments pour les
+modifications soumises à approbation ou à l’obligation
 d’annoncer sont réduits de:
 
 50 %
 
-7
+12
+
+Ordonnance sur les émoluments des produits thérapeutiques
 
 812.214.5
-
-Substances thérapeutiques
 
 6. Médicaments avec indication exclusivement pédiatrique
 Pour les médicaments avec une indication exclusivement pédiatrique,
@@ -420,23 +871,24 @@ LPTh sont réduits de:
 
 50 %
 
-9. Demandes groupées (annexes 7 et 8 à l’ordonnance du 9 nov. 2001 sur les
-exigences relatives aux médicaments; OEMéd9)
+9. Demandes groupées (annexes 7 et 8 à l’ordonnance du 9 nov. 2001
+sur les exigences relatives aux médicaments; OEMéd10)
 Si une même modification est demandée simultanément et avec une
 documentation identique pour plusieurs médicaments, les émoluments
 pour la deuxième demande et toute demande suivante sont réduits de:
 
-9
-
-8
-
-RS 812.212.22
+10
 
 80 %
 
-Ordonnance sur les émoluments des produits thérapeutiques
+RS 812.212.22
+
+13
 
 812.214.5
+
+Substances thérapeutiques
+
 Annexe 3
 (art. 4, al. 1)
 
@@ -444,47 +896,48 @@ Emoluments de procédure pour dispositifs médicaux
 Francs
 
 1.
-2.
-3.
-4.
-5.
 
-Désignation d’un organe d’évaluation de la conformité pour
-les dispositifs médicaux
+Désignation d’un organe d’évaluation de la conformité pour les
+dispositifs médicaux
 
 5 000.–
 
-Modification de la désignation d’un organe d’évaluation
-de la conformité pour les dispositifs médicaux
+Modification de la désignation d’un organe d’évaluation de la
+conformité pour les dispositifs médicaux
 
 1 000.–
 
-Réception d’une annonce d’essai clinique d’un dispositif
-médical
+3.
+
+Réception d’une annonce d’essai clinique d’un dispositif médical
 
 1 000.–
+
+4.
 
 Examen d’une demande d’autorisation exceptionnelle pour la
 mise sur le marché d’un dispositif médical non conforme
 
 1 000.–
 
-Etablissement d’un certificat d’importation ou d’exportation
-d’un dispositif médical
+5.
+
+Etablissement d’un certificat d’importation ou d’exportation d’un
+dispositif médical
+
+2.
+
+14
 
 300.–
 
-9
+Ordonnance sur les émoluments des produits thérapeutiques
 
 812.214.5
-
-Substances thérapeutiques
-
 Annexe 4
 (art. 4, al. 2)
 
-Taxes de vente de médicaments et de transplants
-standardisés
+Taxes de vente de médicaments et de transplants standardisés
 Echelon
 
 1
@@ -502,8 +955,6 @@ Echelon
 13
 14
 15
-
-10
 
 Prix départ usine du médicament
 ou du transplant standardisé
@@ -546,503 +997,16 @@ dès 1000
 3.1
 5
 
-Ordonnance sur les émoluments des produits thérapeutiques
-
-812.214.5
-Annexe 5
-(art. 4, al. 1)
-
-Emoluments de procédure pour médicaments et transplants
-standardisés
-A. Accès au marché
-I. Emoluments pour autorisation de mise sur le marché
-Francs
-
-1.
-
-Emoluments pour autorisation de mise sur le marché
-
-1.1
-
-Autorisation de mise sur le marché de médicaments à usage
-humain (hors médicaments complémentaires et phytomédicaments) et de transplants standardisés
-a. Nouveau principe actif
-b. Médicament biosimilaire selon l’art. 12, al. 4, de
-l’ordonnance de l’Institut suisse des produits thérapeutiques du 22 juin 2006 sur l’autorisation simplifiée de médicaments et l’autorisation de médicaments sur annonce
-(OASMéd)10
-c. Principe actif connu avec innovation
-d. Principe actif connu sans innovation
-
-1.2
-
-10
-
-Autorisation de mise sur le marché de médicaments complémentaires et de phytomédicaments et examen de documentations de base
-a. Médicament complémentaire et phytomédicament avec
-indication: nouveau principe actif
-b. Médicament complémentaire et phytomédicament avec
-indication: principe actif connu
-c. Médicament homéopathique, anthroposophique ou asiatique sans indication
-d. Dossier maître pour médicaments homéopathiques ou
-anthroposophiques
-e. Dossier de base pour médicaments homéopathiques,
-anthroposophiques ou asiatiques
-f. Médicament homéopathique ou anthroposophique sans
-indication sur présentation d’un dossier réduit
-
-60 000.–
-
-60 000.–
-24 000.–
-13 000.–
-
-6 000.–
-3 000.–
-1 500.–
-1 000.–
-1 000.–
-500.–
-
-RS 812.212.23
-
-11
-
-812.214.5
-
-Substances thérapeutiques
-
-Francs
-
-g.
-h.
-1.3
-
-1.4
-
-1.5
-
-Annonce d’un médicament homéopathique, anthroposophique ou asiatique sans indication, par série de 20 annonces ou fraction de série
-Documentation de qualité d’un médicament asiatique
-
-Autorisation de mise sur le marché de médicaments vétérinaires
-a. Nouveau principe actif
-b. Principe actif connu
-c. Médicament complémentaire et phytomédicament avec
-indication
-d. Annonce selon l’art. 39 OASMéd
-e. Annonce d’un médicament homéopathique ou anthroposophique sans indication, par série de 20 annonces ou fraction de série
-Autorisation de mise sur le marché de catégories particulières
-de médicaments ou de médicaments selon une procédure particulière
-a. Préparation à base d’allergènes
-b. Préparation parente à base d’allergènes
-c. Médicament importé (art. 14, al. 2, LPTh)
-d. Médicament à usage humain en co-marketing
-e. Médicament complémentaire ou phytomédicament en
-co-marketing
-f. Médicament à usage vétérinaire en co-marketing
-g. Echantillon de médicament
-Autorisation de mise sur le marché à durée limitée de médicaments contre des maladies mortelles (art. 9, al. 4, LPTh)
-a. Médicament à usage humain ou transplants standardisés
-b. Médicament à usage vétérinaire
-
-2.
-
-Emoluments pour modifications essentielles (art. 12 OMéd11)
-
-2.1
-
-Modifications essentielles d’un médicament à usage humain
-(hors médicaments complémentaires et phytomédicaments) et
-de transplants standardisés
-a. Modification d’un organisme génétiquement modifié dans
-un médicament ou de principes actifs fabriqués à l’aide de
-technologies ou de procédés recombinants
-b. Modification du principe actif
-c. Modification de la forme galénique
-d. Modification ou adjonction d’une indication
-
-11
-
-12
-
-RS 812.212.21
-
-200.–
-2 500.–
-8 000.–
-3 000.–
-1 500.–
-500.–
-200.–
-
-3 000.–
-1 000.–
-4 000.–
-2 500.–
-500.–
-500.–
-1 000.–
-
-15 000.–
-2 000.–
-
-60 000.–
-21 000.–
-17 000.–
-17 000.–
-
-Ordonnance sur les émoluments des produits thérapeutiques
-
-812.214.5
-
-Francs
-
-e.
-f.
-g.
-2.2
-
-Modification ou adjonction d’un dosage
-Modification ou adjonction d’une recommandation posologique
-Modification ou adjonction d’un mode d’application
-
-13 000.–
-8 500.–
-8 500.–
-
-Modification essentielle de médicaments complémentaires et de
-phytomédicaments avec indication
-
-3 000.–
-
-2.3
-
-Modification essentielle de médicaments vétérinaires
-
-2 000.–
-
-3.
-
-Emoluments pour modifications soumises à approbation ou à
-l’obligation d’annoncer
-
-3.1
-
-Modifications soumises à approbation avec expertise scientifique
-a. Modification majeure de l’information sur le médicament
-(modifications pertinentes pour la sécurité ou modification
-de plus de 2 rubriques)
-b. Modification mineure de l’information sur le médicament
-(modification de 2 rubriques au plus ou modification
-seulement de l’information destinée aux patients)
-c. Modification majeure de la qualité
-d. Modification mineure de la qualité
-e. Passage de 3 à 5 ans de la protection complémentaire du
-premier requérant
-
-4 000.–
-
-Modifications soumises à approbation sans expertise scientifique
-a. Modification des données et des textes figurant sur le
-récipient et le matériel d’emballage d’un médicament
-(sauf notice d’emballage)
-b. Autres modifications sans expertise scientifique
-
-500.–
-1 000.–
-
-3.2
-
-5 000.–
-1 500.–
-4 000.–
-1 500.–
-
-3.3
-
-Modification soumise à l’obligation d’annoncer
-
-500.–
-
-4.
-
-Emoluments pour d’autres demandes
-
-4.1
-
-Demande d’une autorisation de mise sur le marché en procédure
-rapide pour un médicament à usage humain ou pour des transplants standardisés
-
-5 000.–
-
-4.2
-
-Reconnaissance du statut de médicament ou transplant standardisé important pour des maladies rares
-a. Médicament à usage humain et transplants standardisés
-b. Médicament à usage vétérinaire
-
-3 000.–
-300.–
-
-13
-
-812.214.5
-
-Substances thérapeutiques
-
-Francs
-
-4.3
-
-5.
-
-Transfert dans une autre catégorie de remise
-a. Médicament à usage humain
-b. Médicament complémentaire ou phytomédicament
-Emoluments pour prolongations et renonciations
-Prolongation de l’autorisation de mise sur le marché
-a. d’un médicament
-b. d’un médicament complémentaire ou d’un phytomédicament
-c. d’une annonce d’un médicament homéopathique,
-anthroposophique ou asiatique sans indication, par série
-de 20 annonces ou fraction de série
-d. de transplants standardisés
-e. de préparations à base d’allergènes
-f. de médicaments à usage vétérinaire
-
-5.2
-
-8 000.–
-2 000.–
-
-Renonciation à l’autorisation de mise sur le marché
-
-500.–
-200.–
-200.–
-200.–
-200.–
-200.–
-200.–
-
-II. Emoluments pour libérations de lots
-Francs
-
-1.
-2.
-
-Emoluments pour l’examen des spécifications de la qualité dans
-le cadre d’une libération de lots
-
-2 000.–
-
-Emoluments pour l’examen d’un pool plasmatique dans le cadre
-d’une libération de lots
-
-300.–
-
-III. Emoluments pour essais cliniques
-Francs
-
-1.
-
-Emoluments pour l’autorisation d’un essai clinique
-a.
-b.
-c.
-d.
-
-14
-
-de thérapie génique somatique ou portant sur des médicaments contenant des microorganismes génétiquement
-modifiés
-de thérapie génique somatique avec des transplants standardisés contenant des microorganismes génétiquement
-modifiés
-de médicaments (notification)
-de transplants standardisés (notification)
-
-5 000.–
-
-2 000.–
-1 000.–
-1 000.–
-
-Ordonnance sur les émoluments des produits thérapeutiques
-
-812.214.5
-
-Francs
-
-2.
-
-Emoluments pour des modifications d’un essai clinique
-a. de thérapie génique somatique ou portant sur des médicaments contenant des microorganismes génétiquement
-modifiés
-b. de thérapie génique somatique avec des transplants standardisés contenant des microorganismes génétiquement
-modifiés
-c. de transplants standardisés
-
-1 000.–
-500.–
-200.–
-
-IV. Emoluments pour autorisations d’exploitation
-Francs
-
-1.
-
-2.
-
-Emoluments pour l’octroi d’autorisations d’exploitation pour
-a. la fabrication de médicaments ou de transplants standardisés
-b. le commerce de gros de médicaments ou de transplants
-standardisés
-c. l’importation ou l’exportation de médicaments ou de
-transplants standardisés prêts à l’emploi
-d. le commerce de médicaments ou de transplants standardisés à l’étranger à partir de la Suisse
-e. le prélèvement de sang destiné aux transfusions ou à la
-fabrication de médicaments au sens de l’art. 34 LPTh
-f. le maniement de substances soumises à contrôle
-g. l’adjonction de médicaments vétérinaires aux aliments à
-l’aide des propres installations d’exploitation
-Emoluments pour la modification d’autorisations d’exploitation
-pour
-a. la fabrication de médicaments ou de transplants standardisés
-b. le commerce de gros de médicaments ou de transplants
-standardisés
-c. l’importation ou l’exportation de médicaments ou de
-transplants standardisés prêts à l’emploi
-d. le commerce de médicaments ou de transplants standardisés à l’étranger à partir de la Suisse
-e. le prélèvement de sang destiné aux transfusions ou à la
-fabrication de médicaments au sens de l’art. 34 LPTh
-f. le maniement de substances soumises à contrôle
-
-500.–
-500.–
-500.–
-500.–
-500.–
-500.–
-500.–
-
-200.–
-200.–
-200.–
-200.–
-200.–
-200.–
-
 15
 
 812.214.5
 
 Substances thérapeutiques
 
-Francs
+Annexe 511
 
-g.
-3.
-3.1
-3.2
-
-l’adjonction de médicaments vétérinaires aux aliments à
-l’aide des propres installations d’exploitation
-
-Emoluments pour l’importation ou l’exportation
-Importation de médicaments, de transplants standardisés, de
-sang ou de produits sanguins
-Importation ou exportation de substances soumises à contrôle
-a. Importation ou exportation générale
-b. Importation ou exportation unique
-
-200.–
-
-100.–
-200.–
-100.–
-
-V. Emoluments pour certificats
-Francs
-
-1.
-
-Emoluments pour certificat d’autorisation d’exploitation
-
-100.–
-
-2.
-
-Emoluments pour certificat de produit
-
-200.–
-
-3.
-
-Emoluments pour certificat de libération de lots
-
-100.–
-
-4.
-
-Emoluments pour autres confirmations
-a. Annexe à un certificat
-b. Confirmations générales
-
-100.–
-100.–
-
-B. Contrôles
-I. Emoluments pour inspections
-Francs
-
-Emoluments pour inspection par heure et par inspecteur
+11
 
 16
 
-200.–
-
-Ordonnance sur les émoluments des produits thérapeutiques
-
-812.214.5
-
-II. Emoluments pour le contrôle des charges d’une autorisation de mise
-sur le marché
-Francs
-
-1.
-2.
-
-3.
-4.
-
-Emoluments pour un rapport PSUR (Periodic Safety Update
-Report)
-
-1 500.–
-
-Emoluments pour des charges relatives aux parties préclinique
-ou clinique
-a. Médicament à usage humain
-b. Transplant standardisé
-c. Médicament à usage vétérinaire
-
-4 000.–
-1 000.–
-750.–
-
-Emoluments pour le dossier maître de plasma ou d’un antigène
-de vaccin
-
-3 000.–
-
-Emoluments par charge relative à la qualité
-
-500.–
-
-17
-
-812.214.5
-
-18
-
-Substances thérapeutiques
+Cette annexe n’est plus en vigueur (cf. art. 16 al. 3).
