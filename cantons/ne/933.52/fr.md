@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.52"
 title: "Loi d'introduction de la loi fédérale sur les jeux de hasard et les maisons de jeu"
 lang: "fr"
-version: "2000-12-20"
-source: "https://www.lexfind.ch/tolv/60501/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/60503/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11449"
 format: "pdf"
 ---
@@ -15,8 +15,12 @@ octobre
 2000
 
 Loi
-d'introduction de la loi fédérale sur les jeux de
-hasard et les maisons de jeu (LILMJ)
+d'introduction de la loi fédérale sur les jeux de hasard et
+les maisons de jeu (LILMJ)
+
+Etat au
+er
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les jeux de hasard et les maisons de jeu (loi sur les
@@ -58,7 +62,10 @@ jeu;
 e) conclure avec la Commission fédérale des maisons de jeu des conventions
 de collaboration pour la surveillance des maisons de jeu et la poursuite des
 infractions.
-FO 2000 No 84
+
+o
+
+FO 2000 N 84
 1)
 RS 935.52
 2)
@@ -95,7 +102,6 @@ Le Conseil d'Etat peut, dans le cadre de l'examen de la demande de
 concession d'implantation, demander au requérant de produire le dossier
 complet de demande de concession d'exploitation et toutes autres pièces
 utiles, dans les limites des dispositions relatives à la protection des données.
-
 2
 
 Il peut subordonner son agrément à des conditions telles que:
@@ -127,15 +133,7 @@ Il transmet sa prise de position au Conseil d'Etat dans le délai imparti.
 
 L'agrément communal ou son refus ne constitue pas une décision au sens de
 la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979.
-Statut cantonal
-
-Art. 6 1Les maisons de jeu ne sont pas des établissements publics au sens
-de la loi sur les établissements publics, du 1er février 1993.
-2
-
-A l'exception des dispositions relatives aux heures d'ouverture et de
-fermeture, la loi sur les établissements publics est applicable aux cafésrestaurants, bars ou autres débits de mets ou de boissons situés dans
-l'enceinte d'une maison de jeu.
+Art. 64)
 Contrôles
 cantonaux
 
@@ -146,14 +144,23 @@ respectées pendant toute la durée de validité de la concession d'implantation
 Il peut, par le biais d'un service qu'il a désigné, procéder à tout contrôle
 nécessaire portant sur l'impôt cantonal sur le produit brut des jeux ainsi que
 sur le respect des conditions essentielles à l'agrément cantonal.
-
-2
-
-933.52
 3
 
 Il peut exiger en tout temps de la maison de jeu la production de toutes pièces
 jugées utiles pour son contrôle.
+
+4)
+
+2
+
+Abrogé selon L du 18 février 2014 (RSN 933.10; FO 2014 N° 11) avec effet au 1
+2015
+
+er
+
+janvier
+
+933.52
 4
 
 Il signale à la Commission fédérale des maisons de jeu toute violation des
@@ -200,31 +207,32 @@ droit antérieur
 1. Loi sur la police
 du commerce
 
-Art. 10 La loi sur la police du commerce, du 30 septembre 19914), est
+Art. 10 La loi sur la police du commerce, du 30 septembre 19915), est
 modifiée comme suit:
-Art. 575);
+Art. 576);
 
 2. Loi sur les
 établissements
 publics
 
-Art. 11 La loi sur les établissements publics, du 1er février 19936), est
-modifiée comme suit:
-
-4)
+Art. 11 La loi sur les établissements publics, du 1er février 19937), est modifiée
+comme suit:
+Art. 38)
+Art. 249)
 5)
 6)
+7)
+8)
 
 RSN 941.01
 Texte inséré dans ladite L
 RSN 933.10
+Texte inséré dans ladite L
 
 3
 
 933.52
-Art. 37)
-Art. 248)
-Art. 769)
+Art. 7610)
 Référendum et
 entrée en vigueur
 
@@ -242,12 +250,10 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 20 décembre 2000.
 L'entrée en vigueur est immédiate.
 
-7)
-8)
 9)
+10)
 
 4
 
-Texte inséré dans ladite L
 Texte inséré dans ladite L
 Texte inséré dans ladite L
