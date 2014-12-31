@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.411"
 title: "Ordonnance sur l'organisation gérontologique"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50956/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/50959/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9635"
 format: "pdf"
 ---
@@ -26,9 +26,16 @@ d'application
 
 Article premier 1 La présente ordonnance constitue la réglementation
 générale d'exécution de la loi sur l'organisation gérontologique.
-2
+2 Elle s'applique aux institutions suivantes :
 
-Elle s'applique aux institutions suivantes :
+
+
+
+
+
+
+
+
 services d'aide ou de soins liés au maintien à domicile;
 centres de jour;
 lits d'accueil de nuit;
@@ -48,18 +55,18 @@ institutions
 Art. 3 Le Département de la Santé et des Affaires sociales (ci-après : "le
 Département") arrête la définition des différentes institutions dans le catalogue
 des prestations de la planification médico-sociale.
-
-1
-
-810.411
-
 CHAPITRE II : Autorisation d'exploiter
 SECTION 1 : Généralités
+
 En général
 
 Art. 4 L'autorisation d'exploiter est délivrée à l'institution qui, eu égard à sa
 mission, aux prestations offertes et, le cas échéant, à la capacité d'accueil
 prévue, satisfait aux exigences suivantes :
+
+1
+
+810.411
 a) elle est dirigée par une personne qui possède la formation ou les titres
 requis; le Département peut, à titre provisoire et pour une durée de quatre
 ans au plus, reconnaître comme responsable une personne qui s'est
@@ -78,18 +85,17 @@ adaptée à la nature et à l'étendue des risques liés à son activité;
 h) elle s'engage à fournir de manière régulière au Service de la santé toutes
 les données statistiques requises par les autorités fédérales et cantonales.
 SECTION 2 : Procédure
-
 Requête
 
 Art. 5 1 L'institution qui entend obtenir une autorisation d'exploiter présente
 une demande écrite dans ce sens au Service de la santé, à l'intention du
 Département.
-2
+2 Le
 
 Pièces requises
 et informations
 
-Le Service de la santé instruit le dossier.
+Service de la santé instruit le dossier.
 
 Art. 6 La demande est accompagnée des informations et documents
 suivants :
@@ -100,11 +106,6 @@ l'institution et des prestations offertes par cette dernière;
 d) les données précises sur la capacité de prise en charge;
 e) la description et les plans des locaux affectés à l'exploitation de
 l'institution;
-
-2
-
-810.411
-
 f) le dossier personnel du responsable de l'institution comprenant son
 curriculum vitae, des copies de ses diplômes et autres titres, un extrait du
 casier judiciaire, une attestation de l'Office des poursuites et faillites, un
@@ -114,6 +115,11 @@ ainsi qu'un organigramme;
 h) le descriptif du système de gestion globale de la qualité;
 i) le règlement interne de l'institution et la procédure de gestion des plaintes
 des patients;
+
+2
+
+810.411
+
 j) une attestation d'assurance en responsabilité civile;
 k) un plan financier et un bilan;
 l) pour les centres de jour, l'accord des communes concernées et
@@ -151,15 +157,9 @@ Renouvellement
 Art. 10 1 La requête en renouvellement de l'autorisation doit être présentée
 au moins six mois à l'avance au Service de la santé à l'intention du
 Département.
-2
+2 Le Département examine si les conditions pour l'octroi de l'autorisation sont
 
-Le Département examine si les conditions pour l'octroi de l'autorisation sont
 toujours remplies.
-
-3
-
-810.411
-
 Modifications
 
 Art. 11 1 L'institution qui entend procéder à des modifications sur des
@@ -167,9 +167,11 @@ Art. 11 1 L'institution qui entend procéder à des modifications sur des
 préalablement une requête au Service de la santé à l'intention du
 Département. La requête comporte la description détaillée des modifications
 et les pièces justificatives qui s'y rapportent.
-2
+2 Le Département modifie l'autorisation d'exploiter en conséquence.
 
-Le Département modifie l'autorisation d'exploiter en conséquence.
+3
+
+810.411
 
 CHAPITRE III : Reconnaissance d'utilité publique
 SECTION 1 : Conditions
@@ -182,8 +184,10 @@ b) répondre à un besoin et correspondre à la planification médico-sociale
 cantonale;
 c) recevoir et traiter toutes les personnes dont l'état de santé relève de la
 mission qui lui est reconnue, en fonction de ses possibilités d'accueil;
-d) respecter la convention collective de la branche et respecter l'égalité entre
-hommes et femmes;
+8)
+d) respecter la convention collective de la branche ou offrir les conditions de
+travail usuelles dans la région et respecter l'égalité entre hommes et
+femmes;
 e) garantir une offre de formation continue adéquate à son personnel;
 f) utiliser un plan comptable reconnu par le Département;
 g) sur demande du Département, utiliser un outil uniforme d'informatisation
@@ -198,17 +202,8 @@ Requête
 Art. 13 1 L'institution qui entend obtenir sa reconnaissance d'utilité publique
 présente à cette fin une requête motivée au Service de la santé, à l'intention
 du Département.
-2
-
-La demande peut être présentée en tout temps.
-
-3
-
-Le Service de la santé instruit le dossier.
-
-4
-
-810.411
+2 La demande peut être présentée en tout temps.
+3 Le Service de la santé instruit le dossier.
 
 Pièces requises
 et informations
@@ -217,13 +212,17 @@ Art. 14 L'institution joint à sa requête les informations et documents suivant
 a) un plan financier équilibré et un plan de trésorerie portant sur une durée
 minimum de trois ans, le budget et, le cas échéant, le bilan et les comptes
 de l'institution;
-b) les documents attestant le respect de la convention collective de travail en
-vigueur dans la branche;
+b)8) les documents attestant le respect de la convention collective de la
+branche ou l'offre des conditions de travail usuelles dans la région et le
+respect de l'égalité entre hommes et femmes;
 c) la désignation de l'organe de révision et, le cas échéant, le dernier rapport
 de révision;
 d) la stratégie de l'institution;
-e) les autres renseignements requis par le Service de la santé.
 
+4
+
+810.411
+e) les autres renseignements requis par le Service de la santé.
 Obligation de
 renseigner
 
@@ -241,13 +240,12 @@ Modalités
 Art. 17 1 Le Département peut limiter la reconnaissance d'utilité publique à
 certaines catégories de prestations ou de bénéficiaires ou l'assortir de
 conditions.
-2
+2 La
 
-La reconnaissance d'utilité publique est octroyée en principe pour quatre
+reconnaissance d'utilité publique est octroyée en principe pour quatre
 ans. Elle prend fin au plus tard en même temps que l'autorisation d'exploiter.
-3
+3 Elle est renouvelée, moyennant une demande faite au moins six mois avant
 
-Elle est renouvelée, moyennant une demande faite au moins six mois avant
 l'échéance, pour autant que les conditions de son octroi soient toujours
 remplies.
 Modifications
@@ -257,15 +255,10 @@ Art. 18 1 L'institution qui entend procéder à des modifications sur des
 présenter préalablement une requête au Service de la santé à l'intention du
 Département. La requête comporte la description détaillée des modifications
 et les pièces justificatives qui s'y rapportent.
-2
+2 Si les
 
-Si les conditions de la reconnaissance d'utilité publique sont remplies, le
+conditions de la reconnaissance d'utilité publique sont remplies, le
 Département modifie la reconnaissance en conséquence.
-
-5
-
-810.411
-
 CHAPITRE IV : Surveillance, sanctions
 SECTION 1 : Surveillance
 Accès aux
@@ -277,29 +270,29 @@ mandataire disposent, sous la responsabilité du médecin cantonal, d'un libre
 accès aux locaux, aux documents concernant l'organisation de l'institution,
 aux dossiers du personnel et des patients, des résidants ou des bénéficiaires,
 sous réserve des dispositions légales sur la protection des données.
-2
+2 Le personnel ainsi que les patients, résidants ou bénéficiaires peuvent être
 
-Le personnel ainsi que les patients, résidants ou bénéficiaires peuvent être
 entendus.
+
+5
+
+810.411
+
 Visites
 
 Art. 20 1 Le Service de la santé ou le mandataire désigné procède, s'il y a
 lieu, à une visite de l'établissement lorsqu'une demande d'autorisation
 d'exploiter ou de renouvellement de celle-ci est déposée.
-2
+2 Les visites de contrôle sont, en règle générale, annoncées; elles sont suivies
 
-Les visites de contrôle sont, en règle générale, annoncées; elles sont suivies
 d'une restitution orale et de la remise d'un rapport de visite en présence des
 personnes chargées du contrôle et d'un représentant du Service de la santé.
+3 Le Service de la santé peut procéder à une visite sans préavis lorsque les
 
-3
-
-Le Service de la santé peut procéder à une visite sans préavis lorsque les
 circonstances l'exigent, notamment en cas de plainte ou de manquements
 présumés graves ou lorsque l'efficacité du contrôle en dépend. Le mandataire
 ne peut procéder à une visite sans préavis que sur demande spécifique du
 Service de la santé.
-
 Mesures
 correctrices
 
@@ -314,68 +307,57 @@ Autorisation
 d'exploiter
 
 Art. 22 1 Le retrait de l'autorisation d'exploiter est rendu public.
-2
+2 Le Département prend les mesures rendues nécessaires à la suite du retrait
 
-Le Département prend les mesures rendues nécessaires à la suite du retrait
 de l'autorisation d'exploiter. Il garantit la prise en charge et la sécurité des
 patients.
+3 L'Etat ne répond pas des conséquences financières résultant du retrait de
+
+l'autorisation d'exploiter.
+Reconnaissance
+d'utilité publique
+
+1 Le retrait de l'autorisation d'exploiter entraîne celui de la
+Art. 23
+reconnaissance d'utilité publique.
+2 Lorsque le Service de la santé
+
+constate que les conditions d'octroi de la
+reconnaissance d'utilité publique ne sont plus remplies, il en informe sans
+délai le Département. Ce dernier impartit un délai à l'institution pour
+régulariser la situation.
+3 Si l'institution ne prend pas les mesures exigées dans le délai imparti, le
+
+Département lui retire la reconnaissance d'utilité publique.
 
 6
 
 810.411
 
-3
-
-L'Etat ne répond pas des conséquences financières résultant du retrait de
-l'autorisation d'exploiter.
-Reconnaissance
-d'utilité publique
-
-Art. 23 1 Le retrait de l'autorisation d'exploiter entraîne celui de la
-reconnaissance d'utilité publique.
-2
-
-Lorsque le Service de la santé constate que les conditions d'octroi de la
-reconnaissance d'utilité publique ne sont plus remplies, il en informe sans
-délai le Département. Ce dernier impartit un délai à l'institution pour
-régulariser la situation.
-3
-
-Si l'institution ne prend pas les mesures exigées dans le délai imparti, le
-Département lui retire la reconnaissance d'utilité publique.
 CHAPITRE V : Normes de qualité
 Système de
 qualité
 
 Art. 24 1 Les institutions appliquent les normes de qualité reconnues et les
 directives des associations professionnelles de la branche considérée.
-2
+2 Chaque institution désigne un organe ou une personne responsable de la
 
-Chaque institution désigne un organe ou une personne responsable de la
 gestion globale de la qualité, notamment en matière de santé, de sécurité et
 d'hygiène.
-3
+3 L'institution prend également les mesures nécessaires pour le respect des
 
-L'institution prend également les mesures nécessaires pour le respect des
 droits des patients et la gestion des plaintes.
-4
+4 Le Département peut édicter des directives fixant les exigences en matière
 
-Le Département peut édicter des directives fixant les exigences en matière
 de formation continue et de gestion globale de la qualité.
 Formation
 
 Art. 25 1 Les institutions encouragent la formation continue correspondant
 aux fonctions et aux responsabilités de leur personnel, notamment en matière
 de soins palliatifs, de gérontologie et de prévention de la maltraitance.
-2
+2 Les différents niveaux de formation ainsi que les équivalences peuvent être
 
-Les différents niveaux de formation ainsi que les équivalences peuvent être
 évalués en tout temps par le Département.
-
-7
-
-810.411
-
 CHAPITRE VI : Financement, subventionnement
 SECTION 1 : Subventionnement à l'exploitation
 Généralités
@@ -385,26 +367,23 @@ mesure de couvrir leurs frais d'exploitation par leurs propres ressources
 peuvent, dans les limites de la reconnaissance, bénéficier de subventions de
 l'Etat. Elles mettent cependant tout en œuvre pour tendre à l'autofinancement.
 Elles justifient et documentent leurs démarches dans ce sens.
-2
+2 Le financement résiduel des soins à la charge de l'Etat n'est pas considéré
 
-Le financement résiduel des soins à la charge de l'Etat n'est pas considéré
 comme une subvention à l'exploitation au sens des présentes dispositions.
-
 Requête
-
-Pièces requises
-et information
 
 Art. 27 1 L'institution qui entend obtenir un subventionnement de l'Etat
 présente à cette fin une requête motivée au Service de la santé, à l'intention
 du Gouvernement.
-2
+2 La demande peut être présentée en tout temps.
+3 Le Service de la santé instruit le dossier.
 
-La demande peut être présentée en tout temps.
+7
 
-3
+810.411
 
-Le Service de la santé instruit le dossier.
+Pièces requises
+et information
 
 Art. 28 L'institution joint à sa requête, les informations et documents
 suivants :
@@ -433,11 +412,6 @@ jour, les communes concernées.
 Le contrat précise notamment les missions et les prestations
 subventionnées, les exigences particulières, le plan comptable à utiliser et les
 documents à remettre au Service de la santé.
-
-8
-
-810.411
-
 Institution offrant
 plusieurs
 prestations
@@ -461,14 +435,17 @@ Art. 33 1 Sont considérées comme investissements les dépenses supérieures
 à 10 000 francs, consenties en vue de la constitution des biens de l'institution
 qui génèrent un usage accru ou nouveau et dont la durée d'utilisation s'étend
 sur plusieurs années.
-2
+2 Sauf circonstances exceptionnelles, il n'est pas alloué de subvention directe
 
-Sauf circonstances exceptionnelles, il n'est pas alloué de subvention directe
 pour les dépenses d'investissements. Le cas échéant, l’autorisation du
 Service de la santé est nécessaire.
-3
 
-Les intérêts et amortissements relatifs aux investissements préalablement
+8
+
+810.411
+
+3 Les intérêts et amortissements relatifs aux investissements préalablement
+
 admis par le Département peuvent être pris en compte dans le cadre du
 subventionnement lié à l'exploitation.
 SECTION 3 : Organe de gestion
@@ -476,51 +453,41 @@ Attributions
 
 Art. 34 1 Les responsabilités et les compétences de l'organe de gestion de
 l'institution sont définies dans les statuts.
-2
+2 L'organe de gestion contrôle en particulier l'activité de la direction.
 
 Représentation
 de l'Etat
 
-L'organe de gestion contrôle en particulier l'activité de la direction.
-
 Art. 35 1 L'institution qui perçoit des subventions de l'Etat garantit la
 représentation de ce dernier dans son organe de gestion.
-2
+2 Le Gouvernement désigne les représentants de l'Etat au sein de l'organe de
 
-Le Gouvernement désigne les représentants de l'Etat au sein de l'organe de
 gestion et en informe l'institution. Il arrête leur cahier des charges.
-3
+3 L'institution transmet au Service de la santé la convocation de chacune des
 
-L'institution transmet au Service de la santé la convocation de chacune des
 séances de l'organe de gestion avec l'ordre du jour, ainsi que les procèsverbaux des séances.
+SECTION 4 : Approbation des tarifs
+Approbation des
+tarifs
+
+1 Les institutions soumettent leurs tarifs à l'approbation du
+Art. 36
+Département.
+2 Le Département approuve les tarifs qui correspondent à ceux reconnus dans
+
+le cadre des prestations complémentaires.
+3 Le Département précise par voie de directive les prestations qui doivent être
+
+incluses dans ces tarifs.
+4 L'institution perçoit l'allocation pour impotence dévolue à l'usager dans la
+
+mesure où les prestations fournies correspondent au but de celle-ci.
 
 9
 
 810.411
 
-SECTION 4 : Approbation des tarifs
-Approbation des
-tarifs
-
-1
-Art. 36
-Les institutions soumettent leurs tarifs à l'approbation du
-Département.
-2
-
-Le Département approuve les tarifs qui correspondent à ceux reconnus dans
-le cadre des prestations complémentaires.
-
-3
-
-Le Département précise par voie de directive les prestations qui doivent être
-incluses dans ces tarifs.
-4
-
-L'institution perçoit l'allocation pour impotence dévolue à l'usager dans la
-mesure où les prestations fournies correspondent au but de celle-ci.
 CHAPITRE VII : Dispositions particulières
-
 SECTION 1 : Services d'aide ou de soins liés au maintien à domicile
 Généralités
 
@@ -528,30 +495,30 @@ Art. 37 1 Les services d'aide ou de soins liés au maintien à domicile ont pour
 mission générale d'aider les personnes atteintes dans leur santé ou
 dépendantes à maintenir l'autonomie nécessaire leur permettant de résider à
 leur domicile.
-2
+2 Leurs tâches consistent notamment à :
 
-Leurs tâches consistent notamment à :
-favoriser le maintien à domicile des personnes;
-collaborer activement avec les partenaires, notamment les médecins
+ favoriser le maintien à domicile des personnes;
+ collaborer activement avec les partenaires, notamment les médecins
 traitants, les fournisseurs de soins thérapeutiques et les autres institutions de
 santé;
-participer à la mise en œuvre de la prévention et de la promotion de la santé;
-proposer des mesures de répit, d'accompagnement et de conseil aux
+ participer à la mise en œuvre de la prévention et de la promotion de la santé;
+ proposer des mesures de répit, d'accompagnement et de conseil aux
 proches dans le but de favoriser le maintien à domicile des personnes
 atteintes dans leur santé ou dépendantes.
-
 Champ d'activité
 
 Art. 38 L'institution délimite son champ d'activité ainsi que les conditionscadres de son exploitation en ce qui concerne :
+
+
+
+
+
+
 le type de patients;
 le type de prestations;
 la région couverte;
 les horaires d'intervention;
 les normes de qualité.
-
-10
-
-810.411
 
 SECTION 2 : Services de soins liés au maintien à domicile
 Prestations
@@ -560,11 +527,15 @@ Art. 39 1 L'institution dispense les prestations de soins nécessaires en
 fonction d'une évaluation des besoins effectuée par un infirmier dans chaque
 cas et consignée dans le dossier. Elle peut aussi dispenser des prestations
 thérapeutiques.
-2
+2 L'évaluation des besoins en soins se fait à l'aide d'instruments reconnus par
 
-L'évaluation des besoins en soins se fait à l'aide d'instruments reconnus par
 le Département. Elle comprend l'appréciation de l'état général du patient,
 l'évaluation de son environnement ainsi que celle des soins dont il a besoin.
+
+10
+
+810.411
+
 3
 
 Les soins prodigués relèvent des types de prestations suivants,
@@ -575,23 +546,21 @@ soins aigus et de transition. Ils sont prescrits par un médecin et sont effectu
 par le personnel selon son niveau de formation et ses compétences. Le
 personnel est également autorisé à prodiguer certains types de soins sur la
 base d'une délégation.
-4
+4 Si l'institution intervient dans des appartements protégés, une autorisation
 
-Si l'institution intervient dans des appartements protégés, une autorisation
 spécifique est nécessaire.
 Personnel
 
 Art. 40 1 Chaque institution dispose d'un infirmier responsable, chargé
 d'assurer les prestations de soins et thérapeutiques, et, en principe, d'un
 médecin répondant.
-2
+2 Tout le personnel soignant non-qualifié doit avoir suivi au minimum un cours
 
-Tout le personnel soignant non-qualifié doit avoir suivi au minimum un cours
 d'introduction dans le domaine des soins et de l'accompagnement, tel que le
 cours d'auxiliaire de la Croix-Rouge ou un cours de niveau équivalent.
-3
+3 Le
 
-Le personnel soignant et thérapeutique est impliqué dans les processus
+personnel soignant et thérapeutique est impliqué dans les processus
 d'information et d'assurance qualité de l'organisation.
 Dotation
 
@@ -599,23 +568,14 @@ Art. 41 1 Chaque institution dispose de l'équivalent d'au moins deux postes à
 plein temps de personnel infirmier diplômé au bénéfice d'une autorisation de
 pratiquer sur le territoire cantonal ou, à titre exceptionnel, sur le territoire d'un
 autre canton.
-2
+2 Le personnel infirmier diplômé représente au minimum 20 % du total des
 
-Le personnel infirmier diplômé représente au minimum 20 % du total des
 postes du personnel soignant.
+3 Le personnel non-qualifié ne doit pas représenter plus de 25 % du total des
 
-11
-
-810.411
-
-3
-
-Le personnel non-qualifié ne doit pas représenter plus de 25 % du total des
 postes de personnel soignant.
+4 Les apprentis, les stagiaires et les étudiants ne sont pas compris dans la
 
-4
-
-Les apprentis, les stagiaires et les étudiants ne sont pas compris dans la
 dotation.
 5
 
@@ -623,6 +583,10 @@ Lorsque l'institution est organisée en services régionaux, chaque service
 dispose d'au moins l'équivalent d'un poste à plein temps d'infirmier diplômé au
 bénéfice d'une autorisation de pratiquer sur le territoire cantonal ou, à titre
 exceptionnel, sur le territoire d'un autre canton.
+
+11
+
+810.411
 
 6
 
@@ -637,9 +601,8 @@ domicile doit être porteur d'un diplôme de niveau HES en lien avec son
 activité ou avoir acquis une formation ou une expérience jugée équivalente
 par le Département et justifier d'une expérience pratique de direction ou de
 conduite du personnel de deux ans au minimum.
-2
+2 Il dispose également d'une formation ou d'une expérience spécifique dans le
 
-Il dispose également d'une formation ou d'une expérience spécifique dans le
 domaine médico-social. Le Département peut accorder des dérogations en
 fonction de la taille de l'institution.
 2. Responsabilité
@@ -647,23 +610,19 @@ médicale
 
 Art. 43 1 Le médecin répondant est en charge de l'organisation médicale
 générale de l'institution.
-2
+2 Le médecin répondant est au bénéfice d'une autorisation de pratiquer sur le
 
-Le médecin répondant est au bénéfice d'une autorisation de pratiquer sur le
 territoire cantonal ou, à titre exceptionnel, sur le territoire d'un autre canton, et
 d'une expérience en gériatrie. Dans la mesure du possible, il a suivi une
 formation continue en soins palliatifs et en psychogériatrie.
-
 3
 
 Le médecin répondant peut exercer une surveillance des processus
 médicaux en lien avec le fonctionnement institutionnel.
-
 4
 
 Les médecins traitants des patients répondent des ordres médicaux
 délégués au personnel soignant.
-
 3. Infirmier
 responsable
 
@@ -671,14 +630,7 @@ Art. 44 1 L'infirmier responsable de l'organisation ou d'un service régional es
 au bénéfice d'une formation de niveau tertiaire et dispose d'une autorisation
 de pratiquer sur le territoire cantonal ou, à titre exceptionnel, sur le territoire
 d'un autre canton.
-
-12
-
-810.411
-
-2
-
-Il est également au bénéfice d'une spécialisation en gestion.
+2 Il est également au bénéfice d'une spécialisation en gestion.
 
 SECTION 3 : Services d'aide liés au maintien à domicile
 Buts
@@ -686,29 +638,31 @@ Buts
 Art. 45 1 Les prestataires d'aide liée au maintien à domicile ont pour objectifs
 de permettre aux personnes atteintes dans leur santé ou dépendantes de
 résider à leur domicile et d'apporter un soutien à leur entourage.
-2
 
-Lorsqu'une institution fournit uniquement des prestations d'aide, à l'exclusion
+12
+
+810.411
+
+2 Lorsqu'une institution fournit uniquement des prestations d'aide, à l'exclusion
+
 de tout soin, elle peut renoncer à demander une autorisation d'exploiter au
 Département. Dans ce cas, elle ne peut bénéficier d'une reconnaissance
 d'utilité publique ni de subvention.
-3
+3 Les institutions au bénéfice d'une autorisation d'exploiter appliquent les tarifs
 
-Les institutions au bénéfice d'une autorisation d'exploiter appliquent les tarifs
 approuvés par le Département.
 Prestations
 d'aide
 
-1
+1 Les prestations d'aide s'entendent notamment des tâches
 Art. 46
-Les prestations d'aide s'entendent notamment des tâches
 suivantes :
 
 1. la cuisine, l'alimentation et les courses :
-faire les achats pour la personne, établir un budget;
-préparer ou aider à la préparation ou à la planification des repas, compte
+ faire les achats pour la personne, établir un budget;
+ préparer ou aider à la préparation ou à la planification des repas, compte
 tenu du budget et de l'état de santé de la personne;
-conseiller la personne en matière de cuisine, d'alimentation, de nutrition;
+ conseiller la personne en matière de cuisine, d'alimentation, de nutrition;
 2. la gestion du ménage : entretenir le ménage et exécuter les tâches de
 nettoyage courantes;
 3. l'entretien du linge et des chaussures;
@@ -731,11 +685,6 @@ soins, l'évaluation peut être opérée par l'infirmier concerné.
 
 Le responsable de l'aide à domicile est au bénéfice d'une formation
 reconnue par le Service de la santé.
-
-13
-
-810.411
-
 4
 
 Le Département peut définir les types de prestations qui ne sont pas
@@ -746,22 +695,22 @@ l'usager
 Art. 47 Dans la mesure du possible, le personnel fait participer l'usager aux
 différentes activités.
 
+13
+
+810.411
+
 Dotation
 
-1
+1 Chaque institution dispose du personnel nécessaire à
 Art. 48
-Chaque institution dispose du personnel nécessaire à
 l’accomplissement de ses tâches.
-2
+2 Les tâches ménagères peuvent être confiées à du personnel qui n'est pas
 
-Les tâches ménagères peuvent être confiées à du personnel qui n'est pas
 au bénéfice d'un diplôme, mais qui a suivi au minimum un cours d'introduction
 dans le domaine de l'économie familiale ou de l'aide à domicile.
-3
+3 Les apprentis, les stagiaires et les étudiants ne sont pas compris dans la
 
-Les apprentis, les stagiaires et les étudiants ne sont pas compris dans la
 dotation.
-
 Personnel
 1. Direction
 
@@ -770,9 +719,8 @@ domicile doit en principe être porteur d'un diplôme de niveau HES en lien avec
 son activité, ou avoir acquis une formation ou une expérience jugées
 équivalentes par le Département et justifier d'une expérience pratique de
 direction ou de conduite du personnel de deux ans au minimum.
-2
+2 Le Département peut accorder des dérogations en fonction de la taille de
 
-Le Département peut accorder des dérogations en fonction de la taille de
 l'institution.
 2. Responsable
 de l'aide à
@@ -782,42 +730,38 @@ personnel
 Art. 50 1 L'institution dispose d'un responsable de l'aide à domicile et de
 personnel au bénéfice d'un diplôme en lien avec les prestations fournies qui
 agit sous sa responsabilité.
-2
+2 Le responsable de l'aide à domicile garantit les collaborations nécessaires
 
-Le responsable de l'aide à domicile garantit les collaborations nécessaires
 avec les services de soins à domicile ainsi que les autres partenaires qui
 participent à la prise en charge de la personne.
-
 Financement
 
 Art. 51 Les subventions accordées pour les prestations d'aide à domicile
 sont admises à la répartition des charges de l'action sociale.
+CHAPITRE VIII : Structures intermédiaires
+SECTION 1 : Centres de jour
+
+Généralités
+
+Art. 52 1 Les centres de jour ont pour mission d'offrir un encadrement aux
+personnes âgées dont le maintien à domicile est possible.
+2 Ils permettent aux personnes prises en charge de retrouver ou de maintenir
+
+leur vie sociale, de conserver leur autonomie et leur indépendance et de
+retarder leur entrée dans une institution de prise en charge stationnaire.
 
 14
 
 810.411
 
-CHAPITRE VIII : Structures intermédiaires
-SECTION 1 : Centres de jour
-Généralités
+3 Ils offrent également un soutien aux familles et à l'entourage et permettent
 
-Art. 52 1 Les centres de jour ont pour mission d'offrir un encadrement aux
-personnes âgées dont le maintien à domicile est possible.
-2
-
-Ils permettent aux personnes prises en charge de retrouver ou de maintenir
-leur vie sociale, de conserver leur autonomie et leur indépendance et de
-retarder leur entrée dans une institution de prise en charge stationnaire.
-3
-
-Ils offrent également un soutien aux familles et à l'entourage et permettent
 de les soulager temporairement.
 Modalités
 
 Art. 53 1 Les centres de jour ont en principe un caractère régional.
-2
+2 L'autorisation d'exploiter leur est délivrée lorsqu'une ou plusieurs communes
 
-L'autorisation d'exploiter leur est délivrée lorsqu'une ou plusieurs communes
 desservies ont attesté leur besoin d'accueil en la matière et ont garanti le
 versement du subventionnement éventuel.
 3
@@ -827,49 +771,37 @@ subventionnement, les communes concernées versent ce dernier. Celui-ci est
 pris à la répartition des charges de l'action sociale, jusqu'à concurrence du
 montant admis par le Gouvernement. Le surplus est à la charge des
 communes concernées.
-4
+4 Si le centre de jour est rattaché à un lieu de vie existant, le Département
 
-Si le centre de jour est rattaché à un lieu de vie existant, le Département
 peut prévoir que l'Etat verse directement la subvention octroyée. Le cas
 échéant, cette dernière est également prise à la répartition des charges de
 l'action sociale.
-
 Prestations
 
 Art. 54 1 Les centres de jour offrent des prestations socio-hôtelières et
 d'animation. Ils peuvent également offrir un service de transport et des repas.
-2
-
+2 Ils dispensent leurs prestations en principe cinq jours par semaine.
 3
-
-Ils dispensent leurs prestations en principe cinq jours par semaine.
 
 Dans certaines circonstances, des prestations
 thérapeutiques peuvent également être offertes.
 
 paramédicales
 
-15
-
 et
-
-810.411
-
-4
 
 Si des prestations de soins au sens de la loi fédérale sur l’assurance
 maladie3) sont fournies, une autorisation d'exploiter spécifique est nécessaire.
 Le Département adapte les exigences, notamment en termes de dotation et
 de formation du personnel.
+4
 
 5
 
 Lorsque le centre de jour est rattaché à une institution existante, les
 exigences analogues à celles de l'institution-mère s'appliquent.
+6 Si des prestations de soins au sens la loi fédérale sur l’assurance maladie3)
 
-6
-
-Si des prestations de soins au sens la loi fédérale sur l’assurance maladie3)
 sont fournies, les règles de remboursement par les assureurs-maladie
 s'appliquent selon le type de prestations.
 Personnel
@@ -877,11 +809,14 @@ Personnel
 
 Art. 55 1 La personne responsable du centre de jour dispose d'une formation
 de niveau tertiaire ou jugée équivalente.
-2
 
-Le Département peut préciser les exigences de formation en fonction de la
+15
+
+810.411
+
+2 Le Département peut préciser les exigences de formation en fonction de la
+
 capacité de l'institution et des prestations fournies.
-
 2. Dotation
 
 Art. 56 1 Les centres de jour disposent d’au minimum de 0.25 poste par
@@ -889,36 +824,27 @@ personne prise en charge, toutes catégories confondues, à l’exclusion du
 personnel bénévole, des apprentis et des stagiaires, mais au moins
 l’équivalent de deux postes à plein temps de personnel qualifié ou formé à la
 prise en charge gérontologique.
-2
+2 La dotation minimale en personnel est augmentée lorsque la structure est
 
-La dotation minimale en personnel est augmentée lorsque la structure est
 spécialisée, notamment pour l'accompagnement de personnes atteintes de
 pathologies démentielles ou d'autres atteintes à la santé qui rendent la prise
 en charge plus spécifique.
-
 3
 
 Durant les heures d'ouverture, si le centre de jour accueille plus d'une
 personne, au moins deux employés doivent être présents en permanence.
-
 Infrastructures
 
 Art. 57 1 L'institution dispose d'un espace de vie adapté aux personnes
 accueillies, composé d'une salle commune, d'une salle à manger et d'un
 espace pour le repos aménagé avec des fauteuils relaxants ou des lits.
-2
+2 Le centre de jour doit garantir l'accès aux personnes à mobilité réduite. Il est
 
-Le centre de jour doit garantir l'accès aux personnes à mobilité réduite. Il est
 également équipé de WC et d'une douche adaptés.
 3
 
 Pour le surplus, les centres de jour veillent à respecter les normes
 architecturales reconnues.
-
-16
-
-810.411
-
 SECTION 2 : Lits d'accueil de nuit
 Généralités
 
@@ -934,13 +860,16 @@ Prestations
 
 Art. 59 1 Les prestations offertes dépendent de la structure à laquelle ils sont
 rattachés.
-2
+2 L'accueil est assuré tous les jours et, dans la mesure du possible, un service
 
-L'accueil est assuré tous les jours et, dans la mesure du possible, un service
 de transport est organisé par l'institution.
-3
 
-L'institution fixe les horaires d'arrivée et de sortie ainsi que les prestations
+16
+
+810.411
+
+3 L'institution fixe les horaires d'arrivée et de sortie ainsi que les prestations
+
 offertes.
 Modalités
 
@@ -970,22 +899,17 @@ structure à laquelle sont rattachés les lits d'accueil temporaire.
 Durée maximale
 du séjour
 
-Art. 64 La durée maximale d'un séjour en lit d'accueil temporaire est fixée à
-30 jours consécutifs.
-
-17
-
-810.411
-
+Art. 648) La durée maximale d'un séjour en lit d'accueil temporaire est fixée à
+30 jours consécutifs. Si justifiée, la durée du séjour peut être renouvelée une
+fois pour 30 jours supplémentaires.
 CHAPITRE IX : Lieux de vie
 SECTION 1 : Dispositions communes
+
 Infrastructures
 
 Art. 65 1 Les lieux de vie sont dépourvus de barrières architecturales; ils
 répondent aux normes reconnues en matière de constructions adaptées.
-2
-
-L'infrastructure et l'aménagement des locaux comportent au minimum :
+2 L'infrastructure et l'aménagement des locaux comportent au minimum :
 
 1. un bureau ou un local de garde;
 2. des locaux communs en nombre suffisant et de dimensions adaptées;
@@ -993,18 +917,21 @@ L'infrastructure et l'aménagement des locaux comportent au minimum :
 nombre de bâtiments;
 4. un système d'appel du personnel, fixe dans les chambres ou mobile,
 installé également dans tous les sanitaires et les locaux communs.
+
+17
+
+810.411
+
 3
 
 Les infrastructures respectent les prescriptions légales et les normes en
 matière d'hygiène, de sécurité, d'incendie, de respect de l'environnement,
 notamment.
-
 4
 
 Le Département arrête, par voie de directives, les règles de détail
 applicables aux infrastructures, aménagements et équipements des lieux de
 vie.
-
 Contrat
 d'hébergement
 
@@ -1021,7 +948,6 @@ b) les prestations médicales et paramédicales;
 3. les droits et obligations du résidant;
 4. les droits et obligations de l'institution;
 5. l'organisation de la vie quotidienne.
-
 3
 
 Le contrat d'hébergement contient également le règlement interne de
@@ -1030,10 +956,6 @@ l'institution, dont le contenu prévoit au moins les éléments suivants :
 courrier, etc.);
 2. les règles communautaires (circulation, fermeture des portes, participation
 à la vie communautaire, directives anticipées du résidant, etc.);
-
-18
-
-810.411
 3. le mobilier et les objets personnels (inventaire, valeurs, clés, responsabilité
 civile, etc.);
 4. l’entretien du linge;
@@ -1048,29 +970,31 @@ Généralités
 Art. 67 1 Les appartements protégés sont des structures intermédiaires
 offrant un cadre sécurisant permettant de maintenir l'autonomie des
 personnes âgées.
+
+18
+
+810.411
+
 2
 
 Ils se situent de préférence dans une zone urbaine ou villageoise,
 permettant un accès facilité aux infrastructures de proximité telles que
 magasins, cafés et transports publics.
-3
+3 Les appartements protégés peuvent être individuels ou communautaires.
 
 Prestations
 
-Les appartements protégés peuvent être individuels ou communautaires.
-
 Art. 68 1 Les appartements protégés offrent les prestations suivantes :
-un encadrement approprié pour garantir la sécurité des bénéficiaires de
+ un encadrement approprié pour garantir la sécurité des bénéficiaires de
 manière permanente, sous forme notamment d'un système d'alarme ou
 d'appel, de visites régulières de professionnels ou de la présence dans
 l'immeuble d'une personne de référence au bénéfice d'une formation dans le
 domaine des soins et habilitée à mobiliser des services médico-sociaux en
 cas de nécessité;
-la possibilité de participer à des animations et d’obtenir, sur demande, des
+ la possibilité de participer à des animations et d’obtenir, sur demande, des
 prestations socio-hôtelières et thérapeutiques.
-2
+2 Ils dispensent en principe eux-mêmes les prestations de soins; ils disposent
 
-Ils dispensent en principe eux-mêmes les prestations de soins; ils disposent
 à cet effet d'une autorisation d'exploiter une organisation de soins à domicile.
 Dans le cas contraire, ils collaborent avec un service de soins à domicile au
 bénéfice d'une autorisation d'exploiter spécifique pour ce type d'institution.
@@ -1079,32 +1003,26 @@ Personnel
 
 Art. 69 1 La personne responsable des appartements protégés dispose d'une
 formation de niveau tertiaire ou jugée équivalente.
-2
+2 Le Département peut préciser les exigences de formation en fonction de la
 
-Le Département peut préciser les exigences de formation en fonction de la
 capacité de l'institution et des prestations fournies.
-
-19
-
-810.411
-
 Autre personnel
 
 Art. 70 1 Les qualifications du personnel sont en lien avec les prestations
 fournies. Les exigences en matière de soins à domicile s'appliquent par
 analogie.
-2
+2 Pour le surplus, le Département peut édicter des directives.
 
 Infrastructures
-
-Pour le surplus, le Département peut édicter des directives.
 
 Art. 71 1 Les appartements protégés comptent en général deux ou trois
 pièces et une salle de bain. Les usagers disposent en outre d'un espace
 communautaire.
-2
+2 Demeurent réservés les appartements protégés de type communautaire.
 
-Demeurent réservés les appartements protégés de type communautaire.
+19
+
+810.411
 
 SECTION 3 : Etablissements médico-sociaux
 Généralités
@@ -1128,73 +1046,77 @@ calcul
 
 Art. 74 1 Le Département arrête la méthode de calcul de la dotation requise,
 selon l'outil d'évaluation de la charge en soins retenu.
-2
+2 La méthode de calcul précise notamment le pourcentage des postes admis
 
-La méthode de calcul précise notamment le pourcentage des postes admis
 qui doivent être comptabilisés hors de la dotation en personnel exigée,
 notamment l'infirmier chef, l'infirmier chef d’unité de soins et l'encadrement
 pour la formation.
-
 3. Dotation
 
 Art. 75 1 La dotation globale en personnel soignant comprend les infirmiers
-diplômés, les assistants en soins et santé communautaire, les infirmiers
-assistants, les aides soignants et les auxiliaires de santé.
+diplômés, les assistants en soins et santé communautaire (ASSC), les aides
+en soins et accompagnement (ASA) et les auxiliaires de santé.8)
 2
 
 Le Département adapte la liste des professions selon les nouvelles
 formations.
-3
+3 Les apprentis, les stagiaires et les étudiants ne sont pas compris dans la
 
-Les apprentis, les stagiaires et les étudiants ne sont pas compris dans la
 dotation.
+4 Le personnel d'animation n'est en principe pas compris dans la dotation du
 
-20
-
-810.411
-
-4
-
-Le personnel d'animation n'est en principe pas compris dans la dotation du
 personnel soignant; des dispositions particulières sont toutefois possibles en
 fonction de la formation suivie par les intéressés.
-5
+5 La dotation en personnel exigée dans les établissements médico-sociaux est
 
-La dotation en personnel exigée dans les établissements médico-sociaux est
 la suivante :
 a) personnel socio-hôtelier, technique et d'administration, direction et
 personnel d'animation compris : au minimum 0.25 poste par personne
 hébergée, mais au minimum 0.04 poste par résidant pour l'animation;
-b) infirmiers diplômés, assistants en soins et santé communautaire, infirmiers
-assistants certifiés : au minimum 30 % de la dotation requise, dont au
-minimum 15 % d'infirmiers diplômés;
-c) personnel non-qualifié : au maximum 15 % de la dotation requise du
-personnel soignant.
-6
 
-Il est tenu compte, dans les dotations, des prestations fournies par des
+20
+
+810.411
+b)8) infirmiers diplômés et assistants en soins et santé communautaire
+(ASSC) : au minimum 30 % de la dotation requise, dont au minimum
+15 % d'infirmiers diplômés et 15 % d'assistants en soins et santé
+communautaire (ASSC);
+8)
+c)
+auxiliaires de santé : au maximum 20 % de la dotation requise du
+personnel soignant.
+6 Il
+
+est tenu compte, dans les dotations, des prestations fournies par des
 prestataires externes (mandats confiés à des entreprises externes, par
-exemple buanderie et cuisine, et personnel intérimaire).
+exemple buanderie et cuisine, et personnel intérimaire). Cette disposition ne
+s'applique pas aux professionnels indépendants qui interviennent dans
+l'institution tels que les médecins, ergothérapeutes ou physiothérapeutes. 8)
 7
 
-Tout le personnel soignant non qualifié a suivi au minimum un cours
-d'introduction dans le domaine des soins et d'accompagnement, tel que le
-cours d'auxiliaire de la Croix-Rouge ou un cours de niveau équivalent.
-8
+Tout le personnel soignant doit avoir suivi au minimum un cours
+d'introduction dans le domaine des soins et de l'accompagnement, tel que le
+cours d'auxiliaire de la Croix-Rouge ou un cours de niveau équivalent.8)
+8 Chaque établissement médico-social dispose d'un infirmier chef à un taux
 
-Chaque établissement médico-social dispose d'un infirmier chef à un taux
 d'activité de 80 % au moins.
-9
+9 Chaque unité de soins est gérée par un infirmier chef d’unité de soins à un
 
-Chaque unité de soins est gérée par un infirmier chef d’unité de soins à un
 taux d'activité de 60 % au moins.
 10
 
-Chaque établissement médico-social dispose d'au moins une personne,
-désignée par la direction, bénéficiant d'une formation en soins palliatifs.
+Chaque établissement médico-social dispose d'au moins un infirmier
+diplômé, désigné par la direction, bénéficiant d'une formation continue en
+soins palliatifs, en principe niveau certificat d'études avancées (CAS).
 L’établissement encourage la sensibilisation de l'ensemble de son personnel
-à ce domaine. Le Département peut édicter des directives pour d'autres
-thèmes de sensibilisation.
+à ce domaine.8)
+11
+
+Chaque établissement médico-social dispose d'au moins un infirmier
+diplômé, désigné par la direction, bénéficiant d'une formation continue en
+psychogériatrie, en principe niveau certificat d'études avancées (CAS).
+L’établissement encourage la sensibilisation de l'ensemble de son personnel
+à ce domaine.9)
 4. Présence du
 personnel
 infirmier et
@@ -1202,94 +1124,103 @@ soignant
 
 Art. 76 1 Une présence d'au moins 8 heures par jour de personnel infirmier
 diplômé est assurée entre 7 heures et 20 heures.
-2
-
-L’établissement assure en permanence une présence de personnel soignant
-disposant d’au minimum un certificat fédéral de capacité.
-
-21
-
-810.411
+2 …10)
 
 5. Piquet
 
 Art. 77 1 En dehors des heures de présence du personnel infirmier diplômé,
 un service de piquet est organisé par l'institution. Ce service est assuré par un
 infirmier diplômé atteignable en tout temps et capable d'intervenir sur le site
-dans les 30 minutes.
+dans les 45 minutes.8)
+
+21
+
+810.411
+
 2
 
 Les établissements médico-sociaux rédigent à cet effet un protocole de
 piquet qui définit le cadre des interventions.
-
 6. Veille
 
-Art. 78 L’établissement dispose d’au minimum un veilleur qualifié pendant la
-nuit. La dotation globale à cet effet dépend de la structure des bâtiments et de
-la capacité d'accueil de l'institution.
+Art. 788) 1 L’établissement dispose d’au minimum un veilleur disposant d'un
+diplôme d'assistant en soins et santé communautaire (ASSC) ou d'aide en
+soins et accompagnement (ASA) avec une expérience de plus de trois ans
+dans un établissement médico-social. La dotation globale à cet effet dépend
+de la structure des bâtiments et de la capacité d'accueil de l'institution.
+2
 
+Dans des cas particuliers, par exemple pour de petites structures, une
+dérogation peut être accordée par le Département sur la base d'un rapport
+documenté de l'institution et suite à la visite de surveillance.
 Responsabilités
 1. Direction
 
 Art. 79 1 La personne responsable de la direction d'un établissement médicosocial doit satisfaire aux exigences suivantes :
-être porteuse d'un titre universitaire, d'un diplôme HES en lien avec l'activité
+ être porteuse d'un titre universitaire, d'un diplôme HES en lien avec l'activité
 ou d'une expérience jugée équivalente par le Département;
-justifier d'une expérience de gestion et de conduite du personnel dans une
+ justifier d'une expérience de gestion et de conduite du personnel dans une
 fonction à responsabilités importantes d'une durée d'au moins deux ans;
-justifier d'une formation spécifique arrêtée par voie de directive par le
+ justifier d'une formation spécifique arrêtée par voie de directive par le
 Département.
-2
+2 La direction assume la responsabilité générale et financière de l'institution,
 
-La direction assume la responsabilité générale et financière de l'institution,
 sous la surveillance de l'organe de gestion.
 2. Responsabilité
 médicale
 
 Art. 80 1 Les établissements médico-sociaux disposent d'un médecin
 répondant en charge de l'organisation médicale générale de l'institution.
-2
+2 Le médecin répondant est au bénéfice d'une autorisation de pratiquer sur le
 
-Le médecin répondant est au bénéfice d'une autorisation de pratiquer sur le
 territoire cantonal ou, à titre exceptionnel, sur le territoire d'un autre canton, et
 d'une expérience en gériatrie. Dans la mesure du possible, il a suivi une
 formation continue en soins palliatifs et en psychogériatrie.
-
 3
 
 Le médecin répondant peut exercer une surveillance des processus
 médicaux en lien avec le fonctionnement institutionnel.
-
 4
 
 Les médecins traitants des résidants répondent des ordres médicaux
 délégués au personnel soignant.
+2bis. Pharmacien
+répondant
+
+Art. 80a9) Les établissements médico-sociaux disposent d'un pharmacien
+répondant. Un contrat est signé entre l'institution et le pharmacien répondant
+respectant le cahier des charges spécifiques établi par le Département.
+
+22
+
+810.411
+
 3. Responsabilité
 des soins
 infirmiers
 
 Art. 81 1 L'infirmier chef est responsable des soins infirmiers, sous l'autorité
 de la direction. Il doit :
-être titulaire d'un diplôme d'infirmier chef reconnu;
-
-22
-
-810.411
-justifier d'une expérience professionnelle de cinq ans au moins, dont deux
+ être titulaire d'un diplôme d'infirmier chef reconnu;
+ justifier d'une expérience professionnelle de cinq ans au moins, dont deux
 dans un domaine en rapport avec la fonction;
-disposer d'une spécialisation en gestion des services de soins;
-disposer d'une formation complémentaire reconnue correspondant aux
+ disposer d'une spécialisation en gestion des services de soins;
+ disposer d'une formation complémentaire reconnue correspondant aux
 activités de l'établissement.
-2
+2 Il est notamment responsable :
 
-Il est notamment responsable :
+
+
+
+
+4. Autres
+personnes
+responsables
+
 de l'application du processus de soins infirmiers;
 de l'encadrement, de l'évaluation du personnel soignant;
 de la qualité des soins fournis;
 de la prévention des maltraitances.
-
-4. Autres
-personnes
-responsables
 
 Art. 82 1 La direction de l’établissement désigne les personnes qualifiées
 pour la responsabilité de la pharmacie ou du stockage des médicaments, des
@@ -1297,9 +1228,8 @@ soins palliatifs, de la gestion globale de la qualité (santé, sécurité et hy
 de l'animation, de l'intendance, de la cuisine, du service technique
 notamment. Demeure réservée la réglementation en matière de pharmacie,
 de produits thérapeutiques et de stupéfiants.
-2
+2 Lorsque d'autres domaines pertinents nécessitent également la désignation
 
-Lorsque d'autres domaines pertinents nécessitent également la désignation
 d'un responsable, la direction de l’établissement désigne ce dernier.
 3
 
@@ -1314,12 +1244,12 @@ surface utile.
 
 Chaque établissement dispose des locaux, équipements et installations
 suivants :
-au minimum une salle de bain munie d'une baignoire adaptée aux
+ au minimum une salle de bain munie d'une baignoire adaptée aux
 personnes handicapées;
-un WC pour quatre résidants adapté aux personnes handicapées;
-un lavabo par chambre;
-un local de nettoyage avec vidoir par unité de soins et par étage;
-un local destiné à la consultation des patients.
+ un WC pour quatre résidants adapté aux personnes handicapées;
+ un lavabo par chambre;
+ un local de nettoyage avec vidoir par unité de soins et par étage;
+ un local destiné à la consultation des patients.
 
 23
 
@@ -1328,7 +1258,8 @@ un local destiné à la consultation des patients.
 SECTION 4 : Unités de vie de psychogériatrie
 Généralités
 
-Art. 84 1 Les unités de vie de psychogériatrie sont des structures
+1 Les unités de vie de psychogériatrie sont des structures
+Art. 84
 spécialisées dans la prise en charge de personnes souffrant de troubles
 cognitifs majeurs ou du comportement compromettant la vie en collectivité.
 2
@@ -1336,29 +1267,41 @@ cognitifs majeurs ou du comportement compromettant la vie en collectivité.
 Les exigences et critères définis pour les établissements médico-sociaux
 s'appliquent par analogie aux unités de vie de psychogériatrie, sous réserve
 des dispositions ci-après.
-
 Personnel
 
 Art. 85 1 La dotation minimale en personnel soignant des unités de vie de
-psychogériatrie est la suivante : les infirmiers diplômés, les assistants en
-soins et santé communautaire, les infirmiers assistants certifiés représentent
-au minimum 35 % de la dotation requise, dont au minimum 25 % d'infirmiers
-diplômés spécialisés en psychogériatrie.
+psychogériatrie est la suivante :
+
+
+
+
+infirmiers diplômés et assistants en soins et santé communautaire (ASSC) :
+au minimum 40 % de la dotation requise, dont au minimum 20 % d'infirmiers
+diplômés et 20 % d'assistants en soins et santé communautaire (ASSC);
+auxiliaires de santé : au maximum 20 % de la dotation requise.8)
+
 2
 
-L'ensemble du personnel soignant est au bénéfice d'une formation continue
-en psychogériatrie ou d'une expérience jugée équivalente.
-
-3
-
-Une présence de personnel infirmier diplômé est assurée en permanence.
-
+L'ensemble du personnel soignant doit être au bénéfice d'une formation
+continue en psychogériatrie régulière.8)
+3 …10)
 4
 
 La responsabilité des soins infirmiers est assurée par un infirmier chef
 d'unité de soins disposant d'une spécialisation en gestion ainsi que d'une
 formation en psychogériatrie.
+Veille
 
+Art. 85a9) 1 L'établissement dispose d'au minimum un veilleur disposant d'un
+diplôme d'assistant en soins et en santé communautaire (ASSC) avec une
+expérience de plus de trois ans dans un établissement médico-social ou en
+psychogériatrie. La dotation globale à cet effet dépend de la structure des
+bâtiments et de la capacité d'accueil de l'institution.
+2
+
+Dans des cas particuliers, par exemple pour de petites structures, une
+dérogation peut être accordée par le Département sur la base d'un rapport
+documenté de l'institution et suite à la visite de surveillance.
 Infrastructures
 
 Art. 86 1 Les unités de vie de psychogériatrie prennent les mesures de
@@ -1369,11 +1312,14 @@ personnel.
 Les issues des unités de vie de psychogériatrie sont sécurisées en
 permanence.
 
+24
+
+810.411
+
 3
 
 Chaque institution développe un concept de sécurité respectant la dignité
 du patient et favorisant son autonomie.
-
 CHAPITRE X : Emoluments
 Emoluments
 
@@ -1381,12 +1327,8 @@ Art. 87 Les décisions concernant l'octroi, la modification ou le renouvellement
 d'une autorisation d'exploiter ou d'une reconnaissance d'utilité publique, ainsi
 que les autres décisions découlant de la présente ordonnance donnent lieu à
 la perception d'un émolument.
-
-24
-
-810.411
-
 CHAPITRE XI : Voies de droit
+
 Voies de droit
 
 Art. 88 Les décisions prises en vertu de la présente ordonnance sont sujettes
@@ -1404,9 +1346,8 @@ antérieurement à l'entrée en vigueur de la présente ordonnance sont valables
 jusqu'à leur échéance, mais au plus tard quatre ans à compter de cette entrée
 en vigueur. Leur renouvellement doit être demandé conformément à la
 présente ordonnance.
-2
+2 Les institutions en activité à l'entrée en vigueur de la présente ordonnance,
 
-Les institutions en activité à l'entrée en vigueur de la présente ordonnance,
 soumises à autorisation selon la nouvelle législation et qui ne sont pas au
 bénéfice d'une autorisation selon l'ancienne loi, sont tenues de présenter leur
 requête jusqu'au 30 septembre 2011.
@@ -1422,6 +1363,11 @@ Travaux
 Art. 91 1 Lorsqu'une institution doit réaliser des travaux importants pour
 satisfaire aux exigences de la nouvelle législation, le Département lui fixe un
 délai adéquat. Le Département peut imposer certaines mesures provisoires.
+
+25
+
+810.411
+
 2
 
 Le Département peut différer la mise en conformité lorsque celle-ci
@@ -1435,10 +1381,6 @@ communes jurassiennes à l'entrée en vigueur de la présente ordonnance
 doivent présenter leur demande de reconnaissance d'utilité publique et de
 subventionnement jusqu'au 30 avril 2011 au plus tard, sous peine de
 suppression des subventions.
-
-25
-
-810.411
 
 Directives
 
@@ -1471,6 +1413,11 @@ Article 18, alinéa 2
 Abrogé.
 Article 20, alinéa 2
 …6)
+
+26
+
+810.411
+
 Article 21, alinéa 2
 …6)
 Article 23
@@ -1479,11 +1426,6 @@ Article 24
 …6)
 Article 25, lettre b
 …6)
-
-26
-
-810.411
-
 Article26
 …6)
 Article 27
@@ -1512,8 +1454,12 @@ Article 17, alinéa 3
 …6)
 Article 18, alinéa 1
 …6)
-SECTION 2 : Disposition finale
 
+27
+
+810.411
+
+SECTION 2 : Disposition finale
 Entrée en
 vigueur
 
@@ -1524,24 +1470,26 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Charles Juillard
 Le chancelier : Sigismond Jacquod
 
-27
-
-810.411
+Disposition transitoire de la modification du 28 octobre 2014
+Un délai de six mois dès l'entrée en vigueur de la présente modification est
+accordé aux établissements médico-sociaux et aux unités de vie de
+psychogériatrie pour se conformer aux nouvelles exigences qui en découlent.
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
 
 RSJU 810.41
 RS 832.112.31
-RS 832.10
-RSJU 175.1
-RSJU 810.31
-Texte inséré dans ladite ordonnance
-RSJU 810.511.1
+3) RS 832.10
+4) RSJU 175.1
+5) RSJU 810.31
+6) Texte inséré dans ladite ordonnance
+7) RSJU 810.511.1
+8) Nouvelle teneur selon le ch. I de l'ordonnance du 28 octobre 2014, en vigueur depuis le
+1er janvier 2015
+9) Introduit par le ch. I de l'ordonnance du 28 octobre 2014, en vigueur depuis le 1 er janvier
+2015
+10) Abrogé par le ch. I de l'ordonnance du 28 octobre 2014, en vigueur depuis le 1 er janvier
+2015
+2)
 
 28
