@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.11"
 title: "Reglement über die Pflegeheime für Betagte"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/23649/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/23652/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5359"
 format: "pdf"
 ---
@@ -108,7 +108,7 @@ a) entre 15 et 25 % de personnel au bénéfice d’une formation tertiaire ;
 b) entre 10 et 20 % de personnel au bénéfice d’une formation du
 secondaire II.
 Le taux cumulé du personnel de formation tertiaire et du personnel de
-formation secondaire II n’excédera toutefois pas 38 % de la dotation
+formation secondaire II n’excédera toutefois pas 40 % de la dotation
 globale du personnel prévu pour les soins et l’accompagnement.
 3 Pour garantir au mieux la sécurité des résidants et résidantes, la présence
 d’au moins un infirmier ou une infirmière ou un infirmier assistant ou une
@@ -267,7 +267,6 @@ exigences de qualité et de sécurité en vue de l’obtention et du maintien de
 l’autorisation d’exploiter une institution pour personnes âgées.
 CHAPITRE 6
 Coût des soins et frais d’accompagnement
-
 Art. 15
 Calcul du coût des soins et des frais d’accompagnement
 1 Le coût des soins et les frais d’accompagnement correspondent aux
@@ -338,10 +337,10 @@ Fixation du tarif d’accompagnement
 
 Lors de la fixation du tarif des frais d’accompagnement, il est procédé à
 une péréquation partielle, conformément à l’article 22 al. 2 de la loi. La
-péréquation se fait d’une manière telle que les tarifs des degrés de
-dépendance A et B sont majorés de façon que le tarif du degré de
-dépendance D soit au maximum quatre fois supérieur à celui du degré de
-dépendance A.
+péréquation se fait d’une manière telle que les tarifs des niveaux
+d’accompagnement A et B sont majorés de façon que le tarif du niveau
+d’accompagnement D soit au maximum quatre fois supérieur à celui du
+niveau d’accompagnement A.
 CHAPITRE 7
 Participation des pouvoirs publics aux frais d’accompagnement
 Art. 19
@@ -385,9 +384,7 @@ ressources de la personne lui permettent de prétendre à une participation
 pour les frais d’accompagnement, sans que la personne ait droit aux
 prestations complémentaires.
 2 La demande d’allocation pour impotent, ou la décision d’octroi de cette
-allocation, doit être jointe à la demande de prestations complémentaires par
-toute personne dont le degré de dépendance est C ou D. La Direction émet
-des directives.
+allocation, doit être jointe à la demande de prestations complémentaires.
 3 La part des revenus à la disposition des résidants et résidantes pour leurs
 frais personnels est fixée dans l’arrêté d’exécution de la loi sur les
 prestations complémentaires à l’AVS/AI.
@@ -403,6 +400,7 @@ reconnues au sens des dispositions applicables en matière de prestations
 complémentaires. Elle correspond au découvert journalier ainsi calculé.
 2 La participation n’est pas accordée lorsque le découvert journalier est
 inférieur à 2 francs.
+
 8
 
 Etablissements médico-sociaux pour personnes âgées – R
@@ -437,7 +435,6 @@ réclamation peut aussi être consignée dans un procès-verbal que le
 réclamant ou la réclamante doit signer lors d’un entretien personnel.
 2 Les décisions sur réclamation peuvent faire l’objet d’un recours au
 Tribunal cantonal.
-
 Art. 25
 Versement de la participation (art. 24 LEMS)
 1 La participation des pouvoirs publics aux frais d’accompagnement est
