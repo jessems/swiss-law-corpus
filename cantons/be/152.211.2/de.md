@@ -3,169 +3,231 @@ jurisdiction: "BE"
 number: "152.211.2"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Staatskanzlei"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/133601/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/133607/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23823"
 format: "pdf"
 ---
 
+1
+
 152.211.2
-24. April 2014
 
 Direktionsverordnung
 über die Delegation von Befugnissen der Staatskanzlei (DelDV STA)
+vom 24.04.2014 (Stand 01.01.2015)
+
 Die Staatskanzlei des Kantons Bern,
-gestützt auf Artikel 19 Absatz 2 des Personalgesetzes vom 16. September 2004 (PG [BSG 153.01]), Artikel
-14 Absatz 1 Buchstabe b der Personalverordnung vom 18. Mai 2005 (PV [BSG 153.011.1]), Artikel 78
-Absatz 2 des Gesetzes vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG [BSG
-620.0]) und Artikel 153 Absatz 1 der Verordnung vom 3. Dezember 2003 über die Steuerung von Finanzen
-und Leistungen (FLV [BSG 621.1]),
+gestützt auf Artikel 19 Absatz 2 des Personalgesetzes vom 16. September
+2004 (PG1)), Artikel 14 Absatz 1 Buchstabe b der Personalverordnung vom 18.
+Mai 2005 (PV2)), Artikel 78 Absatz 2 des Gesetzes vom 26. März 2002 über die
+Steuerung von Finanzen und Leistungen (FLG 3)) und Artikel 153 Absatz 1 der
+Verordnung vom 3. Dezember 2003 über die Steuerung von Finanzen und
+Leistungen (FLV4)),
 beschliesst:
-1. Gegenstand
+
+1 Gegenstand
 Art. 1
-1 Diese Verordnung regelt die Delegation von Personal- und Ausgabenbefugnissen der Staatskanzlei an
+1
+Diese Verordnung regelt die Delegation von Personal- und Ausgabenbefugnissen der Staatskanzlei an die ihr unterstellten Organisationseinheiten.
+2
 
-die ihr unterstellten Organisationseinheiten.
-2 Nicht Gegenstand der Verordnung sind Ausgaben, die in den Anwendungsbereich der Verordnung vom
+Nicht Gegenstand der Verordnung sind Ausgaben, die in den Anwendungsbereich der Verordnung vom 24. März 2004 über die Besondere Rechnung des
+Regierungsrates5) fallen.
 
-24. März 2004 über die Besondere Rechnung des Regierungsrates [BSG 621.11] fallen.
-2. Befugnisse im Personalbereich
+2 Befugnisse im Personalbereich
 Art. 2
+
 Anstellungsbehörde
 1. Staatsschreiberin oder Staatsschreiber
-Die Staatsschreiberin oder der Staatsschreiber ist zuständig für die Anstellung der ihr oder ihm direkt
-unterstellten Mitarbeiterinnen und Mitarbeiter, sofern nicht der Regierungsrat zuständig ist.
+1
+Die Staatsschreiberin oder der Staatsschreiber ist zuständig für die Anstellung
+der ihr oder ihm direkt unterstellten Mitarbeiterinnen und Mitarbeiter, sofern
+nicht der Regierungsrat zuständig ist.
+
+1)
+
+BSG 153.01
+BSG 153.011.1
+3)
+BSG 620.0
+4)
+BSG 621.1
+5)
+BSG 621.11
+* Änderungstabellen am Schluss des Erlasses
+14-43
+2)
+
+152.211.2
+
+2
+
 Art. 3
 2. Generalsekretariat, Ämter und Personaldienst
-1 Die Vizestaatsschreiberinnen und Vizestaatsschreiber, die Generalsekretärin oder der Generalsekretär,
+1
+Die Vizestaatsschreiberinnen und Vizestaatsschreiber, die Generalsekretärin
+oder der Generalsekretär, die Amtsvorsteherinnen und Amtsvorsteher und die
+Leiterin oder der Leiter des Personaldienstes sind unter Vorbehalt von Absatz 2
+zuständig für die Anstellung ihrer Mitarbeiterinnen und Mitarbeiter.
+2
 
-die Amtsvorsteherinnen und Amtsvorsteher und die Leiterin oder der Leiter des Personaldienstes sind
-unter Vorbehalt von Absatz 2 zuständig für die Anstellung ihrer Mitarbeiterinnen und Mitarbeiter.
-2 Die Anstellung folgender Personen bedarf der vorgängigen Zustimmung der Staatsschreiberin oder des
-
-Staatsschreibers:
+Die Anstellung folgender Personen bedarf der vorgängigen Zustimmung der
+Staatsschreiberin oder des Staatsschreibers:
 a
+b
+c
 
 Generalsekretärin-Stellvertreterin oder Generalsekretär-Stellvertreter,
-
-b
-
 Amtsvorsteher-Stellvertreterinnen und -Stellvertreter,
-
-c
-
 Abteilungsvorsteherinnen und Abteilungsvorsteher.
-
-3 Der Entscheid über die Besetzung oder Wiederbesetzung einer Stelle obliegt in jedem Fall der
-
-Staatsschreiberin oder dem Staatsschreiber.
+3
+Der Entscheid über die Besetzung oder Wiederbesetzung einer Stelle obliegt
+in jedem Fall der Staatsschreiberin oder dem Staatsschreiber.
 Art. 4
 Personalrechtliche Bewilligungen und Anordnungen
-1 Die Befugnis zur Erteilung von personalrechtlichen Bewilligungen und Anordnungen im Sinne der PV
-
-steht unter Vorbehalt von Absatz 2 den Vizestaatsschreiberinnen und Vizestaatsschreiber, der
-Generalsekretärin oder dem Generalsekretär, den Amtsvorsteherinnen und Amtsvorstehern und der
-Leiterin oder dem Leiter des Personaldienstes zu.
-2 Die Staatsschreiberin oder der Staatsschreiber ist zuständig für
+1
+Die Befugnis zur Erteilung von personalrechtlichen Bewilligungen und Anordnungen im Sinne der PV steht unter Vorbehalt von Absatz 2 den Vizestaatsschreiberinnen und Vizestaatsschreiber, der Generalsekretärin oder dem Generalsekretär, den Amtsvorsteherinnen und Amtsvorstehern und der Leiterin
+oder dem Leiter des Personaldienstes zu.
+2
 
 a
+b
+c
+d
 
+Die Staatsschreiberin oder der Staatsschreiber ist zuständig für
 die Bewirtschaftung des Stellenplans (Art. 12 Abs. 1 PV),
-
-b
-
 die Ausrichtung von Leistungsprämien (Art. 85 Abs. 1 PV),
+die Erklärung der Anwendbarkeit anderer Arbeitszeitmodelle (Art. 128
+Abs. 2 PV),
+die Ausdehnung oder Einschränkung des Jahresarbeitszeitsaldos (Art.
+129 Abs. 2 PV).
 
-c
-
-die Erklärung der Anwendbarkeit anderer Arbeitszeitmodelle (Art. 128 Abs. 2 PV),
-
-d
-
-die Ausdehnung oder Einschränkung des Jahresarbeitszeitsaldos (Art. 129 Abs. 2 PV).
-
-3. Ausgabenbefugnisse
-Art. 5
+3 Ausgabenbefugnisse
+Art. 5 *
 Staatsschreiberin oder Staatsschreiber
-Die Staatsschreiberin oder der Staatsschreiber bewilligt folgende Ausgaben:
+1
+Die Staatsschreiberin oder der Staatsschreiber bewilligt unter Vorbehalt der
+Zuständigkeiten nach Artikel 6 und 7 folgende Ausgaben:
 a
-
-neue einmalige Ausgaben:
-100 001 bis 500 000 Franken,
-
 b
-
-neue wiederkehrende Ausgaben:
-50 001 bis 100 000 Franken,
-
 c
-
-gebundene einmalige Ausgaben:
-100 001 bis 1 000 000 Franken,
-
 d
 
-gebundene wiederkehrende Ausgaben:
-100 001 bis 200 000 Franken.
+neue einmalige Ausgaben: bis 500 000 Franken,
+neue wiederkehrende Ausgaben: bis 100 000 Franken,
+gebundene einmalige Ausgaben: bis 1 000 000 Franken,
+gebundene wiederkehrende Ausgaben: bis 200 000 Franken.
+
+3
+
+152.211.2
 
 Art. 6
 Vizestaatsschreiberinnen und Vizestaatsschreiber
-Die Vizestaatsschreiberinnen und Vizestaatsschreiber bewilligen folgende Ausgaben:
+1
+Die Vizestaatsschreiberinnen und Vizestaatsschreiber bewilligen folgende
+Ausgaben ihrer Ämter: *
 a
-
-neue einmalige Ausgaben:
-bis 100 000 Franken,
-
 b
-
-neue wiederkehrende Ausgaben:
-bis 50 000 Franken,
-
 c
-
-gebundene einmalige Ausgaben:
-bis 100 000 Franken,
-
 d
 
-gebundene wiederkehrende Ausgaben:
-bis 100 000 Franken.
+neue einmalige Ausgaben: bis 100 000 Franken,
+neue wiederkehrende Ausgaben: bis 50 000 Franken,
+gebundene einmalige Ausgaben: bis 100 000 Franken,
+gebundene wiederkehrende Ausgaben: bis 100 000 Franken.
 
 Art. 7
-Generalsekretärin oder Generalsekretär, Amtsvorsteherinnen und Amtsvorsteher
-Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher
-bewilligen folgende Ausgaben:
+
+Generalsekretärin oder Generalsekretär, Amtsvorsteherinnen und
+Amtsvorsteher
+1
+Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher bewilligen folgende Ausgaben:
 a
-
-neue einmalige Ausgaben:
-bis 50 000 Franken,
-
 b
-
-neue wiederkehrende Ausgaben:
-bis 25 000 Franken,
-
 c
-
-gebundene einmalige Ausgaben:
-bis 50 000 Franken,
-
 d
 
-gebundene wiederkehrende Ausgaben:
-bis 50 000 Franken
+neue einmalige Ausgaben: bis 50 000 Franken,
+neue wiederkehrende Ausgaben: bis 25 000 Franken,
+gebundene einmalige Ausgaben: bis 50 000 Franken,
+gebundene wiederkehrende Ausgaben: bis 50 000 Franken
 
-4. Weiterdelegation und Stellvertretung
+4 Weiterdelegation und Stellvertretung
 Art. 8
-1 Die Weiterdelegation von Befugnissen im Personal- und Finanzbereich ist unzulässig.
-2 Zulässig bleibt die Stellvertretung im Verhinderungsfall.
+1
+Die Weiterdelegation von Befugnissen im Personal- und Finanzbereich ist unzulässig.
+2
 
-5. Inkrafttreten
+Zulässig bleibt die Stellvertretung im Verhinderungsfall.
 
+5 Inkrafttreten
 Art. 9
+1
 Diese Verordnung tritt am 1. Juni 2014 in Kraft.
+
 Bern, 24. April 2014
+
 Der Staatsschreiber: Auer
-Anhang
-24.4.2014 V
-BAG 14–43, in Kraft am 1. 6. 2014
+
+152.211.2
+
+4
+
+Änderungstabelle - nach Beschluss
+Beschluss
+24.04.2014
+13.11.2014
+13.11.2014
+
+Inkrafttreten
+01.06.2014
+01.01.2015
+01.01.2015
+
+Element
+Erlass
+Art. 5
+Art. 6 Abs. 1
+
+Änderung
+Erstfassung
+geändert
+geändert
+
+BAG-Fundstelle
+14-43
+14-112
+14-112
+
+5
+
+152.211.2
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 5
+Art. 6 Abs. 1
+
+Beschluss
+24.04.2014
+13.11.2014
+13.11.2014
+
+Inkrafttreten
+01.06.2014
+01.01.2015
+01.01.2015
+
+Änderung
+Erstfassung
+geändert
+geändert
+
+BAG-Fundstelle
+14-43
+14-112
+14-112
