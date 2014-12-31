@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.1/versions/1522/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.1/versions/1773/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16389"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz
 
 (StG)
 
-vom 09.04.1998 (Stand 01.01.2013)
+vom 09.04.1998 (Stand 01.01.2015)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -978,6 +978,12 @@ c) ...
 <sup>3</sup> Für gemischte Beteiligungsgesellschaften ermässigt sich die Kapitalsteuer im Verhältnis der Beteiligungen zu den gesamten Aktiven.
 
 <sup>4</sup> Eigenkapital der übrigen juristischen Personen und der kollektiven Kapitalanlagen mit direktem Grundbesitz unter Fr. 50 000.– wird nicht besteuert.
+
+### (2.2.3<sup>bis</sup>.) IIIbis. Mindeststeuer\*
+
+###### Art. 99<sup>bis</sup>\* Steuerberechnung
+
+<sup>1</sup> Die Kapitalgesellschaften und die Genossenschaften entrichten ab dem fünften Geschäftsjahr nach der Gründung eine einfache Mindeststeuer von Fr. 250.–, wenn die einfachen Gewinn- und Kapitalsteuern zusammen diesen Betrag nicht erreichen.
 
 ### (2.2.4.) IV. Minimalsteuer auf Grundstücken
 
@@ -2553,19 +2559,23 @@ c) ...
 
 <sup>1</sup> Dieses Gesetz wird ab 1. Januar 1999 angewendet.
 
-**Übergangsbestimmung des III. Nachtrags vom 28. September 2008**[^52]
+###### Art. 320\* Übergangsbestimmung des X. Nachtrags vom 5. August 2014[^52]
+
+<sup>1</sup> Art. 99bis dieses Erlasses wird auf alle Geschäftsjahre angewendet, die nach dem 31. Dezember 2014 enden.
+
+**Übergangsbestimmung des III. Nachtrags vom 28. September 2008**[^53]
 
 II.
 
 Verluste gelten nach Art. 86 Abs. 1 dieses Erlasses als berücksichtigt, wenn für eine Steuerperiode die Minimalsteuer nach Art. 100 dieses Erlasses nach bisherigem Recht entrichtet wurde.
 
-**Übergangsbestimmung des VI. Nachtrags vom 28. Juli 2009**[^53]
+**Übergangsbestimmung des VI. Nachtrags vom 28. Juli 2009**[^54]
 
 III.
 
 Auf Erbgänge, die vor dem 1. Januar 2010 eröffnet wurden, wird Art. 203bis dieses Erlasses nicht angewendet.
 
-**Übergangsbestimmung des VIII. Nachtrags vom 27. November 2011**[^54]
+**Übergangsbestimmung des VIII. Nachtrags vom 27. November 2011**[^55]
 
 III.
 
@@ -2650,6 +2660,8 @@ nGS 33–116
 | Art. 95 | geändert | 43–159 | 28.09.2008 | *keine Angabe* |
 | Art. 98 | geändert | 43–159 | 28.09.2008 | *keine Angabe* |
 | Art. 99 | geändert | 43–159 | 28.09.2008 | *keine Angabe* |
+| Gliederungstitel 2.2.3<sup>bis</sup>. | eingefügt | 2014-074 | 05.08.2014 | 01.01.2015 |
+| Art. 99<sup>bis</sup> | eingefügt | 2014-074 | 05.08.2014 | 01.01.2015 |
 | Art. 100 | aufgehoben | 43–159 | 28.09.2008 | *keine Angabe* |
 | Art. 101 | aufgehoben | 43–159 | 28.09.2008 | *keine Angabe* |
 | Art. 105 | geändert | 43–159 | 28.09.2008 | *keine Angabe* |
@@ -2756,6 +2768,7 @@ nGS 33–116
 | Art. 316 | aufgehoben | 47–147 | 26.06.2012 | 01.01.2013 |
 | Art. 316<sup>bis</sup> | eingefügt | 43–140 | 10.06.2008 | *keine Angabe* |
 | Art. 317 | geändert | 44–119 | 28.07.2009 | *keine Angabe* |
+| Art. 320 | eingefügt | 2014-074 | 05.08.2014 | 01.01.2015 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -2940,6 +2953,9 @@ nGS 33–116
 | 26.06.2012 | 01.01.2013 | Art. 314 | aufgehoben | 47–147 |
 | 26.06.2012 | 01.01.2013 | Art. 315 | aufgehoben | 47–147 |
 | 26.06.2012 | 01.01.2013 | Art. 316 | aufgehoben | 47–147 |
+| 05.08.2014 | 01.01.2015 | Gliederungstitel 2.2.3<sup>bis</sup>. | eingefügt | 2014-074 |
+| 05.08.2014 | 01.01.2015 | Art. 99<sup>bis</sup> | eingefügt | 2014-074 |
+| 05.08.2014 | 01.01.2015 | Art. 320 | eingefügt | 2014-074 |
 
 [^1]: ABl 1997, 937.
 [^2]: ABl 1997, 1405.
@@ -2992,6 +3008,7 @@ nGS 33–116
 [^49]: Vgl. BG über die Unfallversicherung vom 20. März 1981, SR 832.20.
 [^50]: nGS 41–85 (sGS 811.1).
 [^51]: nGS 41–18 (sGS 811.110).
-[^52]: nGS 43–159.
-[^53]: nGS 44–119.
-[^54]: nGS 47–24.
+[^52]: nGS 2014-074.
+[^53]: nGS 43–159.
+[^54]: nGS 44–119.
+[^55]: nGS 47–24.
