@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Erwerbsersatzverordnung vom 24. November 2004 (EOV)"
 short: "EOV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20130101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Erwerbsersatzgesetz
 834.11
 
 (EOV)
-vom 24. November 2004 (Stand am 1. Januar 2013)
+vom 24. November 2004 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -65,6 +65,7 @@ Kaderbildung von Jugend und Sport (J+S)
 
 Das Bundesamt für Sport bestimmt die Kurse, die nach Artikel 1a Absatz 4 EOG
 Anspruch auf Entschädigung geben.
+
 AS 2005 1251
 1
 SR 830.1
@@ -152,7 +153,7 @@ SR 831.101
 
 834.11
 
-Verordnung
+Erwerbsersatz. V
 
 a.
 
@@ -248,7 +249,7 @@ und 2bis EOG geleistet haben, beträgt die tägliche Grundentschädigung währen
 Grundausbildung im Zivilschutz 80 Prozent des vordienstlichen Durchschnittseinkommens.
 Art. 11
 
-Dauer des Zivildienstes der einer Rekrutenschule entspricht
+Dauer des Zivildienstes, der einer Rekrutenschule entspricht
 (Art. 9 Abs. 3 EOG)
 
 Der Dauer der Rekrutenschule entsprechen:
@@ -293,7 +294,7 @@ Reisekosten von Dritten, welche die Kinder im Haushalt der Dienst leistenden Per
 
 834.11
 
-Verordnung
+Erwerbsersatz. V
 
 Art. 13
 
@@ -353,6 +354,9 @@ b.
 
 den aufbietenden Stellen des Zivilschutzes;
 
+c.
+
+der Vollzugsstelle des Bundes für den Zivildienst sowie ihren Vollzugsbeauftragten;
 SR 836.1
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
@@ -361,14 +365,9 @@ wurde im ganzen Text vorgenommen.
 5
 
 834.11
+d.
 
 Erwerbsersatz
-
-c.
-
-der Vollzugsstelle des Bundes für den Zivildienst sowie ihren Vollzugsbeauftragten;
-
-d.
 
 dem Bundesamt für Sport.
 
@@ -423,11 +422,12 @@ Die Artikel 15–17 gelten sinngemäss.
 
 nach Artikel 14, so gilt Artikel 17 Absatz 1 Buchstabe b EOG sinngemäss auch für
 den Betriebsinhaber oder die Betriebsinhaberin.
+
 6
 
 834.11
 
-Verordnung
+Erwerbsersatz. V
 
 Art. 19
 
@@ -568,7 +568,7 @@ SR 831.111
 
 834.11
 
-Verordnung
+Erwerbsersatz. V
 
 2. Abschnitt: Mindestversicherungsdauer
 Art. 26
@@ -671,9 +671,10 @@ Art. 30
 Entschädigungsanspruch für arbeitsunfähige Mütter
 (Art. 16b Abs. 3 EOG)
 
-1 Eine Mutter, die im Zeitpunkt der Geburt arbeitsunfähig ist oder infolge Arbeitsunfähigkeit die erforderliche Mindesterwerbsdauer nach Artikel 16b Absatz 1 Buchstabe b EOG nicht erfüllt, hat Anspruch auf die Entschädigung, wenn sie bis zur
-Geburt bezogen hat:
+1 Eine Mutter, die im Zeitpunkt der Geburt arbeitsunfähig ist oder infolge Arbeits-
 
+unfähigkeit die erforderliche Mindesterwerbsdauer nach Artikel 16b Absatz 1 Buchstabe b EOG nicht erfüllt, hat Anspruch auf die Entschädigung, wenn sie bis zur
+Geburt bezogen hat:
 a.
 
 eine Entschädigung für Erwerbsausfall bei Krankheit oder Unfall einer Sozial- oder Privatversicherung; oder
@@ -710,7 +711,7 @@ SR 837.0
 
 834.11
 
-Verordnung
+Erwerbsersatz. V
 
 4. Abschnitt: Berechnung der Entschädigung
 Art. 31
@@ -820,29 +821,29 @@ aber weniger als
 
 9 400
 17 200
-21 700
-24 000
-26 300
-28 600
-30 900
-33 200
-35 500
-37 800
-40 100
-42 400
+21 900
+24 200
+26 500
+28 800
+31 100
+33 400
+35 700
+38 000
+40 300
+42 600
 
 17 200
-21 700
-24 000
-26 300
-28 600
-30 900
-33 200
-35 500
-37 800
-40 100
-42 400
-44 700
+21 900
+24 200
+26 500
+28 800
+31 100
+33 400
+35 700
+38 000
+40 300
+42 600
+44 900
 
 16
 17
@@ -868,29 +869,29 @@ des Erwerbseinkommens
 
 SR 831.10
 Fassung gemäss Ziff. I der V vom 24. Sept. 2010, in Kraft vom 1. Jan. 2011 bis zum
-31. Dez. 2015 (AS 2010 4589).
+31. Dez. 2015 (AS 2010 4589)
 SR 831.101
 
 834.11
 
-Verordnung
+Erwerbsersatz. V
 
 Jährliches Erwerbseinkommen in Franken
 von mindestens
 
 aber weniger als
 
-44 700
-47 000
-49 300
-51 600
-53 900
+44 900
+47 200
+49 500
+51 800
+54 100
 
-47 000
-49 300
-51 600
-53 900
-56 200
+47 200
+49 500
+51 800
+54 100
+56 400
 
 Beitragsansatz in Prozenten
 des Erwerbseinkommens
@@ -938,8 +939,8 @@ zogen.
 22
 23
 
-Fassung gemäss Ziff. I der V vom 21. Sept. 2012, in Kraft vom 1. Jan. 2013 bis zum
-31. Dez. 2015 (AS 2012 6349).
+Fassung gemäss Ziff. I der V vom 15. Okt. 2014, in Kraft vom 1. Jan. 2015 bis zum
+31. Dez. 2015 (AS 2014 3349).
 Fassung gemäss Anhang Ziff. 3 der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 4759).
 SR 836.1
@@ -1008,7 +1009,7 @@ SR 831.101
 
 834.11
 
-Verordnung
+Erwerbsersatz. V
 
 4. Kapitel: Schlussbestimmungen
 Art. 43
