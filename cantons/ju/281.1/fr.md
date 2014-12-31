@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "281.1"
 title: "Loi portant introduction de la loi fédérale sur la poursuite pour dettes et la faillite"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/48471/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/48474/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9139"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ récusation, par le substitut.
 2
 
 Si le substitut est lui-même empêché, le Département de la Justice
-nomme un remplaçant extraordinaire.
+désigne un remplaçant extraordinaire.15)
 1
 
 281.1
@@ -66,13 +66,7 @@ cantonale de surveillance ne peut confier le travail en cause au préposé
 d'un autre district.
 4
 
-Le Parlement arrête le nombre des fonctionnaires des offices.
-
-5
-
-Le Gouvernement peut, sur préavis de l'Autorité cantonale de
-surveillance, autoriser les offices des poursuites et des faillites à engager
-des employés en cas de surcroît de travail.
+et 5 …16)
 
 Siège
 
@@ -86,30 +80,28 @@ Art. 6 1 Le préposé est élu par le Parlement pour la législature; il a le
 statut de magistrat.11)
 2
 
-Le Gouvernement nomme le substitut ainsi que les
-fonctionnaires des offices pour une période de quatre ans.
-
-autres
+Le substitut et les autres employés des offices sont engagés
+conformément à la législation sur le personnel de l'Etat.15)
 
 3
-
-Les employés sont engagés sur la base d'un contrat de droit
-administratif.
 
 Récusation et
 actes interdits
 
-Art. 7 1 Un préposé, un fonctionnaire, un employé ou un membre de
-l'autorité de surveillance peut être récusé conformément à l'article 10 LP.
+…16)
+
+Art. 715) 1 Un préposé, un employé ou un membre de l'autorité de
+surveillance peut être récusé conformément à l'article 10 LP.
 2
 
-Un préposé, un fonctionnaire ou un employé ne peut conclure pour son
-propre compte, sous peine de nullité, une affaire touchant des créances
-en poursuite ou des objets à réaliser (art. 11 LP).
+Un préposé ou un employé ne peut conclure pour son propre compte,
+sous peine de nullité, une affaire touchant des créances en poursuite ou
+des objets à réaliser (art. 11 LP).
 3
 
-Un préposé, un fonctionnaire ou un employé ne peut exercer une
-activité accessoire qu'avec l'autorisation du Gouvernement.
+Un préposé ou un employé ne peut exercer une activité accessoire
+qu'avec une autorisation délivrée conformément à la législation sur le
+personnel de l'Etat.
 Responsabilité
 en action
 récursoire
@@ -126,93 +118,26 @@ Le lésé n'a aucun droit envers le responsable.
 Lorsqu'une action en dommages-intérêts est fondée sur l'acte illicite de
 l'Autorité cantonale de surveillance, également lorsqu'elle agit comme
 juge supérieur du concordat, le Tribunal fédéral est seul compétent.
-
-2
-
-281.1
 4
 
 L'Etat possède contre l'auteur du dommage une action récursoire de
 droit administratif3).
+
+2
+
+281.1
+
 Prescription
 
 Art. 9 La prescription est réglée par l'article 6 LP.
 
 Rémunération
 
-Art. 10 1 Les préposés, les fonctionnaires et les employés sont
-rémunérés conformément aux échelles de traitement fixées par le
-Parlement4).
-2
+Art. 1015) Les préposés et les employés sont soumis aux conditions de
+rémunération et de travail applicables au personnel de l'Etat.
+Art. 1116)
+Art. 1216)
 
-Ils sont soumis aux conditions de rémunération et de travail applicables
-aux fonctionnaires et employés cantonaux.
-Agents de
-poursuites
-a) Organisation
-des tâches
-
-Art. 11 1 Chaque cercle est pourvu d'un agent de poursuites.
-2
-
-Le Gouvernement peut confier plusieurs cercles au même agent.
-
-3
-
-En cas de nécessité, le préposé peut recourir aux services d'un agent
-provenant d'un autre cercle de son arrondissement.
-4
-
-L'agent de poursuites procède, pour l'office des poursuites et des
-faillites, à la notification des actes de poursuites, à l'exécution des saisies
-et des séquestres, à la confection de l'inventaire des objets soumis au
-droit de rétention du bailleur et, le cas échéant, à toute autre tâche
-confiée par le préposé telle que l'administration de biens saisis ou
-compris dans la masse d'une faillite, l'établissement des inventaires et
-l'exécution des ventes.
-5
-
-L'agent ne peut faire d'autres opérations que celles énumérées cidessus. Il ne peut accorder de délais. S'il perçoit des fonds pour le
-créancier poursuivant, il les remet immédiatement, et en tout cas dans les
-trois jours, à l'office des poursuites et des faillites.
-6
-
-L'office des poursuites et des faillites peut procéder à des notifications
-par voie postale.
-b) Statut et
-rémunération
-
-Art. 12 1 Les agents de poursuites sont engagés par le Gouvernement
-sur la base d'un contrat de durée indéterminée. Un contrat de durée
-déterminée peut être conclu lorsqu'il est certain, au moment de
-l'engagement, que l'emploi de l'agent de poursuites prendra fin à une date
-déterminée.
-
-3
-
-281.1
-
-2
-
-Le contrat relève du droit public et respecte les conditions minimales
-garanties par le droit du contrat de travail5).
-
-3
-
-Les agents de poursuites sont rémunérés à l'acte ou à l'heure pour les
-tâches qui leur sont confiées par le préposé. Le Gouvernement peut
-donner à un poste d'agent de poursuites le caractère d'un emploi à
-rémunération fixe.
-4
-
-La rémunération annuelle fixée par contrat comprend les vacances et le
-treizième salaire. Elle ne peut dépasser le maximum déterminé par le
-Gouvernement.
-
-5
-
-Le Parlement règle par voie de décret les droits et obligations des
-agents de poursuites.
 Dépôts et
 consignations
 
@@ -233,7 +158,6 @@ cantonale de surveillance.8)
 Le juge civil du Tribunal de première instance10), en sa qualité d'autorité
 inférieure de surveillance, traite certaines plaintes dirigées contre les
 offices des poursuites et des faillites.
-
 3
 
 L'Autorité cantonale de surveillance est une section du Tribunal
@@ -241,29 +165,30 @@ cantonal; elle veille à l'application correcte du droit des poursuites et
 faillites.
 4
 
+…9)
+
 Nomination et
 composition de
 l'Autorité
 cantonale de
 surveillance
 
-…9)
-
 Art. 15 1 L'Autorité cantonale de surveillance est nommée par le plenum
 du Tribunal cantonal.
-2
-
-Elle comprend trois membres.
-
-4
-
-281.1
 
 Inspection
 
 Art. 168) L'Autorité cantonale de surveillance inspecte au moins une fois
 par année les offices des poursuites et des faillites et dresse rapport de
 ses constatations.
+
+2
+
+Elle comprend trois membres.
+
+3
+
+281.1
 
 Mesures
 disciplinaires
@@ -321,16 +246,16 @@ civil du Tribunal de première instance et sont alors consignées au procèsverb
 
 Si l'autorité saisie est incompétente, elle transmet d'office la plainte ou
 la requête à l'autorité qu'elle estime compétente.
-
-5
-
-281.1
-
 e) Droit
 applicable
 
 Art. 22 1 Sous réserve des dispositions du droit fédéral, l'autorité saisie
 de la plainte applique le Code de procédure civile6) par analogie.
+
+4
+
+281.1
+
 2
 
 Dans la mesure du possible, elle entend les personnes que la décision
@@ -349,7 +274,6 @@ examen de la décision attaquée.
 Si l'organe de poursuite prend une nouvelle mesure, il la notifie sans
 délai aux intéressés et en donne connaissance à l'autorité saisie de la
 plainte.
-
 3
 
 L'autorité saisie de la plainte peut ordonner une instruction, notamment
@@ -384,7 +308,7 @@ en première instance, et l'Autorité cantonale de surveillance en instance
 supérieure, en matière de concordat et dans les autres procédures de la
 compétence du juge du concordat.
 
-6
+5
 
 281.1
 
@@ -408,17 +332,10 @@ SECTION 5 : Enchères
 
 Enchères
 
-Art. 30 1 Le préposé procède à l'enchère avec le concours de l'agent de
-poursuites.
-2
-
-L'agent fait les criées; s'il est empêché, il est remplacé par l'agent d'un
-autre cercle.
-3
-
-Les enchères immobilières se déroulent dans le district du lieu de
-situation de l'immeuble.
+Art. 3015) Le préposé procède à l'enchère avec le concours d'un employé
+de l'office.
 SECTION 6 : Dispositions finales
+
 Modification du
 droit en vigueur
 
@@ -434,15 +351,14 @@ Article 119, alinéa 1
 …7)
 Article 318, chiffres 6, 14 et 15
 …7)
-
-7
-
-281.1
-
 Article 346, alinéa 2
 …7)
 Article 346a
 …7)
+
+6
+
+281.1
 Article 349, deuxième phrase
 …7)
 Article 363, alinéa 1
@@ -471,27 +387,32 @@ Le président : Hubert Ackermann
 Le vice-chancelier : Jean-Claude
 Montavon
 
-8
-
-281.1
-
 1)
+2)
+3)
+
+4)
+
+5)
+6)
+7)
 
 RS 281.1
 RSJU 175.1
-3)
 Art. 28 et 29 de la loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires
 et employés de la République et Canton du Jura (RSJU 173.11)
-4)
 Décret du 6 décembre 1978 concernant le traitement des magistrats, fonctionnaires
 et employés de la République et Canton du Jura (RSJU 173.411)
-5)
 Art. 361 et 362 du Code des obligations (RS 220)
-6)
 RSJU 271.1
-7)
 Texte inséré dans ledit Code
+
+7
+
+281.1
+
 8)
+
 Nouvelle teneur selon le ch. I de la loi du 27 mai 2009, en vigueur depuis le 1er
 septembre 2009
 9)
@@ -512,10 +433,13 @@ procédure civile suisse du 16 juin 2010 (RSJU 271.1), en vigueur depuis le 1er 
 RSJU 182.34
 14)
 RSJU 182.35
-2)
+15)
+Nouvelle teneur selon le ch. XX de la loi du 1er octobre 2014 portant modification des
+actes législatifs liés au changement de statut des magistrats, fonctionnaires,
+employés de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
+16)
+Abrogé par le ch. XX de la loi du 1er octobre 2014 portant modification des actes
+législatifs liés au changement de statut des magistrats, fonctionnaires, employés de
+l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 
-9
-
-281.1
-
-10
+8
