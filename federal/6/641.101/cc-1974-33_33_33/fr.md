@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/33_33_33"
 title: "Ordonnance du 3 décembre 1973 sur les droits de timbre (OT)"
 short: "OT"
 lang: "fr"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/33_33_33/20120301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-33_33_33-20120301-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/33_33_33/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-33_33_33-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les droits de timbre
 641.101
 
 (OT)
-du 3 décembre 1973 (Etat le 1er mars 2012)
+du 3 décembre 1973 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 22, let. a, et 54 de la loi fédérale du 27 juin 1973
@@ -57,18 +57,17 @@ timbre de négociation.
 ou par des moyens analogues, la consultation de toutes les opérations et sommes
 essentielles du point de vue fiscal, depuis la pièce comptable originale jusqu’aux
 comptes annuels et relevés d’impôt, doit être garantie.
-
 RO 1974 33
 1
 RS 641.10
 2
-Nouvelle teneur selon le ch. I de l’O du 9 mars 1998 (RO 1998 961).
+Nouvelle teneur selon le ch. I de l’O du 9 mars 1998, en vigueur depuis le 1er avr. 1998
+(RO 1998 961).
 3
-Introduit par le ch. II 44 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
+Introduit par le ch. II 44 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision
+totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
 4
-Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
+Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juil. 2006
 (RO 2006 2349).
 5
 RS 221.431
@@ -127,20 +126,21 @@ créance et à assurer son recouvrement.
 
 servation des actes de défaut de biens et pour l’exécution d’une créance constatée
 par un acte de défaut de biens.
-
-2
-
-Droit de timbre. O
-
 Art. 6
-
-641.101
 
 Constitution de sûretés
 
 1 Les sûretés demandées selon l’art. 43 de la loi doivent être constituées par des
 
-gages, des cautionnements, des garanties ou des assurances de cautionnement, conformément à l’ordonnance du 21 juin 1957 sur la constitution de sûretés en faveur de
+gages, des cautionnements, des garanties ou des assurances de cautionnement, con-
+
+2
+
+Droit de timbre. O
+
+641.101
+
+formément à l’ordonnance du 21 juin 1957 sur la constitution de sûretés en faveur de
 la Confédération6.
 2 Les sûretés fournies sont libérées dès que les droits, intérêts et frais qu’elles garan-
 
@@ -179,18 +179,25 @@ dépassant cet impôt.
 4 Le droit à la restitution se prescrit par cinq ans dès la fin de l’année civile au cours
 
 de laquelle le paiement a été effectué.
+5 Les dispositions de la loi et de l’ordonnance sur la perception des droits sont appli-
+
+cables par analogie; la demande est rejeté lorsque le requérant ne satisfait pas à ses
+obligations de donner des renseignements et que le droit à la restitution ne peut être
+déterminé sans les renseignements requis par l’Administration fédérale des contributions.
 
 6
 
 7
+
 8
 9
 
 [RO 1957 509, 1975 2373 art. 19 al. 1 let. b. RO 1986 154 art. 51 ch. 3]. Voir
-actuellement l’art. 49 de l’O du 5 avril 2006 sur les finances de la Confédération
+actuellement l’art. 49 de l’O du 5 avr. 2006 sur les finances de la Confédération
 (RS 611.01).
 Abrogé par le ch. 13 de l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et la
-procédure des commissions fédérales de recours et d’arbitrage (RO 1993 879).
+procédure des commissions fédérales de recours et d’arbitrage, avec effet au
+1er mars 1993 (RO 1993 879).
 RS 221.411
 Nouvelle teneur selon le ch. I 1 de l’O du 15 oct. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 5073).
@@ -200,12 +207,6 @@ Nouvelle teneur selon le ch. I 1 de l’O du 15 oct. 2008, en vigueur depuis le
 641.101
 
 Impôts
-
-5 Les dispositions de la loi et de l’ordonnance sur la perception des droits sont appli-
-
-cables par analogie; la demande est rejeté lorsque le requérant ne satisfait pas à ses
-obligations de donner des renseignements et que le droit à la restitution ne peut être
-déterminé sans les renseignements requis par l’Administration fédérale des contributions.
 
 2
 21
@@ -241,33 +242,37 @@ ainsi que de l’attestation de vérification du réviseur.12
 
 bilité limitée suisse est tenue de remettre spontanément à l’Administration fédérale
 des contributions, dans les 30 jours qui suivent l’approbation du compte annuel, le
-
-10
-11
-12
-13
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
-(RO 1993 228).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
-(RO 1993 228).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
-(RO 1993 228).
-Abrogé par le ch. I de l’O du 9 mars 1998 (RO 1998 961).
-
-Droit de timbre. O
-
-641.101
-
 rapport de gestion ou une copie signée du compte annuel (bilan, compte de pertes et
 profits), pour autant que la somme du bilan dépasse cinq millions de francs. Dans les
 autres cas, la société remet les documents sur demande de l’Administration fédérale
 des contributions.14
 5 …15
 
+10
+11
+12
+13
+14
+15
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avr. 1993
+(RO 1993 228).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avr. 1993
+(RO 1993 228).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avr. 1993
+(RO 1993 228).
+Abrogé par le ch. I de l’O du 9 mars 1998, avec effet au 1er avr. 1998 (RO 1998 961).
+Nouvelle teneur selon le ch. I 1 de l’O du 15 oct. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5073).
+Abrogés par le ch. I de l’O du 28 oct. 1992, avec effet au 1er avr. 1993 (RO 1993 228).
+
+Droit de timbre. O
+
 Art. 10
+
+641.101
 
 Versements supplémentaires; transfert de la majorité des droits
 de participation
@@ -307,25 +312,10 @@ exemplaire signé de la décision.
 selon un relevé établi sur formule officielle:
 a.
 
-14
-15
-16
-
 si le délai d’émission est d’un mois au maximum: dans les trente jours après
 l’expiration du délai d’émission;
 
-Nouvelle teneur selon le ch. I 1 de l’O du 15 oct. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5073).
-Abrogés par le ch. I de l’O du 28 oct. 1992 (RO 1993 228).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
-(RO 1993 228).
-
-5
-
-641.101
 b.
-
-Impôts
 
 si le délai d’émission est supérieur à un mois: trente jours après l’expiration
 de chaque trimestre de l’exercice pour les bons de jouissance qui ont été
@@ -335,7 +325,18 @@ de chaque trimestre de l’exercice pour les bons de jouissance qui ont été
 
 jouissance, et du prospectus d’émission.
 
+16
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avr. 1993
+(RO 1993 228).
+
+5
+
+641.101
+
 23
+
+Impôts
 
 Droit sur les parts sociales et les bons de jouissance de
 sociétés coopératives
@@ -356,24 +357,11 @@ compte de pertes et profits), pour autant que la somme du bilan dépasse cinq mi
 l’Administration fédérale des contributions.17
 3 et 4 …18
 
-24 …
+24
+
+…
+
 Art. 13 à 1519
-
-17
-18
-19
-
-6
-
-Nouvelle teneur selon le ch. I 1 de l’O du 15 oct. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5073).
-Abrogés par le ch. I 1 de l’O du 15 oct. 2008, avec effet au 1er janv. 2009
-(RO 2008 5073).
-Abrogés par le ch. I de l’O du 28 oct. 1992 (RO 1993 228).
-
-Droit de timbre. O
-
-641.101
 
 25
 
@@ -391,7 +379,31 @@ motifs et les moyens de preuve; les pièces invoquées comme moyens de preuve
 seront jointes à la demande.21
 2 L’Administration fédérale des contributions peut exiger du requérant les rensei-
 
-gnements et pièces justificatives nécessaires sur tous les faits pouvant être importants pour l’exonération; si le requérant ne satisfait pas à cette obligation, la demande est rejetée.
+gnements et pièces justificatives nécessaires sur tous les faits pouvant être impor-
+
+17
+18
+19
+20
+21
+
+6
+
+Nouvelle teneur selon le ch. I 1 de l’O du 15 oct. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5073).
+Abrogés par le ch. I 1 de l’O du 15 oct. 2008, avec effet au 1er janv. 2009
+(RO 2008 5073).
+Abrogés par le ch. I de l’O du 28 oct. 1992, avec effet au 1er avr. 1993 (RO 1993 228).
+Nouvelle teneur selon le ch. I 1 de l'O du 18 juin 2010, en vigueur depuis le 1er août 2010
+(RO 2010 2963).
+Nouvelle teneur selon le ch. I de l’O du 15 fév. 2012, en vigueur depuis le 1er mars 2012
+(RO 2012 791).
+
+Droit de timbre. O
+
+641.101
+
+tants pour l’exonération; si le requérant ne satisfait pas à cette obligation, la demande est rejetée.
 Art. 16a22
 Art. 17
 
@@ -413,30 +425,9 @@ importants pour le sursis ou la remise; si le requérant ne satisfait pas à cet
 contributions concernant le sursis à la perception ou la remise des droits de timbre
 est régi par les dispositions générales de la procédure fédérale.23
 
-20
-21
-22
-23
-
-Nouvelle teneur selon le ch. I 1 de l'O du 18 juin 2010, en vigueur depuis le 1er août 2010
-(RO 2010 2963).
-Nouvelle teneur selon le ch. I de l’O du 15 fév. 2012, en vigueur depuis le 1er mars 2012
-(RO 2012 791).
-Introduit par le ch. I 1 de l'O du 18 juin 2010 (RO 2010 2963). Abrogé par le ch. I de l’O
-du 15 fév. 2012, avec effet au 1er mars 2012 (RO 2012 791).
-Nouvelle teneur selon le ch. II 44 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
-du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
-
-7
-
-641.101
-
 26
 
-Impôts
-
-...
+…
 
 Art. 17a et 17b 24
 
@@ -451,6 +442,29 @@ Début de l’assujettissement au droit
 1 L’assujettissement au droit du commerçant de titres commence au début de l’acti-
 
 vité commerciale.
+
+22
+23
+
+24
+25
+
+Introduit par le ch. I 1 de l'O du 18 juin 2010 (RO 2010 2963). Abrogé par le ch. I de l’O
+du 15 fév. 2012, avec effet au 1er mars 2012 (RO 2012 791).
+Nouvelle teneur selon le ch. II 44 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
+révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007
+(RO 2006 4705).
+Introduits par le ch. I de l’O du 28 oct. 1992 (RO 1993 228). Abrogés par le ch. I de l’O
+du 15 fév. 2012, avec effet au 1er mars 2012 (RO 2012 791).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avr. 1993
+(RO 1993 228).
+
+7
+
+641.101
+
+Impôts
+
 2 Les sociétés, les institutions de prévoyance professionnelle et de prévoyance liée
 
 ainsi que les pouvoirs publics mentionnés à l’art. 13, al. 3, let. d et f de la loi sont
@@ -479,24 +493,7 @@ Enregistrement des commerçants de titres
 
 L’Administration fédérale des contributions enregistre les commerçants de titres et
 communique à chacun d’eux le numéro qui lui a été attribué.
-24
-25
-26
-
-8
-
-Introduits par le ch. I de l’O du 28 oct. 1992 (RO 1993 228). Abrogés par le ch. I de l’O
-du 15 fév. 2012, avec effet au 1er mars 2012 (RO 2012 791).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
-(RO 1993 228).
-Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
-(RO 2006 2349).
-
-Droit de timbre. O
-
 Art. 21
-
-641.101
 
 Registre des négociations
 
@@ -507,6 +504,10 @@ lorsqu’il organise sa comptabilité de manière à permettre de constater et d
 avec certitude, sans trop de difficultés, les faits déterminants pour la fixation du
 droit.
 2 Le registre doit contenir, dans l’ordre indiqué, les rubriques suivantes:
+
+26
+
+8
 
 1.
 
@@ -520,14 +521,18 @@ nature de l’opération;
 
 nombre ou valeur nominale des titres;
 
+Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juil. 2006
+(RO 2006 2349).
+
+Droit de timbre. O
+
 4.
+
+641.101
 
 désignation des titres;
 
-5.27
-
-cours des titres, monnaie et cours de conversion pour les monnaies étrangères;
-
+5.27 cours des titres, monnaie et cours de conversion pour les monnaies étrangères;
 6.28 nom, domicile, Etat de résidence et numéro du commerçant de titres du vendeur et de l’acheteur;
 7.
 
@@ -549,27 +554,6 @@ quer le genre de l’opération (par ex. transformation, sous-participation, rep
 l’acheteur», il faut indiquer l’Etat de résidence ou préciser au moins si l’opération
 concerne la Suisse/Le Liechtenstein ou l’étranger; le domicile ne sera indiqué que si
 aucun droit n’est dû.30
-
-27
-28
-29
-30
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
-(RO 1993 228).
-Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
-(RO 2006 2349).
-Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
-(RO 2006 2349).
-Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
-(RO 2006 2349).
-
-9
-
-641.101
-
-Impôts
-
 5 Pour
 
 éviter des complications disproportionnées, l’Administration fédérale des
@@ -583,6 +567,33 @@ la fin de chaque trimestre, page par page ou jour par jour.31
 
 dans un classeur ou reliées, elles seront conservées pendant cinq ans après l’expiration de l’année civile au cours de laquelle la dernière inscription a été faite. Elles
 peuvent également être conservées sous forme électronique si les conditions énumérées à l’art. 2 sont remplies.32
+
+27
+28
+29
+30
+31
+32
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avr. 1993
+(RO 1993 228).
+Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juil. 2006
+(RO 2006 2349).
+Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juil. 2006
+(RO 2006 2349).
+Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juil. 2006
+(RO 2006 2349).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avr. 1993
+(RO 1993 228).
+Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juil. 2006
+(RO 2006 2349).
+
+9
+
+641.101
+
+Impôts
+
 8 Les commerçants de titres mentionnés à l’art. 13, al. 3, let. b, ch. 2, d et f de la loi
 
 ne sont pas obligés d’inscrire au registre les opérations effectuées avec des banques
@@ -618,31 +629,6 @@ Décompte entre commerçants de titres
 1 Les banques au sens de la loi fédérale du 8 novembre 1934 sur les banques et les
 
 caisses d’épargne35, la Banque nationale suisse et les centrales d’émission de lettres
-
-31
-32
-33
-34
-
-35
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
-(RO 1993 228).
-Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
-(RO 2006 2349).
-Introduit par le ch. I de l’O du 28 oct. 1992 (RO 1993 228). Nouvelle teneur selon le ch. I
-de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006 (RO 2006 2349).
-Nouvelle teneur selon le ch. I. de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
-(RO 1993 228). Voir aussi l’al. 2 des disp. fin. de cette modification, à la fin du présent
-texte.
-RS 952.0
-
-Droit de timbre. O
-
-641.101
-
 de gage sont considérées comme des commerçants de titres enregistrés sans qu’elles
 aient à justifier de cette qualité.
 2 Tous les autres commerçants de titres doivent justifier de leur qualité de commer-
@@ -657,7 +643,26 @@ peuvent s’abstenir de justifier de leur qualité de commerçant de titres dans
 
 butions les cartes qui lui ont été remises, classées dans l’ordre des numéros attribués
 aux commerçants de titres.
+33
+34
+35
+36
+
+10
+
+Introduit par le ch. I de l’O du 28 oct. 1992 (RO 1993 228). Nouvelle teneur selon le ch. I
+de l’O du 24 mai 2006, en vigueur depuis le 1er juil. 2006 (RO 2006 2349).
+Nouvelle teneur selon le ch. I. de l’O du 28 oct. 1992, en vigueur depuis le 1er avr. 1993
+(RO 1993 228). Voir aussi l’al. 2 des disp. fin. de cette mod. à la fin du texte.
+RS 952.0
+Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juil. 2006
+(RO 2006 2349).
+
+Droit de timbre. O
+
 Art. 24
+
+641.101
 
 Relevé du droit
 
@@ -688,21 +693,6 @@ effet.
 ou les pouvoirs publics rendent vraisemblable que, bientôt, ils rempliront de nouveau les conditions posées par l’art. 13, al. 3, let. d et f de la loi, ils peuvent, à leur
 demande, rester volontairement enregistrés en qualité de commerçants de titres, mais
 au maximum pendant deux ans.37
-
-36
-37
-
-Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
-(RO 2006 2349).
-Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
-(RO 2006 2349).
-
-11
-
-641.101
-
-Impôts
-
 4 L’intéressé doit, pour la date de radiation de son enregistrement en tant que commerçant de titres, révoquer au moyen d’une formule officielle toutes les déclarations
 qu’il avait remises; il en informera l’Administration fédérale des contributions et lui
 enverra la liste mentionnée à l’art. 23, al. 2.38
@@ -718,6 +708,26 @@ Stock commercial du commerçant de titres professionnel
 
 rale du 8 novembre 1934 sur les banques et les caisses d’épargne40, ainsi que la Banque nationale suisse, sont des commerçants de titres professionnels au sens de
 l’art. 14, al. 3, de la loi.
+
+37
+38
+39
+40
+
+Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juil. 2006
+(RO 2006 2349).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avr. 1993
+(RO 1993 228).
+Introduit par le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avr. 1993
+(RO 1993 228).
+RS 952.0
+
+11
+
+641.101
+
+Impôts
+
 2 Les commerçants de titres mentionnés à l’art. 13, al. 3, let. b, ch. 1, de la loi ne
 
 peuvent prétendre à l’exonération du stock commercial que s’ils ont apporté la
@@ -734,11 +744,9 @@ a.
 
 que le commerçant de titres a fait figurer au bilan à leur prix d’achat, conformément à l’art. 665 du code des obligations41;
 
-b.
-
-qui constituent des participations permanentes au sens de l’art. 23, ch. 1.12
-de l’ordonnance du 17 mai 1972 sur les banques42;
-
+b.42 qui constituent des participations permanentes au sens des dispositions
+d’exécution de la FINMA fondées sur l’art. 42 de l’ordonnance du 30 avril
+2014 sur les banques43;
 c.
 
 qui ne sont pas librement et en tout temps négociables parce que, par exemple:
@@ -753,26 +761,6 @@ qui sont pris ferme par le commerçant de titres lors d’une émission.
 5 Le commerçant de titres professionnel doit acquitter pour lui-même la moitié du
 
 droit de négociation lorsqu’il transfère:
-38
-39
-40
-41
-42
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
-(RO 1993 228).
-Introduit par le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
-(RO 1993 228).
-RS 952.0
-RS 220
-RS 952.02
-
-Droit de timbre. O
-
-641.101
-
 a.
 
 des titres acquis sans droit de négociation du stock commercial dans un autre
@@ -795,6 +783,22 @@ Déclaration de la qualité de contribuable
 suisses ayant un statut de droit public doivent s’annoncer spontanément à l’Administration fédérale des contributions avant de pratiquer l’assurance. Les assureurs qui
 n’exploitent que des assurances dont les primes sont exemptées du droit (art. 22 de
 la loi) ne sont pas astreints à la déclaration.
+
+41
+42
+43
+
+12
+
+RS 220
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
+vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+RS 952.02
+
+Droit de timbre. O
+
+641.101
+
 2 La déclaration indiquera: le nom (raison sociale) et le siège de l’entreprise, ainsi
 
 que toutes les succursales en Suisse qui remplissent les conditions de l’assujettissement au droit (art. 21 s. de la loi), l’exercice comptable, le début de l’activité et les
@@ -809,7 +813,7 @@ droit s’annoncera spontanément à l’Administration fédérale des contribut
 la conclusion du contrat. La déclaration indiquera le nom et l’adresse du preneur
 d’assurance, la branche d’assurance, l’assureur étranger et la date d’échéance de la
 prime.
-Art. 26a43
+Art. 26a44
 
 Assurance sur la vie susceptible de rachat
 
@@ -821,17 +825,7 @@ l’assurance décès vie entière et l’assurance de rentes avec restitution d
 2 Lorsqu’un contrat combine une assurance susceptible de rachat et une assurance
 
 non susceptible de rachat, seule est soumise au droit de timbre la prime de l’assurance susceptible de rachat qui est indiquée séparément dans le contrat.
-
-43
-
-Introduit par le ch. I de l’O du 9 mars 1998 (RO 1998 961).
-
-13
-
-641.101
-Art. 26b44
-
-Impôts
+Art. 26b45
 
 Versement périodique des primes
 
@@ -862,9 +856,24 @@ les assurances décès vie entière à durée réduite du paiement des primes.
 particulier:
 a.
 
+44
+45
+
 lorsque la durée du contrat est inférieure à cinq ans ou
 
+Introduit par le ch. I de l’O du 9 mars 1998, en vigueur depuis le 1er avr. 1998
+(RO 1998 961).
+Introduit par le ch. I de l’O du 9 mars 1998, en vigueur depuis le 1er avr. 1998
+(RO 1998 961).
+
+13
+
+641.101
 b.
+
+Art. 27
+
+Impôts
 
 lorsque, en dépit du paiement périodique des primes convenu par contrat, il
 n’y a pas eu paiement de cinq primes annuelles durant les cinq premières
@@ -872,9 +881,6 @@ années de la durée du contrat, à moins:
 1. que l’obligation de payer les primes n’ait cessé en raison du décès ou de
 l’invalidité de la personne assurée ou
 2. que la valeur de règlement (valeur de rachat, y compris les participations aux excédents) ne soit inférieure à la somme des primes payées.
-
-Art. 27
-
 Assurance de corps de véhicule
 
 1 Est considérée comme assurance de corps de véhicule au sens des art. 22, let. k, et
@@ -896,26 +902,15 @@ période (art. 23 de la loi); le relevé indiquera séparément le montant des p
 les différentes branches d’assurance. La répartition suivant les branches d’assurance
 s’étend aussi aux assurances combinées lorsque les éléments composant la prime
 font l’objet de taux différents. Lorsque la facture de prime d’assurance inclut des
-
-44
-
-14
-
-Introduit par le ch. I de l’O du 9 mars 1998 (RO 1998 961).
-
-Droit de timbre. O
-
-641.101
-
 créances qui relèvent d’obligations légales d’un canton ou de la Confédération et qui
 ne font pas partie de la prime d’assurance, elles doivent être indiquées et nommées
 de façon univoque et séparée; lorsque cette exigence n’est pas remplie le droit de
-timbre est dû sur le montant total.45
+timbre est dû sur le montant total.46
 2 Si une assurance est entreprise en commun par plusieurs assureurs (coassurance),
 
 chaque assureur doit payer le droit selon l’al. 1 pour la partie de la prime qui le
 concerne. Toutefois, si tous les participants au contrat de coassurance sont des assureurs soumis à la surveillance de la Confédération ou des assureurs suisses de droit
-public, l’apériteur de la coassurance doit acquitter la totalité du droit.46
+public, l’apériteur de la coassurance doit acquitter la totalité du droit.47
 3 Dans les trente jours suivant l’expiration de chaque trimestre, le preneur d’assu-
 
 rance suisse assujetti au droit (art. 25, 2e phrase, de la loi) doit le payer spontanément à l’Administration fédérale des contributions, au moyen d’une formule officielle, pour les primes versées pendant cette période.
@@ -924,12 +919,26 @@ rance suisse assujetti au droit (art. 25, 2e phrase, de la loi) doit le payer sp
 éviter des complications disproportionnées, l’Administration fédérale des
 contributions peut permettre ou instituer une procédure d’acquittement du droit dérogeant aux al. 1 et 3.
 
+46
+47
+
+14
+
+Nouvelle teneur selon le ch. I 1 de l’O du 15 oct. 2008, en vigueur depuis le
+1er janv. 2010 (RO 2008 5073).
+Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juil. 2006
+(RO 2006 2349).
+
+Droit de timbre. O
+
 5
+
+641.101
 
 Dispositions transitoires
 
-Art. 29 et 3047
-Art. 30a48
+Art. 29 et 3048
+Art. 30a49
 
 Assurances sur la vie
 
@@ -948,40 +957,20 @@ Sont abrogés:
 dès le 1er juillet 1974:
 –
 
-45
-46
-47
-48
-49
-
 l’ordonnance d’exécution des lois fédérales concernant les droits de timbre,
-du 7 juin 192849, à l’exception des art. 75 à 83;
+du 7 juin 192850, à l’exception des art. 75 à 83;
 
-Nouvelle teneur selon le ch. I 1 de l’O du 15 oct. 2008, en vigueur depuis le
-1er janv. 2010 (RO 2008 5073).
-Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
-(RO 2006 2349).
-Abrogés par le ch. I de l’O du 24 mai 2006, avec effet au 1er juillet 2006 (RO 2006 2349).
-Introduit par le ch. I de l’O du 9 mars 1998 (RO 1998 961).
-[RS 6 136; RO 1954 1167 ch. I, 1958 371 disp. trans. art. 7 al. 1, 1966 385 art. 71
-al. 1 1749]
-
-15
-
-641.101
 –
-
-Impôts
 
 l’ordonnance d’exécution de la loi fédérale du 24 juin 1937 complétant et
 modifiant la législation fédérale sur les droits de timbre, du 1er octobre
-193750;
+193751;
 
 dès le 1er janvier 1975:
 –
 
 les art. 75 à 83 de l’ordonnance d’exécution des lois fédérales concernant les
-droits de timbre, du 7 juin 192851.
+droits de timbre, du 7 juin 192852.
 
 Art. 32
 
@@ -991,7 +980,28 @@ La présente ordonnance entre en vigueur:
 le 1er juillet 1974, pour les art. 1 à 25 et 29 à 31;
 le 1er janvier 1975, pour les art. 26 à 28.
 
-Dispositions finales de la modification du 28 octobre 199252
+48
+49
+50
+51
+52
+
+Abrogés par le ch. I de l’O du 24 mai 2006, avec effet au 1er juil. 2006 (RO 2006 2349).
+Introduit par le ch. I de l’O du 9 mars 1998, en vigueur depuis le 1er avr. 1998
+(RO 1998 961).
+[RS 6 136; RO 1954 1167 ch. I, 1958 371 disp. trans. art. 7 al. 1, 1966 385 art. 71
+al. 1 1749]
+[RS 6 173; RO 1954 1167 ch. II 1202]
+[RS 6 136; RO 1954 1167 ch. I, 1958 371 disp. trans. art. 7 al. 1,
+1966 385 art. 71 al. 1 1749]
+
+15
+
+641.101
+
+Impôts
+
+Dispositions finales de la modification du 28 octobre 199253
 1 Les déclarations relatives à la qualité de commerçant de titres qui ont été remises
 
 avant l’entrée en vigueur de la présente modification ne sont plus valables à partir du
@@ -1000,7 +1010,7 @@ avant l’entrée en vigueur de la présente modification ne sont plus valables 
 
 l’art. 23, al. 1, le commerçant de titres ne peut considérer comme commerçants de
 titres que les contreparties qui lui prouvent qu’elles ont été enregistrées en tant que
-contribuables, conformément à la modification du 4 octobre 199153 de la loi.
+contribuables, conformément à la modification du 4 octobre 199154 de la loi.
 3 Pour
 
 les sociétés mentionnées à l’art. 13, al. 3, let. d, de la loi, l’obligation
@@ -1008,21 +1018,16 @@ d’acquitter le droit de négociation commence le 1er avril 1993, pour autant q
 dernier bilan établi avant le 30 septembre 1992 ou à cette date, se compose pour plus
 de 10 millions de francs de documents imposables.
 
-Disposition transitoire de la modification du 18 juin 201054
+Disposition transitoire de la modification du 18 juin 201055
 Les dispositions modifiées s’appliquent aux prestations imposables échéant après le
 31 juillet 2010.
 
-50
-51
-52
 53
 54
+55
 
 16
 
-[RS 6 173; RO 1954 1167 ch. II 1202]
-[RS 6 136; RO 1954 1167 ch. I, 1958 371 disp. trans. art. 7 al. 1,
-1966 385 art. 71 al. 1 1749]
 RO 1993 228
 RO 1993 222
 RO 2010 2963
