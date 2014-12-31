@@ -4,8 +4,8 @@ sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
 title: "Loi fédérale du 4 octobre 1991 sur les écoles polytechniques fédérales (Loi sur les EPF)"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20130701-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les écoles polytechniques fédérales
 414.110
 
 (Loi sur les EPF)
-du 4 octobre 1991 (Etat le 1er juillet 2013)
+du 4 octobre 1991 (Etat le 1er janvier 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 63a, al. 1, et 64, al. 3, de la Constitution1,
@@ -67,6 +67,8 @@ d.
 
 de fournir des services de caractère scientifique et technique;
 
+e.5 d’assurer le dialogue avec le public;
+
 RO 1993 210
 1
 RS 101
@@ -78,15 +80,16 @@ Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 15
 4
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+5
+Introduite par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4265; FF 2002 3251).
 
 1
 
 414.110
+f.6
 
 Haute école
-
-e.5 d’assurer le dialogue avec le public;
-f.6
 
 de valoriser les résultats de leurs recherches.
 
@@ -108,41 +111,47 @@ formation et de recherche en Suisse ou à l’étranger. Ils encouragent les éc
 d’étudiants, de scientifiques et la reconnaissance mutuelle des périodes d’études et
 des diplômes.
 2 A cet effet, ils peuvent conclure des conventions de droit public ou de droit privé.
-3 Ils coordonnent leurs activités et participent aux efforts de coordination et de pla-
+3 Ils coordonnent leurs activités et participent aux efforts de coordination du domaine
+suisse des hautes écoles et de la recherche, conformément à la législation fédérale. Ils
+participent à la coordination de la politique des hautes écoles à l’échelle nationale et
+à la répartition des tâches dans les domaines particulièrement onéreux.7
+4 Les EPF rendent compte de leurs coûts moyens d’enseignement par étudiant à la
 
-nification déployés à l’échelle nationale, conformément à la législation sur l’aide aux
-universités et la recherche.
-Art. 3a7
+Conférence suisse des hautes écoles.8
+Art. 3a9
 
 Collaboration avec des tiers
 
 Les EPF et les établissements de recherche peuvent créer des sociétés, participer à
 des sociétés ou collaborer d’autres façons avec des tiers pour accomplir leurs tâches,
 conformément au mandat de prestations et aux directives du Conseil des EPF.
-Art. 48
+Art. 410
 
 Organisation et autonomie du domaine des EPF
 
 1 Le domaine des EPF est rattaché au Département fédéral de l’économie, de la
 
-formation et de la recherche (DEFR)9. Dans le cadre de la loi, il édicte sa réglementation de façon autonome.
-2 Le Conseil des EPF est l’organe stratégique de direction du domaine des EPF.
-3 Les EPF et les établissements de recherche exercent les compétences qui ne sont
-
-pas expressément conférées au Conseil des EPF.
-5
+formation et de la recherche (DEFR)11. Dans le cadre de la loi, il édicte sa réglementation de façon autonome.
 6
 7
 
 8
+
 9
+
+10
+11
 
 2
 
 Introduite par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4265; FF 2002 3251).
-Introduite par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265; FF 2002 3251).
+Nouvelle teneur selon le ch. II 3 de l’annexe à la L du 30 sept. 2011 sur l’encouragement
+et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
+FF 2009 4067).
+Introduit par le ch. II 3 de l’annexe à la L du 30 sept. 2011 sur l’encouragement et la
+coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
+FF 2009 4067).
 Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4265 4277; FF 2002 3251).
 Nouvelle teneur selon le ch. I 2 de la LF du 17 juin 2005 sur le programme d’allégement
 budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
@@ -154,14 +163,18 @@ de cette mod. dans tout le texte.
 
 414.110
 
-EPF. LF
+L sur les EPF
 
-Art. 4a10
+2 Le Conseil des EPF est l’organe stratégique de direction du domaine des EPF.
+3 Les EPF et les établissements de recherche exercent les compétences qui ne sont
+
+pas expressément conférées au Conseil des EPF.
+Art. 4a12
 
 Numéro d’assuré AVS
 
 Les établissements au sens de l’art. 1, al. 1, sont habilités à utiliser systématiquement
-le numéro d’assuré AVS pour l’accomplissement de leurs tâches légales, conformément à la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants11.
+le numéro d’assuré AVS pour l’accomplissement de leurs tâches légales, conformément à la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants13.
 
 Chapitre 2
 Section 1
@@ -182,7 +195,7 @@ pied d’égalité, chacune gardant toutefois son caractère spécifique.
 3 Dans les EPF, la liberté d’enseignement, de recherche et de choix des enseigne-
 
 ments est garantie.
-4 …12
+4 …14
 
 Art. 6
 
@@ -202,37 +215,34 @@ ainsi que dans les disciplines apparentées.
 tés.
 3 Elles favorisent l’enseignement et la recherche pluridisciplinaires.
 
-Art. 8
-
-Enseignement
-
-1 Les EPF accomplissent leurs tâches d’enseignement, en particulier:
-
-a.13 en donnant aux étudiants une formation universitaire spécialisée, sanctionnée
-par un titre universitaire;
-10
-11
 12
 13
+14
 
 Introduit par le ch. 3 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
 AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
 RS 831.10
 Abrogé par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004 (RO 2003 4265;
 FF 2002 3251).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 
 3
 
 414.110
-b.
+Art. 8
 
 Haute école
 
+Enseignement
+
+1 Les EPF accomplissent leurs tâches d’enseignement, en particulier:
+
+a.15 en donnant aux étudiants une formation universitaire spécialisée, sanctionnée
+par un titre universitaire;
+b.
+
 en offrant la possibilité de préparer un doctorat;
 
-c.14 en organisant des études postgrades et d’autres cours de formation continue;
+c.16 en organisant des études postgrades et d’autres cours de formation continue;
 d.
 
 en organisant des cours spéciaux;
@@ -243,7 +253,7 @@ en offrant des cours de réinsertion professionnelle.
 
 2 Pour ce faire, elles s’appuient notamment sur l’activité de recherche des membres
 
-du corps enseignant.15
+du corps enseignant.17
 Art. 9
 
 Recherche
@@ -271,13 +281,47 @@ domaines de l’enseignement et de la recherche.
 2 Pour les prestations qui peuvent également être assumées par l’économie privée, la
 
 libre concurrence ne doit pas être altérée.
-Art. 10a16
+Art. 10a18
 
-Assurance de la qualité
+Assurance de la qualité et accréditation
 
-Les EPF examinent périodiquement, conformément à la législation sur l’aide aux
-universités, la qualité de l’enseignement, de la recherche et des services et veillent à
-assurer la qualité à long terme.
+1 Les EPF examinent périodiquement la qualité de l’enseignement, de la recherche et
+
+des prestations de services et veillent à assurer la qualité et le développement de la
+qualité à long terme.
+2 Elles
+
+mettent en place un système d’assurance de la qualité conformément à
+l’art. 27 de la loi du 30 septembre 2011 sur l’encouragement et la coordination des
+aux hautes écoles19.
+
+15
+16
+17
+18
+
+19
+
+4
+
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4265; FF 2002 3251).
+Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4265; FF 2002 3251). Nouvelle
+teneur selon le ch. II 3 de l’annexe à la L du 30 sept. 2011 sur l’encouragement et la
+coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
+FF 2009 4067).
+RS 414.20
+
+414.110
+
+L sur les EPF
+
+3 Elles demandent leur accréditation d’institution.
+
 Art. 11
 
 Services sociaux et culturels
@@ -285,32 +329,9 @@ Services sociaux et culturels
 1 Les EPF mettent sur pied des services sociaux et culturels à l’intention des person-
 
 nes qui relèvent d’elles ou elles collaborent avec des services déjà établis. Elles
-prennent des mesures pour faciliter la prise en charge des enfants.17
+prennent des mesures pour faciliter la prise en charge des enfants.20
 2 Elles peuvent accorder des bourses d’études et des prêts.
-3 Elles encouragent le sport universitaire.18
-
-14
-15
-16
-17
-18
-
-4
-
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265; FF 2002 3251).
-Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265; FF 2002 3251).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265; FF 2002 3251).
-
-414.110
-
-EPF. LF
+3 Elles encouragent le sport universitaire.21
 
 Art. 12
 
@@ -318,7 +339,7 @@ Langues
 
 1 Les langues d’enseignement de chacune des EPF sont l’allemand, le français et
 
-l’italien, ainsi que, selon les usages dans l’enseignement et la recherche, l’anglais.19
+l’italien, ainsi que, selon les usages dans l’enseignement et la recherche, l’anglais.22
 2 La direction de l’école peut autoriser l’enseignement dans d’autres langues.
 3 Les EPF favorisent l’usage des langues nationales et encouragent la compréhension
 
@@ -334,7 +355,7 @@ Définition
 
 1 Relèvent des EPF:
 
-a.20 le corps enseignant (les professeurs ordinaires et les professeurs associés, les
+a.23 le corps enseignant (les professeurs ordinaires et les professeurs associés, les
 professeurs assistants, les privat-docents, les maîtres d’enseignement et de
 recherche et les chargés de cours);
 b.
@@ -349,9 +370,31 @@ d.
 
 les collaborateurs administratifs et techniques.
 
-2 Le Conseil des EPF peut créer d’autres catégories d’enseignants.21
+2 Le Conseil des EPF peut créer d’autres catégories d’enseignants.24
 
-Art. 1422
+20
+21
+22
+23
+24
+
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4265; FF 2002 3251).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+
+5
+
+414.110
+Art. 1425
+
+Haute école
 
 Corps enseignant
 
@@ -369,37 +412,17 @@ de travail peuvent être résiliés selon la procédure ordinaire.
 4 La direction de l’école confère la venia legendi et nomme les maîtres d’enseigne-
 
 ment et de recherche ainsi que les chargés de cours.
-
-19
-20
-21
-22
-
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-
-5
-
-414.110
 Art. 15
 
-Haute école
-
-Assistants23
+Assistants26
 
 1 La direction de l’école engage des assistants pour leur confier des tâches d’ensei-
 
 gnement et de recherche à titre temporaire. Ils ont la possibilité de se perfectionner
 en faisant de la recherche ou en suivant des cours.
-2 et 3 …24
+2 et 3 …27
 
-Art. 1625
+Art. 1628
 
 Conditions d’admission
 
@@ -426,6 +449,13 @@ a réussi un examen d’admission.
 
 2 La direction de l’école fixe les conditions et la procédure d’admission pour:
 
+25
+26
+27
+28
+
+6
+
 a.
 
 l’entrée dans un semestre supérieur du cycle bachelor;
@@ -445,8 +475,20 @@ les programmes de la formation continue universitaire;
 e.
 
 les auditeurs.
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+Abrogés par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004
+(RO 2003 4265; FF 2002 3251).
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 15 fév. 2013
+(RO 2013 389; FF 2012 2857).
 
-Art. 16a26
+414.110
+
+L sur les EPF
+
+Art. 16a29
 
 Limitations d’admission pour les étudiants titulaires
 d’un certificat d’accès étranger
@@ -465,36 +507,16 @@ l’ensemble des places d’études dans les EPF.
 4 En cas de limitation des admissions, les candidats sont admis en fonction de leur
 
 aptitude.
-23
-24
-25
-26
-
-6
-
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-Abrogés par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004
-(RO 2003 4265; FF 2002 3251).
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-15 fév. 2013 (RO 2013 389; FF 2012 2857).
-Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 15 fév. 2013
-(RO 2013 389; FF 2012 2857).
-
-414.110
-
-EPF. LF
-
 5 La direction de l’école fixe les conditions et la procédure d’admission.
 
-Art. 1727
+Art. 1730
 
 Rapports de travail
 
 1 Le Conseil fédéral règle, dans le cadre de la loi du 24 mars 2000 sur le personnel de
 
-la Confédération28 et de la loi fédérale du 23 juin 2000 régissant la Caisse fédérale de
-pensions29, les conditions d’engagement et la prévoyance professionnelle des membres à plein temps du Conseil des EPF, des présidents des écoles et des directeurs des
+la Confédération31 et de la loi fédérale du 23 juin 2000 régissant la Caisse fédérale de
+pensions32, les conditions d’engagement et la prévoyance professionnelle des membres à plein temps du Conseil des EPF, des présidents des écoles et des directeurs des
 établissements de recherche.
 2 Les rapports de travail du personnel sont régis par la loi du 24 mars 2000 sur le per-
 
@@ -508,32 +530,20 @@ Conseil fédéral.
 4 Dans des cas dûment motivés, le Conseil des EPF peut employer un professeur au-
 
 delà de l’âge limite défini à l’art. 21 de la loi fédérale du 20 décembre 1946 sur
-l’assurance-vieillesse et survivants30.
+l’assurance-vieillesse et survivants33.
 5 Le personnel est assuré auprès de la Caisse fédérale de pensions (PUBLICA). Pour
 le domaine des EPF, le Conseil des EPF est l’employeur au sens de la loi fédérale du
-20 décembre 2006 relative à PUBLICA31.32
-Art. 17a33
-
-Mandats d’enseignement
-
-1 Si rien d’autre n’a été convenu, les rapports de travail des chargés de cours externes
-
-sont régis par un contrat de travail au sens du code des obligations34.
-2 Le contrat de travail de durée déterminée peut être renouvelé plusieurs fois pour
-
-une durée totale de cinq ans au plus. Au-delà de cinq ans, les rapports de travail sont
-réputés de durée indéterminée.
-3 Les EPF et les établissements de recherche règlent la rémunération.
-
-27
-28
+20 décembre 2006 relative à PUBLICA34.35
 29
 30
 31
 32
 33
 34
+35
 
+Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 15 fév. 2013
+(RO 2013 389; FF 2012 2857).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 RS 172.220.1
@@ -543,19 +553,31 @@ RS 831.10
 RS 172.222.1
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 14 déc. 2012, en vigueur depuis le
 1er juil. 2013 (RO 2013 1493; FF 2011 6171).
-Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er août 2008
-(RO 2008 431 432; FF 2007 1149).
-RS 220
 
 7
 
 414.110
+Art. 17a36
 
 Haute école
 
-Art. 17b35
+Mandats d’enseignement
+
+1 Si rien d’autre n’a été convenu, les rapports de travail des chargés de cours externes
+
+sont régis par un contrat de travail au sens du code des obligations37.
+2 Le contrat de travail de durée déterminée peut être renouvelé plusieurs fois pour
+
+une durée totale de cinq ans au plus. Au-delà de cinq ans, les rapports de travail sont
+réputés de durée indéterminée.
+3 Les EPF et les établissements de recherche règlent la rémunération.
+
+Art. 17b38
+
 Durée des rapports de travail
+
 1 Les rapports de travail sont de durée indéterminée si le contrat de travail n’est pas
+
 conclu pour une durée déterminée.
 2 Un contrat de travail de durée déterminée peut être renouvelé plusieurs fois comme
 suit:
@@ -579,7 +601,7 @@ d.
 
 pour les autres employés, cinq ans au plus.
 
-Art. 1836
+Art. 1839
 
 Publications scientifiques
 
@@ -594,7 +616,16 @@ a.
 
 des diplômes;
 
-abis.37 des titres de bachelor et de master;
+abis.40 des titres de bachelor et de master;
+
+36
+37
+38
+39
+40
+
+8
+
 b.
 
 des doctorats;
@@ -602,6 +633,19 @@ des doctorats;
 c.
 
 la venia legendi.
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er août 2008
+(RO 2008 431 432; FF 2007 1149).
+RS 220
+Introduit par le ch. 2 de l’annexe à la LF du 14 déc. 2012, en vigueur depuis le
+1er juil. 2013 (RO 2013 1493; FF 2011 6171).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+Introduite le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4265; FF 2002 3251).
+
+414.110
+
+L sur les EPF
 
 2 Le Conseil des EPF peut créer d’autres titres académiques.
 3 Les EPF peuvent décerner des certificats et des attestations.
@@ -613,28 +657,7 @@ Professeurs et docteurs honoris causa
 1 Le Conseil des EPF peut conférer le titre de professeur à des privat-docents, des
 
 maîtres d’enseignement et de recherche ou des chargés de cours particulièrement
-méritants.38
-
-35
-36
-37
-38
-
-8
-
-Introduit par le ch. 2 de l’annexe à la LF du 14 déc. 2012, en vigueur depuis le
-1er juil. 2013 (RO 2013 1493; FF 2011 6171).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-Introduite le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265; FF 2002 3251).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-
-414.110
-
-EPF. LF
-
+méritants.41
 2 Les EPF peuvent conférer le titre de docteur honoris causa à des personnes qui se
 
 sont particulièrement distinguées dans le domaine de la science.
@@ -656,7 +679,7 @@ de caractère scientifique et technique.
 3 Ils sont, dans la mesure de leurs possibilités, à la disposition des hautes écoles pour
 
 assumer des tâches d’enseignement et de recherche.
-Art. 2239
+Art. 2242
 
 Création et suppression
 
@@ -669,13 +692,27 @@ Droit applicable
 Les dispositions régissant les EPF s’appliquent par analogie aux établissements de
 recherche, dans la mesure où ils ne sont pas régis par des dispositions légales spécifiques.
 
+41
+42
+
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+
+9
+
+414.110
+
+Haute école
+
 Chapitre 4
 Section 1
 
 Organisation
 Conseil des EPF
 
-Art. 2440
+Art. 2443
 
 Composition
 
@@ -703,20 +740,6 @@ e.
 cinq membres supplémentaires.
 
 2 Le mandat des membres du Conseil des EPF est renouvelable.
-39
-40
-
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-
-9
-
-414.110
-
-Haute école
-
 3 Les présidents des écoles font partie d’office du Conseil des EPF.
 4 Le Conseil des EPF peut former des commissions.
 
@@ -743,14 +766,23 @@ d.
 approuve les plans de développement du domaine des EPF et contrôle leur
 exécution;
 
-e.41 procède aux engagements et aux nominations qui relèvent de sa compétence;
+e.44 procède aux engagements et aux nominations qui relèvent de sa compétence;
 f.
 
 exerce la surveillance du domaine des EPF;
 
-g.
+g.45 est responsable de la coordination et de la planification au sens de la loi du
+30 septembre 2011 sur l’encouragement et la coordination des hautes
+écoles46;
 
-est responsable de la coordination et de la planification au sens de la législation sur l’aide aux universités et la recherche;
+43
+44
+45
+
+46
+47
+
+10
 
 h.
 
@@ -758,7 +790,21 @@ se donne un règlement;
 
 i.
 
-remplit les autres tâches qui lui incombent en vertu de la présente loi.42
+remplit les autres tâches qui lui incombent en vertu de la présente loi.47
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 14 déc. 2012, en vigueur depuis le
+1er juil. 2013 (RO 2013 1493; FF 2011 6171).
+Nouvelle teneur selon le ch. II 3 de l’annexe à la L du 30 sept. 2011 sur l’encouragement
+et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
+FF 2009 4067).
+RS 414.20
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+
+414.110
+
+L sur les EPF
 
 2 Il soumet au DEFR les propositions concernant les affaires relevant du domaine des
 
@@ -767,7 +813,7 @@ s’il fait lui-même une proposition, il consulte le Conseil.
 3 Il informe les personnes relevant des écoles polytechniques et des établissements
 
 de recherche sur toutes les affaires qui les concernent.
-Art. 2643
+Art. 2648
 
 Président du Conseil des EPF
 
@@ -776,33 +822,12 @@ Président du Conseil des EPF
 décisions qui lui sont déléguées par le règlement.
 2 Il représente le domaine des EPF à l’extérieur.
 
-Art. 26a44
+Art. 26a49
 
 Conseil consultatif
 
 Le Conseil des EPF peut s’adjoindre un conseil scientifique consultatif.
-
-41
-42
-43
-44
-
-10
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 14 déc. 2012, en vigueur depuis le
-1er juil. 2013 (RO 2013 1493; FF 2011 6171).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265; FF 2002 3251).
-
-414.110
-
-EPF. LF
-
-Art. 26b45
+Art. 26b50
 
 Etat-major
 
@@ -819,10 +844,10 @@ Structure
 1 Les EPF se composent d’une direction, d’une assemblée d’école, d’organes cen-
 
 traux et d’unités d’enseignement et de recherche.
-2 Le Conseil des EPF fixe les principes régissant l’organisation des EPF.46
-3 …47
+2 Le Conseil des EPF fixe les principes régissant l’organisation des EPF.51
+3 …52
 
-Art. 2848
+Art. 2853
 
 Direction de l’école
 
@@ -834,7 +859,34 @@ des EPF. La durée de son mandat est de quatre ans. Ce mandat est renouvelable.
 nomination et la non-reconduction du président de l’école sont laissées à
 l’appréciation de l’autorité de nomination. Un délai de préavis de quatre mois doit
 être respecté en cas de non-reconduction. En vertu de l’art. 14, al. 2, let. d, de la loi
-du 24 mars 2000 sur le personnel de la Confédération49, la personne nommée peut
+
+48
+49
+50
+51
+52
+53
+
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4265; FF 2002 3251).
+Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4265; FF 2002 3251).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+Abrogé par le ch. 2 de l’annexe à la LF du 14 déc. 2012, avec effet au 1er juil. 2013
+(RO 2013 1493; FF 2011 6171).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 14 déc. 2012, en vigueur depuis le
+1er juil. 2013 (RO 2013 1493; FF 2011 6171).
+
+11
+
+414.110
+
+Haute école
+
+du 24 mars 2000 sur le personnel de la Confédération54, la personne nommée peut
 demander la résiliation de ses rapports de travail pour la fin d’un mois, en respectant
 un préavis de quatre mois.
 3 Le Conseil fédéral fixe les modalités d’indemnisation en cas de résiliation des
@@ -854,28 +906,6 @@ ait faute de l’employé ou d’un commun accord entre les parties.
 6 Le montant de l’indemnité correspond au moins à un salaire mensuel et au plus à
 
 un salaire annuel.
-45
-46
-47
-48
-49
-
-Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265; FF 2002 3251).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-Abrogé par le ch. 2 de l’annexe à la LF du 14 déc. 2012, avec effet au 1er juil. 2013
-(RO 2013 1493; FF 2011 6171).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 14 déc. 2012, en vigueur depuis le
-1er juil. 2013 (RO 2013 1493; FF 2011 6171).
-RS 172.220.1
-
-11
-
-414.110
-
-Haute école
-
 7 Les al. 1 à 6 s’appliquent par analogie aux membres de la direction des établisse-
 
 ments de recherche.
@@ -889,7 +919,7 @@ répond de sa gestion devant le Conseil des EPF.
 2 Il est compétent dans toutes les questions internes qui ne sont pas du ressort d’un
 
 autre organe.
-Art. 3050
+Art. 3055
 
 Conférence du corps enseignant
 
@@ -910,8 +940,19 @@ divers groupes de personnes relevant de l’école.
 2 L’Assemblée d’école a le droit de faire des propositions concernant:
 
 a.
+54
+55
+
+12
 
 tous les actes normatifs du Conseil des EPF et des organes qui lui sont soumis et qui concernent les EPF;
+RS 172.220.1
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+
+414.110
+
+L sur les EPF
 
 b.
 
@@ -926,7 +967,7 @@ les structures et la participation.
 
 se prononce sur le rapport d’activité annuel du président de l’école à
 l’intention du Conseil des EPF, veille à la participation et édicte son propre règlement interne. Le Conseil des EPF peut lui attribuer d’autres tâches par voie
-d’ordonnance.51
+d’ordonnance.56
 
 4 Les propositions de l’assemblée qui ressortissent au pouvoir de décision d’organes
 
@@ -935,20 +976,6 @@ direction. Au sein du Conseil des EPF, l’Assemblée d’école peut faire just
 propositions par le biais d’un représentant.
 5 La direction de l’école et le Conseil des EPF prennent les décisions qui ont un intérêt général pour l’école après que l’Assemblée d’école a été consultée et les divers
 groupes de personnes relevant de l’école ont été consultés.
-
-50
-51
-
-12
-
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-Nouvelle teneur de la phrase selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-
-414.110
-
-EPF. LF
 
 Art. 32
 
@@ -975,9 +1002,9 @@ amplement informées. Celles-ci peuvent soumettre des propositions à tous les o
 représentants de tous les groupes concernés de personnes relevant de l’école.
 4 En outre, le Conseil des EPF détermine l’étendue de la participation et ses modali-
 
-tés.52
+tés.57
 
-Chapitre 553 Mandat de prestations et finances
+Chapitre 558 Mandat de prestations et finances
 Art. 33
 
 Mandat de prestations
@@ -985,6 +1012,23 @@ Mandat de prestations
 1 Le Conseil fédéral soumet à l’approbation de l’Assemblée fédérale un mandat de
 
 prestations couvrant une période de quatre ans pour le domaine des EPF.
+56
+57
+58
+
+Nouvelle teneur de la phrase selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+
+13
+
+414.110
+
+Haute école
+
 2 Le mandat de prestations détermine les priorités et les objectifs du domaine des
 
 EPF dans l’enseignement, la recherche et les services durant la période correspondant au mandat. Il tient compte de la politique scientifique générale de la Confédération et des objectifs stratégiques du domaine des EPF.
@@ -999,21 +1043,7 @@ ressources aux EPF et aux établissements de recherche.
 
 validité, si des raisons importantes et imprévues l’exigent. Il consulte préalablement
 les commissions législatives compétentes.
-
-52
-53
-
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265; FF 2002 3251).
-
-13
-
-414.110
 Art. 33a
-
-Haute école
 
 Mise en œuvre
 
@@ -1052,6 +1082,12 @@ vre les besoins financiers du domaine des EPF liés à l’exploitation et aux i
 3 La contribution financière est indépendante du montant et du but des fonds de tiers
 apportés par les EPF ou les établissements de recherche.
 
+14
+
+414.110
+
+L sur les EPF
+
 Art. 34c
 
 Fonds de tiers
@@ -1073,12 +1109,6 @@ prestations.
 4 Les EPF et les établissements de recherche fournissent leurs prestations au prix du
 
 marché.
-14
-
-414.110
-
-EPF. LF
-
 Art. 34e
 
 Autres contributions
@@ -1093,17 +1123,73 @@ EPF ou des établissements de recherche.
 2 Les EPF peuvent prélever auprès de tous les étudiants et candidats au doctorat une
 
 contribution socialement supportable pour l’utilisation des installations sportives.
-Art. 35
+Art. 3559
 
-Budget et comptes annuels
+Budget et rapport de gestion
 
-1 Le Conseil des EPF établit, pour les finances du domaine des EPF, un budget
+1 Le Conseil des EPF établit le budget annuel et le rapport de gestion du domaine des
 
-annuel et des comptes annuels comportant un bilan et un compte de résultats, conformément aux principes commerciaux et aux normes de la gestion d’entreprises.
-2 Il édicte les dispositions d’exécution sur la comptabilité dans une ordonnance sou-
+EPF.
+2 Le rapport de gestion contient le rapport sur l’état de la situation et le compte
 
-mise à l’approbation du Conseil fédéral.
-Art. 35a
+annuel du domaine des EPF; ce dernier comprend:
+a.
+
+le bilan;
+
+b.
+
+le compte de résultats;
+
+c.
+
+le compte des flux financiers;
+
+d.
+
+le compte des investissements;
+
+e.
+
+l’état du capital propre;
+
+f.
+
+l’annexe.
+
+3 Le Conseil des EPF soumet le rapport de gestion révisé à l’approbation du Conseil
+
+fédéral.
+59
+
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er janv. 2015 (RO 2013 389; FF 2012 2857).
+
+15
+
+414.110
+Art. 35a60
+
+Haute école
+
+Comptabilité
+
+1 Les comptes du domaine des EPF sont établis de manière à présenter fidèlement
+
+l’état réel de la fortune, des finances et des revenus.
+2 Les comptes sont établis selon les principes de l’importance relative, de l’inté-
+
+gralité, de l’intelligibilité, de la continuité dans la présentation et du produit brut et se
+fondent sur les normes généralement reconnues.
+3 Les règles d’inscription au bilan et les règles d’évaluation découlant des principes
+
+de présentation des comptes sont présentées dans l’annexe au bilan.
+4 La comptabilité d’exploitation est établie de manière à permettre de détailler les
+
+charges et les revenus des différentes prestations.
+5 Le Conseil fédéral peut édicter des dispositions sur la tenue des comptes.
+
+Art. 35abis61
 
 Surveillance des finances
 
@@ -1115,19 +1201,19 @@ du domaine des EPF, en accord avec le Contrôle fédéral des finances (CDF).
 
 Chapitre 6
 
-Immeubles et droits sur des biens immatériels54
+Immeubles et droits sur des biens immatériels62
 
-Art. 35b55
+Art. 35b63
 
 Immeubles
 
-1 Le Conseil fédéral règle la gestion des immeubles qui sont la propriété de la
+1 Le Conseil fédéral règle la gestion des immeubles qui sont la propriété de la Con-
 
-Confédération.
+fédération.
 2 Le Conseil des EPF coordonne l’exploitation des immeubles et veille au maintien
 
 de leur valeur et de leur fonction.
-Art. 3656
+Art. 3664
 
 Droits sur des biens immatériels
 
@@ -1136,10 +1222,20 @@ Droits sur des biens immatériels
 travail au sens de l’art. 17 créent dans l’exercice de leur activité au service de leur
 employeur reviennent aux EPF et aux établissements de recherche; les droits
 d’auteur ne sont pas concernés par cette disposition.
-54
-55
-56
+2 Les droits d’utilisation exclusifs des logiciels que des personnes ayant des rapports
 
+de travail au sens de l’art. 17 créent dans l’exercice de leur activité au service de leur
+60
+61
+62
+63
+64
+
+16
+
+Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er janv. 2015
+(RO 2013 389; FF 2012 2857).
+Anciennement art. 35a.
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4265; FF 2002 3251).
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
@@ -1147,15 +1243,10 @@ Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 
-15
-
 414.110
 
-Haute école
+L sur les EPF
 
-2 Les droits d’utilisation exclusifs des logiciels que des personnes ayant des rapports
-
-de travail au sens de l’art. 17 créent dans l’exercice de leur activité au service de leur
 employeur reviennent aux EPF et aux établissements de recherche. Les EPF et les
 établissements de recherche peuvent convenir par contrat avec les ayants droit de se
 faire céder les droits d’auteur sur les autres catégories d’œuvres.
@@ -1166,7 +1257,7 @@ une participation appropriée au bénéfice éventuel d’une exploitation.
 
 mise à l’approbation du Conseil fédéral.
 
-Chapitre 6a57
+Chapitre 6a65
 Art. 36a
 
 Traitement des données
@@ -1203,10 +1294,8 @@ gérer les données utiles à la formation et à la relève des cadres et au dé
 
 pour autant que l’exécution des tâches visées à l’al. 2 l’exige:
 
-57
-58
-
-16
+65
+66
 
 a.
 
@@ -1227,22 +1316,25 @@ toute information nécessaire à l’imposition à la source;
 e.
 
 toute information nécessaire à la mise en œuvre de la loi du 24 mars 2006 sur
-les allocations familiales58;
+les allocations familiales66;
 
 f.
 
 congé parental;
-Introduit par le ch. 2 de l’annexe à la LF du 14 déc. 2012, en vigueur depuis le
-1er juil. 2013 (RO 2013 1493; FF 2011 6171).
-RS 836.2
-
-414.110
-
-EPF. LF
 
 g.
 
 charges publiques et activités accessoires;
+
+Introduit par le ch. 2 de l’annexe à la LF du 14 déc. 2012, en vigueur depuis le
+1er juil. 2013 (RO 2013 1493; FF 2011 6171).
+RS 836.2
+
+17
+
+414.110
+
+Haute école
 
 h.
 
@@ -1258,7 +1350,8 @@ compétences sociales et professionnelles, formation;
 
 k.
 
-échelon d’évaluation fondé sur l’évaluation des prestations et analyse de cette évaluation;
+échelon d’évaluation fondé sur l’évaluation des prestations et analyse de
+cette évaluation;
 
 l.
 
@@ -1332,13 +1425,13 @@ Systèmes de gestion des études
 
 candidats au doctorat et les auditeurs, chaque EPF exploite un système d’information
 permettant également de traiter les données sensibles et les profils de la personnalité.
-17
+2 Les systèmes d’information sont utilisés dans les buts suivants:
+
+18
 
 414.110
 
-Haute école
-
-2 Les systèmes d’information sont utilisés dans les buts suivants:
+L sur les EPF
 
 a.
 
@@ -1404,43 +1497,42 @@ sensibles contenues dans les systèmes d’information.
 
 Chapitre 7
 
-Voies de recours et dispositions pénales59
+Voies de recours et dispositions pénales67
 
-Art. 3760
+Art. 3768
 
 Voies de recours
 
 1 La procédure de recours est régie par les dispositions générales de la procédure
 
 fédérale, à moins que la présente loi n’en dispose autrement.
+2 Le Conseil des EPF, les EPF et les établissements de recherche ont qualité pour
 
-59
-60
-
-18
+recourir contre les décisions rendues sur recours s’ils ont statué dans la même cause
+67
+68
 
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. 36 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur
 depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
+19
+
 414.110
 
-EPF. LF
+Haute école
 
-2 Le Conseil des EPF, les EPF et les établissements de recherche ont qualité pour
-
-recourir contre les décisions rendues sur recours s’ils ont statué dans la même cause
 à titre de première instance. Les assemblées des écoles ont qualité pour recourir si la
 décision attaquée a trait à leur participation.
 3 Les décisions rendues par les EPF et par les établissements de recherche peuvent
 
 faire l’objet d’un recours auprès de la Commission de recours interne des EPF. Sont
-exceptées les décisions relevant de la loi du 14 mars 1958 sur la responsabilité61.62
+exceptées les décisions relevant de la loi du 14 mars 1958 sur la responsabilité69.70
 4 Le grief de l’inopportunité ne peut être invoqué en cas de recours contre des déci-
 
 sions portant sur les résultats d’examens et de promotions.
-Art. 37a63
+Art. 37a71
 
 Commission de recours interne des EPF
 
@@ -1475,14 +1567,16 @@ porte un titre conféré par une EPF sans l’avoir obtenu;
 
 c.
 
-se sert d’un titre laissant accroire qu’il lui a été conféré par une EPF.64
+se sert d’un titre laissant accroire qu’il lui a été conféré par une EPF.72
 
 2 La poursuite pénale est du ressort des cantons.
 
-61
-62
-63
-64
+69
+70
+71
+72
+
+20
 
 RS 170.32
 Nouvelle teneur selon le ch. II al. 2 de la LF du 25 sept. 2009, en vigueur depuis le
@@ -1492,18 +1586,16 @@ Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du
 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 
-19
-
 414.110
 
-Haute école
+L sur les EPF
 
-Chapitre 865 Dispositions finales
+Chapitre 873 Dispositions finales
 Section 1
-Haute surveillance; dispositions d’exécution66
+Haute surveillance; dispositions d’exécution74
 Art. 39
 
-…67
+…75
 
 1 Le Conseil fédéral exerce la haute surveillance sur les EPF et sur les établissements
 
@@ -1521,42 +1613,42 @@ avant d’arrêter des dispositions concernant les rapports de service.
 
 Section 2
 
-Modification du droit en vigueur68
+Modification du droit en vigueur76
 
 Art. 40
 
-Abrogation et modification du droit en vigueur69
+Abrogation et modification du droit en vigueur77
 
 1 Sont abrogés:
-
-65
-66
-67
-68
-69
-70
-71
-72
-73
-74
-75
-
-20
 
 1.
 
 la loi fédérale du 7 février 1854 sur la création d’une école polytechnique
-suisse70;
+suisse78;
 
 2.
 
 la loi fédérale du 11 décembre 1964 concernant la compétence de fixer les
-prestations de la Confédération aux anciens professeurs de l’Ecole polytechnique fédérale et à leurs survivants71;
+prestations de la Confédération aux anciens professeurs de l’Ecole polytechnique fédérale et à leurs survivants79;
 
 3.
 
-les arrêtés fédéraux des 24 juin 197072, 20 juin 197573, 21 mars 198074 et
-26 juin 198575 sur les Ecoles polytechniques fédérales (Réglementation transitoire).
+les arrêtés fédéraux des 24 juin 197080, 20 juin 197581, 21 mars 198082 et
+26 juin 198583 sur les Ecoles polytechniques fédérales (Réglementation transitoire).
+
+2 Les lois mentionnées ci-après sont modifiées comme suit:
+
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
 
 Anciennement chap. 6. Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en
 vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
@@ -1575,15 +1667,15 @@ Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 [RO 1980 886]
 [RO 1985 1452]
 
+21
+
 414.110
 
-EPF. LF
+Haute école
 
-2 Les lois mentionnées ci-après sont modifiées comme suit:
+…84
 
-…76
-
-Section 377
+Section 385
 Dispositions transitoires de la modification du 21 mars 2003
 Art. 40a
 
@@ -1630,27 +1722,28 @@ statuer sur les recours visés à l’art. 37, al. 1.
 3 Dès l’entrée en vigueur du règlement, la Commission de recours interne des EPF
 
 est compétente pour statuer sur les recours pendants devant le Conseil des EPF.
-76
-77
+
+84
+85
+
+22
 
 Les mod. peuvent être consultées au RO 2003 4265.
 Introduite par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4265; FF 2002 3251).
 
-21
-
 414.110
 
-Haute école
+L sur les EPF
 
-Section 3a78
+Section 3a86
 Dispositions transitoires de la modification du 5 octobre 2007
 Art. 40e
 L’art. 17a s’applique à tous les mandats d’enseignement externes délivrés après
-l’entrée en vigueur de la modification du 5 octobre 200779 de la présente loi. Les
+l’entrée en vigueur de la modification du 5 octobre 200787 de la présente loi. Les
 mandats d’enseignement externes en cours à cette date doivent être adaptés au nouveau droit au plus tard au début du semestre suivant.
 
-Section 3b80 Dispositions transitoires pour l’année 2012
+Section 3b88 Dispositions transitoires pour l’année 2012
 Art. 40f
 
 Plafond de dépenses visé à l’art. 34b
@@ -1682,11 +1775,9 @@ Nomination du Conseil des EPF au sens de l’art. 24
 En dérogation à l’art. 24, al. 1, le Conseil fédéral nomme les membres du Conseil
 des EPF au 1er janvier 2012 pour une période de cinq ans.
 
-78
-79
-80
-
-22
+86
+87
+88
 
 Introduite par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er août 2008
 (RO 2008 431 432; FF 2007 1149).
@@ -1694,11 +1785,13 @@ RO 2008 431
 Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 15 nov. 2011
 (RO 2011 4789; FF 2011 715).
 
+23
+
 414.110
 
-EPF. LF
+Haute école
 
-Section 3c81
+Section 3c89
 Disposition transitoire relative à la modification du 14 décembre 2012
 Art. 40i
 La durée de fonction en cours des membres de la direction de l’école autres que le
@@ -1707,21 +1800,23 @@ mais au plus tard un an après l’entrée en vigueur de l’art. 28 modifié.
 
 Section 4
 
-Référendum et entrée en vigueur82
+Référendum et entrée en vigueur90
 
 Art. 41
 
-…83
+…91
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er février 199384
+Date de l’entrée en vigueur: 1er février 199392
 
-81
-82
-83
-84
+89
+90
+91
+92
+
+24
 
 Introduite par le ch. 2 de l’annexe à la LF du 14 déc. 2012, en vigueur depuis le
 1er juil. 2013 (RO 2013 1493; FF 2011 6171).
@@ -1730,11 +1825,3 @@ Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 
 Abrogé par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004 (RO 2003 4265;
 FF 2002 3251).
 ACF du 13 janv. 1993
-
-23
-
-414.110
-
-24
-
-Haute école
