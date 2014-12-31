@@ -1,227 +1,250 @@
 ---
 jurisdiction: "ZH"
 number: "415.171"
-title: "Beschluss des Regierungsrates über den Beitritt zum Konkordat über universitäre Koordination"
+title: "Gesetz über den Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat)"
 lang: "de"
-version: "2000-07-26"
-source: "https://www.lexfind.ch/tolv/120382/de"
+version: "2015-01-01"
+source: "https://zh.odat.ch/cc/415.171-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21788"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Interkantonales Konkordat über universitäre Koordination
+Gesetz über den Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat)
 
-415.171
+(vom 3. März 2014)[^1][^2]
 
-Beschluss des Regierungsrates
-über den Beitritt zum Konkordat
-über universitäre Koordination
-(vom 26. Juli 2000)1
-Der Regierungsrat beschliesst:
-I. Der Kanton Zürich tritt dem Interkantonalen Konkordat über
-universitäre Koordination vom 9. Dezember 1999 bei.
-II. Der Beitritt bedarf der Genehmigung des Kantonsrates4.
-III. Veröffentlichung in der Gesetzessammlung.
+Der Kantonsrat,
 
-1
+nach Einsichtnahme in die gleichlautenden Anträge des Regierungsrates vom 30. Oktober 2013[^3] und der Kommission für Bildung und Kultur vom 14. Januar 2014,
 
-OS 56, 383.
-SR 414.20.
-3 SR 414.23.
-4 Vom Kantonsrat genehmigt am 27. November 2000.
-2
+beschliesst:
 
-1.1.01 - 31
+###### § 1
 
-1
+Der Kanton Zürich tritt der Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich vom 20. Juni 2013 bei.
 
-415.171
+Im Namen des Kantonsrates
 
-Interkantonales Konkordat über universitäre Koordination
+Der Präsident:
 
-Interkantonales Konkordat
-über universitäre Koordination
-(vom 9. Dezember 1999)
-Die diesem Konkordat angeschlossenen Kantone,
-gestützt auf Art. 4 der Interkantonalen Universitätsvereinbarung vom
-20. Februar 19973, im Hinblick auf eine Förderung der Zusammenarbeit miteinander und mit dem Bund,
-beschliessen:
+Die Sekretärin:
 
-I. Allgemeine Bestimmungen
-Art. 1 Zweck
-1 Die diesem Konkordat angeschlossenen Kantone (nachstehend
-Konkordatskantone) wollen eine gesamtschweizerische koordinierte
-Universitätspolitik betreiben, um die Qualität von Lehre und Forschung an den universitären Hochschulen zu fördern. Zu diesem
-Zweck arbeiten sie einerseits miteinander und anderseits mit dem
-Bund zusammen.
-2 Um die Qualität von Lehre und Forschung zu fördern, setzen sie
-sich ein für:
-a. die Bildung von Netzwerken und Kompetenzzentren im Hochschulbereich;
-b. den Wettbewerb unter den universitären Hochschulen;
-c. günstige Rahmenbedingungen für die internationale Zusammenarbeit im Hochschulbereich;
-d. die Umsetzung des Wissens im Forschungsbereich.
+Bruno Walliser
 
-Art. 2 Begriffe
-1
+Barbara Bussmann
 
-Der Begriff Hochschulen im Sinne des vorliegenden Konkordats
-umfasst universitäre Hochschulen gemäss Art. 3 Abs. 1 UFG2 und
-Fachhochschulen.
+# Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat)
 
-2
+(vom 20. Juni 2013)
 
-Interkantonales Konkordat über universitäre Koordination
+Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK),
 
-415.171
+gestützt auf Art. 63 a Abs. 3 und 4 der Schweizerischen Bundesverfassung (BV)[^4],
 
-2 Universitätskantone sind Kantone, die Hauptträger einer auf
-Grund des Universitätsförderungsgesetzes vom 8. Oktober 19992 beitragsberechtigten Universität sind.
+beschliesst:
 
-Art. 3 Zusammenarbeit unter den universitären Hochschulen
-1 Die universitären Hochschulen setzen die erforderliche Koordination und Zusammenarbeit zur Realisierung der Beschlüsse der
-Schweizerischen Universitätskonferenz nach Art. 5 des vorliegenden
-Konkordats um.
-2 Unter Vorbehalt der Zuständigkeiten der Schweizerischen Universitätskonferenz nach Art. 5 des vorliegenden Konkordats behalten
-die universitären Hochschulen und ihre kantonalen Oberbehörden die
-Kompetenz, Massnahmen zur Koordination und Zusammenarbeit zu
-ergreifen.
+## I. Allgemeine Bestimmungen
 
-II. Organisation
-Art. 4 Schweizerische Universitätskonferenz
-1 Durch eine Zusammenarbeitsvereinbarung zwischen Bund und
-Konkordatskantonen kann ein gemeinsames universitätspolitisches
-Organ (Schweizerische Universitätskonferenz) errichtet werden, das
-für die gesamtschweizerische Koordination der Tätigkeiten von Bund
-(einschliesslich des ETH-Bereichs) und Kantonen im universitären
-Hochschulbereich zuständig ist. Die Konkordatskantone ermächtigen
-ihre jeweiligen Regierungen, diese Vereinbarung abzuschliessen.
-2 Die Schweizerische Universitätskonferenz setzt sich zusammen
-aus:
-a. zwei Vertreterinnen oder Vertretern des Bundes;
-b. je einer Vertreterin oder einem Vertreter jedes Konkordatskantons;
-c. zwei Vertreterinnen oder Vertretern der Nichtuniversitätskantone.
-3 Die Konkordatskantone beteiligen sich zu höchstens 50 Prozent
-an der Deckung der Kosten der Schweizerischen Universitätskonferenz.
-4 Die Zusammenarbeitsvereinbarung regelt die Grundsätze für das
-Geschäftsreglement der Universitätskonferenz.
+###### Art. 1 Zweck
 
-1.1.01 - 31
+Die Vereinbarung regelt die Zusammenarbeit der Vereinbarungskantone untereinander und mit dem Bund bei der Koordination im schweizerischen Hochschulbereich. Insbesondere schafft sie die Grundlage, um im Rahmen des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (HFKG) gemeinsam mit dem Bund
 
-3
+- a. für die Koordination, die Qualität und die Wettbewerbsfähigkeit des gesamtschweizerischen Hochschulbereichs zu sorgen, namentlich durch die Einrichtung gemeinsamer Organe;
+- b. die Qualitätssicherung und die Akkreditierung zu regeln;
+- c. die Aufgabenteilung in besonders kostenintensiven Bereichen zu gewährleisten;
+- d. die in Art. 3 HFKG definierten Ziele umzusetzen.
 
-415.171
+###### Art. 2 Vereinbarungskantone
 
-Interkantonales Konkordat über universitäre Koordination
+<sup>1</sup> Die Vereinbarungskantone sind Mitglieder der Schweizerischen Hochschulkonferenz und auf diese Weise gemeinsam mit dem Bund an der Koordination im Hochschulbereich beteiligt.
 
-Art. 5 Zuständigkeiten
-1 Die Zusammenarbeitsvereinbarung kann die Schweizerische
-Universitätskonferenz zuständig erklären für:
-a. den Erlass von Rahmenordnungen über die Studienrichtzeiten und
-über die Anerkennung von Studienleistungen und Studienabschlüssen, die für die Vertragspartner verbindlich sind;
-b. die Gewährung von projektgebundenen Beiträgen gemäss Universitätsförderungsgesetz vom 8. Oktober 19992;
-c. die periodische Beurteilung der Zuteilung der Nationalen Forschungsschwerpunkte unter dem Gesichtspunkt einer gesamtschweizerischen Aufgabenteilung unter den Hochschulen;
-d. die Anerkennung von Institutionen oder Studiengängen;
-e. den Erlass von Richtlinien für die Bewertung von Lehre und Forschung;
-f. den Erlass von Richtlinien zur Umsetzung des Wissens im Forschungsbereich.
-2 Die Schweizerische Universitätskonferenz gibt zuhanden des
-Bundes und der Universitätskantone Empfehlungen zur Zusammenarbeit, zur Mehrjahresplanung sowie für eine ausgeglichene Arbeitsteilung im universitären Hochschulbereich ab.
+<sup>2</sup> Sie sind Hochschulkantone, sofern sie Träger einer anerkannten Hochschule oder einer Institution gemäss Art. 3 Bst. d sind.
 
-Art. 6 Beschlussfassung
-1
+###### Art. 3 Geltungsbereich
 
-Jedes Mitglied der Schweizerischen Universitätskonferenz verfügt über eine Stimme.
-2 Die Beschlüsse nach Artikel 5 Absatz 1 Buchstaben a und c bis f
-werden mit qualifiziertem Mehr von zwei Dritteln der Stimmen aller
-Mitglieder gefasst. Diese Beschlüsse sind rechtsgültig, sofern die Mitglieder der Schweizerischen Universitätskonferenz, die ihnen zustimmen, mehr als die Hälfte der Studierenden repräsentieren, die an den
-in der Schweizerischen Universitätskonferenz vertretenen universitären Hochschulen immatrikuliert sind.
-3 Die Beschlüsse nach Artikel 5 Absatz 1 Buchstabe b werden mit
-einfachem Mehr der Stimmen aller Mitglieder gefasst; sie müssen
-überdies die Zustimmung jener Mitglieder finden, die an den Projekten finanziell beteiligt sind.
-4 Die übrigen Beschlüsse werden mit einfachem Mehr der Stimmen
-aller Mitglieder gefasst. Bei Stimmengleichheit gilt der Stichentscheid
-des Präsidenten.
+Die Vereinbarung ist anwendbar auf
 
-4
+- a. kantonale und interkantonale Universitäten,
+- b. kantonale und interkantonale Fachhochschulen und
+- c. kantonale und interkantonale Pädagogische Hochschulen sowie
+- d. von den Kantonen geführte Institutionen der Hochschullehre im Bereich der Grundausbildung, die vom Bund als beitragsberechtigt anerkannt sind.
 
-Interkantonales Konkordat über universitäre Koordination
+###### Art. 4 Zusammenarbeit mit dem Bund
 
-415.171
+<sup>1</sup> Die Vereinbarungskantone schliessen mit dem Bund zur Erfüllung der gemeinsamen Aufgaben eine Zusammenarbeitsvereinbarung gemäss Art. 6 HFKG ab.
 
-Art. 7 Akkreditierung und Qualitätssicherung
-1 Der Bund, die Konkordatskantone und die universitären Hochschulen sichern und fördern die Qualität von Lehre und Forschung.
-2 Zu diesem Zweck ermächtigen die Konkordatskantone ihre jeweiligen Regierungen, zusammen mit dem Bund ein unabhängiges
-Organ einzusetzen, das zuhanden der Schweizerischen Universitätskonferenz
-a. die Anforderungen an die Qualitätssicherung umschreibt und
-regelmässig prüft, ob sie erfüllt werden;
-b. Vorschläge für ein gesamtschweizerisches Verfahren der Akkreditierung für die Institutionen unterbreitet, die für sich eine solche
-für einzelne ihrer Studiengänge oder insgesamt beantragen;
-c. gestützt auf die von der Universitätskonferenz erlassenen Richtlinien die Akkreditierung prüft.
-3 Die Zusammenarbeitsvereinbarung regelt die Einzelheiten, insbesondere die Organisation und die Finanzierung.
-4 Die Konkordatskantone tragen höchstens 50% des beitragsberechtigten Aufwands für die Überwachung der Qualitätssicherung
-und für die Akkreditierung.
+<sup>2</sup> Die Konferenz der Vereinbarungskantone kann zur Erreichung des in Art. 1 umschriebenen Zwecks mit dem Bund weitere Vollzugsvereinbarungen abschliessen.
 
-Art. 8
+<sup>3</sup> Wird die Zusammenarbeitsvereinbarung nicht abgeschlossen oder aufgehoben, ergreifen die Vereinbarungskantone die nötigen Massnahmen, um die Koordination ihrer Hochschulpolitik zu gewährleisten.
 
-Zusammenarbeit mit dem gemeinsamen Organ der Leitungen
-der schweizerischen universitären Hochschulen
+## II. Gemeinsame Organe
 
-1
+###### Art. 5 Grundsatz
 
-Die Schweizerische Universitätskonferenz arbeitet mit dem gemeinsamen Organ der Leitungen der schweizerischen universitären
-Hochschulen zusammen.
-2 Sie kann das gemeinsame Organ der Leitungen der schweizerischen universitären Hochschulen mit der Vorbereitung und Umsetzung ihrer Beschlüsse beauftragen. Die Deckung der entsprechenden Kosten erfolgt im Rahmen des Budgets der Schweizerischen
-Universitätskonferenz. Die Zusammenarbeitsvereinbarung regelt die
-Einzelheiten.
+<sup>1</sup> Die Vereinbarungskantone und der Bund schaffen mit der Zusammenarbeitsvereinbarung die im HFKG definierten Organe zur gemeinsamen Koordination im schweizerischen Hochschulbereich.
 
-Art. 9 Zusammenarbeit mit den gesamtschweizerischen Organen des
-Fachhochschulbereichs
-Die Schweizerische Universitätskonferenz arbeitet mit den gesamtschweizerischen Organen im Fachhochschulbereich zusammen.
+<sup>2</sup> Die Schweizerische Hochschulkonferenz ist das gemeinsame Organ von Bund und Kantonen.
 
-1.1.01 - 31
+<sup>3</sup> Im Weiteren bestehen folgende gemeinsame Organe:
 
-5
+- a. die Rektorenkonferenz der schweizerischen Hochschulen;
+- b. der Schweizerische Akkreditierungsrat mit der Schweizerischen Agentur für Akkreditierung und Qualitätssicherung (Schweizerische Akkreditierungsagentur).
 
-415.171
+<sup>4</sup> Zuständigkeiten, Organisation und Beschlussverfahren der gemeinsamen Organe regeln das HFKG und die Zusammenarbeitsvereinbarung.
 
-Interkantonales Konkordat über universitäre Koordination
+###### Art. 6 Schweizerische Hochschulkonferenz
 
-Art. 10 Konsultation
-Die Schweizerische Universitätskonferenz konsultiert zu wichtigen
-Fragen der schweizerischen universitären Hochschulpolitik die interessierten Kreise, namentlich:
-a. die Leitungen der universitären Hochschulen;
-b. die Dozentenschaft, den Mittelbau sowie die Studierenden;
-c. die Organisationen der Wirtschaft.
+<sup>1</sup> Die Schweizerische Hochschulkonferenz ist das oberste hochschulpolitische Organ der Schweiz. Sie sorgt als Plenarversammlung oder als Hochschulrat im Rahmen der im HFKG definierten Zuständigkeiten und Verfahren für die Koordination im schweizerischen Hochschulbereich durch Bund und Kantone.
 
-III. Schlussbestimmungen
-Art. 11 Beitritt zum Konkordat
-1 Dem vorliegenden Konkordat kann jeder Universitätskanton beitreten.
-2 Der Beitritt wird dem Generalsekretariat der Schweizerischen
-Konferenz der kantonalen Erziehungsdirektoren mitgeteilt.
+<sup>2</sup> Die Erziehungsdirektorinnen und Erziehungsdirektoren der Vereinbarungskantone sind Mitglieder der Plenarversammlung der Schweizerischen Hochschulkonferenz.
 
-Art. 12 Mindestzahl der Unterzeichnerkantone
-Das vorliegende Konkordat tritt erst in Kraft, wenn mehr als die
-Hälfte der Universitätskantone ihren Beitritt erklärt haben. Es bleibt
-in Kraft, solange die Mindestzahl der Unterzeichnerkantone erreicht
-ist.
+<sup>3</sup> Die zehn Erziehungsdirektorinnen oder Erziehungsdirektoren der Universitätskantone, welche dem Interkantonalen Konkordat über universitäre Koordination vom 9. Dezember 1999 beigetreten sind, haben Einsitz im Hochschulrat. Die Konferenz der Vereinbarungskantone wählt jeweils auf vier Jahre jene vier weiteren Trägerkantone, die im Hochschulrat ebenfalls Einsitz nehmen. Welche Hochschulen die Mitglieder des Hochschulrats vertreten und wie viele Punkte ihnen zugeteilt werden, ist im Anhang aufgeführt.
 
-Art. 13 Vollzug
-1 Die Regierungen der Konkordatskantone werden mit dem Vollzug des vorliegenden Konkordats beauftragt. Sie werden insbesondere
-beauftragt, mit dem Bundesrat eine Zusammenarbeitsvereinbarung
-im Sinne des vorliegenden Konkordats und unter Einbezug der Eidgenössischen Technischen Hochschulen abzuschliessen.
-2 Falls die Zusammenarbeitsvereinbarung nicht abgeschlossen werden kann oder ungültig wird, ergreifen die Konkordatskantone die
-nötigen Massnahmen, um die Koordination ihrer Universitätspolitik
-zu gewährleisten.
+<sup>4</sup> Die Erziehungsdirektorinnen und Erziehungsdirektoren üben ihr Amt persönlich aus. Im Verhinderungsfall können sie in begründeten Fällen eine Vertretung bestimmen, die das Stimmrecht wahrnimmt.
 
-6
+###### Art. 7 Gewichtung der Stimmen bei Beschlüssen des Hochschulrats
 
-Interkantonales Konkordat über universitäre Koordination
+Für die Gewichtung der Stimmen bei Beschlüssen des Hochschulrats gemäss Art. 17 HFKG erhält jede kantonale Vertretung im Hochschulrat eine Anzahl Punkte proportional zur Anzahl immatrikulierter Studierender, die auf dem Gebiet des Kantons an den kantonalen Hochschulen und an interkantonalen Hochschulen oder deren Teilschulen studieren. Die Mitglieder des Hochschulrats erhalten im Minimum einen Punkt. Die Zuteilung der Punkte ist im Anhang dargestellt.
 
-415.171
+###### Art. 8 Finanzierung der gemeinsamen Organe
 
-Art. 14 Kündigung
-Das vorliegende Konkordat kann bei einer Kündigungsfrist von
-drei Jahren jeweils auf Ende Jahr gekündigt werden.
+<sup>1</sup> Die Vereinbarungskantone beteiligen sich zu höchstens 50 Prozent an den Kosten der Schweizerischen Hochschulkonferenz gemäss Art. 9 Abs. 2 HFKG.
 
-1.1.01 - 31
+<sup>2</sup> Der Beitrag gemäss Abs. 1 wird von den Vereinbarungskantonen nach folgendem Verteilschlüssel getragen:
 
-7
+- a. eine Hälfte entsprechend ihrer Einwohnerzahl;
+- b. eine Hälfte von den Hochschulträgern entsprechend der Zahl der von ihnen vertretenen Studierenden.
+
+<sup>3</sup> Die Hochschulträger beteiligen sich entsprechend der Zahl der von ihnen vertretenen Studierenden zu höchstens 50 Prozent
+
+- a. an den Kosten der Rektorenkonferenz, soweit sich diese aus der Erfüllung der Aufgaben gemäss HFKG ergeben,
+- b. und an den Kosten des Schweizerischen Akkreditierungsrats und dessen Akkreditierungsagentur, soweit diese nicht durch Gebühren gemäss Art. 35 Abs. 1 HFKG gedeckt sind.
+
+<sup>4</sup> Trägerschaften mit mehreren Kantonen regeln selbstständig, wie diese Kosten unter den beteiligten Kantonen aufgeteilt werden.
+
+<sup>5</sup> Die Zusammenarbeitsvereinbarung enthält die Grundsätze, nach denen die Schweizerische Hochschulkonferenz die Tragung der Kosten der Rektorenkonferenz regelt.
+
+## III. Konferenz der Vereinbarungskantone
+
+###### Art. 9 Zusammensetzung und Organisation
+
+<sup>1</sup> Die Konferenz der Vereinbarungskantone setzt sich aus den Erziehungsdirektoren und Erziehungsdirektorinnen der Kantone zusammen, die der Vereinbarung beigetreten sind. Sie konstituiert sich selbst.
+
+<sup>2</sup> Sie fasst ihre Beschlüsse mit der Mehrheit von zwei Dritteln der anwesenden Mitglieder.
+
+###### Art. 10 Aufgaben und Kompetenzen
+
+<sup>1</sup> Die Konferenz der Vereinbarungskantone ist verantwortlich für den Vollzug der Vereinbarung. Insbesondere ist sie zuständig für den Abschluss von Vereinbarungen gemäss Art. 4 Abs. 1 und 2, für den Entscheid über Massnahmen gemäss Art. 4 Abs. 3 und alle zwei Jahre für die Festlegung der Punkte für die Stimmengewichtung im Hochschulrat gemäss Art. 7.
+
+<sup>2</sup> Sie schlägt der Plenarversammlung der Schweizerischen Hochschulkonferenz zwei Erziehungsdirektorinnen oder Erziehungsdirektoren zur Wahl als Vizepräsidentin oder als Vizepräsidenten vor.
+
+## IV. Interkantonale Finanzierung der Hochschulen
+
+###### Art. 11 Interkantonale Hochschulbeiträge
+
+Die interkantonalen Hochschulbeiträge werden auf der Grundlage der Interkantonalen Universitätsvereinbarung (IUV) vom 20. Februar 1997[^5] und der Interkantonalen Fachhochschulvereinbarung (FHV) vom 12. Juli 2003[^6] ausgerichtet.
+
+## V. Titelschutz
+
+###### Art. 12 Bezeichnungs- und Titelschutz
+
+<sup>1</sup> Der Schutz der Hochschulbezeichnungen richtet sich nach Art. 62 HFKG.
+
+<sup>2</sup> Wer einen Titel führt, der auf Basis kantonalen oder interkantonalen Rechts geschützt ist, ohne dass er über den entsprechenden anerkannten Ausbildungsabschluss verfügt, oder wer einen entsprechenden Titel verwendet, der den Eindruck erweckt, er habe einen anerkannten Ausbildungsabschluss erworben, wird mit Busse bestraft. Fahrlässigkeit ist strafbar. Die Strafverfolgung obliegt den Kantonen.
+
+## VI. Schlussbestimmungen
+
+###### Art. 13 Vollzug
+
+<sup>1</sup> Die Geschäftsführung im Vollzug dieser Vereinbarung obliegt dem Generalsekretariat der EDK. Unter Einbezug der zuständigen Amtschefinnen und Amtschefs der Kantone besorgt es die laufenden Arbeiten der Konferenz der Vereinbarungskantone sowie die übrigen hochschulpolitischen Geschäfte der EDK, soweit nicht andere Zuständigkeiten bestehen, und arbeitet mit dem zuständigen Bundesamt zusammen.
+
+<sup>2</sup> Die Zusammenarbeit mit dem zuständigen Bundesamt bei der Geschäftsführung für den Hochschulrat der Schweizerischen Hochschulkonferenz erfolgt über die zuständigen Amtschefinnen und Amtschefs der im Hochschulrat vertretenen Kantone und eine Vertretung des Generalsekretariats der EDK.
+
+<sup>3</sup> Die Kosten der Vereinbarungstätigkeit werden unter Vorbehalt von Art. 8 nach Massgabe der Einwohnerzahl unter den Vereinbarungskantonen verteilt.
+
+###### Art. 14 Streitbeilegung
+
+<sup>1</sup> Auf Streitigkeiten, die sich aus dem vorliegenden Hochschulkonkordat ergeben, wird das Streitbeilegungsverfahren gemäss der Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (IRV) vom 24. Juni 2005[^7] angewendet.
+
+<sup>2</sup> Kann die Streitigkeit nicht beigelegt werden, entscheidet auf Klage hin das Bundesgericht gemäss Art. 120 Abs. 1 Bst. b des Bundesgerichtsgesetzes.
+
+###### Art. 15 Beitritt
+
+Der Beitritt zu dieser Vereinbarung wird dem Vorstand der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren gegenüber erklärt.
+
+###### Art. 16 Austritt
+
+<sup>1</sup> Der Austritt aus der Vereinbarung muss dem Vorstand der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren gegenüber erklärt werden. Er tritt auf Ende des dritten Kalenderjahres, das der Austrittserklärung folgt, in Kraft.
+
+<sup>2</sup> Mit dem Austritt gelten alle Vereinbarungen gemäss Art. 4 auf den Zeitpunkt des Inkrafttretens des Austritts ebenfalls als gekündigt.
+
+###### Art. 17 Inkrafttreten
+
+<sup>1</sup> Der Vorstand der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren entscheidet über das Inkrafttreten der Vereinbarung, wenn ihr mindestens 14 Kantone beigetreten sind, davon mindestens 8 der Konkordatskantone des Interkantonalen Konkordats über universitäre Koordination vom 9. Dezember 1999. Die Inkraftsetzung erfolgt jedoch frühestens zum Zeitpunkt des Inkrafttretens des HFKG.
+
+<sup>2</sup> Das Inkrafttreten ist dem Bund zur Kenntnis zu bringen. Bern, 20. Juni 2013 Im Namen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
+
+| Die Präsidentin: | Der Generalsekretär: |
+|---|---|
+| Isabelle Chassot | Hans Ambühl |
+
+## Anhang
+
+## Vertretung im Hochschulrat gemäss Art. 6 und Zuordnung von Punkten bei der Gewichtung der Stimmen bei Beschlüssen des Hochschulrats gemäss Art. 7
+
+Die Berechnung der Punkte erfolgt alle zwei Jahre aufgrund der Durchschnittswerte der vorangehenden Jahre. Die Konferenz der Vereinbarungskantone veröffentlicht die jeweils aktuelle Zuteilung in diesem Anhang zur Vereinbarung. Die nachstehend aufgelisteten Punkte basieren auf dem Durchschnitt der Studierendenzahlen 2010/2011 und 2011/2012 (Quelle: Bundesamt für Statistik) sowie auf den Angaben der Kantone.
+
+## Vertretung im Hochschulrat und Punkteverteilung
+
+### 1. Vertretung der Universitätskantone im Hochschulrat
+
+Punkte
+
+| Zürich: Universität Zürich, Zürcher Fachhochschule, Pädagogische Hochschule Zürich, Interkantonale Hochschule für Heilpädagogik | 42 |
+|---|---|
+| Bern: Universität Bern, Berner Fachhochschule, Pädagogische Hochschule Bern, Standorte der Haute école pédagogique BEJUNE im Kanton Bern | 22 |
+| Waadt: Universität Lausanne, Haute école pédagogique du canton de Vaud, Standorte der Haute école spécialisée de Suisse occidentale im Kanton Waadt | 19 |
+| Genf: Universität Genf, Standorte der Haute école spécialisée de Suisse occidentale im Kanton Genf | 18 |
+| Basel-Stadt: Universität Basel, Standorte der Fachhochschule Nordwestschweiz im Kanton Basel-Stadt | 15 |
+| Freiburg: Universität Freiburg, Pädagogische Hochschule Freiburg, Standorte der Haute école spécialisée de Suisse occidentale im Kanton Freiburg | 11 |
+| St. Gallen: Universität St. Gallen, Pädagogische Hochschule des Kantons St. Gallen, Standorte der Fachhochschule Ostschweiz im Kanton St. Gallen | 11 |
+
+Punkte
+
+### Luzern:
+
+Universität Luzern, Standorte der Fachhochschule 9
+
+Zentralschweiz (Hochschule Luzern) im Kanton Luzern, Pädagogische Hochschule Luzern (ab 2013)
+
+### Neuenburg:
+
+Universität Neuenburg, Standorte der Haute école 6 spécialisée de Suisse occidentale im Kanton Neuenburg, Standorte der Haute école pédagogique BEJUNE im Kanton Neuenburg
+
+### Tessin:
+
+Universität Tessin, Scuola universitaria professionale 6 della Svizzera italiana
+
+### 2. Weitere Vertretungen im Hochschulrat gemäss Art. 6 Abs. 3
+
+Gemäss Art. 6 Abs. 3 wählt die Konferenz der Vereinbarungskantone jeweils auf vier Jahre jene vier weiteren Trägerkantone, die im Hochschulrat Einsitz nehmen. Basierend auf dieser Bestimmung, können die Erziehungsdirektorinnen oder Erziehungsdirektoren der Träger folgender Hochschulen in den Hochschulrat gewählt werden:
+
+- Pädagogische Hochschule Wallis
+- Pädagogische Hochschule Graubünden
+- Pädagogische Hochschule Thurgau
+- Pädagogische Hochschule Schaffhausen
+- Pädagogische Hochschule Schwyz (ab 2013)
+- Pädagogische Hochschule Zug (ab 2013)
+- Standorte der Haute école pédagogique BEJUNE im Kanton Jura
+- Standorte der Fachhochschule Nordwestschweiz in den Kantonen Aargau, Basel-Landschaft, Solothurn
+- Standorte der Haute école spécialisée de Suisse occidentale in den Kantonen Wallis und Jura
+- Standorte der Fachhochschule Ostschweiz im Kanton Graubünden Die Zahl der Studierenden sämtlicher Hochschulen entspricht einem Total von 170 Punkten. Davon entfallen 11 Punkte auf die unter Ziff. 2 des Anhangs aufgeführten Hochschulen.
+
+[^1]: OS 69, 608.
+[^2]: Inkrafttreten: 1. Januar 2015.
+[^3]: ABl 2013-11-08.
+[^4]: SR 101.
+[^5]: LS 415.17.
+[^6]: LS 414.12.
+[^7]: LS 615.
