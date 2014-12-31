@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.514"
 title: "Reglement über die Bemessung der Eigenleistung von betreuten Personen an die Kosten für den Aufenthalt in einer sozialen Einrichtung"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/861.514/versions/1118/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/861.514/versions/1405/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21289"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Bemessung der Eigenleistung von betreuten Personen an die Kosten für den Aufenthalt in einer sozialen Einrichtung
 
-Vom 2. Februar 2011 (Stand 1. Januar 2013)
+Vom 2. Februar 2011 (Stand 1. Januar 2015)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -31,7 +31,7 @@ verfügt:
 - d) \* nicht mehr schulberechtigten Jugendlichen und Erwachsenen ohne eine Rente der IV oder AHV mit Aufenthalt in einer stationären Einrichtung in Form von Pauschalbeträgen.
 - e) \* …
 
-<sup>2</sup> Für die Arbeit in Werkstätten sowie bei einer von zu Hause aus besuchter Ausbildung (sog. Attestausbildung bzw. -lehre) wird keine Eigenleistung erhoben. \*
+<sup>2</sup> Für die Arbeit in Werkstätten (sog. Tagesstruktur mit Lohn) sowie bei einer von zu Hause aus besuchten Ausbildung (sog. Attestausbildung bzw. -lehre) wird keine Eigenleistung erhoben. \*
 
 <sup>3</sup> Individuelle Nebenkosten, die im Rahmen eines Aufenthalts in einer stationären Einrichtung anfallen, werden der betreuten Person zusätzlich zur Eigenleistung in Rechnung gestellt.
 
@@ -47,13 +47,13 @@ verfügt:
 
 ###### § 3 Erwachsene mit Aufenthalt in einer Tages- oder Beschäftigungsstätte
 
-<sup>1</sup> Die Eigenleistung für den Aufenthalt in einer Tages- oder Beschäftigungsstätte beträgt Fr. 35.– pro Anwesenheitstag.
+<sup>1</sup> Die Eigenleistung für den Aufenthalt in einer Tages- oder Beschäftigungsstätte (sog. Tagesstruktur ohne Lohn) beträgt Fr. 35.– pro Anwesenheitstag. \*
 
 <sup>2</sup> Es wird keine Herabsetzung der Eigenleistung bei Abwesenheit gewährt.
 
 ###### § 4 Erwachsene mit einer Rente der Invalidenversicherung (IV) oder Alters- und Hinterlassenenversicherung (AHV) mit Aufenthalt in einer von der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE)[^4] anerkannten stationären Einrichtung
 
-<sup>1</sup> Die Eigenleistung für den Aufenthalt in einer von der IVSE anerkannten stationären Einrichtung beträgt Fr. 180.50 pro Kalendertag zuzüglich einer allfälligen Hilflosenentschädigung (HE) pro Aufenthaltstag. \*
+<sup>1</sup> Die Eigenleistung für den Aufenthalt in einer von der IVSE anerkannten stationären Einrichtung beträgt Fr. 181.30 pro Kalendertag zuzüglich einer allfälligen Hilflosenentschädigung (HE) pro Aufenthaltstag. \*
 
 <sup>2</sup> Die Herabsetzung der Eigenleistung bei Abwesenheit beträgt Fr. 30.– pro Tag.
 
@@ -77,7 +77,7 @@ verfügt:
 
 ###### § 9 \* Übergangsbestimmung
 
-<sup>1</sup> Betreffend die am 1. Januar 2013 gültigen individuellen Kostenübernahmegarantien (KÜG) gelangen die Eigenleistungen und deren Herabsetzungen bei Abwesenheit gemäss diesem Reglement per 1. Januar 2013 zur Anwendung.
+<sup>1</sup> Betreffend die am 1. Januar 2015 gültigen individuellen Kostenübernahmegarantien (KÜG) gelangen die Eigenleistungen und deren Herabsetzungen bei Abwesenheit gemäss diesem Reglement rückwirkend per 1. Januar 2015 zur Anwendung. \*
 
 GS 31, 49
 
@@ -97,6 +97,10 @@ GS 31, 49
 | 19.12.2012 | 01.01.2013 | § 5 | aufgehoben | GS 2013/002 |
 | 19.12.2012 | 01.01.2013 | § 6 | Titel geändert | GS 2013/002 |
 | 19.12.2012 | 01.01.2013 | § 9 | eingefügt | GS 2013/002 |
+| 23.12.2014 | 01.01.2015 | § 1 Abs. 2 | geändert | GS 2015/001 |
+| 23.12.2014 | 01.01.2015 | § 3 Abs. 1 | geändert | GS 2015/001 |
+| 23.12.2014 | 01.01.2015 | § 4 Abs. 1 | geändert | GS 2015/001 |
+| 23.12.2014 | 01.01.2015 | § 9 Abs. 1 | geändert | GS 2015/001 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -107,13 +111,17 @@ GS 31, 49
 | § 1 Abs. 1, d) | 19.12.2012 | 01.01.2013 | geändert | GS 2013/002 |
 | § 1 Abs. 1, e) | 19.12.2012 | 01.01.2013 | aufgehoben | GS 2013/002 |
 | § 1 Abs. 2 | 19.12.2012 | 01.01.2013 | geändert | GS 2013/002 |
+| § 1 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | GS 2015/001 |
 | § 1 Abs. 4 | 19.12.2012 | 01.01.2013 | eingefügt | GS 2013/002 |
 | § 2 Abs. 1 | 19.12.2012 | 01.01.2013 | geändert | GS 2013/002 |
 | § 2 Abs. 3 | 19.12.2012 | 01.01.2013 | eingefügt | GS 2013/002 |
+| § 3 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | GS 2015/001 |
 | § 4 Abs. 1 | 19.12.2012 | 01.01.2013 | geändert | GS 2013/002 |
+| § 4 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | GS 2015/001 |
 | § 5 | 19.12.2012 | 01.01.2013 | aufgehoben | GS 2013/002 |
 | § 6 | 19.12.2012 | 01.01.2013 | Titel geändert | GS 2013/002 |
 | § 9 | 19.12.2012 | 01.01.2013 | eingefügt | GS 2013/002 |
+| § 9 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | GS 2015/001 |
 
 [^1]: BGS 861.5
 [^2]: BGS 861.512
