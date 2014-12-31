@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "162"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2013-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/162/versions/932/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/162/versions/1740/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3003"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Information und den Datenschutz
 
 (Informations- und Datenschutzgesetz, IDG)
 
-Vom 10.02.2011 (Stand 01.01.2013)
+Vom 10.02.2011 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -29,7 +29,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Dieses Gesetz regelt den Umgang der öffentlichen Organe mit Informationen.
 
-<sup>2</sup> Es bezweckt,
+<sup>2</sup> Es bezweckt:
 
 - a. das Handeln der öffentlichen Organe transparent zu gestalten und damit die freie Meinungsbildung und die Wahrnehmung der demokratischen Rechte zu fördern, soweit nicht überwiegende öffentliche oder private Interessen entgegen stehen, und
 - b. die Grundrechte von Personen zu schützen, über welche die öffentlichen Organe Personendaten bearbeiten.
@@ -359,7 +359,7 @@ beschliesst:[^2]
 
 <sup>3</sup> Der Landrat übt die Oberaufsicht über die Aufsichtsstelle aus.
 
-<sup>4</sup> Die Aufsichtsstelle ist administrativ der Sicherheitsdirektion zugeordnet.
+<sup>4</sup> Die Aufsichtsstelle ist administrativ der Landeskanzlei zugeordnet. \*
 
 ###### § 37 Leitung, Wahl
 
@@ -391,6 +391,8 @@ beschliesst:[^2]
 <sup>1</sup> Die Aufsichtsstelle kann bei öffentlichen Organen und bei Drittpersonen, die von einem öffentlichen Organ mit dem Bearbeiten von Personendaten beauftragt sind oder von ihm Personendaten erhalten haben, ungeachtet allfälliger Geheimhaltungspflichten, schriftlich oder mündlich Auskunft über Datenbearbeitungen einholen, Einsicht in alle Unterlagen nehmen, Besichtigungen durchführen und sich Bearbeitungen vorführen lassen.
 
 <sup>2</sup> Die öffentlichen Organe und die beauftragten Dritten sind verpflichtet, die Aufsichtsstelle bei der Erfüllung ihrer Aufgaben zu unterstützen. Sie wirken insbesondere an der Feststellung des Sachverhalts mit.
+
+<sup>3</sup> Die Berichte, welche die Aufsichtsstelle im Rahmen der Kontrolltätigkeit erstellt oder erstellen lässt, sind samt den ihnen zugrunde liegenden Materialien nicht öffentlich im Sinne von § 23 Absatz 1. \*
 
 ###### § 42 Aufforderung
 
@@ -485,22 +487,28 @@ GS 37.1165
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/477)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2511)
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 10.02.2011 | 01.01.2013 | Erlass | Erstfassung | GS 37.1165 |
+| 18.09.2014 | 01.01.2015 | § 36 Abs. 4 | geändert | GS 2014.120 |
+| 18.09.2014 | 01.01.2015 | § 41 Abs. 3 | eingefügt | GS 2014.120 |
+| 18.09.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.120 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 10.02.2011 | 01.01.2013 | Erstfassung | GS 37.1165 |
+| § 36 Abs. 4 | 18.09.2014 | 01.01.2015 | geändert | GS 2014.120 |
+| § 41 Abs. 3 | 18.09.2014 | 01.01.2015 | eingefügt | GS 2014.120 |
+| Anhang 1 | 18.09.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.120 |
 
 [^1]: GS 29.276, SGS 100
-[^2]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 14. April 2011.
+[^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 14. April 2011.
 [^3]: GS 36.685, SGS 107
 [^4]: Vgl. GS 37.1165.
 [^5]: GS 36.752, SGS 111
