@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "170.31"
 title: "Loi d’incompatibilité"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/47908/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/47910/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9025"
 format: "pdf"
 ---
@@ -23,10 +23,9 @@ CHAPITRE PREMIER : Généralités
 Champ
 d’application
 
-Article premier16) La présente loi s’applique aux membres des autorités et
-aux magistrats de la République et Canton du Jura, aux employés de l'Etat,
-aux enseignants des écoles publiques, ainsi qu’au personnel des
-établissements autonomes.
+Article premier16)18) La présente loi s’applique aux membres des autorités,
+aux employés de l'Etat et aux magistrats de la République et Canton du Jura,
+ainsi qu’au personnel des établissements autonomes.
 
 Incompatibilité à
 l’échelon
@@ -40,14 +39,7 @@ incompatibles
 
 Art. 3 Une personne ne peut occuper simultanément, à titre permanent, deux
 fonctions administratives ou judiciaires dont l’une est subordonnée à l’autre.
-
-Exercice de
-charges
-publiques
-
-Art. 416) L’autorité de nomination peut interdire à un employé de l'Etat ou à un
-enseignant d'une école publique d’assumer une charge publique lorsque
-l’exercice de celle-ci nuit à l’accomplissement du devoir de service.
+Art. 419)
 CHAPITRE II : Incompatibilités tenant à la parenté
 
 Parents
@@ -112,9 +104,9 @@ SECTION 2 : Tribunaux
 Tribunaux et
 ministère public
 
-Art. 73)15) 1 Les ministres et les fonctionnaires ne peuvent exercer aucune
-fonction judiciaire. Demeure réservé l’engagement d’un greffier en qualité de
-juge.
+Art. 73)15) 1 Les ministres et le personnel de l’administration cantonale ne
+peuvent exercer aucune fonction judiciaire. Demeure réservé l’engagement
+d’un greffier en qualité de juge.18)
 
 2
 
@@ -244,7 +236,7 @@ La présente modification ne s'applique pas aux députés et suppléants élus
 le 24 octobre 2010, ni à leurs viennent-ensuite.
 3
 
-Le Gouvernement fixe l'entrée en vigueur de la présente modicfication.
+Le Gouvernement fixe l'entrée en vigueur de la présente modification.
 
 1)
 
@@ -292,5 +284,13 @@ Nouvelle teneur selon le ch. I de la loi du 8 décembre 2010, en vigueur depuis 
 2011
 17)
 Abrogé par le ch. I de la loi du 8 décembre 2010, en vigueur depuis le 1er août 2011
+18)
+Nouvelle teneur selon le ch. I de la loi du 1er octobre 2014 portant modification des actes
+législatifs liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat
+et des enseignants, en vigueur depuis le 1er janvier 2015
+19)
+Abrogé par le ch. I de la loi du 1er octobre 2014 portant modification des actes législatifs
+liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat et des
+enseignants, en vigueur depuis le 1er janvier 2015
 
 6
