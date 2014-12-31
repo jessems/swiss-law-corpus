@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.61"
 title: "Verordnung über das EDV-Grundbuch"
 lang: "de"
-version: "2012-11-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/211.61/versions/937/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/211.61/versions/965/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2879"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das EDV-Grundbuch
 
-Vom 07.04.1998 (Stand 01.11.2012)
+Vom 07.04.1998 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -53,7 +53,7 @@ beschliesst:[^1]
 - b. die Finanzkontrolle,
 - c. \* ...
 - d. die Steuerverwaltung,
-- e. \* die Bezirksgerichte,
+- e. \* die Zivilkreisgerichte,
 - f. \* der Ombudsman,
 - g. \* die Basellandschaftlichen Notarinnen und Notare.
 
@@ -222,6 +222,7 @@ GS 33.0257
 | 30.10.2012 | 01.11.2012 | § 10a Abs. 2, Bst. b. | geändert | GS 37.1104 |
 | 30.10.2012 | 01.11.2012 | § 10a Abs. 2, Bst. c. | eingefügt | GS 37.1104 |
 | 30.10.2012 | 01.11.2012 | § 10a Abs. 3 | aufgehoben | GS 37.1104 |
+| 28.10.2014 | 01.01.2015 | § 6 Abs. 1, Bst. e. | geändert | GS 2014.107 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -235,6 +236,7 @@ GS 33.0257
 | § 6 | 27.09.2005 | 01.10.2005 | Titel geändert | GS 35.667 |
 | § 6 Abs. 1, Bst. c. | 08.11.2011 | 01.01.2012 | aufgehoben | mit GS 37.681 |
 | § 6 Abs. 1, Bst. e. | 27.09.2005 | 01.10.2005 | eingefügt | GS 35.667 |
+| § 6 Abs. 1, Bst. e. | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 6 Abs. 1, Bst. f. | 12.12.2006 | 01.07.2007 | eingefügt | GS 36.98 |
 | § 6 Abs. 1, Bst. g. | 30.10.2012 | 01.11.2012 | eingefügt | GS 37.1104 |
 | § 6 Abs. 3 | 27.09.2005 | 01.10.2005 | geändert | GS 35.667 |
