@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/78569/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/78571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15770"
 format: "pdf"
 ---
 
 131.1
 Gemeindegesetz (GG)
-Vom 16. Februar 1992 (Stand 1. Januar 2010)
+Vom 16. Februar 1992 (Stand 1. Januar 2015)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 3, 24, 25, 27 Ziffer 4, 45-57 und 145 der Verfassung
@@ -2028,17 +2028,17 @@ Gemeindegebiet
 Die Mehrheit der Stimmenden in jeder beteiligten Gemeinde kann beschliessen, dass sich ihre Gemeinden zu einer einzigen Gemeinde zusammenschliessen.
 § 190bis*Ibis Staatsbeitrag
 1
-An Gemeindezusammenschlüsse unter Einwohnergemeinden werden
+An Gemeindezusammenschlüsse unter Einwohnergemeinden können
 vom Kanton Beiträge von 100 Franken pro Einwohner und Einwohnerin,
-jedoch mindestens 50'000 Franken und höchstens 500'000 Franken ausgerichtet.
+jedoch mindestens 50'000 Franken und höchstens 500'000 Franken ausgerichtet werden.*
 2
 Auf dem gleichen Gemeindegebiet ist die Ausrichtung des Beitrags nur
 einmalig möglich.
 3
-Strukturell schwache Einwohnergemeinden, im Sinne der Gesetzgebung
-über den direkten Finanzausgleich1), erhalten bei Gemeindezusammenschlüssen mit Einwohnergemeinden einen zusätzlichen Förderbeitrag.
-Der Förderbeitrag setzt sich aus zusätzlichen 100 Franken pro Einwohner
-multipliziert mit dem Betrag des negativen Strukturstärkeindexes zusammen.*
+Sofern im konkreten Fall Beiträge nach Absatz 1 ausgerichtet werden,
+kann an strukturell schwache Einwohnergemeinden im Sinne der Gesetzgebung über den direkten Finanzausgleich1) bei Gemeindezusammenschlüssen mit Einwohnergemeinden ein zusätzlicher Förderbeitrag
+ausgerichtet werden. Der Förderbeitrag setzt sich aus zusätzlichen 100
+Franken pro Einwohner multipliziert mit dem Betrag des negativen Strukturstärkeindexes zusammen.*
 § 191
 
 II. Abtrennung von Gemeindegebiet und Bildung neuer Gemeinden
@@ -2593,6 +2593,8 @@ Beschluss
 29.10.2008
 09.03.2010
 09.03.2010
+05.11.2014
+05.11.2014
 
 44
 
@@ -2633,6 +2635,8 @@ Inkrafttreten
 01.01.2009
 01.01.2010
 01.01.2010
+01.01.2015
+01.01.2015
 
 Element
 § 158
@@ -2671,6 +2675,8 @@ Titel 7.2.
 § 209 Abs. 3
 § 190bis Abs. 3
 § 212bis
+§ 190bis Abs. 1
+§ 190bis Abs. 3
 
 Änderung
 totalrevidiert
@@ -2709,9 +2715,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 
 GS Fundstelle
--
+GS 2014, 62
+GS 2014, 62
 
 131.1
 * Änderungstabelle - Nach Artikel
@@ -2945,6 +2954,8 @@ Titel 7.2.
 § 183 Abs. 2
 § 185
 § 190bis
+§ 190bis Abs. 1
+§ 190bis Abs. 3
 § 190bis Abs. 3
 § 193
 § 194 Abs. 1
@@ -2971,7 +2982,9 @@ Beschluss
 26.01.2005
 26.01.2005
 26.01.2005
+05.11.2014
 09.03.2010
+05.11.2014
 26.01.2005
 26.01.2005
 26.01.2005
@@ -2997,7 +3010,9 @@ Inkrafttreten
 01.06.2005
 01.06.2005
 01.06.2005
+01.01.2015
 01.01.2010
+01.01.2015
 01.06.2005
 01.06.2005
 01.06.2005
@@ -3061,7 +3076,9 @@ aufgehoben
 eingefügt
 totalrevidiert
 eingefügt
+geändert
 eingefügt
+geändert
 totalrevidiert
 geändert
 totalrevidiert
@@ -3084,4 +3101,6 @@ geändert
 eingefügt
 
 GS Fundstelle
+GS 2014, 62
+GS 2014, 62
 -
