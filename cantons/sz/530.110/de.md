@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "530.110"
 title: "Feuerschutzgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83255/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/83257/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16856"
 format: "pdf-layout"
 ---
@@ -323,9 +323,9 @@ Bei grösseren Ölwehreinsätzen kann die Hilfeleistung der zuständigen Stützp
 
 <sup>3</sup> Das zuständige Amt führt insbesondere für Feuerwehr- und Fachinstruktoren Instruktions- und Weiterbildungskurse durch, welche von ihm als obligatorisch erklärt werden können.
 
-###### § 36 2. Anforderungen
+###### § 36[^6] 2. Anforderungen
 
-<sup>1</sup> Die Gemeinde-, Betriebs- und Stützpunktfeuerwehren sind gemäss den kantonalen Vorgaben so aus- und weiterzubilden, dass sie rasch und wirkungsvoll eingesetzt werden können.
+<sup>1</sup> Die Gemeinde-, Betriebs- und Stützpunktfeuerwehren sind gemäss den kantonalen Vorgaben so aus- und weiterzubilden, dass sie rasch und wirkungsvoll eingesetzt werden können. Die Gemeinden und Betriebe beteiligten sich hälftig an den Kosten der von den Angehörigen ihrer Feuerwehren absolvierten Aus- und Weiterbildungen des Kantons.
 
 <sup>2</sup> Die Ernennung und Beförderung von Feuerwehrspezialisten, -kader, -instruktoren und -fachinstruktoren setzen das erfolgreiche Bestehen der vorgeschriebenen Ausbildung voraus.
 
@@ -377,11 +377,11 @@ Bei grösseren Ölwehreinsätzen kann die Hilfeleistung der zuständigen Stützp
 
 <sup>3</sup> Gegen den Einspracheentscheid kann innert 20 Tagen seit der Zustellung Beschwerde an das kantonale Verwaltungsgericht erhoben werden.
 
-###### § 42 4. Kostendeckung
+###### § 42[^7] 4. Kostendeckung
 
 <sup>1</sup> Der Ertrag der Ersatzabgabe, des Feuerwehrbeitrages und der Entschädigung aus den Einsätzen der Feuerwehr nach §§ 16 – 17 sind zweckgebunden zu verwenden für:
 
-- a) die Ausrüstung und den Betriebsaufwand der Feuerwehr, ausgenommen davon sind der Seerettungsdienst und das sanitätsdienstliche Ersteinsatzelement;
+- a) die Ausrüstung, die Aus- und Weiterbildung sowie den Betriebsaufwand der Feuerwehr, ausgenommen davon sind der Seerettungsdienst und das sanitätsdienstliche Ersteinsatzelement;
 - b) die Feuerwehrlokale und –fahrzeuge;
 - c) die Löschwasserversorgung;
 - d) die Kosten des vorbeugenden Brandschutzes.
@@ -392,15 +392,11 @@ Bei grösseren Ölwehreinsätzen kann die Hilfeleistung der zuständigen Stützp
 
 ###### § 43 5. Besoldung und Versicherung
 
-# [^1] Die Gemeinden haben die Hilfe- und Dienstleistungen der Gemeinde- und
+<sup>1</sup> Die Gemeinden haben die Hilfe- und Dienstleistungen der Gemeinde- und Stützpunktfeuerwehren angemessen zu besolden.
 
-Stützpunktfeuerwehren angemessen zu besolden.
+<sup>2</sup> Die Gemeinden und die Betriebe mit einer Betriebsfeuerwehr sind verpflichtet, die für die Feuerwehr notwendigen Personen-, Sach- und Haftpflichtversicherungen abzuschliessen.
 
-# [^2] Die Gemeinden und die Betriebe mit einer Betriebsfeuerwehr sind verpflichtet,
-
-die für die Feuerwehr notwendigen Personen-, Sach- und Haftpflichtversicherungen abzuschliessen.
-
-###### § 44 6. Kantonsbeiträge
+###### § 44[^8] 6. Kantonsbeiträge
 
 <sup>1</sup> Der Kanton richtet den Gemeinden und Betrieben mit einer Betriebsfeuerwehr Beiträge aus an:
 
@@ -409,7 +405,7 @@ die für die Feuerwehr notwendigen Personen-, Sach- und Haftpflichtversicherunge
 
 <sup>2</sup> Voraussetzungen für eine Beitragsleistung sind das ausgewiesene Bedürfnis, die Eignung der Bauten, Fahrzeuge und Gerätschaften sowie deren Einbezug in die Zusammenarbeit der Feuerwehren.
 
-<sup>3</sup> Für die Beiträge werden Pauschalsätze festgesetzt. Sie betragen 25% und können bis auf 50% erhöht werden, wenn ein Objekt oder eine Beschaffung einem regionalen Nutzen dient.
+<sup>3</sup> Für die Beiträge werden Pauschalsätze festgesetzt. Sie betragen 15% und können bis auf 50% erhöht werden, wenn ein Objekt oder eine Beschaffung einem regionalen Nutzen dient.
 
 ###### § 45 7. Gebühren
 
@@ -429,9 +425,9 @@ Der Regierungsrat bezeichnet die gebührenpflichtigen Tätigkeiten des zuständi
 - f) die Duldungs- und Mitwirkungspflicht verletzt (§ 22);
 - g) die Feuerwehrpflicht verletzt (§ 25).
 
-<sup>2</sup> Ist das Verhalten auch nach einem anderen Erlass strafbar, namentlich nach dem Planungs- und Baugesetz vom 14. Mai 1987,[^6] gilt die vorliegende Strafbestimmung nur subsidiär.
+<sup>2</sup> Ist das Verhalten auch nach einem anderen Erlass strafbar, namentlich nach dem Planungs- und Baugesetz vom 14. Mai 1987,[^9] gilt die vorliegende Strafbestimmung nur subsidiär.
 
-<sup>3</sup> Die Strafverfolgung verjährt in sieben Jahren. Im Übrigen richtet sich das Verfahren nach den Vorschriften der Schweizerischen Strafprozessordnung vom 5. Oktober 2007.[^7]
+<sup>3</sup> Die Strafverfolgung verjährt in sieben Jahren. Im Übrigen richtet sich das Verfahren nach den Vorschriften der Schweizerischen Strafprozessordnung vom 5. Oktober 2007.[^10]
 
 ###### § 47 2. Übergangsbestimmungen
 
@@ -441,52 +437,55 @@ Der Regierungsrat bezeichnet die gebührenpflichtigen Tätigkeiten des zuständi
 
 ###### § 48 3. Aufhebung und Änderung von Erlassen
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Schadenwehr vom 27. Januar 1994[^8] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Schadenwehr vom 27. Januar 1994[^11] aufgehoben.
 
 <sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Steuergesetz vom 9. Februar 2000[^9]
+- a) Steuergesetz vom 9. Februar 2000[^12]
 
 § 25 Bst. f
 
 (Der Einkommenssteuer sind nicht unterworfen:)
 
 - f) der Sold für Milizfeuerwehrdienst bis zum Betrag von jährlich Fr. 5000.--, der Sold für Militär- und Schutzdienst sowie das Taschengeld für Zivildienst;
-- b) Verordnung über die Kantonspolizei vom 22. März 2000[^10]
+- b) Verordnung über die Kantonspolizei vom 22. März 2000[^13]
 
 § 19 Bst. b
 
 (Die Kantonspolizei kann vorübergehend Personen von einem Ort wegweisen oder fernhalten, wenn sie):
 
 - b) Einsätze zur Wiederherstellung oder Aufrechterhaltung der Sicherheit und Ordnung, insbesondere durch Polizeikräfte, Feuerwehr oder Rettungsdienste, behindern;
-- c) Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer vom 19. April 2000[^11]
+- c) Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer vom 19. April 2000[^14]
 
 | § 25 Überschrift, Abs. 1 und 3 | 1. Feuerwehr |
 |---|---|
 
 <sup>1</sup> Der Gemeinde obliegt die Sorge für die Gewässer vor Ort und die örtliche Hilfeleistung bei drohenden oder eingetretenen Gewässerverschmutzungen.
 
-<sup>3</sup> Im Übrigen gilt die Verordnung über den Feuerschutz vom 12. Dezember 2012 sowie das Gesetz über den Bevölkerungsschutz und den Zivilschutz vom 16. März 2005.[^12]
+<sup>3</sup> Im Übrigen gilt die Verordnung über den Feuerschutz vom 12. Dezember 2012 sowie das Gesetz über den Bevölkerungsschutz und den Zivilschutz vom 16. März 2005.[^15]
 
-###### § 49[^13] 4. Referendum, Publikation, Inkrafttreten
+###### § 49[^16] 4. Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt und bestimmt den Zeitpunkt des lnkrafttretens.[^14]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt und bestimmt den Zeitpunkt des lnkrafttretens.[^17]
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 23-61 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 23-61 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10d).
 [^2]: SRSZ 311.410.1.
 [^3]: SRSZ 333.100.
 [^4]: SRSZ 400.100.
 [^5]: SRSZ 234.110.
-[^6]: SRSZ 400.100.
-[^7]: SR 312.0.
-[^8]: GS 18-381.
-[^9]: SRSZ 172.200.
-[^10]: SRSZ 520.110.
-[^11]: SRSZ 712.110.
-[^12]: SRSZ 512.100.
-[^13]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-[^14]: Am 1. Januar 2013 in Kraft getreten (Abl 2013 813); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^6]: Abs. 1 in der Fassung vom 21. Mai 2014.
+[^7]: Abs. 1 Bst. a in der Fassung vom 21. Mai 2014.
+[^8]: Abs. 3 in der Fassung vom 21. Mai 2014.
+[^9]: SRSZ 400.100.
+[^10]: SR 312.0.
+[^11]: GS 18-381.
+[^12]: SRSZ 172.200.
+[^13]: SRSZ 520.110.
+[^14]: SRSZ 712.110.
+[^15]: SRSZ 512.100.
+[^16]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^17]: Am 1. Januar 2013 in Kraft getreten (Abl 2013 813); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 2178) in Kraft getreten.
