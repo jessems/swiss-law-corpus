@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.215"
 title: "Pflegeverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/6064/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/6068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1596"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 301.215
 
 Pflegeverordnung (PflV)
-Vom 21. November 2012 (Stand 1. Januar 2014)
+Vom 21. November 2012 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 5a Abs. 3, 6 Abs. 8, 12 Abs. 3, 12c Abs. 3, 13 Abs. 4,
@@ -830,6 +830,7 @@ Beschluss
 06.11.2013
 06.11.2013
 06.11.2013
+10.09.2014
 
 18
 
@@ -843,6 +844,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2015
 
 Element
 § 8 Abs. 2
@@ -854,6 +856,7 @@ Element
 § 34 Abs. 2bis
 Anhang 2
 Anhang 3
+Anhang 2
 
 Änderung
 geändert
@@ -863,6 +866,7 @@ geändert
 geändert
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -876,6 +880,7 @@ AGS 2013/7-24
 AGS 2013/7-24
 AGS 2013/7-24
 AGS 2013/7-24
+AGS 2014/5-7
 
 301.215
 
@@ -889,6 +894,7 @@ Element
 § 34 Abs. 2, lit. c)
 § 34 Abs. 2bis
 Anhang 2
+Anhang 2
 Anhang 3
 
 Beschluss
@@ -900,6 +906,7 @@ Beschluss
 06.11.2013
 06.11.2013
 06.11.2013
+10.09.2014
 06.11.2013
 
 Inkrafttreten
@@ -911,6 +918,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2015
 01.01.2014
 
 Änderung
@@ -923,6 +931,7 @@ geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2013/7-24
@@ -933,6 +942,7 @@ AGS 2013/7-24
 AGS 2013/7-24
 AGS 2013/7-24
 AGS 2013/7-24
+AGS 2014/5-7
 AGS 2013/7-24
 
 19
@@ -1562,11 +1572,11 @@ Aarau, 21. November 2012
 Departement Gesundheit und Soziales
 Abteilung Gesundheitsversorgung
 
-301.215
-Anhang 2 1) (Stand 1. Januar 2014)
-Kantonale Tarifordnung für stationäre Pflegeeinrichtungen und Einrichtungen mit dem Angebot Tages- oder
-Nachtstrukturen
-Gültig ab 1. Januar 2014
+SAR 301.215
+
+ANHANG 2 1
+Kantonale Tarifordnung für stationäre Pflegeeinrichtungen und Einrichtungen mit dem Angebot Tages- oder Nachtstrukturen
+Gültig ab 1. Januar 2015 2
 Pflegebedarfsstufe
 
 Zeitwert
@@ -1578,7 +1588,7 @@ Bewohner
 Restkosten Gemeinde
 (Fr.)
 
-Preis pro Stufe *
+Preis pro Stufe*
 (Fr.)
 
 bis 20
@@ -1623,9 +1633,9 @@ gem. Art. 7a Abs. 3 KLV
 11-k
 12-l-a
 
-0.50
-10.50
-20.50
+1.10
+12.20
+21.60
 21.60
 21.60
 21.60
@@ -1638,29 +1648,29 @@ gem. Art. 7a Abs. 3 KLV
 
 0.00
 0.00
-0.00
-8.90
-18.90
-28.90
-38.90
-48.90
-58.90
-68.90
-78.90
-88.90
+1.70
+12.80
+23.90
+35.00
+46.10
+57.20
+68.30
+79.40
+90.50
+101.60
 
-9.50
-28.50
-47.50
-66.50
-85.50
-104.50
-123.50
-142.50
-161.50
-180.50
-199.50
-218.50
+10.10
+30.20
+50.30
+70.40
+90.50
+110.60
+130.70
+150.80
+170.90
+191.00
+211.10
+231.20
 
 12-l-b (121) BESA
 12-l-b (122) BESA
@@ -1686,16 +1696,16 @@ ab 321
 21.60
 21.60
 
-107.90
-126.90
-145.90
-164.90
+121.70
+141.80
+161.90
+182.00
 nach Aufwand
 
-237.50
-256.50
-275.50
-294.50
+251.30
+271.40
+291.50
+311.60
 **
 
 12-l-b (126) RAI / RMC
@@ -1714,20 +1724,21 @@ nach Aufwand
 21.60
 21.60
 
-104.10
-138.30
-271.30
+117.60
+153.80
+294.50
 
-233.70
-267.90
-400.90
+247.20
+283.40
+424.10
 
-* Stundensatz von Fr. 57.–;
-1)
+* Stundensatz von Fr. 60.30
+** Der Preis pro Stufe ergibt sich aus dem ermittelten Pflegebedarf und dem Stundensatz von Fr. 60.30
+1
+2
 
-** Der Preis pro Stufe ergibt sich aus dem ermittelten Pflegebedarf und dem Stundensatz von Fr. 57.–
-
-Anhang 2 zur Pflegeverordnung (PflV) vom 21. November 2012 (SAR 301.215) (AGS 2013/7-24)
+Anhang 2 zur Pflegeverordnung (PflV) vom 21. November 2012 (SAR 301.215)
+AGS 2014/5-7
 
 Seite 1 von 2
 
