@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "810.1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/810.1/versions/744/show_as_json"
+version: "2015-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/810.1/versions/1106/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17866"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Gesundheitswesen
 
 (Gesundheitsgesetz)
 
-vom 05.06.1985 (Stand 01.08.2013)
+vom 05.06.1985 (Stand 01.01.2015)
 
 # 1. Öffentliche Gesundheitspflege
 
@@ -258,7 +258,7 @@ vom 05.06.1985 (Stand 01.08.2013)
 
 <sup>3</sup> Der Regierungsrat vertritt das Aktienkapital des Kantons.
 
-<sup>4</sup> Der Kanton behält in der Regel das Eigentum an den Immobilien der kantonalen Krankenanstalten und vermietet diese nach marktgerechten Bedingungen an die Betriebsgesellschaft oder das entsprechende Spital.
+<sup>4</sup> Der Kanton stellt der Betriebsgesellschaft beziehungsweise der Holdinggesellschaft oder einer ihrer Konzerngesellschaften die Spitalbauten im Baurecht oder mietweise zu marktgerechten Bedingungen zur Verfügung. \*
 
 <sup>5</sup> Die Rechtsbeziehungen zwischen der Betriebsgesellschaft und Dritten sowie die Haftung der Betriebsgesellschaft, ihrer Organe und ihres Personals richten sich nach dem Privatrecht. Die Dienstverhältnisse werden auf Grundlage des Arbeitsvertragsrechtes (Kollektivverträge) geregelt.
 
@@ -455,6 +455,7 @@ ABl. 24/1985 ABl. 24/1987
 | § 23b | 21.11.2007 | 01.04.2008 | eingefügt | 48/2007 |
 | § 28 | 10.02.1999 | 01.01.2000 | aufgehoben | 39/1999 |
 | § 28a | 29.06.2011 | 01.01.2012 | eingefügt | 27/2011 |
+| § 28a Abs. 4 | 07.05.2014 | 01.01.2015 | geändert | 20/2014 |
 | § 29 | 10.02.1999 | 01.01.2000 | geändert | 39/1999 |
 | § 30 | 10.02.1999 | 01.01.2000 | geändert | 39/1999 |
 | § 30 | 29.06.2011 | 01.01.2012 | aufgehoben | 27/2011 |
