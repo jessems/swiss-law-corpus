@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.430"
 title: "Gebührentarif der IWB Industrielle Werke Basel für die elektrische Energie"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.430/versions/2879/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.430/versions/3146/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3495"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührentarif der IWB Industrielle Werke Basel für die elektrische Energie[^1]
 
-Vom 4. Juli 2011 (Stand 1. Januar 2014)
+Vom 4. Juli 2011 (Stand 1. Januar 2015)
 
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 
@@ -55,13 +55,13 @@ beschliesst:
 
 <sup>1</sup> Die IWB bieten ihren Endverbraucherinnen und Endverbrauchern die elektrische Energie in unterschiedlicher ökologischer Qualität an. Diese haben die Möglichkeit, aus verschiedenen Produkten auszuwählen.
 
-<sup>2</sup> Machen die Endverbraucherinnen und Endverbraucher von der Wahlmöglichkeit keinen Gebrauch, erhalten sie das Produkt Vollversorgung IWB'Strom classic. \*
+<sup>2</sup> Machen die Endverbraucherinnen und Endverbraucher von der Wahlmöglichkeit keinen Gebrauch, erhalten sie das Produkt Vollversorgung IWB Strom. \*
 
 <sup>3</sup> Mehrerlöse aus den ökologischen Produkten werden in einen eigens durch die IWB geführten, zweckgebundenen Fonds eingebracht. Über den Fonds und die Verwendung der darin befindlichen Gelder wird in einem jährlichen Rechenschaftsbericht als Ergänzung zum Jahresbericht informiert.
 
-<sup>4</sup> Segmentkriterien IWB'Strom classic: \*
+<sup>4</sup> Segmentkriterien IWB Strom: \*
 
-| Segmentname | Kriterium |
+| Segmentnamen | Kriterium |
 |---|---|
 | small | Jahresverbrauch pro Verbrauchsstätte: 0 MWh bis <13 MWh |
 | small plus | Jahresverbrauch pro Verbrauchsstätte: ≥13 MWh bis <50 MWh |
@@ -69,14 +69,17 @@ beschliesst:
 | medium plus | Jahresverbrauch pro Verbrauchsstätte: ≥100 MWh bis <1 GWh |
 | big | Jahresverbrauch pro Verbrauchsstätte: ≥1 GWh bis <10 GWh |
 | big plus | Jahresverbrauch pro Verbrauchsstätte: ≥10 GWh |
+| Wärme | Elektrischer Energietarif für unterbrechbare, fest angeschlossene Verbraucher Jahresverbrauch pro Verbrauchsstätte: 0 MWh <sup>bis</sup> < 100 MWh |
 
 <sup>5</sup> Bei fehlenden Messwerten oder bei Unterjährigkeit wird für die Berechnung des massgeblichen Jahresverbrauchs der effektiv an der Verbrauchsstätte abgelesene Verbrauch linear auf 12 Monate hochgerechnet.
 
 <sup>6</sup> Wechselt die Verbrauchsstätte den Vertragspartner, so übernimmt der neue Vertragspartner den Segmenttarif des Vorgängers bis zur nächsten Jahresverbrauchsanalyse und der entsprechenden Segmentzuteilung. Bei Verbrauchsstätten mit einer stark von der Norm abweichenden Bezugscharakteristik und fehlender Übereinstimmung mit der Segmentzuteilung kann eine Zuteilung in das richtige Segment unabhängig der Jahresverbrauchsanalyse erfolgen.
 
-<sup>7</sup> Verbrauchsstätten von Baustellen und temporären Anlagen werden dem Segment small zugewiesen. \*
+<sup>7</sup> Verbrauchsstätten von Baustellen und temporären Anlagen werden dem Segment small zugewiesen.
 
-<sup>8</sup> Die Definition der Verbrauchsstätte richtet sich nach dem Bundesrecht.
+<sup>8</sup> Beansprucht eine Verbrauchsstätte den Tarif „IWB Strom Wärme“, so kann dies nur in Kombination mit dem Netznutzungstarif „unterbrechbare Verbraucher“ und unter Einhaltung der technischen Werkvorschriften TAB bewilligt werden. Ebenfalls darf in diesem Fall die Kundin oder der Kunde mit ihren oder seinen unterbrechbaren Verbrauchern (z.B. Wärmepumpen, Grossboiler usw.) weder direkt noch durch Vermittlung einer Drittperson am Regelleistungs- bzw. am Regelenergiemarkt teilnehmen. \*
+
+<sup>9</sup> Beim Tarif für unterbrechbare Verbraucher wird der Netzzugang bis zu dreimal täglich für bis zu zwei Stunden durch IWB unterbrochen. Der Zeitpunkt und die Dauer der Unterbrechungen werden durch IWB bestimmt. \*
 
 ###### § 7 \* Tarife
 
@@ -90,6 +93,7 @@ beschliesst:
 | medium plus | 6,60 Rp./kWh |
 | big | - |
 | big plus | - |
+| Wärme | 6.80 Rp./kWh |
 
 ###### § 8 \*
 
@@ -148,7 +152,7 @@ KB 03.09.2011
 
 # Anhänge
 
-- [Anhang 772.430: Übergangsbestimmung](https://www.gesetzessammlung.bs.ch/api/annex_document_dictionaries/937)
+- [Anhang 772.430: Übergangsbestimmung](https://www.gesetzessammlung.bs.ch/api/annex_document_dictionaries/1163)
 - [Anhang 772.430 Anhang: Übergangsbestimmung](#)
 
 # Änderungstabelle - Nach Beschluss
@@ -156,23 +160,27 @@ KB 03.09.2011
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 04.07.2011 | 01.01.2012 | Erlass | Erstfassung | KB 03.09.2011 |
-| 12.07.2013 | 01.01.2014 | § 6 Abs. 2 | geändert | - |
-| 12.07.2013 | 01.01.2014 | § 6 Abs. 4 | geändert | - |
-| 12.07.2013 | 01.01.2014 | § 6 Abs. 7 | geändert | - |
-| 12.07.2013 | 01.01.2014 | § 7 | totalrevidiert | - |
 | 12.07.2013 | 01.01.2014 | § 8 | totalrevidiert | - |
 | 12.07.2013 | 01.01.2014 | Anhang 772.430 Anhang | eingefügt | KB 24.08.2013 |
+| 27.06.2014 | 01.01.2015 | § 6 Abs. 2 | geändert | - |
+| 27.06.2014 | 01.01.2015 | § 6 Abs. 4 | geändert | - |
+| 27.06.2014 | 01.01.2015 | § 6 Abs. 8 | geändert | - |
+| 27.06.2014 | 01.01.2015 | § 6 Abs. 9 | eingefügt | - |
+| 27.06.2014 | 01.01.2015 | § 7 | totalrevidiert | - |
+| 27.06.2014 | 01.01.2015 | Anhang 772.430 | Inhalt geändert | KB 23.08.2014 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.07.2011 | 01.01.2012 | Erstfassung | KB 03.09.2011 |
-| § 6 Abs. 2 | 12.07.2013 | 01.01.2014 | geändert | - |
-| § 6 Abs. 4 | 12.07.2013 | 01.01.2014 | geändert | - |
-| § 6 Abs. 7 | 12.07.2013 | 01.01.2014 | geändert | - |
-| § 7 | 12.07.2013 | 01.01.2014 | totalrevidiert | - |
+| § 6 Abs. 2 | 27.06.2014 | 01.01.2015 | geändert | - |
+| § 6 Abs. 4 | 27.06.2014 | 01.01.2015 | geändert | - |
+| § 6 Abs. 8 | 27.06.2014 | 01.01.2015 | geändert | - |
+| § 6 Abs. 9 | 27.06.2014 | 01.01.2015 | eingefügt | - |
+| § 7 | 27.06.2014 | 01.01.2015 | totalrevidiert | - |
 | § 8 | 12.07.2013 | 01.01.2014 | totalrevidiert | - |
+| Anhang 772.430 | 27.06.2014 | 01.01.2015 | Inhalt geändert | KB 23.08.2014 |
 | Anhang 772.430 Anhang | 12.07.2013 | 01.01.2014 | eingefügt | KB 24.08.2013 |
 
 [^1]: Vom Regierungsrat genehmigt am 30. 8. 2011.
