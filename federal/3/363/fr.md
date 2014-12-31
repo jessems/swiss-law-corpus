@@ -4,8 +4,8 @@ sr: "363"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
 title: "Loi fédérale du 20 juin 2003 sur l'utilisation de profils d'ADN dans les procédures pénales et sur l'identification de personnes inconnues ou disparues (Loi sur les profils d'ADN)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-811-20110101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-811-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de personnes inconnues ou disparues
 363
 
 (Loi sur les profils d’ADN)
-du 20 juin 2003 (Etat le 1er janvier 2011)
+du 20 juin 2003 (Etat le 1er janvier 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 119 et 123, al. 1, de la Constitution1,
@@ -58,28 +58,31 @@ repérer les groupes de délinquants opérant de manière organisée, les
 criminels en série et les récidivistes,
 3. de contribuer à l’administration des preuves;
 
+b.
+
+la comparaison de profils d’ADN dans le cadre de l’entraide judiciaire et de
+l’entraide administrative en matière de police.
+
+3 …4
+
 RO 2004 5269
 1
 RS 101
 2
 FF 2001 19
 3
-Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs
 du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
 2008 2759).
+4
+Abrogé par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du
+20 mars 2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
 
 1
 
 363
 
 Coordination et prestation de service de la police
-
-b.
-
-la comparaison de profils d’ADN dans le cadre de l’entraide judiciaire et de
-l’entraide administrative en matière de police.
-
-3 ...4
 
 Art. 1a5
 
@@ -131,28 +134,27 @@ lèvement, par exemple un frottis de la muqueuse jugale, peut être effectué au
 d’analyse de l’ADN sur des personnes présentant des caractéristiques spécifiques
 constatées en rapport avec la commission de l’acte, afin d’exclure qu’elles aient pu
 en être les auteurs ou afin de les confondre.
-
-4
-5
-6
-
-2
-
-Abrogé par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars
-2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
-Introduit par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars
-2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
-RS 312.0
-
-Loi sur les profils d'ADN
-
-363
-
 3 Sous réserve d’une enquête de grande envergure, aucune analyse de l’échantillon
 
 n’est effectuée avant qu’il soit établi que les conditions requises pour la saisie du
 profil d’ADN dans le système d’information (art. 11) sont remplies.
+
+5
+
+6
+
+2
+
+Introduit par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du
+20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+RS 312.0
+
+L sur les profils d’ADN
+
 Art. 4
+
+363
 
 Relevé des traces et prélèvement des échantillons
 sur des personnes décédées
@@ -174,9 +176,9 @@ b.
 
 qui ont été condamnées pour un crime ou un délit commis intentionnellement contre la vie et l’intégrité corporelle ou contre l’intégrité sexuelle;
 
-c.8 contre lesquelles une mesure thérapeutique (art. 59 à 63 CP9), l’internement
-(art. 64 CP) ou le placement (art. 15 du droit pénal des mineurs du 20 juin
-2003, DPMin10) a été prononcé.
+c.8 contre lesquelles une mesure thérapeutique (art. 59 à 63 du Code pénal,
+CP9), l’internement (art. 64 CP) ou le placement (art. 15 du droit pénal des
+mineurs du 20 juin 200310) a été prononcé.
 Art. 6
 
 Identification en dehors d’une procédure pénale
@@ -198,6 +200,10 @@ trouble psychique ou d’une altération de la conscience.
 3 Le matériel biologique de personnes disparues peut être analysé en prévision de
 
 leur identification.
+4 Les profils d’ADN de parents présumés d’une personne à identifier ne peuvent être
+
+établis à des fins de comparaison qu’avec leur consentement écrit.
+
 7
 
 8
@@ -205,10 +211,10 @@ leur identification.
 9
 10
 
-Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs
 du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
 2008 2759).
-Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs
 du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
 2008 2759).
 RS 311.0
@@ -220,9 +226,6 @@ RS 311.1
 
 Coordination et prestation de service de la police
 
-4 Les profils d’ADN de parents présumés d’une personne à identifier ne peuvent être
-
-établis à des fins de comparaison qu’avec leur consentement écrit.
 Art. 7
 
 Autorités qui ordonnent les mesures
@@ -285,20 +288,19 @@ digitales).
 
 res à l’établissement du profil d’ADN et à la détermination de sa valeur probante,
 comme celles qui concernent la race de la personne en cause, le lieu où a été commise l’infraction ou celui où les traces ont été trouvées.
-
-4
-
-Loi sur les profils d'ADN
-
 Art. 9
-
-363
 
 Destruction des échantillons
 
 1 L’autorité qui a ordonné la mesure fait procéder à la destruction de l’échantillon
 
 prélevé sur une personne:
+4
+
+L sur les profils d’ADN
+
+363
+
 a.
 
 si le profil d’ADN de la personne en cause a déjà été établi;
@@ -377,12 +379,6 @@ réalisée, les profils d’ADN transmis de l’étranger dans le cadre de la co
 internationale et utilisés dans des procédures en Suisse (art. 13).
 4 Ne sont pas saisis dans le système d’information les profils d’ADN:
 
-5
-
-363
-
-Coordination et prestation de service de la police
-
 a.
 
 des victimes identifiées (art. 3, al. 1, let. b);
@@ -391,6 +387,11 @@ b.
 
 des personnes autorisées à se rendre sur les lieux d’une infraction et dont les
 traces doivent être distinguées de celles de l’auteur (art. 3, al. 1, let. b);
+5
+
+363
+
+Coordination et prestation de service de la police
 
 c.
 
@@ -424,8 +425,8 @@ Collaboration internationale
 1 L’office
 
 peut, dans les limites de la collaboration avec Interpol prévue aux
-art. 351ter et 351quinquies du code pénal (CP)12, transmettre les demandes de comparaison de profils d’ADN émanant de l’étranger et présenter les requêtes suisses à des
-autorités étrangères.
+art. 351ter et 351quinquies CP12, transmettre les demandes de comparaison de profils
+d’ADN émanant de l’étranger et présenter les requêtes suisses à des autorités étrangères.
 2 La collaboration internationale est subordonnée au respect des principes applica-
 
 bles au prélèvement des échantillons au sens de la présente loi et à l’assurance que la
@@ -455,7 +456,7 @@ processus. L’office est seul autorisé à effectuer ce lien.
 RS 235.1
 RS 311.0
 
-Loi sur les profils d'ADN
+L sur les profils d’ADN
 
 Section 6
 
@@ -482,7 +483,7 @@ Art. 16
 
 Effacement des profils d’ADN de personnes
 
-1 L’office efface les profils d’ADN établis en vertu des art. 3 et 5: 14
+1 L’office efface les profils d’ADN établis en vertu des art. 3 et 5:14
 
 a.
 
@@ -519,16 +520,16 @@ prestation personnelle au sens des art. 22 à 24 DPMin18;
 18
 
 RS 235.1
-Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs
 du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
 2008 2759).
-Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs
 du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
 2008 2759).
-Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs
 du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
 2008 2759).
-Introduite par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+Introduite par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs
 du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
 2008 2759).
 RS 311.1
@@ -546,7 +547,11 @@ i.20 cinq ans après l’exécution d’une mesure de protection au sens des art
 à 14 DPMin;
 j.21 dix ans après l’exécution d’une privation de liberté au sens de l’art. 25
 DPMin;
-k.22 dix ans après la cessation d’un placement au sens de l’art. 15 DPMin.
+k.22 dix ans après la cessation d’un placement au sens de l’art. 15 DPMin;
+l.23 dix ans après la fin de l’interdiction d’exercer une activité, de l’interdiction
+de contact ou de l’interdiction géographique au sens des art. 67 et 67b CP24,
+des art. 50 et 50b du code pénal militaire du 13 juin 192725 ou de l’art. 16a
+DPMin, sous réserve d’un effacement ultérieur au sens de l’al. 4.
 2 Dans les cas visés à l’al. 1, let. c et d, le profil d’ADN n’est pas effacé lorsque
 
 l’acquittement ou le non-lieu a été décidé pour cause d’irresponsabilité de l’auteur.
@@ -564,19 +569,9 @@ Effacement soumis à autorisation
 
 1 Dans les cas visés à l’art. 16, al. 1, let. e à k, et 4, l’office soumet l’effacement à
 
-l’approbation de l’autorité judiciaire compétente.23 Celle-ci peut refuser s’il subsiste
+l’approbation de l’autorité judiciaire compétente.26 Celle-ci peut refuser s’il subsiste
 un soupçon concret relatif à un crime ou à un délit non prescrit ou s’il y a lieu de
 craindre une récidive.
-2 L’office peut renoncer à demander l’approbation d’une autorité étrangère.
-
-Art. 18
-
-Effacement des profils d’ADN établis à partir de traces et
-d’échantillons prélevés sur des personnes décédées
-
-L’office efface les profils d’ADN établis en vertu de l’art. 4 à partir de traces et
-d’échantillons prélevés sur des personnes décédées:
-
 19
 
 20
@@ -587,28 +582,46 @@ d’échantillons prélevés sur des personnes décédées:
 
 23
 
+24
+25
+26
+
 8
 
-Introduite par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+Introduite par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs
 du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
 2008 2759).
-Introduite par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+Introduite par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs
 du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
 2008 2759).
-Introduite par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+Introduite par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs
 du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
 2008 2759).
-Introduite par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+Introduite par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs
 du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
 2008 2759).
-Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+Introduite par le ch. 4 de l’annexe à la LF du 13 déc. 2013, sur l’interdiction d’exercer
+une activité, l’interdiction de contact et l’interdiction géographique en vigueur depuis le
+1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+RS 311.0
+RS 321.0
+Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs
 du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
 2008 2759).
 
-Loi sur les profils d'ADN
+L sur les profils d’ADN
 
 363
 
+2 L’office peut renoncer à demander l’approbation d’une autorité étrangère.
+
+Art. 18
+
+Effacement des profils d’ADN établis à partir de traces et
+d’échantillons prélevés sur des personnes décédées
+
+L’office efface les profils d’ADN établis en vertu de l’art. 4 à partir de traces et
+d’échantillons prélevés sur des personnes décédées:
 a.
 
 à la demande de l’autorité qui a ordonné la mesure; celle-ci exige
@@ -670,16 +683,15 @@ les conditions requises pour la reconnaissance des laboratoires et la procédure
 e.
 
 la communication à l’office de la clôture de la procédure;
-
-f.
-
-la saisie des profils d’ADN établis à l’étranger.
-
 9
 
 363
 
 Coordination et prestation de service de la police
+
+f.
+
+la saisie des profils d’ADN établis à l’étranger.
 
 Art. 23
 
@@ -687,7 +699,7 @@ Dispositions transitoires
 
 1 La présente loi s’applique également aux profils d’ADN déjà saisis dans le système
 
-d’information conformément à l’ordonnance du 31 mai 2000 sur le système d’information fondé sur les profils d’ADN (ordonnance ADNS)24.
+d’information conformément à l’ordonnance du 31 mai 2000 sur le système d’information fondé sur les profils d’ADN (ordonnance ADNS)27.
 2 La reconnaissance provisoire des laboratoires accordée en vertu de l’art. 20 de
 
 l’ordonnance ADNS a effet pendant deux ans à compter de l’entrée en vigueur de la
@@ -696,7 +708,7 @@ présente loi.
 
 dans le système d’information de personnes qui, avant l’entrée en vigueur de la présente loi, ont été condamnées à une peine privative de liberté sans sursis de plus
 d’une année, ou contre lesquelles une mesure privative de liberté prévue aux art. 59,
-61 ou 64 CP25 a été prononcée, tant que dure la peine privative de liberté ou la
+61 ou 64 CP28 a été prononcée, tant que dure la peine privative de liberté ou la
 mesure privative de liberté, mais au plus tard jusqu’à un an après l’entrée en vigueur
 de la présente loi.
 Art. 24
@@ -706,14 +718,14 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200526
+Date de l’entrée en vigueur: 1er janvier 200529
 
-24
-25
-26
+27
+28
+29
 
 10
 
-RS 361.1
+[RO 2000 1715, 2002 111 art. 19 ch. 1]
 RS 311.0
 ACF du 3 déc. 2004
