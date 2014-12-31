@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten"
 lang: "de"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-23-20140901-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-23-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ erkennungsdienstlicher Daten
 
 361.3
 
-vom 6. Dezember 2013 (Stand am 1. September 2014)
+vom 6. Dezember 2013 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 354 Absatz 4 des Strafgesetzbuches1,
@@ -130,6 +130,8 @@ biometrische erkennungsdienstliche Daten abgleichen lassen:
 
 4
 
+5
+
 2
 
 a.
@@ -139,7 +141,7 @@ die für die Bundeskriminalpolizei und für die internationale Polizeikooperatio
 b.
 
 die für die Identifikation von Asylsuchenden und Schutzbedürftigen, für die
-Prüfung der Einreisevoraussetzungen sowie für ausländerrechtliche Verfahren zuständigen Dienste des Bundesamtes für Migration (BFM);
+Prüfung der Einreisevoraussetzungen sowie für ausländerrechtliche Verfahren zuständigen Dienste des Staatssekretariats für Migration (SEM)5;
 
 c.
 
@@ -154,19 +156,21 @@ e.
 
 die für die Erteilung von Visa zuständigen schweizerischen Vertretungen im
 Ausland;
-
-f.
-
-der Nachrichtendienst des Bundes (NDB);
-
 ISO/IEC 17025: 2005 Allgemeine Anforderungen an die Kompetenz von Prüf- und
 Kalibrierlaboratorien. Die Normen können bei fedpol kostenlos eingesehen werden oder
 bezogen werden bei der Schweizerischen Normenvereinigung (SNV), Bürglistr. 29,
 8400 Winterthur, www.snv.ch.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 
 Bearbeitung biometrischer erkennungsdienstlicher Daten. V
 
 361.3
+
+f.
+
+der Nachrichtendienst des Bundes (NDB);
 
 g.
 
@@ -176,7 +180,7 @@ Personenidentifikation betrauten polizeilichen Dienste in den Kantonen;
 h.
 
 die für Ausländer- und Asylbelange zuständigen Behörden in den Kantonen,
-sofern das BFM diesen gestattet, Datenabgleiche im AFIS vorzunehmen.
+sofern das SEM diesen gestattet, Datenabgleiche im AFIS vorzunehmen.
 
 2 Der kantonale Erkennungsdienst nach Absatz 1 Buchstabe g ist gegenüber fedpol
 
@@ -189,7 +193,7 @@ Rechte der betroffenen Person
 1 Die Rechte der betroffenen Person, insbesondere das Auskunftsrecht und das Recht
 
 auf Berichtigung oder Vernichtung von Daten, richten sich nach dem Bundesgesetz
-vom 19. Juni 19925 über den Datenschutz (DSG).
+vom 19. Juni 19926 über den Datenschutz (DSG).
 2 Macht eine betroffene Person ihr Recht geltend, so hat sie sich über ihre Identität
 
 auszuweisen und ein schriftliches Gesuch bei fedpol einzureichen.
@@ -198,7 +202,7 @@ Art. 6
 Archivierung der Daten
 
 Die Ablieferung von Daten aus dem Informationssystem an das Bundesarchiv richtet
-sich nach Artikel 21 DSG6 und nach dem Archivierungsgesetz vom 26. Juni 19987.
+sich nach Artikel 21 DSG7 und nach dem Archivierungsgesetz vom 26. Juni 19988.
 
 2. Abschnitt: AFIS
 Art. 7
@@ -216,11 +220,18 @@ gleich erforderlichen Daten gespeichert.
 
 zusätzlich zu den biometrischen erkennungsdienstlichen Daten die dazugehörigen
 Prozess- und Fallangaben gespeichert werden.
+Art. 8
 
-5
+Inhalt des AFIS
+
+1 In das AFIS werden nach erfolgtem Abgleich aufgenommen:
+
+a.
 6
 7
+8
 
+die biometrischen erkennungsdienstlichen Daten, die erhoben worden sind:
 SR 235.1
 SR 235.1
 SR 152.1
@@ -231,18 +242,13 @@ SR 152.1
 
 Polizeikoordination und Dienstleistungen
 
-Art. 8
+1.
+2.
+3.
 
-Inhalt des AFIS
-
-1 In das AFIS werden nach erfolgtem Abgleich aufgenommen:
-
-a.
-
-die biometrischen erkennungsdienstlichen Daten, die erhoben worden sind:
-1. von Personen zur Feststellung der Identität in einem Vorverfahren gemäss der Strafprozessordnung8,
-2. bei der Abklärung einer strafbaren Handlung,
-3. durch eine schweizerische oder ausländische Polizeibehörde im Rahmen der internationalen Amtshilfe;
+von Personen zur Feststellung der Identität in einem Vorverfahren gemäss der Strafprozessordnung9,
+bei der Abklärung einer strafbaren Handlung,
+durch eine schweizerische oder ausländische Polizeibehörde im Rahmen der internationalen Amtshilfe;
 
 b.
 
@@ -296,7 +302,10 @@ Daktyloskopische Daten von tatortberechtigten Personen
 Mitarbeiterinnen und Mitarbeitern, die Aufgaben in den Bereichen Kriminaltechnik
 und Beweisaufnahme wahrnehmen, aufnehmen, soweit dies erforderlich ist, um ihre
 Spuren von den übrigen an einem Tatort gesicherten Spuren zu unterscheiden.
-8
+2 Die Behörden übermitteln dem für die Führung von AFIS zuständigen Dienst die
+
+Daten nach Absatz 1 zusammen mit einer Identifikationsnummer. Die Personendaten werden nicht übermittelt.
+9
 
 4
 
@@ -306,9 +315,6 @@ Bearbeitung biometrischer erkennungsdienstlicher Daten. V
 
 361.3
 
-2 Die Behörden übermitteln dem für die Führung von AFIS zuständigen Dienst die
-
-Daten nach Absatz 1 zusammen mit einer Identifikationsnummer. Die Personendaten werden nicht übermittelt.
 3 Der für die Führung von AFIS zuständige Dienst speichert die daktyloskopischen
 
 Daten in einem vom Informationssystem getrennten Index.
@@ -346,20 +352,25 @@ Datensicherheit
 Die Datensicherheit richtet sich nach:
 a.
 
-der Verordnung vom 14. Juni 19939 zum Bundesgesetz über den Datenschutz;
+der Verordnung vom 14. Juni 199310 zum Bundesgesetz über den Datenschutz;
 
 b.
 
-der Bundesinformatikverordnung vom 9. Dezember 201110.
+der Bundesinformatikverordnung vom 9. Dezember 201111.
 
 3. Abschnitt: Datenbearbeitung in anderen Informationssystemen
 Art. 15
 1 Die Prozesskontrollnummer und die entsprechenden Personendaten oder Fallan-
 
 gaben werden im IPAS oder im Zentralen Migrationsinformationssystem (ZEMIS)
-des BFM bearbeitet.
-9
+des SEM bearbeitet.
+2 Die
+
+Prozesskontrollnummer wird vom für die Führung des AFIS zuständigen
+Dienst mit den weiteren Personen- oder Spurendaten des IPAS oder ZEMIS verknüpft.
+
 10
+11
 
 SR 235.11
 SR 172.010.58
@@ -369,11 +380,6 @@ SR 172.010.58
 361.3
 
 Polizeikoordination und Dienstleistungen
-
-2 Die
-
-Prozesskontrollnummer wird vom für die Führung des AFIS zuständigen
-Dienst mit den weiteren Personen- oder Spurendaten des IPAS oder ZEMIS verknüpft.
 
 4. Abschnitt: Datenbekanntgabe und Datenübermittlung
 Art. 16
@@ -422,25 +428,19 @@ aus dem ZEMIS:
 4. Geburtsdatum,
 5. Geschlecht,
 6. Staatsangehörigkeit,
+7. Aliasnamen,
+8. Prozesskontrollnummer,
+9. Zuteilungskanton (asylrechtliches Verfahren),
 
 Bearbeitung biometrischer erkennungsdienstlicher Daten. V
 
-7.
-8.
-9.
-10.
-
 361.3
 
-Aliasnamen,
-Prozesskontrollnummer,
-Zuteilungskanton (asylrechtliches Verfahren),
-Behörde, Ort und Datum der Fingerabdruckabnahme (ausländerrechtliches Verfahren).
-
+10. Behörde, Ort und Datum der Fingerabdruckabnahme (ausländerrechtliches Verfahren).
 2 Stimmen
 
 Fingerabdruckbogen ausländischer Polizeistellen mit denjenigen des
-BFM überein, so entscheidet dieses, ob die Weiterleitung der Ergebnisse an die
+SEM überein, so entscheidet dieses, ob die Weiterleitung der Ergebnisse an die
 ausländischen Behörden zulässig ist.
 
 5. Abschnitt: Löschung der Daten
@@ -451,8 +451,6 @@ biometrischen erkennungsdienstlichen Daten
 
 1 Der für die Führung von AFIS zuständige Dienst löscht die biometrischen erkennungsdienstlichen Daten nach Artikel 2, die von einer bestimmten Person erfasst
 worden sind:
-
-11
 
 a.
 
@@ -482,7 +480,7 @@ fünf Jahre nach der Zahlung einer Busse oder einer Geldstrafe, nach der Beendig
 g.
 
 fünf Jahre nach der Erteilung eines Verweises, der Beendigung einer persönlichen Leistung oder nach der Bezahlung einer Busse nach den Artikeln
-22–24 des Jugendstrafgesetzes vom 20. Juni 200311 (JStG);
+22–24 des Jugendstrafgesetzes vom 20. Juni 200312 (JStG);
 
 h.
 
@@ -499,9 +497,16 @@ zehn Jahre nach dem Vollzug eines Freiheitsentzuges nach Artikel 25 JStG;
 
 k.
 
-zehn Jahre nach der Beendigung des Vollzugs einer Unterbringung nach Artikel 15 JStG.
+zehn Jahre nach der Beendigung des Vollzugs einer Unterbringung nach Artikel 15 JStG;
+
+l.13 zehn Jahre nach Ende eines Tätigkeitsverbots nach Artikel 67 des Strafgesetzbuches, nach Artikel 50 des Militärstrafgesetzes vom 13. Juni 192714
+(MStG) oder nach Artikel 16a Absatz 1 JStG;
+12
+13
 
 SR 311.1
+Eingefügt durch Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4479).
 
 7
 
@@ -509,6 +514,8 @@ SR 311.1
 
 Polizeikoordination und Dienstleistungen
 
+m.15 zehn Jahre nach Ende eines Kontakt- und Rayonverbots nach Artikel 67b
+des Strafgesetzbuches, nach Artikel 50b MStG oder nach Artikel 16a Absatz 2 JStG.
 2 In den Fällen nach Absatz 1 Buchstaben c und d werden die Daten nicht gelöscht,
 
 wenn der Freispruch oder die Verfahrenseinstellung wegen Schuldunfähigkeit der
@@ -559,17 +566,23 @@ befürchtet wird.
 
 tragt die auftraggebende Behörde dem für die Führung von AFIS zuständigen Dienst
 die Löschung der Daten.
-3 Auf die Einholung der Zustimmung einer ausländischen Behörde kann verzichtet
-
-werden.
+14
+15
 
 8
 
+SR 321.0
+Eingefügt durch Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4479).
+
 Bearbeitung biometrischer erkennungsdienstlicher Daten. V
 
-Art. 20
-
 361.3
+
+3 Auf die Einholung der Zustimmung einer ausländischen Behörde kann verzichtet
+
+werden.
+Art. 20
 
 Löschung von Spuren und der biometrischen erkennungsdienstlichen
 Daten toter Personen
@@ -648,14 +661,14 @@ Bearbeitung der Löschmeldungen
 
 Der für die Führung von AFIS zuständige Dienst löscht aufgrund der Meldung nach
 Artikel 22 die Daten im IPAS gemäss Artikel 9 der IPAS-Verordnung vom
-15. Oktober 200812. Gleichzeitig löst er die Löschung der biometrischen erkennungsdienstlichen Daten im AFIS aus.
+15. Oktober 200816. Gleichzeitig löst er die Löschung der biometrischen erkennungsdienstlichen Daten im AFIS aus.
 
 6. Abschnitt: Schlussbestimmungen
 Art. 24
 
 Aufhebung eines andern Erlasses
 
-Die Verordnung vom 21. November 200113 über die Bearbeitung biometrischer
+Die Verordnung vom 21. November 200117 über die Bearbeitung biometrischer
 erkennungsdienstlicher Daten wird aufgehoben.
 Art. 25
 
@@ -679,8 +692,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2014 in Kraft.
 
-12
-13
+16
+17
 
 10
 
@@ -695,11 +708,10 @@ Anhang
 (Art. 25)
 
 Änderung anderer Erlasse
-
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…14
+…18
 
-14
+18
 
 Die Änderungen können unter AS 2014 163 konsultiert werden.
 
