@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "922.101"
 title: "Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/74235/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/74238/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14697"
 format: "pdf"
 ---
@@ -277,9 +277,8 @@ Ansitzjagd gestattet. Zudem ist im Januar die Treibjagd auf
 Schwarzwild erlaubt. Über Ausnahmen entscheidet die kantonale
 Jagdbehörde.
 2
-Die Jagd auf Rehkitze und -geissen im Januar ist nur im Ansitz
-11)
-gestattet.
+18)
+…
 16)
 
 Jagdwaffen
@@ -316,9 +315,9 @@ Grundsätzen und darf 200 Meter nicht überschreiten.
 4
 Die Verwendung von Flintenlaufgeschossen ist nur für die Jagd
 auf Schwarzwild erlaubt. Die maximal erlaubte Schussdistanz beträgt 30 Meter.
-5
-Der Schrotschuss auf Sika-, Rot-, Dam- und Gamswild sowie auf
+5 Der Schrotschuss auf Sika-, Rot-, Dam- und Gamswild sowie auf
 Schwarzwild ist verboten, ebenso auf das Rehwild zwischen 1. Januar und 30. September. Für alle Wildarten, auf welche der
+Schrotschuss erlaubt ist, hat die Wahl der Schrotpatrone nach
 6
 
 Schaffhauser Rechtsbuch 1997
@@ -327,17 +326,17 @@ Kantonale Jagdverordnung
 
 922.101
 
-Schrotschuss erlaubt ist, hat die Wahl der Schrotpatrone nach
 weidmännischen Grundsätzen zu erfolgen. Beim Rehwild muss die
 Schrotgrösse zwischen 3,5 und 4,5 mm betragen. Die maximal erlaubte Schussdistanz beruht auf weidmännischen Grundsätzen
 und beträgt für Rehwild 30 Meter.
-6 Mitgliedern von Jagdgesellschaften und Jagdaufsichtsorganen ist
+6
+Mitgliedern von Jagdgesellschaften und Jagdaufsichtsorganen ist
 die Benützung von Kleinkaliberwaffen zur Erlegung von Haarraubwild, wildernden Katzen (§ 18 Abs. 4) und Vögeln erlaubt.
 7 Die Verwendung verbotener Hilfsmittel kann durch die kantonale
 Jagdbehörde bewilligt werden, wenn die Voraussetzungen von Art.
 3 JSV erfüllt sind.
 § 18
-Für Treibjagden dürfen folgende spur- und fährtenlaute Hunde Hundehaltung
+1 Für Treibjagden dürfen folgende spur- und fährtenlaute Hunde Hundehaltung
 und Verhaltensverwendet werden:
 regeln
 a) Niederlauf-, Dackel-, Deutsche Jagdterrier-, Foxterrier-, Deutsche Wachtel-, Spaniel- und Beaglehunde mit anerkannter
@@ -358,12 +357,12 @@ a) sie für das Wild eine unmittelbare Gefahr darstellen, oder
 b) die Verwarnung der Eigentümer mehrmals erfolglos geblieben
 ist.
 4 Wildernde Katzen dürfen von den Jagdberechtigten im Wald entschädigungslos abgeschossen werden
-1
 
 § 19
-1
 Die Jagdgesellschaften sind verpflichtet, eine Nachsuche mit ei- Nachsuche;
 nem im kantonalen Verzeichnis eingetragenen Hund durchzufüh- Wildfolgeabkommen
+ren bzw. durchführen zu lassen, wenn nicht zweifelsfrei feststeht,
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -374,9 +373,7 @@ Schaffhauser Rechtsbuch 1997
 922.101
 
 Kantonale Jagdverordnung
-ren bzw. durchführen zu lassen, wenn nicht zweifelsfrei feststeht,
 dass das beschossene Tier unverletzt ist.
-2
 Jede Jagdgesellschaft gibt der kantonalen Jagdbehörde ihren auf
 Nachsuchen geprüften Hund samt Führer oder Führerin bekannt.
 Die kantonale Jagdbehörde entscheidet über die Zulassung und
@@ -385,6 +382,7 @@ führt ein Verzeichnis. Die zugelassenen Gespanne können grundsätzlich in alle
 4 Wildfolgeabkommen sind schriftliche Abmachungen über das
 Verfolgen und Erlegen verletzter Tiere zwischen Jagdgesellschaften benachbarter Reviere. Die Jagdgesellschaften haben hierfür
 das von der kantonalen Jagdbehörde zur Verfügung gestellte Muster-Vertragsformular zu benützen.
+2
 
 Verletztes und
 ausgebrochenes Wild
@@ -417,7 +415,8 @@ Tierschutzgesetzgebung.
 4 Das zuständige Departement kann im Rahmen von Art. 6 und 9
 Abs. 1 lit. c JSG jagdbare Tiere aussetzen oder aussetzen lassen.
 § 22
-1 Tiere geschützter Arten, die präpariert werden sollen, sind nach
+1
+Tiere geschützter Arten, die präpariert werden sollen, sind nach
 Anordnung der kantonalen Jagdbehörde vom verarbeitenden Gewerbe rasch und nachhaltig zu plombieren. Die Präparatoren und
 
 Schaffhauser Rechtsbuch 1997
@@ -599,12 +598,13 @@ Die Gebühren für Jagdpässe betragen
 a) für Mitglieder einer Jagdgesellschaft und Jagdaufsichtsorgane:
 mit Wohnsitz im Kanton
 Fr. 70.-ohne Wohnsitz im Kanton
-Fr. 150.-b) für Jagdgäste:
+Fr. 150.-19)
+b) für Jagdgäste:
 pro Jahr
 pro Tag
 mit Wohnsitz im Kanton
-Fr. 100.-Fr. 30.-ohne Wohnsitz im Kanton
-Fr. 200.-Fr. 50.-2 Ein Tagesjagdpass berechtigt zur Jagdausübung an zwei aufeinanderfolgenden Jagdtagen in einem oder zwei Revieren.
+Fr. 150.-Fr. 30.-ohne Wohnsitz im Kanton
+Fr. 300.-Fr. 60.-2 Ein Tagesjagdpass berechtigt zur Jagdausübung an zwei aufeinanderfolgenden Jagdtagen in einem oder zwei Revieren.
 3 Für nicht oder nur teilweise benützte Jagdpässe besteht kein Anspruch auf Rückvergütung von Gebühren.
 15)
 
@@ -713,11 +713,12 @@ Fussnoten:
 8)
 9)
 10)
-11)
 14)
 15)
 16)
 17)
+18)
+19)
 
 SR 922.0.
 SR 922.01.
@@ -729,8 +730,6 @@ SHR 180.100.
 Amtsblatt 1993, S. 307.
 Fassung gemäss RRB vom 27. November 2001, in Kraft getreten
 am 1. Januar 2002 (Amtsblatt 2001, S. 1835).
-Eingefügt durch RRB vom 27. November 2001, in Kraft getreten am
-1. Januar 2002 (Amtsblatt 2001, S. 1835).
 Fassung gemäss RRB vom 21. Dezember 2010, in Kraft getreten
 am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
 Fassung gemäss RRB vom 22. Mai 2012, in Kraft getreten am
@@ -739,6 +738,10 @@ Fassung gemäss RRB vom 28. Januar 2014, in Kraft getreten am
 1. Februar 2014 (Amtsblatt 2014, S. 167).
 Eingefügt durch RRB vom 28. Januar 2014, in Kraft getreten am
 1. Februar 2014 (Amtsblatt 2014, S. 167).
+Aufgehoben durch RRB vom 9. Dezember 2014, in Kraft getreten
+am 1. Januar 2015 (Amtsblatt 2014, S. 1816).
+Fassung gemäss RRB vom 9. Dezember 2014, in Kraft getreten am
+1. Januar 2015 (Amtsblatt 2014, S. 1816).
 
 Schaffhauser Rechtsbuch 1997
 
