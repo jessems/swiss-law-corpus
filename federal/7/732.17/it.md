@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/64"
 title: "Ordinanza del 7 dicembre 2007 sul Fondo di disattivazione e sul Fondo di smaltimento per gli impianti nucleari (Ordinanza sul Fondo di disattivazione e sul Fondo di smaltimento, OFDS)"
 short: "OFDS"
 lang: "it"
-version: "2008-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/64/20080201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-64-20080201-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/64/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-64-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sul Fondo di disattivazione e sul Fondo di smaltimento
 per gli impianti nucleari
 (Ordinanza sul Fondo di disattivazione e sul Fondo di smaltimento,
 OFDS)
-del 7 dicembre 2007 (Stato 1° febbraio 2008)
+del 7 dicembre 2007 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 81 capoverso 5, 82 capoverso 2 e 101 della legge federale
-del 21 marzo 20031 sull’energia nucleare,
+del 21 marzo 20031 sull’energia nucleare (LENu),2
 ordina:
 
 Sezione 1: Sede
@@ -63,19 +63,22 @@ f.
 
 di decontaminazione del territorio;
 
-g.
-
-di pianificazione, progettazione, direzione e sorveglianza;
-
 RU 2008 241
 1
 RS 732.1
+2
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2231).
 
 1
 
 732.17
 
-Energia
+Energia nucleare
+
+g.
+
+di pianificazione, progettazione, direzione e sorveglianza;
 
 h.
 
@@ -159,26 +162,38 @@ costi.
 
 recenti conoscenze scientifiche nonché in base ai prezzi in vigore al momento del
 calcolo.
+4 Per il calcolo dei costi di disattivazione e di smaltimento delle centrali nucleari si
+
+presume una durata d’esercizio di 50 anni. Sulla base delle informazioni fornite dal
+proprietario, la Commissione può presumere una durata d’esercizio diversa.3
+3
+
+2
+
+Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+
+O sul Fondo di disattivazione e sul Fondo di smaltimento
+
+732.17
+
+5 Il
+
+nuovo calcolo che si rende necessario in seguito all’interruzione definitiva
+dell’esercizio produttivo di una centrale nucleare o dell’esercizio di un altro
+impianto nucleare (messa fuori servizio definitiva) può essere posticipato dalla
+Commissione alla successiva scadenza ordinaria del calcolo dei costi di cui al capoverso 1.4
+
 Art. 5
 
 Costi amministrativi dei Fondi
 
 1 Per costi amministrativi si intendono in particolare:
 
-2
-
 a.
 
 le diarie e le indennità per i membri della Commissione;
 
-b.
-
-le spese per l’Ufficio;
-
-Ordinanza sul Fondo di disattivazione e sul Fondo di smaltimento
-
-732.17
-
+b.5 le spese per l’Ufficio e il Servizio di revisione;
 c.
 
 le indennità corrisposte agli specialisti;
@@ -221,6 +236,9 @@ che servono al deposito intermedio di combustibili usati e di scorie radioattive
 2 I contributi al Fondo di smaltimento sono versati dai proprietari di centrali nucleari.
 3 Sono esentati dall’obbligo di contribuire per i loro impianti nucleari:
 
+4
+5
+
 a.
 
 gli istituti del settore dei politecnici federali;
@@ -229,40 +247,58 @@ b.
 
 le università cantonali.
 
-Art. 7
-
-Durata dell’obbligo di contribuire
-
-L’obbligo inizia il giorno in cui l’impianto nucleare è messo in servizio e termina al
-momento in cui l’impianto nucleare è messo fuori servizio.
-Art. 8
-
-Importo dei contributi
-
-1 I contributi sono calcolati per ogni singolo impianto e nel modo più equo possibile
-
-in base a un modello attuariale.
-2 I calcoli sono fondati su una durata d’esercizio presunta di 50 anni per le centrali
-
-nucleari. Se una centrale nucleare può essere mantenuta in esercizio più a lungo, il
-Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento) proroga la durata per la base di calcolo.
-3 La durata d’esercizio presunta per gli impianti di smaltimento è stabilita nel pro-
-
-gramma di smaltimento delle scorie.
+Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2231).
 
 3
 
 732.17
 
-Energia
+Energia nucleare
 
-4 L’importo dei contributi è determinato in base:
+Art. 76
+
+Durata dell’obbligo di contribuire
+
+1 L’obbligo di contribuire al Fondo di disattivazione e al Fondo di smaltimento
+
+inizia il giorno in cui l’impianto nucleare è messo in servizio.
+2 Esso termina nel momento in cui la disattivazione dell’impianto in questione è
+
+conclusa (art. 29 cpv. 1 LENu).
+Art. 87
+
+Riscossione dei contributi e basi di calcolo
+
+1 I contributi sono calcolati in modo che, al momento della messa fuori servizio
+
+definitiva di un impianto nucleare, il corrispondente capitale del fondo, tenuto conto
+del reddito del capitale e del tasso di rincaro di cui all’articolo 8a capoverso 2, possa
+coprire i costi prevedibili di disattivazione e di smaltimento, incluso il supplemento
+di sicurezza di cui all’articolo 8a capoverso 1.
+2 I contributi sono calcolati per ogni singolo impianto in base a un modello attuariale
+
+e sono fissati in modo che rimangano per quanto possibile costanti fino al momento
+della messa fuori servizio definitiva.
+3 I calcoli sono fondati su una durata d’esercizio presunta delle centrali nucleari di
+
+50 anni. Se una centrale nucleare può essere mantenuta in esercizio più a lungo, il
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) proroga la durata per la base di calcolo.
+4 La durata d’esercizio presunta per gli impianti di smaltimento è stabilita nel pro-
+
+gramma di smaltimento delle scorie.
+Art. 8a8
+
+Importo dei contributi
+
+1 L’importo dei contributi è determinato in base:
 
 a.
 
 ai costi di disattivazione e di smaltimento calcolati, tenuto conto della loro
 evoluzione e di quella del patrimonio dei Fondi sino alla conclusione dei
-lavori di disattivazione o di smaltimento;
+lavori di disattivazione o di smaltimento, nonché di un supplemento di sicurezza pari al 30 per cento dei costi calcolati;
 
 b.
 
@@ -272,31 +308,126 @@ c.
 
 al reddito del capitale accumulato nonché al tasso di rincaro.
 
-5 Si suppone un reddito del capitale del 5 per cento (dedotti i costi di gestione del
+2 Si suppone un reddito del capitale del 3,5 per cento (dedotti i costi di gestione del
 
 patrimonio, comprese le spese bancarie e le imposte sulla cifra d’affari) e un tasso di
-rincaro del 3 per cento.
+rincaro dell’1,5 per cento.
+
+6
+7
+8
+
+4
+
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2231).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2231).
+Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+
+O sul Fondo di disattivazione e sul Fondo di smaltimento
+
 Art. 9
 
-Fissazione dei contributi
+732.17
+
+Tassazione e tassazione intermedia fino alla messa fuori servizio
+definitiva9
 
 1 All’inizio di un periodo di tassazione di cinque anni, la Commissione fissa i contri-
 
-buti annui sulla base dei costi di disattivazione e di smaltimento calcolati.
-2 Se il nuovo calcolo dei costi di disattivazione e di smaltimento presenta notevoli
+buti annui sulla base dei costi di disattivazione e di smaltimento calcolati.10
+2 La Commissione effettua una tassazione intermedia se:
 
-differenze rispetto all’ultimo calcolo, la Commissione fissa i contributi per il resto
-del periodo mediante tassazione intermedia.
-3 Se, in seguito all’evoluzione dei mercati finanziari, il capitale accumulato si situa
+a.
 
-all’esterno di un margine di oscillazione fissato dalla Commissione, la Commissione
-fissa i contributi per il resto del periodo mediante tassazione intermedia.
+da un nuovo calcolo dei costi di disattivazione e di smaltimento risulta una
+differenza superiore al 10 per cento rispetto all’ultimo calcolo dei costi;
+
+b.
+
+a causa dell’evoluzione dei mercati finanziari, il valore effettivo del capitale
+accumulato è inferiore di oltre il 10 per cento al valore teorico in due chiusure di bilancio consecutive.11
+
+2bis Il valore effettivo e il valore teorico del capitale accumulato sono determinati
+
+conformemente all’allegato.12
+3 In caso di tassazione intermedia, la Commissione può fissare nuovi contributi
+
+annui per il resto del periodo di tassazione.13
 4 I contributi sono riscossi annualmente. La Commissione stabilisce le scadenze di
 
 pagamento.
 5 La Commissione può fissare il pagamento rateale dei contributi.
 6 I proprietari tenuti a versare contributi possono corrispondere anticipi.
 
+Art. 9a14
+
+Tassazione e tassazione intermedia dopo la messa fuori servizio
+definitiva
+
+1 Se la messa fuori servizio definitiva ha luogo durante un periodo di tassazione, la
+
+Commissione effettua una tassazione intermedia per il resto del periodo di tassazione.
+2 Se dalla tassazione effettuata dopo la messa fuori servizio definitiva risulta che il
+
+valore effettivo del capitale accumulato non è inferiore di oltre il 10 per cento al
+valore teorico, per il corrispondente periodo di tassazione non vengono più riscossi
+contributi.
+3
+
+Se devono essere versati contributi dopo la messa fuori servizio definitiva, la
+Commissione può accordare termini di pagamento fino a dieci anni.
+
+4 La durata del periodo di tassazione resta immutata anche se un impianto viene
+messo fuori servizio definitivamente durante tale periodo.
+5 Per il resto, si applica per analogia l’articolo 9.
+9
+10
+11
+12
+13
+14
+
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2231).
+Vedi anche l’art. 33a.
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2231).
+Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2231).
+Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+
+5
+
+732.17
+
+Energia nucleare
+
+Art. 9b15
+
+Conteggio al termine dell’obbligo di contribuire
+
+1 Al termine dell’obbligo di contribuire, viene inviato un conteggio ai proprietari
+
+tenuti a versare contributi.
+2 Se al termine dell’obbligo di contribuire sono ancora dovuti contributi, questi
+
+ultimi vanno versati entro cinque anni.
+Art. 9c16
+
+Messa fuori servizio definitiva anticipata
+
+1 Se una centrale nucleare viene messa fuori servizio definitivamente prima che
+
+abbia raggiunto una durata d’esercizio di 50 anni, ai fini degli articoli 4, 8, 9 e 9a,
+quale data di messa fuori servizio definitiva viene considerato il momento in cui
+sarebbe stata raggiunta la durata d’esercizio di 50 anni.
+2 Se la centrale appartiene a una società anonima che non dispone di attivi sufficienti
+
+a garantire il pagamento dei contributi ancora dovuti, il capoverso 1 è applicabile
+solamente se la società anonima fornisce una corrispondente garanzia dei suoi azionisti.
 Art. 10
 
 Forma dei contributi
@@ -319,9 +450,6 @@ Contratti di assicurazione e garanzie
 1 I contratti di assicurazione e le garanzie possono essere considerati alla stregua di
 
 contributi se:
-
-4
-
 a.
 
 garantiscono ai Fondi il diritto incondizionato e irrevocabile di disporne;
@@ -335,20 +463,29 @@ c.
 
 l’assicuratore o il garante offre garanzia di solvibilità a lungo termine;
 
-Ordinanza sul Fondo di disattivazione e sul Fondo di smaltimento
-
 d.
 
-732.17
-
-l’assicuratore ha rinunciato irrevocabilmente al diritto di recedere dal contratto, conferitogli dall’articolo 6 della legge federale del 2 aprile 19082 sul
+l’assicuratore ha rinunciato irrevocabilmente al diritto di recedere dal contratto, conferitogli dall’articolo 6 della legge federale del 2 aprile 190817 sul
 contratto d’assicurazione.
 
 2 Non sono riconosciuti in particolare:
 
 a.
 
+15
+16
+17
+
+6
+
 i contratti di assicurazione effettivi soltanto in caso di disattivazione conseguente a un incidente;
+Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+RS 221.229.1
+
+O sul Fondo di disattivazione e sul Fondo di smaltimento
+
+732.17
 
 b.
 
@@ -396,8 +533,6 @@ al valore nominale dei contratti di assicurazione e delle garanzie.
 
 2 Sono dedotti dal capitale accumulato:
 
-2
-
 a.
 
 i pagamenti effettuati dai Fondi a favore dell’impianto in questione;
@@ -406,21 +541,41 @@ b.
 
 la quota di costi amministrativi corrispondente all’impianto in questione.
 
-RS 221.229.1
-
-5
-
-732.17
-
-Energia
-
 3 La partecipazione agli utili comprende gli interessi, i dividendi e altri ricavi nonché
 
 i profitti e le perdite sul patrimonio dei Fondi. Essa è calcolata per ogni proprietario
 entro il 31 dicembre dell’anno contabile e versata o addebitata sul suo conto.
-4 Se il capitale accumulato è maggiore del presunto ammontare dei costi di disattiva-
+4 ...18
 
-zione e di smaltimento, la differenza è rimborsata entro un termine adeguato, prendendo in considerazione la struttura dell’investimento.
+Art. 13a19
+
+Rimborso
+
+1 Se, prima della messa fuori servizio definitiva di un impianto nucleare, il valore
+
+effettivo del capitale accumulato supera il valore matematico di cui all’allegato in
+18
+19
+
+Abrogato dal n. I dell’O del 25 giu. 2014, con effetto dal 1° gen. 2015 (RU 2014 2231).
+Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+
+7
+
+732.17
+
+Energia nucleare
+
+almeno due chiusure del bilancio consecutive, la Commissione rimborsa ai proprietari tenuti a versare contributi, su richiesta e tenendo conto delle struttura
+dell’investimento, l’importo che supera il valore matematico.
+2 Se, dopo la messa fuori servizio definitiva di un impianto nucleare, il valore effettivo del capitale accumulato supera di oltre il 10 per cento, in almeno due chiusure
+del bilancio consecutive, il valore teorico previsto per quel momento, la Commissione rimborsa ai proprietari tenuti a versare contributi, su richiesta e tenendo conto
+delle struttura dell’investimento, l’importo che supera tale valore teorico.
+3 Il rimborso è effettuato entro un termine adeguato.
+4 Non viene effettuato alcun rimborso se nei confronti di uno dei proprietari tenuti a
+
+versare contributi è stato dichiarato il fallimento o è stata concessa una moratoria
+concordataria.
 Art. 14
 
 Pagamento dei costi di disattivazione e di smaltimento
@@ -431,7 +586,10 @@ quelle emesse per prestazioni da loro fornite per spese connesse alla disattivaz
 allo smaltimento.
 2 L’Ufficio esamina le fatture sotto il profilo della correttezza formale e provvede a
 
-pagarle mediante i Fondi entro i termini fissati. I pagamenti dei Fondi, esclusa l’imposta sul valore aggiunto, sono effettuati a beneficio dei proprietari.
+pagarle mediante i Fondi entro i termini fissati. I pagamenti dei Fondi sono effettuati
+solamente se i proprietari in questione non sono in ritardo con il pagamento dei
+contributi. I pagamenti, esclusa l’imposta sul valore aggiunto, sono effettuati a
+beneficio dei proprietari.20
 3 Il proprietario può scegliere se addebitare il pagamento sul suo deposito o sui suoi
 
 contratti di assicurazione e sulle sue garanzie.
@@ -452,6 +610,10 @@ Restrizioni all’investimento
 
 1 Le risorse finanziarie dei Fondi non possono essere investite in:
 
+20
+
+8
+
 a.
 
 imprese tenute a versare i contributi;
@@ -461,19 +623,20 @@ b.
 imprese con partecipazioni superiori al 20 per cento in un’impresa tenuta a
 versare i contributi;
 
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2231).
+
+O sul Fondo di disattivazione e sul Fondo di smaltimento
+
 c.
+
+732.17
 
 imprese svizzere che, in base a diritti di acquisto di corrente elettrica prodotta in centrali nucleari, forniscono oppure acquistano e forniscono successivamente corrente elettrica.
 
 2 Le restrizioni di cui al capoverso 1 non si applicano agli investimenti collettivi
 
 come gli investimenti patrimoniali indicizzati e gli investimenti in fondi.
-
-6
-
-Ordinanza sul Fondo di disattivazione e sul Fondo di smaltimento
-
-732.17
 
 Sezione 6: Valuta e contabilità
 Art. 17
@@ -488,25 +651,44 @@ Contabilità
 1 L’esercizio contabile corrisponde all’anno civile.
 2 La contabilità dei Fondi è tenuta conformemente alle disposizioni del Codice delle
 
-obbligazioni3 concernenti la contabilità commerciale (art. 957–964). Il bilancio e il
-conto d’esercizio informano sullo stato patrimoniale e sui risultati annui dei Fondi.
+obbligazioni21 (CO) concernenti la contabilità commerciale e la presentazione dei
+conti (art. 957–962a CO). Gli articoli 961–961d CO non sono applicabili.22 I rendiconti devono presentare lo stato patrimoniale e i risultati annui dei Fondi in modo
+tale che un terzo possa ricavarne una valutazione affidabile. I rendiconti devono
+informare sui risultati annui dei Fondi.23
 3 I titoli sono esposti a bilancio alla quotazione stabilita dalle banche per la valuta-
 
 zione dei depositi.
-4 La Commissione allestisce i rapporti annuali entro sei mesi dalla chiusura dei
+4 ...24
 
-conti.
-
-Sezione 7:
+Sezione 7:25
 Accantonamenti per i costi di smaltimento prima della messa fuori
-esercizio di centrali nucleari
+servizio definitiva delle centrali nucleari
 Art. 19
 1 I proprietari sottopongono alla Commissione, per approvazione, il piano di accan-
 
-tonamento per i costi di smaltimento risultanti dalla messa fuori esercizio di centrali
-nucleari.
+tonamento per i costi di smaltimento risultanti prima della messa fuori servizio
+definitiva delle centrali nucleari.
 2 Essi presentano inoltre alla Commissione il rapporto del Servizio di revisione che
-attesta il rispetto del piano di accantonamento e l’utilizzazione a destinazione vincolata di accantonamenti.
+attesta il rispetto dei piani di accantonamento e l’utilizzazione a destinazione vincolata di accantonamenti.
+21
+22
+23
+24
+25
+
+RS 220
+Correzione del 12 ago. 2014 (RU 2014 2487).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2231).
+Abrogato dal n. I dell’O del 25 giu. 2014, con effetto dal 1° gen. 2015 (RU 2014 2231).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2231).
+
+9
+
+732.17
+
+Energia nucleare
 
 Sezione 8: Organizzazione
 Art. 20
@@ -530,19 +712,10 @@ il Servizio di revisione.
 2 I membri della Commissione e del Servizio di revisione sono eletti dal Consiglio
 
 federale, ogni volta per un quadriennio.
-3
+3 Per
 
-RS 220
-
-7
-
-732.17
-
-Energia
-
-3 Le indennità sono rette dall’ordinanza del 3 giugno 19964 sulle commissioni nonché dall’ordinanza del 12 dicembre 19965 sulle diarie e indennità dei membri delle
-commissioni extraparlamentari.
-
+le indennità, si applicano per analogia le disposizioni degli articoli 8l–8t
+dell’ordinanza del 25 novembre 199826 sull’organizzazione del Governo e dell’Amministrazione per le commissioni di vigilanza sul mercato della categoria M2/B.27
 Art. 21
 
 Commissione
@@ -553,13 +726,49 @@ Commissione
 dei seggi della Commissione.
 3 La Commissione può far capo a specialisti.
 
+Art. 21a28
+
+Indipendenza
+
+1 I membri della Commissione che non rappresentano i proprietari non possono
+
+intrattenere con questi ultimi relazioni tali da poter far sorgere il sospetto di parzialità.
+2 Se intende intraprendere un’attività che potrebbe essere incompatibile con l’esi-
+
+genza di indipendenza, un membro di cui al capoverso precedente deve previamente
+chiedere la raccomandazione della Commissione. In caso di dubbio, la Commissione
+chiede una valutazione al DATEC.
 Art. 22
 
-Comitati
+Comitati e gruppi di specialisti29
 
-1 La Commissione può istituire comitati composti da membri della Commissione e
+1 La Commissione può istituire comitati e gruppi di specialisti composti di membri
 
-da specialisti.
+della Commissione e di specialisti esterni.30
+
+26
+27
+28
+29
+30
+
+10
+
+RS 172.010.1
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2231).
+Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2231).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2231).
+
+O sul Fondo di disattivazione e sul Fondo di smaltimento
+
+732.17
+
+1bis I proprietari hanno diritto a un’adeguata rappresentanza, ma al massimo alla
+metà dei seggi di ciascun comitato o di ciascun gruppo di specialisti.31
 2 Ciascun comitato è presieduto da un membro della Commissione.
 3 I comitati e i gruppi di specialisti preparano la documentazione necessaria per le
 
@@ -569,12 +778,6 @@ Art. 23
 Compiti
 
 La Commissione svolge in particolare i seguenti compiti:
-
-4
-5
-
-8
-
 a.
 
 determina il presunto ammontare dei costi di disattivazione e di smaltimento;
@@ -602,8 +805,7 @@ consente la concessione di anticipi fra i Fondi;
 
 g.
 
-sottopone al Dipartimento, a destinazione del Consiglio federale, proposte
-concernenti gli anticipi della Confederazione;
+sottopone al DATEC32, a destinazione del Consiglio federale, proposte concernenti gli anticipi della Confederazione;
 
 h.
 
@@ -618,13 +820,6 @@ j.
 
 esamina i costi di disattivazione, di smaltimento nonché i costi amministrativi, e li addebita ai Fondi;
 
-RS 172.31
-RS 172.311
-
-Ordinanza sul Fondo di disattivazione e sul Fondo di smaltimento
-
-732.17
-
 k.
 
 autorizza il pagamento dei costi di smaltimento che non erano inclusi nella
@@ -636,6 +831,10 @@ fissa l’ammontare e la scadenza delle somme da restituire ai proprietari tenut
 federale del 21 marzo 2003 sull’energia nucleare;
 
 m. investe gli averi dei Fondi;
+
+31
+32
+
 n.
 
 fissa i principi e gli obiettivi degli investimenti patrimoniali come pure le
@@ -652,6 +851,16 @@ sceglie gli uffici di deposito e nomina i gestori patrimoniali;
 q.
 
 sceglie i membri dei comitati;
+
+Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+Nuovo termine giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2231). Di detta mod. é tenuto conto in tutto il presente testo.
+
+11
+
+732.17
+
+Energia nucleare
 
 r.
 
@@ -708,11 +917,6 @@ prepara le sedute della Commissione e ne esegue le decisioni;
 c.
 
 redige i verbali.
-9
-
-732.17
-
-Energia
 
 2 La Commissione può affidare altri compiti all’Ufficio.
 
@@ -725,8 +929,15 @@ Servizio di revisione
 lestimento di rapporti del Servizio di revisione si applicano per analogia le disposizioni del diritto della società anonima.
 2 Il Servizio di revisione presenta il risultato degli esami alla Commissione e al
 
-Dipartimento, a destinazione del Consiglio federale.
+DATEC, a destinazione del Consiglio federale.
+
+12
+
+O sul Fondo di disattivazione e sul Fondo di smaltimento
+
 Art. 28
+
+732.17
 
 Costi
 
@@ -740,26 +951,17 @@ Art. 29
 Vigilanza
 
 1 I Fondi sottostanno alla vigilanza del Consiglio federale.
-2 Se sono constatate anomalie, il Consiglio federale può segnatamente prendere le
+2 Il Consiglio federale è competente per l’approvazione dei rapporti annuali e per
 
-misure seguenti:
-a.
+dare lo scarico alla Commissione.33
+3 Se constata anomalie, può segnatamente revocare o sostituire membri della Com-
 
-diniego dell’approvazione dei rapporti annuali;
-
-b.
-
-diniego dello scarico alla Commissione;
-
-c.
-
-revoca o sostituzione di membri della Commissione o del Servizio di revisione.
-
+missione nonché il Servizio di revisione.34
 Art. 30
 
 Rendiconto
 
-La Commissione presenta i rapporti annuali per ogni Fondo al Dipartimento, a destinazione del Consiglio federale, e ai proprietari tenuti al versamento dei contributi.
+La Commissione presenta i rapporti annuali per ogni Fondo al DATEC, a destinazione del Consiglio federale, e ai proprietari tenuti al versamento dei contributi.
 Tali rapporti comprendono i conti, i rapporti del Servizio di revisione e forniscono
 informazioni in merito ai principi e agli obiettivi degli investimenti patrimoniali.
 Art. 31
@@ -769,62 +971,136 @@ Rimedi giuridici
 La procedura per l’emanazione e l’impugnazione di decisioni del Fondo è disciplinata dalla legislazione in materia di procedura amministrativa e di amministrazione
 della giustizia federali.
 
-10
-
-Ordinanza sul Fondo di disattivazione e sul Fondo di smaltimento
-
-732.17
-
 Sezione 10: Disposizioni finali
-Art. 32
-
-Disposizione transitoria
-
-Per le centrali nucleari sprovviste di una licenza d’esercizio indeterminata si presume una durata d’esercizio di 40 anni. Se la limitazione della licenza d’esercizio è
-revocata, la durata di esercizio è stabilita secondo l’articolo 8.
+Art. 3235
 Art. 33
 
 Diritto previgente: abrogazione
 
 I seguenti atti normativi sono abrogati:
+
+33
+34
+35
+36
+37
+
 1.
 
-ordinanza del 5 dicembre 19836 concernente il Fondo di spegnimento;
+ordinanza del 5 dicembre 198336 concernente il Fondo di spegnimento;
 
 2.
 
-ordinanza del 6 marzo 20007 sul Fondo di smaltimento.
+ordinanza del 6 marzo 200037 sul Fondo di smaltimento.
+
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2231).
+Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2231).
+Abrogato dal n. I dell’O del 25 giu. 2014, con effetto dal 1° gen. 2015 (RU 2014 2231).
+[RU 1983 1871, 1996 2782, 2001 78, 2006 4705 n. II 59]
+[RU 2000 1027, 2006 4705 n. II 60]
+
+13
+
+732.17
+
+Energia nucleare
 
 3.
 
-regolamento del DATEC del 21 febbraio 19858 concernente il Fondo per lo
+regolamento del DATEC del 21 febbraio 198538 concernente il Fondo per lo
 spegnimento di impianti nucleari;
 
 4.
 
-regolamento del DATEC del 15 ottobre 20019 concernente il Fondo per lo
+regolamento del DATEC del 15 ottobre 200139 concernente il Fondo per lo
 smaltimento delle scorie radioattive prodotte dalle centrali nucleari.
 
+Art. 33a40
+
+Disposizione transitoria della modifica del 25 giugno 2014
+
+Il periodo di tassazione di cinque anni di cui all’articolo 9 capoverso 1 viene mantenuto dopo l’entrata in vigore della modifica del 25 giugno 2014.
 Art. 34
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2008.
 
-6
-7
-8
-9
+38
+39
+40
 
-[RU 1983 1871, 1996 2782, 2001 78, 2006 4705 n. II 59]
-[RU 2000 1027, 2006 4705 n. II 60]
+14
+
 [RU 1985 327, 1994 1757, 1996 3433, 2004 643]
 [RU 2002 66, 2004 645]
-
-11
+Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
 
 732.17
 
-12
+O sul Fondo di disattivazione e sul Fondo di smaltimento
 
-Energia
+Allegato41
+(art. 9 cpv. 2bis e 13a cpv. 1)
+
+Definizioni e regole per determinare il valore dei Fondi
+Nella presente ordinanza:
+1
+
+Il termine valore attuale indica il valore al momento attuale di un importo di
+denaro atteso in futuro.
+
+1.1 Il valore attuale si ottiene scontando l’importo futuro con il tasso d’interesse
+sul capitale, secondo la formula seguente:
+
+PV: valore attuale
+Ct: importo al momento t
+r: tasso d’interesse sul capitale (corrisponde al reddito del capitale di cui
+all’articolo 8a cpv. 2)
+∆t: periodo di tempo (in anni) fra il momento in cui l’importo Ct è dovuto e
+l’anno di riferimento per il calcolo del valore attuale
+1.2 Il valore attuale dei costi futuri si determina calcolando con la formula di cui
+al numero 1.1 il valore attuale di ciascun elemento di costo futuro (= importo
+Ct) e sommando poi questi singoli valori attuali per ottenere un valore
+attuale (complessivo).
+
+41
+
+2
+
+Il termine valore effettivo indica il valore di una quota di Fondo risultante
+alla data di bilancio per impianto nucleare e per Fondo.
+
+3
+
+Il termine valore matematico indica il valore di una quota di Fondo per
+impianto nucleare e per Fondo alla data di bilancio prima della messa fuori
+servizio definitiva, per la quale il valore da raggiungere al momento della
+messa fuori servizio può essere ottenuto unicamente con il reddito del capitale accumulato di cui all’articolo 8a capoverso 2.
+
+4
+
+Il termine valore teorico indica:
+4.1 prima della messa fuori servizio definitiva: il valore alla data di bilancio, che sulla base del valore teorico al termine del precedente periodo
+di tassazione, mediante contributi annui costanti per tutta la presunta
+durata d’esercizio residua dell’impianto nucleare (e tenendo conto del
+reddito del capitale) porta, fino al momento della messa fuori servizio,
+al valore da raggiungere.
+4.2 dopo la messa fuori servizio definitiva: il valore attuale dei costi futuri
+secondo lo studio sui costi più recente, al termine dell’anno civile considerato fino alla conclusione dei lavori di disattivazione o di smaltiIntrodotto dal n. II dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+
+15
+
+732.17
+
+Energia nucleare
+
+mento, tenuto conto del supplemento di sicurezza, del reddito del capitale e del tasso di rincaro di cui all’articolo 8a.
+5
+
+16
+
+Il termine valore da raggiungere indica il valore che deve essere raggiunto
+al momento della messa fuori servizio definitiva di un impianto nucleare.
