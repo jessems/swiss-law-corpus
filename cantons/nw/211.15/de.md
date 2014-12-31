@@ -3,15 +3,15 @@ jurisdiction: "NW"
 number: "211.15"
 title: "Vollziehungsverordnung zum Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches betreffend das herrenlose Land und den Untergrund"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/67288/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/67290/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13113"
 format: "pdf"
 ---
 
 211.15 Vollziehungsverordnung zum Gesetz über die Einführung des Schweizerischen
-Zivilgesetzbuches betreffend das herrenlose Land und den Untergrund
-(Vollziehungsverordnung 2 zum EGZGB)
+Zivilgesetzbuches betreffend das herrenlose Land und den Untergrund (Vollziehungsverordnung
+2 zum EGZGB)
 vom 29. Juni 1994 1
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 83a bis 83e des Gesetzes vom 24. April 1988 über
@@ -37,12 +37,10 @@ Erdwärmenutzung im Sinne von Art. 52 Abs. 3 Ziff. 6 der Kantonsverfassung 3 .
 Regierungsrat
 
 Der Regierungsrat ist zuständig für:
-1.
-
-die Entscheide über Verleihungsgesuche und die öffentlichrechtlichen Einsprachen;
-
+1. 9
 2.
 
+die Entscheide über Verleihungsgesuche und öffentlich-rechtliche Einwendungen;
 die Anpassung der Verleihungsabgaben gemäss § 13 Abs. 2.
 
 § 3
@@ -71,7 +69,7 @@ die Koordination der Verleihungsverfahren mit anderen Instanzen;
 
 5.
 
-die Kontrolle der Einhaltung der Verleihungsbedingungen und auflagen.
+die Kontrolle der Einhaltung der Verleihungsbedingungen und -auflagen.
 
 § 4
 
@@ -134,33 +132,33 @@ sämtliche Unterlagen zum Rahmenbewilligungsgesuch des Bundes;
 b)
 
 Angaben über die Kategorien der einzulagernden Abfälle, die Volumina des Lagergutes beziehungsweise das
-Netto-Lager-volumen der Lagerkavernen.
+Netto-Lagervolumen der Lagerkavernen.
 
 2 Die zuständige Direktion kann weitere Unterlagen verlangen.
 
 § 7
 
-Veröffentlichung des Gesuches
+Veröffentlichung des Gesuches 9
 
 1 Das Verleihungsgesuch wird in den Gemeinden, auf deren Gebiet die Anlagen erstellt werden sollen, sowie bei der
-zuständigen Direktion während 30 Tagen öffentlich aufgelegt.
-2 Die Auflage wird durch die zuständige Direktion im Amtsblatt öffentlich bekannt gemacht unter Hinweis auf die
-Einsprachemöglichkeit.
+Direktion während 30 Tagen öffentlich aufgelegt.
+2 Die Auflage wird durch die Direktion im Amtsblatt öffentlich bekannt gemacht unter Hinweis auf die
+Einwendungsmöglichkeit.
 
 § 8
 
-Einsprachen
+Einwendungen 9
 
 1 Binnen der Auflagefrist können Personen des öffentlichen und privaten Rechts wegen Verletzung öffentlicher oder
-privater Rechte bei der zuständigen Direktion schriftlich und begründet Einsprache erheben.
-2 Die zuständige Direktion prüft die Einsprachen und versucht eine gütliche Einigung herbeizuführen.
+privater Rechte bei der Direktion schriftlich und begründet Einwendung erheben.
+1 Die Direktion prüft die Einwendungen und versucht eine gütliche Einigung herbeizuführen.
 
 § 9
 
-Entscheid über die Einsprachen
+Entscheid über die Einwendungen 9
 
-1 Über die öffentlichrechtlichen Einsprachen ist gleichzeitig mit dem Verleihungsgesuch zu entscheiden.
-2 Hinsichtlich privatrechtlicher Einsprachen sind die Einsprecher an den Zivilrichter zu verweisen.
+2 Über die öffentlich-rechtlichen Einwendungen ist gleichzeitig mit dem Verleihungsgesuch zu entscheiden.
+1 Hinsichtlich privatrechtlicher Vorbringen sind die einwendenden Personen an den Zivilrichter zu verweisen.
 
 § 10
 
@@ -213,7 +211,7 @@ FINANZIELLE BESTIMMUNGEN
 
 Verwaltungsgebühr
 
-1 Die einmalige Gebühr für eine Verleihung beträgt Fr. 500.- bis Fr. 20 000.-.
+1 Die einmalige Gebühr für eine Verleihung beträgt Fr. 500.– bis Fr. 20'000.–.
 2 Die Kosten für besondere Abklärungen, insbesondere für Gutachten, gehen zusätzlich zu Lasten des Gesuchstellers
 beziehungsweise des Berechtigten.
 
@@ -229,20 +227,20 @@ Verleihungsabgaben
 
 1.
 
-bei Nutzung des Untergrundes gemäss Art. 83c Ziff. 1 des Einführungsgesetzes zum Zivilgesetzbuch: Fr. 4.- je
+bei Nutzung des Untergrundes gemäss Art. 83c Ziff. 1 des Einführungsgesetzes zum Zivilgesetzbuch: Fr. 4.– je
 Kubikmeter des nutzbaren Netto-Volumens der Lagerkaverne;
 
 2.
 
 bei Nutzung des Untergrundes gemäss Art. 83c Ziff. 2 des Einführungsgesetzes zum Zivilgesetzbuch: Fr. 0.20 bis
-Fr. 3.- je Kubikmeter des nutzbaren Netto-Volumens, je nach dem Interesse und der wirtschaftlichen Bedeutung
+Fr. 3.– je Kubikmeter des nutzbaren Netto-Volumens, je nach dem Interesse und der wirtschaftlichen Bedeutung
 der Nutzung für den Berechtigten.
 
 2 Die Verleihungsabgaben gemäss Abs. 1 beruhen auf dem Landesindex der Konsumentenpreise von 101,0 Punkten
 (Basis Ende Mai 1993 = 100 Punkte). Der Regierungsrat passt diese Verleihungsabgaben alle zehn Jahre für das
 folgende Kalenderjahr dem Indexstand vom 30. November des Vorjahres an, erstmals auf den 1. Januar 2005.
 3 Zusätzlich zu den Abgaben gemäss Ziff. 1 und 2 hat der Berechtigte für bautechnisch nutzbares Gestein je nach
-Gesteinsqualität eine Abgabe von Fr. 1.- bis Fr. 3.- je Kubikmeter (fest) des ausgebrochenen Gesteins zu bezahlen,
+Gesteinsqualität eine Abgabe von Fr. 1.– bis Fr. 3.– je Kubikmeter (fest) des ausgebrochenen Gesteins zu bezahlen,
 wenn der Kanton auf das Eigentum am ausgebrochenen Gestein verzichtet.
 4 Während der Erstellung ist die jährliche Verleihungsabgabe entsprechend dem Baufortschritt zu berechnen.
 
@@ -284,8 +282,7 @@ IV.
 Änderung der Regierungsratsverordnung
 
 Der Anhang zur Verordnung über die Organisation und die Geschäftsführung des Regierungsrates und der
-Kantonsverwaltung vom 24. Juni 1992 (Regierungsratsverordnung) 6 lautet neu wie folgt:
-...
+Kantonsverwaltung vom 24. Juni 1992 (Regierungsratsverordnung) 6 lautet neu wie folgt: …
 § 18
 
 Rechtskraft
@@ -326,3 +323,7 @@ NG 151.1 (heute aufgehoben)
 8
 
 Fassung gemäss Landratsbeschluss vom 27. Juni 2001, A 2001, 935, 1252; in Kraft seit 1. Januar 2002
+
+9
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
