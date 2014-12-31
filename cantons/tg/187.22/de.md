@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.22"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau über die Besoldung der ordinierten Amtsträger und Amtsträgerinnen in den Kirchgemeinden und des Personals der Evangelischen Landeskirche"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/86315/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/86320/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17559"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung der Evangelischen Synode des Kantons
 Thurgau über die Besoldung der ordinierten Amtsträger
 und Amtsträgerinnen in den Kirchgemeinden und des
 Personals der Evangelischen Landeskirche
-vom 23. Juni 2003 (Stand 1. Januar 2006)
+vom 23. Juni 2003 (Stand 1. Januar 2015)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -319,26 +319,31 @@ Element
 Erlass
 § 28
 § 33 Abs. 2
+Anhang 2
 
 Beschluss
 23.06.2003
 28.11.2005
 28.11.2005
+24.11.2014
 
 Inkrafttreten
 01.01.2004
 01.01.2006
 01.01.2006
+01.01.2015
 
 Änderung
 Erstfassung
 geändert
 geändert
+Inhalt geändert
 
 Amtsblatt
 keine Angabe
 49/2005
 49/2005
+50/2014
 
 9
 
@@ -394,53 +399,73 @@ Maximum 136 %
 
 187.22
 
-Anhang 2
+Anhang 21)
 Einreihungsplan
 Kirchenrat
-Administration
 
-Ämter,
-Beauftragte
-
-Pfarramt
-Diakonat
-SDM
-Unterricht
-
-Präsidium
+Präsident oder Präsidentin2)
 Mitglieder
-Aktuariat
-Quästorat
-Sekretäre und Sekretärinnen
-Klinik-, Heim- und
-Gefängnisseelsorger und
--seelsorgerinnen
-Studienleiter und –leiterinnen
-Studienmitarbeiter und
--mitarbeiterinnen
-Beauftragte/Ressortleiter und
--leiterinnen
-Sekretäre und Sekretärinnen
-Gemeindepfarrer und
-Gemeindepfarrerinnen
-Ordinierte Diakone und Diakoninnen
-Sozial-diakonisch Mitarbeitende
-Katecheten und Katechetinnen
 
 12
-11
+12
+
+Administration
+
+Aktuar oder Aktuarin
+Quästor oder Quästorin
+Sekretäre und Sekretärinnen
+
 9–11
 7–9
 1–3
-10–12
+
+Spezialseelsorge,
+Fachstellen
+und Ämter
+
+Klinik-, Heim- und Gefängnisseelsorger
+und -seelsorgerinnen
 
 10–12
-7–9
-6–8
+
+Inhaber und Inhaberinnen von Fachstellen, die eine akademische Ausbildung
+voraussetzen und/oder mit Personalführungsaufgaben verbunden sind
+
+10–12
+
+Fachstelleninhaber und -inhaberinnen,
+Studienmitarbeiter und -mitarbeiterinnen
+
+6–9
+
+Sekretäre und Sekretärinnen
+
 1–3
+
+Pfarramt
+
+Gemeindepfarrer und Gemeindepfarrerinnen
+
 11–12
-5–7
+
+Diakonat
+
+Ordinierte Diakone und Diakoninnen
+
+5–8
+
+Sozialdiakonischer
+Dienst
+
+Sozialdiakonisch Mitarbeitende, Jugendarbeiter und -arbeiterinnen
+
 4–6
-4–5
+
+1)
+
+Fassung vom 24. November 2014, von der Synode genehmigt am 24. November 2014, in
+Kraft getreten am 1. Januar 2015.
+2) Dem Präsidium steht zusätzlich zur Besoldung eine Präsidialzulage von 5 % seines Gehalts
+zu.
 
 1
