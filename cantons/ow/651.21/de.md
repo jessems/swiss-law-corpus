@@ -3,15 +3,15 @@ jurisdiction: "OW"
 number: "651.21"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/67387/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/67388/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13136"
 format: "pdf"
 ---
 
 651.21
 Fischereiverordnung
-vom 18. Dezember 1997 (Stand 1. Januar 2011)
+vom 18. Dezember 1997 (Stand 1. Januar 2015)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 4 des Fischereigesetzes vom 23. November 1997 1),
 beschliesst:
@@ -22,24 +22,12 @@ Regierungsrat
 
 1
 
-Der
-Regierungsrat
-ist
-Aufsichtsbehörde.
-Er
-erlässt
-Ausführungsbestimmungen über die Ausübung der Fischerei und regelt
-darin insbesondere die Patentgebühren, den Einsatz der Berufs- und
-Angelfischergeräte, die Kontroll- und Meldepflichten, die besonderen
-Vorschriften bei einer Übertragung der fischereilichen Teilnutzung
-gemäss Absatz 2 sowie die Fangstatistik. Er kann im Interesse der
-Fischerei einschränkende oder besondere Vorschriften erlassen. *
+Der Regierungsrat ist Aufsichtsbehörde. Er erlässt Ausführungsbestimmungen über die Ausübung der Fischerei und regelt darin insbesondere
+die Patentgebühren, den Einsatz der Berufs- und Angelfischergeräte, die
+Kontroll- und Meldepflichten, die besonderen Vorschriften bei einer Übertragung der fischereilichen Teilnutzung gemäss Absatz 2 sowie die Fangstatistik. Er kann im Interesse der Fischerei einschränkende oder besondere Vorschriften erlassen. *
 2
 
-Der Regierungsrat kann durch Vereinbarung die fischereiliche
-Teilnutzung einzelner Seen an die Einwohnergemeinden übertragen.
-Diese können die ihnen übertragenen Befugnisse ganz oder teilweise an
-Dritte weitergeben. Folgende Aufgaben können übertragen werden: *
+Der Regierungsrat kann durch Vereinbarung die fischereiliche Teilnutzung einzelner Seen an die Einwohnergemeinden übertragen. Diese können die ihnen übertragenen Befugnisse ganz oder teilweise an Dritte weitergeben. Folgende Aufgaben können übertragen werden: *
 a.
 der Verkauf von Patenten für einzelne Seen;
 b.
@@ -59,7 +47,7 @@ Er ist überdies zuständig für:
 a. * …
 b. * …
 
-1
+1)
 
 GDB 651.2
 
@@ -71,12 +59,10 @@ c.
 die Bestimmung der zum Fischfang zulässigen Geräte nach Art und
 Anzahl sowie die Regelung der Verwendung von Köderfischen;
 d.
-die Errichtung, Erweiterung, Einschränkung, Verlegung oder
-Aufhebung von Schonrevieren;
+die Errichtung, Erweiterung, Einschränkung, Verlegung oder Aufhebung von Schonrevieren;
 e.
 die Festlegung der Fangzahl und die Bestimmung der Höchstzahl
-der ausstellbaren Patente, insbesondere an ausserkantonale
-Bewerber und Bewerberinnen;
+der ausstellbaren Patente, insbesondere an ausserkantonale Bewerber und Bewerberinnen;
 f.
 den Erlass von Vorschriften über den Fang von Fischen, Krebsen
 und Fischnährtieren;
@@ -86,12 +72,10 @@ Lebensräume von gefährdeten Fisch- und Krebsarten;
 h.
 die Abgrenzung zwischen See- und Fliessgewässerfischerei;
 i.
-alle weiteren Massnahmen, die den Fischereibetrieb unter
-Berücksichtigung des Tier- und Umweltschutzes sicherstellen;
+alle weiteren Massnahmen, die den Fischereibetrieb unter Berücksichtigung des Tier- und Umweltschutzes sicherstellen;
 k. * die Regelung der Anforderungen an den Sachkunde-Nachweis und
-die Anerkennung von Ausweisen. Er kann bei Tageskarten und
-Ferienpatenten anstelle des Sachkunde-Nachweises andere
-geeignete Massnahmen vorsehen.
+die Anerkennung von Ausweisen. Er kann bei Tageskarten und Ferienpatenten anstelle des Sachkunde-Nachweises andere geeignete
+Massnahmen vorsehen.
 Art. 2 *
 
 Zuständiges Departement
@@ -104,30 +88,19 @@ die Wahl der Fischereikommission;
 b.
 der Erlass von Dienstvorschriften für die freiwillige Fischereiaufsicht;
 c.
-die Festlegung der Entschädigung bei Beeinträchtigung der
-Fischerei oder des Fischbestandes;
+die Festlegung der Entschädigung bei Beeinträchtigung der Fischerei oder des Fischbestandes;
 d.
 die Bestimmung des Wertersatzes für Fische;
 e.
-die Bestimmung der Schontage und Schonzeiten, der
-Fangmindestmasse und bei ausserordentlichen Verhältnissen, wie
-Vergiftungen, Seuchen usw., des Fangverbots für betroffene
-Gewässer oder einzelne Fisch- und Krebsarten;
+die Bestimmung der Schontage und Schonzeiten, der Fangmindestmasse und bei ausserordentlichen Verhältnissen, wie Vergiftungen,
+Seuchen usw., des Fangverbots für betroffene Gewässer oder einzelne Fisch- und Krebsarten;
 f.
 nach Anhörung der betroffenen Departemente und einer Abwägung
-der Gesamtinteressenlage die Bezeichnung der Fisch- bzw.
-Nichtfischgewässer;
+der Gesamtinteressenlage die Bezeichnung der Fisch- bzw. Nichtfischgewässer;
 g. * die Erteilung der fischereirechtlichen Bewilligung2);
-h. * die
-Festlegung
-der
-Entschädigung
-für
-die
-freiwillige
-Fischereiaufsicht.
+h. * die Festlegung der Entschädigung für die freiwillige Fischereiaufsicht.
 
-2
+2)
 
 2
 
@@ -136,16 +109,16 @@ Art. 8 BGF, SR 923.0
 651.21
 Art. 3
 
-Fischereiverwaltung
+Amt für Landwirtschaft und Umwelt *
 
 1
 
 Soweit weder Bundesrecht noch kantonales Recht ein anderes Organ
-als zuständig erklären, vollzieht die Fischereiverwaltung die Vorschriften
-über die Fischerei.
+als zuständig erklären, vollzieht das Amt für Landwirtschaft und Umwelt
+die Vorschriften über die Fischerei. *
 2
 
-Sie ist insbesondere zuständig für: *
+Es ist insbesondere zuständig für: *
 a. * …
 b.
 die Instruktion und Beaufsichtigung der Fischereiaufsicht;
@@ -158,30 +131,24 @@ e.
 die Erteilung der Bewilligung für den Laichfischfang, den Verkauf
 von Brutmaterial oder Jungfischen;
 f.
-die Förderung, Erhaltung oder Wiederherstellung der natürlichen
-Artenvielfalt sowie die Erhaltung lokaler Rassen;
+die Förderung, Erhaltung oder Wiederherstellung der natürlichen Artenvielfalt sowie die Erhaltung lokaler Rassen;
 g.
 die Auswertung der Statistiken über Fang und Besatz sowie über die
 erteilten Patente;
 h.
 die Erhebung über die Zusammensetzung der Fischbestände und
-die Bezeichnung der Gewässerabschnitte mit gefährdeten
-Beständen;
+die Bezeichnung der Gewässerabschnitte mit gefährdeten Beständen;
 i.
 den Einzug verbotener und widerrechtlich verwendeter Fanggeräte
 und die Verwertung widerrechtlicher Fänge;
 k.
 das Festlegen der besondern Vorschriften für Kollektiv-Tageskarten
 im Einzelfall;
-l. * die Genehmigung von Bewirtschaftungsplänen sowie die
-Überwachung der Fischeinsätze und deren Auswirkungen auf die
-Gewässerökologie und den Naturschutz bei einer Übertragung der
-fischereilichen Teilnutzung an eine Einwohnergemeinde;
-m. * die Anordnung von fischereipolizeilichen Massnahmen bei
-Krebspest (Art. 289 Abs. 3 TSV3)).4)
+l. * die Genehmigung von Bewirtschaftungsplänen sowie die Überwachung der Fischeinsätze und deren Auswirkungen auf die Gewässerökologie und den Naturschutz bei einer Übertragung der fischereilichen Teilnutzung an eine Einwohnergemeinde;
+m. * die Anordnung von fischereipolizeilichen Massnahmen bei Krebspest (Art. 289 Abs. 3 TSV3)).4)
 
-3
-4
+3)
+4)
 
 SR 916.401
 Bst. m eingefügt als Bst. l durch das Veterinärgesetz vom 2. Dezember 2010 (OGS
@@ -197,12 +164,9 @@ Fischereikommission
 1
 
 Die Fischereikommission besteht aus sieben bis neun Mitgliedern. Sie
-wird durch den Leiter oder die Leiterin der zuständigen Fachstelle
-präsidiert. Die amtliche Fischereiaufsicht nimmt an den Sitzungen mit
-beratender Stimme teil. Die Berufs- und Angelfischerkreise, die
-Fischereivereine und die Naturschutzinteressen sollen in der Kommission
-vertreten sein. Die Fischereivereine haben für ihre Vertretung das
-unverbindliche Vorschlagsrecht. *
+wird durch den Leiter oder die Leiterin der zuständigen Fachstelle präsidiert. Die amtliche Fischereiaufsicht nimmt an den Sitzungen mit beratender Stimme teil. Die Berufs- und Angelfischerkreise, die Fischereivereine
+und die Naturschutzinteressen sollen in der Kommission vertreten sein.
+Die Fischereivereine haben für ihre Vertretung das unverbindliche Vorschlagsrecht. *
 2
 
 Die Fischereikommission berät den Regierungsrat und das zuständige
@@ -221,9 +185,7 @@ nur ein Patent erteilt.
 2
 
 Mit Ausnahme der Kinderpatente werden Patente nur Personen erteilt,
-die den Nachweis erbracht haben, dass sie über ausreichende
-Kenntnisse über Fische und die tierschutzgerechte Ausübung der
-Fischerei verfügen (Sachkunde-Nachweis). *
+die den Nachweis erbracht haben, dass sie über ausreichende Kenntnisse über Fische und die tierschutzgerechte Ausübung der Fischerei verfügen (Sachkunde-Nachweis). *
 3
 
 Kindern wird bis zum Ende des Kalenderjahres, in welchem sie das
@@ -236,14 +198,11 @@ Jugendlichen wird bis zum Ende des Kalenderjahres, in welchem sie
 das 16. Altersjahr erreichen, ein Jugendpatent erteilt. Das Jugendpatent
 berechtigt nur zum Fischen in Seen. Jugendliche mit einem Jahrespatent
 dürfen ohne zusätzliches Patent in Begleitung einer erwachsenen Person,
-die ein Patent für Fliessgewässer besitzt, auch in Fliessgewässern
-fischen. Es darf – ausgenommen im Sewensee – insgesamt nur mit einer
-Rute gefischt werden und die Fänge sind im Patent der erwachsenen
-Person statistisch zu erfassen. *
+die ein Patent für Fliessgewässer besitzt, auch in Fliessgewässern fischen. Es darf – ausgenommen im Sewensee – insgesamt nur mit einer
+Rute gefischt werden und die Fänge sind im Patent der erwachsenen Person statistisch zu erfassen. *
 5
 
-Personen gelten fischereirechtlich ab Beginn des Kalenderjahres, in
-welchem sie das 17. Altersjahr erreichen, als Erwachsene.
+Personen gelten fischereirechtlich ab Beginn des Kalenderjahres, in welchem sie das 17. Altersjahr erreichen, als Erwachsene.
 
 4
 
@@ -270,11 +229,11 @@ g. * Ferienpatent für Fliessgewässer und Seen;
 h. * Ferienpatent für Fliessgewässer;
 i. * Ferienpatent für Seen;
 k. * Tageskarte für Seen;
-l. * Kollektiv-Tageskarte für Fliessgewässer oder Seen.
+l. * Kollektiv-Tageskarte für Fliessgewässer oder Seen;
+m. * Zusatzpatent für Gäste.
 Art. 7
 
-a. Patent und Stellvertretungspatent für die Berufsfischerei
-sowie Schonzeitpatent
+Patent und Stellvertretungspatent für die Berufsfischerei sowie Schonzeitpatent *
 
 1
 
@@ -288,14 +247,11 @@ Das Patent für die Berufsfischerei gilt für ein Kalenderjahr.
 
 3
 
-Die Erteilung des Patentes für die Berufsfischerei setzt den
-eidgenössischen Fachausweis für die Berufsfischerei oder das Diplom als
-Fischereiwirtschaftsmeister oder Fischereiwirtschaftsmeisterin einer
-anerkannten Fischereischule voraus.
+Die Erteilung des Patentes für die Berufsfischerei setzt den eidgenössischen Fachausweis für die Berufsfischerei oder das Diplom als Fischereiwirtschaftsmeister oder Fischereiwirtschaftsmeisterin einer anerkannten
+Fischereischule voraus.
 4
 
-In begründeten Fällen darf einer qualifizierten Person für befristete
-Einsätze ein Stellvertretungspatent für die Berufsfischerei erteilt werden.
+In begründeten Fällen darf einer qualifizierten Person für befristete Einsätze ein Stellvertretungspatent für die Berufsfischerei erteilt werden.
 5
 
 Personen, die über ein Patent für die Berufsfischerei verfügen, dürfen
@@ -310,7 +266,7 @@ Fischart. Es darf nur fachkundigen Personen erteilt werden.
 651.21
 Art. 8 *
 
-b. Jahrespatent *
+Jahrespatent *
 
 1
 
@@ -327,30 +283,68 @@ für Fliessgewässer kann zeitlich eingeschränkt werden.
 
 …*
 
-Art. 9
+Art. 8a *
 
-c. Ferienpatent
+Zusatzpatent für Gäste
 
 1
 
-Das Ferienpatent berechtigt zum Fischfang in den Seen und/oder
-Fliessgewässern für eine begrenzte Zeit. Es wird wochenweise
-ausgestellt. *
+Das Zusatzpatent für Gäste berechtigt den Inhaber oder die Inhaberin
+eines Jahrespatents, mit einem Gast zu fischen. Der Gast darf nur Geräte
+benutzen, die auch für das Jahrespatent erlaubt sind.
+2
+
+Das Zusatzpatent für Gäste kann nur von erwachsenen Personen gemäss Art. 5 Abs. 5 dieser Verordnung erworben werden. Je Inhaber oder
+Inhaberin eines Jahrespatents wird höchstens ein Zusatzpatent für Gäste
+abgegeben.
+3
+
+Der Gast muss vom Inhaber oder von der Inhaberin eines Jahrespatents
+begleitet werden und untersteht dessen oder deren Verantwortung und
+Kontrolle.
+4
+
+Bei der Fliessgewässerfischerei dürfen der Inhaber oder die Inhaberin
+eines Jahrespatents und der Gast insgesamt nur mit einer Rute angeln. In
+Abweichung davon darf der Gast im als Fliessgewässer geltenden Sewensee eine eigene Angelrute benutzen.
+5
+
+Bei der Seefischerei muss der Gast vom selben Boot aus angeln wie der
+Inhaber oder die Inhaberin eines Jahrespatents.
+6
+
+Die Fänge des Inhabers oder der Inhaberin eines Jahrespatents und des
+Gastes müssen in die Fischfangstatistik des Jahrespatents eingetragen
+werden und dürfen zusammen die zahlenmässige Fangbeschränkung gemäss Art. 15 der Ausführungsbestimmungen über die Fischerei 5) nicht
+überschreiten.
+Art. 9
+
+Ferienpatent *
+
+1
+
+Das Ferienpatent berechtigt zum Fischfang in den Seen und/oder Fliessgewässern für eine begrenzte Zeit. Es wird wochenweise ausgestellt. *
+5)
+
+6
+
+GDB 651.211
+
+651.21
 2
 
 Für das Fischen in den Fliessgewässern legt der Regierungsrat Beginn
 und Abgabe der Ferienpatente fest.
 Art. 10
 
-d. Tageskarte
+Tageskarte *
 
 1
 
-Die Tageskarte berechtigt zum Fischfang in den Seen an einem
-bestimmten Tag.
+Die Tageskarte berechtigt zum Fischfang in den Seen an einem bestimmten Tag.
 Art. 11
 
-e. Kollektiv-Tageskarte
+Kollektiv-Tageskarte *
 
 1
 
@@ -359,12 +353,11 @@ zehn teilnehmenden Personen ausgestellt. Sie gestattet den gemeldeten
 Personen den Fischfang in einem bestimmten See oder Fliessgewässer. *
 2
 
-Die Fischereiverwaltung kann insbesondere zeitliche, örtliche und
-mengenmässige Einschränkungen sowie die Fanggerätschaften und die
-Höchstzahl der Personen festlegen.
+Das Amt für Landwirtschaft und Umwelt kann insbesondere zeitliche, örtliche und mengenmässige Einschränkungen sowie die Fanggerätschaften
+und die Höchstzahl der Personen festlegen. *
 Art. 12
 
-f. Tageskarte für den Eugenisee
+Tageskarte für den Eugenisee *
 
 1
 
@@ -375,9 +368,6 @@ bestimmten Tag im Eugenisee. *
 
 Der Regierungsrat erlässt über die Fischerei im Eugenisee besondere
 Vorschriften.
-6
-
-651.21
 Art. 13
 
 Patentverweigerung
@@ -388,18 +378,10 @@ Kein Patent erhalten Personen, welche:
 a.
 die Voraussetzungen für die Patenterteilung nicht erfüllen;
 b.
-mit einem Fischereiverbot gemäss dem Bundesgesetz über die
-Fischerei5) oder einer Administrativmassnahme nach Art. 39 f. dieser
+mit einem Fischereiverbot gemäss dem Bundesgesetz über die Fischerei6) oder einer Administrativmassnahme nach Art. 39 f. dieser
 Verordnung belegt sind;
 c.
-die
-Bussen
-und
-Kosten
-wegen
-Missachtung
-der
-Fischereigesetzgebung nicht bezahlt haben.
+die Bussen und Kosten wegen Missachtung der Fischereigesetzgebung nicht bezahlt haben.
 2
 
 Das Patent kann einer Person verweigert werden, wenn sie:
@@ -407,15 +389,18 @@ a.
 frühere Patentgebühren nicht bezahlt hat;
 b.
 die geforderte Fischereistatistik nicht abgegeben hat;
-c.
-wegen
-Widerhandlung
-gegen
-Vorschriften
-Fischereigesetzgebung in Strafuntersuchung steht.
-Art. 14
 
-der
+6)
+
+Art 19 BGF, SR 923.0
+7
+
+651.21
+c.
+
+wegen Widerhandlung gegen Vorschriften der Fischereigesetzgebung in Strafuntersuchung steht.
+
+Art. 14
 
 Uferbegehungsrecht
 
@@ -423,13 +408,8 @@ Uferbegehungsrecht
 
 Fischereiberechtigte sind befugt, zur Ausübung der Fischerei das Ufer
 und das Flussbett sowie Wald, Weide und Wiesland zu betreten und zu
-begehen. Als Ufer gilt die natürliche Uferlinie. Vorbehalten bleiben
-bundesrechtliche
-Vorschriften
-sowie
-die
-Schutzund
-Nutzungsbestimmungen in Naturschutzzonen.
+begehen. Als Ufer gilt die natürliche Uferlinie. Vorbehalten bleiben bundesrechtliche Vorschriften sowie die Schutz- und Nutzungsbestimmungen
+in Naturschutzzonen.
 2
 
 Eingefriedete Grundstücke, Hofräume und Gärten sowie Wiesland an
@@ -457,33 +437,33 @@ a.
 Jahrespatente
 b.
 Ferienpatente (je Woche)
-5
-
-20.– bis 400.–
-20.– bis 150.–
-
-Art 19 BGF, SR 923.0
-7
-
-651.21
 c.
 Tageskarten
 d. * …
+e. * Zusatzpatent für Gäste
 
+20.– bis 400.–
+20.– bis 150.–
 10.– bis 100.–
+50.– bis 100.–
 
 3
 
-Für die Verweigerung oder den Entzug von Patenten wird eine
-Entscheidgebühr nach dem Allgemeinen Gebührengesetz 6) erhoben. *
+Für die Verweigerung oder den Entzug von Patenten wird eine Entscheidgebühr nach dem Allgemeinen Gebührengesetz 7) erhoben. *
 Art. 16
+1
 
 Zuschlag bei Wohnsitz ausserhalb des Kantons
 
-1
+Erwachsene und Jugendliche mit Wohnsitz ausserhalb des Kantons haben höchstens die dreifache Gebühr zu bezahlen.
 
-Erwachsene und Jugendliche mit Wohnsitz ausserhalb des Kantons
-haben höchstens die dreifache Gebühr zu bezahlen.
+7)
+
+8
+
+GDB 643.1
+
+651.21
 2
 
 Personen mit Wohnsitz ausserhalb des Kantons, die nachweisen, dass
@@ -495,20 +475,11 @@ Gebührenfestlegung und -verwendung
 
 1
 
-Der Regierungsrat legt die Gebühren für die Patente in den
-Ausführungsbestimmungen über die Fischerei fest.
+Der Regierungsrat legt die Gebühren für die Patente in den Ausführungsbestimmungen über die Fischerei fest.
 2
 
 Von den Patenteinnahmen ist ein angemessener Teil für die Fischerei,
-den Fisch- und Krebseinsatz, die Aufzucht von Jungfischen, die
-Verbesserung
-der
-Lebensbedingungen
-der
-Wassertiere,
-fischereibiologische Abklärungen sowie die Wiederherstellung zerstörter
-Lebensräume einzusetzen. Der Kantonsrat legt den Betrag jährlich im
-Staatsvoranschlag fest.
+den Fisch- und Krebseinsatz, die Aufzucht von Jungfischen, die Verbesserung der Lebensbedingungen der Wassertiere, fischereibiologische Abklärungen sowie die Wiederherstellung zerstörter Lebensräume einzusetzen. Der Kantonsrat legt den Betrag jährlich im Staatsvoranschlag fest.
 4. Fanggeräte und -methoden
 Art. 18 *
 
@@ -516,40 +487,33 @@ Erlaubte Geräte und Methoden
 
 1
 
-Für den Fischfang sind grundsätzlich die in dieser Verordnung
-erwähnten Fanggeräte und Fangmethoden erlaubt. Vorbehalten bleiben
-abweichende und ergänzende Bestimmungen für Gewässer mit
-nachgewiesenen Sonderrechten.
+Für den Fischfang sind grundsätzlich die in dieser Verordnung erwähnten Fanggeräte und Fangmethoden erlaubt. Vorbehalten bleiben abweichende und ergänzende Bestimmungen für Gewässer mit nachgewiesenen Sonderrechten.
 Art. 19
-1
 
 Gerätschaften der Berufsfischerei
+
+1
 
 Zulässig für die Berufsfischerei sind:
 a. * ...
 b.
 die Köderflasche, das Quadrat- und Speisenetz;
-6
-
-8
-
-GDB 643.1
-
-651.21
 c.
-d.
-e.
-f.
-
 die Reuse;
+d.
 das Grundnetz;
+e.
 das Spiegelnetz;
+f.
 das Schwebnetz, das Land- und Schwebgarn.
-
 2
 
 Verwendung, Art und Anzahl der Berufsfischergerätschaften werden
 durch den Regierungsrat festgelegt.
+
+9
+
+651.21
 Art. 20
 
 Gerätschaften der Angelfischerei
@@ -567,14 +531,12 @@ c.
 die Tiefseeschleike und Einzelschnüre.
 2
 
-Das Boot ist gemäss den Vorschriften der Binnenschiffahrtsverordnung 7)
+Das Boot ist gemäss den Vorschriften der Binnenschiffahrtsverordnung 8)
 zu kennzeichnen.
 3
 
-Der Regierungsrat kann das Fischen mit lebenden Köderfischen im Sarner-, Lungerer-, Sewen- und Wichelsee oder in Teilen dieser Seen unter
-den Voraussetzungen der Verordnung zum Bundesgesetz über die
-Fischerei8) zulassen. Er regelt die Zulassung im Einzelnen in den
-Ausführungsbestimmungen. *
+…*
+
 Art. 21
 
 b. Fliessgewässerfischerei
@@ -585,32 +547,21 @@ In fliessenden Gewässern ist das Fischen mit einer von Hand geführten
 Angelrute und der einfachen Angel gestattet.
 2
 
-Für die Fliegenfischerei ist der Gebrauch von höchstens einer
-natürlichen oder künstlichen Fliege mit einfacher Angel erlaubt.
+Für die Fliegenfischerei ist der Gebrauch von höchstens einer natürlichen oder künstlichen Fliege mit einfacher Angel erlaubt.
 Art. 22 *
 1
-
-7
-8
 
 Beaufsichtigung
 
 Die Angelfischergerätschaften sind dauernd zu beaufsichtigen.
 
-Art. 31, SR 747.201.1
-SR 923.0
-9
-
-651.21
 Art. 23
 
 Bestimmungen für die Berufs- und Angelfischerei
 
 1
 
-Das Unterfangnetz (Feumer) darf für jede Art der Fischerei nur als
-Hilfsgerät zur Landung angehakter oder im Netz verfangener Fische
-verwendet werden.
+Das Unterfangnetz (Feumer) darf für jede Art der Fischerei nur als Hilfsgerät zur Landung angehakter oder im Netz verfangener Fische verwendet werden.
 2
 
 Die Benützung des Gaffs ist verboten.
@@ -619,6 +570,14 @@ Die Benützung des Gaffs ist verboten.
 
 Der Regierungsrat ist ermächtigt, andere Gerätschaften zuzulassen oder
 zu verbieten.
+
+8)
+
+10
+
+Art. 31, SR 747.201.1
+
+651.21
 5. Schutzvorschriften
 Art. 24
 
@@ -626,42 +585,32 @@ Schonzeiten und Fangmindestmasse
 
 1
 
-Die Schonzeiten sowie die Fangmindestmasse richten sich
-grundsätzlich nach den Bestimmungen der Verordnung zum
-Bundesgesetz über die Fischerei9). Das zuständige Departement
-bestimmt die Schontage und Schonzeiten sowie die Fangmindestmasse.
+Die Schonzeiten sowie die Fangmindestmasse richten sich grundsätzlich nach den Bestimmungen der Verordnung zum Bundesgesetz über die
+Fischerei9). Das zuständige Departement bestimmt die Schontage und
+Schonzeiten sowie die Fangmindestmasse.
 Art. 25
 
 Fangzahlbeschränkung
 
 1
 
-Der Regierungsrat bestimmt Art und Anzahl Fische, die je Tag und
-fischereiberechtigte Person gefangen werden dürfen.
+Der Regierungsrat bestimmt Art und Anzahl Fische, die je Tag und fischereiberechtigte Person gefangen werden dürfen.
 Art. 26
 
 Zeitliche und örtliche Einschränkungen
 
 1
 
-Der Regierungsrat kann die Fischerei, insbesondere zur Nachtzeit,
-zeitlich einschränken und Schontage festlegen. Ebenso kann er bei
-Vorrang anderer Interessen örtliche Einschränkungen erlassen.
+Der Regierungsrat kann die Fischerei, insbesondere zur Nachtzeit, zeitlich einschränken und Schontage festlegen. Ebenso kann er bei Vorrang
+anderer Interessen örtliche Einschränkungen erlassen.
 Art. 27 *
-1
 
 Krebse, Fischnährtiere und Köderfische
 
+1
+
 Der Regierungsrat regelt den Fang von Krebsen sowie den Fang und
 die Verwendung von Fischnährtieren und Köderfischen.
-
-9
-
-10
-
-SR 923.01
-
-651.21
 6. Massnahmen zur Hebung des Fischbestands
 Art. 28
 
@@ -670,44 +619,47 @@ Laichfischfang und Brutmaterial
 1
 
 Das Fangen von Laichfischen und Veräussern von Brutmaterial und
-Jungfischen aus Gewässern des kantonalen Fischereiregals ist
-grundsätzlich verboten.
+Jungfischen aus Gewässern des kantonalen Fischereiregals ist grundsätzlich verboten.
 2
 
-Die Fischereiverwaltung kann im Interesse der nachhaltigen Nutzung
-der Bestände fachkundigen Personen den Laichfischfang gestatten sowie
-den Verkauf von Brutmaterial oder Jungfischen bewilligen.
+Das Amt für Landwirtschaft und Umwelt kann im Interesse der nachhaltigen Nutzung der Bestände fachkundigen Personen den Laichfischfang
+gestatten sowie den Verkauf von Brutmaterial oder Jungfischen bewilligen. *
 3
 
-Sie setzt hierfür im Rahmen des Bundesgesetzes über die Fischerei die
-Bedingungen und Auflagen fest.
+Es setzt hierfür im Rahmen des Bundesgesetzes über die Fischerei die
+Bedingungen und Auflagen fest. *
+
+9)
+
+SR 923.01
+11
+
+651.21
 Art. 29
 
 Fischeinsatz
 
 1
 
-Der Fischeinsatz in den Gewässern des kantonalen Fischereiregals
-obliegt der Fischereiverwaltung. Bei einer Übertragung der fischereilichen
-Teilnutzung einzelner Seen an eine Einwohnergemeinde genehmigt die
-Fischereiverwaltung die Bewirtschaftungspläne. *
+Der Fischeinsatz in den Gewässern des kantonalen Fischereiregals obliegt dem Amt für Landwirtschaft und Umwelt. Bei einer Übertragung der
+fischereilichen Teilnutzung einzelner Seen an eine Einwohnergemeinde
+genehmigt das Amt für Landwirtschaft und Umwelt die Bewirtschaftungspläne. *
 2
 
 Der Kanton kann Fischbrut- und Aufzuchtanlagen betreiben. Er kann an
 Anlagen Dritter für die Aufzucht von Fischen Beiträge gewähren.
 3
 
-Der Fischeinsatz muss die natürliche Artenvielfalt und die Erhaltung
-lokaler Rassen berücksichtigen.
+Der Fischeinsatz muss die natürliche Artenvielfalt und die Erhaltung lokaler Rassen berücksichtigen.
 Art. 30
 
 Spezialfänge
 
 1
 
-Die Fischereiverwaltung ist ermächtigt, durch Erteilung von
-Sonderbewilligungen Massnahmen zu treffen, die geeignet sind, den
-Bestand bestimmter Fischarten zu regulieren.
+Das Amt für Landwirtschaft und Umwelt ist ermächtigt, durch Erteilung
+von Sonderbewilligungen Massnahmen zu treffen, die geeignet sind, den
+Bestand bestimmter Fischarten zu regulieren. *
 Art. 31
 
 Verbesserung und Wiederherstellung der Lebensräume
@@ -717,10 +669,6 @@ Verbesserung und Wiederherstellung der Lebensräume
 Der Regierungsrat kann zur Verbesserung des Lebensraums der
 Wassertiere sowie zur lokalen Wiederherstellung zerstörter Lebensräume
 im Rahmen des Staatsvoranschlags Beiträge gewähren.
-
-11
-
-651.21
 Art. 32
 
 Schonreviere
@@ -739,27 +687,23 @@ Entschädigung bei Beeinträchtigung
 Bei Beeinträchtigungen der Fischerei oder des Fischbestands durch
 Wasserwerke, Kiesausbeutungen, Anlagen, Ableitungen, Trockenlegung
 von Gewässern, technische Eingriffe, Gewässerverunreinigungen und
-dergleichen
-ist
-der
-Verursacher
-oder
-die
-Verursacherin
-entschädigungspflichtig.
+dergleichen ist der Verursacher oder die Verursacherin entschädigungspflichtig.
 2
 
-Diese Entschädigungen sind ausschliesslich für die Belange der
-Fischerei zu verwenden.
+Diese Entschädigungen sind ausschliesslich für die Belange der Fischerei zu verwenden.
+
+12
+
+651.21
 7. Fischereiaufsicht
 Art. 34 *
 
-Fischereipolizei
+Fischereiaufsicht *
 
 1
 
-Zur Ausübung der Fischereipolizei bei den Gewässern des kantonalen
-Fischereiregals sind verpflichtet:
+Zur Ausübung der Fischereiaufsicht bei den Gewässern des kantonalen
+Fischereiregals sind verpflichtet: *
 a.
 die amtliche Fischereiaufsicht;
 b.
@@ -774,12 +718,13 @@ Amtliche Fischereiaufsicht
 
 1
 
-Der Regierungsrat wählt die amtliche Fischereiaufsicht. Sie wird durch
-den Departementsvorsteher oder die Departementsvorsteherin vereidigt.
+Die amtliche Fischereiaufsicht wird durch das Amt für Landwirtschaft und
+Umwelt angestellt. Sie wird durch den Departementsvorsteher oder die
+Departementsvorsteherin vereidigt. *
 2
 
-Die amtliche Fischereiaufsicht ist der Fischereiverwaltung unterstellt. Sie
-unterstützt diese bei der Erfüllung ihrer Aufgaben.
+…*
+
 Art. 36
 
 Freiwillige Fischereiaufsicht
@@ -792,9 +737,6 @@ geeigneten Personen bestellen. *
 
 Die freiwillige Fischereiaufsicht unterstützt die amtliche Fischereiaufsicht
 bei der Erfüllung ihrer Aufgaben.
-12
-
-651.21
 Art. 37
 
 Kontrolle
@@ -802,21 +744,23 @@ Kontrolle
 1
 
 Fischereiberechtigte haben bei der Ausübung der Patentfischerei das
-Patent auf sich zu tragen und es auf Verlangen den Organen der
-Fischereipolizei sowie andern Fischereiberechtigten vorzuweisen.
+Patent auf sich zu tragen und es auf Verlangen den Organen der Fischereiaufsicht sowie andern Fischereiberechtigten vorzuweisen. *
 2
 
 Zusammen mit dem Fischerpatent muss die persönliche Identitätskarte
 oder ein gleichwertiger amtlicher Ausweis vorgewiesen werden können.
 3
 
-Die Organe der Fischereipolizei sind bei Verdacht auf Widerhandlung
-gegen die Fischereigesetzgebung berechtigt, allfällige Verstecke, wie
-Behälter, Taschen, Geräte, Motorfahrzeuge usw., zu kontrollieren.
+Die Organe der Fischereiaufsicht sind bei Verdacht auf Widerhandlung
+gegen die Fischereigesetzgebung berechtigt, allfällige Verstecke, wie Behälter, Taschen, Geräte, Motorfahrzeuge usw., zu kontrollieren. *
 4
 
 Verbotene Fanggeräte sind einzuziehen. Widerrechtlich erzielte Fänge
 sind zugunsten des Staates oder der Geschädigten zu verwerten.
+
+13
+
+651.21
 8. Administrativmassnahmen
 Art. 38
 
@@ -824,34 +768,24 @@ Meldung von Widerhandlungen
 
 1
 
-Rechtskräftige Strafurteile wegen Widerhandlung gegen die
-Fischereigesetzgebung sind dem zuständigen Departement zu melden.
+Rechtskräftige Strafurteile wegen Widerhandlung gegen die Fischereigesetzgebung sind dem zuständigen Departement zu melden.
 Art. 39 *
 
 Entzug des Patents
 
 1
 
-Die Fischereiverwaltung kann einer Person das Patent entziehen, wenn
-sie Vorschriften der Fischereigesetzgebung verletzt. Das Patent kann im
-Weiteren entzogen werden, wenn zur Ausübung der Fischerei andere
-Vorschriften verletzt werden, wie insbesondere Fahrverbote oder
-Bestimmungen über den Schutz von Tieren und Pflanzen oder den
-Umweltschutz. In leichten Fällen kann eine Verwarnung ausgesprochen
-werden.
+Das Amt für Landwirtschaft und Umwelt kann einer Person das Patent
+entziehen, wenn sie Vorschriften der Fischereigesetzgebung verletzt. Das
+Patent kann im Weiteren entzogen werden, wenn zur Ausübung der Fischerei andere Vorschriften verletzt werden, wie insbesondere Fahrverbote oder Bestimmungen über den Schutz von Tieren und Pflanzen oder
+den Umweltschutz. In leichten Fällen kann eine Verwarnung ausgesprochen werden. *
 Art. 40
 
 Dauer des Patententzugs
 
 1
 
-Die Dauer des Patententzugs richtet sich nach der Schwere der
-Widerhandlung. Der Patententzug kann mit einer anschliessenden
-Verweigerung von höchstens einem Jahr verbunden werden.
-
-13
-
-651.21
+Die Dauer des Patententzugs richtet sich nach der Schwere der Widerhandlung. Der Patententzug kann mit einer anschliessenden Verweigerung von höchstens einem Jahr verbunden werden.
 9. Rechtsschutz
 Art. 41
 
@@ -859,21 +793,23 @@ Rechtsmittel
 
 1
 
-Gegen Verfügungen und Entscheide der Fischereiverwaltung kann
-innert 20 Tagen beim zuständigen Departement und gegen Verfügungen
-und Entscheide des Departements innert 20 Tagen beim Regierungsrat
-Beschwerde erhoben werden. Die Beschwerde ist schriftlich einzureichen
-und hat einen Antrag mit Begründung zu enthalten.
+Gegen Verfügungen und Entscheide des Amts für Landwirtschaft und
+Umwelt kann innert 20 Tagen beim zuständigen Departement und gegen
+Verfügungen und Entscheide des Departements innert 20 Tagen beim Regierungsrat Beschwerde erhoben werden. Die Beschwerde ist schriftlich
+einzureichen und hat einen Antrag mit Begründung zu enthalten. *
 10. Übergangs- und Schlussbestimmungen
 Art. 42
+1
 
 Übergangsrecht
-
-1
 
 Berufsfischereiberechtigte nach bisherigem Recht erfüllen auch ohne
 Fachausweis oder Diplom nach Art. 7 Abs. 3 dieser Verordnung weiterhin
 die fachlichen Voraussetzungen für die Patenterteilung.
+
+14
+
+651.21
 2
 
 Personen, die in den Jahren 2004 bis 2008 mindestens ein Jahrespatent
@@ -894,18 +830,16 @@ Inkrafttreten
 1
 
 Der Regierungsrat bestimmt nach der Genehmigung durch den Bund 11),
-wann diese Verordnung in Kraft tritt 12). Sie unterliegt dem fakultativen
-Referendum.
+wann diese Verordnung in Kraft tritt 12). Sie unterliegt dem fakultativen Referendum.
 
-10
-11
-12
-
-14
+10)
+11)
+12)
 
 OGS 1976, 65, OGS 1989, 35
 Vom Eidgenössischen Departement des Innern am 7. November 1997 genehmigt
 Vom Regierungsrat auf 1. Januar 1998 in Kraft gesetzt
+15
 
 651.21
 Informationen zum Erlass
@@ -921,14 +855,18 @@ Januar 2003, in Kraft seit 1. Januar 2003 (OGS 2002, 58),
 (OGS 2007, 13),
 - Nachtrag vom 11. September 2008, in Kraft seit 1. Januar 2009 (OGS
 2008, 70),
-- Nachtrag zum Fischereigesetz vom 28. Januar 2010, vom
-Eidgenössischen Departement für Umwelt, Verkehr, Energie und
-Kommunikation (UVEK) genehmigt am 28. Oktober 2010, in Kraft seit 1.
-Januar 2011 (OGS 2010, 2 und 9),
+- Nachtrag zum Fischereigesetz vom 28. Januar 2010, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation
+(UVEK) genehmigt am 28. Oktober 2010, in Kraft seit 1. Januar 2011
+(OGS 2010, 2 und 9),
 - das Veterinärgesetz vom 2. Dezember 2010, in Kraft seit 1. Januar 2011
 (OGS 2010, 75, OGS 2011, 3)
+- Nachtrag vom 11. September 2014 (OGS 2014, 36; Botschaft und Vorlage des Regierungsrats vom 17. Juni 2014; Sitzung des Kantonsrats vom
+11. September 2014 [23.14.03]), vom Eidgenössischen Departement für
+Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 12.
+Dezember 2014 (OGS 2014, 60), in Kraft seit 1. Januar 2015 (OGS 2014,
+45)
 
-15
+16
 
 651.21
 
@@ -1137,8 +1075,7 @@ totalrevidiert
 OGS 2008, 70
 OGS 2008, 70
 OGS 2008, 70
-
-16
+17
 
 651.21
 
@@ -1174,18 +1111,6 @@ Fundstelle
 01.01.2011
 01.01.2011
 
-Art. 39
-Art. 42 Abs. 2
-Art. 1 Abs. 1
-Art. 1 Abs. 2
-Art. 3 Abs. 2, l.
-Art. 7 Abs. 1
-Art. 18
-Art. 29 Abs. 1
-Art. 34
-Art. 3 Abs. 2,
-m.
-
 totalrevidiert
 eingefügt
 geändert
@@ -1208,7 +1133,168 @@ OGS 2010, 2
 OGS 2010, 2
 OGS 2010, 75
 
-17
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Titel geändert
+Titel geändert
+eingefügt
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+Titel geändert
+eingefügt
+
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Art. 39
+Art. 42 Abs. 2
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 3 Abs. 2, l.
+Art. 7 Abs. 1
+Art. 18
+Art. 29 Abs. 1
+Art. 34
+Art. 3 Abs. 2,
+m.
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 6 Abs. 1, l.
+Art. 6 Abs. 1,
+m.
+Art. 7
+Art. 8
+Art. 8a
+Art. 9
+Art. 10
+Art. 11
+Art. 11 Abs. 2
+Art. 12
+Art. 15 Abs. 2,
+e.
+Art. 20 Abs. 3
+Art. 28 Abs. 2
+Art. 28 Abs. 3
+Art. 29 Abs. 1
+Art. 30 Abs. 1
+Art. 34
+Art. 34 Abs. 1
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 37 Abs. 1
+Art. 37 Abs. 3
+Art. 39 Abs. 1
+Art. 41 Abs. 1
+
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+
+18
 
 651.21
 
@@ -1232,6 +1318,9 @@ Art. 1 Abs. 3, k.
 Art. 2
 Art. 2 Abs. 1, g.
 Art. 2 Abs. 1, h.
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2
 Art. 3 Abs. 2
 Art. 3 Abs. 2, a.
 Art. 3 Abs. 2, l.
@@ -1249,18 +1338,15 @@ Art. 6 Abs. 1, h.
 Art. 6 Abs. 1, i.
 Art. 6 Abs. 1, k.
 Art. 6 Abs. 1, l.
+Art. 6 Abs. 1, l.
+Art. 6 Abs. 1,
+m.
+Art. 7
 Art. 7 Abs. 1
 Art. 8
 Art. 8
+Art. 8
 Art. 8 Abs. 3
-Art. 9 Abs. 1
-Art. 11 Abs. 1
-Art. 12 Abs. 1
-Art. 15 Abs. 2,
-d.
-Art. 15 Abs. 3
-Art. 16 Abs. 2
-Art. 18
 
 18.12.1997
 28.01.2010
@@ -1271,7 +1357,10 @@ Art. 18
 25.10.2002
 15.03.2007
 11.09.2008
+11.09.2014
+11.09.2014
 25.10.2002
+11.09.2014
 15.03.2007
 28.01.2010
 02.12.2010
@@ -1285,7 +1374,10 @@ Art. 18
 01.01.2003
 01.08.2007
 01.01.2009
+01.01.2015
+01.01.2015
 01.01.2003
+01.01.2015
 01.08.2007
 01.01.2011
 01.01.2011
@@ -1299,6 +1391,9 @@ eingefügt
 totalrevidiert
 eingefügt
 eingefügt
+Titel geändert
+geändert
+geändert
 geändert
 aufgehoben
 eingefügt
@@ -1313,7 +1408,10 @@ OGS 2008, 70
 OGS 2002, 58
 OGS 2007, 13
 OGS 2008, 70
+OGS 2014, 36
+OGS 2014, 36
 OGS 2002, 58
+OGS 2014, 36
 OGS 2007, 13
 OGS 2010, 2
 OGS 2010, 75
@@ -1330,14 +1428,8 @@ OGS 2010, 75
 25.10.2002
 25.10.2002
 25.10.2002
-28.01.2010
-25.10.2002
-11.09.2008
-11.09.2008
-25.10.2002
-11.09.2008
-25.10.2002
-11.09.2008
+11.09.2014
+11.09.2014
 
 01.01.2003
 01.01.2009
@@ -1351,14 +1443,8 @@ OGS 2010, 75
 01.01.2003
 01.01.2003
 01.01.2003
-01.01.2011
-01.01.2003
-01.01.2009
-01.01.2009
-01.01.2003
-01.01.2009
-01.01.2003
-01.01.2009
+01.01.2015
+01.01.2015
 
 geändert
 geändert
@@ -1372,53 +1458,52 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+
+OGS 2002, 58
+OGS 2008, 70
+OGS 2008, 70
+OGS 2002, 58
+OGS 2002, 58
+OGS 2002, 58
+OGS 2008, 70
+OGS 2002, 58
+OGS 2002, 58
+OGS 2002, 58
+OGS 2002, 58
+OGS 2002, 58
+OGS 2014, 36
+OGS 2014, 36
+
+11.09.2014
+28.01.2010
+25.10.2002
+11.09.2008
+11.09.2014
+11.09.2008
+
+01.01.2015
+01.01.2011
+01.01.2003
+01.01.2009
+01.01.2015
+01.01.2009
+
+Titel geändert
 geändert
 totalrevidiert
 Titel geändert
-aufgehoben
-geändert
-geändert
-geändert
+Titel geändert
 aufgehoben
 
-OGS 2002, 58
-OGS 2008, 70
-OGS 2008, 70
-OGS 2002, 58
-OGS 2002, 58
-OGS 2002, 58
-OGS 2008, 70
-OGS 2002, 58
-OGS 2002, 58
-OGS 2002, 58
-OGS 2002, 58
-OGS 2002, 58
+OGS 2014, 36
 OGS 2010, 2
 OGS 2002, 58
 OGS 2008, 70
+OGS 2014, 36
 OGS 2008, 70
-OGS 2002, 58
-OGS 2008, 70
-OGS 2002, 58
-OGS 2008, 70
-
-21.04.2005
-11.09.2008
-28.01.2010
-
-01.07.2005
-01.01.2009
-01.01.2011
-
-geändert
-eingefügt
-totalrevidiert
-
-OGS 2005, 29
-OGS 2008, 70
-OGS 2010, 2
-
-18
+19
 
 651.21
 
@@ -1432,64 +1517,209 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 8a
+Art. 9
+Art. 9 Abs. 1
+Art. 10
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 12
+Art. 12 Abs. 1
+Art. 15 Abs. 2,
+d.
+Art. 15 Abs. 2,
+e.
+Art. 15 Abs. 3
+Art. 16 Abs. 2
+Art. 18
 Art. 19 Abs. 1,
 a.
 Art. 20 Abs. 1
 Art. 20 Abs. 3
+Art. 20 Abs. 3
 Art. 22
 Art. 27
+Art. 28 Abs. 2
+Art. 28 Abs. 3
 Art. 29 Abs. 1
+Art. 29 Abs. 1
+Art. 30 Abs. 1
 Art. 34
+Art. 34
+Art. 34 Abs. 1
+Art. 35 Abs. 1
+Art. 35 Abs. 2
 Art. 36 Abs. 1
+Art. 37 Abs. 1
+Art. 37 Abs. 3
 Art. 39
+Art. 39 Abs. 1
+Art. 41 Abs. 1
 Art. 42 Abs. 2
 
+11.09.2014
+11.09.2014
+25.10.2002
+11.09.2014
+11.09.2014
+11.09.2008
+11.09.2014
+11.09.2014
+25.10.2002
 11.09.2008
 
+01.01.2015
+01.01.2015
+01.01.2003
+01.01.2015
+01.01.2015
+01.01.2009
+01.01.2015
+01.01.2015
+01.01.2003
 01.01.2009
 
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
 aufgehoben
 
+OGS 2014, 36
+OGS 2014, 36
+OGS 2002, 58
+OGS 2014, 36
+OGS 2014, 36
+OGS 2008, 70
+OGS 2014, 36
+OGS 2014, 36
+OGS 2002, 58
 OGS 2008, 70
 
+11.09.2014
+
+01.01.2015
+
+eingefügt
+
+OGS 2014, 36
+
+21.04.2005
 11.09.2008
-11.09.2008
-11.09.2008
-25.10.2002
 28.01.2010
-28.01.2010
-25.10.2002
-11.09.2008
 11.09.2008
 
+01.07.2005
 01.01.2009
-01.01.2009
-01.01.2009
-01.01.2003
 01.01.2011
-01.01.2011
-01.01.2003
-01.01.2009
 01.01.2009
 
 geändert
 eingefügt
 totalrevidiert
+aufgehoben
+
+OGS 2005, 29
+OGS 2008, 70
+OGS 2010, 2
+OGS 2008, 70
+
+11.09.2008
+11.09.2008
+11.09.2014
+11.09.2008
+25.10.2002
+11.09.2014
+11.09.2014
+28.01.2010
+11.09.2014
+11.09.2014
+28.01.2010
+11.09.2014
+11.09.2014
+11.09.2014
+11.09.2014
+25.10.2002
+11.09.2014
+11.09.2014
+11.09.2008
+11.09.2014
+11.09.2014
+11.09.2008
+
+01.01.2009
+01.01.2009
+01.01.2015
+01.01.2009
+01.01.2003
+01.01.2015
+01.01.2015
+01.01.2011
+01.01.2015
+01.01.2015
+01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2003
+01.01.2015
+01.01.2015
+01.01.2009
+01.01.2015
+01.01.2015
+01.01.2009
+
+geändert
+eingefügt
+aufgehoben
 totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 geändert
 totalrevidiert
 geändert
-totalrevidiert
+geändert
 eingefügt
 
 OGS 2008, 70
 OGS 2008, 70
+OGS 2014, 36
 OGS 2008, 70
 OGS 2002, 58
+OGS 2014, 36
+OGS 2014, 36
 OGS 2010, 2
+OGS 2014, 36
+OGS 2014, 36
 OGS 2010, 2
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
+OGS 2014, 36
 OGS 2002, 58
+OGS 2014, 36
+OGS 2014, 36
 OGS 2008, 70
+OGS 2014, 36
+OGS 2014, 36
 OGS 2008, 70
 
-19
+20
