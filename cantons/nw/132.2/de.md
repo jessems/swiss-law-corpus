@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "132.2"
 title: "Gesetz über die politischen Rechte im Kanton"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/68232/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/68237/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13308"
 format: "pdf"
 ---
@@ -431,10 +431,9 @@ die Abordnung in den Ständerat: Art. 74–76;
 4.
 
 … 13
-
 2 Der Regierungsrat setzt die Fristen für die Einreichung der Wahlvorschläge, die öffentliche Auflage sowie die
-Einsprachen gegen die Wahlvorschläge fest; dieser Beschluss ist im Amtsblatt zu veröffentlichen.
 
+Einwendungen gegen die Wahlvorschläge fest; dieser Beschluss ist im Amtsblatt zu veröffentlichen. 18
 Art. 38
 
 Durchführung
@@ -1081,3 +1080,7 @@ Fassung gemäss Landratsbeschluss vom 27. Mai 2009, A 2009, 919, 1524; in Kraft 
 17
 
 Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
+
+18
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
