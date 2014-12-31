@@ -3,21 +3,20 @@ jurisdiction: "BL"
 number: "170.1"
 title: "Dekret zum Gesetz über die Organisation der Gerichte"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/11555/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/11580/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2992"
 format: "pdf"
 ---
 
-170.1
-
 1
+
+170.1
 
 Dekret
 zum Gesetz über die Organisation der Gerichte *
 (Gerichtsorganisationsdekret, GOD)
-Vom 22. Februar 2001 (Stand 1. April 2014)
-
+Vom 22. Februar 2001 (Stand 1. Januar 2015)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 4 Absatz 3, § 9 Absatz 4 und § 56 des Gerichtsorganisationsgesetzes vom 22. Februar 20011),
 beschliesst:
@@ -39,18 +38,15 @@ Abteilung Strafrecht.
 Die Abteilung Verfassungs- und Verwaltungsrecht gliedert sich in die Fünferkammer und das Präsidium.
 3
 Die Abteilung Zivilrecht gliedert sich jeweils in die Dreierkammer und das Präsidium. *
-3 bis
+3bis
 Die Abteilung Strafrecht gliedert sich jeweils in die Fünferkammer, die Dreierkammer und die Präsidien. *
 4
 Die Abteilung Sozialversicherungsrecht gliedert sich in die Dreierkammer und
 das Präsidium.
 5
 Die Fünferkammern tagen mit dem Präsidium und 4 Richterinnen oder Richtern, die Dreierkammern mit dem Präsidium und 2 Richterinnen oder Richtern.
-
-2 Zahl der Gerichtskammern und der Gerichtsmitglieder
-§ 2*
-
-Kantonsgericht
+6
+Die Abteilungspräsidien sind, soweit erforderlich, zur Aushilfe in anderen Abteilungen verpflichtet. *
 
 1) GS 34.161, SGS 170
 
@@ -61,21 +57,24 @@ GS 34.0216
 170.1
 
 2
-1
+2 Zahl der Gerichtsmitglieder *
 
-Die Abteilung Verfassungs- und Verwaltungsrecht besteht aus einem vollamtlichen Präsidium und 6 Richterinnen und Richtern.
+§ 2*
+Kantonsgericht
+1
+Die Abteilung Verfassungs- und Verwaltungsrecht besteht aus 1 vollamtlichen
+Präsidium und 6 Richterinnen und Richtern.
 2
 Die Abteilung Zivilrecht besteht aus 2 Präsidien mit einem Gesamtpensum
-von 130 Prozent und insgesamt 3 Richterinnen und Richtern. *
+von 130% und insgesamt 2 Richterinnen und Richtern. *
 2bis
 Die Abteilung Strafrecht besteht aus 2 Präsidien mit einem Gesamtpensum
-von 170 Prozent und insgesamt 6 Richterinnen und Richtern. *
+von 170% und insgesamt 6 Richterinnen und Richtern. *
 3
 Die Abteilung Sozialversicherungsrecht besteht aus 2 Präsidien mit einem
-Gesamtpensum von 130 Prozent und 6 Richterinnen und Richtern. *
+Gesamtpensum von 130% und 6 Richterinnen und Richtern. *
 4
-Aus der Mitte der Abteilungspräsidien wird ein Kantonsgerichtspräsidium mit
-einem zusätzlichen Pensum von 40% bestellt. *
+Aus der Mitte der Abteilungspräsidien wird 1 Kantonsgerichtspräsidium mit einem zusätzlichen Pensum von 30% bestellt. *
 5
 ... *
 6
@@ -84,14 +83,13 @@ Präsidien die geschäftsführenden Aufgaben innerhalb der Abteilung wahrnimmt. 
 § 3*
 Zivilkreisgerichte
 1
-Das Zivilkreisgericht Basel-Landschaft Ost mit Sitz in Sissach verfügt über 4
-Präsidien mit einem Gesamtpensum von 280 Prozent, aufgeteilt in 3 Pensen
-von je 80 Prozent und ein Pensum von 40 Prozent, sowie über 8 Richterinnen
-und Richter.
+Das Zivilkreisgericht Basel-Landschaft Ost mit Sitz in Sissach verfügt über
+4 Präsidien mit einem Gesamtpensum von 280%, aufgeteilt in 3 Pensen von je
+80% und 1 Pensum von 40%, sowie über 8 Richterinnen und Richter.
 2
 Das Zivilkreisgericht Basel-Landschaft West mit Sitz in Arlesheim verfügt über
-5 Präsidien mit einem Gesamtpensum von 470 Prozent, aufgeteilt in 4 Pensen
-von je 100 Prozent und ein Pensum von 70 Prozent, sowie über 12 Richterinnen und Richter.
+5 Präsidien mit einem Gesamtpensum von 470%, aufgeteilt in 4 Pensen von je
+100% und 1 Pensum von 70%, sowie über 12 Richterinnen und Richter.
 3
 ... *
 § 4*
@@ -112,9 +110,8 @@ Das Strafgericht ergänzt sich aus den Richterinnen und Richtern des Jugendgeric
 § 6a *
 Jugendgericht
 1
-Das Jugendgericht besteht aus einer Gerichtskammer mit einem Präsidium
-und 4 Richterinnen und Richtern.
-
+Das Jugendgericht besteht aus 1 Gerichtskammer mit 1 Präsidium und
+4 Richterinnen und Richtern.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0216
@@ -122,22 +119,24 @@ GS 34.0216
 170.1
 
 3
-2
 
 Das Präsidium des Jugendgerichts wird den Strafgerichtspräsidien übertragen; diese Funktion wird als zur Aufgabe gehörend bezeichnet.
+2
+
 § 7
 Steuer- und Enteignungsgericht
 1
 Die Abteilung Steuergericht des Steuer- und Enteignungsgerichts besteht aus
-einer Gerichtskammer mit einem teilamtlichen Präsidium von 50 Prozent eines
-Vollamtes und 8 Richterinnen und Richtern. *
+1 Gerichtskammer mit 1 teilamtlichen Präsidium von 50% eines Vollamtes und
+8 Richterinnen und Richtern. *
 2
-Die Abteilung Enteignungsgericht des Steuer- und Enteignungsgerichts besteht aus einer Gerichtskammer mit einem teilamtlichen Präsidium von 50 Prozent eines Vollamtes und 4 Richterinnen und Richtern.
+Die Abteilung Enteignungsgericht des Steuer- und Enteignungsgerichts besteht aus 1 teilamtlichen Präsidium mit einem Pensum von 50% und 4 Richterinnen und Richtern. *
 § 7a *
 Pensenänderung
 1
 Sind in einer Abteilung des Kantonsgerichts oder in einem andern Gericht
-mehrere Präsidien tätig, ohne dass das Gesamtpensum eine vollamtliche Tätigkeit aller Präsidien verlangt, so können die Präsidien ihr Pensum in gegenseitigem Einvernehmen und im Rahmen des Gesamtpensums verändern, wobei das Pensum mindestens 30 Prozent betragen muss. Eine Pensenverschiebung von mehr als 30 Prozent bedarf der Zustimmung des Landrates.
+mehrere Präsidien tätig, ohne dass das Gesamtpensum eine vollamtliche Tätigkeit aller Präsidien verlangt, so können die Präsidien ihr Pensum in gegenseitigem Einvernehmen und im Rahmen des Gesamtpensums verändern, wobei das Pensum mindestens 30% betragen muss. Eine Pensenverschiebung
+von mehr als 30% bedarf der Zustimmung des Landrates.
 2
 Das Kantonsgericht informiert den Landrat und den Regierungsrat über die
 Änderung.
@@ -153,13 +152,13 @@ der Gerichtsmitglieder wird aufgehoben.
 Übergangsregelung im Hinblick auf die Schweizerische Strafprozessordnung2)
 1
 Das Verfahrensgericht in Strafsachen besteht bis zu seiner Auflösung (§ 157
-der Kantonsverfassung3)) aus einer Gerichtskammer mit einem teilamtlichen
-Präsidium mit einem Pensum von höchstens 20 Prozent eines Vollamts und 4
-Richterinnen und Richtern.
+der Kantonsverfassung3)) aus 1 Gerichtskammer mit 1 teilamtlichen Präsidium
+mit einem Pensum von höchstens 20% eines Vollamts und 4 Richterinnen und
+Richtern.
 § 9
 Inkrafttreten
 1
-Der Regierungsrat beschliesst das Inkrafttreten4).
+Der Regierungsrat beschliesst das Inkrafttreten. 4)
 1)
 2)
 3)
@@ -253,7 +252,7 @@ GS 37.102
 
 01.01.2011
 
-§ 1 Abs. 3 bis
+§ 1 Abs. 3bis
 
 eingefügt
 
@@ -339,6 +338,76 @@ totalrevidiert
 
 GS 38.42
 
+21.06.2012
+
+01.01.2013
+
+§ 1 Abs. 1
+
+geändert
+
+GS 37.1054a
+
+21.06.2012
+
+01.01.2013
+
+§ 1 Abs. 6
+
+eingefügt
+
+GS 37.1054a
+
+21.06.2012
+
+01.01.2013
+
+Titel 2
+
+geändert
+
+GS 37.1054a
+
+21.06.2012
+
+01.01.2013
+
+§ 2 Abs. 5
+
+geändert
+
+GS 37.1054a
+
+21.06.2012
+
+01.01.2013
+
+§ 2 Abs. 6
+
+geändert
+
+GS 37.1054a
+
+21.06.2012
+
+01.01.2013
+
+§ 7 Abs. 1
+
+geändert
+
+GS 37.1054a
+
+21.06.2012
+
+01.01.2013
+
+§ 7 Abs. 2
+
+geändert
+
+GS 37.1054a
+
 17.10.2013
 
 01.04.2014
@@ -419,6 +488,46 @@ eingefügt
 
 GS 38.267
 
+04.09.2014
+
+01.01.2015
+
+§ 2 Abs. 4
+
+geändert
+
+GS 2014.090
+
+04.09.2014
+
+01.01.2015
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2014.090
+
+11.12.2014
+
+01.01.2015
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2014.116
+
+11.12.2014
+
+01.01.2015
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2014.116
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0216
@@ -468,6 +577,16 @@ geändert
 
 GS 37.102
 
+§ 1 Abs. 1
+
+21.06.2012
+
+01.01.2013
+
+geändert
+
+GS 37.1054a
+
 § 1 Abs. 3
 
 23.09.2010
@@ -478,7 +597,7 @@ geändert
 
 GS 37.261
 
-§ 1 Abs. 3 bis
+§ 1 Abs. 3bis
 
 12.03.2009
 
@@ -487,6 +606,26 @@ GS 37.261
 eingefügt
 
 GS 37.102
+
+§ 1 Abs. 6
+
+21.06.2012
+
+01.01.2013
+
+eingefügt
+
+GS 37.1054a
+
+Titel 2
+
+21.06.2012
+
+01.01.2013
+
+geändert
+
+GS 37.1054a
 
 §2
 
@@ -507,6 +646,16 @@ GS 36.654
 geändert
 
 GS 38.267
+
+§ 2 Abs. 2
+
+11.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.116
 
 § 2 Abs. 2bis
 
@@ -538,6 +687,26 @@ geändert
 
 GS 36.654
 
+§ 2 Abs. 4
+
+04.09.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.090
+
+§ 2 Abs. 5
+
+21.06.2012
+
+01.01.2013
+
+geändert
+
+GS 37.1054a
+
 § 2 Abs. 5
 
 17.10.2013
@@ -547,6 +716,16 @@ GS 36.654
 aufgehoben
 
 GS 38.267
+
+§ 2 Abs. 6
+
+21.06.2012
+
+01.01.2013
+
+geändert
+
+GS 37.1054a
 
 § 2 Abs. 6
 
@@ -640,6 +819,16 @@ GS 38.267
 
 § 7 Abs. 1
 
+21.06.2012
+
+01.01.2013
+
+geändert
+
+GS 37.1054a
+
+§ 7 Abs. 1
+
 17.10.2013
 
 01.04.2014
@@ -647,6 +836,16 @@ GS 38.267
 geändert
 
 GS 38.267
+
+§ 7 Abs. 2
+
+21.06.2012
+
+01.01.2013
+
+geändert
+
+GS 37.1054a
 
 § 7a
 
@@ -667,6 +866,26 @@ GS 38.267
 eingefügt
 
 GS 37.102
+
+Anhang 1
+
+04.09.2014
+
+01.01.2015
+
+Inhalt geändert
+
+GS 2014.090
+
+Anhang 1
+
+11.12.2014
+
+01.01.2015
+
+Inhalt geändert
+
+GS 2014.116
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -703,11 +922,37 @@ In Kraft seit
 
 Bemerkungen
 
+11.12.2014
+
+2014.116
+
+01.01.2015
+
+LRV 2014-372
+
+04.09.2014
+
+2014.090
+
+01.01.2015
+
+LRV 2010-295
+
 17.10.2013
 
 38.267
 
 01.04.2014
+
+LRV 2013-120
+
+21.06.2012
+
+37.1054a
+
+01.01.2013
+
+LRV 2012-014
 
 22.03.2012
 
