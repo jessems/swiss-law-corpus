@@ -1,19 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "631.131"
-title: "Verordnung über den Bezug der Steuerforderungen für das Jahr 2014"
+title: "Verordnung FIND über den Bezug der Steuerforderungen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/27277/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/27278/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "pdf"
 ---
 
 631.131
-Verordnung
-vom 21. November 2013
+Verordnung FIND
+vom 7. November 2014
 
-über den Bezug der Steuerforderungen für das Jahr 2014
+über den Bezug der Steuerforderungen
+
 Die Finanzdirektion
 gestützt auf die Artikel 201 ff. des Gesetzes vom 6. Juni 2000 über die
 direkten Kantonssteuern (DStG);
@@ -31,58 +32,57 @@ Ausgleichszinsen fest für periodische und nicht periodische Steuern, für die
 Quellensteuer sowie für die Bussen. Zudem erlässt sie die Bedingungen,
 unter denen auf die Berechnung eines Zinses aus Billigkeitsgründen oder
 zur Vermeidung unnötiger Umtriebe verzichtet wird.
-Demzufolge sind diese Zinssätze und Bedingungen für das Kalenderjahr
-2014 festzusetzen.
 
 verordnet:
 Art. 1
-
 Verzugszins
-
 Der Zinssatz des Verzugszinses beträgt 3,0 %.
 Art. 2
+
 Vergütungszins auf den Akontozahlungen
-1 Der Zinssatz des Vergütungszinses, der für die im Voraus bezahlten
+
+1
+
+Der Zinssatz des Vergütungszinses, der für die im Voraus bezahlten
 Akontozahlungen gutgeschrieben wird, beträgt 0,2 %.
 2 Für die Akontozahlungen werden die Zinssätze ab den Daten der mittleren
 Verfalltage angewandt.
+3 Fällt der mittlere Verfalltag der Akontozahlungen auf ein Datum nach
+dem Kalenderjahr, für das die Zinssätze festgelegt wurden, so wird der
 1
 
-Bezug der Steuerforderungen für das Jahr 2014 – V
+Bezug der Steuerforderungen – V
 
 631.131
 
-3 Fällt der mittlere Verfalltag der Akontozahlungen auf ein Datum nach
-
-dem Kalenderjahr, für das die Zinssätze festgelegt wurden, so wird der
-voraussichtliche Vergütungszins, der der steuerpflichtigen Person bei
-Bezahlung des Gesamtbetrages der Akontozahlungen in einer einzigen
+voraussichtliche Vergütungszins, welcher der steuerpflichtigen Person bei
+Bezahlung des Gesamtbetrags der Akontozahlungen in einer einzigen
 Überweisung angeboten wird, mit einem provisorischen Satz berechnet.
 Die Berichtigung erfolgt bei der Schlussabrechnung.
 Art. 3
-
 Vergütungszins für zu viel bezahlte Beträge
-
 Der Zinssatz des Vergütungszinses, der für zu viel bezahlte Beträge
 gutgeschrieben wird, beträgt 3,0 %.
 Art. 4
-
 Ausgleichszins
-
 Der Zinssatz des Ausgleichszinses beträgt 1,5 %.
 Art. 5
+
 Zeitliche Begrenzung
+
 1 Wenn der mittlere Verfalltag für die Entrichtung der Akontozahlungen
+
 höchstens sieben Tage vom mittleren Verfalltag der Fakturierung der
 Akontozahlungen abweicht, wird kein Zins berechnet.
 2 Auf der Schlussabrechnung und den nicht periodischen Steuern wird kein
 Verzugszins berechnet, wenn die Zahlung höchstens sieben Tage nach dem
 für die Entrichtung festgesetzten Datum erfolgt.
-3 Der voraussichtliche Vergütungszins, der der steuerpflichtigen Person bei
-Bezahlung des Gesamtbetrages der Akontozahlungen in einer einzigen
-Überweisung angeboten wird, wird auf den mittleren Verfalltag der
-Fakturierung der Akontozahlungen verbucht, wenn die Überweisung sieben
-Tage vor oder nach der Zahlungsfrist der ersten Akontozahlung erfolgt.
+3 Der voraussichtliche Vergütungszins, welcher der steuerpflichtigen
+Person bei Bezahlung des Gesamtbetrags der Akontozahlungen in einer
+einzigen Überweisung angeboten wird, wird auf den mittleren Verfalltag
+der Fakturierung der Akontozahlungen verbucht, wenn die Überweisung
+sieben Tage vor oder nach der Zahlungsfrist der ersten Akontozahlung
+erfolgt.
 Art. 6
 
 Betragsmässige Begrenzung
@@ -100,23 +100,21 @@ Fakturierung der Akontozahlungen verbucht.
 3 Mit Ausnahme der Vergütungszinsen, die in Anwendung von Absatz 2
 verbucht wurden, werden alle Zinsen auf den Steuern des Steuerjahres
 zusammengezogen. Übersteigt der kumulierte Betrag den Wert von 10
-
+Franken, so werden diese Zinsen auf das Eröffnungsdatum der Abrechnung
+verbucht.
 2
 
-Bezug der Steuerforderungen für das Jahr 2014 – V
+Bezug der Steuerforderungen – V
 
 631.131
 
-Franken, so werden diese Zinsen auf das Eröffnungsdatum der Abrechnung
-verbucht.
 4 Beträgt nach Anrechnung eines möglichen Verzugs-, Vergütungs- oder
+
 Ausgleichszinses der Saldo zugunsten des Kantons oder der
 steuerpflichtigen Person nicht mehr als 10 Franken, so erfolgt weder ein
 Bezug noch eine Rückerstattung dieses Betrags.
 Art. 7
-
 Schlussbestimmung
-
-Diese Verordnung gilt für das Kalenderjahr 2014.
+Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 
 3
