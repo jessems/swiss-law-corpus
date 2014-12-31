@@ -1,0 +1,325 @@
+---
+jurisdiction: "TG"
+number: "412.212"
+title: "Verordnung des Regierungsrates über die berufliche Grundbildung"
+lang: "de"
+version: "2015-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.212/versions/1118/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/17970"
+format: "lexwork"
+---
+
+412.212
+
+Verordnung des Regierungsrates über die berufliche Grundbildung
+
+(BbG)
+
+vom 25.11.2014 (Stand 01.01.2015)
+
+# 1. Unterricht an den Berufsfachschulen
+
+###### § 1 Zulassung zum Unterricht
+
+<sup>1</sup> Zum Pflichtunterricht, zu Freikursen und zu Stützkursen wird zugelassen, wer:
+
+- 1. aufgrund eines gültigen Lehrvertrages einen Beruf mit anerkanntem Abschluss erlernt;
+- 2. von einem anderen Kanton einer kantonalen Berufsfachschule zugewiesen wird;
+- 3. sich auf die Wiederholung eines Abschlusses vorbereitet;
+- 4. sich mit Bewilligung des Amtes auf einen Abschluss nach Artikel 32 der Verordnung des Bundesrates über die Berufsbildung[^1] vorbereitet.
+
+<sup>2</sup> Frei- und Stützkurse können an der Stammschule oder an einer anderen kantonalen Berufsfachschule besucht werden.
+
+###### § 2 Schulortszuteilung
+
+<sup>1</sup> Das Departement für Erziehung und Kultur (Departement) teilt die Ausbildungsberufe und Ausbildungsorte den Berufsfachschulen zu.
+
+<sup>2</sup> Das Amt für Berufsbildung und Berufsberatung (Amt) trifft interkantonale Absprachen über die Schulorte für Berufe, für die im Kanton keine Fachklassen geführt werden.
+
+<sup>3</sup> Es entscheidet über die Zuteilung an ausserkantonale Schulen.
+
+###### § 3 Schuljahr und Ferien
+
+<sup>1</sup> Das Schuljahr beginnt am 1. August, das zweite Semester am 1. Februar.
+
+<sup>2</sup> Das Departement legt in Anlehnung an die Regelung für die Volksschule die Ferientermine fest. Für spezielle Berufe und Bildungsangebote können Ausnahmeregelungen vorgenommen werden.
+
+###### § 4 Unterrichtsdauer
+
+<sup>1</sup> Eine Unterrichtslektion dauert 45 Minuten.
+
+###### § 5 Stundenpläne; Lehrmittel
+
+<sup>1</sup> Die Stundenpläne berücksichtigen die Vorgaben von Bund und Kanton.
+
+<sup>2</sup> Bei Bildungsgängen mit mehreren Parallelklassen bestimmt der Rektor oder die Rektorin die eingesetzten Lehrmittel.
+
+<sup>3</sup> Für jeden Beruf und jedes Unterrichtsfach erstellt die Berufsfachschule einen internen Lehrplan.
+
+###### § 6 Fremdsprachenaufenthalte
+
+<sup>1</sup> Die Berufsfachschulen haben das Recht, Fremdsprachenaufenthalte im Rahmen des ordentlichen Unterrichts durchzuführen.
+
+<sup>2</sup> Fremdsprachenaufenthalte werden von der Berufsfachschule begleitet und betreut.
+
+<sup>3</sup> Die Kosten für den Schulunterricht im Sprachgebiet gehen zu Lasten der Berufsfachschule. Reise und Unterkunft bezahlen die Lernenden.
+
+###### § 7 Exkursionen
+
+<sup>1</sup> Wenn Berufsfachschulen zu Unterrichtszwecken Exkursionen organisieren, sind die Lernenden zur Teilnahme verpflichtet.
+
+<sup>2</sup> Eine Nichtteilnahme an Exkursionen wird gleich behandelt wie Absenzen im Pflichtunterricht.
+
+###### § 8 Zeugnis
+
+<sup>1</sup> Am Ende des Semesters wird ein Zeugnis abgegeben.
+
+<sup>2</sup> Darin werden eingetragen:
+
+- 1. Noten für die Leistungen in den Fächern nach Bildungsplan;
+- 2. Noten für die Leistungen der Freikurse;
+- 3. Unentschuldigte und entschuldigte Absenzen in Lektionen.
+
+<sup>3</sup> Das Zeugnis ist von den Lernenden, bei Unmündigen von der gesetzlichen Vertretung, sowie von den für die Ausbildung verantwortlichen Personen zu unterschreiben.
+
+###### § 9 Absenzen
+
+<sup>1</sup> Als Entschuldigungsgründe für Absenzen werden nur triftige Gründe anerkannt, insbesondere:
+
+- 1. Erfüllung gesetzlicher Pflichten;
+- 2. Krankheit und Unfall, welche den Schulbesuch ausschliessen;
+- 3. Notfallarbeiten im Ausbildungsbetrieb, wenn das übrige Personal ebenfalls dafür eingesetzt wird;
+- 4. Betriebsferien bis maximal zwei Wochen;
+- 5. ausserschulische Jugendarbeit im Rahmen von Artikel 329e OR[^2].
+
+###### § 10 Disziplinarmassnahmen
+
+<sup>1</sup> Lehrpersonen können Lernende, welche den Unterricht oder den Schulbetrieb stören, Anordnungen nicht Folge leisten, sich nicht an die Schulordnung halten oder unentschuldigt dem Unterricht fern bleiben, disziplinarisch bestrafen, insbesondere mit mündlichem Verweis, zusätzlichen Aufgaben, Wegweisen aus Lektionen oder aus schulischen Veranstaltungen sowie Geldbussen bis 20 Franken.
+
+<sup>2</sup> Der Rektor oder die Rektorin kann folgende Disziplinarmassnahmen verhängen:
+
+- 1. schriftlicher Verweis unter Mitteilung an die Lehrvertragsparteien;
+- 2. zusätzliche Aufgaben;
+- 3. Ausschluss von Freifächern, Exkursionen oder Schulanlässen;
+- 4. Geldbussen bis 200 Franken;
+- 5. letzte Warnung (Ultimatum);
+- 6. Antrag beim Amt auf Auflösung des Ausbildungsverhältnisses;
+- 7. endgültige Wegweisung von der Schule nach erfolgter Auflösung des Ausbildungsverhältnisses.
+
+<sup>3</sup> Disziplinarmassnahmen können miteinander verbunden werden.
+
+<sup>4</sup> Der Antrag auf Auflösung des Ausbildungsverhältnisses und die endgültige Wegweisung setzen ein Ultimatum voraus, ausser wenn die Beschulung nicht mehr zumutbar oder möglich ist oder eine letzte Warnung zwecklos ist.
+
+# 2. Berufspraktische Ausbildung
+
+###### § 11 Bildungsbewilligung
+
+<sup>1</sup> Das Amt prüft und überwacht die betrieblichen und personellen Voraussetzungen für die Ausbildung und entscheidet über Erteilung und Widerruf der Bildungsbewilligung.
+
+<sup>2</sup> Für jeden Lehrberuf wird eine separate Bildungsbewilligung erteilt.
+
+<sup>3</sup> Bietet ein neu gegründeter Betrieb einen Lehrberuf an, wird die Bildungsbewilligung in der Regel nach zwei Jahren erteilt.
+
+###### § 12 Ausbildungsort
+
+<sup>1</sup> Als Ausbildungsort gilt in der Regel der Ort, an dem die betrieblich organisierte Grundbildung vorwiegend stattfindet. Er wird im Lehrvertrag festgelegt.
+
+<sup>2</sup> Findet die Ausbildung vorwiegend ausserhalb des Ausbildungsorts statt, so gilt das Geschäftsdomizil des Ausbildungsbetriebs als Ausbildungsort. Filialbetriebe begründen einen selbständigen Ausbildungsort.
+
+<sup>3</sup> Der Ausbildungsbetrieb hat der Lehraufsicht den Zutritt zu den Arbeits- und Unterkunftsräumen zu gestatten. Er hat die zur Beurteilung der Ausbildung notwendigen Auskünfte zu erteilen und deren Richtigkeit nachzuweisen.
+
+###### § 13 Qualitätssicherung und -förderung
+
+<sup>1</sup> Zur Sicherung und Förderung der Ausbildungsqualität werden den Ausbildungsbetrieben geeignete Instrumente zugänglich gemacht.
+
+<sup>2</sup> Der Einsatz solcher Instrumente und die Kontrolle des Einsatzes können namentlich in Betrieben angeordnet werden,
+
+- 1. die erstmalig ausbilden;
+- 2. deren betriebliche und personelle Verhältnisse wesentlich geändert haben;
+- 3. in denen Mängel in der Ausbildung festgestellt worden sind.
+
+<sup>3</sup> Unter den gleichen Voraussetzungen können Zwischenprüfungen angeordnet werden.
+
+<sup>4</sup> Die Kosten für die Massnahmen trägt in der Regel der Antragsteller oder die Antragstellerin.
+
+<sup>5</sup> Das Amt kann Weiterbildungskurse für Berufsbildner und -bildnerinnen obligatorisch erklären.
+
+###### § 14 Unterstützung Lehrbetriebe
+
+<sup>1</sup> Betriebe, die erstmalig Ausbildungen anbieten, werden bei der Organisation der Ausbildung und in Qualitätsfragen durch Beratung unterstützt.
+
+###### § 15 Überbetriebliche Kurse
+
+<sup>1</sup> Die Organisationen der Arbeitswelt bieten überbetriebliche Kurse an. Bestehen für Berufe keine Organisationen der Arbeitswelt oder andere Organe, welche überbetriebliche Kurse organisieren, veranlasst das Amt in Zusammenarbeit mit den betreffenden Ausbildungsbetrieben die Durchführung von überbetrieblichen Kursen oder gleichwertigen Angeboten.
+
+<sup>2</sup> Nichtmitglieder dürfen für überbetriebliche Kurse höher belastet werden als Mitglieder. Die Mehrbelastung darf höchstens dem allgemeinen Mitgliederbeitrag entsprechen. Bei Streitigkeiten entscheidet das Amt.
+
+<sup>3</sup> Die Anbieter überbetrieblicher Kurse bestimmen eine Kurskommission, die für die Qualität der Kurse zuständig ist.
+
+###### § 16 Zielerreichung
+
+<sup>1</sup> Lernende sind verpflichtet, alles zu tun, um ihr Bildungsziel zu erreichen. Sie haben die Anweisungen der Bildungsverantwortlichen zu befolgen und die ihnen übertragenen Arbeiten gewissenhaft auszuführen.
+
+###### § 17 Unterstützung Lernender
+
+<sup>1</sup> Bei Gefährdung des Bildungserfolgs sorgt die Lehraufsicht für die Koordination der individuellen Massnahmen wie Beratung, Vermittlung von Fachstellen oder fachkundige individuelle Begleitung.
+
+# 3. Qualifikationsverfahren
+
+###### § 18 Prüfungskommissionen
+
+<sup>1</sup> Das Departement setzt Prüfungskommissionen ein, welchen folgende Aufgaben obliegen:
+
+- 1. in Zusammenarbeit mit dem Amt Durchführung der Abschlussprüfungen;
+- 2. Festlegen der Prüfungstermine in Absprache mit den Chefexperten und -expertinnen sowie den Schulleitungen der betroffenen Schulen;
+- 3. Einsetzen von Experten und Expertinnen unter angemessener Berücksichtigung der Arbeitgeber- und Arbeitnehmerseite;
+- 4. Eröffnung der Prüfungsergebnisse;
+- 5. Bearbeitung von Einsprachen;
+- 6. Berichterstattung.
+
+<sup>2</sup> Die Prüfungskommissionen geben sich eine Geschäftsordnung, die vom Departement zu genehmigen ist.
+
+###### § 19 Leiter Qualifikationsverfahren Grundbildung
+
+<sup>1</sup> Das Amt setzt einen Leiter oder eine Leiterin Qualifikationsverfahren Grundbildung ein.
+
+<sup>2</sup> Er oder sie ist gegenüber den Prüfungskommissionen weisungsbefugt und übernimmt die Koordination des Prüfungswesens.
+
+###### § 20 Chefexperten und -expertinnen
+
+<sup>1</sup> Das Departement ernennt auf Vorschlag der zuständigen Organisation der Arbeitswelt und der Prüfungskommissionen die Chefexperten und -expertinnen.
+
+###### § 21 Prüfungsexperten und -expertinnen
+
+<sup>1</sup> Als Prüfungsexperten oder -expertinnen sind erfahrene, gelernte Berufsleute mit Erfahrung als Berufsbildner oder -bildnerin einzusetzen, die einen Basiskurs für Prüfungsexperten und -expertinnen besucht oder sich zum Besuch eines solchen verpflichtet haben.
+
+<sup>2</sup> In den von den Berufsfachschulen unterrichteten Prüfungsfächern sind in erster Linie Lehrpersonen für die Prüfungsabnahme einzusetzen. Der Einsatz der Lehrpersonen durch den Chefexperten oder die Chefexpertin ist der Schulleitung rechtzeitig bekannt zu geben.
+
+###### § 22 Expertenkurse
+
+<sup>1</sup> Prüfungsexperten und -expertinnen sind verpflichtet, Aus- und Weiterbildungskurse zu besuchen. Die Prüfungskommissionen können Kurse obligatorisch erklären.
+
+<sup>2</sup> Fehlen Aus- oder Weiterbildungskurse des Bundes für Prüfungsexperten und -expertinnen, kann die jeweilige Prüfungskommission die zuständige Organisation der Arbeitswelt dazu anhalten, solche durchzuführen. Das Kursprogramm bedarf der Genehmigung durch die Prüfungskommission und des Amtes.
+
+<sup>3</sup> Das Amt legt die Kursentschädigungen fest.
+
+###### § 23 Prüfungsaufgebot
+
+<sup>1</sup> Das Aufgebot zur Prüfung erfolgt schriftlich und spätestens 30 Tage im Voraus. Der Ausbildungsbetrieb ist zu orientieren.
+
+###### § 24 Anmeldung und Zulassung zur Abschlussprüfung
+
+<sup>1</sup> Das Amt regelt das Anmeldeverfahren und entscheidet über die Zulassung zur Prüfung.
+
+<sup>2</sup> Im Rahmen der Bundesvorschriften bestimmt es, in welchen Fächern jemand von der Prüfung befreit ist oder wo besondere Nachteilsausgleiche gewährt werden.
+
+###### § 25 Verhinderung
+
+<sup>1</sup> Wer aus wichtigen Gründen nicht zu einer Prüfung antreten oder diese nicht zu Ende führen kann, hat die zuständige Prüfungsleitung umgehend zu informieren und den Grund der Verhinderung zu belegen.
+
+###### § 26 Zutritt zu den Prüfungen
+
+<sup>1</sup> Ausser den Mitgliedern der zuständigen Prüfungskommission haben nur Vertreter oder Vertreterinnen von Bund und Kanton Zutritt zu den Prüfungen.
+
+###### § 27 Prüfungsmaterial und Raumkosten
+
+<sup>1</sup> Der Ausbildungsbetrieb stellt das erforderliche Arbeitsmaterial unentgeltlich zur Verfügung und beteiligt sich anteilmässig an den Kosten für die erforderlichen Räume.
+
+###### § 28 Prüfungsresultate
+
+<sup>1</sup> Die Prüfungskommission meldet unmittelbar nach Abschluss des Qualifikationsverfahrens dem Leiter oder der Leiterin Qualifikationsverfahren die Prüfungsresultate.
+
+<sup>2</sup> Sie eröffnet den Parteien des Lehrvertrages nach abgelegter Teilprüfung das Ergebnis mittels Entscheid.
+
+###### § 29 Prüfungsordnung
+
+<sup>1</sup> Die Prüfungskommission erlässt eine Prüfungsordnung gemäss Leitfaden der Eidgenössischen Hochschule für Berufsbildung.
+
+###### § 30 Unerlaubte Hilfsmittel
+
+<sup>1</sup> Wer unerlaubte Hilfsmittel an einer Prüfung verwendet oder sich anderweitig unerlaubte Vorteile verschafft, wird bei dieser Prüfung mit der Note 1 bewertet. In besonders leichten Fällen kann die Prüfung mit einem Notenabzug bewertet werden. Vorbehalten bleibt die Ergreifung von disziplinarischen Massnahmen.
+
+###### § 31 Einsicht in die Prüfungsunterlagen
+
+<sup>1</sup> Die Prüfungskandidaten und -kandidatinnen sowie die Ausbildungsverantwortlichen der Ausbildungsbetriebe können nach Eröffnung der Prüfungsnoten Einsicht in die Prüfungsunterlagen nehmen.
+
+###### § 32 Teilprüfungen
+
+<sup>1</sup> Für Teilprüfungen und deren Repetition im Sinne des Bundesgesetzes gelten die Bestimmungen über das Qualifikationsverfahren sinngemäss.
+
+<sup>2</sup> Bei Ausbildungsgängen mit verkürzter Ausbildungsdauer bestimmt das Amt den Zeitpunkt der Teilprüfung.
+
+<sup>3</sup> Die Vorschriften über das Qualifikationsverfahren gelten sinngemäss.
+
+###### § 33 Ausweis und Auszeichnung
+
+<sup>1</sup> Das Eidgenössische Fähigkeitszeugnis und das Eidgenössische Berufsattest werden vom Amt, der Notenausweis von der jeweiligen Prüfungskommission ausgestellt.
+
+<sup>2</sup> Eine vorherige Mitteilung der Noten an die Prüfungskandidaten und -kandidatinnen oder die Ausbildungsbetriebe ist ausgeschlossen
+
+<sup>3</sup> Wer das Qualifikationsverfahren mit vorzüglichen Leistungen besteht, erhält eine besondere Auszeichnung durch das Departement.
+
+###### § 34 Unterstützung bei der Validierung
+
+<sup>1</sup> Das Amt bietet die Möglichkeit der Validierung von Kenntnissen und Fähigkeiten an, die ausserhalb formaler Ausbildungsgänge erworben wurden. Es entscheidet über die Gleichwertigkeit.
+
+<sup>2</sup> Die Validierung erfolgt in der Regel gestützt auf ein persönliches Dossier.
+
+<sup>3</sup> Das Amt kann für die Validierung Unterstützung anbieten und zur Beurteilung private Stellen beiziehen.
+
+# 4. Finanzielles
+
+###### § 35 Grundsatz
+
+<sup>1</sup> Für die Finanzierung der beruflichen Grundbildung bei Personen mit Lehrvertrag ist der Ausbildungsort massgebend (Lernortsprinzip).
+
+###### § 36 Kurse für Berufsbildner und -bildnerinnen
+
+<sup>1</sup> Das Amt legt den kantonalen Beitrag für obligatorische Kurse von Berufsbildnern und -bildnerinnen fest.
+
+###### § 37 Schulkosten kantonaler Schulen
+
+<sup>1</sup> Der Kanton trägt die Kosten der eigenen Berufsfachschulen.
+
+<sup>2</sup> Für den Besuch von Lehrwerkstätten werden Gebühren erhoben.
+
+<sup>3</sup> Die Lernenden tragen die Kosten für Prüfungen, zu denen sie nicht oder nicht zeitig erscheinen, sowie für ihre persönlichen Belange, insbesondere für das Schulmaterial, die Lehrmittel, den Schulweg sowie für Exkursionen, Studienwochen und Sprachzertifikate.
+
+###### § 38 Beiträge an die Kosten überbetrieblicher Kurse
+
+<sup>1</sup> Der Kanton leistet Beiträge an die Durchführung überbetrieblicher Kurse. Diese umfassen den Beitrag gemäss den geltenden interkantonalen Grundsätzen der Schweizerischen Berufsbildungsämter-Konferenz (SBBK).
+
+<sup>2</sup> Auf Antrag leistet der Kanton bei ausgewiesenem Infrastrukturbedarf, bei generell hohen Infrastrukturkosten oder sonstigen ausgewiesenen besonderen Bedürfnissen oder Leistungen zusätzliche Beiträge bis höchstens 100 % der von der SBBK vorgesehenen Teilnehmertagpauschalen.
+
+<sup>3</sup> Das Departement erlässt die notwendigen Richtlinien.
+
+<sup>4</sup> Das Amt schliesst Leistungsvereinbarungen mit den Anbietern ab.
+
+###### § 39 Ausbildungen mit ausserkantonalem Bezug
+
+<sup>1</sup> Der Kanton zahlt die Kosten für die bewilligten oder angeordneten Besuche ausserkantonaler Schulen und Angebote nach Massgabe interkantonaler Vereinbarungen. Vorbehalten bleibt die Kostenpflicht der Lernenden gemäss Gebührenordnung des Standortkantons oder der betreffenden Schule.
+
+<sup>2</sup> Besuchen Personen mit einem ausserkantonalen Ausbildungsort öffentliche Angebote im Kanton Thurgau, legt das Departement das Schulgeld fest. Die Kostenregelung in interkantonalen Vereinbarungen bleibt vorbehalten.
+
+<sup>3</sup> Beim Besuch ausserkantonaler überbetrieblicher Kurse werden Beiträge gemäss interkantonalen Vereinbarungen bezahlt, in Kantonen, mit denen keine Vereinbarung besteht, höchstens aber der Beitragssatz des Standortkantons. Nicht übernommen werden Leistungsansprüche aus kantonalen Berufsbildungsfonds.
+
+###### § 40 Kosten der Validierung
+
+<sup>1</sup> Das Departement legt die Gebühren für die Validierung fest.
+
+<sup>2</sup> In Ausnahmefällen kann auf die Gebührenerhebung verzichtet werden.
+
+<sup>3</sup> Wird für die Validierung, insbesondere für die Dossiererstellung und das Coaching, eine private Stelle beigezogen, zahlt der Interessent oder die Interessentin diese Leistung selbst.
+
+*Diese Verordnung tritt auf den 1. Januar 2015 in Kraft.*
+
+48/2014
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 25.11.2014 | 01.01.2015 | Erstfassung | 48/2014 |
+
+[^1]: SR 412.101
+[^2]: SR 220
