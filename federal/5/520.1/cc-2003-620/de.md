@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Bundesgesetz vom 4. Oktober 2002 über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG)"
 short: "BZG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20120101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 520.1
 
 (Bevölkerungs- und Zivilschutzgesetz, BZG)
-vom 4. Oktober 2002 (Stand am 1. Januar 2012)
+vom 4. Oktober 2002 (Stand am 1. Januar 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 61 der Bundesverfassung1,
@@ -139,11 +139,11 @@ bewaffnete Konflikte.
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
 
-520.1
-
-Bundesgesetz
+Bevölkerungs- und Zivilschutzgesetz
 
 Art. 6
+
+520.1
 
 Aufgaben der Kantone
 
@@ -275,6 +275,10 @@ d.
 
 die Mitglieder der eidgenössischen Gerichte;
 
+e.
+
+die Mitglieder der kantonalen Exekutiven;
+
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
@@ -282,13 +286,7 @@ Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
 
-520.1
-
-Bundesgesetz
-
-e.
-
-die Mitglieder der kantonalen Exekutiven;
+Bevölkerungs- und Zivilschutzgesetz
 
 f.
 
@@ -299,6 +297,8 @@ g.
 die Mitglieder der kommunalen Exekutiven.
 
 Art. 13
+
+520.1
 
 Dauer
 
@@ -424,7 +424,7 @@ Art. 22
 Sold, Verpflegung, Transport und Unterkunft
 
 1 Schutzdienstleistende haben Anspruch auf Sold und unentgeltliche Verpflegung.
-
+2 Sie haben ausserdem Anspruch auf:
 8
 9
 10
@@ -447,11 +447,9 @@ Aufgehoben durch Ziff. I des BG vom 17. Juni 2011, mit Wirkung seit 1. Jan. 2012
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
 
+Bevölkerungs- und Zivilschutzgesetz
+
 520.1
-
-Bundesgesetz
-
-2 Sie haben ausserdem Anspruch auf:
 
 a.
 
@@ -554,7 +552,16 @@ Aufgebot für Einsätze zugunsten der Gemeinschaft
 
 Schutzdienstpflichtigen können für Einsätze zugunsten der Gemeinschaft
 aufgeboten werden:
+a.
 
+vom Bundesrat für Einsätze auf nationaler Ebene;
+
+b.
+
+von den Kantonen für Einsätze auf kantonaler, regionaler oder kommunaler
+Ebene.
+
+2 Die gesamte Einsatzdauer beträgt höchstens 21 Tage pro Jahr.
 18
 19
 20
@@ -567,15 +574,6 @@ aufgeboten werden:
 27
 
 8
-
-a.
-
-vom Bundesrat für Einsätze auf nationaler Ebene;
-
-b.
-
-von den Kantonen für Einsätze auf kantonaler, regionaler oder kommunaler
-Ebene.
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
@@ -598,11 +596,10 @@ Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
 
+Bevölkerungs- und Zivilschutzgesetz
+
 520.1
 
-Bundesgesetz
-
-2 Die gesamte Einsatzdauer beträgt höchstens 21 Tage pro Jahr.
 3 Das Aufgebot ist den Schutzdienstpflichtigen mindestens 42 Tage vor Einsatz-
 
 beginn zuzustellen.
@@ -723,11 +720,11 @@ Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
 
-520.1
-
-Bundesgesetz
+Bevölkerungs- und Zivilschutzgesetz
 
 Art. 37
+
+520.1
 
 Dienst in der Zivilschutzverwaltung
 
@@ -875,9 +872,9 @@ Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
 
-520.1
+Bevölkerungs- und Zivilschutzgesetz
 
-Bundesgesetz
+520.1
 
 Art. 4440
 
@@ -909,7 +906,10 @@ genügende Anzahl ausgerüsteter öffentlicher Schutzräume vorhanden ist.
 
 oder den Besitzer unbeweglicher und beweglicher Kulturgüter von nationaler Bedeutung verpflichten, bauliche Massnahmen zu deren Schutz zu treffen oder zu
 dulden.
-Art. 4742
+5 Der Bundesrat bestimmt die Mindestanforderungen an bauliche Massnahmen zum
+
+Schutz von Kulturgütern sowie an Kulturgüterschutzräume.42
+Art. 4743
 
 Steuerung, Ersatzbeiträge
 
@@ -920,19 +920,19 @@ den Schutzraumbau.
 
 Finanzierung der öffentlichen Schutzräume der Gemeinden und zur Erneuerung
 privater Schutzräume. Die verbleibenden Ersatzbeiträge können für weitere Zivilschutzmassnahmen verwendet werden.
-3 Die Ersatzbeiträge gehen an die Kantone.
-4 Der Bundesrat legt die Rahmenbedingungen fest für die Steuerung des Schutz-
-
-raumbaus und für die Höhe der Ersatzbeiträge und regelt deren Verwendung.
-
 40
 41
 42
+
+43
 
 Aufgehoben durch Ziff. I des BG vom 17. Juni 2011, mit Wirkung seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
+Eingefügt durch Art. 23 des BG vom 20. Juni 2014 über den Schutz der Kulturgüter bei
+bewaffneten Konflikten, bei Katastrophen und in Notlagen, in Kraft seit 1. Jan. 2015
+(AS 2014 3545; BBl 2013 8987).
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
 
@@ -942,6 +942,10 @@ Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 
 Bevölkerungs- und Zivilschutz
 
+3 Die Ersatzbeiträge gehen an die Kantone.
+4 Der Bundesrat legt die Rahmenbedingungen fest für die Steuerung des Schutz-
+
+raumbaus und für die Höhe der Ersatzbeiträge und regelt deren Verwendung.
 Art. 48
 
 Baubewilligungen
@@ -952,12 +956,12 @@ Schutzraumbaupflicht entschieden haben.
 2 Um die ordnungsgemässe Ausführung der Schutzräume zu gewährleisten, können
 
 die Kantone vom Bauherrn Sicherheitsleistungen verlangen.
-Art. 48a43
+Art. 48a44
 
 Unterhalt
 
 Der Unterhalt der Schutzräume obliegt der Eigentümerin oder dem Eigentümer.
-Art. 4944
+Art. 4945
 
 Aufhebung
 
@@ -994,18 +998,14 @@ Bund
 
 Der Bund regelt zur Erreichung einer ausgewogenen Bereitschaft die Erstellung, die
 Ausrüstung, den Unterhalt, die Erneuerung und die Umnutzung der Schutzanlagen.
-Art. 5245
+Art. 5246
 
 Kantone
 
 1 Die Kantone legen den Bedarf an Schutzanlagen fest.
-2 Sie sorgen für die Erstellung, die Ausrüstung, den Unterhalt und die Erneuerung
-
-der Kommandoposten, der Bereitstellungsanlagen und der geschützten Sanitätsstellen.
-3 Der Bundesrat legt die Rahmenbedingungen für die Bedarfsplanung fest.
-43
 44
 45
+46
 
 14
 
@@ -1016,11 +1016,16 @@ Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
 
+Bevölkerungs- und Zivilschutzgesetz
+
 520.1
 
-Bundesgesetz
+2 Sie sorgen für die Erstellung, die Ausrüstung, den Unterhalt und die Erneuerung
 
-Art. 5346
+der Kommandoposten, der Bereitstellungsanlagen und der geschützten Sanitätsstellen.
+3 Der Bundesrat legt die Rahmenbedingungen für die Bedarfsplanung fest.
+
+Art. 5347
 
 Spitalträgerschaften
 
@@ -1030,12 +1035,12 @@ und die Erneuerung der geschützten Spitäler.
 2 Der Bundesrat legt die Rahmenbedingungen für die Bedarfsplanung sowie die
 
 technischen Anforderungen fest.
-Art. 5447
+Art. 5448
 Art. 55
 
 Aufhebung
 
-1 Schutzanlagen dürfen nur mit Genehmigung des BABS48 aufgehoben werden.
+1 Schutzanlagen dürfen nur mit Genehmigung des BABS49 aufgehoben werden.
 2 Werden Schutzanlagen aufgehoben, welche den Mindestanforderungen entspre-
 
 chen (Art. 56), so sind die Bundesbeiträge zurückzuerstatten.
@@ -1044,7 +1049,7 @@ chen (Art. 56), so sind die Bundesbeiträge zurückzuerstatten.
 aufgehoben, so sind keine Bundesbeiträge zurückzuerstatten.
 4 Werden geschützte Sanitätsstellen oder geschützte Spitäler aufgehoben, so ist die
 
-vorgegebene Mindestzahl Patientenplätze zu gewährleisten.49
+vorgegebene Mindestzahl Patientenplätze zu gewährleisten.50
 
 3. Abschnitt: Gemeinsame Bestimmungen
 Art. 56
@@ -1059,18 +1064,11 @@ Betriebsbereitschaft
 Die Eigentümer und Eigentümerinnen sowie die Besitzer und Besitzerinnen haben
 dafür zu sorgen, dass die Schutzbauten auf Anordnung des Bundes betriebsbereit
 gemacht werden können.
-Art. 58
 
-Ersatzvornahme
-
-Führen die Eigentümer und Eigentümerinnen sowie die Besitzer und Besitzerinnen
-von Schutzbauten die vorgeschriebenen Massnahmen nicht durch, so sind diese auf
-ihre Kosten von der zuständigen Behörde des Bundes oder des Kantons anzuordnen.
-
-46
 47
 48
 49
+50
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
@@ -1084,8 +1082,15 @@ Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 15
 
 520.1
+Art. 58
 
 Bevölkerungs- und Zivilschutz
+
+Ersatzvornahme
+
+Führen die Eigentümer und Eigentümerinnen sowie die Besitzer und Besitzerinnen
+von Schutzbauten die vorgeschriebenen Massnahmen nicht durch, so sind diese auf
+ihre Kosten von der zuständigen Behörde des Bundes oder des Kantons anzuordnen.
 
 6. Kapitel: Internationales Schutzzeichen und Ausweis des
 Zivilschutzes
@@ -1112,7 +1117,7 @@ Schutzdienstpflichtigen erhalten den Ausweis für das Personal des Zivilschutzes
 4 Die
 
 Gestaltung des Schutzzeichens und des Ausweises richtet sich nach dem
-Zusatzprotokoll vom 8. Juni 197750 zu den Genfer Abkommen vom 12. August
+Zusatzprotokoll vom 8. Juni 197751 zu den Genfer Abkommen vom 12. August
 1949 über den Schutz der Opfer internationaler bewaffneter Konflikte (Protokoll I).
 
 7. Kapitel: Haftung für Schäden
@@ -1133,26 +1138,26 @@ pflichtige keine Ansprüche geltend machen.
 4 Bei gemeinsamen Übungen des Zivilschutzes mit den Partnerorganisationen und
 
 der Armee richtet sich die Haftung nach den Bestimmungen dieses Kapitels.
+
+51
+
+16
+
+SR 0.518.521
+
+Bevölkerungs- und Zivilschutzgesetz
+
+520.1
+
 5 Beim Einsatz des Zivilschutzes im Falle bewaffneter Konflikte sind die Bestim-
 
 mungen dieses Kapitels über die Haftung für Schäden nicht anwendbar.
 6 Bei Tatbeständen, die unter andere Haftpflichtbestimmungen fallen, gehen diese
 
 dem vorliegenden Gesetz vor.
-
-50
-
-16
-
-SR 0.518.521
-
-520.1
-
-Bundesgesetz
-
 Art. 61
 
-Rückgriff und Schadloshaltung51
+Rückgriff und Schadloshaltung52
 
 1 Haben Bund, Kantone und Gemeinden Schadenersatz geleistet, so steht ihnen der
 
@@ -1163,7 +1168,7 @@ Schaden vorsätzlich oder grobfahrlässig verursacht haben.
 naler Ebene ersucht, muss Bund, Kantone und Gemeinden im Schadensfall für
 Leistungen an Dritte schadlos halten und hat gegenüber diesen Gemeinwesen keine
 Schadenersatzansprüche für ihr oder ihm direkt zugefügte Schäden. Vorbehalten
-bleiben Ansprüche aus grobfahrlässiger oder vorsätzlicher Schadenszufügung.52
+bleiben Ansprüche aus grobfahrlässiger oder vorsätzlicher Schadenszufügung.53
 Art. 62
 
 Haftung für Schädigungen gegenüber Bund, Kantonen
@@ -1185,24 +1190,15 @@ Bemessung der Entschädigung
 
 1 Bei der Festsetzung der Entschädigung gelten die Artikel 42, 43 Absatz 1, 44
 
-Absatz 1, 45–47, 49, 50 Absatz 1 und 51–53 des Obligationenrechts53 (OR) sinngemäss.
+Absatz 1, 45–47, 49, 50 Absatz 1 und 51–53 des Obligationenrechts54 (OR) sinngemäss.
 2 Bei der Haftung des Lehrpersonals oder von Schutzdienstpflichtigen werden aus-
 
 serdem ihr Verhalten im Dienst, ihre finanziellen Verhältnisse und die Art des
 Dienstes angemessen berücksichtigt.
-Art. 64
 
-Beschädigung oder Verlust von persönlichem Eigentum
-
-1 Das Lehrpersonal sowie die Schutzdienstpflichtigen müssen für Verlust und Be-
-
-schädigung ihres Eigentums selbst aufkommen. Bund, Kantone und Gemeinden
-richten ihnen eine angemessene Entschädigung aus, wenn der Schaden durch einen
-dienstlichen Unfall oder unmittelbar durch die Ausführung eines Befehls verursacht
-wurde.
-51
 52
 53
+54
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
@@ -1216,6 +1212,16 @@ SR 220
 
 Bevölkerungs- und Zivilschutz
 
+Art. 64
+
+Beschädigung oder Verlust von persönlichem Eigentum
+
+1 Das Lehrpersonal sowie die Schutzdienstpflichtigen müssen für Verlust und Be-
+
+schädigung ihres Eigentums selbst aufkommen. Bund, Kantone und Gemeinden
+richten ihnen eine angemessene Entschädigung aus, wenn der Schaden durch einen
+dienstlichen Unfall oder unmittelbar durch die Ausführung eines Befehls verursacht
+wurde.
 2 Bei Selbstverschulden kann die Entschädigung angemessen herabgesetzt werden.
 
 Dabei wird auch berücksichtigt, ob die Verwendung des privaten Gegenstandes
@@ -1242,11 +1248,11 @@ Handlung hergeleitet, für die das Strafrecht eine längere Verjährung vorsieht
 diese.
 4 Für
 
-die Unterbrechung und Geltendmachung der Verjährung gelten die Artikel 135–142 des OR54 sinngemäss. Als Klage gilt auch die schriftliche Geltendmachung des Schadenersatzanspruchs bei Bund, Kantonen und Gemeinden.
+die Unterbrechung und Geltendmachung der Verjährung gelten die Artikel 135–142 des OR55 sinngemäss. Als Klage gilt auch die schriftliche Geltendmachung des Schadenersatzanspruchs bei Bund, Kantonen und Gemeinden.
 
 8. Kapitel: Beschwerderecht und Verfahren
-1. Abschnitt: Nicht vermögensrechtliche Ansprüche55
-Art. 6656
+1. Abschnitt: Nicht vermögensrechtliche Ansprüche56
+Art. 6657
 
 Beurteilung der Schutzdiensttauglichkeit
 
@@ -1258,15 +1264,23 @@ der Schutzdiensttauglichkeit kann bei einer anderen medizinischen Untersuchungsk
 
 2 Beschwerdeberechtigt sind:
 
-54
+a.
 55
 56
+57
 
 18
 
-a.
-
 die beurteilte Person oder deren gesetzliche Vertretung;
+SR 220
+Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6015; BBl 2009 5917).
+Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6015; BBl 2009 5917).
+
+Bevölkerungs- und Zivilschutzgesetz
+
+520.1
 
 b.
 
@@ -1277,40 +1291,30 @@ c.
 die medizinische Leitung der psychiatrischen Kliniken und Spitäler, der Anstalten für Epilepsiekranke, der Heilanstalten für Alkoholkranke sowie der
 Drogentherapiestationen;
 
-SR 220
-Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6015; BBl 2009 5917).
-Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6015; BBl 2009 5917).
-
-520.1
-
-Bundesgesetz
-
 d.
 
 die Ärztinnen und Ärzte des militärärztlichen Dienstes.
 
 3 Das Beschwerdeverfahren richtet sich nach den Bestimmungen des Bundesgeset-
 
-zes vom 20. Dezember 196857 über das Verwaltungsverfahren.
-Art. 66a58
+zes vom 20. Dezember 196858 über das Verwaltungsverfahren.
+Art. 66a59
 
 Zuteilung einer Funktion
 
 Wer mit der Zuteilung einer Funktion im Zivilschutz nicht einverstanden ist, kann
 beim Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und
 Sport (VBS) Beschwerde führen.
-Art. 66b59
+Art. 66b60
 
 Beschwerderecht des VBS
 
 Das VBS kann gegen letztinstanzliche kantonale Verfügungen beim Bundesverwaltungsgericht Beschwerde führen. Die letztinstanzlich verfügenden kantonalen Behörden stellen dem VBS auf Verlangen ihre Verfügungen sofort und unentgeltlich zu.
 
-2. Abschnitt: Vermögensrechtliche Ansprüche60
+2. Abschnitt: Vermögensrechtliche Ansprüche61
 Art. 67
 
-Zuständigkeiten und Beschwerde61
+Zuständigkeiten und Beschwerde62
 
 1 Die Kantone bezeichnen die Behörden, die auf Stufe Kanton und Gemeinde über
 Schadenersatzansprüche und Rückgriffsforderungen für Schäden entscheiden, die
@@ -1320,18 +1324,12 @@ Deren Entscheide können an des BABS weitergezogen werden.
 
 für Schäden, die während Schutzdienstleistungen entstanden sind, welche der Bund
 organisiert oder durchgeführt hat.
-3 Über Ansprüche vermögensrechtlicher Natur des Bundes oder gegen den Bund, die
 
-sich auf das Zivilschutzrecht stützen, jedoch nicht die Schadenhaftung betreffen,
-entscheidet das BABS.
-4 …62
-
-57
 58
-
 59
 
 60
+
 61
 62
 
@@ -1346,8 +1344,6 @@ Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan.
 (AS 2010 6015; BBl 2009 5917).
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
-Aufgehoben durch Anhang Ziff. 47 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 19
 
@@ -1355,7 +1351,13 @@ mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Bevölkerungs- und Zivilschutz
 
-Art. 67a63
+3 Über Ansprüche vermögensrechtlicher Natur des Bundes oder gegen den Bund, die
+
+sich auf das Zivilschutzrecht stützen, jedoch nicht die Schadenhaftung betreffen,
+entscheidet das BABS.
+4 …63
+
+Art. 67a64
 
 Einsprache
 
@@ -1368,7 +1370,7 @@ Artikel 71 Absatz 3 ab, so begründet es dies.
 erhoben werden.
 
 9. Kapitel: Strafbestimmungen
-Art. 6864
+Art. 6865
 
 Widerhandlungen gegen das Gesetz
 
@@ -1393,6 +1395,12 @@ Massnahmen zu verweigern.
 2 Mit Busse wird bestraft, wer in den Fällen nach Absatz 1 fahrlässig handelt.
 3 Mit Busse wird bestraft, wer vorsätzlich:
 
+63
+64
+65
+
+20
+
 a.
 
 als schutzdienstpflichtige Person sich weigert, die im Zivilschutz übertragene Aufgabe und Funktion zu übernehmen;
@@ -1411,6 +1419,17 @@ d.
 das internationale Schutzzeichen des Zivilschutzes oder den Ausweis für das
 Personal des Zivilschutzes missbräuchlich verwendet.
 
+Aufgehoben durch Anhang Ziff. 47 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+Bevölkerungs- und Zivilschutzgesetz
+
+520.1
+
 4 Mit Busse bis 5000 Franken wird bestraft, wer in den Fällen nach Absatz 3 fahrläs-
 
 sig handelt.
@@ -1421,21 +1440,7 @@ sie kann die betreffende Person verwarnen.
 6 Die Strafverfolgung und zivilrechtliche Forderungen nach anderen Gesetzen blei-
 
 ben vorbehalten.
-63
-64
-
-20
-
-Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5891; BBl 2010 6055).
-Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5891; BBl 2010 6055).
-
-520.1
-
-Bundesgesetz
-
-Art. 6965
+Art. 6966
 
 Widerhandlungen gegen Ausführungserlasse
 
@@ -1456,12 +1461,15 @@ Strafverfolgung
 1 Verfolgung und Beurteilung der in diesem Gesetz mit Strafe bedrohten Handlun-
 
 gen obliegen den Kantonen.
-2 …66
+2 …67
 
 4. Titel: Gemeinsame Bestimmungen
 1. Kapitel: Finanzierung
 Art. 71
 1 Der Bund trägt die Kosten für:
+
+66
+67
 
 a.
 
@@ -1486,6 +1494,16 @@ die eigenen Aufwendungen für die Forschung und Entwicklung;
 f.
 
 die Massnahmen gemäss Artikel 43;
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Aufgehoben durch Ziff. I des BG vom 17. Juni 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+21
+
+520.1
+
+Bevölkerungs- und Zivilschutz
 
 g.
 
@@ -1499,27 +1517,11 @@ Einsätze im Falle bewaffneter Konflikte.
 
 erung, die Umnutzung sowie, bei einer Aufhebung, den notwendigen Rückbau der
 technischen Schutzbausysteme von Schutzanlagen. Fällt aufgrund der Aufhebung
-einer geschützten Sanitätsstelle oder eines geschützten Spitals die Anzahl Patienten-
-
-65
-66
-
-Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5891; BBl 2010 6055).
-Aufgehoben durch Ziff. I des BG vom 17. Juni 2011, mit Wirkung seit 1. Jan. 2012
-(AS 2011 5891; BBl 2010 6055).
-
-21
-
-520.1
-
-Bevölkerungs- und Zivilschutz
-
-plätze unter die vorgegebene Mindestzahl, so übernimmt der Bund diese Kosten
-nicht.67
+einer geschützten Sanitätsstelle oder eines geschützten Spitals die Anzahl Patientenplätze unter die vorgegebene Mindestzahl, so übernimmt der Bund diese Kosten
+nicht.68
 2bis Er trägt die anerkannten Mehrkosten für die Erstellung und die Erneuerung von
 Kulturgüterschutzräumen für die kantonalen Archive und die Sammlungen von
-nationaler Bedeutung sowie die Kosten für die Ausrüstung der Kulturgüterschutzräume der kantonalen Archive.68
+nationaler Bedeutung sowie die Kosten für die Ausrüstung der Kulturgüterschutzräume der kantonalen Archive.69
 3 Er leistet einen jährlichen Pauschalbeitrag zur Sicherstellung der Betriebsbereitschaft der Schutzanlagen für den Fall bewaffneter Konflikte.
 4 Er kann Tätigkeiten öffentlicher oder privater Organisationen im Bereich des Zivil-
 
@@ -1540,25 +1542,22 @@ c.
 Kosten für den ordentlichen Unterhalt der Schutzanlagen.
 
 2. Kapitel: Bearbeitung von Personendaten
-Art. 7269
+Art. 7270
 
 Bearbeitung von Daten
 
 1 Das BABS bearbeitet zur Erfüllung seiner Aufgaben nach diesem Gesetz Per-
 
-sonendaten von Schutzdienstpflichtigen im Zentralen Zivilschutz-Informationssystem.70 Sie kann dabei folgende besonders schützenswerten Personendaten und
+sonendaten von Schutzdienstpflichtigen im Zentralen Zivilschutz-Informationssystem.71 Es kann dabei folgende besonders schützenswerten Personendaten und
 Persönlichkeitsprofile bearbeiten:
 a. Daten über die Gesundheit;
 b. Persönlichkeitsprofile:
 1. für Entscheide über die Zuteilung der Grundfunktion,
 2. zur Abklärung des Kaderpotenzials.
-1bis Es bearbeitet die Personendaten von Kursteilnehmenden zur Durchführung der
-Ausbildungen im Veranstaltungsadministratorsystem. Es kann dabei folgende besonders schützenswerten Personendaten und Persönlichkeitsprofile bearbeiten:
-
-67
 68
 69
 70
+71
 
 22
 
@@ -1571,9 +1570,12 @@ Informationssysteme, in Kraft seit 1. Jan. 2010 (AS 2009 6617; BBl 2008 3213).
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
 
+Bevölkerungs- und Zivilschutzgesetz
+
 520.1
 
-Bundesgesetz
+1bis Es bearbeitet die Personendaten von Kursteilnehmenden zur Durchführung der
+Ausbildungen im Veranstaltungsadministratorsystem. Es kann dabei folgende besonders schützenswerten Personendaten und Persönlichkeitsprofile bearbeiten:
 
 a.
 
@@ -1581,7 +1583,7 @@ Daten über die Gesundheit;
 
 b.
 
-Persönlichkeitsprofile zur Beurteilung des Kader- oder Spezialistenpotenzials.71
+Persönlichkeitsprofile zur Beurteilung des Kader- oder Spezialistenpotenzials.72
 
 2 Die Kantone dürfen die Daten von Schutzdienstpflichtigen bearbeiten, soweit dies
 
@@ -1589,13 +1591,13 @@ zur Erfüllung ihrer Aufgaben nach diesem Gesetz notwendig ist. Insbesondere
 dürfen sie die für die Beurteilung der Dienstfähigkeit notwendigen sanitätsdienstlichen Daten der Schutzdienstpflichtigen bearbeiten.
 3 Die Daten nach Absatz 2 sind spätestens ein Jahr nach der Entlassung aus der
 
-Schutzdienstpflicht zu vernichten.72
+Schutzdienstpflicht zu vernichten.73
 4 Das BABS hat durch ein Abrufverfahren Zugriff auf die Daten der Schutzdienst-
 
 pflichtigen im Personalinformationssystem der Armee.
 5 Das BABS und die Kantone sind berechtigt, die AHV-Versichertennummer für die
 
-Kontrollführung systematisch zu verwenden.73
+Kontrollführung systematisch zu verwenden.74
 Art. 73
 
 Bekanntgabe von Daten
@@ -1606,26 +1608,25 @@ kontrollführenden Stellen der Kantone geben dem BABS die Daten über
 Schutzdienstpflichtige weiter, soweit sie zur Erfüllung von Aufgaben nach diesem
 Gesetz benötigt werden.
 
-2 Sie geben zudem die Daten der Militärversicherung74 weiter, welche diese für die
+2 Sie geben zudem die Daten der Militärversicherung75 weiter, welche diese für die
 
-Erledigung ihrer Aufgaben nach dem MVG75 benötigt.
+Erledigung ihrer Aufgaben nach dem MVG76 benötigt.
 2bis Das BABS kann den für die Ausbildung zuständigen Stellen der Kantone die
-
 Beurteilungen des Kader- oder Spezialistenpotenzials der an Ausbildungen des
-Bundes teilnehmenden Personen zur Verfügung stellen.76
+Bundes teilnehmenden Personen zur Verfügung stellen.77
 3 Es kann den zuständigen Stellen des Bundes und den für den Zivilschutz zuständi-
 
 gen Stellen der Kantone die Daten des Zentralen Zivilschutz-Informationssystems
-bekannt geben oder durch ein Abrufverfahren zugänglich machen.77
+bekannt geben oder durch ein Abrufverfahren zugänglich machen.78
 
-71
 72
 73
 74
-
 75
+
 76
 77
+78
 
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
@@ -1648,7 +1649,7 @@ Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 
 Bevölkerungs- und Zivilschutz
 
-3. Kapitel:78 Gewerbliche Leistungen
+3. Kapitel:79 Gewerbliche Leistungen
 Art. 73a
 1 Das BABS kann Dritten gewerbliche Leistungen erbringen, wenn diese Leistun-
 
@@ -1672,7 +1673,7 @@ Departement für Verteidigung, Bevölkerungsschutz und Sport kann für bestimmte
 Leistungen Ausnahmen vorsehen, wenn dadurch die Privatwirtschaft in keiner
 Weise konkurrenziert wird.
 
-4. Kapitel:79 Schlussbestimmungen
+4. Kapitel:80 Schlussbestimmungen
 Art. 74
 
 Aufsicht
@@ -1692,20 +1693,20 @@ Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
 
-78
 79
 80
 81
+82
 
 24
 
 1.
 
-Bundesgesetz vom 17. Juni 199480 über den Zivilschutz;
+Bundesgesetz vom 17. Juni 199481 über den Zivilschutz;
 
 2.
 
-Bundesgesetz vom 4. Oktober 196381 über bauliche Massnahmen im Zivilschutz.
+Bundesgesetz vom 4. Oktober 196382 über bauliche Massnahmen im Zivilschutz.
 
 Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit
 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
@@ -1713,20 +1714,20 @@ Ursprünglich 3. Kap.
 [AS 1994 2626, 1995 1227 Anhang Ziff. 9, 1996 1445 Anhang Ziff. 14]
 [AS 1964 487, 1978 50 Ziff. II, 1980 1786, 1985 1649 Ziff. II, 1994 2667]
 
-520.1
-
-Bundesgesetz
+Bevölkerungs- und Zivilschutzgesetz
 
 Art. 77
+
+520.1
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200482
+Datum des Inkrafttretens: 1. Januar 200483
 
-82
+83
 
 BRB vom 30. Okt. 2003
 
