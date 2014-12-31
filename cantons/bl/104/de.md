@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "104"
 title: "Gesetz über die Gewaltentrennung"
 lang: "de"
-version: "2003-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/104/versions/1015/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/104/versions/1080/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3684"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Gewaltentrennung
 
-Vom 23.06.1999 (Stand 01.07.2003)
+Vom 23.06.1999 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -27,7 +27,7 @@ beschliesst:[^2]
 
 ###### § 2 Selbständige kantonale Betriebe
 
-<sup>1</sup> Die Mitglieder des Bankrates und der Direktion der Basellandschaftlichen Kantonalbank, der Verwaltungskommission und der Direktion der Basellandschaftlichen Gebäudeversicherung, der Verwaltungskommission und der Geschäftsführung der Basellandschaftlichen Pensionskasse sowie der Aufsichtskommission und der Geschäftsleitung der Sozialversicherungsanstalt Basel-Landschaft, der Geschäftsleitung der BLT Baselland Transport AG, der Fachhochschuldirektion sowie der Direktion des Universitäts-Kinderspitals beider Basel können dem Landrat nicht angehören.
+<sup>1</sup> Die Mitglieder des Bankrates und der Direktion der Basellandschaftlichen Kantonalbank, der Verwaltungskommission und der Direktion der Basellandschaftlichen Gebäudeversicherung, des Verwaltungsrates und der Geschäftsleitung der Basellandschaftlichen Pensionskasse sowie der Aufsichtskommission und der Geschäftsleitung der Sozialversicherungsanstalt Basel-Landschaft, der Geschäftsleitung der BLT Baselland Transport AG, der Fachhochschuldirektion sowie der Direktion des Universitäts-Kinderspitals beider Basel können dem Landrat nicht angehören. \*
 
 ###### § 3 Kantonale Verwaltung
 
@@ -64,19 +64,23 @@ GS 33.0823
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/579)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/720)
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 23.06.1999 | 01.07.2003 | Erlass | Erstfassung | GS 33.0823 |
+| 16.05.2013 | 01.01.2015 | § 2 Abs. 1 | geändert | GS 38.0273 |
+| 16.05.2013 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 38.0273 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 23.06.1999 | 01.07.2003 | Erstfassung | GS 33.0823 |
+| § 2 Abs. 1 | 16.05.2013 | 01.01.2015 | geändert | GS 38.0273 |
+| Anhang 1 | 16.05.2013 | 01.01.2015 | Name und Inhalt geändert | GS 38.0273 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 26. September 1999 angenommen.
