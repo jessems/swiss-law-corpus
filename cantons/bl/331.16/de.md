@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.16"
 title: "Verordnung zur Quellensteuer"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/331.16/versions/981/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/331.16/versions/982/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2744"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Quellensteuer
 
-Vom 06.09.1994 (Stand 01.01.2014)
+Vom 06.09.1994 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -155,7 +155,7 @@ Die Tarife B, C, M und N gelten auch für eingetragene Partnerschaften. Die Kirc
 
 ###### § 14 \* Bezugsprovision
 
-<sup>1</sup> Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung bei der Steuererhebung eine Entschädigung von 3% des abgezogenen Steuerbetrages.
+<sup>1</sup> Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung bei der Steuererhebung eine Entschädigung von 2% des abgezogenen Steuerbetrages. \*
 
 ###### § 14a \* Meldepflicht der Arbeitgeber
 
@@ -223,6 +223,7 @@ GS 31.699
 | 17.12.2013 | 01.01.2014 | § 6 Abs. 2 | geändert | GS 38.341 |
 | 17.12.2013 | 01.01.2014 | § 11 Abs. 1 | geändert | GS 38.341 |
 | 17.12.2013 | 01.01.2014 | § 14a | totalrevidiert | GS 38.341 |
+| 19.08.2014 | 01.01.2015 | § 14 Abs. 1 | geändert | GS 2014.085 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -247,6 +248,7 @@ GS 31.699
 | § 11 Abs. 1 | 17.12.2013 | 01.01.2014 | geändert | GS 38.341 |
 | § 12 Abs. 1 | 21.10.2008 | 01.01.2009 | geändert | GS 36.790 |
 | § 14 | 29.11.2011 | 01.01.2012 | totalrevidiert | GS 37.719 |
+| § 14 Abs. 1 | 19.08.2014 | 01.01.2015 | geändert | GS 2014.085 |
 | § 14a | 17.12.2013 | 01.01.2014 | totalrevidiert | GS 38.341 |
 | § 16 | 21.10.2008 | 01.01.2009 | totalrevidiert | GS 36.790 |
 | § 17 | 21.10.2008 | 01.01.2009 | totalrevidiert | GS 36.790 |
