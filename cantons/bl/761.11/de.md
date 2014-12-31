@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "761.11"
 title: "Verordnung über den Feuerschutz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/15269/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/15271/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3605"
 format: "pdf"
 ---
@@ -15,10 +15,11 @@ format: "pdf"
 
 Verordnung
 über den Feuerschutz
-Vom 9. Dezember 1997 (Stand 1. Januar 2014)
+Vom 9. Dezember 1997 (Stand 1. Januar 2015)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf das Gesetz
-vom 12. Januar 19811) über den Feuerschutz (FeuG), beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf das Gesetz vom 12. Januar 19811) über den Feuerschutz (FeuG),
+beschliesst:
 
 1 Allgemeines
 § 1
@@ -50,11 +51,8 @@ g.
 Es ist nicht gestattet, Bodenwichse, Schuhwichse, Paraffin oder ähnliche
 leicht entzündliche Stoffe direkt auf offenem Feuer oder Kochstellen zu
 erwärmen. Hiezu ist das Wasserbad zu benützen.
-h.
-Warme Asche und Rauchzeugabfall dürfen nur in nichtbrennbaren und
-geschlossenen Behältern auf nichtbrennbarer Unterlage aufbewahrt werden.
 
-1) GS 27.704, SGS 761
+1) SGS 761, GS 27.704
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -64,8 +62,10 @@ GS 32.1038
 
 761.11
 
-i.
+h.
 
+Warme Asche und Rauchzeugabfall dürfen nur in nichtbrennbaren und
+geschlossenen Behältern auf nichtbrennbarer Unterlage aufbewahrt werden.
 Mit leicht entzündlichen Flüssigkeiten getränkte Putzlappen und Putzfäden sind in nichtbrennbaren und geschlossenen Behältern auf nichtbrennbarer Unterlage zu versorgen.
 Feuerwerk darf nur so abgebrannt werden, dass für Personen und Sachen keine Gefährdung entsteht.
 Feuerzeuge, Streichhölzer, Feuerwerkskörper und dergleichen dürfen nur
@@ -76,6 +76,8 @@ Gras- oder Waldbrandgefahr sind das Rauchen und das Feuern verboten.
 Elektrische Sicherheitseinrichtungen, wie Sicherungen, Leitungs-schutzschalter und dergleichen, dürfen nicht überbrückt werden.
 Elektrische Energieverbraucher aller Art, wie Wärmeapparate, Motoren,
 Leuchten, Radio- und Fernsehgeräte, dürfen nicht so aufgestellt oder eingebaut werden, dass für brennbare Gebäudeteile oder andere Gegenstände eine unmittelbare Entzündungsgefahr besteht.
+
+i.
 
 k.
 l.
@@ -90,13 +92,13 @@ Verbindliche technische Vorschriften
 1
 Die Brandschutz-Vorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF) werden verbindlich erklärt (§ 6 FeuG).
 2
-Sie bestehen aus
-a.
-der Brandschutznorm VKF, Ausgabe 2003;
+Sie bestehen aus: *
+a. * der Brandschutznorm VKF, Ausgabe 2015;
 b.
 den Brandschutzrichtlinien;
+*
 c.
-den Prüfbestimmungen.
+den Prüfvorschriften.
 § 2a
 Weitere verbindliche technische Vorschriften
 1
@@ -112,7 +114,6 @@ die jeweils geltende technische Norm des Schweizerischen Elektrotechnischen Vere
 2
 Jede Verbindlicherklärung von technischen Vorschriften sowie spätere Ergänzungen und Änderungen sind im Amtsblatt des Kantons Basel-Landschaft zu
 veröffentlichen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1038
@@ -195,14 +196,16 @@ Rohbaukontrollen
 Wärmetechnische Anlagen aller Art sind der BGV, bzw. deren Organe, rechtzeitig im Rohbau zur Kontrolle zu melden.
 Änderungen von wärmetechnischen Anlagen sind der BGV, bzw. deren Organe, vor der Inbetriebnahme zu melden.
 2
-Meldepflichtig sind in erster Linie die Eigentümerinnen bzw. Eigentümer und
-in zweiter Linie die Benützenden oder die Erstellenden der Anlagen.
+Meldepflichtig sind in 1. Linie die Eigentümerinnen bzw. Eigentümer und in
+2. Linie die Benützenden oder die Erstellenden der Anlagen.
 3
-Den Organen der BGV ist zum Zweck der Kontrolle jederzeit Zutritt zu gewähren und wahrheitsgetreu Auskunft zu erteilen.
+Den Organen der BGV ist zum Zweck der Kontrolle jederzeit Zutritt zu
+gewähren und wahrheitsgetreu Auskunft zu erteilen.
 4
 Die Kosten dieser Kontrolle gehen in der Regel zulasten der BGV. Werden
 wegen mangelhafter Ausführung zusätzliche Kontrollgänge nötig, so ist die
-BGV berechtigt, die anfallenden Kosten von den Eigentümerinnen bzw. Eigentümern zu erheben.
+BGV berechtigt, die anfallenden Kosten von den Eigentümerinnen bzw.
+Eigentümern zu erheben.
 5
 Ist eine umfassende Kontrolle wegen des Baufortschritts nicht mehr möglich
 oder zeigen sich Abweichungen gegenüber den einschlägigen Vorschriften, so
@@ -269,7 +272,7 @@ In besonderen Fällen können die BGV oder die Gemeinden Kontrollen in kürzeren
 § 10
 Durchführung der Kontrolle
 1
-Die Feuerschau ist soweit möglich im Beisein der Gebäudeeigentümerinnen
+Die Feuerschau ist, soweit möglich, im Beisein der Gebäudeeigentümerinnen
 bzw. Gebäudeeigentümer oder der Benützenden durchzuführen.
 2
 Den Kontrollorganen ist der zur Erfüllung ihrer Aufgaben erforderliche Zutritt
@@ -464,6 +467,36 @@ aufgehoben
 
 GS 38.248
 
+10.03.2015
+
+01.01.2015
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2015.014
+
+10.03.2015
+
+01.01.2015
+
+§ 2 Abs. 2, lit. a.
+
+geändert
+
+GS 2015.014
+
+10.03.2015
+
+01.01.2015
+
+§ 2 Abs. 2, lit. c.
+
+geändert
+
+GS 2015.014
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1038
@@ -502,6 +535,36 @@ GS 32.1038
 totalrevidiert
 
 GS 35.385
+
+§ 2 Abs. 2
+
+10.03.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.014
+
+§ 2 Abs. 2, lit. a.
+
+10.03.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.014
+
+§ 2 Abs. 2, lit. c.
+
+10.03.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.014
 
 § 2a Abs. 1
 
