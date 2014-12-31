@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "942.100"
 title: "Legge sugli esercizi alberghieri e sulla ristorazione"
 lang: "it"
-version: "2014-06-13"
-source: "https://www.lexfind.ch/tolv/122574/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/122577/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22103"
 format: "pdf"
 ---
@@ -423,10 +423,11 @@ Art. 56
 Gli operatori attivi nella conduzione di agriturismo sono tenuti ad acquisire il diploma
 cantonale di esercente entro 5 anni dall’entrata in vigore della presente legge.
 e) tasse di promozione
+5
 Art. 57
-Sino alla scadenza della validità della patente il calcolo delle aliquote di cui all’art. 19
-cpv. 2 della Legge sul turismo del 30 novembre 1998 avviene sulla base del numero dei posti da
-essa stabilito.
+Sino alla scadenza della validità della patente il calcolo delle aliquote di cui all’art. 23
+cpv. 4 della legge sul turismo del 25 giugno 2014 avviene sulla base del numero dei posti da essa
+stabilito.
 Norma abrogativa
 Art. 58
 È abrogata la Legge sugli esercizi pubblici del 21 dicembre 1994.
@@ -434,10 +435,12 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum la legge è pubblicata sul
 Art. 59
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore. 5
+2Il Consiglio di Stato fissa la data dell’entrata in vigore. 6
 
 Pubblicata nel BU 2011, 135.
 
 5
+6
 
+Art. modificato dalla L 25.6.2014; in vigore dal 1.1.2015 - BU 2014, 439.
 Entrata in vigore: 1° aprile 2011 - BU 2011, 135.
