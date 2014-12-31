@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "852.11"
 title: "Vollziehungsverordnung zum Gesetz über die Gewinnung mineralischer Rohstoffe"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/63404/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/63408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12082"
 format: "pdf"
 ---
 
-852.11 Vollziehungsverordnung zum Gesetz über die Gewinnung mineralischer
-Rohstoffe (Bergregalverordnung)
+852.11 Vollziehungsverordnung zum Gesetz über die Gewinnung mineralischer Rohstoffe
+(Bergregalverordnung, BRV 8 )
 vom 29. Juni 1994 1
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 63 des Gesetzes vom 29. April 1979 über die
@@ -80,10 +80,10 @@ die Erteilung und Verlängerung der Erschliessungsbewilligung gemäss Art. 34 un
 
 die Erteilung und Erneuerung der Ausbeutungsverleihung gemäss Art. 44 bis 46 des Bergregalgesetzes;
 
-12.
+12. 8
 
-der Entscheid über öffentlichrechtliche Einsprachen gegen Verleihungsgesuche gemäss Art. 42 und 45 des
-Bergregalgesetzes;
+der Entscheid über öffentlich-rechtliche Einwendungen gegen Verleihungsgesuche gemäss Art. 42 und 45 des
+Bergregalgesetzes 2 ;
 
 13.
 
@@ -100,11 +100,13 @@ Bergregalgesetzes.
 
 § 3
 
-Zuständige Direktion
+Direktion 8
 
-1 Die zuständige Direktion hat die unmittelbare Aufsicht im Bergregalwesen und erlässt die durch die Gesetzgebung
+1 Die Direktion hat die unmittelbare Aufsicht im Bergregalwesen und erlässt die durch die Gesetzgebung
 vorgesehenen Verfügungen und Entscheide, soweit diese nicht ausdrücklich einer anderen Instanz zugewiesen werden.
-2 Der zuständigen Direktion obliegen insbesondere:
+
+8
+2 Der Direktion obliegen insbesondere 8 :
 
 1.
 
@@ -133,9 +135,9 @@ die Entgegennahme der Verleihungsgesuche gemäss Art. 40 des Bergregalgesetzes;
 
 die Veröffentlichung der Verleihungsgesuche gemäss Art. 41 des Bergregalgesetzes;
 
-7.
+7. 8
 
-die Prüfung der Einsprachen mit dem Versuch, eine gütliche Einigung herbeizuführen.
+die Prüfung der Einwendungen mit dem Versuch, eine gütliche Einigung herbeizuführen.
 
 § 4
 
@@ -157,9 +159,11 @@ verfüllt werden.
 und die Erdoberfläche durch die vorgesehene Verfüllung ausreichend geschützt werden.
 
 III.
-§ 6
 
 AUSBEUTUNG UND EINSCHRÄNKUNG DES AUFSUCHENS UND GEWINNENS
+
+§ 6
+
 Verleihungsgesuch
 
 1 Das Verleihungsgesuch ist schriftlich und in fünffacher Ausfertigung bei der zuständigen Direktion einzureichen.
@@ -191,10 +195,10 @@ Bergregalgesetzes 2 .
 
 § 7
 
-Entscheid über Einsprachen
+Entscheid über Einwendungen 8
 
-1 Über die öffentlichrechtlichen Einsprachen ist gleichzeitig mit dem Verleihungsgesuch zu entscheiden.
-2 Hinsichtlich privatrechtlicher Einsprachen sind die Einsprecher an den Zivilrichter zu verweisen.
+1 Über das Verleihungsgesuch und die öffentlich-rechtlichen Einwendungen ist gleichzeitig zu entscheiden.
+1 Hinsichtlich privatrechtlicher Vorbringen sind die einwendenden Personen an den Zivilrichter zu verweisen.
 
 § 8
 
@@ -250,26 +254,26 @@ Gebühren
 
 1.
 
-für eine Schürf- oder Erschliessungsbewilligung Fr. 500.- bis Fr. 15 000.-;
+für eine Schürf- oder Erschliessungsbewilligung Fr. 500.– bis Fr. 15'000.–;
 
 2.
 
 für eine Verleihung (Ausbeutung beziehungsweise Einschränkung des Aufsuchens oder Gewinnens von Mineralien)
-Fr. 500.- bis Fr. 20 000.-.
+Fr. 500.– bis Fr. 20'000.–.
 2 Die gleichen Gebühren gelten auch bei Erneuerung oder Verlängerung der Bewilligungen oder Verleihungen.
 
 § 10
 
 2. Oberflächengebühr
 
-Die jährliche Oberflächengebühr gemäss Art. 53 Abs. 2 des Bergregalgesetzes 2 beträgt Fr. 500.- bis Fr. 20 000.-.
+Die jährliche Oberflächengebühr gemäss Art. 53 Abs. 2 des Bergregalgesetzes 2 beträgt Fr. 500.– bis Fr. 20'000.–.
 § 11
 
 Abgaben
 1. Verleihungsgebühr
 
 1 Die einmalige Verleihungsabgabe für die Ausbeutung beziehungsweise die Einschränkung des Aufsuchens oder
-Gewinnens von Mineralien beträgt Fr. 30 000.- bis Fr. 500 000.-.
+Gewinnens von Mineralien beträgt Fr. 30'000.– bis Fr. 500'000.–.
 2 Die Höhe wird unter Berücksichtigung der zu erwartenden Ausbeutung beziehungsweise der tatsächlichen
 Einschränkung des Aufsuchens oder Gewinnens von Mineralien festgesetzt.
 
@@ -294,7 +298,7 @@ V.
 
 1 Ziff. II Buchstabe a Ziff. 19 des Anhanges zur Verordnung über die Organisation und die Geschäftsführung des
 Regierungsrates und der Kantonsverwaltung vom 24. Juni 1992 (Regierungsratsverordnung) 3 wird aufgehoben.
-2 Der Anhang zur Regierungsratsverordnung lautet neu: ...
+2 Der Anhang zur Regierungsratsverordnung lautet neu: …
 
 § 15
 
@@ -332,3 +336,7 @@ NG 265.1
 7
 
 NG 265.5
+
+8
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
