@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordinanza del 24 novembre 2004 sulle indennità di perdita di guadagno (OIPG)"
 short: "OIPG"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20130101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ indennità di perdita di guadagno
 834.11
 
 (OIPG)
-del 24 novembre 2004 (Stato 1° gennaio 2013)
+del 24 novembre 2004 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -32,7 +32,9 @@ Art. 1
 Persone che esercitano un’attività lucrativa
 (art. 10 cpv. 1 LIPG)
 
-1 È considerato persona che esercita un’attività chi ha esercitato nei 12 mesi precedenti l’entrata in servizio un’attività lucrativa durante almeno quattro settimane.
+1 È considerato persona che esercita un’attività chi ha esercitato nei 12 mesi prece-
+
+denti l’entrata in servizio un’attività lucrativa durante almeno quattro settimane.
 2 Sono equiparati alle persone che esercitano un’attività lucrativa:
 
 a.
@@ -62,6 +64,7 @@ Formazione di monitori per Gioventù e Sport (G+S)
 
 L’Ufficio federale dello sport definisce quali sono i corsi che danno diritto
 all’indennità ai sensi dell’articolo 1a capoverso 4 LIPG.
+
 RU 2005 1251
 1
 RS 830.1
@@ -151,9 +154,9 @@ come segue:
 
 RS 831.101
 
-834.11
+Indennità di perdita di guadagno. O
 
-Ordinanza
+834.11
 
 a.
 
@@ -291,11 +294,11 @@ e.
 spese di viaggio di terzi che si recano al domicilio della persona che presta
 servizio per accudirne i figli.
 
-834.11
-
-Ordinanza
+Indennità di perdita di guadagno. O
 
 Art. 13
+
+834.11
 
 Ammontare degli assegni
 (art. 7 cpv. 2 LIPG)
@@ -336,6 +339,7 @@ Domanda
 (art. 19 cpv. 3 LIPG)
 
 1 Il diritto a un’indennità si esercita mediante un formulario ufficiale, completo della
+
 documentazione necessaria.
 2 L’Ufficio federale delle assicurazioni sociali distribuisce il formulario per l’esercizio del diritto all’indennità e i formulari particolari presso i seguenti uffici:
 
@@ -428,11 +432,11 @@ LIPG è applicabile, per analogia, anche per il titolare dell’azienda.
 
 6
 
-834.11
-
-Ordinanza
+Indennità di perdita di guadagno. O
 
 Art. 19
+
+834.11
 
 Cassa di compensazione competente
 (art. 17 cpv. 2 LIPG)
@@ -565,9 +569,9 @@ Il diritto all’indennità si estingue il giorno in cui la madre riprende l’a
 
 RS 831.111
 
-834.11
+Indennità di perdita di guadagno. O
 
-Ordinanza
+834.11
 
 Sezione 2: Durata minima del periodo d’assicurazione
 Art. 26
@@ -704,9 +708,9 @@ essere richiesta all’Ufficio federale delle assicurazioni sociali, 3003 Berna.
 versione pubblicata sulla Gazzetta Ufficiale della Comunità europea.
 RS 837.0
 
-834.11
+Indennità di perdita di guadagno. O
 
-Ordinanza
+834.11
 
 Sezione 4: Calcolo dell’indennità
 Art. 31
@@ -815,31 +819,31 @@ ma inferiore a fr.
 
 9 400
 17 200
-21 700
-24 000
-26 300
-28 600
-30 900
-33 200
-35 500
-37 800
-40 100
-42 400
-44 700
+21 900
+24 200
+26 500
+28 800
+31 100
+33 400
+35 700
+38 000
+40 300
+42 600
+44 900
 
 17 200
-21 700
-24 000
-26 300
-28 600
-30 900
-33 200
-35 500
-37 800
-40 100
-42 400
-44 700
-47 000
+21 900
+24 200
+26 500
+28 800
+31 100
+33 400
+35 700
+38 000
+40 300
+42 600
+44 900
+47 200
 
 15
 16
@@ -871,22 +875,22 @@ RS 831.101
 
 834.11
 
-Ordinanza
+Indennità di perdita di guadagno. O
 
 Reddito annuo dell’attività lucrativa
 di almeno fr.
 
 ma inferiore a fr.
 
-47 000
-49 300
-51 600
-53 900
+47 200
+49 500
+51 800
+54 100
 
-49 300
-51 600
-53 900
-56 200
+49 500
+51 800
+54 100
+56 400
 
 Tasso di contributo in percentuale
 del reddito dell’attività lucrativa
@@ -894,7 +898,9 @@ del reddito dell’attività lucrativa
 0,417
 0,436
 0,455
-0,474. 18
+0,474
+
+.18
 
 2 Le persone che non esercitano un’attività lucrativa versano un contributo da 23 a
 
@@ -926,9 +932,7 @@ persona assicurata come reddito da attività lucrativa.
 5 Sull’assegno per spese di custodia non sono prelevati contributi a carico dei lavora-
 
 tori salariati.
-6
-
-L’articolo 34d OAVS21 concernente il salario di poco conto non è applicabile.22
+6 L’articolo 34d OAVS21 concernente il salario di poco conto non è applicabile.22
 
 18
 19
@@ -936,8 +940,8 @@ L’articolo 34d OAVS21 concernente il salario di poco conto non è applicabile.
 21
 22
 
-Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 fino
-al 31 dic. 2015 (RU 2012 6349).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 fino
+al 31 dic. 2015 (RU 2014 3349).
 Nuovo testo giusta il n. 3 dell’all. all’O del 19 ott. 2011, in vigore dal 1° gen. 2012
 (RU 2011 4759).
 RS 836.1
@@ -1009,9 +1013,9 @@ RS 831.101
 RS 831.101
 RS 831.101
 
-834.11
+Indennità di perdita di guadagno. O
 
-Ordinanza
+834.11
 
 Capitolo 4: Disposizioni finali
 Art. 43
@@ -1065,9 +1069,9 @@ La presente ordinanza entra in vigore il 1° luglio 2005.
 28
 29
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013.
+La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2013.
 [RU 1959 2240, 1964 332, 1969 324, 1973 2056 2153, 1976 63, 1981 1020 art. 5,
 1983 919 art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 app. 3 n. 9, 1999 1854,
 2002 723 all. 2 n. 8 3350 3942, 2003 5215 n. II, 2004 4377]
