@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.213"
 title: "Ausführungsbestimmungen über die Fischfangstatistik"
 lang: "de"
-version: "1993-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.213/versions/538/show_as_json"
+version: "2015-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.213/versions/898/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13011"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Fischfangstatistik
 
-vom 19.10.1992 (Stand 01.01.1993)
+vom 19.10.1992 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Obwalden erlässt,
 
@@ -66,13 +66,13 @@ folgende Ausführungsbestimmungen:
 
 ###### Art. 7 Rückgabe
 
-<sup>1</sup> Der Patentinhaber muss die Fangstatistik an die Fischereiverwaltung zurückgeben; dies gilt auch, wenn keine Fänge getätigt worden sind.
+<sup>1</sup> Der Patentinhaber muss die Fangstatistik an das Amt für Landwirtschaft und Umwelt zurückgeben; dies gilt auch, wenn keine Fänge getätigt worden sind. \*
 
 ###### Art. 8 Duplikate
 
-<sup>1</sup> Wer als Inhaber eines Jahres- bzw. Ferienpatentes die Fangstatistik verliert, kann bei der Fischereiverwaltung eine neue Fangstatistik beziehen. Für die Ausstellung eines Duplikats wird eine Verwaltungsgebühr von Fr. 15.– erhoben.
+<sup>1</sup> Wer als Inhaber eines Jahres- bzw. Ferienpatentes die Fangstatistik verliert, kann beim Amt für Landwirtschaft und Umwelt eine neue Fangstatistik beziehen. Für die Ausstellung eines Duplikats wird eine Verwaltungsgebühr von Fr. 15.– erhoben. \*
 
-<sup>2</sup> Eine gänzlich ausgefüllte Fangstatistik wird von der Fischereiverwaltung ersetzt. Die Depotgebühr wird erst nach Abgabe der Ersatzstatistik zurückerstattet.
+<sup>2</sup> Eine gänzlich ausgefüllte Fangstatistik wird vom Amt für Landwirtschaft und Umwelt ersetzt. Die Depotgebühr wird erst nach Abgabe der Ersatzstatistik zurückerstattet. \*
 
 # 3. Berufsfischer
 
@@ -94,6 +94,14 @@ folgende Ausführungsbestimmungen:
 
 <sup>1</sup> Diese Ausführungsbestimmungen treten nach der Genehmigung durch das Eidgenössische Departement des Innern am 1. Januar 1993 in Kraft.[^6]
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: ABl 1992, 1279
+
+geändert durch
+
+- Nachtrag zu den AB über die Fischerei vom 4. November 2014, in Kraft seit 1. Januar 2015 (OGS 2014, 49)
+
 ABl 1992, 1279
 
 # Änderungstabelle - Nach Beschluss
@@ -101,12 +109,18 @@ ABl 1992, 1279
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 19.10.1992 | 01.01.1993 | Erlass | Erstfassung | ABl 1992, 1279 |
+| 04.11.2014 | 01.01.2015 | Art. 7 Abs. 1 | geändert | OGS 2014, 49 |
+| 04.11.2014 | 01.01.2015 | Art. 8 Abs. 1 | geändert | OGS 2014, 49 |
+| 04.11.2014 | 01.01.2015 | Art. 8 Abs. 2 | geändert | OGS 2014, 49 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.10.1992 | 01.01.1993 | Erstfassung | ABl 1992, 1279 |
+| Art. 7 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
+| Art. 8 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
+| Art. 8 Abs. 2 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
 
 [^1]: AS 1975, 2345
 [^2]: OGS 1976, 64
