@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/190"
 title: "Règlement de prévoyance du 15 juin 2007 pour les personnes employées et les bénéficiaires de rentes de la Caisse de prévoyance de la Confédération (RPEC)"
 short: "RPEC"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-190-20130701-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-190-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Règlement de prévoyance
 pour les personnes employées et les bénéficiaires de rentes
 de la Caisse de prévoyance de la Confédération
 (RPEC)
-du 15 juin 2007 (Etat le 1er juillet 2013)
+du 15 juin 2007 (Etat le 1er janvier 2015)
 
 L’organe paritaire de la caisse de prévoyance de la Confédération (OPC),
 vu l’art. 32c, al. 3, de la loi du 24 mars 2000 sur le personnel de la Confédération1,
@@ -62,7 +62,7 @@ c.
 Plan pour cadres 2: pour l’assurance des personnes employées à partir de la
 classe de salaire 30.
 
-RO 2012 1347
+RO 2012 1281
 1
 RS 172.220.1
 2
@@ -73,7 +73,7 @@ FF 2008 5371
 172.220.141.1
 Art. 3a3
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Plans de prévoyance destinés aux personnes appartenant
 à des catégories particulières de personnel
@@ -135,8 +135,8 @@ employeurs et PUBLICA dans le cadre du contrat d’affiliation.
 Introduit par le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le
 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 Art. 10
 
@@ -209,7 +209,7 @@ Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
 
 172.220.141.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 2 Sont considérés comme une violation de l’obligation d’annoncer et de renseigner,
 
@@ -269,8 +269,8 @@ Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
 Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 Chapitre 2
 
@@ -342,7 +342,7 @@ Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
 172.220.141.1
 Art. 16
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Réticence
 
@@ -368,7 +368,8 @@ a.11 engagées pour une durée limitée ne dépassant pas trois mois; l’art. 1
 est réservé;
 b.
 
-n’exerçant qu’une activité accessoire auprès d’un employeur affilié à la caisse de prévoyance de la Confédération, si elles sont déjà assujetties à
+n’exerçant qu’une activité accessoire auprès d’un employeur affilié à la
+caisse de prévoyance de la Confédération, si elles sont déjà assujetties à
 l’assurance obligatoire pour une activité lucrative exercée à titre principal ou
 si elles exercent une activité lucrative indépendante à titre principal;
 
@@ -400,7 +401,7 @@ avec la cessation des rapports de travail, pour autant qu’à ce moment, aucun
 droit à des prestations de vieillesse ou d’invalidité ne soit exigible;
 
 b.13 lorsque la personne assurée a 65 ans, sous réserve de l’art. 18b.
-
+c.14 …
 11
 12
 13
@@ -414,12 +415,11 @@ Introduite par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF
 Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 172.220.141.1
 
-c.14 …
 2 Durant un mois après la cessation des rapports de travail, la personne concernée
 
 demeure assurée à PUBLICA pour les risques de décès et d’invalidité. Les prestations correspondent à celles assurées à la cessation des rapports de travail. Si un
@@ -463,6 +463,11 @@ Salaire annuel déterminant
 1 L’employeur détermine et communique à PUBLICA le salaire annuel déterminant
 
 pour l’assurance des personnes assurées.
+2 Les critères décisifs pour le calcul du salaire annuel déterminant doivent être
+
+définis par l’employeur pour chaque catégorie de personnes assurées, selon des
+principes unifiés, en tenant compte des dispositions de la LPP et de ses dispositions
+d’exécution.
 
 14
 15
@@ -482,13 +487,8 @@ vigueur depuis le 1er janv. 2011 (FF 2010 8281).
 
 172.220.141.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
-2 Les critères décisifs pour le calcul du salaire annuel déterminant doivent être
-
-définis par l’employeur pour chaque catégorie de personnes assurées, selon des
-principes unifiés, en tenant compte des dispositions de la LPP et de ses dispositions
-d’exécution.
 3 Le salaire annuel déterminant ne doit pas dépasser le revenu de la personne assurée
 
 soumis à l’AVS. Les art. 18a et 18c demeurent réservés.18
@@ -531,6 +531,13 @@ Le salaire annuel déterminant des personnes assurées exerçant une activité �
 partiel correspond au salaire qu’elles obtiendraient à un taux d’occupation de 100 %.
 Le gain assuré correspond au salaire annuel déterminant, déduction faite du montant
 de coordination, converti au taux d’occupation déterminant pour l’assurance.
+Art. 22
+
+Revenu non assurable
+
+Le revenu provenant d’employeurs non affiliés à la caisse de prévoyance de la
+Confédération ou d’une activité indépendante ne peut pas être assuré auprès de
+PUBLICA.
 
 18
 19
@@ -545,18 +552,10 @@ vigueur depuis le 1er janv. 2011 (FF 2010 8281).
 Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
-
-Art. 22
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 172.220.141.1
-
-Revenu non assurable
-
-Le revenu provenant d’employeurs non affiliés à la caisse de prévoyance de la
-Confédération ou d’une activité indépendante ne peut pas être assuré auprès de
-PUBLICA.
 
 Chapitre 4
 Cotisations d’épargne, prime de risque, prestations de sortie apportées
@@ -581,6 +580,8 @@ a.
 
 b.
 
+c.
+
 Plan standard, pour les personnes employées jusqu’à et y compris la classe
 de salaire 23:
 Classe d’âge
@@ -602,19 +603,19 @@ de vieillesse
 55–70
 
 5,85
-7,00
-9,00
-12,00
+7,25
+9,40
+12,50
 
-11,70
-14,90
-21,75
-28,70
-
-5,85
-7,90
 12,75
-16,70
+16,25
+23,70
+31,25
+
+6,90
+9,00
+14,30
+18,75
 
 Plan pour cadres 1, pour les personnes employées à partir de la classe de
 salaire 24 jusqu’à et y compris la classe de salaire 29:
@@ -636,27 +637,20 @@ de vieillesse
 45–54
 55–70
 
-5,85
-7,00
-9,25
-12,25
+5,95
+7,25
+9,70
+12,80
 
-11,70
-14,90
-24,40
-31,30
+12,75
+16,25
+26,60
+34,10
 
-5,85
-7,90
-15,15
-19,05
-
-9
-
-172.220.141.1
-c.
-
-Personnel de la Confédération
+6,80
+9,00
+16,90
+21,30
 
 Plan pour cadres 2, pour les personnes employées à partir de la classe de
 salaire 30:
@@ -675,25 +669,48 @@ de vieillesse
 
 22–34
 35–44
+
+7,40
+8,55
+
+15,60
+19,05
+
+8,20
+10,50
+
+9
+
+172.220.141.1
+
+Conseil fédéral et administration fédérale
+
+Classe d’âge
+(classe de cotisation)
+
+Cotisation d’épargne de Cotisation d’épargne
+la personne employée
+de l’employeur
+(%)
+(%)
+
+Total des bonifications
+de vieillesse
+(%)
+
 45–54
 55–70
 
-7,15
-8,25
-9,75
-12,75
+10.25
+13,35
 
-14,30
-17,50
-27,10
-34,00
+29,50
+37,05
 
-7,15
-9,25
-17,35
-21,25
+19,25
+23,70
 
-21
+.21
 
 3 L’âge pour fixer les cotisations d’épargne, et ainsi les bonifications de vieillesse,
 
@@ -728,17 +745,22 @@ complète à son paiement.25
 6 La mutation prend effet le premier jour du mois qui suit l’annonce. Une nouvelle
 
 mutation prend effet au plus tôt une demi-année après la précédente.26
+7 Les cotisations d’épargne volontaires sont portées au crédit de l’avoir d’épargne
+
+spécial27 (art. 36a).28
+
 21
 22
 23
 24
 25
 26
+27
 
 10
 
-Nouvelle teneur selon la D de l’OPC du 21 juin 2011, approuvée par le CF le
-19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
+Nouvelle teneur selon le ch. I de la D de l’OPC du 15 oct. 2013, approuvée par le CF le
+20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2947).
 Abrogé par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, avec
 effet au 1er janv. 2011 (FF 2010 8281).
 Nouvelle teneur selon les D de l’OPC du 13 août et du 2 sept. 2009, approuvées par le CF
@@ -749,16 +771,16 @@ Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée pa
 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
 Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+Nouvelle expression selon le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF
+le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783). Il a été tenu compte
+de cette mod. dans tout le texte.
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
+
+Art. 26
 
 172.220.141.1
-
-7 Les cotisations d’épargne volontaires sont portées au crédit de l’avoir d’épargne
-
-spécial27 (art. 36a).28
-Art. 26
 
 Prime de risque
 
@@ -811,15 +833,18 @@ après, la cotisation est due pour le mois entier.
 (art. 29a).30
 4 En cas de décès de la personne assurée, la cotisation est due pour le mois entier.
 
-27
+Art. 29
+
+Congé
+
+1 Sans avis contraire de l’employeur, mais tout au moins pendant deux mois, l’assu-
+
+rance est maintenue pendant le congé non payé ou partiellement payé.
 
 28
 29
 30
 
-Nouvelle expression selon le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF
-le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783). Il a été tenu compte
-de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
 Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
@@ -830,15 +855,9 @@ Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
 11
 
 172.220.141.1
-Art. 29
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
-Congé
-
-1 Sans avis contraire de l’employeur, mais tout au moins pendant deux mois, l’assu-
-
-rance est maintenue pendant le congé non payé ou partiellement payé.
 2 Dès le 3e mois de congé, la personne assurée peut également continuer l’assurance
 
 seulement pour les risques décès et invalidité. Dans ce cas, l’avoir de vieillesse et
@@ -884,9 +903,12 @@ douze, calculé sur les douze derniers mois au maximum.
 
 peut, dans les limites fixées à l’al. 1, librement décider du montant du premier
 rachat. Une fois ce délai écoulé, le montant minimum est de 2000 francs par rachat.
-
+Si la somme de rachat résiduelle est inférieure à 2000 francs, la totalité de la somme
+doit être versée en une seule fois.33
+2bis Les rachats sont portés au crédit de l’avoir de vieillesse (art. 36) jusqu’à concurrence du montant maximum de ce dernier. Les rachats dépassant ce montant sont
 31
 32
+33
 
 12
 
@@ -894,15 +916,14 @@ Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée pa
 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
 Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en
 vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
+19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 172.220.141.1
 
-Si la somme de rachat résiduelle est inférieure à 2000 francs, la totalité de la somme
-doit être versée en une seule fois.33
-2bis Les rachats sont portés au crédit de l’avoir de vieillesse (art. 36) jusqu’à concurrence du montant maximum de ce dernier. Les rachats dépassant ce montant sont
 portés au crédit de l’éventuel avoir d’épargne spécial (art. 36a) jusqu’à concurrence
 du montant maximum de ce dernier. Tout montant excédentaire est remboursé.34
 3 Les bénéficiaires de prestations de vieillesse, âgés de moins de 65 ans, qui pren-
@@ -934,29 +955,7 @@ relatif aux émoluments.
 3 Le montant destiné à financer l’augmentation de la rente de vieillesse est rem-
 
 boursé si PUBLICA le reçoit après la retraite de la personne assurée.
-
-33
-34
-35
-
-36
-
-Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
-19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars
-2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-Phrase introduite par la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009
-(FF 2009 2363). Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le
-CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en
-vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-
-13
-
-172.220.141.1
 Art. 33
-
-Personnel de la Confédération
 
 Communication du rachat aux autorités fiscales
 
@@ -968,6 +967,24 @@ rachats effectués au cours des trois dernières années.
 
 qu’elle a droit au paiement en espèces de sa prestation de sortie conformément à
 l’art. 83, PUBLICA communique aux autorités fiscales, avec l’annonce du versement en espèces, les rachats effectués au cours des trois dernières années.
+34
+35
+
+36
+
+Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars
+2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+Phrase introduite par la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009
+(FF 2009 2363). Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le
+CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en
+vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+
+13
+
+172.220.141.1
+
+Conseil fédéral et administration fédérale
 
 Chapitre 5
 
@@ -1017,19 +1034,6 @@ du mode de paiement.
 
 minimal rémunérant l’avoir de vieillesse peut, tant que dure le découvert, mais au
 plus durant cinq ans, être réduit de 0,5 % au plus.
-
-37
-
-14
-
-Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv.
-2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
-
-172.220.141.1
-
 7 En cas de découvert, l’employeur peut verser des contributions sur un compte
 
 séparé de réserves de cotisations d’employeur incluant une déclaration de renonciation à leur utilisation ou transférer sur ce compte des avoirs provenant des réserves
@@ -1039,7 +1043,20 @@ ordinaires de cotisations d’employeur.
 à son montant, ou refusé s’il est utilisé pour rembourser des prêts hypothécaires. La
 limitation ou le refus du versement ne sont possibles que pendant la durée du découvert. L’organe paritaire doit informer la personne assurée subissant une limitation ou
 un refus du versement de l’étendue et de la durée de la mesure.
+
+37
+
+14
+
+Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv.
+2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
+
 Art. 35
+
+172.220.141.1
 
 Paiement des contributions d’assainissement
 
@@ -1079,10 +1096,6 @@ c.
 des apports transférés selon l’art. 31 suite au divorce en faveur de la personne assurée;
 
 d.39 des rachats portés au crédit de cet avoir conformément à l’art. 32, al. 2bis;
-
-38
-39
-
 e.
 
 des remboursements des versements anticipés obtenus pour la propriété du
@@ -1101,17 +1114,6 @@ h.
 
 des intérêts selon l’annexe 1.
 
-Nouvelle teneur selon le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le
-14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
-Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-
-15
-
-172.220.141.1
-
-Personnel de la Confédération
-
 3 Sont déduits de l’avoir de vieillesse:
 
 a.40 les versements anticipés obtenus pour la propriété du logement ou le produit
@@ -1120,6 +1122,24 @@ peuvent pas être déduits de l’éventuel avoir d’épargne spécial (art. 97
 b.41 la part de la prestation de sortie transférée suite au divorce en faveur de la
 prévoyance du conjoint divorcé ou de la conjointe divorcée, si elle ne peut
 pas être déduite de l’éventuel avoir d’épargne spécial (art. 100, al. 2);
+
+38
+39
+40
+
+Nouvelle teneur selon le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le
+14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
+Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+
+15
+
+172.220.141.1
+
+Conseil fédéral et administration fédérale
+
 c.42 la part de l’avoir de vieillesse qui, suite à une retraite partielle, a été convertie en prestation de vieillesse (art. 38).
 4 à 8 …43
 
@@ -1138,9 +1158,7 @@ a.
 
 des cotisations d’épargne volontaires au sens de l’art. 25;
 
-abis.46 des
-
-cotisations
+abis.46 des cotisations
 l’annexe 6a, ch. I;
 
 d’épargne
@@ -1170,7 +1188,7 @@ d.
 des intérêts selon l’annexe 1.
 
 3 Sont déduits de l’avoir d’épargne spécial:
-40
+
 41
 42
 43
@@ -1180,28 +1198,6 @@ des intérêts selon l’annexe 1.
 47
 
 16
-
-Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-Introduite par le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
-19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-Abrogés par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, avec
-effet au 1er janv. 2011 (FF 2010 8281).
-Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars
-2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-Nouvelle teneur selon le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le
-14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
-Introduite par le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le
-14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
-Introduite par le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le
-14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
-
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
-
-172.220.141.1
 
 a.
 
@@ -1218,6 +1214,26 @@ c.
 
 la part de l’avoir d’épargne spécial qui a été convertie en une prestation de
 vieillesse suite à la retraite partielle (art. 38, al. 3);
+
+Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+Introduite par le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
+19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
+Abrogés par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, avec
+effet au 1er janv. 2011 (FF 2010 8281).
+Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars
+2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+Nouvelle teneur selon le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le
+14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
+Introduite par le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le
+14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
+Introduite par le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le
+14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
+
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
+
+172.220.141.1
 
 d.48 la part de l’avoir d’épargne spécial perçue à la suite d’une invalidité partielle, sous forme d’indemnité en capital (art. 55, al. 1, let. b).
 Art. 36b49
@@ -1259,6 +1275,14 @@ Début et fin du droit aux prestations de vieillesse
 
 de travail, au plus tôt le 1er du mois après que la personne assurée a atteint l’âge de
 60 ans et au plus tard le 1er du mois après qu’elle a atteint l’âge de 70 ans.51
+2 Il s’éteint à la fin du mois au cours duquel décède la personne bénéficiaire d’une
+
+rente.
+3 Si, à la cessation des rapports de travail, une personne assurée a droit à une rente
+
+de vieillesse et si elle n’a pas atteint l’âge de 70 ans, elle peut demander, en lieu et
+place de cette rente, le transfert de sa prestation de sortie à l’institution de
+prévoyance de son nouvel employeur. Si elle n’a pas atteint l’âge de 65 ans et si elle
 
 48
 49
@@ -1278,16 +1302,8 @@ Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
 
 172.220.141.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
-2 Il s’éteint à la fin du mois au cours duquel décède la personne bénéficiaire d’une
-
-rente.
-3 Si, à la cessation des rapports de travail, une personne assurée a droit à une rente
-
-de vieillesse et si elle n’a pas atteint l’âge de 70 ans, elle peut demander, en lieu et
-place de cette rente, le transfert de sa prestation de sortie à l’institution de
-prévoyance de son nouvel employeur. Si elle n’a pas atteint l’âge de 65 ans et si elle
 est inscrite au chômage, elle peut demander, en lieu et place de cette rente, le
 transfert de la prestation de sortie à une institution de libre passage (art. 84).52
 4 La personne assurée doit demander par écrit à PUBLICA, au plus tard 30 jours
@@ -1320,12 +1336,18 @@ Art. 39
 Rente de vieillesse
 
 1 Sous réserve de l’art. 40, la prestation de vieillesse est versée sous forme de rente.
+2 Le montant de la rente annuelle de vieillesse est déterminé en fonction de l’avoir
+
+de vieillesse selon l’art. 36 disponible au moment de la retraite, augmenté de
+l’éventuel avoir d’épargne spécial (art. 36a), multiplié par le taux de conversion
+déterminant à l’âge de la retraite, conformément à l’annexe 3.58
 52
 53
 54
 55
 56
 57
+58
 
 18
 
@@ -1341,17 +1363,14 @@ Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée pa
 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
 Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 172.220.141.1
 
-2 Le montant de la rente annuelle de vieillesse est déterminé en fonction de l’avoir
-
-de vieillesse selon l’art. 36 disponible au moment de la retraite, augmenté de
-l’éventuel avoir d’épargne spécial (art. 36a), multiplié par le taux de conversion
-déterminant à l’âge de la retraite, conformément à l’annexe 3.58
 3 Le taux de conversion est déterminé au mois près.
 
 Art. 40
@@ -1388,26 +1407,6 @@ rente de vieillesse et les autres prestations assurées qui en découlent, à
 l’exception de la rente transitoire, sont réduites dans la mesure du retrait sous forme
 d’indemnité en capital.
 
-58
-59
-60
-61
-
-Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
-19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
-19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-
-19
-
-172.220.141.1
-
-Personnel de la Confédération
-
 5bis Les parts de l’avoir de vieillesse financées par l’employeur au moment de la
 retraite de la personne assurée sont exclues du retrait en capital selon les dispositions
 relatives au droit du travail.62
@@ -1415,7 +1414,26 @@ relatives au droit du travail.62
 capital avant l’échéance d’un délai de trois ans. Les rachats effectués en cas de
 divorce en vertu de l’art. 22c LFLP ne sont pas soumis à limitation.
 
+59
+60
+61
+62
+
+Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
+19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
+Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
+19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
+Introduit par le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
+19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
+
+19
+
+172.220.141.1
 Art. 41
+
+Conseil fédéral et administration fédérale
 
 Droit à une rente pour enfant du bénéficiaire d’une rente
 de vieillesse
@@ -1444,11 +1462,6 @@ Principes
 
 1 Un droit à des prestations pour survivants existe:
 
-62
-63
-
-20
-
 a.
 
 si la personne défunte était assurée à PUBLICA au moment du décès ou à la
@@ -1468,19 +1481,9 @@ c.
 si la personne défunte, étant devenue invalide avant sa majorité (art. 8, al. 2,
 LPGA), était atteinte d’une incapacité de travail comprise entre 20 et 40 %
 au début de l’activité lucrative et était assurée lorsque l’incapacité de travail
-
-Introduit par le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
-19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
-24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
-
-172.220.141.1
-
 dont la cause est à l’origine du décès s’est aggravée pour atteindre 40 % au
 moins (art. 18, let. c, LPP); ou
+
 d.
 
 si elle recevait de PUBLICA, au moment de son décès, une rente de vieillesse ou d’invalidité (art. 18, let. d, LPP).
@@ -1490,8 +1493,22 @@ d’indemnité en capital, dans l’ordre suivant:64
 
 a.
 
+63
+64
+
+20
+
 au conjoint survivant ou à la conjointe survivante, ainsi qu’aux enfants ayant
 droit à une rente d’orphelin;
+Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
+24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
+
+172.220.141.1
 
 b.65 aux personnes à l’entretien desquelles la personne défunte subvenait de
 façon substantielle, ou à la personne qui avait formé avec elle une communauté de vie selon l’art. 45, al. 3, ininterrompue d’au moins cinq ans immédiatement avant le décès, ou à la personne qui doit subvenir à l’entretien
@@ -1522,13 +1539,6 @@ Droit à une rente de viduité
 1 En cas de décès de la personne assurée ou de la personne bénéficiaire d’une rente,
 
 la conjointe survivante ou le conjoint survivant a droit à une rente de viduité:
-
-64
-65
-66
-67
-68
-
 a.
 
 si elle ou s’il doit subvenir à l’entretien d’un enfant au moins;
@@ -1542,23 +1552,6 @@ c.
 
 si elle ou s’il perçoit une rente entière de l’AI ou acquiert le droit à une telle
 rente dans les deux ans qui suivent le décès de la conjointe ou du conjoint.
-
-Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-Nouvelle teneur selon les D de l’OPC des 2 et 15 sept. et du 20 oct. 2009, approuvées par
-le CF le 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (FF 2009 7669).
-Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
-14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-Introduit par la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en
-vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
-14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-
-21
-
-172.220.141.1
-
-Personnel de la Confédération
 
 2 Le conjoint survivant ou la conjointe survivante qui ne remplit aucune de ces
 
@@ -1574,6 +1567,30 @@ vieillesse ou d’invalidité.
 5 La conjointe divorcée ou le conjoint divorcé a droit à une rente de viduité selon
 
 l’al. 1, let. b, si le mariage a duré dix ans au moins et si elle ou s’il a bénéficié, en
+
+65
+66
+67
+68
+69
+
+Nouvelle teneur selon les D de l’OPC des 2 et 15 sept. et du 20 oct. 2009, approuvées par
+le CF le 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (FF 2009 7669).
+Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
+14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+Introduit par la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en
+vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
+14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
+24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+
+21
+
+172.220.141.1
+
+Conseil fédéral et administration fédérale
+
 vertu du jugement de divorce, d’une rente ou d’une indemnité en capital en lieu et
 place d’une rente viagère.
 Art. 45
@@ -1606,22 +1623,6 @@ LPart. Est aussi considérée comme union libre, une communauté de vie de perso
 de la personne bénéficiaire d’une rente, mais au plus tôt le lendemain du jour où
 cesse le droit de la personne défunte au salaire, à la jouissance du salaire, ou à la
 rente de vieillesse ou d’invalidité. Le partenaire survivant ou la partenaire survivante
-
-69
-70
-
-22
-
-Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
-24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
-14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
-
-172.220.141.1
-
 doit faire valoir son droit à une rente de partenaire au plus tard six mois après le
 décès de la personne assurée ou de la personne bénéficiaire d’une rente.
 5 La durée d’une union libre est prise en compte dans le calcul de la durée du mariage
@@ -1635,11 +1636,25 @@ la partenaire survivante fait valoir un droit. Sur demande de PUBLICA, celui-ci 
 celle-ci doit fournir les informations nécessaires, notamment:
 a.
 
+70
+71
+
+22
+
 l’attestation de la commune du lieu de résidence confirmant l’existence d’un
 domicile commun les cinq dernières années précédant le décès de la personne assurée ou de la personne bénéficiaire d’une rente, ou la preuve de
+Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
+14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
+24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
+
+172.220.141.1
+
 l’existence d’un ménage commun les cinq dernières années précédant le
 décès de la personne assurée ou de la personne bénéficiaire d’une rente;
-
 b.
 
 la confirmation de l’état civil des deux partenaires;
@@ -1676,8 +1691,6 @@ Montant de la rente de viduité et de la rente de partenaire
 
 1 La rente annuelle de viduité, de même que la rente de partenaire, s’élève:
 
-71
-
 a.
 
 en cas de décès d’une personne assurée âgée de moins de 65 ans:
@@ -1692,18 +1705,7 @@ d’invalidité:
 c.
 
 en cas de décès d’une personne assurée qui a atteint l’âge de 65 ans:
-
-Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
-24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-
-23
-
-172.220.141.1
-–
-
-Personnel de la Confédération
-
-aux deux tiers de la rente de vieillesse acquise par la personne assurée
+– aux deux tiers de la rente de vieillesse acquise par la personne assurée
 au moment de son décès. La rente est calculée sur la base de l’avoir de
 vieillesse selon l’art. 36.
 
@@ -1716,6 +1718,20 @@ défunte.72
 3 La rente de viduité visée à l’art. 44, al. 5, correspond au plus au montant de la rente
 
 de viduité selon la LPP. …73
+72
+73
+
+Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
+24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+Phrase abrogée par la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009,
+avec effet au 1er févr. 2009 (FF 2009 2363).
+
+23
+
+172.220.141.1
+
+Conseil fédéral et administration fédérale
+
 4 PUBLICA réduit ses prestations selon l’al. 3 dans la mesure où celles-ci, ajoutées
 
 aux prestations des autres assurances découlant du décès de la personne assurée ou
@@ -1747,27 +1763,6 @@ sous forme d’indemnité en capital.
 partenaire survivante n’a pas encore 45 ans, l’indemnité en capital est diminuée de
 2 % pour chaque année entière ou partielle entre l’âge de l’ayant droit au moment du
 décès de la personne assurée ou de celle qui percevait une rente d’invalidité et
-72
-73
-74
-75
-
-24
-
-Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
-24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-Phrase abrogée par la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009,
-avec effet au 1er févr. 2009 (FF 2009 2363).
-Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en
-vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
-
-172.220.141.1
-
 45 ans. Toutefois, l’indemnité en capital équivaut au moins au capital-décès selon
 l’art. 50.
 Art. 46b76
@@ -1784,8 +1779,26 @@ Droit à une rente d’orphelin
 1 Les enfants d’une personne assurée défunte ou d’une personne défunte bénéficiaire
 
 d’une rente ont droit à une rente d’orphelin.
-2 Le droit à la rente d’orphelin prend naissance le lendemain du jour où cesse le droit
 
+74
+75
+76
+
+24
+
+Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en
+vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en
+vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
+
+172.220.141.1
+
+2 Le droit à la rente d’orphelin prend naissance le lendemain du jour où cesse le droit
 de la personne défunte au salaire, à la jouissance du salaire, ou à la rente de vieillesse ou d’invalidité.
 3 Le droit à une rente d’orphelin dure jusqu’à ce que l’enfant ait eu 18 ans. Il dure
 
@@ -1823,20 +1836,8 @@ en cas de décès d’une personne assurée qui a atteint l’âge de 65 ans:
 moment du décès. La rente est calculée sur la base de l’avoir de vieillesse selon l’art. 36.
 
 2 Les orphelins de père et de mère perçoivent la double rente d’orphelin.
-76
-77
 
-Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en
-vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
-24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-
-25
-
-172.220.141.1
 Art. 49
-
-Personnel de la Confédération
 
 Droit à un capital-décès
 
@@ -1852,6 +1853,23 @@ assurée;
 b.79 la personne qui a formé avec la personne assurée une communauté de vie
 ininterrompue d’au moins cinq ans immédiatement avant le décès ou qui doit
 subvenir à l’entretien d’un ou de plusieurs enfants communs, pour autant
+77
+78
+79
+
+Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
+24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
+14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
+19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
+
+25
+
+172.220.141.1
+
+Conseil fédéral et administration fédérale
+
 que soient réunies les conditions du droit aux prestations prévues à l’art. 45,
 al. 2 et 3;
 c.
@@ -1881,28 +1899,6 @@ Le capital-décès équivaut à la moitié de l’avoir de vieillesse au moment 
 la personne assurée. Il est diminué de la valeur actualisée d’une éventuelle rente
 d’orphelin (art. 47 et 48).82
 
-78
-79
-80
-81
-82
-
-26
-
-Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
-14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
-19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
-14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
-24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
-
 Section 3
 
 Prestations d’invalidité
@@ -1911,10 +1907,15 @@ Art. 51
 
 Invalidité
 
-172.220.141.1
-
 1 …83
 2 A droit à des prestations d’invalidité la personne assurée qui:
+
+80
+81
+82
+83
+
+26
 
 a.
 
@@ -1933,10 +1934,23 @@ c.
 
 étant devenue invalide avant sa majorité (art. 8, al. 2, LPGA), était atteinte
 d’une incapacité de travail comprise entre 20 et 40 % au début de l’activité
+Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
+14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
+24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+Abrogé par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, avec effet au 1er janv. 2013 (RO 2013 979).
+
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
+
+172.220.141.1
+
 lucrative et qui était assurée lorsque l’incapacité de travail dont la cause est à
 l’origine de l’invalidité s’est aggravée pour atteindre 40 % au moins (art. 23,
 let. c, LPP).
-
 3 Est réputée incapacité de travail toute perte, totale ou partielle, de l’aptitude de la
 
 personne assurée à accomplir dans sa profession ou son domaine d’activité le travail
@@ -1959,21 +1973,7 @@ tions d’invalidité (art. 26, al. 1, LPP).
 
 commence le premier jour qui suit la fin du droit de la personne invalide au salaire
 versé par l’employeur.
-
-83
-84
-
-Abrogé par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, avec effet au 1er janv. 2013 (RO 2013 979).
-Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-
-27
-
-172.220.141.1
 Art. 52a85
-
-Personnel de la Confédération
 
 Fin du droit
 
@@ -2005,6 +2005,23 @@ Droit en cas de réduction ou de suppression de la rente AI
 dité, la personne bénéficiaire d’une rente reste assurée avec les mêmes droits durant
 trois ans, pour autant qu’elle ait, avant la réduction ou la suppression de sa rente AI,
 participé à des mesures de nouvelle réadaptation, ou que sa rente AI ait été réduite
+84
+85
+86
+
+Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars
+2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+
+27
+
+172.220.141.1
+
+Conseil fédéral et administration fédérale
+
 ou supprimée du fait de la reprise d’une activité lucrative ou d’une augmentation de
 son taux d’activité (art. 26a, al. 1, LPP).
 2 L’assurance et le droit aux prestations sont maintenus aussi longtemps que la
@@ -2033,24 +2050,6 @@ l’employeur sont libérés, dans une mesure correspondant au droit à la rente
 paiement des cotisations d’épargne selon l’art. 24 et de la prime de risque selon
 l’art. 26.87
 
-85
-86
-87
-
-28
-
-Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars
-2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
-
-172.220.141.1
-
 2 Cette libération:
 
 a.
@@ -2076,6 +2075,22 @@ devenue invalide; le gain assuré au moment de la survenance de l’incapacité 
 travail invalidante est déterminant. D’éventuelles compensations du renchérissement accordées jusqu’au début du droit à la rente d’invalidité ne sont pas prises en
 compte.88
 3 Pour le calcul de la rente de vieillesse, l’art. 39 est applicable par analogie.
+
+87
+88
+
+28
+
+Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
+24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
+
+172.220.141.1
+
 4 En cas de réinsertion, la prestation de sortie correspond à la part de l’avoir de
 
 vieillesse constituée conformément à l’al. 2 qui redevient active suite à la fin du
@@ -2110,23 +2125,8 @@ Etendue du droit à la rente d’invalidité
 
 La personne invalide a droit:
 a.
-88
-89
-90
 
 à un quart de rente, en cas d’invalidité de 40 % au moins au sens de la LAI;
-Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
-24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-Introduit par la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en
-vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-
-29
-
-172.220.141.1
-
-Personnel de la Confédération
 
 b.
 
@@ -2149,6 +2149,10 @@ Calcul de la rente d’invalidité
 
 cable à l’âge ordinaire de l’AVS (annexe 3). L’avoir de vieillesse pris en compte se
 compose:
+
+89
+90
+
 a.
 
 de l’avoir de vieillesse selon l’art. 36 que la personne assurée a accumulé
@@ -2159,9 +2163,20 @@ b.
 de la somme des bonifications de vieillesse selon l’art. 24, depuis la naissance du droit à la prestation d’invalidité jusqu’à l’âge de 65 ans. Le gain
 assuré au moment de la survenance de l’incapacité de travail invalidante est
 déterminant pour le montant des bonifications de vieillesse. D’éventuelles
+
+Introduit par la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en
+vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+
+29
+
+172.220.141.1
+
+Conseil fédéral et administration fédérale
+
 compensations du renchérissement accordées jusqu’au début du droit à la
 rente d’invalidité ne sont pas prises en compte.91
-
 2 L’avoir de vieillesse et les bonifications de vieillesse sont rémunérés à hauteur de
 
 2 %. L’art. 36b, al. 1 et 2, est applicable.92
@@ -2183,26 +2198,7 @@ pour le calcul de la rente d’invalidité.
 
 minants pour le calcul des rentes de survivants selon l’art. 46, al. 1, let. a, et l’art. 48,
 al. 1, let. a.
-
-91
-92
-93
-
-30
-
-Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF
-le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF
-le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
-
 Art. 58
-
-172.220.141.1
 
 Droit à une rente pour enfant du bénéficiaire d’une rente d’invalidité
 
@@ -2220,6 +2216,27 @@ d’invalidité
 
 La rente pour enfant des bénéficiaires de rentes d’invalidité s’élève à un sixième de
 la rente d’invalidité.
+
+91
+92
+93
+94
+
+30
+
+Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF
+le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF
+le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF
+le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
+
+172.220.141.1
 
 Chapitre 7
 Section 1
@@ -2246,11 +2263,6 @@ du droit du travail, au financement de la rente transitoire sollicitée.
 
 percevoir la rente transitoire, sa décision quant au mode de financement de sa part,
 celui-ci devant s’effectuer selon l’un des principes de calcul suivants:95
-
-94
-95
-96
-
 a.
 
 par une réduction immédiate et à vie de la rente de vieillesse à laquelle elle a
@@ -2264,18 +2276,6 @@ c.
 
 par une réduction à vie, dès l’âge ordinaire de l’AVS, de la rente de vieillesse à laquelle elle a droit selon l’art. 39 et des prestations qui découlent de
 cette rente (annexe 5, ch. I, tableau 1 ou 2).96
-Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF
-le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
-14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-
-31
-
-172.220.141.1
-
-Personnel de la Confédération
 
 4bis Si la personne assurée communique à PUBLICA sa décision relative au financement moins de trois mois avant la perception de la rente transitoire, les frais administratifs prévus par le règlement sur les coûts lui sont facturés.97
 5 Si la personne bénéficiaire d’une rente, qui avait opté pour le financement selon
@@ -2286,7 +2286,30 @@ survivants sont réduites de manière actuarielle (annexe 5, ch. II).98
 
 der le versement d’une rente transitoire que si elle procède au rachat selon l’al. 4,
 let. b.99
+
+95
+96
+97
+98
+99
+
+Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
+14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
+14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
+14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+
+31
+
+172.220.141.1
 Art. 61
+
+Conseil fédéral et administration fédérale
 
 Montant de la rente transitoire
 
@@ -2326,27 +2349,6 @@ il n’existe pas de droit à une rente AI.
 3 Il y a invalidité professionnelle partielle lorsque pour des raisons de santé, une
 
 personne assurée:
-
-97
-
-Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-98
-Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
-14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-99
-Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
-14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-100 Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
-24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-
-32
-
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
-
-172.220.141.1
-
 a.
 
 est devenue incapable d’exercer son activité actuelle ou une autre activité
@@ -2372,6 +2374,18 @@ du droit aux prestations découlant d’une invalidité professionnelle.
 
 personne bénéficiaire de la prestation, mais au plus tard lorsque celle-ci a droit à une
 rente de l’AI ou à une rente de vieillesse AVS, dans la mesure de ce droit, ou lorsque
+100
+
+32
+
+Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
+24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
+
+172.220.141.1
+
 le MedicalService, après examen, constate que l’invalidité professionnelle n’existe
 plus, dans la mesure de ce constat. Si l’AI verse des rentes rétroactives, les rentes de
 substitution AI payées en trop (art. 63, al. 1, let. b) doivent être remboursées à la
@@ -2401,19 +2415,7 @@ b.
 de la libération du paiement des cotisations d’épargne correspondant au taux
 d’invalidité professionnelle (art. 63, al. 6).
 
-101
-
-Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
-14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-102 Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-
-33
-
-172.220.141.1
 Art. 63
-
-Personnel de la Confédération
 
 Nature et montant de la prestation pour invalidité professionnelle
 
@@ -2438,6 +2440,20 @@ complète, pondérée d’après le taux d’occupation moyen. Les employeurs an
 
 professionnelle entière correspond à un sixième du montant de la rente d’invalidité
 professionnelle entière.
+
+101
+
+Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
+14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+102 Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+
+33
+
+172.220.141.1
+
+Conseil fédéral et administration fédérale
+
 5 Le droit à la prestation pour invalidité professionnelle existe dans la mesure du
 
 taux d’invalidité professionnelle.
@@ -2453,28 +2469,47 @@ Section 3
 Prestations en cas de plan social
 
 Art. 64103
-1 Si un employeur affilié à la caisse de prévoyance de la Confédération rompt les
+1 Si, compte tenu des dispositions relatives au droit du travail, les rapports de travail
 
-rapports de travail d’une personne assurée âgée de plus de 58 ans, sans qu’il y ait
-faute de cette dernière, la personne assurée a droit à une rente de vieillesse à vie et à
-une rente transitoire selon l’art. 61, financée par l’employeur.
-2 Le montant de la rente de vieillesse est défini selon l’art. 63, al. 2. L’art. 62, al. 9,
-est applicable par analogie au financement de la rente de vieillesse et de la rente
-transitoire. L’éventuel avoir d’épargne spécial peut être utilisé pour augmenter la
-rente de vieillesse.
-3 L’avoir de vieillesse et l’éventuel avoir d’épargne spécial peuvent être retirés sous
+sont résiliés selon un plan social, la personne assurée a droit à une rente de vieillesse
+à vie et à une rente transitoire selon l’art. 61, intégralement financée par
+l’employeur.
+2 Si la personne assurée est âgée de plus de 60 ans mais de moins de 63 ans au
 
-forme d’indemnité unique en capital conformément à l’art. 40.
+moment de la naissance du droit aux prestations de vieillesse, elle perçoit la rente de
+vieillesse qui lui reviendrait en cas de départ à la retraite après l’âge de 63 ans.
+L’avoir de vieillesse pris en compte se compose:
+a.
+
+de l’avoir de vieillesse selon l’art. 36 que la personne assurée a accumulé
+jusqu’à la naissance du droit aux prestations de vieillesse; et
+
+b.
+
+de la somme des bonifications de vieillesse selon l’art. 24, depuis la naissance du droit aux prestations de vieillesse jusqu’à l’âge de 63 ans; le gain
+assuré immédiatement avant la naissance du droit aux prestations de vieillesse est déterminant pour le montant des bonifications de vieillesse.
+
+3 Si la personne assurée a atteint l’âge de 63 ans au moment de la naissance du droit
+
+aux prestations de vieillesse, elle perçoit la rente de vieillesse selon l’art. 39.
+4 L’éventuel avoir d’épargne spécial peut être utilisé pour augmenter la rente de
+
+vieillesse définie selon les al. 2 et 3. L’avoir de vieillesse et l’éventuel avoir
+d’épargne spécial peuvent être retirés sous forme d’indemnité unique en capital
+conformément à l’art. 40.
+5 L’art. 62, al. 9, est applicable par analogie au financement de la rente de vieillesse
+
+selon l’al. 2 et de la rente transitoire.
 
 103
 
 34
 
-Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+Nouvelle teneur selon le ch. I de la D de l’OPC du 21 oct. 2014, approuvée par le CF le
+5 déc. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4569).
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 172.220.141.1
 
@@ -2540,7 +2575,7 @@ Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
 172.220.141.1
 Art. 68
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Prestations après la sortie de PUBLICA
 
@@ -2603,8 +2638,8 @@ Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
 
 36
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 Art. 72
 
@@ -2659,7 +2694,13 @@ proportion.
 
 tion des prestations. La Commission de la caisse définit les modalités dans un
 règlement sur les cas de rigueur.
+Art. 77
 
+Surindemnisation
+
+1 Les prestations pour survivants et d’invalidité de PUBLICA sont réduites dans la
+
+mesure où, ajoutées à d’autres revenus à prendre en compte, de même nature et
 108
 
 Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
@@ -2668,15 +2709,9 @@ Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
 37
 
 172.220.141.1
-Art. 77
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
-Surindemnisation
-
-1 Les prestations pour survivants et d’invalidité de PUBLICA sont réduites dans la
-
-mesure où, ajoutées à d’autres revenus à prendre en compte, de même nature et
 poursuivant le même but, elles dépassent 100 % du gain annuel dont on peut présumer que la personne intéressée est privée.109
 2 Si l’AA ou l’AM verse une rente d’invalidité au-delà de l’âge ordinaire de la
 retraite, la rente de vieillesse de PUBLICA, payable dès cette date, est traitée comme
@@ -2705,8 +2740,7 @@ les prestations de la prévoyance professionnelle;
 
 f.
 
-les prestations d’assurances privées aux coûts desquelles l’employeur a
-contribué au moins à hauteur de la moitié;
+les prestations d’assurances privées aux coûts desquelles l’employeur a contribué au moins à hauteur de la moitié;
 
 g.110 les revenus d’une activité lucrative exercée par les bénéficiaires de rentes
 d’invalidité ou le revenu de remplacement, ainsi que le revenu ou le revenu
@@ -2714,9 +2748,10 @@ de remplacement que ceux-ci ou celles-ci pourraient encore raisonnablement
 réaliser, à l’exception du revenu supplémentaire réalisé pendant l’exécution
 d’une mesure de nouvelle réadaptation au sens de l’art. 8a LAI.
 3bis Est également considérée comme revenu à prendre en compte selon l’al. 1 la part
-de l’avoir d’épargne spécial selon l’art. 43, al. 2, ou selon l’art. 55, al. 1, let. b, ou
-al. 2, perçue sous forme d’indemnité unique en capital, qui correspond aux cotisations d’épargne supplémentaires versées par l’employeur selon l’art. 36a, al. 2,
-let. abis.111
+de l’avoir d’épargne spécial selon l’art. 43, al. 2, ou selon l’art. 55, al. 1, let. b, ou 2,
+perçue sous forme d’indemnité unique en capital, qui correspond aux cotisations
+d’épargne supplémentaires versées par l’employeur selon l’art. 36a, al. 2, let. abis, et
+à la bonification unique selon l’art. 36a, al. 2, let. ater.111
 4 Après l’âge donnant droit à la rente de l’AVS (âge AVS), les prestations de vieil-
 
 lesse provenant d’assurances sociales et d’institutions de prévoyance suisses ou
@@ -2729,19 +2764,28 @@ régie par analogie par l’ordonnance du 16 septembre 1987 sur l’adaptation d
 rentes de survivants et d’invalidité en cours à l’évolution des prix112.113
 
 109
+110
+111
 
-Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
-19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-110 Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-111 Introduit par le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le
-14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
-112 RS 831.426.3
+112
+113
 
 38
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
+19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
+Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+Introduit par le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le
+14 juin 2013 (RO 2013 1783). Nouvelle teneur selon le ch. I de la D de l’OPC du
+21 oct. 2014, approuvée par le CF le 5 déc. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4569).
+RS 831.426.3
+Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
+19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
+
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 172.220.141.1
 
@@ -2786,18 +2830,16 @@ aux fins de prévoyance de PUBLICA.
 2 Les modalités concernant la détermination du cas de rigueur, le montant et la durée
 des prestations sont régis par le règlement sur les cas de rigueur arrêté par la Commission de la caisse.
 
-113
+114
 
-Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
-19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-114 Nouvelle teneur selon le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le
+Nouvelle teneur selon le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le
 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
 
 39
 
 172.220.141.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Chapitre 9
 
@@ -2861,8 +2903,8 @@ Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée p
 
 40
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 172.220.141.1
 
@@ -2932,7 +2974,7 @@ d’identité officielle.
 
 172.220.141.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 7 Si la personne assurée a, au cours des trois dernières années précédant le versement
 
@@ -3005,8 +3047,8 @@ Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée pa
 Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 172.220.141.1
 
@@ -3050,7 +3092,12 @@ l’art. 17 LFLP.128
 6 La prestation de sortie calculée conformément à l’al. 1 est augmentée de l’éventuel
 
 avoir d’épargne spécial (art. 36a).129
+Art. 86
 
+Rectification de prestations de sortie
+
+Si PUBLICA a versé une prestation de sortie trop basse, l’intérêt sur le paiement
+complémentaire est celui défini à l’art. 7 OLP (annexe 1, ch. 7).130
 125
 126
 127
@@ -3073,15 +3120,9 @@ Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2
 43
 
 172.220.141.1
-Art. 86
-
-Personnel de la Confédération
-
-Rectification de prestations de sortie
-
-Si PUBLICA a versé une prestation de sortie trop basse, l’intérêt sur le paiement
-complémentaire est celui défini à l’art. 7 OLP (annexe 1, ch. 7).130
 Art. 87
+
+Conseil fédéral et administration fédérale
 
 Participation de l’employeur au rachat
 
@@ -3143,6 +3184,13 @@ Maintien de la prévoyance dans des cas particuliers
 Si la personne assurée est transférée de la caisse de prévoyance de la Confédération
 à une autre caisse de prévoyance de PUBLICA, PUBLICA établit dans tous les cas
 un décompte, comme dans un cas de libre passage.
+Art. 90
+
+Restitution à PUBLICA de la prestation de sortie
+
+1 Si PUBLICA a l’obligation de verser des prestations de survivants ou d’invalidité
+
+après qu’elle a transféré la prestation de sortie à la nouvelle institution de prévoyance ou à une institution de libre passage, cette prestation de sortie, y compris les
 130
 
 Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
@@ -3154,18 +3202,11 @@ effet au 1er févr. 2009 (FF 2009 2363).
 
 44
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
-
-Art. 90
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 172.220.141.1
 
-Restitution à PUBLICA de la prestation de sortie
-
-1 Si PUBLICA a l’obligation de verser des prestations de survivants ou d’invalidité
-
-après qu’elle a transféré la prestation de sortie à la nouvelle institution de prévoyance ou à une institution de libre passage, cette prestation de sortie, y compris les
 intérêts (annexe 1, ch. 8), doit lui être restituée dans la mesure où la restitution est
 nécessaire pour accorder le paiement de prestations de survivants ou d’invalidité.133
 2 Si la prestation de sortie a été versée à la personne invalide ou à ses survivants, le
@@ -3205,6 +3246,10 @@ doivent être prises en compte.
 4 Jusqu’à l’âge de 50 ans, la personne assurée peut obtenir un montant jusqu’à
 
 concurrence de la prestation de sortie.
+5 Si la personne assurée est âgée de plus de 50 ans, elle peut obtenir au maximum le
+
+plus élevé des deux montants suivants:
+
 133
 
 Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
@@ -3220,11 +3265,8 @@ Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
 
 172.220.141.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
-5 Si la personne assurée est âgée de plus de 50 ans, elle peut obtenir au maximum le
-
-plus élevé des deux montants suivants:
 a.
 
 le montant de la prestation de sortie dont elle disposait à l’âge de 50 ans,
@@ -3286,7 +3328,9 @@ Art. 94
 Mise en gage
 
 1 La mise en gage doit être annoncée par écrit à PUBLICA.
+2 Le montant maximum pouvant être mis en gage correspond au montant maximum
 
+pouvant faire l’objet d’un versement anticipé.
 137
 
 Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
@@ -3296,14 +3340,11 @@ Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
 
 46
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 172.220.141.1
 
-2 Le montant maximum pouvant être mis en gage correspond au montant maximum
-
-pouvant faire l’objet d’un versement anticipé.
 3 Le consentement écrit du créancier gagiste est nécessaire pour affecter le montant
 
 mis en gage:
@@ -3364,7 +3405,7 @@ Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
 172.220.141.1
 Art. 97
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Calcul du droit aux prestations restant
 
@@ -3421,8 +3462,8 @@ Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée pa
 
 48
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 172.220.141.1
 
@@ -3486,11 +3527,10 @@ Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
 
 172.220.141.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 3 Les rentes octroyées en cas de résiliation administrative des rapports de service au
-sens de l’art. 32 des statuts de la CFA et de l’art. 43 des statuts de la CFP sont
-converties, à l’âge ordinaire de l’AVS, en rentes de vieillesse de même montant.
+sens de l’art. 32 des statuts de la CFA et de l’art. 43 des statuts de la CFP sont converties, à l’âge ordinaire de l’AVS, en rentes de vieillesse de même montant.
 4 Pour les rentes ayant pris naissance sous l’ancien droit qui ont été transférées selon
 
 l’al. 1, le présent règlement est applicable:
@@ -3563,8 +3603,8 @@ la première fois, avec effet après l’entrée en vigueur du présent règleme
 Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 172.220.141.1
 
@@ -3623,7 +3663,7 @@ Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le
 172.220.141.1
 Art. 106148
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Réinsertion de bénéficiaires d’une rente d’invalidité transférée149
 
@@ -3690,8 +3730,8 @@ Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée p
 Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 172.220.141.1
 
@@ -3730,6 +3770,45 @@ modification du 21 juin 2011, en cas de décès avant l’âge AVS de la personn
 bénéficiaire d’une rente de vieillesse ayant pris naissance entre le 1er juillet 2008 et
 l’entrée en vigueur de cette modification, est régie par analogie par l’art. 103, al. 4,
 let. b.
+Art. 108c158
+
+Dispositions transitoires relatives à la modification
+du 15 octobre 2013
+
+1 La réduction à vie dès l’âge AVS, consécutive à la rente transitoire perçue, des
+
+rentes de vieillesse ayant pris naissance entre le 1er juillet 2012 et l’entrée en vigueur
+de la modification du 15 octobre 2013 est régie par analogie par l’art. 103, al. 2.
+
+154
+155
+156
+157
+158
+
+Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
+24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en
+vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
+15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+Introduit par le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
+19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
+Introduit par le ch. I de la D de l’OPC du 15 oct. 2013, approuvée par le CF le
+20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2947).
+
+53
+
+172.220.141.1
+
+Conseil fédéral et administration fédérale
+
+2 La réduction des prestations pour survivants nées après l’entrée en vigueur de la
+
+modification du 15 octobre 2013, en cas de décès avant l’âge AVS de la personne
+bénéficiaire d’une rente de vieillesse ayant pris naissance entre le 1er juillet 2012 et
+l’entrée en vigueur de cette modification, est régie par analogie par l’art. 103, al. 4,
+let. b.
 
 Section 2
 
@@ -3737,29 +3816,19 @@ Entrée en vigueur
 
 Art. 109
 1 Le présent règlement entre en vigueur avec le contrat d’affiliation.
-
-154
-
-Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le
-24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-155 Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en
-vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-156 Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le
-15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-157 Introduit par le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le 19 oct.
-2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-
-53
-
-172.220.141.1
-
-Personnel de la Confédération
-
 2 Toute modification du règlement de prévoyance constitue une modification du
 
 contrat d’affiliation. Pour être valable, le consentement des partenaires au contrat
 d’affiliation et de l’organe paritaire est nécessaire.
-Annexes158
+
+54
+
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
+
+172.220.141.1
+
+Annexes159
 Annexe 1
 
 Intérêts
@@ -3796,6 +3865,9 @@ transitoire perçue
 II. Réduction à vie, dès l’âge AVS, de la rente mensuelle
 de vieillesse née entre le 1er juillet 2008 et le 30 juin 2012,
 suite à la rente transitoire perçue
+III. Réduction à vie, dès l’âge AVS, de la rente mensuelle
+de vieillesse née entre le 1er juillet 2012 et le 31 décembre
+2014, suite à la rente transitoire perçue
 
 Annexe 6a
 
@@ -3806,19 +3878,18 @@ Annexe 7
 
 Liste des abréviations
 
-158
-
-54
+159
 
 Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le
 19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+55
 
 172.220.141.1
 
-Annexe 1159
+Conseil fédéral et administration fédérale
+
+Annexe 1160
 (art. 8)
 
 Intérêts
@@ -3901,23 +3972,23 @@ Intérêt en cas de restitution des prestations de sortie
 L’intérêt minimal LPP à partir du 1er janvier 2013 est à définir.
 Rémunération de l’avoir de vieillesse l’année précédente: 1,50 %
 
-159
+160
+
+56
 
 Nouvelle teneur selon le ch. II al. 2 de la D de l’OPC du 26 juin 2012, approuvée par le
 CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
 
-55
-
-Personnel de la Confédération
-
 172.220.141.1
 
-Annexe 2160
+Personnes employées et bénéficiaires de rentes de la Caisse de prévoyance de la Confédération. R de prévoyance
+
+Annexe 2161
 (art. 32, al. 1)
 
 Rachat
 Avoir vieil. max. = montant maximum de l’avoir de vieillesse selon l’art. 36
-Avoir ES161 max. = montant maximum de l’avoir d’épargne spécial selon l’art. 36a
+Avoir ES max. = montant maximum de l’avoir d’épargne spécial selon l’art. 36a
 Standard (+0%)
 
 Standard (+2%)
@@ -3974,26 +4045,32 @@ Age
 37
 38
 39
-160
+40
+41
+161
+
+57
 
 0.00 %
-11.70 %
-22.96 %
-33.81 %
-44.25 %
-54.31 %
-63.98 %
-73.88 %
-83.50 %
-91.85 %
-101.93 %
-111.70 %
-121.28 %
-130.68 %
-144.33 %
-157.85 %
-171.24 %
-186.15 %
+12.75 %
+25.03 %
+36.84 %
+48.22 %
+59.18 %
+69.73 %
+80.51 %
+90.99 %
+101.18 %
+111.08 %
+121.73 %
+132.17 %
+142.41 %
+157.30 %
+172.04 %
+186.65 %
+202.90 %
+219.15 %
+237.54 %
 
 22
 23
@@ -4013,6 +4090,8 @@ Age
 37
 38
 39
+40
+41
 
 avoir ES
 max.
@@ -4022,20 +4101,22 @@ max.
 2.00 %
 3.93 %
 5.78 %
-7.57 %
+7.56 %
 9.28 %
 10.94 %
 12.63 %
 14.27 %
 15.87 %
-17.43 %
-19.10 %
-20.74 %
+17.42 %
+19.09 %
+20.73 %
 22.34 %
 24.13 %
-25.90 %
+25.89 %
 27.65 %
 29.65 %
+31.65 %
+33.96 %
 
 22
 23
@@ -4055,6 +4136,8 @@ max.
 37
 38
 39
+40
+41
 
 avoir ES
 max.
@@ -4062,22 +4145,24 @@ max.
 
 0.00 %
 4.00 %
-7.86 %
+7.85 %
 11.56 %
 15.13 %
-18.56 %
+18.57 %
 21.88 %
 25.26 %
 28.55 %
 31.74 %
 34.85 %
 38.19 %
-41.47 %
+41.46 %
 44.68 %
 48.25 %
 51.79 %
-55.30 %
-59.30 %
+55.29 %
+59.29 %
+63.29 %
+67.91 %
 
 22
 23
@@ -4097,29 +4182,33 @@ max.
 37
 38
 39
+40
+41
 
 avoir vieil.
 max.
 (en % Ga)
 
 0.00 %
-11.70 %
-23.04 %
-34.03 %
-44.68 %
-54.43 %
-63.96 %
-74.19 %
-83.35 %
-92.62 %
-101.83 %
-109.58 %
-117.38 %
-126.71 %
-139.25 %
-150.13 %
-161.02 %
-171.96 %
+12.75 %
+25.11 %
+37.08 %
+48.68 %
+59.32 %
+69.70 %
+80.85 %
+90.83 %
+100.93 %
+110.97 %
+119.41 %
+127.91 %
+138.08 %
+151.76 %
+163.63 %
+175.51 %
+187.44 %
+199.22 %
+212.77 %
 
 22
 23
@@ -4139,6 +4228,8 @@ max.
 37
 38
 39
+40
+41
 
 avoir ES
 max.
@@ -4147,10 +4238,10 @@ max.
 0.00 %
 2.00 %
 3.94 %
-5.81 %
-7.63 %
-9.31 %
-10.94 %
+5.82 %
+7.64 %
+9.30 %
+10.93 %
 12.68 %
 14.25 %
 15.83 %
@@ -4162,6 +4253,8 @@ max.
 24.58 %
 25.93 %
 27.29 %
+28.64 %
+30.25 %
 
 22
 23
@@ -4181,6 +4274,8 @@ max.
 37
 38
 39
+40
+41
 
 avoir ES
 max.
@@ -4188,22 +4283,24 @@ max.
 
 0.00 %
 4.00 %
-7.87 %
+7.88 %
 11.63 %
 15.27 %
 18.61 %
 21.87 %
-25.37 %
+25.36 %
 28.50 %
 31.66 %
 34.81 %
 37.46 %
-40.12 %
+40.13 %
 43.32 %
-46.52 %
+46.51 %
 49.17 %
 51.86 %
 54.58 %
+57.28 %
+60.50 %
 
 22
 23
@@ -4223,29 +4320,33 @@ max.
 37
 38
 39
+40
+41
 
 avoir vieil.
 max.
 (en % Ga)
 
 0.00 %
-14.30 %
-28.16 %
-41.59 %
-54.60 %
-66.53 %
-78.18 %
-90.68 %
-101.87 %
-113.20 %
-124.46 %
-133.93 %
-143.46 %
-154.87 %
-169.49 %
-182.09 %
-194.73 %
-207.44 %
+15.60 %
+30.72 %
+45.37 %
+59.57 %
+72.57 %
+85.29 %
+98.92 %
+111.13 %
+123.49 %
+135.77 %
+146.10 %
+156.50 %
+168.94 %
+184.85 %
+198.56 %
+212.31 %
+226.14 %
+239.79 %
+255.60 %
 
 22
 23
@@ -4265,6 +4366,8 @@ max.
 37
 38
 39
+40
+41
 
 avoir ES
 max.
@@ -4278,16 +4381,18 @@ max.
 4.65 %
 5.47 %
 6.34 %
-7.13 %
+7.12 %
 7.92 %
 8.70 %
-9.36 %
+9.37 %
 10.03 %
 10.83 %
 11.63 %
 12.29 %
 12.96 %
-13.64 %
+13.65 %
+14.32 %
+15.13 %
 
 22
 23
@@ -4307,6 +4412,8 @@ max.
 37
 38
 39
+40
+41
 
 avoir ES
 max.
@@ -4315,32 +4422,29 @@ max.
 0.00 %
 2.00 %
 3.94 %
-5.81 %
+5.82 %
 7.64 %
 9.30 %
 10.93 %
 12.68 %
 14.25 %
 15.83 %
-17.40 %
+17.41 %
 18.73 %
 20.06 %
 21.66 %
-23.25 %
+23.26 %
 24.58 %
 25.93 %
 27.29 %
+28.64 %
+30.25 %
 
-Nouvelle teneur selon le ch. II de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013
-(RO 2013 979).
-161 Nouvelle expression selon le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
-Il a été tenu compte de cette mod. dans tout le texte.
-
-56
-
-R de prévoyance pour les personnes employées et les bénéficiaires de rentes de la Caisse de prévoyance de la Confédération
+Nouvelle teneur selon le ch. II de la D de l’OPC du 15 oct. 2013, approuvée par le CF le 20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2947).
 
 172.220.141.1
+
+Conseil fédéral et administration fédérale
 
 Standard (+0%)
 
@@ -4380,36 +4484,32 @@ Age
 
 Age
 
-40 201.04 %
-41 217.90 %
-42 234.93 %
-43 254.46 %
-44 274.37 %
-45 294.68 %
-46 322.24 %
-47 350.33 %
-48 378.99 %
-49 408.21 %
-50 438.00 %
-51 468.38 %
-52 499.36 %
-53 530.95 %
-54 563.16 %
-55 596.01 %
-56 636.45 %
-57 677.69 %
-58 719.75 %
-59 762.63 %
-60 806.36 %
-61 850.94 %
-62 896.41 %
-63 942.77 %
-64 990.05 %
-65 1038.26 %
-66 1087.42 %
+42 256.10 %
+43 277.40 %
+44 299.12 %
+45 321.26 %
+46 351.29 %
+47 381.91 %
+48 413.14 %
+49 444.98 %
+50 477.45 %
+51 510.55 %
+52 544.31 %
+53 578.74 %
+54 613.84 %
+55 649.64 %
+56 693.69 %
+57 738.61 %
+58 784.41 %
+59 831.12 %
+60 878.75 %
+61 927.31 %
+62 976.83 %
+63 1027.33 %
+64 1078.82 %
+65 1131.33 %
+66 1184.87%
 
-40
-41
 42
 43
 44
@@ -4440,8 +4540,6 @@ avoir ES
 max.
 (en % Ga)
 
-31.65 %
-33.96 %
 36.29 %
 39.00 %
 41.77 %
@@ -4450,26 +4548,24 @@ max.
 50.41 %
 53.40 %
 56.45 %
-59.56 %
+59.57 %
 62.74 %
-65.97 %
-69.27 %
+65.98 %
+69.28 %
 72.64 %
 76.07 %
 79.57 %
 83.14 %
-86.77 %
-90.48 %
-94.26 %
+86.78 %
+90.49 %
+94.27 %
 98.13 %
 102.06 %
-106.08 %
+106.07 %
 110.16 %
 114.33 %
-118.58 %
+118.59 %
 
-40
-41
 42
 43
 44
@@ -4500,16 +4596,14 @@ avoir ES
 max.
 (en % Ga)
 
-63.30 %
-67.91 %
 72.57 %
 78.00 %
 83.54 %
 89.19 %
 94.94 %
-100.82 %
+100.81 %
 106.80 %
-112.90 %
+112.91 %
 119.13 %
 125.48 %
 131.95 %
@@ -4520,52 +4614,48 @@ max.
 166.28 %
 173.55 %
 180.97 %
-188.53 %
-196.26 %
+188.54 %
+196.25 %
 204.12 %
-212.15 %
+212.14 %
 220.32 %
 228.66 %
 237.17 %
 
 Un rachat est possible jusqu’à l’âge de 65 ans.
 
-57
+58
 
 avoir vieil.
 max.
 (en % Ga)
 
-40 182.76 %
-41 195.18 %
-42 207.64 %
-43 220.16 %
-44 230.60 %
-45 241.20 %
-46 262.35 %
-47 280.81 %
-48 299.31 %
-49 319.46 %
-50 350.16 %
-51 381.46 %
-52 413.38 %
-53 445.92 %
-54 479.11 %
-55 512.95 %
-56 554.35 %
-57 596.58 %
-58 639.63 %
-59 683.54 %
-60 728.31 %
-61 773.96 %
-62 820.51 %
-63 867.97 %
-64 916.38 %
-65 965.73 %
-66 1016.06 %
+42 226.36 %
+43 240.02 %
+44 251.41 %
+45 262.96 %
+46 286.03 %
+47 306.14 %
+48 326.32 %
+49 348.28 %
+50 381.75 %
+51 415.87 %
+52 450.66 %
+53 486.14 %
+54 522.32 %
+55 559.21 %
+56 604.33 %
+57 650.34 %
+58 697.26 %
+59 745.10 %
+60 793.88 %
+61 843.62 %
+62 894.34 %
+63 946.07 %
+64 998.81 %
+65 1052.59 %
+66 1107.43 %
 
-40
-41
 42
 43
 44
@@ -4596,230 +4686,16 @@ avoir ES
 max.
 (en % Ga)
 
-28.64 %
-30.25 %
-31.88 %
-33.51 %
-34.83 %
-36.18 %
-37.70 %
-38.84 %
-40.02 %
-41.46 %
-44.27 %
-47.14 %
-50.07 %
-53.06 %
-56.10 %
-59.21 %
-62.38 %
-65.60 %
-68.90 %
-72.25 %
-75.68 %
-79.17 %
-82.73 %
-86.37 %
-90.06 %
-93.84 %
-97.69 %
-
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-
-avoir ES
-max.
-(en % Ga)
-
-57.27 %
-60.51 %
-63.75 %
-67.02 %
-69.66 %
-72.35 %
-75.39 %
-77.68 %
-80.05 %
-82.91 %
-88.54 %
-94.29 %
-100.14 %
-106.12 %
-112.21 %
-118.42 %
-124.76 %
-131.21 %
-137.80 %
-144.51 %
-151.36 %
-158.34 %
-165.46 %
-172.73 %
-180.13 %
-187.68 %
-195.38 %
-
-avoir vieil.
-max.
-(en % Ga)
-
-40 219.99 %
-41 234.51 %
-42 249.08 %
-43 263.72 %
-44 275.88 %
-45 288.23 %
-46 311.45 %
-47 331.50 %
-48 351.64 %
-49 373.75 %
-50 408.21 %
-51 443.35 %
-52 479.19 %
-53 515.73 %
-54 552.99 %
-55 590.99 %
-56 636.63 %
-57 683.18 %
-58 730.64 %
-59 779.04 %
-60 828.39 %
-61 878.71 %
-62 930.03 %
-63 982.35 %
-64 1035.71 %
-65 1090.12 %
-66 1145.60 %
-
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-
-avoir ES
-max.
-(en % Ga)
-
-14.32 %
-15.13 %
-15.94 %
-16.76 %
-17.42 %
-18.09 %
-18.85 %
-19.42 %
-20.01 %
-20.72 %
-22.14 %
-23.58 %
-25.04 %
-26.53 %
-28.06 %
-29.61 %
-31.19 %
-32.80 %
-34.45 %
-36.13 %
-37.84 %
-39.59 %
-41.36 %
-43.18 %
-45.03 %
-46.92 %
-48.84 %
-
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-
-avoir ES
-max.
-(en % Ga)
-
-28.64 %
-30.25 %
 31.87 %
 33.51 %
 34.83 %
 36.18 %
-37.70 %
+37.69 %
 38.84 %
 40.02 %
 41.45 %
 44.27 %
-47.15 %
+47.14 %
 50.07 %
 53.06 %
 56.11 %
@@ -4833,29 +4709,224 @@ max.
 82.73 %
 86.36 %
 90.06 %
-93.83 %
-97.68 %
+93.84 %
+97.69 %
+
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+
+avoir ES
+max.
+(en % Ga)
+
+63.75 %
+67.02 %
+69.66 %
+72.36 %
+75.39 %
+77.68 %
+80.05 %
+82.91 %
+88.54 %
+94.29 %
+100.15 %
+106.12 %
+112.21 %
+118.42 %
+124.76 %
+131.21 %
+137.80 %
+144.51 %
+151.36 %
+158.34 %
+165.46 %
+172.72 %
+180.13 %
+187.68 %
+195.38 %
+
+avoir vieil.
+max.
+(en % Ga)
+
+42 271.45 %
+43 287.39 %
+44 300.62 %
+45 314.05 %
+46 339.33 %
+47 361.14 %
+48 383.06 %
+49 407.12 %
+50 444.64 %
+51 482.91 %
+52 521.92 %
+53 561.71 %
+54 602.27 %
+55 643.64 %
+56 693.37 %
+57 744.09 %
+58 795.80 %
+59 848.53 %
+60 902.30 %
+61 957.13 %
+62 1013.04 %
+63 1070.05 %
+64 1128.18 %
+65 1187.46 %
+66 1247.91 %
+
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+
+avoir ES
+max.
+(en % Ga)
+
+15.94 %
+16.75 %
+17.41 %
+18.09 %
+18.85 %
+19.42 %
+20.01 %
+20.73 %
+22.14 %
+23.57 %
+25.04 %
+26.53 %
+28.05 %
+29.61 %
+31.19 %
+32.80 %
+34.45 %
+36.13 %
+37.84 %
+39.59 %
+41.37 %
+43.18 %
+45.03 %
+46.92 %
+48.84 %
+
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+
+avoir ES
+max.
+(en % Ga)
+
+31.87 %
+33.51 %
+34.83 %
+36.18 %
+37.69 %
+38.84 %
+40.02 %
+41.45 %
+44.27 %
+47.14 %
+50.07 %
+53.06 %
+56.11 %
+59.21 %
+62.38 %
+65.61 %
+68.90 %
+72.26 %
+75.68 %
+79.17 %
+82.73 %
+86.36 %
+90.06 %
+93.84 %
+97.69 %
 
 172.220.141.1
 
-Personnel de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 Exemple:
 Age
 
-Avoir de vieillesse
-
-Gain assuré
-
 50
+
+Avoir de vieillesse
 
 Fr. 350 000.00
 
-Fr. 100 000.00
+Gain assuré
 
-Avoir vieil. max. =
-* Avoir ES max. =
-** =
+Fr. 100 000.00
 
 Standard (0 %)
 
@@ -4869,18 +4940,17 @@ Avoir ES max.*
 
 Avoir ES max.*
 
-438.00 %
+477.45%
 
-59.56 %**
+59.57%**
 
 119.13 %**
 
-montant maximum de l’avoir de vieillesse selon l’art. 36
-montant maximum de l’avoir d’épargne spécial selon l’art. 36a
-montant supplémentaire maximum de l’avoir d’épargne spécial obtenu
-avec des cotisations de 2 % ou 4 % par rapport au montant maximum de
-l’avoir de vieillesse (sans cotisations d’épargne volontaires)
-
+Avoir vieil. max. = montant maximum de l’avoir de vieillesse selon l’art. 36
+* Avoir ES max. = montant maximum de l’avoir d’épargne spécial selon l’art. 36a
+** Avoir ES max. = montant supplémentaire maximum de l’avoir d’épargne spécial obtenu
+avec des cotisations de 2 % ou 4 % par rapport au montant maximum
+de l’avoir de vieillesse (sans cotisations d’épargne volontaires)
 Avoir vieil. max. plan standard
 (sans cotisations d’épargne volontaires) à l’âge de 50 ans:
 Avoir de vieillesse constitué à l’âge de 50 ans:
@@ -4889,82 +4959,85 @@ Montant de rachat maximum à l’âge de 50 ans, standard (0 %):
 Avoir vieil. max. plan standard
 (sans cotisations d’épargne volontaires) à l’âge de 50 ans:
 Avoir ES max. plan standard (+2 %) à l’âge de 50 ans:
-
 Avoir de vieillesse constitué à l’âge de 50 ans:
 Différence:
 Montant de rachat maximum à l’âge de 50 ans, standard (+2 %):
 
-Fr. 438 000.00
-(Fr. 100 000.00 × 438.00 %)
+Fr. 477 450.00
+(Fr. 100 000.00 × 477.45 %)
 – Fr. 350 000.00
-Fr. 88 000.00
-Fr. 88 000.00
-Fr. 438 000.00
-Fr. 59 560.00
-(Fr. 100 000.00 × 59.56 %)
+Fr. 127 450.00
+Fr. 127 450.00
+Fr. 477 450.00
+Fr. 59 570.00
+(Fr. 100 000.00 × 59.57 %)
 – Fr. 350 000.00
-Fr. 147 560.00
-Fr. 147 560.00
+Fr. 187 020.00
+Fr. 187 020.00
 
 Avoir vieil. max. supplémentaire provenant de cotisations d’épargne
-volontaires dans le plan standard (+2 %) par rapport au montant maximum de l’avoir de vieillesse dans le plan standard (sans cotisations
+volontaires dans le plan standard (+2 %) par rapport au montant
+maximum de l’avoir de vieillesse dans le plan standard (sans cotisations
 d’épargne volontaires)
 Avoir. vieil. max. plan standard
 (sans cotisations d’épargne volontaires) à l’âge de 50 ans:
 Avoir ES max. plan standard (+4 %) à l’âge de 50 ans:
-
 Avoir de vieillesse constitué à l’âge de 50 ans:
 Différence:
 Montant de rachat maximum à l’âge de 50 ans, standard (+4 %):
 
-Fr. 438 000.00
+Fr. 59 570.00
+Fr. 477 450.00
+
 Fr. 119 130.00
 (Fr. 100 000.00 × 119.13 %)
 – Fr. 350 000.00
-Fr. 207 130.00
-Fr. 207 130.00
+Fr. 246 580.00
+Fr. 246 580.00
 
 Avoir vieil. max. supplémentaire provenant de cotisations d’épargne
-volontaires dans le plan standard (+4 %) par rapport au montant maximum de l’avoir de vieillesse dans le plan standard (sans cotisations
+volontaires dans le plan standard (+4 %) par rapport au montant
+maximum de l’avoir de vieillesse dans le plan standard (sans cotisations
 d’épargne volontaires)
-
-58
-
-Fr. 59 560.00
 
 Fr. 119 130.00
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+59
 
 172.220.141.1
 
+Conseil fédéral et administration fédérale
+
 Annexe 3162
-(art. 39, 46 et 57)
+(art. 39, al. 2, et 57, al. 1)
 
 Taux de conversion
 Age
 
 Taux de conversion
 
+58
+59
 60
 61
 62
 63
 
+4,80 %
+4,90 %
+5,01 %
+5,12 %
+5,24 %
+5,37 %
+5,45 %
 5,51 %
-5,62 %
-5,74 %
-5,87 %
-5,95 %
-6,00 %
-6,15 %
-6,15 %
-6,30 %
-6,47 %
-6,65 %
-6,84 %
-7,04 %
+5,65 %
+5,65 %
+5,82 %
+5,98 %
+6,16 %
+6,35 %
+6,56 %
 
 hommes*
 femmes*
@@ -4980,21 +5053,22 @@ femmes*
 
 162
 
-Nouvelle teneur selon le ch. II de la D de l’OPC du 21 juin 2011, approuvée par le CF le
-19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
+60
 
-59
+Nouvelle teneur selon le ch. II de la D de l’OPC du 15 oct. 2013, approuvée par le CF le
+20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2947).
 
 172.220.141.1
 
-Personnel de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 Annexe 4163
 (art. 60, al. 4, let. a et b)
 
 Rente transitoire
-I. Réduction immédiate et à vie de la rente mensuelle de vieillesse dès le début
-de la perception de la rente transitoire (art. 60, al. 4, let. a)
+I. Réduction immédiate et à vie de la rente mensuelle de vieillesse dès le
+début de la perception de la rente transitoire (art. 60, al. 4, let. a)
 Tableau 1: âge AVS 65
 
 Age au début
@@ -5021,46 +5095,46 @@ Mois
 
 5
 
-249.25
-207.05
-161.40
-112.00
-58.40
+230.30
+191.05
+148.75
+103.10
+53.65
 0.00
 
-245.75
-203.25
-157.30
-107.55
-53.55
-0.00
-
-242.20
-199.45
-153.15
-103.05
-48.65
-0.00
-
-238.70
-195.65
-149.05
-98.60
-43.80
-0.00
-
-235.20
-191.85
+227.05
+187.55
 144.95
-94.15
-38.95
+99.00
+49.20
 0.00
 
-231.65
-188.05
-140.80
-89.65
-34.05
+223.75
+184.00
+141.15
+94.85
+44.70
+0.00
+
+220.50
+180.50
+137.35
+90.75
+40.25
+0.00
+
+217.20
+176.95
+133.55
+86.60
+35.75
+0.00
+
+213.95
+173.45
+129.75
+82.50
+31.30
 0.00
 
 Age au début
@@ -5070,8 +5144,6 @@ de la rente
 Mois
 
 163
-
-60
 
 60
 61
@@ -5092,55 +5164,56 @@ Mois
 
 11
 
-228.15
-184.25
-136.70
-85.20
-29.20
+210.70
+169.90
+125.95
+78.40
+26.85
 0.00
 
-224.65
-180.40
-132.60
-80.75
-24.35
+207.40
+166.40
+122.10
+74.25
+22.35
 0.00
 
-221.10
-176.60
-128.45
-76.25
-19.45
+204.15
+162.85
+118.30
+70.15
+17.90
 0.00
 
-217.60
-172.80
-124.35
-71.80
-14.60
+200.85
+159.35
+114.50
+66.00
+13.40
 0.00
 
-214.10
-169.00
-120.25
-67.35
-9.75
+197.60
+155.80
+110.70
+61.90
+8.95
 0.00
 
-210.55
-165.20
-116.10
-62.85
-4.85
+194.30
+152.30
+106.90
+57.75
+4.45
 0.00
 
-Nouvelle teneur selon le ch. II de la D de l’OPC du 21 juin 2011, approuvée par le CF le
-19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
+Nouvelle teneur selon le ch. II de la D de l’OPC du 15 oct. 2013, approuvée par le CF le
+20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2947).
+
+61
 
 172.220.141.1
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Conseil fédéral et administration fédérale
 
 Tableau 2: âge AVS 64
 
@@ -5167,41 +5240,1053 @@ Mois
 
 5
 
-213.10
-166.25
-115.45
+197.35
+153.80
+106.65
+55.55
+0.00
+
+193.70
+149.85
+102.40
+50.90
+0.00
+
+190.10
+145.95
+98.15
+46.30
+0.00
+
+186.45
+142.00
+93.90
+41.65
+0.00
+
+182.85
+138.10
+89.60
+37.05
+0.00
+
+179.20
+134.15
+85.35
+32.40
+0.00
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+175.60
+130.25
+81.10
+27.80
+0.00
+
+171.95
+126.30
+76.85
+23.15
+0.00
+
+168.30
+122.35
+72.60
+18.50
+0.00
+
+164.70
+118.45
+68.35
+13.90
+0.00
+
+161.05
+114.50
+64.05
+9.25
+0.00
+
+157.45
+110.60
+59.80
+4.65
+0.00
+
+Age au début
+de la perception
+de la rente
+
+Mois
+60
+61
+62
+63
+64
+
+Explication:
+1. Les montants figurant dans les tableaux 1 et 2 correspondent à la réduction de la
+rente par millier de francs de rente transitoire perçue, si la personne bénéficiaire
+d’une rente transitoire finance elle-même la totalité de la rente transitoire.
+2. Si, conformément aux dispositions de l’OPers relatives au droit du travail, une
+participation de l’employeur au financement est prévue, les montants figurant dans
+les tableaux 1 et 2 doivent être pondérés en fonction du pourcentage financé par la
+personne assurée.
+Exemple 1:
+La rente transitoire (RT) s’élève à 27 840 francs par an (2320 fr. par mois). Elle est
+servie dès l’âge de 60 ans. L’employeur prend en charge 50 % du coût.
+Calcul:
+Montant selon tableau 1 ou 2 × part du salarié × (RT mensuelle/1000) = réduction à
+vie de la rente de vieillesse par mois.
+
+62
+
+a.
+
+âge AVS 65:
+230.30 × 0,5 × 2,32 = Fr. 267.15
+
+b.
+
+âge AVS 64:
+197.35 × 0,5 × 2,32 = Fr. 228.95
+
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
+
+172.220.141.1
+
+II. Rachat de la réduction de la rente mensuelle de vieillesse en cas de
+réduction immédiate et à vie (art. 60, al. 4, let. b)
+Valeur actuelle pour le rachat de la réduction de la rente
+Age
+
+Hommes
+
+Femmes
+
+60
+61
+62
+63
+64
+65
+
+20,064
+19,646
+19,220
+18,786
+18,344
+17,893
+
+19,099
+18,656
+18,203
+17,741
+17,271
+16,792
+
+Exemple 2:
+La personne assurée prend sa retraite à 60 ans et perçoit une rente transitoire.
+L’employeur participe au financement de cette rente à raison de 50 %.
+La personne assurée souhaite éviter la réduction à vie de la rente de vieillesse et
+rachète cette réduction par un versement unique.
+Calcul:
+(facteur selon chiffre II × réduction mensuelle [selon exemple 1] × 12) = part du
+salarié = montant du versement unique
+a.
+
+âge AVS 65:
+20,064 × 267.15 × 12 = Fr. 64 321.15
+
+b.
+
+âge AVS 64:
+19,099 × 228.95 × 12 = Fr. 52 472.60
+
+63
+
+172.220.141.1
+
+Conseil fédéral et administration fédérale
+
+Annexe 5164
+(art. 60, al. 4, let. c, et 5)
+
+Rente transitoire
+I. Réduction à vie, dès l’âge AVS, de la rente mensuelle de vieillesse
+suite à la rente transitoire perçue (art. 60, al. 4, let. c)
+Tableau 1: âge AVS 65
+
+Age au début
+de la perception
+de la rente
+
+Mois
+60
+61
+62
+63
+64
+65
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+304.70
+239.70
+176.75
+115.85
+56.95
+0.00
+
+299.30
+234.45
+171.70
+110.95
+52.20
+0.00
+
+293.85
+229.20
+166.60
+106.05
+47.45
+0.00
+
+288.45
+223.95
+161.55
+101.15
+42.70
+0.00
+
+283.05
+218.70
+156.45
+96.20
+37.95
+0.00
+
+277.60
+213.45
+151.40
+91.30
+33.20
+0.00
+
+Age au début
+de la perception
+de la rente
+
+Mois
+
+164
+
+64
+
+60
+61
+62
+63
+64
+65
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+272.20
+208.25
+146.30
+86.40
+28.50
+0.00
+
+266.80
+203.00
+141.25
+81.50
+23.75
+0.00
+
+261.35
+197.75
+136.15
+76.60
+19.00
+0.00
+
+255.95
+192.50
+131.10
+71.70
+14.25
+0.00
+
+250.55
+187.25
+126.00
+66.75
+9.50
+0.00
+
+245.10
+182.00
+120.95
+61.85
+4.75
+0.00
+
+Nouvelle teneur selon le ch. II de la D de l’OPC du 15 oct. 2013, approuvée par le CF le
+20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2947).
+
+172.220.141.1
+
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
+
+Tableau 2: âge AVS 64
+
+Age au début
+de la perception
+de la rente
+
+Mois
+60
+61
+62
+63
+64
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+246.95
+182.35
+119.65
+58.90
+0.00
+
+241.55
+177.15
+114.60
+54.00
+0.00
+
+236.20
+171.90
+109.55
+49.10
+0.00
+
+230.80
+166.70
+104.45
+44.20
+0.00
+
+225.40
+161.45
+99.40
+39.25
+0.00
+
+220.05
+156.25
+94.35
+34.35
+0.00
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+214.65
+151.00
+89.30
+29.45
+0.00
+
+209.25
+145.80
+84.20
+24.55
+0.00
+
+203.90
+140.55
+79.15
+19.65
+0.00
+
+198.50
+135.35
+74.10
+14.75
+0.00
+
+193.10
+130.10
+69.05
+9.80
+0.00
+
+187.75
+124.90
+63.95
+4.90
+0.00
+
+Age au début
+de la perception
+de la rente
+
+Mois
+60
+61
+62
+63
+64
+
+Explication:
+1. Les montants figurant dans les tableaux 1 et 2 correspondent à la réduction de la
+rente par millier de francs de rente transitoire perçue, si la personne bénéficiaire
+d’une rente transitoire finance elle-même la totalité de la rente transitoire.
+2. Si, conformément aux dispositions de l’OPers relatives au droit du travail, une
+participation de l’employeur au financement est prévue, les montants figurant dans
+les tableaux 1 et 2 doivent être pondérés en fonction du pourcentage financé par la
+personne assurée.
+Exemple 1:
+La rente transitoire s’élève à 27 840 francs par an (2320 fr. par mois). Elle est servie
+dès l’âge de 60 ans. L’employeur prend en charge 50 % du coût.
+Calcul:
+Montant selon tableau 1 ou 2 × part du salarié × (RT mensuelle/1000) = réduction à
+vie de la rente de vieillesse par mois.
+a.
+
+âge AVS 65:
+304.70 × 0.5 × 2.32 = Fr. 353.45
+
+65
+
+172.220.141.1
+b.
+
+Conseil fédéral et administration fédérale
+
+âge AVS 64:
+246.95 × 0.5 × 2.32 = Fr. 286.45
+
+II. Réduction des rentes de survivants (art. 60, al. 5)
+Taux d’atténuation applicable à la réduction à vie prévue
+dès l’âge de l’AVS, en cas de décès avant l’âge de l’AVS
+Age au début de
+la perception de la rente
+60
+61
+62
+63
+64
+65
+
+a. âge AVS 65
+
+b. âge AVS 64
+
+4,9 %
+5,1 %
+5,3 %
+5,5 %
+5,8 %
+0,0 %
+
+5,0 %
+5,2 %
+5,4 %
+5,7 %
+0,0 %
+
+Exemple de calcul:
+Un assuré prend sa retraite à 60 ans et a droit à une rente de vieillesse de
+6000 francs par mois. Il perçoit une rente transitoire de 2320 francs par mois. Il
+décède à l’âge de 63 ans.
+Calcul de la rente de viduité ou de partenaire:
+1. L’âge de la retraite détermine le taux d’atténuation applicable à la réduction
+à vie.
+ Pour un homme de 60 ans, il est de 4,9 %.
+2. Ce taux doit être multiplié par le nombre d’années séparant l’âge de l’assuré
+au moment de son décès de l’âge ordinaire de l’AVS.
+ L’assuré est mort à 63 ans, la différence entre l’âge au moment du décès et
+l’âge de l’AVS est donc de 2 ans.
+ Le taux d’atténuation applicable à la réduction à vie prévue pour la rente
+de vieillesse mensuelle dès l’âge de l’AVS est de 2 × 4,9 %. = 9,8 %.
+3. Le montant de la réduction à vie de la rente mensuelle de vieillesse dès l’âge
+de l’AVS doit être atténué à hauteur de ce taux.
+ La réduction mensuelle à l’âge de l’AVS, en cas de retraite à 60 ans, est de
+353 francs 45 (selon annexe 5, ch. I, exemple 1, let. a) et elle est atténuée
+de 34 francs 65 (9,8 % de 353 fr. 45). La réduction définitive s’élève ainsi
+à 318 francs 80.
+4. La rente de vieillesse réduite s’élève donc à 5681 francs 20 (6000 fr. –
+318 fr. 80), et la rente de survivants à 3787 francs 45 (⅔ de la rente de vieillesse
+réduite).
+
+66
+
+172.220.141.1
+
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
+
+Annexe 6165
+(art. 103, al. 2, 108b, al. 1 et 108c, al. 1)
+
+Rente transitoire
+I. Réduction à vie, dès l’âge AVS, de la rente mensuelle de vieillesse
+née avant le 1er juillet 2008, suite à la rente transitoire perçue
+(art. 103, al. 2)
+Tableau 1: âge AVS 65
+
+Age au début
+de la perception
+de la rente
+
+Mois
+60
+61
+62
+63
+64
+65
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+196.40
+153.10
+111.90
+72.65
+35.35
+0.00
+
+192.80
+149.65
+108.65
+69.55
+32.40
+0.00
+
+189.20
+146.25
+105.35
+66.45
+29.45
+0.00
+
+185.60
+142.80
+102.10
+63.35
+26.50
+0.00
+
+181.95
+139.35
+98.80
 60.20
+23.55
 0.00
 
-209.20
-162.00
-110.85
-55.20
+178.35
+135.95
+95.55
+57.10
+20.60
 0.00
 
-205.30
-157.80
-106.25
-50.15
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+174.75
+132.50
+92.30
+54.00
+17.70
 0.00
 
-201.40
-153.55
-101.65
-45.15
+171.15
+129.05
+89.00
+50.90
+14.75
 0.00
 
-197.50
+167.55
+125.65
+85.75
+47.80
+11.80
+0.00
+
+163.95
+122.20
+82.45
+44.70
+8.85
+0.00
+
+160.30
+118.75
+79.20
+41.55
+5.90
+0.00
+
+156.70
+115.35
+75.90
+38.45
+2.95
+0.00
+
+Age au début
+de la perception
+de la rente
+
+Mois
+
+165
+
+60
+61
+62
+63
+64
+65
+
+Nouvelle teneur selon le ch. II de la D de l’OPC du 15 oct. 2013, approuvée par le CF le
+20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2947).
+
+67
+
+172.220.141.1
+
+Conseil fédéral et administration fédérale
+
+Tableau 2: âge AVS 64
+
+Age au début
+de la perception
+de la rente
+
+Mois
+60
+61
+62
+63
+64
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
 149.30
-97.05
-40.15
+109.15
+70.90
+34.55
 0.00
 
-193.60
-145.10
-92.45
-35.10
+145.95
+105.95
+67.85
+31.65
 0.00
+
+142.60
+102.80
+64.85
+28.80
+0.00
+
+139.25
+99.60
+61.80
+25.90
+0.00
+
+135.90
+96.40
+58.80
+23.05
+0.00
+
+132.55
+93.20
+55.75
+20.15
+0.00
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+129.25
+90.05
+52.75
+17.30
+0.00
+
+125.90
+86.85
+49.70
+14.40
+0.00
+
+122.55
+83.65
+46.65
+11.50
+0.00
+
+119.20
+80.45
+43.65
+8.65
+0.00
+
+115.85
+77.30
+40.60
+5.75
+0.00
+
+112.50
+74.10
+37.60
+2.90
+0.00
+
+Age au début
+de la perception
+de la rente
+
+Mois
+60
+61
+62
+63
+64
+
+Explication:
+Les montants figurant dans les tableaux 1 et 2 correspondent à la réduction de la
+rente par millier de francs de rente transitoire perçue selon l’ancien droit, en cas de
+financement par moitié par la personne bénéficiaire de la rente.
+Exemple:
+La rente transitoire s’élève à 26 520 francs par an (2210 fr. par mois). Elle est servie
+dès l’âge de 60 ans.
+Calcul:
+Facteur selon tableau 1 ou 2 × (RT mensuelle/1000) = réduction à vie de la rente de
+vieillesse par mois.
+
+68
+
+a.
+
+âge AVS 65:
+196.40 × 2,21 = Fr. 434.05
+
+b.
+
+âge AVS 64:
+149.30 × 2,21 = Fr. 329.95
+
+172.220.141.1
+
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
+
+II. Réduction à vie, dès l’âge AVS, de la rente mensuelle de vieillesse
+née entre le 1er juillet 2008 et le 30 juin 2012, suite à la rente transitoire
+perçue (art. 108b, al. 1)
+Tableau 1: âge AVS 65
+
+Age au début
+de la perception
+de la rente
+
+Mois
+60
+61
+62
+63
+64
+65
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+368.20
+287.90
+210.85
+137.30
+67.00
+0.00
+
+361.50
+281.50
+204.70
+131.45
+61.40
+0.00
+
+354.80
+275.05
+198.60
+125.60
+55.85
+0.00
+
+348.15
+268.65
+192.45
+119.75
+50.25
+0.00
+
+341.45
+262.20
+186.35
+113.85
+44.65
+0.00
+
+334.75
+255.80
+180.20
+108.00
+39.10
+0.00
+
+Age au début
+de la perception
+de la rente
+
+Mois
+60
+61
+62
+63
+64
+65
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+328.05
+249.40
+174.10
+102.15
+33.50
+0.00
+
+321.35
+242.95
+167.95
+96.30
+27.90
+0.00
+
+314.65
+236.55
+161.80
+90.45
+22.35
+0.00
+
+308.00
+230.10
+155.70
+84.60
+16.75
+0.00
+
+301.30
+223.70
+149.55
+78.70
+11.15
+0.00
+
+294.60
+217.25
+143.45
+72.85
+5.60
+0.00
+
+Tableau 2: âge AVS 64
+
+Age au début
+de la perception
+de la rente
+
+Mois
+60
+61
+62
+63
+64
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+280.30
+205.50
+133.85
+65.40
+0.00
+
+274.05
+199.55
+128.15
+59.95
+0.00
+
+267.85
+193.55
+122.45
+54.50
+0.00
+
+261.60
+187.60
+116.75
+49.05
+0.00
+
+255.35
+181.60
+111.05
+43.60
+0.00
+
+249.15
+175.65
+105.35
+38.15
+0.00
+
+69
+
+172.220.141.1
+
+Conseil fédéral et administration fédérale
 
 Age au début
 de la perception
@@ -5226,133 +6311,77 @@ Mois
 
 11
 
-189.70
-140.85
-87.85
-30.10
+242.90
+169.70
+99.65
+32.70
 0.00
 
-185.75
-136.60
-83.20
-25.10
+236.65
+163.70
+93.90
+27.25
 0.00
 
-181.85
-132.40
-78.60
-20.05
+230.45
+157.75
+88.20
+21.80
 0.00
 
-177.95
-128.15
-74.00
-15.05
+224.20
+151.75
+82.50
+16.35
 0.00
 
-174.05
-123.90
-69.40
-10.05
+217.95
+145.80
+76.80
+10.90
 0.00
 
-170.15
-119.70
-64.80
-5.00
+211.75
+139.80
+71.10
+5.45
 0.00
 
 Explication:
 1. Les montants figurant dans les tableaux 1 et 2 correspondent à la réduction de la
-rente par milliers de francs de rente transitoire perçue, si la personne bénéficiaire
+rente par millier de francs de rente transitoire perçue, si la personne bénéficiaire
 d’une rente transitoire finance elle-même la totalité de la rente transitoire.
 2. Si, conformément aux dispositions de l’OPers relatives au droit du travail, une
 participation de l’employeur au financement est prévue, les montants figurant dans
 les tableaux 1 et 2 doivent être pondérés en fonction du pourcentage financé par la
 personne assurée.
-Exemple 1:
-La rente transitoire (RT) s’élève à Fr. 27 840 par an (Fr. 2320 par mois). Elle est
-servie dès l’âge de 60 ans. L’employeur prend en charge 50 % du coût.
+Exemple:
+La rente transitoire s’élève à 26 520 francs par an (2210 fr. par mois). Elle est servie
+dès l’âge de 60 ans. L’employeur prend en charge 50 % du coût total.
 Calcul:
 Montant selon tableau 1 ou 2 × part du salarié × (RT mensuelle/1000) = réduction à
 vie de la rente de vieillesse par mois.
-a.
 
-âge AVS 65:
-249.25 × 0,5 × 2,32 = Fr. 289.15
-
-b.
-
-âge AVS 64:
-213.10 × 0,5 × 2,32 = Fr. 247.20
-61
-
-172.220.141.1
-
-Personnel de la Confédération
-
-II. Rachat de la réduction de la rente mensuelle de vieillesse en cas de réduction
-immédiate et à vie (art. 60, al. 4, let. b)
-Valeur actuelle pour le rachat de la réduction de la rente
-Age
-
-Hommes
-
-Femmes
-
-60
-61
-62
-63
-64
-65
-
-18,218
-17,878
-17,529
-17,171
-16,805
-16,429
-
-17,447
-17,080
-16,704
-16,318
-15,923
-15,518
-
-Exemple 2:
-La personne assurée prend sa retraite à 60 ans et perçoit une rente transitoire.
-L’employeur participe au financement de cette rente à raison de 50 %.
-La personne assurée souhaite éviter la réduction à vie de la rente de vieillesse et
-rachète cette réduction par un versement unique.
-Calcul:
-(facteur selon chiffre II × réduction mensuelle [selon exemple 1] × 12) = part du
-salarié = montant du versement unique
-
-62
+70
 
 a.
 
 âge AVS 65:
-18,218 × 289.15 × 12 = Fr. 63 212.80
+368.20 × 0,5 × 2,21 = Fr. 406.85
 
 b.
 
 âge AVS 64:
-17,447 × 247.20 × 12 = Fr. 51 754.80
+280.30 × 0,5 × 2,21 = Fr. 309.75
 
 172.220.141.1
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
-Annexe 5164
-(art. 60, al. 4, let. c, et 5)
-
-Rente transitoire
-I. Réduction à vie, dès l’âge AVS, de la rente mensuelle de vieillesse
-suite à la rente transitoire perçue (art. 60, al. 4, let. c)
+III. Réduction à vie, dès l’âge AVS, de la rente mensuelle de vieillesse
+née entre le 1er juillet 2012 et le 31 décembre 2014, suite à la rente
+transitoire perçue (art. 108c, al. 1)
 Tableau 1: âge AVS 65
 
 Age au début
@@ -5426,9 +6455,6 @@ de la perception
 de la rente
 
 Mois
-
-164
-
 60
 61
 62
@@ -5489,15 +6515,6 @@ Mois
 67.65
 5.20
 0.00
-
-Nouvelle teneur selon le ch. II de la D de l’OPC du 21 juin 2011, approuvée par le CF le
-19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-
-63
-
-172.220.141.1
-
-Personnel de la Confédération
 
 Tableau 2: âge AVS 64
 
@@ -5560,6 +6577,12 @@ Mois
 37.40
 0.00
 
+71
+
+172.220.141.1
+
+Conseil fédéral et administration fédérale
+
 Age au début
 de la perception
 de la rente
@@ -5621,688 +6644,38 @@ Mois
 
 Explication:
 1. Les montants figurant dans les tableaux 1 et 2 correspondent à la réduction de la
-rente par milliers de francs de rente transitoire perçue, si la personne bénéficiaire
-d’une rente transitoire finance elle-même la totalité de la rente transitoire.
-2. Si, conformément aux dispositions de l’OPers relatives au droit du travail, une
-participation de l’employeur au financement est prévue, les montants figurant dans
-les tableaux 1 et 2 doivent être pondérés en fonction du pourcentage financé par la
-personne assurée.165
-Exemple 1:
-La rente transitoire s’élève à Fr. 27 840 par an (Fr. 2320 par mois). Elle est servie
-dès l’âge de 60 ans. L’employeur prend en charge 50 % du coût.
-Calcul:
-Montant selon tableau 1 ou 2 × part du salarié × (RT mensuelle/1000) = réduction à
-vie de la rente de vieillesse par mois.
-a.
-
-64
-
-âge AVS 65:
-338.25 × 0,5 × 2,32 = Fr. 392.35
-
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
-
-b.
-
-172.220.141.1
-
-âge AVS 64:
-271.95 × 0,5 × 2,32 = Fr. 315.45
-
-II. Réduction des rentes de survivants (art. 60, al. 5)
-Taux d’atténuation applicable à la réduction à vie prévue
-dès l’âge de l’AVS, en cas de décès avant l’âge de l’AVS
-Age au début de
-la perception de la rente
-60
-61
-62
-63
-64
-65
-
-a) âge AVS 65
-
-b) âge AVS 64
-
-5,3 %
-5,5 %
-5,7 %
-6,0 %
-6,2 %
-0,0 %
-
-5,4 %
-5,6 %
-5,9 %
-6,2 %
-0,0 %
-
-Exemple de calcul:
-Un assuré prend sa retraite à 60 ans et a droit à une rente de vieillesse de 6000
-francs par mois. Il perçoit une rente transitoire de 2320 francs par mois. Il décède à
-l’âge de 63 ans.
-Calcul de la rente de viduité ou de partenaire:
-1. L’âge de la retraite détermine le taux d’atténuation applicable à la réduction
-à vie.
- Pour un homme de 60 ans, il est de 5,3 %.
-2. Ce taux doit être multiplié par le nombre d’années séparant l’âge de l’assuré
-au moment de son décès de l’âge ordinaire de l’AVS.
- L’assuré est mort à 63 ans, la différence entre l’âge au moment du décès et
-l’âge de l’AVS est donc de 2 ans.
- Le taux d’atténuation applicable à la réduction à vie prévue pour la rente
-de vieillesse mensuelle dès l’âge de l’AVS est de 2 × 5,3 %. = 10,6 %.
-3. Le montant de la réduction à vie de la rente mensuelle de vieillesse dès l’âge
-de l’AVS doit être atténué à hauteur de ce taux.
- La réduction mensuelle à l’âge de l’AVS, en cas de retraite à 60 ans, est
-de Fr. 392.35 (selon annexe 5, ch. I, exemple 1, let. a) et elle est atténuée
-de Fr. 41.60 (10,6 % de Fr. 392.35). La réduction définitive s’élève ainsi
-à Fr. 350.75.
-4. La rente de vieillesse réduite s’élève donc à Fr. 5649.45 (Fr. 6000 – Fr. 350.75),
-et la rente de survivants à Fr. 3766.15 (⅔ de la rente de vieillesse réduite).
-
-65
-
-172.220.141.1
-
-Personnel de la Confédération
-
-Annexe 6166
-(art. 103, al. 2, et 108b, al. 1)
-
-Rente transitoire
-I. Réduction à vie, dès l’âge AVS, de la rente mensuelle de vieillesse née avant
-le 1er juillet 2008, suite à la rente transitoire perçue (art. 103, al. 2)
-Tableau 1: âge AVS 65
-
-Age au début
-de la perception
-de la rente
-
-Mois
-60
-61
-62
-63
-64
-65
-
-0
-
-1
-
-2
-
-3
-
-4
-
-5
-
-196.40
-153.10
-111.90
-72.65
-35.35
-0.00
-
-192.80
-149.65
-108.65
-69.55
-32.40
-0.00
-
-189.20
-146.25
-105.35
-66.45
-29.45
-0.00
-
-185.60
-142.80
-102.10
-63.35
-26.50
-0.00
-
-181.95
-139.35
-98.80
-60.20
-23.55
-0.00
-
-178.35
-135.95
-95.55
-57.10
-20.60
-0.00
-
-Age au début
-de la perception
-de la rente
-
-Mois
-
-166
-
-66
-
-60
-61
-62
-63
-64
-65
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-174.75
-132.50
-92.30
-54.00
-17.70
-0.00
-
-171.15
-129.05
-89.00
-50.90
-14.75
-0.00
-
-167.55
-125.65
-85.75
-47.80
-11.80
-0.00
-
-163.95
-122.20
-82.45
-44.70
-8.85
-0.00
-
-160.30
-118.75
-79.20
-41.55
-5.90
-0.00
-
-156.70
-115.35
-75.90
-38.45
-2.95
-0.00
-
-Nouvelle teneur selon le ch. II de la D de l’OPC du 21 juin 2011, approuvée par le CF le
-19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-
-172.220.141.1
-
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
-
-Tableau 2: âge AVS 64
-
-Age au début
-de la perception
-de la rente
-
-Mois
-60
-61
-62
-63
-64
-
-0
-
-1
-
-2
-
-3
-
-4
-
-5
-
-149.30
-109.15
-70.90
-34.55
-0.00
-
-145.95
-105.95
-67.85
-31.65
-0.00
-
-142.60
-102.80
-64.85
-28.80
-0.00
-
-139.25
-99.60
-61.80
-25.90
-0.00
-
-135.90
-96.40
-58.80
-23.05
-0.00
-
-132.55
-93.20
-55.75
-20.15
-0.00
-
-Age au début
-de la perception
-de la rente
-
-Mois
-60
-61
-62
-63
-64
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-129.25
-90.05
-52.75
-17.30
-0.00
-
-125.90
-86.85
-49.70
-14.40
-0.00
-
-122.55
-83.65
-46.65
-11.50
-0.00
-
-119.20
-80.45
-43.65
-8.65
-0.00
-
-115.85
-77.30
-40.60
-5.75
-0.00
-
-112.50
-74.10
-37.60
-2.90
-0.00
-
-Explication:
-Les montants figurant dans les tableaux 1 et 2 correspondent à la réduction de la
-rente par milliers de francs de rente transitoire perçue selon l’ancien droit, en cas de
-financement par moitié par la personne bénéficiaire de la rente.
-Exemple:
-La rente transitoire s’élève à 26 520 francs par an (Fr. 2210 par mois). Elle est servie
-dès l’âge de 60 ans.
-Calcul:
-Facteur selon tableau 1 ou 2 × (RT mensuelle/1000) = Réduction à vie de la rente de
-vieillesse par mois.
-a.
-
-âge AVS 65:
-196.40 x 2,21 = Fr. 434.05
-
-b.
-
-âge AVS 64:
-149.30 x 2,21 = Fr. 329.95
-
-67
-
-172.220.141.1
-
-Personnel de la Confédération
-
-II. Réduction à vie, dès l’âge AVS, de la rente mensuelle de vieillesse
-née entre le 1er juillet 2008 et le 30 juin 2012, suite à la rente transitoire perçue
-(art. 108b, al. 1)
-Tableau 1: âge AVS 65
-
-Age au début
-de la perception
-de la rente
-
-Mois
-60
-61
-62
-63
-64
-65
-
-0
-
-1
-
-2
-
-3
-
-4
-
-5
-
-368.20
-287.90
-210.85
-137.30
-67.00
-0.00
-
-361.50
-281.50
-204.70
-131.45
-61.40
-0.00
-
-354.80
-275.05
-198.60
-125.60
-55.85
-0.00
-
-348.15
-268.65
-192.45
-119.75
-50.25
-0.00
-
-341.45
-262.20
-186.35
-113.85
-44.65
-0.00
-
-334.75
-255.80
-180.20
-108.00
-39.10
-0.00
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-328.05
-249.40
-174.10
-102.15
-33.50
-0.00
-
-321.35
-242.95
-167.95
-96.30
-27.90
-0.00
-
-314.65
-236.55
-161.80
-90.45
-22.35
-0.00
-
-308.00
-230.10
-155.70
-84.60
-16.75
-0.00
-
-301.30
-223.70
-149.55
-78.70
-11.15
-0.00
-
-294.60
-217.25
-143.45
-72.85
-5.60
-0.00
-
-Age au début
-de la perception
-de la rente
-
-Mois
-
-68
-
-60
-61
-62
-63
-64
-65
-
-172.220.141.1
-
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
-
-Tableau 2: âge AVS 64
-
-Age au début
-de la perception
-de la rente
-
-Mois
-60
-61
-62
-63
-64
-
-0
-
-1
-
-2
-
-3
-
-4
-
-5
-
-280.30
-205.50
-133.85
-65.40
-0.00
-
-274.05
-199.55
-128.15
-59.95
-0.00
-
-267.85
-193.55
-122.45
-54.50
-0.00
-
-261.60
-187.60
-116.75
-49.05
-0.00
-
-255.35
-181.60
-111.05
-43.60
-0.00
-
-249.15
-175.65
-105.35
-38.15
-0.00
-
-Age au début
-de la perception
-de la rente
-
-Mois
-60
-61
-62
-63
-64
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-242.90
-169.70
-99.65
-32.70
-0.00
-
-236.65
-163.70
-93.90
-27.25
-0.00
-
-230.45
-157.75
-88.20
-21.80
-0.00
-
-224.20
-151.75
-82.50
-16.35
-0.00
-
-217.95
-145.80
-76.80
-10.90
-0.00
-
-211.75
-139.80
-71.10
-5.45
-0.00
-
-Explication:
-1. Les montants figurant dans les tableaux 1 et 2 correspondent à la réduction de la
-rente par milliers de francs de rente transitoire perçue, si la personne bénéficiaire
+rente par millier de francs de rente transitoire perçue, si la personne bénéficiaire
 d’une rente transitoire finance elle-même la totalité de la rente transitoire.
 2. Si, conformément aux dispositions de l’OPers relatives au droit du travail, une
 participation de l’employeur au financement est prévue, les montants figurant dans
 les tableaux 1 et 2 doivent être pondérés en fonction du pourcentage financé par la
 personne assurée.
-Exemple 1:
-La rente transitoire s’élève à 26 520 francs par an (Fr. 2210 par mois). Elle est servie
+Exemple:
+La rente transitoire s’élève à 26 520 francs par an (2210 fr. par mois). Elle est servie
 dès l’âge de 60 ans. L’employeur prend en charge 50 % du coût total.
 Calcul:
 Montant selon tableau 1 ou 2 × part du salarié × (RT mensuelle/1000) = réduction à
 vie de la rente de vieillesse par mois.
+
+72
+
 a.
 
 âge AVS 65:
-368.20 × 0,5 × 2,21 = Fr. 406.85
+338.25 × 0,5 × 2,32 = Fr. 392.35
 
 b.
 
 âge AVS 64:
-280.30 × 0,5 × 2,21 = Fr. 309.75
-69
+271.95 × 0,5 × 2,32 = Fr. 315.45
+
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 172.220.141.1
 
-Personnel de la Confédération
-
-Annexe 6a167
-(art. 3a et 36a, al. 1 et 2, let. abis)
+Annexe 6a166
+(art. 3a, 36, al. 2, let. a, et 36a, al. 1 et 2, let. abis)
 
 Plans de prévoyance destinés aux personnes appartenant
 à des catégories particulières de personnel
@@ -6330,9 +6703,142 @@ I. Cotisations d’épargne
 tions d’épargne suivantes:
 a.
 
-167
+Plan standard, pour les personnes employées jusqu’à et y compris la classe
+de salaire 23:
 
-70
+b.
+
+166
+
+Classe d’âge
+(classe de
+cotisation)
+
+Cotisation d’épargne Cotisation
+de la personne
+d’épargne de
+employée (%)
+l’employeur (%)
+
+Total des
+bonifications
+de vieillesse (%)
+
+Cotisation d’épargne
+supplémentaire de
+l’employeur (%)
+
+22–34
+35–44
+45–54
+55–65
+
+5,85
+7,25
+9,40
+12,50
+
+12,75
+16,25
+23,70
+31,25
+
+6,00
+6,00
+6,00
+6,00
+
+6,90
+9,00
+14,30
+18,75
+
+Plan pour cadres 1, pour les personnes employées à partir de la classe de
+salaire 24 jusqu’à et y compris la classe de salaire 29:
+Classe d’âge
+(classe de
+cotisation)
+
+Cotisation d’épargne Cotisation
+de la personne
+d’épargne de
+employée (%)
+l’employeur (%)
+
+Total des
+bonifications
+de vieillesse (%)
+
+Cotisation d’épargne
+supplémentaire de
+l’employeur (%)
+
+22–34
+35–44
+
+5,95
+7,25
+
+12,75
+16,25
+
+6,00
+6,00
+
+6,80
+9,00
+
+Introduite par le ch. II de la D de l’OPC du 21 mai 2013, approuvée par le CF le
+14 juin 2013 (RO 2013 1783). Nouvelle teneur selon le ch. II de la D de l’OPC du
+15 oct. 2013, approuvée par le CF le 20 août 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 2947).
+
+73
+
+172.220.141.1
+
+Conseil fédéral et administration fédérale
+
+Classe d’âge
+(classe de
+cotisation)
+
+Cotisation d’épargne Cotisation
+de la personne
+d’épargne de
+employée (%)
+l’employeur (%)
+
+Total des
+bonifications
+de vieillesse (%)
+
+Cotisation d’épargne
+supplémentaire de
+l’employeur (%)
+
+45–54
+55–65
+
+9,70
+12,80
+
+26,60
+34,10
+
+6,00
+6,00
+
+16,90
+21,30
+
+2 Les
+
+plans de prévoyance destinés au Corps des gardes-frontière prévoient les
+cotisations d’épargne suivantes:
+a.
+
+b.
 
 Plan standard, pour les personnes employées jusqu’à et y compris la classe
 de salaire 23:
@@ -6360,34 +6866,24 @@ l’employeur (%)
 55–65
 
 5,85
-7,00
-9,00
-12,00
+7,25
+9,40
+12,50
 
-11,70
-14,90
-21,75
-28,70
-
-6,00
-6,00
-6,00
-6,00
-
-5,85
-7,90
 12,75
-16,70
+16,25
+23,70
+31,25
 
-Introduite par le ch. II de la D de l’OPC du 21 mai 2013, approuvée par le CF le
-14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
+2,80
+2,80
+2,80
+2,80
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
-
-b.
-
-172.220.141.1
+6,90
+9,00
+14,30
+18,75
 
 Plan pour cadres 1, pour les personnes employées à partir de la classe de
 salaire 24 jusqu’à et y compris la classe de salaire 29:
@@ -6414,33 +6910,33 @@ l’employeur (%)
 45–54
 55–65
 
-5,85
-7,00
-9,25
-12,25
+5,95
+7,25
+9,70
+12,80
 
-11,70
-14,90
-24,40
-31,30
+12,75
+16,25
+26,60
+34,10
 
-6,00
-6,00
-6,00
-6,00
+2,80
+2,80
+2,80
+2,80
 
-5,85
-7,90
-15,15
-19,05
+6,80
+9,00
+16,90
+21,30
 
-2 Les
+3 Les plans de prévoyance destinés aux personnes employées soumises à la disci-
 
-plans de prévoyance destinés au Corps des gardes-frontière prévoient les
+pline des transferts du DFAE et au personnel de rotation de la DDC prévoient les
 cotisations d’épargne suivantes:
 a.
 
-b.
+74
 
 Plan standard, pour les personnes employées jusqu’à et y compris la classe
 de salaire 23:
@@ -6455,8 +6951,8 @@ employée (%)
 l’employeur (%)
 
 Total des
-bonifications de
-vieillesse (%)
+bonifications
+de vieillesse (%)
 
 Cotisation d’épargne
 supplémentaire de
@@ -6468,89 +6964,36 @@ l’employeur (%)
 55–65
 
 5,85
-7,00
-9,00
-12,00
+7,25
+9,40
+12,50
 
-11,70
-14,90
-21,75
-28,70
-
-2,80
-2,80
-2,80
-2,80
-
-5,85
-7,90
 12,75
-16,70
+16,25
+23,70
+31,25
 
-Plan pour cadres 1, pour les personnes employées à partir de la classe de salaire 24 jusqu’à et y compris la classe de salaire 29:
-Classe d’âge
-(classe de
-cotisation)
+10,00
+10,00
+10,00
+10,00
 
-Cotisation d’épargne Cotisation
-de la personne
-d’épargne de
-employée (%)
-l’employeur (%)
-
-Total des
-bonifications de
-vieillesse (%)
-
-Cotisation d’épargne
-supplémentaire de
-l’employeur (%)
-
-22–34
-35–44
-45–54
-55–65
-
-5,85
-7,00
-9,25
-12,25
-
-11,70
-14,90
-24,40
-31,30
-
-2,80
-2,80
-2,80
-2,80
-
-5,85
-7,90
-15,15
-19,05
-
-71
+6,90
+9,00
+14,30
+18,75
 
 172.220.141.1
 
-Personnel de la Confédération
-
-3 Les plans de prévoyance destinés aux personnes employées soumises à la discipli-
-
-ne des transferts du DFAE et au personnel de rotation de la DDC prévoient les
-cotisations d’épargne suivantes:
-a.
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 b.
 
 c.
 
-4 Les
-
-Plan standard, pour les personnes employées jusqu’à et y compris la classe
-de salaire 23:
+Plan pour cadres 1, pour les personnes employées à partir de la classe de
+salaire 24 jusqu’à et y compris la classe de salaire 29:
 Classe d’âge
 (classe de
 cotisation)
@@ -6562,8 +7005,8 @@ employée (%)
 l’employeur (%)
 
 Total des
-bonifications de
-vieillesse (%)
+bonifications
+de vieillesse (%)
 
 Cotisation d’épargne
 supplémentaire de
@@ -6574,27 +7017,28 @@ l’employeur (%)
 45–54
 55–65
 
-5,85
-7,00
+5,95
+7,25
+9,70
+12,80
+
+12,75
+16,25
+26,60
+34,10
+
+10,00
+10,00
+10,00
+10,00
+
+6,80
 9,00
-12,00
+16,90
+21,30
 
-11,70
-14,90
-21,75
-28,70
-
-10,00
-10,00
-10,00
-10,00
-
-5,85
-7,90
-12,75
-16,70
-
-Plan pour cadres 1, pour les personnes employées à partir de la classe de salaire 24 jusqu’à et y compris la classe de salaire 29:
+Plan pour cadres 2, pour les personnes employées à partir de la classe de
+salaire 30:
 Classe d’âge
 (classe de
 cotisation)
@@ -6606,8 +7050,8 @@ employée (%)
 l’employeur (%)
 
 Total des
-bonifications de
-vieillesse (%)
+bonifications
+de vieillesse (%)
 
 Cotisation d’épargne
 supplémentaire de
@@ -6618,96 +7062,47 @@ l’employeur (%)
 45–54
 55–65
 
-5,85
-7,00
-9,25
-12,25
+7,40
+8,55
+10.25
+13,35
 
-11,70
-14,90
-24,40
-31,30
-
-10,00
-10,00
-10,00
-10,00
-
-5,85
-7,90
-15,15
+15,60
 19,05
-
-Plan pour cadres 2, pour les personnes employées à partir de la classe de salaire 30.
-Classe d’âge
-(classe de
-cotisation)
-
-Cotisation d’épargne Cotisation
-de la personne
-d’épargne de
-employée (%)
-l’employeur (%)
-
-Total des
-bonifications de
-vieillesse (%)
-
-Cotisation d’épargne
-supplémentaire de
-l’employeur (%)
-
-22–34
-35–44
-45–54
-55–65
-
-7,15
-8,25
-9,75
-12,75
-
-14,30
-17,50
-27,10
-34,00
+29,50
+37,05
 
 10,00
 10,00
 10,00
 10,00
 
-7,15
-9,25
-17,35
-21,25
+8,20
+10,50
+19,25
+23,70
+
+4 Les
 
 bonifications de vieillesse sont portées au crédit de l’avoir de vieillesse
 (art. 36). Les cotisations d’épargne supplémentaires versées par l’employeur sont
 portées au crédit de l’avoir d’épargne spécial (art. 36a).
 
-72
-
-172.220.141.1
-
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
-
 II. Cotisation d’épargne volontaire
 1 En plus des cotisations d’épargne visées au ch. I, la personne assurée peut verser
 
 des cotisations d’épargne volontaires.
-2 La personne assurée dans les plans de prévoyance destinés aux militaires de carriè-
+2 La
 
-re ou au Corps des gardes-frontière peut opter, dans le plan standard et dans le plan
-pour cadres 1, pour une cotisation d’épargne volontaire de 2 % ou de 4 %.
+personne assurée dans les plans de prévoyance destinés aux militaires de
+carrière ou au Corps des gardes-frontière peut opter, dans le plan standard et dans le
+plan pour cadres 1, pour une cotisation d’épargne volontaire de 2 % ou de 4 %.
+
 3 La personne assurée dans les plans de prévoyance destinés aux personnes em-
 
 ployées soumises à la discipline des transferts du DFAE et au personnel de rotation
 de la DDC peut opter pour les cotisations d’épargne volontaires suivantes:
 a.
-
-b.
 
 dans le plan standard et le plan pour cadres 1, selon l’âge:
 Classe d’âge
@@ -6730,6 +7125,13 @@ Variante 2
 1,0
 2,0
 
+75
+
+172.220.141.1
+b.
+
+Conseil fédéral et administration fédérale
+
 dans le plan pour cadres 2, pour une cotisation d’épargne volontaire de 1 %
 ou de 2 %.
 
@@ -6740,7 +7142,7 @@ militaires de carrière, elle peut effectuer, dans les limites fixées par la LP
 jusqu’à l’âge de 60 ans selon le tableau suivant:
 Standard
 
-Cadre_1
+Cadres_1
 
 Age avoir vieil.
 max.
@@ -6765,25 +7167,71 @@ g.a.)
 37
 38
 39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+
+76
 
 0.00
-11.70
-23.63
-35.80
-48.20
-59.41
-70.63
-78.53
-89.38
-99.47
-109.24
-119.60
-128.30
-138.48
-148.71
-161.14
-175.17
-188.64
+12.75
+25.75
+39.01
+52.53
+64.75
+76.97
+85.58
+97.40
+108.40
+119.04
+131.05
+142.19
+154.51
+167.77
+182.84
+199.28
+215.31
+233.39
+250.79
+269.45
+286.18
+306.68
+328.97
+359.15
+387.37
+417.12
+448.61
+481.15
+514.33
+548.16
+582.66
+617.84
+653.72
+697.85
+742.85
+788.74
+835.53
+883.24
+931.90
 
 avoir ES
 max. (en
@@ -6808,16 +7256,38 @@ max. (en
 11.94
 17.84
 22.88
-28.64
+28.63
 34.12
 39.46
-44.98
-49.84
-55.26
-59.39
-64.40
-70.06
-75.49
+45.21
+50.65
+56.50
+61.41
+66.97
+73.05
+78.96
+85.64
+92.06
+98.94
+105.12
+112.68
+120.90
+129.28
+136.91
+145.05
+153.75
+162.78
+171.99
+181.38
+190.95
+200.72
+210.67
+220.82
+231.17
+241.73
+252.49
+263.47
+274.66
 
 0.00
 2.00
@@ -6825,23 +7295,45 @@ max. (en
 6.12
 14.24
 22.10
-29.91
+29.92
 36.31
 43.91
 51.12
 58.13
-65.42
-71.77
-78.93
-84.26
-90.86
-98.37
-105.57
+65.77
+72.96
+80.74
+87.18
+94.56
+102.66
+110.55
+119.49
+128.07
+137.31
+145.55
+155.71
+166.78
+178.07
+188.31
+199.25
+210.97
+223.12
+235.52
+248.16
+261.05
+274.20
+287.60
+301.26
+315.20
+329.41
+343.90
+358.68
+373.75
 
 0.00
 4.00
 8.08
-12.23
+12.24
 22.48
 32.25
 41.99
@@ -6849,13 +7341,35 @@ max. (en
 59.19
 68.13
 76.80
-85.87
-93.70
-102.60
-109.14
-117.32
-126.69
-135.66
+86.32
+95.26
+104.98
+112.95
+122.15
+132.28
+142.13
+153.34
+164.09
+175.67
+185.99
+198.74
+212.66
+226.85
+239.70
+253.45
+268.18
+283.46
+299.05
+314.94
+331.15
+347.67
+364.52
+381.71
+399.23
+417.09
+435.31
+453.89
+472.83
 
 Age avoir vieil.
 max.
@@ -6880,25 +7394,69 @@ g.a.)
 37
 38
 39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
 
 0.00
-11.70
-23.63
-35.80
-48.20
-59.41
-70.63
-77.50
-87.45
-96.35
-104.86
-114.98
-124.07
-134.51
-145.24
-157.98
-172.22
-185.94
+12.75
+25.75
+39.01
+52.53
+64.75
+76.97
+85.58
+97.40
+108.40
+119.04
+131.05
+142.19
+154.51
+167.77
+182.84
+199.28
+215.31
+233.39
+250.79
+269.45
+286.18
+306.68
+328.97
+362.05
+393.21
+425.95
+460.50
+496.17
+532.55
+569.64
+607.47
+646.04
+685.37
+732.97
+781.52
+831.02
+881.49
+932.96
+985.44
 
 avoir ES
 max. (en
@@ -6922,17 +7480,39 @@ max. (en
 6.00
 11.94
 17.84
-22.63
-28.10
-33.21
-38.11
-43.53
-48.54
-54.06
-58.37
-63.51
-69.24
-74.77
+22.88
+28.63
+34.12
+39.46
+45.21
+50.65
+56.50
+61.41
+66.97
+73.05
+78.96
+85.64
+92.06
+98.94
+105.12
+112.68
+120.90
+129.28
+136.91
+145.05
+153.75
+162.78
+171.99
+181.38
+190.95
+200.72
+210.67
+220.82
+231.17
+241.73
+252.49
+263.47
+274.66
 
 0.00
 2.00
@@ -6940,317 +7520,86 @@ max. (en
 6.12
 14.24
 22.10
-29.91
-35.88
-43.05
-49.68
-56.03
-63.19
-69.75
-77.05
-82.65
-89.43
-97.05
-104.39
+29.92
+36.31
+43.91
+51.12
+58.13
+65.77
+72.96
+80.74
+87.18
+94.56
+102.66
+110.55
+119.49
+128.07
+137.31
+145.55
+155.71
+166.78
+178.07
+188.31
+199.25
+210.97
+223.12
+235.52
+248.16
+261.05
+274.20
+287.60
+301.26
+315.20
+329.41
+343.90
+358.68
+373.75
 
 0.00
 4.00
 8.08
-12.23
+12.24
 22.48
 32.25
 41.99
-49.12
-58.00
-66.15
-73.96
-82.84
-90.96
-100.05
-106.93
-115.35
-124.86
-134.00
-
-73
+49.73
+59.19
+68.13
+76.80
+86.32
+95.26
+104.98
+112.95
+122.15
+132.28
+142.13
+153.34
+164.09
+175.67
+185.99
+198.74
+212.66
+226.85
+239.70
+253.45
+268.18
+283.46
+299.05
+314.94
+331.15
+347.67
+364.52
+381.71
+399.23
+417.09
+435.31
+453.89
+472.83
 
 172.220.141.1
 
-Personnel de la Confédération
-
-Standard
-
-Cadre_1
-
-Age avoir vieil.
-max.
-(en % du
-g.a.)
-
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-
-204.44
-219.36
-235.67
-249.66
-267.88
-288.06
-315.49
-340.51
-367.15
-395.64
-425.18
-455.31
-486.03
-517.36
-549.30
-581.88
-622.04
-663.00
-704.76
-747.35
-790.78
-835.06
-
-avoir ES
-max. (en
-% du g.a.)
-CESE
-
-avoir ES
-max. (en
-% du g.a.)
-+2%
-
-avoir ES
-max. (en
-% du g.a.)
-+4%
-
-81.85
-87.86
-94.42
-100.05
-107.39
-115.50
-123.77
-131.06
-138.94
-147.49
-156.40
-165.48
-174.74
-184.18
-193.82
-203.63
-213.65
-223.85
-234.27
-244.88
-255.70
-266.74
-
-114.08
-122.09
-130.87
-138.36
-148.21
-159.13
-170.26
-180.03
-190.61
-202.11
-214.10
-226.31
-238.78
-251.48
-264.44
-277.64
-291.12
-304.85
-318.86
-333.14
-347.70
-362.56
-
-146.31
-156.33
-167.32
-176.68
-189.03
-202.75
-216.75
-229.00
-242.28
-256.73
-271.79
-287.15
-302.81
-318.77
-335.06
-351.65
-368.59
-385.85
-403.45
-421.40
-439.70
-458.37
-
-Age avoir vieil.
-max.
-(en % du
-g.a.)
-
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-
-201.85
-216.95
-233.37
-247.61
-265.87
-286.01
-316.04
-343.85
-373.26
-404.54
-436.91
-469.92
-503.58
-537.90
-572.90
-608.59
-651.88
-696.02
-741.04
-786.94
-833.75
-881.47
-
-avoir ES
-max. (en
-% du g.a.)
-CESE
-
-avoir ES
-max. (en
-% du g.a.)
-+2%
-
-avoir ES
-max. (en
-% du g.a.)
-+4%
-
-81.18
-87.26
-93.87
-99.60
-106.96
-115.06
-123.33
-130.66
-138.57
-147.11
-156.01
-165.09
-174.34
-183.78
-193.40
-203.21
-213.21
-223.42
-233.82
-244.42
-255.24
-266.27
-
-112.96
-121.07
-129.92
-137.55
-147.42
-158.32
-169.45
-179.27
-189.89
-201.38
-213.34
-225.55
-237.99
-250.68
-263.62
-276.82
-290.27
-304.00
-317.98
-332.25
-346.79
-361.63
-
-144.74
-154.89
-165.96
-175.49
-187.88
-201.58
-215.56
-227.88
-241.20
-255.64
-270.68
-286.01
-301.64
-317.59
-333.85
-350.43
-367.33
-384.58
-402.15
-420.07
-438.35
-456.99
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 Exemple:
 Age
@@ -7269,88 +7618,93 @@ Avoir ES
 max.**
 (+2 %)
 
-Avoir ES
-max.**
-(+4 %)
-
 50
 
 Fr. 350 000.00
 
 Fr. 100 000.00
 
-425.18 %
+481.15%
 
-156.40 %*
+162.78%*
 
-214.10 %** 271.79 %**
+223.12 %** 283.46 %**
 
-Avoir vieil. max. = montant maximum de l’avoir de vieillesse selon l’art. 36
-Avoir ES max. * = montant maximum de l’avoir d’épargne spécial selon l’art. 36a, al. 1,
+Avoir vieil. max. =
+Avoir ES max. * =
+Avoir ES max. ** =
+
+Avoir ES
+max.**
+(+4 %)
+
+montant maximum de l’avoir de vieillesse selon l’art. 36
+montant maximum de l’avoir d’épargne spécial selon l’art. 36a, al. 1,
 obtenu par le versement de cotisations d’épargne supplémentaires de
 l’employeur par rapport au montant maximum de l’avoir de vieillesse
-Avoir ES max. ** = montant maximum de l’avoir d’épargne spécial obtenu par le versement
-de cotisations d’épargne supplémentaires de l’employeur et le versement
-de cotisations d’épargne volontaires de 2 % ou 4 % par rapport au
-montant maximum de l’avoir de vieillesse
+montant maximum de l’avoir d’épargne spécial obtenu par le versement de cotisations d’épargne supplémentaires de l’employeur et le
+versement de cotisations d’épargne volontaires de 2 % ou 4 % par
+rapport au montant maximum de l’avoir de vieillesse
+
 Avoir vieil. max. plan standard à l’âge de 50 ans:
 Avoir de vieillesse constitué à l’âge de 50 ans:
 Différence:
 Montant de rachat maximum à l’âge de 50 ans, standard:
 
-74
-
-Fr. 425 180.00
-(Fr. 100 000.00 × 425.18 %)
+Fr. 481 150.00
+(Fr. 100 000.00 × 481.15 %)
 – Fr. 350 000.00
-Fr. 75 180.00
-Fr. 75 180.00
-
-172.220.141.1
-
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Fr. 131 150.00
+Fr. 131 150.00
 
 Avoir vieil. max. plan standard à l’âge de 50 ans:
 Avoir ES max. plan standard à l’âge de 50 ans:
 
-Fr. 425 180.00
-Fr. 156 400.00
-(Fr. 100 000.00 × 156.40 %)
+Fr. 481 150.00
+Fr. 162 780.00
+(Fr. 100 000.00 × 162.78 %)
 Avoir de vieillesse constitué à l’âge de 50 ans:
 – Fr. 350 000.00
 Différence:
-Fr. 231 580.00
+Fr. 293 930.00
 Montant de rachat maximum à l’âge de 50 ans, standard (avoir ES):
-Fr. 231 580.00
+Fr. 293 930.00
 Montant de rachat maximum dans le plan standard en cas de versement
 de cotisations d’épargne supplémentaires de l’employeur par rapport
 au montant de rachat maximum dans le plan standard
 
-Fr. 156 400.00
+Fr. 162 780.00
 
+Fr. 481 150.00
 Avoir vieil. max. plan standard (sans cotisations d’épargne volontaires)
 à l’âge de 50 ans:
-Fr. 425 180.00
-Avoir ES max. plan standard (+2%) à l’âge de 50 ans:
-Fr. 214 100.00
-(Fr. 100 000.00 × 214.10 %)
+Fr. 223 120.00
+Avoir ES max. plan standard (+2 %) à l’âge de 50 ans:
+(Fr. 100 000.00 × 223.12 %)
 Avoir de vieillesse constitué à l’âge de 50 ans:
 – Fr. 350 000.00
 Différence:
-Fr. 289 280.00
-Montant de rachat maximum à l’âge de 50 ans, standard avec avoir ES (+2%): Fr. 289 280.00
+Fr. 354 270.00
+Montant de rachat maximum à l’âge de 50 ans, standard avec avoir ES (+2%): Fr. 354 270.00
 Montant de rachat maximum dans le plan standard en cas de versement
 de cotisations d’épargne supplémentaires de l’employeur et de cotisations
-d’épargne volontaires de 2% par rapport au montant de rachat maxiFr. 214 100.00
-mum dans le plan standard
+d’épargne volontaires de 2 % par rapport au montant de rachat
+Fr. 223 120.00
+maximum dans le plan standard
+
+77
+
+172.220.141.1
+
+Conseil fédéral et administration fédérale
+
 2 Tant qu’une personne est assurée dans l’un des plans de prévoyance destinés au
 
 Corps des gardes-frontière, elle peut effectuer, dans les limites fixées par la LPP, un
 rachat jusqu’à l’âge de 60 ans selon le tableau suivant:
 Standard
 
-Cadre_1
+Cadres_1
 
 Age avoir vieil.
 max.
@@ -7372,201 +7726,6 @@ g.a.)
 34
 35
 36
-
-0.00
-11.70
-23.63
-35.80
-48.20
-58.73
-68.04
-77.32
-88.84
-100.45
-111.99
-123.84
-133.38
-145.47
-160.93
-
-avoir ES
-max. (en
-% du g.a.)
-CESE
-
-avoir ES
-max. (en
-% du g.a.)
-+2%
-
-avoir ES
-max. (en
-% du g.a.)
-+4%
-
-0.00
-2.80
-5.66
-8.56
-11.54
-14.05
-16.28
-18.51
-21.26
-24.04
-26.81
-29.64
-31.92
-34.81
-37.75
-
-0.00
-4.80
-9.70
-14.68
-19.78
-24.09
-27.91
-31.72
-36.45
-41.21
-45.95
-50.81
-54.72
-59.68
-64.72
-
-0.00
-6.80
-13.73
-20.80
-28.02
-34.13
-39.54
-44.94
-51.63
-58.38
-65.09
-71.98
-77.52
-84.54
-91.68
-
-Age avoir vieil.
-max.
-(en % du
-g.a.)
-
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-
-0.00
-11.70
-23.63
-35.80
-48.20
-58.73
-68.04
-77.32
-88.84
-100.45
-111.99
-123.84
-133.38
-145.47
-160.93
-
-avoir ES
-max. (en
-% du g.a.)
-CESE
-
-avoir ES
-max. (en
-% du g.a.)
-+2%
-
-avoir ES
-max. (en
-% du g.a.)
-+4%
-
-0.00
-2.80
-5.66
-8.56
-11.54
-14.05
-16.28
-18.51
-21.26
-24.04
-26.81
-29.64
-31.92
-34.81
-37.75
-
-0.00
-4.80
-9.70
-14.68
-19.78
-24.09
-27.91
-31.72
-36.45
-41.21
-45.95
-50.81
-54.72
-59.68
-64.72
-
-0.00
-6.80
-13.73
-20.80
-28.02
-34.13
-39.54
-44.94
-51.63
-58.38
-65.09
-71.98
-77.52
-84.54
-91.68
-
-75
-
-172.220.141.1
-
-Personnel de la Confédération
-
-Standard
-
-Cadre_1
-
-Age avoir vieil.
-max.
-(en % du
-g.a.)
-
 37
 38
 39
@@ -7593,31 +7752,48 @@ g.a.)
 60
 61
 
-177.36
-195.46
-213.28
-232.26
-250.67
-270.47
-290.70
-311.33
-332.01
-360.29
-389.14
-418.56
-448.24
-478.64
-509.72
-541.48
-573.90
-606.96
-640.67
-681.99
-724.13
-767.10
-810.92
-855.60
-901.15
+78
+
+0.00
+12.75
+25.75
+39.01
+52.53
+64.00
+74.15
+84.26
+96.81
+109.46
+122.04
+134.95
+145.35
+158.52
+175.39
+193.31
+213.04
+232.48
+253.17
+273.25
+294.84
+316.90
+339.39
+361.94
+392.77
+424.21
+456.26
+488.61
+521.73
+555.61
+590.22
+625.55
+661.58
+698.31
+743.32
+789.22
+836.02
+883.75
+932.41
+982.03
 
 avoir ES
 max. (en
@@ -7634,20 +7810,55 @@ max. (en
 % du g.a.)
 +4%
 
+Age avoir vieil.
+max.
+(en % du
+g.a.)
+
+avoir ES
+max. (en
+% du g.a.)
+CESE
+
+avoir ES
+max. (en
+% du g.a.)
++2%
+
+avoir ES
+max. (en
+% du g.a.)
++4%
+
+0.00
+2.80
+5.66
+8.57
+11.54
+14.05
+16.28
+18.50
+21.26
+24.04
+26.80
+29.64
+31.92
+34.81
+37.75
 40.91
 44.44
 47.91
 51.62
 55.20
-59.09
+59.08
 63.05
 67.09
-71.13
+71.14
 75.34
 79.62
 83.99
-88.39
-92.88
+88.38
+92.89
 97.50
 102.21
 107.03
@@ -7657,170 +7868,35 @@ max. (en
 127.25
 132.56
 137.97
-143.48
+143.49
 149.12
 
+0.00
+4.80
+9.69
+14.69
+19.77
+24.09
+27.91
+31.72
+36.45
+41.21
+45.95
+50.81
+54.72
+59.68
+64.71
 70.13
 76.19
 82.13
-88.49
+88.50
 94.64
 101.29
 108.08
 115.01
-121.94
+121.95
 129.15
 136.49
-143.98
-151.52
-159.23
-167.14
-175.22
-183.48
-191.89
-200.47
-209.22
-218.15
-227.24
-236.52
-245.97
-255.63
-
-99.35
-107.94
-116.35
-125.37
-134.07
-143.49
-153.12
-162.93
-172.76
-182.96
-193.37
-203.97
-214.65
-225.58
-236.78
-248.23
-259.92
-271.84
-284.00
-296.40
-309.04
-321.93
-335.06
-348.47
-362.14
-
-Age avoir vieil.
-max.
-(en % du
-g.a.)
-
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-
-177.36
-195.46
-213.28
-232.26
-250.67
-270.47
-290.70
-311.33
-332.01
-362.94
-394.49
-426.67
-459.16
-492.41
-526.41
-561.15
-596.61
-632.76
-669.63
-714.13
-759.50
-805.76
-852.94
-901.05
-950.10
-
-avoir ES
-max. (en
-% du g.a.)
-CESE
-
-avoir ES
-max. (en
-% du g.a.)
-+2%
-
-avoir ES
-max. (en
-% du g.a.)
-+4%
-
-40.91
-44.44
-47.91
-51.62
-55.20
-59.09
-63.05
-67.09
-71.13
-75.34
-79.62
-83.99
-88.38
-92.88
-97.50
-102.21
-107.02
-111.94
-116.94
-122.04
-127.25
-132.56
-137.97
-143.49
-149.12
-
-70.13
-76.19
-82.13
-88.49
-94.64
-101.29
-108.08
-115.01
-121.94
-129.15
-136.50
 143.98
 151.51
 159.23
@@ -7836,6 +7912,21 @@ max. (en
 245.98
 255.63
 
+0.00
+6.80
+13.73
+20.80
+28.01
+34.13
+39.54
+44.94
+51.63
+58.38
+65.09
+71.98
+77.52
+84.55
+91.67
 99.35
 107.94
 116.35
@@ -7846,21 +7937,203 @@ max. (en
 162.93
 172.76
 182.96
-193.37
+193.36
 203.97
 214.64
 225.58
 236.78
 248.23
 259.92
-271.85
+271.84
 284.00
-296.39
-309.03
-321.93
+296.40
+309.04
+321.92
 335.07
 348.47
 362.14
+
+22
+0.00
+23
+12.75
+24
+25.75
+25
+39.01
+26
+52.53
+27
+64.00
+28
+74.15
+29
+84.26
+30
+96.81
+31 109.46
+32 122.04
+33 134.95
+34 145.35
+35 158.52
+36 175.39
+37 193.31
+38
+213.04
+39
+232.48
+40
+253.17
+41
+273.25
+42 294.84
+43 316.90
+44 339.39
+45 361.94
+46 395.67
+47 430.06
+48 465.14
+49 500.56
+50 536.81
+51 573.87
+52 611.75
+53 650.40
+54 689.82
+55 730.01
+56 778.49
+57 827.93
+58 878.35
+59 929.75
+60 982.17
+61 1035.63
+
+0.00
+2.80
+5.66
+8.57
+11.54
+14.05
+16.28
+18.50
+21.26
+24.04
+26.80
+29.64
+31.92
+34.81
+37.75
+40.91
+44.44
+47.91
+51.62
+55.20
+59.08
+63.05
+67.09
+71.14
+75.34
+79.62
+83.99
+88.38
+92.89
+97.50
+102.21
+107.03
+111.94
+116.94
+122.05
+127.25
+132.56
+137.97
+143.49
+149.12
+
+0.00
+4.80
+9.69
+14.69
+19.77
+24.09
+27.91
+31.72
+36.45
+41.21
+45.95
+50.81
+54.72
+59.68
+64.71
+70.13
+76.19
+82.13
+88.50
+94.64
+101.29
+108.08
+115.01
+121.95
+129.15
+136.49
+143.98
+151.51
+159.23
+167.14
+175.22
+183.47
+191.89
+200.47
+209.22
+218.14
+227.24
+236.52
+245.98
+255.63
+
+0.00
+6.80
+13.73
+20.80
+28.01
+34.13
+39.54
+44.94
+51.63
+58.38
+65.09
+71.98
+77.52
+84.55
+91.67
+99.35
+107.94
+116.35
+125.37
+134.07
+143.49
+153.12
+162.93
+172.76
+182.96
+193.36
+203.97
+214.64
+225.58
+236.78
+248.23
+259.92
+271.84
+284.00
+296.40
+309.04
+321.92
+335.07
+348.47
+362.14
+
+172.220.141.1
+
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 Exemple:
 Age
@@ -7889,9 +8162,9 @@ Fr. 350 000.00
 
 Fr. 100 000.00
 
-478.64 %
+521.73 %
 
-92.88 %*
+92.89 %*
 
 159.23 %** 225.58 %**
 
@@ -7903,71 +8176,64 @@ Avoir ES max. ** = montant maximum de l’avoir d’épargne spécial obtenu par
 de cotisations d’épargne supplémentaires de l’employeur et le versement
 de cotisations d’épargne volontaires de 2 % ou 4 % par rapport au
 montant maximum de l’avoir de vieillesse
-
-76
-
-172.220.141.1
-
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
-
 Avoir vieil. max. plan standard à l’âge de 50 ans:
 Avoir de vieillesse constitué à l’âge de 50 ans:
 Différence:
 Montant de rachat maximum à l’âge de 50 ans, standard:
 
-Fr. 478 640.00
-(Fr. 100 000.00 × 478.64%)
+Fr. 521 730.00
+(Fr. 100 000.00 × 521.73%)
 – Fr. 350 000.00
-Fr. 128 640.00
-Fr. 128 640.00
+Fr. 171 730.00
+Fr. 171 730.00
 
 Avoir vieil. max. plan standard à l’âge de 50 ans:
 Avoir ES max. plan standard à l’âge de 50 ans:
 
-Fr. 478 640.00
-Fr. 92 880.00
-(Fr. 100 000.00 × 92.88 %)
+Fr. 521 730.00
+Fr. 92 890.00
+(Fr. 100 000.00 × 92.89 %)
 Avoir de vieillesse constitué à l’âge de 50 ans:
 – Fr. 350 000.00
 Différence:
-Fr. 221 520.00
+Fr. 264 620.00
 Montant de rachat maximum à l’âge de 50 ans, standard (avoir ES):
-Fr. 221 520.00
+Fr. 264 620.00
 Montant de rachat maximum dans le plan standard en cas de versement
 de cotisations d’épargne supplémentaires de l’employeur par rapport
 au montant de rachat maximum dans le plan standard
 
-Fr. 92 880.00
+Fr. 92 890.00
 
 Avoir vieil. max. plan standard à l’âge de 50 ans:
-Avoir ES max. plan standard (+2%) à l’âge de 50 ans:
+Avoir ES max. plan standard (+2 %) à l’âge de 50 ans:
 
-Fr. 478 640.00
+Fr. 521 730.00
 Fr. 159 230.00
 (Fr. 100 000.00 × 159.23 %)
 Avoir de vieillesse constitué à l’âge de 50 ans:
 – Fr. 350 000.00
 Différence:
-Fr. 287 870.00
-Montant de rachat maximum à l’âge de 50 ans, standard avec avoir ES (+2%): Fr. 287 870.00
+Fr. 330 960.00
+Montant de rachat maximum à l’âge de 50 ans, standard avec avoir ES (+2%): Fr. 330 960.00
 Montant de rachat maximum dans le plan standard en cas de versement
 de cotisations d’épargne supplémentaires de l’employeur et de cotisations
-d’épargne volontaires de 2 % par rapport au montant de rachat maxiFr. 159 230.00
-mum dans le plan standard
+d’épargne volontaires de 2 % par rapport au montant de rachat
+Fr. 159 230.00
+maximum dans le plan standard
 
-77
+79
 
 172.220.141.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 3 Tant qu’une personne est assurée dans l’un des plans de prévoyance destinés aux personnes employées soumises à la discipline des transferts du
 DFAE et au personnel de rotation de la DDC, elle peut effectuer, dans les limites fixées par la LPP, un rachat jusqu’à l’âge de 65 ans selon le
 tableau suivant:
 Standard
 
-Cadre_1
+Cadres_1
 
 Age avoir vieil.
 max.
@@ -7999,36 +8265,34 @@ g.a.)
 44
 45
 46
-47
 
-78
+80
 
 0.00
-11.70
-22.96
-33.81
-44.25
-54.31
-63.98
-73.28
-82.22
-91.08
-99.89
-108.67
-117.44
-126.21
-138.21
-150.17
-162.11
-174.07
-184.79
-195.60
-206.49
-220.52
-239.76
-250.34
-267.91
-285.53
+12.75
+25.03
+36.84
+48.22
+59.18
+69.73
+79.86
+89.60
+99.26
+108.85
+118.42
+127.97
+137.54
+150.62
+163.67
+176.70
+189.74
+201.44
+213.22
+225.11
+240.41
+261.39
+272.92
+292.07
 
 avoir ES
 max. (en
@@ -8056,77 +8320,74 @@ var. 2
 0.00
 10.00
 19.68
-29.10
+29.11
 38.32
 47.37
-46.27
+46.28
 45.29
-44.41
+44.40
 43.59
 42.55
-41.60
-40.76
+41.61
+40.75
 40.58
-41.39
+41.38
 40.63
 39.96
-49.34
 
 0.00
 1.00
-1.97
+1.96
 2.89
 3.78
 4.64
 5.47
 6.26
 7.03
-17.79
+17.78
 28.22
 38.39
-48.35
+48.36
 58.15
-57.81
-57.58
-57.46
+57.82
+57.59
+57.45
 57.41
-57.04
+57.03
 56.77
 56.61
 57.37
 59.50
 59.42
 59.43
-69.52
 
 0.00
 1.00
-1.97
+1.96
 2.89
 3.78
 4.64
 5.47
 6.26
 7.03
-17.79
+17.78
 28.22
 38.39
-48.35
+48.36
 58.15
-57.81
-57.58
-57.46
+57.82
+57.59
+57.45
 57.41
-57.04
+57.03
 56.77
 56.61
 57.37
 59.50
 59.42
 60.43
-71.50
 
-Cadre_2
+Cadres_2
 
 Age avoir vieil.
 max.
@@ -8158,34 +8419,32 @@ g.a.)
 44
 45
 46
-47
 
 0.00
-11.70
-23.04
-34.03
-44.68
-54.43
-63.96
-74.19
-83.35
-92.62
-101.83
-111.17
-118.00
-127.10
-139.42
-143.40
-155.30
-167.20
-179.12
-186.80
-198.70
-210.65
-227.47
-240.40
-263.86
-293.46
+12.75
+25.11
+37.08
+48.68
+59.32
+69.70
+80.85
+90.83
+100.93
+110.97
+121.15
+128.59
+138.51
+151.94
+156.29
+169.28
+182.26
+195.25
+203.63
+216.61
+229.65
+247.99
+262.09
+287.67
 
 avoir ES
 max. (en
@@ -8219,21 +8478,20 @@ var. 2
 46.20
 42.58
 41.69
-40.89
+40.88
 40.15
 38.53
-37.91
+37.92
 37.35
 37.69
 37.37
-37.23
-47.96
+37.22
 
 0.00
 1.00
 1.97
-2.90
-3.81
+2.91
+3.82
 4.65
 5.47
 6.34
@@ -8241,26 +8499,25 @@ var. 2
 17.92
 28.43
 38.78
-48.07
+48.08
 58.02
 57.84
 54.31
-54.18
+54.17
 54.13
 54.16
-52.97
-53.12
+52.98
+53.13
 53.34
 54.83
 55.35
 56.14
-68.25
 
 0.00
 1.00
 1.97
-2.90
-3.81
+2.91
+3.82
 4.65
 5.47
 6.34
@@ -8268,20 +8525,19 @@ var. 2
 17.92
 28.43
 38.78
-48.07
+48.08
 58.02
 57.84
 54.31
-54.18
+54.17
 54.13
 54.16
-52.97
-53.12
+52.98
+53.13
 53.34
 54.83
 55.35
 57.14
-70.27
 
 Age avoir vieil.
 max.
@@ -8313,34 +8569,32 @@ g.a.)
 44
 45
 46
-47
 
 0.00
-14.30
-28.16
-41.59
-54.60
-66.53
-78.18
-90.68
-101.87
-113.20
-124.46
-135.19
-145.91
-156.64
-170.61
-184.55
-198.48
-212.44
-226.44
-240.49
-247.19
-259.01
-278.54
-290.26
-311.79
-338.27
+15.60
+30.72
+45.37
+59.57
+72.57
+85.29
+98.92
+111.13
+123.49
+135.77
+147.48
+159.17
+170.88
+186.07
+201.24
+216.41
+231.60
+246.83
+262.12
+269.39
+282.26
+303.52
+316.27
+339.70
 
 avoir ES
 max. (en
@@ -8368,13 +8622,13 @@ max. (en
 0.00
 10.00
 19.73
-29.16
+29.17
 38.39
-47.46
+47.45
 46.38
-45.41
+45.42
 44.54
-43.75
+43.74
 43.02
 42.37
 40.46
@@ -8382,7 +8636,6 @@ max. (en
 39.84
 39.02
 38.27
-48.20
 
 0.00
 1.00
@@ -8392,109 +8645,64 @@ max. (en
 4.65
 5.47
 6.34
-7.13
+7.12
 17.92
 28.43
-38.61
-48.59
+38.62
+48.60
 58.41
 58.09
-57.87
+57.88
 57.76
 57.73
 57.78
 57.90
-56.29
-56.01
+56.30
+56.00
 57.44
 57.25
 57.15
-68.04
 
 0.00
 2.00
 3.94
-5.81
+5.82
 7.64
 9.30
 10.93
 12.68
 14.25
 25.83
-37.13
+37.14
 48.07
 58.80
-69.37
-69.79
-70.33
-70.99
+69.36
+69.80
+70.34
+70.98
 71.72
 72.53
 73.43
 72.13
-72.48
+72.47
 75.04
 75.48
 76.04
-87.89
 
 172.220.141.1
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de prévoyance de la Confédération. R de prévoyance
 
 Standard
 
-Cadre_1
+Cadres_1
+
+Cadres_2
 
 Age avoir vieil.
 max.
 (en % du
 g.a.)
-
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-
-79
-
-309.14
-336.98
-365.37
-394.32
-423.84
-453.94
-484.64
-515.94
-554.80
-594.43
-634.85
-676.06
-718.08
-760.93
-804.62
-849.18
-894.61
-940.94
-988.18
-
-Cadre_2
 
 avoir ES
 max. (en
@@ -8531,190 +8739,10 @@ max. (en
 % du g.a.)
 var. 2
 
-59.66
-70.84
-82.23
-93.85
-95.70
-97.59
-99.51
-101.47
-113.47
-125.71
-138.18
-150.90
-163.88
-167.11
-170.40
-173.76
-177.18
-180.67
-184.23
-
-80.97
-93.57
-106.41
-119.50
-122.86
-126.28
-129.76
-133.32
-146.95
-160.85
-175.01
-189.46
-204.20
-209.22
-214.35
-219.56
-224.89
-230.32
-235.86
-
-83.97
-97.62
-111.55
-125.74
-130.22
-134.79
-139.44
-144.19
-159.03
-174.17
-189.59
-205.33
-221.38
-227.74
-234.23
-240.84
-247.59
-254.46
-261.48
-
-48 323.65
-49 354.42
-50 385.81
-51 417.81
-52 450.44
-53 483.72
-54 517.65
-55 552.25
-56 594.43
-57 637.44
-58 681.30
-59 726.03
-60 771.64
-61 818.14
-62 865.56
-63 913.92
-64 963.22
-65 1013.50
-66 1064.77
-
-58.90
-70.07
-81.44
-93.05
-94.88
-96.75
-98.66
-100.60
-112.58
-124.80
-137.26
-149.96
-162.91
-166.13
-169.40
-172.74
-176.15
-179.62
-183.16
-
-80.58
-93.18
-106.01
-119.10
-122.45
-125.86
-129.34
-132.89
-146.51
-160.40
-174.56
-188.99
-203.71
-208.73
-213.84
-219.05
-224.38
-229.80
-235.33
-
-83.64
-97.30
-111.21
-125.40
-129.88
-134.43
-139.08
-143.82
-158.66
-173.79
-189.21
-204.93
-220.97
-227.33
-233.81
-240.41
-247.15
-254.02
-261.03
-
 Age avoir vieil.
 max.
 (en % du
 g.a.)
-
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-
-359.64
-381.10
-402.69
-427.81
-463.34
-477.22
-497.75
-528.20
-549.25
-575.89
-615.74
-661.87
-681.71
-706.77
-749.83
-798.60
-848.34
-899.05
-950.77
 
 avoir ES
 max. (en
@@ -8731,14 +8759,204 @@ max. (en
 % du g.a.)
 +2%
 
-57.37
+47 311.27
+48 337.00
+49 367.34
+50 398.27
+51 429.82
+52 461.99
+53 494.80
+54 528.24
+55 562.35
+56 604.68
+57 647.85
+58 691.86
+59 736.75
+60 782.51
+61 829.18
+62 876.77
+63 925.30
+64 974.78
+65 1025.24
+66 1076.69
+
+49.34
+59.66
+70.84
+82.23
+93.85
+95.70
+97.59
+99.51
+101.47
+113.47
+125.71
+138.19
+150.91
+163.88
+167.11
+170.40
+173.76
+177.19
+180.68
+184.24
+
+69.52
+80.97
+93.56
+106.41
+119.50
+122.86
+126.28
+129.77
+133.33
+146.95
+160.85
+175.02
+189.47
+204.20
+209.22
+214.35
+219.57
+224.90
+230.33
+235.87
+
+71.50
+83.97
+97.62
+111.54
+125.74
+130.22
+134.79
+139.44
+144.19
+159.03
+174.16
+189.60
+205.33
+221.38
+227.74
+234.23
+240.84
+247.59
+254.47
+261.48
+
+47 319.94
+48 352.85
+49 386.40
+50 420.61
+51 455.50
+52 491.08
+53 527.35
+54 564.34
+55 602.07
+56 648.03
+57 694.90
+58 742.69
+59 791.42
+60 841.12
+61 891.79
+62 943.46
+63 996.16
+64 1049.88
+65 1104.67
+66 1160.54
+
+47.96
+58.90
+70.06
+81.44
+93.05
+94.88
+96.75
+98.66
+100.60
+112.58
+124.80
+137.26
+149.96
+162.92
+166.13
+169.40
+172.74
+176.14
+179.62
+183.15
+
+68.24
+80.59
+93.17
+106.01
+119.10
+122.45
+125.86
+129.34
+132.89
+146.51
+160.39
+174.55
+188.99
+203.72
+208.73
+213.84
+219.06
+224.37
+229.79
+235.32
+
+70.26
+83.65
+97.29
+111.21
+125.40
+129.87
+134.43
+139.08
+143.82
+158.66
+173.78
+189.21
+204.93
+220.97
+227.33
+233.81
+240.41
+247.15
+254.02
+261.03
+
+47 368.53
+48 391.78
+49 415.14
+50 438.64
+51 465.98
+52 504.66
+53 519.76
+54 542.11
+55 575.26
+56 598.21
+57 627.24
+58 670.66
+59 720.92
+60 742.54
+61 769.86
+62 816.77
+63 869.92
+64 924.11
+65 979.37
+66 1035.71
+
+48.19
+57.38
 66.48
 75.52
-85.15
+85.14
 86.82
 84.35
-83.19
-83.75
+83.18
+83.74
 91.69
 100.46
 111.48
@@ -8751,7 +8969,8 @@ max. (en
 138.87
 141.60
 
-77.88
+68.04
+77.89
 87.67
 97.40
 107.92
@@ -8763,16 +8982,17 @@ max. (en
 127.82
 140.12
 153.88
-161.58
+161.59
 160.47
 163.52
 167.75
 172.05
-176.45
+176.44
 180.92
 
-98.39
-108.86
+87.89
+98.40
+108.85
 119.28
 130.69
 135.27
@@ -8781,19 +9001,21 @@ max. (en
 136.47
 145.13
 155.18
-168.75
+168.76
 184.08
 192.14
 191.62
-196.07
+196.08
 201.94
 207.92
 214.02
-220.23
+220.24
+
+81
 
 172.220.141.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Exemple:
 Age
@@ -8822,11 +9044,11 @@ Fr. 350 000.00
 
 Fr. 100 000.00
 
-365.37 %
+398.27 %
 
 82.23 %*
 
-106.41 %** 111.55 %**
+106.41 %** 111.54 %**
 
 Avoir vieil. max. = montant maximum de l’avoir de vieillesse selon l’art. 36
 Avoir ES max. * = montant maximum de l’avoir d’épargne spécial selon l’art. 36a, al. 1,
@@ -8834,30 +9056,31 @@ obtenu par le versement de cotisations d’épargne supplémentaires de
 l’employeur par rapport au montant maximum de l’avoir de vieillesse
 Avoir ES max. ** = montant maximum de l’avoir d’épargne spécial obtenu par le versement
 de cotisations d’épargne supplémentaires de l’employeur et le versement
-de cotisations d’épargne de 1 % ou 2 % par rapport au montant maximum de l’avoir de vieillesse
+de cotisations d’épargne de 1 % ou 2 % par rapport au montant maximum
+de l’avoir de vieillesse
 Avoir vieil. max. plan standard à l’âge de 50 ans:
 Avoir de vieillesse constitué à l’âge de 50 ans:
 Différence:
 Montant de rachat maximum à l’âge de 50 ans, standard:
 
-Fr. 365 370.00
-(Fr. 100 000.00 × 365.37 %)
+Fr. 398 270.00
+(Fr. 100 000.00 × 398.27 %)
 – Fr. 350 000.00
-Fr. 15 370.00
-Fr. 15 370.00
+Fr. 48 270.00
+Fr. 48 270.00
 
 Avoir vieil. max. plan standard à l’âge de 50 ans:
 Avoir ES max. plan standard à l’âge de 50 ans:
 
-Fr. 365 370.00
+Fr. 398 270.00
 Fr. 82 230.00
 (Fr. 100 000.00 × 82.23 %)
 Avoir de vieillesse constitué à l’âge de 50 ans:
 – Fr. 350 000.00
 Différence:
-Fr. 97 600.00
+Fr. 130 500.00
 Montant de rachat maximum à l’âge de 50 ans, standard (avoir ES):
-Fr. 97 600.00
+Fr. 130 500.00
 Montant de rachat maximum dans le plan standard en cas de versement
 de cotisations d’épargne supplémentaires de l’employeur par rapport
 au montant de rachat maximum dans le plan standard
@@ -8867,135 +9090,202 @@ Fr. 82 230.00
 Avoir vieil. max. plan standard à l’âge de 50 ans:
 Avoir ES max. plan standard (var. 1) à l’âge de 50 ans:
 
-Fr. 365 370.00
+Fr. 398 270.00
 Fr. 106 410.00
 (Fr. 100 000.00 × 106.41 %)
 Avoir de vieillesse constitué à l’âge de 50 ans:
 – Fr. 350 000.00
 Différence:
-Fr. 121 780.00
+Fr. 154 680.00
 Montant de rachat maximum à l’âge de 50 ans, standard avec avoir ES
+Fr. 154 680.00
 (var. 1):
-Fr. 121 780.00
 Montant de rachat maximum dans le plan standard en cas de versement
 de cotisations d’épargne supplémentaires de l’employeur et de cotisations
 d’épargne volontaires (var. 1) par rapport au montant de rachat maxiFr. 106 410.00
 mum dans le plan standard
 
-80
+82
 
-R de prévoyance pour les personnes employées et les bénéficiaires
-de rentes de la Caisse de prévoyance de la Confédération
+Personnes employées et bénéficiaires de rentes de la Caisse de
+prévoyance de la Confédération. R de prévoyance
 
 172.220.141.1
 
-Annexe 7168
+Annexe 7167
 (art. 5)
 
 Liste des abréviations
 AA
-AI
-AM
-avoir ES
-avoir vieil.
-AVS
-CESE
-CC
-DDC
-DFAE
-g.a.
-LAA
-LAI
-LAM
-LAVS
-LFLP
-LPart
-LPers
-LPGA
-LPP
-LPUBLICA
-
-168
 
 assurance-accidents
+
+AI
+
 assurance-invalidité
+
+AM
+
 assurance militaire
+
+avoir ES
+
 avoir d’épargne spécial
+
+avoir vieil.
+
 avoir de vieillesse
+
+AVS
+
 assurance-vieillesse et survivants
+
+CESE
+
 cotisations d’épargne supplémentaires de l’employeur
+
+CC
+
 code civil suisse du 10 décembre 1907, RS 210
+
+DDC
+
 Direction du développement et de la coopération
+
+DFAE
+
 Département fédéral des affaires étrangères
+
+g.a.
+
 gain assuré
+
+LAA
+
 loi fédérale du 20 mars 1981 sur l’assurance-accidents,
 RS 832.20
+
+LAI
+
 loi fédérale du 19 juin 1959 sur l’assurance-invalidité,
 RS 831.20
+
+LAM
+
 loi fédérale du 19 juin 1992 sur l’assurance militaire,
 RS 833.1
-loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse
-et survivants, RS 831.10
+
+LAVS
+
+loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et
+survivants, RS 831.10
+
+LFLP
+
 loi fédérale du 17 décembre 1993 sur le libre passage dans la
 prévoyance professionnelle vieillesse, survivants et invalidité
 (loi sur le libre passage), RS 831.42
+
+LPart
+
 loi fédérale du 18 juin 2004 sur le partenariat enregistré entre
 personnes du même sexe (loi sur le partenariat), RS 211.231
+
+LPers
+
 loi du 24 mars 2000 sur le personnel de la Confédération,
 RS 172.220.1
-loi fédérale du 6 octobre 2000 sur la partie générale du droit
-des assurances sociales, RS 830.1
-loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité, RS 831.40
-loi fédérale du 20 décembre 2006 régissant la Caisse fédérale
-de pensions (loi relative à PUBLICA), RS 172.222.1
+
+LPGA
+
+loi fédérale du 6 octobre 2000 sur la partie générale du droit des
+assurances sociales, RS 830.1
+
+LPP
+
+loi fédérale du 25 juin 1982 sur la prévoyance professionnelle
+vieillesse, survivants et invalidité, RS 831.40
+
+167
 
 Nouvelle teneur selon le ch. II de la D de l’OPC du 21 juin 2011, approuvée par le CF le
 19 oct. 2011. Mise à jour selon le ch. II al. 2 de la D de l’OPC du 21 mai 2013, approuvée
 par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
 
-81
+83
 
 172.220.141.1
 
+Conseil fédéral et administration fédérale
+
+LPUBLICA
+
+loi fédérale du 20 décembre 2006 régissant la Caisse fédérale de
+pensions (loi relative à PUBLICA), RS 172.222.1
+
 LTF
-max.
-MS
-OCFP 1
-OCFP 2
-OEPL
-OLP
-OPers
-ORCPP
-RT
-Statuts de la CFA
-Statuts de la CFP
-var.
-
-82
-
-Personnel de la Confédération
 
 loi fédérale du 17 juin 2005 sur le Tribunal fédéral,
 RS 173.110
+
+max.
+
 maximum
-MedicalService de l’administration fédérale (anciennement:
-SM, service médical de la Confédération)
-ordonnance du 25 avril 2001 relative à l’assurance dans le
-plan de base de la Caisse fédérale de pensions,
+
+MS
+
+MedicalService de l’administration fédérale (anciennement: SM,
+service médical de la Confédération)
+
+OCFP 1
+
+ordonnance du 25 avril 2001 relative à l’assurance dans le plan
+de
+base
+de
+la
+Caisse
+fédérale
+de
+pensions,
 RO 2001 2327
-ordonnance du 25 avril 2001 relative à l’assurance dans le
-plan complémentaire de la Caisse fédérale de pensions,
+
+OCFP 2
+
+ordonnance du 25 avril 2001 relative à l’assurance dans le plan
+complémentaire de la Caisse fédérale de pensions,
 RO 2001 2358
-ordonnance du 3 octobre 1994 sur l’encouragement à la
-propriété du logement au moyen de la prévoyance professionnelle, RS 831.411
-ordonnance du 3 octobre 1994 sur le libre passage dans la
-prévoyance professionnelle vieillesse, survivants et invalidité, RS 831.425
+
+OEPL
+
+ordonnance du 3 octobre 1994 sur l’encouragement à la propriété
+du logement au moyen de la prévoyance professionnelle, RS
+831.411
+
+OLP
+
+ordonnance du 3 octobre 1994 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité, RS
+831.425
+
+OPers
+
 ordonnance du 3 juillet 2001 sur le personnel de la Confédération, RS 172.220.111.3
+
+ORCPP
+
 ordonnance du 20 février 2013 sur la retraite des membres
 des catégories particulières de personnel, RS 172.220.111.35
+
+RT
+
 rente transitoire
-ordonnance du 2 mars 1987 concernant la Caisse fédérale
+
+Statuts de la CFA ordonnance du 2 mars 1987 concernant la Caisse fédérale
 d’assurance, RO 1987 1228
-ordonnance du 24 août 1994 régissant la Caisse fédérale de
+Statuts de la CFP ordonnance du 24 août 1994 régissant la Caisse fédérale de
 pensions, RO 1995 533
+var.
+
+84
+
 variante
