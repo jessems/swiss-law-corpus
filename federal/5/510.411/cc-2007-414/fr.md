@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Ordonnance du 4 juillet 2007 concernant la protection des informations de la Confédération (Ordonnance concernant la protection des informations, OPrI)"
 short: "OPrI"
 lang: "fr"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20130601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20130601-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Confédération
 510.411
 
 (Ordonnance concernant la protection des informations, OPrI)
-du 4 juillet 2007 (Etat le 1er juin 2013)
+du 4 juillet 2007 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral,
 vu les art. 8, al. 1, et 43, al. 2, de la loi du 21 mars 1997 sur l’organisation
@@ -77,7 +77,7 @@ RS 172.010.1
 510.411
 Art. 3
 
-Organisation et administration
+Organisation et administration militaires
 
 Définition
 
@@ -148,7 +148,7 @@ chiffrement:
 déformation technique du texte en clair d’un niveau de qualité correspondant
 à l’état de la technique.
 
-Ordonnance concernant la protection des informations
+O concernant la protection des informations
 
 Section 2
 
@@ -240,7 +240,7 @@ par une autorité;
 
 510.411
 
-Organisation et administration
+Organisation et administration militaires
 
 c.
 
@@ -315,7 +315,7 @@ Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3207).
 
-Ordonnance concernant la protection des informations
+O concernant la protection des informations
 
 Section 3
 
@@ -391,7 +391,7 @@ RS 152.3
 
 510.411
 
-Organisation et administration
+Organisation et administration militaires
 
 4 Le
 
@@ -451,13 +451,18 @@ mations correspondants sont réglés dans l’annexe.
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3207).
 
-Ordonnance concernant la protection des informations
+O concernant la protection des informations
 
 510.411
 
 3 Elle règle le traitement facilité des informations des services de renseignement et
 de la police en fonction de leurs besoins et en garantissant une protection suffisante
 des informations, conformément à la présente ordonnance.9
+4 La Chancellerie fédérale règle le traitement des informations classifiées SECRET
+
+dans le cadre de la procédure de co-rapport au sens de l’art. 15 de la loi du 21 mars
+1997 sur l’organisation du gouvernement et de l’administration10 en garantissant une
+protection suffisante des informations, conformément à la présente ordonnance.11
 
 Section 5
 
@@ -483,10 +488,10 @@ b.
 ils contrôlent périodiquement la disponibilité et l’intégralité des supports
 d’informations classifiées «SECRET».
 
-Art. 2010
+Art. 2012
 
 Comité de coordination pour la protection des informations au sein
-de la Confédération11
+de la Confédération13
 
 1 Les préposés à la protection des informations des départements et de la Chancelle-
 
@@ -494,11 +499,17 @@ rie fédérale constituent le comité de coordination pour la protection des inf
 au sein de la Confédération (comité de coordination).
 2 Le comité de coordination remplit les tâches suivantes:
 
+9
+10
+11
+12
+13
+
 a.
 
-il prépare, à l’attention de la Conférence des secrétaires généraux, le catalogue de classifications, les prescriptions de traitement et la réglementation sur
-le traitement facilité des informations des services de renseignement et de la
-police;
+il prépare, à l’attention de la Conférence des secrétaires généraux, le catalogue de classifications, les prescriptions de traitement et la réglementation
+sur le traitement facilité des informations des services de renseignement et
+de la police;
 
 b.
 
@@ -508,38 +519,34 @@ la Confédération;
 c.
 
 il coordonne ses activités avec le Comité pour la sécurité informatique;
-
-d.
-
-il garantit l’information destinée à la Conférence des secrétaires généraux;
-
-e.12 il adresse tous les deux ans à la Conférence des secrétaires généraux un rapport sur les questions stratégiques liées à la protection des informations;
-f.
-9
-10
-11
-12
-
-il peut faire appel à d’autres services.
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3207).
+RS 172.010
+Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3543).
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3207).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juin 2013
-(RO 2013 1341).
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juin 2013
 (RO 2013 1341).
 
 7
 
 510.411
+d.
 
-Organisation et administration
+Organisation et administration militaires
+
+il garantit l’information destinée à la Conférence des secrétaires généraux;
+
+e.14 il adresse tous les deux ans à la Conférence des secrétaires généraux un rapport sur les questions stratégiques liées à la protection des informations;
+f.
+
+il peut faire appel à d’autres services.
 
 3 Il édicte, en accord avec les départements et la Chancellerie fédérale, le règlement
 
 interne du comité et de l’organe de coordination.
-Art. 20a13
+Art. 20a15
 
 Organe de coordination pour la protection des informations
 au sein de la Confédération
@@ -593,33 +600,31 @@ Abrogation et modification du droit en vigueur
 
 a.
 
-l’ordonnance du 10 décembre 1990 sur la classification et le traitement
-d’informations de l’administration civile14;
-
-b.
-
-l’ordonnance du 1er mai 1990 concernant la protection des informations15.
-
-2 …16
-
-13
 14
 15
 16
 
 8
 
+l’ordonnance du 10 décembre 1990 sur la classification et le traitement
+d’informations de l’administration civile16;
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juin 2013
+(RO 2013 1341).
 Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3207).
 [RO 1991 44, 1999 2424 art. 27 ch. 1]
-[RO 1990 887, 1999 2424 art. 27 ch. 3]
-Les mod. peuvent être consultées au RO 2007 3401.
 
-Ordonnance concernant la protection des informations
+O concernant la protection des informations
 
-Art. 23
+b.
 
 510.411
+
+l’ordonnance du 1er mai 1990 concernant la protection des informations17.
+
+2 …18
+
+Art. 23
 
 Dispositions transitoires
 
@@ -639,21 +644,31 @@ Entrée en vigueur
 jusqu’au 31 décembre 2011.
 2 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
 
-2014. 17
+2014.19
+3 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
+
+2017.20
 
 17
+18
+19
+20
 
+[RO 1990 887, 1999 2424 art. 27 ch. 3]
+Les mod. peuvent être consultées au RO 2007 3401.
 Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3207).
+Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3543).
 
 9
 
 510.411
 
-Organisation et administration
+Organisation et administration militaires
 
 Annexe
-(art. 18, al. 1)18
+(art. 18, al. 1)21
 
 Prescriptions de traitement
 SECRET
@@ -666,15 +681,15 @@ Responsable
 
 Etablissement
 Moyens
-Sous forme électronique: unique(sont réservées les réglementations
-ment avec les moyens autorisés par
-convenues dans le cadre de
+Sous forme électronique: uniquement avec les moyens autorisés par
+(sont réservées les réglementations
 l’organe de coordination
+convenues dans le cadre de
 l’exécution de l’O du 29 août 1990
 concernant la procédure à suivre lors
 de la passation de contrats dont le
 contenu est classifié du point de vue
-militaire19)
+militaire22)
 
 Sous forme électronique: uniqueLibre
 ment avec les moyens autorisés par
@@ -706,8 +721,8 @@ Liste de distribution
 
 Facultatif
 
-18
-19
+21
+22
 
 10
 
@@ -718,7 +733,7 @@ Auteur
 
 510.411
 
-Ordonnance concernant la protection des informations
+O concernant la protection des informations
 
 SECRET
 
@@ -726,33 +741,34 @@ CONFIDENTIEL
 
 INTERNE
 
+Uniquement avec les moyens
+autorisés par l’organe de
+coordination; sous forme chiffrée
+sur des systèmes de poste de
+travail ou sur des supports de
+données amovibles
+
+Sous forme chiffrée, sur des
+Accessible uniquement aux
+systèmes de poste de travail ou sur personnes autorisées
+des supports de données amovibles
+
 Responsable
 
 Sauvegarde et conservation
 Sous forme électronique
 
-Uniquement avec les moyens
-Sous forme chiffrée, sur des
-Accessible uniquement aux
-autorisés par l’organe de
-systèmes de poste de travail ou sur personnes autorisées
-coordination; sous forme chiffrée
-des supports de données amovibles
-sur des systèmes de poste de
-travail ou sur des supports de
-données amovibles
+Auteur et
+dépositaire du
+secret
+
 Les clés doivent être conservées sous clef séparément des informations
 chiffrées
-
 Physique
 
 Coffre-fort
 
 Conteneur de sécurité
-
-Auteur et
-dépositaire du
-secret
 
 Accessible uniquement aux
 personnes autorisées
@@ -802,7 +818,7 @@ Auteur et dépositaire du secret
 
 510.411
 
-Organisation et administration
+Organisation et administration militaires
 
 SECRET
 
@@ -897,7 +913,7 @@ secret
 
 510.411
 
-Ordonnance concernant la protection des informations
+O concernant la protection des informations
 
 SECRET
 
@@ -968,4 +984,4 @@ secret
 
 14
 
-Organisation et administration
+Organisation et administration militaires
