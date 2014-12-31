@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "215.3"
 title: "Verordnung über die Anwaltsgebühren"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/215.3-071.html"
+version: "2015-01-01"
+source: "https://zh.odat.ch/cc/215.3-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22543"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,9 +42,9 @@ beschliesst:
 
 <sup>3</sup> In Strafverfahren gilt die Regel von Abs. 2 sinngemäss.
 
-###### § 3 Gebühr nach Zeitaufwand
+###### § 3[^6] Gebühr nach Zeitaufwand
 
-Richtet sich die Gebühr nach dem Zeitaufwand, beträgt sie in der Regel Fr. 150 bis Fr. 350 pro Stunde.
+Richtet sich die Gebühr nach dem Zeitaufwand, beträgt sie in der Regel Fr. 150 bis Fr. 350 pro Stunde, für unentgeltliche oder amtliche Rechtsvertretungen in der Regel Fr. 220 pro Stunde.
 
 # B. Zivilprozess
 
@@ -148,8 +148,8 @@ Im summarischen Verfahren wird die Gebühr in der Regel auf zwei Drittel bis ein
 
 <sup>2</sup> Die Gebühr wird auf zwei Drittel bis einen Fünftel herabgesetzt
 
-- a. bei vorsorglichen und sichernden Massnahmen nach Art. 374 ZPO und Art. 183 Abs. 2 des Bundesgesetzes vom 17. September 1987 über das Internationale Privatrecht[^6],
-- b. für Anerkennungs- und Vollstreckungsverfahren nach dem Übereinkommen vom 10. Juni 1958 über die Anerkennung und Vollstreckung ausländischer Schiedssprüche (New Yorker Abkommen)[^7].
+- a. bei vorsorglichen und sichernden Massnahmen nach Art. 374 ZPO und Art. 183 Abs. 2 des Bundesgesetzes vom 17. September 1987 über das Internationale Privatrecht[^7],
+- b. für Anerkennungs- und Vollstreckungsverfahren nach dem Übereinkommen vom 10. Juni 1958 über die Anerkennung und Vollstreckung ausländischer Schiedssprüche (New Yorker Abkommen)[^8].
 
 <sup>3</sup> In Rechtsmittelverfahren gegen Schiedsurteile richtet sich die Grundgebühr nach §§ 4 oder 5.
 
@@ -224,10 +224,17 @@ Die Verordnung über die Anwaltsgebühren vom 21. Juni 2006 wird unter Vorbehalt
 
 Finden auf ein Verfahren weiterhin die Bestimmungen des kantonalen Prozessrechts Anwendung, gilt die bisherige Anwaltsgebührenverordnung.
 
-[^1]: OS 65, 898; Begründung siehe ABl Nr. 39 vom 1. Oktober 2010.
+# Übergangsbestimmung zur Änderung vom 4. Dezember 2013
+
+(OS 69, 473)
+
+Der Stundenansatz gemäss § 3 zweiter Halbsatz gilt für Aufwendungen, die nach dem Inkrafttreten der Verordnungsänderung erfolgen.
+
+[^1]: OS 65, 898; Begründung siehe ABl 2010, 2007.
 [^2]: Inkrafttreten: 1. Januar 2011.
 [^3]: LS 215.1.
 [^4]: SR 272.
 [^5]: SR 312.0.
-[^6]: SR 291.
-[^7]: SR 0.277.12.
+[^6]: Fassung gemäss B vom 4. Dezember 2013 (OS 69, 473; ABl 2013-12-20). In Kraft seit 1. Januar 2015.
+[^7]: SR 291.
+[^8]: SR 0.277.12.
