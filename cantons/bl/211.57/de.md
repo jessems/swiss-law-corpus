@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.57"
 title: "Gebührenverordnung für Geobasisdaten und Geodienste"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/211.57/versions/171/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/211.57/versions/1133/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2889"
 format: "lexwork"
 ---
@@ -15,9 +15,13 @@ Gebührenverordnung für Geobasisdaten und Geodienste
 
 (GeoGV)
 
-Vom 12.01.2010 (Stand 01.01.2014)
+Vom 12.01.2010 (Stand 01.01.2015)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der Kantonsverfassung vom 17. Mai 1984[^1] und § 176 Absatz 3 des Gesetzes vom 16. November 2006[^2] über die Einführung des Zivilgesetzbuches (EG ZGB) beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 74 Absatz 2 der Kantonsverfassung vom 17. Mai 1984[^1] und § 176 Absatz 3 des Gesetzes vom 16. November 2006[^2] über die Einführung des Zivilgesetzbuches (EG ZGB), \*
+
+beschliesst:
 
 ###### § 1 Geltungsbereich
 
@@ -58,9 +62,9 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 
 ###### § 5 Datentransfer zur GIS-Fachstelle
 
-<sup>1</sup> Der Transfer der Geobasisdaten, der für das Erheben, Nachführen und Verwalten zuständigen Stelle an die GIS-Fachstelle, wird in der Regel nicht entschädigt.
+<sup>1</sup> Der Transfer der Geobasisdaten, der für das Erheben, Nachführen und Verwalten zuständige Stelle an die GIS-Fachstelle, wird in der Regel nicht entschädigt. \*
 
-<sup>2</sup> Für den Transfer der Daten der amtlichen Vermessung schliesst das Amt für Geoinformation mit den privaten Nachführungsgeometerinnen und Nachführungsgeometern eine besondere Vereinbarung ab.
+<sup>2</sup> … \*
 
 ###### § 6 Nutzung der Geodienste
 
@@ -128,18 +132,24 @@ GS 37.0001
 | 03.12.2013 | 01.01.2014 | § 6 Abs. 1 | geändert | GS 38.337 |
 | 03.12.2013 | 01.01.2014 | § 6 Abs. 3 | aufgehoben | GS 38.337 |
 | 03.12.2013 | 01.01.2014 | § 6 Abs. 4 | aufgehoben | GS 38.337 |
+| 27.01.2015 | 01.01.2015 | Ingress | geändert | GS 2015.004 |
+| 27.01.2015 | 01.01.2015 | § 5 Abs. 1 | geändert | GS 2015.004 |
+| 27.01.2015 | 01.01.2015 | § 5 Abs. 2 | aufgehoben | GS 2015.004 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 12.01.2010 | 01.04.2010 | Erstfassung | GS 37.0001 |
+| Ingress | 27.01.2015 | 01.01.2015 | geändert | GS 2015.004 |
+| § 5 Abs. 1 | 27.01.2015 | 01.01.2015 | geändert | GS 2015.004 |
+| § 5 Abs. 2 | 27.01.2015 | 01.01.2015 | aufgehoben | GS 2015.004 |
 | § 6 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | GS 38.337 |
 | § 6 Abs. 3 | 03.12.2013 | 01.01.2014 | aufgehoben | GS 38.337 |
 | § 6 Abs. 4 | 03.12.2013 | 01.01.2014 | aufgehoben | GS 38.337 |
 
-[^1]: GS 29.276, SGS 100
-[^2]: GS 36.153, SGS 211
+[^1]: SGS 100, GS 29.276
+[^2]: SGS 211, GS 36.153
 [^3]: GS 36.694, SGS 211.58
 [^4]: SR 211.432.21
 [^5]: GS 33.927, SGS 211.57
