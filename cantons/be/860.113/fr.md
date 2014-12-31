@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/102590/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/102597/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -563,7 +563,7 @@ personnel cantonal.
 Art. 35
 Principe
 Sont admises à la compensation des charges les subventions imputables allouées aux fournisseurs de
-prestations par les communes, déduction faite d'une franchise au sens de l'article 42[Recte: article 41].
+prestations par les communes, déduction faite d'une franchise au sens de l'article 42 [Recte: article 41].
 Art. 36
 Subventions imputables
 Les subventions imputables comprennent
@@ -595,11 +595,11 @@ ou effectuées.
 240 jours par année,
 a
 
-à 11,65 francs [Teneur du 3. 3. 2014] dans les garderies,
+à 11,79 francs [Teneur du 27. 4. 2015] dans les garderies,
 
 b
 
-à 8,96 francs [Teneur du 3. 3. 2014] dans les familles d'accueil.
+à 9,07 francs [Teneur du 27. 4. 2015] dans les familles d'accueil.
 
 3 Les coûts normatifs peuvent être appliqués dans leur intégralité à condition que les garderies soient
 
@@ -841,7 +841,7 @@ Montant maximal des subventions imputables
 compose
 a
 
-d'un montant de base de 75,75 francs [Teneur du 3. 3. 2014] multiplié par le nombre d'enfants et
+d'un montant de base de 76,66 francs [Teneur du 27. 4. 2015] multiplié par le nombre d'enfants et
 d'adolescents jusqu'à l'âge de 20 ans révolus du bassin de population considéré,
 
 b
@@ -934,3 +934,5 @@ ROB 14–33; en vigueur dès le 1. 1. 2014 et le 1. 8. 2014
 Entrée en vigueur
 1. La modification des articles 25 et 29 entre en vigueur au 1er août 2014.
 2. La modification des articles 37 et 59 entre en vigueur avec effet rétroactif au 1er janvier 2014.
+27. 04. 2015 O
+ROB 15–38; en vigueur dès le 1. 1. 2015
