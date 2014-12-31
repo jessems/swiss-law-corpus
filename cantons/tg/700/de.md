@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "700"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/700/versions/593/show_as_json"
+version: "2015-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/700/versions/1110/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17563"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Planungs- und Baugesetz
 
-vom 21.12.2011 (Stand 01.01.2013)
+vom 21.12.2011 (Stand 01.01.2015)
 
 # 1. Teil: Allgemeine Bestimmungen
 
@@ -263,6 +263,10 @@ vom 21.12.2011 (Stand 01.01.2013)
 <sup>1</sup> Die Gemeindebehörde kann den Beschluss über den Perimeter auch vorgängig fassen.
 
 <sup>2</sup> Der Beschluss ist den Eigentümern der einbezogenen und angrenzenden Grundstücke schriftlich mitzuteilen. Im Übrigen richtet sich das Verfahren nach den §§ 29 bis 31 sinngemäss.
+
+###### § 27a \* Planungskosten
+
+<sup>1</sup> Die Gemeindebehörde kann die Grundeigentümer je nach Interessenlage und Flächenanteil verpflichten, angemessene Beiträge an die Planungskosten zu leisten oder diese zu übernehmen.
 
 ### 2.2.3. Öffentliche Bekanntmachung und Planauflage
 
@@ -1011,6 +1015,7 @@ ABl. 1/2012
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 21.12.2011 | 01.01.2013 | Erstfassung | ABl. 1/2012 |
+| § 27a | 28.05.2014 | 01.01.2015 | eingefügt | 23/2014 |
 
 [^1]: SR 700
 [^2]: 131.1
