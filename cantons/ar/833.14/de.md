@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "833.14"
 title: "Gesetz über die Einführung des Bundesgesetzes über die Krankenversicherung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/6654/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/6655/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1819"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 über die Einführung des Bundesgesetzes
 über die Krankenversicherung
 (EG zum KVG)
-vom 14. September 2009 (Stand 1. Januar 2011)
+vom 14. September 2009 (Stand 1. Januar 2015)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf das Bundesgesetz vom 18. März 1994 über die Krankenversicherung1),
@@ -34,13 +34,11 @@ Dieser Erlass regelt die obligatorische Krankenversicherung und die individuelle
 Art. 2
 1
 
+Begriffe
+
 In diesem Gesetz bedeuten:
 
 a)
-
-1)
-
-Begriffe
 
 Richtprämie: Prämie, die für die Berechnung der Prämienverbilligung
 ausschlaggebend ist. Es ist dies die Jahresprämie, die sich aus dem
@@ -48,9 +46,11 @@ Durchschnitt der Jahresprämien für die obligatorische Krankenversicherung der 
 Appenzell Ausserrhoden ergibt. Basis der Richtprämienberechnung
 der jeweiligen Krankenkasse bildet die Jahresprämie mit der ordentlichen Franchise und mit Unfalldeckung. Es werden Richtprämien festgelegt für Erwachsene, für Kinder und für junge Erwachsene in Ausbildung.
 
-KVG (SR 832.1)
+1)
 
-1126
+KVG (SR 832.1)
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1126
 
 1
 
@@ -79,10 +79,9 @@ zu ihrer Erzielung notwendigen Kosten (= Reineinkommen) und abzüglich der Sozia
 Massgebendes Einkommen: Grundlage für die Berechnung der Prämienverbilligung. Es entspricht dem steuerbaren Einkommen nach der
 letzten rechtskräftigen Steuerveranlagung, korrigiert um die Faktoren
 nach Art. 19.
-Allgemeiner Lebensbedarf: Bestimmt sich nach Art. 10 Abs. 1 lit. a Ziff.
-1 oder 2 des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung2) und der darauf abgestützten Verordnung. Verwitwete, getrennt lebende, geschiedene
-oder ledige Personen, die mit unterhaltsberechtigten Personen zusammenleben, für deren Unterhalt sie zur Hauptsache aufkommen, sind
-Ehepaaren gleichgestellt.
+Allgemeiner Lebensbedarf: Bestimmt sich nach
+Art. 10 Abs. 1 lit. a Ziff. 1 oder 2 des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung2) und der darauf abgestützten Verordnung. Verwitwete, getrennt
+lebende, geschiedene oder ledige Personen, die mit unterhaltsberechtigten Personen zusammenleben, für deren Unterhalt sie zur Hauptsache aufkommen, sind Ehepaaren gleichgestellt.
 Anrechenbares Einkommen: Grundlage für die Berechnung des
 Selbstbehalts. Es bemisst sich aus dem massgebenden Einkommen
 abzüglich des allgemeinen Lebensbedarfs.
@@ -97,7 +96,8 @@ a) Kantonsrat
 
 1
 
-Der Kantonsrat legt im Rahmen des Budgets jährlich die Höhe des Kantonsbeitrages an die Prämienverbilligung fest.
+Der Kantonsrat legt im Rahmen des Budgets jährlich die Höhe des
+Kantonsbeitrages an die Prämienverbilligung fest.
 2
 
 Er kann zudem bei veränderten Verhältnissen festlegen:
@@ -198,9 +198,8 @@ weist Personen, die ihrer Versicherungspflicht nicht rechtzeitig nachkommen, ein
 
 2
 
-Die gesetzliche Vertreterin oder der gesetzliche Vertreter eines Neugeborenen sowie eine Person, die neu in Appenzell Ausserrhoden Wohnsitz
-nimmt, reichen der Gemeinde ihres Wohnsitzes innert drei Monaten einen
-Versicherungsnachweis ein.
+Die gesetzliche Vertreterin oder der gesetzliche Vertreter eines Neugeborenen sowie eine Person, die neu in Appenzell Ausserrhoden Wohnsitz nimmt,
+reichen der Gemeinde ihres Wohnsitzes innert drei Monaten einen Versicherungsnachweis ein.
 3
 
 Grenzgängerinnen und Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union können der Gemeinde in Appenzell Ausserrhoden, in der sich der Arbeitsplatz befindet, ein Gesuch um Befreiung von der Versicherungspflicht einreichen.
@@ -242,8 +241,8 @@ Verzugszinsen.
 
 3
 
-Der Kanton vergütet der Gemeinde die Kosten für die Prämien nach Abs.
-2.
+Der Kanton vergütet der Gemeinde die Kosten für die Prämien nach
+Abs. 2.
 4
 
 Die Ansprüche des Versicherers gegenüber der versicherten Person gehen
@@ -269,8 +268,9 @@ in Ausbildung sowie AHV-Bezügerinnen und -Bezüger, finanziell entlasten.
 2
 
 Bis zur Obergrenze von steuerbarem Einkommen oder Vermögen besteht
-der Anspruch auf vollständige Prämienverbilligung für Kinder und junge Erwachsene in Ausbildung, für deren Unterhalt die steuerpflichtige Person zur
-Hauptsache aufkommt.
+der Anspruch auf eine Prämienverbilligung von 75 % für Kinder und junge
+Erwachsene in Ausbildung, für deren Unterhalt die steuerpflichtige Person
+zur Hauptsache aufkommt. *
 Art. 12
 
 Obergrenzen der Bezugsberechtigung
@@ -398,8 +398,8 @@ Norwegen
 
 1
 
-Die Berechtigung auf Prämienverbilligung richtet sich sinngemäss nach Art.
-16.
+Die Berechtigung auf Prämienverbilligung richtet sich sinngemäss nach
+Art. 16.
 2
 
 Für Versicherte mit Wohnsitz in der Europäischen Union, in Island und Norwegen gilt:
@@ -431,8 +431,9 @@ Alters-, Hinterlassenen- und Invalidenvorsorge3) angehören;
 1)
 
 V des EDI über die Durchschnittsprämie in der Krankenversicherung für die Berechnung der Ergänzungsleistungen (SR 831.309.1)
-V des EDI über die Preisniveauindizes und die Minimalprämien für den Anspruch
-der Prämienverbilligung in der Europäischen Gemeinschaft, in Island oder Norwegen (SR 832.112.51)
+V des EDI über die Preisniveauindizes und die Minimalprämien für den Anspruch der
+Prämienverbilligung in der Europäischen Gemeinschaft, in Island oder Norwegen
+(SR 832.112.51)
 3)
 BVG (SR 831.40)
 2)
@@ -687,31 +688,30 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 13.09.2010
-
-Inkrafttreten
-01.01.2011
-
-Element
-Art. 27 Abs. 2
-
-Änderung
-geändert
-
 13.09.2010
-
-01.01.2011
-
-Art. 27 Abs. 3
-
-geändert
+16.06.2014
 
 12
 
-Fundstelle
-1173 / Abl.
-2010, S. 1124
-1173 / Abl.
-2010, S. 1124
+Inkrafttreten
+01.01.2011
+01.01.2011
+01.01.2015
+
+Element
+Art. 27 Abs. 2
+Art. 27 Abs. 3
+Art. 11 Abs. 2
+
+Änderung
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1173 / 2010, S. 1124
+1173 / 2010, S. 1124
+1266 / 2014, S. 688
 
 Ausserrhodische Gesetzessammlung
 
@@ -719,29 +719,28 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 11 Abs. 2
 Art. 27 Abs. 2
+Art. 27 Abs. 3
 
 Beschluss
+16.06.2014
+13.09.2010
 13.09.2010
 
 Inkrafttreten
+01.01.2015
+01.01.2011
 01.01.2011
 
 Änderung
 geändert
-
-Art. 27 Abs. 3
-
-13.09.2010
-
-01.01.2011
-
+geändert
 geändert
 
-Fundstelle
-1173 / Abl.
-2010, S. 1124
-1173 / Abl.
-2010, S. 1124
+Lf. Nr. / Abl.
+1266 / 2014, S. 688
+1173 / 2010, S. 1124
+1173 / 2010, S. 1124
 
 13
