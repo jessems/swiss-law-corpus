@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "411.661"
-title: "Verordnung des Regierungsrates über Beiträge an Musikschulen für Jugendliche"
+title: "Verordnung des Regierungsrates über Beiträge an Musikschulen"
 lang: "de"
-version: "2014-02-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.661/versions/1013/show_as_json"
+version: "2015-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.661/versions/2108/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18383"
 format: "lexwork"
 ---
 
 411.661
 
-Verordnung des Regierungsrates über Beiträge an Musikschulen für Jugendliche
+Verordnung des Regierungsrates über Beiträge an Musikschulen \*
 
 (Musikschulverordnung)
 
-vom 02.04.1991 (Stand 01.02.2014)
+vom 02.04.1991 (Stand 01.01.2015)
 
 # 1. Voraussetzungen der Anerkennung
 
@@ -23,9 +23,11 @@ vom 02.04.1991 (Stand 01.02.2014)
 
 <sup>1</sup> Als Träger von Musikschulen für Jugendliche werden Schulgemeinden, andere öffentlich-rechtliche Körperschaften oder gemeinnützige Vereine und Stiftungen anerkannt.
 
-###### § 2 Qualifikation der Lehrpersonen
+###### § 2 Qualifizierter Unterricht \*
 
-<sup>1</sup> Mehr als die Hälfte aller Lektionen muss von Lehrpersonen erteilt werden, die im Besitze einer Lehrbefähigung einer Hochschule oder eines gleichwertigen Ausweises sind. \*
+<sup>1</sup> Verfügt eine Lehrperson für das unterrichtete Instrument über eine Lehrbefähigung einer Hochschule oder über einen gleichwertigen Ausweis, gilt der Unterricht als qualifiziert. Handelt es sich beim unterrichteten Instrument um ein Nebenfachinstrument zum Instrument, für das eine Lehrbefähigung einer Hochschule oder ein gleichwertiger Abschluss besteht, gilt der Unterricht ebenfalls als qualifiziert. Das Departement bestimmt die zulässigen Nebenfachinstrumente. \*
+
+<sup>2</sup> Mehr als die Hälfte aller Lektionen muss auf qualifizierten Unterricht entfallen. Ist dies nicht der Fall, kann die Anerkennung gemäss § 7 entzogen werden. \*
 
 ###### § 3 Fächerangebot
 
@@ -55,17 +57,17 @@ vom 02.04.1991 (Stand 01.02.2014)
 
 ###### § 6 \* Beiträge
 
-<sup>1</sup> Für eine Jahreslektion zu 40 Minuten bezahlt der Kanton einen Beitrag von Fr. 1 890.–, wenn sie von einer Lehrperson erteilt wird, die im Besitze einer Lehrbefähigung gemäss § 2 ist. Wird die Lektion von einer anderen Lehrperson erteilt, beträgt der Ansatz Fr. 1 365.–. Der Regierungsrat passt die Pauschalen alle zwei Jahre der Kostenentwicklung an. \*
+<sup>1</sup> Für Jahreslektionen zu 40 Minuten bezahlt der Kanton einen Beitrag von Fr. 1'910, sofern es sich um qualifizierten Unterricht gemäss § 2 handelt. Der Ansatz für alle anderen Lektionen beträgt Fr. 1'380. Der Regierungsrat passt die Pauschalen alle zwei Jahre der Kostenentwicklung an. \*
 
 <sup>2</sup> Die Pauschale wird bei abweichender Lektionendauer bis höchstens 60 Minuten verhältnismässig gekürzt beziehungsweise erhöht.
 
-<sup>3</sup> Pro Jugendlichen wird höchstens eine Jahreslektion Einzelunterricht subventioniert. Zur besonderen Förderung werden in jeder Musikschule Mehrfachlektionen im Umfang von maximal 5 % der abgerechneten Lektionen anerkannt. Vorbehalten bleibt § 6a.
+<sup>3</sup> Pro Jugendlichen wird höchstens eine Jahreslektion Einzelunterricht zu 40 Minuten subventioniert. Vorbehalten bleibt § 6a. \*
 
 <sup>4</sup> Für Gruppenunterricht oder die Leitung eines Chors, Orchesters, Instrumentalensembles und dergleichen wird maximal eine Jahreslektion zu 60 Minuten subventioniert.
 
 ###### § 6a \* Förderung besonders Begabter
 
-<sup>1</sup> Für Kinder, die ein kantonal bewilligtes Förderprogramm für musisch besonders Begabte besuchen, umfasst die Unterstützung maximal 120 Minuten Einzelunterricht pro Woche beziehungsweise maximal das Dreifache für Formen nach § 6 Absatz 4. Die Lektionszeiten dürfen in diesem Rahmen frei festgelegt werden. \*
+<sup>1</sup> Für Kinder, die ein kantonal bewilligtes Förderprogramm für musisch besonders Begabte besuchen, umfasst die Unterstützung maximal 120 Minuten Einzelunterricht pro Woche beziehungsweise maximal das Dreifache für Formen nach § 6 Abs. 4. Die Lektionszeiten dürfen in diesem Rahmen frei festgelegt werden. \*
 
 <sup>2</sup> Zur Finanzierung können Mittel aus dem Lotteriefonds eingesetzt werden.
 
@@ -112,7 +114,11 @@ ABl. 14/1991
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 02.04.1991 | 06.04.1991 | Erstfassung | ABl. 14/1991 |
+| Erlasstitel | 25.11.2014 | 01.01.2015 | geändert | ABl. 48/2014 |
+| § 2 | 25.11.2014 | 01.01.2015 | Titel geändert | ABl. 48/2014 |
 | § 2 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | ABl. 48/2008 |
+| § 2 Abs. 1 | 25.11.2014 | 01.01.2015 | geändert | ABl. 48/2014 |
+| § 2 Abs. 2 | 25.11.2014 | 01.01.2015 | eingefügt | ABl. 48/2014 |
 | § 3 Abs. 2, 1. | 28.09.2010 | 01.01.2011 | geändert | ABl. 39/2010 |
 | § 4 | 16.04.2002 | 01.01.2002 |  | ABl. 16/2002 |
 | § 4 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | ABl. 48/2008 |
@@ -124,6 +130,8 @@ ABl. 14/1991
 | § 6 | 12.12.2006 | 01.01.2007 |  | ABl. 50/2006 |
 | § 6 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | ABl. 39/2010 |
 | § 6 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | ABl. 51/2012 |
+| § 6 Abs. 1 | 25.11.2014 | 01.01.2015 | geändert | ABl. 48/2014 |
+| § 6 Abs. 3 | 25.11.2014 | 01.01.2015 | geändert | ABl. 48/2014 |
 | § 6a | 28.03.2006 | 01.08.2006 | eingefügt | ABl. 14/2006 |
 | § 6a Abs. 1 | 12.12.2006 | 01.01.2007 | eingefügt | ABl. 50/2006 |
 | § 7 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | ABl. 51/2012 |
