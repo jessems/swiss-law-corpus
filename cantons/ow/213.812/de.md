@@ -1,10 +1,10 @@
 ---
 jurisdiction: "OW"
 number: "213.812"
-title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2013/2014"
+title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2015/2016"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/68633/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/68634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13392"
 format: "pdf"
 ---
@@ -14,12 +14,11 @@ Regierungsratsbeschluss
 über die Förderungsorte und die Verteilung der
 Bewilligungen betreffend den Erwerb von
 Grundstücken durch Personen im Ausland für die
-Jahre 2013/2014
-vom 20. November 2012 (Stand 1. Januar 2013)
+Jahre 2015/2016
+vom 28. Oktober 2014 (Stand 1. Januar 2015)
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 5 Absatz 2 der Vollziehungsverordnung zum
-Bundesgesetz über den Erwerb von Grundstücken durch Personen im
-Ausland vom 2. Juli 19871),
+gestützt auf Artikel 5 Absatz 2 der Vollziehungsverordnung zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland
+vom 2. Juli 19871),
 beschliesst:
 Art. 1
 
@@ -27,11 +26,8 @@ Förderungsorte
 
 1
 
-Als Orte, die des Erwerbs von Ferienwohnungen oder von
-Wohneinheiten in Apparthotels durch Personen im Ausland bedürfen, um
-den Fremdenverkehr zu fördern, werden im Sinne von Art. 9 Abs. 3 des
-Bundesgesetzes über den Erwerb von Grundstücken durch Personen im
-Ausland2) bezeichnet:
+Als Orte, die des Erwerbs von Ferienwohnungen oder von Wohneinheiten in Apparthotels durch Personen im Ausland bedürfen, um den Fremdenverkehr zu fördern, werden im Sinne von Art. 9 Abs. 3 des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland 2)
+bezeichnet:
 a.
 Sarnen;
 b.
@@ -47,13 +43,13 @@ Lungern;
 g.
 Engelberg.
 
-1
-2
+1)
+2)
 
 GDB 213.81
 SR 211.412.41
 
-OGS 2012, 65
+OGS 2014, 46
 
 213.812
 Art. 2
@@ -62,30 +58,27 @@ Kontingentsverteilung
 
 1
 
-Die Verteilung der Bewilligungen aus dem kantonalen Kontingent im
-Sinne von Art. 11 Abs. 4 des Bundesgesetzes über den Erwerb von
-Grundstücken durch Personen im Ausland 3) wird durch die
-Bewilligungsbehörde in der Reihenfolge der Erledigung der
-Bewilligungsgesuche vorgenommen.
+Die Verteilung der Bewilligungen aus dem kantonalen Kontingent im Sinne von Art. 11 Abs. 4 des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland 3) wird durch die Bewilligungsbehörde
+in der Reihenfolge der Erledigung der Bewilligungsgesuche vorgenommen.
 Art. 3
 
 Gültigkeitsdauer
 
 1
 
-Dieser Beschluss gilt ab 1. Januar 2013 bis 31. Dezember 2014.
+Dieser Beschluss gilt ab 1. Januar 2015 bis 31. Dezember 2016.
 
 2
 
-Er ist dem Bundesamt für Justiz zur Kenntnis zu bringen. 4)
+Er ist dem Bundesamt für Justiz zur Kenntnis zu bringen4).
 
-3
-4
+3)
+4)
 
 2
 
 SR 211.412.41
-SR 211.412.41 (Art. 36 Abs. 3)
+SR 211.412.41
 
 213.812
 
@@ -100,15 +93,15 @@ Element
 
 Fundstelle
 
-20.11.2012
+28.10.2014
 
-01.01.2013
+01.01.2015
 
 Erlass
 
 Erstfassung
 
-OGS 2012, 65
+OGS 2014, 46
 
 3
 
@@ -127,12 +120,12 @@ Fundstelle
 
 Erlass
 
-20.11.2012
+28.10.2014
 
-01.01.2013
+01.01.2015
 
 Erstfassung
 
-OGS 2012, 65
+OGS 2014, 46
 
 4
