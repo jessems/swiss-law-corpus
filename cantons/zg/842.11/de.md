@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.11"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2013-07-06"
-source: "https://bgs.zg.ch/api/de/texts_of_law/842.11/versions/1176/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/842.11/versions/1304/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21520"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Krankenversicher
 
 (V EG KVG)
 
-Vom 25. Juni 2013 (Stand 6. Juli 2013)
+Vom 25. Juni 2013 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -62,7 +62,7 @@ beschliesst:
 
 - a) Leistungserbringer mit einer KVG-Zulassung bzw. einer gültigen ZSR-Nummer;
 - b) die für den Vollzug von Art. 64a KVG[^11] zuständigen Stellen der Einwohner- und Bürgergemeinden;
-- c) das Medizinalamt.
+- c) \* das Amt für Gesundheit.
 
 <sup>2</sup> Das Zugriffsrecht der Leistungserbringer umfasst die Daten nach § 5 Abs. 1 Bst. a–c, das Zugriffsrecht der behördlichen Stellen alle Daten nach § 5 Abs. 1.
 
@@ -78,7 +78,7 @@ beschliesst:
 
 <sup>1</sup> Die Einsichtnahme durch die Zugriffsberechtigten erfolgt elektronisch im Abrufverfahren mit einem Benutzernamen und einem Passwort. Ausgenommen davon sind die zuständigen Stellen der Bürgergemeinden, welche von der Durchführungsstelle telefonisch oder schriftlich Auskunft erhalten.
 
-<sup>2</sup> Die Leistungserbringer und das Medizinalamt haben für die Einsichtnahme Name, Vorname und Geburtsdatum der versicherten Person oder deren AHV-Versichertennummer anzugeben.
+<sup>2</sup> Die Leistungserbringer und das Amt für Gesundheit haben für die Einsichtnahme Name, Vorname und Geburtsdatum der versicherten Person oder deren AHV-Versichertennummer anzugeben. \*
 
 <sup>3</sup> Die zuständigen Stellen der Einwohner- und Bürgergemeinden können Einsicht in die Liste nehmen, soweit als sie nach § 5 Abs. 2 EG KVG[^15] zuständig sind und Aufgaben nach §§ 5f Abs. 1 und 5g Abs.1 EG KVG[^16] erfüllen.
 
@@ -101,12 +101,16 @@ GS 2013/027
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 25.06.2013 | 06.07.2013 | Erlass | Erstfassung | GS 2013/027 |
+| 01.04.2014 | 01.01.2015 | § 6 Abs. 1, c) | geändert | GS 2014/009 |
+| 01.04.2014 | 01.01.2015 | § 8 Abs. 2 | geändert | GS 2014/009 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.06.2013 | 06.07.2013 | Erstfassung | GS 2013/027 |
+| § 6 Abs. 1, c) | 01.04.2014 | 01.01.2015 | geändert | GS 2014/009 |
+| § 8 Abs. 2 | 01.04.2014 | 01.01.2015 | geändert | GS 2014/009 |
 
 [^1]: SR 832.10
 [^2]: SR 832.102
