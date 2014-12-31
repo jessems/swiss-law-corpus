@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.420"
 title: "Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den Kanton Basel-Stadt"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/10537/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/10538/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2837"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Pflegeheimliste: RRB
 
 Beschluss des Regierungsrates betreffend Liste der
 Pflegeheime für den Kanton Basel-Stadt
-Vom 12. Dezember 1995 (Stand 1. Januar 2014)
+Vom 12. Dezember 1995 (Stand 1. Januar 2015)
 Der Regierungsrat des Kantons Basel-Stadt erlässt,
 1. gestützt auf Art. 35 Abs. 2 lit. k und Art. 39 Abs. 3 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 1) sowie § 6 der Verordnung über die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 7. November 1995 2), die Liste der Pflegeheime
 für den Kanton Basel-Stadt gemäss Anhang.
@@ -49,13 +49,11 @@ Anhang
 
 834.420
 
-Anhang 1
-Liste der Pflegeheime für den Kanton Basel-Stadt 2014
+Anhang1
+Liste der Pflegeheime für den Kanton Basel-Stadt 2015
 Heim
 
 Adresse
-
-Plätze
 
 Adullam Stiftung Basel
 Pflegeheim Basel
@@ -63,7 +61,8 @@ Pflegeheim Basel
 Mittlere Strasse 15
 4003 Basel
 
-221
+Plätze
+213
 
 Adullam Stiftung Basel
 Pflegeheim Riehen
@@ -71,7 +70,7 @@ Pflegeheim Riehen
 Schützengasse 60
 4125 Riehen
 
-43
+67
 
 Alterszentrum Alban-Breite
 
@@ -86,7 +85,15 @@ Alterszentrum
 Gellertstrasse 138
 4055 Basel
 
-134
+133
+
+Bethesda Gellert
+PWG2 Bethesda
+
+Gellertstrasse 144
+4020 Basel
+
+6
 
 Blindenheim Basel
 Pflegeabteilung
@@ -126,7 +133,7 @@ Alterszentrum Weiherweg
 Rudolfstrasse 43
 4054 Basel
 
-80
+85
 
 Bürgerspital Basel
 Alterszentrum zum Lamm
@@ -134,7 +141,7 @@ Alterszentrum zum Lamm
 Rebgasse 16
 4058 Basel
 
-69
+70
 
 CasaVita
 Hasenbrunnen
@@ -160,6 +167,17 @@ Rosentalstrasse 70
 
 44
 
+1
+
+Anhang in der Fassung des RRB vom 3. 3. 2015 (wirksam seit 1. 1. 2015, publiziert 7. 3. 2015).
+2
+PWG: Pflegewohngruppe
+1
+
+834.420
+
+Spitäler / Sanitätsdienst
+
 CasaVita
 Vincentianum
 
@@ -169,28 +187,12 @@ Nonnenweg 3
 46
 
 CasaVita
-
-Fischerweg 2
-
-43
-
-1
-
-Anhang in der Fassung des RRB vom 28. Januar 2014 (wirksam seit 1. 1.
-2014, publiziert 1. 2. 2014).
-1
-
-834.420
-
-Spitäler / Sanitätsdienst
-
-Heim
-
-Adresse
-
 Wettstein
 
+Fischerweg 2
 4058 Basel
+
+43
 
 Dandelion
 Pflegezentrum
@@ -207,13 +209,21 @@ Albert Oeri-Strasse 7
 
 77
 
+Kommunität Diakonissenhaus
+Riehen
+
+Schützengasse 51
+4125 Riehen
+
+12
+
 Feierabend- und Pflegeheim
 St. Chrischona
 
 Chrischonarain 135
 4126 Bettingen
 
-36
+40
 
 Felix Platter-Spital
 Passerelle
@@ -245,7 +255,7 @@ Brantgasse 5
 71
 
 APH Gustav Benz-Haus
-PWG 2 Hammerstrasse
+PWG3 Hammerstrasse
 
 Hammerstrasse 161
 4057 Basel
@@ -265,14 +275,6 @@ St. Alban-Ring 151
 4052 Basel
 
 5
-
-Hirzbrunnenhaus
-Alterspflegeheim
-
-Hirzbrunnenstrasse 50
-4058 Basel
-
-31
 
 APH Holbeinhof
 
@@ -309,31 +311,24 @@ Horburgstrasse 54
 
 77
 
-APH Marienhaus
-PWG 3 Markgräflerstrasse
-
-34
-c/o Marienhaus, Horburgstrasse 54, 4057 Basel
-
-2
 3
 
 2
 
 PWG: Pflegewohngruppe
-PWG: Pflegewohngruppe
-
-Plätze
 
 Pflegeheimliste: RRB
 
-Heim
-
 Anhang
 
-Adresse
+834.420
 
-Plätze
+APH Marienhaus
+PWG4 Markgräflerstrasse 47/49
+
+c/o Marienhaus, Horburgstrasse 54, 4057 Basel
+
+34
 
 APH Marthastift
 
@@ -348,6 +343,14 @@ Murtengasse 2
 4051 Basel
 
 23
+
+Senevita Erlenmatt
+(Aufnahme per 1. 12. 2014)
+
+Erlenmattstrasse 7
+4058 Basel
+
+56
 
 Senevita Gellertblick
 
@@ -364,7 +367,7 @@ Dorfstrasse 38
 57
 
 APH St. Christophorus
-PGA 4
+PGA5
 
 Dorfstrasse 26
 4057 Basel
@@ -394,7 +397,7 @@ Sternengasse 27
 58
 
 Sternenhof
-PWG 5 Hirschgässlein
+PWG6 Hirschgässlein
 
 c/o Sternenhof
 4051 Basel
@@ -402,7 +405,7 @@ c/o Sternenhof
 15
 
 Sternenhof
-PWG 6 Laufenstrasse
+PWG7 Laufenstrasse
 
 Laufenstrasse 46
 4053 Basel
@@ -410,7 +413,7 @@ Laufenstrasse 46
 24
 
 Sternenhof
-PWG 7 Vogesenstrasse
+PWG8 Vogesenstrasse
 
 Vogesenstrasse 111
 4056 Basel
@@ -418,7 +421,7 @@ Vogesenstrasse 111
 30
 
 Sternenhof
-PWG 8 Riehen-Dorf
+PWG9 Riehen-Dorf
 
 Bahnhofstrasse 23
 4125 Riehen
@@ -427,8 +430,10 @@ Bahnhofstrasse 23
 
 Südpark
 
-Meret Oppenheim-Str. 62 28
+Meret Oppenheim-Str. 62
 4053 Basel
+
+28
 
 Tertianum St. Jakob-Park
 
@@ -444,21 +449,20 @@ Hammerstrasse 88
 
 68
 
-834.420
-
-47/49
-
 4
-5
-6
-7
-8
 
+PWG: Pflegewohngruppe
 PGA: Psychogeriatrische Abteilung
 PWG: Pflegewohngruppe
+7
 PWG: Pflegewohngruppe
+8
 PWG: Pflegewohngruppe
+9
 PWG: Pflegewohngruppe
+5
+6
+
 3
 
 834.420
@@ -466,20 +470,12 @@ PWG: Pflegewohngruppe
 Spitäler / Sanitätsdienst
 
 Alterszentrum Wesley-Haus
-PWG 9
+PWG10
 
 Drahtzugstrasse 51
 4057 Basel
 
 10
-
-Alterszentrum Wesley-Haus
-PWG 10 Bethesda
-
-Gellerstrasse 144
-4020 Basel
-
-6
 
 Alterszentrum Wiesendamm
 
@@ -488,18 +484,20 @@ Wiesendamm 20
 
 72
 
-Betagtenzentrum zum Wasser- Giornicostrasse 144
-turm
-4059 Basel
-Jahr 2014: Total
+Betagtenzentrum zum
+Wasserturm
 
-9
+Giornicostrasse 144
+4059 Basel
+
+54
+
+Jahr 2015: Total
+
 10
 
 4
 
 PWG: Pflegewohngruppe
-PWG: Pflegewohngruppe
 
-54
-3’083
+3’145
