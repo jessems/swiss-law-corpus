@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.111"
 title: "Verordnung des Regierungsrates über die Volksschule"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.111/versions/870/show_as_json"
+version: "2015-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.111/versions/1094/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18316"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Volksschule
 
-vom 11.12.2007 (Stand 01.01.2014)
+vom 11.12.2007 (Stand 01.01.2015)
 
 # 1. Aufsicht und kantonale Leistungen
 
@@ -194,7 +194,7 @@ vom 11.12.2007 (Stand 01.01.2014)
 
 <sup>1</sup> Das einzuräumende Minimalpensum für die Schulleitungsaufgabe bemisst sich nach folgender Formel:
 
-[(90 x Anzahl unterstellte Kinder) / 380] + 10 = Anzahl Stellenprozente \*
+[(90 x Anzahl unterstellte Kinder) / 380] + 10 pro angefangene 380 = Minimalpensum in Prozent \*
 
 <sup>2</sup> Massgeblich ist die durchschnittliche Kinderzahl der letzten drei Jahre. Bei einer Abweichung von über 10 % während mindestens dreier Jahre ist eine Anpassung vorzunehmen.
 
@@ -463,6 +463,7 @@ ABl. 50/2007
 | § 14 Abs. 1, 2a. | 28.05.2013 | 01.01.2014 | eingefügt | 22/2013 |
 | § 16 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
 | § 19 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
+| § 19 Abs. 1 | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 20 | 15.12.2009 | 01.01.2010 | geändert | 51/2009 |
 | § 22 | 15.12.2009 | 01.01.2010 | geändert | 51/2009 |
 | § 23a | 28.05.2013 | 01.01.2014 | eingefügt | 22/2013 |
