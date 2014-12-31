@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.419"
 title: "Weisung zu Weiterbildungsveranstaltungen der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2013-04-01"
-source: "https://zh.odat.ch/cc/414.419-080.html"
+version: "2015-01-01"
+source: "https://zh.odat.ch/cc/414.419-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23654"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,17 +22,19 @@ beschliesst:
 
 # A. Allgemeine Bestimmungen
 
-###### § 1 Geltungsbereich
+###### § 1[^3] Geltungsbereich
 
-<sup>1</sup> Die vorliegende Weisung regelt folgende Weiterbildungsveranstaltungen des Prorektorats Weiterbildung und Forschung der Pädagogischen Hochschule Zürich (PHZH):
+<sup>1</sup> Die vorliegende Weisung regelt folgende Weiterbildungsveranstaltungen der Pädagogischen Hochschule Zürich (PHZH):
 
-- a. Zertifikatslehrgänge/Certificate of Advanced Studies (ZLG/CAS),
+- a. Zertifikatslehrgänge / Certificate of Advanced Studies (ZLG/CAS),
 - b. Einzelmodule und Modulgruppen (Module),
 - c. Kurse.
 
-<sup>2</sup> Vom Geltungsbereich ausgenommen sind Weiterbildungsveranstaltungen, die die PHZH gemeinsam mit Partnern oder im Auftrag Dritter anbietet und die sich nach vereinbarten und publizierten Zulassungs-, Abschluss- und Gebührenregelungen richten. Die entsprechende Vereinbarung kann die vorliegende Weisung als anwendbar erklären.
+<sup>2</sup> Auf weitere Weiterbildungsveranstaltungen ist sie analog anwendbar.
 
-<sup>3</sup> Für das Diplomstudium zum Master of Advanced Studies (MAS) besteht ein Diplomreglement.[^3]
+<sup>3</sup> Vom Geltungsbereich ausgenommen sind Weiterbildungsveranstaltungen, die die PHZH gemeinsam mit Partnern oder im Auftrag Dritter anbietet und die sich nach vereinbarten und publizierten Zulassungs-, Abschluss- und Gebührenregelungen richten. Die entsprechende Vereinbarung kann die vorliegende Weisung als anwendbar erklären.
+
+<sup>4</sup> Für das Diplomstudium zum Master of Advanced Studies (MAS) besteht ein Diplomreglement.
 
 ###### § 2 Ausführungsbestimmungen
 
@@ -52,7 +54,7 @@ Die Gebühren für die Weiterbildungsveranstaltungen werden von der Hochschullei
 - b. innert weniger als 30 Tagen vor Beginn der ersten Veranstaltung bei einem ZLG/CAS 50%, bei Modulen und Kursen 100%,
 - c. ab Beginn der Weiterbildungsveranstaltung 100%.
 
-<sup>3</sup> Bei einer begründeten Abmeldung von einem ZLG/CAS oder einer Modulgruppe infolge unvorhersehbar erheblich veränderter Lebensumstände wie schwerer Krankheit, Unfall oder Todesfall in der Familie kann die Abteilungs- oder Zentrumsleitung abzüglich einer Umtriebsgebühr in der Höhe von Fr. 150 die Gebühren erlassen bzw. bereits geleistete Teilnahmegebühren zurückerstatten. Das Prorektorat Weiterbildung und Forschung legt in einer Richtlinie fest, was als erheblich veränderte Lebensumstände anerkannt wird. Der Antrag auf Rückerstattung ist unmittelbar nach Kenntnis des Verhinderungsgrundes unter Beilage entsprechender Belege einzureichen.[^3]
+<sup>3</sup> Bei einer begründeten Abmeldung von einem ZLG/CAS oder einer Modulgruppe infolge unvorhersehbar erheblich veränderter Lebensumstände wie schwerer Krankheit, Unfall oder Todesfall in der Familie kann die Abteilungs- oder Zentrumsleitung abzüglich einer Umtriebsgebühr in der Höhe von Fr. 150 die Gebühren erlassen bzw. bereits geleistete Teilnahmegebühren zurückerstatten. Das Prorektorat Weiterbildung und Forschung legt in einer Richtlinie fest, was als erheblich veränderte Lebensumstände anerkannt wird. Der Antrag auf Rückerstattung ist unmittelbar nach Kenntnis des Verhinderungsgrundes unter Beilage entsprechender Belege einzureichen.[^4]
 
 ###### § 5 Urheberrechte
 
@@ -66,7 +68,7 @@ Die PHZH verpflichtet sich zu einem vertraulichen Umgang mit vertraulichen Infor
 
 ###### § 7 Zulassung zu einem ZLG/CAS
 
-<sup>1</sup> Voraussetzung für die ordentliche Zulassung zu einem ZLG/ CAS sind ein von der EDK anerkanntes Lehrdiplom oder ein Hochschulabschluss sowie eine mindestens dreijährige Berufserfahrung im Umfang von mindestens fünfzig Stellenprozenten. Bei ausgewählten Angeboten kann in der Ausschreibung die Aufnahme auf eine bestimmte Zielgruppe, wie zum Beispiel Schulleitungspersonen oder Hochschuldozierende, beschränkt werden.[^3]
+<sup>1</sup> Voraussetzung für die ordentliche Zulassung zu einem ZLG/ CAS sind ein von der EDK anerkanntes Lehrdiplom oder ein Hochschulabschluss sowie eine mindestens dreijährige Berufserfahrung im Umfang von mindestens fünfzig Stellenprozenten. Bei ausgewählten Angeboten kann in der Ausschreibung die Aufnahme auf eine bestimmte Zielgruppe, wie zum Beispiel Schulleitungspersonen oder Hochschuldozierende, beschränkt werden.[^4]
 
 <sup>2</sup> Personen, die nicht über einen Hochschulabschluss oder ein von der EDK anerkanntes Lehrdiplom verfügen oder nicht der in der Ausschreibung bestimmten Zielgruppe angehören, können «sur dossier» zugelassen werden, sofern sich die Befähigung zur Teilnahme aus einem anderen Nachweis ergibt. Das Prorektorat Weiterbildung und Forschung kann bei einzelnen ZLG/CAS eine anteilsmässige Beschränkung der «sur dossier»-Aufnahmen vornehmen. Ansonsten gelten die gleichen Voraussetzungen wie für die ordentliche Zulassung.
 
@@ -74,15 +76,15 @@ Die PHZH verpflichtet sich zu einem vertraulichen Umgang mit vertraulichen Infor
 
 <sup>4</sup> Der Entscheid über die Zulassung liegt bei der Abteilungs- oder Zentrumsleitung. Sie kann den Entscheid delegieren.
 
-###### § 8 Zulassung zu Modulen und Kursen
+###### § 8 Zulassung zu Modulen, Kursen und weiteren Veranstaltungen
 
-<sup>1</sup> Die Teilnahme an Modulen und Kursen steht grundsätzlich allen interessierten Personen ab dem 17. Altersjahr offen. Bei ausgewählten Angeboten kann in der Ausschreibung die Aufnahme auf eine bestimmte Zielgruppe, wie zum Beispiel Schulleitungspersonen oder Hochschuldozierende, beschränkt werden.
+<sup>1</sup> Die Teilnahme an Modulen, Kursen und Weiterbildungsveranstaltungen gemäss § 1 Abs. 2 steht grundsätzlich allen interessierten Personen ab dem 17. Altersjahr offen. Bei ausgewählten Angeboten kann die Aufnahme in der Ausschreibung auf eine bestimmte Zielgruppe, wie zum Beispiel Schulleitungspersonen oder Hochschuldozierende, beschränkt werden.[^3]
 
 <sup>2</sup> Vorbehalten bleibt die Nichtaufnahme wegen beschränkter Platzzahl (vgl. § 11).
 
 ###### § 9[^3] Verweigerung der Zulassung aus wichtigen Gründen
 
-Auf Antrag der Abteilungs- oder Zentrumsleitung kann die Prorektorin oder der Prorektor Weiterbildung und Forschung die Zulassung verweigern, wenn wichtige Gründe in der Person der oder des Interessierten vorliegen, namentlich wenn diese krass oder wiederholt die Interessen der PHZH verletzt hat (z.B. Missachtung von für die PHZH geltenden Vorschriften, Störung oder anderweitige Beeinträchtigung von Veranstaltungen oder des Betriebs, Belästigung oder Bedrohung von Angehörigen oder Gästen der PHZH, Nichtbezahlung von Rechnungen der PHZH trotz Mahnung).
+Auf Antrag der Abteilungs- oder Zentrumsleitung kann das zuständige Mitglied der Hochschulleitung die Zulassung verweigern, wenn wichtige Gründe in der Person der oder des Interessierten vorliegen, namentlich wenn diese krass oder wiederholt die Interessen der PHZH verletzt hat (z. B. Missachtung von für die PHZH geltenden Vorschriften, Störung oder anderweitige Beeinträchtigung von Veranstaltungen oder des Betriebs, Belästigung oder Bedrohung von Angehörigen oder Gästen der PHZH, Nichtbezahlung von Rechnungen der PHZH trotz Mahnung).
 
 # C. Aufnahmeverfahren
 
@@ -98,7 +100,7 @@ Auf Antrag der Abteilungs- oder Zentrumsleitung kann die Prorektorin oder der Pr
 
 <sup>2</sup> Die Abteilungs- oder Zentrumsleitung kann den Entscheid gemäss Abs. 1 delegieren.
 
-<sup>3</sup> Mit der schriftlichen oder elektronischen Bestätigung der Anmeldung ist die Aufnahme definitiv. Vorbehalten bleiben Absagen wegen Nichterreichung der Mindestzahl von Teilnehmerinnen und Teilnehmern (vgl. § 12).[^3]
+<sup>3</sup> Mit der schriftlichen oder elektronischen Bestätigung der Anmeldung ist die Aufnahme definitiv. Vorbehalten bleiben Absagen wegen Nichterreichung der Mindestzahl von Teilnehmerinnen und Teilnehmern (vgl. § 12).[^4]
 
 <sup>4</sup> Die Aufnahme berechtigt zur Teilnahme an der Weiterbildungsveranstaltung. Es erfolgt keine Immatrikulation.
 
@@ -108,11 +110,11 @@ Die Abteilungs- oder Zentrumsleitung kann eine Weiterbildungsveranstaltung absag
 
 ###### § 13 Anrechnung von Leistungen
 
-<sup>1</sup> An einen ZLG/CAS sowie an eine Modulgruppe können auf Gesuch hin vorgängig absolvierte Weiterbildungen oder anderweitig erworbene Kompetenzen ganz oder teilweise angerechnet werden.[^3]
+<sup>1</sup> An einen ZLG/CAS sowie an eine Modulgruppe können auf Gesuch hin vorgängig absolvierte Weiterbildungen oder anderweitig erworbene Kompetenzen ganz oder teilweise angerechnet werden.[^4]
 
 <sup>2</sup> Kurskombinationen, in welchen mehrere Kurse aus dem Angebot der PHZH besucht werden und ein schriftlicher Leistungsnachweis erbracht wird, werden als ein Modul mit der entsprechenden Zahl von Kreditpunkten nach dem Europäischen Kreditpunktesystem (ECTS) anerkannt, wenn die Kurse im Zeitraum von zwei Jahren absolviert werden.
 
-<sup>3</sup> An Einzelmodule, Kurse und die Zertifikatsarbeit werden keine früher erbrachten Leistungen angerechnet.[^3]
+<sup>3</sup> An Einzelmodule, Kurse, die Zertifikatsarbeit und an Weiterbildungsveranstaltungen gemäss § 1 Abs. 2 werden keine früher erbrachten Leistungen angerechnet.[^3]
 
 <sup>4</sup> Der Entscheid über die Anrechnung liegt bei der Abteilungs- oder Zentrumsleitung. Sie kann den Entscheid delegieren.
 
@@ -120,19 +122,18 @@ Die Abteilungs- oder Zentrumsleitung kann eine Weiterbildungsveranstaltung absag
 
 ###### § 14 Auflösung des Weiterbildungsverhältnisses
 
-<sup>1</sup> Auf Antrag der Abteilungs- oder Zentrumsleitung kann die Prorektorin oder der Prorektor Weiterbildung und Forschung das Weiterbildungsverhältnis mit einer dreissigtägigen Frist auf das Ende eines Semesters auflösen, wenn wichtige Gründe in der Person der Teilnehmerin bzw. des Teilnehmers analog § 9 vorliegen.
+<sup>1</sup> Auf Antrag der Abteilungs- oder Zentrumsleitung kann das zuständige Mitglied der Hochschulleitung das Weiterbildungsverhältnis mit einer 30-tägigen Frist auf das Ende eines Semesters auflösen, wenn wichtige Gründe in der Person der Teilnehmerin bzw. des Teilnehmers analog § 9 vorliegen.[^3]
 
 <sup>2</sup> Ist die Weiterführung des Weiterbildungsverhältnisses für die PHZH nicht zumutbar, kann es fristlos aufgelöst werden.
 
 # D. Leistungsnachweise
 
-###### § 15 Umfang der Weiterbildungsveranstaltungen
+###### § 15[^3] Umfang der Weiterbildungsveranstaltungen
 
-ZLG/CAS, Module und Kurse sind inhaltlich und zeitlich abgeschlossene Lehr- und Lerneinheiten. Der Umfang von ZLG/CAS und Modulen wird in Arbeitsleistung und ECTS bemessen. Dabei gilt:[^3]
+Weiterbildungsveranstaltungen sind inhaltlich und zeitlich abgeschlossene Lehr- und Lerneinheiten. Der Umfang von ZLG/CAS und Modulen wird in Arbeitsleistung und ECTS bemessen. Dabei gilt:
 
 - a. ein ZLG/CAS umfasst mindestens 300 Stunden Arbeitsleistung,
-- b. ein Modul verlangt pro erwerbbaren ECTS-Kreditpunkt eine Arbeitsleistung von 30 Stunden,
-- c. ein Kurs dauert in der Regel zwischen 1,5 und 24 Stunden.
+- b. ein Modul verlangt pro erwerbbarem ECTS-Kreditpunkt eine Arbeitsleistung von 30 Stunden.
 
 ###### § 16 Beschreibungen der Weiterbildungsveranstaltungen
 
@@ -180,7 +181,7 @@ Die Inhalte der Weiterbildungsveranstaltungen werden von der Abteilungs- oder Ze
 
 <sup>1</sup> Für die Erstellung einer Zertifikatsarbeit sind die allgemeinen Vorgaben des Leitfadens für schriftliche Arbeiten sowie die spezifischen Vorgaben der Abteilungs- oder Zentrumsleitung zu beachten.
 
-<sup>2</sup> Die Lehrgangsleitung beauftragt eine Gutachterin oder einen Gutachter aus dem Kreis der Dozierenden oder wissenschaftlichen Mitarbeitenden oder eine externe Fachperson mit der Betreuung und Beurteilung der Zertifikatsarbeit. Die Lehrgangsleitung kann auch selbst die Gutachtertätigkeit übernehmen. Die Gutachterin oder der Gutachter muss über vertiefte Fachkenntnisse im entsprechenden Themenbereich verfügen. Die Teilnehmerin bzw. der Teilnehmer erhält eine schriftliche Rückmeldung.[^3]
+<sup>2</sup> Die Lehrgangsleitung beauftragt eine Gutachterin oder einen Gutachter aus dem Kreis der Dozierenden oder wissenschaftlichen Mitarbeitenden oder eine externe Fachperson mit der Betreuung und Beurteilung der Zertifikatsarbeit. Die Lehrgangsleitung kann auch selbst die Gutachtertätigkeit übernehmen. Die Gutachterin oder der Gutachter muss über vertiefte Fachkenntnisse im entsprechenden Themenbereich verfügen. Die Teilnehmerin bzw. der Teilnehmer erhält eine schriftliche Rückmeldung.[^4]
 
 <sup>3</sup> Die Zertifikatsarbeit wird beurteilt mit «bestanden» oder einmalig mit einer festgesetzten Frist mit Auflagen «zur Überarbeitung zurückgewiesen». Genügt die Zertifikatsarbeit nach der Überarbeitung den Anforderungen nicht, wird sie mit «definitiv nicht bestanden» beurteilt. Die Teilnehmerin bzw. der Teilnehmer erhält kein Zertifikat.
 
@@ -196,7 +197,9 @@ Die Inhalte der Weiterbildungsveranstaltungen werden von der Abteilungs- oder Ze
 
 <sup>3</sup> Der Präsenzunterricht eines Einzelmoduls sowie eines Kurses muss vollständig besucht werden, damit sie als absolviert gelten.
 
-###### § 23[^3] Urheberrechtserklärung
+<sup>4</sup> Die Abs. 1 und 2 gelten auch für Weiterbildungsveranstaltungen gemäss § 1 Abs. 2, sofern die Ausschreibung keine andere Präsenzpflicht vorsieht.[^5]
+
+###### § 23[^4] Urheberrechtserklärung
 
 Die Zertifikatsarbeit oder ein anderer schriftlicher Leistungsnachweis, der einen ZLG/CAS abschliesst, muss am Ende eine unterzeichnete Urheberrechtserklärung der Autorin bzw. des Autors enthalten. Der Wortlaut dieser Erklärung wird durch die Abteilungs- oder Zentrumsleitung festgelegt.
 
@@ -214,7 +217,7 @@ Die Zertifikatsarbeit oder ein anderer schriftlicher Leistungsnachweis, der eine
 
 <sup>2</sup> Der erfolgreiche Abschluss eines Moduls bzw. einer als Modul anerkannten Kurskombination wird mit der entsprechenden Anzahl ECTS-Punkten bestätigt.
 
-<sup>3</sup> Der vollständige Besuch eines Kurses wird bestätigt. Es werden keine ECTS-Punkte vergeben.
+<sup>3</sup> Der vollständige Besuch eines Kurses oder einer Weiterbildungsveranstaltung gemäss § 1 Abs. 2 wird bestätigt. Es werden keine ECTS-Punkte vergeben.[^3]
 
 ###### § 26 Zertifikatsurkunde und Bestätigungen
 
@@ -222,7 +225,7 @@ Die Zertifikatsarbeit oder ein anderer schriftlicher Leistungsnachweis, der eine
 
 - a. «Pädagogische Hochschule Zürich» und die Bezeichnung der zuständigen Abteilung oder des zuständigen Zentrums,
 - b. die Personalien der bzw. des Zertifizierten (Name, Vorname, Wohnort),
-- c. [^3] den ZLG/CAS und die Module, für die es ausgestellt ist, den Titel des abschliessenden Leistungsnachweises,
+- c. [^4] den ZLG/CAS und die Module, für die es ausgestellt ist, den Titel des abschliessenden Leistungsnachweises,
 - d. die Anzahl der erworbenen Kreditpunkte,
 - e. die Unterschrift der Lehrgangsleitung,
 - f. den Ort und das Datum der Erstellung der Urkunde.
@@ -236,11 +239,11 @@ Die Zertifikatsarbeit oder ein anderer schriftlicher Leistungsnachweis, der eine
 - e. die Unterschrift der für die Weiterbildungsveranstaltung verantwortlichen Person,
 - f. den Ort und das Datum der Erstellung der Urkunde.
 
-<sup>3</sup> Duplikate der Zertifikatsurkunden und Bestätigungen von an der PHZH absolvierten Weiterbildungsveranstaltungen können von der Teilnehmerin bzw. dem Teilnehmer verlangt werden, solange die entsprechenden Informationen bei der PHZH archiviert sind. Für die Erstellung von Duplikaten wird eine in der Weisung über die Gebühren der PHZH festgelegte Gebühr erhoben.
+<sup>3</sup> Duplikate der Zertifikatsurkunden und Bestätigungen von an der PHZH absolvierten Weiterbildungsveranstaltungen können von der Teilnehmerin bzw. dem Teilnehmer verlangt werden, solange die entsprechenden Informationen bei der PHZH archiviert sind. Für die Erstellung von Duplikaten wird eine in der Weisung zu den Gebühren der PHZH festgelegte Gebühr erhoben.
 
 # F. Schlussbestimmungen
 
-###### § 27[^4]
+###### § 27[^6]
 
 ###### § 28 Inkrafttreten
 
@@ -248,5 +251,7 @@ Diese Weisung tritt auf den 1. Juli 2010 in Kraft und wird in der kantonalen Ges
 
 [^1]: OS 65, 602; Begründung siehe ABl 2010, 1746.
 [^2]: LS 414.10.
-[^3]: Fassung gemäss B vom 19. Dezember 2012 (OS 68, 114; ABl 2013-01-18). In Kraft seit 1. April 2013.
-[^4]: Aufgehoben durch B vom 19. Dezember 2012 (OS 68, 114; ABl 2013-01-18). In Kraft seit 1. April 2013.
+[^3]: Fassung gemäss B vom 17. September 2014 (OS 69, 510; ABl 2014-09-26). In Kraft seit 1. Januar 2015.
+[^4]: Fassung gemäss B vom 19. Dezember 2012 (OS 68, 114; ABl 2013-01-18). In Kraft seit 1. April 2013.
+[^5]: Eingefügt durch B vom 17. September 2014 (OS 69, 510; ABl 2014-09-26). In Kraft seit 1. Januar 2015.
+[^6]: Aufgehoben durch B vom 19. Dezember 2012 (OS 68, 114; ABl 2013-01-18). In Kraft seit 1. April 2013.
