@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.42"
 title: "Verordnung über die Quellensteuer für natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz"
 lang: "de"
-version: "2010-08-01"
-source: "https://zh.odat.ch/cc/631.42-070.html"
+version: "2015-01-01"
+source: "https://zh.odat.ch/cc/631.42-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22054"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -204,7 +204,7 @@ Weist ein Abkommen des Bundes zur Vermeidung der Doppelbesteuerung das Besteueru
 
 ###### § 33 IX. Bezugsprovision
 
-<sup>1</sup> Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision von 4% des abgelieferten Steuerbetrages.
+<sup>1</sup> Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision von 3% des abgelieferten Steuerbetrages.[^6]
 
 <sup>2</sup> Verletzt der Schuldner der steuerbaren Leistung seine Verfahrenspflichten, kann das Gemeindesteueramt die Bezugsprovision herabsetzen. Muss mangels Einreichung einer Abrechnung eine Schätzung vorgenommen oder gemäss § 30 eine Nachforderung verfügt werden, entfällt die Bezugsprovision.[^5]
 
@@ -250,11 +250,12 @@ Der Besteuerung nach den Vorschriften dieser Verordnung sind alle nach dem 31. D
 
 ###### § 42 II. Inkrafttreten
 
-Die Verordnung tritt nach Genehmigung[^6] durch den Kantonsrat am 1. Januar 1995 in Kraft.
+Die Verordnung tritt nach Genehmigung[^7] durch den Kantonsrat am 1. Januar 1995 in Kraft.
 
 [^1]: OS 52, 769.
 [^2]: LS 631.41.
 [^3]: LS 631.1.
 [^4]: LS 631.11.
 [^5]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 467; ABl 2010, 1481). In Kraft seit 1. August 2010.
-[^6]: Genehmigt am 4. Juli 1994.
+[^6]: Fassung gemäss RRB vom 2. Juli 2014 (OS 69, 336; ABl 2014-07-11). In Kraft seit 1. Januar 2015.
+[^7]: Genehmigt am 4. Juli 1994.
