@@ -3,215 +3,121 @@ jurisdiction: "JU"
 number: "741.611.1"
 title: "Ordonnance concernant la réduction de la taxe sur les véhicules en faveur des handicapés"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/50272/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/50274/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9501"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-741.611.1
+Ordonnance concernant la réduction de la taxe sur les véhicules en faveur des handicapés
 
-Ordonnance
-concernant la réduction de la taxe sur les véhicules en
-faveur des handicapés
 du 13 décembre 1994
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 7 de la loi d'organisation du Gouvernement et de l'administration
-cantonale du 26 octobre 19781),
-vu les articles 17, chiffre 3, et 23 du décret du 6 décembre 1978 sur
-l'imposition des véhicules routiers2),
+
+vu l'article 7 de la loi d'organisation du Gouvernement et de l'administration cantonale du 26 octobre 1978[^1],
+
+vu les articles 17, chiffre 3, et 23 du décret du 6 décembre 1978 sur l'imposition des véhicules routiers[^2],
+
 arrête :
-Champ
-d'application
 
-Article premier La présente ordonnance règle les conditions d'octroi et le
-mode de calcul de la réduction de la taxe sur les véhicules routiers en faveur
-des handicapés.
+###### Article premier Champ d'application
 
-Personne
-handicapée
+La présente ordonnance règle les conditions d'octroi et le mode de calcul de la réduction de la taxe sur les véhicules routiers en faveur des handicapés.
 
-Art. 2 1 Est handicapée, au sens de la présente ordonnance, toute
-personne qui est mise au bénéfice du droit de conduire un véhicule
-moyennant conditions liées à son handicap et/ou dont le droit de conduire un
-véhicule à moteur est lié à des adaptations techniques en conséquence.
-2
+###### Art. 2[^3] Personne handicapée
 
-Est considéré comme léger le handicap qui ne nécessite pas ou peu
-d'adaptation du véhicule et qui n'implique pas de restrictions du droit de
-conduire.
-Conditions de la
-réduction de la
-taxe
+Est handicapée, au sens de la présente ordonnance, toute personne à mobilité réduite qui bénéficie d'une rente de l'assurance invalidité ou de l'assurance accident.
 
-Art. 3 1 Une réduction de la taxe sur les véhicules routiers est accordée
-pour les véhicules de tourisme conduits régulièrement par une personne
-handicapée ou utilisés pour transporter une personne handicapée vivant en
-ménage commun avec le détenteur.
-2
+###### Art. 3[^3] Conditions de la réduction de la taxe
 
-En principe, seules les personnes bénéficiant d'une rente AI ou assistées
-par une institution sociale peuvent obtenir une réduction de la taxe.
-Personnes
-tributaires d'un
-véhicule
+<sup>1</sup> Une réduction de la taxe sur les véhicules routiers est accordée pour les véhicules de tourisme utilisés régulièrement :
 
-Art. 4 1 Est tributaire d'un véhicule, au sens de la présente ordonnance, la
-personne qui éprouve des difficultés particulières à se mouvoir de même
-qu'à utiliser les transports en commun.
+- a) par une personne handicapée;
+- b) pour transporter une personne handicapée vivant en ménage commun avec le détenteur;
+- c) par un proche pour transporter une personne handicapée placée en institution.
 
-1
+<sup>2</sup> Seules les personnes bénéficiant d'une rente de l'assurance invalidité ou de l'assurance accident peuvent obtenir une réduction de la taxe.
 
-741.611.1
-2
+###### Art. 4 Personnes tributaires d'un véhicule
 
-Un conducteur est considéré comme tributaire de son véhicule si celui-ci lui
-est nécessaire pour ses déplacements, que ceux-ci soient effectués pour
-exercer sa profession, pour suivre une thérapie ou pour pratiquer ses loisirs.
-3
+<sup>1</sup> Est tributaire d'un véhicule, au sens de la présente ordonnance, la personne qui éprouve des difficultés particulières à se mouvoir de même qu'à utiliser les transports en commun.
 
-La personne qui n'est pas elle-même conductrice donne droit à une
-réduction de la taxe si elle est régulièrement transportée par le détenteur
-vivant en ménage commun avec elle pour se rendre régulièrement à son lieu
-de travail ou à un endroit où elle suit un traitement.
-Mode de calcul
-de la réduction
+<sup>2</sup> Un conducteur est considéré comme tributaire de son véhicule si celui-ci lui est nécessaire pour ses déplacements.[^3]
 
-Art. 53) 1 Les revenus nets imposables du détenteur ne doivent pas excéder
-les montants fixés par l'article 4 de l'ordonnance du 17 décembre 1997 sur
-les prestations complémentaires à l'AVS/AI4).
-2
+<sup>3</sup> La personne qui n'est pas elle-même conductrice est considérée comme tributaire d'un véhicule automobile si elle est régulièrement transportée :
 
-Le revenu net imposable sera augmenté d'un montant de 8 630 francs pour
-chacun des deux premiers enfants, de 5 754 francs pour le troisième enfant
-et autant pour le quatrième; de 2 877 francs pour chacun des autres.
-3
+- a) par une personne vivant en ménage commun avec elle;
+- b) en cas de placement dans une institution, par un proche.[^3]
 
-La fortune imposable sera ajoutée au revenu pris en considération à raison
-du :
-1/10 au-delà de 25 000 francs pour les personnes seules;
-1/15 au-delà de 40 000 francs pour les couples;
-la fortune imposable prise en considération sera augmentée de 15 000
-francs pour chaque enfant dont la personne requérante assure l'entretien.
-4
+<sup>4</sup> La réduction de la taxe ne peut être octroyée qu'en faveur d'un seul véhicule.[^4]
 
-Cours
-particuliers
+###### Art. 5[^5][^3] Mode de calcul de la réduction
 
-La réduction de taxe se calcule selon le barème suivant :
+<sup>1</sup> Une réduction de la taxe est accordée lorsque le revenu déterminant du détenteur ne dépasse pas les limites de revenus.
 
-Situation revenus
-limites
-Taux de réduction
+<sup>2</sup> Le revenu déterminant comprend :
 
-100 %
+-  le revenu imposable selon la dernière décision de taxation;
+-  1/15 de la fortune imposable, après déduction d'un montant de 37 500 francs pour les personnes seules et de 60 000 francs pour les couples, ainsi que d'un montant de 15 000 francs par enfant dont le détenteur assume l'entretien.
 
-Personne seule
-Couple sans enfant
-Couple 1 enfant
-Couple 2 enfants
-Couple 3 enfants
-etc.
+<sup>3</sup> Une réduction entière de la taxe n'est accordée que si le revenu déterminant du détenteur ne dépasse pas les montants fixés par l'article 10, alinéa 1, lettre a, chiffres 1 et 2, de la loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l'AVS et à l'AI (LPC)[^6].
 
-16 460.-24 690.-33 320.-41 950.-47 704.--
+<sup>4</sup> La limite de revenu est majorée des montants fixés à l'article 10, alinéa 1, lettre a, chiffre 3, LPC[^6] pour chacun des enfants à charge du détenteur.
 
-75 %
+<sup>5</sup> Lorsque le revenu déterminant du détenteur dépasse la limite de revenu fixée aux alinéas 3 et 4, une réduction partielle de la taxe est néanmoins accordée dans les limites suivantes :
 
-50 %
+- a) 75 % si la limite est dépassée de 5 000 francs au plus;
+- b) 50 % si la limite est dépassée de 10 000 francs au plus;
+- c) 25 % si la limite est dépassée de 15 000 francs au plus.
 
-25 %
+###### Art. 6 Cas particuliers
 
-21 460.-29 690.-38 320.-46 950.-52 704.--
+<sup>1</sup> …[^7]
 
-26 460.-34 690.-43 320.-51 950.-57 704.--
+<sup>2</sup> Le taux de réduction ne peut excéder 25 % si le handicap de la personne ne nécessite pas d'adaptation du véhicule.[^3]
 
-31 460.-39 690.-48 320.-56 950.-62 704.--
+<sup>3</sup> Toute personne ne pouvant se déplacer qu'au moyen d'un fauteuil roulant est mise au bénéfice d'une réduction de taxe de 25 % au moins indépendamment des limites de revenu.
 
-Art. 6 1 La réduction de la taxe sera diminuée de 50 % si le véhicule
-bénéficiant de la réduction est utilisé par des tiers ou si la personne
-handicapée n'est pas elle-même conductrice du véhicule concerné.
-2
+###### Art. 7 Durée de la réduction
 
-Le taux de réduction ne pourra excéder 25 % si le conducteur est
-considéré comme handicapé léger.
+<sup>1</sup> La réduction de taxe prend effet au jour du dépôt de la requête.
 
-2
+<sup>2</sup> Les décisions sont de durée illimitée sous réserve des changements liés à la personne du bénéficiaire. L'article 8 est réservé.
 
-741.611.1
+###### Art. 8[^5] Révision
 
-3
+<sup>1</sup> Tout bénéficiaire d'une réduction de la taxe a l'obligation d'annoncer à l'Office des véhicules, sans y être invité, chaque modification de sa situation personnelle et patrimoniale pouvant influer sur le principe ou le taux de la réduction.
 
-Toute personne ne pouvant se déplacer qu'au moyen d'un fauteuil roulant
-est mise au bénéfice d'une réduction de taxe de 25 % au moins
-indépendamment des limites de revenu.
-Durée de la
-réduction
+<sup>2</sup> Une enquête de révision aura lieu tous les quatre ans.
 
-Art. 7 1 La réduction de taxe prend effet au jour du dépôt de la requête.
-2
+<sup>3</sup> Elle portera sur la situation physique et financière de l'intéressé.
 
-Les décisions sont de durée illimitée sous réserve des changements liés à
-la personne du bénéficiaire. L'article 8 est réservé.
-Révision
+<sup>4</sup> En cas d'abus, une action en paiement de la taxe réduite indûment pourra être envisagée.
 
-Art. 83) 1 Tout bénéficiaire d'une réduction de la taxe a l'obligation
-d'annoncer à l'Office des véhicules, sans y être invité, chaque modification
-de sa situation personnelle et patrimoniale pouvant influer sur le principe ou
-le taux de la réduction.
-2
+###### Art. 9 Procédure
 
-Une enquête de révision aura lieu tous les quatre ans.
+<sup>1</sup> Le détenteur adressera à l'Office des véhicules une requête écrite à laquelle seront joints :
 
-3
+- a) une copie de la décision de l'assurance invalidité ou de l'assurance accident;
+- b) un rapport médical établi sur la base d'un formulaire officiel, attestant des difficultés à se déplacer;
+- c) la dernière décision de taxation portant sur le revenu et la fortune imposables.[^3]
 
-Elle portera sur la situation physique et financière de l'intéressé.
+<sup>2</sup> Les décisions de l'Office des véhicules sont sujettes à opposition et à recours, conformément au Code de procédure administrative[^8].
 
-4
+###### Art. 10 Entrée en vigueur
 
-En cas d'abus, une action en paiement de la taxe réduite indûment pourra
-être envisagée.
-Procédure
+La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-Art. 9 1 Le détenteur adressera à l'Office des véhicules une requête écrite à
-laquelle seront joints :
-a) tous les documents attestant l'infirmité;
-b) en cas de handicap léger un certificat médical attestant des difficultés à
-se déplacer;
-c) une attestation établie par le teneur du registre d'impôts de la commune
-de domicile portant sur le revenu et la fortune imposables.
-2
-
-Les décisions de l'Office des véhicules sont sujettes à opposition et à
-recours, conformément au Code de procédure administrative5).
-Entrée en
-vigueur
-
-Art. 10 La présente ordonnance entre en vigueur le 1er janvier 1995.
 Delémont, le 13 décembre 1994
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Jean-Pierre Beuret
-Le chancelier : Sigismond Jacquod
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Jean-Pierre Beuret Le chancelier : Sigismond Jacquod
 
-3
-
-741.611.1
-
-1)
-2)
-3)
-
-4)
-5)
-
-RSJU 172.11
-RSJU 741.611
-er
-Nouvelle teneur selon le ch. I de l'ordonnance du 9 février 1999, en vigueur depuis le 1
-janvier 1999
-RSJU 831.301
-RSJU 175.1
-
-4
+[^1]: RSJU 172.11
+[^2]: RSJU 741.611
+[^3]: Nouvelle teneur selon le ch. I de l'ordonnance du 2 décembre 2014, en vigueur depuis le 1er janvier 2015
+[^4]: Introduit par le ch. I de l'ordonnance du 2 décembre 2014, en vigueur depuis le 1er janvier 2015
+[^5]: Nouvelle teneur selon le ch. I de l'ordonnance du 9 février 1999, en vigueur depuis le 1er janvier 1999
+[^6]: RS 831.30
+[^7]: Abrogé par le ch. I de l'ordonnance du 2 décembre 2014, en vigueur depuis le 1er janvier 2015
+[^8]: RSJU 175.1
