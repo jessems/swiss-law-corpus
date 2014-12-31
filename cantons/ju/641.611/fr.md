@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "641.611"
 title: "Décret concernant la Commission cantonale des recours en matière d'impôts"
 lang: "fr"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/48131/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/48133/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9062"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ d'impôts
 du 22 décembre 1988
 
 Le Parlement de la République et Canton du Jura,
-vu l'article 160, alinéa 2, de la loi d'impôt du 26 mai 1988 (LI)1).,
+vu l'article 160, alinéa 2, de la loi d'impôt du 26 mai 1988 (LI) 1).,
 arrête :
 
 SECTION 1 : Composition
@@ -41,9 +41,7 @@ Président et viceprésidents
 
 Art. 2 1 Le Parlement désigne le président de la Commission ainsi que deux
 vice-présidents pour toute la durée de fonction.
-2
-
-Ils sont rééligibles.
+2 Ils sont rééligibles.
 
 SECTION 2 : Eligibilité et récusation
 Eligibilité,
@@ -51,9 +49,8 @@ incompatibilités
 
 Art. 32) 1 Toute personne ayant l'exercice des droits civils et politiques en
 matière cantonale est éligible en qualité de membre de la Commission.
-2
+2 Sont incompatibles avec la fonction de membre de la Commission celles de
 
-Sont incompatibles avec la fonction de membre de la Commission celles de
 membre du Gouvernement, de député ou suppléant au Parlement, de
 magistrat de l'ordre judiciaire au sens de l'article 6 de la loi d'organisation
 judiciaire3), ainsi que de collaborateur au Service des contributions.
@@ -78,17 +75,14 @@ récusation
 
 2
 
-La Commission statue sur la demande de récusation en l'absence du
-membre concerné.
-
 c) Autres
 dispositions
 
-3
+La Commission statue sur la demande de récusation en l'absence du
+membre concerné.
+3 Pour le surplus, les dispositions du Code de procédure administrative5) sont
 
-Pour le surplus, les dispositions du Code de procédure administrative5) sont
 applicables par analogie.
-
 SECTION 3 : Organisation
 I. Commission
 cantonale des
@@ -98,29 +92,23 @@ chambres
 
 Art. 6 1 La Commission peut se diviser en trois chambres au plus pour la
 préparation de ses jugements (art. 163, al. 1, LI).
-2
+2 Le président et les vice-présidents assument la présidence des chambres.
 
-Le président et les vice-présidents assument la présidence des chambres.
 En cas d'empêchement du titulaire, chaque chambre peut désigner un de ses
 membres pour le remplacer.
-3
+3 Le siège de la Commission est à Delémont.
 
 2. Compétences
 des chambres
 
-Le siège de la Commission est à Delémont.
-
 Art. 7 1 Les chambres établissent une proposition écrite à l'intention de la
 Commission au sujet des recours qui leur sont soumis.2)
-2
+2 La proposition est élaborée par le président ou un membre de la chambre,
 
-La proposition est élaborée par le président ou un membre de la chambre,
 et discutée au sein de la chambre, qui l'accepte ou formule une autre
 proposition.
+3 Les chambres ne peuvent valablement siéger qu'en présence de leurs trois
 
-3
-
-Les chambres ne peuvent valablement siéger qu'en présence de leurs trois
 membres ou de leurs suppléants.
 3. Huis clos
 
@@ -137,18 +125,15 @@ voix. Le président participe au vote.
 
 641.611
 
-2
+2 En cas d'égalité des voix, celle du président est prépondérante.
 
 5. Validité des
 jugements
 
-En cas d'égalité des voix, celle du président est prépondérante.
-
 Art. 10 1 La Commission ne statue valablement que si sept membres ou
 suppléants au moins, y compris le président, sont présents.
-2
+2 En cas de renforcement de la Commission (art. 1er, al. 3), ce nombre est
 
-En cas de renforcement de la Commission (art. 1er, al. 3), ce nombre est
 augmenté de la moitié de celui des membres supplémentaires.
 II. Secrétariat
 1. Composition
@@ -158,10 +143,7 @@ Commission.
 
 2. Nomination
 
-2
-
-Le secrétaire est nommé par le Gouvernement pour la législature. Il doit
-faire la promesse solennelle devant le chef du Département des Finances.13)
+2 Le secrétaire est nommé par le Gouvernement pour
 
 3. Tâches du
 secrétaire
@@ -169,15 +151,18 @@ secrétaire
 Art. 12 1 Le secrétaire agit selon les instructions du président. Il tient le
 procès-verbal des séances des chambres, des séances plénières, des
 auditions et des inspections.2)
-2
 
-Il est responsable de la tenue du contrôle des affaires, de la notification des
+la législature. Il doit
+faire la promesse solennelle devant le chef du Département des Finances. 13)
+
+2 Il est responsable de la tenue du contrôle des affaires, de la notification des
+
 jugements et de la mise aux archives des dossiers.
 III. Règlement
 interne
 
-Art. 12a6) La Commission établit un règlement afin de fixer la procédure
-interne et définir les tâches de ses organes et fonctionnaires dans le cadre du
+Art. 12a6)14) La Commission établit un règlement afin de fixer la procédure
+interne et définir les tâches de ses organes et employés dans le cadre du
 présent décret.
 
 IV. Rapport au
@@ -213,9 +198,7 @@ représentant, et en deux exemplaires.
 
 641.611
 
-2
-
-Les représentants contractuels doivent joindre une procuration écrite.
+2 Les représentants contractuels doivent joindre une procuration écrite.
 
 2. Contenu
 
@@ -231,12 +214,10 @@ Art. 16 1 Si le mémoire de recours ne satisfait pas aux exigences des articles
 nécessaire, sans que le recours soit manifestement irrecevable, la
 Commission impartit à l'expéditeur un bref délai pour remédier à ces
 informalités.
-2
+2 Elle l'avise en même temps que, si le délai n'est pas utilisé, elle statuera sur
 
-Elle l'avise en même temps que, si le délai n'est pas utilisé, elle statuera sur
 la base du dossier ou que, si les conclusions, les motifs ou la signature font
 défaut, le recours sera déclaré irrecevable.
-
 4. Recours
 collectifs
 
@@ -266,12 +247,10 @@ de la procédure
 
 Art. 21 1 Les présidents des chambres dirigent l'instruction. Ils établissent les
 faits d'office et ordonnent à cet effet l'administration des preuves nécessaires,
-sans être liés par les allégués et les réquisitions de preuve des parties.2)
-2
+sans être liés par les allégués et les réquisitions de preuve des parties. 2)
+2 Tous les moyens de preuve prévus par le Code de procédure administrative
 
-Tous les moyens de preuve prévus par le Code de procédure administrative
 sont admis, à l'exception de l'affirmation supplétoire.
-
 1. Auditions
 
 Art. 22 1 Les présidents des chambres ou un membre délégué par eux
@@ -281,9 +260,9 @@ procèdent aux auditions.2)
 
 641.611
 
-2
+2 Ils
 
-Ils peuvent fixer le lieu de l'audition eu égard au domicile ou au lieu de
+peuvent fixer le lieu de l'audition eu égard au domicile ou au lieu de
 travail du recourant. Les communes sont tenues de mettre gratuitement un
 local à la disposition de la Commission.2)
 3
@@ -309,9 +288,9 @@ Commission, ils peuvent s'adjoindre la présence d'experts.2)
 
 Le contribuable, son représentant, les locataires ou autres personnes
 concernées sont tenus d'autoriser l'accès aux lieux et locaux visités.
-3
+3 Les constatations faites lors de l'inspection sont consignées dans un procès-
 
-Les constatations faites lors de l'inspection sont consignées dans un procèsverbal.2)
+verbal.2)
 4. Experts
 
 Art. 25 Lorsque des connaissances spéciales sont nécessaires pour éclaircir
@@ -324,9 +303,8 @@ comptable
 Art. 26 1 Le recourant peut demander au président de la Commission, avec
 motifs à l'appui, qu'il ordonne une expertise. Le président de la Commission
 statue librement.
-2
+2 En règle générale, l'expertise a lieu au siège des affaires du contribuable.
 
-En règle générale, l'expertise a lieu au siège des affaires du contribuable.
 Celui-ci doit mettre un local convenable à la disposition de l'expert et lui
 donner les renseignements qu'il requiert. Dans des cas spéciaux, le président
 de la Commission peut ordonner la production des livres et des pièces
@@ -348,9 +326,8 @@ Art. 27 1 Les procès-verbaux des inspections et les rapports des experts sont
 en principe soumis au contribuable et approuvés ou contestés par lui séance
 tenante. S'ils sont établis ultérieurement, ils sont notifiés à l'intéressé auquel
 est imparti un délai pour faire valoir ses observations.2)
-2
+2 Le contribuable est censé reconnaître les chiffres constatés dans le rapport
 
-Le contribuable est censé reconnaître les chiffres constatés dans le rapport
 d'expertise, s'il ne se prononce pas à leur sujet.
 V. Refus de
 preuve
@@ -358,13 +335,9 @@ preuve
 Art. 28 1 Lorsque le contribuable refuse de fournir les preuves requises, la
 Commission peut, au vu du dossier, considérer comme avérés les faits à
 établir au moyen de ces preuves.
-2
+2 Le contribuable répond des frais qui en résultent.
+3 Les dispositions relatives au relevé du défaut (art. 18), à la taxation d'office
 
-Le contribuable répond des frais qui en résultent.
-
-3
-
-Les dispositions relatives au relevé du défaut (art. 18), à la taxation d'office
 (art. 140 LI) et aux infractions (art. 198 et suivants LI) sont réservées.
 VI. Discipline
 
@@ -385,7 +358,6 @@ Les décisions de la Commission contiennent un résumé des faits, des
 considérants en droit et le dispositif. Elles sont notifiées au contribuable, au
 Service des contributions et à la commune, avec indication des voies de droit.
 Elles sont communiquées à la Recette et Administration de district.
-
 Art. 31 et 329)
 SECTION 5 : Frais de procédure
 1. Emoluments
@@ -415,9 +387,8 @@ Ordonnance
 
 Art. 36 1 Le Gouvernement fixe, par voie d'ordonnance, les indemnités à
 verser aux membres de la Commission, aux experts et aux témoins.
-2
+2 Les membres de la Commission touchent des indemnités, notamment pour
 
-Les membres de la Commission touchent des indemnités, notamment pour
 la participation aux séances, aux inspections et aux auditions, la préparation
 des dossiers et les déplacements.2)
 SECTION 7 : Dispositions finales
@@ -454,31 +425,23 @@ Le secrétaire : Jean-Claude Montavon
 RSJU 641.11
 Nouvelle teneur selon le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1er
 janvier 2001
-3)
-RSJU 181.1
-4)
-Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
+3) RSJU 181.1
+4) Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
 172.111). Il a été tenu compte de cette modification dans tout le présent décret.
-5)
-RSJU 175.1
-6)
-Introduit par le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1er janvier 2001
-7)
-RS 220
-8)
-RSJU 271.1
-9)
-Abrogé par le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1er janvier 2001
-10)
-RSJU 176.11
-11)
-RSJU 176.533
-12)
-Texte inséré dans ledit décret
-13)
-Nouvelle teneur selon le ch. XXI de la loi du 1er septembre 2010 modifiant les actes
+5) RSJU 175.1
+6) Introduit par le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1 er janvier 2001
+7) RS 220
+8) RSJU 271.1
+9) Abrogé par le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1er janvier 2001
+10) RSJU 176.11
+11) RSJU 176.533
+12) Texte inséré dans ledit décret
+13) Nouvelle teneur selon le ch. XXI de la loi du 1 er septembre 2010 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
+14) Nouvelle teneur selon le ch. XXVIII de la loi du 1er octobre 2014 portant modification des
+actes législatifs liés au changement de statut des magistrats, fonctionnaires, employés de
+l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 2)
 
 8
