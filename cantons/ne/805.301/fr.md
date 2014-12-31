@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.301"
 title: "Règlement d'exécution de la loi concernant le traitement des déchets"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/55662/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/226226/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10487"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'exécution de la loi concernant le traitement des déchets
 (RLTD)
 
 Etat au
-er
-1 août 2013
+1er janvier 2015
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le traitement des déchets (LTD), du 13 octobre 19861);
@@ -66,17 +65,12 @@ domicile.
 
 Les accords entre communes sont réservés.
 
-o
-
-FO 2011 N 23
-1)
-RSN 805.30
-2)
-Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat, approuvé par la
+FO 2011 No 23
+1) RSN 805.30
+2) Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat, approuvé par la
 Confédération le 18 juin 2013. La désignation du département a été adaptée en application
 de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la
-er
-chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
 
 1
 
@@ -187,7 +181,7 @@ CHAPITRE 4
 Installations de traitement
 Autorisation
 
-Art. 7 1Toute installation de traitement des déchets solides, y compris les
+Art. 76) 1Toute installation de traitement des déchets solides, y compris les
 décharges contrôlées et les dépôts, est soumise à une autorisation spéciale du
 département, qui ne sera délivrée que si toutes les conditions exigées par la
 législation sur la protection de l'environnement sont remplies.
@@ -195,31 +189,28 @@ législation sur la protection de l'environnement sont remplies.
 
 requête, ainsi qu'un rapport sur l'organisation et le mode d'exploitation
 projetés, sont joints à la demande de permis de construire exigé par la loi sur
-les constructions (LConstr.), du 25 mars 19966).
-3Toutes
-
-les communes doivent détenir cette autorisation pour octroyer le
-permis de construire.
+les constructions (LConstr.), du 25 mars 19967).
+3Abrogé.
 4Le département peut requérir tous autres rapports et plans nécessaires à la
 
 compréhension du projet, notamment des études hydrogéologiques ou
 aérologiques.
 Exploitation
 
-Art. 8 1L'exploitation des installations de traitement des déchets solides est
-soumise à l'autorisation du département qui en fixe les conditions.
+Art. 88) 1L'exploitation des installations de traitement des déchets solides est
+soumis à l'autorisation du département qui en fixe les conditions particulières.
 2Si celles-ci ne
 
 sont pas observées ou si l'exploitant n'exécute pas, dans le
 délai qui lui est imparti, les travaux ou modifications demandés, le département
-peut retirer l'autorisation d'exploiter, sans allouer d'indemnités.
-Art. 8a7) L’exploitant de l'usine d'incinération veille à l'identification de la
+peut retirer l'autorisation d'exploiter, sans allouer d'indemnités.0
+Art. 8a9) L’exploitant de l'usine d'incinération veille à l'identification de la
 provenance des déchets en vue d'assurer une facturation précise et correcte
 de la taxe.
 Identificateurs des
 conteneurs
 
-Art. 8b8) 1L’exploitant de l'usine d'incinération est responsable du système
+Art. 8b10) 1L’exploitant de l'usine d'incinération est responsable du système
 d'identification des conteneurs et de la gestion de la base de données des
 pesées.
 2
@@ -228,12 +219,13 @@ Il peut exiger une caution de 30 francs, lors de la fourniture des identificateu
 aux communes.
 
 6)
-7)
-8)
 
-RSN 720.0
-Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
-Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+Teneur selon A du 12 novembre 2014 (RSN 720.1; FO 2014 N° 46) avec effet au 1er
+décembre 2014 et A du 10 décembre 2014 (FO 2014 N° 50) avec effet au 1 er janvier 2015
+7) RSN 720.0
+8) Teneur selon A du 10 décembre 2014 (FO 2014 N° 50) avec effet au 1 er janvier 2015
+9) Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+10) Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
 
 3
 
@@ -305,11 +297,11 @@ suit, TVA comprise:
 Fr.
 17 litres ....................................................................................................... 1.00
 35 litres ....................................................................................................... 2.00
-60 litres ....................................................................................................... 3.40
 
 4
 
 805.301
+60 litres ....................................................................................................... 3.40
 110 litres ..................................................................................................... 6.30
 2
 
@@ -318,10 +310,12 @@ territoire.
 Restitution de la
 taxe au volume
 
-Art. 13b9) La restitution aux communes de la taxe au volume se base sur le
-poids moyen du sac, calculé annuellement selon la procédure définie par
-l'Office de la statistique et en tenant compte d'un taux de fraude estimé chaque
-année.
+Art. 13b11) Le montant de la restitution aux communes de la taxe au volume
+se calcule de manière à maintenir, sur le compte courant du gestionnaire de la
+taxe au 31 décembre, un montant équivalent aux stocks en cours, estimé à
+15 % du chiffre d’affaires annuel des ventes. La restitution s’effectue pour
+chaque commune au prorata du tonnage de déchets qu’elle a livré durant
+l’année.
 
 Taxe proportionnelle au poids
 
@@ -342,7 +336,7 @@ des bases de calcul.
 Taxe de base
 par logement
 
-Art. 1610) 1Si la taxe de base pour les personnes physiques est fixée selon le
+Art. 1612) 1Si la taxe de base pour les personnes physiques est fixée selon le
 critère du logement, elle est facturée soit aux propriétaires soit aux locataires.
 2
 
@@ -367,7 +361,7 @@ l'objet pendant l'année.
 Les entreprises qui éliminent la totalité de leurs déchets urbains à leurs frais
 ne sont pas astreintes à payer la taxe de base.
 Liste des
-Art. 17a11)
+Art. 17a13)
 entreprises
 taxe.
 soumises à la taxe
@@ -378,22 +372,20 @@ Chaque commune tient une liste des entreprises soumises à la
 
 Art. 18 1La taxe de base des personnes physiques et des entreprises est
 facturée et perçue par les communes.
-2
-
-Elle est prélevée chaque année conformément à la situation des personnes
-physiques et des entreprises arrêtée au 31 décembre de l'année précédente.
-
-9)
-
-Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
-Teneur selon A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
 11)
-Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
-10)
+
+Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat et modifié par A du 10
+décembre 2014 (FO 2014 N° 50) avec effet au 1er janvier 2015
+12) Teneur selon A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+13) Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
 
 5
 
 805.301
+2
+
+Elle est prélevée chaque année conformément à la situation des personnes
+physiques et des entreprises arrêtée au 31 décembre de l'année précédente.
 Perception de la
 taxe à la quantité
 
@@ -450,7 +442,7 @@ CHAPITRE 7
 Compétences
 Canton
 
-Art. 2312) 1Le département organise et gère la filière d'élimination des déchets
+Art. 2314) 1Le département organise et gère la filière d'élimination des déchets
 spéciaux des ménages (DSM).
 2
 
@@ -462,21 +454,19 @@ Les factures sont établies sur la base des coûts de l'année écoulée et des
 statistiques cantonales de l'année précédente.
 Communes
 
-Art. 2413) 1Les communes veillent au respect de l'utilisation des sacs officiels
+Art. 2415) 1Les communes veillent au respect de l'utilisation des sacs officiels
 et de leur dépôt aux lieux de collectes prévus à cet effet sur leur territoire.
-2
-
-Elles procèdent à des contrôles réguliers.
-
-12)
-13)
+14)
 
 6
 
 Teneur selon A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
-Teneur selon A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
 
 805.301
+2
+
+Elles procèdent à des contrôles réguliers.
+
 3
 
 Elles sont compétentes pour sanctionner les contrevenants selon l'arrêté
@@ -501,7 +491,7 @@ ses obligations légales ou contractuelles dans un délai convenable.
 
 A l'expiration du délai, le département intervient aux frais de la commune.
 
-CHAPITRE 7A14)
+CHAPITRE 7A16)
 Prestataire de collecte des déchets soumis à la taxe
 Équipements de
 pesage et de
@@ -509,14 +499,14 @@ transferts de
 données de
 pesage
 
-Art. 26a15) 1Le prestataire de collecte doit équiper son véhicule de collecte
+Art. 26a17) 1Le prestataire de collecte doit équiper son véhicule de collecte
 avec des équipements de pesage et de transfert de données compatibles avec
 les spécifications définies par l’exploitant de l'usine d'incinération.
-2
-
 Le prestataire de collecte est tenu de s’assurer que les équipements de
 pesage et de transfert des données de pesage fonctionnent conformément aux
 exigences de l'exploitant de l'usine d'incinération.
+2
+
 3
 
 Le prestataire de collecte applique les prescriptions figurant dans la directive à
@@ -524,7 +514,7 @@ l'attention des transporteurs, prestataires de collecte.
 Données de
 pesage
 
-Art. 26b16) A l’entrée de l'usine d'incinération, le prestataire de collecte est
+Art. 26b18) A l’entrée de l'usine d'incinération, le prestataire de collecte est
 tenu de transférer les données de pesage relevées par le véhicule de collecte
 selon le protocole défini par l’exploitant de l'usine.
 
@@ -533,7 +523,7 @@ Dispositions finales
 Abrogation
 
 Art. 27 Le règlement d'exécution de la loi concernant le traitement des
-déchets solides, du 16 juillet 198017) est abrogé.
+déchets solides, du 16 juillet 198019) est abrogé.
 
 Exécution
 
@@ -553,15 +543,13 @@ Le présent règlement entre en vigueur au 1er janvier 2012.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
-14)
-
-Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
-Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
-16)
-Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
-17)
-RLN VII 785
 15)
+
+Teneur selon A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+17) Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+18) Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+19) RLN VII 785
+16)
 
 7
