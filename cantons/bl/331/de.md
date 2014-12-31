@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/10050/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/10062/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2762"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Staats- und Gemeindesteuern * (Steuergesetz)
-Vom 7. Februar 1974 (Stand 1. April 2011)
+Vom 7. Februar 1974 (Stand 1. Januar 2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz: 1)
 
@@ -160,9 +160,9 @@ Beendigung der Steuerpflicht ergeben (Liquidationsgewinne und ähnliches).
 Die Abgrenzung der Steuerpflicht für Geschäftsbetriebe, Betriebsstätten und
 Grundstücke von natürlichen Personen erfolgt im Verhältnis zu anderen Kantonen und zum Ausland nach den Grundsätzen des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung. Wenn ein Unternehmen Verluste
 aus einer ausländischen Betriebsstätte mit inländischen Gewinnen verrechnet
-hat, innert der folgenden sieben Jahre aber aus dieser Betriebsstätte Gewinne
-verzeichnet, so ist im Ausmass der im Betriebsstättestaat verrechenbaren
-Gewinne eine Revision der ursprünglichen Veranlagung vorzunehmen; die Verluste aus dieser Betriebsstätte werden in diesem Fall in der Schweiz nachträglich nur satzbestimmend berücksichtigt. In allen übrigen Fällen sind Auslandsverluste ausschliesslich satzbestimmend zu berücksichtigen.
+hat, innert der folgenden 7 Jahre aber aus dieser Betriebsstätte Gewinne verzeichnet, so ist im Ausmass der im Betriebsstättestaat verrechenbaren Gewinne eine Revision der ursprünglichen Veranlagung vorzunehmen; die Verluste
+aus dieser Betriebsstätte werden in diesem Fall in der Schweiz nachträglich
+nur satzbestimmend berücksichtigt. In allen übrigen Fällen sind Auslandsverluste ausschliesslich satzbestimmend zu berücksichtigen.
 4
 Abweichende bundesrechtliche und staatsvertragliche Regelungen bleiben
 vorbehalten.
@@ -189,9 +189,11 @@ Teile des Ertrags und Kapitals, für die gemäss diesem Gesetz eine Steuerpflich
 Die Abgrenzung der Steuerpflicht für Geschäftsbetriebe, Betriebsstätten und
 Grundstücke von juristischen Personen erfolgt im Verhältnis zu anderen Kantonen und zum Ausland nach den Grundsätzen des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung. Ein Unternehmen kann Verluste
 aus einer ausländischen Betriebsstätte mit inländischen Gewinnen verrechnen,
-soweit diese Verluste im Betriebsstättenstaat nicht bereits berücksichtigt wurden. Verzeichnet diese Betriebsstätte innert der folgenden sieben Geschäftsjahre Gewinne, so ist im Ausmass der im Betriebsstättestaat verrechenbaren
-Gewinne eine Revision der ursprünglichen Veranlagung vorzunehmen; die Verluste aus dieser Betriebsstätte werden in diesem Fall in der Schweiz nachträglich nur satzbestimmend berücksichtigt. Verluste aus ausländischen Liegenschaften können nur dann berücksichtigt werden, wenn im betreffenden Land
-auch eine Betriebsstätte unterhalten wird.
+soweit diese Verluste im Betriebsstättenstaat nicht bereits berücksichtigt wurden. Verzeichnet diese Betriebsstätte innert der folgenden 7 Geschäftsjahre
+Gewinne, so ist im Ausmass der im Betriebsstättestaat verrechenbaren Gewinne eine Revision der ursprünglichen Veranlagung vorzunehmen; die Verluste
+aus dieser Betriebsstätte werden in diesem Fall in der Schweiz nachträglich
+nur satzbestimmend berücksichtigt. Verluste aus ausländischen Liegenschaften können nur dann berücksichtigt werden, wenn im betreffenden Land auch
+eine Betriebsstätte unterhalten wird.
 4
 Abweichende bundesrechtliche und staatsvertragliche Regelungen bleiben
 vorbehalten.
@@ -389,10 +391,10 @@ Betriebsstätten auflösen oder im Kanton gelegene Grundstücke oder
 durch solche gesicherte Forderungen veräussern oder verwerten, bis zum
 Betrag des Reinerlöses, wenn die steuerpflichtige Person keinen steuerrechtlichen Wohnsitz oder Sitz in der Schweiz hat;
 f.
-Käufer und Verkäufer einer im Kanton gelegenen Liegenschaft bis zu 3
-Prozent der Kaufsumme für die vom Händler oder Vermittler aus dieser
-Tätigkeit geschuldeten Steuern, wenn der Händler oder Vermittler in der
-Schweiz keinen steuerrechtlichen Wohnsitz oder Sitz hat;
+Käufer und Verkäufer einer im Kanton gelegenen Liegenschaft bis zu 3%
+der Kaufsumme für die vom Händler oder Vermittler aus dieser Tätigkeit
+geschuldeten Steuern, wenn der Händler oder Vermittler in der Schweiz
+keinen steuerrechtlichen Wohnsitz oder Sitz hat;
 g.
 der Erbschaftsverwalter und der Willensvollstrecker für die Steuer des
 Erblassers bis zum Betrag, der sich nach dem Stand des Nachlassvermögens im Zeitpunkt des Todes ergibt. Die Haftung entfällt, wenn der Haftende nachweist, dass er alle nach den Umständen gebotene Sorgfalt angewendet hat;
@@ -653,8 +655,7 @@ Als unechte Mitarbeiterbeteiligungen gelten Anwartschaften auf blosse Bargeldabf
 1
 Geldwerte Vorteile aus echten Mitarbeiterbeteiligungen, ausser aus gesperrten oder nicht börsenkotierten Optionen, sind im Zeitpunkt des Erwerbs als Einkommen aus unselbständiger Erwerbstätigkeit steuerbar. Die steuerbare Leistung entspricht deren Verkehrswert vermindert um einen allfälligen Erwerbspreis.
 2
-Bei Mitarbeiteraktien sind für die Berechnung der steuerbaren Leistung Sperrfristen mit einem Diskont von 6 Prozent pro Sperrjahr auf deren Verkehrswert
-zu berücksichtigen. Dieser Diskont gilt längstens für zehn Jahre.
+Bei Mitarbeiteraktien sind für die Berechnung der steuerbaren Leistung Sperrfristen mit einem Diskont von 6% pro Sperrjahr auf deren Verkehrswert zu berücksichtigen. Dieser Diskont gilt längstens für 10 Jahre.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -716,9 +717,9 @@ gelten auch:
 a.
 der Erlös aus dem Verkauf einer Beteiligung von mindestens 20% am
 Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft
-aus dem Privatvermögen in das Geschäftsvermögen einer anderen natürlichen oder einer juristischen Person, soweit innert fünf Jahren nach dem
+aus dem Privatvermögen in das Geschäftsvermögen einer anderen natürlichen oder einer juristischen Person, soweit innert 5 Jahren nach dem
 Verkauf, unter Mitwirkung des Verkäufers, nicht betriebsnotwendige Substanz ausgeschüttet wird, die im Zeitpunkt des Verkaufs bereits vorhanden und handelsrechtlich ausschüttungsfähig war; dies gilt sinngemäss
-auch, wenn innert fünf Jahren mehrere Beteiligte eine solche Beteiligung
+auch, wenn innert 5 Jahren mehrere Beteiligte eine solche Beteiligung
 gemeinsam verkaufen oder Beteiligungen von insgesamt mindestens
 20% verkauft werden; ausgeschüttete Substanz wird beim Verkäufer gegebenenfalls im Nachsteuerverfahren gemäss § 146 besteuert;
 b.
@@ -757,9 +758,9 @@ GS 25.427
 2
 
 Bei einer Umstrukturierung nach Absatz 1 Buchstabe b werden die übertragenen stillen Reserven im Verfahren nach § 146 nachträglich besteuert, soweit
-während den der Umstrukturierung nachfolgenden fünf Jahren Beteiligungsoder Mitgliedschaftsrechte zu einem über dem übertragenen steuerlichen
-Eigenkapital liegenden Preis veräussert werden; die juristische Person kann in
-diesem Fall entsprechende, als Ertrag versteuerte stille Reserven geltend machen.
+während den der Umstrukturierung nachfolgenden 5 Jahren Beteiligungs- oder
+Mitgliedschaftsrechte zu einem über dem übertragenen steuerlichen Eigenkapital liegenden Preis veräussert werden; die juristische Person kann in diesem
+Fall entsprechende, als Ertrag versteuerte stille Reserven geltend machen.
 § 27 *
 6. Leibrenten und Einkünfte aus Verpfründung *
 1
@@ -784,7 +785,9 @@ erbracht worden sind;
 100 % in allen übrigen Fällen.
 b. * Kapitalabfindungen werden, nach Abzug der eigenen Beiträge des Steuerpflichtigen, soweit diese nicht vom Einkommen abgezogen werden
 konnten, nach § 36 besteuert.
-c. * Den Leistungen des Steuerpflichtigen sind jene von Angehörigen gleichgestellt. Dasselbe gilt auch für Leistungen Dritter, wenn der Steuerpflichtige den Anspruch durch Erbgang, Vermächtnis oder Schenkung erhalten
+*
+c.
+Den Leistungen des Steuerpflichtigen sind jene von Angehörigen gleichgestellt. Dasselbe gilt auch für Leistungen Dritter, wenn der Steuerpflichtige den Anspruch durch Erbgang, Vermächtnis oder Schenkung erhalten
 hat.
 
 1) SR 831.40
@@ -891,14 +894,14 @@ GS 25.427
 
 8
 
-Der Regierungsrat überprüft nach Ablauf von sechs Jahren anhand einer repräsentativen Erhebung, ob auf Grund veränderter Marktverhältnisse eine Anpassung der Korrekturfaktoren und der in Absatz 5 aufgeführten Umrechnungssätze vorgenommen werden muss. Die erstmalige Überprüfung erfolgt im Kalenderjahr 2013.
+Der Regierungsrat überprüft nach Ablauf von 6 Jahren anhand einer repräsentativen Erhebung, ob auf Grund veränderter Marktverhältnisse eine Anpassung der Korrekturfaktoren und der in Absatz 5 aufgeführten Umrechnungssätze vorgenommen werden muss. Die erstmalige Überprüfung erfolgt im Kalenderjahr 2013.
 9
 Einer erheblichen raummässigen Unternutzung des selbst genutzten Wohneigentums ist bei der behördlichen Festlegung des Eigenmietwertes auf Antrag
 Rechnung zu tragen. Das Nähere regelt der Regierungsrat.
 § 28
 II. Steuerfreie Einkünfte
 1
-Der Einkommenssteuer nicht unterworfen sind
+Der Einkommenssteuer nicht unterworfen sind: *
 a.
 Vermögenszuwachs infolge Erbschaft, Vermächtnis, Schenkung oder güterrechtlicher Auseinandersetzung;
 *
@@ -916,7 +919,7 @@ Empfänger innert Jahresfrist zum Einkauf in eine Einrichtung der beruflichen Vo
 f.
 Unterstützungen aus öffentlichen oder privaten Mitteln, die für den Lebensunterhalt notwendig sind;
 g. * Leistungen in Erfüllung familienrechtlicher Verpflichtungen, ausgenommen die Unterhaltsbeiträge für den geschiedenen oder getrennt lebenden
-Ehegatten sowie die Unterhaltsbeiträge, die ein Elternteil für die unter seiner elterlichen Gewalt stehenden Kinder erhält;
+Ehegatten sowie die Unterhaltsbeiträge, die ein Elternteil für die unter seiner elterlichen Sorge stehenden Kinder erhält;
 h. * der Sold für Militär- und Zivilschutzdienst sowie der Sold der Milizfeuerwehrleute bis zum Betrag von 10'000 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung,
 Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader,
 Funktionszulagen sowie Entschädigungen für administrative Arbeiten und
@@ -940,8 +943,8 @@ Der Erlös aus Bezugsrechten ist steuerfrei, sofern die Vermögensrechte
 zum Privatvermögen gehören;
 die Ergänzungsleistungen, Hilflosenentschädigungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung, sowie die
 Hilflosenrenten der Schweizerischen Unfallversicherungsanstalt;
-die Zahlung von Genugtuungssummen.
-die bei Glücksspielen in Spielbanken gemäss Bundesgesetz vom 18. Dezember 1998 über Glücksspiele und Spielbanken erzielten Gewinne.
+die Zahlung von Genugtuungssummen;
+die bei Glücksspielen in Spielbanken gemäss Bundesgesetz vom 18. Dezember 1998 über Glücksspiele und Spielbanken erzielten Gewinne;
 die einzelnen Gewinne bis zu einem Betrag von 1'000 Franken aus einer
 Lotterie oder einer lotterieähnlichen Veranstaltung.
 
@@ -1245,8 +1248,8 @@ Die Sozialabzüge gemäss § 33 und § 34 Absatz 4 werden nicht gewährt. Kapita
 § 36 bis * 4. Liquidationsgewinne bei Aufgabe der selbständigen Erwerbstätigkeit
 1
 Wird die selbständige Erwerbstätigkeit nach dem vollendeten 55. Altersjahr
-oder wegen Unfähigkeit zur Weiterführung infolge Invalidität definitiv aufgegeben, so wird die Summe der in den letzten zwei Geschäftsjahren realisierten
-stillen Reserven getrennt vom übrigen Einkommen besteuert.
+oder wegen Unfähigkeit zur Weiterführung infolge Invalidität definitiv aufgegeben, so wird die Summe der in den letzten 2 Geschäftsjahren realisierten stillen
+Reserven getrennt vom übrigen Einkommen besteuert.
 2
 Einkaufsbeiträge zur Schliessung von Deckungslücken innerhalb der beruflichen Vorsorge sind abziehbar. Werden keine solchen Einkäufe vorgenommen,
 so wird die Steuer auf dem Betrag der realisierten stillen Reserven, für den der
@@ -1255,10 +1258,11 @@ nachweist, in gleicher Weise wie Kapitalleistungen aus Vorsorge gemäss § 36
 erhoben.
 3
 Für die Bestimmung des auf den Restbetrag der realisierten stillen Reserven
-anwendbaren Steuersatzes gemäss § 34 Absatz 1 ist ein Fünftel dieses Restbetrags massgebend, wobei der Steuersatz mindestens 5% beträgt. Die Sozialabzüge gemäss § 33 und § 34 Absatz 4 werden nicht gewährt.
+anwendbaren Steuersatzes gemäss § 34 Absatz 1 ist 1/5 dieses Restbetrags
+massgebend, wobei der Steuersatz mindestens 5% beträgt. Die Sozialabzüge
+gemäss § 33 und § 34 Absatz 4 werden nicht gewährt.
 4
-Die gleiche Besteuerung gilt auch für den überlebenden Ehegatten, die anderen Erben und die Vermächtnisnehmer, sofern sie das übernommene Unternehmen nicht fortführen; die steuerliche Abrechnung erfolgt spätestens fünf
-Kalenderjahre nach Ablauf des Todesjahres des Erblassers.
+Die gleiche Besteuerung gilt auch für den überlebenden Ehegatten, die anderen Erben und die Vermächtnisnehmer, sofern sie das übernommene Unternehmen nicht fortführen; die steuerliche Abrechnung erfolgt spätestens 5 Kalenderjahre nach Ablauf des Todesjahres des Erblassers.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 25.427
@@ -1516,10 +1520,9 @@ Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische od
 1
 Für die Abschreibungen, Rückstellungen, Rücklagen und Ersatzbeschaffungen sind die §§ 30-32 sinngemäss anwendbar.
 2
-Beim Ersatz von Beteiligungen können die stillen Reserven auf eine neue Beteiligung übertragen werden, sofern die veräusserte Beteiligung mindestens 10
-Prozent des Grund- oder Stammkapitals oder mindestens 10 Prozent des
-Gewinns und der Reserven der anderen Gesellschaft ausmacht und diese Beteiligung während mindestens eines Jahres im Besitz der Kapitalgesellschaft
-oder Genossenschaft war. § 32 Absatz 2 findet sinngemäss Anwendung. *
+Beim Ersatz von Beteiligungen können die stillen Reserven auf eine neue Beteiligung übertragen werden, sofern die veräusserte Beteiligung mindestens
+10% des Grund- oder Stammkapitals oder mindestens 10% des Gewinns und
+der Reserven der anderen Gesellschaft ausmacht und diese Beteiligung während mindestens eines Jahres im Besitz der Kapitalgesellschaft oder Genossenschaft war. § 32 Absatz 2 findet sinngemäss Anwendung. *
 3
 Wertberichtigungen sowie Abschreibungen auf den Gestehungskosten von
 Beteiligungen, welche die Voraussetzungen gemäss § 59 Absatz 5 Buchstabe b erfüllen, werden dem steuerbaren Gewinn zugerechnet, soweit sie nicht
@@ -1550,17 +1553,17 @@ beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich
 von Umstrukturierungen oder von fusionsähnlichen Zusammenschlüssen;
 d.
 bei der Übertragung von Betrieben oder Teilbetrieben sowie von Gegenständen des betrieblichen Anlagevermögens auf eine inländische Tochtergesellschaft. Als Tochtergesellschaft gilt eine Kapitalgesellschaft oder
-Genossenschaft, an der die übertragende Kapitalgesellschaft oder Genossenschaft zu mindestens 20 Prozent am Grund- oder Stammkapital
-beteiligt ist.
+Genossenschaft, an der die übertragende Kapitalgesellschaft oder Genossenschaft zu mindestens 20% am Grund- oder Stammkapital beteiligt
+ist.
 2
 Bei einer Übertragung auf eine Tochtergesellschaft nach Absatz 1 Buchstabe d werden die übertragenen stillen Reserven im Verfahren nach § 146 nachträglich besteuert, soweit während den der Umstrukturierung nachfolgenden
-fünf Jahren die übertragenen Vermögenswerte oder Beteiligungs- oder Mitgliedschaftsrechte an der Tochtergesellschaft veräussert werden; die Tochtergesellschaft kann in diesem Fall entsprechende, als Ertrag versteuerte stille
-Reserven geltend machen.
+5 Jahren die übertragenen Vermögenswerte oder Beteiligungs- oder Mitgliedschaftsrechte an der Tochtergesellschaft veräussert werden; die Tochtergesellschaft kann in diesem Fall entsprechende, als Ertrag versteuerte stille Reserven geltend machen.
 3
 Zwischen inländischen Kapitalgesellschaften und Genossenschaften, welche
 nach dem Gesamtbild der tatsächlichen Verhältnisse durch Stimmenmehrheit
 oder auf andere Weise unter einheitlicher Leitung einer Kapitalgesellschaft
-oder Genossenschaft zusammengefasst sind, können direkt oder indirekt gehaltene Beteiligungen von mindestens 20 Prozent am Grund- oder Stammkapital einer anderen Kapitalgesellschaft oder Genossenschaft, Betriebe oder Teilbetriebe sowie Gegenstände des betrieblichen Anlagevermögens zu den bisher für die Ertragssteuer massgeblichen Werten übertragen werden. Vorbehalten bleiben:
+oder Genossenschaft zusammengefasst sind, können direkt oder indirekt gehaltene Beteiligungen von mindestens 20% am Grund- oder Stammkapital einer anderen Kapitalgesellschaft oder Genossenschaft, Betriebe oder Teilbetriebe sowie Gegenstände des betrieblichen Anlagevermögens zu den bisher für
+die Ertragssteuer massgeblichen Werten übertragen werden. Vorbehalten bleiben:
 a.
 die Übertragung auf eine Tochtergesellschaft nach Absatz 1 Buchstabe d;
 b.
@@ -1577,7 +1580,10 @@ GS 25.427
 
 4
 
-Werden im Fall einer Übertragung nach Absatz 3 während den nachfolgenden fünf Jahren die übertragenen Vermögenswerte veräussert oder wird während dieser Zeit die einheitliche Leitung aufgegeben, so werden die übertragenen stillen Reserven im Verfahren nach § 146 nachträglich besteuert. Die begünstigte juristische Person kann in diesem Fall entsprechende, als Ertrag versteuerte stille Reserven geltend machen. Die im Zeitpunkt der Sperrfristverletzung unter einheitlicher Leitung zusammengefassten inländischen Kapitalgesellschaften und Genossenschaften haften für die Nachsteuer solidarisch.
+Werden im Fall einer Übertragung nach Absatz 3 während den nachfolgenden 5 Jahren die übertragenen Vermögenswerte veräussert oder wird während
+dieser Zeit die einheitliche Leitung aufgegeben, so werden die übertragenen
+stillen Reserven im Verfahren nach § 146 nachträglich besteuert. Die begünstigte juristische Person kann in diesem Fall entsprechende, als Ertrag versteuerte stille Reserven geltend machen. Die im Zeitpunkt der Sperrfristverletzung
+unter einheitlicher Leitung zusammengefassten inländischen Kapitalgesellschaften und Genossenschaften haften für die Nachsteuer solidarisch.
 5
 Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft oder einer Genossenschaft, deren Beteiligungsrechte der übernehmenden Kapitalgesellschaft oder Genossenschaft gehören, ein Buchverlust auf der
 Beteiligung, so kann dieser steuerlich nicht abgezogen werden; ein allfälliger
@@ -1601,8 +1607,10 @@ Die Gemeinden setzen den Steuersatz innerhalb dieser Grenzen jährlich fest.
 § 59
 7. Beteiligungsabzug
 1
-Ist eine Kapitalgesellschaft oder Genossenschaft zu mindestens 10 Prozent
-am Grund- oder Stammkapital oder am Gewinn und an den Reserven einer anderen Gesellschaft beteiligt oder haben ihre Beteiligungsrechte einen Verkehrswert von mindestens einer Million Franken, so ermässigt sich die Ertrags steuer im Verhältnis des Nettoertrages aus den Beteiligungsrechten zum gesamten Reingewinn. *
+Ist eine Kapitalgesellschaft oder Genossenschaft zu mindestens 10% am
+Grund- oder Stammkapital oder am Gewinn und an den Reserven einer anderen Gesellschaft beteiligt oder haben ihre Beteiligungsrechte einen Verkehrswert von mindestens einer Million Franken, so ermässigt sich die Ertragssteuer
+im Verhältnis des Nettoertrages aus den Beteiligungsrechten zum gesamten
+Reingewinn. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1632,11 +1640,13 @@ Gewinnausschüttung im Zusammenhang steht.
 Kapitalgewinne werden bei der Berechnung der Ermässigung nur berücksichtigt: *
 a.
 soweit der Veräusserungserlös die Gestehungskosten übersteigt;
-b. * wenn die veräusserte Beteiligung mindestens 10 Prozent des Grundoder Stammkapitals einer anderen Gesellschaft betrug oder einen Anspruch auf mindestens 10 Prozent des Gewinns und der Reserven einer
-anderen Gesellschaft begründete und während mindestens eines Jahres
-im Besitz der Kapitalgesellschaft oder Genossenschaft war. Fällt die Beteiligungsquote infolge Teilveräusserung unter 10 Prozent, so kann die
-Ermässigung für jeden folgenden Veräusserungsgewinn nur gewährt werden, wenn die Beteiligungsrechte am Ende des Steuerjahres vor dem
-Verkauf einen Verkehrswert von mindestens einer Million Franken hatten.
+b. * wenn die veräusserte Beteiligung mindestens 10% des Grund- oder
+Stammkapitals einer anderen Gesellschaft betrug oder einen Anspruch
+auf mindestens 10% des Gewinns und der Reserven einer anderen Gesellschaft begründete und während mindestens eines Jahres im Besitz
+der Kapitalgesellschaft oder Genossenschaft war. Fällt die Beteiligungsquote infolge Teilveräusserung unter 10%, so kann die Ermässigung für
+jeden folgenden Veräusserungsgewinn nur gewährt werden, wenn die
+Beteiligungsrechte am Ende des Steuerjahres vor dem Verkauf einen
+Verkehrswert von mindestens einer Million Franken hatten.
 6
 Transaktionen, die im Konzern eine ungerechtfertigte Steuerersparnis bewirken, führen zu einer Berichtigung des steuerbaren Ertrags oder zu einer Kürzung der Ermässigung. Eine ungerechtfertigte Steuerersparnis liegt vor, wenn
 Kapitalgewinne und Kapitalverluste oder Abschreibungen auf Beteiligungen im
@@ -1716,7 +1726,7 @@ Hauptsache in der dauernden Verwaltung von Beteiligungen besteht und die in
 der Schweiz keine Geschäftstätigkeit ausüben, entrichten anstelle der ordentlichen Ertrags- und Kapitalsteuer eine Kapitalsteuer für den Staat und die
 Gemeinde von je 0.1 ‰.
 2
-Die Beteiligungen oder die Erträge aus den Beteiligungen müssen längerfristig mindestens zwei Drittel der gesamten Aktiven oder Erträge ausmachen.
+Die Beteiligungen oder die Erträge aus den Beteiligungen müssen längerfristig mindestens 2/3 der gesamten Aktiven oder Erträge ausmachen.
 3
 Staat und Gemeinde erheben eine Mindeststeuer im Betrag von je 100 Franken.
 4
@@ -1822,7 +1832,7 @@ I. Natürliche Personen mit steuerrechtlichem Wohnsitz oder
 Aufenthalt in der Schweiz – 1. Der Quellensteuer unterworfene
 Personen
 1
-Ausländische Arbeitnehmer, welche die fremdenpolizeiliche Niederlassungsbewilligung nicht besitzen, im Kanton jedoch steuerrechtlichen Wohnsitz oder
+Ausländische Arbeitnehmer, welche die ausländerrechtliche Niederlassungsbewilligung nicht besitzen, im Kanton jedoch steuerrechtlichen Wohnsitz oder
 Aufenthalt haben, werden für ihr Einkommen aus unselbständiger Erwerbstätigkeit einem Steuerabzug an der Quelle unterworfen. Davon ausgenommen
 sind Einkünfte, die der Besteuerung nach § 36ter unterstehen. *
 2
@@ -1906,7 +1916,7 @@ und Landeskirchen die an der Quelle erhobenen Steuern ab.
 2
 Der von der kantonalen Steuerverwaltung eingezogene Kirchensteueranteil
 wird im Verhältnis der im Kanton wohnhaften Glaubensangehörigen auf die
-drei Landeskirchen aufgeteilt.
+3 Landeskirchen aufgeteilt.
 § 68h * 8. Vorbehalt der ordentlichen Veranlagung
 1
 Personen, die der Quellensteuer unterliegen, werden für Einkommen, das
@@ -2118,9 +2128,8 @@ soweit nicht durch Aufzahlung ein Gewinn erzielt wird, bei Güterzusammenlegung,
 sowie bei Tausch im Kanton gelegener Grundstücke;
 d. * bei Enteignungen, in welchen der Enteignete mit Realersatz entschädigt
 worden ist oder sich innerhalb des Kantons selber solchen beschafft. Die
-Wiederbeschaffung hat in der Regel innert zweier Jahre zu erfolgen. Der
-Enteignung gleichgestellt ist die freihändige Veräusserung an den Enteigner, sofern dieser im Hinblick auf ein bestimmtes öffentliches Werk
-das Enteignungsrecht geltend machen könnte;
+Wiederbeschaffung hat in der Regel innert 2 Jahre zu erfolgen. Der Enteignung gleichgestellt ist die freihändige Veräusserung an den Enteigner,
+sofern dieser im Hinblick auf ein bestimmtes öffentliches Werk das Enteignungsrecht geltend machen könnte;
 e.
 bei Zwangsverwertungen, wenn die Gläubiger nicht volle Deckung erhalten;
 f.
@@ -2145,13 +2154,13 @@ h. *
 
 bei vollständiger oder teilweiser Veräusserung von Liegenschaften des
 betriebsnotwendigen Anlagevermögens im Sinne von § 32 Absatz 3
-(ohne Landwirtschaftsbetriebe), soweit der Erlös in der Regel innert zweier Jahre zum Erwerb von Liegenschaften des betriebsnotwendigen Anlagevermögens in der Schweiz verwendet wird;
-bei vollständiger oder teilweiser Veräusserung von land- oder forstwirtschaftlichen Liegenschaften, soweit der Erlös in der Regel innert zweier
-Jahre zum Erwerb einer selbstbewirtschafteten Ersatzliegenschaft in der
+(ohne Landwirtschaftsbetriebe), soweit der Erlös in der Regel innert 2
+Jahre zum Erwerb von Liegenschaften des betriebsnotwendigen Anlagevermögens in der Schweiz verwendet wird;
+bei vollständiger oder teilweiser Veräusserung von land- oder forstwirtschaftlichen Liegenschaften, soweit der Erlös in der Regel innert 2 Jahre
+zum Erwerb einer selbstbewirtschafteten Ersatzliegenschaft in der
 Schweiz oder zur Verbesserung der eigenen, selbstbewirtschafteten landoder forstwirtschaftlichen Liegenschaften verwendet wird;
 bei Veräusserung einer dauernd und ausschliesslich selbstbewohnten
-Liegenschaft, sofern der Erlös in der Regel innert zweier Jahre zum Erwerb einer gleichgenutzten Ersatzliegenschaft in der Schweiz verwendet
-wird.
+Liegenschaft, sofern der Erlös in der Regel innert 2 Jahre zum Erwerb einer gleichgenutzten Ersatzliegenschaft in der Schweiz verwendet wird.
 
 i. *
 
@@ -2280,8 +2289,7 @@ nach den Absätzen 1 und 2 errechnete Steuer für jeden Monat, um den die Besitz
 § 80 bis * VII. Grundstückgewinne bei Aufgabe der selbständigen Erwerbstätigkeit
 1
 Wird die selbständige Erwerbstätigkeit nach dem vollendeten 55. Altersjahr
-oder wegen Unfähigkeit zur Weiterführung infolge Invalidität definitiv aufgegeben, so wird die Summe der in den letzten zwei Geschäftsjahren erzielten
-Grundstückgewinne einheitlich besteuert.
+oder wegen Unfähigkeit zur Weiterführung infolge Invalidität definitiv aufgegeben, so wird die Summe der in den letzten 2 Geschäftsjahren erzielten Grundstückgewinne einheitlich besteuert.
 2
 Einkaufsbeiträge zur Schliessung von Deckungslücken innerhalb der beruflichen Vorsorge sind als Gestehungskosten abziehbar, soweit sie nicht zuerst
 bei der Einkommenssteuer ganz oder teilweise berücksichtigt werden können.
@@ -2299,10 +2307,9 @@ GS 25.427
 
 3
 
-Für die Bestimmung des auf den Restbetrag der erzielten Gewinne anwendbaren Steuersatzes gemäss § 80 ist ein Fünftel dieses Restbetrags massgebend, wobei der Steuersatz mindestens 5% beträgt.
+Für die Bestimmung des auf den Restbetrag der erzielten Gewinne anwendbaren Steuersatzes gemäss § 80 ist 1/5 dieses Restbetrags massgebend, wobei der Steuersatz mindestens 5% beträgt.
 4
-Die gleiche Besteuerung gilt auch für den überlebenden Ehegatten, die anderen Erben und die Vermächtnisnehmer, sofern sie das übernommene Unternehmen nicht fortführen; die steuerliche Abrechnung erfolgt spätestens fünf
-Kalenderjahre nach Ablauf des Todesjahres des Erblassers.
+Die gleiche Besteuerung gilt auch für den überlebenden Ehegatten, die anderen Erben und die Vermächtnisnehmer, sofern sie das übernommene Unternehmen nicht fortführen; die steuerliche Abrechnung erfolgt spätestens 5 Kalenderjahre nach Ablauf des Todesjahres des Erblassers.
 1.3.3 Handänderungssteuer
 § 81
 I. Gegenstand
@@ -2326,8 +2333,7 @@ Die Handänderungssteuer wird nicht erhoben bei:
 a.
 Handänderungen, an denen der Bund, der Kanton oder Gemeinden (Einwohner-, Bürger- und Kirchgemeinden) beteiligt sind;
 abis. * Veräusserungen an Wohnbaugenossenschaften, Vereine oder Stiftungen,
-sofern das erworbene Grundstück innert zweier Jahre gemeinnützigem
-sozialem Wohnungsbau zugeführt wird;
+sofern das erworbene Grundstück innert 2 Jahre gemeinnützigem sozialem Wohnungsbau zugeführt wird;
 b.
 Handänderungen infolge Erbgangs (Erbfolge, Erbteilung, Vermächtnis);
 c.
@@ -2353,9 +2359,10 @@ GS 25.427
 g.
 
 Verkäufen im Zwangsvollstreckungs- oder Nachlassverfahren, sofern der
-Erwerber seit mindestens zwei Jahren Gläubiger einer auf der Liegenschaft lastenden Grundpfandschuld ist oder dafür Bürgschaft oder eine
-andere Sicherheit geleistet hat und soweit der Kaufpreis die vorhergehenden und die dem Erwerber zustehenden oder von ihm verbürgten und sichergestellten Grundpfandforderungen samt aufgelaufenen Zinsen nicht
-übersteigt.
+Erwerber seit mindestens 2 Jahren Gläubiger einer auf der Liegenschaft
+lastenden Grundpfandschuld ist oder dafür Bürgschaft oder eine andere
+Sicherheit geleistet hat und soweit der Kaufpreis die vorhergehenden und
+die dem Erwerber zustehenden oder von ihm verbürgten und sichergestellten Grundpfandforderungen samt aufgelaufenen Zinsen nicht übersteigt.
 *
 h.
 bei Handänderungen infolge Umstrukturierungen gemäss § 26 und § 56
@@ -2364,10 +2371,11 @@ sowie bei Ersatzbeschaffungen gemäss § 55 Absatz 2.
 Die Handänderungssteuer wird beim Erwerber nicht erhoben, wenn dieser
 eine Liegenschaft als ausschliesslich und dauernd selbstgenutztes Wohneigentum erwirbt. *
 3
-Die Handänderungssteuer wird beim Veräusserer nicht erhoben bei Veräusserung einer dauernd und ausschliesslich selbstbewohnten Liegenschaft, sofern der Erlös in der Regel innerhalb zweier Jahre zum Erwerb einer gleichgenutzten Ersatzliegenschaft in der Schweiz verwendet wird. *
+Die Handänderungssteuer wird beim Veräusserer nicht erhoben bei Veräusserung einer dauernd und ausschliesslich selbstbewohnten Liegenschaft, sofern der Erlös in der Regel innerhalb 2 Jahre zum Erwerb einer gleichgenutzten
+Ersatzliegenschaft in der Schweiz verwendet wird. *
 4
-Die Handänderungssteuer wird beim Veräusserer nicht erhoben bei Veräusserung einer Liegenschaft des betriebsnotwendigen Anlagevermögens im Sinne von § 32 Absatz 3, sofern der Erlös in der Regel innert zweier Jahre zum
-Erwerb von Liegenschaften des betriebsnotwendigen Anlagevermögens in der
+Die Handänderungssteuer wird beim Veräusserer nicht erhoben bei Veräusserung einer Liegenschaft des betriebsnotwendigen Anlagevermögens im Sinne von § 32 Absatz 3, sofern der Erlös in der Regel innert 2 Jahre zum Erwerb
+von Liegenschaften des betriebsnotwendigen Anlagevermögens in der
 Schweiz verwendet wird. *
 5
 Die Handänderungssteuer wird beim Erwerber nicht erhoben beim Erwerb einer Liegenschaft des betriebsnotwendigen Anlagevermögens im Sinne von
@@ -2526,7 +2534,7 @@ Abschluss der Liquidation erforderlich.
 1
 Der steuerbare Reinertrag bemisst sich nach dem Ergebnis der Steuerperiode.
 2
-Bei einem unter- oder überjährigen Geschäftsabschluss werden für die Bestimmung des Steuersatzes nur die ordentlichen Erträge auf zwölf Monate umgerechnet.
+Bei einem unter- oder überjährigen Geschäftsabschluss werden für die Bestimmung des Steuersatzes nur die ordentlichen Erträge auf 12 Monate umgerechnet.
 3
 Wird eine juristische Person aufgelöst oder verlegt sie ihren Sitz, die Verwaltung, einen Geschäftsbetrieb oder eine Betriebsstätte ins Ausland, werden die
 aus nicht versteuertem Ertrag gebildeten stillen Reserven zusammen mit dem
@@ -2714,9 +2722,8 @@ Die kantonale Taxations- und Erlasskommission behandelt Gesuche um
 Steuererlass gemäss § 139b und § 183. Sie behandelt zudem Gesuche um
 Steuerbefreiung im Sinne von § 16 Absatz 1 Buchstaben d - f.
 2
-Die kantonale Taxations- und Erlasskommission besteht aus drei Mitgliedern
-und zwei Ersatzmitgliedern. Der Regierungsrat wählt die Präsidentin oder den
-Präsidenten und ein weiteres Mitglied. Das dritte Mitglied sowie die Ersatzmitglieder werden vom Landrat gewählt.
+Die kantonale Taxations- und Erlasskommission besteht aus 3 Mitgliedern
+und 2 Ersatzmitgliedern. Der Regierungsrat wählt die Präsidentin oder den Präsidenten und ein weiteres Mitglied. Das dritte Mitglied sowie die Ersatzmitglieder werden vom Landrat gewählt.
 3
 Der Entscheid über Erlasse gemäss § 139b fällt in die Kompetenz der Präsidentin bzw. des Präsidenten. Entscheide über die Steuerbefreiung von juristischen Personen sowie über Erlasse gemäss § 183 fällt die Kommission in
 Dreierbesetzung.
@@ -3010,10 +3017,9 @@ Der Entscheid wird dem Steuerpflichtigen und der Gemeinde durch eingeschriebenen
 Der Präsident des Steuergerichts beurteilt als Einzelrichter Rekurse, deren
 umstrittener Steuerbetrag 2'000 Fr. nicht übersteigt. *
 2
-Der Präsident und zwei Richterinnen und Richter beurteilen Rekurse, deren
-umstrittener Steuerbetrag 8'000 Fr. nicht übersteigt. *
+Der Präsident und 2 Richterinnen und Richter beurteilen Rekurse, deren umstrittener Steuerbetrag 8'000 Fr. nicht übersteigt. *
 3
-Der Präsident und vier Richterinnen und Richter beurteilen Rekurse mit höherem Streitwert sowie Rekurse gegen Neuschätzungen gemäss § 121 Absatz 8. *
+Der Präsident und 4 Richterinnen und Richter beurteilen Rekurse mit höherem Streitwert sowie Rekurse gegen Neuschätzungen gemäss § 121 Absatz 8. *
 4
 Bei periodischen Steuern ist der umstrittene Steuerbetrag pro Steuerjahr für
 die Berechnung des Streitwerts gemäss den Absätzen 1 bis 3 massgebend.
@@ -3386,8 +3392,8 @@ sie die Verwaltung bei der Festsetzung der hinterzogenen Vermögensund Einkommen
 c.
 sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemühen.
 2
-Die Nachsteuer wird für die letzten drei vor dem Todesjahr abgelaufenen
-Steuerperioden nach den Vorschriften über die ordentliche Veranlagung berechnet und samt Verzugszins nachgefordert.
+Die Nachsteuer wird für die letzten 3 vor dem Todesjahr abgelaufenen Steuerperioden nach den Vorschriften über die ordentliche Veranlagung berechnet
+und samt Verzugszins nachgefordert.
 3
 Die vereinfachte Nachbesteuerung ist ausgeschlossen, wenn die Erbschaft
 amtlich oder konkursamtlich liquidiert wird.
@@ -3462,8 +3468,7 @@ zum Zweck der Veruntreuung der Quellensteuer begangen wurden. Diese Bestimmung i
 II. Allgemeine Bestimmungen
 1
 Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches vom
-21. Dezember 19371) (Artikel 1–110) und des kantonalen Einführungsgesetzes
-vom 30. Oktober 1941 2) (§§ 1–38) sind unter Vorbehalt nachstehender Vorschriften anwendbar.
+21. Dezember 19371) (Artikel 1-110) sind unter Vorbehalt nachstehender Vorschriften anwendbar. *
 2
 In besonders leichten Fällen kann der Richter die Strafe nach freiem Ermessen mildern oder von einer Bestrafung Umgang nehmen.
 3
@@ -3478,19 +3483,18 @@ Strafvollzug entzieht. *
 Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von 10 Jahren,
 seitdem der Täter die letzte strafbare Tätigkeit ausgeführt hat. Die Verjährung
 wird durch jede Strafverfolgungshandlung gegenüber dem Täter, dem Anstifter
-oder dem Gehilfen unterbrochen. Die Unterbrechung wirkt dabei gegenüber jeder der drei genannten Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als 5 Jahre
+oder dem Gehilfen unterbrochen. Die Unterbrechung wirkt dabei gegenüber jeder der 3 genannten Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als 5 Jahre
 hinausgeschoben werden. *
 § 150
 III. Verfahren
 1
-Die Steuervergehen nach § 148 werden nach der Schweizerischen Strafprozessordnung (StPO3)) verfolgt und beurteilt. *
+Die Steuervergehen nach § 148 werden nach der Schweizerischen Strafprozessordnung (StPO2)) verfolgt und beurteilt. *
 2
 Für die Verfolgung dieser Delikte sind die basellandschaftlichen Strafverfolgungsbehörden auch dann ausschliesslich zuständig, wenn der Täter wegen
 einer anderen strafbaren Handlung gleichzeitig ausserhalb des Kantons verfolgt wird.
 
 1) SR 311.0
-2) GS 18.592, SGS 241
-3) SR 312.0
+2) SR 312.0
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3507,12 +3511,13 @@ GS 25.427
 Wer als Steuerpflichtiger vorsätzlich oder fahrlässig bewirkt, dass eine Veranlagung zu Unrecht unterbleibt oder dass eine rechtskräftige Veranlagung unvollständig ist, wer als zum Steuerabzug an der Quelle Verpflichteter vorsätzlich oder fahrlässig einen Steuerabzug nicht oder nicht vollständig vornimmt,
 wer vorsätzlich oder fahrlässig eine unrechtmässige Rückerstattung oder einen
 ungerechtfertigten Erlass bewirkt, wird mit einer Busse entsprechend seinem
-Verschulden bestraft, die einen Drittel bis das Dreifache, in der Regel das Einfache der hinterzogenen Steuer beträgt; bei Selbstanzeige kann die Busse bis
-auf einen Fünftel der hinterzogenen Steuer ermässigt werden.
+Verschulden bestraft, die 1/3 bis das Dreifache, in der Regel das Einfache der
+hinterzogenen Steuer beträgt; bei Selbstanzeige kann die Busse bis auf 1/5 der
+hinterzogenen Steuer ermässigt werden.
 § 152 * 2. Versuchtes Delikt
 1
-Wer Steuern zu hinterziehen versucht, wird mit einer Busse bestraft, die zwei
-Drittel der bei vollendeter Begehung auszufällenden Busse beträgt.
+Wer Steuern zu hinterziehen versucht, wird mit einer Busse bestraft, die
+2/3 der bei vollendeter Begehung auszufällenden Busse beträgt.
 § 153 * 3. Teilnahme
 1
 Wer zu einer Steuerhinterziehung anstiftet, Hilfe leistet oder als Vertreter des
@@ -3556,7 +3561,7 @@ c.
 sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht.
 2
 Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen
-nach Absatz 1 auf ein Fünftel der hinterzogenen Steuer ermässigt.
+nach Absatz 1 auf 1/5 der hinterzogenen Steuer ermässigt.
 3
 Zeigt sich eine Person nach § 153 erstmals selbst an und sind die Voraussetzungen nach Absatz 1 Buchstaben a und b erfüllt, so wird von einer Strafverfolgung abgesehen und die Solidarhaftung entfällt.
 § 157 * V. Besondere Fälle – 1. Bei juristischen Personen
@@ -3610,7 +3615,7 @@ Mitglieder der Organe und sämtlicher aktueller und ausgeschiedener Vertreter
 abgesehen. Ihre Solidarhaftung entfällt. *
 7
 Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen
-nach Absatz 3 auf ein Fünftel der hinterzogenen Steuer ermässigt. *
+nach Absatz 3 auf 1/5 der hinterzogenen Steuer ermässigt. *
 8
 Nach Beendigung der Steuerpflicht einer juristischen Person in der Schweiz
 kann keine Selbstanzeige mehr eingereicht werden. *
@@ -8214,6 +8219,86 @@ eingefügt
 
 GS 38.209
 
+16.01.2014
+
+01.01.2015
+
+§ 68a Abs. 1
+
+geändert
+
+GS 2014.045
+
+16.01.2014
+
+01.01.2015
+
+§ 149 Abs. 1
+
+geändert
+
+GS 2014.045
+
+16.01.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.045
+
+13.02.2014
+
+01.01.2015
+
+§ 28 Abs. 1
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 28 Abs. 1, lit. g.
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 28 Abs. 1, lit. l.
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 28 Abs. 1, lit. m.
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2014.067
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 25.427
@@ -9097,6 +9182,16 @@ Titel geändert
 
 GS 36.416
 
+§ 28 Abs. 1
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
+
 § 28 Abs. 1, lit. b.
 
 18.05.2000
@@ -9126,6 +9221,16 @@ GS 33.1335
 geändert
 
 GS 33.1335
+
+§ 28 Abs. 1, lit. g.
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
 
 § 28 Abs. 1, lit. h.
 
@@ -9167,6 +9272,16 @@ eingefügt
 
 GS 33.1335
 
+§ 28 Abs. 1, lit. l.
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
+
 § 28 Abs. 1, lit. m.
 
 13.12.2000
@@ -9176,6 +9291,16 @@ GS 33.1335
 eingefügt
 
 GS 34.44
+
+§ 28 Abs. 1, lit. m.
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
 
 § 28 Abs. 1, lit. n.
 
@@ -9427,6 +9552,23 @@ geändert
 
 GS 30.787
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 25.427
+
+331
+
+99
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 31bis
 
 25.06.1986
@@ -9466,23 +9608,6 @@ GS 35.1050
 geändert
 
 GS 38.209
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 25.427
-
-331
-
-99
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 34
 
@@ -9854,6 +9979,23 @@ eingefügt
 
 GS 33.1335
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 25.427
+
+331
+
+100
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 59 Abs. 5, lit. b.
 
 25.06.2009
@@ -9893,23 +10035,6 @@ GS 33.1335
 geändert
 
 GS 36.1193
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 25.427
-
-331
-
-100
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 60 Abs. 2
 
@@ -10091,6 +10216,16 @@ geändert
 
 GS 36.565
 
+§ 68a Abs. 1
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.045
+
 § 68b
 
 28.05.1990
@@ -10271,6 +10406,23 @@ eingefügt
 
 GS 33.1335
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 25.427
+
+331
+
+101
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 68obis
 
 18.05.2000
@@ -10320,23 +10472,6 @@ GS 30.427
 eingefügt
 
 GS 30.427
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 25.427
-
-331
-
-101
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 68r Abs. 1, lit. c.
 
@@ -10698,6 +10833,23 @@ aufgehoben
 
 GS 33.702
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 25.427
+
+331
+
+102
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 94
 
 25.06.1986
@@ -10747,23 +10899,6 @@ GS 33.702
 totalrevidiert
 
 GS 33.702
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 25.427
-
-331
-
-102
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 99
 
@@ -11125,6 +11260,23 @@ geändert
 
 GS 34.205
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 25.427
+
+331
+
+103
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 126 Abs. 3
 
 22.02.2001
@@ -11174,23 +11326,6 @@ GS 34.205
 totalrevidiert
 
 GS 32.144
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 25.427
-
-331
-
-103
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 129 Abs. 1
 
@@ -11552,6 +11687,33 @@ eingefügt
 
 GS 36.1182
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 25.427
+
+331
+
+104
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 149 Abs. 1
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.045
+
 § 149 Abs. 4
 
 18.05.2000
@@ -11601,23 +11763,6 @@ GS 33.1335
 totalrevidiert
 
 GS 33.1335
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 25.427
-
-331
-
-104
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 152
 
@@ -11969,6 +12114,23 @@ aufgehoben
 
 GS 28.156
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 25.427
+
+331
+
+105
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 180
 
 23.06.1982
@@ -12028,23 +12190,6 @@ GS 34.1132
 aufgehoben
 
 GS 34.1132
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 25.427
-
-331
-
-105
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 183
 
@@ -12246,6 +12391,26 @@ eingefügt
 
 GS 38.209
 
+Anhang 1
+
+16.01.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.045
+
+Anhang 1
+
+13.02.2014
+
+01.01.2015
+
+Inhalt geändert
+
+GS 2014.067
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 25.427
@@ -12255,6 +12420,26 @@ Erlasstitel
 Gesetz über die Staats- und Gemeindesteuern
 (Steuergesetz)
 
+02.11.2006
+
+36.8
+
+01.01.2007
+
+LRV 2006-163
+
+17.11.2005
+
+35.896
+
+01.03.2006
+
+LRV 2005-199
+
+SGS-Nr.
+
+331
+
 20.10.2005
 
 35.841
@@ -12262,6 +12447,10 @@ Gesetz über die Staats- und Gemeindesteuern
 01.01.2006
 
 LRV 2004-164
+
+GS-Nr.
+
+25.427
 
 23.06.2005
 
@@ -12271,9 +12460,7 @@ LRV 2004-164
 
 LRV 2005-076
 
-SGS-Nr.
-
-331
+Erlassdatum 7. Februar 1974
 
 12.05.2005
 
@@ -12283,9 +12470,7 @@ SGS-Nr.
 
 LRV 2004-307
 
-GS-Nr.
-
-25.427
+In Kraft seit
 
 08.12.2004
 
@@ -12295,8 +12480,6 @@ GS-Nr.
 
 LRV 2004-132
 
-Erlassdatum 7. Februar 1974
-
 19.06.2003
 
 34.1300
@@ -12304,8 +12487,6 @@ Erlassdatum 7. Februar 1974
 01.01.2004
 
 LRV 2003-100
-
-In Kraft seit
 
 05.06.2003
 
@@ -12417,6 +12598,22 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+13.02.2014
+
+2014.067
+
+01.01.2015
+
+LRV 2013-198
+
+16.01.2014
+
+2014.045
+
+01.01.2015
+
+LRV 2012-227
 
 25.04.2013
 
@@ -12544,26 +12741,10 @@ Anpassung an Bundesrecht betreffend Unternehmenssteuerreform II
 
 01.08.2007
 
-LRV 2005-052
-
-02.11.2006
-
-36.8
-
-01.01.2007
-
-LRV 2006-163
-
-17.11.2005
-
-35.896
-
-01.03.2006
-
-LRV 2005-199
-
 LRV 2007-282
 
 LRV 2005-300
+
+LRV 2005-052
 
 LRV 1995-136
