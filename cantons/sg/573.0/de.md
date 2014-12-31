@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "573.0"
 title: "Standortförderungsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/573.0/versions/256/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/573.0/versions/1850/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16703"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standortförderungsgesetz
 
-vom 30.05.2006 (Stand 16.11.2010)
+vom 30.05.2006 (Stand 01.01.2015)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -111,11 +111,11 @@ als Gesetz:[^3]
 
 ## (2.3.) 3. Verfahren
 
-###### Art. 10 Bedingungen und Befristung
+###### Art. 10 Bedingungen und Auflagen\*
 
 <sup>1</sup> Die Leistungen des Kantons können mit Bedingungen und Auflagen verbunden oder mit einer Vereinbarung verknüpft werden. Namentlich können sie von Eigenleistungen und von Leistungen Dritter abhängig gemacht werden.
 
-<sup>2</sup> Finanzhilfen werden befristet.
+<sup>2</sup> Finanzhilfen werden in der Regel befristet.\*
 
 ###### Art. 11 Auskunftspflicht
 
@@ -163,14 +163,6 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
 
-Die Regierung des Kantons St.Gallen
-
-erklärt:[^7]
-
-Das Standortförderungsgesetz wurde am 30. Mai 2006 rechtsgültig, nachdem innerhalb der Referendumsfrist vom 19. April bis 29. Mai 2006 kein Begehren um Anordnung einer Volksabstimmung gestellt worden ist.[^8]
-
-Der Erlass wird ab 1. Januar 2007 angewendet.
-
 nGS 41–77
 
 # \* Änderungstabelle - Nach Bestimmung
@@ -180,6 +172,8 @@ nGS 41–77
 | Erlass | Grunderlass | 41–77 | 30.05.2006 | 01.01.2007 |
 | Art. 7 | geändert | 46-23 | 16.11.2010 | *keine Angabe* |
 | Art. 9 | aufgehoben | 46-23 | 16.11.2010 | *keine Angabe* |
+| Art. 10 | Artikeltitel geändert | 2015-038 | 27.01.2015 | 01.01.2015 |
+| Art. 10, Abs. 2 | geändert | 2015-038 | 27.01.2015 | 01.01.2015 |
 | Art. 14 | geändert | 46-23 | 16.11.2010 | *keine Angabe* |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -190,6 +184,8 @@ nGS 41–77
 | 16.11.2010 | *keine Angabe* | Art. 7 | geändert | 46-23 |
 | 16.11.2010 | *keine Angabe* | Art. 9 | aufgehoben | 46-23 |
 | 16.11.2010 | *keine Angabe* | Art. 14 | geändert | 46-23 |
+| 27.01.2015 | 01.01.2015 | Art. 10 | Artikeltitel geändert | 2015-038 |
+| 27.01.2015 | 01.01.2015 | Art. 10, Abs. 2 | geändert | 2015-038 |
 
 [^1]: ABl 2005, 2335 ff.
 [^2]: sGS 111.1.
@@ -197,5 +193,3 @@ nGS 41–77
 [^4]: sGS 140.1.
 [^5]: Art. 16 Abs. 2 des BG über Regionalpolitik vom 6. Oktober 2006, SR 901.0.
 [^6]: nGS 14–69 (sGS 573.1).
-[^7]: Siehe ABl 2006, 1551 f.
-[^8]: Referendumsvorlage siehe ABl 2006, 1083 ff.
