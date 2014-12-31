@@ -1,81 +1,46 @@
 ---
 jurisdiction: "NW"
 number: "611.11_Anhang"
-title: "Vollziehungsverordnung zum Gesetz über die Raumplanung und das öffentliche Baurecht (Anhang)"
+title: "Vollzugsverordnung zum Planungs- und Baugesetz (Anhang)"
 lang: "de"
-version: "1996-10-01"
-source: "https://www.lexfind.ch/tolv/65345/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/65351/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12649"
 format: "pdf"
 ---
 
-611.11_Anhang
-Anhang 1
-Gebäudelänge/Messweise
-§ 28 Bauverordnung
-Grafik
-Anhang 2
-Lukarnen, Gauben, Dacheinschnitte
-Art. 36 Abs. 2 Baugesetz
-§ 30 Bauverordnung
-Grafik
-Anhang 3
-Grenzabstand
-Art. 145 Baugesetz
-§ 59 Bauverordnung
-Grafik
-Anhang 4
-Grenzabstand: Mehrlängenzuschlag
-Art. 145 Baugesetz
-§ 59 Bauverordnung
-Grafik
-Anhang 5
-Grenzabstand: Mehrlängenzuschlag
-Art. 145 Abs. 3 Baugesetz
-§ 59 Bauverordnung
-Grafik
-Anhang 6
-Grenzabstand
-Art. 145 Abs. 3 Baugesetz
-Grafik
-Anhang 7
-Grenzabstand / Mehrlängenzuschlag
-Art. 145 Abs. 3 Baugesetz
-Grafik
-Anhang 8
-Grenzabstand und über die Fassade vorspringende Gebäudeteile
-Art. 144 Baugesetz
-§ 60 Bauverordnung
-Grafik
+Planungs- und Bauverordnung, PBV
 
-Anhang 9
-Gebäudehöhe / Fassadenhöhe / Messweise
-Art. 145 Abs. 2 Baugesetz
-§ 29 Bauverordnung
-Grafik
-Anhang 10
-Fassadenhöhe
-Art. 145 Abs. 2 Baugesetz
-Grafik
-Anhang 11
-Fassadenhöhe bei Gebäuden mit Pultdach
-Grafik
-Anhang 12
-Grafik
-Anhang 13
-Gebäudehöhe / Fassadenhöhe bei Gebäuden mit Flachdach
-§ 29 Bauverordnung
-Grafik
-Anhang 14
-Terrainveränderung in Grenznähe
-Art. 148 Abs. 2 Baugesetz
-Grafik
-Anhang 15
-Vollgeschoss
-Art. 162 Abs. 2 Baugesetz
-Grafik
-Anhang 16
-Geschossigkeit
-Art. 162 Abs. 1 Baugesetz
-§ 61 Bauverordnung
-Grafik
+Anhang 611.11
+
+ANHANG
+1.
+
+Dachvorsprung (Art. 102 Abs. 2 Ziff. 3 PBG)
+
+2.
+
+Abgrabungen (Art. 102 Abs. 3 Ziff. 1 PBG)
+
+Stand: 1. Januar 2015
+
+Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
+gemeindeweise in Kraft (vgl. NG 611.111).
+23
+
+611.11 Anhang
+
+Planungs- und Bauverordnung, PBV
+
+3.
+
+Einfahrt (Art. 102 Abs. 3 Ziff. 2 PBG)
+
+4.
+
+Giebeldach (Art. 103 PBG; § 32 PBV)
+
+24
+
+Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
+gemeindeweise in Kraft (vgl. NG 611.111).
