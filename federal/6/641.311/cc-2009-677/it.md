@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/677"
 title: "Ordinanza del 14 ottobre 2009 sull'imposizione del tabacco (OImT)"
 short: "OImT"
 lang: "it"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20120401-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’imposizione del tabacco
 641.311
 
 (OImT)
-del 14 ottobre 2009 (Stato 1° aprile 2012)
+del 14 ottobre 2009 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 21 marzo 19691 sull’imposizione del tabacco (LImT),
@@ -224,8 +224,8 @@ Obbligo di dichiarazione
 
 1 I fabbricanti di tabacchi manufatti e i gestori di depositi fiscali autorizzati (gestori)
 
-devono dichiarare alla Direzione generale delle dogane, entro il giorno 10 del mese,
-i tabacchi manufatti che nel corso del mese precedente sono stati:5
+devono dichiarare alla Direzione generale delle dogane, entro il giorno 8 del mese, i
+tabacchi manufatti che nel corso del mese precedente sono stati:5
 a.
 
 preparati per essere pronti al consumo;
@@ -284,8 +284,8 @@ d’ordine assegnato dalla Direzione generale delle dogane.
 
 4
 
-Nuovo testo giusta il n. I dell’O del 21 mar. 2012, in vigore dal 1° apr. 2012
-(RU 2012 1477).
+Nuovo testo giusta il n. I dell’O del 20 ago. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2779).
 Nuovo testo giusta il n. I dell’O del 21 mar. 2012, in vigore dal 1° apr. 2012
 (RU 2012 1477).
 
@@ -671,19 +671,30 @@ essere previamente notificato per scritto alla Direzione generale delle dogane.
 2 La Direzione generale delle dogane può inoltre imporre l’obbligo di notifica anche
 
 al depositario.
-Art. 29
+Art. 299
 
 Depositi doganali aperti
 (art. 16 cpv. 4 LImT)
 
-Per lavorare e gestire tabacchi manufatti in un deposito doganale aperto è necessario
-disporre di un’autorizzazione per depositi fiscali autorizzati.
+1 La lavorazione e la gestione di tabacchi manufatti in un deposito doganale aperto
+devono essere previamente notificate per scritto alla Direzione generale delle
+dogane.
+2 Il depositario o il depositante deve tenere un inventario dei tabacchi manufatti che
+
+si trovano in un deposito doganale aperto. Questo inventario si fonda sull’articolo 184 dell’ordinanza del 1° novembre 200610 sulle dogane. In singoli casi
+l’Amministrazione delle dogane può esigere il rilevamento di ulteriori indicazioni,
+se necessario per il controllo della merce immagazzinata..
 Art. 30
 
 Trattamenti non ammessi di tabacchi manufatti
 (art. 16 cpv. 4 LImT)
 
 1 Non sono ammessi i trattamenti di tabacchi manufatti che:
+
+9
+10
+
+10
 
 a.
 
@@ -693,6 +704,14 @@ b.
 
 possono comportare una riduzione dei tributi o l’elusione di disposti federali
 di natura non doganale.
+
+Nuovo testo giusta il n. I dell’O del 20 ago. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2779).
+RS 631.01
+
+Imposizione del tabacco. O
+
+641.311
 
 2 La Direzione generale delle dogane può vietare il trattamento di tabacchi manufatti
 
@@ -705,14 +724,7 @@ Indicazione del prezzo sugli imballaggi per la vendita al minuto
 Le indicazioni necessarie ai sensi dell’articolo 16 capoverso 1 LImT devono essere
 apposte, a caratteri ben leggibili e indelebili, direttamente sugli imballaggi per la
 vendita al minuto.
-
-10
-
-Imposizione del tabacco. O
-
 Art. 32
-
-641.311
 
 Tabacchi manufatti non conformi alle prescrizioni
 (art. 16 cpv. 4 LImT)
@@ -757,7 +769,13 @@ rale delle dogane.
 4 La Direzione generale delle dogane può trasmettere ai Cantoni competenti un
 
 riepilogo dei dati per verifica.
+
+11
+
+641.311
 Art. 35
+
+Imposte
 
 Misure di controllo
 (art. 28 cpv. 1 LImT)
@@ -779,12 +797,8 @@ c.
 
 il risultato della fermentazione e l’attribuzione del tabacco fermentato ai
 fabbricanti;
-11
 
-641.311
 d.
-
-Imposte
 
 il conto economico e il bilancio del fondo di finanziamento.
 
@@ -823,6 +837,12 @@ piti loro assegnati, alla vigilanza della Direzione generale delle dogane.
 
 dalla Direzione generale delle dogane e dall’Ufficio federale dell’agricoltura.
 
+12
+
+Imposizione del tabacco. O
+
+641.311
+
 Sezione 7: Fondo di prevenzione del tabagismo
 Art. 38
 (art. 28 cpv. 2 lett. c LImT)
@@ -834,12 +854,6 @@ chilogrammo di tabacco trinciato fine al fondo di prevenzione del tabagismo.
 
 dichiarazione d’importazione, è versata secondo le disposizioni valide per l’imposta
 sul tabacco.
-
-12
-
-Imposizione del tabacco. O
-
-641.311
 
 Sezione 8: Statistiche, emolumenti e interesse di mora
 Art. 39
@@ -856,7 +870,7 @@ Art. 40
 
 Emolumenti
 
-La riscossione degli emolumenti si fonda sull’ordinanza del 4 aprile 20079 sugli
+La riscossione degli emolumenti si fonda sull’ordinanza del 4 aprile 200711 sugli
 emolumenti dell’Amministrazione federale delle dogane.
 Art. 41
 
@@ -864,6 +878,7 @@ Eccezioni all’obbligo di pagamento dell’interesse di mora
 (art. 20 cpv. 3 LImT)
 
 1 Il Dipartimento federale delle finanze fissa l’importo fino al quale non è riscosso
+
 alcun interesse di mora.
 2 Su
 
@@ -877,33 +892,28 @@ Art. 42
 Per le proprie spese l’Amministrazione delle dogane riceve un’indennità pari al
 2,5 per cento delle entrate totali (ricavi lordi).
 
+11
+
+RS 631.035
+
+13
+
+641.311
+
+Imposte
+
 Sezione 10: Disposizioni finali
 Art. 43
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 15 dicembre 196910 sull’imposizione del tabacco è abrogata.
+L’ordinanza del 15 dicembre 196912 sull’imposizione del tabacco è abrogata.
 Art. 44
 
 Modifica del diritto vigente
 
-...11
-
-9
-10
-11
-
-RS 631.035
-[RU 1969 1286, 1974 1021 art. 4 cpv. 1, 1987 2321, 1993 331 n. I 5, 1996 590, 1997 376,
-2003 2465, 2007 1469 all. 4 n. 25, 2008 3159].
-Le mod. possono essere consultate alla RU 2009 5577.
-
-13
-
-641.311
+...13
 Art. 45
-
-Imposte
 
 Disposizioni transitorie
 (art. 11 cpv. 3 LImT)
@@ -921,4 +931,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
+12
+13
+
 14
+
+[RU 1969 1286, 1974 1021 art. 4 cpv. 1, 1987 2321, 1993 331 n. I 5, 1996 590, 1997 376,
+2003 2465, 2007 1469 all. 4 n. 25, 2008 3159].
+Le mod. possono essere consultate alla RU 2009 5577.

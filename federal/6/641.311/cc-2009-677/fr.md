@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/677"
 title: "Ordonnance du 14 octobre 2009 sur l'imposition du tabac (OITab)"
 short: "OITab"
 lang: "fr"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20120401-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,18 @@ sur l’imposition du tabac
 641.311
 
 (OITab)
-du 14 octobre 2009 (Etat le 1er avril 2012)
+du 14 octobre 2009 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 21 mars 1969 sur l’imposition du tabac (LTab)1,
 arrête:
 
 Section 1
-Art. 1
 
 Définitions
+
+Art. 1
+
 Matières brutes
 (art. 13, al. 5, LTab)
 
@@ -66,9 +68,10 @@ RO 2009 5577
 RS 641.31
 2
 RS 632.10 annexe. Selon l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications
-officielles (RS 170.512), le tarif général et ses modifications ne sont pas publiés dans le
-RO. Le texte peut être consulté sur Internet à l’adresse www.ezv.admin.ch. Les modifications sont également reprises dans le tarif douanier, qui peut être consulté sur Internet à
-l’adresse www.tares.ch.
+officielles (RS 170.512), le tarif général et ses mod. ne sont pas publiés au RO. Le texte
+peut être consulté sur Internet à l’adresse www.ezv.admin.ch. Les mod. sont également
+reprises dans le tarif douanier, qui peut être consulté sur Internet à l’adresse
+www.tares.ch.
 3
 Nouvelle teneur selon le ch. 12 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des
 douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
@@ -145,7 +148,7 @@ b.
 
 les produits de désaccoutumance au tabac enregistrés auprès de Swissmedic.4
 
-Introduit par le ch. I de lֹ’O du 21 mars 2012, en vigueur depuis le 1er avril 2012
+Introduit par le ch. I de lֹ’O du 21 mars 2012, en vigueur depuis le 1er avr. 2012
 (RO 2012 1477)
 
 Imposition du tabac. O
@@ -165,9 +168,11 @@ facturés de genres différents ou de diverses catégories de prix ou marques co
 présentation, diffèrent des emballages usuels dans le commerce.
 
 Section 2
-Art. 5
 
 Perception de l’impôt
+
+Art. 5
+
 Déclaration de tabacs manufacturés
 (art. 17 LTab)
 
@@ -225,13 +230,13 @@ Obligation de déclarer
 
 1 Les fabricants de tabacs manufacturés et les exploitants d’entrepôts fiscaux agréés
 
-(exploitants) doivent déclarer à la Direction générale des douanes, pour le 10 du
-mois, les tabacs manufacturés qui, durant le mois précédent:5
+(exploitants) doivent déclarer à la Direction générale des douanes, pour le 8 du mois,
+les tabacs manufacturés qui, durant le mois précédent:5
 a.
 
 ont été emballés définitivement en vue de la remise au consommateur;
 
-b. 6 ont été mis à la consommation à partir d’un entrepôt fiscal agréé, ou
+b.6 ont été mis à la consommation à partir d’un entrepôt fiscal agréé, ou
 c.
 
 ont été utilisés dans un entrepôt fiscal agréé.
@@ -286,26 +291,29 @@ d’ordre attribué par la Direction générale des douanes.
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du 21 mars 2012, en vigueur depuis le 1er avril 2012
-(RO 2012 1477).
-Nouvelle teneur selon le ch. I de l’O du 21 mars 2012, en vigueur depuis le 1er avril 2012
+Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 2779).
+Nouvelle teneur selon le ch. I de l’O du 21 mars 2012, en vigueur depuis le 1er avr. 2012
 (RO 2012 1477).
 
 Imposition du tabac. O
 
 Section 3
+
+Remboursement et remise de l’impôt
+
 Art. 11
+
+Demande de remboursement
 
 641.311
 
-Remboursement et remise de l’impôt
-Demande de remboursement
 (art. 24, al. 2, LTab)
+1 La
 
-1 La personne assujettie doit demander le remboursement de l’impôt fondé sur
+personne assujettie doit demander le remboursement de l’impôt fondé sur
 l’art. 24, al. 1, LTab à la Direction générale des douanes, sur formulaire officiel,
 dans les délais suivants:
-
 a.7 tabacs manufacturés exportés vers le territoire douanier étranger ou acheminés dans une boutique hors taxes indigène au sens de l’art. 17, al. 1bis, de la
 loi du 18 mars 2005 sur les douanes8 sous surveillance douanière et via les
 bureaux de douane désignés par l’administration des douanes: une année à
@@ -351,7 +359,7 @@ présentée dans un délai d’un an à compter de l’établissement de la déc
 7
 8
 
-Nouvelle teneur selon le ch. I de l’O du 20 avril 2011, en vigueur depuis le 1er juin 2011
+Nouvelle teneur selon le ch. I de l’O du 20 avr. 2011, en vigueur depuis le 1er juin 2011
 (RO 2011 1751).
 RS 631.0
 
@@ -681,13 +689,36 @@ douane doit l’annoncer préalablement par écrit à la Direction générale de
 2 La Direction générale des douanes peut en plus imposer cette obligation d’annon-
 
 cer à l’entreposeur.
-Art. 29
+Art. 299
 
 Entrepôts douaniers ouverts
 (art. 16, al. 4, LTab)
 
-Quiconque souhaite traiter ou gérer des tabacs manufacturés dans un entrepôt douanier ouvert doit posséder l’autorisation d’exploiter un entrepôt fiscal agréé.
+1 Quiconque souhaite traiter ou gérer des tabacs manufacturés dans un entrepôt
+
+douanier ouvert doit l’annoncer préalablement par écrit à la Direction générale des
+douanes.
+2 L’entreposeur ou l’entrepositaire doit tenir un inventaire des tabacs manufacturés
+
+placés dans un entrepôt douanier ouvert. Cet inventaire est régi par l’art. 184 de
+l’ordonnance du 1er novembre 2006 sur les douanes10. Dans le cas particulier,
+l’administration des douanes peut exiger que des indications supplémentaires y
+soient enregistrées si cela est nécessaire au contrôle des marchandises entreposées.
+
+9
+10
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 2779).
+RS 631.01
+
+Imposition du tabac. O
+
 Art. 30
+
+641.311
 
 Traitements non admis pour les tabacs manufacturés
 (art. 16, al. 4, LTab)
@@ -706,13 +737,7 @@ lorsqu’il peut conduire à une diminution des redevances ou à un contournemen
 
 turés si cette opération est susceptible de mettre en péril le bon déroulement du
 placement sous régime douanier en Suisse ou à l’étranger.
-10
-
-Imposition du tabac. O
-
 Art. 31
-
-641.311
 
 Indication du prix sur les emballages de détail
 (art. 16, al. 4, LTab)
@@ -729,9 +754,11 @@ Il est interdit d’importer et de mettre dans le commerce des tabacs manufactur
 conformes aux dispositions de la LTab et de la présente ordonnance.
 
 Section 6
-Art. 33
 
 Tabac indigène
+
+Art. 33
+
 Taxation par les commissions régionales
 (art. 28, al. 1, LTab)
 
@@ -757,6 +784,13 @@ Bulletins de réception
 (art. 28, al. 1, LTab)
 
 1 Les commissions établissent pour chaque lot de tabac taxé un bulletin de réception.
+
+11
+
+641.311
+
+Impôts
+
 2 Le bulletin contient le nom du planteur, la variété, le prix et le poids net du tabac.
 3 Il est signé par le président et, sur demande, remis à la Direction générale des
 
@@ -772,12 +806,6 @@ Mesures de contrôle
 
 1 A l’issue de l’année de récolte, la SOTA envoie à la Direction générale des douanes un rapport annuel relatif au fonds de financement. Le rapport annuel doit
 notamment contenir les indications suivantes:
-
-11
-
-641.311
-
-Impôts
 
 a.
 
@@ -830,7 +858,13 @@ est fait appel sont placés sous la surveillance de la Direction générale des 
 
 Direction générale des douanes et par l’Office fédéral de l’agriculture.
 
+12
+
+Imposition du tabac. O
+
 Section 7
+
+641.311
 
 Fonds de prévention du tabagisme
 
@@ -844,9 +878,6 @@ par kilogramme de tabac à coupe fine dans le fonds de prévention du tabagisme.
 
 ou dans la déclaration en douane d’importation, et elle est due conformément aux
 prescriptions applicables à l’impôt sur le tabac.
-12
-
-Imposition du tabac. O
 
 Section 8
 
@@ -855,8 +886,6 @@ Statistiques, émoluments et intérêt moratoire
 Art. 39
 
 Statistiques
-
-641.311
 
 1 L’administration des douanes peut utiliser les données relatives aux tabacs manu-
 
@@ -869,7 +898,7 @@ Art. 40
 Emoluments
 
 La perception d’émoluments est régie par l’ordonnance du 4 avril 2007 sur les
-émoluments de l’Administration fédérale des douanes9.
+émoluments de l’Administration fédérale des douanes11.
 Art. 41
 
 Exceptions à la perception de l’intérêt moratoire
@@ -894,6 +923,16 @@ Art. 42
 Pour son travail, l’administration des douanes est indemnisée à raison de 2,5 % des
 recettes globales (rendement brut).
 
+11
+
+RS 631.035
+
+13
+
+641.311
+
+Impôts
+
 Section 10
 
 Dispositions finales
@@ -902,26 +941,14 @@ Art. 43
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 15 décembre 1969 sur l’imposition du tabac10 est abrogée.
+L’ordonnance du 15 décembre 1969 sur l’imposition du tabac12 est abrogée.
 Art. 44
 
 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…11
-9
-10
-
-RS 631.035
-[RO 1969 1286, 1974 1021 art. 4 al. 1, 1987 2321, 1993 331 ch. I 5, 1996 590, 1997 376,
-2003 2465, 2007 1469 annexe 4 ch. 25, 2008 3159]
-
-13
-
-641.311
+…13
 Art. 45
-
-Impôts
 
 Dispositions transitoires
 (art. 11, al. 3, LTab)
@@ -939,8 +966,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
-11
+12
+13
 
 14
 
-Les modifications peuvent être consultées au RO 2009 5577.
+[RO 1969 1286, 1974 1021 art. 4 al. 1, 1987 2321, 1993 331 ch. I 5, 1996 590, 1997 376,
+2003 2465, 2007 1469 annexe 4 ch. 25, 2008 3159]
+Les mod. peuvent être consultées au RO 2009 5577.
