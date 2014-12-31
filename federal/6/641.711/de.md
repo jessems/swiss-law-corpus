@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2014-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20141209/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20141209-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 641.711
 
 (CO2-Verordnung)
-vom 30. November 2012 (Stand am 9. Dezember 2014)
+vom 30. November 2012 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf das CO2-Gesetz vom 23. Dezember 20111 (CO2-Gesetz),
@@ -2181,7 +2181,7 @@ Art. 67
 
 Steuern
 
-Voraussetzungen
+Emissionsziel
 
 1 Das Emissionsziel umfasst die Gesamtmenge der Treibhausgase, die das Unter-
 
@@ -3780,12 +3780,12 @@ Treibhausgasinventar
 Artikel 3 des CO2-Gesetzes erreicht wurde. Dabei werden die CO2-Emissionen von
 fossil-thermischen Kraftwerken und die im Rahmen der Kompensationsverträge bis
 im Jahr 2020 geleisteten Emissionsverminderungen nicht berücksichtigt.
-Art. 132
+Art. 132111
 
 Aufwandsentschädigung
 
-Die Entschädigung für den Vollzugsaufwand beträgt 1,7 Prozent der Einnahmen aus
-der CO2-Abgabe (Einnahmen).111 Das UVEK reduziert den Prozentsatz bei einer
+Die Entschädigung für den Vollzugsaufwand beträgt 1,9 Prozent der Einnahmen aus
+der CO2-Abgabe (Einnahmen). Das UVEK reduziert den Prozentsatz bei einer
 Erhöhung der Einnahmen im Einvernehmen mit dem Eidgenössischen Finanzdepartement angemessen.
 Art. 133
 
@@ -3823,8 +3823,8 @@ a.
 das ASTRA dem BFE die Daten, die für die Berechnung und das Inkasso
 der Sanktion für Grossimporteure (Art. 31) erforderlich sind;
 
-Fassung gemäss Ziff. I der V des UVEK vom 7. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3841).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3293).
 
 53
 
