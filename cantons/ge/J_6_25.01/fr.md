@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 25.01"
 title: "Règlement sur l'accueil et le placement d'enfants hors du foyer familial"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/179121/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/179122/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31768"
 format: "pdf"
 ---
@@ -32,11 +32,11 @@ du 28 juillet 1971, et celles de la direction générale de l’enseignement pri
 Chapitre II Information sur l'identité des parents biologiques
 Art. 2 Compétence générale
 En sa qualité d'office approprié chargé de conseiller l'enfant, l’office traite les demandes fondées sur l'article 268c du code civil suisse.
-Art. 3 Collaboration avec le service de l'état civil (4)
-1 L’office traite dans leur intégralité, si nécessaire en collaboration avec le service de l'état civil (4), les demandes émanant de personnes âgées de moins de 18 ans.
-2 L’office transfère les demandes émanant de personnes de plus de 18 ans au service de l'état civil (4) qui les traite alors dans leur intégralité.
-3 L’office ou le service de l'état civil (4) peuvent faire appel à des instances extérieures pour obtenir des renseignements utiles, voire proposer un accompagnement social.
-4 L'instance contactée rend un rapport final à l'office ou au service de l'état civil (4).
+Art. 3 Collaboration avec le service état civil et légalisations (5)
+1 L’office traite dans leur intégralité, si nécessaire en collaboration avec le service état civil et légalisations (5), les demandes émanant de personnes âgées de moins de 18 ans.
+2 L’office transfère les demandes émanant de personnes de plus de 18 ans au service état civil et légalisations (5) qui les traite alors dans leur intégralité.
+3 L’office ou le service état civil et légalisations (5) peuvent faire appel à des instances extérieures pour obtenir des renseignements utiles, voire proposer un accompagnement social.
+4 L'instance contactée rend un rapport final à l'office ou au service état civil et légalisations (5).
 
 Chapitre III Emoluments
 Art. 4 Prestations soumises à émolument
@@ -89,9 +89,14 @@ Entrée en vigueur
 01.05.2013
 15.05.2014
 
+17.12.2014
+
+01.01.2015
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 2. n.t. : 7/2
 3. n.t. : Remplacement de « office de la jeunesse » par « office de l'enfance et de la jeunesse » : 1/1
 4. n.t. : rectification selon 7C/1, B 2 05
 (3 (note), 3/1, 3/2, 3/3, 3/4)
+5. n.t. : Remplacement de « service de l’état civil » par « service état civil et légalisations » : 3 (note), 3/1, 3/2, 3/3, 3/4
