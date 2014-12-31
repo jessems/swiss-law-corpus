@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.31.1"
 title: "RÈGLEMENT d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/123280/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/123300/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22180"
 format: "pdf"
 ---
 
-Adopté le 09.12.2002, entrée en vigueur le 01.01.2003 - Etat au 01.04.2010 (en vigueur)
+Adopté le 09.12.2002, entrée en vigueur le 01.01.2003 - Etat au 01.01.2015 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud
@@ -613,30 +613,20 @@ SECTION VI
 PROTECTION SOCIALE
 
 Art. 57
-Allocations pour enfants (Lpers, art. 32) 4, 5
+Allocations pour enfants (Lpers, art. 32) 4, 5, 8
 1
 Les collaborateurs reçoivent les allocations pour enfants conformément aux dispositions de la législation vaudoise sur les
 allocations familiales A.
 2
-Le montant des allocations est fixé comme suit :
-a. allocation mensuelle : 200 francs ;
-b. allocation de formation professionnelle : 250 francs ;
-c. allocation de naissance : 1'600 francs ;
-d. allocation pour famille nombreuse : 170 francs.
+Le Conseil d'Etat fixe par voie de directive le montant des allocations. Sont réservées les dispositions du droit fédéral
+relatives au calcul des allocations différentielles.
 3
-En cas de réduction du salaire pour cause de maladie, de service militaire, de protection civile ou de service civil, les
-allocations continuent à être versées en entier.
-
-Engagement, statut, rapports de service personnel de l'État
-
+…
 Art. 58
-
-172.31.1
+1
 
 Paiement du salaire en cas d'incapacité de travail
 a) Durée (Lpers, art. 33 al. 1)
-
-1
 
 En cas d'absence pour cause de maladie ou d'accident constaté par certificat médical, le salaire est payé, sous réserve de
 l'alinéa 3,
@@ -647,7 +637,13 @@ c. pour les collaborateurs engagés par un contrat de durée déterminée et les
 – la 1ère année pendant un mois;
 – la 2e année pendant deux mois;
 – dès la 3e année pendant quatre mois.
+
+Engagement, statut, rapports de service personnel de l'État
+
+172.31.1
+
 2
+
 Dans tous les cas, le droit au salaire cesse dès la date à laquelle le collaborateur est reconnu définitivement invalide
 conformément aux dispositions de la loi sur la Caisse de pensions.
 3
@@ -713,22 +709,17 @@ vacances.
 Lorsque les vacances ont subi une réduction par suite de service militaire prolongé, il n'est pas procédé à une réduction de
 salaire pour le nombre de jours correspondant à cette diminution.
 Art. 62
-1
 
 c) Caisse de compensation
+
+1
 
 Les prestations de caisses de compensation allouées aux collaborateurs en raison de son activité au service de
 l'administration sont acquises à l'Etat jusqu'à concurrence du salaire versé.
 2
 Le collaborateur est tenu de prendre toutes dispositions pour que sa carte de compensation parvienne à son service
 employeur qui est chargé de la faire suivre immédiatemet au SPEV.
-
-172.31.1
-
-R. d'applic. LPers-VD
-
 3
-
 L'Etat rembourse au collaborateur exempté obligatoirement du service en vertu de la législation fédérale, la part de la taxe
 militaire afférente à son salaire.
 Art. 63
@@ -739,6 +730,10 @@ vacances, congé, etc.) qui peut être contrôlé par le SPEV.
 2
 Les services, le Tribunal cantonal et le Tribunal administratif communiquent sans délai au SPEV les absences entraînant
 une réduction du salaire.
+
+172.31.1
+
+R. d'applic. LPers-VD
 
 SECTION VII
 
@@ -821,10 +816,6 @@ Directive
 1
 Une directive du Conseil d'Etat règle les modalités et les conditions d'octroi du congé de maternité.
 
-Engagement, statut, rapports de service personnel de l'État
-
-172.31.1
-
 Sous-section II
 congé d'allaitement
 Art. 73
@@ -832,6 +823,11 @@ Principe (Lpers, art. 35 litt. b)
 1
 Au plus tard à la fin du deuxième mois du congé de maternité, la collaboratrice informe, par écrit, le service de son
 intention de solliciter un congé d'allaitement, dans le but de nourrir son enfant principalement par ce moyen.
+
+Engagement, statut, rapports de service personnel de l'État
+
+172.31.1
+
 Art. 74
 Procédure
 1
@@ -1686,7 +1682,7 @@ Le Département des financesAest chargé de l'exécution du présent règlement 
 l'exception des articles 39, alinéa 1 et 52, alinéa 1, dont l'entrée en vigueur sera fixée par le Conseil d'Etat ultérieurement.
 
 en vigueur
-Etat au 01.04.2010
+Etat au 01.01.2015
 
 Tableau des modifications ( RLPers-VD )
 
@@ -2025,7 +2021,6 @@ Alinéa(s)
 
 54
 54
-55
 
 En vigueur le
 
@@ -2042,6 +2037,41 @@ historique
 
 t
 
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+55
+
+172.31.1-08
+
+modif. en
+bloc le 17.12.2014
+
+(RA/FAO 23.12.2014)
+
+ev le 01.01.2015
+
+(RA/FAO 23.12.2014)
+Actes liés
+
+Art.
+57
+
+Alinéa(s)
+2
+
+57
+
+3
+
+En vigueur le
+
+Etat
 Modification
 
 historique
