@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.453"
 title: "Verordnung über das Naturschutzgebiet «Ramstein-Aleten», Bretzwil und Lauwil"
 lang: "de"
-version: "2002-01-30"
-source: "https://www.lexfind.ch/tolv/17300/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/248709/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3985"
 format: "pdf"
 ---
@@ -16,21 +16,22 @@ format: "pdf"
 Verordnung
 über das Naturschutzgebiet «Ramstein-Aleten», Bretzwil
 und Lauwil
-Vom 15. Januar 2002 (Stand 30. Januar 2002)
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
+Vom 15. Januar 2002 (Stand 1. Januar 2015)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz, *
 beschliesst:
 § 1
 Schutzgebiet
 1
-Das Gebiet «Ramstein-Aleten», Gemeinden Bretzwil und Lauwil, bestehend
-aus Parzelle Nr. 1672 und Teilflächen der Parzellen Nr. 1404, 1595 und 1657,
-alle Gemeinde Bretzwil, sowie einer Teilfläche der Parzelle Nr. 375, Gemeinde
-Lauwil, wird als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+Das Naturschutzgebiet «Ramstein-Aleten», Gemeinden Bretzwil und Lauwil,
+durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus den Parzellen Nr. 1595 und 1672 und Teilflächen der Parzellen Nr. 1404, 1657, 1659 und 1669, alle im Grundbuch Bretzwil, sowie einer
+Teilfläche der Parzelle Nr. 375, im Grundbuch Lauwil. *
 2
-Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, welcher bei der kantonalen Naturschutzfachstelle eingesehen werden kann.
+Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher
+auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann.
+Die Gesamtfläche des Naturschutzgebiets beträgt 40,12 ha. *
 3
-Die Gesamtfläche des Naturschutzgebietes beträgt 38,14 ha.
+…*
 § 2
 Schutzziele
 1
@@ -48,13 +49,7 @@ Förderung von extensiv bewirtschafteten, strukturreichen und stufig aufgebauten
 e.
 Förderung und Erhaltung der artenreichen Magerwiesen und -weiden mit
 ihren spezifischen Lebensgemeinschaften sowie der stellenweise vorkommenden Bodenvernässungen;
-f.
-Förderung und Erhaltung ungestörter Felsstandorte mit ihren charakteristischen Lebensgemeinschaften;
-g.
-Förderung von naturnahen, stufig aufgebauten Waldrändern;
-h.
-Erhaltung und Förderung der naturnahen Fliessgewässer;
-1) GS 31.59, SGS 790
+1) SGS 790, GS 31.59
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -64,12 +59,18 @@ GS 34.0420
 
 790.453
 
-i.
+f.
 
+Förderung und Erhaltung ungestörter Felsstandorte mit ihren charakteristischen Lebensgemeinschaften;
+Förderung von naturnahen, stufig aufgebauten Waldrändern;
+Erhaltung und Förderung der naturnahen Fliessgewässer;
 Erhaltung und Förderung der Feldgehölze, Hecken, Einzelbäume und Büsche;
 Erhaltung und Förderung der seltenen und der geschützten Tier- und
 Pflanzenarten.
 
+g.
+h.
+i.
 j.
 
 § 3
@@ -115,7 +116,6 @@ Kantonsarchäologie bleiben in Absprache mit der kantonalen Naturschutzfachstell
 4
 Die Rechte der privaten Grundeigentümer bezüglich Eigengebrauch bleiben
 gewährleistet.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0420
@@ -127,14 +127,13 @@ GS 34.0420
 § 4
 Bewilligungen
 1
-Veranstaltungen unterliegen einer generellen Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit dadurch
-keine Beeinträchtigung des Naturschutzgebietes entsteht. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
+Veranstaltungen unterliegen einer generellen Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit dadurch keine Beeinträchtigung des Naturschutzgebietes entsteht. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
 § 5
 Aufsicht, Pflege und Unterhalt
 1
 Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem
 Forstamt beider Basel und den Grundeigentümern für die Betreuung des Naturschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes vom 20.November
-19911) über den Natur- und Landschaftsschutz.
+19912) über den Natur- und Landschaftsschutz.
 2
 In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten übertragen werden. Im Waldareal erfolgt die Aufsicht durch den
 Forstdienst.
@@ -142,8 +141,8 @@ Forstdienst.
 Das von der kantonalen Naturschutzfachstelle, dem Forstamt und den Eigentümern gemeinsam erarbeitete Nutz- und Schutzkonzept mit Abgeltungsberechnung für die Waldflächen bildet die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
 4
 Das Nutz- und Schutzkonzept mit Abgeltungsberechnung ist nach 25 Jahren
-von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu
-zu ermitteln und für die neue Periode zu entrichten.
+von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen
+Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu zu ermitteln und für die neue Periode zu entrichten.
 5
 Die auf die Schutzziele abgestimmte Nutzung und Pflege der naturschützerisch wertvollen Bereiche im Offenland wird mit Bewirtschaftungsvereinbarungen geregelt.
 6
@@ -154,9 +153,9 @@ Haftung
 Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
 sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
 2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn ver ursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
 
-1) GS 31.59, SGS 790
+2) GS 31.59, SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -185,21 +184,23 @@ verjüngt werden können.
 § 9
 Veränderungen im Schutzgebiet
 1
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 § 10
 Übertretungen
 1
 Widerhandlungen gegen die Schutzvorschriften werden mit Busse oder Haft
 bestraft.
 2
-Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
+Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
+Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
 Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
 § 11
 Inkrafttreten
 1
-Diese Verordnung tritt nach Rechtskraft des begleitenden Regierungsratsbeschlusses in Kraft1).
+Diese Verordnung tritt nach Rechtskraft des begleitenden Regierungsratsbeschlusses in Kraft3).
 
-1) In Kraft seit 30. Januar 2002.
+3) In Kraft seit 30. Januar 2002.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -230,6 +231,46 @@ Erstfassung
 
 GS 34.0420
 
+16.12.2014
+
+01.01.2015
+
+Ingress
+
+geändert
+
+GS 2014.131
+
+16.12.2014
+
+01.01.2015
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2014.131
+
+16.12.2014
+
+01.01.2015
+
+§ 1 Abs. 2
+
+geändert
+
+GS 2014.131
+
+16.12.2014
+
+01.01.2015
+
+§ 1 Abs. 3
+
+aufgehoben
+
+GS 2014.131
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0420
@@ -258,6 +299,46 @@ Erlass
 Erstfassung
 
 GS 34.0420
+
+Ingress
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.131
+
+§ 1 Abs. 1
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.131
+
+§ 1 Abs. 2
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.131
+
+§ 1 Abs. 3
+
+16.12.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.131
 
 * Änderungstabellen am Schluss des Erlasses
 
