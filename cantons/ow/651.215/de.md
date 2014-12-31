@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.215"
 title: "Ausführungsbestimmungen über die Fischerei im Lungerersee"
 lang: "de"
-version: "2014-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.215/versions/873/show_as_json"
+version: "2015-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.215/versions/897/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13840"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Fischerei im Lungerersee
 
-vom 22.06.2010 (Stand 01.07.2014)
+vom 22.06.2010 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -37,13 +37,13 @@ beschliesst:
 
 <sup>1</sup> Der Sachkunde-Nachweis nach Art. 5 Abs. 2 der Fischereiverordnung[^3] ist erforderlich für den Erwerb von Patenten mit einer Gültigkeitsdauer von über einem Monat.
 
-<sup>2</sup> Der Sachkunde-Nachweis wird durch das Schweizer Sportfischerbrevet, den schweizerischen Sachkunde-Nachweis oder einen gleichwertigen Nachweis erbracht. Über die Gleichwertigkeit entscheidet die Fischereiverwaltung.
+<sup>2</sup> Der Sachkunde-Nachweis wird durch das Schweizer Sportfischerbrevet, den schweizerischen Sachkunde-Nachweis oder einen gleichwertigen Nachweis erbracht. Über die Gleichwertigkeit entscheidet das Amt für Landwirtschaft und Umwelt. \*
 
 # 2. Patentgebühren
 
 ###### Art. 4
 
-<sup>1</sup> Die Einwohnergemeinde Lungern legt die Patentgebühren für die Ausübung der Angelfischerei am Lungerersee fest. Es gilt der Gebührenrahmen gemäss Art. 15 Abs. 2 der Fischereiverordnung[^4]. Die Patentgebühren sind durch die Fischereiverwaltung genehmigen zu lassen.
+<sup>1</sup> Die Einwohnergemeinde Lungern legt die Patentgebühren für die Ausübung der Angelfischerei am Lungerersee fest. Es gilt der Gebührenrahmen gemäss Art. 15 Abs. 2 der Fischereiverordnung[^4]. Die Patentgebühren sind durch das Amt für Landwirtschaft und Umwelt genehmigen zu lassen. \*
 
 <sup>2</sup> Kinder und Jugendliche mit gesetzlichem Wohnsitz in Obwalden, welche einen Sachkundenachweis nach Art. 3 Abs. 2 dieser Ausführungsbestimmungen besitzen, können ein kostenloses Jahrespatent beantragen. Dieses Patent berechtigt nur zum Fischen vom Ufer aus mit einer Angelrute. Dabei darf nur ein einfacher Angelhaken ohne Widerhaken mit natürlichem Köder verwendet werden. Köderfische dürfen nicht verwendet werden.
 
@@ -102,7 +102,7 @@ beschliesst:
 
 ###### Art. 10 Zahlenmässige Fangbeschränkung
 
-<sup>1</sup> Die Einwohnergemeinde Lungern kann für die verschiedenen Patente und Fischarten eine zahlenmässige Fangbeschränkung festlegen. Fangbeschränkungen sind durch die Fischereiverwaltung genehmigen zu lassen.
+<sup>1</sup> Die Einwohnergemeinde Lungern kann für die verschiedenen Patente und Fischarten eine zahlenmässige Fangbeschränkung festlegen. Fangbeschränkungen sind durch das Amt für Landwirtschaft und Umwelt genehmigen zu lassen. \*
 
 ###### Art. 11 Örtliche und zeitliche Einschränkungen
 
@@ -121,9 +121,9 @@ beschliesst:
 
 ###### Art. 12 Einführen und Einsetzen fremder Fische und Krebse
 
-<sup>1</sup> Das Einführen und Einsetzen fremder Fische und Krebse richtet sich nach den Bestimmungen der Bundesgesetzgebung über die Fischerei[^7]. Bewilligungsgesuche sind mit einem begründeten Antrag an die Fischereiverwaltung einzureichen.
+<sup>1</sup> Das Einführen und Einsetzen fremder Fische und Krebse richtet sich nach den Bestimmungen der Bundesgesetzgebung über die Fischerei[^7]. Bewilligungsgesuche sind mit einem begründeten Antrag an das Amt für Landwirtschaft und Umwelt einzureichen. \*
 
-<sup>2</sup> Beim Einsetzen fremder Fischarten ist ein Überwachungskonzept nach Vorgabe der Fischereiverwaltung zu erarbeiten und umzusetzen.
+<sup>2</sup> Beim Einsetzen fremder Fischarten ist ein Überwachungskonzept nach Vorgabe des Amts für Landwirtschaft und Umwelt zu erarbeiten und umzusetzen. \*
 
 # 6. Schlussbestimmungen
 
@@ -147,6 +147,7 @@ Geändert durch:
 
 - Nachtrag vom 13. November 2012, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 22. Januar 2013, in Kraft seit 1. Januar 2013 (OGS 2012, 63)
 - Nachtrag vom 20. Mai 2014, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 18. Juli 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 23)
+- Nachtrag zu den AB über die Fischerei vom 4. November 2014, in Kraft seit 1. Januar 2015 (OGS 2014, 49)
 
 OGS 2010, 39
 
@@ -163,19 +164,29 @@ OGS 2010, 39
 | 20.05.2014 | 01.07.2014 | Art. 8 Abs. 1, f. | geändert | OGS 2014, 23 |
 | 20.05.2014 | 01.07.2014 | Art. 8 Abs. 1, g. | eingefügt | OGS 2014, 23 |
 | 20.05.2014 | 01.07.2014 | Art. 11 Abs. 2a | eingefügt | OGS 2014, 23 |
+| 04.11.2014 | 01.01.2015 | Art. 3 Abs. 2 | geändert | OGS 2014, 49 |
+| 04.11.2014 | 01.01.2015 | Art. 4 Abs. 1 | geändert | OGS 2014, 49 |
+| 04.11.2014 | 01.01.2015 | Art. 10 Abs. 1 | geändert | OGS 2014, 49 |
+| 04.11.2014 | 01.01.2015 | Art. 12 Abs. 1 | geändert | OGS 2014, 49 |
+| 04.11.2014 | 01.01.2015 | Art. 12 Abs. 2 | geändert | OGS 2014, 49 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.06.2010 | 01.01.2011 | Erstfassung | OGS 2010, 39 |
+| Art. 3 Abs. 2 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
+| Art. 4 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
 | Art. 8 Abs. 1, a. | 20.05.2014 | 01.07.2014 | geändert | OGS 2014, 23 |
 | Art. 8 Abs. 1, b. | 20.05.2014 | 01.07.2014 | geändert | OGS 2014, 23 |
 | Art. 8 Abs. 1, c. | 20.05.2014 | 01.07.2014 | geändert | OGS 2014, 23 |
 | Art. 8 Abs. 1, f. | 20.05.2014 | 01.07.2014 | geändert | OGS 2014, 23 |
 | Art. 8 Abs. 1, g. | 20.05.2014 | 01.07.2014 | eingefügt | OGS 2014, 23 |
 | Art. 9 Abs. 1, e. | 13.11.2012 | 01.01.2013 | aufgehoben | OGS 2012, 63 |
+| Art. 10 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
 | Art. 11 Abs. 2a | 20.05.2014 | 01.07.2014 | eingefügt | OGS 2014, 23 |
+| Art. 12 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
+| Art. 12 Abs. 2 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
 | Art. 13a | 13.11.2012 | 01.01.2013 | eingefügt | OGS 2012, 63 |
 
 [^1]: GDB 651.21
