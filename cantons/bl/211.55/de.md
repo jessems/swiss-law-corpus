@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.55"
 title: "Verordnung über die Gebühren für die Nachführungsarbeiten in der amtlichen Vermessung"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/10872/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/212037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2892"
 format: "pdf"
 ---
@@ -16,10 +16,11 @@ format: "pdf"
 Verordnung
 über die Gebühren für die Nachführungsarbeiten in der
 amtlichen Vermessung
-Vom 25. November 1997 (Stand 1. April 2011)
+Vom 25. November 1997 (Stand 1. Januar 2015)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 154 des Gesetzes vom 30. Mai 19111) über die Einführung des Zivilgesetzbuches (EG
-ZGB), beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 174 des Gesetzes vom 16. November 20061) über die Einführung des Zivilgesetzbuches (EG ZGB), *
+beschliesst:
 § 1
 Honorarordnung 33
 1
@@ -51,12 +52,7 @@ Auftrag (AUFTR): Tarifpreis 140 Fr.;
 2.
 Anzahl (ANZ): Begründung/Löschung von STWE und/oder ME:
 Stückpreis 10 Fr.;
-c.
-zusätzlich gilt Position 3325.25: Nachführung Plankopie Gemeinde:
-1.
-Auftrag (AUFTR); Tarifpreis HG, TN und VN je 25 Fr.
-
-1) GS 16.104, SGS 211
+1) SGS 211, GS 36.0153
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -66,8 +62,12 @@ GS 32.947
 
 211.55
 
-d.
+c.
 
+zusätzlich gilt Position 3325.25: Nachführung Plankopie Gemeinde:
+1.
+Auftrag (AUFTR); Tarifpreis HG, TN und VN je 25 Fr.
+d.
 zusätzlich gilt Position 3320.16: Erteilte Bewilligung eines Parzellierungsgesuches:
 1.
 Bewilligung (BEW); Tarifpreis HG, TN und VN je 50 Fr.
@@ -115,10 +115,11 @@ Bodenpfahl oder Zeigerpfahl: 2 Fr.
 m. übriges Material nach effektiven Preisen zuzüglich 20% für Transport und
 Lagerung.
 3
-Im Unterkapitel 334, Datenbewirtschaftung, des Kapitels 5.2 der Honorarordnung 33 gelten nur die Positionen 3342.1 EDV-Daten und 3344 Auskunftserteilung, Geschäftsverkehr, Zuschlag von 3% auf den Gesamtbetrag des Auftrages. Für die Abgabe der digitalen Daten und analoge Produkte gilt die Gebüh renverordnung vom 12. Januar 20102) für Geobasisdaten und Geodienste. *
+Aus dem Unterkapitel 334, Datenbewirtschaftung, des Kapitels 5.2 der
+Honorarordnung 33 finden Anwendung: *
+a. * Position 3342.1, EDV-Daten;
 
 1) Honorarordnung 33, Erweiterung Oktober 2009.
-2) GS 37.1, SGS 211.57
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -128,6 +129,14 @@ GS 32.947
 
 211.55
 
+b. *
+
+Position 3344, Auskunftserteilung im Zusammenhang mit der amtlichen
+Vermessung:
+1.
+Zuschlag von 5% auf den Gesamtbetrag des Auftrages.
+4
+Für die Abgabe der digitalen Daten und analoge Produkte gilt die Gebührenverordnung vom 12. Januar 20101) für Geobasisdaten und Geodienste. *
 § 3*
 Gebühren für Arbeiten nach Zeitaufwand
 1
@@ -168,11 +177,12 @@ Die Mehrwertsteuer ist in den Gebühren nicht eingerechnet.
 § 5
 Schlussbestimmungen
 1
-Die Verordnung vom 5. Dezember 19781) über die Gebühren für Nachführungsarbeiten in der Parzellarvermessung wird aufgehoben.
+Die Verordnung vom 5. Dezember 1978 2) über die Gebühren für Nachführungsarbeiten in der Parzellarvermessung wird aufgehoben.
 2
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-1) GS 26.870, SGS 211.55
+1) SGS 211.57, GS 37.0001
+2) GS 26.870, SGS 211.55
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -273,6 +283,56 @@ geändert
 
 GS 37.478
 
+27.01.2015
+
+01.01.2015
+
+Ingress
+
+geändert
+
+GS 2015.004
+
+27.01.2015
+
+01.01.2015
+
+§ 2 Abs. 3
+
+geändert
+
+GS 2015.004
+
+27.01.2015
+
+01.01.2015
+
+§ 2 Abs. 3, lit. a.
+
+eingefügt
+
+GS 2015.004
+
+27.01.2015
+
+01.01.2015
+
+§ 2 Abs. 3, lit. b.
+
+eingefügt
+
+GS 2015.004
+
+27.01.2015
+
+01.01.2015
+
+§ 2 Abs. 4
+
+eingefügt
+
+GS 2015.004
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.947
@@ -301,6 +361,16 @@ Erlass
 Erstfassung
 
 GS 32.947
+
+Ingress
+
+27.01.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.004
 
 § 1 Abs. 3
 
@@ -341,6 +411,46 @@ GS 36.716
 geändert
 
 GS 37.4
+
+§ 2 Abs. 3
+
+27.01.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.004
+
+§ 2 Abs. 3, lit. a.
+
+27.01.2015
+
+01.01.2015
+
+eingefügt
+
+GS 2015.004
+
+§ 2 Abs. 3, lit. b.
+
+27.01.2015
+
+01.01.2015
+
+eingefügt
+
+GS 2015.004
+
+§ 2 Abs. 4
+
+27.01.2015
+
+01.01.2015
+
+eingefügt
+
+GS 2015.004
 
 §3
 
