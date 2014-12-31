@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "414.73"
 title: "Ausführungsgesetz über die Fachhochschule Wallis (FH-Wallis)"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/93789/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/93792/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18634"
 format: "pdf"
 ---
@@ -700,6 +700,10 @@ Fassung gemäss Art. 92 Ziff. 1 des Gesetzes
 über das Personal der obligatorischen Schulzeit
 und der allgemeinen Mittelschule und
 Berufsfachschule vom 14.09.2011
+Aufgehoben (Gesetz über die Fachhochschule
+Westschweiz Valais/Wallis (HES-SO
+Valais/Wallis) vom 16. November 2012, Art.
+41 Ziff. 1)
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -712,3 +716,8 @@ Abl. Nr. 38/2011
 
 1.02.2000
 1.09.2012
+
+Abl. Nr. 50/2012;
+Abl. Nr 52/2014
+
+01.01.2015
