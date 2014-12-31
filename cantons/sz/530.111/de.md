@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "530.111"
 title: "Feuerschutzverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/81848/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/81852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16604"
 format: "pdf-layout"
 ---
@@ -244,11 +244,11 @@ Das kantonale Feuerwehrinspektorat überprüft periodisch Organisation, Alarmier
 
 ## A. Ersatzabgabe und Feuerwehrbeitrag
 
-###### § 25 1. Ersatzabgabe
+###### § 25[^4] 1. Ersatzabgabe
 
-<sup>1</sup> Grundlage für die Bemessung der Ersatzabgabe bildet das kantonal steuerbare Einkommen gemäss der letzten rechtskräftigen Steuerveranlagung.
+<sup>1</sup> Massgebend sind die ersatzabgabepflichtigen Verhältnisse und der Wohnsitz am 31. Dezember des vorausgehenden Jahres, sofern nicht eine unterjährige Änderung eintritt, die im laufenden Jahr zu berücksichtigen ist.
 
-<sup>2</sup> Liegt keine rechtskräftige Steuerveranlagung vor, ist die Ersatzabgabe aufgrund der aktuellen Einkommensverhältnisse zu ermitteln.
+<sup>2</sup> Grundlage für die Bemessung der Ersatzabgabe bildet das kantonal steuerbare Einkommen gemäss der letzten rechtskräftigen Steuerveranlagung. Liegt keine rechtskräftige Steuerveranlagung vor, ist die Ersatzabgabe aufgrund der aktuellen Einkommensverhältnisse zu ermitteln.
 
 <sup>3</sup> Ersatzabgabepflichtige, die in ungetrennter Ehe oder eingetragener Partnerschaft leben, haben eine gemeinsame Ersatzabgabe zu entrichten.
 
@@ -289,13 +289,13 @@ B. Kantonsbeiträge
 - a) das Bedürfnis für das Vorhaben und dessen Eignung nachgewiesen werden;
 - b) und die technischen Anforderungen und der Ersatzturnus gemäss dem Raum- und Ausrüstungskonzept für die Feuerwehren erfüllt sind.
 
-###### § 30 3. Beitragshöhe – a) Grundbeitrag
+###### § 30[^5] 3. Beitragshöhe – a) Grundbeitrag
 
-<sup>1</sup> Der Grundbeitrag an beitragsberechtigte Bau- und Beschaffungsvorhaben der Gemeinden und Betriebe beträgt 25 Prozent der Normkosten.
+<sup>1</sup> Der Grundbeitrag an beitragsberechtigte Bau- und Beschaffungsvorhaben der Gemeinden und Betriebe beträgt 15 Prozent des Normpreises.
 
 <sup>2</sup> Für Kleinmaterial wird ein jährlicher Sockelbeitrag ausgerichtet.
 
-###### § 31 b) Zusatzbeitrag
+###### § 31[^6] b) Zusatzbeitrag
 
 <sup>1</sup> Zum Grundbeitrag wird ein Zusatzbeitrag zugesichert und ausgerichtet, wenn ein regionaler Nutzen erzielt werden kann.
 
@@ -303,7 +303,7 @@ B. Kantonsbeiträge
 
 - a) 10 Prozent für jene Bau- und Beschaffungsvorhaben, die zufolge der vertraglichen Zusammenarbeit der Feuerwehren mehrerer Gemeinden einmalig erforderlich sind;
 - b) 20 Prozent für jene Bau- und Beschaffungsvorhaben, die zufolge des Zusammenschlusses der Feuerwehren mehrerer Gemeinden einmalig erforderlich sind;
-- c) 25 Prozent für die Bau- und Beschaffungsvorhaben von Stützpunktfeuerwehren, die sie für ihre besonderen Aufgaben benötigen.
+- c) 35 Prozent für die Bau- und Beschaffungsvorhaben von Stützpunktfeuerwehren, die sie für ihre besonderen Aufgaben benötigen.
 
 ###### § 32 4. Beitragsverfahren – a) Gesuch
 
@@ -357,27 +357,31 @@ C. Finanzierung weiterer Aufgaben der Gemeindefeuerwehren
 
 ###### § 39
 
-Die Gebührenansätze für die gebührenpflichtigen Tätigkeiten des Amtes richten sich nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975[^4] sowie nach den besonderen Gebührentarifen.
+Die Gebührenansätze für die gebührenpflichtigen Tätigkeiten des Amtes richten sich nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975[^7] sowie nach den besonderen Gebührentarifen.
 
 # V. Übergangs- und Schlussbestimmungen
 
 ###### § 40 1. Übergangsbestimmungen
 
-<sup>1</sup> Feuerwehrpflichtige, die vor Inkrafttreten der Verordnung über die Schadenwehr vom 27. Januar 1994[^5] von den Gemeinden aufgrund bisher geltender Gemeindereglemente von der Feuerwehrpflicht befreit wurden, bleiben befreit.
+<sup>1</sup> Feuerwehrpflichtige, die vor Inkrafttreten der Verordnung über die Schadenwehr vom 27. Januar 1994[^8] von den Gemeinden aufgrund bisher geltender Gemeindereglemente von der Feuerwehrpflicht befreit wurden, bleiben befreit.
 
-<sup>2</sup> Bisherige Beitragszusicherungen gemäss § 31 der Verordnung über die Schadenwehr vom 27. Januar 1994[^6] und §§ 15 ff. der Vollzugsverordnung zur Verordnung über die Schadenwehr vom 7. Februar 1995[^7] fallen dahin, wenn die entsprechenden Bau- und Beschaffungsvorhaben bis zum 31. Dezember 2014 nicht ausgeführt und abgerechnet sind.
+<sup>2</sup> Bisherige Beitragszusicherungen gemäss § 31 der Verordnung über die Schadenwehr vom 27. Januar 1994[^9] und §§ 15 ff. der Vollzugsverordnung zur Verordnung über die Schadenwehr vom 7. Februar 1995[^10] fallen dahin, wenn die entsprechenden Bau- und Beschaffungsvorhaben bis zum 31. Dezember 2014 nicht ausgeführt und abgerechnet sind.
 
 <sup>3</sup> Die Feuerwehrreglemente der Gemeinden und Betriebe mit Betriebsfeuerwehren sind bis zum 31. Dezember 2013 an die neuen Vorschriften anzupassen und dem Regierungsrat zur Genehmigung einzureichen.
 
+###### § 40a[^11] 1a. Übergangsbestimmung zur Änderung vom 10. Dezember 2014
+
+Die Zusicherung und Auszahlung von Kantonsbeiträgen, die bis am 31. Dezember 2014 vollständig abgerechnet sind, erfolgen nach den bisherigen Beitragssätzen.
+
 ###### § 41 2. Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Vollzugsverordnung wird die Vollzugsverordnung zur Verordnung über die Schadenwehr vom 7. Februar 1995[^8] aufgehoben.
+Mit dem Inkrafttreten dieser Vollzugsverordnung wird die Vollzugsverordnung zur Verordnung über die Schadenwehr vom 7. Februar 1995[^12] aufgehoben.
 
 ###### § 42 3. Änderung von Erlassen
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-# a) Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei vom 11. September 2007[^9]
+# a) Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei vom 11. September 2007[^13]
 
 ###### § 5 Bst. k
 
@@ -387,7 +391,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 Bst. a) bis j) sowie l) unverändert.
 
-# b) Vollzugsverordnung zum Gesetz über den Finanzhaushalt der Bezirke und Gemeinden vom 19. Dezember 1995[^10]
+# b) Vollzugsverordnung zum Gesetz über den Finanzhaushalt der Bezirke und Gemeinden vom 19. Dezember 1995[^14]
 
 ###### § 5 Abs. 1
 
@@ -397,7 +401,7 @@ Bst. a) bis j) sowie l) unverändert.
 
 Bst. b) bis k) unverändert.
 
-# c) Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 4. Dezember 2007[^11]
+# c) Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 4. Dezember 2007[^15]
 
 ###### § 33 Bst. g
 
@@ -407,7 +411,7 @@ Bst. b) bis k) unverändert.
 
 Bst. a) bis f) unverändert.
 
-# d) Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an den Volksschulen vom 10. Dezember 2002[^12]
+# d) Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an den Volksschulen vom 10. Dezember 2002[^16]
 
 ###### § 33 Bst. g
 
@@ -421,18 +425,22 @@ Bst. a) bis f) unverändert.
 
 <sup>1</sup> Diese Vollzugsverordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt rückwirkend auf den 1. Januar 2013 in Kraft.[^13]
+<sup>2</sup> Sie tritt rückwirkend auf den 1. Januar 2013 in Kraft.[^17]
 
-[^1]: GS 23-69 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 23-69 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 10. Dezember 2014 (GS 24-23).
 [^2]: SRSZ 530.110.
 [^3]: SRSZ 400.100.
-[^4]: SRSZ 173.111.
-[^5]: GS 18-381.
-[^6]: GS 18-381.
-[^7]: GS 19-30.
+[^4]: Abs. 1 und 2 in der Fassung vom 10. Dezember 2014.
+[^5]: Abs. 1 in der Fassung vom 10. Dezember 2014.
+[^6]: Abs. 2 Bst. c in der Fassung vom 10. Dezember 2014.
+[^7]: SRSZ 173.111.
 [^8]: GS 18-381.
-[^9]: SRSZ 143.111.
-[^10]: SRSZ 153.111.
-[^11]: SRSZ 145.111.
-[^12]: SRSZ 612.111.
-[^13]: Abl 2013 812; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^9]: GS 18-381.
+[^10]: GS 19-30.
+[^11]: Neu eingefügt am 10. Dezember 2014.
+[^12]: GS 18-381.
+[^13]: SRSZ 143.111.
+[^14]: SRSZ 153.111.
+[^15]: SRSZ 145.111.
+[^16]: SRSZ 612.111.
+[^17]: Abl 2013 812; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 10. Dezember 2014 am 1. Januar 2015 (Abl 2014 2755) in Kraft getreten.
