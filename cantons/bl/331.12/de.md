@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.12"
 title: "Regierungsratsbeschluss über die Bewertung der Aktien für die Vermögensbesteuerung"
 lang: "de"
-version: "1975-01-01"
-source: "https://www.lexfind.ch/tolv/9915/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/221930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2747"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Regierungsratsbeschluss über die Bewertung der Aktien
 für die Vermögensbesteuerung
-Vom 21. Januar 1975 (Stand 1. Januar 1975)
-
+Vom 21. Januar 1975 (Stand 1. Januar 2015)
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 46 Absatz 4
 des Steuer- und Finanzgesetzes vom 7. Februar 1974 1), beschliesst:
 § 1
@@ -28,7 +27,7 @@ Der Verkehrswert der kotierten oder regelmässig vor- oder ausserbörslich gehan
 übersteigt.
 2
 Bei der Feststellung der Bruttorendite können bedeutende wertvermehrende
-Zuwendungen des Unternehmens in den zwei vorangegangenen Jahren (Bezugsrechte, Gratisaktien usw.) mitberücksichtigt werden.
+Zuwendungen des Unternehmens in den 2 vorangegangenen Jahren (Bezugsrechte, Gratisaktien usw.) mitberücksichtigt werden.
 3
 Als reduzierter Steuerwert gilt der Durchschnitt zwischen dem Verkehrswert
 und dem sich durch Kapitalisierung des Bruttoertrages mit 3% ergebenden
@@ -38,14 +37,14 @@ Bei ertraglosen Wertpapieren beträgt der Steuerwert 80% des Kurswertes.
 § 3
 1
 Der Verkehrswert der nicht kotierten und nicht regelmässig vor- oder ausserbörslich gehandelten Wertpapiere ist von der kantonalen Steuerverwaltung
-nach § 19 Absatz 2 der Vollziehungsverordnung vom 19. September 19742)
-zum Steuer- und Finanzgesetz zu schätzen.
+nach § 15 Absatz 2 des Dekrets vom 19. Februar 20092) zum Steuergesetz zu
+schätzen. *
 § 4
 1
 Dieser Beschluss tritt rückwirkend auf den 1. Januar 1975 in Kraft.
 
 1) GS 25.427, SGS 331
-2) GS 25.541, SGS 331.1
+2) GS 36.0958, SGS 331.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -55,8 +54,8 @@ GS 25.727
 
 2
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -75,6 +74,16 @@ Erlass
 Erstfassung
 
 GS 25.727
+
+16.09.2014
+
+01.01.2015
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2014.095
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -87,7 +96,7 @@ GS 25.727
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -104,6 +113,16 @@ Erlass
 Erstfassung
 
 GS 25.727
+
+§ 3 Abs. 1
+
+16.09.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.095
 
 * Änderungstabellen am Schluss des Erlasses
 
