@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/569"
 title: "Ordonnance du 11 septembre 2002 sur la partie générale du droit des assurances sociales (OPGA)"
 short: "OPGA"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20080101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des assurances sociales
 830.11
 
 (OPGA)
-du 11 septembre 2002 (Etat le 1er janvier 2008)
+du 11 septembre 2002 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -51,16 +51,6 @@ b.
 de faire rapport à l’assureur, à sa demande, sur l’emploi de ces prestations en
 espèces.
 
-RO 2002 3703
-1
-RS 830.1
-
-1
-
-830.11
-
-Assurance sociale
-
 Section 2
 
 Restitution de prestations indûment touchées
@@ -75,6 +65,16 @@ Personnes soumises à l’obligation de restituer
 a.
 
 le bénéficiaire des prestations allouées indûment ou ses héritiers;
+
+RO 2002 3703
+1
+RS 830.1
+
+1
+
+830.11
+
+Assurance sociale
 
 b.
 
@@ -126,19 +126,29 @@ pagnée des pièces nécessaires et déposée au plus tard 30 jours à compter d
 en force de la décision de restitution.
 5 La remise fait l’objet d’une décision.
 
-2
-
-Partie générale du droit des assurances sociales – O
-
 Art. 52
-
-830.11
 
 Situation difficile
 
 1 Il y a situation difficile, au sens de l’art. 25, al. 1, LPGA, lorsque les dépenses
 
 reconnues par la loi du 6 octobre 2006 sur les prestations complémentaires (LPC)3 et
+
+2
+
+3
+
+2
+
+Nouvelle teneur selon le ch. I 15 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+RS 831.30
+
+Partie générale du droit des assurances sociales. O
+
+830.11
+
 les dépenses supplémentaires au sens de l’al. 4 sont supérieures aux revenus déterminants selon la LPC.
 2 Sont pris en considération pour effectuer le calcul des dépenses reconnues prescrit
 
@@ -165,11 +175,6 @@ home ou dans un hôpital, elle équivaut à un dixième. Pour un invalide partie
 revenu effectivement réalisé est pris en considération. Une éventuelle limite cantonale pour les frais de home n’est pas prise en considération.
 4 Sont prises en considération les dépenses supplémentaires suivantes:
 
-2
-
-3
-4
-
 a.
 
 8000 francs pour les personnes seules;
@@ -182,18 +187,6 @@ c.
 
 4000 francs pour les enfants ayant droit à une rente d’orphelin ou donnant
 droit à une rente pour enfant de l’AVS ou de l’AI.
-
-Nouvelle teneur selon le ch. I 15 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-RS 831.30
-RS 831.309.1
-
-3
-
-830.11
-
-Assurance sociale
 
 Section 3
 
@@ -211,39 +204,44 @@ Taux de l’intérêt et calcul
 jusqu’à la fin du mois précédent. Il est dû dès le premier jour du mois durant lequel
 le droit à l’intérêt moratoire a pris naissance et jusqu’à la fin du mois durant lequel
 l’ordre de paiement est donné.
+
+4
+5
+
+RS 831.309.1
+Abrogé par le ch. II 1 de l’O du 28 sept. 2007, avec effet au 1er janv. 2008
+(RO 2007 5155).
+
+3
+
+830.11
+
+Assurance sociale
+
 3 Si un intérêt moratoire n’est dû, au sens de l’art. 6, que sur une partie de la presta-
 
 tion, il sera calculé au moment du paiement sur la prestation entière et sera versé en
 proportion de la part de prestation sur laquelle les intérêts sont dus par rapport à
 l’intégralité de la prestation.
 
-Chapitre 2
+Chapitre 2 Dispositions générales de la procédure
 Section 1
-
-Dispositions générales de la procédure
-Consultation du dossier
+Consultation du dossier et notification des jugements et arrêts6
 (art. 47 LPGA)
 
 Art. 8
 
-Forme
+Forme de la consultation du dossier7
 
 1 L’assureur peut subordonner la consultation du dossier à une demande écrite.
 2 La consultation du dossier a lieu en principe au siège de l’assureur ou de ses orga-
 
 nes d’exécution. Sur demande du requérant, l’assureur peut lui fournir les copies des
 pièces du dossier. Sont réservés les art. 47, al. 2, LPGA et 8, al. 5, de la loi fédérale
-du 19 juin 1992 sur la protection des données6.
+du 19 juin 1992 sur la protection des données8.
 3 L’assureur doit remettre pour consultation les pièces du dossier ou des copies de
 
 celles-ci:
-
-5
-6
-7
-
-4
-
 a.
 
 aux autorités;
@@ -251,28 +249,50 @@ aux autorités;
 b.
 
 aux autres assureurs, ainsi qu’aux personnes habilitées à représenter les parties devant les tribunaux au sens de l’art. 2 de la loi du 23 juin 2000 sur la
-libre circulation des avocats7.
-
-Abrogé par le ch. II 1 de l’O du 28 sept. 2007, avec effet au 1er janv. 2008
-(RO 2007 5155).
-RS 235.1
-RS 935.61
-
-Partie générale du droit des assurances sociales – O
+libre circulation des avocats9.
 
 Art. 9
-
-830.11
 
 Coûts
 
 1 La consultation du dossier est en principe gratuite.
 2 Un émolument calculé conformément à l’ordonnance du 10 septembre 1969 sur les
 
-frais et indemnités en procédure administrative8 peut être perçu si la consultation du
+frais et indemnités en procédure administrative10 peut être perçu si la consultation du
 dossier occasionne un volume de travail particulièrement important. Est réservé
 l’art. 2 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des
-données9.
+données11.
+
+6
+7
+8
+9
+10
+11
+
+4
+
+Nouvelle teneur selon le ch. II du R du 19 sept. 2014 sur l’assurance-invalidité, en
+vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+Nouvelle teneur selon le ch. II du R du 19 sept. 2014 sur l’assurance-invalidité, en
+vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+RS 235.1
+RS 935.61
+RS 172.041.0
+RS 235.11
+
+Partie générale du droit des assurances sociales. O
+
+Art. 9a12
+
+830.11
+
+Notification des jugements et arrêts
+
+Les organes d’exécution remettent à l’expert au sens de l’art. 44 LPGA qui a établi
+une expertise médicale une copie des jugements et arrêts des tribunaux cantonaux
+des assurances, du Tribunal administratif fédéral et du Tribunal fédéral pour lesquels
+son expertise a servi de moyen de preuve.
 
 Section 2
 
@@ -290,13 +310,13 @@ a.
 
 sujette à opposition, conformément à l’art. 52 LPGA, et qui a pour objet une
 prestation ou la restitution d’une prestation fondées sur la loi fédérale du
-25 juin 1982 sur l’assurance-chômage10;
+25 juin 1982 sur l’assurance-chômage13;
 
 b.
 
 prise par un organe d’exécution en matière de sécurité au travail au sens des
 art. 47 à 51 de l’ordonnance du 19 décembre 1983 sur la prévention des
-accidents11.
+accidents14.
 
 3 Dans les autres cas, l’opposition peut être formée au choix par écrit ou par oral,
 
@@ -315,11 +335,6 @@ Effet suspensif
 
 1 L’opposition a un effet suspensif, sauf:
 
-8
-9
-10
-11
-
 a.
 
 si un recours contre la décision prise sur opposition n’a pas d’effet suspensif
@@ -333,21 +348,25 @@ c.
 
 si la décision a une conséquence juridique qui n’est pas sujette à suspension.
 
-RS 172.041.0
-RS 235.11
+2 L’assureur peut, sur requête ou d’office, retirer l’effet suspensif ou rétablir l’effet
+
+suspensif retiré dans la décision. Une telle requête doit être traitée sans délai.
+
+12
+13
+14
+
+Introduit par le ch. II du R du 19 sept. 2014 sur l’assurance-invalidité, en vigueur depuis
+le 1er janv. 2015 (RO 2014 3177).
 RS 837.0
 RS 832.30
 
 5
 
 830.11
+Art. 12
 
 Assurance sociale
-
-2 L’assureur peut, sur requête ou d’office, retirer l’effet suspensif ou rétablir l’effet
-
-suspensif retiré dans la décision. Une telle requête doit être traitée sans délai.
-Art. 12
 
 Décision sur opposition
 
@@ -358,13 +377,13 @@ sion à l’avantage ou au détriment de l’opposant.
 
 à ce dernier l’occasion de retirer son opposition.
 
-Section 312
+Section 315
 
 Frais d’assistance gratuite d’un conseil juridique
 
 Art. 12a
 Les art. 8 à 13 du règlement du 11 décembre 2006 concernant les frais, dépens et
-indemnités fixés par le Tribunal administratif fédéral13 sont applicables par analogie
+indemnités fixés par le Tribunal administratif fédéral16 sont applicables par analogie
 aux frais d’avocat d’une partie au bénéfice de l’assistance gratuite d’un conseil
 juridique.
 
@@ -393,16 +412,17 @@ surance en cas d’accidents ou l’assurance militaire font également valoir l
 de l’assurance-vieillesse et survivants et celui de l’assurance-invalidité. L’office
 fédéral passe à cet effet des conventions avec elles.
 
-12
-13
+15
+16
 
 6
 
 Introduite par le ch. II de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007
 (RO 2007 1075).
-RS 173.320.2
+[RO 2006 5305. RO 2008 2209 art. 22]. Voir actuellement le R du 21 fév. 2008
+(RS 173.320.2).
 
-Partie générale du droit des assurances sociales – O
+Partie générale du droit des assurances sociales. O
 
 Art. 15
 
@@ -410,7 +430,7 @@ Art. 15
 
 Exercice du recours de l’assurance-chômage
 
-Les organes d’exécution de l’assurance-chômage compétents en vertu de la loi fédérale du 25 juin 1982 sur l’assurance-chômage14 exercent les prétentions récursoires
+Les organes d’exécution de l’assurance-chômage compétents en vertu de la loi fédérale du 25 juin 1982 sur l’assurance-chômage17 exercent les prétentions récursoires
 de l’assurance-chômage. Celles-ci peuvent également être exercées par le Secrétariat
 d’Etat à l’économie.
 Art. 16
@@ -470,7 +490,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-14
+17
 
 RS 837.0
 
