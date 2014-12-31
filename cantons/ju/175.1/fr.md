@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "175.1"
 title: "Loi de procédure et de juridiction administrative et constitutionnelle"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/49793/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/49806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9408"
 format: "pdf"
 ---
@@ -245,7 +245,7 @@ administrative.23)
 
 Les collectivités et autres personnes publiques peuvent aussi se faire
 représenter et assister par des membres de leurs autorités ou organes, voire
-par un fonctionnaire dûment mandaté.
+par un employé ou un fonctionnaire dûment mandaté.38)
 Droit à
 l'assistance
 judiciaire
@@ -726,10 +726,10 @@ Art. 50 1 L'autorité appelée à prendre une décision instruit en principe ell
 2
 
 Les autorités collégiales peuvent confier cette tâche à l'un de leurs
-membres. Au besoin, elles peuvent en charger un service subordonné ou un
-fonctionnaire; les autres autorités administratives ont également cette faculté.
-L'organe ainsi désigné dirige la procédure jusqu'à la délibération. L'article 139
-est réservé.
+membres. Au besoin, elles peuvent en charger un service subordonné, un
+employé ou un fonctionnaire; les autres autorités administratives ont
+également cette faculté. L'organe ainsi désigné dirige la procédure jusqu'à la
+délibération. L'article 139 est réservé.38)
 3
 
 Dans des cas spéciaux, le Gouvernement et les chefs de département
@@ -971,7 +971,8 @@ par leurs présidents ou par leurs membres chargés de l'instruction.
 3
 
 Les autorités mentionnées à l'alinéa 2 procèdent elles-mêmes à l'audition ou
-peuvent en charger un fonctionnaire qualifié pour cette tâche.
+peuvent en charger un employé ou un fonctionnaire qualifié pour cette
+tâche.38)
 4
 
 Les personnes extérieures à l'administration qui sont chargées d'une
@@ -1524,8 +1525,8 @@ c) l'inopportunité.
 
 Compétence
 
-Art. 102 1 La décision sur opposition est préparée et prise par le fonctionnaire
-du rang le plus élevé dans le service.
+Art. 102 1 La décision sur opposition est préparée et prise par l'employé ou le
+fonctionnaire du rang le plus élevé dans le service.38)
 2
 
 Si la décision attaquée émane d'un collège, la nouvelle décision est prise
@@ -2029,8 +2030,8 @@ jugement
 
 Art. 139 1 Une personne ne peut prendre part à l'instruction ou au jugement
 d'un recours formé contre une décision à la prise de laquelle elle a participé
-comme autorité administrative, membre d'une telle autorité ou fonctionnaire,
-statuant en première instance, sur opposition ou sur recours.
+comme autorité administrative, membre d'une telle autorité, employé ou
+fonctionnaire, statuant en première instance, sur opposition ou sur recours.38)
 2
 
 Si cette personne est membre d'une autorité administrative collégiale, elle a
@@ -2077,11 +2078,11 @@ recours formés contre les décisions concernant l'effet suspensif et les autres
 mesures provisionnelles, et celles concernant les frais et dépens.
 2
 
-Le président de la Chambre administrative ou de la Chambre des
-assurances liquide en outre comme juge unique les affaires dont la valeur
-litigieuse n'atteint pas 8'000 francs. Si la valeur litigieuse ne peut être
-déterminée aisément ou si les circonstances de fait ou de droit le justifient, le
-président peut faire trancher le litige par l'ensemble de la Chambre.
+Le président de la Cour administrative39) ou de la Cour des assurances39)
+liquide en outre comme juge unique les affaires dont la valeur litigieuse
+n'atteint pas 8'000 francs. Si la valeur litigieuse ne peut être déterminée
+aisément ou si les circonstances de fait ou de droit le justifient, le président
+peut faire trancher le litige par l'ensemble de la Cour.
 Pouvoir de
 décision
 
@@ -2122,14 +2123,19 @@ décision. Les prescriptions légales spéciales sont réservées.
 Cas d'action
 
 Art. 147 L'action est ouverte2) dans les contestations relatives :
-a) aux prétentions découlant des rapports de service des magistrats,
-fonctionnaires et autres agents publics;
-b) aux prétentions découlant des contrats de droit public ou de concessions;
-c) à des indemnités non contractuelles;
-d) au paiement de prestations pécuniaires octroyées, à la restitution de
+a)38) aux prétentions découlant des rapports de service des magistrats, des
+employés de l'Etat et des autres agents publics;
+b)
+aux prétentions découlant des contrats de droit public ou de
+concessions;
+c)
+à des indemnités non contractuelles;
+d)
+au paiement de prestations pécuniaires octroyées, à la restitution de
 prestations pécuniaires payées et à la dévolution d'autres avantages
 pécuniaires de droit public acquis sans droit;
-e) à d'autres affaires, dans les cas prévus par la loi.
+e)
+à d'autres affaires, dans les cas prévus par la loi.
 
 Qualité pour
 introduire action
@@ -2174,16 +2180,17 @@ Art. 153 1 L'autorité, voire la personne chargée de l'instruction, peut tenter
 conciliation des parties ou leur soumettre une proposition de transaction.
 2
 
-Plaidoiries
-
 Les alinéas 2 et 3 de l'article 138 sont applicables par analogie.10)
+
+36
+
+175.1
+
+Plaidoiries
 
 Art. 154 Si des débats sont ordonnés, l'autorité peut, après clôture, autoriser
 les parties à plaider. Exceptionnellement, elle peut leur permettre de répliquer
 et de dupliquer.
-36
-
-175.1
 
 Juge unique
 
@@ -2233,6 +2240,10 @@ décisions prises par d'autres autorités, commissions et instances lorsque la l
 ou le décret le prévoit, ainsi en matière de circulation routière, d'expropriation,
 d'améliorations foncières, de construction et de contrôle laitier.
 
+37
+
+175.1
+
 Compétence de
 la Cour
 administrative
@@ -2241,10 +2252,6 @@ Art. 16029) Sous réserve des articles 162 et 164, la Cour administrative
 connaît des recours formés contre les décisions prises par :
 a) le Gouvernement;
 b) les organes de l'administration cantonale;
-
-37
-
-175.1
 c) le juge administratif; sont réservées les compétences de la Cour
 constitutionnelle en matière d'élections et votes organisés dans les
 districts et les communes;
@@ -2258,6 +2265,7 @@ h) d'autres autorités, commissions et instances, lorsque le droit intercantonal
 la loi ou le décret le prévoit, par exemple en matière de registre du
 commerce et de registre foncier.
 Art. 16131)
+
 Irrecevabilité
 I. En général
 
@@ -2287,16 +2295,14 @@ discrimination à raison du sexe;
 h) en matière d'éducation, les décisions relatives aux plans d'études et aux
 branches d'enseignement, à la création et à la suppression d'écoles ou de
 classes;
+38
+
+175.1
 i) en matière de construction et d'entretien des routes, les décisions relatives
 à l'affectation et à la classification; pour le surplus, la lettre b est réservée;
 j) en matière de police locale, les décisions relatives à l'assistance mutuelle
 des communes;
 k) d'autres décisions dans les cas prévus par des dispositions spéciales.
-
-38
-
-175.1
-
 Art. 16331)
 II. Selon la
 nature des
@@ -2341,6 +2347,10 @@ c) les communes et autres collectivités, établissements, personnes et
 organismes visés à l'article 158, lettres a, b et c, à une paroisse ou à un
 organisme qui en dépend.
 
+39
+
+175.1
+
 L'action devant
 la Cour
 administrative
@@ -2352,30 +2362,31 @@ dépendant du Canton, ou à des personnes et organismes privés chargés
 de l'accomplissement de tâches publiques relevant du Canton;
 b) les collectivités, établissements, personnes et organismes visés à la lettre
 a, entre eux;
-39
-
-175.1
 c) les communes et autres collectivités, établissements, personnes et
 organismes visés à l'article 158, lettres a, b et c, au Canton et aux autres
 collectivités, établissements, personnes et organismes visés à la lettre a;
 d) les Eglises reconnues, les paroisses et organismes qui en dépendent, au
 Canton et aux autres collectivités, établissements, personnes et
 organismes visés à la lettre a.
+
 Subsidiarité
 
 Art. 168 L'action de droit administratif n'est pas recevable lorsqu'est ouverte
 la voie de l'opposition et celle du recours.
 SECTION 3 : Les litiges relatifs à la sécurité sociale
 
-Chambre des
-assurances
+Cour des
+assurances39)
 
-Art. 169 La Chambre des assurances de la Cour administrative connaît, sur
-recours ou sur action de droit administratif, des contestations relatives :
-a) à la sécurité sociale de droit cantonal et fédéral;
-b) aux diverses pensions et allocations allouées par les caisses de retraite
-des fonctionnaires et autres agents publics;
-c) à d'autres affaires, dans les cas prévus par la loi.
+Art. 169 La Cour des assurances39) connaît, sur recours ou sur action de
+droit administratif, des contestations relatives :
+a)
+à la sécurité sociale de droit cantonal et fédéral;
+b)38) aux diverses pensions et allocations octroyées par la Caisse de
+pensions de la République et Canton du Jura et les autres institutions de
+prévoyance des agents publics;
+c)
+à d'autres affaires, dans les cas prévus par la loi.
 
 Tribunaux
 arbitraux
@@ -2389,9 +2400,13 @@ Réserve
 
 Art. 171 Les prescriptions spéciales de procédure du droit fédéral sont
 réservées.
+
+40
+
+175.1
+
 CHAPITRE III : Instances spéciales de la juridiction administrative
 SECTION 1 : Gouvernement et autres instances spéciales
-
 Recours au
 Gouvernement
 
@@ -2409,10 +2424,6 @@ prescriptions légales spéciales, statuent sur recours administratif.
 
 Sont également réservés les cas dans lesquels les parties peuvent, suivant
 prescriptions légales spéciales, déférer leurs litiges à une juridiction arbitrale.
-
-40
-
-175.1
 3
 
 Les instances visées aux alinéas 1 et 2 se prononcent, sauf prescriptions
@@ -2440,9 +2451,13 @@ Recours
 Art. 176 Sauf les cas où, suivant prescriptions légales spéciales, elle statue à
 titre définitif, la Commission se prononce sous réserve de recours à la Cour
 administrative.
+
+41
+
+175.1
+
 TITRE CINQUIEME : Juridiction constitutionnelle
 CHAPITRE PREMIER : Contrôle de la constitutionnalité des lois
-
 Principe
 
 Art. 177 La Cour constitutionnelle contrôle, sur requête et avant mise en
@@ -2467,10 +2482,6 @@ qu'elle invoque la violation de garanties qui lui sont reconnues par la
 Constitution cantonale ou la Constitution fédérale;
 toute personne qui est particulièrement atteinte par la loi attaquée et qui
 a un intérêt digne de protection à son annulation ou à sa modification.
-
-41
-
-175.1
 
 Délai
 
@@ -2507,7 +2518,9 @@ contestée.2)
 3
 
 Elle peut procéder à un débat. Les débats et délibérations sont publics.
+42
 
+175.1
 4
 
 Les articles 126 à 128, 137 à 140 s'appliquent par analogie. Les dispositions
@@ -2536,9 +2549,6 @@ a) au droit fédéral;
 b) au droit international;
 c) à la Constitution cantonale;
 d) au droit intercantonal.27)
-42
-
-175.1
 2
 
 Elle est limitée dans son examen aux griefs invoqués par le requérant, sauf
@@ -2573,6 +2583,11 @@ Constitution cantonale, la loi est nulle et non avenue.
 
 Il en est de même lorsque seules certaines dispositions sont déclarées non
 conformes, si la Cour les juge inséparables de l'ensemble de la loi.
+
+43
+
+175.1
+
 Loi partiellement
 contraire
 
@@ -2590,17 +2605,16 @@ procédure législative est reprise en l'état. Dans le cas contraire, l'alinéa
 s'applique.
 CHAPITRE II : Le contrôle de la validité des décrets et des autres actes
 législatifs
+
 Principe
 
 Art. 190 La Cour constitutionnelle contrôle, sur requête et avant mise en
 vigueur, la validité :
 a) des décrets, arrêtés, ordonnances et règlements cantonaux;
 b) des règlements communaux et intercommunaux;
-43
-
-175.1
 c) des conventions de droit public;
 d) de toute autre prescription législative de rang inférieur à la loi.
+
 Requête
 concernant les
 actes cantonaux
@@ -2634,6 +2648,11 @@ b) les personnes désignées à l'article 178, lettre e.
 
 S'agissant des autres actes, la requête est déposée dans les quinze jours
 dès leur publication selon la voie officielle prescrite.
+
+44
+
+175.1
+
 3
 
 Si l'acte en cause est soumis à l'approbation d'une autorité supérieure, le
@@ -2652,7 +2671,6 @@ de rang supérieur.27)
 
 Elle est limitée dans son examen aux griefs invoqués par le requérant, sauf
 cas où l'acte est manifestement contraire aux normes citées à l'alinéa 1.
-
 Effets de l'arrêt
 
 Art. 197 1 Lorsque la Cour constate la validité de l'acte attaqué, celui-ci peut
@@ -2661,11 +2679,6 @@ Art. 197 1 Lorsque la Cour constate la validité de l'acte attaqué, celui-ci pe
 
 Dans le cas contraire, l'acte attaqué est nul et non avenu. Pour le surplus,
 les articles 188, alinéa 2, et 189 s'appliquent par analogie.
-
-44
-
-175.1
-
 CHAPITRE III : Litiges relatifs à l'autonomie
 établissements publics
 Recours
@@ -2698,9 +2711,13 @@ Art. 200 1 L'autonomie est appréciée dans les limites garanties par la
 Constitution et par la loi.
 2
 
-Procédure
-
 L'article 71, alinéas 1 et 2, est réservé.
+
+45
+
+175.1
+
+Procédure
 
 Art. 201 Les articles 126 à 141, 143, alinéa 1, 144 et 145 s'appliquent par
 analogie.
@@ -2727,11 +2744,8 @@ L'article 71, alinéas 1 et 2, est réservé.
 
 Art. 204 Sauf dispositions légales spéciales, la procédure relative au recours
 de droit administratif (art. 118 à 145) s'applique par analogie.
-45
-
-175.1
-
 CHAPITRE V : Conflits de compétence
+
 Dispositions
 réservées;
 compétences de
@@ -2758,9 +2772,13 @@ Arrêt
 
 Art. 207 La Cour rend son arrêt motivé dans les trente jours dès la réception
 de la requête.
+
+46
+
+175.1
+
 TITRE SIXIEME : Revision et interprétation
 CHAPITRE PREMIER : Revision
-
 Motifs
 
 Art. 208 1 L'autorité administrative ou de juridiction administrative procède,
@@ -2781,11 +2799,6 @@ c) établit que l'autorité a violé les dispositions relatives à la récusatio
 Les motifs mentionnés à l'alinéa 2 n'ouvrent pas la revision lorsqu'ils
 auraient pu être invoqués dans la procédure précédant la décision ou par la
 voie du recours contre cette décision.
-
-46
-
-175.1
-
 Délais
 
 Art. 209 1 La requête est adressée par écrit à l'autorité qui a pris la décision
@@ -2813,15 +2826,21 @@ provisionnelles.
 
 Par une décision sommairement motivée, l'autorité peut écarter d'emblée
 une demande manifestement irrecevable ou manifestement mal fondée.
+
+47
+
+175.1
 4
 
 Sinon, la requête est communiquée à la partie adverse qui est invitée à y
 répondre dans un délai suffisant et à produire son dossier. Un échange
 ultérieur d'écritures ou des débats n'ont lieu qu'exceptionnellement.
+
 5
 
 Si la recevabilité de la requête dépend de la constatation de faits contestés,
 l'autorité ordonne la procédure probatoire nécessaire.
+
 Décision
 
 Art. 212 1 Lorsque l'autorité admet le motif de revision allégué, elle annule la
@@ -2838,13 +2857,9 @@ lorsqu'elle contient des obscurités ou des contradictions dans le dispositif ou
 entre le dispositif et les motifs.
 2
 
-Un nouveau délai de recours commence à courir dès l'interprétation.
-
-47
-
-175.1
-
 Rectification
+
+Un nouveau délai de recours commence à courir dès l'interprétation.
 
 Art. 214 L'autorité peut rectifier en tout temps les erreurs de rédaction, fautes
 de calcul ou autres inadvertances qui n'ont pas d'influence sur le dispositif ni
@@ -2864,6 +2879,11 @@ Ces frais comprennent au sens de la loi sur les émoluments18) :
 a) un émolument administratif ou judiciaire;
 b) les débours;
 c) un émolument de chancellerie.
+
+48
+
+175.1
+
 Calcul
 
 Art. 216 Le montant des frais de procédure est calculé dans les limites des
@@ -2900,11 +2920,6 @@ demandent.
 
 L'autorité peut renoncer à exiger l'avance de frais si des circonstances
 particulières le justifient.
-
-48
-
-175.1
-
 4
 
 Si l'avance n'est pas effectuée dans le délai imparti, l'autorité n'entre pas en
@@ -2932,12 +2947,18 @@ abusif.
 Art. 219 1 En cas de recours ou d'action de droit administratif, les frais de
 procédure sont mis, en règle générale, à charge de la partie qui succombe.
 L'article 223 est réservé.
+
+49
+
+175.1
+
 2
 
 Lorsque la partie qui succombe pouvait de bonne foi se croire fondée à
 recourir, à interjeter action ou à prendre des conclusions dans une procédure,
 l'autorité peut, selon les circonstances, l'exempter du paiement des frais ou
 les réduire.
+
 3
 
 Des frais de procédure ne peuvent être mis à charge de la partie qui obtient
@@ -2964,14 +2985,11 @@ entièrement satisfaction.
 
 Cette répartition s'opère après déduction des frais occasionnés par les
 collectivités et organismes exemptés conformément à l'article 223.
+
 3
 
 En règle générale, les parties qui ont procédé conjointement en qualité de
 consorts répondent solidairement du paiement des frais mis à leur charge.2)
-
-49
-
-175.1
 
 Réduction
 
@@ -2991,6 +3009,11 @@ a) l'exigence de leur paiement serait d'une rigueur excessive;
 b) l'activité s'y rapportant concerne des collectivités publiques non
 exemptées par l'article 223, ainsi que des organismes d'utilité publique ou
 de bienfaisance.
+
+50
+
+175.1
+
 2
 
 L'autorité peut, d'office ou sur demande, accorder une remise, dans la
@@ -2999,7 +3022,6 @@ satisfaire :
 a) un intérêt public;
 b) l'intérêt d'une personne ou d'un groupement de personnes qui n'a pas de
 but lucratif et qui organise une manifestation publique.34)
-
 3
 
 Exemptions
@@ -3027,11 +3049,6 @@ Ces dépens comprennent notamment :
 
 a) les frais de représentation et d'assistance;
 b) les indemnités de déplacement et de comparution.
-
-50
-
-175.1
-
 Calcul
 
 Art. 225 Le montant des dépens est calculé dans les limites des tarifs édictés
@@ -3055,12 +3072,17 @@ procédures
 Art. 227 1 En cas de recours ou d'action de droit administratif, la partie qui
 succombe supporte ses dépens; elle est en outre condamnée, en règle
 générale, à payer ceux de la partie qui a obtenu gain de cause.
+
+51
+
+175.1
 2
 
 Lorsque la partie qui succombe pouvait de bonne foi se croire fondée à
 recourir, à interjeter action ou à prendre des conclusions dans une procédure,
 l'autorité peut, selon les circonstances, compenser les dépens totalement ou
 partiellement.
+
 2bis
 
 Elle jouit également de cette faculté dans les contestations entre époux,
@@ -3072,6 +3094,7 @@ l'enfant et de l'adulte.30)36)
 Sauf violation manifeste des règles de droit, il n'est pas alloué de dépens
 dans les affaires relevant du droit de la filiation et du droit de la protection de
 l'enfant et de l'adulte.37)
+
 3
 
 Les alinéas 1 à 2bis s'appliquent à la procédure de revision.29)
@@ -3095,10 +3118,6 @@ compte tenu notamment de leur intérêt à la procédure et du sort fait à leur
 conclusions. Cette règle s'applique également au cas où aucune des parties
 n'obtient entièrement satisfaction. L'article 220, alinéa 3, est réservé.
 
-51
-
-175.1
-
 Cas des
 collectivités
 publiques
@@ -3115,20 +3134,23 @@ appel à des experts ou mandataires extérieurs et qu'il en est résulté des fr
 complexité en fait ou en droit de l'affaire, le fait que la partie adverse était
 assistée d'un mandataire professionnel ou lorsque l'équité l'exige.2)
 
+52
+
+175.1
+
 CHAPITRE III : Dispositions particulières
-Chambre des
-assurances et
+Cour des
+assurances39) et
 Cour
 constitutionnelle
 
-Art. 231 1 La procédure devant la Chambre des assurances de la Cour
-administrative est gratuite. Il en est de même devant la Cour constitutionnelle,
-sauf en matière de contentieux électoral.
+Art. 231 1 La procédure devant la Cour des assurances39) est gratuite. Il en
+est de même devant la Cour constitutionnelle, sauf en matière de contentieux
+électoral.
 2
 
 Des frais de procédure peuvent toutefois être mis à la charge de l'auteur
 d'un procès téméraire ou abusif.
-
 Frais et dépens
 de la personne
 admise au
@@ -3145,14 +3167,12 @@ S'il est accordé à cette partie l'assistance d'un avocat ou d'un autre
 mandataire autorisé, la rémunération de ces derniers est réglée
 conformément aux prescriptions spéciales du décret sur les honoraires
 d'avocat20).
-
 3
 
 Dans la mesure où les frais et dépens de la partie admise au bénéfice de
 l'assistance judiciaire sont mis à la charge de la partie adverse, les frais sont
 perçus par l'autorité et les dépens encaissés, sous réserve d'éventuel
 règlement interne avec son client, par le mandataire d'office.
-
 4
 
 Dans la mesure où la partie adverse n'est pas condamnée aux frais et
@@ -3162,10 +3182,6 @@ elle acquiert une fortune ou un revenu suffisant dans les dix ans dès la clôtu
 de la procédure. Dans le dispositif, la partie admise au bénéfice de
 l'assistance judiciaire est, sous la réserve qui précède, condamnée aux frais
 de la collectivité publique, respectivement à ceux du mandataire d'office.
-
-52
-
-175.1
 5
 
 En cas de contestation sur le retour à meilleure fortune, le président de la
@@ -3185,6 +3201,10 @@ frais et dépens
 
 Art. 234 1 Le dispositif de la décision ou du jugement indique le montant des
 frais de procédure et des dépens dus par les parties.
+
+53
+
+175.1
 2
 
 Si seule cette partie de la décision ou du jugement est contestée, elle peut
@@ -3224,10 +3244,6 @@ Les procédures prévues aux articles 90, 91, 93, 108 à 112, 208 à 214 sont
 réservées. Les délais prescrits à l'article 209 sont computés à partir de la date
 à laquelle ils auraient commencé à courir selon le droit bernois.
 
-53
-
-175.1
-
 Procédures en
 cours
 
@@ -3242,6 +3258,10 @@ Sauf circonstances particulières et sans préjudice des oppositions
 contre les décisions préjudicielles et incidentes, les actes accomplis par les
 autorités bernoises compétentes ou par des particuliers, conformément au
 droit bernois, sont réputés acquis dans les procédures visées à l'alinéa 1.
+
+54
+
+175.1
 3
 
 Les actes de procédure émanant de particuliers accomplis par erreur auprès
@@ -3258,7 +3278,6 @@ Les délais institués par le présent Code s'appliquent aux procédures visées
 au présent article, sous réserve de délais plus longs prévus par le droit
 bernois. Ils sont computés à partir de la date à laquelle ils auraient commencé
 à courir selon le droit bernois.
-
 6
 
 Pour les oppositions (réclamations) et recours dont le délai est échu avant la
@@ -3267,7 +3286,6 @@ recours se déterminent selon le droit bernois. Aux oppositions (réclamations)
 et recours qui doivent être déposés dans un délai commençant à courir avant
 le 1er janvier 1979 mais échéant après, les règles de la législation la plus
 favorable sur ces points s'appliquent.
-
 7
 
 Les autorités jurassiennes compétentes poursuivent au besoin l'instruction
@@ -3275,18 +3293,12 @@ et pourvoient au règlement des procédures administratives pendantes; elles
 appliquent le droit bernois dans la mesure où les oppositions (réclamations)
 ou recours invoquent la violation du droit de procédure bernois par les
 autorités bernoises.
-
 8
 
 Les règles posées à l'alinéa 7 s'appliquent aux procédures concernant les
 oppositions (réclamations) ou recours formés contre des décisions ou
 jugements des autorités bernoises non en force à la date indiquée à l'alinéa 1,
 et déposés après cette date devant les autorités jurassiennes.
-
-54
-
-175.1
-
 9
 
 Des avances, sûretés et frais ne peuvent être réclamés par les autorités
@@ -3295,6 +3307,7 @@ lesquelles les autorités bernoises n'ont pas déjà reçu une couverture
 suffisante, dans la même procédure. Les répartitions de ces montants entre le
 canton du Jura et le canton de Berne s'opèrent conformément aux accords
 conclus entre eux à ce sujet.
+
 Acheminement
 des dossiers
 
@@ -3303,12 +3316,17 @@ première instance transmis par les autorités bernoises sont remis, sauf
 instructions contraires du chancelier, à la Chancellerie d'Etat qui les fait
 parvenir aux services compétents, selon le droit jurassien, avec indication de
 la date de réception.
+
+55
+
+175.1
 2
 
 Les dossiers concernant des procédures administratives contentieuses sont
 remis, sauf instructions contraires du président de la Cour administrative, au
 greffe du Tribunal cantonal qui les fait parvenir aux instances compétentes,
 selon le droit jurassien, avec indication de la date de réception.
+
 3
 
 Lorsque la correspondance entre autorités bernoises et autorités
@@ -3317,6 +3335,7 @@ Gouvernement, dans les affaires non contentieuses, statue sur proposition du
 chancelier ou du Service juridique. Dans les affaires contentieuses, il
 appartient à la Cour administrative de se prononcer. Pour le surplus, les
 alinéas 1 et 2 s'appliquent.
+
 Recours devant
 le Gouvernement
 selon l'ancien
@@ -3335,12 +3354,8 @@ b) article 163, lettre d in fine (en matière d'éducation, les décisions relat
 l'admission à l'école et à sa fréquentation);
 c) article 164, lettre d (mesures d'exécution – art. 111 –, sauf les litiges
 relatifs à l'obligation de payer les frais et au montant de ceux-ci).
-
-55
-
-175.1
-
 CHAPITRE II : Dispositions finales
+
 Clause
 abrogatoire
 
@@ -3350,6 +3365,10 @@ contraires de la législation reçue dans la République et Canton du Jura.
 Référendum
 
 Art. 241 Le présent Code est soumis au vote populaire.
+
+56
+
+175.1
 
 Entrée en
 vigueur
@@ -3394,13 +3413,7 @@ femmes et hommes (RSJU 151.1), en vigueur depuis le 1er septembre 2000
 11)
 Abrogée par l'art. 31 de la loi du 21 octobre 1998 sur les marchés publics (RSJU 174.1),
 en vigueur depuis le 1er juin 1999
-2)
-
-56
-
-175.1
 12)
-
 Nouvelle teneur selon l'art. 4 de l'ordonnance du 25 juin 1996, en vigueur depuis le 1er
 juillet 1996, et selon l'art. 10 de la loi du 17 mai 2000 portant introduction à la loi fédérale
 sur l'égalité entre femmes et hommes (RSJU 151.1), en vigueur depuis le 1er septembre
@@ -3417,7 +3430,14 @@ RSJU 641.611
 RSJU 161.1
 18)
 RSJU 176.11
+2)
+
+57
+
+175.1
+
 19)
+
 Introduit par le ch. I de la loi du 13 septembre 2000 modifiant les actes législatifs liés à la
 réforme de la justice, en vigueur depuis le 1er janvier 2001
 20)
@@ -3469,8 +3489,15 @@ l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 Introduit par le ch. V de la loi du 23 mai 2012 portant modification des actes législatifs liés
 à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de l'enfant et de
 l'adulte, en vigueur depuis le 1er janvier 2013
+38)
+Nouvelle teneur selon le ch. IX de la loi du 1er octobre 2014 portant modification des actes
+législatifs liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat
+et des enseignants, en vigueur depuis le 1er janvier 2015
+39)
+Nouvelle dénomination selon l'article 75, alinéa 2, de la loi d'organisation judiciaire, en
+vigueur depuis le 1er janvier 2011 (RSJU 181.1)
 
-57
+58
 
 175.1
 
@@ -3478,120 +3505,120 @@ TABLE DES MATIERES
 Article
 TITRE PREMIER : Dispositions générales
 CHAPITRE PREMIER : Champ d'application et définitions
-Principe .......................................................................................................................... 1
+Principe.......................................................................................................................... 1
 Décision ......................................................................................................................... 2
-Autorités administratives ................................................................................................ 3
-Juridiction administrative................................................................................................ 4
+Autorités administratives................................................................................................ 3
+Juridiction administrative ............................................................................................... 4
 Juridiction constitutionnelle ............................................................................................ 5
 Inapplicabilité ................................................................................................................. 6
-Prescriptions complémentaires ...................................................................................... 7
+Prescriptions complémentaires...................................................................................... 7
 Prescriptions spéciales .................................................................................................. 8
-Applicabilité aux Eglises................................................................................................. 9
+Applicabilité aux Eglises ................................................................................................ 9
 CHAPITRE II : Parties et mandataires
-Qualité de partie........................................................................................................... 10
+Qualité de partie .......................................................................................................... 10
 Appel en cause ............................................................................................................ 11
-Jonction........................................................................................................................ 12
-Consorité et disjonction................................................................................................ 13
-Mutation de parties...................................................................................................... 14
+Jonction ....................................................................................................................... 12
+Consorité et disjonction ............................................................................................... 13
+Mutation de parties ..................................................................................................... 14
 Capacité d'ester ........................................................................................................... 15
-Représentation et assistance ....................................................................................... 16
+Représentation et assistance ...................................................................................... 16
 Mandataires ................................................................................................................. 17
-Droit à l'assistance judiciaire ........................................................................................ 18
-Convenances ............................................................................................................... 19
+Droit à l'assistance judiciaire........................................................................................ 18
+Convenances............................................................................................................... 19
 CHAPITRE III : Principes de l'activité administrative
 Légalité ........................................................................................................................ 20
 Opportunité .................................................................................................................. 21
 Intérêt public ................................................................................................................ 22
 Pesée des intérêts ....................................................................................................... 23
-Proportionnalité ............................................................................................................ 24
-Egalité .......................................................................................................................... 25
-Bonne foi...................................................................................................................... 26
-Non-rétroactivité........................................................................................................... 27
+Proportionnalité............................................................................................................ 24
+Egalité.......................................................................................................................... 25
+Bonne foi ..................................................................................................................... 26
+Non-rétroactivité .......................................................................................................... 27
 Diligence ...................................................................................................................... 28
-Efficacité et économie .................................................................................................. 29
-
-58
-
-175.1
-
-Article
-TITRE DEUXIEME : Règles générales de procédure
-CHAPITRE PREMIER : Compétence
-Principe........................................................................................................................ 30
-Examen d'office, transmission et échange de vues ..................................................... 31
-Décision et recours ..................................................................................................... 32
-Conflits entre autorités administratives ....................................................................... 33
-Conflits au sein de la juridiction administrative ............................................................ 34
-Conflits entre autorités administratives et juridiction administrative ............................. 35
-Conflits avec la justice civile ou pénale....................................................................... 36
-Conflits relatifs à la compétence de la Cour constitutionnelle...................................... 37
-Procédure .................................................................................................................... 38
-CHAPITRE II : Récusation
-Motifs ........................................................................................................................... 39
-Requête ....................................................................................................................... 40
-Autorité de récusation.................................................................................................. 41
-Décision ....................................................................................................................... 42
-Recours ....................................................................................................................... 43
-CHAPITRE III: Délais
-Computation ................................................................................................................ 44
-Féries......................................................................................................................... 44a
-Observation ................................................................................................................. 45
-Inobservation ............................................................................................................... 46
-Abréviation et prolongation .......................................................................................... 47
-Restitution.................................................................................................................... 48
-CHAPITRE IV : Déroulement et formes de la procédure
-Début de la procédure ................................................................................................. 49
-Préparation de la décision ........................................................................................... 50
-Mesures provisionnelles .............................................................................................. 51
-Suspension .................................................................................................................. 52
-Classement.................................................................................................................. 53
-Procédure écrite et orale ............................................................................................. 54
-Convocations ............................................................................................................... 55
-Langue......................................................................................................................... 56
-Communications aux parties........................................................................................ 57
+Efficacité et économie.................................................................................................. 29
 
 59
 
 175.1
 
 Article
+TITRE DEUXIEME : Règles générales de procédure
+CHAPITRE PREMIER : Compétence
+Principe ........................................................................................................................ 30
+Examen d'office, transmission et échange de vues ..................................................... 31
+Décision et recours ..................................................................................................... 32
+Conflits entre autorités administratives ....................................................................... 33
+Conflits au sein de la juridiction administrative............................................................. 34
+Conflits entre autorités administratives et juridiction administrative ............................. 35
+Conflits avec la justice civile ou pénale ....................................................................... 36
+Conflits relatifs à la compétence de la Cour constitutionnelle ...................................... 37
+Procédure .................................................................................................................... 38
+CHAPITRE II : Récusation
+Motifs ........................................................................................................................... 39
+Requête ....................................................................................................................... 40
+Autorité de récusation .................................................................................................. 41
+Décision ....................................................................................................................... 42
+Recours........................................................................................................................ 43
+CHAPITRE III: Délais
+Computation................................................................................................................. 44
+Féries ......................................................................................................................... 44a
+Observation.................................................................................................................. 45
+Inobservation................................................................................................................ 46
+Abréviation et prolongation .......................................................................................... 47
+Restitution .................................................................................................................... 48
+CHAPITRE IV : Déroulement et formes de la procédure
+Début de la procédure.................................................................................................. 49
+Préparation de la décision............................................................................................ 50
+Mesures provisionnelles............................................................................................... 51
+Suspension .................................................................................................................. 52
+Classement .................................................................................................................. 53
+Procédure écrite et orale.............................................................................................. 54
+Convocations ............................................................................................................... 55
+Langue ......................................................................................................................... 56
+Communications aux parties ........................................................................................ 57
+
+60
+
+175.1
+
+Article
 CHAPITRE V : Etablissement des faits
-Principe ........................................................................................................................ 58
-Moyens de preuve....................................................................................................... 59
+Principe........................................................................................................................ 58
+Moyens de preuve ...................................................................................................... 59
 Collaboration des parties ............................................................................................. 60
-Production de pièces.................................................................................................... 61
-Entraide administrative................................................................................................ 62
-Audition des témoins.................................................................................................... 63
-Devoir de témoigner..................................................................................................... 64
+Production de pièces ................................................................................................... 61
+Entraide administrative ............................................................................................... 62
+Audition des témoins ................................................................................................... 63
+Devoir de témoigner .................................................................................................... 64
 Secret des informations ............................................................................................... 65
-Contestations ............................................................................................................... 66
-Obstruction à l'administration des preuves................................................................... 67
-Libre appréciation des preuves .................................................................................... 68
+Contestations............................................................................................................... 66
+Obstruction à l'administration des preuves .................................................................. 67
+Libre appréciation des preuves.................................................................................... 68
 Droit subsidiaire ........................................................................................................... 69
 CHAPITRE VI : Application du droit
-Principe ........................................................................................................................ 70
-Contrôle préalable....................................................................................................... 71
-Réserve........................................................................................................................ 72
+Principe........................................................................................................................ 70
+Contrôle préalable ...................................................................................................... 71
+Réserve ....................................................................................................................... 72
 CHAPITRE VII : Droit des parties d'être entendues
-Principe ........................................................................................................................ 73
+Principe........................................................................................................................ 73
 Exceptions ................................................................................................................... 74
 Droit d'allégation .......................................................................................................... 75
-Participation à l'administration des preuves ................................................................. 76
-Audition de la partie adverse........................................................................................ 77
+Participation à l'administration des preuves................................................................. 76
+Audition de la partie adverse ....................................................................................... 77
 Droit à l'information ...................................................................................................... 78
-Consultation du dossier................................................................................................ 79
+Consultation du dossier ............................................................................................... 79
 Exceptions ................................................................................................................... 80
-Prise en considération des pièces confidentielles ........................................................ 81
-Indemnité équitable...................................................................................................... 82
+Prise en considération des pièces confidentielles........................................................ 81
+Indemnité équitable ..................................................................................................... 82
 CHAPITRE VIII : Décision
-Examen des conditions de recevabilité ........................................................................ 83
-Examen du fond ........................................................................................................... 84
-Contenu de la décision................................................................................................. 85
-Motivation et indication des voies de droit.................................................................... 86
+Examen des conditions de recevabilité........................................................................ 83
+Examen du fond........................................................................................................... 84
+Contenu de la décision ................................................................................................ 85
+Motivation et indication des voies de droit ................................................................... 86
 Notification ................................................................................................................... 87
-Notification par la voie officielle .................................................................................... 88
+Notification par la voie officielle.................................................................................... 88
 Notification irrégulière .................................................................................................. 89
-60
+61
 
 175.1
 
@@ -3599,37 +3626,37 @@ Article
 TITRE TROISIEME : Procédures devant les autorités administratives
 CHAPITRE PREMIER : Procédures spéciales
 Modification et révocation ............................................................................................ 90
-Demande en reconsidération....................................................................................... 91
+Demande en reconsidération ....................................................................................... 91
 Procédure de constatation ........................................................................................... 92
-Dénonciation................................................................................................................ 93
+Dénonciation ................................................................................................................ 93
 CHAPITRE II : Procédure d'opposition
-Principe........................................................................................................................ 94
+Principe ........................................................................................................................ 94
 Exceptions ................................................................................................................... 95
-Relation avec la procédure de recours ........................................................................ 96
-Qualité pour former opposition..................................................................................... 97
+Relation avec la procédure de recours......................................................................... 96
+Qualité pour former opposition ..................................................................................... 97
 Forme et délais ............................................................................................................ 98
-Effet suspensif ............................................................................................................. 99
-Intérêt de tiers............................................................................................................ 100
+Effet suspensif.............................................................................................................. 99
+Intérêt de tiers ............................................................................................................ 100
 Motifs ......................................................................................................................... 101
-Compétence .............................................................................................................. 102
-Délai pour statuer ..................................................................................................... 103
-Pouvoir de décision ................................................................................................... 104
+Compétence............................................................................................................... 102
+Délai pour statuer...................................................................................................... 103
+Pouvoir de décision.................................................................................................... 104
 Retrait ........................................................................................................................ 105
-Rapport au Gouvernement ........................................................................................ 106
+Rapport au Gouvernement......................................................................................... 106
 Prescriptions spéciales .............................................................................................. 107
 CHAPITRE III : Procédure d'exécution
-Autorités d'exécution.................................................................................................. 108
-Caractère exécutoire ................................................................................................ 109
-Poursuite pour dettes................................................................................................. 110
+Autorités d'exécution .................................................................................................. 108
+Caractère exécutoire................................................................................................. 109
+Poursuite pour dettes ................................................................................................. 110
 Autres moyens de contrainte ..................................................................................... 111
-Proportionnalité.......................................................................................................... 112
+Proportionnalité .......................................................................................................... 112
 CHAPITRE IV : Restitution de l'indu
-Restitution d'office...................................................................................................... 113
-Demande de restitution.............................................................................................. 114
-Intérêts....................................................................................................................... 115
+Restitution d'office ...................................................................................................... 113
+Demande de restitution .............................................................................................. 114
+Intérêts ....................................................................................................................... 115
 Prescriptions spéciales .............................................................................................. 116
 
-61
+62
 
 175.1
 
@@ -3641,179 +3668,183 @@ Définitions ...................................................................
 Objet .......................................................................................................................... 118
 Décisions finales, préjudicielles et incidentes ............................................................ 119
 Qualité pour recourir .................................................................................................. 120
-Délais ......................................................................................................................... 121
+Délais......................................................................................................................... 121
 Motifs du recours de droit administratif ...................................................................... 122
 Motifs du recours administratif ................................................................................... 123
-Motifs de recours en matière d'exécution................................................................... 124
+Motifs de recours en matière d'exécution .................................................................. 124
 Déni de justice ou retard injustifié .............................................................................. 125
-Mémoire de recours ................................................................................................... 126
-Contenu du mémoire.................................................................................................. 127
+Mémoire de recours................................................................................................... 126
+Contenu du mémoire ................................................................................................. 127
 Informalités ................................................................................................................ 128
-Mémoire complémentaire........................................................................................... 129
+Mémoire complémentaire .......................................................................................... 129
 Nouveaux moyens ..................................................................................................... 130
 Modification des conclusions ..................................................................................... 131
-Effet suspensif et mesures provisionnelles ................................................................ 132
+Effet suspensif et mesures provisionnelles................................................................ 132
 Effet dévolutif ............................................................................................................. 133
-Nouvel examen par l'autorité de première instance .................................................. 134
+Nouvel examen par l'autorité de première instance.................................................. 134
 Echange d'écritures .................................................................................................. 135
 Débats et délibérations .............................................................................................. 136
-Experts....................................................................................................................... 137
+Experts ...................................................................................................................... 137
 Conciliation ................................................................................................................ 138
-Incompatibilités relatives à l'instruction et au jugement.............................................. 139
-Retrait du recours....................................................................................................... 140
+Incompatibilités relatives à l'instruction et au jugement ............................................. 139
+Retrait du recours ...................................................................................................... 140
 Procédure d'examen sommaire ................................................................................ 141
 Juge unique ............................................................................................................... 142
-Pouvoir de décision.................................................................................................... 143
+Pouvoir de décision ................................................................................................... 143
 Décision ..................................................................................................................... 144
-Dispositions complémentaires.................................................................................... 145
+Dispositions complémentaires ................................................................................... 145
 SECTION 2 : L'action de droit administratif
-Définition .................................................................................................................... 146
+Définition.................................................................................................................... 146
 Cas d'action ............................................................................................................... 147
-Qualité pour introduire action ..................................................................................... 148
-Procédure préalable................................................................................................... 149
-Litispendance ............................................................................................................. 150
-62
+Qualité pour introduire action..................................................................................... 148
+Procédure préalable .................................................................................................. 149
+Litispendance............................................................................................................. 150
+63
 
 175.1
 
 Article
 Demande reconventionnelle ........................................................................................... 151
-Valeur litigieuse ......................................................................................................... 152
-Conciliation et transaction.......................................................................................... 153
+Valeur litigieuse.......................................................................................................... 152
+Conciliation et transaction .......................................................................................... 153
 Plaidoiries .................................................................................................................. 154
 Juge unique ............................................................................................................... 155
 Pouvoir d'examen ...................................................................................................... 156
-Dispositions complémentaires ................................................................................... 157
+Dispositions complémentaires.................................................................................... 157
 CHAPITRE II : Instances ordinaires de la juridiction administrative
 SECTION 1 :Le juge administratif et la Cour administrative statuant sur recours de
 droit administratif
-Compétence générale du juge administratif .............................................................. 158
-Compétences d'attribution du juge administratif ........................................................ 159
-Compétence de la Cour administrative...................................................................... 160
+Compétence générale du juge administratif............................................................... 158
+Compétences d'attribution du juge administratif......................................................... 159
+Compétence de la Cour administrative ...................................................................... 160
 (article 161 abrogé)
 Irrecevabilité
-I. En général .............................................................................................................. 162
+I. En général............................................................................................................... 162
 (article 163 abrogé)
 II. Selon la nature des décisions ................................................................................ 164
 Subsidiarité ................................................................................................................ 165
 SECTION 2 :Le juge administratif et la Cour administrative statuant sur action de droit
 administratif
 L'action devant le juge administratif .......................................................................... 166
-L'action devant la Cour administrative ....................................................................... 167
+L'action devant la Cour administrative........................................................................ 167
 Subsidiarité ................................................................................................................ 168
 SECTION 3 : Les litiges relatifs à la sécurité sociale
-Chambre des assurances .......................................................................................... 169
-Tribunaux arbitraux.................................................................................................... 170
-Réserve ..................................................................................................................... 171
+Cour des assurances ................................................................................................. 169
+Tribunaux arbitraux .................................................................................................... 170
+Réserve...................................................................................................................... 171
 CHAPITRE III: Instances spéciales de la juridiction administrative
 SECTION 1 : Gouvernement et autres instances spéciales
-Recours au Gouvernement........................................................................................ 172
-Recours auprès d'instances spéciales....................................................................... 173
-
-63
-
-175.1
-
-Article
-SECTION 2 : Commission cantonale des recours en matière d'impôts
-Compétence............................................................................................................... 174
-Organisation et procédure.......................................................................................... 175
-Recours...................................................................................................................... 176
-TITRE CINQUIEME : Juridiction constitutionnelle
-CHAPITRE PREMIER : Contrôle de la constitutionnalité des lois
-Principe ...................................................................................................................... 177
-Requérants ................................................................................................................ 178
-Délai........................................................................................................................... 179
-Publicité ..................................................................................................................... 180
-Incidence sur le référendum....................................................................................... 181
-Procédure .................................................................................................................. 182
-Procédure sommaire................................................................................................. 183
-Jonction des requêtes ................................................................................................ 184
-Pouvoir d'examen ..................................................................................................... 185
-Arrêt ........................................................................................................................... 186
-Loi conforme au droit fédéral et à la Constitution cantonale ...................................... 187
-Loi contraire ............................................................................................................... 188
-Loi partiellement contraire.......................................................................................... 189
-CHAPITRE II : Le contrôle de la validité des décrets et des autres actes législatifs
-Principe ...................................................................................................................... 190
-Requête concernant les actes cantonaux .................................................................. 191
-Requête concernant les actes communaux et intercommunaux ................................ 192
-Exclusion.................................................................................................................... 193
-Délais ......................................................................................................................... 194
-Procédure .................................................................................................................. 195
-Pouvoir d'examen ..................................................................................................... 196
-Effets de l'arrêt ........................................................................................................... 197
-CHAPITRE III : Litiges relatifs à l'autonomie des collectivités et établissements publics
-Recours...................................................................................................................... 198
-Délai........................................................................................................................... 199
-Pouvoir d'examen ...................................................................................................... 200
-Procédure .................................................................................................................. 201
+Recours au Gouvernement ........................................................................................ 172
+Recours auprès d'instances spéciales ....................................................................... 173
 
 64
 
 175.1
 
 Article
-CHAPITRE IV : Contentieux électoral
-Compétence .............................................................................................................. 202
-Pouvoir d'examen ..................................................................................................... 203
-Procédure .................................................................................................................. 204
-CHAPITRE V : Conflits de compétence
-Dispositions réservées; compétences de la Cour ...................................................... 205
-Echange de vues ....................................................................................................... 206
-Arrêt........................................................................................................................... 207
-TITRE SIXIEME : Revision et interprétation
-CHAPITRE PREMIER : Revision
-Motifs ......................................................................................................................... 208
-Délais......................................................................................................................... 209
-Requête ..................................................................................................................... 210
-Procédure .................................................................................................................. 211
-Décision ..................................................................................................................... 212
-CHAPITRE II : Interprétation et rectification
-Interprétation.............................................................................................................. 213
-Rectification ............................................................................................................... 214
-TITRE SEPTIEME : Frais de procédure et dépens
-CHAPITRE PREMIER : Frais de procédure
-Principe...................................................................................................................... 215
-Calcul......................................................................................................................... 216
-Avances de frais et sûretés
-a) En général ............................................................................................................. 217
-b) Devant les instances ordinaires de la juridiction administrative ........................... 217a
-Frais dans les procédures administratives de première instance et d'opposition .... 218
-Frais dans les autres procédures............................................................................. 219
-Répartition et solidarité .............................................................................................. 220
-Réduction .................................................................................................................. 221
-Remise ...................................................................................................................... 222
-Exemptions ................................................................................................................ 223
+SECTION 2 : Commission cantonale des recours en matière d'impôts
+Compétence .............................................................................................................. 174
+Organisation et procédure ......................................................................................... 175
+Recours ..................................................................................................................... 176
+TITRE CINQUIEME : Juridiction constitutionnelle
+CHAPITRE PREMIER : Contrôle de la constitutionnalité des lois
+Principe...................................................................................................................... 177
+Requérants ................................................................................................................ 178
+Délai .......................................................................................................................... 179
+Publicité ..................................................................................................................... 180
+Incidence sur le référendum ...................................................................................... 181
+Procédure .................................................................................................................. 182
+Procédure sommaire ................................................................................................ 183
+Jonction des requêtes................................................................................................ 184
+Pouvoir d'examen ..................................................................................................... 185
+Arrêt........................................................................................................................... 186
+Loi conforme au droit fédéral et à la Constitution cantonale ...................................... 187
+Loi contraire ............................................................................................................... 188
+Loi partiellement contraire ......................................................................................... 189
+CHAPITRE II : Le contrôle de la validité des décrets et des autres actes législatifs
+Principe...................................................................................................................... 190
+Requête concernant les actes cantonaux.................................................................. 191
+Requête concernant les actes communaux et intercommunaux................................ 192
+Exclusion ................................................................................................................... 193
+Délais......................................................................................................................... 194
+Procédure .................................................................................................................. 195
+Pouvoir d'examen ..................................................................................................... 196
+Effets de l'arrêt........................................................................................................... 197
+CHAPITRE III : Litiges relatifs à l'autonomie des collectivités et établissements publics
+Recours ..................................................................................................................... 198
+Délai .......................................................................................................................... 199
+Pouvoir d'examen ...................................................................................................... 200
+Procédure .................................................................................................................. 201
+
 65
 
 175.1
 
 Article
+CHAPITRE IV : Contentieux électoral
+Compétence............................................................................................................... 202
+Pouvoir d'examen ..................................................................................................... 203
+Procédure .................................................................................................................. 204
+CHAPITRE V : Conflits de compétence
+Dispositions réservées; compétences de la Cour ...................................................... 205
+Echange de vues ....................................................................................................... 206
+Arrêt ........................................................................................................................... 207
+TITRE SIXIEME : Revision et interprétation
+CHAPITRE PREMIER : Revision
+Motifs ......................................................................................................................... 208
+Délais ......................................................................................................................... 209
+Requête ..................................................................................................................... 210
+Procédure .................................................................................................................. 211
+Décision ..................................................................................................................... 212
+CHAPITRE II : Interprétation et rectification
+Interprétation .............................................................................................................. 213
+Rectification ............................................................................................................... 214
+TITRE SEPTIEME : Frais de procédure et dépens
+CHAPITRE PREMIER : Frais de procédure
+Principe ...................................................................................................................... 215
+Calcul ......................................................................................................................... 216
+Avances de frais et sûretés
+a) En général.............................................................................................................. 217
+b) Devant les instances ordinaires de la juridiction administrative ........................... 217a
+Frais dans les procédures administratives de première instance et d'opposition..... 218
+Frais dans les autres procédures ............................................................................. 219
+Répartition et solidarité .............................................................................................. 220
+Réduction................................................................................................................... 221
+Remise....................................................................................................................... 222
+Exemptions ................................................................................................................ 223
+66
+
+175.1
+
+Article
 CHAPITRE II : Dépens
-Principe ...................................................................................................................... 224
-Calcul ......................................................................................................................... 225
+Principe...................................................................................................................... 224
+Calcul......................................................................................................................... 225
 Dépens dans les procédures administratives de première instance et d'opposition .. 226
-Dépens dans les autres procédures.......................................................................... 227
+Dépens dans les autres procédures ......................................................................... 227
 Retrait ........................................................................................................................ 228
 Répartition et compensation ...................................................................................... 229
 Cas des collectivités publiques .................................................................................. 230
 CHAPITRE III : Dispositions particulières
-Chambre des assurances et Cour constitutionnelle ................................................... 231
+Cour des assurances et Cour constitutionnelle.......................................................... 231
 Frais et dépens de la personne admise au bénéfice de l'assistance judiciaire .......... 232
-Frais et dépens de la partie adverse en cas d'assistance judiciaire........................... 233
-Recours concernant les frais et dépens ..................................................................... 234
-Renvoi........................................................................................................................ 235
+Frais et dépens de la partie adverse en cas d'assistance judiciaire .......................... 233
+Recours concernant les frais et dépens..................................................................... 234
+Renvoi ....................................................................................................................... 235
 TITRE HUITIEME : Dispositions transitoires et finales
 CHAPITRE PREMIER : Dispositions transitoires
-Dévolution administrative ........................................................................................... 236
-Décisions entrées en force......................................................................................... 237
-Procédures en cours .................................................................................................. 238
-Acheminement des dossiers ...................................................................................... 239
-Recours devant le Gouvernement selon l'ancien droit ............................................. 239a
+Dévolution administrative........................................................................................... 236
+Décisions entrées en force ........................................................................................ 237
+Procédures en cours.................................................................................................. 238
+Acheminement des dossiers...................................................................................... 239
+Recours devant le Gouvernement selon l'ancien droit............................................. 239a
 CHAPITRE II : Dispositions finales
-Clause abrogatoire..................................................................................................... 240
+Clause abrogatoire .................................................................................................... 240
 Référendum ............................................................................................................... 241
-Entrée en vigueur....................................................................................................... 242
+Entrée en vigueur ...................................................................................................... 242
 
-66
+67
+
+175.1
+
+68
