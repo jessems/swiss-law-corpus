@@ -1,140 +1,132 @@
 ---
 jurisdiction: "GE"
 number: "M 5 30.01"
-title: "Règlement d'exécution de la loi visant à encourager l'implantation, la sauvegarde et l'entretien de surfaces de compensation écologique"
+title: "Règlement d'application de la loi visant à promouvoir des mesures en faveur de la biodiversité et de la qualité du paysage en agriculture"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/174391/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/174393/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31326"
 format: "pdf"
 ---
 
-Règlement d'exécution de la loi visant à
-encourager l'implantation, la sauvegarde et
-l'entretien de surfaces de compensation
-écologique(6)
-(RECE)
+Règlement d'application de la loi visant à
+promouvoir des mesures en faveur de la
+biodiversité et de la qualité du paysage en
+agriculture
+(RMBA)
 
 M 5 30.01
 
 Tableau historique
-du 20 février 2002
-(Entrée en vigueur : 28 février 2002)
+du 14 janvier 2015
+(Entrée en vigueur : 1 er janvier 2015)
 
-Le CONSEIL D’ÉTAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi visant à promouvoir des mesures en faveur de la biodiversité et de la qualité du paysage en agriculture, du 14 novembre 2014 (ci-après : la loi),
 arrête :
 
 Chapitre I Dispositions générales
-Art. 1 (4) Autorités compétentes
-1 Le département chargé de l'agriculture (ci-après : département) est chargé de l'application de la loi visant à encourager l'implantation, la sauvegarde et l'entretien de surfaces de
-compensation écologique, du 19 mai 1995 (ci‑après : la loi), ainsi que du présent règlement.
-2 L’entité du département chargée de l'agriculture collabore avec celle chargée de la nature, en particulier pour l'examen des demandes et les contrôles relatifs à l'application de
-l'ordonnance sur la promotion régionale de la qualité et de la mise en réseau des surfaces de compensation écologique dans l'agriculture, du 4 avril 2001 (ci-après : l’ordonnance sur la
-qualité écologique).
-3 Le département sollicite le préavis de la commission consultative prévue à l'article 10 de la loi (ci-après : la commission), lorsque la demande qui lui est soumise concerne des
-surfaces de compensation écologique non définies, admises par le département (article 4, lettre i, du présent règlement), ainsi que pour l'approbation de réseaux et de projets agroenvironnementaux (article 16 du présent règlement).
-4 Le département établit des directives d'application du présent règlement.
+Art. 1 Autorités compétentes
+1 Le département chargé de l'agriculture, soit pour lui la direction générale de l'agriculture (ci-après : la direction générale) est chargé de l'exécution de la loi et du présent règlement.
+2 La direction générale collabore avec la direction générale de la nature et du paysage, en particulier pour l'examen des demandes et les contrôles relatifs aux contributions pour la
+mise en réseau allouées en application de l'ordonnance fédérale sur les paiements directs versés dans l'agriculture, du 23 octobre 2013 (ci-après : l'ordonnance fédérale).
+3 La direction générale établit des directives d'application du présent règlement (ci-après : directives).
 Art. 2 Bénéficiaires
-Les exploitants qui désirent bénéficier des contributions doivent répondre aux définitions et critères fixés par l'ordonnance sur les paiements directs versés dans l’agriculture, du 7
-décembre 1998 (ci-après : l’ordonnance), en matière de compensation écologique.
-Art. 3 (4) Exclusion des contributions
-Les contributions peuvent être réduites ou supprimées en cas de non respect de la législation applicable en la matière.
+Les exploitants agricoles (ci-après : exploitants) qui désirent bénéficier des contributions doivent répondre aux définitions et critères fixés par les ordonnances fédérales en la matière.
 
-Chapitre II Surfaces de compensation écologique
-Art. 4 Définition
-Sont considérés comme des surfaces de compensation écologique, au sens du présent règlement :
-a) les bandes culturales extensives;
-b) les haies, les bosquets champêtres et les haies basses;
-c) les prairies peu intensives, les praires extensives et les prairies extensives fleuries semées;
-d) les surfaces à litière;
-e) les pâturages extensifs;(4)
-f) les surfaces viticoles présentant une biodiversité naturelle; (4)
-g) les arbres fruitiers haute-tige (y compris les noyers et les châtaigniers); (4)
-h) les arbres isolés;(4)
-i) d'autres surfaces de compensation écologique admises par le département. (4)
-Art. 5 Bandes culturales extensives
-1 Les conditions et charges prévues dans l'ordonnance s'appliquent.
-2 Le montant de la contribution annuelle est de 2 000 F par hectare.
-Art. 6 Haies et bosquets champêtres de qualité
-1 Des contributions sont allouées lorsque les exigences minimales en matière de qualité, selon l'ordonnance sur la qualité écologique, sont respectées.
-2 Le montant de la contribution annuelle est de 2 000 F par hectare. (4)
-Art. 7 Création de haies basses
-1 Des contributions sont allouées pour la création de haies basses composées d'essences indigènes agréées. Les haies doivent être maintenues en place pendant 10 ans et être
-plantées sur des terres assolées. Le règlement sur la conservation de la végétation arborée, du 27 octobre 1999, ne leur est pas applicable.
-2 Les conditions et charges prévues par l'ordonnance s'appliquent.
-3 Le choix du site d'implantation d'une haie basse doit être approuvé par le département. (4)
-4 Le montant de la contribution annuelle est de 3 500 F par hectare pendant 10 ans. (4)
-Art. 8 Fauche tardive des prairies
-1 Des contributions sont allouées pour les prairies peu intensives, extensives et extensives fleuries semées qui ne sont pas fauchées avant le 15 juillet.
-2 Les conditions et charges prévues par l'ordonnance s'appliquent.
-3 Le montant de la contribution annuelle est de 200 F par hectare.
-Art. 9 Prairies et surfaces à litière de qualité
-1 Des contributions sont allouées lorsque les exigences minimales en matière de qualité, prévues par l'ordonnance sur la qualité écologique, sont respectées.
-2 Le montant de la contribution annuelle est de 1 000 à 2 000 F par hectare, selon la qualité écologique. (4)
-Art. 10 Prairies extensives fleuries semées
-1 Les semences doivent contenir un mélange botanique hautement diversifié et faire partie de la liste de référence établie annuellement par le département. (4)
-2 Les conditions et charges de l'ordonnance s'appliquent.
-3 Le choix du site d'implantation de la prairie extensive fleurie doit être approuvé par le département. (4)
-4 Le montant de la contribution annuelle est de 1 500 F par hectare pendant 6 ans.
-5 Le coût des semences est remboursé une seule fois pendant la durée du contrat, sur présentation de la facture, à raison de 80%, mais au maximum à 2 500 F par hectare.
-Art. 10A(4) Pâturages extensifs de qualité
-1 Des contributions sont allouées lorsque les exigences minimales en matière de qualité, prévues par l'ordonnance sur la qualité écologique, sont respectées.
-2 Le montant de la contribution annuelle est de 500 F par hectare.
-Art. 10B(4) Surfaces viticoles présentant une biodiversité naturelle
-1 Des contributions sont allouées lorsque les exigences minimales en matière de qualité, prévues par l'ordonnance sur la qualité écologique, sont respectées.
-2 Le montant de la contribution annuelle est de 1 000 F par hectare.
-Art. 11 Arbres fruitiers haute-tige
-1 Les conditions et charges prévues par l'ordonnance s'appliquent.
-2 Une contribution de 15 F par arbre et par an est allouée, pour un nombre d'arbres maximum de 19 par exploitation.
-Art. 12 Vergers d'arbres fruitiers haute-tige
-
-1 Les conditions et charges prévues par l'ordonnance sur la qualité écologique s'appliquent.
-2 Une contribution de 30 F par arbre est allouée. (4)
-Art. 13(4) Arbres isolés
-1 Une contribution est allouée pour les arbres isolés indigènes, ainsi que pour les arbres fruitiers haute-tige qui sont situés en plein champ sur des terres ouvertes, à l'exception des
-jachères, et pour autant que les conditions et charges fixées dans les directives soient respectées.
+Chapitre II Mesures en faveur de la biodiversité
+Section 1 Contributions pour la qualité de la biodiversité
+Art. 3 Définitions
+1 Les surfaces de promotion de la biodiversité pouvant bénéficier de contributions sont définies par l'ordonnance fédérale, qui fixe des niveaux de qualité notamment en fonction des
+conditions et charges exigées.
+2 En sus, le canton peut allouer des contributions pour les mesures désignées ci-après.
+3 L'exploitant est tenu d'exploiter les surfaces conformément aux exigences pendant une durée d'engagement fixée par l'ordonnance fédérale ou le présent règlement.
+Art. 4 Bandes culturales extensives
+1 Les conditions et charges prévues dans l'ordonnance fédérale pour la qualité I s'appliquent.
+2 En complément à la contribution fédérale, le canton verse une contribution annuelle de 2 000 F par hectare.
+Art. 5 Fauche tardive des prairies
+1 Des contributions sont allouées pour les prairies constituant des surfaces de promotion de la biodiversité au sens de l'ordonnance fédérale qui ne sont pas fauchées avant le 15
+juillet.
+2 Le montant de la contribution annuelle est de 400 F par hectare.
+Art. 6 Haies basses
+1 Des contributions sont allouées pour la création de haies basses composées exclusivement d'arbustes indigènes agréés et dont le site d'implantation a été approuvé par la direction
+générale.
+2 Les conditions et charges prévues dans l'ordonnance fédérale pour la qualité I, concernant les haies et bosquets, s'appliquent.
+3 En complément à la contribution fédérale, le canton verse une contribution annuelle de 3 500 F par hectare pendant les 8 premières années.
+4 La contribution cantonale n'est pas cumulable avec celle prévue par l'ordonnance fédérale pour la qualité II.
+5 Le règlement sur la conservation de la végétation arborée, du 27 octobre 1999, ne s'applique pas pendant la durée d'engagement.
+Art. 7 Prairies extensives, prairies peu intensives et surfaces à litière de qualité
+1 Les conditions et charges prévues dans l'ordonnance fédérale pour la qualité I et la qualité II s'appliquent.
+2 En complément à la contribution fédérale, le canton verse un montant maximal annuel de 1 000 F par hectare aux conditions prévues par les directives.
+Art. 8 Prairies extensives fleuries semées
+1 Les conditions et charges de l'ordonnance fédérale pour la qualité I, concernant les prairies extensives, s'appliquent.
+2 Les espèces utilisées pour l'ensemencement doivent provenir d'un mélange botanique hautement diversifié ou de foin de prairies de longue durée. Les détails techniques sont
+spécifiés dans les directives.
+3 Le choix du site d'implantation de la prairie extensive fleurie doit être approuvé par la direction générale.
+4 En complément à la contribution fédérale, le canton verse une contribution annuelle de 1 500 F par hectare pendant les 4 premières années.
+5 La contribution cantonale n'est pas cumulable avec celle prévue par l'ordonnance fédérale pour la qualité II.
+Art. 9 Arbres fruitiers haute-tige
+1 Les conditions et charges prévues par l'ordonnance fédérale pour la qualité I s'appliquent, à l’exception du nombre minimum d'arbres exigés par exploitation.
+2 Une contribution identique à celle prévue par l'ordonnance fédérale par arbre et par an est allouée, pour un nombre maximum de 19 arbres par exploitation.
+Art. 10 Arbres isolés sur terres ouvertes
+1 Une contribution est allouée pour les arbres isolés indigènes et les arbres fruitiers haute-tige, situés sur des terres ouvertes, à l'exception des jachères, pour autant que les conditions
+et charges fixées dans les directives soient respectées.
 2 Le montant de la contribution annuelle ne peut excéder 400 F par arbre.
-Art. 14 Autres surfaces de compensation écologique
-1 D'autres surfaces de compensation écologique, telles que surfaces rudérales, talus, dépressions inondées temporairement, surfaces labourées sans culture, peuvent bénéficier de
-contributions.
-2 Les demandes relatives à ces surfaces particulières font l'objet d'une décision du département. (4)
-Art. 15 Coûts d'implantation
-Les coûts relatifs à l'implantation de surfaces de compensation écologique peuvent faire l'objet d'un remboursement total ou partiel.
+Art. 11 Autres surfaces de promotion de la biodiversité
+1 D'autres surfaces de promotion de la biodiversité, telles que notamment les surfaces rudérales, talus, dépressions inondées temporairement, surfaces labourées sans culture,
+peuvent bénéficier de contributions.
+2 Des contributions peuvent également être allouées pour des surfaces sur lesquelles des essais sont effectués afin d'en améliorer la qualité.
+3 Une convention établie entre la direction générale et l'exploitant fixe le montant des contributions ainsi que les conditions et charges à respecter.
+Art. 12 Coûts d'implantation
+1 Pour les prairies extensives fleuries semées au sens de l'article 8, le coût de l'ensemencement est remboursé une seule fois pendant la durée d'engagement, à raison de 80%, mais
+au maximum à 3 500 F par hectare.
+2 Pour les autres surfaces de promotion de la biodiversité, une contribution peut être allouée en vue de couvrir tout ou partie des coûts d'implantation.
+3 Le remboursement est subordonné à la présentation de la facture des frais liés à l'ensemencement.
 
-Chapitre III Réseau et projet agro-environnementaux
-Art. 16(4) Contribution supplémentaire
-1 Le réseau ou le projet agro-environnemental doit être approuvé par le département.
-2 La création de surfaces de compensation écologique intégrées à un réseau ou à un projet agro-environnemental peut donner lieu au versement d'une contribution supplémentaire
-déterminée par le département.
-Art. 16A(4) Structures paysagères
-La création de structures améliorant le paysage et intégrées à un réseau ou un projet agro-environnemental peut donner lieu au versement d'une contribution déterminée par le
-département.
+Section 2 Contributions pour la mise en réseau des surfaces de promotion de la biodiversité et pour les projets agroenvironnementaux
+Art. 13 Définitions
+1 Par réseau, on entend un ensemble de surfaces de promotion de la biodiversité répondant aux conditions définies par l'ordonnance fédérale.
+
+2 Par projet agro-environnemental, on entend un ensemble de surfaces de promotion de la biodiversité regroupées de manière cohérente au sein d'un périmètre déterminé.
+Art. 14 Contributions
+1 Le réseau ou le projet agro-environnemental doit être approuvé par la direction générale.
+2 Les surfaces de promotion de la biodiversité intégrées à un réseau ou un projet agro-environnemental peuvent donner lieu au versement de contributions.
+3 Les conditions et charges, ainsi que le barème des contributions, sont fixés par voie de directive.
+
+Chapitre III Mesures en faveur de la qualité du paysage
+Art. 15 Contributions
+Les mesures de promotion de la qualité du paysage intégrées à un projet paysager peuvent donner lieu au versement d'une contribution, dont les principes sont fixés par l'ordonnance
+fédérale.
+Art. 16 Approbation du projet
+1 Le projet paysager doit être approuvé par les autorités cantonales compétentes, conformément aux exigences fixées par l'ordonnance fédérale et par la directive fédérale relative aux
+contributions à la qualité du paysage.
+2 La direction générale transmet un rapport de projet à la Confédération, laquelle autorise la mise en œuvre du projet.
 
 Chapitre IV Procédure
-Art. 17 Dépôt d'une demande.
-1 Les contributions pour des surfaces de compensation écologique sont octroyées à la demande du requérant.
-2 Les demandes sont déposées simultanément à celles relevant de l'ordonnance.
-Art. 17A(4) Expertises
-1 Préalablement au versement des contributions, une expertise est réalisée de manière à évaluer si les exigences découlant de l’ordonnance sur la qualité écologique sont respectées.
+Art. 17 Dépôt d'une demande
+1 Les contributions pour des mesures en faveur de la biodiversité et de la qualité du paysage sont octroyées à la demande du requérant.
+2 Sauf avis contraire de la direction générale, les demandes sont déposées simultanément à celles relevant de l'ordonnance fédérale.
+Art. 18 Expertise
+1 Préalablement au versement des contributions concernant le niveau de qualité II au sens de l'ordonnance fédérale, une expertise est réalisée de manière à évaluer le respect des
+exigences.
 2 Le coût de cette expertise peut être porté en tout ou partie à charge des exploitants agricoles.
-Art. 18(4) Contrôle
-1 Le département contrôle le respect des conditions et charges relatives aux différentes mesures.
-2 Il peut déléguer tout ou partie de cette tâche aux experts cantonaux à la culture des champs ou à toute autre personne compétente.
-Art. 19(4) Retrait de la demande
-1 L'exploitant qui ne veut ou ne peut plus respecter les conditions et charges imposées doit immédiatement retirer sa demande. Il en informe, par écrit, le département avant de prendre
-toute nouvelle mesure.
-2 Le département peut exiger la restitution des contributions indûment perçues.
-Art. 20(4) Décompte et paiement
-Le département effectue annuellement le décompte et le versement des contributions.
-Art. 21(5) Réglementation supplétive
+Art. 19 Contrôle
+1 La direction générale contrôle le respect des conditions et charges relatives aux différentes mesures.
+2 Elle peut déléguer tout ou partie de cette tâche aux experts cantonaux à la culture des champs ou à tout autre organe spécialisé.
+Art. 20 Retrait de la demande
+L'exploitant qui ne veut ou ne peut plus respecter les conditions et charges imposées doit immédiatement retirer sa demande. Il en informe, par écrit, la direction générale avant de
+prendre toute nouvelle mesure.
+Art. 21 Décompte et paiement
+La direction générale effectue annuellement le décompte et le versement des contributions.
+Art. 22 Réglementation supplétive
 Les dispositions du règlement d'application des ordonnances fédérales sur les paiements directs et les contributions à la culture des champs, du 30 mars 2011, sont applicables à titre
 supplétif.
 
 Chapitre V Dispositions finales et transitoires
-Art. 22 Clause abrogatoire
-Le règlement d'exécution de la loi visant à encourager l'implantation, la sauvegarde et l'entretien des surfaces de compensation écologique, du 22 novembre 1995, est abrogé.
-Art. 23 Entrée en vigueur
-Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+Art. 23 Clause abrogatoire
+Le règlement d'exécution de la loi visant à encourager l'implantation, la sauvegarde et l'entretien de surfaces de compensation écologique, du 20 février 2002, est abrogé.
+Art. 24 Entrée en vigueur
+Le présent règlement entre en vigueur avec effet au 1 er janvier 2015.
 
 RSG
 
@@ -144,34 +136,11 @@ Date d'adoption Entrée en vigueur
 
 M 5 30.01
 
-R d’exécution de la loi visant à encourager l’implantation, la sauvegarde et l’entretien de surfaces de
-compensation écologique
+R d'application de la loi visant à promouvoir des mesures en faveur de la biodiversité et de la qualité
+du paysage en agriculture
 
-20.02.2002
+14.01.2015
 
-28.02.2002
+Modification : néant
 
-28.02.2006
-30.05.2006
-11.11.2008
-19.11.2008
-
-28.02.2006
-30.05.2006
-11.11.2008
-27.11.2008
-
-30.03.2011
-03.06.2013
-
-07.04.2011
-03.06.2013
-
-Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (1)
-2. n.t. : rectification selon 7C/1, B 2 05 (1/2)
-3. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 1/3, 4/g, 7/3, 10/1, 10/3, 14/2, 16/1, 16/2, 18/1, 19/1, 19/2, 20)
-4. n. : (d. : 4/e-g >> 4/g-i) 4/e-f, 10A, 10B, 16A, 17A;
-n.t. : 1, 3, 4/i, 6/2, 7/3, 7/4, 9/2, 10/1, 10/3, 12/2, 13, 14/2, 16, 18, 19, 20
-5. n.t. : 21
-6. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement)
+01.01.2015
