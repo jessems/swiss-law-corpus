@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "431.02"
 title: "LOI d'application de la loi fédérale du 23 juin 2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes"
 lang: "fr"
-version: "2013-03-19"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cf153741-89ad-4a09-8084-348173f285c5/html"
+version: "2015-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3fe5bc6c-570d-4abd-bf0f-f153e33ce4e9/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24237"
 format: "portal-html"
 ---
@@ -55,7 +55,7 @@ décrète
 
 <sup>1</sup> L'échange des données prévues à l'article 6 LHR[^1] au sein du canton a lieu par l'intermédiaire de l'application informatique cantonale.
 
-<sup>2</sup> L'échange de données lors des arrivées, départs et autres mutations ainsi que la communication au registre cantonal des personnes se font en principe immédiatement, mais au minimum tous les 15 jours.
+<sup>2</sup> L'échange de données lors des arrivées, départs et autres mutations ainsi que la communication au registre cantonal des personnes se font immédiatement.
 
 <sup>3</sup> L'échange à l'intérieur comme à l'extérieur du canton se fait sous forme cryptée par voie électronique selon les modalités prévues par le droit fédéral.
 
@@ -63,28 +63,28 @@ décrète
 
 <sup>1</sup> Le Service livre les données du registre cantonal des personnes à l'Office fédéral de la statistique (ci-après : OFS) dans les délais et selon les modalités prévus par le droit fédéral.
 
-<sup>2</sup> Il les livre au service cantonal en charge de la statistique à l'exception des noms et prénoms des personnes figurant dans le registre.
+<sup>2</sup> Il les livre au service cantonal en charge de la statistique[^7] à l'exception des noms et prénoms des personnes figurant dans le registre.
 
 <sup>3</sup> Le service cantonal en charge de la statistique peut utiliser les données reçues à des fins statistiques.
 
-###### Art. 6 Accès aux données[^7]
+###### Art. 6 Accès aux données[^8]
 
-<sup>1</sup> Sous réserve de dispositions contraires de la présente loi, tous les services de l'Etat ont, dans l'exercice de leurs tâches légales, accès aux données du registre cantonal des personnes, sous réserve :
+<sup>1</sup> Sous réserve de dispositions contraires de la présente loi, tous les services de l'Etat ainsi que les notaires soumis à la loi vaudoise sur le notariat[^9] et la Caisse cantonale de compensation AVS ont, dans l'exercice de leurs tâches légales, accès aux données du registre cantonal des personnes, sous réserve :
 
-- des données mentionnées aux articles 4, alinéa 1 lettres e) et h) et 9, alinéa 1, lettres c) à e) de la loi sur le contrôle des habitants ;
+- des données mentionnées aux articles 4, alinéa 1, lettres e) et h) et 9, alinéa 1, lettres c) à e) de la loi sur le contrôle des habitants[^4] ;
 - des données relatives à la détention dans un établissement pénitentiaire.
 
-<sup>2</sup> Le service en charge de l'information sur le territoire a accès aux données mentionnées à l'article 9, alinéa 1 lettres c) et d) de la loi sur le contrôle des habitants.
+<sup>2</sup> Le service en charge de l'information sur le territoire a accès aux données mentionnées à l'article 9, alinéa 1 lettres c) et d) de la loi sur le contrôle des habitants[^4].
 
-<sup>3</sup> Le service en charge des droits politiques[^8] a accès aux données mentionnées à l'article 9, alinéa 1 lettre e) de la loi sur le contrôle des habitants.
+<sup>3</sup> Le service en charge des droits politiques[^7] a accès aux données mentionnées à l'article 9, alinéa 1 lettre e) de la loi sur le contrôle des habitants.
 
-<sup>4</sup> Le service en charge du recouvrement des sanctions judiciaires et des frais pénaux a accès aux données relatives à la détention dans un établissement pénitentiaire.
+<sup>4</sup> Le service en charge du recouvrement des sanctions judiciaires et des frais pénaux[^7] a accès aux données relatives à la détention dans un établissement pénitentiaire.
 
 <sup>5</sup> Les administrations communales ont les accès prévus à l'alinéa 1er. Elles ont cependant accès à toutes les données concernant leurs communes.
 
-<sup>6</sup> L'Administration cantonale des impôts et le service en charge de la population ont accès à toutes les données.
+<sup>6</sup> L'Administration cantonale des impôts et le service en charge de la population[^7] ont accès à toutes les données.
 
-<sup>7</sup> Les autorités mentionnées aux alinéas précédents peuvent accéder aux données au moyen d'une procédure d'appel. Elles ne peuvent transmettre à des tiers les données auxquelles elles ont accès.
+<sup>7</sup> Les autorités et personnes mentionnées aux alinéas précédents peuvent accéder aux données au moyen d'une procédure d'appel. Elles ne peuvent transmettre à des tiers les données auxquelles elles ont accès.
 
 # Chapitre IV Connexion et certification des applications informatiques
 
@@ -96,7 +96,7 @@ décrète
 
 <sup>1</sup> L'application informatique cantonale est certifiée par l'OFS.
 
-<sup>2</sup> Les communes utilisent un logiciel certifié par le service en charge de l'informatique cantonale[^9] et le tiennent à jour.
+<sup>2</sup> Les communes utilisent un logiciel certifié par le service en charge de l'informatique cantonale[^7] et le tiennent à jour.
 
 # Chapitre V Numéro d'assuré AVS
 
@@ -112,7 +112,7 @@ décrète
 
 ###### Art. 10 Numéro facultatif de logement
 
-<sup>1</sup> Afin de simplifier la mise à jour du lien personne-ménage-logement, les communes peuvent introduire une numérotation physique ou administrative des logements en complément de l'identificateur de logement (EWID) enregistré dans le registre des bâtiments (art. 8, al. 3 LHR[^1] - art. 12f LRF ).
+<sup>1</sup> Afin de simplifier la mise à jour du lien personne-ménage-logement, les communes peuvent introduire une numérotation physique ou administrative des logements en complément de l'identificateur de logement (EWID) enregistré dans le registre des bâtiments (art. 8, al. 3 LHR[^1] - art. 12f LRF[^11] ).
 
 <sup>2</sup> Dans ce cas, les propriétaires ou leurs mandataires indiquent ce numéro sur le contrat de bail.
 
@@ -148,10 +148,10 @@ décrète
 [^4]: Loi du 09.05.1983 sur le contrôle des habitants (BLV 142.01)
 [^5]: Règlement du 28.12.1983 d'application de la loi du 09.05.1983 sur le contrôle des habitants (BLV 142.01.1)
 [^6]: Historique: Modif. 2 du 09.12.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015)
-[^7]: Historique: Modif. 1 du 19.03.2013 (Modification Al. 1; entrée en vigueur au 19.03.2013) / Modif. 2 du 09.12.2014 (Modification Al. 1,7; entrée en vigueur au 01.01.2015) / Modif. 3 du 20.06.2023 (Modification Al. 2; entrée en vigueur au 01.10.2023; Introduction Al. 6bis; entrée en vigueur au 01.10.2023)
-[^8]: Service des communes et du logement
-[^9]: Direction des systèmes d'information
+[^7]: Voir l'organigramme de l'Etat de Vaud
+[^8]: Historique: Modif. 1 du 19.03.2013 (Modification Al. 1; entrée en vigueur au 19.03.2013) / Modif. 2 du 09.12.2014 (Modification Al. 1,7; entrée en vigueur au 01.01.2015) / Modif. 3 du 20.06.2023 (Modification Al. 2; entrée en vigueur au 01.10.2023; Introduction Al. 6bis; entrée en vigueur au 01.10.2023)
+[^9]: Loi du 29.06.2004 sur le notariat (BLV 178.11)
 [^10]: Historique: Modif. 1 du 19.03.2013 (Modification Al. t,1-2; entrée en vigueur au 19.03.2013; Introduction Al. 3; entrée en vigueur au 19.03.2013)
-[^11]: Loi du 29.06.2004 sur le notariat (BLV 178.11)
-[^12]: Loi du 09.10.2012 sur le registre foncier ( BLV 211.61)
-[^13]: Voir l'organigramme de l'Etat de Vaud
+[^11]: Loi du 09.10.2012 sur le registre foncier ( BLV 211.61)
+[^12]: Service des communes et du logement
+[^13]: Direction des systèmes d'information
