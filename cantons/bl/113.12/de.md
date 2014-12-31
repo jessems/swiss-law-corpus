@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "113.12"
 title: "Verordnung betreffend die Regelung des Kleingrenzverkehrs zwischen Frankreich und dem Kanton Basel-Landschaft"
 lang: "de"
-version: "2003-06-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/113.12/versions/950/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/113.12/versions/960/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3238"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>betreffend die Regelung des Kleingrenzverkehrs zwischen Frankreich und dem Kanton Basel-Landschaft
 
-Vom 13.10.1998 (Stand 01.06.2003)
+Vom 13.10.1998 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -69,7 +69,7 @@ Aesch, Allschwil, Arlesheim, Biel-Benken, Binningen, Birsfelden, Bottmingen, Bur
 
 ###### § 6 Vollzug
 
-<sup>1</sup> Die Justiz-, Polizei- und Militärdirektion ist zuständig für den Vollzug dieser Verordnung.
+<sup>1</sup> Die Sicherheitsdirektion ist zuständig für den Vollzug dieser Verordnung. \*
 
 ###### § 7 Aufhebung bisherigen Rechts
 
@@ -88,6 +88,7 @@ GS 33.0285
 | 13.10.1998 | 01.11.1998 | Erlass | Erstfassung | GS 33.0285 |
 | 20.05.2003 | 01.06.2003 | § 3 Abs. 1 | aufgehoben | GS 34.1052 |
 | 20.05.2003 | 01.06.2003 | § 5 | totalrevidiert | GS 34.1052 |
+| 28.10.2014 | 01.01.2015 | § 6 Abs. 1 | geändert | GS 2014.107 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -96,6 +97,7 @@ GS 33.0285
 | Erlass | 13.10.1998 | 01.11.1998 | Erstfassung | GS 33.0285 |
 | § 3 Abs. 1 | 20.05.2003 | 01.06.2003 | aufgehoben | GS 34.1052 |
 | § 5 | 20.05.2003 | 01.06.2003 | totalrevidiert | GS 34.1052 |
+| § 6 Abs. 1 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 
 [^1]: SR 0.631.256.934.91
 [^2]: GS 29.276, SGS 100
