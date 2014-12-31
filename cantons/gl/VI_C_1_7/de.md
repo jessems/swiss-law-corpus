@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "VI C/1/7"
 title: "Verordnung über den Steuerbezug"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/33760/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/33761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6865"
 format: "pdf"
 ---
 
 VI C/1/7
 Verordnung über den Steuerbezug
-Vom 22. November 2000 (Stand 1. Januar 2012)
+Vom 22. November 2000 (Stand 1. Januar 2015)
 
 Der Landrat,
 gestützt auf die Artikel 186 und 251 des Steuergesetzes (StG) vom 7. Mai
@@ -27,9 +27,7 @@ Der Bezug des in der provisorischen oder endgültigen Steuerrechnung
 ausgewiesenen Betrages erfolgt in drei Raten per 1. Juni, 1. September und
 1. Dezember mit jeweils 30 Tagen Zahlungsfrist.
 2
-Periodische Steuern im Sinne dieser Verordnung sind Einkommens- und
-Vermögenssteuern von natürlichen Personen, Gewinn- und Kapitalsteuern
-von juristischen Personen sowie die auf diesen Steuern geschuldeten kantonalen und kommunalen Zuschläge. Die Feuerwehrersatzabgabe wird ebenfalls durch den Kanton bezogen.
+…… *
 Art. 2
 
 Fälligkeitstermine nicht periodische Steuern
@@ -49,7 +47,7 @@ Verzugszinsen; Vergütungszinsen
 
 Für verspätete Zahlungen werden Verzugszinsen im Sinne von Artikel 187 Absatz 2 StG erhoben.
 2
-Auf Steuerrückerstattungen werden Vergütungszinsen im Sinne von Artikel 190 Absatz 3 Ziffer 2 StG berechnet.
+…… *
 3
 Auf Nachsteuern wird ab Verfalltag der jeweiligen Steuerperiode ein Verzugszins erhoben.
 Art. 4
@@ -61,8 +59,16 @@ Skonti für Vorauszahlungen
 Soweit die Bezahlung des gesamten, in der provisorischen Rechnung ausgewiesenen Betrages für die Kantons- und Gemeindesteuern bis zum
 30. Juni erfolgt, kann in Anwendung von Artikel 187 Absatz 2 StG ein Skonto
 gewährt werden.
+2
+Steuervorauszahlungen werden nicht verzinst.
+Art. 5
+1
+
 1)
 
+Festsetzung der Zinsen und Skonti
+
+Der Regierungsrat setzt die Höhe der Zinsen und Skonti fest.
 GS VI C/1/1
 
 SBE XI/8 493
@@ -70,25 +76,13 @@ SBE XI/8 493
 1
 
 VI C/1/7
-2
-
-Steuervorauszahlungen werden nicht verzinst.
-
-Art. 5
-1
-
-Festsetzung der Zinsen und Skonti
-
-Der Regierungsrat setzt die Höhe der Zinsen und Skonti fest.
-
 Art. 6
 
 Schlussabrechnung
 
 1
 
-Die Schlussabrechnung ist innert 30 Tagen nach Zustellung zu begleichen.
-2
+…… *
 Mit der Schlussabrechnung werden Ausgleichszinsen im Sinne von Artikel 190 Absatz 3 StG berechnet:
 a.
 zu Gunsten der Steuerpflichtigen auf zuviel bezahlten Steuerbeträgen,
@@ -97,8 +91,9 @@ b.
 zu Lasten der Steuerpflichtigen auf zu wenig bezahlten Steuerbeträgen
 aufgrund der definitiven Schlussabrechnung.
 3
-Wird die Einschätzung im Rechtsmittelverfahren geändert, erfolgt eine
-neue Schlussabrechnung, wobei auch die Zinsen neu berechnet werden.
+…… *
+2
+
 Art. 7
 
 Verfalltag
@@ -141,10 +136,6 @@ quartalsweise bei weniger als zehn Quellensteuerpflichtigen;
 b.
 monatlich bei mehr als zehn Quellensteuerpflichtigen.
 2
-
-VI C/1/7
-2
-
 Für die übrigen Quellensteuerpflichtigen umfasst die Abrechnungsperiode
 a.
 sechs Kalendermonate für Hypothekarschuldner;
@@ -153,7 +144,12 @@ ein Kalenderjahr für juristische Personen bezüglich der Leistungen,
 welche nach Artikel 95 StG ausgerichtet werden;
 c.
 in den übrigen Fällen den Kalendermonat.
+
+2
+
+VI C/1/7
 3
+
 Die Abrechnungen sind innert 15 Tagen nach Ablauf der Abrechnungsperiode bei der kantonalen Steuerverwaltung einzureichen.
 4
 Der Steuerbetrag ist innert 30 Tagen nach Rechnungsstellung durch die
@@ -231,6 +227,46 @@ totalrevidiert
 
 SBE XI/8 493
 
+25.06.2014
+
+01.01.2015
+
+Art. 1 Abs. 2
+
+aufgehoben
+
+SBE 2014 48
+
+25.06.2014
+
+01.01.2015
+
+Art. 3 Abs. 2
+
+aufgehoben
+
+SBE 2014 48
+
+25.06.2014
+
+01.01.2015
+
+Art. 6 Abs. 1
+
+aufgehoben
+
+SBE 2014 48
+
+25.06.2014
+
+01.01.2015
+
+Art. 6 Abs. 3
+
+aufgehoben
+
+SBE 2014 48
+
 4
 
 VI C/1/7
@@ -245,6 +281,46 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 1 Abs. 2
+
+25.06.2014
+
+01.01.2015
+
+aufgehoben
+
+SBE 2014 48
+
+Art. 3 Abs. 2
+
+25.06.2014
+
+01.01.2015
+
+aufgehoben
+
+SBE 2014 48
+
+Art. 6 Abs. 1
+
+25.06.2014
+
+01.01.2015
+
+aufgehoben
+
+SBE 2014 48
+
+Art. 6 Abs. 3
+
+25.06.2014
+
+01.01.2015
+
+aufgehoben
+
+SBE 2014 48
 
 Art. 8
 
