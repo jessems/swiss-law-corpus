@@ -3,298 +3,158 @@ jurisdiction: "JU"
 number: "186.1"
 title: "Décret concernant les indemnités journalières et de déplacement dans l’administration de la justice et des tribunaux"
 lang: "fr"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/50400/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/50404/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9523"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-186.1
+Décret concernant les indemnités journalières et de déplacement dans l’administration de la justice et des tribunaux
 
-Décret
-concernant les indemnités journalières et de déplacement
-dans l’administration de la justice et des tribunaux
 du 7 mai 1981
 
 Le Parlement de la République et Canton du Jura,
-vu l'article 35 de la loi du 26 octobre 1978 sur le statut des magistrats et
-fonctionnaires de la République et Canton du Jura1),
-vu l'article 59, alinéa 2, de la loi d'organisation judiciaire du 23 février
-20002),6)
+
+vu l'article 35 de la loi du 26 octobre 1978 sur le statut des magistrats et fonctionnaires de la République et Canton du Jura[^1],
+
+vu l'article 59, alinéa 2, de la loi d'organisation judiciaire du 23 février 2000[^2],[^3]
+
 arrête :
 
-SECTION 1 : Juges suppléants7)17)
-Activité
-professionnelle
-non rétribuée par
-l’Etat
-a) audience
+# SECTION 1 : Juges suppléants[^4][^5]
 
-Article premier8) Les juges suppléants, qui exercent une activité
-professionnelle non rétribuée par l’Etat, ont droit aux indemnités
-suivantes17) :
+###### Article premier[^6] Activité professionnelle non rétribuée par l’Etat a) audience
 
-b) autres
-activités
+Les juges suppléants, qui exercent une activité professionnelle non rétribuée par l’Etat, ont droit aux indemnités suivantes[^5] :
 
-Art. 28) Les juges ont droit à une indemnité de 70 francs par heure de
-travail dans les cas suivants :
+- a) 400 francs pour une audience d’une journée mais de cinq heures au moins;
+- b) 250 francs pour une audience d’une demi-journée mais de trois heures au moins;
+- c) 70 francs par heure d’audience lorsque celle-ci est d’une durée inférieure à trois heures.
 
-a) 400 francs pour une audience d’une journée mais de cinq heures au
-moins;
-b) 250 francs pour une audience d’une demi-journée mais de trois
-heures au moins;
-c) 70 francs par heure d’audience lorsque celle-ci est d’une durée
-inférieure à trois heures.
+###### Art. 2[^6] b) autres activités
 
-a) travail de préparation des audiences;
-b) affaires qui se traitent par voie de circulation;
-c) affaires dans lesquelles un juge procède seul à certains actes de
-procédure.
-Activité
-professionnelle
-rétribuée par
-l'Etat
-a) audience
+Les juges ont droit à une indemnité de 70 francs par heure de travail dans les cas suivants :
 
-Art. 38) 1 Les juges suppléants, qui exercent une activité professionnelle
-rétribuée par l’Etat, ont droit aux indemnités suivantes17) :
-a) 140 francs pour une audience d'une journée mais de cinq heures au
-moins;
+- a) travail de préparation des audiences;
+- b) affaires qui se traitent par voie de circulation;
+- c) affaires dans lesquelles un juge procède seul à certains actes de procédure.
 
-1
+###### Art. 3[^6] Activité professionnelle rétribuée par l'Etat a) audience
 
-186.1
-b) 85 francs pour une audience d'une demi-journée mais de trois heures
-au moins;
-c) 25 francs par heure d'audience lorsque celle-ci est d'une durée
-inférieure à trois heures.
-b) autres
-activités
+<sup>1</sup> Les juges suppléants, qui exercent une activité professionnelle rétribuée par l’Etat, ont droit aux indemnités suivantes[^5] :
 
-2
+- a) 140 francs pour une audience d'une journée mais de cinq heures au moins;
+- b) 85 francs pour une audience d'une demi-journée mais de trois heures au moins;
+- c) 25 francs par heure d'audience lorsque celle-ci est d'une durée inférieure à trois heures.
 
-Activité
-professionnelle
-à temps partiel
+*b) autres activités*
 
-3
+<sup>2</sup> Pour les activités mentionnées à l'article 2, l'indemnité est de 25 francs par heure de travail.
 
-Pour les activités mentionnées à l'article 2, l'indemnité est de 25 francs
-par heure de travail.
-En cas d'activité professionnelle à temps partiel rétribuée par l'Etat, le
-juge suppléant a droit aux indemnités prévues aux articles 1 et 2, dans la
-mesure où il accomplit sa tâche en dehors du temps de travail afférent à
-son activité professionnelle rétribuée par l'Etat.18)
+*Activité professionnelle à temps partiel*
 
-SECTION 1BIS : Juges extraordinaires9)
-Fixation de
-l'indemnité
+<sup>3</sup> En cas d'activité professionnelle à temps partiel rétribuée par l'Etat, le juge suppléant a droit aux indemnités prévues aux articles 1 et 2, dans la mesure où il accomplit sa tâche en dehors du temps de travail afférent à son activité professionnelle rétribuée par l'Etat.[^7]
 
-1
-Art. 3a10)
-Les juges extraordinaires qui exercent une activité
-professionnelle non rétribuée par l’Etat sont indemnisés, prorata
-temporis, sur la base du traitement octroyé aux magistrats du tribunal
-dans lequel ils sont engagés.
-2
+SECTION 1BIS : Juges extraordinaires[^8]
 
-Les juges extraordinaires qui exercent une activité professionnelle
-rétribuée par l’Etat ont droit à une indemnité calculée, prorata temporis,
-sur la base de la différence entre leur traitement et celui des magistrats
-du tribunal dans lequel ils sont engagés.
-Activité
-professionnelle
-à temps partiel
+###### Art. 3a[^9] Fixation de l'indemnité
 
-3
+<sup>1</sup> Les juges extraordinaires qui exercent une activité professionnelle non rétribuée par l’Etat sont indemnisés, prorata temporis, sur la base du traitement octroyé aux magistrats du tribunal dans lequel ils sont engagés.
 
-En cas d'activité professionnelle à temps partiel rétribuée par l'Etat, le
-juge extraordinaire est indemnisé conformément à l'alinéa 1, dans la
-mesure où il accomplit sa tâche en dehors du temps de travail afférent à
-son activité professionnelle rétribuée par l'Etat.18)
+<sup>2</sup> Les juges extraordinaires qui exercent une activité professionnelle rétribuée par l’Etat ont droit à une indemnité calculée, prorata temporis, sur la base de la différence entre leur traitement et celui des magistrats du tribunal dans lequel ils sont engagés.
 
-SECTION 2 : Conseil de surveillance de la magistrature, Chambre
-des avocats, Chambre des notaires, commission des
-examens d'avocat, commission des examens de
-notaire, commission spécialisée7)14)
-Conseil et
-Chambres8)
+*Activité professionnelle à temps partiel*
 
-Art. 48) 1 Le président, les membres, suppléants et secrétaires du
-Conseil de surveillance de la magistrature, de la Chambre des avocats et
-de la Chambre des notaires sont indemnisés, selon leur statut,
-conformément aux dispositions de la section 1.
+<sup>3</sup> En cas d'activité professionnelle à temps partiel rétribuée par l'Etat, le juge extraordinaire est indemnisé conformément à l'alinéa 1, dans la mesure où il accomplit sa tâche en dehors du temps de travail afférent à son activité professionnelle rétribuée par l'Etat.[^7]
 
-2
+# SECTION 2 : Conseil de surveillance de la magistrature, Chambre des avocats, Chambre des notaires, commission des examens d'avocat, commission des examens de notaire, commission spécialisée[^4][^10]
 
-186.1
+###### Art. 4[^6] Conseil et Chambres[^6]
 
-2
+<sup>1</sup> Le président, les membres, suppléants et secrétaires du Conseil de surveillance de la magistrature, de la Chambre des avocats et de la Chambre des notaires sont indemnisés, selon leur statut, conformément aux dispositions de la section 1.
 
-L’article 3, alinéa 2, de l’arrêté du 23 novembre 1989 fixant le traitement
-des membres du Gouvernement11) est applicable par analogie aux
-membres du Gouvernement qui siègent dans les organes mentionnés à
-l’alinéa 1.
-Commissions
+<sup>2</sup> L’article 3, alinéa 2, de l’arrêté du 23 novembre 1989 fixant le traitement des membres du Gouvernement[^11] est applicable par analogie aux membres du Gouvernement qui siègent dans les organes mentionnés à l’alinéa 1.
 
-Art. 5 1 Les membres de la commission des examens d'avocat et de la
-commission des examens de notaire sont indemnisés, selon leur statut,
-conformément aux dispositions de la section 1.
-2
+###### Art. 5 Commissions
 
-Il en va de même des membres de la commission spécialisée au sens
-de l'article 33 de la loi d'introduction du Code de procédure pénale
-suisse16) qui n'exercent pas une activité professionnelle rétribuée par
-l'Etat.15)
+<sup>1</sup> Les membres de la commission des examens d'avocat et de la commission des examens de notaire sont indemnisés, selon leur statut, conformément aux dispositions de la section 1.
 
-SECTION 3 : Assesseurs7)
-Montant de
-l'indemnité
-a) audience
+<sup>2</sup> Il en va de même des membres de la commission spécialisée au sens de l'article 33 de la loi d'introduction du Code de procédure pénale suisse[^12] qui n'exercent pas une activité professionnelle rétribuée par l'Etat.[^13]
 
-Art. 68) Les assesseurs ont droit aux indemnités suivantes :
-a) 240 francs pour une audience d’une journée mais de cinq heures au
-moins;
-b) 140 francs pour une audience d’une demi-journée mais de trois
-heures au moins;
-c) 40 francs par heure d’audience lorsque celle-ci est d’une durée
-inférieure à trois heures.
-Art. 7 et 812)
+# SECTION 3 : Assesseurs[^4]
 
-b) étude des
-dossiers
+###### Art. 6[^6] Montant de l'indemnité a) audience
 
-Art. 98) Pour l’étude des dossiers, les assesseurs ont droit à une
-indemnité de 40 francs par heure de travail.
-Art. 9a12)
+Les assesseurs ont droit aux indemnités suivantes :
 
-SECTION 4 : Dispositions communes
-Calcul des
-heures
+- a) 240 francs pour une audience d’une journée mais de cinq heures au moins;
+- b) 140 francs pour une audience d’une demi-journée mais de trois heures au moins;
+- c) 40 francs par heure d’audience lorsque celle-ci est d’une durée inférieure à trois heures.
 
-Art. 10 Les fractions d'heure sont comptées comme heure.
+###### Art. 7 et 8[^14]
 
-3
+###### Art. 9[^6] b) étude des dossiers
 
-186.1
+Pour l’étude des dossiers, les assesseurs ont droit à une indemnité de 40 francs par heure de travail.
 
-Déplacements
+###### Art. 9a[^14]
 
-Art. 11 1 Les personnes mentionnées dans le présent décret, ainsi que
-les remplaçants des magistrats et fonctionnaires judiciaires, ont droit à
-l'indemnité kilométrique fixée à l'article 6, alinéa 2, de l'ordonnance du 21
-mai 1991 concernant le remboursement des dépenses des magistrats,
-fonctionnaires et employés de la République et Canton du Jura13).8)
-2
+# SECTION 4 : Dispositions communes
 
-L'indemnité est calculée pour le trajet aller et retour par le chemin le
-plus court.
-3
+###### Art. 10 Calcul des heures
 
-Estimation du
-temps de travail
+Les fractions d'heure sont comptées comme heure.
 
-Le temps nécessaire à ces déplacements est réputé temps d'audience.
+###### Art. 11 Déplacements
 
-Art. 12 1 Dans les cas prévus à l'article 2, lettres a et b, du présent
-décret, le travail du co-rapporteur représente en principe les deux tiers
-du temps de travail du rapporteur et celui d'un assesseur un tiers de ce
-temps.
-2
+<sup>1</sup> Les personnes mentionnées dans le présent décret, ainsi que les remplaçants des magistrats et employés de l'ordre judiciaire, ont droit à l'indemnité kilométrique prévue pour le personnel de l'Etat.[^6][^15]
 
-Pour le surplus, l'estimation du temps de travail est du ressort du
-Président de l'instance saisie de la cause.
+<sup>2</sup> L'indemnité est calculée pour le trajet aller et retour par le chemin le plus court.
 
-SECTION 5 : Dispositions finales
-Disposition
-transitoire
+<sup>3</sup> Le temps nécessaire à ces déplacements est réputé temps d'audience.
 
-Art. 13 Au cas où les traitements seraient augmentés ou réduits après
-l'entrée en vigueur du présent décret, le Département de la Justice et de
-l'Intérieur, d'entente avec la Trésorerie générale, est autorisé à adapter
-les taux de ce décret à la situation nouvelle.
+###### Art. 12 Estimation du temps de travail
 
-Abrogation du
-droit en vigueur
+<sup>1</sup> Dans les cas prévus à l'article 2, lettres a et b, du présent décret, le travail du co-rapporteur représente en principe les deux tiers du temps de travail du rapporteur et celui d'un assesseur un tiers de ce temps.
 
-Art. 14 1 Le décret du 6 décembre 1978 concernant les indemnités
-journalières et de déplacement dans l'administration de la justice et des
-tribunaux est abrogé .
-2
+<sup>2</sup> Pour le surplus, l'estimation du temps de travail est du ressort du Président de l'instance saisie de la cause.
 
-L'article 10 du règlement du 18 novembre 1980 sur le stage et les
-examens d'avocat4) est abrogé.
+# SECTION 5 : Dispositions finales
 
-4
+###### Art. 13 Disposition transitoire
 
-186.1
+Au cas où les traitements seraient augmentés ou réduits après l'entrée en vigueur du présent décret, le Département de la Justice et de l'Intérieur, d'entente avec la Trésorerie générale, est autorisé à adapter les taux de ce décret à la situation nouvelle.
 
-Entrée en
-vigueur
+###### Art. 14 Abrogation du droit en vigueur
 
-Art. 15 Le Gouvernement fixe la date de l'entrée en vigueur5) du présent
-décret.
+<sup>1</sup> Le décret du 6 décembre 1978 concernant les indemnités journalières et de déplacement dans l'administration de la justice et des tribunaux est abrogé.
+
+<sup>2</sup> L'article 10 du règlement du 18 novembre 1980 sur le stage et les examens d'avocat[^16] est abrogé.
+
+###### Art. 15 Entrée en vigueur
+
+Le Gouvernement fixe la date de l'entrée en vigueur[^17] du présent décret.
+
 Delémont, le 7 mai 1981
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Auguste Hoffmeyer
-Le secrétaire : Jean-Claude Montavon
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Auguste Hoffmeyer Le secrétaire : Jean-Claude Montavon
 
-1)
-
-RSJU 173.11
-RSJU 181.1
-3)
-Introduit par le ch. l du décret du 15 décembre 1983, en vigueur depuis le 1er janvier
-1984
-4)
-RSJU 188.211
-5)
-1er juillet 1981
-6)
-Introduit dans le préambule par le ch. l du décret du 20 septembre 2006, en vigueur
-depuis le 1er janvier 2007
-7)
-Nouvelle teneur du titre selon le ch. l du décret du 20 septembre 2006, en vigueur
-depuis le 1er janvier 2007
-8)
-Nouvelle teneur selon le ch. l du décret du 20 septembre 2006, en vigueur depuis le
-1er janvier 2007
-9)
-Titre introduit par le ch. l du décret du 20 septembre 2006, en vigueur depuis le 1er
-janvier 2007
-10)
-Introduit par le ch. l du décret du 20 septembre 2006, en vigueur depuis le 1er janvier
-2007
-11)
-RSJU 173.411.1
-12)
-Abrogé(s) par le ch. l du décret du 20 septembre 2006, en vigueur depuis le 1er
-janvier 2007
-13)
-RSJU 173.461
-14)
-Nouvelle teneur du titre selon l'article 58, alinéa 4, de la loi d'introduction du Code de
-procédure pénale suisse du 16 juin 2010, en vigueur depuis le 1er janvier 2011
-(RSJU 321.1)
-15)
-Introduit par l'article 58, alinéa 4, de la loi d'introduction du Code de procédure
-pénale suisse du 16 juin 2010, en vigueur depuis le 1er janvier 2011 (RSJU 321.1)
-16)
-RSJU 321.1
-2)
-
-5
-
-186.1
-
-17)
-
-Nouvelle teneur selon le ch. I du décret du 29 février 2012, en vigueur depuis le
-1er avril 2012
-18)
-Introduit par le ch. I du décret du 29 février 2012, en vigueur depuis le 1er avril 2012
-
-6
+[^1]: RSJU 173.11
+[^2]: RSJU 181.1
+[^3]: Introduit dans le préambule par le ch. l du décret du 20 septembre 2006, en vigueur depuis le 1er janvier 2007
+[^4]: Nouvelle teneur du titre selon le ch. l du décret du 20 septembre 2006, en vigueur depuis le 1er janvier 2007
+[^5]: Nouvelle teneur selon le ch. I du décret du 29 février 2012, en vigueur depuis le 1er avril 2012
+[^6]: Nouvelle teneur selon le ch. l du décret du 20 septembre 2006, en vigueur depuis le 1er janvier 2007
+[^7]: Introduit par le ch. I du décret du 29 février 2012, en vigueur depuis le 1er avril 2012
+[^8]: Titre introduit par le ch. l du décret du 20 septembre 2006, en vigueur depuis le 1er janvier 2007
+[^9]: Introduit par le ch. l du décret du 20 septembre 2006, en vigueur depuis le 1er janvier 2007
+[^10]: Nouvelle teneur du titre selon l'article 58, alinéa 4, de la loi d'introduction du Code de procédure pénale suisse du 16 juin 2010, en vigueur depuis le 1er janvier 2011 (RSJU 321.1)
+[^11]: RSJU 173.411.1
+[^12]: RSJU 321.1
+[^13]: Introduit par l'article 58, alinéa 4, de la loi d'introduction du Code de procédure pénale suisse du 16 juin 2010, en vigueur depuis le 1er janvier 2011 (RSJU 321.1)
+[^14]: Abrogé(s) par le ch. l du décret du 20 septembre 2006, en vigueur depuis le 1er janvier 2007
+[^15]: Nouvelle teneur selon le ch. XII de la loi du 1er octobre 2014 portant modification des actes législatifs liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
+[^16]: RSJU 188.211
+[^17]: 1er juillet 1981
+[^18]: Introduit par le ch. l du décret du 15 décembre 1983, en vigueur depuis le 1er janvier 1984
+[^19]: RSJU 173.461
