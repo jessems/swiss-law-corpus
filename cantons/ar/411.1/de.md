@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.1"
 title: "Verordnung zum Gesetz über Schule und Bildung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/7956/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/7957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2183"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Gesetz über Schule und Bildung
 (Schulverordnung)
-vom 26. März 2001 (Stand 1. Januar 2013)
+vom 26. März 2001 (Stand 1. Januar 2015)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 53 des Gesetzes vom 24. September 2000 über Schule und
@@ -45,10 +45,8 @@ Volksschulangebote des Kantons
 1
 
 Der Kanton kann zentrale Schulen auf der Volksschulstufe führen, wenn
-nur wenig Lernende in jeder Gemeinde ein Schulangebot nutzen (z.B.
-nachobligatorische Schuljahre, Förderangebote, Sonderschulen) oder wenn
-eine Zusammenarbeit zwischen Gemeinden gemäss Art. 1 nicht sinnvoll
-oder möglich ist.
+nur wenig Lernende in jeder Gemeinde ein Schulangebot nutzen (z.B. Förderangebote, Sonderschulen) oder wenn eine Zusammenarbeit zwischen
+Gemeinden gemäss Art. 1 nicht sinnvoll oder möglich ist. *
 
 1)
 
@@ -141,15 +139,15 @@ Die 7.-9. Klassen der Sekundarstufe I können nach folgenden Modellen geführt w
 a)
 b)
 c)
+3
 
 kooperatives Modell (homogene Stammklassen mit verschiedenen
 Leistungsanforderungen; Niveaugruppen in einzelnen Fächern);
 integriertes Modell (heterogene Stammklassen; Niveaugruppen in einzelnen Fächern);
 separatives Modell (Sekundarschule, Realschule).
 
-3
+…*
 
-Das zehnte Schuljahr wird durch eine Gemeinde allein, durch mehrere Gemeinden zusammen, durch den Kanton oder durch Vereinbarung in ausserkantonalen oder privaten Schulen angeboten.
 4
 
 Das Departement Bildung kann für die Sekundarstufe I andere Organisationsmodelle bewilligen. *
@@ -165,6 +163,7 @@ Kleinklassen im Rahmen der Förderangebote 10-12 Lernende.
 
 Ausnahmsweise können die Richtwerte unter- oder überschritten werden.
 In diesem Fall werden in der Regel die Lehrpensen angepasst. Der Regierungsrat gibt in den Rahmenbedingungen zu den Stundentafeln Orientierungswerte vor.
+
 3
 
 411.1
@@ -290,7 +289,8 @@ Art. 12 *
 Art. 12a * Schulen für Hochbegabte
 1
 
-Das Departement Bildung kann auf schriftliches Gesuch der Erziehungsberechtigten hin im Einzelfall, nach Rücksprache mit der Gemeinde, eine Kostengutsprache für den Besuch von Schulen für Hochbegabte erteilen.
+Das Departement Bildung kann auf schriftliches Gesuch der Erziehungsberechtigten hin im Einzelfall, nach Rücksprache mit der Gemeinde, eine
+Kostengutsprache für den Besuch von Schulen für Hochbegabte erteilen.
 2
 
 Eine Kostengutsprache wird erteilt, wenn die Hochbegabung ausgewiesen
@@ -314,70 +314,14 @@ Schulgeldes. Der Aufenthaltsgemeinde wird kein pauschaler Betriebskostenbeitrag 
 5
 
 Der Regierungsrat erlässt die notwendigen Weisungen. Er kann die Kompetenz an das Departement Bildung delegieren.
-Art. 13
-1
+Art. 13 *
 
-Schulen der Sekundarstufe II
-a) Kantonsschule Trogen
+…
 
-Das Leistungsangebot (Produktegruppen) der Kantonsschule besteht aus:
+Art. 14 *
 
-a)
+…
 
-Gymnasium mit je zweijähriger Grund- und Schwerpunktsausbildung
-(9.-12. Schuljahr);
-b) * Berufsfachschule Wirtschaft und Berufsmaturität;
-c) * Fachmittelschule mit Fachmaturität;
-d) * Nebenbetrieb (Mensa).
-2
-
-Die Kantonsschule kann zusätzlich führen:
-
-a) * Sekundarstufe I (7.–9. Schuljahr);
-b)
-Angebote für Lernende mit besonderen Bedürfnissen und Begabungen
-auf der Sekundarstufe II;
-c)
-Angebote im Rahmen der Erwachsenenbildung;
-d) * Brückenangebote.
-3
-
-Die zusätzlichen Angebote gemäss Abs. 2 sind vom Regierungsrat zu genehmigen. Sie sind in der Regel kostendeckend zu führen.
-4
-
-Die Lehrpläne halten sich beim Gymnasium an das eidgenössische Maturitätsanerkennungsreglement, bei der Berufsfachschule Wirtschaft und Berufsmaturität an den Rahmenlehrplan des Bundesamtes für Berufsbildung
-und Technologie und bei der Fachmittelschule an den Rahmenlehrplan der
-Erziehungsdirektorenkonferenz. *
-5
-
-Der Betrieb der Kantonsschule orientiert sich an einem Tagesschulmodell.
-
-1)
-
-bGS 411.10
-
-6
-
-Ausserrhodische Gesetzessammlung
-
-411.1
-
-6
-
-Die Kantonsschule kann gegen entsprechende Entschädigung in allen Abteilungen auch ausserkantonale Lernende aufnehmen.
-7
-
-Der Kantonsrat bewilligt der Kantonsschule ein Globalbudget. Dies geschieht auf Basis des durch den Regierungsrat genehmigten Businessplans.
-Art. 14
-
-b) Zusammenarbeit mit ausserkantonalen Mittelschulen
-
-1
-
-Der Regierungsrat kann mit andern Kantonen Vereinbarungen über eine
-Zusammenarbeit im Bereich der Mittelschulen, über den Schulbesuch von
-Lernenden in den entsprechenden Institutionen und über die Kostentragung
-abschliessen.
 Art. 15 *
 
 …
@@ -388,8 +332,7 @@ Musikschulen
 
 1
 
-Das Departement Bildung schliesst mit den Trägern der Musikschulen
-Leistungsvereinbarungen ab.
+Das Departement Bildung schliesst mit den Trägern der Musikschulen Leistungsvereinbarungen ab.
 2
 
 Die Vereinbarungen enthalten die Bedingungen, welche Voraussetzung für
@@ -400,17 +343,26 @@ Art. 17 *
 
 III. Die Lernenden
 Art. 18
+1
 
 (3.)
 
 Kindergarteneintritt
 
-1
-
 Kinder, welche bis zum 30. April das vierte Lebensjahr vollendet haben,
 können auf das nächste Schuljahr in das erste Kindergartenjahr eintreten.
 Kinder, welche bis zum 30. April das fünfte Lebensjahr vollendet haben,
 müssen in das zweite Kindergartenjahr eintreten.
+1)
+
+6
+
+bGS 411.10
+
+Ausserrhodische Gesetzessammlung
+
+411.1
+
 2
 
 Kinder, die das entsprechende Altersjahr gemäss Abs. 1 im Laufe des Kalenderjahres nach dem Stichtag vollenden, können auf Antrag der Erziehungsberechtigten ebenfalls aufgenommen werden.
@@ -418,12 +370,6 @@ Kinder, die das entsprechende Altersjahr gemäss Abs. 1 im Laufe des Kalenderjah
 
 Kinder mit mangelnder Reife oder gesundheitlichen Beeinträchtigungen
 können auf Antrag der Erziehungsberechtigten später ins obligatorische Kindergartenjahr eintreten.
-7
-
-411.1
-
-Ausserrhodische Gesetzessammlung
-
 4
 
 Über Ausnahmen gemäss Abs. 2 und 3 entscheidet die Schulleitung. Sie
@@ -466,21 +412,22 @@ Schulaustritt
 1
 
 Begonnene freiwillige Schuljahre müssen in der Regel abgeschlossen werden. Die Schulleitungen können Ausnahmen bewilligen.
+7
+
+411.1
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Der Übertritt von Lernenden in ein freiwilliges Schuljahr kann abgelehnt
 oder der Schulaustritt nach dem Besuch des achten Schuljahres verfügt
 werden bei fehlender Bereitschaft der Lernenden zur erfolgreichen Absolvierung, bei wiederholten disziplinarischen Verstössen oder bei stark negativer
 Auswirkung auf die Klasse. Diesen Massnahmen muss eine schriftliche Verwarnung vorausgehen.
-8
-
-Ausserrhodische Gesetzessammlung
-
-411.1
-
 3
 
-Bei einem Austritt gemäss Abs. 2 machen die Schulleitungen den Lernenden soweit zumutbar alternative Vorschläge zur schulischen oder beruflichen Laufbahn.
+Bei einem Austritt gemäss Abs. 2 machen die Schulleitungen den Lernenden soweit zumutbar alternative Vorschläge zur schulischen oder beruflichen
+Laufbahn.
 4
 
 Repetierte Klassen werden an die Schulpflicht, nicht aber an das Schulbesuchsrecht angerechnet.
@@ -520,38 +467,38 @@ Gemeinde festlegen.
 
 Die Erziehungsberechtigten haben beim Departement Bildung ein Gesuch
 einzureichen. Gründe für einen abweichenden Schulort können unter anderem unzumutbare Schulwege sein.
-Art. 23
 
-Beiträge der Erziehungsberechtigten und Studierenden
-
-1
-
-In der Volksschule können von den Erziehungsberechtigten angemessene
-Kostenbeiträge verlangt werden für:
-a)
-
-spezielle obligatorische Schulveranstaltungen, insbesondere für Schulreisen, Schulverlegungen, Sportwochen und Sonderwochen;
-9
-
-411.1
-b)
+8
 
 Ausserrhodische Gesetzessammlung
 
-ausserordentliche Materialkosten im Werken und in der Hauswirtschaft.
+Art. 23
 
+411.1
+
+Beiträge der Erziehungsberechtigten *
+
+1
+
+Von den Erziehungsberechtigten können angemessene Kostenbeiträge
+verlangt werden für: *
+a)
+b)
 2
 
-Allfällige Gebühren für Aufnahmeverfahren in die Mittelschule werden vom
-Regierungsrat festgelegt. *
+…*
+
 3
 
-Besuchen Lernende aufgrund einer Vereinbarung des Kantons ausserkantonale Schulen der Sekundarstufe II, müssen die von der Schule bzw. von
-deren Standortkanton für die eigenen Lernenden festgelegten Kostenbeiträge und Gebühren von den Erziehungsberechtigten übernommen werden.
+…*
+
 4
 
-Für Studierende an Schulen der Tertiärstufe (Universitäten, Fachhochschulen, Höhere Fachschulen), für welche der Kanton aufgrund von Vereinbarungen das Schulgeld übernimmt, kann der Kantonsrat eine angemessene Kostenbeteiligung der Studierenden festlegen, insbesondere bei Zweitstudien
-und Nachdiplomstudien.
+…*
+
+spezielle obligatorische Schulveranstaltungen, insbesondere für Schulreisen, Schulverlegungen, Sportwochen und Sonderwochen;
+ausserordentliche Materialkosten im Werken und in der Hauswirtschaft.
+
 5
 
 Von den Lernenden und Erziehungsberechtigten wird erwartet, dass sie
@@ -574,22 +521,23 @@ nur bis maximal zehn Lektionen je Lehrenden und Schuljahr ohne zusätzliche Ents
 Für andere Verhinderungen von Lehrenden, und wenn das Vorgehen gemäss Abs. 2 aus organisatorischen Gründen nicht möglich ist, sorgen die
 Schulleitungen für eine Stellvertretung.
 Art. 25
-1
 
 Beurteilung der Lernenden
+
+1
 
 Die regelmässige Beurteilung erfolgt in erster Linie zur Förderung der Lernenden und zur Information der Erziehungsberechtigten. Sie dient aber auch
 der Wahl der schulischen und beruflichen Laufbahn (Übertritt, weiterführende Schulen, Berufsausbildung).
 
 1)
 
-10
-
 bGS 412.21
 
-Ausserrhodische Gesetzessammlung
+9
 
 411.1
+
+Ausserrhodische Gesetzessammlung
 
 2
 
@@ -633,17 +581,16 @@ Bei Massnahmen nach Abs. 2 lit. d können die Erziehungsberechtigten an
 den Kosten beteiligt werden.
 4
 
+10
+
 Der Regierungsrat regelt Einzelheiten zu den Disziplinarmassnahmen.
-
-11
-
-411.1
 
 Ausserrhodische Gesetzessammlung
 
 IV. Die Lehrenden
 Art. 27
 
+411.1
 (4.)
 
 Anerkennung der Lehrdiplome
@@ -677,8 +624,7 @@ und Betreuung von Lernenden.
 Gemeinschaftsarbeit Schule: Zusammenarbeit mit andern Lehrenden,
 Schulleitungen, Erziehungsberechtigten, Fachstellen und Schulbehörden; Mitwirkung an der Gestaltung und Entwicklung der eigenen Schule; Sorge für ein gutes Lern- und Arbeitsklima; Beiträge zur pädagogischen Erneuerung; Übernahme administrativer und organisatorischer
 Aufgaben für die zugeteilten Lernenden.
-Weiterbildung: Persönliche Weiterbildung während der gesamten Dauer der Berufstätigkeit; Besuch von Weiterbildungsveranstaltungen;
-Teilnahme an der schulhausinternen, teamorientierten Weiterbildung.
+Weiterbildung: Persönliche Weiterbildung während der gesamten Dauer der Berufstätigkeit; Besuch von Weiterbildungsveranstaltungen; Teilnahme an der schulhausinternen, teamorientierten Weiterbildung.
 
 2
 
@@ -688,14 +634,12 @@ Die Aufgaben gemäss Abs. 1 lit. a-d gelten sachgemäss auch für die Lehrenden 
 Der Berufsauftrag der Schulischen Heilpädagoginnen und -pädagogen umfasst folgende Hauptaufgaben:
 a)
 
-12
-
 Unterrichten: Förderorientiertes Unterrichten mit einzelnen Lernenden,
 in Gruppen oder Kleingruppen; Unterricht mit der Klasse; Schaffung
 von Voraussetzungen für eine förderliche Entwicklung der Lernenden.
+11
 
-Ausserrhodische Gesetzessammlung
-
+411.1
 b)
 
 c)
@@ -704,7 +648,7 @@ d)
 
 4
 
-411.1
+Ausserrhodische Gesetzessammlung
 
 Förderdiagnostisches Arbeiten: Für die Lernenden Standortabklärungen vornehmen; Förderpläne entwickeln, umsetzen, erproben und
 auswerten; Prozess- und Erfolgskontrollen durchführen.
@@ -739,7 +683,7 @@ Schulversäumnisse, Urlaub
 
 1
 
-Bei Schulversäumnissen von Lernenden haben deren Erziehungsberechtigte der Klassenlehrperson eine schriftliche Begründung einzureichen. Volljährige Lernende unterzeichnen die Entschuldigung selber. *
+Bei Schulversäumnissen von Lernenden haben deren Erziehungsberechtigte der Klassenlehrperson eine schriftliche Begründung einzureichen. *
 2
 
 Gesuche um Beurlaubung von Lernenden sind rechtzeitig an die Schulleitung zu richten. Diese entscheidet über die Bewilligung.
@@ -754,12 +698,13 @@ Bussen nach Art. 33 Abs. 3 Schulgesetz werden auf Mitteilung der Schulleitung du
 
 bGS 321.1
 
-13
-
-411.1
-Art. 31
+12
 
 Ausserrhodische Gesetzessammlung
+
+Art. 31
+
+411.1
 
 Dispensation vom Unterricht
 
@@ -810,13 +755,13 @@ Gegen Entscheide der Schulleitung kann innert 20 Tagen bei der Schulkommission, 
 Der Regierungsrat erlässt Weisungen zur Schaffung von Schulleitungen,
 welche als Voraussetzung für die Ausrichtung des Zusatzbeitrags für geleitete Schulen gemäss Art. 56 Abs. 2 Schulgesetz gelten.
 
-14
+13
+
+411.1
 
 Ausserrhodische Gesetzessammlung
 
 Art. 34
-
-411.1
 
 Qualitätssicherung und Qualitätsentwicklung
 
@@ -826,7 +771,8 @@ Die Evaluation der Schulqualität, der Qualitätssicherung und Qualitätsentwick
 2
 
 Die Evaluation besteht aus einer internen und einer externen Beurteilung.
-Für den internen Teil sind organisatorisch und finanziell die einzelnen Schulen zuständig, für den externen Teil das Departement Bildung. Dieses erlässt Weisungen zur Organisation.
+Für den internen Teil sind organisatorisch und finanziell die einzelnen Schulen zuständig, für den externen Teil das Departement Bildung. Dieses erlässt
+Weisungen zur Organisation.
 3
 
 Die Beurteilung erfolgt in der Regel alle 3–5 Jahre.
@@ -869,11 +815,11 @@ Art. 35a * Unterrichtszeit, Stundenpläne
 Der Unterricht findet von Montag bis Freitag statt und wird auf
 pädagogisch, didaktisch und organisatorisch sinnvolle Einheiten verteilt.
 
-15
-
-411.1
+14
 
 Ausserrhodische Gesetzessammlung
+
+411.1
 
 2
 
@@ -921,25 +867,26 @@ Lehrmittel
 
 1
 
-Der Einkauf und die Auslieferung der verbindlichen und empfohlenen Lehrmittel für die Volksschule erfolgt durch das Departement Bildung. Es kann
-diese Aufgabe der Lehrmittelverwaltung eines andern Kantons oder Privaten
-übertragen.
+Der Einkauf und die Auslieferung der verbindlichen und empfohlenen Lehrmittel erfolgt durch das Departement Bildung. Es kann diese Aufgabe der
+Lehrmittelverwaltung eines andern Kantons oder Privaten übertragen. *
 2
 
 Das Departement Bildung kann in Ausnahmefällen eigene Lehrmittel produzieren.
-16
 
-Ausserrhodische Gesetzessammlung
+15
 
 411.1
 
+Ausserrhodische Gesetzessammlung
+
 3
 
-Die Abgabe der Lehrmittel an die Lernenden der Volksschule erfolgt in der
-Regel leihweise; ausgenommen ist das eigentliche Verbrauchsmaterial.
+Die Abgabe der Lehrmittel an die Lernenden erfolgt in der Regel leihweise;
+ausgenommen ist das eigentliche Verbrauchsmaterial. *
 4
 
-In der Volksschule übernehmen die Schulträger die Kosten für die Lehrmittel, ab der Sekundarstufe II die Lernenden.
+Die Schulträger übernehmen die Kosten für die Lehrmittel. *
+
 Art. 37
 
 Dauer des Schuljahres, Ferien
@@ -978,18 +925,17 @@ Das Departement Bildung erlässt für die einzelnen Fachstellen Pflichtenhefte.
 Das Grundangebot gegenüber den Gemeinden und Lehrenden gemäss
 Art. 38 und 39 ist kostenlos.
 Art. 39
+1
 
 b) Hauptaufgaben
 
-1
-
 Aufsicht und Kontrolle (Qualitätssicherung): Vorschriftenkontrolle gegenüber Gemeinden, Schulbehörden und Lehrenden; Begutachtung von Lehrenden und Schulleitungen auf Antrag von Schulleitungen bzw. Schulbehörden; Kontrolle der Privatschulen und des häuslichen Unterrichts.
 
-17
-
-411.1
+16
 
 Ausserrhodische Gesetzessammlung
+
+411.1
 
 2
 
@@ -1052,14 +998,15 @@ Schulmedizinisches Angebot
 Der Regierungsrat regelt den ärztlichen und zahnärztlichen Dienst an den
 öffentlichen Schulen in einer speziellen Verordnung. Die Aufsicht liegt beim
 Departement Gesundheit.
-18
+17
+
+411.1
 
 Ausserrhodische Gesetzessammlung
 
 VII. Infrastruktur
 Art. 43
 
-411.1
 (7.)
 
 Beratung bei Schulbauten
@@ -1080,8 +1027,8 @@ Pauschale Betriebskostenbeiträge
 
 Der Kanton leistet den Gemeinden einen pauschalen Betriebskostenbeitrag für die Lernenden der Volksschulstufe gemäss Art. 7 Schulgesetz, für
 welche die Gemeinden bezüglich Schulpflicht und Schulbesuchsrecht zuständig sind und tatsächlich auch aufkommen, sei es, dass die Gemeinden
-die Lernenden an eigenen Schulen unterrichten lassen, sei es, dass die Gemeinden das volle Schulgeld für den Besuch einer auswärtigen, öffentlichen
-oder privaten Schule übernehmen.
+die Lernenden an eigenen Schulen unterrichten lassen, sei es, dass die
+Gemeinden das volle Schulgeld für den Besuch einer auswärtigen, öffentlichen oder privaten Schule übernehmen.
 2
 
 …*
@@ -1114,13 +1061,13 @@ Die Kosten für die vom Kanton angeordneten und durchgeführten Weiterbildungen 
 
 1)
 
+18
+
 bGS 412.21
 
-19
+Ausserrhodische Gesetzessammlung
 
 411.1
-
-Ausserrhodische Gesetzessammlung
 
 3
 
@@ -1143,17 +1090,16 @@ Art. 47
 
 (9.)
 
-Kantonale Kommissionen
+Volksschulkommission *
 
 1
 
-Der Regierungsrat erlässt für die Volksschulkommission und die Mittelschulkommission Pflichtenhefte, in welchen die Aufgaben und Kompetenzen
-geregelt sind. *
+Der Regierungsrat erlässt für die Volksschulkommission ein Pflichtenheft,
+in welchem die Aufgaben und Kompetenzen geregelt sind. *
 2
 
-Für die Vertretung der Lehrenden in den kantonalen Kommissionen gemäss Art. 48 und 49 Schulgesetz steht dem kantonalen Lehrerinnen- und
-Lehrerverein (Volksschulkommission) und dem Konvent der Kantonsschule
-(Mittelschulkommission) ein Vorschlagsrecht zu. *
+Für die Vertretung der Lehrenden in der Volksschulkommission steht dem
+kantonalen Lehrerinnen- und Lehrerverein ein Vorschlagsrecht zu. *
 3
 
 Führt der Kanton an kantonalen Schulen Volksschulangebote gemäss
@@ -1163,22 +1109,22 @@ vertreten.
 
 X. Schluss- und Übergangsbestimmungen
 Art. 48
-1
 
 (10.)
 
 Verschiebung des Stichtags für die Einschulung
 
+1
+
 Die Gemeinden haben bis spätestens zu Beginn des Schuljahres
 2005/2006 den Stichtag für die Einschulung auf den 30. April zu verschieben.
 
-20
-
-Ausserrhodische Gesetzessammlung
-
-Art. 49
+19
 
 411.1
+Art. 49
+
+Ausserrhodische Gesetzessammlung
 
 Nicht geleitete Schulen
 
@@ -1223,10 +1169,9 @@ Die Gemeinden haben die Organisation der Kindergärten bis spätestens
 drei Jahre nach Inkrafttreten dieser Verordnung den Rahmenbedingungen
 gemäss Art. 4 anzupassen.
 Art. 53 *
+1
 
 Erstmalige Anpassung des Betriebskostenbeitrags
-
-1
 
 Tritt diese Verordnung auf Beginn eines Schuljahres in Kraft, bleibt der
 Betriebskosten-Grundbeitrag gemäss Art. 44 Abs. 1 unverändert bis zum
@@ -1234,15 +1179,16 @@ Ende des folgenden Kalenderjahres. Eine Erhöhung infolge eines allfälligen
 Teuerungsausgleichs gemäss Art. 22 Abs. 4 Anstellungsverordnung Volksschule1) bleibt vorbehalten.
 1)
 
+20
+
 bGS 412.21
 
-21
+Ausserrhodische Gesetzessammlung
 
-411.1
 Art. 54
 1
 
-Ausserrhodische Gesetzessammlung
+411.1
 
 Inkrafttreten, Übergangsbestimmung
 
@@ -1250,7 +1196,7 @@ Der Regierungsrat bestimmt das Inkrafttreten dieser Verordnung.1)
 
 2
 
-Tritt diese Verordnung auf Beginn eines Schuljahres in Kraft, kann der Regierungsrat für die Abrechnung der Kosten für die Sonderschulung2) und die
+Tritt diese Verordnung auf Beginn eines Schuljahres in Kraft, kann der Regierungsrat für die Abrechnung der Kosten für die Sonderschulung 2) und die
 Beiträge an die Musikschulen3) die Anwendung des bisherigen Verfahrens
 bis Ende des laufenden Kalenderjahres bewilligen.
 
@@ -1258,15 +1204,15 @@ bis Ende des laufenden Kalenderjahres bewilligen.
 2)
 3)
 
-22
-
 1. August 2001 (RRB vom 1. Mai 2001; Abl. 2001, S. 415)
 Art. 12 Abs. 3
 Art. 46
 
-Ausserrhodische Gesetzessammlung
+21
 
 411.1
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1320,6 +1266,8 @@ Beschluss
 02.06.2008
 02.06.2008
 
+22
+
 Inkrafttreten
 01.10.2004
 01.10.2004
@@ -1523,143 +1471,223 @@ Lf. Nr. / Abl.
 1055 / 2007, S. 993
 1084 / 2008, S. 495
 1084 / 2008, S. 495
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+20.02.2012
+20.02.2012
+20.02.2012
+24.03.2014
+24.03.2014
+24.03.2014
+24.03.2014
+24.03.2014
+24.03.2014
+24.03.2014
+24.03.2014
+24.03.2014
+24.03.2014
+24.03.2014
+24.03.2014
+24.03.2014
+24.03.2014
+24.03.2014
+24.03.2014
+
+Inkrafttreten
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Element
+Art. 7
+Art. 12a
+Art. 22 Abs. 1
+Art. 22 Abs. 1bis
+Art. 22 Abs. 1ter
+Art. 22 Abs. 1quater
+Art. 22 Abs. 1quinquies
+Art. 29
+Art. 30 Abs. 3
+Art. 30 Abs. 4
+Art. 33 Abs. 6
+Art. 34 Abs. 3bis
+Art. 35
+Art. 35 Abs. 1
+Art. 35 Abs. 3
+Art. 35 Abs. 4
+Art. 35a
+Art. 35b
+Art. 53
+Art. 26 Abs. 2, d)
+Art. 26 Abs. 2, e)
+Art. 30 Abs. 1
+Art. 2 Abs. 1
+Art. 6 Abs. 3
+Art. 13
+Art. 14
+Art. 23
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+Art. 23 Abs. 4
+Art. 30 Abs. 1
+Art. 36 Abs. 1
+Art. 36 Abs. 3
+Art. 36 Abs. 4
+Art. 47
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+
+Änderung
+totalrevidiert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+
+411.1
+Lf. Nr. / Abl.
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1090 / 2008, S. 500
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1090 / 2008, S. 500
+1207 / 2012, S. 262
+1207 / 2012, S. 262
+1207 / 2012, S. 262
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
 
 23
 
 411.1
-Beschluss
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-20.02.2012
-20.02.2012
-20.02.2012
-
-24
 
 Ausserrhodische Gesetzessammlung
-
-Inkrafttreten
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.01.2013
-01.01.2013
-01.01.2013
-
-Element
-Art. 7
-Art. 12a
-Art. 22 Abs. 1
-Art. 22 Abs. 1bis
-Art. 22 Abs. 1ter
-Art. 22 Abs. 1quater
-Art. 22 Abs. 1quinquies
-Art. 29
-Art. 30 Abs. 3
-Art. 30 Abs. 4
-Art. 33 Abs. 6
-Art. 34 Abs. 3bis
-Art. 35
-Art. 35 Abs. 1
-Art. 35 Abs. 3
-Art. 35 Abs. 4
-Art. 35a
-Art. 35b
-Art. 53
-Art. 26 Abs. 2, d)
-Art. 26 Abs. 2, e)
-Art. 30 Abs. 1
-
-Änderung
-totalrevidiert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1090 / 2008, S. 500
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1090 / 2008, S. 500
-1207 / 2012, S. 262
-1207 / 2012, S. 262
-1207 / 2012, S. 262
-
-Ausserrhodische Gesetzessammlung
-
-411.1
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 2 Abs. 1
 Art. 4
 Art. 5 Abs. 4
 Art. 6 Abs. 1
+Art. 6 Abs. 3
 Art. 6 Abs. 4
 Art. 7
 Art. 8
@@ -1687,12 +1715,14 @@ Art. 11 Abs. 6
 Art. 11 Abs. 7
 Art. 12
 Art. 12a
+Art. 13
 Art. 13 Abs. 1, b)
 Art. 13 Abs. 1, c)
 Art. 13 Abs. 1, d)
 Art. 13 Abs. 2, a)
 Art. 13 Abs. 2, d)
 Art. 13 Abs. 4
+Art. 14
 Art. 15
 Art. 17
 Art. 22 Abs. 1
@@ -1700,221 +1730,228 @@ Art. 22 Abs. 1bis
 Art. 22 Abs. 1ter
 Art. 22 Abs. 1quater
 Art. 22 Abs. 1quinquies
+Art. 23
+Art. 23 Abs. 1
+
+24
+
+Beschluss
+24.03.2014
+02.06.2008
+02.06.2008
+24.09.2007
+24.03.2014
+24.09.2007
+02.06.2008
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+02.06.2008
+24.03.2014
+13.09.2004
+13.09.2004
+13.09.2004
+24.09.2007
+24.09.2007
+13.09.2004
+24.03.2014
+24.09.2007
+24.09.2007
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+24.03.2014
+24.03.2014
+
+Inkrafttreten
+01.01.2015
+01.08.2009
+01.08.2009
+01.01.2008
+01.01.2015
+01.01.2008
+01.08.2009
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.08.2009
+01.01.2015
+01.10.2004
+01.10.2004
+01.10.2004
+01.01.2008
+01.01.2008
+01.10.2004
+01.01.2015
+01.01.2008
+01.01.2008
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.01.2015
+01.01.2015
+
+Änderung
+geändert
+totalrevidiert
+geändert
+geändert
+aufgehoben
+geändert
+totalrevidiert
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+
+Lf. Nr. / Abl.
+1272 / 2014, S. 367
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1055 / 2007, S. 993
+1272 / 2014, S. 367
+1055 / 2007, S. 993
+1084 / 2008, S. 495
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1084 / 2008, S. 495
+1272 / 2014, S. 367
+899 / 2004, S. 807
+899 / 2004, S. 807
+899 / 2004, S. 807
+1055 / 2007, S. 993
+1055 / 2007, S. 993
+899 / 2004, S. 807
+1272 / 2014, S. 367
+1055 / 2007, S. 993
+1055 / 2007, S. 993
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+
+Ausserrhodische Gesetzessammlung
+
+Element
 Art. 23 Abs. 2
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+Art. 23 Abs. 4
 Art. 26 Abs. 2, d)
 Art. 26 Abs. 2, e)
 Art. 29
 Art. 30 Abs. 1
+Art. 30 Abs. 1
 Art. 30 Abs. 3
-
-Beschluss
-02.06.2008
-02.06.2008
-24.09.2007
-24.09.2007
-02.06.2008
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-02.06.2008
-13.09.2004
-13.09.2004
-13.09.2004
-24.09.2007
-24.09.2007
-13.09.2004
-24.09.2007
-24.09.2007
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-24.09.2007
-20.02.2012
-20.02.2012
-02.06.2008
-20.02.2012
-02.06.2008
-
-Inkrafttreten
-01.08.2009
-01.08.2009
-01.01.2008
-01.01.2008
-01.08.2009
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.08.2009
-01.10.2004
-01.10.2004
-01.10.2004
-01.01.2008
-01.01.2008
-01.10.2004
-01.01.2008
-01.01.2008
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.01.2008
-01.01.2013
-01.01.2013
-01.08.2009
-01.01.2013
-01.08.2009
-
-Änderung
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-Titel geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-Titel geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1055 / 2007, S. 993
-1055 / 2007, S. 993
-1084 / 2008, S. 495
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1084 / 2008, S. 495
-899 / 2004, S. 807
-899 / 2004, S. 807
-899 / 2004, S. 807
-1055 / 2007, S. 993
-1055 / 2007, S. 993
-899 / 2004, S. 807
-1055 / 2007, S. 993
-1055 / 2007, S. 993
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1055 / 2007, S. 993
-1207 / 2012, S. 262
-1207 / 2012, S. 262
-1090 / 2008, S. 500
-1207 / 2012, S. 262
-1084 / 2008, S. 495
-
-25
-
-411.1
-Element
 Art. 30 Abs. 4
 Art. 33 Abs. 6
 Art. 34 Abs. 3bis
@@ -1924,6 +1961,9 @@ Art. 35 Abs. 3
 Art. 35 Abs. 4
 Art. 35a
 Art. 35b
+Art. 36 Abs. 1
+Art. 36 Abs. 3
+Art. 36 Abs. 4
 Art. 41
 Art. 44 Abs. 2
 Art. 44 Abs. 3
@@ -1934,15 +1974,23 @@ Art. 45 Abs. 2
 Art. 45 Abs. 3
 Art. 46 Abs. 1
 Art. 46 Abs. 2
+Art. 47
 Art. 47 Abs. 1
+Art. 47 Abs. 1
+Art. 47 Abs. 2
 Art. 47 Abs. 2
 Art. 53
 
-26
-
-Ausserrhodische Gesetzessammlung
-
 Beschluss
+24.09.2007
+24.03.2014
+24.03.2014
+24.03.2014
+20.02.2012
+20.02.2012
+02.06.2008
+20.02.2012
+24.03.2014
 02.06.2008
 02.06.2008
 02.06.2008
@@ -1952,6 +2000,10 @@ Beschluss
 02.06.2008
 02.06.2008
 02.06.2008
+02.06.2008
+24.03.2014
+24.03.2014
+24.03.2014
 24.09.2007
 24.09.2007
 24.09.2007
@@ -1962,11 +2014,23 @@ Beschluss
 24.09.2007
 14.06.2004
 14.06.2004
+24.03.2014
 24.09.2007
+24.03.2014
 24.09.2007
+24.03.2014
 02.06.2008
 
 Inkrafttreten
+01.01.2008
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2013
+01.01.2013
+01.08.2009
+01.01.2013
+01.01.2015
 01.08.2009
 01.08.2009
 01.08.2009
@@ -1976,6 +2040,10 @@ Inkrafttreten
 01.08.2009
 01.08.2009
 01.08.2009
+01.08.2009
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2008
 01.01.2008
 01.01.2008
@@ -1986,11 +2054,24 @@ Inkrafttreten
 01.01.2008
 01.10.2004
 01.10.2004
+01.01.2015
 01.01.2008
+01.01.2015
 01.01.2008
+01.01.2015
 01.08.2009
 
 Änderung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -2000,6 +2081,9 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2010,30 +2094,52 @@ geändert
 eingefügt
 geändert
 geändert
+Titel geändert
+geändert
+geändert
 geändert
 geändert
 totalrevidiert
 
+411.1
 Lf. Nr. / Abl.
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
 1055 / 2007, S. 993
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-872 / 2004, S. 549
-872 / 2004, S. 549
-1055 / 2007, S. 993
-1055 / 2007, S. 993
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1207 / 2012, S. 262
+1207 / 2012, S. 262
 1090 / 2008, S. 500
+1207 / 2012, S. 262
+1272 / 2014, S. 367
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1055 / 2007, S. 993
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+872 / 2004, S. 549
+872 / 2004, S. 549
+1272 / 2014, S. 367
+1055 / 2007, S. 993
+1272 / 2014, S. 367
+1055 / 2007, S. 993
+1272 / 2014, S. 367
+1090 / 2008, S. 500
+
+25
