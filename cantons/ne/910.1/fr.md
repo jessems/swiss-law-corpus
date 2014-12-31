@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "910.1"
 title: "Loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/58884/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/58885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11143"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ janvier
 
 Loi
 sur la promotion de l'agriculture (LPAgr)
+
+Etat au
+er
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'agriculture (LAgr), du 29 avril 19981),
@@ -108,12 +112,10 @@ dispositions d'application nécessaires.
 Il est autorisé à conclure des conventions avec d'autres cantons ou d'autres
 régions limitrophes ou transfrontalières, à participer ou à adhérer à des
 organismes particuliers publics ou privés.
-
 4
 
 Au cours de chaque législature, il présente au Grand Conseil un rapport
 d'information.
-
 Département
 
 Art. 7 1Le département désigné par le Conseil d'Etat (ci-après: le
@@ -123,19 +125,16 @@ agricole.
 
 Il est chargé de l'exécution des lois, ordonnances, arrêtés et règlements
 fédéraux et cantonaux.
-
 3
 
 Pour l'accomplissement de ses tâches, le département dispose notamment
 d'un service spécialisé (ci-après: le service).
-
 4
 
 Le département collabore avec les autres services concernés de
 l'administration cantonale et fédérale. Il consulte au besoin les autorités
 communales, ainsi que les personnes, institutions et organisations
 professionnelles intéressées.
-
 Service
 
 Art. 8 1Le service est l'organe d'exécution du département en matière
@@ -185,7 +184,6 @@ certaines tâches d'exécution du droit fédéral et cantonal.
 Il peut également déléguer certaines tâches d'exécution à des organismes
 indépendants de l'administration et prêter son concours à l'encaissement des
 contributions professionnelles de ces organismes.
-
 Commission de
 l'agriculture
 a) composition et
@@ -199,12 +197,10 @@ intéressés.
 
 La commission est présidée par le conseiller d'Etat, chef du département. Son
 secrétariat est assumé par le service.
-
 3
 
 Elle peut s'organiser en sous-commissions pour l'étude de questions
 particulières.
-
 b) compétences
 
 Art. 13 1La commission de l'agriculture est un organe consultatif et de
@@ -214,12 +210,10 @@ conseil.
 Elle est consultée sur les questions importantes intéressant la politique
 agricole et l'application de la législation. Elle préavise les projets de lois et de
 règlements.
-
 3
 
 Elle assiste le Conseil d'Etat dans la mise en oeuvre de la politique cantonale
 en matière agricole.
-
 4
 
 Elle propose les mesures qui lui paraissent nécessaires.
@@ -369,17 +363,14 @@ maladies et les ravageurs de la vigne.
 
 Les viticulteurs sont tenus d'exécuter à leurs frais les traitements et mesures
 ordonnés.
-
 3
 
 En cas de carence, le service invite la commune à faire exécuter les
 traitements et mesures nécessaires aux frais des viticulteurs fautifs.
-
 4
 
 Dans des cas particulièrement graves, l'Etat peut fournir une aide lors de
 dommages causés par des maladies ou des ravageurs.
-
 Ban des
 vendanges
 a) mise à ban
@@ -399,7 +390,6 @@ voie d'affichage public.
 
 Le ban peut être levé à des dates différentes fixées en fonction de la qualité,
 de la variété et de la destination du raisin.
-
 c) vendange
 effectuée avant
 la levée du ban
@@ -420,7 +410,6 @@ La commune prend toutes mesures utiles pour protéger la vendange.
 A cet effet, elle désigne un nombre suffisant de gardes-vignes rétribués par la
 commune ou selon un arrangement passé entre la commune et les viticulteurs
 intéressés.
-
 Qualité des
 produits
 
@@ -450,27 +439,41 @@ situation financière des encaveurs.
 Recherches et
 essais
 
-Art. 33 Le Conseil d'Etat prend toutes mesures utiles pour améliorer les
+Art. 332) Le Conseil d'Etat prend toutes mesures utiles pour améliorer les
 méthodes de culture de la vigne et d'utilisation de ses produits par des
-recherches et par des essais d'ordre théorique et pratique. Le fonds viticole
-peut être mis à contribution.
+recherches et par des essais d'ordre théorique et pratique. Le fonds agricole et
+viticole peut être mis à contribution.
 
 Participation
 financière
 
-Art. 34 L'Etat peut participer financièrement à la défense des intérêts vitivinicoles. Le fonds viticole peut être mis à contribution.
+Art. 343) L'Etat peut participer financièrement à la défense des intérêts
+vitivinicoles. Le fonds agricole et viticole peut être mis à contribution.
+
+CHAPITRE 5BIS4)
+Qualité du paysage
+Contributions à la Art. 34a5) 1L'Etat applique les mesures d'encouragement prévues par la
+qualité du paysage législation fédérale pour la préservation, la promotion et le développement de
+
+paysages cultivés diversifiés dans les limites des crédits disponibles.
+2
+
+Les communes dont le territoire est touché par des projets pour lesquels une
+contribution à la qualité du paysage est versée participent à la part cantonale à
+hauteur de 40%.
 
 CHAPITRE 6
 Mesures de promotion
 En général
 
-Art. 35 1L'Etat peut encourager, par le versement de contributions financières
-ou d'une autre manière, les initiatives qui visent à promouvoir la mise en valeur
-et la commercialisation des produits de l'agriculture.
+Art. 356) 1L'Etat peut encourager, par le versement de contributions
+financières ou d'une autre manière, les initiatives qui visent à promouvoir la
+mise en valeur et la commercialisation des produits de l'agriculture et de la
+viticulture.
 2
 
-Lorsque l'aide porte sur des produits de la viticulture, le fonds viticole peut
-être mis à contribution.
+Le fonds agricole et viticole peut être mis à contribution.
+
 Promotion des
 produits
 
@@ -484,7 +487,27 @@ L'utilisation de ces dénominations doit être réservée aux producteurs, ainsi
 qu'aux transformateurs et commerçants de produits agricoles provenant
 d'exploitations situées dans le canton et portant des désignations
 neuchâteloises ou revendiquant une authenticité neuchâteloise.
+2)
+3)
+4)
+5)
+6)
 
+6
+
+er
+
+Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
+er
+Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
+er
+Introduit par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
+er
+Introduit par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
+er
+Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
+
+910.1
 Dispositions
 d'exécution
 
@@ -500,13 +523,10 @@ Collaboration
 intercantonale ou
 transfrontalière
 
-6
-
 Art. 38 Le Conseil d'Etat peut conclure des conventions destinées à
 promouvoir les produits dont l'aire géographique de production dépasse les
 frontières cantonales.
 
-910.1
 Pratique de
 l'agriculture
 biologique
@@ -523,82 +543,99 @@ perspectives de marché.
 
 Le Conseil d'Etat arrête les dispositions d'exécution nécessaires. Il fixe
 notamment les conditions d'octroi des aides et leur mode de calcul.
-
 Office des vins et
 des produits du
 terroir
 a) but et statut
 
-Art. 40 1L'office des vins et des produits du terroir (OVPT) est chargé de faire
-connaître les vins et les produits du terroir et de favoriser leur vente.
-
-b) organisation
-
-Art. 41 1L'organisation de l'OVPT et les modalités de son activité sont fixées
-par un règlement édicté par le Conseil d'Etat.
-
+Art. 407) 1L'office des vins et des produits du terroir (OVPT) est chargé de
+faire connaître les produits de la viticulture et de l'agriculture neuchâteloises et
+de favoriser leur vente.
 2
 
-Il constitue un établissement de droit public, doté de la personnalité juridique
-et placé sous la surveillance de l'Etat.
+Il constitue un établissement autonome de droit public, doté de la personnalité
+juridique et placé sous la surveillance de l'Etat.
+b) mandat de
+prestations
 
+Art. 40a8) 1L'Etat octroie à l'OVPT un mandat de prestations de quatre ans,
+lequel définit les objectifs à atteindre de celui-ci en termes de prestations et de
+résultats.
+2
+
+A la demande de l'Etat ou de l'OVPT, elle peut être modifiée en cours de
+période si des circonstances extraordinaires le justifient.
+c) organisation
+
+Art. 419) 1L'organisation de l'OVPT et les modalités de son activité sont fixées
+par un règlement édicté par le Conseil d'Etat.
 2
 
 Le personnel de l'OVPT est soumis aux dispositions légales régissant le statut
 de la fonction publique.
-
 3
 
 L'OVPT est exonéré de tous impôts cantonaux et communaux.
 
-c) ressources et
-comptes
+d) ressources
 
-Art. 42
+Art. 4210)
 
 1
 
 Les ressources de l'OVPT sont constituées par:
 
 a) une subvention annuelle en faveur des actions de promotion, versée par le
-fonds viticole et déterminée par le Conseil d'Etat;
+fonds agricole et viticole et déterminée par le Conseil d'Etat;
+7)
+
+er
+
+Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
+er
+Introduit par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
+9)
+er
+Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
+10)
+er
+Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
+8)
+
+7
+
+910.1
 b) une participation de l'Etat aux frais de fonctionnement;
 c) la rémunération des mandats confiés à l'office par des particuliers;
 d) les intérêts du capital;
 e) les recettes diverses.
 2
 
-Les comptes de l'OVPT sont vérifiés par le contrôle cantonal des finances.
+Abrogé.
 
 3
 
-Leur résumé est publié chaque année en annexe au compte général de l'Etat.
+Abrogé.
 
-Tourisme rural
+e) comptes et
+rapports
 
-Art. 43 1L'Etat encourage la création de structures d'accueil dans les
-exploitations agricoles, ainsi que la promotion du tourisme rural.
+Art. 42a11) 1L'OVPT présente annuellement au Conseil d'Etat, pour être
+soumis au Grand Conseil:
+a) les comptes et le rapport de gestion;
+b) un rapport sur l'exécution du mandat de prestations.
 2
 
-Il peut notamment accorder des prêts sans intérêt ou à taux d'intérêt réduit,
-cas échéant des contributions à fonds perdus, pour l'aménagement de
-logements, de chambres, de dortoirs ou d'autres installations nécessaires à
-l'accueil des hôtes.
+Les comptes de l'OVPT sont vérifiés par le contrôle cantonal des finances.
 
-3
-
-Le Conseil d'Etat arrête les dispositions d'exécution nécessaires. Il fixe
-notamment les conditions d'octroi des aides et leur mode de calcul.
+Art. 4312)
+Abrogé.
 
 CHAPITRE 7
 Innovation
 Art. 44 1L'Etat encourage l'effort d'innovation et de développement
 permettant de renforcer la capacité concurrentielle et la diversification de
 l'agriculture.
-
-7
-
-910.1
 2
 
 Il peut notamment soutenir:
@@ -635,15 +672,20 @@ travail
 
 Art. 45 Le Conseil d'Etat édicte, conformément au droit fédéral, un contrattype de travail pour les travailleurs agricoles.
 
-Aide au logement
+11)
+12)
 
-Art. 46 1L'Etat encourage la construction, la transformation, l'amélioration et
-l'assainissement de logements ruraux en faveur des agriculteurs.
-2
+8
 
-L'encouragement peut revêtir la forme des subventions prévues par la loi sur
-les améliorations structurelles dans l'agriculture, du 10 novembre 19992), et
-ses dispositions d'exécution.
+er
+
+Introduit par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
+er
+Abrogé par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
+
+910.1
+Art. 4613)
+Abrogé.
 Cessation de
 l'activité
 a) maintien de
@@ -675,18 +717,10 @@ d'accidents ou de décès.
 Dommages
 exceptionnels
 
-Art. 50 Le Conseil d'Etat peut venir en aide aux exploitants victimes de
-dommages naturels non prévisibles et d'une gravité exceptionnelle. Lorsque
-l'aide concerne l'économie viti-vinicole, le fonds viticole peut être mis à
-contribution.
+Art. 5014) Le Conseil d'Etat peut venir en aide aux exploitants victimes de
+dommages naturels non prévisibles et d'une gravité exceptionnelle. Le fonds
+agricole et viticole peut être mis à contribution.
 
-2)
-
-8
-
-RSN 913.1
-
-910.1
 CHAPITRE 9
 Formation continue et vulgarisation
 Formation
@@ -705,7 +739,6 @@ l'agriculture.
 Il peut confier aux associations professionnelles le soin d'organiser un service
 de vulgarisation agricole. Il contribue à leurs frais par le versement d'une
 subvention.
-
 3
 
 Le Conseil d'Etat arrête les dispositions d'exécution nécessaires.
@@ -721,6 +754,19 @@ budgétaires et des crédits d'engagement.
 
 Si les crédits disponibles ne suffisent pas, le Conseil d'Etat établit un ordre de
 priorité.
+
+13)
+14)
+
+er
+
+Abrogé par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
+er
+Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
+
+9
+
+910.1
 Subventions
 fédérales
 
@@ -731,7 +777,6 @@ fédéral.
 Le Conseil d'Etat arrête les dispositions d'exécution nécessaires. Il désigne
 notamment les autorités compétentes, règle la procédure à suivre et fixe les
 émoluments.
-
 Mesures
 d'accompagnement social
 
@@ -754,35 +799,34 @@ b) d'un fonds pour l'aide en faveur des exploitations paysannes alimenté
 notamment par les parts fédérale et cantonale à l'aide financière temporaire
 en faveur des agriculteurs dans la gêne, ainsi que les remboursements et
 les intérêts des prêts accordés.
+Fonds agricole et
+viticole
 
-9
-
-910.1
-Fonds viticole
-
-Art. 56 1Le Conseil d'Etat dispose d'un fonds viticole destiné à intervenir dans
-les cas mentionnés par la présente loi et alimenté par:
+Art. 5615 1Le Conseil d'Etat dispose d'un fonds viticole destiné à intervenir
+dans les cas mentionnés par la présente loi et alimenté par:
 a) une contribution annuelle obligatoire, dont le montant est fixé par le Conseil
 d'Etat, mais qui ne peut dépasser 500 francs par hectare de vigne, et est
 perçue des propriétaires de vignes par l'intermédiaire de la commune;
 b) une contribution annuelle obligatoire, dont le montant est fixé par le Conseil
-d'Etat, mais qui ne peut dépasser 2 fr. 50 par quintal de raisin, et est perçue
-sur toutes les productions auprès de tout encaveur par l'Etat;
-c) un versement porté chaque année au budget de l'Etat;
-d) les intérêts du capital;
-e) les recettes diverses provenant notamment de l'application de la présente
+d'Etat, mais qui ne peut dépasser 2,50 francs par quintal de raisin, et est
+perçue sur toutes les productions auprès de tout encaveur par l'Etat;
+c) une contribution annuelle obligatoire, dont le mode de perception et le
+montant sont fixés par le Conseil d'Etat, mais qui ne peut pas dépasser 5
+francs par hectare de surface agricole utile. Les surfaces concernées par la
+lettre a sont exonérées;
+d) un versement porté chaque année au budget de l'Etat;
+e) les intérêts du capital;
+f) les recettes diverses provenant notamment de l'application de la présente
 loi.
 2
 
-La fortune du fonds viticole est gérée par le département désigné par le
-Conseil d’Etat. Sa gestion administrative relève du service. L'interprofession
-viti-vinicole est consultée au sujet de l'utilisation du fonds.
-
+La fortune du fonds agricole et viticole est gérée par le département désigné
+par le Conseil d’Etat. Sa gestion administrative relève du service. Les milieux
+professionnels sont consultés au sujet de l'utilisation de ce fonds.
 3
 
 Le résumé des comptes du fonds est publié chaque année en annexe au
 compte général de l'Etat.
-
 Fonds cantonal de
 l'aménagement du
 territoire
@@ -790,6 +834,15 @@ territoire
 Art. 57 Aux conditions prévues par l'article 41, lettre b, de la loi cantonale sur
 l'aménagement du territoire (LCAT), du 2 octobre 1991, et ses dispositions
 d'exécution, l'Etat participe, par le fonds cantonal d'aménagement du territoire,
+15)
+
+10
+
+er
+
+Teneur selon L du 2 septembre 2014 (FO 2014 N°38), avec effet au 1 janvier 2015
+
+910.1
 à la prise en charge d'intérêts de fonds empruntés par des exploitants pour
 l'achat de terres agricoles à des prix non spéculatifs.
 
@@ -799,9 +852,9 @@ Voies de droit
 
 Art. 58 Sous réserve des prescriptions particulières de la présente loi et de
 ses dispositions d'exécution, la procédure et les voies de droit sont régies par
-la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19793),
-et la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
-22 mars 19834).
+la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
+197916), et la loi sur l'organisation du Conseil d'Etat et de l'administration
+cantonale, du 22 mars 198317).
 
 Abrogation et
 modification du
@@ -825,30 +878,30 @@ La présente loi est soumise au référendum facultatif.
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d'Etat le 2 mars 2009.
-L'entrée en vigueur est fixée avec effet au 1er juillet 2009.
+L'entrée en vigueur est fixée avec effet au 1er janvier 2015.
 
-3)
-4)
-
-10
+16)
+17)
 
 RSN 152.130
 RSN 152.100
+
+11
 
 910.1
 ANNEXE
 (art. 59)
 I
-La loi sur la promotion de l'agriculture, du 23 juin 19975), est abrogée.
+La loi sur la promotion de l'agriculture, du 23 juin 199718), est abrogée.
 II
 Les actes législatifs ci-après sont modifiés comme suit:
-1. Loi sur la viticulture (LVit), du 30 juin 19766)
+1. Loi sur la viticulture (LVit), du 30 juin 197619)
 Art. 1er, al. 2 et 3
 Abrogés
-Art. 2, al. 27)
-Art. 58)
-Art. 6, al. 1 et 29)
-Art. 11, al. 3 à 5 (nouveaux)10)
+Art. 2, al. 220)
+Art. 521)
+Art. 6, al. 1 et 222)
+Art. 11, al. 3 à 5 (nouveaux)23)
 Art. 16
 Abrogé
 Art. 17; 21 à 24
@@ -859,25 +912,25 @@ Art. 29 à 33
 Abrogés
 Art. 34
 Abrogé
-Art. 36, note marginale, alinéas 1 à 311)
+Art. 36, note marginale, alinéas 1 à 324)
 
-5)
+18)
 
 FO 1997 N° 50
 RSN 916.120
-7)
+20)
 Texte inséré dans ladite L
-8)
+21)
 Texte inséré dans ladite L
-9)
+22)
 Texte inséré dans ladite L
-10)
+23)
 Texte inséré dans ladite L
-11)
+24)
 Texte inséré dans ladite L
-6)
+19)
 
-11
+12
 
 910.1
 Art. 37
@@ -885,28 +938,28 @@ Abrogé
 Art. 41
 Abrogé
 2. Loi sur les améliorations structurelles dans l'agriculture (LASA), du 10
-novembre 199912)
-Art. 9, al. 1, let. j, let. k, l et m (nouvelles)13)
-Art. 26, al. 314)
-Section et article précédant le chapitre 4 (nouveaux)15)
+novembre 199925)
+Art. 9, al. 1, let. j, let. k, l et m (nouvelles)26)
+Art. 26, al. 327)
+Section et article précédant le chapitre 4 (nouveaux)28)
 Section 5: Dispositions propres aux vignes
-Art. 53a16)
-3. Loi sur le tourisme, du 25 juin 198617)
+Art. 53a29)
+3. Loi sur le tourisme, du 25 juin 198630)
 Art. 11
 Abrogé
 
-12)
+25)
 
 RSN 913.1
 Texte inséré dans ladite L
-14)
+27)
 Texte inséré dans ladite L
-15)
+28)
 Texte inséré dans ladite L
-16)
+29)
 Texte inséré dans ladite L
-17)
+30)
 RSN 933.20
-13)
+26)
 
-12
+13
