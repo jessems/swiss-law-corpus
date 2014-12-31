@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.311"
 title: "Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/6201/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/6210/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1641"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF)
-Vom 5. Dezember 2012 (Stand 1. August 2013)
+Vom 5. Dezember 2012 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 36 Abs. 2, 42 Abs. 2, 44 und 45 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 1), die
@@ -612,38 +612,76 @@ GRÜNENFELDER
 Änderungstabelle - Nach Beschluss
 Beschluss
 03.07.2013
-
-14
+02.07.2014
 
 Inkrafttreten
 01.08.2013
+01.01.2015
 
 Element
 § 14 Abs. 5
+Anhang 02
+
+02.07.2014
+17.12.2014
+
+01.01.2015
+01.01.2015
+
+Anhang 03
+Anhang 03
+
+14
 
 Änderung
 geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/1-2
+AGS 2014/5-4
+AGS 2014/5-4
+AGS 2015/1-5
 
 612.311
 
 Änderungstabelle - Nach Paragraph
 Element
 § 14 Abs. 5
+Anhang 02
 
 Beschluss
 03.07.2013
+02.07.2014
 
 Inkrafttreten
 01.08.2013
+01.01.2015
+
+Anhang 03
+Anhang 03
+
+02.07.2014
+17.12.2014
+
+01.01.2015
+01.01.2015
 
 Änderung
 geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/1-2
+AGS 2014/5-4
+AGS 2014/5-4
+AGS 2015/1-5
 
 15
 
@@ -931,7 +969,7 @@ Abteilung Wald
 2
 
 612.311
-Anhang 2 1 (Stand 1. August 2013)
+Anhang 2 1 (Stand 1. Januar 2015) 2
 Kontenrahmen für Bilanz, Erfolgs- und Investitionsrechnung
 (§ 2 Abs. 1 VAF)
 
@@ -941,6 +979,7 @@ Kontenrahmen für Bilanz, Erfolgs- und Investitionsrechnung
 2
 
 1
+2
 
 Aktiven
 10 Finanzvermögen
@@ -970,7 +1009,8 @@ Passiven
 Fremdkapital
 
 Anhang 2 zur Verordnung über die wirkungsorientierte Steuerung von Aufgaben und
-Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311) (AGS 2014/1-2)
+Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311)
+AGS 2014/5-4
 
 1
 
@@ -1185,7 +1225,8 @@ Interne Verrechnungen
 605 Übertragung Wald
 606 Übertragung Mobilien / Informatik
 61 Rückerstattungen
-619 Rückerstattungen
+611 Strassen
+619 Verschiedene Sachanlagen
 
 6
 
@@ -1234,11 +1275,19 @@ Rechnung
 7
 
 612.311
-Anhang 3 1 (Stand 1. August 2013)
+Anhang 3 1 (Stand 1. Januar 2015) 2
 Liste der intern verrechneten Leistungen (§ 3 Abs. 2 VAF)
 Leistungsbezüger
 
 Leistungserbringer Leistung
+
+GR/PD;
+Grosser Rat
+
+BVU;
+Tiefbau
+
+Benützung Staatswagen
 
 SK;
 Regierungsrat
@@ -1269,6 +1318,16 @@ Massnahmen gegen
 häusliche Gewalt
 
 DVI;
+Generalsekretariat
+
+DGS;
+Gesundheitsversorgung
+
+Gemeindebeiträge
+Massnahmen gegen
+häusliche Gewalt
+
+DVI;
 AWA
 
 DVI;
@@ -1277,18 +1336,14 @@ Vollzug
 Arbeitslosenversicherungsgesetz
 (AVIG)
 
-Aufgehoben
-
-Aufgehoben
-
 DVI;
 DVI;
 AWA
 Vollzug Arbeitslosenversicherungsgesetz (AVIG)
 
 1
+2
 
-Aufgehoben
 Verrechnung Dienstleistungen
 
 DVI;
@@ -1311,11 +1366,25 @@ AWA
 Verrechnung Dienstleistungen
 Integration
 
-Aufgehoben
+Anhang 3 zur Verordnung über die wirkungsorientierte Steuerung von Aufgaben und
+Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311)
+AGS 2015/1-5
 
-Aufgehoben
+1
 
-Aufgehoben
+612.311
+Leistungsbezüger
+
+Leistungserbringer Leistung
+
+DVI;
+Amt für Migration
+und Integration
+
+DGS;
+Sozialdienst
+
+Case Management Integration
 
 DVI;
 Strassenverkehrsamt
@@ -1327,49 +1396,34 @@ Verrechnung Nettoertrag der
 Verkehrssteuern an
 Strassenrechnung
 
-Anhang 3 zur Verordnung über die wirkungsorientierte Steuerung von Aufgaben und
-Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311) (AGS 2014/1-2)
+BKS; Abteilung
+Hochschulen
 
-1
+BKS; Abteilung
+Hochschulen
 
-612.311
-Leistungsbezüger
-
-Leistungserbringer Leistung
-
-Aufgehoben
-
-Aufgehoben
-
-Aufgehoben
+Verrechnung Aufwand an
+Swisslos-Fonds
 
 BKS;
-Generalsekretariat
+Hochschulen und
+Sport
 
-SK;
-Kommunikationsdienst des
-Regierungsrats
+Finanzkontrolle
 
-Medienbeobachtung ARGUS
-(Anteil Presseschau)
+Revisionstätigkeit für
+Swisslos-Sportfonds
 
-Aufgehoben
+BKS;
+Berufsbildung und
+Mittelschulen
 
-Aufgehoben
+DFR;
+Immobilien Aargau
 
-Aufgehoben
-
-Aufgehoben
-
-Aufgehoben
-
-Aufgehoben
-
-Aufgehoben
-
-Aufgehoben
-
-Aufgehoben
+Verwaltung und
+Bewirtschaftung Sportanlage
+Telli
 
 BKS;
 Sonderschulung,
@@ -1383,12 +1437,6 @@ Spezialauswertungen
 sozialmedizinische
 Institutionen (SOMED)
 
-Aufgehoben
-
-Aufgehoben
-
-Aufgehoben
-
 DFR;
 Immobilien
 
@@ -1401,7 +1449,7 @@ Parkanlage Kantonsschule
 Wettingen
 
 DFR;
-Abteilung Finanzen
+Finanzen
 
 BVU;
 Generalsekretariat
@@ -1410,31 +1458,63 @@ Verrechnung
 Sondermülldeponie Kölliken
 
 DFR;
-Abteilung Finanzen
+Finanzen
 
 DFR;
-Abteilung Finanzen
+Finanzen
 
 Zuweisung in
 Spezialfinanzierung
 Sonderlasten
 
 DFR;
-Abteilung Finanzen
+Finanzen
 
 DFR;
-Abteilung Finanzen
+Finanzen
 
 Verrechnung Zinsaufwand an
 Sonderlasten
+
+DFR; Abteilung
+Finanzen
+
+DFR; Abteilung
+Finanzen
+
+Verrechnung Aufwand an
+Swisslos-Fonds
+
+DFR; Abteilung
+Finanzen
+
+BKS; Kultur
+
+Gesuchsbearbeitung
+Swisslos-Fonds
+
+DFR
+Finanzen
+
+Finanzkontrolle
+
+Revisionstätigkeit für
+Swisslos-Fonds
 
 DFR;
 Steueramt
 
 DFR;
-Informatik
+Informatik Aargau
 
 Servicelösung Steuerbezug
+
+2
+
+612.311
+Leistungsbezüger
+
+Leistungserbringer Leistung
 
 DFR;
 Steueramt
@@ -1456,21 +1536,15 @@ Personen
 
 DFR;
 Landwirtschaft
+Aargau
 
 BVU;
 Landschaft und
 Gewässer
 
-2
-
 Bundesanteil an
 Bewirtschaftungsverträge mit
 der Landwirtschaft
-
-612.311
-Leistungsbezüger
-
-Leistungserbringer Leistung
 
 DGS;
 Sozialdienst
@@ -1483,37 +1557,11 @@ Sozialhilfe (OSH) an
 anerkannte Flüchtlinge
 (Ausweis B)
 
-Aufgehoben
-
-Aufgehoben
-
-Aufgehoben
-
-DGS;
-Gesundheitsschutz
-
-DGS;
-Gesundheitsschutz
-
-Gesetzlicher Kantonsanteil an
-Spezialfinanzierung
-Alkoholzehntel
-
-DGS;
-Gesundheitsschutz
-
-DGS;
-Gesundheitsschutz
-
-Gesetzlicher Kantonsanteil an
-Spezialfinanzierung
-Spielsucht
-
 DGS;
 Gesundheitsschutz
 
 DVI;
-KAPO
+Kantonspolizei
 
 Kantonale Notrufzentrale
 (KNZ)
@@ -1540,7 +1588,7 @@ der Hundesteuer
 
 DGS;
 DVI;
-KAPO
+Kantonspolizei
 Militär und
 Bevölkerungsschutz
 
@@ -1561,10 +1609,11 @@ Umwelt
 
 DFR;
 Landwirtschaft
+Aargau
 
 Fördermassnahmen
 Schleppschlauch, Auszahlung
-durch Abt. Landwirtschaft
+durch Landwirtschaft Aargau
 
 BVU;
 Landschaft und
@@ -1572,29 +1621,11 @@ Gewässer
 
 DFR;
 Landwirtschaft
+Aargau
 
 Bewirtschaftungsverträge,
-Auszahlung durch Abt.
-Landwirtschaft
-
-BVU;
-Landschaft und
-Gewässer
-
-BVU;
-Tiefbau
-
-Anteil ordentliche Rechnung
-an Bauprojekten
-
-BVU;
-Verkehr
-
-BVU;
-Tiefbau
-
-Anteil ordentliche Rechnung
-an Bauprojekten
+Auszahlung durch
+Landwirtschaft Aargau
 
 BVU;
 Tiefbau
@@ -1603,6 +1634,15 @@ SK;
 Generalsekretariat
 
 Verrechnung Dienstleistungen
+
+BVU;
+Tiefbau
+
+DVI;
+Kantonspolizei
+
+Leistungen der Kantonspolizei
+für Verkehrssicherheit
 
 3
 
@@ -1614,17 +1654,18 @@ Leistungserbringer Leistung
 BVU;
 Tiefbau
 
-DVI;
-Kantonspolizei
+DFR;
+Generalsekretariat
 
-Leistungen der KAPO für
-Verkehrssicherheit
+Anteilmässiger
+Abschreibungsaufwand
+Projekt RESAP
 
 BVU;
 Tiefbau
 
 DFR;
-Abteilung Finanzen
+Finanzen
 
 Verrechnung Dienstleistungen
 
@@ -1632,7 +1673,7 @@ BVU;
 Tiefbau
 
 DFR;
-Abteilung Finanzen
+Finanzen
 
 Verrechnung
 Versicherungsprämien
@@ -1650,7 +1691,7 @@ BVU;
 Tiefbau
 
 DFR;
-Immobilien
+Immobilien Aargau
 
 Verwaltung und
 Bewirtschaftung von
@@ -1660,7 +1701,7 @@ BVU;
 Tiefbau
 
 DFR;
-Immobilien
+Immobilien Aargau
 
 Miete Verwaltungsgebäude
 Buchenhof
@@ -1669,7 +1710,7 @@ BVU;
 Tiefbau
 
 DFR;
-Informatik
+Informatik Aargau
 
 Informatikdienstleistungen
 z. G. Strassenrechnung
@@ -1692,12 +1733,6 @@ Rechtsabteilung
 iur. Beratung/Begleitung
 Rechtsabteilung
 
-Aufgehoben
-
-Aufgehoben
-
-Aufgehoben
-
 BVU;
 Tiefbau
 
@@ -1717,16 +1752,25 @@ Finanzkontrolle
 Verrechnung
 Revisionstätigkeit
 
-BVU;
-Wald, Jagd und
-Fischerei
+Zuständige
+Instanzen gemäss
+§ 1 VAF
 
-BVU;
-Wald, Jagd und
-Fischerei
+DFR;
+Personal und
+Organisation
 
-Rücklagen Rodung für
-Leistungen gemäss § 25
-AWaG
+Annullationsgebühren
+Kursbesuche P+O
+
+Zuständige
+Instanzen gemäss
+§ 1 VAF
+
+DFR;
+Informatik
+
+Annullationsgebühren
+Kursbesuche IT AG
 
 4
