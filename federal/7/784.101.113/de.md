@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20140701-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,17 +13,20 @@ format: "pdf"
 Verordnung
 des Bundesamtes für Kommunikation
 über Fernmeldedienste und Adressierungselemente
-vom 9. Dezember 1997 (Stand am 1. Juli 2014)
+vom 9. Dezember 1997 (Stand am 1. Januar 2015)
 
-Das Bundesamt für Kommunikation,
+Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf Artikel 28 des Fernmeldegesetzes vom 30. April 19971,
-auf die Artikel 7 Absatz 4, 15 Absatz 3, 16 Absatz 3, 21 Absatz 2, 30 Absatz 3,
-31 Absatz 5, 61 Absatz 3 und 105 Absatz 1 der Verordnung vom 9. März 20072
-über Fernmeldedienste
-sowie auf die Artikel 2 Absatz 1, 13m Absatz 2, 18, 24a Absatz 1, 24b, 31a, 32 und
-52 Absatz 1 der Verordnung vom 6. Oktober 19973 über die Adressierungselemente
-im Fernmeldebereich,4
+auf die Artikel 7 Absatz 4, 15 Absatz 3, 16 Absatz 3, 17 Absatz 5, 21 Absatz 2,
+30 Absatz 3, 31 Absatz 5, 96 Absatz 2 und 105 Absatz 1 der Verordnung vom
+9. März 20072 über Fernmeldedienste,
+auf die Artikel 2 Absatz 1, 13m Absatz 2, 18, 20 Absatz 3, 24a Absatz 1, 24b,
+24e Absatz 3, 24h Absatz 1, 31a und 52 Absatz 1 der Verordnung vom
+6. Oktober 19973 über die Adressierungselemente im Fernmeldebereich,
+sowie auf die Artikel 9 Absatz 3, 24 Absätze 3 und 4, 25 Absatz 1 Buchstabe a
+und 60 Absatz 1 der Verordnung vom 5. November 20144 über die InternetDomains,5
 verordnet:
+
 Art. 1
 Die Liste der technischen und administrativen Vorschriften zu den Fernmeldediensten ist in Anhang 1 enthalten.
 Art. 2
@@ -39,8 +42,10 @@ SR 784.101.1
 3
 SR 784.104
 4
-Fassung gemäss Ziff. I der V des BAKOM vom 9. März 2007, in Kraft seit 1. April 2007
-(AS 2007 989).
+SR 784.104.2
+5
+Fassung gemäss Ziff. I der V des BAKOM vom 14. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4353).
 
 1
 
@@ -48,30 +53,31 @@ Fassung gemäss Ziff. I der V des BAKOM vom 9. März 2007, in Kraft seit 1. Apri
 
 Fernmeldeverkehr
 
-Anhang 1
+Anhang 16
 (Art. 1)
 
-Technische und administrative Vorschriften zu den
-Fernmeldediensten5
+Technische und administrative Vorschriften
+zu den Fernmeldediensten7
 
-5
+6
+7
 
 2
 
 1.
 
 Technische und administrative Vorschriften betreffend die Verzeichnisse der
-Kundinnen und Kunden des öffentlichen Telefondienstes (Ausgabe 5)
+Kundinnen und Kunden des öffentlichen Telefondienstes (Ausgabe 6)
 
 2.
 
 Technische und administrative Vorschriften betreffend die Dienstqualität der
-Grundversorgung (Ausgabe 6)
+Grundversorgung (Ausgabe 7)
 
 3.
 
 Technische und administrative Vorschriften betreffend die Leitweglenkung
-und die Standortidentifikation der Notrufe (Ausgabe 12)
+und die Standortidentifikation der Notrufe (Ausgabe 13)
 
 4.
 
@@ -98,36 +104,36 @@ anrufenden Anschlusses (Ausgabe 2)
 Technische und administrative Vorschriften betreffend die Meldung von
 Netzstörungen (Ausgabe 1)
 
+Bereinigt gemäss Ziff. II der V des BAKOM vom 14. Nov. 2014, in Kraft seit
+1. Jan. 2015 (AS 2014 4353).
 Der Text der technischen und administrativen Vorschriften wird in der AS und SR nicht
 publiziert. Er kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach,
 2501 Biel, bezogen oder im Internet unter www.bakom.admin.ch > Das BAKOM >
-Rechtliche Grundlagen > Vollzugspraxis > Telekommunikation abgerufen werden
-(siehe AS 2001 3130, 2002 2673 4226, 2003 3246 4769, 2005 673 2327 5033, 2007 989,
-2009 715 5831, 2012 369, 2013 1095, 2014 535).
+Rechtliche Grundlagen > Vollzugspraxis > Telekommunikation abgerufen werden.
 
 Fernmeldedienste und Adressierungselemente. V des BAKOM
 
 784.101.113
-Anhang 2
+Anhang 28
 (Art. 2)
 
 Nationale Nummerierungspläne und technische und
-administrative Vorschriften zu den Adressierungselementen6
+administrative Vorschriften zu den Adressierungselementen9
 1.
 
 …
 
 2.
 
-Nummerierungsplan E.164 (Ausgabe 6)7
+Nummerierungsplan E.164 (Ausgabe 6)10
 
 3.
 
-Nummerierungsplan Telex F.69 (Ausgabe 2)8
+Nummerierungsplan Telex F.69 (Ausgabe 2)11
 
 4.
 
-Nummerierungsplan X.1219
+Nummerierungsplan X.12112
 
 5.
 
@@ -139,36 +145,37 @@ Nummerierungsplan X.1219
 
 7.
 
-Technische und administrative Vorschriften über die Verwaltung der
-Kommunikationsparameter (Ausgabe 6)
+Technische und administrative Vorschriften über die Verwaltung der Kommunikationsparameter (Ausgabe 7)
 
 8.
 
 Technische und administrative Vorschriften betreffend die Aufteilung der
-E.164-Nummern (Ausgabe 14)
+E.164-Nummern (Ausgabe 15)
 
 9.
 
 …
 
-10. Technische und administrative Vorschriften betreffend die Einzelnummerzuteilung (Ausgabe 7)
+10. Technische und administrative Vorschriften betreffend die Einzelnummerzuteilung (Ausgabe 8)
 11. …
 12. Technische und administrative Vorschriften betreffend die Kurznummern
-der Auskunftsdienste über die Verzeichnisse (Ausgabe 6)
+der Auskunftsdienste über die Verzeichnisse (Ausgabe 7)
 13. Technische und administrative Vorschriften betreffend die Zuteilung und
 Verwaltung der Domain-Namen der zweiten Ebene, die der Internet-Domain
-«.ch» untergeordnet sind (Ausgabe 6)
-14. Technische und administrative Vorschriften betreffend die Aufteilung des
-Nummerierungsplans Telex F.69 (Ausgabe 2)
+«.ch» untergeordnet sind (Ausgabe 7)
+14. …
 15. Technische und administrative Vorschriften betreffend die Verwendung von
-Adressierungselementen ohne formelle Zuteilung (Ausgabe 2)
+Adressierungselementen ohne formelle Zuteilung (Ausgabe 3)
 
-6
-
-7
 8
 9
 
+10
+11
+12
+
+Bereinigt gemäss Ziff. II der V des BAKOM vom 14. Nov. 2014, in Kraft seit
+1. Jan. 2015 (AS 2014 4353).
 Der Text der technischen und administrativen Vorschriften wird in der AS und SR nicht
 publiziert. Er kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach,
 2501 Biel bezogen oder im Internet unter www.bakom.admin.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Telekommunikation abgerufen werden (siehe
