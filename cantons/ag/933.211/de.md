@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.211"
 title: "Verordnung zum Jagdgesetz des Kantons Aargau"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.211/versions/888/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.211/versions/2065/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1446"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Jagdgesetz des Kantons Aargau
 
 (Jagdverordnung des Kantons Aargau, AJSV)
 
-Vom 23.09.2009 (Stand 01.01.2011)
+Vom 23.09.2009 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -267,7 +267,7 @@ beschliesst:
 
 ###### § 25 Bagatellschaden (§ 23 AJSG)
 
-<sup>1</sup> [^10]Als Bagatellschaden gilt ein Schaden, der Fr. 100.– im Einzelfall nicht überschreitet.
+<sup>1</sup> [^10]Als Bagatellschaden gilt ein Schaden, der Fr. 150.– im Einzelfall nicht überschreitet. \*
 
 ###### § 26 Abgeltung und Beiträge (§ 25 AJSG)
 
@@ -344,6 +344,7 @@ Dr. Grünenfelder
 | 23.09.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 322 |
 | 23.09.2009 | 01.01.2011 | § 16 Abs. 1, lit. a) | geändert | 2009 S. 337 |
 | 23.09.2009 | 01.01.2011 | § 24 Abs. 5 | geändert | 2009 S. 337 |
+| 17.12.2014 | 01.01.2015 | § 25 Abs. 1 | geändert | 2014/6-22 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -352,6 +353,7 @@ Dr. Grünenfelder
 | Erlass | 23.09.2009 | 01.01.2010 | Erstfassung | 2009 S. 322 |
 | § 16 Abs. 1, lit. a) | 23.09.2009 | 01.01.2011 | geändert | 2009 S. 337 |
 | § 24 Abs. 5 | 23.09.2009 | 01.01.2011 | geändert | 2009 S. 337 |
+| § 25 Abs. 1 | 17.12.2014 | 01.01.2015 | geändert | 2014/6-22 |
 
 [^1]: SAR 933.200
 [^2]: Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
