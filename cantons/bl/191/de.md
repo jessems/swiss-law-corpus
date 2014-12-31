@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "191"
 title: "Kirchengesetz"
 lang: "de"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/11166/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/11172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2936"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 191
 
 Kirchengesetz *
-Vom 3. April 1950 (Stand 1. Mai 2013)
+Vom 3. April 1950 (Stand 1. Januar 2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf die §§ 136–142 der Verfassung des Kantons Basel-Landschaft
@@ -24,7 +24,8 @@ beschliesst:2)
 1 Allgemeine Bestimmungen *
 § 1*
 1
-Die Evangelisch-reformierte, die Römisch-katholische und die Christkatholische Kirche sind als Landeskirchen anerkannt.
+Die evangelisch-reformierte, die römisch-katholische und die christkatholische
+Kirche sind als Landeskirchen anerkannt.
 2
 Die Landeskirchen und ihre Kirchgemeinden sind öffentlich-rechtliche Körperschaften mit eigener Rechtspersönlichkeit.
 3
@@ -32,11 +33,11 @@ Die übrigen Religionsgemeinschaften unterstehen dem Privatrecht.
 § 1a *
 1
 Privatrechtliche Religionsgemeinschaften können die kantonale Anerkennung
-erlangen, wenn sie
+erlangen, wenn sie:
 a.
 ein christliches oder jüdisches Glaubensbekenntnis vertreten;
 b.
-in der Schweiz während mehr als 20 Jahren im Einklang mit der Rechtsordnung gewirkt haben;
+in der Schweiz während mehr als 20 Jahren im Einklang mit der Rechts ordnung gewirkt haben;
 c.
 die Rechtsordnung, insbesondere die Glaubens- und Gewissensfreiheit
 Andersgläubiger, respektieren;
@@ -48,7 +49,7 @@ Ein Rechtsanspruch auf kantonale Anerkennung besteht nicht.
 1
 Der Regierungsrat stellt auf Gesuch der privatrechtlichen Religionsgemeinschaft hin fest, ob die Voraussetzungen für die kantonale Anerkennung erfüllt
 sind.
-1) SGS 100, GS 29.276
+1) SGS 100
 2) In der Volksabstimmung vom 25. Juni 1950 angenommen.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -85,15 +86,16 @@ wie für die Landeskirchen. Das Nähere regelt der Landrat im Einzelfall.
 § 2
 1
 Jede Landeskirche stellt ihre Verfassung und ihre Ordnung selbständig auf
-und bezeichnet die Organe, die sie nach innen und aussen vertreten. Die Verfassungen und ihre Abänderungen bedürfen der Genehmigung des Regierungsrates. Diese ist zu erteilen, wenn sie nichts enthalten, was der Bundesverfassung, der kantonalen Staatsverfassung oder der kantonalen Gesetzgebung zuwiderläuft. Der Genehmigungspflicht unterstehen nicht die inneren Angelegenheiten der Kirchen, wie die Lehre, die Verkündigung, der Kultus und die
-Seelsorge.
+und bezeichnet die Organe, die sie nach innen und aussen vertreten. Die Verfassungen und ihre Abänderungen bedürfen der Genehmigung des Regierungsrates. Diese ist zu erteilen, wenn sie nichts enthalten, was der Bundesverfassung, der Verfassung des Kantons Basel-Landschaft oder der kantonalen Gesetzgebung zuwiderläuft. Der Genehmigungspflicht unterstehen nicht
+die inneren Angelegenheiten der Kirchen, wie die Lehre, die Verkündigung, der
+Kultus und die Seelsorge. *
 § 3
 1
 Jeder Kantonseinwohner gehört der Landeskirche seiner Konfession an, sofern er nicht durch schriftliche Erklärung seine Nichtzugehörigkeit oder seinen
 Austritt erklärt. Diese Erklärung kann sich auch auf seine Kinder unter
-16 Jahren beziehen. Der Regierungsrat ordnet das Verfahren.1)
+16 Jahren beziehen. Der Regierungsrat ordnet das Verfahren. 1)
 
-1) SGS 191.11, GS 20.228
+1) SGS 191.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -110,9 +112,9 @@ Ausländern das Stimmrecht gewähren.
 § 4
 1
 Die Wahl der Pfarrer erfolgt in den Kirchgemeinden durch die stimmberechtigten Kirchgenossen. Je nach Ablauf von 5 Jahren soll über Beibehaltung oder
-Nichtbeihaltung der Pfarrer abgestimmt werden, sofern wenigstens 1/20, jedenfalls aber 25 stimmberechtigte Kirchgenossen eine solche Abstimmung spätestens 3 Monate vor Ablauf der Amtsdauer der Pfarrer schriftlich verlangen. Der
-Regierungsrat ordnet im Sinne der kantonalen Gesetzgebung über Wahlen und
-Abstimmungen das Wahlverfahren.1)
+Nichtbeihaltung der Pfarrer abgestimmt werden, sofern wenigstens 1/20, jedenfalls aber 25 stimmberechtigte Kirchgenossen eine solche Abstimmung
+spätestens 3 Monate vor Ablauf der Amtsdauer der Pfarrer schriftlich verlangen. Der Regierungsrat ordnet im Sinne der kantonalen Gesetzgebung über
+Wahlen und Abstimmungen das Wahlverfahren.2)
 § 5
 1
 Um die Wahlfähigkeit zu erhalten, haben sich die Pfarrer über eine Maturitätsprüfung auszuweisen, die den eidgenössischen oder kantonalen Vorschriften
@@ -128,16 +130,17 @@ zu bezeichnen. Diese haben ebenfalls öffentlich-rechtliche Persönlichkeit.
 Zusammenlegung oder Trennung einzelner Kirchgemeinden können nur auf
 dem Wege von Verfassungsänderungen vorgenommen werden.
 3
-Den Landeskirchen ist es freigestellt, Diasporagemeinden innerhalb des Kantonsgebietes in ihren Verband aufzunehmen.
+Den Landeskirchen ist es freigestellt, Diasporagemeinden innerhalb des
+Kantonsgebietes in ihren Verband aufzunehmen.
 § 7*
 1
 Die römisch-katholische Bevölkerung des Kantons gehört dem Bistum Basel
 an. Das Verhältnis zwischen Kanton und Bistum richtet sich nach den Vereinbarungen der Diözesankantone mit der päpstlichen Kurie.
 2
-Der Regierungsrat und die Synode der Römisch-katholischen Landeskirche
+Der Regierungsrat und die Synode der römisch-katholischen Landeskirche
 wählen je 1 Vertreter in die Diözesankonferenz.
 
-1) SGS 191.12, GS 21.229
+2) SGS 191.12
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -153,9 +156,9 @@ GS 20.131
 Die finanziellen Bedürfnisse der Landeskirchen und ihrer Kirchgemeinden
 werden insbesondere gedeckt durch:
 a.
-Kirchensteuern der natürlichen Personen,
+Kirchensteuern der natürlichen Personen;
 b.
-Kirchensteuern der juristischen Personen,
+Kirchensteuern der juristischen Personen;
 c.
 Beiträge des Kantons.
 § 8a *
@@ -204,7 +207,7 @@ eine Bezugsprovision von 1% der bezogenen Steuern. *
 Der Kanton leistet an die Landeskirchen ordentliche Beiträge.
 2
 Sie bestehen für jede Landeskirche aus einem jährlichen Grundbeitrag von
-100'000 Fr. und einem jährlichen Beitrag von 35 Fr. für jedes Kirchenglied.
+CHF 100'000 und einem jährlichen Beitrag von CHF 35 für jedes Kirchenglied.
 3
 Massgebend sind die Zahlen der kantonalen Bevölkerungsstatistik per Ende
 September des der Auszahlung vorangehenden Jahres.
@@ -226,10 +229,10 @@ Die Kirchen verwalten ihr Vermögen selbständig unter der Oberaufsicht des
 Regierungsrates. Das Kirchenvermögen darf zu keinen anderen Zwecken als
 denjenigen, die die betreffende Kirche verfolgt, verwendet werden.
 2
-Unter dem Namen «Stiftung Kirchengut» (kurz: Stiftung) bildet das «Kirchenund Schulgut» zu Gunsten der Evangelisch-reformierten Landeskirche eine öffentlich-rechtliche Stiftung mit eigener Rechtspersönlichkeit sowie mit Sitz in
+Unter dem Namen «Stiftung Kirchengut» (kurz: Stiftung) bildet das «Kirchenund Schulgut» zugunsten der evangelisch-reformierten Landeskirche eine öffentlich-rechtliche Stiftung mit eigener Rechtspersönlichkeit sowie mit Sitz in
 Liestal. *
 3
-Die Stiftung hat zum Zweck, *
+Die Stiftung hat zum Zweck: *
 a.
 ihre Kirchen, Pfarrhäuser und Nebengebäude mit den zugehörigen Arealen (kurz: Gebäude und Areale) dauernd und in gutem Zustand zu erhalten und sie den Evangelisch-reformierten Kirchgemeinden am Ort (kurz:
 Kirchgemeinden) gegen Entgelt zur Verfügung zu stellen;
@@ -253,7 +256,7 @@ GS 20.131
 
 c.
 
-die Voraussetzungen für den Verkauf der Pfarrhäuser an die Kirchgemeinden sowie die Kommission für die endgültige Festlegung des Kaufpreises,
+die Voraussetzungen für den Verkauf der Pfarrhäuser an die Kirchgemeinden sowie die Kommission für die endgültige Festlegung des Kaufpreises;
 die Nutzung des Stiftungseigentums durch die Einwohnergemeinden für
 den Friedhof.
 
@@ -265,13 +268,13 @@ d.
 
 § 11 *
 1
-Jede Konfession sorgt für den Unterhalt der ihr dienenden Gebäude. Vorbehalten bleiben die Leistungen von Kanton und Gemeinden gemäss den Absätzen 2–4.
+Jede Konfession sorgt für den Unterhalt der ihr dienenden Gebäude. Vorbehalten bleiben die Leistungen von Kanton und Gemeinden gemäss den Absätzen 2 bis 4.
 2
 Die Einwohnergemeinden leisten angemessene Beiträge an den Unterhalt
 von kirchlichen Gebäuden, Orgeln, Glocken, Kirchenuhren und dergleichen für
 die Benützung zu weltlichem Gebrauch. Kommt keine Verständigung über diese Beiträge zustanden, so entscheidet der Regierungsrat.
 3
-Die Einwohnergemeinden können darüber hinaus für kirchliche Gebäude, Orgeln, Glocken, Kirchenuhren und dergleichen Investitions- und Unterhaltsbeiträge leisten und mit den Kirchgemeinden entsprechende Verträge abschliessen. Vorbehalten bleiben Artikel 4 und 49 Absatz 6 der Bundesverfassung.
+Die Einwohnergemeinden können darüber hinaus für kirchliche Gebäude, Orgeln, Glocken, Kirchenuhren und dergleichen Investitions- und Unterhaltsbeiträge leisten und mit den Kirchgemeinden entsprechende Verträge abschliessen. Vorbehalten bleiben Art. 4 und 49 Absatz 6 der Bundesverfassung.
 4
 Der Kanton kann an den Unterhalt kirchlicher Denkmäler von geschichtlicher
 Bedeutung Beiträge leisten.
@@ -281,11 +284,13 @@ Bedeutung Beiträge leisten.
 
 § 13
 1
-In bezug auf die Erteilung des Religionsunterrichtes an den öffentlichen Schulen und die Benützung von Schulräumlichkeiten zu diesem Zwecke ist die geltende Schulgesetzgebung massgebend.
+In Bezug auf die Erteilung des Religionsunterrichtes an den öffentlichen
+Schulen und die Benützung von Schulräumlichkeiten zu diesem Zwecke ist die
+geltende Schulgesetzgebung massgebend.
 § 14 *
 1
-Die Aufsichtskommission der Gymnasien bestimmt die Religionslehrerinnen
-und Religionslehrer nach Anhören der betreffenden Landeskirche.
+Die Aufsichtskommission der Gymnasien bestimmt die Religionslehrer und
+Religionslehrerinnen nach Anhören der betreffenden Landeskirche.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -299,13 +304,13 @@ GS 20.131
 § 15
 1
 Der Landrat bestimmt im Falle der Annahme des Gesetzes durch das Volk
-den Tag des Inkrafttretens.1)
+den Tag des In-Kraft-Tretens.1)
 2
 ... *
 § 16 *
 1
 Zur Äufnung innerkirchlicher Ausgleichsfonds leistet der Kanton während
-3 Jahre seit Inkrafttreten dieser Gesetzesänderung auch ausserordentliche
+3 Jahre seit In-Kraft-Treten dieser Gesetzesänderung auch ausserordentliche
 Beiträge. Sie betragen 1/10 der ordentlichen Beiträge.
 § 17 *
 1
@@ -314,7 +319,8 @@ von Kirchgemeinden richten sich nach dem Recht, das im Zeitpunkt der Entstehung 
 Ausgleichsbeiträge an die Kirchgemeinden der beiden anderen Landeskirchen.
 § 18 *
 1
-Nach altem Recht beschlossene Beiträge der Einwohnergemeinden an Investitionsausgaben von Kirchgemeinden sind bis spätestens 5 Jahre nach Inkrafttreten dieser Gesetzesänderung auszurichten. Dies gilt auch für die entsprechenden Ausgleichsbeiträge an die Kirchgemeinden der beiden anderen Landeskirchen.
+Nach altem Recht beschlossene Beiträge der Einwohnergemeinden an Investitionsausgaben von Kirchgemeinden sind bis spätestens 5 Jahre nach Inkrafttreten dieser Gesetzesänderung auszurichten. Dies gilt auch für die entsprechenden Ausgleichsbeiträge an die Kirchgemeinden der beiden anderen
+Landeskirchen.
 § 19 *
 1
 Die Bezugsprovision des Kantons gemäss § 8b Absatz 4 dieses Gesetzes
@@ -651,6 +657,26 @@ eingefügt
 
 GS 38.112
 
+13.02.2014
+
+01.01.2015
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.067
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 20.131
@@ -749,6 +775,16 @@ GS 30.77
 totalrevidiert
 
 GS 30.77
+
+§ 2 Abs. 1
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
 
 §7
 
@@ -980,6 +1016,16 @@ eingefügt
 
 GS 38.112
 
+Anhang 1
+
+13.02.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.067
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 20.131
@@ -1013,6 +1059,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+13.02.2014
+
+2014.067
+
+01.01.2015
+
+LRV 2013-198
 
 07.02.2011
 
