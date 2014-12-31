@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20140701-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er juillet 2014)
+du 9 novembre 2001 (Etat le 1er janvier 2015)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’Institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -26,6 +26,7 @@ domaine des médicaments (OAMéd)3,
 vu l’art. 6 de l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut
 suisse des produits thérapeutiques4,5
 arrête:
+
 Art. 16
 
 Pharmacopée
@@ -34,12 +35,13 @@ Sont reconnus au titre de pharmacopée:
 a.
 
 la Pharmacopoea Europaea, 8e édition7 (Ph. Eur. 8), de novembre 2012, le
-supplément 8.1 à la Pharmacopoea Europaea de mars 2013 et le supplément
-8.2 à la Pharmacopoea Europaea de juin 2013;
+supplément 8.1 à la Pharmacopoea Europaea de mars 2013, le supplément
+8.2 à la Pharmacopoea Europaea de juin 2013 et le supplément 8.3 à la
+Pharmacopoea Europaea de novembre 2013;
 
 b.
 
-la Pharmacopoea Helvetica, 11e édition8 (Ph. Helv. 11), de mars 2012 et le
+la Pharmacopoea Helvetica, 11e édition8 (Ph. Helv. 11), de mars 2012 et
 supplément 11.1 à la Pharmacopoea Helvetica de juin 2013.
 
 RO 2001 3008
@@ -57,8 +59,8 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 6
-Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 9 mai 2014, en vigueur
-depuis le 1er juil. 2014 (RO 2014 1359).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 12 sept. 2014, en vigueur
+depuis le 1er janv. 2015 (RO 2014 3173).
 7
 Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de
 l’Europe. L’édition originale française peut être obtenue auprès de l’OFCL, Vente des
@@ -129,8 +131,7 @@ Edition Collection Afssaps; partie «Monographies de souches pour préparations 
 c.
 
 de Grande-Bretagne: British Homoeopathic Pharmacopoeia 1999
-(B.Hom.P), publié par la British Association of Homoeopathic Manufacturers (BAHM) et produite par l’Association’s Scientific Committee; procédés
-de fabrication Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 et 1213.
+(B.Hom.P), publié par la British Association of Homoeopathic Manufacturers (BAHM) et produite par l’Association’s Scientific Committee; procédés de fabrication Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 et 1213.
 
 Introduit par le ch. II de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
