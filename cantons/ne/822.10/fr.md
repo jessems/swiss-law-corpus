@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "822.10"
 title: "Loi d'introduction de la loi fédérale sur les allocations familiales"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/58587/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/225964/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11078"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'introduction de la loi fédérale sur les allocations
 familiales (LILAFam)
 
 Etat au
-er
-1 janvier 2013
+1er janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20061);
@@ -66,13 +65,9 @@ Art. 4 Les caisses de compensation pour allocations familiales actives dans
 le canton doivent respecter les dispositions de la présente loi et de la LAFam
 ainsi que les dispositions d'exécution de ces deux lois.
 
-o
-
-FO 2008 N 43
-1)
-RS 836.2
-2)
-RS 836.21
+FO 2008 No 43
+1) RS 836.2
+2) RS 836.21
 
 1
 
@@ -158,28 +153,28 @@ nécessaires.
 
 Elle prend les mesures propres à remédier aux insuffisances constatées, si la
 caisse concernée ne l'a pas fait dans le délai qui lui a été imparti.
-
-3)
-4)
-
-2
-
-RS 221.302
-er
-Teneur selon L du 4 septembre 2012 (FO 2012 N°37) avec effet au 1 janvier 2013
-
-822.10
-Section 2: Caisses de compensation pour allocations familiales
-reconnues par les cantons et caisses de compensation pour allocations
-familiales gérées par des caisses de compensation AVS
 c) émoluments
 
 Art. 12a5) 1L'autorité de surveillance perçoit un émolument pour couvrir
 partiellement les frais engendrés par l'accomplissement de ses tâches.
+3)
+4)
+5)
+
+2
+
+RS 221.302
+Teneur selon L du 4 septembre 2012 (FO 2012 N° 37) avec effet au 1er janvier 2013
+Introduit par L du 4 septembre 2012 (FO 2012 N° 37) avec effet au 1er janvier 2013
+
+822.10
 2
 
 Le Conseil d'Etat fixe le tarif.
 
+Section 2: Caisses de compensation pour allocations familiales
+reconnues par les cantons et caisses de compensation pour allocations
+familiales gérées par des caisses de compensation AVS
 Statuts
 
 Art. 136) 1Les caisses de compensation pour allocations familiales au sens de
@@ -235,19 +230,6 @@ groupant au moins un nombre minimal d'employeurs occupant au moins un
 nombre minimal de salariés peuvent être reconnues. Les nombres minimaux
 d'employeurs assujettis et de salariés concernés sont arrêtés par le Conseil
 d'Etat.
-
-5)
-6)
-
-er
-
-Introduit par L du 4 septembre 2012 (FO 2012 N°37) avec effet au 1 janvier 2013
-er
-Teneur selon L du 4 septembre 2012 (FO 2012 N°37) avec effet au 1 janvier 2013
-
-3
-
-822.10
 2
 
 Pour déterminer si une caisse a la taille minimale, il est tenu compte du
@@ -258,6 +240,13 @@ AVS
 
 Art. 19 1Les caisses de compensation pour allocations familiales gérées par
 des caisses de compensation AVS, au sens de l'article 14, lettre c, LAFam,
+6)
+
+Teneur selon L du 4 septembre 2012 (FO 2012 N° 37) avec effet au 1er janvier 2013
+
+3
+
+822.10
 souhaitant déployer une activité dans le canton doivent s'annoncer auprès de
 l'autorité de surveillance.
 2
@@ -319,17 +308,15 @@ Personnes exerçant une activité lucrative agricole
 Art. 24 Les personnes exerçant une activité lucrative agricole sont soumises
 à la loi fédérale sur les allocations familiales dans l'agriculture, du 20 juin
 19529).
+
 7)
 8)
 9)
 
 4
 
-er
-
-Teneur selon L du 4 septembre 2012 (FO 2012 N°37) avec effet au 1 janvier 2013
-er
-Teneur selon L du 4 septembre 2012 (FO 2012 N°37) avec effet au 1 janvier 2013
+Teneur selon L du 4 septembre 2012 (FO 2012 N° 37) avec effet au 1er janvier 2013
+Teneur selon L du 4 septembre 2012 (FO 2012 N° 37) avec effet au 1er janvier 2013
 RS 836.1
 
 822.10
@@ -361,13 +348,21 @@ personne visée par l'article 25, la caisse auprès de laquelle cet employeur es
 affilié est compétente.
 
 Section 2: Financement
-Art. 27 1Le financement des allocations familiales versées aux personnes
-sans activité lucrative, y compris des frais de gestion, est à la charge de l'Etat
-et des communes.
+Répartition des
+dépenses entre
+l'Etat et les
+communes
+
+Art. 2710) 1La part des dépenses à charge du canton est supportée à raison
+de 60% par l'Etat et de 40% par l'ensemble des communes.
 2
 
-La répartition s'effectue en application des modalités instituées par la loi sur
-l'action sociale, du 25 juin 199610).
+La part incombant aux communes est répartie entre elles en fonction de la
+population.
+3
+
+Le Conseil d'Etat fixe les modalités du versement de la part des communes à
+l'Etat.
 
 CHAPITRE 6
 Dispositions d'exécution et finales
@@ -393,25 +388,25 @@ Art. 29 Le Conseil d'Etat arrête les dispositions d'exécution de la présente 
 Il consulte préalablement les caisses de compensation pour allocations
 familiales.
 
-Droit supplétif
 10)
 
-RSN 831.0
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-12)
-RSN 152.130
+Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2015
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+12) RSN 152.130
 11)
 
 5
 
 822.10
+Droit supplétif
+
 Art. 30 A défaut d'une prescription suffisante dans la LAFam et ses
 dispositions d'exécution, de la loi fédérale sur la partie générale du droit des
 assurances sociales (LPGA), du 6 octobre 200013), et ses dispositions
 d'exécution et dans la présente loi et ses dispositions d'exécution, la législation
 en matière d'AVS est applicable par analogie.
 Art. 31 à 3314)
+
 Disposition
 transitoire
 
@@ -455,10 +450,8 @@ L'entrée en vigueur est fixée avec effet au 1er janvier 2009.
 13)
 
 RS 830.1
-er
-Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-15)
-FO 1997 N° 26
+Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+15) FO 1997 N° 26
 14)
 
 6
