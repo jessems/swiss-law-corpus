@@ -3,606 +3,308 @@ jurisdiction: "AG"
 number: "495.241"
 title: "Museum Aargau Benutzungs- und Gebührenreglement Legionärspfad Vindonissa"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/6171/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/6173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1633"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-495.241
 Museum Aargau
-Legionärspfad
+
+Legionärspfad Vindonissa
+
 CH-5210 Windisch
+
 Tel. +41 (0)56 444 27 77
+
 Fax +41 (0)56 444 27 70
 
 Museum Aargau
-Benutzungs- und Gebührenreglement Legionärspfad
-gestützt auf § 17 Abs. 3 des Kulturgesetzes (KG) vom 31. März 2009 1)
 
-1.
+Benutzungs- und Gebührenreglement Legionärspfad Vindonissa 1
 
-Allgemeines
+gestützt auf § 17 Abs. 3 des Kulturgesetzes (KG) vom 31. März 2009 2
 
-Der Legionärspfad ist ein archäologisches Denkmal von nationaler Bedeutung. Seine geschichtliche
-Bausubstanz darf durch die Nutzung in keiner Weise beeinträchtigt werden.
-Der Legionärspfad wird primär museal genutzt. Das Museum Aargau entscheidet über die Art der
-Benutzung und den Betrieb.
-Das Museum Aargau ist für die ganze Anlage zuständig. Diese besteht aus:
-– dem Besucherzentrum (die Klosterscheune)
-– den 9 archäologischen Stationen in Windisch (ab 1. Juni 2013: 10 Stationen)
-– dem Römerlager (Contubernia)
-– den Büroräumen im Annex der Klosterkirche Windisch
+# 1. Allgemeines
 
-2.
+Der Legionärspfad Vindonissa ist ein archäologisches Denkmal von nationaler Bedeutung. Seine geschichtliche Bausubstanz darf durch die Nutzung in keiner Weise beeinträchtigt werden.
 
-Legionärspfad
+Der Legionärspfad Vindonissa wird primär museal genutzt. Das Museum Aargau entscheidet über die Art der Benutzung und den Betrieb.
 
-2.1. Öffnungszeiten
-Der Legionärspfad, bestehend aus den archäologischen Stationen, dem Römerlager (Contubernia)
-und dem Besucherzentrum, ist in der Regel vom 1. April bis 31. Oktober von 10.00 bis 17.00 Uhr
-täglich ausser am Montag dem Publikum zugänglich.
-Bei gebuchten Übernachtungen oder speziellen Angeboten sind die Öffnungszeiten für individuelle
-Gruppen je nach Buchung variabel.
-An allgemeinen Feiertagen ist das Museum geöffnet.
-Befristete Abweichungen und Schliesstage an Feiertagen etc. werden von der Museumsdirektion
-festgelegt und öffentlich bekannt gemacht.
+Das Museum Aargau ist für die ganze Anlage zuständig. Diese besteht aus
 
-1)
+- − dem Besucherzentrum (Klosterscheune),
+- − den 10 archäologischen Stationen in Windisch inklusive Römerlager (Contubernia),
+- − den Büroräumen im Annex des Klosters Königsfelden.
 
-SAR 495.200
-1
+# 2. Legionärspfad Vindonissa
 
-495.241
+- 2.1. Öffnungszeiten
 
-2.2. Eintritt
-Für den Besuch des Römerlagers (Contubernia) und den archäologischen Stationen wird eine
-Eintrittsgebühr erhoben (siehe Ziffer 4.2.).
-An ausgewählten Tagen (internationaler Museumstag, Spezialveranstaltungen etc.) können keine,
-reduzierte oder erhöhte Eintrittsgebühren erhoben werden.
+Der Legionärspfad Vindonissa, bestehend aus den archäologischen Stationen inklusive Römerlager und dem Besucherzentrum, ist in der Regel vom 1. April bis 31. Oktober wie folgt dem Publikum zugänglich:
 
-2.3. Geschichtsvermittlung
-Es werden Führungen und Geschichtsvermittlungsprogramme angeboten (siehe Ziffer 4.4.–4.7.).
+Dienstag bis Freitag: 9.00 bis 17.00 Uhr
 
-2.4. Sonderöffnungen
-Für Gruppen können Führungen und andere Angebote ausserhalb der Öffnungszeiten durchgeführt
-werden (siehe Ziffern 4.7.–4.10.).
-Anfragen sind schriftlich einzureichen. Das Museum Aargau entscheidet abschliessend über
-Sonderöffnungen.
+Samstag, Sonntag und allgemeine Feiertage: 10.00 bis 18.00 Uhr
 
-2.5. Aufsicht
-Den Anweisungen des Aufsichtspersonals ist strikte Folge zu leisten. Wer die Anweisungen nicht
-befolgt, kann vom Gelände des Legionärspfades weggewiesen werden.
+Bei gebuchten Übernachtungen oder speziellen Angeboten sind die Öffnungszeiten für individuelle Gruppen je nach Buchung variabel.
 
-2.6. Verbote
-Das Rauchen ist in sämtlichen archäologischen Stationen, im Besucherzentrum und im Römerlager
-(Contubernia) strikt untersagt.
-Hunde sind auf dem Pfad erlaubt, ausser bei Übernachtungen. Blindenhunden im Einsatz ist die
-Übernachtung gestattet.
+An allgemeinen Feiertagen ist der Legionärspfad Vindonissa geöffnet.
 
-3.
+Befristete Abweichungen und Schliesstage an Feiertagen etc. werden von der Museumsdirektion festgelegt und öffentlich bekannt gemacht.
 
-Veranstaltungen
+- 2.2. Eintritt
 
-3.1. Allgemeine Bestimmungen
-Als Veranstalter von öffentlichen kulturellen Anlässen tritt das Museum Aargau auf. Es kann die
-Veranstaltung Dritten übertragen.
-Die Klosterscheune, das Hofareal, das Römerlager (Contubernia) sowie die darin befindlichen
-Räumlichkeiten Fabrica und Offiziershaus können von Dritten für Veranstaltungen und Anlässe
-gemietet werden (siehe Ziffer 3.2.).
+Für den Besuch der archäologischen Stationen und des Römerlagers (Contubernia) wird eine Eintrittsgebühr erhoben (siehe Ziffer 4.2.).
 
-2
+An ausgewählten Tagen (Internationaler Museumstag, Spezialveranstaltungen etc.) können keine, reduzierte oder erhöhte Eintrittsgebühren erhoben werden.
 
-495.241
-Die Veranstaltungen und Anlässe haben auf den primären Charakter des Legionärspfades sowie auf
-die besonderen Gebote auf dem angrenzenden Areal des Psychatrischen Dienstes Aargau (PDAG)
-Rücksicht zu nehmen.
-Gesuche sind beim Museum Aargau schriftlich einzureichen. Das Museum Aargau entscheidet
-abschliessend über die Bewilligung von Veranstaltungen und Anlässen und die Vermietung der
-Lokalitäten. Das Benutzungs- und Gebührenreglement ist integrierender Bestandteil der Verträge mit
-Dritten.
+- 2.3. Geschichtsvermittlung
 
-3.2.
+Es werden Führungen und Geschichtsvermittlungsprogramme angeboten (siehe Ziffer 4.3.).
 
-Nutzungsbestimmungen
+- 2.4. Sonderöffnungen
 
-Museumsbetrieb
+Für Gruppen können Führungen und andere Angebote ausserhalb der Öffnungszeiten durchgeführt werden (siehe Ziffer 4.4.).
 
-Veranstalter und deren Gäste haben in jedem Fall auf den ordentlichen
-Museumsbetrieb des Legionärspfades sowie auf die besonderen Gebote auf
-dem angrenzenden Areal des Psychiatrischen Dienstes Aargau Rücksicht zu
-nehmen.
+Anfragen sind schriftlich einzureichen. Das Museum Aargau entscheidet abschliessend über Sonderöffnungen.
 
-Räumlichkeiten
+- 2.5. Aufsichten
 
-Die Räumlichkeiten des Legionärspfades sind buchbar für Anlässe für eine
-maximale Anzahl von Personen (siehe unten). Diese Teilnehmerzahl darf nicht
-überschritten werden.
+Den Anweisungen des Aufsichtspersonals ist strikte Folge zu leisten. Wer die Anweisungen nicht befolgt, kann vom Gelände des Legionärspfads Vindonissa weggewiesen werden.
 
-Eventdauer
+- 2.6. Verbote
 
-Hofareal
+Das Rauchen ist in sämtlichen archäologischen Stationen, im Römerlager (Contubernia) und im Besucherzentrum strikte untersagt.
 
-Stehapéro mit Buffet bis max. 350 Personen, unbestuhlt
+Hunde sind auf dem Legionärspfad Vindonissa erlaubt, ausser bei Übernachtungen. Assistenzhunde im Einsatz sind für Übernachtungen zugelassen.
 
-Scheune
+# 3. Veranstaltungen
 
-Essen bis max. 200 Personen (Bankettbestuhlung)
-Veranstaltungen bis max. 350 Personen (Seminarbestuhlung)
+- 3.1. Allgemeine Bestimmungen
 
-Fabrica
+Als Veranstalter von öffentlichen kulturellen Anlässen tritt das Museum Aargau auf. Es kann die Veranstaltung Dritten übertragen.
 
-Essen bis max. 80 Personen
+Die Klosterscheune, das Hofareal, das Römerlager (Contubernia) sowie die darin befindlichen Räumlichkeiten Fabrica und Offiziershaus, können von Dritten für Veranstaltungen und Anlässe gemietet werden (siehe Ziffern 3.2. und 4.5.).
 
-Offiziershaus
+Die Veranstaltungen und Anlässe haben auf den primären Charakter des Legionärspfads Vindonissa sowie auf die besonderen Gebote auf dem angrenzenden Areal der Psychiatrischen Dienste Aargau AG (PDAG) Rücksicht zu nehmen.
 
-Essen bis max. 8 Personen
+Gesuche sind beim Museum Aargau schriftlich einzureichen. Das Museum Aargau entscheidet abschliessend über die Bewilligung von Veranstaltungen, Anlässen und die Vermietung der Lokalitäten. Das Benutzungs- und Gebührenreglement ist integrierender Bestandteil der Verträge mit Dritten.
 
-Die Räumlichkeiten des Legionärspfades sind zu folgenden Zeiten buchbar:
-Hofareal
+- 3.2. Nutzungsbestimmungen und Räumlichkeiten
 
-Dienstag bis Sonntag 8–24 Uhr
+Veranstalter und deren Gäste haben in jedem Fall auf den ordentlichen Museumsbetrieb des Legionärspfads Vindonissa sowie auf die besonderen Gebote auf dem angrenzenden Areal der Psychiatrischen Dienste Aargau AG Rücksicht zu nehmen.
 
-Scheune
+Räumlichkeiten Die Räumlichkeiten des Legionärspfads Vindonissa sind buchbar für Anlässe mit einer maximalen Anzahl von Personen (siehe unten). Diese Teilnehmerzahl darf nicht überschritten werden.
 
-Dienstag bis Sonntag 8–24 Uhr
+Hofareal Stehapéro mit Buffet bis 350 Personen
 
-Fabrica
+Scheune Essen bis 200 Personen, Bankettbestuhlung; Veranstaltungen bis 350 Personen, Seminarbestuhlung
 
-Dienstag bis Samstag 8–24 Uhr
-Sonntag 18.30–24 Uhr
+Fabrica Essen bis 60 Personen
+
+Offiziershaus Essen bis 8 Personen
+
+Eventdauer Die Räumlichkeiten des Legionärspfads Vindonissa sind zu folgenden Zeiten buchbar:
+
+Hofareal Dienstag bis Sonntag 8.00 – 24.00 Uhr
+
+Scheune Dienstag bis Sonntag 8.00 – 24.00 Uhr
+
+Fabrica Dienstag bis Samstag 8.00 – 24.00 Uhr
+
+Sonntag 18.30 – 24.00 Uhr
 
 Die Gäste müssen das Gelände bis 24 Uhr verlassen haben.
-Vermietungszeit: 1. April bis 31. Oktober (Scheune nur Mai bis September –
-Ausnahmen sind mit der Betriebsleitung Legionärspfad abzusprechen)
-Parkplätze
 
-Eine Zufahrt auf das Gelände des Legionärspfades ist nicht gestattet.
-Fahrzeuge sind auf den Parkplätzen in der Gaswerkstrasse und auf dem
-Areal der Fachhochschule Nordwestschweiz abzustellen.
-Nur der jeweilige Caterer darf zum Zweck der An- oder Ablieferung auf das
-Gelände des Römerlagers fahren.
+Vermietungszeit: 1. April bis 31. Oktober
 
-3
+Verpflegung / Picknick Für die Verpflegung der Gäste hat der Veranstalter einen der Vertragscaterer des Museum Aargau oder bei kleineren Gruppen und einfachen Apéros das Bistro Popina zu berücksichtigen. Es ist nicht gestattet, Getränke und Esswaren selber mitzubringen.
 
-495.241
-Verpflegung
+Privatpersonen und Schulklassen ist picknicken an den vorgesehenen Stellen erlaubt. Der Kundendienst und das Kassenpersonal erteilen Auskunft über die dafür verfügbaren Orte.
 
-Für sämtliche Beköstigung der Gäste hat der Veranstalter einen der
-Vertragscaterer des Museum Aargau oder bei kleineren Gruppen und
-einfachen Apéros das Bistro Popina zu berücksichtigen. Es ist nicht gestattet,
-Getränke und Esswaren selber mitzubringen.
+Personal Bei allen Veranstaltungen und Anlässen ist für die ganze Dauer inklusive Vorbereitung von der Leitung Legionärspfad Vindonissa autorisiertes Aufsichts- oder Servicepersonal anwesend, welches nach Tarif zu entschädigen ist (siehe Ziffer 4.3.). Den Weisungen des Personals (Legionärspfad und Caterer) ist strikte Folge zu leisten.
 
-Personal
+Dekorationen Das Anbringen von privaten Dekorationen ist mit Auflagen nach persönlicher Absprache mit der Leitung Legionärspfad Vindonissa gestattet. Es dürfen keine Gegenstände an den Wänden, Pfeilern und Decken befestigt werden. Konfetti streuen und Glimmer als Dekorationsmaterial sind nicht erlaubt.
 
-Bei allen Veranstaltungen und Anlässen ist für die ganze Dauer inklusive
-Vorbereitung von der Betriebsleitung autorisiertes Aufsichts- oder
-Servicepersonal anwesend, welches nach Tarif zu entschädigen ist (siehe
-Ziffer 4.). Den Weisungen des Personals (Legionärspfad und Caterer) ist
-strikte Folge zu leisten. Wer die Anweisungen nicht befolgt, kann vom
-Gelände verwiesen werden.
+Brandgefahr Offenes Feuer und das Abbrennen von Feuerwerk ist auf dem gesamten Areal des Legionärspfads Vindonissa untersagt. Eine Ausnahmebewilligung zum Grillieren (Catering) erteilt die Leitung Legionärspfad Vindonissa. Selbständiges Grillieren ist nur im Römerlager (Contubernia) innerhalb einer Buchung nach Absprache bei den dafür eingerichteten Feuerplätzen erlaubt.
 
-Lärmemissionen
+Lärmemissionen Bei privaten Veranstaltungen und Anlässen sind lärmende Produktionen und elektronisch verstärkte Musik nicht gestattet.
 
-Bei privaten Veranstaltungen und Anlässen sind lärmende Produktionen und
-elektronisch verstärkte Musik nicht gestattet.
+Parkplätze Eine Zufahrt auf das Gelände des Legionärspfads Vindonissa ist nicht gestattet.
 
-Dekorationen
+Fahrzeuge sind auf den Parkplätzen in der Gaswerkstrasse und auf dem Areal der Fachhochschule Nordwestschweiz abzustellen.
 
-Das Anbringen von privaten Dekorationen ist mit Auflagen nach persönlicher
-Absprache mit der Betriebsleitung gestattet. Es dürfen keine Gegenstände an
-den Wänden, Pfeilern und Decken befestigt werden. Konfetti streuen und
-Glimmer als Dekorationsmaterial sind nicht erlaubt.
+Nur der jeweilige Caterer darf zum Zweck der An- oder Ablieferung auf das Gelände des Römerlagers fahren.
 
-Brandgefahr
+Sicherheit und Hygiene Die Sicherheitskonzepte des Betriebs gelten als Minimalstandard. Erweiterte Regelungen sind mit dem Museum Aargau abzusprechen. Die gesetzlichen Vorgaben sind immer einzuhalten.
 
-Offenes Feuer und das Abbrennen von Feuerwerk ist auf dem gesamten
-Areal des Legionärspfades untersagt. Eine Ausnahmebewilligung zum
-Grillieren (Catering) erteilt die Betriebsleitung. Selbständiges Grillieren und
-Picknicken ist nur im Römerlager (Contubernia) innerhalb einer Buchung nach
-Absprache bei den dafür eingerichteten Feuerplätzen erlaubt. In den
-Räumlichkeiten des Legionärspfades herrscht striktes Rauchverbot.
+Film- / Fotoaufnahmen Für Aufnahmen, die veröffentlicht werden, bedarf es einer Bewilligung des Museum Aargau. Der Zweck und die weitere Verwendung der Aufnahmen sind dem Museum Aargau frühzeitig schriftlich bekannt zu geben. Das Museum Aargau entscheidet abschliessend über die Bewilligung der Aufnahmen. Allfällige Kosten werden in Absprache mit dem Museum berechnet.
 
-Haftung
+Haftung Der Kanton lehnt bei Unfällen und bei Beschädigungen jede Haftung ab. Für Schäden an Gebäude und Mobiliar haftet gegenüber dem Kanton der Veranstalter beziehungsweise der Mieter. Der Abschluss einer Haftpflicht- und Veranstaltungsversicherung wird empfohlen. Der Veranstalter beziehungsweise Mieter ist dafür verantwortlich, dass die Räume mit der gebotenen Sorgfaltspflicht benützt werden.
 
-Der Kanton lehnt bei Unfällen und bei Beschädigungen jede Haftung ab. Für
-Schäden an Gebäude und Mobiliar haftet gegenüber dem Kanton der
-Veranstalter bzw. der Mieter. Der Abschluss einer Haftpflicht- und
-Veranstaltungsversicherung wird empfohlen. Der Veranstalter bzw. Mieter ist
-dafür verantwortlich, dass die Räume mit der gebotenen Sorgfaltspflicht
-benützt werden.
+# 4. Eintritte und Gebühren (in Franken)
 
-4.
+- 4.1. Allgemeine Bestimmungen
 
-Eintrittspreise und Gebühren (in Franken)
+Ist für eine Leistung nachfolgend keine Gebühr festgelegt, wird sie einer vergleichbaren Position zugeordnet oder nach Aufwand berechnet.
 
-4.1. Allgemeines
-Ist für eine Leistung nachfolgend keine Gebühr festgelegt, wird sie einer vergleichbaren Position
-zugeordnet oder sie wird nach Aufwand berechnet.
-Bei personellen Leistungen wird im Minimum eine Stunde verrechnet. Angebrochene Stunden werden
-voll verrechnet.
+Bei personellen Leistungen wird im Minimum eine Stunde verrechnet. Angebrochene Stunden werden voll verrechnet.
 
-4
+- 4.2. Eintritte
 
-495.241
+Für Gruppen ab zehn zahlenden Personen sowie Schulklassen gilt der Kollektiveintritt. Museumspässe (SMP/MPM)\*\* sind anrechenbar. Unentgeltliche Eintritte und Kinder unter sechs Jahren sind nicht anrechenbar.
 
-4.2. Eintritte
-Eintrittspreise für Spieltouren, Thementouren, Besuch der archäologischen Stationen mit
-Badge und Römerwerkstatt Fabrica;
-Eintrittspreise jeden Samstag zum halben Preis
+\*\*SMP = Schweizerischer Museumspass (Raiffeisen etc.) MPM = Museumpass Musée
 
-Erwachsene
+Menschen mit Behinderung bezahlen jeweils den Kollektiveintritt, eine betreuende Begleitperson ist unentgeltlich. Ausgenommen ist das Kombiticket Vindonissapark.
 
-14.00
+### 4.2.1. Einzeleintritte
 
-Kollektiv*
-pro Person
-10.00
+Eintritt Spieltouren, Thementouren, Besuch der archäologischen Stationen mit Badge und Römerwerkstatt Fabrica
 
-Berufslernende und Studierende
+|  | pro Person | pro Familie |
+|---|---|---|
+| Erwachsene | 14.00 |  |
+| Berufslernende und Studierende (bis 26 Jahre) | 10.00 |  |
+| Kinder (6–16 Jahre) | 8.00 |  |
+| Familienticket A (2 Erw. + maximal 5 Kinder) |  | 35.00 |
+| Familienticket B (1 Erw. + maximal 5 Kinder) |  | 25.00 |
 
-10.00
+Eintritt Thementour Forschungsreise inklusive Eintritt Vindonissa-Museum
 
-9.00
+|  | pro Person | pro Familie |
+|---|---|---|
+| Erwachsene | 18.00 |  |
+| Berufslernende und Studierende (bis 26 Jahre) | 15.00 |  |
+| Kinder (6–16 Jahre) | 10.00 |  |
+| Familienticket A (2 Erw. + maximal 5 Kinder) |  | 39.00 |
+| Familienticket B (1 Erw. + maximal 5 Kinder) |  | 27.00 |
 
-Kinder (6–16 Jahre)
+Kombiticket Vindonissapark (Kloster Königsfelden, Legionärspfad Vindonissa, Vindonissa-Museum)
 
-8.00
+|  | pro Person | pro Familie |
+|---|---|---|
+| Erwachsene | 24.00 |  |
+| Berufslernende und Studierende (bis 26 Jahre) | 17.00 |  |
+| Kinder (6–16 Jahre) | 13.00 |  |
+| Familienticket A (2 Erw. + maximal 5 Kinder) |  | 58.00 |
+| Familienticket B (1 Erw. + maximal 5 Kinder) |  | 40.00 |
 
-6.00
+### 4.2.2. Kollektiveintritte
 
-pro Person
+Eintritt Kollektiv für Spieltouren, Thementouren, Besuch der archäologischen Stationen mit Badge und Römerwerkstatt Fabrica
 
-pro Familie
+|  | pro Person |
+|---|---|
+| Erwachsene | 10.00 |
+| Berufslernende und Studierende (bis 26 Jahre) | 9.00 |
+| Kinder (6–16 Jahre) | 6.00 |
+| Schulklassen (Schüler, Lehrpersonen, Begleitpersonen) | 6.00 |
 
-Familienticket A (2 Erw. + max. 5
-Kinder)
+Eintritt Kollektiv für Thementour Forschungsreise inklusive Eintritt Vindonissa-Museum
 
-35.00
+|  | pro Person |
+|---|---|
+| Erwachsene | 16.00 |
+| Berufslernende und Studierende (bis 26 Jahre) | 14.00 |
+| Kinder (6–16 Jahre) | 9.00 |
 
-Familienticket B (1 Erw. + max. 5
-Kinder)
+Kombiticket Vindonissapark Kollektiv (Kloster Königsfelden, Legionärspfad Vindonissa, Vindonissa-Museum)
 
-25.00
-6.00
+|  | pro Person |
+|---|---|
+| Erwachsene | 17.00 |
+| Berufslernende und Studierende (bis 26 Jahre) | 14.00 |
+| Kinder (6–16 Jahre) | 10.00 |
 
-Schulklassen (Schüler, Lehrpersonen,
-Begleitpersonen)
+- 4.3. Führungen, Workshops und Aktivitäten für Gruppen
 
-Eintrittspreise für Thementour Forschungsreise (inkl. Eintritt Vindonissa Museum);
-Eintrittspreise jeden Samstag zum halben Preis
+Führungen für Gruppen mit maximal 25 Personen. Bei allen Führungen und Workshops wird zuzüglich der Eintritt (siehe Ziffer 4.2.) erhoben.
 
-Erwachsene
+Die Gebühren für Führungen richten sich nach Länge des Angebots.
 
-18.00
+| Führungen | 80.00 – 170.00 |
+|---|---|
 
-Kollektiv*
-pro Person
-16.00
+Die Gebühren für Spezialführungen, Workshops für Schulen und Aktivitäten für Gruppen richten sich nach Länge des Angebots, benötigter Infrastruktur, anfallenden Materialkosten sowie personellem Aufwand.
 
-Berufslernende und Studierende
+| Spezialführungen, Workshops für Schulen und Aktivitäten für Gruppen | 130.00 pro Mitarbeiterin/Mitarbeiter und Stunde (minimal 130.00) zuzüglich Sachkosten |
+|---|---|
 
-15.00
+Verlängerung von Vermittlungsangeboten in der Fabrica (1 Person) 110.00 / Stunde
 
-14.00
+Römisch Träumen mit Spiel, Speis und Trank im Römerlager (Contubernia)
 
-Kinder (6–16 Jahre)
+Im Preis enthalten sind eine Übernachtung, römisches Abendessen und Frühstück sowie ein Vermittlungsprogramm mit einem Legionär oder einer Römerin. Die Gebühren für Übernachtungen richten sich nach Alter der Teilnehmenden (Kinder, Erwachsene, Schulklassen etc.).
 
-10.00
+|  | pro Person |
+|---|---|
+| Römisch Träumen | 49.00 – 82.00 |
+| Römisch Träumen inklusive Eintritt Legionärspfad Vindonissa und Vindonissa-Museum | 52.00 – 89.00 |
 
-9.00
+- 4.4. Sonderöffnungen
 
-pro Person
+Sonderöffnungen 50.00 pro Mitarbeiterin/Mitarbeiter und Stunde Anzahl Mitarbeitende nach Aufwand
 
-pro Familie
+Die Gebühren verstehen sich zuzüglich des jeweiligen Eintritts pro Person beziehungsweise Kollektiveintritt ab zehn Personen.
 
-Familienticket A (2 Erw. + max. 5
-Kinder)
+Bei Führungen mit Museumsführerinnen und Museumsführern wird keine Sonderöffnungsgebühr erhoben.
 
-39.00
+- 4.5. Vermietungs- und Anlassgebühren
 
-Familienticket B (1 Erw. + max. 5
-Kinder)
+In der Miete enthalten sind die Bereitstellung von Mobiliar und Bestuhlung, das Abräumen und die Reinigung. Ausserordentliche Aufwände werden nach Aufwand in Rechnung gestellt. Es gilt der Stundenansatz für Sonderöffnungen. Zusätzliche technische Infrastruktur wird nach Aufwand verrechnet.
 
-27.00
+Hof und Aussenbereich Klosterscheune 30.00 / Stunde
 
-Unberechtigte Eintritte auf den Legionärspfad werden nachbelastet.
-* Kollektivpreis für Gruppen ab 10 Personen und für Schulklassen
+für Apéros; Catering nach Absprache
 
-5
+Klosterscheune 400.00 – 900.00 / Gruppe
 
-495.241
-4.3. Kombiticket Vindonissapark (Klosterkirche Königsfelden, Legionärspfad,
-Vindonissa-Museum)
+für Seminare, Tagungen, Veranstaltungen und private Feste; Gebühr nach Personenanzahl, Aufwand und Dauer; Catering nach Absprache
 
-Erwachsene
+Fabrica 60.00 / Stunde
 
-21.00
+Catering nach Absprache
 
-Kollektiv*
-pro Person
-18.00
+Offiziershaus (Speisezimmer Triclinium) 60.00 / Stunde
 
-Berufslernende und Studierende
+Catering nach Absprache
 
-16.00
+Feuerstellen 30.00 / Feuerstelle
 
-15.00
+Feuerstelle vorbereiten und Feuer machen; Holz
 
-Kinder (6–16 Jahre)
+- 4.6. Annullierungen
 
-11.00
+Führungen, Workshops und Audiotouren Bei Annullierungen von Führungen, Workshops und Audiotouren wird wie folgt Rechnung gestellt:
 
-10.00
+- − weniger als 15 Tage vor dem reservierten Termin: Annullierungsgebühr von Fr. 100.00, beziehungsweise volle Gebühr bei Angeboten unter Fr. 100.00,
+- − bei Absage oder Fernbleiben am reservierten Termin werden im Falle von Führungen und Workshops die Gesamtkosten ohne Eintritte in Rechnung gestellt. Bei Audiotouren werden die Eintrittsgebühren verrechnet. Bei Verspätungen am Tag des Angebots besteht kein Anspruch auf die volle Dauer des Angebots.
 
-pro Person
+Aktivitäten für Gruppen Bei Annullierungen von Aktivitäten für Gruppen (Aktivprogramme mit Kochen oder Essen, Übernachtungen im Römerlager etc.) wird wie folgt Rechnung gestellt:
 
-pro Familie
+- − weniger als 15 Tage vor dem reservierten Termin: Annullierungsgebühr von Fr. 100.00, beziehungsweise volle Gebühr bei Angeboten unter Fr. 100.00,
+- − bei Absage weniger als 48 Stunden vor dem reservierten Termin werden die Gesamtkosten inklusive vereinbarter Leistungen (Personal, Verpflegung) in Rechnung gestellt, ebenso bei Fernbleiben am Tag des Angebots. Bei Verspätungen am Tag des Angebots besteht kein Anspruch auf die volle Dauer des Angebots.
 
-Familienticket A (2 Erw. + max. 5
-Kinder)
+Sonderöffnungszeiten und Vermietungen Bei Annullierungen von Sonderöffnungen und Vermietungen wird wie folgt Rechnung gestellt:
 
-45.00
+- − 60 bis 15 Tage vor dem reservierten Termin: Annullierungsgebühr von Fr. 100.00, beziehungsweise volle Gebühr bei Angeboten unter Fr. 100.00,
+- − weniger als 15 Tage vor dem reservierten Termin: 50% der Gesamtkosten inklusive vereinbarter Leistungen (Personal, Verpflegung),
+- − bei Absage oder Fernbleiben am reservierten Termin werden die Gesamtkosten inklusive vereinbarter Leistungen (Personal, Verpflegung) in Rechnung gestellt.
 
-Familienticket B (1 Erw. + max. 5
-Kinder)
-
-31.00
-
-* Kollektivpreis für Gruppen ab 10 Personen und für Schulklassen
-
-4.4. Römisch Träumen mit Speise, Spiel und Trank im Römerlager Contubernia
-Übernachtung mit römischem Abendessen und Frühstück sowie Vermittlungsprogramm mit
-einem Legionär oder einer Römerin
-pro Person
-
-Erwachsene
-
-82.00
-
-Berufslernende und Studierende
-
-69.00
-
-Schüler/Lehrer/Begleitpersonen
-
-49.00
-
-Kinder (6–16 Jahre)
-
-49.00
-
-4.5. Spezialangebot für Übernachtungen mit Eintritt Legionärspfad und VindonissaMuseum
-pro Person
-
-Erwachsene
-
-89.00
-
-Berufslernende und Studierende
-
-74.00
-
-Schüler/Lehrer/Begleitpersonen
-
-52.00
-
-Kinder (6–16 Jahre)
-
-52.00
-
-4.6. Workshops für Schulklassen
-Gruppe
-Milites venite! Der römische Legionär und sein Alltag
-
-300.00 zzgl. 6.00 Eintritt/Person
-(Schüler, Lehrer, Begleitpersonen)
-
-Ubi bene, ibi patria! Das Legionlsager als Treffpunkt der
-Kulturen
-
-300.00 zzgl. 6.00 Eintritt/Person
-
-Diploma militaris. Sklaverei und Bürgerrecht in der römischen
-Armee
-
-300.00 zzgl. 6.00 Eintritt / Person
-
-6
-
-(Schüler, Lehrer, Begleitpersonen)
-
-(Schüler, Lehrer, Begleitpersonen)
-
-495.241
-4.7. Preise für Gruppenführungen und Aktivitäten
-Kollektiv*
-
-Gruppe
-
-Gruppenführung zu einzelnen Stationen (Gruppe
-max. 25 Personen, Dauer 60 Min.), plus
-Museumseintritt pro Person (Kollektivpreis ab 10
-Personen)
-
-8.00 Erw. / 4.00 Kind
-
-130.00
-
-Gruppenführungen zu einzelnen Stationen
-(Gruppe max. 25 Personen, Dauer 90 Min.), plus
-Museumseintritt pro Person (Kollektivpreis ab 10
-Personen)
-
-8.00 Erw. / 4.00 Kind
-
-150.00
-
-Kurzeinführung mit Besichtigung der Contubernia
-(Dauer 20 Min.), plus Museumseintritt pro Person
-(Kollektivpreis ab 10 Personen)
-
-5.00 Erw. / 4.00 Kind
-
-70.00
-
-Führung "Luxus und Genuss" (Dauer 90 Min),
-plus Museumseintritt pro Person (Kollektivpreis ab
-10 Personen)
-
-8.00 Erw. / 4.00 Kind
-
-150.00
-
-Führung "Römer und Habsburger" (Dauer 90 Min,
-umfasst Eintritt in Legionärspfad und Klosterkirche
-Königsfelden), plus Museumseintritt pro Person
-(Kollektivpreis ab 10 Personen)
-
-10.00 Erw. / 6.00 Kind
-
-150.00
-
-Führung "Der Legionär" (Dauer 60 Min), plus
-Museumseintritt pro Person (Kollektivpreis ab 10
-Personen)
-
-8.00 Erw. / 4.00 Kind
-
-130.00
-
-Führung "Frauen in der Legion" (Dauer 90 Min)
-
-8.00 Erw. / 4.00 Kind
-
-150.00
-
-Aktivitäten für Gruppen
-*Kollektivpreis für Gruppen ab 10 Personen und für Schulklassen
-
-4.8.
-
-Nach Aufwand
-
-Römische Eventlokale
-
-Hof und Aussenbereich Klosterscheune
-
-für Apéros; buchbar Dienstag bis Sonntag.
-Catering nach Absprache; Kleine Apéros: Bistro
-Popina; Grössere Apéros: Catering
-Miete pro Std.
-
-30.00
-
-Eventlokal Klosterscheune (Mai bis September)
-für Seminare, Tagungen, Veranstaltungen und private Feste. Kapazität: bis 350 Sitzplätze mit
-Seminarbestuhlung, 200 Sitzplätze für Essen mit Catering. Buchbar Dienstag bis Sonntag
-Gruppe
-8–17 Uhr
-
-400.00
-
-17–24 Uhr
-
-600.00
-
-7
-
-495.241
-
-Eventlokal Fabrica
-für (römisches) Catering; Kapazität: bis 80 Personen
-Buchbar Dienstag bis Samstag 8–24 Uhr, Sonntag 18.30–24 Uhr
-Gruppe
-Miete pro Stunde
-
-45.00
-
-Eventlokal Offiziershaus
-für Angebot 'Wohn- und Tafelluxus im römischen Offiziershaus' inkl. Kulturprogramm
-Kapazität: bis 6–8 Personen
-pro Person
-Buchbar Dienstag bis Sonntag 17–23 Uhr
-
-ab 160.00
-
-Verlängerung Miete und Personal bis max. 24
-Uhr, ohne Übernachtung: 95.00/Std.
-Römisch träumen in der Contubernia im
-Anschluss, 23–9 Uhr, ohne
-Vermittlungsprogramm, ab mind. 5 Pers.; inkl. 1
-Kaffee und 1 Gipfeli, morgens
-Römisches Catering
-
-65.00
-
-Preise nach Absprache
-
-Feuerstellen
-Vorbereiten von Feuerstellen und Feuer für Schulklassen (neben den Contubernia): 30.00/ Feuerstelle
-
-4.9.
-
-Römische Begleitprogramme individuell buchbar zum Anlass
-
-Als Begleitprogramme zur Vermietung römischer Eventlokale sind alle unter 4.2. (Eintritte), 4.3.
-(Kombiticket Vindonissapark) und 4.7. (Preise für Gruppenführungen) aufgeführten Audiotouren und
-Führungen zu den dort angegebenen Preisen möglich.
-
-4.10.
-
-Sonderöffnungen
-
-Sonderöffnung nach Betriebszeit Personal Popina
-
-50.00/Std.
-
-Bei Führungen mit Führern und museumspädagogischen Aktivitäten mit Geschichtsvermittlern wird
-keine Sonderöffnungszeit erhoben (exkl. Audiotouren).
-
-4.11.
-
-Annullierung
-
-Führungen und Workshops
-Bei der Annullierung von Führungen und Workshops von weniger als 15 Tagen vor dem reservierten
-Termin ist eine Annullierungsgebühr von Fr. 100.00 zu entrichten. Bei Absage oder Fernbleiben bei
-Führungen und Workshops am Tag des Angebots werden die vollen Kosten in Rechnung gestellt. Bei
-Verspätung am Tag des Angebots besteht kein Anspruch auf die volle Dauer des Angebots.
-
-8
-
-495.241
-Geschichtsvermittlung: Aktivitäten für Gruppen
-Bei der Annullierung von Aktivitäten für Gruppen (Aktivprogramme mit Kochen oder Essen,
-Übernachtungen im Römerlager) von weniger als 48 Stunden vor dem reservierten Termin werden die
-vollen Kosten in Rechnung gestellt, ebenso bei Fernbleiben am Tag des Angebots. Bei Verspätung
-am Tag des Angebots besteht kein Anspruch auf die volle Dauer des Angebots.
-Sonderöffnungszeiten und Vermietungen
-– 60 bis 15 Tage vor dem reservierten Termin: Annullierungsgebühr von Fr. 100.00
-– 15 bis 1 Tag vor dem Termin: Hälfte der vereinbarten Kosten
-– Bei Annullierung am Tag selber oder bei Fernbleiben am Tag des Angebots werden die vollen
-Kosten in Rechnung gestellt.
-
-5.
-
-Schlussbestimmung
+# 5. Schlussbestimmungen
 
 Bei vertraglichen Streitigkeiten gilt der Gerichtsstand Lenzburg.
 
-6.
+# 6. Inkrafttreten
 
-Inkrafttreten
+Das Reglement tritt auf den 1. Januar 2015 in Kraft.
 
-Das Reglement tritt auf den 1. Juli 2013 in Kraft.
+Wildegg, 17. Oktober 2014 Museum Aargau
 
-Lenzburg, 25. März 2013
+Jörn Wagenbach
 
-Museum Aargau
+Ziffer 4 vom Regierungsrat am 5. November 2014 genehmigt.
 
-Thomas Pauli-Gabi
-
-Ziffer 4 vom Regierungsrat am 3. April 2013 genehmigt.
-
-9
+[^1]: Stand 1. Januar 2015; AGS 2014/6-6 / AGS 2014/6-22 2 SAR 495.200
