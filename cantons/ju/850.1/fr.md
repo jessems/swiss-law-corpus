@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.1"
 title: "Loi sur l’action sociale"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/48407/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/48410/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9128"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ sur l’action sociale
 du 15 décembre 2000
 
 Le Parlement de la République et Canton du Jura,
-vu les articles 18, alinéas 1 et 2, et 24 de la Constitution cantonale1),
+vu les articles 18, alinéas 1 et 2, et 24 de la Constitution cantonale 1),
 arrête :
 
 CHAPITRE PREMIER : Dispositions générales
@@ -24,9 +24,7 @@ But
 
 Article premier 1 La présente loi est basée sur le principe de la solidarité et
 vise au renforcement de la cohésion sociale.
-2
-
-Elle a pour but :
+2 Elle a pour but :
 
 a) de prévenir les causes de pauvreté et d'exclusion sociale;
 b) d'apporter l'aide sociale nécessaire aux personnes dans le besoin;
@@ -83,9 +81,8 @@ Subsidiarité
 Art. 7 1 L'aide sociale est subsidiaire aux prestations découlant du droit de
 la famille, ainsi qu'aux prestations des assurances sociales et autres
 prestations sociales fédérales, cantonales et communales.
-2
+2 L'aide sociale est accordée à titre de complément en cas d'insuffisance
 
-L'aide sociale est accordée à titre de complément en cas d'insuffisance
 des autres catégories de prestations.
 Devoirs de
 collaboration et
@@ -107,9 +104,8 @@ institution doit fournir des renseignements complets et véridiques sur sa
 situation à l'autorité ou à l'organisme chargé de l'aide sociale et lui donner la
 possibilité de prendre des informations à son sujet, sous peine de refus total
 ou partiel des prestations.
-2
+2 De plus, le bénéficiaire d'une aide matérielle est tenu de signaler sans
 
-De plus, le bénéficiaire d'une aide matérielle est tenu de signaler sans
 délai à l'autorité d'aide sociale tout changement de sa situation pouvant
 entraîner la réduction ou la suppression des prestations.
 
@@ -126,12 +122,11 @@ les attentions et les égards qui conviennent.
 Devoir de
 discrétion
 
-Art. 11 1 Les membres des autorités et les fonctionnaires de l'action sociale
+Art. 11 1 Les membres des autorités et les employés de l'action sociale
 sont soumis au secret de fonction; les autres personnes chargées de tâches
-d'action sociale sont tenues de respecter le même devoir de discrétion.
-2
+d'action sociale sont tenues de respecter le même devoir de discrétion.14)
+2 Les noms des bénéficiaires de mesures d'action sociale ne doivent pas
 
-Les noms des bénéficiaires de mesures d'action sociale ne doivent pas
 figurer dans les rapports et les comptes d'administration publiés ni être
 divulgués au cours d'une assemblée ou lors de séances d'une autorité
 auxquelles le public est admis.
@@ -139,10 +134,7 @@ Gratuité
 
 Art. 12 1 Les autorités de l'action sociale ne perçoivent aucun émolument
 pour leur activité.
-2
-
-Elles supportent les débours.
-
+2 Elles supportent les débours.
 3
 
 Les autorités et services publics de la République et Canton du Jura
@@ -178,20 +170,17 @@ de développer sa capacité de travail et son autonomie sociale.
 
 Ils collaborent avec des organisations privées ou soutiennent des
 programmes organisés par ces dernières.
-3
+3 L'Etat assure la coordination nécessaire.
 
 Contrat
 d’insertion
 a) Contenu
 
-L'Etat assure la coordination nécessaire.
-
 Art. 16 1 La participation au programme d'insertion fait l'objet d'un contrat
 de droit public conclu entre l'autorité d'aide sociale et la personne dans le
 besoin.
-2
+2 Ce contrat porte sur un projet d'insertion défini en principe en accord avec
 
-Ce contrat porte sur un projet d'insertion défini en principe en accord avec
 l'intéressé.
 b) Projet
 d’insertion
@@ -215,17 +204,14 @@ Art. 18 1 Pendant la durée du contrat, l'autorité d'aide sociale alloue au
 bénéficiaire des prestations au moins équivalentes au montant maximum de
 l'aide matérielle auquel il pourrait prétendre. Le cas échéant, ces prestations
 comprennent la rémunération due au bénéficiaire pour son activité.
-2
+2 Les prestations sont en principe versées en espèces. S'il est à craindre
 
-Les prestations sont en principe versées en espèces. S'il est à craindre
 que celles-ci ne soient pas utilisées judicieusement, l'autorité peut les
 accorder sous une autre forme ou ordonner le paiement direct de certaines
 charges.
-3
+3 Les prestations ainsi touchées ne sont pas remboursables.
 
 d) Conditions
-
-Les prestations ainsi touchées ne sont pas remboursables.
 
 Art. 19 Un contrat d'insertion est conclu lorsque le projet envisagé paraît
 adapté aux possibilités de l'intéressé et propre à redonner ou à développer
@@ -239,16 +225,14 @@ Assujettissement
 
 Art. 20 1 L'autorité d'aide sociale peut assujettir la personne dans le besoin
 à un projet d'insertion répondant aux conditions de l'article 19.
-2
+2 Si l'intéressé refuse le projet proposé, l'aide matérielle peut être réduite au
 
-Si l'intéressé refuse le projet proposé, l'aide matérielle peut être réduite au
 minimum.
 Surveillance
 
 Art. 21 1 L'autorité d'aide sociale veille à l'exécution du contrat.
-2
+2 Elle examine périodiquement la situation avec le bénéficiaire et procède, le
 
-Elle examine périodiquement la situation avec le bénéficiaire et procède, le
 cas échéant, aux adaptations nécessaires.
 Résiliation
 
@@ -269,9 +253,8 @@ personnelle
 
 Art. 24 1 En vue de favoriser leur autonomie et leur intégration sociale, les
 personnes dans le besoin bénéficient d'une aide personnelle appropriée.
-2
+2 Cette forme d'aide comprend notamment l'écoute, l'information, le conseil,
 
-Cette forme d'aide comprend notamment l'écoute, l'information, le conseil,
 le soutien dans certaines démarches et, au besoin, l'intervention auprès
 d'autres organismes.
 2. Aide matérielle
@@ -281,9 +264,8 @@ d’existence
 
 Art. 25 1 L'aide matérielle vise à garantir le minimum vital social des
 personnes dans le besoin.
-2
+2 Une aide matérielle minimum ne peut être refusée à une personne dans le
 
-Une aide matérielle minimum ne peut être refusée à une personne dans le
 besoin même si celle-ci est personnellement responsable de sa situation.
 b) Forme
 
@@ -325,20 +307,19 @@ a) Requête
 Art. 29 1 Celui qui entend bénéficier de prestations d’aide sociale doit
 s’annoncer verbalement ou par écrit au service social régional de son lieu
 de domicile ou de séjour.
-2
+2 La requête peut être déposée par un proche ou un représentant.
 
 b) Réception par
 le service social
 régional
 
-La requête peut être déposée par un proche ou un représentant.
-
 Art. 30 1 Le service social régional réunit sans délai les renseignements et
 les documents disponibles et transmet la requête à la commune de domicile
 ou de séjour du requérant.
-2
+2 Il informe ce dernier de ses droits et obligations et le rend attentif
 
-Il informe ce dernier de ses droits et obligations et le rend attentif aux
+aux
+
 conséquences en cas d'inobservation des obligations qui lui incombent.
 3
 
@@ -350,9 +331,8 @@ communale
 
 Art. 31 1 L'autorité communale complète le dossier avec les éléments dont
 elle dispose.
-2
+2 Elle adresse ensuite sans retard le dossier accompagné de son préavis
 
-Elle adresse ensuite sans retard le dossier accompagné de son préavis
 motivé au Service de l'action sociale.
 6
 
@@ -364,28 +344,24 @@ l'action sociale
 
 Art. 32 1 Le Service de l'action sociale procède aux compléments
 d'instruction nécessaires; au besoin, il entend le requérant et la commune.
-2
+2 Dès qu'il dispose des éléments nécessaires, il rend sa décision et la notifie
 
-Dès qu'il dispose des éléments nécessaires, il rend sa décision et la notifie
 au requérant ainsi qu'au tiers qui a établi la demande. Il en adresse une
 copie à la commune de domicile ou de séjour et au service social régional
 qui a reçu la requête.
-3
+3 La décision doit être motivée et comporter l'indication des voies et délais
 
-La décision doit être motivée et comporter l'indication des voies et délais
 de recours.
-4
+4 La décision portant octroi de prestations est immédiatement exécutoire,
 
-La décision portant octroi de prestations est immédiatement exécutoire,
 nonobstant une éventuelle opposition ou un éventuel recours.
 e) Mesure
 d’urgence
 
 Art. 33 1 Dans les cas d'urgence ou de besoin manifeste, le Service de
 l'action sociale peut accorder immédiatement une aide provisoire.
-2
+2 Le Gouvernement règle, par voie d'ordonnance, les conditions permettant
 
-Le Gouvernement règle, par voie d'ordonnance, les conditions permettant
 aux communes et aux services sociaux régionaux de verser des prestations
 dans des cas d'urgence.
 f) Modification
@@ -405,9 +381,8 @@ SECTION 5 : Remboursement
 
 1. Principe
 
-1
+1 L'aide matérielle fournie aux personnes majeures est
 Art. 36
-L'aide matérielle fournie aux personnes majeures est
 remboursable dans les situations suivantes :
 
 a) lorsque l'aide a été accordée à titre d'avance sur des prestations, au
@@ -424,9 +399,8 @@ sa dette par suite d'un héritage, d'un don, d'un gain de loterie ou de
 revenus extraordinaires ne provenant pas de son travail;
 d) lorsque le bénéficiaire acquiert par son travail d'autres revenus lui
 permettant d'avoir un train de vie aisé.
-2
+2 En outre, l'autorité d'aide sociale peut réclamer le remboursement de la
 
-En outre, l'autorité d'aide sociale peut réclamer le remboursement de la
 dette, aux conditions prévues, lorsque le bénéficiaire s'y est engagé au
 moment où il a reçu l'aide et que la réalisation de ses biens d'alors ou
 acquis postérieurement peut raisonnablement être exigée.
@@ -458,9 +432,8 @@ enregistrés
 Art. 3910) 1 Les époux et les partenaires enregistrés sont solidairement
 responsables du remboursement de la dette contractée durant le mariage
 ou le partenariat.
-2
+2 En cas de séparation, l'obligation du conjoint ou du partenaire enregistré
 
-En cas de séparation, l'obligation du conjoint ou du partenaire enregistré
 est limitée à son obligation d'entretien fixée par le juge.
 5. Obligation des
 parents
@@ -485,19 +458,16 @@ débiteur.
 8
 
 850.1
-2
+2 En cas de contestation, il rend une décision.
 
 8. Prescription
-
-En cas de contestation, il rend une décision.
 
 Art. 43 1 L'action en remboursement se prescrit par cinq ans à partir du jour
 où l'autorité a eu connaissance de son droit, mais, sous réserve de l'alinéa
 2, par dix ans de manière absolue à partir du jour où l'octroi des prestations
 a pris fin.
-2
+2 Lorsqu'un bénéficiaire de l'aide sociale a induit en erreur les autorités sur
 
-Lorsqu'un bénéficiaire de l'aide sociale a induit en erreur les autorités sur
 sa situation financière, le délai de prescription court dès que l'erreur a été
 découverte.
 SECTION 6 : Contribution d’entretien et aliments
@@ -508,22 +478,18 @@ l'obligation d'entretien selon les articles 276 et suivants du Code civil suisse
 et les personnes tenues à fournir des aliments conformément aux articles
 328 et 329 du Code civil suisse2) participent à la prise en charge de l'aide
 matérielle accordée au bénéficiaire.
-2
+2 L’autorité d’aide sociale détermine le montant de la participation d’entente
 
-L’autorité d’aide sociale détermine le montant de la participation d’entente
 avec le débiteur.
-3
+3 En cas de désaccord, l'autorité saisit le juge civil compétent.
 
 Modification
-
-En cas de désaccord, l'autorité saisit le juge civil compétent.
 
 Art. 45 1 Le montant de la participation peut être revu lorsque les
 circonstances qui l'ont déterminé se sont notablement et durablement
 modifiées.
-2
+2 La modification ne peut entraîner une demande de paiement de la dette
 
-La modification ne peut entraîner une demande de paiement de la dette
 antérieure à la nouvelle situation.
 CHAPITRE III : Institutions
 SECTION 1 : Institutions de prévoyance et d’action sociale
@@ -551,9 +517,8 @@ a) Organisation
 
 Art. 48 1 L'Etat et les communes exercent l'action sociale, notamment par
 l'intermédiaire des services sociaux régionaux.
-2
+2 Ceux-ci revêtent la forme d'un établissement autonome de droit public. Le
 
-Ceux-ci revêtent la forme d'un établissement autonome de droit public. Le
 Parlement définit, par voie de décret, le siège, l'organisation et le
 financement de ce dernier.
 3
@@ -565,21 +530,27 @@ b) Tâches
 
 Art. 49 Les services sociaux régionaux ont notamment pour tâches :
 a)
-b)
 
-d'apporter l'aide personnelle nécessaire aux personnes dans le besoin;
+d'apporter l'aide personnelle nécessaire aux personnes dans le
+besoin;
+b)
 de recevoir les demandes d'aide matérielle, de constituer les dossiers
 et de transmettre les requêtes aux communes concernées;
-c) de signaler aux autorités compétentes les situations nécessitant leur
+c)
+de signaler aux autorités compétentes les situations nécessitant leur
 intervention et de proposer les mesures de protection à envisager;
-d) d'élaborer et de proposer des projets d'insertion dans le cadre des
-programmes définis à l'article 15;
-e) de prêter leur concours en matière d'information et de prévention;
-f)13) d'assumer la prise en charge de mesures de protection de l'enfant et
+d)15) de proposer des projets d'insertion dans le cadre des programmes
+définis à l'article 15;
+e)
+de prêter leur concours en matière d'information et de prévention;
+13)
+f)
+d'assumer la prise en charge de mesures de protection de l'enfant et
 de l'adulte;
 g)13) de soutenir l'aide bénévole fournie par les particuliers dans le domaine
 de l'action sociale et en matière de protection de l'enfant et de l'adulte;
-h) de procéder, sur requête des autorités, à des rapports d'enquête
+h)
+de procéder, sur requête des autorités, à des rapports d'enquête
 sociale;
 i)
 de veiller à une utilisation rationnelle des équipements et des
@@ -590,9 +561,8 @@ les dépendances
 Art. 50 1 L'Etat veille à l'existence des institutions nécessaires à donner des
 conseils et des soins aux personnes victimes d'alcoolisme ou d'autres
 dépendances.
-2
+2 Les autorités collaborent avec les institutions luttant contre l'alcoolisme et
 
-Les autorités collaborent avec les institutions luttant contre l'alcoolisme et
 les autres dépendances et les soutiennent dans l'accomplissement de leurs
 tâches.
 
@@ -622,13 +592,10 @@ tarifs
 Art. 52 1 L'Etat veille à une répartition harmonieuse de ces institutions sur
 le territoire cantonal et à la qualité de leurs prestations. Leur nombre et leur
 capacité d'accueil font l'objet d'une planification.
-2
+2 L'ouverture d'une structure d'accueil de l'enfance requiert l'autorisation de
 
-L'ouverture d'une structure d'accueil de l'enfance requiert l'autorisation de
 l'Etat.
-3
-
-Les tarifs de ces institutions sont soumis à l'approbation de l'Etat.
+3 Les tarifs de ces institutions sont soumis à l'approbation de l'Etat.
 
 SECTION 3 : Foyers et établissements
 1. Devoir de
@@ -644,9 +611,8 @@ Art. 54 1 L'Etat soutient financièrement les corporations, associations ou
 fondations dans la création, le développement et l'exploitation
 d'établissements permettant l'accomplissement des tâches de l'action
 sociale.
-2
+2 Le Parlement définit, par voie de décret, les établissements pour lesquels
 
-Le Parlement définit, par voie de décret, les établissements pour lesquels
 une autorisation est nécessaire, ainsi que les conditions d'octroi de
 subventions et leur admission à la répartition des charges. S'agissant des
 frais d'exploitation, il peut prévoir qu'ils seront réglés par une ordonnance du
@@ -677,9 +643,8 @@ arrêté du Parlement.
 Art. 56 1 Les homes d'enfants, les familles d'accueil, les maisons de retraite
 et les ateliers d'insertion sont placés sous la surveillance du Service de
 l'action sociale.12)
-2
+2 Le Gouvernement règle l'organisation et la direction des établissements
 
-Le Gouvernement règle l'organisation et la direction des établissements
 cantonaux. Il édicte aussi des dispositions régissant la gestion, la
 surveillance et la suppression éventuelle des établissements n'appartenant
 pas à l'Etat.
@@ -691,9 +656,7 @@ a) Autorisation
 
 Art. 57 1 L'organisation de collectes ou de ventes dans un but de
 bienfaisance ou d'utilité publique requiert une autorisation.
-2
-
-Sont notamment soumises à autorisation :
+2 Sont notamment soumises à autorisation :
 
 a) la récolte de dons en espèces ou en nature;
 b) la vente d'objets de porte-à-porte ou sur la voie publique.
@@ -702,9 +665,8 @@ d’autorisation
 
 Art. 58 1 La demande d'autorisation doit être présentée au Service de
 l'action sociale avec toutes les indications nécessaires.
-2
+2 Le Service de l'action sociale est compétent pour délivrer l'autorisation. Il
 
-Le Service de l'action sociale est compétent pour délivrer l'autorisation. Il
 tient compte des autres collectes existantes ou prévues.
 c) Décompte
 
@@ -722,9 +684,7 @@ Gouvernement
 
 Art. 60 1 Sous réserve des compétences du Parlement, le Gouvernement
 définit la politique cantonale en matière d'action sociale.
-2
-
-Il a notamment les attributions suivantes :
+2 Il a notamment les attributions suivantes :
 
 a) il exerce la haute surveillance sur l'ensemble de l'action sociale;
 b) il édicte les ordonnances et arrêtés découlant de la présente loi;
@@ -763,9 +723,7 @@ Art. 62 1 Le Gouvernement nomme une commission cantonale de l'action
 sociale comprenant au moins sept membres disposant de connaissances
 en matière d'action sociale et représentant tous les districts. Il veille à ce
 que les communes soient équitablement représentées.
-2
-
-Le chef du Département préside la commission.
+2 Le chef du Département préside la commission.
 
 13
 
@@ -775,15 +733,13 @@ b) Tâches
 
 Art. 63 1 La commission est l'organe de surveillance des services sociaux
 régionaux.
-2
+2 Elle est consultée sur les mesures propres à assurer l'application et la
 
-Elle est consultée sur les mesures propres à assurer l'application et la
 coordination de l'action sociale ainsi que sur d'autres questions s'y
 rapportant. Elle préavise les projets de lois et de règlements en matière
 d'action sociale.
-3
+3 Elle recherche et analyse les causes d'indigence et d'exclusion et signale
 
-Elle recherche et analyse les causes d'indigence et d'exclusion et signale
 les insuffisances du système social. Elle propose des mesures de
 prévention et d'action.
 Service de
@@ -791,34 +747,41 @@ l'action sociale
 
 Art. 64 Le Service de l'action sociale :
 a)
-b)
-
 décide de l'octroi, du retrait et du remboursement de l'aide sociale;
-décide de l'octroi, de la suspension ou du retrait des mesures
-d'insertion;
-c) informe et conseille la population, les autorités communales et les
+b)15) élabore les mesures d'insertion et statue sur leur octroi, suspension ou
+retrait;
+c)
+informe et conseille la population, les autorités communales et les
 institutions en matière d'action sociale;
-d) sous réserve des compétences du Département, correspond avec les
+d)
+sous réserve des compétences du Département, correspond avec les
 autorités d'action sociale extérieures au Canton;
-e) surveille l'administration des institutions subventionnées;
-f) exerce la surveillance des enfants placés et des structures d'accueil de
-l'enfance;
+e)
+surveille l'administration des institutions subventionnées;
+f)
+exerce la surveillance des enfants placés et des structures d'accueil
+de l'enfance;
 13)
-g) autorise les placements dans des établissements situés hors du
+g)
+autorise les placements dans des établissements situés hors du
 Canton, à l'exclusion des mesures de placement à des fins
 d'assistance;
-h) est l'organe d'exécution en matière d'avance et de recouvrement des
+h)
+est l'organe d'exécution en matière d'avance et de recouvrement des
 pensions alimentaires;
 11)
 i)
 exécute les mesures d'assistance de probation;
 j)
 assume la lutte contre l'alcoolisme et les autres dépendances en
-collaboration avec le Service de la santé et les institutions spécialisées;
-k) examine les préavis et les propositions de la commission cantonale de
-l'action sociale et les transmet à l'autorité compétente avec ses propres
-recommandations.
+collaboration avec le Service de la santé et les institutions
+spécialisées;
+k)
+examine les préavis et les propositions de la commission cantonale de
+l'action sociale et les transmet à l'autorité compétente avec ses
+propres recommandations.
 SECTION 2 : Organisation communale
+
 Organe
 compétent
 
@@ -898,7 +861,7 @@ répartir. Il correspond à la différence entre les charges et les recettes
 2
 
 La somme totale est répartie entre l'Etat et les communes selon les
-dispositions de la loi concernant la péréquation financière8).9)
+dispositions de la loi concernant la péréquation financière 8).9)
 c) Répartition
 entre communes
 
@@ -908,9 +871,8 @@ incombant à l'ensemble des communes est répartie entre ces dernières.
 
 La répartition s'effectue en fonction de la population de chaque
 commune.9)
-3
+3 Ce décret peut disposer qu'une partie des dépenses n'est pas admise à la
 
-Ce décret peut disposer qu'une partie des dépenses n'est pas admise à la
 répartition des charges (part franche).
 d) Acomptes
 
@@ -918,13 +880,11 @@ Art. 71 1 Les communes versent régulièrement des acomptes à l'Etat. Les
 communes dont les prestations versées par elles atteignent ou dépassent
 leur part présumée selon la répartition des charges peuvent être dispensées
 des acomptes ou solliciter des acomptes de l'Etat.
-2
+2 Le Service de l'action sociale fixe le montant et l'échéance des acomptes
 
-Le Service de l'action sociale fixe le montant et l'échéance des acomptes
 sur la base du dernier décompte établi et des dépenses prévisibles.
-3
+3 Tout retard dans le règlement des acomptes et du décompte final entraîne
 
-Tout retard dans le règlement des acomptes et du décompte final entraîne
 le versement d'un intérêt moratoire arrêté par le Gouvernement au début de
 chaque année.
 CHAPITRE VII : Voies de droit et dispositions pénales
@@ -941,9 +901,8 @@ procédure administrative en la matière.
 16
 
 850.1
-2
+2 La procédure de recours est gratuite; la partie téméraire peut cependant
 
-La procédure de recours est gratuite; la partie téméraire peut cependant
 être condamnée à tout ou partie des émoluments et frais judiciaires.
 Dispositions
 pénales
@@ -972,9 +931,7 @@ SECTION 1 : Exécution
 Exécution
 
 Art. 76 1 Le Gouvernement est chargé de l'exécution de la présente loi.
-2
-
-Il édicte les ordonnances d'exécution nécessaires.
+2 Il édicte les ordonnances d'exécution nécessaires.
 
 SECTION 2 : Modification du droit en vigueur
 Modification
@@ -1008,9 +965,7 @@ abrogatoire
 
 Art. 79 1 Toutes les dispositions légales contraires aux dispositions de la
 présente loi sont abrogées.
-2
-
-Sont notamment abrogés :
+2 Sont notamment abrogés :
 
 1. la loi du 26 octobre 1978 sur les oeuvres sociales;
 2. le décret du 6 décembre 1978 concernant les allocations spéciales en
@@ -1023,14 +978,12 @@ transitoires
 
 Art. 80 1 Les dispositions de la présente loi s'appliquent dès leur entrée en
 vigueur à toutes les affaires pendantes.
-2
+2 Le Service de l'action sociale statue sur le remboursement des prestations
 
-Le Service de l'action sociale statue sur le remboursement des prestations
 accordées. Le remboursement s'effectue sur la base de la législation la plus
 favorable au débiteur.
-3
+3 Durant une période de trois ans à compter de l'entrée en vigueur de la loi,
 
-Durant une période de trois ans à compter de l'entrée en vigueur de la loi,
 le Gouvernement peut déléguer l'application d'une partie des mesures
 prévues dans la présente loi aux communes qui en font la demande et qui
 disposent de services spécialisés. Deux ans après l'entrée en vigueur de la
@@ -1041,13 +994,11 @@ un bilan sur le fonctionnement de ce dispositif.
 Les services sociaux régionaux disposent d'une année dès l'entrée en
 vigueur de la présente loi pour prononcer leur dissolution. Passé ce délai, ils
 perdront tout droit aux subventions des collectivités publiques.
-5
+5 La répartition des charges pour l'année précédant l'entrée en vigueur de la
 
-La répartition des charges pour l'année précédant l'entrée en vigueur de la
 présente loi s'opère sur la base de la législation antérieure.
-6
+6 Le Gouvernement règle les autres problèmes de transition qui pourraient
 
-Le Gouvernement règle les autres problèmes de transition qui pourraient
 surgir suite à l'entrée en vigueur de la présente loi. Il dispose d'une année
 pour mettre en place les structures prévues.
 18
@@ -1074,33 +1025,22 @@ Le vice-chancelier : Jean-Claude Montavon
 
 RSJU 101
 RS 210
-3)
-RS 851.1
-4)
-RSJU 175.1
-5)
-RSJU 211.1
-6)
-Texte inséré dans ladite loi
-7)
-1er janvier 2002
-8)
-RSJU 651
-9)
-Nouvelle teneur selon l'article 43, alinéa 13, de la loi du 20 octobre 2004 concernant la
+3) RS 851.1
+4) RSJU 175.1
+5) RSJU 211.1
+6) Texte inséré dans ladite loi
+7) 1er janvier 2002
+8) RSJU 651
+9) Nouvelle teneur selon l'article 43, alinéa 13, de la loi du 20 octobre 2004 concernant la
 péréquation financière, en vigueur depuis le 1er janvier 2005 (RSJU 651)
-10)
-Nouvelle teneur selon le ch. XXX de l'annexe à la loi du 22 novembre 2006 portant
+10) Nouvelle teneur selon le ch. XXX de l'annexe à la loi du 22 novembre 2006 portant
 application de la loi fédérale sur le partenariat enregistré entre personnes du même
 sexe, en vigueur depuis le 1er janvier 2007 (RSJU 211.2)
-11)
-Nouvelle teneur selon le ch. XXlll de la loi du 22 novembre 2006 modifiant les actes
-législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
-12)
-Nouvelle teneur selon l'article 45 de la loi du 16 juin 2010 sur l'organisation
+11) Nouvelle teneur selon le ch. XXlll de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1 er janvier 2007
+12) Nouvelle teneur selon l'article 45 de la loi du 16 juin 2010 sur l'organisation
 gérontologique, en vigueur depuis le 1er janvier 2011 (RSJU 810.41)
-13)
-Nouvelle teneur selon le ch. XXII de la loi du 23 mai 2012 portant modification des actes
+13) Nouvelle teneur selon le ch. XXII de la loi du 23 mai 2012 portant modification des actes
 législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection
 de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 2)
@@ -1108,5 +1048,12 @@ de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 19
 
 850.1
+
+14) Nouvelle teneur selon le ch. XXXV de la loi du 1 er octobre 2014 portant modification des
+
+actes législatifs liés au changement de statut des magistrats, fonctionnaires, employés
+de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
+15) Nouvelle teneur selon le ch. I de la loi du 1 er octobre 2014, en vigueur depuis le
+1er janvier 2015
 
 20
