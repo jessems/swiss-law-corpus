@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d’application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2014-09-06"
-source: "https://www.lexfind.ch/tolv/172808/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/172809/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Chapitre I Autorités compétentes
 Art. 1 (9) Département de la sécurité et de l’économie (19)
 1 Le département de la sécurité et de l’économie (19) (ci-après : département) est chargé de l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ci-après : la loi), sous
 réserve des attributions conférées à la chancellerie d'Etat.
-2 Le département délègue cette tâche au service cantonal des naturalisations sous réserve des attributions conférées au service de l'état civil (19).
+2 Le département délègue cette tâche au service cantonal des naturalisations sous réserve des attributions conférées au service état civil et légalisations (22).
 Art. 2 (9) Autres autorités
 1 Le service des passeports et de la nationalité est l'autorité compétente pour :
 a) déterminer la nationalité genevoise d'une personne;
@@ -35,8 +35,8 @@ b) tenir le registre des citoyens genevois;
 c) enregistrer les cas d'acquisition et de perte de la nationalité genevoise intervenant par seul effet de la loi;
 d) délivrer les certificats de nationalité portant la preuve de l'acquisition de l'origine genevoise.
 2 La chancellerie d'Etat règle la procédure de la prestation de serment des nouveaux citoyens majeurs.
-Art. 3 (9) Service de l'état civil (19)
-Le service de l'état civil (19) est chargé :
+Art. 3 (9) Service état civil et légalisations(22)
+Le service état civil et légalisations (22) est chargé :
 a) de traiter la requête en réintégration d'un Genevois dans son droit de cité;
 b) de communiquer aux officiers d'état civil communaux les cas d'acquisition et de perte de la nationalité genevoise et du droit de cité communal.
 Art. 4 Chambre administrative de la Cour de justice (15)
@@ -142,8 +142,8 @@ Art. 22 Procédure et autorités compétentes
 1 Le Confédéré présente sa requête en réintégration dans la nationalité genevoise, dans les cas prévus à l’article 26 de la loi, au Conseil d’Etat, accompagnée d’actes officiels
 établissant son état civil.
 2 Le Conseil d’Etat statue par arrêté.
-3 Le Genevois présente sa requête en réintégration dans son droits de cité, dans les cas prévus à l’article 47 de la loi, auprès du service de l’état civil (19), accompagnée d’actes officiels
-établissant son état civil.
+3 Le Genevois présente sa requête en réintégration dans son droits de cité, dans les cas prévus à l’article 47 de la loi, auprès du service état civil et légalisations (22), accompagnée
+d’actes officiels établissant son état civil.
 4 Le candidat réintègre l’ancien droit de cité qu’il possédait en dernier lieu.
 
 Chapitre III Acquisition par décision de l’autorité fédérale
@@ -167,8 +167,8 @@ l’autorité fédérale, avec le préavis cantonal.
 Chapitre IV Perte par décision de l’autorité
 Section 1 Perte par le seul effet de la loi
 Art. 26 Par changement d’état civil
-1 Le Genevois qui a perdu sa nationalité genevoise, par l’acquisition du droit de cité par naturalisation dans un autre canton, doit être informé par écrit, par le service de l’état civil (19), de
-son droit de conserver la nationalité genevoise.
+1 Le Genevois qui a perdu sa nationalité genevoise, par l’acquisition du droit de cité par naturalisation dans un autre canton, doit être informé par écrit, par le service état civil et
+légalisations(22), de son droit de conserver la nationalité genevoise.
 2 Aucun émolument ne peut être perçu.
 
 Section 2 Renonciation à la nationalité genevoise
@@ -176,7 +176,6 @@ Art. 27 Introduction de la requête
 Genevois ayant déjà une nationalité confédérée
 
 Le citoyen genevois qui possède déjà la nationalité d’un autre canton et qui désire être libéré des liens de la nationalité genevoise présente sa requête au Conseil d’Etat accompagnée
-
 d’actes officiels établissant son état civil, de la preuve de son droit de cité d’un canton confédéré, d’un certificat de domicile pour lui et les membres de sa famille et, le cas échéant,
 d’une déclaration de sa femme et de ses enfants mineurs âgés de plus de 16 ans demandant à être compris dans l’acte de libération.
 Art. 28 Genevois ayant en outre une nationalité étrangère acquise ou assurée
@@ -201,7 +200,7 @@ Chapitre V Dispositions communes
 Art. 33 Communication des cas d’acquisition et de perte de la nationalité genevoise par décision de l’autorité
 Le département communique les cas d’acquisition et de perte de la nationalité genevoise par décision de l’autorité :
 a) à la chancellerie d’Etat;
-b) au service de l’état civil (19);
+b) au service état civil et légalisations (22);
 c) à l’office cantonal de la population et des migrations (19);(1)
 d) à l'Office fédéral des migrations; (9)
 e) au service des passeports et de la nationalité. (9)
@@ -225,13 +224,41 @@ A 4 05.01
 
 R d’application de la loi sur la nationalité genevoise
 
+15.07.1992
+
 Date d'adoption
+
+21.07.1992
 
 Entrée en vigueur
 
-15.07.1992
-
-21.07.1992
+1. n.t. : 33/c
+2. n.t. : dénomination du département (1/1,
+1 (note), 1/1b, 3 (note), 3 phr. 1)
+3. n.t. : 13/2
+4. n.t. : 19, annexe
+5. n.t. : 6, 12, 17-18
+6. n.t. : 12; a. : 19-20, Annexe (art. 19)
+7. n.t. : 6, 21/2
+8. n.t. : 5/1 phr. 1, 11/1 phr.1
+9. n. : 33/e;
+n.t. : 1, 2, 3, 5 (note), 5/3, 12/1a, 12/1b, 33/d;
+a. : 7, 8, 9
+10. n.t. : 12
+11. a. : 21/3
+12. a. : 11/1c (d. : 11/1d >> 11/1c)
+13. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
+14. a. : 5/1b, 11/1b
+15. n.t. : rectification selon 7C/1, B 2 05 (4 (note), 4)
+16. n. : 13/6, 13/7;
+n.t. : 11/1, 13/1, 13/2;
+a. : 11/4
+17. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
+18. n. : 11/4; n.t. : 11/2c
+19. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1, 1/2, 3 (note), 3 phr. 1, 22/3, 26/1, 33/b, 33/c)
+20. n.t. : 11
+21. n.t. : 12/2
+22. n.t. : Remplacement de « service de l’état civil » par « service état civil et légalisations » : 1/2, 3, 22/3, 26/1, 33/b
 
 24.02.1993
 22.12.1993
@@ -276,37 +303,13 @@ Entrée en vigueur
 15.05.2014
 23.07.2014
 27.08.2014
+17.12.2014
 
 03.09.2012
 18.05.2013
 15.05.2014
 01.09.2014
 06.09.2014
+01.01.2015
 
 Modifications :
-1. n.t. : 33/c
-2. n.t. : dénomination du département (1/1,
-1 (note), 1/1b, 3 (note), 3 phr. 1)
-3. n.t. : 13/2
-4. n.t. : 19, annexe
-5. n.t. : 6, 12, 17-18
-6. n.t. : 12; a. : 19-20, Annexe (art. 19)
-7. n.t. : 6, 21/2
-8. n.t. : 5/1 phr. 1, 11/1 phr.1
-9. n. : 33/e;
-n.t. : 1, 2, 3, 5 (note), 5/3, 12/1a, 12/1b, 33/d;
-a. : 7, 8, 9
-10. n.t. : 12
-11. a. : 21/3
-12. a. : 11/1c (d. : 11/1d >> 11/1c)
-13. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
-14. a. : 5/1b, 11/1b
-15. n.t. : rectification selon 7C/1, B 2 05 (4 (note), 4)
-16. n. : 13/6, 13/7;
-n.t. : 11/1, 13/1, 13/2;
-a. : 11/4
-17. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
-18. n. : 11/4; n.t. : 11/2c
-19. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1, 1/2, 3 (note), 3 phr. 1, 22/3, 26/1, 33/b, 33/c)
-20. n.t. : 11
-21. n.t. : 12/2
