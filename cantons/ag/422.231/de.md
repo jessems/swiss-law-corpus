@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.231"
 title: "Verordnung über die Berufsfachschule Gesundheit und Soziales Brugg und die Höhere Fachschule Gesundheit und Soziales Aarau"
 lang: "de"
-version: "2012-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.231/versions/1448/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.231/versions/1998/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1331"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung<br>über die Berufsfachschule Gesundheit und Soziales Brugg und die Höhere Fachschule Gesundheit und Soziales Aarau
 
-Vom 07.11.2007 (Stand 01.08.2012)
+(V BFGS und HFGS)
+
+Vom 07.11.2007 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -89,6 +91,10 @@ beschliesst:
 <sup>2</sup> Zusätzlich wird im Rahmen der beruflichen Grundbildungen der Allgemeinbildende Unterricht für Erwachsene angeboten.
 
 <sup>3</sup> Die Schulleitung entscheidet über die Durchführung von berufsorientierter Weiterbildung.
+
+###### § 9a \* Berufsmaturität
+
+<sup>1</sup> Die Berufsfachschule Gesundheit und Soziales Brugg bietet den Berufsmaturitätslehrgang der Ausrichtung Gesundheit und Soziales sowohl lehrbegleitend (BM I) als auch für gelernte Berufsleute (BM II) an.
 
 ## 2.2. … \*
 
@@ -377,6 +383,7 @@ Dr. Grünenfelder
 | 09.05.2012 | 01.08.2012 | § 25 | aufgehoben | 2012/3-16 |
 | 09.05.2012 | 01.08.2012 | § 56 | aufgehoben | 2012/3-16 |
 | 09.05.2012 | 01.08.2012 | § 57 | aufgehoben | 2012/3-16 |
+| 04.06.2014 | 01.01.2015 | § 9a | eingefügt | 2014/4-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -387,6 +394,7 @@ Dr. Grünenfelder
 | § 9 Abs. 1, lit. a) | 09.05.2012 | 01.08.2012 | geändert | 2012/3-16 |
 | § 9 Abs. 1, lit. c) | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
 | § 9 Abs. 1, lit. d) | 09.05.2012 | 01.08.2012 | eingefügt | 2012/3-16 |
+| § 9a | 04.06.2014 | 01.01.2015 | eingefügt | 2014/4-03 |
 | Titel 2.2. | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
 | Titel 2.2.1. | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
 | § 10 | 09.05.2012 | 01.08.2012 | aufgehoben | 2012/3-16 |
