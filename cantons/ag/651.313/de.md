@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.313"
 title: "Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.313/versions/1923/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.313/versions/2044/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1701"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Vergütungs-, Ausgleichs- und Verzugszinsen
 
 (Zinsverordnung)
 
-Vom 06.11.2013 (Stand 01.01.2014)
+Vom 06.11.2013 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -61,18 +61,20 @@ Grünenfelder
 
 # Anhänge
 
-- [Anhang 1: Anhang zur Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/7316)
+- [Anhang 1: Anhang zur Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/10197)
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 06.11.2013 | 01.01.2014 | Erlass | Erstfassung | 2013/7-26 |
+| 05.11.2014 | 01.01.2015 | Anhang 1 | Inhalt geändert | 2014/6-15 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.11.2013 | 01.01.2014 | Erstfassung | 2013/7-26 |
+| Anhang 1 | 05.11.2014 | 01.01.2015 | Inhalt geändert | 2014/6-15 |
 
 [^1]: SAR 651.100
