@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.4"
 title: "Gesetz über die Flurgenossenschaften"
 lang: "de"
-version: "2013-03-12"
-source: "https://www.lexfind.ch/tolv/69380/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/69384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13574"
 format: "pdf"
 ---
@@ -132,18 +132,19 @@ Art. 10
 
 1 Das Vorprojekt und die Kostenschätzung sind während 20 Tagen zur öffentlichen Einsicht bei der Gemeindekanzlei
 derjenigen Gemeinden aufzulegen, in deren Gebiet die beteiligten Grundstücke liegen.
-2 Die Auflage ist im Amtsblatt öffentlich bekannt zu machen mit der Aufforderung, allfällige Einsprachen während der
-Auflagefrist der Gemeindekanzlei schriftlich einzureichen.
-3 Wer nicht rechtzeitig Einsprache erhebt, hat dem Vorprojekt und der Kostenschätzung zugestimmt und kann
-dagegen keine Verwaltungsbeschwerde einreichen.
+2 Die Auflage ist im Amtsblatt öffentlich bekannt zu machen mit der Aufforderung, allfällige Einwendungen während der
+Auflagefrist der Gemeindekanzlei schriftlich einzureichen. 9
+3 Wer nicht rechtzeitig Einwendung erhebt, hat dem Vorprojekt und der Kostenschätzung zugestimmt und kann
 
+dagegen keine Verwaltungsbeschwerde einreichen. 9
 Art. 11
 
 Genehmigung
 
 1 Die Statuten, das Vorprojekt, und die Kostenschätzung unterliegen der Genehmigung des Regierungsrates.
-2 Der Regierungsrat erledigt die öffentlich-rechtlichen Einsprachen im Genehmigungsentscheid; mit den
-privatrechtlichen Einsprachen verweist er die Parteien an das Zivilgericht.
+2 Der Regierungsrat erledigt die öffentlich-rechtlichen Einwendungen im Genehmigungsentscheid; mit den
+
+privatrechtlichen Einwendungen verweist er die Parteien an das Zivilgericht. 9
 3 Der Regierungsrat erteilt die Genehmigung, wenn:
 
 1.
@@ -236,17 +237,17 @@ Bekanntgabe der Einladung und des Ausführungsprojekts erfolgt gemäss Art. 2 Ab
 
 Art. 16
 
-2. Auflage
+2. Auflage 9
 
-1 Das gemäss Art. 15 Abs. 2 genehmigte Ausführungsprojekt ist mit dem Hinweis auf die Einsprachemöglichkeit im
+1 Das gemäss Art. 15 Abs. 2 genehmigte Ausführungsprojekt ist mit dem Hinweis auf die Einwendungsmöglichkeit im
 Amtsblatt öffentlich bekannt zu machen und bei der Direktion zusammen mit den Beilagen und dem Vorprüfungsbericht
 der Schätzungskommission während 20 Tagen zur öffentlichen Einsicht aufzulegen. Die Aussteckung des Projekts
-richtet sich nach den Bestimmungen des Baugesetzes 4 .
-2 Während der Auflagefrist kann bei der Direktion Einsprache erhoben werden. Wer nicht rechtzeitig Einsprache
-erhebt, hat dem Ausführungsprojekt zugestimmt und kann dagegen keine Verwaltungsbeschwerde einreichen. Wurden
-im Beschwerdeverfahren gegen das Vorprojekt zulässige Rügen nicht erhoben oder wurden diese Rügen rechtskräftig
-abgelehnt, so können diese im Einsprache- und Beschwerdeverfahren gegen das Ausführungsprojekt nicht mehr
-vorgetragen werden.
+richtet sich nach den Bestimmungen der Planungs- und Baugesetzesgebung 4 .
+1 Während der Auflagefrist kann bei der Direktion Einwendung erhoben werden. Wer nicht rechtzeitig Einwendung
+erhoben hat, hat dem Ausführungsprojekt zugestimmt und kann dagegen keine Verwaltungsbeschwerde einreichen.
+Wurden im Beschwerdeverfahren gegen das Vorprojekt zulässige Rügen nicht erhoben oder wurden diese Rügen
+rechtskräftig abgelehnt, so können diese im Einwendungs- und Beschwerdeverfahren gegen das Ausführungsprojekt
+nicht mehr vorgetragen werden.
 
 Art. 17
 
@@ -271,9 +272,9 @@ im Falle der Neueinteilung des Grundeigentums die Zustimmung der Schätzungskomm
 Direktion entscheidet im Rahmen der Projektbewilligung über die Neueinteilung.
 3 Kleinere Mängel beim Ausführungsprojekt können durch die Festlegung von Auflagen und Bedingungen behoben
 werden.
-4 Die Direktion erledigt die öffentlich-rechtlichen Einsprachen im Projektbewilligungsentscheid; mit den
-privatrechtlichen Einsprachen verweist sie die Parteien an das Zivilgericht.
+4 Die Direktion erledigt die öffentlich-rechtlichen Einwendungen im Projektbewilligungsentscheid; mit den
 
+privatrechtlichen Vorbringen verweist sie die Parteien an das Zivilgericht. 9
 Art. 18
 
 Schätzungsverfahren
@@ -320,6 +321,7 @@ Art. 20
 Gemeinden und Dritten verbleibenden Kosten einen einmaligen oder jährlichen Beitrag. Dieser wird durch die
 Schätzungskommission festgelegt und steht im Verhältnis zu dem aus dem Werk erwachsenden Vorteil.
 2 Für diese Beiträge kann auf die beteiligten Grundstücke ein gesetzliches Grundpfandrecht im Sinne von Art. 117 EG
+
 ZGB 3 eingetragen werden.
 3 Der Regierungsrat erlässt die erforderlichen Bestimmungen für die Festsetzung der Beiträge in einer Verordnung.
 
@@ -400,14 +402,7 @@ Art. 28
 Änderung des Einführungsgesetzes zum Bundesgesetz über das bäuerliche Bodenrecht
 
 Das Einführungsgesetz vom 23. Oktober 1994 zum Bundesgesetz über das bäuerliche Bodenrecht (EG BGBB) 6 wird
-wie folgt geändert:
-Art. 5a
-
-3. Landwirtschaftliche Grundstücke
-
-Körperschaften, die zum Zwecke von Bodenverbesserungen gegründet worden sind, haben an landwirtschaftlichen
-Grundstücken ein Vorkaufsrecht, sofern das Grundstück in ihrem Beizugsgebiet liegt und der Erwerb dem Zweck der
-Körperschaft dient.
+wie folgt geändert: …
 Art. 29
 
 Aufhebung bisherigen Rechts
@@ -423,13 +418,13 @@ Art. 31
 
 Inkrafttreten
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Dieses Gesetz untersteht dem fakultativen Referendum.
 1 Es tritt gemäss Art. 24 des Wahl- und Abstimmungsgesetzes 8 in Kraft.
 
 Endnoten
 1
 
-A 2013, 5, 521; Datum des Inkrafttretens: 12. März 2013
+A 2013, 5
 
 2
 
@@ -458,3 +453,7 @@ A 1911, 129
 8
 
 NG 132.2
+
+9
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
