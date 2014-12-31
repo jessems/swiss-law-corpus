@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.11"
 title: "Reglement über die Pflegeheime für Betagte"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/23649/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/23652/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5359"
 format: "pdf"
 ---
@@ -24,24 +24,24 @@ beschliesst:
 1. KAPITEL
 Allgemeines
 Art. 1
-
 Planung (Art. 4 PflHG)
-
 Die Pflegeheimplanung hält sich an die Grundsätze
 Gesundheitsgesetzgebung und an deren Ausführungsbestimmungen.
-Art. 2
 
 der
 
+Art. 2
 Beratende Kommission (Art. 8 PflHG)
-
 Die Leiterin oder der Leiter des Sozialvorsorgeamtes präsidiert von Amtes
 wegen die Kommission. Diese umfasst ausser den Vertreterinnen und
 Vertretern der interessierten Kreise auch Mitglieder, die das
 Kantonsarztamt und die Kantonale Sozialversicherungsanstalt vertreten.
 Art. 3
+
 Verpflichtungen der Gemeinden (Art. 10 PflHG)
+
 1 Das Sozialvorsorgeamt führt ein Verzeichnis der Gemeinden, die allein
+
 oder innerhalb eines Gemeindeverbands Pflegeheime führen oder die durch
 eine Vereinbarung mit solchen Heimen verbunden sind.
 2 Gemeinden, die mit keinem Pflegeheim rechtlich verbunden sind, werden
@@ -112,7 +112,7 @@ a) zwischen 15 und 25 % Personal mit einer Ausbildung auf Tertiärstufe;
 b) zwischen 10 und 20 % Personal mit einer Ausbildung auf
 Sekundarstufe II.
 Der Anteil des Personals mit Ausbildung auf Tertiärstufe und desjenigen
-mit Ausbildung auf Sekundarstufe II darf aber nicht mehr als 38 % der
+mit Ausbildung auf Sekundarstufe II darf aber nicht mehr als 40 % der
 gesamten für die Pflege und die Betreuung vorgesehenen Personaldotation
 betragen.
 3 Um die Sicherheit der Heimbewohnerinnen und Heimbewohner
@@ -345,9 +345,9 @@ Beschwerdeführerin oder dem Beschwerdeführer überbunden werden.
 Art. 18a Festsetzung des Betreuungstarifs
 Bei der Festsetzung des Tarifs der Betreuungskosten erfolgt ein teilweiser
 Ausgleich nach Artikel 22 Abs. 2 des Gesetzes. Dabei werden die Tarife für
-die Abhängigkeitsgrade A und B so angehoben, dass der Tarif für den
-Abhängigkeitsgrad D höchstens das Vierfache des Tarifs für den
-Abhängigkeitsgrad A beträgt.
+die Betreuungsgrade A und B so angehoben, dass der Tarif für den
+Betreuungsgrad D höchstens das Vierfache des Tarifs für den
+Betreuungsgrad A beträgt.
 
 7
 
@@ -398,34 +398,29 @@ ohne
 Anspruch
 auf
 Ergänzungsleistungen zu haben.
-2 Jede Person mit Abhängigkeitsgrad C oder D muss dem Gesuch um
-Ergänzungsleistung das Gesuch um eine Hilflosenentschädigung oder den
-Entscheid über deren Gewährung beilegen. Die Direktion erlässt
-Weisungen.
+2 Der Antrag auf Hilflosenentschädigung oder der Entscheid über deren
+Gewährung müssen dem Gesuch um Ergänzungsleistungen beigelegt
+werden.
 3
 Der Einkommensanteil, der den Heimbewohnerinnen und
 Heimbewohnern für ihren persönlichen Bedarf zur Verfügung steht, wird
 im Ausführungsbeschluss zum Gesetz über die Ergänzungsleistungen zur
 AHV/IV festgesetzt.
-
-8
-
-Pflegeheime für Betagte – R
-
 Art. 22
-
-834.2.11
-
 c) Berechnung des Anspruchs (Art. 24 PflHG)
-
 1 Die Beteiligung an den Betreuungskosten kann gewährt werden, wenn die
-
 Mittel
 der
 anspruchsberechtigten
 Person
 einschliesslich
 des
+8
+
+Pflegeheime für Betagte – R
+
+834.2.11
+
 Vermögensanteils, der nach dem Gesetz zu berücksichtigen ist, nicht
 ausreichen, um die Ausgaben zu decken, die nach den für die
 Ergänzungsleistungen geltenden Bestimmungen anerkannt werden. Sie
@@ -445,8 +440,11 @@ Datum, ab dem er wirksam ist.
 2 Die Beteiligung wird vom Gesamtpreis, den das Heim der Bewohnerin
 oder dem Bewohner in Rechnung stellt, abgezogen.
 Art. 24
+
 Rechtsmittel (Art. 24 PflHG)
+
 1 Gegen die Entscheide über die Beteiligung an den Betreuungskosten kann
+
 innert 30 Tagen seit Mitteilung bei der AHV-Kasse Einsprache erhoben
 werden. Die Einsprache muss schriftlich erfolgen, eine kurze Begründung
 und die Begehren der Einsprecherin oder des Einsprechers enthalten. Sie
@@ -455,11 +453,8 @@ der Einsprecher bei einem persönlichen Gespräch unterschreiben muss.
 2 Die Einspracheentscheide können mit Beschwerde beim Kantonsgericht
 angefochten werden.
 Art. 25
-
 Ausrichtung der Beteiligung (Art. 24 PflHG)
-
 1 Die Beteiligung der öffentlichen Hand an den Betreuungskosten wird dem
-
 Heim am Ende jedes Quartals aufgrund einer Schlussabrechung oder als
 Vorschuss auf den mutmasslichen Betrag ausgerichtet.
 2 Die anspruchsberechtigte Person oder das Heim teilt der AHV-Kasse
@@ -469,17 +464,15 @@ Beteiligung haben können.
 Änderungen im Zusammenhang mit dem Pflege- und Betreuungsbedarf
 sowie die Eintritte, die Austritte, die Sterbefälle und die
 Spitaleinweisungen.
+Art. 26
+Modalitäten (Art. 24 PflHG)
+1 Die Beiträge werden vom Sozialvorsorgeamt ausgerichtet.
 9
 
 Pflegeheime für Betagte – R
 
-Art. 26
-
 834.2.11
 
-Modalitäten (Art. 24 PflHG)
-
-1 Die Beiträge werden vom Sozialvorsorgeamt ausgerichtet.
 2
 
 Der Staat vergütet der AHV-Kasse die Verwaltungskosten aus der
@@ -525,6 +518,7 @@ der Tagesstätte und ein Betriebsbudget unterbreiten. Das Heim führt auch
 getrennt Buch über die Ausgaben und den Ertrag der Tagesstätte.
 3 Die beratende Kommission nimmt zuhanden der Direktion Stellung zu
 den Gesuchen, und die Direktion fällt einen begründeten Entscheid.
+
 10
 
 834.2.11
