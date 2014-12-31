@@ -1,121 +1,139 @@
 ---
 jurisdiction: "GE"
 number: "G 1 25.03"
-title: "Règlement fixant le statut des corps de musique d’Elite et de Landwehr"
+title: "Règlement sur le corps de musique officiel de l'Etat de Genève"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/175663/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/175664/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31443"
 format: "pdf"
 ---
 
-Règlement fixant le statut des corps de musique
-d’Elite et de Landwehr
-(RStCMEL)
+Règlement sur le corps de musique officiel de
+l'Etat de Genève
+(RCMO)
 
 G 1 25.03
 
 Tableau historique
-du 11 novembre 1987
-(Entrée en vigueur : 19 novembre 1987)
+du 17 décembre 2014
+(Entrée en vigueur : 1 er janvier 2015)
 
-Le CONSEIL D’ÉTAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi sur le protocole, du 1 er septembre 2011,
 arrête :
-Art. 1 (1) Subordination, but et composition
-1 Les corps de musique d’Elite et de Landwehr, respectivement fanfare et harmonie officielles de l’Etat de Genève (ci-après : corps de musique), sont des corps militaires cantonaux,
-placés sous l’autorité du département de la sécurité et de l’économie(7) (ci-après : département).
-2 Leur but est de développer l’art musical dans le respect des traditions des anciens corps de musique militaire de la République et canton et prendre part aux services officiels
-mentionnés à l’article 2, alinéa 1.
-3 La composition respective et le nombre des registres de chacun des corps sont semblables à ceux qui sont arrêtés dans l’ordonnance du Département militaire fédéral pour les
-fanfares de l’armée suisse.
+
+Chapitre I Dispositions générales
+Art. 1 Désignation, rattachement, but et composition
+1 Le corps de musique de Landwehr est la musique officielle de l’Etat de Genève (ci-après : corps de musique). Il est placé sous l’autorité du département de la sécurité et de
+l’économie (ci-après : département).
+2 Son but est de prendre part aux services officiels mentionnés à l’article 2, alinéa 1, et de participer au rayonnement de la République et canton de Genève en Suisse et à l'étranger
+par des prestations musicales d'excellence et de prestige.
+3 Le corps de musique est constitué d'un orchestre d'harmonie, d'un corps de tambours et d'un comité de direction.
+
+Chapitre II Prestations musicales
 Art. 2 Services officiels
-1 Les corps de musique sont commandés par le département à différents services officiels, tels que :
+1 Le corps de musique est requis par le département à différents services officiels, tels que :
 a) les cérémonies de prestation de serment du Conseil d’Etat, des membres du pouvoir judiciaire, ainsi que des conseillers administratifs, maires et adjoints;
 b) les obsèques d’un magistrat;
 c) les commémorations de la Restauration genevoise et du 1 er juin;
-d) les cérémonies à la mémoire des soldats de Genève morts au service de la Patrie et des promotions civiques;
-e) les fêtes des écoles de la Ville de Genève;
-f) les cérémonies de promotion ainsi que de prise et de remise des emblèmes militaires des écoles et cours se déroulant dans le canton. (1)
-2 L’autorité cantonale peut, outre les services mentionnés à l’alinéa 1, requérir la participation des corps de musique lors de commémorations historiques ponctuelles, de cérémonies à
-caractère militaire ainsi que lors de fêtes et manifestations confédérales.
-3 La participation à un service commandé par l’autorité cantonale donne droit au versement d’une indemnité dont le montant est arrêté par le département. Le paiement de ladite
-indemnité peut être temporairement supprimé en raison de contraintes budgétaires.(2)
-Art. 3 (1) Autres activités
-1 Les corps de musique peuvent organiser des productions et des voyages en Suisse ou à l’étranger.
-2 Les déplacements à l’étranger sont soumis à l’approbation préalable du chef du département, qui en informe le Conseil d’Etat.
-Art. 4 Commandant
-1 Le Conseil d’Etat confie le commandement et l’administration de chacun des corps de musique à un officier de l’armée; il fixe leur grade, indépendamment de celui qu’ils y revêtent.
-2 L’officier commandant revêt initialement le grade de capitaine de musique.
-3 Sous réserve des dispositions de l’article 3, alinéa 2, l’officier commandant est seul habilité à engager valablement le corps. (1)
-Art. 5 Cadre
-1 L’officier commandant a sous ses ordres, pour assurer la direction musicale, ainsi que pour l’assister dans le commandement et l’administration du corps, un cadre composé de :
-a) 1 directeur chef de musique, du grade de lieutenant ou de premier-lieutenant;
-b) 1 officier adjoint, du grade de lieutenant ou de premier-lieutenant;
-c) 1 sergent-major ou un adjudant sous-officier;
-d) 1 sous-chef de musique, du grade de sergent-major ou d’adjudant sous-officier;
-e) 1 fourrier;
-f) 6 sergents au maximum, y compris le ou les chefs tambours et clairons;
-g) 10 caporaux au maximum.
-2 Les membres du cadre sont tenus d’assister à ses séances; leurs tâches sont définies dans le règlement intérieur ou selon un cahier des charges particulier.
-3 Le commandant peut également faire appel à des personnes étrangères au corps pour certaines tâches particulières ne nécessitant pas le port de l’uniforme.
-Art. 6 Promotions
-1 L’officier adjoint est nommé par le Conseil d’Etat, sur proposition du département; il doit être de nationalité suisse; il revêt initialement le grade de lieutenant de musique et peut, sur la
-base d’un certificat de capacité établi par l’officier commandant, être promu au grade de premier-lieutenant après 5 ans de grade.
-2 Les sous-officiers supérieurs et les sous-officiers sont nommés par le commandant, qui s’assure préalablement de l‘admissibilité de la promotion auprès du département; ils doivent
-être de nationalité suisse; leur promotion respective est réglée comme suit :
-a) le sergent-major du corps ainsi que le sous-chef de musique peuvent être promus adjudant sous-officier après 5 ans de grade;
-b) les caporaux peuvent être promus sergents après 5 ans de grade et pour autant que l’effectif fixé à l’article 5 le permette.
-3 Les membres actifs peuvent être promus au grade d’appointé après 5 ans d’activité. Leur nombre ne peut excéder celui des sous-officiers. (1)
-4 Toute promotion est subordonnée au préavis du département.
-Art. 7 Direction musicale
-1 L’instruction et la direction musicales de chacun des corps sont confiées à un directeur, nommé par le Conseil d’Etat, sur proposition du département.
-2 Le directeur, en principe de nationalité suisse, a le titre de chef de musique; il revêt initialement le grade de lieutenant de musique et peut, sur la base d’un certificat de capacité établi
-par l’officier commandant, être promu au grade de premier-lieutenant après 5 ans de grade.
-3 Il reçoit une rétribution mensuelle dont le montant est fixé dans le budget cantonal. Ses droits et devoirs sont précisés dans un cahier des charges établi par le département.
-Art. 8 Sous-direction musicale
-Chaque corps de musique peut désigner un sous-directeur portant le titre de sous-chef de musique et revêtant initialement le grade de sergent-major. Il peut être promu au grade
-d’adjudant sous-officier selon les modalités fixées à l’article 6. Son statut est fixé dans le règlement intérieur des corps de musique.
-Art. 9 Clique et/ou batterie de marche
-Le chef tambours et le chef clairons (pour autant que le corps de musique comporte une clique) revêtent le grade de sergent.
-Art. 10(1) Musiciens
-1 Les musiciens sont recrutés par des engagements volontaires, contractés par écrit, pour une durée d’au moins 2 ans.
-2 Les candidats doivent être âgés de 16 ans révolus et justifier de connaissances musicales suffisantes. Ils sont présentés par le commandant et doivent être agréés par le
-département. L’accord écrit du détenteur de l’autorité parentale est exigé pour ceux de moins de 18 ans révolus.
-Art. 11 Répétitions
-1 Outre les services commandés par l’autorité cantonale, les musiciens sont tenus à toutes les répétitions et manifestations du corps.
-2 Le nombre des répétitions est fixé par le commandant, sur proposition du directeur chef de musique.
-Art. 12 Démissions
-Les démissions, pour être valables, doivent être présentées par écrit au commandant.
-Art. 13(1) Exclusions
-1 Les exclusions des corps de musique, notamment pour inconduite, infractions graves ou répétées à la discipline, comportement privé de nature à compromettre la réputation des
-corps de musique, absences réitérées aux répétitions, incapacité musicale, sont prononcées par le commandant.
-2 La décision d’exclusion peut faire l’objet d’un recours au département, dans un délai de 10 jours à compter du lendemain de celui de sa notification.
-Art. 14 Mutations
+d) les cérémonies à la mémoire des soldats de Genève morts au service de la patrie;
+e) les cérémonies des promotions civiques;
+f) un concert annuel de gala;
+g) un concert annuel de Noël avec les chorales du département de l'instruction publique, de la culture et du sport;
+h) les fêtes des écoles de la Ville de Genève.
+2 Le département peut, outre les services mentionnés à l’alinéa 1, requérir la participation du corps de musique lors de commémorations historiques ponctuelles, lors de fêtes et
+manifestations confédérales et pour des prestations musicales particulières.
+3 Le calendrier des services officiels est fixé d'entente entre le corps de musique et le département.
+Art. 3 Autres activités
+1 Le corps de musique peut organiser des productions et des tournées en Suisse ou à l’étranger.
+2 Les déplacements à l’étranger sont soumis à l’approbation préalable du conseiller d’Etat chargé du département.
 
-1 Les propositions d’admission, de réintégration et de promotion sont soumises au département préalablement à tout avis aux intéressés.
-2 Les propositions d’admission de jeunes gens de moins de 18 ans révolus doivent porter la mention de l’accord obtenu du détenteur de l’autorité parentale, conformément à l’article 10,
-alinéa 2. (1)
-3 Les avis de démission, d’exclusion et de décès sont transmis sans délai au département.
-Art. 15 Subvention de fonctionnement
-1 Les corps de musique sont subventionnés par l’Etat de Genève. Le montant de la subvention est porté dans le budget cantonal.
-2 Les comptes sont vérifiés annuellement par le contrôle financier cantonal.
-Art. 16 Uniformes, équipements, indemnités de fonction
-1 Les membres des corps de musique sont habillés et équipés aux frais de l’Etat.
-2 La remise de l’habillement et de l’équipement par la filiale Genève des arsenaux et places d’armes de la Région Léman (Bière) ne peut intervenir qu’après que le candidat a été agréé
-par le département et soumis à une période probatoire dont la durée est fixée dans le règlement intérieur du corps.(3)
-3 Les membres du cadre reçoivent annuellement une indemnité forfaitaire de fonction, proportionnelle aux responsabilités qu’ils y assument. Le montant des indemnités respectives est
-fixé par le département, sur préavis du commandant. Le paiement de ladite indemnité peut être temporairement supprimé en raison de contraintes budgétaires.(2)
-Art. 17 Locaux
-1 L’Etat met gratuitement à la disposition des corps de musique les locaux nécessaires à leur activité.
+Chapitre III Organisation
+Art. 4 Comité de direction
+1 L'encadrement du corps de musique est assuré par un comité de direction composé de :
+a) 1 directeur administratif;
+b) 1 directeur artistique;
+c) 1 moniteur tambours;
+d) 1 trésorier;
+e) 1 secrétaire;
+f) 1 à 3 autres membres désignés par le directeur administratif.
+2 Le directeur administratif préside le comité de direction.
+3 Le trésorier et le secrétaire sont désignés par le directeur administratif.
+4 Les membres du comité de direction sont tenus d’assister à ses séances; leurs tâches sont définies dans le règlement intérieur ou selon un cahier des charges particulier.
+5 Le comité de direction reçoit, pour les tâches d'organisation des services officiels, une indemnité de fonction dont le montant est proposé à l'approbation du département par le
+directeur administratif.
+Art. 5 Directeur administratif
+1 Le conseiller d’Etat chargé du département confie la conduite et l’administration du corps de musique à un directeur administratif.
+2 La fonction de directeur administratif est confiée à une personne justifiant d'une expérience de conduite et démontrant un intérêt marqué pour l'engagement au profit de la collectivité
+et le rayonnement de la République et canton de Genève.
+3 Le directeur administratif veille au bon fonctionnement du corps de musique et assure le lien avec le département.
+4 Sous réserve de l’article 3, alinéa 2, le directeur administratif est seul habilité à engager valablement le corps de musique.
+Art. 6 Directeur artistique
+1 L’instruction et la direction musicales du corps de musique sont confiées à un directeur artistique, nommé par le conseiller d’Etat chargé du département, après consultation du corps
+de musique.
+2 Le directeur artistique doit être titulaire d'un diplôme professionnel dans le domaine musical ou pouvoir justifier d'une formation équivalente.
+3 Il reçoit une rétribution mensuelle dont le montant est fixé dans le budget cantonal. Ses droits et devoirs sont précisés dans un cahier des charges établi par le département.
+Art. 7 Moniteur tambours
+1 L’instruction et la direction musicales du corps de tambours sont confiées à un moniteur tambours, nommé par le conseiller d’Etat chargé du département, après consultation du corps
+de musique.
+2 Le moniteur tambours est placé sous la responsabilité musicale du directeur artistique.
+3 Il doit être titulaire d'un diplôme de moniteur tambours reconnu.
+4 Il reçoit une rétribution mensuelle dont le montant est fixé dans le budget cantonal. Ses droits et devoirs sont précisés dans un cahier des charges établi par le département.
+Art. 8 Musiciens
+1 Les musiciens sont en majorité amateurs et recrutés par des engagements volontaires.
+2 Les candidats doivent être âgés de 16 ans révolus et justifier de connaissances musicales suffisantes. L’accord écrit du détenteur de l’autorité parentale est exigé pour ceux de moins
+de 18 ans révolus.
+3 En cas de besoin, le corps de musique peut faire appel à des musiciens externes pour renforcer de manière ponctuelle son effectif.
+4 La participation à un service officiel donne droit au versement d'une indemnité dont le montant, dépendant du type de prestation, est proposé à l'approbation du département par le
+directeur administratif.
+
+Chapitre IV Fonctionnement
+Art. 9 Répétitions
+1 Outre les services requis par l’autorité cantonale, les musiciens sont tenus de participer à toutes les répétitions et manifestations du corps de musique.
+2 Le nombre et le programme des répétitions sont fixés par le directeur artistique.
+Art. 10 Uniformes et équipement
+
+1 Les membres du corps de musique sont habillés et équipés aux frais de l’Etat.
+2 L'habillement et l'équipement comprend un uniforme historique et une tenue de gala.
+3 Sauf indication contraire du département, les membres du corps de musique portent l'uniforme historique pour les services officiels mentionnés à l'article 2, à l'exception des concerts
+pour lesquels ils portent la tenue de gala.
+4 Le règlement intérieur fixe les règles d'attribution des grades portés sur les uniformes historiques.
+5 La remise de l’habillement et de l’équipement est assurée par l'office cantonal de la protection de la population et des affaires militaires qui tient un registre nominatif des porteurs
+d'uniformes et des tenues remises en prêt.
+Art. 11 Locaux
+1 L’Etat met gratuitement à la disposition du corps de musique les locaux nécessaires à son activité.
 2 Il pourvoit à leur entretien.
-Art. 18 Dissolution, suspension d’activité
-1 La dissolution des corps de musique ne peut être décidée que par le Conseil d’Etat.
-2 Le chef du département, après en avoir référé au Conseil d’Etat, peut, en tout temps, suspendre momentanément leur activité.
-3 Demeurent réservés les droits et obligations du directeur en rapport avec son cahier des charges.
-Art. 19(1) Règlement intérieur
-Un règlement intérieur, édicté par le département, fixe les détails de l’organisation et de l’administration des corps de musique.
-Art. 20 Clause abrogatoire
-Le règlement organique des corps de musique d’Elite et de Landwehr, du 27 juillet 1966, est abrogé.
+Art. 12 Démissions
+Les démissions doivent être présentées par écrit au directeur administratif.
+Art. 13 Exclusions
+1 Les exclusions, notamment pour inconduite, infractions graves ou répétées à la discipline, comportement privé de nature à compromettre la réputation du corps de musique,
+absences réitérées aux répétitions, compétences musicales insuffisantes, sont prononcées par le directeur administratif.
+2 La décision d’exclusion peut faire l’objet d’un recours au département, dans un délai de 10 jours à compter du lendemain de sa notification.
+Art. 14 Règlement interne
+Un règlement interne, édicté par le directeur administratif et validé par le département, fixe les détails de l’organisation et de l’administration du corps de musique.
+Art. 15 Dissolution, suspension d'activité
+1 La dissolution du corps de musique ne peut être décidée que par le Conseil d’Etat.
+2 Le conseiller d’Etat chargé du département, après en avoir référé au Conseil d’Etat, peut en tout temps suspendre momentanément l’activité du corps de musique.
+3 Demeurent réservés les droits et obligations du directeur artistique et du moniteur tambours en rapport avec leur cahier des charges.
+
+Chapitre V Dispositions financières
+Art. 16 Subvention de fonctionnement
+1 Le corps de musique est subventionné par l’Etat de Genève. Le montant de la subvention est porté dans le budget cantonal.
+2 La subvention couvre les frais découlant de l'organisation des services officiels.
+3 Les comptes sont vérifiés annuellement par un réviseur agréé au sens de la loi fédérale sur l'agrément et la surveillance des réviseurs, du 16 décembre 2005.
+4 Le rapport du réviseur est transmis au département par le directeur administratif.
+Art. 17 Autre financement
+1 Les activités et prestations visées par l'article 3 ne sont, en principe, pas couvertes par la subvention de l'Etat de Genève.
+2 Le corps de musique dispose de fonds propres pour le financement de ces autres activités et prestations.
+3 Le département peut octroyer un financement particulier pour ces autres activités et prestations, si elles participent au rayonnement de la République et canton de Genève. Il est alors
+intégré à la subvention prévue par l'article 16, alinéa 1.
+
+Chapitre VI Dispositions finales et transitoires
+Art. 18 Clause abrogatoire
+Le règlement fixant le statut des corps de musique d'Elite et de Landwehr, du 11 novembre 1987, est abrogé.
+Art. 19 Entrée en vigueur
+Le présent règlement entre en vigueur le 1 er janvier 2015.
 
 RSG
 
@@ -123,40 +141,12 @@ Intitulé
 
 G 1 25.03
 
-R fixant le statut des corps de musique d’Elite et de Landwehr
+R sur le corps de musique officiel de l’Etat de Genève
+
+Modification : néant
 
 Date d'adoption
+17.12.2014
 
 Entrée en vigueur
-
-11.11.1987
-
-19.11.1987
-
-11.03.1991
-
-01.03.1991
-
-02.09.1992
-06.12.2004
-28.02.2006
-18.05.2010
-03.09.2012
-15.05.2014
-
-01.12.1992
-01.01.2005
-28.02.2006
-18.05.2010
-03.09.2012
-15.05.2014
-
-Modifications :
-1. n. : 4/3, ( d. : 16/2 >> 16/3) 16/2
-n.t. : 1, 2/1, 3, 6/3, 10, 13, 14/2, 19
-2. n. : 2/3 phr. 2, 16/3 phr. 3
-3. n.t. : 16/2
-4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-6. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-7. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+01.01.2015
