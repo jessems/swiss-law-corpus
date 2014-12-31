@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "835.120"
 title: "Verordnung zum Gesetz über die Vergütung nicht versicherbarer Elementarschäden"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/52306/rm"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/52309/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9848"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha davart l'indemnisaziun da donns
 elementars betg assicurabels (OIDE)
-dals 26-10-2010 (versiun dals 01-01-2011)
+dals 26-10-2010 (versiun dals 01-01-2015)
 
 sa basond sin l'art. 45 da la constituziun chantunala1)
 relaschada da la regenza ils 26 d'october 2010
@@ -33,16 +33,16 @@ Cumissiun administrativa
 La cumissiun administrativa da l'assicuranza d'edifizis dal Grischun exequescha la
 funcziun da la cumissiun administrativa da la cassa.
 Art. 3
+Direcziun *
+1
+La direcziun da l'assicuranza d'edifizis dal Grischun operescha sco direcziun da la
+cassa per donns elementars. Ella represchenta quella vers anora ed exequescha las
+decisiuns da la cumissiun administrativa. *
+Art. 3a *
 Secretariat
 1
-Sco secretariat vegn designada la direcziun da l'assicuranza d'edifizis dal Grischun.
-Ella maina las fatschentas da la cassa e dal fond per agid d'urgenza, represchenta
-quels vers anor ed exequescha las decisiuns dals organs surordinads.
-Art. 4
-Posts da stimaziun
-1
-Sco posts da stimaziun funcziunan ils uffizis cirquitals. Quels èn autorisads da
-consultar l'uffizi da stimaziun.
+La responsabladad per manar las fatschentas da la cassa e dal fond per agid
+d'urgenza ha il secretariat che vegn designà da la direcziun.
 
 1)
 
@@ -53,19 +53,23 @@ DG 110.100
 1
 
 835.120
+Art. 4
+Post da stimaziun *
+1
+Il post da stimaziun cumpetent è il secretariat. *
 2
-
-En cas spezials pon autras expertas ed auters experts vegnir consultads cun il
-consentiment dal secretariat.
+L'uffizi da stimaziun sustegna l'assicuranza d'edifizis en cas da donns mesauns e
+gronds. El prenda encunter annunzias da donns elementars betg assicurabels da
+l'assicuranza d'edifizis, eruescha quels ed elavura ils cas da donns. L'indemnisaziun
+vegn calculada tenor las tariffas da cumpensaziun per servetschs da l'administraziun
+chantunala a terzas persunas. *
 3
-Sch'il post da stimaziun negligescha sia incumbensa, è il secretariat autorisà da
-procurar per la stimaziun tras autras expertas u tras auters experts.
+…*
 Art. 5
 Indemnisaziun
 1
-La cumissiun administrativa fixescha l'indemnisaziun per il secretariat e per ils
-uffizis cirquitals. Il secretariat è responsabel per fixar l'indemnisaziun dals ulteriurs
-posts ch'èn vegnids consultads per la stimaziun.
+La direcziun è responsabla per fixar l'indemnisaziun dals ulteriurs posts ch'èn
+vegnids consultads per la stimaziun. *
 
 3. Indemnisaziuns
 Art. 6
@@ -82,27 +86,23 @@ Donns da main che 300 francs na vegnan betg indemnisads.
 Art. 8
 Annunzia dal donn
 1
-Las annunzias da donns ston vegnir drizzadas a l'uffizi cirquital cumpetent.
+Las annunzias da donns ston vegnir drizzadas al secretariat. *
 2
-Las annunzias da donns che vegnan inoltradas a las instanzas communalas u al
-secretariat ston vegnir tramessas immediatamain a l'uffizi cirquital cumpetent.
+Las annunzias da donns che vegnan inoltradas a las instanzas communalas u ad
+auters posts ston vegnir tramessas immediatamain al secretariat. *
 Art. 9
 Stimaziun dal donn
 1
-Sch'igl è avant maun in donn che po vegnir indemnisà tenor la lescha, ston ils
-uffizis cirquitals eruir quel immediatamain. Els ston orientar senza retard il
-secretariat davart grevs cas da donn e communitgar ad el la data da la stimaziun dal
-donn.
+Sch'igl è avant maun in donn che po vegnir indemnisà tenor la lescha, sto il
+secretariat eruir quel immediatamain. *
 2
 La persuna donnegiada sto vegnir envidada a la stimaziun. Ella è autorisada da sa
 laschar substituir e d'envidar sin agens custs expertas ed experts.
-Art. 10
-Consegna dal protocol da stimaziun
-1
-Ils uffizis cirquitals ston trametter immediatamain ils protocols da stimaziun al
-secretariat.
+Art. 10 *
 
 2
+
+…
 
 835.120
 Art. 11
@@ -113,6 +113,8 @@ lescha.
 2
 El fixescha l'indemnisaziun sin fundament dal protocol da stimaziun
 respectivamain suenter la preschentaziun dal rendaquint.
+3
+Custs che augmentan la valur na vegnan betg renconuschids sco donn imputabel. *
 Art. 12
 Pajaments parzials ed anticipads
 1
@@ -139,6 +141,9 @@ b)
 surbajegiads, minimalmain dentant 5.– francs per proprietaria u per proprietari
 da bains immobigliars e per vischnanca da staziunament.
 
+3
+
+835.120
 6. Disposiziuns finalas
 Art. 14
 Entrada en vigur
@@ -150,47 +155,175 @@ davart l'indemnisaziun da donns elementars betg assicurabels dals 15 da zercladu
 1)
 2)
 
+4
+
 1. da schaner 2011
 DG 835.100
-
-3
 
 835.120
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 26-10-2010
-
-4
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
 
 Entrada en vigur
 01-01-2011
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
 
 Element
 relasch
+Art. 3
+Art. 3 al. 1
+Art. 3a
+Art. 4
+Art. 4 al. 1
+Art. 4 al. 2
+Art. 4 al. 3
+Art. 5 al. 1
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 9 al. 1
+Art. 10
+Art. 11 al. 3
 
 Modificaziun
 emprima versiun
+midada dal titel
+midada
+integraziun
+midada dal titel
+midada
+midada
+aboliziun
+midada
+midada
+midada
+midada
+aboliziun
+integraziun
 
 Publicaziun en la CUL
--
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+
+5
 
 835.120
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 3
+Art. 3 al. 1
+Art. 3a
+Art. 4
+Art. 4 al. 1
+Art. 4 al. 2
+Art. 4 al. 3
+Art. 5 al. 1
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 9 al. 1
+Art. 10
+Art. 11 al. 3
+
+6
 
 Conclus
 26-10-2010
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
 
 Entrada en vigur
 01-01-2011
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
 
 Modificaziun
 emprima versiun
+midada dal titel
+midada
+integraziun
+midada dal titel
+midada
+midada
+aboliziun
+midada
+midada
+midada
+midada
+aboliziun
+integraziun
 
 Publicaziun en la CUL
--
-
-5
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
