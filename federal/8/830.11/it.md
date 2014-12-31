@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/569"
 title: "Ordinanza dell' 11 settembre 2002 sulla parte generale del diritto delle assicurazioni sociali (OPGA)"
 short: "OPGA"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20080101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ del diritto delle assicurazioni sociali
 830.11
 
 (OPGA)
-dell’11 settembre 2002 (Stato 1° gennaio 2008)
+dell’11 settembre 2002 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale del
@@ -45,16 +45,6 @@ b.
 
 rendere conto all’assicuratore, su sua richiesta, dell’utilizzazione delle prestazioni pecuniarie.
 
-RU 2002 3703
-1
-RS 830.1
-
-1
-
-830.11
-
-Assicurazione sociale
-
 Sezione 2: Restituzione di prestazioni indebitamente riscosse
 (art. 25 LPGA)
 
@@ -67,6 +57,16 @@ Persone tenute alla restituzione
 a.
 
 il beneficiario della prestazione indebitamente concessa o i suoi eredi;
+
+RU 2002 3703
+1
+RS 830.1
+
+1
+
+830.11
+
+Assicurazione sociale
 
 b.
 
@@ -117,19 +117,25 @@ necessari giustificativi, deve essere inoltrata entro 30 giorni dal momento in c
 decisione è passata in giudicato.
 5 Sul condono è pronunciata una decisione.
 
-2
-
-O Parte generale del diritto delle assicurazioni
-
 Art. 52
-
-830.11
 
 Gravi difficoltà
 
 1 La grave difficoltà ai sensi dell’articolo 25 capoverso 1 LPGA è data quando le
 
 spese riconosciute a norma della legge federale del 6 ottobre 20063 sulle prestazioni
+2
+
+2
+
+Nuovo testo giusta il n. I 15 dell’O del 7 nov. 2007 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+
+Parte generale del diritto delle assicurazioni. O
+
+830.11
+
 complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC) e le
 spese supplementari di cui al capoverso 4 superano i redditi determinanti secondo la
 LPC.
@@ -161,11 +167,6 @@ solo il reddito effettivo ottenuto dall’attività lucrativa. Non è tenuto con
 un’eventuale limitazione cantonale delle spese per il soggiorno in un istituto.
 4 Sono computati come spese supplementari:
 
-2
-
-3
-4
-
 a.
 
 per le persone sole, 8000 franchi;
@@ -178,18 +179,6 @@ c.
 
 per gli orfani che hanno diritto a una rendita e i figli che danno diritto a una
 rendita per figli dell’AVS o dell’AI, 4000 franchi per figlio.
-
-Nuovo testo giusta il n. I 15 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-RS 831.30
-RS 831.309.1
-
-3
-
-830.11
-
-Assicurazione sociale
 
 Sezione 3: Interesse di mora sulle prestazioni
 (art. 26 cpv. 2 LPGA)
@@ -204,18 +193,33 @@ Tasso d’interesse e calcolo
 sino alla fine del mese precedente. Il suo decorso inizia il primo giorno del mese in
 cui ne è insorto il diritto e cessa alla fine del mese in cui è stato emesso l’ordine di
 pagamento.
+
+3
+4
+5
+
+RS 831.30
+RS 831.309.1
+Abrogato dal n. II 1 dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+
+3
+
+830.11
+
+Assicurazione sociale
+
 3 Se la prestazione è soggetta soltanto in parte all’interesse di mora, conformemente
 
 all’articolo 6, al momento del pagamento degli arretrati l’interesse di mora va calcolato sull’intera prestazione e versato in proporzione della quota di prestazione sulla
 quale l’interesse è dovuto rispetto alla prestazione complessiva.
 
 Capitolo 2: Disposizioni generali di procedura
-Sezione 1: Consultazione degli atti
+Sezione 1: Consultazione degli atti e notifica delle sentenze6
 (art. 47 LPGA)
 
 Art. 8
 
-Forma
+Forma della consultazione degli atti7
 
 1 L’assicuratore può subordinare a una domanda scritta la concessione della consul-
 
@@ -224,14 +228,8 @@ tazione degli atti.
 
 organi esecutivi. Su domanda del richiedente, l’assicuratore può trasmettergli una
 copia degli atti. Sono salvi l’articolo 47 capoverso 2 LPGA e l’articolo 8 capoverso
-5 della legge federale del 19 giugno 19926 sulla protezione dei dati.
+5 della legge federale del 19 giugno 19928 sulla protezione dei dati.
 3 L’assicuratore deve trasmettere per consultazione gli atti o copia di essi:
-
-5
-6
-7
-
-4
 
 a.
 
@@ -240,26 +238,51 @@ alle autorità;
 b.
 
 agli altri assicuratori e alle persone abilitate a esercitare la rappresentanza in
-giudizio a norma dell’articolo 2 della legge del 23 giugno 20007 sugli avvocati.
-
-Abrogato dal n. II 1 dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-RS 235.1
-RS 935.61
-
-O Parte generale del diritto delle assicurazioni
+giudizio a norma dell’articolo 2 della legge del 23 giugno 20009 sugli avvocati.
 
 Art. 9
-
-830.11
 
 Costi
 
 1 Di massima la consultazione degli atti è gratuita.
-2 Un emolumento calcolato a norma dell’ordinanza del 10 settembre 19698 sulle
+2 Un emolumento calcolato a norma dell’ordinanza del 10 settembre 196910 sulle
 
 tasse e spese nella procedura amministrativa può essere percepito se la consultazione
 causa un lavoro particolarmente oneroso. È salvo l’articolo 2 dell’ordinanza del
-14 giugno 19939 sulla protezione dei dati.
+14 giugno 199311 sulla protezione dei dati.
+Art. 9a12
+
+Notifica delle sentenze
+
+Gli organi d’esecuzione notificano ai periti di cui all’articolo 44 LPGA che hanno
+eseguito una perizia medica una copia delle sentenze dei tribunali cantonali delle
+
+6
+7
+8
+9
+10
+11
+12
+
+4
+
+Nuovo testo giusta il n. II dell’O del 19 set. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3177).
+Nuovo testo giusta il n. II dell’O del 19 set. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3177).
+RS 235.1
+RS 935.61
+RS 172.041.0
+RS 235.11
+Introdotto dal n. II dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+
+Parte generale del diritto delle assicurazioni. O
+
+830.11
+
+assicurazioni, del Tribunale amministrativo federale e del Tribunale federale in cui
+la loro perizia è stata utilizzata come mezzo di prova.
 
 Sezione 2: Procedura di opposizione
 (art. 52 LPGA)
@@ -273,14 +296,14 @@ Principio
 
 a.
 
-impugnabili per opposizione ai sensi dell’articolo 52 LPGA in merito a prestazioni ai sensi della legge federale del 25 giugno 198210 sull’assicurazione
+impugnabili per opposizione ai sensi dell’articolo 52 LPGA in merito a prestazioni ai sensi della legge federale del 25 giugno 198213 sull’assicurazione
 obbligatoria contro la disoccupazione e l’indennità per insolvenza o alla
 restituzione delle stesse;
 
 b.
 
 emanate da un organo d’esecuzione della sicurezza sul lavoro ai sensi degli
-articoli 47–51 dell’ordinanza del 19 dicembre 198311 sulla prevenzione degli
+articoli 47–51 dell’ordinanza del 19 dicembre 198314 sulla prevenzione degli
 infortuni e delle malattie professionali.
 
 3 In tutti gli altri casi l’opposizione può essere fatta per scritto o oralmente durante
@@ -299,11 +322,6 @@ Effetto sospensivo
 
 1 L’opposizione ha effetto sospensivo, salvo i casi in cui:
 
-8
-9
-10
-11
-
 a.
 
 il ricorso contro una decisione su opposizione non ha effetto sospensivo in
@@ -313,17 +331,7 @@ b.
 
 l’assicuratore ha tolto l’effetto sospensivo nella sua decisione;
 
-RS 172.041.0
-RS 235.11
-RS 837.0
-RS 832.30
-
-5
-
-830.11
 c.
-
-Assicurazione sociale
 
 la decisione ha una conseguenza giuridica il cui effetto non può essere
 sospeso.
@@ -332,7 +340,19 @@ sospeso.
 
 oppure ristabilirlo se l’aveva tolto con la decisione. Tale domanda dev’essere trattata
 immediatamente.
+
+13
+14
+
+RS 837.0
+RS 832.30
+
+5
+
+830.11
 Art. 12
+
+Assicurazione sociale
 
 Decisione su opposizione
 
@@ -343,9 +363,9 @@ decisione a favore o a sfavore dell’opponente.
 
 mo la possibilità di ritirare l’opposizione.
 
-Sezione 3:12 Spese concernenti il gratuito patrocinio
+Sezione 3:15 Spese concernenti il gratuito patrocinio
 Art. 12a
-Gli articoli 8–13 del regolamento dell’11 dicembre 200613 sulle tasse e sulle spese
+Gli articoli 8–13 del regolamento dell’11 dicembre 200616 sulle tasse e sulle spese
 ripetibili nelle cause dinanzi al Tribunale amministrativo federale sono applicabili
 per analogia alle spese d’avvocato di una parte che beneficia del gratuito patrocinio.
 
@@ -370,21 +390,7 @@ AI. L’Ufficio federale può conferire questo compito alle casse cantonali di c
 2 Se l’Istituto nazionale svizzero di assicurazione contro gli infortuni o l’assicura-
 
 zione militare esercitano il regresso, essi fanno valere anche il diritto di regresso
-dell’assicurazione per la vecchiaia e per i superstiti e dell’assicurazione contro l’in-
-
-12
-13
-
-6
-
-Introdotta dal n. II dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007 (RU 2007 1075).
-RS 173.320.2
-
-O Parte generale del diritto delle assicurazioni
-
-830.11
-
-validità. A tale scopo l’Ufficio federale stipula con i due assicuratori sociali le
+dell’assicurazione per la vecchiaia e per i superstiti e dell’assicurazione contro l’invalidità. A tale scopo l’Ufficio federale stipula con i due assicuratori sociali le
 necessarie convenzioni.
 Art. 15
 
@@ -392,8 +398,21 @@ Esercizio del regresso per l’assicurazione contro la disoccupazione
 
 Per l’assicurazione contro la disoccupazione il regresso è esercitato dall’organo
 esecutivo dell’assicurazione contro la disoccupazione competente in virtù della
-legge federale del 25 giugno 198214 sull’assicurazione contro la disoccupazione. Può
-esercitarlo anche la Segreteria di Stato dell’economia15.
+
+15
+16
+
+6
+
+Introdotta dal n. II dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007 (RU 2007 1075).
+[RU 2006 5305. RU 2008 2209 art. 22]. Vedi ora: l’O del 21 feb. 2008 (RS 173.320.2).
+
+Parte generale del diritto delle assicurazioni. O
+
+830.11
+
+legge federale del 25 giugno 198217 sull’assicurazione contro la disoccupazione. Può
+esercitarlo anche la Segreteria di Stato dell’economia18.
 Art. 16
 
 Rapporto tra le assicurazioni sociali
@@ -432,10 +451,6 @@ amministrativa
 (art. 32 LPGA)
 
 L’assistenza giudiziaria e amministrativa è rimborsata:
-
-14
-15
-
 a.
 
 quando i dati, su richiesta dell’assicuratore, devono essere comunicati in una
@@ -445,20 +460,24 @@ b.
 
 la legislazione di un ramo delle assicurazioni sociali lo prevede esplicitamente.
 
-RS 837.0
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Di detta modifica è stato tenuto conto in tutto il presente testo.
-
-7
-
-830.11
 Art. 19
-
-Assicurazione sociale
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
+17
+18
+
+RS 837.0
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+Di detta mod. è tenuto conto in tutto il presente testo.
+
+7
+
+830.11
+
 8
+
+Assicurazione sociale
