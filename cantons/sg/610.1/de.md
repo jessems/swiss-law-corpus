@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "610.1"
 title: "Landwirtschaftsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/77986/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/77989/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15659"
 format: "pdf"
 ---
@@ -14,15 +14,13 @@ Gesetzessammlung des Kantons St.Gallen
 610.1
 
 Landwirtschaftsgesetz
-vom 21. Juni 2002 (Stand 21. November 2006)
+vom 21. Juni 2002 (Stand 1. Januar 2015)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 26. Juni 20011 Kenntnis genommen und
 erlässt
 im Hinblick auf Art. 20 der Kantonsverfassung vom 27. November 20002 und in
-Ausführung der eidgenössischen Landwirtschaftsgesetzgebung
-3
-
+Ausführung der eidgenössischen Landwirtschaftsgesetzgebung 3
 als Gesetz:4
 
 I. Allgemeine Bestimmungen
@@ -57,6 +55,48 @@ nGS 37–91
 
 610.1
 
+Ibis. Direktzahlungen*
+Art. 1a*
+
+(1bis.)
+
+Grundsatz
+
+Der Kanton richtet Direktzahlungen nach dem Bundesgesetz über die Landwirtschaft vom 29. April 19985 aus.
+1
+
+Art. 1b*
+
+Kantonale Beiträge
+
+Der Kanton leistet im Rahmen der vom Kantonsrat bewilligten Kredite:
+a) Vernetzungsbeiträge;
+b) Landschaftsqualitätsbeiträge.
+1
+
+Die materiellen Voraussetzungen richten sich:
+a) nach dem Bundesgesetz über die Landwirtschaft vom 29. April 19986;
+b) für Landschaftsqualitätsbeiträge zusätzlich nach dem Umsetzungskonzept.
+2
+
+3
+
+Der Kanton trägt die nach Abzug der Bundesbeiträge verbleibenden Beiträge.
+
+Art. 1c*
+
+Umsetzungskonzept für Landschaftsqualitätsbeiträge
+
+Die Regierung erlässt für die Ausrichtung von Landschaftsqualitätsbeiträgen ein
+Umsetzungskonzept.
+1
+
+Das Umsetzungskonzept enthält insbesondere:
+a) Anforderungen an den Aufbau und Betrieb von Landschaftsqualitätsprojekten;
+b) die Ausgestaltung des Beitragssystems;
+c) Vorgaben für den Projektablauf.
+2
+
 II. Produktion und Absatz
 
 (2.)
@@ -69,7 +109,7 @@ Art. 2
 
 Innovative Produkte und Dienstleistungen
 
-Der Staat fördert die Entwicklung neuer landwirtschaftlicher Produkte, Produktionsverfahren, Zusammenarbeitsformen und Dienstleistungen.
+Der Kanton fördert die Entwicklung neuer landwirtschaftlicher Produkte, Produktionsverfahren, Zusammenarbeitsformen und Dienstleistungen.*
 1
 
 Er kann Beiträge ausrichten:
@@ -77,14 +117,23 @@ a) an Versuche und Entwicklungskosten;
 b) als Förderpreise.
 2
 
+5
+6
+
+2
+
+SR 910.1.
+SR 910.1.
+
+610.1
 Art. 3
 
 Kennzeichnung und Absatzförderung
 
-Der Staat fördert:
-a) die Erarbeitung von Grundlagen für die Registrierung von Ursprungsbezeichnungen und geografischen Angaben;5
+Der Kanton fördert:*
+a) die Erarbeitung von Grundlagen für die Registrierung von Ursprungsbezeichnungen und geografischen Angaben;7
 b) Massnahmen zur Qualitätssicherung;
-c) regionale Massnahmen der Produzentinnen und der Produzenten zur Absatzförderung.6
+c) regionale Massnahmen der Produzentinnen und der Produzenten zur Absatzförderung.8
 1
 
 Er kann Beiträge an gemeinschaftliche Massnahmen ausrichten. Diese werden in
@@ -95,8 +144,7 @@ Art. 4
 
 Marktentlastung
 
-Der Staat kann sich an befristeten Massnahmen des Bundes zur Marktentlastung
-beteiligen.7
+Der Kanton kann sich an befristeten Massnahmen des Bundes zur Marktentlastung beteiligen.9*
 1
 
 2. Viehwirtschaft
@@ -106,34 +154,17 @@ Art. 5
 
 Förderungsmassnahmen
 
-Der Staat fördert:
+Der Kanton fördert:*
 a) die Zucht von Nutztieren;
 b) Viehschauen und regionale Viehmärkte;
 c) die Zusammenarbeit zwischen Alpwirtschaft, Berg- und Tallandwirtschaft.
 1
 
 Er kann Beiträge leisten:
-1. an die vom Bund anerkannten Zuchtorganisationen nach dem Bundesrecht; 8
+1. an die vom Bund anerkannten Zuchtorganisationen nach dem Bundesrecht; 10
+2. an Viehschauen und regionale Viehmärkte;
+3. an arbeitsteilige Produktionsformen zwischen Berg und Tal.
 2
-
-5
-6
-7
-8
-
-2
-
-Art. 16 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Art. 12 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Art. 13 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Art. 142 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-
-610.1
-2.
-3.
-
-an Viehschauen und regionale Viehmärkte;
-an arbeitsteilige Produktionsformen zwischen Berg und Tal.
 
 3. Pflanzenbau und Pflanzenschutz
 Art. 6
@@ -142,15 +173,28 @@ Art. 6
 
 Grundsatz
 
-Der Staat fördert den umweltschonenden Pflanzenbau sowie die Bekämpfung von
-Schädlingen und ansteckenden Krankheiten.
+Der Kanton fördert den umweltschonenden Pflanzenbau sowie die Bekämpfung
+von Schädlingen und ansteckenden Krankheiten.*
 1
 
+7
+8
+9
+10
+
+Art. 16 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+Art. 12 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+Art. 13 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+Art. 142 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+
+3
+
+610.1
 Art. 7
 
 Beiträge
 
-Der Staat kann Beiträge an umweltschonende Pflanzenschutzmassnahmen ausrichten.
+Der Kanton kann Beiträge an umweltschonende Pflanzenschutzmassnahmen ausrichten.*
 1
 
 Bei ausserordentlichen Ereignissen kann er Beiträge zur Abfindung von Schäden
@@ -166,12 +210,12 @@ Art. 8
 
 Qualitätsförderung
 
-Der Staat fördert qualitativ hoch stehende Weinbauprodukte.
+Der Kanton fördert qualitativ hoch stehende Weinbauprodukte.*
 
 Die Regierung regelt durch Verordnung insbesondere:
-a) die Verwendung der Bezeichnung;9
-b) den Mindestzuckergehalt;10
-c) den Höchstertrag je Flächeneinheit. 11
+a) die Verwendung der Bezeichnung;11
+b) den Mindestzuckergehalt;12
+c) den Höchstertrag je Flächeneinheit. 13
 2
 
 III. Beratung
@@ -181,8 +225,8 @@ Art. 9
 
 Angebot
 
-Der Staat bietet Beratung zur Förderung einer leistungsfähigen und nachhaltig
-produzierenden Landwirtschaft an.12
+Der Kanton bietet Beratung zur Förderung einer leistungsfähigen und nachhaltig
+produzierenden Landwirtschaft an.14*
 1
 
 Art. 10
@@ -190,67 +234,67 @@ Art. 10
 
 Beratungsstelle
 
-Der Staat führt eine landwirtschaftliche Beratungsstelle.
+Der Kanton führt eine landwirtschaftliche Beratungsstelle.*
 
-9
-10
-11
-12
-
-Art. 63 Abs. 2 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Art. 64 Abs. 3 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Art. 64 Abs. 3 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Vgl. Art. 136 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-
-3
-
-610.1
 Er kann regionale oder nationale landwirtschaftliche Beratungsdienste und Beratungszentralen unterstützen oder sich daran beteiligen.
 2
 
 IV. Strukturverbesserungen und soziale Begleitmassnahmen
 1. Strukturverbesserungen
 Art. 11
-1
 
-(4.1.)
+11
+12
+13
+14
+
+4
 
 Grundsatz
 
-Der Staat fördert Strukturverbesserungen.
+Art. 63 Abs. 2 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+Art. 64 Abs. 3 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+Art. 64 Abs. 3 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+Vgl. Art. 136 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+
+(4.)
+(4.1.)
+
+610.1
+1
+
+Der Kanton fördert Strukturverbesserungen.*
 
 Art. 12
 1
 
-(4.)
-
 Beiträge
 a) ordentliche
 
-Der Staat leistet Beiträge an Strukturverbesserungen nach dem Bundesrecht. 13
+Der Kanton leistet Beiträge an Strukturverbesserungen nach dem Bundesrecht. 15*
 
 Art. 13
 
 b) ausserordentliche
 1. Überbrückungsmassnahmen
 
-Zur Linderung sozialer Härten kann der Staat Beiträge an Tier- und Gewässerschutzmassnahmen leisten, auch wenn der Betrieb nur mittelfristig eine Existenz
-bietet.
+Zur Linderung sozialer Härten kann der Kanton Beiträge an Tier- und Gewässerschutzmassnahmen leisten, auch wenn der Betrieb nur mittelfristig eine Existenz
+bietet.*
 1
 
 Er knüpft die Beiträge an Auflagen und Bedingungen, die spätere Betriebsarrondierungen fördern.
 2
 
-Der Beitrag erreicht höchstens 75 Prozent des Betrages, den Staat und Bund als
-ordentlichen Beitrag ausrichten würden.
+Der Beitrag erreicht höchstens 75 Prozent des Betrages, den Kanton und Bund als
+ordentlichen Beitrag ausrichten würden.*
 3
 
 Art. 14
 
 2. Natur- und Landschaftsschutz
 
-Der Staat kann Massnahmen des Natur- und Landschaftsschutzes im Rahmen
-von Strukturverbesserungen mit Beiträgen unterstützen.
+Der Kanton kann Massnahmen des Natur- und Landschaftsschutzes im Rahmen
+von Strukturverbesserungen mit Beiträgen unterstützen.*
 1
 
 2
@@ -262,21 +306,11 @@ Art. 15
 3. Sicherung der Strukturverbesserungen
 
 Die Sicherung der ausserordentlichen Strukturverbesserungen erfolgt nach dem
-Bundesrecht.14
+Bundesrecht.16
 1
 
-13
-14
-
-4
-
-Art. 93 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Art. 91, 102 ff. und 171 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1;
-Art. 35 ff. der eidgV über die Strukturverbesserungen in der Landwirtschaft vom 7. Dezember 1998, SR 913.1.
-
-610.1
 Die Auflagen nach Art. 13 Abs. 2 dieses Gesetzes werden als öffentlich-rechtliche
-Eigentumsbeschränkungen im Grundbuch angemerkt. 15
+Eigentumsbeschränkungen im Grundbuch angemerkt. 17
 2
 
 Art. 16
@@ -284,8 +318,22 @@ Art. 16
 
 Investitionskredite
 
-Der Staat gewährt Investitionskredite nach dem Bundesrecht. 16
+Der Kanton gewährt Investitionskredite nach dem Bundesrecht. 18*
 
+15
+16
+17
+18
+
+Art. 93 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+Art. 91, 102 ff. und 171 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1;
+Art. 35 ff. der eidgV über die Strukturverbesserungen in der Landwirtschaft vom 7. Dezember 1998, SR 913.1.
+Art. 962 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+Art. 105 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+
+5
+
+610.1
 2. Soziale Begleitmassnahmen
 Art. 17
 
@@ -293,14 +341,15 @@ Art. 17
 
 Betriebshilfe
 
-Der Staat gewährt Betriebshilfe im Rahmen der bundesrechtlichen Massnahmen.17
+Der Kanton gewährt Betriebshilfe im Rahmen der bundesrechtlichen Massnahmen.19*
 1
 
 Art. 18
 
 Hilfsdienste
 
-Der Staat kann Beiträge an Institutionen des Betriebshelferdienstes und des freiwilligen Landdienstes leisten.
+Der Kanton kann Beiträge an Institutionen des Betriebshelferdienstes und des
+freiwilligen Landdienstes leisten.*
 1
 
 V. Grundeigentum und Pacht
@@ -312,8 +361,8 @@ Art. 19
 
 Alprechte
 
-Das Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 199118 wird
-auf den Erwerb von Alprechten 19, die nicht zu einem landwirtschaftlichen
+Das Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 199120 wird
+auf den Erwerb von Alprechten 21, die nicht zu einem landwirtschaftlichen
 Gewerbe gehören und höchstens zwei Kuhrechte umfassen, nicht angewendet.
 1
 
@@ -321,47 +370,46 @@ Art. 20
 
 Vorkaufsrecht
 
-Öffentlich-rechtliche Körperschaften, die zum Zweck von Güterzusammenlegungen gegründet worden sind, haben ein Vorkaufsrecht an Grundstücken im Beizugsgebiet, wenn diese dem statutarischen Zweck der Körperschaft dienen. 20
+Öffentlich-rechtliche Körperschaften, die zum Zweck von Güterzusammenlegungen gegründet worden sind, haben ein Vorkaufsrecht an Grundstücken im Beizugsgebiet, wenn diese dem statutarischen Zweck der Körperschaft dienen. 22
 1
 
 2
 
 Das Vorkaufsrecht erlischt mit Eintritt der Rechtskraft des Neuverteilungsplans.
 
-15
-16
-17
-18
+Art. 21
+
+Aufsichtsbehörde
+
+Die Regierung bezeichnet eine Aufsichtsbehörde, die Bewilligungen der zuständigen Stelle des Kantons anfechten kann.23*
+1
+
+2. Landwirtschaftliche Pacht
+
 19
 20
+21
+22
+23
 
-Art. 962 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-Art. 105 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+6
+
+(5.2.)
+
 Art. 78 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
 SR 211.412.11.
 Art. 5 Bst. b des BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
 Art. 56 Abs. 1 Bst. a des BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR
 211.412.11.
-
-5
+Art. 90 Bst. b des BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
 
 610.1
-Art. 21
-
-Aufsichtsbehörde
-
-Die Regierung bezeichnet eine Aufsichtsbehörde, die Bewilligungen der zuständigen Stelle des Staates anfechten kann.21
-1
-
-2. Landwirtschaftliche Pacht
 Art. 22
-
-(5.2.)
 
 Alpen
 
-Die Regierung kann durch Verordnung den zulässigen Pachtzins 22 für Alpen und
-Alprechte nach dem Bundesrecht erhöhen 23, wenn dies für den Unterhalt der
+Die Regierung kann durch Verordnung den zulässigen Pachtzins 24 für Alpen und
+Alprechte nach dem Bundesrecht erhöhen 25, wenn dies für den Unterhalt der
 Alpen notwendig ist.
 1
 
@@ -373,88 +421,128 @@ Art. 23
 Politische Gemeinde
 
 Die politische Gemeinde:
-a) führt Erhebungen und Kontrollen auf Landwirtschaftsbetrieben durch;
+a)* führt Erhebungen auf Landwirtschaftsbetrieben durch;
 b) wirkt bei Viehschauen mit;
 c) unterstützt den Pflanzenschutzdienst bei der Bekämpfung von Schadorganismen im Pflanzenbau;
 d) führt den Rebbaukataster;
 e) erhebt Einsprache in den vom Bundesgesetz über die landwirtschaftliche
-Pacht vom 4. Oktober 198524 bezeichneten Fällen;25
-f) entscheidet über Gesuche zur Bewirtschaftung und Pflege von Brachland. 26
+Pacht vom 4. Oktober 198526 bezeichneten Fällen;27
+f)* entscheidet über Gesuche zur Bewirtschaftung und Pflege von Brachland; 28
+g)* schliesst nach der Bundesgesetzgebung über die Landwirtschaft vorgeschriebene Bewirtschaftungsverträge für Flächen mit naturschützerischen Auflagen
+ab29. Das Verfahren richtet sich sachgemäss nach dem Gesetz über die Abgeltung ökologischer Leistungen vom 22. September 199130.
 1
 
-Sie lässt im Grundbuch anmerken:27
+Sie lässt im Grundbuch anmerken:31
 1. landwirtschaftliche Grundstücke in der Bauzone, die dem Bundesgesetz über
-das bäuerliche Bodenrecht vom 4. Oktober 199128 unterstellt sind;
-2. nichtlandwirtschaftliche Grundstücke ausserhalb der Bauzone, die dem Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 199129 nicht unterstellt sind.
+das bäuerliche Bodenrecht vom 4. Oktober 199132 unterstellt sind;
+2. nichtlandwirtschaftliche Grundstücke ausserhalb der Bauzone, die dem Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 199133 nicht unterstellt sind.
 2
 
-21
-22
-23
 24
 25
 26
 27
 28
 29
+30
+31
+32
+33
 
-6
-
-Art. 90 Bst. b des BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
 Art. 36 ff. des BG über die landwirtschaftliche Pacht vom 4. Oktober 1985, SR 221.213.2.
 Art. 3 des BG über die landwirtschaftliche Pacht vom 4. Oktober 1985, SR 221.213.2.
 SR 221.213.2.
 Art. 33 Abs. 4 und Art. 43 Abs. 1 des BG über die landwirtschaftliche Pacht vom 4. Oktober
 1985, SR 221.213.2.
 Art. 71 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+SR 91, insbesondere Art. 55 Abs. 5 der eidgV über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013, SR 910.13, sowie Art. 18a, Art. 18b, Art. 23c und Art. 23d des
+BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
+sGS 671.7.
 Vgl. Art. 86 des BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
 SR 211.412.11.
 SR 211.412.11.
 
+7
+
 610.1
 Art. 24
-1
 
 Private Organisationen
 a) Strukturverbesserungen und Betriebshilfe
 
-Der Staat beteiligt sich an der Landwirtschaftlichen Kreditkasse St.Gallen.
+Der Kanton beteiligt sich an der Landwirtschaftlichen Kreditgenossenschaft des
+Kantons St.Gallen.*
+1
 
-Die Regierung kann ihr die Gewährung von Beiträgen und Krediten für Strukturverbesserungen30 und Betriebshilfe31 übertragen.
+Die Regierung kann ihr die Gewährung von Beiträgen und Krediten für Strukturverbesserungen34 und Betriebshilfe35 übertragen.
 2
 
 Die Finanzkontrolle übt im Bereich der übertragenen hoheitlichen Aufgaben die
 Finanzaufsicht aus.
 3
 
-Art. 25
+Art. 25*
 
-b) Milchwirtschaft
-
-Der Staat unterhält mit den milchwirtschaftlichen Organisationen einen milchwirtschaftlichen Inspektions- und Beratungsdienst. 32
-1
+…
 
 Art. 26
 
-c) Betriebskontrolle
+c) Kontrolle*
 
-Die zuständige Stelle des Staates kann private Organisationen zur Durchführung
-von Betriebskontrollen33 beiziehen.
+Die zuständige Stelle des Kantons kann private Organisationen zur Durchführung von Kontrollen36 beiziehen.*
+1
+
+Art. 26a*
+
+Elektronische Einreichung37
+
+Elektronisch einzureichen sind:
+a) Gesuche um Ausrichtung von Direktzahlungen; 38
+b) Geodaten je Betrieb für das geografische Informationssystem; 39
+c) Daten für das Register über die Betriebe nach der eidgenössischen Tierseuchengesetzgebung 40.41
 1
 
 Art. 27
 
-Einsprache
+Rechtsschutz*
 
-Gegen Verfügungen über landwirtschaftliche Direktzahlungen kann innert 14 Tagen seit der Eröffnung Einsprache erhoben werden.
+Gegen Verfügungen über Direktzahlungen kann innert 14 Tagen seit der Eröffnung Einsprache erhoben werden.*
 1
 
+Vernetzungsbeiträge und Landschaftsqualitätsbeiträge werden im Verfahren über
+Direktzahlungen angefochten.*
+2
+
+34
+35
+36
+37
+38
+39
+40
+41
+
+8
+
+Art. 87 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+Art. 78 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+Art. 104 der eidgV über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013,
+SR 910.13.
+Art. 11bis des Gesetzes über die Verwaltungsrechtspflege, sGS 951.1.
+Art. 98 Abs. 6 der eidgV über die Direktzahlungen an die Landwirtschaft vom 23. Oktober
+2013, SR 910.13.
+Art. 165e des BG über die Landwirtschaft vom 29. April 1998, SR 910.1, und Art. 113 der
+eidgV über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013, SR 910.13.
+SR 916.4.
+Art. 11 der Verordnung über die Tiergesundheit vom 6. März 2001, sGS 643.12.
+
+610.1
 Art. 28
 
 Entschädigung
 
-Für Beratung und andere staatliche Dienstleistungen nach diesem Gesetz, die im
-privaten Interesse liegen, wird eine entsprechende Entschädigung erhoben.
+Für Beratung und andere kantonale Dienstleistungen nach diesem Gesetz, die im
+privaten Interesse liegen, wird eine entsprechende Entschädigung erhoben.*
 1
 
 Art. 29
@@ -469,21 +557,6 @@ b) unterstützte Massnahmen nicht ordnungsgemäss durchgeführt werden;
 c) Bedingungen und Auflagen nicht eingehalten werden.
 1
 
-30
-31
-32
-33
-
-Art. 87 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Art. 78 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Art. 6 der eidgV über die Qualitätssicherung und Qualitätskontrolle in der Milchwirtschaft
-vom 7. Dezember 1998, SR 916.351.0.
-Art. 66 Abs. 1 der eidgV über die Direktzahlungen an die Landwirtschaft vom 7. Dezember
-1998, SR 910.13.
-
-7
-
-610.1
 Art. 30*
 
 Strafbestimmung
@@ -503,30 +576,42 @@ Art. 31
 
 Verordnung
 
-Die Regierung erlässt durch Verordnung die erforderlichen Ausführungsbestimmungen, namentlich über:
+Die Regierung erlässt durch Verordnung die erforderlichen Ausführungsvorschriften, namentlich über:*
 a) Förderungsmassnahmen nach diesem Gesetz, insbesondere Voraussetzungen
 und Höhe der Beiträge;
-b) Massnahmen zur Förderung des Weinbaus; 34
-c) Aufsicht, Verfahren, Kostentragung sowie Haftung und Verantwortlichkeit bei
-der Aufgabenübertragung an die Landwirtschaftliche Kreditkasse;
-d) die Bemessung der Entschädigung für staatliche Dienstleistungen und Ausnahmen von der Entgeltlichkeit.
+abis)* Beitragssätze für Vernetzungsbeiträge und Landschaftsqualitätsbeiträge im
+Rahmen der Höchstsätze des Bundes;
+ater)* Gesuchsformulare zur Ausrichtung von Direktzahlungen, die zu unterzeichnen oder mit einer anerkannten elektronischen Signatur zu versehen sind;
+aquater)* Erfassung der Geodaten je Betrieb für das geografische Informationssystem;
+b) Massnahmen zur Förderung des Weinbaus; 42
+c)* Aufsicht, Verfahren, Kostentragung sowie Haftung und Verantwortlichkeit bei
+der Aufgabenübertragung an die Landwirtschaftliche Kreditgenossenschaft
+des Kantons St.Gallen;
+d)* die Bemessung der Entschädigung für kantonale Dienstleistungen und Ausnahmen von der Entgeltlichkeit.
 1
 
+42
+
+Art. 60 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+
+9
+
+610.1
 Art. 32
 
-35
+43
 
 Art. 33
 
-36
+44
 
 Art. 34
 
-37
+45
 
 Art. 35
 
-38
+46
 
 Art. 36
 
@@ -535,32 +620,15 @@ Aufhebung bisherigen Rechts
 Aufgehoben werden:
 a) der Grossratsbeschluss über die Beteiligung des Kantons an einer Hilfs- und
 Bürgschaftsgenossenschaft für notleidende Kleinbauern vom 26. Dezember
-193239;
+193247;
+b) das Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht
+vom 13. Januar 199448;
+c) das Gesetz über den Schutz und die Förderung des Rebbaus vom 23. Dezember 195749;
+d) der Grossratsbeschluss über die Förderung von Bau und Verbesserung von
+Hofdüngeranlagen im Talgebiet vom 11. Januar 199050;
+e) das Tierzuchtgesetz vom 19. Juni 196151.
 1
 
-34
-35
-36
-37
-38
-39
-
-8
-
-Art. 60 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-sGS 611.55.
-
-610.1
-b) das Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht
-vom 13. Januar 199440;
-c) das Gesetz über den Schutz und die Förderung des Rebbaus vom 23. Dezember 195741;
-d) der Grossratsbeschluss über die Förderung von Bau und Verbesserung von
-Hofdüngeranlagen im Talgebiet vom 11. Januar 199042;
-e) das Tierzuchtgesetz vom 19. Juni 196143.
 Art. 37
 
 Übergangsbestimmung
@@ -576,56 +644,544 @@ Vollzugsbeginn
 
 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-40
-41
-42
 43
+44
+45
+46
+47
+48
+49
+50
+51
 
+10
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+sGS 611.55.
 sGS 612.1.
 sGS 631.3.
 sGS 633.910.
 sGS 641.1.
 
-9
+610.1
+Art. 39*
+
+Übergangsbestimmungen des Nachtrags vom 27. Januar 2015
+
+Bewirtschafterinnen und Bewirtschafter mit Verträgen nach der Gesetzgebung
+über die Abgeltung ökologischer Leistungen 52 (Verträge betreffend Biotopschutz
+und ökologischer Ausgleich), die bei Vollzugsbeginn dieses Erlasses laufen, werden
+ab dem Beitragsjahr 2015 wie folgt entschädigt:
+1. Bewirtschafterinnen und Bewirtschafter, die nach neuem Recht gleich viel
+oder mehr Beiträge erhalten, werden ab 1. Januar 2015 nach neuem Recht entschädigt. Der Vertrag wird für die verbleibende Vertragsdauer entsprechend
+angepasst.
+2. Bewirtschafterinnen und Bewirtschafter, die nach neuem Recht weniger Beiträge erhalten, werden ab 1. Januar 2015 für die verbleibende Vertragsdauer
+nach bisherigem Recht entschädigt. Der Vertrag erlischt mit Ablauf der Vertragsdauer.
+3. Kürzung und Verweigerung der Beiträge richten sich nach neuem Recht.
+1
+
+52
+
+sGS 671.7 und 671.71.
+
+11
 
 610.1
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Gliederungstitel 1bis.
+Art. 1a
+Art. 1b
+Art. 1c
+Art. 2, Abs. 1
+Art. 3, Abs. 1
+Art. 4, Abs. 1
+Art. 5, Abs. 1
+Art. 6, Abs. 1
+Art. 7, Abs. 1
+Art. 8, Abs. 1
+Art. 9, Abs. 1
+Art. 10, Abs. 1
+Art. 11, Abs. 1
+Art. 12, Abs. 1
+Art. 13, Abs. 1
+Art. 13, Abs. 3
+Art. 14, Abs. 1
+Art. 16, Abs. 1
+Art. 17, Abs. 1
+Art. 18, Abs. 1
+Art. 21, Abs. 1
+Art. 23, Abs. 1, a)
+Art. 23, Abs. 1, f)
+Art. 23, Abs. 1, g)
+Art. 24, Abs. 1
+Art. 25
+Art. 26
+Art. 26, Abs. 1
+Art. 26a
+Art. 27
+Art. 27, Abs. 1
+Art. 27, Abs. 2
+Art. 28, Abs. 1
 Art. 30
+Art. 31, Abs. 1
+
+12
 
 Änderungstyp
 Grunderlass
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+Artikeltitel
+geändert
+geändert
+eingefügt
+Artikeltitel
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+37–91
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+
+Erlassdatum
+21.06.2002
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+
+Vollzugsbeginn
+01.10.2002
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+2015-040
+2015-040
+2015-040
+
+27.01.2015
+27.01.2015
+27.01.2015
+
+01.01.2015
+01.01.2015
+01.01.2015
+
+2015-040
+2015-040
+2015-040
+42–30
+2015-040
+
+27.01.2015
+27.01.2015
+27.01.2015
+21.11.2006
+27.01.2015
+
+01.01.2015
+01.01.2015
+01.01.2015
+keine Angabe
+01.01.2015
+
+610.1
+Bestimmung
+Art. 31, Abs. 1, abis)
+Art. 31, Abs. 1, ater)
+Art. 31, Abs. 1, aquater)
+Art. 31, Abs. 1, c)
+Art. 31, Abs. 1, d)
+Art. 39
+
+Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+
+nGS-Fundstelle
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+
+Erlassdatum
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+
+Vollzugsbeginn
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+Artikeltitel
+geändert
 geändert
 
 nGS-Fundstelle
 37–91
 42–30
-
-Erlassdatum Vollzugsbeginn
-21.06.2002
-01.10.2002
-21.11.2006
-keine Angabe
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 21.06.2002
-01.10.2002
 21.11.2006
-keine Angabe
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
 
-10
+Vollzugsbeginn
+01.10.2002
+keine Angabe
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Bestimmung
 Erlass
 Art. 30
+Gliederungstitel 1bis.
+Art. 1a
+Art. 1b
+Art. 1c
+Art. 2, Abs. 1
+Art. 3, Abs. 1
+Art. 4, Abs. 1
+Art. 5, Abs. 1
+Art. 6, Abs. 1
+Art. 7, Abs. 1
+Art. 8, Abs. 1
+Art. 9, Abs. 1
+Art. 10, Abs. 1
+Art. 11, Abs. 1
+Art. 12, Abs. 1
+Art. 13, Abs. 1
+Art. 13, Abs. 3
+Art. 14, Abs. 1
+Art. 16, Abs. 1
+Art. 17, Abs. 1
+Art. 18, Abs. 1
+Art. 21, Abs. 1
+Art. 23, Abs. 1, a)
+Art. 23, Abs. 1, f)
+Art. 23, Abs. 1, g)
+Art. 24, Abs. 1
+Art. 25
+Art. 26
+
+27.01.2015
+
+01.01.2015
+
+Art. 26, Abs. 1
+
+2015-040
+
+13
+
+610.1
+Erlassdatum Vollzugsbeginn
+27.01.2015
+01.01.2015
+27.01.2015
+01.01.2015
+
+Bestimmung
+Art. 26a
+Art. 27
+
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
+
+Art. 27, Abs. 1
+Art. 27, Abs. 2
+Art. 28, Abs. 1
+Art. 31, Abs. 1
+Art. 31, Abs. 1, abis)
+Art. 31, Abs. 1, ater)
+Art. 31, Abs. 1, aquater)
+Art. 31, Abs. 1, c)
+Art. 31, Abs. 1, d)
+Art. 39
+
+14
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Änderungstyp
-Grunderlass
+eingefügt
+Artikeltitel
 geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
-37–91
-42–30
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
+2015-040
