@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.454"
 title: "Verordnung über das Naturschutzgebiet «Riedberg-Stierenberg», Bretzwil"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/17069/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/248691/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3932"
 format: "pdf"
 ---
@@ -16,19 +16,23 @@ format: "pdf"
 Verordnung
 über das Naturschutzgebiet «Riedberg-Stierenberg»,
 Bretzwil
-Vom 15. Januar 2002 (Stand 1. Januar 2007)
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
+Vom 15. Januar 2002 (Stand 1. Januar 2015)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz, *
 beschliesst:
 § 1
 Schutzgebiet
 1
-Das Gebiet «Riedberg-Stierenberg», Bretzwil, bestehend aus einer Teilfläche
-von Parzelle Nr. 1597, Gemeinde Bretzwil, wird als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+Das Naturschutzgebiet «Riedberg-Stierenberg», Gemeinde Bretzwil, durch
+Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar
+der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen,
+besteht aus einer Teilfläche der Parzelle Nr. 1597 des Grundbuchs Bretzwil. *
 2
-Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, welcher bei der kantonalen Naturschutzfachstelle eingesehen werden kann.
+Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher
+auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann.
+Die Gesamtfläche des Naturschutzgebiets beträgt 40,26 ha. *
 3
-Die Gesamtfläche des Naturschutzgebietes beträgt 38,50 ha.
+…*
 § 2
 Schutzziele
 1
@@ -50,12 +54,7 @@ Förderung und Erhaltung ungestörter Felsstandorte mit ihren charakteristischen
 f.
 Förderung von naturnahen, stufig aufgebauten Waldrändern, Feld- und
 Ufergehölzen;
-g.
-Förderung von naturnahen Fliessgewässern sowie des Weihers als Amphibien-Laichgebiet;
-h.
-Erhaltung und Förderung der seltenen und der geschützten Arten, insbesondere der lichtliebenden Arten sowie der Arten von Felsstandorten und
-Magerweiden.
-1) GS 31.59, SGS 790
+1) SGS 790, GS 31.59
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -64,6 +63,14 @@ GS 34.0424
 2
 
 790.454
+
+g.
+
+Förderung von naturnahen Fliessgewässern sowie des Weihers als Amphibien-Laichgebiet;
+Erhaltung und Förderung der seltenen und der geschützten Arten, insbesondere der lichtliebenden Arten sowie der Arten von Felsstandorten und
+Magerweiden.
+
+h.
 
 § 3
 Schutzmassnahmen
@@ -106,16 +113,7 @@ gewährleistet.
 § 4
 Bewilligungen
 1
-Veranstaltungen unterliegen einer generellen Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit dadurch
-keine Beeinträchtigung des Naturschutzgebietes entsteht. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
-§ 5
-Aufsicht, Pflege und Unterhalt
-1
-Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem
-Forstamt beider Basel und der Grundeigentümerin für die Betreuung des Naturschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes vom 20.November
-19911) über den Natur- und Landschaftsschutz.
-1) GS 31.59, SGS 790
-
+Veranstaltungen unterliegen einer generellen Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit dadurch keine Beeinträchtigung des Naturschutzgebietes entsteht. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0424
@@ -124,8 +122,13 @@ GS 34.0424
 
 790.454
 
+§ 5
+Aufsicht, Pflege und Unterhalt
+1
+Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem
+Forstamt beider Basel und der Grundeigentümerin für die Betreuung des Naturschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes vom 20.November
+19912) über den Natur- und Landschaftsschutz.
 2
-
 In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten übertragen werden. Im Waldareal erfolgt die Aufsicht durch den
 Forstdienst.
 3
@@ -147,7 +150,7 @@ Haftung
 Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
 sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
 2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn ver ursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
 § 7
 Waldareal
 1
@@ -157,10 +160,7 @@ des naturnahen Waldbaus.
 Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Betriebsplanes in die forstliche Planung zu integrieren.
 3
 Für sämtliche Massnahmen, insbesondere für die Holznutzung gelten die Bestimmungen der Waldgesetzgebung.
-§ 8
-Jagd
-1
-Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägigen gesetzlichen Bestimmungen.
+2) GS 31.59, SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -170,27 +170,32 @@ GS 34.0424
 
 790.454
 
+§ 8
+Jagd
+1
+Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägigen gesetzlichen Bestimmungen.
 2
-
 Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwändige Wildschutzmassnahmen natürlich
 verjüngt werden können.
 § 9
 Veränderungen im Schutzgebiet
 1
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 § 10
 Übertretungen
 1
 Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
 2
-Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
+Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
+Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
 Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
 § 11
 Inkrafttreten
 1
-Diese Verordnung tritt nach Rechtskraft des begleitenden Regierungsratsbeschlusses in Kraft1).
+Diese Verordnung tritt nach Rechtskraft des begleitenden Regierungsratsbeschlusses in Kraft3).
 
-1) In Kraft seit 30. Januar 2002.
+3) In Kraft seit 30. Januar 2002.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -231,6 +236,46 @@ geändert
 
 GS 35.1119
 
+16.12.2014
+
+01.01.2015
+
+Ingress
+
+geändert
+
+GS 2014.132
+
+16.12.2014
+
+01.01.2015
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2014.132
+
+16.12.2014
+
+01.01.2015
+
+§ 1 Abs. 2
+
+geändert
+
+GS 2014.132
+
+16.12.2014
+
+01.01.2015
+
+§ 1 Abs. 3
+
+aufgehoben
+
+GS 2014.132
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0424
@@ -259,6 +304,46 @@ Erlass
 Erstfassung
 
 GS 34.0424
+
+Ingress
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.132
+
+§ 1 Abs. 1
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.132
+
+§ 1 Abs. 2
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.132
+
+§ 1 Abs. 3
+
+16.12.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.132
 
 § 10 Abs. 1
 
