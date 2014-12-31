@@ -1,41 +1,48 @@
 ---
 jurisdiction: "SO"
 number: "614.352.103"
-title: "Gegenrechtszusicherung an den Kanton Waadt"
+title: "Gegenrechtsvereinbarung zwischen den Kantonen Solothurn und Waadt über die Befreiung von der Erbschafts- und Schenkungssteuer"
 lang: "de"
-version: "1910-10-01"
-source: "https://www.lexfind.ch/tolv/76795/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/237842/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15389"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-614.352.103
-Gegenrechtszusicherung an den Kanton
-Waadt
-RRB vom 1. Oktober 1910
+Gegenrechtsvereinbarung zwischen den Kantonen Solothurn und Waadt über die Befreiung von der Erbschafts- und Schenkungssteuer
 
-Laut Schriftenwechsel zwischen dem hierseitigen Finanz-Departement und
-der Finanzdirektion Eures Kantons habt Ihr ein Gesuch des Staates Solothurn um Reduktion der Erbschaftssteuer für den staatlichen Erbteil aus
-dem Vermögensrücklass der in Montreux verstorbenen Solothurner Bürgerin G. mangels gesetzlicher Kompetenz in abschlägigem Sinne bescheiden müssen. Dagegen habt Ihr die Erbschaftssteuer für das zugunsten des
-solothurnischen Kantonsspitals errichtete Legat mit Rücksicht auf den
-gemeinnützigen Zweck, den die Testatorin damit verfolgte, gänzlich erlassen.
-Da die genannte Erblasserin ausser diesem Legat noch 6 weitere Vermächtnisse zu ausgesprochenen gemeinnützigen oder gemeinwohltätigen
-Zwecken testiert hat, nehmen wir uns damit die Freiheit, Euch höflich zu
-bitten, Ihr möchtet auch diesen Zuwendungen die Wohltat angedeihen
-lassen, die Ihr inbezug auf das Legat zugunsten des Kantonsspitals beschlossen habt.
-Wir verweisen vorab auf das Schreiben unseres Finanz-Departementes vom
-13. des laufenden Monats, worin die einzelnen der 6 Legate genannt und
-wo auch die Summe und der jeweilige Wortlaut des Testaments wiedergegeben sind. Wir bestätigen auch die Anmerkungen des Departements über
-die bedachten Zwecke und Institutionen und wiederholen aufgrund dessen, dass die Berechtigung zum Erlass der Erbschaftssteuer für sämtliche 6
-Legate in gleichem Mass gegeben ist wie hinsichtlich des Vermächtnisses
-zugunsten des Kantonsspitals. Wir glauben deshalb hoffen zu dürfen, dass
-Ihr wie dieses Legat auch die andern zugunsten des Bürgerspitals, der
-armen Irrsinnigen, der armen Erstkommunikanten, der armen Wöchnerinnen sowie der St.-Josefs-Anstalt in Däniken und der St.-Ursula-Anstalt in
-Deitingen von der Erbschaftssteuer befreien werdet.
-Wir sind selbstverständlich ohne weiteres gewillt, Euch in analogen Fällen
-Gegenrecht zu halten und geben Euch anmit hiefür unsere verbindliche
-Zusicherung ab in dem Sinne, dass wir künftige testamentarische Zuwendungen zugunsten des Staates, der Gemeinden, gemeinnütziger Gesellschaften, wohltätiger Institutionen usw. des Kantons Waadt, wenn sie im
-Kanton Solothurn erbschaftssteuerpflichtig sind, inbezug auf Erlass oder
-Reduktion der Erbschaftssteuer gleich behandeln werden wie die entsprechenden Rechtspersonen unseres Kantons.
+Vom 30. Oktober 2018 (Stand 1. Januar 2015)
 
-1
+Die Regierung des Kantons Solothurn und die Regierung des Kantons Waadt
+
+gestützt auf § 225 des Solothurner Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) vom 1. Dezember 1985[^1] und § 20 des Waadtländer Gesetzes über Handänderungs-, Erbschafts- und Schenkungssteuer (loi concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations [LMSD]) vom 27. Februar 1963[^2] die sich beide auf die Befreiung von der Erbschafts- und Schenkungssteuer beziehen
+
+vereinbaren Folgendes:
+
+###### Art. 1
+
+<sup>1</sup> Das Gegenrecht für die Befreiung von der Erbschafts- und Schenkungssteuer wird zwischen den Kantonen Solothurn und Waadt zugesichert.
+
+###### Art. 2
+
+<sup>1</sup> Die gegenseitige Steuerbefreiung betrifft die Zuwendungen, die gemacht werden zugunsten:
+
+- a) der Kantone und Gemeinden, sowie ihre öffentlich-rechtlichen Anstalten und Institutionen, sofern sie kein Handels- und Industrieunternehmen betreiben;
+- b) juristischer Personen des privaten Rechts, die gemeinnützigen Zwecken dienen, in dem Masse, wie diese im Sitzkanton von der Erbschafts- und Schenkungssteuerpflicht befreit werden; die Steuerbefreiung wird nur insoweit gewährt, als sie durch den besteuernden Kanton einer ähnlichen juristischen Person mit Sitz in seinem Kanton auch gewährt würde.
+
+###### Art. 3
+
+<sup>1</sup> Für die Auslegung dieser Gegenrechtsvereinbarung sind der deutsche und der französische Wortlaut gleichermassen verbindlich.
+
+###### Art. 4
+
+<sup>1</sup> Die beiden Regierungen sind berechtigt, jederzeit unter Beachtung einer Kündigungsfrist von sechs Monaten von der vorliegenden Vereinbarung zurückzutreten.
+
+###### Art. 5
+
+<sup>1</sup> Diese Vereinbarung tritt nach gegenseitiger Unterzeichnung rückwirkend auf den 1. Januar 2015 in Kraft.
+
+RRB Nr. 2018/1701 vom 30. Oktober 2018. Publiziert im Amtsblatt vom 8. März 2019.
+
+[^1]: BGS 614.11.
+[^2]: BLV 648.11.
