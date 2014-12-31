@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "831.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63695/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/63698/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12155"
 format: "pdf"
 ---
 
-831.1 Einführungsgesetz zum Bundesgesetz über den Wald (Kantonales Waldgesetz)
+831.1 Einführungsgesetz zum Bundesgesetz über den Wald (Kantonales Waldgesetz, kWaG 25 )
 vom 11. März 1998 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 21 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 4. Oktober 1991 über den
@@ -56,8 +56,8 @@ Begriff des Waldes
 
 1 Der Begriff des Waldes richtet sich nach der Bundesgesetzgebung.
 2 Eine bestockte Fläche gilt in Ausführung von Art. 1 der Verordnung vom 30. November 1992 über den Wald
-(Waldverordnung, WaV) 3 als Wald, wenn sie folgende Minimalerfordernisse aufweist:
 
+(Waldverordnung, WaV) 3 als Wald, wenn sie folgende Minimalerfordernisse aufweist:
 1.
 
 Fläche mit Einschluss des Waldsaumes: 600 m2;
@@ -88,14 +88,14 @@ Zuständigkeit
 Die zuständige Direktion erteilt Ausnahmebewilligungen für Rodungen, soweit nicht der Bund zuständig ist.
 Art. 4
 
-Verfahren
+Verfahren 25
 
-1 Das Rodungsgesuch ist beim Oberforstamt einzureichen. Dieses veröffentlicht das Gesuch im Amtsblatt unter
-Hinweis auf die Einsprachemöglichkeit und legt es während 30 Tagen beim Oberforstamt zur öffentlichen Einsicht auf.
-2 Während der Auflagefrist kann beim Oberforstamt gegen das Rodungsgesuch schriftlich und begründet Einsprache
-erhoben werden.
-3 Das Oberforstamt stellt der zuständigen Bewilligungsbehörde das Gesuch mit seinem Antrag, den Stellungnahmen
-der kantonalen Fachstellen und den Einsprachen zu.
+1 Das Rodungsgesuch ist beim Amt einzureichen. Dieses veröffentlicht das Gesuch im Amtsblatt unter Hinweis auf die
+Einwendungsmöglichkeit und legt es während 30 Tagen beim Amt zur öffentlichen Einsicht auf.
+2 Während der Auflagefrist kann beim Amt gegen das Rodungsgesuch schriftlich und begründet Einwendung erhoben
+werden.
+3 Das Amt stellt der Bewilligungsbehörde das Gesuch mit seinem Antrag, den Stellungnahmen der kantonalen
+Fachstellen und den Einwendungen zu.
 
 Art. 5
 
@@ -162,9 +162,10 @@ Art. 9
 
 2. bei Nutzungsplänen
 
-1 Beim Erlass und bei der Revision von Nutzungsplänen gemäss kantonalem Baugesetz 5 ist dort ein
+1 Beim Erlass und bei der Revision von Nutzungsplänen gemäss der Planungs- und Baugesetzgebung 5 ist dort ein
 
 Waldfeststellungsverfahren durchzuführen, wo Bauzonen an den Wald grenzen oder in Zukunft daran grenzen sollen.
+25
 2 Die festgestellten Waldgrenzen sind planerisch festzuhalten und zusammen mit dem Nutzungsplan aufzulegen.
 
 Art. 10
@@ -183,7 +184,6 @@ Zugänglichkeit
 
 1 Der ganze Wald ist der Allgemeinheit zugänglich. Vorrichtungen, welche die Zugänglichkeit des Waldes
 einschränken, sind verboten.
-
 2 Ausnahmen sind zulässig für die im öffentlichen Interesse notwendigen Einzäunungen und anderen
 Zutrittsbeschränkungen zu bestimmten Waldflächen, insbesondere zum Schutz von:
 
@@ -278,7 +278,6 @@ Sportpfade
 
 1 Das Oberforstamt kann mit Zustimmung der betroffenen Waldeigentümerinnen und Waldeigentümer und den
 Organen der Kantonspolizei besondere Sportpfade bewilligen.
-
 2 Der Regierungsrat regelt Installation, Betrieb, Unterhalt und Beseitigung der Anlagen sowie die Entschädigung der
 Waldeigentümerinnen und Waldeigentümer.
 
@@ -301,7 +300,7 @@ Art. 19
 
 Waldabstand
 
-1 Der Abstand von Bauten oder Anlagen zum Wald richtet sich nach der Baugesetzgebung 5 .
+1 Der Abstand von Bauten oder Anlagen zum Wald richtet sich nach der Planungs- und Baugesetzgebung 5 . 25
 2 Wird Wald neu angelegt, richtet sich der Abstand nach den Bestimmungen des Einführungsgesetzes zum
 
 Schweizerischen Zivilgesetzbuch 7 .
@@ -355,9 +354,9 @@ Massnahmen
 1 Die Gemeinden sind zuständig für vorsorgliche Massnahmen zur Abwehr von Naturereignissen im Sinne von Art. 22
 Abs. 1, die das Siedlungsgebiet bedrohen und die Sicherheit der Bevölkerung gefährden.
 2 Die Betreiberinnen und Betreiber von Anlagen wie Strassen, Bahnen, anderen Transportanlagen oder Kraftwerken
+
 sind dafür zuständig, dass vorsorgliche Massnahmen für die Sicherheit der Benützerinnen und Benützer vor
 Naturereignissen im Sinne von Art. 22 Abs. 1 getroffen werden.
-
 3 Bei Walderschliessungs- und Wanderwegen müssen diese Massnahmen nicht getroffen werden.
 4 Die Waldeigentümerinnen und Waldeigentümer treffen die erforderlichen Massnahmen im Rahmen ihrer
 Bewirtschaftungspflicht gemäss Art. 30.
@@ -445,7 +444,6 @@ Holznutzung
 
 1 Holzschläge im Wald bedürfen einer Bewilligung. Diese kann verweigert oder an Auflagen und Bedingungen geknüpft
 werden, wenn der vorgesehene Schlag die Schutz- oder Wohlfahrtsfunktionen des Waldes beeinträchtigt oder gefährdet.
-
 2 Nicht bewilligungspflichtig sind:
 
 1.
@@ -506,6 +504,7 @@ Art. 37
 Wildschäden
 
 1 Die Regelung des Wildbestandes erfolgt über die Jagdgesetzgebung 12 . Das Oberforstamt beantragt zuhanden der
+
 Jagdkommission den erforderlichen Wildabschuss.
 2 Kann die Erhaltung des Waldes, insbesondere seine natürliche Verjüngung, trotz Regulierung der Wildbestände nicht
 gesichert werden, erlässt der Regierungsrat ein Schadenverhütungskonzept, ordnet die zu treffenden Massnahmen an
@@ -530,8 +529,8 @@ forstlichen Lehrstätten 13 treffen.
 3 Das Oberforstamt stellt die Ausbildung der Waldarbeiterinnen und Waldarbeiter insbesondere mittels Kursen sicher.
 4 Für Personen, die im Wald gewerbsmässig Holzernte- und Motorsägearbeiten ausführen, ist die Grundausbildung
 nach den Richtlinien der Eidgenössischen forstlichen Ausbildungskommission oder eine gleichwertige Ausbildung
-obligatorisch. Für Personen mit beruflicher Erfahrung kann das Oberforstamt Ausnahmen bewilligen.
 
+obligatorisch. Für Personen mit beruflicher Erfahrung kann das Oberforstamt Ausnahmen bewilligen.
 Art. 39
 
 Beratung und Information
@@ -642,7 +641,6 @@ der Bedeutung, der Kosten und des Schwierigkeitsgrades der Projekte.
 3.
 
 der Wirtschaftlichkeit und der Wirksamkeit der Massnahme.
-
 5 Der Regierungsrat kann Beiträge unabhängig von den Leistungen des Bundes leisten.
 
 Art. 42
@@ -741,6 +739,7 @@ Gebühren 22
 1 Die Gebühren werden nach der Gebührengesetzgebung 20 festgesetzt.
 2 Für Arbeiten des Oberforstamtes im ausschliesslichen oder vorwiegenden Interesse der Waldeigentümerinnen oder
 Waldeigentümer beziehungsweise Dritter kann der Kanton nach Aufwand Rechnung stellen.
+
 3 Für die Gewährung von forstlichen Investitionskrediten werden Gebühren erhoben.
 
 Art. 49
@@ -778,8 +777,8 @@ Art. 52
 Strafbestimmung
 
 1 Unter Vorbehalt der Strafbestimmungen des Bundesrechts (Art. 42–45 WaG 2 ) wird mit Busse 21 bestraft, wer
-
 vorsätzlich oder fahrlässig und ohne Berechtigung:
+
 1.
 
 im Wald bewilligungspflichtige Veranstaltungen im Sinne von Art. 12 durchführt;
@@ -830,8 +829,8 @@ Hängige Verfahren
 Die Gesuche sind von der nach neuem Recht zuständigen Behörde zu behandeln.
 2 Die beim Inkrafttreten dieses Gesetzes beim Regierungsrat oder beim Verwaltungsgericht hängigen
 Beschwerdeverfahren sind nach dem bisherigen Recht zu entscheiden. Der Rechtsschutz gegen Entscheide des
-Regierungsrates richtet sich nach Art. 49.
 
+Regierungsrates richtet sich nach Art. 49.
 Art. 56
 
 Waldbaufonds
@@ -951,3 +950,7 @@ Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92
 24
 
 Fassung gemäss Landratsbeschluss vom 17. März 2010, A 2010, 501, 1348; in Kraft seit 1. Januar 2011
+
+25
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
