@@ -3,297 +3,238 @@ jurisdiction: "ZH"
 number: "215.3"
 title: "Verordnung über die Anwaltsgebühren"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/125932/de"
+version: "2015-01-01"
+source: "https://zh.odat.ch/cc/215.3-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22543"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
 Verordnung über die Anwaltsgebühren (AnwGebV)
 
-215.3
+(vom 8. September 2010)[^1][^2]
 
-Verordnung
-über die Anwaltsgebühren (AnwGebV)
-(vom 8. September 2010)1, 2
 Das Obergericht,
-gestützt auf § 48 Abs. 1 lit. c und Abs. 2 des Anwaltsgesetzes vom
-17. November 20033, Art. 96 der Schweizerischen Zivilprozessordnung
-(ZPO) vom 19. Dezember 20084 und Art. 424 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 20076,
+
+gestützt auf § 48 Abs. 1 lit. c und Abs. 2 des Anwaltsgesetzes vom 17. November 2003[^3], Art. 96 der Schweizerischen Zivilprozessordnung (ZPO) vom 19. Dezember 2008[^4] und Art. 424 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^5],
+
 beschliesst:
 
-A. Allgemeines
-§ 1. 1 Diese Verordnung regelt die von den Justizbehörden festzu- Gegenstand
-setzenden Vergütungen für die Parteivertretung durch Anwältinnen
-und Anwälte vor den Schlichtungsbehörden, den Zivilgerichten und
-den Strafbehörden.
-2 Die Vergütung setzt sich aus der Gebühr und den notwendigen
-Auslagen zusammen.
-§ 2. 1 Grundlage für die Festsetzung der Gebühr bilden
-Bemessungsgrundlagen im
-a. im Zivilprozess: Streitwert bzw. Interessewert,
-Allgemeinen
-b. im Strafprozess: Bedeutung des Falls,
-c. die Verantwortung der Anwältin oder des Anwalts,
-d. notwendiger Zeitaufwand der Anwältin oder des Anwalts,
-e. Schwierigkeit des Falls.
-2 Bei einem offensichtlichen Missverhältnis zwischen dem Streitwert
-und dem notwendigen Zeitaufwand der Vertretung wird die gemäss Verordnung berechnete Gebühr entsprechend erhöht oder herabgesetzt.
-3 In Strafverfahren gilt die Regel von Abs. 2 sinngemäss.
-§ 3. Richtet sich die Gebühr nach dem Zeitaufwand, beträgt sie in Gebühr nach
-Zeitaufwand
-der Regel Fr. 150 bis Fr. 350 pro Stunde.
+# A. Allgemeines
 
-1. 1. 11 - 71
+###### § 1 Gegenstand
 
-1
+<sup>1</sup> Diese Verordnung regelt die von den Justizbehörden festzusetzenden Vergütungen für die Parteivertretung durch Anwältinnen und Anwälte vor den Schlichtungsbehörden, den Zivilgerichten und den Strafbehörden.
 
-215.3
+<sup>2</sup> Die Vergütung setzt sich aus der Gebühr und den notwendigen Auslagen zusammen.
 
-Verordnung über die Anwaltsgebühren (AnwGebV)
+###### § 2 Bemessungsgrundlagen im Allgemeinen
 
-B. Zivilprozess
-Ordentliche
-Gebühr
-a. Vermögensrechtliche
-Streitigkeiten
+<sup>1</sup> Grundlage für die Festsetzung der Gebühr bilden
 
-§ 4.
-gebühr:
-Streitwert
-(in Franken)
+- a. im Zivilprozess: Streitwert bzw. Interessewert,
+- b. im Strafprozess: Bedeutung des Falls,
+- c. die Verantwortung der Anwältin oder des Anwalts,
+- d. notwendiger Zeitaufwand der Anwältin oder des Anwalts,
+- e. Schwierigkeit des Falls.
 
-1
+<sup>2</sup> Bei einem offensichtlichen Missverhältnis zwischen dem Streitwert und dem notwendigen Zeitaufwand der Vertretung wird die gemäss Verordnung berechnete Gebühr entsprechend erhöht oder herabgesetzt.
 
-Für die Führung eines Zivilprozesses beträgt die GrundGebühr
-(in Franken)
+<sup>3</sup> In Strafverfahren gilt die Regel von Abs. 2 sinngemäss.
 
-bis
-5 000 25% des Streitwertes, mind. aber Fr. 100
-über
-5 000 bis 10 000
-1 250 zuzügl. 23% des Fr. 5 000 übersteigenden Streitwertes
-über 10 000 bis 20 000
-2 400 zuzügl. 15% des Fr. 10 000 übersteigenden Streitwertes
-über 20 000 bis 40 000
-3 900 zuzügl. 11% des Fr. 20 000 übersteigenden Streitwertes
-über 40 000 bis 80 000
-6 100 zuzügl. 9% des Fr. 40 000 übersteigenden Streitwertes
-über 80 000 bis 160 000
-9 700 zuzügl. 6% des Fr. 80 000 übersteigenden Streitwertes
-über 160 000 bis 300 000 14 500 zuzügl. 3,5% des Fr. 160 000 übersteigenden Streitwertes
-über 300 000 bis 600 000 19 400 zuzügl. 2% des Fr. 300 000 übersteigenden Streitwertes
-über 600 000 bis 1 Mio. 25 400 zuzügl. 1,5% des Fr. 600 000 übersteigenden Streitwertes
-über
-1 Mio. bis 4 Mio. 31 400 zuzügl. 1% des Fr. 1 Mio. übersteigenden Streitwertes
-über
-4 Mio. bis 10 Mio. 61 400 zuzügl. 0,75% des Fr. 4 Mio. übersteigenden Streitwertes
-über
-10 Mio. 106 400 zuzügl. 0,5% des Fr. 10 Mio. übersteigenden Streitwertes
-2
+###### § 3[^6] Gebühr nach Zeitaufwand
 
-Ist die Verantwortung oder der Zeitaufwand der Vertretung oder
-die Schwierigkeit des Falls besonders hoch oder tief, kann die Gebühr
-um bis zu einem Drittel erhöht oder ermässigt werden.
-3 Bei Streitigkeiten über wiederkehrende Nutzungen oder Leistungen gemäss Art. 92 ZPO kann die Gebühr bis auf die Hälfte ermässigt
-werden.
+Richtet sich die Gebühr nach dem Zeitaufwand, beträgt sie in der Regel Fr. 150 bis Fr. 350 pro Stunde, für unentgeltliche oder amtliche Rechtsvertretungen in der Regel Fr. 220 pro Stunde.
 
-b. Nicht vermögensrechtliche
-Streitigkeiten
+# B. Zivilprozess
 
-§ 5. 1 Bei nicht vermögensrechtlichen Streitigkeiten wird die
-Grundgebühr nach der Verantwortung und dem notwendigen Zeitaufwand der Anwältin oder des Anwalts und nach der Schwierigkeit des
-Falls festgesetzt. Sie beträgt in der Regel Fr. 1400 bis Fr. 16 000.
-2 Ist im Rahmen von nicht vermögensrechtlichen Streitigkeiten auch
-über vermögensrechtliche Rechtsbegehren zu entscheiden, die das
-Verfahren aufwendig gestalten, kann die Grundgebühr bis zum Betrag
-erhöht werden, der für den Entscheid über die vermögensrechtlichen
-Rechtsbegehren allein zu erheben wäre.
+###### § 4 Ordentliche Gebühr – a. Vermögensrechtliche Streitigkeiten
 
-Besondere
-Verfahren
-a. Ehe und
-eingetragene
-Partnerschaft
+<sup>1</sup> Für die Führung eines Zivilprozesses beträgt die Grundgebühr:
 
-§ 6. 1 In Scheidungsverfahren nach Art. 274–294 ZPO wird die
-Grundgebühr gemäss § 5 festgesetzt.
-2 Die vorprozessualen Bemühungen werden angemessen berücksichtigt.
-3 In Eheschutzsachen kann die nach Abs. 1 und 2 bestimmte Gebühr
-in der Regel auf einen Drittel bis zwei Drittel ermässigt werden.
-4 Abs. 1–3 gelten sinngemäss für Prozesse über eingetragene Partnerschaften.
+| Streitwert Gebühr (in Franken) (in Franken) |  |  |  |  |
+|---|---|---|---|---|
+| bis |  | 5 000 | 25% des Streitwertes, mind. aber Fr. 100 |  |
+| über | 5 000 bis | 10 000 | 1 250 zuzügl. 23% des Fr. 5 000 | übersteigenden Streitwertes |
+| über | 10 000 bis | 20 000 | 2 400 zuzügl. 15% des Fr. 10 000 | übersteigenden Streitwertes |
+| über | 20 000 bis | 40 000 | 3 900 zuzügl. 11% des Fr. 20 000 | übersteigenden Streitwertes |
+| über | 40 000 bis | 80 000 | 6 100 zuzügl. 9% des Fr. 40 000 | übersteigenden Streitwertes |
+| über | 80 000 bis | 160 000 | 9 700 zuzügl. 6% des Fr. 80 000 | übersteigenden Streitwertes |
+| über | 160 000 bis | 300 000 | 14 500 zuzügl. 3,5% des Fr. 160 000 | übersteigenden Streitwertes |
+| über | 300 000 bis | 600 000 | 19 400 zuzügl. 2% des Fr. 300 000 | übersteigenden Streitwertes |
+| über | 600 000 bis | 1 Mio. | 25 400 zuzügl. 1,5% des Fr. 600 000 | übersteigenden Streitwertes |
+| über | 1 Mio. bis | 4 Mio. | 31 400 zuzügl. 1% des Fr. 1 Mio. | übersteigenden Streitwertes |
+| über | 4 Mio. bis | 10 Mio. | 61 400 zuzügl. 0,75% des Fr. 4 Mio. | übersteigenden Streitwertes |
+| über |  | 10 Mio. | 106 400 zuzügl. 0,5% des Fr. 10 Mio. | übersteigenden Streitwertes |
 
-2
+<sup>2</sup> Ist die Verantwortung oder der Zeitaufwand der Vertretung oder die Schwierigkeit des Falls besonders hoch oder tief, kann die Gebühr um bis zu einem Drittel erhöht oder ermässigt werden.
 
-Verordnung über die Anwaltsgebühren (AnwGebV)
+<sup>3</sup> Bei Streitigkeiten über wiederkehrende Nutzungen oder Leistungen gemäss Art. 92 ZPO kann die Gebühr bis auf die Hälfte ermässigt werden.
 
-215.3
+###### § 5 b. Nicht vermögensrechtliche Streitigkeiten
 
-§ 7. Die Grundgebühr für die Vertretung im Verfahren der fürsor- b. Fürsorgerigerischen Freiheitsentziehung beträgt in der Regel Fr. 100 bis Fr. 2000. sche Freiheitsentziehung
+<sup>1</sup> Bei nicht vermögensrechtlichen Streitigkeiten wird die Grundgebühr nach der Verantwortung und dem notwendigen Zeitaufwand der Anwältin oder des Anwalts und nach der Schwierigkeit des Falls festgesetzt. Sie beträgt in der Regel Fr. 1400 bis Fr. 16 000.
 
-§ 8. Für die Vertretung mehrerer Klientinnen und Klienten im Mehrere
-gleichen Verfahren wird die Gebühr entsprechend der dadurch verur- Klienten
-sachten Mehrarbeit erhöht.
-§ 9. Im summarischen Verfahren wird die Gebühr in der Regel Summarisches
-Verfahren
-auf zwei Drittel bis einen Fünftel ermässigt.
-§ 10. 1 Die Gebühr wird in der Regel auf zwei Drittel bis einen Besondere
-Entscheide im
-Fünftel ermässigt für:
-laufenden
-a. Zwischenentscheide im Sinne von Art. 237 ZPO,
-Verfahren
-b. prozessleitende Verfügungen, für die Gerichtsgebühren festgesetzt
-werden.
-2 Für Ablehnungsverfahren, Berichtigungs- und Erläuterungsbegehren beträgt die Gebühr Fr. 200 bis Fr. 10 000.
-§ 11. 1 Der Anspruch auf die Gebühr entsteht mit der Erarbei- Zuschläge und
-tung der Begründung oder Beantwortung der Klage oder des Rechts- Reduktion
-mittels. Die Gebühr deckt auch den Aufwand für die Teilnahme an der
-Hauptverhandlung ab.
-2 Für die Teilnahme an zusätzlichen Verhandlungen und für weitere notwendige Rechtsschriften wird ein Einzelzuschlag von je höchstens der Hälfte der Gebühr nach Abs. 1 bzw. nach § 13 oder ein Pauschalzuschlag berechnet.
-3 Die Summe der Einzelzuschläge bzw. der Pauschalzuschlag beträgt
-in der Regel höchstens die Gebühr nach Abs. 1 bzw. nach § 13.
-4 Hat eine Partei ihre Vertretung eingehend über den Fall informiert
-(Instruktion) und wird der Prozess in der Folge durch Vergleich, Rückzug oder Anerkennung erledigt, wird die Gebühr auf die Hälfte bis
-einen Viertel herabgesetzt.
-§ 12. 1 Bei Beendigung der Parteivertretung während des hängi- Zeitlich
-beschränkte
-gen Verfahrens gilt § 11 sinngemäss.
-Vertretung
-2 Bei Übernahme der Vertretung nach Einleitung des Verfahrens
-ist die Gebühr entsprechend der Verminderung des Zeitbedarfs herabzusetzen.
-3 Wird die Vertretung erst vor einer Rechtsmittelinstanz übernommen, kann von der Gebührenherabsetzung nach § 13 Abs. 1 und 2 abgesehen werden.
+<sup>2</sup> Ist im Rahmen von nicht vermögensrechtlichen Streitigkeiten auch über vermögensrechtliche Rechtsbegehren zu entscheiden, die das Verfahren aufwendig gestalten, kann die Grundgebühr bis zum Betrag erhöht werden, der für den Entscheid über die vermögensrechtlichen Rechtsbegehren allein zu erheben wäre.
 
-1. 1. 11 - 71
+###### § 6 Besondere Verfahren – a. Ehe und eingetragene Partnerschaft
 
-3
+<sup>1</sup> In Scheidungsverfahren nach Art. 274–294 ZPO wird die Grundgebühr gemäss § 5 festgesetzt.
 
-215.3
+<sup>2</sup> Die vorprozessualen Bemühungen werden angemessen berücksichtigt.
 
-Verordnung über die Anwaltsgebühren (AnwGebV)
+<sup>3</sup> In Eheschutzsachen kann die nach Abs. 1 und 2 bestimmte Gebühr in der Regel auf einen Drittel bis zwei Drittel ermässigt werden.
 
-Berufung und
-Beschwerde
+<sup>4</sup> Abs. 1–3 gelten sinngemäss für Prozesse über eingetragene Partnerschaften.
 
-§ 13. 1 Im Berufungs- oder Beschwerdeverfahren bemisst sich die
-Gebühr nach Massgabe dessen, was vor der Rechtsmittelinstanz noch
-im Streit liegt.
-2 Bei endgültiger Streiterledigung wird die Gebühr auf einen Drittel bis zwei Drittel herabgesetzt.
-3 In besonderen Fällen, namentlich bei starker Inanspruchnahme
-des Novenrechts, kann auf die Herabsetzung verzichtet werden.
-4 In Beschwerdeverfahren ohne endgültige Streiterledigung wird
-die Gebühr auf einen Fünftel bis auf die Hälfte herabgesetzt.
+###### § 7 b. Fürsorgerische Freiheitsentziehung
 
-Revision
+Die Grundgebühr für die Vertretung im Verfahren der fürsorgerischen Freiheitsentziehung beträgt in der Regel Fr. 100 bis Fr. 2000.
 
-§ 14. 1 Entscheidet die Revisionsinstanz in der Sache neu, gelten
-die Ansätze des ursprünglichen Verfahrens.
-2 Wird ein Revisionsbegehren abgewiesen, wird die Gebühr auf
-einen bis zwei Drittel herabgesetzt.
+###### § 8 Mehrere Klienten
 
-Schiedsgerichtsbarkeit
+Für die Vertretung mehrerer Klientinnen und Klienten im gleichen Verfahren wird die Gebühr entsprechend der dadurch verursachten Mehrarbeit erhöht.
 
-§ 15. 1 In Gerichtsverfahren, bei denen das staatliche Gericht in
-einer Schiedssache mitwirkt, beträgt die Grundgebühr in der Regel
-Fr. 50 bis Fr. 16 000.
-2 Die Gebühr wird auf zwei Drittel bis einen Fünftel herabgesetzt
-a. bei vorsorglichen und sichernden Massnahmen nach Art. 374 ZPO
-und Art. 183 Abs. 2 des Bundesgesetzes vom 17. September 1987
-über das Internationale Privatrecht5,
-b. für Anerkennungs- und Vollstreckungsverfahren nach dem Übereinkommen vom 10. Juni 1958 über die Anerkennung und Vollstreckung ausländischer Schiedssprüche (New Yorker Abkommen)7.
-3 In Rechtsmittelverfahren gegen Schiedsurteile richtet sich die
-Grundgebühr nach §§ 4 oder 5.
+###### § 9 Summarisches Verfahren
 
-C. Strafprozess
-Vorverfahren
+Im summarischen Verfahren wird die Gebühr in der Regel auf zwei Drittel bis einen Fünftel ermässigt.
 
-§ 16. 1 Im Vorverfahren nach Art. 299 ff. StPO6 bemisst sich die
-Gebühr nach dem notwendigen Zeitaufwand der Vertretung. Es gelten
-die Ansätze gemäss § 3.
-2 Wird eine Anklage erhoben, wird die Gebühr vom Gericht zugesprochen, andernfalls von den Strafverfolgungsbehörden.
+###### § 10 Besondere Entscheide im laufenden Verfahren
 
-Strafprozess
+<sup>1</sup> Die Gebühr wird in der Regel auf zwei Drittel bis einen Fünftel ermässigt für:
 
-§ 17. 1 Für die Führung eines Strafprozesses einschliesslich Vorbereitung des Parteivortrags und Teilnahme an der Hauptverhandlung
-beträgt die Grundgebühr in der Regel:
-a. vor den Einzelgerichten Fr. 600 bis Fr. 8000,
-b. vor den Bezirksgerichten Fr. 1000 bis Fr. 28 000.
+- a. Zwischenentscheide im Sinne von Art. 237 ZPO,
+- b. prozessleitende Verfügungen, für die Gerichtsgebühren festgesetzt werden.
 
-4
+<sup>2</sup> Für Ablehnungsverfahren, Berichtigungs- und Erläuterungsbegehren beträgt die Gebühr Fr. 200 bis Fr. 10 000.
 
-Verordnung über die Anwaltsgebühren (AnwGebV)
+###### § 11 Zuschläge und Reduktion
 
-215.3
+<sup>1</sup> Der Anspruch auf die Gebühr entsteht mit der Erarbeitung der Begründung oder Beantwortung der Klage oder des Rechtsmittels. Die Gebühr deckt auch den Aufwand für die Teilnahme an der Hauptverhandlung ab.
 
-2
+<sup>2</sup> Für die Teilnahme an zusätzlichen Verhandlungen und für weitere notwendige Rechtsschriften wird ein Einzelzuschlag von je höchstens der Hälfte der Gebühr nach Abs. 1 bzw. nach § 13 oder ein Pauschalzuschlag berechnet.
 
-Zur Grundgebühr werden Zuschläge berechnet:
-a. für jede zusätzliche Verhandlung (Vorverhandlung, Vergleichsverhandlung, vorgängige Beweiserhebung),
-b. für jede weitere notwendige Rechtsschrift,
-c. für über den ersten Tag hinausgehende Verhandlungstage, wie Ergänzungs- oder Beweisverhandlungen.
-3 § 11 Abs. 2 und 3 sind analog anwendbar.
-§ 18. 1 Im Berufungsverfahren wird die Gebühr grundsätzlich Rechtsmittelnach den für die Vorinstanz geltenden Regeln bemessen. Dabei wird verfahren
-auch berücksichtigt, ob das Urteil vollumfänglich oder nur teilweise a. Berufung
-angefochten worden ist.
-2 Sind im Berufungsverfahren nur privatrechtliche Ansprüche strittig, die adhäsionsweise geltend gemacht worden sind, richtet sich die
-Gebühr nach § 9.
-§ 19. 1 Im Beschwerdeverfahren beträgt die Gebühr Fr. 300 bis b. Beschwerde
-Fr. 12 000.
-2 Sind Kostenauflage, Entschädigungsansprüche oder die Einziehung verwertbarer Sach- oder Barwerte Gegenstand der Beschwerde,
-richtet sich die Gebühr nach § 9.
-§ 20. 1 Im Revisionsverfahren beträgt die Gebühr Fr. 300 bis c. Revision
-Fr. 12 000.
-2 Entscheidet die Revisionsinstanz in der Sache neu, gelten die Ansätze für das ursprüngliche Verfahren.
+<sup>3</sup> Die Summe der Einzelzuschläge bzw. der Pauschalzuschlag beträgt in der Regel höchstens die Gebühr nach Abs. 1 bzw. nach § 13.
 
-D. Weitere Bestimmungen
-§ 21. In Verfahren der Justizverwaltung bemisst sich die Gebühr Justiznach dem notwendigen Zeitaufwand der Vertretung. Es gelten die verwaltung
-Ansätze gemäss § 3.
-§ 22. 1 Notwendige Auslagen sind namentlich bezahlte Gerichts- Auslagen
-kosten, Reisespesen, Porti, Kosten für Telekommunikation und Fotokopien.
-2 Die Rechnungsstellung wird nicht entschädigt.
-§ 23. 1 Die Gebühr für die unentgeltliche Rechtsbeiständin oder Unentgeltliche
-den unentgeltlichen Rechtsbeistand oder die amtliche Verteidigung oder amtliche
-Rechtsberechnet sich nach dieser Verordnung.
-vertretung
+<sup>4</sup> Hat eine Partei ihre Vertretung eingehend über den Fall informiert (Instruktion) und wird der Prozess in der Folge durch Vergleich, Rückzug oder Anerkennung erledigt, wird die Gebühr auf die Hälfte bis einen Viertel herabgesetzt.
 
-1. 1. 11 - 71
+###### § 12 Zeitlich beschränkte Vertretung
 
-5
+<sup>1</sup> Bei Beendigung der Parteivertretung während des hängigen Verfahrens gilt § 11 sinngemäss.
 
-215.3
+<sup>2</sup> Bei Übernahme der Vertretung nach Einleitung des Verfahrens ist die Gebühr entsprechend der Verminderung des Zeitbedarfs herabzusetzen.
 
-Verordnung über die Anwaltsgebühren (AnwGebV)
+<sup>3</sup> Wird die Vertretung erst vor einer Rechtsmittelinstanz übernommen, kann von der Gebührenherabsetzung nach § 13 Abs. 1 und 2 abgesehen werden.
 
-2 Sie wird festgesetzt, nachdem die Anwältin oder der Anwalt dem
-Gericht oder der Strafverfolgungsbehörde eine Aufstellung über den
-Zeitaufwand und die Auslagen vorgelegt hat. Mit dieser Aufstellung
-kann ein Antrag zur Höhe der beanspruchten Vergütung verbunden
-werden.
-3 Akontozahlungen können in begründeten Fällen ausgerichtet
-werden.
+###### § 13 Berufung und Beschwerde
 
-E. Schlussbestimmungen
-Aufhebung
-bisherigen
-Rechts
+<sup>1</sup> Im Berufungs- oder Beschwerdeverfahren bemisst sich die Gebühr nach Massgabe dessen, was vor der Rechtsmittelinstanz noch im Streit liegt.
 
-§ 24. Die Verordnung über die Anwaltsgebühren vom 21. Juni
-2006 wird unter Vorbehalt von § 25 aufgehoben.
+<sup>2</sup> Bei endgültiger Streiterledigung wird die Gebühr auf einen Drittel bis zwei Drittel herabgesetzt.
 
-Übergangsbestimmung
+<sup>3</sup> In besonderen Fällen, namentlich bei starker Inanspruchnahme des Novenrechts, kann auf die Herabsetzung verzichtet werden.
 
-§ 25. Finden auf ein Verfahren weiterhin die Bestimmungen des
-kantonalen Prozessrechts Anwendung, gilt die bisherige Anwaltsgebührenverordnung.
+<sup>4</sup> In Beschwerdeverfahren ohne endgültige Streiterledigung wird die Gebühr auf einen Fünftel bis auf die Hälfte herabgesetzt.
 
-1
+###### § 14 Revision
 
-OS 65, 898; Begründung siehe ABl Nr. 39 vom 1. Oktober 2010.
-Inkrafttreten: 1. Januar 2011.
-3 LS 215.1.
-4 SR 272.
-5 SR 291.
-6 SR 312.0.
-7 SR 0.277.12.
-2
+<sup>1</sup> Entscheidet die Revisionsinstanz in der Sache neu, gelten die Ansätze des ursprünglichen Verfahrens.
 
-6
+<sup>2</sup> Wird ein Revisionsbegehren abgewiesen, wird die Gebühr auf einen bis zwei Drittel herabgesetzt.
+
+###### § 15 Schiedsgerichtsbarkeit
+
+<sup>1</sup> In Gerichtsverfahren, bei denen das staatliche Gericht in einer Schiedssache mitwirkt, beträgt die Grundgebühr in der Regel Fr. 50 bis Fr. 16 000.
+
+<sup>2</sup> Die Gebühr wird auf zwei Drittel bis einen Fünftel herabgesetzt
+
+- a. bei vorsorglichen und sichernden Massnahmen nach Art. 374 ZPO und Art. 183 Abs. 2 des Bundesgesetzes vom 17. September 1987 über das Internationale Privatrecht[^7],
+- b. für Anerkennungs- und Vollstreckungsverfahren nach dem Übereinkommen vom 10. Juni 1958 über die Anerkennung und Vollstreckung ausländischer Schiedssprüche (New Yorker Abkommen)[^8].
+
+<sup>3</sup> In Rechtsmittelverfahren gegen Schiedsurteile richtet sich die Grundgebühr nach §§ 4 oder 5.
+
+# C. Strafprozess
+
+###### § 16 Vorverfahren
+
+<sup>1</sup> Im Vorverfahren nach Art. 299 ff. StPO[^5] bemisst sich die Gebühr nach dem notwendigen Zeitaufwand der Vertretung. Es gelten die Ansätze gemäss § 3.
+
+<sup>2</sup> Wird eine Anklage erhoben, wird die Gebühr vom Gericht zugesprochen, andernfalls von den Strafverfolgungsbehörden.
+
+###### § 17 Strafprozess
+
+<sup>1</sup> Für die Führung eines Strafprozesses einschliesslich Vorbereitung des Parteivortrags und Teilnahme an der Hauptverhandlung beträgt die Grundgebühr in der Regel:
+
+- a. vor den Einzelgerichten Fr. 600 bis Fr. 8000,
+- b. vor den Bezirksgerichten Fr. 1000 bis Fr. 28 000.
+
+<sup>2</sup> Zur Grundgebühr werden Zuschläge berechnet:
+
+- a. für jede zusätzliche Verhandlung (Vorverhandlung, Vergleichsverhandlung, vorgängige Beweiserhebung),
+- b. für jede weitere notwendige Rechtsschrift,
+- c. für über den ersten Tag hinausgehende Verhandlungstage, wie Ergänzungs- oder Beweisverhandlungen.
+
+<sup>3</sup> § 11 Abs. 2 und 3 sind analog anwendbar.
+
+###### § 18 Rechtsmittelverfahren – a. Berufung
+
+<sup>1</sup> Im Berufungsverfahren wird die Gebühr grundsätzlich nach den für die Vorinstanz geltenden Regeln bemessen. Dabei wird auch berücksichtigt, ob das Urteil vollumfänglich oder nur teilweise angefochten worden ist.
+
+<sup>2</sup> Sind im Berufungsverfahren nur privatrechtliche Ansprüche strittig, die adhäsionsweise geltend gemacht worden sind, richtet sich die Gebühr nach § 9.
+
+###### § 19 b. Beschwerde
+
+<sup>1</sup> Im Beschwerdeverfahren beträgt die Gebühr Fr. 300 bis Fr. 12 000.
+
+<sup>2</sup> Sind Kostenauflage, Entschädigungsansprüche oder die Einziehung verwertbarer Sach- oder Barwerte Gegenstand der Beschwerde, richtet sich die Gebühr nach § 9.
+
+###### § 20 c. Revision
+
+<sup>1</sup> Im Revisionsverfahren beträgt die Gebühr Fr. 300 bis Fr. 12 000.
+
+<sup>2</sup> Entscheidet die Revisionsinstanz in der Sache neu, gelten die Ansätze für das ursprüngliche Verfahren.
+
+# D. Weitere Bestimmungen
+
+###### § 21 Justizverwaltung
+
+In Verfahren der Justizverwaltung bemisst sich die Gebühr nach dem notwendigen Zeitaufwand der Vertretung. Es gelten die Ansätze gemäss § 3.
+
+###### § 22 Auslagen
+
+<sup>1</sup> Notwendige Auslagen sind namentlich bezahlte Gerichtskosten, Reisespesen, Porti, Kosten für Telekommunikation und Fotokopien.
+
+<sup>2</sup> Die Rechnungsstellung wird nicht entschädigt.
+
+###### § 23 Unentgeltliche oder amtliche Rechtsvertretung
+
+<sup>1</sup> Die Gebühr für die unentgeltliche Rechtsbeiständin oder den unentgeltlichen Rechtsbeistand oder die amtliche Verteidigung berechnet sich nach dieser Verordnung.
+
+<sup>2</sup> Sie wird festgesetzt, nachdem die Anwältin oder der Anwalt dem Gericht oder der Strafverfolgungsbehörde eine Aufstellung über den Zeitaufwand und die Auslagen vorgelegt hat. Mit dieser Aufstellung kann ein Antrag zur Höhe der beanspruchten Vergütung verbunden werden.
+
+<sup>3</sup> Akontozahlungen können in begründeten Fällen ausgerichtet werden.
+
+# E. Schlussbestimmungen
+
+###### § 24 Aufhebung bisherigen Rechts
+
+Die Verordnung über die Anwaltsgebühren vom 21. Juni 2006 wird unter Vorbehalt von § 25 aufgehoben.
+
+###### § 25 Übergangsbestimmung
+
+Finden auf ein Verfahren weiterhin die Bestimmungen des kantonalen Prozessrechts Anwendung, gilt die bisherige Anwaltsgebührenverordnung.
+
+# Übergangsbestimmung zur Änderung vom 4. Dezember 2013
+
+(OS 69, 473)
+
+Der Stundenansatz gemäss § 3 zweiter Halbsatz gilt für Aufwendungen, die nach dem Inkrafttreten der Verordnungsänderung erfolgen.
+
+[^1]: OS 65, 898; Begründung siehe ABl 2010, 2007.
+[^2]: Inkrafttreten: 1. Januar 2011.
+[^3]: LS 215.1.
+[^4]: SR 272.
+[^5]: SR 312.0.
+[^6]: Fassung gemäss B vom 4. Dezember 2013 (OS 69, 473; ABl 2013-12-20). In Kraft seit 1. Januar 2015.
+[^7]: SR 291.
+[^8]: SR 0.277.12.
