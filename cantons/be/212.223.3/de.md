@@ -3,411 +3,397 @@ jurisdiction: "BE"
 number: "212.223.3"
 title: "Gebührenreglement der Bernischen BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/133270/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/133276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23744"
 format: "pdf"
 ---
 
+1
+
 212.223.3
-21. Oktober 2011
 
-Gebührenreglement
-der Bernischen BVG- und Stiftungsaufsicht
+Gebührenreglement der Bernischen BVG- und Stiftungsaufsicht (GebR
+BBSA)
+vom 20.08.2014 (Stand 01.01.2015)
+
 Der Aufsichtsrat der Bernischen BVG- und Stiftungsaufsicht,
-gestützt auf Artikel 6 Absatz 2 Buchstabe c der Verordnung vom 30. März 2011 über die Aufsicht über die
-Vorsorgeeinrichtungen, die Stiftungen und die Familienausgleichskassen (AVSFV) [BSG 212.223.2],
+gestützt auf Artikel 7 Absatz 2 Buchstabe c des Gesetzes vom 17. März 2014
+über die Bernische BVG- und Stiftungsaufsicht (BBSAG) 1),
 beschliesst:
-1. Gegenstand
+
+1 Gegenstand
 Art. 1
-Dieses Reglement bestimmt die Gebühren, die die Bernische BVG- und Stiftungsaufsicht (BBSA) für ihre
-Tätigkeiten erhebt.
-2. Gebühren für Dienstleistungen
-Art. 2
-Grundsatz
-1 Die BBSA erhebt für ihre Dienstleistungen Gebühren.
-2 Die Gebühren werden bei Rechnungsstellung oder Eröffnung der Verfügung fällig. Sie sind innert 30
-
-Tagen zu bezahlen.
-Art. 3
-Dienstleistungen
-Als Dienstleistungen gelten insbesondere
+1
+Dieses Reglement bestimmt
 a
-
-der Erlass von Verfügungen,
-
 b
 
-Abklärungen im Zusammenhang mit aufsichtsrechtlichen Eingaben,
+die Gebühren, die die Bernische BVG- und Stiftungsaufsicht (BBSA) für
+ihre Tätigkeiten erhebt, und
+den anteilsmässigen Bezug der Oberaufsichtsabgabe von den einzelnen
+Vorsorgeeinrichtungen.
 
-c
+2 Gebühren für Dienstleistungen und spezielle Tätigkeiten
+Art. 2
+Grundsatz
+1
+Die BBSA erhebt für ihre Dienstleistungen und speziellen Tätigkeiten Gebühren.
+2
 
-die Prüfung von Verträgen,
+Mit der Gebühr werden die Kosten für das Erbringen der Dienstleistungen und
+speziellen Tätigkeiten gedeckt.
+3
 
-d
-
-die Vorprüfung von Reglementen und Urkunden und deren Änderungen,
-
-e
-
-die Anordnung von aufsichtsrechtlichen Massnahmen.
-
+Die Gebühren werden bei Rechnungsstellung oder Eröffnung der Verfügung
+fällig. Sie sind innert 30 Tagen zu bezahlen.
+Art. 3
+Dienstleistungen und spezielle Tätigkeiten
+1
+Die Definition von Dienstleistungen und speziellen Tätigkeiten richtet sich
+nach Artikel 15 Absatz 1 BBSAG.
 Art. 4
 Gebührenhöhe
-1 Die Gebührenhöhe richtet sich nach den Tarifen im Anhang.
-2 Ist im Anhang ein Rahmentarif festgelegt, so setzt die BBSA die Gebühren innerhalb des Rahmens
+1
+Die Gebührenhöhe richtet sich nach den Tarifen im Anhang.
+1)
 
-anhand des Zeitaufwands fest.
-3 Für Dienstleistungen, für die im Anhang kein Tarif oder kein Tarifrahmen festgelegt ist, bemisst sich die
+BSG 212.223
+* Änderungstabellen am Schluss des Erlasses
+14-91
 
-Gebühr nach dem Zeitaufwand.
-4 Der Stundenansatz für die Gebühren beträgt je nach Funktionsstufe der ausführenden Person zwischen
+212.223.3
 
-100 und 200 Franken.
+2
+
+2
+
+Ist im Anhang ein Rahmentarif festgelegt, so setzt die BBSA die Gebühren innerhalb des Rahmens anhand des Zeitaufwands fest.
+3
+
+Für Dienstleistungen und spezielle Tätigkeiten, für die im Anhang kein Tarif
+oder kein Tarifrahmen festgelegt ist, bemisst sich die Gebühr nach dem Zeitaufwand.
+4
+
+Der Stundenansatz für die Gebühren beträgt je nach Funktionsstufe der ausführenden Person zwischen 100 und 200 Franken.
 Art. 5
 Gebührenzuschlag
-1 Gibt eine beaufsichtigte Institution Anlass zu einer ausserordentlichen Kontrolle oder zu aufwändigen
+1
+Gibt eine beaufsichtigte Institution Anlass zu einer ausserordentlichen
+Kontrolle oder zu aufwändigen Abklärungen, die mit den Gebühren gemäss Anhang nicht gedeckt werden, erhebt die BBSA einen Gebührenzuschlag von
+2'000 bis 100'000 Franken.
+2
 
-Abklärungen, die mit den Gebühren gemäss Anhang nicht gedeckt werden, erhebt die BBSA einen
-Gebührenzuschlag von 2000 bis 100 000 Franken.
-2 Der Zuschlag wird nach Zeitaufwand festgesetzt. Der Stundenansatz richtet sich nach Artikel 4 Absatz
+Der Zuschlag wird nach Zeitaufwand festgesetzt. Der Stundenansatz richtet
+sich nach Artikel 4 Absatz 4.
 
-4.
-
-3. Jährliche Grundgebühr
+3 Jährliche Grundgebühr
 3.1 Grundsatz
 Art. 6
-1 Die BBSA erhebt von den Beaufsichtigten eine jährliche Grundgebühr.
-2 Die jährliche Grundgebühr wird nach Eingang der Jahresberichterstattung in Rechnung gestellt. Sie wird
+1
+Die BBSA erhebt von den Beaufsichtigten eine jährliche Grundgebühr.
+2
 
-bei Rechnungsstellung fällig und ist innert 30 Tagen zu bezahlen.
-3.2 Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge
-dienen
+a
+
+Die jährliche Grundgebühr dient
+
+der Deckung der Kosten für die Prüfung der Jahresberichterstattung der
+beaufsichtigten Institutionen,
+b
+der Äufnung des Reservefonds,
+c
+der Rückerstattung des Dotationskapitals und
+d
+der Deckung der übrigen Kosten wie Infrastruktur- und Organisationskosten, die nicht durch die Einnahme von Gebühren für Dienstleistungen und
+spezielle Tätigkeiten gedeckt sind.
+3
+Die jährliche Grundgebühr wird nach Eingang der Jahresberichterstattung in
+Rechnung gestellt. Sie wird bei Rechnungsstellung fällig und ist innert 30 Tagen zu bezahlen.
+
+3
+
+212.223.3
+
+3.2 Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck
+der beruflichen Vorsorge dienen
 Art. 7
 Zusammensetzung
-Die jährliche Grundgebühr setzt sich aus einem fixen Grundansatz von 300 Franken, einem variablen
-Ansatz und der Oberaufsichtsgebühr zusammen.
+1
+Die jährliche Grundgebühr setzt sich aus einem fixen Grundansatz von 300
+Franken und einem variablen Ansatz zusammen.
 Art. 8
 Variabler Ansatz
+1
 Der variable Ansatz bemisst sich nach der Bilanzsumme:
 Bilanzsumme in CHF
 
 CHF
 
-bis 100 000
+bis 100'000
 
-330
+180
 
-100 001 bis 500 000
+100'001 bis 500'000
 
-1 000
+600
 
-500 001 bis 1 000 000
+500'001 bis 1'000'000
 
-1 500
+1100
 
-1 000 001 bis 5 000 000
+1'000'001 bis 5'000'000
 
-2 000
+1700
 
-5 000 001 bis 10 000 000
+5'000'001 bis 10'000'000
 
-2 500
+2250
 
-10 000 001 bis 20 000 000
+10'000'001 bis 20'000'000
 
-3 750
+3350
 
-20 000 001 bis 50 000 000
+20'000'001 bis 50'000'000
 
-4 500
+4050
 
-50 000 001 bis 100 000 000
+50'000'001 bis 100'000'000
 
-5 250
+4700
 
-100 000 001 bis 250 000 000
+100'000'001 bis 250'000'000
 
-6 500
+5850
 
-250 000 001 bis 500 000 000
+250'000'001 bis 500'000'000
 
-8 000
+7200
 
-500 000 001 bis 1 000 000 000
+500'000'001 bis 1'000'000'000
 
-10 000
+9000
 
-1 000 000 001 bis 5 000 000 000
+1'000'000'001 bis 5'000'000'000
 
-15 000
+12000
 
-5 000 000 001 bis 10 000 000 000
+5'000'000'001 bis 10'000'000'000
 
-20 000
+15000
 
-10 000 000 001 bis 15 000 000 000
+10'000'000'001 bis 15'000'000'000
 
-25 000
+20000
 
-15 000 000 001 bis 20 000 000 000
+15'000'000'001 bis 20'000'000'000
 
-30 000
+25000
 
-20 000 000 001 bis 25 000 000 000
+20'000'000'001 bis 25'000'000'000
 
-35 000
+30000
 
-25 000 000 001 bis 30 000 000 000
+25'000'000'001 bis 30'000'000'000
 
-40 000
+35000
 
-ab 30 000 000 001
+212.223.3
 
-45 000
+4
 
-Art. 9
-Oberaufsichtsgebühr
-Die Höhe der Oberaufsichtsgebühr bemisst sich nach Artikel 7 Absatz 1 der Verordnung vom 10. und 22.
-Juni 2011 über die Aufsicht in der beruflichen Vorsorge (BVV1) [SR 831.435.1].
+Bilanzsumme in CHF
+
+CHF
+
+ab 30'000'000'001
+
+40000
+
 3.3 Klassische Stiftungen
-Art. 10
+Art. 9
 Zusammensetzung
-
-Die jährliche Grundgebühr setzt sich aus einem fixen Grundansatz von 180 Franken und einem variablen
-Ansatz zusammen.
-Art. 11
+1
+Die jährliche Grundgebühr setzt sich aus einem fixen Grundansatz von 180
+Franken und einem variablen Ansatz zusammen.
+Art. 10
 Variabler Ansatz
+1
 Der variable Ansatz bemisst sich nach der Bilanzsumme:
 Bilanzsumme in CHF
 
 CHF
 
-bis 100 000
+bis 100'000
 
-300
+150
 
-100 001 bis 500 000
+100'001 bis 500'000
 
-500
+350
 
-500 001 bis 1 000 000
+500'001 bis 1'000'000
 
-700
+570
 
-1 000 001 bis 5 000 000
+1'000'001 bis 5'000'000
 
-1000
+870
 
-5 000 001 bis 10 000 000
+5'000'001 bis 10'000'000
 
-1500
+1350
 
-10 000 001 bis 20 000 000
+10'000'001 bis 20'000'000
 
-2000
+1850
 
-20 000 001 bis 100 000 000
+20'000'001 bis 100'000'000
 
-2500
+2300
 
-100 000 001 bis 500 000 000
+100'000'001 bis 500'000'000
 
-3000
+2850
 
-ab 500 000 001
+ab 500'000'001
 
-3500
+3300
 
 3.4 Familienausgleichskassen
-Art. 12
-Die jährliche Grundgebühr beträgt für jede Familienausgleichskasse 1570 Franken.
-4. Schlussbestimmungen
-Art. 13
-1 Dieses Reglement tritt am 1. Januar 2012 in Kraft.
-2 Es wird in die Bernische Amtliche Gesetzessammlung aufgenommen.
+Art. 11
+1
+Die jährliche Grundgebühr beträgt für jede Familienausgleichskasse 1'200
+Franken.
 
-Bern, 21. Oktober 2011
-Im Namen des Aufsichtsrates
-Der Präsident: Gerber
-Anhang
-zu Artikel 4
-CHF
+5
+
+212.223.3
+
+4 Oberaufsichtsabgabe
+Art. 12
+1
+Der anteilsmässige Bezug der jährlichen Oberaufsichtsabgabe von den einzelnen Vorsorgeeinrichtungen und die Höhe des Anteils richten sich nach Artikel 16 BBSAG.
+2
+
+Der Anteil der einzelnen Vorsorgeeinrichtung an der jährlichen Oberaufsichtsabgabe wird innert 30 Tagen, nachdem die Oberaufsichtskommission Berufliche Vorsorge die Höhe der Oberaufsichtsabgabe der BBSA mitgeteilt hat, in
+Rechnung gestellt. Er wird bei Rechnungsstellung fällig und ist innert 30 Tagen
+zu bezahlen.
+
+5 Übergangs- und Schlussbestimmungen
+Art. 13
+Anwendbare jährliche Grundgebühr
+1
+Für die Grundgebühr des Jahres 2015 ist die im Jahr 2015 geltende Gebührenregelung anwendbar.
+2
+
+Für die Grundgebühr der Jahre 2012 bis und mit 2014 ist die in diesen Jahren
+geltende Gebührenregelung anwendbar.
+Art. 14
+Aufhebung eines Erlasses
+1
+Das Gebührenreglement der Bernischen BVG- und Stiftungsaufsicht vom 21.
+Oktober 2011 (BSG 212.223.3) wird aufgehoben.
+Art. 15
+Inkrafttreten
+1
+Dieses Reglement tritt am 1. Januar 2015 in Kraft.
+2
+
+Es wird in die Bernische Amtliche Sammlung aufgenommen.
+
+A1 Anhang 1: zu Artikel 4
+Art. A1-1
+1
 
 1.
 
-Tarife für alle beaufsichtigten
-Institutionen
-
-1.1
-
-1. Mahnung für Einreichung von
-Unterlagen (insbesondere
-Jahresberichterstattung oder
-Teilen davon oder andere
-Dokumente)
-
-1.2
-
-2. Mahnung für Einreichung von 150
-Unterlagen (insbesondere
-Jahresberichterstattung oder
-Teilen davon oder andere
-Dokumente) mit Androhung von
-aufsichtsrechtlichen Massnahmen
-
+Tarife für alle beaufsichtigten Institutionen
+1.1 1. Mahnung für Einreichung von Unterlagen (insbesondere Jahresberichterstattung oder Teilen davon oder andere Dokumente): CHF
 100
+
+212.223.3
 
 2.
 
-Rahmentarife für
-Vorsorgeeinrichtungen und
-Einrichtungen, die nach ihrem
-Zweck der beruflichen
-Vorsorge dienen
-
-2.1
-
-Aufsichtsunterstellung (inkl.
-Prüfung der Urkunde) oder
-Aufsichtsabgabe
-
-900–5000
-
-2.2
-
-Eintrag ins Register der
-beruflichen Vorsorge oder
-Löschung des Registereintrags
-(inkl. Genehmigung
-Schlussbericht)
-
-300–5000
-
-2.3
-
-Vorprüfung von Urkunden oder
-deren Änderungen oder
-Genehmigung von Änderungen
-der Urkunde
-
-450–5000
-
-2.4
-
-Vorprüfung, Prüfung oder
-Genehmigung von Reglementen
-oder deren Änderungen
-
-300–10 000
-
-2.5
-
-Fusion, Aufhebung oder
-Gesamtliquidation
-
-900–30 000
-
-2.6
-
-Teilliquidation
-
-900–20 000
-
-2.7
-
-Androhung oder Verhängung von 450–30 000
-aufsichtsrechtlichen Massnahmen
-
 3.
-
-Rahmentarife für klassische
-Stiftungen
-
-3.1
-
-Aufsichtsunterstellung (inkl.
-Prüfung der Urkunde) oder
-Aufsichtsabgabe
-
-900–3000
-
-3.2
-
-Vorprüfung von Urkunden oder
-deren Änderungen oder
-Genehmigung von Änderungen
-der Urkunde
-
-600–3000
-
-3.3
-
-Vorprüfung oder Prüfung von
-Reglementen oder deren
-Änderungen
-
-200–3000
-
-3.4
-
-Fusion, Aufhebung oder
-Gesamtliquidation
-
-900–5000
-
-3.5
-
-Androhung oder Verhängung von 450–3000
-aufsichtsrechtlichen Massnahmen
-
-3.6
-
-Befreiung von der Pflicht zur
-Bezeichnung einer
-Revisionsstelle
 
 4.
 
-Rahmentarife für
-Familienausgleichskassen
+6
 
-4.1
+1.2 2. Mahnung für Einreichung von Unterlagen (insbesondere Jahresberichterstattung oder Teilen davon oder andere Dokumente) mit
+Androhung von aufsichtsrechtlichen Massnahmen: CHF 150
+Rahmentarife für Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen
+2.1 Aufsichtsunterstellung (inkl. Prüfung der Urkunde) oder Aufsichtsabgabe: CHF 900–5000
+2.2 Eintrag ins Register der beruflichen Vorsorge oder Löschung des Registereintrags (inkl. Genehmigung Schlussbericht): CHF 300–5000
+2.3 Vorprüfung von Urkunden oder deren Änderungen oder Genehmigung von Änderungen der Urkunde: CHF 450–5000
+2.4 Vorprüfung, Prüfung oder Genehmigung von Reglementen oder deren Änderungen: CHF 300–10000
+2.5 Fusion, Aufhebung oder Gesamtliquidation: CHF 900–30000
+2.6 Teilliquidation: CHF 900–20000
+2.7 Androhung oder Verhängung von aufsichtsrechtlichen Massnahmen:
+CHF 450–30000
+Rahmentarife für klassische Stiftungen
+3.1 Aufsichtsunterstellung (inkl. Prüfung der Urkunde) oder Aufsichtsabgabe: CHF 900–3000
+3.2 Vorprüfung von Urkunden oder deren Änderungen oder Genehmigung von Änderungen der Urkunde: CHF 600–3000
+3.3 Vorprüfung oder Prüfung von Reglementen oder deren Änderungen:
+CHF 200–3000
+3.4 Fusion, Aufhebung oder Gesamtliquidation: CHF 900–5000
+3.5 Androhung oder Verhängung von aufsichtsrechtlichen Massnahmen:
+CHF 450–3000
+3.6 Befreiung von der Pflicht zur Bezeichnung einer Revisionsstelle:
+CHF 200–1000
+Rahmentarife für Familienausgleichskassen
+4.1 Anerkennung als Familienausgleichskasse (inkl. Statuten-/Reglementsprüfung): CHF 720–3000
+4.2 Zulassung als Familienausgleichskasse (inkl. Statuten-/Reglementsprüfung): CHF 540–3000
+4.3 Vorprüfung oder Prüfung von Statuten/Reglementen oder deren Änderungen: CHF 360–3000
+4.4 Fusion oder Auflösung: CHF 540–3000
+4.5 Androhung oder Verhängung von aufsichtsrechtlichen Massnahmen:
+CHF 450–3000
 
-Anerkennung als
-Familienausgleichskasse (inkl.
-Statuten-/Reglementsprüfung)
+7
+Bern, 20. August 2014
 
-720–3000
+212.223.3
+Im Namen des Aufsichtsrates
+Der Präsident: Gerber
 
-4.2
+212.223.3
 
-Zulassung als
-Familienausgleichskasse (inkl.
-Statuten-/Reglementsprüfung)
+8
 
-540–3000
+Änderungstabelle - nach Beschluss
+Beschluss
+20.08.2014
 
-200–1000
+Inkrafttreten
+01.01.2015
 
-4.3
+Element
+Erlass
 
-Vorprüfung oder Prüfung von
-360–3000
-Statuten/Reglementen oder deren
-Änderungen
+Änderung
+Erstfassung
 
-4.4
+BAG-Fundstelle
+14-91
 
-Fusion oder Auflösung
+9
 
-4.5
+212.223.3
 
-Androhung oder Verhängung von 450–3000
-aufsichtsrechtlichen Massnahmen
+Änderungstabelle - nach Artikel
+Element
+Erlass
 
-Anhang
-21.10.2011 R
-BAG 11–119, in Kraft am 1. 1. 2012
+Beschluss
+20.08.2014
 
-540–3000
+Inkrafttreten
+01.01.2015
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+14-91
