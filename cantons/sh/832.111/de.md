@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/71181/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/71182/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -563,7 +563,7 @@ Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung a
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2015
 
 11
 
@@ -574,7 +574,7 @@ Verordnung über den Vollzug des Krankenversicherungsgesetzes
 Anhang
 
 Durchführung der Prämienverbilligung im
-Jahre 2014 36)
+Jahre 2015 38)
 1.
 
 Berechnungsgrundlagen, ordentliches
@@ -582,21 +582,15 @@ Verfahren
 
 Die Richtprämien gemäss § 11 des Dekretes (Jahresprämien)
 werden für die Prämienregion 1 (Stadt Schaffhausen und Gemeinde Neuhausen am Rheinfall) wie folgt festgelegt:
-a) Personen der Jahrgänge 1988 und älter
-Fr. 3’998.—
-b) Personen der Jahrgänge 1989 - 1995
-Fr. 3’249.—
-c) Kinder (Jahrgänge 1996 und jünger)
-Fr. 938.—
-2 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden) gelten folgende Richtprämien:
-a) Personen der Jahrgänge 1988 und älter
-Fr. 3’713.—
-b) Personen der Jahrgänge 1989 - 1995
-Fr. 2'970.—
-c) Kinder (Jahrgänge 1996 und jünger)
-Fr. 867.—
-3 Zur Bestimmung des anrechenbaren Einkommens im Sinne von
-§ 12 des Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2014 verfügbar
+a) Personen der Jahrgänge 1989 und älter
+Fr. 4‘162.-b) Personen der Jahrgänge 1990 - 1996
+Fr. 3’375.-c) Kinder (Jahrgänge 1997 und jünger)
+Fr. 979.-2 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden) gelten folgende Richtprämien:
+a) Personen der Jahrgänge 1989 und älter
+Fr. 3’886.-b) Personen der Jahrgänge 1990 - 1996
+Fr. 3‘132.-c) Kinder (Jahrgänge 1997 und jünger)
+Fr. 908.-3 Zur Bestimmung des anrechenbaren Einkommens im Sinne von
+§ 12 des Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2015 verfügbar
 sind.
 1
 
@@ -608,28 +602,18 @@ Antragsformulare sind durch die AHV-Ausgleichskasse in der
 Prämienregion 1 zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares Einkommen im Sinne von § 12
 des Dekrets über den Vollzug des Krankenversicherungsgesetzes
 die folgenden Grenzwerte unterschreitet:
-a) Alleinstehende Jahrgang 1988 und älter
-Fr. 25'990.—
-b) Alleinstehende Jahrgang 1989 bis 1993
-Fr. 20'995.—
-c)
-Verheiratete (gemeinsam besteuert)
-Fr. 52'640.—
-d) Zuschlag pro Kind Jahrgang 1996 und jünger Fr. 6'250.—
-e) Zuschlag pro Kind Jahrgang 1994 / 1995
-Fr. 21'660.—
-2 Für die Prämienregion 2 gelten folgende Grenzwerte:
-a) Alleinstehende Jahrgang 1988 und älter
-Fr. 24'090.—
-b) Alleinstehende Jahrgang 1989 bis 1993
-Fr. 19'135.—
-c)
-Verheiratete (gemeinsam besteuert)
-Fr. 48'840.—
-d) Zuschlag pro Kind Jahrgang 1996 und jünger Fr. 5'780.—
-e) Zuschlag pro Kind Jahrgang 1994 / 1995
-Fr. 19'800.—
-1
+a) Alleinstehende Jahrgang 1989 und älter
+Fr. 27‘080.-b) Alleinstehende Jahrgang 1990 bis 1994
+Fr. 21‘835.-c) Verheiratete (gemeinsam besteuert)
+Fr. 54‘830.-d) Zuschlag pro Kind Jahrgang 1997 und jünger
+Fr. 6'530.-e) Zuschlag pro Kind Jahrgang 1995 / 1996
+Fr. 22‘500.-2 Für die Prämienregion 2 gelten folgende Grenzwerte:
+a) Alleinstehende Jahrgang 1989 und älter
+Fr. 25‘240.-b) Alleinstehende Jahrgang 1990 bis 1994
+Fr. 20‘215.-c) Verheiratete (gemeinsam besteuert)
+Fr. 51‘150.-d) Zuschlag pro Kind Jahrgang 1997 und jünger
+Fr. 6‘055.-e) Zuschlag pro Kind Jahrgang 1995 / 1996
+Fr. 20‘880.-1
 
 12
 
@@ -644,10 +628,10 @@ Verordnung über den Vollzug des Krankenversicherungsgesetzes
 Fristen
 
 Für das Antragsverfahren gelten die folgenden Termine:
-a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2014;
-b) ordentliche Frist zur Einreichung der Anträge: 30. April 2014;
-c) letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2: 15.
-Juni 2014.
+a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2015;
+b) ordentliche Frist zur Einreichung der Anträge: 30. April 2015;
+c) letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2:
+15. Juni 2015.
 
 Fussnoten:
 1) SHR 832.110.
@@ -684,7 +668,7 @@ am 1. Januar 2008 (Amtsblatt 2007, S. 1929, 2008, S. 84).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2015
 
 13
 
@@ -708,6 +692,8 @@ am 1. Juni 2012 (Amtsblatt 2012, S. 745).
 am 1. Januar 2014 (Amtsblatt 2013, S. 1866).
 37) Aufgehoben durch RRB vom 10. Dezember 2013, in Kraft getreten
 am 1. Januar 2014 (Amtsblatt 2013, S. 1866).
+38) Fassung gemäss RRB vom 11. November 2014, in Kraft getreten
+am 1. Januar 2015 (Amtsblatt 2014, S. 1658).
 
 14
 
