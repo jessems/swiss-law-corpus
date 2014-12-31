@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.116"
 title: "Verordnung des Regierungsrates über die Rechtsstellung der sonderpädagogischen Fachpersonen an der Volksschule"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.116/versions/760/show_as_json"
+version: "2015-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.116/versions/2104/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18100"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Rechtsstellung der sonderpädagogischen Fachpersonen an der Volksschule
 
-vom 15.12.2009 (Stand 01.01.2010)
+vom 15.12.2009 (Stand 01.01.2015)
 
 ###### § 1 Geltungsbereich
 
@@ -45,17 +45,17 @@ vom 15.12.2009 (Stand 01.01.2010)
 
 ###### § 6 Weitere Anstellungsbedingungen
 
-<sup>1</sup> Die weiteren Anstellungsbedingungen richten sich nach der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals[^1], mit Ausnahme der §§ 52 bis 54, dem Berufsauftrag und der Verordnung des Grossen Rates über die Besoldung des Staatspersonals[^2]; für die Einstufung und Besoldungsanpassungen gelten die Vorschriften für Lehrpersonen.
+<sup>1</sup> Die weiteren Anstellungsbedingungen richten sich nach der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals[^1], mit Ausnahme von § 52 bis § 54, dem Berufsauftrag und der Verordnung des Grossen Rates über die Besoldung des Staatspersonals[^2]; für die Einstufung und Besoldungsanpassungen gelten die Vorschriften für Lehrpersonen.
 
 ###### § 7 Übergangsbestimmung
 
-<sup>1</sup> Das Pensum von Fachpersonen, die nach altem Recht angestellt worden sind, ist ab Schuljahr 2010/2011 nach neuem Recht zu berechnen.
+<sup>1</sup> Führen die Anwendung der Verordnung des Grossen Rates über die Besoldung der Lehrpersonen[^3] sowie die Änderung dieser Verordnung zu einer tieferen Besoldung als im Vormonat, wird in diejenige Lohnposition des massgebenden Lohnbandes eingestuft, welche mindestens der bisherigen Besoldung entspricht. Der Stufenanstieg wird solange ausgesetzt, bis die ordentliche Anrechnung der Berufserfahrung erreicht ist. Liegt die bisherige Einstufung über dem Maximum des Lohnbandes, wird die bisherige Besoldung als eine separate, nicht veränderbare Lohnposition weitergeführt. \*
 
-<sup>2</sup> Fachpersonen, die vor dem 1. August 2008 angestellt worden sind, werden nach dem vorher geltenden Recht besoldet, sofern ihr Anstellungsentscheid keinen Vorbehalt der Besoldungsanpassung infolge allfälliger Änderung der Besoldungsvorschriften enthält.
+<sup>2</sup> Die Besitzstandswahrung nach Abs. 1 gilt nur bei gleicher Tätigkeit und ununterbrochener Anstellung im thurgauischen Schuldienst. \*
 
-###### § 8 ...[^3]
+###### § 8 ...[^4]
 
-###### § 9 ...[^4]
+###### § 9 ...[^5]
 
 ###### § 10 Inkrafttreten
 
@@ -68,8 +68,11 @@ ABl. 51/2009
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 15.12.2009 | 01.01.2010 | Erstfassung | ABl. 51/2009 |
+| § 7 Abs. 1 | 02.12.2014 | 01.01.2015 | geändert | 49/2014 |
+| § 7 Abs. 2 | 02.12.2014 | 01.01.2015 | geändert | 49/2014 |
 
-[^1]: 177.112
-[^2]: 177.22
-[^3]: Änderung und Aufhebung bisherigen Rechtes, ABl. 2009, Seite 3357.
+[^1]: RB 177.112
+[^2]: RB 177.22
+[^3]: RB 177.250
 [^4]: Änderung und Aufhebung bisherigen Rechtes, ABl. 2009, Seite 3357.
+[^5]: Änderung und Aufhebung bisherigen Rechtes, ABl. 2009, Seite 3357.
