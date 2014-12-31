@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "941.21"
 title: "Energiegesetz"
 lang: "de"
-version: "2005-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/941.21/versions/3289/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/941.21/versions/4331/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15322"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Energiegesetz
 
-Vom 03.03.1991 (Stand 01.07.2005)
+Vom 03.03.1991 (Stand 01.01.2015)
 
 Der Kantonsrat von Solothurn
 
-gestützt auf Artikel 117 und Artikel 114 Absatz 4 der Verfassung des Kantons Solothurn vom 8. Juni 1986
+gestützt auf Artikel 9 des eidgenössischen Energiegesetzes (EnG) vom 26. Juni 1998[^1] und Artikel 117 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^2]
 
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 12. Dezember 1989
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 12. Dezember 1989\*
 
 beschliesst:
 
@@ -95,7 +95,7 @@ Es berücksichtigt allfällige Energiekonzepte und Sachpläne des Bundes, der Na
 
 <sup>1</sup> Die Gemeinden können durch Erschliessungspläne und Reglemente Versorgungsgebiete für Gas- und Wärmeversorgung ausscheiden, die Wärmeversorgung mit Gemeinschaftsanlagen vorschreiben und das Verwenden von bestimmten nicht erneuerbaren Energien in abgegrenzten Versorgungsgebieten ausschliessen.
 
-<sup>2</sup> Das Verfahren richtet sich nach dem Baugesetz[^1].
+<sup>2</sup> Das Verfahren richtet sich nach dem Baugesetz[^3].
 
 ## 2.3. Besondere Massnahmen\*
 
@@ -140,6 +140,14 @@ Es berücksichtigt allfällige Energiekonzepte und Sachpläne des Bundes, der Na
 <sup>2</sup> Der Bau neuer und die Sanierung bestehender beheizter Freiluftbäder sowie der Ersatz und die wesentliche Änderung der technischen Einrichtungen zu deren Beheizung ist nur zulässig, wenn sie ausschliesslich mit erneuerbarer Energien oder mit nicht anderweitig nutzbarer Abwärme betrieben werden.
 
 <sup>3</sup> Elektrische Wärmepumpen dürfen zur Beheizung von Freiluftbädern eingesetzt werden, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste vorhanden ist.
+
+###### § 12<sup>bis</sup>\* Ortsfeste elektrische Widerstandsheizungen
+
+<sup>1</sup> Die Neuinstallation ortsfester elektrischer Widerstandsheizungen zur Gebäudebeheizung ist nicht zulässig.
+
+<sup>2</sup> Der Ersatz von ortsfesten elektrischen Widerstandsheizungen mit Wasserverteilsystem ist nicht zulässig.
+
+<sup>3</sup> Der Regierungsrat regelt durch Verordnung die Ausnahmen.
 
 ###### § 13\* …
 
@@ -195,7 +203,7 @@ Es berücksichtigt allfällige Energiekonzepte und Sachpläne des Bundes, der Na
 - c) erlässt Bestimmungen über Steuererleichterungen (§ 6);
 - d) bestimmt über die Verbindlichkeit von Normen, Richtlinien und Empfehlungen (§ 18);
 - e) errichtet eine Energiefachstelle und bezeichnet die zuständigen Departemente;
-- f)\* leistet auf Grundlage der vom Kantonsrat beschlossenen Globalbudgets Beiträge nach § 5.
+- f)\* leistet auf Grundlage der vom Kantonsrat beschlossenen Globalbudgets Beiträge nach § 5; er kann diese Kompetenz für Beiträge bis maximal 100'000 Franken durch Verordnung an das zuständige Departement delegieren.
 
 <sup>3</sup> Das zuständige Departement
 
@@ -204,11 +212,11 @@ Es berücksichtigt allfällige Energiekonzepte und Sachpläne des Bundes, der Na
 - c) erteilt Ausnahmebewilligungen nach § 17;
 - d) führt die Aufsicht und Kontrolle über den Vollzug dieses Gesetzes durch die Gemeinden.
 
-<sup>4</sup> Die Baubewilligungsbehörden vollziehen die Vorschriften über Wärmeschutz (§ 8), Wärmeanlagen (§ 9), Heizungen im Freien und Freiluftbäder (§ 12) sowie über die verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung in Neubauten (§ 15).\*
+<sup>4</sup> Die Baubewilligungsbehörden vollziehen die Vorschriften über Wärmeschutz (§ 8), Wärmeanlagen (§ 9), Heizungen im Freien und Freiluftbäder (§ 12), ortsfeste elektrische Widerstandsheizungen (§12<sup>bis</sup>) sowie über die verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung in Neubauten (§ 15).\*
 
 ###### § 20 Rechtsschutz
 
-<sup>1</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz vom 15. November 1970[^2] und dem Gesetz über die Gerichtsorganisation vom 13. März 1977[^3].
+<sup>1</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz vom 15. November 1970[^4] und dem Gesetz über die Gerichtsorganisation vom 13. März 1977[^5].
 
 <sup>2</sup> Gegen Verfügungen der Gemeinden kann Beschwerde beim zuständigen Departement geführt werden. Vorbehalten bleibt die Baugesetzgebung.
 
@@ -216,7 +224,7 @@ Es berücksichtigt allfällige Energiekonzepte und Sachpläne des Bundes, der Na
 
 ###### § 20<sup>bis</sup>\* Strafbestimmungen
 
-<sup>1</sup> Widerhandlungen gegen Bestimmungen nach §§ 8, 9, 10, 11, 12, 13<sup>bis</sup> und 15 dieses Gesetzes und den dazugehörigen Vollzugsbestimmungen werden mit Haft oder mit Busse bis zu 40'000 Franken bestraft.
+<sup>1</sup> Widerhandlungen gegen Bestimmungen nach §§ 8, 9, 10, 11, 12, 12<sup>bis</sup>, 13<sup>bis</sup>, 15 und 21<sup>bis</sup> dieses Gesetzes und den dazugehörigen Vollzugsbestimmungen werden mit Haft oder mit Busse bis zu 40'000 Franken bestraft.\*
 
 <sup>2</sup> Fahrlässige Widerhandlungen, Versuch und Gehilfenschaft sind strafbar.
 
@@ -227,6 +235,12 @@ Es berücksichtigt allfällige Energiekonzepte und Sachpläne des Bundes, der Na
 ###### § 21 Übergangsrecht
 
 <sup>1</sup> Zum Zeitpunkt des Inkrafttretens hängige Geschäfte werden nach neuem Recht beurteilt.
+
+###### § 21<sup>bis</sup>\* Übergangsbestimmung
+
+<sup>1</sup> Ortsfeste elektrische Widerstandsheizungen ohne Wasserverteilsystem müssen bis spätestens 31. Dezember 2030 ersetzt werden.
+
+<sup>2</sup> In Härtefällen entscheidet das zuständige Departement.
 
 ###### § 22 Änderung bisherigen Rechts
 
@@ -271,12 +285,19 @@ GS 92, 42
 | 15.12.2004 | 01.07.2005 | § 19 Abs. 3, b) | geändert | - |
 | 15.12.2004 | 01.07.2005 | § 19 Abs. 4 | geändert | - |
 | 15.12.2004 | 01.07.2005 | § 20<sup>bis</sup> | eingefügt | - |
+| 30.11.2014 | 01.01.2015 | Ingress | geändert | GS 2014, 69 |
+| 30.11.2014 | 01.01.2015 | § 12<sup>bis</sup> | eingefügt | GS 2014, 69 |
+| 30.11.2014 | 01.01.2015 | § 19 Abs. 2, f) | geändert | GS 2014, 69 |
+| 30.11.2014 | 01.01.2015 | § 19 Abs. 4 | geändert | GS 2014, 69 |
+| 30.11.2014 | 01.01.2015 | § 20<sup>bis</sup> Abs. 1 | geändert | GS 2014, 69 |
+| 30.11.2014 | 01.01.2015 | § 21<sup>bis</sup> | eingefügt | GS 2014, 69 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.03.1991 | 01.07.1992 | Erstfassung | GS 92, 42 |
+| Ingress | 30.11.2014 | 01.01.2015 | geändert | GS 2014, 69 |
 | Titel 1. | 15.12.2004 | 01.07.2005 | geändert | - |
 | § 1 Abs. 1 | 15.12.2004 | 01.07.2005 | geändert | - |
 | § 1 Abs. 1<sup>bis</sup> | 15.12.2004 | 01.07.2005 | eingefügt | - |
@@ -290,6 +311,7 @@ GS 92, 42
 | § 9<sup>bis</sup> | 15.12.2004 | 01.07.2005 | eingefügt | - |
 | § 11 | 15.12.2004 | 01.07.2005 | totalrevidiert | - |
 | § 12 | 15.12.2004 | 01.07.2005 | totalrevidiert | - |
+| § 12<sup>bis</sup> | 30.11.2014 | 01.01.2015 | eingefügt | GS 2014, 69 |
 | § 13 | 15.12.2004 | 01.07.2005 | aufgehoben | - |
 | § 13<sup>bis</sup> | 15.12.2004 | 01.07.2005 | eingefügt | - |
 | § 14 | 15.12.2004 | 01.07.2005 | aufgehoben | - |
@@ -298,10 +320,16 @@ GS 92, 42
 | § 17 | 15.12.2004 | 01.07.2005 | totalrevidiert | - |
 | § 19 Abs. 1, b) | 15.12.2004 | 01.07.2005 | geändert | - |
 | § 19 Abs. 2, f) | 15.12.2004 | 01.07.2005 | geändert | - |
+| § 19 Abs. 2, f) | 30.11.2014 | 01.01.2015 | geändert | GS 2014, 69 |
 | § 19 Abs. 3, b) | 15.12.2004 | 01.07.2005 | geändert | - |
 | § 19 Abs. 4 | 15.12.2004 | 01.07.2005 | geändert | - |
+| § 19 Abs. 4 | 30.11.2014 | 01.01.2015 | geändert | GS 2014, 69 |
 | § 20<sup>bis</sup> | 15.12.2004 | 01.07.2005 | eingefügt | - |
+| § 20<sup>bis</sup> Abs. 1 | 30.11.2014 | 01.01.2015 | geändert | GS 2014, 69 |
+| § 21<sup>bis</sup> | 30.11.2014 | 01.01.2015 | eingefügt | GS 2014, 69 |
 
-[^1]: BGS 711.1.
-[^2]: BGS 124.11.
-[^3]: BGS 125.12.
+[^1]: SR 730.0.
+[^2]: BGS 111.1.
+[^3]: BGS 711.1.
+[^4]: BGS 124.11.
+[^5]: BGS 125.12.
