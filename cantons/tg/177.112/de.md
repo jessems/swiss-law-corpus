@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.112"
 title: "Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.112/versions/996/show_as_json"
+version: "2015-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.112/versions/1122/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18147"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals
 
-vom 09.12.2003 (Stand 01.06.2014)
+vom 09.12.2003 (Stand 01.01.2015)
 
 # 1. Allgemeine Bestimmungen
 
@@ -625,6 +625,16 @@ vom 09.12.2003 (Stand 01.06.2014)
 
 <sup>3</sup> Mitarbeiterinnen und Mitarbeiter haben alle Aufgaben zu erfüllen, die wesensmässig zu ihrem Tätigkeitsgebiet gehören und die ihnen aufgrund ihrer Kenntnisse und Fähigkeiten von der vorgesetzten Person übertragen werden.
 
+###### § 62a \* Meldung von Unregelmässigkeiten
+
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter sind berechtigt, Unregelmässigkeiten einer vorgesetzten Stelle oder der vom Regierungsrat bezeichneten Meldestelle zu melden. Zulässig sind nur Meldungen, die in gutem Glauben erfolgen.
+
+<sup>2</sup> Wer in gutem Glauben eine Meldung erstattet, verstösst nicht gegen die Treuepflicht und darf deswegen in seiner beruflichen Stellung nicht benachteiligt werden.
+
+<sup>3</sup> Die Meldung wird vertraulich behandelt. Es werden geeignete technische und organisatorische Schutzmassnahmen getroffen, um die Vertraulichkeit zu gewährleisten.
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
+
 ###### § 63 Änderungen des Dienstverhältnisses
 
 <sup>1</sup> Wenn es die betrieblichen Verhältnisse erfordern, kann den Mitarbeiterinnen und Mitarbeitern, mit Ausnahme der auf Amtsdauer gewählten Personen sowie der Auszubildenden, eine andere zumutbare Funktion, eine andere Stelle oder ein anderer Arbeitsort zugewiesen werden.
@@ -890,6 +900,7 @@ ABl. 50/2003
 | § 59 Abs. 2 | 23.11.2010 | 01.01.2011 | geändert | ABl. 47/2010 |
 | § 59 Abs. 3 | 16.01.2006 | 01.01.2006 | geändert | ABl. 3/2006 |
 | § 59 Abs. 4 | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
+| § 62a | 18.11.2014 | 01.01.2015 | eingefügt | ABl. 50/2014 |
 | § 64a | 13.12.2011 | 01.01.2012 | eingefügt | ABl. 51/2011 |
 | § 65 Abs. 1 | 25.09.2012 | 01.01.2013 | geändert | ABl. 40/2012 |
 | § 65a | 25.09.2012 | 01.01.2013 | eingefügt | ABl. 40/2012 |
