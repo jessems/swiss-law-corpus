@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/102237/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/102281/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -170,13 +170,15 @@ protection de l'enfant et de l'adulte ainsi que dans celui de la surveillance du
 
 ne requièrent pas de conseil spécialisé ni d'encadrement régulier.
 Art. 4 [Teneur du 2. 11. 2011]
-Commission pour la politique sociale et la politique de couverture du minimum vital
-1. Objectifs [Teneur du 2. 11. 2011]
+Commission pour la politique sociale, la politique de couverture du minimum vital et la politique de la
+famille [Teneur du 29. 10. 2014]
 
+1. Objectifs [Teneur du 2. 11. 2011]
 1 La commission conseille le Conseil-exécutif, l'administration et les communes dans le cadre de la mise
 
-en œuvre de la loi sur l'aide sociale et axe son activité sur une politique sociale et une politique de
-couverture du minimum vital applicables à l'échelle du canton.
+en œuvre de la loi sur l'aide sociale et axe son activité sur une politique sociale, une politique de
+couverture du minimum vital et une politique de la famille [Teneur du 29. 10. 2014] applicables à l'échelle du
+canton.
 2 L'instauration d'une politique globale de couverture du minimum vital requiert la coordination et la
 
 transversalité de la législation sur l'aide sociale avec d'autres domaines juridiques et politiques ayant une
@@ -188,7 +190,8 @@ La commission
 a
 
 prend position et émet des recommandations sur des questions fondamentales ainsi que sur des
-projets législatifs en lien avec la politique sociale et la politique de couverture du minimum vital;
+projets législatifs en lien avec la politique sociale, la politique de couverture du minimum vital et la
+politique de la famille [Teneur du 29. 10. 2014] ;
 
 b
 
@@ -246,12 +249,17 @@ Lorsqu'ils sont empêchés de participer à une séance, ils peuvent se faire re
 2.1 Aide matérielle
 Art. 8 [Teneur du 2. 11. 2011]
 Concepts et normes de calcul [Teneur du 21. 9. 2005]
-Les concepts et normes de calcul de l'aide sociale édictés par la Conférence suisse des institutions
-d'action sociale (normes CSIAS, 4e édition d'avril 2005 avec les compléments 12/05, 12/07, 12/08 et
-12/10) [Les normes CSIAS peuvent être obtenues auprès de la Conférence suisse des institutions d'action
-sociale, Monbijoustrasse 22, case postale, 3000 Berne 14.] ont force obligatoire pour l'exécution de l'aide
-sociale individuelle, pour autant que la LASoc et la présente ordonnance n'en disposent pas autrement.
+1 Les concepts et normes de calcul de l'aide sociale édictés par la Conférence suisse des institutions
 
+d'action sociale (normes CSIAS, 4e édition d'avril 2005 avec les compléments 12/05, 12/07, 12/08, 12/10,
+
+12/12 et 12/14 [Teneur du 29. 10. 2014] ) [Les normes CSIAS peuvent être obtenues auprès de la Conférence
+suisse des institutions d'action sociale, Monbijoustrasse 22, case postale, 3000 Berne 14.] ont force obligatoire
+pour l'exécution de l'aide sociale individuelle, pour autant que la LASoc et la présente ordonnance n'en
+disposent pas autrement.
+2 Le forfait de base pour l'entretien est fixé selon le point B 2.2 des normes CSIAS, 4e édition d'avril 2005
+
+avec les compléments 12/05, 12/07, 12/08 et 12/10. [Introduit le 29. 10. 2014]
 Art. 8a [Teneur du 27. 10. 2010]
 Suppléments d'intégration
 1 Les personnes dans le besoin sans activité lucrative ayant achevé l'école obligatoire ou ayant 16 ans
@@ -272,11 +280,8 @@ b
 
 200 francs par mois si elles élèvent seules un enfant de moins de quatre ans, un enfant
 handicapé ou plusieurs enfants et ne peuvent exercer d'activité lucrative en raison de leurs
-tâches de soins ou d'éducation; [Teneur du 4. 12. 2013]
-
-c
-
-... [Abrogée le 4. 12. 2013]
+tâches de soins ou d'éducation ou si, à côté de ces tâches, elles participent à une mesure au
+sens de l'article 72 LASoc. [Teneur du 29. 10. 2014]
 
 3 ... [Abrogé le 4. 12. 2013]
 4 ... [Abrogé le 4. 12. 2013]
@@ -315,6 +320,7 @@ d'intégration au sens de l'article 8a, alinéa 2, lettre a. [Teneur du 4. 12. 2
 revenu à prendre en compte. [Introduit le 17. 1. 2007]
 Art. 8e [Introduit le 21. 9. 2005]
 2. Montant
+
 1 La franchise s'élève à 200 francs par mois jusqu'à un taux d'occupation de 20 pour cent et augmente de
 
 50 francs par 10 pour cent supplémentaire pour atteindre 600 francs par mois au maximum pour un plein
@@ -389,6 +395,7 @@ Prestations circonstancielles
 
 santé ou de leur situation économique ou familiale peuvent se voir octroyer des prestations
 circonstancielles.
+
 2 Le montant des prestations circonstancielles doit toujours être proportionné aux moyens dont disposent
 
 les personnes à revenu modeste vivant dans l'entourage du ou de la bénéficiaire.
@@ -459,11 +466,11 @@ Règlement de dettes
 2 Si le règlement de dettes permet de pallier ou d'éviter une situation de dénuement existante ou
 
 imminente, il peut, exceptionnellement, être pris en compte dans le calcul de l'aide matérielle.
+
 Art. 10a [Introduit le 2. 11. 2011]
 Hypothèque légale
 Il n'existe pas d'obligation d''inscrire une hypothèque légale au registre foncier au sens de l'article 34,
 alinéa 4 LASoc dès lors que
-
 a
 
 la durée d'octroi de prestations sociales est connue au moment où survient le besoin d'aide
@@ -533,6 +540,7 @@ La commune dans laquelle la personne dans le besoin a déposé ses papiers est, 
 réputée commune de domicile.
 Art. 12
 Commune de séjour
+
 1 Est considérée comme commune de séjour compétente au sens de l'article 46, alinéa 2 LASoc [RSB
 
 860.1] la commune dans laquelle la personne s'est trouvée en situation de dénuement.
@@ -540,7 +548,6 @@ Commune de séjour
 
 de séjour ou jusqu'à ce que la commune de domicile soit en mesure de prendre le relais. Le placement
 dans un établissement, un foyer ou un hôpital ne constitue pas un nouveau lieu de séjour.
-
 3 La commune où est sis un établissement d'exécution des peines et des mesures n'est pas considérée
 
 comme commune de séjour au sens de l'article 46, alinéa 2 LASoc pour les personnes qui y sont placées.
@@ -593,12 +600,12 @@ Art. 19
 1 L'OAS peut retirer le droit d'exercer l'aide sociale bourgeoise à une commune ou corporation bourgeoise
 
 si, en dépit d'avertissements, celle-ci manque à ses devoirs ou ne satisfait pas aux exigences légales.
+
 2 Le retrait entraîne les mêmes conséquences que la renonciation.
 
 Art. 20 [Teneur du 21. 9. 2005]
 Contributions des biens de bourgeoisie
 1. Période de contribution et période de calcul [Teneur du 21. 9. 2005]
-
 1 L’OAS fixe le montant des contributions des biens de bourgeoisie pour une période de quatre ans.
 2 Le calcul se fonde sur les données de la période comprise entre la troisième et la sixième année
 
@@ -728,9 +735,10 @@ Coûts des soins en mode résidentiel
 
 les soins résidentiels qui ne sont pas couverts par les assurances sociales ni par les bénéficiaires de
 prestations et qui sont prodigués à des personnes domiciliées dans le canton de Berne comme suit:
-[Teneur du 4. 12. 2013]
+[Alinéa 1 selon teneur du 17. 9. 2014]
 
 CHF par jour
+
 a
 
 degré de soins 1
@@ -747,61 +755,61 @@ c
 
 degré de soins 3
 
-3.10
+3.70
 
 d
 
 degré de soins 4
 
-14.75
+15.60
 
 e
 
 degré de soins 5
 
-26.45
+27.50
 
 f
 
 degré de soins 6
 
-38.10
+39.40
 
 g
 
 degré de soins 7
 
-49.80
+51.30
 
 h
 
 degré de soins 8
 
-61.45
+63.25
 
 i
 
 degré de soins 9
 
-73.15
+75.15
 
 k
 
 degré de soins 10
 
-84.80
+87.05
 
 l
 
 degré de soins 11
 
-96.50
+98.95
 
 m
 
 degré de soins 12
 
-108.15
+110.90
 
 2 Les factures établies par les fournisseurs de prestations doivent comporter les indications suivantes:
 
@@ -873,7 +881,6 @@ imposable.
 
 déterminant de 50 001 francs et le tarif maximal en fonction du revenu et de la fortune effectifs
 déterminants selon la formule indiquée en annexe 1.
-
 Art. 26 [Teneur du 21. 9. 2005]
 Autorisations de dépenses
 1 Les subventions cantonales de construction et d’investissement sont autorisées par le Conseil-exécutif.
@@ -934,10 +941,10 @@ Art. 31
 Essais-pilotes
 La SAP ou, avec son autorisation, les communes peuvent expérimenter des formes particulières de
 rétribution des prestations dans le cadre d'essais ou de projets-pilotes.
+
 3a. Formation et perfectionnement [Introduit le 23. 10. 2013]
 Art. 31a [Introduit le 23. 10. 2013]
 Professions de la santé non universitaires
-
 Les établissements médicosociaux (EMS) et les services d'aide et de soins à domicile participent à la
 formation et au perfectionnement pratiques des professions de la santé non universitaires selon l'annexe
 2.
@@ -976,7 +983,7 @@ perfectionnement.
 Art. 31e [Introduit le 23. 10. 2013]
 Prestation de formation et de perfectionnement
 1. Principe
-L'Office des personnes âgées et handicapées fixe la prestation de formation ou de perfectionnement
+L'Office des hôpitaux [Teneur du 29. 10. 2014] fixe la prestation de formation ou de perfectionnement
 exigée du fournisseur de prestations sous forme de points de formation et de montants en francs.
 Art. 31f [Introduit le 23. 10. 2013]
 2. Points de formation et de perfectionnement
@@ -1014,7 +1021,6 @@ c
 la norme prévue à l'article 31b, alinéa 3.
 
 Art. 31g [Introduit le 23. 10. 2013]
-
 3. Montant en francs
 1 La prestation de formation ou de perfectionnement sous forme de montant en francs correspond au total
 
@@ -1074,7 +1080,7 @@ plus de dix pour cent à celle qui est prévue à l'article 31f, alinéa 1.
 supérieure à la somme reçue sur la base de l'article 31g, alinéa 1 pendant l'exercice, la compensation
 représente le triple du montant obtenu en multipliant la différence en pour cent entre la prestation fixée par
 décision et la prestation effective par la somme reçue.
-4 L'Office des personnes âgées et handicapées fixe la compensation par voie de décision.
+4 L'Office des hôpitaux [Teneur du 29. 10. 2014] fixe la compensation par voie de décision.
 
 4. Compensation des charges (art. 78 à 83 LASoc)
 4.1 Charges du canton
@@ -1087,6 +1093,7 @@ rétribution des prestations de la présente ordonnance (art. 25ss).
 
 dépenses consenties pour les organes de médiation au sens de l'article 21 LASoc [RSB 860.1] et pour des
 mesures particulières au sens de l'article 73 LASoc.
+
 3 Sont considérées comme dépenses admises à la compensation des charges découlant de la législation
 
 spéciale les dépenses engagées dans le cadre de la compétence cantonale en matière d'aide sociale au
@@ -1165,7 +1172,7 @@ c
 versements de tiers en remboursement d'avances de prestations, sous réserve de l'alinéa 3.
 [Teneur du 2. 11. 2011]
 
-3 Les recettes ci-après ne sont imputées qu'à hauteur des deux tiers: [Alinéa 3 selon teneur du 20. 10. 2004]
+3 Les recettes ci-après ne sont imputées qu'à hauteur des deux tiers:
 
 a
 
@@ -1173,8 +1180,7 @@ remboursement au sens de l'article 26, alinéa 2 et de l'article 47, alinéa 2 L
 
 b
 
-contributions d'entretien et dette alimentaire relevant du droit de la famille au sens des articles 37
-et 38 LASoc,
+... [Abrogée le 4. 12. 2013]
 
 c
 
@@ -1216,13 +1222,13 @@ délégation de tâches prévue à l'article 3c, alinéa 2. [Teneur du 4. 12. 20
 
 a
 
-travailleurs sociaux et travailleuses sociales 131 200 francs [Teneur du 6. 3. 2014]
+travailleurs sociaux et travailleuses sociales 132 800 francs [Teneur du 4. 5. 2015]
 
 b
 
-personnel administratif 109 100 francs [Teneur du 6. 3. 2014]
+personnel administratif 110 400 francs [Teneur du 4. 5. 2015]
 
-3 Ils sont réduits de 23 100 francs [Teneur du 6. 3. 2014] pour les personnes suivant une formation de
+3 Ils sont réduits de 23 400 francs [Teneur du 4. 5. 2015] pour les personnes suivant une formation de
 
 travailleur social ou de travailleuse sociale en cours d'emploi ainsi que pour les personnes citées à l'article
 3b, alinéa 2, dès lors que la reconnaissance de leur formation est liée à des obligations. [Teneur du 4. 12.
@@ -1235,6 +1241,48 @@ direction. [Teneur du 2. 11. 2011]
 
 personnel administratif au titre d'allocations d'entretien sont admis à la compensation des charges en sus
 des forfaits. [Teneur du 4. 12. 2013]
+Art. 34a [Introduit le 4. 12. 2013]
+Frais administratifs découlant de l'aide au recouvrement et des avances de contributions d'entretien
+1. Généralités
+
+1 Les communes peuvent porter à la compensation des charges les frais administratifs liés au traitement
+
+et au perfectionnement du personnel chargé de l'exécution de l'aide au recouvrement et des avances de
+contributions d'entretien, dès lors que ces tâches [Alinéa 1 selon teneur du 29. 10. 2014]
+a
+
+sont effectuées par leur service social ou
+
+b
+
+ont été déléguées exceptionnellement à un autre service social du canton ou à une organisation
+d'utilité publique.
+
+2 Ces frais administratifs sont admis à la compensation des charges sur une base forfaitaire.
+3 Les forfaits annuels par poste à 100 pour cent se montent à 110 400 francs. [Teneur du 4. 5. 2015]
+4 Si la commune a délégué ces tâches à une organisation au sens de l'alinéa 1, lettre b, elle veille à ce
+
+que celle-ci lui livre les données requises afin qu'elle puisse les transmettre à son propre service social.
+[Teneur du 29. 10. 2014]
+5 Le service social propre à la commune soumet dans les délais à l'OAS la demande d'approbation des
+
+frais de traitement pour l'année suivante. [Introduit le 29. 10. 2014]
+Art. 34b [Teneur du 29. 10. 2014]
+2. Exigences en matière de personnel
+1 Sont habilitées à exécuter les tâches relevant de l'aide au recouvrement et des avances de contributions
+
+d'entretien les personnes
+a
+
+ayant achevé un cours, une formation ou un perfectionnement correspondant ou suivant une telle
+formation en cours d'emploi ou
+
+b
+
+travaillant dans ce domaine à 50 pour cent au minimum depuis au moins cinq ans.
+
+2 Le personnel satisfait aux exigences prescrites à l'alinéa 1 dès le 1er janvier 2018.
+
 Art. 35
 Stagiaires
 Les dépenses effectives consenties pour les frais de traitement des personnes accomplissant un stage
@@ -1242,7 +1290,6 @@ dans un service social dans le cadre d'une formation sociale spécialisée sont 
 charges.
 Art. 36 [Teneur du 4. 12. 2013]
 Détermination des forfaits [Teneur du 2. 11. 2011]
-
 La SAP adapte les forfaits selon l'article 34, alinéas 2 et 3 ainsi que l'article 34a, alinéa 3 le 1er janvier en
 fonction de l'évolution des salaires du personnel cantonal arrêtée annuellement par le Conseil-exécutif.
 Art. 36a [Teneur du 23. 10. 2013]
@@ -1258,40 +1305,46 @@ Conformément à l'article 29b de la loi du 27 novembre 2000 sur la péréquatio
 compensation des charges (LPFC) [RSB 631.1], les coûts supplémentaires générés pour le canton par
 l'article 34, alinéa 4 en raison d'une nouvelle répartition des tâches sont portés à la compensation des
 charges par la SAP.
-Art. 38 [Teneur du 20. 10. 2004]
+Art. 38 [Teneur du 4. 12. 2013]
 Fixation du nombre de postes
 1 L'OAS fixe durant le premier trimestre de chaque année civile le nombre de postes de personnel
 
 spécialisé et de personnel administratif nécessaires dans le domaine de l'aide sociale individuelle ainsi
-que pour l'exécution du recouvrement et des avances de contributions d'entretien. [Teneur du 4. 12. 2013]
+que pour l'exécution du recouvrement et des avances de contributions d'entretien.
+
 2 Les organismes responsables des services sociaux soumettent le plan des postes à l'OAS pour
 
-approbation à fin janvier pour l'année civile en cours. [Teneur du 4. 12. 2013]
-3 L'OAS examine le plan des postes documenté par les organes responsables des services sociaux et
+approbation à fin janvier pour l'année civile en cours.
+3 L'OAS examine le plan des postes documenté par les organismes responsables des services sociaux et
 
-évalue le besoin dans le domaine de l'aide sociale individuelle [Teneur du 19. 9. 2012] en tenant compte du
-nombre de cas pris en charge, de sa composition et de son évolution, ainsi que des particularités
-régionales.
-4 ... [Abrogé le 2. 11. 2011]
-5 ... [Abrogé le 2. 11. 2011]
+évalue le besoin dans le domaine de l'aide sociale individuelle ainsi que dans celui du recouvrement et
+des avances de contributions d'entretien.
+4 Il tient compte du nombre de cas pris en charge, de sa composition et de son évolution, ainsi que des
 
+particularités régionales.
 Art. 38a [Introduit le 2. 11. 2011]
 Calcul des postes
-1 Est considéré comme valeur indicative pour une charge de travail raisonnable le traitement de
+1 Est considéré comme valeur indicative pour une charge de travail raisonnable par poste à 100 pour cent
 
+le traitement par année de [Teneur du 4. 12. 2013]
 a
 
-80 à 100 cas par travailleur social ou travailleuse sociale et par année,
+80 à 100 cas par travailleur social ou travailleuse sociale, [Teneur du 4. 12. 2013]
 
 b
 
-160 à 200 cas par poste de personnel administratif et par année.
+160 à 200 cas par collaborateur ou collaboratrice de l'administration, [Teneur du 4. 12. 2013]
+
+c
+
+300 cas par collaborateur ou collaboratrice chargé de l'exécution du recouvrement et des
+avances de contributions d'entretien. [ntroduite le 4. 12. 2013]
 
 2 ... [Abrogé le 19. 9. 2012]
-3 Dans le domaine de l'aide sociale, la proportion de cas de consultations préventives et d'aide à
+3 Dans le domaine de l'aide sociale individuelle, la proportion de cas de consultations préventives et
 
-l'insertion admis à la preuve du besoin est limitée à 20 pour cent dans les agglomérations et à 33,3 pour
-cent dans les régions rurales.
+d'aide à l'insertion admis à la preuve du besoin est limitée à 20 pour cent dans les zones urbaines et à
+33,3 pour cent dans les zones rurales. [Teneur du 4. 12. 2013]
 4 Le calcul des postes dans le domaine de la collaboration interinstitutionnelle est fixé par l'OAS sur la
 
 base d'une planification cantonale.
@@ -1347,6 +1400,7 @@ diplôme obtenu ou formation en cours suivie par les travailleurs sociaux et les
 sociales.
 
 3 L'OAS tient un registre des personnes employées par les services sociaux.
+
 4 Le registre sert uniquement au contrôle du respect des conditions requises d'une part pour l'imputation
 
 des frais de traitement de ces personnes à la compensation des charges et d'autre part pour le versement
@@ -1465,7 +1519,6 @@ Comptabilité
 
 de l'Office des affaires communales et de l'organisation du territoire (OACOT) sur la gestion financière des
 communes.
-
 2 Les adaptations des directives de l'OACOT en matière de comptabilisation de l'aide sociale sont
 
 effectuées d'entente avec l'OAS.
@@ -1489,6 +1542,7 @@ Délais d'introduction
 1 Les communes doivent adapter leur organisation stratégique et opérationnelle (autorité sociale et
 
 service social) aux dispositions de la LASoc d'ici le 31 décembre 2004 au plus tard.
+
 2 Elles doivent introduire un système de controlling de l'aide sociale individuelle d'ici le 31 décembre 2004
 
 au plus tard en se fondant sur les prescriptions de la SAP.
@@ -1525,7 +1579,6 @@ Art. 48
 Modification d'un acte législatif
 Ne concerne que le texte allemand.
 Art. 49
-
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
 1. ordonnance du 28 juin 1995 sur le tarif des prestations médicales à la charge des autorités
@@ -1545,6 +1598,7 @@ Entrée en vigueur
 
 novembre 1996 sur les hautes écoles spécialisées (LCHES) [Abrogée par L du 19. 6. 2003 sur la Haute école
 spécialisée bernoise (LHESB); RSB 435.411].
+
 Berne, le 24 octobre 2001
 Au nom du Conseil-exécutif,
 le président: Luginbühl
@@ -1587,7 +1641,6 @@ doit verser la participation maximale aux coûts des soins (CHF 100 000)
 Annexe 2 [Teneur du 23. 10. 2013]
 à l'article 31a
 Les professions de la santé non universitaires sont les suivantes:
-
 a
 
 Formation professionnelle initiale (degré
@@ -1617,6 +1670,7 @@ d
 Perfectionnement
 1. infirmier de santé publique et infirmière de
 santé publique EPD ES
+
 2. conseil en soins infirmiers EPD ES
 3. NDK Psychiatrische Pflege und Betreuung
 4. CAS Psychiatrische Pflege
@@ -1626,7 +1680,6 @@ Gesundheit
 7. CAS en psychogériatrie (HES SO)
 8. DAS Psychische Gesundheit
 9. MAS Mental Health
-
 Annexe 3 [Introduite le 23. 10. 2013]
 à l'article 31b, alinéa 4
 S'applique aux professions de la santé mentionnées à l'annexe 2 la norme suivante:
@@ -1663,7 +1716,6 @@ Annexe 4 [Introduite le 23. 10. 2013]
 La formation et le perfectionnement des professions de la santé selon l'annexe 2 sont pondérés comme
 suit:
 Pondération
-
 Orientation professionnelle
 journée portes ouvertes
 stages
@@ -1854,7 +1906,6 @@ soins infirmiers
 
 Annexe 6 [Ancienne annexe 2, teneur du 23. 10. 2013]
 à l'article 41b, alinéa 4
-
 Calcul du bonus et du malus
 Est = 1048 * (Pét) + 6485 * (PPC) + 11243 * (Prp) + 3851 * (Tlv) – 146,
 mais au minimum 180 francs si le calcul effectué pour un service social sur la base de cette formule
@@ -1867,6 +1918,7 @@ PPC Proportion des bénéficiaires de prestations complémentaires (PC) dans la 
 social considéré
 Prp Proportion des réfugiés et des personnes admises à titre provisoire dans la région du service
 social considéré
+
 Tlv
 
 Taux de logements vacants dans la région du service social considéré
@@ -1922,7 +1974,6 @@ vigueur dès le 1. 1. 2004
 ROB 04–82; en vigueur dès le 1. 1. 2005
 21.9.2005 O
 ROB 05–110; en vigueur dès le 1. 1. 2006
-
 Dispositions transitoires
 1. Les services sociaux examinent le droit aux prestations des personnes qui touchaient une aide
 matérielle avant le 1er janvier 2006 et redéfinissent les prestations dues sur la base des
@@ -1935,6 +1986,7 @@ dispositions actuelles de l'article 22, sur la base des montants fixés pour la 
 ROB 07–25; en vigueur dès le 1. 1. 2007
 17.1.2007 O
 ROB 07–26; en vigueur dès le 1. 4. 2007
+
 17.10.2007 O
 ROB 07–106 (II.); O cantonale sur l'assurance-maladie (OCAMal); en vigueur dès le 1. 1. 2008
 9.1.2008 O
@@ -1983,7 +2035,6 @@ En 2012, l'OAS verse aux communes disposant de leur propre service d'inspection 
 128 200 francs pour les frais de traitement par poste imputable.
 Entrée en vigueur
 1. La présente modification entre en vigueur le 1er janvier 2012, sous réserve du chiffre 2.
-
 2. Les articles 3a, 3b, 3c, 34, 36, 36a, 37, 38, 38a et 40 entrent en vigueur le 1er janvier 2013.
 3. La présente modification est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
 sur les publications officielles [RSB 103.1] (publication extraordinaire).
@@ -1995,6 +2046,7 @@ Entrée en vigueur
 1. La présente modification entre en vigueur le 1er janvier 2012, sous réserve des chiffres 2 et 3.
 2. Les articles 25c et 25d entrent en vigueur le 1er avril 2012.
 3. Les articles 3a, 3b, 3c, 34, 36, 36a, 37, 38, 38a et 40 entrent en vigueur le 1er janvier 2013.
+
 4. La présente modification est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
 sur les publications officielles (LPO) [RSB 103.1] (publication extraordinaire).
 27.3.2012 O
@@ -2015,6 +2067,14 @@ prestation de formation et de perfectionnement selon l'article 31f, alinéa 1 en
 23.10.2013 O
 ROB 13–92; en vigueur dès le 1. 1. 2014
 4.12.2013 O
-ROB 14–10; en vigueur dès le 1. 1. 2014
+ROB 14–10; en vigueur dès le 1. 1. 2014 et le 1. 1. 2015
+1. La présente modification entre en vigueur le 1er janvier 2014, sous réserve du chiffre 2.
+2. Les articles 33, 34a, 34b, 38, alinéas 3 et 4, et 38a entrent en vigueur le 1er janvier 2015.
 6.3.2014 O
 ROB 14–34; en vigueur dès le 1. 1. 2014
+17.9.2014 O
+ROB 14–85; en vigueur dès le 1. 1. 2015
+29.10.2014 O
+ROB 14–107; en vigueur dès le 1. 1. 2015
+4.5.2015 O
+ROB 15 –40; en vigueur dès le 1.1.2015
