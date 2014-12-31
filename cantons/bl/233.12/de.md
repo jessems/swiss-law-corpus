@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "233.12"
 title: "Verordnung über den Online-Zugriff auf die Protokolle und Register der Betreibungs- und Konkursämter"
 lang: "de"
-version: "2012-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/233.12/versions/954/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/233.12/versions/968/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2826"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Online-Zugriff auf die Protokolle und Register der Betreibungs- und Konkursämter
 
-Vom 06.12.2005 (Stand 01.01.2012)
+Vom 06.12.2005 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -39,8 +39,8 @@ beschliesst:
 
 - a. das Amt für Migration;
 - b. das Amt für Militär und Bevölkerungsschutz: Wehrpflichtersatz;
-- c. das Besondere Untersuchungsrichteramt;
-- d. die Bezirksgerichte: Inkasso;
+- c. \* …
+- d. \* die Zivilkreisgerichte: Inkasso;
 - e. \* der Bereich Zivilrecht: Inkasso, Betreibungsämter, Erbschaftsämter, Konkursämter, Bürgerrechts- und Adoptionswesen;
 - f. das Generalsekretariat der Bau- und Umweltschutzdirektion: Inkasso, Wirtschaft und Finanzen, Zentrale Beschaffungsstelle;
 - g. das Generalsekretariat der Finanz- und Kirchendirektion: Steuererlass;
@@ -100,6 +100,8 @@ GS 35.0883
 | 08.11.2011 | 01.01.2012 | § 2 Abs. 1, Bst. i. | geändert | mit GS 37.681 |
 | 08.11.2011 | 01.01.2012 | § 2 Abs. 1, Bst. q. | geändert | mit GS 37.681 |
 | 08.11.2011 | 01.01.2012 | § 2 Abs. 1, Bst. s. | eingefügt | mit GS 37.681 |
+| 28.10.2014 | 01.01.2015 | § 2 Abs. 1, Bst. c. | aufgehoben | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 2 Abs. 1, Bst. d. | geändert | GS 2014.107 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -107,6 +109,8 @@ GS 35.0883
 |---|---|---|---|---|
 | Erlass | 06.12.2005 | 01.02.2006 | Erstfassung | GS 35.0883 |
 | § 2 | 05.09.2006 | 01.11.2006 | totalrevidiert | GS 35.987 |
+| § 2 Abs. 1, Bst. c. | 28.10.2014 | 01.01.2015 | aufgehoben | GS 2014.107 |
+| § 2 Abs. 1, Bst. d. | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 2 Abs. 1, Bst. e. | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
 | § 2 Abs. 1, Bst. h. | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
 | § 2 Abs. 1, Bst. i. | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
