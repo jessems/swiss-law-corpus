@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "871.14"
 title: "Beschluss des Interkantonalen Organs betreffend Brandschutzvorschriften"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/871.14/versions/1778/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/871.14/versions/1858/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14010"
 format: "lexwork"
 ---
@@ -13,55 +13,52 @@ format: "lexwork"
 
 Beschluss des Interkantonalen Organs betreffend Brandschutzvorschriften
 
-vom 10.06.2004 (Stand 01.01.2005)
+vom 18.09.2014 (Stand 01.01.2015)
 
-Das Interkantonale Organ
+Das Interkantonale Organ technische Handelshemmnisse
 
-gestützt auf Art. 6 Abs. 1 in Verbindung mit Art. 3 der Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse vom 23. Oktober 1998[^1]
+gestützt auf Art. 6 Abs. 1 in Verbindung mit Art. 3 der Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse IVTH vom 23. Oktober 1998[^1]
 
 beschliesst:[^2]
 
 ###### Ziff. 1
 
-<sup>1</sup> Folgende Brandschutzvorschriften werden für verbindlich erklärt:
+<sup>1</sup> Folgende revidierte Brandschutzvorschriften VKF werden für verbindlich erklärt:
 
-- a) Brandschutznorm (Fassung 26.3./8.4.2003);
-- b) Brandschutzrichtlinie «Brandverhütung, Sicherheit in Betrieben und auf Baustellen» (Fassung 26.3./8.4.2003);
-- c) Brandschutzrichtlinie «Baustoffe und Bauteile – Klassierung» (Fassung 26.3./8.4.2003);
-- d) Brandschutzrichtlinie «Verwendung brennbarer Baustoffe» (Fassung 26.3./8.4.2003);
-- e) Brandschutzrichtlinie «Tragwerke» (Fassung 26.3./8.4.2003);
-- f) Brandschutzrichtlinie «Schutzabstände, Brandabschnitte» (Fassung 26.3./8.4.2003);
-- g) Brandschutzrichtlinie «Flucht- und Rettungswege» (Fassung 26.3./8.4.2003);
-- h) Brandschutzrichtlinie «Kennzeichnung von Fluchtwegen, Sicherheitsbeleuchtung, Sicherheitsversorgung» (Fassung 26.3./8.4.2003);
-- i) Brandschutzrichtlinie «Löscheinrichtungen» (Fassung 26.3./8.4.2003);
-- j) Brandschutzrichtlinie «Sprinkleranlagen» (Fassung 26.3./8.4.2003);
-- k) Brandschutzrichtlinie «Brandmeldeanlagen» (Fassung 26.3./8.4.2003);
-- l) Brandschutzrichtlinie «Gasmeldeanlagen» (Fassung 26.3./8.4.2003);
-- m) Brandschutzrichtlinie «Rauch- und Wärmeabzugsanlagen» (Fassung 26.3./8.4.2003);
-- n) Brandschutzrichtlinie «Blitzschutzanlagen» (Fassung 26.3./8.4.2003);
-- o) Brandschutzrichtlinie «Aufzugsanlagen» (Fassung 26.3./8.4.2003);
-- p) Brandschutzrichtlinie «Wärmetechnische Anlagen» (Fassung 26.3./8.4.2003);
-- q) Brandschutzrichtlinie «Lufttechnische Anlagen» (Fassung 26.3./8.4.2003);
-- r) Brandschutzrichtlinie «Gefährliche Stoffe» (Fassung 26.3./8.4.2003);
-- s) Brandschutzrichtlinie «Brennbare Flüssigkeiten» (Fassung 26.3./8.4.2003).
+- a) Brandschutznorm (1_15de/1.1.2015);
+- b) Brandschutzrichtlinie «Begriffe und Definitionen» (10_15de/1.1.2015);
+- c) Brandschutzrichtlinie «Qualitätssicherung im Brandschutz» (11_15de/1.1.2015);
+- d) Brandschutzrichtlinie «Brandverhütung und organisatorischer Brandschutz» (12_15de/1.1.2015);
+- e) Brandschutzrichtlinie «Baustoffe und Bauteile» (13_15de/1.1.2015);
+- f) Brandschutzrichtlinie «Verwendung von Baustoffen» (14_15de/1.1.2015);
+- g) Brandschutzrichtlinie «Brandschutzabstände Tragwerke Brandabschnitte» (15_15de/1.1.2015);
+- h) Brandschutzrichtlinie «Flucht- und Rettungswege» (16_15de/1.1.2015);
+- i) Brandschutzrichtlinie «Kennzeichnung von Fluchtwegen Sicherheitsbeleuchtung Sicherheitsstromversorgung» (17_15de/1.1.2015);
+- j) Brandschutzrichtlinie «Löscheinrichtungen» (18_15de/1.1.2015);
+- k) Brandschutzrichtlinie «Sprinkleranlagen» (19_15de/1.1.2015);
+- l) Brandschutzrichtlinie «Brandmeldeanlagen» (20_15de/1.1.2015);
+- m) Brandschutzrichtlinie «Rauch- und Wärmeabzugsanlagen» (21_15de/1.1.2015);
+- n) Brandschutzrichtlinie «Blitzschutzsysteme» (22_15de/1.1.2015);
+- o) Brandschutzrichtlinie «Beförderungsanlagen» (23_15de/1.1.2015);
+- p) Brandschutzrichtlinie «Wärmetechnische Anlagen» (24_15de/1.1.2015);
+- q) Brandschutzrichtlinie «Lufttechnische Anlagen» (25_15de/1.1.2015);
+- r) Brandschutzrichtlinie «Gefährliche Stoffe» (26_15de/1.1.2015);
+- s) Brandschutzrichtlinie «Nachweisverfahren im Brandschutz» (27_15de/1.1.2015);
+- t) Brandschutzrichtlinie «Anerkennungsverfahren» (28_15de/1.1.2015).
 
-###### Ziff. 2
-
-<sup>1</sup> Dieser Erlass wird ab 1. Januar 2005 angewendet.
-
-nGS 40–19
+nGS 2015-045
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 40–19 | 10.06.2004 | 01.01.2005 |
+| Erlass | Grunderlass | 2015-045 | 18.09.2014 | 01.01.2015 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 10.06.2004 | 01.01.2005 | Erlass | Grunderlass | 40–19 |
+| 18.09.2014 | 01.01.2015 | Erlass | Grunderlass | 2015-045 |
 
 [^1]: sGS 552.531.
-[^2]: In Vollzug ab 1. Januar 2005.
+[^2]: In Vollzug ab 1. Januar 2015.
