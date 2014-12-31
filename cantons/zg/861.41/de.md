@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.41"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/113865/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/113866/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20984"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 zum Sozialhilfegesetz
 (Sozialhilfeverordnung)
-Vom 20. Dezember 1983 (Stand 1. Januar 2011)
+Vom 20. Dezember 1983 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Gesetzes über die Sozialhilfe im Kanton Zug (Sozialhilfegesetz, SHG) vom 16. Dezember 19821), gestützt auf § 47 Bst. d der
@@ -93,9 +93,9 @@ ihrerseits die Volkswirtschaftsdirektion einbezieht. *
 
 …
 
-2. Ausmass und Arten der Unterstützung
+2. Ausgestaltung und Arten der Unterstützung *
 § 9*
-Ausgestaltung und Ausmass der Unterstützung
+Anwendbarkeit der SKOS-Richtlinien *
 1
 Die Ausgestaltung und das Ausmass der Unterstützung (§§ 20 und 29
 SHG) richten sich nach den Richtlinien der Schweizerischen Konferenz für
@@ -106,6 +106,140 @@ SKOS-Richtlinien erlassen oder festlegen, dass bestimmte Teile nicht anwendbar s
 2
 
 861.41
+2.1. Einkommensfreibeträge und Integrationszulagen *
+§ 9a *
+Einkommensfreibeträge für Erwerbstätige
+1
+Erwerbstätige mit Unterstützungsanspruch erhalten einen vom Beschäftigungsumfang abhängigen Einkommensfreibetrag.
+2
+Der Einkommensfreibetrag wird bei der Bemessung des Unterstützungsanspruchs bedarfseitig angerechnet.
+3
+Für Erwerbstätige im ersten Arbeitsmarkt, die das 25. Altersjahr vollendet
+haben, werden die Einkommensfreibeträge wie folgt festgelegt:
+Beschäftigungsumfang (100 Prozent = Einkommensfreibetrag (pro Person
+180 oder mehr Stunden pro Monat)
+und Monat)
+bis 10 Prozent
+
+120 Franken
+
+20 Prozent
+
+192 Franken
+
+30 Prozent
+
+264 Franken
+
+40 Prozent
+
+336 Franken
+
+50 Prozent
+
+396 Franken
+
+60 Prozent
+
+444 Franken
+
+70 Prozent
+
+492 Franken
+
+80 Prozent
+
+528 Franken
+
+90 Prozent
+
+564 Franken
+
+100 Prozent
+
+600 Franken
+
+4
+
+Für Erwerbstätige zwischen dem vollendeten 16. und dem vollendeten
+25. Altersjahr betragen die Einkommensfreibeträge die Hälfte des Betrags
+nach Abs. 3.
+§ 9b *
+Integrationszulage während der Dauer von Lehrverhältnissen
+1
+Zwischen dem vollendeten 16. und dem vollendeten 25. Altersjahr wird
+während der Dauer eines Lehrverhältnisses eine Integrationszulage ausbezahlt.
+
+3
+
+861.41
+2
+
+Die Integrationszulage beträgt:
+a) im 1. Lehrjahr: 150 Franken
+b) im 2. Lehrjahr: 200 Franken
+c) im 3. Lehrjahr: 250 Franken
+d) im 4. Lehrjahr: 300 Franken
+§ 9c *
+Integrationszulage für Nichterwerbstätige
+1
+Nichterwerbstätige, die namentlich an einem Integrations-, Beschäftigungs- oder Qualifikationsprogramm teilnehmen oder ein Praktikum absolvieren (Integrationsleistung), erhalten eine Integrationszulage.
+2
+Die Integrationszulage beträgt:
+a) mindestens 150 Franken und höchstens 300 Franken monatlich;
+b) für Nichterwerbstätige zwischen dem vollendeten 16. und dem vollendeten 25. Altersjahr die Hälfte des Betrags nach Abs. 2 Bst. a.
+§ 9d *
+Integrationszulage für nichterwerbstätige Alleinerziehende
+1
+Alleinerziehende, die wegen ihrer Betreuungsaufgaben weder eine Erwerbstätigkeit ausüben noch eine Integrationsleistung erbringen können, erhalten eine Integrationszulage von 200 Franken monatlich.
+2
+Die Zulage wird bis zum vollendeten 3. Altersjahr des Kindes ausgerichtet.
+3
+Bei nachweislich erhöhtem Betreuungsaufwand des Kindes wird die Zulage bis maximal zum vollendeten 6. Altersjahr ausgerichtet.
+§ 9e *
+Minimale Integrationszulage
+1
+Nichterwerbstätige, die trotz nachgewiesenen Bemühungen nicht in der
+Lage sind, eine Integrationsleistung zu erbringen, erhalten eine minimale
+Integrationszulage von 100 Franken monatlich.
+2
+Für Nichterwerbstätige zwischen dem vollendeten 16. und dem vollendeten 25. Altersjahr beträgt die minimale Integrationszulage 50 Franken monatlich.
+§ 9f *
+Berücksichtigung der Integrationszulagen
+1
+Ist das Einkommen einer Person höher als deren Bedarf zuzüglich Einkommensfreibetrag und Integrationszulagen, sind Unterstützungsleistungen
+ausgeschlossen.
+
+4
+
+861.41
+§ 9g *
+
+Obergrenze der kumulierten Einkommensfreibeträge und
+Integrationszulagen
+1
+Die Obergrenze der kumulierten Einkommensfreibeträge und Integrationszulagen wird auf 850 Franken pro Haushalt und Monat festgelegt.
+
+2.2. Auflagen und Weisungen *
+§ 9h *
+
+Sicherstellung der zweckmässigen Verwendung von
+Unterstützungsleistungen
+1
+Die zuständige Behörde erteilt im Einzelfall Auflagen und Weisungen zur
+Sicherstellung der zweckmässigen Verwendung von Unterstützungsleistungen und zum Schutz der Angehörigen.
+2
+Bei der Unterstützung von Familien mit einem oder mehreren Kindern
+kann insbesondere die Hinterlegung von Motorfahrzeug-Kontrollschildern
+verlangt werden, wenn der Betrieb des Motorfahrzeuges eine zweckwidrige
+Verwendung der Unterstützung darstellt.
+3
+Von einer solchen Auflage ist abzusehen, wenn:
+a) die Betroffenen aus beruflichen oder gesundheitlichen Gründen auf
+ein Motorfahrzeug angewiesen sind;
+b) die Unterstützungsdauer weniger als sechs Monate beträgt.
+
+2.3. Weitere Bestimmungen *
 § 10
 Nothilfe
 1
@@ -117,7 +251,15 @@ Die Nothilfe umfasst die Mittel und Betreuung, die in zeitlicher und sachlicher 
 Sie wird grundsätzlich in Form von Sachleistungen wie Obdach, Nahrung,
 Kleidung, medizinischer Notversorgung und Beratung ausgerichtet. Statt
 einzelner Sachleistungen können ausnahmsweise auch Geldzahlungen geleistet werden.
+1)
+
+BGS 861.42
+
+5
+
+861.41
 4
+
 Die Art, der Umfang und die Dauer der Nothilfe richten sich im Einzelnen
 nach den jeweils geltenden Empfehlungen der Konferenz der kantonalen
 Sozialdirektoren und Sozialdirektorinnen (SODK).
@@ -142,16 +284,7 @@ zu erteilen, soweit die Kostendeckung nicht aus eigenen Mitteln (§ 19 SHG,
 Meldepflichten
 1
 Die Gemeinden liefern der Direktion des Innern die eingeforderten statistischen Angaben.
-
-1)
-
-BGS 861.42
-
-3
-
-861.41
 2
-
 Hilfeleistungen in Notfällen (§ 27 Bst. b SHG) sind dem Sozialamt des
 Kantons Zug sobald als möglich zu melden.
 
@@ -167,7 +300,11 @@ Der Empfänger von Unterstützung hat im Sinne von § 25 Abs. 4 SHG unterschrift
 Zuständigkeit
 1
 Wurden einem Bedürftigen nacheinander von mehreren Gemeinden Unterstützungen ausgerichtet, so hat in der Regel die letztunterstützende Gemeinde die Rückerstattungsforderungen geltend zu machen.
+6
+
+861.41
 2
+
 Ist in einem Fall auch der Kanton für Rückerstattungsforderungen zuständig (§ 30 Abs. 2 Bst. f SHG), so verständigt er sich mit der letztunterstützenden Gemeinde.
 § 15 *
 
@@ -193,11 +330,8 @@ Ist in einem Fall auch der Kanton für Rückerstattungsforderungen zuständig (�
 6. Aufsicht über Heime für Erwachsene
 § 20 *
 
-4
-
 …
 
-861.41
 § 21 *
 
 …
@@ -220,16 +354,19 @@ Aufzuhebender Erlass
 1
 Auf den Zeitpunkt des Inkrafttretens dieser Verordnung ist die Vollziehungsverordnung zum Gesetz über das Armenwesen vom 30. Mai 19471)
 aufgehoben.
+1)
+
+GS 15, 545
+
+7
+
+861.41
 § 26
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 
-1)
-
-GS 15, 545
-
-5
+8
 
 861.41
 
@@ -266,8 +403,11 @@ Beschluss
 16.11.2010
 16.11.2010
 16.11.2010
-
-6
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
 
 Inkrafttreten
 01.01.1984
@@ -301,6 +441,11 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 Erlass
@@ -334,6 +479,11 @@ Erlass
 § 22
 § 23
 § 24
+Titel 2.
+§9
+Titel 2.1.
+§ 9a
+§ 9b
 
 Änderung
 Erstfassung
@@ -367,6 +517,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 22, 437
@@ -400,6 +555,66 @@ GS 30, 691
 GS 30, 691
 GS 30, 691
 GS 30, 691
+GS 2014/053
+GS 2014/053
+GS 2014/053
+GS 2014/053
+GS 2014/053
+
+9
+
+861.41
+Beschluss
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+
+10
+
+Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Element
+§ 9c
+§ 9d
+§ 9e
+§ 9f
+§ 9g
+Titel 2.2.
+§ 9h
+Titel 2.3.
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2014/053
+GS 2014/053
+GS 2014/053
+GS 2014/053
+GS 2014/053
+GS 2014/053
+GS 2014/053
+GS 2014/053
 
 861.41
 
@@ -420,7 +635,20 @@ Erlass
 § 6 Abs. 4
 §7
 §8
+Titel 2.
 §9
+§9
+Titel 2.1.
+§ 9a
+§ 9b
+§ 9c
+§ 9d
+§ 9e
+§ 9f
+§ 9g
+Titel 2.2.
+§ 9h
+Titel 2.3.
 § 10 Abs. 1
 § 10 Abs. 5
 § 11 Abs. 1
@@ -428,14 +656,6 @@ Erlass
 § 13 Abs. 2
 § 15
 § 16
-§ 17
-§ 18
-§ 19
-§ 20
-§ 21
-§ 22
-§ 23
-§ 24
 
 Beschluss
 20.12.1983
@@ -453,21 +673,26 @@ Beschluss
 27.11.2007
 27.11.2007
 27.11.2007
+23.09.2014
 27.11.2007
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
 27.11.2007
 27.01.2009
 27.11.2007
 27.11.2007
 27.11.2007
 27.11.2007
-16.11.2010
-27.11.2007
-27.11.2007
-27.11.2007
-16.11.2010
-16.11.2010
-16.11.2010
-16.11.2010
 16.11.2010
 
 Inkrafttreten
@@ -486,21 +711,26 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2015
 01.01.2008
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2008
 01.07.2009
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
-01.01.2011
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
 01.01.2011
 
 Änderung
@@ -519,19 +749,24 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 totalrevidiert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
 totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -552,7 +787,20 @@ GS 29, 475
 GS 29, 475
 GS 29, 475
 GS 29, 475
+GS 2014/053
 GS 29, 475
+GS 2014/053
+GS 2014/053
+GS 2014/053
+GS 2014/053
+GS 2014/053
+GS 2014/053
+GS 2014/053
+GS 2014/053
+GS 2014/053
+GS 2014/053
+GS 2014/053
+GS 2014/053
 GS 29, 475
 GS 30, 99
 GS 29, 475
@@ -560,13 +808,58 @@ GS 29, 475
 GS 29, 475
 GS 29, 475
 GS 30, 691
-GS 29, 475
-GS 29, 475
-GS 29, 475
-GS 30, 691
-GS 30, 691
-GS 30, 691
-GS 30, 691
-GS 30, 691
 
-7
+11
+
+861.41
+Element
+§ 17
+§ 18
+§ 19
+§ 20
+§ 21
+§ 22
+§ 23
+§ 24
+
+12
+
+Beschluss
+27.11.2007
+27.11.2007
+27.11.2007
+16.11.2010
+16.11.2010
+16.11.2010
+16.11.2010
+16.11.2010
+
+Inkrafttreten
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+GS Fundstelle
+GS 29, 475
+GS 29, 475
+GS 29, 475
+GS 30, 691
+GS 30, 691
+GS 30, 691
+GS 30, 691
+GS 30, 691
