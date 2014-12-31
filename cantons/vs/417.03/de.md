@@ -3,492 +3,2706 @@ jurisdiction: "VS"
 number: "417.03"
 title: "Gesetz über die Besoldung des Lehrpersonals der Lehranstalten für eine höhere berufliche Ausbildung"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/94308/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/94313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18715"
 format: "pdf"
 ---
 
 417.03
--1-
 
 Gesetz
 über die Besoldung des Lehrpersonals der
 Lehranstalten für eine höhere berufliche
-Ausbildung
-vom 17. November 1988
+Ausbildung *
+vom 17.11.1988 (Stand 01.01.2015)
+
 Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 41, Ziffer 4 und 42 der Kantonsverfassung;
-eingesehen die Artikel 93 und 94 des Gesetzes vom 4. Juli 1962 über das
-öffentliche Unterrichtswesen;
+eingesehen die Artikel 41 Absatz 1 Buchstabe d und 42 der Kantonsverfassung;
+eingesehen die Artikel 93 und 94 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962;
 auf Antrag des Staatsrates,
 verordnet:
 
-1. Allgemeine Bestimmungen
-Art. 1 3,4,5,7
+1 Allgemeine Bestimmungen
+Art. 1 *
 
 Anwendungsbereich
 
+Das vorliegende Gesetz regelt die Besoldungsklassen des Lehrpersonals,
+das heisst des Lehrkörpers folgender Lehranstalten für eine höhere berufliche Ausbildung: *
 1
 
-Das vorliegende Gesetz regelt die Besoldungsklassen des Lehrpersonals, d.h.
-des Lehrkörpers folgender Lehranstalten für eine höhere berufliche
-Ausbildung:
-SPAZ: Sozialpädagogisches Ausbildungszentrum, Sitten
-FH-Wallis: Fachhochschule Wallis, Siders und Sitten
-PH: Pädagogische Hochschule, Brig und St. Maurice.
+a)
+b) *
+c) *
+d) *
+e) *
 2
-Es regelt auch die Besoldungsklassen der Obersten Schulleitung der
-FH-Wallis.
+
+SPAZ: Sozialpädagogisches Ausbildungszentrum, Sitten;
+PH: Pädagogische Hochschule, Brig und St. Maurice.
+…
+…
+…
+
+…*
+
+Die Besoldung des administrativen und des technischen Personals der PH
+wird durch das Gesetz betreffend die Besoldung der Angestellten des Staates Wallis festgelegt. *
 3
-Die Besoldung des administrativen und des technischen Personals sowie der
-Mitglieder des Mittelbaus der FH-Wallis ist im Gesetz betreffend die
-Besoldung des Staatspersonals geregelt. Dies gilt auch für das administrative
-und das technische Personal der PH. 8
-4
-Jede Bezeichnung der Person oder der Funktion gilt unterschiedslos für Frau
-und Mann.
-Art. 2 1,3,4,6
-Anspruch
-Das Personal, dessen Besoldung im vorliegenden Gesetz geregelt ist
-(nachfolgend Personal), hat Anspruch auf eine Besoldung, die sich aus
-folgenden Elementen zusammensetzt:
-1. Grundbesoldung;
-2. Erfahrungsanteile;
-3. Dreizehnter Monatslohn;
-4. Sozialzulagen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+1
 
 417.03
--23
+Jede Bezeichnung der Person oder der Funktion gilt unterschiedslos für
+Frau und Mann.
+4
 
-Art. 2bis Anlaufstufen
-Der Staatsrat kann auf dem Verordnungswege bei der Anstellung
-Anlaufstufen festlegen, die eine Verminderung der Besoldung gemäss der
-ordentlichen Bestimmung zur Folge haben, und zwar um:
-- 6% im ersten Jahr
-- 4% im zweiten Jahr und
-- 2% im dritten Jahr.
-Art. 2ter 3,4
+Art. 2 *
+
+Anspruch
+
+Das Personal, dessen Besoldung im vorliegenden Gesetz geregelt ist
+(nachfolgend: Personal), hat Anspruch auf eine Besoldung, die sich aus folgenden Elementen zusammensetzt: *
+1
+
+a)
+b)
+c)
+d) *
+
+Grundbesoldung;
+Erfahrungsanteile;
+Dreizehnter Monatslohn;
+Sozialzulagen.
+
+Art. 2a *
+
+Anlaufstufen
+
+Der Staatsrat kann auf dem Verordnungswege bei der Anstellung Anlaufstufen festlegen, die eine Verminderung der Besoldung gemäss der ordentlichen Bestimmung zur Folge haben, und zwar um:
+1
+
+a)
+b)
+c)
+
+6 Prozent im ersten Jahr;
+4 Prozent im zweiten Jahr; und
+2 Prozent im dritten Jahr.
+
+Art. 2b *
 
 Anpassung
 
+Sofern der Arbeitsmarkt es erfordert und die finanzielle und wirtschaftliche
+Situation des Kantons es erlaubt, kann der Staatsrat auf dem Verordnungswege die Besoldung gemäss Besoldungstabelle angemessen bis höchstens
+5 Prozent erhöhen.
 1
 
-Sofern der Arbeitsmarkt es erfordert und die finanzielle und wirtschaftliche
-Situation des Kantons es erlaubt, kann der Staatsrat auf dem
-Verordnungs-wege die Besoldung gemäss Besoldungstabelle angemessen bis
-höchstens 5% erhöhen.
+Auf Vorschlag des betreffenden Schulrats kann der Staatsrat in besonderen Fällen ausnahmsweise das in diesem Gesetz festgelegte Jahresgehalt
+bis zu 20 Prozent anheben. Der Staatsrat informiert jährlich in seinem Verwaltungsbericht die Finanzkommission über Ausnahmefälle. *
 2
-Auf Vorschlag des betreffenden Schulrats kann der Staatsrat in besonderen
-Fällen ausnahmsweise das in diesem Gesetz festgelegte Jahresgehalt bis zu
-20 Prozent anheben. Der Staatsrat informiert jährlich in seinem
-Verwaltungsbericht die Finanzkommission über Ausnahmefälle.
-Art. 3 1,3,4
+
+Art. 3 *
 
 Erfahrungsanteile
 
-1
-
 Die Differenz zwischen dem Minimum und dem Maximun der jeweiligen
 Besoldungsklasse entspricht 24 Erfahrungsanteilen, wovon die ersten 14 je
-2,5% und die nachfolgenden zehn je 1% ausmachen.
-2
-Vorbehalten bleiben die Besoldung des Direktors und der stellvertretenden
-Direktoren der FH-Wallis sowie jene der Assistenten des SPAZ, der STF und
-der HFW.
-3
-Das Personal erhält grundsätzlich jedes Jahr einen Erfahrungsanteil.
-4
-Bei ungenügenden Leistungen kann das Departement die jährliche Erhöhung
-der Erfahrungsanteile kürzen oder streichen.
-5
-Die Anwendungsmodalitäten betreffend die Erfahrungsanteile werden durch
-den Staatsrat in einer Verordnung festgelegt. Dieses kann vorsehen, dass die
-Entwicklung der Erfahrungsanteile erst nach Beendigung der Anlaufstufen
-beginnt.
-6
-Je nach Finanzlage des Staates kann der Staatsrat auf die Prozentsätze der
-Erfahrungsanteile einen Koeffizienten von 0,6 bis 1,4 anwenden. Ohne
-gegenteiligen Beschluss beträgt der Koeffizient 1.
-Art. 3a 1,3 Dreizehnter Monatslohn
+2.5 Prozent und die nachfolgenden zehn je 1 Prozent ausmachen. *
 1
+
+2
+
+2
+
+Vorbehalten bleibt die Situation der Assistenten des SPAZ. *
+
+417.03
+3
+
+Das Personal erhält grundsätzlich jedes Jahr einen Erfahrungsanteil. *
+
+Bei ungenügenden Leistungen kann das Departement die jährliche Erhöhung der Erfahrungsanteile kürzen oder streichen. *
+4
+
+Die Anwendungsmodalitäten betreffend die Erfahrungsanteile werden
+durch den Staatsrat in einer Verordnung festgelegt. Dieses kann vorsehen,
+dass die Entwicklung der Erfahrungsanteile erst nach Beendigung der Anlaufstufen beginnt. *
+5
+
+Je nach Finanzlage des Staates kann der Staatsrat auf die Prozentsätze
+der Erfahrungsanteile einen Koeffizienten von 0.6 bis 1.4 anwenden. Ohne
+gegenteiligen Beschluss beträgt der Koeffizient 1. *
+6
+
+Art. 3a *
+
+Dreizehnter Monatslohn
 
 Zusätzlich zur jährlichen Besoldung hat das Personal Anrecht auf den
 dreizehnten Monatslohn.
+1
+
+Dieser entspricht einem Zwölftel der jährlichen Grundbesoldung, erhöht
+um die Erfahrungsanteile. Er wird im Monat Dezember ausbezahlt.
 2
-Dieser entspricht einem Zwölftel der jährlichen Grundbesoldung, erhöht um
-die Erfahrungsanteile. Er wird im Monat Dezember ausbezahlt.
+
 3
-Aufgehoben.
+
+…*
+
+Die Einführungs- und Anwendungsmodalitäten des dreizehnten Monatslohnes werden in einer Verordnung des Staatsrates festgelegt.
 4
-Die Einführungs- und Anwendungsmodalitäten des dreizehnten
-Monatslohnes werden in einer Verordnung des Staatsrates festgelegt.
 
-417.03
--3Art. 3b
-
-1,3,4,6
+Art. 3b *
 
 Verschiedene Zulagen
-
-1
 
 Das Personal erhält zusätzlich zu seiner Grundbesoldung die Sozial- und
 Teuerungszulagen sowie das Gehalt bei Krankheit und Unfall entsprechend
 den Bestimmungen über die Besoldung des Staatspersonals sowie des
-Personals mit privatrechtlichem Anstellungsverhältnis. 8
-2
-Die Besoldungskumulation ist untersagt. Vorbehalten bleiben die
-Entschädigungen nach den durch den Staatsrat festgesetzten Ansätzen für
-zusätzliche Tätigkeiten, die vom Departement verlangt oder durch das
-Departement genehmigt werden und ausserhalb des Pflichtenheftes und der
-ordentlichen Arbeitszeit geleistet werden.
-Art. 3c 3,4 Herabsetzung des Beschäftigungsgrades
+Personals mit privatrechtlichem Anstellungsverhältnis. *
 1
 
-Der Staatsrat kann auf dem Verordnungsweg für das Personal der
-Lehranstalten für eine höhere berufliche Ausbildung auf ein Gesuch hin die
-Möglichkeit vorsehen, den Beschäftigungsgrad in den letzten fünf Jahren vor
-Erreichen der statutarischen Alterslimite um höchstens sechs wöchentliche
-Unterrichtsstunden, bzw. um 20 Prozent für das Personal der FH-Wallis und
-der PH herabzusetzen.
+Die Besoldungskumulation ist untersagt. Vorbehalten bleiben die Entschädigungen nach den durch den Staatsrat festgesetzten Ansätzen für zusätzliche Tätigkeiten, die vom Departement verlangt oder durch das Departement genehmigt werden und ausserhalb des Pflichtenheftes und der ordentlichen Arbeitszeit geleistet werden.
 2
-Diese Herabsetzung hat eine entsprechende Verminderung der Besoldung zur
-Folge.
+
 3
-Der Staat übernimmt für den Teil des herabgesetzten Beschäftigungsgrades
-mindestens die Bezahlung der Arbeitgeberbeiträge an die berufliche Vorsorge,
-um das versicherte Gehalt auf seinem früheren Stand beizubehalten.
-Art. 3d 3
+
+417.03
+Art. 3c *
+
+Herabsetzung des Beschäftigungsgrades
+
+Der Staatsrat kann auf dem Verordnungsweg für das Personal der Lehranstalten für eine höhere berufliche Ausbildung auf ein Gesuch hin die
+Möglichkeit vorsehen, den Beschäftigungsgrad in den letzten fünf Jahren
+vor Erreichen der statutarischen Alterslimite um höchstens sechs wöchentliche Unterrichtsstunden, beziehungsweise um 20 Prozent für das Personal
+der PH herabzusetzen. *
+1
+
+Diese Herabsetzung hat eine entsprechende Verminderung der Besoldung zur Folge.
+2
+
+Der Staat übernimmt für den Teil des herabgesetzten Beschäftigungsgrades mindestens die Bezahlung der Arbeitgeberbeiträge an die berufliche
+Vorsorge, um das versicherte Gehalt auf seinem früheren Stand beizubehalten.
+3
+
+Art. 3d *
 
 Kapitalabfindung
 
+Der Staatsrat kann auf dem Verordnungswege die Auszahlung einer Kapitalabfindung an Personal bei vorzeitiger Pensionierung vorsehen.
 1
 
-Der Staatsrat kann auf dem Verordnungswege die Auszahlung einer
-Kapitalabfindung an Personal bei vorzeitiger Pensionierung vorsehen.
-2
 Die Höhe dieser Entschädigung darf das versicherte Jahresgehalt nicht
 übersteigen.
-Art. 3e 3
+2
+
+Art. 3e *
 
 Arbeitsfreie Tage
 
-1
-
 Der Staatsrat kann dem Personal bis zu drei zusätzliche arbeitsfreie Tage
 gewähren.
-2
+1
+
 Diese Massnahme kann mit Auswirkungen auf die Besoldung verbunden
 werden.
+2
 
-2. Lehrkräfte des SPAZ
-Art. 4 1,4 Besoldungstabelle
-Die jährliche Besoldung der Lehrkräfte des
-Ausbildungszentrums wird wie folgt festgesetzt:
-Minimum
-a) Direktor
-96 319.-b) Ausbildungsleiter
-84 530.--
+2 Lehrkräfte des SPAZ
+Art. 4
 
-sozialpädagogischen
-Maximum
-139 663.-122 568.--
+Besoldungstabelle
+
+Die jährliche Besoldung der Lehrkräfte des sozialpädagogischen Ausbildungszentrums wird wie folgt festgesetzt:
+1
+
+a)
+
+4
+
+Direktor:
+1. * Minimum
+2. * Maximum
+
+Fr. 96'319
+Fr. 139'663
 
 417.03
--4c) Fachlehrer und Lehrbeauftragter
-d) Gastdozent
+b)
 
-e) Assistent
+c)
 
-84 530.-122 568.-Wird von Fall zu Fall durch das
-Departement für Erziehung, Kultur
-und Sport (nachfolgend Departement)
-bestimmt
-36 000.-60 728.--
+d)
+e)
+
+Ausbildungsleiter:
+1. * Minimum
+Fr. 84'530
+2. * Maximum
+Fr. 122'568
+Fachlehrer und Lehrbeauftragter:
+1. * Minimum
+Fr. 84'530
+2. * Maximum
+Fr. 122'568
+Gastdozent: Wird von Fall zu Fall durch das Departement für Erziehung, Kultur und Sport (nachfolgend: Departement) bestimmt
+Assistent:
+1. * Minimum
+Fr. 36'000
+2. * Maximum
+Fr. 60'728
 
 Art. 5
+
 Unterrichtstätigkeit des Direktors und Ausbildungsleiters
-Der Direktor und der Ausbildungsleiter erteilen eine Anzahl
-Unterrichtsstunden, die vom Staatsrat festgesetzt wird.
-Art. 5bis 3 Dreizehnter Monatslohn
+
+Der Direktor und der Ausbildungsleiter erteilen eine Anzahl Unterrichtsstunden, die vom Staatsrat festgesetzt wird.
 1
+
+Art. 5a *
+
+Dreizehnter Monatslohn
 
 Die Auszahlung des letzten Sechstels des dreizehnten Monatslohnes wird
 sistiert.
+1
+
+Der Grosse Rat kann diese Massnahme mit einem Beschluss aufheben,
+wenn die Finanzlage des Kantons dies erlaubt.
 2
-Der Grosse Rat kann diese Massnahme mit einem Beschluss aufheben, wenn
-die Finanzlage des Kantons dies erlaubt.
+
 Art. 6
+
 Berechnung der Gehälter
-Ausbildungsleiter, Fachlehrer und Lehrbeauftragte werden im Verhältnis ihrer
-Unterrichtstätigkeit und dem zu unterrichtenden Schulniveau entlöhnt.
-Die in Artikel 4, Buchstaben b und c festgelegten Gehälter entsprechen einer
-wöchentlichen Unterrichtstätigkeit von 23 Stunden.
+
+Ausbildungsleiter, Fachlehrer und Lehrbeauftragte werden im Verhältnis
+ihrer Unterrichtstätigkeit und dem zu unterrichtenden Schulniveau entlöhnt.
+1
+
+Die in Artikel 4 Buchstaben b und c festgelegten Gehälter entsprechen einer wöchentlichen Unterrichtstätigkeit von 23 Stunden.
+2
+
 Art. 7
+
 Assistenten
+
 Die Besoldung der Assistenten wird nach ihrer Funktion im SPAZ und ihrer
-Ausbildung unter Berücksichtigung von Artikel 4, Buchstabe e von Fall zu
+Ausbildung unter Berücksichtigung von Artikel 4 Buchstabe e von Fall zu
 Fall festgelegt.
-
-3. Lehrkräfte der STF
-Art. 8 bis 11 7
-Aufgehoben
-
-4. Abschnitt:
-1,4
-
-Lehrkräfte der HFW
-
-Art. 12
-Besoldungstabelle
-Die jährliche Besoldung der Lehrkräfte der Höheren Fachschule für
-Wirtschaftsinformatik wird wie folgt festgelegt:
-Minimum
-Maximum
-a) Direktor
-96 319.-139 663.-b) Dekan
-84 530.-122 568.-c) Fachlehrer
-84 530.-122 568.-d) Hilfslehrer
-84 530.-122 568.-e)Gastdozent
-Wird von Fall zu Fall durch das
-Departement bestimmt
-
-417.03
--5f) Assistent
-
-36 000.--
-
-60 728.--
-
-Art. 13
-Unterrichtstätigkeit des Direktors und Dekans
-Der Direktor und der Dekan erteilen eine Anzahl Unterrichtsstunden, die vom
-Staatsrat festgesetzt wird.
-Art. 14
-Berechnung der Gehälter
-Fachlehrer und Hilfslehrer werden im Verhältnis ihrer Unterrichtsstunden
-entlöhnt.
-Das in Artikel 12, Buchstaben c und d festgelegte Gehalt entspricht einer
-wöchentlichen Unterrichtstätigkeit von 23 Stunden.
-Art. 15 4 Assistenten
-Die Besoldung der Assistenten wird nach ihrer Funktion bei der HFW und
-ihrer Ausbildung unter Berücksichtigung von Artikel 12, Buchstabe f von Fall
-zu Fall festgelegt.
-
-5. Abschnitt:
-Art. 16
 1
-
-1,4
-
-Personal der FH-Wallis
-
-Besoldungstabelle
-
-Die jährliche Besoldung des Personals der FH-Wallis wird wie folgt
-festgesetzt (Nomenklatur gemäss dem Gesetz über das Dienstverhältnis des
-Personals der FH-Wallis):
-Minimum
-10 ErfahrungsMaximum
-anteile
-(20 Erfahrungsanteile)
-a) Direktor
-151 814.-164 465.-179 647.-b) Stellvertretender Direktor
-139 163.-145 488.-159 404.-c) Andere DirektionsMinimum
-Maximum
-mitglieder
-100 604.-145 875.-d) FH-Dozent
-90 233.-130 838.-e) Dozent
-86 390.-125 266.-f) Gastdozent
-Wird von Fall zu Fall durch den Vertrag
-(privatrechtlich) bestimmt
-2
-Das Gehalt der FH-Dozenten, die - neben dem ordentlichen Unterricht einen weiteren, die angewandte Forschung und Entwicklung zu einem
-wesentlichen Teil umfassenden Auftrag ausführen, wird um 4,45 Prozent
-erhöht. Der Forschungsauftrag muss ein anerkanntes wissenschaftliches
-Niveau
-erfordern
-und
-für
-die
-Grundausbildung
-und/oder
-Nachdiplomstudien/-kurse von Interesse sein. Der Staatsrat erlässt die
-Ausführungsmodalitäten in einer Verordnung.
-3
-FH-Dozenten, die gemäss Artikel 4, Absatz 2 des Gesetzes über das
-Dienstverhältnis des Personals der FH-Wallis andere Aufgaben übernehmen,
-können zusätzlich zu dem in der Besoldungstabelle vorgesehenen Gehalt vom
-Staatsrat eine Entschädigung erhalten, die bis zu fünf Prozent des
-
-417.03
--6Höchstgehalts eines FH-Dozenten ausmachen kann. Diese Entschädigung ist
-keine Gehaltskomponente und daher nicht beitragspflichtig an die
-Ruhegehaltskasse.
-Art. 17 4
-
-Unterrichtstätigkeit des Direktors und der stellvertretenden
-Direktoren
-Der Staatsrat kann die Mitglieder der Direktion zur Übernahme einer
-Unterrichtstätigkeit auffordern, deren Umfang er bestimmt.
-Art. 18 4
-
-Berechnung der Gehälter
-
-1
-
-Die FH-Dozenten und die Dozenten werden im Verhältnis ihres
-Beschäftigungsgrades entlöhnt.
-2
-Die in Artikel 16 festgelegten Gehälter entsprechen der jährlichen
-Arbeitszeit, die im Gesetz über das Dienstverhältnis des Personals der
-FH-Wallis festgehalten ist.
-Art. 19 4
-Aufgehoben.
-
-6. Abschnitt:
-
-Lehrkräfte der PH
-
-1,4
-
-Art. 20
-Besoldungstabelle
-Die jährliche Besoldung der Lehrkräfte der PH wird wie folgt festgesetzt:
-Minimum
-Maximum
-a) Direktor
-107 182.-155 414.-b) Adjunkt
-96 319.-139 663.-c) Professor
-90 233.-130 838.-d) Lehrbeauftragter
-86 390.-125 266.-Art. 21 4 Unterrichtstätigkeit des Direktors und der Adjunkten
-Die Unterrichtstätigkeit des Direktors und der Adjunkten ist in den Artikeln
-11, Absatz 3 und 12, Absatz 3 der Verordnung betreffend das Dienstverhältnis
-des Personals der PH festgelegt.
-Art. 22 4
-
-Berechnung der Gehälter
-
-1
-
-Die Professoren und die Lehrbeauftragten werden im Verhältnis ihres
-Beschäftigungsgrades entlöhnt.
-2
-Die in Artikel 20 festgelegten Gehälter entsprechen der jährlichen
-Arbeitszeit, die in der Verordnung betreffend das Dienstverhältnis des
-Personals der PH festgehalten ist.
-Art. 23 4
-Aufgehoben.
-
-417.03
--7-
-
-7. Abschnitt:
-
-Schlussbestimmungen
-
-1,4
-
-Art. 24
-Index
-Die in der Besoldungstabelle festgelegten Gehälter entsprechen 105,6 Punkten
-des Landesindexes der Konsumentenpreise vom 1. Januar 2000.
-Art. 24bis 1
-Klassifikationskommission
-Die Klassifikationskommission, welche durch Artikel 4quater des Gesetzes
-vom 12. November 1982 über die Besoldung des Lehrpersonals der Primar-,
-Orientierungs- und Mittelschulen geschaffen wurde, amtet ebenfalls im
-Bereich, der durch das vorliegende Gesetz geregelt wird.
-Art. 25 1,2,4
-
-Wohlerworbene Rechte
-
-1
-
-Das Inkrafttreten der Abänderung vom 27. September 2000 vermindert das
-Gehalt des bereits an der FH-Wallis (früher IVS, ESCEA/HWV) angestellten
-Personals nicht. Die Gehälter der Inhaber hierarchischer Funktionen wie
-Direktor und Abteilungsleiter oder anderer leitender Stellen wie im (früheren)
-Dekret vom 26. Juni 1987 über die Schaffung einer Höheren technischen
-Lehranstalt (Ingenieurschule des Kantons Wallis IVS) festgelegt, gelten nicht
-als durch den Stelleninhaber erworben, soweit die genannten Stellen
-umgewandelt, aufgehoben oder beschränkt werden. Gleiches trifft in Fällen
-von individuellem Funktionswechsel zu.
-2
-Auf Funktionsinhaber wie Direktoren und ihre Vertreter entsprechend dem
-(früheren) Dekret vom 29. Januar 1988 über die Schaffung einer Höheren
-Wirtschafts- und Verwaltungsschule (HWV) in Visp sowie dem Dekret vom
-29. Januar 1988 über die Schaffung einer Höheren Wirtschafts- und
-Verwaltungsschule (HWV) in St-Maurice und dem damit verbundenen
-Ankauf des Kollegiums Regina Pacis hat der vorangehende Absatz ebenfalls
-Gültigkeit.
-Art. 26 3
-
-Streitigkeiten
-
-1
-
-Die Streitigkeiten im Zusammenhang mit der Auslegung und Anwendung
-des vorliegenden Gesetzes werden durch den Staatsrat entschieden.
-2
-Das Beschwerdeverfahren wird durch das Gesetz über das
-Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
-Art. 27 3 Inkrafttreten
-Der Staatsrat legt das Datum des Inkrafttretens des vorliegenden Gesetzes
-fest.
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 17.
-November 1988.
-Der Präsident des Grossen Rates: Wilhelm Schnyder
-Die Schriftführer: Peter Amherd, Antoine Burrin
-
-417.03
--8Titel und Änderungen
-1
-
-Änderung vom 20.06.1990
-Änderung vom 12.11.1993
-3
-Änderung vom 20.06.1995
-4
-Änderung vom 27.09. 2000
-2
 
 5
 
-Änderung vom 8.11.2007
-Änderung vom 11.09.2008
-7
-Änderung vom 17.06.2010
-8
-Fassung gemäss Art. 92 Ziff. 4 des Gesetzes
-über das Personal der obligatorischen Schulzeit
-und der allgemeinen Mittelschule und
-Berufsfachschule vom 14.09.2011
+417.03
+3…*
+Art. 8 *
+
+…
+
+Art. 9 *
+
+…
+
+Art. 10 *
+
+…
+
+Art. 11 *
+
+…
+
+4…*
+Art. 12 *
+
+…
+
+Art. 13 *
+
+…
+
+Art. 14 *
+
+…
+
+Art. 15 *
+
+…
+
+5…*
+Art. 16 *
+
+…
+
+Art. 17 *
+
+…
+
+Art. 18 *
+
+…
+
+Art. 19 *
+
+…
+
 6
 
-Powered by TCPDF (www.tcpdf.org)
+417.03
+6 Lehrkräfte der PH *
+Art. 20 *
+1
 
-Veröffentlichung
+Besoldungstabelle
 
-Inkrafftreten
+Die jährliche Besoldung der Lehrkräfte der PH wird wie folgt festgesetzt:
 
-GS/VS 1988, 97
-GS/VS 1990, 58
-GS/VS 1993, 38
-GS/VS 1995, 45
-GS/VS 2001, 27
+a)
 
-1.09.1990
-1.01.1994
-1.01.1996
+b)
 
-Abl. Nr. 49/2007
-Abl. Nr. 39/2008
-Abl. Nr. 28/2010
-Abl. Nr. 38/2011
+c)
 
-1.04.2008
-1.01.2009
-1.10.2010
-1.09.2011
+d)
+
+e)
+f)
+
+Direktor:
+1. * Minimum
+2. * Maximum
+Adjunkt:
+1. * Minimum
+2. * Maximum
+Professor:
+1. * Minimum
+2. * Maximum
+Lehrbeauftragter:
+1.
+Minimum
+2.
+Maximum
+…
+…
+
+Art. 21 *
+
+Fr. 107'182
+Fr. 155'414
+Fr. 96'319
+Fr. 139'663
+Fr. 90'233
+Fr. 130'838
+Fr. 86'390
+Fr. 125'266
+
+Unterrichtstätigkeit des Direktors und der Adjunkten
+
+Die Unterrichtstätigkeit des Direktors und der Adjunkten ist in den Artikeln
+11 Absatz 3 und 12 Absatz 3 der Verordnung betreffend das Dienstverhältnis des Personals der PH festgelegt.
+1
+
+Art. 22
+
+Berechnung der Gehälter
+
+Die Professoren und die Lehrbeauftragten werden im Verhältnis ihres Beschäftigungsgrades entlöhnt. *
+1
+
+Die in Artikel 20 festgelegten Gehälter entsprechen der jährlichen Arbeitszeit, die in der Verordnung betreffend das Dienstverhältnis des Personals
+der PH festgehalten ist. *
+2
+
+Art. 23 *
+
+…
+
+7
+
+417.03
+7 Schlussbestimmungen
+Art. 24
+
+Index
+
+Die in der Besoldungstabelle festgelegten Gehälter entsprechen 105.6
+Punkten des Landesindexes der Konsumentenpreise vom 1. Januar
+2000. *
+1
+
+Art. 24a * Klassifikationskommission
+Die Klassifikationskommission, welche durch Artikel 4quater des Gesetzes
+über die Besoldung des Lehrpersonals der Primar-, Orientierungs- und Mittelschulen vom 12. November 1982 geschaffen wurde, amtet ebenfalls im
+Bereich, der durch das vorliegende Gesetz geregelt wird. *
+1
+
+Art. 25 *
+
+Wohlerworbene Rechte
+
+Das Inkrafttreten der Abänderung vom 27. September 2000 vermindert
+das Gehalt des bereits an der FH-Wallis (früher IVS, ESCEA/HWV) angestellten Personals nicht. Die Gehälter der Inhaber hierarchischer Funktionen wie Direktor und Abteilungsleiter oder anderer leitender Stellen wie im
+(früheren) Dekret über die Schaffung einer Höheren technischen Lehranstalt (Ingenieurschule des Kantons Wallis IVS) vom 26. Juni 1987 festge legt, gelten nicht als durch den Stelleninhaber erworben, soweit die genannten Stellen umgewandelt, aufgehoben oder beschränkt werden. Gleiches trifft in Fällen von individuellem Funktionswechsel zu. *
+1
+
+Auf Funktionsinhaber wie Direktoren und ihre Vertreter entsprechend dem
+(früheren) Dekret über die Schaffung einer Höheren Wirtschafts- und Verwaltungsschule (HWV) in Visp vom 29. Januar 1988 sowie dem Dekret
+über die Schaffung einer Höheren Wirtschafts- und Verwaltungsschule
+(HWV) in St-Maurice vom 29. Januar 1988 und dem damit verbundenen
+Ankauf des Kollegiums Regina Pacis hat der vorangehende Absatz ebenfalls Gültigkeit.
+2
+
+Art. 25a * …
+Art. 26
+
+Streitigkeiten
+
+Die Streitigkeiten im Zusammenhang mit der Auslegung und Anwendung
+des vorliegenden Gesetzes werden durch den Staatsrat entschieden. *
+1
+
+8
+
+417.03
+Das Beschwerdeverfahren wird durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
+2
+
+Art. 27
+
+Inkrafttreten
+
+Der Staatsrat legt das Datum des Inkrafttretens des vorliegenden Gesetzes fest. *
+1
+
+9
+
+417.03
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+17.11.1988
+
+Inkrafttreten
+01.01.1988
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+20.06.1990
+
+01.09.1990
+
+Art. 2
+
+totalrevidiert
+
+20.06.1990
+
+01.09.1990
+
+Art. 3
+
+totalrevidiert
+
+20.06.1990
+
+01.09.1990
+
+Art. 3a
+
+eingefügt
+
+20.06.1990
+
+01.09.1990
+
+Art. 3b
+
+eingefügt
+
+20.06.1990
+
+01.09.1990
+
+Art. 4 Abs. 1, a), 1.
+
+geändert
+
+20.06.1990
+
+01.09.1990
+
+Art. 4 Abs. 1, a), 2.
+
+geändert
+
+20.06.1990
+
+01.09.1990
+
+Art. 4 Abs. 1, b), 1.
+
+geändert
+
+20.06.1990
+
+01.09.1990
+
+Art. 4 Abs. 1, b), 2.
+
+geändert
+
+20.06.1990
+
+01.09.1990
+
+Art. 4 Abs. 1, c), 1.
+
+geändert
+
+20.06.1990
+
+01.09.1990
+
+Art. 4 Abs. 1, c), 2.
+
+geändert
+
+20.06.1990
+
+01.09.1990
+
+Art. 4 Abs. 1, e), 1.
+
+geändert
+
+20.06.1990
+
+01.09.1990
+
+Art. 4 Abs. 1, e), 2.
+
+geändert
+
+20.06.1990
+
+01.09.1990
+
+Art. 8
+
+totalrevidiert
+
+20.06.1990
+
+01.09.1990
+
+Art. 12
+
+totalrevidiert
+
+20.06.1990
+
+01.09.1990
+
+Art. 16
+
+totalrevidiert
+
+20.06.1990
+
+01.09.1990
+01.09.1990
+
+20.06.1990
+
+01.09.1990
+
+20.06.1990
+
+01.09.1990
+
+20.06.1990
+
+01.09.1990
+
+20.06.1990
+
+01.09.1990
+
+20.06.1990
+
+01.09.1990
+
+Art. 20 Abs. 1, a),
+1.
+Art. 20 Abs. 1, a),
+2.
+Art. 20 Abs. 1, b),
+1.
+Art. 20 Abs. 1, b),
+2.
+Art. 20 Abs. 1, c),
+1.
+Art. 20 Abs. 1, c),
+2.
+Art. 20 Abs. 1, f), 1.
+
+geändert
+
+20.06.1990
+
+20.06.1990
+
+01.09.1990
+
+Art. 20 Abs. 1, f), 2. geändert
+
+20.06.1990
+
+01.09.1990
+
+Art. 24 Abs. 1
+
+geändert
+
+20.06.1990
+
+01.09.1990
+
+Art. 24a
+
+eingefügt
+
+10
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Quelle Publikation
+RO/AGS 1988 f 95, 204
+| d 97, 212
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+
+417.03
+Beschluss
+20.06.1990
+
+Inkrafttreten
+01.09.1990
+
+Element
+Art. 25a
+
+Änderung
+eingefügt
+
+12.11.1993
+
+01.01.1994
+
+Art. 25a
+
+aufgehoben
+
+20.06.1995
+
+01.01.1996
+
+Art. 1 Abs. 1
+
+geändert
+
+20.06.1995
+
+01.01.1996
+
+Art. 2 Abs. 1, d)
+
+geändert
+
+20.06.1995
+
+01.01.1996
+
+Art. 2a
+
+eingefügt
+
+20.06.1995
+
+01.01.1996
+
+Art. 2b
+
+eingefügt
+
+20.06.1995
+
+01.01.1996
+
+Art. 3 Abs. 1
+
+geändert
+
+20.06.1995
+
+01.01.1996
+
+Art. 3 Abs. 2
+
+geändert
+
+20.06.1995
+
+01.01.1996
+
+Art. 3 Abs. 3
+
+geändert
+
+20.06.1995
+
+01.01.1996
+
+Art. 3 Abs. 4
+
+eingefügt
+
+20.06.1995
+
+01.01.1996
+
+Art. 3 Abs. 5
+
+eingefügt
+
+20.06.1995
+
+01.01.1996
+
+Art. 3 Abs. 6
+
+eingefügt
+
+20.06.1995
+
+01.01.1996
+
+Art. 3a Abs. 3
+
+aufgehoben
+
+20.06.1995
+
+01.01.1996
+
+Art. 3b Abs. 1
+
+geändert
+
+20.06.1995
+
+01.01.1996
+
+Art. 3c
+
+eingefügt
+
+20.06.1995
+
+01.01.1996
+
+Art. 3d
+
+eingefügt
+
+20.06.1995
+
+01.01.1996
+
+Art. 3e
+
+eingefügt
+
+20.06.1995
+
+01.01.1996
+
+Art. 5a
+
+eingefügt
+
+20.06.1995
+
+01.01.1996
+
+Art. 24a Abs. 1
+
+geändert
+
+20.06.1995
+
+01.01.1996
+
+Art. 25 Abs. 1
+
+geändert
+
+20.06.1995
+
+01.01.1996
+
+Art. 26 Abs. 1
+
+geändert
+
+20.06.1995
+
+01.01.1996
+
+Art. 27 Abs. 1
+
+geändert
+
+27.09.2000
+
+01.01.2001
+
+Erlasstitel
+
+geändert
+
+27.09.2000
+
+01.01.2001
+
+Art. 1
+
+totalrevidiert
+
+27.09.2000
+
+01.01.2001
+
+Art. 2 Abs. 1
+
+geändert
+
+27.09.2000
+
+01.01.2001
+
+Art. 2b Abs. 2
+
+eingefügt
+
+27.09.2000
+
+01.01.2001
+
+Art. 3 Abs. 2
+
+geändert
+
+27.09.2000
+
+01.01.2001
+
+Art. 3b Abs. 1
+
+geändert
+
+Quelle Publikation
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1993 f 33 | d
+38
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+
+11
+
+417.03
+Beschluss
+27.09.2000
+
+Inkrafttreten
+01.01.2001
+
+Element
+Art. 3c Abs. 1
+
+Änderung
+geändert
+
+27.09.2000
+
+01.01.2001
+
+Art. 4 Abs. 1, a), 1.
+
+geändert
+
+27.09.2000
+
+01.01.2001
+
+Art. 4 Abs. 1, a), 2.
+
+geändert
+
+27.09.2000
+
+01.01.2001
+
+Art. 4 Abs. 1, b), 1.
+
+geändert
+
+27.09.2000
+
+01.01.2001
+
+Art. 4 Abs. 1, b), 2.
+
+geändert
+
+27.09.2000
+
+01.01.2001
+
+Art. 4 Abs. 1, c), 1.
+
+geändert
+
+27.09.2000
+
+01.01.2001
+
+Art. 4 Abs. 1, c), 2.
+
+geändert
+
+27.09.2000
+
+01.01.2001
+
+Art. 4 Abs. 1, e), 1.
+
+geändert
+
+27.09.2000
+
+01.01.2001
+
+Art. 4 Abs. 1, e), 2.
+
+geändert
+
+27.09.2000
+
+01.01.2001
+
+Art. 12
+
+totalrevidiert
+
+27.09.2000
+
+01.01.2001
+
+Art. 15 Abs. 1
+
+geändert
+
+27.09.2000
+
+01.01.2001
+
+Art. 16
+
+totalrevidiert
+
+27.09.2000
+
+01.01.2001
+
+Art. 17
+
+totalrevidiert
+
+27.09.2000
+
+01.01.2001
+
+Art. 18 Abs. 1
+
+geändert
+
+27.09.2000
+
+01.01.2001
+
+Art. 18 Abs. 2
+
+geändert
+
+27.09.2000
+
+01.01.2001
+
+Art. 19
+
+aufgehoben
+
+27.09.2000
+
+01.03.2001
+
+Titel 6
+
+geändert
+
+27.09.2000
+
+01.03.2001
+
+Art. 20
+
+totalrevidiert
+
+27.09.2000
+
+01.03.2001
+
+Art. 21
+
+totalrevidiert
+
+27.09.2000
+
+01.03.2001
+
+Art. 22 Abs. 1
+
+geändert
+
+27.09.2000
+
+01.03.2001
+
+Art. 22 Abs. 2
+
+geändert
+
+27.09.2000
+
+01.03.2001
+
+Art. 23
+
+aufgehoben
+
+27.09.2000
+
+01.01.2001
+
+Art. 24 Abs. 1
+
+geändert
+
+27.09.2000
+
+01.01.2001
+
+Art. 25
+
+totalrevidiert
+
+08.11.2007
+
+01.04.2008
+
+Art. 1 Abs. 1, c)
+
+geändert
+
+08.11.2007
+
+01.04.2008
+
+Art. 1 Abs. 1, d)
+
+geändert
+
+08.11.2007
+
+01.04.2008
+
+Art. 1 Abs. 1, e)
+
+aufgehoben
+
+11.09.2008
+
+01.01.2009
+
+Art. 2 Abs. 1, d)
+
+geändert
+
+12
+
+Quelle Publikation
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+BO/Abl. 49/2007,
+24/2008
+BO/Abl. 49/2007,
+24/2008
+BO/Abl. 49/2007,
+24/2008
+BO/Abl. 39/2008,
+41/2008
+
+417.03
+Beschluss
+11.09.2008
+
+Inkrafttreten
+01.01.2009
+
+Element
+Art. 3b Abs. 1
+
+Änderung
+geändert
+
+17.06.2010
+
+01.10.2010
+
+Art. 1 Abs. 1, b)
+
+geändert
+
+17.06.2010
+
+01.10.2010
+
+Art. 1 Abs. 1, c)
+
+geändert
+
+17.06.2010
+
+01.10.2010
+
+Art. 1 Abs. 1, d)
+
+aufgehoben
+
+17.06.2010
+
+01.10.2010
+
+Titel 3
+
+aufgehoben
+
+17.06.2010
+
+01.10.2010
+
+Art. 8
+
+aufgehoben
+
+17.06.2010
+
+01.10.2010
+
+Art. 9
+
+aufgehoben
+
+17.06.2010
+
+01.10.2010
+
+Art. 10
+
+aufgehoben
+
+17.06.2010
+
+01.10.2010
+
+Art. 11
+
+aufgehoben
+
+14.09.2011
+
+01.09.2012
+
+Art. 1 Abs. 3
+
+geändert
+
+14.09.2011
+
+01.09.2012
+
+Art. 3b Abs. 1
+
+geändert
+
+16.11.2012
+
+01.01.2015
+
+Art. 1 Abs. 1, b)
+
+geändert
+
+16.11.2012
+
+01.01.2015
+
+Art. 1 Abs. 1, c)
+
+aufgehoben
+
+16.11.2012
+
+01.01.2015
+
+Art. 1 Abs. 2
+
+aufgehoben
+
+16.11.2012
+
+01.01.2015
+
+Art. 1 Abs. 3
+
+geändert
+
+16.11.2012
+
+01.01.2015
+
+Art. 3 Abs. 2
+
+geändert
+
+16.11.2012
+
+01.01.2015
+
+Art. 3c Abs. 1
+
+geändert
+
+16.11.2012
+
+01.01.2015
+
+Titel 4
+
+aufgehoben
+
+16.11.2012
+
+01.01.2015
+
+Art. 12
+
+aufgehoben
+
+16.11.2012
+
+01.01.2015
+
+Art. 13
+
+aufgehoben
+
+16.11.2012
+
+01.01.2015
+
+Art. 14
+
+aufgehoben
+
+16.11.2012
+
+01.01.2015
+
+Art. 15
+
+aufgehoben
+
+16.11.2012
+
+01.01.2015
+
+Titel 5
+
+aufgehoben
+
+16.11.2012
+
+01.01.2015
+
+Art. 16
+
+aufgehoben
+
+16.11.2012
+
+01.01.2015
+
+Art. 17
+
+aufgehoben
+
+16.11.2012
+
+01.01.2015
+
+Art. 18
+
+aufgehoben
+
+Quelle Publikation
+BO/Abl. 39/2008,
+41/2008
+BO/Abl. 28/2010,
+49/2010
+BO/Abl. 28/2010,
+49/2010
+BO/Abl. 28/2010,
+49/2010
+BO/Abl. 28/2010,
+49/2010
+BO/Abl. 28/2010,
+49/2010
+BO/Abl. 28/2010,
+49/2010
+BO/Abl. 28/2010,
+49/2010
+BO/Abl. 28/2010,
+49/2010
+BO/Abl. 38/2011,
+52/2011
+BO/Abl. 38/2011,
+52/2011
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+
+13
+
+417.03
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+Beschluss
+17.11.1988
+
+Inkrafttreten
+01.01.1988
+
+Änderung
+Erstfassung
+
+Erlasstitel
+
+27.09.2000
+
+01.01.2001
+
+geändert
+
+Art. 1
+
+27.09.2000
+
+01.01.2001
+
+totalrevidiert
+
+Art. 1 Abs. 1
+
+20.06.1995
+
+01.01.1996
+
+geändert
+
+Art. 1 Abs. 1, b)
+
+17.06.2010
+
+01.10.2010
+
+geändert
+
+Art. 1 Abs. 1, b)
+
+16.11.2012
+
+01.01.2015
+
+geändert
+
+Art. 1 Abs. 1, c)
+
+08.11.2007
+
+01.04.2008
+
+geändert
+
+Art. 1 Abs. 1, c)
+
+17.06.2010
+
+01.10.2010
+
+geändert
+
+Art. 1 Abs. 1, c)
+
+16.11.2012
+
+01.01.2015
+
+aufgehoben
+
+Art. 1 Abs. 1, d)
+
+08.11.2007
+
+01.04.2008
+
+geändert
+
+Art. 1 Abs. 1, d)
+
+17.06.2010
+
+01.10.2010
+
+aufgehoben
+
+Art. 1 Abs. 1, e)
+
+08.11.2007
+
+01.04.2008
+
+aufgehoben
+
+Art. 1 Abs. 2
+
+16.11.2012
+
+01.01.2015
+
+aufgehoben
+
+Art. 1 Abs. 3
+
+14.09.2011
+
+01.09.2012
+
+geändert
+
+Art. 1 Abs. 3
+
+16.11.2012
+
+01.01.2015
+
+geändert
+
+Art. 2
+
+20.06.1990
+
+01.09.1990
+
+totalrevidiert
+
+Art. 2 Abs. 1
+
+27.09.2000
+
+01.01.2001
+
+geändert
+
+Art. 2 Abs. 1, d)
+
+20.06.1995
+
+01.01.1996
+
+geändert
+
+Art. 2 Abs. 1, d)
+
+11.09.2008
+
+01.01.2009
+
+geändert
+
+Art. 2a
+
+20.06.1995
+
+01.01.1996
+
+eingefügt
+
+Art. 2b
+
+20.06.1995
+
+01.01.1996
+
+eingefügt
+
+Art. 2b Abs. 2
+
+27.09.2000
+
+01.01.2001
+
+eingefügt
+
+Art. 3
+
+20.06.1990
+
+01.09.1990
+
+totalrevidiert
+
+Art. 3 Abs. 1
+
+20.06.1995
+
+01.01.1996
+
+geändert
+
+Art. 3 Abs. 2
+
+20.06.1995
+
+01.01.1996
+
+geändert
+
+Art. 3 Abs. 2
+
+27.09.2000
+
+01.01.2001
+
+geändert
+
+14
+
+Quelle Publikation
+RO/AGS 1988 f 95, 204
+| d 97, 212
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 1995 f 43 | d
+45
+BO/Abl. 28/2010,
+49/2010
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 49/2007,
+24/2008
+BO/Abl. 28/2010,
+49/2010
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 49/2007,
+24/2008
+BO/Abl. 28/2010,
+49/2010
+BO/Abl. 49/2007,
+24/2008
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 38/2011,
+52/2011
+BO/Abl. 50/2012,
+52/2014
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 1995 f 43 | d
+45
+BO/Abl. 39/2008,
+41/2008
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 2001 f 26, 298
+| d 27, 304
+
+417.03
+Element
+Art. 3 Abs. 2
+
+Beschluss
+16.11.2012
+
+Inkrafttreten
+01.01.2015
+
+Änderung
+geändert
+
+Art. 3 Abs. 3
+
+20.06.1995
+
+01.01.1996
+
+geändert
+
+Art. 3 Abs. 4
+
+20.06.1995
+
+01.01.1996
+
+eingefügt
+
+Art. 3 Abs. 5
+
+20.06.1995
+
+01.01.1996
+
+eingefügt
+
+Art. 3 Abs. 6
+
+20.06.1995
+
+01.01.1996
+
+eingefügt
+
+Art. 3a
+
+20.06.1990
+
+01.09.1990
+
+eingefügt
+
+Art. 3a Abs. 3
+
+20.06.1995
+
+01.01.1996
+
+aufgehoben
+
+Art. 3b
+
+20.06.1990
+
+01.09.1990
+
+eingefügt
+
+Art. 3b Abs. 1
+
+20.06.1995
+
+01.01.1996
+
+geändert
+
+Art. 3b Abs. 1
+
+27.09.2000
+
+01.01.2001
+
+geändert
+
+Art. 3b Abs. 1
+
+11.09.2008
+
+01.01.2009
+
+geändert
+
+Art. 3b Abs. 1
+
+14.09.2011
+
+01.09.2012
+
+geändert
+
+Art. 3c
+
+20.06.1995
+
+01.01.1996
+
+eingefügt
+
+Art. 3c Abs. 1
+
+27.09.2000
+
+01.01.2001
+
+geändert
+
+Art. 3c Abs. 1
+
+16.11.2012
+
+01.01.2015
+
+geändert
+
+Art. 3d
+
+20.06.1995
+
+01.01.1996
+
+eingefügt
+
+Art. 3e
+
+20.06.1995
+
+01.01.1996
+
+eingefügt
+
+Art. 4 Abs. 1, a), 1.
+
+20.06.1990
+
+01.09.1990
+
+geändert
+
+Art. 4 Abs. 1, a), 1.
+
+27.09.2000
+
+01.01.2001
+
+geändert
+
+Art. 4 Abs. 1, a), 2.
+
+20.06.1990
+
+01.09.1990
+
+geändert
+
+Art. 4 Abs. 1, a), 2.
+
+27.09.2000
+
+01.01.2001
+
+geändert
+
+Art. 4 Abs. 1, b), 1.
+
+20.06.1990
+
+01.09.1990
+
+geändert
+
+Art. 4 Abs. 1, b), 1.
+
+27.09.2000
+
+01.01.2001
+
+geändert
+
+Art. 4 Abs. 1, b), 2.
+
+20.06.1990
+
+01.09.1990
+
+geändert
+
+Art. 4 Abs. 1, b), 2.
+
+27.09.2000
+
+01.01.2001
+
+geändert
+
+Art. 4 Abs. 1, c), 1.
+
+20.06.1990
+
+01.09.1990
+
+geändert
+
+Art. 4 Abs. 1, c), 1.
+
+27.09.2000
+
+01.01.2001
+
+geändert
+
+Art. 4 Abs. 1, c), 2.
+
+20.06.1990
+
+01.09.1990
+
+geändert
+
+Quelle Publikation
+BO/Abl. 50/2012,
+52/2014
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 2001 f 26, 298
+| d 27, 304
+BO/Abl. 39/2008,
+41/2008
+BO/Abl. 38/2011,
+52/2011
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 2001 f 26, 298
+| d 27, 304
+BO/Abl. 50/2012,
+52/2014
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 1990 f 57 | d
+58
+
+15
+
+417.03
+Element
+Art. 4 Abs. 1, c), 2.
+
+Beschluss
+27.09.2000
+
+Inkrafttreten
+01.01.2001
+
+Änderung
+geändert
+
+Art. 4 Abs. 1, e), 1.
+
+20.06.1990
+
+01.09.1990
+
+geändert
+
+Art. 4 Abs. 1, e), 1.
+
+27.09.2000
+
+01.01.2001
+
+geändert
+
+Art. 4 Abs. 1, e), 2.
+
+20.06.1990
+
+01.09.1990
+
+geändert
+
+Art. 4 Abs. 1, e), 2.
+
+27.09.2000
+
+01.01.2001
+
+geändert
+
+Art. 5a
+
+20.06.1995
+
+01.01.1996
+
+eingefügt
+
+Titel 3
+
+17.06.2010
+
+01.10.2010
+
+aufgehoben
+
+Art. 8
+
+20.06.1990
+
+01.09.1990
+
+totalrevidiert
+
+Art. 8
+
+17.06.2010
+
+01.10.2010
+
+aufgehoben
+
+Art. 9
+
+17.06.2010
+
+01.10.2010
+
+aufgehoben
+
+Art. 10
+
+17.06.2010
+
+01.10.2010
+
+aufgehoben
+
+Art. 11
+
+17.06.2010
+
+01.10.2010
+
+aufgehoben
+
+Titel 4
+
+16.11.2012
+
+01.01.2015
+
+aufgehoben
+
+Art. 12
+
+20.06.1990
+
+01.09.1990
+
+totalrevidiert
+
+Art. 12
+
+27.09.2000
+
+01.01.2001
+
+totalrevidiert
+
+Art. 12
+
+16.11.2012
+
+01.01.2015
+
+aufgehoben
+
+Art. 13
+
+16.11.2012
+
+01.01.2015
+
+aufgehoben
+
+Art. 14
+
+16.11.2012
+
+01.01.2015
+
+aufgehoben
+
+Art. 15
+
+16.11.2012
+
+01.01.2015
+
+aufgehoben
+
+Art. 15 Abs. 1
+
+27.09.2000
+
+01.01.2001
+
+geändert
+
+Titel 5
+
+16.11.2012
+
+01.01.2015
+
+aufgehoben
+
+Art. 16
+
+20.06.1990
+
+01.09.1990
+
+totalrevidiert
+
+Art. 16
+
+27.09.2000
+
+01.01.2001
+
+totalrevidiert
+
+Art. 16
+
+16.11.2012
+
+01.01.2015
+
+aufgehoben
+
+Art. 17
+
+27.09.2000
+
+01.01.2001
+
+totalrevidiert
+
+Art. 17
+
+16.11.2012
+
+01.01.2015
+
+aufgehoben
+
+Art. 18
+
+16.11.2012
+
+01.01.2015
+
+aufgehoben
+
+Art. 18 Abs. 1
+
+27.09.2000
+
+01.01.2001
+
+geändert
+
+16
+
+Quelle Publikation
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 1995 f 43 | d
+45
+BO/Abl. 28/2010,
+49/2010
+RO/AGS 1990 f 57 | d
+58
+BO/Abl. 28/2010,
+49/2010
+BO/Abl. 28/2010,
+49/2010
+BO/Abl. 28/2010,
+49/2010
+BO/Abl. 28/2010,
+49/2010
+BO/Abl. 50/2012,
+52/2014
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 2001 f 26, 298
+| d 27, 304
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+RO/AGS 2001 f 26, 298
+| d 27, 304
+BO/Abl. 50/2012,
+52/2014
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 2001 f 26, 298
+| d 27, 304
+BO/Abl. 50/2012,
+52/2014
+RO/AGS 2001 f 26, 298
+| d 27, 304
+BO/Abl. 50/2012,
+52/2014
+BO/Abl. 50/2012,
+52/2014
+RO/AGS 2001 f 26, 298
+| d 27, 304
+
+417.03
+Element
+Art. 18 Abs. 2
+
+Beschluss
+27.09.2000
+
+Inkrafttreten
+01.01.2001
+
+Änderung
+geändert
+
+Art. 19
+
+27.09.2000
+
+01.01.2001
+
+aufgehoben
+
+Titel 6
+
+27.09.2000
+
+01.03.2001
+
+geändert
+
+Art. 20
+
+27.09.2000
+
+01.03.2001
+
+totalrevidiert
+
+Art. 20 Abs. 1, a),
+1.
+Art. 20 Abs. 1, a),
+2.
+Art. 20 Abs. 1, b),
+1.
+Art. 20 Abs. 1, b),
+2.
+Art. 20 Abs. 1, c),
+1.
+Art. 20 Abs. 1, c),
+2.
+Art. 20 Abs. 1, f), 1.
+
+20.06.1990
+
+01.09.1990
+
+geändert
+
+20.06.1990
+
+01.09.1990
+
+geändert
+
+20.06.1990
+
+01.09.1990
+
+geändert
+
+20.06.1990
+
+01.09.1990
+
+geändert
+
+20.06.1990
+
+01.09.1990
+
+geändert
+
+20.06.1990
+
+01.09.1990
+
+geändert
+
+20.06.1990
+
+01.09.1990
+
+geändert
+
+Art. 20 Abs. 1, f), 2. 20.06.1990
+
+01.09.1990
+
+geändert
+
+Art. 21
+
+27.09.2000
+
+01.03.2001
+
+totalrevidiert
+
+Art. 22 Abs. 1
+
+27.09.2000
+
+01.03.2001
+
+geändert
+
+Art. 22 Abs. 2
+
+27.09.2000
+
+01.03.2001
+
+geändert
+
+Art. 23
+
+27.09.2000
+
+01.03.2001
+
+aufgehoben
+
+Art. 24 Abs. 1
+
+20.06.1990
+
+01.09.1990
+
+geändert
+
+Art. 24 Abs. 1
+
+27.09.2000
+
+01.01.2001
+
+geändert
+
+Art. 24a
+
+20.06.1990
+
+01.09.1990
+
+eingefügt
+
+Art. 24a Abs. 1
+
+20.06.1995
+
+01.01.1996
+
+geändert
+
+Art. 25
+
+27.09.2000
+
+01.01.2001
+
+totalrevidiert
+
+Art. 25 Abs. 1
+
+20.06.1995
+
+01.01.1996
+
+geändert
+
+Art. 25a
+
+20.06.1990
+
+01.09.1990
+
+eingefügt
+
+Art. 25a
+
+12.11.1993
+
+01.01.1994
+
+aufgehoben
+
+Art. 26 Abs. 1
+
+20.06.1995
+
+01.01.1996
+
+geändert
+
+Art. 27 Abs. 1
+
+20.06.1995
+
+01.01.1996
+
+geändert
+
+Quelle Publikation
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 2001 f 26, 298
+| d 27, 304
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1990 f 57 | d
+58
+RO/AGS 1993 f 33 | d
+38
+RO/AGS 1995 f 43 | d
+45
+RO/AGS 1995 f 43 | d
+45
+
+17
