@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "fr"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/182047/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/182048/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "pdf"
 ---
@@ -140,7 +140,10 @@ L'examen écrit a lieu dans les premières quinzaines de mai et de novembre.
 3
 La date des épreuves orales est fixée par la commission des examens; les
 candidats en sont avisés au moins une semaine à l'avance.
-Art. 10 1,2 c) inscription à l'examen et émolument
+Art. 10 1,2, 5
+
+c) inscription à l'examen et émolument
+
 1
 
 Le département compétent décide, en première instance, de l'admission d'un
@@ -157,12 +160,12 @@ département au plus tard le 1er avril pour la session de printemps et le
 3
 Elles ne sont admises que moyennant vérification que les conditions sont
 remplies sur le vu des attestations de stages de l'article 6 et versement d'un
-émolument de 1'200 francs pour l'organisation des épreuves écrites et orales;
+émolument de 1800 francs pour l'organisation des épreuves écrites et orales;
 en cas d'échec à l'examen écrit, la moitié de l'émolument d'inscription est
-restituée au candidat.
+restituée au candidat.5
 4
 La délivrance du brevet donne par ailleurs droit à la perception d'un
-émolument de 100 francs.
+émolument de 160 francs.5
 Art. 11
 Commission des examens d'avocat: a) récusation
 1
@@ -306,22 +309,24 @@ réglementaire survenue avant ou pendant un examen doit, sous peine de
 déchéance, s'en prévaloir dès qu'il en a connaissance.
 
 Section 3:
+Art. 23
+1
+
+5
 
 Autorités de surveillance
-
-Art. 23
 Règles de procédure
-1
+
 Les plaintes et les réponses à la Chambre de surveillance doivent être
 déposées en deux exemplaires.
 2
 Les décisions de la Chambre sont communiquées:
-a) à l'autorité cantonale de surveillance des avocats;
 
 177.101
--6b) au département compétent;
-c) au département des finances qui est chargé de l'encaissement des amendes
-et des frais;
+-6a) à l'autorité cantonale de surveillance des avocats;
+b) au département compétent qui est chargé de l'encaissement des amendes et
+des frais;5
+c) abrogée;5
 d) au bâtonnier de l'Ordre des avocats.
 3
 La décision sur recours de l'autorité cantonale de surveillance est aussi
@@ -377,12 +382,12 @@ Dispositions transitoires
 Le candidat qui a commencé son stage avant l'entrée en vigueur du présent
 règlement peut demander, lors de son inscription à l'examen, de subir les
 épreuves selon les principes de l'ancien règlement.
-Art. 28
-Entrée en vigueur
-Le présent règlement entre en vigueur en même temps que la loi.
 
 177.101
--7Ainsi adopté en Conseil d'Etat à Sion, le 20 février 2002.
+-7Art. 28
+Entrée en vigueur
+Le présent règlement entre en vigueur en même temps que la loi.
+Ainsi adopté en Conseil d'Etat à Sion, le 20 février 2002.
 Le président du Conseil d'Etat: Wilhelm Schnyder
 Le chancelier d'Etat: Henri v. Roten
 Intitulé et modifications
@@ -397,6 +402,8 @@ Modification du 15.11.2006
 Modification du 18.04.2012
 4
 Modification du 4 décembre 2013
+5
+Modification du 18 juin 2014
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -412,7 +419,9 @@ vigueur
 BO No 47/2006
 BO No 19/2012
 BO No 9/2014
+BO 26/2014
 
 01.01.07
 01.01.12
 01.03.14
+01.01.2015

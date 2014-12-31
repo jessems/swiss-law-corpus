@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/182047/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/182048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "pdf"
 ---
@@ -151,7 +151,10 @@ November statt.
 Das Datum der mündlichen Prüfungen wird durch die Prüfungskommission
 festgelegt; die Kandidaten werden mindestens eine Woche im Voraus darüber
 unterrichtet.
-Art. 10 1,2 c) Zulassung zur Prüfung und Gebühr
+Art. 10 1,2, 5
+
+c) Zulassung zur Prüfung und Gebühr
+
 1
 
 Das zuständige Departement entscheidet erstinstanzlich über die Zulassung
@@ -169,13 +172,13 @@ Frühjahrsession bis spätestens 1. April, für die Herbstsession bis spätesten
 3
 Sie werden nur bewilligt, wenn mittels Überprüfung festgestellt wurde, dass
 die Bedingungen nach Einsicht in die Praktikumsbestätigungen gemäss
-Artikel 6 erfüllt sind und eine Gebühr von 1'200 Franken für die Organisation
+Artikel 6 erfüllt sind und eine Gebühr von 1'800 Franken für die Organisation
 der mündlichen und schriftlichen Prüfungen bezahlt ist; bei Nichtbestehen der
 schriftlichen Prüfung wird dem Kandidaten die Hälfte der Zulassungsgebühr
-zurückerstattet.
+zurückerstattet.5
 4
 Die Erteilung des Diploms berechtigt andererseits zur Erhebung einer
-Gebühr von 100 Franken.
+Gebühr von 160 Franken.5
 Art. 11
 Anwaltsprüfungskommission: a) Ausstand
 1
@@ -336,20 +339,24 @@ Prüfung ereignet haben soll, hat dies bei Verwirkungsfolge sofort seit
 Kenntnis geltend zu machen.
 
 3. Abschnitt:
+Art. 23
+
+5
 
 Aufsichtsbehörden
 
-Art. 23
 Verfahrensbestimmungen
+
 1
+
 Klage- und Antwortschriften an die Aufsichtskammer sind in zweifacher
 Ausfertigung einzureichen.
 2
 Die Entscheide der Kammer werden mitgeteilt:
 a) der kantonalen Aufsichtsbehörde über die Anwälte;
-b) dem zuständigen Departement;
-c) dem Departement für Finanzen, welches mit dem Inkasso der Bussen und
-Kosten betraut ist;
+b) dem zuständigen Departement, welches mit dem Inkasso der Bussen und
+Kosten betraut ist;5
+c) aufgehoben;5
 d) dem Präsidenten des Anwaltsverbandes.
 3
 Der Beschwerdeentscheid der kantonalen Aufsichtsbehörde wird dem
@@ -426,8 +433,11 @@ vom 7.09.2005
 Änderung vom 18.04.2012
 4
 Änderung vom 4. Dezember 2013
+5
 
 Powered by TCPDF (www.tcpdf.org)
+
+Änderung vom 18. Juni 2014
 
 Veröffentlichung
 GS/VS 2002, 157
@@ -440,7 +450,9 @@ Inkrafftreten
 Abl. Nr. 47/2006
 Abl. Nr. 19/2012
 Abl. Nr. 9/2014
+Abl. Nr. 26/2014
 
 1.01.2007
 1.01.2012
 01.03.14
+01.01.2015
