@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "414.11"
 title: "Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/7861/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/7863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2153"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Einführungsgesetz
 zum Bundesgesetz über die Berufsbildung
 (EG zum BBG)
-vom 24. September 2007 (Stand 1. Januar 2008)
+vom 24. September 2007 (Stand 1. Januar 2015)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 38 und 74 Abs. 2 der Verfassung des Kantons Appenzell
@@ -43,12 +43,12 @@ Es bezweckt, ein leistungsfähiges und qualitativ hoch stehendes Bildungsund Ber
 bezüglich einer gerechten Verteilung von Zugangschancen zur Bildung sowie die tatsächliche Gleichstellung von Frau und Mann gefördert wird. Dieses Angebot orientiert sich an den Bedürfnissen der Lernenden, der Arbeitswelt und der Gesellschaft.
 
 1)
-2)
 
 KV (bGS 111.1)
 BBG (SR 412.10)
-
-1003
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1003
+2)
 
 1
 
@@ -114,7 +114,18 @@ Art. 33 ff. BBG
 
 Ausserrhodische Gesetzessammlung
 
+II.a Lehrende *
+
 414.11
+(2.1)
+
+Art. 4a *
+1
+
+Der Inhalt des Berufsauftrages für Lehrende an der Berufsfachschule richtet sich nach den Bestimmungen des Gesetzes über die Mittel- und Hochschulen1).
+2
+
+Die Netto-Gesamtarbeitszeit richtet sich nach der Personalgesetzgebung.
 
 III. Organe
 Art. 5
@@ -155,14 +166,24 @@ Berufsbildungskommission
 1
 
 Der Regierungsrat wählt eine Berufsbildungskommission, welche das Departement Bildung in Fragen der Berufsbildung, der Berufs- und Laufbahnberatung sowie in der Weiterbildung berät und unterstützt. Er regelt die Zusammensetzung und die Aufgaben sowie die weiteren Einzelheiten.
+
+1)
+
+MHG (bGS 413.1)
+
+3
+
+414.11
 Art. 8
+
+Ausserrhodische Gesetzessammlung
 
 Prüfungskommission
 
 1
 
 Der Regierungsrat wählt eine Prüfungskommission, welche die Prüfungen
-der Bildung in beruflicher Praxis und der berufskundlichen schulischen Bildung1) beaufsichtigt. Er regelt die Zusammensetzung und die Aufgaben sowie die weiteren Einzelheiten.
+der Bildung in beruflicher Praxis und der berufskundlichen schulischen Bildung2) beaufsichtigt. Er regelt die Zusammensetzung und die Aufgaben sowie die weiteren Einzelheiten.
 Art. 9
 
 Schulleitung der Berufsfachschule
@@ -171,20 +192,10 @@ Schulleitung der Berufsfachschule
 
 Die Schulleitung besteht aus der Rektorin resp. dem Rektor und weiteren
 Schulleitungsmitgliedern.
-
-1)
-
-Art. 16 Abs. 1 lit. a und b BBG
-
-3
-
-414.11
-
-Ausserrhodische Gesetzessammlung
-
 2
 
-Die Schulleitung ist für die pädagogische, personelle, finanzielle und administrative Führung der Schule sowie für die Qualitätssicherung verantwortlich.
+Die Schulleitung ist für die pädagogische, personelle, finanzielle und
+administrative Führung der Schule sowie für die Qualitätssicherung verantwortlich.
 3
 
 Die Rektorin resp. der Rektor vertritt die Berufsfachschule nach aussen.
@@ -212,7 +223,18 @@ Liste.
 
 Die Kostengutsprache wird geleistet, wenn die Jugendlichen die persönlichen und sachlichen Voraussetzungen erfüllen und das Aufnahmeverfahren
 erfolgreich absolvieren. Der Regierungsrat regelt die Organisation, das Aufnahmeverfahren und die Anforderungen an die Lehrpersonen sowie die weiteren Einzelheiten.
+
+2)
+
+4
+
+Art. 16 Abs. 1 lit. a und b BBG
+
+Ausserrhodische Gesetzessammlung
+
 Art. 11
+
+414.11
 
 Berufliche Grundbildung
 
@@ -225,21 +247,15 @@ anerkannten Institutionen erworben.
 In Berufsfeldern, in denen keine Attestausbildung angeboten wird, kann der
 Kanton kantonale Ausbildungen bewilligen.
 Art. 12
-1
 
 Zulassung zu ausserkantonalen Berufsfachschulen
 
-Wird ein Angebot der beruflichen Grundbildung oder der Berufsmaturität im
-Kanton nicht angeboten, bewilligt das Departement Bildung den ausserkantonalen Besuch eines solchen.
-
-4
-
-Ausserrhodische Gesetzessammlung
-
-Art. 13
 1
 
-414.11
+Wird ein Angebot der beruflichen Grundbildung oder der Berufsmaturität im
+Kanton nicht angeboten, bewilligt das Departement Bildung den ausserkantonalen Besuch eines solchen.
+Art. 13
+1
 
 Berufsmaturität
 
@@ -256,15 +272,30 @@ Berufs- und höhere Fachprüfungen; Schulen der höheren Berufsbildung
 
 Der Kanton sorgt für den Zugang zu Schulen der höheren Berufsbildung
 sowie zu Kursen, die auf Berufs- und höhere Fachprüfungen vorbereiten.
+Art. 14a * Anerkennung von Ausbildungsgängen
+1
+
+Für die Anerkennung von Bildungsgängen der höheren Berufsbildung gelten die Regelungen des Gesetzes über die Mittel- und Hochschulen1) sinngemäss.
 Art. 15
 
 Fachkundige individuelle Begleitung
 
 1
 
-Ist in der beruflichen Grundbildung1) der Bildungserfolg gefährdet, so entscheidet das Departement Bildung nach Anhörung der lernenden Person
+Ist in der beruflichen Grundbildung2) der Bildungserfolg gefährdet, so entscheidet das Departement Bildung nach Anhörung der lernenden Person
 und des Anbietenden der Bildung über eine fachkundige individuelle Begleitung.
+1)
+2)
+
+MHG (bGS 413.1)
+Art. 17 Abs. 2 BBG
+
+5
+
+414.11
 Art. 16
+
+Ausserrhodische Gesetzessammlung
 
 Allgemeine Weiterbildung
 
@@ -298,17 +329,6 @@ Anbietende in der beruflichen Praxis (Lehrbetriebe)
 
 Die Lehrbetriebe benötigen eine Bildungsbewilligung des Departements
 Bildung.
-
-1)
-
-Art. 17 Abs. 2 BBG
-
-5
-
-414.11
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Die Bewilligung wird erteilt, wenn die personellen und betrieblichen Voraussetzungen für eine fachgemässe Ausbildung erfüllt sind. Sie kann mit Bedingungen und Auflagen versehen werden. Der Regierungsrat regelt die Einzelheiten.
@@ -321,16 +341,22 @@ nicht mehr bestehen.
 Das Departement Bildung führt ein Verzeichnis der Lehrbetriebe. Dieses
 kann es Dritten für berufsbildnerische Zwecke zur Verfügung stellen.
 Art. 19
+1
 
 Informationsaustausch zwischen Schule und Lehrbetrieb
-
-1
 
 Soweit dies für die Erfüllung des Bildungsauftrages notwendig ist, sind die
 zuständigen Organe der Berufsfachschule, der Berufsfachschule Wirtschaft,
 der Brückenangebote, der überbetrieblichen Kurse sowie der Lehr- und
 Praktikumsbetriebe zur gegenseitigen Information über die schulischen Leistungen und das Verhalten der Lernenden berechtigt.
+
+6
+
+Ausserrhodische Gesetzessammlung
+
 Art. 20
+
+414.11
 
 Massnahmen
 
@@ -358,18 +384,6 @@ Qualifikationsverfahren
 
 Die Berufsfachschule führt für ihre Lernenden den schulischen Teil der
 Qualifikationsverfahren durch.
-1)
-2)
-
-6
-
-Art. 1 Abs. 1 BBG
-Art. 23 Abs. 2 BBG
-
-Ausserrhodische Gesetzessammlung
-
-414.11
-
 2
 
 Das Departement Bildung koordiniert die Qualifikationsverfahren. Es führt
@@ -388,6 +402,18 @@ Ausweise
 
 Das Departement Bildung stellt das eidgenössische Fähigkeitszeugnis, das
 eidgenössische Berufsattest und kantonale Ausweise aus.
+
+1)
+2)
+
+Art. 1 Abs. 1 BBG
+Art. 23 Abs. 2 BBG
+
+7
+
+414.11
+
+Ausserrhodische Gesetzessammlung
 
 VII. Berufs-, Studien- und Laufbahnberatung
 
@@ -412,7 +438,8 @@ Koordination mit anderen Kantonen
 Das Departement Bildung koordiniert das Berufsbildungs- und Berufsberatungsangebot des Kantons mit den Angeboten anderer Kantone.
 2
 
-Sofern dieses Gesetz nichts anderes vorsieht, kann der Kanton Bildungsund Beratungsangebote nach diesem Gesetz gemeinsam mit anderen Kantonen führen oder vollständig durch einen anderen Kanton führen lassen.
+Sofern dieses Gesetz nichts anderes vorsieht, kann der Kanton Bildungsund Beratungsangebote nach diesem Gesetz gemeinsam mit anderen
+Kantonen führen oder vollständig durch einen anderen Kanton führen lassen.
 Art. 26
 
 Interkantonale Vereinbarungen
@@ -421,12 +448,6 @@ Interkantonale Vereinbarungen
 
 Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über die
 Berufsbildung abschliessen.
-
-7
-
-414.11
-
-Ausserrhodische Gesetzessammlung
 
 IX. Finanzen
 Art. 27
@@ -442,7 +463,14 @@ werden.
 2
 
 Der Kanton übernimmt das Schulgeld für den Besuch einer ausserkantonalen Berufsfachschule, wenn der Standort des Lehrbetriebs im Kanton liegt.
+
+8
+
+Ausserrhodische Gesetzessammlung
+
 Art. 28
+
+414.11
 
 Beiträge an Dritte
 
@@ -481,20 +509,12 @@ Gebührenfreiheit vorsehen, können insbesondere für die folgenden Angebote Geb
 a)
 b)
 c)
-
-8
+d)
 
 Angebote zur Vorbereitung auf die berufliche Grundbildung;
 Angebote ausserhalb der beruflichen Grundbildung;
 Angebote und Prüfungen der höheren Berufsbildung, der beruflichen
 Weiterbildung und der Erwachsenenbildung;
-
-Ausserrhodische Gesetzessammlung
-
-d)
-
-414.11
-
 Zulassungs-, Anerkennungs-, Bewilligungs- und Qualifikationsverfahren sowie Verfahren zur Feststellung der Gleichwertigkeit nicht formalisierter Bildung, das Ausstellen von Ausweisen und Diplomen sowie für
 Rechtsmittelverfahren.
 
@@ -507,6 +527,13 @@ resp. die gesetzliche Vertretung.
 Für Qualifikationsverfahren in der beruflichen Grundbildung können den
 Anbietenden in der beruflichen Praxis die Materialkosten und die Raummiete
 in Rechnung gestellt werden.
+
+9
+
+414.11
+
+Ausserrhodische Gesetzessammlung
+
 4
 
 Für das Fernbleiben und Zurücktreten sowie für Wiederholungen von Qualifikationsverfahren kann den Lernenden der entstandene Aufwand ganz
@@ -546,13 +573,7 @@ Personen während der gesamten Dauer ihrer Erstausbildung.
 
 Für alle andern Personen können Gebühren von Fr. 50.– bis 200.– pro Beratungsstunde verlangt werden. Der Regierungsrat kann die Gebührenhöhe
 veränderten Verhältnissen anpassen.
-
-9
-
-414.11
 Art. 32
-
-Ausserrhodische Gesetzessammlung
 
 Kosten der allgemeinen Weiterbildung
 
@@ -567,10 +588,18 @@ abgewichen werden, sofern diese in einem öffentlichen Interesse liegt und
 insbesondere geführt wird:
 a)
 b)
-c)
+
+10
 
 für benachteiligte Bevölkerungsgruppen;
 für Personen, welche von tief greifenden wirtschaftlichen oder technologischen Veränderungen betroffen sind;
+
+Ausserrhodische Gesetzessammlung
+
+c)
+
+414.11
+
 zur Unterstützung von Organisationen bei der Entwicklung und Qualitätsförderung.
 
 3
@@ -595,18 +624,13 @@ zweckgemäss verwendet wird.
 Ein Beitrag beträgt höchstens 60 Prozent der Kosten.
 
 Art. 34
-1
 
 Beiträge für Innovationsprojekte
 
+1
+
 Der Regierungsrat kann Beiträge für Innovationsprojekte zur Entwicklung
 und Förderung der Berufs- und Weiterbildung sowie der Berufs-, Studienund Laufbahnberatung bewilligen.
-
-10
-
-Ausserrhodische Gesetzessammlung
-
-414.11
 
 X. Rechtspflege
 Art. 35
@@ -629,13 +653,22 @@ Disziplinarmassnahmen in kantonalen Berufsfachschulen
 Der Regierungsrat erlässt eine Disziplinarordnung für die Berufsfachschule. Er kann die Kompetenz an das Departement Bildung delegieren.
 2
 
-Für Verstösse gegen die Disziplinarordnung können unter anderem als
-Disziplinarmassnahmen vorgesehen werden:
+Für Verstösse gegen die Disziplinarordnung können unter anderem als Disziplinarmassnahmen vorgesehen werden:
 a)
+1)
+
+Disziplinarbussen bis Fr. 1 000.– durch die Schulleitung;
+
+bGS 143.1
+
+11
+
+414.11
 b)
 c)
 
-Disziplinarbussen bis Fr. 1 000.– durch die Schulleitung;
+Ausserrhodische Gesetzessammlung
+
 Wegweisung von der Schule durch die Schulleitung;
 bei schwerwiegenden Verstössen Widerruf der Genehmigung des
 Lehrvertrages durch das Departement Bildung.
@@ -646,7 +679,7 @@ Meldepflicht für Strafurteile
 
 1
 
-Spricht eine Behörde gestützt auf das Bundesgesetz über die Berufsbildung2) eine Strafe aus, meldet sie den Sachverhalt und die Höhe der ausgesprochenen Busse und allfällige Massnahmen dem Departement Bildung.
+Spricht eine Behörde gestützt auf das Bundesgesetz über die Berufsbildung1) eine Strafe aus, meldet sie den Sachverhalt und die Höhe der ausgesprochenen Busse und allfällige Massnahmen dem Departement Bildung.
 Das Departement Bildung ist ermächtigt, die Urteile für die Ausübung der
 Aufsicht zu verwenden.
 
@@ -654,39 +687,11 @@ XI. Schlussbestimmungen
 Art. 38
 1
 
-(11.)
-
-Änderung bisherigen Rechts
-
-Die nachstehenden Erlasse werden wie folgt geändert:3)
-
-a)
-
-Gesetz vom 24. September 2000 über Schule und Bildung 4);
-
-1)
-
-bGS 143.1
-Art. 62 und 63 BBG
-3)
-Die Änderungen wurden in den betroffenen Erlassen eingefügt.
-4)
-Schulgesetz (bGS 411.0)
-2)
-
-11
-
-414.11
-b)
-c)
-
-Gesetz vom 7. Juni 1998 über die Landwirtschaft 5);
-Verordnung vom 26. März 2001 zum Gesetz über Schule und Bildung2).
+Gesetz vom 24. September 2000 über Schule und Bildung 3);
+Gesetz vom 7. Juni 1998 über die Landwirtschaft 4);
+Verordnung vom 26. März 2001 zum Gesetz über Schule und Bildung5).
 
 Art. 39
-1
-
-Ausserrhodische Gesetzessammlung
 
 Aufhebung bisherigen Rechts
 
@@ -695,16 +700,53 @@ Die nachstehenden Erlasse werden aufgehoben:
 a)
 b)
 c)
+1)
+
+Änderung bisherigen Rechts
+
+Die nachstehenden Erlasse werden wie folgt geändert:2)
+
+a)
+b)
+c)
+
+1
+
+Gesetz vom 26. April 1987 über die Einführung des Bundesgesetzes
+vom 19. April 1978 über die Berufsbildung6);
+Verordnung vom 13. Juni 1988 zum Einführungsgesetz vom 26. April
+1987 zum Bundesgesetz über die Berufsbildung7);
+Verordnung vom 29. März 1976 über die Aufgaben der Berufsberater8);
+
+Art. 62 und 63 BBG
+Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+3)
+Schulgesetz (bGS 411.0)
+4)
+bGS 920.1
+5)
+Schulverordnung (bGS 411.1)
+6)
+bGS 414.11 (lf. Nr. 250)
+7)
+bGS 414.111 (lf. Nr. 281)
+8)
+bGS 414.112 (aGS V/704)
+2)
+
+12
+
+(11.)
+
+Ausserrhodische Gesetzessammlung
+
 d)
 e)
 
-Gesetz vom 26. April 1987 über die Einführung des Bundesgesetzes
-vom 19. April 1978 über die Berufsbildung3);
-Verordnung vom 13. Juni 1988 zum Einführungsgesetz vom 26. April
-1987 zum Bundesgesetz über die Berufsbildung4);
-Verordnung vom 29. März 1976 über die Aufgaben der Berufsberater5);
-Verordnung vom 25. Mai 1993 über die Lehrabschlussprüfungen6);
-Verordnung vom 11. Juli 1995 über die landwirtschaftliche Berufsbildung7).
+414.11
+
+Verordnung vom 25. Mai 1993 über die Lehrabschlussprüfungen3);
+Verordnung vom 11. Juli 1995 über die landwirtschaftliche Berufsbildung4).
 
 Art. 40
 
@@ -721,31 +763,85 @@ Inkrafttreten
 
 1
 
-Dieses Gesetz untersteht dem fakultativen Referendum8).
+Dieses Gesetz untersteht dem fakultativen Referendum5).
 
 2
 
-Der Regierungsrat bestimmt das Inkrafttreten9).
+Der Regierungsrat bestimmt das Inkrafttreten6).
 
-5)
-
-bGS 920.1
-Schulverordnung (bGS 411.1)
 3)
-bGS 414.11 (lf. Nr. 250)
-4)
-bGS 414.111 (lf. Nr. 281)
-5)
-bGS 414.112 (aGS V/704)
-6)
+
 bGS 414.23 (lf. Nr. 431)
-7)
 bGS 924.1 (lf. Nr. 566)
-8)
+5)
 Die Referendumsfrist ist am 27. November 2007 unbenutzt abgelaufen (Abl. 2007,
 S. 1304).
-9)
+6)
 1. Januar 2008 (Abl. 2007, S. 1335)
-2)
+4)
 
-12
+13
+
+414.11
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+24.03.2014
+24.03.2014
+24.03.2014
+
+14
+
+Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
+
+Element
+Titel 2.1
+Art. 4a
+Art. 14a
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+
+Lf. Nr. / Abl.
+1271 / 2014, S. 351
+1271 / 2014, S. 351
+1271 / 2014, S. 351
+
+Ausserrhodische Gesetzessammlung
+
+414.11
+
+Änderungstabelle - Nach Artikel
+Element
+Titel 2.1
+Art. 4a
+Art. 14a
+
+Beschluss
+24.03.2014
+24.03.2014
+24.03.2014
+
+Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+
+Lf. Nr. / Abl.
+1271 / 2014, S. 351
+1271 / 2014, S. 351
+1271 / 2014, S. 351
+
+15
