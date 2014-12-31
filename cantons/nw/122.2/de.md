@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "122.2"
 title: "Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer sowie zum Asylgesetz"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/68328/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/68333/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13329"
 format: "pdf"
 ---
 
-122.2 Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer
-sowie zum Asylgesetz (EG zum Ausländerrecht)
+122.2 Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer sowie zum
+Asylgesetz (EG zum Ausländerrecht)
 vom 25. Juni 2008 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 16. Dezember 2005 über die
@@ -39,7 +39,7 @@ Bevölkerung;
 2.
 
 gewährleisten sie die Sozialhilfe an Personen, die gestützt auf das Ausländer- oder das Asylrecht Wohnsitz in der
-Gemeinde haben, soweit dafür nicht der Kanton aufkommt (Art. 48 Sozialhilfegesetz 4 ).
+Gemeinde haben, soweit dafür nicht der Kanton zuständig ist (Art. 28 Sozialhilfegesetz 4 ). 12
 
 II.
 
@@ -256,11 +256,13 @@ Art. 17
 
 Rechtsmittel
 
-1 Verfügungen des Amtes können unter Vorbehalt der Verfügungen gestützt auf Art. 74-78 AuG 2 binnen 20 Tagen
+1 Verfügungen des Amtes können unter Vorbehalt der Verfügungen gestützt auf Art. 74–78 AuG 2 binnen 20 Tagen
+
 nach erfolgter Zustellung mit Beschwerde bei der Direktion angefochten werden.
 2 Entscheide der Direktion können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim
 Verwaltungsgericht angefochten werden.
 3 Verfügungen gestützt auf Art. 74 AuG 2 können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde bei der
+
 Einzelrichterin oder beim Einzelrichter für Zwangsmassnahmen angefochten werden.
 4 Verfügungen und Entscheide der Einzelrichterin oder des Einzelrichters für Zwangsmassnahmen sowie Entscheide
 des Verwaltungsgerichts sind unter Vorbehalt der Beschwerde an das Bundesgericht endgültig.
@@ -271,7 +273,6 @@ Aufschiebende Wirkung
 
 Die Rechtsmittel haben keine aufschiebende Wirkung, sofern diese durch die Rechtsmittelinstanz oder dessen
 Präsidium nicht gewährt wird.
-
 Art. 19
 
 Kosten des Gerichtsverfahrens
@@ -305,18 +306,18 @@ Art. 22
 1. Einführungsgesetz zum Zivilgesetzbuch
 
 Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum
-Zivilgesetzbuch) 9 wird wie folgt geändert: ...
+Zivilgesetzbuch) 9 wird wie folgt geändert: …
 Art. 23
 
 2. Steuergesetz
 
 Das Gesetz vom 22. März 2000 über die Steuern des Kantons und der Gemeinden (Steuergesetz) 10 wird wie folgt
-geändert: ...
+geändert: …
 Art. 24
 
 3. Sozialhilfegesetz
 
-Das Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz) 4 wird wie folgt geändert: ...
+Das Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz) 4 wird wie folgt geändert: …
 Art. 25
 
 Aufhebung bisherigen Rechts
@@ -362,7 +363,7 @@ NG 261.11
 
 8
 
-NG 262.1, Art. 51 ff.
+NG 265.1, Art. 124 ff.
 
 9
 
@@ -375,3 +376,7 @@ NG 521.1
 11
 
 A 1996, 1861, 2332
+
+12
+
+Fassung gemäss Landratsbeschluss vom 22. Oktober 2014, A 2014, 1873, A 2015, 52; in Kraft seit 1. Januar 2015
