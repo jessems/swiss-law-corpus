@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Ordinanza del Consiglio dei PF del 18 settembre 2003 sul corpo professorale dei politecnici federali (Ordinanza sul corpo professorale dei PF)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20140101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul corpo professorale dei politecnici federali
 172.220.113.40
 
 (Ordinanza sul corpo professorale dei PF)
-del 18 settembre 2003 (Stato 1° gennaio 2014)
+del 18 settembre 2003 (Stato 1° gennaio 2015)
 Approvata dal Consiglio federale il 26 novembre 2003
 
 Il Consiglio dei PF,
@@ -50,11 +50,10 @@ professori assistenti.
 
 gazioni (CO)4.
 3 Nel contratto di lavoro di diritto privato vanno menzionate le disposizioni della
-
-LPers e della presente ordinanza applicabili anche ai professori assunti in base al
-diritto privato. Le disposizioni degli articoli 3–5 (diritti e obblighi) e 16 (stipendio)
-della presente ordinanza si applicano per analogia ai professori assunti in base al
-diritto privato.5
+LPers e della presente ordinanza applicabili per analogia anche ai professori assunti
+in base al diritto privato. Le disposizioni degli articoli 4–6 (diritti e obblighi) e 16
+(stipendio) della presente ordinanza si applicano per analogia ai professori assunti in
+base al diritto privato.5
 
 RU 2003 5033
 1
@@ -66,8 +65,8 @@ RS 414.110
 4
 RS 220
 5
-Nuovo testo giusta il n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal
-CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 18 set. 2014, approvata dal CF
+il 25 mar. 2015, in vigore dal 1° gen. 2015 (RU 2015 1041).
 
 1
 
@@ -297,27 +296,28 @@ Risoluzione del rapporto di lavoro da parte del Consiglio dei PF
 
 1 Su proposta del presidente del PF, il Consiglio dei PF può disdire il rapporto di
 
-lavoro di un professore per le ragioni indicate nell’articolo 12 capoverso 6 LPers,
-rispettando un termine di preavviso di sei mesi.
+lavoro di un professore per le ragioni indicate nell’articolo 10 capoverso 3 LPers,
+rispettando un termine di preavviso di sei mesi.8
 2 Prima di presentare la proposta, il presidente del PF istituisce una commissione.
 Questa valuta l’adeguatezza della disdetta ed esprime una raccomandazione. La
 commissione è costituita da almeno sei membri, tra cui tre membri non appartenenti
 al PF. Tre dei sei membri sono proposti dalla Conferenza dei membri del corpo
 insegnante.
-3 ...8
+3 ...9
 4 Ai professori che, al momento in cui un licenziamento diventa effettivo, hanno
 
-compiuto il 58° anno d’età pur non avendo raggiunto il limite d’età di cui all’articolo 21 della legge del 20 dicembre 19469 sull’assicurazione per la vecchiaia e per i
+compiuto il 58° anno d’età pur non avendo raggiunto il limite d’età di cui all’articolo 21 della legge del 20 dicembre 194610 sull’assicurazione per la vecchiaia e per i
 superstiti (LAVS) e sono impiegati da dieci anni nel settore dei PF viene versata una
 rendita di vecchiaia secondo le disposizioni del regolamento di previdenza del 3
-dicembre 200710 della Cassa di previdenza del Settore dei PF per i professori dei PF
+dicembre 200711 della Cassa di previdenza del Settore dei PF per i professori dei PF
 (RP-PF 2). Questa rendita di vecchiaia è calcolata come una rendita d’invalidità
-secondo l’articolo 57 RP-PF 2. I PF rimborsano alla Cassa pensioni della Confede-
-
-8
+secondo l’articolo 57 RP-PF 2. I PF rimborsano alla Cassa pensioni della Confeder8
 9
 10
+11
 
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 18 set. 2014, approvata dal CF
+il 25 mar. 2015, in vigore dal 1° gen. 2015 (RU 2015 1041).
 Abrogato dal n. II dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il
 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1777).
 RS 831.10
@@ -329,17 +329,15 @@ RS 172.220.142.2
 
 Consiglio federale e Amministrazione federale
 
-razione la parte della rendita scoperta al momento della risoluzione del rapporto di
-lavoro. La rendita transitoria non è finanziata dal datore di lavoro.11
-Art. 13a12
+azione la parte della rendita scoperta al momento della risoluzione del rapporto di
+lavoro. La rendita transitoria non è finanziata dal datore di lavoro.12
+Art. 13a13
 
 Indennità
 
-1 Se
+1 Se il rapporto di lavoro viene disdetto senza colpa da parte del professore, qu-
 
-il rapporto di lavoro viene disdetto senza colpa da parte del professore,
-quest’ultimo ha diritto a un’indennità.
-
+est’ultimo ha diritto a un’indennità.
 2 L’indennità è pari ad almeno uno stipendio mensile e al massimo a uno stipendio
 
 annuo.
@@ -377,7 +375,7 @@ Pensionamento
 a.
 
 ha raggiunto il limite d’età previsto dall’articolo 21 della legge federale del
-20 dicembre 194613 sull’assicurazione per la vecchiaia e per i superstiti
+20 dicembre 194614 sull’assicurazione per la vecchiaia e per i superstiti
 (LAVS); o
 
 b.
@@ -387,7 +385,7 @@ il rapporto di lavoro viene risolto per invalidità.
 2 Il professore può essere pensionato anticipatamente, a condizione che dopo la
 
 risoluzione del rapporto di lavoro abbia diritto ad una rendita di vecchiaia secondo il
-RP-PF 214.15
+RP-PF 215.16
 3 Il professore ed il presidente del PF concordano anticipatamente i tempi e i modi
 
 del pensionamento.
@@ -396,11 +394,11 @@ del pensionamento.
 sidente del PF, può concordare con un professore un’assunzione anche oltre il limite
 di età previsto dall’articolo 21 LAVS.
 
-11
 12
 13
 14
 15
+16
 
 6
 
@@ -434,26 +432,26 @@ derogare a questa disposizione.
 2 Ai professori assistenti non è permesso conservare il titolo.
 
 Sezione 4: Stipendio e indennità
-Art. 1616
+Art. 1617
 
 Stipendio
 
 1 Al momento dell’assunzione è concordato uno stipendio iniziale compreso tra lo
 
 stipendio minimo e quello massimo della categoria cui appartiene il professore.
-2 Gli stipendi minimi e massimi ammontano (stato 2014):
+2 Gli stipendi minimi e massimi ammontano (stato 2015):
 
 a.
 
-per i professori ordinari rispettivamente a 209 274 e 275 359 franchi;
+per i professori ordinari rispettivamente a 210 530 e 277 011 franchi;
 
 b.
 
-per i professori straordinari rispettivamente a 178 996 e 245 080 franchi;
+per i professori straordinari rispettivamente a 180 070 e 246 550 franchi;
 
 c.
 
-per i professori assistenti rispettivamente a 148 682 e 214 767 franchi.17
+per i professori assistenti rispettivamente a 149 574 e 216 056 franchi.18
 
 3 Al momento di accordarsi sullo stipendio iniziale vanno prese in debita considera-
 
@@ -463,7 +461,7 @@ sul mercato del lavoro.
 
 Consiglio dei PF può aumentare in singoli casi lo stipendio fino al 115 per cento
 dello stipendio massimo.
-Art. 1718
+Art. 1719
 
 Evoluzione dello stipendio
 
@@ -473,14 +471,14 @@ valutazione delle prestazioni di cui all’articolo 4a.
 2 Il presidente del PF stabilisce l’ammontare dell’adeguamento salariale nel quadro
 
 degli stipendi minimi e massimi previsti dall’articolo 16 capoverso 2 lettere a e b.
-16
 17
 18
+19
 
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
-Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 26 set. 2013, approvata dal CF
-il 29 gen. 2014, in vigore dal 1° gen. 2014 (RU 2014 409).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 18 set. 2014, approvata dal CF
+il 25 mar. 2015, in vigore dal 1° gen. 2015 (RU 2015 1041).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
 
@@ -506,12 +504,12 @@ un professore ordinario particolarmente rinomato.
 5 Lo stipendio dei professori assistenti aumenta ogni anno di un dodicesimo della
 
 differenza tra il salario minimo e quello massimo previsti dall’articolo 16 capoverso 2 lettera c.
-Art. 1819
+Art. 1820
 
 Adeguamento della scala salariale
 
 Per l’adeguamento della scala salariale si applica per analogia l’articolo 28
-dell’ordinanza del 15 marzo 200120 sul personale del settore dei PF (OPers PF).
+dell’ordinanza del 15 marzo 200121 sul personale del settore dei PF (OPers PF).
 Art. 19
 
 Indennità di funzione
@@ -523,7 +521,7 @@ ammontare fino al 15 per cento dell’importo massimo di cui all’articolo 16 c
 2 Il presidente del PF può concedere indennità ai professori che hanno compiti
 
 supplementari, quali la direzione di unità d’insegnamento e di ricerca, la conduzione
-di grandi progetti o la presidenza di importanti commissioni.21 Le indennità non
+di grandi progetti o la presidenza di importanti commissioni.22 Le indennità non
 possono superare l’indennità prevista per la vicepresidenza del PF.
 3 Le indennità di funzione non sono adeguate al rincaro.
 
@@ -539,13 +537,13 @@ Rimborso delle spese
 
 1 I professori hanno diritto al rimborso delle spese legate all’attività professionale. È
 
-applicabile l’ordinanza del Consiglio dei PF dell’11 aprile 200222 sul rimborso delle
+applicabile l’ordinanza del Consiglio dei PF dell’11 aprile 200223 sul rimborso delle
 spese nel settore dei PF.
 
-19
 20
 21
 22
+23
 
 8
 
@@ -664,12 +662,12 @@ al guadagno è totale;
 
 b.
 
-alla percentuale corrispondente al grado d’invalidità secondo la legge federale del 20 marzo 198123 sull’assicurazione contro gli infortuni, se
+alla percentuale corrispondente al grado d’invalidità secondo la legge federale del 20 marzo 198124 sull’assicurazione contro gli infortuni, se
 l’incapacità al guadagno è parziale.
 
 2 Le prestazioni delle assicurazioni sociali obbligatorie vengono conteggiate.
 
-23
+24
 
 10
 
@@ -677,7 +675,7 @@ RS 832.20
 
 O sul corpo professorale dei PF
 
-Art. 3024
+Art. 3025
 
 172.220.113.40
 
@@ -692,7 +690,7 @@ defunto nei cinque anni prima del decesso.
 3 L’assegno per il sostegno a congiunti previsto dall’articolo 31b è versato nella
 
 stessa misura.
-Art. 3125
+Art. 3126
 
 Diritto all’assegno familiare
 
@@ -704,10 +702,10 @@ Diritto all’assegno familiare
 piono il 25° anno d’età.
 3 Per i figli che presentano un’incapacità al guadagno (art. 7 della LF del 6 ott.
 
-200026 sulla parte generale del diritto delle assicurazioni sociali) è versato al massimo fino alla fine del mese in cui compiono il 20° anno d’età.
+200027 sulla parte generale del diritto delle assicurazioni sociali) è versato al massimo fino alla fine del mese in cui compiono il 20° anno d’età.
 4 L’assegno familiare è adeguato al rincaro.
 
-Art. 31a27
+Art. 31a28
 
 Prestazioni che integrano l’assegno familiare
 
@@ -716,30 +714,30 @@ Prestazioni che integrano l’assegno familiare
 che questo sia inferiore a:
 a.
 
-4431 franchi all’anno per il primo figlio che ha diritto all’assegno;
+4435 franchi all’anno per il primo figlio che ha diritto all’assegno;
 
 b.
 
-2861 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno;
+2864 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno;
 
 c.
 
-3234 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno, ha
+3237 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno, ha
 compiuto il 16° anno d’età e segue una formazione o presenta un’incapacità
-al guadagno.28
+al guadagno.29
 
 2 L’importo delle prestazioni integrative corrisponde alla differenza tra l’importo di
 
-cui al capoverso 1 e gli importi minimi stabiliti nella legge del 24 marzo 200629
+cui al capoverso 1 e gli importi minimi stabiliti nella legge del 24 marzo 200630
 sugli assegni familiari (LAFam). Nel calcolo sono aggiunti all’assegno familiare:
 a.
 
-24
 25
 26
 27
 28
 29
+30
 
 gli assegni familiari percepiti da altre persone secondo la LAFam per lo
 stesso figlio;
@@ -751,8 +749,8 @@ CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 RS 830.1
 Introdotto dal n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 26 set. 2013, approvata dal CF
-il 29 gen. 2014, in vigore dal 1° gen. 2014 (RU 2014 409).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 18 set. 2014, approvata dal CF
+il 25 mar. 2015, in vigore dal 1° gen. 2015 (RU 2015 1041).
 RS 836.2
 
 11
@@ -771,7 +769,7 @@ datori di lavoro o un’altra autorità competente per lo stesso figlio.
 prestazioni integrative.
 4 Le prestazioni che integrano l’assegno familiare sono adeguate al rincaro.
 
-Art. 31b30
+Art. 31b31
 
 Assegno per il sostegno a congiunti
 
@@ -784,8 +782,8 @@ Sezione 7: Previdenza professionale
 Art. 32
 1 I professori sono affiliati a PUBLICA conformemente alle disposizioni sulla previ-
 
-denza professionale della LPers e della legge del 20 dicembre 200631 su
-PUBLICA.32
+denza professionale della LPers e della legge del 20 dicembre 200632 su
+PUBLICA.33
 2 I professori devono dichiarare:
 
 a.
@@ -794,11 +792,11 @@ le prestazioni d’uscita;
 
 b.
 
-i prelievi anticipati secondo l’ordinanza del 3 ottobre 199433 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale;
+i prelievi anticipati secondo l’ordinanza del 3 ottobre 199434 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale;
 
 c.
 
-le prestazioni in seguito a divorzio (art. 22 lett. c della L del 17 dic. 199334
+le prestazioni in seguito a divorzio (art. 22 lett. c della L del 17 dic. 199335
 sul libero passaggio);
 
 d.
@@ -807,14 +805,14 @@ i diritti acquisiti, in particolare presso istituti di previdenza esteri.
 
 3 Lo stipendio e le componenti dello stipendio di cui agli articoli 16–19 sono consi-
 
-derati stipendio determinante e assicurati presso PUBLICA nel quadro delle disposizioni regolamentari.35
+derati stipendio determinante e assicurati presso PUBLICA nel quadro delle disposizioni regolamentari.36
 
-30
 31
 32
 33
 34
 35
+36
 
 12
 
@@ -832,20 +830,20 @@ O sul corpo professorale dei PF
 
 172.220.113.40
 
-4 Per il rimanente si applicano le disposizioni del RP-PF 236.37
-5 Gli articoli 39a, 42a e 47a OPers PF38 si applicano per analogia. L’ammontare
+4 Per il rimanente si applicano le disposizioni del RP-PF 237.38
+5 Gli articoli 39a, 42a e 47a OPers PF39 si applicano per analogia. L’ammontare
 della partecipazione del datore di lavoro al finanziamento della rendita transitoria
 secondo l’allegato 5 OPers PF corrisponde all’aliquota percentuale vigente per il
-piano dei quadri 2.39
+piano dei quadri 2.40
 6 Entrambi i PF possono stipulare un’assicurazione per i rischi morte e invalidità per
 
-i professori ai quali si applica l’articolo 60b dell’ordinanza del 18 aprile 198440 sulla
-previdenza professionale per la vecchiaia, i superstiti e l’invalidità. I PF regolamentano un’eventuale partecipazione dei professori ai costi dell’assicurazione.41
+i professori ai quali si applica l’articolo 60b dell’ordinanza del 18 aprile 198441 sulla
+previdenza professionale per la vecchiaia, i superstiti e l’invalidità. I PF regolamentano un’eventuale partecipazione dei professori ai costi dell’assicurazione.42
 
 Sezione 8: Protezione dei dati personali e dei dati relativi alla salute
 Art. 33
 Per la protezione dei dati personali e dei dati relativi alla salute sono applicabili gli
-articoli 59–61 OPers PF42.
+articoli 59–61 OPers PF43.
 
 Sezione 9: Disposizioni procedurali
 Art. 34
@@ -853,7 +851,7 @@ Art. 34
 Prescrizione
 
 I termini di prescrizione per diritti derivanti dal rapporto di lavoro sono retti dagli
-articoli 127 e 128 CO43.
+articoli 127 e 128 CO44.
 Art. 35
 
 Ricorsi interni
@@ -863,10 +861,9 @@ Ricorsi interni
 commissione di ricorso dei PF.
 2 Contro le decisioni del Consiglio dei PF e della commissione di ricorso dei PF può
 
-essere interposto ricorso al Tribunale amministrativo federale.44
-3 La procedura è retta dalla legge federale del 20 dicembre 196845 sulla procedura
+essere interposto ricorso al Tribunale amministrativo federale.45
+3 La procedura è retta dalla legge federale del 20 dicembre 196846 sulla procedura
 amministrativa.
-36
 37
 38
 39
@@ -876,6 +873,7 @@ amministrativa.
 43
 44
 45
+46
 
 Non pubblicato nella RU (vedi FF 2008 5254).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF
@@ -895,14 +893,14 @@ RS 172.021
 13
 
 172.220.113.40
-Art. 3646
+Art. 3647
 
 Consiglio federale e Amministrazione federale
 
 Violazione degli obblighi derivanti dal diritto del lavoro
 
 In caso di violazione degli obblighi derivanti dal diritto del lavoro si applicano gli
-articoli 58–58b OPers PF47.
+articoli 58–58b OPers PF48.
 
 Sezione 10: Disposizioni transitorie
 Art. 37
@@ -922,7 +920,7 @@ almeno due mesi per la firma.
 forma scritta ai sensi dell’articolo 7, il Consiglio dei PF risolve il rapporto di lavoro
 prima del 31 dicembre 2004 con effetto a partire al più tardi dal 30 giugno 2005. La
 risoluzione avviene mediante contratto di disdetta scritto o mediante decisione.
-L’articolo 13 non si applica.48
+L’articolo 13 non si applica.49
 Art. 38
 
 Mantenimento in vigore del diritto previgente
@@ -946,9 +944,9 @@ o se vi è un passaggio senza interruzioni a un rapporto di servizio basato sul 
 diritto conformemente alla LPers, gli anni di servizio determinanti per i diritti e i
 provvedimenti secondo il diritto previgente vengono presi in considerazione per stabilire i diritti e i provvedimenti secondo il nuovo diritto.
 
-46
 47
 48
+49
 
 14
 
@@ -967,7 +965,7 @@ Conteggio degli anni di servizio precedenti dei professori assistenti
 
 Per il calcolo della durata massima consentita dell’impiego dei professori assistenti
 si tiene conto degli anni di servizio già prestati.
-Art. 40a49
+Art. 40a50
 
 Disposizione transitoria della modifica del 29 giugno 2005
 
@@ -983,7 +981,7 @@ Sezione 11: Entrata in vigore
 Art. 41
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-49
+50
 
 Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
 il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
