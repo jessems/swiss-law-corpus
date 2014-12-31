@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/763"
 title: "Ordonnance du 18 novembre 2009 sur la compatibilité électromagnétique (OCEM)"
 short: "OCEM"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/763/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-763-20100101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/763/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-763-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la compatibilité électromagnétique
 734.5
 
 (OCEM)
-du 18 novembre 2009 (Etat le 1er janvier 2010)
+du 18 novembre 2009 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi du 24 juin 1902 sur les installations électriques1;
@@ -80,7 +80,7 @@ RS 946.51
 
 734.5
 
-Energie
+Installations électriques
 
 3.
 
@@ -158,7 +158,7 @@ RS 510.10
 RS 120
 RS 121
 
-Compatibilité électromagnétique
+Compatibilité électromagnétique. O
 
 Art. 4
 
@@ -215,18 +215,21 @@ d’une autre manière aux exigences essentielles.
 3 En cas de modification d’une norme technique désignée, l’OFCOM indique à
 
 partir de quel moment la présomption de conformité énoncée à l’al. 1 cesse pour les
-appareils qui ont été fabriqués après la version précédente.
+appareils qui ont été fabriqués d’après la version précédente.8
 
 7
+8
 
-Les normes désignées peuvent être obtenues auprès du centre suisse d’information sur les
-règles techniques, disponibles sous http://www.snv.ch.
+Les normes désignées peuvent être obtenues auprès de l’Association Suisse de
+Normalisation (SNV), disponibles sous www.snv.ch.
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4159).
 
 3
 
 734.5
 
-Energie
+Installations électriques
 
 Section 2
 
@@ -295,21 +298,20 @@ Art. 11
 
 Documentation technique
 
-1 Le fabricant établit la documentation technique prouvant la conformité aux exigen-
+1 Le fabricant établit la documentation technique prouvant la conformité aux exi-
 
-ces essentielles. La documentation technique doit porter sur la construction et la
+gences essentielles. La documentation technique doit porter sur la construction et la
 fabrication de l’appareil et elle doit comporter au minimum les indications suivantes:
+a.
 
 4
 
-Compatibilité électromagnétique
-
-734.5
-
-a.
-
 une description, de préférence illustrée par des photographies, permettant
 d’identifier l’appareil sans ambiguïté;
+
+Compatibilité électromagnétique. O
+
+734.5
 
 b.
 
@@ -318,9 +320,7 @@ normes techniques visées à l’art. 5;
 
 c.
 
-la déclaration de l’organisme d’évaluation de la conformité attestant la
-conformité de l’appareil avec les exigences, lorsque la procédure visée à
-l’annexe 2 a été suivie.
+la déclaration de l’organisme d’évaluation de la conformité attestant la conformité de l’appareil avec les exigences, lorsque la procédure visée à l’annexe 2 a été suivie.
 
 2 Si les normes techniques visées à l’art. 5 ne sont pas appliquées ou ne le sont pas
 
@@ -373,16 +373,16 @@ b.
 
 tous les renseignements sur les dispositions à prendre au moment du montage, de l’installation, de l’entretien ou de l’utilisation de l’appareil de façon
 à garantir que les exigences essentielles soient respectées lors de l’utilisation;
+
 5
 
 734.5
 
-Energie
+Installations électriques
 
 c.
 
-une indication claire de restriction d’emploi pour les appareils dont la
-conformité avec les exigences essentielles n’est pas assurée dans les zones
+une indication claire de restriction d’emploi pour les appareils dont la conformité avec les exigences essentielles n’est pas assurée dans les zones
 d’habitation.
 
 2 Le cas échéant, l’indication prévue à l’al. 1, let. c, sera également inscrite sur
@@ -404,7 +404,7 @@ Laboratoires d’essais et organismes d’évaluation de la conformité
 blissent des rapports ou des attestations doivent:
 a.
 
-être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation8;
+être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation9;
 
 b.
 
@@ -430,7 +430,7 @@ conformité.
 
 suivantes en plus de celles demandées aux art. 13 et 14, al. 1, let. a:
 
-8
+9
 
 6
 
@@ -447,11 +447,19 @@ affectée.
 
 RS 946.512
 
-Compatibilité électromagnétique
-
-Section 4
+Compatibilité électromagnétique. O
 
 734.5
+
+Section 3a10 Mise en place d’appareils et d’installations fixes
+Art. 16a
+1 Lors de la mise en place d’un appareil ou d’une installation fixe, les instructions du
+fabricant doivent être respectées.
+2 Lorsqu’un prestataire de service met en place un appareil ou une installation fixe, il
+
+doit respecter les bonnes pratiques d’ingénierie.
+
+Section 4
 
 Exposition et présentation
 
@@ -493,6 +501,17 @@ installations fixes en exploitation satisfont aux dispositions de la présente o
 
 tions fondées dénotant qu’un appareil ou une installation fixe ne satisfait pas aux
 prescriptions de la présente ordonnance.
+10
+
+Introduite selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4159).
+
+7
+
+734.5
+
+Installations électriques
+
 3 Il peut exiger la remise gratuite des appareils ou le libre accès gratuit aux installa-
 
 tions fixes. En cas de perturbations il peut à tout moment procéder à des contrôles et
@@ -509,13 +528,6 @@ Compétences
 ché d’un appareil ou de l’exploitation d’une installation fixe les documents et les
 informations nécessaires à l’accomplissement de sa tâche de contrôle. Il fixe pour ce
 faire un délai approprié.
-
-7
-
-734.5
-
-Energie
-
 2 Lors des contrôles, les usagers sont tenus de fournir:
 
 a.
@@ -537,8 +549,9 @@ Art. 21
 
 Essais
 
-1 L’OFCOM peut faire tester en laboratoire un appareil ou une installation fixe:
+1 L’OFCOM peut tester ou faire tester en laboratoire un appareil ou une installation
 
+fixe:11
 a.
 
 si les documents et renseignements demandés ne sont pas présentés dans le
@@ -560,10 +573,21 @@ s’il suppose que l’appareil ou l’installation fixe ne respecte pas les pre
 2 Il peut demander qu’il soit procédé à des essais d’une installation fixe en cas de
 
 plaintes pour des perturbations.
-3 Avant de faire procéder à des essais d’un appareil, il entend la personne responsa-
+3 Avant de faire procéder à des essais d’un appareil, il entend la personne respon-
 
-ble de sa mise sur le marché. Avant de faire procéder à des essais d’une installation
-fixe, il entend le propriétaire de cette dernière.
+sable de sa mise sur le marché. Avant de faire procéder à des essais d’une installation fixe, il entend le propriétaire de cette dernière.
+
+11
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4159).
+
+Compatibilité électromagnétique. O
+
+734.5
+
 4 Le coût des essais est pris en charge par la personne responsable de la mise sur le
 marché de l’appareil ou par le propriétaire de l’installation fixe:
 
@@ -588,11 +612,6 @@ nance, l’OFCOM prend les mesures appropriées.
 
 apparaît qu’un appareil ou une installation fixe perturbe ou est perturbé,
 l’OFCOM peut:
-
-8
-
-Compatibilité électromagnétique
-
 a.
 
 interdire toute nouvelle mise sur le marché;
@@ -609,13 +628,85 @@ d.
 
 exiger une modification de l’appareil ou de l’installation fixe.
 
+3 Il peut publier ces mesures ou les rendre accessibles en ligne.12
+4 Il
+
+peut informer la population de la non-conformité technique d’un appareil,
+notamment lorsqu’il n’est pas possible d’identifier tous les responsables de la mise
+sur le marché ou que ceux-ci sont trop nombreux. A cet effet, il publie ou rend
+accessibles en ligne en particulier les informations suivantes:
+a.
+
+les mesures prises;
+
+b.
+
+l’usage auquel l’appareil est destiné;
+
+c.
+
+la caractérisation et d’autres informations permettant son identification,
+telles que le fabricant, la marque et le type;
+
+d.
+
+les photographies de l’appareil et de son emballage;
+
+e.
+
+la date de la décision de non-conformité.13
+
+Art. 22a14
+
+Perturbations
+
+1 Sur demande, l’OFCOM tente de découvrir la cause d’une perturbation.
+2 Pour déterminer l’origine d’une perturbation, l’OFCOM a accès à tous les appa-
+
+reils et installations fixes.
+
+12
+13
+14
+
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4159).
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4159).
+Introduit par le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4159).
+
+9
+
 734.5
 
-3 Si des perturbations ou des effets dangereux se produisent, bien que les règles
+Installations électriques
 
-techniques reconnues aient été respectées, l’OFCOM ordonne les mesures appropriées et décide de la répartition des frais entre les personnes concernées.
-4 Il peut publier les mesures adoptées.
+3 L’OFCOM décide des mesures à prendre afin de mettre fin à la perturbation ainsi
 
+que le cas échéant de la répartition des frais afférents à ces mesures.
+4 L’exploitant de l’appareil ou de l’installation fixe perturbée doit prendre lui-même
+
+les mesures nécessaires si la cause de la perturbation réside dans le fait que cet
+appareil ou cette installation:
+a.
+
+ne correspond pas à l’état actuel de la technique;
+
+b.
+
+n’a pas été mis en place conformément aux instructions du fabricant et aux
+bonnes pratiques d’ingénierie; ou
+
+c.
+
+n’a pas été utilisé conformément aux restrictions d’emploi (art. 14, al. 1,
+let. c).
+
+5 L’OFCOM prélève un émolument pour les frais de recherche auprès de l’exploitant
+
+de l’appareil ou de l’installation fixe perturbée ou perturbatrice si la cause de la
+perturbation réside dans l’un des faits mentionnés à l’al. 4.
 Art. 23
 
 Emoluments
@@ -626,7 +717,7 @@ tâche de contrôle.
 2 Les
 
 émoluments sont imputés sur la base de l’ordonnance du DETEC du
-7 décembre 2007 sur les tarifs des émoluments dans le domaine des télécommunications9.
+7 décembre 2007 sur les tarifs des émoluments dans le domaine des télécommunications15.
 
 3 Les coûts dus au recours à des tiers selon l’art. 21 sont calculés séparément pour la
 
@@ -657,16 +748,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
-9
+15
+
+10
 
 RS 784.106.12
 
-9
+Compatibilité électromagnétique. O
 
 734.5
-
-Energie
-
 Annexe 1
 (art. 8, al. 1)
 
@@ -682,9 +772,10 @@ de la compatibilité électromagnétique.
 2
 
 Lors de l'évaluation de la compatibilité électromagnétique, toutes les conditions usuelles du fonctionnement conforme à la destination de l’appareil
-seront prises en compte. Si un appareil peut être utilisé selon plusieurs
-configurations, l’évaluation de la compatibilité électromagnétique doit prouver que l’appareil est conforme aux exigences essentielles visées à l’art. 4
-dans toutes les configurations que le fabricant décrit comme étant représentatives d’une utilisation conforme à la destination.
+seront prises en compte. Si un appareil peut être utilisé selon plusieurs configurations, l’évaluation de la compatibilité électromagnétique doit prouver
+que l’appareil est conforme aux exigences essentielles visées à l’art. 4 dans
+toutes les configurations que le fabricant décrit comme étant représentatives
+d’une utilisation conforme à la destination.
 
 3
 
@@ -700,11 +791,12 @@ conformité conformément aux dispositions des art. 9 et 10.
 Le fabricant prend toute mesure utile pour que les appareils soient fabriqués
 conformément à la documentation citée au ch. 3 et aux exigences de la présente ordonnance.
 
-10
-
-Compatibilité électromagnétique
+11
 
 734.5
+
+Installations électriques
+
 Annexe 2
 (art. 8, al. 2)
 
@@ -733,87 +825,26 @@ l’objet d’une évaluation par l’organisme d’évaluation de la conformit�
 
 Le fabricant ajoute la déclaration de l’organisme d’évaluation de la conformité à la documentation technique.
 
-11
+12
+
+Compatibilité électromagnétique. O
 
 734.5
-
-Energie
-
 Annexe 3
 (art. 24)
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 9 avril 1997 sur la compatibilité électromagnétique10 est abrogée.
+L’ordonnance du 9 avril 1997 sur la compatibilité électromagnétique16 est abrogée.
 II
 Les ordonnances ci-après sont modifiées comme suit:
+…17
 
-1. Ordonnance du 6 décembre 1999 sur l’organisation
-du Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication11
-Art. 11, al. 3, let. e
-...
-
-2. Ordonnance du 30 mars 1994 sur les installations électriques
-à courant faible12
-Art. 5, al. 5
-...
-
-3. Ordonnance du 7 décembre 1992 sur l’Inspection fédérale
-des installations à courant fort13
-Art. 2, al. 1, let. k
-Abrogée
-
-10
-11
-12
-13
-
-12
-
-[RO 1997 1008, 2000 762 ch. I 6 3012 ch. I art. 34 al. 3]
-RS 172.217.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 734.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 734.24
-
-Compatibilité électromagnétique
-
-734.5
-
-4. Ordonnance du 9 avril 1997 sur les matériels électriques
-à basse tension14
-Art. 1, al. 3
-...
-Art. 4, al. 1
-...
-
-5. Ordonnance du 7 novembre 2001 sur les installations électriques
-à basse tension15
-Art. 4, al. 3
-...
-
-6. Ordonnance du 5 décembre 1994 sur les installations électriques
-des chemins de fer16
-Art. 6, al. 4
-...
-
-7. Ordonnance du 14 juin 2002 sur les installations
-de télécommunication17
-Art. 6, al. 3
-...
-Art. 13, al. 5, et 14, al. 3
-Abrogés
-
-14
-15
 16
 17
 
-RS 734.26. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 734.27. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 734.42. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 784.101.2. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+[RO 1997 1008, 2000 762 ch. I 6 3012 ch. I art. 34 al. 3]
+Les mod. peuvent être consultées au RO 2009 6243.
 
 13
 
@@ -821,4 +852,4 @@ RS 784.101.2. La modification mentionnée ci-dessous est insérée dans ladite o
 
 14
 
-Energie
+Installations électriques

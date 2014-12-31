@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/763"
 title: "Ordinanza del 18 novembre 2009 sulla compatibilità elettromagnetica (OCEM)"
 short: "OCEM"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/763/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-763-20100101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/763/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-763-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla compatibilità elettromagnetica
 734.5
 
 (OCEM)
-del 18 novembre 2009 (Stato 1° gennaio 2010)
+del 18 novembre 2009 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge del 24 giugno 19021 sugli impianti elettrici;
@@ -62,6 +62,8 @@ apparecchio:
 1. un prodotto destinato all’utente finale o una combinazione di tali prodotti immessa in commercio come unità funzionale indipendente, che
 può provocare perturbazioni elettromagnetiche o il cui funzionamento
 può essere disturbato da tali perturbazioni,
+2. componenti o sottoinsiemi destinati a essere incorporati dall’utente
+finale in un simile prodotto e che possono provocare perturbazioni elet-
 
 RU 2009 6243
 1
@@ -75,14 +77,11 @@ RS 946.51
 
 734.5
 
-Energia
-
-2.
+Impianti elettrici
 
 3.
 
-componenti o sottoinsiemi destinati a essere incorporati dall’utente
-finale in un simile prodotto e che possono provocare perturbazioni elettromagnetiche o il cui funzionamento può essere disturbato da tali perturbazioni,
+tromagnetiche o il cui funzionamento può essere disturbato da tali perturbazioni,
 una combinazione di simili prodotti ed eventualmente di altre installazioni che costituisce un impianto mobile ed è destinata a essere utilizzata in luoghi diversi;
 
 b.
@@ -115,6 +114,7 @@ La presente ordinanza non si applica:
 
 4
 5
+6
 
 2
 
@@ -141,18 +141,18 @@ ai kit di componenti assemblati dai radioamatori e agli apparecchi disponibili i
 e.
 
 agli apparecchi utilizzati dai competenti organi della Confederazione esclusivamente per adempiere i compiti previsti dalla legge militare del 3 febbraio
-19954, dalla legge federale del 21 marzo 19975 sulle misure per la salva-
+19954, dalla legge federale del 21 marzo 19975 sulle misure per la salvaguardia della sicurezza interna e dalla legge federale del 3 ottobre 20086 sul
+servizio informazioni civile.
 
 RS 510.10
 RS 120
+RS 121
 
-Compatibilità elettromagnetica
+Compatibilità elettromagnetica. O
+
+Art. 4
 
 734.5
-
-guardia della sicurezza interna e dalla legge federale del 3 ottobre 20086 sul
-servizio informazioni civile.
-Art. 4
 
 Requisiti principali
 
@@ -207,18 +207,18 @@ altro modo.
 3 In caso di modifica di una norma tecnica designata, l’UFCOM indica il momento
 in cui la presunzione di conformità di cui al capoverso 1 viene a cadere per gli
 apparecchi fabbricati sulla base della versione precedente.
-6
+
 7
 
-RS 121
-Le norme tecniche designate possono essere ottenute presso il Centro svizzero
-d’informazione sulle regole tecniche o consultate all’indirizzo http://www.snv.ch
+Le norme tecniche designate possono essere ottenute presso l'Associazione svizzera
+di normalizzazione (SNV), Bürglistrasse 29, 8400 Winterthur; o all’indirizzo Internet:
+www.snv.ch
 
 3
 
 734.5
 
-Energia
+Impianti elettrici
 
 Sezione 2: Immissione in commercio di nuovi apparecchi
 Art. 7
@@ -289,9 +289,10 @@ Documentazione tecnica
 
 requisiti principali. La documentazione tecnica deve estendersi alla costruzione e
 alla fabbricazione dell’apparecchio e contenere almeno:
+
 4
 
-Compatibilità elettromagnetica
+Compatibilità elettromagnetica. O
 
 734.5
 
@@ -367,7 +368,7 @@ garantire che esso adempia i requisiti principali quando è utilizzato;
 
 734.5
 
-Energia
+Impianti elettrici
 
 c.
 
@@ -432,9 +433,18 @@ le misure da adottare per la sua incorporazione nell’impianto, per non comprom
 
 RS 946.512
 
-Compatibilità elettromagnetica
+Compatibilità elettromagnetica. O
 
 734.5
+
+Sezione 3a:9 Messa in esercizio di apparecchi e impianti fissi
+Art. 16a
+1 Un apparecchio o un impianto fisso deve essere messo in esercizio conformemente
+
+alle istruzioni del fabbricante.
+2 Se mette in esercizio un apparecchio o un impianto fisso, il fornitore di servizi
+
+deve rispettare le regole tecniche riconosciute.
 
 Sezione 4: Esposizione e dimostrazione
 Art. 17
@@ -469,6 +479,17 @@ perturbano l’esercizio di altri apparecchi o di altri impianti fissi.
 
 controllo qualora indizi fondati indichino che un apparecchio o un impianto fisso
 non è conforme alle disposizioni della presente ordinanza.
+
+9
+
+Introdotta dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4159).
+
+7
+
+734.5
+
+Impianti elettrici
+
 3 L’UFCOM può esigere la consegna a titolo gratuito di apparecchi o il libero
 
 accesso gratuito a impianti fissi. Qualora si verifichino perturbazioni, può effettuare
@@ -485,12 +506,6 @@ Competenze
 può esigere dal responsabile dell’immissione in commercio di un
 apparecchio o dell’esercizio di un impianto fisso la documentazione e le informazioni di cui necessita per l’adempimento dei suoi compiti di controllo. A tale
 riguardo fissa un termine adeguato.
-
-7
-
-734.5
-
-Energia
 
 2 In occasione dei controlli gli utenti devono presentare:
 
@@ -512,9 +527,9 @@ Art. 21
 
 Esami
 
-1 L’UFCOM può incaricare un laboratorio di prova di esaminare l’apparecchio o
+1 L’UFCOM può esaminare l’apparecchio o l’impianto fisso o incaricare dell’esame
 
-l’impianto fisso qualora:
+un laboratorio di prova se:10
 a.
 
 la documentazione e le informazioni richieste non siano presentate entro il
@@ -544,6 +559,17 @@ il proprietario di quest’ultimo.
 4 I costi degli esami sono a carico del responsabile dell’immissione in commercio
 
 dell’apparecchio e del proprietario dell’impianto qualora:
+10
+
+8
+
+Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4159).
+
+Compatibilità elettromagnetica. O
+
+734.5
+
 a.
 
 questi non abbia fornito o abbia fornito solo parzialmente la documentazione
@@ -564,9 +590,6 @@ presente ordinanza, l’UFCOM ordina i provvedimenti adeguati.
 2 Se risulta che un apparecchio o un impianto fisso genera o subisce perturbazioni,
 
 l’UFCOM può:
-
-8
-
 a.
 
 vietarne l’ulteriore immissione in commercio;
@@ -574,8 +597,6 @@ vietarne l’ulteriore immissione in commercio;
 b.
 
 disporne il ritiro, il sequestro o la confisca;
-
-Compatibilità elettromagnetica
 
 c.
 
@@ -585,14 +606,82 @@ d.
 
 esigere un adeguamento dell’apparecchio o dell’impianto fisso.
 
+3 Può pubblicare questi provvedimenti o renderli accessibili in Internet.11
+4 Può informare la popolazione della non conformità tecnica di un apparecchio, in
+particolare se non è possibile identificare tutte le persone responsabili per la sua
+immissione in commercio o se il numero di queste ultime è troppo elevato. A tale
+scopo, esso pubblica o rende accessibile in Internet in particolare le informazioni
+seguenti:
+
+a.
+
+i provvedimenti adottati;
+
+b.
+
+l’utilizzo cui è destinato l’apparecchio;
+
+c.
+
+il contrassegno e altre informazioni che ne permettono l’identificazione, come per esempio il fabbricante, il marchio e il tipo;
+
+d.
+
+le fotografie dell’apparecchio e del suo imballaggio;
+
+e.
+
+la data della decisione di non conformità.12
+
+Art. 22a13
+
+Perturbazioni
+
+1 Su richiesta, l’UFCOM cerca di individuare la causa di una perturbazione.
+2 Per determinare la causa di una perturbazione, l’UFCOM ha accesso a tutti gli
+
+apparecchi e gli impianti fissi.
+3 L’UFCOM decide i provvedimenti volti a far cessare la perturbazione, nonché la
+
+ripartizione dei costi risultanti da questi provvedimenti.
+
+11
+12
+13
+
+Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4159).
+Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4159).
+Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4159).
+
+9
+
 734.5
 
-3 Se, nonostante il rispetto delle norme tecniche riconosciute, si manifestano pertur-
+Impianti elettrici
 
-bazioni o effetti pericolosi, l’UFCOM ordina i provvedimenti adeguati e decide in
-merito alla ripartizione dei costi tra gli interessati.
-4 L’UFCOM può pubblicare i provvedimenti adottati.
+4 Il gestore dell’apparecchio o dell’impianto fisso che subisce la perturbazione deve
 
+adottare egli stesso i provvedimenti necessari se la causa della perturbazione è
+imputabile al fatto che l’apparecchio o l’impianto fisso:
+a.
+
+non corrisponde allo stato attuale della tecnica;
+
+b.
+
+non è stato messo in esercizio conformemente alle istruzioni del fabbricante
+e alle regole tecniche riconosciute; o
+
+c.
+
+non è stato utilizzato conformemente alle restrizioni d’uso (art. 14 cpv. 1
+lett. c).
+
+5 Per i costi risultanti dagli accertamenti, l’UFCOM riscuote un emolumento presso
+
+il gestore dell’apparecchio o dell’impianto fisso che subisce o genera la perturbazione se la causa di quest’ultima rientra in una delle fattispecie descritte al capoverso 4.
 Art. 23
 
 Tasse
@@ -600,7 +689,7 @@ Tasse
 1 L’UFCOM percepisce tasse per le decisioni prese in adempimento dei suoi compiti
 
 di controllo.
-2 Le tasse sono riscosse in virtù dell’ordinanza del DATEC del 7 dicembre 20079
+2 Le tasse sono riscosse in virtù dell’ordinanza del DATEC del 7 dicembre 200714
 
 sulle tariffe per le tasse amministrative nel settore delle telecomunicazioni.
 3 Nel determinare la tassa, i costi per il ricorso a terzi ai sensi dell’articolo 21 sono
@@ -624,25 +713,24 @@ presente ordinanza.
 2 Gli impianti fissi possono essere messi in esercizio conformemente alle prescri-
 
 zioni del diritto anteriore per un periodo di un anno dopo l’entrata in vigore della
-presente ordinanza.10
+presente ordinanza.15
 Art. 26
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-9
+14
+15
+
 10
 
 RS 784.106.12
 RU 2010 3619
 
-9
+Compatibilità elettromagnetica. O
 
 734.5
-
-Energia
-
 Allegato 1
 (art. 8 cpv. 1)
 
@@ -678,11 +766,11 @@ Il fabbricante prende tutti i provvedimenti necessari per assicurare che gli
 apparecchi siano fabbricati conformemente alla documentazione tecnica di
 cui al numero 3 e ai requisiti della presente ordinanza.
 
-10
+11
 
 734.5
 
-Compatibilità elettromagnetica
+Impianti elettrici
 
 Allegato 2
 (art. 8 cpv. 2)
@@ -715,26 +803,31 @@ dell’organismo di valutazione della conformità.
 Il fabbricante allega la dichiarazione dell’organismo di valutazione della
 conformità alla documentazione tecnica.
 
-11
+12
+
+Compatibilità elettromagnetica. O
 
 734.5
-
-Energia
-
 Allegato 3
 (art. 24)
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 9 aprile 199711 sulla compatibilità elettromagnetica è abrogata.
+L’ordinanza del 9 aprile 199716 sulla compatibilità elettromagnetica è abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-...12
+...17
 
-11
-12
-
-12
+16
+17
 
 [RU 1997 1008, 2000 762 I 6 3012 I art. 34 cpv. 3]
-Le modifiche possono essere consultate alla RU 2009 6243.
+Le mod. possono essere consultate alla RU 2009 6243.
+
+13
+
+734.5
+
+14
+
+Impianti elettrici
