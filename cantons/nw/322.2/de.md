@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "322.2"
 title: "Gesetz über den Schutz der Kulturdenkmäler"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/65930/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/65934/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12776"
 format: "pdf"
 ---
@@ -140,7 +140,7 @@ Art. 8
 
 Ortsbildschutz
 
-1 Der Ortsbildschutz richtet sich nach den Bestimmungen der Baugesetzgebung 4 .
+1 Der Ortsbildschutz richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung 4 . 13
 2 Der Ortsbildschutz wird sichergestellt durch:
 
 1.
@@ -153,6 +153,11 @@ Schutzzonen in den Zonenplänen und Vorschriften in den Bau- und Zonenreglemente
 3 Die Baubewilligungsbehörde darf im Bereich von geschützten Ortsbildern Neubauten und wesentliche Umbauten nur
 
 gestützt auf eine Stellungnahme der Kommission für Denkmalpflege bewilligen. 11
+4 Für Bauten und Anlagen in geschützten Ortsbildern ist vor dem Entscheid über die Bewilligung eines Abbruchs die
+
+Genehmigung der Kommission für Denkmalpflege einzuholen. 13
+5 Die Abbruchbewilligung ist zu verweigern, wenn berechtigte Interessen der Denkmalpflege entgegenstehen. 13
+
 Art. 9
 
 Beiträge
@@ -197,10 +202,9 @@ die beschwerdeberechtigten Organisationen gemäss Art. 46 Abs. 2.
 3 Eigentümerinnen und Eigentümer, die ein aktuelles Interesse glaubhaft machen, können beantragen, dass ein
 Kulturdenkmal nicht unter Schutz gestellt wird; binnen Jahresfrist ist der negative Feststellungsentscheid zu treffen oder
 das Unterschutzstellungsverfahren einzuleiten. 11
-
 4 Der Regierungsrat kann von der Unterschutzstellung absehen, wenn diese im Hinblick auf die Bedeutung des zu
-
 schützenden Objektes unverhältnismässig hohe Aufwendungen erfordern würde. 11
+
 Art. 11
 
 Inhalt
@@ -290,7 +294,6 @@ Eigentumsbeschränkungen
 1 Geschützte Kulturdenkmäler dürfen weder beseitigt noch zerstört werden. Sie sind so zu erhalten, dass sie in ihrem
 Bestand dauernd gesichert und in ihrer Wirkung nicht gefährdet sind. Schäden, die den Bestand bedrohen oder das
 Aussehen wesentlich beeinträchtigen, sind im Einvernehmen mit der Fachstelle zu beheben.
-
 2 Geschützte Kulturdenkmäler dürfen durch bauliche Veränderungen in der Umgebung in ihrer Wirkung nicht
 beeinträchtigt werden. Als Umgebung gilt der nähere Sichtbereich des Objektes beziehungsweise die in der
 Nutzungsplanung festgesetzte Schutzzone.
@@ -317,8 +320,8 @@ Objektes gefährdet ist, die Eigentümerin oder der Eigentümer den Bestand nich
 Betreuung ohne Eigentum nicht zugemutet werden kann.
 2 Der Übernahmeanspruch kann jederzeit geltend gemacht werden.
 3 Kommt darüber keine Einigung zustande, wird über den Anspruch auf verwaltungsgerichtliche Klage und über die
-Entschädigung nach dem Enteignungsgesetz 5 entschieden.
 
+Entschädigung nach dem Enteignungsgesetz 5 entschieden.
 Art. 21
 
 Heimschlagsrecht
@@ -336,7 +339,6 @@ Erwerbsrecht bei Veräusserungen
 Kulturobjektes ist durch die Veräusserin oder den Veräusserer der zuständigen Direktion schriftlich anzuzeigen. Nicht
 angezeigte Veräusserungen sind ungültig.
 2 Der Kanton hat ein Vorkaufsrecht in der Höhe des Verkehrswertes. Kommt über den Verkehrswert keine Einigung
-
 zustande, wird dieser im Schätzungsverfahren nach dem Enteignungsgesetz 5 festgesetzt.
 3 Bei einer Veräusserung an die Ehegattin oder den Ehegatten beziehungsweise an die Partnerin oder den Partner
 einer eingetragenen Partnerschaft oder an verwandte oder verschwägerte Personen, sofern diese im Kanton Wohnsitz
@@ -357,6 +359,7 @@ Art. 24
 Übertragung
 
 Kraft öffentlichen Rechts erworbene Schutzobjekte können vom Gemeinwesen an Personen des öffentlichen oder des
+
 privaten Rechts übertragen werden, wenn dabei Gewähr für die Aufrechterhaltung des Schutzes besteht.
 C.
 
@@ -445,10 +448,9 @@ Zuständigkeit und Meldepflicht
 1 Für Bodenaltertümer ist die kantonale Fachstelle für Archäologie zuständig.
 2 Behörden und Amtsstellen haben ihre Wahrnehmungen von planerischen und tatsächlichen Vorgängen, die
 Bodenaltertümer gefährden können, sofort der Fachstelle zu melden.
-
 3 Die Fachstelle trifft die notwendigen Vorkehrungen und teilt diese den Behörden, Amtsstellen und betroffenen
-
 Eigentümerinnen und Eigentümern mit. 11
+
 Art. 32
 
 Bodenfunde
@@ -465,8 +467,8 @@ Verhalten bei Bau- und Grabarbeiten
 autorisierten Fachkraft unverändert in seiner ursprünglichen Lage zu belassen. Diese Verpflichtung erlischt nach Ablauf
 von drei Arbeitstagen seit der Anzeige, sofern die Fachstelle die Fundstelle nicht schon vorher freigegeben hat.
 3 Binnen dieser Frist trifft die Fachstelle die zur Bergung, Verwahrung und Dokumentation des Fundes notwendigen
-Vorkehrungen und es können vorsorgliche Schutzmassnahmen gemäss Art. 33a verfügt werden. 11
 
+Vorkehrungen und es können vorsorgliche Schutzmassnahmen gemäss Art. 33a verfügt werden. 11
 Art. 33a
 
 Vorsorgliche Schutzmassnahmen 11
@@ -481,7 +483,6 @@ Art. 34
 Grabungsschutzgebiete
 
 1 Gebiete, in denen Bodenaltertümer vorhanden sind oder vermutet werden, können vom Regierungsrat zu
-
 Grabungsschutzgebieten erklärt werden; diese sind als Information in den Zonenplänen der Gemeinden abzubilden. 11
 2 Grabungsschutzgebiete dürfen nicht verändert, insbesondere weder aufgefüllt oder abgetragen werden, bevor sie
 von der Fachstelle freigegeben sind.
@@ -520,13 +521,14 @@ Fachstellen
 1 Die kantonale Fachstelle für Denkmalpflege ist die Fachstelle im Sinne von Art. 25 NHG 2 . Sie besorgt die laufenden
 
 Geschäfte der Denkmalpflege.
+
 2 Die kantonale Fachstelle für Archäologie ist zuständig für den Vollzug der Bestimmungen betreffend die
 Bodenaltertümer.
 
-Art. 39
-
 Kommission für Denkmalpflege 11
 1. Wahl
+
+Art. 39
 
 1 Der Regierungsrat wählt eine Kommission für Denkmalpflege mit sieben bis neun Mitgliedern und bezeichnet das
 Präsidium.
@@ -624,15 +626,14 @@ die zuständige Direktion für Beitragszusicherungen gemäss Abs. 1 Ziff. 1 und 
 2.
 
 der Regierungsrat für Beitragszusicherungen gemäss Abs. 1 Ziff. 1 und 2 über Fr. 100'000.–, sowie
+
 Beitragszusicherungen gemäss Abs. 1 Ziff. 3; Er ist hierbei nicht an seine verfassungsmässigen
 Finanzkompetenzen gebunden.
-
 Art. 42
 
 Beiträge an freiwillige Leistungen 11
 
 Der Kanton kann zu Lasten des Denkmalpflegefonds einmalige oder wiederkehrende Beiträge gewähren:
-
 1.
 
 zur Förderung freiwilliger Leistungen im Sinne dieses Gesetzes;
@@ -666,7 +667,6 @@ Art. 45
 Beschwerde
 
 1 Verfügungen der Fachstellen sowie der Kommission für Denkmalpflege können binnen 20 Tagen nach erfolgter
-
 Zustellung mit Beschwerde bei der zuständigen Direktion angefochten werden. 11
 2 Verfügungen der zuständigen Direktion können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim
 Regierungsrat angefochten werden.
@@ -708,6 +708,7 @@ Strafbestimmung 11
 1 Vorsätzliche oder fahrlässige Widerhandlungen gegen Bestimmungen dieses Gesetzes und gestützt darauf
 erlassene Ausführungsbestimmungen oder Verfügungen werden mit Busse bis Fr. 100'000.– bestraft.
 2 Versuch und Gehilfenschaft sind strafbar.
+
 3 Strafbar macht sich insbesondere, wer:
 
 1.
@@ -818,3 +819,7 @@ Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 964, 1489; in Kraft 
 12
 
 SR 311.0
+
+13
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
