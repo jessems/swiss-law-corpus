@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.00"
 title: "Loi sur l'aide au logement"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63808/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/63810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12189"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'aide au logement (LAL2)1)
 
 Etat au
 er
-1 janvier 2011
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'initiative législative populaire cantonale "Pour la construction et la
@@ -302,27 +302,27 @@ régissant les loyers abordables, conformément à l'article 16 de la loi.
 
 CHAPITRE 4
 Aide au logement
-Définition du fonds Art. 28
-
-1
-
-Il est créé un fonds d'aide au logement avec un capital de 3 millions
-de francs, destiné à favoriser la construction et la rénovation de logements à
-loyer abordable.
-2
-
-Il est géré par le département désigné par le Conseil d'Etat.
-
+Art. 283)
 Financement
 
-Art. 29 Le fonds est alimenté par des annuités budgétaires annuelles.
+Art. 294) Le Grand Conseil vote dans un crédit-cadre quadriennal les moyens
+nécessaires pour favoriser la construction, la rénovation et la transformation
+d'immeubles locatifs à loyer abordable.
 
-CHAPITRE 5
-Aide individuelle
+3)
+4)
 
 4
 
+er
+
+Abrogé par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
+er
+Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
+
 841.00
+CHAPITRE 5
+Aide individuelle
 Définition
 
 Art. 30 L'aide individuelle au logement correspond à une aide financière au
@@ -396,14 +396,21 @@ Observatoire
 cantonal du
 logement
 
-Art. 36 1Il est institué un observatoire cantonal du logement, chargé de
-collecter et d'analyser les informations pertinentes sur le marché du logement,
-dans le cadre d'un partenariat entre les pouvoirs publics et les milieux privés,
-afin de permettre d'anticiper les évolutions de ce marché.
+Art. 365) 1L'office cantonal du logement collabore avec l'observatoire du
+territoire pour l'élaboration de la politique du logement.
 2
 
-Le Conseil d'Etat détermine sa composition.
+Le Conseil d'Etat fixe les modalités.
 
+5)
+
+er
+
+Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
+
+5
+
+841.00
 CHAPITRE 7
 Procédure
 Présentation des
@@ -416,9 +423,6 @@ département.
 
 Les projets pour lesquels une mesure d'encouragement est sollicitée peuvent
 être présentés en tout temps mais avant le début de la réalisation.
-5
-
-841.00
 3
 
 Les projets doivent être présentés sous forme de dossiers complets
@@ -463,7 +467,7 @@ bénéficie est tenu de fournir tout renseignement relevant de cette mesure.
 
 Disposition pénale
 
-Art. 413) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
+Art. 416) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
 la présente loi ou à ses dispositions d'exécution sera passible de l'amende
 jusqu'à 40.000 francs.
 2
@@ -472,19 +476,22 @@ La tentative et la complicité sont punissables.
 
 CHAPITRE 8
 Dispositions finales
-Dispositions
-transitoires et
-finales
-
-Art. 424) Le fonds d'aide au logement est alimenté par une annuité de
-1 million de francs en 2009 et de 1,55 million de francs en 2010. Les annuités
-sont ensuite fixées de manière à atteindre et à maintenir en permanence le
-capital du fonds à 3 millions de francs.
-
+Art. 427)
 Référendum
 
 Art. 43 La présente loi est soumise au référendum facultatif.
+6)
+7)
 
+6
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+er
+Abrogé par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
+
+841.00
 Promulgation et
 entrée en vigueur
 
@@ -494,17 +501,6 @@ l'exécution de la présente loi.
 
 Il fixe la date de son entrée en vigueur.
 
-3)
-4)
-
-6
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-Teneur selon L du 2 décembre 2009 (FO 2009 N° 49)
-
-841.00
 Loi promulguée par le Conseil d'Etat le 2 avril 2008.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2009.
 
