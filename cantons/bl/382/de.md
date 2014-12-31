@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "382"
 title: "Gesetz über das Salzregal"
 lang: "de"
-version: "2007-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/382/versions/1104/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/382/versions/1119/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2555"
 format: "lexwork"
 ---
@@ -13,19 +13,19 @@ format: "lexwork"
 
 Gesetz<br>über das Salzregal
 
-Vom 07.06.1971 (Stand 01.01.2007)
+Vom 07.06.1971 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
-gestützt auf Artikel 31 Absatz 2 der Bundesverfassung und § 44 der Staatsverfassung,
+gestützt auf Artikel 94 Absatz 4 der Bundesverfassung vom 18. April 1999[^1] der Schweizerischen Eidgenossenschaft sowie § 126 der Verfassung vom 17. Mai 1984[^2] des Kantons Basel-Landschaft, \*
 
-beschliesst als Gesetz:[^1]
+beschliesst:
 
 ###### § 1 Salzregal
 
 <sup>1</sup> Das Recht auf Ausbeutung der natürlichen Salzvorkommen, die Einfuhr in den Kanton und der Verkauf von Salz stehen als Regal ausschliesslich dem Kanton zu.
 
-<sup>2</sup> Konzessionserteilung: Der Landrat kann die Ausbeutung der Salzvorkommen im Rahmen dieses Gesetzes durch Konzession an Unternehmen übertragen. Die zwischen dem Kanton und der Aktiengesellschaft Vereinigte Schweizerische Rheinsalinen geltenden Vereinbarungen bleiben ausdrücklich vorbehalten.
+<sup>2</sup> Der Landrat kann die Ausbeutung der Salzvorkommen im Rahmen dieses Gesetzes durch Konzession an Unternehmen übertragen. Die zwischen dem Kanton und der Schweizer Rheinsalinen AG geltenden Vereinbarungen bleiben ausdrücklich vorbehalten. \*
 
 <sup>3</sup> Interkantonale Vereinbarungen: Allfällige Vereinbarungen des Regierungsrates mit anderen Kantonen bedürfen der Genehmigung des Landrates.
 
@@ -35,7 +35,7 @@ beschliesst als Gesetz:[^1]
 
 ###### § 2 Organisation
 
-<sup>1</sup> Die Verwaltung des Salzregals obliegt unter der Aufsicht des Regierungsrates der Finanzdirektion.
+<sup>1</sup> Die Verwaltung des Salzregals obliegt unter der Aufsicht des Regierungsrats der Finanz- und Kirchendirektion. \*
 
 ###### § 3 Lagerhaltung
 
@@ -61,24 +61,24 @@ beschliesst als Gesetz:[^1]
 
 ###### § 8 Inkrafttreten, Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz tritt nach Annahme durch das Volk auf Beschluss des Landrates in Kraft[^2].
+<sup>1</sup> Das Gesetz tritt nach Annahme durch das Volk auf Beschluss des Landrates in Kraft[^3].
 
 <sup>2</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle damit in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere
 
-- 1. Verordnung wegen der Einfuhr, dem Kauf und Verkauf des fremden Salzes vom 6. Juli 1832[^3]
-- 2. Gesetz betreffend die Bestimmung resp. Umänderung des Salzpreises vom 8. September 1851[^4]
-- 3. Gesetz betreffend den Salzpreis vom 18. März 1920[^5]
-- 4. § 17 lit. a) des Gesetzes betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 27. September 1948[^6]
-- 5. § 6 Absatz 3 lit. a) des Gesetzes betreffend die Einführung des Bundesgesetzes über die Invalidenversicherung vom 29. Juni 1961[^7]
-- 6. § 25 Absatz 1 lit. a) des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 7. März 1966[^8]
-- 7. § 41 des Gesetzes betreffend die Einführung des schweizerischen Strafgesetzbuches vom 30. Oktober 1941[^9]
-- 8. § 21 Absatz 1 Ziffer 7 des Gesetzes über die Wahlen und Abstimmungen (Wahlgesetz) vom 26. November 1959.[^10]
+- 1. Verordnung wegen der Einfuhr, dem Kauf und Verkauf des fremden Salzes vom 6. Juli 1832[^4]
+- 2. Gesetz betreffend die Bestimmung resp. Umänderung des Salzpreises vom 8. September 1851[^5]
+- 3. Gesetz betreffend den Salzpreis vom 18. März 1920[^6]
+- 4. § 17 lit. a) des Gesetzes betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 27. September 1948[^7]
+- 5. § 6 Absatz 3 lit. a) des Gesetzes betreffend die Einführung des Bundesgesetzes über die Invalidenversicherung vom 29. Juni 1961[^8]
+- 6. § 25 Absatz 1 lit. a) des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 7. März 1966[^9]
+- 7. § 41 des Gesetzes betreffend die Einführung des schweizerischen Strafgesetzbuches vom 30. Oktober 1941[^10]
+- 8. § 21 Absatz 1 Ziffer 7 des Gesetzes über die Wahlen und Abstimmungen (Wahlgesetz) vom 26. November 1959.[^11]
 
 GS 24.384
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/766)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/794)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -86,21 +86,30 @@ GS 24.384
 |---|---|---|---|---|
 | 07.06.1971 | 01.01.1972 | Erlass | Erstfassung | GS 24.384 |
 | 21.04.2005 | 01.01.2007 | § 5 | totalrevidiert | GS 35.1085 |
+| 13.02.2014 | 01.01.2015 | Ingress | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 1 Abs. 2 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 2 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 07.06.1971 | 01.01.1972 | Erstfassung | GS 24.384 |
+| Ingress | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 1 Abs. 2 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 2 Abs. 1 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | § 5 | 21.04.2005 | 01.01.2007 | totalrevidiert | GS 35.1085 |
+| Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.067 |
 
-[^1]: In der Volksabstimmung vom 26. September 1971 angenommen.
-[^2]: Durch LRB vom 18. Oktober 1971 auf den 1. Januar 1972 in Kraft gesetzt.
-[^3]: GS 1.68
-[^4]: GS 5.159
-[^5]: GS 16.809
-[^6]: GS 19.725
-[^7]: GS 21.897
-[^8]: GS 24.286
-[^9]: GS 18.601
-[^10]: GS 21.674
+[^1]: SR 101
+[^2]: SGS 100, GS 29.276
+[^3]: Durch LRB vom 18. Oktober 1971 auf den 1. Januar 1972 in Kraft gesetzt.
+[^4]: GS 1.68
+[^5]: GS 5.159
+[^6]: GS 16.809
+[^7]: GS 19.725
+[^8]: GS 21.897
+[^9]: GS 24.286
+[^10]: GS 18.601
+[^11]: GS 21.674
