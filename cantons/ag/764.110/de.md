@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "764.110"
 title: "Wassernutzungsabgabendekret"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.110/versions/1375/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.110/versions/2054/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1381"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wassernutzungsabgabendekret
 
 (WnD)
 
-Vom 18.03.2008 (Stand 01.01.2011)
+Vom 18.03.2008 (Stand 01.01.2015)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -40,6 +40,10 @@ beschliesst:
 ###### § 3 Auslagen
 
 <sup>1</sup> Die Gesuchstellenden und Nutzungsberechtigten haben dem Kanton alle entstehenden Auslagen (Untersuchungs-, Begutachtungs-, Neuberechnungs-, Publikations- und Druckkosten) zu vergüten.
+
+###### § 3a \* Bezug hydrometrischer Daten
+
+<sup>1</sup> Der Bezug publizierter Daten ist gebührenfrei. Eine weitergehende Aufbereitung der Daten und der Bezug besonderer Datenprodukte und Datenformate wird nach Aufwand verrechnet. Die Gebühr beträgt Fr. 20.– bis Fr. 2'000.–.
 
 ###### § 4 Fälligkeit
 
@@ -229,9 +233,7 @@ beschliesst:
 
 <sup>2</sup> Für die in diesem Dekret nicht aufgeführten bewilligungspflichtigen Nutzungsarten wird die Nutzungsgebühr von der Konzessions- beziehungsweise Bewilligungsbehörde in sinngemässer Anwendung der vorliegenden Tarife festgelegt.
 
-###### § 18 Reduktion der Nutzungsgebühr
-
-<sup>1</sup> Zweckverbände, Gemeinden und andere Körperschaften des öffentlichen Rechts sowie gemeinnützige und staatliche Anstalten bezahlen die Hälfte der Nutzungsgebühr. Von dieser Gebührenreduktion ausgenommen sind Wasserentnahmen aus Oberflächengewässern und Gemeinschaftssteganlagen.
+###### § 18 \* …
 
 # 4. Schluss- und Übergangsbestimmungen
 
@@ -240,6 +242,8 @@ beschliesst:
 <sup>1</sup> Die Abgabentarife dieses Dekrets kommen bei den im Zeitpunkt seines Inkrafttretens bestehenden Nutzungsrechten nur zur Anwendung, wenn diese ausdrücklich eine Anpassungsklausel an künftiges kantonales Recht enthalten.
 
 <sup>2</sup> Innerhalb von drei Jahren nach Inkrafttreten dieses Dekrets sind bei bestehenden Nutzungen von unterirdischen Gewässern Einrichtungen zur Messung des bezogenen Wassers bei den Entnahmevorrichtungen zu installieren. Bis zum Vorliegen der Messergebnisse eines vollen Kalenderjahrs wird für die Bestimmung der jährlichen Nutzungsgebühr ein dauernder Betrieb mit einem Viertel der Höchstleistung der Entnahmevorrichtung angenommen. Fehlen bei bestehenden Nutzungen nach 4 Jahren seit Inkrafttreten dieses Dekrets die Messergebnisse eines vollen Kalenderjahrs, wird für die Bestimmung der jährlichen Nutzungsgebühr ein Dauerbetrieb mit der Höchstleistung der Entnahmevorrichtung angenommen. Die gleiche Regelung gilt, wenn nach Ablauf eines vollen Kalenderjahrs seit der Betriebsaufnahme von neuen Nutzungen keine Messergebnisse vorliegen.
+
+<sup>3</sup> Bei Änderungen dieses Dekrets, welche die Gebühren für die Wassernutzung betreffen, findet das neue Recht Anwendung, soweit die Nutzung unter neuem Recht erfolgt. Für die Festsetzung von Verwaltungsgebühren, die den Aufwand der Verwaltung abgelten, gilt das Recht zum Zeitpunkt der Einreichung des Gesuchs. \*
 
 ###### § 20 Ablösung von Wässerungsrechten
 
@@ -272,6 +276,9 @@ i.V. Ommerli
 | 02.11.2010 | 01.01.2011 | § 6 Abs. 3 | eingefügt | 2010/5-23 |
 | 02.11.2010 | 01.01.2011 | § 7 Abs. 3 | aufgehoben | 2010/5-23 |
 | 02.11.2010 | 01.01.2011 | § 12 Abs. 1, lit. c), 2. | geändert | 2010/5-23 |
+| 25.11.2014 | 01.01.2015 | § 3a | eingefügt | 2014/6-20 |
+| 25.11.2014 | 01.01.2015 | § 18 | aufgehoben | 2014/6-20 |
+| 25.11.2014 | 01.01.2015 | § 19 Abs. 3 | eingefügt | 2014/6-20 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -279,9 +286,12 @@ i.V. Ommerli
 |---|---|---|---|---|
 | Erlass | 18.03.2008 | 01.09.2008 | Erstfassung | 2008 S. 224 |
 | § 2 Abs. 1 | 02.11.2010 | 01.01.2011 | geändert | 2010/5-23 |
+| § 3a | 25.11.2014 | 01.01.2015 | eingefügt | 2014/6-20 |
 | § 6 Abs. 3 | 02.11.2010 | 01.01.2011 | eingefügt | 2010/5-23 |
 | § 7 Abs. 3 | 02.11.2010 | 01.01.2011 | aufgehoben | 2010/5-23 |
 | § 12 Abs. 1, lit. c), 2. | 02.11.2010 | 01.01.2011 | geändert | 2010/5-23 |
+| § 18 | 25.11.2014 | 01.01.2015 | aufgehoben | 2014/6-20 |
+| § 19 Abs. 3 | 25.11.2014 | 01.01.2015 | eingefügt | 2014/6-20 |
 
 [^1]: SAR 764.100
 [^2]: RRB vom 4. Juni 2008
