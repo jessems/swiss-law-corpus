@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "410.252.1"
-title: "Ordonnance concernant le programme horaire du corps enseignant"
+title: "Ordonnance concernant le programme horaire des enseignants de la scolarité obligatoire"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/49442/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/49444/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9331"
 format: "pdf"
 ---
@@ -12,7 +12,8 @@ format: "pdf"
 410.252.1
 
 Ordonnance
-concernant le programme horaire du corps enseignant
+concernant le programme horaire des enseignants de la
+scolarité obligatoire5)
 du 13 juin 2006
 
 Le Gouvernement de la République et Canton du Jura,
@@ -23,9 +24,8 @@ arrête :
 Champ
 d'application
 
-Article premier La présente ordonnance s'applique aux enseignants des
-écoles enfantines, primaires et secondaires, du Lycée cantonal, des écoles
-supérieures de commerce et de l'Ecole de culture générale.
+Article premier6) La présente ordonnance concerne le programme horaire
+des enseignants de l'école obligatoire.
 
 Terminologie
 
@@ -42,56 +42,48 @@ récréations
 
 Art. 4 1 Deux leçons sont entrecoupées par une pause de cinq minutes au
 moins.
-2
+2 Lorsqu'une demi-journée comporte plus de trois leçons, l'une des pauses
 
-Lorsqu'une demi-journée comporte plus de trois leçons, l'une des pauses
 doit avoir une durée d'au moins quinze minutes (récréation).
-3
+3 Le Département de l'Education peut arrêter des prescriptions particulières.
 
 Nombre de
 leçons
 obligatoires
-
-Le Département de l'Education peut arrêter des prescriptions particulières.
 
 Art. 5 Le programme hebdomadaire d'enseignement à plein temps se définit
 de la manière suivante :
 a)4) pendant les deux premières années de l'école primaire (école
 enfantine), le nombre de leçons obligatoires est de vingt-huit; les pauses
 et les récréations sont prises en considération à raison de deux leçons;
-b) à l'école primaire et à l'école secondaire, le nombre de leçons
-obligatoires est de vingt-huit, y compris pour les enseignants des
-classes de transition et des classes de soutien et pour ceux chargés de
-cours d'appui ou de soutien pédagogique ambulatoire; les pauses et les
-récréations ne sont pas incluses;
+
 1
 
 410.252.1
-c) au Lycée cantonal, dans les écoles supérieures de commerce et à l'Ecole
-de culture générale, le nombre de leçons obligatoires est de vingt-trois si
-l'enseignement est dispensé à des classes entières et de vingt-cinq si
-l'enseignement est dispensé par petits groupes de deux à cinq élèves; les
-pauses et les récréations ne sont pas incluses.
+b) à l'école primaire et à l'école secondaire, le nombre de leçons
+obligatoires est de vingt-huit, y compris pour les enseignants des classes
+de transition et des classes de soutien et pour ceux chargés de cours
+d'appui ou de soutien pédagogique ambulatoire; les pauses et les
+récréations ne sont pas incluses;
+c) …7)
 Fluctuations
 
 Art. 6 1 Dans la mesure du possible, chaque enseignant effectue le nombre
 de leçons obligatoires correspondant à son taux d'activité.
-2
+2 Lorsque
 
-Lorsque les circonstances le justifient, une fluctuation annuelle de deux
+les circonstances le justifient, une fluctuation annuelle de deux
 leçons au maximum peut être autorisée pour les enseignants nommés à
 plein temps. Dans ce cas, le nombre de leçons obligatoires doit être observé
 en moyenne, pour l'enseignant concerné, sur une période de six ans.
-3
+3 Les directeurs d'école veillent au respect de ces dispositions.
 
-Les directeurs d'école veillent au respect de ces dispositions.
-
-4
-
-Le Département de l’Education arrête, par voie de directives, les règles
+Département de l’Education arrête, par voie de directives, les règles
 applicables lorsqu'un enseignant cesse son activité avec un excédent ou un
 manque d'heures par rapport au nombre de leçons obligatoires auquel il était
 astreint.
+4 Le
+
 Leçons
 supplémentaires
 
@@ -99,17 +91,15 @@ Art. 7 1 Les leçons supplémentaires rémunérées sont en principe interdites.
 Sont considérées comme leçons supplémentaires celles qui sont dispensées
 au-delà du nombre de leçons obligatoires pour un programme complet à
 plein temps (art. 5).
-2
+2 A titre exceptionnel, pour des raisons impérieuses d'ordre pédagogique ou
 
-A titre exceptionnel, pour des raisons impérieuses d'ordre pédagogique ou
 d'organisation scolaire, notamment en vue de garantir le droit à
 l'enseignement des élèves, le Service de l'enseignement peut confier, sur
 demande, au maximum deux leçons supplémentaires à un enseignant à
 programme complet. Il n'existe cependant aucun droit pour un enseignant à
 obtenir des leçons supplémentaires.
-3
+3 Les directeurs d'école et les commissions d'école veillent au respect de ces
 
-Les directeurs d'école et les commissions d'école veillent au respect de ces
 dispositions.
 Maximum
 journalier
@@ -124,12 +114,8 @@ peut, sur demande, autoriser des dérogations de durée limitée.
 
 410.252.1
 
-2
+2 …7)
 
-Les enseignants du Lycée cantonal, des écoles supérieures de commerce
-et de l'Ecole de culture générale peuvent donner six leçons par jour au
-maximum. Dans l'intérêt de l'organisation de l'enseignement, le Département
-de l'Education peut autoriser des dérogations.
 Allégement pour
 tâches
 d'encadrement
@@ -183,11 +169,26 @@ Le chancelier : Sigismond Jacquod
 
 4)
 
+5)
+
+6)
+
+7)
+
 RSJU 410.251
 RSJU 410.252.24
 Nouvelle teneur selon le ch. I de l'ordonnance du 31 mars 2009, en vigueur depuis le
 1er août 2009
 Nouvelle teneur selon le ch. I de l'ordonnance du 7 février 2012, en vigueur depuis le
 1er août 2012
+Nouvelle teneur du titre selon l'article 8 de l'ordonnance du 11 novembre 2014 concernant
+le programme horaire des enseignants du Centre jurassien d'enseignement et de
+formation, en vigueur depuis le 1er janvier 2015 (RSJU 413.254)
+Nouvelle teneur selon l'article 8 de l'ordonnance du 11 novembre 2014 concernant le
+programme horaire des enseignants du Centre jurassien d'enseignement et de formation,
+en vigueur depuis le 1er janvier 2015 (RSJU 413.254)
+Abrogé(e) par l'article 8 de l'ordonnance du 11 novembre 2014 concernant le programme
+horaire des enseignants du Centre jurassien d'enseignement et de formation, en vigueur
+depuis le 1er janvier 2015 (RSJU 413.254)
 
 4
