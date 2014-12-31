@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.0"
 title: "Loi sur l'action sociale"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/55094/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/55096/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10370"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'action sociale (LASoc)1)
 
 Etat au
 er
-1 janvier 2014
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la compétence en matière d'assistance des personnes
@@ -192,6 +192,69 @@ Elle préavise les projets de lois et de règlements en matière d'aide sociale.
 Elle recherche et analyse les causes d'indigence et d'exclusion et signale les
 insuffisances du système social. Elle propose des mesures de prévention et
 d'action assorties le cas échéant d'une procédure d'évaluation.
+Conseil de la
+facture sociale
+1. Généralités
+
+Art. 12a5) 1Le Conseil d'Etat nomme au début de chaque période
+administrative un conseil de la facture sociale chargé d'analyser l'évolution des
+prestations et des coûts liés aux domaines de la prévoyance sociale qui font
+l'objet d'une harmonisation de la prise en charge des dépenses entre l'Etat et
+les communes.
+2
+
+Par facture sociale, il faut entendre les charges de la prévoyance sociale qui
+sont harmonisées. Leur financement est partagé entre les communes et l'Etat
+dans les domaines suivants:
+a) aide sociale;
+b) programmes d'insertion au sens de l'article 53;
+c) subsides pour les primes de l'assurance obligatoire des soins;
+d) bourses d'études et d'apprentissage ainsi que de perfectionnement et de
+reconversion professionnels;
+e) avances de contributions d'entretien;
+f) participation financière du canton prévue par la LACI à l'exécution, aux
+mesures et, cas échéant, aux indemnités de l'assurance-chômage, ainsi
+que les dépenses entraînées par les mesures cantonales d'intégration
+professionnelle;
+g) indemnités financières aux organismes du social ambulatoire privé qui sont
+au bénéfice d'un contrat de prestations passé avec le département
+compétent;
+h) allocations familiales versées aux personnes sans activité lucrative.
+2. Composition
+
+Art. 12b6) 1Le conseil de la facture sociale est composé du chef du
+département en charge de l'action sociale et d'un conseiller communal pour
+chacune des régions desservie par un guichet social régional reconnu, sur
+proposition des communes.
+2
+
+Le conseil de la facture sociale est présidé par le chef de département.
+
+5)
+6)
+
+er
+
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
+er
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
+
+3
+
+831.0
+3. Compétences
+
+Art. 12c7)
+
+1
+
+Le conseil de la facture sociale est compétent pour:
+
+a) être informé et consulté lors de décisions importantes dans les domaines
+concernés par la facture sociale;
+b) procéder à un examen régulier de la facture sociale;
+c) servir de lieu d'information réciproque et d'échange entre l'Etat et les
+communes sur les domaines concernés par la facture sociale.
 
 Section 2: Organisation communale
 Tâches des
@@ -203,7 +266,7 @@ bénéficient de l'aide sociale prévue par la présente loi.
 
 Moyens
 
-Art. 145) 1Pour accomplir leurs tâches, les communes disposent d'un service
+Art. 148) 1Pour accomplir leurs tâches, les communes disposent d'un service
 social doté du personnel qualifié nécessaire.
 2
 
@@ -211,7 +274,7 @@ Un service social doit englober un bassin de population suffisant.
 
 Collaboration
 
-Art. 156) 1Les communes peuvent se regrouper, par le biais de syndicats
+Art. 159) 1Les communes peuvent se regrouper, par le biais de syndicats
 intercommunaux ou de conventions, pour créer des services sociaux
 régionaux.
 2
@@ -222,7 +285,7 @@ Commission
 sociale régionale
 a) composition
 
-Art. 15a7) 1Les communes qui se regroupent par convention se dotent d'une
+Art. 15a10) 1Les communes qui se regroupent par convention se dotent d'une
 commission sociale régionale, composée de trois à neuf membres.
 2
 
@@ -241,28 +304,34 @@ a) le-la responsable du service social régional;
 b) un-une représentant-e du service spécialisé de l'Etat.
 b) compétences
 
-Art. 15b8) 1La commission est l'autorité d'aide sociale pour le compte et au
+Art. 15b11) 1La commission est l'autorité d'aide sociale pour le compte et au
 nom des communes regroupées.
-5)
-6)
-7)
-
-er
-
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-er
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-er
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-
-3
-
-831.0
 2
 
 Chaque commune conserve un droit de regard sur les dossiers la concernant
 et peut demander à être entendue sur ceux-ci par la commission.
 
+7)
+
+er
+
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
+er
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+9)
+er
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+10)
+er
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+11)
+er
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+8)
+
+4
+
+831.0
 Section 3: Coordination de l'action sociale
 Principe
 
@@ -323,25 +392,25 @@ Cas d'urgence
 Art. 22 Dans les cas d'urgence, l'aide sociale immédiate est apportée par la
 commune sur le territoire de laquelle le besoin d'aide s'est manifesté.
 
-8)
+Délégation
 
-4
+Art. 22a12) L'Etat peut déléguer, par convention, à des institutions privées le
+mandat d'apporter l'aide sociale nécessaire à certains groupes de personnes,
+notamment celles soumises à la législation en matière d'asile.
+
+12)
 
 er
 
 Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
 
+5
+
 831.0
-Délégation
-
-Art. 22a9) L'Etat peut déléguer, par convention, à des institutions privées le
-mandat d'apporter l'aide sociale nécessaire à certains groupes de personnes,
-notamment celles soumises à la législation en matière d'asile.
-
 Références
 
-Art. 22b10) La loi sur l’harmonisation et la coordination des prestations
-sociales (LHaCoPS), du 23 février 200511), s’applique notamment à la
+Art. 22b13) La loi sur l’harmonisation et la coordination des prestations
+sociales (LHaCoPS), du 23 février 200514), s’applique notamment à la
 procédure, à l’instruction et à l’échange d’informations.
 
 Substitution
@@ -406,28 +475,25 @@ compétente les faits dont ils ont eu connaissance dans le cadre de leur activit
 et qui doivent rester secrets. Des renseignements et documents peuvent
 toutefois être communiqués à l'intérieur des collectivités publiques ou entre
 elles, lorsque cette communication est nécessaire à l'exécution de leur tâche.
-
-9)
-
-er
-
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-er
-Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-11)
-RSN 831.4
-10)
-
-5
-
-831.0
 3
 
 Demeurent en outre réservées les dispositions particulières applicables en
 matière de secret de fonction.
+
+13)
+14)
+
+6
+
+er
+
+Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+RSN 831.4
+
+831.0
 Signalement
 
-Art. 2912) L'autorité tenue à l'aide sociale signale sans délai à l'Autorité de
+Art. 2915) L'autorité tenue à l'aide sociale signale sans délai à l'Autorité de
 protection de l'enfant et de l'adulte ou au juge tout fait pouvant motiver une
 intervention.
 
@@ -451,7 +517,7 @@ Obligation de
 renseigner
 a) demandeur
 
-Art. 3213) 1La personne qui sollicite une aide matérielle est tenue de
+Art. 3216) 1La personne qui sollicite une aide matérielle est tenue de
 renseigner l'autorité, respectivement du guichet social régional, sur sa situation
 personnelle et financière de manière complète et de produire les documents
 nécessaires.
@@ -467,7 +533,7 @@ b) communes et
 services de
 l'Etat
 
-Art. 3314) 1Les communes et les services de l'Etat sont tenus de fournir
+Art. 3317) 1Les communes et les services de l'Etat sont tenus de fournir
 gratuitement aux autorités d'aide sociale les renseignements nécessaires.
 2
 
@@ -505,26 +571,26 @@ L'autorité d'aide sociale peut toutefois payer directement certaines charges.
 
 S'il est à craindre que l'aide matérielle en espèces ne soit pas utilisée
 judicieusement, l'autorité peut l'accorder sous une autre forme.
-12)
+Normes de calcul
+
+Art. 38 Le Conseil d'Etat arrête les normes pour le calcul de l'aide matérielle.
+
+15)
 
 er
 
 Teneur selon L du 6 novembre 2012 (RSN 231.32; FO 2012 N° 46) avec effet au 1 janvier
 2013
-13)
+16)
 er
 Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-14)
+17)
 er
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 
-6
+7
 
 831.0
-Normes de calcul
-
-Art. 38 Le Conseil d'Etat arrête les normes pour le calcul de l'aide matérielle.
-
 Minimum
 d'existence
 
@@ -543,7 +609,7 @@ demande officielle.
 L'admission doit être notifiée immédiatement à l'autorité d'aide sociale
 compétente.
 
-Section 5: Devoirs d'information et contrôles15)
+Section 5: Devoirs d'information et contrôles18)
 Devoir de l'autorité Art. 41
 
 1
@@ -561,7 +627,7 @@ obligations qui lui incombent.
 Devoir du
 bénéficiaire
 
-Art. 4216) 1Le bénéficiaire est tenu de signaler sans retard à l'autorité d'aide
+Art. 4219) 1Le bénéficiaire est tenu de signaler sans retard à l'autorité d'aide
 sociale, respectivement au guichet social régional, tout changement dans sa
 situation pouvant entraîner la modification de l'aide.
 2
@@ -570,7 +636,7 @@ Il doit également signaler tout changement de lieu de séjour ou de domicile.
 
 Contrôles
 
-Art. 42a17) 1Les autorités d’aide sociale, par le service, peuvent charger le
+Art. 42a20) 1Les autorités d’aide sociale, par le service, peuvent charger le
 service désigné par le Conseil d'Etat d'effectuer des contrôles portant sur les
 conditions d'octroi de l’aide matérielle, sur la conformité de l'utilisation des
 prestations d’aide sociale ou sur les conditions d’un remboursement de l’aide
@@ -593,26 +659,27 @@ judiciaire.
 Le Conseil d'Etat arrête les conditions et les modalités d'exécution des
 contrôles.
 
-15)
-
-er
-
-Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-er
-Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-17)
-er
-Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-16)
-
-7
-
-831.0
 Section 6: Remboursement
 Conditions
 
 Art. 43 1L'aide matérielle fournie aux personnes majeures n'est remboursable
 qu'à l'une des conditions suivantes:
+
+18)
+
+er
+
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+er
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+20)
+er
+Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+19)
+
+8
+
+831.0
 a) lorsque l'aide a été obtenue indûment à la suite d'indications fausses ou
 incomplètes;
 b) lorsque le bénéficiaire, par suite d'un héritage, d'un don, d'un gain de loterie
@@ -626,7 +693,7 @@ aux conditions prévues, lorsque le bénéficiaire s'y est engagé au moment où
 a reçu l'aide.
 Avances
 
-Art. 43a18) L'aide matérielle versée à titre d'avances dans l'attente de
+Art. 43a21) L'aide matérielle versée à titre d'avances dans l'attente de
 prestations d'assurances sociales est remboursable dès que celles-ci sont
 accordées.
 
@@ -638,7 +705,7 @@ obtenue indûment.
 Obligation des
 conjoints
 
-Art. 4519) 1Les conjoints sont solidairement responsables du remboursement
+Art. 4522) 1Les conjoints sont solidairement responsables du remboursement
 de la dette contractée durant le mariage.
 2
 
@@ -663,7 +730,7 @@ défunt dans la mesure où ils tirent profit de la succession.
 
 Compétence
 
-Art. 4820)
+Art. 4823)
 
 1
 
@@ -683,24 +750,25 @@ réalisées, l'autorité compétente fait valoir son droit auprès du débiteur.
 
 En cas de contestation, elle rend une décision.
 
-18)
+Prescription
+
+Art. 50 1L'action en remboursement se prescrit par deux ans à partir du jour
+où l'autorité compétente a eu connaissance de son droit.
+
+21)
 
 er
 
 Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-20)
+23)
 er
 Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-19)
+22)
 
-8
+9
 
 831.0
-Prescription
-
-Art. 50 1L'action en remboursement se prescrit par deux ans à partir du jour
-où l'autorité compétente a eu connaissance de son droit.
 2
 
 Le droit au remboursement s'éteint, dans tous les cas, dix ans après le jour où
@@ -710,8 +778,8 @@ s'est réalisée.
 Section 7: Participation
 Principe
 
-Art. 5121) 1Les personnes tenues de fournir des aliments conformément aux
-articles 328 et 329 du code civil suisse (CCS) 22), ainsi que les parents tenus à
+Art. 5124) 1Les personnes tenues de fournir des aliments conformément aux
+articles 328 et 329 du code civil suisse (CCS) 25), ainsi que les parents tenus à
 l'obligation d'entretien selon les articles 276 ss CCS, doivent participer à la
 prise en charge de l'aide matérielle accordée au bénéficiaire.
 2
@@ -752,7 +820,7 @@ Le service assure la coordination nécessaire.
 Contrat
 a) contenu
 
-Art. 5423) 1La participation au programme d'insertion fait l'objet d'un contrat
+Art. 5426) 1La participation au programme d'insertion fait l'objet d'un contrat
 auquel sont parties notamment l'autorité d'aide sociale et le bénéficiaire.
 2
 
@@ -768,26 +836,25 @@ Le projet d'insertion peut notamment prendre la forme:
 
 a) d'activités auprès de collectivités publiques ou d'institutions d'utilité publique
 sans but lucratif;
-
-21)
+b) d'activités ou de stages dans des entreprises, définis en accord avec cellesci;
+c) de stages en vue de l'acquisition ou de l'amélioration de la formation
+professionnelle;
+24)
 
 er
 
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011 et L du 6
 er
 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier 2013
-22)
+25)
 RS 210
-23)
+26)
 er
 Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
 
-9
+10
 
 831.0
-b) d'activités ou de stages dans des entreprises, définis en accord avec cellesci;
-c) de stages en vue de l'acquisition ou de l'amélioration de la formation
-professionnelle;
 d) d'actions destinées à aider les bénéficiaires à retrouver ou à développer
 leur capacité de travail et leur autonomie sociale.
 2
@@ -796,7 +863,7 @@ L'autorité d'aide sociale peut prendre en considération des projets d'insertio
 particuliers proposés par les bénéficiaires.
 c) prestations
 
-Art. 5624) 1Pendant la durée du contrat, l'autorité d'aide sociale verse au
+Art. 5627) 1Pendant la durée du contrat, l'autorité d'aide sociale verse au
 bénéficiaire les prestations arrêtées par le Conseil d'Etat.
 2
 
@@ -838,7 +905,7 @@ au contrat.
 
 Contestation
 
-Art. 6025) 1En cas de contestation sur le principe, le contenu ou la résiliation
+Art. 6028) 1En cas de contestation sur le principe, le contenu ou la résiliation
 du contrat d'insertion, le bénéficiaire peut s'adresser au service.
 2
 
@@ -853,12 +920,15 @@ CHAPITRE 5
 Répartition des dépenses
 Principe
 
-Art. 6126) Font l'objet d'une répartition entre l'Etat et les communes:
+Art. 6129) Font l'objet d'une répartition entre l'Etat et les communes:
 a) les dépenses nettes de l'aide matérielle accordée par les autorités d'aide
 sociale;
 b) les frais de personnel des services sociaux;
+c) le financement des programmes d'insertion;
+d) les contributions financières au sens de l'article 19, qui font l'objet d'un
+contrat de prestations.
 
-24)
+27)
 
 er
 
@@ -867,18 +937,19 @@ er
 Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006 et
 er
 L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-26)
+29)
 er
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-25)
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006 et
+er
+L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
+28)
 
-10
+11
 
 831.0
-c) le financement des programmes d'insertion.
 Exceptions
 
-Art. 6227) Ne font pas l'objet de la répartition:
+Art. 6230) Ne font pas l'objet de la répartition:
 a) l'aide matérielle qui ne correspond manifestement pas aux conditions,
 directives ou principes applicables dans le canton;
 b) l'aide matérielle dont l'annonce au service par l'autorité d'aide sociale n'a
@@ -915,21 +986,24 @@ Les montants sont additionnés.
 Répartition avec
 l'Etat
 
-Art. 6528) La somme totale des dépenses nettes de l'aide matérielle accordée
-par les autorités d'aide sociale du canton, les frais de personnel des services
-sociaux et le financement des programmes d'insertion sont supportés à raison
-de 60% par l'ensemble des communes et de 40% par l'Etat.
+Art. 6531) 1La somme totale des dépenses nettes de l'aide matérielle
+accordée par les autorités d'aide sociale du canton, le financement des
+programmes d'insertion et les contributions au sens de l'article 19 sont
+supportés à raison de 60% par l'Etat et de 40% par l'ensemble des communes.
+2
 
+Les frais de personnel des services sociaux sont supportés à raison de 40%
+par l'Etat et de 60% par l'ensemble des communes.
 Répartition entre
 les communes
 
-Art. 6629) 1La part incombant aux communes est répartie entre elles en
+Art. 6632) 1La part incombant aux communes est répartie entre elles en
 fonction de la population.
 2
 
 Pour les calculs, sont pris en considération les chiffres du dernier
 recensement cantonal.
-Art. 6730)
+Art. 6733)
 Bonification
 
 Art. 68 1Si la quote-part incombant à une commune est inférieure au montant
@@ -943,21 +1017,23 @@ Avances
 Art. 69 L'Etat peut verser des avances aux communes dont les dépenses
 d'aide matérielle grèvent trop lourdement la trésorerie courante.
 
-27)
+30)
 
 er
 
 Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49) et L du 24 janvier 2006 (FO 2006 N° 9)
+Teneur selon L du 20 juin 2000 (FO 2000 N° 49), L du 24 janvier 2006 (FO 2006 N° 9) avec
 er
-avec effet rétroactif au 1 janvier 2006
-29)
+er
+effet rétroactif au 1 janvier 2006 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1
+janvier 2015
+32)
 Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-30)
+33)
 Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-28)
+31)
 
-11
+12
 
 831.0
 CHAPITRE 6
@@ -966,11 +1042,11 @@ Procédure
 
 Art. 70 Sous réserve des dispositions particulières prévues par la présente
 loi, la procédure est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197931).
+administratives (LPJA), du 27 juin 197934).
 
 Recours
 
-Art. 7132) 1Les décisions de l'autorité d'aide sociale peuvent faire l'objet d'un
+Art. 7135) 1Les décisions de l'autorité d'aide sociale peuvent faire l'objet d'un
 recours au département, puis au Tribunal cantonal.
 2
 
@@ -984,7 +1060,7 @@ Conseil d'Etat.
 
 Contraventions
 
-Art. 7333)
+Art. 7336)
 
 1
 
@@ -1013,7 +1089,7 @@ la présente loi.
 Service social
 communal
 
-Art. 7534)
+Art. 7537)
 
 Dispositions
 transitoires
@@ -1034,25 +1110,25 @@ au nouveau droit dès son entrée en vigueur.
 
 Toutefois les décisions de remboursement prises avant l'entrée en vigueur de
 la présente loi sont maintenues.
-31)
+34)
 
 RSN 152.130
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-33)
+36)
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
 er
 45) avec effet au 1 janvier 2011
-34)
+37)
 er
 Abrogé par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-32)
+35)
 
-12
+13
 
 831.0
 Abrogation
 
-Art. 78 La loi sur l'assistance publique, du 2 février 196535), est abrogée.
+Art. 78 La loi sur l'assistance publique, du 2 février 196538), est abrogée.
 
 Référendum et
 entrée en vigueur
@@ -1071,19 +1147,19 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 4 septembre 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
-Disposition transitoire à la modification du 24 janvier 200636)
+Disposition transitoire à la modification du 24 janvier 200639)
 Les communes disposent d'un délai de deux ans dès l'entrée en vigueur de la
 modification du 24 janvier 2006 pour organiser leur action sociale selon le
 nouveau droit.
 
-35)
-36)
+38)
+39)
+
+14
 
 RLN III 522
 er
 Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-
-13
 
 831.0
 TABLE DES MATIERES
@@ -1107,8 +1183,10 @@ Commission cantonale de l'action sociale
 a) composition ..................................................................................
 b) organisation ..................................................................................
 c) compétences ................................................................................
-
-14
+Conseil de la facture sociale
+1. Généralités ...................................................................................
+2. Composition .................................................................................
+3. Compétences ................................................................................
 
 Article
 1
@@ -1124,6 +1202,9 @@ Article
 10
 11
 12
+12a
+12b
+12c
 
 Section 2: Organisation communale
 Tâches des communes .....................................................................
@@ -1167,21 +1248,20 @@ Substitution ...................................................................
 Section 2: Devoirs généraux des autorités
 En général ........................................................................................
 Intervention d'office ...........................................................................
-Collaboration .....................................................................................
-Biens du bénéficiaire .........................................................................
-Devoir de réserve et de discrétion .....................................................
 
 24
 25
-26
-27
-28
 
 13
 14
 15
 
+15
+
 831.0
+Collaboration .....................................................................................
+Biens du bénéficiaire .........................................................................
+Devoir de réserve et de discrétion .....................................................
 Signalement ......................................................................................
 Section 3: Procédure
 Demande d'aide sociale ....................................................................
@@ -1193,7 +1273,6 @@ Décision ......................................................................
 Modification de l'aide .........................................................................
 Gratuité .............................................................................................
 
-29
 30
 31
 32
@@ -1265,9 +1344,12 @@ CHAPITRE 5
 Répartition des dépenses
 Principe .............................................................................................
 Exceptions ........................................................................................
-Dépenses soumises à la répartition ..................................................
-Décompte annuel ..............................................................................
-Répartition avec l'Etat .......................................................................
+16
+
+26
+27
+28
+29
 
 53
 54
@@ -1280,17 +1362,19 @@ Répartition avec l'Etat .......................................................
 
 61
 62
-63
-64
-65
-15
 
 831.0
+Dépenses soumises à la répartition ..................................................
+Décompte annuel ..............................................................................
+Répartition avec l'Etat .......................................................................
 Répartition entre les communes ........................................................
 Abrogé ..............................................................................................
 Bonification .......................................................................................
 Avances ............................................................................................
 
+63
+64
+65
 66
 67
 68
@@ -1318,11 +1402,11 @@ b) remboursement ...............................................................
 Abrogation ........................................................................................
 Référendum et entrée en vigueur ......................................................
 
-16
-
 74
 75
 76
 77
 78
 79
+
+17
