@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/12832/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/12838/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "pdf"
 ---
@@ -15,10 +15,11 @@ format: "pdf"
 
 Dienstordnung
 der Finanz- und Kirchendirektion
-Vom 21. Dezember 1999 (Stand 1. Januar 2014)
+Vom 21. Dezember 1999 (Stand 1. Januar 2015)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 6 des Dekrets
-vom 6. Juni 19831) zum Verwaltungsorganisationsgesetz, beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 6 des Dekrets vom 6. Juni 19831) zum Verwaltungsorganisationsgesetz,
+beschliesst:
 
 1 Allgemeine Bestimmungen
 § 1
@@ -26,7 +27,7 @@ Aufgabenkreis
 1
 In den Aufgabenkreis der Finanz- und Kirchendirektion (kurz: Direktion) fallen
 namentlich:
-a. * im Bereich des Finanz- und Rechnungswesens,
+a. * im Bereich des Finanz- und Rechnungswesens:
 1.
 Erarbeitung der Grundsätze für die Finanzpolitik,
 2.
@@ -42,24 +43,22 @@ Beratung der kantonalen Verwaltung in Organisationsfragen,
 Steuerung und Koordination des Versicherungswesen,
 7.
 Verwaltung der Handschin-Stiftung,
-8. * Zentrale Bewirtschaftung von Verlustscheinen.
-b. * Steuerung des Vollzugs der Krankenkassenprämienverbilligung,
+*
+8.
+Zentrale Bewirtschaftung von Verlustscheinen;
+b. * Steuerung des Vollzugs der Krankenkassenprämienverbilligung;
 c.
 im Bereich des Personalwesens:
 1.
 Erarbeitung der Grundsätze für die Personalpolitik,
 2.
-Durchführung des zentralen Personalwesens,
+Durchführung des zentralen Personalwesens;
 d.
 im Bereich der Gleichstellung von Frau und Mann:
 1.
 Erarbeitung der Grundsätze für die Gleichstellungspolitik,
-2. * Beratung und Unterstützung der Direktionen, der Gerichte und Dritten beim Vollzug
-3. * Koordination und Monitoring,
-4. * Entwicklung von Programmen und Massnahmen zur Förderung der
-Gleichstellung durch Dritte.
-
-1) GS 28.448, SGS 140.1
+2. * Beratung und Unterstützung der Direktionen, der Gerichte und Dritten beim Vollzug,
+1) SGS 140.1, GS 28.448
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -68,6 +67,8 @@ GS 33.0996
 142.11
 
 2
+3. *
+4. *
 e. *
 
 f.
@@ -84,8 +85,9 @@ l. *
 m. *
 n. *
 
-o. *
-
+Koordination und Monitoring,
+Entwicklung von Programmen und Massnahmen zur Förderung der
+Gleichstellung durch Dritte;
 im Bereich der Informatik:
 1.
 Erarbeitung der Grundsätze für den Einsatz der Informatik,
@@ -96,26 +98,26 @@ Koordination der Informatik-Ausbildung,
 4.
 Erbringen von Querschnittsdienstleistungen in Zusammenarbeit mit
 den Direktionen (insbesondere Betrieb des Kantonsnetzes, des
-Mailsystems usw.)
+Mailsystems usw.);
 im Bereich des Gemeindewesens:
 1.
 Erarbeitung der Grundsätze für das Verhältnis zu den Gemeinden,
 2.
 Aufsicht über die Gemeinden,
 3.
-Durchführung des Finanzausgleichs unter den Gemeinden,
+Durchführung des Finanzausgleichs unter den Gemeinden;
 im Bereich der Statistik:
 1.
 Vollzug der kantonalen Statistikaufgaben,
 2.
-Vollzug von Bundesstatistiken,
+Vollzug von Bundesstatistiken;
 im Bereich der Sozialhilfe:
 1.
 Erarbeitung der Grundsätze für die Sozialhilfepolitik,
 2.
 Aufsicht über die kommunalen Sozialhilfebehörden,
 3.
-Vollzug der kantonalen Sozialhilfeaufgaben.
+Vollzug der kantonalen Sozialhilfeaufgaben;
 im Bereich des Kirchenwesens:
 1.
 Wahrnehmung der rechtlichen und repräsentativen Aufgaben bei
@@ -125,21 +127,19 @@ Ausrichtung der Kirchensteuern und der Beiträge an die Landeskirchen,
 3.
 Vermittlung zwischen den Landeskirchen,
 4.
-Mitwirkung bei der Verwaltung der Stiftung «Kirchen- und Schulgut».
+Mitwirkung bei der Verwaltung der Stiftung «Kirchen- und Schulgut»;
 ...
 im Bereich der Medienpolitik:
 1.
-Erarbeitung der Grundsätze für die Medienpolitik
+Erarbeitung der Grundsätze für die Medienpolitik,
 2.
-Koordination und Unterstützung der Medienpolitik,
+Koordination und Unterstützung der Medienpolitik;
 ...
-im Bereich der Beteiligungen
+im Bereich der Beteiligungen:
 1.
 Steuerung und Koordination des Beteiligungsportfolio,
 2.
-Beratung und Unterstützung des Regierungsrates und der Fachdirektionen.
-im Bereich des Sammlungs- und Lotteriewesens sowie der Spielautomaten:
-Bewilligungen, Aufsicht und Vollzug.
+Beratung und Unterstützung des Regierungsrates und der Fachdirektionen;
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -148,8 +148,12 @@ GS 33.0996
 142.11
 
 3
+o. *
+
 p. *
 
+im Bereich des Sammlungs- und Lotteriewesens sowie der Spielautomaten:
+Bewilligungen, Aufsicht und Vollzug.
 im Bereich des Registerwesens:
 1.
 Aufsicht über die Einwohnerregister,
@@ -160,36 +164,33 @@ Betrieb des kantonalen Personenregisters.
 Gliederung
 1
 Die Direktion umfasst folgende Dienststellen:
-a. * Generalsekretariat
+a. * Generalsekretariat,
 b.
-Finanzverwaltung
+Finanzverwaltung,
 c.
-Steuerverwaltung
+Steuerverwaltung,
 d.
-Personalamt
-*
-e.
-...
+Personalamt,
+e. * ...
 f.
-Statistisches Amt
-g. * Kantonales Sozialamt
+Statistisches Amt,
+g. * Kantonales Sozialamt.
 2
 Die Direktion umfasst folgende Fachstellen: *
-a.
-Die Fachstelle für Gleichstellung von Frau und Mann
+a. * Unter dem Namen «Gleichstellung für Frauen und Männer Kanton BaselLandschaft» die Fachstelle für Gleichstellung von Frau und Mann;
 b. * ...
 3
 ... *
 4
 Der Direktion sind zugeordnet: *
 a.
-die Sozialversicherungsanstalt Basel-Landschaft
+die Sozialversicherungsanstalt Basel-Landschaft,
 b.
-die Basellandschaftliche Pensionskasse
+die Basellandschaftliche Pensionskasse,
 c.
-die Basellandschaftliche Gebäudeversicherung
+die Basellandschaftliche Gebäudeversicherung,
 d.
-die Basellandschaftliche Kantonalbank
+die Basellandschaftliche Kantonalbank.
 § 3
 Führung
 1
@@ -204,7 +205,6 @@ Einheiten umschreiben. Pflichtenhefte und Umschreibungen des Aufgabenkreises bed
 4
 Die Stellvertretung der Direktionsvorsteherin oder des Direktionsvorstehers in
 Verwaltungsbelangen wird von der Generalsekretärin oder dem Generalsekretär wahrgenommen. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0996
@@ -234,16 +234,17 @@ Anstellungsbehörden *
 1
 Anstellungsbehörden gemäss § 2 Absatz 4 der Verordnung vom 19. Dezember 20001) zum Personalgesetz sind: *
 a.
-für die Mitarbeitenden der zweiten Führungsstufe: die Generalsekretärin
-oder der Generalsekretär und die Dienststellenleiterin oder der Dienststellenleiter;
+für die Mitarbeitenden der 2. Führungsstufe: die Generalsekretärin oder
+der Generalsekretär und die Dienststellenleiterin oder der Dienststellenleiter;
 b.
 für die Mitarbeitenden des Generalsekretariats: die Direktionsvorsteherin
 oder der Direktionsvorsteher und die Generalsekretärin oder der Generalsekretär;
 c.
 für die übrigen Mitarbeitenden: die Generalsekretärin oder der Generalsekretär und die Dienststellenleiterin oder der Dienststellenleiter oder eine
-von ihr bzw. ihm bestimmte Person der zweiten Führungsstufe der
-Dienststelle;
-d. * für die Mitarbeitenden an integrativen Arbeitsplätzen: die Dienstellenleiterin oder der Dienststellenleiter des Personalamtes und die Leiterin oder
+von ihr bzw. ihm bestimmte Person der 2. Führungsstufe der Dienststelle;
+*
+d.
+für die Mitarbeitenden an integrativen Arbeitsplätzen: die Dienstellenleiterin oder der Dienststellenleiter des Personalamtes und die Leiterin oder
 der Leiter des Aufgabenbereichs integrative Arbeitsplätze;
 e.
 für Personen mit Lehrverträgen: die Leiterin oder der Leiter und eine Mitarbeiterin oder ein Mitarbeiter des Aufgabenbereichs Berufsbildung im
@@ -251,11 +252,12 @@ Generalsekretariat;
 f.
 für die Personen mit Praktikumsverträgen gilt Regelung gemäss Buchstaben b und c.
 2
-Zur zweiten Führungsstufe gehören diejenigen Mitarbeitenden, die direkt einer Person unterstellt sind, deren Anstellungsbehörde der Regierungsrat ist. *
+Zur 2. Führungsstufe gehören diejenigen Mitarbeitenden, die direkt einer Person unterstellt sind, deren Anstellungsbehörde der Regierungsrat ist. *
 3
 Anstellungsverträge werden in der Regel zuerst durch die Mitarbeiterin oder
 den Mitarbeiter unterzeichnet.
-1) GS 33.1471, SGS 150.11
+
+1) SGS 150.11, GS 33.1471
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -271,30 +273,37 @@ Generalsekretariat
 1
 Das Generalsekretariat ist in folgende Einheiten gegliedert:
 a.
-Stabsaufgaben
+Stabsaufgaben,
 b.
-Zentrale Informatikdienste
+Zentrale Informatikdienste,
 c.
-Informatikplanung und -koordination (IPK)
+Informatikplanung und -koordination (IPK),
 d.
-HR-Beratung
+HR-Beratung,
 e.
-Stabsstelle Gemeinden
+Stabsstelle Gemeinden.
 § 7a *
 Fachstelle für Gleichstellung von Frau und Mann
 1
-Die Fachstelle für Gleichstellung von Frau und Mann ist dem Generalsekretariat administrativ unterstellt. Die Aufgaben der Fachstelle richten sich nach dem
-Einführungsgesetz vom 27. November 19971) zum Gleichstellungsgesetz (EG
-GlG) sowie nach den dazugehörigen Verordnungen.
+Die Fachstelle für Gleichstellung von Frau und Mann ist dem Generalsekretariat administrativ unterstellt. *
+2
+Die Aufgaben der Fachstelle richten sich nach dem Einführungsgesetz vom
+27. November 19971) zum Gleichstellungsgesetz (EG GlG) sowie nach den dazugehörigen Verordnungen. *
+3
+Die Fachstelle tritt unter dem Namen «Gleichstellung für Frauen und Männer
+Kanton Basel-Landschaft», abgekürzt «Gleichstellung BL» oder «GfFM BL»,
+auf. *
 § 8*
 Finanzverwaltung
 1
 Die Finanzverwaltung ist wie folgt gegliedert:
 a.
-Zentrales Finanz- und Rechnungswesen
+Zentrales Finanz- und Rechnungswesen,
 b.
-Finanzplanung und Controlling
-c. * Finanz- und Volkswirtschaft
+Finanzplanung und Controlling,
+*
+c.
+Finanz- und Volkswirtschaft.
 2
 Die Finanzverwaltung übt die Funktionen der Koordinationsstelle Beteiligungen aus. *
 § 9
@@ -304,24 +313,18 @@ Die Steuerverwaltung ist wie folgt gegliedert: *
 a.
 Natürliche Personen 1:
 1.
-Selbständigerwerbende I
+Selbständigerwerbende I,
 2.
-Selbständigerwerbende II
+Selbständigerwerbende II,
 3.
-Unselbständigerwerbende
-4. * Unselbständigerwerbende/Selbständigerwerbende
-b. * Natürliche Personen 2 (inkl. Verrechnungssteuer)
+Unselbständigerwerbende,
+4. * Unselbständigerwerbende/Selbständigerwerbende;
+b. * Natürliche Personen 2 (inkl. Verrechnungssteuer);
 c.
-Gemeinden und Einsprachen (inkl. Nach- und Strafsteuern)
+Gemeinden und Einsprachen (inkl. Nach- und Strafsteuern);
 d.
-Juristische Personen
-e.
-Revisorat
-f.
-Logistik:
-1.
-Kanzlei
-1) GS 33.91, SGS 108
+Juristische Personen;
+1) SGS 108, GS 33.0091
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -330,26 +333,32 @@ GS 33.0996
 142.11
 
 6
+e.
+f.
 
-2.
-Adresszentrale
-3.
-Registraturen
-4. * Fachbereich NEST
-g.
-Spezialsteuern
-h. * Steuerbezug
+Revisorat;
+Logistik:
 1.
-Service Center
+Kanzlei,
 2.
-Inkasso
+Adresszentrale,
 3.
-Buchhaltung
+Registraturen,
+4. * Fachbereich NEST;
+g.
+Spezialsteuern;
+h. * Steuerbezug:
+1.
+Service Center,
+2.
+Inkasso,
+3.
+Buchhaltung,
 4.
-Verlustscheinbewirtschaftung
-5. * Erlasswesen
+Verlustscheinbewirtschaftung,
+5. * Erlasswesen;
 i.
-Quellensteuer
+Quellensteuer.
 2
 Der Geschäftsleitung sind ein Stab der Geschäftsleitung und der Rechtsdienst
 als Stabsstellen unterstellt. *
@@ -360,19 +369,19 @@ Personalamt
 1
 Das Personalamt ist wie folgt gegliedert:
 a.
-Dienstleistungszentrum
+Dienstleistungszentrum,
 b.
-Personalcontrolling
+Personalcontrolling,
 c.
-Personalentwicklung
+Personalentwicklung,
 d.
-Personalhonorierung
+Personalhonorierung,
 e.
-Personalmanagement
+Personalmanagement,
 f.
-Personalrecht
+Personalrecht,
 g.
-Personalsysteme
+Personalsysteme.
 § 11 *
 
 …
@@ -390,15 +399,7 @@ Projekt-Management,
 3.
 Informatik,
 4.
-Informations-Management,
-b.
-Gemeindefinanzen:
-1.
-Passation von Voranschlägen und Rechnungen,
-2.
-Berechnung und Durchführung des Finanzausgleichs,
-3.
-Vollzug des Ausgleichsfonds.
+Informations-Management;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0996
@@ -406,9 +407,18 @@ GS 33.0996
 142.11
 
 7
+b.
+
 c.
 
-Registerwesen: Fachstelle kantonales Personenregister
+Gemeindefinanzen:
+1.
+Passation von Voranschlägen und Rechnungen,
+2.
+Berechnung und Durchführung des Finanzausgleichs,
+3.
+Vollzug des Ausgleichsfonds;
+Registerwesen: Fachstelle kantonales Personenregister.
 
 § 13 *
 Kantonales Sozialamt
@@ -438,7 +448,7 @@ Inkrafttreten
 1
 Dieses Dienstordnung tritt am 1. Januar 2000 in Kraft.
 
-1) GS 30.6, SGS 175.15
+1) SGS 175.15, GS 30.6
 2) GS 33.1001
 3) GS 28.718, SGS 142.11
 
@@ -958,6 +968,46 @@ totalrevidiert
 
 GS 38.295
 
+16.12.2014
+
+01.01.2015
+
+§ 2 Abs. 2, lit. a.
+
+geändert
+
+GS 2014.125
+
+16.12.2014
+
+01.01.2015
+
+§ 7a Abs. 1
+
+geändert
+
+GS 2014.125
+
+16.12.2014
+
+01.01.2015
+
+§ 7a Abs. 2
+
+eingefügt
+
+GS 2014.125
+
+16.12.2014
+
+01.01.2015
+
+§ 7a Abs. 3
+
+eingefügt
+
+GS 2014.125
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0996
@@ -1177,6 +1227,16 @@ geändert
 
 GS 35.920
 
+§ 2 Abs. 2, lit. a.
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.125
+
 § 2 Abs. 2, lit. b.
 
 23.09.2008
@@ -1287,6 +1347,36 @@ eingefügt
 
 GS 37.969
 
+§ 7a Abs. 1
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.125
+
+§ 7a Abs. 2
+
+16.12.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.125
+
+§ 7a Abs. 3
+
+16.12.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.125
+
 §8
 
 23.09.2008
@@ -1316,6 +1406,23 @@ GS 37.969
 eingefügt
 
 GS 36.1140
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0996
+
+142.11
+
+11
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 9 Abs. 1
 
@@ -1356,23 +1463,6 @@ GS 37.969
 geändert
 
 GS 38.295
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0996
-
-142.11
-
-11
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 9 Abs. 1, lit. h.
 
