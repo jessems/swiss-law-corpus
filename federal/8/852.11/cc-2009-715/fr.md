@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/715"
 title: "Ordonnance du 4 novembre 2009 sur l'aide sociale et les prêts alloués aux ressortissants suisses à l'étranger (OAPE)"
 short: "OAPE"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/715/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-715-20100101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/715/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-715-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur l’aide sociale et les prêts alloués aux ressortissants
 suisses à l’étranger
 (OAPE)
-du 4 novembre 2009 (Etat le 1er janvier 2010)
+du 4 novembre 2009 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 25 de la loi fédérale du 21 mars 1973 sur l’aide sociale et les prêts alloués
@@ -45,10 +45,10 @@ Art. 2
 
 Doubles-nationaux
 
-1 Lorsqu’un double-national présente une demande de prestations d’aide sociale,
+1 Lorsqu’un double-national présente une demande de prestations d’aide sociale, la
 
-l’Office fédéral de la justice (OFJ) statue d’abord sur la nationalité prépondérante.
-Pour ce faire, il prend en compte:
+Direction consulaire (DC) statue d’abord sur la nationalité prépondérante. Pour ce
+faire, elle prend en compte:2
 a.
 
 les circonstances qui ont entraîné l’acquisition de la nationalité étrangère par
@@ -66,28 +66,32 @@ d.
 
 les rapports qu’il entretient avec la Suisse.
 
-2 Lorsqu’il y a urgence au sens de l’art. 25, la nationalité suisse est considérée com-
+2 Lorsqu’il y a urgence au sens de l’art. 25, la nationalité suisse est considérée
 
-me prépondérante.
+comme prépondérante.
 
 RO 2009 5861
 1
 RS 852.1
+2
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
 
 1
 
 852.11
 
-Assistance
+Suisses de l’étranger
 
 Section 2
 
 Mesures préventives
 
 Art. 3
-1 Sont notamment réputées mesures préventives au sens de l’art. 4 LAPE les mesu-
+1 Sont notamment réputées mesures préventives au sens de l’art. 4 LAPE les me-
 
-res suivantes:
+sures suivantes:
 a.
 
 la sensibilisation à des dangers particuliers, notamment sanitaires;
@@ -116,9 +120,9 @@ g.
 
 l’aide au placement et à l’intégration de personnes physiquement ou mentalement handicapées.
 
-2 L’OFJ prend les mesures préventives de manière générale ou dans un cas concret,
+2 La DC prend les mesures préventives de manière générale ou dans un cas concret,
 
-après avoir consulté la représentation diplomatique ou consulaire suisse (représentation suisse) compétente.
+après avoir consulté la représentation diplomatique ou consulaire suisse (représentation suisse) compétente.3
 
 Section 3
 
@@ -138,9 +142,11 @@ Art. 5
 
 Droit à une prestation périodique
 
-1 Le requérant a droit à une prestation périodique s’il remplit les conditions suivan-
+1 Le requérant a droit à une prestation périodique s’il remplit les conditions sui-
 
-tes:
+vantes:
+
+3
 
 2
 
@@ -158,14 +164,20 @@ c.
 la poursuite de son séjour dans l’Etat étranger est justifiée au regard de
 l’ensemble des circonstances; tel est notamment le cas lorsque:
 1. il se trouve depuis plusieurs années dans cet Etat,
-2. il pourra très vraisemblablement subsister par ses propres moyens dans
-cet Etat dans un proche avenir,
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
 
 Aide sociale et prêts alloués aux ressortissants suisses à l’étranger. O
 
-3.
-
 852.11
+
+2.
+
+il pourra très vraisemblablement subsister par ses propres moyens dans
+cet Etat dans un proche avenir,
+
+3.
 
 il prouve qu’il ne peut être raisonnablement exigé de lui qu’il retourne
 en Suisse, parce qu’il a noué sur place des liens étroits, notamment de
@@ -198,17 +210,19 @@ Revenus déterminants
 
 Sont déterminants tous les revenus que le requérant reçoit ou pourrait recevoir à
 temps.
-Art. 8
+Art. 84
 
 Calcul de l’argent du ménage et du montant de la fortune librement
 disponible
 
 1 En se fondant sur les montants usuels en Suisse et sur les propositions de la repré-
 
-sentation suisse, l’OFJ fixe périodiquement le montant de l’argent du ménage pour
+sentation suisse, la DC fixe périodiquement le montant de l’argent du ménage pour
 chaque pays et, si nécessaire, pour chaque région.
-2 Il échelonne le montant de l’argent du ménage en fonction de la taille de celui-ci.
-3 Le montant de la fortune librement disponible est un multiple, fixé par l’OFJ, de
+2 Elle échelonne le montant de l’argent du ménage en fonction de la taille de celui-
+
+ci.
+3 Le montant de la fortune librement disponible est un multiple, fixé par la DC, de
 
 l’argent du ménage déterminant.
 Art. 9
@@ -217,18 +231,28 @@ Calcul de la prestation périodique
 
 1 La prestation périodique correspond à la part des dépenses reconnues qui excède
 
-les revenus déterminants. L’OFJ calcule cette part en établissant un budget.
-2 Si le requérant se trouve dans une institution médico-sociale telle qu’un home ou
+les revenus déterminants. La DC calcule cette part en établissant un budget.5
+4
 
-un hôpital, la prestation périodique couvre les frais journaliers, y compris les dépenses accessoires, fixés légalement ou contractuellement, pour le séjour dans une
-institution publique, auxquels s’ajoute une somme à titre d’argent de poche.
+5
+
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
 
 3
 
 852.11
 
-Assistance
+Suisses de l’étranger
 
+2 Si le requérant se trouve dans une institution médico-sociale telle qu’un home ou
+
+un hôpital, la prestation périodique couvre les frais journaliers, y compris les dépenses accessoires, fixés légalement ou contractuellement, pour le séjour dans une
+institution publique, auxquels s’ajoute une somme à titre d’argent de poche.
 Art. 10
 
 Droit à une prestation unique
@@ -290,29 +314,25 @@ la représentation suisse compétente.
 minants, établi dans la devise locale.
 4 Toute demande de prestation unique doit être accompagnée d’un devis.
 
+4
+
+Aide sociale et prêts alloués aux ressortissants suisses à l’étranger. O
+
 Art. 14
+
+852.11
 
 Procédure d’office
 
 Lorsque la représentation suisse apprend qu’un Suisse de l’étranger se trouve dans le
 besoin, elle peut ouvrir une procédure d’office.
-
-4
-
-Aide sociale et prêts alloués aux ressortissants suisses à l’étranger. O
-
 Art. 15
-
-852.11
 
 Obligations du requérant
 
 1 Le requérant doit:
 
-a.
-
-remplir et signer les documents préparés par l’OFJ;
-
+a.6 remplir et signer les documents préparés par la DC;
 b.
 
 donner des renseignements véridiques et complets sur sa situation et celle
@@ -341,26 +361,53 @@ Collaboration de la représentation suisse
 1 La représentation suisse informe le requérant de ses droits et de ses devoirs.
 2 Elle conseille et assiste le requérant autant que cela est possible et nécessaire.
 3 Elle complète ou rectifie le dossier de demande après avoir entendu le requérant et
-adresse à l’OFJ une proposition concernant le type d’aide à accorder et son montant.
+adresse à la DC une proposition concernant le type d’aide à accorder et son montant.7
 4 Si elle a déjà versé au requérant une aide sociale d’urgence, elle en expose les
 
-raisons dans la proposition qu’elle adresse à l’OFJ.
+raisons dans la proposition qu’elle adresse à la DC.8
 Art. 17
 
 Décision
 
-1 L’OFJ statue sur la base des documents qui lui ont été soumis par la représentation
+1 La DC statue sur la base des documents qui lui ont été soumis par la représentation
 
-suisse; si nécessaire, il procède à d’autres investigations.
+suisse; si nécessaire, elle procède à d’autres investigations.9
+6
+
+7
+
+8
+
+9
+
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+
+5
+
+852.11
+
+Suisses de l’étranger
+
 2 Une prestation unique est allouée au moyen d’une garantie de prise en charge.
-3 En cas d’urgence ou de rigueur, l’OFJ peut allouer une prestation unique au requé-
+3 En cas d’urgence ou de rigueur, la DC peut allouer une prestation unique au requé-
 
-rant sans que lui ait été présenté un devis.
+rant sans que lui ait été présenté un devis.10
 4 La représentation suisse notifie au requérant la décision qui a été prise.
-5 Si l’OFJ rejette la demande parce que la poursuite du séjour dans l’Etat étranger
+5 Si la DC rejette la demande parce que la poursuite du séjour dans l’Etat étranger
 
 n’est pas justifiée (art. 5, al. 1, let. c), le requérant doit être informé de la possibilité
-de demander une aide au retour.
+de demander une aide au retour.11
 Art. 18
 
 Conditions et charges
@@ -371,13 +418,7 @@ tie de conditions et de charges.
 2 Si le requérant dispose de biens immobiliers ou autres avoirs qu’il est momen-
 
 tanément impossible ou inopportun de réaliser, il peut être exigé de lui une sûreté.
-
-5
-
-852.11
 Art. 19
-
-Assistance
 
 Versement de l’aide
 
@@ -401,11 +442,30 @@ périodique
 
 1 Si le requérant ne peut obtenir à temps une aide suffisante de la part d’un tiers ou
 
-de l’Etat de résidence, il est possible de lui accorder une avance à valoir sur la prestation périodique, moyennant engagement de remboursement ou cession de créances.
+de l’Etat de résidence, il est possible de lui accorder une avance à valoir sur la prestation périodique, moyennant engagement de remboursement ou cession de
+créances.
 2 Le versement de la prestation périodique intervient au plus tôt à compter du dépôt
 
 de la demande.
+
+10
+
+11
+
+6
+
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+
+Aide sociale et prêts alloués aux ressortissants suisses à l’étranger. O
+
 Art. 21
+
+852.11
 
 Réduction ou suppression des prestations, rejet de
 la demande d’aide
@@ -426,25 +486,18 @@ Remboursement
 
 Lorsque le requérant se trouve à l’étranger, le montant à rembourser est calculé au
 taux de change officiel du jour.
-Art. 23
+Art. 2312
 
 Décomptes
 
-La représentation suisse procède au décompte des prestations avec l’OFJ.
-
-6
-
-Aide sociale et prêts alloués aux ressortissants suisses à l’étranger. O
-
+La représentation suisse procède au décompte des prestations avec la DC.
 Art. 24
-
-852.11
 
 Collaboration des sociétés d’entraide
 
-1 Si la représentation suisse fait appel à une société suisse d’entraide, elle informe
+1 Si la représentation suisse fait appel à une société suisse d’entraide, elle informe la
 
-l’OFJ des arrangements conclus.
+DC des arrangements conclus.13
 2 Les organes de la société suisse d’entraide ont l’obligation de garder le secret
 
 lorsqu’ils assument des tâches relevant de l’aide sociale. Cette obligation ne
@@ -463,16 +516,33 @@ tation suisse la lui alloue.
 elle lui est allouée par le canton où il séjourne (canton de séjour), et conformément
 au droit cantonal.
 
+12
+
+13
+
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+
+7
+
+852.11
+
+Suisses de l’étranger
+
 Section 7
 
 Collaboration avec les cantons
 
-Art. 26
+Art. 2614
 
 Information
 
-Lorsque l’OFJ accorde à un Suisse de l’étranger une aide au retour aux frais de la
-Confédération, il en informe les autorités cantonales compétentes.
+Lorsque la DC accorde à un Suisse de l’étranger une aide au retour aux frais de la
+Confédération, elle en informe les autorités cantonales compétentes.
 Art. 27
 
 Remboursement par la Confédération
@@ -498,12 +568,7 @@ Demande
 représentation suisse compétente.
 2 Si le requérant dispose de garants, il doit les indiquer.
 
-7
-
-852.11
 Art. 29
-
-Assistance
 
 Rejet de la demande
 
@@ -531,6 +596,18 @@ atteindre l’objet de sa demande.
 2 L’aide transitoire est limitée à la somme minimale dont le requérant a besoin pour
 
 subsister jusqu’au prochain retour possible.
+14
+
+8
+
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+
+Aide sociale et prêts alloués aux ressortissants suisses à l’étranger. O
+
+852.11
+
 3 Les frais d’hospitalisation et de consultation médicale comprennent le coût des
 
 médicaments nécessaires.
@@ -549,8 +626,8 @@ b.
 
 2200 francs pour les frais d’hospitalisation et les frais médicaux.
 
-2 Si l’avance excède les montants cités à l’al. 1, la décision incombe à l’OFJ.
-3 L’OFJ statue en tout état de cause si le requérant:
+2 Si l’avance excède les montants cités à l’al. 1, la décision incombe à la DC.15
+3 La DC statue en tout état de cause si le requérant:16
 
 a.
 
@@ -574,26 +651,43 @@ Art. 33
 
 Remboursement
 
-1 L’OFJ est responsable du recouvrement des avances. Il peut autoriser le rembour-
+1 La DC est responsable du recouvrement des avances. Elle peut autoriser le rem-
 
-sement en tranches mensuelles.
-2 S’il
+boursement en tranches mensuelles.17
+2 Si elle ne parvient pas à récupérer les avances, elle charge le Service central
 
-ne parvient pas à récupérer les avances, il charge le Service central
-d’encaissement de la Confédération de les recouvrer.
+d’encaissement de la Confédération de les recouvrer.18
 
-8
+15
 
-Aide sociale et prêts alloués aux ressortissants suisses à l’étranger. O
+16
 
-Chapitre 3
+17
+
+18
+
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+
+9
 
 852.11
 
-Qualité pour agir de l’OFJ
+Suisses de l’étranger
 
+Chapitre 319 Qualité pour agir de la DC
 Art. 34
-L’OFJ a qualité pour agir au sens des art. 289, al. 2, et 329, al. 3, du code civil2.
+La DC a qualité pour agir au sens des art. 289, al. 2, et 329, al. 3, du code civil20.
 
 Chapitre 4
 
@@ -603,30 +697,29 @@ Art. 35
 
 Abrogation du droit en vigueur
 
-1 L’ordonnance du 26 novembre 1973 sur l’assistance des Suisses de l’étranger3 est
+1 L’ordonnance du 26 novembre 1973 sur l’assistance des Suisses de l’étranger21 est
 
 abrogée.
 2 L’ordonnance du 3 juillet 2002 sur l’aide financière aux ressortissants suisses
 
-séjournant temporairement à l’étranger4 est abrogée.
+séjournant temporairement à l’étranger22 est abrogée.
 Art. 36
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
-2
-3
-4
+19
 
-RS 210
-[RO 1973 1983, 2007 4477 ch. IV 57]
-[RO 2002 2537, 2006 4705 ch. II 16, 2007 3631, 2008 4943 ch. I 9]
-
-9
-
-852.11
+20
+21
+22
 
 10
 
-Assistance
+Nouvelle teneur selon le ch. I 6 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+RS 210
+[RO 1973 1983, 2007 4477 ch. IV 57]
+[RO 2002 2537, 2006 4705 ch. II 16, 2007 3631, 2008 4943 ch. I 9]
