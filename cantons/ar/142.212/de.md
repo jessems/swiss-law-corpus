@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.212"
 title: "Personalverordnung"
 lang: "de"
-version: "2014-12-12"
-source: "https://www.lexfind.ch/tolv/9032/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/9035/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2487"
 format: "pdf"
 ---
@@ -13,12 +13,10 @@ format: "pdf"
 
 Personalverordnung
 (PGV)
-vom 20. November 2007 (Stand 12. Dezember 2014)
+vom 20. November 2007 (Stand 1. Januar 2015)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
-1)
-
-gestützt auf Art. 73 des Personalgesetzes vom 24. Oktober 2005 ,
+gestützt auf Art. 73 des Personalgesetzes vom 24. Oktober 20051),
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -32,7 +30,6 @@ Regelungs- und Anwendungsbereich
 
 Diese Verordnung regelt das Nähere zum PG, soweit nicht der Kantonsrat
 zuständig ist.
-
 2
 
 Sie gilt für alle Angestellten des Kantons, die dem PG unterstellt sind.
@@ -40,9 +37,7 @@ Sie gilt für alle Angestellten des Kantons, die dem PG unterstellt sind.
 Art. 2
 1
 
-2)
-
-Nach den Vorschriften des Obligationenrechts werden angestellt:
+Nach den Vorschriften des Obligationenrechts2) werden angestellt:
 
 a)
 b)
@@ -102,8 +97,7 @@ Eichmeisterin und Eichmeister.
 
 3
 
-Für Angestellte, die nach den Vorschriften des OR beschäftigt werden,
-gelten sämtliche Vorschriften des PG und der Ausführungsvorschriften bezüglich Organisation und Zuständigkeit sowie diejenigen gesetzlichen Bestimmungen, deren Anwendung die Ausübung hoheitlicher Funktionen erfordert.
+Für Angestellte, die nach den Vorschriften des OR beschäftigt werden, gelten sämtliche Vorschriften des PG und der Ausführungsvorschriften bezüglich Organisation und Zuständigkeit sowie diejenigen gesetzlichen Bestimmungen, deren Anwendung die Ausübung hoheitlicher Funktionen erfordert.
 Art. 3
 
 Gesamtarbeitsvertrag (Art. 5 PG)
@@ -128,14 +122,12 @@ c)
 
 d)
 e)
-
 2
 
 (2.)
 
 Orientierung an der Aufgabenerfüllung des Kantons, den Bedürfnissen
-der Angestellten und der Bevölkerung, an den Möglichkeiten des Finanzhaushaltes sowie am sozialpartnerschaftlichen Verhältnis zwischen
-Kanton und Angestellten;
+der Angestellten und der Bevölkerung, an den Möglichkeiten des Finanzhaushaltes sowie am sozialpartnerschaftlichen Verhältnis zwischen Kanton und Angestellten;
 Gewinnung und Erhaltung von geeigneten und motivierten Angestellten, die verantwortungsbewusst und leistungsorientiert handeln;
 Entwicklung und Nutzung des Potenzials der Angestellten, indem sie
 entsprechend ihrer Eignung und Fähigkeiten eingesetzt und gefördert
@@ -166,14 +158,12 @@ a) Zusammensetzung
 
 1
 
-Die Vertretungen von Regierungsrat und Angestellten sind mit maximal je
-5 Personen in der Sozialpartnerkonferenz vertreten.
-
+Die Vertretungen von Regierungsrat und Angestellten sind mit maximal je 5
+Personen in der Sozialpartnerkonferenz vertreten.
 2
 
 Der Regierungsrat lässt sich in jedem Fall durch mindestens 2 Mitglieder
 aus seiner Mitte und der Leiterin oder dem Leiter des Personalamtes vertreten.
-
 3
 
 Die Personalverbände bestimmen die Vertretung der Angestellten. Sofern
@@ -244,9 +234,7 @@ d)
 e)
 
 die Durchführung der Mitarbeitendengespräche/Vorgesetztenbeurteilung;
-die Durchführung des Beurteilungsgesprächs nach
-1)
-Art. 7 der Besoldungsverordnung ;
+die Durchführung des Beurteilungsgesprächs nach Art. 7 der Besoldungsverordnung1);
 die Überwachung der Arbeitszeiterfassung;
 die Ferien- und Absenzenkontrolle und
 die Überstundenkontrolle.
@@ -313,16 +301,14 @@ Stellenbeschrieb
 
 1
 
-Der Arbeitgeber erlässt für jede Stelle einen Stellenbeschrieb, der über
-Aufgaben, Verantwortung und Kompetenzen Auskunft gibt. Im Weiteren
-enthält der Stellenbeschrieb Angaben über die Anstellungsart (öffentlich
-oder privatrechtlich), das Arbeitspensum (Vollzeit, Teilzeit oder stundenweiser Einsatz) und einen Hinweis auf die Funktionsbewertung.
+Der Arbeitgeber erlässt für jede Stelle einen Stellenbeschrieb, der über Aufgaben, Verantwortung und Kompetenzen Auskunft gibt. Im Weiteren enthält
+der Stellenbeschrieb Angaben über die Anstellungsart (öffentlich oder privatrechtlich), das Arbeitspensum (Vollzeit, Teilzeit oder stundenweiser Einsatz)
+und einen Hinweis auf die Funktionsbewertung.
 2
 
 Der Stellenbeschrieb wird regelmässig und bei jedem Stellenwechsel oder
 bei wesentlichen organisatorischen Veränderungen überprüft und allenfalls
 angepasst und ist vom Arbeitgeber und der oder dem Angestellten zu unterzeichnen.
-
 3
 
 Das Personalamt erlässt Weisungen über die Gestaltung und den Inhalt
@@ -369,7 +355,6 @@ Das Personalamt kann auf eine Teilnahme verzichten.
 
 Das zuständige Departement kann, in Absprache mit dem Personalamt
 und im Rahmen der finanziellen Vorgaben, als weitere Entscheidungsgrundlage Gutachten einholen oder Assessments durchführen.
-
 Art. 15
 1
 
@@ -426,9 +411,8 @@ c)
 unbefristete mit einem fixen Beschäftigungsgrad;
 unbefristete mit einem variablen Beschäftigungsgrad innerhalb einer
 Bandbreite. Der Arbeitgeber legt jeweils für ein Schuljahr den Beschäftigungsgrad innerhalb der vertraglich vereinbarten Bandbreite fest. Er
-teilt den Entscheid sowie den angepassten Lohn spätestens einen
-Monat vor Schuljahresbeginn der oder dem Lehrenden schriftlich mit.
-Die Bandbreite beträgt unabhängig vom Beschäftigungsgrad maximal:
+teilt den Entscheid sowie den angepassten Lohn spätestens einen Monat vor Schuljahresbeginn der oder dem Lehrenden schriftlich mit. Die
+Bandbreite beträgt unabhängig vom Beschäftigungsgrad maximal:
 1.
 Vier Lektionen für Lehrende, die nach Anhang 3 bei einem vollen
 Pensum 23 oder 25 Wochenlektionen unterrichten;
@@ -465,17 +449,13 @@ a) Ferien
 
 1
 
-Der Ferienbezug wird so früh als möglich, in der Regel 3 Monate im Voraus, festgelegt. In Ausnahmefällen, namentlich bei Beendigung des Arbeitsverhältnisses, ist eine kurzfristige Anordnung zulässig, sofern dies den
-Ferienzweck nicht vereitelt.
-
+Der Ferienbezug wird so früh als möglich, in der Regel 3 Monate im Voraus, festgelegt. In Ausnahmefällen, namentlich bei Beendigung des Arbeitsverhältnisses, ist eine kurzfristige Anordnung zulässig, sofern dies den Ferienzweck nicht vereitelt.
 2
 
-In Ausnahmefällen kann der Arbeitgeber einen zeitlich befristeten Ferienstopp anordnen, sofern die betrieblichen Verhältnisse eine solche Massnahme erfordern. Der Arbeitgeber veranlasst die Entschädigung der bei den
-Angestellten durch den Ferienstopp nutzlos gewordenen Aufwendungen.
+In Ausnahmefällen kann der Arbeitgeber einen zeitlich befristeten Ferienstopp anordnen, sofern die betrieblichen Verhältnisse eine solche Massnahme erfordern. Der Arbeitgeber veranlasst die Entschädigung der bei den Angestellten durch den Ferienstopp nutzlos gewordenen Aufwendungen.
 3
 
-Ferienansprüche, welche im Folgejahr nicht bezogen wurden, verfallen
-entschädigungslos. Über Ausnahmen entscheidet der Regierungsrat.
+Ferienansprüche, welche im Folgejahr nicht bezogen wurden, verfallen entschädigungslos. Über Ausnahmen entscheidet der Regierungsrat.
 4
 
 Die Kürzung der Ferien bei Arbeitsverhinderung infolge Krankheit, Unfall,
@@ -488,7 +468,6 @@ b) Feiertage und Freitage (Art. 52 PG)
 
 Feiertage, welche während der Ferien der oder des Angestellten auf einen
 Samstag oder Sonntag fallen, können nicht nachbezogen werden.
-
 2
 
 Für Lehrende an kantonalen Schulen ist der Nachbezug von Feiertagen
@@ -531,14 +510,14 @@ f)
 naher Verwandter ausserhalb des eigenen Haushaltes: 1 bis 3
 Tage
 5.
-anderer Verwandter oder naher Bekannter: Teilnahme an der
-Bestattung
+anderer Verwandter oder naher Bekannter: Teilnahme an der Bestattung
 Umzug des eigenen Haushaltes, ausser während der Kündigungsfrist
 des Arbeitsverhältnisses: 1 Tag
 
 4
 
-Der Regierungsrat legt jährlich im Zusammenhang mit der Feiertagsregelung (Brückenbildung) einen und in besonderen Fällen zwei arbeitsfreie Tage oder entsprechende Halbtage fest. *
+Der Regierungsrat legt jährlich im Zusammenhang mit der Feiertagsregelung (Brückenbildung) einen und in besonderen Fällen zwei arbeitsfreie Tage
+oder entsprechende Halbtage fest. *
 Art. 19
 
 c) Mutterschaftsurlaub (Art. 42 PG)
@@ -547,7 +526,6 @@ c) Mutterschaftsurlaub (Art. 42 PG)
 
 Der Mutterschaftsurlaub ist zusammenhängend zu beziehen, davon mindestens zwölf Wochen nach der Geburt. Er ist mindestens drei Monate vor
 dem voraussichtlichen Geburtstermin der vorgesetzten Stelle mitzuteilen.
-
 2
 
 Nach Ablauf des Mutterschaftsurlaubs hat die Mutter Anspruch auf unbezahlten Urlaub von maximal drei Monaten. Dieser ist 3 Monate im Voraus
@@ -569,13 +547,11 @@ Mitarbeitendengespräch / Vorgesetzenbeurteilung (Art. 55 PG)
 
 Im Mitarbeitendengespräch wird auf der Grundlage des Stellenbeschriebs
 die Zielerreichung, die Qualität der Arbeit, das Verhalten und die Leistung
-beurteilt. Das Mitarbeitendengespräch dient der Förderung und der Motivation
-der Angestellten und gibt ihnen Gelegenheit, ihre Anliegen vorzubringen. Im
-Mitarbeitendengespräch werden die Ziele und allfällige Entwicklungsmassnahmen vereinbart.
+beurteilt. Das Mitarbeitendengespräch dient der Förderung und der Motivation der Angestellten und gibt ihnen Gelegenheit, ihre Anliegen vorzubringen.
+Im Mitarbeitendengespräch werden die Ziele und allfällige Entwicklungsmassnahmen vereinbart.
 2
 
 Aufbau und Methodik von Mitarbeitendengesprächen sowie der Vorgesetztenbeurteilungen erfolgen nach den Weisungen des Regierungsrates.
-
 3
 
 Vor Ablauf der Probezeit ist mit der oder dem Angestellten ein Mitarbeitendengespräch zu führen.
@@ -591,9 +567,9 @@ a) Im Allgemeinen
 
 1
 
-Die individuelle Ausbildung ist notwendig für die Ausübung einer bestimmten Funktion. Sie wird gemeinsam mit der oder dem Angestellten, dem Arbeitgeber und in Absprache mit dem Personalamt vereinbart und schriftlich
-festgehalten. Die Vereinbarung beinhaltet die Kostenübernahme durch den
-Kanton sowie die Rückzahlungspflicht der oder des Angestellten.
+Die individuelle Ausbildung ist notwendig für die Ausübung einer bestimmten Funktion. Sie wird gemeinsam mit der oder dem Angestellten, dem
+Arbeitgeber und in Absprache mit dem Personalamt vereinbart und schriftlich festgehalten. Die Vereinbarung beinhaltet die Kostenübernahme durch
+den Kanton sowie die Rückzahlungspflicht der oder des Angestellten.
 2
 
 Fortbildung ist obligatorisch und der Kanton trägt die Kosten. Es besteht
@@ -604,13 +580,11 @@ Die individuelle Weiterbildung wird auf Antrag der oder des Angestellten
 oder des Arbeitgebers in Absprache mit dem Personalamt gemeinsam vereinbart und schriftlich festgehalten. Die Vereinbarung beinhaltet eine allfällige Kostenbeteilung durch den Kanton sowie die Rückerstattungspflicht der
 oder des Angestellten. Die Kostenbeteiligung des Kantons ist abhängig vom
 Nutzen für den Arbeitgeber und beträgt in der Regel maximal 2/3 der gesamten Kosten.
-
 4
 
 Die gesamten Kosten der Aus- oder Weiterbildung setzen sich zusammen
 aus der ausfallenden Arbeitszeit, den Kurskosten, den Prüfungsgebühren
 und den Spesen, die im Rahmen der Aus- oder Weiterbildung anfallen.
-
 5
 
 Hat der Arbeitgeber mindestens einen Drittel der Kosten der Aus- oder
@@ -663,12 +637,11 @@ die Stellvertretung sichergestellt ist und der Schule durch die Wahl des Zeitpun
 Das Programm der «Intensiv-Weiterbildung» steht im Zusammenhang mit
 dem Berufsauftrag. Die Schulleitung genehmigt die «IntensivWeiterbildung». Das Departement Bildung erlässt in Zusammenarbeit mit
 den Schulleitungen Richtlinien zur Programmgestaltung.
-
 5
 
-Der Lohn sowie die Kosten der Stellvertretung gehen zulasten des Kantons. Die Lehrenden haben einen Teil der Spesen (Reisen, Verpflegung,
+Der Lohn sowie die Kosten der Stellvertretung gehen zulasten des
+Kantons. Die Lehrenden haben einen Teil der Spesen (Reisen, Verpflegung,
 Unterkunft) selbst zu tragen.
-
 6
 
 Die Rückerstattungspflicht des bezogenen Lohnes richtet sich nach
@@ -697,11 +670,9 @@ Ausserrhodische Gesetzessammlung
 
 3
 
-1)
-
-Der Lohn gemäss Art. 17 der Besoldungsverordnung sowie die Kosten der
-Stellvertretung gehen zulasten des Kantons. Die Kosten der «IntensivWeiterbildung» tragen die Chef-, Co-Chef- und Leitenden Ärztinnen und
-Ärzte selbst.
+Der Lohn gemäss Art. 17 der Besoldungsverordnung1)sowie die Kosten der
+Stellvertretung gehen zulasten des Kantons. Die Kosten der «Intensiv-Weiterbildung» tragen die Chef-, Co-Chef- und Leitenden Ärztinnen und Ärzte
+selbst.
 4
 
 Die Rückerstattungspflicht des bezogenen Lohnes richtet sich nach
@@ -715,8 +686,7 @@ Arbeitszeugnis und Arbeitsbestätigung (Art. 57 PG)
 Bei Beendigung des Arbeitsverhältnisses oder Wechsel der oder des Vorgesetzten erstellt der Arbeitgeber nach Rücksprache mit der oder dem Angestellten ein Arbeitszeugnis oder eine Arbeitsbestätigung.
 2
 
-Das Arbeitszeugnis oder die Arbeitsbestätigung ist vom Arbeitgeber zu
-unterzeichnen. Das Personalamt stellt die formellen Kriterien und die inhaltlichen Eckwerte zur Verfügung.
+Das Arbeitszeugnis oder die Arbeitsbestätigung ist vom Arbeitgeber zu unterzeichnen. Das Personalamt stellt die formellen Kriterien und die inhaltlichen Eckwerte zur Verfügung.
 Art. 26
 
 Freiwillige Leistungen
@@ -778,15 +748,15 @@ c) Erfassung der Arbeitszeit
 
 1
 
-Die Angestellten erfassen ihre Arbeitszeit. Die vorgesetzte Stelle überwacht die Arbeitszeiterfassung (Art. 8).
+Die Angestellten erfassen ihre Arbeitszeit. Die vorgesetzte Stelle überwacht
+die Arbeitszeiterfassung (Art. 8).
 Art. 30
 
 d) Arbeitszeitmodelle
 
 1
 
-Die zulässigen Arbeitszeitmodelle oder die Einzelheiten zur Arbeitszeit
-werden geregelt im:
+Die zulässigen Arbeitszeitmodelle oder die Einzelheiten zur Arbeitszeit werden geregelt im:
 a)
 b)
 c)
@@ -810,20 +780,17 @@ c)
 d)
 
 Angestellte in Gehaltsklassen 11–12
-Angestellte in Gehaltsklassen 13–15
-Angestellte in Gehaltsklassen 16–18
-Angestellte mit Leitungsfunktion nach Art. 9 Abs. 1
-sowie Art. 10 PG
-
 3h/Monat
+Angestellte in Gehaltsklassen 13–15
 6h/Monat
+Angestellte in Gehaltsklassen 16–18
 9h/Monat
+Angestellte mit Leitungsfunktion nach Art. 9 Abs. 1 sowie Art. 10 PG
 15h/Monat
 
 2
 
 Bei Teilzeitangestellten wird die Anzahl Überstunden aufgrund des Beschäftigungsgrades reduziert.
-
 3
 
 Vorbehalten bleibt die Vertrauensarbeitszeit gemäss Art. 22 Arbeitszeitreglement.
@@ -865,22 +832,18 @@ Art. 34
 
 1
 
-Die Angestellten haben die Annahme oder Ausübung aller öffentlichen
-Ämter sowie insbesondere folgende Nebentätigkeiten zu melden:
+Die Angestellten haben die Annahme oder Ausübung aller öffentlichen Ämter sowie insbesondere folgende Nebentätigkeiten zu melden:
 a)
 b)
 c)
 
-die Führungs- oder Vorstandstätigkeit in Parteien, Verbänden und
-Vereinen, ausgenommen Freizeitvereine;
+die Führungs- oder Vorstandstätigkeit in Parteien, Verbänden und Vereinen, ausgenommen Freizeitvereine;
 die Nebentätigkeit in Unternehmungen;
 alle Nebentätigkeiten, mit denen ein Nebenerwerb erzielt wird.
 
 2
 
-Bei Ausübung eines öffentlichen Amtes wird in der Regel ein bezahlter
-Urlaub bis maximal 10 Arbeitstage pro Kalenderjahr gewährt. Für die Festlegung der Dauer des Urlaubes sowie für den entsprechenden Besoldungsanspruch sind die effektive zeitliche Beanspruchung und die Höhe der Entschädigung, die der Amtsperson ausgerichtet wird, zu berücksichtigen. Zusätzliche Urlaubstage für öffentliche Ämter werden nicht besoldet.
-
+Bei Ausübung eines öffentlichen Amtes wird in der Regel ein bezahlter Urlaub bis maximal 10 Arbeitstage pro Kalenderjahr gewährt. Für die Festlegung der Dauer des Urlaubes sowie für den entsprechenden Besoldungsanspruch sind die effektive zeitliche Beanspruchung und die Höhe der Entschädigung, die der Amtsperson ausgerichtet wird, zu berücksichtigen. Zusätzliche Urlaubstage für öffentliche Ämter werden nicht besoldet.
 3
 
 Bei Nebentätigkeiten ist die nicht geleistete Arbeitszeit vollumfänglich zu
@@ -888,7 +851,8 @@ kompensieren.
 4
 
 Übersteigen die Nebeneinnahmen mehr als 10 % des Jahresgehaltes,
-kann der Beschäftigungsgrad bei nachgewiesener Beeinträchtigung der Arbeitsleistung gekürzt werden.
+kann der Beschäftigungsgrad bei nachgewiesener Beeinträchtigung der
+Arbeitsleistung gekürzt werden.
 5
 
 Vor dem Erlass von Auflagen ist der oder dem Angestellten das rechtliche
@@ -911,8 +875,7 @@ Besondere Verpflichtungen (Art. 66 PG)
 
 1
 
-Ist im Arbeitsvertrag die besondere Pflicht der Verwendung bestimmter
-Geräte, Arbeitskleider oder Sicherheitsvorrichtungen vorgesehen, so ist der
+Ist im Arbeitsvertrag die besondere Pflicht der Verwendung bestimmter Geräte, Arbeitskleider oder Sicherheitsvorrichtungen vorgesehen, so ist der
 Arbeitgeber für deren zur Verfügungstellung und Instandhaltung zuständig.
 Art. 36
 1
@@ -954,10 +917,9 @@ b)
 c)
 
 vor Erlass einer Massnahme ist der oder dem Angestellten das rechtliche Gehör zu gewähren, sofern keine überwiegenden Interessen entgegen stehen;
-falls der Arbeitgeber eine Massnahme gemäss Art. 69 Abs. 2 lit. b–e PG
-in Betracht zieht, ist das Personalamt vorgängig zu informieren und
-wird bei der Gewährung des rechtlichen Gehörs beteiligt, insbesondere
-im Falle einer Anhörung der oder des Angestellten;
+falls der Arbeitgeber eine Massnahme gemäss Art. 69 Abs. 2 lit. b–
+e PG in Betracht zieht, ist das Personalamt vorgängig zu informieren
+und wird bei der Gewährung des rechtlichen Gehörs beteiligt, insbesondere im Falle einer Anhörung der oder des Angestellten;
 jede Massnahme ist der vorgesetzten Stelle der oder des Angestellten
 und dem Personalamt zu melden.
 15
@@ -1004,7 +966,6 @@ Kündigung durch die oder den Angestellten
 Die schriftliche Kündigung durch die Angestellte oder den Angestellten ist
 an das Personalamt zu richten. Das Personalamt informiert den Arbeitgeber
 und bestätigt der oder dem Angestellten den Eingang der Kündigung.
-
 2
 
 Der Arbeitgeber legt das Weitere nach Art. 43 Abs. 1 lit. a–e fest und teilt
@@ -1037,8 +998,7 @@ g)
 
 142.212
 
-falls notwendig, die Modalitäten betreffend Übergabe des Arbeitsplatzes
-an die Nachfolgerin oder den Nachfolger;
+falls notwendig, die Modalitäten betreffend Übergabe des Arbeitsplatzes an die Nachfolgerin oder den Nachfolger;
 falls notwendig, den Hinweis auf die Pflicht zur Rückzahlung der für
 Aus- oder Weiterbildung übernommenen Kosten (Art. 56 Abs. 5 PG);
 eine Begründung;
@@ -1048,7 +1008,6 @@ die Rechtsmittelbelehrung.
 
 Die Kündigung ist von denjenigen Personen oder zuständigen Stellen zu
 unterzeichnen, welche den Arbeitsvertrag unterzeichnet haben.
-
 3
 
 Dem Personalamt ist eine Kopie der Kündigung zuzustellen.
@@ -1067,11 +1026,9 @@ Sozialplan (Art. 31 PG)
 
 1
 
-Eine erhebliche Zahl von Kündigungen liegt vor, wenn innerhalb von
-60 Kalendertagen 10 Angestellten aus dem gleichen Grund gekündigt werden.
+Eine erhebliche Zahl von Kündigungen liegt vor, wenn innerhalb von 60 Kalendertagen 10 Angestellten aus dem gleichen Grund gekündigt werden.
 Ausgenommen sind Kündigungen, die aus personenbezogenen Gründen
 ausgesprochen wurden.
-
 2
 
 Der Regierungsrat erlässt in Zusammenarbeit mit der Vertretung der Angestellten einen Mustersozialplan.
@@ -1102,10 +1059,8 @@ Pensionierung (Art. 77 PG)
 
 1
 
-Angestellte des Kantons, die bis zum 31. Dezember 2010 das
-63. Altersjahr vollenden und mit der Vollendung des 63. Altersjahres in den
-Ruhestand treten wollen, haben dies dem Arbeitgeber sechs Monate im
-Voraus mitzuteilen; vorbehalten bleibt Absatz 2.
+Angestellte des Kantons, die bis zum 31. Dezember 2010 das 63. Altersjahr vollenden und mit der Vollendung des 63. Altersjahres in den Ruhestand treten wollen, haben dies dem Arbeitgeber sechs Monate im Voraus
+mitzuteilen; vorbehalten bleibt Absatz 2.
 2
 
 Angestellte des Kantons, die bis zum 31. Juli 2008 in den Ruhestand treten
@@ -1117,15 +1072,13 @@ die Pensionierung nach Art. 19 und 20 PG.
 Art. 48
 1
 
-Diese Verordnung tritt zusammen mit dem PG in Kraft.
+Diese Verordnung tritt zusammen mit dem PG in Kraft.1)
 
 1)
 
 1. Januar 2008 (RRB vom 20. November 2007; Abl. 2007, S. 1207)
 
 18
-
-1)
 
 Ausserrhodische Gesetzessammlung
 
@@ -1134,18 +1087,23 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 09.12.2014
+09.12.2014
 
 Inkrafttreten
 12.12.2014
+01.01.2015
 
 Element
 Art. 18 Abs. 4
+Anhang 3
 
 Änderung
 geändert
+aufgehoben
 
 Lf. Nr. / Abl.
 1278 / 2014, S. 1378
+1277 / 2014, S. 1356
 
 19
 
@@ -1156,20 +1114,25 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Art. 18 Abs. 4
+Anhang 3
 
 20
 
 Beschluss
 09.12.2014
+09.12.2014
 
 Inkrafttreten
 12.12.2014
+01.01.2015
 
 Änderung
 geändert
+aufgehoben
 
 Lf. Nr. / Abl.
 1278 / 2014, S. 1378
+1277 / 2014, S. 1356
 
 Anhang 1
 
@@ -2102,195 +2065,6 @@ bGS 142.212
 8
 
 Anhang 2
-
-Anhang 3
-
-142.212
-
-Anhang 3:Berufsauftrag und Arbeitszeiten für Lehrende an
-kantonalen Schulen (Stand: 01.08.2010)
-Art. 1
-
-Berufsauftrag
-
-1
-
-In den Hauptaufgaben gemäss Art. 25 Abs. 2 Schulgesetz sind für die Lehrenden insbesondere enthalten:
-a)
-
-b)
-
-c) *
-
-d)
-
-Lehren und Unterricht: Durchführung des Unterrichts; Vermittlung von
-Kenntnissen und Fähigkeiten; Begleitung und Unterstützung von Lernprozessen; Moderieren von Gruppen; Durchführung von Lernkontrollen.
-Vor- und Nachbereitung, Beratung, Beurteilung, Arbeiten Klasse: Vorbereitung und Auswertung des Unterrichts, förderndes Beurteilen, Gespräche mit den Erziehungsberechtigten, Planung und Überprüfung
-von Fördermassnahmen für einzelne Lernende, Koordination von Unterrichtseinheiten mit andern Lehrenden im Sinne des fächerübergreifenden Unterrichts, Einzelberatung und Betreuung von Lernenden.
-Gemeinschaftsarbeit Schule: Zusammenarbeit mit anderen Lehrenden, Schulleitungen, Erziehungsberechtigten, Fachstellen, Schulbehörden und Aufsichtskommissionen; Mitwirkung an der Gestaltung und
-Entwicklung der eigenen Schule (Mitarbeit in Arbeitsgruppen, in den
-Abteilungen und im Konvent, Weiterentwicklung Lehrplan, Betreuung
-der selbständigen Arbeiten der Lernenden, soweit keine separaten
-Entschädigungen vorgesehen sind); Sorge für ein gutes Lern- und Arbeitsklima; Beiträge zur pädagogischen Erneuerung; Übernahme administrativer und organisatorischer Aufgaben für die zugeteilten Lernenden.
-Fort- und Weiterbildung: Persönliche Weiterbildung während der gesamten Dauer der Berufstätigkeit; Besuch von Weiterbildungsveranstaltungen. Lehrende sind verpflichtet, an den obligatorischen schulinternen Fortbildungen auch in der unterrichtsfreien Zeit teilzunehmen;
-sie führen periodisch gegenseitige Unterrichtsbesuche mit Besprechung durch.
-
-1
-
-142.212
-Art. 2
-
-Anhang 3
-
-Netto-Gesamtarbeitszeit
-
-1
-
-Die jährliche Netto-Gesamtarbeitszeit der Lehrenden nach Art. 60 Abs.1 lit.
-b PG teilt sich bei vollem Pensum wie folgt auf die verschiedenen Aufgabenbereiche des Berufsauftrags auf:
-a)
-
-b)
-
-c)
-
-d)
-
-2
-
-Für Lehrende der Sekundarstufe II an der Kantonsschule Trogen mit
-23 Wochenlektionen (alle Lehrenden ausser Sportunterricht, Bildnerisches Gestalten, Musik- und Instrumentalunterricht) zu 45 Minuten:
-1.
-Lehren und Unterricht 34–36 % = 660–700 h
-2.
-Vor- und Nachbereitung, Beratung, Beurteilung, Arbeiten Klasse
-44–46 % = 854–892 h
-3.
-Gemeinschaftsarbeit Schule 15 % = 291 h
-4.
-Fort- und Weiterbildung 5 % = 97 h
-Für Lehrende der Sekundarstufe II am Berufsbildungszentrum Herisau
-mit 25 Wochenlektionen (alle Lehrenden ausser Sportunterricht, Bildnerisches Gestalten, Musik- und Instrumentalunterricht) zu 45 Minuten:
-1.
-Lehren und Unterricht 37–39 % = 718–757 h
-2.
-Vor- und Nachbereitung, Beratung, Beurteilung, Arbeiten Klasse
-46–48 % = 892–931 h
-3.
-Gemeinschaftsarbeit Schule 10 % = 194 h
-4.
-Fort- und Weiterbildung 5 % = 97 h
-Für Lehrende der Sekundarstufe II mit 25 Wochenlektionen in den
-Bereichen Sportunterricht, Bildnerisches Gestalten und Musikunterricht
-zu 45 Minuten:
-1.
-Lehren und Unterricht 37–39 % = 718–757 h
-2.
-Vor- und Nachbereitung, Beratung, Beurteilung, Arbeiten Klasse
-41–43 % = 795–834 h
-3.
-Gemeinschaftsarbeit Schule 15 % = 291 h
-4.
-Fort- und Weiterbildung 5 % = 97 h
-Für Lehrende der Sekundarstufe II mit 29 Wochenlektionen Instrumentalunterricht zu 45 Minuten:
-1.
-Lehren und Unterricht 43–45 % = 834–873 h
-2.
-Vor- und Nachbereitung, Beratung, Beurteilung, Arbeiten Klasse
-35–37 % = 679–718 h
-3.
-Gemeinschaftsarbeit Schule 15 % = 291 h
-4.
-Fort- und Weiterbildung 5 % = 97 h
-
-Anhang
-
-142.212
-
-2
-
-Die Vorgaben gemäss Abs. 1 gelten als Richtwerte. Abweichungen sind
-möglich.
-
-3
-
-Die Schulleitungen können für einzelne Lehrende zeitlich definierte Verschiebungen der Arbeitszeiten zwischen den einzelnen Aufgabenbereichen
-bewilligen oder anordnen. Dabei sind die Eignungen, die Fähigkeiten und
-das Alter der Lehrenden sowie die Interessen der Schule angemessen zu
-berücksichtigen.
-
-4
-
-Zusatzaufgaben können mit einer Entlastung vom normalen Pensum abgegolten werden: Stundenplaneraufgaben; Bereichsleitungsaufgaben; besondere Projekte im Auftrag der Schulleitung.
-
-5
-
-Die Tätigkeit der Mitglieder von Schulleitungen zugunsten der Leitung der
-Schule werden separat finanziell abgegolten; es gibt für die Leitungstätigkeiten keine Pensen- oder Lektionenentlastung.
-
-6
-
-Lehrende können für Arbeitsbereiche ausserhalb des Unterrichts zu durchschnittlich höchstens fünf Stunden Präsenz pro Woche und während den
-Schulferien für insgesamt höchstens zehn Tage pro Jahr verpflichtet werden. Die Präsenzverpflichtung während der Ferien ist jeweils auf Anfang des
-Schuljahrs mit den Lehrenden abzusprechen und bekannt zu geben.
-
-7
-
-Für Lehrende mit Teilpensen werden Abs. 1–4 sachgemäss angewendet.
-Die Präsenzpflicht gemäss Abs. 5 gilt proportional zum Pensum.
-Art. 3
-
-Weiterbildungsveranstaltungen der Organisationen von Lehrenden
-
-1
-
-Führen die Organisationen der Lehrenden Weiterbildungen durch, können
-die Lehrenden durch das Departement Bildung an höchstens zwei Unterrichtstagen pro Jahr zur Teilnahme verpflichtet werden.
-
-3
-
-142.212
-
-Anhang 3
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-26.05.2010
-
-Inkrafttreten
-01.08.2010
-
-Element
-Art. 1 Abs. 1,
-lit. c)
-
-Änderung
-geändert
-
-Fundstelle
-1160 / Abl.
-2010, S. 638
-
-Änderung
-geändert
-
-Fundstelle
-1160 / Abl.
-2010, S. 638
-
-Änderungstabelle - Nach Artikel
-Element
-Art. 1 Abs. 1,
-lit. c)
-
-4
-
-Beschluss
-26.05.2010
-
-Inkrafttreten
-01.08.2010
 
 Anhang 4
 
