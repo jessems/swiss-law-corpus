@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "840.110"
 title: "Verordnung zum Brandschutzgesetz"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/52123/rm"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/52129/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9825"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha davart la protecziun cunter
 incendis
-dals 26-10-2010 (versiun dals 01-01-2013)
+dals 26-10-2010 (versiun dals 01-01-2015)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1),
 relaschada da la regenza ils 26 d'october 2010
@@ -34,21 +34,18 @@ Definiziun
 1. edifizis e stabiliments senza periclitaziun speziala
 1
 Sco edifizis e stabiliments senza periclitaziun speziala valan:
-a)
-edifizis d'abitar construids en moda massiva fin al cunfin cun ina chasa auta;
-b)
-edifizis d'abitar construids en moda inflammabla cun betg dapli che trais
-plauns;
+a) * edifizis d'abitar construids en moda massiva da la categoria d'autezza bassa e
+media;
+b) * edifizis d'abitar construids en moda inflammabla da la categoria d'autezza
+bassa;
 c)
 remisas per vehichels a motor cun ina surfatscha da fin 600 m²;
 d)
 edifizis agriculs d'economia e da manaschi cun ina capacitad da fin 3000 m³;
 e)
 manaschis pitschens senza privel da fieu e d'explosiun;
-f)
-manaschis da restauraziun cun in'occupaziun da fin maximalmain 100
-persunas;
-
+f) * manaschis da restauraziun e locals da vendita al plaunterren cun in'occupaziun
+da fin maximalmain 100 persunas;
 1)
 
 DG 110.100
@@ -58,14 +55,11 @@ DG 110.100
 1
 
 840.110
-g)
-h)
-
-edifizis accessorics (p.ex. pavigliuns, sustas da velos, stallas per animals
-pitschens, pitschens magasins);
-installaziuns tecnicas per la protecziun cunter incendis ed indrizs da la tecnica
-da chasa per ils edifizis e per ils stabiliments tenor las literas a fin g.
-
+g) * edifizis cun dimensiuns minimalas;
+h) * edifizis accessorics (p.ex. pavigliuns, sustas da velos, stallas per animals
+pitschens, magasins pitschens);
+i) * installaziuns tecnicas per la protecziun cunter incendis ed indrizs da la tecnica
+da chasa per ils edifizis e per ils stabiliments tenor las literas a fin h.
 Art. 3
 2. edifizis e stabiliments cun periclitaziun speziala
 1
@@ -89,9 +83,8 @@ ch'è decisiv per determinar las sortidas d'urgenza necessarias dals locals;
 b)
 occurrenzas cun activitads che n'èn betg accordadas cun las sortidas d'urgenza
 dals locals;
-c)
-occurrenzas al liber a partir da 500 persunas ed occurrenzas en construcziuns
-moviblas a partir da 200 persunas.
+c) * occurrenzas al liber a partir da 1000 persunas ed occurrenzas en tendas u en
+construcziuns moviblas a partir da 300 persunas.
 Art. 5
 Quantitads che pon vegnir conservadas senza permissiun
 1
@@ -109,6 +102,10 @@ gas inflammabels en cumbinaziun cun aua e che n'èn betg explosivas.
 2
 Per la conservaziun valan las pretensiuns fixadas en las prescripziuns per la
 protecziun cunter incendis.
+
+2
+
+840.110
 Art. 6
 Deposit en quantitads limitadas
 1
@@ -117,14 +114,9 @@ limitadas valan:
 a)
 il deposit da liquids inflammabels da las classas da privel F1 ed F2 en
 emballadis u en tancs pitschens fin 450 liters per edifizi;
-2
-
-840.110
 b)
-
 il deposit da liquids inflammabels da las classas da privel F3 ed F4 en
 emballadis u en tancs fin 250 000 liters per edifizi.
-
 Art. 7
 Delegar l'activitad da la protecziun cunter incendis
 1
@@ -171,7 +163,12 @@ funcziunan en moda irreproschabla;
 g)
 carburants u autras substanzas inflammablas vegnan depositads tenor las
 prescripziuns;
+
+3
+
+840.110
 h)
+
 vehichels, apparats u maschinas a motors da combustiun vegnan depositads
 tenor las prescripziuns;
 i)
@@ -180,11 +177,7 @@ nagina utilisaziun tras terzas persunas;
 k)
 igl è garantì che las installaziuns tecnicas per la protecziun cunter incendis sco
 er ils indrizs da la tecnica da chasa èn pronts per il manaschi.
-3
-
-840.110
 2
-
 L'autoritad da permissiun maina ina glista davart ils edifizis u davart ils
 stabiliments ch'èn suttamess a sia controlla. La glista cuntegna las indicaziuns
 impurtantas per la prevenziun d'incendis, en spezial davart las controllas, davart las
@@ -195,61 +188,45 @@ Art. 10
 Mintga 2 onns ston vegnir controllads:
 a)
 edifizis cun privel da fieu e d'explosiun;
-b)
-manaschis d'alloschament sco ospitals, chasas da persunas attempadas e da
-tgira, en las qualas vegnan recepidas 10 u dapli persunas ch'èn dependentas
-d'agid ester;
-c)
-fatschentas da vendita cun ina surfatscha da vendita totala da passa 1200 m²;
-d)
-edifizis e stabiliments cun locals cun ina gronda occupaziun da persunas, en
-spezial hallas polivalentas, hallas da sport e hallas d'exposiziun, chasas da
-scola cun salas, edifizis da staziun, teaters, kinos, restaurants ed edifizis
-sumegliants cun locals, en ils quals pon sa trategnair passa 100 persunas;
-e)
-manaschis industrials e da mastergn.
+b) * fatschentas da vendita cun ina surfatscha totala da secturs d'incendi colliads in
+cun l'auter da passa 2400 m².
+c) * …
+d) * …
+e) * …
 2
 Mintga 5 onns ston vegnir controllads:
-a)
-manaschis d'alloschament sco hotels, pensiuns e chasas da vacanzas, en las
-qualas vegnan recepidas 15 u dapli persunas che n'èn betg dependentas d'agid
-ester;
-b)
-manaschis d'alloschament perifers;
-c)
-chasas autas, da las qualas il plaun sisum è passa 22 m sur il terren cunfinant
-che serva als pumpiers respectivamain chasas autas che han in'autezza da la
-pensla da passa 25 m;
-d)
-edifizis agriculs d'economia e da manaschi cun ina capacitad da passa
-3000 m³;
-e)
-locals da vendita cun ina surfatscha da vendita da main che 1200 m², sch'il
-dumber da persunas maximal surpassa 100 persunas;
-f)
-remisas per vehichels a motor cun ina surfatscha da passa 600 m²;
-g)
-manaschis pitschens senza privel da fieu e d'explosiun;
-h)
-manaschis da restauraziun fin maximalmain 100 persunas.
+a) * manaschis d'alloschament sco ospitals, chasas da persunas attempadas e da
+tgira, en ils quals vegnan recepidas per in tschert temp u per adina 20 u dapli
+persunas ch'èn dependentas d'agid ester;
+b) * manaschis d'alloschament sco hotels, pensiuns e chasas da vacanzas, en ils
+quals vegnan recepidas per in tschert temp u per adina 20 u dapli persunas che
+n'èn betg dependentas d'agid ester;
+c) * manaschis d'alloschament perifers che n'èn betg rendids accessibels
+cumplainamain, en ils quals vegnan recepids per in tschert temp u per adina
+20 u dapli alpinistas u alpinists;
+d) * chasas autas cun in'autezza totala da passa 30 m;
+e) * edifizis agriculs d'economia e da manaschi cun in volumen da passa 3000 m³;
+f) * fatschentas da vendita cun ina surfatscha totala da secturs d'incendi colliads in
+cun l'auter da passa 1200 fin 2400 m²;
+g) * locals da vendita cun ina surfatscha da vendita da passa 600 fin 1200 m²;
+h) * locals cun ina gronda occupaziun da persunas, en ils quals pon sa trategnair
+passa 300 persunas, en spezial hallas polivalentas, hallas da sport e hallas
+d'exposiziun, salas, teaters, kinos, restaurants e lieus da reuniun sumegliants;
+i) * chasas da parcar cun ina surfatscha da passa 600 m²;
+k) * manaschis industrials e da mastergn;
+l) * chasas da scola, scolinas e canortas d'uffants.
 3
 Mintga 10 onns ston vegnir controllads:
-a)
-edifizis d'abitar cun stgaudaments individuals;
-b)
-chasas da parcar e remisas per vehichels a motor cun ina surfatscha da fin
-600 m²;
-c)
-edifizis da biro e d'administraziun;
-d)
-locals da vendita cun ina surfatscha da vendita da main che 1200 m², sch'il
-dumber da persunas maximal na surpassa betg 100 persunas.
-
+a) * remisas per vehichels a motor cun ina surfatscha da 150 fin 600 m²;
+b) * edifizis da biro e d'administraziun;
 4
 
 840.110
+c) * locals da vendita cun ina surfatscha da vendita da 100 fin 600 m²;
+d) * locals cun ina pitschna occupaziun da persunas, en ils quals pon sa trategnair
+50 fin 300 persunas, en spezial hallas polivalentas, hallas da sport e hallas
+d'exposiziun, salas, teaters, kinos e restaurants.
 4
-
 L'autoritad da controlla cumpetenta po augmentar l'interval da la controlla
 periodica per edifizis e per stabiliments cun in giudicament favuraivel dals ristgs da
 la polizia da fieu u cun in urden irreproschabel areguard la tecnica da protecziun
@@ -285,6 +262,9 @@ Ils custs per las expensas maximalmain imputablas vegnan reglads en l'agiunta 3.
 Las prescripziuns per il temp impundì correspundan a la media dal temp impundì en
 cas d'in grad da polluziun normal.
 
+5
+
+840.110
 2. Fatgs da pumpiers
 2.1. ASSICURANZA D'EDIFIZIS
 Art. 13
@@ -294,12 +274,7 @@ En ils fatgs da pumpiers è l'assicuranza d'edifizis cumpetenta per:
 a)
 relaschar las prescripziuns per la scolaziun, per l'equipament, per ils effectivs
 da persunal e per ils standards da prestaziun dals corps da pumpiers;
-
-5
-
-840.110
 b)
-
 dar la scolaziun e la furmaziun supplementara – ch'è chaussa dal chantun – a
 las spezialistas ed als spezialists da pumpiers sco er al cader da pumpiers ed al
 corp d'instructuras e d'instructurs da pumpiers;
@@ -353,6 +328,9 @@ da furmaziun supplementara.
 2
 La purschida da curs po vegnir amplifitgada u adattada tut tenor il basegn.
 
+6
+
+840.110
 2.2. PUMPIERS
 Art. 15
 Alarm da las equipas
@@ -360,10 +338,6 @@ Alarm da las equipas
 Las vischnancas ston s'associar al sistem d'alarm per las equipas da pumpiers da
 l'assicuranza d'edifizis e ston cumprar e mantegnair ils apparats finals tenor las
 prescripziuns da l'assicuranza d'edifizis.
-
-6
-
-840.110
 Art. 16
 Plan d'acziun preventiv
 1
@@ -398,6 +372,9 @@ Garantir la prontezza a l'acziun
 La prontezza a l'acziun dals pumpiers sto vegnir garantida er durant in eveniment,
 eventualmain cun integrar auters corps da pumpiers.
 
+7
+
+840.110
 3. Contribuziuns
 3.1. DISPOSIZIUNS GENERALAS
 Art. 20
@@ -412,10 +389,6 @@ b)
 adina tegnids pronts per il diever;
 c)
 duvrads confurm a l'intent.
-
-7
-
-840.110
 Art. 21
 Restituziun
 1
@@ -451,6 +424,10 @@ remplazzar in'autra mesira da protecziun cunter incendis;
 b)
 per indrizs ch'èn necessaris per il manaschi u che servan a survegliar u a
 proteger installaziuns tecnicas.
+
+8
+
+840.110
 Art. 24
 Dimensiun da la contribuziun
 1
@@ -460,9 +437,6 @@ conducts e per la montascha.
 Sche l'indriz construì voluntarmain s'extenda mo sin ina part da l'edifizi assicurà
 sco in'unitad, sto la contribuziun vegnir scursanida proporziunalmain.
 
-8
-
-840.110
 3.3. PUMPIERS
 Art. 25
 
@@ -516,14 +490,14 @@ i n'è betg pussaivel da construir in edifizi nov a temp util;
 b)
 il contract da locaziun è vegnì concludì per almain 10 onns ed è prenotà en il
 register funsil.
-2
-La contribuziun vegn calculada sin basa da la valur da nov dals locals prendids en
-locaziun suenter lur transfurmaziun, integrond ils custs per ils indrizs necessaris da
-manaschi e per la construcziun da la plazza avant l'edifizi.
-
 9
 
 840.110
+2
+
+La contribuziun vegn calculada sin basa da la valur da nov dals locals prendids en
+locaziun suenter lur transfurmaziun, integrond ils custs per ils indrizs necessaris da
+manaschi e per la construcziun da la plazza avant l'edifizi.
 Art. 27
 3. contribuziuns da scolaziun e da furmaziun supplementara
 1
@@ -565,6 +539,10 @@ la durada da gestiun ch'è fixada en las directivas da la societad svizra da l'i
 dal gas e da l'aua. En cas motivads po l'assicuranza d'edifizis er conceder
 contribuziuns per renovar stabiliments che n'han betg cuntanschì la durada da
 manaschi ch'è fixada en las directivas.
+
+10
+
+840.110
 Art. 29
 Contribuziuns
 1
@@ -581,11 +559,7 @@ b)
 investiziuns da renovaziun
 1.
 contribuziun da basa: 10 pertschient
-10
-
-840.110
 2.
-
 contribuziun supplementara tenor la capacitad finanziala: 0 – 10
 pertschient
 2
@@ -633,45 +607,313 @@ CUL 1995, 3449; DG 838.350
 Tabella da las modificaziuns - tenor conclus
 Conclus
 26-10-2010
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
 
 12
 
 Entrada en vigur
 01-01-2011
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
 
 Element
 relasch
+Art. 2 al. 1, a)
+Art. 2 al. 1, b)
+Art. 2 al. 1, f)
+Art. 2 al. 1, g)
+Art. 2 al. 1, h)
+Art. 2 al. 1, i)
+Art. 4 al. 1, c)
+Art. 10 al. 1, b)
+Art. 10 al. 1, c)
+Art. 10 al. 1, d)
+Art. 10 al. 1, e)
+Art. 10 al. 2, a)
+Art. 10 al. 2, b)
+Art. 10 al. 2, c)
+Art. 10 al. 2, d)
+Art. 10 al. 2, e)
+Art. 10 al. 2, f)
+Art. 10 al. 2, g)
+Art. 10 al. 2, h)
+Art. 10 al. 2, i)
+Art. 10 al. 2, k)
+Art. 10 al. 2, l)
+Art. 10 al. 3, a)
+Art. 10 al. 3, b)
+Art. 10 al. 3, c)
+Art. 10 al. 3, d)
+Agiunta 1
 
 Modificaziun
 emprima versiun
+midada
+midada
+midada
+midada
+midada
+integraziun
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+integraziun
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada dal cuntegn
 
 Publicaziun en la CUL
--
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
 
 840.110
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 2 al. 1, a)
+Art. 2 al. 1, b)
+Art. 2 al. 1, f)
+Art. 2 al. 1, g)
+Art. 2 al. 1, h)
+Art. 2 al. 1, i)
+Art. 4 al. 1, c)
+Art. 10 al. 1, b)
+Art. 10 al. 1, c)
+Art. 10 al. 1, d)
+Art. 10 al. 1, e)
+Art. 10 al. 2, a)
+Art. 10 al. 2, b)
+Art. 10 al. 2, c)
+Art. 10 al. 2, d)
+Art. 10 al. 2, e)
+Art. 10 al. 2, f)
+Art. 10 al. 2, g)
+Art. 10 al. 2, h)
+Art. 10 al. 2, i)
+Art. 10 al. 2, k)
+Art. 10 al. 2, l)
+Art. 10 al. 3, a)
+Art. 10 al. 3, b)
+Art. 10 al. 3, c)
+Art. 10 al. 3, d)
+Agiunta 1
 
 Conclus
 26-10-2010
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
 
 Entrada en vigur
 01-01-2011
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
 
 Modificaziun
 emprima versiun
+midada
+midada
+midada
+midada
+midada
+integraziun
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+integraziun
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada dal cuntegn
 
 Publicaziun en la CUL
--
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
 
 13
 
 840.110-A1
 
 Agiunta 1: Art. 1
-(versiun dals 01-01-2013)
+(versiun dals 01-01-2015)
 
 1.
 Prescripziuns per la protecziun cunter incendis da l'uniun
@@ -680,7 +922,7 @@ da las assicuranzas chantunalas cunter fieu
 NORMA DA LA PROTECZIUN CUNTER INCENDIS
 –
 
-norma da la protecziun cunter incendis, nr. 1-03
+Norma da la protecziun cunter incendis, nr. 1-15
 
 DIRECTIVAS PER LA PROTECZIUN CUNTER INCENDIS
 –
@@ -701,66 +943,35 @@ DIRECTIVAS PER LA PROTECZIUN CUNTER INCENDIS
 –
 –
 –
+–
 
-Prevenziun cunter incendis, segirezza en manaschis e sin plazzals,
-nr. 11-03
-Materials da construcziun e parts d'edifizis – classificaziun, nr. 12-03
-Utilisaziun da material da construcziun inflammabel, nr. 13-03
-Structuras purtantas, nr. 14-03
-Distanzas da protecziun, secturs d'incendi, nr. 15-03
-Vias da fugia e da salvament, nr. 16-03
+Noziuns e definiziuns, nr. 10-15
+Garanzia da la qualitad tar la protecziun cunter incendis, nr. 11-15
+Prevenziun d'incendis e protecziun organisatorica cunter incendis, nr. 12-15
+Materials da construcziun e parts d'edifizis, nr. 13-15
+Utilisaziun da material da construcziun, nr. 14-15
+Distanzas da la protecziun cunter incendis, parts purtantas, secturs d'incendi, nr.
+15-15
+Vias da fugia e da salvament, nr. 16-15
 Signalisaziun da vias da fugia, illuminaziun da segirezza, provediment cun
-electricitad da segirezza, nr. 17-03
-Indrizs da stizzar fieu, nr. 18-03
-Indrizs automatics da stizzar fieu, nr. 19-03
-Detecturs d'incendi, nr. 20-03
-Detecturs da gas, nr. 21-03
-Allontanaders da fim e da chalur, nr. 22-03
-Indrizs parachametg, nr. 23-03
-Ascensurs, nr. 24-03
-Installaziuns termicas, nr. 25-03
-Indrizs erotecnics, nr. 26-03
-Substanzas privlusas, nr. 27-03
-Liquids inflammabels, nr. 28-03
+electricitad da segirezza, nr. 17-15
+Indrizs da stizzar fieu, nr. 18-15
+Indrizs automatics da stizzar fieu, nr. 19-15
+Detecturs d'incendi, nr. 20-15
+Allontanaders da fim e da chalur, nr. 21-15
+Sistems da parachametg, nr. 22-15
+Sistems da transport, nr. 23-15
+Installaziuns termicas, nr. 24-15
+Indrizs erotecnics, nr. 25-15
+Substanzas privlusas, nr. 26-15
+Procedura da cumprova tar la protecziun cunter incendis, nr. 27-15
+Procedura da renconuschientscha, nr. 28-15
 
 1
 
 840.110-A1
+
 2.
-Directivas e maximas d'organisaziuns spezialisadas ch'èn
-vegnidas decleradas sco liantas da l'uniun da las assicuranzas
-chantunalas cunter fieu
-
-DIRECTIVAS DAVART GAS LIQUIDS DA LA CUMISSIUN
-FEDERALA DA COORDINAZIUN PER LA SEGIREZZA A LA
-PLAZZA DA LAVUR (CFSL) CONCERNENT:
-–
-–
-
-Part 1: recipients, depositar, transtgargiar ed embuttigliar
-Part 2: utilisaziun da gas liquids en il tegnairchasa, en il mastergn ed en
-l'industria
-
-DIRECTIVAS DA LA SOCIETAD SVIZRA DA L'INDUSTRIA
-DAL GAS E DA L'AUA (SSGA) DAVART:
-–
-–
-–
-
-Maximas davart il gas (installaziuns da gas, installaziun d'apparats da gas,
-conducts da colliaziun cun chasas), G1
-Stgaudaments da gas cun ina prestaziun termica nominala pli gronda che 70 kW
-e cun ina pressiun da funcziunament fin 5 bars, G3
-Radiaturs a gas e stgauda-aria a gas, G5
-
-MAXIMAS DA L'ASSOCIAZIUN SVIZRA DA LAS
-ELECTROTECNICISTAS E DALS ELECTROTECNICISTS
-(ELECTROSUISSE) DAVART:
-–
-–
-
-3.
-–
 –
 –
 –
@@ -770,58 +981,17 @@ ELECTROTECNICISTAS E DALS ELECTROTECNICISTS
 
 2
 
-4022: sistems da parachametg
-4113: colliaziun cun la terra sur il fundament
-
 Directivas da l'assicuranza d'edifizis
-Directiva GR nr. 01 "Organisaziun da la protecziun cunter incendis en las vischnancas"
-Directiva GR nr. 02 "Distanzas da protecziun"
-Directiva GR nr. 03 "Tetgs da schlondas"
-Directiva GR nr. 04 "Indrizs da stizzar fieu"
-Directiva GR nr. 05 "Duplicaziun da portas EI 30"
-Directiva GR nr. 06 "Pajament da contribuziuns a detecturs d'incendis, ad
-indrizs da stizzar fieu ed ad indrizs parachametg"
-Directiva GR nr. 07 "Protecziun cunter incendis sin plazzals"
-
-840.110-A1
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-Directiva GR nr. 08 "Clappas da protecziun cunter incendis en edifizis d'abitar e
-da biro"
-Directiva GR nr. 09 "Examinaziun dal project, collaudaziun e controlla
-periodica d'indrizs automatics da stizzar fieu"
-Directiva GR nr. 10 "Termins da controlla e da nettegiament da stgaudaments"
-Directiva GR nr. 11 "Carnet d'obligaziuns per las incumbensadas e per ils
-incumbensads da segirezza en hotels, en chasas da dimora, en instituziuns, en
-ospitals ed en edifizis sumegliants"
-Directiva GR nr. 12 "Allontanaders mecanics da fim e da chalur (AFCh) en
-chasas da parcar ed en remisas per vehichels a motor"
-Directiva GR nr. 13 "Tendas / edifizis temporars"
-Directiva GR nr. 14 "Garaschas e sustas per vehichels a motor cun ina surfatscha
-dal plan orizontal fin 150 m²"
-Directiva GR nr. 15 "Allontanaders da fim e da chalur (AFCh) en locals cun ina
-gronda occupaziun da persunas ed en locals da vendita"
-Directiva GR nr. 16 "Engrondiment da biros cumbinads e da biros gronds"
-Directiva GR nr. 17 "Allontanaders da fim e da chalur en fatschentas da vendita"
-Directiva GR nr. 18 "Allontanaders da fim e da chalur (AFCh) en locals
-d'industria, da mastergn e da deposit"
-Directiva GR nr. 19 "Dimensiun e construcziun da stgalas en edifizis d'abitar"
-Directiva GR nr. 20 "Cumbinaziun d'apparats da colliament en vias da fugia"
-
-3
+Directiva "Organisaziun da la protecziun cunter incendis en las vischnancas"
+Directiva "Pajament da contribuziuns a detecturs d'incendis, ad indrizs da stizzar
+fieu ed ad indrizs parachametg"
+Directiva "Protecziun cunter incendis sin plazzals"
+Directiva "Examinaziun dal project, collaudaziun e controlla periodica d'indrizs
+automatics da stizzar fieu"
+Directiva "Termins da controlla e da nettegiament da stgaudaments"
+Directiva "Carnet d'obligaziuns per las incumbensadas e per ils incumbensads da
+segirezza en hotels, en chasas da dimora, en instituziuns, en ospitals ed en
+edifizis sumegliants"
 
 840.110-A2
 
