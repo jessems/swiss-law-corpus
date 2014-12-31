@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "641.5"
 title: "Gesetz über die Besteuerung der Motorfahrzeuge"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/94756/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/94758/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18776"
 format: "pdf"
 ---
@@ -74,7 +74,7 @@ routiers.
 3
 Le détenteur d'un véhicule est tenu d'annoncer au service toute circonstance
 pouvant influer sur son imposition en vertu de la présente loi.
-Art. 5 1
+Art. 5 1,2
 
 Barème de l'impôt
 
@@ -123,52 +123,52 @@ chariots à moteur
 Fr.
 Fr.
 
-125.-10.--
+145.-11.50
 
 Fr.
 Fr.
 
-175.-10.--
+200.-11.50
 
 Fr.
 Fr.
 
-345.-10.--
+400.-11.50
 
 Fr.
 Fr.
 
-350.-50.--
+400.-57.50
 
-Fr. 1'300.-Fr. 1'500.-Fr. 1'700.--
-
-Fr.
-
-21.--
+Fr. 1'500.-Fr. 1'750.-Fr. 2'000.--
 
 Fr.
+
+24.--
+
+Fr.
 Fr.
 
-50.-100.--
+60.-115.--
 
 641.5
 -3Fr.
 Fr.
 Fr.
 
-100.-200.-400.--
+115.-230.-460.--
 
 Fr.
 Fr.
 
-500.-800.--
+575.-920.--
 
 Fr.
 Fr.
 Fr.
 Fr.
 
-35.-45.-55.-65.--
+40.-50.-65.-75.--
 
 2.3.
 
@@ -183,7 +183,7 @@ monoaxes industriels
 
 Fr.
 
-55.--
+65.--
 
 3.
 
@@ -191,7 +191,7 @@ Cyclomoteurs
 
 Fr.
 
-15.--
+17.--
 
 4.
 4.1.
@@ -207,7 +207,7 @@ Fr.
 Fr.
 Fr.
 
-50.-30.-20.--
+60.-35.-25.--
 
 5.
 5.1.
@@ -236,18 +236,18 @@ Fr.
 Fr.
 Fr.
 
-80.-210.-320.-55.-15.--
+90.-240.-370.-65.-17.--
 
 Fr.
 Fr.
 
-80.-210.--
+92.-240.--
 
 Fr.
 Fr.
 Fr.
 
-80.-210.-55.--
+90.-240.-65.--
 
 1.6.
 1.7.
@@ -297,7 +297,8 @@ Fr.
 Les véhicules à mode de propulsion hybride sont
 imposés sur la base du chiffre 1
 
-30.-10.-80.-20.-140.--
+35.-11.50
+90.-23.-160.--
 
 7.
 7.1.
@@ -306,15 +307,15 @@ imposés sur la base du chiffre 1
 Plaques professionnelles
 pour motocycles de tous genres
 Fr.
-70.-pour voitures automobiles légères et lourdes de
-Fr. 350.-tous genres
+80.-pour voitures automobiles légères et lourdes de
+Fr. 400.-tous genres
 7.3.
 pour voitures automobiles agricoles de tous genres
 Fr.
-70.-7.4.
+80.-7.4.
 pour remorques de tous genres
 Fr.
-70.-2
+80.-2
 Chaque fois que l'indice des prix à la consommation augmente de cinq pour
 cent, le Conseil d'Etat peut adapter le montant de l'impôt dans cette même
 proportion. Les fractions négligées de l'indexation précédente seront reprises
@@ -437,18 +438,28 @@ septembre 2004.
 Le président du Grand Conseil: Patrice Clivaz
 Le chef du Service parlementaire: Claude Bumann
 Intitulé et modifications
+Loi sur l'imposition des véhicules
+automobiles du 16 septembre 2004
 1
-
-Powered by TCPDF (www.tcpdf.org)
-
 Modification du 17.03.2011
 
 Publication
 RO/VS 2004, 121
-BO No 15/2011
-46/2011
+
+BO No 15/2011; BO
+No 46/2011
+Modification du 16 décembre 2014 (Décret
+BO No 4/2015; BO
+concernant l'application des dispositions sur le No 18/2015; BO No
+frein aux dépenses et à l'endettement dans le
+50/2015
+cadre du budget 2015, ch. 4)
+2
+
+Powered by TCPDF (www.tcpdf.org)
 
 Entrée en
 vigueur
-1.01.2005
-1.01.2012
+01.01.2005
+01.01.2012
+01.01.2015
