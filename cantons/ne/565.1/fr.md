@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "565.1"
 title: "Loi sur les sépultures (inhumation gratuite)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/60204/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/225925/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11389"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur les sépultures (inhumation gratuite)
 
 Etat au
-er
-1 août 2013
+1er janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -99,9 +98,9 @@ des fosses et doivent être enlevés lorsque s'accomplit le tour de rotation.
 
 CHAPITRE 2
 Des inhumations
-Art. 10 Le service des inhumations rentre dans les attributions de la police
-communale.
-Art. 111)
+Art. 101) Le service des inhumations rentre dans les attributions des agents
+de sécurité publique communaux.
+Art. 112)
 
 1
 
@@ -135,8 +134,9 @@ sépultures, du 12 avril 1995, et peuvent réclamer le solde à qui de droit.
 Art. 12 Le service des inhumations est gratuit; les frais en sont supportés par
 la caisse communale, sous réserve toutefois de ce qui est prévu à l'article ciaprès.
 Art. 13
-
 1)
+
+2)
 
 2
 
@@ -144,6 +144,8 @@ Art. 13
 
 Le service gratuit des inhumations comporte:
 
+Teneur selon L du 4 novembre 2014 (RSN 561.1; FO 2014 N° 47) avec effet au 1 er janvier
+2015
 Teneur selon L du 24 juin 2003 (FO 2003 N° 49)
 
 565.1
@@ -158,7 +160,7 @@ Ce service comprend aussi le sonnage gratuit des cloches conformément aux
 usages locaux.
 Art. 14 Il est loisible aux communes de décider aussi la fourniture gratuite du
 cercueil.
-Art. 152) 1Aucune inhumation ne peut avoir lieu si elle n'est autorisée par
+Art. 153) 1Aucune inhumation ne peut avoir lieu si elle n'est autorisée par
 l'autorité communale de police.
 2
 
@@ -188,8 +190,8 @@ que possible, la cause du décès.
 
 Le certificat doit être immédiatement transmis à l'officier de l'état civil pour
 l'inscription du décès.
-Art. 17 et 183)
-Art. 194) 1Toute inhumation doit avoir lieu entre une et quatre fois vingt-quatre
+Art. 17 et 184)
+Art. 195) 1Toute inhumation doit avoir lieu entre une et quatre fois vingt-quatre
 heures après le décès.
 2
 
@@ -201,17 +203,15 @@ le décès établisse qu'il n'en résultera aucun préjudice pour la santé publ
 L'autorité communale peut autoriser l'inhumation après l'expiration du délai
 dans d'autres cas exceptionnels et à la demande écrite et motivée du médecin.
 
-2)
-
 3)
-4)
 
-Teneur selon L du 18 décembre 1952 et L du 20 février 2007 (RSN 561.1) avec effet au 1
+4)
+5)
+
+Teneur selon L du 18 décembre 1952 et L du 20 février 2007 (RSN 561.1) avec effet au 1 er
 septembre 2007
 Abrogés par D du 16 novembre 1909
 Teneur selon L du 24 juin 2003 (FO 2003 N° 49)
-
-er
 
 3
 
@@ -239,7 +239,7 @@ de sexe.
 
 Toutefois, les enfants peuvent être séparés des adultes et inhumés dans des
 fosses creusées sur une ligne spéciale.
-Art. 25a5) 1D'entente avec la commune concernée, le Conseil d'Etat peut
+Art. 25a6) 1D'entente avec la commune concernée, le Conseil d'Etat peut
 autoriser la constitution, dans l'enceinte des cimetières, de quartiers destinés à
 des inhumations répondant à d'autres modalités de sépulture que celles
 prescrites par la présente loi, notamment pour des communautés religieuses.
@@ -261,14 +261,14 @@ défendu d'inhumer autre part que dans le cimetière. Les fossoyeurs sont tenus
 de se conformer strictement aux prescriptions de la présente loi concernant les
 dimensions, la réouverture des fosses et l'ordre régulier des inhumations.
 
-5)
+6)
 
 4
 
 Introduit par L du 24 juin 2003 (FO 2003 N° 49)
 
 565.1
-Art. 286) 1Il est établi pour chaque cimetière un registre des fosses qui doit
+Art. 287) 1Il est établi pour chaque cimetière un registre des fosses qui doit
 être tenu constamment en ordre à la disposition des autorités et dans lequel on
 inscrira:
 a) les nom, prénoms, âge, origine et domicile de la personne inhumée;
@@ -279,12 +279,12 @@ d) le numéro du piquet fixé sur la fosse.
 
 Ce registre est soumis à la fin de chaque année pour visa au Département
 des finances et de la santé (ci-après: le département).
-Art. 297) Sauf et réservé les autorisations spéciales que pourra délivrer le
+Art. 298) Sauf et réservé les autorisations spéciales que pourra délivrer le
 département pour les corps transportés de l'étranger et inhumés dans le
 canton, les autorités de police communales ne doivent pas autoriser des
 procédés de sépulture tendant soit par l'emploi de cercueils de plomb, soit par
 l'embaumement ou de toute autre manière, à la conservation des cadavres.
-Art. 308) 1Les autorités communales sont chargées de réglementer, en tenant
+Art. 309) 1Les autorités communales sont chargées de réglementer, en tenant
 compte des habitudes et des convenances locales, tout ce qui concerne les
 honneurs funèbres et le service local des inhumations.
 2
@@ -304,28 +304,20 @@ De l'incinération
 Art. 32 Le mode de sépulture par l'incinération est autorisé dans le canton.
 Art. 33 Aucun appareil crématoire ne peut être mis en usage sans une
 autorisation du Conseil d'Etat.
-Art. 349) L'incinération ne peut avoir lieu qu'après la production des pièces
+Art. 3410) L'incinération ne peut avoir lieu qu'après la production des pièces
 suivantes:
 a) une déclaration signée, soit du défunt attestant sa volonté d'être incinéré,
 soit des plus proches parents ou, à défaut, de deux personnes dignes de
-6)
-
 7)
-8)
-9)
 
-er
-
-Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991 et
+Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991 et
 L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. La désignation du
 département a été adaptée en application de l'article 2 de la L portant modification de la loi
 sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 25 juin 2013 (FO
-er
-2013 N° 27), avec effet au 1 août 2013.
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-er
-Teneur selon L du 27 juin 1979, avec effet au 1 juillet 1980 (RLN VII 356)
-Teneur selon L du 21 mai 1964
+2013 N° 27), avec effet au 1er août 2013.
+8) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+9) Teneur selon L du 27 juin 1979, avec effet au 1 er juillet 1980 (RLN VII 356)
+10) Teneur selon L du 21 mai 1964
 
 5
 
@@ -341,7 +333,7 @@ constaté le décès a attesté sur le certificat de décès qu'aucun motif de
 police sanitaire ne s'y oppose.
 Art. 35 L'incinération est faite sous la surveillance de l'autorité de police
 communale et doit être constatée par un procès-verbal.
-Art. 3610) Les cendres sont déposées dans un lieu de sépulture régulièrement
+Art. 3611) Les cendres sont déposées dans un lieu de sépulture régulièrement
 établi. Elles peuvent aussi être déposées dans un columbarium ou remises
 aux familles qui en font la demande.
 Art. 37 Si l'incinération doit être faite dans une autre commune que celle où le
@@ -356,7 +348,7 @@ des parents ou des amis du décédé.
 
 CHAPITRE 4
 Du transport et de l'exhumation des corps
-Art. 4011) 1Le transport hors de la commune du corps d'une personne
+Art. 4012) 1Le transport hors de la commune du corps d'une personne
 décédée ne peut avoir lieu que lorsque le médecin qui constate le décès
 atteste sur le certificat de décès qu'aucun motif de police sanitaire ne s'y
 oppose.
@@ -368,25 +360,24 @@ prendre contre les épidémies offrant un danger général, il ne pourra être
 transporté hors du lieu du décès que s'il s'est écoulé au moins une année
 depuis le décès et sur la présentation d'un laissez-passer délivré par le
 département.
-Art. 4112) Si le corps doit être transporté hors de Suisse, un laissez-passer
+Art. 4113) Si le corps doit être transporté hors de Suisse, un laissez-passer
 pourra être délivré par le département s'il est justifié que toutes les conditions
 
-10)
+11)
 
 Teneur selon D du 16 novembre 1909
 Teneur selon L du 21 mai 1964 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai
 2005
-12)
-Teneur selon L du 21 mai 1964 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai
+13) Teneur selon L du 21 mai 1964 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai
 2005
-11)
+12)
 
 6
 
 565.1
 et précautions prescrites par le règlement fédéral concernant le transport des
 cadavres, du 6 octobre 1891, ont été strictement observées.
-Art. 4213) 1Aucune exhumation ne peut avoir lieu, que le corps soit destiné à
+Art. 4214) 1Aucune exhumation ne peut avoir lieu, que le corps soit destiné à
 être transporté dans une autre localité du canton ou hors du canton, sans une
 autorisation du département.
 2
@@ -403,11 +394,11 @@ les précautions prises pour l'exhumation, la désinfection et le transport.
 
 CHAPITRE 5
 Pénalités
-Art. 43 à 4514)
+Art. 43 à 4515)
 
 CHAPITRE 6
 Dispositions transitoires et finales
-Art. 4615) L'hospice de Préfargier, l'hospice de Landeyeux et l'hospice
+Art. 4616) L'hospice de Préfargier, l'hospice de Landeyeux et l'hospice
 cantonal de Perreux, pour leurs cimetières particuliers, et la communauté
 israélite de La Chaux-de-Fonds, pour le cimetière des Eplatures, restent au
 bénéfice des autorisations exceptionnelles qui leur ont été accordées.
@@ -425,15 +416,11 @@ délai du référendum.
 
 Loi promulguée par le Conseil d'Etat le 11 septembre 1894, avec effet au 1er
 janvier 1895.
-13)
+14)
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 20
-er
-février 2007 (RSN 561.1) avec effet au 1 septembre 2007
-14)
-er
-Abrogés par le code pénal neuchâtelois, avec effet au 1 janvier 1942 (RSN 312.0)
-15)
-Teneur selon D du 16 novembre 1909
+février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+15) Abrogés par le code pénal neuchâtelois, avec effet au 1 er janvier 1942 (RSN 312.0)
+16) Teneur selon D du 16 novembre 1909
 
 7
