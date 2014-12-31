@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.454"
 title: "Verordnung über das Naturschutzgebiet «Riedberg-Stierenberg», Bretzwil"
 lang: "de"
-version: "2007-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.454/versions/728/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.454/versions/1127/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3932"
 format: "lexwork"
 ---
@@ -13,17 +13,21 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Riedberg-Stierenberg», Bretzwil
 
-Vom 15.01.2002 (Stand 01.01.2007)
+Vom 15.01.2002 (Stand 01.01.2015)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, \*
+
+beschliesst:
 
 ###### § 1 Schutzgebiet
 
-<sup>1</sup> Das Gebiet «Riedberg-Stierenberg», Bretzwil, bestehend aus einer Teilfläche von Parzelle Nr. 1597, Gemeinde Bretzwil, wird als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+<sup>1</sup> Das Naturschutzgebiet «Riedberg-Stierenberg», Gemeinde Bretzwil, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus einer Teilfläche der Parzelle Nr. 1597 des Grundbuchs Bretzwil. \*
 
-<sup>2</sup> Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, welcher bei der kantonalen Naturschutzfachstelle eingesehen werden kann.
+<sup>2</sup> Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann. Die Gesamtfläche des Naturschutzgebiets beträgt 40,26 ha. \*
 
-<sup>3</sup> Die Gesamtfläche des Naturschutzgebietes beträgt 38,50 ha.
+<sup>3</sup> … \*
 
 ###### § 2 Schutzziele
 
@@ -119,14 +123,22 @@ GS 34.0424
 |---|---|---|---|---|
 | 15.01.2002 | 30.01.2002 | Erlass | Erstfassung | GS 34.0424 |
 | 19.12.2006 | 01.01.2007 | § 10 Abs. 1 | geändert | GS 35.1119 |
+| 16.12.2014 | 01.01.2015 | Ingress | geändert | GS 2014.132 |
+| 16.12.2014 | 01.01.2015 | § 1 Abs. 1 | geändert | GS 2014.132 |
+| 16.12.2014 | 01.01.2015 | § 1 Abs. 2 | geändert | GS 2014.132 |
+| 16.12.2014 | 01.01.2015 | § 1 Abs. 3 | aufgehoben | GS 2014.132 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 15.01.2002 | 30.01.2002 | Erstfassung | GS 34.0424 |
+| Ingress | 16.12.2014 | 01.01.2015 | geändert | GS 2014.132 |
+| § 1 Abs. 1 | 16.12.2014 | 01.01.2015 | geändert | GS 2014.132 |
+| § 1 Abs. 2 | 16.12.2014 | 01.01.2015 | geändert | GS 2014.132 |
+| § 1 Abs. 3 | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014.132 |
 | § 10 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
 
-[^1]: GS 31.59, SGS 790
+[^1]: SGS 790, GS 31.59
 [^2]: GS 31.59, SGS 790
 [^3]: In Kraft seit 30. Januar 2002.
