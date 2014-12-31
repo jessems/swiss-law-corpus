@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr)"
 short: "LFPr"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20130101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale
 412.10
 
 (Legge sulla formazione professionale, LFPr)
-del 13 dicembre 2002 (Stato 1° gennaio 2013)
+del 13 dicembre 2002 (Stato 1° gennaio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 63 della Costituzione federale1;
@@ -73,6 +73,10 @@ d.
 
 le procedure di qualificazione, gli attestati, i certificati e i titoli;
 
+e.
+
+la formazione dei responsabili della formazione professionale;
+
 RU 2003 4557
 1
 RS 101
@@ -83,11 +87,7 @@ FF 2000 4957
 
 412.10
 
-Istruzione speciale
-
-e.
-
-la formazione dei responsabili della formazione professionale;
+Istruzione professionale
 
 f.
 
@@ -150,7 +150,7 @@ garantite da istituzioni di ricerca qualificate.
 
 2
 
-Formazione professionale
+L sulla formazione professionale
 
 Art. 5
 
@@ -226,7 +226,7 @@ concedono alle persone in formazione un adeguato diritto di essere consultate.
 412.10
 Art. 11
 
-Istruzione speciale
+Istruzione professionale
 
 Operatori privati
 
@@ -284,7 +284,7 @@ regolarmente a termine.
 
 RS 220
 
-Formazione professionale
+L sulla formazione professionale
 
 412.10
 
@@ -365,7 +365,7 @@ in vigore dal 1° ott. 2012 (RU 2012 3953; FF 2009 7113).
 
 412.10
 
-Istruzione speciale
+Istruzione professionale
 
 a.
 
@@ -431,7 +431,7 @@ base su due anni.
 
 6
 
-Formazione professionale
+L sulla formazione professionale
 
 Art. 19
 
@@ -514,7 +514,7 @@ dal 1° gen. 2005 (RU 2004 4929; FF 2003 6699).
 
 412.10
 
-Istruzione speciale
+Istruzione professionale
 
 b.
 
@@ -579,7 +579,7 @@ esige.
 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
 RS 171.10).
 
-Formazione professionale
+L sulla formazione professionale
 
 412.10
 
@@ -655,7 +655,7 @@ annullare un contratto di tirocinio.
 
 412.10
 
-Istruzione speciale
+Istruzione professionale
 
 Sezione 5: Maturità professionale federale
 Art. 25
@@ -710,7 +710,7 @@ ammissione, il programma d’insegnamento, le procedure di qualificazione, i cer
 
 10
 
-Formazione professionale
+L sulla formazione professionale
 
 412.10
 
@@ -780,7 +780,7 @@ RS 171.10).
 
 412.10
 
-Istruzione speciale
+Istruzione professionale
 
 Art. 32
 
@@ -840,7 +840,7 @@ Unicamente i titolari di un diploma di formazione professionale di base e di for
 
 RS 837.0
 
-Formazione professionale
+L sulla formazione professionale
 
 412.10
 
@@ -872,9 +872,7 @@ Attestato federale di maturità professionale
 federale di capacità e ha superato l’esame di maturità professionale riconosciuto
 dalla Confederazione o ha seguito con successo una procedura di qualificazione
 equivalente.
-2 Conformemente alle disposizioni della legge federale del 6 ottobre 199515 sulle
-
-scuole universitarie professionali, l’attestato federale di maturità professionale autorizza l’accesso senza esame d’entrata a una scuola universitaria professionale.
+2 ...15
 3 I Cantoni provvedono allo svolgimento degli esami di maturità professionale e rila-
 
 sciano gli attestati. A titolo complementare anche la Confederazione può organizzare
@@ -902,13 +900,14 @@ sentano all’esame o si ritirano da quest’ultimo, nonché per la ripetizione 
 
 15
 
-RS 414.71
+Abrogato dal n. II 2 dell’all. alla LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015 (RU 2014 4103; FF 2009
+3925).
 
 13
 
 412.10
 
-Istruzione speciale
+Istruzione professionale
 
 Sezione 3: Formazione professionale superiore
 Art. 42
@@ -969,7 +968,7 @@ nale superiore e nella formazione professionale continua dispongono di una forma
 
 14
 
-Formazione professionale
+L sulla formazione professionale
 
 Art. 47
 
@@ -1040,7 +1039,7 @@ Nuovo testo giusta il n. 1 dell’all. alla LF del 18 giu. 2010, in vigore dal 1
 [RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
 art. 7 n. 3, 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
 2003 535, 3543 all. n. II 7 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143.
-RU 2006 1275 art. 64]. Vedi ora la LF del 7 ot. 2005 sulle finanze della Confederazione
+RU 2006 1275 art. 64]. Vedi ora la LF del 7 ott. 2005 sulle finanze della Confederazione
 (RS 611.0).
 Introdotto dal n. 1 dell’all. della LF del 18 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5003; FF 2009 6281).
@@ -1049,7 +1048,7 @@ Introdotto dal n. 1 dell’all. della LF del 18 giu. 2010, in vigore dal 1° gen
 
 412.10
 
-Istruzione speciale
+Istruzione professionale
 
 2 Le prestazioni commerciali sono fornite sulla base di una contabilità analitica, a
 
@@ -1111,7 +1110,7 @@ spese per la formazione professionale conformemente alla presente legge.
 
 RS 837.0
 
-Formazione professionale
+L sulla formazione professionale
 
 412.10
 
@@ -1180,7 +1179,7 @@ dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 412.10
 Art. 54
 
-Istruzione speciale
+Istruzione professionale
 
 Contributi per progetti di sviluppo della formazione professionale
 e della qualità
@@ -1259,7 +1258,7 @@ del lavoro.
 
 18
 
-Formazione professionale
+L sulla formazione professionale
 
 Art. 57
 
@@ -1332,7 +1331,7 @@ ramo nella formazione continua specifica al settore professionale.
 
 412.10
 
-Istruzione speciale
+Istruzione professionale
 
 3 Su richiesta dell’organizzazione competente, il Consiglio federale può dichiarare
 
@@ -1392,7 +1391,7 @@ l’autorità cantonale designata dal Cantone, per le decisioni di autorità can
 
 RS 221.215.311
 
-Formazione professionale
+L sulla formazione professionale
 
 412.10
 
@@ -1468,7 +1467,7 @@ RS 241
 
 412.10
 
-Istruzione speciale
+Istruzione professionale
 
 3 I Cantoni e le organizzazioni interessate sono sentiti prima di emanare:
 
@@ -1541,7 +1540,7 @@ Per. introdotto dal n. II della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
 Nuova espr. giusta il n. I 7 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
 vigore dal 1° gen. 2013 (RU 2012 3655).
 
-Formazione professionale
+L sulla formazione professionale
 
 412.10
 
@@ -1599,7 +1598,7 @@ Nuovo testo giusta il n. I 6.2 dell’O del 9 nov. 2011 (Verifica delle commissi
 412.10
 Art. 74
 
-Istruzione speciale
+Istruzione professionale
 
 Referendum ed entrata in vigore
 
@@ -1614,7 +1613,7 @@ Data dell’entrata in vigore: 1° gennaio 200428
 
 DCF del 19 nov. 2003
 
-Formazione professionale
+L sulla formazione professionale
 
 412.10
 Allegato
@@ -1652,4 +1651,4 @@ Le mod. possono essere consultate alla RU 2003 4557.
 
 26
 
-Istruzione speciale
+Istruzione professionale
