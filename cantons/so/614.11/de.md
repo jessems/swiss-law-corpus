@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.11"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2014-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/4230/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/4340/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14917"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Staats- und Gemeindesteuern
 
 (Steuergesetz)
 
-Vom 01.12.1985 (Stand 01.01.2014)
+Vom 01.12.1985 (Stand 01.01.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -861,7 +861,7 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 ###### § 73\* Steuerpflicht und Steuersatz
 
-<sup>1</sup> Jede volljährige Person, die am Ende der Steuerperiode oder der Steuerpflicht im Kanton aufgrund persönlicher Zugehörigkeit steuerpflichtig ist, entrichtet eine Personalsteuer von 20 Franken.
+<sup>1</sup> Jede volljährige Person, die am Ende der Steuerperiode oder der Steuerpflicht im Kanton aufgrund persönlicher Zugehörigkeit steuerpflichtig ist, entrichtet eine Personalsteuer von 30 Franken.\*
 
 ### 2.2.6. Zeitliche Bemessung
 
@@ -3365,6 +3365,7 @@ GS 90, 185
 | 28.08.2012 | 01.01.2013 | § 170<sup>bis</sup> Abs. 1, a) | aufgehoben | GS 2012, 51 |
 | 28.08.2012 | 01.01.2013 | § 214 Abs. 2 | geändert | GS 2012, 51 |
 | 28.08.2012 | 01.01.2013 | § 242 Abs. 2 | eingefügt | GS 2012, 51 |
+| 26.08.2014 | 01.01.2015 | § 73 Abs. 1 | geändert | GS 2014, 33 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -3541,6 +3542,7 @@ GS 90, 185
 | § 72 Abs. 1, Tabelle, "1,00 Promille" | 21.10.2007 | 01.01.2012 | umbenannt | GS 102, 221 |
 | § 72 Abs. 1, Tabelle, "1,25 Promille" | 21.10.2007 | 01.01.2012 | umbenannt | GS 102, 221 |
 | § 73 | 22.05.2002 | 01.01.2004 | totalrevidiert | - |
+| § 73 Abs. 1 | 26.08.2014 | 01.01.2015 | geändert | GS 2014, 33 |
 | § 74 | 30.06.1999 | 01.01.2001 | totalrevidiert | - |
 | § 75 | 30.06.1999 | 01.01.2001 | totalrevidiert | - |
 | § 76 | 30.06.1999 | 01.01.2001 | aufgehoben | - |
