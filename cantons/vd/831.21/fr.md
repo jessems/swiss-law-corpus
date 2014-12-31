@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "831.21"
 title: "LOI sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/93060/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/93073/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18532"
 format: "pdf"
 ---
 
-Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2009 (en vigueur)
+Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2015 (en vigueur)
 
 LOI
 831.21
@@ -33,21 +33,21 @@ Champ d'application
 Les personnes qui ont leur domicile dans le canton et qui remplissent les conditions de la LPC Aont droit aux prestations
 complémentaires à l'AVS et à l'AI (ci-après : les prestations complémentaires).
 Art. 2
-Définition du home
+Définition du home2
 1
 Sont considérés comme home au sens de la présente loi, les établissements suivants :
 a. les établissements médico-sociaux ainsi que les lits pour malades chroniques des hôpitaux et des centres de
 traitement et de réadaptation, tels que définis par les lois sur la santé publique (LSP) Aet sur la planification et le
 financement des établissements sanitaires d'intérêt public et des réseaux de soins (LPFES) B ;
-b. les institutions d'hébergement reconnues par la loi sur les mesures d'aide et d'intégration pour les personnes
-handicapées (LAIH) C ;
+b. les établissements socio-éducatifs proposant de l'hébergement et reconnus par la loi sur les mesures d'aide et
+d'intégration pour les personnes handicapées (LAIH) C ;
 c. les homes non médicalisés, tels que définis par la loi d'aide aux personnes recourant à l'action médico-sociale
 (LAPRAMS) D ;
 d. les institutions relevant de la loi sur la protection des mineurs (LproMin) E.
 2
 L'article 25a alinéa 2 de l'OPC-AVS/AI est réservé.
 Art. 3
-Compétences du Conseil d'Etat
+Compétences du Conseil d'Etat2
 1
 Dans le cadre des compétences dévolues au canton par la législation fédérale, le Conseil d'Etat, dans le règlement :
 a. fixe les règles relatives à l’organisation et à la procédure d’octroi des prestations complémentaires,
@@ -56,12 +56,30 @@ b. pourvoit à l’information de la population sur l’existence des prestation
 l’article 21, alinéa 3, LPC ;
 c. fixe les règles relatives à l'obligation de renseigner, conformément à l'article 24 OPC-AVS/AI B, et au devoir de
 collaboration des tiers concernés, conformément à l'article 28 LPGA C ;
-d. fixe le montant de la taxe journalière en home et le montant reconnu pour les dépenses personnelles selon
-l'article 10, alinéa 2, lettres a) et b), LPC ;
+d. fixe le montant de la taxe journalière en home selon l'article 10, alinéa 2, lettres a, LPC ;
 e. peut fixer le montant de la fortune prise en compte comme revenu selon l'article 11, alinéa 2, LPC ;
 f. peut, conformément à l'article 14, alinéas 2 , 3 et 7 LPC, fixer les limites au remboursement des frais de maladie
 et d'invalidité et désigner les frais directement remboursés au fournisseur. Les prestations prises en considération
 doivent être économiques et adéquates.
+Art. 3a
+Montant reconnu pour les dépenses personnelles2
+1
+Le montant mensuel reconnu pour les dépenses personnelles selon l'article 10, alinéa 2, lettre b, LPC, s'élève au moins à :
+a. Fr. 400.- pour une personne séjournant dans un établissement socio-éducatif s'occupant du handicap physique,
+handicap psychique, handicap mental ou polyhandicap ;
+b. Fr. 400.- pour une personne séjournant dans un établissement médico-social ou home non médicalisé à mission
+psychiatrique ;
+c. Fr. 275.- pour une personne séjournant dans un établissement médico-social ou home non médicalisé à mission
+gériatrique et/ou psychiatrique de l'âge avancé.
+
+831.21
+
+L. prestations complémentaires AVS/AI
+
+2
+
+Le Conseil d'Etat peut adapter le montant pour dépenses personnelles, sans excéder toutefois 30% des montants fixés à
+l'alinéa premier.
 Art. 4
 Contrôle et surveillance
 1
@@ -72,11 +90,6 @@ Les homes sont tenus de fournir toutes les informations utiles à l'application 
 renseignements d'ordre financier et statistique.
 3
 Le règlement Aprécise les modalités de contrôle et de surveillance.
-
-831.21
-
-L. prestations complémentaires AVS/AI
-
 Art. 5
 Allocation de Noël
 1
@@ -116,8 +129,25 @@ Entrée en vigueur
 Le Conseil d'Etat est chargé de l'entrée en vigueur de la présente loi. Il en publiera le texte conformément à l'article 84,
 alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date de son entrée en vigueur.
 
+Chapitre I
+
+Dispositions transitoires de la loi du 23 septembre 2014
+
+Art. 12
+1
+
+Entre le 1er janvier et le 31 décembre 2015, le montant mensuel pour les dépenses personnelles au sens de l'article 3a,
+alinéa 1, lettres a et b LVPC s'élève au moins à :
+a. Fr. 320.- pour une personne séjournant dans un établissement socio-éducatif s'occupant du handicap physique,
+handicap psychique, handicap mental ou polyhandicap ;
+b. Fr. 320.- pour une personne séjournant dans un établissement médico-social ou home non médicalisé à mission
+psychiatrique.
+2
+Les montants supplémentaires liés à ces dépenses sont répartis à raison d'un tiers à charge des communes et de deux tiers
+à charge de l'Etat.
+
 en vigueur
-Etat au 01.01.2009
+Etat au 01.01.2015
 
 Tableau des modifications ( LVPC )
 
@@ -125,35 +155,51 @@ Tableau des modifications ( LVPC )
 
 Loi sur les prestations complémentaires à l'assurance-vieillesse,
 survivants et invalidité (LVPC)
-
-831.21-01
-
 du 13.11.2007
 
 (RA/FAO 27.11.2007)
 
-ev le 01.01.2008
+EMPL :
+Législature 2007-2012,
+TOME 2 Conseil d'Etat 231
 
-(RA/FAO 15.01.2008)
+1er débat :
+Tome 2 Grand Conseil 152
+
+2ème débat :
+Tome 2 Grand Conseil 247
+
+831.21-01
 
 modif. en
 bloc le 06.05.2008
 
 (RA/FAO 20.05.2008)
 
-ev le 01.01.2009
+EMPL :
+Législature 2007-2012,
+TOME 4 Conseil d'Etat 217
 
-(RA/FAO 12.09.2008)
-Actes liés
+1er débat :
+TOME 4 Grand Conseil 497
 
 Art.
 8
+
+En vigueur le
 
 Alinéa(s)
 
 831.21-02
 
-En vigueur le
+ev le 01.01.2008
+
+(RA/FAO 15.01.2008)
+
+ev le 01.01.2009
+
+(RA/FAO 12.09.2008)
+Actes liés
 
 Etat
 Modification
@@ -167,7 +213,7 @@ ev le 01.01.2015
 (RA/FAO 23.12.2014)
 Actes liés
 
-Entrée en vigueur le 1er janvier 2015, à l'exception de l'article 3a, alinéa 1, lettres a et b qui entre en vigueur le 1er janvier 2016.
+Entrée en vigueur le 1er janvier 2015, à l'exceptionde l'article 3a, alinéa 1, lettres a et b qui entre en vigueur le 1er janvier 2016.
 Art.
 2
 
