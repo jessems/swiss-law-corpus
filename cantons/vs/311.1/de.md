@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Schweizerischen Strafgesetzbuch"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/96810/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/96812/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -206,13 +206,13 @@ Die mit dem Straf- und Massnahmenvollzug betrauten Verwaltungsbehörden
 sind:
 a) das Departement, in dessen Aufgabenbereich die Sicherheit fällt
 (nachfolgend: Departement);
-b) aufgehoben 4
+b) aufgehoben4
 c) die Dienststelle für Straf- und Massnahmenvollzug (DSMV, nachfolgend:
-Dienststelle); 4
-d) aufgehoben 4
+Dienststelle);4
+d) aufgehoben4
 e) das Departement, in dessen Aufgabenbereich die öffentlichen Finanzen
 fallen;
-f) das Polizeigericht. 3
+f) das Polizeigericht.3
 Art. 19
 Departement
 1
@@ -223,12 +223,12 @@ b) verschiebt auf Gesuch des Verurteilten, bei Vorliegen wichtiger Gründe,
 auf kurze Zeit und höchstens einmal das zum Vollzug der Strafe oder
 Massnahme angeordnete Datum, wenn der Aufschub mit der öffentlichen
 Ordnung vereinbar erscheint; nötigenfalls ordnet es bestimmte Auflagen
-
-311.1
--5an;
+an;
 c) gewährt Zahlungserleichterungen für die Ersatzforderung, soweit sich dies
 als notwendig erweist und der Resozialisierung des Verurteilten dient;
-d) bestimmt den Anteil der vom Verurteilten zu tragenden Straf- und
+
+311.1
+-5d) bestimmt den Anteil der vom Verurteilten zu tragenden Straf- und
 Massnahmenvollzugskosten, wenn er die ihm zugeteilte Arbeit
 unbegründet ablehnt (Art. 46 Abs. 2 lit. c);
 e) fällt die einem vollstreckbaren Strafurteil nachfolgenden Entscheide, die
@@ -237,7 +237,7 @@ sind.
 2
 Das Departement kann mittels veröffentlichten Entscheids bestimmte
 Aufgaben in seinem Zuständigkeitsbereich an den Chef der Dienststelle
-delegieren. 4
+delegieren.4
 Art. 20 4
 
 Dienststelle: a) Organisationseinheiten
@@ -285,13 +285,13 @@ organisiert. Auf Begehren der Dienststelle leistet die für die Bewährungshilfe
 zuständige Behörde die erforderliche Hilfe. In der Art und Weise der
 Erfüllung ihrer Aufgabe ist sie vollständig autonom. Im Übrigen werden die
 Beziehungen administrativer Art zwischen der für die Bewährungshilfe
-
-311.1
--6zuständigen Behörde und der Dienststelle durch das vorliegende Gesetz
+zuständigen Behörde und der Dienststelle durch das vorliegende Gesetz
 geregelt.
 2
 Das Netz der Bewährungshilfe umfasst:
-a) öffentlich-rechtliche Partner, namentlich die Stiftung Sucht Wallis, die
+
+311.1
+-6a) öffentlich-rechtliche Partner, namentlich die Stiftung Sucht Wallis, die
 regionalen Arbeitsvermittlungszentren, das Spital Wallis / Gesundheitsnetz
 Wallis,
 die
@@ -301,7 +301,7 @@ Zentren,
 die
 Amtsvormundschaftsbehörden, die Dienststellen der kantonalen
 Verwaltung, welche zur Wiedereingliederung der Gefangenen einen
-Beitrag leisten können, sowie die Kantons- und Gemeindepolizei; 4
+Beitrag leisten können, sowie die Kantons- und Gemeindepolizei;4
 b) privatrechtliche Partner, die sich zwecks Wiedereingliederung der
 Gefangenen gemäss einem die Ausführungsmodalitäten regelnden
 Zusammenarbeitsvertrag zur Verfügung stellen.
@@ -320,7 +320,7 @@ b) stellt die Einhaltung der Weisungen sicher (Art. 94 StGB);
 c) erstattet der Vollzugsbehörde Bericht bei Missachtung der
 Bewährungshilfe (Art. 95 Abs. 3 StGB);
 d) stellt die freiwillige soziale Betreuung im Sinne des Strafgesetzbuches
-sicher (Art. 96 StGB). 4
+sicher (Art. 96 StGB).4
 Art. 24
 
 Departement, in dessen Aufgabenbereich die öffentlichen
@@ -347,13 +347,13 @@ Kostenvorschuss.
 Die Gemeindeverwaltung kann angehalten werden, bei der Eintreibung von
 Bussen sowie bei der Vollstreckung der Einziehung und des Verfalls von
 Vermögenswerten, die der Gemeinde zufliessen, mitzuwirken.
-
-311.1
--7Art. 25
+Art. 25
 Andere Behörden: a) Grosser Rat
 Das Recht der Begnadigung in den Fällen, in denen eine kantonale Behörde
 geurteilt hat, wird vom Grossen Rat ausgeübt.
-Art. 26
+
+311.1
+-7Art. 26
 b) Justizkommission
 Im Bereich des Straf- und Massnahmenvollzuges ist die Justizkommission
 zuständig für:
@@ -372,7 +372,7 @@ Die bei Verletzung einer Unterhaltspflicht zum Strafantrag berechtigten
 Behörden sind:
 a) die kantonale Dienststelle für Sozialwesen;
 b) die Erwachsenen- und Kindesschutzbehörde in den Fällen, mit denen nicht
-die kantonale Dienststelle für Sozialwesen befasst wird; 4
+die kantonale Dienststelle für Sozialwesen befasst wird;4
 c) der Gemeinderat, wenn die Gemeinde einen Unterstützungsbeitrag leistet.
 Art. 28
 
@@ -402,9 +402,6 @@ der Beschwerde befassten Richters keine aufschiebende Wirkung zu.
 Geldstrafen, gemeinnützige Arbeit,
 Begleitmassnahmen, Strafregister
 
-311.1
--8-
-
 2.1 Geldstrafe - Busse
 Art. 30
 Geldstrafe – Busse
@@ -413,7 +410,9 @@ Die Dienststelle gewährt dem Verurteilten in der Regel die Möglichkeit, die
 Geldstrafe oder Busse in Raten (Art. 35 Abs. 1, Art. 106 Abs. 5 StGB)
 aufgrund der Anzahl der Tagessätze oder der Höhe der Strafe zu bezahlen.
 Die Zahlung hat innerhalb von zwölf Monaten zu erfolgen. Bei Vorliegen
-wichtiger persönlicher, familiärer oder beruflicher Gründe kann die
+
+311.1
+-8wichtiger persönlicher, familiärer oder beruflicher Gründe kann die
 Zahlungsfrist verdoppelt werden.
 2
 Bei nicht rechtzeitiger Bezahlung einer Rate wird das Vollzugsverfahren für
@@ -426,7 +425,7 @@ gelegenes Grundstück belastet, eine Solidarbürgschaft durch einen Bürgen mit
 Wohnsitz in der Schweiz oder eine Bankgarantie durch ein Geldinstitut mit
 Sitz in der Schweiz verlangen.
 4
-Aufgehoben 4
+Aufgehoben4
 5
 Das Inkasso für die Geldstrafe und die Busse wird im Übrigen in einer
 Verordnung des Staatsrates geregelt.
@@ -462,17 +461,16 @@ Die gemeinnützige Arbeit ist in der Freizeit zu leisten; sie ist unentgeltlich.
 2
 Die Reise- und Verpflegungszeiten gelten nicht als geleistete gemeinnützige
 Arbeit. Die Verpflegungs- und die Reisekosten zwischen Wohn- und
-
-311.1
--9Arbeitsort sind vom Verurteilten zu tragen.
+Arbeitsort sind vom Verurteilten zu tragen.
 3
 Die gemeinnützige Arbeit ist während des von der zuständigen Behörde
 fallweise festgelegten Zeitraums zu leisten; dieser darf jedoch zwei Jahre nicht
 überschreiten. Grundsätzlich sind pro Woche mindestens zehn Arbeitsstunden
 zu leisten. Aus wichtigen Gründen kann der Strafvollzug vorläufig suspendiert
 werden.
-4
-Die Dauer der gemeinnützigen Arbeit kann mit der in der
+
+311.1
+-9Die Dauer der gemeinnützigen Arbeit kann mit der in der
 Arbeitsgesetzgebung vorgesehenen Arbeitszeit kumuliert werden. Die
 wöchentliche Dauer der herkömmlichen Arbeitstätigkeit und jene der
 gemeinnützigen Arbeit darf jedoch die betroffene Person nicht jeglicher
@@ -485,6 +483,8 @@ wurde, anwendbar.
 6
 Der Verurteilte, der eine Strafe in Form von gemeinnütziger Arbeit verbüsst,
 ist durch den Staat zusätzlich gegen allfällige Unfallrisiken versichert.
+4
+
 Art. 33
 Verfahren
 1
@@ -519,17 +519,16 @@ die Dienststelle die Umwandlung des Strafrests.
 7
 Im Übrigen wird das Verfahren in einer Verordnung des Staatsrats geregelt.
 
-311.1
-- 10 -
-
-2.3 Bewährungshilfe - Weisungen - freiwillige soziale Betreuung
+2.3 Bewährungshilfe - Weisungen - Freiwillige soziale Betreuung Verbotsmassnahmen
 Art. 34
 Urteil
 Die richterliche Behörde entscheidet in ihrem Urteil über die Anordnung der
 Bewährungshilfe oder die Erteilung von Weisungen (Art. 44 Abs. 2, 46 Abs.
 2, 62 Abs. 3, 62a Abs. 1 und 5 lit. b und c, 63 Abs. 2, 64a Abs. 1, 87 Abs. 2,
 89 Abs. 2, 94, 95 Abs. 1 und 2 StGB).
-Art. 35
+
+311.1
+- 10 Art. 35
 Leistungsauftrag, interdisziplinäre Zusammenarbeit
 1
 Der Vollzug des die Bewährungshilfe anordnenden oder Weisungen
@@ -575,15 +574,10 @@ Art. 37
 Ambulante Massnahmen medizinischer Art
 Die Artikel 47 und 48 sind auf die Kostenübernahme von ambulanten
 Massnahmen medizinischer Art anwendbar.
-
-311.1
-- 11 Art. 38
-
-2
+Art. 38 2
+1
 
 Freiwillige soziale Betreuung
-
-1
 
 Indem er sich an einen Partner der Bewährungshilfe wendet, kann von der
 sozialen Betreuung profitieren:
@@ -593,6 +587,37 @@ b) der Verurteilte, welcher seine Strafe im offenen Vollzug verbüsst.
 2
 Im Bedarfsfall führt die Dienststelle die notwendigen Vorkehrungen bei den
 Partnern der Bewährungshilfe durch.
+
+311.1
+- 11 Art. 38a
+
+5
+
+Kontakt- und Rayonverbot
+
+1
+
+Der Richter für den Straf- und Massnahmenvollzug ist die zuständige
+Behörde für alle Entscheide betreffend den Vollzug des Kontakt- und
+Rayonverbots.
+2
+Die Dienststelle:
+a) leitet von Amtes wegen das Verfahren vor dem Richter für den Straf- und
+Massnahmenvollzug ein, indem sie ihm die vollständigen Akten sowie
+einen Antrag einreicht;
+b) führt die Entscheide aus, nimmt insbesondere die Programmierung und das
+Anbringen eines technischen Geräts zur Feststellung des Standortes des
+Verurteilten vor, informiert diesen über die Bedingungen und Zielsetzung
+der Massnahme sowie über die Sanktion bei Verstoss gegen das Kontaktund Rayonverbot;
+c) begleitet den Verurteilten während der Dauer der Massnahme und ergreift
+den Umständen entsprechende Massnahmen bei Nichtbeachtung des
+Verbots.
+3
+Die Kantonspolizei:
+a) empfängt den Notruf des technischen Aufsichtsorgans bei Nichtbeachtung
+des Verbots;
+b) interveniert unverzüglich beim Verurteilten und zeigt ihn bei der
+Dienststelle sowie bei der Staatsanwaltschaft an.
 
 2.4 Strafregister
 Art. 39
@@ -622,19 +647,19 @@ Behörde.
 2
 Die dem Departement ausgehändigte Kopie des Urteils enthält das Datum
 des Eintritts der Rechtskraft
-3
-Tritt das Urteil aufgrund einer Einsprache oder einer Berufung eines oder
+
+311.1
+- 12 Tritt das Urteil aufgrund einer Einsprache oder einer Berufung eines oder
 mehrer Verurteilter nur teilweise in Rechtskraft, wird dies auf der Kopie
 erwähnt.
+3
+
 Art. 41
 Auszug und Auskunft
 Die Mitteilung eines Strafregisterauszugs an Privatpersonen (Art. 371 StGB)
 ist ausschliesslich Sache des Bundesamtes für Justiz. Das entsprechende
 Gesuchsformular ist bei der Kantonspolizei sowie der Koordinationsstelle
 erhältlich.
-
-311.1
-- 12 -
 
 3. Abschnitt:
 
@@ -682,7 +707,9 @@ Menschenwürde zu behandeln;
 b) keinen unmittelbaren Zwang anzuwenden, mit Ausnahme von
 gerechtfertigter Notwehr, im Falle eines Fluchtversuchs oder einer
 Widersetzlichkeit gegen eine rechtmässige Anordnung; in diesen Fällen
-darf die Anwendung unmittelbaren Zwangs nur als letztes Mittel erfolgen
+
+311.1
+- 13 darf die Anwendung unmittelbaren Zwangs nur als letztes Mittel erfolgen
 und muss verhältnismässig sein;
 c) aktiv mit den Aufsichtsbehörden zusammenzuarbeiten.
 4
@@ -693,9 +720,7 @@ Vollzugsplan
 Der Vollzugsplan der Strafe oder Massnahme:
 a) gestaltet die Sanktion so aus, dass die mit der Strafe oder Massnahme
 verfolgten Ziele verdeutlicht werden;
-
-311.1
-- 13 b) legt die Aufenthaltsetappen in der Anstalt oder Einrichtung fest;
+b) legt die Aufenthaltsetappen in der Anstalt oder Einrichtung fest;
 c) bestimmt die Modalitäten der Beziehungen zur Aussenwelt;
 d) bestimmt die Voraussetzungen der Zulassung zu einem Aus- oder
 Weiterbildungskurs, wie auch die Unterstützungsmassnahmen zur
@@ -703,17 +728,16 @@ Teilnahme an diesem Kurs bei einer langen Haftstrafe.
 2
 Er wird von der Anstalt in Zusammenarbeit mit der betroffenen Person oder
 deren gesetzlichem Vertreter festgelegt. Er wird dem Amt zur Genehmigung
-unterbreitet. 4
+unterbreitet.4
 3
 Der Vollzugsplan kann periodisch von Amtes wegen oder auf Gesuch hin
 erneut überprüft werden.
 4
-Aufgehoben 4
+Aufgehoben4
 Art. 44 4
+1
 
 Rechte und Pflichten der inhaftierten Person
-
-1
 
 In Ergänzung bundes- und konkordatsrechtlicher Bestimmungen im Bereich
 des Vollzugsregimes werden die Rechte und Pflichten der inhaftierten Person
@@ -741,8 +765,9 @@ d) die Anwendung von unmittelbaren Zwangsmassnahmen auf die Fälle
 begrenzen, bei denen sie für die Aufrechterhaltung der Ordnung, der
 Sicherheit und des Anstaltsbetriebs unumgänglich sind, oder wenn die
 Belange der öffentlichen Sicherheit es erfordern.
-3
-Die Beschwerde gegen eine Disziplinarsanktion ist bei einem Einzelrichter
+
+311.1
+- 14 Die Beschwerde gegen eine Disziplinarsanktion ist bei einem Einzelrichter
 des Kantonsgerichts einzureichen. Sie hat, unter Vorbehalt eines gegenteiligen
 Entscheids des befassten Richters, keine aufschiebende Wirkung. Im Übrigen
 ist
@@ -754,14 +779,14 @@ Verwaltungsverfahren
 und
 die
 Verwaltungsrechtspflege anwendbar.
+3
+
 Art. 45
 Arbeit, Arbeitsentgelt
 1
 Die Arbeit, zu welcher der Gefangene verpflichtet ist (Art. 81 StGB), wird
 nach den Möglichkeiten der Anstalt zugewiesen. Der Gefangene hat Anspruch
-
-311.1
-- 14 auf ein Entgelt.
+auf ein Entgelt.
 2
 Der Besuch eines im Vollzugsplan vorgesehenen Aus- oder
 Weiterbildungskurses berechtigt zu einer hälftigen Kürzung des
@@ -807,8 +832,9 @@ a) nach KVG versicherter Gefangener
 Das Bundesgesetz über die Krankenversicherung (KVG) regelt die
 Kostenübernahme für Leistungen, die für einen nach KVG versicherten
 Gefangenen erbracht werden.
-2
-Die Übernahme der Prämien der obligatorischen Krankenpflegeversicherung,
+
+311.1
+- 15 Die Übernahme der Prämien der obligatorischen Krankenpflegeversicherung,
 des Franchisebetrages, des die Franchise übersteigenden Selbstbehalts und des
 Kostenbeitrags an die Spitalkosten werden durch die Gesetzgebung des
 Kantons bestimmt, in welchem sich der Gefangene im Zeitpunkt seiner
@@ -818,11 +844,10 @@ Die Dienststelle prüft, ob der nach KVG versicherte Gefangene für
 Krankenpflege versichert ist und teilt dies der zuständigen Behörde des
 Kantons mit, wo der Gefangene sich im Zeitpunkt seiner Verhaftung oder
 seiner Verurteilung gewöhnlich aufgehalten hat.
-
-311.1
-- 15 Die nicht durch das KVG gedeckten Behandlungskosten stellen Kosten des
-Straf- und Massnahmenvollzugs dar.
 4
+Die nicht durch das KVG gedeckten Behandlungskosten stellen Kosten des
+Straf- und Massnahmenvollzugs dar.
+2
 
 Art. 48 2
 
@@ -877,6 +902,9 @@ beruflichen
 Unfallund
 Krankheitsgefahren.
 
+311.1
+- 16 -
+
 4. Abschnitt:
 
 Kommission zur Beurteilung der
@@ -891,9 +919,7 @@ Verwaltungsperiode ernannt wird.
 2
 Sie setzt sich zusammen aus:
 a) je einem Vertreter der richterlichen Gewalt und der Staatsanwaltschaft;
-
-311.1
-- 16 b) dem Straf- und Massnahmenvollzugsrichter;
+b) dem Straf- und Massnahmenvollzugsrichter;
 c) einem Vertreter der Dienststelle;
 d) einem im kantonalen Anwaltsregister eingetragenen Anwalt;
 e) dem leitenden Arzt oder dem stellvertretenden Arzt eines kantonalen
@@ -916,15 +942,12 @@ Der Straf- und Massnahmenvollzugsrichter und die Dienststelle können der
 Kommission andere Gefangene zur Beurteilung unterbreiten.
 
 4. Kapitel:
-Art. 54
-
+Art. 54 1
 1
 
 Begnadigungsrecht
 
 Begnadigungsgesuch
-
-1
 
 Das Begnadigungsgesuch ist in Form einer vom Verurteilten oder seinem
 ermächtigten Vertreter unterzeichneten Rechtsschrift einzureichen. Die
@@ -944,7 +967,9 @@ einer kurzen Begründung, warum diese Zahlung nicht erfolgt ist.
 Wenn diese Bedingungen erfüllt sind, ist das Gesuch unverzüglich zu
 behandeln. Sind sie nicht vorhanden, wird nach erfolgter Mahnung das
 Gesuch aufgrund der Akten durch den Grossen Rat für unzulässig erklärt.
-Art. 55
+
+311.1
+- 17 Art. 55
 Untersuchung, Bericht
 1
 Der Staatsrat untersucht den Fall und erstellt einen Bericht, der den
@@ -956,9 +981,8 @@ Art. 56
 Aufschiebende Wirkung
 1
 Das Begnadigungsgesuch schiebt die Vollstreckung der Strafe nicht auf.
-
-311.1
-- 17 Auf begründetes Begehren hin und sofern das Begnadigungsgesuch formell
+2
+Auf begründetes Begehren hin und sofern das Begnadigungsgesuch formell
 zulässig ist, kann die aufschiebende Wirkung erteilt werden, wenn folgende
 Bedingungen kumulativ erfüllt sind:
 a) das Gesuch ist nicht ohne Erfolgsaussichten;
@@ -967,8 +991,6 @@ c) bei Verweigerung würde die Ausübung des Begnadigungsrechtes sinnund zwecklo
 3
 Der Staatsrat entscheidet über die aufschiebende Wirkung als einzige
 kantonale Instanz.
-2
-
 Art. 57
 Ausschluss der Begnadigung
 Die Begnadigung ist ausgeschlossen bei:
@@ -993,35 +1015,33 @@ Vorbehalten bleiben ausserordentliche Umstände, welche vom Gesuchsteller
 ordnungsgemäss geltend gemacht werden müssen.
 
 5. Kapitel:
-Art. 59
-
-2
+Art. 59 2
+1
 
 Kantonales Strafrecht
 
 Materielles Recht und Verfahrensrecht
-
-1
 
 Die Bestimmungen des Ersten Buchs des Strafgesetzbuchs, ausgenommen
 jene über die Umwandlung der Busse und über die gemeinnützige Arbeit, sind
 für die Ahndung von Widerhandlungen gegen kantonales oder kommunales
 Recht anwendbar. Die besonderen Bestimmungen der kantonalen oder
 kommunalen Gesetzgebung bleiben vorbehalten.
-2
-Das Verfahren wird von der Schweizerischen Strafprozessordnung und ihrer
+
+311.1
+- 18 Das Verfahren wird von der Schweizerischen Strafprozessordnung und ihrer
 Einführungsgesetzgebung geregelt.
+2
+
 Art. 60
 Gemeindereglemente
 Im Rahmen der Bundesgesetzgebung und Artikel 61 des vorliegenden
 Gesetzes sind die Gemeinden befugt, die Gesetzgebung über das
 Übertretungsstrafrecht zu erlassen.
 Art. 61
-
 Strassenprostitution
-
-311.1
-- 18 Die Strassenprostitution ist an folgenden Orten untersagt:
+1
+Die Strassenprostitution ist an folgenden Orten untersagt:
 a) in Strassen mit überwiegendem Wohncharakter;
 b) an Haltestellen öffentlicher Verkehrsmittel während deren Betriebszeiten;
 c) in öffentlich zugänglichen Pärken und deren unmittelbaren Umgebung;
@@ -1034,7 +1054,6 @@ Verhinderung lästiger Begleiterscheinungen aufstellen.
 Widerhandlungen gegen diese Bestimmungen werden gemäss der
 Strafdrohung von Artikel 199 des Strafgesetzbuches bestraft. Das
 Polizeigericht ist hierfür zuständig.
-1
 
 6. Kapitel:
 
@@ -1073,7 +1092,9 @@ durch
 das
 Einführungsgesetz
 zur
-Schweizerischen Strafprozessordnung (EGStPO) vom 11. Februar 2009;
+
+311.1
+- 19 Schweizerischen Strafprozessordnung (EGStPO) vom 11. Februar 2009;
 SGS/VS 312.0)
 3. Das
 Gesetz
@@ -1091,14 +1112,10 @@ Summarisches Verfahren
 geänderter Erlass
 Art. 34k vgl.
 b) Einsprache - Berufung
-
-311.1
-- 19 geänderter Erlass
-Art. 34l vgl.
 geänderter Erlass
-
+Art. 34l vgl.
 Ordentliches Verfahren
-
+geänderter Erlass
 Art. 66
 Administrative Strafentscheide
 1
@@ -1110,7 +1127,7 @@ Wenn die Busse nicht auf dem Weg der Schuldbetreibung eingetrieben
 werden kann, schalten die zuständigen Verwaltungsbehörden den Straf- und
 Massnahmenvollzugsrichter ein, um die Umwandlung der Busse in eine
 Ersatzfreiheitsstrafe zu verlangen, falls diese Vollstreckungsform in der
-Spezialgesetzgebung vorgesehen ist. 3
+Spezialgesetzgebung vorgesehen ist.3
 Art. 67
 Aufhebungen
 1
@@ -1140,7 +1157,9 @@ Gesetzes und erlässt die notwendigen Vollziehungsbestimmungen.
 2
 Bis zum Inkrafttreten der im vorliegenden Gesetz vorgesehenen
 Verordnungen und Reglemente bleiben die vom Staatsrat in Vollziehung des
-Einführungsgesetzes zum Schweizerischen Strafgesetzbuch vom 16. Mai 1990
+
+311.1
+- 20 Einführungsgesetzes zum Schweizerischen Strafgesetzbuch vom 16. Mai 1990
 erlassenen Verordnungen und Reglemente, soweit sie den vorgenannten
 Bestimmungen nicht widersprechen, in Kraft.
 Art. 69
@@ -1150,9 +1169,7 @@ Die Artikel 1 bis 58, 62 bis 64, 66 und 67 unterstehen nicht dem fakultativen
 Referendum, da sie in Anwendung eines Bundesgesetzes verordnet werden.
 2
 Die Artikel 59 bis 61 und 65 unterstehen dem fakultativen Referendum.
-
-311.1
-- 20 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 14.
+So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 14.
 September 2006.
 Der Präsident des Grossen Rates: Albert Bétrisey
 Der Chef des Parlamentsdienstes: Claude Bumann
@@ -1177,6 +1194,8 @@ Ordnungsbussen vom 13.09.2012
 4
 Fassung gemäss Dekret vom 13.12.2012
 (gültig längstens bis zum 31.12.2017)
+5
+Änderung vom 13. November 2014
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -1200,5 +1219,10 @@ Abl. Nr. 39/2012
 Abl. Nr. 51/2012
 
 1.01.2013
+
+Abl. Nr. 51/2014;
+Abl. Nr. 4/2015
+
+01.01.2015
 
 1.03.2009
