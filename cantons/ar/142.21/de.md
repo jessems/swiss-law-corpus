@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.21"
 title: "Personalgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/8997/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/8998/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2481"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Personalgesetz
 (PG)
-vom 24. Oktober 2005 (Stand 1. Januar 2014)
+vom 24. Oktober 2005 (Stand 1. Januar 2015)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 69 der Verfassung des Kantons Appenzell A.Rh. vom
@@ -65,8 +65,7 @@ b)
 
 Ausserrhodische Gesetzessammlung
 
-Angestellte, die nach den Vorschriften des Obligationenrechts beschäftigt werden, sofern die Verordnung oder der Arbeitsvertrag nichts
-Gegenteiliges vorsieht.
+Angestellte, die nach den Vorschriften des Obligationenrechts beschäftigt werden, sofern die Verordnung oder der Arbeitsvertrag nichts Gegenteiliges vorsieht.
 
 3
 
@@ -316,8 +315,8 @@ Dienstleistungen.
 Es hat vollumfängliches Einsichts- und Auskunftsrecht in sämtlichen personalrechtlichen Angelegenheiten aller Angestellten.
 5
 
-Die Verordnung regelt das Nähere. Sie kann Personaldienste vorsehen,
-die fachlich dem Personalamt unterstehen und regelt deren Aufgaben und
+Die Verordnung regelt das Nähere. Sie kann Personaldienste vorsehen, die
+fachlich dem Personalamt unterstehen und regelt deren Aufgaben und
 Pflichten. Sie kann die Arbeitgeber verpflichten, bestimmte Informationen
 dem Personalamt zu melden.
 
@@ -353,7 +352,8 @@ Art. 15
 Entstehung des Arbeitsverhältnisses
 
 Das öffentlich-rechtliche Arbeitsverhältnis entsteht mit der Unterzeichnung
-des Arbeitsvertrages durch die oder den Angestellten sowie durch den Arbeitgeber und das Personalamt.
+des Arbeitsvertrages durch die oder den Angestellten sowie durch den
+Arbeitgeber und das Personalamt.
 
 6
 
@@ -430,8 +430,8 @@ Ausserrhodische Gesetzessammlung
 
 2
 
-In begründeten Fällen kann der Regierungsrat die Verlängerung des Arbeitsverhältnisses bewilligen. Gesuche sind mindestens 6 Monate im Voraus
-einzureichen.
+In begründeten Fällen kann der Regierungsrat die Verlängerung des
+Arbeitsverhältnisses bewilligen. Gesuche sind mindestens 6 Monate im Voraus einzureichen.
 3
 
 Lehrende können im Einvernehmen mit dem Arbeitgeber das Arbeitsverhältnis bis zum Ende des Semesters weiterführen, in dem sie ordentlicherweise pensioniert werden.
@@ -453,15 +453,16 @@ ohne Kündigung auf den Beginn der vorzeitigen Pensionierung. Eine vorzeitige Pe
 4
 
 Die Leistungen richten sich nach der Verordnung über die Pensionskasse
-des Kantons Appenzell Ausserrhoden1) sowie Art. 39.
+des Kantons Appenzell Ausserrhoden2) sowie Art. 39.
 Art. 21
 
 Einvernehmliche Aufhebung
 
 1
 
-Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen zwischen Arbeitgeber und der oder dem Angestellten jederzeit aufgehoben werden. Die
-Aufhebung hat schriftlich zu erfolgen.
+Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen zwischen
+Arbeitgeber und der oder dem Angestellten jederzeit aufgehoben werden.
+Die Aufhebung hat schriftlich zu erfolgen.
 2
 
 Die Vereinbarung eines Entgeltes, wie namentlich einer Abgangsentschädigung, Austrittsleistung oder Abfindung, ist ausgeschlossen.
@@ -476,7 +477,7 @@ Invalidität
 
 Das Arbeitsverhältnis endet bei vollständiger Invalidität der oder des Angestellten ohne Kündigung mit Rechtskraft der IV-Verfügung.
 
-1)
+2)
 
 8
 
@@ -573,7 +574,8 @@ sofortiger Entscheid im öffentlichen Interesse notwendig, muss die Anhörung
 so bald als möglich nachgeholt werden.
 3
 
-Jede Kündigung hat schriftlich zu erfolgen. Die Kündigung durch den Arbeitgeber erfolgt in Form einer Verfügung.
+Jede Kündigung hat schriftlich zu erfolgen. Die Kündigung durch den
+Arbeitgeber erfolgt in Form einer Verfügung.
 Art. 28
 
 Missbräuchliche Kündigung
@@ -599,7 +601,8 @@ g)
 wegen einer Eigenschaft, die der oder dem Angestellten kraft ihrer
 oder seiner Persönlichkeit zusteht, es sei denn, diese Eigenschaft stehe in einem Zusammenhang mit dem Arbeitsverhältnis oder beeinträchtige wesentlich die Zusammenarbeit;
 weil die oder der Angestellte ein verfassungsmässiges Recht ausübt,
-es sei denn, die Rechtsausübung verletze eine Pflicht aus dem Arbeitsverhältnis oder beeinträchtige wesentlich die Zusammenarbeit;
+es sei denn, die Rechtsausübung verletze eine Pflicht aus dem
+Arbeitsverhältnis oder beeinträchtige wesentlich die Zusammenarbeit;
 ausschliesslich um die Entstehung von Ansprüchen der oder des Angestellten aus dem Arbeitsverhältnis zu vereiteln;
 weil die oder der Angestellte nach Treu und Glauben Ansprüche aus
 dem Arbeitsverhältnis geltend macht;
@@ -752,8 +755,7 @@ Die Angestellten haben Anspruch auf einen angemessenen Lohn. Die
 Höhe des Lohnes richtet sich nach der Funktionsbewertung und den individuellen Eigenschaften der Angestellten wie namentlich Qualifikation, Ausbildung, Leistung und Erfahrung.
 2
 
-Die Angestellten haben bei vergleichbarer Ausbildung, Erfahrung oder
-Leistung Anspruch auf gleichen Lohn für gleiche oder gleichwertige Arbeit.
+Die Angestellten haben bei vergleichbarer Ausbildung, Erfahrung oder Leistung Anspruch auf gleichen Lohn für gleiche oder gleichwertige Arbeit.
 3
 
 Jede Stelle wird gestützt auf die Funktionsbewertung einer bestimmten Gehaltsklasse zugeordnet. Die Besoldungsverordnung1) legt für jede Gehaltsklasse den minimalen und den maximalen Lohn fest. Die Höhe der Entlöhnung innerhalb einer bestimmten Gehaltsklasse richtet sich insbesondere
@@ -914,7 +916,10 @@ Lohnfortzahlung bei Unfall
 Die Angestellten sind nach den Vorschriften des Bundesgesetzes über die
 Unfallversicherung1) gegen die Folgen von Berufs- und Nichtberufsunfällen
 versichert.
+2
 
+Bei Arbeitsunfähigkeit infolge Unfall erhalten die Angestellten eine Lohnfortzahlung während 730 Kalendertagen pro Fall. Während der ersten 6 Monate
+beträgt die Lohnfortzahlung 100 % des Lohnes, im Anschluss daran 80 %.
 1)
 
 UVG (SR 832.20)
@@ -925,10 +930,6 @@ UVG (SR 832.20)
 
 Ausserrhodische Gesetzessammlung
 
-2
-
-Bei Arbeitsunfähigkeit infolge Unfall erhalten die Angestellten eine Lohnfortzahlung während 730 Kalendertagen pro Fall. Während der ersten 6 Monate beträgt die Lohnfortzahlung 100 % des Lohnes, im Anschluss daran
-80 %.
 3
 
 Die Prämien der Berufsunfallversicherung trägt der Kanton. Die Prämien
@@ -940,7 +941,7 @@ Lohnfortzahlung bei Mutterschaft
 1
 
 Die Lohnfortzahlung bei Mutterschaft richtet sich unter Vorbehalt von Abs.
-2 nach dem Erwerbsersatzgesetz1).
+2 nach dem Erwerbsersatzgesetz2).
 2
 
 Die Lohnfortzahlung beträgt 100 % des Lohnes und dauert 112 Kalendertage. Der Mutterschaftsurlaub beginnt frühestens 14 Kalendertage vor der voraussichtlichen Geburt des Kindes und ist zusammenhängend zu beziehen.
@@ -957,7 +958,7 @@ Lohnfortzahlung bei militärischen und ähnlichen Dienstleistungen
 Bei militärischen und ähnlichen Dienstleistungen (insbesondere Zivildienst,
 Schutzdienst, Rotkreuzdienst) erhalten Angestellte während 3 Monaten pro
 Jahr eine Lohnfortzahlung in der Höhe von 100 % des Lohnes. Nach Ablauf
-dieser Frist erhalten sie die Leistungen nach dem Erwerbsersatzgesetz2).
+dieser Frist erhalten sie die Leistungen nach dem Erwerbsersatzgesetz3).
 Art. 44
 
 Weitere Regelungen zur Lohnfortzahlung
@@ -967,19 +968,6 @@ Weitere Regelungen zur Lohnfortzahlung
 Kinder- und Ausbildungszulagen werden während der gesamten Dauer der
 Lohnfortzahlungspflicht ausgerichtet. Zulagen für ausserfamiliäre Kinderbetreuung werden während der ersten 6 Monate der Arbeitsverhinderung ausgerichtet. Die weiteren Entschädigungen sind von der Lohnfortzahlungspflicht ausgenommen, sofern diese während der Arbeitsverhinderung nicht
 trotzdem anfallen.
-
-1)
-2)
-
-16
-
-EOG (SR 834.1)
-EOG (SR 834.1)
-
-Ausserrhodische Gesetzessammlung
-
-142.21
-
 2
 
 Der Regierungsrat kann die Lohnfortzahlung kürzen oder entziehen, wenn
@@ -987,9 +975,21 @@ die oder der Angestellte:
 a)
 b)
 
+2)
+3)
+
+16
+
 die Krankheit oder den Unfall absichtlich oder grobfahrlässig herbeiführte;
 sich bewusst einer aussergewöhnlichen Gefahr oder einem Wagnis
 aussetzte.
+
+EOG (SR 834.1)
+EOG (SR 834.1)
+
+Ausserrhodische Gesetzessammlung
+
+142.21
 
 3
 
@@ -1006,8 +1006,9 @@ Zusätzliche Versicherungen
 
 1
 
-Der Kanton und die Angestellten können den Abschluss zusätzlicher Kollektiv-Versicherungen, wie namentlich einer überobligatorischen Krankenoder Unfallversicherung, vereinbaren. Die dafür anfallenden Prämien gehen
-vollumfänglich zu Lasten der oder des Angestellten.
+Der Kanton und die Angestellten können den Abschluss zusätzlicher
+Kollektiv-Versicherungen, wie namentlich einer überobligatorischen Kranken- oder Unfallversicherung, vereinbaren. Die dafür anfallenden Prämien
+gehen vollumfänglich zu Lasten der oder des Angestellten.
 IV. Weitere Leistungen
 Art. 46
 
@@ -1034,6 +1035,14 @@ Auch bei mehrmaliger Auszahlung entsteht kein Rechtsanspruch auf Ausrichtung ein
 
 Die Besoldungsverordnung1) regelt das Nähere.
 
+Art. 47
+
+Dienstaltersgeschenk
+
+1
+
+Angestellte erhalten nach Vollendung des 10., 20., 30. und 40. Dienstjahres als Anerkennung ein Dienstaltersgeschenk.
+
 1)
 
 BVO (bGS 142.211)
@@ -1041,18 +1050,14 @@ BVO (bGS 142.211)
 17
 
 142.21
-Art. 47
+2
 
 Ausserrhodische Gesetzessammlung
 
-Dienstaltersgeschenk
+Es beträgt *
 
-1
-
-Angestellte erhalten nach Vollendung des 10., 20., 30. und 40. Dienstjahres als Anerkennung ein Dienstaltersgeschenk.
-2
-
-Es beträgt entweder 10 Arbeitstage bezahlter Ferien und 1/24 des Jahreslohnes oder 20 Arbeitstage bezahlter Ferien.
+a) * für Lehrende entweder 1/12 des Jahreslohns oder 20 Arbeitstage bezahlter Ferien während der Unterrichtszeit;
+b) * für alle anderen Mitarbeitenden entweder 10 Arbeitstage bezahlter Ferien und 1/24 des Jahreslohns oder 20 Arbeitstage bezahlter Ferien.
 3
 
 Die individuelle Höhe des Dienstaltersgeschenkes bemisst sich nach dem
@@ -1062,7 +1067,7 @@ durchschnittlichen Beschäftigungsgrad der letzten 10 Jahre.
 Dienstaltersgeschenke werden nur an Angestellte in ungekündigter Stellung ausgerichtet.
 5
 
-Die Besoldungsverordnung1) regelt das Nähere.
+Die Besoldungsverordnung2) regelt das Nähere.
 
 Art. 48
 
@@ -1080,8 +1085,9 @@ hinterbliebene minderjährige Kinder, sofern keine Auszahlung nach
 lit. a erfolgt.
 2
 
-Führt der Todesfall bei den anspruchsberechtigten Hinterbliebenen zu einer finanziellen Notlage, so kann der Regierungsrat auf Gesuch die Dauer
-der Leistungen bis auf 6 Monate ausdehnen. Der Regierungsrat entscheidet
+Führt der Todesfall bei den anspruchsberechtigten Hinterbliebenen zu einer
+finanziellen Notlage, so kann der Regierungsrat auf Gesuch die Dauer der
+Leistungen bis auf 6 Monate ausdehnen. Der Regierungsrat entscheidet
 endgültig.
 V. Ferien, Feiertage, Freitage und Urlaub
 Art. 49
@@ -1102,7 +1108,7 @@ b)
 2
 
 Der Ferienanspruch nach Abs. 1 lit. b entsteht ab Beginn des Kalenderjahres, in welchem die oder der Angestellte das 50. Altersjahr vollendet.
-1)
+2)
 
 18
 
@@ -1167,9 +1173,8 @@ Als Urlaub gilt jede auf Gesuch hin bewilligte Arbeitsabwesenheit. Das Gesuch um
 einzureichen. Der Arbeitgeber kann die Bewilligung des Urlaubes an Bedingungen knüpfen.
 2
 
-Der Arbeitgeber kann in Absprache mit dem Personalamt der oder dem
-Angestellten unbezahlten Urlaub bis maximal 6 Monate gewähren, sofern
-dies ohne Störung des Betriebsablaufes möglich ist.
+Der Arbeitgeber kann in Absprache mit dem Personalamt der oder dem Angestellten unbezahlten Urlaub bis maximal 6 Monate gewähren, sofern dies
+ohne Störung des Betriebsablaufes möglich ist.
 19
 
 142.21
@@ -1181,8 +1186,8 @@ Ausserrhodische Gesetzessammlung
 Bezahlten oder teilweise bezahlten Urlaub bewilligt der Arbeitgeber in Absprache mit dem Personalamt. Die Angestellten haben sich allfällige Lohnersatzzahlungen an den Lohn anrechnen zu lassen.
 4
 
-Während eines unbezahlten Urlaubes besteht in der Regel kein Versicherungsschutz. Die Dauer eines unbezahlten Urlaubes führt weder zu einem
-Ferienanspruch noch wird diese bei der Berechnung des Dienstalters hinzugezählt.
+Während eines unbezahlten Urlaubes besteht in der Regel kein Versicherungsschutz. Die Dauer eines unbezahlten Urlaubes führt weder zu einem Ferienanspruch noch wird diese bei der Berechnung des Dienstalters
+hinzugezählt.
 Art. 54
 
 Urlaub – im Besonderen
@@ -1198,7 +1203,8 @@ Für längere internationale Einsätze kann Angestellten bezahlter Urlaub
 gewährt werden.
 3
 
-Für die Aus- und Weiterbildung für Tätigkeiten im Rahmen ausserschulischer Jugendarbeit sowie für unentgeltliche Einsätze in diesem Bereich erhalten Angestellte bis zum vollendeten 30. Altersjahr insgesamt bis zu 5 Arbeitstage bezahlten Urlaub pro Kalenderjahr.
+Für die Aus- und Weiterbildung für Tätigkeiten im Rahmen ausserschulischer Jugendarbeit sowie für unentgeltliche Einsätze in diesem Bereich erhalten Angestellte bis zum vollendeten 30. Altersjahr insgesamt bis zu 5
+Arbeitstage bezahlten Urlaub pro Kalenderjahr.
 4
 
 Das Verfahren richtet sich nach Art. 53.
@@ -1290,9 +1296,9 @@ Arbeitszeugnis und Arbeitsbestätigung
 1
 
 Die Angestellten können vom Arbeitgeber jederzeit sowie bei Beendigung
-des Arbeitsverhältnisses ein Arbeitszeugnis verlangen, welches sich über
-die Art und Dauer des Arbeitsverhältnisses sowie über die Leistungen und
-das Verhalten der oder des Angestellten ausspricht.
+des Arbeitsverhältnisses ein Arbeitszeugnis verlangen, welches sich über die
+Art und Dauer des Arbeitsverhältnisses sowie über die Leistungen und das
+Verhalten der oder des Angestellten ausspricht.
 2
 
 Auf Verlangen hat sich das Zeugnis auf Angaben über die Art und Dauer
@@ -1351,7 +1357,8 @@ Die Verordnung regelt das Nähere und kann verschiedene Arbeitszeitmodelle vorse
 3
 
 Die Departementsvorsteherinnen und -vorsteher sowie die Leiterinnen und
-Leiter der Stabsstellen des Regierungsrates legen für ihre Bereiche die Arbeitszeitmodelle fest.
+Leiter der Stabsstellen des Regierungsrates legen für ihre Bereiche die
+Arbeitszeitmodelle fest.
 
 22
 
@@ -1460,14 +1467,16 @@ vor, wenn die Gefahr eines Interessenkonfliktes besteht oder ein Teil der ordent
 4
 
 Der Regierungsrat kann die Bewilligung mit Auflagen, wie namentlich der
-Kompensation beanspruchter Arbeitszeit, der Abgabe von Nebeneinkommen oder der Reduktion des Beschäftigungsgrades, verknüpfen.
+Kompensation beanspruchter Arbeitszeit, der Abgabe von Nebeneinkommen
+oder der Reduktion des Beschäftigungsgrades, verknüpfen.
 Art. 66
 
 Besondere Verpflichtungen
 
 1
 
-Sofern ein überwiegendes öffentliches Interesse besteht, können im Arbeitsvertrag besondere Verpflichtungen vorgesehen werden, namentlich:
+Sofern ein überwiegendes öffentliches Interesse besteht, können im
+Arbeitsvertrag besondere Verpflichtungen vorgesehen werden, namentlich:
 a)
 b)
 c)
@@ -1502,7 +1511,8 @@ Die Bearbeitung von Daten richtet sich nach dem Datenschutzgesetz1).
 
 2
 
-Bei einem Versicherungsverhältnis des Kantons mit privaten Versicherungsgesellschaften ist er befugt, die für die Bearbeitung der Versicherungsfälle erforderlichen Daten der Gesellschaft bekannt zu geben. Diese hat sicherzustellen, dass die Daten nicht zweckentfremdet werden.
+Bei einem Versicherungsverhältnis des Kantons mit privaten Versicherungsgesellschaften ist er befugt, die für die Bearbeitung der Versicherungsfälle erforderlichen Daten der Gesellschaft bekannt zu geben.
+Diese hat sicherzustellen, dass die Daten nicht zweckentfremdet werden.
 IV. Massnahmen bei ungenügender Leistung oder Pflichtverletzung (4.4.)
 Art. 69
 1
@@ -1826,6 +1836,9 @@ Beschluss
 10.06.2013
 10.06.2013
 10.06.2013
+24.03.2014
+24.03.2014
+24.03.2014
 
 30
 
@@ -1838,6 +1851,9 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 Art. 48 Abs. 1, abis)
@@ -1848,6 +1864,9 @@ Art. 38 Abs. 3
 Art. 38 Abs. 4
 Art. 38 Abs. 5
 Art. 38 Abs. 6
+Art. 47 Abs. 2
+Art. 47 Abs. 2, a)
+Art. 47 Abs. 2, b)
 
 Änderung
 eingefügt
@@ -1858,6 +1877,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+eingefügt
+eingefügt
 
 Lf. Nr. / Abl.
 999 / 2007, S. 837
@@ -1868,6 +1890,9 @@ Lf. Nr. / Abl.
 1246 / 2013, S. 697
 1246 / 2013, S. 697
 1246 / 2013, S. 697
+1271 / 2014, S. 351
+1271 / 2014, S. 351
+1271 / 2014, S. 351
 
 Ausserrhodische Gesetzessammlung
 
@@ -1882,6 +1907,9 @@ Art. 38 Abs. 3
 Art. 38 Abs. 4
 Art. 38 Abs. 5
 Art. 38 Abs. 6
+Art. 47 Abs. 2
+Art. 47 Abs. 2, a)
+Art. 47 Abs. 2, b)
 Art. 48 Abs. 1, abis)
 
 Beschluss
@@ -1892,6 +1920,9 @@ Beschluss
 10.06.2013
 10.06.2013
 10.06.2013
+24.03.2014
+24.03.2014
+24.03.2014
 20.08.2007
 
 Inkrafttreten
@@ -1902,6 +1933,9 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2008
 
 Änderung
@@ -1912,6 +1946,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+eingefügt
+eingefügt
 eingefügt
 
 Lf. Nr. / Abl.
@@ -1922,6 +1959,9 @@ Lf. Nr. / Abl.
 1246 / 2013, S. 697
 1246 / 2013, S. 697
 1246 / 2013, S. 697
+1271 / 2014, S. 351
+1271 / 2014, S. 351
+1271 / 2014, S. 351
 999 / 2007, S. 837
 
 31
