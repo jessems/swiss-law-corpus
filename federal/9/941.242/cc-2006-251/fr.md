@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/251"
 title: "Ordonnance du DFJP du 19 mars 2006 sur les instruments mesureurs des gaz d'échappement des moteurs à combustion (OIGE)"
 short: "OIGE"
 lang: "fr"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-251-20140301-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-251-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFJP
 sur les instruments mesureurs des gaz d’échappement
 des moteurs à combustion1
 (OIGE)
-du 19 mars 2006 (Etat le 1er mars 2014)
+du 19 mars 2006 (Etat le 1er janvier 2015)
 
 Le Département fédéral de justice et police (DFJP),
 vu les art. 5, al. 2, 8, al. 2, 11, al. 2, 16, al. 2, 17, al. 2, 24, al. 3, et 33
@@ -190,34 +190,22 @@ c.
 déclaration de conformité sur la base d’une assurance complète de la qualité
 et d’un contrôle de la conception (module H1).
 
-Art. 6
+Art. 616
 
-Procédures de maintien de la stabilité de mesure
+Procédure de maintien de la stabilité de mesure
 
-Les instruments mesureurs des composants gazeux sont soumis aux procédures
-suivantes destinées à assurer le maintien de la stabilité de mesure:
+Les instruments mesureurs des composants gazeux sont soumis à une vérification
+ultérieure selon l’annexe 7, ch. 1, de l’ordonnance sur les instruments de mesure et
+l’annexe 3, ch. 1, de la présente ordonnance, effectuée annuellement par les offices
+cantonaux de vérification.
 
 15
-
-a.
-
-vérification ultérieure selon l’annexe 7, ch. 1, de l’ordonnance sur les instruments de mesure et l’annexe 3, ch. 1, de la présente ordonnance, effectuée
-annuellement par les offices cantonaux de vérification;
-
-b.
-
-entretien selon l’annexe 7, ch. 7, de l’ordonnance sur les instruments de
-mesure et l’annexe 3, ch. 2, de la présente ordonnance, effectué au minimum
-une fois par an par une personne compétente, et
-
-c.
-
-ajustage, selon l’annexe 7, ch. 8, de l’ordonnance sur les instruments de
-mesure et l’annexe 3, ch. 3, de la présente ordonnance, effectué au minimum
-une fois par an par une personne compétente.
+16
 
 Introduite par le ch. I de l’O du DFJP du 22 août 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 5371).
+Nouvelle teneur selon le ch. I de l’O du DFJP du 19 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4551).
 
 3
 
@@ -241,24 +229,15 @@ Art. 8
 Procédures de mise sur le marché
 
 Les instruments mesureurs de fumée de diesel sont soumis à une approbation ordinaire et à une vérification initiale selon l’annexe 5 de l’ordonnance sur les instruments de mesure.
-Art. 9
+Art. 917
 
-Procédures de maintien de la stabilité de mesure
+Procédure de maintien de la stabilité de mesure
 
-Les instruments mesureurs de fumée de diesel sont soumis aux procédures suivantes
-destinées à assurer le maintien de la stabilité de mesure:
-a.
+Les instruments mesureurs de fumée de diesel sont soumis à une vérification ultérieure selon l’annexe 7, ch. 1, de l’ordonnance sur les instruments de mesure et
+l’annexe 3, ch. 1, de la présente ordonnance, effectuée annuellement par les offices
+cantonaux de vérification.
 
-vérification ultérieure selon l’annexe 7, ch. 1, de l’ordonnance sur les instruments de mesure et l’annexe 3, ch. 1, de la présente ordonnance, effectuée
-annuellement par les offices cantonaux de vérification, et
-
-b.
-
-entretien selon l’annexe 7, ch. 7, de l’ordonnance sur les instruments de
-mesure et l’annexe 3, ch. 2, de la présente ordonnance, effectué au minimum
-une fois par an par une personne compétente.
-
-Section 3a16
+Section 3a18
 Instruments mesureurs des nanoparticules des moteurs à combustion
 Art. 9a
 
@@ -273,28 +252,32 @@ Procédures de mise sur le marché
 
 La conformité des instruments mesureurs des nanoparticules des moteurs à combustion avec les exigences prévues à l’art. 9a est évaluée et certifiée à l’aide des procédures ci-après, conformément à l’annexe 2 de l’ordonnance sur les instruments de
 mesure:
-a.
 
-16
+17
+18
 
 4
 
+a.
+
 examen de type (module B); et
 
+b.
+
+déclaration de conformité au type sur la base d’une vérification du produit
+(module F).
+
+Nouvelle teneur selon le ch. I de l’O du DFJP du 19 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4551).
 Introduite le ch. I de l’O du DFJP du 22 août 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 5371).
 
 Instruments mesureurs des gaz d’échappement des moteurs à combustion.
 O du DFJP
 
-b.
+Art. 9c
 
 941.242
-
-déclaration de conformité au type sur la base d’une vérification du produit
-(module F).
-
-Art. 9c
 
 Procédures de maintien de la stabilité de mesure
 
@@ -344,14 +327,18 @@ Erreurs maximales tolérées lors des contrôles
 Art. 11
 Pour les contestations au sens de l’art. 29, al. 1, de l’ordonnance sur les instruments
 de mesure ou pour les contrôles officiels d’instruments de mesure autres que la
+vérification, les erreurs maximales tolérées fixées aux annexes 1, 2 et 4 de la présente ordonnance sont applicables.19
+
+19
+
+Nouvelle teneur selon le ch. I de l’O du DFJP du 22 août 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 5371).
 
 5
 
 941.242
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
-vérification, les erreurs maximales tolérées fixées aux annexes 1, 2 et 4 de la présente ordonnance sont applicables.17
 
 Section 6
 
@@ -361,7 +348,7 @@ Art. 12
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 20 octobre 1993 sur les instruments mesureurs des gaz d’échappement des moteurs à combustion (OAGE)18 est abrogée.
+L’ordonnance du 20 octobre 1993 sur les instruments mesureurs des gaz d’échappement des moteurs à combustion (OAGE)20 est abrogée.
 Art. 13
 
 Dispositions transitoires
@@ -382,13 +369,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 30 octobre 2006.
 
-17
-18
+20
 
 6
 
-Nouvelle teneur selon le ch. I de l’O du DFJP du 22 août 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 5371).
 [RO 1993 2985, 1998 1796 art. 1 ch. 23]
 
 Instruments mesureurs des gaz d’échappement des moteurs à combustion.
@@ -404,30 +388,29 @@ des composants gazeux
 A
 
 Définitions et explications
+
 Instruments mesureurs des composants gazeux
-Un instrument mesureur des composants gazeux est un instrument de mesure
-servant à déterminer les titres volumiques de certains composants des gaz
-d’échappement d’un véhicule à moteur à allumage commandé au niveau
-d’humidité de l’échantillon analysé.
-Ces composants gazeux sont le monoxyde de carbone (CO), le dioxyde de
-carbone (CO2), l’oxygène (O2) et les hydrocarbures (HC).
-La teneur en hydrocarbures doit être exprimée en équivalent n-hexane
-(C6H14), mesurée à l’aide de techniques d’absorption proches de
-l’infrarouge.
-Les titres volumiques des composants gazeux sont exprimés en % (% vol)
-pour le CO, le CO2 et l’O2 et en parties par million (ppm vol) pour les HC19.
+Un instrument mesureur des composants gazeux est un instrument de mesure servant
+à déterminer les titres volumiques de certains composants des gaz d’échappement
+d’un véhicule à moteur à allumage commandé au niveau d’humidité de l’échantillon
+analysé.
+Ces composants gazeux sont le monoxyde de carbone (CO), le dioxyde de carbone
+(CO2), l’oxygène (O2) et les hydrocarbures (HC).
+La teneur en hydrocarbures doit être exprimée en équivalent n-hexane (C6H14),
+mesurée à l’aide de techniques d’absorption proches de l’infrarouge.
+Les titres volumiques des composants gazeux sont exprimés en % (% vol) pour le
+CO, le CO2 et l’O2 et en parties par million (ppm vol) pour les HC21.
 Valeur lambda
-Lambda est une valeur sans dimension, représentative de l’efficacité de
-combustion d’un moteur en termes de rapport air/carburant dans les gaz
-d’échappement. Il est déterminé à l’aide d’une formule normalisée de référence.
-La valeur lambda est déterminée par un instrument mesureur des composants gazeux à partir des titres volumiques des composants gazeux.
+Lambda est une valeur sans dimension, représentative de l’efficacité de combustion
+d’un moteur en termes de rapport air/carburant dans les gaz d’échappement. Il est
+déterminé à l’aide d’une formule normalisée de référence.
+La valeur lambda est déterminée par un instrument mesureur des composants gazeux
+à partir des titres volumiques des composants gazeux.
 
 B
-
-Exigences métrologiques
-
 1
 
+Exigences métrologiques
 Classes d’instrument
 
 1.1
@@ -435,12 +418,22 @@ Classes d’instrument
 Deux classes, 0 et I, sont définies pour les instruments mesureurs des composants gazeux. Les étendues de mesure minimales pertinentes pour ces
 classes sont indiquées au tableau 1.
 Classes et étendues de mesure
-Paramètre
 
-19
+21
 
 Tableau 1
+
+Paramètre
+
 Classes 0 et I
+
+titre en CO
+
+de 0 à 5 % vol
+
+titre en CO2
+
+de 0 à 16 % vol
 
 La fraction de quantité de matière (titre molaire) des composants des gaz d’échappement
 est considérée, dans la présente ordonnance, comme égale à leur fraction volumique
@@ -454,13 +447,9 @@ est considérée, dans la présente ordonnance, comme égale à leur fraction vo
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-titre en CO
+Paramètre
 
-de 0 à 5 % vol
-
-titre en CO2
-
-de 0 à 16 % vol
+Classes 0 et I
 
 titre en HC
 
@@ -510,7 +499,6 @@ ch. 1.1, de l’ordonnance sur les instruments de mesure, est la plus grande des
 deux valeurs indiquées au tableau 2. Les valeurs absolues sont exprimées en
 % vol ou en ppm vol; les valeurs en % sont des pourcentages de la valeur
 vraie.
-
 Erreurs maximales tolérées
 
 8
@@ -542,32 +530,31 @@ titre en CO2
 titre en HC
 
 ± 10 ppm vol
+±5%
 
 ± 12 ppm vol
+±5%
+
+titre en O2
+
+± 0,1 % vol
+±5%
+
+± 0,1 % vol
+±5%
 
 941.242
 
 Instruments mesureurs des gaz d’échappement des moteurs à combustion.
 O du DFJP
 
-titre en O2
 3.2
-
-±5%
-
-±5%
-
-± 0,1 % vol
-±5%
-
-± 0,1 % vol
-±5%
 
 L’erreur maximale tolérée pour le calcul de la valeur lambda est 0,3 %. La
 valeur réelle conventionnelle est calculée selon la formule définie au point
 5.3.7.3 de l’annexe I de la directive 98/69/CE du Parlement européen et du
 Conseil relative aux mesures à prendre contre la pollution de l’air par les
-émissions des véhicules à moteur et modifiant la directive 70/220/CEE20.
+émissions des véhicules à moteur et modifiant la directive 70/220/CEE22.
 A cette fin, les valeurs indiquées par l’instrument sont utilisées pour les
 calculs.
 
@@ -617,7 +604,8 @@ HC
 
 1 ppm vol
 
-* 0,01 % vol pour les valeurs mesurées inférieures ou égales à 4 % vol, sinon 0,1 % vol.
+* 0,01 % vol pour les valeurs mesurées inférieures ou égales à 4 % vol, sinon 0,1 %
+vol.
 
 La valeur lambda doit être affichée avec une résolution de 0,001.
 5.2
@@ -631,8 +619,11 @@ gaz applicable.
 Pour mesurer le CO, le CO2 et les HC, l’instrument, y compris le système
 spécifique de circulation du gaz, doit indiquer 95 % de la valeur finale
 déterminée avec des gaz pour étalonnage dans les 15 s qui suivent un changement à partir d’un gaz à teneur zéro, par exemple l’air frais. Pour mesurer
+le O2, l’instrument utilisé dans des conditions similaires doit indiquer une
+valeur s’écartant de moins de 0,1 % vol de zéro dans les 60 s qui suivent un
+passage d’air frais à un gaz sans oxygène.
 
-20
+22
 
 JO L 350 du 28.12.1998, p. 17.
 
@@ -642,9 +633,6 @@ JO L 350 du 28.12.1998, p. 17.
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-le O2, l’instrument utilisé dans des conditions similaires doit indiquer une
-valeur s’écartant de moins de 0,1 % vol de zéro dans les 60 s qui suivent un
-passage d’air frais à un gaz sans oxygène.
 5.4
 
 Les composants des gaz d’échappement autres que les composants dont les
@@ -710,14 +698,14 @@ Exigences
 1.1
 
 Les instruments mesureurs de fumée de diesel doivent permettre d’obtenir
-les mêmes résultats que ceux des opacimètres destinés à la mesure en accélération libre prévue par la directive 72/306/CEE21 et le règlement ECE no
-2422.
+les mêmes résultats que ceux des opacimètres destinés à la mesure en accélération libre prévue par la directive 72/306/CEE23 et le règlement ECE no
+2424.
 
 1.2
 
 Les exigences afférentes à la construction et aux caractéristiques métrologiques des instruments mesureurs de fumée de diesel mentionnées à l’art. 7
 sont satisfaites si les instruments répondent aux exigences de la norme ISO
-1161423 et aux dispositions suivantes.
+1161425 et aux dispositions suivantes.
 
 2
 
@@ -750,11 +738,11 @@ transmission des données entre l’instrument de mesure et l’imprimante doit
 être conçue de telle manière que les résultats ne puissent pas être altérés. Il
 ne doit pas être possible d’imprimer un document pour utilisation légale si le
 
-21
-
-22
-
 23
+
+24
+
+25
 
 Directive no 72/306 du Conseil, du 2 août 1972, concernant le rapprochement des
 législations des Etats membres relatives aux mesures à prendre contre les émissions de
@@ -763,10 +751,10 @@ JO L 190 du 20.8.1972, p. 1, modifiée par les directives 89/491/CEE (JO L 238 d
 15.8.1989, p. 43) et 97/20/CE (JO L 125 du 16.5.1997, p. 21).
 Commission économique pour l’Europe (ECE): «Accord du 20 mars 1958 concernant
 l’adoption de conditions uniformes d’homologation et la reconnaissance réciproque de
-l’homologation des équipements et pièces de véhicules à moteurs», additif 23: Règlement
-no 24 du 20 avril 1986 à annexer à l’Accord.
-Des renseignements sur le Règlement ECE no 24 peuvent être obtenus auprès de l’Office
-fédéral de métrologie (METAS), 3003 Berne-Wabern.
+l’homologation des équipements et pièces de véhicules à moteurs», additif 23: R no 24 du
+20 avril 1986 à annexer à l’Accord.
+Des renseignements sur le R ECE no 24 peuvent être obtenus auprès de l’Office fédéral de
+métrologie (METAS), 3003 Berne-Wabern.
 Norme internationale ISO 11614, «Moteurs alternatifs à combustion interne à allumage
 par compression – Appareillage de mesure de l’opacité et du coefficient d’absorption de
 la lumière des gaz d’échappement», édition 1999-09-01.
@@ -812,8 +800,7 @@ sont de:
 
 4.2
 
-Lors d’un contrôle statique de l’instrument avec un système externe (contrôle de la linéarité conformément à ISO 11614, ch. 7.3.5), les écarts maximaux
-par rapport à une valeur définie de k sont de:
+Lors d’un contrôle statique de l’instrument avec un système externe (contrôle de la linéarité conformément à ISO 11614, ch. 7.3.5), les écarts maximaux par rapport à une valeur définie de k sont de:
 – ± 0,05 m-1 si k ≤ 2 m-1;
 – ± 0,025 · k si k > 2 m-1.
 
@@ -826,8 +813,9 @@ Mesure officielle
 La procédure en mode «mesure officielle» doit se faire conformément à la
 norme ISO 11614, ch. 9.4, et 10.1.6, let. d. En plus, la condition suivante
 doit être remplie, tant pour le ralenti que pour le régime de régulation à vide:
-la différence entre le plus grand et le plus petit nombre de tours/min des quatre mesures considérées n’excède pas la plus grande valeur entre 100 min-1
-et 10 % de la valeur moyenne des quatre mesures.
+la différence entre le plus grand et le plus petit nombre de tours/min des
+quatre mesures considérées n’excède pas la plus grande valeur entre
+100 min-1 et 10 % de la valeur moyenne des quatre mesures.
 
 5.2
 
@@ -849,30 +837,48 @@ officielle doit être clairement invalidée.
 
 6
 
-Données à inscrire sur les instruments mesureurs de fumée de diesel
-En complément de l’annexe 1, ch. 9.1, de l’ordonnance sur les instruments
-de mesure, les données supplémentaires suivantes doivent être inscrites sur
-tous les composants de l’instrument:
-– l’année de fabrication;
-– le sigle d’approbation et le numéro d’ordre;
-– le numéro de série de l’instrument;
-– la longueur optique effective L de la cellule de mesure.
+Données à inscrire sur les instruments mesureurs de fumée de
+diesel
+
+En complément de l’annexe 1, ch. 9.1, de l’ordonnance sur les instruments de mesure, les données supplémentaires suivantes doivent être inscrites sur tous les composants de l’instrument:
+–
+
+l’année de fabrication;
+
+–
+
+le sigle d’approbation et le numéro d’ordre;
+
+–
+
+le numéro de série de l’instrument;
+
+–
+
+la longueur optique effective L de la cellule de mesure.
 
 7
 
 Mode d’emploi et d’entretien
-En complément de l’annexe 1, ch. 9.3, de l’ordonnance sur les instruments
-de mesure, le mode d’emploi et d’entretien doit également inclure:
-– la procédure d’une mesure officielle; celle-ci se base en particulier sur
-la directive 72/306/CEE24 ou sur le règlement CEE no 2425 et comprend
-en particulier le conditionnement du moteur, le nettoyage du système
+
+En complément de l’annexe 1, ch. 9.3, de l’ordonnance sur les instruments de mesure, le mode d’emploi et d’entretien doit également inclure:
+
+26
+
+27
+
+–
+
+la procédure d’une mesure officielle; celle-ci se base en particulier sur la directive 72/306/CEE26 ou sur le règlement CEE no 2427 et comprend en particulier le conditionnement du moteur, le nettoyage du système
 d’échappement et la manière de procéder pour une accélération libre;
-– si nécessaire, les catégories de véhicules diesel qui peuvent être officiellement mesurées avec l’instrument mesureur de fumée de diesel;
-– si plusieurs sondes existent, les conditions d’utilisation de chaque sonde.
 
-24
+–
 
-25
+si nécessaire, les catégories de véhicules diesel qui peuvent être officiellement mesurées avec l’instrument mesureur de fumée de diesel;
+
+–
+
+si plusieurs sondes existent, les conditions d’utilisation de chaque sonde.
 
 Directive no 72/306 du Conseil, du 2 août 1972, concernant le rapprochement des
 législations des Etats membres relatives aux mesures à prendre contre les émissions de
@@ -881,10 +887,10 @@ JO L 190 du 20.8.1972, p. 1, modifiée par les directives 89/491/CEE (JO L 238 d
 15.8.1989, p. 43) et 97/20/CE (JO L 125 du 16.5.1997, p. 21).
 Commission économique pour l’Europe (ECE): «Accord du 20 mars 1958 concernant
 l’adoption de conditions uniformes d’homologation et la reconnaissance réciproque de
-l’homologation des équipements et pièces de véhicules à moteurs», additif 23: Règlement
-no 24 du 20 avril 1986 à annexer à l’Accord.
-Des renseignements sur le Règlement ECE no 24 peuvent être obtenus auprès de l’Office
-fédéral de métrologie (METAS), 3003 Berne-Wabern.
+l’homologation des équipements et pièces de véhicules à moteurs», additif 23: R no 24 du
+20 avril 1986 à annexer à l’Accord.
+Des renseignements sur le R ECE no 24 peuvent être obtenus auprès de l’Office fédéral de
+métrologie (METAS), 3003 Berne-Wabern.
 
 13
 
@@ -892,24 +898,20 @@ fédéral de métrologie (METAS), 3003 Berne-Wabern.
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe 326
+Annexe 328
 (art. 6 et 9)
 
-Procédures de maintien de la stabilité de mesure
-pour les instruments mesureurs des composants gazeux
-et les instruments mesureurs de fumée de diesel
+Vérification ultérieure des instruments mesureurs
+des composants gazeux et des instruments mesureurs
+de fumée de diesel
 1
-
-Vérification ultérieure
-
-1.1
 
 Les instruments mesureurs des composants gazeux et les instruments mesureurs de fumée de diesel doivent être vérifiés dans les conditions usuelles
 d’emploi. Si les conditions métrologiques le permettent, l’examen doit se
 faire au lieu d’utilisation. L’examen de parties isolées d’appareils n’est autorisé qu’en cas d’extrême nécessité. L’Institut fédéral de métrologie détermine la procédure de vérification ultérieure au cas par cas selon le type
 d’instrument mesureur.
 
-1.2
+2
 
 Tout instrument mesureur dont les caractéristiques métrologiques sont
 fortement détériorées ou dont l’obligation d’entretien selon l’art. 10, let. b,
@@ -919,86 +921,19 @@ l’imprimante ou dans le scellage de l’alimentation. L’office de vérificat
 compétent fixe un délai raisonnable pour la remise en état par une personne
 compétente.
 
-2
-
-Entretien
-
-2.1
-
-Les informations sur le fonctionnement des instruments mesureurs des
-composants gazeux et des instruments mesureurs de fumée de diesel selon
-l’annexe 1, ch. 9.3, de l’ordonnance sur les instruments de mesure doivent
-contenir en particulier des indications détaillées sur l’obligation d’entretien
-du détenteur, sur tous les travaux d’entretien ainsi que sur l’intervalle et la
-preuve de l’exécution de ceux-ci.
-
-2.2
-
-Tous les travaux d’entretien selon les informations sur le fonctionnement
-doivent être effectués correctement. Par ailleurs, tant l’étendue que les délais
-doivent être respectés.
-
-2.3
-
-L’exécution de tous les travaux d’entretien doit être prouvée dans un document d’entretien. Celui-ci contient en particulier une identification de
-l’instrument, la date, une courte description des travaux effectués,
-l’identification et la signature de la personne qui a effectué les travaux.
-
-2.4
-
-Les instruments de mesure et d’examen spéciaux à utiliser pour l’entretien
-des instruments mesureurs doivent être rattachés aux étalons nationaux.
-
-26
+28
 
 14
 
-Mise à jour par le ch. I de l’O du DFJP du 22 août 2012 (RO 2012 5371) et le ch. I 14 de
-l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales en métrologie), en vigueur depuis
-le 1er janv. 2013 (RO 2012 7183).
+Nouvelle teneur selon le ch. II de l’O du DFJP du 19 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4551).
+
+941.242
 
 Instruments mesureurs des gaz d’échappement des moteurs à combustion.
 O du DFJP
 
-941.242
-
-3
-
-Ajustage
-
-3.1
-
-L’ajustage des instruments mesureurs des composants gazeux doit être fait
-par une personne compétente à l’aide d’un mélange étalon de gaz certifié selon la norme ISO 3930/OIML R 9927, annexe B (Gaz d’étalonnage). Ce mélange de gaz doit se composer des fractions de quantité de matière suivantes:
-1,5 % de CO, 11 % de CO2 et 600 ppm de propane; le reste doit être de
-l’azote.
-
-3.2
-
-Le fabriquant fixe la procédure d’ajustage et sa périodicité dans le mode
-d’emploi. L’ajustage doit avoir lieu au moins une fois par an.
-
-3.3
-
-L’ajustage de la valeur HC se fait avec du propane au lieu de l’hexane. La
-fraction volumique de propane doit être multipliée par le facteur d’équivalence propane (PEF) pour correspondre à l’indication HC de l’instrument en
-équivalent n-hexane. Ce facteur PEF est une valeur caractéristique de la cellule de mesure et il doit figurer en permanence et bien en évidence sur
-l’instrument ou pouvoir être facilement affiché.
-
-27
-
-Norme Internationale ISO 3930 – Recommandation Internationale OIML R 99,
-«Instruments de mesure des gaz d’échappement des véhicules», Edition ISO/OIML 2000.
-Des renseignements sur cette recommandation OIML peuvent être obtenus auprès de
-l’Office fédéral de métrologie (METAS), 3003 Berne-Wabern.
-
-15
-
-941.242
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
-Annexe 428
+Annexe 429
 (art. 9a et 9c)
 
 Exigences spécifiques afférentes aux instruments mesureurs
@@ -1006,26 +941,27 @@ des nanoparticules des moteurs à combustion
 A
 
 Définitions et explications
+
 Diamètre de mobilité
-Diamètre d’une particule qui, lors du mesurage dans un analyseur de mobilité selon la norme ISO 15900:200929, présente la même mobilité électrique
-qu’une particule de forme sphérique dont le diamètre est connu.
+Diamètre d’une particule qui, lors du mesurage dans un analyseur de mobilité selon
+la norme ISO 15900:200930, présente la même mobilité électrique qu’une particule
+de forme sphérique dont le diamètre est connu.
 Nanoparticules
-Composants solides, à base de carbone, contenus dans les gaz d’échappement du pot catalytique des moteurs à combustion.
+Composants solides, à base de carbone, contenus dans les gaz d’échappement du pot
+catalytique des moteurs à combustion.
 Les particules présentent un diamètre de mobilité allant de 20 nm à 300 nm.
 Les parties condensées ne sont pas qualifiées de nanoparticules.
 Concentration numérique de particules
-Nombre de nanoparticules mesuré par unité de volume, indiqué par centimètre cube (cm3).
+Nombre de nanoparticules mesuré par unité de volume, indiqué par centimètre cube
+(cm3).
 Efficience E
-Quotient de la concentration numérique de particules indiquée et de la
-concentration numérique de particules mesurée à l’entrée de l’instrument
-mesureur.
+Quotient de la concentration numérique de particules indiquée et de la concentration
+numérique de particules mesurée à l’entrée de l’instrument mesureur.
 
 B
-
-Exigences métrologiques
-
 1
 
+Exigences métrologiques
 Etendue de mesure
 
 1.1
@@ -1038,11 +974,9 @@ au minimum entre 5 × 104 cm–3 et 5 × 106 cm–3.
 Pour les valeurs de mesure situées en dehors de l’étendue de mesure,
 l’instrument mesureur doit indiquer si la valeur mesurée est inférieure ou
 
-28
-
 29
 
-16
+30
 
 Introduite par le ch. II de l’O du DFJP du 22 août 2012 (RO 2012 5371). Mise à jour
 selon le ch. I de l’O du DFJP du 30 janv. 2013, en vigueur depuis le 1er mars 2014
@@ -1052,17 +986,20 @@ La norme peut être obtenue auprès de l’Association suisse de normalisation (
 8400 Winterthour. La norme peut aussi être consultée gratuitement auprès de l'Institut
 fédéral de métrologie, 3003 Berne.
 
+15
+
 941.242
 
-Instruments mesureurs des gaz d’échappement des moteurs à combustion.
-O du DFJP
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 supérieure à l’étendue de mesure. Si cela n’est pas possible, aucune valeur
 n’est indiquée.
 1.3
-2
 
 La concentration numérique de particules doit être indiquée pour les conditions ambiantes prévalant lors de chaque mesure.
+
+2
+
 Conditions de fonctionnement nominales
 Les conditions de fonctionnement nominales ci-après doivent être remplies:
 
@@ -1128,13 +1065,18 @@ Sont considérées comme perturbations:
 d’additifs pour carburants pour moteurs à combustion;
 – les éclaboussures, les composants de gaz d’échappement corrosifs, la
 poussière;
-17
 
-941.242
+16
 
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+Instruments mesureurs des gaz d’échappement des moteurs à combustion.
+O du DFJP
 
 –
+–
+–
+–
+
+941.242
 
 la chaleur dans l’échantillon et dans l’environnement du prélèvement de
 l’échantillon (température de 300 °C pendant 5 minutes);
@@ -1144,9 +1086,6 @@ mesure sur un moteur sans filtre à particules ou avec filtre à particules
 endommagé;
 un dépôt de salissures sur les capteurs de l’instrument mesureur, notamment de la suie ou de la condensation.
 
-–
-–
-–
 4.2
 
 Une perturbation ne peut influencer l’instrument mesureur que:
@@ -1206,22 +1145,25 @@ contenir en particulier des indications détaillées sur l’obligation d’entr
 du détenteur, sur tous les travaux d’entretien ainsi que sur l’intervalle entre
 ces travaux et sur la preuve de leur exécution.
 
-18
-
-Instruments mesureurs des gaz d’échappement des moteurs à combustion.
-O du DFJP
-
-941.242
-
 6.2
 
 Font partie des travaux d’entretien au moins les travaux suivants:
-– nettoyage des composantes qui entrent en contact avec des particules;
-– contrôle des capteurs intégrés, notamment pour la température et la
+17
+
+941.242
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+–
+–
+
+nettoyage des composantes qui entrent en contact avec des particules;
+contrôle des capteurs intégrés, notamment pour la température et la
 pression;
-– au besoin un ajustage des capteurs importants pour le mesurage du
+au besoin un ajustage des capteurs importants pour le mesurage du
 nombre de particules.
 
+–
 6.3
 
 L’instrument mesureur doit être conçu de telle manière que les travaux
@@ -1265,63 +1207,73 @@ A la fin de la mesure officielle, l’instrument mesureur doit enregistrer durab
 – valeur moyenne de la concentration numérique;
 – durée de la mesure.
 
-19
+18
+
+Instruments mesureurs des gaz d’échappement des moteurs à combustion.
+O du DFJP
 
 941.242
 
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
-Annexe 530
+Annexe 531
 (art. 9d)
 
 Marques de conformité et indications supplémentaires
 nécessaires pour les instruments mesureurs des nanoparticules
 Marques et inscriptions
 1
-
 Symbole
 Les instruments mesureurs des nanoparticules doivent être munis:
-a. de la marque de conformité et du ou des numéros d’identification suivants:
-1. la marque de conformité est constituée par le symbole suivant,
-d’une taille d’au moins 5 mm:
+a.
+
+de la marque de conformité et du ou des numéros d’identification suivants:
+1. la marque de conformité est constituée par le symbole suivant, d’une
+taille d’au moins 5 mm:
 2.
-
-b.
-
-c.
 
 2
 
-le ou les numéros d’identification du ou des organismes d’évaluation de la conformité qui ont effectué le contrôle du produit;
-de la marque métrologique suivante: la marque est constituée par la
-lettre «M» et les deux derniers chiffres de l’année de son apposition,
-entourés d’un rectangle; la hauteur du rectangle est égale à la taille de la
-marque de conformité; la marque métrologique suit immédiatement la
-marque de conformité;
+le ou les numéros d’identification du ou des organismes d’évaluation de
+la conformité qui ont effectué le contrôle du produit;
+
+b.
+
+de la marque métrologique suivante: la marque est constituée par la lettre
+«M» et les deux derniers chiffres de l’année de son apposition, entourés d’un
+rectangle; la hauteur du rectangle est égale à la taille de la marque de conformité; la marque métrologique suit immédiatement la marque de conformité;
+
+c.
+
 des inscriptions suivantes:
 1. le nom du fabricant,
 2. le numéro du certificat d’examen de type,
 3. le modèle et le numéro de série de l’instrument.
 
-Aménagement permettant l’apposition de la marque de conformité
-Les instruments mesureurs des nanoparticules doivent être pourvus
-d’aménagements permettant l’apposition de la marque de conformité et des
-inscriptions. Les aménagements doivent être tels qu’il soit impossible
-d’enlever les marques et les inscriptions sans les endommager, et que les
-marques et les inscriptions soient visibles lorsque l’instrument de mesure se
-trouve en position de fonctionnement normal. La marque et les inscriptions
-doivent être apposées ensemble sur l’instrument de manière distincte.
+Aménagement permettant l’apposition de la marque de
+conformité
 
-3
+Les instruments mesureurs des nanoparticules doivent être pourvus d’aménagements
+permettant l’apposition de la marque de conformité et des inscriptions. Les aménagements doivent être tels qu’il soit impossible d’enlever les marques et les inscriptions sans les endommager, et que les marques et les inscriptions soient visibles
+lorsque l’instrument de mesure se trouve en position de fonctionnement normal. La
+marque et les inscriptions doivent être apposées ensemble sur l’instrument de manière distincte.
 
-Utilisation d’une plaque de données
-Si l’on utilise une plaque de données, cette plaque doit pouvoir être scellée, à
-moins qu’il soit impossible de la retirer sans la détruire. Si la plaque de données est scellée, on doit pouvoir lui appliquer une marque de contrôle.
-
-30
-
-20
+31
 
 Introduite par le ch. II de l’O du DFJP du 22 août 2012 (RO 2012 5371). Mise à jour
 selon le ch. I 14 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales en métrologie),
 en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
+
+19
+
+941.242
+
+3
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+Utilisation d’une plaque de données
+
+Si l’on utilise une plaque de données, cette plaque doit pouvoir être scellée, à moins
+qu’il soit impossible de la retirer sans la détruire. Si la plaque de données est scellée,
+on doit pouvoir lui appliquer une marque de contrôle.
+
+20
