@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "791"
 title: "Gesetz über den Denkmal- und Heimatschutz"
 lang: "de"
-version: "2007-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/791/versions/905/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/791/versions/2005/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3535"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Denkmal- und Heimatschutz
 
 (DHG)
 
-Vom 09.04.1992 (Stand 01.01.2007)
+Vom 09.04.1992 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -31,11 +31,15 @@ beschliesst:[^2]
 
 ###### § 2 Aufgaben in Denkmal- und Heimatschutz
 
-<sup>1</sup> Kanton und Einwohnergemeinden sorgen zusammen mit Eigentümern und Eigentümerinnen sowie Benutzern und Benutzerinnen für Schutz, Erhaltung und Pflege der Kulturdenkmäler als Bestandteil des kulturellen Erbes.
+<sup>1</sup> Kanton und Einwohnergemeinden sorgen zusammen mit Eigentümerinnen und Eigentümern sowie Benutzerinnen und Benutzern für Schutz, Erhaltung und Pflege der Kulturdenkmäler als Bestandteil des kulturellen Erbes.
 
 <sup>2</sup> Kanton und Einwohnergemeinden fördern den fachgerechten Unterhalt und die wissenschaftliche Erforschung der Kulturdenkmäler.
 
 <sup>3</sup> Kulturdenkmäler sind nach Möglichkeit in ihrem gewachsenen Zusammenhang zu sichern. Die Nutzung darf ihre Erhaltung nicht beeinträchtigen.
+
+###### § 2a \* Schlösser Bottmingen und Wildenstein (inklusive Hofgut)[^3]
+
+<sup>1</sup> Der Kanton sorgt für die Erhaltung der Schlösser Bottmingen und Wildenstein (inklusive Hofgut) und sichert ihre öffentliche Zugänglichkeit.
 
 # 2 Schutzobjekte
 
@@ -62,8 +66,8 @@ beschliesst:[^2]
 
 <sup>1</sup> Schutz und Unterhalt von schützenswerten Kulturdenkmälern können erreicht werden durch:
 
-- a. Ausscheidung und Bezeichnung in Zonenplänen,
-- b. Aufnahme in das Inventar der geschützten Kulturdenkmäler,
+- a. Ausscheidung und Bezeichnung in Zonenplänen;
+- b. Aufnahme in das Inventar der geschützten Kulturdenkmäler;
 - c. Erwerb.
 
 <sup>2</sup> Nach Möglichkeit sind einvernehmliche Lösungen anzustreben.
@@ -126,9 +130,9 @@ beschliesst:[^2]
 
 <sup>1</sup> Die Denkmal- und Heimatschutzkommission ist beratendes Fachorgan des Kantons und der Einwohnergemeinden. Sie nimmt namentlich folgende Aufgaben wahr:
 
-- a. sie pflegt Kontakt mit zielverwandten privaten Organisationen, staatlichen Stellen sowie mit Gemeindebehörden;
+- a. Sie pflegt Kontakt mit zielverwandten privaten Organisationen, staatlichen Stellen sowie mit Gemeindebehörden;
 - b. sie fördert die Anliegen und Bestrebungen des Denkmal- und des Heimatschutzes;
-- c. sie gewährt Beiträge bis 50'000 Fr., im Rahmen des Budgets;
+- c. sie gewährt Beiträge bis CHF 50'000 im Rahmen des Budgets;
 - d. sie begutachtet Gesuche für Bauten und Anlagen, Projekte für Tiefbauten und Planungen, die das Orts- und Landschaftsbild wesentlich verändern würden;
 - e. sie beantragt dem Regierungsrat die Aufnahme in das Inventar mit den zugehörigen Schutzmassnahmen;
 - f. sie erstattet jährlich Bericht über ihre Tätigkeit.
@@ -157,9 +161,9 @@ beschliesst:[^2]
 
 <sup>2</sup> Gegen Beschlüsse auf Aufnahme in das Inventar steht den Betroffenen die Beschwerde an das Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) offen. Das Kantonsgericht ist in seiner Beurteilung frei. Die Beschwerde hat keine aufschiebende Wirkung. \*
 
-###### § 18 Anmerkung im Grundbuch[^3]
+###### § 18 Anmerkung im Grundbuch[^4]
 
-<sup>1</sup> Für Grundstücke, auf denen sich geschützte Kulturdenkmäler befinden, ist gemäss Artikel 962 des Schweizerischen Zivilgesetzbuches im Grundbuch die öffentlichrechtliche Eigentumsbeschränkung «geschütztes Kulturdenkmal» anzumerken.
+<sup>1</sup> Für Grundstücke, auf denen sich geschützte Kulturdenkmäler befinden, ist gemäss Art. 962 des Schweizerischen Zivilgesetzbuches[^5] im Grundbuch die öffentlich-rechtliche Eigentumsbeschränkung «geschütztes Kulturdenkmal» anzumerken.
 
 <sup>2</sup> Die kantonale Fachstelle veranlasst Eintragung und Löschung solcher Anmerkungen.
 
@@ -169,7 +173,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Die kantonale Fachstelle kann für gefährdete schützenswerte Kulturdenkmäler provisorische Rettungs- und Schutzmassnahmen verfügen, wie Veränderungs- und Beseitigungsverbote und die provisorische Eintragung im Inventar.
 
-<sup>2</sup> Provisorische Rettungs- und Schutzmassnahmen sind innert 2 Monaten durch die Kommission zu genehmigen. Sie fallen ein Jahr nach ihrer Genehmigung dahin. In Ausnahmefällen kann sie der Regierungsrat um ein Jahr verlängern.
+<sup>2</sup> Provisorische Rettungs- und Schutzmassnahmen sind innert 2 Monaten durch die Kommission zu genehmigen. Sie fallen 1 Jahr nach ihrer Genehmigung dahin. In Ausnahmefällen kann sie der Regierungsrat um 1 Jahr verlängern.
 
 <sup>3</sup> Beschwerden gegen genehmigte provisorische Rettungs- und Schutzmassnahmen haben keine aufschiebende Wirkung.
 
@@ -201,7 +205,7 @@ beschliesst:[^2]
 
 <sup>2</sup> Die Enteignung erfolgt zugunsten des Kantons.
 
-<sup>3</sup> Enteignungen und enteignungsähnliche Eingriffe in das Eigentum sind nach den Grundsätzen des Enteignungsrechtes voll zu entschädigen. Der Landrat erteilt das Enteignungsrecht. Der Regierungsrat entscheidet über streitig gebliebene Einsprachen. Im übrigen richtet sich das Verfahren nach den Bestimmungen des Gesetzes vom 19. Juni 1950[^4] über die Enteignung.
+<sup>3</sup> Enteignungen und enteignungsähnliche Eingriffe in das Eigentum sind nach den Grundsätzen des Enteignungsrechtes voll zu entschädigen. Der Landrat erteilt das Enteignungsrecht. Der Regierungsrat entscheidet über streitig gebliebene Einsprachen. Im Übrigen richtet sich das Verfahren nach den Bestimmungen des Gesetzes vom 19. Juni 1950[^6] über die Enteignung.
 
 # 7 Einsprachen und Beschwerden der Heimatschutzorganisationen
 
@@ -215,23 +219,23 @@ beschliesst:[^2]
 
 <sup>1</sup> Wer Bestimmungen dieses Gesetzes oder der gestützt darauf erlassenen Vorschriften und Anordnungen übertritt, wird mit Busse bestraft.
 
-<sup>2</sup> In schweren Fällen kann die Busse auf 100'000 Fr. erhöht werden.
+<sup>2</sup> In schweren Fällen kann die Busse auf CHF 100'000 erhöht werden.
 
 # 9 Schlussbestimmungen
 
 ###### § 27 Aufhebung bisherigen Rechts
 
-<sup>1</sup> § 97 des Gesetzes vom 30. Mai 1911[^5] über die Einführung des Zivilgesetzbuches wird aufgehoben.
+<sup>1</sup> § 97 des Gesetzes vom 30. Mai 1911[^7] über die Einführung des Zivilgesetzbuches wird aufgehoben.
 
-###### § 28 Inkrafttreten
+###### § 28 In-Kraft-Treten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.[^6]
+<sup>1</sup> Der Regierungsrat bestimmt das In-Kraft-Treten dieses Gesetzes.[^8]
 
 GS 31.132
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/457)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3818)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -240,18 +244,24 @@ GS 31.132
 | 09.04.1992 | 01.01.1993 | Erlass | Erstfassung | GS 31.132 |
 | 22.02.2001 | 01.04.2002 | § 17 Abs. 2 | geändert | GS 34.212 |
 | 21.04.2005 | 01.01.2007 | § 26 | totalrevidiert | GS 35.1089 |
+| 18.09.2014 | 01.01.2015 | § 2a | eingefügt | GS 2014.117 |
+| 18.09.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.117 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 09.04.1992 | 01.01.1993 | Erstfassung | GS 31.132 |
+| § 2a | 18.09.2014 | 01.01.2015 | eingefügt | GS 2014.117 |
 | § 17 Abs. 2 | 22.02.2001 | 01.04.2002 | geändert | GS 34.212 |
 | § 26 | 21.04.2005 | 01.01.2007 | totalrevidiert | GS 35.1089 |
+| Anhang 1 | 18.09.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.117 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 27. September 1992 angenommen.
-[^3]: Vom Bundesrat genehmigt am 9. November 1993.
-[^4]: GS 20.169, SGS 410
-[^5]: GS 16.104, SGS 211
-[^6]: Vom Regierungsrat am 13. Oktober 1992 auf den 1. Januar 1993 in Kraft gesetzt.
+[^3]: Nach der Beschlussfassung in der landrätlichen Bau- und Planungskommission ist es bei der Redaktionskommission zu einem offensichtlichen Missverständnis gekommen, indem aus dem eigentlich vorgesehenen § 2a ein § 2 Absatz 1 ohne Titel wurde. Dieser offensichtliche redaktionelle Fehler wurde dadurch korrigiert, dass für die Gesetzessammlung wieder die Bezeichnung als § 2a mit dem Titel «Schlösser Bottmingen und Wildenstein (inklusive Hofgut)» im Sinne des Entwurfs des Landratsbeschlusses in der Landratsvorlage 2014/037 eingefügt wurde.
+[^4]: Vom Bundesrat genehmigt am 9. November 1993.
+[^5]: SR 210
+[^6]: GS 20.169, SGS 410
+[^7]: GS 16.104, SGS 211
+[^8]: Vom Regierungsrat am 13. Oktober 1992 auf den 1. Januar 1993 in Kraft gesetzt.
