@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "412.11"
 title: "Loi sur l'enseignement et la formation des niveaux secondaire II et tertiaire et sur la formation continue"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/45386/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/45388/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8461"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ formation
 
 vu l'ordonnance du Conseil fédéral/Règlement de la Conférence suisse des
 directeurs cantonaux de l'instruction publique sur la reconnaissance des
-certificats de maturité gymnasiale des 16 janvier/15 février 19953),
+certificats de maturité gymnasiale des 16 janvier/15 février 1995 3),
 vu le règlement de la Conférence suisse des directeurs cantonaux de
 l'instruction publique concernant la reconnaissance des certificats délivrés par
 les écoles de culture générale du 12 juin 2003,
@@ -52,9 +52,7 @@ Buts
 Article premier
 buts :
 
-1
-
-La présente loi, fondée sur le droit à la formation, a pour
+1 La présente loi, fondée sur le droit à la formation, a pour
 
 a) d'encourager les formations générales et professionnelles et la formation
 continue;
@@ -84,9 +82,7 @@ préapprentissage;
 l) d'anticiper les besoins de formation professionnelle et d'informer
 largement sur cette dernière;
 m) de maintenir une offre de proximité suffisante répondant aux besoins.
-2
-
-Elle vise en particulier à :
+2 Elle vise en particulier à :
 
 a) offrir la possibilité aux titulaires d'un titre du secondaire II d'accéder à un
 titre de niveau tertiaire;
@@ -102,9 +98,7 @@ Art. 2 1 La présente loi vise à mettre en œuvre la législation fédérale et
 accords intercantonaux sur la formation professionnelle, générale et continue
 et à régler l'enseignement et la formation des niveaux secondaire II et
 tertiaire, à l'exclusion de ceux relevant des hautes écoles.
-2
-
-Elle règle en particulier :
+2 Elle règle en particulier :
 
 a) les mesures de préparation à la formation générale et à la formation
 professionnelle, y compris les mesures particulières;
@@ -144,9 +138,8 @@ A cet effet, les expériences personnelles et professionnelles, les
 connaissances spécifiques générales, acquises dans les filières ou en dehors
 de celles-ci, sont dûment prises en compte, en particulier dans les cas de
 réorientation.
-3
+3 Des passerelles sont aménagées entre les différentes filières et voies de
 
-Des passerelles sont aménagées entre les différentes filières et voies de
 formation.
 Collaboration et
 coordination
@@ -155,9 +148,8 @@ Art. 6 1 En vue d'atteindre les buts de la présente loi, l'Etat collabore avec 
 Confédération, les institutions intercantonales, les autres cantons, les
 organisations du monde du travail et les prestataires en matière de formation.
 Il peut également instaurer des collaborations transfrontalières.
-2
+2 Une coordination étroite est assurée avec les autres prestataires publics de
 
-Une coordination étroite est assurée avec les autres prestataires publics de
 formation, en particulier la Fondation rurale interjurassienne, ainsi qu'avec les
 organismes offrant des lieux de stages ou des prestations de formation
 continue et les écoles privées du niveau secondaire II reconnues sur le plan
@@ -173,13 +165,11 @@ professionnelle
 Art. 7 1 L'Etat pourvoit, par l'intermédiaire du Centre d'orientation scolaire et
 professionnelle et de psychologie scolaire, à l'orientation professionnelle,
 universitaire et de carrière.
-2
+2 Le Centre d'orientation scolaire et professionnelle et de psychologie scolaire
 
-Le Centre d'orientation scolaire et professionnelle et de psychologie scolaire
 veille à offrir des services d'information et d'orientation personnalisée.
-3
+3 Il assure la coordination avec les mesures relatives au marché du travail, les
 
-Il assure la coordination avec les mesures relatives au marché du travail, les
 mesures d'aide aux demandeurs d'emploi et les mesures d'insertion de
 l'action sociale.
 
@@ -190,8 +180,7 @@ l'action sociale.
 
 Il collabore avec les établissements de formation et les associations
 professionnelles.
-
-5
+5 Le Gouvernement règle, par voie d'ordonnance, l'orientation professionnelle.
 
 Année scolaire,
 durée annuelle
@@ -199,22 +188,18 @@ de l'enseignement et
 vacances
 scolaires
 
-Le Gouvernement règle, par voie d'ordonnance, l'orientation professionnelle.
-
 Art. 8 1 L'année scolaire est divisée en deux semestres allant respectivement
 du 1er août au 31 janvier et du 1er février au 31 juillet.
-2
+2 Le
 
-Le Gouvernement fixe la durée annuelle de l'enseignement dans l'année
+Gouvernement fixe la durée annuelle de l'enseignement dans l'année
 scolaire et arrête, sur proposition du Département de la Formation, de la
 Culture et des Sports (ci-après : "le Département"), les dates des vacances
 scolaires.
-
 3
 
 Demeure
 supérieures.
-
 Organisation
 particulière pour
 sportifs et
@@ -247,12 +232,10 @@ Définitions
 Art. 10 1 La filière est un parcours de formation élaboré sur la base d'un plan
 d'études, conduisant à l'obtention d'une certification et dont l'enseignement
 est organisé par année scolaire.
-2
+2 Les autres voies de formation comprennent tout enseignement et formation
 
-Les autres voies de formation comprennent tout enseignement et formation
 reconnus qui ne constituent pas une filière et sont dispensés de manière
 structurée en vue d'atteindre les buts de la présente loi.
-
 Contenus
 généraux
 
@@ -268,20 +251,17 @@ II sont coordonnés de manière à garantir la continuité entre eux.
 L'enseignement du niveau secondaire II comprend une dimension
 d'enseignement à vocation créatrice et une offre d'activités culturelles, ainsi
 qu'une éducation à la santé.
-3
+3 Il comporte une éducation à la citoyenneté.
 
 Admission dans
 les filières et
 voies de
 formation
 
-Il comporte une éducation à la citoyenneté.
-
 Art. 12 1 Les conditions d'admission dans les filières et voies de formation
 sont définies par les règlements d'application édictés par le Département.
-2
+2 L'admission dans une filière de la formation professionnelle initiale intervient
 
-L'admission dans une filière de la formation professionnelle initiale intervient
 sur la base d'un contrat d'apprentissage lorsque les qualifications pratiques
 s'acquièrent dans une entreprise formatrice, et sur la base d'un contrat de
 formation lorsqu'elles sont acquises dans le cadre d'une filière scolaire à plein
@@ -306,9 +286,8 @@ aptitudes et les centres d'intérêts des jeunes gens qui achèvent leur scolari
 avec un déficit de connaissances ou de compétences. Elles doivent leur
 permettre d'entamer une formation générale ou une formation professionnelle
 initiale.
-2
+2 Le Centre jurassien d'enseignement et de formation organise les mesures
 
-Le Centre jurassien d'enseignement et de formation organise les mesures
 de préparation à la formation.
 Mesures
 1. Mesures de
@@ -323,13 +302,11 @@ du niveau secondaire II.
 
 412.11
 
-2
+2 Le programme des mesures de raccordement est arrêté par le Département.
 
-Le programme des mesures de raccordement est arrêté par le Département.
 Il est adapté aux besoins des élèves et vise à assurer la maîtrise des
 connaissances élémentaires de base; il peut comporter une initiation à la
 pratique professionnelle.
-
 2. Mesures de
 préapprentissage
 
@@ -337,11 +314,9 @@ Art. 16 1 Les mesures de préapprentissage ont pour but de développer les
 compétences pratiques et techniques des personnes en formation, de
 consolider leurs acquis scolaires et de préparer leur choix professionnel. Elles
 préparent à l'accomplissement d'une formation professionnelle initiale.
-2
+2 Les mesures de préapprentissage peuvent intervenir dans le cadre d'une
 
-Les mesures de préapprentissage peuvent intervenir dans le cadre d'une
 formation en alternance ou à plein temps en école.
-
 3
 
 Le programme des mesures de préapprentissage est arrêté par le
@@ -354,9 +329,8 @@ pratique
 Art. 17 1 L'atelier de formation pratique est une classe atelier destinée à des
 jeunes gens issus notamment de classes de soutien de la scolarité obligatoire
 ou qui ont bénéficié de mesures de soutien pédagogique ambulatoire.
-2
+2 La formation est orientée principalement sur la pratique; elle comporte des
 
-La formation est orientée principalement sur la pratique; elle comporte des
 leçons destinées à consolider les connaissances générales, en particulier
 scolaires. Elle vise à permettre aux intéressés d'entrer sur le marché de
 l'emploi ou d'entamer une formation professionnelle initiale. Elle donne droit à
@@ -365,7 +339,6 @@ une attestation.
 
 L'atelier de formation pratique est rattaché au Centre jurassien
 d'enseignement et de formation.
-
 4
 
 Le Département arrête les orientations pratiques dans lesquelles la
@@ -375,12 +348,14 @@ formation est proposée, ainsi que le programme de l'enseignement.
 
 412.11
 
-SECTION 4 : Attestation fédérale de formation professionnelle et
+SECTION 4 : Attestation fédérale de formation professionnelle
 certificat fédéral de capacité
 Formation
 professionnelle
 initiale en deux
 ans
+
+et
 
 Art. 18 1 La formation professionnelle initiale en deux ans vise à transmettre
 aux personnes en formation des qualifications spécifiques leur permettant
@@ -390,20 +365,17 @@ aptitudes leur permettant d'envisager une formation débouchant sur un
 certificat fédéral de capacité. Elle vise à développer l'ouverture et
 l'indépendance d'esprit et le sens des responsabilités des personnes en
 formation à l'égard d'elles-mêmes et de la société.
-2
+2 Elle comprend une formation à la pratique professionnelle et une formation
 
-Elle comprend une formation à la pratique professionnelle et une formation
 scolaire. Elle est organisée de manière à tenir compte des besoins individuels
 des personnes en formation.
-3
+3 La formation à la pratique professionnelle s'effectue en principe dans une
 
-La formation à la pratique professionnelle s'effectue en principe dans une
 entreprise ou dans un réseau d'entreprises. Dans des cas particuliers, le
 Département peut organiser cette formation dans une école de métiers ou
 dans une école de commerce.
-4
+4 La formation scolaire est dispensée au Centre jurassien d'enseignement et
 
-La formation scolaire est dispensée au Centre jurassien d'enseignement et
 de formation. Demeurent réservées les formations dispensées à la Fondation
 rurale interjurassienne et celles dispensées à l'extérieur du Canton en vertu
 d'accords intercantonaux.
@@ -427,34 +399,29 @@ permettant d'exercer une activité couvrant l'ensemble du champ professionnel
 considéré. Elle vise à développer l'ouverture et l'indépendance d'esprit et le
 sens des responsabilités des personnes en formation à l'égard d'elles-mêmes
 et de la société.
-2
+2 Elle comprend une formation à la pratique professionnelle et une formation
 
-Elle comprend une formation à la pratique professionnelle et une formation
 scolaire.
 
 7
 
 412.11
 
-3
+3 La formation à la pratique professionnelle s'effectue dans une entreprise,
 
-La formation à la pratique professionnelle s'effectue dans une entreprise,
 dans un réseau d'entreprises, dans une école de métiers, dans une école de
 métiers en alternance avec un réseau d'entreprises ou dans une école de
 commerce. La formation à la pratique professionnelle en école peut être
 complétée par l'accomplissement de stages.
-4
+4 La formation scolaire est dispensée au Centre jurassien d'enseignement et
 
-La formation scolaire est dispensée au Centre jurassien d'enseignement et
 de formation. Demeurent réservées les formations dispensées à la Fondation
 rurale interjurassienne et celles dispensées à l'extérieur du Canton en vertu
 d'accords intercantonaux.
-
 5
 
 La formation s'achève par un examen dont la réussite donne droit au
 certificat fédéral de capacité.
-
 Formation dans
 une école de
 commerce
@@ -473,25 +440,19 @@ Art. 21 1 La formation professionnelle initiale dans une entreprise ou un
 réseau d'entreprises fait l'objet d'un contrat d'apprentissage entre la personne
 en formation, d'une part, et le prestataire de la formation à la pratique, d'autre
 part.
-2
+2 La formation professionnelle initiale dans une école de métiers ou dans une
 
-La formation professionnelle initiale dans une école de métiers ou dans une
 école de commerce fait l'objet d'un contrat de formation entre la personne en
 formation, d'une part, et l'établissement de formation, d'autre part.
+3 Les contrats d'apprentissage et de formation sont établis sur une formule
 
-3
-
-Les contrats d'apprentissage et de formation sont établis sur une formule
 délivrée par le Service de la formation des niveaux secondaire II et tertiaire.
 Ils sont soumis à l'approbation de ce dernier.
+4 Toute modification ou résiliation du contrat d'apprentissage ou du contrat de
 
-4
-
-Toute modification ou résiliation du contrat d'apprentissage ou du contrat de
 formation doit être annoncée au Service de la formation des niveaux
 secondaire II et tertiaire par le prestataire de la formation à la pratique ou
 l'établissement de formation concerné.
-
 Début de la
 formation
 
@@ -501,9 +462,8 @@ Art. 22 1 La formation débute avec l'année scolaire.
 
 412.11
 
-2
+2 Pour des raisons particulières dûment justifiées, le Service de la formation
 
-Pour des raisons particulières dûment justifiées, le Service de la formation
 des niveaux secondaire II et tertiaire peut, après avoir pris l'avis de
 l'établissement d'enseignement professionnel concerné, autoriser un début de
 formation en cours d'année scolaire.
@@ -522,9 +482,9 @@ Stages
 Art. 24 1 La formation dispensée dans le cadre de stages de plus de quatre
 semaines consécutives fait l'objet d'un contrat entre les prestataires de
 formation initiale en école et les prestataires de stages.
-2
+2 Les
 
-Les contrats portant sur des stages dont la durée excède six mois sont
+contrats portant sur des stages dont la durée excède six mois sont
 soumis à l'approbation du Service de la formation des niveaux secondaire II et
 tertiaire.
 Réseau
@@ -545,14 +505,12 @@ Art. 26 1 Les cours interentreprises et les autres lieux de formation
 comparables visent à transmettre et à faire acquérir un savoir-faire de base.
 Ils complètent la pratique professionnelle et la formation scolaire lorsque la
 future activité professionnelle l'exige.
-2
+2 L'Etat veille, avec le concours des organisations du monde du travail, à ce
 
-L'Etat veille, avec le concours des organisations du monde du travail, à ce
 que l'offre de cours interentreprises et d'autres lieux de formation
 comparables soit suffisante.
-3
+3 Le Service de la formation des niveaux secondaire II et tertiaire collabore
 
-Le Service de la formation des niveaux secondaire II et tertiaire collabore
 avec les organisations du monde du travail, en particulier avec les
 associations professionnelles, pour l'organisation de ces cours. A cet effet, il
 peut attribuer des mandats de prestations et solliciter la participation du
@@ -568,27 +526,23 @@ professionnelle
 1. Définition et
 buts
 
-1
+1 La maturité professionnelle se compose d'une formation
 Art. 27
-La maturité professionnelle se compose d'une formation
 professionnelle initiale et d'une formation approfondie en culture générale.
 Elle vise à augmenter les compétences professionnelles, personnelles et
 sociales des titulaires et à promouvoir leur mobilité et leur flexibilité
 professionnelles et personnelles. Elle vise à développer l'ouverture et
 l'indépendance d'esprit et le sens des responsabilités des personnes en
 formation à l'égard d'elles-mêmes et de la société.
-2
+2 La
 
-La maturité professionnelle atteste notamment l'aptitude des titulaires à
+maturité professionnelle atteste notamment l'aptitude des titulaires à
 suivre des études dans une haute école spécialisée; elle facilite la
 fréquentation d'une école supérieure et la formation continue dans la
 profession acquise.
+3 Elle permet, moyennant le complément de formation requis, d'accéder aux
 
-3
-
-Elle permet, moyennant le complément de formation requis, d'accéder aux
 études universitaires.
-
 2. Formes et
 modèles
 
@@ -601,7 +555,6 @@ La formation à la maturité professionnelle dispensée durant la formation
 initiale (forme intégrative) conduisant au certificat fédéral de capacité peut
 être intégrée à l'enseignement obligatoire (modèle homogène) ou compléter
 ce dernier (modèle additif).
-
 3. Orientations et
 réglementation
 d'application
@@ -609,9 +562,7 @@ d'application
 Art. 29 1 Le Gouvernement arrête, par voie d'ordonnance, les orientations
 ainsi que les formes et modèles dans lesquels la maturité professionnelle est
 offerte.
-2
-
-Le Département édicte la réglementation de détail.
+2 Le Département édicte la réglementation de détail.
 
 SECTION 6 : Maturité gymnasiale
 Maturité
@@ -628,13 +579,11 @@ d'esprit et le sens des responsabilités à l'égard d'elles-mêmes et de la soc
 10
 
 412.11
-2
+2 La maturité gymnasiale atteste l'aptitude des titulaires à suivre des études
 
-La maturité gymnasiale atteste l'aptitude des titulaires à suivre des études
 universitaires.
-3
+3 Elle permet, moyennant le complément de formation requis, d'accéder aux
 
-Elle permet, moyennant le complément de formation requis, d'accéder aux
 hautes écoles spécialisées.
 2. Durée et
 forme
@@ -642,10 +591,7 @@ forme
 Art. 31 1 La formation à la maturité gymnasiale porte sur une durée de trois
 ans. Elle fait suite à un enseignement de caractère prégymnasial dispensé
 durant la dernière année de la scolarité obligatoire.
-2
-
-Elle se déroule à plein temps en école.
-
+2 Elle se déroule à plein temps en école.
 3
 
 Elle débute avec l'année scolaire. Pour des raisons particulières dûment
@@ -672,9 +618,7 @@ Art. 33 1 Le Gouvernement arrête, par voie d'ordonnance, sur proposition du
 Département, le programme des disciplines, les options spécifiques et
 complémentaires, ainsi que les voies longues proposées au Centre jurassien
 d'enseignement et de formation.
-2
-
-Le Département édicte la réglementation de détail.
+2 Le Département édicte la réglementation de détail.
 
 11
 
@@ -693,34 +637,30 @@ en renforçant les compétences sociales et personnelles. Elle vise à
 développer l'ouverture et l'indépendance d'esprit et le sens des
 responsabilités des personnes en formation à l'égard d'elles-mêmes et de la
 société.
-2
+2 Le certificat de culture générale atteste l'aptitude des titulaires à fréquenter
 
-Le certificat de culture générale atteste l'aptitude des titulaires à fréquenter
 certaines écoles supérieures spécialisées.
-
 3
 
 La formation au certificat de culture générale permet, moyennant le
 complément de formation requis, notamment la maturité spécialisée,
 d'accéder aux hautes écoles spécialisées.
-
 2. Durée et
 forme
 
 Art. 35 1 La formation au certificat de culture générale porte sur une durée de
 trois ans.
-2
+2 Elle se déroule à plein temps en école et comporte des stages
 
-Elle se déroule à plein temps en école et comporte des stages pratiques
+pratiques
+
 dans des entreprises ou dans des institutions.
+3 Elle
 
-3
-
-Elle débute avec l'année scolaire. Pour des raisons particulières dûment
+débute avec l'année scolaire. Pour des raisons particulières dûment
 justifiées, le Centre jurassien d'enseignement et de formation peut, sur
 préavis de la division concernée, autoriser un début de formation en cours
 d'année scolaire.
-
 4
 
 Le Service de la formation des niveaux secondaire II et tertiaire peut
@@ -728,15 +668,12 @@ Le Service de la formation des niveaux secondaire II et tertiaire peut
 elle est justifiée au regard des capacités ou des besoins individuels de la
 personne en formation. Il prend l'avis du Centre jurassien d'enseignement et
 de formation.
-
 3. Options
 
 Art. 36 1 Le Gouvernement arrête, par voie d'ordonnance, les domaines dans
 lesquels l'enseignement est proposé au Centre jurassien d'enseignement et
 de formation.
-2
-
-Le Département édicte la réglementation de détail.
+2 Le Département édicte la réglementation de détail.
 
 12
 
@@ -754,9 +691,8 @@ responsabilités élevées. Elle prépare aux diplômes délivrés par les écol
 supérieures ou aux brevets et diplômes délivrés par la Confédération à l'issue
 des examens professionnels fédéraux et des examens professionnels
 fédéraux supérieurs.
-2
+2 Elle nécessite préalablement l'obtention d'un certificat fédéral de capacité,
 
-Elle nécessite préalablement l'obtention d'un certificat fédéral de capacité,
 d'une formation scolaire du degré secondaire II ou d'une qualification
 équivalente.
 Formes
@@ -783,9 +719,9 @@ supérieure
 Art. 40 1 Le Gouvernement arrête, par voie d'ordonnance, les filières dans
 lesquelles l'enseignement est proposé au Centre jurassien d'enseignement et
 de formation.
-2
+2 Le
 
-Le Département édicte la réglementation d'application pour la formation
+Département édicte la réglementation d'application pour la formation
 professionnelle supérieure en école.
 SECTION 9 : Formation continue
 Formation
@@ -799,11 +735,9 @@ leur flexibilité et leur mobilité professionnelles.
 13
 
 412.11
-2
+2 Elle intervient en parallèle à une activité professionnelle, dans le cadre d'un
 
-Elle intervient en parallèle à une activité professionnelle, dans le cadre d'un
 projet de réorientation ou en complément à des mesures de réinsertion.
-
 Formation
 continue
 générale
@@ -812,21 +746,17 @@ Art. 42 1 La formation continue générale vise à permettre aux personnes qui
 le désirent d'élargir ou de consolider leurs connaissances sur les plans
 culturel et linguistique, ainsi que dans différents domaines de la vie
 quotidienne.
-2
+2 Elle consiste en offre de cours organisés dans la journée ou en soirée.
 
 Coordination
-
-Elle consiste en offre de cours organisés dans la journée ou en soirée.
 
 Art. 43 1 L'Etat veille à une bonne coordination entre les diverses offres,
 publiques et privées, de formation continue et entre ces dernières et les
 mesures relatives au marché du travail, les mesures en faveur des
 demandeurs d'emploi et les mesures d'insertion de l'action sociale.
-2
+2 En fonction des besoins, il peut attribuer des mandats de prestations à des
 
-En fonction des besoins, il peut attribuer des mandats de prestations à des
 organismes publics ou privés.
-
 SECTION 10 : Passerelles
 Passerelles
 
@@ -834,15 +764,12 @@ Art. 44 1 En fonction des besoins, le Gouvernement crée des passerelles
 entre les différentes filières et voies de formation dispensées au Centre
 jurassien d'enseignement et de formation ainsi qu'avec celles dispensées
 dans d'autres établissements de formation.
-2
+2 Il
 
-Il peut également conclure des accords intercantonaux afin de créer des
+peut également conclure des accords intercantonaux afin de créer des
 passerelles permettant aux personnes en formation d'accéder aux
 établissements du degré tertiaire.
-
-3
-
-Le Département édicte la réglementation de détail.
+3 Le Département édicte la réglementation de détail.
 
 CHAPITRE III : Prestataires
 SECTION 1 : Prestataires de la formation à la pratique professionnelle
@@ -873,14 +800,12 @@ a) la formation à la pratique professionnelle dans le cadre de la formation
 professionnelle initiale et des stages;
 b) la formation complémentaire à la pratique professionnelle dans les cours
 interentreprises.
-2
+2 Les formateurs à la pratique professionnelle doivent être au bénéfice d'une
 
-Les formateurs à la pratique professionnelle doivent être au bénéfice d'une
 formation professionnelle qualifiée dans leur spécialité et d'un savoir-faire
 pédagogique, méthodologique et didactique adéquat.
-3
+3 Les maîtres de pratique des écoles de métiers sont soumis aux présentes
 
-Les maîtres de pratique des écoles de métiers sont soumis aux présentes
 dispositions.
 Soutien aux
 entreprises
@@ -923,9 +848,7 @@ l'autorisation
 Art. 50 1 Le Service de la formation des niveaux secondaire II et tertiaire
 retire l'autorisation de formation à la pratique professionnelle aux prestataires
 qui ne remplissent plus les conditions nécessaires à son octroi.
-2
-
-L'autorisation peut notamment être retirée :
+2 L'autorisation peut notamment être retirée :
 
 a) lorsqu'un formateur a commis des actes incompatibles avec sa fonction;
 b) lorsqu'en raison d'alcoolisme, de toxicomanie ou d'autres troubles
@@ -944,17 +867,15 @@ mesures préparatoires dispensent :
 a) l'enseignement des branches spécifiques à la profession;
 b) l'enseignement de la culture générale;
 c) les compléments à la formation scolaire dans les cours interentreprises.
-2
+2 Les
 
-Les enseignants de la formation professionnelle initiale et des mesures
+enseignants de la formation professionnelle initiale et des mesures
 préparatoires doivent être au bénéfice d'une formation spécifique attestée par
 un diplôme du degré tertiaire dans leur spécialité, et d'une formation
 pédagogique, méthodologique et didactique.
-3
+3 Des dérogations ne sont admises que dans les professions où il n'existe pas
 
-Des dérogations ne sont admises que dans les professions où il n'existe pas
 de formation spécifique.
-
 Enseignants du
 niveau des
 maturités
@@ -966,9 +887,8 @@ de commerce et
 du certificat de
 culture générale
 
-1
+1 Les enseignants du niveau des maturités gymnasiale et
 Art. 52
-Les enseignants du niveau des maturités gymnasiale et
 professionnelle, du certificat de culture générale et de la formation scolaire à
 l'école de commerce dispensent l'enseignement des branches inscrites dans
 le plan d'études cadre relevant de :
@@ -998,9 +918,8 @@ a) dans les cours de préparation aux examens professionnels fédéraux et
 aux examens professionnels fédéraux supérieurs;
 b) dans les filières de formation reconnues par la Confédération organisées
 par les écoles supérieures.
-2
+2 Les enseignants de la formation professionnelle supérieure doivent être au
 
-Les enseignants de la formation professionnelle supérieure doivent être au
 bénéfice d'un diplôme d'une haute école ou d'une école supérieure, d'une
 formation didactique et d'une formation à la pédagogie professionnelle.
 Dérogations
@@ -1033,9 +952,9 @@ des enseignants
 Art. 56 1 Le Département prend les mesures nécessaires afin d'assurer la
 formation pédagogique des formateurs, conformément à la législation fédérale
 et aux accords intercantonaux.
-2
+2 Le
 
-Le Gouvernement arrête les établissements ou types d'établissements à
+Gouvernement arrête les établissements ou types d'établissements à
 fréquenter permettant aux enseignants d'acquérir les qualifications
 pédagogiques, didactiques et méthodologiques requises par la législation
 fédérale et les accords intercantonaux.
@@ -1071,23 +990,16 @@ Droits
 
 Art. 59 1 Les personnes en formation ont droit au respect de leur dignité, de
 leur personnalité et de leur développement.
-2
+2 Elles bénéficient de la liberté d'opinion, d'expression et de pensée.
+3 Elles ont également le droit d'être entendues sur tout objet qui les concerne
 
-Elles bénéficient de la liberté d'opinion, d'expression et de pensée.
-
-3
-
-Elles ont également le droit d'être entendues sur tout objet qui les concerne
 et d'être informées sur l'évolution générale du système de formation.
-
 Devoir de
 diligence
 
 Art. 60 1 Les personnes en formation s'impliquent personnellement et
 activement pour atteindre les objectifs de la formation suivie.
-2
-
-Elles s'y engagent par écrit au début de la formation.
+2 Elles s'y engagent par écrit au début de la formation.
 
 Fréquentation
 scolaire
@@ -1099,28 +1011,25 @@ formation continue.
 Règles de
 comportement
 
-1
+1 Les personnes en formation observent un comportement
 Art. 62
-Les personnes en formation observent un comportement
 respectueux vis-à-vis des enseignants, des formateurs, du personnel
 d'encadrement administratif et technique et des autres personnes en
 formation.
-2
+2 Elles utilisent avec soin le matériel ainsi que les infrastructures du Centre
 
-Elles utilisent avec soin le matériel ainsi que les infrastructures du Centre
 jurassien d'enseignement et de formation. Les dégâts causés au matériel, à
 l'équipement ou aux infrastructures sont supportés par leurs auteurs.
 
 18
 
 412.11
-3
+3 De par leur comportement en général, elles contribuent à la bonne image du
 
-De par leur comportement en général, elles contribuent à la bonne image du
 Centre jurassien d'enseignement et de formation.
-4
+4 Le
 
-Le Département édicte un règlement en la matière concernant le Centre
+Département édicte un règlement en la matière concernant le Centre
 jurassien d'enseignement et de formation.
 Sanctions
 
@@ -1142,29 +1051,26 @@ personne en formation et de ses antécédents. En outre, afin de favoriser une
 approche éducative cohérente, il est veillé à ce que les actions entreprises
 par les différents intervenants du réseau éducatif et médico-social soient
 coordonnées.
-3
+3 Les sanctions sont prononcées par le directeur de la division concernée du
 
-Les sanctions sont prononcées par le directeur de la division concernée du
 Centre jurassien d'enseignement et de formation. L'exclusion de la division
 est du ressort du directeur du Centre jurassien d'enseignement et de
 formation. L'exclusion du Centre jurassien d'enseignement et de formation
 relève du Département.
-4
+4 Les
 
-Les sanctions sont sujettes à opposition. Le directeur général du Centre
+sanctions sont sujettes à opposition. Le directeur général du Centre
 jurassien d'enseignement et de formation statue sur les oppositions, à
 l'exception de l'exclusion du Centre jurassien d'enseignement et de formation
 qui est du ressort du Département.
-5
+5 Les décisions en matière de sanction rendues sur opposition par le directeur
 
-Les décisions en matière de sanction rendues sur opposition par le directeur
 général du Centre jurassien d'enseignement et de formation sont sujettes à
 recours auprès du Département qui statue souverainement. L'exclusion du
 Centre jurassien d'enseignement et de formation peut faire l'objet d'un recours
 auprès du Gouvernement.
-6
+6 Le Gouvernement arrête, par voie d'ordonnance, la réglementation de détail.
 
-Le Gouvernement arrête, par voie d'ordonnance, la réglementation de détail.
 Il peut édicter un tarif des amendes.
 
 19
@@ -1181,11 +1087,9 @@ dispensés dans les filières de formation et les autres mesures régies par la
 présente loi font l'objet d'une évaluation continue durant la période de
 formation et d'une procédure d'évaluation finale, conformément aux
 dispositions ci-après.
-2
+2 Le Service de la formation des niveaux secondaire II et tertiaire exerce la
 
-Le Service de la formation des niveaux secondaire II et tertiaire exerce la
 surveillance sur l'ensemble des procédures d'évaluation et de qualification.
-
 Sessions
 
 Art. 65 1 Les examens ont lieu, en principe, une fois par année à la fin de la
@@ -1199,9 +1103,8 @@ procédures
 
 Art. 66 1 Les procédures d'évaluation et de qualification ne sont pas
 publiques.
-2
+2 Exceptionnellement, le Service de la formation des niveaux secondaire II et
 
-Exceptionnellement, le Service de la formation des niveaux secondaire II et
 tertiaire peut autoriser une personne qui en fait la demande et qui justifie d’un
 intérêt suffisant à assister à ces procédures.
 Inscription et
@@ -1215,7 +1118,6 @@ d'évaluation finale des différentes filières.
 
 Elles sont informées de manière adéquate quant aux dates et aux lieux
 retenus, aux branches examinées et aux autres modalités.
-
 Emoluments
 
 Art. 68 1 Les procédures d'évaluation et de qualification organisées par le
@@ -1226,9 +1128,9 @@ personnes en formation et les prestataires de la formation.
 20
 
 412.11
-2
+2 Un émolument peut être exigé des personnes qui
 
-Un émolument peut être exigé des personnes qui repassent l'examen ou
+repassent l'examen ou
 qui, sans motif valable, ne se présentent pas ou se désistent.
 Fraude
 
@@ -1310,12 +1212,10 @@ frais
 Art. 77 1 Les frais engendrés par l'achat de matériel et par la location de
 locaux peuvent être mis à la charge des prestataires de la formation à la
 pratique professionnelle.
-2
+2 Les candidats qui, au moment de la procédure de qualification, n'effectuent
 
-Les candidats qui, au moment de la procédure de qualification, n'effectuent
 pas une formation initiale, peuvent être amenés à supporter les frais de
 matériel nécessaires et les éventuels frais supplémentaires qu'ils engendrent.
-
 Procédure
 d'évaluation
 
@@ -1339,7 +1239,6 @@ candidat et, le cas échéant, au prestataire de la formation à la pratique
 professionnelle. Lorsque le Centre jurassien d'enseignement et de formation
 n'est pas le prestataire de la formation à la pratique professionnelle, une copie
 lui est adressée.
-
 Répétition
 
 Art. 80 Le candidat qui a échoué à la procédure de qualification dans la
@@ -1367,9 +1266,8 @@ prend en compte les évaluations acquises durant la formation, les résultats
 aux examens, ainsi que l'évaluation du travail interdisciplinaire. Le
 Gouvernement définit, par voie d'ordonnance, les évaluations à prendre en
 considération.
-2
+2 Le candidat qui a échoué à la procédure de qualification dans la filière de
 
-Le candidat qui a échoué à la procédure de qualification dans la filière de
 maturité professionnelle peut répéter cette procédure une fois au maximum.
 Les parties réussies ne doivent pas être répétées.
 SECTION 4 : Filières de formation générale
@@ -1436,26 +1334,21 @@ Art. 90 1 Le Département est chargé de l'exécution de la présente loi. Il es
 responsable de l'enseignement et de la formation des niveaux secondaire II et
 tertiaire. Il consulte le Conseil de la formation dans le cadre des orientations
 de l'Etat en matière de politique de formation.
-2
+2 Il agit par le Service de la formation des niveaux secondaire II et tertiaire et
 
-Il agit par le Service de la formation des niveaux secondaire II et tertiaire et
 par le Centre jurassien d'enseignement et de formation.
+3 Il assure la coordination avec les autres secteurs concernés par la formation
 
-3
-
-Il assure la coordination avec les autres secteurs concernés par la formation
 des niveaux secondaire II et tertiaire.
 4
 
 Il édicte le règlement général du Centre jurassien d'enseignement et de
 formation ainsi que les règlements de filière.
-
 5
 
 D'entente avec l'Office fédéral de la formation professionnelle et de la
 technologie, il peut ouvrir des filières d'écoles supérieures dans les divisions
 du Centre jurassien d'enseignement et de formation.
-
 Service de la
 formation des
 niveaux
@@ -1465,9 +1358,7 @@ tertiaire
 Art. 91 1 Le Service de la formation des niveaux secondaire II et tertiaire
 assure la surveillance et veille à la cohérence d'ensemble de la formation et
 de l'enseignement des niveaux secondaire II et tertiaire.
-2
-
-Il a notamment pour tâches :
+2 Il a notamment pour tâches :
 
 a) d'exercer la surveillance découlant de la législation fédérale et de veiller à
 l'adéquation de la formation scolaire aux dispositions intercantonales;
@@ -1487,227 +1378,62 @@ Directeur général
 et directeurs de
 division
 
-Art. 92 Le directeur général et les directeurs de division du Centre jurassien
-d'enseignement et de formation sont soumis au statut des fonctionnaires de la
-République et Canton du Jura.
+Art. 9211) Le directeur général et les directeurs de division du Centre
+jurassien d'enseignement et de formation sont soumis au statut d'employé du
+personnel de l'administration cantonale.
 
 Directeurs
 adjoints
 
-Art. 93 Les directeurs adjoints sont des enseignants nommés. Ils sont au
-bénéfice d'un allégement de leurs périodes d'enseignement et d'une
-rétribution spéciale arrêtés par le Département en fonction de l'importance et
-de la complexité de leur mission.
+Art. 9311) Les directeurs adjoints sont en principe des enseignants.
+Art. 94 à 9812)
 
-Maîtres nommés
+Lieu
+d'enseignement
 
-Art. 94 1 Sont considérés comme maîtres nommés, au sens de la présente
-loi, les enseignants qui occupent un poste permanent et possèdent les titres
-professionnels et pédagogiques requis.
-2
+Art. 9911) Les enseignants peuvent être tenus de dispenser des cours sur les
+différents lieux d'enseignement du Centre jurassien d'enseignement et de
+formation sans contreprestation financière spéciale. Demeurent réservées des
+circonstances particulières.
 
-Le Gouvernement nomme les maîtres du Centre jurassien d'enseignement
-et de formation, sur proposition du Département. Ce dernier prend le préavis
-du Centre jurassien d'enseignement et de formation.
-Maîtres engagés
+Autorisation
+d'enseigner
 
-Art. 95 1 Sont considérés comme maîtres engagés, au sens de la présente
-loi, les enseignants qui n'ont pas le statut de maître nommé.
-2
+Art. 10011) 1 Lors de son engagement, l'enseignant est mis au bénéfice d'une
+autorisation d'enseigner valable sur le territoire cantonal pour une durée
+indéterminée.
+2 L'autorisation d'enseigner est délivrée lors de la conclusion du contrat par
 
-Les maîtres engagés disposent, en principe, des titres requis pour
-l'enseignement considéré. A défaut, sauf circonstances particulières, ils
-doivent s'engager à les acquérir dans le délai imparti.
+l'autorité d'engagement.
 3
 
-Ils sont engagés par le directeur général du Centre jurassien
-d'enseignement et de formation sur proposition du directeur de la division
-concernée.
+La signature du contrat par l'autorité d'engagement vaut autorisation
+d'enseigner.
 4
 
-L'engagement est effectué sur la base d'un contrat de travail de droit
-administratif passé entre le maître et le Centre jurassien d'enseignement et de
-formation.
+L'autorisation d'enseigner prend fin lorsque son bénéficiaire cesse toute
+activité d'enseignement sur le territoire cantonal ou à l'échéance de son
+contrat.
+5 L'autorisation d'enseigner peut être retirée provisoirement ou définitivement
+
+par le Département, selon les mêmes conditions et modalités que pour les
+enseignants de la scolarité obligatoire.
+Art. 101 à 10612)
 
 25
 
 412.11
 
-Dotation globale
-de postes
-
-Art. 96 Le Gouvernement est compétent pour la dotation globale des postes
-de maîtres au Centre jurassien d'enseignement et de formation.
-
-Remplacements
-et engagements
-de courte durée
-
-Art. 97 1 Le directeur de division pourvoit aux remplacements et, dans les
-limites des ressources allouées, aux engagements de courte durée de
-maîtres n'excédant pas six mois.
-2
-
-Le directeur général du Centre jurassien d'enseignement et de formation
-pourvoit aux remplacements de plus de six mois. Il prend le préavis du
-directeur de la division concernée.
-
-Mise au
-concours
-
-Art. 98 1 Sous réserve des alinéas ci-après, les postes à repourvoir font
-l'objet d'une mise au concours publique.
-2
-
-La mise au concours publique n'est pas nécessaire pour les postes de durée
-déterminée n'excédant pas six mois. En cas de reconduction au-delà de six
-mois, le poste est mis au concours.
-
-3
-
-A titre exceptionnel, lorsque les circonstances le justifient, il peut être
-procédé par voie d'appel ou de mutation interne.
-
-Nomination et
-engagement
-
-Art. 99 1 L'arrêté de nomination ou le contrat de travail contient notamment :
-a) la désignation de l'emploi;
-b) le taux d'occupation en pour-cent ou en périodes;
-c) la classe de traitement et le traitement initial attribué;
-d) la date d'entrée en vigueur de la nomination ou de l'entrée en fonction;
-e) les obligations particulières.
-2
-
-Les maîtres peuvent être tenus d'enseigner sur les différents lieux
-d'enseignement du Centre jurassien d'enseignement et de formation sans
-contreprestation financière spéciale. Demeurent réservées des circonstances
-particulières.
-
-Autorisation
-d'enseigner
-
-Art. 100 1 Lors de sa nomination, l'enseignant est mis au bénéfice d'une
-autorisation d'enseigner valable sur le territoire cantonal pour une durée
-indéterminée.
-2
-
-Pour les enseignants engagés par contrat de droit administratif, l'autorisation
-est délivrée lors de la conclusion du contrat.
-
-26
-
-412.11
-3
-
-L'autorisation d'enseigner prend fin lorsque son bénéficiaire cesse toute
-activité d'enseignement sur le territoire cantonal ou à l'échéance de son
-contrat.
-4
-
-L'autorisation d'enseigner peut être retirée provisoirement ou définitivement
-par le Département, selon les mêmes conditions et modalités que pour les
-enseignants de la préscolarité et de la scolarité obligatoire.
-Période
-probatoire
-
-Art. 101 1 La nomination à un poste permanent est précédée d'un
-engagement sous contrat de travail de droit administratif durant une période
-probatoire d'une année. Demeure réservé le cas des maîtres engagés depuis
-plus longtemps.
-2
-
-Trois mois avant l'expiration de l'engagement provisoire, le Gouvernement
-notifie à l'enseignant sa nomination ou la résiliation des rapports de service.
-3
-
-Dans des cas exceptionnels, le Gouvernement peut prolonger la période
-probatoire d'une année au maximum.
-Période
-administrative
-
-Art. 102 1 La période de fonction des maîtres nommés est identique à celle
-des enseignants de la scolarité obligatoire.
-2
-
-Les maîtres nommés en cours de période exercent leur fonction jusqu'à la fin
-de celle-ci.
-Reconduction
-des rapports de
-service
-
-Art. 103 1 A l'expiration de la période de fonction, les maîtres nommés dont
-les rapports de service se poursuivent sans autre sont reconduits
-automatiquement dans leurs fonctions.
-2
-
-En cas de non-reconduction des rapports de service, l'intéressé en est avisé
-au moins six mois à l'avance par le Gouvernement, avec l'indication des
-motifs.
-Démission
-
-Art. 104 1 Les maîtres nommés peuvent démissionner pour la fin d'un
-semestre, moyennant un préavis de six mois.
-2
-
-Les maîtres engagés peuvent démissionner conformément aux dispositions
-de leur contrat.
-Licenciement
-pour des motifs
-justifiés
-
-Art. 105 1 Le Gouvernement peut licencier un maître nommé pour des motifs
-justifiés.
-27
-
-412.11
-2
-
-Le directeur général du Centre jurassien d'enseignement et de formation
-peut, dans les mêmes circonstances, licencier un maître engagé. Il prend le
-préavis du directeur de la division concernée.
-
-3
-
-Les dispositions concernant les fonctionnaires de la République et Canton
-du Jura s'appliquent par analogie.
-
-Suppression de
-la fonction
-
-1
-Art. 106
-Le Département, sur proposition du Centre jurassien
-d'enseignement et de formation, est compétent pour la suppression de postes
-de maître.
-2
-
-Le maître nommé dont le poste est supprimé peut être licencié, moyennant
-un délai de six mois, pour la fin d'un mois.
-
-3
-
-Le Gouvernement lui alloue une indemnité équitable, compte tenu de son
-âge, des ses années de service et de ses possibilités de reclassement
-professionnel.
-4
-
-L'Etat apporte une aide au maître licencié en vue de son reclassement
-professionnel.
-
 Devoirs
 généraux
 
-Art. 107 1 Les maîtres dispensent leur enseignement conformément aux
+Art. 107 1 Les enseignants dispensent leur enseignement conformément aux
 plans d'études cadres, aux programmes d'enseignement et aux instructions
-des directeurs de division.
-2
+des directeurs de division.11)
+2 Ils veillent à adapter leur enseignement à l'évolution des connaissances et
 
-Ils veillent à adapter leur enseignement à l'évolution des connaissances et
 des méthodes.
-3
-
-Il leur incombe en particulier de :
+3 Il leur incombe en particulier de :
 
 a) planifier, préparer, organiser et dispenser leur enseignement;
 b) soutenir les personnes en formation en matière de formation et de
@@ -1719,67 +1445,26 @@ d) contribuer au développement et à la renommée du Centre jurassien
 d'enseignement et de formation;
 e) collaborer avec toutes les personnes et instances concernées par la
 formation.
-4
+4 L'accomplissement des devoirs généraux inhérents à la fonction ne donne
 
-L'accomplissement des devoirs généraux inhérents à la fonction ne donne
 lieu à aucune rétribution spéciale.
-28
-
-412.11
-
 Participation aux
 procédures
 d'évaluation et
 de qualification
 
-Art. 108 Les maîtres peuvent être tenus de participer aux procédures
+Art. 10811) Les enseignants peuvent être tenus de participer aux procédures
 d'évaluation et de qualification, en qualité de surveillant ou d'expert. Sauf
 dépassement de leur horaire global de travail, ils n'ont pas droit à une
 rétribution spéciale.
-
-Formation
-continue
-
-Art. 109 1 Les maîtres nommés et engagés ont le droit et le devoir de se
-perfectionner, notamment en participant aux cours et activités organisés ou
-reconnus par le Département.
-2
-
-Ils peuvent être astreints par le Département à fréquenter des cours de
-perfectionnement.
-Activités
-accessoires
-
-Art. 110 1 Les maîtres ne peuvent exercer des activités accessoires qui
-portent préjudice à l'accomplissement de leur tâche.
-2
-
-Le cas échéant, le Département invite l'intéressé à régulariser la situation
-dans un délai raisonnable n'excédant toutefois pas une année.
-3
-
-Si la situation n'a pas été régularisée dans le délai imparti, l'intéressé peut
-être licencié pour des motifs justifiés.
-Charge de
-travail, vacances
-et traitement
-
-Art. 111 La charge de travail, le droit aux vacances et le traitement des
-maîtres font l'objet d'une réglementation particulière.
+Art. 109 à 11112)
 
 Droit supplétif
 
 Art. 112 Les dispositions concernant les enseignants de la scolarité
 obligatoire s'appliquent par analogie aux cas non réglés dans le présent
 chapitre.
-
-Personnel
-administratif et
-technique
-
-Art. 113 Le personnel administratif et technique du Centre jurassien
-d'enseignement et de formation est soumis au statut des fonctionnaires de la
-République et Canton du Jura.
+Art. 11312)
 CHAPITRE VIII : Bâtiments, locaux et équipements
 
 Bâtiments,
@@ -1789,31 +1474,27 @@ locaux et
 Art. 114 1 L'Etat met à la disposition du Centre jurassien d'enseignement et
 de formation les locaux et les équipements nécessaires à l'accomplissement
 de ses tâches.
+
+26
+
+412.11
 2
 
 Il peut subventionner la construction de locaux par des tiers pour des
 besoins particuliers qui ne peuvent être couverts d'une autre manière.
-29
+3 Il peut, d'entente avec le Centre jurassien d'enseignement et de formation,
 
-412.11
-3
-
-Il peut, d'entente avec le Centre jurassien d'enseignement et de formation,
 selon une convention établie de cas en cas et moyennant une contribution
 équitable, mettre à la disposition de tiers ses locaux, ses équipements et son
 mobilier. Cette action doit se faire sans préjudice pour la formation.
-4
-
-Demeurent réservées les conventions passées avec d'autres collectivités.
+4 Demeurent réservées les conventions passées avec d'autres collectivités.
 
 CHAPITRE IX : Financement
 Principe
 
 Art. 115 1 L'Etat assume le financement du Centre jurassien d'enseignement
 et de formation.
-2
-
-Il peut contribuer également au financement des mesures suivantes :
+2 Il peut contribuer également au financement des mesures suivantes :
 
 a) les cours interentreprises;
 b) les cours pour experts aux examens de fin d'apprentissage;
@@ -1824,22 +1505,17 @@ examens professionnels fédéraux supérieurs;
 f) des projets de développement de la formation;
 g) des prestations particulières d'intérêt public au sens de l'article 55 de la loi
 fédérale sur la formation professionnelle1).
-3
+3 L'Etat peut participer également, sur la base de conventions intercantonales
 
-L'Etat peut participer également, sur la base de conventions intercantonales
 ou de conventions particulières, aux frais de formation des personnes
 domiciliées dans le Canton à l'extérieur de celui-ci.
+4 En l'absence de convention applicable, il peut également participer aux frais
 
-4
-
-En l'absence de convention applicable, il peut également participer aux frais
 de formation analogues à ceux prévus par l'alinéa 3 qui sont facturés aux
 personnes en formation pour des formations et des établissements
 reconnus.10)
+5 Sous réserve de la législation sur les bourses, les autres frais de formation
 
-5
-
-Sous réserve de la législation sur les bourses, les autres frais de formation
 sont à la charge de la personne en formation.10)
 Formation
 continue
@@ -1848,26 +1524,22 @@ Art. 116 Dans les limites de la législation fédérale, l'Etat participe au
 financement de la formation continue qui vise à satisfaire un intérêt public et
 satisfait aux normes de qualité requises.
 
+27
+
+412.11
+
 Subventions
 
 Art. 117 1 La participation de l'Etat à des mesures organisées par des tiers
 fait l'objet d'une subvention arrêtée par le Gouvernement.
-
-30
-
-412.11
-2
-
-La subvention ne peut excéder la moitié des frais pris en considération.
-
-3
-
-Les subventions perçues indûment sont sujettes à restitution.
+2 La subvention ne peut excéder la moitié des frais pris en considération.
+3 Les subventions perçues indûment sont sujettes à restitution.
 
 Décret du
 Parlement
 
-Art. 118 Le Parlement règle, par voie de décret, les modalités du
+Art. 118
+Le Parlement règle, par voie de décret, les modalités du
 financement de l'enseignement et de la formation des niveaux secondaire II et
 tertiaire, ainsi que de la formation continue, découlant de la présente loi.
 
@@ -1912,33 +1584,30 @@ Art. 121 Sauf disposition contraire, les décisions prises en vertu de la
 présente loi sont sujettes à opposition et à recours, conformément aux
 dispositions du Code de procédure administrative5).
 
+28
+
+412.11
+
 Litiges de droit
 civil
 
 Art. 122 1 En cas de litige entre une personne en formation et un prestataire
 privé de la formation professionnelle, le juge civil est compétent.
+2 Le Service de la formation des niveaux secondaire II et tertiaire procède
 
-31
-
-412.11
-2
-
-Le Service de la formation des niveaux secondaire II et tertiaire procède
 préalablement à une tentative de conciliation.
-
 Dispositions
 pénales
 
 Art. 123 1 La poursuite pénale des infractions à la législation fédérale en
 matière de formation professionnelle et à la présente loi incombe aux
 autorités de la justice pénale.
-2
+2 Les
 
-Les personnes et autorités chargées d'appliquer la présente loi signalent
+personnes et autorités chargées d'appliquer la présente loi signalent
 toute infraction au Service de la formation des niveaux secondaire II et
 tertiaire. Ce dernier dénonce, s'il y a lieu, l'auteur à l'autorité compétente.
 CHAPITRE ONZIEME : Dispositions transitoires et finales
-
 Modification du
 droit en vigueur
 
@@ -1968,7 +1637,7 @@ année, la première annuité intervenant le 1er août 2009.
 qui ne disposent pas des titres pédagogiques requis est réduit de 15 %
 jusqu'à l'obtention desdits titres.
 
-32
+29
 
 412.11
 4. Sous réserve de changement de fonction ou de modification du taux
@@ -1978,9 +1647,8 @@ garanti dans la même mesure que pour le personnel de l'Etat. Pour les
 maîtres pour lesquels le changement de statut entraîne d'autres
 péjorations de leurs conditions salariales, le droit aux augmentations
 annuelles de traitement sur la base de l'ancien système est garanti.
-2
+2 Le Gouvernement règle les autres problèmes de transition qui pourraient
 
-Le Gouvernement règle les autres problèmes de transition qui pourraient
 surgir suite à l'entrée en vigueur de la présente loi.
 Clause
 abrogatoire
@@ -2013,7 +1681,7 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : François-Xavier Boillat
 Le secrétaire : Jean-Claude Montavon
 
-33
+30
 
 412.11
 
@@ -2021,22 +1689,24 @@ Le secrétaire : Jean-Claude Montavon
 
 RS 412.10
 RS 412.101
-3)
-RS 413.11
-4)
-RSJU 101
-5)
-RSJU 175.1
-6)
-RSJU 173.110
-7)
-Texte inséré dans ledit arrêté
-8)
-RSJU 413.254
-9)
-1er janvier 2009
-10)
-Introduit par le ch. I de la loi du 12 décembre 2012, en vigueur depuis le 1er août 2013
+3) RS 413.11
+4) RSJU 101
+5) RSJU 175.1
+6) RSJU 173.110
+7) Texte inséré dans ledit arrêté
+8) RSJU 413.254
+9) 1er janvier 2009
+10) Introduit par le ch. I de la loi du 12 décembre 2012, en vigueur depuis le 1 er août 2013
+11) Nouvelle teneur selon le ch. XXIV de la loi du 1er octobre 2014 portant modification des
+actes législatifs liés au changement de statut des magistrats, fonctionnaires, employés de
+l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
+12) Abrogé(s) par le ch. XXIV de la loi du 1er octobre 2014 portant modification des actes
+législatifs liés au changement de statut des magistrats, fonctionnaires, employés de l'Etat
+et des enseignants, en vigueur depuis le 1er janvier 2015
 2)
 
-34
+31
+
+412.11
+
+32
