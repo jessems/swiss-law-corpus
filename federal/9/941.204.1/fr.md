@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/608"
 title: "Ordonnance du DFJP du 10 septembre 2012 sur les déclarations de quantité dans la vente en vrac et sur les préemballages (ODqua-DFJP)"
 short: "ODqua-DFJP"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/608/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-608-20140101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/608/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-608-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ Ordonnance du DFJP
 sur les déclarations de quantité dans la vente en vrac et
 sur les préemballages
 (ODqua-DFJP)
-du 10 septembre 2012 (Etat le 1er janvier 2014)
+du 10 septembre 2012 (Etat le 1er janvier 2015)
 
 Le Département fédéral de justice et police (DFJP),
 vu les art. 3, al. 4, 5, al. 2, 8, al. 3, 10, al. 3 et 4, 22, al. 3, 23, 24, al. 2, et
 l’annexe 3, ch. 631 de l’ordonnance du 5 septembre 2012 sur les déclarations
 de quantité (ODqua)1,
 arrête:
+
 Art. 1
 
 Détermination de la quantité
@@ -35,6 +36,11 @@ a.
 pour les marchandises offertes dans la vente en vrac pesées par le consommateur (art. 5, al. 1, ODqua): le poids net plus le poids du sac ou autre
 emballage, pour autant que celui-ci ne dépasse pas 2 g;
 
+abis.2 pour les denrées alimentaires offertes dans la vente en vrac contenant des
+parties non comestibles pour des raisons liées à la production, qui ne peuvent
+pas être enlevées avant le pesage sans endommager la denrée alimentaire,
+telles que les agrafes de saucisses ou les pics: le poids net plus le poids de
+ces parties;
 b.
 
 pour les sucreries telles que les bonbons ou les pralinés offerts emballés dans
@@ -55,6 +61,19 @@ d.
 pour le fromage entouré d’une écorce en bois: le poids net plus le poids de
 l’écorce;
 
+RO 2012 5301
+1
+RS 941.204
+2
+Introduite par le ch. I de l’O du DFJP du 19 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4545).
+
+1
+
+941.204.1
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
 e.
 
 pour les préemballages de copeaux ou de granulés de bois: le poids commercial défini à l’annexe 1;
@@ -63,16 +82,6 @@ f.
 
 pour les bouteilles d’eau-de-vie de poire contenant une poire: le volume de
 l’eau de vie y compris la poire.
-
-RO 2012 5301
-1
-RS 941.204
-
-1
-
-941.204.1
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 2 En dérogation à la règle fixée à l’art. 3, al. 2, ODqua, pour les marchandises surge-
 
@@ -98,12 +107,9 @@ c.
 
 pralinés et articles de confiserie au chocolat selon l’art. 47 de l’ordonnance
 du DFI sur les sucres, les denrées alimentaires sucrées et les produits à base
-de cacao du 23 novembre 20052 d’un poids inférieur ou égal à 50 g la pièce;
+de cacao du 23 novembre 20053 d’un poids inférieur ou égal à 50 g la pièce;
 
-d.
-
-saucisses d’un poids inférieur ou égal à 150 g;
-
+d.4 saucisses d’un poids inférieur ou égal à 200 g;
 e.
 
 spécialités fromagères produites en petites meules, comme les tommes, les
@@ -127,6 +133,12 @@ Pains
 
 Selon l’art. 5, al. 1 ODqua, le pesage des pains offerts dans la vente en vrac n’est pas
 requis si, entre une et huit heures après la fin de la cuisson:
+
+3
+4
+
+2
+
 a.
 
 ils satisfont aux prescriptions applicables à la quantité minimale mentionnées à l’art. 4, al. 3, ODqua; ou
@@ -135,18 +147,22 @@ b.
 
 ils satisfont par analogie aux exigences applicables au contenu des préemballages selon l’art. 19 ODqua.
 
+RS 817.022.101
+Nouvelle teneur selon le ch. I de l’O du DFJP du 19 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4545).
+
+Déclarations de quantité dans la vente en vrac et sur les préemballages.
+O du DFJP
+
 Art. 4
+
+941.204.1
 
 Mets offerts en libre-service
 (art. 8, al. 3, ODqua)
 
 S’agissant des mets offerts en libre-service dans un restaurant indiquant un prix
 unitaire selon l’art. 8, al. 3, ODqua, le poids net est déterminé comme suit:
-
-2
-
-2
-
 a.
 
 la déclaration du poids comme tare doit figurer sur chaque récipient; ou
@@ -155,14 +171,7 @@ b.
 
 le poids du récipient le plus lourd utilisé est retenu comme tare.
 
-RS 817.022.101
-
-Déclarations de quantité dans la vente en vrac et sur les préemballages.
-O du DFJP
-
 Art. 5
-
-941.204.1
 
 Préemballages déclarés d’après le nombre de pièces
 (art. 10, al. 3 et 4, ODqua)
@@ -200,11 +209,14 @@ produits cosmétiques en petits emballages, tels que petits savons, emballages-p
 
 2 Le nombre de pièces peut être déclaré comme quantité nominale sur les denrées
 
-alimentaires suivantes selon l’art. 3 de l’ordonnance du 9 octobre 1992 sur les denrées alimentaires3:
-a.
+alimentaires suivantes selon l’art. 3 de l’ordonnance du 9 octobre 1992 sur les denrées alimentaires5:
+a.6 fruits et légumes répertoriés à l’annexe 2, pour autant que le préemballage
+contienne au maximum trois pièces;
+abis.7 articles sucrés comme chewing-gums, bonbons à mâcher et mousses de confiserie, dont la quantité nominale est inférieure ou égale à 50 g;
 
-articles sucrés comme chewing-gums, bonbons à mâcher et mousses de
-confiserie, dont la quantité nominale est inférieure ou égale à 50 g;
+5
+6
+7
 
 b.
 
@@ -218,7 +230,17 @@ d.
 
 cigarettes.
 
+RS 817.0
+Introduite par le ch. I de l’O du DFJP du 19 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4545).
+Anciennement let. a.
+
+3
+
+941.204.1
 Art. 6
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Préemballages déclarés d’après le poids égoutté
 (art. 22, al.3, ODqua)
@@ -240,16 +262,7 @@ Préemballages des marchandises subissant une perte de poids
 
 La perte de poids entre le moment déterminant défini à l’art. 24, al. 1, ODqua, et le
 moment du contrôle officiel selon l’art. 35 ODqua est calculée selon l’annexe 5.
-3
-
-RS 817.0
-
-3
-
-941.204.1
 Art. 9
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Contrôle des préemballages de même quantité nominale
 (annexe 3, ch. 631, ODqua)
@@ -260,19 +273,14 @@ Art. 10
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 12 juin 1998 sur les prescriptions techniques concernant les déclarations de quantité figurant sur les préemballages industriels4 est abrogée.
+L’ordonnance du 12 juin 1998 sur les prescriptions techniques concernant les déclarations de quantité figurant sur les préemballages industriels8 est abrogée.
 Art. 11
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2013.
 
-10 septembre 2012
-
-Département fédéral de justice et police:
-Simonetta Sommaruga
-
-4
+8
 
 4
 
@@ -304,12 +312,18 @@ Lors du contrôle des préemballages de copeaux de bois, le poids du contenu
 2
 
 Granulés de bois
-Le poids commercial des préemballages de granulés de bois (pellets) qui
-sont utilisés comme combustible, est égal:
-– au poids du contenu à sec, plus un supplément d’humidité de 10 % maximum, si la norme ÖNORM M 71355 est indiquée sur le préemballage;
-– au poids du contenu à sec, plus un supplément d’humidité de 12 % maximum, si la norme susmentionnée n’est pas indiquée sur le préemballage.
 
-5
+Le poids commercial des préemballages de granulés de bois (pellets) qui sont utilisés comme combustible, est égal:
+
+9
+
+–
+
+au poids du contenu à sec, plus un supplément d’humidité de 10 % maximum, si la norme ÖNORM M 71359 est indiquée sur le préemballage;
+
+–
+
+au poids du contenu à sec, plus un supplément d’humidité de 12 % maximum, si la norme susmentionnée n’est pas indiquée sur le préemballage.
 
 ÖNORM M 7135: 2000 11 01. Cette norme est disponible auprès de Austrian Standards,
 www.as-search.at, en allemand (Presslinge aus naturbelassenem Holz oder naturbelassener Rinde – Pellets und Bricketts – Anforderungen und Prüfbestimmungen) et en
@@ -323,20 +337,15 @@ métrologie (METAS), 3003 Berne-Wabern.
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe 26
+Annexe 210
 (art. 2, let. f)
 
 Vente à la pièce de fruits et de légumes
 1
 
 Fruits et légumes pouvant dans tous les cas être vendus à la pièce
-Les fruits et légumes ci-après peuvent dans tous les cas être vendus à la
-pièce:
 
-6
-
-6
-
+Les fruits et légumes ci-après peuvent dans tous les cas être vendus à la pièce:
 Fruits exotiques
 
 Ananas
@@ -368,7 +377,19 @@ Pomelo
 Sweetie
 Citron
 
+10
+
+6
+
+Nouvelle teneur selon le ch. I, al. 1 de l’O du DFJP du 18 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4539).
+
+Déclarations de quantité dans la vente en vrac et sur les préemballages.
+O du DFJP
+
 Herbes aromatiques
+
+941.204.1
 
 Herbes en botte
 Herbes en pot
@@ -377,15 +398,6 @@ Légumes
 
 Artichaut
 Carottes en botte
-
-Nouvelle teneur selon le ch. I, al. 1 de l’O du DFJP du 18 nov. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 4539).
-
-Déclarations de quantité dans la vente en vrac et sur les préemballages.
-O du DFJP
-
-941.204.1
-
 Concombre
 Ail
 Chou-rave
@@ -393,9 +405,8 @@ Poivron
 Caldo Verde portugais
 Grelos portugais
 Radis en botte
-Salades telles que batavia, feuille de chêne,
-iceberg, chicorée frisée, laitue pommée, laitue
-romaine, lollo
+Salades telles que batavia, feuille de chêne, iceberg,
+chicorée frisée, laitue pommée, laitue romaine, lollo
 Chou-fleur
 Mélange (1 chou-fleur et 1 brocoli)
 Mélange (1 chou-fleur et 1 romanesco)
@@ -403,8 +414,6 @@ Maïs doux
 Oignons frais en botte (3 pièces)
 Oignon
 Tresse d’oignons
-
-2
 
 Courges
 
@@ -414,10 +423,13 @@ Melons
 
 Melons, excepté les pastèques
 
-Fruits et légumes destinés à la consommation immédiate admis pour
-la vente à la pièce
-Outre les fruits et légumes énumérés au ch. 1, les fruits et légumes destinés à
-la consommation immédiate peuvent être vendus à la pièce.
+2
+
+Fruits et légumes destinés à la consommation immédiate admis
+pour la vente à la pièce
+
+Outre les fruits et légumes énumérés au ch. 1, les fruits et légumes destinés à la
+consommation immédiate peuvent être vendus à la pièce.
 
 7
 
@@ -425,7 +437,7 @@ la consommation immédiate peuvent être vendus à la pièce.
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe 37
+Annexe 311
 (art. 6)
 
 Préemballages des marchandises déclarées selon le poids égoutté
@@ -436,15 +448,14 @@ Appareillage
 1.1
 
 Pour la détermination du poids égoutté, il convient d’utiliser un tamis plat
-selon la recommandation de l’Organisation internationale de métrologie
-légale (recommandation OIML) R 87 (édition 2004)8 d’une largeur de maille
+selon la recommandation de l’Organisation internationale de métrologie légale (recommandation OIML) R 87 (édition 2004)12 d’une largeur de maille
 de 2,5 mm et d’une épaisseur de fil de 1,0 mm.
 
 1.2
 
 Le diamètre du tamis plat est de:
-– 20 cm pour les préemballages dont la quantité nominale est inférieure ou
-égale à 850 ml;
+– 20 cm pour les préemballages dont la quantité nominale est inférieure
+ou égale à 850 ml;
 – 30 cm pour les préemballages dont la quantité nominale est supérieure à
 850 ml.
 
@@ -482,18 +493,8 @@ est à nouveau secoué afin d’éliminer le liquide adhérant encore sur le fon
 Le résultat de la pesée suivante, moins le poids du tamis, donne le poids
 égoutté.
 
-3
-
-Intervalles fixés pour la détermination du poids égoutté
-
-3.1
-
-Les intervalles de temps à l’intérieur desquels les marchandises contrôlées
-doivent satisfaire aux exigences de l’art. 22, al. 1, ODqua, sont fixés dans la
-Recommandation OIML R87, annexe C (édition 2004).
-
-7
-8
+11
+12
 
 8
 
@@ -507,16 +508,25 @@ auprès de l’Institut fédéral de métrologie (METAS), 3003 Berne-Wabern.
 Déclarations de quantité dans la vente en vrac et sur les préemballages.
 O du DFJP
 
-3.2
-
 941.204.1
 
+3
+
+Intervalles fixés pour la détermination du poids égoutté
+
+3.1
+
+Les intervalles de temps à l’intérieur desquels les marchandises contrôlées
+doivent satisfaire aux exigences de l’art. 22, al. 1, ODqua, sont fixés dans la
+Recommandation OIML R87, annexe C (édition 2004).
+
+3.2
+
 Les intervalles suivants sont notamment applicables pour:
-– les fruits, légumes et autres denrées alimentaires végétales, 30 jours après
-la stérilisation jusqu’à la date de péremption;
-– les produits contenant du poisson salé, marinades contenant des produits à
-base de poisson, crevettes, moules et autres: 2 à 14 jours à partir de la
-fabrication;
+– les fruits, légumes et autres denrées alimentaires végétales, 30 jours
+après la stérilisation jusqu’à la date de péremption;
+– les produits contenant du poisson salé, marinades contenant des produits à base de poisson, crevettes, moules et autres: 2 à 14 jours à partir
+de la fabrication;
 – les petites saucisses et autres produits à base de viande, 5 jours après la
 stérilisation jusqu’à la date de péremption.
 
@@ -526,17 +536,17 @@ stérilisation jusqu’à la date de péremption.
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe 49
+Annexe 413
 (art. 7)
 
 Préemballages des marchandises surgelées
 1
 
 Appareillage
-Pour la détermination du poids net, il convient d’utiliser un tamis selon la
-recommandation de l’Organisation internationale de métrologie légale
-(Recommandation OIML) R 87 (édition 2004)10 d’une largeur de maille de
-2,5 mm et d’une épaisseur de fil de 1,0 mm.
+
+Pour la détermination du poids net, il convient d’utiliser un tamis selon la recommandation de l’Organisation internationale de métrologie légale (Recommandation
+OIML) R 87 (édition 2004)14 d’une largeur de maille de 2,5 mm et d’une épaisseur
+de fil de 1,0 mm.
 
 2
 
@@ -554,11 +564,11 @@ Une fois la glace fondue, la marchandise est étalée sur le tamis.
 2.1.2
 
 Le diamètre du tamis est de:
-– 20 cm pour les préemballages dont la quantité nominale est inférieure ou
-égale à 1,4 kg;
+– 20 cm pour les préemballages dont la quantité nominale est inférieure
+ou égale à 1,4 kg;
 – 30 cm pour les préemballages dont la quantité nominale est supérieure à
-1,4 kg; la marchandise peut être répartie équitablement sur au moins deux
-tamis de même dimension.
+1,4 kg; la marchandise peut être répartie équitablement sur au moins
+deux tamis de même dimension.
 
 2.1.3
 
@@ -581,22 +591,18 @@ La marchandise est ensuite étalée sur le tamis.
 2.2.2
 
 Le diamètre du tamis est de:
-– 20 cm pour les préemballages dont la quantité nominale est inférieure ou
-égale à 900 g;
+– 20 cm pour les préemballages dont la quantité nominale est inférieure
+ou égale à 900 g;
 – 30 cm pour les préemballages dont la quantité nominale est supérieure à
-900 g; la marchandise peut être répartie uniformément sur au moins deux
-tamis de même dimension.
+900 g; la marchandise peut être répartie uniformément sur au moins
+deux tamis de même dimension.
 
 2.2.3
 
 Pendant l’utilisation, le tamis doit être incliné selon un angle de 17 à 20°.
 
-2.2.4
-
-La durée d’égouttage est de deux minutes.
-
-9
-10
+13
+14
 
 10
 
@@ -612,6 +618,10 @@ O du DFJP
 
 941.204.1
 
+2.2.4
+
+La durée d’égouttage est de deux minutes.
+
 2.3
 
 Crevettes grises et chaire de crabe congelées.
@@ -624,11 +634,11 @@ fondue, la marchandise est étalée sur le tamis.
 2.3.2
 
 Le diamètre du tamis est de:
-– 20 cm pour les préemballages dont la quantité nominale est inférieure ou
-égale à 450 g;
+– 20 cm pour les préemballages dont la quantité nominale est inférieure
+ou égale à 450 g;
 – 30 cm pour les préemballages dont la quantité nominale est supérieure à
-450 g; la marchandise peut être répartie uniformément sur au moins deux
-tamis de même dimension.
+450 g; la marchandise peut être répartie uniformément sur au moins
+deux tamis de même dimension.
 
 2.3.3
 
@@ -650,12 +660,16 @@ Annexe 5
 Préemballages des marchandises subissant une perte de poids
 1
 
-2
-
 La perte de poids entre le moment déterminant défini à l’art. 24, al. 1,
 ODqua et le moment du contrôle effectué par l’organe compétent selon
 l’art. 34 ODqua est prise en compte selon la formule ci-après, sous réserve
 du ch. 3.
+
+GA
+
+2
+
+
 
 GG
  r
@@ -665,10 +679,6 @@ GG
 1000
 
 
-
-GA
-
-
 
 GA:
 
@@ -805,26 +815,7 @@ Fruits à noyau
 
 100
 
-941.204.1
-
-Déclarations de quantité dans la vente en vrac et sur les préemballages.
-O du DFJP
-
-Marchandise
-
-Temps écoulé depuis le moment déterminant,
-en jours
-1
-
 Pommes
-
-3
-
-3
-
-7
-
-30
 
 4
 
@@ -844,11 +835,30 @@ Fruits à pépins
 
 50
 
+941.204.1
+
+Déclarations de quantité dans la vente en vrac et sur les préemballages.
+O du DFJP
+
+Marchandise
+
+Temps écoulé depuis le moment déterminant,
+en jours
+1
+
 Baies, baies des bois
+
+3
+
+3
 
 16
 
+7
+
 50
+
+30
 
 68
 
@@ -946,8 +956,8 @@ les préemballages de l’échantillon sont contrôlés dans l’ordre de leur s
 
 2
 
-Pour les lots contenant plus de 100 pièces (annexe 3, ch. 411 ODqua)
-les préemballages de l’échantillon sont contrôlés selon leur numérotation
+Pour les lots contenant plus de 100 pièces (annexe 3, ch. 411 ODqua) les
+préemballages de l’échantillon sont contrôlés selon leur numérotation
 (annexe 3, ch. 62, ODqua), dans l’ordre suivant:
 9, 19, 3, 24, 15, 4, 25, 13, 8, 22, 1, 6, 16, 23, 2, 18, 10, 14, 27, 11, 26, 12,
 21, 5, 20

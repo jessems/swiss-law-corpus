@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/608"
 title: "Verordnung des EJPD vom 10. September 2012 über die Mengenangabe im Offenverkauf und auf Fertigpackungen (MeAV-EJPD)"
 short: "MeAV-EJPD"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/608/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-608-20140101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/608/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-608-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,14 @@ auf Fertigpackungen
 941.204.1
 
 (MeAV-EJPD)
-vom 10. September 2012 (Stand am 1. Januar 2014)
+vom 10. September 2012 (Stand am 1. Januar 2015)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 gestützt auf die Artikel 3 Absatz 4, 5 Absatz 2, 8 Absatz 3, 10 Absätze 3 und 4,
 22 Absatz 3, 23, 24 Absatz 2 und auf Anhang 3 Ziffer 631 der
 Mengenangabeverordnung vom 5. September 20121 (MeAV),
 verordnet:
+
 Art. 1
 
 Mengenbestimmung
@@ -36,6 +37,10 @@ a.
 bei Waren, die im Offenverkauf von der Konsumentin oder vom Konsumenten selbst abgewogen werden (Art. 5 Abs. 1 MeAV): das Nettogewicht
 zusammen mit dem Gewicht eines Schutzsacks oder einer anderen Verpackung, sofern dieses Gewicht nicht mehr als 2 g beträgt;
 
+abis.2 bei Lebensmitteln, die im Offenverkauf angeboten werden und produktionsbedingt Bestandteile wie Wurstklammern oder Spiesse umfassen, die
+nicht essbar sind und vor dem Abwägen nicht ohne Beeinträchtigung der
+Lebensmittel entfernt werden können: das Nettogewicht zusammen mit dem
+Gewicht dieser Bestandteile;
 b.
 
 bei Süsswaren wie Bonbons oder Pralinen, die im Offenverkauf in Folie
@@ -52,10 +57,22 @@ nicht übersteigt,
 3. die Angabe «brutto» in vollem Wortlaut und deutlich lesbar bei der
 Gewichtsangabe steht;
 
+AS 2012 5301
+1
+SR 941.204
+2
+Eingefügt durch Ziff. I der V des EJPD vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4545).
+
+1
+
+941.204.1
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 d.
 
-bei Käse, der von einem Holzreifen umfasst angeboten wird: das Nettowicht
-zusammen mit dem Gewicht des Holzreifens;
+bei Käse, der von einem Holzreifen umfasst angeboten wird: das Nettogewicht zusammen mit dem Gewicht des Holzreifens;
 
 e.
 
@@ -65,16 +82,6 @@ f.
 
 bei Flaschen mit Birnenbranntwein und Birne: das Volumen von Branntwein
 und Birne zusammen.
-
-AS 2012 5301
-1
-SR 941.204
-
-1
-
-941.204.1
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 2 Abweichend von Artikel 3 Absatz 2 MeAV ist bei tiefgekühlten und gefrorenen
 
@@ -96,13 +103,10 @@ Konditoreiprodukte von mehr als 150 g, wenn der Stückverkauf handelsüblich ist
 c.
 
 Pralinen und Schokolade-Konfiseriewaren nach Artikel 47 der Verordnung
-des EDI vom 23. November 20052 über Zuckerarten, süsse Lebensmittel und
+des EDI vom 23. November 20053 über Zuckerarten, süsse Lebensmittel und
 Kakaoerzeugnisse bis zu einem Gewicht von 50 g pro Stück;
 
-d.
-
-Würste bis zu einem Gewicht von 150 g;
-
+d.4 Würste bis zu einem Gewicht von 200 g;
 e.
 
 Käsespezialitäten, die in kleinen Laiben hergestellt werden, wie Tommes,
@@ -123,6 +127,12 @@ Brote
 
 Brote im Offenverkauf müssen nicht nach Artikel 5 Absatz 1 MeAV abgemessen
 werden, wenn sie zwischen einer und acht Stunden nach Abschluss des Backvorgangs:
+
+3
+4
+
+2
+
 a.
 
 den Vorschriften über die Mindestmenge nach Artikel 4 Absatz 3 MeAV
@@ -133,18 +143,21 @@ b.
 sinngemäss die Anforderungen an die Füllmenge von Fertigpackungen nach
 Artikel 19 MeAV erfüllen.
 
+SR 817.022.101
+Fassung gemäss Ziff. I der V des EJPD vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4545).
+
+Mengenangabe im Offenverkauf und auf Fertigpackungen. V des EJPD
+
 Art. 4
+
+941.204.1
 
 Speisen in Selbstbedienung
 (Art. 8 Abs. 3 MeAV)
 
 Werden Speisen nach Artikel 8 Absatz 3 MeAV zur Selbstbedienung mit einem
 Grundpreis angeboten, so muss zur Bestimmung des Nettogewichts:
-
-2
-
-2
-
 a.
 
 jedes Behältnis mit seinem Gewicht als Tarawert versehen werden; oder
@@ -154,13 +167,7 @@ b.
 das Gewicht des schwersten in Frage kommenden Behältnisses als Tarawert
 berücksichtigt werden.
 
-SR 817.022.101
-
-Mengenangabe im Offenverkauf und auf Fertigpackungen. V des EJPD
-
 Art. 5
-
-941.204.1
 
 Fertigpackungen mit Angabe der Stückzahl
 (Art. 10 Abs. 3 und 4 MeAV)
@@ -199,13 +206,16 @@ von Shampoo und Cremen.
 
 2 Als Nennfüllmenge darf die Stückzahl bei folgenden Lebensmitteln nach Artikel 3
 
-des Lebensmittelgesetzes vom 9. Oktober 19923 angebracht werden:
-a.
-
-Zuckerwaren wie Kaugummi, Kaubonbons und Schaumzuckerwaren, sofern
+des Lebensmittelgesetzes vom 9. Oktober 19925 angebracht werden:
+a.6 Früchten und Gemüsen nach Anhang 2, sofern die Fertigpackung höchstens
+drei Stück enthält;
+abis.7 Zuckerwaren wie Kaugummi, Kaubonbons und Schaumzuckerwaren, sofern
 die Nennfüllmenge höchstens 50 g beträgt;
-
 b.
+
+5
+6
+7
 
 Süssstofftabletten;
 
@@ -217,7 +227,17 @@ d.
 
 Zigaretten.
 
+SR 817.0
+Eingefügt durch Ziff. I der V des EJPD vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4545).
+Ursprünglich Bst. a.
+
+3
+
+941.204.1
 Art. 6
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Fertigpackungen von Waren mit Abtropfgewicht
 (Art. 22 Abs. 3 MeAV)
@@ -240,17 +260,7 @@ Fertigpackungen von Waren mit Schwund
 Der Schwund zwischen dem massgebenden Zeitpunkt nach Artikel 24 Absatz 1
 MeAV und dem Zeitpunkt der behördlichen Kontrolle nach Artikel 35 MeAV wird
 nach Anhang 5 berechnet.
-
-3
-
-SR 817.0
-
-3
-
-941.204.1
 Art. 9
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Kontrolle von Fertigpackungen gleicher Nennfüllmenge
 (Anhang 3 Ziff. 631 MeAV)
@@ -261,7 +271,7 @@ Art. 10
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 12. Juni 19984 über die technischen Vorschriften betreffend
+Die Verordnung vom 12. Juni 19988 über die technischen Vorschriften betreffend
 die Mengenangaben auf industriellen Fertigpackungen wird aufgehoben.
 Art. 11
 
@@ -269,7 +279,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-4
+8
 
 4
 
@@ -304,15 +314,16 @@ Holzgranulate
 Das Handelsgewicht von Fertigpackungen von Holzgranulaten (Pellets),
 die als Brennstoff verwendet werden, entspricht:
 – dem Trockengewicht der Füllmenge zuzüglich eines Feuchtigkeitszuschlags von höchstens 10 Prozent, wenn auf der Fertigpackung die Norm
-ÖNORM M 71355 angegeben ist;
+ÖNORM M 71359 angegeben ist;
 – dem Trockengewicht der Füllmenge zuzüglich eines Feuchtigkeitszuschlags von höchstens 12 Prozent, wenn auf der Fertigpackung die Norm
 nicht angegeben ist.
 
-5
+9
 
 ÖNORM M 7135:2000 11 01. Die Norm ist erhältlich bei Austrian Standards
 (www.as-search.at) in Deutsch (Presslinge aus naturbelassenem Holz oder naturbelassener Rinde – Pellets und Briketts – Anforderungen und Prüfbestimmungen) und Englisch
-(Compressed wood or compressed bark in natural state – Pellets and briquettes – Requirements and test specifications) oder kann eingesehen werden beim Eidgenössischen Institut für Metrologie (METAS), 3003 Bern-Wabern.
+(Compressed wood or compressed bark in natural state – Pellets and briquettes – Requirements and test specifications) oder kann eingesehen werden beim Eidgenössischen
+Institut für Metrologie (METAS), 3003 Bern-Wabern.
 
 5
 
@@ -320,7 +331,7 @@ nicht angegeben ist.
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 26
+Anhang 210
 (Art. 2 Bst. f)
 
 Stückverkauf von Früchten und Gemüsen
@@ -330,7 +341,7 @@ In jedem Fall zum Stückverkauf zugelassene Früchte und Gemüse
 Folgende Früchte und Gemüse dürfen in jedem Fall nach Stückzahl verkauft
 werden:
 
-6
+10
 
 6
 
@@ -370,18 +381,19 @@ Kräuter
 Kräuter im Bund
 Kräuter im Topf
 
-Gemüse
-
-Artischocke
-Karotten im Bund
-
 Fassung gemäss Ziff. I Abs. 1 der V des EJPD vom 18. Nov. 2013, in Kraft seit
 1. Jan. 2014 (AS 2013 4539).
 
 Mengenangabe im Offenverkauf und auf Fertigpackungen. V des EJPD
 
+2
+
 941.204.1
 
+Gemüse
+
+Artischocke
+Karotten im Bund
 Gurke
 Knoblauch
 Kohlrabi
@@ -398,8 +410,6 @@ Zuckermais
 Frischzwiebeln im Bund (3 Stück)
 Gemüsezwiebel
 Zwiebelzopf
-
-2
 
 Kürbis
 
@@ -421,7 +431,7 @@ Stückzahl verkauft werden.
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 37
+Anhang 311
 (Art. 6)
 
 Fertigpackungen von Waren mit Abtropfgewicht
@@ -433,7 +443,7 @@ Apparatur
 
 Für die Bestimmung des Abtropfgewichts sind Analysensiebe nach der
 Empfehlung der Organisation Internationale de Métrologie Légale
-(OIML-Empfehlung) R 87 (Ausgabe 2004)8 mit einer Maschenweite von
+(OIML-Empfehlung) R 87 (Ausgabe 2004)12 mit einer Maschenweite von
 2,5 mm und einer Drahtdicke von 1,0 mm zu verwenden.
 
 1.2
@@ -480,6 +490,23 @@ geschüttelt und die an seiner Unterseite noch anhaftende Flüssigkeit abgestrei
 Das Ergebnis der nachfolgenden Wägung, abzüglich des Gewichts des
 trockenen Siebes, ergibt das Abtropfgewicht.
 
+11
+
+Bereinigt gemäss Ziff. I Abs. 2 der V des EJPD vom 18. Nov. 2013, in Kraft seit
+1. Jan. 2014 (AS 2013 4539).
+Die Empfehlungen sind auf Französisch einsehbar unter
+www.oiml.org/fr/publications/recommandations. Auskünfte über OIML-Empfehlungen
+können beim Eidgenössischen Institut für Metrologie (METAS), 3003 Bern-Wabern
+angefordert werden.
+
+12
+
+8
+
+Mengenangabe im Offenverkauf und auf Fertigpackungen. V des EJPD
+
+941.204.1
+
 3
 
 Zeiträume zur Bestimmung des Abtropfgewichts
@@ -489,30 +516,15 @@ Zeiträume zur Bestimmung des Abtropfgewichts
 Die Zeiträume, innerhalb derer die Anforderungen nach Artikel 22 Absatz 1
 MeAV eingehalten werden müssen, richten sich nach der OIML-Empfehlung 87 Annex C (Ausgabe 2004).
 
-7
-8
-
-8
-
-Bereinigt gemäss Ziff. I Abs. 2 der V des EJPD vom 18. Nov. 2013, in Kraft seit
-1. Jan. 2014 (AS 2013 4539).
-Die Empfehlungen sind auf Französisch einsehbar unter
-www.oiml.org/fr/publications/recommandations. Auskünfte über OIML-Empfehlungen
-können beim Eidgenössischen Institut für Metrologie (METAS), 3003 Bern-Wabern
-angefordert werden.
-
-Mengenangabe im Offenverkauf und auf Fertigpackungen. V des EJPD
-
 3.2
-
-941.204.1
 
 Es gelten insbesondere folgende Zeiträume:
 – für Obst, Gemüse und sonstige pflanzliche Lebensmittel: 30 Tage nach
 Sterilisation bis Ablauf des Mindesthaltbarkeitsdatums;
 – für Produkte mit gesalzenem Fisch, Marinaden mit Fischerzeugnissen,
 Crevetten, Muscheln und Ähnlichem: 2–14 Tage ab Herstellung;
-– für kleine Wurstwaren und andere Fleischerzeugnisse: 5 Tage nach Sterilisation bis Ablauf des Mindesthaltbarkeitsdatums.
+– für kleine Wurstwaren und andere Fleischerzeugnisse: 5 Tage nach
+Sterilisation bis Ablauf des Mindesthaltbarkeitsdatums.
 
 9
 
@@ -520,7 +532,7 @@ Crevetten, Muscheln und Ähnlichem: 2–14 Tage ab Herstellung;
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 49
+Anhang 413
 (Art. 7)
 
 Fertigpackungen von tiefgekühlten Waren
@@ -529,7 +541,7 @@ Fertigpackungen von tiefgekühlten Waren
 Apparatur
 Für die Bestimmung des Nettogewichts sind Analysensiebe nach der
 Empfehlung der Organisation Internationale de Métrologie Légale
-(OIML-Empfehlung) R 87 (Ausgabe 2004)10 mit einer Maschenweite von
+(OIML-Empfehlung) R 87 (Ausgabe 2004)14 mit einer Maschenweite von
 2,5 mm und einer Drahtdicke von 1,0 mm zu verwenden.
 
 2
@@ -580,17 +592,13 @@ stattdessen kann die Ware gleichmässig auf mindestens zwei Siebe gleicher Dimen
 
 2.2.3
 
+13
+14
+
+10
+
 Das Analysensieb muss bei der Verwendung eine Neigung von 17–20 Grad
 aufweisen.
-
-2.2.4
-
-Die Abtropfzeit beträgt zwei Minuten.
-
-9
-10
-
-10
 
 Bereinigt gemäss Ziff. I Abs. 2 der V des EJPD vom 18. Nov. 2013, in Kraft seit
 1. Jan. 2014 (AS 2013 4539).
@@ -602,6 +610,10 @@ angefordert werden.
 Mengenangabe im Offenverkauf und auf Fertigpackungen. V des EJPD
 
 941.204.1
+
+2.2.4
+
+Die Abtropfzeit beträgt zwei Minuten.
 
 2.3
 
@@ -772,16 +784,6 @@ Bohnen
 
 –
 
-Hülsenfrüchte wie Erbsen
-
-13
-
-40
-
-52
-
-80
-
 941.204.1
 
 Mengenangabe im Offenverkauf und auf Fertigpackungen. V des EJPD
@@ -798,11 +800,28 @@ Zeitpunkt, in Tagen
 
 7
 
-30
+Hülsenfrüchte wie Erbsen
+
+13
+
+40
 
 Steinobst
 
 13
+
+Äpfel
+
+4
+
+Kernobst
+Beerenobst einschl. Wildfrüchte
+
+30
+
+52
+
+80
 
 40
 
@@ -810,17 +829,11 @@ Steinobst
 
 100
 
-Äpfel
-
-4
-
 11
 
 25
 
 –
-
-Kernobst
 
 3
 
@@ -829,8 +842,6 @@ Kernobst
 22
 
 50
-
-Beerenobst einschl. Wildfrüchte
 
 16
 
