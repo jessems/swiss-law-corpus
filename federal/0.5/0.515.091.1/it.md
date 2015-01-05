@@ -4,8 +4,8 @@ sr: "0.515.091.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/608"
 title: "Protocollo aggiuntivo del 13 ottobre 1995 alla Convenzione sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato. «Protocollo relativo alle armi laser accecanti» (Protocollo IV)"
 lang: "it"
-version: "2011-01-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20110112/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20110112-it-pdf-a.pdf"
+version: "2015-01-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20150106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20150106-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale l’8 dicembre 19972
 Ratificato con strumenti depositati dalla Svizzera il 24 marzo 1998
 Entrato in vigore per la Svizzera il 24 settembre 1998
 
-(Stato 12 gennaio 2011)
+(Stato 6 gennaio 2015)
 
 Art. 1
 
@@ -48,8 +48,7 @@ pratiche.
 
 RU 2003 4087; FF 1997 IV 1
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 2 cpv. 1 del DF dell’8 dic. 1997 (RU 2003 4085)
 3
@@ -59,7 +58,7 @@ RS 0.515.091
 
 0.515.091.1
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Art. 3
 La cecità in quanto effetto fortuito o collaterale dell’impiego militare legittimo di
@@ -83,11 +82,11 @@ Il presente Protocollo entra in vigore come è previsto nei paragrafi 3 e 4 dell
 
 RS 0.515.091
 
-Divieto o limitazione dell’impiego di talune armi classiche. Prot. aggiuntivo
-
 0.515.091.1
 
-Campo d'applicazione il 12 gennaio 20115
+Armi laser accecanti. Prot. IV
+
+Campo d’applicazione il 6 gennaio 20155
 Stati partecipanti
 
 Ratifica
@@ -119,6 +118,7 @@ Cipro
 Colombia
 Costa Rica
 Croazia
+Cuba
 Danimarca
 Dominicana, Repubblica
 Ecuador
@@ -131,8 +131,6 @@ Gabon
 Georgia
 Germania*
 Giamaica
-Giappone
-Grecia*
 
 28 agosto
 23 agosto
@@ -159,6 +157,7 @@ Grecia*
 6 marzo
 17 dicembre
 25 aprile
+14 novembre
 30 aprile
 21 giugno
 16 dicembre
@@ -171,8 +170,6 @@ Grecia*
 14 luglio
 27 giugno
 25 settembre
-10 giugno
-5 agosto
 
 5
 
@@ -203,6 +200,7 @@ Entrata in vigore
 2000
 1998
 2002
+2012
 1997
 2010
 2003
@@ -215,8 +213,6 @@ Entrata in vigore
 2006
 1997
 2008
-1997
-1997
 
 28 febbraio
 23 febbraio
@@ -243,6 +239,7 @@ Entrata in vigore
 6 settembre
 17 giugno
 25 ottobre
+14 maggio
 30 luglio
 21 dicembre
 16 giugno
@@ -255,8 +252,6 @@ Entrata in vigore
 14 gennaio
 30 luglio
 25 marzo
-30 luglio
-30 luglio
 
 2003
 2011
@@ -283,6 +278,7 @@ Entrata in vigore
 2000
 1999
 2002
+2013
 1998
 2010
 2004
@@ -295,18 +291,17 @@ Entrata in vigore
 2007
 1998
 2009
-1998
-1998
 
-RU 2003 4089, 2006 811, 2007 4399, 2009 3877 e 2011 467.
+Completa quelli in RU 2003 4087, 2006 811, 2007 4399, 2009 3877, 2011 467 e 2015
+267.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 3
 
 0.515.091.1
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Stati partecipanti
 
@@ -314,15 +309,20 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Giappone
+Grecia*
+Grenada
 Guatemala
 Guinea-Bissau
 Honduras
 India
+Iraq
 Irlanda*
 Islanda
 Israele*
 Italia*
 Kazakstan
+Kuwait
 Lettonia
 Liberia
 Liechtenstein*
@@ -345,29 +345,29 @@ Niger
 Norvegia
 Nuova Zelanda
 Paesi Bassi* a
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Pakistan
 Panama
 Paraguay
 Perù
 Polonia*
 Portogallo
-Qatar
-Regno Unito*
-Romania
-Russia
-Saint Vincent e Grenadine
-Santa Sede
-Seicelle
 
+10 giugno
+5 agosto
+10 dicembre
 30 agosto
 6 agosto
 30 ottobre
 2 settembre
+24 settembre
 27 marzo
 22 agosto
 30 ottobre
 13 gennaio
 8 luglio
+24 maggio
 11 marzo
 16 settembre
 19 novembre
@@ -390,33 +390,21 @@ Seicelle
 20 aprile
 8 gennaio
 25 marzo
-5 dicembre
-26 marzo
-3 dicembre
-3 luglio
-23 settembre
-12 novembre
-16 novembre
-11 febbraio
-25 agosto
-9 settembre
-6 dicembre
-22 luglio
-8 giugno
 
-4
-
-Entrata in vigore
-
+1997
+1997
+2014
 2002
 2008
 2003
 1999
+2014
 1997
 2008
 2000
 1999
 2009
+2013
 1998
 2005
 1997
@@ -439,29 +427,21 @@ Entrata in vigore
 1998
 1998
 1999
-2000
-1997
-2008
-1997
-2004
-2001
-2009
-1999
-2003
-1999
-2010
-1997
-2000
 
+30 luglio
+30 luglio
+10 giugno
 28 febbraio
 6 febbraio
 30 aprile
 2 marzo
+24 marzo
 30 luglio
 22 febbraio
 30 aprile
 13 luglio
 8 gennaio
+24 novembre
 11 settembre
 16 marzo
 30 luglio
@@ -484,29 +464,21 @@ Entrata in vigore
 20 ottobre
 30 luglio
 25 settembre
-5 giugno
-30 luglio
-3 giugno
-30 luglio
-23 marzo
-12 maggio
-16 maggio
-11 agosto
-25 febbraio
-9 marzo
-6 giugno
-30 luglio
-8 dicembre
 
+1998
+1998
+2015
 2003
 2009
 2004
 2000
+2015
 1998
 2009
 2001
 1999
 2010
+2013
 1998
 2006
 1998
@@ -529,21 +501,46 @@ Entrata in vigore
 1998
 1998
 1999
+
+28 aprile
+5 dicembre
+26 marzo
+3 dicembre
+3 luglio
+23 settembre
+12 novembre
+
+2014
+2000
+1997
+2008
+1997
+2004
+2001
+
+28 aprile
+5 giugno
+30 luglio
+3 giugno
+30 luglio
+23 marzo
+12 maggio
+
+2014
 2001
 1998
 2009
 1998
 2005
 2002
-2010
-1999
-2004
-2000
-2011
-1998
-2000
 
-Divieto o limitazione dell’impiego di talune armi classiche. Prot. aggiuntivo
+4
+
+Entrata in vigore
+
+0.515.091.1
+
+Armi laser accecanti. Prot. IV
 
 Stati partecipanti
 
@@ -551,6 +548,13 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Qatar
+Regno Unito*
+Romania
+Russia
+Saint Vincent e Grenadine
+Santa Sede
+Seicelle
 Serbia
 Sierra Leone
 Slovacchia
@@ -569,6 +573,13 @@ Ungheria
 Uruguay
 Uzbekistan
 
+16 novembre
+11 febbraio
+25 agosto
+9 settembre
+6 dicembre
+22 luglio
+8 giugno
 12 agosto
 30 settembre
 30 novembre
@@ -591,10 +602,15 @@ Uzbekistan
 
 a
 
-0.515.091.1
-
 Entrata in vigore
 
+2009
+1999
+2003
+1999
+2010
+1997
+2000
 2003
 2004
 1999
@@ -613,6 +629,13 @@ Entrata in vigore
 1998
 1997
 
+16 maggio
+11 agosto
+25 febbraio
+9 marzo
+6 giugno
+30 luglio
+8 dicembre
 12 febbraio
 30 marzo
 30 maggio
@@ -631,6 +654,13 @@ Entrata in vigore
 18 marzo
 30 luglio
 
+2010
+1999
+2004
+2000
+2011
+1998
+2000
 2004
 2005
 2000
@@ -662,7 +692,7 @@ accecanti devono essere applicate in ogni circostanza.
 
 6
 
-Art. 2 cpv. 1 del DF dell'8 dic. 1997 (RU 2003 4085).
+Art. 2 cpv. 1 del DF dell’8 dic. 1997 (RU 2003 4085).
 
 5
 
@@ -670,4 +700,4 @@ Art. 2 cpv. 1 del DF dell'8 dic. 1997 (RU 2003 4085).
 
 6
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
