@@ -4,8 +4,8 @@ sr: "0.515.091.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/608"
 title: "Zusatzprotokoll vom 13. Oktober 1995 zu dem Übereinkommen über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können. Protokoll über blindmachende Laserwaffen (Protokoll IV)"
 lang: "de"
-version: "2011-01-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20110112/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20110112-de-pdf-a.pdf"
+version: "2015-01-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20150106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20150106-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 8. Dezember 19972
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. März 1998
 In Kraft getreten für die Schweiz am 24. September 1998
 
-(Stand am 12. Januar 2011)
+(Stand am 6. Januar 2015)
 
 Art. 1
 
@@ -78,14 +78,10 @@ SR 0.515.091
 
 0.515.091.1
 
-Blindmachende Laserwaffen. Zusatzprot.
+Blindmachende Laserwaffen. Prot. IV
 
-Geltungsbereich am 12. Januar 20115
+Geltungsbereich am 6. Januar 20155
 Vertragsstaaten
-
-Ratifikation
-
-Inkrafttreten
 
 Albanien
 Antigua und Barbuda
@@ -112,21 +108,26 @@ Finnland
 Frankreich
 Gabun
 Georgien
+Grenada
 Griechenland*
 Guatemala
 Guinea-Bissau
 Heiliger Stuhl
 Honduras
 Indien
+Irak
 Irland*
 Island
 Israel*
 Italien*
 Jamaika
 Japan
-Kambodscha
-Kamerun
-Kanada*
+5
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 28. August
 2002
@@ -169,6 +170,7 @@ Kanada*
 22. September 2010
 14. Juli
 2006
+10. Dezember 2014
 5. August
 1997
 30. August
@@ -180,6 +182,7 @@ Kanada*
 30. Oktober
 2003
 2. September 1999
+24. September 2014
 27. März
 1997
 22. August
@@ -191,11 +194,6 @@ Kanada*
 25. September 2008
 10. Juni
 1997
-25. März
-1997
-7. Dezember 2006
-5. Januar
-1998
 
 28. Februar
 2003
@@ -244,6 +242,8 @@ Kanada*
 2011
 14. Januar
 2007
+10. Juni
+2015
 30. Juli
 1998
 28. Februar
@@ -256,6 +256,8 @@ Kanada*
 2004
 2. März
 2000
+24. März
+2015
 30. Juli
 1998
 22. Februar
@@ -268,18 +270,10 @@ Kanada*
 2009
 30. Juli
 1998
-30. Juli
-1998
-7. Juni
-2007
-30. Juli
-1998
 
-5
-
-AS 2003 4089, 2006 811, 2007 4399, 2009 3877 und 2011 467.
+AS 2003 4087, 2006 811, 2007 4399, 2009 3877, 2011 467 und 2015 267.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 3
 
@@ -289,15 +283,16 @@ Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Vertragsstaaten
 
-Ratifikation
-
-Inkrafttreten
-
+Kambodscha
+Kamerun
+Kanada*
 Kap Verde
 Kasachstan
 Katar
 Kolumbien
 Kroatien
+Kuba
+Kuwait
 Lettland
 Liberia
 Liechtenstein*
@@ -318,6 +313,8 @@ Nauru
 Neuseeland
 Nicaragua
 Niederlandea*
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Niger
 Norwegen
 Österreich*
@@ -330,15 +327,18 @@ Polen*
 Portugal
 Rumänien
 Russland
-Saudi-Arabien
-Schweden*
-Schweiz*
-Serbien
-Seychellen
-Sierra Leone
-Slowakei
-Slowenien
+4
 
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+25. März
+1997
+7. Dezember 2006
+5. Januar
+1998
 16. September 1997
 8. Juli
 2009
@@ -347,6 +347,9 @@ Slowenien
 2000
 25. April
 2002
+14. November 2012
+24. Mai
+2013
 11. März
 1998
 16. September 2005
@@ -379,37 +382,13 @@ Slowenien
 5. Dezember 2000
 25. März
 1999
-18. September 2007
-20. April
-1998
-27. Juli
-1998
-5. Dezember 2000
-26. März
-1997
-3. Dezember 2008
-3. Juli
-1997
-12. Juni
-1997
-23. September 2004
-12. November 2001
-25. August
-2003
-9. September 1999
-7. Dezember 2007
-15. Januar
-1997
-24. März
-1998
-12. August
-2003
-8. Juni
-2000
-30. September 2004
-30. November 1999
-3. Dezember 2002
 
+30. Juli
+1998
+7. Juni
+2007
+30. Juli
+1998
 30. Juli
 1998
 8. Januar
@@ -419,6 +398,9 @@ Slowenien
 6. September 2000
 25. Oktober
 2002
+14. Mai
+2013
+24. November 2013
 11. September 1998
 16. März
 2006
@@ -452,57 +434,70 @@ Slowenien
 5. Juni
 2001
 25. September 1999
-18. März
-2008
-20. Oktober
-1998
-27. Januar
-1999
-5. Juni
-2001
-30. Juli
-1998
-3. Juni
-2009
-30. Juli
-1998
-30. Juli
-1998
-23. März
-2005
-12. Mai
-2002
-25. Februar
-2004
-9. März
-2000
-7. Juni
-2008
-30. Juli
-1998
-24. September 1998
-12. Februar
-2004
-8. Dezember 2000
-30. März
-2005
-30. Mai
-2000
-3. Juni
-2003
 
-4
+28. April
+2014
+18. September 2007
+20. April
+1998
+27. Juli
+1998
+5. Dezember 2000
+26. März
+1997
+3. Dezember 2008
+3. Juli
+1997
+12. Juni
+1997
+23. September 2004
+12. November 2001
+25. August
+2003
+9. September 1999
+
+28. April
+18. März
+20. Oktober
+27. Januar
+5. Juni
+30. Juli
+3. Juni
+30. Juli
+30. Juli
+23. März
+12. Mai
+25. Februar
+9. März
+
+2014
+2008
+1998
+1999
+2001
+1998
+2009
+1998
+1998
+2005
+2002
+2004
+2000
 
 0.515.091.1
 
-Blindmachende Laserwaffen. Zusatzprot.
+Blindmachende Laserwaffen. Prot. IV
 
 Vertragsstaaten
 
-Ratifikation
-
-Inkrafttreten
-
+Saudi-Arabien
+Schweden*
+Schweiz*
+Serbien
+Seychellen
+Sierra Leone
+Slowakei
+Slowenien
 Spanien
 Sri Lanka
 St. Vincent und die Grenadinen
@@ -518,7 +513,27 @@ Usbekistan
 Vereinigte Staaten*
 Vereinigtes Königreich*
 Zypern
+*
 
+a
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+7. Dezember 2007
+15. Januar
+1997
+24. März
+1998
+12. August
+2003
+8. Juni
+2000
+30. September 2004
+30. November 1999
+3. Dezember 2002
 19. Januar
 1998
 24. September 2004
@@ -546,6 +561,20 @@ Zypern
 22. Juli
 2003
 
+7. Juni
+2008
+30. Juli
+1998
+24. September 1998
+12. Februar
+2004
+8. Dezember 2000
+30. März
+2005
+30. Mai
+2000
+3. Juni
+2003
 30. Juli
 1998
 24. März
@@ -573,14 +602,10 @@ Zypern
 22. Januar
 2004
 
-*
-
-a
-
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
+der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
 
