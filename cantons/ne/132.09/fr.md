@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.09"
 title: "Arrêté d'application de la législation fédérale sur l'asile"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62748/fr"
+version: "2015-01-06"
+source: "https://www.lexfind.ch/tolv/62749/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11885"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté
 d'application de la législation fédérale sur l'asile (ALAsi)
 
 Etat au
-er
-1 août 2013
+6 janvier 2015
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 12 de la Constitution fédérale1), du 18 avril 1999;
@@ -48,10 +47,13 @@ Champ
 d’application
 
 Art. 2 Il s’applique aux personnes suivantes:
-- les requérants d'asile (permis N);
-- les personnes admises à titre provisoire (permis F);
-- les personnes à protéger sans autorisation de séjour (permis S);
-- les bénéficiaires de l’aide d’urgence en matière d'asile;
+-
+
+les requérants d'asile (permis N);
+les personnes admises à titre provisoire (permis F);
+les personnes à protéger sans autorisation de séjour (permis S);
+les bénéficiaires de l’aide d’urgence en matière d'asile;
+
 attribués au canton de Neuchâtel et y séjournant.
 
 o
@@ -100,7 +102,7 @@ CHAPITRE 3
 Autorités et organes d'exécution
 Département
 
-Art. 58) 1Le Département de l'économie et de l'action sociale (ci-après: le
+Art. 58) 1Le Département de l'économie et de l'action sociale9) (ci-après: le
 département) est chargé de l'exécution du présent arrêté.
 2
 
@@ -117,42 +119,30 @@ titulaires de permis N, F ou S ou des bénéficiaires de l'aide d'urgence;
 d) conclure tout convention utile avec des prestataires de santé;
 e) conclure et résilier les contrats de bail à loyer pour les structures de premier
 accueil situées dans des locaux loués;
-f) déléguer à des œuvres d’entraide autorisées la compétence de gérer les
-dossiers d'aide sociale des réfugiés domiciliés dans le canton de Neuchâtel,
-titulaires:
--
-
-d'une autorisation de séjour (permis B),
-
--
-
-d'une autorisation d'établissement au sens de l'article 24, alinéa 4, de
-l'ordonnance 2 sur l'asile relative au financement (OA2), du 11 août
-1999,
-
--
-
-d'une admission provisoire (permis F);
-
+f) déléguer à des œuvres d'entraide autorisées la compétence de gérer les
+dossiers d'aide sociale des réfugiés statutaires domiciliés dans le canton de
+Neuchâtel pour lesquels la Confédération verse des indemnités forfaitaires;
 g) gérer, dans les limites du présent arrêté, la provision résultant de l'excédent
 éventuel de recettes lié aux forfaits versés par la Confédération dans le
 domaine de l'asile;
-8)
-
-2
-
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013
-
-132.09
 h) conclure des contrats de prestations avec l'Office fédéral des migrations.
 Service
 
 Art. 6 Le service des migrations (ci-après: le service) est chargé notamment:
 a) de l'accueil, l'hébergement, l'octroi de l'aide matérielle, l'encadrement et la
 couverture en responsabilité civile des titulaires de permis N, F ou S;
+8)
+9)
+
+2
+
+Teneur selon A du 6 janvier 2015 (FO 2015 N° 1) avec effet immédiat
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+
+132.09
 b) de l'octroi de l'aide d'urgence en matière d'asile aux personnes qui peuvent
 y prétendre;
 c) du bureau de coordination au sens de l'article 4 OA2;
@@ -175,7 +165,6 @@ k) du prononcé et de la mise en œuvre des mesures de contrainte prévues par
 la LEtr;
 l) des décisions relatives aux demandes d'octroi d'autorisations de travail pour
 les titulaires de permis N, F ou S.
-
 Commission
 consultative en
 matière d'asile
@@ -203,9 +192,6 @@ Art. 8 Après leur attribution au canton de Neuchâtel et dès leur sortie du
 centre fédéral d'enregistrement et de procédure, les titulaires de permis N, F
 ou S se présentent personnellement au service.
 
-3
-
-132.09
 Permis
 
 Art. 9 Le service établit les permis N, F ou S sous forme de livret et les remet
@@ -218,6 +204,10 @@ manquantes
 Art. 10 La police neuchâteloise prend les mesures nécessaires à
 l'identification des personnes pour lesquelles ces mesures n'ont pas été
 exécutées dans un centre fédéral d'enregistrement et de procédure ou dans un
+
+3
+
+132.09
 autre canton en procédant notamment au relevé des données biométriques
 manquantes.
 
@@ -286,12 +276,9 @@ Délai d'attente
 
 Art. 19 L'autorisation ne peut être délivrée qu'après un délai de carence de
 trois mois, dès le dépôt de la demande d'asile, pour les requérants d'asile
-
-4
-
-132.09
 (permis N) et, dès leur entrée en Suisse, pour les personnes à protéger sans
 autorisation de séjour (permis S).
+
 Obligations de
 l'employeur
 a) autorisation
@@ -300,6 +287,9 @@ Art. 20 L’employeur doit lui-même présenter une demande d'’autorisation
 d’exercer une activité lucrative au service avant d’engager un titulaire de
 permis N, F ou S.
 
+4
+
+132.09
 b) fiche de salaire
 
 Art. 21 L’employeur de titulaires de permis N, F ou S remet chaque mois au
@@ -340,8 +330,8 @@ Art. 25 Les prestations d’assistance sont accordées dans la mesure où la
 personne dans le besoin ne peut faire valoir ou obtenir une prestation
 découlant d’une obligation d’entretien en application du code civil suisse, de la
 loi fédérale sur le partenariat enregistré entre personnes du même sexe
-(LPart), du 18 juin 20049), ou d’autres prestations légales, au sens de l’article 6
-de la loi sur l'action sociale (LASoc), du 25 juin 199610).
+(LPart), du 18 juin 200410), ou d’autres prestations légales, au sens de l’article
+6 de la loi sur l'action sociale (LASoc), du 25 juin 199611).
 
 Normes
 
@@ -361,15 +351,6 @@ spontanément et sans retard, au service tout changement dans sa situation
 pouvant entraîner la modification de l'aide, notamment les changements liés à
 ses revenus ou aux éléments de sa fortune.
 
-9)
-10)
-
-RS 211.231
-RSN 831.0
-
-5
-
-132.09
 Loi sur l’action
 sociale
 
@@ -380,10 +361,19 @@ Définition
 
 Art. 30
 
+10)
+11)
+
 1
 
 L'aide sociale en matière d’asile comprend:
 
+RS 211.231
+RSN 831.0
+
+5
+
+132.09
 a) l'aide personnelle, notamment l'écoute, l'information et le conseil, au besoin
 l'intervention auprès d'autres organismes;
 b) l'aide matérielle allouée en espèces ou en nature.
@@ -450,14 +440,15 @@ espèce.
 Les personnes privées d’aide sociale sont mises au bénéfice de l’aide
 d’urgence si les conditions d’octroi sont réunies.
 
-6
-
-132.09
 Section 3: Aide d’urgence
 Définition
 
+6
+
 Art. 37 1L’aide d’urgence comprend le logement dans une structure de
 premier accueil, la remise de denrées alimentaires, de vêtements et d’articles
+
+132.09
 d’hygiène de base, ainsi que l’accès aux soins d’urgence médicaux et
 dentaires.
 2
@@ -517,10 +508,6 @@ lesquelles le département a signé une convention.
 A défaut de convention, le service affilie les titulaires de permis N, F ou S et
 les bénéficiaires de l'aide d'urgence auprès d'un ou de plusieurs assureurs
 autorisés à pratiquer dans le canton au sens de l'article 13 LAMal.
-
-7
-
-132.09
 Modalités
 
 Art. 44 Le département fixe, par voie de directive, les modalités d'affiliation et
@@ -534,7 +521,9 @@ médicaux
 Art. 45 Le paiement des primes d'assurance-maladie, de la franchise et de la
 quote-part font partie de l'aide matérielle pour les bénéficiaires de l'aide sociale
 et de l'aide d'urgence en matière d'asile.
+7
 
+132.09
 CHAPITRE 9
 Mineurs non accompagnés
 Annonce
@@ -595,9 +584,6 @@ engendre la conclusion d'une convention avec les personnes bénéficiaires.
 
 Le service peut également financer des projets personnels de formation.
 
-8
-
-132.09
 Mandats de
 prestations
 
@@ -609,8 +595,12 @@ CHAPITRE 11
 Provision
 Principe
 
+8
+
 Art. 53 1L'excédent éventuel de recettes lié aux forfaits versés par la
 Confédération dans le domaine de l'asile est constitué en une provision
+
+132.09
 destinée à couvrir les engagements contractuels et les risques découlant de la
 prise en charge des personnes relevant de la législation sur l'asile et dont le
 financement est assuré par la Confédération sur la base de forfaits.
@@ -666,16 +656,17 @@ neuchâteloise
 
 Art. 59 Le service peut communiquer en ligne à la police neuchâteloise les
 données suivantes: le nom, le prénom, la date de naissance et le sexe de la
-9
-
-132.09
 personne concernée, le type de son statut, ainsi que, le cas échéant, la date
 de l'entrée en force de la décision en matière d'asile.
+
 Droit d'accès
 
 Art. 60 Le droit d'accès est régi par la législation en matière de protection des
 données.
 
+9
+
+132.09
 CHAPITRE 14
 Dispositions finales
 Abrogation
