@@ -4,8 +4,8 @@ sr: "0.672.933.63"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/331"
 title: "Accord du 14 février 2013 entre la Suisse et les États-Unis d'Amérique sur leur coopération visant à faciliter la mise en uvre du FATCA (avec annexes)"
 lang: "fr"
-version: "2014-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/331/20140819/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-331-20140819-fr-pdf-a.pdf"
+version: "2015-01-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/331/20150107/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-331-20150107-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclu à Berne le 14 février 2013
 Approuvé par l’Assembée fédérale le 27 septembre 20132
 Entré en vigueur par échange de notes le 2 juin 2014
 
-(Etat le 19 août 2014)
+(Etat le 7 janvier 2015)
 
 Considérant que la Suisse et les Etats-Unis d’Amérique (Etats-Unis) (ci-après désignés chacun comme partie) s’efforcent de renforcer leurs relations concernant
 l’assistance mutuelle en matière fiscale et de conclure un accord pour améliorer leur
@@ -497,41 +497,29 @@ Obligations des Etats-Unis
 
 Art. 6
 
-Traitement des établissements financiers suisses et coordination des
-définitions avec les dispositions d’exécution du Trésor américain12
+Traitement des établissements financiers suisses
 
-1. Sous réserve de l’art. 11, par. 2, du présent accord, tout établissement financier
+Sous réserve de l’art. 11, par. 2, du présent accord, tout établissement financier
 suisse rapporteur qui s’est enregistré auprès de l’IRS et qui s’acquitte des obligations
 contenues dans un contrat FFI est traité comme s’il s’acquittait des obligations
 prévues à la section 1471 de l’Internal Revenue Code et n’est pas soumis à la retenue d’impôt à la source prévue dans cette disposition.
-2. Indépendamment de l’art. 2 du présent accord et des définitions figurant dans ses
-annexes du présent accord, la Suisse peut, dans le cadre de la mise en œuvre du
-présent accord, appliquer une définition figurant dans les dispositions d’exécution
-applicables du Trésor américain au lieu d’une définition correspondante du présent
-12
-
-10
-
-Nouvelle teneur selon la notification des Etats-Unis du 27 mars 2015, applicable depuis le
-19 août 2014 (RO 2016 1013).
-
-Coopération visant à faciliter la mise en œuvre du FATCA.
-Ac. avec les Etats-Unis
-
-0.672.933.63
-
-accord et autoriser les établissements financiers suisses à agir de même, à condition
-qu’une telle application n’entrave pas les buts de l’accord.13
 Art. 7
 
-Suspension des règles concernant les comptes américains sans
-déclaration de consentement
+Suspension des règles concernant les comptes américains
+sans déclaration de consentement
 
 1. Sous réserve du par. 2 du présent article, les établissements financiers suisses
 rapporteurs ne sont pas tenus vis-à-vis des Etats-Unis de prélever, sur le compte
 d’un titulaire non coopératif (au sens de la définition de la section 1471 de l’Internal
 Revenue Code), les impôts à la source visés aux sections 1471 ou 1472 de l’Internal
 Revenue Code ou de fermer un tel compte si:
+10
+
+Coopération visant à faciliter la mise en œuvre du FATCA.
+Ac. avec les Etats-Unis
+
+0.672.933.63
+
 a.
 
 l’établissement financier suisse rapporteur se conforme pour ce compte aux
@@ -554,8 +542,8 @@ contrats d’assurance susceptibles de rachat et les contrats de rente, est à l
 titulaire de compte.
 Art. 8
 
-Traitement de certains paiements transitant par les Etats-Unis et du
-produit brut des ventes
+Traitement de certains paiements transitant par les Etats-Unis
+et du produit brut des ventes
 
 Les parties s’engagent à coopérer, conjointement avec d’autres partenaires, pour
 développer une approche praticable et efficace, permettant d’atteindre en occasionnant le moins de charges possible les objectifs visés pour les impôts à la source à
@@ -570,17 +558,6 @@ financiers suisses faisant exception
 
 1. Les Etats-Unis traitent les institutions de prévoyance désignées à l’annexe II qui
 sont constituées en Suisse et soumises au droit suisse ou établies en Suisse comme
-13
-
-Introduit selon la notification des Etats-Unis du 27 mars 2015, applicable depuis le
-19 août 2014 (RO 2016 1013).
-
-11
-
-0.672.933.63
-
-Double imposition
-
 des bénéficiaires effectifs exemptés, des établissements financiers jugés conformes
 au FATCA ou des produits exemptés au sens de la section 1471 de l’Internal Revenue Code. En ce sens, une institution de prévoyance désigne soit une entreprise
 constituée ou établie en Suisse et soumise au droit suisse, soit un accord contractuel
@@ -591,27 +568,25 @@ telles prestations et qui est réglementé en ce qui concerne les cotisations, l
 2. Les Etats-Unis traitent tout autre établissement financier suisse non rapporteur, le
 cas échéant, comme établissement financier jugé conforme au FATCA, comme un
 bénéficiaire effectif exempté ou comme un établissement financier faisant exception
-en vertu des sections 1471 et 1472 de l’Internal Revenue Code.14
+en vertu de la section 1471 de l’Internal Revenue Code.
+
+11
+
+0.672.933.63
 Art. 10
 
-Dispositions spéciales concernant les entreprises associées et
-les succursales
+Double imposition
+
+Dispositions spéciales concernant les entreprises associées
+et les succursales
 
 Si un établissement financier suisse satisfaisant aux conditions énumérées aux art. 6
 ou 9 possède une entreprise associée ou une succursale exploitées dans une juridiction qui ne permet pas à une telle entreprise ou à une telle succursale de satisfaire
 aux obligations incombant, en vertu de la section 1471 de l’Internal Revenue Code,
-à un établissement financier étranger participant ou à un établissement financier
-étranger jugé conforme au FATCA, ou s’il possède une entreprise associée ou une
-succursale qui, seulement en raison de l’expiration de la disposition transitoire
-concernant les limited FFIs et les limited branches, est traitée comme un établissement financier non participant au sens des dispositions d’exécution applicables du
-Trésor américain, il continuera d’être traité comme un établissement financier participant, un établissement financier jugé conforme au FATCA ou un produit exempté
-au sens de la section 1471 de l’Internal Revenue Code si:15
-
-14
-15
-
-12
-
+à un établissement financier étranger jugé conforme au FATCA, il continuera d’être
+traité comme un établissement financier participant, un établissement financier jugé
+conforme au FATCA ou un produit exempté au sens de la section 1471 de l’Internal
+Revenue Code si:
 a.
 
 l’établissement financier suisse traite chacune de ces entreprises associées ou
@@ -631,16 +606,6 @@ c.
 
 une telle entreprise associée ou une telle succursale ne cherche pas activement à gérer des comptes américains ou des comptes d’établissements financiers non participants qui ont pour titulaires des personnes ne résidant pas
 dans la juridiction où se trouve la succursale ou l’entreprise associée ou des
-Nouvelle teneur selon la notification des Etats-Unis du 27 mars 2015, applicable depuis le
-19 août 2014 (RO 2016 1013).
-Nouvelle teneur selon la notification des Etats-Unis du 27 mars 2015, applicable depuis le
-19 août 2014 (RO 2016 1013).
-
-Coopération visant à faciliter la mise en œuvre du FATCA.
-Ac. avec les Etats-Unis
-
-0.672.933.63
-
 établissements financiers non participants qui ne sont pas constitués dans
 cette juridiction; l’établissement financier suisse ou une autre entreprise lui
 étant associée ne doivent pas se servir de cette succursale ou de cette entreprise associée pour contourner les obligations découlant du présent accord
@@ -664,6 +629,13 @@ contrat FFI.
 découlant d’un contrat FFI ou du présent accord, elle en avise l’autorité suisse
 compétente. Au cas où le manquement ne serait pas corrigé dans un délai de douze
 mois à partir de la première communication faite à ce sujet par l’autorité américaine
+12
+
+Coopération visant à faciliter la mise en œuvre du FATCA.
+Ac. avec les Etats-Unis
+
+0.672.933.63
+
 compétente, les Etats-Unis traiteront en vertu de ce paragraphe l’établissement
 financier suisse rapporteur comme un établissement financier non participant. L’IRS
 publie une liste de tous les établissements financiers de juridictions partenaires ayant
@@ -676,8 +648,8 @@ d’un contrat FFI et aux dispositions d’exécution applicables du Trésor am�
 contrat FFI, tout en gardant l’entière responsabilité des obligations en question.
 Art. 12
 
-Egalité de traitement dans l’application du FATCA par rapport aux
-juridictions partenaires
+Egalité de traitement dans l’application du FATCA par rapport
+aux juridictions partenaires
 
 1. En ce qui concerne l’application du FATCA aux établissements financiers
 suisses, la Suisse bénéficiera des conditions plus favorables accordées, pour la
@@ -685,13 +657,6 @@ partie C et l’annexe I du présent accord, à toute autre juridiction partenai
 base d’un accord bilatéral signé où la juridiction partenaire aurait accepté les mêmes
 obligations que celles décrites dans la partie B et les conditions figurant dans cette
 partie ainsi qu’aux art. 11, 12, 14 et 15 du présent accord.
-
-13
-
-0.672.933.63
-
-Double imposition
-
 2. Les Etats-Unis signaleront à la Suisse de telles conditions plus favorables et les
 appliqueront automatiquement dans le cadre du présent accord, comme si elles y
 avaient été fixées, à compter de l’entrée en vigueur de l’accord renfermant les conditions plus favorables, à moins que la Suisse n’en refuse l’application.
@@ -708,6 +673,12 @@ renseignements aux Etats-Unis, les Etats-Unis seront disposés à négocier un t
 accord avec la Suisse, sur une base de réciprocité, aux mêmes conditions que celles
 convenues avec les autres juridictions partenaires, pour autant que les deux parties
 parviennent à la conclusion que les exigences de confidentialité et les autres conditions préalables à une telle coopération sont remplies.
+
+13
+
+0.672.933.63
+
+Double imposition
 
 Partie E
 
@@ -738,14 +709,6 @@ L’accord entre en vigueur le jour de la réception de la dernière des deux no
 2. Chaque partie peut dénoncer l’accord par écrit. La dénonciation prend effet le
 premier jour du mois suivant l’expiration d’une période de douze mois après la
 dénonciation.
-
-14
-
-Coopération visant à faciliter la mise en œuvre du FATCA.
-Ac. avec les Etats-Unis
-
-0.672.933.63
-
 En foi de quoi, les soussignés, dûment autorisés par leurs gouvernements respectifs,
 ont signé le présent accord.
 Fait à Berne, le 14 février 2013, en deux exemplaires en langue anglaise. Une version en langue allemande sera rédigée et, en vertu d’un échange de notes diplomatiques confirmant qu’elle correspond au texte anglais, sera considérée comme faisant
@@ -759,16 +722,17 @@ Michael Ambühl
 
 Donald S. Beyer, Jr.
 
-15
+14
+
+Coopération visant à faciliter la mise en œuvre du FATCA.
+Ac. avec les Etats-Unis
 
 0.672.933.63
 
-Double imposition
+Annexe I12
 
-Annexe I16
-
-Obligations de diligence en matière d’identification et de
-déclaration de comptes américains et de paiements à certains
+Obligations de diligence en matière d’identification et
+de déclaration de comptes américains et de paiements à certains
 établissements financiers non participants
 I.
 
@@ -786,9 +750,7 @@ monnaies;
 2.
 
 le solde ou la valeur d’un compte correspond à son solde ou à sa valeur le
-dernier jour de l’année civile ou, en cas de contrat d’assurance susceptible de
-rachat ou de contrat de rente, à la valeur correspondant au dernier jour de
-l’année civile ou au dernier anniversaire de la date de conclusion du contrat;
+dernier jour de l’année civile;
 
 3.
 
@@ -804,43 +766,37 @@ C. Pour déterminer si un compte est un compte américain ou un compte détenu p
 un établissement financier non participant, les établissements financiers suisses
 rapporteurs peuvent suivre, à la place de la procédure décrite dans les différentes
 sections de la présente annexe, celle arrêtée dans les dispositions d’exécution applicables du Trésor américain, sauf si le titulaire du compte est réputé non disposé à
-coopérer d’après les dispositions d’exécution applicables du Trésor américain. Les
-établissements financiers suisses rapporteurs peuvent recourir à cette option individuellement pour chaque section de la présente annexe I soit pour tous les comptes
-financiers déterminants soit, séparément, pour un groupe clairement délimité de
-comptes financiers (par ex. selon le secteur d’activité ou le lieu où le compte est
-géré). Sauf disposition contraire dans un contrat FFI, un établissement financier
-suisse rapporteur qui, en ce qui concerne un groupe de comptes, opte pour
-l’application de la procédure arrêtée dans les dispositions d’exécution applicables du
-Trésor américain doit s’en tenir à cette procédure durant les années suivantes également, à moins que les dispositions d’exécution en question ne soient modifiées sur
-des points essentiels.
-
-16
-
-16
-
-Erratum selon l’échange de notes du 25 sept. 2014/7 janv. 2015, ne concerne que le texte
-allemand (RO 2015 421). Mise à jour selon la notification des Etats-Unis du
-27 mars 2015, applicable depuis le 19 août 2014 (RO 2016 1013).
-
-Coopération visant à faciliter la mise en œuvre du FATCA.
-Ac. avec les Etats-Unis
+coopérer d’après les dispositions d’exécution applicables du Trésor américain. Dans
+ce cas, le compte doit être traité, aux fins du présent accord, comme un compte
+américain. S’il opte pour l’application de la procédure arrêtée dans les dispositions
+d’exécution applicables du Trésor américain, l’établissement financier suisse rapporteur doit s’en tenir à cette procédure durant les années suivantes également, à moins
+que les dispositions d’exécution en question ne soient modifiées sur des points
+essentiels.
 
 II.
-
-0.672.933.63
 
 Comptes individuels préexistants
 
 Les dispositions et les règles de procédure ci-après s’appliquent à l’identification de
 comptes américains parmi les comptes préexistants détenus par des personnes physiques («comptes individuels préexistants»).
+12
+
+Erratum selon l’échange de notes du 25 sept. 2014/7 janv. 2015, en vigueur depuis le
+7 janv. 2015 (Ne concerne que le texte allemand; RO 2015 421).
+
+15
+
+0.672.933.63
+
+Double imposition
 
 A. Comptes non soumis à vérification, identification ou communication
-Sauf si l’établissement financier suisse rapporteur en décide autrement pour tous les
-comptes individuels préexistants ou, séparément, pour un groupe clairement délimité
-de comptes individuels préexistants, les comptes suivants ne doivent pas être vérifiés, identifiés ou déclarés comme des comptes américains:
-1.17 Les comptes individuels préexistants dont le solde au 30 juin 2014 n’excède
+Sauf si l’établissement financier suisse rapporteur en décide autrement, les comptes
+suivants ne doivent pas être vérifiés, identifiés ou déclarés comme des comptes
+américains:
+1.13 Les comptes individuels préexistants dont le solde au 30 juin 2014 n’excède
 pas 50 000 dollars. Le sous-par. E (2) de la présente section est réservé.
-2.18 Les comptes individuels préexistants consistant en des contrats d’assurance susceptibles de rachat ou des contrats de rente et dont le solde ou la
+2.14 Les comptes individuels préexistants consistant en des contrats d’assurance susceptibles de rachat ou des contrats de rente et dont le solde ou la
 valeur au 30 juin 2014 est égal ou inférieur à 250 000 dollars. Le souspar. E (2) de la présente section est réservé.
 3.
 
@@ -860,14 +816,16 @@ B. Procédure de vérification des comptes individuels préexistants dont
 le solde ou la valeur au 30 juin 2014 excède 50 000 dollars
 (250 000 dollars pour les contrats d’assurance susceptibles de rachat et
 les contrats de rente), mais ne dépasse pas 1 000 000 de dollars
-(«comptes de faible valeur»)19
+(«comptes de faible valeur»)15
 1. Examen des données par voie électronique. L’établissement financier suisse
 rapporteur est tenu de vérifier si les données qu’il détient et qui peuvent faire l’objet
 de recherches par voie électronique présentent chacun des indices américains suivants:
 
-17
-18
-19
+13
+14
+15
+
+16
 
 a.
 
@@ -877,16 +835,6 @@ résidant aux Etats-Unis;
 b.
 
 indication non équivoque d’un lieu de naissance situé aux Etats-Unis;
-
-Teneur selon l’échange de notes des 6/13 sept. 2013.
-Teneur selon l’échange de notes des 6/13 sept. 2013.
-Teneur selon l’échange de notes des 6/13 sept. 2013.
-
-17
-
-0.672.933.63
-
-Double imposition
 
 c.
 
@@ -904,15 +852,22 @@ ordre permanent de virement d’argent sur un compte géré aux Etats-Unis;
 f.
 
 procuration ou droit de signature actuels en faveur d’une personne dont
-l’adresse est située aux Etats-Unis;
+l’adresse est située aux Etats-Unis,
+Teneur selon l’échange de notes des 6/13 sept. 2013.
+Teneur selon l’échange de notes des 6/13 sept. 2013.
+Teneur selon l’échange de notes des 6/13 sept. 2013.
+
+Coopération visant à faciliter la mise en œuvre du FATCA.
+Ac. avec les Etats-Unis
 
 g.
+
+0.672.933.63
 
 adresse «Aux bons soins de» ou «Banque restante» comme seule adresse du
 titulaire du compte dont dispose l’établissement financier suisse rapporteur.
 Pour les comptes individuels préexistants de faible valeur, une adresse «Aux
-bons soins de» hors des Etats-Unis ou une adresse «Banque restante» ne
-constitue pas un indice américain.
+bons soins de» hors des Etats-Unis ne constitue pas un indice américain.
 
 2. Si l’examen des données par voie électronique ne révèle aucun des indices américains énumérés au sous-par. B (1), l’établissement financier suisse rapporteur n’a
 rien d’autre à entreprendre aussi longtemps qu’aucun changement de circonstances
@@ -924,9 +879,6 @@ choisisse d’appliquer le sous-par. B (4) et que l’une des exceptions qui y s
 4. Dans les cas ci-après, l’établissement financier suisse rapporteur n’est pas tenu de
 traiter le compte concerné comme un compte américain même si l’examen des
 données visé au sous-par. B (1) a révélé des indices américains:
-
-18
-
 a.
 
 lorsque les renseignements sur le client contiennent l’indication non équivoque d’un lieu de naissance situé aux Etats-Unis, mais que l’établissement
@@ -945,18 +897,20 @@ b.
 
 lorsque les renseignements sur le client contiennent une adresse postale ou
 une adresse de domicile actuelle située aux Etats-Unis ou, comme seuls
-
-Coopération visant à faciliter la mise en œuvre du FATCA.
-Ac. avec les Etats-Unis
-
-0.672.933.63
-
 numéros de téléphone associés au compte, un ou plusieurs numéros américains, mais que l’établissement financier suisse rapporteur se procure ou a
 précédemment vérifié et enregistré les documents suivants:
 (1) une autodéclaration selon laquelle le titulaire du compte n’est pas
 citoyen américain ni ne possède de domicile fiscal aux Etats-Unis (établie sur le formulaire W-8 de l’IRS ou sur un autre formulaire semblable convenu entre les parties), et
-(2) une preuve documentaire conforme au par. VI.D de la présente annexe
-attestant le statut non américain du titulaire du compte;
+
+17
+
+0.672.933.63
+
+Double imposition
+
+(2) un passeport non américain ou un autre document d’identité officiel
+prouvant que le titulaire du compte possède la citoyenneté d’un autre
+pays que les Etats-Unis;
 c.
 
 lorsque les renseignements sur le client contiennent un ordre permanent de
@@ -984,31 +938,31 @@ attestant le statut non américain du titulaire du compte.
 
 C. Règles de procédure supplémentaires applicables aux comptes
 individuels préexistants de faible valeur
-1. La vérification que les comptes individuels préexistants de faible valeur ne présentent pas d’indices américains doit être achevée le 30 juin 2016.20
+1.16 La vérification que les comptes individuels préexistants de faible valeur ne
+présentent pas d’indices américains doit être achevée le 30 juin 2016.
 2. Si un changement de circonstances se produit en relation avec un compte individuel préexistant de faible valeur et débouche sur l’association d’un ou de plusieurs
-des indices américains décrits au sous-par. B (1) au compte en question, l’établis-
-
-20
-
-Teneur selon l’échange de notes des 6/13 sept. 2013.
-
-19
-
-0.672.933.63
-
-Double imposition
-
-sement financier suisse rapporteur est tenu de traiter le compte comme un compte
+des indices américains décrits au sous-par. B (1) au compte en question, l’établissement financier suisse rapporteur est tenu de traiter le compte comme un compte
 américain, à moins que le sous-par. B (4) ne s’applique.
 3. Hormis les comptes de dépôt au sens du sous-par. A (4), tout compte individuel
 préexistant ayant été identifié comme un compte américain conformément à la
 présente section est réputé tel durant toutes les années suivantes, sauf si le titulaire
 du compte cesse d’être une personne américaine spécifiée.
 
+16
+
+18
+
+Teneur selon l’échange de notes des 6/13 sept. 2013.
+
+Coopération visant à faciliter la mise en œuvre du FATCA.
+Ac. avec les Etats-Unis
+
+0.672.933.63
+
 D. Procédure élargie de vérification des comptes individuels
 préexistants dont le solde au 30 juin 2014 ou au 31 décembre d’une
 année ultérieure excède 1 000 000 de dollars («comptes de valeur
-élevée»)21
+élevée»)17
 1. Examen des données par voie électronique. L’établissement financier suisse
 rapporteur est tenu de vérifier si les données qu’il détient et qui peuvent faire l’objet
 de recherches par voie électronique présentent chacun des indices américains décrits
@@ -1047,9 +1001,7 @@ tout ordre permanent de virement d’argent actuel.
 renseignements. L’établissement financier suisse rapporteur n’est pas tenu d’examiner les documents physiques conformément au sous-par. D (2) lorsque ses données
 électroniques contiennent les indications suivantes:
 
-21
-
-20
+17
 
 a.
 
@@ -1063,12 +1015,6 @@ du client auprès de l’établissement financier suisse rapporteur;
 c.
 
 le ou les éventuel(s) numéro(s) de téléphone figurant au dossier du client auprès de l’établissement financier suisse rapporteur;
-Teneur selon l’échange de notes des 6/13 sept. 2013.
-
-Coopération visant à faciliter la mise en œuvre du FATCA.
-Ac. avec les Etats-Unis
-
-0.672.933.63
 
 d.
 
@@ -1084,6 +1030,13 @@ pour le titulaire du compte;
 f.
 
 s’il existe ou non une procuration ou un droit de signature pour le compte.
+Teneur selon l’échange de notes des 6/13 sept. 2013.
+
+19
+
+0.672.933.63
+
+Double imposition
 
 4. Prise de renseignements auprès du responsable clientèle. Outre l’examen des
 données par voie électronique et celui des documents physiques, l’établissement
@@ -1115,7 +1068,7 @@ sauf si le titulaire du compte cesse d’être une personne américaine spécifi
 
 E. Règles de procédure supplémentaires applicables aux comptes de
 valeur élevée
-1. Si, au 30 juin 2014, un compte individuel préexistant fait partie des comptes de
+1.18 Si, au 30 juin 2014, un compte individuel préexistant fait partie des comptes de
 valeur élevée, l’établissement financier suisse rapporteur est tenu d’achever la procédure élargie de vérification décrite au par. D pour le compte en question le 30 juin
 2015 au plus tard. Si à la suite de cette vérification ou avant le 31 décembre 2014, le
 compte est identifié comme un compte américain, l’établissement financier suisse
@@ -1123,25 +1076,31 @@ rapporteur est tenu de fournir les renseignements requis sur le compte pour l’
 2014 dans son premier rapport sur le compte et sur une base annuelle pour les
 années suivantes. Dans le cas où un compte est identifié comme un compte américain après le 31 décembre 2014 et au ou avant le 30 juin 2015, l’établissement
 financier suisse rapporteur n’est pas tenu de fournir les renseignements à propos
+d’un tel compte en 2014 mais doit fournir l’information sur ce compte sur une base
+annuelle les années suivantes.
+2.19 Si, au 30 juin 2014, un compte individuel préexistant ne fait pas partie des
+comptes de valeur élevée, mais qu’au dernier jour d’une année ultérieure il en fasse
+partie, l’établissement financier suisse rapporteur est tenu d’achever la procédure
+18
+19
 
-21
+20
+
+Teneur selon l’échange de notes des 6/13 sept. 2013.
+Teneur selon l’échange de notes des 6/13 sept. 2013.
+
+Coopération visant à faciliter la mise en œuvre du FATCA.
+Ac. avec les Etats-Unis
 
 0.672.933.63
 
-Double imposition
-
-d’un tel compte en 2014 mais doit fournir l’information sur ce compte sur une base
-annuelle les années suivantes.22
-2. Si, au 30 juin 2014, un compte individuel préexistant ne fait pas partie des
-comptes de valeur élevée, mais qu’au dernier jour d’une année ultérieure il en fasse
-partie, l’établissement financier suisse rapporteur est tenu d’achever la procédure
 élargie de vérification décrite au par. D pour le compte en question dans les six mois
 à compter du dernier jour de l’année civile durant laquelle le compte est devenu un
 compte de valeur élevée. Si à la suite de cette vérification, le compte est identifié
 comme un compte américain, l’établissement financier suisse rapporteur est tenu de
 fournir les renseignements requis sur le compte pour l’année durant laquelle il est
 identifié comme un compte américain ainsi que pour les années suivantes sur une
-base annuelle.23
+base annuelle.
 3. Une fois qu’il a exécuté la procédure élargie de vérification d’un compte de
 valeur élevée décrite plus haut, l’établissement financier suisse rapporteur n’est pas
 tenu de renouveler ladite procédure pour le même compte de valeur élevée les
@@ -1158,41 +1117,14 @@ l’établissement financier suisse rapporteur doit traiter la nouvelle adresse 
 changement de circonstances et se procurer la documentation requise auprès du
 titulaire du compte.
 
-F. Comptes individuels préexistants documentés dans d’autres buts
-déterminés.
-Un établissement financier suisse rapporteur qui – pour remplir ses obligations
-découlant d’un accord sur le statut d’intermédiaire financier qualifié (qualified
-intermediary), de société de personnes étrangère soumise à l’imposition à la source
-(withholding foreign partnership), ou de trust étranger soumis à l’imposition à la
-source (withholding foreign trust) ou ses obligations découlant du chapitre 61 du
-Internal Revenue Code – a obtenu précédemment d’un titulaire de compte des documents attestant que ce dernier n’est pas un citoyen américain ni une personne
-résidente aux Etats-Unis n’est pas tenu d’appliquer la procédure décrite au sous-
-
-22
-23
-
-22
-
-Teneur selon l’échange de notes des 6/13 sept. 2013.
-Teneur selon l’échange de notes des 6/13 sept. 2013.
-
-Coopération visant à faciliter la mise en œuvre du FATCA.
-Ac. avec les Etats-Unis
-
-0.672.933.63
-
-par. B (1) concernant les comptes de faible valeur ou la procédure décrite aux souspar. D (1) à D (3) concernant les comptes de valeur élevée.
-
 III.
 
 Nouveaux comptes individuels
 
 Les règles ci-après s’appliquent à l’identification de comptes américains parmi les
 comptes détenus par des personnes physiques et ouverts à partir du 1er juillet 2014
-(«nouveaux comptes individuels»).24
-A. Comptes non soumis à vérification, identification ou communication. Sauf décision contraire d’un établissement financier suisse rapporteur concernant tous les
-nouveaux comptes individuels ou un groupe clairement délimité de nouveaux
-comptes individuels:
+(«nouveaux comptes individuels»).20
+A. Comptes non soumis à vérification, identification ou communication. Sauf décision contraire d’un établissement financier suisse rapporteur:
 1.
 
 un nouveau compte individuel consistant en un compte de dépôt ne doit pas
@@ -1207,6 +1139,16 @@ de rachat excédant 50 000 dollars.
 
 B. Autres nouveaux comptes individuels. Pour les nouveaux comptes individuels
 autres que ceux décrits au par. A, l’établissement financier suisse rapporteur doit
+20
+
+Teneur selon l’échange de notes des 6/13 sept. 2013.
+
+21
+
+0.672.933.63
+
+Double imposition
+
 obtenir, lors de l’ouverture du compte (ou dans les 90 jours à compter de la fin de
 l’année civile durant laquelle le compte ne remplit plus les conditions du par. A),
 une autodéclaration pouvant faire partie des documents d’ouverture du compte qui
@@ -1223,16 +1165,6 @@ D. Si, à la suite d’un changement de circonstances en relation avec un nouvea
 compte individuel, l’établissement financier suisse rapporteur constate ou a des
 raisons de présumer que l’autodéclaration initiale est inexacte ou n’est pas fiable, il
 ne peut plus se fonder sur cette autodéclaration et doit demander une nouvelle autodéclaration valide, qui indique si le titulaire du compte est citoyen américain ou s’il
-24
-
-Teneur selon l’échange de notes des 6/13 sept. 2013.
-
-23
-
-0.672.933.63
-
-Double imposition
-
 a sa résidence fiscale aux Etats-Unis. S’il n’est pas en mesure d’obtenir cette nouvelle autodéclaration, l’établissement financier suisse rapporteur est tenu de traiter le
 compte comme un compte américain sans déclaration de consentement.
 
@@ -1244,16 +1176,28 @@ Les dispositions et les règles de procédure ci-après s’appliquent à l’id
 comptes américains et de comptes détenus par des établissements financiers non
 participants parmi les comptes préexistants détenus par des entreprises («comptes
 commerciaux préexistants»).
-A. Comptes commerciaux non soumis à vérification, identification ou communication. Sauf décision contraire de l’établissement financier suisse rapporteur concernant tous les comptes commerciaux préexistants ou un groupe clairement délimité de
-comptes commerciaux préexistants, les comptes commerciaux préexistants dont le
-solde au 30 juin 2014 n’excède pas 250 000 dollars ne doivent pas être vérifiés,
-identifiés ou déclarés comme des comptes américains tant que leur solde ne dépasse
-pas 1 000 000 de dollars.
-B. Comptes commerciaux soumis à vérification. Les comptes commerciaux préexistants dont le solde ou la valeur au 30 juin 2014 excède 250 000 dollars, ainsi que
+A.21 Comptes commerciaux non soumis à vérification, identification ou communication. Sauf décision contraire de l’établissement financier suisse rapporteur, les
+comptes commerciaux préexistants dont le solde au 30 juin 2014 n’excède pas
+250 000 dollars ne doivent pas être vérifiés, identifiés ou déclarés comme des
+comptes américains tant que leur solde ne dépasse pas 1 000 000 de dollars.
+B.22 Comptes commerciaux soumis à vérification. Les comptes commerciaux préexistants dont le solde ou la valeur au 30 juin 2014 excède 250 000 dollars, ainsi que
 ceux dont le solde ne dépasse pas 250 000 dollars au 30 juin 2014 mais s’élève par
 la suite à plus de 1 000 000 de dollars au dernier jour d’une année ultérieure, doivent
-être vérifiés conformément à la procédure du par. D.25
+être vérifiés conformément à la procédure du par. D.
 C. Comptes commerciaux soumis à communication. Parmi les comptes commerciaux préexistants visés au par. B, seuls doivent être traités comme des comptes
+21
+22
+
+22
+
+Teneur selon l’échange de notes des 6/13 sept. 2013.
+Teneur selon l’échange de notes des 6/13 sept. 2013.
+
+Coopération visant à faciliter la mise en œuvre du FATCA.
+Ac. avec les Etats-Unis
+
+0.672.933.63
+
 américains les comptes détenus par une ou plusieurs entreprises ayant qualité de
 personnes américaines spécifiées ou par des NFFE passives dans lesquelles une ou
 plusieurs personnes exerçant le contrôle possèdent la citoyenneté américaine ou ont
@@ -1270,23 +1214,13 @@ non participant:
 1. Déterminer si l’entreprise est une personne américaine spécifiée
 a.
 
-25
-
-24
-
 L’établissement financier suisse rapporteur doit vérifier les renseignements
 conservés en vertu de la loi ou à des fins de gestion de la relation client
-Teneur selon l’échange de notes des 6/13 sept. 2013.
-
-Coopération visant à faciliter la mise en œuvre du FATCA.
-Ac. avec les Etats-Unis
-
-0.672.933.63
-
 (y compris ceux acquis dans le cadre des procédures AML/KYC), afin de
 déterminer s’ils indiquent que le titulaire du compte commercial est une personne américaine. Un lieu de constitution ou de création ou une adresse aux
 Etats-Unis font partie des renseignements indiquant que l’entreprise est une
 personne américaine.
+
 b.
 
 Si les renseignements indiquent que le titulaire du compte commercial est
@@ -1308,35 +1242,31 @@ déterminer s’ils indiquent que le titulaire du compte commercial est un étab
 b.
 
 Si les renseignements indiquent que le titulaire du compte commercial est un
-établissement financier ou si l’établissement financier suisse rapporteur vérifie le numéro d’identification international pour les intermédiaires financiers
-du titulaire de compte sur la liste des établissements financiers étrangers publiée par l’IRS, le compte n’est pas un compte américain.
+établissement financier, le compte n’est pas un compte américain.
 
 3. Déterminer si un établissement financier est un établissement financier non
 participant, avec pour conséquence que les paiements qui sont exécutés en sa faveur
 doivent être communiqués sous forme agrégée conformément aux exigences d’un
 contrat FFI
+23
+
+0.672.933.63
+
+Double imposition
+
 a.
 
-Sous réserve du sous-par. D (3) (b), un établissement financier suisse rapporteur peut déterminer si le titulaire du compte est un établissement financier
-suisse ou un établissement financier d’une autre juridiction partenaire s’il
-constate de manière plausible que le titulaire de compte a un tel statut sur la
-base du numéro d’identification international pour les intermédiaires financiers du titulaire de compte figurant sur la liste des établissements financiers
-étrangers publiée par l’IRS ou des renseignements accessibles au public ou
-des renseignements en possession de l’établissement financier suisse rapporteur. Dans un tel cas, aucune vérification, identification ou communication
-ultérieures ne sont requises pour le compte en question.
+Si le titulaire du compte est un établissement financier suisse ou un établissement financier d’une autre juridiction partenaire, aucune vérification, identification ou communication ultérieures ne sont requises pour le compte en
+question, sous réserve du sous-par. b.
 
 b.
 
-Si le titulaire du compte est un établissement financier suisse ou un établissement financier d’une autre juridiction partenaire traité comme un établissement financier non participant par l’IRS, le compte n’est pas un compte
-américain, mais les paiements en faveur du titulaire de compte doivent être
-communiqués conformément aux exigences d’un contrat FFI.
+Un établissement financier suisse ou un établissement financier d’une autre
+juridiction partenaire doit être traité comme un établissement financier non
+participant dès lors qu’il est identifié comme tel conformément à l’art. 11,
+par. 2, de l’accord.
 
-25
-
-0.672.933.63
 c.
-
-Double imposition
 
 Si le titulaire du compte n’est pas un établissement financier suisse ni un
 établissement financier d’une autre juridiction partenaire, l’établissement
@@ -1364,7 +1294,7 @@ ou est domiciliée aux Etats-Unis. Pour procéder à ces clarifications, l’ét
 financier suisse rapporteur suit les instructions arrêtées aux sous-par. a à d, dans
 l’ordre le plus approprié eu égard aux circonstances.
 
-26
+24
 
 a.
 
@@ -1379,6 +1309,11 @@ qu’il ne constate de manière plausible, sur la base de renseignements en sa
 possession ou de renseignements accessibles au public, que l’entreprise est
 une NFFE active.
 
+Coopération visant à faciliter la mise en œuvre du FATCA.
+Ac. avec les Etats-Unis
+
+0.672.933.63
+
 c.
 
 Pour déterminer si une personne exerçant le contrôle sur une NFFE passive
@@ -1386,16 +1321,11 @@ possède la citoyenneté américaine ou a sa résidence fiscale aux Etats-Unis,
 l’établissement financier suisse rapporteur peut se fonder:
 (1) sur les renseignements obtenus et conservés dans le cadre des procédures AML/KYC, dans le cas d’un compte commercial préexistant détenu par une ou plusieurs NFFE et dont le solde n’excède pas 1 000 000
 de dollars, ou
-
-Coopération visant à faciliter la mise en œuvre du FATCA.
-Ac. avec les Etats-Unis
-
-0.672.933.63
-
 (2) sur une autodéclaration du titulaire du compte ou de la personne exerçant le contrôle (établie sur le formulaire W-8 ou W-9 de l’IRS ou sur
 un autre formulaire semblable convenu entre les parties), dans le cas
 d’un compte commercial préexistant détenu par une ou plusieurs NFFE
 et dont le solde excède 1 000 000 de dollars.
+
 d.
 
 Si une personne exerçant le contrôle sur une NFFE passive possède la
@@ -1403,10 +1333,10 @@ citoyenneté américaine ou a sa résidence aux Etats-Unis, le compte doit être
 traité comme un compte américain.
 
 E. Calendrier de mise en œuvre de la vérification et règles de procédure supplémentaires applicables aux comptes commerciaux préexistants
-1.26 La vérification des comptes commerciaux préexistants dont le solde ou la
+1.23 La vérification des comptes commerciaux préexistants dont le solde ou la
 valeur au 30 juin 2014 excède 250 000 dollars doit être achevée le 30 juin
 2016.
-2.27 La vérification des comptes commerciaux préexistants dont le solde ou la
+2.24 La vérification des comptes commerciaux préexistants dont le solde ou la
 valeur au 30 juin 2014 n’excède pas 250 000 dollars, mais s’élève à plus de
 1 000 000 de dollars au 31 décembre d’une année ultérieure, doit être achevée dans les six mois à compter de la fin de l’année civile durant laquelle le
 solde a dépassé 1 000 000 de dollars.
@@ -1423,38 +1353,31 @@ compte conformément à la procédure arrêtée au par. D.
 Nouveaux comptes commerciaux
 
 Les règles ci-après s’appliquent aux comptes détenus par des entreprises ouverts à
-partir du 1er juillet 2014 («nouveaux comptes commerciaux»).28
-A. Comptes non soumis à vérification, identification ou communication. Pour
-autant qu’un établissement financier suisse rapporteur n’en décide autrement pour
-les nouveaux comptes commerciaux ou un groupe clairement délimité de nouveaux
-comptes commerciaux, les comptes liés à des cartes de crédit ou les facilités de
-crédit reconductibles traités comme des nouveaux comptes commerciaux ne sont pas
-soumis à vérification, identification ou communication en tant que comptes américains, à condition que l’établissement financier suisse rapporteur gérant ledit compte
-ait mis en œuvre des directives et des procédures empêchant que le solde du compte
-dû au titulaire du compte n’excède 50 000 dollars.
-B. 1. L’établissement financier suisse rapporteur peut conclure que le titulaire du
-compte est une NFFE active, un établissement financier suisse ou un établissement
-26
-27
-28
+partir du 1er juillet 2014 («nouveaux comptes commerciaux»).25
+A. L’établissement financier suisse rapporteur doit déterminer si le titulaire du
+compte est: (i) une personne américaine spécifiée; (ii) un établissement financier
+suisse ou un établissement financier d’une autre juridiction partenaire; (iii) un établissement financier étranger participant, un établissement financier étranger réputé
+23
+24
+25
 
 Teneur selon l’échange de notes des 6/13 sept. 2013.
 Teneur selon l’échange de notes des 6/13 sept. 2013.
 Teneur selon l’échange de notes des 6/13 sept. 2013.
 
-27
+25
 
 0.672.933.63
 
 Double imposition
 
+conforme au FATCA, un bénéficiaire effectif exempté ou un établissement financier
+étranger faisant exception, tels qu’ils sont définis dans les dispositions d’exécution
+applicables du Trésor américain, ou (iv) une NFFE active ou une NFFE passive.
+B. L’établissement financier suisse rapporteur peut conclure que le titulaire du
+compte est une NFFE active, un établissement financier suisse ou un établissement
 financier d’une autre juridiction partenaire s’il constate de manière plausible, sur la
-base du numéro d’identification international pour les intermédiaires financiers ou
-d’autres renseignements accessibles au public ou de renseignements en sa possession, que l’entreprise a le statut concerné.
-2. Si le titulaire du compte est un établissement financier suisse ou un établissement
-financier d’une autre juridiction partenaire traité par l’IRS comme un établissement
-financier non participant, le compte n’est pas un compte américain, mais les paiements en faveur du titulaire de compte doivent être communiqués conformément aux
-exigences d’un contrat FFI.
+base de renseignements accessibles au public ou de renseignements en sa possession, que l’entreprise a le statut concerné.
 C. Dans tous les autres cas, l’établissement financier suisse rapporteur est tenu de
 demander au titulaire du compte une autodéclaration renseignant sur son statut.
 1.
@@ -1497,7 +1420,8 @@ Dispositions particulières et définitions
 
 Les dispositions supplémentaires et les définitions ci-après s’appliquent aux fins de
 l’observation des obligations de diligence décrites plus haut:
-28
+
+26
 
 Coopération visant à faciliter la mise en œuvre du FATCA.
 Ac. avec les Etats-Unis
@@ -1521,8 +1445,8 @@ blanchiment d’argent et autres prescriptions similaires auxquelles il est soum
 
 NFFE. Par «NFFE» (non-financial foreign entity: entreprise étrangère non
 financière), on entend toute entreprise non américaine qui n’est pas un établissement financier étranger tel que défini dans les dispositions d’exécution
-applicables du Trésor américain ou qui est une entreprise au sens de la description figurant au sous-par. B (4) (j), ainsi que toute entreprise non américaine qui est constituée selon le droit suisse ou celui d’une autre juridiction
-partenaire et qui n’est pas un établissement financier.
+applicables du Trésor américain, ainsi que toute entreprise non américaine
+qui est constituée selon le droit suisse ou celui d’une autre juridiction partenaire et qui n’est pas un établissement financier.
 
 3.
 
@@ -1546,14 +1470,15 @@ valeurs établie, ou la NFFE est associée à une entreprise dont les
 actions se négocient dans une bourse des valeurs établie;
 c. la NFFE est constituée sur un territoire américain et tous les propriétaires
 du destinataire des paiements résident effectivement sur ce territoire;
-d. la NFFE est un gouvernement non américain, une collectivité territoriale d’un gouvernement non américain (incluant les cantons, les provinces, les districts ou les communes) ou une institution publique qui
-assume la fonction d’un tel gouvernement ou d’une telle collectivité territoriale, un gouvernement d’un territoire américain, une organisation
-internationale, une banque centrale non américaine ou une entreprise
-entièrement détenue par une ou plusieurs de ces entités;
-29
+d. la NFFE est un gouvernement non américain, un gouvernement d’un
+territoire américain, une organisation internationale, une banque centrale non américaine ou une entreprise entièrement détenue par une ou
+plusieurs de ces entités;
+e. les activités de la NFFE consistent pour l’essentiel à détenir tout ou partie des actions émises par une ou plusieurs filiales dont les activités ne
+sont pas celles d’un établissement financier, ainsi qu’à financer ces
+filiales et à leur fournir des services. La NFFE ne remplit toutefois pas
+27
 
 0.672.933.63
-e.
 
 f.
 
@@ -1562,15 +1487,9 @@ g.
 h.
 
 i.
-j.
-
-30
 
 Double imposition
 
-les activités de la NFFE consistent pour l’essentiel à détenir tout ou partie des actions émises par une ou plusieurs filiales dont les activités ne
-sont pas celles d’un établissement financier, ainsi qu’à financer ces
-filiales et à leur fournir des services. La NFFE ne remplit toutefois pas
 ce critère si elle opère (ou se présente) comme un fonds de placement,
 tel qu’un fonds de capital-investissement, un fonds de capital-risque, un
 fonds de rachat d’entreprises par effet de levier, ou tout autre véhicule
@@ -1586,16 +1505,10 @@ dont font partie les sociétés associées ne soit pas celle d’un établisseme
 la NFFE n’exerce pas encore d’activité et n’en a jamais exercé précédemment, mais investit des capitaux dans l’intention d’exercer une
 activité autre que celle d’un établissement financier; la NFFE ne remplit
 toutefois plus ce critère au terme d’un délai de 24 mois à compter de sa
-constitution;
-la NFFE est une NFFE exclue (excepted NFFE) selon les dispositions
-d’exécution applicables du Trésor américain;
+constitution; ou
 la NFFE remplit toutes les conditions suivantes:
 (i) elle a été constituée, dans l’Etat où elle a son domicile, exclusivement à des fins religieuses, caritatives, scientifiques, artistiques,
-culturelles, sportives ou éducatives; ou elle est constituée et est
-active, dans la juridiction où elle a son domicile, comme une
-organisation professionnelle, une association d’entrepreneurs, une
-chambre de commerce, une organisation syndicale, une organisation pour l’agriculture ou l’horticulture, une association de citoyens ou comme une organisation constituée uniquement à des
-fins charitables,
+culturelles ou éducatives,
 (ii) elle est exemptée de l’impôt sur le revenu dans l’Etat où elle a son
 domicile,
 (iii) elle n’a pas de porteurs de parts ou de membres ayant des droits de
@@ -1606,24 +1519,27 @@ d’avoirs de l’entreprise à des particuliers ou à des entreprises non
 caritatives, ainsi qu’une utilisation en leur faveur, à moins que
 cette utilisation ne soit en relation avec les activités caritatives de
 l’entreprise ou qu’il ne s’agisse de rémunérer adéquatement, au
-
-Coopération visant à faciliter la mise en œuvre du FATCA.
-Ac. avec les Etats-Unis
-
-0.672.933.63
-
 prix du marché, l’acquisition de biens ou de services par l’entreprise,
 (v) le droit applicable du pays où elle a son domicile ou les documents
 de fondation de l’entreprise exigent qu’en cas de liquidation ou de
 dissolution de cette dernière, la totalité de ses avoirs soient distribués à un service gouvernemental ou à une autre organisation sans
 but lucratif, ou échoient au gouvernement de l’Etat où l’entreprise
 a son domicile ou à l’une de ses divisions politiques.
+
 C. Règles d’addition des soldes des comptes et de conversion des monnaies
 1.
+
+28
 
 Addition de comptes individuels. Pour déterminer le solde total ou la valeur
 totale des comptes détenus par une personne physique, l’établissement
 financier suisse rapporteur est tenu d’additionner les soldes de tous les
+
+Coopération visant à faciliter la mise en œuvre du FATCA.
+Ac. avec les Etats-Unis
+
+0.672.933.63
+
 comptes qu’il gère ou qu’une entreprise associée gère pour cette personne,
 mais uniquement dans la mesure où ses systèmes informatiques établissent
 un lien entre ces comptes au moyen d’un élément de données, tel qu’un
@@ -1632,7 +1548,6 @@ d’effectuer l’addition des soldes. Aux fins de l’exécution de l’obligat
 d’additionner arrêtée dans le présent paragraphe, chaque cotitulaire d’un
 compte commun se voit attribuer le total du solde ou de la valeur du compte
 commun.
-
 2.
 
 Addition de comptes commerciaux. Pour déterminer le solde total ou la
@@ -1661,12 +1576,6 @@ détermine le solde ou la valeur du compte.
 
 D. Preuves documentaires. Aux fins de l’application de la présente annexe, sont
 réputées acceptables les preuves documentaires suivantes:
-31
-
-0.672.933.63
-
-Double imposition
-
 1.
 
 un certificat de résidence délivré par une autorité étatique compétente (par
@@ -1683,8 +1592,17 @@ compétente (par exemple le gouvernement, un de ses services ou une autorité co
 pour une entreprise, un document délivré par une autorité étatique compétente (par exemple le gouvernement, un de ses services ou une autorité
 communale), contenant le nom de l’entreprise ainsi que soit l’adresse de son
 siège principal dans l’Etat (ou sur le territoire américain) où elle affirme
+
+29
+
+0.672.933.63
+
+Double imposition
+
 avoir son domicile, soit le nom de l’Etat (ou du territoire américain) où elle a
 été créée ou constituée;
+
+30
 
 4.
 
@@ -1699,28 +1617,6 @@ des états financiers, un rapport de solvabilité établi par une tierce partie,
 demande de mise en faillite ou un rapport de la Securities and Exchange
 Commission.
 
-E. Autres procédures concernant les comptes financiers détenus par des bénéficiaires de contrats d’assurance susceptibles de rachat. Un établissement suisse
-rapporteur peut partir du principe que le bénéficiaire (à l’exception du propriétaire)
-d’un contrat d’assurance susceptible de rachat qui reçoit une prestation en cas de
-décès n’est pas une personne américaine spécifiée, et traiter le compte financier
-concerné comme un compte non américain, pour autant que l’établissement financier
-suisse rapporteur ne sache effectivement pas ou n’ait pas de raisons de supposer que
-le bénéficiaire concerné est une personne américaine spécifiée. Un établissement
-financier suisse rapporteur a des raisons de supposer que le bénéficiaire d’un contrat
-d’assurance susceptible de rachat est une personne américaine spécifiée lorsque les
-renseignements obtenus sur le bénéficiaire par l’établissement concerné contiennent
-des indices américains décrits au sous-par. (B) (1) de la section II de la présente
-annexe I. Si un établissement financier suisse rapporteur sait effectivement ou a des
-raisons de supposer que le bénéficiaire est une personne américaine spécifiée, il doit
-suivre la procédure décrite au sous-par. (B) (3) de la section II de la présente
-annexe I.
-F. Appui sur des tiers. Que la possibilité prévue au par. I.C de la présente annexe I
-soit utilisée ou non, les établissements financiers suisses rapporteurs peuvent
-s’appuyer sur les procédures menées par des tiers concernant le respect des obligations de diligence, dans la mesure où ces procédures sont prévues dans les dispositions d’un contrat FFI et dans les dispositions d’exécution applicables du Trésor
-américain.
-
-32
-
 Coopération visant à faciliter la mise en œuvre du FATCA.
 Ac. avec les Etats-Unis
 
@@ -1728,8 +1624,8 @@ Ac. avec les Etats-Unis
 
 Annexe II
 
-Etablissements financiers suisses non rapporteurs et
-produits exemptés
+Etablissements financiers suisses non rapporteurs
+et produits exemptés
 Généralités
 La présente annexe peut être mise à jour par un protocole d’entente entre les autorités compétentes de la Suisse et des Etats-Unis en vue (1) de l’ajout d’autres entreprises, comptes ou produits qui présentent un faible risque d’être utilisés par des
 personnes américaines dans le but de soustraire des impôts dus aux Etats-Unis et qui
@@ -1756,9 +1652,9 @@ La Banque nationale suisse et tout établissement qu’elle détient entièremen
 
 C. Organisations internationales
 
-29
-30
-31
+26
+27
+28
 
 1.
 
@@ -1770,28 +1666,28 @@ Les missions diplomatiques, les autres missions permanentes ou autres
 représentations auprès d’organisations internationales, les représentations
 consulaires ou les missions spéciales dont le statut, les privilèges et les
 immunités relèvent de la Convention de Vienne de 1961 sur les relations
-diplomatiques29, de la Convention de Vienne de 1963 sur les relations consulaires30 ou de la Convention de 1969 sur les missions spéciales31.
+diplomatiques26, de la Convention de Vienne de 1963 sur les relations consulaires27 ou de la Convention de 1969 sur les missions spéciales28.
 
 RS 0.191.01
 RS 0.191.02
 RS 0.191.2
 
-33
+31
 
 0.672.933.63
 
 Double imposition
 
 D. Institutions de prévoyance
-1.32 Toute institution de prévoyance ou autre forme de prévoyance établie en
+1.29 Toute institution de prévoyance ou autre forme de prévoyance établie en
 Suisse conformément aux art. 48 et 49 de la loi fédérale sur la prévoyance
-professionnelle vieillesse, survivants et invalidité (LPP)33, à l’art. 89a, al. 6,
-du code civil suisse (CC)34 ou à l’art. 331, al. 1, du code des obligations
-suisse (CO)35;
+professionnelle vieillesse, survivants et invalidité (LPP)30, à l’art. 89a, al. 6,
+du code civil suisse (CC)31 ou à l’art. 331, al. 1, du code des obligations
+suisse (CO)32;
 2.
 
-Les institutions de libre passage (art. 4 de la loi sur le libre passage36 et
-art. 10 de l’ordonnance sur le libre passage37);
+Les institutions de libre passage (art. 4 de la loi sur le libre passage33 et
+art. 10 de l’ordonnance sur le libre passage34);
 
 3.
 
@@ -1806,7 +1702,7 @@ Le fonds de garantie (art. 56 à 59 LPP);
 Les institutions des autres formes reconnues de prévoyance au sens de
 l’art. 82 LPP (pilier 3a);
 
-6.38 Les fondations de prévoyance en faveur du personnel dans le domaine de la
+6.35 Les fondations de prévoyance en faveur du personnel dans le domaine de la
 prévoyance professionnelle vieillesse, survivants et invalidité, financées par
 les employeurs (art. 89a, al. 6, CC);
 7.
@@ -1822,15 +1718,15 @@ rapporteurs, considérés et traités comme des établissements financiers enreg
 conformes au FATCA au sens de la section 1471 de l’Internal Revenue Code:
 1.
 
+29
+30
+31
 32
 33
 34
 35
-36
-37
-38
 
-34
+32
 
 Etablissements financiers avec clientèle locale. Un établissement financier
 suisse répondant à toutes les conditions suivantes:
@@ -1864,12 +1760,12 @@ e. 98 % au moins des avoirs gérés par l’établissement financier doivent
 être déposés sur des comptes détenus par des personnes (y compris des
 entreprises) résidant en Suisse ou dans l’un des Etats membres de
 l’Union européenne;
-f.39 sous réserve du sous-par. g ci-après, l’établissement financier ne peut, à
+f.36 sous réserve du sous-par. g ci-après, l’établissement financier ne peut, à
 partir du 1er juillet 2014, tenir de compte pour (i) une personne américaine spécifiée ne résidant pas en Suisse (y compris une personne américaine qui résidait en Suisse au moment de l’ouverture du compte mais
 qui a quitté entre-temps son domicile suisse), (ii) un établissement
 financier non participant ou (iii) une NFFE passive contrôlée par des
 ressortissants américains ou des personnes résidant aux Etats-Unis;
-g.40 l’établissement financier doit, au 1er juillet 2014, avoir édicté des
+g.37 l’établissement financier doit, au 1er juillet 2014, avoir édicté des
 directives et mis en place des procédures lui permettant de vérifier s’il
 tient des comptes pour des personnes visées au sous-par. f et, s’il découvre un compte de cette nature, il doit le déclarer comme s’il était un
 établissement financier rapporteur ou le clore;
@@ -1892,13 +1788,13 @@ sont des personnes américaines spécifiées.
 Conseillers suisses en placements
 Conformément aux dispositions d’exécution applicables du Trésor américain, une entreprise dont la seule activité consiste à fournir des prestations de
 
-39
-40
+36
+37
 
 Teneur selon l’échange de notes des 10 juin/21 mai 2014 et des 6/13 sept. 2013.
 Teneur selon l’échange de notes des 6/13 sept. 2013.
 
-35
+33
 
 0.672.933.63
 
@@ -1925,17 +1821,17 @@ Les institutions à but non lucratif constituées et gérées en Suisse dans un
 intérêt public, à des fins religieuses, caritatives, éducatives, scientifiques,
 culturelles ou autres, et exemptées en Suisse de l’impôt sur le revenu en raison de leur but.
 
-2.41 Les communautés de copropriétaires par étages constituées sur la base de
-l’art. 712l, al. 2, CC42.
+2.38 Les communautés de copropriétaires par étages constituées sur la base de
+l’art. 712l, al. 2, CC39.
 
 C. Véhicules de placement collectif particuliers
 Conformément aux dispositions d’exécution applicables du Trésor américain, il est
 précisé ce qui suit:
 
-41
-42
+38
+39
 
-36
+34
 
 1.
 
@@ -2005,7 +1901,7 @@ Les catégories ci-après de comptes et de produits créés en Suisse et gérés
 par un établissement financier enregistré en Suisse ou par une succursale suisse d’un
 établissement financier enregistré hors de Suisse ne sont pas traitées en tant que
 
-37
+35
 
 0.672.933.63
 
@@ -2022,21 +1918,21 @@ Comptes ou produits de prévoyance détenus par un ou plusieurs bénéficiaires 
 2.
 
 Polices de libre passage au sens de l’art. 10, al. 2, de l’ordonnance sur le
-libre passage43.
+libre passage40.
 
 3.
 
 Formes reconnues de prévoyance (pilier 3a) au sens de l’art. 1, al. 1, de
 l’ordonnance sur les déductions admises fiscalement pour les cotisations
-versées à des formes reconnues de prévoyance44.
+versées à des formes reconnues de prévoyance41.
 
 B. Autres comptes et produits bénéficiant d’avantages fiscaux
 Comptes ou produits détenus par un ou plusieurs bénéficiaires effectifs exemptés.
 
-43
-44
+40
+41
 
-38
+36
 
 RS 831.425
 RS 831.461.3
