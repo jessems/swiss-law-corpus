@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150101-fr-pdf-a.pdf"
+version: "2015-01-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150112/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150112-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er janvier 2015)
+du 16 mai 2007 (Etat le 12 janvier 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -268,8 +268,8 @@ ch. I des O de l’OSAV du 29 mars 2012 (RO 2012 1607), du 11 juin 2012
 (RO 2014 2469), du 6 août 2014 (RO 2014 2497), du 15 sept. 2014 (RO 2014 3017), du
 24 sept. 2014 (RO 2014 3139), du 7 oct. 2014 (RO 2014 3191), du 10 nov. 2014
 (RO 2014 4051), du 2 déc. 2014 (RO 2014 4413), du 10 déc. 2014 (RO 2014 4679),
-du 17 déc. 2014 (RO 2014 4683) et du 4 déc. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4517).
+du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014 (RO 2014 4517) et du 17 déc. 2014, en
+vigueur depuis le 12 janv. 2015 (RO 2015 43).
 
 O du DFI sur les contrôles OITE
 
@@ -1236,11 +1236,14 @@ JO L 95 du 29.3.2014, p. 1.
 
 2. porcs domestiques vivants
 
-Règlement d’exécution (UE) no 750/2014 de la Commission du
-10 juillet 2014 établissant des mesures de protection relatives à la
-diarrhée épidémique porcine en ce qui concerne les conditions de
-police sanitaire applicables à l’introduction de porcins dans
-l’Union européenne, version du JO L 203 du 11.7.2014, p. 91.
+Règlement d’exécution (UE) no 750/2014 de la Commission
+du 10 juillet 2014 établissant des mesures de protection
+relatives à la diarrhée épidémique porcine en ce qui concerne
+les conditions de police sanitaire applicables à l’introduction
+de porcins dans l’Union européenne, version du JO L 203 du
+11.7.2014, p. 91.
+modifié en dernier lieu par le règlement d’exécution (UE)
+No 1306/2014, JO L351 du 9.12.2014, p. 1.
 
 17
 
