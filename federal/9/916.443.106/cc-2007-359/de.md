@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150101-de-pdf-a.pdf"
+version: "2015-01-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150112/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150112-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 1. Januar 2015)
+vom 16. Mai 2007 (Stand am 12. Januar 2015)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -254,8 +254,8 @@ vom 26. Mai 2014 (AS 2014 1265), vom 12. Juni 2014 (AS 2014 1711), vom 15. Juli
 2469), vom 6. Aug. 2014 (AS 2014 2497), vom 15. Sept. 2014 (AS 2014 3017), vom 24.
 Sept. 2014 (AS 2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 10. Nov. 2014 (AS
 2014 4051), vom 2. Dez. 2014 (AS 2014 4413), vom 10. Dez. 2014 (AS 2014 4679), vom
-17. Dez. 2014 (AS 2014 4683) und vom 4. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014
-4517).
+17. Dez. 2014 (AS 2014 4683), vom 4. Dez. 2014 (AS 2014 4517) und vom 17. Dez.
+2014, in Kraft seit 12. Jan. 2015 (AS 2015 43).
 
 916.443.106
 
@@ -1183,8 +1183,9 @@ Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima , ABl. L 95 vom 2
 Durchführungsverordnung (EU) Nr. 750/2014 der Kommission
 vom 10. Juli 2014 über Massnahmen zum Schutz vor der
 Epizootischen Virus-Diarrhoe in Bezug auf die tierseuchenrechtlichen Anforderungen für die Verbringung von Schweinen
-in die Union, Fassung gemäss ABl. L 203 vom 11.7.2014,
-S. 91.
+in die Union, ABl. L 203 vom 11.7.2014, S. 91;
+zuletzt geändert durch Durchführungsverordnung (EU)
+Nr. 1306/2014, ABl. L 351 vom 9.12.2014, S. 1.
 
 3. lebende Muscheln
 
@@ -1201,22 +1202,21 @@ aus der Türkei, ABl. L 205 vom 1.8.2013, S. 1;
 zuletzt geändert durch Durchführungsverordnung
 (EU) Nr. 840/2014, ABl. L 231 vom 2.8.2014, S. 3.
 
+17
+
+916.443.106
+
+Landwirtschaftliche Produktion
+
+Kategorie
+
+EU-Erlass
+
 4. Fischerei- und
 Aquakulturerzeugnisse
 
 Entscheidung 2004/225/EG der Kommission vom
 2. März 2004 über Schutzmassnahmen im Zusammenhang mit
-
-17
-
-916.443.106
-
-Kategorie
-
-Landwirtschaftliche Produktion
-
-EU-Erlass
-
 bestimmten lebenden Tieren und tierischen Erzeugnissen mit
 Ursprung in oder Herkunft aus Albanien, Fassung gemäss
 ABl. L 68 vom 6.3.2004, S. 34.
@@ -1252,6 +1252,7 @@ Einfuhr von zum menschlichen Verzehr bestimmten Muscheln
 aus der Türkei, ABl. L 205 vom 1.8.2013, S. 1;
 zuletzt geändert durch Durchführungsverordnung
 (EU) Nr. 840/2014, ABl. L 231 vom 2.8.2014, S. 3.
+
 5. lebende Fische und
 Aquakulturerzeugnisse
 
@@ -1387,7 +1388,7 @@ zum menschlichen Verzehr bestimmten Fettderivaten zur Verwendung als Futtermitte
 nach Anhang XV der Verordnung (EU) Nr. 142/2011.
 7. Mustererklärung 16 zur Erklärung des Einführers oder der
 Einführerin von Knochen und Knochenprodukten (ausgenommen Knochenmehl), Hörnern und Hornprodukten (ausgenommen Hornmehl) sowie Hufen und Hufprodukten (ausgenommen
-Hufmehl), die nicht zur Verwendung als Futtermittel-Ausgangs22
+Hufmehl), die nicht zur Verwendung als Futtermittel-Ausgangserzeugnisse, organische Düngemittel oder Bodenverbesserungs22
 
 23
 
@@ -1430,7 +1431,7 @@ Fundstelle
 
 gültig ab
 
-erzeugnisse, organische Düngemittel oder Bodenverbesserungsmittel bestimmt sind, nach Anhang XV der Verordnung (EU)
+mittel bestimmt sind, nach Anhang XV der Verordnung (EU)
 Nr. 142/2011.
 8. Bescheinigung 18 für die Einfuhr oder Durchfuhr von Hörnern
 und Hornprodukten (ausser Hornmehl) sowie Hufen und Hufprodukten (ausser Hufmehl), die zur Herstellung von organischen Düngemitteln oder Bodenverbesserungsmitteln bestimmt
@@ -1535,6 +1536,10 @@ Lactose und Lactosesirup
 
 ex 1902
 
+13.
+
+ex 1905 90
+
 24
 
 Eingefügt durch Ziff. II der V des EDI vom 8. April 2009 (AS 2009 1619). Bereinigt
@@ -1560,6 +1565,10 @@ Nur Fleisch-, Milch oder
 Nudeln, Lasagne, Gnocchi, Ravioli,
 Molkereiprodukte enthalCannelloni oder Couscous
 tende Zubereitungen
+Brot, Kuchen, Biscuits und andere
+Nur Fleisch-, Milch oder
+Backwaren
+Molkereiprodukte enthaltende Zubereitungen
 
 23
 
@@ -1572,13 +1581,6 @@ Zolltarifnummer
 Bezeichnung
 
 Geltungsbereich
-
-13.
-
-ex 1905 90
-
-Brot, Kuchen, Biscuits und andere
-Backwaren
 
 14.
 
@@ -1599,8 +1601,6 @@ zum Herstellen von Gewürzsaucen
 
 ex 2104
 
-Nur Fleisch-, Milch oder
-Molkereiprodukte enthaltende Zubereitungen
 Nur Fleisch-, Milch oder
 Molkereiprodukte enthaltende Zubereitungen
 Nur Fleisch-, Milch oder
@@ -1683,22 +1683,19 @@ l.
 Fisch und Fischerzeugnisse aus den Färöern und Island; und
 
 m. zusammengesetzte Erzeugnisse, die zu weniger als der Hälfte aus verarbeiteten Erzeugnissen tierischen Ursprungs bestehen, wenn sie:
-
+1. bei Raumtemperatur haltbar sind oder bei der Herstellung vollständig
+gar gekocht oder einer Hitzebehandlung unterzogen wurden, sodass
+keinerlei Roherzeugnis mehr enthalten ist,
+2. eindeutig als für den menschlichen Verzehr bestimmt gekennzeichnet
+sind, und
 24
 
 916.443.106
 
 EDAV-Kontrollverordnung
 
-1.
-2.
 3.
 
-bei Raumtemperatur haltbar sind oder bei der Herstellung vollständig
-gar gekocht oder einer Hitzebehandlung unterzogen wurden, sodass
-keinerlei Roherzeugnis mehr enthalten ist,
-eindeutig als für den menschlichen Verzehr bestimmt gekennzeichnet
-sind, und
 in sauberen Behältnissen sicher verpackt oder versiegelt sind.
 
 III. Beschränkt eingeführt werden dürfen:
