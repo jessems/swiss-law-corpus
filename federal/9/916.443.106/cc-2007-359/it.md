@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150101-it-pdf-a.pdf"
+version: "2015-01-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150112/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150112-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 1° gennaio 2015)
+del 16 maggio 2007 (Stato 12 gennaio 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -257,11 +257,10 @@ nov. 2012 (RU 2012 6439), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013 (RU 2
 (RU 2014 509), del 13 mar. 2014 (RU 2014 705), del 2 apr. 2014 (RU 2014 873), del 15
 mag. 2014 (RU 2014 1209), del 26 mag. 2014 (RU 2014 1265), del 12 giu. 2014 (RU
 2014 1711), del 15 lug. 2014 (RU 2014 2377), del 16 lug. 2014 (RU 2014 2379), del 30
-lug. 2014 (RU 2014 2469), del 6 ago. 2014 (RU 2014 2497), del 15 set. 2014 (RU 2014
-3017), del 24 set. 2014 (RU 2014 3139), del 7 ott. 2014 (RU 2014 3191), del 10 nov.
-2014 (RU 2014 4051), del 2 dic. 2014 (RU 2014 4413), del 10 dic. 2014 (RU 2014 4679),
-del 17 dic. 2014 (RU 2014 4683) e del 4 dic. 2014, in vigore dal 1° gen. 2015 (RU 2014
-4517).
+lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU 2014
+3139), del 7 ott. 2014 (RU 2014 3191), del 10 nov. 2014 (RU 2014 4051), del 2 dic. 2014
+(RU 2014 4413), del 10 dic. 2014 (RU 2014 4679), del 17 dic. 2014 (RU 2014 4683), del
+4 dic. 2014 (RU 2014 4517) e del 17 dic. 2014, in vigore dal 12 gen. 2015 (RU 2015 43).
 
 916.443.106
 
@@ -1215,12 +1214,14 @@ GU L 203 dellʼ11.7.2014, pag. 91.
 
 916.443.106
 
-Produzione agricola
-
 Categoria
+
+Produzione agricola
 
 Testo normativo dell’UE
 
+modificata da ultimo dal regolamento di esecuzione (UE)
+n. 1306/2014, GU L 351 del 9.12.2014, pag. 1.
 3. molluschi bivalvi vivi
 
 Decisione 2008/866/CE della Commissione, del
@@ -1272,8 +1273,6 @@ modificata in ultimo dalla decisione di esecuzione
 Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione sulle
 importazioni di molluschi bivalvi originari della Turchia
 destinati al consumo umano, GU L 205 dell’1.8.2013, pag. 1;
-modificato in ultimo dal regolamento di esecuzione (UE)
-n. 840/2014, GU L 231 del 2.8.2014, pag. 3.
 
 18
 
@@ -1285,6 +1284,8 @@ Categoria
 
 Testo normativo dell’UE
 
+modificato in ultimo dal regolamento di esecuzione (UE)
+n. 840/2014, GU L 231 del 2.8.2014, pag. 3.
 5. pesci vivi e prodotti
 dell’acquacoltura
 
@@ -1358,6 +1359,16 @@ confronti di volpi volanti, cani e gatti provenienti dalla
 Malaysia (territorio continentale) e dall’Australia, versione
 della GU L 55 del 25.2.2006, pag. 44.
 
+19
+
+916.443.106
+
+Produzione agricola
+
+Categoria
+
+Testo normativo dell’UE
+
 12. artiodattili e equidi;
 alimenti per animali
 
@@ -1367,24 +1378,23 @@ l’introduzione nell’Unione del virus dell’afta epizootica
 dall’Algeria, dalla Libia, dal Marocco e dalla Tunisia, versione
 della GU L 287 del 1.10.2014, pag. 27.
 
-19
+20
+
+O sui controlli OITE
 
 916.443.106
-
-Produzione agricola
-
 Allegato 221
 
 21
 
-20
-
 Abrogato dal n. II dell’O del DFI del 31 ott. 2008, con effetto dal 1° gen. 2009
 (RU 2008 5273).
 
+21
+
 916.443.106
 
-O sui controlli OITE
+Produzione agricola
 
 Allegato 322
 (art. 5a)
@@ -1425,6 +1435,8 @@ del regolamento (UE) n. 142/2011
 
 23
 
+22
+
 valido dal
 
 valido fino al
@@ -1450,15 +1462,15 @@ riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla f
 54 del 26.2.2011, pag. 1; modificato in ultimo dal regolamento (UE) n. 294/2013,
 GU L 98 del 6.4.2013, pag. 1.
 
-21
-
 916.443.106
+
+O sui controlli OITE
 
 Fonte
 
-Produzione agricola
-
 valido dal
+
+valido fino al
 
 7. Modello di dichiarazione 16 per la dichiarazione dell’impor4.3.2011
 tatore per la spedizione di ossa e prodotti a base di ossa (esclusa
@@ -1472,13 +1484,11 @@ a base di corna, esclusa la farina di corna, e zoccoli e prodotti
 a base di zoccoli, esclusa la farina di zoccoli, destinati alla
 produzione di fertilizzanti organici o ammendanti secondo l’allegato XV del regolamento (UE) n. 142/2011.
 
-22
-
-valido fino al
+23
 
 916.443.106
 
-O sui controlli OITE
+Produzione agricola
 
 Allegato 424
 (art. 5b)
@@ -1579,6 +1589,8 @@ ex 1902
 Introdotto dal n. II dell’O del DFI dell’8 apr. 2009 (RU 2009 1619). Aggiornato dal n. I
 dell’O dell’USAV del 26 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2129).
 
+24
+
 Estratti di malto e preparazioni
 alimentari di farine, semole, semolini,
 amidi, fecole o estratti di malto
@@ -1601,11 +1613,9 @@ Soltanto preparazioni
 contenenti carne, latte o
 derivati del latte
 
-23
-
 916.443.106
 
-Produzione agricola
+O sui controlli OITE
 
 Voce di tariffa
 
@@ -1678,8 +1688,6 @@ II. Possono essere importati senza restrizioni prodotti animali provenienti da A
 contengono carne:
 a.
 
-24
-
 biscotti e pasticcini simili;
 
 b.
@@ -1730,9 +1738,11 @@ l.
 pesce e prodotti a base di pesce provenienti dalle Isole Faeröer e
 dall’Islanda;
 
+25
+
 916.443.106
 
-O sui controlli OITE
+Produzione agricola
 
 m. prodotti composti che non contengono carne e sono composti per meno della
 metà da prodotti trasformati di origine animale, se:
@@ -1782,6 +1792,8 @@ Islanda
 all’alimentazione degli animali
 da compagnia.
 
+26
+
 Condizioni
 
 al massimo 10 kg per persona
@@ -1798,10 +1810,14 @@ al massimo 10 kg per persona
 al massimo 2 kg per persona
 al massimo 10 kg per persona
 
-25
+O sui controlli OITE
 
 916.443.106
 
-26
+27
+
+916.443.106
+
+28
 
 Produzione agricola
