@@ -4,8 +4,8 @@ sr: "946.231.176.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/121"
 title: "Ordonnance du 26 février 2014 instituant des mesures à l'encontre de certaines personnes originaires de l'Ukraine"
 lang: "fr"
-version: "2014-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20140310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20140310-fr-pdf-a.pdf"
+version: "2015-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20150113/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20150113-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de certaines personnes
 originaires de l’Ukraine
-du 26 février 2014 (Etat le 10 mars 2014)
+du 26 février 2014 (Etat le 13 janvier 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -108,16 +108,25 @@ Section 3
 Dispositions pénales
 
 Art. 5
-1 Quiconque, intentionnellement ou par négligence, dispose d’avoirs ou de ressour-
+1 Quiconque,
 
-ces économiques au sens de l’art. 1, al. 1, ou les transfère à l’étranger est puni d’une
-amende de dix fois au plus la valeur de ces avoirs ou de ces ressources économiques.
+intentionnellement ou par négligence, dispose d’avoirs ou de ressources économiques au sens de l’art. 1, al. 1, ou les transfère à l’étranger est puni
+d’une amende de dix fois au plus la valeur de ces avoirs ou de ces ressources économiques.
+
 2 Quiconque, intentionnellement ou par négligence, viole l’obligation de déclarer est
 
 puni d’une amende de 20 000 francs au plus.
 3 La loi fédérale du 22 mars 1974 sur le droit pénal administratif2 est applicable. Le
 
 DFF est chargé de la poursuite et du jugement en cas d’infraction.
+
+2
+
+2
+
+RS 313.0
+
+Mesures à l’encontre de certaines personnes originaires de l’Ukraine. O
 
 Section 4
 
@@ -127,18 +136,10 @@ Art. 6
 
 Modification de l’annexe
 
-Le DFAE peut adapter l’annexe de la présente ordonnance.
-2
-
-2
-
-RS 313.0
-
-Mesures à l’encontre de certaines personnes originaires de l’Ukraine. O
-
-Art. 7
-
 946.231.176.7
+
+Le DFAE peut adapter l’annexe de la présente ordonnance.
+Art. 7
 
 Entrée en vigueur
 
@@ -168,12 +169,11 @@ Mykhaylo (Mikhail) Markovych DOBKIN, né le 26 janvier 1970,
 gouverneur de la province de Kharkiv (Kharkov), fondateur du Front ukrainien
 Yuriy IVANYUSHCHENKO, né le 21 février 1959,
 parlementaire, proche de Viktor Yanukovych
-Hennadiy Adolfovych KERNES, né le 27 juin 1959, maire de Kharkiv (Charkov)
 Oleksander Viktorovych KLYMENKO, né le 16 novembre 1980,
 ancien Ministre des recettes et des impôts
 Andriy (Andrey) Petrovych KLYUYEV (KLUEV/KLYUEV),
 né le 12 août 1964, ancien Chef de l’Administration présidentielle
-Serhiy Petrovych KLYUYEV (KLUEV/KLYUEV), né le 12 août 1969,
+Serhiy Petrovych KLYUYEV (KLUEV/KLYUEV), né le 19 août 1969,
 homme d’affaires, frère d’Andriy Klyuyev
 Borys Viktorovych KOLESNIKOV, né le 25 octobre 1962, ancien Ministre des
 infrastructures durant le championnat d’Europe de football EURO 2012
@@ -181,26 +181,26 @@ Yuriy Volodymyrovych KOLOBOV, né le 8 avril 1973,
 ancien Ministre des finances
 Volodymyr Vasylovych KOZAK, né le 9 août 1959,
 ancien Ministre des infrastructures
+Olena Leonidivna LUKASH, née le 12 novembre 1976,
+ancienne Ministre de la justice
 
 3
 
 4
 
-Mise à jour selon le ch. I de l’O du DFAE du 7 mars 2014, en vigueur depuis le
-10 mars 2014 (RO 2014 635).
+Mise à jour selon le ch. I de l’O du DFAE du 7 mars 2014 (RO 2014 635) et les ch. I et II
+de l’O du DFAE du 29 déc. 2014, en vigueur depuis le 13 janv. 2015 (RO 2015 51).
 
 Mesures à l’encontre de certaines personnes originaires de l’Ukraine. O
 
 946.231.176.7
 
-Olena Leonidivna LUKASH, née le 12 novembre 1976,
-ancienne Ministre de la justice
 Mykola Volodymyrovych PRYSYAZHNYUK, né le 3 janvier 1960,
 ancien Ministre de la politique agraire et de l’industrie alimentaire
 Viktor Pavlovych PSHONKA, né le 6 février 1954, ancien Procureur général
 Eduard Anatoliyovych STAVYTSKY, né le 4 octobre 1972,
 ancien Ministre de l’énergie et de l’industrie du charbon
-Oleksandr (Aleksandr) Viktorovych YANUKOVYCH, né le 1er juillet 1973,
+Oleksandr (Aleksandr) Viktorovych YANUKOVYCH, né le 10 juillet 1973,
 fils de l’ancien Président, homme d’affaires
 Viktor Fedorovych YANUKOVYCH, né le 9 juillet 1950, ancien Président
 Oleksandr (Aleksandr) Serhiyovych YEFREMOV, né le 22 août 1954,

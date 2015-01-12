@@ -4,8 +4,8 @@ sr: "946.231.176.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/121"
 title: "Ordinanza del 26 febbraio 2014 che istituisce provvedimenti nei confronti di talune persone originarie dell'Ucraina"
 lang: "it"
-version: "2014-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20140310/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20140310-it-pdf-a.pdf"
+version: "2015-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20150113/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20150113-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di talune persone originarie dell’Ucraina
 
 946.231.176.7
 
-del 26 febbraio 2014 (Stato 10 marzo 2014)
+del 26 febbraio 2014 (Stato 13 gennaio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -151,14 +151,12 @@ Mykhaylo (Mikhail) Markovych DOBKIN, nato il 26 gennaio 1970,
 Governatore della provincia di Kharkiv (Charkow), fondatore del Fronte ucraino
 Yuriy IVANYUSHCHENKO, nato il 21 febbraio 1959,
 Membro del Parlamento, intimo di Viktor Yanukovych
-Hennadiy Adolfovych KERNES, nato il 27 giugno 1959,
-Sindaco di Kharkiv (Charkow)
 Oleksander Viktorovych KLYMENKO, nato il 16 novembre 1980,
 ex Ministro delle entrate e delle imposte
 Andriy Petrovych KLYUYEV (Andrey KLUEV/KLYUEV),
 nato il 12 agosto 1964, ex Capo dell’Amministrazione presidenziale
-Serhiy Petrovych KLYUYEV (KLUEV/KLYUEV), nato il 12 agosto 1969,
-uomo d’affari, fratello di Andriy Klyuyev
+Serhiy Petrovych KLYUYEV (KLUEV/KLYUEV), nato il 19 agosto 1969, uomo
+d’affari, fratello di Andriy Klyuyev
 Borys Viktorovych KOLESNIKOV, nato il 25 ottobre 1962, ex Ministro
 delle infrastrutture durante il campionato d’Europa di calcio EURO 2012
 Yuriy Volodymyrovych KOLOBOV, nato l’8 aprile 1973,
@@ -166,25 +164,24 @@ ex Ministro delle finanze
 Volodymyr Vasylovych KOZAK, nato il 9 agosto 1959,
 ex Ministro delle infrastrutture
 Olena Leonidivna LUKASH, nata il 12 novembre 1976, ex Ministro di giustizia
-
+Mykola Volodymyrovych PRYSYAZHNYUK, nato il 3 gennaio 1960,
+ex Ministro della politica agraria e dell’industria alimentare
 3
 
 4
 
-Aggiornato dal n. I dell’O del DFAE del 7 mar. 2014, in vigore dal 10 mar. 2014
-(RU 2014 635).
+Aggiornato dal n. I dell’O del DFAE del 7 mar. 2014 (RU 2014 635) e dai n. I e II dell’O
+del DFAE del 29 dic. 2014, in vigore dal 13 gen. 2015 (RU 2015 51).
 
 Provvedimenti nei confronti di talune persone originarie dell’Ucraina. O
 
 946.231.176.7
 
-Mykola Volodymyrovych PRYSYAZHNYUK, nato il 3 gennaio 1960,
-ex Ministro della politica agraria e dell’industria alimentare
 Viktor Pavlovych PSHONKA, nato il 6 febbraio 1954, ex Procuratore generale
 Eduard Anatoliyovych STAVYTSKY, nato il 4 ottobre 1972,
 ex Ministro dell’energia e dell’industria del carbone
-Oleksandr (Aleksandr) Viktorovych YANUKOVYCH, nato il 1 luglio 1973,
-figlio dell’ex Presidente, uomo d’affari
+Oleksandr (Aleksandr) Viktorovych YANUKOVYCH,
+nato il 10 luglio 1973, figlio dell’ex presidente, uomo d’affari
 Viktor Fedorovych YANUKOVYCH, nato il 9 luglio 1950, ex Presidente
 Oleksandr (Aleksandr) Serhiyovych YEFREMOV, nato il 22 agosto 1954,
 Capo del gruppo politico del partito delle Regioni
