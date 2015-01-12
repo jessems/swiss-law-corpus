@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879"
 title: "Ordonnance du 6 octobre 1997 sur les ressources d'adressage dans le domaine des télécommunications (ORAT)"
 short: "ORAT"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20150101-fr-pdf-a.pdf"
+version: "2015-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20150113/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20150113-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
