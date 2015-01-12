@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879"
 title: "Verordnung vom 6. Oktober 1997 über die Adressierungselemente im Fernmeldebereich (AEFV)"
 short: "AEFV"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20150101-de-pdf-a.pdf"
+version: "2015-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20150113/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20150113-de-pdf-a.pdf"
 format: "pdf"
 ---
 
