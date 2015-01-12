@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "916.51"
 title: "Ordonnance portant exécution de la législation fédérale sur les épizooties et l'élimination des sous-produits animaux"
 lang: "fr"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/46382/fr"
+version: "2015-01-13"
+source: "https://www.lexfind.ch/tolv/46386/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8687"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ du 9 décembre 1997
 
 Le Gouvernement de la République et Canton du Jura,
 vu la loi fédérale du 1er juillet 1966 sur les épizooties (LFE)1),
-vu l'ordonnance fédérale du 27 juin 1995 sur les épizooties (OFE)2),
+vu l'ordonnance fédérale du 27 juin 1995 sur les épizooties (OFE) 2),
 vu l'ordonnance fédérale du 23 juin 2004 concernant l'élimination des
 sous-produits animaux (OESPA)3),19)
 vu l'ordonnance fédérale du 20 avril 1988 concernant l'importation, le
@@ -43,9 +43,8 @@ OFE).
 Le Gouvernement peut décider d'appliquer les dispositions de la
 présente ordonnance, en tout ou partie, à d'autres maladies
 transmissibles particulièrement dangereuses.
-4
+4 Sont réputés sous-produits animaux20), les cadavres d'animaux et autres
 
-Sont réputés sous-produits animaux20), les cadavres d'animaux et autres
 déchets désignés à l'article 3 de l'ordonnance fédérale concernant
 l'élimination des sous-produits animaux3).
 Haute
@@ -73,10 +72,6 @@ d'analyses
 
 2
 
-Les laboratoires d'analyses désignés par le Service vétérinaire sont
-seuls compétents en matière d'analyses bactériologiques, virologiques et
-parasitologiques relevant de la police des épizooties.
-
 Relations avec
 d'autres services
 
@@ -91,9 +86,13 @@ Caisse des
 
 Art. 6 Pour remplir ses obligations financières découlant de la législation
 sur les épizooties, le Canton instaure une Caisse des épizooties.
+
+Les laboratoires d'analyses désignés par le Service vétérinaire sont
+seuls compétents en matière d'analyses bactériologiques, virologiques et
+parasitologiques relevant de la police des épizooties.
+
 CHAPITRE II : Organes de la police des épizooties
 SECTION 1 : Attributions des organes de la police des épizooties
-
 Département de
 l'Economie
 
@@ -155,36 +154,30 @@ officiels
 Art. 10 1 Le Département de l'Economie nomme un vétérinaire officiel et
 un suppléant par district, sur proposition du vétérinaire cantonal, après
 consultation de la Société des vétérinaires jurassiens.
-2
+2 Le vétérinaire officiel exécute les tâches que lui impose la législation
 
-Le vétérinaire officiel exécute les tâches que lui impose la législation
 fédérale en matière d'épizooties.
-3
+3 Le vétérinaire cantonal peut le charger d'autres tâches.
 
 Vétérinaires de
 contrôle
 
-Le vétérinaire cantonal peut le charger d'autres tâches.
-
 Art. 11 1 Sur proposition du vétérinaire cantonal, le Département de
 l'Economie désigne un vétérinaire de contrôle pour chaque exploitation
 détenant des animaux à onglons ou plus de cinquante poules.
-2
+2 Le vétérinaire de contrôle exerce les tâches prescrites par la législation
 
-Le vétérinaire de contrôle exerce les tâches prescrites par la législation
 fédérale.
 
 3
 
 916.51
 
-3
+3 Il exécute en outre les tâches que lui confient le vétérinaire cantonal et
 
-Il exécute en outre les tâches que lui confient le vétérinaire cantonal et
 le vétérinaire officiel.
-4
+4 Le vétérinaire cantonal nomme les vétérinaires chargés du contrôle des
 
-Le vétérinaire cantonal nomme les vétérinaires chargés du contrôle des
 animaux destinés à l'exportation.
 Vétérinaires non
 officiels
@@ -192,9 +185,8 @@ officiels
 Art. 12 1 Les vétérinaires non officiels accomplissent les obligations qui
 leur incombent en vertu de la législation fédérale, notamment celle
 d'annoncer les cas d'épizooties qu'ils constatent.
-2
+2 Dans les limites de leurs possibilités, ils sont tenus d'accepter les tâches
 
-Dans les limites de leurs possibilités, ils sont tenus d'accepter les tâches
 qui leur sont confiées par le vétérinaire cantonal dans le cadre de
 l'application des mesures de police des épizooties.
 Inspecteurs du
@@ -204,24 +196,22 @@ formation
 
 Art. 13 1 Le territoire de la République et Canton du Jura est divisé en
 cercles d'inspection du bétail par le vétérinaire cantonal.
-2
+2 Le
 
-Le vétérinaire cantonal nomme pour chaque cercle un inspecteur du
+vétérinaire cantonal nomme pour chaque cercle un inspecteur du
 bétail et un suppléant, sur proposition des autorités de police locale. Il
 peut également attribuer la fonction d'inspecteur du bétail au préposé à
 l'agriculture au sens de la loi sur le développement rural21).22)
-3
+3 Le suppléant peut aussi être nommé en la personne de l'inspecteur du
 
-Le suppléant peut aussi être nommé en la personne de l'inspecteur du
 cercle voisin.
 4
 
 Au cas où le poste d'un inspecteur du bétail devient vacant, le
 vétérinaire cantonal peut décider la fusion de son cercle d'inspection avec
 un cercle voisin et son attribution à l'inspecteur de ce dernier.
-5
+5 Les inspecteurs du bétail et les suppléants sont tenus, avant d'entrer en
 
-Les inspecteurs du bétail et les suppléants sont tenus, avant d'entrer en
 fonction, de suivre un cours d'introduction et, par la suite, les cours
 complémentaires de formation.
 b) Attributions
@@ -241,8 +231,7 @@ officielles;
 d) de procéder chaque année lors du recensement fédéral :
 1. au recensement de tous les animaux mentionnés à l'article 71,
 alinéa 1, de la présente ordonnance;
-2. à l'encaissement des cotisations au profit de la caisse des
-épizooties (art. 73);
+2. …28)
 e) de communiquer à la caisse locale d'assurance du bétail tous les
 renseignements utiles et remplir toutes les formules nécessaires à la
 bonne marche de la caisse.
@@ -297,20 +286,22 @@ régions déterminées.
 
 916.51
 
-3
-
 3. Instructions
 aux inspecteurs
 régionaux
 
-Il donne les instructions aux inspecteurs régionaux, ordonne et surveille
-les traitements préventifs et curatifs ainsi que la désinfection ou la
-destruction des colonies malades.
+3 Il donne les instructions aux inspecteurs régionaux, ordonne et surveille
 
 4. Décomptes
 
-4
+4 Il contrôle les rapports et les décomptes des indemnités à verser pour
 
+les traitements préventifs et curatifs ainsi que la désinfection ou la
+destruction des colonies malades.
+
+les dommages aux ruchers ainsi que les honoraires des inspecteurs
+régionaux et de leurs suppléants. Il transmet les rapports et décomptes
+au Service vétérinaire, au plus tard le 30 octobre de chaque année.
 Inspecteurs
 régionaux des
 ruchers
@@ -320,10 +311,6 @@ formation
 Art. 21
 ruchers.
 
-Il contrôle les rapports et les décomptes des indemnités à verser pour
-les dommages aux ruchers ainsi que les honoraires des inspecteurs
-régionaux et de leurs suppléants. Il transmet les rapports et décomptes
-au Service vétérinaire, au plus tard le 30 octobre de chaque année.
 1
 
 Chaque district forme un cercle régional d'inspection des
@@ -367,8 +354,7 @@ h) ...5);
 6
 
 916.51
-i)23) recenser les colonies d'abeilles pour la Caisse des épizooties (art.
-73, al. 2).
+i) …28)
 Art. 235)
 Trafic d'abeilles
 a) Identification
@@ -389,9 +375,8 @@ Art. 25 1…5)
 Le transfert d'abeilles aussi bien à l'intérieur d'un cercle d'inspection
 qu'à l'intérieur du Canton doit être annoncé à l'inspecteur régional des
 ruchers au moins dix jours à l'avance.
-3
+3 Le transfert de ruchers et de matériel apicole est soumis à l'autorisation
 
-Le transfert de ruchers et de matériel apicole est soumis à l'autorisation
 de l'inspecteur cantonal des ruchers.
 c) Contrôle
 sanitaire
@@ -408,18 +393,16 @@ Art. 27 1 Les propriétaires de ruches désirant pratiquer l'apiculture
 pastorale ou florale doivent en demander l'autorisation jusqu'au 1er mai
 de chaque année à l'inspecteur cantonal, en indiquant le lieu de
 stationnement.
-2
+2 L'autorisation
 
-L'autorisation n'est accordée qu'après un contrôle opéré aux frais du
+n'est accordée qu'après un contrôle opéré aux frais du
 requérant, selon le tarif des honoraires prévu à l'article 36 de la présente
 ordonnance. Cette autorisation attestera que les colonies sont saines et
 que le lieu de stationnement n'est pas sous séquestre.
-3
+3 …5)
 
 e) Mesures à
 observer
-
-…5)
 
 Art. 28 1 Les transferts de ruchers d'un cercle d'inspection dans un autre
 ne sont autorisés que dès la nuit tombée.
@@ -460,9 +443,8 @@ ou contaminé
 Art. 31 1 Lorsqu'un rucher est totalement ou partiellement inoccupé, les
 ruches non occupées et les récipients servant au miel et aux rayons
 seront fermés de manière à ce que les abeilles ne puissent y pénétrer.
-2
+2 Aucune colonie ne peut être replacée dans un rucher inoccupé depuis
 
-Aucune colonie ne peut être replacée dans un rucher inoccupé depuis
 plus de six mois ou dans un rucher contaminé, avant qu'il ait été
 désinfecté et contrôlé par l'inspecteur régional.
 Nourriture pour
@@ -482,17 +464,14 @@ Piscicultures
 
 Art. 33 1 L'inspecteur cantonal responsable de la pêche exerce la
 surveillance de la police des épizooties sur les piscicultures du Canton.
-2
+2 Il est à disposition du vétérinaire cantonal pour toutes les mesures à
 
-Il est à disposition du vétérinaire cantonal pour toutes les mesures à
 prendre en matière de police des épizooties.
 
 8
 
 916.51
-3
-
-Il contrôle les effectifs des exploitations piscicoles (art. 276, al. 3, OFE).
+3 Il contrôle les effectifs des exploitations piscicoles (art. 276, al. 3, OFE).
 
 SECTION 4 : Autres prescriptions concernant les organes de la
 police des épizooties
@@ -509,33 +488,27 @@ requérir l'aide des agents de la force publique.
 Assistance de la
 police
 
-2
+2 Les agents de la police et de la gendarmerie assistent tous les organes
 
 Durée des
 fonctions
 
-1
+1 La durée des fonctions des vétérinaires officiels, des
 Art. 35
-La durée des fonctions des vétérinaires officiels, des
 vétérinaires de contrôle, des inspecteurs du bétail, de l'inspecteur
 cantonal et des inspecteurs régionaux des ruchers et de leurs suppléants,
 ainsi que des estimateurs du bétail correspond à la législature.25)
 
-Les agents de la police et de la gendarmerie assistent tous les organes
 de la police des épizooties.
 
-2
-
-…26)
-
+2 …26)
 3
 
 Les personnes mentionnées à l'alinéa premier ne peuvent être
 reconduites dans leurs fonctions au-delà de la période de fonction au
 cours de laquelle elles atteignent l'âge de 65 ans.
-4
+4 Les personnes désignées à l'alinéa premier doivent être assermentées
 
-Les personnes désignées à l'alinéa premier doivent être assermentées
 par le chef du Département de l'Economie avant d'entrer en fonction.
 Honoraires et
 indemnités
@@ -544,9 +517,8 @@ Art. 36 1 Les vétérinaires officiels, les vétérinaires de contrôle et les
 vétérinaires non officiels chargés de tâches en matière de police des
 épizooties par le vétérinaire cantonal, sont indemnisés conformément à
 l'ordonnance du 24 juin 1997 sur les honoraires des médecinsvétérinaires agissant à la requête des autorités7).
-2
+2 Les inspecteurs du bétail reçoivent une indemnisation annuelle pour leur
 
-Les inspecteurs du bétail reçoivent une indemnisation annuelle pour leur
 travail de recensement et de perception; les montants en sont fixés par le
 Département de l'Economie après consultation du comité de gestion de la
 Caisse des épizooties; l'indemnisation de leur suppléant est à leur
@@ -555,9 +527,8 @@ charge.6)
 9
 
 916.51
-3
+3 Les équarrisseurs sont indemnisés selon le règlement de la collectivité
 
-Les équarrisseurs sont indemnisés selon le règlement de la collectivité
 publique dont ils relèvent.
 4
 
@@ -566,9 +537,8 @@ inspecteurs régionaux des ruchers, à leurs suppléants et à leurs aides,
 ainsi qu'aux autres personnes exerçant leur activité à titre accessoire sont
 fixées par le Département de l'Economie après consultation du comité de
 gestion de la Caisse des épizooties.
-5
+5 En règle générale, les indemnités sont basées sur les traitements des
 
-En règle générale, les indemnités sont basées sur les traitements des
 fonctionnaires employés à plein temps par l'Etat et dont les fonctions sont
 comparables, et calculées proportionnellement au degré d'occupation.
 6
@@ -623,9 +593,9 @@ l'ordonnance fédérale sur les épizooties.
 
 Les veaux de moins de vingt jours doivent être identifiés avant leur
 déplacement du lieu de naissance.
-3
+3 Le détenteur est responsable de l'identification en temps
 
-Le détenteur est responsable de l'identification en temps utile de ses
+utile de ses
 animaux, conformément aux dispositions fédérales (art. 10 OFE).
 Trafic des
 animaux à
@@ -639,7 +609,7 @@ Marchés,
 concours,
 expositions
 
-2
+2 Pour les marchés, concours et expositions, les articles 27, 28 et 30 de
 
 Abeilles
 
@@ -658,7 +628,6 @@ poissons vivants, des écrevisses d'eau douce, des oeufs ou semences de
 poissons doivent tenir un contrôle de l'effectif conformément à l'article 10
 de l'ordonnance fédérale sur les épizooties.
 
-Pour les marchés, concours et expositions, les articles 27, 28 et 30 de
 l'ordonnance fédérale sur les épizooties sont applicables.
 
 2
@@ -710,17 +679,13 @@ d) des articles 52 à 56 de l'ordonnance fédérale du 27 mai 1981 sur la
 protection des animaux12)
 doit faire l'objet d'une mention dans le permis de circulation attestant que
 ces véhicules sont reconnus propres à de tels transports.
-2
-
-La mention est faite par l'Office des véhicules.16)
-
+2 La mention est faite par l'Office des véhicules. 16)
 3
 
 L'Office des véhicules contrôle périodiquement l'étanchéité des
 véhicules destinés à transporter des animaux.
-4
+4 La mention, dans le permis de circulation, n'est pas nécessaire pour le
 
-La mention, dans le permis de circulation, n'est pas nécessaire pour le
 transport occasionnel, par leurs détenteurs, d'animaux élevés ou
 introduits dans leurs exploitations comme bétail de rente ou
 d'engraissement.
@@ -737,16 +702,14 @@ Art. 49 1 Les véhicules utilisés pour le transport d'animaux doivent être
 nettoyés avec soin après chaque usage; ils seront en outre désinfectés
 après chaque transport d'animaux malades ou suspects de l'être, ainsi
 que sur ordre des organes de la police des épizooties.
-2
+2 Les véhicules utilisés pour le transport d'animaux aux abattoirs seront
 
-Les véhicules utilisés pour le transport d'animaux aux abattoirs seront
 nettoyés et désinfectés avant de quitter les abattoirs publics et privés. La
 surveillance du nettoyage et de la désinfection est effectuée par la
 personne qui réceptionne les animaux, aussi bien dans les abattoirs
 publics que privés.
-3
+3 Les abattoirs publics et privés doivent mettre à disposition une place de
 
-Les abattoirs publics et privés doivent mettre à disposition une place de
 lavage.
 Commerce de
 bétail
@@ -780,14 +743,16 @@ Estivage,
 hivernage et
 transhumance
 
+Art. 53 1 Le vétérinaire cantonal édicte les dispositions relatives à
+l'estivage et à l'hivernage, de même qu'au pacage franco-suisse.
+
 2
 
 L'autorité de police locale prend les mesures nécessaires afin que
 l'amenée des animaux et le marché du bétail puissent être surveillés par
 le vétérinaire officiel. Elle veille notamment à ce que des emplacements
 spéciaux soient à disposition pour chaque espèce d'animaux.
-Art. 53 1 Le vétérinaire cantonal édicte les dispositions relatives à
-l'estivage et à l'hivernage, de même qu'au pacage franco-suisse.
+
 2
 
 Le transhumance des troupeaux est réglée par l'article 33 de
@@ -808,9 +773,8 @@ CHAPITRE IV : Elimination des sous-produits animaux20)
 
 Principe
 
-1
+1 L'élimination des sous-produits animaux20) s'effectue
 Art. 55
-L'élimination des sous-produits animaux20) s'effectue
 conformément aux dispositions de l'ordonnance fédérale concernant
 l'élimination des sous-produits animaux3).
 2
@@ -831,9 +795,8 @@ dans les centres collecteurs à moins que l'enfouissement n'en soit
 autorisé (art. 61) ou que leur élimination ne soit assurée par leur
 détenteur conformément à l'article 16 de l'ordonnance fédérale
 concernant l'élimination des sous-produits animaux3).
-3
+3 Les centres collecteurs sont placés sous la surveillance du vétérinaire
 
-Les centres collecteurs sont placés sous la surveillance du vétérinaire
 cantonal.
 4
 
@@ -857,9 +820,7 @@ d) par le détenteur de sous-produits animaux20) dans les autres cas.
 
 916.51
 
-2
-
-Demeurent réservées les taxes mentionnées à l'article 59.
+2 Demeurent réservées les taxes mentionnées à l'article 59.
 
 Frais
 d'exploitation
@@ -877,20 +838,21 @@ animaux de compagnie pour couvrir les frais d'élimination et les frais
 d'exploitation des centres collecteurs.
 
 b) Sous-produits
-20)
-animaux
+animaux20)
 
 2
+
+c) Tarifs
+
+3 Les taxes d'élimination sont fixées par le Département de l'Economie;
 
 Les frais d'élimination et d'exploitation relatifs aux sous-produits
 animaux20) mentionnés à l'article 57, lettre d, sont couverts par le biais
 d'une taxe d'élimination et d'une taxe d'exploitation perçues auprès des
 détenteurs.
 
-c) Tarifs
-
-3
-
+les centres collecteurs fixent leurs taxes d'exploitation et les font
+approuver par le Département de l'Economie.
 Obligations des
 exploitants des
 centres
@@ -900,22 +862,15 @@ Art. 60 1 Les exploitants des centres collecteurs doivent tenir un registre
 des quantités et de la provenance des sous-produits animaux20) pris en
 charge. Les données doivent être transmises chaque année au Service
 vétérinaire.
+2 Seules les personnes autorisées par les centres collecteurs sont en droit
 
-Les taxes d'élimination sont fixées par le Département de l'Economie;
-les centres collecteurs fixent leurs taxes d'exploitation et les font
-approuver par le Département de l'Economie.
-
-2
-
-Seules les personnes autorisées par les centres collecteurs sont en droit
 de déposer des sous-produits animaux20) dans les récipients prévus à cet
 effet et selon les directives du vétérinaire cantonal. Les exploitants
 répondent de l'entreposage conforme des déchets.
 Enfouissement
 
-1
+1 L'enfouissement de cadavres d'animaux est régi par
 Art. 61
-L'enfouissement de cadavres d'animaux est régi par
 l'ordonnance fédérale concernant l'élimination des sous-produits
 animaux3).
 2
@@ -953,22 +908,19 @@ l'ordonnance fédérale sur les épizooties.
 
 Annonce
 
-2
+2 L'annonce de l'apparition d'une épizootie ou de tout symptôme suspect
 
-L'annonce de l'apparition d'une épizootie ou de tout symptôme suspect
 pouvant en faire craindre l'éclosion se fait conformément à l'article 61 de
 l'ordonnance fédérale sur les épizooties.
 SECTION 2 : Mesures de lutte
-
 Généralités
 
 Art. 64 1 L'application des mesures prévues par l'ordonnance fédérale
 sur les épizooties incombe au vétérinaire cantonal qui avise, si
 nécessaire, le maire de la commune contaminée et les maires des
 communes voisines.
-2
+2 Le vétérinaire cantonal ouvre immédiatement une enquête concernant le
 
-Le vétérinaire cantonal ouvre immédiatement une enquête concernant le
 trafic des animaux. Elle a pour but de préciser aussi bien l'origine de
 l'infection que d'établir les possibilités de dissémination de l'épizootie et
 l'éventuelle responsabilité du détenteur.
@@ -977,9 +929,8 @@ l'éventuelle responsabilité du détenteur.
 Afin d'éviter la dissémination d'une épizootie, le vétérinaire cantonal
 édicte, selon les circonstances, les mesures nécessaires en application
 de la législation fédérale.
-4
+4 Le préjudice éventuel causé par les mesures officielles décrétées ne
 
-Le préjudice éventuel causé par les mesures officielles décrétées ne
 peut en aucun cas faire l'objet d'indemnisation ou de dommages-intérêts
 de la part de l'Etat. Demeurent réservés l'article 32, alinéa 1, lettres b à d,
 de la loi fédérale sur les épizooties, ainsi que les dispositions cantonales
@@ -1042,9 +993,7 @@ Art. 68 1 Le Gouvernement nomme un comité de gestion de la Caisse
 des épizooties comprenant le vétérinaire cantonal, deux représentants de
 l'Etat et deux représentants de la Chambre d'agriculture. Il en désigne le
 président.
-2
-
-Le comité de gestion a les attributions suivantes :
+2 Le comité de gestion a les attributions suivantes :
 
 a) fixation des cas dans lesquels des indemnités pour pertes d'animaux
 sont dues au-delà des exigences de la législation fédérale (art. 33 et
@@ -1060,20 +1009,25 @@ e) à la demande du Département de l'Economie et du vétérinaire
 cantonal, donner son préavis sur les questions relevant de la police
 des épizooties;
 f) toute autre attribution confiée par le Département de l'Economie.
-3
+3 …30)
 
-Le secrétariat et la comptabilité de la Caisse des épizooties sont
-assurés par le Service vétérinaire.17)
 Produits
 
 Art. 69 La Caisse des épizooties est alimentée par :
-a) les cotisations des propriétaires d'animaux (art. 71);
-b) …5)
-c) la participation du Canton (art. 75);
-d) les amendes selon les articles 47 et 48 de la loi fédérale sur les
+a)
+les cotisations des propriétaires d'animaux (art. 71);
+b)
+…5)
+31)
+c)
+la participation du Canton (art. 75, al. 2);
+d)
+les amendes selon les articles 47 et 48 de la loi fédérale sur les
 épizooties;
-e) le produit des intérêts de la fortune de la Caisse;
-f) les autres recettes provenant de la police des épizooties.
+e)
+le produit des intérêts de la fortune de la Caisse;
+f)
+les autres recettes provenant de la police des épizooties.
 
 Charges
 
@@ -1095,9 +1049,8 @@ espèces équine, bovine, porcine, ovine et caprine, ainsi que chaque
 propriétaire de lapins, colonies d'abeilles et de volailles domestiques, doit
 verser des cotisations annuelles à la Caisse des épizooties,
 indépendamment de son lieu de domicile.
-2
+2 Les personnes détenant des lapins et des volailles pour leurs besoins
 
-Les personnes détenant des lapins et des volailles pour leurs besoins
 personnels ne peuvent prétendre au versement d'indemnités pour perte
 d'animaux que pour autant qu'elles se soient annoncées à la Caisse des
 épizooties et aient versé les cotisations correspondantes.16)
@@ -1106,10 +1059,9 @@ d'animaux que pour autant qu'elles se soient annoncées à la Caisse des
 
 916.51
 
-3
+3 Les exploitants ou propriétaires d'une pisciculture située dans le canton
 
-Les exploitants ou propriétaires d'une pisciculture située dans le canton
-du Jura sont astreints à l'obligation de cotiser à la Caisse des épizooties.6)
+du Jura sont astreints à l'obligation de cotiser à la Caisse des épizooties. 6)
 Fixation du
 montant
 
@@ -1121,19 +1073,13 @@ espèce animale.
 Perception des
 cotisations
 
-Art. 7322) 1 Les inspecteurs du bétail se chargent, pour la Caisse des
-épizooties, de la perception des cotisations pour les animaux des
-espèces équine, bovine, porcine, ovine et caprine, et pour les lapins et
-volailles.
-2
+Art. 7322)29) 1 Le Service de la consommation et des affaires vétérinaires
+se charge de la perception des cotisations pour les animaux des espèces
+équine, bovine, porcine, ovine et caprine, pour les lapins et la volaille et
+pour les colonies d’abeilles.
+2 L’effectif résultant du recensement est déterminant pour la fixation de la
 
-Les inspecteurs des ruchers se chargent du recensement des colonies
-d'abeilles pour la Caisse des épizooties, la perception des cotisations
-étant effectuée par le Service vétérinaire cantonal.
-3
-
-L'effectif au moment du recensement est déterminant pour la fixation de
-la cotisation à verser par chaque propriétaire d'animaux.
+cotisation à verser par chaque propriétaire d’animaux.
 Indemnisation de
 la commune
 
@@ -1144,13 +1090,11 @@ droit pour son activité en matière d'épizooties.
 Participation de
 l'Etat
 
-Art. 75 1 L'Etat prend à sa charge le salaire et les frais du vétérinaire
-cantonal et de son suppléant, de son secrétariat, ainsi que les frais de
-fonctionnement de la Caisse des épizooties, notamment les frais relatifs à
-la tenue de sa comptabilité.
-2
+Art. 75 1 L'administration de la Caisse des épizooties est assurée par le
+Service de la consommation et des affaires vétérinaires. Les charges
+découlant de l'administration sont imputées à la Caisse.31)
+2 L'Etat rembourse chaque année à la Caisse des épizooties la moitié des
 
-L'Etat rembourse chaque année à la Caisse des épizooties la moitié des
 dépenses mentionnées à l'article 70, lettres a et b, et le quart de celles
 mentionnées à la lettre c de cette disposition.
 Indemnités
@@ -1162,15 +1106,16 @@ compris, conformément aux dispositions de la législation fédérale sur les
 épizooties et de la présente ordonnance. Le pourcentage d'indemnisation
 est fixé chaque année par le Département de l'Economie, après
 consultation du comité de gestion de la Caisse des épizooties.
-
-19
-
-916.51
 2
 
 Une attestation de laboratoire doit être produite pour toutes les
 épizooties dont le diagnostic peut être confirmé par des examens de
 laboratoire.
+
+19
+
+916.51
+
 3
 
 Les propriétaires domiciliés dans le Canton sont indemnisés pour la
@@ -1219,14 +1164,14 @@ celui-ci est empêché, du vétérinaire officiel, une estimation immédiate.
 En principe, l'estimation est faite en présence du propriétaire, par le
 vétérinaire cantonal ou le vétérinaire officiel, qui doivent être assistés d'un
 estimateur cantonal, ou par deux estimateurs cantonaux. Un procèsverbal est dressé en double exemplaire suivant la formule officielle.
-3
+3 Le vétérinaire cantonal prend, dans tous les cas, une décision formelle
 
-Le vétérinaire cantonal prend, dans tous les cas, une décision formelle
 sujette à opposition.
 Réalisation
 
 Art. 82 Les animaux à éliminer doivent être réalisés aux conditions du
 marché par les soins du vétérinaire cantonal.
+
 20
 
 916.51
@@ -1261,9 +1206,8 @@ Art. 85 1 Celui qui enfreint les dispositions de la législation fédérale sur
 les épizooties ou de la présente ordonnance, ainsi que les décisions
 particulières fondées sur ces dispositions, sera puni conformément aux
 articles 47 et suivants de la loi fédérale sur les épizooties.
-2
+2 Le contrevenant peut être astreint en outre à restituer les indemnités
 
-Le contrevenant peut être astreint en outre à restituer les indemnités
 pour perte d'animaux touchées sans droit et à payer tout émolument qu'il
 aurait éludé.
 Art. 8627)
@@ -1275,7 +1219,7 @@ fédérale sur les épizooties est abrogée.
 Entrée en
 vigueur
 
-Art. 88 1 La présente ordonnance entre en vigueur le 1er janvier 1998,
+Art. 88 1 La présente ordonnance entre en vigueur le 1 er janvier 1998,
 sous réserve de l'alinéa 2.
 
 21
@@ -1298,78 +1242,60 @@ Le chancelier : Sigismond Jacquod
 
 RS 916.40
 RS 916.401
-3)
-RS 916.441.22
-4)
-RS 916.443.11
-5)
-Abrogée par le ch. I de l'ordonnance du 7 mars 2000, en vigueur depuis le 1er mars
+3) RS 916.441.22
+4) RS 916.443.11
+5) Abrogée par le ch. I de l'ordonnance du 7 mars 2000, en vigueur depuis le 1 er mars
 2000
-6)
-Nouvelle teneur selon le ch. I de l'ordonnance du 7 mars 2000, en vigueur depuis le
+6) Nouvelle teneur selon le ch. I de l'ordonnance du 7 mars 2000, en vigueur depuis le
 1er mars 2000
-7)
-RSJU 811.941
-8)
-RSJU 173.11
-9)
-RS 741.11
-10)
-RS 741.41
-11)
-RS 455
-12)
-RS 455.1
-13)
-RSJU 916.71
-14)
-RSJU 175.1
-15)
-RSJU 645.1 et RSJU 645.11
-16)
-Nouvelle teneur selon le ch. I de l'ordonnance du 16 avril 2002, en vigueur depuis le
+7) RSJU 811.941
+8) RSJU 173.11
+9) RS 741.11
+10) RS 741.41
+11) RS 455
+12) RS 455.1
+13) RSJU 916.71
+14) RSJU 175.1
+15) RSJU 645.1 et RSJU 645.11
+16) Nouvelle teneur selon le ch. I de l'ordonnance du 16 avril 2002, en vigueur depuis le
 1er mai 2002
-17)
-Nouvelle teneur selon le ch. l de l'ordonnance du 4 février 2003, en vigueur depuis le
+17) Nouvelle teneur selon le ch. l de l'ordonnance du 4 février 2003, en vigueur depuis le
 1er janvier 2003
-18)
-Nouvelle teneur du titre selon le ch. l de l'ordonnance du 12 avril 2005, en vigueur
+18) Nouvelle teneur du titre selon le ch. l de l'ordonnance du 12 avril 2005, en vigueur
 depuis le 1er mai 2005
-19)
-Nouvelle teneur du préambule selon le ch. l de l'ordonnance du 12 avril 2005, en
+19) Nouvelle teneur du préambule selon le ch. l de l'ordonnance du 12 avril 2005, en
 vigueur depuis le 1er mai 2005
-20)
-Nouvelle terminologie selon le ch. l de l'ordonnance du 12 avril 2005, en vigueur
+20) Nouvelle terminologie selon le ch. l de l'ordonnance du 12 avril 2005, en vigueur
 depuis le 1er mai 2005
-21)
-RSJU 910.1
+21) RSJU 910.1
 2)
 
 22
 
 916.51
 
-22)
+22) Nouvelle teneur selon le ch. l de l'ordonnance du 12 avril 2005, en vigueur depuis le
 
-Nouvelle teneur selon le ch. l de l'ordonnance du 12 avril 2005, en vigueur depuis le
 1er mai 2005
-23)
-Introduite par le ch. l de l'ordonnance du 12 avril 2005, en vigueur depuis le 1er mai
+23) Introduite par le ch. l de l'ordonnance du 12 avril 2005, en vigueur depuis le 1 er mai
+
 2005
-24)
-Nouvelle teneur selon le ch. Xlll de l'ordonnance du 6 mars 2007 modifiant les actes
-législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
-25)
-Nouvelle teneur selon le ch. XXVII de l'ordonnance du 29 mai 2012 modifiant les
-actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet
+24) Nouvelle teneur selon le ch. Xlll de l'ordonnance du 6 mars 2007 modifiant les actes
+
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1 er janvier 2007
+teneur selon le ch. XXVII de l'ordonnance du 29 mai 2012 modifiant les
+actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er juillet
 2012
-26)
-Abrogé par le ch. XXVII de l'ordonnance du 29 mai 2012 modifiant les actes législatifs
+26) Abrogé par le ch. XXVII de l'ordonnance du 29 mai 2012 modifiant les actes législatifs
 liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
-27)
-Abrogé par l'article 24 de l'ordonnance du 29 janvier 2013 portant exécution de la
-législation fédérale sur la protection des animaux, en vigueur depuis le 1er mars 2013
+27) Abrogé par l'article 24 de l'ordonnance du 29 janvier 2013 portant exécution de la
+législation fédérale sur la protection des animaux, en vigueur depuis le 1 er mars 2013
 (RSJU 455.1)
+28) Abrogé(e) par le ch. I de l'ordonnance du 13 janvier 2015
+29) Nouvelle teneur selon le ch. I de l'ordonnance du 13 janvier 2015
+30) Abrogé par le ch. I de l'ordonnance du 7 octobre 2014
+31) Nouvelle teneur selon le ch. I de l'ordonnance du 7 octobre 2014
+25) Nouvelle
 
 23
 
