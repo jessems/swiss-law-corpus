@@ -4,8 +4,8 @@ sr: "946.231.176.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/121"
 title: "Verordnung vom 26. Februar 2014 über Massnahmen gegen gewisse Personen aus der Ukraine"
 lang: "de"
-version: "2014-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20140310/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20140310-de-pdf-a.pdf"
+version: "2015-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20150113/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20150113-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ aus der Ukraine
 
 946.231.176.7
 
-vom 26. Februar 2014 (Stand am 10. März 2014)
+vom 26. Februar 2014 (Stand am 13. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -153,41 +153,39 @@ Mykhaylo (Mikhail) Markovych DOBKIN, geboren am 26. Januar 1970,
 Gouverneur der Provinz Kharkiv (Charkow), Gründer der ukrainischen Front
 Yuriy IVANYUSHCHENKO, geboren am 21. Februar 1959,
 Mitglied des Parlaments, enger Vertrauter von Viktor Yanukovych
-Hennadiy Adolfovych KERNES, geboren am 27. Juni 1959,
-Bürgermeister von Kharkiv (Charkow)
 Oleksander Viktorovych KLYMENKO, geboren am 16. November 1980,
 ehemaliger Minister für Einnahmen und Steuern
 Andriy Petrovych KLYUYEV (Andrey KLUEV/KLYUEV),
 geboren am 12. August 1964, ehemaliger Chef der Präsidialabteilung
 Serhiy Petrovych KLYUYEV (KLUEV/KLYUEV),
-geboren am 12. August 1969, Geschäftsmann, Bruder von Andriy Klyuyev
+geboren am 19. August 1969, Geschäftsmann, Bruder von Andriy Klyuyev
 Borys Viktorovych KOLESNIKOV, geboren am 25. Oktober 1962, ehemaliger
 Infrastrukturminister zur Zeit der Fussballeuropameisterschaft EURO 2012
 Yuriy Volodymyrovych KOLOBOV, geboren am 8. April 1973,
 ehemaliger Finanzminister
+Volodymyr Vasylovych KOZAK, geboren am 9. August 1959,
+ehemaliger Minister für Infrastruktur
+Olena Leonidivna LUKASH, geboren am 12. November 1976,
+ehemalige Justizministerin
 
 3
 
 4
 
-Bereinigt gemäss Ziff. I der V des EDA vom 7. März 2014, in Kraft seit 10. März 2014
-(AS 2014 635).
+Bereinigt gemäss Ziff. I der V des EDA vom 7. März 2014 (AS 2014 635) und Ziff. I und
+II der V des EDA vom 29. Dez. 2014, in Kraft seit 13. Jan. 2015 (AS 2015 51).
 
 Massnahmen gegen gewisse Personen aus der Ukraine. V
 
 946.231.176.7
 
-Volodymyr Vasylovych KOZAK, geboren am 9. August 1959,
-ehemaliger Minister für Infrastruktur
-Olena Leonidivna LUKASH, geboren am 12. November 1976,
-ehemalige Justizministerin
 Mykola Volodymyrovych PRYSYAZHNYUK, geboren am 3. Januar 1960,
 ehemaliger Minister für Agrarpolitik und Nahrungsmittelindustrie
 Viktor Pavlovych PSHONKA, geboren am 6. Februar 1954,
 ehemaliger Generalstaatsanwalt
 Eduard Anatoliyovych STAVYTSKY, geboren am 4. Oktober 1972,
 ehemaliger Minister für Energiewirtschaft und Kohleindustrie
-Oleksandr (Aleksandr) Viktorovych YANUKOVYCH, geboren am 1. Juli 1973,
+Oleksandr (Aleksandr) Viktorovych YANUKOVYCH, geboren am 10. Juli 1973,
 Sohn des ehemaligen Präsidenten, Geschäftsmann
 Viktor Fedorovych YANUKOVYCH, geboren am 9. Juli 1950,
 ehemaliger Präsident
@@ -210,17 +208,16 @@ Viktor Ivanovych RATUSHNIAK, geboren am 16. Oktober 1959,
 ehemaliger stellvertretender Innenminister
 Dmytro Volodymyrovych TABACHNYK, geboren 28. November 1963,
 ehemaliger Minister für Bildung und Wissenschaft
-
-5
-
-946.231.176.7
-
-Aussenhandel
-
 Oleksandr Hryhorovych YAKYMENKO, geboren am 22. Dezember 1964,
 ehemaliger Leiter des Sicherheitsdienstes der Ukraine
 Viktor Viktorovych Yanukovych, geboren 16. Juli 1981,
 Sohn des ehemaligen Staatspräsidenten, Mitglied der Werchowna Rada
 (ukrainisches Parlament)
 
+5
+
+946.231.176.7
+
 6
+
+Aussenhandel
