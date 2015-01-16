@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2014-06-14"
-source: "https://www.lexfind.ch/tolv/176012/fr"
+version: "2015-01-17"
+source: "https://www.lexfind.ch/tolv/176013/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -464,8 +464,9 @@ Procédure
 l’exercice des droits politiques, du 15 octobre 1982.(40)
 [Art. 36A, 36B] (40)
 Art. 36C(5) Décision sur la prise en considération
-1 Au plus tard avant l’échéance d’un délai de 4 mois suivant la constatation de l’aboutissement de l’initiative valable, celle-ci est portée à l’ordre du jour du conseil municipal avec un
-rapport du maire ou du conseil administratif sur sa prise en considération.(40)
+1 Au plus tard avant l’échéance d’un délai de 3 mois suivant la publication dans la Feuille d’avis officielle de la décision du Conseil d’Etat sur la validité de l’initiative, celle-ci est portée à
+l’ordre du jour du conseil municipal avec un rapport du maire ou du conseil administratif sur sa prise en considération. Ce délai est suspendu en cas de recours contre la décision sur la
+validité de l’initiative.(44)
 2 Le conseil municipal se prononce sur la prise en considération de l’initiative au plus tard 12 mois après la constatation de son aboutissement; ce délai est suspendu en cas de recours
 contre la décision sur la validité de l’initiative. (40)
 3 Le débat se conclut par un vote sur l’acceptation ou le refus de l’initiative; en cas de refus, le conseil municipal décide immédiatement de préparer ou non un contreprojet qui peut, le
@@ -559,8 +560,8 @@ h) de préaviser sur tous les objets qui ne sont pas expressément de la compét
 i) d’accepter les donations ou legs faits avec ou sans destination, s’ils ne contiennent ni charge ni condition ou ne consistent qu’en biens meubles;
 j) d’opérer des placements financiers;
 k) de notifier, à l’échéance du délai prévu par la loi, que le droit de préemption n’est pas exercé;
-l) de conclure des baux dont la durée n’excède pas 12 ans;
 
+l) de conclure des baux dont la durée n’excède pas 12 ans;
 m) de prendre toutes les mesures provisionnelles dont l’urgence est commandée par les intérêts de la commune;
 n) de défendre les intérêts de la commune dans les procès qu’elle a ou qui lui sont intentés et de prendre les mesures nécessaires;
 o) d’exécuter les lois, les règlements et les arrêtés si cette compétence est conférée à la commune;
@@ -725,8 +726,8 @@ g) la création d’un groupement intercommunal, ses statuts, ainsi que l’adh�
 la commune, qui peut recourir à la chambre administrative de la Cour de justice (36) dans un délai de 30 jours.
 6 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
 Art. 71(4) Naturalisations
-Les délibérations relatives aux naturalisations sont approuvées par le Conseil d’Etat.
 
+Les délibérations relatives aux naturalisations sont approuvées par le Conseil d’Etat.
 Art. 72 Approbation en vertu d’une loi
 La création de fondations d’intérêt public communal ne peut être autorisée qu’en vertu d’une loi.
 
@@ -806,6 +807,7 @@ c) pour refus de remplir leurs fonctions;
 d) pour négligence grave dans l’exercice de leurs fonctions;
 e) pour absence non justifiée au-delà de 3 mois;
 f) pour infraction grave aux lois et règlements.
+
 2 Les conseillers administratifs, les maires et les adjoints révoqués ne sont pas immédiatement rééligibles.
 
 Titre VI Recours
@@ -948,9 +950,11 @@ Entrée en vigueur
 
 11.04.2014
 15.05.2014
+14.11.2014
 
 14.06.2014
 15.05.2014
+17.01.2015
 
 Modifications :
 1. n.t. : 86/2
@@ -1005,3 +1009,4 @@ a. : 30/1y, 36A, 36B
 n.t. : 30/1k 5°, 83/1
 42. n.t. : 6, 39/2
 43. n.t. : rectification selon 7C/1, B 2 05 (49)
+44. n.t. : 36C/1
