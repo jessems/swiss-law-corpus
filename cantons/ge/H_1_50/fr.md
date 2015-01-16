@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 50"
 title: "Loi sur le réseau des transports publics"
 lang: "fr"
-version: "2014-01-18"
-source: "https://www.lexfind.ch/tolv/175791/fr"
+version: "2015-01-17"
+source: "https://www.lexfind.ch/tolv/175792/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31452"
 format: "pdf"
 ---
@@ -29,8 +29,8 @@ perspective complémentaire.(1)
 3 D’entente avec les entreprises exploitant des lignes de transports publics, le Conseil d’Etat établit un plan directeur du
 
 réseau qui détermine son évolution pour une période pluriannuelle. Le plan directeur du réseau ou ses modifications sont
-présentés, avant leur adoption par le Conseil d’Etat, dans un rapport soumis au Grand Conseil qui peut formuler ses
-recommandations par voie de résolution dans un délai de trois mois.(2)
+adressés, en vue de leur approbation, au Grand Conseil qui se prononce sous forme de résolution dans un délai de 3
+mois.(11)
 
 Art. 2 Offre de base
 Par étapes d’ici à 2005, le plan directeur du réseau des transports publics conduit à la réalisation d’une offre de transports
@@ -255,7 +255,7 @@ Le Conseil d’Etat édicte les dispositions d’application de la présente loi
 Art. 11(1) Dispositions transitoires
 L’article 7, alinéas 2 et 3, et l’article 8, alinéas 2 et 3, ne sont pas applicables aux tronçons de lignes pour lesquels la
 concession a été délivrée avant l’entrée en vigueur de la présente loi.
-Art. 12(5) Disposition expérimentale sur le suivi des projets et des travaux
+Art. 12(5) Suivi des projets et des travaux(11)
 1 La commission des transports du Grand Conseil désigne une délégation formée d’un député par parti représenté en son
 
 sein, dont elle désigne le président et le vice-président, pour suivre l’élaboration du projet de réseau au sens de l’article 4 de
@@ -264,11 +264,6 @@ la présente loi et l’avancement de sa réalisation.
 confiée. Elle présente tous les 6 mois un rapport à la commission des transports. Celle-ci le transmet ensuite au Grand
 
 Conseil accompagné, le cas échéant, de ses recommandations.
-3 Le présent article est adopté à titre expérimental pour une durée de 2 ans. Il est soumis à la loi concernant la législation
-
-expérimentale du 14 décembre 1995, dans le but d’expérimenter le fonctionnement d’une délégation réduite de députés
-pour suivre l’avancement des projets de lignes de tramway, ainsi que leur réalisation et s’assurer ainsi que les objectifs fixés
-par le Grand Conseil à cet égard sont poursuivis.
 
 RSG
 
@@ -346,6 +341,12 @@ n.t. : 4/1 phr. 1, 4/1a, 4/1b 3°, 4/1b 4°, 4/1c, 4/2, 4/3, 4/4, 9/1 phr. 1, 9/
 08.11.2013
 
 18.01.2014
+
+11. n.t. : 1/3, 12 (note); a. : 12/3
+
+14.11.2014
+
+17.01.2015
 
 H 1 50
 
