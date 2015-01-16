@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10"
 title: "Loi sur les routes"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/172647/fr"
+version: "2015-01-17"
+source: "https://www.lexfind.ch/tolv/172648/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31163"
 format: "pdf"
 ---
@@ -31,8 +31,7 @@ Section 2(27) Plan directeur du réseau routier
 Art. 2 (27) Plan directeur du réseau routier
 1 Le Conseil d’Etat établit un plan directeur du réseau routier, formé par les voies publiques, qui détermine l’évolution de la gestion de la circulation pour une période quadriennale. Le
 plan directeur est revu au début de chaque législature.
-2 Le plan directeur ou ses modifications sont présentés, avant leur adoption par le Conseil d’Etat, dans un rapport soumis au Grand Conseil qui peut formuler ses recommandations par
-voie de résolution dans un délai de six mois.
+2 Le plan directeur ou ses modifications sont adressés, en vue de leur approbation, au Grand Conseil qui se prononce sous forme de résolution dans un délai de 3 mois. (40)
 
 Section 2A (27) Hiérarchie du réseau routier
 Art. 3 (27) Principes
@@ -91,7 +90,6 @@ sens des articles 1 et suivants de la loi sur l’extension des voies de communi
 d’urbanisme. L’enquête publique n’a cependant pas lieu si le projet est compris à l’intérieur du périmètre d’un plan localisé de quartier ou d’un plan de site déjà adopté.(26)
 7 Le préavis de la commission d’urbanisme se fonde notamment sur une étude de la justification de la route projetée ainsi que de ses effets sur l’environnement, y compris sur
 l’affectation des bâtiments et installations avoisinants.(26)
-
 Procédures simplifiées
 
 8 Lorsque des projets soumis à l’agrément du département au sens de l'alinéa 2 sont de peu d'importance ou revêtent un caractère provisoire, ils peuvent être instruits selon les règles
@@ -176,8 +174,8 @@ Art. 18(4) Dépenses
 1 Les dépenses résultant des travaux et de l’acquisition des terrains nécessaires sont à la charge de l’Etat.
 2 Les communes intéressées peuvent être tenues, par décision du Grand Conseil, de contribuer à la réalisation de nouvelles routes cantonales par la cession d’emprises de leur
 domaine public ou par la réalisation de jonctions avec des voies communales.(16)
-
 Art. 19 Entretien
+
 1 L’Etat pourvoit à l’entretien des voies publiques cantonales.
 2 L’entretien comprend la mise en état des chaussées et de leurs dépendances, l’entretien des ouvrages d’art et le nettoiement de la chaussée.
 Art. 20(8) Répartition des dépenses d’entretien
@@ -341,9 +339,9 @@ Section 6 Dispositions diverses
 Art. 50 Vente de chemin
 Sauf disposition légale contraire, aucun chemin privé ne peut être vendu ou aliéné séparément de la ou des propriétés qu’il dessert; réciproquement, aucune parcelle ne peut être
 vendue ou aliénée sans le chemin ou la partie de chemin qui en dépend ou sans être assuré d’un autre accès à la voie publique.
-
 Art. 51 Trottoirs et ouvrages d’écoulement
 En ce qui concerne les chemins existants, l’autorité communale est compétente pour ordonner l’établissement de trottoirs et d’ouvrages pour l’écoulement des eaux pluviales. Dans ce
+
 cas, les frais sont répartis conformément aux articles 42 et 43.
 Art. 52 Lois et règlements applicables
 1 Les lois et règlements sur la propreté, la salubrité et la sécurité publiques, ainsi que sur la circulation, sont applicables aux chemins privés soumis aux dispositions du présent
@@ -427,6 +425,7 @@ les frais qui en résultent sont entièrement à la charge des bénéficiaires d
 si le déplacement a lieu moins de 10 ans après l’établissement des ouvrages existants.
 
 Section 2 Protection des voies publiques
+
 § 1 Dispositions générales
 Art. 63 Interdiction générale
 1 Il est interdit de porter atteinte aux voies publiques et à leurs parties intégrantes et accessoires tels que talus, murs, arbres, clôtures, fossés, aqueducs, conduites, indicateurs,
@@ -505,8 +504,8 @@ Art. 81 Surveillance et accès
 ordonnances de l’autorité compétente. (16)
 2 Ils sont tenus de faciliter l’exercice de leur mandat aux agents chargés de l’application de la loi et de ses règlements; ils doivent répondre sans délai à toute demande de
 renseignement.
-
 Art. 82 Travaux d’office
+
 1 En cas d’urgence, les mesures qui n’ont pas été exécutées dans les 24 heures qui suivent la notification sont entreprises d’office.
 2 Toutefois, en cas de dommage imminent, l’autorité compétente peut prendre immédiatement les mesures nécessaires. Elle en informe les intéressés dans les délais les plus courts.
 3 Dans les autres cas, si le délai d’exécution est expiré sans résultat, il n’est procédé d’office aux mesures ordonnées qu’à l’échéance d’un nouveau délai de 5 jours au moins, imparti
@@ -583,8 +582,8 @@ Art. 99 Clause abrogatoire
 Sont abrogés :
 a) la loi générale, du 15 juin 1895, sur les routes, la voirie et les cours d’eau (et son annexe);
 b) les articles 30 et 32 de la loi, du 9 mars 1929, sur l’extension des voies de communication et l’aménagement des quartiers ou localités;
-
 c) la loi du 26 octobre 1954 concernant la classification des routes communales principales;
+
 d) les annexes à la loi sur les routes. (7)
 
 RSG
@@ -682,6 +681,7 @@ Entrée en vigueur
 03.09.2012
 04.10.2013
 15.02.2014
+14.11.2014
 
 01.01.2009
 18.05.2010
@@ -692,6 +692,7 @@ Entrée en vigueur
 03.09.2012
 01.01.2014
 15.02.2014
+17.01.2015
 
 Modifications et commentaires :
 1. a. : 93-95
@@ -742,3 +743,4 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 37. n.t. : rectification selon 7C/1, B 2 05 (5/2, 28/2a, 75, 90/2)
 38. n.t. : 24
 39. n.t. : rectification selon 7C/1, B 2 05 (5/2, 28/2a, 75)
+40. n.t. : 2/2
