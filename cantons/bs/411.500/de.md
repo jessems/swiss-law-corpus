@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "411.500"
 title: "Verordnung betreffend die Pflichtlektionenzahl und die Lektionenzuteilung der Lehrpersonen an den vom Kanton geführten Schulen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.500/versions/2677/show_as_json"
+version: "2015-01-19"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.500/versions/3147/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3777"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend die Pflichtlektionenzahl und die Lektionenzuteilung der Lehrpersonen an den vom Kanton geführten Schulen \*
 
-Vom 13. Januar 2004 (Stand 1. August 2013)
+Vom 13. Januar 2004 (Stand 19. Januar 2015)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -53,7 +53,7 @@ beschliesst:
 
 ###### § 4
 
-<sup>1</sup> Über die genannten Lektionen hinausreichende Abweichungen oder eine Fortsetzung der höheren oder der tieferen Beschäftigung über zwei Jahre setzen das gegenseitige Einverständnis der Lehrperson und der Schulleitung voraus.
+<sup>1</sup> Über die genannten Lektionen hinausreichende Abweichungen oder eine Fortsetzung der höheren oder der tieferen Beschäftigung über zwei Jahre sind erlaubt, wenn die Lehrperson und die Schulleitung damit einverstanden sind oder wenn mit den Abweichungen vom Beschäftigungsgrad eine Kündigung oder Teilkündigung vermieden werden kann. \*
 
 <sup>2</sup> Wird die Abweichung über das Lektionenkonto verbucht, ist sie jederzeit ohne Anpassung des Anstellungsvertrages möglich.
 
@@ -73,9 +73,11 @@ beschliesst:
 
 <sup>1</sup> Bei einem Beschäftigungsgrad bis zu 12 Jahreslektionen darf das Lektionenkonto einen Positivsaldo von maximal 6 Jahreslektionen aufweisen. Ab einem höheren Beschäftigungsgrad darf der Positivsaldo maximal 50% des Beschäftigungsgrades aufweisen.
 
-<sup>2</sup> Grössere Positivsaldi setzen das gegenseitige Einverständnis der Lehrperson und der Schulleitung voraus.
+<sup>2</sup> … \*
 
 <sup>3</sup> Der Negativsaldo darf –2⅔ (Kindergarten, Primarschule) bzw. –2 (übrige Schulen) Jahreslektionen nicht unterschreiten.
+
+<sup>4</sup> Saldi, welche diese Werte über- oder unterschreiten, sind vorübergehend erlaubt, wenn die Lehrperson und die Schulleitung damit einverstanden sind und mit der Über- oder Unterschreitung eine Kündigung oder Teilkündigung vermieden werden kann. \*
 
 ###### § 7 Lohnzahlung bei vollem Pensum
 
@@ -137,6 +139,9 @@ KB 21.01.2004
 | 27.08.2013 | 01.08.2013 | § 9 Abs. 3 | eingefügt | - |
 | 27.08.2013 | 01.08.2013 | § 9 Abs. 4 | eingefügt | - |
 | 27.08.2013 | 01.08.2013 | § 9 Abs. 5 | eingefügt | - |
+| 11.11.2014 | 19.01.2015 | § 4 Abs. 1 | geändert | - |
+| 11.11.2014 | 19.01.2015 | § 6 Abs. 2 | aufgehoben | - |
+| 11.11.2014 | 19.01.2015 | § 6 Abs. 4 | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -147,6 +152,9 @@ KB 21.01.2004
 | § 1 | 04.08.2009 | 10.08.2009 | eingefügt | - |
 | § 1a | 04.08.2009 | 10.08.2009 | Titel geändert | - |
 | § 1a Abs. 2 | 04.08.2009 | 10.08.2009 | geändert | - |
+| § 4 Abs. 1 | 11.11.2014 | 19.01.2015 | geändert | - |
+| § 6 Abs. 2 | 11.11.2014 | 19.01.2015 | aufgehoben | - |
+| § 6 Abs. 4 | 11.11.2014 | 19.01.2015 | eingefügt | - |
 | § 9 Abs. 1 | 04.08.2009 | 10.08.2009 | geändert | - |
 | § 9 Abs. 3 | 27.08.2013 | 01.08.2013 | eingefügt | - |
 | § 9 Abs. 4 | 27.08.2013 | 01.08.2013 | eingefügt | - |
