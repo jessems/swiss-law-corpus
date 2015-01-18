@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "411.500"
 title: "Verordnung betreffend die Pflichtlektionenzahl und die Lektionenzuteilung der Lehrpersonen an den vom Kanton geführten Schulen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/16251/de"
+version: "2015-01-19"
+source: "https://www.lexfind.ch/tolv/16252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3777"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Pflichtlektionenzahl der Lehrpersonen: Verordnung
 Verordnung betreffend die Pflichtlektionenzahl und die
 Lektionenzuteilung der Lehrpersonen an den vom Kanton
 geführten Schulen 1)
-Vom 13. Januar 2004 (Stand 1. August 2013)
+Vom 13. Januar 2004 (Stand 19. Januar 2015)
 Der Regierungsrat des Kantons Basel-Stadt,
 auf Antrag des Erziehungsrates, gestützt auf §§ 3 und 23 des Personalgesetzes vom 17. November 1999 2) sowie in Ausführung von § 101
 des Schulgesetzes vom 4. April 1929 3),
@@ -98,8 +98,7 @@ Die dadurch entstandenen Minus- oder Überstunden sind pro Lehrperson einem durc
 § 4.
 Über die genannten Lektionen hinausreichende Abweichungen oder
 eine Fortsetzung der höheren oder der tieferen Beschäftigung über
-zwei Jahre setzen das gegenseitige Einverständnis der Lehrperson und
-der Schulleitung voraus.
+zwei Jahre sind erlaubt, wenn die Lehrperson und die Schulleitung damit einverstanden sind oder wenn mit den Abweichungen vom Beschäftigungsgrad eine Kündigung oder Teilkündigung vermieden werden kann. 7)
 2
 Wird die Abweichung über das Lektionenkonto verbucht, ist sie jederzeit ohne Anpassung des Anstellungsvertrages möglich.
 3
@@ -123,24 +122,29 @@ Die Lektionenkonten werden als Jahres- oder Semesterkonten geführt.
 40 Einzellektionen entsprechen einer Jahres-, 20 Einzellektionen einer Semesterlektion.
 1
 
-§ 6.
-Bei einem Beschäftigungsgrad bis zu 12 Jahreslektionen darf das
-Lektionenkonto einen Positivsaldo von maximal 6 Jahreslektionen
-aufweisen. Ab einem höheren Beschäftigungsgrad darf der Positivsaldo maximal 50% des Beschäftigungsgrades aufweisen.
-1
+7)
 
 2
+
+§ 4 Abs. 1 in der Fassung des RRB vom 11. 11. 2014 (wirksam seit 19. 1. 2015).
 
 Pflichtlektionenzahl der Lehrpersonen: Verordnung
 
 411.500
 
-Grössere Positivsaldi setzen das gegenseitige Einverständnis der
-Lehrperson und der Schulleitung voraus.
+§ 6.
+Bei einem Beschäftigungsgrad bis zu 12 Jahreslektionen darf das
+Lektionenkonto einen Positivsaldo von maximal 6 Jahreslektionen
+aufweisen. Ab einem höheren Beschäftigungsgrad darf der Positivsaldo maximal 50% des Beschäftigungsgrades aufweisen.
+2
+… 8)
 3
 Der Negativsaldo darf –2⅔ (Kindergarten, Primarschule) bzw. –2
 (übrige Schulen) Jahreslektionen nicht unterschreiten.
-2
+4
+Saldi, welche diese Werte über- oder unterschreiten, sind vorübergehend erlaubt, wenn die Lehrperson und die Schulleitung damit einverstanden sind und mit der Über- oder Unterschreitung eine Kündigung
+oder Teilkündigung vermieden werden kann. 9)
+1
 
 § 7.
 
@@ -175,15 +179,15 @@ Das Erziehungsdepartement legt in einer Weisung die näheren Ausführungsbestimm
 Altersentlastung
 
 Die Lehrpersonen haben Anspruch auf die Altersentlastung von jenem Schuljahr an, vor dessen vom Erziehungsrat festgesetzten Termin
-sie ihr 55. Altersjahr zurückgelegt haben. 7)
-2
-Lehrpersonen, die nach Eintritt der Berechtigung gemäss Abs. 1 ihr
-Anstellungsverhältnis reduzieren, bleibt der Anspruch auf Altersentlastung erhalten.
+sie ihr 55. Altersjahr zurückgelegt haben. 10)
 1
 
-7)
-
+§ 6 Abs. 2 aufgehoben durch RRB vom 11. 11. 2014 (wirksam seit 19. 1. 2015).
+§ 6 Abs. 4 beigefügt durch RRB vom 11. 11. 2014 (wirksam seit 19. 1. 2015).
+10)
 § 9 Abs. 1 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009).
+8)
+9)
 
 3
 
@@ -191,25 +195,28 @@ Anstellungsverhältnis reduzieren, bleibt der Anspruch auf Altersentlastung erha
 
 Schulen: Behörden / Personal
 
+Lehrpersonen, die nach Eintritt der Berechtigung gemäss Abs. 1 ihr
+Anstellungsverhältnis reduzieren, bleibt der Anspruch auf Altersentlastung erhalten.
+3
 Anstelle der Altersentlastung gemäss Abs. 1 kann die Schulleitung,
 sofern es der Schulbetrieb zulässt, den Lehrpersonen einen bezahlten
 Urlaub im Rahmen des vertraglichen Beschäftigungsgrades gewähren.
 Der Urlaub dauert ein Semester und muss zwischen dem vollendeten
 55. und dem 60. Altersjahr bezogen werden. Der Urlaub ist schriftlich
 bei der Schulleitung zu beantragen, die dem Zeitpunkt des Urlaubs
-zustimmen muss. 8)
+zustimmen muss. 11)
 4
 Die Lehrpersonen, welche anstelle der Altersentlastung den Urlaub
-beanspruchen, haben bei vorzeitiger Pensionierung die bereits bezogene Leistung anteilmässig zurückzuerstatten. 9)
+beanspruchen, haben bei vorzeitiger Pensionierung die bereits bezogene Leistung anteilmässig zurückzuerstatten. 12)
 5
 Bei Arbeitsunfähigkeit während des Urlaubs nach Abs. 3 entsteht ein
 Anspruch auf Ersatz der ausfallenden Urlaubstage, sofern die Krankheit oder der Unfall ärztlich bescheinigt wird. Die Krankheit oder der
-Unfall während des bezahlten Urlaubs ist umgehend zu melden. 10)
-3
+Unfall während des bezahlten Urlaubs ist umgehend zu melden. 13)
+2
 
 § 10.
 
-Rechtsmittel 11)
+Rechtsmittel 14)
 
 Gegen Verfügungen der Schulleitung kann nach den Bestimmungen
 des Organisationsgesetzes an die zuständige Departementsvorsteherin oder den zuständigen Departementsvorsteher rekurriert werden.
@@ -239,12 +246,12 @@ wirksam.
 
 § 9 Abs. 3 beigefügt durch RRB vom 27. 8. 2013 (wirksam seit 1. 8. 2013, pu bliziert am 31. 8. 2013).
 § 9 Abs. 4 beigefügt durch RRB vom 27. 8. 2013 (wirksam seit 1. 8. 2013, pu bliziert am 31. 8. 2013).
-10)
+13)
 § 9 Abs. 5 beigefügt durch RRB vom 27. 8. 2013 (wirksam seit 1. 8. 2013, pu bliziert am 31. 8. 2013).
-11)
+14)
 § 10 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009).
-8)
+11)
 
-9)
+12)
 
 4
