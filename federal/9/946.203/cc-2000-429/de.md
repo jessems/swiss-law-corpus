@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2014-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20141217/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20141217-de-pdf-a.pdf"
+version: "2015-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20150121/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20150121-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 17. Dezember 2014)
+vom 2. Oktober 2000 (Stand am 21. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -140,10 +140,10 @@ Ein- und Durchreise
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in
 
 Anhang 2 aufgeführten natürlichen Personen verboten.17
-2 Das Bundesamt für Migration18 kann in Übereinstimmung mit den Beschlüssen
-des Sicherheitsrates der Vereinten Nationen oder zur Wahrung schweizerischer
-Interessen Ausnahmen gewähren.
+2 Das Staatssekretariat für Migration18 kann in Übereinstimmung mit den Beschlüs-
 
+sen des Sicherheitsrates der Vereinten Nationen oder zur Wahrung schweizerischer
+Interessen Ausnahmen gewähren.
 Art. 4b19
 
 Vollzug der Sperrung wirtschaftlicher Ressourcen
@@ -175,6 +175,7 @@ c.
 16
 17
 18
+
 19
 20
 
@@ -184,7 +185,8 @@ Eingefügt durch Ziff. I der V vom 11. April 2001, in Kraft seit 12. April 2001
 (AS 2001 1353).
 Fassung gemäss Ziff. I der V vom 1. Mai 2002, in Kraft seit 2. Mai 2002 (AS 2002 1646).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3
-der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+angepasst.
 Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004
 (AS 2004 2579).
 Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Dez. 2001
@@ -302,10 +304,10 @@ Lieferung von Rüstungsgütern richten
 
 29
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 465 691 819 1217 1365 2069 2445
-2705 3201 3281 4097 5493, 2014 393 631 933 1407 2149 2471 2801 3053 3265 4417
-4687). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36,
-3003 Bern bestellt oder eingesehen werden unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/ Embargos.
+Der Anhang und seine Änd. sind in der AS und der SR nicht veröffentlicht (AS 2013 255
+465 691 819 1217 1365 2069 2445 2705 3201 3281 4097 5493, 2014 393 631 933 1407
+2149 2471 2801 3053 3265 4417 4687, 2015 373). Der Inhalt des Anhangs kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder eingesehen werden unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/ Embargos.
 
 7
 
