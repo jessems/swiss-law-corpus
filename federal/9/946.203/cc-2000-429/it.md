@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2014-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20141217/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20141217-it-pdf-a.pdf"
+version: "2015-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20150121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20150121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 17 dicembre 2014)
+del 2 ottobre 2000 (Stato 21 gennaio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -148,9 +148,8 @@ Entrata in Svizzera e transito
 1 L’entrata in Svizzera e il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche menzionate nell’allegato 2.18
-2 L’Ufficio
+2 La Segreteria di Stato della migrazione19 può, in conformità con le decisioni del
 
-federale della migrazione19 può, in conformità con le decisioni del
 Consiglio di sicurezza delle Nazioni Unite o per tutelare interessi svizzeri, accordare
 deroghe.
 Art. 4b20
@@ -183,10 +182,10 @@ istituti finanziari;
 d.22 risorse economiche: i valori patrimoniali di ogni genere, indipendentemente
 dal fatto che siano materiali o immateriali, mobili o immobili, in particolare
 gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera b;
-
 17
 18
 19
+
 20
 21
 22
@@ -194,8 +193,9 @@ gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera b;
 Introdotto dal n. I dell’O dell’11 apr. 2001, in vigore dal 12 apr. 2001 (RU 2001 1353).
 Nuovo testo giusta il n. I dell’O del 1° mag. 2002, in vigore dal 2 mag. 2002
 (RU 2002 1646).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2015.
 Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2579).
 Nuovo testo giusta il n. I dell’O del 30 nov. 2001, in vigore dal 1° dic. 2001
 (RU 2002 155).
@@ -292,9 +292,11 @@ finanziarie e al divieto di fornire armamenti
 
 6
 
-Non pubblicato nella RU (vedi RU 2013 255 465 691 819 1217 1365 2069 2445 2705
-3201 3281 4097 5493, 2014 393 631 933 1407 2149 2471 2801 3053 3265 4417 e 4687).
-È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+L’all., e le sue mod,. non sono pubblicate nella RU (RU 2013 255 465 691 819 1217 1365
+2069 2445 2705 3201 3281 4097 5493, 2014 393 631 933 1407 2149 2471 2801 3053
+3265 4417 4687 e 2015 373).
+È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,
+Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
 www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
