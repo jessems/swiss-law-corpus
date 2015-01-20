@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2013-10-23"
-source: "https://www.lexfind.ch/tolv/3269/de"
+version: "2015-01-21"
+source: "https://www.lexfind.ch/tolv/3272/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 1
 
 411.012
@@ -18,8 +18,8 @@ Landesschulkommissionsbeschluss zum Schulgesetz
 vom 18. Mai 20051
 
 Die Landesschulkommission des Kantons Appenzell I.Rh.,
-gestützt auf Art. 69 des Schulgesetzes vom 25. April 2004 (SchG)
-sowie Art. 6 Abs. 2 und 3 des Finanzausgleichsgesetzes vom 28. April 2002 (FAG),
+gestützt auf Art. 69 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art. 6
+Abs. 2 und 3 des Finanzausgleichsgesetzes vom 28. April 2002 (FAG),
 beschliesst:
 
 A. Schularten
@@ -46,12 +46,11 @@ Art. 26
 1
 
 In die Einführungsklasse werden normal begabte Kinder aufgenommen, die voraussichtlich später dem Primarschulunterricht folgen können, die aber momentan
-
 1 Mit Revisionen vom 7. Dezember 2005, 30. August 2006, 27. September 2006, 27. Juni 2007,
 28. November 2007, 16. Januar 2008, 16. April 2008, 18. Juni 2008, 5. November 2008, 11. Februar
 2009, 18. März 2009, 28. Oktober 2009, 13. Januar 2010, 30. März 2010, 23. Juni 2010, 30. März
 2011, 25. Mai 2011, 22. Juni 2011, 6. Dezember 2011, 29. Februar 2012, 20. Juni 2012, 12. März
-2013 und 23. Oktober 2013.
+2013, 23. Oktober 2013, 17. Dezember 2014 und 21. Januar 2015.
 2 Abschnitt eingefügt durch LdsKB vom 6. Dezember 2011.
 3 Eingefügt durch LdsKB vom 6. Dezember 2011.
 4 Nummerierung geändert durch LdsKB vom 6. Dezember 2011.
@@ -60,7 +59,7 @@ In die Einführungsklasse werden normal begabte Kinder aufgenommen, die voraussi
 
 Aufnahme
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -124,7 +123,7 @@ Art. 5
 Klassengrösse
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 3
 
 411.012
@@ -180,7 +179,7 @@ orientieren.
 
 Schülerbeurteilung und Zeugnisse
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -246,7 +245,7 @@ Die Vorschulklasse kann nicht wiederholt werden.
 2 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
 3 Abgeändert (Abs. 1 und 2) durch LdsKB vom 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 5
 
 411.012
@@ -308,7 +307,7 @@ Die Aufnahme in die Kleinklasse erfolgt in der Regel zu Beginn des Schulsemester
 
 Aufnahmeverfahren
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -368,7 +367,7 @@ Schulische Heilpädagogin eingesetzt.
 2 Abschnitt eingefügt durch LdsKB vom 11. Februar 2009. Nummerierung geändert durch LdsKB vom
 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 7
 
 411.012
@@ -432,7 +431,7 @@ Privatschulen
 und die Erteilung
 von Privatunterricht
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -501,7 +500,7 @@ deutschen Sprache spätestens ein Jahr vor Beginn der Schulpflicht.
 Sie organisieren für diese Kinder Einführungskurse in der deutschen Sprache, die
 im Rahmen des Kindergartens erteilt werden.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 9
 
 411.012
@@ -568,7 +567,7 @@ b) auf Beginn des nächsten Schuljahres in die übernächste Primarklasse überz
 
 Verfahren
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -618,7 +617,7 @@ dergleichen während der Unterrichtszeit.
 2 Eingefügt durch LdsKB vom 23. Juni 2010 (Inkrafttreten: 1. Januar 2011).
 3 Abschnitt eingefügt durch LdsKB vom 22. Juni 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 11
 
 411.012
@@ -676,7 +675,7 @@ und dem Schulrat zu gewährleisten.
 
 Aufgaben der Institution
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -735,7 +734,7 @@ Urlaubsgewährung
 Wird eine Freistellung von Unterrichtslektionen erteilt, entfällt ein weiterer Anspruch
 auf Urlaubstage nach Art. 89 Abs. 2, 4 und 5 dieses Beschlusses.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 13
 
 411.012
@@ -793,7 +792,7 @@ von der Fortbildungspflicht befreien.
 Umfang der
 Fortbildungspflicht
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -851,7 +850,7 @@ visiert die Rechnungen und leitet sie den Schulkassieren zur Auszahlung weiter.
 1Abs. 1 geändert, Abs. 2 eingefügt, bisheriger Abs. 2 wird Abs. 3 und Abs. 4 aufgehoben durch LdsKB
 vom 22. Juni 2011. Abs. 1 und Abs. 2 geändert durch LdsKB vom 23. Oktober 2013.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 15
 
 411.012
@@ -905,7 +904,7 @@ c) garantierter Platz im Intensivfortbildungskurs der Erziehungsdirektorenkonfer
 
 Voraussetzungen
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -965,7 +964,7 @@ der aufnehmenden Schulgemeinde wird mit dem ordentlichen Ansatz subventioniert.
 
 Bei Nichterfüllung des Programms müssen die Kosten anteilsmässig, gemäss Entscheid der Landesschulkommission, zurückerstattet werden.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 17
 
 411.012
@@ -1017,7 +1016,7 @@ f) Vorlage der Abschlussarbeit.
 
 Vertrag
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -1077,7 +1076,7 @@ Leistungsnoten in der 2. bis 6. Primarklasse:
 
 1 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 19
 
 6 = ausgezeichnet
@@ -1132,7 +1131,7 @@ Angewandtes Rechnen
 Mensch und Umwelt
 Schrift
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -1193,7 +1192,7 @@ Bei wesentlichen Änderungen in der Leistung und im Verhalten orientiert die Leh
 2 Neue Fassung durch LdsKB vom 28. Oktober 2009 (Inkrafttreten: 1. Februar 2010) und 30. März
 2010.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 21
 
 411.012
@@ -1255,7 +1254,7 @@ in einem Fach dispensieren. Ein entsprechender Vermerk ist im Zeugnis einzutrage
 Individuelle
 Lernziele
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -1322,7 +1321,7 @@ In Lebenskunde, Religionslehre, Musik und in den Wahlfächern sowie in den natur
 die Notengebung verzichtet werden. In diesem Fall ist "besucht" einzutragen. Unvollständig ausgefüllte Zeugnisse können von den Inhabern der elterlichen Sorge
 zurückgewiesen werden.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 23
 
 411.012
@@ -1381,7 +1380,7 @@ Fremdsprachen, Mathematik sowie Mensch und Umwelt die Note 3,8 nicht erreichen, 
 
 Promotionsordnung in der Sekundarschule
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -1436,7 +1435,7 @@ Eine Repetition auf freiwilliger Basis kann vom Schulrat der schulführenden Sch
 2 Abgeändert durch LdsKB vom 27. Juni 2007.
 3 Eingefügt durch LdsKB vom 30. März 2011 (Inkrafttreten: 1. August 2011).
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 25
 
 411.012
@@ -1502,7 +1501,7 @@ Prüfungselement
 1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006 und 28. November 2007. Abs. 4 angefügt
 durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -1554,7 +1553,7 @@ direkt aus der Primarklasse und 10 - 15 % über die 1. Realklasse.
 
 Werden die Grenzwerte unter- oder überschritten, schlägt das Schulamt der Aufnahme- resp. der Landesschulkommission Massnahmen vor.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 27
 
 411.012
@@ -1599,7 +1598,7 @@ LdsKB vom 6. Dezember 2011.
 Aufgaben und
 Zuständigkeiten
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -1656,7 +1655,7 @@ Herbstferien an die Abteilungen mit leichteren Anforderungen zu versetzen.
 
 1 Abs. 2 eingefügt durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 29
 
 411.012
@@ -1710,7 +1709,7 @@ b) Machbarkeit des Stundenplanes.
 Zuteilungen in
 die Stammklassen
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -1768,7 +1767,7 @@ LdsKB vom 12. März 2013.
 2 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008). Abgeändert durch
 LdsKB vom 12. März 2013.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 31
 
 411.012
@@ -1826,7 +1825,7 @@ Der Unterricht in den Kindergärten, der Klein- und Vorschulklassen sowie der Pr
 
 Blockzeiten
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -1894,7 +1893,7 @@ verbleiben in deren Eigentum.
 Art. 78
 Bestellwesen
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 33
 
 411.012
@@ -1950,96 +1949,101 @@ zu publizieren sind.
 
 Besondere Weisungen
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
 34
 
 III. Berufsfindung
-Art. 81
-Ziel der Schnupperlehre
-
-Die Schnupperlehre ist ein Mittel zur Berufsfindung und erst in der Endphase des
-Berufswahlprozesses einzusetzen. Einerseits gibt sie dem vor dem Berufswahlentscheid stehenden Jugendlichen Gelegenheit, durch praktische Arbeit und eigenes
-Erleben seine Vorstellungen von einem bestimmten Beruf bzw. einer bestimmten
-Lehrstelle zu überprüfen, andererseits gibt sie dem Lehrbetrieb Gelegenheit, den
-Jugendlichen, seine Arbeitsweise und sein Verhalten kennen zu lernen.
-Art. 82
-
-Anstoss zur
-Schnupperlehre
-
-Die Schnupperlehre kommt zustande:
-auf Initiative des Schülers bzw. des Inhabers der elterlichen Sorge in Zusammenarbeit mit dem Klassenlehrer evtl. mit der Berufsberatung und/oder
-auf Wunsch des Lehrbetriebes.
-Art. 83
-
-Zeit der Schnupperlehre
-
-Gemäss Art. 60a der Verordnung I des Arbeitsgesetzes dürfen schulpflichtige Jugendliche erst vom Kalenderjahr an, an dem das 14. Altersjahr vollendet wird, eine
-Schnupperlehre antreten.
-Art. 84
-
-Regelung für
-Schüler der
-Klein- und Realklassen
-
-Schüler der Kleinklasse und Realschüler dürfen/können im Laufe der zweiten
-und/oder dritten Klasse während der Schulzeit insgesamt zwei Schnupperlehren
-von je einer Woche absolvieren. Über den Zeitpunkt entscheidet der Klassenlehrer.
-
-Regelung für
-Schüler der Sekundarschule
+Art. 811
+Begriffe und Ziele
 
 1
 
-Art. 85
-Sekundarschüler absolvieren Schnupperlehren grundsätzlich während der Ferienzeit.
+Berufserkundungstage dienen den Schülern zur Orientierung und für erste
+Kontakte mit der Berufswelt.
 2
 
-In begründeten Fällen können ihnen im Laufe der zweiten und/oder dritten Klasse
-während der Schulzeit maximal zwei Schnupperlehren von je einer Woche bewilligt
-werden. In diesem Fall muss der Nachweis erbracht werden, dass:
-eine Schnupperlehre im gewünschten Lehrbetrieb bzw. Beruf während der Ferienzeit nicht möglich ist;
-die gewünschte Schnupperlehre für das Auswahlverfahren bzw. für den Zuschlag der freien Lehrstelle notwendig ist.
+Das Berufswahlpraktikum (Schnupperlehre) ist ein wichtiges Mittel für den
+Lehrstellenentscheid. Die Schüler erhalten Gelegenheit, durch praktische Arbeit und
+eigenes Erleben ihre Vorstellungen von einem Beruf und einer Lehrstelle zu
+überprüfen. Der Lehrbetrieb soll dadurch die Persönlichkeit, die Arbeitsweise und
+das Verhalten der Schüler kennenlernen.
+Art. 822
+Anstoss zum
+Berufswahlpraktikum
+
+Das Berufswahlpraktikum ist in der Regel koordiniert mit dem Berufswahlkonzept
+der Oberstufe und kommt zustande auf Initiative
+a) des Schülers bzw. des Inhabers der elterlichen Sorge,
+b) der Klassenlehrperson bei obligatorischen Berufswahlpraktika während der
+Schulzeit,
+c) der Berufsberatungsperson im Rahmen des Case Management Berufsbildung
+oder
+d) des Lehrbetriebes.
+Art. 833
+
+Mindestalter und
+Höchstdauer
+
+Gemäss Art. 11 lit. b der Verordnung 5 zum Arbeitsgesetz dürfen schulpflichtige
+Jugendliche ab 13 Jahren ein Berufswahlpraktikum absolvieren. Die Dauer eines
+einzelnen Berufswahlpraktikums ist auf zwei Wochen begrenzt.
+Art. 844
+
+Durchführung
+
+1
+
+Berufserkundungstage und Berufswahlpraktika können sowohl während wie auch
+ausserhalb der Unterrichtszeit stattfinden. Die Durchführung eines sorgfältigen
+Berufswahlprozesses steht im Vordergrund.
+2
+
+Die Schule kann verbindliche Richtlinien erstellen, welche sich am Berufswahlfahrplan der Sekundarstufe I orientieren. In diesen Richtlinien sind insbesondere die
+Abwesenheiten vom Unterricht zu regeln.
 3
 
-Das Gesuch für eine Schnupperlehre während der Schulzeit ist dem Klassenlehrer
-einzureichen. Über das Gesuch entscheidet der Schulvorsteher zusammen mit dem
-Klassenlehrer.
+Das Amt für Berufsbildung und Berufsberatung unterstützt den Berufswahlprozess.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+1 Abgeändert durch LdsKB vom 21. Januar 2015.
+2 Abgeändert durch LdsKB vom 21. Januar 2015.
+3 Abgeändert durch LdsKB vom 21. Januar 2015.
+4 Abgeändert durch LdsKB vom 21. Januar 2015.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 35
 
 411.012
 
 4
 
-Sekundarschüler, welche während der Schulzeit eine Schnupperlehre absolvieren
-wollen, haben sich über alle absolvierten oder geplanten Schnupperlehren auszuweisen (Schnupperlehrpass).
-Art. 86
+Dem Amt für Berufsbildung und Berufsberatung sind neue Richtlinien oder
+Anpassungen vorzulegen.
+Art. 851
+Art. 862
 1
 
-Die Schnupperlehre muss in einem Betrieb stattfinden, welcher über eine Ausbildungsbewilligung für den entsprechenden Beruf verfügt (anerkannter Lehrbetrieb).
-
-Gestaltung der
-Schnupperlehre
-
+Das Berufswahlpraktikum soll in einem anerkannten Lehrbetrieb stattfinden,
+welcher über eine Ausbildungsbewilligung für den entsprechenden Beruf verfügt.
 2
 
-Die Gestaltung der Schnupperlehre ist grundsätzlich Sache des Lehrbetriebes.
+Die Ausgestaltung ist grundsätzlich Sache des Lehrbetriebes.
+
+Gestaltung des
+Berufswahlpraktikums
 
 3
 
-Der Schüler hat am Schluss einer Schnupperlehre während der Schulzeit dem
-Klassenlehrer einen Bericht oder Beurteilungsbogen abzuliefern.
+Schüler, welche während der Schulzeit ein Berufspraktikum besuchen, müssen
+dieses gemäss den Vorgaben der Schule dokumentieren.
 Art. 87
 Gemäss Art. 1a Abs. 1 der Verordnung über die Unfallversicherung vom 20. Dezember 1982 (UVV) sind Personen, die zur Abklärung der Berufswahl bei einem Arbeitgeber tätig sind, für die Dauer dieser Tätigkeit obligatorisch versichert.
 
 Versicherungsschutz
 
-H. Urlaubsregelungen1
+H. Urlaubsregelungen3
 
 I. Ferienplan/Urlaubstage
 Art. 88
@@ -2047,32 +2051,36 @@ Der Ferienplan wird auf der Grundlage von Art. 43 SchG jeweils zwei Jahre im Vor
 
 Ferienplan
 
-Art. 892
+Art. 894
 1
 
 Der Schulrat erhält das Recht, einen Tag resp. zwei Halbtage pro Schuljahr für
 schulfrei zu erklären.
 2
 
-Der Schüler hat das Recht auf einen frei wählbaren Urlaubstag pro Schuljahr. Dieser Urlaubstag darf nicht in den letzten zwei Wochen der Schulzeit bezogen werden. Der Bezug ist der Klassenlehrkraft einen Schultag im Voraus schriftlich bekannt zu geben und muss mit dem Einverständnis der Inhaber der elterlichen Sorge
+Der Schüler hat das Recht auf einen frei wählbaren Urlaubstag pro Schuljahr. Dieser Urlaubstag darf nicht in den letzten zwei Wochen der Schulzeit bezogen werden. Der Bezug ist der Klassenlehrkraft einen Schultag im Voraus schriftlich be-
+
+1 Aufgehoben durch LdsKB vom 21. Januar 2015.
+2 Abgeändert durch LdsKB vom 21. Januar 2015.
+3 Die bisherigen Art. 93 - 98 werden Art. 88 - 93 durch LdsKB vom 7. Dezember 2005.
+4 Abgeändert durch LdsKB vom 27. September 2006 und 29. Februar 2012 (Inkrafttreten: 1. August
+2012).
+
+Urlaubstage
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+411.012
+
+36
+
+kannt zu geben und muss mit dem Einverständnis der Inhaber der elterlichen Sorge
 versehen sein.
 3
 
 Als schulfrei gelten auf jeden Fall:
 
-1 Die bisherigen Art. 93 - 98 werden Art. 88 - 93 durch LdsKB vom 7. Dezember 2005.
-2 Abgeändert durch LdsKB vom 27. September 2006 und 29. Februar 2012 (Inkrafttreten: 1. August
-2012).
-
-Urlaubstage
-
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
-
-411.012
-
 -
-
-36
 
 kirchliche Feiertage im Kanton, in einem Landesteil oder in einer Schulgemeinde
 örtlicher Kilbimontag (für Brülisau, Schwende, Steinegg, Eggerstanden, Meistersrüte, Haslen und Schlatt) gilt der Kilbimontag von Appenzell
@@ -2086,7 +2094,6 @@ In begründeten Fällen kann der Schulpräsident Schülern Urlaub bis zu einer W
 5
 
 Längere Abwesenheiten kann nur der Schulrat unter Bekanntgabe an die Landesschulkommission gestatten.
-
 II. Absenzen
 Art. 90
 Kontrolle
@@ -2116,17 +2123,17 @@ f) Verhinderung wegen ungangbar gewordener Schulwege.
 
 Die Lehrkraft ist berechtigt, in Zweifelsfällen eine schriftliche Bestätigung der Absenzursache durch den Inhaber der elterlichen Sorge oder den behandelnden Arzt
 zu verlangen. Absenzgesuche sind vorgängig an die Lehrkraft zu richten.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+37
+
+411.012
+
 3
 
 Für Absenzen aus andern Ursachen als den oben genannten, kann die Lehrkraft
 für je einen Tag Dispens erteilen, für einen Schüler gesamthaft höchstens drei Tage
 in einem Jahr. Dispensgesuche sind vorgängig an die Lehrkraft zu richten.
-
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
-37
-
-411.012
-
 Art. 91a1
 Die vom Schulrat bewilligten Freistellungen gemäss Art. 26i werden im Zeugnis unter „Bemerkungen“ mit einer Begründung eingetragen.
 
@@ -2165,9 +2172,6 @@ Art. 955
 Für die Beurteilung des Härtefalls sind insbesondere eines oder mehrere der folgenden Kriterien massgebend:
 hohe Gesamtsteuerbelastung (Bezirk, Kirche, Schule)
 geringes Eigenkapital bzw. die Nettoverschuldung
-Intensivweiterbildung von Lehrkräften während des Rechnungsjahres
-längere Stellvertretungen wegen Krankheit oder Unfall einer Lehrkraft mit zusätzlicher Belastung für die Schulgemeinde
-Altersstruktur der Lehrkräfte
 1 Eingefügt durch LdsKB vom 22. Juni 2011.
 2 Abgeändert durch LdsKB vom 6. Dezember 2011.
 3 Abgeändert (Abs. 1) durch LdsKB vom 6. Dezember 2011.
@@ -2176,7 +2180,7 @@ Altersstruktur der Lehrkräfte
 
 Kriterien
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -2184,11 +2188,16 @@ Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 38
 
+Intensivweiterbildung von Lehrkräften während des Rechnungsjahres
+längere Stellvertretungen wegen Krankheit oder Unfall einer Lehrkraft mit zusätzlicher Belastung für die Schulgemeinde
+Altersstruktur der Lehrkräfte
 ausserkantonale Schulkosten
 verhältnismässig viele Schüler in den Kleinklassen
 übermässig hohe Transportkosten und Mittagsverpflegungen
-Art. 96
 
+-
+
+Art. 96
 Gesuchstellung
 
 Gesuche um Härtefallbeiträge sind jeweils schriftlich unter Beilage der letzten Jahresrechnung bis am 28. Februar beim Departement einzureichen. In der Regel entscheidet die Landesschulkommission an der nächstfolgenden Sitzung.
@@ -2218,30 +2227,30 @@ vorausgesetzt und ist deshalb nicht als wertvermehrend und damit subventionsbere
 3
 
 Für Aufwendungen, die besondere Energieeinsparungen bringen, kann die Landesschulkommission Kantonsbeiträge bewilligen.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+39
+
+411.012
+
 III. Beiträge an die Aktion Freizeitgestaltung
 Art. 99 – Art. 1031
 IV. Beiträge an die Musikschule
 Art. 104
-Appenzell
-
 1
 
 An die Kosten der Musikschule Appenzell leistet der Kanton einen jährlichen
 Grundbeitrag von Fr. 5'000.--.
 
-Oberegg
-1 Aufgehoben durch LdsKB vom 25. Mai 2011.
-
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
-39
-
-411.012
+Appenzell
 
 2
 
+Oberegg
+
 Der Schulgemeinde Oberegg wird jährlich ein Betrag von Fr. 500.-- an die Kosten
 der Musikschule, welcher sie angeschlossen ist, zugesprochen.
-J. Aufgabenübertragung an Lehrpersonen1
+J. Aufgabenübertragung an Lehrpersonen2
 
 Art. 105
 1
@@ -2282,8 +2291,18 @@ Erarbeitung und Umsetzung einer Schulhauskultur;
 Rechnungsverantwortung innerhalb des dem Schulvorsteher zur Verfügung gestellten Budgets;
 Planung des Raumbedarfs und der Infrastrukturen.
 
+1 Aufgehoben durch LdsKB vom 25. Mai 2011.
+2 Neuer Abschnittstitel und Art. 105-110 eingefügt durch LdsKB vom 20. Juni 2012 (Inkrafttreten:
+1. August 2012).
+
 Leitungsbereiche
 und Kompetenzen für Schulvorsteher
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+411.012
+
+40
 
 Art. 107
 Die Leitungsfunktion für Schulleiter kann zusätzlich zu Art. 106 die folgenden Bereiche umfassen:
@@ -2293,26 +2312,17 @@ c)
 d)
 e)
 
+Leitungsbereiche
+und Kompetenzen für Schulleitungen
+
 Personelle Führung der Lehrpersonen:
 Vorbereitung der Personalentscheide;
 Interne Qualitätsentwicklung und Qualitätssicherung;
 Förderung, Koordination und Planung der berufsbezogenen persönlichen und
 der schulinternen Weiterbildung der Lehrpersonen und des Lehrerteams;
 Durchführung von Teamentwicklungsprojekten.
-
-1 Neuer Abschnittstitel und Art. 105-110 eingefügt durch LdsKB vom 20. Juni 2012 (Inkrafttreten:
-1. August 2012).
-
-Leitungsbereiche
-und Kompetenzen für Schulleitungen
-
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
-
-411.012
-
-40
-
 Art. 108
+
 Leitungsbereiche
 und Kompetenzen für Schulleitungen in Absprache mit dem
 Schulamt
@@ -2353,7 +2363,7 @@ Dieser Beschluss tritt nach Annahme durch die Landesschulkommission auf den
 
 1 Abgeändert (Nummerierung) durch LdsKB vom 20. Juni 2012 (Inkrafttreten: 1. August 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 41
 
 411.012
@@ -2401,7 +2411,7 @@ Arbeit mit Lerngruppen nach Auftrag der Lehrperson, Lern- und Aufgabenhilfe, Auf
 
 Aufgabenbereich
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 411.012
 
@@ -2433,3 +2443,21 @@ Art. 7
 Entschädigung
 
 Die Entschädigung erfolgt gemäss Vereinbarung zwischen Schulrat und der Assistenzperson zu Lasten der Schulgemeinde.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+43
+
+411.012
+
+Anhang ll1
+
+Förderung sportlich und musisch besonders begabter Schüler
+
+Art. 1
+Im Sinne eines Schulversuchs und in Abweichung von Art. 26i Abs. 5 dieses Beschlusses beträgt die maximal mögliche Freistellungszeit zur Förderung sportlich
+und musisch besonders begabter Schüler pro Semester 70 Lektionen.
+Art. 2
+Diese Regelung gilt rückwirkend ab dem 1. November 2014 und bis zum 31. Januar
+2017.
+
+1 Eingefügt durch LdsKB vom 17. Dezember 2014 (Inkrafttreten: 1. November 2014).
