@@ -4,8 +4,8 @@ sr: "946.231.123.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/150"
 title: "Ordinanza del 14 marzo 2014 che istituisce provvedimenti nei confronti della Repubblica Centrafricana"
 lang: "it"
-version: "2014-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20141217/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20141217-it-pdf-a.pdf"
+version: "2015-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20150121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20150121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Repubblica Centrafricana
 
 946.231.123.6
 
-del 14 marzo 2014 (Stato 17 dicembre 2014)
+del 14 marzo 2014 (Stato 21 gennaio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -60,7 +60,7 @@ RS 946.231
 2
 I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono consultabili
 online all’indirizzo: www.un.org > Peace and Security > Security Council > Documents >
-Resolutions.
+Resolutions
 
 1
 
@@ -196,10 +196,22 @@ Divieto di entrata e di transito
 1 L’entrata in Svizzera e il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche di cui all’allegato.
-2 L’Ufficio federale della migrazione (UFM) può concedere deroghe se l’entrata o il
+2 La Segreteria di Stato della migrazione (SEM)5 può concedere deroghe se l’entrata
 
-transito sono necessari ai fini di una procedura giudiziaria o in conformità alle
+o il transito sono necessari ai fini di una procedura giudiziaria o in conformità alle
 decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite.
+
+5
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2015. Di detta modifica è tenuto conto in tutto il presente testo.
+
+3
+
+946.231.123.6
+
+Commercio con l’estero
 
 Sezione 2: Esecuzione e disposizioni penali
 Art. 5
@@ -207,15 +219,9 @@ Art. 5
 Controllo ed esecuzione
 
 1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.
-2 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
+2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
 colo 4.
-3
-
-946.231.123.6
-
-Commercio con l’estero
-
 3 Il
 
 controllo al confine è di competenza dell’Amministrazione federale delle
@@ -270,17 +276,18 @@ Provvedimenti nei confronti della Repubblica Centrafricana. O
 
 946.231.123.6
 
-Allegato5
+Allegato6
 (art. 2 cpv. 1 lett. a e 4 cpv. 1)
 
 Persone fisiche soggette alle sanzioni finanziarie e al divieto
 di entrata e di transito, nonché imprese e organizzazioni soggette
 alle sanzioni finanziarie
 
-5
+6
 
-L’all. e le sue mod. non è pubblicato nella RU (vedi RU 2014 707 1211 4421 4691). È
-possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,
+L’all., e le sue mod., non é pubblicato nella RU (RU 2014 707 1211 4421 4691 e 2015
+375).
+È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,
 Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
 www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
 
