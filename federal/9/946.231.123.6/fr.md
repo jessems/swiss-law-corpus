@@ -4,8 +4,8 @@ sr: "946.231.123.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/150"
 title: "Ordonnance du 14 mars 2014 instituant des mesures à l'encontre de la République centrafricaine"
 lang: "fr"
-version: "2014-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20141217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20141217-fr-pdf-a.pdf"
+version: "2015-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20150121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20150121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ République centrafricaine
 
 946.231.123.6
 
-du 14 mars 2014 (Etat le 17 décembre 2014)
+du 14 mars 2014 (Etat le 21 janvier 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -195,10 +195,16 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées dans l’annexe.
-2 L’Office fédéral des migrations (ODM) peut accorder des dérogations, si l’entrée
+2 Le Secrétariat d’Etat aux migrations (SEM)5 peut accorder des dérogations, si
 
-ou le transit sont nécessaires aux fins d’une procédure judiciaire, ou en conformité
-avec les décisions du comité compétent du Conseil de sécurité des Nations Unies.
+l’entrée ou le transit sont nécessaires aux fins d’une procédure judiciaire, ou en
+conformité avec les décisions du comité compétent du Conseil de sécurité des Nations Unies.
+
+5
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2014 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 3
 
@@ -215,11 +221,11 @@ Art. 5
 Contrôle et exécution
 
 1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1 et 2.
-2 L’ODM
+2 Le
 
-surveille l’exécution de l’interdiction d’entrée et de transit prévue à
-
+SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à
 l’art. 4.
+
 3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 4 Sur instruction du SECO, les autorités compétentes prennent les mesures néces-
 
@@ -271,17 +277,17 @@ La présente ordonnance entre en vigueur le 15 mars 2014.
 Mesures à l’encontre de la République centrafricaine. O
 
 946.231.123.6
-Annexe5
+Annexe6
 (art. 2, al. 1, let. a, et 4, al. 1)
 
 Personnes physiques visées par les sanctions financières et
 par l’interdiction d’entrée et de transit, et entreprises et entités
 visées par les sanctions financières
 
-5
+6
 
-Cette annexe et ses mod. ne sont publiées ni au RO ni au RS (voir RO 2014 707 1211
-4421 4691).
+Cette annexe et ses mod. ne sont pas publiées au RO (RO 2014 707 1211 4421 4691,
+2015 375).
 Commande: SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne. Téléchargement:
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
