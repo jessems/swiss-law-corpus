@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Basler Übereinkommen vom 22. März 1989 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung (mit Anlagen)"
 lang: "de"
-version: "2014-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20140527/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20140527-de-pdf-a.pdf"
+version: "2015-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20150121/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20150121-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Basel am 22. März 1989
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Januar 1990
 In Kraft getreten für die Schweiz am 5. Mai 1992
 
-(Stand am 27. Mai 2014)
+(Stand am 21. Januar 2015)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens
@@ -616,8 +616,7 @@ bei der Überwachung der Auswirkungen der Behandlung gefährlicher Abfälle auf 
 c)
 
 vorbehaltlich ihrer innerstaatlichen Gesetze, sonstigen Vorschriften und
-Leitvorstellungen bei der Entwicklung und Durchführung neuer umweltgerechter, abfallarmer Technologien und der Verbesserung bestehender Technologien zusammenarbeiten, um so weit wie möglich die Erzeugung gefährlicher Abfälle und anderer Abfälle zu vermeiden und wirksamere und
-leistungsfähigere Methoden zu verwirklichen, die ihre umweltgerechte Behandlung gewährleisten, einschliesslich der Untersuchung der wirtschaftlichen, sozialen und umweltbezogenen Auswirkungen, die durch die Einführung solcher neuen oder verbesserten Technologien entstehen;
+Leitvorstellungen bei der Entwicklung und Durchführung neuer umweltgerechter, abfallarmer Technologien und der Verbesserung bestehender Technologien zusammenarbeiten, um so weit wie möglich die Erzeugung gefährlicher Abfälle und anderer Abfälle zu vermeiden und wirksamere und leistungsfähigere Methoden zu verwirklichen, die ihre umweltgerechte Behandlung gewährleisten, einschliesslich der Untersuchung der wirtschaftlichen, sozialen und umweltbezogenen Auswirkungen, die durch die Einführung solcher neuen oder verbesserten Technologien entstehen;
 
 d)
 
@@ -732,8 +731,7 @@ Durchfuhrstaat und die Entsorgungsmethode entsprechend den Angaben in der Antwor
 ii) die Menge der eingeführten gefährlichen Abfälle und anderen Abfälle,
 ihre Gruppe, Eigenschaften, Herkunft und Entsorgungsmethoden;
 iii) Entsorgungen, die nicht planmässig verliefen;
-iv) Bemühungen zur Verringerung der Menge der gefährlichen Abfälle
-oder anderen Abfälle, die grenzüberschreitend verbracht werden sollen;
+iv) Bemühungen zur Verringerung der Menge der gefährlichen Abfälle oder anderen Abfälle, die grenzüberschreitend verbracht werden sollen;
 c)
 
 Informationen über die von ihnen getroffenen Massnahmen zur Durchführung dieses Übereinkommens;
@@ -1028,8 +1026,7 @@ nach Buchstabe b vorgelegt haben, wirksam.
 eines Protokolls, die Beschlussfassung darüber und das Inkrafttreten derselben unterliegen demselben Verfahren wie der Vorschlag von Anlagen des Übereinkommens
 oder von Anlagen eines Protokolls, die Beschlussfassung darüber und das Inkrafttreten derselben. In den Anlagen und ihren Änderungen werden unter anderem einschlägige wissenschaftliche und technische Erwägungen gebührend berücksichtigt.
 (4) Hat eine weitere Anlage oder eine Änderung einer Anlage eine Änderung dieses
-Übereinkommens oder eines Protokolls zur Folge, so tritt die weitere oder die geänderte Anlage erst in Kraft, wenn die Änderung des Übereinkommens oder des
-betreffenden Protokolls in Kraft tritt.
+Übereinkommens oder eines Protokolls zur Folge, so tritt die weitere oder die geänderte Anlage erst in Kraft, wenn die Änderung des Übereinkommens oder des betreffenden Protokolls in Kraft tritt.
 Art. 19
 
 Nachprüfung
@@ -1318,8 +1315,7 @@ aufgeführten Stoffe (z. B. Y39, Y41, Y42, Y43, Y44)
 
 a)
 
-Zur Erleichterung der Anwendung dieses Übereinkommens und vorbehaltlich der Buchstaben b), c) und d) gelten Abfälle, die in Anlage VIII aufgeführt sind, als gefährlich nach Artikel 1 Absatz 1 Buchstabe a) des Übereinkommens und Abfälle, die in Anlage IX aufgeführt sind, werden von
-Artikel 1 Absatz 1 Buchstabe a) des Übereinkommens nicht erfasst.
+Zur Erleichterung der Anwendung dieses Übereinkommens und vorbehaltlich der Buchstaben b), c) und d) gelten Abfälle, die in Anlage VIII aufgeführt sind, als gefährlich nach Artikel 1 Absatz 1 Buchstabe a) des Übereinkommens und Abfälle, die in Anlage IX aufgeführt sind, werden von Artikel 1 Absatz 1 Buchstabe a) des Übereinkommens nicht erfasst.
 
 b)
 
@@ -2972,8 +2968,8 @@ Latex, Weichmachern, Leimen/Klebstoffen, soweit sie nicht in Liste A
 aufgeführt sind und keine Lösungsmittel und andere Verunreinigungen in
 solchen Mengen enthalten, dass sie eine der in Anlage III festgelegten
 Eigenschaften aufweisen, beispielsweise wasserlösliche Produkte oder
-Klebstoffe auf der Grundlage von Casein-Stärke, Dextrin, Celluloseethern, Polyvinylalkoholen [siehe den diesbezüglichen Eintrag in Liste
-A (A3050)]
+Klebstoffe auf der Grundlage von Casein-Stärke, Dextrin, Celluloseethern, Polyvinylalkoholen [siehe den diesbezüglichen Eintrag in Liste A
+(A3050)]
 
 B4030
 
@@ -2986,7 +2982,7 @@ Batterien
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 9. November 201120
+Geltungsbereich am 21. Januar 201520
 Vertragsstaaten
 
 Ratifikation
@@ -2995,6 +2991,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Afghanistan
 Ägypten
 Albanien
 Algerien*
@@ -3032,8 +3029,9 @@ Costa Rica
 Côte d'Ivoire
 Dänemarkc
 Deutschland*
-Dominica
 
+25. März
+2013
 8. Januar
 1993 B
 29. Juni
@@ -3098,9 +3096,9 @@ Dominica
 1994
 21. April
 1995
-5. Mai
-1998 B
 
+23. Juni
+2013
 8. April
 1993
 27. September 1999
@@ -3165,16 +3163,14 @@ Dominica
 1994
 20. Juli
 1995
-3. August
-1998
 
 20
 
 56
 
-AS 1992 1164, 2004 1185, 2005 5009, 2007 5091, 2010 3537 und 2011 437. Eine
-aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+AS 1992 1125, 2004 1185, 2005 5009, 2007 5091, 2010 3537, 2012 437 und 2015 415.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.814.05
 
@@ -3189,6 +3185,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador*
@@ -3231,8 +3228,9 @@ Kirgisistan
 Kiribati
 Kolumbien*
 Komoren
-Kongo (Brazzaville)
 
+5. Mai
+1998 B
 10. Juli
 2000 B
 31. Mai
@@ -3308,9 +3306,9 @@ Kongo (Brazzaville)
 31. Dezember 1996
 31. Oktober
 1994 B
-20. April
-2007 B
 
+3. August
+1998
 8. Oktober
 2000
 29. August
@@ -3383,8 +3381,6 @@ Kongo (Brazzaville)
 1997
 29. Januar
 1995
-19. Juli
-2007
 57
 
 0.814.05
@@ -3399,6 +3395,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
@@ -3432,6 +3429,7 @@ Monaco
 Mongolei
 Montenegro
 Mosambik
+Myanmar
 Namibia
 Nauru
 Nepal
@@ -3441,9 +3439,9 @@ Niederlande* e
 Niger
 Nigeria
 Norwegen*
-Oman
-Österreich
 
+20. April
+2007 B
 6. Oktober
 1994 B
 10. Juli
@@ -3503,6 +3501,8 @@ Oman
 2006 N
 13. März
 1997 B
+6. Januar
+2015 B
 15. Mai
 1995 B
 12. November 2001 B
@@ -3519,11 +3519,9 @@ Oman
 1991
 2. Juli
 1990
-8. Februar
-1995 B
-12. Januar
-1993
 
+19. Juli
+2007
 4. Januar
 1995
 8. Oktober
@@ -3583,6 +3581,8 @@ Oman
 2006
 11. Juni
 1997
+6. April
+2015
 13. August
 1995
 10. Februar
@@ -3599,10 +3599,6 @@ Oman
 1992
 5. Mai
 1992
-9. Mai
-1995
-12. April
-1993
 
 58
 
@@ -3619,7 +3615,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Oman
+Österreich
 Pakistan
+Palästina
 Palau
 Panama
 Papua-Neuguinea
@@ -3633,12 +3632,14 @@ Rumänien*
 Russland*
 Sambia
 Samoa
+São Tomé und Príncipe
 Saudi-Arabien
 Schweden
 Schweiz
 Senegal
 Serbien
 Seychellen
+Simbabwe
 Singapur*
 Slowakei
 Slowenien
@@ -3657,14 +3658,15 @@ Tansania
 Thailand
 Togo
 Tonga
-Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tunesien
-Türkei
 
+8. Februar
+1995 B
+12. Januar
+1993
 26. Juli
 1994 B
+2. Januar
+2015 B
 8. September 2011 B
 22. Februar
 1991
@@ -3686,6 +3688,7 @@ Türkei
 15. November 1994 B
 22. März
 2002 B
+12. November 2013 B
 7. März
 1990
 2. August
@@ -3697,6 +3700,8 @@ Türkei
 2000 B
 11. Mai
 1993 B
+1. März
+2012 B
 2. Januar
 1996 B
 28. Mai
@@ -3728,18 +3733,15 @@ Türkei
 2004 B
 26. März
 2010 B
-18. Februar
-1994 B
-10. März
-2004 B
-30. September 1993 N
-11. Oktober
-1995 B
-22. Juni
-1994
 
+9. Mai
+1995
+12. April
+1993
 24. Oktober
 1994
+2. April
+2015
 7. Dezember 2011
 5. Mai
 1992
@@ -3763,6 +3765,8 @@ Türkei
 1995
 20. Juni
 2002
+10. Februar
+2014
 5. Mai
 1992
 5. Mai
@@ -3775,6 +3779,8 @@ Türkei
 2000
 9. August
 1993
+30. Mai
+2012
 1. April
 1996
 1. Januar
@@ -3806,6 +3812,82 @@ Türkei
 30. September 2004
 24. Juni
 2010
+59
+
+0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
+Turkmenistan
+Uganda
+Ukraine
+Ungarn
+Uruguay*
+Usbekistan
+Venezuela*
+Vereinigte Arabische Emirate
+Vereinigtes Königreich*
+Akrotiri und Dhekelia
+Britisches Antarktis-Territorium
+Gibraltar
+Guernsey
+Insel Man
+Jersey
+Vietnam
+Zentralafrikanische Republik
+Zypern
+
+18. Februar
+1994 B
+10. März
+2004 B
+30. September 1993 N
+11. Oktober
+1995 B
+22. Juni
+1994
+25. September 1996 B
+11. März
+1999 B
+8. Oktober
+1999 B
+21. Mai
+1990
+20. Dezember 1991
+7. Februar
+1996 B
+3. März
+1998
+17. November 1992
+7. Februar
+1994
+6. September 2006
+7. Februar
+1994
+11. April
+2013
+27. November 2002
+12. Dezember 2001
+14. September 2007
+13. März
+1995 B
+24. Februar
+2006 B
+17. September 1992
+
 19. Mai
 1994
 8. Juni
@@ -3815,75 +3897,6 @@ Türkei
 9. Januar
 1996
 20. September 1994
-59
-
-0.814.05
-
-Vertragsstaaten
-
-Schutz des ökologischen Gleichgewichts
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Turkmenistan
-25. September 1996 B
-Uganda
-11. März
-1999 B
-Ukraine
-8. Oktober
-1999 B
-Ungarn
-21. Mai
-1990
-Uruguay*
-20. Dezember 1991
-Usbekistan
-7. Februar
-1996 B
-Venezuela*
-3. März
-1998
-Vereinigte Arabische Emirate
-17. November 1992
-Vereinigtes Königreich*
-7. Februar
-1994
-Akrotiri und Dhekelia
-6. September 2006
-Britisches Antarktis-Territorium 7. Februar
-1994
-Guernsey
-27. November 2002
-Insel Man
-12. Dezember 2001
-Jersey
-14. September 2007
-Vietnam
-13. März
-1995 B
-Zentralafrikanische Republik
-24. Februar
-2006 B
-Zypern
-17. September 1992
-*
-**
-
-a
-
-b
-
-c
-d
-e
-
-60
-
-Inkrafttreten
-
 24. Dezember 1996
 9. Juni
 1999
@@ -3904,6 +3917,8 @@ Inkrafttreten
 6. September 2006
 8. Mai
 1994
+10. Juli
+2013
 27. November 2002
 12. Dezember 2001
 14. September 2007
@@ -3913,10 +3928,23 @@ Inkrafttreten
 2006
 16. Dezember 1992
 
+*
+**
+
+a
+
+b
+
+c
+d
+e
+
+60
+
 Vorbehalte und Erklärungen
 Einwendungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern bezogen werden.
 Vom 30. Okt. 1995 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
