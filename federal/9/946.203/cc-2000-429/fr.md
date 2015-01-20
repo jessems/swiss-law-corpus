@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban"
 lang: "fr"
-version: "2014-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20141217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20141217-fr-pdf-a.pdf"
+version: "2015-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20150121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20150121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ au groupe «Al-Qaïda» ou aux Taliban1
 
 946.203
 
-du 2 octobre 2000 (Etat le 17 décembre 2014)
+du 2 octobre 2000 (Etat le 21 janvier 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -44,7 +44,7 @@ et morales, aux groupes ou aux entités cités à l’annexe 2 sont interdits.7
 
 le contrôle des biens8, la loi fédérale du 13 décembre 1996 sur le matériel de guerre9
 ainsi que leurs ordonnances d’application ne sont pas applicables.
-Art. 1a10
+
 RO 2000 2642
 1
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2002, en vigueur depuis le 2 mai 2002
@@ -69,9 +69,6 @@ Nouvelle teneur selon le ch. I de l’O du 1er mai 2002, en vigueur depuis le 2 
 RS 946.202
 9
 RS 514.51
-10
-Introduit par le ch. I de l’O du 11 avr. 2001 (RO 2001 1353). Abrogé par le ch. I de l’O
-du 1er mai 2002, avec effet au 2 mai 2002 (RO 2002 1646).
 
 1
 
@@ -79,6 +76,7 @@ du 1er mai 2002, avec effet au 2 mai 2002 (RO 2002 1646).
 
 Commerce extérieur
 
+Art. 1a10
 Art. 211
 Art. 2a et 2b12
 Art. 313
@@ -114,6 +112,7 @@ dont il faut admettre qu’elles tombent sous le coup du gel des ressources éco
 
 avoirs et des ressources économiques gelés.15
 
+10
 11
 12
 13
@@ -122,6 +121,8 @@ avoirs et des ressources économiques gelés.15
 
 2
 
+Introduit par le ch. I de l’O du 11 avr. 2001 (RO 2001 1353). Abrogé par le ch. I de l’O
+du 1er mai 2002, avec effet au 2 mai 2002 (RO 2002 1646).
 Abrogé par le ch. I de l’O du 1er mai 2002, avec effet au 2 mai 2002 (RO 2002 1646).
 Introduits par le ch. I de l’O du 11 avr. 2001 (RO 2001 1353). Abrogés par le ch. I de l’O
 du 1er mai 2002, avec effet au 2 mai 2002 (RO 2002 1646).
@@ -144,9 +145,8 @@ Entrée en Suisse et transit
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées à l’annexe 2.17
-2 L’Office fédéral des migrations18 peut, en conformité avec les décisions du Conseil
-de sécurité des Nations Unies ou pour la protection d’intérêts suisses, accorder des
-dérogations.
+2 Le Secrétariat d’Etat aux migrations18 peut, en conformité avec les décisions du
+Conseil de sécurité des Nations Unies ou pour la protection d’intérêts suisses, accorder des dérogations.
 
 Art. 4b19
 
@@ -192,8 +192,8 @@ Introduit par le ch. I de l’O du 11 avr. 2001, en vigueur depuis le 12 avr. 20
 (RO 2001 1353).
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2002, en vigueur depuis le 2 mai 2002
 (RO 2002 1646).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004
 (RO 2004 2579).
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er déc. 2001
@@ -301,11 +301,11 @@ de fournir de l’équipement militaire
 
 6
 
-Non publiée au RO (voir RO 2013 255 465 691 819 1217 1365 2069 2445 2705 3201
-3281 4097 5493, 2014 393 631 933 1407 2149 2471 2801 3053 3265 4417 4687).
-Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36,
-3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique
-extérieure > Sanctions/Embargos.
+Cette annexe et ses mod. ne sont pas publiées au RO (RO 2013 255 465 691 819 1217
+1365 2069 2445 2705 3201 3281 4097 5493, 2014 393 631 933 1407 2149 2471 2801
+3053 3265 4417 4687, 2015 373).
+Commande: SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne. Téléchargement:
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
 Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban. O
