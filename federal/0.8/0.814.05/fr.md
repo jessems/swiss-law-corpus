@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Convention de Bâle du 22 mars 1989 sur le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination (avec annexes)"
 lang: "fr"
-version: "2014-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20140527/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20140527-fr-pdf-a.pdf"
+version: "2015-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20150121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20150121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclue à Bâle le 22 mars 1989
 Instrument de ratification déposé par la Suisse le 31 janvier 1990
 Entrée en vigueur pour la Suisse le 5 mai 1992
 
-(Etat le 27 mai 2014)
+(Etat le 21 janvier 2015)
 
 Préambule
 Les Parties à la présente Convention,
@@ -167,7 +167,8 @@ d’élimination.
 3.
 
 On entend par «mouvement transfrontière» tout mouvement de déchets dangereux ou d’autres déchets en provenance d’une zone relevant de la compétence nationale d’un Etat et à destination d’une zone relevant de la compétence nationale d’un autre Etat, ou en transit par cette zone, ou d’une zone ne
-relevant de la compétence nationale d’aucun Etat, ou en transit par cette zone, pour autant que deux Etats au moins soient concernés par le mouvement.
+relevant de la compétence nationale d’aucun Etat, ou en transit par cette
+zone, pour autant que deux Etats au moins soient concernés par le mouvement.
 
 4.
 
@@ -209,7 +210,6 @@ l’environnement.
 
 10. On entend par «Etat d’exportation» toute Partie d’où est prévu le déclenchement ou où est déclenché un mouvement transfrontière de déchets dangereux
 ou d’autres déchets.
-
 4
 
 Contrôle des mouvements transfrontières de déchets dangereux
@@ -371,7 +371,8 @@ dûment tenu compte des pratiques internationalement admises en la matière;
 c)
 
 Exige que les déchets dangereux et d’autres déchets soient accompagnés
-d’un document de mouvement depuis le lieu d’origine du mouvement jusqu’au lieu d’élimination.
+d’un document de mouvement depuis le lieu d’origine du mouvement
+jusqu’au lieu d’élimination.
 
 7
 
@@ -397,8 +398,7 @@ industries de recyclage ou de récupération de l’Etat d’importation; ou
 c)
 
 Si le mouvement transfrontière en question est conforme à d’autres critères
-qui seront fixés par les Parties pour autant que ceux-ci ne soient pas en
-contradiction avec les objectifs de la présente Convention.
+qui seront fixés par les Parties pour autant que ceux-ci ne soient pas en contradiction avec les objectifs de la présente Convention.
 
 10. L’obligation, aux termes de la présente Convention, des Etats producteurs de
 déchets dangereux et d’autres déchets d’exiger que les déchets soient traités selon
@@ -451,7 +451,9 @@ Mouvements transfrontières entre Parties
 
 1. L’Etat d’exportation informe par écrit, par l’intermédiaire de l’autorité compétente de l’Etat d’exportation, l’autorité compétente des Etats concernés de tout mouvement transfrontière de déchets dangereux ou d’autres déchets envisagé, ou exige
 du producteur ou de l’exportateur qu’il le fasse. Ces notifications doivent contenir
-les déclarations et renseignements spécifiés à l’annexe V–A, rédigés dans une langue acceptable pour l’Etat d’importation. Une seule notification est envoyée à chacun des Etats concernés.
+les déclarations et renseignements spécifiés à l’annexe V–A, rédigés dans une
+langue acceptable pour l’Etat d’importation. Une seule notification est envoyée à
+chacun des Etats concernés.
 2. L’Etat d’importation accuse par écrit réception de la notification à celui qui l’a
 donnée en consentant au mouvement avec ou sans réserve, ou en refusant l’autorisation de procéder au mouvement, ou en demandant un complément d’information.
 Une copie de la réponse définitive de l’Etat d’importation est envoyée aux autorités
@@ -634,7 +636,8 @@ Coopération internationale
 
 a)
 
-Communiquent sur demande des renseignements, sur base bilatérale ou multilatérale, en vue d’encourager la gestion écologiquement rationnelle des déchets dangereux et d’autres déchets, y compris par l’harmonisation des normes et pratiques techniques visant à une bonne gestion des déchets dangereux et d’autres déchets;
+Communiquent sur demande des renseignements, sur base bilatérale ou multilatérale, en vue d’encourager la gestion écologiquement rationnelle des déchets dangereux et d’autres déchets, y compris par l’harmonisation des
+normes et pratiques techniques visant à une bonne gestion des déchets dangereux et d’autres déchets;
 
 b)
 
@@ -660,7 +663,8 @@ de celles qui auraient besoin d’une aide technique dans ce domaine et en ferai
 
 e)
 
-Coopèrent à la mise au point de directives techniques et/ou de codes de bonne pratique appropriés.
+Coopèrent à la mise au point de directives techniques et/ou de codes de
+bonne pratique appropriés.
 
 3. Les Parties utiliseront les moyens appropriés pour coopérer afin d’aider les pays
 en développement à appliquer les dispositions contenues dans les al. a), b), c) et d)
@@ -678,9 +682,7 @@ prescrite dans la présente Convention. Ces accords ou arrangements doivent éno
 des dispositions qui ne sont pas moins écologiquement rationnelles que celles prévues dans la présente Convention, compte tenu notamment des intérêts des pays en
 développement.
 2. Les Parties notifient au Secrétariat tout accord ou arrangement bilatéral, multilatéral ou régional visé au paragraphe 1, ainsi que ceux qu’ils ont conclus avant l’entrée en vigueur à leur égard de la présente Convention aux fins de contrôler les mouvements transfrontières de déchets dangereux et d’autres déchets qui se déroulent
-entièrement entre les Parties auxdits accords. Les dispositions de la présente
-Convention sont sans effet sur les mouvements transfrontières conformes à de tels
-accords, à condition que ceux-ci soient compatibles avec la gestion écologiquement
+entièrement entre les Parties auxdits accords. Les dispositions de la présente Convention sont sans effet sur les mouvements transfrontières conformes à de tels accords, à condition que ceux-ci soient compatibles avec la gestion écologiquement
 rationnelle des déchets dangereux et d’autres déchets tel que prescrit dans la présente Convention.
 Art. 12
 
@@ -743,7 +745,8 @@ précédente contenant les renseignements suivants:
 
 a)
 
-Les autorités compétentes et les correspondants qui ont été désignés par elles, conformément à l’art. 5;
+Les autorités compétentes et les correspondants qui ont été désignés par
+elles, conformément à l’art. 5;
 
 b)
 
@@ -931,8 +934,7 @@ celles-ci des informations sur:
 – les sources de conseils et de services d’expert; et
 – les ressources disponibles
 pour les aider, sur leur demande, dans des domaines tels que:
-– l’administration du système de notification prévue par la présente
-Convention;
+– l’administration du système de notification prévue par la présente Convention;
 – la gestion des déchets dangereux et d’autres déchets;
 – les techniques écologiquement rationnelles se rapportant aux déchets
 dangereux et d’autres déchets telles que les techniques peu polluantes et
@@ -949,11 +951,13 @@ Protection de l’équilibre écologique
 
 h)
 
-Communiquer aux Parties, sur leur demande, les renseignements sur les
-consultants ou bureaux d’études ayant les compétences techniques requises
-en la matière qui pourront les aider à examiner une notification de mouvement transfrontière, à vérifier qu’une expédition de déchets dangereux et
-d’autres déchets est conforme à la notification pertinente et/ou que les installations proposées pour l’élimination des déchets dangereux ou d’autres déchets sont écologiquement rationnelles, lorsqu’elles ont des raisons de croire
-que les déchets en question ne feront pas l’objet d’une gestion écologiquement rationnelle. Tout examen de ce genre ne serait pas à la charge du Secrétariat;
+Communiquer aux Parties, sur leur demande, les renseignements sur les consultants ou bureaux d’études ayant les compétences techniques requises en la
+matière qui pourront les aider à examiner une notification de mouvement
+transfrontière, à vérifier qu’une expédition de déchets dangereux et d’autres
+déchets est conforme à la notification pertinente et/ou que les installations
+proposées pour l’élimination des déchets dangereux ou d’autres déchets sont
+écologiquement rationnelles, lorsqu’elles ont des raisons de croire que les
+déchets en question ne feront pas l’objet d’une gestion écologiquement rationnelle. Tout examen de ce genre ne serait pas à la charge du Secrétariat;
 
 i)
 
@@ -1039,8 +1043,8 @@ la présente Convention ou à l’un des protocoles auxquels elle est Partie en
 donne par écrit notification au Dépositaire dans les six mois qui suivent la
 date de communication de l’adoption par le Dépositaire. Ce dernier informe
 sans délai toutes les Parties de toute notification reçue. Une Partie peut à tout
-moment accepter une annexe à laquelle elle avait déclaré précédemment faire objection, et cette annexe entre alors en vigueur à l’égard de cette Partie;
-
+moment accepter une annexe à laquelle elle avait déclaré précédemment
+faire objection, et cette annexe entre alors en vigueur à l’égard de cette Partie;
 19
 
 0.814.05
@@ -1639,9 +1643,7 @@ quelque moyen que ce soit, à une autre substance, par exemple
 un produit de lixiviation, qui possède l’une des caractéristiques
 énumérées ci-dessus.
 
-*
-
-Cette numérotation correspond au système de classification de danger adopté dans
+* Cette numérotation correspond au système de classification de danger adopté dans
 les recommandations des Nations Unies pour le transport des marchandises dangereuses
 (ST/SG/AC.10/1/Rev. 5, Nations Unies, New York, 1988).
 
@@ -2141,13 +2143,12 @@ Les déchets qui figurent dans la présente annexe sont considérés comme des d
 dangereux en vertu de l’al. a) du par. 1 de l’art. 1 de la Convention et l’inscription
 d’un déchet dans la présente annexe n’exclut pas le recours à l’annexe III pour
 démontrer que ledit déchet n’est pas dangereux.
+
 A1
 
 Déchets de métaux et déchets contentant des métaux
 
-A1010
-
-Déchets de métaux et déchets constitués d’alliages d’un ou plusieurs des
+A1010 Déchets de métaux et déchets constitués d’alliages d’un ou plusieurs des
 métaux suivants:
 – antimoine
 – arsenic
@@ -2159,10 +2160,7 @@ métaux suivants:
 – tellure
 – thallium
 à l’exception des déchets de ce type inscrits sur la liste B.
-
-A1020
-
-Déchets, à l’exception des déchets de métaux sous forme massive, ayant
+A1020 Déchets, à l’exception des déchets de métaux sous forme massive, ayant
 comme constituants ou contaminants l’une des substances suivantes:
 – antimoine; composés de l’antimoine
 – béryllium; composés du béryllium
@@ -2170,28 +2168,11 @@ comme constituants ou contaminants l’une des substances suivantes:
 – plomb; composés du plomb
 – sélénium; composés du sélénium
 – tellure; composés du tellure
-
-A1030
-
-Déchets ayant comme constituants ou contaminants l’une des substances
+A1030 Déchets ayant comme constituants ou contaminants l’une des substances
 suivantes:
 – arsenic; composés de l’arsenic
 – mercure; composés du mercure
 – thallium; composés du thallium
-
-A1040
-
-Déchets ayant comme constituants des:
-– métaux carbonyles
-– composés du chrome hexavalent
-
-A1050
-
-Boues de galvanisation
-
-A1060
-
-Liqueurs provenant du décapage des métaux
 
 5
 
@@ -2204,76 +2185,37 @@ vigueur les 26 fév., 8 avril et 28 août 2008 (RO 2009 5063).
 
 Protection de l’équilibre écologique
 
-A1070
-
-Résidus de lixiviation du traitement du zinc, poussières et boues telles que
+A1040 Déchets ayant comme constituants des:
+– métaux carbonyles
+– composés du chrome hexavalent
+A1050 Boues de galvanisation
+A1060 Liqueurs provenant du décapage des métaux
+A1070 Résidus de lixiviation du traitement du zinc, poussières et boues telles que
 jarosite, hématite, etc.
-
-A1080
-
-Déchets de zinc ne figurant pas sur la liste B et contenant du plomb et du
+A1080 Déchets de zinc ne figurant pas sur la liste B et contenant du plomb et du
 cadmium à des concentrations suffisantes pour qu’ils présentent l’une des
 caractéristiques de l’annexe III
-
-A1090
-
-Cendres provenant de l’incinération de fils de cuivre isolés
-
-A1100
-
-Poussières et résidus provenant des systèmes d’épuration des fumées des
+A1090 Cendres provenant de l’incinération de fils de cuivre isolés
+A1100 Poussières et résidus provenant des systèmes d’épuration des fumées des
 fonderies de cuivre
-
-A1110
-
-Solutions électrolytiques usagées provenant des opérations d’affinage
-électrolytique et d’électrorécupération du cuivre
-
-A1120
-
-Boues résiduaires, à l’exception des boues anodiques, provenant des
-systèmes de purification de l’électrolyte dans les opérations d’affinage
-électrolytique et d’électrorécupération du cuivre
-
-A1130
-
-Solutions de décapage contenant du cuivre dissout
-
-A1140
-
-Catalyseurs usagés à base de chlorure de cuivre et de cyanure de cuivre
-
-A1150
-
-Cendres de métaux précieux provenant de l’incinération de circuits
-imprimés ne figurant pas sur la liste B6
-
-A1160
-
-Déchets d’accumulateurs électriques au plomb et à l’acide, entiers ou
-concassés
-
-A1170
-
-Accumulateurs électriques et piles usagés non triés, à l’exception des
-mélanges ne contenant que des accumulateurs électriques et piles usagés
-figurant sur la liste B. Accumulateurs électriques et piles usagés ne
-figurant pas sur la liste B et contenant des constituants mentionnés à
-l’annexe I dans une proportion qui les rend dangereux
-
-A1180
-
-Assemblages électriques et électroniques usagés ou sous forme de débris7
-contenant des éléments tels que les accumulateurs et autres piles figurant
-sur la liste A, les interrupteurs à mercure, les verres provenant de tubes
-cathodiques, les autres verres activés, les condensateurs à PCB, ou contaminés par les constituants figurant à l’annexe I (comme le cadmium, le
-mercure, le plomb, les diphényles polychlorés, etc.) dans une proportion
-telle qu’ils présentent l’une des caractéristiques de danger énumérées à
-l’annexe III [voir rubrique correspondante de la liste B (B1110)]8
+A1110 Solutions électrolytiques usagées provenant des opérations d’affinage électrolytique et d’électrorécupération du cuivre
+A1120 Boues résiduaires, à l’exception des boues anodiques, provenant des systèmes de purification de l’électrolyte dans les opérations d’affinage électrolytique et d’électrorécupération du cuivre
+A1130 Solutions de décapage contenant du cuivre dissout
+A1140 Catalyseurs usagés à base de chlorure de cuivre et de cyanure de cuivre
+A1150 Cendres de métaux précieux provenant de l’incinération de circuits imprimés
+ne figurant pas sur la liste B6
+A1160 Déchets d’accumulateurs électriques au plomb et à l’acide, entiers ou concassés
+A1170 Accumulateurs électriques et piles usagés non triés, à l’exception des mélanges ne contenant que des accumulateurs électriques et piles usagés figurant sur la liste B. Accumulateurs électriques et piles usagés ne figurant pas
+sur la liste B et contenant des constituants mentionnés à l’annexe I dans une
+proportion qui les rend dangereux
+A1180 Assemblages électriques et électroniques usagés ou sous forme de débris7
+contenant des éléments tels que les accumulateurs et autres piles figurant sur
+la liste A, les interrupteurs à mercure, les verres provenant de tubes cathodiques, les autres verres activés, les condensateurs à PCB, ou contaminés par
+les constituants figurant à l’annexe I (comme le cadmium, le mercure, le
+plomb, les diphényles polychlorés, etc.) dans une proportion telle qu’ils pré-
 
 6
 7
-8
 
 40
 
@@ -2281,102 +2223,55 @@ Il est à noter que la rubrique correspondante de la liste B (B1160) ne prévoit
 d’exceptions.
 Cette rubrique n’inclut pas les déchets agglomérés provenant de la production d’énergie
 électrique.
-Concentration de PCB égale ou supérieure à 50 mg/kg.
 
 Contrôle des mouvements transfrontières de déchets dangereux
 et de leur élimination. Conv. de Bâle
 
 0.814.05
 
-A1190
-
-Déchets de câbles métalliques revêtus de matières plastiques ou isolés par
-des matières plastiques, ou contaminés par du goudron, des PCB9, du
-plomb, du cadmium, d’autres composés organohalogénés ou d’autres
-constituants de l’Annexe I au point de présenter les caractéristiques de
-l’Annexe III
+sentent l’une des caractéristiques de danger énumérées à l’annexe III [voir
+rubrique correspondante de la liste B (B1110)]8
+A1190 Déchets de câbles métalliques revêtus de matières plastiques ou isolés par
+des matières plastiques, ou contaminés par du goudron, des PCB9, du plomb,
+du cadmium, d’autres composés organohalogénés ou d’autres constituants de
+l’Annexe I au point de présenter les caractéristiques de l’Annexe III
 
 A2
 
 Déchets ayant principalement des constituants inorganiques qui
 pourraient contenir des métaux et des matières organiques
 
-A2010
-
-Débris de verre provenant de tubes cathodiques et d’autres verres activés
-
-A2020
-
-Déchets de composés inorganiques du fluor sous forme de liquides ou
-de boues à l’exception de ceux figurant sur la liste B
-
-A2030
-
-Catalyseurs usagés, à l’exception de ceux figurant sur la liste B
-
-A2040
-
-Déchets de gypse provenant de procédés chimiques industriels,
-possédant des constituants figurant à l’annexe I dans une proportion telle
-qu’ils présentent l’une des caractéristiques de danger énumérées à
-l’annexe III [voir rubrique correspondante de la liste B (B2080)]
-
-A2050
-
-Déchets d’amiante (poussières et fibres)
-
-A2060
-
-Cendres volantes de centrales électriques alimentées au charbon,
-contenant des substances citées à l’annexe I à des concentrations
-suffisantes pour qu’elles présentent l’une des caractéristiques de danger
-énumérées à l’annexe III [voir rubrique correspondante de la liste B
-(B2050)]
+A2010 Débris de verre provenant de tubes cathodiques et d’autres verres activés
+A2020 Déchets de composés inorganiques du fluor sous forme de liquides ou de
+boues à l’exception de ceux figurant sur la liste B
+A2030 Catalyseurs usagés, à l’exception de ceux figurant sur la liste B
+A2040 Déchets de gypse provenant de procédés chimiques industriels, possédant
+des constituants figurant à l’annexe I dans une proportion telle qu’ils présentent l’une des caractéristiques de danger énumérées à l’annexe III [voir rubrique correspondante de la liste B (B2080)]
+A2050 Déchets d’amiante (poussières et fibres)
+A2060 Cendres volantes de centrales électriques alimentées au charbon, contenant
+des substances citées à l’annexe I à des concentrations suffisantes pour
+qu’elles présentent l’une des caractéristiques de danger énumérées à
+l’annexe III [voir rubrique correspondante de la liste B (B2050)]
 
 A3
 
-Déchets ayant principalement des constituants organiques,
-et pouvant contenir des métaux et des matières inorganiques
+Déchets ayant principalement des constituants organiques, et
+pouvant contenir des métaux et des matières inorganiques
 
-A3010
-
-Résidus de la production ou du traitement du coke et du bitume de pétrole
-
-A3020
-
-Déchets d’huiles minérales impropres à l’usage initialement prévu
-
-A3030
-
-Déchets contenant, consistant en, ou contaminés par des boues de
-composés antidétonants au plomb
-
-A3040
-
-Déchets de fluides thermiques (transfert calorifique)
-
-A3050
-
-Déchets issus de la production, de la préparation et de l’utilisation de
-résines, de latex, de plastifiants, de colles ou adhésifs, à l’exception de
-ceux figurant sur la liste B [voir rubrique correspondante de la liste B
-(B4020)]
-
-A3060
-
-Déchets de nitrocellulose
-
-A3070
-
-Déchets de phénols et composés phénolés, y compris les chlorophénols,
-sous forme de liquides ou de boues
-
-A3080
-
-Déchets d’éthers, à l’exception de ceux figurant sur la liste B
-
+A3010 Résidus de la production ou du traitement du coke et du bitume de pétrole
+A3020 Déchets d’huiles minérales impropres à l’usage initialement prévu
+A3030 Déchets contenant, consistant en, ou contaminés par des boues de composés
+antidétonants au plomb
+A3040 Déchets de fluides thermiques (transfert calorifique)
+A3050 Déchets issus de la production, de la préparation et de l’utilisation de résines, de latex, de plastifiants, de colles ou adhésifs, à l’exception de ceux
+figurant sur la liste B [voir rubrique correspondante de la liste B (B4020)]
+A3060 Déchets de nitrocellulose
+A3070 Déchets de phénols et composés phénolés, y compris les chlorophénols, sous
+forme de liquides ou de boues
+8
 9
 
+Concentration de PCB égale ou supérieure à 50 mg/kg.
 Les concentrations de PCB sont de 50 mg/kg ou plus.
 
 41
@@ -2385,70 +2280,31 @@ Les concentrations de PCB sont de 50 mg/kg ou plus.
 
 Protection de l’équilibre écologique
 
-A3090
-
-Déchets de sciures, cendres, boues et farines de cuir contenant des
-composés de chrome hexavalent ou des biocides [voir rubrique
-correspondante de la liste B (B3100)]
-
-A3100
-
-Rognures et autres déchets de cuir naturel ou de cuir reconstitué, non
-utilisables pour la fabrication d’ouvrages en cuir, contenant des composés
-de chrome hexavalent ou des biocides[voir rubrique correspondante de la
-liste B (B3090)]
-
-A3110
-
-Déchets de pelleterie contenant des composés de chrome hexavalent,
-des biocides ou des substances infectieuses [voir rubrique correspondante
-de la liste B (B3110)]
-
-A3120
-
-Fraction légère des résidus de broyage
-
-A3130
-
-Déchets de composés organiques du phosphore
-
-A3140
-
-Déchets de solvants organiques non-halogénés, autres que ceux spécifiés
-sur la liste B
-
-A3150
-
-Déchets de solvants organiques halogénés
-
-A3160
-
-Résidus de distillation non-aqueux, halogénés ou non-halogénés, issus
+A3080 Déchets d’éthers, à l’exception de ceux figurant sur la liste B
+A3090 Déchets de sciures, cendres, boues et farines de cuir contenant des composés
+de chrome hexavalent ou des biocides [voir rubrique correspondante de la
+liste B (B3100)]
+A3100 Rognures et autres déchets de cuir naturel ou de cuir reconstitué, non utilisables pour la fabrication d’ouvrages en cuir, contenant des composés de
+chrome hexavalent ou des biocides[voir rubrique correspondante de la liste
+B (B3090)]
+A3110 Déchets de pelleterie contenant des composés de chrome hexavalent, des
+biocides ou des substances infectieuses [voir rubrique correspondante de la
+liste B (B3110)]
+A3120 Fraction légère des résidus de broyage
+A3130 Déchets de composés organiques du phosphore
+A3140 Déchets de solvants organiques non-halogénés, autres que ceux spécifiés sur
+la liste B
+A3150 Déchets de solvants organiques halogénés
+A3160 Résidus de distillation non-aqueux, halogénés ou non-halogénés, issus
 d’opérations de récupération de solvants organiques
-
-A3170
-
-Déchets provenant de la production d’hydrocarbures aliphatiques
-halogénés (tels que le chlorométhane, le dichloréthane, le chlorure de
-vinyle, le chlorure de vinylidène, le chlorure d’allyle et l’épichlorhydrine)
-
-A3180
-
-Déchets, substances et articles contenant, consistant en, ou contaminés par
-des biphényles polychlorés (PCB), des terphényles polychlorés (PCT),
-du naphtalène polychloré (PCN) ou des biphényles polybromés (PBB),
-y compris tout composé polybromé analogue ayant une concentration
-égale ou supérieure à 50 mg/kg10
-
-A3190
-
-Déchets bitumineux (à l’exclusion des ciments asphaltiques) provenant du
-raffinage, de la distillation et de tout traitement pyrolitique de matières
-organiques
-
-A3200
-
-Enrobés contenant du goudron et provenant de la construction et de
+A3170 Déchets provenant de la production d’hydrocarbures aliphatiques halogénés
+(tels que le chlorométhane, le dichloréthane, le chlorure de vinyle, le chlorure de vinylidène, le chlorure d’allyle et l’épichlorhydrine)
+A3180 Déchets, substances et articles contenant, consistant en, ou contaminés par
+des biphényles polychlorés (PCB), des terphényles polychlorés (PCT), du
+naphtalène polychloré (PCN) ou des biphényles polybromés (PBB), y compris tout composé polybromé analogue ayant une concentration égale ou supérieure à 50 mg/kg10
+A3190 Déchets bitumineux (à l’exclusion des ciments asphaltiques) provenant du
+raffinage, de la distillation et de tout traitement pyrolitique de matières organiques
+A3200 Enrobés contenant du goudron et provenant de la construction et de
 l’entretien des routes (voir rubrique correspondante de la liste B - B2130)
 
 A4
@@ -2456,10 +2312,7 @@ A4
 Déchets pouvant contenir des constituants inorganiques ou
 organiques
 
-A4010
-
-Déchets issus de la production, de la préparation et de l’utilisation de
-produits pharmaceutiques, à l’exception de ceux figurant sur la liste B
+A4010 Déchets issus de la production, de la préparation et de l’utilisation de produits pharmaceutiques, à l’exception de ceux figurant sur la liste B
 
 10
 
@@ -2474,77 +2327,34 @@ et de leur élimination. Conv. de Bâle
 
 0.814.05
 
-A4020
-
-Déchets hospitaliers et apparentés, c’est-à-dire déchets provenant des
-soins médicaux, infirmiers, dentaires, vétérinaires ou autres pratiques
-analogues, et déchets produits dans les hôpitaux ou autres établissements
-apparentés lors de l’examen ou du traitement des patients ou lors des
-travaux de recherche
-
-A4030
-
-Déchets issus de la production, de la préparation et de l’utilisation de
-biocides et de produits phytopharmaceutiques, y compris les déchets de
-pesticides et d’herbicides non conformes aux spécifications, périmés11 ou
-impropres à l’usage initialement prévu
-
-A4040
-
-Déchets issus de la fabrication, de la préparation et de l’utilisation de
-produits chimiques destinés à la préservation du bois12
-
-A4050
-
-Déchets contenant, consistant en ou contaminés par l’une des substances
+A4020 Déchets hospitaliers et apparentés, c’est-à-dire déchets provenant des soins
+médicaux, infirmiers, dentaires, vétérinaires ou autres pratiques analogues,
+et déchets produits dans les hôpitaux ou autres établissements apparentés
+lors de l’examen ou du traitement des patients ou lors des travaux de recherche
+A4030 Déchets issus de la production, de la préparation et de l’utilisation de biocides et de produits phytopharmaceutiques, y compris les déchets de pesticides et d’herbicides non conformes aux spécifications, périmés11 ou impropres à l’usage initialement prévu
+A4040 Déchets issus de la fabrication, de la préparation et de l’utilisation de produits chimiques destinés à la préservation du bois12
+A4050 Déchets contenant, consistant en ou contaminés par l’une des substances
 suivantes:
 – cyanures inorganiques, excepté les résidus des métaux précieux sous
 forme solide et présentant des traces de cyanures inorganiques
 – cyanures organiques
-
-A4060
-
-Déchets de mélanges et/ou émulsions huile/eau ou hydrocarbure/eau
-
-A4070
-
-Déchets provenant de la production, de la préparation et de l’utilisation
-d’encres, de colorants, de pigments, de peintures, de laques ou de vernis,
-excepté ceux qui figurent sur la liste B [voir rubrique correspondante de la
-liste B (B4010)]
-
-A4080
-
-Déchets à caractère explosible (à l’exception de ceux qui figurent sur la
-liste B)
-
-A4090
-
-Déchets de solutions acides ou basiques, autres que celles qui figurent
-dans la rubrique correspondante de la liste B (B2120)
-
-A4100
-
-Déchets provenant des installations industrielles antipollution d’épuration
-des rejets gazeux industriels, à l’exception de ceux qui figurent sur la liste
-B
-
-A4110
-
-Déchets contenant, consistant en, ou contaminés par l’une des substances
+A4060 Déchets de mélanges et/ou émulsions huile/eau ou hydrocarbure/eau
+A4070 Déchets provenant de la production, de la préparation et de l’utilisation
+d’encres, de colorants, de pigments, de peintures, de laques ou de vernis, excepté ceux qui figurent sur la liste B [voir rubrique correspondante de la liste
+B (B4010)]
+A4080 Déchets à caractère explosible (à l’exception de ceux qui figurent sur la liste
+B)
+A4090 Déchets de solutions acides ou basiques, autres que celles qui figurent dans
+la rubrique correspondante de la liste B (B2120)
+A4100 Déchets provenant des installations industrielles antipollution d’épuration
+des rejets gazeux industriels, à l’exception de ceux qui figurent sur la liste B
+A4110 Déchets contenant, consistant en, ou contaminés par l’une des substances
 suivantes:
 – tout produit de la famille des polychlorodibenzofuranes
 – tout produit de la famille des polychlorodibenzo-p-dioxines
-
-A4120
-
-Déchets contenant, consistant en, ou contaminés par des peroxydes
-
-A4130
-
-Déchets d’emballages et de récipients contenant des substances de
-l’annexe I à des concentrations suffisantes pour qu’ils présentent l’une des
-caractéristiques de danger figurant à l’annexe III
+A4120 Déchets contenant, consistant en, ou contaminés par des peroxydes
+A4130 Déchets d’emballages et de récipients contenant des substances de l’annexe I
+à des concentrations suffisantes pour qu’ils présentent l’une des caractéristiques de danger figurant à l’annexe III
 
 11
 12
@@ -2560,21 +2370,12 @@ préservation.
 
 Protection de l’équilibre écologique
 
-A4140
-
-Déchets consistant en, ou contenant des produits chimiques non
-conformes aux spécifications ou périmés13, appartenant aux catégories de
-l’annexe I et ayant les caractéristiques de danger figurant à l’annexe III
-
-A4150
-
-Déchets de substances chimiques provenant d’activités de recherchedéveloppement ou d’enseignement, non identifiés et/ou nouveaux et dont
-les effets sur l’homme et/ou sur l’environnement ne sont pas connus
-
-A4160
-
-Charbon actif usagé ne figurant pas sur la liste B
-[voir rubrique correspondante de la liste B (B2060)]
+A4140 Déchets consistant en, ou contenant des produits chimiques non conformes
+aux spécifications ou périmés13, appartenant aux catégories de l’annexe I et
+ayant les caractéristiques de danger figurant à l’annexe III
+A4150 Déchets de substances chimiques provenant d’activités de recherchedéveloppement ou d’enseignement, non identifiés et/ou nouveaux et dont les
+effets sur l’homme et/ou sur l’environnement ne sont pas connus
+A4160 Charbon actif usagé ne figurant pas sur la liste B [voir rubrique correspondante de la liste B (B2060)]
 
 13
 
@@ -2595,14 +2396,12 @@ Les déchets qui figurent dans la présente annexe ne sont pas couverts par l’
 par. 1 de l’art. 1 de la Convention, à moins qu’ils ne contiennent des matières de
 l’annexe I à des concentrations telles qu’ils présentent une caractéristique de danger
 figurant à l’annexe III.
+
 B1
 
 Déchets métalliques et déchets contenant des métaux
 
-B1010
-
-Déchets de métaux et de leurs alliages sous forme métallique,
-non dispersible:
+B1010 Déchets de métaux et de leurs alliages sous forme métallique, non dispersible:
 – métaux précieux (or, argent, groupe du platine, le mercure étant exclu)
 – débris de fer et d’acier
 – débris de chrome
@@ -2625,18 +2424,8 @@ non dispersible:
 – débris de hafnium, indium, niobium, rhénium et gallium
 – débris de thorium
 – débris de terres rares
-
-B1020
-
-Débris purs et non contaminés des métaux suivants, y compris leurs
-alliages, sous forme finie (feuilles, tôles, poutrelles, barres/tiges, etc.):
-– débris d’antimoine
-– débris de béryllium
-– débris de cadmium
-– débris de plomb (à l’exception des accumulateurs électriques au plomb
-et à l’acide)
-– débris de sélénium
-
+B1020 Débris purs et non contaminés des métaux suivants, y compris leurs alliages,
+sous forme finie (feuilles, tôles, poutrelles, barres/tiges, etc.):
 14
 
 Introduite par la D VII/19 (RO 2007 197). Mise à jour selon les corrections entrées en
@@ -2649,69 +2438,46 @@ vigueur depuis le 27 mai 2014 (RO 2014 2617).
 
 Protection de l’équilibre écologique
 
-– débris de tellure
-B1030
+–
+–
+–
+–
 
-Résidus contenant des métaux réfractaires
+débris d’antimoine
+débris de béryllium
+débris de cadmium
+débris de plomb (à l’exception des accumulateurs électriques au plomb
+et à l’acide)
+débris de sélénium
+débris de tellure
 
-B1031
+–
+–
 
-Déchets de métaux et d’alliages constitués d’un ou plusieurs des métaux
+B1030 Résidus contenant des métaux réfractaires
+B1031 Déchets de métaux et d’alliages constitués d’un ou plusieurs des métaux
 suivants: molybdène, tungstène, titane, tantale, niobium et rhénium sous
 forme métallique dispersible (poudre métallique), à l’exception de déchets
-tels que ceux spécifiés dans la liste A, à la rubrique A1050 – boues de
-galvanisation
-
-B1040
-
-Débris d’assemblages provenant de générateurs électriques, non
-contaminés par des huiles lubrifiantes, des PCB ou des PCT au point
-de devenir dangereux
-
-B1050
-
-Débris de métaux non-ferreux mélangés (fractions lourdes) dépourvus
-de constituants figurant à l’annexe I à des concentrations telles qu’ils
-présentent l’une des caractéristiques de danger figurant à l’annexe III15
-
-B1060
-
-Déchets de sélénium et de tellure sous forme de métal élémentaire,
-y compris les poudres
-
-B1070
-
-Déchets de cuivre et d’alliages de cuivre sous forme dispersible, sauf s’ils
+tels que ceux spécifiés dans la liste A, à la rubrique A1050 – boues de galvanisation
+B1040 Débris d’assemblages provenant de générateurs électriques, non contaminés
+par des huiles lubrifiantes, des PCB ou des PCT au point de devenir dangereux
+B1050 Débris de métaux non-ferreux mélangés (fractions lourdes) dépourvus de
+constituants figurant à l’annexe I à des concentrations telles qu’ils présentent
+l’une des caractéristiques de danger figurant à l’annexe III15
+B1060 Déchets de sélénium et de tellure sous forme de métal élémentaire, y compris les poudres
+B1070 Déchets de cuivre et d’alliages de cuivre sous forme dispersible, sauf s’ils
 possèdent des constituants figurant à l’annexe I à des concentrations telles
-qu’ils présentent l’une des caractéristiques de danger figurant à l’annexe
-III
-
-B1080
-
-Cendres et résidus de zinc, y compris résidus d’alliages de zinc sous forme
-dispersible, sauf s’ils contiennent des constituants de l’annexe I à des
-concentrations telles qu’ils puissent avoir l’une des caractéristiques de
-danger figurant à l’annexe III16
-
-B1090
-
-Accumulateurs électriques et piles usagés conformes à certaines
-spécifications, à l’exception de ceux contenant du plomb, du cadmium
-ou du mercure
-
-B1100
-
-Déchets contenant des métaux et provenant de la fonte, de la fusion et
-de l’affinage des métaux:
+qu’ils présentent l’une des caractéristiques de danger figurant à l’annexe III
+B1080 Cendres et résidus de zinc, y compris résidus d’alliages de zinc sous forme
+dispersible, sauf s’ils contiennent des constituants de l’annexe I à des concentrations telles qu’ils puissent avoir l’une des caractéristiques de danger
+figurant à l’annexe III16
+B1090 Accumulateurs électriques et piles usagés conformes à certaines spécifications, à l’exception de ceux contenant du plomb, du cadmium ou du mercure
+B1100 Déchets contenant des métaux et provenant de la fonte, de la fusion et de
+l’affinage des métaux:
 – Mattes de galvanisation
 – Ecumes et laitiers de zinc
 – mattes de surface de la galvanisation (> 90 % Zn)
 – mattes de fonds de la galvanisation (> 92 % Zn)
-– laitiers de fonderie sous pression (> 85 % Zn)
-– laitiers provenant de la galvanisation à chaud (procédé discontinu)
-(> 92 % Zn)
-– résidus provenant de l’écumage du zinc
-
 15
 
 16
@@ -2731,41 +2497,43 @@ et de leur élimination. Conv. de Bâle
 
 0.814.05
 
-– Résidus provenant de l’écumage de l’aluminium, à l’exception des
-scories salées
-– Scories provenant du traitement du cuivre destinées à un affinage
-ultérieur, ne contenant pas d’arsenic, de plomb ni de cadmium, au point
-de présenter l’une des caractéristiques de danger figurant à l’annexe III
-– Déchets de revêtements réfractaires, y compris les creusets, issus
-de la fusion du cuivre
-– Scories provenant du traitement des métaux précieux et destinées à
-un affinage ultérieur
-– Scories d’étain contenant du tantale, contenant moins de 0,5 % d’étain
-B1110
+–
+–
 
-Assemblages électriques et électroniques:
+–
+–
+–
+–
+–
+
+laitiers de fonderie sous pression (> 85 % Zn)
+laitiers provenant de la galvanisation à chaud (procédé discontinu)
+(> 92 % Zn)
+– résidus provenant de l’écumage du zinc
+Résidus provenant de l’écumage de l’aluminium, à l’exception des scories salées
+Scories provenant du traitement du cuivre destinées à un affinage ultérieur, ne contenant pas d’arsenic, de plomb ni de cadmium, au point de
+présenter l’une des caractéristiques de danger figurant à l’annexe III
+Déchets de revêtements réfractaires, y compris les creusets, issus de la
+fusion du cuivre
+Scories provenant du traitement des métaux précieux et destinées à un
+affinage ultérieur
+Scories d’étain contenant du tantale, contenant moins de 0,5 % d’étain
+
+B1110 Assemblages électriques et électroniques:
 – Assemblages électroniques constitués uniquement de métaux ou
 d’alliages
-– Déchets et débris d’assemblages électriques et électroniques17
-(y compris les circuits imprimés) ne contenant pas d’éléments tels que
-les accumulateurs et autres piles mentionnés sur la liste A, les interrupteurs au mercure, les verres de tubes cathodiques, les autres verres
-activés, et les condensateurs au PCB, ou non contaminés par les
-constituants figurant à l’annexe I (tels que cadmium, mercure, plomb,
-polychlorobiphényles, etc.) ou purifiés de ces constituants, au point de
-ne présenter aucune des caractéristiques figurant à l’annexe III [voir
-rubrique correspondante de la liste A (A1180)]
+– Déchets et débris d’assemblages électriques et électroniques17 (y compris les circuits imprimés) ne contenant pas d’éléments tels que les accumulateurs et autres piles mentionnés sur la liste A, les interrupteurs
+au mercure, les verres de tubes cathodiques, les autres verres activés, et
+les condensateurs au PCB, ou non contaminés par les constituants figurant à l’annexe I (tels que cadmium, mercure, plomb, polychlorobiphényles, etc.) ou purifiés de ces constituants, au point de ne présenter aucune des caractéristiques figurant à l’annexe III [voir rubrique
+correspondante de la liste A (A1180)]
 – Assemblages électriques et électroniques (y compris circuits imprimés,
 composants et fils électriques) destinés à une réutilisation directe18 et
 non au recyclage ou à l’élimination définitive19
-
-B1115
-
-Déchets de câbles métalliques revêtus de matières plastiques ou isolés
-par des matières plastiques, non inscrits à la rubrique A - A1190, à
-l’exclusion de ceux qui sont destinés à des opérations visées à
-l’Annexe IV A ou à toute autre opération d’élimination impliquant, à
-un stade quelconque, un procédé thermique non contrôlé, tel que le
-brûlage à l’air libre
+B1115 Déchets de câbles métalliques revêtus de matières plastiques ou isolés par
+des matières plastiques, non inscrits à la rubrique A - A1190, à l’exclusion
+de ceux qui sont destinés à des opérations visées à l’Annexe IV A ou à toute
+autre opération d’élimination impliquant, à un stade quelconque, un procédé
+thermique non contrôlé, tel que le brûlage à l’air libre
 
 17
 18
@@ -2780,9 +2548,7 @@ considérées comme des déchets.
 
 47
 
-B1120
-
-Catalyseurs usagés, à l’exception des liquides utilisés comme catalyseurs,
+B1120 Catalyseurs usagés, à l’exception des liquides utilisés comme catalyseurs,
 possédant l’une des substances suivantes:
 Métaux de transition, à l’exception des
 déchets de catalyseurs (catalyseurs
@@ -2827,84 +2593,42 @@ Holmium
 Thulium
 Lutécium
 
-B1130
-
-Catalyseurs usagés épurés, contenant des métaux précieux
-
-B1140
-
-Résidus de métaux précieux sous forme solide, avec des traces de
-cyanures inorganiques
-
-B1150
-
-Déchets de métaux précieux et de leurs alliages (or, argent, groupe du
-platine, à l’exception du mercure) sous forme dispersible non liquide, avec
+B1130 Catalyseurs usagés épurés, contenant des métaux précieux
+B1140 Résidus de métaux précieux sous forme solide, avec des traces de cyanures
+inorganiques
+B1150 Déchets de métaux précieux et de leurs alliages (or, argent, groupe du platine, à l’exception du mercure) sous forme dispersible non liquide, avec
 conditionnement et étiquetage appropriés
-
-B1160
-
-Cendres de métaux précieux provenant de l’incinération de circuits
-imprimés [voir rubrique correspondante de la liste A (A1150)]
-
-B1170
-
-Cendres de métaux précieux provenant de l’incinération de pellicules
-photographiques
-
-B1180
-
-Déchets de pellicules photographiques contenant des halogénures d’argent
-et de l’argent métallique
-
-B1190
-
-Déchets de papiers photographiques contenant des halogénures d’argent et
+B1160 Cendres de métaux précieux provenant de l’incinération de circuits imprimés
+[voir rubrique correspondante de la liste A (A1150)]
+B1170 Cendres de métaux précieux provenant de l’incinération de pellicules photographiques
+B1180 Déchets de pellicules photographiques contenant des halogénures d’argent et
 de l’argent métallique
-
-B1200
-
-Laitier (scorie) granulé provenant de l’industrie sidérurgique
-
-B1210
-
-Laitiers (scories) provenant de l’industrie sidérurgique, y compris les
-laitiers (scories) utilisés comme source de dioxyde titane et de vanadium
-
-B1220
-
-Scories provenant de la production du zinc, chimiquement stabilisées,
-ayant une forte teneur en fer (plus de 20 %) et traitées conformément aux
-spécifications industrielles (par exemple DIN 4301) pour utilisation
-principalement dans la construction
-
-B1230
-
-Battitures provenant de la fabrication du fer et de l’acier
-
-B1240
-
-Battitures d’oxyde de cuivre
+B1190 Déchets de papiers photographiques contenant des halogénures d’argent et
+de l’argent métallique
+B1200 Laitier (scorie) granulé provenant de l’industrie sidérurgique
+B1210 Laitiers (scories) provenant de l’industrie sidérurgique, y compris les laitiers
+(scories) utilisés comme source de dioxyde titane et de vanadium
+B1220 Scories provenant de la production du zinc, chimiquement stabilisées, ayant
+une forte teneur en fer (plus de 20 %) et traitées conformément aux spécifications industrielles (par exemple DIN 4301) pour utilisation principalement
+dans la construction
+B1230 Battitures provenant de la fabrication du fer et de l’acier
+B1240 Battitures d’oxyde de cuivre
+B1250 Véhicules à moteur en fin de vie ne contenant ni liquides ni autres éléments
+dangereux
 
 48
 
 Contrôle des mouvements transfrontières de déchets dangereux
 et de leur élimination. Conv. de Bâle
 
-0.814.05
-
-B1250
-
-Véhicules à moteur en fin de vie ne contenant ni liquides ni autres éléments dangereux
-
 B2
+
+0.814.05
 
 Déchets ayant principalement des constituants inorganiques,
 pouvant contenir des métaux et des matières organiques
 
-B2010
-
-Déchets d’opérations minières sous forme non dispersible:
+B2010 Déchets d’opérations minières sous forme non dispersible:
 – Déchets de graphite naturel
 – Déchets d’ardoise, même dégrossie ou simplement débitée, par sciage
 ou autrement
@@ -2914,110 +2638,61 @@ ou autrement
 – Déchets de spath fluor
 – Déchets de silicium sous forme solide, à l’exception de ceux utilisés
 dans les opérations de fonderie
-
-B2020
-
-Déchets de verre sous forme non dispersible:
-– Calcin et autres déchets et débris de verres, à l’exception du verre
-provenant de tubes cathodiques et autres verres activés
-
-B2030
-
-Déchets de céramiques sous forme non dispersible:
+B2020 Déchets de verre sous forme non dispersible:
+– Calcin et autres déchets et débris de verres, à l’exception du verre provenant de tubes cathodiques et autres verres activés
+B2030 Déchets de céramiques sous forme non dispersible:
 – Déchets et débris de cermets (composites métal/céramique)
 – Fibres à base de céramique, non spécifiées par ailleurs
-
-B2040
-
-Autres déchets contenant principalement des matières inorganiques:
+B2040 Autres déchets contenant principalement des matières inorganiques:
 – Sulfate de calcium partiellement raffiné provenant de la désulfuration
 des fumées
-– Déchets d’enduits ou de plaques au plâtre provenant de la démolition
-de bâtiments
-– Scories provenant de la production du cuivre, chimiquement
-stabilisées, contenant une quantité importante de fer (supérieure
-à 20 %) et traitées conformément aux spécifications industrielles
-(par exemple DIN 4301 et DIN 8201), destinées principalement à la
-construction et aux applications abrasives
+– Déchets d’enduits ou de plaques au plâtre provenant de la démolition de
+bâtiments
+– Scories provenant de la production du cuivre, chimiquement stabilisées,
+contenant une quantité importante de fer (supérieure à 20 %) et traitées
+conformément aux spécifications industrielles (par exemple DIN 4301
+et DIN 8201), destinées principalement à la construction et aux applications abrasives
 – Soufre sous forme solide
-– Carbonate de calcium provenant de la production de cyanamide
-calcique (ayant un pH inférieur à 9)
+– Carbonate de calcium provenant de la production de cyanamide calcique (ayant un pH inférieur à 9)
 – Chlorures de sodium, de calcium et de potassium
 – Carborundum (carbure de silicium)
 – Débris de béton
 – Déchets de verre contenant du lithium-tantale et du lithium-niobium
-
-B2050
-
-Cendres volantes de centrales électriques alimentées au charbon,
-ne figurant pas sur la liste A [voir rubrique correspondante sur la liste A
-(A2060)]
-
+B2050 Cendres volantes de centrales électriques alimentées au charbon, ne figurant
+pas sur la liste A [voir rubrique correspondante sur la liste A (A2060)]
+B2060 Charbon actif usagé, ne contenant pas d'élements de l'annexe I dans un
+proportion telle qu'ils présentent des caractéristiques de l'annexe III, par
+exemple, charbon actif provenant du traitement de l’eau potable, de procédés
 49
 
 0.814.05
 
 Protection de l’équilibre écologique
 
-B2060
-
-Charbon actif usagé, ne contenant pas d'élements de l'annexe I dans un
-proportion telle qu'ils présentent des caractéristiques de l'annexe III, par
-exemple, charbon actif provenant du traitement de l’eau potable, de procédés de l’industrie alimentaire et de la production de vitamines [voir
-rubrique correspondante de la liste A (A4160)]
-
-B2070
-
-Boues de fluorure de calcium
-
-B2080
-
-Déchets de gypse provenant de traitements chimiques industriels,
-ne figurant pas sur la liste A [voir rubrique correspondante de la liste A
-(A2040)]
-
-B2090
-
-Anodes usagées de coke de pétrole ou de bitume de pétrole provenant de
-la production d’acier ou et d’aluminium, épurées selon les spécifications
-industrielles usuelles (à l’exception des anodes provenant de l’électrolyse
-des chlorures alcalins et de l’industrie métallurgique)
-
-B2100
-
-Déchets d’hydrates d’aluminium, déchets d’alumine et résidus provenant
-de la production d’alumine, à l’exception des matières utilisées dans les
-procédés d’épuration de fumées, de floculation et de filtration
-
-B2110
-
-Résidus de bauxite («boues rouges») (pH moyen inférieur à 11,5)
-
-B2120
-
-Déchets de solutions acides ou basiques ayant un pH supérieur à 2 et
-inférieur à 11,5, qui ne sont pas corrosives ou autrement dangereuses (voir
-rubrique correspondante de la liste A – A4090)
-
-B2130
-
-Matières bitumineuses (déchets d’asphalte) provenant de la construction et
-de l’entretien des routes ne contenant pas de goudron20 (voir la rubrique
-correspondante de la liste A A3200)
+de l’industrie alimentaire et de la production de vitamines [voir rubrique correspondante de la liste A (A4160)]
+B2070 Boues de fluorure de calcium
+B2080 Déchets de gypse provenant de traitements chimiques industriels, ne figurant
+pas sur la liste A [voir rubrique correspondante de la liste A (A2040)]
+B2090 Anodes usagées de coke de pétrole ou de bitume de pétrole provenant de la
+production d’acier ou et d’aluminium, épurées selon les spécifications industrielles usuelles (à l’exception des anodes provenant de l’électrolyse des
+chlorures alcalins et de l’industrie métallurgique)
+B2100 Déchets d’hydrates d’aluminium, déchets d’alumine et résidus provenant de
+la production d’alumine, à l’exception des matières utilisées dans les procédés d’épuration de fumées, de floculation et de filtration
+B2110 Résidus de bauxite («boues rouges») (pH moyen inférieur à 11,5)
+B2120 Déchets de solutions acides ou basiques ayant un pH supérieur à 2 et inférieur à 11,5, qui ne sont pas corrosives ou autrement dangereuses (voir rubrique correspondante de la liste A – A4090)
+B2130 Matières bitumineuses (déchets d’asphalte) provenant de la construction et
+de l’entretien des routes ne contenant pas de goudron20 (voir la rubrique correspondante de la liste A A3200)
 
 B3
 
-Déchets ayant principalement des constituants organiques pouvant
-contenir des métaux et des matières inorganiques
+Déchets ayant principalement des constituants organiques
+pouvant contenir des métaux et des matières inorganiques
 
-B3010
-
-Déchets de matières plastiques sous forme solide
-Matières plastiques ou matières plastiques composées ci-après, à
-condition qu’elles ne soient pas mélangées avec d’autres déchets et
-qu’elles soient préparées selon certaines spécifications:
-– Déchets plastiques de polymères et copolymères non halogénés
-comprenant, mais non limités à21:
+B3010 Déchets de matières plastiques sous forme solide
+Matières plastiques ou matières plastiques composées ci-après, à condition
+qu’elles ne soient pas mélangées avec d’autres déchets et qu’elles soient
+préparées selon certaines spécifications:
+– Déchets plastiques de polymères et copolymères non halogénés comprenant, mais non limités à21:
 – éthylène
 – styrène
 – polypropylène
@@ -3026,7 +2701,10 @@ comprenant, mais non limités à21:
 – butadiène
 – polyacétales
 – polyamides
-
+– térephtalates de polybutylène
+– polycarbonates
+– polyéthers
+– sulfures de polyphénylène
 20
 21
 
@@ -3039,63 +2717,49 @@ Contrôle des mouvements transfrontières de déchets dangereux
 et de leur élimination. Conv. de Bâle
 
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+
 –
 
 0.814.05
 
-térephtalates de polybutylène
-polycarbonates
-polyéthers
-sulfures de polyphénylène
-polymères acryliques
-alcanes C10-C13 (plastifiants)
-polyuréthannes (ne contenant pas de CFC)
-polysiloxanes
-polyméthacrylate de méthyle
-alcool polyvinylique
-butyral de polyvinyle
-acétate polyvinylique
-
-– Déchets de résine ou produits de condensation traités comprenant:
+– polymères acryliques
+– alcanes C10-C13 (plastifiants)
+– polyuréthannes (ne contenant pas de CFC)
+– polysiloxanes
+– polyméthacrylate de méthyle
+– alcool polyvinylique
+– butyral de polyvinyle
+– acétate polyvinylique
+Déchets de résine ou produits de condensation traités comprenant:
 – résines uréiques de formaldéhyde
 – résines phénoliques de formaldéhyde
 – résines mélaminiques de formaldéhyde
 – résines époxydes
 – résines alkydes
 – polyamides
-– Déchets de polymères fluorés22:
+Déchets de polymères fluorés22:
 – perfluoroéthylène/propylène (FEP)
 – alcane alcoxyle perfluoré
 – tétrafluoroéthylène/éther de vinyle perfluoré (PFA)
 – tétrafluoroéthylène/éther de méthylvinyl perfluoré (MFA)
 – fluorure de polyvinyle (PVF)
 – fluorure de polyvinylidène (PVDF)
-B3020
 
-Déchets de papier, de carton et de produits de papier
+B3020 Déchets de papier, de carton et de produits de papier
 Matières ci-après, à condition qu’elles ne soient pas mélangées avec des
 déchets dangereux:
 – Déchets et débris de papier ou de carton provenant:
 – de papiers ou cartons écrus ou de papiers ou cartons ondulés
-– d’autres papiers ou cartons obtenus principalement à partir de pâtes
-chimiques blanchies, non colorés dans la masse
-– de papiers ou cartons obtenus essentiellement à partir de pâtes
-mécaniques (par exemple journaux, périodiques et imprimés
-similaires)
+– d’autres papiers ou cartons obtenus principalement à partir de
+pâtes chimiques blanchies, non colorés dans la masse
+– de papiers ou cartons obtenus essentiellement à partir de pâtes mécaniques (par exemple journaux, périodiques et imprimés similaires)
 – autres, comprenant mais non limités aux:
 i) cartons entrecollés
 ii) rebuts non triés
-
+B3026 Déchets ci-après, issus du prétraitement d’emballages composites pour
+liquides, ne contenant pas de matières visées à l’Annexe I à des concentrations suffisantes pour présenter une des caractéristiques de danger figurant
+dans l’Annexe III:
+– Fraction non séparable de plastique
 22
 
 – Cette rubrique ne couvre pas les déchets produits après l’étape de la consommation
@@ -3106,27 +2770,16 @@ considération.
 51
 
 0.814.05
+–
 
 Protection de l’équilibre écologique
 
-B3026
+Fraction non séparable de plastique-aluminium
 
-Déchets ci-après, issus du prétraitement d’emballages composites pour
-liquides, ne contenant pas de matières visées à l’Annexe I à des concentrations suffisantes pour présenter une des caractéristiques de danger figurant
-dans l’Annexe III:
-– Fraction non séparable de plastique
-– Fraction non séparable de plastique-aluminium
-
-B3027
-
-Déchets de pelliculage d’étiquettes adhésives contenant des matières
-premières utilisées dans la fabrication des étiquettes
-
-B3030
-
-Déchets de matières textiles
-Matières ci-après, à condition qu’elles ne soient pas mélangées avec
-d’autres déchets et qu’elles soient préparées selon certaines spécifications:
+B3027 Déchets de pelliculage d’étiquettes adhésives contenant des matières premières utilisées dans la fabrication des étiquettes
+B3030 Déchets de matières textiles
+Matières ci-après, à condition qu’elles ne soient pas mélangées avec d’autres
+déchets et qu’elles soient préparées selon certaines spécifications:
 – Déchets de soie (y compris les cocons non dévidables, les déchets de
 fils et les effilochés)
 – non cardés, ni peignés
@@ -3141,23 +2794,25 @@ fils mais à l’exclusion des effilochés
 – effilochés
 – autres
 – Etoupes et déchets de lin
-– Etoupes et déchets (y compris les déchets de fils et les effilochés)
-de chanvre (Cannabis sativa L.)
-– Etoupes et déchets (y compris les déchets de fils et les effilochés)
-de jute et d’autres fibres textiles libériennes (à l’exclusion du lin,
-du chanvre et de la ramie)
-– Etoupes et déchets (y compris les déchets de fils et les effilochés)
-de sisal et d’autres fibres textiles du genre Agave
-– Etoupes, blousses et déchets (y compris les déchets de fils et
-les effilochés) de coco
-– Etoupes, blousses et déchets (y compris les déchets de fils et
-les effilochés) d’abaca (chanvre de Manille ou Musa textilis Nee)
-– Etoupes, blousses et déchets (y compris les déchets de fils et
-les effilochés) de ramie et d’autres fibres textiles végétales,
-non dénommés ni compris ailleurs
+– Etoupes et déchets (y compris les déchets de fils et les effilochés) de
+chanvre (Cannabis sativa L.)
+– Etoupes et déchets (y compris les déchets de fils et les effilochés) de
+jute et d’autres fibres textiles libériennes (à l’exclusion du lin, du
+chanvre et de la ramie)
+– Etoupes et déchets (y compris les déchets de fils et les effilochés) de sisal et d’autres fibres textiles du genre Agave
+– Etoupes, blousses et déchets (y compris les déchets de fils et les effilochés) de coco
+– Etoupes, blousses et déchets (y compris les déchets de fils et les effilochés) d’abaca (chanvre de Manille ou Musa textilis Nee)
+– Etoupes, blousses et déchets (y compris les déchets de fils et les effilochés) de ramie et d’autres fibres textiles végétales, non dénommés ni
+compris ailleurs
 – Déchets (y compris les déchets de fils, blousses et effilochés)
 – de fibres synthétiques
-
+– de fibres artificielles
+– Articles de friperie
+– Chiffons, ficelles, cordes et cordages en matières textiles sous forme de
+déchets ou d’articles hors d’usage
+– triés
+– autres
+B3035 Déchets de revêtements de sols en matières textiles, tapis
 52
 
 Contrôle des mouvements transfrontières de déchets dangereux
@@ -3165,40 +2820,20 @@ et de leur élimination. Conv. de Bâle
 
 0.814.05
 
-– de fibres artificielles
-– Articles de friperie
-– Chiffons, ficelles, cordes et cordages en matières textiles sous forme de
-déchets ou d’articles hors d’usage
-– triés
-– autres
-B3035
-
-Déchets de revêtements de sols en matières textiles, tapis
-
-B3040
-
-Déchets de caoutchouc
-Matières ci-après, à condition qu’elles ne soient pas mélangées avec
-d’autres types de déchets:
+B3040 Déchets de caoutchouc
+Matières ci-après, à condition qu’elles ne soient pas mélangées avec d’autres
+types de déchets:
 – Déchets et débris de caoutchouc durci (ébonite, par exemple)
 – Autres déchets de caoutchouc (à l’exception de ceux spécifiés ailleurs)
-
-B3050
-
-Déchets de liège et de bois non traités
-– Sciures, déchets et débris de bois, même agglomérés sous forme
-de bûches, briquettes et boulettes ou sous formes similaires
+B3050 Déchets de liège et de bois non traités
+– Sciures, déchets et débris de bois, même agglomérés sous forme de
+bûches, briquettes et boulettes ou sous formes similaires
 – Déchets de liège: liège concassé, granulé ou pulvérisé
-
-B3060
-
-Déchets issus des industries alimentaires et agro-alimentaires, à condition
+B3060 Déchets issus des industries alimentaires et agro-alimentaires, à condition
 qu’ils ne soient pas infectieux:
 – Lies de vin
-– Déchets végétaux, résidus et sous-produits végétaux, séchés et
-stérilisés, même agglomérés sous forme de pellets, du type de ceux
-utilisés pour l’alimentation des animaux, non dénommés ni compris
-ailleurs
+– Déchets végétaux, résidus et sous-produits végétaux, séchés et stérilisés, même agglomérés sous forme de pellets, du type de ceux utilisés
+pour l’alimentation des animaux, non dénommés ni compris ailleurs
 – Dégras: résidus provenant du traitement des corps gras ou des cires
 animales ou végétales
 – Déchets d’os et de cornillons, bruts, dégraissés, simplement préparés
@@ -3209,90 +2844,51 @@ animales ou végétales
 des sous-produits qui respectent les exigences et les normes imposées
 aux niveaux national et international pour l’alimentation humaine ou
 animale
-
-B3065
-
-Déchets de graisse et d’huiles alimentaires d’origine animale ou végétale
+B3065 Déchets de graisse et d’huiles alimentaires d’origine animale ou végétale
 (par exemple huiles de friture), à condition qu’ils ne présentent aucune des
 caractéristiques de l’Annexe III
-
-B3070
-
-Déchets suivants:
+B3070 Déchets suivants:
 – Déchets de cheveux
 – Déchets de paille
 – Mycélium de champignon désactivé provenant de la production de la
 pénicilline, utilisé pour l’alimentation des animaux
-
-B3080
-
-Déchets, rognures et débris de caoutchouc
-
+B3080 Déchets, rognures et débris de caoutchouc
+B3090 Rognures et autres déchets de cuir naturel et ou de cuir reconstitué, non
+utilisables pour la fabrication d’ouvrages en cuir, à l’exception des boues de
+cuir, ne contenant pas de composés du chrome hexavalent ni de biocides
+[voir rubrique correspondante de la liste A (A3100)]
+B3100 Sciures, cendres, boues ou farines de cuir ne contenant pas de composés du
+chrome hexavalent ni de biocides [voir rubrique correspondante de la liste A
+(A3090)]
 53
 
 0.814.05
 
 Protection de l’équilibre écologique
 
-B3090
-
-Rognures et autres déchets de cuir naturel et ou de cuir reconstitué, non
-utilisables pour la fabrication d’ouvrages en cuir, à l’exception des boues
-de cuir, ne contenant pas de composés du chrome hexavalent ni de
-biocides [voir rubrique correspondante de la liste A (A3100)]
-
-B3100
-
-Sciures, cendres, boues ou farines de cuir ne contenant pas de composés
-du chrome hexavalent ni de biocides [voir rubrique correspondante de la
-liste A (A3090)]
-
-B3110
-
-Déchets issus de la pelleterie, ne contenant pas de composés du chrome
-hexavalent, de biocides ni de substances infectieuses [voir rubrique
-correspondante de la liste A (A3110)
-
-B3120
-
-Déchets constitués de colorants alimentaires
-
-B3130
-
-Déchets d’éthers polymères et déchets d’éthers monomères non dangereux
-et non susceptibles de former des peroxydes
-
-B3140
-
-Pneumatiques usagés, à l’exception de ceux destinés aux opérations citées
-à l’annexe IV.A
+B3110 Déchets issus de la pelleterie, ne contenant pas de composés du chrome
+hexavalent, de biocides ni de substances infectieuses [voir rubrique correspondante de la liste A (A3110)
+B3120 Déchets constitués de colorants alimentaires
+B3130 Déchets d’éthers polymères et déchets d’éthers monomères non dangereux et
+non susceptibles de former des peroxydes
+B3140 Pneumatiques usagés, à l’exception de ceux destinés aux opérations citées à
+l’annexe IV.A
 
 B4
 
 Déchets pouvant contenir des constituants inorganiques ou
 organiques
 
-B4010
-
-Déchets constitués principalement de peintures à l’eau/au latex, d’encres
-et de vernis durcis, ne contenant pas de solvants organiques, de métaux
-lourds ni de biocides à des concentrations pouvant les rendre dangereux
-[voir rubrique correspondante de la liste A (A4070)]
-
-B4020
-
-Déchets issus de la production, de la préparation et de l’utilisation de
-résines, de latex, de plastifiants ou de colles et adhésifs, ne figurant pas
-sur la liste A et dépourvus de solvants et d’autres contaminants de sorte
-qu’ils ne possèdent pas les caractéristiques de danger mentionnées à
-l’annexe III, par exemple lorsqu’ils sont à base d’eau ou de colles à base
-de caséine, d’amidon, dextrine, éthers cellulosiques et alcools
-polyvinyliques [voir rubrique correspondante de la liste A (A3050)]
-
-B4030
-
-Appareils photographiques jetables hors d’usage, ne contenant pas de
-piles figurant sur la liste A
+B4010 Déchets constitués principalement de peintures à l’eau/au latex, d’encres et
+de vernis durcis, ne contenant pas de solvants organiques, de métaux lourds
+ni de biocides à des concentrations pouvant les rendre dangereux [voir rubrique correspondante de la liste A (A4070)]
+B4020 Déchets issus de la production, de la préparation et de l’utilisation de résines, de latex, de plastifiants ou de colles et adhésifs, ne figurant pas sur la
+liste A et dépourvus de solvants et d’autres contaminants de sorte qu’ils ne
+possèdent pas les caractéristiques de danger mentionnées à l’annexe III, par
+exemple lorsqu’ils sont à base d’eau ou de colles à base de caséine,
+d’amidon, dextrine, éthers cellulosiques et alcools polyvinyliques [voir rubrique correspondante de la liste A (A3050)]
+B4030 Appareils photographiques jetables hors d’usage, ne contenant pas de piles
+figurant sur la liste A
 
 54
 
@@ -3301,7 +2897,7 @@ et de leur élimination. Conv. de Bâle
 
 0.814.05
 
-Champ d’application le 9 novembre 201123
+Champ d’application le 21 janvier 201523
 Etats parties
 
 Ratification
@@ -3309,6 +2905,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Afghanistan
 Afrique du Sud
 Albanie
 Algérie*
@@ -3345,8 +2942,8 @@ Cap-Vert
 Chili*
 Chine
 Hong Kong a
-Macao b
 
+25 mars
 5 mai
 29 juin
 15 septembre
@@ -3383,12 +2980,12 @@ Macao b
 11 août
 17 décembre
 6 juin
-15 décembre
 
 23
 
 Entrée en vigueur
 
+2013
 1994 A
 1999 A
 1998 A
@@ -3425,8 +3022,8 @@ Entrée en vigueur
 1992
 1991
 1997
-1999
 
+23 juin
 3 août
 27 septembre
 14 décembre
@@ -3463,8 +3060,8 @@ Entrée en vigueur
 9 novembre
 5 mai
 1er juillet
-20 décembre
 
+2013
 1994
 1999
 1998
@@ -3501,9 +3098,8 @@ Entrée en vigueur
 1992
 1992
 1997
-1999
 
-RO 1992 1161, 2004 1185, 2005 5009, 2007 5091, 2010 3537 et 2012 437.
+RO 1992 1161, 2004 1185, 2005 5009, 2007 5091, 2010 3537, 2012 437, 2015 415.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -3520,6 +3116,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Macao b
 Chypre
 Colombie*
 Comores
@@ -3562,8 +3159,8 @@ Indonésie*
 Iran
 Iraq
 Irlande
-Islande
 
+15 décembre
 17 septembre
 31 décembre
 31 octobre
@@ -3606,12 +3203,12 @@ Islande
 5 janvier
 2 mai
 7 février
-28 juin
 
 56
 
 Entrée en vigueur
 
+1999
 1992
 1996
 1994 A
@@ -3654,8 +3251,8 @@ Entrée en vigueur
 1993 A
 2011 A
 1994
-1995 A
 
+20 décembre
 16 décembre
 31 mars
 29 janvier
@@ -3698,8 +3295,8 @@ Entrée en vigueur
 5 avril
 31 juillet
 8 mai
-26 septembre
 
+1999
 1992
 1997
 1995
@@ -3742,7 +3339,6 @@ Entrée en vigueur
 1993
 2011
 1994
-1995
 
 Contrôle des mouvements transfrontières de déchets dangereux
 et de leur élimination. Conv. de Bâle
@@ -3754,6 +3350,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Islande
 Israël
 Italie* **
 Jamaïque
@@ -3791,13 +3388,13 @@ Monaco
 Mongolie
 Monténégro
 Mozambique
+Myanmar
 Namibie
 Nauru
 Népal
 Nicaragua
-Niger
-Nigéria
 
+28 juin
 14 décembre
 7 février
 23 janvier
@@ -3835,17 +3432,17 @@ Nigéria
 15 avril
 23 octobre
 13 mars
+6 janvier
 15 mai
 12 novembre
 15 octobre
 3 juin
-17 juin
-13 mars
 
 0.814.05
 
 Entrée en vigueur
 
+1995 A
 1994
 1994
 2003 A
@@ -3883,13 +3480,13 @@ Entrée en vigueur
 1997 A
 2006 S
 1997 A
+2015 A
 1995 A
 2001 A
 1996 A
 1997 A
-1998 A
-1991
 
+26 septembre
 14 mars
 8 mai
 23 avril
@@ -3927,13 +3524,13 @@ Entrée en vigueur
 14 juillet
 3 juin
 11 juin
+6 avril
 13 août
 10 février
 13 janvier
 1er septembre
-15 septembre
-5 mai
 
+1995
 1995
 1994
 2003
@@ -3971,12 +3568,11 @@ Entrée en vigueur
 1997
 2006
 1997
+2015
 1995
 2002
 1997
 1997
-1998
-1992
 57
 
 0.814.05
@@ -3990,6 +3586,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Niger
+Nigéria
 Norvège*
 Nouvelle-Zélande d
 Oman
@@ -3997,6 +3595,7 @@ Ouganda
 Ouzbékistan
 Pakistan
 Palaos
+Palestine
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
@@ -4012,6 +3611,7 @@ République tchèque
 Roumanie*
 Royaume-Uni*
 Akrotiri et Dhekelia
+Gibraltar
 Guernesey
 Ile de Man
 Jersey
@@ -4022,18 +3622,16 @@ Saint-Kitts-et-Nevis*
 Saint-Vincent-et-les Grenadines
 Sainte-Lucie
 Samoa
+Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
 Singapour*
 Slovaquie
 Slovénie
-Somalie
-Soudan
-Sri Lanka
-Suède
-Suisse
 
+17 juin
+13 mars
 2 juillet
 20 décembre
 8 février
@@ -4041,6 +3639,7 @@ Suisse
 7 février
 26 juillet
 8 septembre
+2 janvier
 22 février
 1er septembre
 28 septembre
@@ -4056,6 +3655,7 @@ Suisse
 27 février
 7 février
 6 septembre
+11 avril
 27 novembre
 12 décembre
 14 septembre
@@ -4066,22 +3666,20 @@ Suisse
 2 décembre
 9 décembre
 22 mars
+12 novembre
 10 novembre
 18 avril
 11 mai
 2 janvier
 28 mai
 7 octobre
-26 juillet
-9 janvier
-28 août
-2 août
-31 janvier
 
 58
 
 Entrée en vigueur
 
+1998 A
+1991
 1990
 1994
 1995 A
@@ -4089,6 +3687,7 @@ Entrée en vigueur
 1996 A
 1994 A
 2011 A
+2015 A
 1991
 1995 A
 1995 A
@@ -4104,6 +3703,7 @@ Entrée en vigueur
 1991 A
 1994
 2006
+2013
 2002
 2001
 2007
@@ -4114,18 +3714,16 @@ Entrée en vigueur
 1996 A
 1993 A
 2002 A
+2013 A
 1992 A
 2000 A
 1993 A
 1996 A
 1993 S
 1993 A
-2010 A
-2006 A
-1992 A
-1991
-1990
 
+15 septembre
+5 mai
 5 mai
 20 mars
 9 mai
@@ -4133,6 +3731,7 @@ Entrée en vigueur
 7 mai
 24 octobre
 7 décembre
+2 avril
 5 mai
 30 novembre
 27 décembre
@@ -4148,6 +3747,7 @@ Entrée en vigueur
 5 mai
 8 mai
 6 septembre
+10 juillet
 27 novembre
 12 décembre
 14 septembre
@@ -4158,18 +3758,16 @@ Entrée en vigueur
 2 mars
 9 mars
 20 juin
+10 février
 8 février
 17 juillet
 9 août
 1er avril
 1er janvier
 5 janvier
-24 octobre
-9 avril
-26 novembre
-5 mai
-5 mai
 
+1998
+1992
 1992
 1995
 1995
@@ -4177,6 +3775,7 @@ Entrée en vigueur
 1996
 1994
 2011
+2015
 1992
 1995
 1995
@@ -4192,6 +3791,7 @@ Entrée en vigueur
 1992
 1994
 2006
+2013
 2002
 2001
 2007
@@ -4202,17 +3802,13 @@ Entrée en vigueur
 1997
 1994
 2002
+2014
 1993
 2000
 1993
 1996
 1993
 1994
-2010
-2006
-1992
-1992
-1992
 
 Contrôle des mouvements transfrontières de déchets dangereux
 et de leur élimination. Conv. de Bâle
@@ -4224,6 +3820,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Somalie
+Soudan
+Sri Lanka
+Suède
+Suisse
 Suriname
 Syrie
 Swaziland
@@ -4243,7 +3844,13 @@ Venezuela*
 Vietnam
 Yémen
 Zambie
+Zimbabwe
 
+26 juillet
+9 janvier
+28 août
+2 août
+31 janvier
 20 septembre
 22 janvier
 8 août
@@ -4263,22 +3870,17 @@ Zambie
 13 mars
 21 février
 15 novembre
-
-*
-**
-
-a
-
-b
-
-c
-d
-e
+1er mars
 
 0.814.05
 
 Entrée en vigueur
 
+2010 A
+2006 A
+1992 A
+1991
+1990
 2011 A
 1992
 2005 A
@@ -4298,7 +3900,13 @@ Entrée en vigueur
 1995 A
 1996 A
 1994 A
+2012 A
 
+24 octobre
+9 avril
+26 novembre
+5 mai
+5 mai
 19 décembre
 5 mai
 6 novembre
@@ -4318,7 +3926,13 @@ Entrée en vigueur
 11 juin
 21 mai
 13 février
+30 mai
 
+2010
+2006
+1992
+1992
+1992
 2011
 1992
 2005
@@ -4338,26 +3952,24 @@ Entrée en vigueur
 1995
 1996
 1995
+2012
 
-Réserves et déclarations.
-Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Du 30 oct. 1995 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
+* Réserves et déclarations.
+** Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
+en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Du 30 oct. 1995 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est
-également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Du 28 juin 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base
-d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999,
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+b Du 28 juin 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base d’une
+déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999,
 Macao est devenue une Région administrative spéciale (RAS) de la République populaire
 de Chine. En vertu de la déclaration chinoise, la Convention est également applicable
 à la RAS Macao à partir du 20 déc. 1999.
-La Convention s’applique au îles Féroé et au Groenland.
-La Convention ne s’applique pas aux Tokélaou.
-Pour le Royaume en Europe.
+c La Convention s’applique au îles Féroé et au Groenland.
+d La Convention ne s’applique pas aux Tokélaou.
+e Pour le Royaume en Europe.
 
 59
 

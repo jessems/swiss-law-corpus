@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Convenzione di Basilea del 22 marzo 1989 sul controllo dei movimenti oltre frontiera di rifiuti pericolosi e sulla loro eliminazione (con All.)"
 lang: "it"
-version: "2014-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20140527/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20140527-it-pdf-a.pdf"
+version: "2015-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20150121/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20150121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conchiusa a Basilea il 22 marzo 1989
 Ratificata con strumenti depositati dalla Svizzera il 31 gennaio 1990
 Entrata in vigore per la Svizzera il 5 maggio 1992
 
-(Stato 27 maggio 2014)
+(Stato 21 gennaio 2015)
 
 Preambolo
 Le Parti alla presente Convenzione,
@@ -50,8 +50,7 @@ nello Stato in cui sono stati prodotti,
 
 RU 1992 1125
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Dal testo originale francese.
 
 1
 
@@ -2884,7 +2883,6 @@ di pellets o meno, della stessa specie usata negli alimenti per animali,
 non specificati o inclusi altrove
 – Mellon (grassi semiossidati): residui derivanti dal trattamento di
 sostanze grasse o cera animale o vegetale
-– Rifiuti di ossi o di corno grezzi sgrassati, semplicemente preparati
 
 48
 
@@ -2893,6 +2891,7 @@ e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
+– Rifiuti di ossi o di corno grezzi sgrassati, semplicemente preparati
 (ma non tagliati in forma), trattati all’acido o degelatinizzati
 – Rifiuti di pesce
 – Croste di cacao, gusci ed altri rifiuti di cacao
@@ -2968,7 +2967,6 @@ altri agenti inquinanti in misura tale da non presentare le caratteristiche di
 cui all’allegato III, ad esempio prodotti a base di acqua o colle a base di
 amido di caseina, destrina, eteri di cellulosa, alcool polivinilici (cfr. la
 voce corrispondente nell’elenco A [A3050])
-
 49
 
 0.814.05
@@ -2986,7 +2984,7 @@ Macchine fotografiche monouso, con batterie non incluse nell’elenco A
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
 e della loro eliminazione. Conv. di Basilea
 
-Campo d’applicazione il 9 novembre 201121
+Campo d’applicazione il 21 gennaio 201521
 Stati partecipanti
 
 Ratifica
@@ -2996,6 +2994,7 @@ successione (S)
 
 Entrata in vigore
 
+Afghanistan
 Albania
 Algeria*
 Andorra
@@ -3028,9 +3027,9 @@ Camerun
 Canada
 Capo Verde
 Ceca, Repubblica
-Ciad
-Cile*
 
+25 marzo
+2013
 29 giugno
 1999 A
 15 settembre 1998 A
@@ -3087,11 +3086,8 @@ Cile*
 2 luglio
 1999 A
 30 settembre 1993 S
-10 marzo
-2004 A
-11 agosto
-1992
 
+23 giugno
 27 settembre
 14 dicembre
 21 ottobre
@@ -3124,11 +3120,10 @@ Cile*
 26 novembre
 30 settembre
 1° gennaio
-8 giugno
-9 novembre
 
 21
 
+2013
 1999
 1998
 1999
@@ -3161,10 +3156,8 @@ Cile*
 1992
 1999
 1993
-2004
-1992
 
-RU 1992 1162, 2004 1185, 2005 5009, 2007 5091, 2010 3537 e 2012 437.
+RU 1992 1125, 2004 1185, 2005 5009, 2007 5091, 2010 3537, 2012 437 e 2015 415.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -3181,6 +3174,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ciad
+Cile*
 Cina
 Hong Konga
 Macaob
@@ -3218,13 +3213,9 @@ Giappone*
 Gibuti
 Giordania
 Grecia
-Guatemala
-Guinea
-Guinea equatoriale
-Guinea-Bissau
-Guyana
-Honduras
 
+10 marzo
+11 agosto
 17 dicembre
 6 giugno
 15 dicembre
@@ -3262,17 +3253,13 @@ Honduras
 31 maggio
 22 giugno
 4 agosto
-15 maggio
-26 aprile
-7 febbraio
-9 febbraio
-4 aprile
-27 dicembre
 
 52
 
 Entrata in vigore
 
+2004 A
+1992
 1991
 1997
 1999
@@ -3310,13 +3297,9 @@ Entrata in vigore
 2002 A
 1989
 1994
-1995
-1995 A
-2003 A
-2005 A
-2001 A
-1995 A
 
+8 giugno
+9 novembre
 5 maggio
 1° luglio
 20 dicembre
@@ -3354,13 +3337,9 @@ Entrata in vigore
 29 agosto
 5 maggio
 2 novembre
-13 agosto
-25 luglio
-8 maggio
-10 maggio
-3 luglio
-26 marzo
 
+2004
+1992
 1992
 1997
 1999
@@ -3398,12 +3377,6 @@ Entrata in vigore
 2002
 1992
 1994
-1995
-1995
-2003
-2005
-2001
-1996
 
 0.814.05
 
@@ -3417,6 +3390,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Guatemala
+Guinea
+Guinea equatoriale
+Guinea-Bissau
+Guyana
+Honduras
 India
 Indonesia*
 Iran
@@ -3450,17 +3429,13 @@ Mali
 Malta
 Marocco
 Mauritania
-Maurizio
-Messico*
-Micronesia
-Moldova
-Monaco
-Mongolia
-Montenegro
-Mozambico
-Namibia
-Nauru
 
+15 maggio
+26 aprile
+7 febbraio
+9 febbraio
+4 aprile
+27 dicembre
 24 giugno
 20 settembre
 5 gennaio
@@ -3494,19 +3469,15 @@ Nauru
 19 giugno
 28 dicembre
 16 agosto
-24 novembre
-22 febbraio
-6 settembre
-2 luglio
-31 agosto
-15 aprile
-23 ottobre
-13 marzo
-15 maggio
-12 novembre
 
 Entrata in vigore
 
+1995
+1995 A
+2003 A
+2005 A
+2001 A
+1995 A
 1992
 1993 A
 1993 A
@@ -3540,17 +3511,13 @@ Entrata in vigore
 2000 A
 1995 A
 1996 A
-1992 A
-1991
-1995 A
-1998 A
-1992 A
-1997 A
-2006 S
-1997 A
-1995 A
-2001 A
 
+13 agosto
+25 luglio
+8 maggio
+10 maggio
+3 luglio
+26 marzo
 22 settembre
 19 dicembre
 5 aprile
@@ -3584,17 +3551,13 @@ Entrata in vigore
 17 settembre
 27 marzo
 14 novembre
-22 febbraio
-5 maggio
-5 dicembre
-30 settembre
-29 novembre
-14 luglio
-3 giugno
-11 giugno
-13 agosto
-10 febbraio
 
+1995
+1995
+2003
+2005
+2001
+1996
 1992
 1993
 1993
@@ -3628,16 +3591,7 @@ Entrata in vigore
 2000
 1996
 1996
-1993
-1992
-1995
-1998
-1992
-1997
-2006
-1997
-1995
-2002
+
 53
 
 0.814.05
@@ -3651,6 +3605,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Maurizio
+Messico*
+Micronesia
+Moldova
+Monaco
+Mongolia
+Montenegro
+Mozambico
+Myanmar
+Namibia
+Nauru
 Nepal
 Nicaragua
 Niger
@@ -3661,6 +3626,7 @@ Oman
 Paesi Bassi* e
 Pakistan
 Palau
+Palestina
 Panama
 Papua Nuova Guinea
 Paraguay
@@ -3672,29 +3638,25 @@ Regno Unito*
 Akrotiri e Dhekelia
 Guernesey
 Isola di Man
+Gibilterra
 Jersey
 Terra antartica britannica
 Rep. Centrafricana
 Romania*
 Ruanda
 Russia*
-Saint Kitts e Nevis*
-Saint Lucia
-Saint Vincent e Grenadine
-Samoa
-Seicelle
-Senegal
-Serbia
-Singapore*
-Siria
-Slovacchia
-Slovenia
-Somalia
-Spagna*
-Sri Lanka
-Sudafrica
-Sudan
 
+24 novembre
+22 febbraio
+6 settembre
+2 luglio
+31 agosto
+15 aprile
+23 ottobre
+13 marzo
+6 gennaio
+15 maggio
+12 novembre
 15 ottobre
 3 giugno
 17 giugno
@@ -3705,6 +3667,7 @@ Sudan
 16 aprile
 26 luglio
 8 settembre
+2 gennaio
 22 febbraio
 1° settembre
 28 settembre
@@ -3716,33 +3679,29 @@ Sudan
 6 settembre
 27 novembre
 12 dicembre
+11 aprile
 14 settembre
 7 febbraio
 24 febbraio
 27 febbraio
 7 gennaio
 31 gennaio
-7 settembre
-9 dicembre
-2 dicembre
-22 marzo
-11 maggio
-10 novembre
-18 aprile
-2 gennaio
-22 gennaio
-28 maggio
-7 ottobre
-26 luglio
-7 febbraio
-28 agosto
-5 maggio
-9 gennaio
 
 54
 
 Entrata in vigore
 
+1992 A
+1991
+1995 A
+1998 A
+1992 A
+1997 A
+2006 S
+1997 A
+2015 A
+1995 A
+2001 A
 1996 A
 1997 A
 1998 A
@@ -3753,6 +3712,7 @@ Entrata in vigore
 1993
 1994 A
 2011 A
+2015 A
 1991
 1995 A
 1995 A
@@ -3764,29 +3724,25 @@ Entrata in vigore
 2006
 2002
 2001
+2013
 2007
 1994
 2006 A
 1991 A
 2004 A
 1995
-1994 A
-1993 A
-1996 A
-2002 A
-1993 A
-1992 A
-2000 A
-1996 A
-1992
-1993 S
-1993 A
-2010 A
-1994
-1992 A
-1994 A
-2006 A
 
+22 febbraio
+5 maggio
+5 dicembre
+30 settembre
+29 novembre
+14 luglio
+3 giugno
+11 giugno
+6 aprile
+13 agosto
+10 febbraio
 13 gennaio
 1° settembre
 15 settembre
@@ -3797,6 +3753,7 @@ Entrata in vigore
 15 luglio
 24 ottobre
 7 dicembre
+2 aprile
 5 maggio
 30 novembre
 27 dicembre
@@ -3808,29 +3765,25 @@ Entrata in vigore
 6 settembre
 27 novembre
 12 dicembre
+10 luglio
 14 settembre
 8 maggio
 25 maggio
 5 maggio
 6 aprile
 1° maggio
-5 dicembre
-9 marzo
-2 marzo
-20 giugno
-9 agosto
-8 febbraio
-17 luglio
-1° aprile
-5 maggio
-1° gennaio
-5 gennaio
-24 ottobre
-8 maggio
-26 novembre
-3 agosto
-9 aprile
 
+1993
+1992
+1995
+1998
+1992
+1997
+2006
+1997
+2015
+1995
+2002
 1997
 1997
 1998
@@ -3841,6 +3794,7 @@ Entrata in vigore
 1993
 1994
 2011
+2015
 1992
 1995
 1995
@@ -3852,28 +3806,13 @@ Entrata in vigore
 2006
 2002
 2001
+2013
 2007
 1994
 2006
 1992
 2004
 1995
-1994
-1994
-1997
-2002
-1993
-1993
-2000
-1996
-1992
-1993
-1994
-2010
-1994
-1992
-1994
-2006
 
 0.814.05
 
@@ -3887,6 +3826,23 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Saint Kitts e Nevis*
+Saint Lucia
+Saint Vincent e Grenadine
+Samoa
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Singapore*
+Siria
+Slovacchia
+Slovenia
+Somalia
+Spagna*
+Sri Lanka
+Sudafrica
+Sudan
 Suriname
 Svezia
 Svizzera
@@ -3908,8 +3864,24 @@ Uzbekistan
 Venezuela*
 Vietnam
 Yemen
-Zambia
 
+7 settembre
+9 dicembre
+2 dicembre
+22 marzo
+12 novembre
+11 maggio
+10 novembre
+18 aprile
+2 gennaio
+22 gennaio
+28 maggio
+7 ottobre
+26 luglio
+7 febbraio
+28 agosto
+5 maggio
+9 gennaio
 20 settembre
 2 agosto
 31 gennaio
@@ -3931,21 +3903,26 @@ Zambia
 3 marzo
 13 marzo
 21 febbraio
-15 novembre
-
-*
-**
-
-a
-
-b
-
-c
-d
-e
 
 Entrata in vigore
 
+1994 A
+1993 A
+1996 A
+2002 A
+2013 A
+1993 A
+1992 A
+2000 A
+1996 A
+1992
+1993 S
+1993 A
+2010 A
+1994
+1992 A
+1994 A
+2006 A
 2011 A
 1991
 1990
@@ -3967,8 +3944,24 @@ Entrata in vigore
 1998
 1995 A
 1996 A
-1994 A
 
+5 dicembre
+9 marzo
+2 marzo
+20 giugno
+10 febbraio
+9 agosto
+8 febbraio
+17 luglio
+1° aprile
+5 maggio
+1° gennaio
+5 gennaio
+24 ottobre
+8 maggio
+26 novembre
+3 agosto
+9 aprile
 19 dicembre
 5 maggio
 5 maggio
@@ -3990,8 +3983,24 @@ Entrata in vigore
 1° giugno
 11 giugno
 21 maggio
-13 febbraio
 
+1994
+1994
+1997
+2002
+2014
+1993
+1993
+2000
+1996
+1992
+1993
+1994
+2010
+1994
+1992
+1994
+2006
 2011
 1992
 1992
@@ -4013,7 +4022,49 @@ Entrata in vigore
 1998
 1995
 1996
+
+55
+
+0.814.05
+
+Protezione dell’equilibrio ecologico
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Zambia
+Zimbabwe
+
+15 novembre
+1° marzo
+
+*
+**
+
+a
+
+b
+
+c
+d
+e
+
+56
+
+Entrata in vigore
+
+1994 A
+2012 A
+
+13 febbraio
+30 maggio
+
 1995
+2012
 
 Riserve e dichiarazioni.
 Obiezioni.
@@ -4032,11 +4083,3 @@ dichiarazione cinese, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1
 La Conv. non s'applica né alle isole Färoer, né alla Groenlandia.
 La Conv. non s'applica a Tokelau.
 La Conv. s’applica al Regno in Europa.
-
-55
-
-0.814.05
-
-56
-
-Protezione dell’equilibrio ecologico
