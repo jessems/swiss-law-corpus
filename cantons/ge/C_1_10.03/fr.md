@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.03"
 title: "Règlement d’application de certaines dispositions de la loi sur l’instruction publique"
 lang: "fr"
-version: "2014-08-25"
-source: "https://www.lexfind.ch/tolv/171214/fr"
+version: "2015-01-21"
+source: "https://www.lexfind.ch/tolv/171215/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31018"
 format: "pdf"
 ---
@@ -80,8 +80,8 @@ pendant ou en dehors du temps scolaire.
 Art. 12 Composition
 1 La commission compte 20 membres et autant de suppléants, soit :
 1° le chef du département ou son représentant;
-2° 1 représentant ou représentante par direction générale de l'enseignement primaire, du cycle d'orientation, de l'enseignement secondaire II, de l'office médico-pédagogique, de
-l'office pour l’orientation, la formation professionnelle et continue;
+2° 1 représentant ou représentante par direction générale de l’enseignement obligatoire, de l'enseignement secondaire II, de l'office médico-pédagogique, de l'office pour
+l’orientation, la formation professionnelle et continue;(4)
 3° 3 représentants ou représentantes des directeurs et directrices d'établissements scolaires;
 4° 5 délégués ou déléguées des associations professionnelles;
 5° 3 délégués ou déléguées des associations de parents d'élèves, sur proposition des fédérations d'associations de parents d'élèves des 3 degrés d'enseignement;
@@ -210,12 +210,15 @@ R d’application de certaines dispositions de la loi sur l’instruction publiq
 21.12.2011
 15.05.2014
 25.06.2014
+14.01.2015
 
 29.12.2011
 15.05.2014
 25.08.2014
+21.01.2015
 
 Modifications :
 1. n. : (d. : chap. III-IV >> chap. IV-V) chap. III, section 1 du chap. III, ( d. : 15-18 >> 20-23) 15, 16, section 2 du chap. III, 17, 18, section 3 du chap. III, 19
 2. n.t. : rectification selon 7C/1, B 2 05 (18/1c)
 3. n.t. : 8/1c phr. 1, 20/1, 21/1
+4. n.t. : 12/1 2°
