@@ -4,15 +4,15 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Ordonnance du 13 mai 2009 instituant des mesures à l'encontre de la Somalie"
 lang: "fr"
-version: "2014-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20141008/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20141008-fr-pdf-a.pdf"
+version: "2015-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20150121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20150121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.169.4
 Ordonnance
 instituant des mesures à l’encontre de la Somalie
-du 13 mai 2009 (Etat le 8 octobre 2014)
+du 13 mai 2009 (Etat le 21 janvier 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1, en exécution des
@@ -210,9 +210,7 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées à l’annexe 1.12
-2 L’Office fédéral des migrations (ODM) peut, en conformité avec les décisions du
-
-comité compétent du Conseil de sécurité de l’ONU, accorder des dérogations.
+2 Le Secrétariat d’Etat aux migrations (SEM)13 peut, en conformité avec les décisions du comité compétent du Conseil de sécurité de l’ONU, accorder des dérogations.
 
 Section 2
 
@@ -224,12 +222,12 @@ Contrôle et exécution
 
 1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1, 1a
 
-et 2.13
-2 L’ODM
+et 2.14
+2 Le
 
-surveille l’exécution de l’interdiction d’entrée et de transit prévue à
-
+SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à
 l’art. 4.
+
 3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 4 Sur instruction du SECO, les autorités compétentes prennent les mesures néces-
 
@@ -252,22 +250,24 @@ Dispositions pénales
 
 1 Quiconque viole les dispositions des art. 1, 1a, 2 ou 4 est puni conformément à
 
-l’art. 9 LEmb.14
+l’art. 9 LEmb.15
 2 Quiconque viole les dispositions de l’art. 6 est puni conformément à l’art. 10
 
 LEmb.
-3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
-
-ordonner des saisies ou des confiscations.
 
 12
 13
+
 14
+15
 
 4
 
 Nouvelle teneur selon le ch. I de l’O du 22 mai 2013, en vigueur depuis le 23 mai 2013
 (RO 2013 1545).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 22 mai 2013, en vigueur depuis le 23 mai 2013
 (RO 2013 1545).
 Nouvelle teneur selon le ch. I de l’O du 22 mai 2013, en vigueur depuis le 23 mai 2013
@@ -275,28 +275,32 @@ Nouvelle teneur selon le ch. I de l’O du 22 mai 2013, en vigueur depuis le 23 
 
 Mesures à l’encontre de la Somalie. O
 
+946.231.169.4
+
+3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
+
+ordonner des saisies ou des confiscations.
+
 Section 3
 
-Publication et entrée en vigueur15
+Publication et entrée en vigueur16
 
-Art. 7a16
+Art. 7a17
 
 Publication
-
-946.231.169.4
 
 Le texte de l’annexe 1 n’est publié ni au Recueil officiel du droit fédéral (RO) ni au
 Recueil systématique du droit fédéral (RS).
 Art. 8
 
-Entrée en vigueur17
+Entrée en vigueur18
 
 La présente ordonnance entre en vigueur le 25 mai 2009.
 
-15
 16
-
 17
+
+18
 
 Nouvelle teneur selon le ch. I 17 de l’O du 19 déc. 2012 modifiant la publication des
 annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013(RO 2013 255).
@@ -312,32 +316,33 @@ O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 
 Commerce extérieur
 
-Annexe 118
+Annexe 119
 (art. 1, al. 3, 2, al. 1, et 4, al. 1)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
 
-18
+19
 
 6
 
-Anciennement annexe. Non publiée au RO (voir RO 2013 255 1545, 2014 937 3267). Le
-texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36,
-3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Anciennement annexe. Cette annexe et ses mod. ne sont pas publiées au RO
+(RO 2013 255 1545, 2014 937 3267, 2015 377).
+Commande: SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne. Téléchargement:
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
 946.231.169.4
 
 Mesures à l’encontre de la Somalie. O
 
-Annexe 219
+Annexe 220
 (art. 1, al. 4, let. e)
 
 Biens auxquels ne s’applique pas la dérogation prévue
 à l’art. 1, al. 4, let. e
 
-19
+20
 
 1.
 
@@ -375,7 +380,7 @@ Introduite par le ch. II de l’O du 22 mai 2013, en vigueur depuis le 23 mai 20
 
 Commerce extérieur
 
-Annexe 320
+Annexe 321
 (art. 1a)
 
 Biens auxquels s’appliquent les interdictions prévues à l’art. 1a
@@ -390,7 +395,7 @@ Charbon de bois (y compris le charbon de coques ou de noix),
 même aggloméré, à l’exclusion des fusains et du charbon de bois
 conditionné comme médicament, mélangé d’encens ou activé
 
-20
+21
 
 8
 

@@ -4,8 +4,8 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Ordinanza del 13 maggio 2009 che istituisce provvedimenti nei confronti della Somalia"
 lang: "it"
-version: "2014-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20141008/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20141008-it-pdf-a.pdf"
+version: "2015-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20150121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20150121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Somalia
 
 946.231.169.4
 
-del 13 maggio 2009 (Stato 8 ottobre 2014)
+del 13 maggio 2009 (Stato 21 gennaio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -50,6 +50,9 @@ antiproiettili e i caschi, per l’uso individuale del personale delle Nazioni
 Unite e della Svizzera, dei rappresentanti dei mass media e del personale
 umanitario.
 
+b.5 beni e servizi destinati esclusivamente a sostenere la missione dell’Unione
+africana in Somalia (AMISOM) e dei suoi partner strategici;
+
 RU 2009 2405
 1
 RS 946.231
@@ -66,12 +69,9 @@ Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013
 1
 
 946.231.169.4
+c.
 
 Commercio con l’estero
-
-b.5 beni e servizi destinati esclusivamente a sostenere la missione dell’Unione
-africana in Somalia (AMISOM) e dei suoi partner strategici;
-c.
 
 beni e servizi destinati esclusivamente a Stati e organizzazioni regionali per
 la lotta alla pirateria e alla rapina a mano armata in mare, conformemente al
@@ -115,6 +115,18 @@ Divieti concernenti il carbone di legna
 
 1 Per quanto concerne il carbone di legna di cui all’allegato 3, sono vietati:
 
+a.
+
+l’importazione o il trasporto, qualora tale prodotto sia originario della Somalia o sia stato esportato dalla Somalia;
+
+b.
+
+l’acquisto, qualora si trovi in Somalia o sia originario della Somalia.
+
+2 È vietato mettere a disposizione direttamente o indirettamente mezzi finanziari o
+
+fornire sostegno finanziario, assicurazioni o riassicurazioni, concernenti le attività di
+cui al capoverso 1.
 5
 6
 7
@@ -123,14 +135,6 @@ Divieti concernenti il carbone di legna
 10
 
 2
-
-a.
-
-l’importazione o il trasporto, qualora tale prodotto sia originario della Somalia o sia stato esportato dalla Somalia;
-
-b.
-
-l’acquisto, qualora si trovi in Somalia o sia originario della Somalia.
 
 Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013
 (RU 2013 1545).
@@ -142,13 +146,9 @@ Introdotto dal n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 20
 
 Provvedimenti nei confronti della Somalia. O
 
-946.231.169.4
-
-2 È vietato mettere a disposizione direttamente o indirettamente mezzi finanziari o
-fornire sostegno finanziario, assicurazioni o riassicurazioni, concernenti le attività di
-cui al capoverso 1.
-
 Art. 2
+
+946.231.169.4
 
 Blocco degli averi e delle risorse economiche
 
@@ -168,9 +168,6 @@ Art. 3
 Definizioni
 
 Nella presente ordinanza s’intende per:
-
-11
-
 a.
 
 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
@@ -194,15 +191,7 @@ d.
 
 blocco delle risorse economiche: l’impedimento del loro impiego per acquisire averi, merci o servizi, ivi comprese la vendita, la locazione o la costituzione in pegno di tali risorse.
 
-Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013
-(RU 2013 1545).
-
-3
-
-946.231.169.4
 Art. 4
-
-Commercio con l’estero
 
 Divieto di entrata e di transito
 
@@ -211,10 +200,24 @@ Divieto di entrata e di transito
 o il transito in Svizzera sono vietati alle persone fisiche elencate
 nell’allegato 1.12
 
-2 L’Ufficio federale della migrazione (UFM) può concedere deroghe in conformità
+11
+12
 
-alle decisioni del competente comitato del Consiglio di sicurezza delle Nazioni
-Unite.
+Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013
+(RU 2013 1545).
+Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013
+(RU 2013 1545).
+
+3
+
+946.231.169.4
+
+Commercio con l’estero
+
+2 La Segreteria di Stato della migrazione (SEM)13 può concedere deroghe in con-
+
+formità alle decisioni del competente comitato del Consiglio di sicurezza delle
+Nazioni Unite.
 
 Sezione 2: Esecuzione e disposizioni penali
 Art. 5
@@ -223,8 +226,8 @@ Controllo ed esecuzione
 
 1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1, 1a
 
-e 2.13
-2 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
+e 2.14
+2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
 colo 4.
 3 Il
@@ -252,20 +255,26 @@ Disposizioni penali
 
 1 Chiunque viola gli articoli 1, 1a, 2 o 4 è punito conformemente all’articolo 9
 
-LEmb.14
+LEmb.15
 2 Chiunque
 
 viola l’articolo 6 della presente ordinanza è punito conformemente
 all’articolo 10 LEmb.
 
-12
+3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
+
+SECO; essa può ordinare sequestri o confische.
+
 13
+
 14
+15
 
 4
 
-Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013
-(RU 2013 1545).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013
 (RU 2013 1545).
 Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013
@@ -275,12 +284,8 @@ Provvedimenti nei confronti della Somalia. O
 
 946.231.169.4
 
-3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
-
-SECO; essa può ordinare sequestri o confische.
-
-Sezione 3: Pubblicazione ed entrata in vigore15
-Art. 7a16
+Sezione 3: Pubblicazione ed entrata in vigore16
+Art. 7a17
 
 Pubblicazione
 
@@ -288,14 +293,14 @@ Il contenuto dell’allegato 1 non è pubblicato né nella Raccolta ufficiale de
 federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 Art. 8
 
-Entrata in vigore17
+Entrata in vigore18
 
 La presente ordinanza entra in vigore il 25 maggio 2009.
 
-15
 16
-
 17
+
+18
 
 Nuovo testo giusta il n. I 17 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
 degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
@@ -311,32 +316,33 @@ allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255
 
 Commercio con l’estero
 
-Allegato 118
+Allegato 119
 (art. 1 cpv. 3, 2 cpv. 1 e 4 cpv. 1)
 
 Persone fisiche interessate dalle sanzioni finanziarie e
 dal divieto di entrata e di transito nonché imprese e
 organizzazioni interessate dalle sanzioni finanziarie
 
-18
+19
 
 6
 
-Originario all. non pubblicato nella RU (vedi RU 2013 255 1545, 2014 937 e 3267).
-È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO,
-Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
-www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+Originario all.. L’all. e le sue mod. non sono pubblicati nella RU (RU 2013 255 1545,
+2014 937, 3267 e 2015 377).
+È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,
+Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo In-ternet:
+www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Em-barghi
 
 Provvedimenti nei confronti della Somalia. O
 
 946.231.169.4
-Allegato 219
+Allegato 220
 (art. 1 cpv. 4 lett. e)
 
 Beni a cui non si applica l’eccezione di cui
 all’articolo 1 capoverso 4 lettera e
 
-19
+20
 
 1.
 
@@ -373,7 +379,7 @@ Introdotto dal n. II dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2
 
 Commercio con l’estero
 
-Allegato 320
+Allegato 321
 (art. 1a)
 
 Beni a cui si applica il divieto di cui all’articolo 1a
@@ -386,7 +392,7 @@ Designazione della merce
 Carbone di legna, incluso il carbone di gusci o di noci, anche
 agglomerato, escluso il carbone di legna come prodotto medicinale, mescolato con incenso, attivato e carboncino
 
-20
+21
 
 8
 
