@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles"
 lang: "fr"
-version: "2014-11-19"
-source: "https://www.lexfind.ch/tolv/173806/fr"
+version: "2015-01-21"
+source: "https://www.lexfind.ch/tolv/173807/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -834,10 +834,10 @@ décision sur recours ouvre la voie de recours auprès de la chambre administrat
 Titre IV Dispositions générales relatives à la formation professionnelle initiale et au perfectionnement
 professionnel des maîtresses et maîtres
 Art. 81 Enseignement primaire
-1 La direction générale de l’enseignement primaire institue une commission paritaire sous la dénomination « commission paritaire de la formation ».
+1 La direction générale de l’enseignement obligatoire institue une commission paritaire sous la dénomination « commission paritaire de la formation ». (39)
 2 La commission paritaire de la formation délibère et se prononce sur les questions concernant la formation initiale du personnel enseignant; toute question importante traitée entre
 l’enseignement primaire et la section des sciences de l’éducation de l’Université de Genève fait l’objet d’une concertation préalable entre la direction générale de l’enseignement
-primaire et l’association professionnelle représentative du personnel enseignant.
+obligatoire et l’association professionnelle représentative du personnel enseignant.(39)
 3 La commission paritaire de formation garantit la continuité et la cohérence entre la formation initiale et le perfectionnement professionnel des membres du corps enseignant primaire.
 Art. 82 Autres enseignements(10)
 1 Les buts, l’orientation, les principes généraux ainsi que la coordination des modalités financières et d’organisation de la formation professionnelle initiale et du perfectionnement
@@ -1528,3 +1528,5 @@ n.t. : 1B/4, 26, 44, 46, 47/1d, 65/1, 70/2a, 70/2f, 70/2g, 70/3, 80/1, 83/2, 88/
 a. : 51/1 (d. : 51/2-3 >> 51/1-2), 57/7, 62/8, 63/4, 64/5, 69, 79/4, 87, 96/4, 98/3, 100/4, 101/l, 116, 126/4, 131, 140/4, 146
 38. n.t. : 27/2
 12.11.2014 19.11.2014
+39. n.t. : 81/1, 81/2
+14.01.2015 21.01.2015
