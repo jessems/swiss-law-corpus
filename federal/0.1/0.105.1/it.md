@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Protocollo facoltativo del 18 dicembre 2002 alla Convenzione contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2014-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20140213/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20140213-it-pdf-a.pdf"
+version: "2015-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20150121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20150121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall'Assemblea federale il 20 marzo 20092
 Strumento di ratificazione depositato dalla Svizzera il 24 settembre 2009
 Entrato in vigore per la Svizzera il 24 ottobre 2009
 
-(Stato 13 febbraio 2014)
+(Stato 21 gennaio 2015)
 
 Preambolo
 Gli Stati Parte al presente Protocollo,
@@ -49,8 +49,7 @@ periodiche nei luoghi di detenzione;
 
 RU 2009 5449; FF 2007 259
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 del DF del 20 mar. 2009 (RU 2009 5443).
 3
@@ -654,7 +653,7 @@ copia certificata conforme a tutti gli Stati.
 Tortura ed altre pene o trattamenti crudeli, inumani o degradanti.
 Prot. facoltativo
 
-Campo d’applicazione il 13 febbraio 20148
+Campo d’applicazione il 21 gennaio 20158
 Stati partecipanti
 
 Ratifica
@@ -668,8 +667,8 @@ Azerbaigian*
 Benin
 Bolivia
 Bosnia ed Erzegovina*
-Bulgaria
 Brasile
+Bulgaria
 Burkina Faso
 Burundi
 Cambogia
@@ -683,6 +682,7 @@ Danimarca
 Ecuador
 Estonia
 Filippine*
+Finlandia
 Francia*
 Gabon
 Georgia
@@ -696,8 +696,6 @@ Kirghizistan
 Libano
 Liberia
 Liechtenstein
-Lituania
-Lussemburgo
 
 1° ottobre
 15 novembre
@@ -707,8 +705,8 @@ Lussemburgo
 20 settembre
 23 maggio
 24 ottobre
-1° giugno
 12 gennaio
+1° giugno
 7 luglio
 18 ottobre
 30 marzo
@@ -722,6 +720,7 @@ Lussemburgo
 20 luglio
 18 dicembre
 17 aprile
+8 ottobre
 11 novembre
 22 settembre
 9 agosto
@@ -735,8 +734,6 @@ Lussemburgo
 22 dicembre
 22 settembre
 3 novembre
-20 gennaio
-19 maggio
 
 8
 
@@ -750,8 +747,8 @@ Entrata in vigore
 2006
 2006
 2008
-2011
 2007
+2011
 2010
 2013 A
 2007
@@ -765,6 +762,7 @@ Entrata in vigore
 2010
 2006
 2012 A
+2014
 2008
 2010
 2005 A
@@ -778,8 +776,6 @@ Entrata in vigore
 2008 A
 2004 A
 2006
-2014 A
-2010
 
 22 giugno
 22 giugno
@@ -789,8 +785,8 @@ Entrata in vigore
 20 ottobre
 22 giugno
 23 novembre
-1° luglio
 11 febbraio
+1° luglio
 6 agosto
 17 novembre
 29 aprile
@@ -804,6 +800,7 @@ Entrata in vigore
 19 agosto
 17 gennaio
 17 maggio
+7 novembre
 11 dicembre
 22 ottobre
 22 giugno
@@ -817,8 +814,6 @@ Entrata in vigore
 21 gennaio
 22 giugno
 3 dicembre
-19 febbraio
-18 giugno
 
 2006
 2006
@@ -828,8 +823,8 @@ Entrata in vigore
 2006
 2006
 2008
-2011
 2007
+2011
 2010
 2013
 2007
@@ -843,6 +838,7 @@ Entrata in vigore
 2010
 2007
 2012
+2014
 2008
 2010
 2006
@@ -856,10 +852,8 @@ Entrata in vigore
 2009
 2006
 2006
-2014
-2010
 
-RU 2009 5463, 2010 6407, 2011 4555, 2013 697 e 2014 511.
+RU 2009 5449, 2010 6407, 2011 4555, 2013 697, 2014 511 e 2015 379.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -874,17 +868,22 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Lituania
+Lussemburgo
 Macedonia
 Maldive
 Mali
 Malta
+Marocco
 Mauritania
 Maurizio
 Messico
 Moldova
 Montenegro*
+Mozambico
 Nauru
 Nicaragua
+Niger
 Nigeria
 Norvegia
 Nuova Zelandaa
@@ -896,6 +895,7 @@ Perù
 Polonia
 Portogallo
 Regno Unito
+Man, Isola di
 Romania*
 Senegal
 Serbia
@@ -907,20 +907,23 @@ Togo
 Tunisia
 Turchia
 Ucraina
-Ungheria*
-Uruguay
 
+20 gennaio
+19 maggio
 13 febbraio
 15 febbraio
 12 maggio
 24 settembre
+24 novembre
 3 ottobre
 21 giugno
 11 aprile
 24 luglio
 6 marzo
+1° luglio
 24 gennaio
 25 febbraio
+7 novembre
 27 luglio
 27 giugno
 14 marzo
@@ -932,6 +935,7 @@ Uruguay
 14 settembre
 15 gennaio
 10 dicembre
+24 febbraio
 2 luglio
 18 ottobre
 26 settembre
@@ -943,29 +947,27 @@ Uruguay
 29 giugno
 27 settembre
 19 settembre
-12 gennaio
-8 dicembre
-
-*
-
-a
-b
 
 16
 
 Entrata in vigore
 
+2014 A
+2010
 2009
 2006
 2005
 2003
+2014 A
 2012
 2005 A
 2005
 2006
 2009
+2014 A
 2013 A
 2009
+2014 A
 2009 A
 2013
 2007
@@ -977,6 +979,7 @@ Entrata in vigore
 2005
 2013
 2003
+2014
 2009
 2006
 2006
@@ -988,20 +991,23 @@ Entrata in vigore
 2011 A
 2011
 2006
-2012 A
-2005
 
+19 febbraio
+18 giugno
 15 marzo
 22 giugno
 22 giugno
 22 giugno
+24 dicembre
 2 novembre
 22 giugno
 22 giugno
 23 agosto
 5 aprile
+31 luglio
 23 febbraio
 27 marzo
+7 dicembre
 26 agosto
 27 luglio
 13 aprile
@@ -1013,6 +1019,7 @@ Entrata in vigore
 22 giugno
 14 febbraio
 22 giugno
+24 febbraio
 1° agosto
 17 novembre
 26 ottobre
@@ -1024,20 +1031,23 @@ Entrata in vigore
 29 luglio
 27 ottobre
 19 ottobre
-11 febbraio
-22 giugno
 
+2014
+2010
 2009
 2006
 2006
 2006
+2014
 2012
 2006
 2006
 2006
 2009
+2014
 2013
 2009
+2014
 2009
 2013
 2007
@@ -1049,6 +1059,7 @@ Entrata in vigore
 2006
 2013
 2006
+2014
 2009
 2006
 2006
@@ -1060,6 +1071,36 @@ Entrata in vigore
 2011
 2011
 2006
+
+0.105.1
+
+Tortura ed altre pene o trattamenti crudeli, inumani o degradanti.
+Prot. facoltativo
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Ungheria*
+Uruguay
+
+12 gennaio
+8 dicembre
+
+*
+
+a
+b
+
+Entrata in vigore
+
+2012 A
+2005
+
+11 febbraio
+22 giugno
+
 2012
 2006
 
@@ -1070,3 +1111,11 @@ http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internaz
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Il Prot. non vale per Tokelau.
 Il Prot. si applica al Regno in Europa.
+
+17
+
+0.105.1
+
+18
+
+Diritti dell’uomo e libertà fondamentali

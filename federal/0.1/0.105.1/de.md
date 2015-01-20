@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Fakultativprotokoll vom 18. Dezember 2002 zum Übereinkommen gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2014-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20140213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20140213-de-pdf-a.pdf"
+version: "2015-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20150121/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20150121-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 20092
 Schweizerische Ratifikationsurkunde hinterlegt am 24. September 2009
 In Kraft getreten für die Schweiz am 24. Oktober 2009
 
-(Stand am 13. Februar 2014)
+(Stand am 21. Januar 2015)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -42,8 +42,7 @@ eingedenk dessen, dass die wirksame Verhütung von Folter und anderer grausamer,
 unmenschlicher oder erniedrigender Behandlung oder Strafe Bildungsmassnahmen
 oder eine Kombination verschiedener Massnahmen des Gesetzgebers, der Verwaltung, der Gerichte oder sonstiger Art erfordern,
 ferner im Hinblick darauf, dass die Weltkonferenz für Menschenrechte, die im Juni
-1993 in Wien stattfand, entschlossen erklärte, dass sich die Bemühungen zur Ausrottung der Folter in erster Linie auf die Prävention konzentrieren sollten, und dazu
-AS 2009 5449; BBl 2007 265
+1993 in Wien stattfand, entschlossen erklärte, dass sich die Bemühungen zur AusrotAS 2009 5449; BBl 2007 265
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
@@ -57,6 +56,7 @@ SR 0.105
 
 Menschenrechte und Grundfreiheiten
 
+tung der Folter in erster Linie auf die Prävention konzentrieren sollten, und dazu
 aufrief, ein Fakultativprotokoll zum Übereinkommen zu beschliessen, mit dem ein
 auf Prävention ausgerichtetes System regelmässiger Besuche von Orten der Freiheitsentziehung eingerichtet werden soll,
 überzeugt, dass der Schutz von Personen, denen die Freiheit entzogen ist, vor Folter
@@ -97,7 +97,7 @@ Folgenden als «nationaler Präventionsmechanismus» bezeichnet).
 SR 0.120
 
 Folter und andere grausame, grausame oder erniedrigende Behandlung oder
-Strafe. Fakultativprot.
+Strafe. Fakultativprotokoll
 
 0.105.1
 
@@ -190,7 +190,7 @@ zur Anwendung:
 4
 
 Folter und andere grausame, grausame oder erniedrigende Behandlung oder
-Strafe. Fakultativprot.
+Strafe. Fakultativprotokoll
 
 0.105.1
 
@@ -286,7 +286,7 @@ anderer grausamer, unmenschlicher oder erniedrigender Behandlung oder
 Strafe hinwirken.
 
 Folter und andere grausame, grausame oder erniedrigende Behandlung oder
-Strafe. Fakultativprot.
+Strafe. Fakultativprotokoll
 
 0.105.1
 
@@ -393,7 +393,7 @@ einen öffentlichen Tätigkeitsbericht vor.
 8
 
 Folter und andere grausame, grausame oder erniedrigende Behandlung oder
-Strafe. Fakultativprot.
+Strafe. Fakultativprotokoll
 
 0.105.1
 
@@ -490,7 +490,7 @@ Weise benachteiligt werden.
 10
 
 Folter und andere grausame, grausame oder erniedrigende Behandlung oder
-Strafe. Fakultativprot.
+Strafe. Fakultativprotokoll
 
 0.105.1
 
@@ -563,7 +563,7 @@ dieses Protokolls wirksam zu fördern.
 12
 
 Folter und andere grausame, grausame oder erniedrigende Behandlung oder
-Strafe. Fakultativprot.
+Strafe. Fakultativprotokoll
 
 0.105.1
 
@@ -639,11 +639,11 @@ Abschriften dieses Protokolls.
 SR 0.192.120.1
 
 Folter und andere grausame, grausame oder erniedrigende Behandlung oder
-Strafe. Fakultativprot.
+Strafe. Fakultativprotokoll
 
 0.105.1
 
-Geltungsbereich am 13. Februar 20148
+Geltungsbereich am 21. Januar 20158
 Vertragsstaaten
 
 Ratifikation
@@ -668,6 +668,7 @@ Dänemark
 Deutschland*
 Ecuador
 Estland
+Finnland
 Frankreich*
 Gabun
 Georgien
@@ -685,10 +686,6 @@ Liberia
 Liechtenstein
 Litauen
 Luxemburg
-Malediven
-Mali
-Malta
-Mauretanien
 
 1. Oktober
 2003 B
@@ -717,6 +714,8 @@ Mauretanien
 20. Juli
 2010
 18. Dezember 2006
+8. Oktober
+2014
 11. November 2008
 22. September 2010
 9. August
@@ -744,13 +743,6 @@ Mauretanien
 2014 B
 19. Mai
 2010
-15. Februar
-2006
-12. Mai
-2005
-24. September 2003
-3. Oktober
-2012
 
 22. Juni
 2006
@@ -784,6 +776,7 @@ Mauretanien
 2010
 17. Januar
 2007
+7. November 2014
 11. Dezember 2008
 22. Oktober
 2010
@@ -815,17 +808,10 @@ Mauretanien
 2014
 18. Juni
 2010
-22. Juni
-2006
-22. Juni
-2006
-22. Juni
-2006
-2. November 2012
 
 8
 
-AS 2009 5449, 2010 6407, 2011 4555, 2013 697 und 2014 511.
+AS 2009 5449, 2010 6407, 2011 4555, 2013 697, 2014 511 und 2015 379.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -842,15 +828,22 @@ Beitritt (B)
 
 Inkrafttreten
 
+Malediven
+Mali
+Malta
+Marokko
+Mauretanien
 Mauritius
 Mazedonien
 Mexiko
 Moldau
 Montenegro*
+Mosambik
 Nauru
 Neuseelanda
 Nicaragua
 Niederlandeb
+Niger
 Nigeria
 Norwegen
 Österreich
@@ -875,9 +868,15 @@ Türkei
 Ukraine
 Ungarn*
 Uruguay
-Vereinigtes Königreich
-Zypern
 
+15. Februar
+2006
+12. Mai
+2005
+24. September 2003
+24. November 2014 B
+3. Oktober
+2012
 21. Juni
 2005 B
 13. Februar
@@ -888,6 +887,8 @@ Zypern
 2006
 6. März
 2009
+1. Juli
+2014 B
 24. Januar
 2013 B
 14. März
@@ -895,6 +896,7 @@ Zypern
 25. Februar
 2009
 28. September 2010
+7. November 2014 B
 27. Juli
 2009 B
 27. Juni
@@ -933,10 +935,15 @@ Zypern
 12. Januar
 2012 B
 8. Dezember 2005
-10. Dezember 2003
-29. April
-2009
 
+22. Juni
+2006
+22. Juni
+2006
+22. Juni
+2006
+24. Dezember 2014
+2. November 2012
 22. Juni
 2006
 15. März
@@ -947,6 +954,8 @@ Zypern
 2006
 5. April
 2009
+31. Juli
+2014
 23. Februar
 2013
 13. April
@@ -955,6 +964,7 @@ Zypern
 2009
 28. Oktober
 2010
+7. Dezember 2014
 26. August
 2009
 27. Juli
@@ -1002,17 +1012,43 @@ Zypern
 2012
 22. Juni
 2006
-22. Juni
-2006
-29. Mai
+
+16
+
+Folter und andere grausame, grausame oder erniedrigende Behandlung oder
+Strafe. Fakultativprotokoll
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Vereinigtes Königreich
+Insel Man
+Zypern
+
+10. Dezember 2003
+24. Februar
+2014
+29. April
 2009
+
+22. Juni
+24. Februar
+29. Mai
 
 *
 
 a
 b
 
-16
+0.105.1
+
+2006
+2014
+2009
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
@@ -1020,3 +1056,11 @@ und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Protokoll gilt nicht für Tokelau.
 Für das Königreich in Europa.
+
+17
+
+0.105.1
+
+18
+
+Menschenrechte und Grundfreiheiten
