@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Protocole facultatif du 18 décembre 2002 se rapportant à la Convention contre la torture et autres peines ou traitements cruels, inhumains ou dégradants"
 lang: "fr"
-version: "2014-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20140213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20140213-fr-pdf-a.pdf"
+version: "2015-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20150121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20150121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 20 mars 20091
 Instrument de ratification suisse déposé le 24 septembre 2009
 Entré en vigueur pour la Suisse le 24 octobre 2009
 
-(Etat le 13 février 2014)
+(Etat le 21 janvier 2015)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -46,7 +46,6 @@ rappelant également que la Conférence mondiale sur les droits de l’homme a d
 avec fermeté que les efforts tendant à éliminer la torture devaient, avant tout, être
 centrés sur la prévention et a lancé un appel en vue de l’adoption d’un protocole
 facultatif se rapportant à la Convention, visant à mettre en place un système préventif de visites régulières sur les lieux de détention,
-
 RO 2009 5449; FF 2007 261
 1
 Art. 1 al. 1 de l’AF du 20 mars 2009 (RO 2009 5443).
@@ -66,10 +65,12 @@ les lieux de détention,
 sont convenus de ce qui suit:
 
 Partie I
+
 Principes généraux
+
 Art. 1
-Le présent Protocole a pour objectif l’établissement d’un système de visites régulières, effectuées par des organismes internationaux et nationaux indépendants, sur les
-lieux où se trouvent des personnes privées de liberté, afin de prévenir la torture et
+Le présent Protocole a pour objectif l’établissement d’un système de visites régulières, effectuées par des organismes internationaux et nationaux indépendants, sur
+les lieux où se trouvent des personnes privées de liberté, afin de prévenir la torture et
 autres peines ou traitements cruels, inhumains ou dégradants.
 Art. 2
 1. Il est constitué un Sous-Comité pour la prévention de la torture et autres peines
@@ -87,8 +88,11 @@ Art. 3
 Chaque Etat partie met en place, désigne ou administre, à l’échelon national, un ou
 plusieurs organes de visite chargés de prévenir la torture et autres peines ou traitements cruels, inhumains ou dégradants (ci-après dénommés mécanisme national de
 prévention).
-
-3
+Art. 4
+1. Chaque Etat partie autorise les mécanismes visés aux art. 2 et 3 à effectuer des
+visites, conformément au présent Protocole, dans tout lieu placé sous sa juridiction
+ou sous son contrôle où se trouvent ou pourraient se trouver des personnes privées
+de liberté sur l’ordre d’une autorité publique ou à son instigation, ou avec son con3
 
 2
 
@@ -99,12 +103,7 @@ Prot. facultatif
 
 0.105.1
 
-Art. 4
-1. Chaque Etat partie autorise les mécanismes visés aux art. 2 et 3 à effectuer des
-visites, conformément au présent Protocole, dans tout lieu placé sous sa juridiction
-ou sous son contrôle où se trouvent ou pourraient se trouver des personnes privées
-de liberté sur l’ordre d’une autorité publique ou à son instigation, ou avec son
-consentement exprès ou tacite (ci-après dénommé lieu de détention). Ces visites sont
+sentement exprès ou tacite (ci-après dénommé lieu de détention). Ces visites sont
 effectuées afin de renforcer, s’il y a lieu, la protection desdites personnes contre la
 torture et autres peines ou traitements cruels, inhumains ou dégradants.
 2. Aux fins du présent Protocole, on entend par privation de liberté toute forme de
@@ -113,10 +112,13 @@ gré, ordonné par une autorité judiciaire ou administrative ou toute autre aut
 publique.
 
 Partie II
+
 Sous-Comité de la prévention
+
 Art. 5
-1. Le Sous-Comité de la prévention se compose de dix membres. Lorsque le nombre des ratifications ou adhésions au présent Protocole aura atteint cinquante, celui
-des membres du Sous-Comité de la prévention sera porté à vingt-cinq.
+1. Le Sous-Comité de la prévention se compose de dix membres. Lorsque le
+nombre des ratifications ou adhésions au présent Protocole aura atteint cinquante,
+celui des membres du Sous-Comité de la prévention sera porté à vingt-cinq.
 2. Les membres du Sous-Comité de la prévention sont choisis parmi des personnalités de haute moralité ayant une expérience professionnelle reconnue dans le
 domaine de l’administration de la justice, en particulier en matière de droit pénal et
 d’administration pénitentiaire ou policière, ou dans les divers domaines ayant un
@@ -130,13 +132,6 @@ les sexes, sur la base des principes d’égalité et de non-discrimination.
 même Etat.
 6. Les membres du Sous-Comité de la prévention siègent à titre individuel, agissent
 en toute indépendance et impartialité et doivent être disponibles pour exercer efficacement leurs fonctions au sein du Sous-Comité de la prévention.
-
-3
-
-0.105.1
-
-Droits de l’homme et libertés fondamentales
-
 Art. 6
 1. Chaque Etat partie peut désigner, conformément au par. 2 ci-après, deux candidats au plus, possédant les qualifications et satisfaisant aux exigences énoncées à
 l’art. 5, et fournit à ce titre des informations détaillées sur les qualifications des
@@ -149,6 +144,11 @@ b)
 
 L’un des deux candidats au moins doit avoir la nationalité de l’Etat partie
 auteur de la désignation;
+3
+
+0.105.1
+
+Droits de l’homme et libertés fondamentales
 
 c)
 
@@ -200,11 +200,6 @@ les deux candidats obtiennent le même nombre de voix, la procédure est la suiv
 
 4
 
-Torture et autres peines ou traitements cruels, inhumains ou dégradants.
-Prot. facultatif
-
-0.105.1
-
 a)
 
 Si l’un seulement des candidats a été désigné par l’Etat partie dont il est ressortissant, il est élu membre du Sous-Comité de la prévention;
@@ -219,12 +214,18 @@ c)
 Si aucun des deux candidats n’a été désigné par l’Etat partie dont il est ressortissant, un vote séparé au scrutin secret a lieu pour déterminer celui qui
 est élu.
 
+Torture et autres peines ou traitements cruels, inhumains ou dégradants.
+Prot. facultatif
+
+0.105.1
+
 Art. 8
 Si un membre du Sous-Comité de la prévention décède, se démet de ses fonctions ou
 n’est plus en mesure pour quelque autre raison de s’acquitter de ses attributions au
-Sous-Comité de la prévention, l’Etat partie qui l’a désigné propose, en tenant compte de la nécessité d’assurer un équilibre adéquat entre les divers domaines de compétence, un autre candidat possédant les qualifications et satisfaisant aux exigences
-énoncées à l’art. 5, qui siège jusqu’à la réunion suivante des Etats parties, sous
-réserve de l’approbation de la majorité des Etats parties. Cette approbation est
+Sous-Comité de la prévention, l’Etat partie qui l’a désigné propose, en tenant
+compte de la nécessité d’assurer un équilibre adéquat entre les divers domaines de
+compétence, un autre candidat possédant les qualifications et satisfaisant aux exigences énoncées à l’art. 5, qui siège jusqu’à la réunion suivante des Etats parties,
+sous réserve de l’approbation de la majorité des Etats parties. Cette approbation est
 considérée comme acquise à moins que la moitié des Etats parties ou davantage
 n’émettent une opinion défavorable dans un délai de six semaines à compter du
 moment où ils ont été informés par le Secrétaire général de l’Organisation des
@@ -254,17 +255,19 @@ c)
 Le Sous-Comité de la prévention se réunit à huit clos.
 
 3. Le Secrétaire général de l’Organisation des Nations Unies convoque la première
-réunion du Sous-Comité de la prévention. Après sa première réunion, le SousComité de la prévention se réunit à toute occasion prévue par son règlement inté5
+réunion du Sous-Comité de la prévention. Après sa première réunion, le SousComité de la prévention se réunit à toute occasion prévue par son règlement intérieur. Les sessions du Sous-Comité de la prévention et du Comité contre la torture
+ont lieu simultanément au moins une fois par an.
+
+5
 
 0.105.1
 
 Droits de l’homme et libertés fondamentales
 
-rieur. Les sessions du Sous-Comité de la prévention et du Comité contre la torture
-ont lieu simultanément au moins une fois par an.
-
 Partie III
+
 Mandat du Sous-Comité de la prévention
+
 Art. 11
 Le Sous-Comité de la prévention:
 a)
@@ -315,11 +318,6 @@ pertinents qu’il pourrait demander pour évaluer les besoins et les mesures à
 prendre pour renforcer la protection des personnes privées de liberté contre
 la torture et autres peines ou traitements cruels, inhumains ou dégradants;
 
-Torture et autres peines ou traitements cruels, inhumains ou dégradants.
-Prot. facultatif
-
-0.105.1
-
 c)
 
 A encourager et à faciliter les contacts entre le Sous-Comité de la prévention
@@ -331,9 +329,14 @@ A examiner les recommandations du Sous-Comité de la prévention et à
 engager le dialogue avec lui au sujet des mesures qui pourraient être prises
 pour les mettre en œuvre.
 
+Torture et autres peines ou traitements cruels, inhumains ou dégradants.
+Prot. facultatif
+
+0.105.1
+
 Art. 13
-1. Le Sous-Comité de la prévention établit, d’abord par tirage au sort, un programme de visites régulières dans les Etats parties en vue de s’acquitter de son mandat tel
-qu’il est défini à l’art. 11.
+1. Le Sous-Comité de la prévention établit, d’abord par tirage au sort, un programme de visites régulières dans les Etats parties en vue de s’acquitter de son
+mandat tel qu’il est défini à l’art. 11.
 2. Après avoir procédé à des consultations, le Sous-Comité de la prévention communique son programme aux Etats parties afin qu’ils puissent prendre, sans délai,
 les dispositions d’ordre pratique nécessaires pour que les visites puissent avoir lieu.
 3. Les visites sont conduites par au moins deux membres du Sous-Comité de la
@@ -375,16 +378,18 @@ la prévention pense qu’elle pourrait fournir des renseignements pertinents;
 e)
 
 La liberté de choisir les lieux qu’il visitera et les personnes qu’il rencontrera.
+
+2. Il ne peut être fait objection à la visite d’un lieu de détention déterminé que pour
+des raisons pressantes et impérieuses liées à la défense nationale, à la sécurité publique, à des catastrophes naturelles ou à des troubles graves là où la visite doit avoir
+lieu, qui empêchent provisoirement que la visite ait lieu. Un Etat partie ne saurait
+invoquer l’existence d’un état d’urgence pour faire objection à une visite.
+
 7
 
 0.105.1
 
 Droits de l’homme et libertés fondamentales
 
-2. Il ne peut être fait objection à la visite d’un lieu de détention déterminé que pour
-des raisons pressantes et impérieuses liées à la défense nationale, à la sécurité publique, à des catastrophes naturelles ou à des troubles graves là où la visite doit avoir
-lieu, qui empêchent provisoirement que la visite ait lieu. Un Etat partie ne saurait
-invoquer l’existence d’un état d’urgence pour faire objection à une visite.
 Art. 15
 Aucune autorité publique ni aucun fonctionnaire n’ordonnera, n’appliquera, n’autorisera ou ne tolérera de sanction à l’encontre d’une personne ou d’une organisation
 qui aura communiqué des renseignements, vrais ou faux, au Sous-Comité de la
@@ -406,7 +411,9 @@ s’expliquer, de faire une déclaration publique à ce sujet ou de publier le r
 Sous-Comité de la prévention.
 
 Partie IV
+
 Mécanismes nationaux de prévention
+
 Art. 17
 Chaque Etat partie administre, désigne ou met en place au plus tard un an après
 l’entrée en vigueur ou la ratification du présent Protocole, ou son adhésion audit
@@ -414,6 +421,11 @@ Protocole, un ou plusieurs mécanismes nationaux de prévention indépendants en
 de prévenir la torture à l’échelon national. Les mécanismes mis en place par des
 entités décentralisées pourront être désignés comme mécanismes nationaux de
 prévention aux fins du présent Protocole, s’ils sont conformes à ses dispositions.
+Art. 18
+1. Les Etats parties garantissent l’indépendance des mécanismes nationaux de
+prévention dans l'exercice de leurs fonctions et l’indépendance de leur personnel.
+2. Les Etats parties prennent les mesures nécessaires pour veiller à ce que les
+experts du mécanisme national de prévention possèdent les compétences et les
 
 8
 
@@ -422,11 +434,6 @@ Prot. facultatif
 
 0.105.1
 
-Art. 18
-1. Les Etats parties garantissent l’indépendance des mécanismes nationaux de
-prévention dans l'exercice de leurs fonctions et l’indépendance de leur personnel.
-2. Les Etats parties prennent les mesures nécessaires pour veiller à ce que les
-experts du mécanisme national de prévention possèdent les compétences et les
 connaissances professionnelles requises. Ils s’efforcent d’assurer l’équilibre entre les
 sexes et une représentation adéquate des groupes ethniques et minoritaires du pays.
 3. Les Etats parties s’engagent à dégager les ressources nécessaires au fonctionnement des mécanismes nationaux de prévention.
@@ -471,12 +478,6 @@ c)
 
 L’accès à tous les lieux de détention et à leurs installations et équipements;
 
-9
-
-0.105.1
-
-Droits de l’homme et libertés fondamentales
-
 d)
 
 La possibilité de s’entretenir en privé avec les personnes privées de liberté,
@@ -492,6 +493,11 @@ f)
 
 Le droit d’avoir des contacts avec le Sous-Comité de la prévention, de lui
 communiquer des renseignements et de le rencontrer.
+9
+
+0.105.1
+
+Droits de l’homme et libertés fondamentales
 
 Art. 21
 1. Aucune autorité publique ni aucun fonctionnaire n’ordonnera, n’appliquera,
@@ -508,7 +514,9 @@ Les Etats parties au présent Protocole s’engagent à publier et à diffuser l
 annuels des mécanismes nationaux de prévention.
 
 Partie V
+
 Déclaration
+
 Art. 24
 1. Au moment de la ratification, les Etats parties peuvent faire une déclaration
 indiquant qu’ils ajournent l’exécution des obligations qui leur incombent en vertu de
@@ -517,15 +525,10 @@ la troisième ou de la quatrième partie du présent Protocole.
 prévention, le Comité contre la torture peut proroger cette période de deux ans
 encore.
 
-10
-
-Torture et autres peines ou traitements cruels, inhumains ou dégradants.
-Prot. facultatif
-
-0.105.1
-
 Partie VI
+
 Dispositions financières
+
 Art. 25
 1. Les dépenses résultant des travaux du Sous-Comité de la prévention créé en vertu
 du présent Protocole sont prises en charge par l’Organisation des Nations Unies.
@@ -533,6 +536,14 @@ du présent Protocole sont prises en charge par l’Organisation des Nations Uni
 Sous-Comité de la prévention le personnel et les installations qui lui sont nécessaires
 pour s’acquitter efficacement des fonctions qui lui sont confiées en vertu du présent
 Protocole.
+
+10
+
+Torture et autres peines ou traitements cruels, inhumains ou dégradants.
+Prot. facultatif
+
+0.105.1
+
 Art. 26
 1. Il est établi, conformément aux procédures pertinentes de l’Assemblée générale,
 un fonds spécial, qui sera administré conformément au règlement financier et aux
@@ -543,7 +554,9 @@ mécanismes nationaux de prévention.
 les gouvernements, les organisations intergouvernementales et non gouvernementales et d’autres entités privées ou publiques.
 
 Partie VII
+
 Dispositions finales
+
 Art. 27
 1. Le présent Protocole est ouvert à la signature de tout Etat qui a signé la Convention.
 2. Le présent Protocole est soumis à la ratification de tout Etat qui a ratifié la
@@ -555,13 +568,6 @@ général de l’Organisation des Nations Unies.
 5. Le Secrétaire général de l’Organisation des Nations Unies informera tous les
 Etats qui auront signé le présent Protocole ou qui y auront adhéré du dépôt de
 chaque instrument de ratification ou d’adhésion.
-
-11
-
-0.105.1
-
-Droits de l’homme et libertés fondamentales
-
 Art. 28
 1. Le présent Protocole entrera en vigueur le trentième jour suivant la date du dépôt
 auprès du Secrétaire général de l’Organisation des Nations Unies du vingtième
@@ -574,6 +580,12 @@ ou d’adhésion.
 Art. 29
 Les dispositions du présent Protocole s’appliquent, sans limitation ni exception
 aucune, à toutes les unités constitutives des Etats fédéraux.
+11
+
+0.105.1
+
+Droits de l’homme et libertés fondamentales
+
 Art. 30
 Il ne sera admis aucune réserve au présent Protocole.
 Art. 31
@@ -591,7 +603,17 @@ humanitaire.
 Art. 33
 1. Tout Etat partie peut dénoncer le présent Protocole à tout moment, par notification écrite adressée au Secrétaire général de l’Organisation des Nations Unies, qui en
 informe alors les autres Etats parties au Protocole et à la Convention. La dénonciation prend effet un an après la date à laquelle la notification est reçue par le Secrétaire général.
-
+2. Une telle dénonciation ne libère pas l’Etat partie des obligations qui lui incombent en vertu du présent Protocole en ce qui concerne tout acte ou toute situation qui
+se sera produit avant la date à laquelle la dénonciation prendra effet, ou toute mesure
+que le Sous-Comité de la prévention aura décidé ou pourra décider d’adopter à
+l’égard de l’Etat partie concerné ; elle ne fera nullement obstacle à la poursuite de
+l’examen de questions dont le Sous-Comité de la prévention était déjà saisi avant la
+date à laquelle la dénonciation a pris effet.
+3. Après la date à laquelle la dénonciation par un Etat partie prend effet, le SousComité de la prévention n’entreprend l’examen d’aucune question nouvelle concernant cet Etat.
+Art. 34
+1. Tout Etat partie au présent Protocole peut proposer un amendement et déposer sa
+proposition auprès du Secrétaire général de l’Organisation des Nations Unies. Le
+Secrétaire général communique la proposition d’amendement aux Etats parties au
 4
 5
 
@@ -605,17 +627,6 @@ Prot. facultatif
 
 0.105.1
 
-2. Une telle dénonciation ne libère pas l’Etat partie des obligations qui lui incombent en vertu du présent Protocole en ce qui concerne tout acte ou toute situation qui
-se sera produit avant la date à laquelle la dénonciation prendra effet, ou toute mesure
-que le Sous-Comité de la prévention aura décidé ou pourra décider d’adopter à
-l’égard de l’Etat partie concerné ; elle ne fera nullement obstacle à la poursuite de
-l’examen de questions dont le Sous-Comité de la prévention était déjà saisi avant la
-date à laquelle la dénonciation a pris effet.
-3. Après la date à laquelle la dénonciation par un Etat partie prend effet, le SousComité de la prévention n’entreprend l’examen d’aucune question nouvelle concernant cet Etat.
-Art. 34
-1. Tout Etat partie au présent Protocole peut proposer un amendement et déposer sa
-proposition auprès du Secrétaire général de l’Organisation des Nations Unies. Le
-Secrétaire général communique la proposition d’amendement aux Etats parties au
 présent Protocole en leur demandant de lui faire savoir s’ils sont favorables à
 l’’organisation d’une conférence d’Etats parties en vue de l’examen de la proposition et de sa mise aux voix. Si, dans les quatre mois qui suivent la date d’’une telle
 communication, le tiers au moins des Etats parties se prononcent en faveur de la
@@ -635,17 +646,6 @@ prévention jouissent des privilèges et immunités qui leur sont nécessaires p
 exercer leurs fonctions en toute indépendance. Les membres du Sous-Comité de la
 prévention jouissent des privilèges et immunités prévus à la section 22 de la Convention sur les privilèges et immunités des Nations Unies6, du 13 février 1946, sous
 réserve des dispositions de la section 23 de ladite Convention.
-
-6
-
-RS 0.192.120.1
-
-13
-
-0.105.1
-
-Droits de l’homme et libertés fondamentales
-
 Art. 36
 Lorsqu’ils se rendent dans un Etat partie, les membres du Sous-Comité de la prévention doivent, sans préjudice des dispositions et des buts du présent Protocole ni des
 privilèges et immunités dont ils peuvent jouir:
@@ -665,14 +665,17 @@ des Nations Unies.
 certifiée conforme du présent Protocole à tous les Etats.
 (Suivent les signatures)
 
-14
+6
 
-Torture et autres peines ou traitements cruels, inhumains ou dégradants.
-Prot. facultatif
+RS 0.192.120.1
+
+13
 
 0.105.1
 
-Champ d’application le 13 février 20147
+Droits de l’homme et libertés fondamentales
+
+Champ d’application le 21 janvier 20157
 Etats parties
 
 Ratification
@@ -701,6 +704,7 @@ Danemark
 Equateur
 Espagne
 Estonie
+Finlande
 France*
 Gabon
 Géorgie
@@ -740,6 +744,7 @@ Luxembourg
 20 juillet
 4 avril
 18 décembre
+8 octobre
 11 novembre
 22 septembre
 9 août
@@ -757,6 +762,8 @@ Luxembourg
 19 mai
 
 7
+
+14
 
 Entrée en vigueur
 
@@ -783,6 +790,7 @@ Entrée en vigueur
 2010
 2006
 2006
+2014
 2008
 2010
 2005 A
@@ -822,6 +830,7 @@ Entrée en vigueur
 19 août
 22 juin
 17 janvier
+7 novembre
 11 décembre
 22 octobre
 22 juin
@@ -861,6 +870,7 @@ Entrée en vigueur
 2010
 2006
 2007
+2014
 2008
 2010
 2006
@@ -877,15 +887,12 @@ Entrée en vigueur
 2014
 2010
 
-RO 2009 5463, 2010 6407, 2011 4555, 2013 697, 2014 511.
+RO 2009 5463, 2010 6407, 2011 4555, 2013 697, 2014 511, 2015 379.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-15
-
-0.105.1
-
-Droits de l’homme et libertés fondamentales
+Torture et autres peines ou traitements cruels, inhumains ou dégradants.
+Prot. facultatif
 
 Etats parties
 
@@ -896,13 +903,16 @@ Macédoine
 Maldives
 Mali
 Malte
+Maroc
 Maurice
 Mauritanie
 Mexique
 Moldova
 Monténégro*
+Mozambique
 Nauru
 Nicaragua
+Niger
 Nigéria
 Norvège
 Nouvelle-Zélandea
@@ -917,6 +927,7 @@ Portugal
 République tchèque
 Roumanie*
 Royaume-Uni
+Ile de Man
 Sénégal
 Serbie
 Slovénie
@@ -925,20 +936,21 @@ Suisse
 Togo
 Tunisie
 Turquie
-Ukraine
-Uruguay
 
 13 février
 15 février
 12 mai
 24 septembre
+24 novembre
 21 juin
 3 octobre
 11 avril
 24 juillet
 6 mars
+1er juillet
 24 janvier
 25 février
+7 novembre
 27 juillet
 27 juin
 14 mars
@@ -953,6 +965,7 @@ Uruguay
 10 juillet
 2 juillet
 10 décembre
+24 février
 18 octobre
 26 septembre
 23 janvier
@@ -961,15 +974,8 @@ Uruguay
 20 juillet
 29 juin
 27 septembre
-19 septembre
-8 décembre
 
-*
-
-a
-b
-
-16
+0.105.1
 
 Entrée en vigueur
 
@@ -977,13 +983,16 @@ Entrée en vigueur
 2006
 2005
 2003
+2014 A
 2005 A
 2012
 2005
 2006
 2009
+2014 A
 2013 A
 2009
+2014 A
 2009 A
 2013
 2007
@@ -998,6 +1007,7 @@ Entrée en vigueur
 2006
 2009
 2003
+2014
 2006
 2006
 2007 A
@@ -1006,20 +1016,21 @@ Entrée en vigueur
 2010
 2011 A
 2011
-2006
-2005
 
 15 mars
 22 juin
 22 juin
 22 juin
+24 décembre
 22 juin
 2 novembre
 22 juin
 23 août
 5 avril
+31 juillet
 23 février
 27 mars
+7 décembre
 26 août
 27 juillet
 13 avril
@@ -1034,6 +1045,7 @@ Entrée en vigueur
 9 août
 1er août
 22 juin
+24 février
 17 novembre
 26 octobre
 22 février
@@ -1042,49 +1054,75 @@ Entrée en vigueur
 19 août
 29 juillet
 27 octobre
+
+2009
+2006
+2006
+2006
+2014
+2006
+2012
+2006
+2006
+2009
+2014
+2013
+2009
+2014
+2009
+2013
+2007
+2011
+2011
+2006
+2010
+2006
+2012
+2006
+2013
+2006
+2009
+2006
+2014
+2006
+2006
+2007
+2006
+2009
+2010
+2011
+2011
+
+15
+
+0.105.1
+
+Droits de l’homme et libertés fondamentales
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
+
+Ukraine
+Uruguay
+
+19 septembre 2006
+8 décembre 2005
+
 19 octobre
 22 juin
 
-Réserves et déclarations
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Le protocole ne s’applique pas à Tokélaou.
-Pour le Royaume en Europe.
+2006
+2006
 
-2009
-2006
-2006
-2006
-2006
-2012
-2006
-2006
-2009
-2013
-2009
-2009
-2013
-2007
-2011
-2011
-2006
-2010
-2006
-2012
-2006
-2013
-2006
-2009
-2006
-2006
-2006
-2007
-2006
-2009
-2010
-2011
-2011
-2006
-2006
+* Réserves et déclarations
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Le protocole ne s’applique pas à Tokélaou.
+b Pour le Royaume en Europe.
+
+16
