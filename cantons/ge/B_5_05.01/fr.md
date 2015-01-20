@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2014-05-07"
-source: "https://www.lexfind.ch/tolv/169612/fr"
+version: "2015-01-21"
+source: "https://www.lexfind.ch/tolv/169613/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -84,14 +84,15 @@ Personnel à temps partiel
 
 Les membres du personnel occupés à temps partiel ne peuvent exercer une activité incompatible avec leur fonction ou qui peut porter préjudice à l’accomplissement des devoirs de
 service.
-Art. 10A(28)Nationalité suisse
-Les membres du personnel qui sont chargés de procéder à une enquête sur la personnalité du candidat à la naturalisation genevoise et sur celle des membres de sa famille, selon
-l’article 14 de la loi sur la nationalité genevoise, du 13 mars 1992, doivent posséder la nationalité suisse.
+Art. 10A(29)Nationalité suisse
+Les fonctionnaires de police, au sens de l'article 26 de la loi sur la police, du 26 octobre 1957, et les membres du personnel qui sont chargés de procéder à une enquête sur la
+personnalité du candidat à la naturalisation genevoise et sur celle des membres de sa famille, selon l’article 14 de la loi sur la nationalité genevoise, du 13 mars 1992, doivent posséder
+la nationalité suisse.
 Art. 11(26) Exercice d’un mandat électif
 1 Les membres du personnel ne peuvent exercer un mandat électif incompatible avec leur fonction ou qui porte préjudice à l'accomplissement des devoirs de service.
 2 Une autorisation de l'autorité compétente est nécessaire si le mandat est exercé pendant les heures de travail. L'absence doit être compensée. L'autorisation fixe les modalités de la
-compensation.
 
+compensation.
 3 Si la compensation s'avère impossible, l'autorité compétente fixe soit un congé sans traitement soit le taux et la durée de la diminution d'activité avec réduction proportionnelle du
 traitement.
 Art. 12 Perfectionnement professionnel
@@ -177,8 +178,8 @@ b) d’établir des contacts empreints de compréhension et de tact avec le publ
 c) de justifier et de renforcer la considération et la confiance dont la fonction publique doit être l’objet.
 Art. 22 Exécution du travail
 1 Les membres du personnel se doivent de remplir tous les devoirs de leur fonction consciencieusement et avec diligence.
-2 Ils se doivent de respecter leur horaire de travail.
 
+2 Ils se doivent de respecter leur horaire de travail.
 3 Ils se doivent d’assumer personnellement leur travail et de s’abstenir de toute occupation étrangère au service pendant les heures de travail.
 4 Ils se doivent de s’entraider et de se suppléer notamment lors de maladies ou de congés.
 5 Ils doivent se tenir au courant des modifications et des perfectionnements nécessaires à l’exécution de leur travail; ils peuvent, à cet effet, demander ou être appelés à suivre les cours
@@ -259,8 +260,8 @@ expressément prévus par le présent règlement sont soumis aux dispositions re
 Art. 32 Congés officiels
 1 Les jours de congés officiels sont :
 a) le 1 er janvier ou le 2 janvier, si le 1 er janvier tombe un dimanche;
-b) le Vendredi Saint;
 
+b) le Vendredi Saint;
 c) les lundis de Pâques et de Pentecôte;
 d) l’Ascension;
 e) le 1 er août ou le 2 août, si le 1 er août tombe un dimanche;
@@ -326,9 +327,9 @@ m) déménagement (une seule fois par an)
 
 2 jours
 
-n) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit
-une obligation d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les
-enfants jusqu’à 6 ans)
+n) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une
+obligation d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants
+jusqu’à 6 ans)
 ou 2° lorsque ces personnes ne font pas ménage commun avec le travailleur : 10 jours par année avec retenue d’un quart du traitement (9)
 2 Le supérieur direct est compétent pour fixer, d’entente avec l’intéressé, la date du congé.
 Art. 34 Congé maternité
@@ -794,6 +795,7 @@ vigueur
 26.03.2014
 26.03.2014
 30.04.2014
+14.01.2015
 
 31.08.2010
 15.03.2011
@@ -805,6 +807,7 @@ vigueur
 02.04.2014
 02.04.2014
 07.05.2014
+21.01.2015
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -846,3 +849,4 @@ n.t. : 23A (note), 23A/1, 23A/5, 23A/6
 26. n.t. : 11
 27. n.t. : 34A
 28. n. : 10A
+29. n.t. : 10A
