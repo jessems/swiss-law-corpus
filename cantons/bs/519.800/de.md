@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "519.800"
 title: "Verordnung über die Gebühren des Instituts für Rechtsmedizin"
 lang: "de"
-version: "2006-10-22"
-source: "https://www.lexfind.ch/tolv/10223/de"
+version: "2015-01-25"
+source: "https://www.lexfind.ch/tolv/240196/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2787"
 format: "pdf"
 ---
@@ -13,49 +13,45 @@ Institut für Rechtsmedizin: Gebührenverordnung
 
 519.800
 
-Verordnung über die Gebühren des Instituts für
-Rechtsmedizin
-Vom 17. Oktober 2006 (Stand 22. Oktober 2006)
+Verordnung über die Gebühren des Instituts für Rechtsmedizin
+Vom 17. Oktober 2006 (Stand 25. Januar 2015)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf das Gesetz über die Verwaltungsgebühren vom 9. März
-1972 1),
+gestützt auf das Gesetz über die Verwaltungsgebühren vom 9. März 1972 1),
 beschliesst:
-
-§ 1.
+§ 1
 
 Geltungsbereich
 
-Diese Verordnung regelt die vom Institut für Rechtsmedizin (IRM)
-für seine Dienstleistungen zu erhebenden Gebühren gemäss dem Gebührentarif im Anhang.
+Diese Verordnung regelt die vom Institut für Rechtsmedizin (IRM) für seine Dienstleistungen zu erhebenden Gebühren gemäss dem Gebührentarif im Anhang.
 1
 
-§ 2.
+§ 2
 
 Taxpunktsystem
 
 Die Gebühren werden nach dem Taxpunkt-System berechnet.
-2
 Der Wert eines Taxpunktes beträgt einen Franken (1 TPW = 1 CHF).
 3
-Für Dienstleistungen, welche im Anhang nicht aufgeführt sind, richten sich die Gebühren nach Zeit- und Materialaufwand.
+Für Dienstleistungen, welche im Anhang nicht aufgeführt sind, richten sich die Gebühren nach Zeitund Materialaufwand.
 1
+2
 
-§ 3.
+§ 3
 
 Zuschläge
 
-Ausserhalb der Arbeitszeit von 8 bis 18 Uhr erbrachte Leistungen
-werden mit einem Zuschlag von 25% verrechnet.
+Ausserhalb der Arbeitszeit von 8 bis 18 Uhr erbrachte Leistungen werden mit einem Zuschlag von
+25% verrechnet.
 1
 
-§ 4.
+§ 4
 
 Gegenstand
 
-Der Gebührentarif gemäss Anhang umfasst die Leistungen aller drei
-Abteilungen des IRM und ist wie folgt gegliedert:
-a)
-Leistungen Forensische Medizin
+Der Gebührentarif gemäss Anhang umfasst die Leistungen aller drei Abteilungen des IRM und ist
+wie folgt gegliedert:
+a) *
+Leistungen Forensische Medizin und Verkehrsmedizin
 b)
 Leistungen Forensische Chemie und Toxikologie
 c)
@@ -64,13 +60,12 @@ d)
 Gemeinsame Leistungen (Expertentätigkeit, Administration)
 1
 
-§ 5.
+§ 5
 
 Aufhebung bisherigen Rechts und Wirksamkeit
 
-Diese Verordnung ersetzt die Verordnung über den Gebührentarif
-für Untersuchungen des Gerichtschemischen Laboratoriums vom 29.
-September 1992 sowie die Verordnung über die Gebühren des Gerichtsärztlichen Dienstes vom 14. April 1993.
+Diese Verordnung ersetzt die Verordnung über den Gebührentarif für Untersuchungen des Gerichtschemischen Laboratoriums vom 29. September 1992 sowie die Verordnung über die Gebühren des
+Gerichtsärztlichen Dienstes vom 14. April 1993.
 2
 Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 2)
 1
@@ -83,320 +78,60 @@ Wirksam seit 22. 10. 2006.
 
 1
 
-Institut für Rechtsmedizin: Gebührenverordnung
-
-Anhang
-
 519.800
 
-Anhang
-Gebührentarif des Instituts für Rechtsmedizin
-1.
+Institut für Rechtsmedizin: Gebührenverordnung
 
-Leistungen Forensische Medizin
-(FM) (Taxpunktwert = 1.00 CHF)
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-1.1
+Inkrafttreten
 
-Forensische Medizin
+Element
 
-1.1.2
+Änderung
 
-innerhalb
-Arbeitszeit
+Fundstelle
 
-ausserhalb
-Arbeitszeit
-(25%
-Zuschlag)
+17.10.2006
 
-Rechtsmedizinisches Konsilium
-für Spital/Kinderschutz etc.
+22.10.2006
 
-100
+Erlass
 
-125
+Erstfassung
 
-1.1.3
+KB 21.10.2006
 
-Ganzkörperuntersuchung (bis ½
-Std.)
+20.01.2015
 
-100
+25.01.2015
 
-125
+§ 4 Abs. 1, lit. a)
 
-1.1.4
+geändert
 
-Teilkörperuntersuchung (bis ¼
-Std.)
+KB 24.01.2015
 
-60
+20.01.2015
 
-75
+25.01.2015
 
-1.1.5
+Anhang 519.800
 
-Forensisch-gynäkologische Untersuchung inkl. Abstriche
+aufgehoben
 
-60
+KB 24.01.2015
 
-75
+20.01.2015
 
-1.1.6
+25.01.2015
 
-Vermehrter Zeitaufwand bei klinischer Untersuchung / Konsilium,
-jede weitere ¼Std.
+Anhang 519.800_Anhang
 
-30
+eingefügt
 
-37.5
-
-1.1.7
-
-Asservierungsmaterial: CDS Swab
-Save, pro Einheit
-
-13
-
-16.25
-
-1.1.8
-
-Asservierungsmaterial: Sexual
-Assault
-
-150
-
-187.5
-
-1.1.9
-
-Blutentnahme bei klinischer Untersuchung (Reservoirsystem)
-
-25
-
-31.25
-
-1.1.10
-
-Urinentnahme bei klinischer Untersuchung
-
-25
-
-31.25
-
-1.1.11
-
-Forensisch-klinische Untersuchung und Asservierung bei V.a.
-Intoxikation (bis ½Std)
-
-150
-
-187.5
-
-1.1.12
-
-Drogenschnelltest (pro Test)
-
-20
-
-25
-
-1.1.13
-
-Lagerung und Entsorgung von
-Asservaten(einmalige Pauschale)
-
-50
-
-1.2
-
-Forensische Pathologie
-
-1.2.1
-
-Lokalaugenschein / Legalinspektion bis 2 Std. Gesamtaufwand, inkl.
-
-400
-
-500
-
-1.2.2
-
-Vermehrter Zeitaufwand bei Legalinspektion über 2 Std., jede
-weitere ¼ Std.
-
-30
-
-37.5
-
-1
-
-519.800 Anhang
-
-Gebühren
-
-1.
-
-Leistungen Forensische Medizin
-(FM) (Taxpunktwert = 1.00 CHF)
-
-innerhalb
-Arbeitszeit
-
-ausserhalb
-Arbeitszeit
-(25%
-Zuschlag)
-
-1.2.3
-
-Asservierung von biologischem
-Material bei der Legalinspektion,
-pro Asservat
-
-25
-
-31.25
-
-1.2.4
-
-1. obduzierende Person: Obduktion, Zeitaufwand im Saal bis 2 Std.
-
-400
-
-500
-
-1.2.5
-
-Vermehrter Zeitaufwand für 1.
-obduzierende Person, jede weitere
-¼ Std.
-
-30
-
-37.5
-
-1.2.6
-
-2. obduzierende Person: Obduktion, Zeitaufwand im Saal bis 2 Std.
-
-200
-
-250
-
-1.2.7
-
-Vermehrter Zeitaufwand für 2.
-obduzierende Person über 2 Std.,
-jede weitere ¼Std.
-
-30
-
-37.5
-
-1.2.8
-
-1. obduzierende Person Teilobduktion (pauschal, ärztliche und
-nichtärztliche Leistung)
-
-400
-
-500
-
-1.2.9
-
-2. obduzierende Person Teilobduktion (pauschal, ärztliche und
-nichtärztliche Leistung)
-
-200
-
-250
-
-1.2.10
-
-Verbrauchsmaterial Obduktion
-Standard
-
-40
-
-50
-
-1.2.11
-
-Verbrauchsmaterial Zusatz für
-Mikrobiologie
-
-25
-
-31.25
-
-1.2.12
-
-Garnituren Schutzkleidung, pro
-Garnitur
-
-10
-
-12.5
-
-1.2.13
-
-Zusatz RückenExtremitätensektion
-
-100
-
-125
-
-1.2.14
-
-Zusatz Thrombose-Nachweis
-
-20
-
-25
-
-1.2.15
-
-Zusatz Kiefer-Entnahme zur odontologischen Identifikation
-
-50
-
-62.5
-
-1.2.16
-
-Zusatzossäre Entnahme
-
-20
-
-25
-
-1.2.17
-
-Drogenschnelltest (pro Test)
-
-20
-
-25
-
-1.2.18
-
-Zusatz Diatomeen-Asservierung
-
-30
-
-37.5
-
-1.2.19
-
-Konservierung des Leichnams
-durch Formalin-Injektion
-
-150
-
-187.5
+KB 24.01.2015
 
 2
 
@@ -404,143 +139,411 @@ durch Formalin-Injektion
 
 Institut für Rechtsmedizin: Gebührenverordnung
 
-Anhang
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+17.10.2006
+
+22.10.2006
+
+Erstfassung
+
+KB 21.10.2006
+
+§ 4 Abs. 1, lit. a)
+
+20.01.2015
+
+25.01.2015
+
+geändert
+
+KB 24.01.2015
+
+Anhang 519.800
+
+20.01.2015
+
+25.01.2015
+
+aufgehoben
+
+KB 24.01.2015
+
+Anhang 519.800_Anhang
+
+20.01.2015
+
+25.01.2015
+
+eingefügt
+
+KB 24.01.2015
+
+3
+
+Anhang 519.800
+
+Gebühren des Instituts für Rechtsmedizin
+
+Anhang 1)
+Gebührentarif des Instituts für Rechtsmedizin
+ausserhalb
+Arbeitszeit
+(25% Zuschlag)
 
 1.
 
-Leistungen Forensische Medizin
-(FM) (Taxpunktwert = 1.00 CHF)
+Leistungen Forensische Medizin (FM)
+(Taxpunktwert = Fr. 1.-)
 
-innerhalb
-Arbeitszeit
+1.1
 
-ausserhalb
-Arbeitszeit
-(25%
-Zuschlag)
+Klinische Rechtsmedizin
 
-1.2.20
+1.1.1
 
-Vollständige Einbalsamierung des
-Leichnams
+Forensisch-klinische Untersuchung
+(bis 1 Std.)
 
-1800
+300
 
-2250
+375
 
-1.2.21
+Vermehrter Zeitaufwand bei forensisch-klinischer Untersuchung (jede weitere ¼ Std.)
 
-Routine-Histologie (nichtärztliche
-Leistung) bis 10 Blöcke
+50
 
-150
+62.50
 
-187.5
-
-1.2.22
-
-Erweiterte Histologie: pro Block
-oder Spez-Färbung
-
-20
-
-25
-
-1.2.23
-
-Diatomeenuntersuchung: Mikroskopie
-
-150
-
-187.5
-
-1.2.24
-
-Histologie-Beurteilung, ärztliche
-Leistung
-
-150
-
-187.5
-
-1.2.25
-
-Röntgen: pro Kassette (Material,
-Geräte und nichtärztliche Leistung)
+Asservierung von Blut- und Urinproben ohne klinische
+Untersuchung (Material und Zeitaufwand bis 1 Std.)
 
 200
 
 250
 
-1.2.26
+nach Aufwand
 
-Lagerung und Entsorgung von
-Asservaten, Auftragsverlängerung
-(einmalige Pauschale)
+-
 
-50
+Asservierung von Spuren ohne klinische Untersuchung
+(Zeitaufwand bis ½ Std. ohne Material)
 
-1.2.27
+200
 
-Herstellung von Präparaten (pro
-¼ Std.) im Auftrag, pro Einheit
+250
 
-30
+1.1.6
 
-37.5
+Spurensicherung bei klinischer Untersuchung (Material)
 
-1.2.28
+nach Aufwand
 
-Aufnahme, Reinigung, Übergabe
-des Leichnams an Bestatter
+-
 
-50
+1.1.7
 
-62.5
-
-1.2.29
-
-Vor- und Nachbereitung Aufbahrung zur Identifikation
+Vermehrter Zeitaufwand bei Asservierung
+(jede weitere ¼ Std.)
 
 30
 
-37.5
+37.50
 
-1.2.30
+1.1.8
 
-Wiederherstellung zur Identifikation, pro ¼ Std.
+Mikroskopie (Beurteilung bis ½ Std.)
 
-15
+80
 
-18.75
+100
 
-1.2.31
+1.1.9
 
-Lagerung des Verstorbenen, nach
-Freigabe ab 3. Arbeitstag , pro
-Tag
+Drogenschnelltest (pro Test)
+
+nach Aufwand
+
+-
+
+1.1.10 Probenlagerung bis 1 Jahr und Entsorgung
+
+50
+
+-
+
+1.1.11 Probenlagerung > 1 Jahr (Verlängerung) und Entsorgung
+
+50
+
+1.1.2
+1.1.3
+1.1.4
+1.1.5
+
+Blut und Urinentnahme bei klinischer Untersuchung
+(nur Material)
+
+1.1.12 Spurenschutz (1 Garnitur)
+
+innerhalb
+Arbeitszeit
+
+nach Aufwand
+
+1.2
+
+Forensische Pathologie
+
+1.2.1
+
+Lokalaugenschein/Legalinspektion bis 2 Std. (inkl. Bericht)
+
+450
+
+512.50
+
+Vermehrter Zeitaufwand bei Legalinspektion über 2 Std.,
+jede weitere ¼ Std.
+
+30
+
+37.50
+
+1.2.2
+1.2.3
+
+Verbrauchsmaterial Standard Legalinspektion
+
+nach Aufwand
+
+-
+
+1.2.4
+
+Spurenschutz (1 Garnitur)
+
+nach Aufwand
+
+-
+
+1.2.5
+
+Spurensicherung bei LI / Sektion (Material)
+
+nach Aufwand
+
+-
+
+1.2.6
+
+1. Obduzent: Obduktion, Zeitaufwand im Saal bis 2 Std.
+
+400
+
+500
+
+1.2.7
+
+Vermehrter Zeitaufwand für 1. Obduzenten, jede weitere
+¼ Std.
+
+30
+
+37.50
+
+1.2.8
+
+2. Obduzent: Obduktion, Zeitaufwand im Saal bis 2 Std.
+
+250
+
+312.50
+
+1.2.9
+
+Vermehrter Zeitaufwand für 2. Obduzenten über 2 Std.,
+jede weitere ¼ Std.
+
+30
+
+37.50
+
+1)
+
+Fassung vom 20. Januar 2015, in Kraft seit 25. Januar 2015 (KB 24.01.2015)
+
+1
+
+Gebühren des Instituts für Rechtsmedizin
+
+Anhang 519.800
+
+1.2.10 Präparator: Obduktion, Zeitaufwand im Saal bis 2. Std.
+
+150
+
+187.50
+
+1.2.11 Vermehrter Zeitaufwand für Präparator über 2 Std., jede
+weitere ¼ Std.
+
+30
+
+37.50
+
+1.2.12 Verbrauchsmaterial Obduktion Standard
+
+nach Aufwand
+
+-
+
+1.2.13 Verbrauchsmaterial Zusatz
+
+nach Aufwand
+
+-
 
 100
 
 125
 
-1.2.32
+nach Aufwand
 
-Präparator: Zeitaufwand im Saal
-bis 3Std.
+-
+
+1.2.16 Routine-Histologie (ärztliche und nichtärztliche Leistung)
+bis 15 Blöcke, exkl. Mikroskopie
 
 150
 
-187.5
+-
 
-1.2.33
-
-Präparator: vermehrter Zeitaufwand im Saal über 3 Std., pro ¼
-Std.
+1.2.17 Erweiterte Histologie: pro Block oder Spezialfärbung
 
 20
 
-25
+-
+
+1.2.18 Histologie-Beurteilung, ärztliche Leistung
+
+150
+
+-
+
+1.2.19 CT-Untersuchung pro Region (Kopf und Hals / Thorax /
+Abdomen mit Becken / untere Extremitäten / obere Extremitäten)
+
+250
+
+312.50
+
+1.2.20 CT-Untersuchung Zähne
+
+250
+
+312.50
+
+1‘550
+
+2‘812.50
+
+nach Aufwand
+
+-
+
+1.2.23 CT-Begutachtung (ärztliche Leistung)
+bis 1 Std.
+
+150
+
+187.50
+
+1.2.24 CT-Begutachtung (ärztliche Leistung) bis 2 Std.
+
+300
+
+375
+
+1.2.25 CT-Begutachtung (ärztliche Leistung) bis 4 Std.
+
+600
+
+750
+
+1.2.26 Vollständige Einbalsamierung des Leichnams
+
+1‘800
+
+2‘250
+
+1.2.27 Konservierung des Leichnams durch Formalin-Injektion
+
+150
+
+187.50
+
+1.2.28 Probenlagerung bis 6 Monate und Entsorgung
+
+50
+
+-
+
+1.2.29 Probenlagerung > 6 Monate (Verlängerung) und Entsorgung
+
+50
+
+-
+
+1.2.30 Aufnahme, Reinigung, Übergabe des Leichnams an Bestattungsinstitut
+
+50
+
+62.50
+
+1.2.31 Aufbahrung und Identifikation mittels direkter Konfrontation, ärztliche Leistung bis 1 Std.
+
+200
+
+250
+
+1.2.32 Wiederherstellung zur Identifikation, nicht-ärztliche Leistung, bis 1 Std.
+
+100
+
+125
+
+1.2.33 Kieferentnahme bis 1 Std.
+
+100
+
+125
+
+1.2.34 Lagerung des Leichnams, nach Freigabe ab 3. Arbeitstag,
+pro 24 Stunden
+
+100
+
+-
+
+-
+
+1.2.14 Zusatz Rücken- und Extremitätensektion
+1.2.15 Drogenschnelltest (pro Test)
+
+1.2.21 pm-Angiographie (Untersuchung)
+1.2.22 pm-Angiographie Material
 
 1.3
 
@@ -548,124 +551,158 @@ Berichte, Gutachten
 
 1.3.1
 
-Blutalkoholgutachten standard
+Blutalkoholgutachten automatisiert
 
 50
-
-62.5
 
 1.3.2
 
-Vorläufiger Obduktionsbericht
+Formulargutachten
 
-120
-
-150
-3
-
-519.800 Anhang
-
-Gebühren
-
-1.
-
-Leistungen Forensische Medizin
-(FM) (Taxpunktwert = 1.00 CHF)
-
-innerhalb
-Arbeitszeit
-
-ausserhalb
-Arbeitszeit
-(25%
-Zuschlag)
+75
 
 1.3.3
 
-Zusammenfassender Obduktionsbericht
+Gutachten, pro Std.
 
-150
-
-187.5
+200
 
 1.3.4
 
-Zusammenfassender Obduktionsbericht inkl. Kurzgutachten
+Versicherungszeugnis
 
-200
-
-250
+100
 
 1.3.5
 
-Konsiliarbericht
+Externe Leistungen (Co-Gutachten)
 
-30
-
-37.5
-
-1.3.6
-
-Versicherungsbericht (UVG)
-
-40
-
-50
-
-1.3.7
-
-Gutachtenkurz (bis 1 h)
-
-200
-
-250
-
-1.3.8
-
-Gutachten standard (bis 2 h)
-
-300
-
-375
-
-1.3.9
-
-Gutachten aufwändig (bis 4 h)
-
-600
-
-750
-
-1.3.10
-
-Gutachten sehr aufwändig (>4 h),
 nach Aufwand
 
-1.3.11
+2
 
-Externe Leistungen forensische
-Medizin, nach Aufwand
+Gebühren des Instituts für Rechtsmedizin
 
-4
+Anhang 519.800
 
-519.800
+1.4
 
-Institut für Rechtsmedizin: Gebührenverordnung
+Verkehrsmedizin
 
-Anhang
+1.4.1
 
+Einfache verkehrsmedizinische Begutachtungen (evB) mit
+Haaranalyse auf 1 Substanz(gruppe)
+
+1‘350
+
+-
+
+Komplexe verkehrsmedizinische Begutachtungen (kvB)
+mit Haaranalyse auf 2 Substanzgruppen
+
+1‘850
+
+-
+
+1.4.3
+
+Verkehrsmedizinische Begutachtung ohne Haaranalyse
+
+650
+
+1.4.4
+
+Einfache Verlaufskontrolle + Haaranalyse auf 1 Substanz(gruppe) (eVK) inkl. Zeugnis
+
+650
+
+-
+
+Komplexe Verlaufskontrolle + Haaranalyse auf 2 Substanzgruppen (kVK) inkl. Zeugnis
+
+900
+
+-
+
+Umfassende Verlaufskontrolle + Haaranalyse auf 3 Substanzgruppen (uVK) inkl. Zeugnis
+
+1‘200
+
+-
+
+Verlaufskontrolle THC (ohne Haaranalyse) 1/Monat für
+6 Monate inkl. Zeugnis
+
+500
+
+Verlaufskontrolle THC (ohne Haaranalyse) 1/Monat für
+12 Monate inkl. Zeugnis
+
+800
+
+Einfach Zwischenkontrolle + Haaranalyse auf 1 Substanzgruppe (eZK) ohne Zeugnis (MwSt)
+
+400
+
+-
+
+1.4.10 Komplexe Zwischenkontrolle + Haaranalyse auf 2 Substanzgruppen (kZk) ohne Zeugnis (MwSt)
+
+800
+
+-
+
+1.4.11 Umfassende Zwischenkontrolle + Haaranalyse auf 3 Substanzgruppen (uZk) ohne Zeugnis (MwSt)
+
+1‘200
+
+-
+
+1.4.12 Zwischenkontrolle THC Urin 1/Monat für 6 Monate ohne
+Zeugnis (MwSt)
+
+400
+
+-
+
+1.4.13 Zwischenkontrolle THC Urin 2/Monat für 6 Monate ohne
+Zeugnis (MwSt)
+
+650
+
+-
+
+1.4.14 Zwischenkontrolle THC Urin 1/Monat für 12 Monate
+ohne Zeugnis (MwSt)
+
+800
+
+-
+
+1.4.15 Zwischenkontrolle THC Urin 2/Monat für 12 Monate
+ohne Zeugnis (MwSt)
+
+1‘300
+
+-
+
+100
+
+-
+
+1.4.2
+
+1.4.5
+1.4.6
+1.4.7
+1.4.8
+1.4.9
+
+1.4.16 VM-Zeugnisbegutachtung
 2.
 
-Leistungen Forensische Chemie
-und Toxikologie (FCT) (Taxpunktwert = 1.00 CHF)
-
-innerhalb
-Arbeitszeit
-
-ausserhalb
-Arbeitszeit
-(25%
-Zuschlag)
+Leistungen Forensische Chemie und Toxikologie (FCT)
 
 2.1
 
@@ -675,14 +712,13 @@ Forensische Chemie
 
 Identifikation von Betäubungsmitteln
 
-100
+120
 
-125
+150
 
 2.1.2
 
-Reinheitsgradbestimmung von
-Betäubungsmitteln
+Reinheitsgradbestimmung von Betäubungsmitteln
 
 150
 
@@ -690,8 +726,7 @@ Betäubungsmitteln
 
 2.1.3
 
-Vergleichsuntersuchungen von
-Betäubungsmitteln
+Vergleichsuntersuchungen von Betäubungsmitteln
 
 200
 
@@ -715,41 +750,43 @@ IMS-Untersuchungen, pro Asservat
 
 2.1.6
 
-Bestätigung von IMS-Befunden,
-pro Asservat
+Bestätigung von IMS-Befunden, pro Asservat
 
-100
-
-125
-
-2.1.7
-
-Entsorgung externer Asservate,
-nach Aufwand
-
-2.1.8
-
-Analyse auf Brandbeschleuniger,
-pro Probe
+120
 
 150
 
-188
+2.1.7
+
+Entsorgung externer Asservate
+
+2.1.8
+
+Analyse auf Brandbeschleuniger, pro Probe
+
+nach Aufwand
+200
+
+250
+3
+
+Gebühren des Instituts für Rechtsmedizin
 
 2.1.9
 
-Aufwändige Probenvorbereitung,
-pro Std.
-
-100
-
-125
+Aufwändige Probenvorbereitung, pro Std.
 
 2.2
 
 Forensische Toxikologie
 
 2.2.1
+
+Anhang 519.800
+
+100
+
+125
 
 Blutalkoholbestimmung im Strassenverkehr (4-fach)
 
@@ -759,8 +796,7 @@ Blutalkoholbestimmung im Strassenverkehr (4-fach)
 
 2.2.2
 
-Alkoholbestimmung in Blut oder
-Urin (2-fach)
+Alkoholbestimmung in Blut oder Urin (2-fach)
 
 100
 
@@ -768,8 +804,7 @@ Urin (2-fach)
 
 2.2.3
 
-Alkoholbestimmung in Geweben
-und Organen
+Alkoholbestimmung in Geweben und Organen
 
 150
 
@@ -777,8 +812,7 @@ und Organen
 
 2.2.4
 
-Immunochemisches Screening im
-Urin, pro Parameter
+Immunochemisches Screening im Urin, pro Parameter
 
 15
 
@@ -786,8 +820,8 @@ Urin, pro Parameter
 
 2.2.5
 
-Immunochemisches Screening in
-anderen Asservaten, pro Parameter
+Immunochemisches Screening in anderen Asservaten,
+pro Parameter
 
 20
 
@@ -795,49 +829,75 @@ anderen Asservaten, pro Parameter
 
 2.2.6
 
-Qualitative forensischtoxikologische Analyse
+Qualitative forensisch-toxikologische Analyse
 
 200
 
 250
 
-5
-
-519.800 Anhang
-
-Gebühren
-
-2.
-
-Leistungen Forensische Chemie
-und Toxikologie (FCT) (Taxpunktwert = 1.00 CHF)
-
-innerhalb
-Arbeitszeit
-
-ausserhalb
-Arbeitszeit
-(25%
-Zuschlag)
-
 2.2.7
 
-Quantitative forensischtoxikologische Analyse,pro Parameter
+Quantitative forensisch-toxikologische Analyse:
+klassische Betäubungsmittel, pro Methode
+klassische Medikamentenwirkstoffe, pro Methode
+seltene Medikamentenwirkstoffe, 1. Parameter
+Jeder weitere Parameter
 
-120
-
+300
+300
+300
 150
 
 2.2.8
 
-Spezialanalysen, nach Aufwand
-
-mind. 100
+Spezialanalysen
 
 2.2.9
 
-Auftrag zur Entsorgung von Asservaten (ohne Untersuchung),
+Lagerung und Entsorgung von Asservaten, pro Asservat
+
+2.2.10
+
+Haaranalysen auf Ethylglucuronid:
+1. Segment
+Jedes weitere Segment
+
+240
+120
+
+Haaranalysen auf Betäubungsmittel:
+1. Segment
+Jedes weitere Segment
+
+340
+170
+
+Haaranalysen auf Medikamentenwirkstoffe:
+pro Methode, 1. Segment
+jedes weitere Segment
+
+340
+170
+
+2.2.11
+
+2.2.12
+
+2.2.13
+
+Probenahme Haare:
+Im IRM
+Extern
+
 nach Aufwand
+mind. 150
+5
+
+80
+bis 150
+
+100
+bis 188
 
 2.3
 
@@ -853,11 +913,11 @@ Zuschlag für besonders aufwändige Analysen
 
 2.3.2
 
-Analyse vor Ort, je ¼ Stunde
+Analyse vor Ort
 
-25
+200
 
-31
+250
 
 2.3.3
 
@@ -869,11 +929,15 @@ Expresszuschlag, pro Analyse
 
 2.3.4
 
-Methodenentwicklung, nach Aufwand
+Methodenentwicklung
+
+nach Aufwand
+mind. 400
 
 2.3.5
 
-Bezug von Referenzsubstanzen,
+Bezug von Referenzsubstanzen
+
 nach Aufwand
 
 2.4
@@ -882,111 +946,49 @@ Berichte, Gutachten
 
 2.4.1
 
-Prüfbericht,proSeite
+Prüfbericht, pro Seite
 
 25
 
 2.4.2
 
-Prüfbericht mit Kurzgutachten,
-pro Seite
+Prüfbericht mit Kurzgutachten, pro Seite
+in der Forensischen Toxikologie
 
-35
+50
+4
+
+Gebühren des Instituts für Rechtsmedizin
+
+Anhang 519.800
+
+in der Forensischen Chemie
+
+30
 
 2.4.3
 
-Kurzgutachten (bis 1 Stunde)
+1 Gutachten, pro Stunde
 
 200
 
-2.4.4
-
-Standardgutachten (bis 2 Stunden)
-
-300
-
-2.4.5
-
-Aufwändiges Gutachten (bis 4
-Stunden .
-
-600
-
-2.4.6
-
-Sehr aufwändiges Gutachten (>4
-Stunden), nach Aufwand
-
-6
-
-519.800
-
-Institut für Rechtsmedizin: Gebührenverordnung
-
-Anhang
-
 3.
 
-Leistungen Forensische Genetik
-(FG) (Taxpunktwert = 1.00 CHF)
-
-innerhalb
-Arbeitszeit
-
-ausserhalb
-Arbeitszeit
-(25%
-Zuschlag)
+Leistungen Forensische Genetik (FG)
 
 3.1
 
-Spuren Grundpreise
+DNA-Extraktion aus Spuren
 
 3.1.1
 
-Spureneinfach,inkl.2PCR
-
-400
-
-500
-
-3.1.2
-
-EDNA Eintrag
-
-40
-
-50
-
-3.1.3
-
-Ohne Ergebnis (*>2PCR)
-
-400
-
-500
-
-3.1.4
-
-Ohne Ergebnis, ohne PCR
+Grundpreis, inkl. DNA Qualität und Quantität
 
 250
 
-312.5
+312.50
 
-3.2
-
-Zuschläge
-
-3.2.1
-
-Zusätzliche PCR
-
-50
-
-62.5
-
-3.2.2
+3.1.2
 
 Diff. Lyse
 
@@ -994,41 +996,49 @@ Diff. Lyse
 
 250
 
+3.1.3
+
+Aufreinigung
+
+50
+
+62.50
+
+3.2
+
+DNA-Amplifikation
+
+3.2.1
+
+Grundpreis, 2 PCRs mit 16 STRs + Amelogenin
+
+150
+
+187.50
+
+3.2.2
+
+Zusätzliche PCR 16 STRs + Amelogenin
+
+75
+
+93.75
+
 3.2.3
 
-Knochen
+Zusätzliche STR Systeme (+7)
 
-300
+50
 
-375
+62.50
 
 3.2.4
 
-Haare
+Y/X-Haplotyp
 
-200
+150
 
-250
-
-3.2.5
-
-Abnahme, Dokumentation
-
-100
-
-125
-
-3.2.6
-
-Express-Zuschlag, nach Aufwand
-
-3.2.7
-
-AndereSysteme
-
-200
-
-250
+187.50
 
 3.3
 
@@ -1036,67 +1046,55 @@ Vortests
 
 3.3.1
 
-PSA
+Vortest auf spermaspezifische Bestandteile
 
 50
 
-62.5
+62.50
 
 3.3.2
 
-OBTI
+Vortest auf blutspezifische Bestandteile
 
 50
 
-62.5
+62.50
 
 3.3.3
 
-Mikroskopie
+Vortest auf speichelspezifische Bestandteile
 
 50
 
-62.5
-
-3.3.4
-
-Alpha-Amylase
-
-50
-
-62.5
+62.50
 
 3.4
 
-WSAGrundpreis
-
-200
-
-250
+Identifikationen
 
 3.4.1
 
-EDNA-Eintrag
-
-20
-
-25
-
-3.5
-
-Berichte, Gutachten
-
-3.5.1
-
-Berichte, Gutachten, pro Std.
+Vergleichsperson DNA-Profil 16 STRs + Amelogenin
 
 200
 
 250
 
-3.5.2
+3.4.2
 
-Lokaler Vergleich, pro Std.
+Vergleichsmaterial
+
+400
+
+500
+
+3.5
+
+Personen Proben
+
+3.5.1
+
+Grundpreis DNA-Profil 16 STRs + Amelogenin
 
 200
 
@@ -1104,69 +1102,145 @@ Lokaler Vergleich, pro Std.
 
 3.6
 
-Abstammungsgutachten
+Berichte, Gutachten
 
 3.6.1
 
-Abstammungsgutachten pauschal
-(2–3 Pers., inkl. Gutachten)
+Gutachten, pro Stunde (inkl. Gebühren Software Statistik)
 
-1497
+200
 
-1871
+250
 
 3.6.2
 
+Lokaler Vergleich, pro Stunde
+
+200
+
+250
+
+3.7
+
+Abstammungsgutachten
+
+3.7.1
+
+Abstammungsgutachten Triofall pauschal (inkl. Gutachten)
+
+980
+
+1225
+
+3.7.2
+
 Zusätzliche Testperson
 
-400
+330
 
-500
+412.50
 
-3.6.3
+3.7.3
+
+Zusätzliche STR Systeme
+
+75
+
+93.75
+
+3.7.4
 
 Gutachten
 
-297
+300
 
-371
-7
+375
 
-519.800 Anhang
+3.7.5
 
-Gebühren
+Asservierung Proben pro zusätzl. Jahr
+
+50
+
+5
+
+Gebühren des Instituts für Rechtsmedizin
+
+Anhang 519.800
+
+3.8
+
+Zuschläge
+
+3.8.1
+
+Abnahme
+
+100
+
+125
+
+3.8.2
+
+Lasermikrodissektion
+
+200
+
+250
+
+3.8.3
+
+Mikroskopie, pro Stunde
+
+50
+
+62.50
+
+3.8.4
+
+Schwieriges Material
+
+200
+
+250
+
+3.8.5
+
+Gebühren EDNA
+
+nach Aufwand
+
+3.8.6
+
+Gebühren, sonstige
+
+nach Aufwand
 
 4.
 
-Externe Expertinnen-und Exper- innerhalb
-tentätigkeit IRM (Taxpunktwert = Arbeitszeit
-1.00 CHF)
+Externe Expertinnen- und Expertentätigkeit IRM
 
 4.1
 
-Expertinnen- und Expertentätigkeit
-vor Ort, pro Stunde
+Expertinnen- und Expertentätigkeit vor Ort, pro Stunde
 
 150
 
 4.2
 
-Gerichtsverhandlung, je Std. (inkl.
-Vorbereitungszeit)
+Gerichtsverhandlung, je Std. (inkl. Vorbereitungszeit)
 
 220
 
 4.3
 
-Lokaltermin, Rekonstruktion etc.,
-pro Std.
+Lokaltermin, Rekonstruktion etc., pro Std.
 
 220
 
 4.4
 
-Vorträge extern, pro Lektion
-(inkl. Vorbereitungszeit)
+Vorträge extern, pro Lektion (inkl. Vorbereitungszeit)
 
 150
 
@@ -1182,45 +1256,45 @@ Fahrspesenpauschale Basel-Stadt
 
 5.2
 
-Fahrspesenpauschale Rayon 1
-Basel-Landschaft
+Fahrspesenpauschale Rayon 1 Basel-Landschaft
 
 30
 
 5.3
 
-Fahrspesenpauschale Rayon 2
-BaselLandschaft, Solothurn
+Fahrspesenpauschale Rayon 2 Basel-Landschaft, Solothurn
 
 50
 
 5.4
 
-Spesen, nach Aufwand
+Spesen
+
+nach Aufwand
 
 5.5
 
 Versand Standardbrief, pro Einheit
 
-1
+nach Aufwand
 
 5.6
 
 Versand Grossbrief, pro Einheit
 
-2
+nach Aufwand
 
 5.7
 
 Versand Paket, pro Einheit
 
-9
+nach Aufwand
 
 5.8
 
 Kopien im Auftrag, pro Seite
 
-0.2
+0.20
 
 5.9
 
@@ -1228,20 +1302,7 @@ Fotodokumentation pro Seite
 
 10
 
-8
-
-innerhalb
-Arbeitszeit
-
-ausserhalb
-Arbeitszeit
-(25%
-Zuschlag)
 188
-
 275
 
-ausserhalb
-Arbeitszeit
-(25%
-Zuschlag)
+6
