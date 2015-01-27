@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "III F/1/1"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/38969/de"
+version: "2015-01-28"
+source: "https://www.lexfind.ch/tolv/38971/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7642"
 format: "pdf"
 ---
 
 III F/1/1
 Kantonale Ordnungsbussenverordnung
-Vom 17. September 2013 (Stand 1. Januar 2014)
+Vom 17. September 2013 (Stand 28. Januar 2015)
 
 Der Regierungsrat,
 gestützt auf Artikel 28 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung (EG
@@ -189,7 +189,8 @@ Ruhe, Ordnung, Sicherheit, Rechtspflege
 Übertretungen in diesem Bereich werden mit folgenden Bussen geahndet
 (alle Beträge in Bussenkatalog und -tarif in Fr.):
 1.
-Nichtbefolgen von Anordnungen, Verfahrensdisziplin (Art. 5 Einführungsgesetz zum Schweizerischen Strafgesetzbuch [EG StGB]) 1) 150.–
+Nichtbefolgen von Anordnungen, Verfahrensdisziplin (Art. 5 Einführungsgesetz zum Schweizerischen Strafgesetzbuch [EG StGB]) 1)
+150.–
 2.
 Nichtangabe des Namens (Art. 6 EG StGB)
 100.–
@@ -225,7 +226,7 @@ EG StGB)
 13. Plakatentfernung (Art. 16 EG StGB)
 150.–
 14. Unbewilligtes Anbringen von Reklamen an Kantonsstrassen (Art. 4
-Abs. 2 Reklameverordnung)2)
+Abs. 2 Reklameverordnung) 2)
 150.–
 15. Ausübung verbotener Tätigkeiten an öffentlichen Ruhetagen (Art. 3
 Ruhetagsgesetz)3)
@@ -240,7 +241,7 @@ Bewilligung (Art. 18 Abs. 3 Gastgewerbegesetz)
 19. Aufstellen von Spielautomaten ohne Bewilligung (Art. 18 Abs. 3 Gastgewerbegesetz)
 200.–
 20. Missachtung der Schliessungs- und Öffnungszeiten (Art. 12 ff. Gastgewerbegesetz; Art. 13 Verordnung über Spiel- und Musikautomaten,
-Spielsalons und Diskotheken5))
+Spielsalons und Diskotheken 5))
 300.–
 1)
 2)
@@ -491,8 +492,8 @@ Das freie Laufenlassen von Enten und Gänsen in öffentlichen Gewässern vom 1. 
 Nichtmitführen des Fischereipatentes (Art. 10 Abs. 1 Verordnung über
 die Fischerei)3)
 40.–
-6.
-Verstoss gegen die zulässige Anzahl Angelgeräte (Art. 1 Abs. 2 Verordnung über die Fischerei; Art. 3, 8 Abs. 2 Vollzugsverordnung zur Fischereigesetzgebung4))
+6. * Verstoss gegen die zulässige Anzahl Angelgeräte (Art. 1 Abs. 2 Verordnung über die Fischerei; Art. 6 Abs. 2 Verordnung über den Vollzug zur
+Fischereigesetzgebung4))
 150.–
 1)
 2)
@@ -507,25 +508,25 @@ GS VI E/31/3
 7
 
 III F/1/1
-7.
-8.
-9.
-10.
-11.
+7. *
 
-Fischen von einem Boot oder einem anderen schwimmenden Gegenstand aus (ausser im Klöntalersee) (Art. 8 Abs. 1 Vollzugsverordnung
-zur Fischereigesetzgebung)
+Fischen von einem Boot oder einem anderen schwimmenden Gegenstand aus (ausser im Klöntalersee) (Art. 9 Abs. 1 Verordnung über den
+Vollzug zur Fischereigesetzgebung)
 100.–
-Verstoss gegen das Wat- und Betretungsverbot (Art. 12 Vollzugsverordnung zur Fischereigesetzgebung)
+8. * Verstoss gegen das Wat- und Betretungsverbot (Art. 14 Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung)
 200.–
-Verstoss gegen das Nachtfangverbot (Art. 13 Vollzugsverordnung zur
-Fischereigesetzgebung)
+9. * Verstoss gegen das Nachtfangverbot (Art. 14 Abs. 1 Verordnung über
+den Vollzug zur Fischereigesetzgebung)
 100.–
-Unterschreitung des festgelegten Schonmasses bis 2 cm (Art. 16
-Abs. 1 Vollzugsverordnung zur Fischereigesetzgebung)
-100.–
-Unkorrektes oder verspätetes Ausfüllen bzw. Rückgabe der Fischfangstatistik (Art. 19 Abs. 4, 5 und 6 Vollzugsverordnung zur Fischereigesetzgebung)
+10. * Unterschreitung des festgelegten Schonmasses bis 2 cm (Art. 17
+Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung) 100.–
+11. * Nichtmitführen, unkorrektes oder verspätetes Ausfüllen bzw. Rückgabe der Fischfangstatistik (Art. 19 Abs. 1, 4, 5 und 6 Verordnung über
+den Vollzug zur Fischereigesetzgebung)
 50.–
+12. * Verwendung unerlaubter Köder, Verwendung lebender Köderfische
+und Anfütterung der Fische (Art. 10 Abs. 1 bis 3 Verordnung über den
+Vollzug zur Fischereigesetzgebung)
+100.-
 
 4. Übergangsbestimmung
 Art. 17
@@ -535,3 +536,173 @@ Das Ordnungsbussenverfahren ist anwendbar auf Übertretungen, die nach
 Inkrafttreten dieser Verordnung begangen werden.
 
 8
+
+III F/1/1
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+25.11.2014
+
+28.01.2015
+
+Art. 16 Abs. 1, 6.
+
+geändert
+
+SBE 2015 01
+
+25.11.2014
+
+28.01.2015
+
+Art. 16 Abs. 1, 7.
+
+geändert
+
+SBE 2015 01
+
+25.11.2014
+
+28.01.2015
+
+Art. 16 Abs. 1, 8.
+
+geändert
+
+SBE 2015 01
+
+25.11.2014
+
+28.01.2015
+
+Art. 16 Abs. 1, 9.
+
+geändert
+
+SBE 2015 01
+
+25.11.2014
+
+28.01.2015
+
+Art. 16 Abs. 1, 10.
+
+geändert
+
+SBE 2015 01
+
+25.11.2014
+
+28.01.2015
+
+Art. 16 Abs. 1, 11.
+
+geändert
+
+SBE 2015 01
+
+25.11.2014
+
+28.01.2015
+
+Art. 16 Abs. 1, 12.
+
+eingefügt
+
+SBE 2015 01
+
+9
+
+III F/1/1
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 16 Abs. 1, 6.
+
+25.11.2014
+
+28.01.2015
+
+geändert
+
+SBE 2015 01
+
+Art. 16 Abs. 1, 7.
+
+25.11.2014
+
+28.01.2015
+
+geändert
+
+SBE 2015 01
+
+Art. 16 Abs. 1, 8.
+
+25.11.2014
+
+28.01.2015
+
+geändert
+
+SBE 2015 01
+
+Art. 16 Abs. 1, 9.
+
+25.11.2014
+
+28.01.2015
+
+geändert
+
+SBE 2015 01
+
+Art. 16 Abs. 1, 10.
+
+25.11.2014
+
+28.01.2015
+
+geändert
+
+SBE 2015 01
+
+Art. 16 Abs. 1, 11.
+
+25.11.2014
+
+28.01.2015
+
+geändert
+
+SBE 2015 01
+
+Art. 16 Abs. 1, 12.
+
+25.11.2014
+
+28.01.2015
+
+eingefügt
+
+SBE 2015 01
+
+10
