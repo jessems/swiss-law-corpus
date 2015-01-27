@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/1/1"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/1/versions/1366/show_as_json"
+version: "2015-01-28"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/1/versions/1755/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7642"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ III F/1/1
 
 Kantonale Ordnungsbussenverordnung
 
-Vom 17.09.2013 (Stand 01.01.2014)
+Vom 17.09.2013 (Stand 28.01.2015)
 
 Der Regierungsrat,
 
@@ -190,12 +190,13 @@ verordnet:
 - 3. Betreten und Befischen von Schilfgebieten in stehenden Gewässern (Art. 14 Kantonales Fischereigesetz)
 - 4. Das freie Laufenlassen von Enten und Gänsen in öffentlichen Gewässern vom 1. Oktober bis 31. März (Art. 16 Kantonales Fischereigesetz)
 - 5. Nichtmitführen des Fischereipatentes (Art. 10 Abs. 1 Verordnung über die Fischerei)[^23]
-- 6. Verstoss gegen die zulässige Anzahl Angelgeräte (Art. 1 Abs. 2 Ver-ordnung über die Fischerei; Art. 3, 8 Abs. 2 Vollzugsverordnung zur Fischereigesetzgebung[^24])
-- 7. Fischen von einem Boot oder einem anderen schwimmenden Gegenstand aus (ausser im Klöntalersee) (Art. 8 Abs. 1 Vollzugsverordnung zur Fischereigesetzgebung)
-- 8. Verstoss gegen das Wat- und Betretungsverbot (Art. 12 Vollzugsverordnung zur Fischereigesetzgebung)
-- 9. Verstoss gegen das Nachtfangverbot (Art. 13 Vollzugsverordnung zur Fischereigesetzgebung)
-- 10. Unterschreitung des festgelegten Schonmasses bis 2 cm (Art. 16 Abs. 1 Vollzugsverordnung zur Fischereigesetzgebung)
-- 11. Unkorrektes oder verspätetes Ausfüllen bzw. Rückgabe der Fischfangstatistik (Art. 19 Abs. 4, 5 und 6 Vollzugsverordnung zur Fischereigesetzgebung)
+- 6. \* Verstoss gegen die zulässige Anzahl Angelgeräte (Art. 1 Abs. 2 Verordnung über die Fischerei; Art. 6 Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung[^24])
+- 7. \* Fischen von einem Boot oder einem anderen schwimmenden Gegenstand aus (ausser im Klöntalersee) (Art. 9 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung)
+- 8. \* Verstoss gegen das Wat- und Betretungsverbot (Art. 14 Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung)
+- 9. \* Verstoss gegen das Nachtfangverbot (Art. 14 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung)
+- 10. \* Unterschreitung des festgelegten Schonmasses bis 2 cm (Art. 17 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung)
+- 11. \* Nichtmitführen, unkorrektes oder verspätetes Ausfüllen bzw. Rückgabe der Fischfangstatistik (Art. 19 Abs. 1, 4, 5 und 6 Verordnung über den Vollzug zur Fischereigesetzgebung)
+- 12. \* Verwendung unerlaubter Köder, Verwendung lebender Köderfische und Anfütterung der Fische (Art. 10 Abs. 1 bis 3 Verordnung über den Vollzug zur Fischereigesetzgebung)
 
 # 4. Übergangsbestimmung
 
@@ -210,12 +211,26 @@ SBE 2013 36
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 17.09.2013 | 01.01.2014 | Erlass | Erstfassung | SBE 2013 36 |
+| 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 6. | geändert | SBE 2015 01 |
+| 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 7. | geändert | SBE 2015 01 |
+| 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 8. | geändert | SBE 2015 01 |
+| 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 9. | geändert | SBE 2015 01 |
+| 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 10. | geändert | SBE 2015 01 |
+| 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 11. | geändert | SBE 2015 01 |
+| 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 12. | eingefügt | SBE 2015 01 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.09.2013 | 01.01.2014 | Erstfassung | SBE 2013 36 |
+| Art. 16 Abs. 1, 6. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
+| Art. 16 Abs. 1, 7. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
+| Art. 16 Abs. 1, 8. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
+| Art. 16 Abs. 1, 9. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
+| Art. 16 Abs. 1, 10. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
+| Art. 16 Abs. 1, 11. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
+| Art. 16 Abs. 1, 12. | 25.11.2014 | 28.01.2015 | eingefügt | SBE 2015 01 |
 
 [^1]: GS III F/1
 [^2]: GS VI E/211/2
