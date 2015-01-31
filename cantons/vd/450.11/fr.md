@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "450.11"
 title: "LOI sur la protection de la nature, des monuments et des sites"
 lang: "fr"
-version: "2014-11-01"
-source: "https://www.lexfind.ch/tolv/129446/fr"
+version: "2015-02-01"
+source: "https://www.lexfind.ch/tolv/129459/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23025"
 format: "pdf"
 ---
 
-Adopté le 10.12.1969, entrée en vigueur le 01.01.1970 - Etat au 01.11.2014 (en vigueur)
+Adopté le 10.12.1969, entrée en vigueur le 01.01.1970 - Etat au 01.02.2015 (en vigueur)
 
 LOI
 sur la protection de la nature, des monuments et des sites
@@ -27,7 +27,7 @@ décrète
 Chapitre I
 
 Dispositions générales
-14
+14, 16
 
 Art. 1
 But
@@ -60,7 +60,7 @@ Chapitre II
 Protection générale de la nature et des sites
 
 Art. 4
-Définition
+Définition16
 1
 Sont protégés conformément à la présente loi tous les objets, soit tous les territoires, paysages, sites, localités, immeubles,
 meubles, qui méritent d'être sauvegardés en raison de l'intérêt général, notamment esthétique, historique, scientifique ou
@@ -83,13 +83,12 @@ les biotopes sis en zone à bâtir au sens de la loi fédérale sur l'aménageme
 fédéral, au sens de la loi fédérale sur la protection de la nature, ni dans un inventaire cantonal au sens des articles 12 et
 suivants de la présente loi et qui n'ont pas fait l'objet d'une mesure de classement au sens des articles 20 et suivants de la
 présente loi.
+4
+La délégation fait l'objet d'une décision qui sera publiée dans la Feuille des avis officiels.
 
 450.11
-4
 
 L. protection de la nature, des monuments et des sites
-
-La délégation fait l'objet d'une décision qui sera publiée dans la Feuille des avis officiels.
 
 Art. 4b
 Recours du département 11
@@ -175,7 +174,7 @@ Protection spéciale de la nature et des sites
 INVENTAIRE
 
 Art. 12
-Inventaire des monuments naturels et des sites 14
+Inventaire des monuments naturels et des sites 14, 16
 1
 Un inventaire Asera dressé des territoires, paysages, monuments naturels, sites, localités, arbres, immeubles, meubles,
 situés dans le canton, qui, en raison de l'intérêt général, notamment scientifique, esthétique ou éducatif qu'ils présentent,
@@ -439,13 +438,59 @@ riveraine ;
 c. de classer les milieux naturels les plus intéressants ;
 d. d'interdire toute construction, équipement, installation ou intervention dont la réalisation irait à l'encontre des
 objectifs ci-dessus.
+Art. 45c
+Compétence d'approbation17
+1
+Toute modification du plan d'affectation prévu à l'article 45b, alinéa 3 de la présente loi fait l'objet d'un décret du Grand
+Conseil.
+Art. 45d
+Procédure d'approbation17
+1
+La procédure d'enquête relative au plan d'affectation cantonal de La Venoge est conduite conformément à l'article 73,
+alinéas 1 à 2bis de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions (LATC)A.
+2
+Le Conseil d'Etat soumet au Grand Conseil le projet de plan, les observations et oppositions ainsi que des propositions de
+réponses à ces dernières.
+3
+Le Grand Conseil statue sur le plan et sur les oppositions.
+
+450.11
+
+L. protection de la nature, des monuments et des sites
+
+4
+
+Le décret adopté par le Grand Conseil est, à une même date, publié dans la Feuille des avis officiels du Canton de Vaud,
+dans un journal au moins diffusé sur le territoire concerné, et affiché au pilier public des communes dont le territoire est en
+tout ou partie concerné par le plan.
+5
+Ces publications et avis comprendront un rappel exprès de la voie et de délai de recours prévus par l'alinéa 7.
+6
+Les avis affichés aux piliers publics des communes y demeurent au moins jusqu'à l'échéance du délai de recours prévu à
+l'alinéa 7.
+7
+Le décret est susceptible de recours au Tribunal cantonal dans les trente jours dès la date des publications prévues à
+l'alinéa 4. La loi du 28 octobre 2008 sur la procédure administrativeBest applicable pour le surplus à la procédure de
+recours.
+8
+Si le décret a fait l'objet d'une demande de référendum, le vote populaire ne peut avoir lieu avant que le Tribunal cantonal
+n'ait statué.
+9
+Le recours suspend l'entrée en vigueur du décret, sauf décision contraire du Tribunal cantonal.
+Art. 45e
+Financement17
+1
+Le financement des mesures d'entretien des tronçons de cours d'eau corrigés et ensuite renaturés, le long du Vallon de la
+Venoge, peut faire l'objet d'un subventionnement jusqu'à 80% à la charge de l'Etat.
+2
+La subvention est calculée conformément à la loi sur la police des eaux dépendant du domaine public.
 
 Chapitre IV
 
 Protection générale des monuments historiques et des antiquités
 
 Art. 46
-Définition
+Définition16
 1
 Sont protégés conformément à la présente loi tous les monuments de la préhistoire, de l'histoire, de l'art et de l'architecture
 et les antiquités immobilières et mobilières, trouvés dans le canton, qui présentent un intérêt archéologique, historique,
@@ -454,11 +499,6 @@ artistique, scientifique ou éducatif.
 Sont également protégés les terrains contenant ces objets et leurs abords.
 3
 Aucune atteinte ne peut leur être portée qui en altère le caractère.
-
-450.11
-
-L. protection de la nature, des monuments et des sites
-
 Art. 47
 Mesures conservatoires16
 1
@@ -479,7 +519,7 @@ Protection spéciale des monuments historiques et des antiquités
 INVENTAIRE
 
 Art. 49
-Inventaire 14
+Inventaire 14, 16
 1
 Un inventaire sera dressé de tous les monuments de la préhistoire, de l'histoire, de l'art et de l'architecture et des antiquités
 immobilières et mobilières A, situés dans le canton, qui méritent d'être conservés en raison de l'intérêt archéologique,
@@ -503,7 +543,11 @@ Renvoi 11
 1
 Les articles 14 à 19 de la présente loi sont au surplus applicables par analogie, sous réserve de l'autorité compétente.
 
+Protection de la nature, du paysage, des monuments et des sites
+
 SECTION II
+
+450.11
 
 CLASSEMENT
 
@@ -547,11 +591,6 @@ Art. 57 16
 
 Le département en charge des monuments, sites et archéologieApeut réduire ou supprimer les subsides alloués pour des
 fouilles ou des restaurations lorsque les travaux ont été exécutés de manière non conforme aux conditions prescrites.
-
-Protection de la nature, du paysage, des monuments et des sites
-
-450.11
-
 Art. 58
 Délégation de compétence
 1
@@ -602,21 +641,24 @@ antiquité.
 2
 La loi cantonale sur l'expropriation Aest applicable.
 Art. 65
-Droit de préemption
+Droit de préemption16
 1
 L'Etat a un droit de préemption légal sur les monuments historiques et antiquités classés.
+
+450.11
+
+L. protection de la nature, des monuments et des sites
+
 2
-En cas de mise en gage d'un objet mobilier, l'Etat a le droit de se substituer aux créanciers gagistes aux conditions de la
-mise en gage.
-3
+
+…
 Ce droit doit s'exercer dans un délai de trois mois.
-Art. 66
-Objets mobiliers16
-1
-Les objets mobiliers classés appartenant à l'Etat ou à une commune sont inaliénables.
-2
-Lorsque le propriétaire d'un objet classé l'aliène ou le met en gage, il doit en informer immédiatement le département en
-charge des monuments, sites et archéologieA.
+
+3
+
+Art. 66 16
+
+…
 
 Chapitre VI
 
@@ -637,21 +679,13 @@ Art. 69
 Suspension des travaux 8
 1
 Des travaux ne peuvent être poursuivis, sur les lieux de la découverte, que moyennant l'accord du département concerné.
-Art. 70
-Remise des trouvailles 8
-1
-Si des objets anciens ou des curiosités naturelles ont été extraits de leur emplacement, ils sont immédiatement remis au
-poste de gendarmerie le plus proche, qui en avise le département concerné.
-2
-Celui-ci en dispose conformément à l'article 71 ci-après.
+Art. 70 8, 16
 Art. 71
-1
 
-En règle générale, les trouvailles sont déposées dans les musées cantonaux ou musées locaux officiels appropriés.
+16
 
-450.11
-
-L. protection de la nature, des monuments et des sites
+…
+…
 
 Art. 72
 Fouilles archéologiques16
@@ -667,31 +701,24 @@ est tenu de permettre les fouilles nécessaires.
 De telles fouilles peuvent donner droit à une indemnité au sens de l'article 724, al. 2 CCS A.
 
 Chapitre VII
+Art. 74 16
 
-Musées cantonaux et musées locaux
+…
 
-Art. 74
-1
+16
 
-Les musées cantonaux sont en principe dépositaires des trouvailles de la préhistoire, de l'histoire, de l'art et de
-l'architecture trouvés dans le canton, sous réserve des articles 75 et 76 ci-après.
+…
+
+Art. 76 16
+
+…
+
 Art. 75
-Reconnaissance comme musée officiel
-1
-Le Conseil d'Etat peut, sur proposition de la Commission des monuments historiques, reconnaître comme musée officiel
-un musée local d'archéologie et d'histoire.
-2
-Cette décision délimite le territoire dans lequel les trouvailles d'une ou de plusieurs époques seront attribuées à ce musée,
-lorsqu'il est lié à un site important et confié à un conservateur qualifié.
-Art. 76
-Retrait
-1
-Le Conseil d'Etat peut, sur proposition de la Commission des monuments historiques et pour de justes motifs, retirer la
-reconnaissance à un musée local. Le retrait a pour effet de placer sous l'autorité du musée cantonal les objets
-archéologiques et historiques provenant du territoire vaudois qui avaient été confiés au musée local dès la reconnaissance.
 
 Chapitre VIII
 SECTION I
+
+Musées cantonaux et musées locaux
 
 Autorités diverses
 CONSEIL D'ETAT
@@ -701,7 +728,7 @@ Haute surveillance
 1
 Le Conseil d'Etat exerce la haute surveillance en matière de protection de la nature, des monuments et des sites.
 Art. 78
-Compétences spéciales 2, 6, 8, 9, 14
+Compétences spéciales 2, 6, 8, 9, 14, 16
 1
 Indépendamment des autres compétences qui peuvent lui être attribuées par la présente loi ou ses règlements
 d'application, le Conseil d'Etat :
@@ -722,7 +749,13 @@ Art. 79
 Composition 3, 8, 10
 1
 La Commission pour la protection de la nature est composée de onze à treize membres, nommés par le Conseil d'Etat.
+
+Protection de la nature, du paysage, des monuments et des sites
+
+450.11
+
 2
+
 Présidée par le chef du Département de la sécurité et de l'environnementA, elle comprend notamment le chef du Service
 des forêts, de la faune et de la natureB, le chef du Service de l'aménagement du territoireC, le chef du Service des
 améliorations foncièresD, le chef du Service des eaux, sols et assainissementE, ainsi que quatre membres au moins
@@ -739,11 +772,6 @@ Art. 81 8, 11
 1
 
 Elle donne son préavis, en matière de protection de la nature et des sites, notamment :
-
-Protection de la nature, du paysage, des monuments et des sites
-
-450.11
-
 1. sur l'inscription d'un objet à l'inventaire ;
 2. sur les décisions de classement et sur leurs modifications ;
 3. sur des projets de travaux affectant des objets protégés (art. 10, 17, 23) ;
@@ -811,28 +839,25 @@ Compétences 2, 8, 10, 14, 16
 L'exécution de la présente loi relève du Département :
 a. en charge des monuments, sites et archéologieA ;
 b. de la sécurité et de l'environnement.
-2
-Les compétences spéciales attribuées au Département des institutions et des relations extérieuresBsont réservées.
-3
-Le département concerné prend à cet effet toutes mesures propres à favoriser la protection de la nature, des monuments et
-des sites.
-4
-Le département concerné peut confier à des spécialistes, notamment à l'archéologue cantonal, au conservateur cantonal
-des monuments historiques et au conservateur de la nature, certaines des tâches qui lui incombent.
-5
-Le département concerné statue sur les demandes de subventions jusqu'à 200'000 francs.
-Art. 88
-Compétences
-1
-Le Département des institutions et des relations extérieuresAest compétent dans les cas suivants :
-1. il reçoit les avis relatifs aux trouvailles, dans les cas prévus aux articles 68 et 70 ;
-2. il attribue les trouvailles aux collections appropriées ;
-3. il surveille les musées locaux officiels ;
-4. il gère les archives relatives aux monuments historiques et antiquités.
 
 450.11
 
 L. protection de la nature, des monuments et des sites
+
+2
+
+…
+…
+4
+Le département concerné peut confier à des spécialistes, notamment à l'archéologue cantonal, au conservateur cantonal
+des monuments historiques et au conservateur de la nature, certaines des tâches qui lui incombent.
+5
+…
+3
+
+Art. 88 16
+
+…
 
 SECTION VI 8
 
@@ -912,6 +937,11 @@ Jusqu'au moment où une commune a fait approuver un plan ou un règlement, les d
 – Seront protégés et ne peuvent être abattus qu'aux conditions posées par l'article 6 de la présente loi, les arbres dont le
 diamètre est supérieur à 30 cm, les cordons boisés, les boqueteaux non soumis au régime forestier et les haies vives.
 Les arbres faisant partie des vergers sont exclus de cette protection.
+
+Protection de la nature, du paysage, des monuments et des sites
+
+450.11
+
 Art. 99 5
 1
 
@@ -921,13 +951,7 @@ rural et foncier A.
 Les plantations ne respectant pas les distances prescrites par la législation sur les routes Balors qu'elles sont classées ou
 protégées peuvent néanmoins être écimées, le cas échéant abattues, outre les cas prévus par la présente loi, si elles
 présentent un danger pour la circulation.
-
-Protection de la nature, du paysage, des monuments et des sites
-
-450.11
-
 3
-
 De même, les plantations classées ou protégées peuvent néanmoins être écimées, le cas échéant abattues, outre les cas
 prévus par la présente loi, si elles compromettent la stabilité des rives et des coteaux bordant un cours d'eau dépendant du
 domaine public, au sens de la législation sur la police des eaux C.
@@ -952,7 +976,7 @@ sont déjà prononcés au moment de l'entrée en vigueur de la présente loi.
 Entrée en vigueur : 01.01.1970.
 
 en vigueur
-Etat au 01.11.2014
+Etat au 01.02.2015
 
 Tableau des modifications ( LPNMS )
 
@@ -1920,17 +1944,47 @@ ev le 01.11.2014
 Actes liés
 
 L'article 2 (dénomination des autorités compétentes) entre en vigueur au 1er août 2014. La modiﬁcation des articles 82 et 84 prévue par l'article
-premier entre en vigueur le 1er novembre 2014. L'entrée en vigueur du reste de la loi sera fixée ultérieurement.
+premier entre en vigueur le 1er novembre 2014. L'entrée en vigueur du reste de la loi est fixée au 01.05.2015.
 Art.
-11
-
-Alinéa(s)
 1
 
+Alinéa(s)
+1c
+
 En vigueur le
-01.08.2014
+01.05.2015
 
 Etat
+Modification
+
+historique
+
+4
+
+1
+
+01.05.2015
+
+Modification
+
+historique
+
+11
+
+1
+
+01.08.2014
+
+Modification
+
+historique
+
+12
+
+1
+
+01.05.2015
+
 Modification
 
 historique
@@ -1995,11 +2049,31 @@ Modification
 
 historique
 
+46
+
+1
+
+01.05.2015
+
+Modification
+
+historique
+
 47
 
 1
 
 01.08.2014
+
+Modification
+
+historique
+
+49
+
+1
+
+01.05.2015
 
 Modification
 
@@ -2025,6 +2099,26 @@ Modification
 
 historique
 
+65
+
+1
+
+01.05.2015
+
+Modification
+
+historique
+
+65
+
+2
+
+01.05.2015
+
+Abrogation
+
+historique
+
 66
 
 2
@@ -2035,6 +2129,13 @@ Modification
 
 historique
 
+01.05.2015
+
+Abrogation
+
+historique
+
+66
 67
 
 1
@@ -2055,13 +2156,71 @@ Modification
 
 historique
 
-72
+70
 
-1
+01.05.2015
+
+Abrogation
+
+historique
+
+71
+
+01.05.2015
+
+Abrogation
+
+historique
+
+71
+
+01.05.2015
+
+Abrogation
+
+historique
 
 01.08.2014
 
 Modification
+
+historique
+
+74
+
+01.05.2015
+
+Abrogation
+
+historique
+
+75
+
+01.05.2015
+
+Abrogation
+
+historique
+
+76
+
+01.05.2015
+
+Abrogation
+
+historique
+
+72
+
+1
+
+78
+
+1 ch.3
+
+01.05.2015
+
+Abrogation
 
 historique
 
@@ -2119,11 +2278,75 @@ historique
 
 1
 
+01.08.2014
+
 Modification
 
 historique
 
-01.08.2014
+87
+
+1,4
+
+01.05.2015
+
+Modification
+
+historique
+
+87
+
+2,3,5
+
+01.05.2015
+
+Abrogation
+
+historique
+
+01.05.2015
+
+Abrogation
+
+historique
+
+88
+
+450.11-17
+
+modif. en
+bloc le 11.11.2014
+
+(RA/FAO 18.11.2014)
+
+ev le 01.02.2015
+
+(RA/FAO 03.02.2015)
+Actes liés
+
+Art.
+45c
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
+
+45d
+
+Introduction
+
+historique
+
+45e
+
+Introduction
+
+historique
 
 450.11
 
@@ -2139,7 +2362,10 @@ du 10.12.1969
 C12
 Comm. A : RA 2003 101
 
-Art. 3 lien vers article
+Art. 3
+
+lien vers article
+
 Comm. A : Règlement du 22.03.1989 d'application de la loi du 10.12.1969 sur la protection de la nature, des
 monuments et des sites (RSV 450.11.1)
 
@@ -2147,26 +2373,32 @@ Art. 4a lien vers article
 Comm. A : Loi fédérale du 01.07.1966 sur la protection de la nature et du paysage (RS 451)
 Comm. B : Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
 
-Art. 6 lien vers article
+Art. 6
+
+lien vers article
+
 Comm. A : Règlement du 22.03.1989 d'application de la loi du 10.12.1969 sur la protection de la nature, des
 monuments et des sites (RSV 450.11.1)
 
-Art. 7 lien vers article
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128)
+Art. 7
+
+lien vers article
+
+Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature,
+des monuments et des sites (R 2002 128)
 Comm. B : Loi du 03.12.1957 sur la police des eaux dépendant du domaine public ( RSV 721.01)
 
 Art. 10 lien vers article
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128)
+Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature,
+des monuments et des sites (R 2002 128)
 
 Art. 11 lien vers article
 Comm. A : Actuellement Département des finances et des relations extérieures
 
 Art. 12 lien vers article
 Comm. A : Cet inventaire a reçu l'approbation du Conseil d'Etat le 16.08.1972 et a été publié dans la
-FAO 1972, p. 2529 ; non publié dans le Recueil annuel ni dans le RSV, il peut être consulté auprès
-de la Direction générale de l'environnement
+FAO 1972, p. 2529 ; non publié dans le Recueil annuel ni dans le RSV, il peut être consulté
+auprès de la Direction générale de l'environnement
 
 Art. 16 lien vers article
 Comm. A : Actuellement Département des finances et des relations extérieures
@@ -2202,14 +2434,18 @@ Comm. A : Règlement du 22.03.1989 d'application de la loi du 10.12.1969 sur la 
 monuments et des sites (RSV 450.11.1)
 
 Art. 38 lien vers article
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128)
+Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature,
+des monuments et des sites (R 2002 128)
 
 Art. 39 lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 44 lien vers article
 Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
+
+Art. 45d lien vers article
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
+Comm. B : Actuellement loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 47 lien vers article
 Comm. A : Actuellement Département des finances et des relations extérieures
@@ -2240,19 +2476,19 @@ Comm. A : Actuellement Département des finances et des relations extérieures
 Art. 68 lien vers article
 Comm. A : Actuellement Département des finances et des relations extérieures
 Comm. B : Code civil suisse du 10.12.1907 (RS 210)
-Comm. C : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128)
+Comm. C : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature,
+des monuments et des sites (R 2002 128)
 
 Art. 72 lien vers article
 Comm. A : Actuellement Département des finances et des relations extérieures
 
 Art. 73 lien vers article
+
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 79 lien vers article
-
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128)
+Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature,
+des monuments et des sites (R 2002 128)
 Comm. B : Actuellement Direction générale de l'environnement
 Comm. C : Service du développement territorial
 Comm. D : Actuellement Service des opérations foncières
@@ -2266,9 +2502,9 @@ Comm. A : Actuellement Département des finances et des relations extérieures
 Comm. B : Actuellement Département des finances et des relations extérieures
 
 Art. 88 lien vers article
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128). Actuellement Département des ﬁnances et des relations
-extérieures.
+Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature,
+des monuments et des sites (R 2002 128). Actuellement Département des ﬁnances et des
+relations extérieures.
 
 Art. 92 lien vers article
 Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
