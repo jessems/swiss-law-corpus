@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/823"
 title: "Legge federale del 3 ottobre 2008 sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS (LSIM)"
 short: "LSIM"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-823-20130101-it-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20150201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-823-20150201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui sistemi d’informazione militari
 510.91
 
 (LSIM)
-del 3 ottobre 2008 (Stato 1° gennaio 2013)
+del 3 ottobre 2008 (Stato 1° febbraio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 40 capoverso 2 e 60 capoverso 1 della Costituzione federale1;
@@ -81,7 +81,7 @@ RS 235.1
 
 510.91
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 federale del 20 dicembre 19464 sull’assicurazione per la vecchiaia e per i
 superstiti;
@@ -226,7 +226,7 @@ sono conservati al massimo per cinque anni.
 
 510.91
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 2 I profili della personalità sono conservati al massimo:
 
@@ -251,6 +251,12 @@ Art. 13
 Scopo
 
 Il PISA serve all’adempimento dei seguenti compiti:
+
+5
+6
+
+4
+
 a.
 
 registrazione delle persone soggette all’obbligo di leva prima del reclutamento;
@@ -290,9 +296,24 @@ servizio dei morti e dei dispersi dell’esercito;
 
 j.
 
-impedimento dell’abuso dell’arma personale.
+impedimento dell’abuso dell’arma personale;
+
+k.5
+
+impedimento degli abusi in materia d’indennità per perdita di guadagno,
+segnatamente tramite la vigilanza sul rispetto dei limiti temporali massimi di
+cui agli articoli 25a, 27 capoverso 2bis, 27a capoverso 2 e 33–36 della legge
+federale del 4 ottobre 20026 sulla protezione della popolazione e sulla protezione civile.
+
+Introdotta dal n. II 1 della LF del 27 set. 2013, in vigore dal 1° feb. 2015 (RU 2015 187;
+FF 2013 1801).
+RS 520.1
+
+Sistemi d’informazione militari. LF
 
 Art. 14
+
+510.91
 
 Dati
 
@@ -300,9 +321,6 @@ Dati
 
 persone soggette all’obbligo di prestare servizio militare, nonché di civili assistiti
 dalla truppa o chiamati a partecipare a un impiego di durata limitata dell’esercito:
-
-4
-
 a.
 
 decisioni concernenti l’idoneità al servizio militare e al servizio di protezione civile, il profilo attitudinale e l’attribuzione;
@@ -318,8 +336,6 @@ dati di controllo concernenti ricerche in caso di luogo di soggiorno sconosciuto
 d.
 
 dati concernenti l’esecuzione di controlli di sicurezza relativi alle persone;
-
-Sistemi d’informazione militari. LF
 
 e.
 
@@ -337,8 +353,6 @@ h.
 
 dati concernenti la consegna e il ritiro dell’arma personale.
 
-510.91
-
 2 Il PISA contiene i seguenti dati delle persone soggette all’obbligo di prestare
 
 servizio civile e all’obbligo di prestare servizio di protezione civile:
@@ -350,6 +364,7 @@ b.
 
 decisioni concernenti l’ammissione al servizio civile;
 
+bbis.7dati concernenti i servizi di protezione civile prestati;
 c.
 
 dati forniti volontariamente dalla persona interessata.
@@ -360,6 +375,9 @@ Raccolta dei dati
 
 Lo Stato maggiore di condotta dell’esercito e i comandanti di circondario raccolgono
 i dati per il PISA presso:
+
+7
+
 a.
 
 la persona interessata o il suo rappresentante legale;
@@ -389,7 +407,15 @@ g.
 
 le persone di referenza indicate dalla persona interessata.
 
+Introdotta dal n. II 1 della LF del 27 set. 2013, in vigore dal 1° feb. 2015 (RU 2015 187;
+FF 2013 1801).
+
+5
+
+510.91
 Art. 16
+
+Organizzazione e amministrazione militare
 
 Comunicazione dei dati
 
@@ -422,14 +448,11 @@ f.
 alle autorità competenti in materia di protezione civile dei Cantoni e della
 Confederazione;
 
-5
-
-510.91
-
-Organizzazione e amministrazione
-
-g.5 alle autorità responsabili dello svolgimento dei controlli di sicurezza relativi
-alle persone.
+g.8 alle autorità responsabili dello svolgimento dei controlli di sicurezza relativi
+alle persone;
+h.9 all’Ufficio centrale di compensazione, per impedire abusi in materia d’indennità per perdita di guadagno.
+1bis L’Ufficio centrale di compensazione può comunicare i dati di cui al capoverso 1
+lettera h alle casse di compensazione AVS competenti.10
 2 Lo Stato maggiore di condotta dell’esercito comunica i dati del PISA agli organi e
 
 alle persone seguenti:
@@ -459,9 +482,27 @@ a terzi, se ciò è necessario per adempiere i loro compiti legali o contrattual
 seguenti i dati del PISA qui appresso:
 a.
 
-alle associazioni militari e società di tiro: l’indirizzo, il grado e l’incorporazione di persone soggette all’obbligo di prestare servizio militare, per favorire nuove adesioni e la sottoscrizione di abbonamenti, nonché per le attività
-fuori del servizio;
+8
+9
+10
 
+6
+
+alle associazioni militari e società di tiro: l’indirizzo, il grado e l’incorporazione di persone soggette all’obbligo di prestare servizio militare, per favo-
+
+Introdotta dal n. 5 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
+(RU 2012 3745; FF 2007 4613, 2010 6923).
+Introdotta dal n. II 1 della LF del 27 set. 2013, in vigore dal 1° feb. 2015 (RU 2015 187;
+FF 2013 1801).
+Introdotto dal n. II 1 della LF del 27 set. 2013, in vigore dal 1° feb. 2015 (RU 2015 187;
+FF 2013 1801).
+
+Sistemi d’informazione militari. LF
+
+510.91
+
+rire nuove adesioni e la sottoscrizione di abbonamenti, nonché per le attività
+fuori del servizio;
 b.
 
 ai media: il cognome, il grado e l’incorporazione in occasione di promozioni
@@ -469,7 +510,7 @@ e nomine;
 
 c.
 
-all’organo della Confederazione competente per il casellario giudiziale federale: le generalità necessarie per l’adempimento dell’obbligo di notifica giusta l’articolo 367 capoverso 2bis del Codice penale6;
+all’organo della Confederazione competente per il casellario giudiziale federale: le generalità necessarie per l’adempimento dell’obbligo di notifica giusta l’articolo 367 capoverso 2bis del Codice penale11;
 
 d.
 
@@ -487,33 +528,12 @@ Conservazione dei dati
 1 I dati del PISA concernenti reati, decisioni e misure penali possono essere conser-
 
 vati soltanto se, sulla base di tali dati:
-a. è stata emanata una decisione di non reclutamento, esclusione o degradazione ai sensi della legge militare del 3 febbraio 19957 (LM);
-5
-6
-7
-
-6
-
-Introdotta dal n. 5 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
-(RU 2012 3745; FF 2007 4613, 2010 6923).
-RS 311.0
-RS 510.10
-
-Sistemi d’informazione militari. LF
-
-b.
-
-510.91
-
-è stata emanata una decisione concernente l’idoneità alla promozione o alla
+a. è stata emanata una decisione di non reclutamento, esclusione o degradazione ai sensi della legge militare del 3 febbraio 199512 (LM);
+b. è stata emanata una decisione concernente l’idoneità alla promozione o alla
 nomina ai sensi della LM;
-in occasione del controllo di sicurezza relativo alle persone, la dichiarazione
+c. in occasione del controllo di sicurezza relativo alle persone, la dichiarazione
 di sicurezza non è stata rilasciata o è stata vincolata a riserve; o
-è stata emanata una decisione concernente l’esistenza di motivi d’impedimento alla cessione dell’arma personale.
-
-c.
-d.
-
+d. è stata emanata una decisione concernente l’esistenza di motivi d’impedimento alla cessione dell’arma personale.
 2 I dati del tiro obbligatorio fuori del servizio sono conservati per cinque anni dal
 
 momento della loro iscrizione.
@@ -524,10 +544,25 @@ dall’obbligo di prestare servizio militare.
 4 I dati forniti volontariamente sono distrutti su richiesta della persona interessata.
 4bis I dati concernenti la consegna e il ritiro dell’arma personale sono conservati per
 
-vent’anni a decorrere dal proscioglimento dall’obbligo di prestare servizio militare.8
+vent’anni a decorrere dal proscioglimento dall’obbligo di prestare servizio militare.13
 5 Gli altri dati del PISA sono conservati per cinque anni a decorrere dal prosciogli-
 
 mento dall’obbligo di prestare servizio militare.
+
+11
+12
+13
+
+RS 311.0
+RS 510.10
+Introdotto dal n. II della LF del 23 dic. 2011, in vigore dal 1° gen. 2013 (RU 2012 4551
+6775; FF 2011 4077).
+
+7
+
+510.91
+
+Organizzazione e amministrazione militare
 
 Sezione 2: Sistema d’informazione per il reclutamento
 Art. 18
@@ -563,15 +598,6 @@ test e colloqui e che fungono da base per le decisioni di cui al capoverso 1 let
 Tali dati concernono:
 
 8
-
-Introdotto dal n. II della LF del 23 dic. 2011, in vigore dal 1° gen. 2013 (RU 2012 4551
-6775; FF 2011 4077).
-
-7
-
-510.91
-
-Organizzazione e amministrazione
 
 a.
 
@@ -619,7 +645,11 @@ i.
 
 il rischio potenziale di abuso dell’arma personale.
 
+Sistemi d’informazione militari. LF
+
 Art. 21
+
+510.91
 
 Raccolta dei dati
 
@@ -654,9 +684,6 @@ di richiamo i dati dell’ITR agli organi e ai medici incaricati del reclutament
 2 Lo Stato maggiore di condotta dell’esercito comunica le decisioni concernenti
 
 l’idoneità al servizio militare e al servizio di protezione civile agli organi seguenti:
-
-8
-
 a.
 
 agli organi della Confederazione e dei Cantoni competenti per la riscossione
@@ -666,10 +693,6 @@ b.
 
 alle autorità militari e comandi militari competenti per la tenuta dei controlli
 militari e l’istruzione, per quanto concerne le persone dichiarate abili al servizio militare;
-
-Sistemi d’informazione militari. LF
-
-510.91
 
 c.
 
@@ -705,6 +728,12 @@ Conservazione dei dati
 
 I dati dell’ITR sono conservati per una settimana dalla fine del reclutamento.
 
+9
+
+510.91
+
+Organizzazione e amministrazione militare
+
 Sezione 3: Sistema d’informazione medica dell’esercito
 Art. 24
 
@@ -737,12 +766,7 @@ d.
 trattamento dei dati per l’apprezzamento della capacità lavorativa di persone
 soggette all’obbligo di prestare servizio civile.
 
-9
-
-510.91
 Art. 26
-
-Organizzazione e amministrazione
 
 Dati
 
@@ -789,6 +813,12 @@ delle persone sottoposte all’apprezzamento o in cura.
 3 Il MEDISA contiene inoltre i seguenti dati delle persone soggette all’obbligo di
 
 leva, all’obbligo di prestare servizio militare, all’obbligo di prestare servizio di
+10
+
+Sistemi d’informazione militari. LF
+
+510.91
+
 protezione civile, nonché di civili assistiti dalla truppa oppure chiamati a partecipare
 a un impiego di durata limitata dell’esercito:
 a.
@@ -814,9 +844,6 @@ Raccolta dei dati
 
 L’organo competente per il servizio sanitario dell’esercito raccoglie i dati per il
 MEDISA presso:
-
-10
-
 a.
 
 la persona interessata o il suo rappresentante legale;
@@ -837,11 +864,7 @@ e.
 
 le persone di referenza indicate dalla persona interessata.
 
-Sistemi d’informazione militari. LF
-
 Art. 28
-
-510.91
 
 Comunicazione dei dati
 
@@ -880,10 +903,16 @@ b.
 ai tribunali civili e militari, nonché alle autorità giudiziarie nell’ambito di
 procedure giudiziarie e amministrative, in quanto il diritto procedurale preveda per i medici un obbligo di informare;
 
+11
+
+510.91
+
+Organizzazione e amministrazione militare
+
 c.
 
 alle autorità della Confederazione e dei Cantoni competenti per la riscossione della tassa d’esenzione, se necessario per l’esenzione dalla tassa conformemente all’articolo 4 capoverso 1 lettera b della legge federale del
-12 giugno 19599 sulla tassa d’esenzione dall’obbligo militare;
+12 giugno 195914 sulla tassa d’esenzione dall’obbligo militare;
 
 d.
 
@@ -893,16 +922,12 @@ di casi assicurativi;
 e.
 
 ai medici incaricati dall’organo d’esecuzione del servizio civile, se necessario per visite mediche e misure mediche ai sensi dell’articolo 33 della legge
-federale del 6 ottobre 199510 sul servizio civile.
+federale del 6 ottobre 199515 sul servizio civile.
 
 3 L’organo competente per il servizio sanitario dell’esercito comunica le decisioni
 
 concernenti l’idoneità al servizio militare e al servizio di protezione civile agli
 organi seguenti:
-
-9
-10
-
 a.
 
 agli organi della Confederazione e dei Cantoni competenti per la riscossione
@@ -917,15 +942,6 @@ c.
 
 alle autorità della protezione civile del Cantone di domicilio competenti per
 la tenuta dei controlli e l’istruzione per quanto concerne le persone dichiarate abili al servizio di protezione civile.
-
-RS 661
-RS 824.0
-
-11
-
-510.91
-
-Organizzazione e amministrazione
 
 4 L’organo competente per il servizio sanitario dell’esercito comunica all’organo
 
@@ -955,6 +971,18 @@ periodo d’assistenza o dell’impiego.
 3 Se a una persona sono applicabili i capoversi 1 e 2, i dati sanitari sono conservati
 
 sino alla scadenza dei due termini.
+
+14
+15
+
+12
+
+RS 661
+RS 824.0
+
+Sistemi d’informazione militari. LF
+
+510.91
 
 Sezione 4: Sistemi d’informazione per la registrazione dei pazienti
 Art. 30
@@ -987,9 +1015,6 @@ Art. 32
 Dati
 
 Gli ISPE contengono i seguenti dati:
-
-12
-
 a.
 
 genere di visita medica;
@@ -1006,8 +1031,6 @@ d.
 
 date di arrivo e di partenza dei pazienti;
 
-Sistemi d’informazione militari. LF
-
 e.
 
 decisioni concernenti dispense;
@@ -1017,8 +1040,6 @@ f.
 esami effettuati.
 
 Art. 33
-
-510.91
 
 Raccolta dei dati
 
@@ -1048,6 +1069,11 @@ Conservazione dei dati
 
 I dati degli ISPE sono conservati per due anni a decorrere dalla conclusione della
 scuola o dall’uscita dall’ospedale militare.
+13
+
+510.91
+
+Organizzazione e amministrazione militare
 
 Sezione 5:
 Banca dati di documentazione dei casi del Servizio psicopedagogico
@@ -1084,11 +1110,6 @@ Dati
 a.
 
 dati concernenti l’incorporazione, il grado, la funzione e l’istruzione nell’esercito;
-13
-
-510.91
-
-Organizzazione e amministrazione
 
 b.
 
@@ -1130,6 +1151,9 @@ Raccolta dei dati
 
 Il SPP raccoglie i dati necessari per la Banca dati di documentazione dei casi SPP
 presso:
+
+14
+
 a.
 
 i militari interessati;
@@ -1142,12 +1166,14 @@ c.
 
 il Servizio medico militare;
 
+Sistemi d’informazione militari. LF
+
 d.
-
-terzi, sempre che il militare abbia dato il suo consenso.
-
 Art. 40
 
+510.91
+
+terzi, sempre che il militare abbia dato il suo consenso.
 Comunicazione dei dati
 
 1 Il SPP rende accessibili mediante procedura di richiamo i dati della Banca dati di
@@ -1175,12 +1201,6 @@ Conservazione dei dati
 
 I dati della Banca dati di documentazione dei casi SPP sono conservati per cinque
 anni a decorrere dalla conclusione del periodo d’assistenza.
-
-14
-
-Sistemi d’informazione militari. LF
-
-510.91
 
 Sezione 6: Sistema d’informazione di medicina aeronautica
 Art. 42
@@ -1225,6 +1245,11 @@ g.
 
 verifica dello stato di salute degli alti ufficiali superiori delle Forze aeree e di
 membri di gruppi di specialisti;
+15
+
+510.91
+
+Organizzazione e amministrazione militare
 
 h.
 
@@ -1252,12 +1277,7 @@ dati sanitari necessari per i compiti di cui all’articolo 43, segnatamente:
 3. i risultati di esami medico-tecnici e di test medico-psicologici,
 4. altri dati relativi allo stato di salute fisico o psichico delle persone sottoposte all’apprezzamento o in cura;
 
-15
-
-510.91
 c.
-
-Organizzazione e amministrazione
 
 dati forniti volontariamente dalla persona interessata.
 
@@ -1310,6 +1330,12 @@ Conservazione dei dati
 1 L’Istituto di medicina aeronautica conserva i dati medici e psicologici in un archi-
 
 vio specifico.
+16
+
+Sistemi d’informazione militari. LF
+
+510.91
+
 2 I dati delle persone in servizio di volo e delle persone soggette all’obbligo di
 
 prestare servizio militare sono conservati sino al proscioglimento dal servizio di volo
@@ -1331,13 +1357,7 @@ Scopo
 
 L’EAAD serve alla valutazione psicologico-psichiatrica e medica degli aspiranti
 membri del distaccamento d’esplorazione dell’esercito.
-16
-
-Sistemi d’informazione militari. LF
-
 Art. 50
-
-510.91
 
 Dati
 
@@ -1378,6 +1398,12 @@ decisione.
 
 distaccamento d’esplorazione dell’esercito.
 
+17
+
+510.91
+
+Organizzazione e amministrazione militare
+
 Sezione 8: Sistema d’informazione del settore sociale
 Art. 54
 
@@ -1404,11 +1430,6 @@ Il SSEs raccoglie i dati per l’ISB presso:
 a.
 
 la persona interessata o il suo rappresentante legale;
-17
-
-510.91
-
-Organizzazione e amministrazione
 
 b.
 
@@ -1449,7 +1470,11 @@ Scopo
 L’IPV serve all’adempimento dei seguenti compiti:
 a.
 
+18
+
 reclutamento, pianificazione del personale e pianificazione del suo impiego;
+
+Sistemi d’informazione militari. LF
 
 b.
 
@@ -1463,10 +1488,9 @@ Art. 62
 
 Dati
 
+510.91
+
 L’IPV contiene:
-
-18
-
 a.
 
 dati concernenti il rapporto di lavoro, il luogo di lavoro, la categoria di personale e la valutazione della funzione;
@@ -1495,10 +1519,6 @@ valutazione;
 g.
 
 dati concernenti le conoscenze linguistiche;
-
-Sistemi d’informazione militari. LF
-
-510.91
 
 h.
 
@@ -1558,7 +1578,12 @@ b.
 alle persone competenti per la gestione degli impieghi e delle carriere del
 personale militare;
 
+19
+
+510.91
 c.
+
+Organizzazione e amministrazione militare
 
 ai superiori civili della persona interessata incaricati dei compiti di cui
 all’articolo 61.
@@ -1578,12 +1603,6 @@ clusione dell’impiego presso l’Aggruppamento Difesa.
 2 I dati dei candidati che non sono stati assunti sono cancellati al più tardi dopo sei
 
 mesi.
-
-19
-
-510.91
-
-Organizzazione e amministrazione
 
 Sezione 10:
 Sistema d’informazione per la gestione del personale per
@@ -1605,6 +1624,9 @@ Art. 68
 Dati
 
 Il PERAUS contiene i seguenti dati:
+
+20
+
 a.
 
 risultati del reclutamento per il servizio di promovimento della pace;
@@ -1633,6 +1655,10 @@ f.
 
 dati concernenti la carriera professionale e militare;
 
+Sistemi d’informazione militari. LF
+
+510.91
+
 g.
 
 indicazioni concernenti il rapporto di lavoro, segnatamente il contratto di
@@ -1650,7 +1676,7 @@ alle persone;
 
 j.
 
-dati di cui agli articoli 27 e 28 della legge del 24 marzo 200011 sul personale
+dati di cui agli articoli 27 e 28 della legge del 24 marzo 200016 sul personale
 federale;
 
 k.
@@ -1662,18 +1688,7 @@ l.
 dati per il servizio dei morti e dei dispersi;
 
 m. l’appartenenza religiosa.
-
-11
-
-20
-
-RS 172.220.1
-
-Sistemi d’informazione militari. LF
-
 Art. 69
-
-510.91
 
 Raccolta dei dati
 
@@ -1721,11 +1736,20 @@ per il servizio di promovimento della pace.
 organi seguenti:
 a.
 
+16
+
 alle autorità istruttorie penali e alle autorità di perseguimento penale:
 1. per quanto sia necessario per l’istruzione e nella misura in cui la gravità
 o la natura del reato giustifichi l’informazione, o
 2. se durante il servizio militare è stato commesso un reato sottoposto alla
 giurisdizione civile;
+RS 172.220.1
+
+21
+
+510.91
+
+Organizzazione e amministrazione militare
 
 b.
 
@@ -1742,12 +1766,6 @@ Conservazione dei dati
 I dati del PERAUS sono conservati per cinque anni al massimo a decorrere
 dall’ultimo impiego o, se non vi è stato impiego, a partire dal reclutamento per il
 servizio di promovimento della pace.
-
-21
-
-510.91
-
-Organizzazione e amministrazione
 
 Capitolo 3: Sistemi d’informazione per la condotta
 Sezione 1:
@@ -1807,6 +1825,8 @@ Dati
 impieghi del SSC.
 2 Il SII-SSC contiene i seguenti dati delle persone che partecipano al SSC:
 
+22
+
 a.
 
 dati concernenti le capacità, i compiti e la disponibilità per il SSC;
@@ -1815,11 +1835,11 @@ b.
 
 dati concernenti gli impieghi.
 
+Sistemi d’informazione militari. LF
+
+510.91
+
 3 Il SII-SSC contiene i seguenti dati del personale medico:
-
-12
-
-22
 
 a.
 
@@ -1835,16 +1855,10 @@ dati concernenti lo statuto militare e l’ammissione al servizio civile;
 
 d.
 
-dati ai sensi dell’articolo 51 della legge del 23 giugno 200612 sulle professioni mediche, indispensabili per la gestione medica e tecnica di attrezzature
+dati ai sensi dell’articolo 51 della legge del 23 giugno 200617 sulle professioni mediche, indispensabili per la gestione medica e tecnica di attrezzature
 del servizio sanitario e veterinario, nonché dei servizi di salvataggio e di trasfusione del sangue della sanità pubblica;
 
-RS 811.11
-
-Sistemi d’informazione militari. LF
-
 e.
-
-510.91
 
 dati forniti volontariamente dalla persona interessata.
 
@@ -1915,6 +1929,9 @@ Comunicazione dei dati
 
 I dati del SII-SSC sono accessibili mediante procedura di richiamo agli organi e alle
 persone seguenti in seno al SSC:
+
+17
+
 a.
 
 ai responsabili della condotta e alle forze di intervento a tutti i livelli;
@@ -1926,6 +1943,13 @@ alle unità competenti amministrative della Confederazione e dei Cantoni;
 c.
 
 agli organi di condotta;
+RS 811.11
+
+23
+
+510.91
+
+Organizzazione e amministrazione militare
 
 d.
 
@@ -1955,12 +1979,7 @@ j.
 
 a organizzazioni di terzi.
 
-23
-
-510.91
 Art. 77
-
-Organizzazione e amministrazione
 
 Conservazione dei dati
 
@@ -2008,7 +2027,14 @@ Art. 81
 Raccolta dei dati
 
 I dati per il Sist contr mil sono raccolti presso il sistema PISA.
+
+24
+
+Sistemi d’informazione militari. LF
+
 Art. 82
+
+510.91
 
 Comunicazione dei dati
 
@@ -2027,12 +2053,6 @@ Art. 83
 Conservazione dei dati
 
 I dati del Sist contr mil sono conservati sino alla trasmissione al sistema PISA.
-
-24
-
-Sistemi d’informazione militari. LF
-
-510.91
 
 Sezione 3: Sistema d’informazione per i comandanti militari
 Art. 84
@@ -2104,13 +2124,15 @@ la persona interessata;
 b.
 
 i superiori militari della persona interessata;
+25
 
+510.91
 c.
-
-il sistema PISA.
-
 Art. 88
 
+Organizzazione e amministrazione militare
+
+il sistema PISA.
 Comunicazione dei dati
 
 I comandi militari comunicano i dati del Mil Office agli organi e alle persone
@@ -2127,12 +2149,7 @@ c.
 
 agli organi e alle persone competenti per la tenuta dei controlli militari.
 
-25
-
-510.91
 Art. 89
-
-Organizzazione e amministrazione
 
 Conservazione dei dati
 
@@ -2167,6 +2184,9 @@ Art. 92
 Dati
 
 Il ISKE contiene i seguenti dati:
+
+26
+
 a.
 
 sesso, appartenenza religiosa e stato civile;
@@ -2195,14 +2215,15 @@ g.
 
 dati concernenti l’idoneità alla successione e la pianificazione delle successioni.
 
+Sistemi d’informazione militari. LF
+
 Art. 93
+
+510.91
 
 Raccolta dei dati
 
 La Segreteria generale del DDPS e i responsabili del personale del DDPS raccolgono i dati per il ISKE presso:
-
-26
-
 a.
 
 la persona interessata;
@@ -2211,11 +2232,7 @@ b.
 
 i superiori civili e militari della persona interessata.
 
-Sistemi d’informazione militari. LF
-
 Art. 94
-
-510.91
 
 Comunicazione dei dati
 
@@ -2270,8 +2287,12 @@ L’Aggruppamento Difesa raccoglie i dati per il KEP presso:
 a.
 
 la persona interessata;
+27
 
+510.91
 b.
+
+Organizzazione e amministrazione militare
 
 il sistema di gestione del personale BV PLUS e il sistema IPV.
 
@@ -2284,12 +2305,8 @@ KEP:
 a.
 
 alla persona interessata, ai dati che la concernono;
-27
 
-510.91
 b.
-
-Organizzazione e amministrazione
 
 agli organi e alle persone competenti per la gestione degli impieghi e delle
 carriere.
@@ -2333,6 +2350,9 @@ Art. 104
 Dati
 
 Il FIS FT contiene i seguenti dati dei militari:
+
+28
+
 a.
 
 sesso e appartenenza religiosa;
@@ -2353,14 +2373,15 @@ e.
 
 dati forniti volontariamente dalla persona interessata.
 
+Sistemi d’informazione militari. LF
+
 Art. 105
+
+510.91
 
 Raccolta dei dati
 
 Gli organi e le persone competenti raccolgono i dati necessari per il FIS FT presso:
-
-28
-
 a.
 
 i militari interessati;
@@ -2373,11 +2394,7 @@ c.
 
 gli altri sistemi d’informazione militari.
 
-Sistemi d’informazione militari. LF
-
 Art. 106
-
-510.91
 
 Comunicazione dei dati
 
@@ -2448,6 +2465,11 @@ numero di passaporto;
 e.
 
 dati forniti volontariamente dalla persona interessata.
+29
+
+510.91
+
+Organizzazione e amministrazione militare
 
 Art. 111
 
@@ -2455,13 +2477,6 @@ Raccolta dei dati
 
 Gli organi e le persone competenti raccolgono i dati necessari per il FIS FA presso i
 militari interessati.
-
-29
-
-510.91
-
-Organizzazione e amministrazione
-
 Art. 112
 
 Comunicazione dei dati
@@ -2528,6 +2543,9 @@ Art. 117
 Raccolta dei dati
 
 Gli organi e le persone competenti raccolgono i dati necessari per l’IMESS presso:
+
+30
+
 a.
 
 i militari interessati, mediante sensori;
@@ -2536,7 +2554,11 @@ b.
 
 il sistema PISA e il sistema FIS FT, mediante consultazione dei dati.
 
+Sistemi d’informazione militari. LF
+
 Art. 118
+
+510.91
 
 Comunicazione dei dati
 
@@ -2544,15 +2566,10 @@ Comunicazione dei dati
 
 l’IMESS agli organi e alle persone seguenti:
 a.
-30
 
 ai superiori militari dei militari interessati;
 
-Sistemi d’informazione militari. LF
-
 b.
-
-510.91
 
 ai comandi militari.
 
@@ -2609,6 +2626,12 @@ c.
 
 i superiori militari della persona interessata.
 
+31
+
+510.91
+
+Organizzazione e amministrazione militare
+
 Art. 124
 
 Comunicazione dei dati
@@ -2624,12 +2647,6 @@ agli organi e alle persone competenti per l’esercizio dei simulatori;
 b.
 
 agli organi e alle persone competenti per l’istruzione e le qualificazioni.
-
-31
-
-510.91
-
-Organizzazione e amministrazione
 
 2 Gli organi e le persone competenti comunicano i dati dei sistemi d’informazione
 
@@ -2696,6 +2713,10 @@ L’OpenControl contiene i seguenti dati:
 
 32
 
+Sistemi d’informazione militari. LF
+
+510.91
+
 a.
 
 dati concernenti l’incorporazione, il grado, la funzione e i servizi prestati
@@ -2713,11 +2734,7 @@ d.
 
 un elenco delle prestazioni.
 
-Sistemi d’informazione militari. LF
-
 Art. 129
-
-510.91
 
 Raccolta dei dati
 
@@ -2779,6 +2796,13 @@ Organo responsabile
 
 La Base logistica dell’esercito gestisce un sistema d’informazione per i certificati di
 formazione in materia di buona prassi di fabbricazione (ISGMP) e lo mette a disposizione della Farmacia dell’esercito.
+
+33
+
+510.91
+
+Organizzazione e amministrazione militare
+
 Art. 133
 
 Scopo
@@ -2793,11 +2817,6 @@ L’ISGMP contiene i seguenti dati:
 a.
 
 numero d’assicurato AVS;
-33
-
-510.91
-
-Organizzazione e amministrazione
 
 b.
 
@@ -2853,12 +2872,15 @@ Art. 139
 Scopo
 
 Il MIFA serve:
+a.
 
 34
 
-a.
-
 all’allestimento e all’amministrazione delle autorizzazioni a condurre militari;
+
+Sistemi d’informazione militari. LF
+
+510.91
 
 b.
 
@@ -2876,14 +2898,10 @@ e.
 
 al controllo dell’istruzione di futuri conducenti, nonché dei maestri conducenti dell’esercito e dei periti della circolazione militare;
 
-Sistemi d’informazione militari. LF
-
-510.91
-
 f.
 
 alla gestione dei certificati ai sensi dell’Accordo europeo del 30 settembre
-195713 relativo al trasporto internazionale su strada delle merci pericolose;
+195718 relativo al trasporto internazionale su strada delle merci pericolose;
 
 g.
 
@@ -2948,7 +2966,7 @@ Conservazione dei dati
 I dati del MIFA sono conservati sino al proscioglimento della persona interessata
 dall’obbligo di prestare servizio militare.
 
-13
+18
 
 RS 0.741.621
 
@@ -2956,12 +2974,12 @@ RS 0.741.621
 
 510.91
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Capitolo 5: Sistemi d’informazione di sicurezza
 Sezione 1:
 Sistema d’informazione per i controlli di sicurezza relativi alle persone
-Art. 14414
+Art. 14419
 
 Organo responsabile
 
@@ -2996,10 +3014,10 @@ Raccolta dei dati
 
 1 Le autorità responsabili dello svolgimento dei controlli di sicurezza relativi alle
 
-persone raccolgono i dati per il SIBAD presso:15
+persone raccolgono i dati per il SIBAD presso:20
 
-14
-15
+19
+20
 
 36
 
@@ -3045,7 +3063,7 @@ Sistemi d’informazione militari. LF
 2 Nella misura prevista dalle pertinenti basi legali, le autorità responsabili dello
 
 svolgimento dei controlli di sicurezza relativi alle persone hanno accesso, mediante
-procedura di richiamo, ai registri e alle banche dati seguenti:16
+procedura di richiamo, ai registri e alle banche dati seguenti:21
 a.
 
 registro nazionale di polizia;
@@ -3057,7 +3075,7 @@ casellario giudiziale;
 c.
 
 sistema per il trattamento dei dati relativi alla protezione dello Stato, fatto
-salvo l’articolo 20 capoverso 2 della legge federale del 21 marzo 199717
+salvo l’articolo 20 capoverso 2 della legge federale del 21 marzo 199722
 sulle misure per la salvaguardia della sicurezza interna.
 
 3 Le autorità responsabili dello svolgimento dei controlli di sicurezza relativi alle
@@ -3065,7 +3083,7 @@ sulle misure per la salvaguardia della sicurezza interna.
 persone possono chiedere dati agli organi di sicurezza della Confederazione o alle
 corrispondenti autorità cantonali. Quest’ultimi possono autorizzare le autorità
 responsabili ad accedere direttamente mediante procedura di richiamo ai loro registri
-e alle loro banche dati.18
+e alle loro banche dati.23
 Art. 148
 
 Comunicazione dei dati
@@ -3073,8 +3091,8 @@ Comunicazione dei dati
 1 Il
 
 servizio specializzato CSP DDPS rende accessibili mediante procedura di
-richiamo i dati del SIBAD agli organi seguenti:19
-a.20 alle autorità responsabili dello svolgimento dei controlli di sicurezza relativi
+richiamo i dati del SIBAD agli organi seguenti:24
+a.25 alle autorità responsabili dello svolgimento dei controlli di sicurezza relativi
 alle persone;
 b.
 
@@ -3094,14 +3112,14 @@ agli organi della Confederazione incaricati di compiti di sicurezza.
 
 2 Le autorità responsabili comunicano i risultati dei controlli di sicurezza relativi alle
 
-persone agli organi e alle persone seguenti:21
+persone agli organi e alle persone seguenti:26
 
-16
-17
-18
-19
-20
 21
+22
+23
+24
+25
+26
 
 a.
 
@@ -3131,7 +3149,7 @@ Nuovo testo giusta il n. 5 dell’all. alla LF del 23 dic. 2011, in vigore dal 1
 510.91
 d.
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 nei casi di ricorso, a terzi legittimati a ricorrere.
 
@@ -3140,7 +3158,7 @@ nei casi di ricorso, a terzi legittimati a ricorrere.
 della Confederazione i seguenti dati dei controlli di sicurezza relativi alle persone a
 fini di ulteriore utilizzazione in sistemi di sicurezza, se per la loro attività detti
 organi devono fondarsi sui dati dei controlli di sicurezza relativi alle persone e se i
-dati non sono pregiudizievoli per la persona interessata:22
+dati non sono pregiudizievoli per la persona interessata:27
 a.
 
 generalità;
@@ -3158,7 +3176,7 @@ Art. 149
 
 Conservazione dei dati
 
-1 Le autorità responsabili distruggono immediatamente i dati:23
+1 Le autorità responsabili distruggono immediatamente i dati:28
 
 a.
 
@@ -3178,11 +3196,11 @@ che sono errati.
 
 2 Le autorità responsabili conservano i dati finché la persona interessata occupa il
 
-posto, esercita la funzione oppure esegue il mandato, ma al massimo per dieci anni.24
+posto, esercita la funzione oppure esegue il mandato, ma al massimo per dieci anni.29
 
 Sezione 2:
 Sistema d’informazione per il controllo della sicurezza industriale
-Art. 15025
+Art. 15030
 
 Organo responsabile
 
@@ -3193,10 +3211,10 @@ Art. 151
 Scopo
 
 L’ISKO serve all’esecuzione della procedura di tutela del segreto e dei corrispondenti controlli di sicurezza relativi alle persone.
-22
-23
-24
-25
+27
+28
+29
+30
 
 38
 
@@ -3245,7 +3263,7 @@ Conservazione dei dati
 I dati dell’ISKO sono conservati per dieci anni.
 
 Sezione 3: Sistema d’informazione per le richieste di visita
-Art. 15626
+Art. 15631
 
 Organo responsabile
 
@@ -3276,7 +3294,7 @@ Raccolta dei dati
 
 Il servizio specializzato raccoglie i dati presso:
 a.
-26
+31
 
 la persona interessata;
 Nuovo testo giusta il n. I dell’O del 12 dic. 2008 (subordinazione della Protezione delle
@@ -3287,7 +3305,7 @@ informazioni e delle opere alla Segreteria generale del DDPS), in vigore dal
 
 510.91
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 b.
 
@@ -3409,7 +3427,7 @@ Scopo
 Il sistema SCHAWE serve:
 a.
 
-alla liquidazione delle pretese di risarcimento di danni secondo gli articoli 134–139 LM27;
+alla liquidazione delle pretese di risarcimento di danni secondo gli articoli 134–139 LM32;
 
 b.
 
@@ -3427,7 +3445,7 @@ Dati
 
 Il sistema SCHAWE contiene:
 
-27
+32
 
 a.
 
@@ -3451,7 +3469,7 @@ RS 510.10
 
 510.91
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Art. 171
 
@@ -3620,7 +3638,7 @@ dell’esercito nei settori della truppa o degli oggetti militari;
 
 510.91
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 b.
 
@@ -3763,9 +3781,9 @@ Entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° gennaio 201028
+Data dell'entrata in vigore: 1° gennaio 201033
 
-28
+33
 
 DCF del 16 dic. 2009.
 
@@ -3773,15 +3791,15 @@ DCF del 16 dic. 2009.
 
 510.91
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Allegato
 (art. 187)
 
 Modifica del diritto vigente
-…29
+…34
 
-29
+34
 
 46
 
