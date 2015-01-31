@@ -4,8 +4,8 @@ sr: "520.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/765"
 title: "Ordinanza del 20 ottobre 2010 sull'organizzazione di interventi in caso di eventi NBC e di catastrofi naturali (Ordinanza sugli interventi NBCN)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20130101-it-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20150201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20150201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di eventi NBC e di catastrofi naturali
 520.17
 
 (Ordinanza sugli interventi NBCN)
-del 20 ottobre 2010 (Stato 1° gennaio 2013)
+del 20 ottobre 2010 (Stato 1° febbraio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20021 sulla
@@ -107,7 +107,8 @@ il direttore dell’Ufficio federale della protezione della popolazione (UFPP);
 
 c.
 
-il direttore dell’Ufficio federale di veterinaria (UFV);
+il direttore dell’Ufficio federale della sicurezza alimentare e di veterinaria
+(USAV)7;
 
 d.
 
@@ -124,7 +125,7 @@ il portavoce del Consiglio federale;
 g.
 
 il capo dello Stato maggiore della Giunta del Consiglio federale in materia di
-sicurezza (SM GSic);
+sicurezza (SM GSic)8;
 
 h.
 
@@ -147,12 +148,24 @@ l.
 il direttore generale delle dogane (DGD);
 
 m. il direttore dell’Ufficio federale dell’agricoltura (UFAG);
+n.
+
+7
+
+8
 
 2
 
-n.
-
 il delegato all’approvvigionamento economico del Paese (AEP);
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
+Questo Stato maggiore è stato nel frattempo soppresso.
+
+O sugli interventi NBCN
+
+520.17
 
 o.
 
@@ -166,10 +179,6 @@ il direttore dell’Ispettorato federale della sicurezza nucleare (IFSN);
 q.
 
 il direttore dell’Istituto federale di ricerca per la foresta, la neve e il paesaggio (FNP);
-
-Ordinanza sugli interventi NBCN
-
-520.17
 
 r.
 
@@ -256,6 +265,12 @@ a.
 installazioni di condotta e d’allarme nonché tecnologie dell’informazione e
 della comunicazione;
 
+3
+
+520.17
+
+Protezione della popolazione e protezione civile
+
 b.
 
 laboratori e servizi specializzati della Confederazione e dei politecnici federali (PF);
@@ -263,12 +278,6 @@ laboratori e servizi specializzati della Confederazione e dei politecnici federa
 c.
 
 elementi d’intervento civili e militari.
-
-3
-
-520.17
-
-Protezione della popolazione e protezione civile
 
 Art. 6
 
@@ -297,11 +306,11 @@ il direttore dell’UFSP;
 
 b.
 
-il direttore dell’UFPP;
+il direttore dell’UFFP;
 
 c.
 
-il direttore dell’UFV;
+il direttore dell’USAV;
 
 d.
 
@@ -351,6 +360,10 @@ d’allarme (CENAL) dell’UFPP.
 
 4
 
+O sugli interventi NBCN
+
+520.17
+
 a.
 
 funge da punto di contatto permanente per gli organi federali e cantonali
@@ -360,10 +373,6 @@ b.
 
 segue e valuta costantemente la situazione in stretta collaborazione con gli
 uffici interessati;
-
-Ordinanza sugli interventi NBCN
-
-520.17
 
 c.
 
@@ -420,6 +429,71 @@ seno allo SMF NBCN.
 
 toni.
 
+Sezione 2a:9
+Presentazione elettronica della situazione per la protezione
+della popolazione
+Art. 9a
+
+Organo responsabile
+
+L’UFPP gestisce il sistema d’informazione «presentazione elettronica della situazione per la protezione della popolazione» (PES per la protezione della popolazione).
+
+9
+
+Introdotta dal n. 3 dell’all. all’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
+
+5
+
+520.17
+Art. 9b
+
+Protezione della popolazione e protezione civile
+
+Dati registrati nella PES per la protezione della popolazione
+
+Nella PES per la protezione della popolazione sono registrati i dati seguenti:
+a.
+
+nome dell’organizzazione partner che partecipa all’analisi coordinata della
+situazione prioritaria per la protezione della popolazione (analisi coordinata
+della situazione BREL);
+
+b.
+
+cognome, nome, e-mail aziendale, numero telefonico aziendale e numero di
+fax aziendale dell’interlocutore dell’organizzazione partner che partecipa
+all’analisi coordinata della situazione BREL;
+
+c.
+
+nome e stato dell’azienda che rappresenta un acuto pericolo NBC o tecnico
+per la popolazione;
+
+d.
+
+stato di un’infrastruttura in caso di evento prioritario per la protezione della
+popolazione.
+
+Art. 9c
+
+Acquisizione dei dati
+
+L’UFPP acquisisce i dati per la PES della protezione della popolazione presso gli
+organi competenti delle organizzazioni che partecipano all’analisi coordinata della
+situazione BREL.
+Art. 9d
+
+Comunicazione dei dati
+
+L’UFPP rende accessibili i dati della PES della protezione della popolazione alle
+organizzazioni che partecipano all’analisi coordinata della situazione BREL mediante procedura di richiamo.
+Art. 9e
+
+Conservazione dei dati
+
+I dati personali contenuti nella PES della protezione della popolazione sono conservati per al massimo dieci anni.
+
 Sezione 3:
 Disposizioni particolari per eventi con aumento della radioattività
 Art. 10
@@ -437,11 +511,11 @@ Compiti
 compito di proporre al Consiglio federale, per il tramite del dipartimento competente, le misure necessarie.
 2 In questi casi l’UFPP ha i compiti seguenti:
 
-5
+6
+
+O sugli interventi NBCN
 
 520.17
-
-Protezione della popolazione e protezione civile
 
 a.
 
@@ -463,7 +537,8 @@ informa le autorità e la popolazione;
 
 e.
 
-informa le organizzazioni internazionali e gli Stati vicini conformemente agli accordi vigenti.
+informa le organizzazioni internazionali e gli Stati vicini conformemente
+agli accordi vigenti.
 
 3 In caso di evento l’UFSP gestisce una hotline nazionale per la popolazione.
 
@@ -491,7 +566,7 @@ Art. 13
 
 Impiego
 
-In caso di evento, su richiesta del Dipartimento federale dell'interno, del Dipartimento federale dell’economia, della formazione e della ricerca7 o del Dipartimento
+In caso di evento, su richiesta del Dipartimento federale dell'interno, del Dipartimento federale dell’economia, della formazione e della ricerca10 o del Dipartimento
 federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni, lo
 SMF NBCN può assumere il coordinamento.
 Art. 14
@@ -500,9 +575,7 @@ Compiti
 
 I seguenti uffici federali gestiscono un centro nazionale di assistenza e d’informazione e una hotline nazionale per la popolazione:
 
-7
-
-6
+10
 
 a.
 
@@ -510,23 +583,24 @@ l’UFSP, in caso di evento con organismi patogeni per gli esseri umani;
 
 b.
 
-l’UFV, in caso di evento con organismi patogeni per gli animali;
+l’USAV, in caso di evento con organismi patogeni per gli animali;
 
 c.
 
 l’UFAG, in caso di evento con organismi nocivi per i vegetali utilizzati
 nell’agricoltura;
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013.
 
-Ordinanza sugli interventi NBCN
+7
 
+520.17
 d.
 Art. 15
 
-520.17
+Protezione della popolazione e protezione civile
 
 l’UFAM, in caso di evento con altri organismi.
 Mezzi
@@ -559,7 +633,8 @@ sunto di aggressivi chimici.
 
 a.
 
-informa le organizzazioni internazionali e gli Stati vicini conformemente agli accordi vigenti;
+informa le organizzazioni internazionali e gli Stati vicini conformemente
+agli accordi vigenti;
 
 b.
 
@@ -592,12 +667,13 @@ Impiego
 
 In caso di evento lo SMF NBCN può, d’intesa con i Cantoni interessati, assumere il
 coordinamento e, eventualmente, la direzione.
-7
+8
 
-520.17
+O sugli interventi NBCN
+
 Art. 20
 
-Protezione della popolazione e protezione civile
+520.17
 
 Compiti
 
@@ -643,11 +719,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2011.
 
-8
+9
 
 520.17
 
-Ordinanza sugli interventi NBCN
+Protezione della popolazione e protezione civile
 
 Allegato 1
 (art. 11 cpv. 2a)
@@ -678,16 +754,17 @@ Altri fattori decisionali importanti sono in particolare:
 
 4.
 
+10
+
 Per ognuna delle principali misure di protezione previste è stabilita una dose
 soglia. Se la dose prevedibile è superiore a tale soglia, occorre disporre, per
 quanto possibile e ragionevole, la corrispondente misura di protezione, tenendo conto dei fattori decisionali di cui al numero 3.
 
-9
-
 520.17
-5.
 
-Protezione della popolazione e protezione civile
+O sugli interventi NBCN
+
+5.
 
 Le dosi soglia sono le seguenti:
 Misura di protezione
@@ -759,32 +836,27 @@ cresta alpina. Le altre misure si basano sulla legislazione in materia di derrat
 Nella fase acuta l’UFPP è responsabile del calcolo, del bilancio e della
 verifica delle dosi assorbite dalla popolazione. Per tutti gli altri casi la responsabilità incombe all’UFSP.
 
-10
-
-Ordinanza sugli interventi NBCN
+11
 
 520.17
+
+Protezione della popolazione e protezione civile
+
 Allegato 2
 (art. 22)
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 17 ottobre 20078 concernente l’organizzazione d’intervento in caso
+L’ordinanza del 17 ottobre 200711 concernente l’organizzazione d’intervento in caso
 di aumento della radioattività è abrogata.
 II
 Le ordinanze qui appresso sono modificate come segue:
-…9
-
-8
-9
-
-[RU 2007 4943, 2008 5747 all. n. 11]
-Le mod. possono essere consultate alla RU 2010 5395.
+…12
 
 11
-
-520.17
+12
 
 12
 
-Protezione della popolazione e protezione civile
+[RU 2007 4943, 2008 5747 all. n. 11]
+Le mod. possono essere consultate alla RU 2010 5395.

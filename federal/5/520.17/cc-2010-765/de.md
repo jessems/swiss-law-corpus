@@ -4,8 +4,8 @@ sr: "520.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/765"
 title: "Verordnung vom 20. Oktober 2010 über die Organisation von Einsätzen bei ABC- und Naturereignissen (ABCN-Einsatzverordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20130101-de-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20150201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20150201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Naturereignissen
 520.17
 
 (ABCN-Einsatzverordnung)
-vom 20. Oktober 2010 (Stand am 1. Januar 2013)
+vom 20. Oktober 2010 (Stand am 1. Februar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 75 Absatz 1 des Bevölkerungs- und Zivilschutzgesetzes
@@ -105,8 +105,8 @@ der Direktor oder die Direktorin des Bundesamtes für Bevölkerungsschutz
 
 c.
 
-der Direktor oder die Direktorin des Bundesamtes für Veterinärwesen
-(BVET);
+der Direktor oder die Direktorin des Bundesamtes für Lebensmittelsicherheit
+und Veterinärwesen (BLV)7;
 
 d.
 
@@ -123,7 +123,7 @@ der Bundesratssprecher oder die Bundesratssprecherin;
 g.
 
 der Chef oder die Chefin des Stabs Sicherheitsausschuss des Bundesrates
-(Stab SiA);
+(Stab SiA)8;
 
 h.
 
@@ -148,13 +148,24 @@ der Oberzolldirektor oder die Oberzolldirektorin (OZD);
 
 m. der Direktor oder die Direktorin des Bundesamtes für Landwirtschaft
 (BLW);
+n.
+
+7
+
+8
 
 2
 
-n.
-
 der Delegierte oder die Delegierte für wirtschaftliche Landesversorgung
 (WL);
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Dieser Stab wurde inzwischen aufgelöst.
+
+ABCN-Einsatzverordnung
+
+520.17
 
 o.
 
@@ -164,10 +175,6 @@ der Präsident oder die Präsidentin des Leitungsorgans Koordinierter Verkehr
 p.
 
 der Direktor oder die Direktorin des Eidgenössischen Nuklearsicherheitsinspektorats (ENSI);
-
-ABCN-Einsatzverordnung
-
-520.17
 
 q.
 
@@ -203,9 +210,10 @@ Wenn sich ein ABCN-Ereignis abzeichnet, so informieren sie unverzüglich
 die ABCN-Stabsstelle und teilen ihr mit, welche Massnahmen getroffen
 wurden.
 
-3 Im Ereignisfall können die Generalsekretäre oder Generalsekretärinnen der betrof-
+3 Im Ereignisfall können die Generalsekretäre oder Generalsekretärinnen der be-
 
-fenen Departemente sowie die Vertreter oder Vertreterinnen der betroffenen Kantone hinzugezogen werden.
+troffenen Departemente sowie die Vertreter oder Vertreterinnen der betroffenen
+Kantone hinzugezogen werden.
 Art. 5
 
 Aufgaben und Mittel des Bundesstabs
@@ -252,17 +260,15 @@ Bundesämter.
 f.
 
 Er koordiniert den Einsatz der zusätzlich erforderlichen Ressourcen.
-
-3 Dem BST ABCN stehen zur Erfüllung dieser Aufgaben insbesondere folgende
-
-Mittel zur Verfügung:
-
 3
 
 520.17
 
 Bevölkerungs- und Zivilschutz
 
+3 Dem BST ABCN stehen zur Erfüllung dieser Aufgaben insbesondere folgende
+
+Mittel zur Verfügung:
 a.
 
 Führungs- und Alarmierungseinrichtungen sowie Informations- und Kommunikationstechnologien;
@@ -306,7 +312,7 @@ der Direktor oder die Direktorin des BABS;
 
 c.
 
-der Direktor oder die Direktorin des BVET;
+der Direktor oder die Direktorin des BLV;
 
 d.
 
@@ -342,7 +348,6 @@ Entwicklung über die Zusammensetzung und das Aufgebot des BST ABCN sowie
 4 Ist der Ausschuss aus zeitlichen Gründen nicht in der Lage, einen Entscheid zu
 
 fällen, so entscheidet zunächst der Direktor oder die Direktorin des BABS.
-
 4
 
 ABCN-Einsatzverordnung
@@ -394,8 +399,7 @@ Sie stellt das Aufgebot des BST ABCN sicher.
 
 b.
 
-Sie koordiniert die zur Verfügung stehenden zivilen und militärischen
-Einsatzelemente bis zur Einsatzbereitschaft des BST ABCN.
+Sie koordiniert die zur Verfügung stehenden zivilen und militärischen Einsatzelemente bis zur Einsatzbereitschaft des BST ABCN.
 
 c.
 
@@ -422,6 +426,58 @@ vertretenen Ämtern, zur Verfügung.
 
 Kantonen.
 
+5
+
+520.17
+
+Bevölkerungs- und Zivilschutz
+
+2a. Abschnitt:9 Elektronische Lagedarstellung Bevölkerungsschutz
+Art. 9a
+
+Verantwortliches Organ
+
+Das BABS betreibt das Informationssystem «elektronische Lagedarstellung Bevölkerungsschutz» (ELD Bevölkerungsschutz).
+Art. 9b
+
+Im ELD Bevölkerungsschutz erfasste Daten
+
+Folgende Daten werden im ELD Bevölkerungsschutz erfasst:
+a.
+
+Name der am Lageverbund der bevölkerungsschutzrelevanten Lage (Lageverbund BREL) teilnehmenden Organisation;
+
+b.
+
+Name, Vorname, Geschäfts-E-Mail, Geschäftstelefonnummer und Geschäftsfaxnummer der Kontaktperson der am Lageverbund BREL teilnehmenden Organisation;
+
+c.
+
+Name und Zustand des Betriebes, von dem eine akute ABC- oder technische
+Gefahr für die Bevölkerung ausgeht;
+
+d.
+
+Zustand einer Infrastruktur bei einem bevölkerungsschutzrelevanten Ereignis.
+
+Art. 9c
+
+Datenbeschaffung
+
+Das BABS beschafft die Daten für das ELD Bevölkerungsschutz bei den zuständigen Stellen der am Lageverbund BREL teilnehmenden Organisationen.
+Art. 9d
+
+Datenbekanntgabe
+
+Das BABS macht die Daten des ELD Bevölkerungsschutz den am Lageverbund
+BREL teilnehmenden Organisationen durch Abrufverfahren bekannt.
+Art. 9e
+
+Datenaufbewahrung
+
+Die Personendaten des ELD Bevölkerungsschutz werden höchstens zehn Jahre
+aufbewahrt.
+
 3. Abschnitt:
 Besondere Bestimmungen für Ereignisse mit erhöhter Radioaktivität
 Art. 10
@@ -430,12 +486,19 @@ Einsatz
 
 Der BST ABCN wird eingesetzt, wenn Bevölkerung, Tiere und Umwelt durch
 erhöhte Radioaktivität gefährdet sind oder sein könnten.
-5
 
-520.17
+9
+
+6
+
+Eingefügt durch Anhang Ziff. 3 der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
+
+ABCN-Einsatzverordnung
+
 Art. 11
 
-Bevölkerungs- und Zivilschutz
+520.17
 
 Aufgaben
 
@@ -498,22 +561,21 @@ Art. 13
 Einsatz
 
 Im Ereignisfall kann der BST ABCN auf Antrag des Eidgenössischen Departements
-des Innern, des Departement für Wirtschaft, Bildung und Forschung7 oder des
+des Innern, des Departement für Wirtschaft, Bildung und Forschung10 oder des
 Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation
 die Koordination übernehmen.
 
-7
-
-6
+10
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 
-ABCN-Einsatzverordnung
-
-Art. 14
+7
 
 520.17
+Art. 14
+
+Bevölkerungs- und Zivilschutz
 
 Aufgaben
 
@@ -525,7 +587,7 @@ das BAG bei einem Ereignis mit humanpathogenen Organismen;
 
 b.
 
-das BVET bei einem Ereignis mit tierpathogenen Organismen;
+das BLV bei einem Ereignis mit tierpathogenen Organismen;
 
 c.
 
@@ -588,15 +650,18 @@ Mittel
 
 Um ihre Aufgaben wahrzunehmen, stehen den Kantonen insbesondere folgende
 Stellen und Mittel zur Verfügung:
+
+8
+
+ABCN-Einsatzverordnung
+
+520.17
+
 a.
 
 das BABS bei einem Ereignis mit chemischen Kampfstoffen (Referenzlabor);
-7
 
-520.17
 b.
-
-Bevölkerungs- und Zivilschutz
 
 die Einsatzelemente des VBS.
 
@@ -652,11 +717,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-8
+9
 
 520.17
 
-ABCN-Einsatzverordnung
+Bevölkerungs- und Zivilschutz
 
 Anhang 1
 (Art. 11 Abs. 2a)
@@ -690,17 +755,18 @@ Weitere wichtige Entscheidungsfaktoren sind insbesondere:
 
 4.
 
+10
+
 Für jede der hauptsächlich in Frage kommenden Schutzmassnahmen gilt
 eine Dosisschwelle. Liegt die erwartete Dosis oberhalb der Dosisschwelle,
 so ist die betreffende Schutzmassnahme, wenn irgend möglich und sinnvoll,
 anzuordnen. Die Entscheidungsfaktoren nach Ziffer 3 sind dabei zu berücksichtigen.
 
-9
-
 520.17
-5.
 
-Bevölkerungs- und Zivilschutz
+ABCN-Einsatzverordnung
+
+5.
 
 Die Dosisschwellen sind:
 Schutzmassnahme
@@ -771,32 +837,27 @@ sich nach der Lebensmittelgesetzgebung.
 In der Akutphase ist das BABS für die Berechnung, Bilanzierung und Überprüfung der Dosen der Bevölkerung verantwortlich. In allen übrigen Fällen
 liegt die Verantwortung beim BAG.
 
-10
-
-ABCN-Einsatzverordnung
+11
 
 520.17
+
+Bevölkerungs- und Zivilschutz
+
 Anhang 2
 (Art. 22)
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 17. Oktober 20078 über die Einsatzorganisation bei erhöhter
+Die Verordnung vom 17. Oktober 200711 über die Einsatzorganisation bei erhöhter
 Radioaktivität wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…9
-
-8
-9
-
-[AS 2007 4943, 2008 5747 Anhang Ziff. 11]
-Die Änderungen können unter AS 2010 5395 konsultiert werden.
+…12
 
 11
-
-520.17
+12
 
 12
 
-Bevölkerungs- und Zivilschutz
+[AS 2007 4943, 2008 5747 Anhang Ziff. 11]
+Die Änderungen können unter AS 2010 5395 konsultiert werden.
