@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20150101-de-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20150201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20150201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 1. Januar 2015)
+vom 25. November 1998 (Stand am 1. Februar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47 und 57g Absatz 1 des Regierungs- und
@@ -2758,12 +2758,6 @@ Eidgenössische Kommission für Bauprodukte
 Kommission für die eidgenössische Diplomprüfung für beeidigte
 Edelmetallprüferinnen und -prüfer
 
-WBF
-
-Aufsichtskommission für den Ausgleichsfonds der Arbeitslosenversicherung
-Rat für Raumordnung
-Schweizerischer Wissenschafts- und Innovationsrat (SWIR)
-
 82
 
 Eingefügt durch die V vom 27. Nov. 2009 (AS 2009 6137). Fassung gemäss Ziff. I 2
@@ -2775,8 +2769,9 @@ die Organisation des Nationalen Kontaktpunktes für die OECD-Leitsätze für mul
 Juni 2013 über die Eidgenössische Fachkommission zur Beurteilung der Behandlung lebenslänglich verwahrter Straftäter (AS 2013 2109), Ziff. I der V vom 23. Okt. 2013 (AS
 2013 3697) und Art. 62 Abs. 2 Ziff. 1 der Forschungs- und Innovationsförderungsverordnung vom 29. Nov. 2013 (AS 2013 4593) und Anhang Ziff. 1 der V vom 12. Nov. 2014
 zum Hochschulförderungs- und -koordinationsgesetz (AS 2014 4137), Ziff. II der V vom
-5. Dez. 2014 (AS 2014 4445) und Art. 24 Abs. 2 der Schweizerschulenverordnung vom
-28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4605).
+5. Dez. 2014 (AS 2014 4445), Art. 24 Abs. 2 der Schweizerschulenverordnung vom 28.
+Nov. 2014 (AS 2014 4605) und Anhang Ziff. 2 der V vom 17. Dez. 2014 über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen, in Kraft seit 1. Febr. 2015 (AS
+2015 215).
 
 45
 
@@ -2788,6 +2783,12 @@ Zuständiges
 Departement
 
 Ausserparlamentarische Kommission
+
+WBF
+
+Aufsichtskommission für den Ausgleichsfonds der Arbeitslosenversicherung
+Rat für Raumordnung
+Schweizerischer Wissenschafts- und Innovationsrat (SWIR)
 
 UVEK
 
@@ -2838,6 +2839,12 @@ Vorschulung
 Eidgenössische Kommission für Ingenieur-Geometerinnen
 und -Geometer
 
+46
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
 1.3 Einstufung G1, Taggeld 200 Franken
 Zuständiges
 Departement
@@ -2848,17 +2855,6 @@ EDA
 
 Beratende Kommission für internationale Zusammenarbeit
 Schweizerische UNESCO-Kommission
-
-46
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
-Zuständiges
-Departement
-
-Ausserparlamentarische Kommission
 
 EDI
 
@@ -2893,20 +2889,20 @@ Fachkommission Filmförderung
 Kommission der Schweizerischen Nationalbibliothek
 Kommission für die Bundesstatistik
 Kommission für die Vermittlung schweizerischer Bildung im Ausland
-Eidgenössische Kommission für die Belange des Artenschutzübereinkommens
-Kommission für Stalleinrichtungen
 
 47
 
 172.010.1
 
-Bundesrat und Bundesverwaltung
-
 Zuständiges
 Departement
 
+Bundesrat und Bundesverwaltung
+
 Ausserparlamentarische Kommission
 
+Eidgenössische Kommission für die Belange des Artenschutzübereinkommens
+Kommission für Stalleinrichtungen
 EFD
 
 Kommission für die Harmonisierung der direkten Steuern des
@@ -3047,8 +3043,7 @@ M2/B
 
 UVEK
 
-Schweizerische
-Unfalluntersuchungsstelle
+Schweizerische Sicherheitsuntersuchungsstelle (SUST)
 
 EJPD
 
