@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "176.21"
 title: "Décret fixant les émoluments de l’administration cantonale"
 lang: "fr"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/46964/fr"
+version: "2015-02-01"
+source: "https://www.lexfind.ch/tolv/46967/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8828"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ b) une indemnité en cas de déplacement correspondant à l'indemnité
 kilométrique à laquelle ont droit les employés de l'Etat;
 c) pour les frais de port et de télécommunication, ainsi que pour les autres
 débours : selon le coût effectif, frais généraux exclus;
-d) pour un rappel ou une sommation : de 10 à 50 points;
+d) pour un rappel ou une sommation : de 10 à 60 points;25)
 e) pour une attestation ou un duplicata : de 10 à 70 points;
 f) pour les décisions prises sur recours : de 150 à 3 000 points;
 1
@@ -4525,6 +4525,9 @@ l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 24)
 Introduit par l'article 7, alinéa 1, de la loi du 21 novembre 2012 concernant les nouvelles
 entreprises innovantes, en vigueur depuis le 1er février 2013 (RSJU 901.6)
+25)
+Nouvelle teneur selon le ch. I du décret du 17 décembre 2014, en vigueur depuis le 1er
+février 2015
 
 39
 
