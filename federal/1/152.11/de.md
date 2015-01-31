@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Verordnung vom 8. September 1999 zum Bundesgesetz über die Archivierung (Archivierungsverordnung, VBGA)"
 short: "VBGA"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20150101-de-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20150201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20150201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Veordnung
+Verordnung
 zum Bundesgesetz über die Archivierung
 
 152.11
 
 (Archivierungsverordnung, VBGA)
-vom 8. September 1999 (Stand am 1. Januar 2015)
+vom 8. September 1999 (Stand am 1. Februar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 24 des Archivierungsgesetzes vom 26. Juni 19981
@@ -377,8 +377,8 @@ werden.
 3 Bei
 
 Gesuchen um Einsichtnahme in Unterlagen, welche noch der Schutzfrist
-unterliegen, ist gegebenenfalls der Nachweis zu erbringen, dass sie bereits der Öffentlichkeit zugänglich waren, sofern die öffentliche Zugänglichkeit nicht gesetzlich
-geregelt ist.
+unterliegen, ist gegebenenfalls der Nachweis zu erbringen, dass sie bereits der
+Öffentlichkeit zugänglich waren, sofern die öffentliche Zugänglichkeit nicht gesetzlich geregelt ist.
 Art. 16
 
 Gesuche um Einsichtnahme während der verlängerten Schutzfrist
@@ -579,13 +579,6 @@ Archivgut darf nicht veräussert werden, ausser wenn das Archivgut in zwei oder
 mehreren identischen Exemplaren vorhanden ist und die Kopien nicht mehr benötigt
 werden.
 
-5. Kapitel: Schlussbestimmungen
-Art. 26
-
-Aufhebung bisherigen Rechts
-
-1 Das Reglement vom 15. Juli 19667 für das Bundesarchiv wird aufgehoben.
-
 6
 
 SR 172.021
@@ -596,6 +589,12 @@ SR 172.021
 
 Meinungs- und Informationsfreiheit
 
+5. Kapitel: Schlussbestimmungen
+Art. 26
+
+Aufhebung bisherigen Rechts
+
+1 Das Reglement vom 15. Juli 19667 für das Bundesarchiv wird aufgehoben.
 2 Artikel 15 der Verordnung vom 14. Juni 19938 zum Bundesgesetz über den Datenschutz wird aufgehoben.
 
 Art. 27
@@ -657,6 +656,10 @@ Bundesanwaltschaft
 
 –
 
+Dienst für die Überwachung des Post- und Fernmeldeverkehrs
+
+–
+
 Schweizerisches Institut für Rechtsvergleichung
 
 Eidgenössisches Finanzdepartement
@@ -674,11 +677,6 @@ Eidgenössische Finanzmarktaufsicht13
 
 Eidgenössische Departement für Wirtschaft, Bildung und Forschung14
 –
-
-Wettbewerbskommission
-
-Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation
-–
 10
 
 11
@@ -686,10 +684,12 @@ Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation
 13
 14
 
-Büro für Flugunfalluntersuchungen
+Wettbewerbskommission
 Fassung gemäss Ziff. I der V des EDI vom 31. Okt. 2003 (AS 2003 4525). Bereinigt
-durch Ziff. IV 2 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts,
-in Kraft seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
+durch Ziff. IV 2 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts
+(AS 2007 4477, 2008 3452) und gemäss Anhang Ziff. 1 der V vom 17. Dez. 2014 über
+die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen, in Kraft seit
+1. Febr. 2015 (AS 2015 215).
 SR 172.010.1
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
@@ -704,25 +704,15 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 ang
 
 Meinungs- und Informationsfreiheit
 
+Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation
 –
 
-Unfalluntersuchungsstelle Bahnen und Schiffe
-
-–
-
-Dienst für die Überwachung des Post- und Fernmeldeverkehrs
-
-–
-
-Eidgenössische Flugunfallkommission
+Schweizerische Sicherheitsuntersuchungsstelle
 
 –
 
 Eidgenössische Kommunikationskommission
 
-c.
-
-Formationen der Armee:
 –
 
 Armeestab
@@ -739,16 +729,19 @@ Truppenkörper
 
 Truppeneinheiten
 
+c.
+
+Formationen der Armee:
+
 d.
 
 Schweizerische diplomatische und konsularische Vertretungen
 
 e.
 
-Eidgenössische Rekurs- und Schiedskommissionen
-
 12
 
+Eidgenössische Rekurs- und Schiedskommissionen
 –
 
 Eidgenössische Schiedskommission für die Verwertung von Urheberrechten
