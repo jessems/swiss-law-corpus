@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/823"
 title: "Loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée et du DDPS (LSIA)"
 short: "LSIA"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-823-20130101-fr-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-823-20150201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les systèmes d’information de l’armée
 510.91
 
 (LSIA)
-du 3 octobre 2008 (Etat le 1er janvier 2013)
+du 3 octobre 2008 (Etat le 1er février 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 40, al. 2, et 60, al. 1, de la Constitution1,
@@ -81,7 +81,7 @@ RS 235.1
 
 510.91
 
-Organisation et administration
+Organisation et administration militaire
 
 b.
 
@@ -179,9 +179,9 @@ Art. 8
 Conservation, effacement, archivage et destruction des données
 
 1 Les données sont conservées tant qu’elles sont nécessaires.
-2 Les données qui ne sont plus nécessaires sont effacées; les données interdépendan-
+2 Les données qui ne sont plus nécessaires sont effacées; les données interdépen-
 
-tes enregistrées dans un système d’information sont effacées en bloc dès que la
+dantes enregistrées dans un système d’information sont effacées en bloc dès que la
 durée de conservation de toutes les données concernées est échue.
 3 Les données visées à l’al. 2 sont proposées aux Archives fédérales avec les docu-
 
@@ -226,7 +226,7 @@ sibles en ligne que sous la forme de chiffres. Elles sont conservées cinq ans a
 
 510.91
 
-Organisation et administration
+Organisation et administration militaire
 
 2 Les profils de la personnalité ne peuvent être conservés au-delà de:
 
@@ -284,7 +284,8 @@ planifier, exécuter et contrôler les promotions et les nominations;
 
 h.
 
-convoquer la troupe, déplacer les services d’instruction et dispenser ou mettre en congé du service d’appui ou du service actif;
+convoquer la troupe, déplacer les services d’instruction et dispenser ou
+mettre en congé du service d’appui ou du service actif;
 
 i.
 
@@ -292,8 +293,12 @@ gérer le service des militaires décédés ou disparus;
 
 j.
 
-empêcher l’utilisation abusive de l’arme personnelle.
+empêcher l’utilisation abusive de l’arme personnelle;
 
+k.5 empêcher les abus en matière de régime des allocations pour perte de gain,
+notamment par la surveillance du respect des durées maximales fixées aux
+art. 25a, 27, al. 2bis, 27a, al. 2, et 33 à 36 de la loi fédérale du 4 octobre 2002
+sur la protection de la population et sur la protection civile6.
 Art. 14
 
 Données
@@ -302,8 +307,18 @@ Données
 
 service militaire, ainsi que les civils pris en charge par la troupe ou qui participent à
 un engagement de l’armée de durée déterminée:
+5
+6
 
 4
+
+Introduite par le ch. II 1 de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015
+(RO 2015 187; FF 2013 1875).
+RS 520.1
+
+Systèmes d’information de l’armée. LF
+
+510.91
 
 a.
 
@@ -325,8 +340,6 @@ e.
 
 les infractions ainsi que les décisions et mesures pénales;
 
-Systèmes d’information de l’armée. LF
-
 f.
 
 les données fournies volontairement par la personne concernée;
@@ -339,8 +352,6 @@ h.
 
 les données sur la remise et la reprise de l’arme personnelle.
 
-510.91
-
 2 Le SIPA contient les données ci-après sur les personnes astreintes au service civil
 
 ou au service de protection civile:
@@ -352,6 +363,7 @@ b.
 
 les décisions sur l’admission au service civil;
 
+bbis.7les données sur les services de protection civile accomplis;
 c.
 
 les données fournies volontairement par la personne concernée.
@@ -399,8 +411,17 @@ Communication des données
 
 aux services suivants:
 a.
+7
 
 les autorités militaires;
+Introduite par le ch. II 1 de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015
+(RO 2015 187; FF 2013 1875).
+
+5
+
+510.91
+
+Organisation et administration militaire
 
 b.
 
@@ -423,16 +444,14 @@ f.
 
 les autorités cantonales et fédérales de la protection civile;
 
-5
+g.8 les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes;
+h.9 la Centrale de compensation, pour empêcher les abus en matière de régime
+des allocations pour perte de gain.
+1bis La Centrale de compensation peut communiquer les données visées à l’al. 1,
+let. h, aux caisses de compensation de l’AVS compétentes.10
+2 L’Etat-major de conduite de l’armée communique les données du SIPA aux ser-
 
-510.91
-
-Organisation et administration
-
-g.5 les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes.
-2 L’Etat-major de conduite de l’armée communique les données du SIPA aux servi-
-
-ces ou personnes suivants:
+vices ou personnes suivants:
 a.
 
 les autorités d’instruction ou de poursuite pénales, dans les cas suivants:
@@ -458,6 +477,13 @@ tâches légales ou contractuelles.
 
 3 Il communique les données ci-après aux services et personnes suivants:
 
+8
+9
+10
+11
+
+6
+
 a.
 
 les associations militaires et les sociétés de tir: l’adresse, le grade et l’incorporation des personnes astreintes au service militaire, pour le recrutement de
@@ -472,9 +498,20 @@ nomination;
 c.
 
 le service fédéral chargé du casier judiciaire: l’identité des personnes devant
-être annoncées aux termes de l’art. 367, al. 2bis, du code pénal6;
+être annoncées aux termes de l’art. 367, al. 2bis, du code pénal11;
+Introduite par le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
+16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+Introduite par le ch. II 1 de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015
+(RO 2015 187; FF 2013 1875).
+Introduit par le ch. II 1 de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015
+(RO 2015 187; FF 2013 1875).
+RS 311.0
+
+Systèmes d’information de l’armée. LF
 
 d.
+
+510.91
 
 le service compétent chargé du marquage des uniformes et du matériel personnel: le nom et le prénom, ainsi que, pour le matériel personnel, le numéro
 d’assuré AVS.
@@ -492,23 +529,8 @@ Conservation des données
 pénales peuvent être conservées si elles ont fondé:
 a.
 
-5
-6
-7
-
-6
-
 une décision de non-recrutement, d’exclusion ou de dégradation au sens de
-la loi du 3 février 1995 sur l’armée (LAAM)7;
-
-Introduite par le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-RS 311.0
-RS 510.10
-
-Systèmes d’information de l’armée. LF
-
-510.91
+la loi du 3 février 1995 sur l’armée (LAAM)12;
 
 b.
 
@@ -529,16 +551,16 @@ l’arme personnelle.
 2 Les données relatives aux tirs obligatoires hors du service sont conservées cinq ans
 
 à compter de leur enregistrement.
-3 Les données relatives à la libération de la nationalité suisse ou au décès sont
+3 Les données relatives à la libération de la nationalité suisse ou au décès sont con-
 
-conservées jusqu’à l’année au cours de laquelle la personne concernée aurait été
-libérée de ses obligations militaires pour raison d’âge.
+servées jusqu’à l’année au cours de laquelle la personne concernée aurait été libérée
+de ses obligations militaires pour raison d’âge.
 4 Les données fournies volontairement sont détruites à la demande de la personne
 
 concernée.
-4bis Les données relatives à la remise et à la reprise de l’arme personnelle sont
+4bis Les données relatives à la remise et à la reprise de l’arme personnelle sont con-
 
-conservées pendant vingt ans à compter de la libération des obligations militaires.8
+servées pendant vingt ans à compter de la libération des obligations militaires.13
 5 Les autres données sont conservées cinq ans à compter de la libération des obliga-
 
 tions militaires.
@@ -552,7 +574,20 @@ Art. 18
 Organe responsable
 
 L’Etat-major de conduite de l’armée exploite le Système d’information sur le recrutement (SIR).
+
+12
+13
+
+RS 510.10
+Introduit par le ch. II de la LF du 23 déc. 2011, en vigueur depuis le 1er janv. 2013
+(RO 2012 4551 6775; FF 2011 4217).
+
+7
+
+510.91
 Art. 19
+
+Organisation et administration militaire
 
 But
 
@@ -576,17 +611,6 @@ les données fournies volontairement par la personne concernée.
 2 Il contient les données recueillies lors des examens, tests et questionnaires du
 
 recrutement et fondant les décisions visées à l’al. 1, let. a. Ces données concernent:
-8
-
-Introduit par le ch. II de la LF du 23 déc. 2011, en vigueur depuis le 1er janv. 2013
-(RO 2012 4551 6775; FF 2011 4217).
-
-7
-
-510.91
-
-Organisation et administration
-
 a.
 
 l’état de santé: anamnèse, électrocardiogramme, fonction pulmonaire, ouïe et
@@ -637,6 +661,9 @@ Collecte des données
 
 L’Etat-major de conduite de l’armée collecte les données destinées à être versées au
 SIR auprès des services et personnes suivants:
+
+8
+
 a.
 
 la personne concernée ou ses représentants légaux;
@@ -649,6 +676,8 @@ c.
 
 les commandements d’arrondissement des cantons;
 
+Systèmes d’information de l’armée. LF
+
 d.
 
 les services ou personnes chargés du recrutement;
@@ -658,6 +687,8 @@ e.
 les personnes de référence désignées par la personne concernée.
 
 Art. 22
+
+510.91
 
 Communication des données
 
@@ -669,14 +700,8 @@ services et aux médecins chargés du recrutement.
 de protection civile aux services suivants:
 a.
 
-8
-
 les services fédéraux et cantonaux chargés de la perception de la taxe
 d’exemption de l’obligation de servir;
-
-Systèmes d’information de l’armée. LF
-
-510.91
 
 b.
 
@@ -728,7 +753,13 @@ Art. 24
 Organe responsable
 
 Le service responsable du service sanitaire de l’armée exploite le Système d’information médicale de l’armée (SIMED).
+
+9
+
+510.91
 Art. 25
+
+Organisation et administration militaire
 
 But
 
@@ -750,12 +781,8 @@ mener des études scientifiques dans le domaine du service sanitaire;
 d.
 
 traiter les données fondant l’appréciation de l’aptitude au travail des personnes astreintes au service civil.
-9
 
-510.91
 Art. 26
-
-Organisation et administration
 
 Données
 
@@ -802,6 +829,9 @@ personne qui doit être examinée ou traitée.
 
 service militaire ou au service de protection civile, ainsi que des civils pris en charge
 par la troupe ou qui participent à un engagement de l’armée de durée déterminée:
+
+10
+
 a.
 
 les décisions concernant l’aptitude au service militaire ou au service de protection civile, le profil de prestations et l’affectation;
@@ -820,15 +850,16 @@ d.
 la correspondance échangée avec la personne qui doit être examinée, ainsi
 qu’avec les services et médecins concernés.
 
+Systèmes d’information de l’armée. LF
+
 Art. 27
+
+510.91
 
 Collecte des données
 
 Le service responsable du service sanitaire de l’armée collecte les données destinées
 à être versées au SIMED auprès des services et personnes suivants:
-
-10
-
 a.
 
 la personne concernée ou ses représentants légaux;
@@ -849,11 +880,7 @@ e.
 
 les personnes de référence désignées par la personne concernée.
 
-Systèmes d’information de l’armée. LF
-
 Art. 28
-
-510.91
 
 Communication des données
 
@@ -881,6 +908,9 @@ leur personnel auxiliaire.
 
 2 Il communique les données sanitaires aux services et personnes suivants:
 
+14
+15
+
 a.
 
 les médecins traitants ou experts civils, pour autant que la personne concernée y ait consenti par écrit;
@@ -895,7 +925,7 @@ c.
 les autorités fédérales et cantonales chargées de la perception de la taxe
 d’exemption, lorsque ces données sont nécessaires à l’exonération de la taxe
 prévue à l’art. 4, al. 1, let. b, de la loi fédérale du 12 juin 1959 sur la taxe
-d’exemption de l’obligation de servir9;
+d’exemption de l’obligation de servir14;
 
 d.
 
@@ -906,15 +936,20 @@ e.
 
 les médecins mandatés par l’organe d’exécution du service civil, lorsque ces
 données sont nécessaires aux examens et mesures prévus à l’art. 33 de la loi
-fédérale du 6 octobre 1995 sur le service civil10.
+fédérale du 6 octobre 1995 sur le service civil15.
+
+RS 661
+RS 824.0
+
+11
+
+510.91
+
+Organisation et administration militaire
 
 3 Il communique aux autorités ou services ci-après les décisions concernant l’apti-
 
 tude au service militaire ou au service de protection civile:
-
-9
-10
-
 a.
 
 les services fédéraux et cantonaux chargés de la perception de la taxe
@@ -927,18 +962,8 @@ de l’instruction;
 
 c.
 
-les autorités de la protection civile du canton de domicile chargées des
-contrôles et de l’instruction, pour les personnes déclarées aptes au service de
+les autorités de la protection civile du canton de domicile chargées des contrôles et de l’instruction, pour les personnes déclarées aptes au service de
 protection civile.
-
-RS 661
-RS 824.0
-
-11
-
-510.91
-
-Organisation et administration
 
 4 Il communique à l’organe d’exécution du service civil:
 
@@ -982,6 +1007,9 @@ But
 Les SIPAT contribuent à l’exploitation des données collectées lors de traitements
 administrés par le service sanitaire de l’armée dans les écoles de l’armée et les
 hôpitaux militaires concernant:
+
+12
+
 a.
 
 les patients;
@@ -994,14 +1022,15 @@ c.
 
 la durée et la fréquence du traitement.
 
+Systèmes d’information de l’armée. LF
+
 Art. 32
+
+510.91
 
 Données
 
 Les SIPAT contiennent les données suivantes:
-
-12
-
 a.
 
 le type de visite;
@@ -1022,14 +1051,12 @@ e.
 
 les dispenses accordées;
 
-Systèmes d’information de l’armée. LF
-
 f.
-Art. 33
-
-510.91
 
 les examens pratiqués.
+
+Art. 33
+
 Collecte des données
 
 Les services responsables des SIPAT collectent les données auprès des personnes
@@ -1079,13 +1106,15 @@ gérer les cas de prise en charge psychologique des militaires durant leur servi
 b.
 
 apprécier l’aptitude des militaires à faire du service;
+13
 
+510.91
 c.
-
-mener des recherches dans le domaine psycho-pédagogique militaire.
-
 Art. 38
 
+Organisation et administration militaire
+
+mener des recherches dans le domaine psycho-pédagogique militaire.
 Données
 
 1 La banque de données SPP contient les données suivantes:
@@ -1102,11 +1131,6 @@ c.
 
 les données sanitaires de nature psychologique ou psychiatrique nécessaires
 à l’accomplissement des tâches visées à l’art. 37;
-13
-
-510.91
-
-Organisation et administration
 
 d.
 
@@ -1181,16 +1205,19 @@ les services responsables du Service médico-militaire de l’armée.
 
 autorités militaires et aux commandements militaires chargés des contrôles et de
 l’instruction.
+
+14
+
+Systèmes d’information de l’armée. LF
+
 Art. 41
+
+510.91
 
 Conservation des données
 
 Les données de la banque SPP sont conservées cinq ans à compter de la fin de la
 prise en charge.
-
-14
-
-Systèmes d’information de l’armée. LF
 
 Section 6
 
@@ -1199,8 +1226,6 @@ Système d’information de médecine aéronautique
 Art. 42
 
 Organe responsable
-
-510.91
 
 L’Institut de médecine aéronautique (IMA) exploite le Système d’information de
 médecine aéronautique (SIMA).
@@ -1268,16 +1293,19 @@ les données relevant du service sanitaire de l’armée nécessaires à l’acc
 1. les réponses aux questionnaires médicaux remis lors de la journée
 d’information,
 2. les données médicales ou psychologiques sur l’état de santé,
-3. les résultats des examens médico-techniques et des tests médicopsychologiques,
-4. les autres données relatives à l’état de santé physique ou psychique de la
-personne qui doit être examinée ou traitée;
-
 15
 
 510.91
+
+Organisation et administration militaire
+
+3.
+4.
 c.
 
-Organisation et administration
+les résultats des examens médico-techniques et des tests médicopsychologiques,
+les autres données relatives à l’état de santé physique ou psychique de la
+personne qui doit être examinée ou traitée;
 
 les données fournies volontairement par la personne concernée.
 
@@ -1343,20 +1371,20 @@ Art. 48
 Organe responsable
 
 Les Forces terrestres exploitent le Système d’information sur l’évaluation du détachement de reconnaissance de l’armée (EDRA).
-Art. 49
-
-But
-
-L’EDRA sert à l’évaluation psychologique et psychiatrique ainsi que médicale des
-candidats au détachement de reconnaissance de l’armée.
 
 16
 
 Systèmes d’information de l’armée. LF
 
-Art. 50
+Art. 49
 
 510.91
+
+But
+
+L’EDRA sert à l’évaluation psychologique et psychiatrique ainsi que médicale des
+candidats au détachement de reconnaissance de l’armée.
+Art. 50
 
 Données
 
@@ -1419,18 +1447,17 @@ Art. 56
 Données
 
 Le SISOC contient des données relatives au soutien financier apporté.
+17
+
+510.91
 Art. 57
+
+Organisation et administration militaire
 
 Collecte des données
 
 Le Service social de l’armée collecte les données destinées à être versées au SISOC
 auprès des services et personnes suivants:
-17
-
-510.91
-
-Organisation et administration
-
 a.
 
 la personne concernée ou ses représentants légaux;
@@ -1509,6 +1536,10 @@ d.
 
 les données sur le statut militaire et sur l’admission au service civil;
 
+Systèmes d’information de l’armée. LF
+
+510.91
+
 e.
 
 les données sur la carrière professionnelle;
@@ -1516,10 +1547,6 @@ les données sur la carrière professionnelle;
 f.
 
 les données sur la formation professionnelle, le perfectionnement et les évaluations;
-
-Systèmes d’information de l’armée. LF
-
-510.91
 
 g.
 
@@ -1573,9 +1600,9 @@ Art. 64
 
 Communication des données
 
-1 Le Groupement Défense donne accès en ligne aux données du SIP DEF aux servi-
+1 Le Groupement Défense donne accès en ligne aux données du SIP DEF aux ser-
 
-ces et personnes suivants:
+vices et personnes suivants:
 a.
 
 les services responsables du personnel du Groupement Défense;
@@ -1609,7 +1636,7 @@ au plus.
 
 510.91
 
-Organisation et administration
+Organisation et administration militaire
 
 Section 10
 
@@ -1676,7 +1703,7 @@ les données relatives à l’exécution et au résultat du contrôle de sécuri
 
 j.
 
-les données visées aux art. 27 et 28 de la loi du 24 mars 2000 sur le personnel de la Confédération11;
+les données visées aux art. 27 et 28 de la loi du 24 mars 2000 sur le personnel de la Confédération16;
 
 k.
 
@@ -1688,7 +1715,7 @@ les données destinées au service des militaires décédés ou disparus;
 
 m. la confession.
 
-11
+16
 
 20
 
@@ -1775,7 +1802,7 @@ service de promotion de la paix.
 
 510.91
 
-Organisation et administration
+Organisation et administration militaire
 
 Chapitre 3 Systèmes d’information et de conduite
 Section 1
@@ -1793,8 +1820,7 @@ Art. 73
 But
 
 Le SIC SSC sert au mandataire du Conseil fédéral pour le SSC, ainsi qu’aux services
-civils et militaires chargés de planifier, de préparer et de prendre les mesures sanitaires nécessaires (partenaires du SSC) à accomplir les tâches ci-après afin de maîtriser
-les événements sanitaires:
+civils et militaires chargés de planifier, de préparer et de prendre les mesures sanitaires nécessaires (partenaires du SSC) à accomplir les tâches ci-après afin de maîtriser les événements sanitaires:
 a.
 
 assurer la meilleure prise en charge possible des patients dans toutes les
@@ -1869,7 +1895,7 @@ Systèmes d’information de l’armée. LF
 d.
 
 les données visées à l’art. 51 de la loi du 23 juin 2006 sur les professions
-médicales12 qui sont indispensables pour assurer l’exploitation médicale et
+médicales17 qui sont indispensables pour assurer l’exploitation médicale et
 technique des installations sanitaires et vétérinaires, des services de sauvetage et des centres de transfusion sanguine de la santé publique;
 
 e.
@@ -1945,7 +1971,7 @@ Communication des données
 Les données du SIC SSC sont accessibles en ligne aux services et personnes ci-après
 appartenant au SSC:
 
-12
+17
 
 a.
 
@@ -1976,7 +2002,7 @@ RS 811.11
 
 510.91
 
-Organisation et administration
+Organisation et administration militaire
 
 g.
 
@@ -2159,7 +2185,7 @@ et personnes responsables des tâches suivantes:
 
 510.91
 
-Organisation et administration
+Organisation et administration militaire
 
 a.
 
@@ -2336,7 +2362,7 @@ la personne concernée, pour les données qui la concernent;
 510.91
 b.
 
-Organisation et administration
+Organisation et administration militaire
 
 les services et personnes chargés de gérer l’engagement et la carrière.
 
@@ -2506,7 +2532,7 @@ Les services et personnes responsables collectent les données destinées à êt
 
 510.91
 
-Organisation et administration
+Organisation et administration militaire
 
 Art. 112
 
@@ -2685,7 +2711,7 @@ l’instruction et la qualification.
 
 510.91
 
-Organisation et administration
+Organisation et administration militaire
 
 a.
 
@@ -2856,7 +2882,7 @@ la formation et le perfectionnement.
 
 510.91
 
-Organisation et administration
+Organisation et administration militaire
 
 Art. 135
 
@@ -2937,7 +2963,7 @@ Systèmes d’information de l’armée. LF
 f.
 
 gérer les certificats de formation des conducteurs conformément à l’Accord
-européen du 30 septembre 1957 relatif au transport international de marchandises dangereuses par route13;
+européen du 30 septembre 1957 relatif au transport international de marchandises dangereuses par route18;
 
 g.
 
@@ -3004,7 +3030,7 @@ Conservation des données
 Les données du SIAC sont conservées jusqu’à la libération des obligations militaires
 de la personne concernée.
 
-13
+18
 
 RS 0.741.621
 
@@ -3012,12 +3038,12 @@ RS 0.741.621
 
 510.91
 
-Organisation et administration
+Organisation et administration militaire
 
 Chapitre 5 Systèmes d’information sur la sécurité
 Section 1
 Système d’information sur le contrôle de sécurité relatif aux personnes
-Art. 14414
+Art. 14419
 
 Organe responsable
 
@@ -3053,10 +3079,10 @@ Collecte des données
 1 Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes
 
 collectent les données destinées à être versées au SICSP auprès des services et
-personnes suivants:15
+personnes suivants:20
 
-14
-15
+19
+20
 
 36
 
@@ -3100,7 +3126,7 @@ Systèmes d’information de l’armée. LF
 
 2 Elles ont accès en ligne aux registres et banques de données ci-après, dans les
 
-limites prévues par les dispositions correspondantes:16
+limites prévues par les dispositions correspondantes:21
 a.
 
 l’index national de police;
@@ -3113,21 +3139,21 @@ c.
 
 le système de traitement des données relatives à la protection de l’Etat, sous
 réserve de l’art. 20, al. 2, de la loi fédérale du 21 mars 1997 instituant des
-mesures visant au maintien de la sûreté intérieure17.
+mesures visant au maintien de la sûreté intérieure22.
 
 3 Elles peuvent demander aux organes de sûreté fédéraux ou aux autorités cantonales
 
 concernées de leur communiquer des données auxquelles elles n’ont pas accès.
 Ceux-ci peuvent les autoriser à accéder en ligne à leurs registres et banques de
-données.18
+données.23
 Art. 148
 
 Communication des données
 
-1 Le CSP DDPS donne accès en ligne aux données du SICSP aux autorités et servi-
+1 Le CSP DDPS donne accès en ligne aux données du SICSP aux autorités et ser-
 
-ces suivants:19
-a.20 les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes;
+vices suivants:24
+a.25 les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes;
 b.
 
 le service responsable de la sécurité industrielle du DDPS;
@@ -3146,14 +3172,14 @@ les services fédéraux responsables des tâches relatives à la sécurité.
 
 2 Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes
 
-communiquent le résultat des contrôles de sécurité aux services et personnes suivants:21
+communiquent le résultat des contrôles de sécurité aux services et personnes suivants:26
 
-16
-17
-18
-19
-20
 21
+22
+23
+24
+25
+26
 
 a.
 
@@ -3187,12 +3213,12 @@ Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigue
 
 510.91
 
-Organisation et administration
+Organisation et administration militaire
 
 3 Aux fins d’une utilisation ultérieure dans des systèmes de sécurité, le CSP DDPS
 peut communiquer par voie électronique les données ci-après aux services fédéraux
 devant recourir aux données du contrôle de sécurité pour leurs activités, pour autant
-que la communication de ces données ne soit pas contraire aux intérêts de la personne concernée:22
+que la communication de ces données ne soit pas contraire aux intérêts de la personne concernée:27
 
 a.
 
@@ -3212,7 +3238,7 @@ Conservation des données
 
 1 Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes
 
-détruisent immédiatement:23
+détruisent immédiatement:28
 a.
 
 les données qui reposent sur des suppositions ou de simples soupçons;
@@ -3231,11 +3257,11 @@ les données erronées.
 
 2 Elles conservent les données dix ans au plus ou aussi longtemps que la personne
 
-concernée occupe le poste, exerce la fonction ou exécute le mandat.24
+concernée occupe le poste, exerce la fonction ou exécute le mandat.29
 
 Section 2
 Système d’information sur le contrôle de sécurité industrielle
-Art. 15025
+Art. 15030
 
 Organe responsable
 
@@ -3249,10 +3275,10 @@ But
 Le SICSI contribue à l’exécution de la procédure visant la sauvegarde du secret ainsi
 que des contrôles de sécurité relatifs aux personnes qui en découlent.
 
-22
-23
-24
-25
+27
+28
+29
+30
 
 38
 
@@ -3306,7 +3332,7 @@ Section 3
 
 Système d’information sur les demandes de visite
 
-Art. 15626
+Art. 15631
 
 Organe responsable
 
@@ -3324,7 +3350,7 @@ Données
 
 Le SIDV contient les données suivantes:
 
-26
+31
 
 a.
 
@@ -3342,7 +3368,7 @@ informations et des objets au Secrétariat général du DDPS, en vigueur depuis 
 
 510.91
 
-Organisation et administration
+Organisation et administration militaire
 
 Art. 159
 
@@ -3381,8 +3407,7 @@ Art. 162
 
 Organe responsable
 
-L’Etat-major de conduite de l’armée exploite le Système d’information sur le
-contrôle d’accès (SICA).
+L’Etat-major de conduite de l’armée exploite le Système d’information sur le contrôle d’accès (SICA).
 Art. 163
 
 But
@@ -3480,7 +3505,7 @@ Le SI SIN poursuit les buts suivants:
 a.
 
 régler les actions en dommages et intérêts conformément aux art. 134 à 139
-LAAM27;
+LAAM32;
 
 b.
 
@@ -3497,7 +3522,7 @@ Données
 
 Le SI SIN contient les données suivantes:
 
-27
+32
 
 a.
 
@@ -3513,7 +3538,7 @@ RS 510.10
 
 510.91
 
-Organisation et administration
+Organisation et administration militaire
 
 c.
 
@@ -3691,7 +3716,7 @@ aérien (moyens de surveillance).
 
 510.91
 
-Organisation et administration
+Organisation et administration militaire
 
 Art. 181
 
@@ -3851,16 +3876,16 @@ La modification du droit en vigueur est réglée en annexe.
 510.91
 Art. 188
 
-Organisation et administration
+Organisation et administration militaire
 
 Entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 201028
+Date de l’entrée en vigueur: 1er janvier 201033
 
-28
+33
 
 46
 
@@ -3873,9 +3898,9 @@ Annexe
 (art. 187)
 
 Modification du droit en vigueur
-...29
+...34
 
-29
+34
 
 Les mod. peuvent être consultées au RO 2009 6617.
 
@@ -3885,4 +3910,4 @@ Les mod. peuvent être consultées au RO 2009 6617.
 
 48
 
-Organisation et administration
+Organisation et administration militaire
