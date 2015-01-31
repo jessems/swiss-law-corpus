@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/181095/de"
+version: "2015-02-01"
+source: "https://www.lexfind.ch/tolv/181098/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. September 2014)
+vom 20. Dezember 2011 (Stand 1. Februar 2015)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -96,33 +96,53 @@ SR 832.10.
 Bestimmung
 Erlass
 Anhang 1
+Anhang 1
 
-Änderungstyp nGS-Fundstelle
+Änderungstyp
 Grunderlass
-47–55
-Inhalt geändert 2015-013
+Inhalt geändert
+Inhalt geändert
 
-Erlassdatum Vollzugsbeginn
+nGS-Fundstelle
+47–55
+2015-013
+2015-036
+
+Erlassdatum
 20.12.2011
-01.01.2012
 09.09.2014
+09.12.2014
+
+Vollzugsbeginn
+01.01.2012
 01.09.2014
+01.02.2015
+
+Änderungstyp
+Grunderlass
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+47–55
+2015-013
+2015-036
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 20.12.2011
-01.01.2012
 09.09.2014
+09.12.2014
+
+Vollzugsbeginn
+01.01.2012
 01.09.2014
+01.02.2015
 
 Bestimmung
 Erlass
 Anhang 1
-
-Änderungstyp nGS-Fundstelle
-Grunderlass
-47–55
-Inhalt geändert 2015-013
+Anhang 1
 
 3
 
@@ -188,10 +208,12 @@ Verein Altersheime Sömmerli
 Wienerberg Wohn- und Pflegehaus
 1.26
 Alterszentrum Kappelhof
-
+1.274
+Casa Solaris
 1
 2
 3
+4
 
 Standort
 
@@ -245,6 +267,7 @@ St.Gallen
 St.Gallen
 St.Gallen
 Wittenbach
+Gossau
 
 58
 80
@@ -252,10 +275,12 @@ Wittenbach
 125
 63
 100
+32
 
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
 Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
+Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
 
 381.181
 Nr.
