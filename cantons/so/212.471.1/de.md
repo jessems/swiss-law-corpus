@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.471.1"
 title: "Verordnung über die Anlage des eidgenössischen Grundbuches"
 lang: "de"
-version: "1996-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/212.471.1/versions/3380/show_as_json"
+version: "2015-02-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/212.471.1/versions/4349/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16162"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung über die Anlage des eidgenössischen Grundbuches\*
 
-Vom 03.12.1940 (Stand 01.01.1996)
+Vom 03.12.1940 (Stand 01.02.2015)
 
 Der Regierungsrat des Kantons Solothurn
 
-gestützt auf Artikel 5 Absatz 1, 949 Absatz 2 und 953 des Schweizerischen Zivilgesetzbuches, Artikel 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches und §§ 305 ff. und 398 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1911[^1]
+gestützt auf Artikel 5 Absatz 1, 949 Absatz 2 und 953 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^1], Artikel 52 des Schlusstitels des ZGB und §§ 296 ff. und 368 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) vom 4. April 1954[^2]\*
 
 beschliesst:
 
@@ -25,25 +25,25 @@ beschliesst:
 
 ###### § 1 A. Rechtliche Grundlagen
 
-<sup>1</sup> Die Anlage des Grundbuches für diejenigen Gemeinden, die nach Massgabe der Triangulation IV. Ordnung und aufgrund des eidgenössischen und kantonalen Rechtes neu vermessen sind, erfolgt nach den Vorschriften der Artikel 942-952 des Schweizerischen Zivilgesetzbuches (ZGB), der Artikel 43 ff. des Schlusstitels zum Schweizerischen Zivilgesetzbuch (SchlT ZGB), der Verordnung des Bundesrates betreffend das Grundbuch (GBV) und der nachfolgenden Bestimmungen.
+<sup>1</sup> Die Anlage des Grundbuches für diejenigen Gemeinden, die aufgrund der amtlichen Vermessung nach Artikel 950 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^3] neu vermessen sind, erfolgt nach den Vorschriften der Artikel 942-952 ZGB, der Artikel 38 ff. des Schlusstitels zum ZGB (SchlT ZGB), der Grundbuchverordnung (GBV) vom 23. September 2011[^4], der Verordnung über die Führung des Grundbuches vom 26. September 1995[^5] und der nachfolgenden Bestimmungen.\*
 
 ###### § 2 B. Sachliche Grundlagen
 
-<sup>1</sup> Die Anlage des eidgenössischen Grundbuches stützt sich auf das kantonale Grundbuch (§ 40), die Pläne, das Flächenverzeichnis und das Eigentümerverzeichnis des Vermessungswerkes.[^2]
+<sup>1</sup> Die Anlage des eidgenössischen Grundbuches stützt sich auf das kantonale Grundbuch, die Pläne und das Flächenverzeichnis des Vermessungswerkes.\*
 
 ###### § 3 C. Beginn
 
-<sup>1</sup> Der Grundbuchverwalter beginnt mit der Anlage des eidgenössischen Grundbuches für eine Gemeinde, sobald ihr gesamtes Gebiet oder ein einzelnes Los (§ 2 Abs. 3 V über die Durchführung der Grundbuchvermessung im Kanton Solothurn vom 19. Dezember 1938) neu vermessen und das Vermessungswerk vom Regierungsrat in Kraft gesetzt ist.
+<sup>1</sup> Der Grundbuchverwalter beginnt mit der Anlage des eidgenössischen Grundbuches für eine Gemeinde, sobald ihr gesamtes Gebiet oder ein einzelnes Los neu vermessen und das Vermessungswerk vom Regierungsrat in Kraft gesetzt ist.\*
 
 ###### § 4 D. Durchführung I. Bereinigung der dinglichen Rechte 1. Aufrufverfahren a) Aufforderung zur Anmeldung
 
 <sup>1</sup> Zur Feststellung der rechtlichen Verhältnisse an den einzelnen Grundstücken erlässt der Grundbuchverwalter eine öffentliche Auskündung, in der die Ansprecher von dinglichen Rechten an Grundstücken aufgefordert werden, diese Rechte innerhalb der Frist von 6 Monaten beim Grundbuchamt anzumelden.
 
-<sup>2</sup> Im Aufruf ist bekanntzugeben:[^3]
+<sup>2</sup> Im Aufruf ist bekanntzugeben:\*
 
 - a) dass mit der Anlage des eidgenössischen Grundbuches für die betreffende Gemeinde begonnen wird und dass die Grundstücke mit den Grenzen und Flächen, wie sie sich aus dem neuen Vermessungswerk ergeben, in dasselbe aufgenommen werden;
 - b) dass die Einträge des kantonalen Grundbuches, soweit erforderlich, bereinigt, im übrigen jedoch von Amtes wegen in das eidgenössische Grundbuch übernommen werden;
-- c) dass im kantonalen Grundbuch nicht eingetragene dingliche Rechte, die wegen Unterlassung der Anmeldung nicht ins eidgenössische Grundbuch aufgenommen werden, vom Inkrafttreten desselben an gutgläubigen Dritten gegenüber nicht mehr geltend gemacht werden können (Art. 17 ff. und 44 Abs. 1 SchlT ZGB, § 396 Abs. 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1911 (aEG ZGB)).
+- c)\* dass im kantonalen Grundbuch nicht eingetragene dingliche Rechte, die wegen Unterlassung der Anmeldung nicht ins eidgenössische Grundbuch aufgenommen werden, vom Inkrafttreten desselben an gutgläubigen Dritten gegenüber nicht mehr geltend gemacht werden können (Art. 17 ff. und 44 Abs. 1 SchlT ZGB, § 396 Abs. 2 des Erlasses In Kraft bleibende Bestimmungen des Gesetzes vom 10. Dezember 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^6]).
 
 ###### § 5 b) Umfang der Anmeldepflicht
 
@@ -53,7 +53,7 @@ beschliesst:
 
 ###### § 6 2. Vorprüfung a) Umfang
 
-<sup>1</sup> Der Grundbuchverwalter hat über die im kantonalen Grundbuch eingetragenen und über die nach § 4 angemeldeten dinglichen Rechte eine sachliche Vorprüfung nach folgenden Gesichtspunkten vorzunehmen:[^4]
+<sup>1</sup> Der Grundbuchverwalter hat über die im kantonalen Grundbuch eingetragenen und über die nach § 4 angemeldeten dinglichen Rechte eine sachliche Vorprüfung nach folgenden Gesichtspunkten vorzunehmen:\*
 
 - a) Feststellung derjenigen Einträge im kantonalen Grundbuch, die überflüssig oder offensichtlich bedeutungslos geworden oder die nach den Bestimmungen des ZGB unzulässig sind;
 - b) Feststellung von Einträgen gesetzlicher oder nachbarrechtlicher Eigentumsbeschränkungen, die der Eintragung nicht bedürfen;
@@ -65,7 +65,7 @@ beschliesst:
 
 <sup>1</sup> Die Grundeigentümer sind, soweit erforderlich, über die in § 6 genannten Gegenstände persönlich einzuvernehmen; nötigenfalls hat der Grundbuchverwalter auch den Berechtigten oder den Belasteten einzuvernehmen.
 
-<sup>2</sup> Die Einvernahme erstreckt sich insbesondere über:[^5]
+<sup>2</sup> Die Einvernahme erstreckt sich insbesondere über:[^7]
 
 - a) die Stellungnahme zu angemeldeten, bisher nicht eingetragenen Ansprüchen und zu den bisher eingetragenen Rechten;
 - b) die Abweichung zwischen den bisherigen Einträgen und dem neuen Vermessungswerk;
@@ -91,9 +91,9 @@ beschliesst:
 
 <sup>1</sup> Unter kantonalem Recht entstandene dingliche Rechte, die nach ZGB nicht mehr begründet werden können, sollen Im Einverständnis mit den Parteien in eine nach Grundbuchrecht eintragungsfähige Form übergeführt werden.
 
-<sup>2</sup> Bei Stockwerkeigentum[^6] ist darnach zu trachten, dass die bisherigen Eigentümer als Miteigentümer im Wertverhältnis ihrer bisherigen Rechtsausübung eingetragen werden, unter Einräumung übertragbarer, mit den einzelnen Miteigentumsanteilen verbundener persönlicher Dienstbarkeiten.
+<sup>2</sup> Bei Stockwerkeigentum ist darnach zu trachten, dass die bisherigen Eigentümer als Miteigentümer im Wertverhältnis ihrer bisherigen Rechtsausübung eingetragen werden, unter Einräumung übertragbarer, mit den einzelnen Miteigentumsanteilen verbundener persönlicher Dienstbarkeiten.\*
 
-<sup>3</sup> Kann zwischen den Beteiligten eine Vereinbarung auf Neuregelung der Rechtsverhältnisse im Sinne der Überführung in eine eintragungsfähige Form nicht erreicht werden, so hat der Grundbuchverwalter nach Artikel 45 Absatz 1 SchlT ZGB und Artikel 114 GBV zu verfahren.
+<sup>3</sup> Kann zwischen den Beteiligten eine Vereinbarung auf Neuregelung der Rechtsverhältnisse im Sinne der Überführung in eine eintragungsfähige Form nicht erreicht werden, so hat der Grundbuchverwalter nach Artikel 45 Absatz 1 SchlT ZGB zu verfahren.\*
 
 ###### § 12 d) Bedeutungslos gewordene Einträge aa) Allgemein
 
@@ -101,7 +101,7 @@ beschliesst:
 
 ###### § 13 bb) Grundpfandrechte
 
-<sup>1</sup> Finden sich im kantonalen Grundbuch Einträge bedeutungslos gewordener Grundpfandrechte, beispielsweise von solchen, bei denen die durch sie gesicherten Forderungen längst nicht mehr verzinst wurden, und kann die zur Löschung erforderliche Einwilligung der aus dem Eintrage berechtigten Personen (Art. 964 ZGB) oder ihrer Rechtsnachfolger nicht mehr beigebracht werden, so hat der Grundbuchverwalter nach Artikel 976 Absatz 3 ZGB von Amtes wegen eine gerichtliche Feststellung[^7] des Untergangs des Pfandrechtes zu veranlassen und nach Verfügung des Richters die Löschung vorzunehmen.
+<sup>1</sup> Finden sich im kantonalen Grundbuch Einträge bedeutungslos gewordener Grundpfandrechte, beispielsweise von solchen, bei denen die durch sie gesicherten Forderungen längst nicht mehr verzinst wurden, und kann die zur Löschung erforderliche Einwilligung der aus dem Eintrage berechtigten Personen (Art. 964 ZGB) oder ihrer Rechtsnachfolger nicht mehr beigebracht werden, so hat der Grundbuchverwalter von Amtes wegen eine gerichtliche Feststellung des Untergangs des Pfandrechtes zu veranlassen und nach Verfügung des Richters die Löschung vorzunehmen.\*
 
 <sup>2</sup> Besitzt die Pfandurkunde Wertpapiereigenschaft, so gelten die besonderen Bestimmungen über die Kraftloserklärung (Art. 870 ff. ZGB, Art. 24 SchlT ZGB).
 
@@ -133,7 +133,7 @@ beschliesst:
 
 <sup>1</sup> Die Verfügungen des Grundbuchverwalters über den Ausschluss von bisherigen Einträgen und über den Charakter eines bisherigen Rechtes sind dem Berechtigten schriftlich zu eröffnen.
 
-<sup>2</sup> Gleichzeitig ist dem Berechtigten mitzuteilen, dass er gegen die Verfügung innert 10 Tagen bei der Aufsichtsbehörde[^8] Beschwerde führen könne.
+<sup>2</sup> Gleichzeitig ist dem Berechtigten mitzuteilen, dass er gegen die Verfügung innert 10 Tagen bei der Aufsichtsbehörde[^8] Beschwerde führen könne.\*
 
 <sup>3</sup> Im Grundbuchbeleg ist die Art der Erledigung zu vermerken.
 
@@ -143,14 +143,14 @@ beschliesst:
 
 <sup>2</sup> Der Grundbuchverwalter setzt der in Absatz 3 bezeichneten Partei durch eingeschriebenen Brief eine Frist von höchstens 2 Monaten zur gerichtlichen Geltendmachung ihres Anspruches an, unter Androhung der Annahme des Rechtsverzichtes im Unterlassungsfalle.
 
-<sup>3</sup> Die Fristansetzung erfolgt:[^9]
+<sup>3</sup> Die Fristansetzung erfolgt:\*
 
 - a) an den Grundeigentümer, der den Bestand eines im kantonalen Grundbuch eingetragenen Rechtes bestreitet oder den Bestand eines bisher nicht eingetragenen oder vom bisherigen Eintrag abweichenden Rechtes behauptet;
 - b) an den bisherigen Berechtigten, wenn mehrere Beteiligte eine Abänderung anstreben, ohne sich über den Inhalt zu einigen.
 
 ###### § 20\* II. Anlage des Hauptbuches 1. Grundsatz
 
-<sup>1</sup> Das eidgenössische Grundbuch wird auf Antrag des Bau- und Justizdepartementes[^10] vom Regierungsrat in Kraft gesetzt.
+<sup>1</sup> Das eidgenössische Grundbuch wird auf Antrag des Finanzdepartementes vom Regierungsrat in Kraft gesetzt.\*
 
 ###### § 20<sup>bis</sup>\* …
 
@@ -168,7 +168,7 @@ beschliesst:
 
 ###### § 22 3. Flächenmasse
 
-<sup>1</sup> Ergeben sich bezüglich der Flächenmasse der einzelnen Grundstücke Unterschiede zwischen den Einschreibungen im kantonalen Grundbuch und den durch das Vermessungswerk festgestellten Masszahlen, so sind letztere in das Hauptbuchblatt des eidgenössischen Grundbuches aufzunehmen (§ 30 V über die Durchführung der Grundbuchvermessung im Kanton Solothurn vom 19. Dezember 1938).
+<sup>1</sup> Ergeben sich bezüglich der Flächenmasse der einzelnen Grundstücke Unterschiede zwischen den Einschreibungen im kantonalen Grundbuch und den durch das Vermessungswerk festgestellten Masszahlen, so sind letztere in das Hauptbuchblatt des eidgenössischen Grundbuches aufzunehmen.\*
 
 ###### § 23 4. Verweisung auf Beleg
 
@@ -178,15 +178,7 @@ beschliesst:
 
 <sup>1</sup> Die dinglichen Rechte erhalten im Hauptbuch das Eintragsdatum ihrer ursprünglichen Einschreibung im Tagebuch (Art. 972 Abs. 2 ZGB).
 
-###### § 25 III. Anlage der Hilfsregister
-
-<sup>1</sup> Zum eidgenössischen Grundbuch werden folgende Hilfsregister angelegt:[^11]
-
-- a) das Eigentümerverzeichnis (§§ 125-127);
-- b) das Gläubigerregister (§ 128);
-- c) das Gebäuderegister (§ 129).
-
-<sup>2</sup> An die Stelle des Pfändungsregisters, des Berichtigungsbuches und des Korrespondenzregisters (Art. 108 GBV) treten die Belege (§§ 131 ff.).
+###### § 25\* …
 
 ###### § 26 IV. Umwandlung kantonalrechtlicher Grundpfandarten 1. Grundsatz
 
@@ -198,49 +190,49 @@ beschliesst:
 
 <sup>1</sup> Zur Umwandlung genügt eine schriftliche Anmeldung des Grundstückeigentümers.
 
-<sup>2</sup> Über die Gestaltung der Zins-, Amortisations- und Rückzahlungsbedingungen bei Schuldbrief und Gült haben die Beteiligten eine schriftliche Erklärung einzureichen.
+<sup>2</sup> Über die Gestaltung der Zins-, Amortisations- und Rückzahlungsbedingungen beim Schuldbrief haben die Beteiligten eine schriftliche Erklärung einzureichen.\*
 
 ###### § 28 3. Rang und Datum des Pfandrechts
 
 <sup>1</sup> Das umgewandelte Pfandrecht erhält im Grundbuch den Rang des früheren Pfandrechts.
 
-<sup>2</sup> Auf den Pfandtiteln für Schuldbrief und Gült ist als Errichtungsdatum dasjenige der Neuausfertigung einzusetzen.
+<sup>2</sup> Auf den Pfandtiteln für Schuldbriefe ist als Errichtungsdatum dasjenige der Neuausfertigung einzusetzen.\*
 
 <sup>3</sup> Im neuen Titel ist zu vermerken, anstelle welcher bestimmten Pfandurkunde er getreten ist.
 
 ###### § 29 4. Unterzeichnung der neuen Titel
 
-<sup>1</sup> Die neu ausgefertigten Schuldbriefe sind vom Schuldner, die Gülten vom Eigentümer des belasteten Grundstücks zu unterzeichnen (Art. 57 Abs. 3 GBV).
+<sup>1</sup> Die neu ausgefertigten Schuldbriefe sind vom Schuldner des belasteten Grundstücks zu unterzeichnen.\*
 
 ###### § 30 5. Ablösung einer Mehrzahl von Pfandrechten
 
 <sup>1</sup> Sind auf einem Hauptbuchblatt mehrere Pfandrechte eingetragen, die unter Mitwirkung der Beteiligten vereinigt werden können, so soll der Grundbuchverwalter eine solche Zusammenlegung anstreben.
 
-###### § 31 V. Güterzusammenlegung 1. Anmeldungspflicht der Flurgenossenschaft
+###### § 31 V. Güterregulierung 1. Anmeldungspflicht der Flurgenossenschaft\*
 
-<sup>1</sup> Wurde mit der Neuvermessung zugleich eine Güterzusammenlegung durchgeführt, so hat die Flurgenossenschaft die Löschung des bisherigen und die Eintragung des rechtskräftig gewordenen neuen Besitzstandes unter Einreichung der Vermessungsakten beim Grundbuchamt anzumelden (§ 77 Abs. 3 V über das Bodenverbesserungswesen vom 27. Dezember 1960.[^12]
+<sup>1</sup> Wurde mit der Neuvermessung zugleich eine Güterregulierung durchgeführt, so hat die Flurgenossenschaft die Löschung des bisherigen und die Eintragung des rechtskräftig gewordenen neuen Besitzstandes unter Einreichung der Vermessungsakten beim Grundbuchamt anzumelden.\*
 
 ###### § 32 2. Grundbuchliche Behandlung
 
 <sup>1</sup> Die Dienstbarkeiten, Grundlasten, Vormerkungen und Anmerkungen sind auf den neuen Stand zu bereinigen.
 
-<sup>2</sup> Die Grundpfandrechte sind nach Artikel 802 - 804 ZGB unter tunlichster Wahrung der bisherigen Rangstellung und Pfandsicherheit neu zu ordnen (§ 77 Abs. 3 V über das Bodenverbesserungswesen vom 27. Dezember 1960.[^13]
+<sup>2</sup> Die Grundpfandrechte sind nach Artikel 802-804 ZGB unter tunlichster Wahrung der bisherigen Rangstellung und Pfandsicherheit neu zu ordnen.\*
 
-<sup>3</sup> Den Grundpfandgläubigern ist die Neuordnung der Pfandhaft anzuzeigen, mit dem Hinweis, dass sie rechtskräftig wird, sofern dagegen nicht innert 10[^14] Tagen von der Zustellung an bei der Aufsichtsbehörde Einspruch erhoben wird.
+<sup>3</sup> Den Grundpfandgläubigern ist die Neuordnung der Pfandhaft anzuzeigen, mit dem Hinweis, dass sie rechtskräftig wird, sofern dagegen nicht innert 10[^9] Tagen von der Zustellung an bei der Aufsichtsbehörde Beschwerde erhoben wird.\*
 
 ###### § 33 3. Pfandtitel
 
-<sup>1</sup> Die Pfandtitel sind zur Nachtragung des neuen Besitzstandes einzufordern (Art. 68 GBV).
+<sup>1</sup> Die Pfandtitel sind zur Nachtragung des neuen Besitzstandes einzufordern (Art. 151 GBV).\*
 
 ###### § 34 E. Inkrafttreten des eidgenössischen Grundbuches I. Voraussetzungen und Form 1. Bericht und Antrag des Grundbuchverwalters
 
-<sup>1</sup> Sind sämtliche Hauptbuchblätter für eine Gemeinde oder für ein Vermessungslos (§ 3) angelegt und die Hilfsregister (§ 25) erstellt, so erstattet der Grundbuchverwalter dem Bau- und Justizdepartement[^15] Bericht.
+<sup>1</sup> Sind sämtliche Hauptbuchblätter für eine Gemeinde oder für ein Vermessungslos (§ 3) angelegt, so erstattet der Grundbuchverwalter dem Finanzdepartement Bericht.\*
 
 <sup>2</sup> Er beantragt, auf welchen Zeitpunkt das eidgenössische Grundbuch für die betreffende Gemeinde oder das betreffende Gemeindegebiet in Kraft zu setzen sei.
 
 ###### § 35 2. Inkraftsetzung durch Regierungsrat
 
-<sup>1</sup> Der Regierungsrat setzt auf Antrag des Bau- und Justizdepartementes[^16] das eidgenössische Grundbuch, unter Vorbehalt der in diesem Zeitpunkt gerichtlich hängigen Rechtsstreitigkeiten, in Kraft.
+<sup>1</sup> Der Regierungsrat setzt auf Antrag des Finanzdepartementes das eidgenössische Grundbuch, unter Vorbehalt der in diesem Zeitpunkt gerichtlich hängigen Rechtsstreitigkeiten, in Kraft.\*
 
 ###### § 36 3. Öffentliche Bekanntmachung
 
@@ -266,9 +258,9 @@ beschliesst:
 
 ###### § 39 II. Kanton und Gemeinden
 
-<sup>1</sup> Die durch die Anlage des eidgenössischen Grundbuches entstehenden Kosten werden, soweit sie nicht durch die Gebühren (§ 38) gedeckt sind, vom Kanton getragen.
+<sup>1</sup> Die durch die Anlage des eidgenössischen Grundbuches entstehenden Kosten werden, soweit sie nicht durch die Gebühren (§ 38) gedeckt sind, je zur Hälfte vom Kanton und von den Gemeinden getragen.\*
 
-<sup>2</sup> Der Regierungsrat kann die Gemeinden bis zur Hälfte mit diesen Kosten belasten.
+<sup>2</sup> …\*
 
 # 2. Die Grundbuchführung
 
@@ -650,6 +642,33 @@ GS 75, 152
 | 26.09.1995 | 01.01.1996 | § 151 | aufgehoben | - |
 | 26.09.1995 | 01.01.1996 | § 152 | aufgehoben | - |
 | 26.09.1995 | 01.01.1996 | § 155 | aufgehoben | - |
+| 03.11.2014 | 01.02.2015 | Ingress | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 1 Abs. 1 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 2 Abs. 1 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 3 Abs. 1 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 4 Abs. 2 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 4 Abs. 2, c) | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 6 Abs. 1 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 11 Abs. 2 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 11 Abs. 3 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 13 Abs. 1 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 18 Abs. 2 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 19 Abs. 3 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 20 Abs. 1 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 22 Abs. 1 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 25 | aufgehoben | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 27 Abs. 2 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 28 Abs. 2 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 29 Abs. 1 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 31 | Sachüberschrift geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 31 Abs. 1 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 32 Abs. 2 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 32 Abs. 3 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 33 Abs. 1 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 34 Abs. 1 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 35 Abs. 1 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 39 Abs. 1 | geändert | GS 2014, 49 |
+| 03.11.2014 | 01.02.2015 | § 39 Abs. 2 | aufgehoben | GS 2014, 49 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -657,12 +676,39 @@ GS 75, 152
 |---|---|---|---|---|
 | Erlass | 03.12.1940 | 27.12.1940 | Erstfassung | GS 75, 152 |
 | Erlasstitel | 26.09.1995 | 03.01.1996 | geändert | - |
+| Ingress | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 1 Abs. 1 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 2 Abs. 1 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 3 Abs. 1 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 4 Abs. 2 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 4 Abs. 2, c) | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 6 Abs. 1 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 11 Abs. 2 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 11 Abs. 3 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 13 Abs. 1 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 18 Abs. 2 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 19 Abs. 3 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
 | § 20 | 26.09.1995 | 01.01.1996 | totalrevidiert | - |
+| § 20 Abs. 1 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
 | § 20<sup>bis</sup> | 26.09.1995 | 01.01.1996 | aufgehoben | - |
 | § 20<sup>ter</sup> | 26.09.1995 | 01.01.1996 | aufgehoben | - |
 | § 20<sup>quater</sup> | 26.09.1995 | 01.01.1996 | aufgehoben | - |
 | § 20<sup>quinquies</sup> | 26.09.1995 | 01.01.1996 | aufgehoben | - |
 | § 20<sup>sexies</sup> | 26.09.1995 | 01.01.1996 | aufgehoben | - |
+| § 22 Abs. 1 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 25 | 03.11.2014 | 01.02.2015 | aufgehoben | GS 2014, 49 |
+| § 27 Abs. 2 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 28 Abs. 2 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 29 Abs. 1 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 31 | 03.11.2014 | 01.02.2015 | Sachüberschrift geändert | GS 2014, 49 |
+| § 31 Abs. 1 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 32 Abs. 2 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 32 Abs. 3 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 33 Abs. 1 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 34 Abs. 1 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 35 Abs. 1 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 39 Abs. 1 | 03.11.2014 | 01.02.2015 | geändert | GS 2014, 49 |
+| § 39 Abs. 2 | 03.11.2014 | 01.02.2015 | aufgehoben | GS 2014, 49 |
 | § 40 | 26.09.1995 | 01.01.1996 | aufgehoben | - |
 | § 41 | 26.09.1995 | 01.01.1996 | aufgehoben | - |
 | § 42 | 26.09.1995 | 01.01.1996 | aufgehoben | - |
@@ -778,19 +824,12 @@ GS 75, 152
 | § 152 | 26.09.1995 | 01.01.1996 | aufgehoben | - |
 | § 155 | 26.09.1995 | 01.01.1996 | aufgehoben | - |
 
-[^1]: Das G über die Einführung des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1911 wurde durch das G über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954 aufgehoben.
-[^2]: Das Eigentümerverzeichnis wird auf der Amtschreiberei geführt.
-[^3]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^4]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^5]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^6]: Vgl. jetzt Art. 712 a-t ZGB.
-[^7]: Im summarischen Verfahren nach § 237 Abs. 1 ZPO. Vgl. auch § 302 EG ZGB.
-[^8]: Beim OGer. Vgl. § 298 EG ZGB und §§ 144-152 V über die Geschäftsführung der Amtschreibereien vom 17. Februar 1958.
-[^9]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^10]: Neue Departementsbezeichnung ab 1. August 2000.
-[^11]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^12]: Die V betreffend Bodenverbesserungen und Güterzusammenlegungen vom 22. September 1937 wurde durch die V über das Bodenverbesserungswesen vom 30. Januar 1948 aufgehoben. Heute gilt die V über das Bodenverbesserungswesen vom 27 Dezember 1960.
-[^13]: Die V betreffend Bodenverbesserungen und Güterzusammenlegungen vom 22. September 1937 wurde durch die V über das Bodenverbesserungswesen vom 30. Januar 1948 aufgehoben. Heute gilt die V über das Bodenverbesserungswesen vom 27 Dezember 1960.
-[^14]: Vgl. § 144 V über die Geschäftsführung der Amtschreibereien.
-[^15]: Neue Departementsbezeichnung ab 1. August 2000.
-[^16]: Neue Departementsbezeichnung ab 1. August 2000.
+[^1]: SR 210.
+[^2]: BGS 211.1.
+[^3]: SR 210.
+[^4]: SR 211.432.1.
+[^5]: BGS 212.472.
+[^6]: BGS 211.2.
+[^7]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+[^8]: Beim Obergericht, vgl. § 298 EG ZGB und § 50 V über die Geschäftsführung der Amtschreibereien vom 14. Mai 2013.
+[^9]: Vgl. § 50 V über die Geschäftsführung der Amtschreibereien.
