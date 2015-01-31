@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "520.11"
 title: "Verordnung des Regierungsrates zum Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/520.11/versions/1111/show_as_json"
+version: "2015-02-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/520.11/versions/2154/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17511"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz
 
-vom 25.11.2014 (Stand 01.01.2015)
+vom 25.11.2014 (Stand 01.02.2015)
 
 # 1. Zuständigkeit
 
@@ -31,7 +31,7 @@ vom 25.11.2014 (Stand 01.01.2015)
 
 <sup>1</sup> Der Zivilschutz auf kantonaler Ebene gliedert sich in Zivilschutzorganisationen und das kantonale Katastrophen-Einsatzelement (KKE).
 
-###### § 4 Zivilschutzregionen
+###### § 4 Gemeindeeinteilung \*
 
 <sup>1</sup> Die Gemeinden werden in Zivilschutzregionen eingeteilt.
 
@@ -39,11 +39,11 @@ vom 25.11.2014 (Stand 01.01.2015)
 
 <sup>3</sup> Vorbehalten bleiben interkantonale Zweckverbände.
 
-###### § 5 Zivilschutz-Zweckverband
+###### § 5 Zusammenarbeit der Gemeinden \*
 
-<sup>1</sup> Die Zivilschutzregion bildet zur Erfüllung ihrer Aufgaben einen Zweckverband gemäss § 39 GemG.
+<sup>1</sup> Die Gemeinden einer Zivilschutzregion arbeiten zur Erfüllung ihrer Aufgaben gemäss § 37 ff. GemG zusammen. \*
 
-<sup>2</sup> Der Zweckverband bezeichnet eine Verwaltungsstelle für das Zivilschutzkommando.
+<sup>2</sup> Die Zivilschutzregion betreibt eine Verwaltungsstelle für das Zivilschutzkommando. Mehrere Zivilschutzregionen können eine gemeinsame Verwaltungsstelle betreiben. \*
 
 ###### § 6 Struktur und Bestände
 
@@ -63,11 +63,11 @@ vom 25.11.2014 (Stand 01.01.2015)
 <sup>2</sup> Das KKE hat folgende Aufgaben zu erfüllen:
 
 - 1. Führungsunterstützung des kantonalen Führungsstabes;
-- 2. Unterstützung der Zweckverbände und der Partnerorganisationen für Spezialaufgaben und zur Schwergewichtsbildung.
+- 2. \* Unterstützung der Zivilschutzregionen und der Partnerorganisationen für Spezialaufgaben und zur Schwergewichtsbildung.
 
-###### § 8 Zweckverband
+###### § 8 Zivilschutzregion \*
 
-<sup>1</sup> Der Zweckverband betreibt eine Zivilschutzorganisation und hat die Aufgaben gemäss Leistungsauftrag des Amtes zu erfüllen.
+<sup>1</sup> Die Zivilschutzregion betreibt eine Zivilschutzorganisation und hat die Aufgaben gemäss Leistungsauftrag des Amtes zu erfüllen. \*
 
 # 4. Schutzdienstpflicht
 
@@ -92,17 +92,17 @@ vom 25.11.2014 (Stand 01.01.2015)
 - 1. die von ihm durchgeführten Ausbildungsdienste;
 - 2. Einsätze und Wiederholungskurse des KKE.
 
-###### § 12 Aufgebot durch den Zweckverband
+###### § 12 Aufgebot durch die Zivilschutzregion \*
 
-<sup>1</sup> Der Zweckverband bietet auf:
+<sup>1</sup> Die Zivilschutzregion bietet auf: \*
 
 - 1. bei Katastrophen und in Notlagen;
 - 2. für Instandstellungsarbeiten;
-- 3. für Einsätze zugunsten der Gemeinschaft in seiner Zivilschutzregion;
-- 4. für die von ihm durchgeführten Wiederholungskurse;
+- 3. \* für Einsätze zugunsten der Gemeinschaft in ihrer Zivilschutzregion;
+- 4. \* für die von ihr durchgeführten Wiederholungskurse;
 - 5. für Übungen zur Ereignisbewältigung.
 
-<sup>2</sup> Er informiert das Amt über die entsprechenden Aufgebote.
+<sup>2</sup> Sie informiert das Amt über die entsprechenden Aufgebote. \*
 
 ###### § 13 Dienstvoranzeige
 
@@ -110,17 +110,17 @@ vom 25.11.2014 (Stand 01.01.2015)
 
 ###### § 14 Aufschub des Aufgebotes
 
-<sup>1</sup> Schutzdienstpflichtige, gegen die ein Strafverfahren im Sinne von Artikel 68 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz (BZG)[^2] eingeleitet wurde, werden vor Abschluss des Verfahrens nicht zu weiteren Schutzdienstleistungen aufgeboten.
+<sup>1</sup> Schutzdienstpflichtige, gegen die ein Strafverfahren im Sinne von Art. 68 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz (BZG)[^2] eingeleitet wurde, werden vor Abschluss des Verfahrens nicht zu weiteren Schutzdienstleistungen aufgeboten.
 
 ###### § 15 Überregionale Hilfeleistung
 
-<sup>1</sup> Das Departement kann Zivilschutzorganisationen für überregionale Hilfeleistungen nach Artikel 27 Absatz 2 Buchstaben a und b BZG einsetzen.
+<sup>1</sup> Das Departement kann Zivilschutzorganisationen für überregionale Hilfeleistungen nach Art. 27 Abs. 2 lit. a und lit. b BZG einsetzen.
 
 ###### § 16 Einsatz zugunsten der Gemeinschaft
 
-<sup>1</sup> Das Amt bewilligt Einsätze zugunsten der Gemeinschaft, wenn die Mittel des betroffenen Zweckverbandes ausreichen und die Bedingungen nach Artikel 2 der Verordnung über Einsätze des Zivilschutzes zugunsten der Gemeinschaft (VEZG)[^3] erfüllt sind.
+<sup>1</sup> Das Amt bewilligt Einsätze zugunsten der Gemeinschaft nur, wenn die Mittel der betroffenen Zivilschutzregion ausreichen und die Bedingungen nach Art. 2 der Verordnung über Einsätze des Zivilschutzes zugunsten der Gemeinschaft (VEZG)[^3] erfüllt sind. \*
 
-<sup>2</sup> Das Departement entscheidet über die Bewilligung solcher Einsätze, wenn die Mittel mehrerer Zweckverbände benötigt werden. Das Gesuch ist mindestens ein Jahr im Voraus einzureichen.
+<sup>2</sup> Das Departement entscheidet über die Bewilligung solcher Einsätze, wenn die Mittel mehrerer Zivilschutzregionen benötigt werden. Das Gesuch ist mindestens ein Jahr im Voraus einzureichen. \*
 
 ###### § 17 Kostentragung
 
@@ -130,11 +130,11 @@ vom 25.11.2014 (Stand 01.01.2015)
 
 ###### § 18 Schadenersatz und Rückgriff
 
-<sup>1</sup> Das Amt ist zuständige Stelle im Sinne von Artikel 67 BZG[^4].
+<sup>1</sup> Das Amt ist zuständige Stelle im Sinne von Art. 67 BZG.
 
 ###### § 19 Kontrollen und Inspektionen
 
-<sup>1</sup> Das Amt überprüft periodisch die Einsatzbereitschaft der Zivilschutzorganisationen und erstellt einen Bericht zu Handen des Departements und der entsprechenden Zweckverbände.
+<sup>1</sup> Das Amt überprüft periodisch die Einsatzbereitschaft der Zivilschutzorganisationen und erstellt einen Bericht zu Handen des Departements und der entsprechenden Zivilschutzregionen. \*
 
 # 6. Ausbildung
 
@@ -180,16 +180,16 @@ vom 25.11.2014 (Stand 01.01.2015)
 - 3. die persönliche Ausrüstung;
 - 4. das KKE.
 
-###### § 26 Zweckverband als Kostenträger
+###### § 26 Zivilschutzregion als Kostenträgerin \*
 
-<sup>1</sup> Der Zweckverband trägt die Kosten für:
+<sup>1</sup> Die Zivilschutzregion trägt die Kosten für: \*
 
 - 1. Dienstleistungen gemäss § 12 dieser Verordnung;
 - 2. Einsatzmaterial und Fahrzeuge.
 
 ###### § 27 Strafverfahren
 
-<sup>1</sup> Bei Widerhandlungen gegen das BZG[^5] sowie dessen Ausführungserlasse leitet das Amt das Strafverfahren ein.
+<sup>1</sup> Bei Widerhandlungen gegen das BZG sowie dessen Ausführungserlasse leitet das Amt das Strafverfahren ein.
 
 <sup>2</sup> In leichten Fällen kann das Amt eine Verwarnung aussprechen.
 
@@ -197,7 +197,7 @@ vom 25.11.2014 (Stand 01.01.2015)
 
 ###### § 28 Übergangsfrist
 
-<sup>1</sup> Die Zivilschutzregionen passen ihre Organisation bis zum 31. Dezember 2016 an.
+<sup>1</sup> Die Zivilschutzregionen passen ihre Organisation bis zum 31. Dezember 2017 an. \*
 
 ###### § 29 Inkrafttreten
 
@@ -210,9 +210,25 @@ vom 25.11.2014 (Stand 01.01.2015)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 25.11.2014 | 01.01.2015 | Erstfassung | 48/2014 |
+| § 4 | 19.01.2015 | 01.02.2015 | Titel geändert | 4/2015 |
+| § 5 | 19.01.2015 | 01.02.2015 | Titel geändert | 4/2015 |
+| § 5 Abs. 1 | 19.01.2015 | 01.02.2015 | geändert | 4/2015 |
+| § 5 Abs. 2 | 19.01.2015 | 01.02.2015 | geändert | 4/2015 |
+| § 7 Abs. 2, 2. | 19.01.2015 | 01.02.2015 | geändert | 4/2015 |
+| § 8 | 19.01.2015 | 01.02.2015 | Titel geändert | 4/2015 |
+| § 8 Abs. 1 | 19.01.2015 | 01.02.2015 | geändert | 4/2015 |
+| § 12 | 19.01.2015 | 01.02.2015 | Titel geändert | 4/2015 |
+| § 12 Abs. 1 | 19.01.2015 | 01.02.2015 | geändert | 4/2015 |
+| § 12 Abs. 1, 3. | 19.01.2015 | 01.02.2015 | geändert | 4/2015 |
+| § 12 Abs. 1, 4. | 19.01.2015 | 01.02.2015 | geändert | 4/2015 |
+| § 12 Abs. 2 | 19.01.2015 | 01.02.2015 | geändert | 4/2015 |
+| § 16 Abs. 1 | 19.01.2015 | 01.02.2015 | geändert | 4/2015 |
+| § 16 Abs. 2 | 19.01.2015 | 01.02.2015 | geändert | 4/2015 |
+| § 19 Abs. 1 | 19.01.2015 | 01.02.2015 | geändert | 4/2015 |
+| § 26 | 19.01.2015 | 01.02.2015 | Titel geändert | 4/2015 |
+| § 26 Abs. 1 | 19.01.2015 | 01.02.2015 | geändert | 4/2015 |
+| § 28 Abs. 1 | 19.01.2015 | 01.02.2015 | geändert | 4/2015 |
 
-[^1]: 131.1
+[^1]: RB 131.1
 [^2]: SR 520.1
-[^3]: SR 520.14
-[^4]: SR 520.1
-[^5]: SR 520.1
+[^3]: Heute: Art. 46 der Zivilschutzverordnung (ZSV; SR 520.11)
