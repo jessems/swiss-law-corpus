@@ -4,8 +4,8 @@ sr: "861.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/45"
 title: "Verordnung vom 9. Dezember 2002 über Finanzhilfen für familienergänzende Kinderbetreuung"
 lang: "de"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/45/20110201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-45-20110201-de-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/45/20150201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-45-20150201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kinderbetreuung
 
 861.1
 
-vom 9. Dezember 2002 (Stand am 1. Februar 2011)
+vom 9. Dezember 2002 (Stand am 1. Februar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 9 des Bundesgesetzes vom 4. Oktober 20021 über Finanzhilfen
@@ -57,6 +57,11 @@ während mindestens 25 Stunden pro Woche und 45 Wochen pro Jahr geöffnet sind.
 
 3 Als wesentliche Erhöhung des Angebotes gilt:
 
+a.
+
+eine Erhöhung der Anzahl Plätze um einen Drittel, mindestens aber um
+10 Plätze; oder
+
 AS 2003 258
 1
 SR 861
@@ -69,11 +74,6 @@ Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
 861.1
 
 Schutz der Familie
-
-a.
-
-eine Erhöhung der Anzahl Plätze um einen Drittel, mindestens aber um
-10 Plätze; oder
 
 b.
 
@@ -133,12 +133,17 @@ pro Woche an mindestens 4 Tagen und pro Jahr während mindestens
 36 Schulwochen geöffnet sind; und
 
 c.4 Betreuungseinheiten anbieten, die am Morgen mindestens 1 Stunde, am Mittag mindestens 2 Stunden oder die gesamte Mittagspause (inklusive Verpflegung) oder am Nachmittag mindestens 2 Stunden umfassen.
+3 Als wesentliche Erhöhung des Angebotes gilt:
+
+a.
 
 3
 4
 
 2
 
+eine Erhöhung der Anzahl Plätze um einen Drittel, mindestens aber um
+10 Plätze; oder
 Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
 (AS 2011 189).
 Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
@@ -146,19 +151,11 @@ Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
 
 Finanzhilfen für familienergänzende Kinderbetreuung. V
 
-861.1
-
-3 Als wesentliche Erhöhung des Angebotes gilt:
-
-a.
-
-eine Erhöhung der Anzahl Plätze um einen Drittel, mindestens aber um
-10 Plätze; oder
-
 b.
 
-eine Ausdehnung der Öffnungszeiten durch eine Erhöhung der Anzahl
-Betreuungseinheiten um einen Drittel, mindestens aber um 50 Betreuungseinheiten pro Jahr.
+861.1
+
+eine Ausdehnung der Öffnungszeiten durch eine Erhöhung der Anzahl Betreuungseinheiten um einen Drittel, mindestens aber um 50 Betreuungseinheiten pro Jahr.
 
 4 Wird eine bestehende Einrichtung für die schulergänzende Betreuung unter neuer
 
@@ -202,9 +199,21 @@ Strukturen für die Koordination der Betreuung in Tagesfamilien
 
 sondere Tageselternvereine, Fachverbände, spezialisierte private gemeinnützige
 Organisationen oder die öffentliche Hand.6
+2 Strukturen für die Koordination der Betreuung in Tagesfamilien können Finanzhil-
+
+fen für folgende Massnahmen erhalten:
 
 5
 6
+
+a.
+
+die Aus- und Weiterbildung der von ihnen beschäftigten Tageseltern und der
+mit der Koordination betrauten Personen;
+
+b.
+
+Projekte zur Verbesserung der Koordination, wie Projektierung eines Netzwerkes oder Organisationsentwicklung, oder der Qualität der Betreuung in
 
 Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
 (AS 2011 189).
@@ -217,20 +226,8 @@ Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
 
 Schutz der Familie
 
-2 Strukturen für die Koordination der Betreuung in Tagesfamilien können Finanzhil-
-
-fen für folgende Massnahmen erhalten:
-a.
-
-die Aus- und Weiterbildung der von ihnen beschäftigten Tageseltern und der
-mit der Koordination betrauten Personen;
-
-b.
-
-Projekte zur Verbesserung der Koordination, wie Projektierung eines Netzwerkes oder Organisationsentwicklung, oder der Qualität der Betreuung in
 den Tagesfamilien, wie Entwicklung eines Ausbildungsmoduls oder von
 Qualitätsnormen.
-
 3 Keine Finanzhilfen werden ausgerichtet für einzelne Pflegeverhältnisse, für einzel-
 
 ne Tagesfamilien sowie für Löhne der mit der Koordination betrauten Personen.
@@ -256,12 +253,6 @@ Beitragsgesuch
 a.8 eine genaue Beschreibung des zu unterstützenden Vorhabens, insbesondere
 auch Informationen über das Ziel und den Bedarf, sowie alle notwendigen
 Angaben über die am Vorhaben Beteiligten;
-
-7
-8
-
-4
-
 b.
 
 für Kindertagesstätten und Einrichtungen für die schulergänzende Betreuung
@@ -273,6 +264,21 @@ für Massnahmen von Strukturen für die Koordination der Betreuung in Tagesfamil
 sowie für die Aus- und Weiterbildung ein Jahresprogramm und die Anzahl
 beschäftigter Tagesfamilien.
 
+2 Die vollständigen Beitragsgesuche sind vor der Betriebsaufnahme der Institution,
+
+vor der Erhöhung des Angebots oder vor Durchführung der entsprechenden Massnahme beim Bundesamt für Sozialversicherungen (Bundesamt) einzureichen, frühestens jedoch vier Monate vorher.9
+3 Das Bundesamt erlässt eine Wegleitung über die Gesuchseinreichung und erstellt
+
+die entsprechenden Formulare.
+
+7
+8
+9
+
+4
+
+Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
+(AS 2011 189).
 Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
 (AS 2011 189).
 Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
@@ -280,15 +286,9 @@ Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
 
 Finanzhilfen für familienergänzende Kinderbetreuung. V
 
-861.1
-
-2 Die vollständigen Beitragsgesuche sind vor der Betriebsaufnahme der Institution,
-
-vor der Erhöhung des Angebots oder vor Durchführung der entsprechenden Massnahme beim Bundesamt für Sozialversicherungen (Bundesamt) einzureichen, frühestens jedoch vier Monate vorher.9
-3 Das Bundesamt erlässt eine Wegleitung über die Gesuchseinreichung und erstellt
-
-die entsprechenden Formulare.
 Art. 11
+
+861.1
 
 Prüfung durch den Kanton
 
@@ -301,7 +301,10 @@ a.
 
 wie der Kanton das entsprechende Vorhaben grundsätzlich beurteilt;
 
-b.10 ob aus Sicht des Kantons das entsprechende Vorhaben einem Bedarf entspricht;
+b.10
+
+ob aus Sicht des Kantons das entsprechende Vorhaben einem Bedarf entspricht;
+
 c.
 
 ob aus Sicht des Kantons die Qualitätsanforderungen erfüllt sind;
@@ -337,24 +340,8 @@ werden, wenn und soweit Aufwendungen unmittelbar bevorstehen.
 
 a.
 
-9
-10
-11
-
 bei Kindertagesstätten und Einrichtungen für die schulergänzende Betreuung
 auf Grund der jährlichen Belegungsstatistik und der abgeschlossenen Jahresrechnung;
-
-Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
-(AS 2011 189).
-Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
-(AS 2011 189).
-SR 211.222.338
-
-5
-
-861.1
-
-Schutz der Familie
 
 b.
 
@@ -368,6 +355,20 @@ Projektes.
 lauf des Beitragsjahres bzw. nach Beendigung des Projektes einzureichen. Bei
 Vorliegen zureichender Gründe kann die Frist vor ihrem Ablauf auf schriftliches
 Gesuch hin um maximal 1 Monat erstreckt werden. Wird die ordentliche oder erstreckte Frist ohne triftigen Grund nicht eingehalten, so wird die auszurichtende
+
+10
+11
+
+Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
+(AS 2011 189).
+SR 211.222.338
+
+5
+
+861.1
+
+Schutz der Familie
+
 Finanzhilfe bei einer Verspätung bis zu 1 Monat um einen Fünftel und für jeden
 weiteren Monat um einen weiteren Fünftel gekürzt.
 4 Das Bundesamt kann auf schriftlichen Antrag hin Vorschüsse gewähren. Diese
@@ -398,12 +399,6 @@ Art. 14a
 Projekte mit Innovationscharakter
 
 Die Projekte mit Innovationscharakter müssen:
-
-12
-13
-
-6
-
 a.
 
 geeignet sein, eine grosse Breitenwirkung zu erzielen und als Modell für
@@ -417,15 +412,7 @@ c.
 
 eine Evaluation ihrer Durchführung und Wirkung ermöglichen.
 
-SR 211.222.338
-Eingefügt durch Ziff. I der V vom 29. Aug. 2007 (AS 2007 4383). Fassung gemäss Ziff. I
-der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 189).
-
-Finanzhilfen für familienergänzende Kinderbetreuung. V
-
 Art. 14b
-
-861.1
 
 Bemessung der Finanzhilfen
 
@@ -436,6 +423,19 @@ Art. 14c
 Beitragsgesuch
 
 1 Das Beitragsgesuch für Projekte mit Innovationscharakter muss enthalten:
+
+12
+13
+
+6
+
+SR 211.222.338
+Eingefügt durch Ziff. I der V vom 29. Aug. 2007 (AS 2007 4383). Fassung gemäss Ziff. I
+der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 189).
+
+Finanzhilfen für familienergänzende Kinderbetreuung. V
+
+861.1
 
 a.
 
@@ -479,8 +479,27 @@ Betreuung von Kindern im Vorschulalter im Kalenderjahr vor der Erarbeitung des D
 
 2 Das Bundesamt schliesst mit den natürlichen oder juristischen Personen, die ein
 
-Projekt mit Innovationscharakter durchführen, Leistungsverträge ab. Die Leistungsverträge legen die zu erreichenden Ziele fest, die Höhe und die Dauer der finanziellen Beteiligung des Bundes, die Zahlungsmodalitäten, die Folgen einer Nichterfüllung, die wissenschaftliche Projektbegleitung, die Berichterstattung und die
-durchzuführende Evaluation.
+Projekt mit Innovationscharakter durchführen, Leistungsverträge ab. Die Leistungsverträge legen die zu erreichenden Ziele fest, die Höhe und die Dauer der finanziellen Beteiligung des Bundes, die Zahlungsmodalitäten, die Folgen einer Nichterfüllung, die wissenschaftliche Projektbegleitung, die Berichterstattung und die durchzuführende Evaluation.
+
+6. Abschnitt: Schlussbestimmungen
+Art. 1514
+
+Übergangsbestimmungen
+
+1 Beitragsgesuche für Institutionen, die zwischen dem 1. Februar 2015 und dem
+
+28. Februar 2015 ihren Betrieb aufnehmen, ihr Angebot erhöhen oder mit der
+Durchführung einer Massnahme beginnen, und für Projekte mit Innovationscharakter, die zwischen dem 1. Februar 2015 und dem 28. Februar 2015 beginnen, müssen
+spätestens am 28. Februar 2015 beim Bundesamt eingereicht werden.
+2 Beitragsgesuche
+
+für Institutionen, die zwischen dem 1. Juli 2018 und dem
+31. Januar 2019 ihren Betrieb aufnehmen, ihr Angebot erhöhen oder mit der Durchführung einer Massnahme beginnen, und für Projekte mit Innovationscharakter, die
+
+14
+
+Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 25).
 
 7
 
@@ -488,20 +507,14 @@ durchzuführende Evaluation.
 
 Schutz der Familie
 
-6. Abschnitt: Schlussbestimmungen
-Art. 1514
+zwischen dem 1. Juli 2018 und dem 31. Januar 2019 beginnen, müssen spätestens
+am 30. Juni 2018 beim Bundesamt eingereicht werden.
+3 Beitragsgesuche,
 
-Übergangsbestimmungen
-
-1 Beitragsgesuche
-
-für Institutionen, die zwischen dem 1. Juli 2014 und dem
-31. Januar 2015 ihren Betrieb aufnehmen, ihr Angebot erhöhen oder mit der Durchführung einer Massnahme beginnen, müssen spätestens am 1. Juli 2014 beim Bundesamt eingereicht werden.
-
-2 Beitragsgesuche für Projekte mit Innovationscharakter, die zwischen dem 1. Juli
-
-2014 und dem 31. Januar 2015 beginnen, müssen spätestens am 1. Juli 2014 beim
-Bundesamt eingereicht werden.
+die spätestens am 1. Juli 2014 eingereicht wurden und die
+gestützt auf die Prioritätenordnung nach Artikel 4 Absatz 3 des Bundesgesetzes vom
+4. Oktober 200215 über Finanzhilfen für familienergänzende Kinderbetreuung auf
+einer Warteliste stehen, werden wie neue Gesuche geprüft.
 Art. 16
 
 Inkrafttreten und Geltungsdauer
@@ -511,17 +524,20 @@ Inkrafttreten und Geltungsdauer
 Januar
 
 2011.
-2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Januar 2015 verlängert.15
+2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Januar 2015 verlängert.16
+3 Die Geltungsdauer dieser Verordnung wird bis zum 31. Januar 2019 verlängert.17
 
-14
 15
+16
+17
 
 8
 
-Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
-(AS 2011 189).
+SR 861
 Eingefügt durch Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
 (AS 2011 189).
+Eingefügt durch Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 25).
 
 Finanzhilfen für familienergänzende Kinderbetreuung. V
 
@@ -554,11 +570,18 @@ Berechnungsformel
 Pauschalbeitrag im Jahr 1 = (a+b)/2  t  5000 Fr.
 Pauschalbeitrag im Jahr 2 = b  t  5000 Fr.
 Legende:
-a = Anzahl geschaffene Plätze
-b = im Beitragsjahr durchschnittlich tatsächlich belegte Plätze = «Anzahl belegte
+a =
+
+Anzahl geschaffene Plätze
+
+b =
+
+im Beitragsjahr durchschnittlich tatsächlich belegte Plätze = «Anzahl belegte
 Stunden» geteilt durch «Anzahl Betriebsstunden pro Jahr»  a
-t = Zeitfaktor = «Anzahl Betriebsstunden pro Jahr» geteilt durch «2025 Stunden»
-(Vollzeitangebot)  1
+
+t =
+
+Zeitfaktor = «Anzahl Betriebsstunden pro Jahr» geteilt durch «2025 Stunden» (Vollzeitangebot)  1
 
 9
 
@@ -566,11 +589,12 @@ t = Zeitfaktor = «Anzahl Betriebsstunden pro Jahr» geteilt durch «2025 Stunde
 
 Schutz der Familie
 
-Anhang 216
+Anhang 218
+
 1
 
-Bemessung der Pauschalbeiträge für Einrichtungen
-für die schulergänzende Betreuung
+Bemessung der Pauschalbeiträge für Einrichtungen für die
+schulergänzende Betreuung
 
 1.1
 
@@ -593,9 +617,7 @@ c. Nachmittagsbetreuung: mind. 2 Stunden nach Schulschluss bzw. mind.
 4 Stunden an schulfreien Tagen.
 
 2
-
 Berechnungsformel
-
 Berechnung des Anteils geschaffener Plätze
 Betreuungseinheit
 
@@ -652,7 +674,7 @@ Nachmittag
 Pauschalbeitrag Jahr 1 = (ap + aq + ar + bp + bq + br)/2  t  3000 Fr.
 Pauschalbeitrag Jahr 2 = (bp + bq + br)  t  3000 Fr.
 Pauschalbeitrag Jahr 3 = (bp + bq + br)/2  t  3000 Fr.
-16
+18
 
 10
 
@@ -664,24 +686,44 @@ Finanzhilfen für familienergänzende Kinderbetreuung. V
 861.1
 
 Legende:
-a = durchschnittliche Anzahl geschaffene Plätze pro Tag
-b = im Beitragsjahr durchschnittlich tatsächlich belegte Plätze pro Tag
+a =
+
+durchschnittliche Anzahl geschaffene Plätze pro Tag
+
+b =
+
+im Beitragsjahr durchschnittlich tatsächlich belegte Plätze pro Tag
+
 p
 
-= Vormittag
+=
+
+Vormittag
 
 q
 
-= Mittag
+=
+
+Mittag
 
 r
 
-= Nachmittag
+=
 
-t = Zeitfaktor = «Anzahl Betriebstage pro Jahr» geteilt durch «225 Tage»
+Nachmittag
+
+t =
+
+Zeitfaktor = «Anzahl Betriebstage pro Jahr» geteilt durch «225 Tage»
 (Vollzeitangebot) ≤ 1
-u = Anzahl Betriebstage pro Woche ≥ 4
- = Summe der Anzahl Plätze pro Betreuungseinheit pro Woche
+
+u =
+
+Anzahl Betriebstage pro Woche ≥ 4
+
+ =
+
+Summe der Anzahl Plätze pro Betreuungseinheit pro Woche
 
 11
 
