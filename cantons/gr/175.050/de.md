@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "175.050"
 title: "Gemeindegesetz des Kantons Graubünden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/49580/de"
+version: "2015-02-01"
+source: "https://www.lexfind.ch/tolv/49587/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9354"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 175.050
 
 Gemeindegesetz des Kantons Graubünden
-Vom 28. April 1974 (Stand 1. Januar 2013)
+Vom 28. April 1974 (Stand 1. Februar 2015)
 
 Vom Volke angenommen am 28. April 19741)
 
@@ -508,7 +508,8 @@ Art. 48 *
 Art. 49
 Buchführung und Jahresrechnung
 1
-Die Gemeinden sind verpflichtet, über ihren gesamten Finanzhaushalt Buch zu führen und jährlich Rechnung abzulegen. *
+Die Gemeinden sind verpflichtet, über ihren gesamten Finanzhaushalt Buch zu
+führen und jährlich Rechnung abzulegen. *
 2
 Das Rechnungswesen wird nach den anerkannten Normen für die öffentlichen
 Haushalte geführt. Für die politischen Gemeinden gelten die Vorgaben des kantonalen Finanzhaushaltsgesetzes, soweit nicht abweichende kantonale Bestimmungen
@@ -552,7 +553,8 @@ a) Begriff und Entstehung
 1
 Regional- und Gemeindeverbände sind öffentlich-rechtliche Körperschaften.
 2
-Sie erlangen die Rechtspersönlichkeit nach Annahme der Statuten durch die Mitgliedgemeinden mit der Genehmigung durch die Regierung, welcher auch jede nachträgliche Änderung bedarf. Der Entscheid der Regierung ist endgültig. *
+Sie erlangen die Rechtspersönlichkeit nach Annahme der Statuten durch die Mitgliedgemeinden mit der Genehmigung durch die Regierung, welcher auch jede
+nachträgliche Änderung bedarf. Der Entscheid der Regierung ist endgültig. *
 Art. 52 *
 b) Statuten
 1
@@ -577,8 +579,8 @@ von Ansprüchen und Verpflichtungen einer austretenden Gemeinde gegenüber
 dem Verband;
 h)
 die Haftung für Verbindlichkeiten des Verbandes;
-i)
-die Auflösung des Verbandes, die Verwendung des Vermögens und die Tilgung von Schulden;
+i) * die Auflösung des Verbandes, wobei diese im Falle von Gemeindezusammenschlüssen mit einer Kündigungsfrist von mindestens drei Monaten zwingend auf den Fusionszeitpunkt hin erfolgen kann, sowie die Verwendung des
+Vermögens und die Tilgung von Schulden;
 k)
 das Initiativrecht der Gemeinden und der Stimmberechtigten;
 l)
@@ -586,7 +588,6 @@ das Referendum der Gemeinden und der Stimmberechtigten gegen Beschlüsse
 der Regional- oder Delegiertenversammlung, insbesondere welche deren finanzielle Kompetenzen übersteigen.
 2
 Die Statuten können im Übrigen weitere der Erfüllung des Verbandszweckes dienende Vorschriften enthalten.
-
 11
 
 175.050
@@ -653,7 +654,8 @@ a) Mitgliedschaft, Abgrenzung
 Jede Gemeinde hat einem Regionalverband anzugehören. Davon ausgenommen
 sind Gemeinden, welche die regionalen Aufgaben selbstständig erfüllen.
 2
-Ein Regionalverband ist unter anderem nach Zahl der Gemeinden und ihrer Einwohner, nach der räumlichen Ausdehnung sowie unter Berücksichtigung der örtlichen und wirtschaftlichen Verhältnisse so abzugrenzen, dass er seine Aufgaben
+Ein Regionalverband ist unter anderem nach Zahl der Gemeinden und ihrer
+Einwohner, nach der räumlichen Ausdehnung sowie unter Berücksichtigung der örtlichen und wirtschaftlichen Verhältnisse so abzugrenzen, dass er seine Aufgaben
 zweckmässig und rationell erfüllen kann.
 3
 In Ausnahmefällen kann sich eine Gemeinde für die Erfüllung bestimmter Aufga ben einem anderen Regionalverband anschliessen mit den Rechten und Pflichten,
@@ -1123,13 +1125,13 @@ I. Aufgehobenes Recht
 Mit dem Inkrafttreten dieses Gesetzes sind alle mit ihm in Widerspruch stehenden
 Bestimmungen des kantonalen Rechts aufgehoben, insbesondere:
 a)
-Artikel 12, 13 und 14 des Gesetzes über die Niederlassung von Schweizerbürgern vom 12. Juni 18741) und die Ausführungsbestimmungen dazu vom 2. Oktober 19192) und vom 27. Mai l9583);
+Artikel 12, 13 und 14 des Gesetzes über die Niederlassung von Schweizerbürgern vom 12. Juni 18742) und die Ausführungsbestimmungen dazu vom 2. Oktober 19193) und vom 27. Mai l9584);
 b)
 Artikel 160 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
-vom 5. März 19444);
+vom 5. März 19445);
 c)
 Artikel 5 des Gesetzes über die Ausübung der politischen Rechte im Kanton
-Graubünden vom 7. Oktober 19625).
+Graubünden vom 7. Oktober 19626).
 Art. 103
 II. Eigentumsausscheidung
 1
@@ -1148,11 +1150,7 @@ Die Kreise haben innert zwei Jahren ab In-Kraft-Treten dieses Gesetzes die Zusam
 Art. 103b * Bürgerliche Korporationen
 1
 Bestehende bürgerliche Korporationen unterstehen den Bestimmungen von Artikel 82.
-Art. 104
-IV. In-Kraft-Treten *
-1
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 6).
-1)
+
 2)
 3)
 4)
@@ -1166,6 +1164,68 @@ aRB 32
 AGS 1958, 86 (§§ 2 und 3)
 aRB 260 (EG zum ZGB siehe BR 210.100)
 AGS 1962, 186 (Gesetz siehe BR 150.100)
+
+175.050
+Art. 103c *
+
+V. Übergangsbestimmungen zur Teilrevision vom 23. April 2014
+betreffend Regionalverbände
+1. Gültiges Recht
+1
+Die Regionalverbände können die ihnen übertragenen Aufgaben bis längstens zwei
+Jahre nach Inkrafttreten der Einteilung des Kantons in Regionen erfüllen. Für diese
+Regionalverbände gelten für die Dauer ihres Bestehens die Bestimmungen von Artikel 1 und 50 bis 59 beziehungsweise die für Regionalverbände im Weiteren massge benden Bestimmungen fort.
+2
+Regionalverbände, welche keine Aufgaben mehr erfüllen, werden auf diesen Zeit punkt hin aufgelöst, womit für sie die Bestimmungen gemäss Absatz 1 hinfällig werden.
+Art. 103d * 2. Vermögen und Verbindlichkeiten
+1
+Ein allfällig vorhandenes Verbandsvermögen beziehungsweise allfällige Verbindlichkeiten sind je nach ihrer Kostenbeteiligung beziehungsweise ihrer Beitragspflicht auf die Regionalverbandsgemeinden zu verteilen, sofern die Statuten nichts
+anderes vorsehen oder sich die Regionalverbandsgemeinden nicht anderweitig einigen. Die Regionalverbände teilen den Abschluss des Liquidationsverfahrens und damit gleichzeitig ihre Auflösung der Regierung mit.
+Art. 103e * 3. Auflösungsarbeiten
+1
+Die letzten Organe des Regionalverbandes sind über dessen Auflösungszeitpunkt
+hinaus dafür verantwortlich, dass die Auflösungsarbeiten ordnungsgemäss zu Ende
+geführt werden. Sie sind berechtigt und verpflichtet, die hierfür notwendigen
+Rechtshandlungen vorzunehmen und Erklärungen abzugeben.
+2
+Die Rechnungsabnahme für das letzte Jahr der aufgelösten Regionalverbände erfolgt durch die entsprechende Region beziehungsweise durch jene Region, welcher
+die Mehrzahl der ehemaligen Regionalverbandsgemeinden gebietsmässig zugewiesen wurde. Die Rechnungsabnahme des Regionalverbandes Nordbünden wird durch
+die Region Plessur vorgenommen.
+Art. 103f *
+4. Archive
+1
+Die letzten Organe der Regionalverbände sind dafür verantwortlich, dass eine ordnungsgemässe Archivierung und Übergabe stattfindet.
+Art. 103g * 5. Arbeitsmittel, Mobiliar und Grundstücke
+1
+Die Regionalverbände treten der Region die zum Zeitpunkt des Übertrags vorhandenen und von der Region benötigten Arbeitsmittel, das benötigte Mobiliar sowie
+benötigte Grundstücke und beschränkte dingliche Rechte entschädigungslos ab. Der
+Grundbucheintrag erfolgt auf Anmeldung der Region gebührenfrei.
+
+23
+
+175.050
+2
+
+Kommt über die Zuordnung von Grundstücken und beschränkten dinglichen Rechten zwischen dem Regionalverband und der Region keine Einigung zustande, entscheidet die Regierung endgültig.
+Art. 103h * 6. Region
+1
+Die Präsidenten der Regionsgemeinden bilden ein Übergangsorgan, das für die Sicherstellung der Funktionsfähigkeit der Region auf den Zeitpunkt des Inkrafttretens
+der Einteilung des Kantons in Regionen sorgt. Sie sind berechtigt und verpflichtet,
+die hierfür notwendigen Rechtshandlungen vorzunehmen und Erklärungen abzugeben.
+2
+Die Statuten sind nach Massgabe von Artikel 62e zu erlassen.
+3
+Die Statuten sind der Regierung spätestens bis zum letzten Monat vor Inkrafttreten
+der Einteilung des Kantons in Regionen zur Genehmigung einzureichen.
+Art. 104
+IV. In-Kraft-Treten *
+1
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 1).
+
+1)
+
+24
+
 Mit RB vom 10. Juni 1974 auf den 1. Juli 1974 in Kraft gesetzt.
 
 175.050
@@ -1426,7 +1486,7 @@ totalrevidiert
 AGS Fundstelle
 -
 
-23
+25
 
 175.050
 Beschluss
@@ -1497,7 +1557,7 @@ Beschluss
 31.08.2006
 31.08.2006
 
-24
+26
 
 Inkrafttreten
 01.07.2006
@@ -1745,6 +1805,13 @@ Beschluss
 14.02.2012
 14.02.2012
 14.02.2012
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 
 Inkrafttreten
 01.01.2007
@@ -1776,6 +1843,13 @@ Inkrafttreten
 01.07.2012
 01.07.2012
 01.07.2012
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
 
 Element
 Art. 93 Abs. 4
@@ -1807,6 +1881,13 @@ Art. 89 Abs. 1
 Art. 89 Abs. 2
 Art. 89 Abs. 3
 Art. 103b
+Art. 52 Abs. 1, i)
+Art. 103c
+Art. 103d
+Art. 103e
+Art. 103f
+Art. 103g
+Art. 103h
 
 Änderung
 eingefügt
@@ -1838,6 +1919,13 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2006, 3310
@@ -1848,9 +1936,15 @@ AGS Fundstelle
 2010, 2402
 2010, 2402
 2010, 2550
--
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 
-25
+27
 
 175.050
 
@@ -1918,7 +2012,7 @@ Art. 42
 Art. 43
 Art. 44
 
-26
+28
 
 Beschluss
 28.04.1974
@@ -2136,6 +2230,7 @@ Art. 50 Abs. 4
 Art. 51
 Art. 51 Abs. 2
 Art. 52
+Art. 52 Abs. 1, i)
 Art. 53
 Art. 54
 Art. 55
@@ -2183,7 +2278,6 @@ Art. 83 Abs. 3
 Art. 85
 Art. 87
 Art. 88
-Art. 89
 
 Beschluss
 31.08.2006
@@ -2204,6 +2298,7 @@ Beschluss
 07.12.2005
 31.08.2006
 07.12.2005
+13.01.2015
 07.12.2005
 07.12.2005
 07.12.2005
@@ -2251,7 +2346,6 @@ Beschluss
 26.11.2000
 07.12.2005
 31.08.2006
-26.11.2000
 
 Inkrafttreten
 01.01.2009
@@ -2272,6 +2366,7 @@ Inkrafttreten
 01.07.2006
 01.01.2007
 01.07.2006
+01.02.2015
 01.07.2006
 01.07.2006
 01.07.2006
@@ -2319,7 +2414,6 @@ Inkrafttreten
 01.01.2001
 01.07.2006
 01.01.2007
-01.01.2001
 
 Änderung
 aufgehoben
@@ -2340,6 +2434,7 @@ aufgehoben
 totalrevidiert
 geändert
 totalrevidiert
+geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -2387,22 +2482,22 @@ geändert
 aufgehoben
 totalrevidiert
 totalrevidiert
-totalrevidiert
 
 AGS Fundstelle
 2006, 3310
+2015-005
 2006, 3310
 2006, 3310
 2006, 3310
 2006, 3310
 2006, 3310
 2006, 3310
--
 
-27
+29
 
 175.050
 Element
+Art. 89
 Art. 89 Abs. 1
 Art. 89 Abs. 2
 Art. 89 Abs. 3
@@ -2431,11 +2526,18 @@ Art. 101 Abs. 2
 Art. 103 Abs. 3
 Art. 103a
 Art. 103b
+Art. 103c
+Art. 103d
+Art. 103e
+Art. 103f
+Art. 103g
+Art. 103h
 Art. 104
 
-28
+30
 
 Beschluss
+26.11.2000
 14.02.2012
 14.02.2012
 14.02.2012
@@ -2464,9 +2566,16 @@ Beschluss
 12.06.1994
 31.08.2006
 14.02.2012
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 31.08.2006
 
 Inkrafttreten
+01.01.2001
 01.07.2012
 01.07.2012
 01.07.2012
@@ -2495,9 +2604,16 @@ Inkrafttreten
 12.06.1994
 01.01.2007
 01.07.2012
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
 01.01.2007
 
 Änderung
+totalrevidiert
 geändert
 geändert
 eingefügt
@@ -2526,6 +2642,12 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 Titel geändert
 
 AGS Fundstelle
@@ -2534,4 +2656,10 @@ AGS Fundstelle
 2006, 3310
 2006, 3310
 2006, 3311
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 2006, 3311
