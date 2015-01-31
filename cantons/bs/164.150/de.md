@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.150"
 title: "Verordnung über die Einreihung von Stellen sowie die Einstufung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt"
 lang: "de"
-version: "2012-08-12"
-source: "https://www.lexfind.ch/tolv/13056/de"
+version: "2015-02-01"
+source: "https://www.lexfind.ch/tolv/13057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3208"
 format: "pdf"
 ---
@@ -13,149 +13,237 @@ Einreihungsverordnung
 
 164.150
 
-Verordnung über die Einreihung von Funktionen sowie die
+Verordnung über die Einreihung von Stellen sowie die
 Einstufung von Mitarbeiterinnen und Mitarbeitern des
-Kantons Basel-Stadt (Einreihungsverordnung)
-Vom 31. Oktober 1995 (Stand 12. August 2012)
+Kantons Basel-Stadt 1) (Einreihungsverordnung)
+Vom 31. Oktober 1995 (Stand 1. Februar 2015)
 Der Regierungsrat des Kantons Basel-Stadt
 beschliesst:
 
 1. Abschnitt
 § 1.
 
-Einreihung von Funktionen, Grundsatz
+Einreihung von Stellen, Grundsatz 2)
 
 Neu geschaffene Stellen sowie Stellen, deren Schwierigkeitsgrad sich
-infolge einer Veränderung der bisherigen Struktur einer Organisationseinheit oder infolge einer Funktionsveränderung erheblich geändert hat, werden vom Regierungsrat gemäss §§ 5 und 6 Abs. 1 und 2
-Lohngesetz neu eingereiht.
+infolge einer Veränderung der bisherigen Struktur einer Organisationseinheit oder infolge einer inhaltlichen Veränderung erheblich erhöht oder gesenkt hat, werden vom Regierungsrat gemäss §§ 5 und 6
+Abs. 1 und 2 Lohngesetz neu eingereiht. 3)
 2
-Neben den Vorgesetzten können auch Mitarbeiterinnen und Mitarbeiter unter Bezugnahme auf § 7 Lohngesetz mit schriftlicher Begründung die Neubewertung der Funktion beantragen.
-1
-
-§ 2. 1)
-
-Funktionsbewertungsverfahren
-
-Das Funktionsbewertungsverfahren besteht aus der Bewertung und
-der Einreihung einer Stelle.
-1
-
-§ 3.
-
-Antrag
-
-Der Mitarbeiter bzw. die Mitarbeiterin richtet den Antrag auf
-Durchführung eines Funktionsbewertungsverfahrens an den zuständigen bzw. die zuständige Vorgesetzte mit Kopie an die dezentrale Personalstelle.
-2
-Der oder die zuständige Vorgesetzte richtet den Antrag auf Durchführung eines Funktionsbewertungsverfahrens an die zuständige Personalstelle.
+Neben den Vorgesetzten können auch Mitarbeiterinnen und Mitarbeiter unter Bezugnahme auf § 7 Lohngesetz mit schriftlicher Begründung die Neubewertung der Stelle beantragen. 4)
 3
-Der Antrag setzt sich aus einer kurzen Schilderung des massgebenden Sachverhalts und dem daraus abgeleiteten Antrag für die Einreihung der Funktion in eine bestimmte Lohnklasse zusammen.
-4
-Zum Antrag gehören eine Funktionsbeschreibung, welche der bzw.
-die zuständige Vorgesetzte gemeinsam mit der betroffenen Mitarbeiterin bzw. dem betroffenen Mitarbeiter erarbeitet, eine Stellungnahme des bzw. der Vorgesetzten mit Antrag auf Einreihung in eine bestimmte Lohnklasse sowie ein gültiges Organigramm der massgebenden Organisationseinheit.
-5
-Das Personalamt 2) stellt die notwendige Software zur Verfügung
-und erlässt Weisungen über ihre Handhabung.
+Die Inkraftsetzung der Einreihung erfolgt per Anfang des vierten auf
+die Antragstellung folgenden Monats. 5)
 1
 
-1)
+§ 2.
 
-§ 2 in der Fassung des RRB vom 12. 12. 2000 (wirksam seit 1. 1. 2001).
+Stellenbewertungsverfahren 6)
+
+Das Stellenbewertungsverfahren besteht aus der Bewertung und der
+Einreihung einer Stelle. 7)
+2
+Muss eine neue Stelle kurzfristig besetzt werden, nimmt der Zentrale
+Personaldienst auf Antrag der Dezentralen Personalabteilung auf Basis der Stellenbeschreibung und des Organigramms für die Dauer des
+Verfahrens nach Abs. 1 eine provisorische Einreihung vor. 8)
+3
+Der Zentrale Personaldienst regelt die Einzelheiten in einer Richtlinie. 9)
+1
+
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+3)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+4)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+5)
+Eingefügt am 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+6)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+7)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+8)
+Eingefügt am 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+9)
+Eingefügt am 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+1)
+2)
 
 1
 
 164.150
-§ 4.
+§ 3.
 
 Staatspersonal: Lohn und Entschädigungen
 
+Antrag
+
+Die Mitarbeiterin oder der Mitarbeiter richtet den mit einer kurzen
+Begründung versehenen Antrag auf Durchführung eines Stellenbewertungsverfahrens an die zuständige Vorgesetzte oder den zuständigen Vorgesetzten mit Kopie an die zuständige Personalabteilung. 10)
+2
+Die oder der zuständige Vorgesetzte richtet den Antrag auf Durchführung eines Stellenbewertungsverfahrens an die zuständige Personalabteilung. 11)
+3
+Der Antrag setzt sich aus einer kurzen Begründung und dem daraus
+abgeleiteten Antrag für die Einreihung der Stelle in eine bestimmte
+Lohnklasse zusammen. 12)
+4
+Dem Antrag sind nach Rücksprache mit mindestens einer Stelleninhaberin oder einem Stelleninhaber eine aktuelle Stellenbeschreibung
+sowie ein gültiges Organigramm der massgebenden Organisationseinheit beizulegen. 13)
+5
+Der Zentrale Personaldienst stellt die notwendigen Formulare und
+Vorlagen zur Verfügung. 14)
+1
+
+§ 4.
+
 Stellungnahme der dezentralen Personalstelle
 
-In einem Mitbericht nimmt die dezentrale Personalstelle zum Antrag begründet Stellung und schlägt ein Datum für die Inkraftsetzung
-der Einreihung vor, das innerhalb der nächsten sechs auf die Antragstellung folgenden Monate liegt.
+In einem Mitbericht nimmt die zuständige Personalabteilung zum
+Antrag begründet Stellung. 15)
+1
+
+§ 4a. 16)
+
+Verfahrensablauf
+
+Besteht zwischen der Departementsvorsteherin oder dem Departementsvorsteher und dem Zentralen Personaldienst Konsens betreffend die Einreihung der Stelle, leitet der Zentrale Personaldienst den
+Antrag direkt an den Regierungsrat weiter.
+2
+Beim Vorliegen eines Dissenses zwischen der Departementsvorsteherin oder dem Departementsvorsteher und dem Zentralen Personaldienst wird der Antrag der Bewertungsgruppe zur Antragstellung
+überwiesen.
 1
 
 § 5.
 
 Bewertungsgruppen
 
-Die Bewertungsgruppen setzen sich aus der zuständigen Personalchefin bzw. dem zuständigen Personalchef, einer Sachbearbeiterin
-bzw. einem Sachbearbeiter für Arbeitsbewertung des Personalamts 3)
-und einer oder einem unabhängigen Sachverständigen aus der kantonalen Verwaltung zusammen. In den Bewertungsgruppen müssen beide Geschlechter vertreten sein. Das Personalamt 4) unterbreitet in Absprache mit den Departementen dem Regierungsrat entsprechende
-Wahlvorschläge.
-2
-Die Bewertungsgruppen bearbeiten Einreihungsanträge für Funktionen, die in die Lohnklassen 1 bis 17 eingereiht werden sollen.
-3
-Sie prüfen Anträge und Stellungnahmen der Personalabteilungen
-unter Berücksichtigung der Grundsätze der Arbeitsbewertung, veranlassen notwendige Änderungen und Ergänzungen und leiten die Einreihungsanträge an den Regierungsrat weiter.
+Die Bewertungsgruppe setzt sich zusammen aus der Leiterin oder
+dem Leiter Vergütungsmanagement, der zuständigen Sachbearbeiterin oder dem zuständigen Sachbearbeiter Vergütungsmanagement,
+zwei dezentralen Personalleitenden und einer oder einem dezentralen
+Personalleitenden als Ersatzmitglied. In der Bewertungsgruppe sollen
+möglichst beide Geschlechter vertreten sein. 17)
 1
+
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+13)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+14)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+15)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+16)
+Eingefügt am 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+17)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+10)
+11)
+12)
+
+2
+
+Einreihungsverordnung
+
+164.150
+
+Die dezentralen Personalleitenden bestimmen ihre Vertreterinnen
+und Vertreter. 18)
+3
+Die dezentralen Personalleitenden treten bei der Behandlung von
+Geschäften aus ihrem Departement in den Ausstand und werden
+durch das Ersatzmitglied ersetzt. 19)
+4
+Stimmberechtigt sind alle vier Mitglieder der Bewertungsgruppe. Die
+Leiterin oder der Leiter Vergütungsmanagement leitet die Bewertungsgruppe und hat bei Stimmengleichheit den Stichentscheid. 20)
+2
 
 § 6.
 
-Kadergruppe
+Einreihungsantrag durch die Leitung der Bewertungsgruppe 21)
 
-Der Regierungsrat wählt auf Antrag des Personalamts 5) eine geschlechterparitätisch zusammengesetzte Kadergruppe. Sie besteht aus
-sechs Kaderangehörigen der kantonalen Verwaltung; der Chef bzw.
-die Chefin des Personalamts 6) präsidiert die Arbeitsgruppe.
+Die Leiterin oder der Leiter Vergütungsmanagement stellt dem Regierungsrat Antrag auf Einreihung der Stelle. 22)
 2
-Die Kadergruppe bearbeitet Einreihungsanträge für Funktionen, die
-in die Lohnklassen 18 bis 28 eingereiht werden sollen.
+… 23)
 3
-Die Kadergruppe bearbeitet die Anträge wie die Bewertungsgruppen gemäss § 5 Abs. 3 dieser Verordnung.
+… 24)
 4
-Das Personalamt 7) führt das Sekretariat der Kadergruppe.
+… 25)
 1
 
 § 7.
 
 Einreihungsentscheid
 
-Der Regierungsrat entscheidet über die Einreihung aller Funktionen
-der kantonalen Verwaltung.
+Der Regierungsrat entscheidet über die Einreihung aller Stellen der
+kantonalen Verwaltung. 26)
+2
+… 27)
 1
-
-§ 3 Abs. 5: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998
-in «Zentraler Personaldienst».
-§ 5 Abs. 1: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998
-in «Zentraler Personaldienst».
-4)
-§ 5 Abs. 1: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998
-in «Zentraler Personaldienst».
-5)
-§ 6 Abs. 1: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998
-in «Zentraler Personaldienst».
-6)
-§ 6 Abs. 1: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998
-in «Zentraler Personaldienst».
-7)
-§ 6 Abs. 4: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998
-in «Zentraler Personaldienst».
-2)
-
-3)
-
-2
-
-164.150
-
-Einreihungsverordnung
-
-Bestehen bei der Ersteinreihung von Funktionen Differenzen zwischen dem Einreihungsantrag des zuständigen Departements und der
-Bewertungs- oder Kadergruppe, so wird vor dem Entscheid des Regierungsrates eine Stellungnahme der Begutachtungskommission der
-Paritätischen Kommission für Personalangelegenheiten eingeholt.
-2
 
 § 8.
 
-Rechtsmittel bei Neueinreihungen
+Rechtsmittel bei Stelleneinreihungen 28)
 
 Verfügungen, welche Neueinreihungen betreffen, können innert 30
-Tagen von der Funktionsinhaberin bzw. dem Funktionsinhaber oder
-der bzw. dem zuständigen Vorgesetzten mit Einsprache beim Regierungsrat angefochten werden. Dieser entscheidet nach Anhören der
-Begutachtungskommission der Paritätischen Kommission für Personalangelegenheiten.
+Tagen von der Stelleninhaberin bzw. dem Stelleninhaber oder der
+bzw. dem zuständigen Vorgesetzten mit Einsprache beim Regierungsrat angefochten werden. Dieser entscheidet nach Anhören der Begutachtungskommission der Paritätischen Kommission für Personalangelegenheiten. 29)
 2
 In gleicher Weise kann über die Ablehnung, das Verfahren der Neueinreihung durchzuführen, der Entscheid des Regierungsrats verlangt
 werden.
+1
+
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+Eingefügt am 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+21)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+22)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+23)
+Aufgehoben am 27. Januar 2015, wirksam seit 1. Februar 2015 (KB
+31.01.2015)
+24)
+Aufgehoben am 27. Januar 2015, wirksam seit 1. Februar 2015 (KB
+31.01.2015)
+25)
+Aufgehoben am 27. Januar 2015, wirksam seit 1. Februar 2015 (KB
+31.01.2015)
+26)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+27)
+Aufgehoben am 27. Januar 2015, wirksam seit 1. Februar 2015 (KB
+31.01.2015)
+28)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+29)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+18)
+19)
+
+20)
+
+3
+
+164.150
+
+Staatspersonal: Lohn und Entschädigungen
+
+Verfügungen, welche die Ersteinreihung einer Stelle betreffen, können von der Stelleninhaberin bzw. dem Stelleninhaber mit Einsprache
+beim Regierungsrat angefochten werden, sofern die vorgesehene
+Lohnklasse bei Abschluss des Arbeitsvertrages noch nicht festgestanden hat. 30)
+4
+Eine Einsprache hat keine aufschiebende Wirkung. 31)
+3
+
+§ 8a. 32)
+
+Überprüfung der Stellenbeschreibung
+
+Die dezentralen Personalabteilungen sind verpflichtet, bei Reorganisationen und Wiederbesetzungen in Absprache mit der oder dem Vorgesetzten die Stellenbeschreibungen auf ihre Aktualität zu überprüfen.
+2
+Die Stellenbeschreibung ist nach Rücksprache mit mindestens einer
+Stelleninhaberin oder einem Stelleninhaber anzupassen und zur Neubewertung vorzulegen, wenn sich der Schwierigkeitsgrad der Stelle
+durch eine inhaltliche Änderung erheblich erhöht oder gesenkt hat.
 1
 
 2. Abschnitt
@@ -163,26 +251,23 @@ werden.
 
 Einstufung bei Eintritt in den Staatsdienst
 
-Die zuständigen Personalchefinnen und Personalchefs nehmen die
-Einstufungen von Mitarbeiterinnen und Mitarbeitern vor, die Funktionen der Lohnklassen 1 bis 17 besetzen.
+Die zuständige dezentrale Personalabteilung nimmt die Einstufungen von Mitarbeiterinnen und Mitarbeitern vor. 33)
 2
-Über die Einstufung von Mitarbeiterinnen und Mitarbeitern auf
-Funktionen der Lohnklassen 18 bis 28 entscheidet der Regierungsrat
-auf Antrag der zuständigen Departemente.
+Beginnt ein Anstellungsverhältnis spätestens am 1. Juli, wird der ordentliche Stufenverlauf im folgenden Jahr gewährt. Bei einem späteren Beginn erst im darauf folgenden Jahr. 34)
 3
-Bei maximal auf ein Jahr befristeten Arbeitsverhältnissen erfolgt die
-Einstufung durch das zuständige Departement in Absprache mit dem
-Personalamt 8).
+… 35)
 1
 
 § 10.
 
-Einstufung nach Lebensalter bei Funktionen ohne Ausbildungsvoraussetzungen
+Einstufung nach Lebensalter bei Stellen ohne Ausbildungsvoraussetzungen 36)
 
 Bei Eintritt in den Staatsdienst werden die Mitarbeiterinnen und
-Mitarbeiter in Funktionen, welche nach den massgebenden Modellumschreibungen keine Ausbildungsvoraussetzungen benötigen, wie
-folgt nach Lebensalter eingestuft:
+Mitarbeiter in Stellen, welche nach den massgebenden Modellumschreibungen keine Ausbildungsvoraussetzungen benötigen, wie folgt
+nach Lebensalter eingestuft:
 1
+
+37)
 
 Lebensalter
 
@@ -192,6 +277,34 @@ Lohnstufe
 
 spezielle Regelung für Jugendliche
 
+Eingefügt am 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+Eingefügt am 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+32)
+Eingefügt am 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+33)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+34)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+35)
+Aufgehoben am 27. Januar 2015, wirksam seit 1. Februar 2015 (KB
+31.01.2015)
+36)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+37)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+30)
+31)
+
+4
+
+164.150
+
+Einreihungsverordnung
+
+Lebensalter
+
+Lohnstufe
+
 18–20
 
 Anlaufstufe C
@@ -199,21 +312,6 @@ Anlaufstufe C
 bis 23
 
 1
-
-8)
-
-§ 9 Abs. 3: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998
-in «Zentraler Personaldienst».
-
-3
-
-164.150
-
-Staatspersonal: Lohn und Entschädigungen
-
-Lebensalter
-
-Lohnstufe
 
 bis 26
 
@@ -261,96 +359,35 @@ bis 53
 
 Mitarbeiterinnen und Mitarbeiter mit einer Unterhaltspflicht werden, unter Berücksichtigung der Familien- und Unterhaltszulagen, in
 der Lohnstufe soweit angehoben, dass sie bei einer Vollbeschäftigung
-eine Einkommensuntergrenze von brutto CHF 4'000 pro Monat erreichen. In der Folge wird der Stufenverlauf eingefroren, bis die gewährte Lohnstufe regulär erreicht wird. 9)
+eine Einkommensuntergrenze von brutto CHF 4'000 pro Monat erreichen. In der Folge wird der Stufenverlauf eingefroren, bis die gewährte Lohnstufe regulär erreicht wird. 38)
 2
 
 § 11.
 
-Funktionen mit Ausbildungsvoraussetzungen
+Stellen mit Ausbildungsvoraussetzungen 39)
 
-Für Inhaberinnen und Inhaber von Funktionen, deren massgebende
-Modellumschreibungen bestimmte Ausbildungsvoraussetzungen anführen, wird ein Profilvergleich nach Weisung des Personalamts 10) erstellt. Dieser umfasst die vorausgesetzte Ausbildung und Erfahrung.
+Für Inhaberinnen und Inhaber von Stellen, deren massgebende Modellumschreibungen bestimmte Ausbildungsvoraussetzungen anführen, wird ein Profilvergleich nach einer Richtlinie des Zentralen Personaldienstes erstellt. 40)
 1
 
-§ 12. 11)
+§ 12. 41)
 
 Anrechnung von berufsförderlicher Erfahrung bei der
 Einstufung
 
-Berufserfahrung, die im gleichen Beruf erworben worden ist, wie er
-in der kantonalen Verwaltung ausgeübt werden soll, wird für die Einstufung voll angerechnet.
-2
-Erfahrung aus einer verwandten oder niveaugerechten beruflichen
-Tätigkeit oder aus einer anderen berufsförderlichen Tätigkeit, einschliesslich Erfahrung aus Familienarbeit, wird für alle Funktionen zu
-mindestens 10 Prozent und zu höchstens 66 Prozent angerechnet.
-3
-Erfahrung aus Familienarbeit wird für Funktionen im Erziehungsund Pflegebereich zu mindestens 33 Prozent und zu höchstens 66 Prozent angerechnet.
+Berufserfahrung, die in einer gleichen beruflichen Tätigkeit erworben worden ist, wie sie in der kantonalen Verwaltung ausgeübt werden soll, wird für die Einstufung voll angerechnet. 42)
 1
 
 § 10 Abs. 2 beigefügt durch RRB vom 7. 8. 2012 (wirksam seit 12. 8. 2012).
-§ 11: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in
-«Zentraler Personaldienst».
-11)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+41)
 § 12 samt Titel in der Fassung des RRB vom 8. 8. 2000 (wirksam seit 1. 9.
 2000, publiziert am 27. 9. 2000).
-9)
-
-10)
-
-4
-
-Einreihungsverordnung
-
-164.150
-
-§ 13.
-Fehlt einer Stellenbewerberin oder einem Stellenbewerber die von
-der massgebenden Modellumschreibung vorausgesetzte Ausbildung,
-so kann diese nach Weisung des Personalamts 12) mit Berufserfahrung
-kompensiert werden.
-2
-Überschiessende Ausbildung, die in einem näheren Zusammenhang
-mit der in der kantonalen Verwaltung auszuübenden Tätigkeit steht,
-kann für die Einstufung als Erfahrung angerechnet werden.
-1
-
-§ 14. 13)
-
-Einstell-Lohn
-
-Für Mitarbeiterinnen und Mitarbeiter, die das für ihre Funktion
-massgebende Anforderungsprofil noch nicht erfüllen, kann ein Einstell-Lohn – in der Regel für längstens drei Jahre – festgesetzt werden. Dieser kann unterhalb der gemäss Modellumschreibung zutreffenden Lohnklasse liegen.
-1
-
-§ 15.
-
-Einstufung bei Funktionswechsel
-
-Übernimmt eine Mitarbeiterin oder ein Mitarbeiter eine Funktion,
-die in einer höheren oder tieferen Lohnklasse als die bisher innegehabte Funktion eingereiht ist, so erfolgt die Einstufung gemäss §§ 9–
-14 dieser Verordnung.
-2
-Für die Regelung des unverschuldeten Stellenwechsels wird auf § 12
-des Lohngesetzes verwiesen.
-1
-
-§ 16.
-
-Einstufung bei Beförderung
-
-Übernimmt eine Mitarbeiterin oder ein Mitarbeiter eine Funktion,
-die in einem unmittelbaren Zusammenhang mit der bisher von ihr
-bzw. ihm besetzten Funktion steht, so entfällt das in § 15 Abs. 1 angeführte Einstufungsverfahren. Diese Mitarbeiterinnen und Mitarbeiter
-werden pro zusätzliche Lohnklasse um je eine Frankenstufe zurückgenommen.
-2
-Wo eine Beförderung nach dieser Regel zu einer Lohneinbusse führen würde, erfolgt die Einstufung in die nächste, über der bisher massgebenden Franken-Stufe liegende Franken-Stufe der neuen Lohnklasse.
-1
-
-§ 13 Abs. 1: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998
-in «Zentraler Personaldienst».
-13)
-§ 14 in der Fassung des RRB vom 12. 12. 2000 (wirksam seit 1. 1. 2001).
-12)
+42)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+38)
+39)
+40)
 
 5
 
@@ -358,23 +395,132 @@ in «Zentraler Personaldienst».
 
 Staatspersonal: Lohn und Entschädigungen
 
+Erfahrung aus einer verwandten oder niveaugerechten beruflichen
+Tätigkeit oder aus einer anderen berufsförderlichen Tätigkeit, einschliesslich Erfahrung aus Familienarbeit, wird für alle Stellen zu mindestens 10 Prozent und zu höchstens 66 Prozent angerechnet. 43)
+3
+Erfahrung aus Familienarbeit wird für Funktionen im Erziehungsund Pflegebereich zu mindestens 33 Prozent und zu höchstens 66 Prozent angerechnet. 44)
+2
+
+§ 13.
+Fehlt einer Stellenbewerberin oder einem Stellenbewerber für die in
+der kantonalen Verwaltung auszuübende Tätigkeit die vorausgesetzte
+Ausbildung, so kann diese gemäss den Vorgaben des Zentralen Personaldienstes mit Berufserfahrung, berufsförderlicher Tätigkeit und Familienarbeit kompensiert werden. 45)
+2
+Überschiessende Ausbildung, die in einem näheren Zusammenhang
+mit der in der kantonalen Verwaltung auszuübenden Tätigkeit steht,
+kann für die Einstufung als Erfahrung angerechnet werden.
+1
+
+§ 14. 46)
+
+Einstell-Lohn
+
+Für Mitarbeiterinnen und Mitarbeiter, die das für ihre Stelle massgebende Anforderungsprofil noch nicht erfüllen, kann ein Einstell-Lohn
+– in der Regel für längstens drei Jahre – festgesetzt werden. Dieser liegt unterhalb der gemäss Einreihung der Stelle zutreffenden
+Lohnklasse. 47)
+1
+
+§ 15.
+
+Einstufung bei der Übernahme einer neuen Stelle 48)
+
+Wenn eine Mitarbeiterin oder ein Mitarbeiter eine neue Stelle übernimmt, erfolgt die Einstufung gemäss §§ 9–14 dieser Verordnung. Vorbehalten bleibt § 16. 49)
+2
+Bei der Übernahme einer neuen Stelle gestützt auf § 12 Abs. 3 des
+Personalgesetzes besteht Anspruch auf Frankenbesitzstand. 50)
+1
+
+§ 16.
+
+Einstufung bei Beförderung
+
+Eine Beförderung liegt vor, wenn eine Mitarbeiterin oder ein Mitarbeiter eine Stelle übernimmt, deren Aufgaben mit den bisherigen verwandt sind und deren Einreihung nicht mehr als zwei Lohnklassen
+über der Einreihung der bisherigen Stelle liegt. 51)
+1
+
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+§ 12 Abs. 3 in der Fassung des RRB vom 8. 8. 2000 (wirksam seit 1. 9. 2000,
+publiziert am 27. 9. 2000).
+45)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+46)
+§ 14 in der Fassung des RRB vom 12. 12. 2000 (wirksam seit 1. 1. 2001).
+47)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+48)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+49)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+50)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+51)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+43)
+44)
+
+6
+
+Einreihungsverordnung
+
+164.150
+
+Bei einer Beförderung entfällt das in § 15 Abs. 1 angeführte Einstufungsverfahren. Von der bisherigen Lohnstufe der Mitarbeiterin oder
+des Mitarbeiters wird pro zusätzliche Lohnklasse eine Jahresstufe in
+Abzug gebracht. 52)
+2
+Wo eine Beförderung nach dieser Regel zu einer Lohneinbusse führen würde, erfolgt die Einstufung in die nächste, über der bisher
+massgebenden Franken-Stufe liegende Franken-Stufe der neuen
+Lohnklasse.
+1bis
+
+§ 16a. 53)
+
+Einstufung bei Neubewertung einer Stelle
+
+Führt die Neubewertung einer Stelle in eine höhere Lohnklasse, erfolgt die Einstufung gemäss § 16 Abs. 1bis dieser Verordnung.
+2
+Führt die Neubewertung einer Stelle in eine tiefere Lohnklasse, wird
+der bisherigen Lohnstufe der Mitarbeiterin oder des Mitarbeiters pro
+tiefere Lohnklasse eine Jahresstufe zusätzlich hinzugerechnet. Es besteht Anspruch auf Frankenbesitzstand.
+1
+
+§ 16b. 54)
+
+Frankenbesitzstand
+
+Mit dem Frankenbesitzstand wird der Mitarbeiterin oder dem Mitarbeiter der Frankenbetrag der bisherigen Einreihung und Einstufung
+garantiert.
+2
+Die Mitarbeiterin oder der Mitarbeiter erhält zur Gewährung des
+bisherigen Lohnanspruches einen besitzstandswahrenden Lohnbestandteil, welcher durch den Stufenverlauf bis zur vollständigen Kompensation abgebaut wird. Die neue Stufe wird gemäss § 16a Abs. 2 dieser Verordnung festgesetzt.
+3
+Der besitzstandswahrende Lohnbestandteil wird nicht der Teuerung
+angepasst.
+1
+
 Dritter Abschnitt
 § 17.
 
 Schlussbestimmungen
 
-Das Personalamt 14) erlässt Weisungen für die Anpassung der Einstufungspraxis bei Neueinstellungen. Die Anpassung ist auf den 31. Dezember 1999 abzuschliessen.
+Das Personalamt 55) erlässt Weisungen für die Anpassung der Einstufungspraxis bei Neueinstellungen. Die Anpassung ist auf den 31. Dezember 1999 abzuschliessen.
 1
 
 § 18.
 Diese Verordnung ist zu publizieren; sie wird rückwirkend auf den 1.
-Juli 1995 wirksam. 15)
+Juli 1995 wirksam. 56)
 1
 
+Eingefügt am 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+Eingefügt am 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+Eingefügt am 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+55)
 § 17: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in
 «Zentraler Personaldienst».
-15)
+56)
 Publiziert am 25. 11. 1995.
-14)
+52)
+53)
+54)
 
-6
+7
