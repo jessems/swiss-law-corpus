@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile (LPPCi)"
 short: "LPPCi"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20150101-fr-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20150201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Loi fédérale
 sur la protection de la population et sur la protection civile
 (LPPCi)
-du 4 octobre 2002 (Etat le 1er janvier 2015)
+du 4 octobre 2002 (Etat le 1er février 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 61 de la Constitution1,
@@ -414,24 +414,39 @@ mêmes droits et obligations que les personnes astreintes.
 
 civile. En règle générale elles doivent effectuer au moins trois ans de service dans la
 protection civile.
+5 Elles sont libérées d’office de l’obligation de servir dans la protection civile à
+
+65 ans.9
 Art. 16
 
 Recrutement
 
-L’armée et la protection civile procèdent à un recrutement commun.
+1 L’armée et la protection civile procèdent à un recrutement commun.
+2 Les conscrits qui répondent à l’une des conditions suivantes ne sont pas recrutés:
+
+a.
+
+leur présence au sein de l’armée est incompatible avec les impératifs du service militaire parce qu’ils ont été condamnés au sens de l’art. 21, al. 1, de la
+loi du 3 février 1995 sur l’armée10;
+
+b.
+
+ils ne satisfont pas aux exigences du service militaire pour des raisons psychiques, dans la mesure où ils présentent des signes permettant de conclure à
+un risque de violence.11
+
 Art. 17
 
-Incorporation des personnes astreintes9
+Incorporation des personnes astreintes12
 
 1 Les personnes astreintes sont en principe à la disposition du canton où elles sont
 
 domiciliées.
 2 Les personnes astreintes peuvent, en accord avec les cantons concernés, être incor-
 
-porées dans un autre canton que leur canton de domicile. 10
-3 Le canton de domicile statue sur l’incorporation des personnes astreintes. 11
+porées dans un autre canton que leur canton de domicile.13
+3 Le canton de domicile statue sur l’incorporation des personnes astreintes.14
 
-Art. 1812
+Art. 1815
 
 Personnel de réserve
 
@@ -440,11 +455,39 @@ Personnel de réserve
 cantons peuvent incorporer les personnes astreintes dans le personnel de
 réserve.
 
+9
+10
+11
+12
+13
+14
+15
+
+6
+
+Introduit par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015
+(RO 2015 187; FF 2013 1875).
+RS 510.10
+Introduit par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015
+(RO 2015 187; FF 2013 1875).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+
+Protection de la population et protection civile. LF
+
+520.1
+
 2 Les personnes incorporées dans le personnel de réserve ne reçoivent pas néces-
 
 sairement une instruction et ne peuvent opposer un droit à effectuer un service de
 protection civile.
-Art. 1913
+Art. 1916
 Art. 20
 
 Libération anticipée
@@ -455,30 +498,7 @@ libérées à titre anticipé de l’obligation de servir dans la protection civ
 2 Le Conseil fédéral règle la procédure.
 3 Les cantons statuent sur la libération anticipée.
 
-9
-10
-11
-12
-13
-
-6
-
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-Abrogé par le ch. I de la LF du 17 juin 2011, avec effet au 1er janv. 2012 (RO 2011 5891;
-FF 2010 5489).
-
-Protection de la population et protection civile. LF
-
-Art. 2114
-
-520.1
+Art. 2117
 
 Exclusion
 
@@ -514,7 +534,24 @@ Allocation pour perte de gain
 Les personnes qui effectuent un service de protection civile ont droit à une allocation
 pour perte de gain, conformément à la loi fédérale du 25 septembre 1952 sur le
 régime des allocations pour perte de gain en faveur des personnes servant dans
-l’armée, dans le service civil ou dans la protection civile15.
+l’armée, dans le service civil ou dans la protection civile18.
+
+16
+17
+18
+
+Abrogé par le ch. I de la LF du 17 juin 2011, avec effet au 1er janv. 2012 (RO 2011 5891;
+FF 2010 5489).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+RS 834.1
+
+7
+
+520.1
+
+Protection de la population et protection civile
+
 Art. 24
 
 Taxe d’exemption de l’obligation de servir
@@ -523,31 +560,13 @@ La totalité des services d’instruction et des interventions donnant droit à 
 à une allocation pour perte de gain, qui sont effectués par les personnes servant dans
 la protection civile, est prise en compte dans le calcul du montant de la taxe
 d’exemption au sens de la loi fédérale du 12 juin 1959 sur la taxe d’exemption de
-l’obligation de servir16.
+l’obligation de servir19.
 Art. 25
 
 Assurance
 
-Les personnes qui effectuent un service de protection civile sont assurées conformément à la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)17.
-
-14
-15
-16
-17
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-RS 834.1
-RS 661
-RS 833.1
-
-7
-
-520.1
-
-Protection de la population et protection civile
-
-Art. 25a18
+Les personnes qui effectuent un service de protection civile sont assurées conformément à la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)20.
+Art. 25a21
 
 Durée des services de protection civile
 
@@ -565,13 +584,13 @@ obligations hors du service, notamment exécuter les travaux inhérents à la pr
 
 Section 3
 
-Convocation et tenue des contrôles
+Convocation et contrôles22
 
 Art. 27
 
 Convocation en vue d’interventions en cas de catastrophe,
 en situation d’urgence, en cas de conflit armé ou pour des travaux
-de remise en état19
+de remise en état23
 
 1 Les personnes astreintes peuvent être convoquées par le Conseil fédéral:
 
@@ -580,56 +599,56 @@ a.
 en cas de catastrophe ou en situation d’urgence touchant plusieurs cantons
 ou l’ensemble du pays;
 
-b.20 en cas de catastrophe ou en situation d’urgence touchant une région étrangère limitrophe;
-c.
-
-en cas de conflit armé;
-
-d.
-
-...21.
-
-2 Elles peuvent être convoquées par un canton:
-
-a.22 en cas de catastrophe ou en situation d’urgence touchant le territoire cantonal, d’autres cantons ou une région étrangère limitrophe;
-
-18
+b.24 en cas de catastrophe ou en situation d’urgence touchant une région étrangère limitrophe;
 19
 20
 21
 22
 23
+24
 
 8
 
+RS 661
+RS 833.1
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+Nouvelle teneur selon le ch. I de la LF du 27 sept. 2013, en vigueur depuis le
+1er fév. 2015 (RO 2015 187; FF 2013 1875).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+
+Protection de la population et protection civile. LF
+
+c.
+
+520.1
+
+en cas de conflit armé;
+
+d.25 …
+2 Elles peuvent être convoquées par un canton:
+
+a.26 en cas de catastrophe ou en situation d’urgence touchant le territoire cantonal, d’autres cantons ou une région étrangère limitrophe;
 b.
 
 pour des travaux de remise en état;
 
-c.
+c.27
 
-...23.
+…
 
-Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Abrogée par le ch. I de la LF du 17 juin 2011, avec effet au 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Abrogée par le ch. I de la LF du 17 juin 2011, avec effet au 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
+2bis Les interventions pour des travaux de remise en état doivent s’achever trois ans
 
-Protection de la population et protection civile. LF
+au plus après l’événement. Une personne astreinte ne peut pas être convoquée pour
+plus de 21 jours par an pour ce type de travaux. Le délai de réalisation des travaux et
+la durée maximale des interventions effectuées par les personnes astreintes peuvent
+exceptionnellement être prolongés. Le Conseil fédéral fixe les critères.28
+3 Les cantons règlent les modalités de la convocation.29
 
-520.1
-
-3 Les cantons règlent les modalités de la convocation.24
-
-Art. 27a25
+Art. 27a30
 
 Convocation en vue d’interventions en faveur de la collectivité
 
@@ -649,13 +668,88 @@ communale.
 3 La convocation doit parvenir aux personnes astreintes au moins 42 jours avant le
 
 début de l’intervention.
-4 Les cantons règlent les modalités de la convocation.
+4 Le Conseil fédéral règle les conditions et la procédure d’autorisation des interven-
 
-Art. 28
+tions.31
+5 Les cantons règlent les modalités de la convocation.32
 
-Tenue des contrôles
+25
+26
+27
+28
+29
+30
+31
+32
 
-La tenue des contrôles concernant les personnes astreintes incombe aux cantons.
+Abrogée par le ch. I de la LF du 17 juin 2011, avec effet au 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+Abrogée par le ch. I de la LF du 17 juin 2011, avec effet au 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+Introduit par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015
+(RO 2015 187; FF 2013 1875).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+Introduit par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015
+(RO 2015 187; FF 2013 1875).
+Anciennement al. 4.
+
+9
+
+520.1
+
+Protection de la population et protection civile
+
+Art. 2833
+
+Contrôles
+
+1 Les cantons mènent les contrôles concernant les personnes astreintes.
+2 L’Office fédéral de la protection de la population (OFPP) surveille:
+
+a.
+
+le respect des durées maximales fixées aux art. 25a, 27, al. 2bis, 27a, al. 2, et
+33 à 36 et du délai fixé à l’art. 27, al. 2bis;
+
+b.
+
+la compatibilité des travaux de remise en état au sens de l’art. 27, al. 2, let. b,
+qui ne peuvent être achevés dans les trois mois suivant l’événement et des
+interventions en faveur de la collectivité au sens de l’art. 27a, al. 1, let. b,
+avec le but et les tâches de la protection civile.
+
+3 Les cantons informent l’OFPP avant d’effectuer les travaux et interventions sui-
+
+vants:
+a.
+
+travaux de remise en état qui ne pourront être achevés dans les trois mois
+suivant l’événement;
+
+b.
+
+interventions en faveur de la collectivité.
+
+4 En cas de dépassement des durées maximales fixées aux art. 25a, 27, al. 2bis, 27a,
+
+al. 2, et 33 à 36, l’OFPP ordonne au canton concerné de ne plus convoquer les
+personnes en question et informe la Centrale de compensation.
+5 En cas de non-respect du délai fixé à l’art. 27, al. 2bis, l’OFPP ordonne au canton
+
+concerné de ne pas effectuer les travaux de remise en état.
+6 Si les travaux de remise en état ou l’intervention en faveur de la collectivité ne sont
+
+pas compatibles avec le but et les tâches de la protection civile, l’OFPP ordonne au
+canton concerné de ne pas les effectuer ou de procéder aux ajustements nécessaires.
+7 Le Conseil fédéral règle la procédure de surveillance. Il définit en particulier le
+
+délai d’information de l’OFPP au sens de l’al. 3 et le délai de réponse de celui-ci
+dans les cas visés aux al. 4 à 6.
 
 Chapitre 2
 
@@ -670,8 +764,22 @@ Particuliers
 crites.
 2 Quiconque fournit de l’aide lors d’une intervention de la protection civile est
 
-assuré conformément à la LAM26.
+assuré conformément à la LAM34.
+
+33
+34
+
+10
+
+Nouvelle teneur selon le ch. I de la LF du 27 sept. 2013, en vigueur depuis le
+1er fév. 2015 (RO 2015 187; FF 2013 1875).
+RS 833.1
+
+Protection de la population et protection civile. LF
+
 Art. 30
+
+520.1
 
 Propriétaires d’immeubles et locataires
 
@@ -687,22 +795,7 @@ Mise à contribution de la propriété en temps de paix
 
 Les propriétaires et les locataires sont tenus de tolérer sur leurs biens-fonds les installations techniques servant à la protection civile. Un dédommagement approprié
 leur est versé en cas de moins-value de ces biens-fonds.
-24
-25
-26
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-RS 833.1
-
-9
-
-520.1
 Art. 32
-
-Protection de la population et protection civile
 
 Mise à contribution de la propriété en cas de catastrophe,
 en situation d’urgence ou en cas de conflit armé
@@ -714,74 +807,78 @@ Chapitre 3
 
 Instruction au sein de la protection civile
 
-Art. 3327
+Art. 3335
 
 Instruction de base
 
-Les personnes astreintes suivent une instruction de base de 14 à 21 jours avant la fin
-de l’année durant laquelle elles atteignent 26 ans. Les personnes appelées à exercer
-une fonction de spécialiste peuvent être convoquées en vue d’une instruction complémentaire de 7 jours au plus.
-Art. 3428
+1 Les personnes astreintes incorporées après le recrutement suivent une instruction
+
+de base de 10 à 19 jours avant la fin de l’année durant laquelle elles atteignent l’âge
+de 26 ans. Celles qui sont appelées à exercer une fonction de spécialiste peuvent au
+surplus être convoquées pour suivre une instruction complémentaire de 5 jours au
+plus.
+2 Les personnes astreintes ne disposant pas d’une instruction de base qui sont incor-
+
+porées à la réserve peuvent être convoquées pour suivre cette instruction de base
+jusqu’à la fin de l’année durant laquelle elles atteignent l’âge de 30 ans.
+3 Les personnes naturalisées après l’âge de 25 ans sont annoncées au recrutement par
+
+le canton. Elles effectuent l’instruction de base avant la fin de l’année durant
+laquelle elles atteignent l’âge de 30 ans.
+4 Les personnes qui accomplissent le service de protection civile sur une base volon-
+
+taire effectuent l’instruction de base au plus tard trois ans après le recrutement.
+Lorsque la personne dispose d’une formation équivalente, le canton décide si elle
+doit effectuer l’instruction de base.
+
+35
+
+Nouvelle teneur selon le ch. I de la LF du 27 sept. 2013, en vigueur depuis le
+1er fév. 2015 (RO 2015 187; FF 2013 1875).
+
+11
+
+520.1
+Art. 3436
+
+Protection de la population et protection civile
 
 Instruction des cadres
 
 1 Les personnes astreintes appelées à exercer une fonction de commandant suivent
 
-un cours de commandement de 21 à 28 jours. Elles sont convoquées 14 jours par la
-Confédération et de 7 à 14 jours par les cantons. Les cantons supportent les coûts qui
-leur incombent.
+un cours de commandement de 15 à 24 jours. Elles sont convoquées pour 10 à
+12 jours par la Confédération et pour 5 à 12 jours par les cantons. Les cantons supportent leurs propres frais.
 2 Les personnes astreintes appelées à exercer une autre fonction de cadre suivent un
 
-cours de cadres de 7 à 14 jours.
-Art. 3529
+cours de cadres de 5 à 12 jours.
+Art. 3537
 
-Perfectionnement
+Cours de perfectionnement
 
-1 Les personnes astreintes qui exercent une fonction de cadre ou de spécialiste
+1 Les personnes astreintes qui exercent une fonction de cadre ou de spécialiste et
 
-peuvent être convoquées à des cours de perfectionnement de 14 jours au plus dans
-un délai de quatre ans.
-2 Les personnes astreintes visées à l’art. 39, al. 2, peuvent être convoquées dans le
+celles qui sont affectées à une fonction de préposé au matériel ou aux constructions
+peuvent être convoquées à des cours de perfectionnement de 12 jours au plus sur une
+période de quatre ans.
+2 Les personnes astreintes visées à l’art. 39, al. 2, peuvent être convoquées par les
 
-même délai par les cantons à des cours de perfectionnement de 7 jours au plus.30 Les
-cantons supportent les coûts qui leur incombent.
-Art. 3631
+cantons pendant leurs cours de perfectionnement au sens de l’al. 1 pour 5 jours au
+plus. Les cantons supportent leurs propre frais.
+Art. 3638
 
 Cours de répétition
 
 1 Après l’instruction de base, les personnes astreintes sont convoquées chaque année
 
 à des cours de répétition de 2 à 7 jours.
+2 Les commandants et leurs suppléants peuvent être convoqués chaque année pour
 
-27
-28
-29
-30
-31
-
-10
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-RO 2012 335
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-
-Protection de la population et protection civile. LF
-
-520.1
-
-2 Les commandants et leurs suppléants peuvent au surplus être convoqués chaque
-
-année à 21 jours de cours au plus.
+19 jours supplémentaires au plus.39
 3 Les personnes astreintes qui exercent une autre fonction de cadre ou une fonction
 
 de spécialiste peuvent au surplus être convoquées chaque année à 14 jours de cours
-au plus.
+au plus.40
 4 Les cours de répétition peuvent aussi être effectués dans une région étrangère
 
 limitrophe.
@@ -795,16 +892,37 @@ accomplir des services dans l’administration de la protection civile.
 2 Les services accomplis dans l’administration de la protection civile sont considérés
 
 comme des cours de répétition au sens de l’art. 36.
+36
+37
+38
+39
+40
+
+12
+
+Nouvelle teneur selon le ch. I de la LF du 27 sept. 2013, en vigueur depuis le
+1er fév. 2015 (RO 2015 187; FF 2013 1875).
+Nouvelle teneur selon le ch. I de la LF du 27 sept. 2013, en vigueur depuis le
+1er fév. 2015 (RO 2015 187; FF 2013 1875).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+Nouvelle teneur selon le ch. I de la LF du 27 sept. 2013, en vigueur depuis le
+1er fév. 2015 (RO 2015 187; FF 2013 1875).
+Nouvelle teneur selon le ch. I de la LF du 27 sept. 2013, en vigueur depuis le
+1er fév. 2015 (RO 2015 187; FF 2013 1875).
+
+Protection de la population et protection civile. LF
+
 Art. 38
+
+520.1
 
 Convocation aux services d’instruction
 
 1 Les cantons règlent la convocation aux services d’instruction prévus aux art. 33 à
 
 37.
-2 L’Office fédéral de la protection de la population (OFPP) règle la convocation aux
-
-services d’instruction prévus à l’art. 39, al. 2.32
+2 L’OFPP règle la convocation aux services d’instruction prévus à l’art. 39, al. 2.41
 3 La convocation doit parvenir aux personnes astreintes au moins six semaines avant
 
 le début du service.
@@ -820,7 +938,7 @@ Soutien apporté par la Confédération
 saires à une instruction uniforme.
 2 Elle forme les commandants, leurs suppléants, les autres cadres et certains spécia-
 
-listes de l’aide à la conduite et de la protection des biens culturels.33
+listes de l’aide à la conduite et de la protection des biens culturels.42
 3 Elle peut convenir avec les cantons de l’organisation de cours d’instruction. Les
 
 frais liés aux cours d’instruction relevant du domaine de compétence des cantons
@@ -832,20 +950,6 @@ Formation du personnel d’instruction
 1 La Confédération assure la formation du personnel d’instruction de la protection
 
 civile.
-32
-33
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-
-11
-
-520.1
-
-Protection de la population et protection civile
-
 2 Elle donne au personnel d’instruction des organisations partenaires l’accès aux
 
 cours de formation.
@@ -865,13 +969,28 @@ fins étrangères à leur destination première ou aliénés, les subventions f�
 
 velles structures d’organisation, les subventions fédérales ne doivent pas être remboursées, à l’exception de celles qui ont servi à financer l’acquisition du terrain,
 pour autant que l’aliénation de celui-ci rapporte un bénéfice.
+
+41
+42
+
+Nouvelle teneur selon le ch. I de la LF du 27 sept. 2013, en vigueur depuis le
+1er fév. 2015 (RO 2015 187; FF 2013 1875).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+
+13
+
+520.1
+
+Protection de la population et protection civile
+
 3 Les cantons annoncent la désaffectation de centres d’instruction de la protection
 
-civile à l’OFPP.34
+civile à l’OFPP.43
 
 Chapitre 4
 
-Systèmes d’alarme et de télématique, matériel35
+Systèmes d’alarme et de télématique, matériel44
 
 Art. 43
 
@@ -896,40 +1015,19 @@ d.
 
 du matériel standardisé de la protection civile.
 
-2 Le Conseil fédéral fixe la nature et la quantité du matériel standardisé.36
+2 Le Conseil fédéral fixe la nature et la quantité du matériel standardisé.45
 
-Art. 43a37
+Art. 43a46
 
 Cantons
 
 1 Les cantons sont responsables du matériel d’intervention et de l’équipement per-
 
 sonnel des personnes astreintes.
-
-34
-35
-36
-37
-
-12
-
-Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-
-Protection de la population et protection civile. LF
-
-520.1
-
 2 En accord avec les cantons, l’OFPP élabore des recommandations visant à garantir
-une acquisition uniforme du matériel d’intervention et de l’équipement personnel.
 
-Art. 43b38
+une acquisition uniforme du matériel d’intervention et de l’équipement personnel.
+Art. 43b47
 
 Système d’alarme-eau
 
@@ -939,7 +1037,31 @@ l’entretien et de la modernisation des installations du système d’alarme-ea
 2 Le Conseil fédéral définit les exigences techniques auxquelles doivent répondre les
 
 systèmes d’alarme-eau et les installations nécessaires.
-Art. 4439
+Art. 4448
+
+43
+44
+45
+46
+47
+48
+
+14
+
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+Abrogé par le ch. I de la LF du 17 juin 2011, avec effet au 1er janv. 2012 (RO 2011 5891;
+FF 2010 5489).
+
+Protection de la population et protection civile. LF
 
 Chapitre 5
 Section 1
@@ -951,9 +1073,11 @@ Art. 45
 
 Principe
 
+520.1
+
 Chaque habitant doit disposer d’une place protégée dans un abri situé à proximité de
 son lieu d’habitation et atteignable dans un délai raisonnable.
-Art. 4640
+Art. 4649
 
 Obligation de construire
 
@@ -971,29 +1095,8 @@ meubles et immeubles d’importance nationale à prendre ou à tolérer des mesu
 construction destinées à protéger ces biens.
 5 Le Conseil fédéral définit les exigences minimales relatives aux mesures de cons-
 
-truction destinées à protéger des biens culturels et aux abris pour biens culturels.41
-38
-39
-40
-41
-
-Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-Abrogé par le ch. I de la LF du 17 juin 2011, avec effet au 1er janv. 2012 (RO 2011 5891;
-FF 2010 5489).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Introduit par l’art. 23 de la LF du 20 juin 2014 sur la protection des biens culturels en cas
-de conflit armé, de catastrophe ou de situation d’urgence, en vigueur depuis le
-1er janv. 2015 (RO 2014 3545; FF 2013 8051).
-
-13
-
-520.1
-
-Protection de la population et protection civile
-
-Art. 4742
+truction destinées à protéger des biens culturels et aux abris pour biens culturels.50
+Art. 4751
 
 Gestion, contributions de remplacement
 
@@ -1008,6 +1111,26 @@ Le solde peut être affecté à d’autres mesures de protection civile.
 4 Le Conseil fédéral définit les grandes orientations de la gestion de la construction
 
 des abris et le montant des contributions de remplacement, dont il règle l’affectation.
+
+49
+50
+
+51
+
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+Introduit par l’art. 23 de la LF du 20 juin 2014 sur la protection des biens culturels en cas
+de conflit armé, de catastrophe ou de situation d’urgence, en vigueur depuis le
+1er janv. 2015 (RO 2014 3545; FF 2013 8051).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+
+15
+
+520.1
+
+Protection de la population et protection civile
+
 Art. 48
 
 Autorisation de construire
@@ -1018,12 +1141,12 @@ ont rendu leur décision concernant l’obligation de construire un abri.
 2 Afin de garantir le respect des prescriptions applicables à la construction d’abris,
 
 les cantons peuvent exiger des maîtres d’ouvrages qu’ils fournissent des sûretés
-Art. 48a43
+Art. 48a52
 
 Entretien
 
 L’entretien des abris incombe à leur propriétaire.
-Art. 4944
+Art. 4953
 
 Désaffectation
 
@@ -1041,13 +1164,6 @@ Art. 50
 Constructions protégées
 
 Les constructions protégées comprennent:
-
-42
-43
-44
-
-14
-
 a.
 
 les postes de commandement;
@@ -1064,25 +1180,14 @@ d.
 
 les unités d’hôpital protégées.
 
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-
-Protection de la population et protection civile. LF
-
 Art. 51
-
-520.1
 
 Confédération
 
 Afin de parvenir à un état de préparation adéquat des constructions protégées, la
 Confédération édicte des prescriptions régissant leur réalisation, leur équipement,
 leur entretien, leur modernisation et leur changement d’affectation.
-Art. 5245
+Art. 5254
 
 Cantons
 
@@ -1091,9 +1196,26 @@ Cantons
 
 modernisation des postes de commandement, des postes d’attente et des centres
 sanitaires protégés.
+52
+53
+54
+
+16
+
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+
+Protection de la population et protection civile. LF
+
+520.1
+
 3 Le Conseil fédéral définit les grandes orientations de la planification des besoins.
 
-Art. 5346
+Art. 5355
 
 Institutions dont relèvent les hôpitaux
 
@@ -1103,7 +1225,7 @@ l’équipement, de l’entretien et de la modernisation des unités d’hôpita
 2 Le Conseil fédéral définit les grandes orientations de la planification des besoins et
 
 les exigences techniques.
-Art. 5447
+Art. 5456
 Art. 55
 
 Désaffectation
@@ -1111,7 +1233,7 @@ Désaffectation
 1 Les
 
 constructions protégées ne peuvent être désaffectées qu’avec l’accord de
-l’OFPP48.
+l’OFPP57.
 
 2 Si des constructions protégées répondant aux exigences minimales (art. 56) sont
 
@@ -1122,30 +1244,7 @@ en place de nouvelles structures d’organisation, les subventions fédérales n
 pas être remboursées.
 4 Si des centres sanitaires protégés ou des unités d’hôpital protégées sont désaffec-
 
-tés, le maintien du nombre minimal de lits doit être garanti.49
-
-45
-46
-47
-48
-49
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Abrogé par le ch. I de la LF du 17 juin 2011, avec effet au 1er janv. 2012 (RO 2011 5891;
-FF 2010 5489). Il a été tenu compte de cette mod. dans tout le texte.
-Nouvelle expression selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-
-15
-
-520.1
-
-Protection de la population et protection civile
+tés, le maintien du nombre minimal de lits doit être garanti.58
 
 Section 3
 
@@ -1163,6 +1262,27 @@ Etat de préparation
 
 Les propriétaires et les possesseurs d’ouvrages de protection doivent veiller à ce que,
 sur ordre de la Confédération, ces ouvrages puissent être mis en état de fonctionner.
+
+55
+56
+57
+58
+
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+Abrogé par le ch. I de la LF du 17 juin 2011, avec effet au 1er janv. 2012 (RO 2011 5891;
+FF 2010 5489). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle expression selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+
+17
+
+520.1
+
+Protection de la population et protection civile
+
 Art. 58
 
 Exécution en cas de carence
@@ -1195,15 +1315,7 @@ de tâches de protection civile.
 civile.
 4 La forme du signe distinctif et de la carte d’identité est régie par le Protocole addi-
 
-tionnel du 8 juin 1977 aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés internationaux50 (Protocole I).
-
-50
-
-16
-
-RS 0.518.521
-
-Protection de la population et protection civile. LF
+tionnel du 8 juin 1977 aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés internationaux59 (Protocole I).
 
 Chapitre 7
 
@@ -1212,8 +1324,6 @@ Responsabilité en cas de dommages
 Art. 60
 
 Principes
-
-520.1
 
 1 La Confédération, les cantons et les communes répondent de tout dommage causé
 
@@ -1227,6 +1337,17 @@ mages dont ils sont responsables. Le Conseil fédéral règle la répartition de
 3 Les personnes lésées ne peuvent faire valoir aucune prétention envers les instruc-
 
 teurs et les personnes astreintes qui ont commis une faute.
+
+59
+
+18
+
+RS 0.518.521
+
+Protection de la population et protection civile. LF
+
+520.1
+
 4 Lors d’exercices combinés impliquant la protection civile, d’autres organisations
 
 partenaires et l’armée, la responsabilité est régie par le présent chapitre.
@@ -1238,14 +1359,14 @@ présent chapitre relatives à la responsabilité en cas de dommages ne sont pas
 légales, ces dernières priment la présente loi.
 Art. 61
 
-Action récursoire et dommages-intérêts51
+Action récursoire et dommages-intérêts60
 
 1 Si la Confédération, les cantons et les communes ont versé des dommages-intérêts,
 
 ils peuvent intenter une action récursoire contre les instructeurs et les personnes
 astreintes qui ont causé le dommage intentionnellement ou par négligence grave.
 2 Quiconque demande une intervention en faveur de la collectivité à l’échelle nationale doit indemniser la Confédération, les cantons et les communes pour les prestations fournies à des tiers en cas de sinistre et ne peut prétendre à être indemnisé par
-ces collectivités pour les dommages directs qu’il aurait subis. Les prétentions résultant de dommages causés intentionnellement ou par négligence grave sont réservées.52
+ces collectivités pour les dommages directs qu’il aurait subis. Les prétentions résultant de dommages causés intentionnellement ou par négligence grave sont réservées.61
 
 Art. 62
 
@@ -1257,20 +1378,6 @@ aux cantons et aux communes
 instructeurs et les personnes astreintes répondent du dommage qu’ils ont
 directement causé à la Confédération, aux cantons et aux communes en violant,
 intentionnellement ou par négligence grave, leurs devoirs de service.
-
-51
-52
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-
-17
-
-520.1
-
-Protection de la population et protection civile
 
 2 Ils sont responsables du matériel qui leur a été confié et répondent des dommages
 
@@ -1290,7 +1397,24 @@ Fixation des indemnités
 
 1 Les art. 42, 43, al. 1, 44, al. 1, 45 à 47, 49, 50, al. 1, et 51 à 53 du code des obliga-
 
-tions53 sont applicables par analogie lors de la fixation des indemnités.
+tions62 sont applicables par analogie lors de la fixation des indemnités.
+
+60
+61
+62
+
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+RS 220
+
+19
+
+520.1
+
+Protection de la population et protection civile
+
 2 Lorsque la responsabilité d’un instructeur ou d’une personne astreinte est engagée,
 il est tenu compte équitablement du comportement de la personne impliquée durant
 le service, de sa situation financière et du genre de service.
@@ -1326,18 +1450,7 @@ fait dommageable s’est produit.
 
 auquel s’applique, en vertu du droit pénal, un délai de prescription plus long, celui-ci
 est applicable.
-
-53
-
-18
-
-RS 220
-
-Protection de la population et protection civile. LF
-
-520.1
-
-4 Les art. 135 à 142 du code des obligations54 s’appliquent par analogie lorsqu’il
+4 Les art. 135 à 142 du code des obligations63 s’appliquent par analogie lorsqu’il
 
 s’agit d’interrompre ou d’invoquer la prescription. Une demande écrite en réparation
 d’un dommage adressée à la Confédération, aux cantons et aux communes est assimilée à une action.
@@ -1346,15 +1459,31 @@ Chapitre 8
 Section 1
 
 Voies de recours et procédure
-Prétentions de nature non patrimoniale55
+Prétentions de nature non patrimoniale64
 
-Art. 6656
+Art. 6665
 
 Appréciation de l’aptitude au service de protection civile
 
 1 Les décisions de la Commission de visite sanitaire pour le recrutement et des autres
 
 commissions de visite sanitaire concernant l’appréciation de l’aptitude au service de
+63
+64
+65
+
+20
+
+RS 220
+Introduit par le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+
+Protection de la population et protection civile. LF
+
+520.1
+
 protection civile peuvent faire l’objet d’un recours auprès d’une autre commission
 de visite sanitaire. Cette dernière rend une décision définitive.
 2 Ont qualité pour recourir:
@@ -1377,55 +1506,62 @@ les médecins du Service médico-militaire.
 
 3 La procédure de recours est régie par la loi fédérale du 20 décembre 1968 sur la
 
-procédure administrative57.
-Art. 66a58
+procédure administrative66.
+Art. 66a67
 
 Affectation à une fonction
 
 L’affectation à une fonction dans la protection civile peut faire l’objet d’un recours
 auprès du Département fédéral de la défense, de la protection de la population et des
 sports (DDPS).
+Art. 66b68
 
-54
-55
-56
-57
-58
+Recours contre les décisions rendues par les autorités cantonales
+de dernière instance
 
-RS 220
-Introduit par le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-RS 172.021
-Introduit par le ch. 4 de l’annexe à la LF du 19 mars 2010 (RO 2010 6015; FF 2009
-5331). Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+1 Dans les litiges de nature non patrimoniale, les décisions rendues par les autorités
 
-19
-
-520.1
-Art. 66b59
-
-Protection de la population et protection civile
-
-Droit de recours du DDPS
-
-Le DDPS peut recourir devant le Tribunal administratif fédéral contre les décisions
+cantonales de dernière instance peuvent faire l’objet d’un recours devant le Tribunal
+administratif fédéral.
+2 Le DDPS peut recourir devant le Tribunal administratif fédéral contre les décisions
 rendues par les autorités cantonales de dernière instance. Celles-ci adressent leurs
-décisions au DDPS sans retard et sans frais sur simple demande.
+décisions sur demande au DDPS, sans retard et sans frais.
 
 Section 2
 
-Prétentions de nature patrimoniale60
+Prétentions de nature patrimoniale69
 
 Art. 67
 
-Compétences et recours61
+Compétences et recours70
 
-1 Les cantons désignent les autorités compétentes pour statuer, aux échelons canto-
+1 Les cantons désignent les autorités compétentes pour statuer, aux échelons cantonal et communal, sur les demandes en dommages-intérêts et les actions récursoires
+66
+67
 
-nal et communal, sur les demandes en dommages-intérêts et les actions récursoires
+68
+
+69
+70
+
+RS 172.021
+Introduit par le ch. 4 de l’annexe à la LF du 19 mars 2010 (RO 2010 6015;
+FF 2009 5331). Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis
+le 1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+Introduit par le ch. 4 de l’annexe à la LF du 19 mars 2010 (RO 2010 6015;
+FF 2009 5331). Nouvelle teneur selon le ch. I de la LF du 27 sept. 2013, en vigueur
+depuis le 1er fév. 2015 (RO 2015 187; FF 2013 1875).
+Introduit par le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+
+21
+
+520.1
+
+Protection de la population et protection civile
+
 liées à des prestations de service de protection civile cantonales ou communales.
 Leurs décisions peuvent faire l’objet d’un recours devant l’organe fédéral dont
 relève la protection civile.
@@ -1436,10 +1572,10 @@ Confédération.
 3 L’OFPP statue sur les prétentions de nature patrimoniale de la Confédération ou
 
 sur celles qui sont dirigées contre cette dernière lorsqu’elles sont fondées sur la
-législation en matière de protection civile et qu’elles ne concernent pas la responsabilité en cas de dommages.62
-4 ...63
+législation en matière de protection civile et qu’elles ne concernent pas la responsabilité en cas de dommages.71
+4 …72
 
-Art. 67a64
+Art. 67a73
 
 Opposition
 
@@ -1451,45 +1587,25 @@ forfaitaire visée à l’art. 71, al. 3.
 
 notification.
 
-59
-
-60
-61
-62
-63
-64
-
-20
-
-Introduit par le ch. 4 de l’annexe à la LF du 19 mars 2010 (RO 2010 6015; FF 2009
-5331). Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Introduit par le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-Abrogé par le ch. 47 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-
-Protection de la population et protection civile. LF
-
 Chapitre 9
 
 Dispositions pénales
 
-Art. 6865
+Art. 6874
 
 Infractions à la loi
-
-520.1
 
 1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
 niaire quiconque, intentionnellement:
+
+71
+72
+73
+74
+
+22
+
 a.
 
 ne donne pas suite à une convocation, quitte son service sans autorisation, ne
@@ -1505,6 +1621,19 @@ protection civile ou empêche ou met en péril l’activité des personnes astre
 c.
 
 incite publiquement à refuser de servir dans la protection civile ou d’exécuter des mesures ordonnées par les autorités.
+
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+Abrogé par le ch. 47 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+
+Protection de la population et protection civile. LF
+
+520.1
 
 2 Si l’auteur d’une infraction prévue à l’al. 1 agit par négligence, il est puni d’une
 
@@ -1540,7 +1669,7 @@ procédure pénale; elle peut adresser un avertissement à la personne concerné
 6 La poursuite pénale et les prétentions de droit civil fondées sur d’autres lois sont
 
 réservées.
-Art. 6966
+Art. 6975
 
 Infractions aux dispositions d’exécution
 
@@ -1550,20 +1679,6 @@ contrevient intentionnellement à une disposition d’exécution de la
 présente loi dont l’inobservation est déclarée punissable en vertu du présent article,
 est puni d’une amende. Dans les cas graves ou en cas de récidive, il est puni d’une
 amende de 20 000 francs au plus.
-
-65
-66
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-
-21
-
-520.1
-
-Protection de la population et protection civile
 
 2 Si l’auteur agit par négligence, il est puni d’une amende de 5000 francs au plus.
 3 Si la culpabilité de l’auteur et les conséquences de son acte sont peu importantes,
@@ -1577,7 +1692,21 @@ Poursuite pénale
 1 La poursuite et le jugement des actes réprimés par la présente loi incombent aux
 
 cantons.
-2 ...67
+2 …76
+
+75
+76
+
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+Abrogé par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+
+23
+
+520.1
+
+Protection de la population et protection civile
 
 Titre 4
 Chapitre 1
@@ -1624,28 +1753,11 @@ aux interventions en cas de conflit armé.
 
 l’équipement, à la modernisation, au changement d’affectation et, en cas de désaffectation, au démontage des équipements techniques des constructions protégées.
 Elle ne supporte pas ces frais si le nombre minimal de lits n’est plus atteint du fait de
-la désaffectation d’un centre sanitaire ou d’une unité d’hôpital protégée.68
+la désaffectation d’un centre sanitaire ou d’une unité d’hôpital protégée.77
 2bis Elle supporte les frais supplémentaires reconnus comme étant liés à la réalisation
 
 et à la modernisation d’abris pour les biens culturels destinés aux archives cantonales et aux collections d’importance nationale et les frais d’équipement des abris
-pour les biens culturels destinés aux archives cantonales.69
-67
-68
-69
-
-22
-
-Abrogé par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-
-Protection de la population et protection civile. LF
-
-520.1
-
+pour les biens culturels destinés aux archives cantonales.78
 3 Elle verse une contribution forfaitaire annuelle aux frais d’entretien des construc-
 
 tions protégées afin d’assurer leur fonctionnement en cas de conflit armé.
@@ -1653,6 +1765,11 @@ tions protégées afin d’assurer leur fonctionnement en cas de conflit armé.
 
 œuvrant dans le domaine de la protection civile.
 5 Elle ne prend pas en charge:
+
+77
+78
+
+24
 
 a.
 
@@ -1667,18 +1784,27 @@ c.
 
 les frais liés à l’entretien ordinaire des constructions protégées.
 
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+
+Protection de la population et protection civile. LF
+
 Chapitre 2
 
 Traitement de données personnelles
 
-Art. 7270
+Art. 7279
 
 Traitement des données
+
+520.1
 
 1 Pour accomplir les tâches qui lui incombent aux termes de la présente loi, l’OFPP
 
 traite les données des personnes astreintes dans le Système centralisé de gestion de
-l’information pour la protection civile.71 Il peut traiter les données sensibles et les
+l’information pour la protection civile.80 Il peut traiter les données sensibles et les
 profils de la personnalité suivants:
 a.
 
@@ -1701,20 +1827,34 @@ les données sur la santé;
 b.
 
 les profils de la personnalité destinés à déterminer le potentiel de cadre ou de
-spécialiste.72
+spécialiste.81
 
+1ter Pour surveiller le respect des durées maximales fixées aux art. 25a, 27, al. 2bis,
+
+27a, al. 2, et 33 à 36, l’OFPP traite les données relatives aux interventions des personnes astreintes dans le système d’information sur le personnel de l’armée.82
 2 Les cantons peuvent traiter les données des personnes astreintes pour accomplir les
 
 tâches qui leur incombent aux termes de la présente loi. Ils peuvent notamment
 traiter les données sanitaires nécessaires pour apprécier l’aptitude à faire du service.
 3 Les données visées à l’al. 2 sont détruites un an au plus après la libération de
 
-l’obligation de servir.73
-70
+l’obligation de servir.83
+4 L’organe fédéral dont relève la protection civile a accès en ligne aux données des
 
-71
-72
-73
+personnes astreintes enregistrées dans le système d’information sur le personnel de
+l’armée.
+5 L’OFPP
+
+et les cantons sont autorisés à utiliser systématiquement le numéro
+d’assuré AVS pour exécuter les contrôles.84
+
+79
+
+80
+81
+82
+83
+84
 
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 3 oct. 2008 sur les systèmes
 d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617;
@@ -1723,23 +1863,18 @@ Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5891; FF 2010 5489).
 Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5891; FF 2010 5489).
+Introduit par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015
+(RO 2015 187; FF 2013 1875).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
 
-23
+25
 
 520.1
 
 Protection de la population et protection civile
-
-4 L’organe fédéral dont relève la protection civile a accès en ligne aux données des
-
-personnes astreintes enregistrées dans le système d’information sur le personnel de
-l’armée.
-5 L’OFPP
-
-et les cantons sont autorisés à utiliser systématiquement le numéro
-d’assuré AVS pour exécuter les contrôles.74
 
 Art. 73
 
@@ -1750,34 +1885,23 @@ Communication de données
 dont relève la protection civile les données concernant les personnes astreintes dans
 la mesure où elles lui sont nécessaires pour exécuter les tâches qui lui incombent en
 vertu de la présente loi.
-2 Ils communiquent à l’assurance militaire75 les données qui lui sont nécessaires
+2 Ils communiquent à l’assurance militaire85 les données qui lui sont nécessaires
 
-pour exécuter les tâches qui lui incombent en vertu de la LAM76.
+pour exécuter les tâches qui lui incombent en vertu de la LAM86.
 2bis L’OFPP peut mettre à la disposition des organes cantonaux compétents en
 matière d’instruction les évaluations du potentiel de cadre ou de spécialiste des
-participants aux services d’instruction de la Confédération.77
+participants aux services d’instruction de la Confédération.87
 3 Il peut communiquer les données du Système centralisé de gestion de l’information
 
 pour la protection civile aux services fédéraux compétents, ainsi qu’aux services
 cantonaux chargés des tâches de protection civile, ou leur donner un accès en ligne à
-ces données.78
+ces données.88
 
-Chapitre 379 Prestations commerciales
+Chapitre 389 Prestations commerciales
 Art. 73a
 1 Le service fédéral compétent en matière de protection civile ne peut fournir des
 
 prestations commerciales à des tiers que si celles-ci remplissent les conditions suivantes:
-
-74
-75
-
-76
-77
-78
-79
-
-24
-
 a.
 
 elles sont liées étroitement aux tâches principales;
@@ -1789,8 +1913,22 @@ elles n’entravent pas l’exécution des tâches principales;
 c.
 
 elles n’exigent pas d’importantes ressources matérielles et humaines supplémentaires.
-Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
+
+2 Les prestations commerciales sont fournies à des prix permettant au moins de
+
+couvrir les coûts calculés sur la base d’une comptabilité analytique. Le Département
+fédéral de la défense, de la protection de la population et des sports peut autoriser
+des dérogations pour certaines prestations tant que ceci n’entraîne pas de concurrence avec le secteur privé.
+
+85
+
+86
+87
+88
+89
+
+26
+
 Nouvelle expression selon le ch. II al. 1 let. c de la LF du 18 mars 2005 sur le transfert à
 la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005
 (RO 2005 2881; FF 2004 2659).
@@ -1806,13 +1944,7 @@ Protection de la population et protection civile. LF
 
 520.1
 
-2 Les prestations commerciales sont fournies à des prix permettant au moins de
-
-couvrir les coûts calculés sur la base d’une comptabilité analytique. Le Département
-fédéral de la défense, de la protection de la population et des sports peut autoriser
-des dérogations pour certaines prestations tant que ceci n’entraîne pas de concurrence avec le secteur privé.
-
-Chapitre 480 Dispositions finales
+Chapitre 490 Dispositions finales
 Art. 74
 
 Surveillance
@@ -1835,11 +1967,11 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-la loi fédérale du 17 juin 1994 sur la protection civile81;
+la loi fédérale du 17 juin 1994 sur la protection civile91;
 
 2.
 
-la loi fédérale du 4 octobre 1963 sur les constructions de protection civile82.
+la loi fédérale du 4 octobre 1963 sur les constructions de protection civile92.
 
 Art. 77
 
@@ -1848,22 +1980,22 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200483
+Date de l’entrée en vigueur: 1er janvier 200493
 
-80
-81
-82
-83
+90
+91
+92
+93
 
 Anciennement chap. 3.
 [RO 1994 2626, 1995 1227 annexe ch. 9, 1996 1445 annexe ch. 14]
 [RO 1964 483, 1978 50 ch. II, 1980 1786, 1985 1649 ch. II, 1994 2667]
 ACF du 30 oct. 2003
 
-25
+27
 
 520.1
 
-26
+28
 
 Protection de la population et protection civile
