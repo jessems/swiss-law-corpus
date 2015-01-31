@@ -3,206 +3,132 @@ jurisdiction: "LU"
 number: "542l"
 title: "Reglement über den Zertifikatsstudiengang (Certificate of Advanced Studies) Philosphie + Medizin an der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/62412/de"
+version: "2015-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/542l/versions/2173/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11798"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 542l
-Reglement
-über den Zertifikatsstudiengang (Certificate of
-Advanced Studies) Philosophie + Medizin an der
-Fakultät II für Kultur- und Sozialwissenschaften
-der Universität Luzern
-vom 17. Dezember 2010* (Stand 1. Januar 2011)
+542l
+
+Reglement<br>über den Zertifikatsstudiengang (Certificate of Advanced Studies) Philosophie + Medizin an der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern
+
+vom 17.12.2010 (Stand 01.02.2015)
 
 Der Universitätsrat der Universität Luzern,
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
+
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^1],
+
 auf Antrag des Senats,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+# 1 Allgemeine Bestimmungen
 
-Gegenstand und Geltungsbereich
-Der Zertifikatsstudiengang Philosophie + Medizin (CAS Philosophie + Medizin) befähigt Akteure im Gesundheitswesen, ihre medizinischen Aufgaben im Zusammenhang
-von Wissenschaft und Gesellschaft philosophisch zu beurteilen, und zielt darauf ab, aktuelle Grenzfragen und Konfliktfelder der Medizin zu reflektieren.
-1
+###### § 1 Gegenstand und Geltungsbereich
 
-2
+<sup>1</sup> Der Zertifikatsstudiengang Philosophie + Medizin (CAS Philosophie + Medizin) befähigt Akteure im Gesundheitswesen, ihre medizinischen Aufgaben im Zusammenhang von Wissenschaft und Gesellschaft philosophisch zu beurteilen, und zielt darauf ab, aktuelle Grenzfragen und Konfliktfelder der Medizin zu reflektieren.
 
-Der CAS Philosophie + Medizin richtet sich an Spezialärzte und Allgemeinpraktiker,
-an Spitalkader und im Gesundheitswesen tätige Fachleute.
-3
-Soweit dieses Reglement keine besonderen Bestimmungen aufstellt, gilt das Rahmenreglement für die Weiterbildung an der Universität Luzern 2.
+<sup>2</sup> Der CAS Philosophie + Medizin richtet sich an Spezialärzte und Allgemeinpraktiker, an Spitalkader und im Gesundheitswesen tätige Fachleute.
 
-* G 2010 465
-1
-SRL Nr. 539
-2
-SRL Nr. 539i
+<sup>3</sup> Soweit dieses Reglement keine besonderen Bestimmungen aufstellt, gilt das Rahmenreglement für die Weiterbildung an der Universität Luzern[^2].
 
-2
+###### § 2 Organisation
 
-Nr. 542l
+<sup>1</sup> Der CAS Philosophie + Medizin wird im Auftrag der Fakultät II für Kultur- und Sozialwissenschaften unter der Verantwortung eines ordentlichen Professors oder einer ordentlichen Professorin der Fakultät (wissenschaftliche Gesamtleitung) sowie eines Co-Leiters oder einer Co-Leiterin (operative Studienleitung) durchgeführt. Diese werden von der Fakultät eingesetzt und bilden gemeinsam die Studienleitung.
 
-§2
+<sup>2</sup> Zur Durchführung kann die Studienleitung Partnerschaften mit anderen Institutionen aus der akademischen Lehre und Forschung eingehen.
 
-Organisation
-Der CAS Philosophie + Medizin wird im Auftrag der Fakultät II für Kultur- und Sozialwissenschaften unter der Verantwortung eines ordentlichen Professors oder einer ordentlichen Professorin der Fakultät (wissenschaftliche Gesamtleitung) sowie eines CoLeiters oder einer Co-Leiterin (operative Studienleitung) durchgeführt. Diese werden
-von der Fakultät eingesetzt und bilden gemeinsam die Studienleitung.
-1
+###### § 3 Umfang und Struktur des Studiengangs
 
-2
+<sup>1</sup> Der Studiengang wird berufsbegleitend durchgeführt.
 
-Zur Durchführung kann die Studienleitung Partnerschaften mit anderen Institutionen
-aus der akademischen Lehre und Forschung eingehen.
+<sup>2</sup> Der Studiengang ist modular aufgebaut. Jedes Modul enthält eine oder mehrere thematische Einheiten (Seminare). Der gesamte Studiengang umfasst 12 Seminare. Ein Seminar besteht aus Präsenzstunden (jeweils 1 Kurstag) sowie Vor- und Nachbereitungszeit.
 
-§3
-1
+<sup>3</sup> Zusätzlich zur Absolvierung der Module muss eine schriftliche Arbeit (Zertifikatsarbeit) erstellt werden.
 
-Umfang und Struktur des Studiengangs
-Der Studiengang wird berufsbegleitend durchgeführt.
+<sup>4</sup> Im Studiengang sind Studienleistungen im Umfang von 15 CP wie folgt zu erbringen:
 
-2
-Der Studiengang ist modular aufgebaut. Jedes Modul enthält eine oder mehrere thematische Einheiten (Seminare). Der gesamte Studiengang umfasst 12 Seminare. Ein Seminar besteht aus Präsenzstunden (jeweils 1 Kurstag) sowie Vor- und Nachbereitungszeit.
-3
+- a. 10 CP durch die erfolgreiche Absolvierung von 12 Seminaren,
+- b. 5 CP durch die Abfassung der Zertifikatsarbeit.
 
-Zusätzlich zur Absolvierung der Module muss eine schriftliche Arbeit (Zertifikatsarbeit) erstellt werden.
+###### § 4 Zulassung
 
-4
+<sup>1</sup> Voraussetzung für die Zulassung sind einschlägige Berufserfahrungen und ein Universitäts- oder Fachhochschulstudium mit Bachelorabschluss. Daneben sind weitere Zulassungen «sur dossier» möglich. \*
 
-Im Studiengang sind Studienleistungen im Umfang von 15 CP wie folgt zu erbringen:
-10 CP durch die erfolgreiche Absolvierung von 12 Seminaren,
-5 CP durch die Abfassung der Zertifikatsarbeit.
+<sup>2</sup> Über die Zulassung entscheidet die Studienleitung, vorbehaltlich der Genehmigung durch die Zulassungsstelle der Universität.
 
-–
-–
+<sup>3</sup> Pro Kurs werden in der Regel 15 bis maximal 25 Teilnehmende zugelassen. Bei weniger als 15 zugelassenen Teilnehmerinnen und Teilnehmern entscheidet die Studienleitung über die Durchführung des Kurses.
 
-§4
+###### § 5 Module und Zertifikatsarbeit
 
-Zulassung
-Voraussetzung für die Zulassung sind einschlägige Berufserfahrungen und ein Universitätsstudium mit Master- oder Promotionsabschluss oder eine vergleichbare Ausbildung. Höchstens 20 Prozent der Teilnehmerinnen und Teilnehmer können «sur dossier»
-zugelassen werden.
-1
+<sup>1</sup> Die Module sind erfolgreich absolviert durch ein Referat oder eine schriftliche Arbeit, durch bestätigte Teilnahme am Unterricht oder den Nachweis von im Selbststudium erbrachten Studienleistungen. Zudem müssen 80 Prozent des erforderlichen Präsenzunterrichts besucht werden. Absenzen, die über 20 Prozent der Präsenzzeiten hinausgehen, müssen kompensiert werden.
 
-2
+<sup>2</sup> Die Zertifikatsarbeit soll die Befähigung zur Integration des Unterrichtsstoffes in die eigene Berufspraxis anhand eines konkreten Praxisfalls im Sinne von § 1 Absatz 1 nachweisen.
 
-Über die Zulassung entscheidet die Studienleitung, vorbehaltlich der Genehmigung
-durch die Zulassungsstelle der Universität.
-3
+<sup>3</sup> Die Anmeldung zur Zertifikatsarbeit erfolgt über die Studienleitung und setzt die erfolgreiche Absolvierung der einzelnen Module voraus. Die Bearbeitungszeit beträgt ab Datum der Anmeldung maximal ein Jahr. Nach Anmeldung der Zertifikatsarbeit ist ein Rückzug oder die Verlängerung der Abgabefrist um ein weiteres Jahr nur unter Angabe von triftigen Gründen zulässig. Über einen entsprechenden Antrag entscheidet die Studienleitung.
 
-Pro Kurs werden in der Regel 15 bis maximal 25 Teilnehmende zugelassen. Bei weniger als 15 zugelassenen Teilnehmerinnen und Teilnehmern entscheidet die Studienleitung über die Durchführung des Kurses.
+<sup>4</sup> Die Begutachtung der Zertifikatsarbeiten obliegt der Studienleitung. Für Zertifikatsarbeiten werden die Wertungen «bestanden» oder «nicht bestanden» erteilt. Die Zertifikatsarbeit gilt auch dann als nicht bestanden, wenn die Bearbeitungsfrist überschritten wurde.
 
-§5
+<sup>5</sup> Eine nicht bestandene Zertifikatsarbeit kann einmal wiederholt werden. Für die Wiederholung gilt eine Bearbeitungszeit von maximal 6 Monaten ab Kenntnis des Nichtbestehens. Die Zertifikatsarbeit gilt als endgültig nicht bestanden, wenn die Wiederholung als nicht bestanden bewertet oder die Bearbeitungszeit der Wiederholung überschritten wurde.
 
-Module und Zertifikatsarbeit
-Die Module sind erfolgreich absolviert durch ein Referat oder eine schriftliche Arbeit,
-durch bestätigte Teilnahme am Unterricht oder den Nachweis von im Selbststudium erbrachten Studienleistungen. Zudem müssen 80 Prozent des erforderlichen Präsenzunterrichts besucht werden. Absenzen, die über 20 Prozent der Präsenzzeiten hinausgehen,
-müssen kompensiert werden.
-1
+# 2 Weitere Regelungen
 
-Nr. 542l
+###### § 6 Lehrkörper
 
-3
+<sup>1</sup> Der Lehrkörper setzt sich zusammen aus Dozentinnen und Dozenten der Universität Luzern, vornehmlich der Fakultät II für Kultur- und Sozialwissenschaften, sowie aus beigezogenen Dozentinnen und Dozenten, die an anderen Universitäten und Hochschulen oder in der Praxis tätig sind. Die Studienleitung ist für die Auswahl des Lehrkörpers verantwortlich, die nach wissenschaftlichen und didaktischen Kriterien erfolgt.
 
-2
+<sup>2</sup> Der Lehrkörper wird für seine Tätigkeit separat entschädigt. Der Honoraransatz ist einheitlich und wird von der Studienleitung festgelegt.
 
-Die Zertifikatsarbeit soll die Befähigung zur Integration des Unterrichtsstoffes in die
-eigene Berufspraxis anhand eines konkreten Praxisfalls im Sinne von § 1 Absatz 1
-nachweisen.
+<sup>3</sup> Für Dozentinnen und Dozenten der Universität Luzern besteht keine Verpflichtung und kein Anspruch zur Mitwirkung am Studiengang.
 
-3
+###### § 7 Lehrplan
 
-Die Anmeldung zur Zertifikatsarbeit erfolgt über die Studienleitung und setzt die erfolgreiche Absolvierung der einzelnen Module voraus. Die Bearbeitungszeit beträgt ab
-Datum der Anmeldung maximal ein Jahr. Nach Anmeldung der Zertifikatsarbeit ist ein
-Rückzug oder die Verlängerung der Abgabefrist um ein weiteres Jahr nur unter Angabe
-von triftigen Gründen zulässig. Über einen entsprechenden Antrag entscheidet die Studienleitung.
+<sup>1</sup> Inhaltlich berücksichtigen die Module aktuelle Themen des wissenschaftlichen und gesellschaftlichen Diskurses im Gesundheitswesen. Der Lehrplan wird von der Studienleitung entwickelt und bei Bedarf angepasst.
 
-4
-Die Begutachtung der Zertifikatsarbeiten obliegt der Studienleitung. Für Zertifikatsarbeiten werden die Wertungen «bestanden» oder «nicht bestanden» erteilt. Die Zertifikatsarbeit gilt auch dann als nicht bestanden, wenn die Bearbeitungsfrist überschritten
-wurde.
-5
+###### § 8 Qualitätssicherung und Reporting
 
-Eine nicht bestandene Zertifikatsarbeit kann einmal wiederholt werden. Für die Wiederholung gilt eine Bearbeitungszeit von maximal 6 Monaten ab Kenntnis des Nichtbestehens. Die Zertifikatsarbeit gilt als endgültig nicht bestanden, wenn die Wiederholung
-als nicht bestanden bewertet oder die Bearbeitungszeit der Wiederholung überschritten
-wurde.
+<sup>1</sup> Der CAS Philosophie + Medizin wird durch systematische Rückmeldeverfahren und Auswertungen kontrolliert und permanent evaluiert.
 
-II. Weitere Regelungen
-§6
+<sup>2</sup> Die Studienleitung berücksichtigt die Erkenntnisse aus den Qualitätskontrollen bei der fortlaufenden Planung und Entwicklung sowie bei der Verpflichtung von Lehrpersonen.
 
-Lehrkörper
-Der Lehrkörper setzt sich zusammen aus Dozentinnen und Dozenten der Universität
-Luzern, vornehmlich der Fakultät II für Kultur- und Sozialwissenschaften, sowie aus
-beigezogenen Dozentinnen und Dozenten, die an anderen Universitäten und Hochschulen oder in der Praxis tätig sind. Die Studienleitung ist für die Auswahl des Lehrkörpers
-verantwortlich, die nach wissenschaftlichen und didaktischen Kriterien erfolgt.
-1
+<sup>3</sup> Die Studienleitung erstattet der Fakultätsversammlung jährlich Bericht.
 
-2
+###### § 9 Zertifikat
 
-Der Lehrkörper wird für seine Tätigkeit separat entschädigt. Der Honoraransatz ist einheitlich und wird von der Studienleitung festgelegt.
+<sup>1</sup> Wer den Studiengang erfolgreich abschliesst, erwirbt ein Zertifikat, das von der Studienleitung ausgestellt und zusätzlich vom Dekan oder von der Dekanin der Fakultät II für Kultur- und Sozialwissenschaften unterzeichnet wird.
 
-3
+<sup>2</sup> Das Zertifikat enthält die Bezeichnung «Certificate of Advanced Studies (Universität Luzern) in Philosophie + Medizin», die Angabe der erbrachten Studienleistungen, die Ausbildungsthemen und die Ausbildungsdauer.
 
-Für Dozentinnen und Dozenten der Universität Luzern besteht keine Verpflichtung und
-kein Anspruch zur Mitwirkung am Studiengang.
+# 3 Schlussbestimmungen
 
-§7
+###### § 10 Überschüsse
 
-Lehrplan
-Inhaltlich berücksichtigen die Module aktuelle Themen des wissenschaftlichen und gesellschaftlichen Diskurses im Gesundheitswesen. Der Lehrplan wird von der Studienleitung entwickelt und bei Bedarf angepasst.
+<sup>1</sup> Die Universitätsleitung entscheidet über die Verwendung von Überschüssen.
 
-4
+###### § 11 Rechtspflege
 
-Nr. 542l
+<sup>1</sup> Gegen Verfügungen im Zusammenhang mit diesem Reglement kann innert 30 Tagen beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Beschwerde geführt werden.
 
-§8
+###### § 12 Inkrafttreten
 
-Qualitätssicherung und Reporting
-Der CAS Philosophie + Medizin wird durch systematische Rückmeldeverfahren und
-Auswertungen kontrolliert und permanent evaluiert.
-1
+<sup>1</sup> Das Reglement tritt am 1. Januar 2011 in Kraft. Es ist zu veröffentlichen.
 
-2
+G 2010 465
 
-Die Studienleitung berücksichtigt die Erkenntnisse aus den Qualitätskontrollen bei der
-fortlaufenden Planung und Entwicklung sowie bei der Verpflichtung von Lehrpersonen.
-3
+# Änderungstabelle - nach Paragraf
 
-Die Studienleitung erstattet der Fakultätsversammlung jährlich Bericht.
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 17.12.2010 | 01.01.2011 | Erstfassung | G 2010 465 |
+| § 4 Abs. 1 | 23.01.2015 | 01.02.2015 | geändert | G 2015 80 |
 
-§9
+# Änderungstabelle - nach Beschlussdatum
 
-Zertifikat
-Wer den Studiengang erfolgreich abschliesst, erwirbt ein Zertifikat, das von der Studienleitung ausgestellt und zusätzlich vom Dekan oder von der Dekanin der Fakultät II
-für Kultur- und Sozialwissenschaften unterzeichnet wird.
-1
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 17.12.2010 | 01.01.2011 | Erlass | Erstfassung | G 2010 465 |
+| 23.01.2015 | 01.02.2015 | § 4 Abs. 1 | geändert | G 2015 80 |
 
-2
-Das Zertifikat enthält die Bezeichnung «Certificate of Advanced Studies (Universität
-Luzern) in Philosophie + Medizin», die Angabe der erbrachten Studienleistungen, die
-Ausbildungsthemen und die Ausbildungsdauer.
-
-III. Schlussbestimmungen
-§ 10
-
-Überschüsse
-Die Universitätsleitung entscheidet über die Verwendung von Überschüssen.
-
-§ 11
-
-Rechtspflege
-Gegen Verfügungen im Zusammenhang mit diesem Reglement kann innert 30 Tagen
-beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet
-Beschwerde geführt werden.
-
-§ 12
-
-Inkrafttreten
-Das Reglement tritt am 1. Januar 2011 in Kraft. Es ist zu veröffentlichen.
-
-Luzern, 17. Dezember 2010
-Im Namen des Universitätsrates
-Der Präsident: Dr. Anton Schwingruber
-Der Rektor: Prof. Dr. Paul Richli
+[^1]: SRL Nr. 539
+[^2]: SRL Nr. 539i
