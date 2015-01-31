@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Ordinanza del 6 dicembre 1999 sull'organizzazione del Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni (Org-DATEC)"
 short: "Org-DATEC"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20121001-it-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20150201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20150201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e delle comunicazioni
 172.217.1
 
 (Org-DATEC)
-del 6 dicembre 1999 (Stato 1° ottobre 2012)
+del 6 dicembre 1999 (Stato 1° febbraio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 43 capoverso 2 della legge federale del 21 marzo 19971
@@ -34,8 +34,8 @@ Obiettivi e campi di attività
 
 1 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
 
-cazioni (Dipartimento) contribuisce, negli ambiti politici di sua competenza, allo
-sviluppo sostenibile della Svizzera.
+cazioni (DATEC) contribuisce, negli ambiti politici di sua competenza, allo sviluppo
+sostenibile della Svizzera.
 2 Esso persegue i seguenti obiettivi:
 
 a.
@@ -54,16 +54,23 @@ condizioni d’accesso alle risorse vitali naturali e ai servizi pubblici nonch�
 protezione delle persone contro i pericoli e i rischi per la salute (sostenibilità
 sociale).
 
-3 Al Dipartimento compete la gestione dei seguenti campi di attività:
+3 Al DATEC compete la gestione dei seguenti campi di attività:
 
 a.
 
 trasporti terrestri, fluviali, lacustri e aerei;
 
-b.3 rilevamento e utilizzazione delle risorse idriche;
+b.3
+
+rilevamento e utilizzazione delle risorse idriche;
+
 c.
 
 approvvigionamento energetico;
+
+d.
+
+media elettronici, telecomunicazioni e poste;
 
 RU 2000 243
 1
@@ -77,23 +84,24 @@ Nuovo testo giusta il n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 200
 1
 
 172.217.1
-d.
 
-Cancelleria federale e dipartimenti federali
-
-media elettronici, telecomunicazioni e poste;
+Cancelleria federale e Amministrazione federale
 
 e.4 gestione sostenibile delle risorse naturali;
 f.
 
 protezione contro i pericoli naturali.
 
-g.5 ordinamento del territorio e sviluppo territoriale.
+g.5
+
+ordinamento del territorio e sviluppo territoriale.
+
 Art. 2
 
-Principi che reggono le attività del Dipartimento
+Principi che reggono le attività del DATEC
 
-Oltre ai principi generali dell’attività amministrativa (art. 11 OLOGA), nel perseguimento dei suoi obiettivi e nell’esecuzione delle sue attività il Dipartimento osserva in particolare i seguenti principi:
+Oltre ai principi generali dell’attività amministrativa (art. 11 OLOGA), nel perseguimento dei suoi obiettivi e nell’esecuzione delle sue attività il DATEC osserva in
+particolare i seguenti principi:
 a.
 
 collabora strettamente con i Cantoni, i Comuni, l’economia e i partner sociali;
@@ -112,8 +120,7 @@ Art. 36
 Obiettivi delle unità amministrative
 
 Gli obiettivi di cui agli articoli 6–12a fungono, per le unità amministrative del
-Dipartimento, da linee direttive per l’adempimento dei compiti e l’esercizio delle
-competenze sancite dalla legislazione federale.
+DATEC, da linee direttive per l’adempimento dei compiti e l’esercizio delle competenze sancite dalla legislazione federale.
 Art. 4
 
 Cooperazione
@@ -142,17 +149,17 @@ Introdotta dal n. I dell’O del 18 ott. 2000, in vigore dal 1° nov. 2000 (RU 2
 Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° nov. 2000
 (RU 2000 2611).
 
-Organizzazione del DATEC
-
-172.217.1
+Organizzazione del DATEC. O
 
 a.
 
-preparazione ed esecuzione delle decisioni del capo del Dipartimento;
+preparazione ed esecuzione delle decisioni del capo del DATEC;
 
 b.
 
 strategia, pianificazione, supervisione e coordinamento;
+
+172.217.1
 
 c.
 
@@ -164,12 +171,11 @@ gestione delle risorse e della logistica;
 
 e.
 
-applicazione del diritto, giurisprudenza, consulenza giuridica e accompagnamento dei lavori legislativi effettuati in seno al Dipartimento.
+applicazione del diritto, giurisprudenza, consulenza giuridica e accompagnamento dei lavori legislativi effettuati in seno al DATEC.
 
-2 Nei settori di competenza del Dipartimento, inoltre, la Segreteria tutela gli interessi
+2 Nei settori di competenza del DATEC, inoltre, la Segreteria tutela gli interessi del
 
-del proprietario nei confronti delle imprese pubbliche o delle imprese a economia
-mista.7
+proprietario nei confronti delle imprese pubbliche o delle imprese a economia mista.7
 
 Sezione 2: Uffici
 Art. 6
@@ -226,7 +232,7 @@ Introdotta dal n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006 (RU 2
 
 172.217.1
 
-Cancelleria federale e dipartimenti federali
+Cancelleria federale e Amministrazione federale
 
 a.9 prepara e applica le decisioni per una politica coerente nel settore dei trasporti pubblici, fatte salve l’aviazione e la costruzione delle strade;
 abis.10 prepara e applica le decisioni per una politica coerente nel settore delle
@@ -304,7 +310,7 @@ Nuovo testo giusta il n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 200
 (RU 2005 5441).
 Introdotta dal n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006 (RU 2005 5441).
 
-Organizzazione del DATEC
+Organizzazione del DATEC. O
 
 172.217.1
 
@@ -389,7 +395,7 @@ Introdotta dal n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006 (RU 2
 172.217.1
 Art. 10
 
-Cancelleria federale e dipartimenti federali
+Cancelleria federale e Amministrazione federale
 
 Ufficio federale delle strade
 
@@ -464,7 +470,7 @@ Introdotto dal n. II 12 dell’O dell’8 nov. 2006 concernente l’adeguamento 
 del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in
 vigore dal 1° gen. 2007 (RU 2006 4705).
 
-Organizzazione del DATEC
+Organizzazione del DATEC. O
 
 Art. 11
 
@@ -536,7 +542,7 @@ Introdotta dal n. II 1 dell’all. 3 all’O del 18 nov. 2009 sulla compatibilit
 
 172.217.1
 
-Cancelleria federale e dipartimenti federali
+Cancelleria federale e Amministrazione federale
 
 f.23 prepara le decisioni per una politica coerente nel settore dei servizi postali;
 g.24 svolge i compiti assegnatigli nell’ambito della promozione indiretta della
@@ -609,7 +615,7 @@ Nuovo testo giusta il n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 200
 (RU 2005 5441).
 Introdotto dal n. I dell’O del 18 ott. 2000, in vigore dal 1° nov. 2000 (RU 2000 2611).
 
-Organizzazione del DATEC
+Organizzazione del DATEC. O
 
 172.217.1
 
@@ -677,15 +683,16 @@ provvede con i Cantoni a un’esecuzione corretta del diritto in materia di pian
 
 172.217.1
 
-Cancelleria federale e dipartimenti federali
+Cancelleria federale e Amministrazione federale
 
-Capitolo 3: Unità amministrative dell’Amministrazione federale
-decentralizzata27
+Capitolo 3:
+Unità amministrative dell’Amministrazione federale decentralizzata27
 Art. 1328
 
-Servizio d’inchiesta svizzero sugli infortuni
+Servizio d’inchiesta svizzero sulla sicurezza
 
-Il Servizio d’inchiesta svizzero sugli infortuni (O del 23 mar. 201129 sull’organizzazione del SISI) è aggregato amministrativamente alla Segreteria generale.
+Il Servizio d’inchiesta svizzero sulla sicurezza (SISI) secondo l’ordinanza del
+17 dicembre 201429 concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti è aggregato amministrativamente alla Segreteria generale.
 Art. 13a30
 Art. 1431
 
@@ -712,9 +719,9 @@ Commissione dell’energia elettrica
 La Commissione dell’energia elettrica (art. 21 della L del 23 mar. 200737
 sull’approvvigionamento elettrico) è aggregata amministrativamente alla Segreteria
 generale.
-
 27
 28
+
 29
 30
 31
@@ -729,9 +736,10 @@ generale.
 
 Nuovo testo giusta il n. 6 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
-Nuovo testo giusta il n. 2 dell’all. all’O del 23 mar. 2011 sull’organizzazione del SISI,
-in vigore dal 1° nov. 2011 (RU 2011 4589).
-RS 172.217.3
+Nuovo testo giusta il n. 3 dell’all. all’O del 17 dic. 2014 concernente le
+inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti, in vigore dal
+1° feb. 2015 (RU 2015 215).
+RS 742.161
 Introdotto dall’art. 46 dell’O del 26 nov. 2003 sulle poste (RU 2003 4753). Abrogato dal
 n. 6 dell’all. 3 dell’O del 30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3175).
 Nuovo testo giusta il n. II 3 dell’all. 2 all’O del 29 ago. 2012 sulle poste, in vigore dal
@@ -746,7 +754,7 @@ Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6107).
 RS 734.7
 
-Organizzazione del DATEC
+Organizzazione del DATEC. O
 
 Art. 1738
 
@@ -791,7 +799,7 @@ RS 742.101
 
 172.217.1
 
-Cancelleria federale e dipartimenti federali
+Cancelleria federale e Amministrazione federale
 
 Allegato
 (art. 18)
