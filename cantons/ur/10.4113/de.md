@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.4113"
 title: "REGLEMENT über die Förderung des Sports"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/90398/de"
+version: "2015-02-01"
+source: "https://www.lexfind.ch/tolv/90400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18204"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.4113
 REGLEMENT
 über die Förderung des Sports (Sportreglement)
-(vom 7. Februar 2012 1 ; Stand am 1. Januar 2013)
+(vom 7. Februar 2012 1 ; Stand am 1. Februar 2015)
 
 Der Regierungsrat des Kantons Uri
 gestützt auf Artikel 23 der Verordnung vom 20. September 2006 über die
@@ -83,29 +83,51 @@ c) das Sportprogramm mindestens eine Aktivität pro Woche während mindestens 15
 d) die entsprechenden Weisungen des Bundes eingehalten werden;
 e) die entsprechende Schule als Mitorganisatorin auftritt und das Sportprogramm vor oder anschliessend an den schulischen Unterricht stattfindet.
 2 Pro gehaltene Lektion wird ein Beitrag von 20 Franken ausgerichtet.
+Artikel 3b 3
+
+Jugend-Ausdauertest
+
+1 In
+
+Ergänzung zum Programm Jugend und Sport des Bunds richtet der
+Kanton Beiträge an Jugend-Ausdauertests aus.
+2 Der Beitrag beträgt pro teilnehmende Person im Alter zwischen sieben
+und 20 Jahren 3 Franken.
+3 Beitragsberechtigt sind Jugend-Ausdauertests, wenn ihnen eine körperlich
+intensive Leistung über einen längeren Zeitrahmen zugrunde liegt. Die Abteilung Sport definiert die beitragsberechtigten Disziplinen und die einzuhaltenden Rahmenbedingungen.
+
+___________
+3
+
+Eingefügt durch RRB vom 13. Januar 2015, in Kraft gesetzt auf den 1. Februar 2015
+(AB vom 23. Januar 2015).
+
+2
+
+10.4113
 Artikel 4
 
 Beiträge an kantonale und regionale Jugendsportanlässe
 
 1 Beiträge an kantonale und regionale Jugendsportanlässe gemäss Artikel 8
 
-der Sportverordnung werden ausgerichtet, wenn die Abteilung für Sport als
-Organisatorin oder Mitorganisatorin auftritt.
+der Verordnung über die Förderung des Sports (Sportverordnung) 4 werden
+ausgerichtet, wenn die Abteilung Sport als Organisatorin oder Mitorganisatorin auftritt oder der Anlass kantonaler Natur ist, eine grosse Breitenwirkung hat, mehrere Sportarten umfasst und mehrere Tage dauert. 5
 2 Beiträge an nationale Jugend-Sportlager können gewährt werden, wenn
 das entsprechende Lager eine Breitensportförderung zum Ziel hat. Beiträge
 können auch Organisationen gewährt werden, die Artikel 1 Absatz 1 Buchstabe a nicht erfüllen. Der Beitrag berücksichtigt die Anzahl Teilnehmerinnen und Teilnehmer mit Wohnsitz im Kanton Uri.
+3 Für Anlässe im Rahmen der Urner Schulsportmeisterschaften wird ein
+Grundbeitrag von 700 Franken und von 3 Franken pro teilnehmende Person
+ausgerichtet. Für die Teilnahme an schweizerischen Schulsportmeisterschaften übernimmt der Kanton die Kosten der Reise und der Anmeldegebühren und beteiligt sich mit 5 Franken pro Person an den Kosten der Verpflegung. 6
 Artikel 5
 
 Beiträge an Organisationen
 
 Private Organisationen, die sich der Sportförderung von Kindern und Jugendlichen widmen und regelmässige Trainings für Kinder und Jugendliche
 durchführen, erhalten für die Teilnehmerinnen oder Teilnehmer ab dem
-Jahr, in dem die Schulpflicht beginnt, bis Ende des Jahrs, in dem das 20.
-2
-
-10.4113
-Altersjahr vollendet wird, einen Beitrag. Der Beitrag pro Jahr beträgt 5 Franken pro Teilnehmerin und Teilnehmer und 45 Rappen pro Teilnehmerin und
-Teilnehmer und Trainingsstunde. 3
+Jahr, in dem die Schulpflicht beginnt, bis Ende des Jahrs, in dem das
+20. Altersjahr vollendet wird, einen Beitrag. Der Beitrag pro Jahr beträgt
+5 Franken pro Teilnehmerin und Teilnehmer und 45 Rappen pro Teilnehmerin und Teilnehmer und Trainingsstunde. 7
 2. Abschnitt:
 
 Nachwuchsförderung
@@ -118,7 +140,25 @@ Besucht eine Schülerin oder ein Schüler während der obligatorischen
 Schulzeit im Rahmen einer Schulgeldvereinbarung nach Artikel 12 der
 Sportverordnung eine spezialisierte ausserkantonale Schule, hat sich die
 Wohnsitzgemeinde im Umfang von 20 Prozent, mindestens jedoch in der
-Höhe des Pauschalbeitrags nach Artikel 3 Absatz 1 der Schulischen Beitragsverordnung 4 , an den Kosten des Schulgeldbeitrags zu beteiligen.
+
+___________
+4
+
+RB 10.4111
+Fassung gemäss RRB vom 13. Januar 2015, in Kraft gesetzt auf den 1. Februar 2015
+(AB vom 23. Januar 2015).
+6
+Eingefügt durch RRB vom 13. Januar 2015, in Kraft gesetzt auf den 1. Februar 2015
+(AB vom 23. Januar 2015).
+7
+Fassung gemäss RRB vom 26. November 2013, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 6. Dezember 2013).
+5
+
+3
+
+10.4113
+Höhe des Pauschalbeitrags nach Artikel 3 Absatz 1 der Schulischen Beitragsverordnung 8 , an den Kosten des Schulgeldbeitrags zu beteiligen.
 Artikel 7
 
 Beiträge an die ungedeckten Kosten der Ausbildung
@@ -136,18 +176,6 @@ c) im Besitz einer internationalen Swiss Olympic Talents Card 2 000 Franken.
 3 Der Beitrag nach Absatz 2 wird nur ausbezahlt, wenn ein entsprechender
 Nettoaufwand für das Ausüben der entsprechenden Sportart ausgewiesen
 wird.
-
-___________
-3
-
-Fassung gemäss RRB vom 26. November 2013, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 6. Dezember 2013).
-4
-RB 10.1222
-
-3
-
-10.4113
 3. Abschnitt:
 
 Erwachsenensport
@@ -161,12 +189,24 @@ Artikel 9
 
 Beiträge
 
-1 Private Organisationen, die sich der Sportförderung von Personen fortge-
+1 Private Organisationen, die sich auf kantonaler Ebene der Sportförderung
 
-schrittenen Alters widmen, erhalten einen Beitrag. Die Bildungs- und Kulturdirektion schliesst mit den entsprechenden privaten Organisationen Leistungsvereinbarungen ab. Die Leistungsvereinbarungen regeln die Art der
-Leistung und deren Abgeltung.
+von Personen fortgeschrittenen Alters widmen oder besondere Koordinationsaufgaben im Bereich des Erwachsenensports wahrnehmen, können einen Beitrag erhalten. Die Bildungs- und Kulturdirektion schliesst mit den
+entsprechenden privaten Organisationen Leistungsvereinbarungen ab, die
+die Art der Leistung und deren Abgeltung regeln. 9
 2 Private Organisationen, die sich der Sportförderung widmen und die mit
-Mannschaften an einem Meisterschaftsbetrieb der Aktivliga oder in der Erwachsenenkategorie teilnehmen, erhalten pro teilnehmende Mannschaft
+Mannschaften an einem Meisterschaftsbetrieb der Aktivliga oder in der Er___________
+8
+
+RB 10.1222
+Fassung gemäss RRB vom 13. Januar 2015, in Kraft gesetzt auf den 1. Februar 2015
+(AB vom 23. Januar 2015).
+9
+
+4
+
+10.4113
+wachsenenkategorie teilnehmen, erhalten pro teilnehmende Mannschaft
 einen Beitrag gemäss nachstehender Tabelle:
 Anzahl Meisterschaftsspiele pro Saison
 2 bis 6
@@ -232,9 +272,6 @@ sammenarbeit mit privaten Organisationen, die sich der Sportförderung
 widmen, Kurse für Personen organisieren, die Führungs- und Ausbildungsaufgaben in privaten Sportverbänden, Sportvereinen und andern Organisationen wahrnehmen, die sich der Sportförderung widmen.
 2 Erfolgt die Organisation in Zusammenarbeit mit privaten Organisationen,
 die sich der Sportförderung widmen, können diesen Beiträge an die Unkosten gewährt werden.
-4
-
-10.4113
 Artikel 11
 
 Beiträge an die Ausbildungskosten von Leitungspersonen
@@ -247,6 +284,10 @@ höchstens jedoch 750 Franken pro Ausbildung.
 2 Anrechenbar sind die reinen Kurskosten gemäss Kursausschreibung, ohne Spesen und weitere Auslagen.
 3 Ein Beitrag wird nur ausgerichtet, wenn die Ausbildung direkt mit den Führungs- und Ausbildungsaufgaben dieser Person zusammenhängt und einen
 Bezug zur entsprechenden Sportart aufweist. Der Beitrag wird der Organisation ausgerichtet, bei der die betreffende Person Mitglied ist.
+
+5
+
+10.4113
 Artikel 12
 
 Beiträge an die Erstellung und Sanierung
@@ -273,12 +314,7 @@ für die Anschaffung von Sportgeräten können die Beträge in Form von zinslose
 2 Der Darlehensanteil beträgt maximal 40 Prozent der Differenz aus den
 anrechenbaren Bruttobaukosten abzüglich der Beiträge der öffentlichen
 Hand, höchstens jedoch 100 000 Franken.
-5
-
-10.4113
-3 Private Organisationen, die sich der Sportförderung widmen, die für das-
-
-selbe Vorhaben Darlehen des Bundes auslösen können, erhalten kein Darlehen nach dieser Bestimmung.
+3 Private Organisationen, die sich der Sportförderung widmen, die für dasselbe Vorhaben Darlehen des Bundes auslösen können, erhalten kein Darlehen nach dieser Bestimmung.
 4 Die Rückzahlung wird in einem besonderen Darlehensvertrag geregelt.
 Artikel 14
 
@@ -290,6 +326,9 @@ anlagen, werden ihnen Pauschalbeiträge ausgerichtet.
 2 Entstehen Sportvereinen überdurchschnittlich hohe Kosten durch die Mie-
 
 te von Sportanlagen, können ihnen Beiträge von bis zu 50 Prozent der ausgewiesenen Mietkosten ausgerichtet werden. Keine Beiträge werden ausgerichtet an die Miete von Sportanlagen, die sich im Besitz der öffentlichen
+6
+
+10.4113
 Hand befinden oder die mit wesentlichen Beiträgen der öffentlichen Hand
 finanziert werden.
 3 Private Organisationen, die Sportanlagen unterhalten, die in erster Linie
@@ -317,21 +356,22 @@ gestellt wird.
 Wand- oder Deckenverankerungen oder fest montierte Aussengeräte und
 Ersatzteile.
 Artikel 16
-1 Private
 
 Beiträge an Sportverbände
 
+1 Private
+
 Sportverbände erhalten einen aktivitätsbezogenen Beitrag. Die
 Bildungs- und Kulturdirektion schliesst mit den entsprechenden privaten
-
-6
-
-10.4113
 Sportverbänden Leistungsvereinbarungen ab. Die Leistungsvereinbarungen
 regeln die Art der Leistung und deren Abgeltung.
 2 In Abweichung zu Artikel 1 Absatz 1 Buchstabe a können auch Vereinbarungen mit Zentralschweizer Sportorganisationen abgeschlossen werden,
 die ihren Sitz nicht im Kanton Uri haben, sofern sie eigene Nachwuchskader
 führen, an welchen Sportlerinnen und Sportler aus dem Kanton Uri angemessen beteiligt sind.
+
+7
+
+10.4113
 Artikel 17
 
 Beiträge an Sportanlässe
@@ -368,17 +408,19 @@ Artikel 19
 Auszahlung und Rückforderung von Beiträgen
 
 1 Beiträge an private Organisationen nach Artikel 5, Artikel 9 Absatz 2, Artikel 11, Artikel 14 Absatz 1 und 2 und Artikel 15 werden einmal jährlich auf
-
-7
-
-10.4113
 entsprechendes Gesuch hin ausbezahlt. Die Abteilung Sport stellt die entsprechenden Unterlagen zur Verfügung, prüft die Eingaben und stellt der
 Bildungs- und Kulturdirektion einen Auszahlungsantrag.
 2 Gesuche nach Artikel 7, Artikel 12, Artikel 13 und Artikel 17 können im
 Einzelfall bei der Abteilung Sport eingereicht werden. Gesuche sind in der
 Regel einzureichen, bevor die entsprechenden Massnahmen umgesetzt
 werden.
-3 Für nicht fristgerecht eingereichte Gesuche werden keine Beiträge ausgerichtet. Beiträge, die zu Unrecht bezogen wurden, werden zurückgefordert.
+
+8
+
+10.4113
+3 Für nicht fristgerecht eingereichte Gesuche werden keine Beiträge ausge-
+
+richtet. Beiträge, die zu Unrecht bezogen wurden, werden zurückgefordert.
 Artikel 20
 
 Vollzug
@@ -416,10 +458,6 @@ rektion und die Abteilung Sport in allen Fragen des Sports und der Sportförderu
 2 Zudem hat sie:
 a) der Bildungs- und Kulturdirektion Anträge für die Ausrichtung von Beiträgen zu unterbreiten;
 b) periodisch Ehrungen von Sportlerinnen und Sportlern zu organisieren.
-
-8
-
-10.4113
 5. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -428,21 +466,23 @@ Artikel 23
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 14. August 2007 über die Förderung des Sports 5 wird
+Das Reglement vom 14. August 2007 über die Förderung des Sports 10 wird
 aufgehoben.
 Artikel 24
 
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2012 in Kraft.
-
-Im Namen des Regierungsrats
-Der Landammann: Markus Züst
-Der Kanzleidirektor: Roman Balli
-
 ___________
-5
+10
 
 RB 10.4113
 
 9
+
+10.4113
+Im Namen des Regierungsrats
+Der Landammann: Markus Züst
+Der Kanzleidirektor: Roman Balli
+
+10
