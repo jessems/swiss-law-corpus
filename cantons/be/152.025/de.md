@@ -3,489 +3,985 @@ jurisdiction: "BE"
 number: "152.025"
 title: "Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/128291/de"
+version: "2015-02-01"
+source: "https://www.lexfind.ch/tolv/128304/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22869"
 format: "pdf"
 ---
 
+1
+
 152.025
-26. Juni 1996
 
 Verordnung
 über das Vernehmlassungs- und das Mitberichtsverfahren (VMV)
+vom 26.06.1996 (Stand 01.02.2015)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 41 sowie Artikel 50 Buchstabenc und d des Gesetzes vom 20. Juni 1995 über die
-Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG [BSG 152.01]),
+gestützt auf Artikel 41 sowie Artikel 50 Buchstaben c und d des Gesetzes vom
+20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung
+(Organisationsgesetz, OrG1)),
 auf Antrag der Staatskanzlei,
 beschliesst:
-1. Allgemeine Bestimmungen
+
+1 Allgemeine Bestimmungen
 Art. 1
 Geltungsbereich
-1 Diese Verordnung regelt
-
+1
+Diese Verordnung regelt
 a
 
-das Vorverfahren (Vernehmlassungsverfahren, andere Formen externer Konsultation),
-
+das Vorverfahren (Vernehmlassungsverfahren, andere Formen externer
+Konsultation),
 b
-
 das Mitberichtsverfahren,
-
 c
-
 Vernehmlassungen zu Vorlagen des Bundes.
-
-2 Die Vorschriften der Grossratsgesetzgebung für die Durchführung von Vernehmlassungsverfahren zu
-
-parlamentarischen Initiativen bleiben vorbehalten.
+2
+Die Vorschriften der Grossratsgesetzgebung für die Durchführung von Vernehmlassungsverfahren zu parlamentarischen Initiativen bleiben vorbehalten.
 Art. 2
 Politische Mitwirkung
-Die Bestimmungen über die politische Mitwirkung des Berner Jura und der französischsprachigen
-Bevölkerung des Amtsbezirks Biel finden in jedem Fall Anwendung.
-Art. 3 [Fassung vom 19. 2. 2014]
+1
+Die Bestimmungen über die politische Mitwirkung des Berner Jura und der
+französischsprachigen Bevölkerung des Amtsbezirks Biel finden in jedem Fall
+Anwendung.
+Art. 3 *
 Begleitende Rechtsetzung
-1 Alle Erlassentwürfe, die den Direktionen und der Staatskanzlei zur Stellungnahme unterbreitet werden,
+1
+Alle Erlassentwürfe, die den Direktionen und der Staatskanzlei zur Stellungnahme unterbreitet werden, werden gleichzeitig dem Dienst für begleitende
+Rechtsetzung, jurassische Angelegenheiten und Zweisprachigkeit der Staatskanzlei zugestellt.
 
-werden gleichzeitig dem Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten und
-Zweisprachigkeit der Staatskanzlei zugestellt.
-2 Direktionsverordnungen werden dem Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten
+1)
 
-und Zweisprachigkeit der Staatskanzlei in den beiden Amtssprachen auch dann vorgelegt, wenn keine
-Konsultation der Direktionen und der Staatskanzlei stattfindet.
-3 Die Erlassentwürfe werden dem Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten und
+BSG 152.01
+* Änderungstabellen am Schluss des Erlasses
+96-49
 
-Zweisprachigkeit in den beiden Amtssprachen zugestellt. Ist dies nicht möglich, wird die übersetzte
-Fassung so rasch als möglich zur Überprüfung der Übersetzung nachgereicht.
-4 Besondere Fragen der Inkraftsetzung und der amtlichen Veröffentlichung werden spätestens während
+152.025
 
-des Mitberichtsverfahrens mit dem Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten und
-Zweisprachigkeit der Staatskanzlei abgesprochen.
-Art. 3a [Eingefügt am 22. 10. 2008]
+2
+
+2
+
+Direktionsverordnungen werden dem Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten und Zweisprachigkeit der Staatskanzlei in den beiden Amtssprachen auch dann vorgelegt, wenn keine Konsultation der Direktionen und der Staatskanzlei stattfindet.
+3
+
+Die Erlassentwürfe werden dem Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten und Zweisprachigkeit in den beiden Amtssprachen zugestellt. Ist dies nicht möglich, wird die übersetzte Fassung so rasch als möglich zur Überprüfung der Übersetzung nachgereicht.
+4
+
+Besondere Fragen der Inkraftsetzung und der amtlichen Veröffentlichung werden spätestens während des Mitberichtsverfahrens mit dem Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten und Zweisprachigkeit der
+Staatskanzlei abgesprochen.
+Art. 3a *
 Koordination mit der Aufsichtsstelle für Datenschutz
-Erlassentwürfe und andere Massnahmen nach Artikel 34 Absatz 1 Buchstabe k des Datenschutzgesetzes
-vom 19. Februar 1986 (KDSG) [BSG 152.04], welche die Bearbeitung von Personendaten und den
-Datenschutz betreffen, werden der Aufsichtsstelle für Datenschutz vorgelegt.
+1
+Erlassentwürfe und andere Massnahmen nach Artikel 34 Absatz 1 Buchstabe
+k des Datenschutzgesetzes vom 19. Februar 1986 (KDSG) 1), welche die Bearbeitung von Personendaten und den Datenschutz betreffen, werden der Aufsichtsstelle für Datenschutz vorgelegt.
+Art. 3b *
+Einbezug der Justizleitung
+1
+Erlassentwürfe und andere Geschäfte, welche die Gerichtsbehörden oder die
+Staatsanwaltschaft betreffen, werden der Justizleitung zur Stellungnahme vorgelegt.
 
-2. Konsultation während des Vorverfahrens
+2 Konsultation während des Vorverfahrens
 2.1 Vernehmlassungsverfahren
-
 2.1.1 Grundsätzliches
-Art. 4 [Fassung vom 17. 5. 2006]
+Art. 4 *
 Grundsatz
-1 Im Vernehmlassungsverfahren werden kantonale Behörden, Gemeinden, Landeskirchen, politische
+1
+Im Vernehmlassungsverfahren werden kantonale Behörden, Gemeinden,
+Landeskirchen, politische Parteien, Arbeitgeber- und Arbeitnehmerorganisationen und weitere interessierte Kreise zu politisch bedeutenden Vorlagen angehört.
+2
 
-Parteien, Arbeitgeber- und Arbeitnehmerorganisationen und weitere interessierte Kreise zu politisch
-bedeutenden Vorlagen angehört.
-2 Das Vernehmlassungsverfahren wird in der Regel elektronisch durchgeführt.
+1)
+
+Das Vernehmlassungsverfahren wird in der Regel elektronisch durchgeführt.
+
+BSG 152.04
+
+3
+
+152.025
 
 Art. 5
 Gegenstand
-1 Ein Vernehmlassungsverfahren wird durchgeführt
-
+1
+Ein Vernehmlassungsverfahren wird durchgeführt
 a
+b
+c
+d
+e
 
 zu Verfassungsänderungen,
-
-b
-
 zu Gesetzen,
-
-c
-
 zu Grundsatzbeschlüssen des Grossen Rates,
-
-d
-
 zu Erlassen, welche erhebliche Auswirkungen auf die Gemeinden haben,
-
-e
-
 wo es das kantonale Recht verlangt.
+2
+Bei Vorlagen von untergeordneter Bedeutung kann auf die Durchführung eines Vernehmlassungsverfahrens verzichtet werden.
+3
 
-2 Bei Vorlagen von untergeordneter Bedeutung kann auf die Durchführung eines
-
-Vernehmlassungsverfahrens verzichtet werden.
-3 Wenn es die Tragweite oder besondere Umstände gebieten, kann zudem ein
-
+Wenn es die Tragweite oder besondere Umstände gebieten, kann zudem ein
 Vernehmlassungsverfahren durchgeführt werden bei
 a
-
-Vorlagen, die der Bund dem Regierungsrat zur Stellungnahme unterbreitet,
-
 b
-
-interkantonalen Verträgen,
-
 c
-
-Dekreten,
-
 d
-
-Verordnungen,
-
 e
 
+Vorlagen, die der Bund dem Regierungsrat zur Stellungnahme unterbreitet,
+interkantonalen Verträgen,
+Dekreten,
+Verordnungen,
 Beschlüssen des Grossen Rates.
 
 2.1.2 Vorgehen
 Art. 6
 Einleitung
-1 Der Regierungsrat beschliesst auf Antrag der zuständigen Direktion oder der Staatskanzlei über die
+1
+Der Regierungsrat beschliesst auf Antrag der zuständigen Direktion oder der
+Staatskanzlei über die Einleitung eines Vernehmlassungsverfahrens.
+2
 
-Einleitung eines Vernehmlassungsverfahrens.
-2 ... [Aufgehoben am 25. 2. 2009]
-3 Dem Antrag an den Regierungsrat liegen der Entwurf der Vernehmlassungsunterlagen sowie der
+…*
 
-Entwurf der Medienmitteilung bei. [Eingefügt am 17. 5. 2006]
+3
+
+Dem Antrag an den Regierungsrat liegen der Entwurf der Vernehmlassungsunterlagen sowie der Entwurf der Medienmitteilung bei. *
 Art. 7
 Durchführung
-1 Die Durchführung des Vernehmlassungsverfahrens ist Sache der zuständigen Direktion oder der
+1
+Die Durchführung des Vernehmlassungsverfahrens ist Sache der zuständigen
+Direktion oder der Staatskanzlei.
+2
 
-Staatskanzlei.
-2 Diese stellt den Adressaten die Unterlagen für die Vernehmlassung elektronisch zu, unter Mitteilung der
+Diese stellt den Adressaten die Unterlagen für die Vernehmlassung elektronisch zu, unter Mitteilung der Frist für die Stellungnahme. *
+3
 
-Frist für die Stellungnahme. [Fassung vom 17. 5. 2006]
-3 Den Unterlagen wird eine Liste aller Adressaten und in der Regel ein Fragenkatalog beigelegt.
-4 Die Einladung zur Vernehmlassung richtet sich an die leitenden Stellen der anzuhörenden Behörden
+Den Unterlagen wird eine Liste aller Adressaten und in der Regel ein Fragenkatalog beigelegt.
+4
 
-und Organisationen.
+Die Einladung zur Vernehmlassung richtet sich an die leitenden Stellen der
+anzuhörenden Behörden und Organisationen.
+
+152.025
+
+4
+
 Art. 8
 Sprachen
-Die Unterlagen für die Vernehmlassung werden in deutscher und französischer Sprache bereitgestellt und
-
-grundsätzlich an alle Adressaten in beiden Sprachen versandt.
+1
+Die Unterlagen für die Vernehmlassung werden in deutscher und französischer Sprache bereitgestellt und grundsätzlich an alle Adressaten in beiden
+Sprachen versandt.
 Art. 9
 Frist
-1 Die Vernehmlassungsfrist beträgt grundsätzlich drei Monate. Sie bemisst sich insbesondere nach Art
+1
+Die Vernehmlassungsfrist beträgt grundsätzlich drei Monate. Sie bemisst sich
+insbesondere nach Art und Umfang des Geschäftes. Ferien- und Feiertage
+sind zu berücksichtigen.
+2
 
-und Umfang des Geschäftes. Ferien- und Feiertage sind zu berücksichtigen.
-2 Bei Dringlichkeit können kürzere Fristen angesetzt werden.
+Bei Dringlichkeit können kürzere Fristen angesetzt werden.
 
 Art. 10
 Form
-1 Die Stellungnahme erfolgt schriftlich. Sie kann in elektronischer Form oder in Papierform eingereicht
+1
+Die Stellungnahme erfolgt schriftlich. Sie kann in elektronischer Form oder in
+Papierform eingereicht werden. *
+2
 
-werden. [Fassung vom 17. 5. 2006]
-2 Aus wichtigen Gründen, namentlich bei dringlichen Vorlagen, kann der Regierungsrat anstelle des
+Aus wichtigen Gründen, namentlich bei dringlichen Vorlagen, kann der Regierungsrat anstelle des schriftlichen Verfahrens eine konferenzielle Anhörung anordnen. Über die Anhörung wird ein Protokoll geführt.
+3
 
-schriftlichen Verfahrens eine konferenzielle Anhörung anordnen. Über die Anhörung wird ein Protokoll
-geführt.
-3 Das Einreichen einer schriftlichen Stellungnahme bleibt auch im Falle einer konferenziellen Anhörung
-
-möglich.
-Art. 11 [Fassung vom 2. 12. 2009]
+Das Einreichen einer schriftlichen Stellungnahme bleibt auch im Falle einer
+konferenziellen Anhörung möglich.
+Art. 11 *
 Auswertung
-1 Die zuständige Direktion oder die Staatskanzlei wertet die Stellungnahmen aus, erstellt einen
+1
+Die zuständige Direktion oder die Staatskanzlei wertet die Stellungnahmen
+aus, erstellt einen Auswertungsbericht und bereinigt die Vorlage. Die Stellungnahmen der Direktionen und der Staatskanzlei werden separat ausgewertet.
+2
 
-Auswertungsbericht und bereinigt die Vorlage. Die Stellungnahmen der Direktionen und der Staatskanzlei
-werden separat ausgewertet.
-2 Der Vortrag enthält in geeigneter Form das Ergebnis des Vernehmlassungsverfahrens und zeigt die
+Der Vortrag enthält in geeigneter Form das Ergebnis des Vernehmlassungsverfahrens und zeigt die Hauptpunkte auf, die bestritten werden. Die Stellungnahmen der Direktionen und der Staatskanzlei werden nicht erwähnt.
 
-Hauptpunkte auf, die bestritten werden. Die Stellungnahmen der Direktionen und der Staatskanzlei werden
-nicht erwähnt.
 2.1.3 Information der Öffentlichkeit
 Art. 12
 Veröffentlichung
-1 Die Staatskanzlei gibt die Einleitung eines Vernehmlassungsverfahrens durch Veröffentlichung im
-
-Amtsblatt des Kantons Bern, im Feuille officielle du Jura bernois sowie auf dem kantonalen Internetportal
-bekannt. [Fassung vom 17. 5. 2006]
-2 Die Veröffentlichung enthält
+1
+Die Staatskanzlei gibt die Einleitung eines Vernehmlassungsverfahrens durch
+Veröffentlichung im Amtsblatt des Kantons Bern, im Feuille officielle du Jura
+bernois sowie auf dem kantonalen Internetportal bekannt. *
+2
 
 a
-
-den Titel der Vorlage,
-
 b
 
+Die Veröffentlichung enthält
+den Titel der Vorlage,
 die Frist zur Stellungnahme,
 
-c
+5
 
-die für die Bearbeitung und für Rückfragen zuständige Dienststelle, [Fassung vom 17. 5. 2006]
+152.025
 
-d
+c*
+d*
 
-die elektronische Fundstelle bzw. Internetadresse der Vernehmlassungsunterlagen, [Fassung
-vom 17. 5. 2006]
+die für die Bearbeitung und für Rückfragen zuständige Dienststelle,
+die elektronische Fundstelle bzw. Internetadresse der Vernehmlassungsunterlagen,
+einen Hinweis auf die Möglichkeit der Teilnahme (Art. 16 und 17a).
 
-e
+e*
 
-einen Hinweis auf die Möglichkeit der Teilnahme (Art. 16 und 17a). [Eingefügt am 17. 5. 2006]
+Art. 13 *
 
-Art. 13
-... [Aufgehoben am 17. 5. 2006]
+…
+
 Art. 14
 Medienorientierung
-1 Das Amt für Kommunikation [Fassung vom 2. 7. 2008] orientiert über die Einleitung eines
+1
+Das Amt für Kommunikation orientiert über die Einleitung eines Vernehmlassungsverfahrens zu kantonalen Vorlagen und stellt den akkreditierten Medienschaffenden die Unterlagen elektronisch zur Verfügung. *
+2
 
-Vernehmlassungsverfahrens zu kantonalen Vorlagen und stellt den akkreditierten Medienschaffenden die
-Unterlagen elektronisch zur Verfügung. [Fassung vom 17. 5. 2006]
-2 Bei wichtigen Vorlagen findet in der Regel eine Medienkonferenz statt.
+Bei wichtigen Vorlagen findet in der Regel eine Medienkonferenz statt.
 
 Art. 15
-
 Öffentlichkeitsprinzip
-1 Die Vernehmlassungsunterlagen, die Stellungnahmen, die Protokolle konferenzieller Anhörungen sowie
+1
+Die Vernehmlassungsunterlagen, die Stellungnahmen, die Protokolle konferenzieller Anhörungen sowie der Auswertungsbericht sind öffentlich zugänglich. *
+2
 
-der Auswertungsbericht sind öffentlich zugänglich. [Fassung vom 17. 5. 2006]
-2 Die Veröffentlichung der Vernehmlassungsunterlagen unmittelbar nach dem Beschluss des
+Die Veröffentlichung der Vernehmlassungsunterlagen unmittelbar nach dem
+Beschluss des Regierungsrates über die Einleitung obliegt der Staatskanzlei. *
+3
 
-Regierungsrates über die Einleitung obliegt der Staatskanzlei. [Fassung vom 17. 5. 2006]
-3 Die Direktionen oder die Staatskanzlei entscheiden über eine allfällige Veröffentlichung der
+Die Direktionen oder die Staatskanzlei entscheiden über eine allfällige Veröffentlichung der Stellungnahmen, der Protokolle konferenzieller Anhörungen sowie des Auswertungsberichts. Die Stellungnahmen der Direktionen und der
+Staatskanzlei sind vertraulich. *
+4
 
-Stellungnahmen, der Protokolle konferenzieller Anhörungen sowie des Auswertungsberichts. Die
-Stellungnahmen der Direktionen und der Staatskanzlei sind vertraulich. [Fassung vom 2. 12. 2009]
-4 Bei wichtigen Vorlagen informiert das Amt für Kommunikation [Fassung vom 2. 7. 2008] über das
+Bei wichtigen Vorlagen informiert das Amt für Kommunikation über das Ergebnis des Vernehmlassungsverfahrens. *
 
-Ergebnis des Vernehmlassungsverfahrens. [Eingefügt am 17. 5. 2006; entspricht dem bisherigen Absatz 2]
 2.1.4 Adressaten
 Art. 16
 Adressatenliste
-1 Die Staatskanzlei führt eine Liste der Adressaten, die in jedem Vernehmlassungsverfahren anzuhören
-
-sind. In diese Liste werden aufgenommen [Fassung vom 13. 3. 2013]
+1
+Die Staatskanzlei führt eine Liste der Adressaten, die in jedem Vernehmlassungsverfahren anzuhören sind. In diese Liste werden aufgenommen *
 a
+b*
+c
+d*
+e
+f*
 
 die Direktionen und die Staatskanzlei,
-
-b
-
-der Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten und Zweisprachigkeit der
-Staatskanzlei, [Fassung vom 19. 2. 2014]
-
-c
-
+der Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten
+und Zweisprachigkeit der Staatskanzlei,
 die Fachkommission für Gleichstellungsfragen,
-
-d
-
-die Justizleitung, [Fassung vom 19. 2. 2014]
-
-e
-
+die Justizleitung,
 das Verwaltungsgericht,
+…
 
-f
+152.025
 
-... [Aufgehoben am 19. 2. 2014]
+6
 
 g
-
-die Landeskirchen, [Die Buchstaben g bis l entsprechen den bisherigen Buchstaben f bis k]
-
 h
-
-die Interessengemeinschaft der jüdischen Gemeinden des Kantons Bern, [Die Buchstaben g bis l
-entsprechen den bisherigen Buchstaben f bis k]
-
 i
-
-die Interessenverbände bernischer Gemeinden, [Die Buchstaben g bis l entsprechen den bisherigen
-Buchstaben f bis k]
-
 k
-
-die Gemeinden mit über 10 000 Einwohnerinnen und Einwohnern, [Die Buchstaben g bis l
-entsprechen den bisherigen Buchstaben f bis k]
-
 l
+m*
+n*
 
-die Regionalkonferenzen, [Die Buchstaben g bis l entsprechen den bisherigen Buchstaben f bis k]
-
-m der Bernjurassische Rat, [Fassung vom 19. 2. 2014]
-n
-
-der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel (RFB),
-[Fassung vom 19. 2. 2014]
-
+die Landeskirchen,
+die Interessengemeinschaft der jüdischen Gemeinden des Kantons Bern,
+die Interessenverbände bernischer Gemeinden,
+die Gemeinden mit über 10 000 Einwohnerinnen und Einwohnern,
+die Regionalkonferenzen,
+der Bernjurassische Rat,
+der Rat für französischsprachige Angelegenheiten des zweisprachigen
+Amtsbezirks Biel (RFB),
 o
-
-der Verein bernischer Regierungsstatthalter, [Die Buchstaben o bis r entsprechen den bisherigen
-Buchstaben m bis p]
-
+der Verein bernischer Regierungsstatthalter,
 p
-
-die im Grossen Rat vertretenen politischen Parteien, [Die Buchstaben o bis r entsprechen den
-bisherigen Buchstaben m bis p]
-
+die im Grossen Rat vertretenen politischen Parteien,
 q
-
-die Dachverbände der bernischen Arbeitgeber- und Arbeitnehmerorganisationen, [Die
-Buchstaben o bis r entsprechen den bisherigen Buchstaben m bis p]
-
+die Dachverbände der bernischen Arbeitgeber- und Arbeitnehmerorganisationen,
 r
+die Dachverbände bernischer Frauenorganisationen.
+2
+Die Staatskanzlei veröffentlicht die Adressatenliste. *
+3
 
-die Dachverbände bernischer Frauenorganisationen. [Die Buchstaben o bis r entsprechen den
-bisherigen Buchstaben m bis p]
-
-2 Die Staatskanzlei veröffentlicht die Adressatenliste. [Fassung vom 17. 5. 2006]
-3 Die Direktionen und die Staatskanzlei können diese Liste mit den in ihren Fachgebieten zusätzlich
-
-anzuhörenden Behörden und Organisationen ergänzen.
+Die Direktionen und die Staatskanzlei können diese Liste mit den in ihren
+Fachgebieten zusätzlich anzuhörenden Behörden und Organisationen ergänzen.
 Art. 17
 Aufnahmegesuche
-1 Gesuche um Aufnahme in die Adressatenliste für sämtliche Vernehmlassungsverfahren (Art. 16 Abs. 1)
+1
+Gesuche um Aufnahme in die Adressatenliste für sämtliche Vernehmlassungsverfahren (Art. 16 Abs. 1) sind an die Staatskanzlei zu richten. Über diese Gesuche verfügt die Staatskanzlei. Die Abweisung des Gesuches kann
+nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 1) angefochten werden.
+2
 
-sind an die Staatskanzlei zu richten. Über diese Gesuche verfügt die Staatskanzlei. Die Abweisung des
+Gesuche um Aufnahme in die ergänzenden Listen der Direktionen und der
+Staatskanzlei (Art. 16 Abs. 3) sind an die fachlich zuständige Direktion bzw. an
+die Staatskanzlei zu richten. Es besteht kein Anspruch auf Aufnahme in diese
+Listen.
+Art. 17a * Übrige Teilnehmer
+1
+Organisationen und Einzelpersonen, die nicht zum Adressatenkreis gemäss
+Artikel 16 gehören, können ebenfalls eine schriftliche Stellungnahme einreichen.
+Art. 17b * Behandlung der Stellungnahmen
+1
+Die Stellungnahmen werden zur Kenntnis genommen, gewichtet und ausgewertet.
+1)
 
-Gesuches kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21]
-angefochten werden.
-2 Gesuche um Aufnahme in die ergänzenden Listen der Direktionen und der Staatskanzlei (Art. 16 Abs. 3)
+BSG 155.21
 
-sind an die fachlich zuständige Direktion bzw. an die Staatskanzlei zu richten. Es besteht kein Anspruch
-auf Aufnahme in diese Listen.
-Art. 17a [Eingefügt am 17. 5. 2006]
-Übrige Teilnehmer
-Organisationen und Einzelpersonen, die nicht zum Adressatenkreis gemäss Artikel 16 gehören, können
-ebenfalls eine schriftliche Stellungnahme einreichen.
-Art. 17b [Eingefügt am 17. 5. 2006]
-Behandlung der Stellungnahmen
-1 Die Stellungnahmen werden zur Kenntnis genommen, gewichtet und ausgewertet.
-2 Die Einreichung einer Stellungnahme begründet keinen Anspruch auf Antwort oder zusätzliche
+7
 
-Anhörung.
+152.025
+
+2
+
+Die Einreichung einer Stellungnahme begründet keinen Anspruch auf Antwort
+oder zusätzliche Anhörung.
+
 2.1.5 Kosten
-Art. 18 [Fassung vom 17. 5. 2006]
+Art. 18 *
 Unentgeltliche Abgabe
+1
 Die Vernehmlassungsunterlagen sind im Internet unentgeltlich zugänglich.
-Art. 19 [Fassung vom 17. 5. 2006]
+Art. 19 *
 Abgabe gegen Entgelt
-Gegen Entrichtung einer Gebühr (Art. 25 der Verordnung vom 22. Februar 1995 über die Gebühren der
-Kantonsverwaltung, GebV [BSG 154.21]) können die Vernehmlassungsunterlagen bei der zuständigen
-Dienststelle in Papierform bezogen werden.
-Art. 20 [Fassung vom 17. 5. 2006]
+1
+Gegen Entrichtung einer Gebühr (Art. 25 der Verordnung vom 22. Februar
+1995 über die Gebühren der Kantonsverwaltung, GebV 1)) können die Vernehmlassungsunterlagen bei der zuständigen Dienststelle in Papierform bezogen
+werden.
+Art. 20 *
 Einsichtnahme
+1
 Die Einsichtnahme in amtliche Akten ist nach Abschluss des Vernehmlassungsverfahrens unentgeltlich.
+
 2.2 Andere Formen von Konsultationen
 Art. 21
-1 Im Vorverfahren können die Direktionen und die Staatskanzlei sowie, nach Massgabe der
+1
+Im Vorverfahren können die Direktionen und die Staatskanzlei sowie, nach
+Massgabe der Geschäftsordnung, deren Ämter interessierte Kreise auch ausserhalb eines Vernehmlassungsverfahrens konsultieren.
+2
 
-Geschäftsordnung, deren Ämter interessierte Kreise auch ausserhalb eines Vernehmlassungsverfahrens
-konsultieren.
-2 Die Konsultation ersetzt in den Fällen von Artikel 5 Absatz 1 das Vernehmlassungsverfahren nicht.
-3 Der Vortrag an den Regierungsrat enthält in geeigneter Form das Ergebnis der Konsultation und zeigt
+Die Konsultation ersetzt in den Fällen von Artikel 5 Absatz 1 das Vernehmlassungsverfahren nicht.
+3
 
-die Hauptpunkte auf, die bestritten werden.
-3. Mitberichtsverfahren
+Der Vortrag an den Regierungsrat enthält in geeigneter Form das Ergebnis
+der Konsultation und zeigt die Hauptpunkte auf, die bestritten werden.
+
+3 Mitberichtsverfahren
 Art. 22
 Grundsatz
-1 Das Mitberichtsverfahren dient der Meinungsbildung und der Differenzbereinigung auf Stufe
+1
+Das Mitberichtsverfahren dient der Meinungsbildung und der Differenzbereinigung auf Stufe Regierungsrat.
 
-Regierungsrat.
-2 Ein Mitberichtsverfahren wird durchgeführt
+1)
+
+BSG 154.21
+
+152.025
+2
+
+8
+
+Ein Mitberichtsverfahren wird durchgeführt
 
 a
 
-zu Erlassen, Grundsatzbeschlüssen des Grossen Rates, Initiativen und Berichten des
-Regierungsrates an den Grossen Rat, bei den Direktionen und der Staatskanzlei,
-
+zu Erlassen, Grundsatzbeschlüssen des Grossen Rates, Initiativen und
+Berichten des Regierungsrates an den Grossen Rat, bei den Direktionen
+und der Staatskanzlei,
 b
-
-zu Antworten zu parlamentarischen Vorstössen, gemäss Zuweisung durch den Regierungsrat,
-
+zu Antworten zu parlamentarischen Vorstössen, gemäss Zuweisung durch
+den Regierungsrat,
 c
-
-in den übrigen Fällen von Artikel 36 OrG [BSG 152.01] und wenn es die besondere
-Gesetzgebung verlangt, bei den jeweils betroffenen Direktionen oder bei der Staatskanzlei,
-
+in den übrigen Fällen von Artikel 36 OrG 1) und wenn es die besondere Gesetzgebung verlangt, bei den jeweils betroffenen Direktionen oder bei der
+Staatskanzlei,
 d
-
 bei Anordnung durch den Regierungsrat gemäss dessen Beschluss,
-
 e
-
-in besonderen Fällen vor dem Beschluss über die Einleitung eines Vernehmlassungsverfahrens
-(Art. 6), bei den Direktionen und der Staatskanzlei.
-
-3 Die Durchführung des Mitberichtsverfahrens erfolgt unmittelbar vor der Antragstellung der Direktion oder
-
-der Staatskanzlei an den Regierungsrat, unabhängig von einer Konsultation im Vorverfahren.
-Art. 23 [Fassung vom 13. 3. 2013]
+in besonderen Fällen vor dem Beschluss über die Einleitung eines Vernehmlassungsverfahrens (Art. 6), bei den Direktionen und der Staatskanzlei.
+3
+Die Durchführung des Mitberichtsverfahrens erfolgt unmittelbar vor der Antragstellung der Direktion oder der Staatskanzlei an den Regierungsrat, unabhängig von einer Konsultation im Vorverfahren.
+Art. 23 *
 Form
-1 Das Mitberichtsverfahren wird in Papierform oder in elektronischer Form schriftlich durchgeführt.
-2 Wird in einem Mitberichtsverfahren gemäss Finanzhaushaltgesetzgebung nur die Finanzdirektion zur
+1
+Das Mitberichtsverfahren wird in Papierform oder in elektronischer Form
+schriftlich durchgeführt.
+2
 
-Stellungnahme eingeladen, erfolgt der Versand in Papierform.
+Wird in einem Mitberichtsverfahren gemäss Finanzhaushaltgesetzgebung nur
+die Finanzdirektion zur Stellungnahme eingeladen, erfolgt der Versand in Papierform.
 Art. 24
 Frist
-1 Die Frist zur Stellungnahme beträgt mindestens drei Wochen. Sie ist während der sitzungsfreien Zeit
-
-des Regierungsrates angemessen zu verlängern. [Fassung vom 25. 2. 2009]
-2 Kürzere Fristen sind möglich
+1
+Die Frist zur Stellungnahme beträgt mindestens drei Wochen. Sie ist während
+der sitzungsfreien Zeit des Regierungsrates angemessen zu verlängern. *
+2
 
 a
-
-bei Dringlichkeit,
-
 b
 
+Kürzere Fristen sind möglich
+bei Dringlichkeit,
 wenn im Vorverfahren die Direktionen und die Staatskanzlei bereits begrüsst worden sind.
 
-Art. 25 [Fassung vom 2. 12. 2009]
+Art. 25 *
 Ergebnis
-Der Regierungsrat ist in einem Begleitschreiben zur Traktandierung der Vorlage über das Ergebnis des
-Mitberichtsverfahrens zu unterrichten. Es sind ihm die Änderungen der Vorlage aufgrund des
-Mitberichtsverfahrens sowie abweichende Meinungen aufzuzeigen.
-Art. 25a [Fassung vom 13. 3. 2013]
-Vertraulichkeit
-Stellungnahmen der einzelnen Mitglieder des Regierungsrates, der Direktionen und der Staatskanzlei im
-Mitberichtsverfahren sowie Informationen über das Ergebnis des Mitberichtsverfahrens sind nicht
-öffentlich.
-4. Vorlagen des Bundes
+1
+Der Regierungsrat ist in einem Begleitschreiben zur Traktandierung der Vorlage über das Ergebnis des Mitberichtsverfahrens zu unterrichten. Es sind ihm
+die Änderungen der Vorlage aufgrund des Mitberichtsverfahrens sowie abweichende Meinungen aufzuzeigen.
+1)
+
+BSG 152.01
+
+9
+
+152.025
+
+Art. 25a * Vertraulichkeit
+1
+Stellungnahmen der einzelnen Mitglieder des Regierungsrates, der Direktionen, der Staatskanzlei und der Justizleitung im Mitberichtsverfahren sowie Informationen über das Ergebnis des Mitberichtsverfahrens sind nicht öffentlich. *
+
+4 Vorlagen des Bundes
 Art. 26
-1 Unter Vorbehalt [Fassung vom 17. 5. 2006] der Mitwirkungsrechte der Bevölkerung und des Grossen
+*
+1
+Unter Vorbehalt der Mitwirkungsrechte der Bevölkerung und des Grossen Rates ist der Regierungsrat zuständig für die Stellungnahme zu Vorlagen des
+Bundes. Er kann diese Stellungnahmen mit anderen Kantonen koordinieren.
+2
 
-Rates ist der Regierungsrat zuständig für die Stellungnahme zu Vorlagen des Bundes. Er kann diese
-Stellungnahmen mit anderen Kantonen koordinieren.
-2 Die Staatskanzlei stellt die Stellungnahmen zu Vorlagen des Bundes den bernischen Mitgliedern der
+Die Staatskanzlei stellt die Stellungnahmen zu Vorlagen des Bundes den bernischen Mitgliedern der Bundesversammlung, den akkreditierten Medienschaffenden und auf Verlangen weiteren interessierten Dritten zu.
+3
 
-Bundesversammlung, den akkreditierten Medienschaffenden und auf Verlangen weiteren interessierten
-Dritten zu. [Fassung vom 17. 5. 2006]
-3 ... [Aufgehoben am 17. 5. 2006]
+…*
 
-4a. Archivierung [Eingefügt am 17. 5. 2006]
-Art. 26a [Eingefügt am 17. 5. 2006]
-Die im Zusammenhang mit einem Vernehmlassungs- oder Mitberichtsverfahren anfallenden Unterlagen
-sind nach den Bestimmungen der Verordnung vom 24. Juni 1992 über das Staatsarchiv des Kantons Bern
-[Aufgehoben durch V vom 4. 11. 2009 über die Archivierung, BSG 108.111] in Papierform zu archivieren.
-5. Schlussbestimmungen
+4a Archivierung *
+Art. 26a *
+1
+Die im Zusammenhang mit einem Vernehmlassungs- oder Mitberichtsverfahren anfallenden Unterlagen sind nach den Bestimmungen der Verordnung vom
+24. Juni 1992 über das Staatsarchiv des Kantons Bern 1) in Papierform zu archivieren.
+
+1)
+
+Aufgehoben durch V vom 4. 11. 2009 über die Archivierung, BSG 108.111
+
+152.025
+
+10
+
+5 Schlussbestimmungen
 Art. 27
-
 Änderung eines Erlasses
-Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung [BSG 154.21]
-(Gebührenverordnung, GebV) wird wie folgt geändert:
+1
+Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung1) (Gebührenverordnung, GebV) wird wie folgt geändert:
 Art. 28
 Aufhebung eines Erlasses
-Die Verordnung vom 24. Februar 1993 über das Vernehmlassungsverfahren (VvV) wird aufgehoben.
+1
+Die Verordnung vom 24. Februar 1993 über das Vernehmlassungsverfahren
+(VvV) wird aufgehoben.
 Art. 29
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. August 1996 in Kraft.
+
+A1 … *
 Bern, 26. Juni 1996
+
+1)
+
+BSG 154.21
+
 Im Namen des Regierungsrates,
 Der Präsident: Lauri
 Der Staatsschreiber: Nuspliger
-Anhang zur Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren [Aufgehoben am
-17. 5. 2006]
 
-Anhang
-26.6.1996 V
-BAG 96–49, in Kraft am 1. 8. 1996
-Änderungen
-17.5.2006 V
-BAG 06–63, in Kraft am 1. 8. 2006
-2.7.2008 V
-über die Organisation und die Aufgaben der Staatskanzlei, BAG 08–73 (II.), in Kraft am 1. 8. 2008
-22.10.2008 V
-Datenschutzverordnung, BAG 08–119 (Art. 17), in Kraft am 1. 1. 2009
-25.2.2009 V
-BAG 09–29, in Kraft am 1. 5. 2009
-2.12.2009 V
-BAG 10–1, in Kraft am 1. 2. 2010
-13.3.2013 V
-über die Klassifizierung, die Veröffentlichung und die Archivierung von Dokumenten zu
-Regierungsratsgeschäften, BAG 13–19 (Art. 16), in Kraft am 1. 10. 2013
-19.2.2014 V
-über die Organisation und die Aufgaben der Staatskanzlei, BAG 14–28 (II.), in Kraft am 1. 3. 2014
+11
+
+152.025
+
+Änderungstabelle - nach Beschluss
+Beschluss
+26.06.1996
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+02.07.2008
+02.07.2008
+22.10.2008
+25.02.2009
+25.02.2009
+02.12.2009
+02.12.2009
+02.12.2009
+13.03.2013
+13.03.2013
+13.03.2013
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+26.11.2014
+
+Inkrafttreten
+01.08.1996
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2008
+01.08.2008
+01.01.2009
+01.05.2009
+01.05.2009
+01.02.2010
+01.02.2010
+01.02.2010
+01.10.2013
+01.10.2013
+01.10.2013
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.02.2015
+
+Element
+Erlass
+Art. 4
+Art. 6 Abs. 3
+Art. 7 Abs. 2
+Art. 10 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 2, c
+Art. 12 Abs. 2, d
+Art. 12 Abs. 2, e
+Art. 13
+Art. 14 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 16 Abs. 2
+Art. 17a
+Art. 17b
+Art. 18
+Art. 19
+Art. 20
+Art. 26
+Art. 26 Abs. 3
+Titel 4a
+Art. 26a
+Titel A1
+Art. 14 Abs. 1
+Art. 15 Abs. 4
+Art. 3a
+Art. 6 Abs. 2
+Art. 24 Abs. 1
+Art. 11
+Art. 15 Abs. 3
+Art. 25
+Art. 16 Abs. 1
+Art. 23
+Art. 25a
+Art. 3
+Art. 16 Abs. 1, b
+Art. 16 Abs. 1, d
+Art. 16 Abs. 1, f
+Art. 16 Abs. 1, m
+Art. 16 Abs. 1, n
+Art. 3b
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+96-49
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+08-73
+08-73
+08-119
+09-29
+09-29
+10-1
+10-1
+10-1
+13-19
+13-19
+13-19
+14-28
+14-28
+14-28
+14-28
+14-28
+14-28
+15-2
+
+152.025
+Beschluss
+26.11.2014
+
+12
+Inkrafttreten
+01.02.2015
+
+Element
+Art. 25a Abs. 1
+
+Änderung
+geändert
+
+BAG-Fundstelle
+15-2
+
+13
+
+152.025
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 3
+Art. 3a
+Art. 3b
+Art. 4
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 7 Abs. 2
+Art. 10 Abs. 1
+Art. 11
+Art. 12 Abs. 1
+Art. 12 Abs. 2, c
+Art. 12 Abs. 2, d
+Art. 12 Abs. 2, e
+Art. 13
+Art. 14 Abs. 1
+Art. 14 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 15 Abs. 4
+Art. 16 Abs. 1
+Art. 16 Abs. 1, b
+Art. 16 Abs. 1, d
+Art. 16 Abs. 1, f
+Art. 16 Abs. 1, m
+Art. 16 Abs. 1, n
+Art. 16 Abs. 2
+Art. 17a
+Art. 17b
+Art. 18
+Art. 19
+Art. 20
+Art. 23
+Art. 24 Abs. 1
+Art. 25
+Art. 25a
+Art. 25a Abs. 1
+Art. 26
+Art. 26 Abs. 3
+Titel 4a
+Art. 26a
+
+Beschluss
+26.06.1996
+19.02.2014
+22.10.2008
+26.11.2014
+17.05.2006
+25.02.2009
+17.05.2006
+17.05.2006
+17.05.2006
+02.12.2009
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+02.07.2008
+17.05.2006
+17.05.2006
+02.12.2009
+02.07.2008
+13.03.2013
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+13.03.2013
+25.02.2009
+02.12.2009
+13.03.2013
+26.11.2014
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+
+Inkrafttreten
+01.08.1996
+01.03.2014
+01.01.2009
+01.02.2015
+01.08.2006
+01.05.2009
+01.08.2006
+01.08.2006
+01.08.2006
+01.02.2010
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2008
+01.08.2006
+01.08.2006
+01.02.2010
+01.08.2008
+01.10.2013
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.10.2013
+01.05.2009
+01.02.2010
+01.10.2013
+01.02.2015
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+96-49
+14-28
+08-119
+15-2
+06-63
+09-29
+06-63
+06-63
+06-63
+10-1
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+08-73
+06-63
+06-63
+10-1
+08-73
+13-19
+14-28
+14-28
+14-28
+14-28
+14-28
+06-63
+06-63
+06-63
+06-63
+06-63
+06-63
+13-19
+09-29
+10-1
+13-19
+15-2
+06-63
+06-63
+06-63
+06-63
+
+152.025
+Element
+Titel A1
+
+14
+Beschluss
+17.05.2006
+
+Inkrafttreten
+01.08.2006
+
+Änderung
+aufgehoben
+
+BAG-Fundstelle
+06-63
