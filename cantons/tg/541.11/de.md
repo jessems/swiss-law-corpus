@@ -3,114 +3,88 @@ jurisdiction: "TG"
 number: "541.11"
 title: "Verordnung des Regierungsrates über den Vollzug des Konkordates über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen und des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/92430/de"
+version: "2015-02-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/541.11/versions/2157/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18477"
-format: "pdf"
+format: "lexwork"
 ---
 
 541.11
 
-Verordnung des Regierungsrates über den Vollzug des
-Konkordates über Massnahmen gegen Gewalt anlässlich
-von Sportveranstaltungen und des Bundesgesetzes über
-Massnahmen zur Wahrung der inneren Sicherheit
-vom 17. November 2009 (Stand 1. Januar 2010)
+Verordnung des Regierungsrates über den Vollzug des Konkordates über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen und des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit
 
-§ 1
-Geltungsbereich
-1 Diese Verordnung regelt den Vollzug des Konkordates über Massnahmen gegen
-Gewalt anlässlich von Sportveranstaltungen (Konkordat) 1) und des Bundesgesetzes
-über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) 2).
-§ 2
-Bezeichnung von Rayons
-1 Die Kantonspolizei bestimmt diejenigen Lokalitäten, in denen Sportveranstaltungen durchgeführt werden, welche mit einem Rayonverbot im Sinne von Artikel 4
-Konkordat belegt werden können und meldet diese Rayons dem Bundesamt für Polizei (fedpol).
-§ 3
-Rayonverbot
-1 Die Kantonspolizei entscheidet über Rayonverbote nach Artikel 4 Konkordat.
-2 Sie informiert fedpol und in Fällen von Artikel 5 Absatz 2 Konkordat die Behörde
-des Wohnsitzkantons der betroffenen Person über den Erlass und die Aufhebung solcher Massnahmen sowie über Verstösse dagegen.
-3 Entscheide anderer Kantone über Rayonverbote gegenüber Personen mit Wohnsitz
-im Kanton Thurgau sind der Kantonspolizei zuzustellen.
-§ 4
-Ausreisebeschränkung
-1 Die Kantonspolizei kann fedpol den Erlass von Ausreisebeschränkungen nach Artikel 24c BWIS beantragen.
+vom 17.11.2009 (Stand 01.02.2015)
 
-1)
-2)
+###### § 1 Geltungsbereich
 
-541.1
-SR 120
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Konkordates über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen (Konkordat)[^1] und des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)[^2].
 
-* Änderungstabelle am Schluss des Erlasses
+###### § 1a \* Bewilligung für Sportveranstaltungen
 
-1
+<sup>1</sup> Das Departement für Justiz und Sicherheit erteilt auf Antrag der Kantonspolizei die Bewilligung für Sportveranstaltungen im Sinne von Art. 3a Abs. 1 Konkordat.
 
-541.11
+<sup>2</sup> Es kann die Bewilligung mit Auflagen und Anordnungen im Sinne von Art. 3a Abs. 2 bis Abs. 4 Konkordat verbinden und die Angehörigen von privaten Sicherheitsunternehmen zur Durchführung von Durchsuchungen gemäss Art. 3b Abs. 2 Konkordat ermächtigen.
 
-RRV Konkordat Sportveranstaltungen/innere Sicherheit (RRV BWIS)
+###### § 2 Bezeichnung von Rayons
 
-§ 5
-Meldeauflage
-1 Die Kantonspolizei kann Personen nach Artikel 6 Konkordat1) verpflichten, sich zu
-bestimmten Zeiten bei einer Polizeistelle zu melden.
-2 Sie orientiert fedpol über den Erlass und die Aufhebung solcher Massnahmen so wie über Verstösse dagegen.
-§ 6
-Polizeigewahrsam
-1 Die Kantonspolizei entscheidet über den Polizeigewahrsam nach Artikel 8 Konkordat und orientiert fedpol über den Erlass und die Aufhebung solcher Massnahmen
-sowie über Verstösse dagegen.
-2 Der Polizeigewahrsam wird in der Regel im Kantonalgefängnis vollzogen.
-§ 7
-Richterliche Überprüfung des Polizeigewahrsams
-1 Zuständig für die richterliche Überprüfung der Anordnung eines Polizeigewahr sams im Sinne von Artikel 8 Absatz 5 Konkordat ist das Präsidium des Verwaltungsgerichtes. Es entscheidet kantonal letztinstanzlich.
-2 Das Gesuch um richterliche Überprüfung ist innert 20 Tagen seit Eröffnung des
-Entscheides über den Polizeigewahrsam unter Beilage oder genauer Bezeichnung
-desselben beim Präsidium des Verwaltungsgerichtes unterzeichnet und im Doppel
-einzureichen. Das Gesuch muss einen Antrag und eine Begründung enthalten sowie
-die Beweismittel aufführen.
-§ 8
-Empfehlung Stadionverbot
-1 Die Kantonspolizei kann den Organisatorinnen und Organisatoren von Sportveranstaltungen Empfehlungen im Sinne von Artikel 10 Konkordat abgeben.
-§ 9
-Entzug der aufschiebenden Wirkung
-1 Unter Vorbehalt von Artikel 12 Konkordat kommt Rechtsmitteln gegen Entscheide
-nach den Artikeln 4 bis 9 Konkordat keine aufschiebende Wirkung zu.
-§ 10
+<sup>1</sup> Die Kantonspolizei bestimmt diejenigen Lokalitäten, in denen Sportveranstaltungen durchgeführt werden, welche mit einem Rayonverbot im Sinne von Art. 4 Konkordat belegt werden können und meldet diese Rayons dem Bundesamt für Polizei (fedpol).
 
-...2)
+###### § 3 Rayonverbot
 
-§ 11
-Inkrafttreten
-1 Diese Verordnung und das Konkordat über Massnahmen gegen Gewalt anlässlich
-von Sportveranstaltungen vom 15. November 2007 treten auf den 1. Januar 2010 in
-Kraft.
-1)
-2)
+<sup>1</sup> Die Kantonspolizei entscheidet über Rayonverbote nach Art. 4 Konkordat.
 
-2
+<sup>2</sup> Sie informiert die in Art. 4 Abs. 3 und Abs. 4 Konkordat erwähnten Behörden über den Erlass und die Aufhebung solcher Massnahmen sowie über Verstösse dagegen. \*
 
-541.1
-Aufhebung bisherigen Rechtes, ABl. 2009, Seite 3077.
+<sup>3</sup> Entscheide anderer Kantone über Rayonverbote gegenüber Personen mit Wohnsitz im Kanton Thurgau sind der Kantonspolizei zuzustellen.
 
-RRV Konkordat Sportveranstaltungen/innere Sicherheit (RRV BWIS)
+###### § 4 Ausreisebeschränkung
 
-541.11
+<sup>1</sup> Die Kantonspolizei kann fedpol den Erlass von Ausreisebeschränkungen nach Art. 24c BWIS beantragen.
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
+###### § 5 Meldeauflage
 
-Beschluss
-17.11.2009
+<sup>1</sup> Die Kantonspolizei kann Personen nach Art. 6 Konkordat verpflichten, sich zu bestimmten Zeiten bei einer Polizei- oder einer anderen Amtsstelle zu melden. \*
 
-Inkrafttreten
-01.01.2010
+<sup>2</sup> Sie orientiert fedpol über den Erlass und die Aufhebung solcher Massnahmen sowie über Verstösse dagegen.
 
-Änderung
-Erstfassung
+###### § 6 Polizeigewahrsam
 
-Amtsblatt
+<sup>1</sup> Die Kantonspolizei entscheidet über den Polizeigewahrsam nach Art. 8 Konkordat und orientiert fedpol über den Erlass und die Aufhebung solcher Massnahmen sowie über Verstösse dagegen.
+
+<sup>2</sup> Der Polizeigewahrsam wird in der Regel im Kantonalgefängnis vollzogen.
+
+###### § 7 Richterliche Überprüfung des Polizeigewahrsams
+
+<sup>1</sup> Zuständig für die richterliche Überprüfung der Anordnung eines Polizeigewahrsams im Sinne von Art. 8 Abs. 5 Konkordat ist das Präsidium des Verwaltungsgerichtes. Es entscheidet kantonal letztinstanzlich.
+
+<sup>2</sup> Das Gesuch um richterliche Überprüfung ist innert 20 Tagen seit Eröffnung des Entscheides über den Polizeigewahrsam unter Beilage oder genauer Bezeichnung desselben beim Präsidium des Verwaltungsgerichtes unterzeichnet und im Doppel einzureichen. Das Gesuch muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen.
+
+###### § 8 Empfehlung Stadionverbot
+
+<sup>1</sup> Die Kantonspolizei kann den Organisatorinnen und Organisatoren von Sportveranstaltungen Empfehlungen im Sinne von Art. 10 Konkordat abgeben.
+
+###### § 9 Entzug der aufschiebenden Wirkung
+
+<sup>1</sup> Unter Vorbehalt von Art. 12 Konkordat kommt Rechtsmitteln gegen Entscheide nach Art. 3a bis Art. 9 Konkordat keine aufschiebende Wirkung zu. \*
+
+###### § 10 ...[^3]
+
+###### § 11 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung und das Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007 treten auf den 1. Januar 2010 in Kraft.
+
 ABl. 47/2009
 
-3
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 17.11.2009 | 01.01.2010 | Erstfassung | ABl. 47/2009 |
+| § 1a | 19.01.2015 | 01.02.2015 | eingefügt | 4/2015 |
+| § 3 Abs. 2 | 19.01.2015 | 01.02.2015 | geändert | 4/2015 |
+| § 5 Abs. 1 | 19.01.2015 | 01.02.2015 | geändert | 4/2015 |
+| § 9 Abs. 1 | 19.01.2015 | 01.02.2015 | geändert | 4/2015 |
+
+[^1]: RB 541.1
+[^2]: SR 120
+[^3]: Aufhebung bisherigen Rechtes, ABl. 2009, Seite 3077.
