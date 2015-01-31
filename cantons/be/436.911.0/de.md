@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911.0"
 title: "Reglemente der deutschsprachigen Pädagogischen Hochschule (PHBern)"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/113400/de"
+version: "2015-02-01"
+source: "https://www.lexfind.ch/tolv/113404/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20947"
 format: "pdf"
 ---
@@ -27,3 +27,5 @@ BAG 13–34 bzw. 13–64, in Kraft am 1. 8. 2013
 Änderungen
 12.11.2013 St
 BAG 14–1, in Kraft am 1. 1. 2014
+9.12.2014 St
+BAG 15–15, in Kraft am 1. 2. 2015
