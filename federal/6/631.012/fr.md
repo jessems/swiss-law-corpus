@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150101-fr-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er janvier 2015)
+du 4 avril 2007 (Etat le 1er février 2015)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -102,7 +102,7 @@ Exonération des droits de douane
 Les marchandises énumérées dans l’annexe 2 de l’ordonnance du 26 octobre 2011
 sur les importations agricoles5 sont exonérées des droits de douane si elles ont été
 taxées d’après les taux de droits de douane des lignes tarifaires assorties de la mention «pour l’alimentation des animaux» et que leur teneur énergétique établie par
-l’Agroscope6 est inférieure à 0,5 % des besoins alimentaires quotidiens d’un animal.
+Agroscope6 est inférieure à 0,5 % des besoins alimentaires quotidiens d’un animal.
 Art. 5
 
 Demande de réduction des taux des droits de douane pour certains
@@ -133,20 +133,21 @@ c.
 
 la justification économique détaillée;
 
-d.
-
-les quantités importées, en kg de masse nette, pour les deux dernières années
-ainsi que les quantités dont l’importation est prévue pour l’année en cours;
-
 Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
 agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 RS 916.01
 La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 O sur les allégements douaniers
 
 631.012
+
+d.
+
+les quantités importées, en kg de masse nette, pour les deux dernières années
+ainsi que les quantités dont l’importation est prévue pour l’année en cours;
 
 e.
 
@@ -739,7 +740,7 @@ de la DGD du 27 fév. 2008 (RO 2008 687), du 29 mai 2008 (RO 2008 2625), du DFF 
 (RO 2008 4693), du 29 oct. 2008 (RO 2008 5161), du 26 nov. 2008 (RO 2008 5991), du
 DFF du 19 déc. 2008 (RO 2009 87), de la DGD du 23 déc. 2008 (RO 2009 89), du
 30 janv. 2009 (RO 2009 579), du 27 fév. 2009 (RO 2009 1021), du 25 mars 2009
-(RO 2009 1507), du 29 avril 2009 (RO 2009 1837), du 27 mai 2009 (RO 2009 2619), du
+(RO 2009 1507), du 29 avr. 2009 (RO 2009 1837), du 27 mai 2009 (RO 2009 2619), du
 28 juin 2009 (RO 2009 3549), le ch. II de l’O du DFF du 17 juil. 2009 (RO 2009 3731),
 le ch. I des O de la DGD du 29 juil. 2009 (RO 2009 3945), du 28 août 2009
 (RO 2009 4551), du 30 sept. 2009 (RO 2009 5175), du 29 oct. 2009 (RO 2009 5691), du
@@ -755,22 +756,23 @@ ch. I des O de la DGD du 30 août 2010 (RO 2010 3979), du 28 sept. 2010
 du DFF du 11 août 2011 (RO 2011 3895), du DFF du 26 oct. 2011 (RO 2011 5017),
 du 28 nov. 2011 (RO 2011 5917), de la DGD du 28 nov. 2011 (RO 2011 5921),
 du 21 déc. 2011 (RO 2012 349), du 30 janv. 2012 (RO 2012 701), du 29 fév. 2012
-(RO 2012 953), du 27 mars 2012 (RO 2012 1603), de la DGD du 25 avril 2012
-(RO 2012 2395), du DFF du 27 avril 2012 (RO 2012 2581), de la DGD du 29 mai 2012,
+(RO 2012 953), du 27 mars 2012 (RO 2012 1603), de la DGD du 25 avr. 2012
+(RO 2012 2395), du DFF du 27 avr. 2012 (RO 2012 2581), de la DGD du 29 mai 2012,
 (RO 2012 3135), du 26 juin 2012 (RO 2012 3779), du 27 juil. 2012 (RO 2012 4171), du
 27 août 2012 (RO 2012 4581), du DFF du 21 sept. 2012 (RO 2012 5273), de la DGD
 du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
 9 nov. 2012 (RO 2012 6289), de la DGD du 19 déc. 2012 (RO 2013 25), du
-25 janv. 2013 (RO 2013 393), du 25 mars 2013 (RO 2013 941), du 24 avril 2013
+25 janv. 2013 (RO 2013 393), du 25 mars 2013 (RO 2013 941), du 24 avr. 2013
 (RO 2013 1251), du 24 mai 2013 (RO 2013 1539), du 24 juin 2013 (RO 2013 2063), du
 30 juil. 2013 (RO 2013 2471), du 27 août 2013 (RO 2013 3801), du DFF du 11 sept. 2013
 (RO 2013 3169), de la DGD du 27 sept. 2013 (RO 2013 3259), du 28 oct. 2013
 (RO 2013 3547), du 21 nov. 2013 (RO 2013 4127), du 24 déc. 2013 (RO 2014 65), du
-28 janv. 2014 (RO 2014 367), du 26 fév. 2014 (RO 2014 563), du 23 avril 2014
+28 janv. 2014 (RO 2014 367), du 26 fév. 2014 (RO 2014 563), du 23 avr. 2014
 (RO 2014 985), du 23 mai 2014 (RO 2014 1331), du 23 juin 2014 (RO 2014 2071), du
 28 juil. 2014 (RO 2014 2397), du 21 août 2014 (RO 2014 2637), du 29 sept. 2014
-(RO 2014 3125), du 24 oct. 2014 (RO 2014 3681) et du 19 déc. 2014, en vigueur depuis
-le 1er janv. 2015 (RO 2015 21).
+(RO 2014 3125), du 24 oct. 2014 (RO 2014 3681), du 19 déc. 2014 (RO 2015 21), du
+DFF du 19 janv. 2015 (RO 2015 309) et de la DGD du 22 janv. 2015, en vigueur depuis
+le 1er fév. 2015 (RO 2015 363).
 
 11
 
@@ -1420,13 +1422,13 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-6.50
+5.––
+
+5.––
 
 6.50
 
-7.––
-
-6.50
+5.––
 
 20.—
 20.—
@@ -1674,7 +1676,7 @@ humaine sans résidus
 pour l’affouragement
 
 10.—
-11.40
+10.80
 
 10.—
 10.—
@@ -2231,6 +2233,12 @@ Huile de palme, brute
 10 90
 1511.
 
+10 90
+
+Huile de palme, brute
+
+1511.
+
 Fractions de l’huile de palme, même
 90 18 raffinées, non chimiquement
 modifiées, ayant un point de fusion
@@ -2276,6 +2284,11 @@ pour usages techniques
 pour la fabrication de
 produits du numéro de
 tarif 2104.1000
+pour la fabrication de
+pâtes à tartiner des
+numéros de tarif
+2106.9050, 2106.9073
+ou 2106.9074
 pour raffinage subséquent et puis fabrication de graisses et
 huiles
 alimentaires
@@ -2296,6 +2309,8 @@ graisses et d’huiles
 alimentaire
 
 ––.10
+6.––
+
 139.75
 
 140.90
@@ -3030,17 +3045,17 @@ RS 632.319
 
 Emploi
 
-pour le raffinage
-
 Taux du droit
 Fr. par 100 kg
 brut
+
+pour le raffinage
 
 exempt
 
 pour usages techniques
 
-1.60
+––.90
 
 utilisé comme substance nutritive pour les
 bactéries lors de la
@@ -3050,7 +3065,7 @@ pour la fabrication de
 corn flakes et produits
 similaires
 
-––.20
+––.10
 
 pour la mise en œuvre
 industrielle
@@ -3289,6 +3304,10 @@ bovine, ovine, caprine,
 porcine et équine ainsi
 que pour les lapins et
 les volailles de bassecour
+pour utilisation industrielle comme abrasif
+lors de la découpe au
+jet d’eau ou lors du
+sablage
 
 4.—
 
@@ -3339,6 +3358,10 @@ moins de 80 % vol
 2302.
 2309.
 
+2513.
+
+34
+
 30 10
 30 10
 
@@ -3350,18 +3373,10 @@ Préparations d’aliments pour ani90 81 maux sans valeur nutritive
 90 89
 Indiquer dans la déclaration en
 douane d’importation le nom du
-produit selon l’autorisation de la
-Station de recherche Agroscope
-Liebefeld-Posieux ALP.
-2903.
-Chloroforme (trichlorométhane),
-13 00 technique
+produit selon l’autorisation Agroscope.
+20 90
 
-34
-
-pour l’utilisation
-comme solvant, pour
-raffinage ou synthèse
+Sable de grenat naturel
 
 Taux du droit
 Fr. par 100 kg
@@ -3382,7 +3397,7 @@ brut
 70.—
 exempt
 
-1.50
+––.16
 
 631.012
 
@@ -3390,33 +3405,22 @@ O sur les allégements douaniers
 
 No du tarif
 
-Désignation de la marchandise
-
-Emploi
-
+2903.
 2915.
-
-Acide acétique
-
-pour la fabrication de
-cétènes ou de dicétènes
-pour la fabrication de
-produits auxiliaires
-pour l’industrie textile,
-ainsi que pour
-l’enduction de papiers
-dits «autocopiants»
-pour la mise en œuvre
-
 3823.
 
 3824.
 
+Désignation de la marchandise
+
+Chloroforme (trichlorométhane),
+13 00 technique
 21 00
 11 90
 
 90 98
 
+Acide acétique
 Acide stéarique
 
 Préparations à base de kaolin (Slurry)
@@ -3445,6 +3449,24 @@ Cuirs prétannés humides, présentant
 11 00 une teneur en poids d’eau de plus de
 19 00 50 %
 
+pour l’utilisation
+comme solvant, pour
+raffinage ou synthèse
+pour la fabrication de
+cétènes ou de dicétènes
+pour la fabrication de
+produits auxiliaires
+pour l’industrie textile,
+ainsi que pour
+l’enduction de papiers
+dits «autocopiants»
+pour la mise en œuvre
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+1.50
 ––.10
 1.—
 
@@ -3508,9 +3530,7 @@ Pâtes chimiques de bois, au sulfate,
 21 00 autres que la pâte à dissoudre
 4705.
 
-Taux du droit
-Fr. par 100 kg
-brut
+Emploi
 
 Pâtes mi-chimiques de bois, obtenues
 00 00 par traitement chimique, thermique et
@@ -4420,10 +4440,17 @@ précieux
 Articles d'orfèvrerie et leurs parties,
 11 90 en argent
 7114.
-7115.
 
 Articles d’orfèvrerie et leurs parties,
 19 90 en autres métaux précieux
+
+7115.
+
+Autres ouvrages en argent, même
+90 10 doré ou platiné
+
+7115.
+
 90 20
 
 Autres ouvrages en or ou en platine
@@ -4476,6 +4503,9 @@ métaux précieux
 pour la fonte et la
 récupération des
 métaux précieux
+pour la fonte et la
+récupération des
+métaux précieux
 pour découpage au
 shredder
 pour la fabrication de
@@ -4502,6 +4532,7 @@ Taux du droit
 Fr. par 100 kg
 brut
 
+8.––
 8.––
 8.––
 8.––

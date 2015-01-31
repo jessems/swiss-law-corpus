@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150101-it-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° gennaio 2015)
+del 4 aprile 2007 (Stato 1° febbraio 2015)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -146,7 +146,7 @@ in vigore dal 1° gen. 2012 (RU 2011 5325).
 RS 916.01
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
-dal 1° gen. 2014.
+dal 1° gen. 2014. Di detta mod. é tenuto conto in tutto il presente testo.
 
 O sulle agevolazioni doganali
 
@@ -273,6 +273,12 @@ Se le premesse per la restituzione non sono adempite o lo sono solo parzialmente
 DGD rifiuta o riduce la restituzione oppure esige il rimborso dell’importo versato a
 torto.
 
+4
+
+O sulle agevolazioni doganali
+
+631.012
+
 Sezione 2:
 Restituzioni per gli alimenti destinati ad animali di giardini zoologici,
 di laboratorio e altri
@@ -281,12 +287,6 @@ Art. 13
 Merci ammesse in franchigia doganale
 
 1 Sono ammesse in franchigia doganale le merci secondo:
-
-4
-
-O sulle agevolazioni doganali
-
-631.012
 
 a.7 l’allegato 2 all’ordinanza del 26 ottobre 20118 sulle importazioni agricole, se
 sono state tassate alle aliquote di dazio delle linee tariffali «per l’alimentazione di animali»;
@@ -328,11 +328,6 @@ Domanda di restituzione
 1 La domanda di restituzione deve comprendere un mese civile o un trimestre civile,
 
 sempre che la DGD non abbia autorizzato un periodo di conteggio diverso.
-2 Essa deve essere inoltrata per scritto alla DGD il mese civile o il trimestre civile
-
-successivo al periodo di conteggio secondo il capoverso 1, unitamente ai seguenti
-documenti:
-a.
 
 7
 8
@@ -340,12 +335,6 @@ a.
 10
 
 11
-
-gli originali delle decisioni d’imposizione concernenti le singole materie
-prime e una loro copia o, se l’acquisto ha avuto luogo presso un importatore,
-la fattura di vendita completata con le indicazioni relative all’imposizione
-(numero della decisione d’imposizione, data, ufficio doganale e aliquota di
-dazio);
 
 Nuovo testo giusta il n. 2 dell’all. dell’all. 7 all’O del 26 ott. 2011 sulle importazioni
 agricole, vigore dal 1° gen. 2012 (RU 2011 5325).
@@ -362,6 +351,18 @@ RS 916.112.231
 631.012
 
 Ordinamento generale delle dogane
+
+2 Essa deve essere inoltrata per scritto alla DGD il mese civile o il trimestre civile
+
+successivo al periodo di conteggio secondo il capoverso 1, unitamente ai seguenti
+documenti:
+a.
+
+gli originali delle decisioni d’imposizione concernenti le singole materie
+prime e una loro copia o, se l’acquisto ha avuto luogo presso un importatore,
+la fattura di vendita completata con le indicazioni relative all’imposizione
+(numero della decisione d’imposizione, data, ufficio doganale e aliquota di
+dazio);
 
 b.
 
@@ -414,6 +415,8 @@ Prova dell’impiego
 state utilizzate o vendute conformemente all’articolo 13 capoverso 2.
 2 Valgono come prove dell’impiego:
 
+6
+
 a.
 
 i controlli di magazzino, i controlli della fabbricazione e le statistiche di
@@ -429,23 +432,15 @@ c.
 
 i documenti di vendita e di fornitura.
 
+O sulle agevolazioni doganali
+
+631.012
+
 3 Per le merci consegnate per le quali è stata accordata o viene accordata una restitu-
 
 zione occorre apporre sui documenti di vendita e di fornitura la riserva d’impiego
 secondo l’allegato 2.12
-
-12
-
-6
-
-Nuovo testo giusta il n. I dell’O del DFF del 17 lug. 2007, in vigore dal 1° lug. 2009
-(RU 2009 3731).
-
-O sulle agevolazioni doganali
-
 Art. 18
-
-631.012
 
 Controllo della fabbricazione e statistica di vendita
 
@@ -508,7 +503,17 @@ venga utilizzata diversamente ed entro tre anni dall’emanazione della decision
 d’imposizione.
 2 Il richiedente deve comprovare il diritto alla restituzione secondo l’articolo 19.
 
+12
+
+Nuovo testo giusta il n. I dell’O del DFF del 17 lug. 2007, in vigore dal 1° lug. 2009
+(RU 2009 3731).
+
+7
+
+631.012
 Art. 21
+
+Ordinamento generale delle dogane
 
 Controlli
 
@@ -521,13 +526,6 @@ Consenso preliminare per un impiego diverso
 1 La merce può essere utilizzata o consegnata per uno scopo diverso solo previo
 
 consenso della DGD.
-
-7
-
-631.012
-
-Ordinamento generale delle dogane
-
 2 Se una merce è utilizzata o consegnata per uno scopo diverso senza il consenso
 
 della DGD, il diritto alla restituzione decade.
@@ -570,15 +568,18 @@ Cambiamento dell’iscrizione della ditta
 
 Il beneficiario deve notificare immediatamente per scritto alla DGD qualsiasi cambiamento dell’iscrizione della ditta nel Registro svizzero di commercio, in particolare il cambiamento della ragione sociale o del domicilio oppure un’eventuale liquidazione.
 
+8
+
+O sulle agevolazioni doganali
+
+631.012
+
 Sezione 2: Situazioni particolari
 Art. 25
 
 Obbligo di notifica
 
 Il beneficiario deve notificare per scritto alla DGD:
-
-8
-
 a.
 
 le merci fruenti di agevolazioni doganali distrutte per caso fortuito o per forza maggiore;
@@ -587,11 +588,7 @@ b.
 
 le quantità mancanti;
 
-O sulle agevolazioni doganali
-
 c.
-
-631.012
 
 ogni irregolarità in correlazione con merci fruenti di agevolazioni doganali.
 
@@ -706,22 +703,22 @@ peso lordo
 
 10.—
 
-Aggiornato dai n. I dell’O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD del
-6 giu. 2007 (RU 2007 2883), del DFF del 29 giu. 2007 (RU 2007 3413), della DGD
-dei 30 giu. 2007 (RU 2007 3415), 24 lug. 2007 (RU 2007 3721), 31 ago. 2007 (RU 2007
-4311), del DFF del 27 set. 2007 (RU 2007 4643), della DGD dei 28 set. 2007 (RU 2007
-4645), 31 ott. 2007 (RU 2007 5257), del DFF del 17 dic. 2007 (RU 2008 3), della DGD
-dei 27 feb. 2008 (RU 2008 687), 29 mag. 2008 (RU 2008 2625), del DFF dei 30 giu. 2008
-(RU 2008 3157), 30 giu. 2008 (RU 2008 3219), della DGD dei 28 lug. 2008 (RU 2008
-3677), 29 ago. 2008 (RU 2008 4147), 30 set. 2008 (RU 2008 4693), 29 ott. 2008 (RU
-2008 5161), 26 nov. 2008 (RU 2008 5991), del DFF del 19 dic. 2008 (RU 2009 87), della
-DGD dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 2009 (RU
-2009 1021), 25 mar. 2009 (RU 2009 1507), 29 apr. 2009 (RU 2009 1837), 27 mag. 2009
-(RU 2009 2619), 28 giu. 2009 (RU 2009 3549), dal n. II dell’O del DFF del 17 lug. 2009
-(RU 2009 3731), dal n. I delle O della DGD dei 29 lug. 2009 (RU 2009 3945), 28 ago.
-2009 (RU 2009 4551), 30 set. 2009 (RU 2009 5175), 29 ott. 2009 (RU 2009 5691), 25
-nov. 2009 (RU 2009 6509), 23 dic. 2009 (RU 2010 67), 29 gen. 2010 (RU 2010 531), 23
-feb. 2010 (RU 2010 881), 30 mar. 2010 (RU 2010 1497), 26 mag. 2010 (RU 2010 2211),
+Aggiornato dai n. I dell’O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD del 6
+giu. 2007 (RU 2007 2883), del DFF del 29 giu. 2007 (RU 2007 3413), della DGD dei 30
+giu. 2007 (RU 2007 3415), 24 lug. 2007 (RU 2007 3721), 31 ago. 2007 (RU 2007 4311),
+del DFF del 27 set. 2007 (RU 2007 4643), della DGD dei 28 set. 2007 (RU 2007 4645),
+31 ott. 2007 (RU 2007 5257), del DFF del 17 dic. 2007 (RU 2008 3), della DGD dei 27
+feb. 2008 (RU 2008 687), 29 mag. 2008 (RU 2008 2625), del DFF dei 30 giu. 2008 (RU
+2008 3157), 30 giu. 2008 (RU 2008 3219), della DGD dei 28 lug. 2008 (RU 2008 3677),
+29 ago. 2008 (RU 2008 4147), 30 set. 2008 (RU 2008 4693), 29 ott. 2008 (RU 2008
+5161), 26 nov. 2008 (RU 2008 5991), del DFF del 19 dic. 2008 (RU 2009 87), della DGD
+dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 2009 (RU 2009
+1021), 25 mar. 2009 (RU 2009 1507), 29 apr. 2009 (RU 2009 1837), 27 mag. 2009 (RU
+2009 2619), 28 giu. 2009 (RU 2009 3549), dal n. II dell’O del DFF del 17 lug. 2009 (RU
+2009 3731), dal n. I delle O della DGD dei 29 lug. 2009 (RU 2009 3945), 28 ago. 2009
+(RU 2009 4551), 30 set. 2009 (RU 2009 5175), 29 ott. 2009 (RU 2009 5691), 25 nov.
+2009 (RU 2009 6509), 23 dic. 2009 (RU 2010 67), 29 gen. 2010 (RU 2010 531), 23 feb.
+2010 (RU 2010 881), 30 mar. 2010 (RU 2010 1497), 26 mag. 2010 (RU 2010 2211),
 dell’O del DFF del 26 mag. 2010 (RU 2010 2307), dell’O della DGD del 29 giu. 2010
 (RU 2010 2961), dal n. II dell’O del DFF del 4 ago. 2010 (RU 2010 3503), dal n. I delle
 O del DGD dei 30 ago. 2010 (RU 2010 3979), 28 set. 2010 (RU 2010 4479), dell’O del
@@ -735,18 +732,18 @@ nov. 2011 (RU 2011 5917), delle O della DGD dei 28 nov. 2011 (RU 2011 5921), 21 
 2012 (RU 2012 1603), 25 apr. 2012 (RU 2012 2395), dell’O del DFF del 27 apr. 2012
 (RU 2012 2581), delle O della DGD dei 29 mag. 2012 (RU 2012 3135), 26 giu. 2012 (RU
 2012 3779), 27 lug. 2012 (RU 2012 4171), 27 ago. 2012 (RU 2012 4581), dell’O del DFF
-del 21 set. 2012 (RU 2012 5273), delle O della DGD dei 26 set. 2012 (RU 2012 5419),
-28 nov. 2012 (RU 2012 6799), dell’O del DFF del 9 nov. 2012 (RU 2012 6289), delle O
-della DGD dei 19 nov. 2012 (RU 2013 25), del 25 gen. 2013 (RU 2013 393), del 25 mar.
+del 21 set. 2012 (RU 2012 5273), delle O della DGD dei 26 set. 2012 (RU 2012 5419), 28
+nov. 2012 (RU 2012 6799), dell’O del DFF del 9 nov. 2012 (RU 2012 6289), delle O della DGD dei 19 nov. 2012 (RU 2013 25), del 25 gen. 2013 (RU 2013 393), del 25 mar.
 2013 (RU 2013 941), del 24 apr. 2013 (RU 2013 1251), del 24 mag. 2013 (RU 2013
 1539), del 24 giu. 2013 (RU 2013 2063), del 30 lug. 2013 (RU 2013 2471), del 27 ago.
 2013 (RU 2013 2801), dell’O del DFF dell’11 set. 2013 (RU 2013 3169), della DGD del
 27 set. 2013 (RU 2013 3259), del 28 ott. 2013 (RU 2013 3547), del 21 nov. 2013 (RU
-2013 4127), del 24 dic. 2013 (RU 2014 65), del 28 gen. 2014 (RU 2014 367), del
-26 feb. 2014 (RU 2014 563), del 23 apr. 2014 (RU 2014 985), del 23 mag. 2014
-(RU 2014 1331), del 23 giu. 2014 (RU 2014 2071), del 28 lug. 2014 (RU 2014 2397), del
-21 ago. 2014 (RU 2014 2637), del 29 set. 2014 (RU 2014 3125), del 24 ott. 2014 (RU
-2014 3681) e del 19 dic. 2014, in vigore 1° gen. 2015 (RU 2015 21).
+2013 4127), del 24 dic. 2013 (RU 2014 65), del 28 gen. 2014 (RU 2014 367), del 26 feb.
+2014 (RU 2014 563), del 23 apr. 2014 (RU 2014 985), del 23 mag. 2014 (RU 2014 1331),
+del 23 giu. 2014 (RU 2014 2071), del 28 lug. 2014 (RU 2014 2397), del 21 ago. 2014
+(RU 2014 2637), del 29 set. 2014 (RU 2014 3125), del 24 ott. 2014 (RU 2014 3681), del
+19 dic. 2014 (RU 2015 21), dell’O del DFF del 19 gen. 2015, in vigore 1° feb. 2015 (RU
+2015 309) e della DGD del 22 gen. 2015, in vigore dal 1° feb. 2015 (RU 2015 363).
 RS 632.10 all.
 
 11
@@ -1393,13 +1390,13 @@ peso lordo
 
 1.50
 
-6.50
+5.––
+
+5.––
 
 6.50
 
-7.00
-
-6.50
+5.––
 
 20.—
 20.—
@@ -1631,7 +1628,7 @@ per il foraggiamento
 ––.20
 
 10.—
-11.40
+10.80
 
 10.—
 10.—
@@ -2209,6 +2206,12 @@ Olio di palma, greggio
 10 90
 1511.
 
+10 90
+
+Olio di palma, greggio
+
+1511.
+
 Frazioni dell’olio di palma, anche
 90 18 raffinati, non modificate chimicamente,
 aventi un punto di fusione più elevato
@@ -2252,6 +2255,11 @@ per usi tecnici
 per la fabbricazione di
 prodotti della voce di
 tariffa 2104.1000
+per la fabbricazione di
+paste da spalmare delle
+voci di tariffa
+2106.9050, 2106.9073
+o 2106.9074
 per raffinazione successiva e poi fabbricazione di grassi ed oli
 commestibili (La
 raffinazione successiva
@@ -2273,6 +2281,8 @@ di grassi o di oli
 commestibili
 
 ––.10
+6.––
+
 139.75
 
 140.90
@@ -3030,7 +3040,7 @@ esente
 
 per usi tecnici
 
-1.60
+––.90
 
 utilizzato come sostanza nutritiva per i batteri
 nell’ambito della
@@ -3040,7 +3050,7 @@ per la fabbricazione di
 corn flakes e prodotti
 simili
 
-––.20
+––.10
 
 per l’ulteriore
 lavorazione industriale
@@ -3351,9 +3361,15 @@ O sulle agevolazioni doganali
 
 Voce di tariffa
 
-Designazione della merce
-
 2309.
+
+2513.
+
+2903.
+2915.
+3823.
+
+Designazione della merce
 
 Preparazioni foraggere senza valore
 90 81 nutritivo
@@ -3361,15 +3377,14 @@ Preparazioni foraggere senza valore
 90 89
 Indicare nella dichiarazione
 d’importazione il nome del prodotto
-secondo il permesso della Stazione di
-ricerca Agroscope Liebefeld-Posieux
-ALP.
-2903.
+secondo il permesso Agroscope.
+
+20 90
+
+Sabbia di granato naturale
+
 Cloroformio (triclorometano)
 13 00 tecnico
-2915.
-3823.
-
 21 00
 11 90
 
@@ -3387,8 +3402,8 @@ butadine/acrilonitrile
 Massa fibrosa costituita da fibrille
 10 00 di polietilene, sotto forma di lastre
 rettangolari inzuppate d’acqua
-3920.
 Altre lastre, altri fogli e pellicole di
+3920.
 10 00/ materie plastiche non alveolari, diversi
 73 00 da quelli di fibra vulcanizzata, non
 79 90/ rinforzati né stratificati, né parimenti
@@ -3416,9 +3431,10 @@ caprina, suina ed
 equina nonché per
 conigli e volatili da
 cortile
-
-esente
-
+per utilizzo industriale
+come abrasivo per
+taglio a getto d’acqua
+o sabbiatura
 per usi come solvente,
 per la raffinazione e
 sintesi
@@ -3432,12 +3448,7 @@ per l’ulteriore lavorazione
 per la fabbricazione di
 fogli d’imballaggio
 
-1.50
-––.10
-1.—
-
-—.03
-—.10
+esente
 
 per la fabbricazione di
 fibre-cemento
@@ -3456,6 +3467,15 @@ lati
 per la concia
 
 10.—
+
+––.16
+
+1.50
+––.10
+1.—
+
+—.03
+—.10
 
 —.30
 
@@ -4406,6 +4426,9 @@ preziosi
 per la fusione e per il
 recupero dei metalli
 preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
 per la frantumazione
 (shredder)
 per la fabbricazione di
@@ -4438,6 +4461,11 @@ Oggetti di oreficeria e loro parti, di altri
 19 90 metalli preziosi
 
 7115.
+
+Altri lavori di argento, anche dorato o
+90 10 platinato
+
+7115.
 7204.
 7217.
 7225.
@@ -4462,6 +4490,7 @@ favore
 Fr. / 100 kg
 peso lordo
 
+8.––
 8.––
 8.––
 8.––
