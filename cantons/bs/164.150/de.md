@@ -3,19 +3,19 @@ jurisdiction: "BS"
 number: "164.150"
 title: "Verordnung über die Einreihung von Stellen sowie die Einstufung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt"
 lang: "de"
-version: "2012-08-12"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.150/versions/2251/show_as_json"
+version: "2015-02-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.150/versions/3287/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3208"
 format: "lexwork"
 ---
 
 164.150
 
-Verordnung über die Einreihung von Funktionen sowie die Einstufung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt
+Verordnung über die Einreihung von Stellen sowie die Einstufung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt \*
 
 (Einreihungsverordnung)
 
-Vom 31. Oktober 1995 (Stand 12. August 2012)
+Vom 31. Oktober 1995 (Stand 1. Februar 2015)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -23,75 +23,101 @@ beschliesst:
 
 # 1. Abschnitt
 
-###### § 1 Einreihung von Funktionen, Grundsatz
+###### § 1 Einreihung von Stellen, Grundsatz \*
 
-<sup>1</sup> Neu geschaffene Stellen sowie Stellen, deren Schwierigkeitsgrad sich infolge einer Veränderung der bisherigen Struktur einer Organisationseinheit oder infolge einer Funktionsveränderung erheblich geändert hat, werden vom Regierungsrat gemäss §§ 5 und 6 Abs. 1 und 2 Lohngesetz neu eingereiht.
+<sup>1</sup> Neu geschaffene Stellen sowie Stellen, deren Schwierigkeitsgrad sich infolge einer Veränderung der bisherigen Struktur einer Organisationseinheit oder infolge einer inhaltlichen Veränderung erheblich erhöht oder gesenkt hat, werden vom Regierungsrat gemäss §§ 5 und 6 Abs. 1 und 2 Lohngesetz neu eingereiht. \*
 
-<sup>2</sup> Neben den Vorgesetzten können auch Mitarbeiterinnen und Mitarbeiter unter Bezugnahme auf § 7 Lohngesetz mit schriftlicher Begründung die Neubewertung der Funktion beantragen.
+<sup>2</sup> Neben den Vorgesetzten können auch Mitarbeiterinnen und Mitarbeiter unter Bezugnahme auf § 7 Lohngesetz mit schriftlicher Begründung die Neubewertung der Stelle beantragen. \*
 
-###### § 2 \* Funktionsbewertungsverfahren
+<sup>3</sup> Die Inkraftsetzung der Einreihung erfolgt per Anfang des vierten auf die Antragstellung folgenden Monats. \*
 
-<sup>1</sup> Das Funktionsbewertungsverfahren besteht aus der Bewertung und der Einreihung einer Stelle.
+###### § 2 Stellenbewertungsverfahren \*
+
+<sup>1</sup> Das Stellenbewertungsverfahren besteht aus der Bewertung und der Einreihung einer Stelle. \*
+
+<sup>2</sup> Muss eine neue Stelle kurzfristig besetzt werden, nimmt der Zentrale Personaldienst auf Antrag der Dezentralen Personalabteilung auf Basis der Stellenbeschreibung und des Organigramms für die Dauer des Verfahrens nach Abs. 1 eine provisorische Einreihung vor. \*
+
+<sup>3</sup> Der Zentrale Personaldienst regelt die Einzelheiten in einer Richtlinie. \*
 
 ###### § 3 Antrag
 
-<sup>1</sup> Der Mitarbeiter bzw. die Mitarbeiterin richtet den Antrag auf Durchführung eines Funktionsbewertungsverfahrens an den zuständigen bzw. die zuständige Vorgesetzte mit Kopie an die dezentrale Personalstelle.
+<sup>1</sup> Die Mitarbeiterin oder der Mitarbeiter richtet den mit einer kurzen Begründung versehenen Antrag auf Durchführung eines Stellenbewertungsverfahrens an die zuständige Vorgesetzte oder den zuständigen Vorgesetzten mit Kopie an die zuständige Personalabteilung. \*
 
-<sup>2</sup> Der oder die zuständige Vorgesetzte richtet den Antrag auf Durchführung eines Funktionsbewertungsverfahrens an die zuständige Personalstelle.
+<sup>2</sup> Die oder der zuständige Vorgesetzte richtet den Antrag auf Durchführung eines Stellenbewertungsverfahrens an die zuständige Personalabteilung. \*
 
-<sup>3</sup> Der Antrag setzt sich aus einer kurzen Schilderung des massgebenden Sachverhalts und dem daraus abgeleiteten Antrag für die Einreihung der Funktion in eine bestimmte Lohnklasse zusammen.
+<sup>3</sup> Der Antrag setzt sich aus einer kurzen Begründung und dem daraus abgeleiteten Antrag für die Einreihung der Stelle in eine bestimmte Lohnklasse zusammen. \*
 
-<sup>4</sup> Zum Antrag gehören eine Funktionsbeschreibung, welche der bzw. die zuständige Vorgesetzte gemeinsam mit der betroffenen Mitarbeiterin bzw. dem betroffenen Mitarbeiter erarbeitet, eine Stellungnahme des bzw. der Vorgesetzten mit Antrag auf Einreihung in eine bestimmte Lohnklasse sowie ein gültiges Organigramm der massgebenden Organisationseinheit.
+<sup>4</sup> Dem Antrag sind nach Rücksprache mit mindestens einer Stelleninhaberin oder einem Stelleninhaber eine aktuelle Stellenbeschreibung sowie ein gültiges Organigramm der massgebenden Organisationseinheit beizulegen. \*
 
-<sup>5</sup> Das Personalamt[^1] stellt die notwendige Software zur Verfügung und erlässt Weisungen über ihre Handhabung.
+<sup>5</sup> Der Zentrale Personaldienst stellt die notwendigen Formulare und Vorlagen zur Verfügung. \*
 
 ###### § 4 Stellungnahme der dezentralen Personalstelle
 
-<sup>1</sup> In einem Mitbericht nimmt die dezentrale Personalstelle zum Antrag begründet Stellung und schlägt ein Datum für die Inkraftsetzung der Einreihung vor, das innerhalb der nächsten sechs auf die Antragstellung folgenden Monate liegt.
+<sup>1</sup> In einem Mitbericht nimmt die zuständige Personalabteilung zum Antrag begründet Stellung. \*
+
+###### § 4a \* Verfahrensablauf
+
+<sup>1</sup> Besteht zwischen der Departementsvorsteherin oder dem Departementsvorsteher und dem Zentralen Personaldienst Konsens betreffend die Einreihung der Stelle, leitet der Zentrale Personaldienst den Antrag direkt an den Regierungsrat weiter.
+
+<sup>2</sup> Beim Vorliegen eines Dissenses zwischen der Departementsvorsteherin oder dem Departementsvorsteher und dem Zentralen Personaldienst wird der Antrag der Bewertungsgruppe zur Antragstellung überwiesen.
 
 ###### § 5 Bewertungsgruppen
 
-<sup>1</sup> Die Bewertungsgruppen setzen sich aus der zuständigen Personalchefin bzw. dem zuständigen Personalchef, einer Sachbearbeiterin bzw. einem Sachbearbeiter für Arbeitsbewertung des Personalamts[^2] und einer oder einem unabhängigen Sachverständigen aus der kantonalen Verwaltung zusammen. In den Bewertungsgruppen müssen beide Geschlechter vertreten sein. Das Personalamt[^3] unterbreitet in Absprache mit den Departementen dem Regierungsrat entsprechende Wahlvorschläge.
+<sup>1</sup> Die Bewertungsgruppe setzt sich zusammen aus der Leiterin oder dem Leiter Vergütungsmanagement, der zuständigen Sachbearbeiterin oder dem zuständigen Sachbearbeiter Vergütungsmanagement, zwei dezentralen Personalleitenden und einer oder einem dezentralen Personalleitenden als Ersatzmitglied. In der Bewertungsgruppe sollen möglichst beide Geschlechter vertreten sein. \*
 
-<sup>2</sup> Die Bewertungsgruppen bearbeiten Einreihungsanträge für Funktionen, die in die Lohnklassen 1 bis 17 eingereiht werden sollen.
+<sup>2</sup> Die dezentralen Personalleitenden bestimmen ihre Vertreterinnen und Vertreter. \*
 
-<sup>3</sup> Sie prüfen Anträge und Stellungnahmen der Personalabteilungen unter Berücksichtigung der Grundsätze der Arbeitsbewertung, veranlassen notwendige Änderungen und Ergänzungen und leiten die Einreihungsanträge an den Regierungsrat weiter.
+<sup>3</sup> Die dezentralen Personalleitenden treten bei der Behandlung von Geschäften aus ihrem Departement in den Ausstand und werden durch das Ersatzmitglied ersetzt. \*
 
-###### § 6 Kadergruppe
+<sup>4</sup> Stimmberechtigt sind alle vier Mitglieder der Bewertungsgruppe. Die Leiterin oder der Leiter Vergütungsmanagement leitet die Bewertungsgruppe und hat bei Stimmengleichheit den Stichentscheid. \*
 
-<sup>1</sup> Der Regierungsrat wählt auf Antrag des Personalamts[^4] eine geschlechterparitätisch zusammengesetzte Kadergruppe. Sie besteht aus sechs Kaderangehörigen der kantonalen Verwaltung; der Chef bzw. die Chefin des Personalamts[^5] präsidiert die Arbeitsgruppe.
+###### § 6 Einreihungsantrag durch die Leitung der Bewertungsgruppe \*
 
-<sup>2</sup> Die Kadergruppe bearbeitet Einreihungsanträge für Funktionen, die in die Lohnklassen 18 bis 28 eingereiht werden sollen.
+<sup>1</sup> Die Leiterin oder der Leiter Vergütungsmanagement stellt dem Regierungsrat Antrag auf Einreihung der Stelle. \*
 
-<sup>3</sup> Die Kadergruppe bearbeitet die Anträge wie die Bewertungsgruppen gemäss § 5 Abs. 3 dieser Verordnung.
+<sup>2</sup> … \*
 
-<sup>4</sup> Das Personalamt[^6] führt das Sekretariat der Kadergruppe.
+<sup>3</sup> … \*
+
+<sup>4</sup> … \*
 
 ###### § 7 Einreihungsentscheid
 
-<sup>1</sup> Der Regierungsrat entscheidet über die Einreihung aller Funktionen der kantonalen Verwaltung.
+<sup>1</sup> Der Regierungsrat entscheidet über die Einreihung aller Stellen der kantonalen Verwaltung. \*
 
-<sup>2</sup> Bestehen bei der Ersteinreihung von Funktionen Differenzen zwischen dem Einreihungsantrag des zuständigen Departements und der Bewertungs- oder Kadergruppe, so wird vor dem Entscheid des Regierungsrates eine Stellungnahme der Begutachtungskommission der Paritätischen Kommission für Personalangelegenheiten eingeholt.
+<sup>2</sup> … \*
 
-###### § 8 Rechtsmittel bei Neueinreihungen
+###### § 8 Rechtsmittel bei Stelleneinreihungen \*
 
-<sup>1</sup> Verfügungen, welche Neueinreihungen betreffen, können innert 30 Tagen von der Funktionsinhaberin bzw. dem Funktionsinhaber oder der bzw. dem zuständigen Vorgesetzten mit Einsprache beim Regierungsrat angefochten werden. Dieser entscheidet nach Anhören der Begutachtungskommission der Paritätischen Kommission für Personalangelegenheiten.
+<sup>1</sup> Verfügungen, welche Neueinreihungen betreffen, können innert 30 Tagen von der Stelleninhaberin bzw. dem Stelleninhaber oder der bzw. dem zuständigen Vorgesetzten mit Einsprache beim Regierungsrat angefochten werden. Dieser entscheidet nach Anhören der Begutachtungskommission der Paritätischen Kommission für Personalangelegenheiten. \*
 
 <sup>2</sup> In gleicher Weise kann über die Ablehnung, das Verfahren der Neueinreihung durchzuführen, der Entscheid des Regierungsrats verlangt werden.
+
+<sup>3</sup> Verfügungen, welche die Ersteinreihung einer Stelle betreffen, können von der Stelleninhaberin bzw. dem Stelleninhaber mit Einsprache beim Regierungsrat angefochten werden, sofern die vorgesehene Lohnklasse bei Abschluss des Arbeitsvertrages noch nicht festgestanden hat. \*
+
+<sup>4</sup> Eine Einsprache hat keine aufschiebende Wirkung. \*
+
+###### § 8a \* Überprüfung der Stellenbeschreibung
+
+<sup>1</sup> Die dezentralen Personalabteilungen sind verpflichtet, bei Reorganisationen und Wiederbesetzungen in Absprache mit der oder dem Vorgesetzten die Stellenbeschreibungen auf ihre Aktualität zu überprüfen.
+
+<sup>2</sup> Die Stellenbeschreibung ist nach Rücksprache mit mindestens einer Stelleninhaberin oder einem Stelleninhaber anzupassen und zur Neubewertung vorzulegen, wenn sich der Schwierigkeitsgrad der Stelle durch eine inhaltliche Änderung erheblich erhöht oder gesenkt hat.
 
 # 2. Abschnitt
 
 ###### § 9 Einstufung bei Eintritt in den Staatsdienst
 
-<sup>1</sup> Die zuständigen Personalchefinnen und Personalchefs nehmen die Einstufungen von Mitarbeiterinnen und Mitarbeitern vor, die Funktionen der Lohnklassen 1 bis 17 besetzen.
+<sup>1</sup> Die zuständige dezentrale Personalabteilung nimmt die Einstufungen von Mitarbeiterinnen und Mitarbeitern vor. \*
 
-<sup>2</sup> Über die Einstufung von Mitarbeiterinnen und Mitarbeitern auf Funktionen der Lohnklassen 18 bis 28 entscheidet der Regierungsrat auf Antrag der zuständigen Departemente.
+<sup>2</sup> Beginnt ein Anstellungsverhältnis spätestens am 1. Juli, wird der ordentliche Stufenverlauf im folgenden Jahr gewährt. Bei einem späteren Beginn erst im darauf folgenden Jahr. \*
 
-<sup>3</sup> Bei maximal auf ein Jahr befristeten Arbeitsverhältnissen erfolgt die Einstufung durch das zuständige Departement in Absprache mit dem Personalamt[^7].
+<sup>3</sup> … \*
 
-###### § 10 Einstufung nach Lebensalter bei Funktionen ohne Ausbildungsvoraussetzungen
+###### § 10 Einstufung nach Lebensalter bei Stellen ohne Ausbildungsvoraussetzungen \*
 
-<sup>1</sup> Bei Eintritt in den Staatsdienst werden die Mitarbeiterinnen und Mitarbeiter in Funktionen, welche nach den massgebenden Modellumschreibungen keine Ausbildungsvoraussetzungen benötigen, wie folgt nach Lebensalter eingestuft:
+<sup>1</sup> Bei Eintritt in den Staatsdienst werden die Mitarbeiterinnen und Mitarbeiter in Stellen, welche nach den massgebenden Modellumschreibungen keine Ausbildungsvoraussetzungen benötigen, wie folgt nach Lebensalter eingestuft:
+
+\*
 
 | Lebensalter | Lohnstufe |
 |---|---|
@@ -112,49 +138,65 @@ beschliesst:
 
 <sup>2</sup> Mitarbeiterinnen und Mitarbeiter mit einer Unterhaltspflicht werden, unter Berücksichtigung der Familien- und Unterhaltszulagen, in der Lohnstufe soweit angehoben, dass sie bei einer Vollbeschäftigung eine Einkommensuntergrenze von brutto CHF 4'000 pro Monat erreichen. In der Folge wird der Stufenverlauf eingefroren, bis die gewährte Lohnstufe regulär erreicht wird. \*
 
-###### § 11 Funktionen mit Ausbildungsvoraussetzungen
+###### § 11 Stellen mit Ausbildungsvoraussetzungen \*
 
-<sup>1</sup> Für Inhaberinnen und Inhaber von Funktionen, deren massgebende Modellumschreibungen bestimmte Ausbildungsvoraussetzungen anführen, wird ein Profilvergleich nach Weisung des Personalamts[^8] erstellt. Dieser umfasst die vorausgesetzte Ausbildung und Erfahrung.
+<sup>1</sup> Für Inhaberinnen und Inhaber von Stellen, deren massgebende Modellumschreibungen bestimmte Ausbildungsvoraussetzungen anführen, wird ein Profilvergleich nach einer Richtlinie des Zentralen Personaldienstes erstellt. \*
 
 ###### § 12 \* Anrechnung von berufsförderlicher Erfahrung bei der Einstufung
 
-<sup>1</sup> Berufserfahrung, die im gleichen Beruf erworben worden ist, wie er in der kantonalen Verwaltung ausgeübt werden soll, wird für die Einstufung voll angerechnet.
+<sup>1</sup> Berufserfahrung, die in einer gleichen beruflichen Tätigkeit erworben worden ist, wie sie in der kantonalen Verwaltung ausgeübt werden soll, wird für die Einstufung voll angerechnet. \*
 
-<sup>2</sup> Erfahrung aus einer verwandten oder niveaugerechten beruflichen Tätigkeit oder aus einer anderen berufsförderlichen Tätigkeit, einschliesslich Erfahrung aus Familienarbeit, wird für alle Funktionen zu mindestens 10 Prozent und zu höchstens 66 Prozent angerechnet.
+<sup>2</sup> Erfahrung aus einer verwandten oder niveaugerechten beruflichen Tätigkeit oder aus einer anderen berufsförderlichen Tätigkeit, einschliesslich Erfahrung aus Familienarbeit, wird für alle Stellen zu mindestens 10 Prozent und zu höchstens 66 Prozent angerechnet. \*
 
-<sup>3</sup> Erfahrung aus Familienarbeit wird für Funktionen im Erziehungs- und Pflegebereich zu mindestens 33 Prozent und zu höchstens 66 Prozent angerechnet.
+<sup>3</sup> Erfahrung aus Familienarbeit wird für Funktionen im Erziehungs- und Pflegebereich zu mindestens 33 Prozent und zu höchstens 66 Prozent angerechnet. \*
 
 ###### § 13
 
-<sup>1</sup> Fehlt einer Stellenbewerberin oder einem Stellenbewerber die von der massgebenden Modellumschreibung vorausgesetzte Ausbildung, so kann diese nach Weisung des Personalamts[^9] mit Berufserfahrung kompensiert werden.
+<sup>1</sup> Fehlt einer Stellenbewerberin oder einem Stellenbewerber für die in der kantonalen Verwaltung auszuübende Tätigkeit die vorausgesetzte Ausbildung, so kann diese gemäss den Vorgaben des Zentralen Personaldienstes mit Berufserfahrung, berufsförderlicher Tätigkeit und Familienarbeit kompensiert werden. \*
 
 <sup>2</sup> Überschiessende Ausbildung, die in einem näheren Zusammenhang mit der in der kantonalen Verwaltung auszuübenden Tätigkeit steht, kann für die Einstufung als Erfahrung angerechnet werden.
 
 ###### § 14 \* Einstell-Lohn
 
-<sup>1</sup> Für Mitarbeiterinnen und Mitarbeiter, die das für ihre Funktion massgebende Anforderungsprofil noch nicht erfüllen, kann ein Einstell-Lohn – in der Regel für längstens drei Jahre – festgesetzt werden. Dieser kann unterhalb der gemäss Modellumschreibung zutreffenden Lohnklasse liegen.
+<sup>1</sup> Für Mitarbeiterinnen und Mitarbeiter, die das für ihre Stelle massgebende Anforderungsprofil noch nicht erfüllen, kann ein Einstell-Lohn – in der Regel für längstens drei Jahre – festgesetzt werden. Dieser liegt unterhalb der gemäss Einreihung der Stelle zutreffenden Lohnklasse. \*
 
-###### § 15 Einstufung bei Funktionswechsel
+###### § 15 Einstufung bei der Übernahme einer neuen Stelle \*
 
-<sup>1</sup> Übernimmt eine Mitarbeiterin oder ein Mitarbeiter eine Funktion, die in einer höheren oder tieferen Lohnklasse als die bisher innegehabte Funktion eingereiht ist, so erfolgt die Einstufung gemäss §§ 9–14 dieser Verordnung.
+<sup>1</sup> Wenn eine Mitarbeiterin oder ein Mitarbeiter eine neue Stelle übernimmt, erfolgt die Einstufung gemäss §§ 9–14 dieser Verordnung. Vorbehalten bleibt § 16. \*
 
-<sup>2</sup> Für die Regelung des unverschuldeten Stellenwechsels wird auf § 12 des Lohngesetzes verwiesen.
+<sup>2</sup> Bei der Übernahme einer neuen Stelle gestützt auf § 12 Abs. 3 des Personalgesetzes besteht Anspruch auf Frankenbesitzstand. \*
 
 ###### § 16 Einstufung bei Beförderung
 
-<sup>1</sup> Übernimmt eine Mitarbeiterin oder ein Mitarbeiter eine Funktion, die in einem unmittelbaren Zusammenhang mit der bisher von ihr bzw. ihm besetzten Funktion steht, so entfällt das in § 15 Abs. 1 angeführte Einstufungsverfahren. Diese Mitarbeiterinnen und Mitarbeiter werden pro zusätzliche Lohnklasse um je eine Frankenstufe zurückgenommen.
+<sup>1</sup> Eine Beförderung liegt vor, wenn eine Mitarbeiterin oder ein Mitarbeiter eine Stelle übernimmt, deren Aufgaben mit den bisherigen verwandt sind und deren Einreihung nicht mehr als zwei Lohnklassen über der Einreihung der bisherigen Stelle liegt. \*
+
+<sup>1<sup>bis</sup></sup> Bei einer Beförderung entfällt das in § 15 Abs. 1 angeführte Einstufungsverfahren. Von der bisherigen Lohnstufe der Mitarbeiterin oder des Mitarbeiters wird pro zusätzliche Lohnklasse eine Jahresstufe in Abzug gebracht. \*
 
 <sup>2</sup> Wo eine Beförderung nach dieser Regel zu einer Lohneinbusse führen würde, erfolgt die Einstufung in die nächste, über der bisher massgebenden Franken-Stufe liegende Franken-Stufe der neuen Lohnklasse.
+
+###### § 16a \* Einstufung bei Neubewertung einer Stelle
+
+<sup>1</sup> Führt die Neubewertung einer Stelle in eine höhere Lohnklasse, erfolgt die Einstufung gemäss § 16 Abs. 1<sup>bis</sup> dieser Verordnung.
+
+<sup>2</sup> Führt die Neubewertung einer Stelle in eine tiefere Lohnklasse, wird der bisherigen Lohnstufe der Mitarbeiterin oder des Mitarbeiters pro tiefere Lohnklasse eine Jahresstufe zusätzlich hinzugerechnet. Es besteht Anspruch auf Frankenbesitzstand.
+
+###### § 16b \* Frankenbesitzstand
+
+<sup>1</sup> Mit dem Frankenbesitzstand wird der Mitarbeiterin oder dem Mitarbeiter der Frankenbetrag der bisherigen Einreihung und Einstufung garantiert.
+
+<sup>2</sup> Die Mitarbeiterin oder der Mitarbeiter erhält zur Gewährung des bisherigen Lohnanspruches einen besitzstandswahrenden Lohnbestandteil, welcher durch den Stufenverlauf bis zur vollständigen Kompensation abgebaut wird. Die neue Stufe wird gemäss § 16a Abs. 2 dieser Verordnung festgesetzt.
+
+<sup>3</sup> Der besitzstandswahrende Lohnbestandteil wird nicht der Teuerung angepasst.
 
 # Dritter Abschnitt
 
 ###### § 17 Schlussbestimmungen
 
-<sup>1</sup> Das Personalamt[^10] erlässt Weisungen für die Anpassung der Einstufungspraxis bei Neueinstellungen. Die Anpassung ist auf den 31. Dezember 1999 abzuschliessen.
+<sup>1</sup> Das Personalamt[^1] erlässt Weisungen für die Anpassung der Einstufungspraxis bei Neueinstellungen. Die Anpassung ist auf den 31. Dezember 1999 abzuschliessen.
 
 ###### § 18
 
-<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird rückwirkend auf den 1. Juli 1995 wirksam.[^11]
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird rückwirkend auf den 1. Juli 1995 wirksam.[^2]
 
 KB 25.11.1995
 
@@ -164,28 +206,119 @@ KB 25.11.1995
 |---|---|---|---|---|
 | 31.10.1995 | 01.07.1995 | Erlass | Erstfassung | KB 25.11.1995 |
 | 08.08.2000 | 01.09.2000 | § 12 | totalrevidiert | - |
-| 12.12.2000 | 01.01.2001 | § 2 | totalrevidiert | - |
+| 08.08.2000 | 01.09.2000 | § 12 Abs. 3 | geändert | - |
 | 12.12.2000 | 01.01.2001 | § 14 | totalrevidiert | - |
 | 07.08.2012 | 12.08.2012 | § 10 Abs. 2 | eingefügt | - |
+| 27.01.2015 | 01.02.2015 | Erlasstitel | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 1 | Titel geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 1 Abs. 1 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 1 Abs. 2 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 1 Abs. 3 | eingefügt | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 2 | Titel geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 2 Abs. 1 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 2 Abs. 2 | eingefügt | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 2 Abs. 3 | eingefügt | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 3 Abs. 1 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 3 Abs. 2 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 3 Abs. 3 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 3 Abs. 4 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 3 Abs. 5 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 4 Abs. 1 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 4a | eingefügt | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 5 Abs. 1 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 5 Abs. 2 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 5 Abs. 3 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 5 Abs. 4 | eingefügt | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 6 | Titel geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 6 Abs. 1 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 6 Abs. 2 | aufgehoben | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 6 Abs. 3 | aufgehoben | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 6 Abs. 4 | aufgehoben | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 7 Abs. 1 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 7 Abs. 2 | aufgehoben | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 8 | Titel geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 8 Abs. 1 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 8 Abs. 3 | eingefügt | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 8 Abs. 4 | eingefügt | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 8a | eingefügt | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 9 Abs. 1 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 9 Abs. 2 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 9 Abs. 3 | aufgehoben | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 10 | Titel geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 10 Abs. 1 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 11 | Titel geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 11 Abs. 1 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 12 Abs. 1 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 12 Abs. 2 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 13 Abs. 1 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 14 Abs. 1 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 15 | Titel geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 15 Abs. 1 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 15 Abs. 2 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 16 Abs. 1 | geändert | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 16 Abs. 1<sup>bis</sup> | eingefügt | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 16a | eingefügt | KB 31.01.2015 |
+| 27.01.2015 | 01.02.2015 | § 16b | eingefügt | KB 31.01.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 31.10.1995 | 01.07.1995 | Erstfassung | KB 25.11.1995 |
-| § 2 | 12.12.2000 | 01.01.2001 | totalrevidiert | - |
+| Erlasstitel | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 1 | 27.01.2015 | 01.02.2015 | Titel geändert | KB 31.01.2015 |
+| § 1 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 1 Abs. 2 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 1 Abs. 3 | 27.01.2015 | 01.02.2015 | eingefügt | KB 31.01.2015 |
+| § 2 | 27.01.2015 | 01.02.2015 | Titel geändert | KB 31.01.2015 |
+| § 2 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 2 Abs. 2 | 27.01.2015 | 01.02.2015 | eingefügt | KB 31.01.2015 |
+| § 2 Abs. 3 | 27.01.2015 | 01.02.2015 | eingefügt | KB 31.01.2015 |
+| § 3 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 3 Abs. 2 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 3 Abs. 3 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 3 Abs. 4 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 3 Abs. 5 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 4 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 4a | 27.01.2015 | 01.02.2015 | eingefügt | KB 31.01.2015 |
+| § 5 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 5 Abs. 2 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 5 Abs. 3 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 5 Abs. 4 | 27.01.2015 | 01.02.2015 | eingefügt | KB 31.01.2015 |
+| § 6 | 27.01.2015 | 01.02.2015 | Titel geändert | KB 31.01.2015 |
+| § 6 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 6 Abs. 2 | 27.01.2015 | 01.02.2015 | aufgehoben | KB 31.01.2015 |
+| § 6 Abs. 3 | 27.01.2015 | 01.02.2015 | aufgehoben | KB 31.01.2015 |
+| § 6 Abs. 4 | 27.01.2015 | 01.02.2015 | aufgehoben | KB 31.01.2015 |
+| § 7 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 7 Abs. 2 | 27.01.2015 | 01.02.2015 | aufgehoben | KB 31.01.2015 |
+| § 8 | 27.01.2015 | 01.02.2015 | Titel geändert | KB 31.01.2015 |
+| § 8 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 8 Abs. 3 | 27.01.2015 | 01.02.2015 | eingefügt | KB 31.01.2015 |
+| § 8 Abs. 4 | 27.01.2015 | 01.02.2015 | eingefügt | KB 31.01.2015 |
+| § 8a | 27.01.2015 | 01.02.2015 | eingefügt | KB 31.01.2015 |
+| § 9 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 9 Abs. 2 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 9 Abs. 3 | 27.01.2015 | 01.02.2015 | aufgehoben | KB 31.01.2015 |
+| § 10 | 27.01.2015 | 01.02.2015 | Titel geändert | KB 31.01.2015 |
+| § 10 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
 | § 10 Abs. 2 | 07.08.2012 | 12.08.2012 | eingefügt | - |
+| § 11 | 27.01.2015 | 01.02.2015 | Titel geändert | KB 31.01.2015 |
+| § 11 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
 | § 12 | 08.08.2000 | 01.09.2000 | totalrevidiert | - |
+| § 12 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 12 Abs. 2 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 12 Abs. 3 | 08.08.2000 | 01.09.2000 | geändert | - |
+| § 13 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
 | § 14 | 12.12.2000 | 01.01.2001 | totalrevidiert | - |
+| § 14 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 15 | 27.01.2015 | 01.02.2015 | Titel geändert | KB 31.01.2015 |
+| § 15 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 15 Abs. 2 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 16 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 16 Abs. 1<sup>bis</sup> | 27.01.2015 | 01.02.2015 | eingefügt | KB 31.01.2015 |
+| § 16a | 27.01.2015 | 01.02.2015 | eingefügt | KB 31.01.2015 |
+| § 16b | 27.01.2015 | 01.02.2015 | eingefügt | KB 31.01.2015 |
 
-[^1]: § 3 Abs. 5: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst».
-[^2]: § 5 Abs. 1: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst».
-[^3]: § 5 Abs. 1: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst».
-[^4]: § 6 Abs. 1: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst».
-[^5]: § 6 Abs. 1: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst».
-[^6]: § 6 Abs. 4: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst».
-[^7]: § 9 Abs. 3: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst».
-[^8]: § 11: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst».
-[^9]: § 13 Abs. 1: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst».
-[^10]: § 17: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst».
-[^11]: Publiziert am 25. 11. 1995.
+[^1]: § 17: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst».
+[^2]: Publiziert am 25. 11. 1995.
