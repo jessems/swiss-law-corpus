@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordonnance du 8 septembre 1999 relative à la loi fédérale sur l'archivage (Ordonnance sur l'archivage, OLAr)"
 short: "OLAr"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20150101-fr-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20150201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi fédérale sur l’archivage
 152.11
 
 (Ordonnance sur l’archivage, OLAr)
-du 8 septembre 1999 (Etat le 1er janvier 2015)
+du 8 septembre 1999 (Etat le 1er février 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 24 de la loi fédérale du 26 juin 1998 sur l’archivage (loi, LAr)1,
@@ -680,6 +680,10 @@ Ministère public de la Confédération
 
 –
 
+Service Surveillance de la correspondance par poste et télécommunication
+
+–
+
 Institut suisse de droit comparé
 
 Département fédéral des finances
@@ -697,7 +701,6 @@ Autorité fédérale de surveillance des marchés financiers12
 
 Département fédéral de l’économie, de la formation et de la recherche13
 –
-
 9
 
 10
@@ -706,11 +709,11 @@ Département fédéral de l’économie, de la formation et de la recherche13
 13
 
 Commission de la concurrence
-
 Nouvelle teneur selon le ch. I de l’O du DFI du 31 oct. 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4525). Mise à jour selon le ch. IV 2 de l’O du 22 août 2007
-relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008
-(RO 2007 4477, 2008 3452).
+relative à la mise à jour formelle du droit fédéral (RO 2007 4477, 2008 3452) et le ch. 1
+de l’annexe à l’O du 17 déc. 2014 sur les enquêtes de sécurité en cas d’incident dans le
+domaine des transports, en vigueur depuis le 1er fév. 2015 (RO 2015 215).
 RS 172.010.1
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
@@ -729,19 +732,7 @@ Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication
 –
 
-Bureau d’enquête sur les accidents d’aviation
-
-–
-
-Service d’enquête sur les accidents des transports publics
-
-–
-
-Service chargé de la surveillance de la correspondance par poste et télécommunication
-
-–
-
-Commission fédérale sur les accidents d’avion
+Service suisse d’enquête de sécurité
 
 –
 
