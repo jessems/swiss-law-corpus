@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordinanza dell' 8 settembre 1999 relativa alla legge federale sull'archiviazione (Ordinanza sull'archiviazione, OLAr)"
 short: "OLAr"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20150101-it-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20150201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20150201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla legge federale sull’archiviazione
 152.11
 
 (Ordinanza sull’archiviazione, OLAr)
-dell’8 settembre 1999 (Stato 1° gennaio 2015)
+dell’8 settembre 1999 (Stato 1° febbraio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 24 della legge del 26 giugno 19981 sull’archiviazione (legge, LAr),
@@ -64,7 +64,7 @@ RS 152.1
 152.11
 Art. 3
 
-Libertà d'opinione e d'informazione
+Libertà d’opinione e d'informazione
 
 Verifica dell’attività
 (art. 2 cpv. 2, 5 cpv. 2 e 3 LAr)
@@ -123,11 +123,11 @@ di istruzioni emanate dall’Archivio federale.
 
 FF 1999 4679
 
-152.11
-
-Archiviazione. O
+O sull’archiviazione
 
 Art. 6
+
+152.11
 
 Determinazione del valore archivistico
 (art. 7 e 8 LAr)
@@ -186,7 +186,7 @@ formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2007 4477, 2008 34
 
 152.11
 
-Libertà d'opinione e d'informazione
+Libertà d’opinione e d'informazione
 
 accordo sulla produzione, la presa in consegna, la conservazione e la comunicazione
 dei documenti. Mettono a disposizione le necessarie risorse finanziarie, nonché il
@@ -254,9 +254,9 @@ consultazione dei documenti sono gratuiti, sempre che essi siano compatibili con
 gestione amministrativa razionale.
 4
 
-152.11
+O sull’archiviazione
 
-Archiviazione. O
+152.11
 
 2 Per ulteriori servizi quali ad esempio riproduzioni, i costi vengono fatturati in base
 
@@ -320,7 +320,7 @@ protezione prorogato a 50 anni di cui all’articolo 11 della legge, che nel cas
 
 152.11
 
-Libertà d'opinione e d'informazione
+Libertà d’opinione e d'informazione
 
 2 Se un interesse pubblico o privato preponderante degno di protezione si oppone
 
@@ -390,9 +390,9 @@ una corrispondente dichiarazione scritta del richiedente.
 
 6
 
-152.11
+O sull’archiviazione
 
-Archiviazione. O
+152.11
 
 Sezione 4: Decisione dell’autorità
 Art. 17
@@ -453,7 +453,7 @@ pubblicazione.
 
 152.11
 
-Libertà d'opinione e d'informazione
+Libertà d’opinione e d'informazione
 
 Sezione 5: Protezione dei dati; procedura
 Art. 20
@@ -510,9 +510,9 @@ capoverso 1 della legge.
 
 RS 172.021
 
-152.11
+O sull’archiviazione
 
-Archiviazione. O
+152.11
 
 Capitolo 4: Utilizzazione degli archivi a fini commerciali
 Art. 23
@@ -582,7 +582,7 @@ RS 172.021
 
 152.11
 
-Libertà d'opinione e d'informazione
+Libertà d’opinione e d'informazione
 
 2 L’articolo 15 dell’ordinanza del 14 giugno 19937 relativa alla legge federale sulla
 
@@ -608,7 +608,7 @@ Le mod. possono essere consultate alla RU 1999 2424.
 
 152.11
 
-Archiviazione. O
+O sull’archiviazione
 
 Allegato 19
 (art. 2 cpv. 1)
@@ -644,10 +644,20 @@ Ministero pubblico della Confederazione
 
 –
 
+Servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
+
+–
+
 Istituto svizzero di diritto comparato
 
 Dipartimento federale delle finanze
 –
+
+9
+
+10
+11
+12
 
 Regìa federale degli alcool
 
@@ -659,66 +669,45 @@ Controllo federale delle finanze
 
 Autorità federale di sorveglianza dei mercati finanziari12
 
-Dipartimento federale dell'economia, della formazione e della ricerca13
-–
-
-9
-
-10
-11
-12
-13
-
-Commissione della concorrenza
-
 Nuovo testo giusta il n. I dell’O del DFI del 31 ott. 2003 (RU 2003 4525). Aggiornato dal
-n. IV 2 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale,
-in vigore dal 1° ago. 2008 (RU 2007 4477, 2008 3453).
+n. IV 2 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale
+(RU 2007 4477, 2008 3453) e dal n. 1 dell’all. all’O del 17 dic. 2014 concernente le
+inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti, in vigore dal
+1° feb. 2015 (RU 2015 215).
 RS 172.010.1
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013.
 
 11
 
 152.11
 
-Libertà d'opinione e d'informazione
+Libertà d’opinione e d'informazione
 
-Dipartimento federale dell’ambiente, dei trasporti, dell’energia
-e delle comunicazioni
+Dipartimento federale dell'economia, della formazione e della ricerca13
 –
 
-Ufficio d’inchiesta sugli infortuni aeronautici
+Commissione della concorrenza
 
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
+comunicazioni
 –
 
-Ufficio d’inchiesta sugli infortuni di ferrovie, funivie e battelli
-
-–
-
-Servizio di sorveglianza della corrispondenza postale e del traffico delle
-telecomunicazioni
-
-–
-
-Commissione federale sugli infortuni aeronautici
+Servizio d’inchiesta svizzero sulla sicurezza
 
 –
 
 Commissione federale delle comunicazioni
 
-c.
-
-Formazioni dell’esercito:
 –
 
 Stato maggiore dell’esercito
 
+c.
+
+Formazioni dell’esercito:
 –
 
 Grandi Unità
@@ -737,10 +726,11 @@ Rappresentanze diplomatiche e consolari svizzere
 
 e.
 
-Commissioni federali di ricorso e di arbitrato
+13
 
 12
 
+Commissioni federali di ricorso e di arbitrato
 –
 
 Commissione arbitrale federale per la gestione dei diritti d’autore e dei diritti
@@ -754,9 +744,13 @@ Commissione di arbitrato in materia ferroviaria
 
 Autorità indipendente di ricorso in materia radiotelevisiva (AIRR)
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
+
 152.11
 
-Archiviazione. O
+O sull’archiviazione
 
 Allegato 214
 (art. 2 cpv. 2)
@@ -840,7 +834,7 @@ metrologia, in vigore dal 1° gen. 2013 (RU 2012 6887).
 
 152.11
 
-Libertà d'opinione e d'informazione
+Libertà d’opinione e d'informazione
 
 Allegato 315
 (art. 14 cpv. 5)
@@ -931,7 +925,7 @@ Nuovo testo giusta il n. I dell’O del DFI del 6 nov. 2014, in vigore dal 1° g
 
 152.11
 
-Archiviazione. O
+O sull’archiviazione
 
 Segnatura
 
@@ -1034,7 +1028,7 @@ dopo la votazione popolare.
 
 152.11
 
-Libertà d'opinione e d'informazione
+Libertà d’opinione e d'informazione
 
 Segnatura
 
@@ -1166,7 +1160,7 @@ vale solo per la posizione
 
 152.11
 
-Archiviazione. O
+O sull’archiviazione
 
 Segnatura
 
@@ -1283,7 +1277,7 @@ che riguardano edifici e infrastrutture ancora in funzione
 
 152.11
 
-Libertà d'opinione e d'informazione
+Libertà d’opinione e d'informazione
 
 Segnatura
 
@@ -1399,7 +1393,7 @@ minori) e P (adozioni)
 
 152.11
 
-Archiviazione. O
+O sull’archiviazione
 
 Segnatura
 
@@ -1506,7 +1500,7 @@ Dokumentationen (1848–1992)
 
 152.11
 
-Libertà d'opinione e d'informazione
+Libertà d’opinione e d'informazione
 
 Segnatura
 
@@ -1614,7 +1608,7 @@ stati)
 
 152.11
 
-Archiviazione. O
+O sull’archiviazione
 
 Segnatura
 
@@ -1729,7 +1723,7 @@ fortezza)
 
 152.11
 
-Libertà d'opinione e d'informazione
+Libertà d’opinione e d'informazione
 
 Segnatura
 
@@ -1837,7 +1831,7 @@ Zentrale Ablage (1996–2003)
 
 152.11
 
-Archiviazione. O
+O sull’archiviazione
 
 Segnatura
 
@@ -1947,7 +1941,7 @@ per il versamento 2007/166
 
 152.11
 
-Libertà d'opinione e d'informazione
+Libertà d’opinione e d'informazione
 
 Segnatura
 
@@ -2072,7 +2066,7 @@ per il versamento 2004/197
 
 152.11
 
-Archiviazione. O
+O sull’archiviazione
 
 Segnatura
 
@@ -2184,7 +2178,7 @@ versamento 2004/183
 
 152.11
 
-Libertà d'opinione e d'informazione
+Libertà d’opinione e d'informazione
 
 Segnatura
 
@@ -2313,7 +2307,7 @@ per il versamento 2004/246
 
 152.11
 
-Archiviazione. O
+O sull’archiviazione
 
 Segnatura
 
@@ -2437,7 +2431,7 @@ per il versamento 1988/160
 
 152.11
 
-Libertà d'opinione e d'informazione
+Libertà d’opinione e d'informazione
 
 Segnatura
 
