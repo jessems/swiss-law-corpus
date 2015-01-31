@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Ordonnance du 6 décembre 1999 sur l'organisation du Département fédéral de l'environnement, des transports, de l'énergie et de la communication (Org DETEC)"
 short: "Org DETEC"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20121001-fr-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20150201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et de la communication
 172.217.1
 
 (Org DETEC)
-du 6 décembre 1999 (Etat le 1er octobre 2012)
+du 6 décembre 1999 (Etat le 1er février 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 43, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -37,7 +37,7 @@ Objectifs et domaines d’activité
 
 1 Dans ses domaines politiques, le Département fédéral de l’environnement, des
 
-transports, de l’énergie et de la communication (département) contribue au développement durable de la Suisse.
+transports, de l’énergie et de la communication (DETEC) contribue au développement durable de la Suisse.
 2 Il poursuit les objectifs suivants:
 
 a.
@@ -57,15 +57,16 @@ conditions d’accès aux ressources naturelles et aux services publics; assurer
 la protection des personnes contre les dangers et contre les atteintes à la
 santé (aspect social).
 
-3 Le département gère les domaines d’activité suivants:
+3 Le DETEC gère les domaines d’activité suivants:
 
 a.
 
 transports terrestres, fluviaux et aériens;
 
-b.3
+b.3 inventaire et utilisation des ressources en eau;
+c.
 
-inventaire et utilisation des ressources en eau;
+approvisionnement en énergie;
 
 RO 2000 243
 1
@@ -79,14 +80,9 @@ Nouvelle teneur selon le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1e
 1
 
 172.217.1
-
-Chancellerie fédérale et départements fédéraux
-
-c.
-
-approvisionnement en énergie;
-
 d.
+
+Conseil fédéral et administration fédérale
 
 services postaux, médias électroniques et télécommunications;
 
@@ -95,17 +91,12 @@ f.
 
 protection contre les dangers naturels;
 
-g.5
-
-organisation et développement du territoire.
-
+g.5 organisation et développement du territoire.
 Art. 2
 
-Principes régissant les activités du département
+Principes régissant les activités du DETEC
 
-Le département poursuit ses objectifs et exerce ses activités tout en respectant les
-principes généraux qui régissent l’activité administrative (art. 11 OLOGA) et les
-principes suivants:
+Le DETEC poursuit ses objectifs et exerce ses activités tout en respectant les principes généraux qui régissent l’activité administrative (art. 11 OLOGA) et les principes suivants:
 a.
 
 il travaille en collaboration étroite avec les cantons et les communes ainsi
@@ -125,7 +116,7 @@ Art. 36
 Objectifs des unités administratives
 
 Les objectifs définis aux art. 6 à 12a constituent pour les unités administratives du
-département les lignes directrices qui servent à l’accomplissement des tâches et à
+DETEC les lignes directrices qui servent à l’accomplissement des tâches et à
 l’exercice des compétences qui sont fixées par la législation fédérale.
 Art. 4
 
@@ -150,7 +141,7 @@ Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1e
 (RO 2000 2611).
 
 Organisation du Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication
+de l’énergie et de la communication. O
 
 172.217.1
 
@@ -164,7 +155,7 @@ Art. 5
 tions centrales suivantes:
 a.
 
-préparation et exécution des décisions prises par le chef du département;
+préparation et exécution des décisions prises par le chef du DETEC;
 
 b.
 
@@ -181,7 +172,7 @@ gestion des ressources et de la logistique;
 e.
 
 jurisprudence, application du droit et conseils juridiques; suivi des travaux
-législatifs effectués au sein du département.
+législatifs effectués au sein du DETEC.
 
 2 En outre, il défend les intérêts des propriétaires face aux entreprises publiques ou
 
@@ -237,7 +228,7 @@ vigueur depuis le 1er oct. 2012 (RO 2012 5009).
 172.217.1
 f.
 
-Chancellerie fédérale et départements fédéraux
+Conseil fédéral et administration fédérale
 
 garantir la sécurité des transports (train, bus, tram, bateau ou câble) régis par
 une concession fédérale ou une autorisation, notamment par le biais de la
@@ -314,7 +305,7 @@ Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv.
 (RO 2005 5441).
 
 Organisation du Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication
+de l’énergie et de la communication. O
 
 172.217.1
 
@@ -390,7 +381,7 @@ Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv.
 
 172.217.1
 
-Chancellerie fédérale et départements fédéraux
+Conseil fédéral et administration fédérale
 
 b.
 
@@ -473,7 +464,7 @@ Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv.
 (RO 2005 5441).
 
 Organisation du Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication
+de l’énergie et de la communication. O
 
 172.217.1
 
@@ -548,7 +539,7 @@ depuis le
 
 172.217.1
 
-Chancellerie fédérale et départements fédéraux
+Conseil fédéral et administration fédérale
 
 b.
 
@@ -608,7 +599,8 @@ c.
 protéger l’homme et les biens de valeur notable contre les dangers hydrologiques et géologiques, notamment contre les dangers liés aux crues, aux
 séismes, aux avalanches, aux glissements de terrain, aux différentes formes
 d’érosion et aux chutes de pierres.
-Introduite par le ch. II 1 de l’annexe 3 à l’O du 18 nov. 2009 sur la compatibilité électromagnétique, en vigueur depuis le 1er janv. 2010 (RO 2009 6243).
+Introduite par le ch. II 1 de l’annexe 3 à l’O du 18 nov. 2009 sur la compatibilité
+électromagnétique, en vigueur depuis le 1er janv. 2010 (RO 2009 6243).
 Introduite par le ch. II 3 de l’annexe 2 à l’O du 29 août 2012 sur la poste, en vigueur
 depuis le 1er oct. 2012 (RO 2012 5009).
 Introduite par le ch. II 3 de l’annexe 2 à l’O du 29 août 2012 sur la poste, en vigueur
@@ -617,7 +609,7 @@ Nouvelle teneur selon le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1e
 (RO 2005 5441).
 
 Organisation du Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication
+de l’énergie et de la communication. O
 
 172.217.1
 
@@ -701,7 +693,7 @@ Introduit par le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er nov. 2
 
 172.217.1
 
-Chancellerie fédérale et départements fédéraux
+Conseil fédéral et administration fédérale
 
 dération; il veille à ce que le principe du développement durable soit mieux
 pris en compte dans les politiques sectorielles de la Confédération;
@@ -731,10 +723,11 @@ Unités de l’administration fédérale décentralisée
 
 Art. 1327
 
-Service d’enquête suisse sur les accidents
+Service suisse d’enquête de sécurité
 
-Le Service d’enquête suisse sur les accidents (O du 23 mars 2011 sur l’organisation
-du SESA28) est rattaché administrativement au Secrétariat général.
+Le Service suisse d’enquête de sécurité (SESE) selon l’ordonnance du 17 décembre
+2014 sur les enquêtes de sécurité en cas d’incident dans le domaine des transports28
+est rattachée administrativement au Secrétariat général.
 Art. 13a29
 Art. 1430
 
@@ -750,6 +743,7 @@ L’Inspection fédérale de la sécurité nucléaire est rattachée administrat
 Secrétariat général.
 
 27
+
 28
 29
 
@@ -759,9 +753,10 @@ Secrétariat général.
 
 10
 
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 23 mars 2011 sur l’organisation du
-SESA, en vigueur depuis le 1er nov. 2011 (RO 2011 4589).
-RS 172.217.3
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 17 déc. 2014 sur les enquêtes de
+sécurité en cas d’incident dans le domaine des transports, en vigueur depuis le
+1er fév. 2015 (RO 2015 215).
+RS 742.161
 Introduit par l’art. 46 de l’O du 26 nov. 2003 sur la poste (RO 2003 4753).
 Abrogé par le ch. 6 de l’annexe 3 à l’O du 30 juin 2010, avec effet au 1er août 2010
 (RO 2010 3175).
@@ -772,7 +767,7 @@ Introduit par le ch. 5 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
 sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 Organisation du Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication
+de l’énergie et de la communication. O
 
 Art. 1533
 
@@ -845,7 +840,7 @@ RS 742.101
 
 172.217.1
 
-Chancellerie fédérale et départements fédéraux
+Conseil fédéral et administration fédérale
 
 Annexe
 (art. 18)
