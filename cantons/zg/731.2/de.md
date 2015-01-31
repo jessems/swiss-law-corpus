@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "731.2"
 title: "Gesetz über die Gebühren für besondere Inanspruchnahmen von öffentlichen Gewässern"
 lang: "de"
-version: "2004-04-09"
-source: "https://www.lexfind.ch/tolv/106706/de"
+version: "2015-02-01"
+source: "https://www.lexfind.ch/tolv/106714/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20266"
 format: "pdf"
 ---
@@ -17,12 +17,11 @@ Gesetz
 über die Gebühren für besondere Inanspruchnahmen von
 öffentlichen Gewässern
 (Gewässergebührentarif)
-Vom 29. Januar 2004 (Stand 9. April 2004)
+Vom 29. Januar 2004 (Stand 1. Februar 2015)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Bst. b und e der Kantonsverfassung1) und in Ausführung
-von § 89 des Gesetzes über die Gewässer vom 25. November 1999
-(GewG)2),
+gestützt auf § 41 Abs. 1 Bst. b und e der Kantonsverfassung1) und in Ausführung von § 89 des Gesetzes über die Gewässer vom 25. November 1999
+(GewG)2), *
 beschliesst:
 § 1
 Gebühren
@@ -107,21 +106,27 @@ Ableitung von Trink- und Brauchwasser über die Kantonsgrenze
 1.
 Trink- und Brauchwassernutzung: Fr. 5.– / 1000 m³
 g) Wasserkraftnutzung
-1.
-Leistung der Anlage bei einer Bruttoleistung von 1 Megawatt bis
-2 Megawatt: linear abgestuft bis max. Fr. 80.– / BkW
-2.
-Leistung der Anlage ab einer Bruttoleistung von 2 Megawatt und
-mehr: Fr. 80.– / BkW
+1. * bei einer Bruttoleistung der Anlage von 1 Megawatt bis 2 Megawatt: linear abgestuft bis zu den Maximalansätzen gemäss Bundesrecht1)
+2. * bei einer Bruttoleistung der Anlage von 2 Megawatt und mehr:
+Maximalansätze gemäss Bundesrecht2)
 2
 Die Gebühr kann nach Massgabe des öffentlichen Interesses ermässigt
 oder vollständig erlassen werden.
-3
-Bei überlagernden Nutzungen durch Bauten oder Anlagen wird jede Nutzungsebene separat berechnet. Der Maximalbetrag von Fr. 50.–/m² darf dabei nicht überschritten werden.
+1)
+
+2)
 
 2
 
+Art. 49 Bundesgesetz über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916,
+WRG; SR 721.80
+Art. 49 Bundesgesetz über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916,
+WRG; SR 721.80
+
 731.2
+3
+
+Bei überlagernden Nutzungen durch Bauten oder Anlagen wird jede Nutzungsebene separat berechnet. Der Maximalbetrag von Fr. 50.–/m² darf dabei nicht überschritten werden.
 § 2
 Mindestgebühr
 1
@@ -166,37 +171,67 @@ Inkrafttreten am 9. April 2004
 Änderungstabelle - Nach Beschluss
 Beschluss
 29.01.2004
+30.10.2014
+30.10.2014
+30.10.2014
 
 4
 
 Inkrafttreten
 09.04.2004
+01.02.2015
+01.02.2015
+01.02.2015
 
 Element
 Erlass
+Ingress
+§ 1 Abs. 1, g), 1.
+§ 1 Abs. 1, g), 2.
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 28, 67
+GS 2015/002
+GS 2015/002
+GS 2015/002
 
 731.2
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
+§ 1 Abs. 1, g), 1.
+§ 1 Abs. 1, g), 2.
 
 Beschluss
 29.01.2004
+30.10.2014
+30.10.2014
+30.10.2014
 
 Inkrafttreten
 09.04.2004
+01.02.2015
+01.02.2015
+01.02.2015
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 28, 67
+GS 2015/002
+GS 2015/002
+GS 2015/002
 
 5
