@@ -4,8 +4,8 @@ sr: "861.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/45"
 title: "Ordinanza del 9 dicembre 2002 sugli aiuti finanziari per la custodia di bambini complementare alla famiglia"
 lang: "it"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/45/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-45-20110201-it-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/45/20150201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-45-20150201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ complementare alla famiglia
 
 861.1
 
-del 9 dicembre 2002 (Stato 1° febbraio 2011)
+del 9 dicembre 2002 (Stato 1° febbraio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 9 della legge federale del 4 ottobre 20021, sugli aiuti finanziari per la
@@ -64,11 +64,16 @@ a.
 
 un aumento di un terzo del numero di posti, ma al minimo di 10 posti; o
 
+b.
+
+un’estensione di un terzo delle ore di apertura, ma al minimo di 375 ore
+all’anno.
+
 RU 2003 258
 1
 RS 861
 2
-Nuovo testo giusta il n. I dell'O del 10 dic. 2010, in vigore dal 1° feb. 2011
+Nuovo testo giusta il n. I dell’O del 10 dic. 2010, in vigore dal 1° feb. 2011
 (RU 2011 189).
 
 1
@@ -76,11 +81,6 @@ Nuovo testo giusta il n. I dell'O del 10 dic. 2010, in vigore dal 1° feb. 2011
 861.1
 
 Protezione della famiglia
-
-b.
-
-un’estensione di un terzo delle ore di apertura, ma al minimo di 375 ore
-all’anno.
 
 4 Una struttura di custodia collettiva diurna esistente che continua a essere gestita da
 
@@ -135,29 +135,27 @@ all’anno; e
 c.4 custodiscono i bambini durante blocchi orari di almeno 1 ora al mattino,
 almeno 2 ore o per tutta la pausa a mezzogiorno (pasto incluso) o almeno
 2 ore al pomeriggio.
+3 Per aumento significativo dell’offerta si intende:
+
+a.
 
 3
 4
 
 2
 
-Nuovo testo giusta il n. I dell'O del 10 dic. 2010, in vigore dal 1° feb. 2011
-(RU 2011 189).
-Nuovo testo giusta il n. I dell'O del 10 dic. 2010, in vigore dal 1° feb. 2011
-(RU 2011 189).
-
-Custodia di bambini complementare alla famiglia. Aiuti finanziari. O
-
-861.1
-
-3 Per aumento significativo dell’offerta si intende:
-
-a.
-
 un aumento di almeno un terzo del numero dei posti, ma al minimo di
 10 posti; o
+Nuovo testo giusta il n. I dell’O del 10 dic. 2010, in vigore dal 1° feb. 2011
+(RU 2011 189).
+Nuovo testo giusta il n. I dell’O del 10 dic. 2010, in vigore dal 1° feb. 2011
+(RU 2011 189).
+
+Aiuti finanziari per la custodia di bambini complementare alla famiglia O
 
 b.
+
+861.1
 
 un’estensione delle ore di apertura mediante l’aumento di un terzo del numero di blocchi orari, ma al minimo di 50 blocchi orari all’anno.
 
@@ -194,8 +192,8 @@ per i posti non occupati, il 50 per cento del contributo forfettario durante il
 primo anno.
 
 Sezione 4:
-Aiuti finanziari alle strutture che coordinano la custodia
-in famiglie diurne
+Aiuti finanziari alle strutture che coordinano la custodia in famiglie
+diurne
 Art. 8
 
 Strutture che coordinano la custodia in famiglie diurne
@@ -204,13 +202,19 @@ Strutture che coordinano la custodia in famiglie diurne
 
 lare le associazioni di genitori diurni, le associazioni professionali, le organizzazioni
 private specializzate di pubblica utilità e gli enti pubblici.6
+2 Le strutture che coordinano la custodia in famiglie diurne possono ricevere aiuti
+
+finanziari per i seguenti provvedimenti:
+a.
 
 5
 6
 
-Nuovo testo giusta il n. I dell'O del 10 dic. 2010, in vigore dal 1° feb. 2011
+la formazione e il perfezionamento dei genitori diurni da esse occupati e delle persone incaricate del coordinamento;
+
+Nuovo testo giusta il n. I dell’O del 10 dic. 2010, in vigore dal 1° feb. 2011
 (RU 2011 189).
-Nuovo testo giusta il n. I dell'O del 10 dic. 2010, in vigore dal 1° feb. 2011
+Nuovo testo giusta il n. I dell’O del 10 dic. 2010, in vigore dal 1° feb. 2011
 (RU 2011 189).
 
 3
@@ -218,13 +222,6 @@ Nuovo testo giusta il n. I dell'O del 10 dic. 2010, in vigore dal 1° feb. 2011
 861.1
 
 Protezione della famiglia
-
-2 Le strutture che coordinano la custodia in famiglie diurne possono ricevere aiuti
-
-finanziari per i seguenti provvedimenti:
-a.
-
-la formazione e il perfezionamento dei genitori diurni da esse occupati e delle persone incaricate del coordinamento;
 
 b.
 
@@ -275,24 +272,25 @@ programma annuale per la formazione e il perfezionamento, nonché il numero di f
 
 inoltrate all’Ufficio federale delle assicurazioni sociali (Ufficio) prima dell’apertura
 della struttura, dell’aumento dell’offerta o dell’esecuzione dei relativi provvedimenti, ma al più presto con quattro mesi di anticipo.8
+3 L’Ufficio emana una direttiva sulla presentazione delle domande e allestisce i
+
+corrispondenti moduli.
+
 7
 8
 
 4
 
-Nuovo testo giusta il n. I dell'O del 10 dic. 2010, in vigore dal 1° feb. 2011
+Nuovo testo giusta il n. I dell’O del 10 dic. 2010, in vigore dal 1° feb. 2011
 (RU 2011 189).
-Nuovo testo giusta il n. I dell'O del 10 dic. 2010, in vigore dal 1° feb. 2011
+Nuovo testo giusta il n. I dell’O del 10 dic. 2010, in vigore dal 1° feb. 2011
 (RU 2011 189).
 
-Custodia di bambini complementare alla famiglia. Aiuti finanziari. O
+Aiuti finanziari per la custodia di bambini complementare alla famiglia O
+
+Art. 11
 
 861.1
-
-3 L’Ufficio emana una direttiva sulla presentazione delle domande e allestisce i
-
-corrispondenti moduli.
-Art. 11
 
 Esame da parte del Cantone
 
@@ -356,7 +354,10 @@ prorogato, su domanda scritta, di un mese al massimo. Se il termine ordinario o
 prorogato non è rispettato senza un motivo plausibile, gli aiuti finanziari sono ridotti
 di un quinto in caso di ritardo di un mese e di un altro quinto per ogni ulteriore mese
 di ritardo.
+4 Su domanda scritta, l’Ufficio può accordare anticipi. Gli anticipi possono essere
 
+versati alle strutture di custodia collettiva diurna e alle strutture di custodia parascolastiche solo dopo che i richiedenti hanno presentato all’Ufficio una copia
+dell’autorizzazione eventualmente necessaria in virtù dell’ordinanza del 19 ottobre
 9
 
 RS 211.222.338
@@ -367,10 +368,6 @@ RS 211.222.338
 
 Protezione della famiglia
 
-4 Su domanda scritta, l’Ufficio può accordare anticipi. Gli anticipi possono essere
-
-versati alle strutture di custodia collettiva diurna e alle strutture di custodia parascolastiche solo dopo che i richiedenti hanno presentato all’Ufficio una copia
-dell’autorizzazione eventualmente necessaria in virtù dell’ordinanza del 19 ottobre
 197710 sull’accoglimento di minori a scopo di affiliazione e di adozione e hanno
 comunicato per scritto l’apertura della struttura o l’aumento dell’offerta.
 5I
@@ -422,27 +419,29 @@ Domanda di aiuti finanziari
 1 La domanda di aiuti finanziari per progetti a carattere innovativo deve essere
 
 corredata di:
-a.
 
 10
 11
 
 6
 
+a.
+
 una descrizione del progetto da sostenere, segnatamente le informazioni
 sullo scopo e l’utilità, il valore di modello e la sostenibilità del medesimo,
 nonché tutte le indicazioni necessarie sulle persone che vi partecipano;
-RS 211.222.338
-Introdotta dal n. I dell'O del 29 ago. 2007 (RU 2007 4383). Nuovo testo giusta il n. I
-dell'O del 10 dic. 2010, in vigore dal 1° feb. 2011 (RU 2011 189).
-
-Custodia di bambini complementare alla famiglia. Aiuti finanziari. O
 
 b.
 
-861.1
-
 un piano di finanziamento del progetto.
+
+RS 211.222.338
+Introdotta dal n. I dell’O del 29 ago. 2007 (RU 2007 4383). Nuovo testo giusta il n. I
+dell’O del 10 dic. 2010, in vigore dal 1° feb. 2011 (RU 2011 189).
+
+Aiuti finanziari per la custodia di bambini complementare alla famiglia O
+
+861.1
 
 2 Le domande di aiuti finanziari devono essere inoltrate all’Ufficio prima dell’elabo-
 
@@ -489,26 +488,34 @@ Art. 1512
 
 Disposizioni transitorie
 
-1 Le domande di aiuti finanziari per le strutture che aprono, aumentano l'offerta o
+1 Le domande di aiuti finanziari per le strutture che aprono, aumentano l’offerta o
 
-avviano l'esecuzione di un provvedimento tra il 1° luglio 2014 e il 31 gennaio 2015
-devono essere inoltrate all’Ufficio al più tardi il 1° luglio 2014.
-2 Le domande di aiuti finanziari per progetti a carattere innovativo che iniziano tra il
+avviano l’esecuzione di un provvedimento tra il 1° febbraio 2015 e il 28 febbraio
+2015, nonché per progetti a carattere innovativo che iniziano tra il 1° febbraio 2015
+e il 28 febbraio 2015 devono essere inoltrate all’Ufficio al più tardi il 28 febbraio
+2015.
+2 Le domande di aiuti finanziari per le strutture che aprono, aumentano l’offerta o
 
-1° luglio 2014 e il 31 gennaio 2015 devono essere inoltrate all’Ufficio al più tardi il
-1° luglio 2014.
+avviano l’esecuzione di un provvedimento tra il 1° luglio 2018 e il 31 gennaio 2019,
+nonché per progetti a carattere innovativo che iniziano tra il 1° luglio 2018 e il
+31 gennaio 2019 devono essere inoltrate all’Ufficio al più tardi il 30 giugno 2018.
+3 Le domande di aiuti finanziari presentate al più tardi il 1° luglio 2014 e inserite in
+
+una lista di attesa secondo l’ordine di priorità stabilito in virtù dell’articolo 4 capo-
 
 12
 
-Nuovo testo giusta il n. I dell'O del 10 dic. 2010, in vigore dal 1° feb. 2011
-(RU 2011 189).
+Nuovo testo giusta il n. I dell’O del 28 nov. 2014, in vigore dal 1° feb. 2015
+(RU 2015 25).
 
 7
 
 861.1
-Art. 16
 
 Protezione della famiglia
+
+verso 3 della legge del 4 ottobre 200213 sugli aiuti finanziari per la custodia di bambini complementare alla famiglia sono esaminate come nuove domande.
+Art. 16
 
 Entrata in vigore e durata di validità
 
@@ -517,17 +524,40 @@ Entrata in vigore e durata di validità
 naio 2011.
 2 La durata di validità della presente ordinanza è prorogata sino al 31 gennaio
 
-2015.13
+2015.14
+3 La
+
+durata di validità
+31 gennaio 2019.15
 
 13
+14
+15
 
 8
 
-Introdotto dal n. I dell'O del 10 dic. 2010, in vigore dal 1° feb. 2011 (RU 2011 189).
+della
 
-Custodia di bambini complementare alla famiglia. Aiuti finanziari. O
+presente
+
+ordinanza
+
+è
+
+prorogata
+
+sino
+
+RS 861
+Introdotto dal n. I dell’O del 10 dic. 2010, in vigore dal 1° feb. 2011 (RU 2011 189).
+Introdotto dal n. I dell’O del 28 nov. 2014, in vigore dal 1° feb. 2015 (RU 2015 25).
+
+al
 
 861.1
+
+Aiuti finanziari per la custodia di bambini complementare alla famiglia O
+
 Allegato 1
 
 1
@@ -556,11 +586,19 @@ Formula di calcolo
 Contributo forfettario per l’anno 1 = (a+b)/2  t  5000 franchi
 Contributo forfettario per l’anno 2 = b  t  5000 franchi
 Legenda:
-a = numero di posti creati
-b = media dei posti effettivamente occupati nel corso dell’anno in cui sono versati
-contributi = «numero di ore occupate» diviso per «numero di ore di esercizio
-per anno»  a
-t = fattore tempo = «numero di ore d’esercizio per anno» diviso per «2025 ore»
+a =
+
+numero di posti creati
+
+b =
+
+media dei posti effettivamente occupati nel corso dell’anno in cui sono
+versati contributi = «numero di ore occupate» diviso per «numero di ore di
+esercizio per anno»  a
+
+t =
+
+fattore tempo = «numero di ore d’esercizio per anno» diviso per «2025 ore»
 (offerta a tempo pieno)  1
 
 9
@@ -569,7 +607,8 @@ t = fattore tempo = «numero di ore d’esercizio per anno» diviso per «2025 o
 
 Protezione della famiglia
 
-Allegato 214
+Allegato 216
+
 1
 
 Calcolo dei contributi forfettari per le strutture di custodia
@@ -598,9 +637,7 @@ c. custodia al pomeriggio: almeno 2 ore dopo la fine della scuola o 4 ore
 nei giorni liberi.
 
 2
-
 Formula di calcolo
-
 Calcolo della quota dei posti creati
 Blocco orario
 
@@ -659,36 +696,56 @@ Contributo forfettario per l’anno 1 = (ap + aq + ar + bp + bq + br)/2  t �
 Contributo forfettario per l’anno 2 = (bp + bq + br)  t  3000 franchi
 Contributo forfettario per l’anno 3 = (bp + bq + br)/2  t  3000 franchi
 
-14
+16
 
 10
 
-Nuovo testo giusta il n. II dell'O del 10 dic. 2010, in vigore dal 1° feb. 2011
+Nuovo testo giusta il n. II dell’O del 10 dic. 2010, in vigore dal 1° feb. 2011
 (RU 2011 189).
 
-Custodia di bambini complementare alla famiglia. Aiuti finanziari. O
+Aiuti finanziari per la custodia di bambini complementare alla famiglia O
 
 861.1
 
 Legenda:
-a = numero medio di posti creati per giorno
-b = numero medio di posti effettivamente occupati per giorno
+a =
+
+numero medio di posti creati per giorno
+
+b =
+
+numero medio di posti effettivamente occupati per giorno
+
 p
 
-= mattino
+=
+
+mattino
 
 q
 
-= mezzogiorno
+=
+
+mezzogiorno
 
 r
 
-= pomeriggio
+=
 
-t = fattore tempo = «numero di giorni d’esercizio per anno» diviso per «225 giorni»
-(offerta a tempo pieno) ≤ 1
-u = numero di giorni d’esercizio per settimana ≥ 4
- = somma del numero di posti per blocco orario e per settimana
+pomeriggio
+
+t =
+
+fattore tempo = «numero di giorni d’esercizio per anno» diviso per «225
+giorni» (offerta a tempo pieno) ≤ 1
+
+u =
+
+numero di giorni d’esercizio per settimana ≥ 4
+
+ =
+
+somma del numero di posti per blocco orario e per settimana
 
 11
 
