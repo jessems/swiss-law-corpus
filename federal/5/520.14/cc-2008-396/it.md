@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/396"
 title: "Ordinanza del 6 giugno 2008 sugli interventi di pubblica utilità della protezione civile (OIPU)"
 short: "OIPU"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/396/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-396-20080701-it-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/396/20150201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-396-20150201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sugli interventi di pubblica utilità della protezione civile
 (OIPU)
-del 6 giugno 2008 (Stato 1° luglio 2008)
+del 6 giugno 2008 (Stato 1° febbraio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20021
@@ -22,18 +22,18 @@ sulla protezione della popolazione e sulla protezione civile (LPPC),
 ordina:
 
 Sezione 1: Principi
-Art. 1
+Art. 12
 
 Oggetto
 
 1 La presente ordinanza disciplina gli interventi di pubblica utilità della protezione
 
-civile a livello nazionale e le condizioni necessarie per l’autorizzazione di tali interventi a livello cantonale e comunale.
-2 Per interventi di pubblica utilità della protezione civile s’intendono interventi di
+civile (interventi di pubblica utilità) a livello nazionale e le condizioni necessarie per
+l’autorizzazione di tali interventi a livello cantonale, regionale e comunale.
+2 Per interventi di pubblica utilità s’intendono interventi di militi della protezione
+civile secondo l’articolo 27a LPPC nel corso dei quali sono fornite prestazioni a
+terzi, segnatamente autorità, organizzazioni, associazioni o espositori.
 
-militi della protezione civile secondo l’articolo 27 capoverso 1 lettera d e 2 lettera c
-LPPC nel corso dei quali sono fornite prestazioni a terzi, segnatamente autorità,
-amministrazioni, associazioni, organizzazioni o espositori.
 Art. 2
 
 Condizioni
@@ -51,7 +51,8 @@ nel corso della formazione;
 
 c.
 
-l’intervento di pubblica utilità non fa eccessiva concorrenza alle imprese private;
+l’intervento di pubblica utilità non fa eccessiva concorrenza alle imprese
+private;
 
 d.
 
@@ -61,6 +62,9 @@ profitti.
 RU 2008 2887
 1
 RS 520.1
+2
+Nuovo testo giusta il n. 2 dell’all. all’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
 
 1
 
@@ -75,9 +79,9 @@ Domanda
 
 1 Le domande per interventi di pubblica utilità a livello nazionale vanno presentate
 
-all’Ufficio federale della protezione della popolazione (UFPP) con due anni di
-anticipo. In casi eccezionali debitamente motivati sono prese in considerazione
-anche domande inoltrate più tardi.
+all’Ufficio federale della protezione della popolazione (UFPP) al più tardi un anno
+prima dell’inizio dell’intervento. In casi eccezionali debitamente motivati possono
+essere prese in considerazione anche domande inoltrate più tardi.3
 2 La domanda deve essere inoltrata tramite l’Ufficio cantonale responsabile della
 
 protezione civile del relativo Cantone. Questo correda la domanda di un parere in
@@ -118,9 +122,14 @@ svolgimento non sono divisi dal punto di vista dello spazio e dell’organizzazi
 d’intesa con i Cantoni e il richiedente, nella decisione viene fissato il Cantone
 responsabile per il coordinamento e la direzione dell’intervento.
 
+3
+
 2
 
-Interventi di pubblica utilità
+Nuovo testo giusta il n. 2 dell’all. all’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
+
+Interventi di pubblica utilità della protezione civile. O
 
 Art. 6
 
@@ -135,6 +144,33 @@ cito necessario per completare l’equipaggiamento di base della protezione civi
 
 Base logistica dell’esercito. La consegna di questo materiale supplementare come
 pure gli accordi relativi alle controprestazioni di diritto privato si basano sulle pertinenti istruzioni del DDPS.
+Art. 6a4
+
+Versamento di una parte dell’introito al fondo di compensazione
+dell’ordinamento delle indennità per perdita di guadagno
+
+1 Le domande possono essere autorizzate a condizione che, in caso di cospicuo
+
+introito, il richiedente si impegni contrattualmente:
+a.
+
+a versare una parte adeguata dell’eventuale introito al fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno; e
+
+b.
+
+a presentare all’UFPP, se richiesto, il conteggio finale dell’evento.
+
+2 L’importo
+
+da versare corrisponde al massimo alla somma delle indennità per
+perdita di guadagno versate ai militi di protezione civile impiegati conformemente
+all’ordinamento delle indennità per perdita di guadagno.
+Art. 6b5
+
+Responsabilità
+
+L’UFPP decide se il richiedente deve stipulare una copertura assicurativa speciale
+prima dell’autorizzazione dell’intervento di pubblica utilità.
 Art. 7
 
 Assunzione dei costi per soldo, chiamata in servizio, viaggio vitto e
@@ -146,18 +182,138 @@ viaggio, al vitto preparato dalla protezione civile e all’alloggio in dormitor
 può stabilire forfait per l’indennizzo di tali costi.
 2 I costi rimanenti sono a carico del richiedente.
 
-Sezione 3:
-Interventi di pubblica utilità a livello cantonale e comunale
+4
+5
+
+Introdotto dal n. 2 dell’all. all’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
+Introdotto dal n. 2 dell’all. all’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
+
+3
+
+520.14
+
+Protezione della popolazione e protezione civile
+
+Sezione 3:6
+Interventi di pubblica utilità a livello cantonale, regionale o comunale
 Art. 8
-1 I Cantoni disciplinano l’autorizzazione di interventi di pubblica utilità a livello
 
-cantonale e comunale e stabiliscono la ripartizione dei costi tra Cantone, Comuni e
-richiedente.
-2 I Cantoni e i Comuni comunicano all’UFPP, prima del loro inizio, tutti gli inter-
+Domanda
 
-venti di pubblica utilità autorizzati a livello cantonale e comunale.
+Gli organizzatori inoltrano le domande per interventi di pubblica utilità a livello
+cantonale, regionale o comunale all’ente responsabile della protezione civile del
+relativo Cantone al più tardi un anno prima dell’inizio dell’intervento. In casi eccezionali debitamente motivati possono essere prese in considerazione anche domande
+inoltrate più tardi.
+Art. 8a
+
+Notifica all’UFPP
+(art. 28 cpv. 7 LPPC)
+
+1 L’ente cantonale responsabile della protezione civile comunica all’UFPP, al più
+
+tardi tre mesi prima dell’inizio dell’intervento, i seguenti dati concernenti gli interventi di pubblica utilità previsti a livello cantonale, regionale o comunale:
+a.
+
+l’evento da sostenere;
+
+b.
+
+il richiedente;
+
+c.
+
+i luoghi e le date d’intervento previsti;
+
+d.
+
+i lavori previsti;
+
+e.
+
+i giorni di servizio complessivi da prestare.
+
+2 Se l’intervento di pubblica utilità non è compatibile con lo scopo e i compiti della
+
+protezione civile, al più tardi due settimane dopo l’arrivo della notifica l’UFPP
+ingiunge al relativo Cantone di non effettuare l’intervento o di apportare le necessarie modifiche. Se intende svolgere l’intervento di pubblica utilità apportando le
+necessarie modifiche, il Cantone deve inoltrare nuovamente i dati entro due settimane.
+Art. 8b
+
+Autorizzazione
+
+L’ente cantonale responsabile della protezione civile autorizza gli interventi di
+pubblica utilità a livello cantonale, regionale o comunale e stabilisce la ripartizione
+dei costi tra Cantone, Comuni e richiedenti.
+
+6
+
+4
+
+Nuovo testo giusta il n. 2 dell’all. all’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
+
+Interventi di pubblica utilità della protezione civile. O
+
+520.14
 
 Sezione 4: Disposizioni comuni
+Art. 8c7
+
+Contenuto dell’autorizzazione
+
+L’autorizzazione di un intervento di pubblica utilità deve contenere in particolare gli
+elementi seguenti:
+a.
+
+designazione di «autorizzazione»;
+
+b.
+
+autorità che rilascia l’autorizzazione;
+
+c.
+
+beneficiari dell’autorizzazione;
+
+d.
+
+motivazione;
+
+e.
+
+base legale;
+
+f.
+
+evento da sostenere;
+
+g.
+
+lavori autorizzati;
+
+h.
+
+luoghi e date relativi agli interventi;
+
+i.
+
+numero complessivo di giorni di servizio da prestare;
+
+j.
+
+ripartizione dei costi;
+
+k.
+
+indicazione dei rimedi giuridici;
+
+l.
+
+formula di notifica;
+
+m. firma dell’autorità che rilascia l’autorizzazione, con luogo e data.
 Art. 9
 
 Oggetto degli interventi
@@ -175,40 +331,49 @@ Prestazioni a favore del datore di lavoro
 
 Nell’ambito degli interventi di pubblica utilità i militi della protezione civile non
 possono essere impiegati a favore del loro datore di lavoro.
-
-3
-
-520.14
 Art. 12
-
-Protezione della popolazione e protezione civile
 
 Eventi particolari
 
 Se eventi particolari come catastrofi e altre situazioni d’emergenza richiedono
-l’intervento dei militi della protezione civile per proteggere e assistere la popolazione, i militi impiegati in interventi di pubblica utilità possono essere liberati dalla
+l’intervento dei militi della protezione civile per proteggere e assistere la popola-
+
+7
+
+Introdotto dal n. 2 dell’all. all’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
+
+5
+
+520.14
+
+Protezione della popolazione e protezione civile
+
+zione, i militi impiegati in interventi di pubblica utilità possono essere liberati dalla
 loro missione in qualsiasi momento e senza ripercussione sui costi.
 
 Sezione 5: Disposizioni finali
-Art. 13
+Art. 138
 
 Esecuzione
 
-Il DDPS, l’UFPP e i Cantoni applicano la presente ordinanza nell’ambito delle loro
-rispettive competenze.
+1 L’UFPP, d’intesa con l’Ufficio federale delle assicurazioni sociali, emana istru-
+
+zioni relative all’esecuzione dell’articolo 6a.
+2 Del rimanente, il DDPS, l’UFPP e i Cantoni eseguono la presente ordinanza nei
+
+limiti delle loro competenze.
 Art. 14
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 5 dicembre 20032 sugli interventi di pubblica utilità della protezione
+L’ordinanza del 5 dicembre 20039 sugli interventi di pubblica utilità della protezione
 civile è abrogata.
 Art. 15
 
 Diritto vigente: modifica
 
-L’ordinanza del 5 dicembre 20033 sulla protezione civile è modificata come segue:
-Art. 11
-…
+…10
 Art. 16
 
 Disposizioni transitorie
@@ -226,10 +391,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2008.
 
-2
-3
+8
+9
+10
 
-4
+6
 
+Nuovo testo giusta il n. 2 dell’all. all’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
 [RU 2003 5175]
-RS 520.11. La modifica qui appresso é inserita nell’O menzionata.
+La mod. può essere consultata alla RU 2008 2887.

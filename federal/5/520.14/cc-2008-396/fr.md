@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/396"
 title: "Ordonnance du 6 juin 2008 sur les interventions de la protection civile en faveur de la collectivité (OIPCC)"
 short: "OIPCC"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/396/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-396-20080701-fr-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/396/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-396-20150201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ en faveur1 de la collectivité
 520.14
 
 (OIPCC)
-du 6 juin 2008 (Etat le 20 juillet 2010)
+du 6 juin 2008 (Etat le 1er février 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection
@@ -28,19 +28,19 @@ Section 1
 
 Dispositions générales
 
-Art. 1
+Art. 13
 
 Objet
 
 1 La présente ordonnance règle les interventions de la protection civile en faveur de
 
-la collectivité sur le plan national et les conditions d’approbation de ce type d’intervention sur les plans cantonal et communal.
-2 Les interventions de la protection civile en faveur de la collectivité (interventions)
+la collectivité (interventions en faveur de la collectivité) sur le plan national et les
+conditions d’approbation de ce type d’intervention sur les plans cantonal, régional et
+communal.
+2 Les interventions en faveur de la collectivité recouvrent toutes les prestations
 
-recouvrent toutes les prestations de service qui sont fournies en faveur de tiers,
-notamment des autorités, des organisations, des associations ou des exposants, par
-des personnes astreintes à servir dans la protection civile selon l’art. 27, al. 1, let. d,
-et 2, let. c, LPPCi.
+fournies en faveur de tiers, notamment des autorités, des organisations, des associations ou des exposants, par des personnes astreintes à servir dans la protection civile
+selon l’art. 27a LPPCi.
 Art. 2
 
 Conditions
@@ -69,9 +69,12 @@ pour objectif premier la réalisation d’un profit.
 
 RO 2008 2887
 1
-RO 2010 3265. Il a été tenu compte de cet erratum dans tout le présent texte.
+RO 2010 3265. Il a été tenu compte de cet erratum dans tout le texte.
 2
 RS 520.1
+3
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+1er fév. 2015 (RO 2015 195).
 
 1
 
@@ -89,9 +92,9 @@ Demande
 
 1 Les demandes d’intervention sur le plan national doivent être déposées auprès de
 
-l’Office fédéral de la protection de la population (OFPP) deux ans avant le début de
-l’intervention. Dans des cas exceptionnels dûment motivés, des demandes déposées
-hors délai pourront être prises en considération.
+l’Office fédéral de la protection de la population (OFPP) par les organisateurs un an
+au plus tard avant le début de l’intervention. Exceptionnellement et si elles sont
+motivées, des demandes déposées hors délai pourront être prises en considération.4
 2 La demande est déposée auprès du service responsable de la protection civile du
 
 canton concerné. Celui-ci la complète par une prise de position concernant les possibilités d’intervention et la disponibilité des ressources en personnel et en matériel
@@ -112,11 +115,11 @@ Examen et décision
 
 sports (DDPS) prend une décision quant à l’approbation de l’intervention d’entente
 avec les cantons qui y participent.
-3 Les demandes peuvent être approuvées dans la mesure où les ressources nécessai-
+3 Les demandes peuvent être approuvées dans la mesure où les ressources néces-
 
-res en personnel sont fournies par le canton dans lequel l’intervention a lieu; si ces
-ressources ne suffisent pas, l’OFPP peut autoriser l’engagement de formations de
-protection civile d’autres cantons.
+saires en personnel sont fournies par le canton dans lequel l’intervention a lieu; si
+ces ressources ne suffisent pas, l’OFPP peut autoriser l’engagement de formations
+de protection civile d’autres cantons.
 4 Sont fixés dans la décision la durée de l’intervention, le nombre maximal de jours
 
 de service consacrés à l’événement et l’enveloppe financière.
@@ -135,9 +138,14 @@ suprarégional ne sont séparées ni quant au lieu ni quant à l’organisation,
 dans la décision, d’entente avec le demandeur et les cantons concernés, quel canton
 sera responsable de la coordination et de la conduite.
 
+4
+
 2
 
-Interventions en faveur de la collectivité
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+1er fév. 2015 (RO 2015 195).
+
+O sur les interventions de la protection civile en faveur de la collectivité.
 
 Art. 6
 
@@ -153,6 +161,31 @@ nécessaire pour compléter l’équipement de base de la protection civile.
 requête séparément auprès de la Base logistique de l’armée. La remise de ce matériel
 et l’accord sur la rémunération de droit privé sont régis par les instructions ad hoc du
 DDPS.
+Art. 6a5
+
+Versement d’une partie du bénéfice au Fonds de compensation
+des allocations pour perte de gain
+
+1 Une demande peut être approuvée si le demandeur s’engage par contrat, en cas de
+
+réalisation d’un bénéfice considérable,
+a.
+
+à en verser une partie appropriée au Fonds de compensation des allocations
+pour perte de gain; et
+
+b.
+
+à fournir à l’OFPP sur demande le décompte final du projet.
+
+2 Le montant à verser correspond au maximum à la somme versée aux personnes
+
+astreintes engagées au titre de l’allocation pour pertes de gain.
+Art. 6b6
+
+Responsabilité
+
+L’OFPP décide si le demandeur doit conclure une assurance spéciale avant l’approbation de l’intervention.
 Art. 7
 
 Prise en charge des frais de solde, de convocation, de déplacement,
@@ -163,23 +196,151 @@ de subsistance et d’hébergement
 ment, à la subsistance assurée par l’ordinaire de la protection civile et à l’hébergement collectif. L’OFPP peut fixer des forfaits pour l’indemnisation de ces frais.
 2 Les autres frais sont à la charge du demandeur.
 
+5
+6
+
+Introduit par le ch. 2 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+1er fév. 2015 (RO 2015 195).
+Introduit par le ch. 2 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+1er fév. 2015 (RO 2015 195).
+
+3
+
+520.14
+
+Protection de la population et protection civile
+
 Section 3
+Interventions en faveur de la collectivité sur les plans cantonal,
+régional ou communal7
+Art. 88
 
-Interventions sur les plans cantonal et communal
+Demande
 
-Art. 8
-1 Les cantons règlent l’octroi des autorisations pour les interventions sur les plans
+Les demandes d’intervention en faveur de la collectivité sur le plan cantonal, régional ou communal doivent être déposées par les organisateurs auprès de l’autorité
+responsable de la protection civile du canton concerné un an au plus tard avant le
+début de l’intervention. Exceptionnellement et si elles sont motivées, des demandes
+déposées hors délai pourront être prises en considération.
+Art. 8a9
 
-cantonal et communal et fixent la répartition des frais entre canton, commune et
-demandeur concernés.
-2 Ils annoncent à l’OFPP toutes les interventions approuvées sur les plans cantonal et
+Communication à l’OFPP
+(art. 28, al. 7, LPPCi)
 
-communal, avant qu’elles ne débutent.
+1 L’autorité cantonale responsable de la protection civile communique à l’OFPP, au
+
+plus tard trois mois avant le début de l’intervention, les informations suivantes
+concernant les interventions en faveur de la collectivité prévues sur les plans cantonal, régional ou communal:
+a.
+
+le projet devant faire l’objet d’un soutien;
+
+b.
+
+le demandeur;
+
+c.
+
+les lieux et dates de l’intervention prévue;
+
+d.
+
+les travaux prévus;
+
+e.
+
+le total des jours de service à accomplir.
+
+2 Si l’intervention ne correspond pas au but et aux tâches de la protection civile,
+
+l’OFPP enjoint au canton concerné, au plus tard deux semaines après réception de la
+communication, de ne pas effectuer ladite intervention ou de procéder aux ajustements nécessaires. Si le canton veut effectuer l’intervention après avoir procédé aux
+ajustements nécessaires, il renverra à nouveau les informations dans un délai de
+deux semaines.
+Art. 8b10
+
+Approbation
+
+L’autorité responsable de la protection civile du canton concerné approuve les
+interventions en faveur de la collectivité sur les plans cantonal, régional ou communal et fixe la répartition des frais entre canton, commune et demandeur.
+
+7
+8
+9
+10
+
+4
+
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+1er fév. 2015 (RO 2015 195).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+1er fév. 2015 (RO 2015 195).
+Introduit par le ch. 2 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+Introduit par le ch. 2 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+
+O sur les interventions de la protection civile en faveur de la collectivité.
 
 Section 4
 
 Dispositions communes
 
+Art. 8c11
+
+Contenu de l’approbation
+
+520.14
+
+L’approbation d’une intervention en faveur de la collectivité doit contenir en particulier les éléments suivants:
+a.
+
+désignation expresse en tant qu’approbation;
+
+b.
+
+désignation de l’autorité qui a donné l’approbation;
+
+c.
+
+désignation des destinataires de l’approbation;
+
+d.
+
+motifs;
+
+e.
+
+base légale;
+
+f.
+
+projet devant faire l’objet d’un soutien;
+
+g.
+
+travaux autorisés;
+
+h.
+
+lieux et dates de l’intervention;
+
+i.
+
+total des jours de service à accomplir;
+
+j.
+
+prise en charge des frais;
+
+k.
+
+moyens de droit;
+
+l.
+
+formule de notification;
+
+m. signature de l’autorité qui a donné l’approbation, lieu et date de l’approbation.
 Art. 9
 
 Objet des interventions
@@ -198,18 +359,23 @@ Prestations de service en faveur de l’employeur
 
 Les personnes astreintes ne peuvent pas être engagées en faveur de leur employeur
 dans le cadre d’interventions en faveur de la collectivité.
-
-3
-
-520.14
 Art. 12
-
-Protection de la population et protection civile
 
 Evénements particuliers
 
 Au cas où un événement particulier, tel que catastrophe ou situation d’urgence,
 nécessite l’intervention de personnes astreintes à servir dans la protection civile en
+11
+
+Introduit par le ch. 2 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+1er fév. 2015 (RO 2015 195).
+
+5
+
+520.14
+
+Protection de la population et protection civile
+
 vue de protéger la population et de lui prêter assistance, les personnes astreintes
 engagées dans une intervention en faveur de la collectivité peuvent être libérées à
 tout moment et sans frais du mandat en question.
@@ -218,23 +384,27 @@ Section 5
 
 Dispositions finales
 
-Art. 13
+Art. 1312
 
-Exécution
+Application
 
-Le DDPS, l’OFPP et les cantons exécutent la présente ordonnance dans le cadre de
-leurs compétences respectives.
+1 En accord avec l’Office fédéral des assurances sociales, l’OFPP édicte des direc-
+
+tives sur l’application de l’art. 6a.
+2 En outre, le DDPS, l’OFPP et les cantons exécutent la présente ordonnance dans
+
+les limites de leurs compétences respectives.
 Art. 14
 
 Abrogation du droit actuel
 
 L’ordonnance du 5 décembre 2003 sur les interventions de la protection civile en
-faveur de la collectivité3 est abrogée.
+faveur de la collectivité13 est abrogée.
 Art. 15
 
 Modification du droit actuel
 
-…4
+…14
 Art. 16
 
 Disposition transitoire
@@ -252,10 +422,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2008.
 
-3
-4
+12
+13
+14
 
-4
+6
 
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+1er fév. 2015 (RO 2015 195).
 [RO 2003 5175]
-La modification peut être consultée au RO 2008 2887.
+La mod. peut être consultée au RO 2008 2887.
