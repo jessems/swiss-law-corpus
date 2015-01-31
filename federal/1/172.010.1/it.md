@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20150101-it-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20150201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20150201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 1° gennaio 2015)
+del 25 novembre 1998 (Stato 1° febbraio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43, 47 e 57g capoverso 1 della legge del 21 marzo 19971
@@ -2747,8 +2747,10 @@ n. 1 dell’O del 26 giu. 2013 sulla commissione peritale federale incaricata di
 l’idoneità alla terapia dei criminali internati a vita (RU 2013 2109), dal n. I dell’O del
 23 ott. 2013 (RU 2013 3697), dell’art. 62 cpv. 2 n. 1 dell’O del 29 nov. 2013 sulla promozione della ricerca e dell’innovazione (RU 2013 4593), dal n. 1 dell’all. all’O del 12 nov.
 2014 (promozione e coordinamento del settore universitario svizzero) (RU 2014 4137),
-dal n. II dell’O del 5 dic. 2014 (RU 2014 4445) e dall’art. 24 cpv. 2 dell’O del 28 nov.
-2014 sulle scuole svizzere all’estero, in vigore dal 1° gen. 2015 (RU 2014 4605).
+dal n. II dell’O del 5 dic. 2014 (RU 2014 4445), dall’art. 24 cpv. 2 dell’O del 28 nov.
+2014 sulle scuole svizzere all’estero (RU 2014 4605) e dal n. 2 dell’all. all’O del
+17 dic. 2014 concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei
+trasporti, in vigore dal 1° feb. 2015 (RU 2015 215).
 
 Organizzazione del Governo e dell’Amministrazione. O
 
@@ -3023,8 +3025,8 @@ M2/B
 
 DATEC
 
-Servizio d’inchiesta svizzero sugli
-infortuni
+Servizio d’inchiesta svizzero sulla
+sicurezza (SISI)
 
 DFGP
 

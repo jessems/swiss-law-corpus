@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20150101-fr-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20150201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 1er janvier 2015)
+du 25 novembre 1998 (Etat le 1er février 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 43, 47 et 57g, al. 1, de la loi du 21 mars 1997 sur l’organisation
@@ -2840,9 +2840,10 @@ chargée de juger les possibilités de traiter les personnes internées à vie (
 le ch. I de l’O du 23 oct. 2013 (RO 2013 3697), l’art. 62 al. 2 ch. 1 de l’O du 29 nov. 2013
 sur l’encouragement de la recherche et de l’innovation (RO 2013 4593), le ch. 1 de
 l’annexe à l’O du 12 nov. 2014 (Encouragement et coordination des hautes écoles;
-RO 2014 4137), le ch. II de l’O du 5 déc. 2014 (RO 2014 4445) et l’art. 24 al. 2 de l’O du
-28 nov. 2014 sur les écoles suisses à l’étranger, en vigueur depuis le 1er janv. 2015
-(RO 2014 4605).
+RO 2014 4137), le ch. II de l’O du 5 déc. 2014 (RO 2014 4445), l’art. 24 al. 2 de l’O du
+28 nov. 2014 sur les écoles suisses à l’étranger (RO 2014 4605) et le ch. 2 de l’annexe à
+l’O du 17 déc. 2014 sur les enquêtes de sécurité en cas d’incident dans le domaine des
+transports, en vigueur depuis le 1er fév. 2015 (RO 2015 215).
 
 45
 
@@ -3126,8 +3127,8 @@ M2/B
 
 DETEC
 
-Service d’enquête suisse sur les
-accidents
+Service suisse d’enquête de sécurité
+(SESE)
 
 DETEC
 
