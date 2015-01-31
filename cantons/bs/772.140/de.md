@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.140"
 title: "Verordnung zur Lenkungsabgabe und zum Strompreis-Bonus"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/14281/de"
+version: "2015-02-01"
+source: "https://www.lexfind.ch/tolv/14282/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3432"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Lenkungsabgabe und Strompreis-Bonus: Verordnung
 772.140
 
 Verordnung zur Lenkungsabgabe und zum Strompreis-Bonus
-Vom 11. Mai 1999 (Stand 1. Januar 2013)
+Vom 11. Mai 1999 (Stand 1. Februar 2015)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Energiegesetz (EnG) vom 9. September 1998 1),
 beschliesst:
@@ -24,7 +24,7 @@ beschliesst:
 Organisation
 
 Die Gesamtverantwortung für die Erhebung der Lenkungsabgaben
-und die Auszahlung des Strompreis-Bonus liegt beim StromsparFonds Basel (SFB). Der SFB ist dem Departement für Wirtschaft, Soziales und Umwelt unterstellt. 2)
+und die Auszahlung des Strompreis-Bonus liegt beim Stromspar-Fonds Basel (SFB). Der SFB ist dem Departement für Wirtschaft, Soziales und Umwelt unterstellt. 2)
 2
 Zu den Aufgaben des SFB gehört die angemessene Information der
 Bevölkerung und der Wirtschaft über die Funktionsweise der Lenkungsabgaben und des Strompreis-Bonus.
@@ -39,97 +39,102 @@ Abgabenhöhe
 
 Die Höhe der kantonalen Lenkungsabgabe ist im Anhang 1 festgelegt.
 2
-Die Bezeichnung Gewerbetarife umfasst alle Tarifkategorien ausser
-den Haushalttarifen gemäss Verordnung betreffend Elektrizitätstarife 3) (E-4.99).
+Die Unterscheidung der Bezugskategorien «Haushalte» und «Betriebe» wird durch die IWB bei der Erfassung der Stammdaten eines Bezugspunktes vorgenommen. 3)
 3
-Für Bezüge mit Einfachtarif ergibt sich die Lenkungsabgabe aus
-dem gewichteten Mittel aus Hochtarif- und Niedertarifbezügen der
-jeweiligen Tarifgruppe.
+Für Bezüge mit Einfachtarif ergibt sich die Lenkungsabgabe aus dem
+gewichteten Mittel aus Normal- und Spartarifbezügen der jeweiligen
+Tarifgruppe. 4)
 4
-Für die Erhebung der Lenkungsabgaben sind die Hoch- und Niedertarifzeiten gemäss Verordnung betreffend Elektrizitätstarife (E-4.99)
-für alle Anbieter massgebend. 4)
+Für die Erhebung der Lenkungsabgaben sind die Zeiten massgebend, die gemäss Gebührentarif der IWB Industrielle Werke Basel für
+die elektrische Energie für den Normal- und den Spartarif gelten. 5)
 1
 
-SG 772.100.
-§ 1 Abs. 1 geändert durch § 3 Ziff. 84 der ZuständigkeitsV vom 9. 12. 2008
-(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-3)
-§ 2 Abs. 2: Diese V ist aufgehoben. Massgebend ist jetzt der Gebührentarif
-der Industriellen Werke Basel für die elektrische Energie vom 28. 6. 2010
-(SG 772.430).
-4)
-§ 2 Abs. 4: Diese V ist aufgehoben. Massgebend ist jetzt der Gebührentarif
-der Industriellen Werke Basel für die elektrische Energie vom 28. 6. 2010
-(SG 772.430).
-1)
-2)
-
-1
-
-772.140
 § 3.
-
-Energie- und Wasserversorgung
 
 Fonds für den Strompreis-Bonus
 
 Die Erträge aus Lenkungsabgaben werden einem in die Bereiche
 Haushalt und Betriebe unterteilten, zweckgebundenen Fonds zugewiesen. Die Fondsgelder werden von der Finanzverwaltung des
 Kantons Basel-Stadt verwaltet und verzinst.
-2
+1
+
+SG 772.100.
+§ 1 Abs. 1 geändert durch § 3 Ziff. 84 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+3)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+4)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+5)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+1)
+2)
+
+1
+
+772.140
+
+Energie- und Wasserversorgung
+
 Der Zinssatz wird von der Finanzverwaltung festgelegt. Der Aufwand für die Fondsverwaltung ist zu Lasten der Zinserträge kostengerecht zu entschädigen.
 3
 Aus den Zinserträgen werden die mit der Erhebung der Lenkungsabgabe und der Ausschüttung des Strompreis-Bonus verbundenen
-Kosten, gleichfalls getrennt nach den Bereichen Haushalt und Betriebe, gedeckt. Die darüber hinausgehenden Zinserträge (Nettozinserträge) werden dem Fonds zugewiesen. Reichen die Zinserträge zur
-Deckung der Vollzugskosten nicht aus, wird die Differenz dem Fonds
-belastet.
+Kosten, gleichfalls getrennt nach den Bereichen Haushalt und Betriebe, gedeckt. Die darüber hinausgehenden Zinserträge (Nettozinserträge) werden dem Fonds zugewiesen. Reichen die Zinserträge zur Deckung der Vollzugskosten nicht aus, wird die Differenz dem Fonds belastet.
 4
 Die Jahresrechnung des Fonds und die Vollzugskosten sind in der
 Staatsrechnung auszuweisen.
-1
+2
 
 § 4.
 
 Erhebung der Lenkungsabgabe, Rechnungsstellung und
 Inkasso
 
-Die Lenkungsabgabe auf dem Stromverbrauch im Kanton BaselStadt wird von den Stromverbraucherinnen und -verbrauchern geschuldet. Die Forderung des Kantons gegen die Stromverbraucherinnen und -verbraucher entsteht im Zeitpunkt des Stromverbrauchs.
+Die Lenkungsabgabe auf dem Stromverbrauch im Kanton Basel-Stadt wird von den Stromverbraucherinnen und -verbrauchern geschuldet. Die Forderung des Kantons gegen die Stromverbraucherinnen und -verbraucher entsteht im Zeitpunkt des Stromverbrauchs.
 Die Stromlieferanten sind verpflichtet, die Lenkungsabgaben bei den
 Stromverbraucherinnen und -verbrauchern auf der Stromrechnung
 gesondert in Rechnung zu stellen.
 2
 Bei den Stromverbraucherinnen und -verbrauchern wird zwischen
-Haushalten und Betrieben unterschieden. Hinsichtlich der Erhebung
-der Lenkungsabgabe gelten alle Stromverbraucherinnen und Stromverbraucher als Haushalte, deren Strombezug vom Energieversorger
-zum Haushalttarif verrechnet wird. Als Betriebe gelten alle Stromverbraucherinnen und Stromverbraucher, deren Strombezug vom Energieversorger nicht zum Haushalttarif verrechnet wird und die eine
-örtliche, technische und organisatorische Einheit zum Zwecke der Erstellung von Gütern und Dienstleistungen bilden (Betriebsstätte,
-Standort).
+den Bezugskategorien «Haushalte» und «Betriebe» unterschieden.
+Als Haushalte gelten hinsichtlich der Erhebung der Lenkungsabgabe
+alle Stromverbraucherinnen und -verbraucher, die bei der Erfassung
+durch den Energieversorger der Kategorie «Haushalte» zugeordnet
+wurden. Als «Betriebe» gelten alle Stromverbraucherinnen und -verbraucher, die der Kategorie «Betriebe» zugeordnet wurden und die
+eine örtliche, technische und organisatorische Einheit zum Zwecke
+der Erstellung von Gütern und Dienstleistungen bilden
+(Betriebsstätte, Standort). 6)
 3
 Die von den Stromlieferanten in Rechnung gestellten Lenkungsabgaben sind nach 60 Tagen, jeweils auf Monatsende an den Fonds für
 den Strompreisbonus zu überweisen. Die Stromlieferanten übernehmen das Inkasso zu diesen Bedingungen ohne Kostenverrechnung.
 4
 Wird die Lenkungsabgabe von den Stromlieferanten nicht monatlich
-in Rechnung gestellt, muss vierteljährlich eine Akontozahlung, die
-der voraussichtlichen Höhe der geschuldeten Lenkungsabgabe entspricht, an den Fonds geleistet werden. Die Zahlungsmodalitäten vereinbart der SFB mit den Stromlieferanten.
+in Rechnung gestellt, muss vierteljährlich eine Akontozahlung, die der
+voraussichtlichen Höhe der geschuldeten Lenkungsabgabe entspricht,
+an den Fonds geleistet werden. Die Zahlungsmodalitäten vereinbart
+der SFB mit den Stromlieferanten.
 5
 Nicht einbringbare Lenkungsabgaben werden den Stromlieferanten
 zurückerstattet. Als nicht einbringbar gilt eine Forderung dann, wenn
 auch die Stromlieferanten ihre Forderungen für den Stromverkauf
 abschreiben.
+6
+Dem SFB sind die für die Kontrolle des ordnungsgemässen Inkassos
+erforderlichen Angaben zur Verfügung zu stellen.
 1
+
+6)
 
 2
 
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+
 Lenkungsabgabe und Strompreis-Bonus: Verordnung
-
-772.140
-
-Dem SFB sind die für die Kontrolle des ordnungsgemässen Inkassos
-erforderlichen Angaben zur Verfügung zu stellen.
-6
 
 § 5.
 1
+
+772.140
 
 Befreiung von der Lenkungsabgabe
 
@@ -140,7 +145,8 @@ mit temporärer Produktion für Baustellen, Festwirtschaften
 und ähnliche Einrichtungen;
 b)
 der Eigenverbrauch aus der Stromproduktion aus ortsfesten
-Stromgeneratoren (z.B. Blockheizkraftwerke), welche gemäss § 5 EnG wärmegeführt betrieben werden;
+Stromgeneratoren (z.B. Blockheizkraftwerke), welche gemäss
+§ 5 EnG wärmegeführt betrieben werden;
 c)
 der Eigenverbrauch aus der Stromproduktion aus Erzeugungsanlagen zur Nutzung erneuerbarer Energien auf
 Kantonsgebiet, die gemäss § 10 des Energiegesetzes förderungswürdig sind.
@@ -148,14 +154,11 @@ Kantonsgebiet, die gemäss § 10 des Energiegesetzes förderungswürdig sind.
 § 6.
 Als Grossbezüger von der Lenkungsabgabe befreit sind Betriebe im
 Sinne von § 4 Abs. 2, deren Stromkonsum im Kanton Basel-Stadt 40
-GWh pro Jahr übersteigt. Für die Bestimmung der Grossbezüger
-können mehrere örtlich oder organisatorisch getrennte Betriebe zu
-einer grösseren Einheit zusammengefasst werden, sofern zwischen
-der Leistungserstellung der einzelnen Betriebe ein direkter produktionstechnischer Zusammenhang besteht. Dem Gesuchsteller obliegt
-die Begründung.
+GWh pro Jahr übersteigt. Für die Bestimmung der Grossbezüger können mehrere örtlich oder organisatorisch getrennte Betriebe zu einer
+grösseren Einheit zusammengefasst werden, sofern zwischen der Leistungserstellung der einzelnen Betriebe ein direkter produktionstechnischer Zusammenhang besteht. Dem Gesuchsteller obliegt die Begründung.
 2
-Die Erhebung der Betriebe, die der Kategorie Grossbezüger angehören, wird alle fünf Jahre vom SFB neu durchgeführt. Massgebend
-ist jeweils der Stromkonsum des Jahres vor der neuen Erhebung. Bei
+Die Erhebung der Betriebe, die der Kategorie Grossbezüger angehören, wird alle fünf Jahre vom SFB neu durchgeführt. Massgebend ist
+jeweils der Stromkonsum des Jahres vor der neuen Erhebung. Bei
 Vorliegen spezieller Umstände kann ein Betrieb eine Neuerhebung
 seines Stromkonsums beantragen.
 3
@@ -178,6 +181,10 @@ Antrag auf Rückerstattung stellen, sofern
 2
 Voraussetzung für eine Rückerstattung an energieintensive Betriebe
 ist der Nachweis, dass:
+– der Betrieb erkennbar dem Wettbewerb ausgesetzt ist,
+– ein offensichtlicher Standortnachteil gegeben ist, und
+– der Einsatz energetisch effizienter Produktionsmethoden gegeben
+ist, der mindestens dem Branchendurchschnitt entspricht.
 1
 
 3
@@ -186,11 +193,6 @@ ist der Nachweis, dass:
 
 Energie- und Wasserversorgung
 
-– der Betrieb erkennbar dem Wettbewerb ausgesetzt ist,
-– ein offensichtlicher Standortnachteil gegeben ist, und
-– der Einsatz energetisch effizienter Produktionsmethoden gegeben
-ist, der mindestens dem Branchendurchschnitt entspricht.
-3
 Die Definition der Begriffe und die Erläuterung der Berechnungsgänge werden im Anhang 2 dargestellt.
 4
 Die Höhe der Rückerstattung wird aufgrund des Berechnungsganges
@@ -205,9 +207,12 @@ Abgabepflicht folgenden Jahres beim SFB einzureichen.
 Bei dem Entscheid, ob ein Betrieb eine Rückerstattung erhält, wird
 der SFB von der Fachkommission gemäss § 30 EnG beratend unterstützt.
 8
-Der Entscheid erfolgt in Form einer rekursfähigen Verfügung. Gegen diese kann beim Departement für Wirtschaft, Soziales und Umwelt rekurriert werden. Es gelten die Bestimmungen des Gesetzes
-betreffend die Organisation des Regierungsrates und der Verwaltung
-des Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976. 5)
+Der Entscheid erfolgt in Form einer rekursfähigen Verfügung. Gegen
+diese kann beim Departement für Wirtschaft, Soziales und Umwelt
+rekurriert werden. Es gelten die Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des
+Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976. 7)
+3
+
 § 9.
 
 Rückerstattung der Lenkungsabgabe an Haushalte bei
@@ -219,9 +224,10 @@ bei Vorliegen spezieller Umstände (z. B. gesundheitlicher Art) rückerstattet w
 Gesuche um Rückerstattung sind bis spätestens Ende April des der
 Abgabepflicht folgenden Jahres beim SFB einzureichen.
 3
-Der Entscheid erfolgt in Form einer rekursfähigen Verfügung. Gegen diese kann beim Departement für Wirtschaft, Soziales und Umwelt rekurriert werden. Es gelten die Bestimmungen des Gesetzes
-betreffend die Organisation des Regierungsrates und der Verwaltung
-des Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976. 6)
+Der Entscheid erfolgt in Form einer rekursfähigen Verfügung. Gegen
+diese kann beim Departement für Wirtschaft, Soziales und Umwelt
+rekurriert werden. Es gelten die Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des
+Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976. 8)
 1
 
 § 10.
@@ -234,9 +240,9 @@ Lenkungsabgaben, dem entsprechenden Nettozinsertrag und dem
 Vorjahres-Saldo, dividiert durch die Anzahl auszubezahlender Bonuseinheiten. Es wird ein gerundeter Betrag festgesetzt.
 1
 
-5)
+7)
 
-6)
+8)
 
 4
 
@@ -250,18 +256,16 @@ Lenkungsabgabe und Strompreis-Bonus: Verordnung
 772.140
 
 Voraussetzung für den Anspruch auf einen Strompreis-Bonus ist der
-Wohnsitz im Kanton Basel-Stadt, jeweils an einem Stichtag in der
-Mitte des Monats Dezember. Massgebend ist die ordentliche Registrierung bei den Einwohnerdiensten des Kantons Basel-Stadt. Jede
-am Stichtag im Kanton Basel-Stadt angemeldete Person erhält eine
-Bonus-Einheit. 7)
+Wohnsitz im Kanton Basel-Stadt, jeweils an einem Stichtag in der Mitte des Monats Dezember. Massgebend ist die ordentliche Registrierung beim Einwohneramt des Kantons Basel-Stadt. Jede am Stichtag
+im Kanton Basel-Stadt angemeldete Person erhält eine Bonus-Einheit. Ausgenommen sind Personen mit einer Kurzaufenthaltsbewilligung «L». 9)
 3
 Die Auszahlung des Strompreis-Bonus erfolgt im Laufe des 2. Quartals des Folgejahres auf das von den Bonus-Berechtigten bezeichnete
-Post- oder Bankkonto. Die Auszahlungen zugunsten von Familienmitgliedern an derselben Meldeadresse werden zu einer Zahlung
-zusammengefasst. Auf besonderen Wunsch kann der Strompreis-Bonus auch per Zahlungsanweisung ausbezahlt werden. Die Spesen für
-die Zahlungsanweisung werden den Empfängerinnen und Empfängern belastet.
+Post- oder Bankkonto. Die Auszahlungen zugunsten von Familienmitgliedern an derselben Meldeadresse werden zu einer Zahlung zusammengefasst. Auf besonderen Wunsch kann der Strompreis-Bonus auch
+per Zahlungsanweisung ausbezahlt werden. Die Spesen für die Zahlungsanweisung werden den Empfängerinnen und Empfängern belastet.
 4
-Werden die notwendigen Angaben für die Ausschüttung eines Bonus vom Bonusberechtigten nicht beigebracht, verwirkt der Anspruch
-auf eine Bonusleistung per Ende des Auszahlungsjahres.
+Werden die notwendigen Angaben für die Ausschüttung eines Bonus
+vom Bonusberechtigten nicht beigebracht, verwirkt der Anspruch auf
+eine Bonusleistung per Ende des Auszahlungsjahres.
 2
 
 § 11.
@@ -279,26 +283,20 @@ Weiter gelten als betriebliche Einheit Personengesellschaften mit einer ALV-pfli
 Zudem gelten als betriebliche Einheit natürliche Personen mit einem
 von der Steuerverwaltung gemäss Art. 9 Abs. 3 des Bundesgesetzes
 über die Alters- und Hinterlassenenversicherung ermittelten Einkommen aus selbständiger Erwerbstätigkeit von CHF 10'000 oder mehr
-pro Jahr (inkl. Einkommen aus selbständigem Nebenerwerb). 8)
+pro Jahr (inkl. Einkommen aus selbständigem Nebenerwerb).
 5
 Die für die jährliche Auszahlung des Strompreis-Bonus an Betriebe
-massgebliche Gesamtsumme ergibt sich aus den auf Gewerbetarifen
-im Vorjahr verrechneten Lenkungsabgaben, zuzüglich dem entsprechenden Nettozinsertrag und dem Vorjahres-Saldo. Diese Gesamtsumme wird nach Massgabe der anrechenbaren Lohnsummen auf die
-bonusberechtigten Betriebe verteilt.
+massgebliche Gesamtsumme ergibt sich aus den, in der Bezugskategorie Betriebe im Vorjahr verrechneten Lenkungsabgaben, zuzüglich
+dem entsprechenden Nettozinsertrag und dem Vorjahres-Saldo. Diese
+Gesamtsumme wird nach Massgabe der anrechenbaren Lohnsumme
+auf die bonusberechtigten Betriebe verteilt. 10)
 1
 
-§ 12.
-Die anrechenbare Lohnsumme entspricht bei Betrieben, die keine
-ausserkantonalen Betriebsstätten führen, der für das Vorjahr deklarierten, zum vollen Satz beitragspflichtigen ALV-Lohnsumme. Bei
-Selbständigerwerbenden ist bis zur entsprechenden Beitragsgrenze
-gemäss dem Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung auf die Beitragspflicht gemäss der AHV-Gesetzgebung abzustellen.
-1
+9)
+10)
 
-7)
-8)
-
-§ 10 Abs. 2 in der Fassung des RRB vom 28. 8. 2001 (wirksam seit 6. 9. 2001).
-§ 11 Abs. 4 in der Fassung des RRB vom 28. 8. 2001 (wirksam seit 6. 9. 2001).
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
+Fassung vom 27. Januar 2015, wirksam seit 1. Februar 2015 (KB 31.01.2015)
 
 5
 
@@ -306,15 +304,22 @@ gemäss dem Bundesgesetz über die obligatorische Arbeitslosenversicherung und d
 
 Energie- und Wasserversorgung
 
+§ 12.
+Die anrechenbare Lohnsumme entspricht bei Betrieben, die keine
+ausserkantonalen Betriebsstätten führen, der für das Vorjahr deklarierten, zum vollen Satz beitragspflichtigen ALV-Lohnsumme. Bei
+Selbständigerwerbenden ist bis zur entsprechenden Beitragsgrenze
+gemäss dem Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung auf die Beitragspflicht gemäss der AHV-Gesetzgebung abzustellen.
+2
 Bei Betrieben mit ausserkantonalen Betriebsstätten ist die deklarierte ALV-Lohnsumme nach Massgabe der Steuerquote anrechenbar.
 Als Steuerquote wird der Prozentsatz des im Kanton steuerpflichtigen
 Ertrages, gemäss Gesetz über die direkten Steuern vom 22. Dezember
-1949, bezeichnet. Die Anrechnung der massgebenden ALV-Lohnsumme erfolgt aufgrund der Steuerquote des Jahres vor demjenigen,
-in dem die massgebenden Löhne ausbezahlt wurden.
+1949, bezeichnet. Die Anrechnung der massgebenden ALV-Lohnsumme erfolgt aufgrund der Steuerquote des Jahres vor demjenigen, in
+dem die massgebenden Löhne ausbezahlt wurden.
 3
-Bei Betrieben, für die seitens der Steuerverwaltung keine Steuerquote festgesetzt wird oder die nicht steuerpflichtig sind, bestimmt
-der SFB die anrechenbare Lohnsumme aufgrund einer Eigendeklaration der relevanten Lohndaten durch die Betriebe. Ein analoges Verfahren gilt auch für Betriebe, die ihre Geschäftstätigkeit im Kanton
-Basel-Stadt neu aufgenommen haben.
+Bei Betrieben, für die seitens der Steuerverwaltung keine Steuerquote festgesetzt wird oder die nicht steuerpflichtig sind, bestimmt der
+SFB die anrechenbare Lohnsumme aufgrund einer Eigendeklaration
+der relevanten Lohndaten durch die Betriebe. Ein analoges Verfahren
+gilt auch für Betriebe, die ihre Geschäftstätigkeit im Kanton Basel-Stadt neu aufgenommen haben.
 4
 Die Eigendeklaration der Lohndaten kann durch den SFB geprüft
 werden. Falsche Angaben sind gemäss Art. 146 StGB strafbar.
@@ -325,7 +330,7 @@ Entschädigung überprüfen lassen.
 6
 Die Auszahlung des Strompreis-Bonus an Betriebe erfolgt auf Antrag an den SFB. Dem Antragsteller obliegt die Deklaration der zur
 Auszahlung des Strompreis-Bonus notwendigen Angaben. Die deklarierten Angaben sind zu belegen.
-2
+1
 
 § 13.
 Die Auszahlung des Strompreis-Bonus an Betriebe erfolgt jeweils
@@ -336,28 +341,29 @@ werden ab dem 1. Juli des Auszahlungsjahres verzinst. Für die Verzinsung ist de
 gewährt wird, massgebend.
 3
 Ist die massgebende Steuerquote oder die massgebende Lohnsumme
-per 30. Juni des Auszahlungsjahres noch nicht verfügbar, kann ein
-provisorischer Antrag zur Auszahlung des Strompreis-Bonus eingereicht werden. Die Auszahlung des Strompreis-Bonus erfolgt bei Vorliegen aller notwendigen Angaben. Es obliegt dem Betrieb, die fehlenden Angaben nachzureichen.
+per 30. Juni des Auszahlungsjahres noch nicht verfügbar, kann ein provisorischer Antrag zur Auszahlung des Strompreis-Bonus eingereicht
+werden. Die Auszahlung des Strompreis-Bonus erfolgt bei Vorliegen
+aller notwendigen Angaben. Es obliegt dem Betrieb, die fehlenden
+Angaben nachzureichen.
 4
-Wird der Antrag zur Auszahlung des Strompreis-Bonus vom Bonusberechtigten im Verlaufe des Auszahlungsjahrs nicht beigebracht,
-verwirkt der Anspruch auf Ende des Auszahlungsjahres.
-1
-
-§ 14.
-
-Übergangsbestimmungen
-
-Betriebe, die Elektrizität aus dem 11kV-Netz beziehen und mit diesen günstigeren Tarifen einen unterdurchschnittlichen Beitrag an die
-IWB-Überschüsse leisten, erhalten im Einführungsjahr (1999) noch
-einen entsprechend reduzierten Strompreis-Bonus. Der StrompreisBonus zugunsten der 11kV-Bezüger beträgt im Einführungsjahr 50%
-des vollen Strompreis-Bonus für die übrigen Betriebe.
+Wird der Antrag zur Auszahlung des Strompreis-Bonus vom Bonusberechtigten im Verlaufe des Auszahlungsjahrs nicht beigebracht, verwirkt der Anspruch auf Ende des Auszahlungsjahres.
 1
 
 6
 
 Lenkungsabgabe und Strompreis-Bonus: Verordnung
 
+§ 14.
+
 772.140
+
+Übergangsbestimmungen
+
+Betriebe, die Elektrizität aus dem 11kV-Netz beziehen und mit diesen günstigeren Tarifen einen unterdurchschnittlichen Beitrag an die
+IWB-Überschüsse leisten, erhalten im Einführungsjahr (1999) noch
+einen entsprechend reduzierten Strompreis-Bonus. Der Strompreis-Bonus zugunsten der 11kV-Bezüger beträgt im Einführungsjahr
+50% des vollen Strompreis-Bonus für die übrigen Betriebe.
+1
 
 § 15.
 Der volle Strompreis-Bonus für Haushalte gemäss § 23 EnG umfasst
@@ -380,9 +386,9 @@ Von der Lenkungsabgabe befreit sind ebenfalls die Schweizerischen
 Bundesbahnen.
 1
 
-Diese Verordnung ist zu publizieren; sie wird am 1. April 1999 wirksam. 9)
+Diese Verordnung ist zu publizieren; sie wird am 1. April 1999 wirksam. 11)
 
-9)
+11)
 
 Publiziert am 22. 5. 1999.
 
