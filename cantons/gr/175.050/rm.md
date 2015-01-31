@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "175.050"
 title: "Gemeindegesetz des Kantons Graubünden"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/49580/rm"
+version: "2015-02-01"
+source: "https://www.lexfind.ch/tolv/49587/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9354"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 175.050
 
 Lescha da vischnancas dal chantun Grischun
-dals 28-04-1974 (versiun dals 01-01-2013)
+dals 28-04-1974 (versiun dals 01-02-2015)
 
 acceptada dal pievel ils 28 d'avrigl 19741)
 
@@ -649,8 +649,9 @@ la participaziun e l'extrada da vischnancas sco er la procedura per constatar
 dretgs ed obligaziuns d'ina vischnanca extranta envers la corporaziun;
 h)
 la responsabladad per obligaziuns da la corporaziun;
-i)
-la schliaziun da la corporaziun, l'utilisaziun da la facultad ed il pajament da
+i) * la schliaziun da la corporaziun, che po – en cas da fusiuns da vischnancas –
+avair lieu en mintga cas il mument da la fusiun observond in termin da
+desditga d'almain 3 mais, sco er l'utilisaziun da la facultad ed il pajament da
 debits;
 k)
 il dretg d'iniziativa da las vischnancas e da las persunas cun dretg da votar;
@@ -1276,7 +1277,6 @@ mars 19445);
 c)
 l'artitgel 5 da la lescha davart il diever dals dretgs politics en il chantun
 Grischun dals 7 d'october 19626).
-Art. 103
 
 1)
 2)
@@ -1287,8 +1287,6 @@ Art. 103
 
 22
 
-II. Zavrada da la proprietad
-
 CS 311.0
 vDG 28
 vDG 32
@@ -1297,8 +1295,9 @@ vDG 260 (LItCCS vesair DG 210.100)
 CUL 1962, 186 (lescha vesair DG 150.100)
 
 175.050
+Art. 103
+II. Zavrada da la proprietad
 1
-
 La zavrada giuridicamain suffizienta da la proprietad che appartegna tenor
 l'artitgel 79 a la vischnanca burgaisa sto vegnir fatga entaifer 10 onns suenter
 l'entrada en vigur da questa lescha.
@@ -1321,6 +1320,72 @@ reglar en la constituziun la cumposiziun dal cussegl cirquital.
 Art. 103b * Corporaziuns burgaisas
 1
 Las corporaziuns burgaisas existentas suttastattan a las disposiziuns da l'artitgel 82.
+Art. 103c *
+
+V. Disposiziuns transitoricas tar la revisiun parziala dals 23 d'avrigl
+2014 concernent las corporaziuns regiunalas
+1. dretg valaivel
+1
+Las corporaziuns regiunalas dastgan ademplir las incumbensas surdadas ad ellas
+anc durant maximalmain 2 onns suenter l'entrada en vigur da la divisiun dal chantun
+en regiuns. Uschè ditg che questas corporaziuns regiunalas existan, valan per ellas
+las disposiziuns dals artitgels 1 e 50 fin 59 respectivamain las ulteriuras disposiziuns
+decisivas per las corporaziuns regiunalas.
+2
+Corporaziuns regiunalas che n'adempleschan pli naginas incumbensas vegnan
+schliadas per quest termin, uschia che la disposiziun tenor l'alinea 1 daventa obsoleta
+per ellas.
+Art. 103d * 2. facultad ed obligaziuns
+1
+Sche la corporaziun posseda eventualmain anc ina facultad u sch'i èn avant maun
+eventualas obligaziuns, sto quai vegnir repartì sin las vischnancas da la corporaziun
+regiunala tut tenor lur participaziun als custs respectivamain tut tenor lur obligaziun
+da pajar contribuziuns, premess ch'ils statuts na prevesian betg insatge auter u che
+las vischnancas da la corporaziun regiunala na chattian betg in'autra enclegientscha.
+Las corporaziuns regiunalas communitgeschan a la regenza la terminaziun da la
+procedura da liquidaziun ed uschia gist er lur schliaziun.
+
+23
+
+175.050
+Art. 103e * 3. lavurs da schliaziun
+1
+Er suenter il mument che las corporaziuns regiunalas èn vegnidas schliadas, èn ils
+ultims organs da las corporaziuns regiunalas responsabels che las lavurs da
+schliaziun vegnian manadas a fin confurm a l'urden. Els èn autorisads ed obligads da
+far ils acts giuridics e las decleraziuns ch'i dovra per quest intent.
+2
+Il quint per l'ultim onn da las corporaziuns regiunalas schliadas vegn prendì giu da
+la regiun correspundenta respectivamain da quella regiun, a la quala è vegnida
+attribuida la gronda part dal territori da las anteriuras vischnancas da la corporaziun
+regiunala. Il quint da la corporaziun regiunala dal Grischun dal nord vegn prendì giu
+da la regiun Plessur.
+Art. 103f *
+4. archivs
+1
+Ils ultims organs da las corporaziuns regiunalas èn responsabels ch'ils documents
+vegnian archivads e surdads confurm a l'urden.
+Art. 103g * 5. meds da lavur, mobigliar e bains immobigliars
+1
+Las corporaziuns regiunalas surlaschan gratuitamain a la regiun ils meds da lavur,
+il mobigliar sco er ils bains immobigliars ed ils dretgs reals limitads ch'èn avant
+maun il mument da la surdada e che vegnan duvrads da la regiun. L'inscripziun en il
+register funsil vegn fatga gratuitamain sin annunzia da la regiun.
+2
+Sche la corporaziun regiunala e la regiun na chattan nagina enclegientscha davart
+l'attribuziun da bains immobigliars e da dretgs reals limitads, decida la regenza
+definitivamain.
+Art. 103h * 6. regiun
+1
+Ils presidents da las vischnancas da la regiun furman in organ transitoric che
+procura che la regiun funcziunia il mument che la divisiun dal chantun en regiuns
+entra en vigur. Els èn autorisads ed obligads da far ils acts giuridics e las
+decleraziuns ch'i dovra per quest intent.
+2
+Ils statuts ston vegnir relaschads a norma da l'artitgel 62e.
+3
+Fin il pli tard l'ultim mais avant che la divisiun dal chantun en regiuns entra en
+vigur ston ils statuts vegnir inoltrads a la regenza per l'approvaziun.
 Art. 104
 IV. Entrada en vigur *
 1
@@ -1328,9 +1393,9 @@ La regenza fixescha il termin da l'entrada en vigur. 1)
 
 1)
 
-messa en vigur cun CR dals 10 da zercladur 1974 per il 1. da fanadur 1974
+24
 
-23
+messa en vigur cun CR dals 10 da zercladur 1974 per il 1. da fanadur 1974
 
 175.050
 
@@ -1398,8 +1463,6 @@ Conclus
 07-12-2005
 07-12-2005
 
-24
-
 Entrada en vigur
 01-07-1974
 12-06-1994
@@ -1592,6 +1655,8 @@ revisiun totala
 Publicaziun en la CUL
 -
 
+25
+
 175.050
 Conclus
 07-12-2005
@@ -1660,6 +1725,8 @@ Conclus
 31-08-2006
 31-08-2006
 31-08-2006
+
+26
 
 Entrada en vigur
 01-07-2006
@@ -1876,8 +1943,6 @@ Publicaziun en la CUL
 2006, 3310
 2006, 3310
 
-25
-
 175.050
 Conclus
 31-08-2006
@@ -1909,8 +1974,13 @@ Conclus
 14-02-2012
 14-02-2012
 14-02-2012
-
-26
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
 
 Entrada en vigur
 01-01-2007
@@ -1942,6 +2012,13 @@ Entrada en vigur
 01-07-2012
 01-07-2012
 01-07-2012
+01-02-2015
+01-02-2015
+01-02-2015
+01-02-2015
+01-02-2015
+01-02-2015
+01-02-2015
 
 Element
 Art. 93 al. 4
@@ -1973,6 +2050,13 @@ Art. 89 al. 1
 Art. 89 al. 2
 Art. 89 al. 3
 Art. 103b
+Art. 52 al. 1, i)
+Art. 103c
+Art. 103d
+Art. 103e
+Art. 103f
+Art. 103g
+Art. 103h
 
 Modificaziun
 integraziun
@@ -2004,6 +2088,13 @@ midada
 midada
 integraziun
 integraziun
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2006, 3310
@@ -2014,7 +2105,15 @@ Publicaziun en la CUL
 2010, 2402
 2010, 2402
 2010, 2550
--
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+
+27
 
 175.050
 
@@ -2081,6 +2180,8 @@ Art. 41 al. 2
 Art. 42
 Art. 43
 Art. 44
+
+28
 
 Conclus
 28-04-1974
@@ -2278,8 +2379,6 @@ Publicaziun en la CUL
 2006, 3310
 -
 
-27
-
 175.050
 Element
 Art. 44a
@@ -2300,6 +2399,7 @@ Art. 50 al. 4
 Art. 51
 Art. 51 al. 2
 Art. 52
+Art. 52 al. 1, i)
 Art. 53
 Art. 54
 Art. 55
@@ -2347,9 +2447,6 @@ Art. 83 al. 3
 Art. 85
 Art. 87
 Art. 88
-Art. 89
-
-28
 
 Conclus
 31-08-2006
@@ -2370,6 +2467,7 @@ Conclus
 07-12-2005
 31-08-2006
 07-12-2005
+13-01-2015
 07-12-2005
 07-12-2005
 07-12-2005
@@ -2417,7 +2515,6 @@ Conclus
 26-11-2000
 07-12-2005
 31-08-2006
-26-11-2000
 
 Entrada en vigur
 01-01-2009
@@ -2438,6 +2535,7 @@ Entrada en vigur
 01-07-2006
 01-01-2007
 01-07-2006
+01-02-2015
 01-07-2006
 01-07-2006
 01-07-2006
@@ -2485,7 +2583,6 @@ Entrada en vigur
 01-01-2001
 01-07-2006
 01-01-2007
-01-01-2001
 
 Modificaziun
 aboliziun
@@ -2506,6 +2603,7 @@ aboliziun
 revisiun totala
 midada
 revisiun totala
+midada
 revisiun totala
 revisiun totala
 revisiun totala
@@ -2553,20 +2651,22 @@ midada
 aboliziun
 revisiun totala
 revisiun totala
-revisiun totala
 
 Publicaziun en la CUL
 2006, 3310
+2015-005
 2006, 3310
 2006, 3310
 2006, 3310
 2006, 3310
 2006, 3310
 2006, 3310
--
+
+29
 
 175.050
 Element
+Art. 89
 Art. 89 al. 1
 Art. 89 al. 2
 Art. 89 al. 3
@@ -2595,9 +2695,18 @@ Art. 101 al. 2
 Art. 103 al. 3
 Art. 103a
 Art. 103b
+Art. 103c
+Art. 103d
+Art. 103e
+Art. 103f
+Art. 103g
+Art. 103h
 Art. 104
 
+30
+
 Conclus
+26-11-2000
 14-02-2012
 14-02-2012
 14-02-2012
@@ -2626,9 +2735,16 @@ Conclus
 12-06-1994
 31-08-2006
 14-02-2012
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
 31-08-2006
 
 Entrada en vigur
+01-01-2001
 01-07-2012
 01-07-2012
 01-07-2012
@@ -2657,9 +2773,16 @@ Entrada en vigur
 12-06-1994
 01-01-2007
 01-07-2012
+01-02-2015
+01-02-2015
+01-02-2015
+01-02-2015
+01-02-2015
+01-02-2015
 01-01-2007
 
 Modificaziun
+revisiun totala
 midada
 midada
 integraziun
@@ -2688,6 +2811,12 @@ midada
 integraziun
 integraziun
 integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 midada dal titel
 
 Publicaziun en la CUL
@@ -2696,6 +2825,10 @@ Publicaziun en la CUL
 2006, 3310
 2006, 3310
 2006, 3311
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 2006, 3311
-
-29
