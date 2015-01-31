@@ -4,8 +4,8 @@ sr: "861"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
 title: "Bundesgesetz vom 4. Oktober 2002 über Finanzhilfen für familienergänzende Kinderbetreuung (KBFHG)"
 lang: "de"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20110201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-31-20110201-de-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20150201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-31-20150201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kinderbetreuung
 
 861
 
-vom 4. Oktober 2002 (Stand am 1. Februar 2011)
+vom 4. Oktober 2002 (Stand am 1. Februar 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 116 Absatz 1 der Bundesverfassung1,
@@ -186,9 +186,6 @@ einzureichen.
 2 Kindertagesstätten und Einrichtungen für die schulergänzende Betreuung müssen
 
 das Gesuch vor der Betriebsaufnahme oder vor der Erhöhung des Angebots einreichen.
-3 Strukturen für die Koordination der Betreuung in Tagesfamilien müssen das Ge-
-
-such vor Beginn der Durchführung der Massnahme einreichen.
 
 8
 9
@@ -210,6 +207,9 @@ Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft vom 1. Febr. 2011 bis
 
 Schutz der Familie
 
+3 Strukturen für die Koordination der Betreuung in Tagesfamilien müssen das Ge-
+
+such vor Beginn der Durchführung der Massnahme einreichen.
 4 Natürliche Personen, Kantone, Gemeinden und weitere juristische Personen müs-
 
 sen das Gesuch vor Beginn des Projekts mit Innovationscharakter einreichen.
@@ -242,19 +242,40 @@ Referendum, Geltungsdauer und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Es gilt während der Dauer von acht Jahren.
 3 Der Bundesrat bestimmt das Inkrafttreten.
-4 Die Geltungsdauer des Gesetzes wird bis zum 31. Januar 2015 letztmals verlän-
-
-gert.13
-Datum des Inkrafttretens: 1. Febr. 200314
 
 12
-13
-14
 
 4
 
 Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft vom 1. Febr. 2011 bis
 31. Jan. 2015 (AS 2011 307; BBl 2010 1627).
+
+Finanzhilfen für familienergänzende Kinderbetreuung. BG
+
+861
+
+4 Die Geltungsdauer des Gesetzes wird bis zum 31. Januar 2015 letztmals verlän-
+
+gert.13
+5 In Abweichung von Absatz 4 wird die Geltungsdauer dieses Gesetzes bis zum
+
+31. Januar 2019 verlängert.14
+Datum des Inkrafttretens: 1. Febr. 200315
+
+13
+14
+15
+
 Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft vom 1. Febr. 2011 bis
 31. Jan. 2015 (AS 2011 307; BBl 2010 1627).
-BRB vom 9. Dez. 2002. Dieses Gesetz gilt bis zum 31. Jan. 2011.
+Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft vom 1. Febr. 2015 bis
+31. Jan. 2019 (AS 2015 513; BBl 2014 6619 6643).
+BRB vom 9. Dez. 2002
+
+5
+
+861
+
+6
+
+Schutz der Familie

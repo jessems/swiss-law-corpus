@@ -4,8 +4,8 @@ sr: "861"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
 title: "Legge federale del 4 ottobre 2002 sugli aiuti finanziari per la custodia di bambini complementare alla famiglia (LACust)"
 lang: "it"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-31-20110201-it-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20150201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-31-20150201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ complementare alla famiglia
 
 861
 
-del 4 ottobre 2002 (Stato 1° febbraio 2011)
+del 4 ottobre 2002 (Stato 1° febbraio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 116 capoverso 1 della Costituzione federale1;
@@ -54,6 +54,12 @@ c.
 
 alle strutture che coordinano la custodia in famiglie diurne;
 
+d.4
+
+alle persone fisiche, ai Cantoni, ai Comuni e ad altre persone giuridiche per
+progetti a carattere innovativo nel settore della custodia di bambini in età
+prescolastica complementare alla famiglia.
+
 RU 2003 229
 1
 RS 101
@@ -61,6 +67,9 @@ RS 101
 FF 2002 3765
 3
 FF 2002 3808
+4
+Introdotta dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015
+(RU 2011 307; FF 2010 1445).
 
 1
 
@@ -68,9 +77,6 @@ FF 2002 3808
 
 Protezione della famiglia
 
-d.4 alle persone fisiche, ai Cantoni, ai Comuni e ad altre persone giuridiche per
-progetti a carattere innovativo nel settore della custodia di bambini in età
-prescolastica complementare alla famiglia.
 2 Gli aiuti finanziari sono destinati prioritariamente alle nuove strutture. Possono
 
 essere concessi anche alle strutture esistenti che aumentano la loro offerta in misura
@@ -106,12 +112,6 @@ al promovimento della formazione delle famiglie diurne.
 
 3 Gli aiuti finanziari per progetti a carattere innovativo possono essere concessi se:
 
-4
-5
-6
-
-2
-
 a.
 
 il progetto ha valore di modello per lo sviluppo della custodia di bambini in
@@ -130,18 +130,7 @@ terzi continuano a sostenere finanziariamente la custodia di bambini in età
 prescolastica complementare alla famiglia con un importo complessivo
 almeno equivalente a quello dell’anno civile precedente l’inizio del progetto.6
 
-Introdotta dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015
-(RU 2011 307; FF 2010 1445).
-Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011
-al 31 gen. 2015 (RU 2011 307; FF 2010 1445).
-Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015
-(RU 2011 307; FF 2010 1445).
-
-Custodia di bambini complementare alla famiglia. Aiuti finanziari. LF
-
 Art. 4
-
-861
 
 Mezzi a disposizione
 
@@ -151,8 +140,22 @@ necessari per gli aiuti finanziari.
 2 Il personale e le spese necessarie all’attuazione della presente legge sono finanziati
 
 con i mezzi previsti nel capoverso 1.
-2bis Per progetti a carattere innovativo può essere impiegato al massimo il 15 per
 
+5
+6
+
+2
+
+Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011
+al 31 gen. 2015 (RU 2011 307; FF 2010 1445).
+Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015
+(RU 2011 307; FF 2010 1445).
+
+Aiuti finanziari per la custodia di bambini complementari alla famiglia LF
+
+861
+
+2bis Per progetti a carattere innovativo può essere impiegato al massimo il 15 per
 cento dei mezzi messi a disposizione mediante il credito d’impegno.7
 3 Se gli aiuti chiesti superano i mezzi a disposizione, il Dipartimento federale del-
 
@@ -189,6 +192,9 @@ dell’offerta.
 3 Le strutture che coordinano la custodia in famiglie diurne devono presentare la loro
 
 domanda prima di iniziare l’attuazione della misura.
+4 Le persone fisiche, i Cantoni, i Comuni e le altre persone giuridiche devono pre-
+
+sentare la loro domanda prima di avviare il progetto a carattere innovativo.
 
 7
 8
@@ -210,9 +216,6 @@ al 31 gen. 2015 (RU 2011 307; FF 2010 1445).
 
 Protezione della famiglia
 
-4 Le persone fisiche, i Cantoni, i Comuni e le altre persone giuridiche devono pre-
-
-sentare la loro domanda prima di avviare il progetto a carattere innovativo.
 Art. 711
 
 Concessione di aiuti finanziari
@@ -245,11 +248,15 @@ Referendum, durata di validità ed entrata in vigore
 4 La durata di validità della presente legge è prorogata per l’ultima volta sino al
 
 31 gennaio 2015.12
-Data dell’entrata in vigore: 1° febbraio 200313
+5 In deroga al capoverso 4, la durata di validità della presente legge è prorogata sino
+
+al 31 gennaio 2019.13
+Data dell’entrata in vigore: 1° febbraio 200314
 
 11
 12
 13
+14
 
 4
 
@@ -257,4 +264,6 @@ Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 20
 al 31 gen. 2015 (RU 2011 307; FF 2010 1445).
 Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015
 (RU 2011 307; FF 2010 1445).
+Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° feb. 2015 al 31 gen. 2019
+(RU 2015 513; FF 2014 5643 5667).
 DCF del 9 dic. 2002.

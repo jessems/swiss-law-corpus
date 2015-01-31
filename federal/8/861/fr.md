@@ -4,18 +4,16 @@ sr: "861"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
 title: "Loi fédérale du 4 octobre 2002 sur les aides financières à l'accueil extra-familial pour enfants (LAAcc)"
 lang: "fr"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20110201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-31-20110201-fr-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-31-20150201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+861
 Loi fédérale
 sur les aides financières à l’accueil
 extra-familial pour enfants
-
-861
-
-du 4 octobre 2002 (Etat le 1er février 2011)
+du 4 octobre 2002 (Etat le 1er février 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 116, al. 1, de la Constitution1,
@@ -144,7 +142,7 @@ Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév
 Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au
 31 janv. 2015 (RO 2011 307; FF 2010 1483).
 
-Accueil extra-familial pour enfants. Aides financières - LF
+Aides financières à l’accueil extra-familial pour enfants. LF
 
 Art. 4
 
@@ -198,9 +196,9 @@ leur demande avant l’ouverture de la structure ou l’augmentation de l’offr
 3 Les structures coordonnant l’accueil familial de jour doivent déposer leur demande
 
 avant le début de l’exécution des mesures.
-4 Les personnes physiques, les cantons, les communes et les autres personnes mora-
+4 Les personnes physiques, les cantons, les communes et les autres personnes mo-
 
-les doivent déposer leur demande avant le début du projet à caractère novateur.
+rales doivent déposer leur demande avant le début du projet à caractère novateur.
 7
 8
 9
@@ -262,12 +260,15 @@ Référendum, durée de validité et entrée en vigueur
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 4 La durée de validité de la présente loi est prolongée pour la dernière fois jusqu’au
 
-31 janvier 2015. 12
-Date de l’entrée en vigueur: 1er février 200313
+31 janvier 2015.12
+5 En dérogation à l’al. 4, la présente loi est prorogée jusqu’au 31 janvier 2019.13
+
+Date de l’entrée en vigueur: 1er février 200314
 
 11
 12
 13
+14
 
 4
 
@@ -275,4 +276,6 @@ Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév
 31 janv. 2015 (RO 2011 307; FF 2010 1483).
 Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au
 31 janv. 2015 (RO 2011 307; FF 2010 1483).
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur du 1er fév. 2015 au
+31 janv. 2019 (RO 2015 513; FF 2014 6369 6393).
 ACF du 9 déc. 2002
