@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/758"
 title: "Ordinanza del 5 dicembre 2003 sulla protezione civile (OPCi)"
 short: "OPCi"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20130101-it-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20150201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20150201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione civile
 520.11
 
 (OPCi)
-del 5 dicembre 2003 (Stato 1° gennaio 2013)
+del 5 dicembre 2003 (Stato 1° febbraio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20021
@@ -53,6 +53,10 @@ Proscioglimento anticipato
 1 Su richiesta di un’organizzazione partner e fatto salvo il capoverso 3, possono
 
 essere prosciolti anzitempo dall’obbligo di prestare servizio nella protezione civile:
+a.
+
+i membri professionisti delle organizzazioni partner;
+
 RU 2003 5147
 1
 RS 520.1
@@ -71,27 +75,23 @@ Introdotto dal n. 3 dell’all. 2 all’O del 14 nov. 2012, in vigore dal 1° ge
 1
 
 520.11
+b.
 
 Protezione della popolazione e protezione civile
-
-a.
-
-i membri professionisti delle organizzazioni partner;
-
-b.
 
 altri membri delle organizzazioni partner indispensabili per gli interventi in
 caso di catastrofe ed altre situazioni d’emergenza.
 
 2 L’organizzazione partner deve inoltrare la domanda di proscioglimento anticipato
 
-all’ufficio cantonale responsabile della protezione civile secondo le istruzioni
-dell’Ufficio federale della protezione della popolazione (Ufficio federale) che definiscono le professioni autorizzate. La domanda deve essere corredata dal consenso
-del milite.
+all’ente cantonale responsabile della protezione civile. Alla domanda è allegato il
+consenso del milite. L’Ufficio federale della protezione della popolazione (UFPP)
+stabilisce i presupposti per un proscioglimento anticipato e determina quali gruppi
+professionali comprendono le organizzazioni partner.6
 3 Chi non serve più alle organizzazioni partner viene nuovamente incorporato nella
 protezione civile.
 
-Art. 36
+Art. 37
 
 Esclusione
 (art. 21 LPPC)
@@ -117,31 +117,56 @@ l’esecuzione della pena; in caso di sospensione condizionale parziale o totale
 pena, al più presto alla scadenza del periodo di prova. L’ufficio cantonale responsabile della protezione civile può consultare i rapporti di polizia sulla condotta della
 persona interessata al fine di decidere in merito alla riammissione.
 
+Art. 3a8
+
+Personale degli enti cantonali e comunali responsabili
+della protezione civile
+
+Per personale degli enti cantonali e comunali responsabili della protezione civile
+secondo l’articolo 1a capoverso 3 della legge del 25 settembre 19529 sulle indennità
+di perdita di guadagno s’intendono le seguenti persone impiegate a tempo pieno o
+parziale presso un organo statale:
+
 6
+7
+8
+9
 
 2
 
+a.
+
+i comandanti della protezione civile e i loro sostituti;
+
+b.
+
+gli istruttori della protezione civile.
+
+Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
 Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5903).
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
+RS 834.1
+
+Protezione civile. O
 
 520.11
 
-Ordinanza
-
-Sezione 2: Soldo7
+Sezione 2: Soldo10
 (art. 22 LPPC)
 
 Art. 4
 
-...8
+...11
 
 1 Danno diritto al soldo:
 
-a.9 i servizi di protezione civile prestati in seguito a una convocazione giusta gli
+a.12 i servizi di protezione civile prestati in seguito a una convocazione giusta gli
 articoli 27 e 27a LPPC;
 b.
 
-i servizi di protezione civile prestati giusta gli articoli 33–37 LPPC10;
+i servizi di protezione civile prestati giusta gli articoli 33–37 LPPC13;
 
 c.
 
@@ -151,13 +176,13 @@ i corsi d’istruzione giusta l’articolo 39 capoverso 2 LPPC.
 
 nabile agli importi fissati nell’esercito. Il Dipartimento federale della difesa, della
 protezione della popolazione e dello sport (Dipartimento) determina le funzioni, i
-gradi e il soldo.11
+gradi e il soldo.14
 3 Un periodo di servizio di almeno otto ore dà diritto al soldo. I militi prosciolti
 anticipatamente dal servizio hanno diritto al soldo fino al giorno del proscioglimento.
 4 Il soldo per i servizi di protezione civile prestati in virtù di un’unica e medesima
 disposizione della LPPC e che durano almeno due ore è versato alla fine dell’anno
 civile; ogni periodo di otto ore o una rimanenza di almeno due ore danno diritto a un
-soldo giornaliero completo.12
+soldo giornaliero completo.15
 5 I militi che beneficiano del congedo secondo l’articolo 10 e quelli congedati per il
 
 fine settimana hanno diritto al soldo.
@@ -168,12 +193,12 @@ partenza in congedo compreso.
 
 servizio.
 
-7
-8
-9
 10
 11
 12
+13
+14
+15
 
 Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5903).
@@ -193,7 +218,7 @@ Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 201
 
 Protezione della popolazione e protezione civile
 
-Capitolo 2: Convocazione e controlli
+Capitolo 2: Chiamata e controlli16
 Art. 5
 
 Effettivi di reclutamento
@@ -207,7 +232,7 @@ Adempimento dei servizi d’istruzione
 
 Un servizio d’istruzione è considerato adempiuto quando è stato seguito per almeno
 il 90 % del tempo indicato nel programma d’istruzione.
-Art. 6a13
+Art. 6a17
 
 Differimento dei servizi d’istruzione
 (art. 38 cpv. 4 LPPC)
@@ -221,16 +246,114 @@ Non vi è diritto al differimento.
 3 Fintanto che il differimento non è stato accordato, permane l’obbligo di entrare in
 
 servizio.
-Art. 6b14
+Art. 6b18
 
-Chiamata in caso d’intervento
+Notifica e controllo dei lavori di ripristino
+(art. 27 cpv. 2bis, 28 cpv. 7 e 73 cpv. 1 LPPC)
+
+1 Nel caso in cui non fosse possibile concludere dei lavori di ripristino entro tre mesi
+
+dal verificarsi dell’evento, il Cantone comunica all’UFPP i dati seguenti:
+a.
+
+l’evento che rende necessari i lavori di ripristino;
+
+b.
+
+i lavori di ripristino necessari;
+
+c.
+
+i luoghi e le date in cui si svolgeranno gli interventi.
+
+2 I dati devono essere notificati al più tardi due mesi prima dell’inizio dell’inter-
+
+vento. In casi eccezionali debitamente motivati possono essere notificati fino a due
+settimane prima dell’inizio dell’intervento.
+3 Se i lavori di ripristino non sono compatibili con lo scopo e i compiti della prote-
+
+zione civile, entro due settimane dall’arrivo della notifica l’UFPP ingiunge al relativo Cantone di non effettuare l’intervento o di apportare le necessarie modifiche. In
+casi eccezionali debitamente motivati il termine può essere ridotto a una settimana.
+
+16
+17
+18
+
+4
+
+Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
+Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
+Introdotto dal n. I dell’O del 30 nov. 2011 (RU 2011 5903). Nuovo testo giusta il n. I
+dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
+
+Protezione civile. O
+
+520.11
+
+4 Se il termine di tre anni previsto dall’articolo 27 capoverso 2bis LPPC non è rispet-
+
+tato, entro due settimane dall’arrivo della notifica l’UFPP ingiunge al relativo Cantone di non effettuare l’intervento. In casi eccezionali debitamente motivati il termine può essere ridotto a una settimana.
+Art. 6c19
+
+Proroga del termine o del limite temporale massimo per lavori
+di ripristino
+(art. 27 cpv. 2bis LPPC)
+
+L’UFPP può, su richiesta motivata, concedere una proroga del termine o del limite
+temporale massimo previsto dall’articolo 27 capoverso 2bis LPPC se l’evento è di
+vaste proporzioni.
+Art. 6d20
+
+Registrazione dei giorni di servizio e controllo dei limiti temporali
+massimi dei servizi di protezione civile
+(art. 28 cpv. 7, 72 cpv. 1ter e 73 cpv. 1 LPPC)
+
+1 I Cantoni registrano i giorni di servizio nel sistema di gestione del personale
+
+dell’esercito (PISA).
+2 I dati devono essere registrati al più tardi al momento della convocazione e costan-
+
+temente aggiornati.
+3 Se un limite temporale massimo statuito dagli articoli 25a, 27 capoverso 2bis, 27a
+
+capoverso 2 e 33–36 LPPC è superato, l’UFPP ingiunge al Cantone di non chiamare
+in servizio i rispettivi militi.
+Art. 6e21
+
+Chiamata in servizio
 (art. 27 e 27a LPPC)
 
-Per gli interventi possono essere convocati solo i militi della protezione civile che
-hanno assolto almeno l’istruzione di base secondo l’articolo 33 LPPC.
+Possono essere chiamati a prestare un intervento unicamente i militi che hanno
+assolto almeno l’istruzione di base ai sensi dell’articolo 33 LPPC o che dispongono
+di un’istruzione equivalente.
+Art. 6f22
+
+Convocazione a servizi d’istruzione successivi all’istruzione di base
+(art. 33–37 LPPC)
+
+Possono essere convocati a un servizio d’istruzione successivo all’istruzione di base
+unicamente i militi che hanno assolto almeno l’istruzione di base ai sensi dell’articolo 33 LPPC o che dispongono di un’istruzione equivalente.
+
+19
+20
+21
+22
+
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
+Vedi anche art. 42a.
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
+
+5
+
+520.11
 Art. 7
 
-Obbligo di entrare in servizio15
+Protezione della popolazione e protezione civile
+
+Obbligo di entrare in servizio23
 (art. 27, 27a e 38 LPPC)
 
 In caso di convocazione, i militi della protezione civile sono tenuti ad entrare in
@@ -242,23 +365,7 @@ Malattia o infortunio prima dell’entrata in servizio
 Chi, per motivi di salute, non può entrare in servizio, deve informare senza indugio
 l’ufficio responsabile della convocazione e inviare allo stesso il libretto di servizio e
 un certificato medico in busta chiusa.
-
-13
-14
-15
-
-4
-
-Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
-Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-
-520.11
-
-Ordinanza
-
-Art. 916
+Art. 924
 Art. 10
 
 Congedo
@@ -271,7 +378,7 @@ convocazione. La domanda deve essere motivata. Non vi è diritto al congedo.
 3 Il responsabile del servizio decide in merito alle domande di congedo inoltrate per
 
 iscritto durante il servizio.
-Art. 1117
+Art. 1125
 
 Prestazioni di servizio a favore del datore di lavoro
 
@@ -295,37 +402,33 @@ da svolgere richiedono conoscenze tecniche particolari.
 2 La Confederazione si assume interamente i costi legati al servizio presso l’ammi-
 
 nistrazione federale della protezione civile.
-Art. 1318
 
-Comunicazione dei dati
+23
+24
+25
 
-L’Ufficio federale mette a disposizione degli uffici cantonali responsabili della
-protezione civile i dati sul reclutamento contenuti nel Sistema informatico centralizzato della protezione civile (ZEZIS).
+6
 
-16
-17
-18
-
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
 Abrogato dal n. I dell’O del 30 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5903).
 Nuovo testo giusta l’art. 15 del’O del 6 giu. 2008 sugli interventi di pubblica utilità della
 protezione civile, in vigore dal 1° lug. 2008 (RU 2008 2887).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
 
-5
+Protezione civile. O
+
+Art. 1326
 
 520.11
 
-Protezione della popolazione e protezione civile
+Comunicazione dei dati
 
-Capitolo 2a:19 Istruzione
-Art. 13a
+L’UFPP27 mette a disposizione degli uffici cantonali responsabili della protezione
+civile i dati sul reclutamento contenuti nel Sistema informatico centralizzato della
+protezione civile (ZEZIS).
 
-Istruzione di base per le persone naturalizzate
-(art. 33 LPPC)
-
-Le persone naturalizzate a partire dall’anno in cui compiono 26 anni assolvono
-l’istruzione di base al più tardi tre anni dopo il reclutamento.
+Capitolo 2a:28 Istruzione
+Art. 13a29
 Art. 13b
 
 Soppressione di centri d’istruzione della protezione civile
@@ -337,14 +440,14 @@ degli edifici tiene debitamente conto degli ammortamenti degli immobili.
 2 I sussidi versati per l’acquisto di terreni devono essere restituiti integralmente.
 
 Capitolo 3: Materiale
-Art. 1420
+Art. 1430
 
 Materiale di competenza della Confederazione
 (art. 43 LPPC)
 
-1 L’Ufficio federale è responsabile per l’acquisizione, il finanziamento e la sostitu-
+1 L’UFPP è responsabile per l’acquisizione, il finanziamento e la sostituzione del
 
-zione del materiale giusta l’articolo 43 LPPC. Esso emana le istruzioni necessarie.
+materiale giusta l’articolo 43 LPPC. Esso emana le istruzioni necessarie.
 2
 
 I Cantoni disciplinano la distribuzione del materiale alla protezione civile.
@@ -352,10 +455,16 @@ I Cantoni disciplinano la distribuzione del materiale alla protezione civile.
 3 Il materiale è di proprietà del destinatario. Quest’ultimo assicura che le prescrizioni
 
 di sicurezza siano rispettate.
-4 L’Ufficio federale amministra il materiale di cui al capoverso 1 messo a disposi-
+4 L’UFPP amministra il materiale di cui al capoverso 1 messo a disposizione dei
 
-zione dei Cantoni a titolo di prestito per scopi d’istruzione.
+Cantoni a titolo di prestito per scopi d’istruzione.
 5 Il materiale standardizzato comprende:
+
+26
+27
+28
+29
+30
 
 a.
 
@@ -365,42 +474,40 @@ b.
 
 il materiale supplementare necessario in caso di conflitto armato..
 
-Art. 14a21
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuova espr. giusta n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
+Di detta mod. é tenuto conto in tutto il presente testo.
+Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
+Abrogato dal n. I dell’O del 17 dic. 2014, con effetto dal 1° feb. 2015 (RU 2015 195).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+
+7
+
+520.11
+
+Protezione della popolazione e protezione civile
+
+Art. 14a31
 
 Materiale di competenza dei Cantoni
 (art. 43a LPPC)
 
-L’Ufficio federale può concludere accordi con tutti o con alcuni Cantoni in merito
-alla fornitura di prestazioni in relazione al materiale d’intervento e all’equipaggiamento personale dei militi della protezione civile.
-
-19
-20
-21
-
-6
-
-Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
-
-520.11
-
-Ordinanza
-
-Art. 15 e 1622
+L’UFPP può concludere accordi con tutti o con alcuni Cantoni in merito alla fornitura di prestazioni in relazione al materiale d’intervento e all’equipaggiamento personale dei militi della protezione civile.
+Art. 15 e 1632
 
 Capitolo 4: Costruzioni di protezione
 Sezione 1: Rifugi
 Art. 17
 
-Numero di posti protetti23
+Numero di posti protetti33
 (art. 46 LPPC)
 
 1 Il numero di posti protetti da realizzare in caso di nuove costruzioni è definito
 
 come segue:
-a.24 per abitazioni a partire da 38 locali: due posti protetti ogni tre locali;
+a.34 per abitazioni a partire da 38 locali: due posti protetti ogni tre locali;
 b.
 
 per ospedali, case per anziani e di cura: un posto protetto per letto di
@@ -427,18 +534,17 @@ il numero di posti protetti per i quali sono stati versati contributi sostitutiv
 
 5 per cento il costo totale della costruzione, il numero dei posti protetti va proporzionalmente ridotto. Se, di conseguenza, il loro numero scende al di sotto di 25, il
 proprietario dell’immobile deve versare contributi sostitutivi secondo l’articolo 46
-capoverso 1 LPPC.25
-6 Nei Comuni o nelle zone di valutazione con meno di mille abitanti, i Cantoni
+capoverso 1 LPPC.35
 
-possono ordinare la realizzazione di rifugi anche se il numero dei locali è inferiore
-a 38.26
+31
+32
+33
+34
+35
 
-22
-23
-24
-25
-26
+8
 
+Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
 Abrogati dal n. I dell’O del 30 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5903).
 Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5903).
@@ -446,21 +552,23 @@ Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 201
 (RU 2011 5903).
 Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5903).
-Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
 
-7
+Protezione civile. O
 
 520.11
-Art. 18
 
-Protezione della popolazione e protezione civile
+6 Nei Comuni o nelle zone di valutazione con meno di mille abitanti, i Cantoni
+
+possono ordinare la realizzazione di rifugi anche se il numero dei locali è inferiore
+a 38.36
+Art. 18
 
 Eccezioni
 
 1 I Cantoni possono decidere che in casi particolari non sia costruito alcun rifugio.
 
 Ciò vale in particolare per edifici ubicati in zone particolarmente minacciate, per
-esempio in regioni densamente edificate o ad elevato rischio d’incendio.27
+esempio in regioni densamente edificate o ad elevato rischio d’incendio.37
 2 I Cantoni possono inoltre disporre che in edifici isolati, abitati solo saltuariamente,
 
 non siano realizzati rifugi. I Cantoni possono esentare i proprietari di questi edifici
@@ -480,7 +588,7 @@ lavori di costruzione del primo edificio interessato.
 3 Prima dell’inizio dei lavori di costruzione si deve versare, per ogni edificio, una
 
 garanzia equivalente all’ammontare dei contributi sostitutivi.
-Art. 2028
+Art. 2038
 
 Gestione della costruzione di rifugi e attribuzione della popolazione
 (art. 47 cpv. 1 LPPC)
@@ -488,46 +596,45 @@ Gestione della costruzione di rifugi e attribuzione della popolazione
 1 I Cantoni si adoperano affinché ogni abitante disponga di un posto protetto nelle
 
 vicinanze del suo domicilio.
-2 Essi determinano, secondo le disposizioni dell’Ufficio federale, una o più zone di
+2 Essi determinano, secondo le disposizioni dell’UFPP, una o più zone di valutazio-
 
-valutazione per la gestione della costruzione dei rifugi e l’attribuzione dei posti
-protetti alla popolazione con dimora fissa.
+ne per la gestione della costruzione dei rifugi e l’attribuzione dei posti protetti alla
+popolazione con dimora fissa.
 3 Il fabbisogno di posti protetti è considerato coperto se all’interno di un Comune o
 
 di una zona di valutazione sono disponibili, per tutta la popolazione con dimora
 fissa, posti protetti in rifugi conformi alle esigenze minime definite nell’articolo 37.
 I posti protetti secondo l’articolo 17 capoverso 1 lettera b non vengono dedotti dal
 numero di posti protetti da realizzare.
-Art. 2129
+
+36
+37
+38
+
+Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+
+9
+
+520.11
+
+Protezione della popolazione e protezione civile
+
+Art. 2139
 
 Contributi sostitutivi
 (art. 46 LPPC)
 
-1
+1 I contributi sostitutivi devono essere versati entro tre mesi dall’inizio dei lavori di
 
-I contributi sostitutivi vanno versati prima dell’inizio dei lavori di costruzione.
-
+costruzione.40
 2 Essi ammontano da un minimo di 400 a un massimo di 800 franchi per ogni posto
 
 protetto non realizzato. I Cantoni stabiliscono l’ammontare dei contributi sostitutivi
 all’interno di questa fascia. I contributi sostitutivi vigenti sono pubblicati periodicamente.
-27
-28
-29
-
-8
-
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-
-520.11
-
-Ordinanza
-
 3 Se un edificio abitativo, un istituto di cura o un ospedale viene alienato, l’eventuale
 
 debito da pagare sul contributo sostitutivo è trasferito all’acquirente.
@@ -551,7 +658,7 @@ l’obbligo di diligenza;
 c.
 
 ad altre misure di protezione civile, in particolare per il controllo periodico
-dei rifugi o l’acquisizione di materiale di protezione civile.30
+dei rifugi o l’acquisizione di materiale di protezione civile.41
 
 2 I Cantoni tengono un controllo dei contributi sostitutivi percepiti e di quelli utilizzati. Essi disciplinano l’amministrazione dei contributi sostitutivi. Su relativa richiesta autorizzano l’impiego dei mezzi disponibili.
 
@@ -568,6 +675,12 @@ o ricorso e fintanto che nessuna delle persone tenute al pagamento ha il domicil
 Svizzera.
 3 La prescrizione è interrotta:
 
+39
+40
+41
+
+10
+
 a.
 
 ogni volta che un atto ufficiale inteso ad accertare o a esigere il contributo
@@ -577,6 +690,17 @@ b.
 
 ogni volta che una persona tenuta a pagare il contributo sostitutivo riconosca
 espressamente il debito.
+
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+
+Protezione civile. O
+
+520.11
 
 4 Il diritto d’imposizione di contributi sostitutivi si prescrive in ogni caso a quindici
 
@@ -592,27 +716,77 @@ anni dall’entrata in vigore della rispettiva decisione di riscossione.
 3 Le richieste di versamento relative a contributi sostitutivi si prescrivono in ogni
 
 caso a quindici anni dall’entrata in vigore della rispettiva decisione di riscossione.
+Art. 2542
 
-30
+Approvazione dei progetti di rifugi
 
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
+1 I Cantoni disciplinano l’approvazione dei progetti concernenti i rifugi.
+2 Essi esaminano i progetti per la realizzazione e il rimodernamento dei rifugi per
 
-9
+beni culturali destinati alla conservazione di archivi cantonali e collezioni d’importanza nazionale e inoltrano all’UFPP la domanda d’approvazione.
+3 L’UFPP approva il progetto se:
+
+a.
+
+i beni culturali da depositare nel rifugio giustificano lo spazio richiesto;
+
+b.
+
+l’ubicazione scelta è considerata sicura in base alla carta dei pericoli; e
+
+c.
+
+esiste un piano d’emergenza.
+
+Art. 25a43
+
+Assunzione delle spese suppletive nell’ambito di progetti
+concernenti rifugi per beni culturali destinati alla conservazione
+degli archivi cantonali e delle collezioni d’importanza nazionale
+(art. 71 cpv. 2bis LPPC)
+
+1 I Cantoni inoltrano una domanda di assunzione delle spese suppletive unitamente
+
+alla domanda di approvazione.
+2 Per calcolare le spese suppletive riconosciute occorre detrarre dal totale dei costi
+
+del rifugio per beni culturali i costi di una normale cantina di stessa superficie e
+altezza.
+3 L’UFPP può forfetizzare le spese suppletive.
+4 Esso rifiuta di assumere una parte o la totalità delle spese suppletive se:
+
+42
+43
+
+a.
+
+la loro assunzione è già stata richiesta in virtù di un altro atto normativo o è
+già stata approvata; oppure
+
+b.
+
+le condizioni e gli oneri vincolati all’approvazione del progetto non sono
+rispettati.
+
+Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
+
+11
 
 520.11
-Art. 25
 
 Protezione della popolazione e protezione civile
 
-Approvazione dei progetti
+5 Il diritto all’assunzione delle spese suppletive da parte della Confederazione deca-
 
-1 I Cantoni regolano l’approvazione dei progetti di rifugi.
-2 L’approvazione
+de se i lavori di costruzione non sono iniziati entro due anni dall’approvazione della
+domanda.
+6 L’assunzione delle spese suppletive può essere prorogata di due anni su domanda
 
-dei progetti di rifugi da realizzare in edifici appartenenti alla
-Confederazione e di rifugi per beni culturali incombe all’Ufficio federale.
-Art. 2631
+motivata inoltrata prima dello scadere del termine. In questo caso sono determinanti
+le disposizioni valide al momento della proroga.
+Art. 2644
 
 Equipaggiamento dei rifugi
 (art. 46 LPPC)
@@ -624,34 +798,27 @@ permette di soggiornarvi per un periodo prolungato. I rifugi realizzati prima de
 ordine del Dipartimento.
 2 I proprietari di ospedali e case per anziani e di cura devono equipaggiare i loro
 
-rifugi secondo le disposizioni dell’Ufficio federale.
+rifugi secondo le disposizioni dell’UFPP.
 3 Il materiale necessario per un soggiorno prolungato nel rifugio deve essere deposi-
 
 tato nell’edificio o sul terreno dove si trova il rifugio.
-Art. 27
+Art. 2745
 
 Controllo finale di rifugi nuovi e rimodernati e di rifugi
 per beni culturali
 
-1 I Cantoni disciplinano il controllo dei rifugi nuovi, dei rifugi rimodernati e dei
+1 I Cantoni disciplinano il controllo finale dei rifugi nuovi e dei rifugi rimodernati.
+2 L’UFPP disciplina il controllo finale dei rifugi per beni culturali nuovi e dei rifugi
 
-rifugi per beni culturali conformemente alle istruzioni tecniche dell’Ufficio federale,
-che descrivono le caratteristiche dei rifugi.
-2 L’Ufficio federale controlla i rifugi nuovi, i rifugi rimodernati e i rifugi per beni
+per beni culturali rimodernati destinati alla conservazione di archivi cantonali e
+collezioni d’importanza nazionale.
+Art. 2846
 
-culturali ubicati in edifici di proprietà della Confederazione.
-Art. 28
+Controlli periodici dei rifugi
 
-Controllo periodico dei rifugi
-
-1 I Cantoni controllano periodicamente la prontezza operativa e la manutenzione dei
-
-rifugi conformi alle esigenze minime e dei rifugi per beni culturali in base alle
-disposizioni dell’Ufficio federale.
-2 L’Ufficio federale controlla periodicamente la prontezza operativa e la manuten-
-
-zione dei rifugi e dei rifugi per beni culturali situati in edifici appartenenti alla
-Confederazione.
+I Cantoni provvedono, secondo le disposizioni dell’UFPP, al controllo periodico
+della prontezza operativa e della manutenzione dei rifugi conformi alle esigenze
+minime e dei rifugi per beni culturali destinati alla conservazione di archivi cantonali e collezioni d’importanza nazionale.
 Art. 29
 
 Soppressione
@@ -660,21 +827,28 @@ Soppressione
 1 I Cantoni possono autorizzare la soppressione di rifugi che non soddisfano più le
 
 esigenze minime.
-2 I Cantoni possono autorizzare, tenendo conto delle disposizioni dell’Ufficio fede-
 
-rale, la soppressione di rifugi che soddisfano le esigenze minime se:
+44
+45
+46
 
-31
-
-10
+12
 
 Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
+Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
+
+Protezione civile. O
 
 520.11
 
-Ordinanza
+2I
 
+Cantoni possono autorizzare, tenendo conto delle disposizioni dell’UFPP, la
+soppressione di rifugi che soddisfano le esigenze minime se:
 a.
 
 ostacolano eccessivamente o impediscono la ristrutturazione di edifici esistenti;
@@ -689,14 +863,14 @@ vi è un esubero di posti protetti; oppure
 
 d.
 
-il rinnovamento di un rifugio genera costi eccessivi.32
+il rinnovamento di un rifugio genera costi eccessivi.47
 
 3 Se vengono soppressi rifugi pubblici che soddisfano le esigenze minime, i sussidi
 
 federali ottenuti per la loro costruzione devono essere restituiti.
-4 L’Ufficio federale decide in merito alla soppressione di rifugi in edifici apparte-
+4 L’UFPP decide in merito alla soppressione dei rifugi per beni culturali destinati
 
-nenti alla Confederazione e di rifugi per beni culturali.
+alla conservazione di archivi cantonali e collezioni d’importanza nazionale.48
 5 Se un rifugio viene soppresso senza autorizzazione, il Cantone fissa un termine
 
 ragionevole entro il quale il proprietario deve risistemarlo. Se il tempo messo a
@@ -704,23 +878,48 @@ disposizione non viene sfruttato, il Cantone dispone la risistemazione a spese d
 proprietario.
 
 Sezione 2: Impianti di protezione
-Art. 3033
+Art. 3049
 
 Fabbisogno, tipo, dimensioni e utilizzazione degli impianti
 di protezione
 (art. 52 LPPC)
 
-L’Ufficio federale definisce le condizioni quadro per la pianificazione cantonale del
-fabbisogno ed emana le istruzioni necessarie concernenti il tipo, le dimensioni, e
+L’UFPP definisce le condizioni quadro per la pianificazione cantonale del fabbisogno ed emana le istruzioni necessarie concernenti il tipo, le dimensioni, e
 l’utilizzazione degli impianti di protezione.
-Art. 3134
+Art. 3150
 
 Ospedali protetti e centri sanitari protetti
 (art. 53 LPPC)
 
-1 I Cantoni sono tenuti a prevedere posti letto nonché possibilità di cura negli ospe-
+1 I Cantoni prevedono posti letto nonché possibilità di cura negli ospedali protetti e
 
-dali protetti e nei centri sanitari protetti per almeno lo 0,6 per cento della popolazione con dimora fissa.
+nei centri sanitari protetti per almeno lo 0,6 per cento della popolazione con dimora
+fissa. Se il tasso di copertura dei posti letto scende sotto lo 0,6 per cento della popolazione con dimora fissa, questo tasso di copertura deve essere ripristinato entro un
+termine di dieci anni.51
+
+47
+48
+49
+50
+51
+
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
+
+13
+
+520.11
+
+Protezione della popolazione e protezione civile
+
 2 Su richiesta dei Cantoni, la Confederazione può aumentare i sussidi per ospedali
 
 protetti e centri sanitari protetti fino a coprire al massimo lo 0,8 per cento della
@@ -729,96 +928,85 @@ popolazione con dimora fissa.
 
 suddivisione amministrativa del Cantone oppure della situazione topografica o
 logistica dell’oggetto, la Confederazione può erogare sussidi per un tasso di copertura superiore allo 0,8 per cento della popolazione con dimora fissa.
-
-32
-33
-34
-
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-
-11
-
-520.11
-
-Protezione della popolazione e protezione civile
-
 4 Se nell’ambito di un progetto di costruzione viene soppresso un ospedale protetto o
 
-un impianto di protezione del servizio sanitario e il tasso di copertura dei posti letti
-scende di conseguenza sotto lo 0,6 per cento della popolazione con dimora fissa,
-occorre menzionare la sostituzione reale nella domanda di soppressione. La sostituzione reale deve aver luogo nell’ambito del progetto e in relazione alla pianificazione del servizio sanitario coordinato a livello cantonale.
+un centro sanitario protetto e il tasso di copertura dei posti letto scende di conseguenza sotto lo 0,6 per cento della popolazione con dimora fissa, nella domanda di
+soppressione occorre indicare la sostituzione reale. La sostituzione reale deve avvenire nell’ambito della pianificazione del Servizio sanitario coordinato. Essa deve
+essere attuata entro dieci anni dalla soppressione.52
 Art. 32
 
 Impianti di protezione combinati per i governi cantonali
 
 Gli impianti di protezione combinati destinati ai governi cantonali sottostanno alle
 stesse disposizioni tecniche e finanziarie degli altri impianti di protezione.
-Art. 33
+Art. 3353
 
-Approvazione dei progetti
-(art. 51 LPPC)
+Approvazione di progetti per impianti di protezione
 
-1 I Cantoni esaminano il progetto e inoltrano all’Ufficio federale la domanda
-d’approvazione unitamente alla domanda di assunzione delle spese suppletive.
-2 L’Ufficio
+1 I Cantoni esaminano i progetti per impianti di protezione e inoltrano all’UFPP la
 
-federale decide in merito ai progetti concernenti nuove costruzioni,
-rimodernamenti, modifiche, cambi di destinazione e soppressioni di impianti di
-protezione.
+domanda di approvazione.
+2 L’UFPP
 
-3 Esso può rifiutare di assumere una parte o la totalità delle spese suppletive se:
+approva i progetti per nuove costruzioni, rimodernamenti, modifiche,
+cambiamenti di destinazione o soppressioni di impianti di protezione.
+
+3 Esso stabilisce quali installazioni tecniche delle costruzioni di protezione devono
+
+essere obbligatoriamente smantellate in caso di soppressione dell’impianto.
+Art. 33a54
+
+Assunzione delle spese suppletive nell’ambito dei progetti
+per impianti di protezione
+
+1 I Cantoni inoltrano la domanda di assunzione delle spese suppletive unitamente
+
+alla domanda di approvazione.
+2 L’UFPP può forfetizzare le spese suppletive.
+3 Esso rifiuta di assumere una parte o la totalità delle spese suppletive se:
+
+52
+53
+54
+
+14
 
 a.
 
-la domanda per l’assunzione delle spese suppletive contiene indicazioni errate o incomplete;
+la loro assunzione è già stata richiesta in virtù di un altro atto normativo o è
+già stata approvata; oppure
 
 b.
 
-la documentazione inoltrata non permette di prendere in esame la domanda;
+le condizioni e gli oneri vincolati all’approvazione del progetto non sono
+rispettati.
 
-c.
+Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
+Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
 
-per lo stesso oggetto è già stato richiesto e approvato un indennizzo in base
-ad un’altra norma di legge;
+Protezione civile. O
 
-d.
+520.11
 
-le condizioni non sono state rispettate; l’inosservanza dev’essere constatata
-mediante decisione passata in giudicato.
+4 Il diritto all’assunzione delle spese suppletive da parte della Confederazione deca-
 
-4 e 5 …35
-6 Il diritto all’assunzione delle spese suppletive da parte della Confederazione deca-
-
-de se i lavori di costruzione non sono iniziati entro due anni dall’accettazione della
+de se i lavori di costruzione non sono iniziati entro due anni dall’approvazione della
 domanda.
-7 L’assunzione delle spese suppletive può essere rinnovata per altri due anni su
+5 L’assunzione delle spese suppletive può essere prorogata di due anni su domanda
 
-domanda motivata inoltrata prima dello scadere del termine. In questo caso sono
-determinanti le disposizioni valide al momento della proroga.
+motivata inoltrata prima dello scadere del termine. In questo caso sono determinanti
+le disposizioni valide al momento della proroga.
 Art. 34
 
 Controllo finale di impianti di protezione nuovi e rimodernati
 
-1 L’Ufficio federale esegue il controllo degli impianti di protezione nuovi e di quelli
+1 L’UFPP esegue il controllo degli impianti di protezione nuovi e di quelli rimoder-
 
-rimodernati.
+nati.
 2 Esso può delegare parzialmente o completamente questo controllo ai Cantoni.
-
-35
-
-12
-
-Abrogati dal n. II 41 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione
-giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
-
-520.11
-
-Ordinanza
 
 Art. 35
 
@@ -826,24 +1014,24 @@ Controllo periodico degli impianti di protezione
 
 1 I Cantoni controllano periodicamente la prontezza operativa e la manutenzione
 
-degli impianti di protezione conformemente alle istruzioni tecniche dell’Ufficio
-federale che descrivono il relativo procedimento.
+degli impianti di protezione conformemente alle istruzioni tecniche dell’UFPP che
+descrivono il relativo procedimento.
 2 Provvedono alla manutenzione del loro impianto di protezione combinato destinato
 
-al governo cantonale ed assicurano la sua prontezza operativa. L’Ufficio federale
-esegue dei controlli periodici.
+al governo cantonale ed assicurano la sua prontezza operativa. L’UFPP esegue dei
+controlli periodici.
 Art. 36
 
 Sussidi forfettari
 (art. 71 cpv. 3 LPPC)
 
-1 L’Ufficio federale fissa l’ammontare dei sussidi forfettari annui volti a garantire la
+1 L’UFPP fissa l’ammontare dei sussidi forfettari annui volti a garantire la prontezza
 
-prontezza operativa degli impianti di protezione in caso di conflitto armato.
+operativa degli impianti di protezione in caso di conflitto armato.
 2 Se il controllo periodico dell’impianto rileva dei difetti, il versamento del sussidio
 
 forfettario può essere tenuto in sospeso fintanto che non sono stati eliminati.
-3 L’Ufficio federale può rifiutare di versare i sussidi forfettari se:
+3 L’UFPP può rifiutare di versare i sussidi forfettari se:
 
 a.
 
@@ -858,12 +1046,50 @@ c.
 le condizioni non vengono rispettate; l’inosservanza dev’essere constatata
 mediante decisione passata in giudicato.
 
-4 e 5 …36
+4 e 5 …55
+
+Art. 36a56
+
+Installazioni tecniche delle costruzioni di protezione
+(art. 71 cpv. 2 LPPC)
+
+1 Le installazioni tecniche delle costruzioni di protezione comprendono:
+
+a.
+55
+56
+
+gli impianti elettrici;
+Abrogati dal n. II 41 dell’O dell’8 nov. 2006 ( revisione totale dell’organizzazione
+giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
+
+15
+
+520.11
+
+Protezione della popolazione e protezione civile
+
+b.
+
+gli impianti di riscaldamento, di ventilazione e di climatizzazione;
+
+c.
+
+gli impianti sanitari;
+
+d.
+
+gli elementi edilizi.
+
+2 L’UFPP determina quali componenti comprendono gli impianti e gli elementi
+
+edilizi.
 
 Sezione 3: Disposizioni comuni
 Art. 37
 
-Esigenze minime per nuove costruzioni di protezione
+Esigenze minime per costruzioni di protezione57
 (art. 56 LPPC)
 
 1 Le nuove costruzioni di protezione devono garantire la cosiddetta protezione di
@@ -885,26 +1111,15 @@ contro la penetrazione di aggressivi chimici e biologici.
 2 In caso di rimodernamento di costruzioni di protezione esistenti, possono essere
 
 applicate norme meno severe di quelle statuite al capoverso 1 lettera a.
-3 L’Ufficio federale fissa nelle istruzioni tecniche le esigenze minime per l’equipag-
+3 L’UFPP fissa le esigenze minime per l’equipaggiamento e le caratteristiche delle
 
-giamento delle costruzioni di protezione.
-
-36
-
-Abrogati dal n. II 41 dell’O dell’8 nov. 2006 ( revisione totale dell’organizzazione
-giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
-
-13
-
-520.11
+costruzioni di protezione nelle istruzioni tecniche.58
 Art. 38
 
-Protezione della popolazione e protezione civile
-
-Manutenzione37
+Manutenzione59
 (art. 48a LPPC)
 
-I proprietari provvedono alla manutenzione delle costruzioni di protezione conformemente alle disposizioni dell’Ufficio federale.
+I proprietari provvedono alla manutenzione delle costruzioni di protezione conformemente alle disposizioni dell’UFPP.
 Art. 39
 
 Utilizzazione estranea alla protezione civile
@@ -912,7 +1127,25 @@ Utilizzazione estranea alla protezione civile
 Le costruzioni di protezione possono essere utilizzate per scopi estranei alla protezione civile soltanto a condizione che sia possibile renderle operative al più tardi
 immediatamente dopo la decisione di potenziare la protezione della popolazione in
 vista di un conflitto armato.
-Art. 39a38
+
+57
+58
+59
+
+16
+
+Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
+Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+(RU 2015 195).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+
+Protezione civile. O
+
+Art. 39a60
+
+520.11
 
 Soppressione di rifugi pubblici o impianti di protezione
 (art. 49 e 55 LPPC)
@@ -931,40 +1164,17 @@ Ripartizione dei costi
 lo 60 capoverso 2 LPPC.
 2 I Cantoni regolano la ripartizione dei costi tra loro e i Comuni.
 
-Capitolo 6:39 Sistemi d’informazione e protezione dei dati40
-Sezione 1: Sistema informatico centralizzato della protezione civile41
+Capitolo 6:61 Sistemi d’informazione e protezione dei dati62
+Sezione 1: Sistema informatico centralizzato della protezione civile63
 (art. 72 cpv. 1 LPPC)
 
 Art. 40a
 
 Organo responsabile
 
-L’Ufficio federale gestisce il Sistema informatico centralizzato della protezione
-civile (ZEZIS).
-
-37
-38
-39
-40
-41
-
-14
-
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
-Introdotto dal n. 7 dell’all. 36 dell’O del 16 dic. 2009 sui sistemi d’informazione militari,
-in vigore dal 1° gen. 2010 (RU 2009 6667).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-
-520.11
-
-Ordinanza
-
-Art. 40b42
+L’UFPP gestisce il Sistema informatico centralizzato della protezione civile
+(ZEZIS).
+Art. 40b64
 
 Dati registrati nel sistema ZEZIS
 
@@ -973,16 +1183,36 @@ Art. 40c
 
 Raccolta dei dati
 
-L’Ufficio federale raccoglie i dati per il sistema ZEZIS presso il Comando del
-reclutamento e le persone soggette all’obbligo di prestare servizio di protezione
-civile.
+L’UFPP raccoglie i dati per il sistema ZEZIS presso il Comando del reclutamento e
+le persone soggette all’obbligo di prestare servizio di protezione civile.
+
+60
+61
+62
+63
+64
+
+Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
+Introdotto dal n. 7 dell’all. 36 dell’O del 16 dic. 2009 sui sistemi d’informazione militari,
+in vigore dal 1° gen. 2010 (RU 2009 6667).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+
+17
+
+520.11
 Art. 40d
+
+Protezione della popolazione e protezione civile
 
 Comunicazione dei dati
 
-L’Ufficio federale trasmette i dati del sistema ZEZIS agli organi responsabili della
-protezione civile in seno ai Cantoni. I dati possono essere resi accessibili anche
-mediante procedura di richiamo.
+L’UFPP trasmette i dati del sistema ZEZIS agli organi responsabili della protezione
+civile in seno ai Cantoni. I dati possono essere resi accessibili anche mediante procedura di richiamo.
 Art. 40e
 
 Conservazione dei dati
@@ -990,14 +1220,14 @@ Conservazione dei dati
 I dati personali del sistema ZEZIS sono conservati per dieci anni a decorrere dal
 proscioglimento dall’obbligo di prestare servizio di protezione civile.
 
-Sezione 2: 43 Sistema di amministrazione dei corsi
+Sezione 2: 65 Sistema di amministrazione dei corsi
 (art. 72 cpv. 1bis LPPC)
 
 Art. 40f
 
 Organo responsabile
 
-L’Ufficio federale gestisce il sistema di amministrazione dei corsi.
+L’UFPP gestisce il sistema di amministrazione dei corsi.
 Art. 40g
 
 Dati registrati nel sistema di amministrazione dei corsi
@@ -1007,8 +1237,8 @@ Art. 40h
 
 Raccolta dei dati
 
-L’Ufficio federale raccoglie i dati per il sistema di amministrazione dei corsi presso
-gli uffici cantonali responsabili della protezione civile e presso i partecipanti.
+L’UFPP raccoglie i dati per il sistema di amministrazione dei corsi presso gli uffici
+cantonali responsabili della protezione civile e presso i partecipanti.
 Art. 40i
 
 Conservazione dei dati
@@ -1016,141 +1246,237 @@ Conservazione dei dati
 I dati personali del sistema di amministrazione dei corsi sono conservati per dieci
 anni a partire dalla fine del corso.
 
-42
-43
+Sezione 3:66 Valutazione degli oggetti assistita dall’ordinatore per la
+protezione delle infrastrutture critiche
+Art. 40j
+
+Organo responsabile e scopo
+
+L’UFPP gestisce il sistema d’informazione «Valutazione degli oggetti assistita
+dall’ordinatore nell’ambito della protezione delle infrastrutture critiche» (COBE
+PIC). In esso vengono registrati costruzioni e impianti che a livello di oggetto sono
+stati identificati come infrastrutture critiche.
+
+65
+66
+
+18
 
 Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
+Introdotta dal n. I dell’O del 30 nov. 2011 (RU 2011 5903). Nuovo testo giusta il n. I
+dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
 
-15
+Protezione civile. O
+
+Art. 40k
+
+520.11
+
+Dati registrati nel sistema COBE PIC
+
+Nel sistema COBE PIC sono registrati i dati seguenti:
+a.
+
+nome, indirizzo aziendale, numero telefonico aziendale, coordinate, altitudine e superficie dell’oggetto critico;
+
+b.
+
+nome, indirizzo aziendale, e-mail aziendale e numero telefonico aziendale
+del gestore dell’oggetto;
+
+c.
+
+cognome, nome, datore di lavoro, funzione professionale, indirizzo aziendale, e-mail aziendale e numero telefonico aziendale della persona incaricata
+della sicurezza;
+
+d.
+
+nome, indirizzo aziendale, e-mail aziendale e numero telefonico aziendale
+del proprietario dell’oggetto;
+
+e.
+
+cognome, nome, indirizzo aziendale, e-mail aziendale e numero telefonico
+aziendale dell’interlocutore del comitato d’esperti;
+
+f.
+
+cognome, nome, indirizzo aziendale, e-mail aziendale, numero telefonico
+aziendale della persona che ha fornito le informazioni dettagliate sull’oggetto.
+
+Art. 40l
+
+Acquisizione dei dati
+
+L’UFPP acquisisce i dati per il sistema COBE PIC presso i gestori di infrastrutture
+critiche, le associazioni e gli organi federali e cantonali competenti. I gestori e le
+associazioni non sono obbligati a fornire i dati.
+Art. 40m
+
+Comunicazione dei dati
+
+L’UFPP comunica i dati del sistema COBE PIC ai gestori delle infrastrutture critiche, alle associazioni e agli organi cantonali e federali responsabili delle infrastrutture critiche.
+Art. 40n
+
+Conservazione dei dati
+
+1 I dati inerenti alle persone fisiche registrati nel sistema COBE PIC sono conservati
+
+almeno fintantoché la relativa persona esercita la sua funzione nell’ambito della
+protezione delle infrastrutture critiche, ma al massimo per due anni dopo l’esercizio
+della funzione.
+2 I dati inerenti agli oggetti registrati nel sistema COBE PIC sono conservati almeno
+
+fintantoché il relativo oggetto è considerato infrastruttura critica, ma al massimo per
+quattro anni a partire dal momento in cui non è più considerato tale.
+
+19
 
 520.11
 
 Protezione della popolazione e protezione civile
 
-Sezione 3:44 Comunicazione delle valutazioni relative all’istruzione
-Art. 40j
+Sezione 4: Comunicazione delle valutazioni relative all’istruzione67
+Art. 40o68
 
 Valutazione
 
 Al termine dell’istruzione, le persone che partecipano a corsi d’istruzione della
-Confederazione della durata di almeno cinque giorni, sono valutate relativamente
+Confe-derazione della durata di almeno cinque giorni, sono valutate relativamente
 alla loro idoneità per funzioni di quadro o di specialista.
-Art. 40k
+Art. 40p69
+L’UFPP mette a disposizione degli organi cantonali competenti per l’istruzione le
+valutazioni di cui all’articolo 40o.
 
-Comunicazione dei risultati della valutazione
+Capitolo 6a:70 Disposizione penale
+(art. 69 LPPC)
 
-L’Ufficio federale mette a disposizione degli organi cantonali competenti per
-l’istruzione le valutazioni di cui all’articolo 40j.
+Art. 40q
+Le infrazioni agli articoli 7 e 8 della presente ordinanza sono punibili ai sensi
+dell’articolo 69 LPPC.
 
-Capitolo 7:45 Disposizioni finali
+Capitolo 7:71 Disposizioni finali
 Art. 41
 
 Esecuzione, emanazione di prescrizioni, controlli
 (art. 75 cpv. 2 LPPC)
 
-1 L’Ufficio federale è incaricato dell’esecuzione della presente ordinanza, sempre
+1 L’UFPP è incaricato dell’esecuzione della presente ordinanza, sempre che detta
 
-che detta esecuzione non incomba ai Cantoni e ai Comuni.
+esecuzione non incomba ai Cantoni e ai Comuni.
 2 Nella misura in cui non è stata affidata al Dipartimento, l’emanazione delle neces-
 
-sarie prescrizioni di natura giuridica, tecnica e amministrativa compete all’Ufficio
-federale.
-3 Nell’ambito della protezione civile, all’Ufficio federale è data facoltà di controllare
+sarie prescrizioni di natura giuridica, tecnica e amministrativa compete all’UFPP.
+3 Nell’ambito
 
+della protezione civile, all’UFPP è data facoltà di controllare
 l’esecuzione da parte dei Cantoni e Comuni.
+
+67
+68
+69
+70
+71
+
+20
+
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
+Originario art. 40j.
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
+Originario Cap. 6.
+
+Protezione civile. O
+
 Art. 42
+
+520.11
 
 Diritto previgente: abrogazione
 
 Sono abrogate:
-
-44
-45
-46
-47
-48
-49
-50
-
-16
-
 a.
 
-l’ordinanza del 19 ottobre 199446 sulla protezione civile;
+l’ordinanza del 19 ottobre 199472 sulla protezione civile;
 
 b.
 
-l’ordinanza del 29 novembre 199647 concernente il personale di riserva della
+l’ordinanza del 29 novembre 199673 concernente il personale di riserva della
 protezione civile;
 
 c.
 
-l’ordinanza del 19 ottobre 199448 concernente il calcolo forfettario dei sussidi federali per la protezione civile;
+l’ordinanza del 19 ottobre 199474 concernente il calcolo forfettario dei sussidi federali per la protezione civile;
 
 d.
 
-l’ordinanza del 27 novembre 197849 sull’edilizia di protezione civile;
+l’ordinanza del 27 novembre 197875 sull’edilizia di protezione civile;
 
 e.
 
-l’ordinanza del 19 ottobre 199450 concernente il campo e il grado di protezione delle costruzioni di protezione civile;
-Introdotta dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
-Originario Cap. 6.
-[RU 1994 2646, 1997 2779 n. II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 cpv. 1,
-2002 723 all. 2 n. 6]
-[RU 1997 199, 1999 1380]
-[RU 1994 2739, 1996 208 art. 3 lett. a, 1998 2831]
-[RU 1978 1896, 1985 1672, 1992 1198, 1994 2671]
-[RU 1994 2676]
-
-520.11
-
-Ordinanza
+l’ordinanza del 19 ottobre 199476 concernente il campo e il grado di protezione delle costruzioni di protezione civile;
 
 f.
 
-l’ordinanza del 19 ottobre 199451 concernente le classi di funzione e il soldo
+l’ordinanza del 19 ottobre 199477 concernente le classi di funzione e il soldo
 nella protezione civile;
 
 g.
 
-l’ordinanza del 19 ottobre 199452 sui controlli nella protezione civile;
+l’ordinanza del 19 ottobre 199478 sui controlli nella protezione civile;
 
 h.
 
-l’ordinanza del 19 ottobre 199453 concernente l’esonero dal servizio di protezione civile;
+l’ordinanza del 19 ottobre 199479 concernente l’esonero dal servizio di protezione civile;
 
 i.
 
-l’ordinanza del 19 ottobre 199454 sull’elenco del materiale della protezione
+l’ordinanza del 19 ottobre 199480 sull’elenco del materiale della protezione
 civile.
 
+Art. 42a81
+
+Disposizione transitoria della modifica del 17 dicembre 2014
+
+L’attuazione dell’articolo 6d avviene a tappe conformemente agli adattamenti tecnici
+del sistema PISA, ma al più tardi entro il 30 giugno 2017.
 Art. 43
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-51
-52
-53
-54
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
 
+[RU 1994 2646, 1997 2779 n. II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 cpv. 1,
+2002 723 all. 2 n. 6]
+[RU 1997 199, 1999 1380]
+[RU 1994 2739, 1996 208 art. 3 lett. a, 1998 2831]
+[RU 1978 1896, 1985 1672, 1992 1198, 1994 2671]
+[RU 1994 2676]
 [RU 1994 2683, 1998 2624, 1999 1235]
 [RU 1994 2688, 1998 2678]
 [RU 1994 2741, 1995 787, 1998 220]
 [RU 1994 2763, 1998 2832, 2001 1899]
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
 
-17
+21
 
 520.11
 
 Protezione della popolazione e protezione civile
 
-Allegato 155
+Allegato 182
 (art. 40b)
 
 Dati contenuti nel sistema ZEZIS
@@ -1207,19 +1533,19 @@ Incorporazione, grado, funzione, istruzione e servizi
 20. Raccomandazione per una funzione di quadro
 21. Scuola
 22. Corso: data d’entrata in servizio
-23. Corso: data di licenziamento
-55
+82
 
-18
+22
 
 Originario all. Introdotto dal n. 7 dell’all. 36 dell’O del 16 dic. 2009 sui sistemi
 d’informazione militari (RU 2009 6667). Nuovo testo giusta il n. II cpv. 1 dell’O del
 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
 
-Ordinanza
+Protezione civile. O
 
 520.11
 
+23. Corso: data di licenziamento
 24. Luogo d’entrata in servizio
 25. Sport: punteggio
 26. Distinzione sportiva
@@ -1233,13 +1559,13 @@ Dati medici
 33. Cecità notturna
 34. Ambliopia
 
-19
+23
 
 520.11
 
 Protezione della popolazione e protezione civile
 
-Allegato 256
+Allegato 283
 (art. 40g)
 
 Dati contenuti nel sistema di amministrazione dei corsi
@@ -1297,14 +1623,14 @@ Dati relativi ai corsi
 21. Indirizzo di corrispondenza
 22. Indirizzo di fatturazione
 23. Categoria di alloggio
-56
+83
 
-20
+24
 
 Introdotto dal n. II cpv. 2 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5903).
 
-Ordinanza
+Protezione civile. O
 
 520.11
 
@@ -1321,10 +1647,10 @@ Valutazioni
 33. Valutazione del corso
 34. Soddisfazione dei clienti
 
-21
+25
 
 520.11
 
-22
+26
 
 Protezione della popolazione e protezione civile

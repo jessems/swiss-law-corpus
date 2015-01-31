@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/758"
 title: "Ordonnance du 5 décembre 2003 sur la protection civile (OPCi)"
 short: "OPCi"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20130101-fr-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20150201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection civile
 520.11
 
 (OPCi)
-du 5 décembre 2003 (Etat le 1er janvier 2013)
+du 5 décembre 2003 (Etat le 1er février 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 75, al. 1, de la loi du 4 octobre 2002 sur la protection de la population
@@ -25,10 +25,12 @@ arrête:
 
 Chapitre 1
 Section 1
-Art. 1
 
 Obligation de servir dans la protection civile
 Principes
+
+Art. 1
+
 Service volontaire dans la protection civile
 (art. 15 LPPCi)
 
@@ -90,14 +92,14 @@ d’autres membres des organisations partenaires indispensables lors d’interve
 
 2 La demande de libération anticipée doit être adressée par les organisations parte-
 
-naires à l’autorité cantonale responsable de la protection civile, conformément aux
-instructions de l’Office fédéral de la protection de la population (office fédéral) qui
-précisent quelles sont les professions pouvant user de ce droit. Il convient d’annexer
-à la demande l’accord de la personne astreinte à servir dans la protection civile (personne astreinte).
+naires à l’autorité cantonale responsable de la protection civile. A cette demande
+sera joint l’accord de la personne astreinte à servir dans la protection civile (personne astreinte). L’Office fédéral de la protection de la population (OFPP) fixe les
+conditions d’une libération anticipée et désigne les professions représentées dans les
+organisations partenaires.7
 3 Les personnes qui ne sont plus nécessaires aux organisations partenaires sont réin-
 
 tégrées dans la protection civile.
-Art. 37
+Art. 38
 
 Exclusion
 (art. 21 LPPCi)
@@ -128,9 +130,12 @@ concernée, l’autorité cantonale responsable de la protection civile peut dem
 rapports de police à son sujet.
 
 7
+8
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5903).
 
@@ -138,56 +143,65 @@ Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
 
 Ordonnance
 
+Art. 3a9
+
+Personnel des offices cantonaux et communaux responsables
+de la protection civile
+
+Le personnel des offices cantonaux et communaux responsables de la protection
+civile visé à l’art. 1a, al. 3, de la loi du 25 septembre 1952 sur les allocations pour
+perte de gain10 englobe les personnes suivantes, qu’elles soient liées à une collectivité publique par des rapports de travail à plein temps ou à temps partiel:
+a.
+
+les commandants de la protection civile et leurs suppléants;
+
+b.
+
+les instructeurs de la protection civile.
+
 Section 2
 
-Solde8
+Solde11
 (art. 22 LPPCi)
 
 Art. 4
 
-…9
+…12
 
 1 Donnent droit à la solde:
 
-a.10 les services accomplis dans le cadre de la protection civile suite à une
-convocation aux termes des art. 27 et 27a LPPCi;
+a.13 les services accomplis dans le cadre de la protection civile suite à une convocation aux termes des art. 27 et 27a LPPCi;
 b.
 
 les services accomplis dans le cadre de la protection civile aux termes des
-art. 33 à 37 LPPCi11;
+art. 33 à 37 LPPCi14;
 
 c.
 
 les services d’instruction selon l’art. 39, al. 2 LPPCi.
 
-2 Les montants de la solde sont calculés selon les grades; ils évoluent dans les limi-
+2 Les montants de la solde sont calculés selon les grades; ils évoluent dans les li-
 
-tes de la solde militaire. Le Département fédéral de la défense, de la protection de la
-population et des sports (département) fixe les fonctions, les grades et les montants
-de la solde.12
+mites de la solde militaire. Le Département fédéral de la défense, de la protection de
+la population et des sports (département) fixe les fonctions, les grades et les montants de la solde.15
 3 La personne astreinte a droit à la solde pour un jour si elle effectue au moins huit
 heures de service. La personne libérée du service à titre anticipé a droit à la solde
 jusqu’au jour de sa libération inclus.
 4 La solde due pour des services accomplis dans le cadre de la protection civile en
 
 vertu d’une seule et même disposition de la LPPCi et dont la durée est d’au moins
-deux heures consécutives chacun est versée à la fin de l’année civile; huit heures ou
-un reste d’au moins deux heures donnent droit à une solde journalière.13
-5 Toute personne bénéficiant d’un congé au sens de l’art. 10 ou d’un congé durant le
 
-week-end a droit à la solde.
-6 Toute personne libérée pendant un congé a droit à la solde jusqu’au jour de l’entrée
-
-en congé inclus.
-7 Le droit à la solde s’éteint une année après la fin du service concerné.
-
-8
 9
 10
 11
 12
 13
+14
+15
 
+Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+RS 834.1
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5903).
 Abrogé selon le ch. I de l’O du 30 nov. 2011, avec effet au le 1er janv. 2012
@@ -198,8 +212,6 @@ Nouvelle expression selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis l
 1er janv. 2012 (RO 2011 5903). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5903).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
 
 3
 
@@ -207,9 +219,19 @@ Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
 
 Protection de la population et protection civile
 
+deux heures consécutives chacun est versée à la fin de l’année civile; huit heures ou
+un reste d’au moins deux heures donnent droit à une solde journalière.16
+5 Toute personne bénéficiant d’un congé au sens de l’art. 10 ou d’un congé durant le
+
+week-end a droit à la solde.
+6 Toute personne libérée pendant un congé a droit à la solde jusqu’au jour de l’entrée
+
+en congé inclus.
+7 Le droit à la solde s’éteint une année après la fin du service concerné.
+
 Chapitre 2
 
-Convocation et contrôles
+Convocation et tâches de contrôle17
 
 Art. 5
 
@@ -224,7 +246,7 @@ Accomplissement de services d’instruction
 
 Le service d’instruction est considéré comme accompli lorsque la personne astreinte
 a effectué 90 % de la période d’instruction prévue au programme d’instruction.
-Art. 6a14
+Art. 6a18
 
 Ajournement de services d’instruction
 (art. 38, al. 4, LPPCi)
@@ -239,16 +261,117 @@ l’ajournement de son service.
 2 L’autorité chargée de la convocation statue sur les demandes.
 3 Tant que l’ajournement n’a pas été accordé, l’obligation d’entrer en service subsiste.
 
-Art. 6b15
+Art. 6b19
+
+Communication et contrôle des travaux de remise en état
+(art. 27, al. 2bis, 28, al. 7 et 73, al. 1, LPPCi)
+
+1 Lorsque des travaux de remise en état ne peuvent pas être achevés trois mois après
+
+l’événement, les cantons communiquent à l’OFPP les informations suivantes:
+
+16
+17
+18
+19
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5903).
+Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+Introduit par le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5903).
+Introduit par le ch. I de l’O du 30 nov. 2011 (RO 2011 5903). Nouvelle teneur selon le
+ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015 (RO 2015 195).
+
+520.11
+
+Ordonnance
+
+a.
+
+l’événement qui est à l’origine de ces travaux;
+
+b.
+
+la nature des travaux;
+
+c.
+
+les lieux et dates d’intervention.
+
+2 Les informations doivent être communiquées au plus tard deux mois avant le début
+
+de l’intervention. Exceptionnellement et pour des raisons motivées, ce délai peut être
+ramené à deux semaines.
+3 Si les travaux de remise en état ne correspondent pas au but et aux tâches de la
+
+protection civile, l’OFPP ordonne au canton concerné, au plus tard deux semaines
+après la réception de la communication, de ne pas effectuer l’intervention ou de
+procéder aux ajustements nécessaires. Exceptionnellement et pour des raisons motivées, ce délai peut être ramené à une semaine.
+4 En cas de non-respect du délai de trois ans fixé à l’art. 27, al. 2bis, LPPCi, l’OFPP
+
+ordonne au canton concerné, dans un délai de deux semaines après la réception de la
+communication, de ne pas effectuer l’intervention. Exceptionnellement et pour des
+raisons motivées, ce délai peut être ramené à une semaine.
+Art. 6c20
+
+Prolongation du délai ou de la durée maximale des travaux
+de remise en état
+(art. 27, al. 2bis, LPPCi)
+
+Sur demande motivée, l’OFPP peut octroyer une prolongation du délai ou de la
+durée maximale fixée à l’art. 27, al. 2bis, LPPCi si l’événement est d’une ampleur
+considérable.
+Art. 6d21
+
+Saisie des jours de service et contrôle des durées maximales
+(art. 28, al. 7, 72, al. 1ter, et 73, al. 1, LPPCi)
+
+1 Les cantons saisissent les jours de service dans le système d’information sur le
+
+personnel de l’armée et de la protection civile (SIPA).
+2 Les données doivent être saisies au plus tard au moment de la convocation et être
+
+mises à jour en permanence.
+3 En cas de dépassement d’une durée maximale fixée aux art. 25a, 27, al. 2bis, 27a,
+
+al. 2, et 33 à 36 LPPCi, l’OFPP ordonne au canton de ne pas convoquer les personnes astreintes en question.
+
+20
+21
+
+Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+
+5
+
+520.11
+Art. 6e22
+
+Protection de la population et protection civile
 
 Convocation en vue d’interventions
 (art. 27 et 27a LPPCi)
 
 Seules peuvent être convoquées en vue d’interventions les personnes astreintes qui
-ont suivi au moins l’instruction de base au sens de l’art. 33 LPPCi.
+ont suivi au moins l’instruction de base au sens de l’art. 33 LPPCi ou qui disposent
+d’une formation équivalente.
+Art. 6f23
+
+Convocation à des services d’instruction postérieurs
+à l’instruction de base
+(art. 33 à 37 LPPCi)
+
+Seules peuvent être convoquées à des services d’instruction postérieurs à l’instruction de base, les personnes astreintes qui ont suivi au moins l’instruction de base au
+sens de l’art. 33 LPPCi ou qui disposent d’une formation équivalente.
 Art. 7
 
-Obligation d’entrer en service16
+Obligation d’entrer en service24
 (art. 27, 27a et 38 LPPCi)
 
 En cas de convocation, la personne astreinte doit entrer en service conformément
@@ -260,25 +383,7 @@ Maladies et accidents survenant avant l’entrée en service
 Toute personne qui ne peut entrer en service pour des raisons de santé doit avertir,
 dans les plus brefs délais, l’autorité chargée de la convocation et lui envoyer son
 livret de service et un certificat médical sous pli fermé.
-
-14
-15
-16
-
-4
-
-Introduit par le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5903).
-Introduit par le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5903).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
-
-520.11
-
-Ordonnance
-
-Art. 917
+Art. 925
 Art. 10
 
 Congé
@@ -291,7 +396,28 @@ demande doit être motivée. Nul ne peut exiger un congé.
 3 Le responsable du service de protection civile statue sur les demandes écrites qui
 
 parviennent en cours de service.
-Art. 1118
+
+22
+23
+24
+25
+
+6
+
+Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5903).
+Abrogé par le ch. I de l’O du 30 nov. 2011, avec effet au le 1er janv. 2012
+(RO 2011 5903).
+
+520.11
+
+Ordonnance
+
+Art. 1126
 
 Prestations de service en faveur de l’employeur
 
@@ -314,42 +440,19 @@ techniques particulières.
 2 En cas de service effectué au sein de l’administration fédérale de la protection
 
 civile, la Confédération supporte la totalité des coûts.
-Art. 1319
+Art. 1327
 
 Communication des données
 
-L’office fédéral met à la disposition de l’autorité cantonale responsable de la protection civile les données du recrutement saisies dans le Système d’information central
-de la protection civile (SICEP).
+L’OFPP28 met à la disposition de l’autorité cantonale responsable de la protection
+civile les données du recrutement saisies dans le Système d’information central de la
+protection civile (SICEP).
 
-17
-18
-
-19
-
-Abrogé par le ch. I de l’O du 30 nov. 2011, avec effet au le 1er janv. 2012
-(RO 2011 5903).
-Nouvelle teneur selon l’art. 15 de l’O du 6 juin 2008 sur les interventions de la protection
-civile en faveur de la collectivité, en vigueur depuis le 1er juil. 2008 (RO 2008 2887, 2010
-3265).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
-
-5
-
-520.11
-
-Protection de la population et protection civile
-
-Chapitre 2a20
-Art. 13a
+Chapitre 2a29
 
 Instruction
 
-Instruction de base des personnes naturalisées
-(art. 33 LPPCi)
-
-Les personnes naturalisées suisses à partir de l’année durant laquelle elles atteignent
-l’âge de 26 ans accomplissent l’instruction de base trois ans au plus après le recrutement.
+Art. 13a30
 Art. 13b
 
 Désaffectation de centres d’instruction de la protection civile
@@ -362,23 +465,47 @@ locaux tient compte de manière appropriée de l’amortissement de l’immeuble
 
 vent être entièrement remboursées.
 
+26
+
+27
+28
+29
+30
+
+Nouvelle teneur selon l’art. 15 de l’O du 6 juin 2008 sur les interventions de la protection
+civile en faveur de la collectivité, en vigueur depuis le 1er juil. 2008 (RO 2008 2887, 2010
+3265).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5903).
+Nouvelle expression selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le
+1er fév. 2015 (RO 2015 195). Il a été tenu compte de cette mod. dans tout le texte.
+Introduit par le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5903).
+Abrogé par le ch. I de l’O du 17 déc. 2014, avec effet au 1er fév. 2015 (RO 2015 195).
+
+7
+
+520.11
+
+Protection de la population et protection civile
+
 Chapitre 3
 
 Matériel
 
-Art. 1421
+Art. 1431
 
 Matériel relevant de la compétence de la Confédération
 (art. 43 LPPCi)
 
-1 L’office fédéral est responsable de l’acquisition, du financement et du remplace-
+1 L’OFPP est responsable de l’acquisition, du financement et du remplacement du
 
-ment du matériel visé à l’art. 43 LPPCi. Il édicte les instructions requises.
+matériel visé à l’art. 43 LPPCi. Il édicte les instructions requises.
 2 Les cantons règlent la distribution du matériel à la protection civile.
 3 Le matériel devient la propriété du destinataire. Celui-ci veille à ce que les pres-
 
 criptions de sécurité soient respectées.
-4 L’office fédéral gère le matériel visé à l’al. 1 prêté aux cantons pour l’instruction.
+4 L’OFPP gère le matériel visé à l’al. 1 prêté aux cantons pour l’instruction.
 5 Le matériel standardisé se compose:
 
 a.
@@ -389,47 +516,54 @@ b.
 
 du matériel additionnel requis pour le cas d’un conflit armé.
 
-Art. 14a22
+Art. 14a32
 
 Matériel relevant de la compétence des cantons
 (art. 43a LPPCi)
 
-L’office fédéral peut conclure des accords avec tous les cantons ou avec certains
-d’entre eux concernant la fourniture de prestations en rapport avec le matériel
-d’intervention et l’équipement personnel des personnes astreintes.
-
-20
-21
-22
-
-6
-
-Introduit par le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5903).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
-Introduit par le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5903).
-
-520.11
-
-Ordonnance
-
-Art. 15 et 1623
+L’OFPP peut conclure des accords avec tous les cantons ou avec certains d’entre eux
+concernant la fourniture de prestations en rapport avec le matériel d’intervention et
+l’équipement personnel des personnes astreintes.
+Art. 15 et 1633
 
 Chapitre 4
 Section 1
-Art. 17
 
 Ouvrages de protection
 Abris
-Nombre de places protégées24
+
+Art. 17
+
+Nombre de places protégées34
 (art. 46 LPPCi)
 
 1 Le nombre de places protégées à réaliser obligatoirement dans les nouveaux im-
 
 meubles est déterminé comme suit:
-a.25 pour les maisons d’habitation comptant au moins 38 pièces: deux places protégées pour trois pièces;
+a.35 pour les maisons d’habitation comptant au moins 38 pièces: deux places protégées pour trois pièces;
+31
+32
+33
+34
+35
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5903).
+Introduit par le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5903).
+Abrogés selon le ch. I de l’O du 30 nov. 2011, avec effet au le 1er janv. 2012
+(RO 2011 5903).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5903).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5903).
+
+520.11
+
+Ordonnance
+
 b.
 
 pour les hôpitaux, les homes pour personnes âgées et les établissements médico-sociaux: une place protégée par lit de patient.
@@ -459,32 +593,11 @@ les places protégées pour lesquelles des contributions de remplacement ont
 
 5 % des coûts de construction de l’immeuble, le nombre de places protégées est
 réduit proportionnellement. S’il reste alors moins de 25 places protégées, le propriétaire doit verser une contribution de remplacement conformément à l’art. 46, al. 1,
-LPPCi.26
-
-23
-24
-25
-26
-
-Abrogés selon le ch. I de l’O du 30 nov. 2011, avec effet au le 1er janv. 2012
-(RO 2011 5903).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
-
-7
-
-520.11
-
-Protection de la population et protection civile
-
+LPPCi.36
 6 Dans les communes ou les zones d’appréciation de moins de 1000 habitants, les
 
 cantons peuvent ordonner la réalisation d’abris également lorsque le nombre de
-pièces est inférieur à 38.27
+pièces est inférieur à 38.37
 Art. 18
 
 Exceptions
@@ -493,7 +606,7 @@ Exceptions
 
 truit. Cela s’applique en particulier aux bâtiments situés dans des zones spécialement
 menacées, par exemple dans des régions à forte densité de constructions ou très
-exposées aux incendies.28
+exposées aux incendies.38
 2 Les cantons peuvent en outre ordonner qu’aucun abri ne soit construit dans les
 
 bâtiments isolés dans lesquels des personnes ne séjournent que temporairement. Les
@@ -505,13 +618,30 @@ Abris communs
 1 Les cantons peuvent ordonner que les places protégées prescrites à l’art. 17, al. 1,
 
 let. a, prévues pour des bâtiments individuels, soient réunies en abris communs.
+36
+37
+38
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5903).
+Introduit par le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5903).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5903).
+
+9
+
+520.11
+
+Protection de la population et protection civile
+
 2 Les abris communs doivent être aménagés au plus tard trois ans après le début des
 
 travaux du premier projet de construction concerné.
 3 Une sûreté équivalant à la contribution de remplacement doit être versée avant le
 
 début de la construction de chaque bâtiment.
-Art. 2029
+Art. 2039
 
 Gestion de la construction d’abris et attribution à la population
 (art. 47, al. 1, LPPCi)
@@ -522,38 +652,20 @@ proximité de son domicile.
 2 Chaque canton définit une ou plusieurs zones d’appréciation pour la gestion de la
 
 construction d’abris et l’attribution des places protégées à la population résidante
-permanente, conformément aux prescriptions de l’office fédéral.
+permanente, conformément aux prescriptions de l’OFPP.
 3 Le besoin en places protégées dans une commune ou dans une zone d’appréciation
 
 est considéré comme couvert lorsqu’il existe, pour l’ensemble de la population
 résidante permanente de cette zone, des places protégées dans des abris qui répondent aux exigences minimales définies à l’art. 37. Les places protégées au sens de
 l’art. 17, al. 1, let. b, ne sont pas prises en compte dans le calcul.
-
-27
-28
-29
-
-8
-
-Introduit par le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5903).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
-
-520.11
-
-Ordonnance
-
-Art. 2130
+Art. 2140
 
 Contributions de remplacement
 (art. 46 LPPCi)
 
-1 Les contributions de remplacement doivent être versées avant le début de la cons-
+1 Les contributions de remplacement doivent être versées au plus tard trois mois
 
-truction.
+après le début de la construction.41
 2 Elles se montent à 400 francs au moins et à 800 francs au plus par place protégée
 
 non construite. Les cantons fixent leur montant dans cette fourchette. Les montants
@@ -568,6 +680,12 @@ Affectation des contributions de remplacement
 
 1 Les contributions de remplacement doivent être affectées dans l’ordre suivant:
 
+39
+40
+41
+
+10
+
 a.
 
 à la réalisation, à l’équipement, à l’exploitation, à l’entretien et à la modernisation d’abris publics;
@@ -576,10 +694,21 @@ b.
 
 à la modernisation d’abris privés, pour autant que les propriétaires aient respecté leur obligation de diligence en matière d’abris;
 
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5903).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5903).
+Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+
+520.11
+
+Ordonnance
+
 c.
 
 à d’autres mesures de protection civile, en particulier au contrôle périodique
-des abris ou à l’acquisition de matériel de protection civile.31
+des abris ou à l’acquisition de matériel de protection civile.42
 
 2 Les cantons contrôlent la perception et l’utilisation des contributions de remplace-
 
@@ -601,23 +730,10 @@ au paiement n’est domiciliée en Suisse.
 
 a.
 
-30
-31
-
 à chaque fois qu’un acte officiel visant à fixer ou à recouvrer la contribution
 de remplacement est porté à la connaissance d’une personne tenue au paiement;
 
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
-
-9
-
-520.11
 b.
-
-Protection de la population et protection civile
 
 à chaque fois qu’une personne tenue au paiement de la contribution de remplacement reconnaît expressément la créance.
 
@@ -636,15 +752,81 @@ ans à compter de l’entrée en vigueur de la décision d’encaissement.
 3 Les créances relatives aux contributions de remplacement se prescrivent dans tous
 
 les cas par quinze ans à compter de l’entrée en vigueur de la décision d’encaissement.
-Art. 25
+Art. 2543
 
-Approbation des projets
+Approbation de projets d’abris
 
-1 Les cantons règlent l’approbation des projets de construction d’abris.
-2 L’approbation des projets d’abris à réaliser dans des immeubles appartenant à la
+1 Les cantons règlent l’approbation des projets d’abris.
+2 Ils examinent les projets de nouvelle construction ou de modernisation d’abris pour
 
-Confédération et des abris pour biens culturels incombe à l’office fédéral.
-Art. 2632
+biens culturels destinés aux archives cantonales et aux collections d’importance
+nationale et font parvenir à l’OFPP la demande d’approbation.
+3 L’OFPP approuve le projet si les conditions suivantes sont réunies:
+42
+43
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5903).
+Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+
+11
+
+520.11
+
+Protection de la population et protection civile
+
+a.
+
+l’espace requis pour les biens à entreposer est indispensable;
+
+b.
+
+l’emplacement de l’abri selon la carte des dangers est considéré comme sûr;
+et
+
+c.
+
+un plan d’urgence est disponible.
+
+Art. 25a44
+
+Prise en charge des frais supplémentaires dans le cas de projets
+d’abris pour biens culturels destinés aux archives cantonales et
+aux collections d’importance nationale
+(art. 71, al. 2bis, LPPCi)
+
+1 En
+
+même temps que la demande d’approbation, les cantons soumettent une
+demande de prise de charge des frais supplémentaires.
+
+2 Pour déterminer les frais supplémentaires reconnus, il y a lieu de déduire les coûts
+
+relatifs à une cave à la superficie et au volume semblables.
+3 L’OFPP peut calculer les frais supplémentaires de manière forfaitaire.
+4 Il approuve une partie seulement des frais supplémentaires ou rejette entièrement la
+
+demande de prise en charge:
+a.
+
+si la prise en charge a été requise ou déjà approuvée sur la base d’un autre
+acte; ou
+
+b.
+
+si les conditions et les charges assorties à l’approbation du projet n’ont pas
+été respectées.
+
+5 Le droit à la prise en charge des frais supplémentaires par la Confédération s’éteint
+
+si la réalisation du projet de construction ne commence pas dans les deux ans qui
+suivent l’approbation de la demande de prise en charge.
+6 La promesse de prise en charge des frais peut être prolongée pour deux années
+
+supplémentaires sur demande motivée adressée avant l’échéance du délai. Sont
+déterminantes les dispositions applicables au moment de la demande de prolongation.
+Art. 2645
 
 Equipement des abris
 (art. 46 LPPCi)
@@ -657,27 +839,15 @@ que si le département l’ordonne.
 2 Les propriétaires d’hôpitaux, de homes pour personnes âgées et d’établissements
 
 médico-sociaux sont tenus d’équiper leurs abris conformément aux prescriptions de
-l’office fédéral.
-3 Le matériel requis pour un séjour prolongé dans l’abri doit être entreposé dans le
+l’OFPP.
 
-bâtiment ou sur le terrain où se trouve l’abri.
-Art. 27
+44
+45
 
-Contrôles finaux des nouveaux abris, des abris modernisés
-et des abris pour biens culturels
+12
 
-1 Les cantons règlent les contrôles finaux des nouveaux abris, des abris modernisés
-
-et des abris pour biens culturels conformément aux instructions techniques de
-l’office fédéral qui décrivent les caractéristiques des abris.
-2 L’office fédéral contrôle les nouveaux abris, les abris modernisés et les abris pour
-
-biens culturels situés dans des immeubles appartenant à la Confédération.
-
-32
-
-10
-
+Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5903).
 
@@ -685,17 +855,28 @@ Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
 
 Ordonnance
 
-Art. 28
+3 Le matériel requis pour un séjour prolongé dans l’abri doit être entreposé dans le
+
+bâtiment ou sur le terrain où se trouve l’abri.
+Art. 2746
+
+Contrôles finaux lors de la construction ou de la modernisation
+d’abris, y compris pour biens culturels
+
+1 Les cantons règlent les contrôles finaux à effectuer lors de la construction ou de la
+modernisation d’abris.
+2 L’OFPP règle les contrôles finaux à effectuer lors de la construction ou de la
+
+modernisation d’abris pour biens culturels destinés aux archives cantonales ou aux
+collections d’importance nationale.
+Art. 2847
 
 Contrôles périodiques des abris
 
-1 Conformément aux prescriptions de l’office fédéral, les cantons contrôlent périodi-
-
-quement l’état de préparation au fonctionnement et l’entretien des abris, y compris
-des abris pour biens culturels, répondant aux exigences minimales.
-2 L’office fédéral contrôle périodiquement l’état de préparation au fonctionnement et
-
-l’entretien des abris, y compris des abris pour biens culturels, situés dans des immeubles appartenant à la Confédération.
+Conformément aux prescriptions de l’OFPP, les cantons contrôlent périodiquement
+l’état de préparation au fonctionnement et l’entretien des abris et des abris pour
+biens culturels destinés aux archives cantonales et aux collections d’importance
+nationale, pour autant que ces abris répondent aux exigences minimales.
 Art. 29
 
 Désaffectation
@@ -706,7 +887,7 @@ Désaffectation
 aux exigences minimales.
 2 Ils peuvent autoriser la désaffectation d’abris répondant aux exigences minimales,
 
-compte tenu des prescriptions de l’office fédéral, si:
+compte tenu des prescriptions de l’OFPP, si:
 a.
 
 ces abris entravent démesurément ou empêchent une transformation dans les
@@ -722,16 +903,36 @@ il y a un excédent de places protégées, ou si
 
 d.
 
-la modernisation occasionne des coûts excessifs.33
+la modernisation occasionne des coûts excessifs.48
 
-3 Si
+3 Si des abris publics répondant aux exigences minimales sont désaffectés, les con-
 
-des abris publics répondant aux exigences minimales sont désaffectés, les
-contributions fédérales perçues pour leur réalisation doivent être restituées.
+tributions fédérales perçues pour leur réalisation doivent être restituées.
+4 L’OFPP
 
-4 L’office fédéral statue sur les désaffectations d’abris situés dans des immeubles
+statue sur la désaffectation d’abris pour biens culturels destinés aux
+archives cantonales et aux collections d’importance nationale.49
 
-appartenant à la Confédération et d’abris pour biens culturels.
+46
+47
+48
+49
+
+Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5903).
+Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+
+13
+
+520.11
+
+Protection de la population et protection civile
+
 5 Si un abri est désaffecté sans autorisation, le canton fixe un délai au propriétaire
 
 pour le remettre en état aux fins de la protection civile. Si l’abri n’est pas remis en
@@ -741,37 +942,24 @@ Section 2
 
 Constructions protégées
 
-Art. 3034
+Art. 3050
 
 Planification des besoins, type, volume et affectation
 des constructions protégées
 (art. 52 LPPCi)
 
-L’office fédéral définit les orientations générales de la planification cantonale des
-besoins et édicte les instructions requises concernant le type, le volume et l’affectation des constructions protégées.
-
-33
-34
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
-
-11
-
-520.11
-
-Protection de la population et protection civile
-
-Art. 3135
+L’OFPP définit les orientations générales de la planification cantonale des besoins et
+édicte les instructions requises concernant le type, le volume et l’affectation des
+constructions protégées.
+Art. 3151
 
 Unités d’hôpital protégées et centres sanitaires protégés
 (art. 53 LPPCi)
 
 1 Les cantons prévoient des possibilités de soins et des lits dans des unités d’hôpital
 
-protégées et dans des centres sanitaires protégés pour au moins 0,6 % de la population résidante permanente.
+protégées et dans des centres sanitaires protégés pour au moins 0,6 % de la population résidante permanente. Si le taux de couverture en places pour patients descend
+au-dessous de 0,6 %, un délai de dix ans est accordé pour revenir à un taux de couverture de 0,6 %.52
 2 A la demande des cantons, la Confédération peut fournir des contributions finan-
 
 cières pour les unités d’hôpital protégées et les centres sanitaires protégés de sorte à
@@ -783,11 +971,32 @@ du canton ou la situation topographique ou logistique de l’objet l’exigent, 
 supérieur à 0,8 % de la population résidante permanente.
 4 Si, suite à la désaffectation d’une unité d’hôpital protégée ou d’un centre sanitaire
 
-protégé dans le cadre d’un projet de construction, le taux de couverture en places
-pour patients descend au-dessous de 0,6 % de la population résidante permanente, la
-compensation en nature doit être mentionnée dans la demande de désaffectation.
-Cette compensation doit avoir lieu dans le cadre du projet de construction et en
-relation avec la planification du Service sanitaire coordonné au niveau cantonal.
+protégé intervenant dans le cadre d’un projet de construction, le taux de couverture
+en places pour patients descend au-dessous de 0,6 %, la compensation en nature doit
+être mentionnée dans la demande de désaffectation. Cette compensation doit avoir
+lieu dans le cadre de la planification du Service sanitaire coordonné au niveau cantonal. Elle doit être réalisée au plus tard dans un délai de dix ans à compter de la
+désaffectation.53
+
+50
+51
+52
+53
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5903).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5903).
+Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+
+520.11
+
+Ordonnance
+
 Art. 32
 
 Constructions protégées combinées destinées aux gouvernements
@@ -795,67 +1004,72 @@ cantonaux
 
 Les constructions protégées combinées destinées aux gouvernements cantonaux sont
 soumises aux mêmes dispositions techniques et financières que les autres constructions protégées.
-Art. 33
+Art. 3354
 
-Approbation des projets
-(art. 51 LPPCi)
+Approbation de projets de constructions protégées
 
-1 Les cantons examinent les projets et font parvenir à l’office fédéral la demande
+1 Les cantons examinent les projets de constructions protégées et font parvenir à
 
-d’approbation en même temps que la demande de prise en charge des frais supplémentaires.
-2 L’office fédéral approuve les projets de nouvelles constructions, de modernisation,
-de modification, de changement d’affectation ou de désaffection des constructions
+l’OFPP la demande d’approbation.
+2 L’OFPP approuve les projets de nouvelles constructions, de modernisation, de
+
+modification, de changement d’affectation ou de désaffectation de constructions
 protégées.
-3 Il peut approuver une partie seulement des frais supplémentaires ou rejeter entiè-
+3 En cas de désaffectation, il désigne les équipements techniques qui doivent impéra-
 
-rement la demande de prise en charge:
+tivement être démontés.
+Art. 33a55
 
-35
+Prise en charge des frais supplémentaires lors de projets
+de constructions protégées
 
-12
+1 En
 
+même temps que la demande d’approbation, les cantons soumettent une
+demande de prise en charge des frais supplémentaires.
+
+2 L’OFPP peut calculer les frais supplémentaires de manière forfaitaire.
+3 Il approuve une partie seulement des frais supplémentaires ou rejette entièrement la
+
+demande de prise en charge:
 a.
 
-si la demande de prise en charge des frais supplémentaires contient des indications incorrectes ou incomplètes;
+si la prise en charge a été requise ou déjà approuvée sur la base d’un autre
+acte; ou
 
 b.
 
-s’il n’est pas possible de vérifier la demande au vu des documents fournis;
+si les conditions et les charges de l’approbation d’un projet n’ont pas été respectées.
 
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
+4 Le droit à la prise en charge des frais supplémentaires par la Confédération s’éteint
+
+si la réalisation du projet de construction ne commence pas dans les deux ans qui
+suivent l’approbation de la demande de prise en charge.
+5 La promesse de prise en charge des frais peut être prolongée pour deux années
+
+supplémentaires sur demande motivée adressée avant l’échéance du délai. Sont
+déterminantes les dispositions applicables au moment de la demande de prolongation.
+
+54
+55
+
+Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+
+15
 
 520.11
 
-Ordonnance
+Protection de la population et protection civile
 
-c.
-
-si une indemnité a été requise et approuvée pour le même objet sur la base
-d’un autre acte normatif;
-
-d.
-
-si les conditions et les charges n’ont pas été respectées; le non-respect doit
-être établi par une décision exécutoire.
-
-4 et 5 …36
-6 Le droit à la prise en charge des frais supplémentaires par la Confédération s’éteint
-
-lorsque la réalisation du projet de construction ne commence pas dans les deux ans
-suivant la promesse de prise en charge.
-7 Il est possible de renouveler une promesse de prise en charge des frais pour deux
-
-années supplémentaires sur demande motivée adressée avant l’échéance du délai. En
-l’occurrence, sont déterminantes les dispositions applicables au moment de la demande de prolongation.
 Art. 34
 
 Contrôles finaux des nouvelles constructions protégées
 et des constructions protégées modernisées
 
-1 L’office fédéral contrôle les nouvelles constructions protégées et celles qui ont été
-
-modernisées.
+1 L’OFPP contrôle les nouvelles constructions protégées et celles qui ont été modernisées.
 2 Il peut déléguer entièrement ou partiellement cette tâche aux cantons.
 
 Art. 35
@@ -865,25 +1079,23 @@ Contrôles périodiques des constructions protégées
 1 Les cantons contrôlent périodiquement l’état de préparation au fonctionnement et
 
 l’entretien des constructions protégées conformément aux instructions techniques de
-l’office fédéral qui décrivent la procédure y relative.
+l’OFPP qui décrivent la procédure y relative.
 2 Ils se chargent de l’entretien de la construction protégée combinée destinée à leur
 
-gouvernement et assurent son bon fonctionnement. L’office fédéral effectue des
-contrôles périodiques.
+gouvernement et assurent son bon fonctionnement. L’OFPP effectue des contrôles
+périodiques.
 Art. 36
 
 Contribution forfaitaire
 (art. 71, al. 3, LPPCi)
 
-1 L’office fédéral fixe le montant de la contribution forfaitaire annuelle destinée à
+1 L’OFPP fixe le montant de la contribution forfaitaire annuelle destinée à assurer
 
-assurer que les constructions protégées sont opérationnelles en cas de conflit armé.
+que les constructions protégées sont opérationnelles en cas de conflit armé.
 2 Si le contrôle périodique de la construction protégée met en évidence des défauts,
 
 le versement de la contribution forfaitaire peut être suspendu jusqu’à leur élimination.
-3 L’office fédéral peut refuser le versement de la contribution forfaitaire:
-
-36
+3 L’OFPP peut refuser le versement de la contribution forfaitaire:
 
 a.
 
@@ -893,21 +1105,53 @@ b.
 
 si les propriétaires ne respectent pas leurs obligations aux termes de l’art. 38;
 
-Abrogés par le ch. II 41 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
-
-13
-
-520.11
 c.
-
-Protection de la population et protection civile
 
 si les conditions et les charges ne sont pas respectées; le non-respect doit être
 établi par une décision exécutoire.
 
-4 et 5 …37
+4 et 5 …56
+
+Art. 36a57
+
+Equipements techniques des constructions protégées
+(art. 71, al. 2, LPPCi)
+
+1 Les équipements techniques des constructions protégées comprennent:
+
+56
+
+57
+
+16
+
+a.
+
+les installations électriques;
+
+b.
+
+les installations de chauffage, de ventilation et de climatisation;
+
+c.
+
+les installations sanitaires;
+
+d.
+
+le gros œuvre.
+
+Abrogés par le ch. II 41 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
+Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+
+520.11
+
+Ordonnance
+
+2 L’OFPP définit les composants des installations et du gros œuvre.
 
 Section 3
 
@@ -915,7 +1159,7 @@ Dispositions communes
 
 Art. 37
 
-Exigences minimales des nouveaux ouvrages de protection
+Exigences minimales relatives aux ouvrages de protection58
 (art. 56 LPPCi)
 
 1 Les nouveaux ouvrages de protection doivent garantir une protection minimale
@@ -939,16 +1183,16 @@ la pénétration des substances chimiques et des agents biologiques de combat.
 cas de modernisation des ouvrages de protection, les exigences prévues à
 l’al. 1, let. a, peuvent être réduites.
 
-3 L’office fédéral fixe dans des instructions techniques les exigences minimales
+3 L’OFPP fixe dans des instructions techniques les exigences minimales relatives à
 
-concernant l’équipement des ouvrages de protection.
+l’équipement et à la qualité des ouvrages de protection.59
 Art. 38
 
-Entretien38
+Entretien60
 (art. 48a LPPCi)
 
 Les propriétaires des ouvrages de protection veillent à l’entretien de ces derniers
-selon les prescriptions de l’office fédéral.
+selon les prescriptions de l’OFPP.
 Art. 39
 
 Utilisation à des fins étrangères à la protection civile
@@ -956,24 +1200,7 @@ Utilisation à des fins étrangères à la protection civile
 Les ouvrages de protection peuvent être utilisés à des fins étrangères à la protection
 civile à la condition qu’ils puissent être rendus opérationnels au plus tard immédiatement après la décision de renforcer la protection de la population pour cause de
 conflit armé.
-
-37
-
-38
-
-14
-
-Abrogés par le ch. II 41 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
-
-520.11
-
-Ordonnance
-
-Art. 39a39
+Art. 39a61
 
 Désaffectation d’abris publics ou de constructions protégées
 (art. 49 et 55 LPPCi)
@@ -981,10 +1208,32 @@ Désaffectation d’abris publics ou de constructions protégées
 Si des abris publics ou des constructions protégées sont désaffectés, le calcul de la
 contribution fédérale à rembourser tiendra compte de manière appropriée des amortissements.
 
+58
+59
+60
+61
+
+Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5903).
+Introduit par le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5903).
+
+17
+
+520.11
+
+Protection de la population et protection civile
+
 Chapitre 5
-Art. 40
 
 Responsabilité en cas de dommages
+
+Art. 40
+
 Répartition des coûts
 (art. 60, al. 2, LPPCi)
 
@@ -993,18 +1242,17 @@ Répartition des coûts
 ges conformément à l’art. 60, al. 2, LPPCi.
 2 Les cantons règlent la répartition des coûts entre eux et les communes.
 
-Chapitre 640 Systèmes d’information et protection des données41
+Chapitre 662 Systèmes d’information et protection des données63
 Section 1
-Système d’information central de la protection civile42
+Système d’information central de la protection civile64
 (art. 72, al. 1, LPPCi)
 
 Art. 40a
 
 Organe responsable
 
-L’office fédéral exploite le Système d’information central de la protection civile
-(SICEP).
-Art. 40b43
+L’OFPP exploite le Système d’information central de la protection civile (SICEP).
+Art. 40b65
 
 Données saisies dans le SICEP
 
@@ -1013,36 +1261,13 @@ Art. 40c
 
 Collecte des données
 
-L’office fédéral collecte les données destinées à être versées au SICEP auprès du
-commandement du recrutement et des personnes astreintes.
-
-39
-40
-41
-42
-43
-
-Introduit par le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5903).
-Introduit par le ch. 7 de l’annexe 36 à l’O du 16 déc. 2009 sur les systèmes d’information
-de l’armée, en vigueur depuis le 1er janv. 2010 (RO 2009 6667).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
-
-15
-
-520.11
+L’OFPP collecte les données destinées à être versées au SICEP auprès du commandement du recrutement et des personnes astreintes.
 Art. 40d
-
-Protection de la population et protection civile
 
 Communication des données
 
-L’office fédéral communique les données du SICEP aux offices cantonaux responsables de la protection civile. Il peut aussi donner accès en ligne aux données.
+L’OFPP communique les données du SICEP aux offices cantonaux responsables de
+la protection civile. Il peut aussi donner accès en ligne aux données.
 Art. 40e
 
 Conservation des données
@@ -1050,7 +1275,27 @@ Conservation des données
 Les données personnelles du SICEP sont conservées pendant dix ans à compter de la
 libération de l’obligation de servir dans la protection civile.
 
-Section 244
+62
+63
+64
+65
+
+18
+
+Introduit par le ch. 7 de l’annexe 36 à l’O du 16 déc. 2009 sur les systèmes d’information
+de l’armée, en vigueur depuis le 1er janv. 2010 (RO 2009 6667).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5903).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5903).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5903).
+
+520.11
+
+Ordonnance
+
+Section 266
 
 Système de gestion des cours
 (art. 72, al. 1bis, LPPCi)
@@ -1059,7 +1304,7 @@ Art. 40f
 
 Organe responsable
 
-L’office fédéral exploite le système de gestion des cours.
+L’OFPP exploite le système de gestion des cours.
 Art. 40g
 
 Données saisies dans le système de gestion des cours
@@ -1070,8 +1315,9 @@ Art. 40h
 
 Collecte des données
 
-L’office fédéral collecte, auprès des autorités cantonales responsables de la protection civile et auprès des participants, les données destinées à être versées au système
-de gestion des cours.
+L’OFPP collecte, auprès des autorités cantonales responsables de la protection civile
+et auprès des participants, les données destinées à être versées au système de gestion
+des cours.
 Art. 40i
 
 Conservation des données
@@ -1079,52 +1325,146 @@ Conservation des données
 Les données personnelles du système de gestion des cours sont conservées pendant
 dix ans à compter de la fin d’un cours.
 
-Section 345
-
-Communication des évaluations relatives à l’instruction
-
+Section 367
+Evaluation assistée par ordinateur des ouvrages pour la protection
+des infrastructures critiques
 Art. 40j
+
+Organe responsable et but
+
+L’OFPP exploite le système d’information «Evaluation assistée par ordinateur des
+ouvrages pour la protection des infrastructures critiques» (COBE PIC). Ce système
+recense les constructions et installations qui ont été identifiées comme constituant
+des infrastructures critiques.
+Art. 40k
+
+Données saisies dans le système COBE PIC
+
+Les données suivantes sont saisies dans le système COBE PIC:
+
+66
+67
+
+a.
+
+nom, adresse professionnelle, numéro de téléphone professionnel, coordonnées, altitude et superficie de l’ouvrage critique;
+
+b.
+
+nom, adresse professionnelle, adresse électronique professionnelle, numéro
+de téléphone professionnel de l’exploitant de l’ouvrage;
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5903).
+Introduite par le ch. I de l’O du 30 nov. 2011 (RO 2011 5903). Nouvelle teneur selon le
+ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015 (RO 2015 195).
+
+19
+
+520.11
+
+Protection de la population et protection civile
+
+c.
+
+nom, prénom, employeur, fonction professionnelle, adresse professionnelle,
+adresse électronique professionnelle, numéro de téléphone professionnel du
+délégué à la sécurité;
+
+d.
+
+nom, adresse professionnelle, adresse électronique professionnelle, numéro
+de téléphone professionnel du propriétaire de l’ouvrage;
+
+e.
+
+nom, prénom, adresse professionnelle, adresse électronique professionnelle,
+numéro de téléphone professionnel de l’interlocuteur du comité d’experts;
+
+f.
+
+nom, prénom, adresse professionnelle, adresse électronique professionnelle,
+numéro de téléphone professionnel de la personne qui a livré les données
+détaillées de l’ouvrage.
+
+Art. 40l
+
+Collecte des données
+
+L’OFPP recueille auprès des exploitants d’infrastructures critiques, des associations
+et des organes compétents de la Confédération et des cantons les données destinées à
+être saisies dans le système COBE PIC. Les exploitants et les associations ne sont
+pas tenus de lui fournir ces données.
+Art. 40m
+
+Communication des données
+
+L’OFPP transmet aux exploitants d’infrastructures critiques, aux associations et aux
+organes compétents de la Confédération et des cantons les données fournies par le
+système COBE PIC.
+Art. 40n
+
+Conservation des données
+
+1 Les données saisies dans le système COBE PIC qui concernent une personne
+
+physique sont conservées aussi longtemps que la personne concernée exerce une
+fonction en relation avec la protection d’infrastructures critiques, mais au plus
+pendant deux ans à compter de la date à laquelle elle a cessé de l’exercer.
+2 Les données saisies dans le système COBE PIC qui concernent un ouvrage sont
+
+conservées au moins aussi longtemps que l’ouvrage concerné est désigné comme
+infrastructure critique, mais au plus pendant quatre ans à compter de la date à
+laquelle cette désignation a été supprimée.
+
+Section 4
+
+Communication des évaluations relatives à l’instruction68
+
+Art. 40o69
 
 Evaluation
 
 Les personnes participant à un cours d’instruction de la Confédération d’au moins
 cinq jours seront, à la fin du cours, évaluées quant à leur aptitude à servir comme
 cadres ou comme spécialistes.
+68
+69
 
-44
-45
+20
 
-16
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5903).
-Introduit par le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5903).
+Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+Anciennement art. 40j.
 
 520.11
 
 Ordonnance
 
-Art. 40k
+Art. 40p70
+L’OFPP met l’évaluation au sens de l’art. 40o à la disposition des organes cantonaux
+responsables de l’instruction.
 
-Communication du résultat de l’évaluation
+Chapitre 6a71
 
-L’office fédéral met les évaluations visées à l’art. 40j à la disposition des autorités
-cantonales responsables de l’instruction.
+Disposition pénale
+(art. 69 LPPCi)
 
-Chapitre 746 Dispositions finales
+Art. 40q
+Les infractions aux art. 7 et 8 de la présente ordonnance sont punissables conformément à l’art. 69 LPPCi.
+
+Chapitre 772 Dispositions finales
 Art. 41
 
 Exécution, prescriptions et contrôles
 (art. 75, al. 2, LPPCi)
 
-1 L’office fédéral est chargé de l’exécution de la présente ordonnance dans tous les
+1 L’OFPP est chargé de l’exécution de la présente ordonnance dans tous les cas où
 
-cas où l’exécution des dispositions n’incombe pas aux cantons ou aux communes.
+l’exécution des dispositions n’incombe pas aux cantons ou aux communes.
 2 Si l’adoption des dispositions d’exécution n’a pas été confiée au département,
 
-l’office fédéral édicte les dispositions d’exécution nécessaires d’ordre juridique,
-administratif et technique.
+l’OFPP édicte les dispositions d’exécution nécessaires d’ordre juridique, administratif et technique.
 3 Il exerce une surveillance sur les cantons et les communes dans le domaine de la
 
 protection civile.
@@ -1134,87 +1474,104 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-46
-47
-48
-49
-50
-51
-52
-53
+70
+71
+72
+73
+74
+75
 
 a.
 
-l’ordonnance du 19 octobre 1994 sur la protection civile47;
+l’ordonnance du 19 octobre 1994 sur la protection civile73;
 
 b.
 
 l’ordonnance du 29 novembre 1996 concernant le personnel de réserve de la
-protection civile48;
+protection civile74;
 
 c.
 
-l’ordonnance du 19 octobre 1994 sur le calcul forfaitaire des subventions fédérales en matière de protection civile49;
+l’ordonnance du 19 octobre 1994 sur le calcul forfaitaire des subventions fédérales en matière de protection civile75;
 
 d.
 
-l’ordonnance du 27 novembre 1978 sur les constructions de protection civile50;
+l’ordonnance du 27 novembre 1978 sur les constructions de protection civile76;
 
-e.
-
-l’ordonnance du 19 octobre 1994 sur les normes d’efficacité des constructions de protection civile51;
-
-f.
-
-l’ordonnance du 19 octobre 1994 concernant les degrés de fonction et les
-montants de la solde dans la protection civile52;
-
-g.
-
-l’ordonnance du 19 octobre 1994 sur les contrôles de la protection civile53;
-
+Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
+Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
 Anciennement chap. 6.
 [RO 1994 2646, 1997 2779 ch. II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 al.1,
 2002 723 appendice 2 ch. 6]
 [RO 1997 199, 1999 1380]
 [RO 1994 2739, 1996 208 art. 3 let. a, 1998 2831]
-[RO 1978 1896, 1985 1672, 1992 1198, 1994 2671]
-[RO 1994 2676]
-[RO 1994 2683, 1998 2624, 1999 1235]
-[RO 1994 2688, 1998 2678]
 
-17
+21
 
 520.11
 
 Protection de la population et protection civile
 
+e.
+
+l’ordonnance du 19 octobre 1994 sur les normes d’efficacité des constructions de protection civile77;
+
+f.
+
+l’ordonnance du 19 octobre 1994 concernant les degrés de fonction et les
+montants de la solde dans la protection civile78;
+
+g.
+
+l’ordonnance du 19 octobre 1994 sur les contrôles de la protection civile79;
+
 h.
 
-l’ordonnance du 19 octobre 1994 concernant l’exemption du service de protection civile54;
+l’ordonnance du 19 octobre 1994 concernant l’exemption du service de protection civile80;
 
 i.
 
-l’ordonnance du 19 octobre 1994 concernant la liste du matériel de la protection civile55.
+l’ordonnance du 19 octobre 1994 concernant la liste du matériel de la protection civile81.
 
+Art. 42a82
+
+Disposition transitoire relative à la modification
+du 17 décembre 2014
+
+La mise en œuvre de l’art. 6d est effectuée par étapes, en fonction des adaptations
+techniques apportées au SIPA, mais doit avoir été achevée le 30 juin 2017 au plus
+tard.
 Art. 43
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-54
-55
+76
+77
+78
+79
+80
+81
+82
 
-18
+22
 
+[RO 1978 1896, 1985 1672, 1992 1198, 1994 2671]
+[RO 1994 2676]
+[RO 1994 2683, 1998 2624, 1999 1235]
+[RO 1994 2688, 1998 2678]
 [RO 1994 2741, 1995 787, 1998 220]
 [RO 1994 2763, 1998 2832, 2001 1899]
+Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 195).
 
 Ordonnance
 
 520.11
-Annexe 156
+Annexe 183
 (art. 40b)
 
 Données figurant dans le SICEP
@@ -1272,13 +1629,13 @@ Incorporation, grade, fonction, instruction et prestations
 21. Ecole
 22. Date d’entrée au cours
 23. Date de libération du cours
-56
+83
 
 Anciennement annexe unique. Introduite par le ch. 7 de l’annexe 36 à l’O du 16 déc. 2009
 sur les systèmes d’information de l’armée (RO 2009 6667). Nouvelle teneur selon le
 ch. II al. 1 de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5903).
 
-19
+23
 
 520.11
 
@@ -1297,12 +1654,12 @@ Données médicales
 33. Vision nocturne
 34. Vision stéréoscopique
 
-20
+24
 
 Ordonnance
 
 520.11
-Annexe 257
+Annexe 284
 (art. 40g)
 
 Données figurant dans le système de gestion des cours
@@ -1360,12 +1717,12 @@ Données concernant le cours
 21. Adresse de correspondance
 22. Adresse de facturation
 23. Catégorie de logement
-57
+84
 
 Introduite par le ch. II al. 2 de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5903).
 
-21
+25
 
 520.11
 
@@ -1384,4 +1741,4 @@ Evaluations
 33. Evaluation du cours
 34. Satisfaction de la clientèle
 
-22
+26
