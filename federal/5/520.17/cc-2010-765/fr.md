@@ -4,8 +4,8 @@ sr: "520.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/765"
 title: "Ordonnance du 20 octobre 2010 sur l'organisation des interventions en cas d'événement ABC et d'événement naturel (Ordonnance sur les interventions ABCN)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20130101-fr-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20150201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en cas d’événement ABC et d’événement naturel
 520.17
 
 (Ordonnance sur les interventions ABCN)
-du 20 octobre 2010 (Etat le 1er janvier 2013)
+du 20 octobre 2010 (Etat le 1er février 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection
@@ -115,7 +115,8 @@ le directeur de l’Office fédéral de la protection de la population (OFPP);
 
 c.
 
-le directeur de l’Office vétérinaire fédéral (OVF);
+le directeur de l’Office fédéral de la sécurité alimentaire et des affaires
+vétérinaires (OSAV)7;
 
 d.
 
@@ -132,7 +133,7 @@ le porte-parole du Conseil fédéral;
 g.
 
 le chef de l’Etat-major de la Délégation du Conseil fédéral pour la sécurité
-(EM Délséc);
+(EM Délséc)8;
 
 h.
 
@@ -155,14 +156,26 @@ l.
 le directeur général des douanes (DGD);
 
 m. le directeur de l’Office fédéral de l’agriculture (OFAG);
+n.
+
+7
+
+8
 
 2
 
-n.
-
 le délégué à l’approvisionnement économique du pays (AEP);
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+Cet Etat-major a été entretemps dissout.
+
+O sur les interventions ABCN
+
 o.
+
+520.17
 
 le président de l’organe directeur de la Coordination des transports en cas
 d’événement (CTE);
@@ -173,10 +186,7 @@ le directeur de l’Inspection fédérale de la sécurité nucléaire (IFSN);
 
 q.
 
-le directeur de l’Institut fédéral de recherches sur la forêt, la neige et le
-paysage (WSL);
-
-Ordonnance sur les interventions ABCN
+le directeur de l’Institut fédéral de recherches sur la forêt, la neige et le paysage (WSL);
 
 r.
 
@@ -185,8 +195,6 @@ le délégué du Conseil fédéral au Service sanitaire coordonné;
 s.
 
 un représentant de chaque conférence gouvernementale compétente.
-
-520.17
 
 2 Les tâches des membres de l’EMF ABCN sont les suivantes:
 
@@ -265,6 +273,11 @@ a.
 
 des installations de conduite et d’alarme et des technologies d’information et
 de communication;
+3
+
+520.17
+
+Protection de la population et protection civile
 
 b.
 
@@ -275,12 +288,7 @@ c.
 
 des éléments d’intervention civils et militaires.
 
-3
-
-520.17
 Art. 6
-
-Protection de la population et protection civile
 
 Présidence
 
@@ -312,7 +320,7 @@ le directeur de l’OFPP;
 
 c.
 
-le directeur de l’OVF;
+le directeur de l’OSAV;
 
 d.
 
@@ -357,6 +365,10 @@ Service d’état-major ABCN de l’EMF ABCN
 
 4
 
+O sur les interventions ABCN
+
+520.17
+
 a.
 
 il est le point de contact permanent des organes fédéraux et cantonaux compétents en matière d’événements ABCN;
@@ -365,10 +377,6 @@ b.
 
 il suit et évalue la situation en permanence, en étroite collaboration avec les
 offices concernés;
-
-Ordonnance sur les interventions ABCN
-
-520.17
 
 c.
 
@@ -396,7 +404,8 @@ il assure la convocation de l’EMF ABCN;
 
 b.
 
-il coordonne les éléments d’intervention civils et militaires disponibles jusqu’à ce que l’EMF ABCN soit prêt à intervenir;
+il coordonne les éléments d’intervention civils et militaires disponibles
+jusqu’à ce que l’EMF ABCN soit prêt à intervenir;
 
 c.
 
@@ -421,6 +430,69 @@ fédérale. Celle-ci peut recourir à des spécialistes appartenant en particuli
 offices représentés dans l’EMF ABCN.
 3 L’information de la population est convenue et coordonnée avec les cantons.
 
+Section 2a9
+Présentation électronique de la situation pour la protection
+de la population
+Art. 9a
+
+Organe responsable
+
+L’OFPP exploite le système d’information « Présentation électronique de la situation pour la protection de la population » (PES Protection de la population).
+
+9
+
+Introduite par le ch. 3 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+1er fév. 2015 (RO 2015 195).
+
+5
+
+520.17
+Art. 9b
+
+Protection de la population et protection civile
+
+Données saisies dans la PES Protection de la population
+
+Sont saisies dans la PES Protection de la population les données suivantes:
+a.
+
+le nom de l’organisation participant au suivi coordonné de la situation prioritaire pour la protection de la population (BREL);
+
+b.
+
+le nom, le prénom, l’adresse électronique professionnelle, le numéro de téléphone professionnel et le numéro de fax professionnel de l’interlocuteur désigné par l’organisation participant au suivi coordonné de la situation BREL;
+
+c.
+
+le nom et l’état de l’entreprise présentant pour la population un danger aigu
+de nature ABC ou technique;
+
+d.
+
+l’état d’une infrastructure en cas d’événement concernant la protection de la
+population.
+
+Art. 9c
+
+Collecte des données
+
+L’OFPP recueille les données destinées à la PES Protection de la population auprès
+des organes compétents des organisations qui participent au suivi coordonné de la
+situation BREL.
+Art. 9d
+
+Communication des données
+
+L’OFPP donne aux organisations qui participent au suivi coordonné de la situation
+BREL l’accès aux données fournies par la PES Protection de la population au moyen
+d’une procédure d’interrogation en ligne.
+Art. 9e
+
+Conservation des données
+
+Les données personnelles de la PES Protection de la population sont conservées
+pendant dix ans au plus.
+
 Section 3
 Dispositions particulières applicables aux événements entraînant
 une augmentation de la radioactivité
@@ -439,11 +511,11 @@ Tâches
 radioactivité, de proposer au Conseil fédéral, par l’intermédiaire du département
 compétent, les mesures qui s’imposent.
 
-5
+6
+
+O sur les interventions ABCN
 
 520.17
-
-Protection de la population et protection civile
 
 2 Dans ce contexte, les tâches de l’OFPP sont les suivantes:
 
@@ -502,7 +574,7 @@ Intervention
 
 En cas d’événement, l’EMF ABCN peut se charger de la coordination à la demande
 du Département fédéral de l'intérieur, du Département fédéral de l'économie, de la
-formation et de la recherche7 ou du Département fédéral de l'environnement, des
+formation et de la recherche10 ou du Département fédéral de l'environnement, des
 transports, de l'énergie et de la communication.
 Art. 14
 
@@ -512,23 +584,23 @@ Les offices fédéraux suivants gèrent un centre national d’assistance et d�
 et une ligne d’information d’urgence destinée à la population du pays:
 a.
 
-7
-
-6
+10
 
 l’OFSP, en cas d’événement impliquant des organismes pathogènes pour
 l’être humain;
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
-Ordonnance sur les interventions ABCN
+7
 
 520.17
 
+Protection de la population et protection civile
+
 b.
 
-l’OVF, en cas d’événement impliquant des organismes pathogènes pour les
-animaux;
+l’OSAV, en cas d’événement impliquant des organismes pathogènes pour
+les animaux;
 
 c.
 
@@ -591,6 +663,9 @@ Moyens
 
 Pour accomplir leurs tâches, les cantons disposent notamment des services et des
 moyens suivants:
+
+8
+
 a.
 
 l’OFPP, en cas d’événement impliquant des toxiques chimiques de combat
@@ -599,11 +674,10 @@ l’OFPP, en cas d’événement impliquant des toxiques chimiques de combat
 b.
 
 les éléments d’intervention du DDPS.
-7
+
+O sur les interventions ABCN
 
 520.17
-
-Protection de la population et protection civile
 
 Section 6
 Dispositions particulières applicables aux événements naturels
@@ -663,11 +737,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2011.
 
-8
+9
 
 520.17
 
-Ordonnance sur les interventions ABCN
+Protection de la population et protection civile
 
 Annexe 1
 (art. 11, al. 2, let. a)
@@ -702,18 +776,19 @@ Parmi les principaux facteurs de décision, il faut relever notamment:
 
 4.
 
+10
+
 Pour chacune des mesures de protection entrant principalement en ligne de
 compte, un seuil de dose est prévu. Si la dose prévisible est supérieure à la
 dose seuil, la mesure de protection prévue doit être prise dans la mesure où
 cela est possible et raisonnable. On tiendra compte à cet égard des facteurs
 de décision visés au ch. 3.
 
-9
-
 520.17
-5.
 
-Protection de la population et protection civile
+O sur les interventions ABCN
+
+5.
 
 Les doses seuils sont:
 Mesure de protection
@@ -790,32 +865,27 @@ Au cours de la phase aiguë, l’OFPP est responsable du calcul, du bilan et de
 la vérification des doses reçues par la population. Dans tous les autres cas,
 cette responsabilité incombe à l’OFSP.
 
-10
-
-Ordonnance sur les interventions ABCN
+11
 
 520.17
+
+Protection de la population et protection civile
+
 Annexe 2
 (art. 22)
 
 Abrogation et modification du droit en vigueur
 I
 L’ordonnance du 17 octobre 2007 relative à l’organisation d’intervention en cas
-d’augmentation de la radioactivité8 est abrogée.
+d’augmentation de la radioactivité11 est abrogée.
 II
 Les ordonnances ci-après sont modifiées comme suit:
-...9
-
-8
-9
-
-[RO 2007 4943, 2008 5747 annexe ch. 11].
-Les mod. peuvent être consultées au RO 2010 5395.
+...12
 
 11
-
-520.17
+12
 
 12
 
-Protection de la population et protection civile
+[RO 2007 4943, 2008 5747 annexe ch. 11].
+Les mod. peuvent être consultées au RO 2010 5395.
