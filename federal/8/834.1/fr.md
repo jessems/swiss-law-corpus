@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain (Loi sur les allocations pour perte de gain, LAPG)"
 short: "LAPG"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20150101-fr-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20150201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ en cas de service et de maternité
 834.1
 
 (Loi sur les allocations pour perte de gain, LAPG)1
-du 25 septembre 1952 (Etat le 1er janvier 2015)
+du 25 septembre 1952 (Etat le 1er février 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 59, al. 42, 61, al. 43, 116, al. 3 et 4, 1224 et 1235 de la Constitution6,7
@@ -69,30 +69,41 @@ Art. 1a13
 
 …14
 
-1 Les personnes qui font du service dans l’armée suisse ou dans le Service de la
+1 Les personnes qui effectuent un service dans l’armée suisse ou dans le Service de
 
-Croix-Rouge ont droit à une allocation pour chaque jour de solde.
+la Croix-Rouge ont droit à une allocation pour chaque jour de solde. Les employés
+suivants des administrations militaires de la Confédération et des cantons n’ont pas
+droit à cette allocation:
+a.
+
+les employés dont le service militaire a été prolongé;
+
+b.
+
+les employés qui se sont portés volontaires pour accomplir le service militaire;
+
+c.
+
+les employés qui font du service dans l’administration militaire.15
+
 2 Les personnes qui effectuent un service civil ont droit à une allocation pour chaque
 
 jour de service pris en compte conformément à la loi fédérale du 6 octobre 1995 sur
-le service civil15.
+le service civil16.
 2bis Les personnes recrutées selon la législation militaire suisse ont droit à une alloca-
 
-tion pour chaque jour de recrutement donnant droit à la solde.16
+tion pour chaque jour de recrutement donnant droit à la solde.17
 3 Les personnes qui effectuent un service de protection civile ont droit à une alloca-
 
 tion pour chaque jour entier pour lequel elles reçoivent la solde conformément à
-l’art. 22, al. 1, de la loi du 17 juin 1994 sur la protection civile17.
+l’art. 22, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection de la population
+et sur la protection civile (LPPCi)18. Les employés des autorités cantonales et communales responsables de la protection civile engagés dans le cadre d’interventions
+de la protection civile en faveur de la collectivité au sens de l’art. 27a LPPCi n’ont
+pas droit à cette allocation.19
 4 Les participants aux cours fédéraux et cantonaux pour moniteurs «Jeunesse et
 
-sport», au sens de l’art. 9 de la loi du 17 juin 2011 sur l’encouragement du sport18
+sport», au sens de l’art. 9 de la loi du 17 juin 2011 sur l’encouragement du sport20
 ainsi que les participants aux cours pour moniteurs de jeunes tireurs au sens de
-l’art. 64 de la loi fédérale du 3 février 1995 sur l’armée19 sont assimilés aux personnes désignées à l’al. 1.20
-5 Les personnes mentionnées aux al. 1 à 4 sont désignées dans la présente loi sous le
-
-terme de personnes qui font du service.
-Art. 2 et 321
-
 11
 
 12
@@ -102,11 +113,9 @@ Art. 2 et 321
 15
 16
 17
-
 18
 19
 20
-21
 
 2
 
@@ -120,31 +129,38 @@ des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
 FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Abrogé par le ch. 1 de la LF du 3 oct. 2003, avec effet au 1er juil. 2005 (RO 2005 1429;
 FF 2002 6998, 2003 1032 2595).
+Nouvelle teneur selon le ch. II 2 de la LF du 27 sept. 2013, en vigueur depuis le
+1er fév. 2015 (RO 2015 187; FF 2013 1875).
 RS 824.0
 Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
-[RO 1994 2626, 1995 1227 annexe ch. 9, 1996 1445 annexe ch. 14. RO 2003 4187
-art. 76 ch. 1]. Voir actuellement l’art. 22, al. 1, de la LF du 4 oct. 2002 sur la protection de
-la population et sur la protection civile (RS 520.1).
+RS 520.1
+Nouvelle teneur selon le ch. II 2 de la LF du 27 sept. 2013, en vigueur depuis le
+1er fév. 2015 (RO 2015 187; FF 2013 1875).
 RS 415.0
-RS 510.10
-Nouvelle teneur selon art. 34 ch. 4 de la LF du 17 juin 2011 sur l’encouragement du sport,
-en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
-Abrogés par le ch. 1 de la LF du 3 oct. 2003, avec effet au 1er juil. 2005 (RO 2005 1429;
-FF 2002 6998, 2003 1032 2595).
 
 L sur les allocations pour perte de gain
 
 834.1
 
+l’art. 64 de la loi fédérale du 3 février 1995 sur l’armée21 sont assimilés aux personnes désignées à l’al. 1.22
+4bis Le droit à une allocation s’éteint avec la perception d’une rente de vieillesse de
+l’assurance-vieillesse et survivants, mais au plus tard à l’âge donnant droit à une
+rente de vieillesse au sens de l’art. 21 de la loi fédérale du 20 décembre 1946 sur
+l’assurance-vieillesse et survivants (LAVS)23.24
+5 Les personnes mentionnées aux al. 1 à 4 sont désignées dans la présente loi sous le
+
+terme de personnes qui font du service.
+Art. 2 et 325
+
 II. Les diverses sortes d’allocations
-Art. 422
+Art. 426
 
 Allocation de base
 
 Toutes les personnes qui font du service ont droit à l’allocation de base.
-Art. 523
-Art. 624
+Art. 527
+Art. 628
 
 Allocation pour enfant
 
@@ -154,15 +170,47 @@ désigné à l’al. 2, qui n’a pas encore accompli sa 18e année. Pour les en
 un apprentissage ou des études, le droit à l’allocation dure jusqu’à l’accomplissement de leur 25e année.
 2 Donnent droit à l’allocation:
 
+21
+22
+23
+24
+25
+26
+27
+28
+29
+
 a.
 
 les enfants de la personne qui fait du service;
 
 b.
 
-les enfants recueillis par la personne qui fait du service dont elle assume gratuitement et durablement les frais d’entretien et d’éducation.25
+les enfants recueillis par la personne qui fait du service dont elle assume gratuitement et durablement les frais d’entretien et d’éducation.29
 
-Art. 726
+RS 510.10
+Nouvelle teneur selon art. 34 ch. 4 de la LF du 17 juin 2011 sur l’encouragement du sport,
+en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
+RS 831.10
+Introduit par le ch. II 2 de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015
+(RO 2015 187; FF 2013 1875).
+Abrogés par le ch. 1 de la LF du 3 oct. 2003, avec effet au 1er juil. 2005 (RO 2005 1429;
+FF 2002 6998, 2003 1032 2595).
+Nouvelle teneur selon le ch. I de la LF du 18 déc. 1998, en vigueur depuis le 1er juil. 1999
+(RO 1999 1571; FF 1998 3013).
+Abrogé par le ch. I de la LF du 18 déc. 1998, avec effet au 1er juil. 1999 (RO 1999 1571;
+FF 1998 3013).
+Nouvelle teneur selon le ch. I de la LF du 18 déc. 1968, en vigueur depuis le
+1er janv. 1969 (RO 1969 318; FF 1968 II 81).
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RO 1982 1676 1724 art. 1 al. 1;
+FF 1976 III 143).
+
+3
+
+834.1
+Art. 730
+
+Allocations pour perte de gain
 
 Allocation pour frais de garde
 
@@ -173,7 +221,7 @@ garde si elles établissent que des coûts supplémentaires pour de tels frais s
 moins.
 2 Le Conseil fédéral fixe le montant maximal de l’allocation et règle les modalités.
 
-Art. 827
+Art. 831
 
 Allocation d’exploitation
 
@@ -183,42 +231,15 @@ salariée un revenu supérieur à celui de leur activité indépendante, les per
 font du service et qui dirigent une entreprise en qualité de propriétaires, de fermiers
 ou d’usufruitiers, ou qui participent activement à la direction d’une entreprise
 comme associés d’une société en nom collectif, associés indéfiniment responsables
-22
-23
-24
-25
-
-26
-27
-
-Nouvelle teneur selon le ch. I de la LF du 18 déc. 1998, en vigueur depuis le 1er juil. 1999
-(RO 1999 1571; FF 1998 3013).
-Abrogé par le ch. I de la LF du 18 déc. 1998, avec effet au 1er juil. 1999 (RO 1999 1571;
-FF 1998 3013).
-Nouvelle teneur selon le ch. I de la LF du 18 déc. 1968, en vigueur depuis le
-1er janv. 1969 (RO 1969 318; FF 1968 II 81).
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RO 1982 1676 1724 art. 1 al. 1;
-FF 1976 III 143).
-Nouvelle teneur selon le ch. I de la LF du 18 déc. 1998, en vigueur depuis le
-1er janv. 2000 (RO 1999 1571; FF 1998 3013).
-Nouvelle teneur selon le ch. I de la LF du 6 mars 1959, en vigueur depuis le
-1er janv. 1960 (RO 1959 589; FF 1958 II 1349).
-
-3
-
-834.1
-
-Allocations pour perte de gain
-
 d’une société en commandite ou membres d’une autre communauté de personnes
 visant un but lucratif et ne possédant pas la personnalité juridique.
 2 Les personnes qui font du service et qui travaillent dans une exploitation agricole
 
 comme membres de la famille de l’exploitant peuvent prétendre à l’allocation d’exploitation s’il faut engager un remplaçant pendant qu’elles accomplissent un service
-d’une certaine durée. Le Conseil fédéral édicte les prescriptions de détail.28
+d’une certaine durée. Le Conseil fédéral édicte les prescriptions de détail.32
 
 III. Le calcul des allocations
-Art. 929
+Art. 933
 
 Allocation de base durant l’école de recrues et
 les périodes de service qui lui sont assimilées
@@ -235,12 +256,32 @@ de base est calculée conformément à l’art. 10.
 droit, pendant le nombre de jours de service civil équivalant à la durée d’une école
 de recrues, à 25 % du montant maximal de l’allocation totale. Il est tenu compte de
 l’accomplissement partiel d’une école de recrues. L’al. 2 est applicable par analogie.
+30
+31
+32
+33
+
+4
+
+Nouvelle teneur selon le ch. I de la LF du 18 déc. 1998, en vigueur depuis le
+1er janv. 2000 (RO 1999 1571; FF 1998 3013).
+Nouvelle teneur selon le ch. I de la LF du 6 mars 1959, en vigueur depuis le
+1er janv. 1960 (RO 1959 589; FF 1958 II 1349).
+Introduit par le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
+(RO 1976 57; FF 1975 I 1209).
+Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
+(RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+
+L sur les allocations pour perte de gain
+
+834.1
+
 4 Durant la formation de base dans la protection civile, l’allocation journalière de
 
 base s’élève à 25 % du montant maximal de l’allocation totale. L’al. 2 est applicable
 par analogie. Le Conseil fédéral édicte des dispositions pour les personnes qui font
 du service et ont accompli une formation militaire de base en tout ou en partie.
-Art. 1030
+Art. 1034
 
 Allocation de base durant les autres périodes de service
 
@@ -252,82 +293,45 @@ lière de base s’élève à 80 % du revenu moyen acquis avant le service. L’
 
 cation journalière de base correspond aux montants minimaux prévus à l’art. 16,
 al. 1 à 3.
-
-28
-29
-30
-
-4
-
-Introduit par le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
-(RO 1976 57; FF 1975 I 1209).
-Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
-(RO 2005 1429; FF 2002 6998, 2003 1032 2595).
-Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
-(RO 2005 1429; FF 2002 6998, 2003 1032 2595).
-
-L sur les allocations pour perte de gain
-
-Art. 1131
-
-834.1
+Art. 1135
 
 Calcul de l’allocation
 
 1 Le revenu moyen acquis avant l’entrée en service est le revenu déterminant pour le
 
-calcul des cotisations dues conformément à la loi du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)32. Le Conseil fédéral édicte des dispositions
-relatives au calcul de l’allocation et fait établir par l’Office fédéral des assurances
-sociales des tables dont l’usage est obligatoire et dont les montants sont arrondis à
-l’avantage de l’ayant droit.
+calcul des cotisations dues conformément à la LAVS36.37 Le Conseil fédéral édicte
+des dispositions relatives au calcul de l’allocation et fait établir par l’Office fédéral
+des assurances sociales des tables dont l’usage est obligatoire et dont les montants
+sont arrondis à l’avantage de l’ayant droit.
 2 Le Conseil fédéral peut édicter des dispositions particulières relatives au calcul des
 
 allocations revenant aux personnes qui font du service et qui, temporairement,
 n’avaient pas d’activité lucrative ou qui ne pouvaient exercer une telle activité en
 raison du service.
-Art. 1233
-Art. 1334
+Art. 1238
+Art. 1339
 
 Allocation pour enfant
 
 L’allocation pour enfant s’élève, pour chaque enfant, à 8 % du montant maximal de
 l’allocation totale.
-Art. 1435
-Art. 1536
 
-Allocation d’exploitation
-
-L’allocation d’exploitation s’élève à 27 % du montant maximum de l’allocation
-totale.
-Art. 1637
-
-Montant minimal et maximal
-
-1 Durant les services d’instruction de longue durée désignés par le Conseil fédéral et
-
-qui, selon le droit militaire, doivent être accomplis en dehors des services d’instruction ordinaires des formations en vue de l’obtention d’un grade supérieur ou d’une
-nouvelle fonction, l’allocation journalière totale ne peut être inférieure aux taux
-suivants du montant maximal prévu à l’art. 16a:
-
-31
-32
-33
 34
 35
 36
 37
+38
+39
 
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
-RS 831.10
-Abrogé par le ch. I de la LF du 6 mars 1959, avec effet au 1er janv. 1960 (RO 1959 589;
-FF 1958 II 1349).
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
-Abrogé par le ch. I de la LF du 18 déc. 1998, avec effet au 1er janv. 2000 (RO 1999 1571;
-FF 1998 3013).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
-(RO 1976 57; FF 1975 I 1209).
+RS 831.10
+Nouvelle teneur selon le ch. II 2 de la LF du 27 sept. 2013, en vigueur depuis le
+1er fév. 2015 (RO 2015 187; FF 2013 1875).
+Abrogé par le ch. I de la LF du 6 mars 1959, avec effet au 1er janv. 1960 (RO 1959 589;
+FF 1958 II 1349).
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 
@@ -337,6 +341,22 @@ Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er
 
 Allocations pour perte de gain
 
+Art. 1440
+Art. 1541
+
+Allocation d’exploitation
+
+L’allocation d’exploitation s’élève à 27 % du montant maximum de l’allocation
+totale.
+Art. 1642
+
+Montant minimal et maximal
+
+1 Durant les services d’instruction de longue durée désignés par le Conseil fédéral et
+
+qui, selon le droit militaire, doivent être accomplis en dehors des services d’instruction ordinaires des formations en vue de l’obtention d’un grade supérieur ou d’une
+nouvelle fonction, l’allocation journalière totale ne peut être inférieure aux taux
+suivants du montant maximal prévu à l’art. 16a:
 a.
 
 45 %, pour les personnes qui n’ont pas d’enfant;
@@ -388,32 +408,17 @@ maximal prévu à l’art. 16a.
 
 acquis avant le service ou le montant maximal prévu à l’art. 16a, mais uniquement
 jusqu’à concurrence des montants minimaux prévus aux al. 1 à 3.
-6 L’allocation totale comprend l’allocation de base prévue à l’art. 4 ainsi que les
-
-allocations pour enfant prévues à l’art. 6. L’allocation pour frais de garde et l’allocation d’exploitation s’ajoutent, sans réduction, à l’allocation totale.
-Art. 16a38
-
-Montant maximum de l’allocation totale
-
-1 Le montant maximum de l’allocation totale s’élève à 245 francs39 par jour.40
-2 Le Conseil fédéral peut adapter le montant maximum à l’évolution des salaires, à
-
-des intervalles d’au moins deux ans, dès le début d’une année et à condition que le
-niveau des salaires qui a déterminé la dernière adaptation ait subi, pendant ce temps,
-une modification d’au moins 12 %.
-
-38
-39
 
 40
+41
+42
 
 6
 
-Introduit par le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
+Abrogé par le ch. I de la LF du 18 déc. 1998, avec effet au 1er janv. 2000 (RO 1999 1571;
+FF 1998 3013).
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
 (RO 1976 57; FF 1975 I 1209).
-Montant selon art. 7 al. 1 de l’O 15 du 15 oct. 2014 sur les adaptations à l’évolution des
-salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le
-1er janv. 2015 (RO 2014 3335).
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 
@@ -421,7 +426,21 @@ L sur les allocations pour perte de gain
 
 834.1
 
-IIIa.41 L’allocation de maternité
+6 L’allocation totale comprend l’allocation de base prévue à l’art. 4 ainsi que les
+
+allocations pour enfant prévues à l’art. 6. L’allocation pour frais de garde et l’allocation d’exploitation s’ajoutent, sans réduction, à l’allocation totale.
+Art. 16a43
+
+Montant maximum de l’allocation totale
+
+1 Le montant maximum de l’allocation totale s’élève à 245 francs44 par jour.45
+2 Le Conseil fédéral peut adapter le montant maximum à l’évolution des salaires, à
+
+des intervalles d’au moins deux ans, dès le début d’une année et à condition que le
+niveau des salaires qui a déterminé la dernière adaptation ait subi, pendant ce temps,
+une modification d’au moins 12 %.
+
+IIIa.46 L’allocation de maternité
 Art. 16b
 
 Ayants droit
@@ -430,7 +449,7 @@ Ayants droit
 
 a.
 
-ont été assurées obligatoirement au sens de la LAVS42 durant les neuf mois
+ont été assurées obligatoirement au sens de la LAVS47 durant les neuf mois
 précédant l’accouchement;
 
 b.
@@ -441,7 +460,7 @@ et
 c.
 
 à la date de l’accouchement:
-1. sont salariées au sens de l’art. 10 LPGA43,
+1. sont salariées au sens de l’art. 10 LPGA48,
 2. exercent une activité indépendante au sens de l’art. 12 LPGA, ou
 3. travaillent dans l’entreprise de leur mari contre un salaire en espèces.
 
@@ -451,6 +470,15 @@ chement intervient avant la fin du 9e mois de grossesse.
 3 Le Conseil fédéral règle le droit à l’allocation des femmes qui, pour cause d’inca-
 
 pacité de travail ou de chômage:
+
+43
+44
+
+45
+46
+47
+48
+
 a.
 
 ne remplissent pas les conditions prévues à l’al. 1, let. a;
@@ -459,6 +487,24 @@ b.
 
 ne sont pas considérées comme salariées ou indépendantes au moment de
 l’accouchement.
+
+Introduit par le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
+(RO 1976 57; FF 1975 I 1209).
+Montant selon art. 7 al. 1 de l’O 15 du 15 oct. 2014 sur les adaptations à l’évolution des
+salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le
+1er janv. 2015 (RO 2014 3335).
+Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
+(RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
+(RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+RS 831.10
+RS 830.1
+
+7
+
+834.1
+
+Allocations pour perte de gain
 
 Art. 16c
 
@@ -469,7 +515,7 @@ Début du droit
 
 versement de l’allocation soit ajourné jusqu’au moment où l’enfant retourne à la
 maison.
-Art. 16d44
+Art. 16d49
 
 Extinction du droit
 
@@ -484,28 +530,11 @@ Montant et calcul de l’allocation
 
 obtenu avant le début du droit à l’allocation. Pour déterminer le montant de ce
 revenu, l’art. 11, al. 1, est applicable par analogie.
-41
-42
-43
-44
-
-Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
-(RO 2005 1429; FF 2002 6998, 2003 1032 2595).
-RS 831.10
-RS 830.1
-Voir aussi les disp. fin. 3 oct. 2003 à la fin du présent texte.
-
-7
-
-834.1
-
-Allocations pour perte de gain
-
 Art. 16f
 
 Montant maximal
 
-1 Le montant maximal s’élève à 196 francs45 par jour. L’art. 16a, al. 2, est applicable
+1 Le montant maximal s’élève à 196 francs50 par jour. L’art. 16a, al. 2, est applicable
 
 par analogie.
 2 L’allocation est réduite si elle dépasse le montant maximal prévu à l’al. 1.
@@ -540,56 +569,53 @@ du régime des allocations au sens des art. 9 et 10.
 
 de maternité, le montant de l’allocation s’élève au moins au montant de l’indemnité
 journalière versée jusqu’alors conformément aux lois suivantes:
+
+49
+50
+
+51
+52
+
+8
+
 a.
 
-loi fédérale du 19 juin 1959 sur l’assurance-invalidité46;
+loi fédérale du 19 juin 1959 sur l’assurance-invalidité51;
 
 b.
 
-loi fédérale du 18 mars 1994 sur l’assurance-maladie47;
+loi fédérale du 18 mars 1994 sur l’assurance-maladie52;
+
+Voir aussi les disp. fin. 3 oct. 2003 à la fin du présent texte.
+Montant selon art. 7 al. 2 de l’O 15 du 15 oct. 2014 sur les adaptations à l’évolution des
+salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le
+1er janv. 2015 (RO 2014 3335).
+RS 831.20
+RS 832.10
+
+L sur les allocations pour perte de gain
 
 c.
 
-loi fédérale du 20 mars 1981 sur l’assurance-accidents48;
+loi fédérale du 20 mars 1981 sur l’assurance-accidents53;
 
 d.
 
-loi fédérale du 19 juin 1992 sur l’assurance militaire49;
+loi fédérale du 19 juin 1992 sur l’assurance militaire54;
 
 e.
 
-loi du 25 juin 1982 sur l’assurance-chômage50.
+loi du 25 juin 1982 sur l’assurance-chômage55.
 
 Art. 16h
+
+834.1
 
 Rapport avec les réglementations cantonales
 
 En complément au chap. IIIa, les cantons peuvent prévoir l’octroi d’une allocation
 de maternité plus élevée ou de plus longue durée et l’instauration d’une allocation
 d’adoption et prélever, pour le financement de ces prestations, des cotisations particulières.
-
-45
-
-46
-47
-48
-49
-50
-
-8
-
-Montant selon art. 7 al. 2 de l’O 15 du 15 oct. 2014 sur les adaptations à l’évolution des
-salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le
-1er janv. 2015 (RO 2014 3335).
-RS 831.20
-RS 832.10
-RS 832.20
-RS 833.1
-RS 837.0
-
-L sur les allocations pour perte de gain
-
-834.1
 
 IV. Dispositions diverses
 Art. 17
@@ -606,12 +632,12 @@ d’entretien ou d’assistance;
 
 b.
 
-l’employeur qui paie à l’ayant droit un salaire pendant la période du droit.51
+l’employeur qui paie à l’ayant droit un salaire pendant la période du droit.56
 
 2 Le Conseil fédéral désignera la caisse de compensation compétente et réglera la
 
 procédure. Il peut édicter des prescriptions sur le règlement des litiges relatifs à la
-compétence territoriale et déroger à l’art. 35 LPGA52.53
+compétence territoriale et déroger à l’art. 35 LPGA57.58
 Art. 18
 
 Fixation de l’allocation
@@ -621,34 +647,22 @@ Fixation de l’allocation
 doit être présentée. La caisse peut cependant confier aux employeurs qui lui sont
 affiliés et qui offrent toute garantie à cet effet le soin de fixer l’allocation due à leurs
 salariés.
-2 L’allocation est fixée selon la procédure simplifiée prévue à l’art. 51 LPGA54. En
+2 L’allocation est fixée selon la procédure simplifiée prévue à l’art. 51 LPGA59. En
 
-dérogation à l’art. 49, al. 1, LPGA, il en va de même pour les allocations importantes.55
-Art. 1956
-
-Paiement des allocations
-
-1 L’allocation est versée à l’ayant droit, à l’exception des cas suivants:
-
-51
-52
+dérogation à l’art. 49, al. 1, LPGA, il en va de même pour les allocations importantes.60
 53
-
 54
 55
-
 56
 57
+58
 
-a.
+59
+60
 
-si l’ayant droit en décide ainsi, l’allocation peut être versée à ses proches;
-
-b.
-
-si l’ayant droit ne remplit pas ses obligations d’entretien, les allocations accordées à ce titre sont, sur demande, versées aux intéressés, même s’ils ne
-dépendent pas de l’assistance publique ou privée, ou à leurs représentants légaux, en dérogation à l’art. 20, al. 1, LPGA57.
-
+RS 832.20
+RS 833.1
+RS 837.0
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 RS 830.1
@@ -659,15 +673,27 @@ RS 830.1
 Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
 du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
 FF 1991 II 181 888, 1994 V 897, 1999 4168).
-Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
-(RO 2005 1429; FF 2002 6998, 2003 1032 2595).
-RS 830.1
 
 9
 
 834.1
 
 Allocations pour perte de gain
+
+Art. 1961
+
+Paiement des allocations
+
+1 L’allocation est versée à l’ayant droit, à l’exception des cas suivants:
+
+a.
+
+si l’ayant droit en décide ainsi, l’allocation peut être versée à ses proches;
+
+b.
+
+si l’ayant droit ne remplit pas ses obligations d’entretien, les allocations accordées à ce titre sont, sur demande, versées aux intéressés, même s’ils ne
+dépendent pas de l’assistance publique ou privée, ou à leurs représentants légaux, en dérogation à l’art. 20, al. 1, LPGA62.
 
 2 L’allocation est payée par la caisse de compensation auprès de laquelle la demande
 
@@ -677,7 +703,7 @@ particuliers ne commandent le paiement par les soins de la caisse de compensatio
 3 L’allocation n’est versée que si l’intéressé fait valoir sa prétention conformément
 
 aux prescriptions légales et qu’il prouve que les conditions y relatives sont remplies.
-Art. 19a58
+Art. 19a63
 
 Cotisations aux assurances sociales
 
@@ -697,37 +723,26 @@ au régime des allocations pour perte de gain;
 
 d.
 
-le cas échéant, à l’assurance-chômage.59
+le cas échéant, à l’assurance-chômage.64
 
 1bis Ces cotisations sont supportées à parts égales par l’ayant droit et par le Fonds de
 
 compensation du régime des allocations pour perte de gain. Le Fonds de compensation paie en outre la contribution due par l’employeur pour son personnel agricole en
-vertu de l’art. 18, al. 1, de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture60.61
+vertu de l’art. 18, al. 1, de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture65.66
 2 Le Conseil fédéral règle les détails et la procédure. Il peut exempter certaines catégories de personnes de l’obligation de payer des cotisations et prévoir que les allocations allouées pour de courtes périodes ne seront pas soumises à cotisation.
 
-Art. 2062
-
-Prescription et compensation
-
-1 En dérogation à l’art. 24 LPGA63, le droit aux allocations non versées aux per-
-
-sonnes qui font du service s’éteint cinq ans après la fin du service donnant droit aux
-allocations, et le paiement des allocations de maternité non versées cinq ans après la
-fin de la période visée à l’art. 16d.
-2 Les créances découlant de la présente loi, de la LAVS64 et de la loi fédérale du
-20 juin 1952 sur les allocations familiales dans l’agriculture65 peuvent être compensées avec des allocations dues.
-
-58
-59
-60
 61
 62
 63
 64
 65
+66
 
 10
 
+Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
+(RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+RS 830.1
 Introduit par le ch. I de la LF du 19 juin 1987, en vigueur depuis le 1er janv. 1988
 (RO 1987 1393; FF 1985 I 785).
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
@@ -735,13 +750,53 @@ Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er
 RS 836.1
 Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
-Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
-(RO 2005 1429; FF 2002 6998, 2003 1032 2595).
-RS 830.1
-RS 831.10
-RS 836.1
 
 L sur les allocations pour perte de gain
+
+Art. 2067
+
+834.1
+
+Prescription et compensation
+
+1 En dérogation à l’art. 24 LPGA68, le droit aux allocations non versées aux per-
+
+sonnes qui font du service s’éteint cinq ans après la fin du service donnant droit aux
+allocations, et le paiement des allocations de maternité non versées cinq ans après la
+fin de la période visée à l’art. 16d.
+2 Les créances découlant de la présente loi, de la LAVS69 et de la loi fédérale du
+20 juin 1952 sur les allocations familiales dans l’agriculture70 peuvent être compensées avec des allocations dues.
+
+Art. 20a71
+
+Responsabilité
+
+1 Les cantons sont responsables des dommages subis au titre du régime d’allocation
+
+pour perte de gain qui découlent des faits suivants:
+a.
+
+non-respect des prescriptions relatives à la convocation à des interventions
+de la protection civile au sens des art. 27, al. 2, 27a, al. 1, let. b, et 33 à 36
+LPPCi72;
+
+b.
+
+non-respect des prescriptions relatives à l’autorisation d’interventions en
+faveur de la collectivité au sens de l’art. 27a, al. 1, let. b, LPPCi;
+
+c.
+
+agissements illégaux des comptables d’organisations de protection civile.
+
+2 Le droit à réparation se prescrit un an après que l’Office fédéral des assurances
+
+sociales a eu connaissance du dommage, mais au plus tard dix ans après le dommage. S’il naît d’un acte punissable pour lequel le droit pénal prévoit un délai de
+prescription plus long, ce délai est déterminant.
+3 L’Office fédéral des assurances sociales fait valoir sa créance en réparation du
+
+dommage par voie de décision. La procédure est régie par la loi fédérale du
+20 décembre 1968 sur la procédure administrative73.
 
 Chapitre 2
 
@@ -751,46 +806,80 @@ Art. 21
 
 Organes et dispositions applicables
 
-834.1
-
 1 L’application de la présente loi incombe aux organes de l’assurance-vieillesse et
 
 survivants, avec la collaboration des états-majors et unités militaires. Pour la protection civile, l’exécution a lieu en collaboration avec les comptables des organismes de
-protection; pour le service civil, en collaboration avec l’organe d’exécution du
-service civil et les établissements d’affectation.66
-2 A moins que la présente loi n’en dispose autrement, les dispositions de la LAVS67
-concernant les employeurs, les caisses de compensation, le règlement des comptes et
-des paiements, la comptabilité, la révision des caisses et le contrôle des employeurs,
-la Centrale de compensation et le numéro d’assuré sont applicables par analogie. La
-responsabilité des organes de l’AVS, au sens de l’art. 49 LAVS, est réglée à l’art. 78
-LPGA68, ainsi qu’aux art. 52, 70 et 71a LAVS, qui s’appliquent par analogie.69
-3 En dérogation à l’art. 78 LPGA, la responsabilité des comptables des états-majors
-
-et des unités est soumise à la loi fédérale du 3 février 1995 sur l’armée et
-l’administration militaire70, celle des comptables des organismes de protection
-civile, à la loi du 17 juin 1994 sur la protection civile71.72
-Art. 2273
-
-Couverture des frais d’administration
-
-Pour couvrir leurs frais d’administration, les caisses de compensation prélèvent sur
-leurs affiliés (employeurs, personnes exerçant une activité lucrative indépendante et
-personnes n’exerçant aucune activité lucrative) des contributions aux frais d’administration. Des subsides, prélevés sur le fonds de compensation du régime des allocations pour perte de gain74, peuvent en outre être accordés aux caisses de compensation, pour leurs frais d’administration. L’art. 69 LAVS75 est applicable.
-
-66
 
 67
 68
 69
 70
 71
-
 72
-
 73
+
+Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
+(RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+RS 830.1
+RS 831.10
+RS 836.1
+Introduit par le ch. II 2 de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015
+(RO 2015 187; FF 2013 1875).
+RS 520.1
+RS 172.021
+
+11
+
+834.1
+
+Allocations pour perte de gain
+
+protection; pour le service civil, en collaboration avec l’organe d’exécution du
+service civil et les établissements d’affectation.74
+2 A moins que la présente loi n’en dispose autrement, les dispositions de la LAVS75
+concernant les employeurs, les caisses de compensation, le règlement des comptes et
+des paiements, la comptabilité, la révision des caisses et le contrôle des employeurs,
+la Centrale de compensation et le numéro d’assuré sont applicables par analogie. La
+responsabilité des organes de l’AVS, au sens de l’art. 49 LAVS, est réglée à l’art. 78
+LPGA76, ainsi qu’aux art. 52, 70 et 71a LAVS, qui s’appliquent par analogie.77
+3 En dérogation à l’art. 78 LPGA, la responsabilité des comptables des états-majors
+
+et des unités est soumise à la loi fédérale du 3 février 1995 sur l’armée et
+l’administration militaire78, celle des comptables des organismes de protection
+civile, à la loi du 17 juin 1994 sur la protection civile79.80
+Art. 2281
+
+Couverture des frais d’administration
+
+Pour couvrir leurs frais d’administration, les caisses de compensation prélèvent sur
+leurs affiliés (employeurs, personnes exerçant une activité lucrative indépendante et
+personnes n’exerçant aucune activité lucrative) des contributions aux frais d’administration. Des subsides, prélevés sur le fonds de compensation du régime des allocations pour perte de gain82, peuvent en outre être accordés aux caisses de compensation, pour leurs frais d’administration. L’art. 69 LAVS83 est applicable.
+Art. 23
+
+Surveillance de la Confédération (art. 76 LPGA84)85
+
+1 L’art. 72 LAVS86 est applicable par analogie.87
+
 74
 
 75
+76
+77
+78
+79
+
+80
+
+81
+82
+
+83
+84
+85
+
+86
+
+12
 
 Phrase introduite par l’art. 93 de la LF du 23 mars 1962 sur la protection civile
 (RO 1962 1127; FF 1961 II 693). Nouvelle teneur selon le ch. II 2 de la LF du
@@ -812,18 +901,17 @@ Nouvelle dénomination selon le ch. II let. a de la LF du 18 déc. 1968, en vigu
 1er janv. 1969 (RO 1969 318; FF 1968 II 81). Il a été tenu compte de cette mod. dans tout
 le texte.
 RS 831.10
+RS 830.1
+Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+RS 831.10
 
-11
+L sur les allocations pour perte de gain
 
 834.1
-Art. 23
 
-Allocations pour perte de gain
-
-Surveillance de la Confédération (art. 76 LPGA76)77
-
-1 L’art. 72 LAVS78 est applicable par analogie.79
-2 La Commission fédérale de l’assurance-vieillesse et survivants et invalidité80, …81,
+2 La Commission fédérale de l’assurance-vieillesse et survivants et invalidité88, …89,
 
 institue dans son sein une sous-commission chargée de donner son avis au Conseil
 fédéral sur l’exécution et le développement ultérieur des dispositions sur les allocations pour perte de gain. La sous-commission a le droit de présenter, de sa propre
@@ -833,11 +921,11 @@ Chapitre 3
 
 Contentieux et dispositions pénales
 
-Art. 2482
+Art. 2490
 
 Particularités du contentieux
 
-1 En dérogation à l’art. 58, al. 1, LPGA83, les décisions et les décisions sur opposi-
+1 En dérogation à l’art. 58, al. 1, LPGA91, les décisions et les décisions sur opposi-
 
 tion prises par les caisses cantonales de compensation peuvent faire l’objet d’un
 recours au tribunal des assurances du canton où la caisse de compensation a son
@@ -847,36 +935,35 @@ siège.
 recours interjetés par les personnes résidant à l’étranger. Le Conseil fédéral peut
 prévoir que cette compétence est attribuée au tribunal des assurances du canton dans
 lequel l’employeur de l’assuré a son domicile ou son siège. L’art. 85bis, al. 2 et 3,
-LAVS84 est applicable par analogie.85
+LAVS92 est applicable par analogie.93
 Art. 25
 
 Dispositions pénales
 
-Les art. 87 à 91 LAVS86 sont applicables aux personnes qui violent les dispositions
+Les art. 87 à 91 LAVS94 sont applicables aux personnes qui violent les dispositions
 de la présente loi d’une manière qualifiée dans les articles précités.
 
-76
-77
+Chapitre 4
 
-78
-79
+Le financement
 
-80
-81
-82
+Art. 2695
 
-83
-84
-85
-86
+Principe
 
-12
+Les prestations prévues par la présente loi sont couvertes par:
+87
 
-RS 830.1
-Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
-FF 1991 II 181 888, 1994 V 897, 1999 4168).
-RS 831.10
+88
+89
+90
+
+91
+92
+93
+94
+95
+
 Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
 du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
 FF 1991 II 181 888, 1994 V 897, 1999 4168).
@@ -892,38 +979,33 @@ RS 831.10
 Nouvelle teneur selon le ch. 113 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
 vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 RS 831.10
+Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960
+(RO 1959 589; FF 1958 II 1349).
 
-L sur les allocations pour perte de gain
-
-Chapitre 4
-
-Le financement
-
-Art. 2687
-
-Principe
+13
 
 834.1
 
-Les prestations prévues par la présente loi sont couvertes par:
+Allocations pour perte de gain
+
 a.
 
-les suppléments aux cotisations dues au titre de la LAVS88;
+les suppléments aux cotisations dues au titre de la LAVS96;
 
 b.
 
 les ressources tirées du fonds de compensation du régime des allocations
 pour perte de gain.
 
-Art. 2789
+Art. 2797
 
 Suppléments aux cotisations de l’assurance-vieillesse et survivants
 
 1 Les
 
-assurés et les employeurs visés aux art. 3 et 12 LAVS90 sont soumis à
+assurés et les employeurs visés aux art. 3 et 12 LAVS98 sont soumis à
 l’obligation de payer des cotisations, à l’exception des personnes assurées selon
-l’art. 2 LAVS.91
+l’art. 2 LAVS.99
 
 2 Les dispositions de la LAVS sont applicables par analogie à la fixation des coti-
 
@@ -931,29 +1013,39 @@ sations. Le Conseil fédéral en établit le montant en tenant compte de l’art
 cotisation perçue sur le revenu d’une activité lucrative ne peut dépasser 0,5 %. Les
 assurés n’exerçant aucune activité lucrative paient une cotisation en fonction de leur
 condition sociale. La cotisation minimale ne peut être supérieure à 23 francs par
-an92. La cotisation maximale correspond à 50 fois la cotisation minimale. Les cotisations de ces assurés et les cotisations calculées selon le barème dégressif sont échelonnées de la même manière que les cotisations dues à l’assurance-vieillesse et
+an100. La cotisation maximale correspond à 50 fois la cotisation minimale. Les
+cotisations de ces assurés et les cotisations calculées selon le barème dégressif sont
+échelonnées de la même manière que les cotisations dues à l’assurance-vieillesse et
 survivants. En l’occurrence, il y a lieu de maintenir le rapport entre le taux en pour
 cent mentionné ci-dessus et le taux de cotisation non réduit fixé à l’art. 8, al. 1,
-LAVS. L’art. 9bis LAVS est applicable par analogie.93
+LAVS. L’art. 9bis LAVS est applicable par analogie.101
 3 Les cotisations sont perçues sous la forme d’un supplément aux cotisations de l’as-
 
-surance-vieillesse et survivants. Les art. 11 et 14 à 16 LAVS, y compris les dérogations à la LPGA94, sont applicables par analogie.95 96
+surance-vieillesse et survivants. Les art. 11 et 14 à 16 LAVS, y compris les dérogations à la LPGA102, sont applicables par analogie.103 104
+Art. 28105
 
-87
-88
-89
-90
-91
-92
+Fonds de compensation du régime des allocations pour perte de gain
 
-93
-94
-95
+1 Un fonds indépendant est crée sous la dénomination de «Fonds de compensation
+
+du régime des allocations pour perte de gain»; il est crédité ou débité de toutes les
+ressources et prestations prévues par la présente loi.
 
 96
+97
+98
+99
+100
 
-Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960
-(RO 1959 589; FF 1958 II 1349).
+101
+102
+103
+
+104
+105
+
+14
+
 RS 831.10
 Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960
 (RO 1959 589; FF 1958 II 1349).
@@ -971,20 +1063,13 @@ sur la partie générale du droit des assurances sociales, en vigueur depuis le 
 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Introduit par le ch. VII de la LF du 4 oct. 1968 modifiant la loi sur l’AVS, en vigueur
 depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 13 juin 2008 sur l’assainissement de
+l’AI, en vigueur depuis le 1er janv. 2011 (RO 2010 3835; FF 2005 4377).
 
-13
+L sur les allocations pour perte de gain
 
 834.1
-Art. 2897
 
-Allocations pour perte de gain
-
-Fonds de compensation du régime des allocations pour perte de gain
-
-1 Un fonds indépendant est crée sous la dénomination de «Fonds de compensation
-
-du régime des allocations pour perte de gain»; il est crédité ou débité de toutes les
-ressources et prestations prévues par la présente loi.
 2 Les recettes et les dépenses du régime des allocations pour perte de gain doivent
 
 faire l’objet d’une comptabilité et d’un bilan séparés.
@@ -993,38 +1078,35 @@ faire l’objet d’une comptabilité et d’un bilan séparés.
 inférieurs à 50 % des dépenses annuelles.
 4 Le fonds est administré par les mêmes organes que le Fonds de compensation de
 
-l’assurance-vieillesse et survivants. L’art. 110 LAVS98 est applicable par analogie.
+l’assurance-vieillesse et survivants. L’art. 110 LAVS106 est applicable par analogie.
 
-Chapitre 599 Relation avec le droit européen
-Art. 28a100
+Chapitre 5107 Relation avec le droit européen
+Art. 28a108
 1 Sont
 
 également applicables aux personnes visées à l’art. 2 du Règlement
-no 1408/71101 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
+no 1408/71109 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
 tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
-a.102 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
+a.110 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
 d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes (accord sur la libre circulation des personnes)103
-dans la version des protocoles du 26 octobre 2004104 et du 27 mai 2008105
+circulation des personnes (accord sur la libre circulation des personnes)111
+dans la version des protocoles du 26 octobre 2004112 et du 27 mai 2008113
 relatifs à l’extension de l’accord sur la libre circulation des personnes
+aux nouveaux Etats membres de la CE, son annexe II et les règlementsnos 1408/71 et 574/72114 dans leur version adaptée;
 
-97
-98
-99
-100
+106
+107
+108
 
-101
+109
 
-102
+110
 
-103
-104
-105
+111
+112
+113
+114
 
-14
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 13 juin 2008 sur l’assainissement de
-l’AI, en vigueur depuis le 1er janv. 2011 (RO 2010 3835; FF 2005 4377).
 RS 831.10
 Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
@@ -1043,14 +1125,19 @@ l’Ac. sur la libre circulation à la Bulgarie et à la Roumanie), en vigueur d
 RS 0.142.112.681
 RO 2006 995
 RS 0.142.112.681.1
+R (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du
+R (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à
+l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la
+libre circulation des personnes (RS 0.831.109.268.11) et la Conv. AELE révisée.
 
-L sur les allocations pour perte de gain
+15
 
 834.1
 
-aux nouveaux Etats membres de la CE, son annexe II et les règlementsnos 1408/71 et 574/72106 dans leur version adaptée;
-b.107 la Convention du 4 janvier 1960 instituant l’Association européenne de
-libre-échange108 dans la version de l’Accord du 21 juin 2001 amendant la
+Allocations pour perte de gain
+
+b.115 la Convention du 4 janvier 1960 instituant l’Association européenne de
+libre-échange116 dans la version de l’Accord du 21 juin 2001 amendant la
 Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements
 nos 1408/71 et 574/72 dans leur version adaptée.
 2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
@@ -1058,46 +1145,42 @@ nos 1408/71 et 574/72 dans leur version adaptée.
 de la Communauté européenne» figurent dans la présente loi, elles désignent les
 Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
 
-Chapitre 6109
-Art. 29110
+Chapitre 6117
+Art. 29118
 
 Dispositions finales et transitoires
 Dispositions applicables
 
-Les dispositions de la LAVS111 concernant le traitement de données personnelles,
+Les dispositions de la LAVS119 concernant le traitement de données personnelles,
 l’effet suspensif et la prise en charge des frais et taxes postales sont applicables par
 analogie.
-Art. 29a112
+Art. 29a120
 
 Communication de données
 
 1 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données
 
 peuvent être communiquées dans des cas d’espèce et sur demande écrite et motivée,
-en dérogation à l’art. 33 LPGA113, aux autorités chargées d’appliquer la loi fédérale
-du 12 juin 1959 sur l’exemption de l’obligation de servir114, conformément à
+en dérogation à l’art. 33 LPGA121, aux autorités chargées d’appliquer la loi fédérale
+du 12 juin 1959 sur l’exemption de l’obligation de servir122, conformément à
 l’art. 24 de ladite loi.
-2 Au surplus, l’art. 50a LAVS115, y compris ses dérogations à la LPGA, est applica-
+2 Au surplus, l’art. 50a LAVS123, y compris ses dérogations à la LPGA, est applica-
 
 ble par analogie.
 
-106
-
-107
-108
-109
-110
-111
-112
-
-113
-114
 115
+116
+117
+118
+119
+120
 
-R (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du
-R (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à
-l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la
-libre circulation des personnes (RS 0.831.109.268.11) et la Conv. AELE révisée.
+121
+122
+123
+
+16
+
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 RS 0.632.31
 Anciennement chap. 5
@@ -1111,15 +1194,13 @@ RS 830.1
 RS 661. Actuellement «LF sur la taxe d’exemption de l’obligation de servir».
 RS 831.10
 
-15
+L sur les allocations pour perte de gain
 
 834.1
 
-Allocations pour perte de gain
-
-Art. 30116
-Art. 31117
-Art. 32118
+Art. 30124
+Art. 31125
+Art. 32126
 Art. 33
 
 Adaptation des décrets cantonaux et des règlements des caisses
@@ -1131,11 +1212,11 @@ Art. 34
 Entrée en vigueur et exécution
 
 1 La présente loi entre en vigueur le 1er janvier 1953.
-2 …119
+2 …127
 3 Le Conseil fédéral est chargé de l’exécution de la présente loi; il édictera les dispositions nécessaires.
 
-Dispositions finales de la modification du 20 mars 1981120
-Dispositions finales de la modification du 3 octobre 2003121
+Dispositions finales de la modification du 20 mars 1981128
+Dispositions finales de la modification du 3 octobre 2003129
 1. Allocations aux personnes faisant du service
 1 Les nouvelles dispositions s’appliquent à tous les services accomplis après l’entrée
 
@@ -1146,15 +1227,13 @@ termine qu’après l’entrée en vigueur de la présente modification, seuls l
 taux des allocations sont applicables. La période décomptée par le comptable est
 déterminante.
 
-116
-117
-118
-119
-120
+124
+125
+126
+127
+128
 
-121
-
-16
+129
 
 Abrogé par le ch. I de la LF du 18 déc. 1968, avec effet au 1er janv. 1969 (RO 1969 318;
 FF 1968 II 81).
@@ -1169,9 +1248,11 @@ RO 1982 1676 annexe ch. 3; FF 1976 III 143. Abrogées par le ch. II 45 de la LF 
 1er août 2008 (RO 2008 3437; FF 2007 5789).
 RO 2005 1429; FF 2002 6998, 2003 1032 2595
 
-L sur les allocations pour perte de gain
+17
 
 834.1
+
+Allocations pour perte de gain
 
 2. Allocation de maternité
 Les nouvelles dispositions s’appliquent également si l’accouchement est intervenu
@@ -1188,10 +1269,4 @@ de cette date sont remboursées.
 
 est réservé.
 
-17
-
-834.1
-
 18
-
-Allocations pour perte de gain
