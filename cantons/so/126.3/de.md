@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/77971/de"
+version: "2015-02-01"
+source: "https://www.lexfind.ch/tolv/77977/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. September 2014)
+vom 25. Oktober 2004 (Stand 1. Februar 2015)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -6567,18 +6567,32 @@ kann.
 Lehrbeauftragte und Stellvertretende werden befristet angestellt.
 
 D. Auflösung des Anstellungsverhältnisses
-§ 339. Kündigungsfristen und -termine (§ 57 VSG)
+§ 339.2 Kündigungsfristen und -termine (§ 57 VSG; BGS 413.111)
 1
 Die Kündigung ist grundsätzlich nur auf Ende eines Schuljahres möglich.
 Erfolgt die Kündigung infolge Pensionierung, kann sie auch auf Ende eines
 Schulhalbjahres erklärt werden.
+1bis
+Im Fall von Mutterschaft ist die Kündigung auf das Ende des Mutterschaftsurlaubs möglich.
 2
-Liegen wichtige Gründe vor, kann die Anstellungsbehörde einer Lehrperson die Kündigung auch auf einen andern Zeitpunkt gestatten.
+Liegen wichtige Gründe vor, kann die Anstellungsbehörde einer Lehrperson die Kündigung auch auf einen anderen Zeitpunkt gestatten.
 3
 Die Kündigungsfrist des Anstellungsverhältnisses nach Ablauf der Probezeit beträgt beidseitig:
 a) zwei Monate vor Ende eines Schuljahres, wenn die Kündigung aufgrund eines Stellenwechsels innerhalb des Kantons erfolgt;
 b) vier Monate vor Ende eines Schuljahres, wenn das Anstellungsverhältnis für mehr als ein Jahr eingegangen ist.
+c) zwei Monate vor Ende des Mutterschaftsurlaubes.
 
+)
+
+1
+2
+
+§ 338bis eingefügt am 12. August 2014.
+) § 339 Fassung vom 17. Februar 2015.
+
+105
+
+126.3
 E. Inhalt des Anstellungsverhältnisses
 1. Pflichten der Lehrpersonen
 a. Allgemeines
@@ -6592,19 +6606,9 @@ Gewissen die der Stufe gemässen Kenntnisse und Fertigkeiten, wobei sie
 den unterschiedlichen Begabungen Rechnung trägt.
 3
 Sie pflegt die Verbindung zwischen Schule und Elternhaus.
-)
-
-1
-
-§ 338bis eingefügt am 12. August 2014.
-
-105
-
-126.3
 4
 Der Pflichtenkreis der Lehrpersonen wird im Einzelnen durch die Schulgesetzgebung, die darauf beruhenden Regelungen, den GAV und die im
 Bildungsplan festgesetzten Unterrichtsziele bestimmt.
-
 § 341.1) Auftrag und Tätigkeitsbereiche
 1
 Der Auftrag der Lehrpersonen ist ganzheitlich zu verstehen. Den Rahmen
@@ -6625,24 +6629,6 @@ Absatz 2 Buchstabe b verpflichtet werden.3)
 …4)
 1
 
-b. Unterrichtsausfall
-§ 343. Meldepflicht
-Jeder Unterrichtsausfall ist der direkt vorgesetzten Stelle zu melden.
-§ 344. Vorhersehbare Unterrichtsausfälle
-1
-Für vorhersehbaren Ausfall des Unterrichts hat die Lehrperson bei der
-direkt vorgesetzten Schulbehörde um Urlaub nachzusuchen. Dieser wird
-bis zu zwei Wochen von ihr, für eine längere Dauer vom Departement für
-Bildung und Kultur gewährt.
-2
-Diese Regelung gilt nicht für den Mutterschaftsurlaub.
-§ 345. Frist zur Einreichung von Urlaubsgesuchen
-Gesuche um länger dauernden Urlaub sind dem Departement für Bildung
-und Kultur möglichst frühzeitig unter Kenntnisgabe an die direkt vorgesetzte Schulbehörde einzureichen.
-2
-Im einzelnen gelten für die Einreichung von Gesuchen dieser Art folgende Fristen:
-1
-
 1
 
 )
@@ -6661,6 +6647,22 @@ Im einzelnen gelten für die Einreichung von Gesuchen dieser Art folgende Friste
 § 342 Absatz 3 aufgehoben am 9. Mai 2011.
 
 126.3
+b. Unterrichtsausfall
+§ 343. Meldepflicht
+Jeder Unterrichtsausfall ist der direkt vorgesetzten Stelle zu melden.
+§ 344. Vorhersehbare Unterrichtsausfälle
+1
+Für vorhersehbaren Ausfall des Unterrichts hat die Lehrperson bei der
+direkt vorgesetzten Schulbehörde um Urlaub nachzusuchen. Dieser wird
+bis zu zwei Wochen von ihr, für eine längere Dauer vom Departement für
+Bildung und Kultur gewährt.
+2
+Diese Regelung gilt nicht für den Mutterschaftsurlaub.
+§ 345. Frist zur Einreichung von Urlaubsgesuchen
+Gesuche um länger dauernden Urlaub sind dem Departement für Bildung
+und Kultur möglichst frühzeitig unter Kenntnisgabe an die direkt vorgesetzte Schulbehörde einzureichen.
+2
+Im einzelnen gelten für die Einreichung von Gesuchen dieser Art folgende Fristen:
 a) Lehrpersonen, welche zum Militär-, Zivil- oder Zivilschutzdienst aufgeboten werden, haben dem Departement für Bildung und Kultur sofort
 nach Empfang des Aufgebotes Mitteilung zu machen; Inhalt dieser
 Mitteilung bildet die aufbietende Stelle, das Datum des Einrückens, die
@@ -6668,6 +6670,8 @@ Art des Dienstes, ihre Einteilung und ihren Grad sowie das Datum der
 Entlassung oder, wenn dieses nicht feststeht, die voraussichtliche Dauer des Dienstes.
 b) Lehrpersonen, welche aus anderen Gründen Urlaub wünschen, haben
 ihr Gesuch in der Regel 6 Wochen vor Urlaubsbeginn einzureichen.
+1
+
 § 346. Kompensation des vorhersehbaren Unterrichtsausfalls
 Die Lehrpersonen haben Arbeitsausfälle (Lektionen u.a.), die sie selbst
 verursachen, vorbehältlich anderslautender eidgenössischer oder kantonaler Bestimmungen, nach Möglichkeit vor- oder nachzuholen. Die direkt
@@ -6686,39 +6690,30 @@ direkt vorgesetzten Schulbehörde und bei den einzelnen Lehrpersonen.
 Die unvorhersehbare Abwesenheit einer Lehrperson darf nicht unmittelbar zu Schulausfall führen. Die Betreuung ist durch andere Lehrpersonen
 im Schulhaus mindestens bis zum Ende des Schulhalbtages und nach Bedarf für einzelne Schüler und Schülerinnen bis zum Ende des Schultages
 sicherzustellen.
-2
-Das Departement für Bildung und Kultur setzt, wo immer möglich, einen
-Stellvertreter oder eine Stellvertreterin ein, wenn der Unterricht mehr als
-drei Schultage ausfiele, und zwar vom zweiten Tag der Absenz an.
-
-c. Weiterbildung2)
-§ 349.3) Weiterbildung (§ 67 Abs. 1 VSG)
-1
-Die kantonale Aufsichtsbehörde und die Schulleitungen können die
-Lehrpersonen sowohl während der Schulzeit als auch während der unterrichtsfreien Zeit zu obligatorischen Weiterbildungskursen und veranstaltungen verpflichten. Die Schulleitungen holen vorgängig das
-Einverständnis der kantonalen Aufsichtsbehörde ein.4)
-2
-Die Weiterbildung ist zwischen den Lehrpersonen und der Schulleitung
-zu planen und zu vereinbaren.
-
 1
 
 )
-)
-3
-)
-4
-)
-2
 
 § 347 aufgehoben am 9. Mai 2011.
-Titel Fassung vom 9. Mai 2011.
-§ 349 Fassung vom 9. Mai 2011.
-§ 349 Absatz 1 Fassung vom 26. Juni 2012.
 
 107
 
 126.3
+2
+
+Das Departement für Bildung und Kultur setzt, wo immer möglich, einen
+Stellvertreter oder eine Stellvertreterin ein, wenn der Unterricht mehr als
+drei Schultage ausfiele, und zwar vom zweiten Tag der Absenz an.
+
+c. Weiterbildung1)
+§ 349.2) Weiterbildung (§ 67 Abs. 1 VSG)
+1
+Die kantonale Aufsichtsbehörde und die Schulleitungen können die
+Lehrpersonen sowohl während der Schulzeit als auch während der unterrichtsfreien Zeit zu obligatorischen Weiterbildungskursen und veranstaltungen verpflichten. Die Schulleitungen holen vorgängig das
+Einverständnis der kantonalen Aufsichtsbehörde ein.3)
+2
+Die Weiterbildung ist zwischen den Lehrpersonen und der Schulleitung
+zu planen und zu vereinbaren.
 3
 Obligatorische angeordnete Weiterbildung muss der teilnehmenden
 Lehrperson mindestens neun Monate vor Kursbeginn eröffnet werden.
@@ -6729,7 +6724,7 @@ Die Weiterbildung der Lehrpersonen soll nach Möglichkeit in der unterrichtsfrei
 a. Arbeitszeit
 
 1. Arbeitszeit
-§ 350.1) Gesamtarbeitszeit
+§ 350.4) Gesamtarbeitszeit
 1
 Die jährliche Gesamtarbeitszeit der Lehrpersonen entspricht grundsätzlich jener der Arbeitnehmenden des Kantons. Die Wochenarbeitszeit der
 Lehrpersonen wird jedoch mit Rücksicht auf die unterschiedliche Belastung
@@ -6740,6 +6735,25 @@ Die Arbeitszeit gliedert sich in
 a) Unterricht, definiert durch die Lektionenzahl pro Woche;
 b) weitere Arbeit mit Präsenzverpflichtung wie Teilnahme an Sitzungen
 und Konferenzen, Beurteilungsgespräche, Material- und EDVBetreuung, Medienverwaltung, Durchführung von Schul- und Sportanlässen, Gespräche mit den Spezialdiensten, Weiterbildung im Kollegium, Elternabende usw.;
+
+1
+
+)
+)
+3
+)
+4
+)
+2
+
+108
+
+Titel Fassung vom 9. Mai 2011.
+§ 349 Fassung vom 9. Mai 2011.
+§ 349 Absatz 1 Fassung vom 26. Juni 2012.
+§ 350 Fassung vom 9. Mai 2011.
+
+126.3
 c) Arbeit ohne Präsenzverpflichtung wie Unterrichtsvorbereitung, Auswertung des Unterrichts, persönliche Weiterbildung usw.
 3
 Der Tätigkeitsbereich gemäss § 341 Absatz 2 Buchstabe a umfasst mindestens 85 Prozent der Jahresarbeitszeit einer Lehrperson.
@@ -6758,15 +6772,6 @@ Zur Erreichung der vollen Entlöhnung ist ein Pflichtpensum von 29 Lektionen zu 
 2
 Lehrpersonen mit Teilpensum erhalten pro Jahreslektion 1/29 des Lohnes
 einer Lehrperson im Vollpensum.
-1
-
-)
-
-108
-
-§ 350 Fassung vom 9. Mai 2011.
-
-126.3
 3
 Über die Unterrichtsverpflichtung hinaus sind zwei Lektionen pro Woche
 für gemeinsame Aktivitäten der Lehrerschaft vorzusehen (Konferenzen,
@@ -6774,7 +6779,6 @@ Projektarbeit usw.).
 4
 Lehrpersonen mit Klassenleitungsfunktion werden mit einer Lektion pro
 Klasse und Woche entlastet.1)
-
 § 353. …2)
 § 354. Unterrichtspensum der Logopädinnen und Logopäden
 Ein volles Pensum beträgt 29 Lektionen zu 45 Minuten. Abklärung und
@@ -6791,41 +6795,48 @@ Ein Teilpensum beträgt in der Regel mindestens 10 Lektionen.
 Deutschunterrichts
 Die Schulleitung legt jeweils aufgrund der Schülerzahlen ein gesichertes
 Wochenpensum für die Dauer eines Schulhalbjahres fest. Sollten sich durch
-Zuzüge oder Abgänge während des Schulhalbjahres Veränderungen gegenüber dem festgelegten Pensum ergeben, sind die zusätzlichen Unterrichtseinheiten als Einzellektionen zu entschädigen beziehungsweise die
-ausgefallenen Unterrichtseinheiten an der Schule zu kompensieren.
-§ 357.4) Reduktion des Unterrichtspensums ohne Lohnkürzung
-Das Volksschulamt kann, wenn triftige Gründe vorliegen, das Unterrichtspensum ohne Lohnkürzung reduzieren.
-§ 358. Präsenzzeit
-1
-Die Lehrpersonen stehen der Schule grundsätzlich während der ordentlichen Unterrichtszeiten, das heisst von Montag bis Freitag zur Verfügung.5)
-2
-Es besteht kein Anspruch auf einen persönlichen Lektionsplan, der bestimmte freie Tage, Halbtage oder lückenlos zusammenhängende Unterrichtsblöcke vorsieht.
-3
-Gemeinschaftsaufgaben nach § 341 Absatz 2 Buchstabe b können im
-Bedarfsfall auch ausserhalb der Unterrichtszeiten einschliesslich Samstage
-angesetzt werden.6)
-1
+Zuzüge oder Abgänge während des Schulhalbjahres Veränderungen gegenüber dem festgelegten Pensum ergeben, sind die zusätzlichen Unter1
 
 )
 )
 3
-)
-4
-)
-5
-)
-6
 )
 2
 
 § 352 Absatz 4 angefügt am 26. August 2013.
 § 353 aufgehoben am 26. Juni 2012.
 § 356 Fassung vom 20. Juni 2011.
+
+109
+
+126.3
+richtseinheiten als Einzellektionen zu entschädigen beziehungsweise die
+ausgefallenen Unterrichtseinheiten an der Schule zu kompensieren.
+§ 357.1) Reduktion des Unterrichtspensums ohne Lohnkürzung
+Das Volksschulamt kann, wenn triftige Gründe vorliegen, das Unterrichtspensum ohne Lohnkürzung reduzieren.
+§ 358. Präsenzzeit
+1
+Die Lehrpersonen stehen der Schule grundsätzlich während der ordentlichen Unterrichtszeiten, das heisst von Montag bis Freitag zur Verfügung.2)
+2
+Es besteht kein Anspruch auf einen persönlichen Lektionsplan, der bestimmte freie Tage, Halbtage oder lückenlos zusammenhängende Unterrichtsblöcke vorsieht.
+3
+Gemeinschaftsaufgaben nach § 341 Absatz 2 Buchstabe b können im
+Bedarfsfall auch ausserhalb der Unterrichtszeiten einschliesslich Samstage
+angesetzt werden.3)
+
+1
+
+)
+)
+3
+)
+2
+
+110
+
 § 357 Fassung vom 26. Juni 2012.
 § 358 Absatz 1 Fassung vom 9. Mai 2011.
 § 358 Absatz 3 Fassung vom 9. Mai 2011.
-
-109
 
 126.3
 2. Altersentlastung
@@ -6880,13 +6891,13 @@ Gegen den Entscheid kann beim Regierungsrat Beschwerde geführt werden.
 )
 2
 
-110
-
 § 359 Fassung vom 4. Juni 2013.
 § 360 Fassung vom 4. Juni 2013.
 § 362 Fassung vom 4. Juni 2013.
 § 364 Absatz 1 Fassung vom 26. Juni 2012.
 § 364 Absatz 2 Fassung vom 26. Juni 2012.
+
+111
 
 126.3
 § 365. Zusatzlektionen
@@ -6923,7 +6934,7 @@ und mehr gilt als ein ganzes Dienstjahr.
 Der Lohnanspruch für das erste Schulhalbjahr beginnt am 1. August und
 endigt am 31. Januar, der Lohnanspruch für das zweite Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
 
-111
+112
 
 126.3
 § 371.1) Einreihung
@@ -6967,11 +6978,11 @@ Lohnnebenleistungen sind in Anhang 2 § 396 ff. GAV geregelt.
 )
 2
 
-112
-
 § 371 Fassung vom 20. Juni 2011.
 § 374 aufgehoben am 26. Juni 2012.
 § 376 Fassung vom 20. Juni 2011.
+
+113
 
 126.3
 3. Treueprämie
@@ -7010,9 +7021,9 @@ und 234 GAV ist beim Departement für Bildung und Kultur einzureichen.
 
 )
 
-§ 378 Absatz 1bis eingefügt am 8. Mai 2012.
+114
 
-113
+§ 378 Absatz 1bis eingefügt am 8. Mai 2012.
 
 126.3
 F. Schlussbestimmungen
@@ -7043,10 +7054,10 @@ pro Woche gewährt.
 
 2
 
-114
-
 § 383bis eingefügt am 20. Juni 2011.
 § 383ter eingefügt am 26. Juni 2012.
+
+115
 
 126.3
 Anhang 1: Lohn
@@ -7076,6 +7087,8 @@ Hochschuldiplom oder kantonales Primarschulpatent
 Hochschulstudium ohne Abschluss oder Studierende
 Berufsausbildung oder Maturität
 
+2
+
 20
 
 20
@@ -7084,8 +7097,6 @@ Berufsausbildung oder Maturität
 18
 15
 12
-
-2
 
 Lehrpersonen und Lehrbeauftragte für den sonder- bzw. heilpädagogischen Unterricht werden wie folgt eingereiht:
 Kategorie
@@ -7105,12 +7116,12 @@ Schulische Heilpädagogik) vom 12. Juni 20084)
 )
 2
 
+116
+
 § 384 Fassung vom 20. Juni 2011.
 EDK Rechtssammlung 4.2.2.4.
 EDK Rechtssammlung 4.2.2.4.
 EDK Rechtssammlung 4.2.2.2.
-
-115
 
 126.3
 Diplom gemäss Art. 22* des Reglementes über die 20
@@ -7156,8 +7167,6 @@ Lehrbeauftragte
 
 2
 
-116
-
 Hochschuldiplom oder kantonales Kindergärtne- 15
 rinnendiplom
 Hochschulstudium ohne Abschluss oder Studie- 12
@@ -7167,6 +7176,8 @@ Berufsausbildung oder Maturität
 
 EDK Rechtssammlung 4.2.2.2.
 EDK Rechtssammlung 4.2.2.3.
+
+117
 
 126.3
 4
@@ -7236,12 +7247,12 @@ rückwirkend ab Beginn der Vertretung der Lohn auszurichten, der ihr als
 )
 2
 
+118
+
 § 384 Absatz 4 aufgehoben am 26. Juni 2012.
 EDK Rechtssammlung 4.2.2.3.
 EDK Rechtssammlung 4.2.2.5.
 § 385 Fassung vom 20. Juni 2011.
-
-117
 
 126.3
 Lehrperson beziehungsweise Lehrbeauftragte oder Lehrbeauftragter zustünde.
@@ -7263,13 +7274,13 @@ b. …3)
 )
 2
 
-118
-
 Titel aufgehoben am 20. Juni 2011.
 §§ 386 – 392 aufgehoben am 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 393 - 394 aufgehoben am 20. Juni 2011.
 § 395 aufgehoben am 3. Dezember 2007.
+
+119
 
 126.3
 Anhang 2: Lohnnebenleistungen
@@ -7314,10 +7325,10 @@ und Beratung angemessene Entschädigungen festsetzen.
 
 2
 
+120
+
 § 399 Fassung vom 26. Juni 2012.
 § 400 aufgehoben am 3. Dezember 2007.
-
-119
 
 126.3
 Anhang 3: Weitere Regelungen
@@ -7340,12 +7351,12 @@ e) ...4)
 )
 2
 
-120
-
 § 401 Buchstabe a aufgehoben am 8. Juni 2010.
 § 401 Buchstabe c aufgehoben am 8. Juni 2010.
 § 401 Buchstabe d aufgehoben am 3. Dezember 2007.
 § 401 Buchstabe e aufgehoben am 9. Mai 2011.
+
+121
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -7389,10 +7400,10 @@ Pensenteil (Sockelpensum) und ein darüber hinausgehender Pensenrahmen von höch
 
 2
 
+122
+
 § 403 Fassung vom 20. Juni 2011.
 § 404 Fassung vom 20. Juni 2011.
-
-121
 
 126.3
 4
@@ -7414,8 +7425,11 @@ C. Auflösung des Anstellungsverhältnisses
 1
 Die Kündigung hat auf das Ende eines Schulhalbjahres zu erfolgen. Die
 Kündigung ist spätestens vier Monate vor Ende des Schulhalbjahres einzureichen.
+1bis
+Im Fall von Mutterschaft ist die Kündigung auf das Ende des Mutterschaftsurlaubs möglich. Die Kündigung ist spätestens zwei Monate vor
+Ende des Mutterschaftsurlaubes einzureichen.
 2
-Die Schulleitung kann bei Vorliegen wichtiger Gründe eine ausserterminliche Kündigung bewilligen.
+Die Schulleitung kann bei Vorliegen wichtiger Gründe eine ausserordentliche Kündigung bewilligen.
 
 D. Inhalt des Anstellungsverhältnisses
 1. Pflichten der Lehrpersonen
@@ -7428,9 +7442,7 @@ Volksschule angelegten Prozess fort und legt Grundlagen für weitere Entwicklung
 Die Lehrpersonen sind verantwortlich für das Fach und den Unterricht,
 den sie erteilen. Sie leisten ebenso ihren Beitrag zur Erziehung und zur
 Schaffung eines alle Beteiligten motivierenden Schulklimas sowie zur Gestaltung und Entwicklung ihrer Schule.
-3
-Die gestiegenen Anforderungen an diese pädagogischen Aufgaben setzen einen hohen Ausbildungsstand der Lehrpersonen voraus. Die Lehrpersonen sind sich ihres Vorbildcharakters bewusst. Ihre Tätigkeit zeichnet
-sich durch eine hohe Professionalität aus.
+
 1
 
 )
@@ -7439,13 +7451,16 @@ sich durch eine hohe Professionalität aus.
 )
 2
 
-122
-
 § 404bis eingefügt am 20. Juni 2011.
-§ 405 Fassung vom 20. Juni 2011.
+§ 405 Fassung vom 17. Februar 2015.
 § 406 Fassung vom 9. Mai 2011.
 
+123
+
 126.3
+3
+Die gestiegenen Anforderungen an diese pädagogischen Aufgaben setzen einen hohen Ausbildungsstand der Lehrpersonen voraus. Die Lehrpersonen sind sich ihres Vorbildcharakters bewusst. Ihre Tätigkeit zeichnet
+sich durch eine hohe Professionalität aus.
 4
 Auch eine gewissenhafte Erfüllung dieser Pflichten vermag indessen den
 Lehrerfolg noch nicht zu garantieren. Dieser ist von weiteren, nicht beeinflussbaren Faktoren abhängig. Die Lehrpersonen müssen deshalb während
@@ -7476,10 +7491,7 @@ b) weitere Tätigkeiten:
 von Aufnahme- und Schlussprüfungen, Qualitätssicherung, Mitarbeit
 in der Schulentwicklung;
 - Weiterbildung in allen Tätigkeitsbereichen, persönliche Weiterbildung;
-- …;2)
-- Übernahme von besonderen Aufgaben in Absprache mit der Schulleitung wie Schulleitungsfunktionen, Fachschaftspräsidium, Stundenplanung, Mentorate usw.
-3
-Grössere, länger dauernde Arbeiten werden angerechnet oder entschädigt.
+- Klassenlehramt;2)
 1
 
 1
@@ -7489,14 +7501,20 @@ Grössere, länger dauernde Arbeiten werden angerechnet oder entschädigt.
 
 2
 
-§ 406bis eingefügt am 9. Mai 2011.
-§ 406bis Absatz 2 Buchstabe b viertes Lemma aufgehoben am 26. August 2013.
+124
 
-123
+§ 406bis eingefügt am 9. Mai 2011.
+Die Aufhebung von § 406bis Absatz 2 Buchstabe b viertes Lemma vom 26. August 2013 (Inkrafttreten 1. August 2014) wurde mit RRB Nr. 2014/570 vom
+24. März 2014 für die Globalbudgetperiode 2016-2018 sistiert und tritt noch
+nicht in Kraft.
 
 126.3
+- Übernahme von besonderen Aufgaben in Absprache mit der Schul-
+
+leitung wie Schulleitungsfunktionen, Fachschaftspräsidium, Stundenplanung, Mentorate usw.
+3
+Grössere, länger dauernde Arbeiten werden angerechnet oder entschädigt.
 § 407. Pflichten bei Teilzeitbeschäftigung
-1
 Der Auftrag für die Lehrpersonen an den Mittelschulen mit Vollpensum
 gilt sinngemäss auch für die Lehrpersonen mit Teilpensum sowie für die
 Stellvertretungen.
@@ -7511,6 +7529,7 @@ Lehrpersonen mit Teilpensum an verschiedenen kantonalen Schulen
 nehmen an den Sitzungen und Konferenzen der Schule, an der sie am
 meisten unterrichten, regelmässig, an denjenigen der anderen Schulen
 nach Möglichkeit und Bedarf teil. Die Lehrpersonen regeln mit den Schulleitungen die Einzelheiten. 3)
+1
 
 b. Unterrichtsausfall
 § 408. Pflichten bei Unterrichtsausfall
@@ -7534,10 +7553,6 @@ Die Verantwortung für die Handhabung der Kompensation liegt bei der
 Schulleitung und bei den einzelnen Lehrpersonen.
 1
 
-c. Unterricht ausserhalb der Stammschule
-§ 411. Unterricht ausserhalb der Stammschule
-1
-Unbefristet angestellte Mittelschullehrpersonen, denen an der Stammschule kein Unterrichtspensum im Umfang ihres vertraglich vereinbarten
 1
 
 )
@@ -7546,13 +7561,17 @@ Unbefristet angestellte Mittelschullehrpersonen, denen an der Stammschule kein U
 )
 2
 
-124
-
 § 407 Absatz 2 Fassung vom 9. Mai 2011.
 § 407 Absatz 3 angefügt am 9. Mai 2011.
 § 407 Absatz 4 angefügt am 9. Mai 2011.
 
+125
+
 126.3
+c. Unterricht ausserhalb der Stammschule
+§ 411. Unterricht ausserhalb der Stammschule
+1
+Unbefristet angestellte Mittelschullehrpersonen, denen an der Stammschule kein Unterrichtspensum im Umfang ihres vertraglich vereinbarten
 Pensums zugeteilt werden kann, können verpflichtet werden, Unterrichtsstunden aufgrund ihrer Ausbildung an einer anderen kantonalen Schule
 zu übernehmen.
 2
@@ -7583,12 +7602,6 @@ c) Arbeit ohne Präsenzverpflichtung wie Unterrichtsvorbereitung, Auswertung, Au
 usw.2)
 1
 
-§ 413.3) Pflichtpensum
-Das wöchentliche Pflichtpensum (Vollpensum) der Lehrpersonen an den
-Mittelschulen beträgt grundsätzlich 23.5 Lektionen zu 45 Minuten.
-
-1
-
 1
 
 )
@@ -7596,19 +7609,18 @@ Mittelschulen beträgt grundsätzlich 23.5 Lektionen zu 45 Minuten.
 
 2
 
-3
-
-)
+126
 
 § 412bis eingefügt am 9. Mai 2011.
 Der Regierungsrat hat am 16. November 2010 die prozentuale Aufteilung der
 Arbeitszeit auch für den Mittelschulbereich festgelegt. Der Unterricht gemäss
 § 406bis Absatz 2 Buchstabe a umfasst mindestens 85 % der Jahresarbeitszeit einer Lehrperson (RRB Nr. 2010/2086).
-§ 413 Fassung vom 20. Juni 2011.
-
-125
 
 126.3
+§ 413.1) Pflichtpensum
+1
+Das wöchentliche Pflichtpensum (Vollpensum) der Lehrpersonen an den
+Mittelschulen beträgt grundsätzlich 23.5 Lektionen zu 45 Minuten.
 2
 Das wöchentliche Pflichtpensum (Vollpensum) der Lehrpersonen für Musik, Sport, Bildnerisches Gestalten und Werken, Instrumentalunterricht und
 Sologesang beträgt 24.5 Lektionen zu 45 Minuten.
@@ -7617,11 +7629,8 @@ Das wöchentliche Pflichtpensum (Vollpensum) der Lehrpersonen für
 Hauswirtschaftsunterricht beträgt bei Einsatz in den hauswirtschaftlichen
 Wochenkursen der Maturitätslehrgänge 25.5 Lektionen zu 45 Minuten.
 4
-Lehrpersonen mit Klassenleitungsfunktion werden mit 0.3 Lektionen pro
-Klasse und Woche entlastet.1)
-
-§ 413bis.2) Präsenzzeit
-1
+...2)
+§ 413bis.3) Präsenzzeit
 Die Lehrpersonen mit Vollpensum stehen der Schule während der ordentlichen Unterrichtszeit zur Verfügung.
 2
 Bei Teilzeitlehrpersonen wird in angemessener Weise auf die Ansprüche
@@ -7633,10 +7642,12 @@ Es besteht kein Anspruch auf einen persönlichen Lektionsplan, der bestimmte fre
 Gemeinschaftsaufgaben nach § 406bis Absatz 2 Buchstabe b können im
 Bedarfsfall auch ausserhalb der Unterrichtszeiten einschliesslich Samstag
 angesetzt werden.
-1b. Weiterbildung3)
-§ 414.4) Reduktion des Unterrichtspensums
+1
+
+1b. Weiterbildung4)
+§ 414.5) Reduktion des Unterrichtspensums
 Das Departement für Bildung und Kultur kann, wenn triftige Gründe vorliegen, das Unterrichtspensum ohne Lohnkürzung reduzieren.
-§ 414bis.5) Grundsatz
+§ 414bis.6) Grundsatz
 1
 Die Weiterbildung der Mittelschullehrpersonen dient dem Erhalten und
 Erweitern von Kenntnissen und Fähigkeiten, dem Erneuern und Vertiefen
@@ -7647,26 +7658,32 @@ Weiterbildung umfasst insbesondere berufsbegleitende Lehrgänge, Seminare, Kurse
 Intensivweiterbildungen, Nachdiplomkurse und -studien.
 3
 Die Massnahmen zur Weiterbildung bilden Gegenstand der Mitarbeitendengespräche zwischen Vorgesetzten und Lehrpersonen.
-
 1
 
 )
 )
+
+2
+
 3
+
 )
-4
 )
 5
 )
-2
+6
+)
+4
 
-126
-
-§ 413 Absatz 4 angefügt am 26. August 2013.
+§ 413 Fassung vom 20. Juni 2011.
+Die Änderung von § 413 Absatz 4 eingefügt am 26. August 2013 (Inkrafttreten
+1. August 2014) wurde mit RRB Nr. 2014/570 vom 24. März 2014 für die Globalbudgetperiode 2016-2018 sistiert und tritt noch nicht in Kraft.
 § 313bis eingefügt am 9. Mai 2011.
 Titel eingefügt am 9. Mai 2011.
 § 414 Fassung vom 20. Juni 2011.
 § 414bis eingefügt am 9. Mai 2011.
+
+127
 
 126.3
 § 414ter.1) Finanzierung
@@ -7717,11 +7734,11 @@ schriftlich zu benachrichtigen.
 )
 2
 
+128
+
 § 414ter eingefügt am 9. Mai 2011.
 § 414quater eingefügt am 9. Mai 2011.
 § 414quinquies eingefügt am 9. Mai 2011.
-
-127
 
 126.3
 3. Altersentlastung
@@ -7774,11 +7791,11 @@ Die Stellvertretung erhält keine Altersentlastung.
 )
 2
 
-128
-
 § 417 Fassung vom 4. Juni 2013.
 § 418 Fassung vom 4. Juni 2013.
 § 420 Fassung vom 4. Juni 2013.
+
+129
 
 126.3
 § 422. Nebenbeschäftigungen
@@ -7821,9 +7838,9 @@ Im Einzelfall entscheidet das Departement für Bildung und Kultur.
 
 )
 
-§ 425 Fassung vom 20. Juni 2011.
+130
 
-129
+§ 425 Fassung vom 20. Juni 2011.
 
 126.3
 § 427. Berechnung der Dienstjahre
@@ -7863,12 +7880,12 @@ werden.
 )
 2
 
-130
-
 § 430 Fassung vom 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 432 – 437 aufgehoben am 20. Juni 2011.
 § 438 Fassung vom 20. Juni 2011.
+
+131
 
 126.3
 3. Einzelregelungen
@@ -7902,10 +7919,10 @@ c) Höhereinreihungen nach neuem Recht werden bis spätestens 31. Juli
 
 2
 
+132
+
 § 439bis eingefügt am 8. Mai 2012.
 § 440bis eingefügt am 20. Juni 2011.
-
-131
 
 126.3
 Anhang 1: Lohn
@@ -7956,8 +7973,6 @@ Anhang 2: …6)
 )
 2
 
-132
-
 § 441 aufgehoben am 20. Juni 2011.
 § 442 Fassung vom 20. Juni 2011.
 § 443 Fassung vom 20. Juni 2011.
@@ -7966,6 +7981,8 @@ Anhang 2: …6)
 Anhang 2 aufgehoben am 20. Juni 2011.
 §§ 445 und 446 aufgehoben am 20. Juni 2011.
 § 447 aufgehoben am 9. Mai 2011.
+
+133
 
 126.3
 Anhang 3: Einzelregelungen
@@ -7996,10 +8013,10 @@ Anhang 4: …1)
 
 2
 
+134
+
 Anhang 4 aufgehoben am 9. Mai 2011.
 § 451 aufgehoben am 9. Mai 2011.
-
-133
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -8046,11 +8063,11 @@ wirksam, wenn die Lehrperson nicht innert 10 Tagen seit Erhalt der schriftlichen
 )
 2
 
-134
-
 § 452 Fassung vom 9. Mai 2011.
 § 453 Fassung vom 20. Juni 2011.
 § 454 Fassung vom 20. Juni 2011.
+
+135
 
 126.3
 § 454bis.1) Befristete Anstellung
@@ -8065,11 +8082,16 @@ C. Auflösung des Anstellungsverhältnisses
 Berufsbildung; GBB; BGS 416.111)
 1
 Die Kündigung ist grundsätzlich nur auf Ende eines Schulhalbjahres möglich.
+1bis
+Im Fall von Mutterschaft ist die Kündigung auf das Ende des Mutterschaftsurlaubs möglich.
 2
 Liegen wichtige Gründe vor, kann die Kündigung auch auf einen andern
 Zeitpunkt erfolgen.
 3
 Die Kündigungsfrist beträgt vier Monate.
+4
+Die Kündigungsfrist im Fall von Absatz 1bis Mutterschaft beträgt zwei
+Monate.
 
 D. Inhalt des Anstellungsverhältnisses
 1. Pflichten der Lehrpersonen
@@ -8088,11 +8110,8 @@ und die Entwicklung der Schule.
 Die pädagogischen Aufgaben setzen einen hohen Ausbildungsstandard
 und eine hohe Leistungsbereitschaft der Lehrpersonen voraus. Die Lehrpersonen sind sich ihres Vorbildcharakters bewusst. Ihre Tätigkeit zeichnet
 sich durch eine hohe Professionalität aus.4)
-4
-Die gewissenhafte Erfüllung der Pflichten allein vermag den Lehrerfolg
-nicht zu garantieren. Dieser ist von weiteren, durch die Lehrpersonen nicht
-beeinflussbaren Faktoren abhängig. Sie müssen deshalb während ihrer
-gesamten Lehrtätigkeit an ihrer fachlichen, pädagogischen und persönlichen Kompetenz arbeiten, um den sich immer rascher ändernden techno1
+
+1
 
 )
 )
@@ -8102,15 +8121,19 @@ gesamten Lehrtätigkeit an ihrer fachlichen, pädagogischen und persönlichen Ko
 )
 2
 
+136
+
 § 454bis eingefügt am 20. Juni 2011.
-§ 455 Fassung vom 22. April 2014.
+§ 455 Fassung vom 17. Februar 2015.
 § 456 Sachüberschrift Fassung vom 9. Mai 2011.
 § 456 Absatz 3 Fassung vom 9. Mai 2011.
 
-135
-
 126.3
-logischen, wirtschaftlichen, politischen und gesellschaftlichen Gegebenheiten gewachsen zu sein.
+4
+Die gewissenhafte Erfüllung der Pflichten allein vermag den Lehrerfolg
+nicht zu garantieren. Dieser ist von weiteren, durch die Lehrpersonen nicht
+beeinflussbaren Faktoren abhängig. Sie müssen deshalb während ihrer
+gesamten Lehrtätigkeit an ihrer fachlichen, pädagogischen und persönlichen Kompetenz arbeiten, um den sich immer rascher ändernden technologischen, wirtschaftlichen, politischen und gesellschaftlichen Gegebenheiten gewachsen zu sein.
 5
 Die Lehrerschaft ist zur Erfüllung ihres Auftrages auch auf eine vertrauensvolle Zusammenarbeit mit den Lehrbetrieben, den Eltern, den Behörden und weiteren Bildungspartnern angewiesen.1)
 6
@@ -8120,6 +8143,7 @@ eigenen Lehrtätigkeit auf angemessene Freiräume während der unterrichtsfreien
 Der Pflichtenkreis der Lehrpersonen wird im Einzelnen durch die Schulgesetzgebung und die darauf beruhenden Regelungen sowie die in den Bildungsverordnungen festgelegten Bildungsziele bestimmt.3)
 8
 …4)
+
 § 456bis.5) Tätigkeitsbereiche
 1
 Der Auftrag der Lehrpersonen ist ganzheitlich zu verstehen. Den Rahmen
@@ -8136,10 +8160,6 @@ c) Zusammenarbeit mit den Organisationen der Arbeitswelt, den abgebenden und auf
 Spezialdiensten der Schule;
 d) Weiterbildung in allen Tätigkeitsbereichen, persönliche Weiterbildung;
 e) Übernahme von besonderen Aufgaben in Absprache mit der Schulleitung wie Schulleitungsfunktionen, Fachschaftspräsidium, Stundenplanung, Mentorate usw.
-§ 457. Pflichten bei Teilzeitbeschäftigung
-1
-Der Auftrag für die Lehrpersonen mit Vollpensum gilt auch für die Lehrpersonen mit Teilpensum sowie für die Stellvertretenden. In Absprache mit
-
 1
 
 )
@@ -8152,15 +8172,18 @@ Der Auftrag für die Lehrpersonen mit Vollpensum gilt auch für die Lehrpersonen
 )
 2
 
-136
-
 § 456 Absatz 5 Fassung vom 9. Mai 2011.
 § 456 Absatz 6 Fassung vom 9. Mai 2011.
 § 456 Absatz 7 Fassung vom 9. Mai 2011.
 § 456 Absatz 8 aufgehoben am 9. Mai 2011.
 § 456bis eingefügt am 9. Mai 2011.
 
+137
+
 126.3
+§ 457. Pflichten bei Teilzeitbeschäftigung
+1
+Der Auftrag für die Lehrpersonen mit Vollpensum gilt auch für die Lehrpersonen mit Teilpensum sowie für die Stellvertretenden. In Absprache mit
 der Schulleitung leisten die Lehrpersonen in den Bereichen gemäss § 456bis
 Absatz 2 Buchstaben b-e den Anteil, der ihrem Pensum entspricht.1)
 2
@@ -8198,9 +8221,6 @@ oder die Direktorin kann Ausnahmen bewilligen. Bei Bedarf kann der Unterrichtsau
 werden.
 2
 Anstelle einer Kompensation kann auch ein Lohnabzug erfolgen.
-3
-Die Verantwortung für die Handhabung der Kompensation liegt bei der
-Schulleitung und bei den einzelnen Lehrpersonen.
 1
 
 1
@@ -8210,12 +8230,17 @@ Schulleitung und bei den einzelnen Lehrpersonen.
 
 2
 
+138
+
 § 457 Absatz 1 Fassung vom 9. Mai 2011.
 § 457 Absatz 2 aufgehoben am 9. Mai 2011.
 
-137
-
 126.3
+3
+
+Die Verantwortung für die Handhabung der Kompensation liegt bei der
+Schulleitung und bei den einzelnen Lehrpersonen.
+
 c. Unterricht ausserhalb der Stammschule
 § 462. Unterricht ausserhalb der Stammschule
 1
@@ -8257,9 +8282,9 @@ Der Tätigkeitsbereich gemäss § 456bis Absatz 2 Buchstabe a umfasst mindestens
 
 )
 
-138
-
 § 463bis eingefügt am 9. Mai 2011.
+
+139
 
 126.3
 § 464.1) Pflichtpensum
@@ -8282,8 +8307,7 @@ Arbeiten ausgeglichen.4)
 Arbeiten nach § 456bis Absatz 2 Buchstaben b-e die 15 Prozent der Arbeitszeit überschreiten, sowie einzelne Stellvertretungen werden in Absprache mit der Schulleitung entweder durch Entlastungslektionen oder
 durch ein Minderpensum entschädigt.5)
 5
-Lehrpersonen mit Klassenleitungsfunktion werden mit 0.2 Lektionen pro
-Klasse und Woche entlastet.6)
+...6)
 § 465. Reduktion des Pflichtpensums7)
 Das Departement für Bildung und Kultur kann, wenn triftige Gründe vorliegen, das Unterrichtspensum ohne Kürzung des Lohnes reduzieren.
 2. Urlaub
@@ -8299,7 +8323,6 @@ der Direktorin, für eine längere Dauer auf Antrag des Direktors oder der
 Direktorin vom Amt für Berufsbildung und Berufsberatung gewährt.
 3
 Diese Regelungen gelten nicht für den Mutterschaftsurlaub.
-
 1
 
 )
@@ -8312,19 +8335,22 @@ Diese Regelungen gelten nicht für den Mutterschaftsurlaub.
 )
 6
 )
-7
-)
 2
+
+7
+
+)
+
+140
 
 § 464 Fassung vom 22. April 2008.
 § 464 Absatz 1 Fassung vom 20. Juni 2011.
 § 464 Absatz 2 Fassung vom 20. Juni 2011.
 § 464 Absatz 3 angefügt am 9. Mai 2011.
 § 464 Absatz 4 angefügt am 9. Mai 2011.
-§ 464 Absatz 5 angefügt am 26. August 2013.0
+Die Änderung von § 464 Absatz 5 eingefügt am 26. August 2013 (Inkrafttreten
+1. August 2014) wurde mit RRB Nr. 2014/570 vom 24. März 2014 für die Globalbudgetperiode 2016-2018 sistiert und tritt noch nicht in Kraft.
 § 465 Sachüberschrift Fassung vom 20. Juni 2011.
-
-139
 
 126.3
 § 467. Militär-, Zivil- und Zivilschutzdienst
@@ -8371,7 +8397,7 @@ nach § 468 GAV erfüllt.
 An die Bewilligung des Studienurlaubs können Auflagen geknüpft werden.
 1
 
-140
+141
 
 126.3
 § 472. Urlaubsbericht
@@ -8429,10 +8455,10 @@ c) für ein Pensum von 11–16 Lektionen: 1 Lektion pro Woche.
 
 2
 
+142
+
 § 474 Fassung vom 4. Juni 2013.
 § 475 Fassung vom 4. Juni 2013.
-
-141
 
 126.3
 § 476. Beginn des Anspruchs
@@ -8475,10 +8501,10 @@ ist in den §§ 498 - 500 geregelt.
 
 2
 
-142
-
 § 477 Fassung vom 4. Juni 2013.
 § 482 Fassung vom 20. Juni 2011.
+
+143
 
 126.3
 § 483. Anrechnung von Schuldienst
@@ -8519,9 +8545,9 @@ und Kultur Ausnahmen gestatten.
 
 )
 
-§ 487 Fassung vom 20. Juni 2011.
+144
 
-143
+§ 487 Fassung vom 20. Juni 2011.
 
 126.3
 3. …1)
@@ -8562,13 +8588,13 @@ c) Höhereinreihungen nach neuem Recht werden bis spätestens 31. Juli
 )
 2
 
-144
-
 Titel aufgehoben am 20. Juni 2011.
 §§ 489 - 494 aufgehoben am 20. Juni 2011.
 Titel 4. eingefügt am 8. Mai 2012.
 § 494bis eingefügt am 8. Mai 2012.
 § 496bis eingefügt am 20. Juni 2011.
+
+145
 
 126.3
 Anhang 1: Lohn
@@ -8617,12 +8643,12 @@ bisherigen Funktion entsprechende Lohnklasse, sofern diese höher liegt als
 )
 2
 
+146
+
 § 497 aufgehoben am 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 § 498 Fassung vom 20. Juni 2011.
 § 499 Fassung vom 20. Juni 2011.
-
-145
 
 126.3
 die Einreihung nach Absatz 1. Eine Höhereinreihung als in die maximale
@@ -8652,12 +8678,12 @@ c. …3)
 )
 2
 
-146
-
 Titel aufgehoben am 20. Juni 2011.
 § 500 Fassung vom 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 501 und 502 aufgehoben am 20. Juni 2011.
+
+147
 
 126.3
 Anhang 2: Einzelregelungen
@@ -8700,12 +8726,12 @@ Mentorate errichten.
 )
 2
 
+148
+
 § 503 aufgehoben am 20. Juni 2011.
 Titel Fassung vom 22. April 2014.
 § 505 Fassung vom 22. April 2014.
 Sachüberschrift Fassung vom 22. April 2014.
-
-147
 
 126.3
 2
@@ -8743,7 +8769,7 @@ oder die betreffende Mentorin während der Dauer der Stundenentlastung
 für andere Betreuungsaufgaben einsetzen.
 1
 
-148
+149
 
 126.3
 § 514. Entschädigung
@@ -8780,12 +8806,12 @@ Anhang 3: …3)
 )
 2
 
+150
+
 Titel c aufgehoben am 22. April 2008.
 §§ 516-518 aufgehoben am 22. April 2008.
 Anhang 3 aufgehoben am 9. Mai 2011.
 § 519 aufgehoben am 9. Mai 2011.
-
-149
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -8804,8 +8830,6 @@ Inkrafttreten GAV am 1. Januar 2005 (§ 21).4)
 )
 2
 3
-
-150
 
 Titel XI aufgehoben am 8. Juni 2010.
 Titel A aufgehoben am 8. Juni 2010.
@@ -8837,5 +8861,8 @@ Bst. d);
 - 26. August 2013 am 1. August 2014;
 - 29. Oktober 2013 am 1. Januar 2014;
 - 22. April 2014 am 1. August 2013;
-- 12. August 2014 am 1. August 2014.
-- 12. August 2014 am 1. September 2014.
+- 12. August 2014 am 1. August 2014;
+- 12. August 2014 am 1. September 2014;
+- 17. Februar 2015 am 1. Februar 2015.
+
+151
