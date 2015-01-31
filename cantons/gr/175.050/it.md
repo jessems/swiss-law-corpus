@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "175.050"
 title: "Gemeindegesetz des Kantons Graubünden"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/49580/it"
+version: "2015-02-01"
+source: "https://www.lexfind.ch/tolv/49587/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9354"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 175.050
 
 Legge sui comuni del Cantone dei Grigioni
-del 28 aprile 1974 (stato 1 gennaio 2013)
+del 28 aprile 1974 (stato 1 febbraio 2015)
 
 accettata dal Popolo il 28 aprile 19741)
 
@@ -567,9 +567,10 @@ l'adesione e l'uscita di comuni, nonché la procedura da seguire per l'accertame
 corporazione;
 h)
 la responsabilità per le obbligazioni della corporazione;
-i)
-lo scioglimento della corporazione, l'impiego del patrimonio e l'estinzione dei
-debiti;
+i) * lo scioglimento della corporazione, che nel caso di aggregazioni di comuni
+può avvenire con un termine di disdetta di almeno tre mesi, imperativamente
+per la data dell'aggregazione, nonché l'impiego del patrimonio e l'estinzione
+dei debiti;
 k)
 il diritto di iniziativa dei comuni e degli aventi diritto di voto;
 l)
@@ -585,7 +586,6 @@ Le seguenti competenze non possono essere sottratte alla totalità degli aventi 
 di voto:
 a)
 l'emanazione dello statuto che necessita dell'approvazione di tutti i comuni;
-
 11
 
 175.050
@@ -1153,16 +1153,67 @@ entro due anni dall'entrata in vigore della presente legge.
 Art. 103b * Corporazioni patriziali
 1
 Le corporazioni patriziali esistenti sottostanno alle disposizioni dell'articolo 82.
-Art. 104
-IV. Entrata in vigore *
-1
-Il Governo stabilisce la data dell'entrata in vigore. 6)
+Art. 103c *
 
-6)
+V. Disposizioni transitorie relative alla revisione parziale del 23 aprile 2014 concernenti le corporazioni regionali
+1. Diritto vigente
+1
+Le corporazioni regionali possono svolgere i compiti loro delegati al massimo per
+due anni dopo l'entrata in vigore della suddivisione del Cantone in regioni. Per la durata della loro esistenza, per queste corporazioni regionali fanno stato le disposizioni
+dell'articolo 1 e degli articoli 50 - 59 e le ulteriori disposizioni determinanti per le
+corporazioni regionali.
+2
+Le corporazioni regionali che non svolgono più alcun compito verranno sciolte con
+effetto a questa data, le disposizioni di cui al capoverso 1 non saranno quindi valide
+per loro.
+Art. 103d * 2. Patrimonio e obbligazioni
+1
+Un eventuale patrimonio della corporazione o eventuali obbligazioni vanno distribuiti tra i comuni della corporazione regionale secondo la loro partecipazione ai costi o al loro obbligo di contribuzione, salvo diversa decisione nello statuto o salvo diversa decisione dei comuni della corporazione regionale. Le corporazioni regionali
+comunicano al Governo la conclusione della procedura di liquidazione e con ciò al
+contempo il loro scioglimento.
+Art. 103e * 3. Lavori di scioglimento
+1
+Gli ultimi organi della corporazione regionale sono responsabili oltre la data dello
+scioglimento per una conclusione regolare dei lavori di scioglimento. Sono autorizzati e tenuti a procedere agli atti giuridici necessari a tale scopo e a fornire spiegazioni.
 
 22
 
+175.050
+2
+
+I conti dell'ultimo anno delle corporazioni regionali che sono state sciolte vengono
+approvati dalla regione corrispondente o dalla regione alla quale è stata attribuita la
+maggior parte del territorio dei comuni della ex corporazione regionale. I conti della
+corporazione regionale Grigioni settentrionale vengono approvati dalla regione Plessur.
+Art. 103f *
+4. Istituti archivistici
+1
+Gli ultimi organi delle corporazioni regionali sono responsabili per un'archiviazione e una consegna ordinate.
+Art. 103g * 5. Strumenti di lavoro, mobilio e fondi
+1
+Le corporazioni regionali cedono senza dovere indennizzo alcuno alla regione gli
+strumenti di lavoro necessari disponibili al momento del trasferimento e di cui la regione ha bisogno, il mobilio necessario, nonché i fondi necessari e i diritti reali limitati. L'iscrizione nel registro fondiario avviene senza la riscossione di tasse su notificazione da parte della regione.
+2
+Se la corporazione regionale e la regione non giungono a un'intesa per quanto riguarda l'attribuzione di fondi e di diritti reali limitati, decide il Governo in via defi nitiva.
+Art. 103h * 6. Regione
+1
+I sindaci dei comuni della regione costituiscono un organo transitorio che garantisce il funzionamento della regione al momento dell'entrata in vigore della suddivisione del Cantone in regioni. Sono autorizzati e tenuti a procedere agli atti giuridici
+necessari a tale scopo e a fornire spiegazioni.
+2
+Lo statuto va emanato a norma dell'articolo 62e.
+3
+Lo statuto va inoltrato per approvazione al Governo al più tardi un mese prima
+dell'entrata in vigore della suddivisione del Cantone in regioni.
+Art. 104
+IV. Entrata in vigore *
+1
+Il Governo stabilisce la data dell'entrata in vigore. 1)
+
+1)
+
 Entrata in vigore il 1° luglio 1974 giusta DG 10 giugno 1974
+
+23
 
 175.050
 
@@ -1230,6 +1281,8 @@ Decisione
 07.12.2005
 07.12.2005
 
+24
+
 Entrata in vigore
 01.07.1974
 12.06.1994
@@ -1422,8 +1475,6 @@ revisione totale
 Rimando AGS
 -
 
-23
-
 175.050
 Decisione
 07.12.2005
@@ -1492,8 +1543,6 @@ Decisione
 31.08.2006
 31.08.2006
 31.08.2006
-
-24
 
 Entrata in vigore
 01.07.2006
@@ -1710,6 +1759,8 @@ Rimando AGS
 2006, 3310
 2006, 3310
 
+25
+
 175.050
 Decisione
 31.08.2006
@@ -1741,6 +1792,15 @@ Decisione
 14.02.2012
 14.02.2012
 14.02.2012
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+
+26
 
 Entrata in vigore
 01.01.2007
@@ -1772,6 +1832,13 @@ Entrata in vigore
 01.07.2012
 01.07.2012
 01.07.2012
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
 
 Elemento
 Art. 93 cpv. 4
@@ -1803,6 +1870,13 @@ Art. 89 cpv. 1
 Art. 89 cpv. 2
 Art. 89 cpv. 3
 Art. 103b
+Art. 52 cpv. 1, i)
+Art. 103c
+Art. 103d
+Art. 103e
+Art. 103f
+Art. 103g
+Art. 103h
 
 Cambiamento
 introduzione
@@ -1834,6 +1908,13 @@ modifica
 modifica
 introduzione
 introduzione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2006, 3310
@@ -1844,9 +1925,13 @@ Rimando AGS
 2010, 2402
 2010, 2402
 2010, 2550
--
-
-25
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 
 175.050
 
@@ -1913,8 +1998,6 @@ Art. 41 cpv. 2
 Art. 42
 Art. 43
 Art. 44
-
-26
 
 Decisione
 28.04.1974
@@ -2112,6 +2195,8 @@ Rimando AGS
 2006, 3310
 -
 
+27
+
 175.050
 Elemento
 Art. 44a
@@ -2132,6 +2217,7 @@ Art. 50 cpv. 4
 Art. 51
 Art. 51 cpv. 2
 Art. 52
+Art. 52 cpv. 1, i)
 Art. 53
 Art. 54
 Art. 55
@@ -2179,7 +2265,8 @@ Art. 83 cpv. 3
 Art. 85
 Art. 87
 Art. 88
-Art. 89
+
+28
 
 Decisione
 31.08.2006
@@ -2200,6 +2287,7 @@ Decisione
 07.12.2005
 31.08.2006
 07.12.2005
+13.01.2015
 07.12.2005
 07.12.2005
 07.12.2005
@@ -2247,7 +2335,6 @@ Decisione
 26.11.2000
 07.12.2005
 31.08.2006
-26.11.2000
 
 Entrata in vigore
 01.01.2009
@@ -2268,6 +2355,7 @@ Entrata in vigore
 01.07.2006
 01.01.2007
 01.07.2006
+01.02.2015
 01.07.2006
 01.07.2006
 01.07.2006
@@ -2315,7 +2403,6 @@ Entrata in vigore
 01.01.2001
 01.07.2006
 01.01.2007
-01.01.2001
 
 Cambiamento
 abrogazione
@@ -2336,6 +2423,7 @@ abrogazione
 revisione totale
 modifica
 revisione totale
+modifica
 revisione totale
 revisione totale
 revisione totale
@@ -2383,22 +2471,20 @@ modifica
 abrogazione
 revisione totale
 revisione totale
-revisione totale
 
 Rimando AGS
 2006, 3310
+2015-005
 2006, 3310
 2006, 3310
 2006, 3310
 2006, 3310
 2006, 3310
 2006, 3310
--
-
-27
 
 175.050
 Elemento
+Art. 89
 Art. 89 cpv. 1
 Art. 89 cpv. 2
 Art. 89 cpv. 3
@@ -2427,11 +2513,16 @@ Art. 101 cpv. 2
 Art. 103 cpv. 3
 Art. 103a
 Art. 103b
+Art. 103c
+Art. 103d
+Art. 103e
+Art. 103f
+Art. 103g
+Art. 103h
 Art. 104
 
-28
-
 Decisione
+26.11.2000
 14.02.2012
 14.02.2012
 14.02.2012
@@ -2460,9 +2551,16 @@ Decisione
 12.06.1994
 31.08.2006
 14.02.2012
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 31.08.2006
 
 Entrata in vigore
+01.01.2001
 01.07.2012
 01.07.2012
 01.07.2012
@@ -2491,9 +2589,16 @@ Entrata in vigore
 12.06.1994
 01.01.2007
 01.07.2012
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
 01.01.2007
 
 Cambiamento
+revisione totale
 modifica
 modifica
 introduzione
@@ -2522,6 +2627,12 @@ modifica
 introduzione
 introduzione
 introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 modifica titolo
 
 Rimando AGS
@@ -2530,4 +2641,12 @@ Rimando AGS
 2006, 3310
 2006, 3310
 2006, 3311
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 2006, 3311
+
+29
