@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/396"
 title: "Verordnung vom 6. Juni 2008 über Einsätze des Zivilschutzes zugunsten der Gemeinschaft (VEZG)"
 short: "VEZG"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/396/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-396-20080701-de-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/396/20150201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-396-20150201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Gemeinschaft
 520.14
 
 (VEZG)
-vom 6. Juni 2008 (Stand am 1. Juli 2008)
+vom 6. Juni 2008 (Stand am 1. Februar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20021
@@ -25,18 +25,18 @@ gestützt auf Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20021
 verordnet:
 
 1. Abschnitt: Grundsätze
-Art. 1
+Art. 12
 
 Gegenstand
 
 1 Diese Verordnung regelt die Einsätze des Zivilschutzes zugunsten der Gemein-
 
-schaft auf nationaler Ebene sowie die Voraussetzungen zur Bewilligung solcher
-Einsätze auf kantonaler und kommunaler Ebene.
-2 Einsätze des Zivilschutzes zugunsten der Gemeinschaft (Gemeinschaftseinsätze)
-sind Dienstleistungen von Schutzdienstpflichtigen nach Artikel 27 Absätze 1 Buchstabe d und 2 Buchstabe c BZG, bei denen Leistungen für Dritte, namentlich für
-Behörden, Organisationen, Vereine oder Aussteller, erbracht werden.
+schaft (Gemeinschaftseinsätze) auf nationaler Ebene sowie die Voraussetzungen zur
+Bewilligung solcher Einsätze auf kantonaler, regionaler und kommunaler Ebene.
+2 Gemeinschaftseinsätze
 
+sind Dienstleistungen von Schutzdienstpflichtigen nach
+Artikel 27a BZG, bei denen Leistungen für Dritte, namentlich für Behörden, Organisationen, Vereine oder Aussteller, erbracht werden.
 Art. 2
 
 Voraussetzungen
@@ -63,6 +63,9 @@ das unterstützte Vorhaben nicht überwiegend dem Ziel der Geldmittelbeschaffung
 AS 2008 2887
 1
 SR 520.1
+2
+Fassung gemäss Anhang Ziff. 2 der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
 
 1
 
@@ -77,9 +80,9 @@ Gesuch
 
 1 Gesuche für Gemeinschaftseinsätze auf nationaler Ebene sind von den Veranstal-
 
-tern dem Bundesamt für Bevölkerungsschutz (BABS) zwei Jahre vor dem Beginn
+tern dem Bundesamt für Bevölkerungsschutz (BABS) spätestens ein Jahr vor Beginn
 des Gemeinschaftseinsatzes einzureichen. In begründeten Ausnahmefällen kann auf
-verspätet eingereichte Gesuche eingetreten werden.
+verspätet eingereichte Gesuche eingetreten werden.3
 2 Die Eingabe erfolgt über das für den Zivilschutz zuständige Amt des betroffenen
 
 Kantons. Dieses ergänzt das Gesuch mit einer Stellungnahme bezüglich der Einsatzmöglichkeiten und der Verfügbarkeit der personellen und materiellen Mittel und
@@ -123,9 +126,14 @@ wird im Entscheid im Einvernehmen mit diesen Kantonen und dem Gesuchsteller
 oder der Gesuchstellerin der für die Koordination und Leitung zuständige Kanton
 bestimmt.
 
+3
+
 2
 
-Einsätze zugunsten der Gemeinschaft
+Fassung gemäss Anhang Ziff. 2 der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
+
+Einsätze des Zivilschutzes zugunsten der Gemeinschaft. V
 
 Art. 6
 
@@ -141,6 +149,31 @@ Zivilschutzes notwendige Armeematerial kostenlos zur Verfügung.
 muss er oder sie bei der Logistikbasis der Armee separat anfordern. Die Abgabe
 dieses zusätzlichen Materials sowie die Vereinbarung des privatrechtlichen Entgelts
 richten sich nach den entsprechenden Weisungen des VBS.
+Art. 6a4
+
+Überweisung eines Gewinnanteils an den Ausgleichsfonds der
+Erwerbsersatzordnung
+
+1 Gesuche können bewilligt werden, wenn der Gesuchsteller oder die Gesuchstelle-
+
+rin sich vertraglich bereit erklärt, im Falle der Erwirtschaftung eines namhaften
+Gewinns:
+a.
+
+einen angemessenen Teil des Gewinns an den Ausgleichsfonds der Erwerbsersatzordnung zu überweisen; und
+
+b.
+
+dem BABS auf Verlangen die Schlussabrechnung des Vorhabens vorzulegen.
+
+2 Der zu überweisende Betrag entspricht höchstens der Summe des nach der Er-
+
+werbsersatzordnung an die eingesetzten Schutzdienstpflichtigen ausbezahlten Erwerbsersatzes.
+Art. 6b5
+
+Haftung
+
+Das BABS entscheidet, ob der Gesuchsteller oder die Gesuchstellerin vor der Bewilligung des Gemeinschaftseinsatzes einen speziellen Versicherungsschutz abschliessen muss.
 Art. 7
 
 Kostentragung für Sold, Aufgebot, Reise, Verpflegung
@@ -152,18 +185,140 @@ Zivilschutz mit eigenem Haushalt und Gemeinschaftsunterkunft. Das BABS kann
 Pauschalansätze für die Entschädigung dieser Kosten festlegen.
 2 Die übrigen Kosten gehen zu Lasten des Gesuchstellers oder der Gesuchstellerin.
 
-3. Abschnitt:
-Gemeinschaftseinsätze auf kantonaler und kommunaler Ebene
+4
+5
+
+Eingefügt durch Anhang Ziff. 2 der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
+Eingefügt durch Anhang Ziff. 2 der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
+
+3
+
+520.14
+
+Bevölkerungs- und Zivilschutz
+
+3. Abschnitt:6
+Gemeinschaftseinsätze auf kantonaler, regionaler oder
+kommunaler Ebene
 Art. 8
-1 Die Kantone regeln die Bewilligungserteilung für die Gemeinschaftseinsätze auf
 
-kantonaler oder kommunaler Ebene und legen die Aufteilung der Kosten zwischen
-Kanton, Gemeinden und Gesuchstellern und Gesuchstellerinnen fest.
-2 Sie melden dem BABS vor deren Beginn alle auf kantonaler und kommunaler
+Gesuch
 
-Ebene bewilligten Gemeinschaftseinsätze.
+Gesuche für Gemeinschaftseinsätze auf kantonaler, regionaler oder kommunaler
+Ebene sind von den Veranstaltern und Veranstalterinnen der für den Zivilschutz
+zuständigen Stelle des betroffenen Kantons spätestens ein Jahr vor Beginn des
+Gemeinschaftseinsatzes einzureichen. In begründeten Ausnahmefällen kann auf
+verspätet eingereichte Gesuche eingetreten werden.
+Art. 8a
+
+Meldung an das BABS
+(Art. 28 Abs. 7 BZG)
+
+1 Die für den Zivilschutz zuständige Stelle des Kantons meldet dem BABS spätes-
+
+tens drei Monate vor Einsatzbeginn folgende Daten betreffend die geplanten Gemeinschaftseinsätze auf kantonaler, regionaler oder kommunaler Ebene:
+a.
+
+das zu unterstützende Vorhaben;
+
+b.
+
+den Gesuchsteller oder die Gesuchstellerin;
+
+c.
+
+die vorgesehenen Einsatzorte und -daten;
+
+d.
+
+die vorgesehenen Arbeiten;
+
+e.
+
+die insgesamt zu leistenden Diensttage.
+
+2 Entspricht
+
+der Gemeinschaftseinsatz nicht dem Zweck und den Aufgaben des
+Zivilschutzes, so weist das BABS den betreffenden Kanton spätestens zwei Wochen
+nach Eingang der Meldung an, den Einsatz nicht durchzuführen oder die nötigen
+Anpassungen vorzunehmen. Will der Kanton den Gemeinschaftseinsatz mit Anpassungen durchführen, so sind die Daten innert zwei Wochen nochmals zu melden.
+Art. 8b
+
+Bewilligung
+
+Die für den Zivilschutz zuständige Stelle des Kantons bewilligt die Gemeinschaftseinsätze auf kantonaler, regionaler oder kommunaler Ebene und legt die Aufteilung
+der Kosten zwischen Kanton, Gemeinden und Gesuchstellern und Gesuchstellerinnen fest.
+
+6
+
+4
+
+Fassung gemäss Anhang Ziff. 2 der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
+
+Einsätze des Zivilschutzes zugunsten der Gemeinschaft. V
+
+520.14
 
 4. Abschnitt: Gemeinsame Bestimmungen
+Art. 8c7
+
+Inhalt der Bewilligung
+
+Die Bewilligung für einen Gemeinschaftseinsatz muss insbesondere die folgenden
+Elemente beinhalten:
+a.
+
+Bezeichnung als Bewilligung;
+
+b.
+
+Bewilligungsbehörde;
+
+c.
+
+Bewilligungsadressaten und -adressatinnen;
+
+d.
+
+Begründung;
+
+e.
+
+gesetzliche Grundlage;
+
+f.
+
+zu unterstützendes Vorhaben;
+
+g.
+
+bewilligte Arbeiten;
+
+h.
+
+Einsatzorte und -daten;
+
+i.
+
+insgesamt zu leistende Schutzdiensttage;
+
+j.
+
+Kostentragung;
+
+k.
+
+Rechtsmittelbelehrung;
+
+l.
+
+Eröffnungsformel;
+
+m. Unterschrift der Bewilligungsbehörde mit Ort und Datum.
 Art. 9
 
 Einsatzinhalte
@@ -180,40 +335,48 @@ Art. 11
 Leistungen zugunsten des Arbeitgebers
 
 Schutzdienstpflichtige dürfen im Rahmen von Gemeinschaftseinsätzen nicht zugunsten ihres eigenen Arbeitgebers eingesetzt werden.
-
-3
-
-520.14
 Art. 12
-
-Bevölkerungs- und Zivilschutz
 
 Besondere Ereignisse
 
 Erfordern besondere Ereignisse wie Katastrophen und Notlagen den Einsatz der
 Schutzdienstpflichtigen zum Schutz und zur Betreuung der Bevölkerung, so können
+
+7
+
+Eingefügt durch Anhang Ziff. 2 der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
+
+5
+
+520.14
+
+Bevölkerungs- und Zivilschutz
+
 die an Gemeinschaftseinsätzen eingesetzten Schutzdienstpflichtigen jederzeit und
 ohne Kostenfolge vom Auftrag entbunden werden.
 
 5. Abschnitt: Schlussbestimmungen
-Art. 13
+Art. 138
 
 Vollzug
 
-Das VBS, das BABS und die Kantone vollziehen diese Verordnung im Rahmen
-ihrer Zuständigkeiten.
+1 Das BABS erlässt in Absprache mit dem Bundesamt für Sozialversicherungen
+
+Weisungen über den Vollzug von Artikel 6a.
+2 Im Übrigen vollziehen das VBS, das BABS und die Kantone diese Verordnung im
+
+Rahmen ihrer Zuständigkeiten.
 Art. 14
 
 Aufhebung bisherigen Rechtes
 
-Die Verordnung vom 5. Dezember 20032 über Einsätze des Zivilschutzes zu Gunsten der Gemeinschaft wird aufgehoben.
+Die Verordnung vom 5. Dezember 20039 über Einsätze des Zivilschutzes zu Gunsten der Gemeinschaft wird aufgehoben.
 Art. 15
 
 Änderung bisherigen Rechtes
 
-Die Zivilschutzverordnung vom 5. Dezember 20033 wird wie folgt geändert:
-Art. 11
-…
+…10
 Art. 16
 
 Übergangsbestimmung
@@ -231,10 +394,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 
-2
-3
+8
+9
+10
 
-4
+6
 
+Fassung gemäss Anhang Ziff. 2 der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
 [AS 2003 5175]
-SR 520.11. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+Die Änderung kann unter AS 2008 2887 konsultiert werden.
