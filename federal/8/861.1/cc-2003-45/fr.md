@@ -4,8 +4,8 @@ sr: "861.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/45"
 title: "Ordonnance du 9 décembre 2002 sur les aides financières à l'accueil extra-familial pour enfants"
 lang: "fr"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/45/20110201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-45-20110201-fr-pdf-a.pdf"
+version: "2015-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/45/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-45-20150201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ pour enfants
 
 861.1
 
-du 9 décembre 2002 (Etat le 1er février 2011)
+du 9 décembre 2002 (Etat le 1er février 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 9 de la loi fédérale du 4 octobre 2002 sur les aides financières à l’accueil
@@ -69,6 +69,11 @@ a.
 
 une augmentation d’un tiers du nombre de places d’accueil, mais au minimum de 10 places, ou
 
+b.
+
+une extension d’un tiers des heures d’ouverture, mais au minimum de
+375 heures par année.
+
 RO 2003 258
 1
 RS 861
@@ -81,11 +86,6 @@ Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1
 861.1
 
 Protection de la famille
-
-b.
-
-une extension d’un tiers des heures d’ouverture, mais au minimum de
-375 heures par année.
 
 4 Une structure qui change d’organisme responsable ou qui ouvre à nouveau n’est
 
@@ -144,26 +144,27 @@ c.4 accueillent les enfants pendant des blocs horaires qui durent au moins
 compris) ou au moins 2 heures l’après-midi.
 3 Est considérée comme une augmentation significative de l’offre:
 
-a.
-
 3
 4
 
 2
 
-une augmentation d’un tiers du nombre de places d’accueil, mais au minimum de 10 places, ou
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
-(RO 2011 189).
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
-(RO 2011 189).
+a.
 
-Accueil extra-familial pour enfants. Aides financières – O
+une augmentation d’un tiers du nombre de places d’accueil, mais au minimum de 10 places, ou
 
 b.
 
-861.1
-
 une extension des heures d’ouverture par l’augmentation d’un tiers du nombre de blocs horaires, mais au minimum de 50 blocs horaires par année.
+
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
+(RO 2011 189).
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
+(RO 2011 189).
+
+Aides financières à l’accueil extra-familial pour enfants. O
+
+861.1
 
 4 Une structure qui change d’organisme responsable ou qui ouvre à nouveau n’est
 
@@ -212,13 +213,20 @@ organisations privées spécialisées d’utilité publique et les collectivité
 2 Les structures coordonnant l’accueil familial de jour peuvent recevoir des aides
 financières pour les mesures suivantes:
 
-a.
-
 5
 6
 
+a.
+
 formation et perfectionnement des parents de jour qu’elles occupent ou des
 personnes en charge de la coordination;
+
+b.
+
+projets visant à améliorer la coordination (p. ex.: conception d’un réseau ou
+développement de l’organisation) ou la qualité de l’accueil dans les familles
+de jour (p. ex.: développement d’un module de formation ou de normes de
+qualité).
 
 Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
 (RO 2011 189).
@@ -231,13 +239,6 @@ Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1
 
 Protection de la famille
 
-b.
-
-projets visant à améliorer la coordination (p. ex.: conception d’un réseau ou
-développement de l’organisation) ou la qualité de l’accueil dans les familles
-de jour (p. ex.: développement d’un module de formation ou de normes de
-qualité).
-
 3 Aucune
 
 aide financière n’est allouée pour les relations individuelles liées à
@@ -247,10 +248,11 @@ Art. 9
 
 Calcul et durée des aides financières
 
-1 Les aides financières pour la formation et le perfectionnement peuvent aller jus-
+1 Les
 
-qu’à 150 francs par famille de jour occupée, mais couvrent au maximum un tiers des
-frais annuels effectifs. Elles sont accordées pendant 3 ans au plus. 7
+aides financières pour la formation et le perfectionnement peuvent aller
+jusqu’à 150 francs par famille de jour occupée, mais couvrent au maximum un tiers
+des frais annuels effectifs. Elles sont accordées pendant 3 ans au plus. 7
 2 Les aides financières allouées pour des projets visant à améliorer la coordination
 
 ou la qualité de l’accueil dans les familles de jour couvrent un tiers des frais pris en
@@ -291,6 +293,7 @@ fédéral des assurances sociales (office) avant l’ouverture de la structure, 
 3 L’office édicte des directives relatives à la présentation des demandes et établit les
 
 formulaires appropriés.
+
 7
 8
 
@@ -301,7 +304,7 @@ Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
 (RO 2011 189).
 
-Accueil extra-familial pour enfants. Aides financières – O
+Aides financières à l’accueil extra-familial pour enfants. O
 
 Art. 11
 
@@ -433,9 +436,9 @@ Art. 14c
 
 Demandes d’aides financières
 
-1 La demande d’aide financière pour des projets à caractère novateur doit compren-
+1 La demande d’aide financière pour des projets à caractère novateur doit com-
 
-dre:
+prendre:
 
 10
 11
@@ -456,7 +459,7 @@ RS 211.222.338
 Introduite par le ch. I de l’O du 29 août 2007 (RO 2007 4383). Nouvelle teneur selon le
 ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 189).
 
-Accueil extra-familial pour enfants. Aides financières – O
+Aides financières à l’accueil extra-familial pour enfants. O
 
 861.1
 
@@ -491,9 +494,9 @@ d.
 le montant des participations financières cantonale et communale à l’accueil
 extra-familial pour enfants d’âge préscolaire au cours de l’année civile précédant l’élaboration du concept détaillé du projet.
 
-2 L’office conclut les contrats de prestations avec les personnes physiques ou mora-
+2 L’office conclut les contrats de prestations avec les personnes physiques ou mo-
 
-les responsables des projets à caractère novateur. Les contrats de prestations fixent
+rales responsables des projets à caractère novateur. Les contrats de prestations fixent
 les objectifs à atteindre, le montant et la durée de la participation financière de la
 Confédération, les modalités de paiement, les conséquences en cas de non-exécution, le suivi scientifique du projet, l’établissement de rapports et l’évaluation à
 conduire.
@@ -508,17 +511,24 @@ Dispositions transitoires
 
 1 Les demandes d’aides financières pour les structures ouvrant, augmentant leur
 
-offre ou débutant la réalisation d’une mesure entre le 1er juillet 2014 et le 31 janvier
-2015 doivent être adressées à l’office au plus tard le 1er juillet 2014.
-2 Les demandes d’aides financières pour les projets à caractère novateur débutant
+offre ou débutant la réalisation d’une mesure entre le 1er février 2015 et le 28 février
+2015 et pour les projets à caractère novateur débutant entre le 1er février 2015 et le
+28 février 2015 doivent être adressées à l’office au plus tard le 28 février 2015.
+2 Les demandes d’aides financières pour les structures ouvrant, augmentant leur
 
-entre le 1er juillet 2014 et le 31 janvier 2015 doivent être adressées à l’office au plus
-tard le 1er juillet 2014.
+offre ou débutant la réalisation d’une mesure entre le 1er juillet 2018 et le 31 janvier
+2019 et pour les projets à caractère novateur débutant entre le 1er juillet 2018 et le
+31 janvier 2019 doivent être adressées à l’office au plus tard le 30 juin 2018.
+3 Les demandes d’aides financières déposées au plus tard le 1er juillet 2014 et inscrites sur une liste d’attente conformément à l’ordre de priorité édicté en vertu de
+l’art. 4, al. 3, de la loi fédérale du 4 octobre 2002 sur les aides financières à l’accueil
+extra-familial pour enfants13 sont traitées comme de nouvelles demandes.
 
 12
+13
 
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
-(RO 2011 189).
+Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 25).
+RS 861
 
 7
 
@@ -534,20 +544,26 @@ Entrée en vigueur et durée de validité
 31 janvier 2011.
 2 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 janvier
 
-2015.13
+2015.14
+3 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 janvier
 
-13
+2019.15
+
+14
+15
 
 8
 
 Introduit par le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
 (RO 2011 189).
+Introduit par le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 25).
+
+Aides financières à l’accueil extra-familial pour enfants. O
 
 861.1
-
-Accueil extra-familial pour enfants. Aides financières – O
-
 Annexe 1
+
 1
 
 Calcul des contributions forfaitaires pour les structures d’accueil
@@ -576,11 +592,18 @@ Formule de calcul
 Contribution forfaitaire pour l’année 1 = (a+b)/2  t  5000 francs
 Contribution forfaitaire pour l’année 2 = b  t  5000 francs
 Légende:
-a = nombre de places créées
-b = moyenne des places effectivement occupées au cours de l’année pour laquelle la
-contribution est allouée = «nombre d’heures occupées» divisé par «nombre
-d’heures d’exploitation par année»  a
-t = facteur temps = «nombre d’heures d’exploitation par année» divisé par
+a =
+
+nombre de places créées
+
+b =
+
+moyenne des places effectivement occupées au cours de l’année pour laquelle la contribution est allouée = «nombre d’heures occupées» divisé par
+«nombre d’heures d’exploitation par année»  a
+
+t =
+
+facteur temps = «nombre d’heures d’exploitation par année» divisé par
 «2025 heures» (offre à plein temps)  1
 
 9
@@ -589,7 +612,8 @@ t = facteur temps = «nombre d’heures d’exploitation par année» divisé pa
 
 Protection de la famille
 
-Annexe 214
+Annexe 216
+
 1
 
 Calcul des contributions forfaitaires pour les structures d’accueil
@@ -619,9 +643,7 @@ c. accueil de l’après-midi: au moins 2 heures après la fin de l’école ou 
 moins 4 heures les jours de congé.
 
 2
-
 Formule de calcul
-
 Calcul de la part des places créées
 Bloc horaire
 
@@ -675,41 +697,61 @@ Après-midi
 
 /u  0.4=br
 
-14
+Contribution forfaitaire pour l’année 1 = (ap + aq + ar + bp + bq + br)/2  t  3000
+francs
+Contribution forfaitaire pour l’année 2 = (bp + bq + br)  t  3000 francs
+Contribution forfaitaire pour l’année 3 = (bp + bq + br)/2  t  3000 francs
+16
 
 10
 
 Nouvelle teneur selon le ch. II de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
 (RO 2011 189).
 
-Accueil extra-familial pour enfants. Aides financières – O
+Aides financières à l’accueil extra-familial pour enfants. O
 
 861.1
 
-Contribution forfaitaire pour l’année 1 = (ap + aq + ar + bp + bq + br)/2  t  3000
-francs
-Contribution forfaitaire pour l’année 2 = (bp + bq + br)  t  3000 francs
-Contribution forfaitaire pour l’année 3 = (bp + bq + br)/2  t  3000 francs
 Légende:
-a = moyenne du nombre de places créées par jour
-b = moyenne du nombre de places effectivement occupées par jour au cours
-de l’année pour laquelle la contribution est allouée
+a =
+
+moyenne du nombre de places créées par jour
+
+b =
+
+moyenne du nombre de places effectivement occupées par jour au cours de
+l’année pour laquelle la contribution est allouée
+
 p
 
-= matin
+=
+
+matin
 
 q
 
-= midi
+=
+
+midi
 
 r
 
-= après-midi
+=
 
-t = facteur temps = «nombre de jours d’exploitation par année» divisé par
+après-midi
+
+t =
+
+facteur temps = «nombre de jours d’exploitation par année» divisé par
 «225 jours» (offre à plein temps) ≤ 1
-u = nombre de jours d’exploitation par semaine ≥ 4
- = somme du nombre de places par bloc horaire et par semaine
+
+u =
+
+nombre de jours d’exploitation par semaine ≥ 4
+
+ =
+
+somme du nombre de places par bloc horaire et par semaine
 
 11
 
