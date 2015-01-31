@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "541.1"
 title: "Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/541.1/versions/811/show_as_json"
+version: "2015-02-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/541.1/versions/2156/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18505"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
-vom 15.11.2007 (Stand 01.01.2010)
+vom 15.11.2007 (Stand 01.02.2015)
 
 Die Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und -direktoren verabschiedet folgenden Konkordatstext:
 
@@ -25,70 +25,105 @@ Die Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und -direktoren ve
 
 ###### Art. 2 Definition gewalttätigen Verhaltens
 
-<sup>1</sup> Gewalttätiges Verhalten und Gewalttätigkeiten liegen namentlich vor, wenn eine Person folgende Straftaten begangen oder dazu angestiftet hat:
+<sup>1</sup> Gewalttätiges Verhalten und Gewalttätigkeiten liegen namentlich vor, wenn eine Person im Vorfeld einer Sportveranstaltung, während der Veranstaltung oder im Nachgang dazu folgende Straftaten begangen oder dazu angestiftet hat: \*
 
-- a. Strafbare Handlungen gegen Leib und Leben nach den Artikeln 111 bis 113, 117, 122, 123, 125 Absatz 2, 129, 133, 134 des Strafgesetzbuches (StGB)[^1];
-- b. Sachbeschädigungen nach Artikel 144 StGB;
-- c. Nötigung nach Artikel 181 StGB;
-- d. Brandstiftung nach Artikel 221 StGB;
-- e. Verursachung einer Explosion nach Artikel 223 StGB;
-- f. Öffentliche Aufforderung zu Verbrechen oder zur Gewalttätigkeit nach Artikel 259 StGB;
-- g. Landfriedensbruch nach Artikel 260 StGB;
-- h. Gewalt und Drohung gegen Behörden und Beamte nach Artikel 285 StGB.
+- a. \* Strafbare Handlungen gegen Leib und Leben nach Art. 111 bis Art. 113, Art. 117, Art. 122, Art. 123, Art. 125 Abs. 2, Art. 126 Abs. 1, Art. 129, Art. 133, Art. 134 des Strafgesetzbuches (StGB)[^1];
+- b. Sachbeschädigungen nach Art. 144 StGB;
+- c. Nötigung nach Art. 181 StGB;
+- d. Brandstiftung nach Art. 221 StGB;
+- e. Verursachung einer Explosion nach Art. 223 StGB;
+- f. \* Gefährdung durch Sprengstoffe und giftige Gase in verbrecherischer Absicht nach Art. 224 StGB;
+- g. \* Öffentliche Aufforderung zu Verbrechen oder zur Gewalttätigkeit nach Art. 259 StGB;
+- h. \* Landfriedensbruch nach Art. 260 StGB;
+- i. \* Gewalt und Drohung gegen Behörden und Beamte nach Art. 285 StGB;
+- j. \* Hinderung einer Amtshandlung nach Art. 286 StGB.
 
 <sup>2</sup> Als gewalttätiges Verhalten gilt ferner die Gefährdung der öffentlichen Sicherheit durch das Mitführen oder Verwenden von Waffen, Sprengmitteln, Schiesspulver oder pyrotechnischen Gegenständen an Sportstätten, in deren Umgebung sowie auf dem An- und Rückreiseweg.
 
 ###### Art. 3 Nachweis gewalttätigen Verhaltens
 
-<sup>1</sup> Als Nachweis für gewalttätiges Verhalten nach Artikel 2 gelten:
+<sup>1</sup> Als Nachweis für gewalttätiges Verhalten nach Art. 2 gelten:
 
 - a. entsprechende Gerichtsurteile oder polizeiliche Anzeigen;
 - b. glaubwürdige Aussagen oder Bildaufnahmen der Polizei, der Zollverwaltung, des Sicherheitspersonals oder der Sportverbände und -vereine;
 - c. Stadionverbote der Sportverbände oder -vereine;
 - d. Meldungen einer zuständigen ausländischen Behörde.
 
-<sup>2</sup> Aussagen nach Absatz 1 Buchstabe b sind schriftlich festzuhalten und zu unterzeichnen.
+<sup>2</sup> Aussagen nach Abs. 1 lit. b sind schriftlich festzuhalten und zu unterzeichnen.
 
-# 2. Kapitel: Polizeiliche Massnahmen
+# 2. Kapitel: Bewilligungspflicht und Auflagen \*
+
+###### Art. 3a \* Bewilligungspflicht
+
+<sup>1</sup> Fussball- und Eishockeyspiele mit Beteiligung der Klubs der jeweils obersten Spielklasse der Männer sind bewilligungspflichtig. Spiele der Klubs unterer Ligen oder anderer Sportarten können als bewilligungspflichtig erklärt werden, wenn im Umfeld der Spiele eine Gefährdung der öffentlichen Sicherheit zu befürchten ist.
+
+<sup>2</sup> Zur Verhinderung gewalttätigen Verhaltens im Sinn von Art. 2 kann die zuständige Behörde eine Bewilligung mit Auflagen verbinden. Diese können insbesondere bauliche und technische Massnahmen, den Einsatz bestimmter personeller oder anderer Mittel durch den Veranstalter, die Regeln für den Verkauf der Eintrittskarten, den Verkauf alkoholischer Getränke oder die Abwicklung der Zutrittskontrollen umfassen. Die Behörde kann insbesondere bestimmen, wie die Anreise und Rückreise der Anhänger der Gastmannschaft abzuwickeln ist und unter welchen Voraussetzungen ihnen Zutritt zu den Sportstätten gewährt werden darf.
+
+<sup>3</sup> Die Behörde kann anordnen, dass Besucherinnen und Besucher beim Besteigen von Fantransporten oder beim Zutritt zu Sportstätten Identitätsausweise vorweisen müssen und dass mittels Abgleich mit dem Informationssystem HOOGAN sichergestellt wird, dass keine Personen eingelassen werden, die mit einem gültigen Stadionverbot oder Massnahmen nach diesem Konkordat belegt sind.
+
+<sup>4</sup> Werden Auflagen verletzt, können adäquate Massnahmen getroffen werden. Unter anderem kann eine Bewilligung entzogen werden, für künftige Spiele verweigert werden, oder eine künftige Bewilligung kann mit zusätzlichen Auflagen versehen werden. Vom Bewilligungsnehmer kann Kostenersatz für Schäden verlangt werden, die auf eine Verletzung von Auflagen zurückzuführen sind.
+
+# 3. Kapitel: Polizeiliche Massnahmen \*
+
+###### Art. 3b \* Durchsuchungen
+
+<sup>1</sup> Die Polizei kann Besucherinnen und Besucher im Rahmen von Zutrittskontrollen zu Sportveranstaltungen oder beim Besteigen von Fantransporten bei einem konkreten Verdacht durch Personen gleichen Geschlechts auch unter den Kleidern am ganzen Körper nach verbotenen Gegenständen durchsuchen. Die Durchsuchungen müssen in nicht einsehbaren Räumen erfolgen. Eigentliche Untersuchungen des Intimbereichs erfolgen unter Beizug von medizinischem Personal.
+
+<sup>2</sup> Die Behörden können private Sicherheitsunternehmen, die vom Veranstalter mit den Zutrittskontrollen zu den Sportstätten und zu den Fantransporten beauftragt sind, ermächtigen, Personen unabhängig von einem konkreten Verdacht über den Kleidern durch Personen gleichen Geschlechts am ganzen Körper nach verbotenen Gegenständen abzutasten.
+
+<sup>3</sup> Der Veranstalter informiert die Besucherinnen und Besucher seiner Sportveranstaltung über die Möglichkeit von Durchsuchungen.
 
 ###### Art. 4 Rayonverbot
 
-<sup>1</sup> Einer Person, die sich anlässlich von Sportveranstaltungen nachweislich an Gewalttätigkeiten gegen Personen oder Sachen beteiligt hat, kann der Aufenthalt in einem genau umschriebenen Gebiet im Umfeld von Sportveranstaltungen (Rayon) zu bestimmten Zeiten verboten werden. Die zuständige kantonale Behörde bestimmt den Umfang der einzelnen Rayons.
+<sup>1</sup> Einer Person, die sich anlässlich von Sportveranstaltungen nachweislich an Gewalttätigkeiten gegen Personen oder Sachen beteiligt hat, kann der Aufenthalt in einem genau umschriebenen Gebiet im Umfeld von Sportveranstaltungen (Rayon) zu bestimmten Zeiten verboten werden. Die zuständige Behörde bestimmt, für welche Rayons das Verbot gilt. \*
 
-<sup>2</sup> Das Rayonverbot kann längstens für die Dauer eines Jahres verfügt werden.
+<sup>2</sup> Das Rayonverbot wird für eine Dauer bis zu drei Jahren verfügt. Es kann Rayons in der ganzen Schweiz umfassen. \*
 
-<sup>3</sup> Das Verbot kann von den Behörden des Kantons verfügt werden, in dem die betroffene Person wohnt oder in dem sie an der Gewalttätigkeit beteiligt war. Die Behörde des Kantons, in dem die Gewalttätigkeit geschah, hat dabei Vorrang. Die Schweizerische Zentralstelle für Hooliganismus (Zentralstelle) kann den Erlass von Rayonverboten beantragen.
+<sup>3</sup> Das Verbot kann von den folgenden Behörden verfügt werden: \*
+
+- a. \* von der zuständigen Behörde im Kanton, in dem die Gewalttätigkeit erfolgte;
+- b. \* von der zuständigen Behörde im Kanton, in dem die betroffene Person wohnt;
+- c. \* von der zuständigen Behörde im Kanton, in dem der Klub seinen Sitz hat, zu dem die betroffene Person in Beziehung steht.
+
+Der Vorrang bei sich konkurrenzierenden Zuständigkeiten folgt der Reihenfolge der Aufzählung in diesem Absatz.
+
+<sup>4</sup> Die Schweizerische Zentralstelle Hooliganismus (Zentralstelle) und das Bundesamt für Polizei (fedpol) können den Erlass von Rayonverboten beantragen. \*
 
 ###### Art. 5 Verfügung über ein Rayonverbot
 
-<sup>1</sup> In der Verfügung über ein Rayonverbot sind die Geltungsdauer und der Geltungsbereich des Rayonverbots festzulegen. Der Verfügung ist ein Plan beizulegen, der die vom Verbot erfassten Orte und die zugehörigen Rayons genau bezeichnet.
+<sup>1</sup> In der Verfügung über ein Rayonverbot sind die Geltungsdauer und der räumliche Geltungsbereich festzulegen. Der Verfügung sind Angaben beizufügen, die es der betroffenen Person erlauben, genaue Kenntnis über die vom Verbot erfassten Rayons zu erhalten. \*
 
-<sup>2</sup> Wird das Verbot von der Behörde des Kantons verfügt, in dem die Gewalttätigkeit geschah, ist die zuständige Behörde des Wohnsitzkantons der betroffenen Person umgehend zu informieren.
+<sup>2</sup> Die verfügende Behörde informiert umgehend die übrigen in Art. 4 Abs. 3 und Abs. 4 erwähnten Behörden. \*
 
-<sup>3</sup> Für den Nachweis der Beteiligung an Gewalttätigkeiten gilt Artikel 3.
+<sup>3</sup> Für den Nachweis der Beteiligung an Gewalttätigkeiten gilt Art. 3.
 
 ###### Art. 6 Meldeauflage
 
-<sup>1</sup> Eine Person kann verpflichtet werden, sich zu bestimmten Zeiten bei einer Polizeistelle zu melden, wenn:
+<sup>1</sup> Eine Person kann verpflichtet werden, sich für eine Dauer von bis zu drei Jahren zu bestimmten Zeiten bei einer von der zuständigen Behörde bezeichneten Amtsstelle zu melden, wenn: \*
 
-- a. sie in den letzten zwei Jahren gegen ein Rayonverbot nach Artikel 4 oder gegen eine Ausreisebeschränkung nach Artikel 24c BWIS[^2] verstossen hat;
-- b. aufgrund konkreter und aktueller Tatsachen anzunehmen ist, dass sie sich durch andere Massnahmen nicht von Gewalttätigkeiten anlässlich von Sportveranstaltungen abhalten lässt; oder
-- c. die Meldeauflage im Verhältnis zu anderen Massnahmen im Einzelfall als milder erscheint.
+- a. \* sie sich anlässlich von Sportveranstaltungen nachweislich an Gewalttätigkeiten gegen Personen im Sinne von Art. 2 Abs. 1 lit. a und lit. c bis lit. j beteiligt hat. Ausgenommen sind Tätlichkeiten nach Art. 126 Abs. 1 StGB[^2];
+- b. \* sie Sachbeschädigungen im Sinne von Art. 144 Abs. 2 und Abs. 3 StGB begangen hat;
+- c. \* sie Waffen, Sprengstoff, Schiesspulver oder pyrotechnische Gegenstände in der Absicht verwendet hat, Dritte zu gefährden oder zu schädigen oder wenn sie dies in Kauf genommen hat;
+- d. \* gegen sie in den letzten zwei Jahren bereits eine Massnahme nach diesem Konkordat oder eine Ausreisebeschränkung nach Art. 24c BWIS[^3] verfügt wurde und sie erneut gegen Art. 2 dieses Konkordats verstossen hat;
+- e. \* aufgrund konkreter und aktueller Tatsachen anzunehmen ist, dass sie sich durch andere Massnahmen nicht von Gewalttätigkeiten anlässlich von Sportveranstaltungen abhalten lässt; oder
+- f. \* die Meldeauflage im Verhältnis zu anderen Massnahmen im Einzelfall als milder erscheint.
 
-<sup>2</sup> Die betroffene Person hat sich bei der in der Verfügung genannten Polizeistelle zu den bezeichneten Zeiten zu melden. Grundsätzlich ist dies eine Polizeistelle am Wohnort. Die verfügende Behörde berücksichtigt bei der Bestimmung von Meldeort und Meldezeiten die persönlichen Umstände der betroffenen Person.
+<sup>2</sup> Die betroffene Person hat sich bei der in der Verfügung genannten Amtsstelle zu den bezeichneten Zeiten zu melden. Nach Möglichkeit ist dies eine Amtsstelle am Wohnort der betroffenen Person. Die verfügende Behörde berücksichtigt bei der Bestimmung von Meldeort und Meldezeiten die persönlichen Umstände der betroffenen Person. \*
 
-<sup>3</sup> Die Behörde des Kantons, in dem die betroffene Person wohnt, verfügt die Meldeauflage. Die Zentralstelle kann den Erlass von Meldeauflagen beantragen.
+<sup>3</sup> Die für den Wohnort der betroffenen Person zuständige Behörde verfügt die Meldeauflage. Die Zentralstelle und fedpol können den Erlass von Meldeauflagen beantragen. \*
 
 ###### Art. 7 Handhabung der Meldeauflage
 
-<sup>1</sup> Dass eine Person sich durch andere Massnahmen als eine Meldeauflage nicht von Gewalttätigkeiten anlässlich von Sportveranstaltungen abhalten lässt (Artikel 6 Absatz 1 Buchstabe b), ist namentlich anzunehmen, wenn:
+<sup>1</sup> Dass eine Person sich durch andere Massnahmen als eine Meldeauflage nicht von Gewalttätigkeiten anlässlich von Sportveranstaltungen abhalten lässt (Art. 6 Abs. 1 lit. e, ist namentlich anzunehmen, wenn: \*
 
 - a. aufgrund von aktuellen Aussagen oder Handlungen der betreffenden Person behördlich bekannt ist, dass sie mildere Massnahmen umgehen würde; oder
 - b. die betreffende Person aufgrund ihrer persönlichen Verhältnisse, wie Wohnlage oder Arbeitsplatz in unmittelbarer Umgebung eines Stadions, durch mildere Massnahmen nicht von künftigen Gewalttaten abgehalten werden kann.
 
-<sup>2</sup> Kann sich die meldepflichtige Person aus wichtigen und belegbaren Gründen nicht nach Artikel 6 Absatz 2 bei der zuständigen Stelle (Meldestelle) melden, so hat sie die Meldestelle unverzüglich und unter Bekanntgabe des Aufenthaltsortes zu informieren. Die zuständige Polizeibehörde überprüft den Aufenthaltsort und die Angaben der betreffenden Person.
+<sup>2</sup> Kann sich die meldepflichtige Person aus wichtigen und belegbaren Gründen nicht nach Art. 6 Abs. 2 bei der zuständigen Stelle (Meldestelle) melden, so hat sie die Meldestelle unverzüglich und unter Bekanntgabe des Aufenthaltsortes zu informieren. Die zuständige Polizeibehörde überprüft den Aufenthaltsort und die Angaben der betreffenden Person.
 
 <sup>3</sup> Die Meldestelle informiert die Behörde, die die Meldeauflage verfügt hat, unverzüglich über erfolgte oder ausgebliebene Meldungen.
+
+<sup>.</sup>
 
 ###### Art. 8 Polizeigewahrsam
 
@@ -109,53 +144,57 @@ Die Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und -direktoren ve
 
 ###### Art. 9 Handhabung des Polizeigewahrsams
 
-<sup>1</sup> Nationale Sportveranstaltungen nach Artikel 8 Absatz 1 Buchstabe a sind Veranstaltungen, die von den nationalen Sportverbänden oder den nationalen Ligen organisiert werden, oder an denen Vereine dieser Organisationen beteiligt sind.
+<sup>1</sup> Nationale Sportveranstaltungen nach Art. 8 Abs. 1 lit. a sind Veranstaltungen, die von den nationalen Sportverbänden oder den nationalen Ligen organisiert werden, oder an denen Vereine dieser Organisationen beteiligt sind.
 
-<sup>2</sup> Schwerwiegende Gewalttätigkeiten im Sinne von Artikel 8 Absatz 1 Buchstabe a sind namentlich strafbare Handlungen nach den Artikeln 111 bis 113, 122, 123 Ziffer 2, 129, 144 Absatz 3, 221, 223 oder nach Artikel 224 StGB[^3].
+<sup>2</sup> Schwerwiegende Gewalttätigkeiten im Sinne von Art. 8 Abs. 1 lit. a sind namentlich strafbare Handlungen nach Art. 111 bis Art. 113, Art. 122, Art. 123 Ziff. 2, Art. 129, Art. 144 Abs. 3, Art. 221, Art. 223 oder nach Art. 224 StGB[^4].
 
 <sup>3</sup> Die zuständige Behörde am Wohnort der betreffenden Person bezeichnet die Polizeistelle, bei der sich die betreffende Person einzufinden hat und bestimmt den Beginn und die Dauer des Gewahrsams.
 
 <sup>4</sup> Die Kantone bezeichnen die richterliche Instanz, die für die Überprüfung der Rechtmässigkeit des Polizeigewahrsams zuständig ist.
 
-<sup>5</sup> In der Verfügung ist die betreffende Person auf ihr Recht, den Freiheitsentzug richterlich überprüfen zu lassen, hinzuweisen (Artikel 8 Absatz 5).
+<sup>5</sup> In der Verfügung ist die betreffende Person auf ihr Recht, den Freiheitsentzug richterlich überprüfen zu lassen, hinzuweisen (Art. 8 Abs. 5).
 
 <sup>6</sup> Die für den Vollzug des Gewahrsams bezeichnete Polizeistelle benachrichtigt die verfügende Behörde über die Durchführung des Gewahrsams. Bei Fernbleiben der betroffenen Person erfolgt die Benachrichtigung umgehend.
 
 ###### Art. 10 Empfehlung Stadionverbot
 
-<sup>1</sup> Die zuständige Behörde für die Massnahmen nach den Artikeln 4 bis 9 und die Zentralstelle können den Organisatoren von Sportveranstaltungen empfehlen, gegen Personen Stadionverbote auszusprechen, welche in Zusammenhang mit einer Sportveranstaltung ausserhalb des Stadions gewalttätig wurden. Die Empfehlung erfolgt unter Angabe der notwendigen Daten gemäss Artikel 24a Absatz 3 BWIS[^4].
+<sup>1</sup> Die zuständige Behörde für die Massnahmen nach Art. 4 bis Art. 9, die Zentralstelle und fedpol können den Organisatoren von Sportveranstaltungen empfehlen, gegen Personen Stadionverbote auszusprechen, welche in Zusammenhang mit einer Sportveranstaltung innerhalb oder ausserhalb des Stadions gewalttätig wurden. Die Empfehlung erfolgt unter Angabe der notwendigen Daten gemäss Art. 24a Abs. 3 BWIS[^5]. \*
 
 ###### Art. 11 Untere Altersgrenze
 
-<sup>1</sup> Massnahmen nach den Artikeln 4 bis 7 können nur gegen Personen verfügt werden, die das 12. Altersjahr vollendet haben. Der Polizeigewahrsam nach den Artikeln 8 bis 9 kann nur gegen Personen verfügt werden, die das 15. Altersjahr vollendet haben.
+<sup>1</sup> Massnahmen nach Art. 4 bis Art. 7 können nur gegen Personen verfügt werden, die das 12. Altersjahr vollendet haben. Der Polizeigewahrsam nach Art. 8 bis Art. 9 kann nur gegen Personen verfügt werden, die das 15. Altersjahr vollendet haben.
 
-# 3. Kapitel: Verfahrensbestimmungen
+# 4. Kapitel: Verfahrensbestimmungen \*
 
 ###### Art. 12 Aufschiebende Wirkung
 
-<sup>1</sup> Einer Beschwerde gegen eine Verfügung über Massnahmen nach den Artikeln 4 bis 9 kommt aufschiebende Wirkung zu, wenn dadurch der Zweck der Massnahme nicht gefährdet wird und wenn die Beschwerdeinstanz oder das Gericht diese in einem Zwischenentscheid ausdrücklich gewährt.
+<sup>1</sup> Beschwerden gegen Verfügungen der Behörden, die in Anwendung von Art. 3a ergehen, haben keine aufschiebende Wirkung. Die Beschwerdeinstanz kann die aufschiebende Wirkung auf Antrag der Beschwerdeführer gewähren. \*
+
+<sup>2</sup> Einer Beschwerde gegen eine Verfügung über Massnahmen nach Art. 4 bis Art. 9 kommt aufschiebende Wirkung zu, wenn dadurch der Zweck der Massnahme nicht gefährdet wird und wenn die Beschwerdeinstanz oder das Gericht diese in einem Zwischenentscheid ausdrücklich gewährt. \*
 
 ###### Art. 13 Zuständigkeit und Verfahren
 
-<sup>1</sup> Die Kantone bezeichnen die zuständige Behörde für die Massnahmen nach den Artikeln 4 bis 9.
+<sup>1</sup> Die Kantone bezeichnen die zuständigen Behörden für die Bewilligungen nach Art. 3a Abs. 1 und die Massnahmen nach Art. 3a Abs. 2 bis Abs. 4, Art. 3b und Art. 4 bis Art. 9. \*
 
-<sup>2</sup> Die zuständige Behörde weist zum Zwecke der Vollstreckung der Massnahmen nach Kapitel 2 auf die Strafdrohung von Artikel 292 StGB[^5] hin.
+<sup>2</sup> Die zuständige Behörde weist zum Zwecke der Vollstreckung der Massnahmen nach Kapitel 3 auf die Strafdrohung von Art. 292 StGB[^6] hin. \*
 
-<sup>3</sup> Die Kantone melden dem Bundesamt für Polizei (fedpol) gestützt auf Artikel 24a Absatz 4 BWIS[^6]:
+<sup>3</sup> Die zuständigen Behörden melden dem Bundesamt für Polizei (fedpol) gestützt auf Art. 24a Abs. 4 BWIS[^7]: \*
 
-- a. Verfügungen und Aufhebungen von Massnahmen nach den Artikeln 4 bis 9 und 12;
-- b. Verstösse gegen Massnahmen nach den Artikeln 4 bis 9 sowie die entsprechenden Strafentscheide;
-- c. die von ihnen festgelegten Rayons unter Beilage der entsprechenden Pläne.
+- a. Verfügungen und Aufhebungen von Massnahmen nach Art. 4 bis Art. 9 und Art. 12;
+- b. Verstösse gegen Massnahmen nach Art. 4 bis Art. 9 sowie die entsprechenden Strafentscheide;
+- c. \* die von ihnen festgelegten Rayons.
 
-# 4. Kapitel: Schlussbestimmungen
+# 5. Kapitel: Schlussbestimmungen \*
 
 ###### Art. 14 Information des Bundes
 
-<sup>1</sup> Das Generalsekretariat der Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und ‑direktoren (KKJPD) informiert die Bundeskanzlei über das vorliegende Konkordat. Das Verfahren richtet sich nach Artikel 27o RVOV[^7].
+<sup>1</sup> Das Generalsekretariat der Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und ‑direktoren (KKJPD) informiert die Bundeskanzlei über das vorliegende Konkordat. Das Verfahren richtet sich nach Art. 27o RVOV[^8].
 
 ###### Art. 15 Inkrafttreten
 
-<sup>1</sup> Dieses Konkordat tritt in Kraft, sobald ihm mindestens zwei Kantone beigetreten sind, frühestens jedoch auf den 1. Januar 2010[^8].
+<sup>1</sup> Dieses Konkordat tritt in Kraft, sobald ihm mindestens zwei Kantone beigetreten sind, frühestens jedoch auf den 1. Januar 2010[^9].
+
+<sup>2</sup> Die Änderungen vom 2. Februar 2012 treten für Kantone, die ihnen zustimmen, an jenem Datum in Kraft, an dem ihr Beitrittsbeschluss rechtskräftig wird.[^10] \*
 
 ###### Art. 16 Kündigung
 
@@ -163,21 +202,63 @@ Die Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und -direktoren ve
 
 ###### Art. 17 Benachrichtigung Generalsekretariat KKJPD
 
-<sup>1</sup> Die Kantone informieren das Generalsekretariat KKJPD über ihren Beitritt, die zuständigen Behörden nach Artikel 13 Absatz 1 und ihre Kündigung. Das Generalsekretariat KKJPD führt eine Liste über den Geltungsstand des Konkordats.
+<sup>1</sup> Die Kantone informieren das Generalsekretariat KKJPD über ihren Beitritt, die zuständigen Behörden nach Art. 13 Abs. 1 und ihre Kündigung. Das Generalsekretariat KKJPD führt eine Liste über den Geltungsstand des Konkordats.
 
-44/2008
+40/2014
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
-| Erlass | 15.11.2007 | 01.01.2010 | Erstfassung | 44/2008 |
+| Erlass | 15.11.2007 | 01.02.2015 | Erstfassung | 40/2014 |
+| Art. 2 Abs. 1 | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 2 Abs. 1, a. | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 2 Abs. 1, f. | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 2 Abs. 1, g. | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 2 Abs. 1, h. | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 2 Abs. 1, i. | 02.02.2012 | 01.02.2015 | eingefügt | 40/2014 |
+| Art. 2 Abs. 1, j. | 02.02.2012 | 01.02.2015 | eingefügt | 40/2014 |
+| Titel 2. | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 3a | 02.02.2012 | 01.02.2015 | eingefügt | 40/2014 |
+| Titel 3. | 02.02.2012 | 01.02.2015 | eingefügt | 40/2014 |
+| Art. 3b | 02.02.2012 | 01.02.2015 | eingefügt | 40/2014 |
+| Art. 4 Abs. 1 | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 4 Abs. 2 | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 4 Abs. 3 | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 4 Abs. 3, a. | 02.02.2012 | 01.02.2015 | eingefügt | 40/2014 |
+| Art. 4 Abs. 3, b. | 02.02.2012 | 01.02.2015 | eingefügt | 40/2014 |
+| Art. 4 Abs. 3, c. | 02.02.2012 | 01.02.2015 | eingefügt | 40/2014 |
+| Art. 4 Abs. 4 | 02.02.2012 | 01.02.2015 | eingefügt | 40/2014 |
+| Art. 5 Abs. 1 | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 5 Abs. 2 | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 6 Abs. 1 | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 6 Abs. 1, a. | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 6 Abs. 1, b. | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 6 Abs. 1, c. | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 6 Abs. 1, d. | 02.02.2012 | 01.02.2015 | eingefügt | 40/2014 |
+| Art. 6 Abs. 1, e. | 02.02.2012 | 01.02.2015 | eingefügt | 40/2014 |
+| Art. 6 Abs. 1, f. | 02.02.2012 | 01.02.2015 | eingefügt | 40/2014 |
+| Art. 6 Abs. 2 | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 6 Abs. 3 | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 7 Abs. 1 | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 10 Abs. 1 | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Titel 4. | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 12 Abs. 1 | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 12 Abs. 2 | 02.02.2012 | 01.02.2015 | eingefügt | 40/2014 |
+| Art. 13 Abs. 1 | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 13 Abs. 2 | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 13 Abs. 3 | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 13 Abs. 3, c. | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Titel 5. | 02.02.2012 | 01.02.2015 | geändert | 40/2014 |
+| Art. 15 Abs. 2 | 02.02.2012 | 01.02.2015 | eingefügt | 40/2014 |
 
 [^1]: SR 311.0
-[^2]: SR 120
-[^3]: SR 311.0
-[^4]: SR 120
-[^5]: SR 311.0
-[^6]: SR 120.0
-[^7]: SR 172.010.1
-[^8]: Beitritt Kanton Thurgau mit GRB vom 22. Oktober 2008, in Kraft gesetzt auf den 1. Januar 2010.
+[^2]: SR 311.0
+[^3]: SR 120
+[^4]: SR 311.0
+[^5]: SR 120
+[^6]: SR 311.0
+[^7]: SR 120
+[^8]: SR 172.010.1
+[^9]: Beitritt TG mit GRB vom 22. Oktober 2008, in Kraft gesetzt auf den 1. Januar 2010.
+[^10]: Beitritt TG mit GRB vom 29. September 2014, in Kraft gesetzt auf den 1. Februar 2015.
