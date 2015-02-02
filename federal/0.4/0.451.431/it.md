@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocollo di Cartagena del 29 gennaio 2000 sulla biosicurezza relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2013-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20130513/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20130513-it-pdf-a.pdf"
+version: "2015-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20150203/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20150203-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 4 marzo 20022
 Ratificato tramite strumenti depositati dalla Svizzera il 26 marzo 2003
 Entrato in vigore per la Svizzera l’11 settembre 2003
 
-(Stato 13 maggio 2013)
+(Stato 3 febbraio 2015)
 
 Le Parti al presente Protocollo,
 essendo Parti alla Convenzione del 5 giugno 19923 sulla diversità biologica, qui di
@@ -45,11 +45,12 @@ diversità genetica assumono per l’umanità,
 tenendo conto del fatto che molti Paesi, segnatamente i Paesi in via di sviluppo,
 dispongono di mezzi limitati per far fronte alla natura e alla dimensione dei rischi,
 noti o presunti, che gli organismi viventi modificati comportano,
+considerando che gli accordi sul commercio e quelli sull’ambiente dovrebbero
+sostenersi reciprocamente in vista di uno sviluppo sostenibile,
 
 RS 2004 579; FF 2001 3658
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2004 577
 3
@@ -61,12 +62,11 @@ RS 0.451.43
 
 Protezione della natura e del paesaggio
 
-considerando che gli accordi sul commercio e quelli sull’ambiente dovrebbero
-sostenersi reciprocamente in vista di uno sviluppo sostenibile,
 sottolineando che il presente Protocollo non potrà essere interpretato come implicante una modifica dei diritti e degli obblighi di una Parte in virtù di altri accordi internazionali vigenti,
 considerando che resta inteso che il presente preambolo non intende subordinare il
 Protocollo ad altri accordi internazionali,
 Hanno convenuto quanto segue:
+
 Art. 1
 
 Obiettivo
@@ -101,7 +101,7 @@ per quanto riguarda i rischi per la salute umana.
 
 2
 
-Biosicurezza nella diversità biologica. Prot.
+Biosicurezza nella diversità biologica. Prot. di Cartagena
 
 Art. 3
 
@@ -224,7 +224,7 @@ organismi viventi modificati destinati a essere utilizzati direttamente per l’
 
 4
 
-Biosicurezza nella diversità biologica. Prot.
+Biosicurezza nella diversità biologica. Prot. di Cartagena
 
 0.451.431
 
@@ -346,7 +346,7 @@ trasmette per scritto una copia di tale informazione ai punti focali nazionali d
 Parti che hanno precedentemente informato il Segretariato sul fatto che esse non
 6
 
-Biosicurezza nella diversità biologica. Prot.
+Biosicurezza nella diversità biologica. Prot. di Cartagena
 
 0.451.431
 
@@ -449,7 +449,7 @@ nell’allegato I.
 
 8
 
-Biosicurezza nella diversità biologica. Prot.
+Biosicurezza nella diversità biologica. Prot. di Cartagena
 
 Art. 14
 
@@ -557,7 +557,7 @@ sulla conservazione e l’uso sostenibile della diversità biologica, compresi i
 rischi per la salute umana, nonché qualsiasi informazione disponibile in
 merito alle possibili misure di gestione del rischio;
 
-Biosicurezza nella diversità biologica. Prot.
+Biosicurezza nella diversità biologica. Prot. di Cartagena
 
 0.451.431
 
@@ -671,7 +671,7 @@ centri di diversità genetica.
 rendere nota l’informazione ai fini stabiliti dal comma 1. Tale Centro consente
 12
 
-Biosicurezza nella diversità biologica. Prot.
+Biosicurezza nella diversità biologica. Prot. di Cartagena
 
 0.451.431
 
@@ -786,7 +786,7 @@ a economia in transizione dovranno anche essere prese pienamente in considerazio
 
 14
 
-Biosicurezza nella diversità biologica. Prot.
+Biosicurezza nella diversità biologica. Prot. di Cartagena
 
 Art. 23
 
@@ -886,7 +886,7 @@ state approvate prima dell’adozione del presente Protocollo, si applicano, mut
 mutandis, alle disposizioni del presente articolo.
 16
 
-Biosicurezza nella diversità biologica. Prot.
+Biosicurezza nella diversità biologica. Prot. di Cartagena
 
 0.451.431
 
@@ -990,7 +990,7 @@ Protocollo è sostituito da un nuovo membro eletto fra di loro dalle Parti al Pr
 
 18
 
-Biosicurezza nella diversità biologica. Prot.
+Biosicurezza nella diversità biologica. Prot. di Cartagena
 
 Art. 31
 
@@ -1093,7 +1093,7 @@ Fatto a Montreal, il 29 gennaio 2000.
 
 20
 
-Biosicurezza nella diversità biologica. Prot.
+Biosicurezza nella diversità biologica. Prot. di Cartagena
 
 0.451.431
 Allegato I
@@ -1163,6 +1163,15 @@ Stato d’esportazione (ad es., se è vietato nello Stato esportatore, se esisto
 altre restrizioni, o se il suo rilascio generalizzato sia stato autorizzato) e,
 qualora l’organismo vivente modificato sia vietato nello Stato esportatore, la
 ragione o le ragioni di tale divieto.
+
+21
+
+0.451.431
+
+22
+
+Protezione della natura e del paesaggio
+
 n)
 
 Il risultato e lo scopo di ogni notificazione dell’esportatore indirizzata ad
@@ -1171,21 +1180,16 @@ altri Stati riguardante l’organismo vivente modificato da trasferire.
 o)
 
 Una dichiarazione che attesti l’esattezza delle informazioni di cui sopra.
-21
+
+Biosicurezza nella diversità biologica. Prot. di Cartagena
 
 0.451.431
-
-Protezione della natura e del paesaggio
-
 Allegato II
 
 Informazioni da fornire per ogni organismo vivente
 modificato destinato ad essere utilizzato direttamente
 per l’alimentazione umana o animale, o ad essere trasformato
 mediante processamento, conformemente all’articolo 11
-
-22
-
 a)
 
 Il nome e il recapito della persona che richiede un’autorizzazione per l’utilizzazione sul territorio nazionale.
@@ -1236,9 +1240,12 @@ I metodi proposti per la manipolazione, il deposito, il trasporto e l’utilizza
 documentazione, i metodi di eliminazione e le procedure da seguire in caso
 di emergenza, ove appropriato.
 
-Biosicurezza nella diversità biologica. Prot.
+23
 
 0.451.431
+
+Protezione della natura e del paesaggio
+
 Allegato III
 
 Valutazione del rischio
@@ -1272,13 +1279,14 @@ alcuni casi.
 appropriato, le seguenti procedure:
 a)
 
+24
+
 un’identificazione di ogni nuova caratteristica genotipica e fenotipica associata all’organismo vivente modificato che possa avere effetti negativi sulla
 diversità biologica nell’ambiente che potrebbe riceverlo, tenendo anche presenti i rischi per la salute umana;
-23
+
+Biosicurezza nella diversità biologica. Prot. di Cartagena
 
 0.451.431
-
-Protezione della natura e del paesaggio
 
 b)
 
@@ -1310,9 +1318,6 @@ monitorare l’organismo vivente modificato nell’ambiente ricevente.
 Questioni da esaminare
 9. A seconda del caso, la valutazione del rischio prende in considerazione i dati
 tecnici e scientifici rilevanti per quanto riguarda:
-
-24
-
 a)
 
 organismo ricevente o organismi parentali: le caratteristiche biologiche
@@ -1353,23 +1358,24 @@ informazione relativa all’utilizzazione prevista: informazione relativa
 all’utilizzazione prevista dell’organismo vivente modificato, compresa ogni
 nuova utilizzazione diversa da quella dell’organismo ricevente o parentale;
 
-Biosicurezza nella diversità biologica. Prot.
-
-h)
+25
 
 0.451.431
+h)
+
+26
+
+Protezione della natura e del paesaggio
 
 ambiente ricevente: informazione sull’ubicazione e le caratteristiche geografiche, climatiche ed ecologiche dell’ambiente ricevente potenziale, compresa
 l’informazione pertinente sulla diversità biologica ed i centri di origine
 all’interno dell’ambiente stesso.
 
-25
-
 0.451.431
 
-Protezione della natura e del paesaggio
+Biosicurezza nella diversità biologica. Prot. di Cartagena
 
-Campo d’applicazione il 13 maggio 20134
+Campo d’applicazione il 3 febbraio 20154
 Stati partecipanti
 
 Ratifica
@@ -1450,8 +1456,6 @@ Comore
 25 marzo
 
 4
-
-26
 
 Entrata in vigore
 
@@ -1566,14 +1570,16 @@ Entrata in vigore
 2003
 2009
 
-RU 2004 579 3713, 2005 2335, 2006 791 4451, 2007 1401, 2008 4121, 2010 17 e 2011
-4887 e 2013 1485.
+RU 2004 579 3713, 2005 2335, 2006 791 4451, 2007 1401, 2008 4121, 2010 17, 2011
+4887, 2013 1485 e 2015 591.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
+27
+
 0.451.431
 
-Biosicurezza nella diversità biologica. Prot.
+Protezione della natura e del paesaggio
 
 Stati partecipanti
 
@@ -1593,6 +1599,7 @@ Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
+Emirati Arabi Uniti
 Eritrea
 Estonia
 Etiopia
@@ -1619,10 +1626,9 @@ Honduras
 India
 Indonesia
 Iran
+Iraq
 Irlanda
 Isole Marshall
-Italia
-Kazakistan
 
 13 luglio
 23 marzo
@@ -1637,6 +1643,7 @@ Kazakistan
 30 gennaio
 23 dicembre
 26 settembre
+12 settembre
 10 marzo
 24 marzo
 9 ottobre
@@ -1663,10 +1670,11 @@ Kazakistan
 17 gennaio
 3 dicembre
 20 novembre
+3 marzo
 14 novembre
 27 gennaio
-24 marzo
-8 settembre
+
+28
 
 Entrata in vigore
 
@@ -1683,6 +1691,7 @@ Entrata in vigore
 2003
 2003
 2003
+2014 A
 2005 A
 2004
 2003
@@ -1709,10 +1718,9 @@ Entrata in vigore
 2003
 2004
 2003
+2014 A
 2003
 2003 A
-2004
-2008 A
 
 11 ottobre
 21 giugno
@@ -1727,6 +1735,7 @@ Entrata in vigore
 11 settembre
 22 marzo
 25 dicembre
+11 dicembre
 8 giugno
 22 giugno
 7 gennaio
@@ -1753,10 +1762,9 @@ Entrata in vigore
 11 settembre
 3 marzo
 18 febbraio
+1° giugno
 12 febbraio
 11 settembre
-22 giugno
-7 dicembre
 
 2006
 2005
@@ -1771,6 +1779,7 @@ Entrata in vigore
 2003
 2004
 2003
+2014
 2005
 2004
 2004
@@ -1797,22 +1806,21 @@ Entrata in vigore
 2003
 2005
 2004
+2014
 2004
 2003
-2004
-2008
-
-27
 
 0.451.431
 
-Protezione della natura e del paesaggio
+Biosicurezza nella diversità biologica. Prot. di Cartagena
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Italia
+Kazakistan
 Kenya
 Kirghizistan
 Kiribati
@@ -1852,11 +1860,11 @@ Oman
 Paesi Bassi
 Pakistan
 Palau
+Palestina
 Panama
-Papua Nuova Guinea
-Paraguay
-Perù
 
+24 marzo
+8 settembre
 24 gennaio
 5 ottobre
 20 aprile
@@ -1896,15 +1904,13 @@ Perù
 8 gennaio
 2 marzo
 13 giugno
+2 gennaio
 1° maggio
-14 ottobre
-10 marzo
-14 aprile
-
-28
 
 Entrata in vigore
 
+2004
+2008 A
 2002
 2005 A
 2004
@@ -1944,11 +1950,11 @@ Entrata in vigore
 2002
 2009
 2003
+2015 A
 2002
-2005 A
-2004
-2004
 
+22 giugno
+7 dicembre
 11 settembre
 3 gennaio
 19 luglio
@@ -1988,11 +1994,11 @@ Entrata in vigore
 11 settembre
 31 maggio
 11 settembre
+2 aprile
 11 settembre
-12 gennaio
-8 giugno
-13 luglio
 
+2004
+2008
 2003
 2006
 2004
@@ -2032,24 +2038,28 @@ Entrata in vigore
 2003
 2009
 2003
+2015
 2003
-2006
-2004
-2004
+
+29
 
 0.451.431
 
-Biosicurezza nella diversità biologica. Prot.
+Protezione della natura e del paesaggio
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Papua Nuova Guinea
+Paraguay
+Perù
 Polonia
 Portogallo
 Qatar
 Regno Unito
+Gibilterra
 Romania
 Ruanda
 Saint Kitts e Nevis
@@ -2064,7 +2074,7 @@ Siria
 Slovacchia
 Slovenia
 Somalia
-Spagna
+Spagna*
 Sri Lanka
 Sudafrica
 Sudan
@@ -2084,16 +2094,16 @@ Turkmenistan
 Ucraina
 Uganda
 Ungheria
-Unione europea
-Uruguay
-Venezuela
-Vietnam
-Yemen
+Unione europea*
 
+14 ottobre
+10 marzo
+14 aprile
 10 dicembre
 30 settembre
 14 marzo
 19 novembre
+30 maggio
 30 giugno
 22 luglio
 23 maggio
@@ -2129,17 +2139,19 @@ Yemen
 30 novembre
 13 gennaio
 27 agosto
-2 novembre
-13 maggio
-21 gennaio
-1° dicembre
+
+30
 
 Entrata in vigore
 
+2005 A
+2004
+2004
 2003
 2004
 2007 A
 2003
+2014
 2003
 2004
 2001 A
@@ -2175,15 +2187,15 @@ Entrata in vigore
 2001
 2004
 2002
-2011
-2002
-2004 A
-2005 A
 
+12 gennaio
+8 giugno
+13 luglio
 9 marzo
 29 dicembre
 12 giugno
 17 febbraio
+30 maggio
 28 settembre
 20 ottobre
 11 settembre
@@ -2219,15 +2231,15 @@ Entrata in vigore
 11 settembre
 12 aprile
 11 settembre
-31 gennaio
-11 settembre
-20 aprile
-1° marzo
 
+2006
+2004
+2004
 2004
 2004
 2007
 2004
+2014
 2003
 2004
 2003
@@ -2263,47 +2275,67 @@ Entrata in vigore
 2003
 2004
 2003
-2012
-2003
-2004
-2006
-
-29
 
 0.451.431
 
-Protezione della natura e del paesaggio
+Biosicurezza nella diversità biologica. Prot. di Cartagena
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Uruguay
+Venezuela
+Vietnam
+Yemen
 Zambia
 Zimbabwe
 
+2 novembre
+13 maggio
+21 gennaio
+1° dicembre
 27 aprile
 25 febbraio
 
 Entrata in vigore
 
+2011
+2002
+2004 A
+2005 A
 2004 A
 2005
 
+31 gennaio
+11 settembre
+20 aprile
+1° marzo
 25 luglio
 26 maggio
 
+2012
+2003
+2004
+2006
 2004
 2005
 
 * Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
-essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultare sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Il Prot. non si applica a Macao e Hong Kong, Regioni amministrative speciali della
 Repubblica popolare di Cina.
 b Il Prot. non si applica né alle Isole Faroer né alla Groenlandia.
 c Il Prot. non si applica a Tokelau.
 
-30
+31
+
+0.451.431
+
+32
+
+Protezione della natura e del paesaggio
