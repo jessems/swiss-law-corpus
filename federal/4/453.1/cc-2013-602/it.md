@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Ordinanza del DFI del 4 settembre 2013 sui controlli della circolazione delle specie di fauna e di flora protette (Ordinanza sui controlli CITES)"
 lang: "it"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20141201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-602-20141201-it-pdf-a.pdf"
+version: "2015-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20150203/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-602-20150203-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e di flora protette
 453.1
 
 (Ordinanza sui controlli CITES)
-del 4 settembre 2013 (Stato 1° dicembre 2014)
+del 4 settembre 2013 (Stato 3 febbraio 2015)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 2, 9 capoverso 2, 10 capoverso 3, 11 capoversi 2 e 3 e
@@ -336,6 +336,7 @@ ex 0301.9200
 ex 0301.9910
 
 11
+
 12
 
 6
@@ -370,8 +371,9 @@ Pesce napoleone (Cheilinus undulatus)
 Anguilla (Anguilla anguilla)
 Tutte le specie di storioni (Acipenseriformes) e Arapaima gigas
 
-Aggiornato dal n. I dellʼO dellʼUSAV del 28 nov. 2013 (RU 2013 4453) e dal n. I cpv. 1
-dellʼO dellʼUSAV dellʼ11 nov. 2014, in vigore dal 1° dic. 2014 (RU 2014 3813).
+Aggiornato dal n. I dellʼO dellʼUSAV del 28 nov. 2013 (RU 2013 4453) e dal n. I
+cpv. 1 dellʼO dellʼUSAV dellʼ11 nov. 2014 (RU 2014 3813). Correzione del 3 feb. 2015
+(RU 2015 417).
 RS 0.453
 
 453.1
@@ -424,8 +426,8 @@ Carne di anguilla (Anguilla anguilla)
 ex 0302.8100; 0303.8100
 Carne di: squalo martello smerlato (Sphyrna lewini), squalo
 martello (Sphyrna zygaena), squalo martello maggiore (Sphyrna
-mokarran), smeriglio (Lamna nasus), squalo gigante (Cetorhinus maximus), pesci sega (Pristidae spp.), squalo balena (Rhinocodon typus), squalo bianco (Carcharodon carcharias) e
-squalo longimano (Carcharhinus longimanus)
+mokarran), smeriglio (Lamna nasus), squalo gigante (Cetorhinus maximus), squalo balena (Rhinocodon typus), squalo
+bianco (Carcharodon carcharias) e squalo longimano (Carcharhinus longimanus)
 ex 0302.8200; 0303.8200
 Mante (Manta spp.)
 ex 0302.8910; 0303.8910
