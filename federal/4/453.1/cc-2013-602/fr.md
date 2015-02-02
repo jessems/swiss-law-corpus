@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Ordonnance du DFI du 4 septembre 2013 sur le contrôle de la circulation des espèces de faune et de flore protégées (Ordonnance sur les contrôles CITES)"
 lang: "fr"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20141201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-602-20141201-fr-pdf-a.pdf"
+version: "2015-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20150203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-602-20150203-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et de flore protégées
 453.1
 
 (Ordonnance sur les contrôles CITES)
-du 4 septembre 2013 (Etat le 1er décembre 2014)
+du 4 septembre 2013 (Etat le 3 février 2015)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 2, 9, al. 2, 10, al. 3, 11, al. 2 et 3, et 26, al. 1, let. b, et 5, de la loi
@@ -381,9 +381,9 @@ anguille européenne (Anguilla anguilla)
 toutes les espèces d’esturgeons (Acipenseriformes) et païche
 (Arapaima gigas)
 
-Mise à jour selon le ch. I de l’O de l’OSAV du 28 nov. 2013 (RO 2013 4453) et le ch. I
-al. 1 de l’O de l’OSAV du 11 nov. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3813).
+Mise à jour selon le ch. I de l’O de l’OSAV du 28 nov. 2013 (RO 2013 4453), le ch. I
+al. 1 de l’O de l’OSAV du 11 nov. 2014 (RO 2014 3813) et l’erratum du 3 fév. 2015
+(RO 2015 417).
 RS 0.453
 
 453.1
@@ -433,8 +433,9 @@ ex 0302.7400; 0303.2600
 chair d’anguille européenne (Anguilla anguilla)
 ex 0302.8100; 0303.8100
 chair de: requin-marteau halicorne (Sphyrna lewini), requinmarteau lisse (Sphyrna zygaena), grand requin-marteau (Sphyrna mokarran), requin-taupe commun (Lamna nasus), requin
-pèlerin (Cetorhinus maximus), poissons-scies (Pristidae spp.),
-requin baleine (Rhinocodon typus), grand requin blanc (Carcharodon carcharias) et requin longimane (Carcharhinus longimanus)
+pèlerin (Cetorhinus maximus), requin baleine (Rhinocodon
+typus), grand requin blanc (Carcharodon carcharias) et requin
+longimane (Carcharhinus longimanus)
 ex 0302.8200; 0303.8200
 raies manta (Manta spp.)
 ex 0302.8910; 0303.8910
