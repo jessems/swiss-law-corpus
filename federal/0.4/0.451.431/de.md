@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protokoll von Cartagena vom 29. Januar 2000 über die biologische Sicherheit zum Übereinkommen über die biologische Vielfalt (mit Anlagen)"
 lang: "de"
-version: "2013-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20130513/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20130513-de-pdf-a.pdf"
+version: "2015-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20150203/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20150203-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. März 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 26. März 2003
 In Kraft getreten für die Schweiz am 11. September 2003
 
-(Stand am 13. Mai 2013)
+(Stand am 3. Februar 2015)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens vom 5. Juni 19923 über die biologische
@@ -70,6 +70,7 @@ bedeute es eine Änderung der Rechte und Pflichten einer Vertragspartei auf Grun
 geltender völkerrechtlicher Übereinkünfte;
 in dem Verständnis, dass vorstehender Beweggrund nicht darauf abzielt, dieses Protokoll anderen völkerrechtlichen Übereinkünften unterzuordnen –
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Ziel
@@ -98,13 +99,13 @@ niedergelegten Rechte und Freiheiten der Schiff- und der Luftfahrt durch Schiffe
 und durch Luftfahrzeuge aller Staaten.
 4. Dieses Protokoll ist nicht so auszulegen, als beschränke es das Recht einer Vertragspartei, Massnahmen zu ergreifen, welche die Erhaltung und nachhaltige
 Nutzung der biologischen Vielfalt stärker als in diesem Protokoll vorgeschrieben
-schützen, sofern solche Massnahmen mit dem Ziel und den Bestimmungen dieses
 2
 
-Biologische Sicherheit. Prot.
+Biologische Sicherheit. Prot. von Cartagena
 
 0.451.431
 
+schützen, sofern solche Massnahmen mit dem Ziel und den Bestimmungen dieses
 Protokolls vereinbar sind und im Einklang mit den anderen völkerrechtlichen Verpflichtungen dieser Vertragspartei stehen.
 5. Die Vertragsparteien werden ermutigt, gegebenenfalls verfügbare Fachkenntnisse, Mittel und Arbeiten internationaler Fachgremien auf dem Gebiet der Risiken
 für die menschliche Gesundheit zu berücksichtigen.
@@ -120,7 +121,8 @@ bedeutet «Konferenz der Vertragsparteien» die Konferenz der Vertragsparteien d
 b)
 
 bedeutet «Anwendung in geschlossenen Systemen» jede in einer Einrichtung, Anlage oder anderen Baulichkeit vorgenommene Handlung, an der
-lebende veränderte Organismen beteiligt sind, die durch besondere Massnahmen überwacht werden, die den Kontakt dieser Organismen mit der äusseren Umwelt und ihre Auswirkungen auf sie wirksam begrenzen;
+lebende veränderte Organismen beteiligt sind, die durch besondere Massnahmen überwacht werden, die den Kontakt dieser Organismen mit der
+äusseren Umwelt und ihre Auswirkungen auf sie wirksam begrenzen;
 
 c)
 
@@ -215,7 +217,7 @@ die zur Anwendung in geschlossenen Systemen bestimmt sind, welche nach den
 Normen der einführenden Vertragspartei erfolgt.
 4
 
-Biologische Sicherheit. Prot.
+Biologische Sicherheit. Prot. von Cartagena
 
 Art. 7
 
@@ -280,8 +282,7 @@ Entscheidungsverfahren
 1. Entscheidungen der einführenden Vertragspartei sind im Einklang mit Artikel 15
 zu treffen.
 2. Die einführende Vertragspartei teilt dem Anmelder innerhalb des in Artikel 9
-genannten Zeitraums schriftlich mit, ob die absichtliche grenzüberschreitende
-Verbringung
+genannten Zeitraums schriftlich mit, ob die absichtliche grenzüberschreitende Verbringung
 a)
 
 erst nach schriftlicher Zustimmung der einführenden Vertragspartei oder
@@ -330,7 +331,7 @@ hindert dies diese Vertragspartei nicht daran, hinsichtlich der Einfuhr des betr
 
 6
 
-Biologische Sicherheit. Prot.
+Biologische Sicherheit. Prot. von Cartagena
 
 0.451.431
 
@@ -424,7 +425,7 @@ b)
 zusätzliche einschlägige wissenschaftliche oder technische Informationen
 verfügbar geworden sind.
 
-Biologische Sicherheit. Prot.
+Biologische Sicherheit. Prot. von Cartagena
 
 0.451.431
 
@@ -512,7 +513,7 @@ Erhaltung und nachhaltige Nutzung der biologischen Vielfalt haben können,
 wobei auch Risiken für die menschliche Gesundheit zu berücksichtigen sind,
 und
 
-Biologische Sicherheit. Prot.
+Biologische Sicherheit. Prot. von Cartagena
 
 b)
 
@@ -620,7 +621,7 @@ Gremien die Notwendigkeit und die näheren Einzelheiten der Entwicklung von Norm
 
 12
 
-Biologische Sicherheit. Prot.
+Biologische Sicherheit. Prot. von Cartagena
 
 Art. 19
 
@@ -725,7 +726,7 @@ sie ihm die Möglichkeit der Konsultation und einer internen Überprüfung der E
 in Kenntnis der Sachlage entgegengenommen wurden. Jede Vertragspartei stellt
 14
 
-Biologische Sicherheit. Prot.
+Biologische Sicherheit. Prot. von Cartagena
 
 0.451.431
 
@@ -793,10 +794,9 @@ der Öffentlichkeit
 a)
 
 fördern und erleichtern die Bewusstseinsbildung in der Öffentlichkeit sowie
-die Aufklärung und Beteiligung der Öffentlichkeit im Hinblick auf die sichere Weitergabe, Handhabung und Verwendung lebender veränderter Organismen im Zusammenhang mit der Erhaltung und nachhaltigen Nutzung der
-biologischen Vielfalt, wobei auch Risiken für die menschliche Gesundheit
-zu berücksichtigen sind. Dabei arbeiten die Vertragsparteien gegebenenfalls
-mit anderen Staaten und internationalen Gremien zusammen;
+die Aufklärung und Beteiligung der Öffentlichkeit im Hinblick auf die sichere Weitergabe, Handhabung und Verwendung lebender veränderter Organismen im Zusammenhang mit der Erhaltung und nachhaltigen Nutzung der biologischen Vielfalt, wobei auch Risiken für die menschliche Gesundheit zu
+berücksichtigen sind. Dabei arbeiten die Vertragsparteien gegebenenfalls mit
+anderen Staaten und internationalen Gremien zusammen;
 
 b)
 
@@ -827,7 +827,7 @@ die unter Verletzung ihrer innerstaatlichen Vorschriften zur Durchführung diese
 
 16
 
-Biologische Sicherheit. Prot.
+Biologische Sicherheit. Prot. von Cartagena
 
 0.451.431
 
@@ -918,7 +918,7 @@ b)
 
 setzt die zur Durchführung dieses Protokolls für notwendig erachteten Nebenorgane ein;
 
-Biologische Sicherheit. Prot.
+Biologische Sicherheit. Prot. von Cartagena
 
 0.451.431
 
@@ -1019,7 +1019,7 @@ Einhaltung
 Die Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, prüft und genehmigt auf ihrer ersten Tagung Verfahren der Zusammenarbeit und institutionelle Mechanismen, um die Einhaltung dieses Protokolls zu
 20
 
-Biologische Sicherheit. Prot.
+Biologische Sicherheit. Prot. von Cartagena
 
 0.451.431
 
@@ -1089,7 +1089,7 @@ Geschehen zu Montreal am 29. Januar 2000.
 
 22
 
-Biologische Sicherheit. Prot.
+Biologische Sicherheit. Prot. von Cartagena
 
 0.451.431
 Anlage I
@@ -1153,7 +1153,6 @@ vorgeschlagene Verfahren für die sichere Handhabung, Lagerung, Beförderung und
 m) Rechtsstellung des lebenden veränderten Organismus innerhalb des Ausfuhrstaats (z. B. ob er dort verboten ist, für ihn andere Beschränkungen gelten
 oder ob seine allgemeine Freisetzung zugelassen ist) sowie, im Falle eines
 Verbots, Grund beziehungsweise Gründe für das Verbot;
-
 23
 
 0.451.431
@@ -1171,7 +1170,7 @@ o)
 
 Erklärung, dass die genannten Angaben den Tatsachen entsprechen.
 
-Biologische Sicherheit. Prot.
+Biologische Sicherheit. Prot. von Cartagena
 
 0.451.431
 Anlage II
@@ -1266,7 +1265,7 @@ können.
 
 26
 
-Biologische Sicherheit. Prot.
+Biologische Sicherheit. Prot. von Cartagena
 
 0.451.431
 
@@ -1357,9 +1356,9 @@ klimatischen und ökologischen Merkmale, einschliesslich einschlägiger Angaben 
 
 0.451.431
 
-Biologische Sicherheit. Prot.
+Biologische Sicherheit. Prot. von Cartagena
 
-Geltungsbereich am 13. Mai 20134
+Geltungsbereich am 3. Februar 20154
 Vertragsstaaten
 
 Ratifikation
@@ -1535,9 +1534,9 @@ Estland
 
 4
 
-AS 2004 607 3713, 2005 2335, 2006 791 4451, 2007 1401, 2008 4121, 2010 17,
-2011 4887 und 2013 1485. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2004 579 3713, 2005 2335, 2006 791 4451, 2007 1401, 2008 4121, 2010 17,
+2011 4887, 2013 1485 und 2015 591. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 29
 
@@ -1570,6 +1569,7 @@ Guyana
 Honduras
 Indien
 Indonesien
+Irak
 Iran
 Irland
 Italien
@@ -1626,6 +1626,8 @@ Lesotho
 17. Januar
 2003
 3. Dezember 2004
+3. März
+2014 B
 20. November 2003
 14. November 2003
 24. März
@@ -1665,8 +1667,6 @@ Lesotho
 3. August
 2004 B
 20. September 2001 B
-13. Februar
-2004 B
 
 11. September 2003
 11. September 2003
@@ -1696,6 +1696,8 @@ Lesotho
 11. September 2003
 3. März
 2005
+1. Juni
+2014
 18. Februar
 2004
 12. Februar
@@ -1736,16 +1738,20 @@ Lesotho
 11. September 2003
 1. November 2004
 11. September 2003
-13. Mai
-2004
 
 30
 
 0.451.431
 
-Biologische Sicherheit. Prot.
+Biologische Sicherheit. Prot. von Cartagena
 
 Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 Lettland
 Libanon
@@ -1782,6 +1788,7 @@ Norwegen
 Oman
 Österreich
 Pakistan
+Palästina
 Palau
 Panama
 Papua-Neuguinea
@@ -1790,12 +1797,8 @@ Peru
 Philippinen
 Polen
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
+13. Februar
+2004 B
 6. Februar
 2013 B
 15. Februar
@@ -1858,6 +1861,8 @@ Inkrafttreten
 2002
 2. März
 2009
+2. Januar
+2015 B
 13. Juni
 2003
 1. Mai
@@ -1872,6 +1877,8 @@ Inkrafttreten
 2006
 10. Dezember 2003
 
+13. Mai
+2004
 7. Mai
 2013
 11. September 2003
@@ -1920,6 +1927,8 @@ Inkrafttreten
 11. September 2003
 31. Mai
 2009
+2. April
+2015
 11. September 2003
 11. September 2003
 12. Januar
@@ -1963,7 +1972,7 @@ Simbabwe
 Slowakei
 Slowenien
 Somalia
-Spanien
+Spanien*
 Sri Lanka
 St. Kitts und Nevis
 St. Lucia
@@ -1989,6 +1998,7 @@ Ukraine
 Ungarn
 Uruguay
 Venezuela
+Vereinigte Arabische Emirate
 
 30. September 2004
 22. Juli
@@ -2065,6 +2075,7 @@ Venezuela
 2. November 2011
 13. Mai
 2002
+12. September 2014 B
 
 29. Dezember 2004
 20. Oktober
@@ -2127,12 +2138,13 @@ Venezuela
 31. Januar
 2012
 11. September 2003
+11. Dezember 2014
 
 32
 
 0.451.431
 
-Biologische Sicherheit. Prot.
+Biologische Sicherheit. Prot. von Cartagena
 
 Vertragsstaaten
 
@@ -2143,17 +2155,21 @@ Nachfolgeerklärung (N)
 Inkrafttreten
 
 Vereinigtes Königreich
+Gibraltar
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
 19. November 2003
+30. Mai
+2014
 21. Januar
 2004 B
 18. November 2008
 5. Dezember 2003 B
 
 17. Februar
+30. Mai
 20. April
 16. Februar
 4. März
@@ -2165,13 +2181,14 @@ b
 c
 
 2004
+2014
 2004
 2009
 2004
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Protokoll gilt nicht für Macau und Hongkong, besonderen Verwaltungsregionen der
 Volkrepublik China.
 Das Protokoll gilt nicht für die Färöer-Inseln und Grönland.

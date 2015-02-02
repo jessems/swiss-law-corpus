@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocole de Cartagena du 29 janvier 2000 sur la prévention des risques biotechnologiques relatif à la Convention sur la diversité biologique (avec annexes)"
 lang: "fr"
-version: "2013-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20130513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20130513-fr-pdf-a.pdf"
+version: "2015-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20150203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20150203-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvé par l’Assemblée fédérale le 4 mars 20021
 Instrument de ratification déposé par la Suisse le 26 mars 2003
 Entré en vigueur pour la Suisse le 11 septembre 2003
 
-(Etat le 13 mai 2013)
+(Etat le 3
+
+février 2015)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention du 5 juin 1992 sur la diversité biologique2, ci-après dénommée «la Convention»,
@@ -66,6 +68,7 @@ modification des droits et obligations d’une Partie en vertu d’autres accord
 considérant qu’il est entendu que le présent préambule ne vise pas à subordonner le
 Protocole à d’autres accords internationaux,
 sont convenues de ce qui suit:
+
 Art. 1
 
 Objectifs
@@ -93,14 +96,15 @@ d’une Partie de prendre des mesures plus rigoureuses pour la conservation et
 l’utilisation durable de la diversité biologique que celles prévues par le Protocole, à
 condition qu’elles soient compatibles avec l’objectif et les dispositions du Protocole
 et en accord avec les autres obligations imposées à cette Partie par le droit international.
-5. Les Parties sont encouragées à tenir compte, de manière appropriée, des compétences disponibles, des instruments existants et des travaux entrepris par les instances internationales compétentes s’agissant des risques pour la santé humaine.
+
 2
 
-Prévention des risques biotechnologiques. Prot.
-
-Art. 3
+Prévention des risques biotechnologiques. Prot. de Cartagena
 
 0.451.431
+
+5. Les Parties sont encouragées à tenir compte, de manière appropriée, des compétences disponibles, des instruments existants et des travaux entrepris par les instances internationales compétentes s’agissant des risques pour la santé humaine.
+Art. 3
 
 Définitions
 
@@ -112,7 +116,10 @@ a.
 b.
 
 «Utilisation en milieu confiné» s’entend de toute opération, entreprise dans
-un dispositif, une installation, ou toute autre structure physique, faisant intervenir des organismes vivants modifiés qui sont réglementés par des mesures spécifiques qui en limitent effectivement le contact avec le milieu extérieur, et l’impact sur ce milieu;
+un dispositif, une installation, ou toute autre structure physique, faisant
+intervenir des organismes vivants modifiés qui sont réglementés par des
+mesures spécifiques qui en limitent effectivement le contact avec le milieu
+extérieur, et l’impact sur ce milieu;
 
 c.
 
@@ -127,7 +134,8 @@ organisme vivant modifié soit exporté;
 
 e.
 
-«Importation» s’entend de tout mouvement transfrontière intentionnel à destination d’une Partie et en provenance d’une autre Partie;
+«Importation» s’entend de tout mouvement transfrontière intentionnel à
+destination d’une Partie et en provenance d’une autre Partie;
 
 f.
 
@@ -151,25 +159,27 @@ i.
 «Biotechnologie moderne» s’entend:
 a. de l’application de techniques in vitro aux acides nucléiques, y compris
 la recombinaison de l’acide désoxyribonucléique (ADN) et l’introduction directe d’acides nucléiques dans des cellules ou organites,
-b. de la fusion cellulaire d’organismes n’appartenant pas à une même famille taxonomique,
+b. de la fusion cellulaire d’organismes n’appartenant pas à une même
+famille taxonomique,
 qui surmontent les barrières naturelles de la physiologie de la reproduction
-ou de la recombinaison et qui ne sont pas des techniques utilisées pour la reproduction et la sélection de type classique.
+ou de la recombinaison et qui ne sont pas des techniques utilisées pour la
+reproduction et la sélection de type classique.
 
 j.
 
-«Organisation régionale d’intégration économique» s’entend de toute organisation constituée par des Etats souverains d’une région donnée, à laquelle
-ses Etats membres ont transféré leur compétence pour toutes les questions
-relevant du Protocole et qui a été dûment habilitée, conformément à ses procédures internes, à signer, ratifier, accepter ou approuver le Protocole, ou à y
-adhérer;
-
+«Organisation régionale d’intégration économique» s’entend de toute
+organisation constituée par des Etats souverains d’une région donnée, à laquelle ses Etats membres ont transféré leur compétence pour toutes les
+questions relevant du Protocole et qui a été dûment habilitée, conformément
 3
 
 0.451.431
+
+Protection de la nature et du paysage
+
+à ses procédures internes, à signer, ratifier, accepter ou approuver le Protocole, ou à y adhérer;
 k.
 
 Art. 4
-
-Protection de la nature et du paysage
 
 «Mouvement transfrontière» s’entend de tout mouvement d’un organisme
 vivant modifié en provenance d’une Partie et à destination d’une autre Partie, à ceci près qu’aux fins des art. 17 et 24, «mouvement transfrontière»
@@ -204,14 +214,15 @@ Application de la procédure d’accord préalable en connaissance de
 cause
 
 1. Sous réserve des art. 5 et 6, la procédure d’accord préalable en connaissance de
-cause prévue aux art. 8, 9, 10 et 12 s’applique avant le premier mouvement transfrontière intentionnel d’organismes vivants modifiés destinés à être introduits intentionnellement dans l’environnement de la Partie importatrice.
+cause prévue aux art. 8, 9, 10 et 12 s’applique avant le premier mouvement trans-
 
 4
 
-Prévention des risques biotechnologiques. Prot.
+Prévention des risques biotechnologiques. Prot. de Cartagena
 
 0.451.431
 
+frontière intentionnel d’organismes vivants modifiés destinés à être introduits intentionnellement dans l’environnement de la Partie importatrice.
 2. L’introduction intentionnelle dans l’environnement visée au par. 1 ci-dessus ne
 concerne pas les organismes vivants modifiés destinés à être utilisés directement
 pour l’alimentation humaine ou animale, ou à être transformés.
@@ -285,7 +296,8 @@ au par. 2, al. a, ci-dessus:
 a.
 
 autorisant l’importation, avec ou sans condition, et indiquant comment la
-décision s’appliquera aux importations ultérieures du même organisme vivant modifié;
+décision s’appliquera aux importations ultérieures du même organisme
+vivant modifié;
 
 b.
 
@@ -321,7 +333,7 @@ les Parties importatrices à prendre une décision.
 
 6
 
-Prévention des risques biotechnologiques. Prot.
+Prévention des risques biotechnologiques. Prot. de Cartagena
 
 Art. 11
 
@@ -422,7 +434,7 @@ l’avance au Centre d’échange pour la prévention des risques biotechnologiq
 
 8
 
-Prévention des risques biotechnologiques. Prot.
+Prévention des risques biotechnologiques. Prot. de Cartagena
 
 0.451.431
 
@@ -501,7 +513,8 @@ vivants modifiés qui peuvent avoir des effets défavorables sur la conservation
 
 b.
 
-de prendre des mesures appropriées pour traiter ces organismes vivants modifiés ou caractères spécifiques.
+de prendre des mesures appropriées pour traiter ces organismes vivants
+modifiés ou caractères spécifiques.
 
 Art. 17
 
@@ -519,7 +532,7 @@ pour ce qui la concerne, les coordonnées de la personne habilitée à recevoir 
 
 10
 
-Prévention des risques biotechnologiques. Prot.
+Prévention des risques biotechnologiques. Prot. de Cartagena
 
 0.451.431
 
@@ -561,8 +574,10 @@ Art. 18
 Manipulation, transport, emballage et identification
 
 1. Afin d’éviter des effets défavorables sur la conservation et l’utilisation durable de
-la diversité biologique, en tenant compte également des risques pour la santé humaine, chaque Partie prend les mesures nécessaires pour exiger que les organismes
-vivants modifiés qui font l’objet d’un mouvement transfrontière intentionnel relevant du présent Protocole soient manipulés, emballés et transportés dans des conditions de sécurité tenant compte des règles et normes internationales pertinentes.
+la diversité biologique, en tenant compte également des risques pour la santé
+humaine, chaque Partie prend les mesures nécessaires pour exiger que les organismes vivants modifiés qui font l’objet d’un mouvement transfrontière intentionnel
+relevant du présent Protocole soient manipulés, emballés et transportés dans des
+conditions de sécurité tenant compte des règles et normes internationales pertinentes.
 2. Chaque Partie prend des mesures pour exiger que la documentation accompagnant:
 a.
 
@@ -584,18 +599,20 @@ Protection de la nature et du paysage
 
 b.
 
-les organismes vivants modifiés destinés à être utilisés en milieu confiné indique clairement qu’il s’agit d’organismes vivants modifiés, en spécifiant les
-règles de sécurité à observer pour la manipulation, l’entreposage, le transport
-et l’utilisation de ces organismes, et indique les coordonnées à contacter
-pour tout complément d’information, y compris le nom et l’adresse de la
-personne et de l’institution auxquelles les organismes vivants modifiés sont
-expédiés;
+les organismes vivants modifiés destinés à être utilisés en milieu confiné
+indique clairement qu’il s’agit d’organismes vivants modifiés, en spécifiant
+les règles de sécurité à observer pour la manipulation, l’entreposage, le
+transport et l’utilisation de ces organismes, et indique les coordonnées à
+contacter pour tout complément d’information, y compris le nom et l’adresse
+de la personne et de l’institution auxquelles les organismes vivants modifiés
+sont expédiés;
 
 c.
 
 les organismes vivants modifiés destinés à être introduits intentionnellement
 dans l’environnement de la Partie importatrice, ainsi que tout autre organisme vivant modifié visé par le Protocole, indique clairement qu’il s’agit
-d’organismes vivants modifiés, spécifie leur identité et leurs traits et caractéristiques pertinents, ainsi que toute règle de sécurité à observer pour la manipulation, l’entreposage, le transport et l’utilisation de ces organismes, et
+d’organismes vivants modifiés, spécifie leur identité et leurs traits et caractéristiques pertinents, ainsi que toute règle de sécurité à observer pour la
+manipulation, l’entreposage, le transport et l’utilisation de ces organismes, et
 indique les coordonnées de la personne à contacter pour tout complément
 d’information, ainsi que, le cas échéant, le nom et l’adresse de l’importateur
 et de l’exportateur; et contienne une déclaration certifiant que le mouvement
@@ -623,7 +640,7 @@ par le biais du Centre d’échange pour la prévention des risques biotechnolog
 
 12
 
-Prévention des risques biotechnologiques. Prot.
+Prévention des risques biotechnologiques. Prot. de Cartagena
 
 Art. 20
 
@@ -638,14 +655,16 @@ pour:
 a.
 
 faciliter l’échange d’informations scientifiques, techniques, écologiques et
-juridiques, ainsi que de données d’expérience, relatives aux organismes vivants modifiés;
+juridiques, ainsi que de données d’expérience, relatives aux organismes
+vivants modifiés;
 
 b.
 
-aider les Parties à appliquer le Protocole, en tenant compte des besoins spécifiques des pays en développement, notamment les moins avancés d’entre
-eux et les petits Etats insulaires en développement, et des pays à économie
-en transition, ainsi que des pays qui sont des centres d’origine et des centres
-de diversité génétique.
+aider les Parties à appliquer le Protocole, en tenant compte des besoins
+spécifiques des pays en développement, notamment les moins avancés
+d’entre eux et les petits Etats insulaires en développement, et des pays à
+économie en transition, ainsi que des pays qui sont des centres d’origine et
+des centres de diversité génétique.
 
 2. Le Centre d’échange pour la prévention des risques biotechnologiques est un
 moyen de rendre l’information disponible aux fins précisées au par. 1 ci-dessus. Il
@@ -667,7 +686,8 @@ tout accord ou arrangement bilatéral, régional ou multilatéral;
 
 c.
 
-un résumé des évaluations des risques ou des études environnementales relatives aux organismes vivants modifiés menées en application de sa réglementation et effectuées conformément à l’art. 15, y compris, au besoin,
+un résumé des évaluations des risques ou des études environnementales
+relatives aux organismes vivants modifiés menées en application de sa réglementation et effectuées conformément à l’art. 15, y compris, au besoin,
 des informations pertinentes concernant les produits qui en sont dérivés, à
 savoir le matériel transformé provenant d’organismes vivants modifiés qui
 contient des combinaisons nouvelles décelables de matériel génétique réplicable obtenu par le recours à la biotechnologie moderne;
@@ -736,7 +756,8 @@ Art. 22
 
 Création de capacités
 
-1. Les Parties coopèrent au développement et au renforcement des ressources humaines et des capacités institutionnelles dans le domaine de la prévention des risques biotechnologiques, y compris la biotechnologie dans la mesure où elle a trait à
+1. Les Parties coopèrent au développement et au renforcement des ressources
+humaines et des capacités institutionnelles dans le domaine de la prévention des risques biotechnologiques, y compris la biotechnologie dans la mesure où elle a trait à
 la prévention des risques biotechnologiques, en vue de la mise en œuvre effective du
 Protocole dans les pays en développement Parties, en particulier dans les pays les
 moins avancés et dans les petits Etats insulaires en développement, ainsi que dans
@@ -744,7 +765,7 @@ les Parties à économie en transition, y compris par l’intermédiaire des ins
 
 14
 
-Prévention des risques biotechnologiques. Prot.
+Prévention des risques biotechnologiques. Prot. de Cartagena
 
 0.451.431
 
@@ -838,7 +859,7 @@ ans.
 
 16
 
-Prévention des risques biotechnologiques. Prot.
+Prévention des risques biotechnologiques. Prot. de Cartagena
 
 Art. 28
 
@@ -936,7 +957,7 @@ appuyée par un tiers au moins des Parties dans les six mois suivant sa communic
 ou tout observateur auprès desdites organisations qui n’est pas Partie à la Convention, peuvent être représentés en qualité d’observateur aux réunions de la Conférence des Parties siégeant en tant que Réunion des Parties au Protocole. Tout organe
 ou institution, à caractère national ou international, gouvernemental ou non gouvernemental, compétent dans des domaines visés par le présent Protocole et ayant in18
 
-Prévention des risques biotechnologiques. Prot.
+Prévention des risques biotechnologiques. Prot. de Cartagena
 
 0.451.431
 
@@ -1037,7 +1058,7 @@ Aucune réserve ne peut être faite au présent Protocole.
 
 20
 
-Prévention des risques biotechnologiques. Prot.
+Prévention des risques biotechnologiques. Prot. de Cartagena
 
 Art. 39
 
@@ -1090,8 +1111,8 @@ Date ou dates prévues du mouvement transfrontière si elles sont connues.
 
 e.
 
-Nom commun et taxonomie, point de collecte ou d’acquisition, et caractéristiques de l’organisme récepteur ou des organismes parents pertinentes pour
-la prévention des risques biotechnologiques.
+Nom commun et taxonomie, point de collecte ou d’acquisition, et
+caractéristiques de l’organisme récepteur ou des organismes parents pertinentes pour la prévention des risques biotechnologiques.
 
 f.
 
@@ -1100,16 +1121,21 @@ l’organisme récepteur et/ou des organismes parents et description des habitat
 
 g.
 
-Nom commun et taxonomie, point de collecte ou d’acquisition, et caractéristiques de l’organisme ou des organismes donneurs pertinentes pour la prévention des risques biotechnologiques.
+Nom commun et taxonomie, point de collecte ou d’acquisition, et
+caractéristiques de l’organisme ou des organismes donneurs pertinentes pour
+la prévention des risques biotechnologiques.
 
 h.
 
-Description de l’acide nucléique ou de la modification introduite, de la technique utilisée et des caractéristiques de l’organisme vivant modifié qui en résultent.
+Description de l’acide nucléique ou de la modification introduite, de la
+technique utilisée et des caractéristiques de l’organisme vivant modifié qui
+en résultent.
 
 i.
 
 Utilisation prévue de l’organisme vivant modifié ou des produits qui en sont
-dérivés, à savoir le matériel transformé ayant pour origine l’organisme vivant modifié, qui contient des combinaisons nouvelles décelables de matériel génétique réplicable obtenu par le recours à la biotechnologie moderne.
+dérivés, à savoir le matériel transformé ayant pour origine l’organisme
+vivant modifié, qui contient des combinaisons nouvelles décelables de matériel génétique réplicable obtenu par le recours à la biotechnologie moderne.
 
 j.
 
@@ -1142,7 +1168,7 @@ o.
 
 Déclaration selon laquelle les informations ci-dessus sont exactes.
 
-Prévention des risques biotechnologiques. Prot.
+Prévention des risques biotechnologiques. Prot. de Cartagena
 
 0.451.431
 Annexe II
@@ -1215,7 +1241,8 @@ Evaluation des risques
 Objectif
 1. Aux fins du présent Protocole, l’évaluation des risques a pour objet de déterminer
 et d’évaluer les effets défavorables potentiels des organismes vivants modifiés sur la
-conservation et l’utilisation durable de la diversité biologique dans le milieu récepteur potentiel probable, en tenant compte également des risques pour la santé humaine.
+conservation et l’utilisation durable de la diversité biologique dans le milieu récepteur potentiel probable, en tenant compte également des risques pour la santé
+humaine.
 Utilisation des évaluations des risques
 2. L’évaluation des risques est utilisée notamment par les autorités compétentes
 pour prendre une décision en connaissance de cause concernant les organismes vivants modifiés.
@@ -1240,7 +1267,7 @@ dans certains cas.
 
 24
 
-Prévention des risques biotechnologiques. Prot.
+Prévention des risques biotechnologiques. Prot. de Cartagena
 
 0.451.431
 
@@ -1248,20 +1275,25 @@ Prévention des risques biotechnologiques. Prot.
 les étapes suivantes:
 a.
 
-l’identification de toutes nouvelles caractéristiques génotypiques et phénotypiques liées à l’organisme vivant modifié qui peuvent avoir des effets défavorables sur la diversité biologique dans le milieu récepteur potentiel probable, et comporter aussi des risques pour la santé humaine;
+l’identification de toutes nouvelles caractéristiques génotypiques et
+phénotypiques liées à l’organisme vivant modifié qui peuvent avoir des effets défavorables sur la diversité biologique dans le milieu récepteur potentiel probable, et comporter aussi des risques pour la santé humaine;
 
 b.
 
-l’évaluation de la probabilité que ces effets défavorables surviennent, compte tenu du degré et du type d’exposition du milieu récepteur potentiel probable de l’organisme vivant modifié
+l’évaluation de la probabilité que ces effets défavorables surviennent,
+compte tenu du degré et du type d’exposition du milieu récepteur potentiel
+probable de l’organisme vivant modifié
 
 c.
 
-l’évaluation des conséquences qu’auraient ces effets défavorables s’ils survenaient;
+l’évaluation des conséquences qu’auraient ces effets défavorables s’ils
+survenaient;
 
 d.
 
 l’estimation du risque global présenté par l’organisme vivant modifié sur la
-base de l’évaluation de la probabilité de survenue des effets défavorables repérés et de leurs conséquences;
+base de l’évaluation de la probabilité de survenue des effets défavorables
+repérés et de leurs conséquences;
 
 e.
 
@@ -1279,14 +1311,15 @@ Points à examiner
 scientifiques pertinentes concernant:
 a.
 
-l’organisme récepteur ou les organismes parents: Les caractéristiques biologiques de l’organisme récepteur ou des organismes parents, y compris des
-précisions concernant la taxonomie, le nom commun, l’origine, les centres
-d’origine et les centres de diversité génétique, lorsqu’ils sont connus, et une
-description de l’habitat où les organismes peuvent persister ou proliférer;
+l’organisme récepteur ou les organismes parents: Les caractéristiques
+biologiques de l’organisme récepteur ou des organismes parents, y compris
+des précisions concernant la taxonomie, le nom commun, l’origine, les centres d’origine et les centres de diversité génétique, lorsqu’ils sont connus, et
+une description de l’habitat où les organismes peuvent persister ou proliférer;
 
 b.
 
-l’organisme ou les organismes donneurs: Taxonomie et nom commun, source et caractéristiques biologiques pertinentes des organismes donneurs;
+l’organisme ou les organismes donneurs: Taxonomie et nom commun,
+source et caractéristiques biologiques pertinentes des organismes donneurs;
 
 c.
 
@@ -1295,21 +1328,24 @@ le vecteur: Les caractéristiques du vecteur, y compris son identité, le cas
 
 d.
 
-l’insert ou les inserts et/ou les caractéristiques de la modification: Les caractéristiques génétiques de l’acide nucléique inséré et la fonction qu’il détermine, et/ou les caractéristiques de la modification introduite;
+l’insert ou les inserts et/ou les caractéristiques de la modification: Les
+caractéristiques génétiques de l’acide nucléique inséré et la fonction qu’il
+détermine, et/ou les caractéristiques de la modification introduite;
 
 e.
 
-l’organisme vivant modifié: Identité de l’organisme vivant modifié, et différences entre les caractéristiques biologiques de l’organisme vivant modifié et
-celles de l’organisme récepteur ou des organismes parents;
+l’organisme vivant modifié: Identité de l’organisme vivant modifié, et
+différences entre les caractéristiques biologiques de l’organisme vivant modifié et celles de l’organisme récepteur ou des organismes parents;
 
 f.
 
 la détection et l’identification de l’organisme vivant modifié: Méthodes de
 détection et d’identification proposées et leur particularité, précision et fiabilité;
-
 25
 
 0.451.431
+
+26
 
 Protection de la nature et du paysage
 
@@ -1322,9 +1358,14 @@ ou parent; et
 h.
 
 le milieu récepteur: Information sur l’emplacement et les caractéristiques
-géographiques, climatiques et écologiques du milieu récepteur potentiel probable, y compris information pertinente sur la diversité biologique et les centres d’origine qui s’y trouvent.
+géographiques, climatiques et écologiques du milieu récepteur potentiel probable, y compris information pertinente sur la diversité biologique et les
+centres d’origine qui s’y trouvent.
 
-Champ d’application le 13 mai 20133
+Prévention des risques biotechnologiques. Prot. de Cartagena
+
+0.451.431
+
+Champ d’application le 3 février 20153
 Etats parties
 
 Ratification
@@ -1357,6 +1398,17 @@ Brésil
 Bulgarie
 Burkina Faso
 Burundi
+Cambodge
+Cameroun
+Cap-Vert
+Chinea
+Hong Kong
+Chypre
+Colombie
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Nord)
 
 20 février
 14 août
@@ -1385,10 +1437,19 @@ Burundi
 13 octobre
 4 août
 2 octobre
+17 septembre
+20 février
+1er novembre
+8 juin
+9 mai
+5 décembre
+20 mai
+25 mars
+13 juillet
+23 mars
+29 juillet
 
 3
-
-26
 
 Entrée en vigueur
 
@@ -1419,6 +1480,17 @@ Entrée en vigueur
 2000
 2003
 2008 A
+2003 A
+2003
+2005 A
+2005
+2011
+2003 A
+2003
+2009 A
+2006
+2005 A
+2003
 
 21 mai
 12 novembre
@@ -1447,6 +1519,17 @@ Entrée en vigueur
 11 septembre
 2 novembre
 31 décembre
+16 décembre
+11 septembre
+30 janvier
+6 septembre
+9 mai
+4 mars
+11 septembre
+23 juin
+11 octobre
+21 juin
+27 octobre
 
 2013
 2003
@@ -1475,34 +1558,34 @@ Entrée en vigueur
 2003
 2003
 2008
+2003
+2003
+2006
+2005
+2011
+2004
+2003
+2009
+2006
+2005
+2003
 
 RO 2004 606 3713, 2005 2335, 2006 791 4451, 2007 1401, 2008 4121, 2010 17, 2011
-4887, 2013 1485.
+4887, 2013 1485, 2015 591.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Prévention des risques biotechnologiques. Prot.
+27
 
 0.451.431
+
+Protection de la nature et du paysage
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
-Cambodge
-Cameroun
-Cap-Vert
-Chinea
-Hong Kong
-Chypre
-Colombie
-Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Nord)
 Corée (Sud)
 Costa Rica
 Croatie
@@ -1512,9 +1595,10 @@ Djibouti
 Dominique
 Egypte
 El Salvador
+Emirats arabes unis
 Equateur
 Erythrée
-Espagne
+Espagne*
 Estonie
 Ethiopie
 Fidji
@@ -1535,99 +1619,115 @@ Hongrie
 Iles Marshall
 Inde
 Indonésie
+Iraq
 Iran
 Irlande
+Italie
+Jamaïque
+Japon
+Jordanie
+Kazakhstan
+Kenya
+Kirghizistan
+Kiribati
+Laos
 
-17 septembre 2003 A
-20 février
-2003
-1er novembre 2005 A
-8 juin
-2005
-9 mai
-2011
-5 décembre 2003 A
-20 mai
-2003
-25 mars
-2009 A
-13 juillet
-2006
-23 mars
-2005 A
-29 juillet
-2003
 3 octobre
-2007
 6 février
-2007
 29 août
-2002
-17 septembre 2002
+17 septembre
 27 août
-2002
 8 avril
-2002 A
 13 juillet
-2004 A
-23 décembre 2003
-26 septembre 2003
+23 décembre
+26 septembre
+12 septembre
 30 janvier
-2003
 10 mars
-2005 A
 16 janvier
-2002
 24 mars
-2004
 9 octobre
-2003
 5 juin
-2001
 9 juillet
-2004
 7 avril
-2003
 2 mai
-2007 A
 9 juin
-2004
-4 novembre 2008 A
+4 novembre
 30 mai
-2003 A
 21 mai
-2004
 5 février
-2004
 28 octobre
-2004 A
-11 décembre 2007
+11 décembre
 19 mai
-2010 A
 18 mars
-2008 A
-18 novembre 2008
+18 novembre
 13 janvier
-2004
 27 janvier
-2003 A
 17 janvier
-2003
-3 décembre 2004
-20 novembre 2003
-14 novembre 2003
+3 décembre
+3 mars
+20 novembre
+14 novembre
+24 mars
+25 septembre
+21 novembre
+11 novembre
+8 septembre
+24 janvier
+5 octobre
+20 avril
+3 août
 
-16 décembre
-11 septembre
-30 janvier
-6 septembre
-9 mai
-4 mars
-11 septembre
-23 juin
-11 octobre
-21 juin
-27 octobre
+28
+
+Entrée en vigueur
+
+2007
+2007
+2002
+2002
+2002
+2002 A
+2004 A
+2003
+2003
+2014 A
+2003
+2005 A
+2002
+2004
+2003
+2001
+2004
+2003
+2007 A
+2004
+2008 A
+2003 A
+2004
+2004
+2004 A
+2007
+2010 A
+2008 A
+2008
+2004
+2003 A
+2003
+2004
+2014 A
+2003
+2003
+2004
+2012
+2003 A
+2003
+2008 A
+2002
+2005 A
+2004
+2004 A
+
 1er janvier
 7 mai
 11 septembre
@@ -1637,6 +1737,7 @@ Irlande
 11 octobre
 22 mars
 25 décembre
+11 décembre
 11 septembre
 8 juin
 11 septembre
@@ -1660,20 +1761,19 @@ Irlande
 11 septembre
 11 septembre
 3 mars
+1er juin
 18 février
 12 février
+22 juin
+24 décembre
+19 février
+9 février
+7 décembre
+11 septembre
+3 janvier
+19 juillet
+1er novembre
 
-2003
-2003
-2006
-2005
-2011
-2004
-2003
-2009
-2006
-2005
-2003
 2008
 2007
 2003
@@ -1683,6 +1783,7 @@ Irlande
 2004
 2004
 2003
+2014
 2003
 2005
 2003
@@ -1706,28 +1807,26 @@ Irlande
 2003
 2003
 2005
+2014
 2004
 2004
-27
+2004
+2012
+2004
+2004
+2008
+2003
+2006
+2004
+2004
 
-0.451.431
-
-Protection de la nature et du paysage
+Prévention des risques biotechnologiques. Prot. de Cartagena
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Italie
-Jamaïque
-Japon
-Jordanie
-Kazakhstan
-Kenya
-Kirghizistan
-Kiribati
-Laos
 Lesotho
 Lettonie
 Liban
@@ -1763,17 +1862,17 @@ Oman
 Ouganda
 Pakistan
 Palaos
+Palestine
 Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar
 
-24 mars
-25 septembre
-21 novembre
-11 novembre
-8 septembre
-24 janvier
-5 octobre
-20 avril
-3 août
 20 septembre
 13 février
 6 février
@@ -1809,21 +1908,21 @@ Panama
 30 novembre
 2 mars
 13 juin
+2 janvier
 1er mai
+14 octobre
+10 mars
+8 janvier
+14 avril
+5 octobre
+10 décembre
+30 septembre
+14 mars
 
-28
+0.451.431
 
 Entrée en vigueur
 
-2004
-2012
-2003 A
-2003
-2008 A
-2002
-2005 A
-2004
-2004 A
 2001 A
 2004 A
 2013 A
@@ -1859,96 +1958,125 @@ Entrée en vigueur
 2001
 2009
 2003
+2015 A
 2002
+2005 A
+2004
+2002
+2004
+2006
+2003
+2004
+2007 A
 
-22 juin
-2004
-24 décembre 2012
-19 février
-2004
-9 février
-2004
-7 décembre 2008
-11 septembre 2003
-3 janvier
-2006
-19 juillet
-2004
-1er novembre 2004
-11 septembre 2003
+11 septembre
 13 mai
-2004
 7 mai
-2013
-11 septembre 2003
-12 septembre 2005
+11 septembre
+12 septembre
 5 février
-2004
-11 septembre 2003
-12 septembre 2005
+11 septembre
+12 septembre
 22 février
-2004
-2 décembre 2003
+2 décembre
 27 mai
-2009
-11 septembre 2003
-11 septembre 2003
+11 septembre
+11 septembre
 5 avril
-2007
 24 juillet
-2011
-11 septembre 2003
+11 septembre
 20 octobre
-2005
-11 septembre 2003
-11 septembre 2003
+11 septembre
+11 septembre
 20 octobre
-2003
 3 juin
-2006
-11 septembre 2003
+11 septembre
 13 mai
-2008
 11 mai
-2005
-11 septembre 2003
-11 septembre 2003
-29 décembre 2004
+11 septembre
+11 septembre
+29 décembre
 13 octobre
-2003
-11 septembre 2003
-11 septembre 2003
+11 septembre
+11 septembre
 25 mai
-2005
-11 septembre 2003
-11 septembre 2003
+11 septembre
+11 septembre
 31 mai
+11 septembre
+2 avril
+11 septembre
+12 janvier
+8 juin
+11 septembre
+13 juillet
+3 janvier
+9 mars
+29 décembre
+12 juin
+
+2003
+2004
+2013
+2003
+2005
+2004
+2003
+2005
+2004
+2003
 2009
-11 septembre 2003
-11 septembre 2003
+2003
+2003
+2007
+2011
+2003
+2005
+2003
+2003
+2003
+2006
+2003
+2008
+2005
+2003
+2003
+2004
+2003
+2003
+2003
+2005
+2003
+2003
+2009
+2003
+2015
+2003
+2006
+2004
+2003
+2004
+2007
+2004
+2004
+2007
+29
 
 0.451.431
 
-Prévention des risques biotechnologiques. Prot.
+Protection de la nature et du paysage
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas
-Pérou
-Philippines
-Pologne
-Portugal
-Qatar
 République centrafricaine
 République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
+Gibraltar
 Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
@@ -1981,20 +2109,18 @@ Turquie
 Ukraine
 Union européenne*
 Uruguay
+Venezuela
+Vietnam
+Yémen
+Zambie
+Zimbabwe
 
-14 octobre
-10 mars
-8 janvier
-14 avril
-5 octobre
-10 décembre
-30 septembre
-14 mars
 18 novembre
 20 juin
 8 octobre
 30 juin
 19 novembre
+30 mai
 22 juillet
 16 juin
 23 mai
@@ -2027,22 +2153,22 @@ Uruguay
 6 décembre
 27 août
 2 novembre
+13 mai
+21 janvier
+1er décembre
+27 avril
+25 février
+
+30
 
 Entrée en vigueur
 
-2005 A
-2004
-2002
-2004
-2006
-2003
-2004
-2007 A
 2008
 2006 A
 2001
 2003
 2003
+2014
 2004
 2005 A
 2001 A
@@ -2075,20 +2201,18 @@ Entrée en vigueur
 2002 A
 2002
 2011
+2002
+2004 A
+2005 A
+2004 A
+2005
 
-12 janvier
-8 juin
-11 septembre
-13 juillet
-3 janvier
-9 mars
-29 décembre
-12 juin
 16 février
 18 septembre
 11 septembre
 28 septembre
 17 février
+30 mai
 20 octobre
 14 septembre
 11 septembre
@@ -2121,20 +2245,18 @@ Entrée en vigueur
 11 septembre
 11 septembre
 31 janvier
+11 septembre
+20 avril
+1er mars
+25 juillet
+26 mai
 
-2006
-2004
-2003
-2004
-2007
-2004
-2004
-2007
 2009
 2006
 2003
 2003
 2004
+2014
 2004
 2005
 2003
@@ -2167,57 +2289,37 @@ Entrée en vigueur
 2003
 2003
 2012
-29
-
-0.451.431
-
-Protection de la nature et du paysage
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Venezuela
-Vietnam
-Yémen
-Zambie
-Zimbabwe
-
-13 mai
-21 janvier
-1er décembre
-27 avril
-25 février
-
-Entrée en vigueur
-
-2002
-2004 A
-2005 A
-2004 A
-2005
-
-11 septembre
-20 avril
-1er mars
-25 juillet
-26 mai
-
 2003
 2004
 2006
 2004
 2005
 
+Prévention des risques biotechnologiques. Prot. de Cartagena
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+0.451.431
+
+Entrée en vigueur
+
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-peuvent être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
+ou obtenus à la Direction du droit international public (DDIP), Section des traités
+internationaux, 3003 Berne.
 a La Chine déclare le 8 juin 2005 que le Protocole ne s’applique pas aux Régions
 administratives spéciales de Hong Kong et Macao.
 b Exclusion territoriale à l’égard des îles Féroés et Groenland.
 c Le Protocole ne s’applique pas aux Tokélaou.
 
-30
+31
+
+0.451.431
+
+32
+
+Protection de la nature et du paysage
