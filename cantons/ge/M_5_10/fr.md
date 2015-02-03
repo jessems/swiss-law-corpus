@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10"
 title: "Loi sur les forêts"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/173625/fr"
+version: "2015-02-04"
+source: "https://www.lexfind.ch/tolv/173626/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31258"
 format: "pdf"
 ---
@@ -73,7 +73,8 @@ propriétaires, notamment dans les cas suivants :
 a) requête en autorisation de construire à proximité d'une lisière qui n'a pas encore été délimitée;
 b) lorsque la conservation de la forêt l'exige.
 4 Lors d'une demande de défrichement, la constatation de la nature forestière relève de la compétence de l'autorité habilitée à se prononcer sur le défrichement.
-5 Lorsque la constatation de la nature forestière est liée à une procédure en autorisation de construire, les deux procédures sont coordonnées.
+5 Lorsque la constatation de la nature forestière est liée à une demande d'autorisation de construire, l'article 3A de la loi sur les constructions et les installations diverses, du 14 avril
+1988, s'applique.(12)
 Art. 5 Procédure de délimitation des forêts par rapport à la zone à bâtir
 A la suite de la constatation de la nature forestière de terrains, la modification nécessaire des limites de zones suit la procédure prévue aux articles 15 et suivants de la loi d'application
 de la loi fédérale sur l'aménagement du territoire.
@@ -96,8 +97,8 @@ agricoles privilégiées ou les zones d'une grande valeur écologique ou paysag�
 Art. 9 Taxe de compensation
 1 A titre exceptionnel, en l'absence de compensation en nature de même valeur, le département fixe le montant de la taxe. Celle-ci doit correspondre à la somme exigible pour les
 compensations prévues à l'article 8.
-2 Ce montant est versé au fonds forestier cantonal.
 
+2 Ce montant est versé au fonds forestier cantonal.
 Art. 10 Compensation de la plus-value
 1 Lorsque des avantages financiers égaux ou supérieurs à 10 fois la valeur du sol forestier résultent de l'autorisation de défricher, le département perçoit une compensation financière
 fixée à 80% de la plus-value.
@@ -106,7 +107,7 @@ fixée à 80% de la plus-value.
 Section 3 Constructions
 Art. 11 Constructions à proximité de la forêt
 1 L'implantation de constructions à moins de 30 mètres de la lisière de la forêt, telle que constatée au sens de l'article 4 de la présente loi, est interdite.
-2 Le département de l’aménagement, du logement et de l’énergie (12) peut, après consultation du département, de la commune, de la commission des monuments, de la nature et des
+2 Le département de l’aménagement, du logement et de l’énergie (13) peut, après consultation du département, de la commune, de la commission des monuments, de la nature et des
 sites et de la commission consultative de la diversité biologique, accorder des dérogations pour :(1)
 a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
 b) des constructions de peu d'importance contiguës au bâtiment principal ou des rénovations, reconstructions, transformations, ainsi que pour un léger agrandissement de
@@ -178,8 +179,8 @@ Art. 24 Substances dangereuses
 L'inspecteur est compétent pour délivrer les autorisations d'utilisation, en forêt, de substances dangereuses pour l'environnement, nécessaires au traitement des bois façonnés.
 
 Section 6 Protection contre les catastrophes naturelles
-Art. 25 Principe
 
+Art. 25 Principe
 En cas de risque de catastrophe naturelle, le canton peut prescrire des mesures de protection.
 
 Chapitre III Entretien des forêts
@@ -256,8 +257,8 @@ Art. 42 Lutte contre les parasites
 1 Le département surveille l'état de santé des forêts.
 2 Il peut ordonner des mesures de prévention et de réparation des dégâts.
 3 Tout propriétaire est tenu de veiller à empêcher le développement des parasites et, en particulier, doit exécuter les mesures ordonnées par le département.
-Art. 43 Gibier
 
+Art. 43 Gibier
 1 Les effectifs et la répartition des populations de gibier ne doivent pas compromettre la conservation des forêts, ni la réalisation des objectifs d'aménagement.
 2 Pour le surplus, le département prend les mesures découlant de l'article 178A de la constitution de la République et canton de Genève, du 24 mai 1847, qui interdit la chasse aux
 mammifères et aux oiseaux sur l'ensemble du territoire cantonal.
@@ -337,8 +338,8 @@ d) la suppression d'une installation ou d'une chose;
 e) la remise en état des lieux.
 Art. 60 Exécution d'office
 Lorsque les mesures ordonnées en application de l'article 59 de la présente loi ne sont pas exécutées, le département y pourvoit d'office, aux frais des responsables.
-Art. 61 Constatation des infractions
 
+Art. 61 Constatation des infractions
 Les gardes assermentés de chaque secteur forestier, les agents de la force publique et tous autres agents ayant mandat de veiller à l'observation de la présente loi et de son règlement
 d'application, sont compétents pour prendre toutes dispositions nécessaires afin de prévenir ou faire cesser un acte illicite et pour dresser des procès-verbaux de contravention.
 Art. 62 Infractions
@@ -408,9 +409,11 @@ Entrée en vigueur
 03.09.2012
 
 04.10.2013
+24.01.2014
 15.02.2014
 
 01.01.2014
+04.02.2015
 15.02.2014
 
 Modifications :
@@ -427,4 +430,5 @@ Modifications :
 10. n.t. : rectification selon 7C/1, B 2 05
 (11/2 phr. 1)
 11. n.t. : 58/2a
-12. n.t. : rectification selon 7C/1, B 2 05 (11/2)
+12. n.t. : 4/5
+13. n.t. : rectification selon 7C/1, B 2 05 (11/2)
