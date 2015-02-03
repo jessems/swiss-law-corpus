@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/170602/fr"
+version: "2015-02-04"
+source: "https://www.lexfind.ch/tolv/170603/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30961"
 format: "pdf"
 ---
@@ -436,6 +436,8 @@ Art. 47 Compétence
 1 La commission est consultative. Elle donne son préavis sur tous les objets qui, à raison de la matière, sont de son ressort.
 2 Elle peut proposer toutes mesures propres à concourir aux buts de la présente loi.
 3 Elle peut déléguer ses pouvoirs à des sous-commissions permanentes ou occasionnelles.
+4 En matière d'autorisations de construire instruites selon la procédure accélérée, sauf exception, le préavis de la commission est exprimé, sur délégation, par le service spécialisé
+concerné. Si nécessaire, les exceptions sont définies par ladite commission.(39)
 Art. 48 Attributions et fonctionnement
 Le Conseil d’Etat fixe, par voie réglementaire, les attributions spécifiques et le mode de fonctionnement de la commission des monuments, de la nature et des sites.
 Art. 49(32) Rapport annuel
@@ -453,9 +455,9 @@ d) la remise en état, la réparation, le remplacement et la modification d’un
 e) la suppression d’une installation ou d’une chose.
 Art. 51 Procédure
 L’autorité compétente notifie aux intéressés, par lettre recommandée, les mesures qu’elle ordonne. Elle fixe un délai pour leur exécution, à moins qu’elle n’invoque l’urgence.
+
 Art. 52 Surveillance et accès
 1 Les propriétaires ou leurs mandataires, les entrepreneurs et les usagers doivent se conformer aux mesures ordonnées par l’autorité compétente.
-
 2 Ils sont tenus de faciliter l’exercice de leur mandat aux agents chargés de l’application de la présente loi et de ses règlements; ils doivent répondre sans délai à toute demande de
 renseignement.
 Art. 53 Travaux d’office
@@ -538,7 +540,6 @@ Art. 69 Entrée en vigueur
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 Chapitre XI(21) Dispositions transitoires
-
 Art. 70(21) Immeubles classés selon la loi de 1920
 Sont et demeurent classés, en vertu de la présente loi, les monuments et les sites classés en vertu de la loi pour la conservation des monuments et la protection des sites, du 19 juin
 1920.
@@ -645,6 +646,7 @@ Entrée en vigueur
 11.10.2012
 16.11.2012
 04.10.2013
+24.01.2014
 
 27.01.2007
 01.01.2008
@@ -657,6 +659,7 @@ Entrée en vigueur
 01.01.2013
 12.01.2013
 01.01.2014
+04.02.2015
 
 Modifications et commentaires :
 a. ad 62/4b : FAO du 16.07.1976
@@ -710,3 +713,4 @@ a. : 39A
 36. n.t. : 21
 37. n. : 1/f
 38. n.t. : 42B; a. : 72, 73, 74, 75, 76, 77
+39. n. : 47/4
