@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10.01"
 title: "Règlement d’application de la loi sur les forêts"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/175177/fr"
+version: "2015-02-04"
+source: "https://www.lexfind.ch/tolv/175178/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31396"
 format: "pdf"
 ---
@@ -57,14 +57,17 @@ b) le nom, le prénom ou la raison sociale et l’adresse du requérant, si celu
 c) le nom, le prénom ou la raison sociale et l’adresse du mandataire;
 d) le numéro de la ou des parcelles concernées, avec le nom de la commune, et, le cas échéant, le nom et le numéro de l’artère.
 2 Les requêtes incomplètes sont retournées au requérant.
-Art. 7 Publication
-1 Les requêtes sont publiées dans la Feuille d’avis officielle.
-2 La publication des requêtes en autorisation de construire nécessitant une constatation de la nature forestière vaut publication au sens de l’alinéa 1.
+Art. 7 (15) Publication
+1 Les requêtes sont publiées dans la Feuille d’avis officielle, à l'exception de celles liées à des demandes d'autorisation de construire soumises à la procédure accélérée.
+2 La publication des requêtes en autorisation de construire soumises à la procédure d'autorisation ordinaire et nécessitant une constatation de la nature forestière vaut publication au
+sens de l’alinéa 1.
 Art. 8 Observations
 Pendant un délai de 30 jours à compter de la publication de la requête, chacun peut consulter le dossier à la direction générale (7) et lui adresser par écrit ses observations.
 Art. 9 Décisions
 1 Les décisions de constatation de la nature forestière sont publiées dans la Feuille d’avis officielle et comportent l’indication des délais et voies de recours.
-2 L’article 9, alinéa 2, lettre e, du règlement d’application de la loi sur les constructions et les installations diverses, du 27 février 1978, s’applique pour le surplus.
+2 Lorsqu'une demande de constatation de la nature forestière est liée à une demande d'autorisation de construire, l'article 3A de la loi sur les constructions et les installations diverses,
+du 14 avril 1988, s'applique.(15)
+3 L’article 9, alinéa 2, lettre e, du règlement d’application de la loi sur les constructions et les installations diverses, du 27 février 1978, s’applique pour le surplus. (15)
 
 Section 2 Défrichements
 Art. 10 Effet insidieux
@@ -89,10 +92,10 @@ c) le numéro des parcelles concernées;
 d) les préavis des divers services compétents;
 e) l’emplacement, la surface et la nature des compensations prévues;
 f) les délais pour l’exécution du défrichement et des compensations;
+
 g) les autres éventuelles compensations en nature ou en argent.
 Art. 15 Validité des autorisations de défrichement
 1 Les autorisations de défrichement sont caduques si les travaux ne sont pas entrepris dans les 2 ans qui suivent leur publication dans la Feuille d’avis officielle. En cas de recours, le
-
 délai est suspendu pendant la durée comprise entre cette publication et la fin de la procédure, y compris une éventuelle instance devant une juridiction fédérale.
 2 Lorsque la demande en est présentée 1 mois au moins avant l’échéance du délai fixé à l’alinéa 1, le département peut prolonger d’une année la validité des autorisations de
 défrichement.
@@ -171,10 +174,10 @@ observations.
 5 Le projet de plan directeur et le dossier des observations sont ensuite soumis par le département au Conseil d’Etat qui adopte le plan. L’adoption du plan fait l’objet d’une publication
 dans la Feuille d’avis officielle.
 6 Le plan fait l’objet de révisions périodiques, en principe tous les 20 ans, des révisions partielles pouvant cependant intervenir dans l’intervalle.
+
 7 Les révisions du plan directeur sont soumises à la même procédure.
 Art. 29 Plans sectoriels forestiers
 1 Les forêts dont la gestion s’écarte de manière importante des principes généraux en la matière, en fonction de critères contraignants (notamment sécurité routière, ferroviaire ou
-
 aéroportuaire), ou d’exigences importantes du point de vue de la protection de la nature et du paysage (notamment régénération des cordons boisés liés aux cours d’eau), font l’objet
 de plans sectoriels forestiers.
 2 La prise en compte des particularités de gestion de ces objets, les étapes de réalisation et leur périodicité, sont consignés dans ces plans.
@@ -253,10 +256,10 @@ Section 2 Crédits d’investissement
 Art. 43 Bénéficiaires
 Peuvent bénéficier de crédits d’investissement en vertu de l’article 57 de la loi :
 a) les propriétaires de forêt;
+
 b) les associations de propriétaires de forêt;
 c) les entreprises forestières professionnelles.
 Art. 44 Affectation et montant des crédits
-
 1 Les crédits sont octroyés, jusqu’à 80% des frais :
 a) comme crédits de construction;
 b) pour financer le solde des frais de mesures susceptibles d’être subventionnées, notamment la régénération de la chênaie et la réparation des dommages dus aux
@@ -314,6 +317,7 @@ R d'application de la loi sur les forêts
 04.03.2013
 11.09.2013
 15.05.2014
+28.01.2015
 
 11.06.2009
 18.05.2010
@@ -322,6 +326,7 @@ R d'application de la loi sur les forêts
 04.03.2013
 18.09.2013
 15.05.2014
+04.02.2015
 
 Modifications :
 1. n.t. : 40/2
@@ -339,3 +344,4 @@ Modifications :
 12. n.t. : rectification selon 7C/1, B 2 05 (40/2)
 13. n.t. : section 3 du chap. V, 46
 14. n.t. : rectification selon 7C/1, B 2 05 (1/1, 16)
+15. n. : (d. : 9/2 >> 9/3) 9/2; n.t. : 7
