@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 2 05"
 title: "Loi sur la navigation dans les eaux genevoises"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/177456/fr"
+version: "2015-02-04"
+source: "https://www.lexfind.ch/tolv/177457/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31606"
 format: "pdf"
 ---
@@ -43,7 +43,8 @@ e) prendre position au sujet des dispositions relatives aux concessions et aux a
 f) donner les préavis requis par le Conseil fédéral.
 Art. 3 Commission des ports
 1 Sous la désignation de « commission des ports » est constitué un organe consultatif, chargé de donner son avis sur les questions techniques concernant la rade et les
-aménagements des ports dans les eaux genevoises.
+aménagements des ports dans les eaux genevoises. En matière d'autorisations de construire instruites selon la procédure accélérée, sauf exception, le préavis de la commission est
+exprimé, sur délégation, par le service spécialisé concerné. Si nécessaire, les exceptions sont définies par ladite commission.(4)
 2 Le Conseil d'Etat définit par voie réglementaire la composition et le mode de fonctionnement de la commission.
 
 Chapitre II Exercice de la navigation sur le lac et les cours d'eau
@@ -94,8 +95,8 @@ Art. 11 Emoluments et redevances
 3 Le montant de l'émolument administratif varie de 20 F à 500 F en fonction de la complexité ou de la durée d'examen du dossier.
 4 Le montant des redevances annuelles est fixé par le Conseil d’Etat par voie réglementaire et varie, hors indexation : (3)
 a) entre 46 F et 60 F par m2 , en fonction des dimensions globales des bateaux, pour les places d’amarrage sur le lac; (3)
-b) entre 100 F et 200 F pour les amarrages sur les cours d'eau;
 
+b) entre 100 F et 200 F pour les amarrages sur les cours d'eau;
 c) entre 26 F et 60 F par m 2 , en fonction des dimensions globales des bateaux, pour les places d’amarrage sur corps-morts; (3)
 d) entre 200 F et 300 F pour les places à terre;
 e) entre 50 F et 200 F pour les emplacements pour les planches à voile.
@@ -176,8 +177,8 @@ Art. 25 Bateaux et conducteurs étrangers
 Art. 26 Dérogations
 Dans le cadre d’une manifestation nautique autorisée, des dérogations à certaines dispositions relatives à la construction et à l’équipement de bateaux peuvent être accordées, si la
 sécurité de la navigation n’en est pas affectée.
-Art. 27 Interdiction ou restriction de navigation et de stationnement
 
+Art. 27 Interdiction ou restriction de navigation et de stationnement
 La navigation et le stationnement dans la zone où se déroule la manifestation peuvent être partiellement ou complètement interdits.
 Art. 28 Surveillance
 1 L’autorité compétente veille à ce qu’un contrôle particulier de la navigation ait lieu aux abords de la zone occupée par la manifestation.
@@ -266,8 +267,8 @@ c) a coulé sur ses amarres ou se trouve en mauvais état d’entretien et const
 d) est entreposé sans droit sur le domaine public;
 e) occupe une place sans autorisation, au sens de l’article 10;
 f) occupe sans droit une place réservée aux visiteurs.
-2 Les mesures prévues à l'alinéa 1, lettres d à f, peuvent également être prises par les gardes-ports.
 
+2 Les mesures prévues à l'alinéa 1, lettres d à f, peuvent également être prises par les gardes-ports.
 3 Les bateaux enlevés, saisis ou mis en fourrière sont restitués à leur détenteur après paiement des émoluments et frais liés à la mise en fourrière.
 4 Si, après sommation, le bateau n'est pas retiré, il peut être vendu aux enchères ou de gré à gré ou détruit selon son état.
 
@@ -306,12 +307,15 @@ Entrée en vigueur
 17.11.2006
 27.08.2009
 28.06.2013
+24.01.2014
 
 27.01.2007
 01.01.2011
 01.01.2014
+04.02.2015
 
 Modifications :
 1. n.t. : 41/1
 2. n.t. : section 2 du chap. IV, 21, 22
 3. n.t. : 11/4 phr. 1, 11/4a, 11/4c
+4. n.t. : 3/1
