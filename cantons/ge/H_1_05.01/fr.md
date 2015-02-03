@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.01"
 title: "Règlement d’exécution de la loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170923/fr"
+version: "2015-02-04"
+source: "https://www.lexfind.ch/tolv/170924/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30991"
 format: "pdf"
 ---
@@ -47,11 +47,15 @@ Art. 3(12) Préavis du département de la sécurité et de l’économie(24)
 Le préavis du département de la sécurité et de l’économie(24), au sens de l’article 5, alinéa 2, de la loi, se fonde sur une analyse des conséquences économiques de la réglementation
 envisagée et doit tenir compte, notamment, de l’accessibilité du public dans les zones d’intense activité commerciale prises en considération.
 Art. 4 Coordination
-Lorsqu’un projet de réglementation locale du trafic implique des aménagements de voirie ou d’autres modifications des lieux, le département ainsi que les autres départements intéressés
-coordonnent les publications de leurs enquêtes publiques et de leurs décisions y relatives.
+1 Lorsqu’un projet de réglementation locale du trafic implique des aménagements de voirie ou d’autres modifications des lieux, le département ainsi que les autres départements
+
+intéressés coordonnent les publications de leurs enquêtes publiques et de leurs décisions y relatives.
+2 Lorsqu’un projet de réglementation locale du trafic est lié à une demande d'autorisation de construire, l'article 3A de la loi sur les constructions et les installations diverses, du 14 avril
+1988, s'applique.(25)
+
 Art. 5(21) Parcomètres
-Aux endroits où la durée de parcage des voitures automobiles est contrôlée au moyen de parcomètres ou horodateurs, le conducteur doit acquitter une taxe horaire selon le tarif suivant
-:
+Aux endroits où la durée de parcage des voitures automobiles est contrôlée au moyen de parcomètres ou horodateurs, le conducteur doit acquitter une taxe horaire selon le tarif
+suivant :
 a) 2,80 F à l’intérieur de la zone délimitée par les rues et places de la Ville de Genève, énumérées ci-après, y compris dans celles-ci : quai du Mont-Blanc, quai Wilson, avenue de
 France, route de Ferney, chemin Briquet, chemin Moïse-Duboule, chemin du Pommier, chemin des Coudriers, avenue Louis-Casaï, avenue Edmond-Vaucher, avenue Henri-Golay,
 avenue de l’Ain sur la rive droite du lac et du Rhône, rue Hans-Wilsdorf, rue François-Dussaud, route des Acacias, rue des Epinettes, rue des Mouettes, quai du Cheval-Blanc du
@@ -112,9 +116,9 @@ Art. 7E(21) Tarif
 
 Art. 7F(6) Disposition pénale
 La contrefaçon, la falsification, l’obtention d’un macaron non conforme aux conditions du présent règlement ou sa non-restitution lorsque les conditions de sa délivrance ne sont plus
+
 remplies sont punissables.
 Art. 7G(18) Macarons multizones
-
 1 Des macarons à la demi-journée (jusqu'à 13 h 30 ou dès 11 h 30) et à la journée (de 9 h 00 à 19 h 00) multizones « tout public » sont disponibles pour toute personne en faisant la
 demande.
 2 Des macarons à la demi-journée (jusqu'à 13 h 30 ou dès 11 h 30) et à la journée (de 8 h 00 à 19 h 00) multizones « plus » sont disponibles pour les personnes usant de
@@ -126,6 +130,7 @@ voitures automobiles est contrôlée au moyen de parcomètres ou d'horodateurs.
 
 en zone bleue et aux endroits où la durée de parcage est contrôlée au moyen de parcomètres ou d’horodateurs, pour les véhicules cités à l'alinéa 2.
 4 Les macarons multizones « tout public » et « plus » peuvent être obtenus contre paiement d'une taxe de 10 F à la demi-journée, et de 20 F à la journée.
+
 5 Les articles 7C, alinéa 4, 7D et 7F sont réservés.
 
 Chapitre IIB(23) Gestion de la compensation
@@ -220,9 +225,9 @@ pour l’instruction pratique de base pour motocyclistes (8 h) : chacune des qua
 3 Le moniteur ou l’école de conduite doit établir à l’intention de chaque élève une facture mentionnant le prix du cours et celui des éventuelles prestations fournies en relation avec celui-ci.
 
 Chapitre IV Organismes consultatifs
+
 Art. 10(20)
 Art. 11(10) Conseil des déplacements
-
 1 Le Conseil des déplacements est formé de 12 membres titulaires. Il est composé de :
 a) 4 personnes désignées par le Groupement transports et économie;
 b) 4 personnes désignées par la Coordination transports;
@@ -264,6 +269,7 @@ b) 0,30 F pour 30 minutes.
 Modification du 18 décembre 2002
 
 3 Les recours interjetés avant le 1er janvier 2003 contre les décisions prises sur requête pendants devant le Conseil d'Etat sont transmis d'office au Tribunal administratif. Toutefois, le
+
 Conseil d'Etat reste saisi si toutes les parties en font la demande et que la cause est en état d'être jugée; l'arrêté par lequel il tranche le recours est alors sujet à recours au Tribunal
 administratif.(9)
 Modification du 17 décembre 2003
@@ -450,3 +456,9 @@ Modifications :
 15.05.2014
 
 15.05.2014
+
+25. n. : 4/2
+
+28.01.2015
+
+04.02.2015
