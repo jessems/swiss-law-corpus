@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 38"
 title: "Loi instituant une commission consultative de la diversité biologique"
 lang: "fr"
-version: "2012-11-10"
-source: "https://www.lexfind.ch/tolv/178310/fr"
+version: "2015-02-04"
+source: "https://www.lexfind.ch/tolv/178311/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31691"
 format: "pdf"
 ---
@@ -46,6 +46,8 @@ la protection générale des rives du Rhône, du 27 janvier 1989;
 d) toute autre mesure de sa compétence, par l’effet d’une loi ou d’un règlement.
 3 Elle est consultée sur tous les projets susceptibles d’avoir une incidence sur la flore, la faune et les sites et biotopes favorables à la diversité biologique.
 4 Elle est informée quant à l’utilisation du fonds de compensation en faveur de la faune et du fonds forestier cantonal.
+5 En matière d'autorisations de construire instruites selon la procédure accélérée, sauf exception, le préavis de la commission est exprimé, sur délégation, par le service spécialisé
+concerné. Si nécessaire, les exceptions sont définies par ladite commission.(5)
 Art. 4 Composition et présidence
 1 Le Conseil d’Etat désigne le président de la commission.
 2 Les membres de la commission sont nommés à raison d’un représentant par parti siégeant au Grand Conseil et désigné par lui et de 13 représentants nommés par le Conseil d’Etat,
@@ -112,14 +114,17 @@ Entrée en vigueur
 11.11.2008
 02.07.2010
 14.09.2012
+24.01.2014
 
 30.05.2006
 11.11.2008
 31.08.2010
 10.11.2012
+04.02.2015
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (5)
 2. n.t. : rectification selon 7C/1, B 2 05 (5/3)
 3. n.t. : 4/2, 4/3b, 4/3c
 4. n. : 3/1d
+5. n. : 3/5
