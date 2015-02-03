@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.01"
 title: "Règlement d’exécution de la loi sur les eaux"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/175008/fr"
+version: "2015-02-04"
+source: "https://www.lexfind.ch/tolv/175009/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31377"
 format: "pdf"
 ---
@@ -64,9 +64,12 @@ qu'un concept de fonctionnement et d'exploitation de l'ouvrage.
 2 Le département peut exiger la communication de toute pièce complémentaire qu'il estime nécessaire à sa prise de décision.
 Art. 5 Approbation
 1 Une autorisation n'est délivrée que lorsque le projet présenté assure une protection des eaux suffisante et répond aux exigences de la législation sur les eaux.
-2 Si l'autorisation se trouve en connexité avec une demande tendant à l'octroi d'une autorisation de construire ou d’une autorisation au sens de l’article 8 de la loi fédérale sur la pêche,
-du 21 juin 1991, les décisions sont notifiées et publiées en même temps.
+2 Lorsque l'autorisation est liée à une autorisation au sens de l'article 8 de la loi fédérale sur la pêche, du 21 juin 1991, les décisions sont notifiées et publiées en même temps.
+
+(8)
+
 3 L'autorisation est publiée dans la Feuille d'avis officielle.
+4 Lorsqu'une autorisation est liée à une demande d'autorisation de construire, l'article 3A de la loi sur les constructions et les installations diverses, du 14 avril 1988, s'applique. (8)
 Art. 6 Péremption
 1 L'autorisation devient caduque si les travaux ou mesures d'exécution du projet n'ont pas été entrepris dans un délai de 2 ans dès l'entrée en force de l'autorisation.
 2 Si elle a été délivrée en connexité avec une procédure d'octroi d'une autorisation de construire, elle devient caduque si l'autorisation de construire relative au même objet ne rentre
@@ -406,6 +409,8 @@ n.t. : 1/1, 2, 3, 4, 8/2, 8/3, 9/3, 10, 12/2, 12/3, 13/1, 13/2, 14, 15/1, 15/3, 
 a. : 1/2 (d. : 1/3 >> 1/2)
 7. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 15.05.2014
+8. n. : 5/4; n.t. : 5/2
+28.01.2015
 
 01.10.2007
 06.05.2010
@@ -416,3 +421,4 @@ a. : 1/2 (d. : 1/3 >> 1/2)
 29.05.2013
 
 15.05.2014
+04.02.2015
