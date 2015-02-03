@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 4 06"
 title: "Loi sur la pêche"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/174176/fr"
+version: "2015-02-04"
+source: "https://www.lexfind.ch/tolv/174178/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31307"
 format: "pdf"
 ---
@@ -275,6 +275,8 @@ d) les interventions spéciales visées à l’article 24, alinéa 1, de la pré
 2 Elle peut proposer toute mesure technique relative à la pêche, à la protection et à l’aménagement de biotopes aquatiques, à l’exercice de la pêche et au coût des permis.
 3 Elle est chargée de conclure, conjointement avec le département, les conventions prévues à l’article 7A de la présente loi.
 4 Elle veille à la bonne utilisation du fonds tel que défini à l’article 26.
+5 En matière d'autorisations de construire instruites selon la procédure accélérée, sauf exception, le préavis de la commission est exprimé, sur délégation, par le service spécialisé
+concerné. Si nécessaire, les exceptions sont définies par ladite commission.(9)
 Art. 53 Bureau
 1 La commission organise librement son bureau.
 2 Le service est représenté aux séances de la commission.
@@ -282,7 +284,7 @@ Art. 53 Bureau
 Chapitre VIII Surveillance
 Art. 54 Agents
 Sont chargés de surveiller l’exercice de la pêche :
-a) les agent du service;
+a) les agents du service;
 b) les fonctionnaires de police;
 c) les agents municipaux lorsque cette compétence leur est attribuée en vertu de la convention type relative aux attributions de police des agents municipaux des communes, du
 7 avril 1982;
@@ -368,10 +370,12 @@ Entrée en vigueur
 26.09.2010
 01.01.2011
 04.10.2013
+24.01.2014
 
 01.01.2011
 01.01.2011
 01.01.2014
+04.02.2015
 
 Modifications :
 1. n. : 59A; n.t. : 59
@@ -384,3 +388,4 @@ a. : 51/2b (d. : 51/2c-f >> 51/2b-e)
 6. a. : 59A
 7. n.t. : rectification selon 7C/1, B 2 05 (59)
 8. n.t. : 27/a
+9. n. : 52/5
