@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.01"
 title: "Règlement général d'exécution de la loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172248/fr"
+version: "2015-02-04"
+source: "https://www.lexfind.ch/tolv/172250/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31125"
 format: "pdf"
 ---
@@ -101,8 +101,10 @@ o) donner son préavis sur les mesures conservatoires nécessaires (art. 5 et 32
 p) intéresser par divers moyens l’opinion publique à la protection des monuments, de la nature et des sites (art. 1 de la loi).
 3 Il appartient au département de saisir la commission ou les sous-commissions concernées des projets pour lesquels un préavis ou des propositions sont requis en application de
 l’alinéa 2.(6)
-[Art. 6, 7] (11)
+4 Lorsqu'une demande d'autorisation est soumise à la procédure d'autorisation accélérée, la commission délègue d'office ses pouvoirs au service compétent, à l'exception des
+demandes d'autorisation portant sur des constructions, installations ou sites classés. Le département peut toutefois consulter la commission lorsque l'importance du dossier l'exige. (28)
 
+[Art. 6, 7] (11)
 Art. 8 (21)
 
 Section 3 Tâches spéciales
@@ -181,9 +183,9 @@ b) les motifs de protection;
 c) l’état de conservation de l’objet de la proposition.
 2 Elle est accompagnée des pièces justificatives utiles.
 Art. 22(1) Examen et préavis
+
 1 La procédure de classement au sens de l’article 12 de la loi est ouverte :
 a) sans autre, lorsqu’il s’agit d’une demande de classement au sens de l’article 10, alinéa 2, de la loi;
-
 b) sur décision du département, lorsque la proposition émane de la commission ou d’une personne n’ayant pas qualité pour déposer une demande. Dans ce dernier cas, la
 proposition est soumise préalablement à la commission pour examen.
 2 Dès l’ouverture de la procédure de classement, le département informe personnellement du projet le propriétaire en l’invitant à communiquer ses observations éventuelles dans le
@@ -266,9 +268,9 @@ c) de présenter toute suggestion sur l’emploi du fonds.
 Composition
 
 3 Le conseil est composé de 7 membres, soit :
+
 a) 2 membres désignés par chacun des départements;
 b) 3 membres désignés par la commission des monuments, de la nature et des sites.
-
 4 Le conseil, qui désigne son président, s’organise librement.
 Art. 38 Comptabilité
 La comptabilité du fonds est tenue par le département.
@@ -407,6 +409,7 @@ Entrée en vigueur
 25.04.2012
 24.07.2013
 15.05.2014
+28.01.2015
 
 18.05.2010
 14.04.2011
@@ -414,6 +417,7 @@ Entrée en vigueur
 02.05.2012
 31.07.2013
 15.05.2014
+04.02.2015
 
 Modifications :
 1. n.t. : 5/2d, 21/1 phr. 1, 22-23
@@ -449,3 +453,4 @@ a. : 4/2, 4/5, 8
 25. n. : (d. : 39D/5 >> 39D/6) 39D/5
 26. n.t. : 1
 27. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1)
+28. n. : 5/4
