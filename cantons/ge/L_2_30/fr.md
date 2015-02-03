@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30"
 title: "Loi sur l’énergie"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/177551/fr"
+version: "2015-02-04"
+source: "https://www.lexfind.ch/tolv/177552/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31615"
 format: "pdf"
 ---
@@ -127,8 +127,8 @@ Ecologie industrielle
 impact sur l'environnement.
 Art. 6A (7) Procédure d’autorisation énergétique
 1 L’article 3 de la loi sur les constructions et les installations diverses, du 14 avril 1988, s’applique par analogie à la procédure en vue d’une décision prévue par la présente loi.
-2 En particulier, les décisions prévues par la présente loi qui sont liées à un projet de construction sont publiées simultanément aux autorisations définitives de construire. Elles ne sont
-exécutoires qu’après l’entrée en force des autorisations de construire.
+2 Lorsqu'une autorisation énergétique est liée à une demande d'autorisation de construire, l'article 3A de la loi sur les constructions et les installations diverses, du 14 avril 1988,
+s'applique.(12)
 
 Chapitre II Organisation et planification énergétiques
 Art. 7 Collecte des données et planification
@@ -566,8 +566,10 @@ Entrée en vigueur
 05.08.2010
 
 31.08.2010
+24.01.2014
 
 31.08.2010
+04.02.2015
 
 Modifications :
 1. n.t. : 27 (concrétisation partielle de l’IN 5)
@@ -586,3 +588,4 @@ n.t. : 4/2, 6/3, 15B/2-3, 21A, 24
 n.t. : 6, 11, 13, 14, 15, 15A, 15B, 15C, 16, 20/1, 21, 22 (note), 22/1, 22B, 22E/2, 22F/4 phr. 1, 22F/4 phr. 2, 22F/5, chap. V;
 a. : 6A/3, 6A/4, 22I/2
 11. n.t. : rectification selon 7C/1, B 2 05 (9)
+12. n.t. : 6A/2
