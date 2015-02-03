@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.04"
 title: "Règlement sur la conservation de la végétation arborée"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/170962/fr"
+version: "2015-02-04"
+source: "https://www.lexfind.ch/tolv/170963/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30993"
 format: "pdf"
 ---
@@ -53,8 +53,9 @@ b) être accompagnée d’un plan précis, élaboré sur la base des directives 
 3 Les requêtes doivent être signées par le propriétaires des arbres concernés.
 4 Les requêtes incomplètes sont retournées au requérant.
 Art. 5 Publication
-1 Les requêtes visées à l'article 4 sont publiées dans la Feuille d'avis officielle, à l'exception de celles relatives à des cas de peu d'importance au sens de l'article 10 ou à des arbres
-dangereux au sens de l'article 11.(2)
+1 Les requêtes visées à l'article 4 sont publiées dans la Feuille d'avis officielle, à l'exception :
+a) de celles liées à des demandes d'autorisation de construire soumises à la procédure d'autorisation accélérée; et
+b) de celles relatives à des cas de peu d'importance au sens de l'article 10 ou à des arbres dangereux au sens de l'article 11. (9)
 2 La publication des requêtes en autorisation de construire impliquant des abattages d’arbres vaut publication au sens de l’alinéa 1.
 Art. 6 Observations
 Pendant un délai de 30 jours à compter de la publication de la requête, les tiers intéressés, la commune du lieu de situation et les associations d’importance cantonale ou actives
@@ -75,11 +76,9 @@ zones de développement, du 29 juin 1957.(2)
 3 Les abattages nécessaires à la réalisation des constructions elles-mêmes sont, pour le surplus, soumis à la procédure des articles 4 à 7 du présent règlement.
 4 Lorsqu’une modification d’un plan localisé de quartier intervient, le département de l’aménagement, du logement et de l’énergie (7) en informe la direction générale (3), de manière à ce
 que cette dernière puisse se prononcer.
-Art. 9 Coordination avec les autorisations de construire
-1 Les autorisations d’abattage ou de défrichage liées à un projet de construction sont publiées simultanément aux autorisations définitives de construire, de la compétence du
-département de l’aménagement, du logement et de l’énergie(7).
-2 Elles ne sont exécutoires qu’après l’entrée en force des autorisations de construire, soit après l’expiration des délais de recours, soit après l’épuisement des voies de recours, y
-compris devant une juridiction fédérale.
+Art. 9 (9) Coordination avec les autorisations de construire
+Lorsqu'une autorisation d'abattage ou de défrichage est liée à une demande d'autorisation de construire, l'article 3A de la loi sur les constructions et les installations diverses, du 14 avril
+1988, s'applique.
 Art. 10 Cas de peu d’importance
 1 Le département détermine, en fonction de l’espèce, des dimensions et de l’emplacement des végétaux, ainsi que du motif invoqué et en se fondant sur les directives qui seront
 annexées au présent règlement, les cas de peu d’importance.
@@ -93,9 +92,9 @@ c) qu'un arbre est mort.(2)
 3 Les articles 50 à 55 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (ci-après : la loi), relatifs, en particulier, à la procédure de mise en demeure et
 de travaux d’office, sont applicables.
 Art. 12 Requête en élagage
-
 1 La requête doit être adressée au département et comporter les indications suivantes :
 a) le nom, le prénom ou la raison sociale et l’adresse du propriétaire;
+
 b) le nom, le prénom et l’adresse ou la raison sociale du requérant si celui-ci est autre que le propriétaire;
 c) le nom, le prénom et l’adresse ou la raison sociale du mandataire;
 d) l’adresse des travaux à effectuer (nom de la commune, nom et numéro de l’artère);
@@ -176,7 +175,6 @@ Art. 20 Commission des arbres
 Chapitre IV Emoluments
 Art. 21 Bases de calcul
 1 Pour toute requête d'abattage, d'élagage d'arbres ou de défrichage de haies vives et de boqueteaux, le département perçoit un émolument calculé comme suit :
-
 a) requête d’abattage :
 
 minimum
@@ -252,6 +250,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 15.10.2014
+28.01.2015
 
 11.11.2008
 18.05.2010
@@ -259,6 +258,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 01.01.2015
+04.02.2015
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3, 6, 8/4, 9/1)
@@ -271,3 +271,4 @@ a. : 18/3
 6. n.t. : rectification selon 7C/1, B 2 05 (3/1, 8/4, 9/1)
 7. n.t. : rectification selon 7C/1, B 2 05 (3/1, 8/4, 9/1)
 8. n. : 17A, 20/3; n.t. : 20/1
+9. n.t. : 5/1, 9
