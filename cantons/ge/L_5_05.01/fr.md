@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/176297/fr"
+version: "2015-02-04"
+source: "https://www.lexfind.ch/tolv/176299/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -70,8 +70,9 @@ Constructions de peu d’importance
 
 activité commerciale, industrielle ou artisanale, celles dont la surface n'excède pas 50 m2 et qui s'inscrivent dans un gabarit
 limité par :
-a) une ligne verticale dont la hauteur n'excède par 2,50 m;
-b) une ligne oblique faisant avec l'horizontale partant du sommet de la ligne verticale un angle de 30;
+a) une ligne verticale dont la hauteur n'excède pas 2,50 m;(119)
+
+b) une ligne oblique faisant avec l'horizontale partant du sommet de la ligne verticale un angle de 30°;(119)
 c) une ligne horizontale de faîtage située à 4,50 m du sol au maximum.
 Dans le cadre d'un projet de construction en ordre contigu ou sous forme d'habitat groupé, et afin d'améliorer l'insertion
 dans le site et pour autant qu'il n'en résulte pas de gêne pour le voisinage, le département peut autoriser, après consultation
@@ -120,32 +121,37 @@ de la police du feu.(101)
 Chapitre II Autorisations
 Section 1 Demandes(21)
 Art. 7(34) Demande préalable(21)
-1 La demande préalable doit être adressée au département sur formule officielle, en 5 exemplaires. Dans le but d'accélérer
-l'instruction d'une demande impliquant le recueil de nombreux préavis, le département peut solliciter autant d'exemplaires
-supplémentaires qu'il est nécessaire.(81)
-2 Il y a lieu de joindre les plans et documents suivants :
+1 La demande préalable doit être adressée au département sur formule officielle, en 10 exemplaires. Dans le but d'accélérer
+l'instruction d'une demande impliquant le recueil de nombreux préavis ou en fonction de l'importance de l'objet, le
+département peut solliciter un nombre inférieur ou supérieur d'exemplaires.(119)
 
-a) plan d'ensemble de la construction projetée, lequel peut être obtenu soit sur le guichet cartographique du système
-d'information du territoire genevois – SITG, soit auprès d'un ingénieur-géomètre officiel (5 ex.);(108)
-b) plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de l'ordonnance fédérale sur la mensuration officielle, du 18
-novembre 1992, obtenu soit sur le guichet cartographique du système d'information du territoire genevois – SITG, soit
-auprès d'un ingénieur-géomètre officiel. Sur ce plan, la nouvelle construction doit être figurée et cotée par rapport aux
-limites de propriété, de telle sorte qu'il soit facile de déterminer ses relations avec les voies les plus proches (publiques
-ou chemins privés) et les propriétés limitrophes sur une profondeur de 15 m au moins, en indiquant les constructions
-existantes et, le cas échéant, les distances aux lisières forestières, au lac et aux cours d'eau. Afin de garantir leur
-précision, ces valeurs peuvent être attestées par un ingénieur-géomètre officiel. Sont également précisés : les
-emplacements de stationnement, l'aménagement des accès, les raccordements à la voie publique, les sens de
-circulation prévus, ainsi que les raccords aux canalisations d'évacuation existantes, les bâtiments encore non cadastrés
-ou qui ne nécessitent pas de cadastration, éventuellement à conserver ou à démolir, et les arbres à abattre
-(5 ex.);(108)
+2 Il y a lieu de joindre notamment les plans et documents suivants :(119)
+
+a) extrait du plan de base de la mensuration officielle (ci-après : extrait du plan d'ensemble), lequel peut être obtenu
+soit sur le guichet cartographique de la mensuration officielle, soit auprès d'un ingénieur-géomètre officiel, avec
+indication de la ou des parcelles concernées (10 ex.);(119)
+
+b) extrait du plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de l'ordonnance fédérale sur la mensuration
+officielle, du 18 novembre 1992, obtenu soit sur le guichet cartographique de la mensuration officielle, soit auprès d'un
+ingénieur-géomètre officiel. Sur ce plan, la nouvelle construction doit être figurée et cotée par rapport aux limites de
+propriété, avec des niveaux aux angles des constructions, des coupes de principe sur la constructions projetée, et
+l'indication des gabarits théoriques, de telle sorte qu'il soit facile de déterminer ses relations avec les voies les plus
+proches (publiques ou chemins privés) et les propriétés limitrophes sur une profondeur de 15 m au moins, en indiquant
+les constructions existantes et, le cas échéant, les distances aux lisières forestières, au lac et aux cours d'eau. Sont
+également précisés : les emplacements de stationnement, l'aménagement des accès, les raccordements à la voie
+publique, les sens de circulation prévus, ainsi que les raccords aux canalisations d'évacuation existantes, les bâtiments
+encore non cadastrés ou qui ne nécessitent pas de cadastration, éventuellement à conserver ou à démolir, et les
+arbres à abattre (10 ex.). La signature du plan cadastral par un ingénieur-géomètre officiel est obligatoire, sauf lorsque
+l'objet de la demande porte uniquement sur la transformation, la rénovation ou le changement d'affectation d'une
+construction. Il en va de même pour les demandes de renseignement;(119)
 c) (108)
 d) (88)
 
-e) plan précisant l’emprise au sol, le gabarit et le volume du projet (5 ex.);(66)
+e) plan précisant l’emprise au sol, le gabarit et le volume du projet (10 ex.);(119)
 f) formules de renseignements concernant les services publics (eau, gaz, électricité, téléphone) délivrées par le
 département, complétées et visées par lesdits services (1 ex.);(66)
 
-g) formule de statistique cantonale de la construction (2 ex.);(66)
+g) (119)
 h) pour des installations de stockage d’hydrocarbures et liquides assimilés, le plan de situation doit préciser le tracé de
 la voie de cheminement des camions qui transportent les hydrocarbures et liquides assimilés. Sur le plan cadastral, la
 surface de l’installation projetée doit être figurée et cotée par rapport aux limites de propriété et les emplacements des
@@ -163,35 +169,42 @@ dérogation à ce calcul, selon les dispositions du règlement relatif aux place
 juillet 2008 (2 ex.);(98)
 
 l) pour les constructions et les installations visées par l'article 15A, alinéa 3, de la loi d'application de la loi fédérale sur la
-protection de l'environnement, du 2 octobre 1997, une attestation substances dangereuses, en 2 exemplaires.(108)
 
+protection de l'environnement, du 2 octobre 1997, une attestation substances dangereuses, en 2 exemplaires;(108)
+m) tableau pour les calculs au sens de l'article 42, alinéa 3, de l'ordonnance fédérale sur l'aménagement du territoire,
+du 28 juin 2000, et schémas explicatifs, pour les constructions et les installations nécessitant une dérogation au sens
+de l'article 27C de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987;(119)
+
+n) calcul détaillé des rapports de surface et schémas explicatifs, pour les constructions et installations en zone 5.(119)
 3 Les alinéas 1 et 2 sont applicables, par analogie, à la demande de renseignement. Sont réservées les pièces
-
 complémentaires mentionnées à l’article 2, alinéa 4, du règlement d'application de la loi générale sur les zones de
+
 développement, du 20 décembre 1978, lorsque la demande de renseignement porte sur un périmètre soumis ou destiné à
 l'adoption d’un plan localisé de quartier.(95)
 Art. 8(21)
 Art. 9 Demande définitive(21)
-1 La demande définitive doit être adressée au département sur formule officielle, en 5 exemplaires. Dans le but d'accélérer
+1 La demande définitive doit être adressée au département sur formule officielle, en 10 exemplaires. Dans le but d'accélérer
+l'instruction d'une demande impliquant le recueil de nombreux préavis ou en fonction de l'importance de l'objet, le
+département peut solliciter un nombre inférieur ou supérieur d'exemplaires.(119)
 
-l'instruction d'une demande impliquant le recueil de nombreux préavis, le département peut solliciter autant d'exemplaires
-supplémentaires qu'il est nécessaire.(81)
-2 Il y a lieu de joindre les plans et documents suivants :
+2 Il y a lieu de joindre notamment les plans et documents suivants :(119)
 
-a) plan d'ensemble de la construction projetée, lequel peut être obtenu soit sur le guichet cartographique du système
+a) extrait du plan d'ensemble, lequel peut être obtenu soit sur le guichet cartographique de la mensuration officielle,
+soit auprès d'un ingénieur-géomètre officiel, avec indication de la ou des parcelles concernées (10 ex.);(119)
+b) extrait du plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de l'ordonnance fédérale sur la mensuration
+officielle, du 18 novembre 1992, obtenu soit sur le guichet cartographique de la mensuration officielle, soit auprès d'un
+ingénieur-géomètre officiel. Sur ce plan, la nouvelle construction doit être figurée et cotée par rapport aux limites de
+propriété, avec des niveaux aux angles des constructions, des coupes de principe sur la construction projetée, et
+l'indication des gabarits théoriques, de telle sorte qu'il soit facile de déterminer ses relations avec les voies les plus
+proches (publiques ou chemins privés) et les propriétés limitrophes sur une profondeur de 15 m au moins, en indiquant
+les constructions existantes et, le cas échéant, les distances aux lisières forestières, au lac et aux cours d'eau. Sont
+également précisés : les emplacements de stationnement, l'aménagement des accès, les raccordements à la voie
+publique, les sens de circulation prévus, ainsi que les raccords aux canalisations d'évacuation existantes, les bâtiments
+encore non cadastrés ou qui ne nécessitent pas de cadastration, éventuellement à conserver ou à démolir, et les
+arbres à abattre (10 ex.). La signature du plan cadastral par un ingénieur-géomètre officiel est obligatoire, sauf lorsque
+l'objet de la demande porte uniquement sur la transformation, la rénovation ou le changement d'affectation d'une
+construction;(119)
 
-d'information du territoire genevois – SITG, soit auprès d'un ingénieur-géomètre officiel (5 ex.);(108)
-b) plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de l'ordonnance fédérale sur la mensuration officielle, du 18
-novembre 1992, obtenu soit sur le guichet cartographique du système d'information du territoire genevois – SITG, soit
-auprès d'un ingénieur-géomètre officiel. Sur ce plan, la nouvelle construction doit être figurée et cotée par rapport aux
-limites de propriété, de telle sorte qu'il soit facile de déterminer ses relations avec les voies les plus proches (publiques
-ou chemins privés) et les propriétés limitrophes sur une profondeur de 15 m au moins, en indiquant les constructions
-existantes et, le cas échéant, les distances aux lisières forestières, au lac et aux cours d'eau. Afin de garantir leur
-précision, ces valeurs peuvent être attestées par un ingénieur-géomètre officiel. Sont également précisés : les
-emplacements de stationnement, l'aménagement des accès, les raccordements à la voie publique, les sens de
-circulation prévus, ainsi que les raccords aux canalisations d'évacuation existantes, les bâtiments encore non cadastrés
-ou qui ne nécessitent pas de cadastration, éventuellement à conserver ou à démolir, et les arbres à abattre
-(5 ex.);(108)
 c) (108)
 d) les éléments du calcul du ratio des places de parcs et au besoin les pièces nécessaires à l’octroi d’une éventuelle
 dérogation à ce calcul, selon les dispositions du règlement relatif aux places de stationnement sur fonds privé, du 23
@@ -204,47 +217,45 @@ forestière doit également être présentée;(78)
 
 f) des plans clairs, précis, bien ordonnés et cotés de tous les étages (sous-sols, caves et combles compris) avec
 désignation de tous les locaux. Ils doivent notamment porter l’indication des canaux de fumée et de ventilation, des
-portes, des escaliers, des W.-C., des réservoirs, des dévaloirs et de la chaufferie (5 ex.); en cas de transformation, les
-plans doivent être teintés en 2 couleurs conventionnelles, soit jaune pour ce qui est à démolir et rouge pour ce qui est
-à construire (5 ex.);(66)
+portes, des escaliers, des W.-C., des réservoirs, des dévaloirs et de la chaufferie (10 ex.); en cas de transformation,
+les plans doivent être teintés en 2 couleurs conventionnelles, soit jaune pour ce qui est à démolir et rouge pour ce qui
+est à construire (10 ex.);(119)
 g) plan des canalisations d’évacuation des eaux usées et pluviales existantes et à construire, jusqu’aux points de
 déversement aux collecteurs en indiquant les diamètres et niveaux. A défaut d’égout, le mode d’évacuation des eaux
 pluviales et d’épuration des eaux usées avec le plan de détail de l’installation d’épuration en indiquant son type, son
-volume ainsi que le nombre d’utilisateurs (5 ex.);(66)
+volume ainsi que le nombre d’utilisateurs (10 ex.);(119)
 
-h) plan détaillé des canalisations d’eaux usées et pluviales intérieures des constructions (5 ex.);(66)
+h) plan détaillé des canalisations d’eaux usées et pluviales intérieures des constructions (10 ex.);(119)
 i) copie certifiée conforme de l’acte constitutif de la servitude de passage, maintien et entretien des canalisations sur
 fonds d’autrui ou attestation d’un notaire certifiant qu’il a mandat irrévocable des parties d’instrumenter un tel acte
-(1 ex.);(66)
+(10 ex.);(119)
 
-j) feuille de calcul de la taxe unique de raccordement;(118)
+j) feuille de calcul de la taxe unique de raccordement (10 ex.);(119)
 k) les coupes nécessaires à la compréhension du projet de construction. Ces coupes doivent être cotées, notamment
 en ce qui concerne la hauteur du gabarit entre le niveau du sol adjacent naturel et le niveau supérieur de la dalle de
-couverture, tant sur rue que sur cour, les vides d’étages et les saillies (5 ex.);(66)
+couverture, tant sur rue que sur cour, les vides d’étages et les saillies (10 ex.);(119)
 
 l) une élévation cotée de toutes les façades avec indication des parties ouvrantes. Les façades sur rue doivent
 toujours porter les cotes de hauteur au-dessus du niveau de la rue. Pour les villas et bâtiments ruraux, le terrain
-naturel doit être indiqué sur chaque façade et sur la coupe (5 ex.). Des photographies de l’état antérieur aux travaux,
+naturel doit être indiqué sur chaque façade et sur la coupe (10 ex.). Des photographies de l’état antérieur aux travaux,
 avec l’indication des constructions et aménagements projetés, ainsi que des photographies des bâtiments voisins, avec
 l’indication de la construction projetée, peuvent être exigées. Le département peut également exiger, selon
-l’importance du projet, la réalisation d’une maquette;(66)
-m) plan indiquant les alignements et niveaux exécutés, sur demande du requérant, par les soins du service du plan de
+l’importance du projet, la réalisation d’une maquette;(119)
+m) plan indiquant les alignements et niveaux exécutés, sur demande du requérant, par les soins du département
 
-l’aménagement du département (5 ex.);(66)
+(10 ex.);(119)
 
-n) un relevé des niveaux du terrain naturel existant établi par un ingénieur-géomètre officiel (5 ex.);(66)
+n) un relevé des niveaux du terrain naturel existant établi par un ingénieur-géomètre officiel (10 ex.);(119)
 o) plan et coupes des travaux de terrassement de nature à modifier sensiblement le terrain naturel, tels que remblais
-ou déblais (5 ex.);(66)
-
-p) pour les constructions établies sur des rues en pente, plan indiquant les niveaux des angles de la construction, tant
-sur rue que sur cour (5 ex.);(66)
+ou déblais (10 ex.);(119)
+p) (119)
 q) formules de renseignements concernant les services publics (eau, gaz, électricité, téléphone) délivrées par le
 département, complétées et visées par lesdits services;(66)
-r) formule de statistique cantonale de la construction (2 ex.);(66)
-s) plan au 1 /100 indiquant l’occupation du domaine public et privé par les installations de chantier; y doivent être
 
+r) (119)
+s) plan au 1/100 indiquant l’occupation du domaine public et privé par les installations de chantier; y doivent être
 mentionnés les emplacements des signaux de chantier et de circulation, l’aménagement des accès, les sens de
-circulation, ainsi que toutes les mesures de sécurité dictées par les circonstances (5 ex.);(66)
+circulation, ainsi que toutes les mesures de sécurité dictées par les circonstances (10 ex.);(119)
 t) questionnaire relatif à la sécurité incendie;(74)
 u) attestation éventuelle du mandat;(66)
 
@@ -255,11 +266,13 @@ camions transportant les hydrocarbures et liquides assimilés à destination de 
 également être joints à la demande :
 1° plan de détail sur lequel doit figurer la topographie des lieux à l’échelle 1:100 avec les indications relatives à la
 situation des réservoirs (par exemple en cave, en surface ou enterrés), le volume et le genre de l’installation de
+
 stockage, le profil du terrain et coupe, la profondeur de la fouille destinée à recevoir la citerne,
-2° plan d’ensemble des sous-sols et coupe verticale du bâtiment en travers du local du réservoir (4 ex.),
-3° rapport technique établi sur formule officielle (4 ex.),
+2° plan d’ensemble des sous-sols et coupe verticale du bâtiment en travers du local du réservoir (10 ex.),
+3° rapport technique établi sur formule officielle (10 ex.),
 4° pour les réservoirs prismatiques, un rapport d’examen établi par l’Association suisse de contrôle des installations
-sous pression;(67)
+sous pression;(119)
+
 w) pour les installations stationnaires visées par le règlement transitoire sur la protection contre le rayonnement non
 ionisant des installations stationnaires, du 29 septembre 1999, les pièces visées à l’article 5, lettres a et b, dudit
 règlement;(77)
@@ -276,7 +289,13 @@ contre le bruit et les vibrations, du 12 février 2003, le formulaire d'auto-év
 
 aa) pour les constructions et les installations visées par l'article 15A, alinéa 3, de la loi d'application de la loi fédérale sur
 la protection de l'environnement, du 2 octobre 1997, une attestation substances dangereuses, en 2
-exemplaires.(108)
+exemplaires;(108)
+
+bb) tableau pour les calculs au sens de l'article 42, alinéa 3, de l'ordonnance fédérale sur l'aménagement du territoire,
+du 28 juin 2000, et schémas explicatifs, pour les constructions et les installations nécessitant une dérogation au sens
+de l'article 27C de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987;(119)
+cc) calcul détaillé des rapports de surface et schémas explicatifs, pour les constructions et installations en zone
+5.(119)
 
 3 Lorsqu’il s’agit de constructions en ordre contigu, les documents fournis, plans, coupes élévation font figurer les
 
@@ -298,71 +317,72 @@ annexes tels qu’ancrages et pieux (plan et profil détaillés);
 c) le type et la position des ouvrages de régularisation des écoulements souterrains.(56)
 
 Art. 10(34) Demande de démolition(21)
-1 La demande de démolition d'une construction doit être présentée au département sur formule officielle, en 4 exemplaires.
+1 La demande de démolition d'une construction doit être présentée au département sur formule officielle, en 5 exemplaires.
 Dans le but d'accélérer l'instruction d'une demande impliquant le recueil de nombreux préavis, le département peut solliciter
-autant d'exemplaires supplémentaires qu'il est nécessaire.(81)
+autant d'exemplaires supplémentaires qu'il est nécessaire.(119)
 
-2 Il y a lieu de joindre les plans et documents suivants :
+2 Il y a lieu de joindre notamment les plans et documents suivants :(119)
 
-a) plan d'ensemble de la construction dont la démolition est envisagée, lequel peut être obtenu soit sur le guichet
-cartographique du système d'information du territoire genevois – SITG, soit auprès d'un ingénieur-géomètre officiel
-(4 ex.);(108)
+a) extrait du plan d'ensemble, lequel peut être obtenu soit sur le guichet cartographique de la mensuration officielle,
 
-b) plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de l'ordonnance fédérale sur la mensuration officielle, du 18
-novembre 1992, obtenu soit sur le guichet cartographique du système d'information du territoire genevois – SITG, soit
-auprès d'un ingénieur-géomètre officiel. Sur ce plan, la construction à démolir est teintée en jaune, de telle sorte qu'il
-soit facile de la déterminer (4 ex.);(108)
+soit auprès d'un ingénieur-géomètre officiel, avec indication de la ou des parcelles concernées (5 ex.);(119)
+b) extrait du plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de l'ordonnance fédérale sur la mensuration
+officielle, du 18 novembre 1992, obtenu soit sur le guichet cartographique de la mensuration officielle, soit auprès d'un
+ingénieur-géomètre officiel. Sur ce plan, la construction à démolir est teintée en jaune, de telle sorte qu'il soit facile de
+la déterminer (5 ex.);(119)
 c) (108)
 d) (88)
 
-e) formule de statistique cantonale de la construction (2 ex.);(66)
+e) (119)
 
 f) 4 jeux de photographies témoignant de l’état intérieur et extérieur du bâtiment;(66)
-
 g) plan au 1/100 indiquant l’occupation du domaine public et privé par les installations de chantier; y doivent être
 mentionnés les emplacements des signaux de chantier et de circulation, l’aménagement des accès, les sens de
-circulation, ainsi que toutes les mesures de sécurité dictées par les circonstances (4 ex.);(66)
+circulation, ainsi que toutes les mesures de sécurité dictées par les circonstances (5 ex.);(119)
 
 h) pour les constructions et les installations visées par l'article 15A, alinéa 3, de la loi d'application de la loi fédérale sur
-la protection de l'environnement, du 2 octobre 1997, une attestation substances dangereuses, en 2
-exemplaires.(108)
+la protection de l'environnement, du 2 octobre 1997, une attestation substances dangereuses, en 5
+exemplaires.(119)
 Art. 10A(21) Demande complémentaire
-1 Est réputée complémentaire la demande qui a pour objet la modification d’une demande d’autorisation principale en cours
-d’examen ou d’une autorisation principale en vigueur.
-2 La demande qui a pour objet :
+1 Est réputée complémentaire la demande qui a pour objet la modification d’une autorisation principale en vigueur, pour
 
-a) un projet sensiblement différent du projet initial ou
-b) l'adjonction au projet initial d'un ouvrage séparé et d'une certaine importance est traitée comme une demande
-nouvelle et distincte.
-A cet effet, fournir en 5 exemplaires :
-– plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de l'ordonnance fédérale sur la mensuration officielle, du 18
-novembre 1992, obtenu soit sur le guichet cartographique du système d'information du territoire genevois – SITG, soit
-auprès d'un ingénieur-géomètre officiel.(108)
+laquelle l'attestation de conformité n'a pas encore été adressée au département ou pour laquelle le permis d'occuper n'a pas
+encore été délivré.(119)
+2 La demande qui a pour objet un projet sensiblement différent du projet initial ou qui porte sur l'adjonction au projet initial
 
-3 La demande complémentaire doit être adressée au département sur formule officielle, en 5 exemplaires. Le dossier de la
+d'un ouvrage séparé et d'une certaine importance est traitée comme une demande nouvelle et distincte.(119)
+3 La demande complémentaire doit être adressée au département sur formule officielle, en 10 exemplaires, respectivement
 
-demande complémentaire est limité aux pièces additionnelles utiles et joint au dossier de la demande principale dont il reçoit
-le numéro, suivi d'un indice Dans le but d'accélérer l'instruction d'une demande impliquant le recueil de nombreux préavis, le
-département peut solliciter autant d'exemplaires supplémentaires qu'il est nécessaire.(81)
+5 exemplaires en cas de travaux soumis à la procédure accélérée. Dans le but d'accélérer l'instruction d'une demande
+impliquant le recueil de nombreux préavis ou en fonction de l'importance de l'objet, le département peut solliciter un nombre
+inférieur ou supérieur d'exemplaires. Le dossier de la demande complémentaire est limité aux pièces additionnelles utiles et
+joint au dossier de la demande principale dont il reçoit le numéro, suivi d'un indice. Les modifications doivent figurer sur les
+plans dans les teintes conventionnelles, soit jaune pour ce qui est à modifier et rouge pour ce qui est à construire.(119)
 
-4 A moins qu’elles ne portent sur des points mineurs, les demande et autorisation complémentaires sont publiées.
-5 L’autorisation complémentaire suit, quant à sa validité, le sort de l’autorisation principale.
+4 Dans tous les cas, il y a lieu de joindre un extrait du plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de
+
+l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, obtenu soit sur le guichet cartographique de la
+mensuration officielle, soit auprès d'un ingénieur-géomètre officiel. La signature du plan cadastral par un ingénieur-géomètre
+officiel est obligatoire, sauf lorsque l'objet de la demande porte uniquement sur la transformation, la rénovation ou le
+changement d'affectation d'une construction (5 ou 10 ex.).(119)
+
+5 A moins qu’elles ne portent sur des points mineurs, les demande et autorisation complémentaires sont publiées.(119)
+6 L’autorisation complémentaire suit, quant à sa validité, le sort de l’autorisation principale.(119)
 
 Art. 10B(36) Demande accélérée
-1 La demande accélérée doit être adressée au département sur formule officielle, en 3 exemplaires. Dans le but d'accélérer
+1 La demande accélérée doit être adressée au département sur formule officielle, en 5 exemplaires. Dans le but d'accélérer
 l'instruction d'une demande impliquant le recueil de nombreux préavis, le département peut solliciter autant d'exemplaires
-supplémentaires qu'il est nécessaire.(81)
-2 Il y a lieu de joindre, dans la mesure où ils sont nécessaires, les plans et documents suivants :
+supplémentaires qu'il est nécessaire.(119)
+2 Il y a notamment lieu de joindre, dans la mesure où ils sont nécessaires, les plans et documents suivants :(119)
 
-a) plan d'ensemble de la construction projetée, lequel peut être obtenu soit sur le guichet cartographique du système
-
-d'information du territoire genevois – SITG, soit auprès d'un ingénieur-géomètre officiel (3 ex.);(108)
-b) plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de l'ordonnance fédérale sur la mensuration officielle, du 18
-novembre 1992, obtenu soit sur le guichet cartographique du système d'information du territoire genevois – SITG, soit
-auprès d'un ingénieur-géomètre officiel. Sur ce plan, la construction concernée par les travaux projetés est teintée en
-rouge, de telle sorte qu'il soit facile de l'identifier. En cas de construction nouvelle, celle-ci doit être cotée par rapport
-aux limites de propriété. Doivent encore être précisés les autres bâtiments encore non cadastrés ou qui ne nécessitent
-pas de cadastration (3 ex.);(108)
+a) extrait du plan d'ensemble, lequel peut être obtenu soit sur le guichet cartographique de la mensuration officielle,
+soit auprès d'un ingénieur-géomètre officiel, avec indication de la ou des parcelles concernées (5 ex.);(119)
+b) extrait du plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de l'ordonnance fédérale sur la mensuration
+officielle, du 18 novembre 1992, obtenu soit sur le guichet cartographique de la mensuration officielle, soit auprès d'un
+ingénieur-géomètre officiel. Sur ce plan, la construction concernée par les travaux projetés est teintée en rouge, de
+telle sorte qu'il soit facile de l'identifier. En cas de construction nouvelle, celle-ci doit être cotée par rapport aux limites
+de propriété. Doivent encore être précisés les autres bâtiments encore non cadastrés ou qui ne nécessitent pas de
+cadastration (5 ex.);(119)
 c) (108)
 d) (88)
 
@@ -375,7 +395,7 @@ g) feuille de calcul de la taxe unique de raccordement si agrandissement de la c
 h) plans, coupes et façades nécessaires à la compréhension du projet (3 ex.); sur ces plans, les parties à démolir sont
 en jaune et les parties à construire ou à transformer sont en rouge;(66)
 i) un relevé des niveaux du terrain naturel existant établi par un ingénieur-géomètre officiel (3 ex.);(66)
-j) formule de statistique cantonale de la construction (2 ex.);(66)
+j) (119)
 
 k) plan au 1/100 indiquant l’occupation du domaine public et privé par les installations de chantier; y doivent être
 mentionnés les emplacements des signaux de chantier et de circulation, l’aménagement des accès, les sens de
@@ -408,24 +428,27 @@ la loi est prolongée jusqu'à l'échéance de validité reportée de l'autorisa
 
 Section 2(21) Procédure
 Art. 11 Echelle, format et signature
-1 Les plans d'ensemble doivent être dressés à l'échelle de 0,0004 m pour 1 m (1/2500), les plans cadastraux à l'échelle de
-0,002 m pour 1 m (1/500) et les plans de construction à l'échelle de 0,01 pour 1 m (1/100). Le département peut exiger
-des plans complémentaires à des échelles différentes.(108)
+1 Les extraits du plan d'ensemble doivent être dressés à l'échelle 1/2500, les extraits des plans cadastraux aux échelles
 
+respectives des plans, soit 1/250, 1/500, 1/1000 et 1/2500 et les plans de construction à l'échelle 1/100. Les plans de
+construction joints à une demande préalable peuvent être dressés à l'échelle 1/200. Le département peut exiger des plans
+complémentaires à des échelles différentes.(119)
 2 Les plans doivent être dessinés sur fond clair; les tirages négatifs ne sont pas admis.
 
 3 Les plans doivent respecter, en principe, les formats de la série A définis par l’Association suisse de normalisation (A4, A3,
 
 A2, A1 et A0). De plus, ils doivent être pliés au format A4 (210/297 mm), format de la demande, et porter à l’extérieur leur
 désignation.(29)
-4 Toutes les demandes d’autorisation et tous les plans qui y sont joints doivent être datés et signés par le propriétaire de
 
-l’immeuble intéressé ou par un mandataire professionnellement qualifié, conformément à l’article 2, alinéa 3, de la loi.(21)
+4 Toutes les demandes d’autorisation doivent être datées et signées par le propriétaire de l’immeuble intéressé, ainsi que par
+le requérant ou l'éventuel mandataire professionnellement qualifié, conformément à l’article 2, alinéa 3, de la loi.(119)
+
 Art. 12(111) Servitudes
 Les servitudes de distances et vues droites doivent être énoncées, en principe, dans la forme suivante : « Il est constitué sur
 la parcelle n° ..... (fonds servant) au profit de la parcelle n° ..... (fonds dominant) et au profit de l’Etat de Genève une
 servitude de distance et vue droite. Cette servitude, qui s’exerce sur la zone figurée par ..... au plan ci-annexé, comporte
 l’interdiction de toute construction dans les limites de cette zone, étant entendu qu’en cas de construction à édifier dans
+
 l’avenir sur la parcelle n° ..... (fonds servant) la limite de la zone grevée doit être considérée comme limite de parcelle pour
 le calcul des distances et vues droites exigées par la loi sur les constructions. Cette servitude ne peut être modifiée ou radiée
 sans l’accord du département. » (Voir croquis n° IX).
@@ -449,31 +472,11 @@ Art. 15 Suspension des délais d’examen
 L’exercice de la faculté prévue aux alinéas 4 et 5 de l’article 13 a pour effet de suspendre le délai d’examen jusqu’à la
 réception des documents ou informations complémentaires requis.
 Art. 16 Préavis
-1 Le département sollicite le préavis des autres départements pour les objets entrant dans leurs compétences et
+1 Le département sollicite le préavis des autres départements ainsi que de ses propres services pour les objets entrant dans
 
-notamment :
-a) du département des affaires régionales, de l’économie et de la santé pour :
-1° l’aménagement des cliniques et hôpitaux, des pharmacies et drogueries ainsi que des locaux destinés à la
-préparation, à la détention ou à la vente de denrées alimentaires,
-2° tout ce qui a trait aux établissements publics tels que cafés, tea-rooms, restaurants, pensions, hôtels et salles
-de spectacles,
-3° tout projet de construction en zone industrielle, notamment quant à la nature des activités admissibles dans
-cette zone;
-b) du département de la solidarité et de l’emploi pour l’aménagement des pensions et logements médico-sociaux pour
-personnes âgées;
-c) du département de l’intérieur, de la mobilité et de l’environnement pour :
-1° les installations de stockage d’hydrocarbures et liquides assimilés ainsi que pour les installations stationnaires
-visées par le règlement sur la protection contre le rayonnement non ionisant des installations stationnaires, du 29
-septembre 1999,
-2° les constructions qui peuvent créer un danger ou une gêne pour la circulation;
-d) du département de l’instruction publique, de la culture et du sport pour :
-1° tout ce qui a trait aux bâtiments ou locaux scolaires pour l'instruction publique et à leurs prolongements
-extérieurs, quelle que soit la nature du projet envisagé,
-2° l'aménagement de bâtiments ou de locaux accueillant des élèves de l'enseignement spécialisé du secteur public;
-e) du département de la sécurité pour les constructions soumises à l’application des prescriptions de protection civile
-ainsi que pour l’aménagement des stands de tir.(111)
+leurs compétences. Il peut également consulter les éventuels tiers intéressés.(119)
 2 Les communes intéressées sont également appelées à donner leur préavis. Celui-ci doit être transmis au département
-dans les 8 jours qui suivent la réception de la demande. Le silence de la commune vaut approbation sans réserve.
+dans les délais prévus par l'article 4 de la loi. Le silence de la commune vaut approbation sans réserve.(119)
 3 Le cas échéant, le département communique aux communes les raisons pour lesquelles il n’est pas donné suite à leur
 préavis.
 4 Conformément à la législation fédérale sur la navigation aérienne, les demandes d’autorisation concernant des
@@ -504,6 +507,10 @@ Art. 18(19) Consultation
 
 demandes d’autorisation et les plans au département et lui adresser par écrit ses observations.
 2 A la demande du requérant, le département lui communique les observations éventuelles formulées par des tiers.
+
+3 Laconsultation des demandes d’autorisation et des plans est soumise au dépôt d’une pièce d’identité. Celle-ci est rendue à
+la personne concernée après restitution du dossier complet.(119)
+
 Art. 19(19) Décision
 1 Si l’autorisation est refusée, le département notifie au requérant une décision motivée.
 
@@ -526,8 +533,10 @@ Art. 21(88) Mesure du gabarit théorique
 1 Dans les 4 premières zones, les constructions doivent s'inscrire dans un gabarit théorique défini par le gabarit mesuré
 
 conformément aux dispositions de la loi pour chaque zone et le gabarit de toiture défini à l'article 36 de la loi (voir croquis n°
+
 I, II et III).
 2 En 5e zone, le gabarit est mesuré du niveau indiqué à l'article 20 et jusque au-dessus :
+
 a) de la faîtière pour les faces-pignons;
 b) de la sablière ou du berceau pour les autres faces;
 c) de la dalle brute de couverture du dernier étage lorsqu'il s'agit d'un toit plat.
@@ -607,8 +616,8 @@ faisant corps avec le bâtiment principal, à l’exclusion de celles qui seraie
 d’importance.
 Art. 30 Mesures des vues droites
 1 Le champ de vue droite est un parallélépipède orthogonal à la façade dont la base coïncide avec la projection du jour sur le
-
 plan de la façade.
+
 2 La surface de projection du jour doit être entièrement inscrite dans la base du parallélépipède; la dimension horizontale de
 cette base doit mesurer au minimum 4 m.
 3 La dimension du champ, mesurée perpendiculairement à la façade, est calculée comme la distance entre constructions et
@@ -642,8 +651,11 @@ de l’autorisation.
 ou d’en empêcher tout usage abusif, incombent au requérant.
 
 Art. 33 Ouverture de chantier
-1 Aucun chantier ne peut être ouvert avant d’avoir été annoncé au département (inspection des chantiers) sur une formule
-ad hoc.
+1 Aucun chantier ne peut être ouvert avant d’avoir été annoncé au département sur une formule ad hoc. Le formulaire doit
+être adressé au département dans les délais indiqués dans l'autorisation de construire. En l'absence d'une telle indication,
+ainsi que pour les travaux ne nécessitant pas d'autorisation de construire, ce délai est de 30 jours avant le début des
+travaux.(119)
+
 2 Avant l'ouverture d'un chantier ayant pour objet la construction d'un ouvrage comportant un abri de protection civile, les
 
 documents requis par l’office cantonal de la protection de la population et des affaires militaires(110) doivent lui être
@@ -1082,9 +1094,10 @@ Art. 96(74) Voies d’accès
 1 Hormis les villas, toute construction au sens de l’article 1, lettres a à c, doit être facilement accessible aux engins du
 
 service du feu.
-2 Des emplacements résistants doivent être aménagés permettant aux engins de sauvetage du service du feu d’atteindre
+2 Des emplacements résistants doivent être aménagés de façon à permettre aux engins de sauvetage du service du feu
 
-par les façades chaque cellule de la construction; cette exigence ne concerne pas les bâtiments élevés.
+d’atteindre, par les façades, les zones définies, selon le type d'affectation des bâtiments. Ces éléments sont précisés dans la
+directive N° 7 du règlement d'application de la loi sur la prévention des sinistres, l'organisation et l'intervention des sapeurspompiers, du 25 juillet 1990.(119)
 3 Si ces conditions ne peuvent être réalisées, un escalier en façade, ouvert sur l’extérieur, sur toute la hauteur de l’immeuble
 doit être exigé; cette exigence ne concerne pas les bâtiments élevés.
 4 Les passages élevés sur cour pour les véhicules des services de sauvetage doivent être conformes à la directive N° 7 du
@@ -1157,9 +1170,9 @@ du bruit et des rayonnements non ionisants, l'office cantonal de la protection d
 service de la police du feu, les compagnies communales de sapeurs-pompiers, la police et les entreprises d'ambulances
 agréées par le Conseil d'Etat.(112)
 2 Les « clés de service » sont également remises, par les Services industriels de Genève, aux entreprises définies sous
+
 l’article 105A, alinéa 1, lettre d.(94)
 3 Les propriétaires qui auront formellement demandé que l'accès à leurs immeubles soit strictement réservé aux seuls
-
 services mentionnés à l'article 105A, alinéa 1, lettres a et b, pourront munir, à leurs frais, les accès d'un cylindre d'une
 hiérarchie limitant cet accès aux seuls services susmentionnés.
 4 Les frais relatifs à la distribution et la gestion des « clés de service » sont facturés aux requérants.
@@ -1232,7 +1245,6 @@ aucun cas être utilisés pour l’habitation.
 
 Section 14 Eclairage
 Art. 125 Eclairage des locaux d’habitation
-
 1 Toute pièce pouvant servir à l’habitation doit être pourvue de jours ouvrant directement sur l’extérieur. La surface
 
 déterminée sur le plan de la façade par la projection de ces jours ne peut être inférieure au dixième de la surface de la pièce
@@ -1309,7 +1321,6 @@ Art. 134(7)
 
 Section 2 Dispositions particulières à certaines catégories d’établissements
 publics(74)
-
 Art. 142(74) Classification
 Les établissements publics au sens de la présente section sont ceux visés par l’article 4, alinéa 3, lettres b et c, de la norme
 de l’Association.
@@ -1372,8 +1383,8 @@ Dans les cinémas et auditoriums, tout appareil de projection cinématographique
 cellule coupe-feu; le système de ventilation de celle-ci doit permettre l’isolement par rapport à la salle et autres locaux
 recevant du public.
 Art. 173(74)
-Art. 174(27)
 
+Art. 174(27)
 Art. 175(74) Films inflammables
 Des mesures de sécurité particulières devront être prises lors de toute projection ou utilisation de film sur support
 inflammable.
@@ -1438,8 +1449,8 @@ Art. 205(74)
 Art. 206 Evacuation
 1 Dans tout atelier doit être installé un dispositif avec tuyau souple branché au pot d’échappement permettant l’évacuation
 directe des gaz d’échappement sur l’extérieur.
-2 Il est interdit d’essayer un moteur sans que les gaz soient évacués par ledit dispositif.
 
+2 Il est interdit d’essayer un moteur sans que les gaz soient évacués par ledit dispositif.
 Art. 207(11) Fosses de révision
 Les fosses de révision doivent être ventilées mécaniquement.
 Art. 208(74)
@@ -1522,7 +1533,6 @@ et séparées par une distance, mesurée le long de l’axe de la chaussée, inf
 6 Le département peut déroger à la présente disposition s’il ne s’agit pas de construire ou de transformer une station-
 
 service ou un poste de distribution de carburants et pour autant que la dérogation soit compatible avec les exigences de la
-
 circulation.
 
 Section 5 Stationnement et utilisation de roulottes
@@ -1568,6 +1578,7 @@ Art. 221 Eclairage
 1 Lorsqu’un camp peut accueillir 300 personnes au moins, il doit être pourvu d’un éclairage suffisant.
 
 2 On doit veiller plus particulièrement à éclairer le parc à voitures, les installations sanitaires ainsi que leur accès.
+
 Art. 222 Salubrité et sécurité
 
 Installations sanitaires
@@ -1654,16 +1665,14 @@ c) qu’elles soient inscrites dans un gabarit limité par une ligne faisant un 
 base inférieure des jours (croquis n° V).
 
 2 Des constructions de peu d’importance peuvent être édifiées sur cour, aux conditions prévues à l’alinéa précédent.
-
 Art. 233 Cour couverte
 Le croquis n° II indique la réduction possible de la distance sur cour entre un bâtiment et la limite de propriété, si la cour est
 couverte de constructions sur toute sa surface.
 
 Section 3 Troisième zone
-Art. 234 Gabarits de hauteur
-
-Tant sur rue que sur cour, les constructions ne doivent pas dépasser les gabarits figurés aux croquis nos I et II (voir
-également : modes de calcul, articles 20 à 31).
+Art. 234(119) Gabarits de hauteur
+Tant sur rue que sur cour, les constructions ne doivent pas dépasser les gabarits figurés au croquis n° I (voir également :
+modes de calcul, art. 20 à 31).
 Art. 235(39) Profondeur des constructions
 La profondeur des constructions autorisées en limite de propriété, selon les dispositions de l’article 28, alinéa 1, de la loi, est
 mesurée selon les indications du croquis n° VI.
@@ -1726,10 +1735,12 @@ base inférieure des jours (croquis n° V).
 2 Des constructions de peu d’importance peuvent être édifiées sur cour, aux conditions prévues à l’alinéa précédent.
 
 Section 5(39) Cinquième zone et zone agricole
-Art. 242 Gabarits
+Art. 242(119) Gabarits
 Les dispositions applicables à la distance entre bâtiment et limite de propriété, à la surface de la parcelle, au nombre d’étages
-habitables et aux lucarnes dans les toitures sont figurées au croquis n° IV (voir également : modes de calcul, art. 20 à 31).
+habitables et aux lucarnes dans les toitures sont figurées aux croquis n° IV et VII (voir également : modes de calcul, art. 20
+à 31).
 Art. 243 Constructions en limite de propriété
+
 1 Ne peuvent être édifiés à la limite de 2 propriétés privées en dérogation aux dispositions sur les distances entre bâtiments
 que :
 
@@ -1808,8 +1819,8 @@ pas d’assombrissement des jours des locaux de travail. Cette dérogation ne pe
 s’il s’agit de constructions basses ou en cas d’accord entre voisins.
 
 Chapitre VIII Emoluments
-Art. 254 Principe
 
+Art. 254 Principe
 1 Le département perçoit, lors de la constitution des dossiers et pour toute autorisation qu’il délivre en application de la loi et
 de ses règlements d’application, les émoluments calculés selon les dispositions du présent chapitre. L'émolument relatif aux
 remises de copies et aux recherches de documents est calculé conformément aux articles 10 et 10A du règlement sur les
@@ -1904,7 +1915,6 @@ de 16,50 F et, le cas échéant, de l’amende.(93)
 
 Art. 263 Interpellation
 1 A l’échéance du délai fixé à l’article 261, alinéa 1, les propriétaires intéressés sont invités, par avis inséré dans la Feuille
-
 d’avis officielle, à retirer les choses conservées dans les 10 jours à compter de la publication.
 Elimination
 
@@ -1962,7 +1972,297 @@ Modifications du 5 novembre 2014
 2 Toutes les demandes d’autorisation déposées avant le 1er janvier 2015 sont soumises aux émoluments des articles 254 à
 259 dans leur teneur précédente.(117)
 
-ANNEXES : Croquis I à X.
+Modifications du 28 janvier 2015
+
+3 Les modifications du 28 janvier 2015 s'appliquent à toutes les demandes d'autorisation déposées après leur entrée en
+vigueur.(119)
+
+Annexes : Croquis I à X
+Croquis I
+
+Croquis II
+
+Croquis III
+
+Croquis IV
+
+Croquis V-VI
+
+Croquis VII
+
+Croquis VIII
+
+Croquis IX
+
+Croquis X
+
+CROQUIS N° I
+
+RAPPORT GABARITS
+DISTANCES SUR RUE ET SUR COUR
+
+1ère
+2ème
+3ème
+
+1ère, 2ème, 3ème ZONES
+
+ZONE
+ZONE
+ZONE
+
+L.C.I.
+L.C.I.
+L.C.I.
+
+19 21 36 45
+23 25 36 45
+27 29 36 45
+
+R.C.I.
+R.C.I.
+R.C.I.
+
+21 226
+21 230
+21 234
+
+1,50 m
+35°
+
+35°
+
+4,80 m
+
+*6,0 m / 3,0 m
+
+COUR
+
+RUE
+
+Limite de propriété
+
+*6,0 m / 3,0 m
+
+H
+
+a
+
+D
+
+a
+
+R
+DIMENSIONS LEGALES DES RAPPORTS DE DISTANCES
+
+a
+R
+D
+
+1ère ZONE
+alignements de constructions
+gabarit théorique
+2ème ZONE
+gabarit réel du bâtiment
+distances entre alignements
+3ème ZONE
+distances aux limites de propriétés
+
+R < 12 m:
+R ≥ 12 m:
+23 al.1:
+* 23 al.3 à 5:
+27 al.1:
+* 27 al.3 à 5:
+
+H ≤ 5/3 R + 3m ≤ 18m
+H ≤ 5/4 R + 3m ≤ 24m
+H ≤ R + 3m
+≤ 24m
+H ≤ R + 6m
+≤ 30m
+H ≤ 3/4 R + 3m ≤ 21m
+H ≤ 3/4 R + 6m ≤ 27m
+
+D ≥(H - 3m)x 1/5 ≥ 4m
+25 al.1
+* 25 al.2
+29 al.1
+* 29 al.2
+
+D ≥(H - 3m)x 1/2 ≥ 4m
+D ≥(H - 6m)x 1/2 ≥ 4m
+D ≥(H - 3m)x 3/5 ≥ 6m
+D ≥(H - 6m)x 3/5 ≥ 6m
+
+CROQUIS N° II
+
+GABARITS AVEC CONSTRUCTION SUR COUR
+
+L.C. I. 21 al.2 25 al.3
+36
+R.C.I. 21 226 229 230 233
+
+1ère, 2ème ZONES
+
+1,50 m
+
+35°
+
+4,80 m
+
+3,0 m / *6,0 m
+
+Limite de propriété
+
+COUR
+H
+
+D
+
+H
+
+D
+
+1ère ZONE
+2ème ZONE
+
+25 al. 1
+* 25 al. 2
+
+D ≥ (H-3m) x 1/5 ≥ 4m
+D ≥ (H-3m) x 1/2 ≥ 4m
+D ≥ (H-6m) x 1/2 ≥ 4m
+
+CROQUIS N° III
+
+RAPPORT GABARITS
+DISTANCES SUR RUE ET SUR COUR
+
+L.C. I.
+R.C.I.
+
+4ème ZONE A (urbaine), 4ème ZONE B (rurale)
+
+32
+21
+
+34 36
+238
+
+45
+
+1,50 m
+4,80 m
+
+COUR
+Limite de propriété
+
+35°
+
+35°
+
+RUE
+1,0 m
+
+1,0 m
+
+H
+
+a
+
+a
+
+R
+
+D
+
+DIMENSIONS LEGALES DES RAPPORTS DE DISTANCES
+a
+R
+D
+
+alignements de constructions
+gabarit théorique
+gabarit réel du bâtiment
+distances entre alignements
+distances aux limites de propriétés
+
+4ème ZONE A
+4ème ZONE B
+
+H ≤ R/2 + 1 ≤ 15 m
+H ≤ R/2 + 1 ≤ 10 m
+
+D ≥ H - 1m ≥ 5 m
+D ≥ H - 1m ≥ 5 m
+
+CROQUIS N° VII
+
+MESURE DU GABARIT
+
+L.C. I. 61 63 69
+R.C.I. 20 21 al.2 242
+
+terrain futur
+
+H
+
+n
+terrain
+
+R
+D
+H
+
+dalle de couverture
+
+Gabarit 5ème ZONE
+
+H
+
+ature
+
+H
+
+ue
+
+l ou r
+
+distances entre alignements
+distances aux limites de propriétés
+gabarit de la construction
+
+n
+terrain
+
+ature
+
+H
+
+ue
+
+l ou r
+
+n
+terrain
+
+ature
+
+ue
+l ou r
+
+D≥H-1≥5
+H ≤ 1/2 X R + 1
+
+n
+terrain
+
+ature
+
+l ou r
+
+ue
 
 Date
 d'adoption
@@ -2228,9 +2528,9 @@ a. : sections 2-3 du chap. II (d. : section
 14.06.1988
 
 39. n. : 33A;
-n.t. : 1A/1 phr. 1, 4/1-2, 7/2a, 9/2i, 9/3, 17/2, 17/4, 20/2, 24/2, 28/3, 29, section 4 du
-chap. II, 34/2, 44/1, 46, 52/2, 56/1, 133A, 231/2, 232/1 phr. 1, 235, 236/1d, 237/1 phr. 1,
-239, 240/1d, 240/2,
+n.t. : 1A/1 phr. 1, 4/1-2, 7/2a, 9/2i, 9/3, 17/2, 17/4, 20/2, 24/2, 28/3, 29, section 4 du chap.
+II, 34/2, 44/1, 46, 52/2, 56/1, 133A, 231/2, 232/1 phr. 1, 235, 236/1d, 237/1 phr. 1, 239,
+240/1d, 240/2,
 241/1 phr. 1, section 5 du chap. VII, 242A, 243/1a in fine, 243/1e, 243/2, 245, 248/1-2,
 249A/1, 250/1, 252/2, 255, 268;
 a. : section 2 du chap. IX, 265
@@ -2754,3 +3054,14 @@ a. : 9/6
 26.11.2014
 
 01.01.2015
+
+119. n. : 7/2m, 7/2n, 9/2bb, 9/2cc, (d. : 10A/4-5 >> 10A/5-6) 10A/4, 18/3, 269/3;
+n.t. : 3/3a, 3/3b, 7/1, 7/2 phr. 1, 7/2a, 7/2b, 7/2e, 9/1, 9/2 phr. 1, 9/2a, 9/2b, 9/2f, 9/2g,
+9/2h, 9/2i, 9/2j, 9/2k, 9/2l, 9/2m, 9/2n, 9/2o, 9/2s, 9/2v, 10/1, 10/2 phr. 1, 10/2a, 10/2b,
+10/2g, 10/2h, 10A/1, 10A/2, 10A/3, 10B/1, 10B/2 phr. 1, 10B/2a, 10B/2b, 11/1, 11/4, 16/1,
+16/2, 33/1, 96/2, 234, 242, annexes (croquis I, croquis II, croquis III, croquis VII);
+a. : 7/2g, 9/2p, 9/2r, 10/2e, 10B/2j
+
+28.01.2015
+
+04.02.2015
