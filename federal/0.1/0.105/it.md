@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convenzione del 10 dicembre 1984 contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2012-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20121106/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20121106-it-pdf-a.pdf"
+version: "2015-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20150205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20150205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 6 ottobre 19862
 Istrumento di ratificazione depositato dalla Svizzera il 2 dicembre 1986
 Entrata in vigore per la Svizzera il 26 giugno 1987
 
-(Stato 28 settembre 2012)
+(Stato 5 febbraio 2015)
 
 Gli Stati Parte della presente Convenzione,
 considerato che, conformemente ai principi proclamati nella Carta delle Nazioni
@@ -44,8 +44,7 @@ hanno convenuto quanto segue:
 
 RU 1987 1307; FF 1985 III 263
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dll testo originale francese.
 2
 Art. 1 cpv. 1 del DF del 6 ott. 1986 (RU 1987 1306).
 3
@@ -94,7 +93,7 @@ per qualunque complicità o partecipazione all’atto di tortura.
 in considerazione la gravità.
 2
 
-Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
+Tortura ed altre pene o trattamenti crudeli, inumani o degradanti. Conv.
 
 0.105
 
@@ -184,7 +183,7 @@ agli obblighi ed ai compiti di tali persone.
 
 4
 
-Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
+Tortura ed altre pene o trattamenti crudeli, inumani o degradanti. Conv.
 
 0.105
 
@@ -265,7 +264,7 @@ Stati Parte non pronunci un’opinione sfavorevole entro un termine di sei setti
 
 6
 
-Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
+Tortura ed altre pene o trattamenti crudeli, inumani o degradanti. Conv.
 
 0.105
 
@@ -357,7 +356,7 @@ uno Stato Parte della presente Convenzione, qualora ritenga che un altro Stato u
 richiamare, con comunicazione scritta, l’attenzione di tale Stato sulla questione. Lo Stato destinatario, entro un termine di tre mesi a partire dalla data
 del ricevimento della comunicazione, fa pervenire allo Stato d’invio spiegazioni o altre dichiarazioni scritte che delucidano la questione e che devono
 
-Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
+Tortura ed altre pene o trattamenti crudeli, inumani o degradanti. Conv.
 
 0.105
 
@@ -469,7 +468,7 @@ agli Stati Parte. Una dichiarazione può essere ritirata in ogni momento tramite
 notifica indirizzata al Segretario generale. Tale ritiro non pregiudica l’esame di
 10
 
-Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
+Tortura ed altre pene o trattamenti crudeli, inumani o degradanti. Conv.
 
 0.105
 
@@ -548,7 +547,7 @@ notifica indirizzata al Segretario Generale dell’Organizzazione delle Nazioni 
 
 12
 
-Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
+Tortura ed altre pene o trattamenti crudeli, inumani o degradanti. Conv.
 
 0.105
 
@@ -596,7 +595,7 @@ copia certificata conforme a tutti gli Stati.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 28 settembre 20124
+Campo d’applicazione il 5 febbraio 20154
 Stati partecipanti
 
 Ratifica
@@ -632,7 +631,7 @@ Burkina Faso
 Burundi
 Cambogia
 Camerun
-Canada**
+Canada* **
 Capo Verde
 Ceca, Repubblica**
 Ciad
@@ -640,6 +639,8 @@ Cile*
 Cina*
 Hong Konga
 Macaob
+Cipro
+Colombia
 
 1° aprile
 11 maggio
@@ -675,6 +676,8 @@ Macaob
 4 ottobre
 6 giugno
 13 dicembre
+18 luglio
+8 dicembre
 
 4
 
@@ -716,6 +719,8 @@ Entrata in vigore
 1988
 1997
 1999
+1991
+1987
 
 26 giugno
 10 giugno
@@ -751,6 +756,8 @@ Entrata in vigore
 3 novembre
 1° luglio
 20 dicembre
+17 agosto
+7 gennaio
 
 1987
 1994
@@ -786,15 +793,17 @@ Entrata in vigore
 1988
 1997
 1999
+1991
+1988
 
-RU 1987 1321, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
-2005 1907, 2006 2967, 2008 647, 2011 509 6529 e 2012 5507.
+RU 1987 1307, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
+2005 1907, 2006 2967, 2008 647, 2011 509 6529, 2012 5507 e 2015 589.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+DFAE www.dfae.admin.ch/trattati).
 
 0.105
 
-Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
+Tortura ed altre pene o trattamenti crudeli, inumani o degradanti. Conv.
 
 Stati partecipanti
 
@@ -805,8 +814,6 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Cipro
-Colombia
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
@@ -820,6 +827,7 @@ Ecuador*
 Egitto
 El Salvador
 Emirati Arabi Uniti*
+Eritrea*
 Estonia
 Etiopia
 Filippine
@@ -836,6 +844,7 @@ Grecia**
 Guatemala
 Guinea
 Guinea equatoriale*
+Guinea-Bissau
 Guyana
 Honduras
 Indonesia*
@@ -848,8 +857,6 @@ Kazakstan
 Kenya
 Kirghizistan
 
-18 luglio
-8 dicembre
 30 luglio
 18 marzo
 9 gennaio
@@ -863,6 +870,7 @@ Kirghizistan
 25 giugno
 17 giugno
 19 luglio
+25 settembre
 21 ottobre
 14 marzo
 18 giugno
@@ -879,6 +887,7 @@ Kirghizistan
 5 gennaio
 10 ottobre
 8 ottobre
+24 settembre
 19 maggio
 5 dicembre
 28 ottobre
@@ -893,8 +902,6 @@ Kirghizistan
 
 Entrata in vigore
 
-1991
-1987
 2003 A
 1996 A
 1995 A
@@ -908,6 +915,7 @@ Entrata in vigore
 1986 A
 1996 A
 2012 A
+2014 A
 1991 A
 1994 A
 1986 A
@@ -924,6 +932,7 @@ Entrata in vigore
 1990 A
 1989
 2002 A
+2013
 1988
 1996 A
 1998
@@ -936,8 +945,6 @@ Entrata in vigore
 1997 A
 1997 A
 
-17 agosto
-7 gennaio
 29 agosto
 17 aprile
 8 febbraio
@@ -951,6 +958,7 @@ Entrata in vigore
 26 giugno
 17 luglio
 18 agosto
+25 ottobre
 20 novembre
 13 aprile
 26 giugno
@@ -967,6 +975,7 @@ Entrata in vigore
 4 febbraio
 9 novembre
 7 novembre
+24 ottobre
 18 giugno
 4 gennaio
 27 novembre
@@ -979,8 +988,6 @@ Entrata in vigore
 23 marzo
 5 ottobre
 
-1991
-1988
 2003
 1996
 1995
@@ -994,6 +1001,7 @@ Entrata in vigore
 1987
 1996
 2012
+2014
 1991
 1994
 1987
@@ -1010,6 +1018,7 @@ Entrata in vigore
 1990
 1989
 2002
+2013
 1988
 1997
 1998
@@ -1076,8 +1085,8 @@ Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Sint Maarten
 Pakistan*
+Palestina
 Panama*
-Paraguay
 
 8 marzo
 26 settembre
@@ -1230,26 +1239,26 @@ Paraguay
 21 dicembre
 21 dicembre
 23 giugno
+2 aprile
 24 agosto
-12 marzo
 
 1988
 1988
 2010
+2014 A
 1987
-1990
 
 20 gennaio
 20 gennaio
 23 luglio
+2 maggio
 23 settembre
-11 aprile
 
 1989
 1989
 2010
+2014
 1987
-1990
 
 16
 
@@ -1257,7 +1266,7 @@ Entrata in vigore
 
 0.105
 
-Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
+Tortura ed altre pene o trattamenti crudeli, inumani o degradanti. Conv.
 
 Stati partecipanti
 
@@ -1270,6 +1279,7 @@ di ratificazione (F)
 
 Entrata in vigore
 
+Paraguay
 Perù
 Polonia**
 Portogallo**
@@ -1279,19 +1289,19 @@ Anguilla
 Bermuda
 Gibilterra
 gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)*
+Henderson e Pitcairn)
 Guernesey
 Isola di Man
 Isole Caimane
 Isole Falkland
 Isole Turche e Caicos
-Isole Vergini britanniche*
+Isole Vergini britanniche
 Jersey
 Montserrat
 Sant’Elena e dipendenze
 (Ascension e Tristan da
-Cunha)*
-Romania
+Cunha)
+Romania**
 Ruanda
 Russia
 Saint Vincent e Grenadine
@@ -1311,8 +1321,8 @@ Stati Uniti d’America* **
 Sudafrica*
 Svezia**
 Svizzera**
-Swaziland
 
+12 marzo
 7 luglio
 26 luglio
 9 febbraio
@@ -1322,6 +1332,7 @@ Swaziland
 8 dicembre
 8 dicembre
 
+1990
 1988
 1989
 1989
@@ -1331,6 +1342,7 @@ Swaziland
 1992
 1988
 
+11 aprile
 6 agosto
 25 agosto
 11 marzo
@@ -1340,6 +1352,7 @@ Swaziland
 8 dicembre
 7 gennaio
 
+1990
 1988
 1989
 1989
@@ -1410,7 +1423,6 @@ Swaziland
 10 dicembre
 8 gennaio
 2 dicembre
-26 marzo
 
 1988
 1990 A
@@ -1433,7 +1445,6 @@ Swaziland
 1998
 1986
 1986
-2004 A
 
 7 gennaio
 17 gennaio
@@ -1456,7 +1467,6 @@ Swaziland
 9 gennaio
 26 giugno
 26 giugno
-25 aprile
 
 1989
 1991
@@ -1479,7 +1489,6 @@ Swaziland
 1999
 1987
 1987
-2004
 17
 
 0.105
@@ -1495,6 +1504,7 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Swaziland
 Tagikistan
 Thailandia*
 Timor-Leste
@@ -1509,9 +1519,11 @@ Uruguay
 Uzbekistan
 Vanuatu
 Venezuela
+Vietnam*
 Yemen
 Zambia
 
+26 marzo
 11 gennaio
 2 ottobre
 16 aprile
@@ -1526,6 +1538,7 @@ Zambia
 28 settembre
 12 luglio
 29 luglio
+5 febbraio
 5 novembre
 7 ottobre
 
@@ -1542,6 +1555,7 @@ c
 
 Entrata in vigore
 
+2004 A
 1995 A
 2007 A
 2003 A
@@ -1556,9 +1570,12 @@ Entrata in vigore
 1995 A
 2011 A
 1991
+2015
 1991 A
 1998 A
 
+25 aprile
+2004
 10 febbraio
 1995
 1° novembre 2007
@@ -1584,15 +1601,17 @@ Entrata in vigore
 2011
 28 agosto
 1991
+7 marzo
+2015
 5 dicembre 1991
 6 novembre 1998
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e
-inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e
+dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito
+Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dall’8 ott. 1992 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a
 una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong
 è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
@@ -1604,7 +1623,7 @@ una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In v
 della dichiarazione cinese, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
 Al Regno in Europa.
 
-Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
+Tortura ed altre pene o trattamenti crudeli, inumani o degradanti. Conv.
 
 0.105
 
@@ -1642,6 +1661,7 @@ Giappone
 Gran Bretagna
 Grecia
 Guatemala
+Guinea-Bissau
 Irlanda
 Islanda
 Italia
