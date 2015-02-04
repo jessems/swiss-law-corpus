@@ -4,8 +4,8 @@ sr: "0.101.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598"
 title: "Protokoll Nr. 7 vom 22. November 1984 zur Konvention zum Schutze der Menschenrechte und Grundfreiheiten"
 lang: "de"
-version: "2011-02-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20110203/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20110203-de-pdf-a.pdf"
+version: "2015-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20150205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20150205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,13 +22,14 @@ Schweizerische Ratifikationsurkunde hinterlegt am 24. Februar 1988
 In Kraft getreten für die Schweiz am 1. November 1988
 Geändert durch das Protokoll Nr. 11 vom 11. Mai 19943
 
-(Stand am 3. Februar 2011)
+(Stand am 5. Februar 2015)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen –
 entschlossen, weitere Massnahmen zur kollektiven Gewährleistung gewisser Rechte
 und Freiheiten durch die am 4. November 19504 in Rom unterzeichnete Konvention
 zum Schutz der Menschenrechte und Grundfreiheiten (im folgenden als «Konvention» bezeichnet) zu treffen –
 haben folgendes vereinbart:
+
 Art. 1
 
 Verfahrensrechtliche Schutzvorschriften in Bezug
@@ -119,11 +120,11 @@ im Interesse der Kinder notwendigen Massnahmen zu treffen.
 
 2
 
-0.101.07
-
-Prot. Nr. 7
+Schutz der Menschenrechte und Grundfreiheiten. Prot. Nr. 7
 
 Art. 6
+
+0.101.07
 
 Räumlicher Geltungsbereich
 
@@ -206,15 +207,16 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 0.101.07
 
-Prot. Nr. 7
+Schutz der Menschenrechte und Grundfreiheiten. Prot. Nr. 7
 
-Geltungsbereich am 3. Februar 20115
+Geltungsbereich am 5. Februar 20155
 Vertragsstaaten
 
 Albaniena
 Andorra
 Armenien
 Aserbaidschan*
+Belgien
 Bosnien und Herzegowina
 Bulgarien
 Dänemark* a
@@ -249,7 +251,6 @@ Schweiz* a
 Serbien
 Slowakeib
 Sloweniena
-Spanien*
 5
 
 Ratifikation
@@ -265,6 +266,8 @@ Inkrafttreten
 2002
 15. April
 2002
+13. April
+2012
 12. Juli
 2002
 4. November 2000
@@ -324,7 +327,6 @@ Inkrafttreten
 1992
 28. Juni
 1994
-16. September 2009
 
 1. Januar
 1997
@@ -334,6 +336,8 @@ Inkrafttreten
 2002
 1. Juli
 2002
+1. Juli
+2012
 1. Oktober
 2002
 1. Februar
@@ -388,9 +392,8 @@ Inkrafttreten
 1. Januar
 1993
 1. September 1994
-1. Dezember 2009
 
-AS 2004 2007, 2006 3249 und 2011 805. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 2004 2007, 2006 3249, 2011 805 und 2015 587. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 5
 
@@ -398,6 +401,7 @@ AS 2004 2007, 2006 3249 und 2011 805. Eine aktualisierte Fassung des Geltungsber
 
 Vertragsstaaten
 
+Spanien*
 Tschechische Republikb
 Ukrainea
 Ungarna
@@ -415,12 +419,14 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+16. September 2009
 18. März
 1992
 11. September 1997
 5. November 1992
 15. September 2000
 
+1. Dezember 2009
 1. Januar
 1993
 1. Dezember 1997
