@@ -4,12 +4,13 @@ sr: "0.453"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136"
 title: "Übereinkommen vom 3. März 1973 über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen (mit Anhängen I-IV)"
 lang: "de"
-version: "2014-07-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20140724/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20140724-de-pdf-a.pdf"
+version: "2015-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20150205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20150205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.453
+
 Übersetzung1
 
 Übereinkommen
@@ -20,7 +21,7 @@ Von der Bundesversammlung genehmigt am 11. Juni 19742
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Juli 1974
 In Kraft getreten für die Schweiz am 1. Juli 1975
 
-(Stand am 24. Juli 2014)
+(Stand am 5. Februar 2015)
 
 Die Vertragsstaaten,
 in der Erkenntnis, dass die frei lebenden Tiere und Pflanzen in ihrer Schönheit und
@@ -49,12 +50,13 @@ b)
 
 «Exemplar»
 i) jedes lebende oder tote Tier oder jede lebende oder tote Pflanze;
+ii) bei Tieren: für die in den Anhängen I und II aufgeführten Arten einen
+ohne weiteres erkennbaren Teil des Tieres oder ein ohne weiteres er-
 
 AS 1975 1135; BBl 1973 II 1021
 1
-Mit den deutschen und österreichischen Behörden gemeinsam erstellte Übersetzung.
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
+Mit den deutschen und österreichischen Behörden gemeinsam erstellte Übersetzung des
+französischen Originaltexts.
 2
 AS 1975 1134
 
@@ -64,10 +66,7 @@ AS 1975 1134
 
 Natur- und Heimatschutz
 
-ii)
-
-bei Tieren: für die in den Anhängen I und II aufgeführten Arten einen
-ohne weiteres erkennbaren Teil des Tieres oder ein ohne weiteres erkennbares Erzeugnis aus dem Tier und für die in Anhang III aufgeführten Arten einen ohne weiteres erkennbaren Teil des Tieres oder ein ohne weiteres erkennbares Erzeugnis aus dem Tier, sofern in Anhang III
+kennbares Erzeugnis aus dem Tier und für die in Anhang III aufgeführten Arten einen ohne weiteres erkennbaren Teil des Tieres oder ein ohne weiteres erkennbares Erzeugnis aus dem Tier, sofern in Anhang III
 in Verbindung mit der betreffenden Art aufgeführt, sowie
 iii) bei Pflanzen: einen ohne weiteres erkennbaren Teil der Pflanze oder ein
 ohne weiteres erkennbares Erzeugnis aus der Pflanze und bei den Anhängen II und III einen ohne weiteres erkennbaren Teil der Pflanze oder
@@ -124,16 +123,16 @@ wirksame Kontrolle gebracht werden kann.
 werden, die in ihrem Hoheitsbereich einer besonderen Regelung unterliegen, um die
 Ausbeutung zu verhindern oder zu beschränken, und bei denen die Mitarbeit anderer
 Vertragsparteien bei der Kontrolle des Handels erforderlich ist.
+4. Die Vertragsparteien gestatten den Handel mit Exemplaren der in den Anhängen I, II und III aufgeführten Arten nur in Übereinstimmung mit diesem Übereinkommen.
 
 2
 
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
+Internationaler Handel mit
+gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Art. III
 
 0.453
-
-4. Die Vertragsparteien gestatten den Handel mit Exemplaren der in den Anhängen I, II und III aufgeführten Arten nur in Übereinstimmung mit diesem Übereinkommen.
-Art. III
 
 Regelung des Handels mit Exemplaren der in Anhang I aufgeführten
 Arten
@@ -188,13 +187,6 @@ das Exemplar nicht für hauptsächlich gewerbliche Zwecke verwendet werden soll.
 
 4. Die Wiederausfuhr eines Exemplars einer in Anhang I aufgeführten Art erfordert
 die vorherige Erteilung und Vorlage einer Wiederausfuhrbescheinigung. Eine Wiederausfuhrbescheinigung wird nur erteilt, wenn folgende Bedingungen erfüllt sind:
-
-3
-
-0.453
-
-Natur- und Heimatschutz
-
 a)
 
 wenn eine Vollzugsbehörde des Wiederausfuhrstaates sich vergewissert hat,
@@ -204,9 +196,15 @@ b)
 
 wenn eine Vollzugsbehörde des Wiederausfuhrstaates sich vergewissert hat,
 dass jedes lebende Exemplar so für den Transport vorbereitet und versandt
+
+3
+
+0.453
+
+Natur- und Heimatschutz
+
 werden wird, dass die Gefahr der Verletzung, Gesundheitsschädigung oder
 Tierquälerei soweit wie möglich ausgeschaltet wird, und
-
 c)
 
 wenn eine Vollzugsbehörde des Wiederausfuhrstaates sich vergewissert hat,
@@ -218,8 +216,7 @@ Vollzugsbehörde des Staates, in den es eingebracht werden soll. Eine Bescheinig
 wird nur erteilt, wenn folgende Bedingungen erfüllt sind:
 a)
 
-wenn eine wissenschaftliche Behörde des Staates, in den das Exemplar eingebracht werden soll, mitteilt, dass das Einbringen dem Überleben der
-betreffenden Art nicht abträglich ist;
+wenn eine wissenschaftliche Behörde des Staates, in den das Exemplar eingebracht werden soll, mitteilt, dass das Einbringen dem Überleben der betreffenden Art nicht abträglich ist;
 
 b)
 
@@ -261,19 +258,19 @@ soweit wie möglich ausgeschaltet wird.
 
 3. Eine wissenschaftliche Behörde jeder Vertragspartei überwacht die von dem
 betreffenden Staat erteilten Ausfuhrgenehmigungen für Exemplare der in Anhang II
-4
-
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
-
-0.453
-
 aufgeführten Arten sowie die tatsächlich erfolgten Ausfuhren dieser Exemplare.
 Gelangt eine wissenschaftliche Behörde zu dem Schluss, dass die Ausfuhr von
 Exemplaren einer dieser Arten eingeschränkt werden müsste, um diese Art in ihrem
 gesamten Verbreitungsgebiet auf einem Stand zu erhalten, der ihrer Rolle innerhalb
 der Ökosysteme, in denen sie vorkommt, entspricht und der erheblich über dem
 Stand liegt, bei dem diese Art für eine Aufnahme in Anhang I in Frage käme, so
+4
+
+Internationaler Handel mit
+gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+0.453
+
 empfiehlt die wissenschaftliche Behörde der zuständigen Vollzugsbehörde geeignete
 Massnahmen zur Beschränkung der Erteilung von Ausfuhrgenehmigungen für
 Exemplare dieser Art.
@@ -297,8 +294,7 @@ Meer erfordert die vorherige Erteilung einer Bescheinigung durch die Vollzugsbeh
 erteilt, wenn folgende Bedingungen erfüllt sind:
 a)
 
-wenn eine wissenschaftliche Behörde des Staates, in den das Exemplar eingebracht werden soll, mitteilt, dass das Einbringen dem Überleben der
-betreffenden Art nicht abträglich ist, und
+wenn eine wissenschaftliche Behörde des Staates, in den das Exemplar eingebracht werden soll, mitteilt, dass das Einbringen dem Überleben der betreffenden Art nicht abträglich ist, und
 
 b)
 
@@ -315,15 +311,16 @@ aufgeführten Arten
 
 1. Der gesamte Handel mit Exemplaren der in Anhang III aufgeführten Arten hat in
 Übereinstimmung mit diesem Artikel stattzufinden.
+2. Die Ausfuhr eines Exemplars einer in Anhang III aufgeführten Art aus einem
+Staat, der die Aufnahme dieser Art in den Anhang III veranlasst hat, erfordert die
+vorherige Erteilung und Vorlage einer Ausfuhrgenehmigung. Eine Ausfuhrgenehmigung wird nur erteilt, wenn folgende Bedingungen erfüllt sind:
+
 5
 
 0.453
 
 Natur- und Heimatschutz
 
-2. Die Ausfuhr eines Exemplars einer in Anhang III aufgeführten Art aus einem
-Staat, der die Aufnahme dieser Art in den Anhang III veranlasst hat, erfordert die
-vorherige Erteilung und Vorlage einer Ausfuhrgenehmigung. Eine Ausfuhrgenehmigung wird nur erteilt, wenn folgende Bedingungen erfüllt sind:
 a)
 
 wenn eine Vollzugsbehörde des Ausfuhrstaates sich vergewissert hat, dass
@@ -365,17 +362,18 @@ oder Wiederausfuhrbescheinigung sowie die entsprechende für die Einfuhr des
 Exemplars vorgelegte Einfuhrgenehmigung und zieht sie ein.
 7. Sofern zweckmässig und durchführbar, kann eine Vollzugsbehörde ein Exemplar
 zur Erleichterung seiner Identifizierung mit einem Kennzeichen versehen. In diesem
-6
-
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
-
-0.453
-
 Sinne bedeutet «Kennzeichen» einen unauslöschlichen Aufdruck, eine Plombe oder
 ein anderes zur Identifizierung eines Exemplars geeignetes Mittel, das so gestaltet
 ist, dass seine Nachahmung durch Unbefugte soweit wie möglich erschwert wird.
+
+6
+
+Internationaler Handel mit
+gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
 Art. VII
+
+0.453
 
 Ausnahmen und sonstige Sonderbestimmungen in Bezug auf den
 Handel
@@ -413,17 +411,16 @@ Pflanzenart, die für Handelszwecke künstlich vermehrt wurden, gelten als Exemp
 einer solchen Pflanze ist oder daraus erzeugt wurde, so wird eine entsprechende
 Bescheinigung dieser Vollzugsbehörde anstelle einer der in den Artikeln III, IV oder
 V vorgeschriebenen Genehmigungen oder Bescheinigungen angenommen.
-
+6. Im Verkehr zwischen Wissenschaftlern oder wissenschaftlichen Einrichtungen,
+die bei einer Vollzugsbehörde ihres Staates registriert sind, gelten die Artikel III, IV
+und V nicht für das nichtgewerbliche Verleihen, Verschenken oder Tauschen von
+Herbariumsexemplaren, sonstigen haltbargemachten, getrockneten oder festumschlossenen Museumsexemplaren und lebendem Pflanzenmaterial, sofern diese
 7
 
 0.453
 
 Natur- und Heimatschutz
 
-6. Im Verkehr zwischen Wissenschaftlern oder wissenschaftlichen Einrichtungen,
-die bei einer Vollzugsbehörde ihres Staates registriert sind, gelten die Artikel III, IV
-und V nicht für das nichtgewerbliche Verleihen, Verschenken oder Tauschen von
-Herbariumsexemplaren, sonstigen haltbargemachten, getrockneten oder festumschlossenen Museumsexemplaren und lebendem Pflanzenmaterial, sofern diese
 Exemplare und dieses Material mit einem von einer Vollzugsbehörde ausgegebenen
 oder genehmigten Etikett versehen sind.
 7. Eine Vollzugsbehörde eines Staates kann auf die Erfüllung der Erfordernisse der
@@ -438,7 +435,9 @@ dass die Exemplare einer der in Absatz 2 oder 5 genannten Kategorien angehören 
 
 c)
 
-dass die Vollzugsbehörde sich vergewissert hat, dass jedes lebende Exemplar so befördert und behandelt wird, dass die Gefahr der Verletzung, Gesundheitsschädigung oder Tierquälerei soweit wie möglich ausgeschaltet
+dass die Vollzugsbehörde sich vergewissert hat, dass jedes lebende
+Exemplar so befördert und behandelt wird, dass die Gefahr der Verletzung,
+Gesundheitsschädigung oder Tierquälerei soweit wie möglich ausgeschaltet
 wird.
 
 Art. VIII
@@ -466,12 +465,8 @@ Durchfuhr, der Lagerung oder des Versandes in angemessener Weise betreut werden,
 soweit wie möglich ausgeschaltet wird.
 4. Wird ein lebendes Exemplar auf Grund der in Absatz 1 genannten Massnahmen
 eingezogen,
+
 8
-
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
-
-0.453
 
 a)
 
@@ -480,9 +475,14 @@ so wird es einer Vollzugsbehörde des Staates, in dem die Einziehung erfolgte, �
 b)
 
 so schickt die Vollzugsbehörde das Exemplar nach Anhören des Ausfuhrstaates auf dessen Kosten an ihn zurück oder bringt es in ein Schutzzentrum
+
+Internationaler Handel mit
+gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+0.453
+
 oder an einen anderen Ort, der ihr geeignet und mit den Zwecken dieses
 Übereinkommens vereinbar erscheint, und
-
 c)
 
 so kann die Vollzugsbehörde zur Erleichterung der unter Buchstabe b) vorgesehenen Entscheidung, der Wahl eines Schutzzentrums oder eines sonstigen Ortes den Rat einer wissenschaftlichen Behörde einholen oder, wenn sie
@@ -531,17 +531,17 @@ b)
 
 eine oder mehrere wissenschaftliche Behörden.
 
+2. Jeder Staat teilt der Verwahrregierung im Zeitpunkt der Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde den Namen und die
+Anschrift der Vollzugsbehörde mit, die ermächtigt ist, mit anderen Vertragsparteien
+und mit dem Sekretariat zu verkehren.
+3. Jede Änderung einer nach diesem Artikel erfolgten Bestimmung oder Ermächtigung wird von der betreffenden Vertragspartei dem Sekretariat zur Übermittlung an
+alle anderen Vertragsparteien mitgeteilt.
 9
 
 0.453
 
 Natur- und Heimatschutz
 
-2. Jeder Staat teilt der Verwahrregierung im Zeitpunkt der Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde den Namen und die
-Anschrift der Vollzugsbehörde mit, die ermächtigt ist, mit anderen Vertragsparteien
-und mit dem Sekretariat zu verkehren.
-3. Jede Änderung einer nach diesem Artikel erfolgten Bestimmung oder Ermächtigung wird von der betreffenden Vertragspartei dem Sekretariat zur Übermittlung an
-alle anderen Vertragsparteien mitgeteilt.
 4. Jede in Absatz 2 genannte Vollzugsbehörde übermittelt dem Sekretariat oder der
 Vollzugsbehörde einer anderen Vertragspartei auf Ersuchen einen Abdruck der
 Dienststempel, Dienstsiegel oder des sonstigen Geräts, das sie verwendet, um Genehmigungen oder Bescheinigungen rechtswirksam auszustellen.
@@ -565,11 +565,6 @@ mindestens einem Drittel der Vertragsparteien jederzeit ausserordentliche Tagung
 einberufen.
 3. Auf ordentlichen oder ausserordentlichen Tagungen überprüfen die Vertragsparteien den Vollzug dieses Übereinkommens und können
 a)3 alle erforderlichen Vorkehrungen treffen, um dem Sekretariat die Durchführung seiner Aufgaben zu ermöglichen, und Finanzbestimmungen beschliessen;
-
-3
-
-10
-
 b)
 
 nach Artikel XV Änderungen der Anhänge I und II beraten und annehmen;
@@ -584,17 +579,7 @@ d)
 Berichte des Sekretariats oder der Vertragsparteien entgegennehmen und
 prüfen;
 
-Fassung gemäss Beschluss der Vertragsstaatenkonferenz vom 22. Juni 1979 in Bonn,
-von der BVers genehmigt am 11. Dez. 1980 und in Kraft getreten für die Schweiz am
-13. April 1987 (AS 1987 1009, 1982 801). Siehe auch den Geltungsbereich zu dieser
-Änderung am Schluss des vorliegenden Textes.
-
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
-
 e)
-
-0.453
 
 gegebenenfalls Empfehlungen zur Erhöhung der Wirksamkeit dieses Übereinkommens aussprechen.
 
@@ -602,6 +587,20 @@ gegebenenfalls Empfehlungen zur Erhöhung der Wirksamkeit dieses Übereinkommens
 den Tagungsort der nach Absatz 2 abzuhaltenden nächsten ordentlichen Tagung
 bestimmen.
 5. Auf jeder Tagung können die Vertragsparteien Verfahrensregeln für diese Tagung festlegen und annehmen.
+3
+
+10
+
+Fassung gemäss Beschluss der Vertragsstaatenkonferenz vom 22. Juni 1979 in Bonn,
+von der BVers genehmigt am 11. Dez. 1980 und in Kraft getreten für die Schweiz am
+13. April 1987 (AS 1987 1009, 1982 801). Siehe auch den Geltungsbereich zu dieser
+Änderung am Schluss des vorliegenden Textes.
+
+Internationaler Handel mit
+gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+0.453
+
 6. Die Vereinten Nationen, ihre Sonderorganisationen und die Internationale Atomenergie-Organisation sowie alle Staaten, die nicht Vertragsparteien sind, können auf
 Tagungen der Konferenz durch Beobachter vertreten sein, die teilnahme- aber nicht
 stimmberechtigt sind.
@@ -647,12 +646,6 @@ Durchführung des Übereinkommens beitragen, vorzunehmen und Normen
 für die sachgemässe Vorbereitung auf den Transport und für den entsprechenden Versand lebender Exemplare sowie Mittel zur Identifizierung von
 Exemplaren zu erarbeiten;
 
-11
-
-0.453
-
-Natur- und Heimatschutz
-
 d)
 
 die Berichte der Vertragsparteien zu prüfen und die Vertragsparteien um alle
@@ -667,9 +660,15 @@ f)
 
 in regelmässigen Abständen auf den neuesten Stand gebrachte Ausgaben der
 Anhänge I, II und III zusammen mit Informationen zur Erleichterung der
+
+11
+
+0.453
+
+Natur- und Heimatschutz
+
 Identifizierung von Exemplaren der in diesen Anhängen aufgeführten Arten
 zu veröffentlichen und den Vertragsparteien zu übermitteln;
-
 g)
 
 für die Vertragsparteien jährlich einen Bericht über seine Arbeit und über die
@@ -709,18 +708,11 @@ internationale Übereinkünfte
 1. Dieses Übereinkommen berührt nicht das Recht der Vertragsparteien,
 a)
 
-12
-
 strengere innerstaatliche Massnahmen hinsichtlich der Bedingungen für den
 Handel, die Inbesitznahme, den Besitz oder die Beförderung von Exemplaren der in den Anhängen I, II und III aufgeführten Arten zu ergreifen oder
 diese Tätigkeiten ganz zu verbieten oder
 
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
-
 b)
-
-0.453
 
 innerstaatliche Massnahmen zu ergreifen, die den Handel, die Inbesitznahme, den Besitz oder die Beförderung von nicht in den Anhängen I, II und III
 aufgeführten Arten beschränken oder verbieten.
@@ -729,6 +721,13 @@ aufgeführten Arten beschränken oder verbieten.
 Abkommen ergebenden Verpflichtungen der Vertragsparteien in Bezug auf andere
 Fragen des Handels, der Inbesitznahme, des Besitzes oder der Beförderung von
 Exemplaren, die für die Vertragsparteien in Kraft sind oder künftig in Kraft treten,
+12
+
+Internationaler Handel mit
+gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+0.453
+
 einschliesslich aller Massnahmen auf dem Gebiet des Zoll-, Gesundheits- oder
 Veterinärwesens oder des Pflanzenschutzes.
 3. Dieses Übereinkommen berührt nicht die Bestimmungen eines Vertrags, Übereinkommens oder internationalen Abkommens oder die Verpflichtungen aus einem
@@ -757,13 +756,6 @@ Art. XV
 Änderungen der Anhänge I und II
 
 1. Für Änderungen der Anhänge I und II auf Tagungen der Konferenz der Vertragsparteien gelten folgende Bestimmungen:
-
-13
-
-0.453
-
-Natur- und Heimatschutz
-
 a)
 
 Jede Vertragspartei kann eine Änderung des Anhangs I oder II zur Beratung
@@ -774,10 +766,15 @@ Tagung mit.
 b)
 
 Änderungen bedürfen zu ihrer Annahme einer Zweidrittelmehrheit der anwesenden und abstimmenden Vertragsparteien. In diesem Sinne bedeutet
+13
+
+0.453
+
+Natur- und Heimatschutz
+
 «anwesende und abstimmende Vertragsparteien» die Vertragsparteien, die
 anwesend sind und eine Ja-Stimme oder eine Nein-Stimme abgeben. Vertragsparteien, die sich der Stimme enthalten, werden den für die Annahme
 einer Änderung erforderlichen zwei Dritteln nicht zugerechnet.
-
 c)
 
 Die auf einer Tagung angenommenen Änderungen treten 90 Tage nach dieser Tagung für alle Vertragsparteien mit Ausnahme derjenigen, die einen
@@ -823,14 +820,9 @@ f)
 ist innerhalb von 30 Tagen vom Datum der Übermittlung der Antworten und
 Empfehlungen nach Buchstabe e) beim Sekretariat kein Einspruch gegen die
 vorgeschlagene Änderung eingegangen, so tritt die Änderung 90 Tage später
-
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
-
-0.453
-
 für alle Vertragsparteien mit Ausnahme derjenigen, die einen Vorbehalt nach
 Absatz 3 machen, in Kraft;
+
 g)
 
 geht beim Sekretariat ein Einspruch einer Vertragspartei ein, so wird über
@@ -844,8 +836,14 @@ das Sekretariat notifiziert den Vertragsparteien, dass ein Einspruch eingegangen
 i)
 
 gehen innerhalb von 60 Tagen vom Datum der Notifikation nach Buchstabe
-h) nicht Ja-Stimmen, Nein-Stimmen oder Stimmenthaltungen von mindestens der Hälfte der Vertragsparteien beim Sekretariat ein, so wird die vorgeschlagene Änderung zur weiteren Beratung an die nächste Tagung der Konferenz verwiesen;
+h) nicht Ja-Stimmen, Nein-Stimmen oder Stimmenthaltungen von mindes-
 
+Internationaler Handel mit
+gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+0.453
+
+tens der Hälfte der Vertragsparteien beim Sekretariat ein, so wird die vorgeschlagene Änderung zur weiteren Beratung an die nächste Tagung der Konferenz verwiesen;
 j)
 
 sofern Stimmabgaben von der Hälfte der Vertragsparteien eingegangen sind,
@@ -875,13 +873,7 @@ der betreffenden Art aufgeführt sind.
 2. Das Sekretariat übermittelt den Vertragsparteien jede nach Absatz 1 unterbreitete
 Liste so bald wie möglich nach ihrem Erhalt. Die Liste tritt 90 Tage nach dem Datum dieser Mitteilung als Teil des Anhangs III in Kraft. Nach Übermittlung dieser
 Liste kann jede Vertragspartei jederzeit durch eine an die Verwahrregierung gerichtete schriftliche Notifikation einen Vorbehalt in Bezug auf eine Art oder auf Teile
-der betreffenden Tiere oder Pflanzen oder auf daraus hergestellte Erzeugnisse machen, und solange ein derartiger Vorbehalt nicht zurückgezogen wird, wird der be15
-
-0.453
-
-Natur- und Heimatschutz
-
-treffende Staat im Hinblick auf den Handel mit der betreffenden Art oder mit Teilen
+der betreffenden Tiere oder Pflanzen oder auf daraus hergestellte Erzeugnisse machen, und solange ein derartiger Vorbehalt nicht zurückgezogen wird, wird der betreffende Staat im Hinblick auf den Handel mit der betreffenden Art oder mit Teilen
 der betreffenden Tiere oder Pflanzen oder mit daraus hergestellten Erzeugnissen wie
 ein Staat behandelt, der nicht Vertragspartei ist.
 3. Eine Vertragspartei, welche die Aufnahme einer Art in Anhang III veranlasst hat,
@@ -889,6 +881,12 @@ kann diese Art jederzeit durch eine an das Sekretariat gerichtete Notifikation a
 Anhang III herausnehmen; das Sekretariat teilt die Herausnahme allen Vertragsparteien mit. Der Rückzug wird 30 Tage nach dem Datum dieser Mitteilung wirksam.
 4. Eine Vertragspartei, die nach Absatz 1 eine Liste unterbreitet, hat dem Sekretariat
 einen Abdruck aller innerstaatlichen Gesetze und anderen Rechtsvorschriften über
+15
+
+0.453
+
+Natur- und Heimatschutz
+
 den Schutz der betreffenden Arten mit den von ihr für zweckmässig gehaltenen oder
 vom Sekretariat erbetenen Auslegungen vorzulegen. Solange die betreffende Art in
 Anhang III aufgeführt ist, hat die Vertragspartei alle Änderungen der genannten
@@ -920,14 +918,7 @@ oder Anwendung des Übereinkommens ist durch Verhandlungen zwischen den
 streitenden Vertragsparteien beizulegen.
 2. Kann die Streitigkeit nicht nach Absatz 1 beigelegt werden, so können die Vertragsparteien sie im gegenseitigen Einvernehmen einem Schiedsgericht, insbesondere dem Haager Schiedshof, vorlegen; die Vertragsparteien, welche die Streitigkeit
 dem Schiedsgericht vorlegen, sind an den Schiedsspruch gebunden.
-16
-
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
-
 Art. XIX
-
-0.453
 
 Unterzeichnung
 
@@ -940,7 +931,14 @@ Ratifikation, Annahme, Genehmigung
 Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung. Die
 Ratifikations-, Annahme- oder Genehmigungsurkunden sind bei der Regierung der
 Schweizerischen Eidgenossenschaft zu hinterlegen, welche die Aufgabe der Verwahrregierung übernimmt.
+16
+
+Internationaler Handel mit
+gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
 Art. XXI4
+
+0.453
 
 Beitritt
 
@@ -963,6 +961,17 @@ Solche Organisationen üben ihr Stimmrecht nicht aus, wenn ihre Mitgliedstaaten 
 Stimmrecht selbst ausüben, und umgekehrt.
 6. Jede Bezugnahme auf «Vertragspartei» in dem in Artikel l Buchstabe h dieses
 Übereinkommens verwendeten Sinne sowie auf «Staat/Staaten» oder «Staat, der
+Vertragspartei» des Übereinkommens «ist»/«Staaten, die Vertragsparteien» des
+Übereinkommens «sind», ist so auszulegen, als schliesse sie eine Bezugnahme auf
+Organisationen der regionalen Wirtschaftsintegration ein, die für die Aushandlung,
+den Abschluss und die Anwendung internationaler Übereinkünfte über Angelegenheiten, zuständig sind, die in den Geltungsbereich dieses Übereinkommens fallen.
+Art. XXII
+
+Inkrafttreten
+
+1. Dieses Übereinkommen tritt 90 Tage nach Hinterlegung der zehnten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde bei der Verwahrregierung
+in Kraft.
+
 4
 
 Fassung gemäss Beschluss der Vertragsstaatenkonferenz vom 30. April 1983 in Gaborone, von der BVers genehmigt am 28. Sept. 1994 und in Kraft getreten für die Schweiz am
@@ -975,16 +984,6 @@ zu dieser Änderung am Schluss des vorliegenden Textes.
 
 Natur- und Heimatschutz
 
-Vertragspartei» des Übereinkommens «ist»/«Staaten, die Vertragsparteien» des
-Übereinkommens «sind», ist so auszulegen, als schliesse sie eine Bezugnahme auf
-Organisationen der regionalen Wirtschaftsintegration ein, die für die Aushandlung,
-den Abschluss und die Anwendung internationaler Übereinkünfte über Angelegenheiten, zuständig sind, die in den Geltungsbereich dieses Übereinkommens fallen.
-Art. XXII
-
-Inkrafttreten
-
-1. Dieses Übereinkommen tritt 90 Tage nach Hinterlegung der zehnten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde bei der Verwahrregierung
-in Kraft.
 2. Für jeden Staat, der das Übereinkommen nach Hinterlegung der zehnten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde ratifiziert, annimmt oder
 genehmigt oder ihm beitritt, tritt es 90 Tage nach Hinterlegung der Ratifikations-,
 Annahme-, Genehmigungs- oder Beitrittsurkunde durch diesen Staat in Kraft.
@@ -1019,26 +1018,27 @@ Verwahrregierung
 1. Die Urschrift dieses Übereinkommens, das in chinesischer, englischer, französischer, russischer und spanischer Sprache abgefasst ist, wobei jeder Wortlaut gleichermassen verbindlich ist, wird bei der Verwahrregierung hinterlegt; diese übermittelt allen Staaten, die es unterzeichnet oder Beitrittsurkunden hinterlegt haben,
 beglaubigte Abschriften.
 2. Die Verwahrregierung teilt allen Unterzeichnerstaaten und allen beitretenden
-Staaten sowie dem Sekretariat jede Unterzeichnung, jede Hinterlegung einer Ratifi18
-
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
-
-0.453
-
-kations-, Annahme-, Genehmigungs- oder Beitrittsurkunde, das Inkrafttreten des
+Staaten sowie dem Sekretariat jede Unterzeichnung, jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde, das Inkrafttreten des
 Übereinkommens, die Anmeldung und den Rückzug jedes Vorbehaltes und den
 Eingang jeder Kündigungsnotifikation mit.
 3. Sobald dieses Übereinkommen in Kraft getreten ist, übermittelt die Verwahrregierung dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift zur
 Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten
 Nationen5.
-Zu Urkund dessen haben die hierzu gehörig befugten Bevollmächtigten dieses Übereinkommen unterzeichnet.
-Geschehen zu Washington am dritten März tausendneunhundertdreiundsiebzig.
-(Es folgen die Unterschriften)
 
 5
 
+18
+
 SR 0.120
+
+Internationaler Handel mit
+gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+0.453
+
+Zu Urkund dessen haben die hierzu gehörig befugten Bevollmächtigten dieses Übereinkommen unterzeichnet.
+Geschehen zu Washington am dritten März tausendneunhundertdreiundsiebzig.
+(Es folgen die Unterschriften)
 
 19
 
@@ -1098,10 +1098,12 @@ Tees und konfektionierte Ware;
 
 Fassung gemäss der am 24. Juni 2010 in Kraft getretenen Änd. (AS 2010 3639).
 Bereinigt gemäss den zwischen 14. Okt. 2010 bis 25. Sept. 2012 in Kraft getretenen Änd.
-(AS 2012 5607) und den am 12. Juni 2013 in Kraft getretenen Änd. (AS 2013 3219).
+(AS 2012 5607), den am 12. Juni 2013 in Kraft getretenen Änd. (AS 2013 3219), den am
+12. Juni 2014 in Kraft getretenen Änd. (AS 2014 2481) und den am 5. Febr. 2015 in Kraft
+getretenen Änd. (AS 2015 4587).
 
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
+Internationaler Handel mit
+gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
 
 0.453
 
@@ -1119,8 +1121,7 @@ künstlich vermehrten Pflanzen der Gattung Opuntia Untergattung
 Opuntia und Selenicereus (Cactaceae), und
 f) fertige Produkte von Euphorbia antisyphilitica, die verpackt und versandfertig für den Einzelhandel sind;
 #5 Bezeichnet Stämme oder Holzblöcke, Bretter und Furnierblätter;
-#6 Bezeichnet Stämme oder Holzblöcke, Bretter und Furnierblätter sowie
-Sperrholz;
+#6 Bezeichnet Stämme oder Holzblöcke, Bretter und Furnierblätter sowie Sperrholz;
 #7 Bezeichnet Stämme oder Holzblöcke, Holzschnitzel, Pulver und Extrakte;
 #8 Bezeichnet unterirdische Teile (d.h. Wurzeln, Rhizome): ganz sowie Teile
 und pulverisiert;
@@ -1195,8 +1196,8 @@ Psittacidae
 
 0.453
 
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
+Internationaler Handel mit
+gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
 
 Reptilia
 SAURIA
@@ -1294,7 +1295,8 @@ Fauna (Tiere)
 Chordata
 Mammalia Säugetiere
 Artiodactyla Paarhufer
-Antilocapridae Gabelböcke (Pronghornantilopen)
+Antilocapridae Gabelböcke
+(Pronghornantilopen)
 Antilocapra americana
 (Nur die Populationen von Mexiko)
 Gabelbock, Gabelhornantilope
@@ -1303,16 +1305,13 @@ Addax nasomaculatus
 Addax oder Mendesantilope
 Ammotragus lervia
 Mähnenschaf
-Antilope cervicapra (Nepal)
+Antilope cervicapra (Nepal, Pakistan)
 Hirschziegenantilope, Sasin
 Bison bison athabascae
 Waldbison
-Bos gaurus7
-7
+Boselaphus tragocamelus (Pakistan)
 
 24
-
-Exemplare der domestizierten Form, bezeichnet als Bos frontalis, sind den Bestimmungen des Übereinkommens nicht unterstellt.
 
 0.453
 
@@ -1324,6 +1323,7 @@ Anhang II
 
 Anhang III
 
+Bos gaurus7
 Gaur
 Bos mutus8
 Wildyak oder Grunzochse
@@ -1341,14 +1341,14 @@ Budorcas taxicolor
 Takin
 Capra falconeri
 Schraubenziege, Markhor
-Capricornis milneedwardsii
-Chinesischer Serau
-Capricornis rubidus
+
+7
 8
 9
 
 25
 
+Exemplare der domestizierten Form, bezeichnet als Bos frontalis, sind den Bestimmungen des Übereinkommens nicht unterstellt.
 Exemplare der domestizierten Form, bezeichnet als Bos grunniens, sind den Bestimmungen des Übereinkommens nicht unterstellt.
 Exemplare der domestizierten Form, bezeichnet als Bubalus bubalis, sind den Bestimmungen des Übereinkommens nicht unterstellt.
 
@@ -1362,6 +1362,11 @@ Anhang II
 
 Anhang III
 
+Capra hircus aegagrus10 (Pakistan)
+Capra sibirica (Pakistan)
+Capricornis milneedwardsii
+Chinesischer Serau
+Capricornis rubidus
 Roter Serau
 Capricornis sumatraensis
 Serau
@@ -1375,17 +1380,12 @@ Cephalophus jentinki
 Jentink-Ducker
 Cephalophus ogilbyi
 Ogilby-Ducker, Fernando-Po-Ducker
-Cephalophus silvicultor
-Gelbrückenducker
-Cephalophus zebra
-Zebraducker
-Damaliscus pygargus pygargus
-Buntbock
-Gazella cuvieri
-Cuvier-Gazelle
-Gazella dorcas (Algeria, Tunisia)
-Dorcas-Gazelle
+
+10
+
 26
+
+Exemplare der domestizierten Form sind in den Bestimmungen des Übereinkommens nicht unterstellt.
 
 0.453
 
@@ -1395,6 +1395,19 @@ Anhang I
 
 Anhang II
 
+Anhang III
+
+Cephalophus silvicultor
+Gelbrückenducker
+Cephalophus zebra
+Zebraducker
+Damaliscus pygargus pygargus
+Buntbock
+Gazella benettii (Pakistan)
+Gazella cuvieri
+Cuvier-Gazelle
+Gazella dorcas (Algeria, Tunisia)
+Dorcas-Gazelle
 Gazella leptoceros
 Afrikanische Dünengazelle
 Hippotragus niger variani
@@ -1405,6 +1418,17 @@ Naemorhedus baileyi
 Goral (Waldziegenantilope)
 Naemorhedus caudatus
 Langschwanzgoral
+
+27
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
 Naemorhedus goral
 Goral
 Naemorhedus griseus
@@ -1417,18 +1441,6 @@ Oryx leucoryx
 Weisse Oryx
 Ovis ammon
 Asiatisches Wildschaf, Argali
-27
-
-Anhang III
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
 Ovis ammon hodgsonii
 Himalayaschaf
 Ovis ammon nigrimontana
@@ -1440,17 +1452,6 @@ Ovis orientalis ophion
 Zyprisches Mufflon
 Ovis vignei
 Urial
-Ovis vignei vignei
-Ladakschaf-Urial
-Pantholops hodgsonii
-Tschiru, Orongo oder Tibetantilope
-Philantomba monticola
-Blauböckchen
-Pseudoryx nghetinhensis
-Vu-Quang-Rind, Vietnamesisches Waldrind
-Rupicapra pyrenaica ornata
-Abruzzengemse
-Saiga borealis
 28
 
 Anhang III
@@ -1465,7 +1466,15 @@ Anhang II
 
 Anhang III
 
-Mongolische Saiga
+Ovis vignei vignei
+Ladakschaf-Urial
+Pantholops hodgsonii
+Tschiru, Orongo oder Tibetantilope
+Philantomba monticola
+Blauböckchen
+Pseudois nayaur (Pakistan)
+Pseudoryx nghetinhensis
+Vu-Quang-Rind, Vietnamesisches Waldrind
 Rupicapra pyrenaica ornata
 Abruzzengemse
 Saiga borealis
@@ -1477,16 +1486,6 @@ Vierhornantilope
 Camelidae Kamele
 Lama guanicoe
 Guanako
-Vicugna vicugna
-(Ausgenommen die Populationen von:
-Argentien [die Populationen der Provinzen
-Jujuy und Catamarca und die semi-captiven
-Populationen der Provincen von Jujuy, Salta,
-Catamarca, La Rioja und San Juan]; Bolivien
-[die ganze Population]; Chile [Population
-der Primera Región] Ecuador [die ganze Population] und Peru [die ganze Population])
-Vikunja
-Vicugna vicugna
 
 29
 
@@ -1500,20 +1499,22 @@ Anhang II
 
 Anhang III
 
-(Populationen von Argentinien10)
-[die Populationen der Provinzen Jujuy und
+Vicugna vicugna
+(Ausgenommen die Populationen von: Argentien [die Populationen der Provinzen Jujuy und
 Catamarca und die semi-captiven Populationen
-der Provinzen von Jujuy, Salta, Catamarca,
-La Rioja und San Juan]; Bolivien11 [die ganze
-Population]; Chile12 [Population der Primera
-Región]; Ecuador13 [die ganze Population]
-10
-
+der Provincen von Jujuy, Salta, Catamarca, La
+Rioja und San Juan]; Bolivien [die ganze Population]; Chile [Population der Primera Región]
+Ecuador [die ganze Population] und Peru [die
+ganze Population])
+Vikunja
+Vicugna vicugna
+(Populationen von Argentinien11) [die Populationen der Provinzen Jujuy und Catamarca und
+die semi-captiven Populationen der Provinzen
+von Jujuy, Salta, Catamarca, La Rioja und San
+Juan]; Bolivien12 [die ganze Population]; Chile13 [Population der Primera Región]; Ecuador14
+[die ganze Population] Peru15 [die ganze Population])
+Vikunja
 11
-
-12
-
-13
 
 30
 
@@ -1523,6 +1524,31 @@ sowie anderem Handwerksmaterial. Auf der Rückseite des Stoffs müssen das Logo,
 Conservación y Manejo de la Vicuña» sind, akzeptiert wurde, sowie an dessen Rand die Worte «VICUÑA – ARGENTINA» angebracht sein.
 Andere Erzeugnisse sind mit dem Logo und dem Wortlaut «VICUÑA – ARGENTINA – ARTESANIA» zu versehen.
 Alle übrigen Objekte sollen als Objekte von Tieren aus Anhang I angesehen werden und der Handel mit ihnen soll entsprechend geregelt werden.
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
+Cervidae Hirsche
+Axis calamianensis
+Calamian-Schweinshirsch
+
+12
+
+13
+
+14
+
+15
+
+31
+
 Population Boliviens (in Anhang II):
 Ausschliesslich zum Zweck des internationalen Handels mit: Wolle, die von lebenden Tieren geschoren wurde, und mit Stoff und daraus hergestellten Erzeugnissen, einschliesslich Luxus-Kunsthandwerk und gestrickte Artikel. Auf der Rückseite des Stoffs müssen das Logo angebracht sein, das von den Arealstaaten,
 welche Unterzeichner der «Convenio para la Conservación y Manejo de la Vicuña» sind, akzeptiert wurde, sowie an dessen Rand die Worte «VICUÑA –
@@ -1539,38 +1565,6 @@ Ausschliesslich zum Zweck des internationalen Handels mit: Wolle, die von lebend
 welche Unterzeichner der «Convenio para la Conservación y Manejo de la Vicuña» sind, akzeptiert wurde, sowie an dessen Rand die Worte «VICUÑA –
 ECUADOR». Andere Erzeugnisse sind mit dem Logo und dem Wortlaut «VICUÑA – ECUADOR – ARTESANIA» zu versehen.
 Alle übrigen Exemplare sollen als Exemplare von Tieren aus Anhang I angesehen werden und der Handel mit ihnen soll entsprechend geregelt werden.
-
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Peru14 [die ganze Population])
-Vikunja
-Cervidae Hirsche
-Axis calamianensis
-Calamian-Schweinshirsch
-Axis kuhlii
-Bawean-Schweinshirsch oder Kuhlhirsch
-Axis porcinus annamiticus
-Hinterindischer Schweinshirsch
-Blastocerus dichotomus
-Sumpfhirsch
-Cervus elaphus bactrianus
-Bucharahirsch
-Cervus elaphus barbarus (Algeria, Tunisia)
-Berberhirsch
-Cervus elaphus hanglu
-Kaschmir-Hirsch
-14
-
-31
-
 Population Perus (in Anhang II):
 Ausschliesslich zum Zweck des internationalen Handels mit Wolle, die von lebenden Tieren geschoren wurde, und Wolle, welche zum Zeitpunkt der neunten
 Konferenz der Mitgliedstaaten (Nov. 1994) am Lager war, umfassend 3249 kg, sowie aus solcher Wolle hergestelltem Stoff und Objekten, einschliesslich
@@ -1589,6 +1583,21 @@ Anhang II
 
 Anhang III
 
+Axis kuhlii
+Bawean-Schweinshirsch oder Kuhlhirsch
+Axis porcinus (Pakistan)
+(ausser der Subspecies, welche in Anhang I
+aufgelistet ist.)
+Axis porcinus annamiticus
+Hinterindischer Schweinshirsch
+Blastocerus dichotomus
+Sumpfhirsch
+Cervus elaphus bactrianus
+Bucharahirsch
+Cervus elaphus barbarus (Algeria, Tunisia)
+Berberhirsch
+Cervus elaphus hanglu
+Kaschmir-Hirsch
 Dama dama mesopotamica
 Mesopotamischer Damhirsch
 Hippocamelus spp.
@@ -1597,10 +1606,21 @@ Mazama temama cerasina (Guatemala)
 Guatemalensischer Roter Spiesshirsch
 Muntiacus crinifrons
 Schwarzer Muntjak
+32
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
 Muntiacus vuquangensis
 Riesenmuntjak
-Odocoileus virginianus mayensis
-(Guatemala)
+Odocoileus virginianus mayensis (Guatemala)
 Weisswedelhirsch (Unterart)
 Ozotoceros bezoarticus
 Pampashirsch
@@ -1612,40 +1632,13 @@ Rucervus duvaucelii
 Barasingha
 Rucervus eldii
 Leierhirsch
-32
-
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
-
-Anhang II
-
 Hippopotamidae Flusspferde
 Hexaprotodon liberiensis
 Zwergflusspferd
 Hippopotamus amphibius
 Flusspferd, Nilpferd
-Moschidae Moschustiere
-Moschus spp.
-(Nur die Populationen von Afghanistan, Bhutan,
-Indien, Myanmar, Nepal und Pakistan)
-Moschustiere
-Moschus spp.
-(Ausgenommen die Populationen von
-Afghanistan, Bhutan, Indien, Myanmar, Nepal
-und Pakistan)
-Moschustiere
-Suidae Schweine
-Babyrousa babyrussa
-Hirscheber
-Babyrousa bolabatuensis
-Babyrousa celebensis
 
 33
-
-Anhang III
 
 0.453
 
@@ -1655,13 +1648,39 @@ Anhang I
 
 Anhang II
 
-Anhang III
-
+Moschidae Moschustiere
+Moschus spp.
+(Nur die Populationen von Afghanistan, Bhutan,
+Indien, Myanmar, Nepal und Pakistan)
+Moschustiere
+Moschus spp.
+(Ausgenommen die Populationen von Afghanistan, Bhutan, Indien, Myanmar, Nepal und Pakistan)
+Moschustiere
+Suidae Schweine
+Babyrousa babyrussa
+Hirscheber
+Babyrousa bolabatuensis
+Babyrousa celebensis
 Babyrousa togeanensis
 Sus salvanius
 Zwergwildschwein
+
+34
+
+Anhang III
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
 Tayassuidae Pekaris
-Tayassuidae spp.15
+Tayassuidae spp.16
 Catagonus wagneri
 Chaco-Pekari
 Carnivora Raubtiere
@@ -1672,24 +1691,26 @@ Canidae Hunde
 Canis aureus (Indien)
 Goldschakal
 Canis lupus
-(Nur die Populationen von Bhutan, Indien,
-Nepal und Pakistan; ausgenommen die domestizierte Form und der Dingo, bezeichnet als
+(Nur die Populationen von Bhutan, Indien, Nepal
+und Pakistan; ausgenommen die domestizierte
+Form und der Dingo, bezeichnet als
 Canis lupus familiaris und Canis lupus dingo)
-15
+Wolf
 
-34
+16
+
+35
 
 Ausgenommen sind die Populationen von Pecari tajacu von Mexiko und den USA.
 
 0.453
 
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
 Anhang I
 
 Anhang II
 
-Wolf
 Canis lupus
 (Ausgenommen die Populationen von Bhutan,
 Indien, Nepal und Pakistan; ausgenommen die
@@ -1711,14 +1732,16 @@ Lycalopex griseus
 Argentinischer Graufuchs
 Lycalopex gymnocercus
 Pampasfuchs
+Speothos venaticus
+Waldhund
 
-35
+36
 
 Anhang III
 
 0.453
 
-Natur- und Heimatschutz
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
 
 Anhang I
 
@@ -1726,8 +1749,6 @@ Anhang II
 
 Anhang III
 
-Speothos venaticus
-Waldhund
 Vulpes bengalensis (Indien)
 Bengalfuchs
 Vulpes cana
@@ -1745,20 +1766,24 @@ Eupleres goudotii
 Fanaluk, Ameisenschleichkatze
 Fossa fossana
 Fanaloka
+Felidae Katzen
+Felidae spp.17
 
-36
+17
+
+37
+
+Exemplare der domestizierten Form sind den Bestimmungen des Übereinkommens nicht unterstellt.
 
 0.453
 
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
 Anhang I
 
 Anhang II
 
-Felidae Katzen
-Felidae spp.16
-Acinonyx jubatus17
+Acinonyx jubatus18
 Gepard
 Caracal caracal
 (Nur die Population von Asien)
@@ -1775,22 +1800,25 @@ Leopardus pardalis
 Ozelot
 Leopardus tigrinus
 Zwergtigerkatze
-16
-17
 
-37
+18
 
-Exemplare der domestizierten Form sind den Bestimmungen des Übereinkommens nicht unterstellt.
+38
+
 Es sind folgende jährlichen Exportquoten für lebende Tiere und Jagdtrophäen festgelegt worden:
 – Botsuana
-5 – Namibia 150 – Simbabwe 50
+5
+– Namibia
+150
+– Simbabwe
+50
 Der Handel dieser Exemplare unterliegt den Bestimmungen von Artikel III des Übereinkommens.
 
 Anhang III
 
 0.453
 
-Natur- und Heimatschutz
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
 
 Anhang I
 
@@ -1817,7 +1845,7 @@ Indische Bengal- oder Leopardkatze
 Prionailurus planiceps
 Flachkopfkatze
 
-38
+39
 
 Anhang II
 
@@ -1825,7 +1853,7 @@ Anhang III
 
 0.453
 
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
 Anhang I
 
@@ -1843,52 +1871,16 @@ Costa-Rica-Puma
 Puma concolor couguar
 Ostamerikanischer Puma
 Puma yagouaroundi
-(Nur die Populationen von Mittel- und
-Nordamerika)
+(Nur die Populationen von Mittel- und Nordamerika)
 Wieselkatze
 Uncia uncia
 Schneeleopard
 Herpestidae Mungos
-Herpestes edwardsi (Indien)
+Herpestes edwardsi (Indien, Pakistan)
 Indischer Mungo
 Herpestes fuscus (Indien)
 Kurzschwanz-Manguste
-Herpestes javanicus auropunctatus
-(Indien)
-Goldstaub-Manguste
-39
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Herpestes smithii (Indien)
-Indische Rotmanguste
-Herpestes urva (Indien)
-Krabben-Manguste
-Herpestes vitticollis (Indien)
-Goldstaub-Manguste
-Hyaenidae Aardwolf
-Proteles cristata (Botsuana)
-Erdwolf
-Mephitidae Stinktiere
-Conepatus humboldtii
-Patagonischer Skunk
-Mustelidae Marder
-Lutrinae Otter
-Lutrinae spp.
-Aonyx capensis microdon
-(Nur die Populationen von Kamerun
-und Nigeria)
-Kleinkrallenotter
-Enhydra lutris nereis
-Südlicher Seeotter
+Herpestes javanicus (Pakistan)
 
 40
 
@@ -1902,6 +1894,42 @@ Anhang II
 
 Anhang III
 
+Herpestes javanicus auropunctatus
+Goldstaub-Manguste (Indien)
+Herpestes smithii (Indien)
+Indische Rotmanguste
+Herpestes urva (Indien)
+Krabben-Manguste
+Herpestes vitticollis (Indien)
+Goldstaub-Manguste
+Hyaenidae Aardwolf
+Hyaena hyaena (Pakistan)
+Proteles cristata (Botsuana)
+Erdwolf
+Mephitidae Stinktiere
+Conepatus humboldtii
+Patagonischer Skunk
+Mustelidae Marder
+Lutrinae Otter
+Lutrinae spp.
+
+41
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
+Aonyx capensis microdon
+(Nur die Populationen von Kamerun und Nigeria)
+Kleinkrallenotter
+Enhydra lutris nereis
+Südlicher Seeotter
 Lontra felina
 Meerotter
 Lontra longicaudis
@@ -1918,18 +1946,11 @@ Eira barbara (Honduras)
 Tayra
 Galictis vittata (Costa Rica)
 Grossgrison
-Martes flavigula (Indien)
-Buntmarder
-Martes foina intermedia (Indien)
-Unterart des Steinmarders
-Martes gwatkinsii (Indien)
-Charsa
-
-41
+42
 
 0.453
 
-Natur- und Heimatschutz
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
 
 Anhang I
 
@@ -1937,6 +1958,12 @@ Anhang II
 
 Anhang III
 
+Martes flavigula (Indien)
+Buntmarder
+Martes foina intermedia (Indien)
+Unterart des Steinmarders
+Martes gwatkinsii (Indien)
+Charsa
 Mellivora capensis (Botsuana)
 Honigdachs
 Mustela altaica (Indien)
@@ -1952,17 +1979,12 @@ Sibirisches Feuerwiesel
 Odobenidae Walross
 Odobenus rosmarus (Canada)
 Walross
-Otariidae Ohrenrobben
-Arctocephalus spp.
-Südliche Seebären
-Arctocephalus townsendi
-Guadalupe-Seebär
 
-42
+43
 
 0.453
 
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
 Anhang I
 
@@ -1970,6 +1992,11 @@ Anhang II
 
 Anhang III
 
+Otariidae Ohrenrobben
+Arctocephalus spp.
+Südliche Seebären
+Arctocephalus townsendi
+Guadalupe-Seebär
 Phocidae Hundsrobben
 Mirounga leonina
 Südlicher See-Elefant
@@ -1986,47 +2013,6 @@ Nasua nasua solitaria (Uruguay)
 Nasenbär (Unterart)
 Potos flavus (Honduras)
 Wickelbär
-Ursidae Bären
-Ursidae spp.
-Ailuropoda melanoleuca
-Grosser Panda, Bambusbär
-Helarctos malayanus
-Malayenbär
-43
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Melursus ursinus
-Lippenbär
-Tremarctos ornatus
-Brillenbär
-Ursus arctos
-(Nur die Populationen von Bhutan, China,
-Mexiko und der Mongolei)
-Braunbär
-Ursus arctos isabellinus
-Isabell-Braunbär
-Ursus thibetanus
-Kragenbär
-Viverridae Schleichkatzen
-Arctictis binturong (Indien)
-Binturong
-Civettictis civetta (Botsuana)
-Afrikanische Zibethkatze
-Cynogale bennettii
-Mampalon oder Otterzivette
-Hemigalus derbyanus
-Bänderroller
-Paguma larvata (Indien)
-Larvenroller
 44
 
 0.453
@@ -2039,6 +2025,46 @@ Anhang II
 
 Anhang III
 
+Ursidae Bären
+Ursidae spp.
+Ailuropoda melanoleuca
+Grosser Panda, Bambusbär
+Helarctos malayanus
+Malayenbär
+Melursus ursinus
+Lippenbär
+Tremarctos ornatus
+Brillenbär
+Ursus arctos
+(Nur die Populationen von Bhutan, China, Mexiko und der Mongolei)
+Braunbär
+Ursus arctos isabellinus
+Isabell-Braunbär
+Ursus thibetanus
+Kragenbär
+Viverridae Schleichkatzen
+Arctictis binturong (Indien)
+Binturong
+45
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
+Civettictis civetta (Botsuana)
+Afrikanische Zibethkatze
+Cynogale bennettii
+Mampalon oder Otterzivette
+Hemigalus derbyanus
+Bänderroller
+Paguma larvata (Indien)
+Larvenroller
 Paradoxurus hermaphroditus (Indien)
 Flecken-Musang
 Paradoxurus jerdoni (Indien)
@@ -2053,24 +2079,24 @@ Viverra zibetha (Indien)
 Indien-Zibethkatze
 Viverricula indica (Indien)
 Indische Kleinzibethkatze
-Cetacea Wale
-CETACEA spp.18
-Balaenidae Glattwale
-Balaena mysticetus
-Grönlandwal
 
-18
-
-45
-
-Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare aus dem Schwarzen Meer der Art Tursiops truncatus ist eine Nullquote festgelegt worden.
+46
 
 0.453
 
-Natur- und Heimatschutz
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
 
 Anhang I
 
+Anhang II
+
+Anhang III
+
+Cetacea Wale
+CETACEA spp.19
+Balaenidae Glattwale
+Balaena mysticetus
+Grönlandwal
 Eubalaena spp.
 Glattwale
 Balaenopteridae Bartenwale
@@ -2084,6 +2110,19 @@ Balaenoptera borealis
 Seiwal
 Balaenoptera edeni
 Brydewal
+
+19
+
+47
+
+Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare aus dem Schwarzen Meer der Art Tursiops truncatus ist eine Nullquote festgelegt worden.
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
 Balaenoptera musculus
 Blauwal
 Balaenoptera omurai
@@ -2091,8 +2130,19 @@ Balaenoptera physalus
 Finnwal
 Megaptera novaeangliae
 Buckelwal
+Delphinidae Eigentliche Delfine
+Orcaella brevirostris
+Irrawaddy-Delfin
+Orcaella heinsohni
+Sotalia spp.
+Südamerikanische Brackwasserdelfine, Toninas
+Sousa spp.
+Altwelt-Brackwasserdelfine
+Eschrichtiidae Grauwale
+Eschrichtius robustus
+Grauwal
 
-46
+48
 
 Anhang II
 
@@ -2104,18 +2154,6 @@ Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. �
 
 Anhang I
 
-Delphinidae Eigentliche Delfine
-Orcaella brevirostris
-Irrawaddy-Delfin
-Orcaella heinsohni
-Sotalia spp.
-Südamerikanische Brackwasserdelfine,
-Toninas
-Sousa spp.
-Altwelt-Brackwasserdelfine
-Eschrichtiidae Grauwale
-Eschrichtius robustus
-Grauwal
 Iniidae
 Lipotes vexillifer
 Chinesischer Flussdelfin
@@ -2125,22 +2163,6 @@ Zwergglattwal
 Phocoenidae Schweinswale
 Neophocaena phocaenoides
 Indischer Schweinswal
-47
-
-Anhang II
-
-Anhang III
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
 Phocoena sinus
 Pazifischer Hafenschweinswal
 Physeteridae Pottwale
@@ -2152,47 +2174,9 @@ Indische Flussdelfine
 Ziphiidae Schnabelwale
 Berardius spp.
 Schwarzwale
-Hyperoodon spp.
-Schnabelwale
-Chiroptera Flattertiere
-Phyllostomidae Blattnasen
-Platyrrhinus lineatus (Uruguay)
-Pteropodidae Flughunde
-Acerodon spp.
-Flughunde
-
-48
-
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
+49
 
 Anhang II
-
-Acerodon jubatus
-Luzon-Flughund
-Pteropus spp.
-(ausgenommen Pteropus brunneus)
-Flughunde
-Pteropus insularis
-Truk-Flughund
-Pteropus loochoensis
-Pteropus mariannus
-Marianen-Flughund
-Pteropus molossinus
-Ponape-Flughund
-Pteropus pelewensis
-Pteropus pilosus
-Palau-Flughund
-Pteropus samoensis
-Samoa-Flughund
-Pteropus tonganus
-Tonga-Flughund
-Pteropus ualanus
-
-49
 
 Anhang III
 
@@ -2206,6 +2190,47 @@ Anhang II
 
 Anhang III
 
+Hyperoodon spp.
+Schnabelwale
+Chiroptera Flattertiere
+Phyllostomidae Blattnasen
+Platyrrhinus lineatus (Uruguay)
+Pteropodidae Flughunde
+Acerodon spp.
+Flughunde
+Acerodon jubatus
+Luzon-Flughund
+Pteropus spp.
+(ausgenommen Pteropus brunneus)
+Flughunde
+Pteropus insularis
+Truk-Flughund
+Pteropus loochoensis
+Pteropus mariannus
+Marianen-Flughund
+
+50
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
+Pteropus molossinus
+Ponape-Flughund
+Pteropus pelewensis
+Pteropus pilosus
+Palau-Flughund
+Pteropus samoensis
+Samoa-Flughund
+Pteropus tonganus
+Tonga-Flughund
+Pteropus ualanus
 Pteropus yapensis
 Cingulata Gürteltiere, gepanzerte Nebengelenktiere
 Dasypodidae Gürteltiere
@@ -2213,7 +2238,20 @@ Cabassous centralis (Costa Rica)
 Mittelam. Nacktschwanzgürteltier
 Cabassous tatouay (Uruguay)
 Nacktschwanzgürteltier
-Chaetophractus nationi19
+
+51
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
+Chaetophractus nationi20
 Anden-Borstengürteltier
 Priodontes maximus
 Riesengürteltier
@@ -2223,9 +2261,16 @@ Sminthopsis longicaudata
 Langschwanz-Schmalfussbeutelmaus
 Sminthopsis psammophila
 Grosse Wüsten-Schmalfussbeutelmaus
-19
+Diprotodontia
+Macropodidae Känguruhs
+Dendrolagus inustus
+Braunes Baumkänguruh
+Dendrolagus ursinus
+Bärenbaumkänguruh
 
-50
+20
+
+52
 
 Es wurde eine jährliche Nullquote festgelegt. Alle Exemplare sind als Anhang-I-Exemplare zu betrachten und sind den entsprechenden Bestimmungen zu
 unterstellen.
@@ -2238,15 +2283,6 @@ Anhang I
 
 Anhang II
 
-Thylacinidae Beutelwölfe
-Thylacinus cynocephalus p.e.
-Beutelwolf
-Diprotodontia
-Macropodidae Känguruhs
-Dendrolagus inustus
-Braunes Baumkänguruh
-Dendrolagus ursinus
-Bärenbaumkänguruh
 Lagorchestes hirsutus
 Zottelhasenkänguruh
 Lagostrophus fasciatus
@@ -2259,7 +2295,12 @@ Südlicher Wollkuskus
 Phalanger mimicus
 Phalanger orientalis
 Wollkuskus
-51
+Spilocuscus kraemeri
+Spilocuscus maculatus
+Tüpfelkuskus
+Spilocuscus papuensis
+
+53
 
 Anhang III
 
@@ -2271,10 +2312,6 @@ Anhang I
 
 Anhang II
 
-Spilocuscus kraemeri
-Spilocuscus maculatus
-Tüpfelkuskus
-Spilocuscus papuensis
 Potoroidae Rattenkänguruhs
 Bettongia spp.
 Bürstenkänguruhs
@@ -2288,8 +2325,11 @@ Borstenkaninchen
 Romerolagus diazi
 Mexikanisches Vulkankaninchen
 Monotremata Kloakentiere
+Tachyglossidae Schnabeligel
+Zaglossus spp.
+Langschnabeligel
 
-52
+54
 
 Anhang III
 
@@ -2303,9 +2343,6 @@ Anhang II
 
 Anhang III
 
-Tachyglossidae Schnabeligel
-Zaglossus spp.
-Langschnabeligel
 Peramelemorphia Nasenbeutler
 Peramelidae Nasenbeutler
 Perameles bougainville
@@ -2315,16 +2352,18 @@ Macrotis lagotis
 Grosser Kaninchennasenbeutler
 Perissodactyla Unpaarhufer
 Equidae Pferde
-Equus africanus20
+Equus africanus21
 Afrikanischer Wildesel
 Equus grevyi
 Grevyzebra
 Equus hemionus
 Asiatischer Wildesel
+Equus hemionus hemionus
+Mongolischer Wildesel
 
-20
+21
 
-53
+55
 
 Exemplare der domestizierten Form, bezeichnet als Equus asinus, sind den Bestimmungen des Übereinkommens nicht unterstellt.
 
@@ -2338,8 +2377,6 @@ Anhang II
 
 Anhang III
 
-Equus hemionus hemionus
-Mongolischer Wildesel
 Equus hemionus khur
 Khur (Indischer Wildesel)
 Equus kiang
@@ -2352,14 +2389,15 @@ Equus zebra zebra
 Kap-Bergzebra
 Rhinocerotidae Nashörner
 Rhinocerotidae spp.
-Ceratotherium simum simum21
-(Nur die Populationen von Südafrika und
-Swasiland)
+Ceratotherium simum simum22
+(Nur die Populationen von Südafrika und Swasiland)
 Weisses Nashorn, Breitmaulnashorn
+Tapiridae Tapir
+Tapiridae spp.
 
-21
+22
 
-54
+56
 
 Betrifft nur den internationalen Handel mit lebenden Tieren an geeignete und akzeptierbare Einrichtungen sowie mit Jagdtrophäen. Alle anderen Exemplare
 sind als Anhang-I-Exemplare zu betrachten und sind den entsprechenden Bestimmungen zu unterstellen.
@@ -2374,24 +2412,23 @@ Anhang II
 
 Anhang III
 
-Tapiridae Tapir
-Tapiridae spp.
 Tapirus terrestris
 Flachland- oder Amerikanischer Tapir
 Pholidota Schuppentiere
 Manidae Schuppentiere
-Manis spp.22
+Manis spp.23
 Pilosa Zahnarme
 Bradypodidae Dreizehenfaultiere
+Bradypus pygmaeus
 Bradypus variegates
 Bolivianisches Dreizehenfaultier
 Megalonychidae Zweizehenfaultiere
 Choloepus hoffmanni (Costa Rica)
 Weisskopf-Zweizehenfaultier
 
-22
+23
 
-55
+57
 
 Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare der Arten Manis crassicaudata, Manis javanica und
 Manis pentadactyla ist eine Nullquote festgelegt worden.
@@ -2426,9 +2463,7 @@ Ateles geoffroyi panamensis
 Panama-Klammeraffe
 Brachyteles arachnoides
 Spinnenaffe
-Brachyteles hypoxanthus
-Nördliche Spinnenaffen
-56
+58
 
 0.453
 
@@ -2436,6 +2471,8 @@ Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. �
 
 Anhang I
 
+Brachyteles hypoxanthus
+Nördliche Spinnenaffen
 Oreonax flavicauda
 Gelbschwanzwollaffe
 Cebidae Kapuzinerartige Neuweltaffen
@@ -2455,11 +2492,8 @@ Saguinus leucopus
 Weissfussäffchen
 Saguinus martinsi
 Martin-Tamarin
-Saguinus oedipus
-Lisztäffchen
-Saimiri oerstedii
-Gelbes Totenkopfäffchen
-57
+
+59
 
 Anhang II
 
@@ -2471,8 +2505,10 @@ Natur- und Heimatschutz
 
 Anhang I
 
-Anhang II
-
+Saguinus oedipus
+Lisztäffchen
+Saimiri oerstedii
+Gelbes Totenkopfäffchen
 Cercopithecidae Meerkatzenverwandte, Altweltaffen
 Cercocebus galeritus
 Tana-Haubenmangabe
@@ -2490,68 +2526,6 @@ Nasalis larvatus
 Nasenaffe
 Piliocolobus kirkii
 Sansibarstummelaffe (Kirk’s Colobus)
-Piliocolobus rufomitratus
-Rotkopfstummelaffe (Roter Colobus)
-Presbytis potenziani
-Mentawilangur
-Pygathrix spp.
-Kleideraffe
-58
-
-Anhang III
-
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
-
-Rhinopithecus spp.
-Semnopithecus ajax
-Semnopithecus dussumieri
-Semnopithecus entellus
-Hulman
-Semnopithecus hector
-Semnopithecus hypoleucos
-Semnopithecus priam
-Semnopithecus schistaceus
-Simias concolor
-Trachypithecus geei
-Goldlangur
-Trachypithecus pileatus
-Schopflangur
-
-59
-
-Anhang II
-
-Anhang III
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Trachypithecus shortridgei
-Cheirogaleidae Katzenmakis
-Cheirogaleidae spp.
-Daubentoniidae Fingertiere
-Daubentonia madagascariensis
-Fingertier
-Hominidae Menschenaffen
-Gorilla beringei
-Östlicher Gorilla
-Gorilla gorilla
-Westlicher Gorilla
-Pan spp.
-Schimpansen
-Pongo abelii
-Sumatra-Orang-Utan
-Pongo pygmaeus
-Borneo-Orang-Utan
-Hylobatidae Gibbons
-Hylobatidae spp.
 
 60
 
@@ -2565,24 +2539,22 @@ Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. �
 
 Anhang I
 
-Indriidae Indriartige
-Indriidae spp.
-Lemuridae Lemurenartige
-Lemuridae spp.
-Lepilemuridae Wieselmakis
-Lepilemuridae spp.
-Lorisidae Loris
-Nycticebus spp.
-Plumploris
-Pithecidae Sakis und Uakaris
-Cacajao spp.
-Uakaris, Kurzschwanzaffen
-Chiropotes albinasus
-Weissnasensaki
-Proboscidea Rüsseltiere
-Elephantidae Elefanten
-Elephas maximus
-Asiatischer (Indischer) Elefant
+Piliocolobus rufomitratus
+Rotkopfstummelaffe (Roter Colobus)
+Presbytis potenziani
+Mentawilangur
+Pygathrix spp.
+Kleideraffe
+Rhinopithecus spp.
+Semnopithecus ajax
+Semnopithecus dussumieri
+Semnopithecus entellus
+Hulman
+Semnopithecus hector
+Semnopithecus hypoleucos
+Semnopithecus priam
+Semnopithecus schistaceus
+
 61
 
 Anhang II
@@ -2595,40 +2567,83 @@ Natur- und Heimatschutz
 
 Anhang I
 
+Simias concolor
+Trachypithecus geei
+Goldlangur
+Trachypithecus pileatus
+Schopflangur
+Trachypithecus shortridgei
+Cheirogaleidae Katzenmakis
+Cheirogaleidae spp.
+Daubentoniidae Fingertiere
+Daubentonia madagascariensis
+Fingertier
+Hominidae Menschenaffen
+Gorilla beringei
+Östlicher Gorilla
+Gorilla gorilla
+Westlicher Gorilla
+Pan spp.
+Schimpansen
+62
+
 Anhang II
 
 Anhang III
 
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Pongo abelii
+Sumatra-Orang-Utan
+Pongo pygmaeus
+Borneo-Orang-Utan
+Hylobatidae Gibbons
+Hylobatidae spp.
+Indriidae Indriartige
+Indriidae spp.
+Lemuridae Lemurenartige
+Lemuridae spp.
+Lepilemuridae Wieselmakis
+Lepilemuridae spp.
+Lorisidae Loris
+Nycticebus spp.
+Plumploris
+
+63
+
+Anhang II
+
+Anhang III
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Pithecidae Sakis und Uakaris
+Cacajao spp.
+Uakaris, Kurzschwanzaffen
+Chiropotes albinasus
+Weissnasensaki
+Proboscidea Rüsseltiere
+Elephantidae Elefanten
+Elephas maximus
+Asiatischer (Indischer) Elefant
 Loxodonta africana
-(Ausgenommen die Populationen von
-Botsuana, Namibia, Südafrika und Simbabwe)
-Afrikanischer Elefant
-Loxodonta africana
-(Nur die Populationen von Botsuana,
-Namibia, Südafrika und Simbabwe)23
+(Ausgenommen die Populationen von Botsuana,
+Namibia, Südafrika und Simbabwe)
 Afrikanischer Elefant
 
-23
+64
 
-62
+Anhang II
 
-Ausschliesslich für die Gewährung des Handels mit:
-a) Jagdtrophäen für nicht-gewerbliche Zwecke;
-b) nden Tieren nach angemessenen und akzeptierbaren Bestimmungsorten, gemäss Resolution Conf. 11.20, für Simbabwe und Botsuana und für In-situArtenschutzprojekte für Namibia und Südafrika;
-c) Häuten;
-d) Haaren;
-e) Lederprodukten für gewerbliche oder nicht-gewerbliche Zwecke für Botsuana, Namibia und Südafrika und für nicht-gewerbliche Zwecke für Simbabwe;
-f) individuell markierten und zertifizierten Ekipas, fertig verarbeitet zu Schmuckstücken für nicht-gewerbliche Zwecke für Namibia, und Elfenbeinschnitzereien für nicht-gewerbliche Zwecke für Simbabwe;
-g) reregistriertem Rohelfenbein (für Botsuana und Namibia, Südafrika und Simbabwe ganze Stosszähne und Stosszahnteile) unter folgenden Voraussetzungen:
-i.) nur aus registrierten Lagerbeständen in Besitz der jeweiligen Regierung aus dem jeweiligen Land (mit Ausnahme von beschlagnahmtem Elfenbein
-und von Elfenbein unbekannter Herkunft),
-ii.) nur an Handelspartner, die nach Überprüfung durch das Sekretariat in Abstimmung mit dem Ständigen Ausschuss nachweislich über ausreichende
-innerstaatliche Rechtsvorschriften und Handelskontrollen verfügen, mit denen sichergestellt wird, dass eingeführtes Elfenbein nicht wieder
-ausgeführt wird, sowie sämtliche Bestimmungen der Entschliessung Conf.10.10 (Rev.CoP 14) über die heimische Fertigung und den Handel
-angewandt werden,
-iii.) nicht bevor das Sekretariat die vorgesehenen Einfuhrländer und die registrierten Lagerbestände in Besitz der jeweiligen Regierung überprüft hat,
-iv.) Rohelfenbein gemäss dem an der 12. Vertragsstaatenkonferenz vereinbarten, bedingten Verkauf von registrierten Lagerbeständen in Besitz der
-jeweiligen Regierung von 20 000 kg (Botsuana), 10 000 kg (Namibia) und 30 000 kg (Südafrika),
+Anhang III
 
 0.453
 
@@ -2640,37 +2655,38 @@ Anhang II
 
 Anhang III
 
-Rodentia Nagetiere
-Chinchillidae Hasenmäuse
-Chinchilla spp.24
-Chinchillas
-Cuniculidae Pakas
-Cuniculus paca (Honduras)
-Paka
-Dasyproctidae Agutis
-Dasyprocta punctata (Honduras)
-Mittelamerikanischer Aguti
-
-v.)
-
+Loxodonta africana
+(Nur die Populationen von Botsuana, Namibia,
+Südafrika und Simbabwe)24
+Afrikanischer Elefant
 24
 
-63
+65
 
-Elfenbein im Besitz der jeweiligen Regierung, zusätzlich zu den an der 12. Vertragsstaatenkonferenz vereinbarten Mengen von Botsuana, Namibia,
+Ausschliesslich für die Gewährung des Handels mit:
+a) Jagdtrophäen für nicht-gewerbliche Zwecke;
+b) lebenden Tieren nach angemessenen und akzeptierbaren Bestimmungsorten, gemäss Resolution Conf. 11.20, für Simbabwe und Botsuana und für In-situArtenschutzprojekte für Namibia und Südafrika;
+c) Häuten;
+d) Haaren;
+e) Lederprodukten für gewerbliche oder nicht-gewerbliche Zwecke für Botsuana, Namibia und Südafrika und für nicht-gewerbliche Zwecke für Simbabwe;
+f) individuell markierten und zertifizierten Ekipas, fertig verarbeitet zu Schmuckstücken für nicht-gewerbliche Zwecke für Namibia, und Elfenbeinschnitzereien für nicht-gewerbliche Zwecke für Simbabwe;
+g) reregistriertem Rohelfenbein (für Botsuana und Namibia, Südafrika und Simbabwe ganze Stosszähne und Stosszahnteile) unter folgenden Voraussetzungen:
+i)
+nur aus registrierten Lagerbeständen in Besitz der jeweiligen Regierung aus dem jeweiligen Land (mit Ausnahme von beschlagnahmtem Elfenbein
+und von Elfenbein unbekannter Herkunft),
+ii) nur an Handelspartner, die nach Überprüfung durch das Sekretariat in Abstimmung mit dem Ständigen Ausschuss nachweislich über ausreichende
+innerstaatliche Rechtsvorschriften und Handelskontrollen verfügen, mit denen sichergestellt wird, dass eingeführtes Elfenbein nicht wieder
+ausgeführt wird, sowie sämtliche Bestimmungen der Entschliessung Conf.10.10 (Rev.CoP 14) über die heimische Fertigung und den Handel
+angewandt werden,
+iii) nicht bevor das Sekretariat die vorgesehenen Einfuhrländer und die registrierten Lagerbestände in Besitz der jeweiligen Regierung überprüft hat,
+iv) Rohelfenbein gemäss dem an der 12. Vertragsstaatenkonferenz vereinbarten, bedingten Verkauf von registrierten Lagerbeständen in Besitz der jeweiligen Regierung von 20 000 kg (Botsuana), 10 000 kg (Namibia) und 30 000 kg (Südafrika),
+v) Elfenbein im Besitz der jeweiligen Regierung, zusätzlich zu den an der 12. Vertragsstaatenkonferenz vereinbarten Mengen von Botsuana, Namibia,
 Südafrika und Simbabwe, welches bis zum 31. Jan. 2007 registriert und vom Sekretariat kontrolliert worden ist, zusammen gehandelt und versandt
 mit dem Elfenbein gemäss obigem Buchstaben g) iv),
-vi.) der Erlös aus dem Handel wird ausschliesslich verwendet zum Schutz der Elefanten und für Programme zum Schutz und zur Entwicklung der
+vi) der Erlös aus dem Handel wird ausschliesslich verwendet zum Schutz der Elefanten und für Programme zum Schutz und zur Entwicklung der
 Bevölkerung in Gebieten oder angrenzend an Gebiete, die von Elefanten besiedelt werden, und
-vii.) die zusätzlichen Mengen, festgelegt in obigem Buchstaben g) v.), sollen nur gehandelt werden, nachdem der Ständige Ausschuss übereingekommen
+vii) die zusätzlichen Mengen, festgelegt in obigem Buchstaben g) v.), sollen nur gehandelt werden, nachdem der Ständige Ausschuss übereingekommen
 ist, dass die oben aufgelisteten Bedingungen erfüllt sind; und
-h) nach der 14. Vertragsstaatenkonferenz soll kein weiterer Vorschlag für einen bewilligten Handel von Elfenbein von Populationen aus Anhang II
-eingereicht werden bis neun Jahre nach dem Datum des einmaligen Verkaufs gemäss den Buchstaben g) i.), g) ii.), g) iii.), g) vi.) und g) vii.). Zusätzlich
-sollen solche weiteren Vorschläge gemäss den Entscheidungen 14.77 und 14.88 behandelt werden.
-Auf Vorschlag des Sekretariats kann der Ständige Ausschuss beschliessen, den Handel teilweise oder ganz einzustellen, wenn die Aus- oder Einfuhrländer
-gegen die Vorschriften verstossen oder wenn sich der Handel nachweislich negativ auf die Elefantenpopulationen auswirkt.
-Alle anderen Exemplare sind als Anhang-I-Exemplare zu betrachten und sind den entsprechenden Bestimmungen zu unterstellen.
-Exemplare der domestizierten Form sind den Bestimmungen des Übereinkommens nicht unterstellt.
 
 0.453
 
@@ -2682,10 +2698,45 @@ Anhang II
 
 Anhang III
 
+Rodentia Nagetiere
+Chinchillidae Hasenmäuse
+Chinchilla spp.25
+Chinchillas
+Cuniculidae Pakas
+Cuniculus paca (Honduras)
+Paka
+Dasyproctidae Agutis
+Dasyprocta punctata (Honduras)
+Mittelamerikanischer Aguti
 Erethizontidae Baumstachler
 Sphiggurus mexicanus (Honduras)
 Mittelamerikanischer Greifstachler
-Sphiggurus spinosus (Uruguay)
+
+h)
+
+25
+
+66
+
+nach der 14. Vertragsstaatenkonferenz soll kein weiterer Vorschlag für einen bewilligten Handel von Elfenbein von Populationen aus Anhang II
+eingereicht werden bis neun Jahre nach dem Datum des einmaligen Verkaufs gemäss den Buchstaben g) i.), g) ii.), g) iii.), g) vi.) und g) vii.). Zusätzlich
+sollen solche weiteren Vorschläge gemäss den Entscheidungen 14.77 und 14.88 behandelt werden.
+Auf Vorschlag des Sekretariats kann der Ständige Ausschuss beschliessen, den Handel teilweise oder ganz einzustellen, wenn die Aus- oder Einfuhrländer
+gegen die Vorschriften verstossen oder wenn sich der Handel nachweislich negativ auf die Elefantenpopulationen auswirkt.
+Alle anderen Exemplare sind als Anhang-I-Exemplare zu betrachten und sind den entsprechenden Bestimmungen zu unterstellen.
+Exemplare der domestizierten Form sind den Bestimmungen des Übereinkommens nicht unterstellt.
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
+Sphiggurus (Uruguay)
 Spitzgreifstachler
 Muridae Mäuseartige
 Leporillus conditor
@@ -2703,12 +2754,14 @@ Marmota caudata (Indien)
 Langschwänziges Murmeltier
 Marmota himalayana (Indien)
 Himalaya-Murmeltier
+Ratufa spp.
+Riesenhörnchen
 
-64
+67
 
 0.453
 
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
 Anhang I
 
@@ -2716,8 +2769,6 @@ Anhang II
 
 Anhang III
 
-Ratufa spp.
-Riesenhörnchen
 Sciurus deppei (Costa Rica)
 Deppes Hörnchen
 Scandentia Spitzhörnchen
@@ -2736,11 +2787,11 @@ Nagel-Manati
 Trichechus senegalensis
 Afrikanischer Manati
 
-65
+68
 
 0.453
 
-Natur- und Heimatschutz
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
 
 Anhang I
 
@@ -2765,16 +2816,14 @@ Branta canadensis leucopareia
 Aleuten-Zwergkanadagans
 Branta ruficollis
 Rothalsgans
-Branta sandvicensis
-Hawaii- oder Sandwichgans (Nene)
 
-66
+69
 
 Anhang III
 
 0.453
 
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
 Anhang I
 
@@ -2782,6 +2831,8 @@ Anhang II
 
 Anhang III
 
+Branta sandvicensis
+Hawaii- oder Sandwichgans (Nene)
 Cairina moschata (Honduras)
 Moschusente (Wildform)
 Cairina scutulata
@@ -2802,13 +2853,12 @@ Rhodonessa caryophyllacea p.e.
 Rosenkopf- oder Nelkenente
 Sarkidiornis melanotos
 Höckerente
-Apodiformes Segler
 
-67
+70
 
 0.453
 
-Natur- und Heimatschutz
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
 
 Anhang I
 
@@ -2816,6 +2866,7 @@ Anhang II
 
 Anhang III
 
+Apodiformes Segler
 Trochilidae Kolibris
 Trochilidae spp.
 Glaucis dohrnii
@@ -2834,18 +2885,17 @@ Numenius tenuirostris
 Dünnschnabel-Brachvogel
 Tringa guttifer
 Sachalin-Grünschenkel
-Ciconiiformes Stelzvögel
-
-68
+71
 
 0.453
 
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
 Anhang I
 
 Anhang II
 
+Ciconiiformes Stelzvögel
 Balaenicipitidae Schuhschnäbel
 Balaeniceps rex
 Schuhschnabel
@@ -2863,17 +2913,14 @@ Phoenicopteridae spp.
 Threskiornithidae Ibisvögel
 Eudocimus ruber
 Roter Sichler
-Geronticus calvus
-Glattnackenrapp
-Geronticus eremita
-Waldrapp
-69
+
+72
 
 Anhang III
 
 0.453
 
-Natur- und Heimatschutz
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
 
 Anhang I
 
@@ -2881,6 +2928,10 @@ Anhang II
 
 Anhang III
 
+Geronticus calvus
+Glattnackenrapp
+Geronticus eremita
+Waldrapp
 Nipponia nippon
 Japanischer Ibis
 Platalea leucorodia
@@ -2897,20 +2948,20 @@ Goura spp.
 Krontauben
 Nesoenas mayeri (Mauritius)
 Mauritiustaube
-Coraciiformes Rakenvögel
-Bucerotidae Nashornvögel
-Aceros spp.
 
-70
+73
 
 0.453
 
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
 Anhang I
 
 Anhang II
 
+Coraciiformes Rakenvögel
+Bucerotidae Nashornvögel
+Aceros spp.
 Aceros nipalensis
 Nepal-Hornvogel
 Anorrhinus spp.
@@ -2921,32 +2972,33 @@ Hornvögel
 Buceros bicornis
 Doppelhornvogel
 Penelopides spp.
+.
 Rhinoplax vigil
 Schildhornvogel
 Rhyticeros spp.
-Rhyticeros subruficollis
-Sundajahr-Vogel
-Cuculiformes Kuckucksvögel
 
-71
+74
 
 Anhang III
 
 0.453
 
-Natur- und Heimatschutz
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
 
 Anhang I
 
 Anhang II
 
+Rhyticeros subruficollis
+Sundajahr-Vogel
+Cuculiformes Kuckucksvögel
 Musophagidae Turakos
 Tauraco spp.
 Helmturakos
 Falconiformes Tagraubvögel
 FALCONIFORMES spp.
-(Alle Arten, ausgenommen Caraca lutosa und
-die Familie der Neuweltgeier)
+(Alle Arten, ausgenommen Caraca lutosa
+und die Familie der Neuweltgeier)
 Accipitridae Habichtartige
 Aquila adalberti
 Iberischer Kaiseradler
@@ -2958,16 +3010,13 @@ Haliaeetus albicilla
 Seeadler
 Harpia harpyja
 Harpye
-Pithecophaga jefferyi
-Affenadler
-
-72
+75
 
 Anhang III
 
 0.453
 
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
 Anhang I
 
@@ -2975,6 +3024,8 @@ Anhang II
 
 Anhang III
 
+Pithecophaga jefferyi
+Affenadler
 Cathartidae Neuweltgeier
 Gymnogyps californianus
 Kalifornischer Kondor
@@ -2994,45 +3045,8 @@ Falco pelegrinoides
 Berberfalke
 Falco peregrinus
 Wanderfalke
-Falco punctatus
-Mauritius-Turmfalke
-Falco rusticolus
-Gerfalke
-73
 
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Galliformes Hühnervögel
-Cracidae Hokkos
-Crax alberti (Kolumbien)
-Blaulappenhokko
-Crax blumenbachii
-Blumenbach-Hokko
-Crax daubentoni (Kolumbien)
-Gelblappenhokko
-Crax globulosa (Kolumbien)
-Karunkelhokko
-Crax rubra (Kolumbien, Costa Rica,
-Guatemala, Honduras)
-Tuberkelhokko
-Mitu mitu
-Nordwest-Mitu
-Oreophasis derbianus
-Bergguan
-Ortalis vetula (Guatemala, Honduras)
-Braunflügelguan
-Pauxi pauxi (Kolumbien)
-Helmhokko
-
-74
+76
 
 0.453
 
@@ -3044,6 +3058,43 @@ Anhang II
 
 Anhang III
 
+Falco punctatus
+Mauritius-Turmfalke
+Falco rusticolus
+Gerfalke
+Galliformes Hühnervögel
+Cracidae Hokkos
+Crax alberti (Kolumbien)
+Blaulappenhokko
+Crax blumenbachii
+Blumenbach-Hokko
+Crax daubentoni (Kolumbien)
+Gelblappenhokko
+Crax globulosa (Kolumbien)
+Karunkelhokko
+Crax rubra (Kolumbien, Costa Rica, Guatemala, Honduras)
+Tuberkelhokko
+Mitu mitu
+Nordwest-Mitu
+Oreophasis derbianus
+Bergguan
+
+77
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
+Ortalis vetula (Guatemala, Honduras)
+Braunflügelguan
+Pauxi pauxi (Kolumbien)
+Helmhokko
 Penelope albipennis
 Weissschwingenguan
 Penelope purpurascens (Honduras)
@@ -3062,114 +3113,6 @@ Argusianus argus
 Argusfasan
 Catreus wallichii
 Wallich-Fasan
-Colinus virginianus ridgwayi
-Ridgways Virginiawachtel
-Crossoptilon crossoptilon
-Weisser Ohrfasan
-
-75
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Crossoptilon mantchuricum
-Brauner Ohrfasan
-Gallus sonneratii
-Sonnerat-Huhn
-Ithaginis cruentus
-Blutfasan
-Lophophorus impejanus
-Himalaya-Glanzfasan
-Lophophorus lhuysii
-Grünschwanz-Glanzfasan
-Lophophorus sclateri
-Weissschwanz-Glanzfasan
-Lophura edwardsi
-Edwards-Fasan
-Lophura swinhoii
-Swinhoe-Fasan
-Meleagris ocellata (Guatemala)
-Pfauentruthuhn
-Pfauentruthuhn
-Pavo muticus
-Ährenträgerpfau
-Polyplectron bicalcaratum
-Nord-Spiegelpfau
-76
-
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
-
-Anhang II
-
-Polyplectron germaini
-Ost-Spiegelpfau
-Polyplectron malacense
-Malaia-Spiegelpfau
-Polyplectron napoleonis
-Palawan-Pfaufasan oder Palawan-Spiegelpfau
-Polyplectron schleiermacheri
-Borneo-Spiegelpfau
-Rheinardia ocellata
-Rheinartfasan
-Syrmaticus ellioti
-Elliot-Fasan
-Syrmaticus humiae
-Hume-Fasan
-Syrmaticus mikado
-Mikado-Fasan
-Tetraogallus caspius
-Kaspisches Königshuhn
-Tetraogallus tibetanus
-Tibetanisches Königshuhn
-Tragopan blythii
-Blyth-Satyrhuhn oder -Tragopan
-
-77
-
-Anhang III
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Tragopan caboti
-Cabot-Satyrhuhn oder -Tragopan
-Tragopan melanocephalus
-Westsatyrhuhn oder -Tragopan
-Tragopan satyra (Nepal)
-Satyrtragopan
-Tympanuchus cupido attwateri
-Attwaters-Präriehuhn
-Gruiformes Kranichvögel
-Gruidae Kraniche
-Gruidae spp.
-Grus americana
-Schreikranich
-Grus canadensis nesiotes
-Kuba-Sandhügelkranich
-Grus canadensis pulla
-Mississippi-Sandhügelkranich
-Grus japonensis
-Mandschurenkranich
-Grus leucogeranus
-Nonnenkranich
 78
 
 0.453
@@ -3180,28 +3123,31 @@ Anhang I
 
 Anhang II
 
-Grus monacha
-Mönchskranich
-Grus nigricollis
-Schwarzhalskranich
-Grus vipio
-Weissnackenkranich
-Otididae Trappen
-Otididae spp.
-Ardeotis nigriceps
-Hindutrappe
-Chlamydotis macqueenii
-Chlamydotis undulata
-Kragentrappe
-Houbaropsis bengalensis
-Barttrappe
-Rallidae Rallenvögel
-Gallirallus sylvestris
-Lord-Howe-Waldralle
+Anhang III
+
+Colinus virginianus ridgwayi
+Ridgways Virginiawachtel
+Crossoptilon crossoptilon
+Weisser Ohrfasan
+Crossoptilon mantchuricum
+Brauner Ohrfasan
+Gallus sonneratii
+Sonnerat-Huhn
+Ithaginis cruentus
+Blutfasan
+Lophophorus impejanus
+Himalaya-Glanzfasan
+Lophura edwardsi
+Edwards-Fasan
+Lophura swinhoii
+Swinhoe-Fasan
+Lophura leucomelanos (Pakistan)
+Lophura edwardsi
+Edwards-Fasan
+Lophura swinhoii
+Swinhoe-Fasan
 
 79
-
-Anhang III
 
 0.453
 
@@ -3213,27 +3159,26 @@ Anhang II
 
 Anhang III
 
-Rhynochetidae Kagus
-Rhynochetos jubatus
-Kagu
-Passeriformes Sperlingsvögel
-Atrichornithidae Dickichtschlüpfer
-Atrichornis clamosus
-Grosser Dickichtschlüpfer
-Cotingidae Schmuckvögel
-Cephalopterus ornatus (Kolumbien)
-Schmuckschirmvogel
-Cephalopterus penduliger (Kolumbien)
-Zapfentragender Schirmvogel
-Cotinga maculata
-Halsbandkotinga
-Rupicola spp.
-Felsenhähne
-Xipholena atropurpurea
-Weissflügelkotinga
-Emberizidae Ammern
-Gubernatrix cristata
-Grünkardinal
+Meleagris ocellata (Guatemala)
+Pfauentruthuhn
+Pavo cristatus (Pakistan)
+Pavo muticus
+Ährenträgerpfau
+Polyplectron bicalcaratum
+Nord-Spiegelpfau
+Polyplectron germaini
+Ost-Spiegelpfau
+Polyplectron malacense
+Malaia-Spiegelpfau
+Polyplectron napoleonis
+Palawan-Pfaufasan oder Palawan-Spiegelpfau
+Polyplectron schleiermacheri
+Borneo-Spiegelpfau
+Pucrasia macrolopha (Pakistan)
+Rheinardia ocellata
+Rheinartfasan
+Syrmaticus ellioti
+Elliot-Fasan
 
 80
 
@@ -3245,31 +3190,31 @@ Anhang I
 
 Anhang II
 
-Paroaria capitata
-Mantelkardinal
-Paroaria coronata
-Graukardinal
-Tangara fastuosa
-Vielfarbentangare
-Estrildidae Prachtfinken
-Amandava formosa
-Olivenastrild
-Lonchura oryzivora
-Reisfink
-Poephila cincta cincta
-Schwarzkehlgürtelgrasfink
-Fringillidae Finken
-Carduelis cucullata
-Kapuzenzeisig
-Carduelis yarrellii
-Gelbwangenfink
-Hirundinidae Schwalben
-Pseudochelidon sirintarae
-Sirintara-Schwalbe
+Anhang III
+
+Syrmaticus humiae
+Hume-Fasan
+Syrmaticus mikado
+Mikado-Fasan
+Tetraogallus caspius
+Kaspisches Königshuhn
+Tetraogallus tibetanus
+Tibetanisches Königshuhn
+Tragopan blythii
+Blyth-Satyrhuhn oder -Tragopan
+Tragopan caboti
+Cabot-Satyrhuhn oder -Tragopan
+Tragopan melanocephalus
+Westsatyrhuhn oder -Tragopan
+Tragopan satyra (Nepal)
+Satyrtragopan
+Tympanuchus cupido attwateri
+Attwaters-Präriehuhn
+Gruiformes Kranichvögel
+Gruidae Kraniche
+Gruidae spp.
 
 81
-
-Anhang III
 
 0.453
 
@@ -3279,30 +3224,30 @@ Anhang I
 
 Anhang II
 
-Anhang III
-
-Icteridae Stärlinge
-Xanthopsar flavus
-Gilbstärling
-Meliphagidae Honigfresser
-Lichenostomus melanops cassidix
-Büschelohrhonigfresser
-Muscicapidae Fliegenschnäpperartige
-Acrocephalus rodericanus (Mauritius)
-Mauritius-Sänger
-Cyornis ruckii
-Blauer Sumatra-Fliegenschnäpper
-Dasyornis broadbenti litoralis p.e.
-Westliche Rötlichbraune, Grasmücke
-Dasyornis longirostris
-Westliche Langschnabelgrasmücke
-Garrulax canorus
-Augenbrauenhäherling
-Garrulax taewanus
-Leiothrix argentauris
-Silberohrsonnenvogel
+Grus americana
+Schreikranich
+Grus canadensis nesiotes
+Kuba-Sandhügelkranich
+Grus canadensis pulla
+Mississippi-Sandhügelkranich
+Grus japonensis
+Mandschurenkranich
+Grus leucogeranus
+Nonnenkranich
+Grus monacha
+Mönchskranich
+Grus nigricollis
+Schwarzhalskranich
+Grus vipio
+Weissnackenkranich
+Otididae Trappen
+Otididae spp.
+Ardeotis nigriceps
+Hindutrappe
 
 82
+
+Anhang III
 
 0.453
 
@@ -3314,27 +3259,24 @@ Anhang II
 
 Anhang III
 
-Leiothrix lutea
-Sonnenvogel, China-Nachtigall
-Liocichla omeiensis
-Omei-Häherling
-Picathartes gymnocephalus
-Gelbkopf-Felshüpfer
-Picathartes oreas
-Kamerun-Felshüpfer
-Terpsiphone bourbonnensis (Mauritius)
-Mauritius-Paradiesfliegenschnäpper
-Paradisaeidae Paradiesvögel
-Paradisaeidae spp.
-Pittidae Pittas
-Pitta guajana
-Blauschwanzpitta
-Pitta gurneyi
-Goldkehlpitta, Gurneys Pitta
-Pitta kochi
-Kochs Pitta
-Pitta nympha
-Japanischer Neunfarbenpitta
+Chlamydotis macqueenii
+Chlamydotis undulata
+Kragentrappe
+Houbaropsis bengalensis
+Barttrappe
+Rallidae Rallenvögel
+Gallirallus sylvestris
+Lord-Howe-Waldralle
+Rhynochetidae Kagus
+Rhynochetos jubatus
+Kagu
+Passeriformes Sperlingsvögel
+Atrichornithidae Dickichtschlüpfer
+Atrichornis clamosus
+Grosser Dickichtschlüpfer
+Cotingidae Schmuckvögel
+Cephalopterus ornatus (Kolumbien)
+Schmuckschirmvogel
 
 83
 
@@ -3346,6 +3288,117 @@ Anhang I
 
 Anhang II
 
+Anhang III
+
+Cephalopterus penduliger (Kolumbien)
+Zapfentragender Schirmvogel
+Cotinga maculata
+Halsbandkotinga
+Rupicola spp.
+Felsenhähne
+Xipholena atropurpurea
+Weissflügelkotinga
+Emberizidae Ammern
+Gubernatrix cristata
+Grünkardinal
+Paroaria capitata
+Mantelkardinal
+Paroaria coronata
+Graukardinal
+Tangara fastuosa
+Vielfarbentangare
+Estrildidae Prachtfinken
+Amandava formosa
+Olivenastrild
+Lonchura oryzivora
+Reisfink
+84
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
+Poephila cincta cincta
+Schwarzkehlgürtelgrasfink
+Fringillidae Finken
+Carduelis cucullata
+Kapuzenzeisig
+Carduelis yarrellii
+Gelbwangenfink
+Hirundinidae Schwalben
+Pseudochelidon sirintarae
+Sirintara-Schwalbe
+Icteridae Stärlinge
+Xanthopsar flavus
+Gilbstärling
+Meliphagidae Honigfresser
+Lichenostomus melanops cassidix
+Büschelohrhonigfresser
+Muscicapidae Fliegenschnäpperartige
+Acrocephalus rodericanus (Mauritius)
+Mauritius-Sänger
+
+85
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
+Cyornis ruckii
+Blauer Sumatra-Fliegenschnäpper
+Dasyornis broadbenti litoralis p.e.
+Westliche Rötlichbraune, Grasmücke
+Dasyornis longirostris
+Westliche Langschnabelgrasmücke
+Garrulax canorus
+Augenbrauenhäherling
+Garrulax taewanus
+Leiothrix argentauris
+Silberohrsonnenvogel
+Leiothrix lutea
+Sonnenvogel, China-Nachtigall
+Liocichla omeiensis
+Omei-Häherling
+Picathartes gymnocephalus
+Gelbkopf-Felshüpfer
+Picathartes oreas
+Kamerun-Felshüpfer
+Terpsiphone bourbonnensis (Mauritius)
+Mauritius-Paradiesfliegenschnäpper
+
+86
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
+Paradisaeidae Paradiesvögel
+Paradisaeidae spp.
+Pittidae Pittas
+Pitta guajana
+Blauschwanzpitta
+Pitta gurneyi
+Goldkehlpitta, Gurneys Pitta
+Pitta kochi
+Kochs Pitta
+Pitta nympha
+Japanischer Neunfarbenpitta
 Pycnonotidae Haarvögel
 Pycnonotus zeylanicus
 Gelbscheitelbülbül
@@ -3354,6 +3407,21 @@ Gracula religiosa
 Beo
 Leucopsar rothschildi
 Bali-Star oder Rothschild-Maina
+
+87
+
+Anhang III
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
 Zosteropidae Brillenvögel
 Zosterops albogularis
 Weisskehlbrillenvogel
@@ -3367,9 +3435,12 @@ Krauskopfpelikan
 Sulidae Tölpel
 Papasula abbotti
 Graufusstölpel
-84
+Piciformes Spechtvögel
+Capitonidae Bartvögel
+Semnornis ramphastinus (Kolumbien)
+Tukan-Bartvogel
 
-Anhang III
+88
 
 0.453
 
@@ -3381,10 +3452,6 @@ Anhang II
 
 Anhang III
 
-Piciformes Spechtvögel
-Capitonidae Bartvögel
-Semnornis ramphastinus (Kolumbien)
-Tukan-Bartvogel
 Picidae Echte Spechte
 Dryocopus javensis richardsi
 Korea-Weissbauch-Schwarzspecht
@@ -3403,7 +3470,11 @@ Ramphastos sulfuratus
 Fischertukan
 Ramphastos toco
 Riesentukan
-85
+Ramphastos tucanus
+Weissbrusttukan
+Ramphastos vitellinus
+Dottertukan
+89
 
 0.453
 
@@ -3415,10 +3486,6 @@ Anhang II
 
 Anhang III
 
-Ramphastos tucanus
-Weissbrusttukan
-Ramphastos vitellinus
-Dottertukan
 Selenidera maculirostris (Argentinien)
 Goldohr-Arassari
 Podicipediformes Lappentaucher
@@ -3431,11 +3498,14 @@ Phoebastria albatrus
 Kurzschwanzalbatros
 Psittaciformes Papageienvögel
 PSITTACIFORMES spp.
-(Ausgenommen sind die Arten Agapornis
-roseicollis, Melopsittacus undulatus, Nymphicus
+(Ausgenommen sind die Arten Agapornis roseicollis, Melopsittacus undulatus, Nymphicus
 hollandicus und Psittacula krameri)
-
-86
+Cacatuidae Kakadus
+Cacatua galerita
+Grosser Gelbhaubenkakadu
+Cacatua goffiniana
+Goffinkakadu
+90
 
 0.453
 
@@ -3445,18 +3515,12 @@ Anhang I
 
 Anhang II
 
-Cacatuidae Kakadus
-Cacatua galerita
-Grosser Gelbhaubenkakadu
-Cacatua goffiniana
-Goffinkakadu
 Cacatua haematuropygia
 Rotsteisskakadu
 Cacatua moluccensis
 Molukken-Kakadu
 Cacatua sulphurea
-Kleiner Gelbhaubenkakadu,
-Gelbwangenkakadu
+Kleiner Gelbhaubenkakadu, Gelbwangenkakadu
 Eolophus roseicapillus
 Rosenkakadu
 Probosciger aterrimus
@@ -3466,8 +3530,14 @@ Eos histrio
 Diademlori
 Vini ultramarina
 Smaragdlori
-
-87
+Psittacidae Papageien und Sittiche
+Agapornis spp.
+Unzertrennliche
+Amazona aestiva
+Rotbugamazone
+Amazona arausiaca
+Blaukopfamazone
+91
 
 Anhang III
 
@@ -3479,13 +3549,6 @@ Anhang I
 
 Anhang II
 
-Psittacidae Papageien und Sittiche
-Agapornis spp.
-Unzertrennliche
-Amazona aestiva
-Rotbugamazone
-Amazona arausiaca
-Blaukopfamazone
 Amazona auropalliata
 Gelbnackenamazone
 Amazona barbadensis
@@ -3502,7 +3565,14 @@ Amazona leucocephala
 Bahama-Amazone, Kuba-Amazone
 Amazona ochrocephala ochrocephala
 Gelbscheitelamazone
-88
+Amazona ochrocephala panamensis
+Gelbstirnamazone
+Amazona oratrix
+Doppel-Gelbkopfamazone
+Amazona pretrei
+Prachtamazone
+
+92
 
 Anhang III
 
@@ -3512,14 +3582,6 @@ Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. �
 
 Anhang I
 
-Anhang II
-
-Amazona ochrocephala panamensis
-Gelbstirnamazone
-Amazona oratrix
-Doppel-Gelbkopfamazone
-Amazona pretrei
-Prachtamazone
 Amazona rhodocorytha
 Goldmaskenamazone
 Amazona tucumana
@@ -3536,8 +3598,16 @@ Anodorhynchus spp.
 Blauaras
 Ara ambiguus
 Bechstein-Ara, Grosser Soldatenara
+Ara glaucogularis
+Kaninde-Ara, Blaukehlara
+Ara macao
+Hellroter Ara, Gelbflügelara
+Ara militaris
+Kleiner Soldatenara
 
-89
+93
+
+Anhang II
 
 Anhang III
 
@@ -3549,12 +3619,6 @@ Anhang I
 
 Anhang II
 
-Ara glaucogularis
-Kaninde-Ara, Blaukehlara
-Ara macao
-Hellroter Ara, Gelbflügelara
-Ara militaris
-Kleiner Soldatenara
 Ara rubrogenys
 Rotohrara
 Aratinga spp.
@@ -3571,8 +3635,14 @@ Cyanoramphus novaezelandiae
 Laufsittich oder Ziegensittich
 Cyanoramphus saisseti
 Neukaledonien-Ziegensittich
+Cyclopsitta diphthalma coxeni
+Coxens Rotwangen-Zwergpapagei
+Eunymphicus cornutus
+Hornsittich
+Geopsittacus occidentalis p.e.
+Nachtsittich
 
-90
+94
 
 Anhang III
 
@@ -3584,12 +3654,6 @@ Anhang I
 
 Anhang II
 
-Cyclopsitta diphthalma coxeni
-Coxens Rotwangen-Zwergpapagei
-Eunymphicus cornutus
-Hornsittich
-Geopsittacus occidentalis p.e.
-Nachtsittich
 Guarouba guarouba
 Goldsittich
 Myiopsitta monachus
@@ -3606,8 +3670,14 @@ Pionopsitta pileata
 Scharlachkopf
 Platycercus eximius
 Rosella
+Poicephalus senegalus
+Mohrenkopfpapagei
+Primolius couloni
+Gebirgsara, Blaukopfara
+Primolius maracana
+Marakana
 
-91
+95
 
 Anhang III
 
@@ -3619,12 +3689,6 @@ Anhang I
 
 Anhang II
 
-Poicephalus senegalus
-Mohrenkopfpapagei
-Primolius couloni
-Gebirgsara, Blaukopfara
-Primolius maracana
-Marakana
 Psephotus chrysopterygius
 Goldschultersittich
 Psephotus dissimilis
@@ -3641,8 +3705,10 @@ Pyrrhura cruentata
 Blaulatzsittich
 Rhynchopsitta spp.
 Ara-Sittiche
+Strigops habroptilus
+Eulenpapagei
 
-92
+96
 
 Anhang III
 
@@ -3654,8 +3720,6 @@ Anhang I
 
 Anhang II
 
-Strigops habroptilus
-Eulenpapagei
 Rheiformes Nanduartige
 Rheidae Nandus
 Pterocnemia pennata
@@ -3672,8 +3736,11 @@ Spheniscus demersus
 Brillenpinguin
 Spheniscus humboldti
 Humboldtpinguin
+Strigiformes Eulenvögel
+STRIGIFORMES spp.
+(ausgenommen Sceloglaux albifacies)
 
-93
+97
 
 Anhang III
 
@@ -3683,11 +3750,6 @@ Natur- und Heimatschutz
 
 Anhang I
 
-Anhang II
-
-Strigiformes Eulenvögel
-STRIGIFORMES spp.
-(ausgenommen Sceloglaux albifacies)
 Strigidae Eulen
 Heteroglaux blewitti
 Bändersteinkauz
@@ -3706,7 +3768,12 @@ Struthio camelus
 (Nur die Populationen von Algerien, Burkina
 Faso, Kamerun, Mali, Marokko, Mauretanien,
 Niger, Nigeria, Senegal, Sudan, Tschad und
-94
+der Zentralafrikanischen Republik)
+Strauss
+
+98
+
+Anhang II
 
 Anhang III
 
@@ -3718,8 +3785,6 @@ Anhang I
 
 Anhang II
 
-der Zentralafrikanischen Republik)
-Strauss
 Tinamiformes Steisshühner
 Tinamidae Waldsteisshühner, Pampashühner
 Tinamus solitarius
@@ -3737,7 +3802,7 @@ China-Alligator
 Caiman crocodilus apaporiensis
 Rio-Apaporis-Brillenkaiman
 
-95
+99
 
 Anhang III
 
@@ -3754,9 +3819,9 @@ Anhang III
 Caiman latirostris
 (Ausgenommen die Population von Argentinien)
 Breitschnauzenkaiman
-Melanosuchus niger25
-(Ausgenommen die Population von Ecuador und
-Brasilien)
+Melanosuchus niger26
+(Ausgenommen die Population von Ecuador
+und Brasilien)
 Mohrenkaiman
 Crocodylidae Echte Krokodile
 Crocodylus acutus
@@ -3769,9 +3834,9 @@ Orinoko-Krokodil
 Crocodylus mindorensis
 Mindoro-Krokodil
 
-25
+26
 
-96
+100
 
 Population von Ecuador mit Nullquote, solange bis eine Jahresquote durch das CITES-Sekretariat und die IUCN/SSC Crocodile Specialist Group genehmigt
 wird.
@@ -3788,24 +3853,21 @@ und Belize, mit einer Nullquote für Wildfänge
 für kommerzielle Zwecke)
 Beulenkrokodil
 Crocodylus niloticus
-(Ausgenommen die Populationen von
-Ägypten (mit einer Nullquote für kommerzielle
-Zwecke), Äthiopien, Botsuana, Kenia, Madagaskar, Malawi, Mosambik, Südafrika, Uganda,
-Namibia, Tansania, Sambia und Simbabwe
-[Ranching-Programme]. Neben Exemplaren aus
-Ranching wird Tansania jährlich die Ausfuhr
-von maximal 1600 der Natur entnommenen
-Exemplaren bewilligt [einschliesslich Jagdtrophäen])
+(Ausgenommen die Populationen von Ägypten
+(mit einer Nullquote für kommerzielle Zwecke),
+Äthiopien, Botsuana, Kenia, Madagaskar, Malawi, Mosambik, Südafrika, Uganda, Namibia,
+Tansania, Sambia und Simbabwe [RanchingProgramme]. Neben Exemplaren aus Ranching
+wird Tansania jährlich die Ausfuhr von maximal
+1600 der Natur entnommenen Exemplaren bewilligt [einschliesslich Jagdtrophäen])
 Nil-Krokodil
 Crocodylus palustris
 Sumpfkrokodil
 Crocodylus porosus
-(Ausgenommen die Populationen von
-Australien, Indonesien und Papua-Neuguinea)
+(Ausgenommen die Populationen von Australien,
+Indonesien und Papua-Neuguinea)
 Leistenkrokodil
-Crocodylus rhombifer
-Rautenkrokodil
-97
+
+101
 
 Anhang II
 
@@ -3819,6 +3881,8 @@ Anhang I
 
 Anhang II
 
+Crocodylus rhombifer
+Rautenkrokodil
 Crocodylus siamensis
 Siamkrokodil
 Osteolaemus tetraspis
@@ -3834,10 +3898,8 @@ Sphenodon spp.
 Sauria Echsen
 Agamidae Agamen
 Saara spp.
-Uromastyx spp.
-Dornschwänze
 
-98
+102
 
 Anhang III
 
@@ -3849,6 +3911,8 @@ Anhang I
 
 Anhang II
 
+Uromastyx spp.
+Dornschwänze
 Chamaeleonidae Chamäleons
 Archaius spp.
 Bradypodion spp.
@@ -3865,9 +3929,8 @@ Kinyongia spp.
 Zwergchamäleons
 Nadzikambia spp.
 Zwergchamäleons
-Trioceros spp.
 
-99
+103
 
 Anhang III
 
@@ -3881,6 +3944,7 @@ Anhang II
 
 Anhang III
 
+Trioceros spp.
 Cordylidae Gürtelschweife
 Cordylus spp.
 Echte Gürtelschweife
@@ -3897,10 +3961,8 @@ Helodermatidae Krustenechsen
 Heloderma spp.
 Krustenechsen
 Heloderma horridum charlesbogerti
-Iguanidae Leguane
-Amblyrhynchus cristatus
-Meerechse
-100
+
+104
 
 0.453
 
@@ -3910,6 +3972,9 @@ Anhang I
 
 Anhang II
 
+Iguanidae Leguane
+Amblyrhynchus cristatus
+Meerechse
 Brachylophus spp.
 Fidschi-Leguane
 Conolophus spp.
@@ -3927,12 +3992,8 @@ Wirtelschwanzleguane
 Iguana spp.
 Grüne Leguane
 Phrynosoma blainvillii
-Phrynosoma cerroense
-Phrynosoma coronatum
-Texas-Krötenechse
-Phrynosoma wigginsi
 
-101
+105
 
 Anhang III
 
@@ -3944,6 +4005,10 @@ Anhang I
 
 Anhang II
 
+Phrynosoma cerroense
+Phrynosoma coronatum
+Texas-Krötenechse
+Phrynosoma wigginsi
 Sauromalus varius
 Esteban-Chuckwalla
 Lacertidae Eidechsen
@@ -3959,14 +4024,7 @@ Wickelschwanzskink, Salomonen-Riesenskink
 Teiidae Schienenechsen
 Crocodilurus amazonicus
 Krokodilschwanzechse
-Dracaena spp.
-Krokodiltejus
-Tupinambis spp.
-Grosstejus
-Varanidae Warane
-Varanus spp.
-
-102
+106
 
 Anhang III
 
@@ -3978,6 +4036,12 @@ Anhang I
 
 Anhang II
 
+Dracaena spp.
+Krokodiltejus
+Tupinambis spp.
+Grosstejus
+Varanidae Warane
+Varanus spp.
 Varanus bengalensis
 Bengalenwaran
 Varanus flavescens
@@ -3991,15 +4055,8 @@ Nebelwaran
 Xenosauridae Höckerechsen
 Shinisaurus crocodilurus
 Krokodilschwanz-Höckerechse
-Serpentes Schlangen
-Boidae Riesenschlangen
-Boidae spp.
-Acrantophis spp.
-Madagaskar-Boa
-Boa constrictor occidentalis
-Südboa
 
-103
+107
 
 Anhang III
 
@@ -4011,8 +4068,13 @@ Anhang I
 
 Anhang II
 
-Anhang III
-
+Serpentes Schlangen
+Boidae Riesenschlangen
+Boidae spp.
+Acrantophis spp.
+Madagaskar-Boa
+Boa constrictor occidentalis
+Südboa
 Epicrates inornatus
 Puerto-Rico-Boa
 Epicrates monensis
@@ -4025,17 +4087,9 @@ Bolyeriidae Bolyerschlangen
 Bolyeriidae spp.
 Bolyeria multocarinata
 Mauritius-Boa
-Casarea dussumieri
-Rundinsel-Boa
-Colubridae Land- und Baumnattern
-Atretium schistosum (Indien)
-Olive Kielrücken-Wasserschlange
-Cerberus rhynchops (Indien)
-Hundskopf-Wassertrugnatter
-Clelia clelia
-Mussurana
+108
 
-104
+Anhang III
 
 0.453
 
@@ -4047,6 +4101,15 @@ Anhang II
 
 Anhang III
 
+Casarea dussumieri
+Rundinsel-Boa
+Colubridae Land- und Baumnattern
+Atretium schistosum (Indien)
+Olive Kielrücken-Wasserschlange
+Cerberus rhynchops (Indien)
+Hundskopf-Wassertrugnatter
+Clelia clelia
+Mussurana
 Cyclagras gigas
 Brasilianische Glattnatter
 Elachistodon westermanni
@@ -4060,6 +4123,18 @@ Hoplocephalus bungaroides
 Gelbfleckenschlange
 Micrurus diastema (Honduras)
 Honduras-Korallenschlange
+109
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
 Micrurus nigrocinctus (Honduras)
 Zentralamerikanische Korallenschlange
 Naja atra
@@ -4070,16 +4145,6 @@ Naja mandalayensis
 Burmesische Speikobra
 Naja naja
 Kobra, Brillenschlange
-105
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
 Naja oxiana
 Mittelasiatische Kobra
 Naja philippinensis
@@ -4092,18 +4157,8 @@ Naja siamensis
 Südostasiatische Speikobra
 Naja sputatrix
 Javanische Speikobra
-Naja sumatrana
-Goldene Speikobra
-Ophiophagus hannah
-Königskobra
-Loxocemidae Spitzkopfpythons
-Loxocemidae spp.
-Pythonidae Pythons
-Pythonidae spp.
 
-106
-
-Anhang III
+110
 
 0.453
 
@@ -4115,6 +4170,14 @@ Anhang II
 
 Anhang III
 
+Naja sumatrana
+Goldene Speikobra
+Ophiophagus hannah
+Königskobra
+Loxocemidae Spitzkopfpythons
+Loxocemidae spp.
+Pythonidae Pythons
+Pythonidae spp.
 Python molurus molurus
 Heller Tigerpython
 Tropidophiidae Zwergboas
@@ -4124,18 +4187,8 @@ Crotalus durissus (Honduras)
 Schreckens-Klapperschlange
 Daboia russelii (Indien)
 Kettenviper
-Trimeresurus mangshanensis
-Mangshan Viper
-Vipera ursinii
-(Nur die Populationen von Europa, mit Ausnahme des Gebiets der früheren Sowjetunion)
-Wiesenotter
-Vipera wagneri
-Wagners Viper
-Testudines Schildkröten
-Carettochelyidae Neuguinea-Weichschildkröten
-Carettochelys insculpta
-Neuguinea-Weichschildkröten
-107
+
+111
 
 0.453
 
@@ -4147,26 +4200,26 @@ Anhang II
 
 Anhang III
 
+Trimeresurus mangshanensis
+Mangshan Viper
+Vipera ursinii
+(Nur die Populationen von Europa, mit Ausnahme des Gebiets der früheren Sowjetunion)
+Wiesenotter
+Vipera wagneri
+Wagners Viper
+Testudines Schildkröten
+Carettochelyidae NeuguineaWeichschildkröten
+Carettochelys insculpta
+Neuguinea-Weichschildkröten
 Chelidae Schlangenhalsschildkröten
-Chelodina mccordi26
+Chelodina mccordi27
 McCords Schlangenhalsschildkröte
 Pseudemydura umbrina
 Falsche Spitzkopfschildkröte
-Cheloniidae Meerschildkröten
-Cheloniidae spp.
-Chelydridae Tortues hargneuses
-Macroclemys temminckii (USA)
-Dermatemydidae Tabasco-Schildkröten
-Dermatemys mawii
-Tabasco-Schildkröte
-Dermochelyidae Lederschildkröten
-Dermochelys coriacea
-Emydidae Sumpfschildkröten
-Clemmys guttata
-Tropfenschildkröte
-26
 
-108
+27
+
+112
 
 Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare, ist eine Nullquote festgelegt worden.
 
@@ -4180,10 +4233,35 @@ Anhang II
 
 Anhang III
 
+Cheloniidae Meerschildkröten
+Cheloniidae spp.
+Chelydridae Tortues hargneuses
+Macroclemys temminckii (USA)
+Dermatemydidae Tabasco-Schildkröten
+Dermatemys mawii
+Tabasco-Schildkröte
+Dermochelyidae Lederschildkröten
+Dermochelys coriacea
+Emydidae Sumpfschildkröten
+Clemmys guttata
+Tropfenschildkröte
 Emydoidea blandingii
 Amerikanische Sumpfschildkröte
 Glyptemys insculpta
 Waldbachschildkröte
+
+113
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
 Glyptemys muhlenbergii
 Mühlenberg-Wasserschildkröte
 Graptemys spp. (USA)
@@ -4197,12 +4275,51 @@ Geoemydidae
 Batagur affinis
 Batagur baska
 Batagur-Schildkröte
-Batagur borneoensis27
+Batagur borneoensis28
+Batagur dhongoka
 
-27
+28
 
-109
+114
 
+Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare, ist eine Nullquote festgelegt worden.
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
+Batagur kachuga
+Batagur trivittata29
+Cuora spp.30
+Scharnierschildkröten
+Cyclemys spp.
+Asiatische Sumpfschildkröten
+Geoclemys hamiltonii
+Strahlendreikielschildkröte
+Geoemyda japonica
+Japanische Zacken-Erdschildkröte
+Geoemyda spengleri
+Zacken-Erdschildkröte
+Hardella thurjii
+Ganges-Diademschildkröte
+Heosemys annandalii31
+Tempelschildkröte
+
+29
+30
+31
+
+115
+
+Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare, ist eine Nullquote festgelegt worden.
+Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare, ist für Cuora aurocapitata, C. flavomarginata,
+C. galbinifrons, C. mccordi, C. mouhotii, C. pani, C. trifasciata, C. yunnanensis und C. zhoui eine Nullquote festgelegt worden.
 Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare, ist eine Nullquote festgelegt worden.
 
 0.453
@@ -4215,34 +4332,29 @@ Anhang II
 
 Anhang III
 
-Batagur dhongoka
-Batagur kachuga
-Batagur trivittata28
-Cuora spp.29
-Scharnierschildkröten
-Cyclemys spp.
-Asiatische Sumpfschildkröten
-Geoclemys hamiltonii
-Strahlendreikielschildkröte
-Geoemyda japonica
-Japanische Zacken-Erdschildkröte
-Geoemyda spengleri
-Zacken-Erdschildkröte
-Hardella thurjii
-Ganges-Diademschildkröte
-Heosemys annandalii30
-Tempelschildkröte
-Heosemys depressa31
-28
-29
-30
-31
+Heosemys depressa32
+Flache Erdschildkröte
+Heosemys grandis
+Riesen-Erdschildkröte
+Heosemys spinosa
+Stachel-Erdschildkröte
+Leucocephalon yuwonoi
+Sulawesi-Erdschildkröte
+Malayemys macrocephala
+Malaemys subtrijuga
+Mauremys annamensis33
+Annam-Wasserschildkröte
+Mauremys iversoni (China)
+Iversons Bachschildkröte
+Mauremys japonica
+Japanische Sumpfschildkröte
+Mauremys megalocephala (China)
+Chinesische Dickkopfschildkröte
+32
+33
 
-110
+116
 
-Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare, ist eine Nullquote festgelegt worden.
-Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare, ist für Cuora aurocapitata, C. flavomarginata,
-C. galbinifrons, C. mccordi, C. mouhotii, C. pani, C. trifasciata, C. yunnanensis und C. zhoui eine Nullquote festgelegt worden.
 Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare, ist eine Nullquote festgelegt worden.
 Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare, ist eine Nullquote festgelegt worden.
 
@@ -4256,41 +4368,8 @@ Anhang II
 
 Anhang III
 
-Flache Erdschildkröte
-Heosemys grandis
-Riesen-Erdschildkröte
-Heosemys spinosa
-Stachel-Erdschildkröte
-Leucocephalon yuwonoi
-Sulawesi-Erdschildkröte
-Malayemys macrocephala
-Malaemys subtrijuga
-Mauremys annamensis32
-Annam-Wasserschildkröte
-Mauremys iversoni (China)
-Iversons Bachschildkröte
-Mauremys japonica
-Japanische Sumpfschildkröte
-Mauremys megalocephala (China)
-Chinesische Dickkopfschildkröte
 Mauremys mutica
 Dreikiel-Wasserschildkröte
-32
-
-111
-
-Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare, ist eine Nullquote festgelegt worden.
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
 Mauremys nigricans
 Chinesische Rothalsschildkröte
 Mauremys pritchardi (China)
@@ -4311,14 +4390,12 @@ Notochelys platynota
 Plattrückenschildkröte
 Ocadia glyphistoma (China)
 Guangxi-Streifenschildkröte
-Ocadia philippeni (China)
-Philippens Streifenschildkröte
 
-112
+117
 
 0.453
 
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
 Anhang I
 
@@ -4326,7 +4403,9 @@ Anhang II
 
 Anhang III
 
-Orlitia borneensis33
+Ocadia philippeni (China)
+Philippens Streifenschildkröte
+Orlitia borneensis34
 Borneo-Flussschildkröte
 Pangshura spp.
 Pangshura tecta
@@ -4343,50 +4422,12 @@ Siebenrockiella leytensis
 Philippinen-Erdschildkröte
 Vijayachelys silvatica
 Gelbkopf-Erdschildkröte
-Platysternidae Grosskopfschildkröten
-Platysternia spp.
 
-33
-
-113
-
-Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare, ist eine Nullquote festgelegt worden
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Podocnemididae
-Erymnochelys madagascariensis
-Madagaskar-Schienenschildkröte
-Peltocephalus dumerilianus
-Dumerils Schienenschildkröte
-Podocnemis spp.
-Schienenschildkröten
-Testudinidae Landschildkröten
-Testudinidae spp.34
-Astrochelys radiata
-Strahlenschildkröte
-Astrochelys yniphora
-Madegassische Schnabelbrustschildkröte
-Chelonoidis nigra
-Elefantenschildkröte oder
-Galapagosriesenschildkröte
-Geochelone platynota
-Burmesische Sternschildkröte
-Gopherus flavomarginatus
 34
 
-114
+118
 
-Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare der Art Geochelone sulcata ist eine Nullquote
-festgelegt worden.
+Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare, ist eine Nullquote festgelegt worden
 
 0.453
 
@@ -4396,6 +4437,44 @@ Anhang I
 
 Anhang II
 
+Anhang III
+
+Platysternidae Grosskopfschildkröten
+Platysternia spp.
+Podocnemididae
+Erymnochelys madagascariensis
+Madagaskar-Schienenschildkröte
+Peltocephalus dumerilianus
+Dumerils Schienenschildkröte
+Podocnemis spp.
+Schienenschildkröten
+Testudinidae Landschildkröten
+Testudinidae spp.35
+Astrochelys radiata
+Strahlenschildkröte
+Astrochelys yniphora
+Madegassische Schnabelbrustschildkröte
+
+35
+
+119
+
+Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare der Art Geochelone sulcata ist eine Nullquote
+festgelegt worden.
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
+Chelonoidis nigra
+Elefantenschildkröte oder Galapagosriesenschildkröte
+Geochelone platynota
+Burmesische Sternschildkröte
+Gopherus flavomarginatus
 Gelbrand-Gopherschildkröte
 Psammobates geometricus
 Geometrische Landschildkröte
@@ -4412,23 +4491,23 @@ Apalone spinifera atra
 Schwarze Weichschildkröte
 Chitra spp.
 Chitra-Weichschildkröte
-Chitra chitra
-Chitra vandijki
-Dogania subplana
-Malayen-Weichschildkröte
 
-115
+120
 
 Anhang III
 
 0.453
 
-Natur- und Heimatschutz
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
 
 Anhang I
 
 Anhang II
 
+Chitra chitra
+Chitra vandijki
+Dogania subplana
+Malayen-Weichschildkröte
 Lissemys ceylonensis
 Lissemys punctata
 Indische Klappenweichschildkröte
@@ -4443,25 +4522,25 @@ Nilssonia leithii
 Leiths Weichschildkröte
 Nilssonia nigricans
 Tempel-Weichschildkröte
+
+121
+
+Anhang III
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
 Palea steindachneri
 Nackendornen-Weichschildkröte
 Pelochelys spp.
 Riesen-Weichschildkröten
 Pelodiscus axenaria
 Hunan-Weichschildkröte
-
-116
-
-Anhang III
-
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
-
-Anhang II
-
 Pelodiscus maackii
 Amur-Weichschildkröte
 Pelodiscus parviformis
@@ -4474,168 +4553,6 @@ Aromobatidae
 Allobates femoralis
 Allobates hodli
 Allobates myersi
-Allobates rufulus
-Allobates zaparo
-Bufonidae Echte Kröten
-Altiphrynoides spp.
-Amietophrynus superciliaris
-Zipfelkröte
-
-117
-
-Anhang III
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Atelopus zeteki
-Panama-Stummelfussfrosch
-Incilius periglenes
-Goldkröte
-Nectophrynoides spp.
-Lebendgebärende Kröten
-Nimbaphrynoides spp.
-Calyptocephalellidae
-Calyptocephalella gayi (Chile)
-Dendrobatidae Pfeilgiftfrösche
-Adelphobates spp.
-Ameerega spp.
-Andinobates spp.
-Dendrobates spp.
-Baumsteigerfrösche
-Epipedobates spp.
-Excidobates spp.
-118
-
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
-
-Anhang II
-
-Hyloxalus azureiventris
-Minyobates spp.
-Oophaga spp.
-Phyllobates spp.
-Blattsteigerfrösche
-Ranitomeya spp.
-Dicroglossidae Echte Frösche
-Euphlyctis hexadactylus
-Sechszehenfrosch
-Hoplobatrachus tigerinus
-Asiatischer Ochsenfrosch, Tigerfrosch
-Hylidae Laubfrösche
-Agalychnis spp.
-Rotaugenlaubfrösche
-Mantellidae Mantellas
-Mantella spp.
-Mantellen, madegassische Giftfrösche
-Microhylidae Engmaulfrösche
-Dyscophus antongilii
-Tomatenfrosch
-119
-
-Anhang III
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Scaphiophryne gottlebei
-Gottlebes Engmaulfrosch
-Myobatrachidae Südfrösche
-Rheobatrachus spp.
-(ausgenommen Rheobatrachus silus und
-Rheobatrachus vitellinus)
-Magenbrüterfrösche
-Caudata Schwanzlurche
-Ambystomatidae Querzahnmolche
-Ambystoma dumerilii
-Patzcuarosee-Querzahnmolch
-Ambystoma mexicanum
-Axolotl
-Cryptobranchidae Riesensalamander
-Cryptobranchus alleganiensis
-(Vereinigte Staaten)
-Schlammteufel
-Andrias spp.
-Riesensalamander
-
-120
-
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Hynobiidae Asiatische Landsalamander oder
-Winkelzahnmolche
-Hynobius amjiensis (China)
-Salamandridae Echte Salamander
-Neurergus kaiseri
-Zagros-Molch
-Elasmobranchii Haie und Rochen
-Carcharhiniformes Grundhaie
-Carcharhinidae Requiemhaie
-Carcharhinus longimanus
-Weissspitzen-Hochseehai
-(Die Aufname in den Anhang II tritt, mit einer
-Verzögerung von 18 Monaten, am 14 September 2014 in Kraft)
-Sphyrnidae Hammerhaie
-Sphyrna lewini
-Bogenstirn-Hammerhai
-(Die Aufname in den Anhang II tritt, mit einer
-Verzögerung von 18 Monaten, am 14 September 2014 in Kraft)
-
-121
-
-Sphyrna lewini (Costa Rica)
-Bogenstirn-Hammerhai
-(bis zum 13. September 2014)
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Sphyrna mokarran
-Gosser Hammerhai
-(Die Aufname in den Anhang II tritt, mit einer
-Verzögerung von 18 Monaten, am 14 September 2014 in Kraft)
-Sphyrna zygaena
-Glatter Hammerhai
-(Die Aufname in den Anhang II tritt, mit einer
-Verzögerung von 18 Monaten, am 14 September 2014 in Kraft)
-Lamniformes Makrelenhaiartige
-Cetorhinidae Riesenhaie
-Cetorhinus maximus
-Riesenhai
-Lamnidae Makrelenhaie
-Carcharodon carcharias
-Weisser Hai
 
 122
 
@@ -4651,20 +4568,156 @@ Anhang II
 
 Anhang III
 
+Allobates rufulus
+Allobates zaparo
+Bufonidae Echte Kröten
+Altiphrynoides spp.
+Amietophrynus superciliaris
+Zipfelkröte
+Atelopus zeteki
+Panama-Stummelfussfrosch
+Incilius periglenes
+Goldkröte
+Nectophrynoides spp.
+Lebendgebärende Kröten
+Nimbaphrynoides spp.
+Calyptocephalellidae
+Calyptocephalella gayi (Chile)
+
+123
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
+Dendrobatidae Pfeilgiftfrösche
+Adelphobates spp.
+Ameerega spp.
+Andinobates spp.
+Dendrobates spp.
+Baumsteigerfrösche
+Epipedobates spp.
+Excidobates spp.
+Hyloxalus azureiventris
+Minyobates spp.
+Oophaga spp.
+Phyllobates spp.
+Blattsteigerfrösche
+
+124
+
+Anhang III
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
+Ranitomeya spp.
+Dicroglossidae Echte Frösche
+Euphlyctis hexadactylus
+Sechszehenfrosch
+Hoplobatrachus tigerinus
+Asiatischer Ochsenfrosch, Tigerfrosch
+Hylidae Laubfrösche
+Agalychnis spp.
+Rotaugenlaubfrösche
+Mantellidae Mantellas
+Mantella spp.
+Mantellen, madegassische Giftfrösche
+Microhylidae Engmaulfrösche
+Dyscophus antongilii
+Tomatenfrosch
+Scaphiophryne gottlebei
+Gottlebes Engmaulfrosch
+
+125
+
+Anhang III
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
+Myobatrachidae Südfrösche
+Rheobatrachus spp.
+(ausgenommen Rheobatrachus silus und Rheobatrachus vitellinus)
+Magenbrüterfrösche
+Caudata Schwanzlurche
+Ambystomatidae Querzahnmolche
+Ambystoma dumerilii
+Patzcuarosee-Querzahnmolch
+Ambystoma mexicanum
+Axolotl
+Cryptobranchidae Riesensalamander
+Andrias spp.
+Riesensalamander
+Cryptobranchus alleganiensis
+(Vereinigte Staaten)
+Schlammteufel
+Hynobiidae Asiatische Landsalamander oder
+Winkelzahnmolche
+Hynobius amjiensis (China)
+
+126
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
+Salamandridae Echte Salamander
+Neurergus kaiseri
+Zagros-Molch
+Elasmobranchii Haie und Rochen
+Carcharhiniformes Grundhaie
+Carcharhinidae Requiemhaie
+Carcharhinus longimanus
+Weissspitzen-Hochseehai
+Sphyrnidae Hammerhaie
+Sphyrna lewini
+Bogenstirn-Hammerhai
+Sphyrna mokarran
+Gosser Hammerhai
+Sphyrna zygaena
+Glatter Hammerhai
+Lamniformes Makrelenhaiartige
+Cetorhinidae Riesenhaie
+Cetorhinus maximus
+Riesenhai
+127
+
+Anhang III
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
+Lamnidae Makrelenhaie
+Carcharodon carcharias
+Weisser Hai
 Lamna nasus
 Herringshai
-(Die Aufname in den Anhang II tritt, mit einer
-Verzögerung von 18 Monaten, am 14 September 2014 in Kraft)
-
-Lamna nasus
-Heringshai
-(Belgien, Dänemark, Deutschland, Estland,
-Finnland, Frankreich, Griechenland, Vereinigtes
-Königreich, Irland, Italien, Lettland, Litauen,
-Malta, Niederlande, Polen, Portugal, Schweden,
-Slowenien, Spanien, Zypern)
-(bis zum 13. September 2014)
-
 Orectolobiformes Ammenhaie, Teppichhaie
 Rhincodontidae Walhaie
 Rhincodon typus
@@ -4675,15 +4728,14 @@ Pristidae spp.
 Rajiformes Rochen
 Mobulidae Teufelsrochen
 Manta spp.
-(Die Aufname in den Anhang II tritt, mit einer
-Verzögerung von 18 Monaten, am 14 September
-2014 in Kraft)
 
-123
+128
+
+Anhang III
 
 0.453
 
-Natur- und Heimatschutz
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
 
 Anhang I
 
@@ -4705,21 +4757,22 @@ Cypriniformes Karpfenfische
 Catostomidae Sauger
 Chasmistes cujus
 Cui-ui
-Cyprinidae Weissfische
-Caecobarbus geertsi
-Kongo-Blindbarbe
-124
+
+129
 
 Anhang III
 
 0.453
 
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
 Anhang I
 
 Anhang II
 
+Cyprinidae Weissfische
+Caecobarbus geertsi
+Kongo-Blindbarbe
 Probarbus jullieni
 Plaa eesok oder Ikan temoleh
 Osteoglossiformes Knochenzüngler
@@ -4734,151 +4787,6 @@ Scleropages inscriptus)
 Malaiischer Knochenzüngler
 Scleropages legendrei
 Scleropages macrocephalus
-Perciformes Barschfische
-Labridae Lippfisch
-Cheilinus undulatus
-Napoleon-Lippfisch
-
-125
-
-Anhang III
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Sciaenidae Umberfische
-Totoaba macdonaldi
-Macdonalds Umberfisch
-Siluriformes Welse
-Pangasiidae Haiwelse
-Pangasianodon gigas
-Riesenwels
-Syngnathiformes Röhrenmäuler
-Syngnathidae Seepferdchen, Seenadeln
-Hippocampus spp.
-Seepferdchen
-Sarcopterygii Muskelflosser
-Ceratodontiformes Lurchfischartige
-Ceratodontidae Lungenfische
-Neoceratodus forsteri
-Australischer Lungenfisch
-Coelacanthiformes Hohlstachler
-
-126
-
-Anhang III
-
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Latimeriidae Quastenflosser
-Latimeria spp.
-Komoren-Quastenflosser
-
-Echinodermata
-Holothuroidea
-Aspidochirotida
-Stichopodidae Seewalzen
-Isostichopus fuscus (Ecuador)
-Seegurke
-
-Arthropoda
-Arachnida
-Araneae Echte Spinnen
-Theraphosidae Eigentliche Vogelspinnen
-Aphonopelma albiceps
-Aphonopelma pallidum
-
-127
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Brachypelma spp.
-Scorpiones Skorpione
-Scorpionidae Skorpione
-Pandinus dictator
-Riesenskorpion
-Pandinus gambiensis
-Riesenskorpion
-Pandinus imperator
-Kaiserskorpion
-Insecta
-Coleoptera
-Dynastidae Riesenkäfer
-Dynastes satanas
-Satanas Käfer
-Lucanidae Cape stag beetles
-Colophon spp. (Südafrika)
-
-128
-
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Lepidoptera Schmetterlinge
-Nymphalidae
-Agrias amydon boliviensis (Bolivien)
-Morpho godartii lachaumei (Bolivien)
-Prepona praeneste buckleyana (Bolivien)
-Papilionidae Ritterfalter
-Atrophaneura jophon
-Atrophaneura pandiyana
-Bhutanitis spp.
-Ornithoptera spp.
-Ornithoptera alexandrae
-Papilio chikae
-Papilio homerus
-Papilio hospiton
-Korsischer Schwalbenschwanz
-129
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Parnassius apollo
-Teinopalpus spp.
-Trogonoptera spp.
-Troides spp.
-
-Annelida
-Hirudinoidea
-Arhynchobdellida Egel
-Hirudinidae Blutegel
-Hirudo medicinalis
-Medizinischer Blutegel
-Hirudo verbena
 
 130
 
@@ -4892,21 +4800,22 @@ Anhang I
 
 Anhang II
 
-Mollusca
-Bivalvia
-Mytiloida
-Mytilidae Miesmuscheln
-Lithophaga lithophaga
-Steindattel
-Unionida Flussmuscheln
-Unionidae Flussmuscheln
-Conradilla caelata
-Cyprogenia aberti
-Dromus dromas
-Epioblasma curtisi
-Epioblasma florentina
-Epioblasma sampsoni
-Epioblasma sulcata perobliqua
+Perciformes Barschfische
+Labridae Lippfisch
+Cheilinus undulatus
+Napoleon-Lippfisch
+Sciaenidae Umberfische
+Totoaba macdonaldi
+Macdonalds Umberfisch
+Siluriformes Welse
+Pangasiidae Haiwelse
+Pangasianodon gigas
+Riesenwels
+Syngnathiformes Röhrenmäuler
+Syngnathidae Seepferdchen, Seenadeln
+Hippocampus spp.
+Seepferdchen
+
 131
 
 Anhang III
@@ -4919,20 +4828,26 @@ Anhang I
 
 Anhang II
 
-Epioblasma torulosa gubernaculum
-Epioblasma torulosa rangiana
-Epioblasma torulosa torulosa
-Epioblasma turgidula
-Epioblasma walkeri
-Fusconaia cuneolus
-Fusconaia edgariana
-Lampsilis higginsii
-Lampsilis orbiculata orbiculata
-Lampsilis satura
+Anhang III
+
+Sarcopterygii Muskelflosser
+Ceratodontiformes Lurchfischartige
+Ceratodontidae Lungenfische
+Neoceratodus forsteri
+Australischer Lungenfisch
+Coelacanthiformes Hohlstachler
+Latimeriidae Quastenflosser
+Latimeria spp.
+Komoren-Quastenflosser
+
+Echinodermata
+Holothuroidea
+Aspidochirotida
+Stichopodidae Seewalzen
+Isostichopus fuscus (Ecuador)
+Seegurke
 
 132
-
-Anhang III
 
 0.453
 
@@ -4942,17 +4857,21 @@ Anhang I
 
 Anhang II
 
-Lampsilis virescens
-Plethobasus cicatricosus
-Plethobasus cooperianus
-Pleurobema clava
-Pleurobema plenum
-Potamilus capax
-Quadrula intermedia
-Quadrula sparsa
-Toxolasma cylindrella
-Unio nickliniana
-Unio tampicoensis tecomatensis
+Arthropoda
+Arachnida
+Araneae Echte Spinnen
+Theraphosidae Eigentliche Vogelspinnen
+Aphonopelma albiceps
+Aphonopelma pallidum
+Brachypelma spp.
+Scorpiones Skorpione
+Scorpionidae Skorpione
+Pandinus dictator
+Riesenskorpion
+Pandinus gambiensis
+Riesenskorpion
+Pandinus imperator
+Kaiserskorpion
 
 133
 
@@ -4966,10 +4885,157 @@ Anhang I
 
 Anhang II
 
+Anhang III
+
+Insecta
+Coleoptera
+Dynastidae Riesenkäfer
+Dynastes satanas
+Satanas Käfer
+Lucanidae Cape stag beetles
+Colophon spp. (Südafrika)
+Lepidoptera Schmetterlinge
+Nymphalidae
+Agrias amydon boliviensis (Bolivien)
+Morpho godartii lachaumei (Bolivien)
+Prepona praeneste buckleyana (Bolivien)
+Papilionidae Ritterfalter
+Atrophaneura jophon
+
+134
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
+Atrophaneura pandiyana
+Bhutanitis spp.
+Ornithoptera spp.
+Ornithoptera alexandrae
+Papilio chikae
+Papilio homerus
+Papilio hospiton
+Parnassius apollo
+Teinopalpus spp.
+Trogonoptera spp.
+Troides spp.
+
+135
+
+Anhang III
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
+Annelida
+Hirudinoidea
+Arhynchobdellida Egel
+Hirudinidae Blutegel
+Hirudo medicinalis
+Medizinischer Blutegel
+Hirudo verbena
+
+Mollusca
+Bivalvia
+Mytiloida
+Mytilidae Miesmuscheln
+Lithophaga lithophaga
+Steindattel
+
+136
+
+Anhang III
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
+Unionida Flussmuscheln
+Unionidae Flussmuscheln
+Conradilla caelata
+Cyprogenia aberti
+Dromus dromas
+Epioblasma curtisi
+Epioblasma florentina
+Epioblasma sampsoni
+Epioblasma sulcata perobliqua
+Epioblasma torulosa gubernaculum
+Epioblasma torulosa rangiana
+Epioblasma torulosa torulosa
+
+137
+
+Anhang III
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
+Epioblasma turgidula
+Epioblasma walkeri
+Fusconaia cuneolus
+Fusconaia edgariana
+Lampsilis higginsii
+Lampsilis orbiculata orbiculata
+Lampsilis satura
+Lampsilis virescens
+Plethobasus cicatricosus
+Plethobasus cooperianus
+Pleurobema clava
+
+138
+
+Anhang III
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
+Pleurobema plenum
+Potamilus capax
+Quadrula intermedia
+Quadrula sparsa
+Toxolasma cylindrella
+Unio nickliniana
+Unio tampicoensis tecomatensis
 Villosa trabalis
 Veneroida Venusmuscheln
 Tridacnidae Riesenmuscheln
 Tridacnidae spp.
+
+139
+
+Anhang III
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
 Gastropoda
 Archaeogastropoda Altschnecken
 Mesogastropoda Breitzüngler
@@ -4979,8 +5045,10 @@ Fechterschnecke
 Stylommatophora Landlungenschnecken
 Achatinellidae Achatschnecken
 Achatinella spp.
+Camaenidae Baumschnecken
+Papustyla pulcherrima
 
-134
+140
 
 Anhang III
 
@@ -4994,12 +5062,10 @@ Anhang II
 
 Anhang III
 
-Camaenidae Baumschnecken
-Papustyla pulcherrima
-
 Cnidaria
 Anthozoa
-Antipatharia Dörnchenkorallen, Schwarze Korallen
+Antipatharia Dörnchenkorallen, Schwarze
+Korallen
 ANTIPATHARIA spp.
 Gorgonaceae
 Corallidae
@@ -5008,7 +5074,7 @@ Corallium japonicum (China)
 Corallium konjoi (China)
 Corallium secundum (China)
 
-135
+141
 
 0.453
 
@@ -5020,26 +5086,20 @@ Anhang II
 
 Helioporacea
 Helioporidae Blaue Korallen
-Helioporidae spp.35
+Helioporidae spp.36
 Scleractinia Steinkorallen
-SCLERACTINIA spp.36
+SCLERACTINIA spp.37
 Stolonifera Röhrenkorallen
 Tubiporidae Orgelkorallen
-Tubiporidae spp.37
-Hydrozoa
-Milleporina Athekaten
-Milleporidae Feuerkorallen
-Milleporidae spp.38
+Tubiporidae spp.38
 
-35
 36
 37
 38
 
-136
+142
 
 Beinhaltet nur die Art Heliopora coerulea. Fossiles Material unterliegt nicht den CITES-Bestimmungen.
-Fossiles Material unterliegt nicht den CITES-Bestimmungen.
 Fossiles Material unterliegt nicht den CITES-Bestimmungen.
 Fossiles Material unterliegt nicht den CITES-Bestimmungen.
 
@@ -5053,14 +5113,20 @@ Anhang I
 
 Anhang II
 
+Hydrozoa
+Milleporina Athekaten
+Milleporidae Feuerkorallen
+Milleporidae spp.39
 Stylasterina
 Stylasteridae Filigrankorallen
-Stylasteridae spp. 39
+Stylasteridae spp.40
 
 39
+40
 
-137
+143
 
+Fossiles Material unterliegt nicht den CITES-Bestimmungen.
 Fossiles Material unterliegt nicht den CITES-Bestimmungen.
 
 Anhang III
@@ -5080,15 +5146,18 @@ Little-Princess-Agave
 Agave victoriae-reginae #4
 Königin-Victoria-Agave
 Nolina interrata
-(schliesst alle Teile und Erzeugnisse ein,
-namentlich Samen)
+(schliesst alle Teile und Erzeugnisse ein, namentlich Samen)
 Yucca queretaroensis
 Amaryllidaceae Amaryllisgewächse
 Galanthus spp. #4
 Schneeglöckchen
 Sternbergia spp. #4
 Gewitterblumen
-138
+Anacardiaceae Sumachgewächse
+Operculicarya decaryi
+Operculicarya hyphaenoides
+
+144
 
 Anhang III
 
@@ -5100,16 +5169,14 @@ Anhang I
 
 Anhang II
 
-Anacardiaceae Sumachgewächse
-Operculicarya decaryi
-Operculicarya hyphaenoides
 Operculicarya pachypus
 Apocynaceae Hundsgiftgewächse
 Hoodia spp. #9
 «Hungerkaktus»
 Pachypodium spp. #4
 Pachypodium ambongense
-Pachypodium baronii (enthält var. windsorii)
+Pachypodium baronii
+(enthält var. windsorii)
 Pachypodium decaryi
 Rauvolfia serpentina #2
 Schlangenholz
@@ -5117,7 +5184,10 @@ Araliaceae Efeugewächse
 Panax ginseng #3
 (nur die Population Russlands)
 Asiatischer Ginseng
-139
+Panax quinquefolius #3
+Amerikanischer Ginseng
+
+145
 
 Anhang III
 
@@ -5129,8 +5199,6 @@ Anhang I
 
 Anhang II
 
-Panax quinquefolius #3
-Amerikanischer Ginseng
 Araucariaceae Araukariengewächse
 Araucaria araucana
 Andentanne, Araukarie
@@ -5143,7 +5211,7 @@ Tillandsia kammii #4
 Tillandsia mauryana #4
 Tillandsia xerographica #4
 
-140
+146
 
 Anhang III
 
@@ -5158,23 +5226,24 @@ Anhang II
 Anhang III
 
 Cactaceae Kakteen
-CACTACEAE spp.40 #4, ausgenommen Pereskia
+CACTACEAE spp.41 #4, ausgenommen Pereskia
 spp., Pereskiopsis spp. und Quiabentia spp.,
 enthält u.A. Peyote (Lophophora williamsii),
 San Pedro (Echinopsis pachanoi), Königin der
 Nacht (Selenicereus grandiflorus), Feigenkaktus
 oder «nopal» (Opuntia spp.), Drachenfrucht
-oder Pitaya (Hylocereus spp., Selenicereus spp.),
-Regenhölzer oder «palos de agua» oder «rainsticks» (Corryocactus spp., Echinopsis spp.,
-Eulychnia spp.)
+oder Pitaya (Hylocereus spp., Selenicereus
+spp.), Regenhölzer oder «palos de agua» oder
+«rainsticks» (Corryocactus spp., Echinopsis
+spp., Eulychnia spp.)
 Ariocarpus spp.
 Wollfruchtkaktus
 Astrophytum asterias
 Seeigelkaktus
 
-40
+41
 
-141
+147
 
 Künstlich vermehrte Exemplare der folgenden Hybriden und/oder Kulturvariatäten unterliegen nicht den Bestimmungen des Abkommens:
 – Hatiora x graeseri
@@ -5207,7 +5276,7 @@ Mammillaria pectinifera
 Mammillaria solisioides
 Melocactus conoideus
 
-142
+148
 
 Anhang II
 
@@ -5232,7 +5301,7 @@ Pediocactus sileri
 Pelecyphora spp.
 Asselkaktus
 
-143
+149
 
 Anhang II
 
@@ -5255,9 +5324,8 @@ Sclerocactus pubispinus
 Sclerocactus wrightiae
 Strombocactus spp.
 Turbinicarpus spp.
-Uebelmannia spp.
 
-144
+150
 
 Anhang II
 
@@ -5271,6 +5339,7 @@ Anhang I
 
 Anhang II
 
+Uebelmannia spp.
 Caryocaraceae
 Caryocar costaricense #4
 Piquia
@@ -5285,11 +5354,8 @@ Fitzroya cupressoides
 Patagonische Zypresse, Alerchholz, Alerce
 Pilgerodendron uviferum
 Chilenische Flusszeder
-Cyatheaceae Baumfarne
-Cyathea spp. #4
-Becher-Baumfarne
 
-145
+151
 
 Anhang III
 
@@ -5301,6 +5367,9 @@ Anhang I
 
 Anhang II
 
+Cyatheaceae Baumfarne
+Cyathea spp. #4
+Becher-Baumfarne
 Cycadaceae Palmfarne
 CYCADACEAE spp. #4
 Cycas beddomei
@@ -5314,225 +5383,6 @@ DIDIEREACEAE spp. #4
 Dioscoreaceae Yamsgewächse
 Dioscorea deltoidea #4
 Delta-Yamswurzel (Diosgenin)
-Droseraceae Sonnentaugewächse
-Dionaea muscipula #4
-Venus-Fliegenfalle
-
-146
-
-Anhang III
-
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Ebenaceae Ebenholzgewächse
-Diospyros spp. #5
-(Populationen von Madagaskar)
-Diospyros aculeata #5 (inkl. var. meridionalis)
-Diospyros analamerensis #5
-Diospyros anosivolensis #5
-Diospyros baroniana #5
-Diospyros bemarivensis #5
-Diospyros bernieri #5
-Diospyros bernieriana #5
-Diospyros bezofensis #5
-Diospyros boinensis #5
-Diospyros boivinii #5
-(inkl. var. manongarivensis)
-Diospyros calophylla #5
-Diospyros caucheana #5
-Diospyros cinnamomoides #5
-Diospyros clusiifolia #5
-Diospyros conifera #5
-Diospyros coursiana #5
-Diospyros crassiflorides (D. crassiflora) #5
-Diospyros cupulifera #5
-Diospyros danguyana #5
-Diospyros decaryana #5
-Diospyros dycorypheoides #5
-(inkl. var. meridionalis)
-147
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Diospyros ebenifera #5
-Diospyros enervis #5
-Diospyros erinacea #5
-Diospyros erythrosperma #5
-Diospyros filipes #5
-Diospyros fuscovelutina #5
-Diospyros geayana #5
-Diospyros gneissicola #5
-Diospyros gracilipes #5 (inkl. vars. lecomtei,
-parvifolia, velutipes und subenervis)
-Diospyros greveana #5 (inkl. var. boinensis)
-Diospyros haplostylis #5
-(inkl. var. hilde-brandtii)
-Diospyros hazomainty #5
-Diospyros hemiteles #5
-Diospyros heterosepala #5
-Diospyros humbertiana #5
-Diospyros humbertii #5
-Diospyros implexicalyx #5
-Diospyros ketsensis #5
-Diospyros laevis #5
-Diospyros lamiana #5
-Diospyros lanceolata #5
-Diospyros latispathulata #5
-Diospyros lenticellata #5
-Diospyros leucocalyx #5
-Diospyros leucomelas #5
-148
-
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Diospyros lokohensis #5
-Diospyros louveli #5
-Diospyros madagascariensis #5
-Diospyros madecassa #5
-Diospyros magnifolia #5
-Diospyros manampetsae #5
-Diospyros mangabensis #5
-Diospyros mangorensis #5
-Diospyros mapingo #5
-Diospyros masoalensis #5
-Diospyros mcphersonii #5
-Diospyros meeusiana #5
-Diospyros microrhombus #5
-Diospyros montigena #5
-Diospyros myriophylla #5
-Diospyros myrtifolia #5
-Diospyros myrtilloides #5
-Diospyros natalensis #5
-Diospyros neraudii #5
-Diospyros nigricans #5
-Diospyros nodosa #5
-Diospyros obducta #5
-Diospyros occlusa #5
-Diospyros olacinoides #5
-Diospyros onivensis #5
-Diospyros parifolia #5
-Diospyros parvifolia #5
-149
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Diospyros perreticulata #5
-Diospyros perrieri #5
-Diospyros pervillei #5
-Diospyros platycalyx #5
-Diospyros pruinosa #5
-Diospyros quartzitarium #5
-Diospyros quercina #5
-Diospyros revaughanii #5
-Diospyros rubrolanata #5
-Diospyros sakalavarum #5 (inkl. var. mollifolia)
-Diospyros sclerophylla #5
-Diospyros seychellarum #5
-Diospyros sphaerosepala #5
-(inkl. var. calyculata)
-Diospyros stenocarpa #5
-Diospyros striicalyx #5
-Diospyros subacuta #5
-Diospyros subenervis #5
-Diospyros subfalciformis #5
-Diospyros subsessifolia #5
-Diospyros subtrinervis #5
-Diospyros tampinensis #5
-Diospyros tetraceros #5
-Diospyros tetrapoda #5
-Diospyros torquata #5 (inkl. var. mabaoides)
-Diospyros toxicaria #5
-Diospyros tropophylla #5
-150
-
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Diospyros urschii #5
-Diospyros velutipes #5
-Diospyros vera #5
-Diospyros vescoi #5 (inkl. var. mandrarensis)
-Diospyros viguieriana #5
-Euphorbiaceae Wolfsmilchgewächse
-Euphorbia spp.41 #4
-(nur sukkulente Arten gemäss der jeweils
-aktuellen Ausgabe von «The CITES Checklist
-of Succulent Euphorbia Taxa») enthält u.A.
-Candelilla-Wachs (E. antisyphilitica)
-Euphorbia ambovombensis
-Euphorbia capsaintemariensis
-Euphorbia cremersii (enthält forma viridifolia
-und var. rakotozafyi)
-
-41
-
-151
-
-Künstlich vermehrte Exemplare der folgenden Hybriden, Kulturvarietäten und Mutanten sind von den Bestimmungen des Übereinkommens ausgenommen:
-– Kulturvarietäten von Euphorbia trigona;
-– Kristaten (Kammformen) und Farbmutanten von Euphorbia lactea, die auf künstlich vermehrte Unterlagen von E. neriifolia gepfropft sind;
-– Kulturvarietäten von Euphorbia «Milii» (einschliesslich E. x lomi = E. milii x E. lophogona), welche in Sendungen mit mindestens 100 Exemplaren befördert werden und ohne Weiteres als künstlich vermehrt erkennbar sind.
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Euphorbia cylindrifolia (enthält ssp. tuberifera)
-Euphorbia decaryi (enthält vars. ampanihyensis,
-robinsonii und spirosticha)
-Euphorbia francoisii
-Euphorbia moratii (enthält vars. antsingiensis,
-bemarahensis und multiflora)
-Euphorbia parvicyathophora
-Euphorbia quartziticola
-Euphorbia tulearensis
-Fouquieriaceae Ocotillogewächse
-Fouquieria columnaris #4
-Fouquieria fascicolata
-Fouquieria purpusii
 
 152
 
@@ -5548,6 +5398,72 @@ Anhang II
 
 Anhang III
 
+Droseraceae Sonnentaugewächse
+Dionaea muscipula #4
+Venus-Fliegenfalle
+Ebenaceae Ebenholzgewächse
+Diospyros spp. #5
+(Populationen von Madagaskar)
+Euphorbiaceae Wolfsmilchgewächse
+Euphorbia spp.42 #4
+(nur sukkulente Arten gemäss der jeweils aktuellen Ausgabe von «The CITES Checklist of
+Succulent Euphorbia Taxa») enthält u.A.
+Candelilla-Wachs (E. antisyphilitica)
+Euphorbia ambovombensis
+Euphorbia capsaintemariensis
+
+42
+
+153
+
+Künstlich vermehrte Exemplare der folgenden Hybriden, Kulturvarietäten und Mutanten sind von den Bestimmungen des Übereinkommens ausgenommen:
+– Kulturvarietäten von Euphorbia trigona;
+– Kristaten (Kammformen) und Farbmutanten von Euphorbia lactea, die auf künstlich vermehrte Unterlagen von E. neriifolia gepfropft sind;
+– Kulturvarietäten von Euphorbia «Milii» (einschliesslich E. x lomi = E. milii x E. lophogona), welche in Sendungen mit mindestens 100 Exemplaren
+befördert werden und ohne Weiteres als künstlich vermehrt erkennbar sind.
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Euphorbia cremersii
+(enthält forma viridifolia und var. rakotozafyi)
+Euphorbia cylindrifolia
+(enthält ssp. tuberifera)
+Euphorbia decaryi
+(enthält vars. ampanihyensis, robinsonii und
+spirosticha)
+Euphorbia francoisii
+Euphorbia moratii (enthält vars. antsingiensis,
+bemarahensis und multiflora)
+Euphorbia parvicyathophora
+Euphorbia quartziticola
+Euphorbia tulearensis
+
+154
+
+Anhang II
+
+Anhang III
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
+Fagaceae
+Quercus mongolica #5 (Russische Föderation)
+Fouquieriaceae Ocotillogewächse
+Fouquieria columnaris #4
+Fouquieria fascicolata
+Fouquieria purpusii
 Gnetaceae
 Gnetum montanum #1 (Nepal)
 Berg-Tangil
@@ -5557,17 +5473,8 @@ Gavilan
 Lauraceae Loorbeergewächse
 Aniba rosaeodora#12
 Rosenholz
-Leguminosae (Fabaceae) Leguminosen
-(Hülsenfrüchtler)
-Caesalpinia echinata #10
-Fernambuk- oder Pernambuco-Holz, pau-brasil
-oder Brazilwood
-Dalbergia spp. #5
-(Populationen vonMadagaskar)
-Dalbergia cochinchinensis #5
 
-Dalbergia darienensis #2
-153
+155
 
 0.453
 
@@ -5579,15 +5486,44 @@ Anhang II
 
 Anhang III
 
+Leguminosae (Fabaceae) Leguminosen (Hülsenfrüchtler)
+Caesalpinia echinata #10
+Fernambuk- oder Pernambuco-Holz, pau-brasil
+oder Brazilwood
+Dalbergia spp. #5
+(Populationen vonMadagaskar)
+Dalbergia calycina #6
+(Population von Guatemala)
+Dalbergia cochinchinensis (D. cambodiana) #5
+Dalbergia cubilquitzensis #6
+(Population von Guatemala)
+Dalbergia darienensis #2
 (Population von Panama)
+Dalbergia glomerata #6
+(Population von Guatemala)
 Dalbergia granadillo #6
 Dalbergia nigra
 Rio-Palisander, Brasilianisches Rosenholz,
 Jacaranda
+
+156
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
 Dalbergia retusa #6
 Cocobolo
 Dalbergia stevensonii #6
 Honduras-Palisander
+Dalbergia tucurensis #6
+(Nicaragua, Guatemala)
 Dipteryx panamensis (Costa Rica, Nicaragua)
 Almendro de montaña, Waldmandelbaum
 Pericopsis elata #5
@@ -5598,8 +5534,37 @@ Pterocarpus santalinus #7
 Rotsandelholzbaum, Padouk, Kaliaturholzbaum,
 Rotes Sandelholz
 Senna meridionalis
+Liliaceae (Aloaceae) Liliengewächse
+Aloe spp. #4
+(ausgenommen ist Aloe vera, wird auch bezeichnet als Aloe barbadensis) enthält u.A.:
+Kap-Aloe oder Schwedenbitter (Aloe ferox)
 
-154
+157
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Aloe albida
+Aloe albiflora
+Aloe alfredii
+Aloe bakeri
+Aloe bellatula
+Aloe calcairophila
+Aloe compressa
+(enthält vars. paucituberculata, rugosquamosa
+und schistophila)
+Aloe delphinensis
+Aloe descoingsii
+Aloe fragilis
+
+158
+
+Anhang II
+
+Anhang III
 
 0.453
 
@@ -5607,24 +5572,22 @@ Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. �
 
 Anhang I
 
+Aloe haworthioides
+(enthält var. aurantiaca)
+Aloe helenae
+Aloe laeta
+(enthält var. maniaensis)
+Aloe parallelifolia
+Aloe parvula
+Aloe pillansii
+Aloe polyphylla
+Aloe rauhii
+Aloe suzannae
+Aloe versicolor
+
+159
+
 Anhang II
-
-Liliaceae (Aloaceae) Liliengewächse
-Aloe spp. #4
-(ausgenommen ist Aloe vera, wird auch
-bezeichnet als Aloe barbadensis) enthält u.A.:
-Kap-Aloe oder Schwedenbitter (Aloe ferox)
-Aloe albida
-Aloe albiflora
-Aloe alfredii
-Aloe bakeri
-Aloe bellatula
-Aloe calcairophila
-Aloe compressa (enthält vars. paucituberculata,
-rugosquamosa und schistophila)
-Aloe delphinensis
-
-155
 
 Anhang III
 
@@ -5634,35 +5597,10 @@ Natur- und Heimatschutz
 
 Anhang I
 
-Aloe descoingsii
-Aloe fragilis
-Aloe haworthioides (enthält var. aurantiaca)
-Aloe helenae
-Aloe laeta (enthält var. maniaensis)
-Aloe parallelifolia
-Aloe parvula
-Aloe pillansii
-Aloe polyphylla
-Aloe rauhii
-Aloe suzannae
-
-156
-
 Anhang II
 
 Anhang III
 
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Aloe versicolor
 Aloe vossii
 Magnoliaceae Magnoliengewächse
 Magnolia liliifera var. obovata #1 (Nepal)
@@ -5670,8 +5608,7 @@ Taungme-Baum
 Meliaceae Zedrachgewächse
 Cedrela fissilis #5 (Bolivien)
 Cedrela lilloi #5 (Bolivien)
-Cedrela odorata #5 (Bolivien, Brasilien,
-Guatemala, Kolumbien, Peru)
+Cedrela odorata #5 (Bolivien, Brasilien, Guatemala, Kolumbien, Peru)
 Cedrela, Cedro, Andenzeder, Westindische
 Zeder, Wohlriechender Cedrobaum
 Swietenia humilis #4
@@ -5683,66 +5620,42 @@ Amerikanischer Mahagonibaum
 Swietenia mahagoni #5
 Kuba- oder Westindisches Mahagoni, Echter
 Mahagonibaum
-157
+160
 
 0.453
 
-Natur- und Heimatschutz
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
 
 Anhang I
 
 Anhang II
+
+Anhang III
 
 Nepenthaceae Kannenpflanzengewächse
 Nepenthes spp. #4
 Kannenpflanzen
 Nepenthes khasiana
 Nepenthes rajah
-
-158
-
-Anhang III
-
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
+Oleaceae
+Fraxinus mandshurica #5
+(Russische Föderation)
 Orchidaceae Orchideen
-ORCHIDACEAE spp.42 #4
+ORCHIDACEAE spp.43 #4
 enthält u.A. Salep
-Aerangis ellisii43
-Dendrobium cruentum44
-
-42
-
-_
 
 43
-44
 
-159
+161
 
 Künstlich vermehrte Hybriden der folgenden Gattungen unterstehen nicht den Bestimmungen des Übereinkommens, wenn die Bedingungen unter a) und b)
 erfüllt sind: Cymbidium, Dendrobium, Phalaenopsis und Vanda:
 a) Die Exemplare sind ohne Weiteres erkennbar als künstlich vermehrt und zeigen keinerlei Anzeichen, dass sie der Natur entnommen sein könnten, wie z.B.
-mechanische Beschädigungen oder starke Dehydrierung, die durch Naturentnahme verursacht sein können, unregelmässigen Wuchs sowie heterogene Grösse
-und Gestalt innerhalb eines Taxons in einer Sendung, Blätter mit Algenbewuchs oder anderen epiphyllen Organismen, oder Schädigung durch Insekten oder
-andere Schadorganismen; und
-b)_ i)_wenn die Exemplare in nicht blühendem Zustand transportiert werden, muss die Sendung aus mindestens 20 Exemplaren pro Hybride bestehen, welche
-getrennt in individuellen Behältern (wie z.B. Kartons, Kisten, Holzverschläge oder einzelne Tablare von CC-Containern) abgepackt sind; die Pflanzen in jedem
-Behälter müssen in hohem Mass einheitlich und gesund sein; und die Sendung muss von Dokumenten, wie z.B. einer Handelsrechnung, begleitet sein, in welchen klar die Anzahl Pflanzen von jeder Hybride genannt wird; oder
-ii)_wenn die Exemplare in blühendem Zustand transportiert werden, mit mindestens einer voll geöffneten Blüte pro Exemplar, ist keine Mindestmenge
-pro Hybride erforderlich, aber die Exemplare müssen fertig verarbeitet sein für den Detailhandel, z.B. mit bedruckten Etiketten versehen oder in bedruckte Verpackungen abgepackt, welche den Namen der Hybride und das Land der Endverarbeitung angeben. Diese Angaben müssen gut sichtbar sein und eine einfache
-Überprüfung erlauben.
-Pflanzen, welche diese Bedingungen nicht klar erfüllen, müssen von gültigen CITES-Dokumenten begleitet sein.
-In-vitro Sämlings- oder Zellkulturen, in flüssigen oder auf festen Nährmedien, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
-In-vitro Sämlings- oder Zellkulturen, in flüssigen oder auf festen Nährmedien, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
+mechanische Beschädigungen oder starke Dehydrierung, die durch Naturentnahme verursacht sein können, unregelmässigen Wuchs sowie heterogene
+Grösse und Gestalt innerhalb eines Taxons in einer Sendung, Blätter mit Algenbewuchs oder anderen epiphyllen Organismen, oder Schädigung durch Insekten oder andere Schadorganismen; und
+b) i)
+wenn die Exemplare in nicht blühendem Zustand transportiert werden, muss die Sendung aus mindestens 20 Exemplaren pro Hybride bestehen, welche getrennt in individuellen Behältern (wie z.B. Kartons, Kisten, Holzverschläge oder einzelne Tablare von CC-Containern) abgepackt sind; die
+Pflanzen in jedem Behälter müssen in hohem Mass einheitlich und gesund sein; und die Sendung muss von Dokumenten, wie z.B. einer Handelsrechnung, begleitet sein, in welchen klar die Anzahl Pflanzen von jeder Hybride genannt wird; oder
 
 0.453
 
@@ -5754,24 +5667,27 @@ Anhang II
 
 Anhang III
 
-Laelia jongheana45
-Laelia lobata46
-Paphiopedilum spp.47
+Aerangis ellisii44
+Dendrobium cruentum45
+Laelia jongheana46
+Laelia lobata47
+Paphiopedilum spp.48
 Venus-Schuh
-Peristeria elata48
-Phragmipedium spp.49
-Renanthera imschootiana50
 
+ii)
+
+44
 45
 46
 47
 48
-49
-50
 
-160
+162
 
-In-vitro Sämlings- oder Zellkulturen, in flüssigen oder auf festen Nährmedien, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
+wenn die Exemplare in blühendem Zustand transportiert werden, mit mindestens einer voll geöffneten Blüte pro Exemplar, ist keine Mindestmenge
+pro Hybride erforderlich, aber die Exemplare müssen fertig verarbeitet sein für den Detailhandel, z.B. mit bedruckten Etiketten versehen oder in bedruckte Verpackungen abgepackt, welche den Namen der Hybride und das Land der Endverarbeitung angeben. Diese Angaben müssen gut sichtbar
+sein und eine einfache Überprüfung erlauben.
+Pflanzen, welche diese Bedingungen nicht klar erfüllen, müssen von gültigen CITES-Dokumenten begleitet sein.
 In-vitro Sämlings- oder Zellkulturen, in flüssigen oder auf festen Nährmedien, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
 In-vitro Sämlings- oder Zellkulturen, in flüssigen oder auf festen Nährmedien, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
 In-vitro Sämlings- oder Zellkulturen, in flüssigen oder auf festen Nährmedien, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
@@ -5788,6 +5704,9 @@ Anhang II
 
 Anhang III
 
+Peristeria elata49
+Phragmipedium spp.50
+Renanthera imschootiana51
 Orobanchaceae Sommerwurzgewächse
 Cistanche deserticola #4
 Wüsten-Ginseng
@@ -5796,16 +5715,16 @@ Beccariophoenix madagascariensis #4
 Chrysalidocarpus decipiens
 Trügerische Goldfruchtpalme
 Lemurophoenix halleuxii
-Lodoicea maldivica #13 (Seychellen)
-Seychellennuss
-Marojejya darianii
-Neodypsis decaryi #4
-Dreieckpalme, Dreikantpalme
-Ravenea louvelii
-Ravenea rivularis
-Satranala decussilvae
 
-161
+49
+50
+51
+
+163
+
+In-vitro Sämlings- oder Zellkulturen, in flüssigen oder auf festen Nährmedien, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
+In-vitro Sämlings- oder Zellkulturen, in flüssigen oder auf festen Nährmedien, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
+In-vitro Sämlings- oder Zellkulturen, in flüssigen oder auf festen Nährmedien, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
 
 0.453
 
@@ -5817,6 +5736,14 @@ Anhang II
 
 Anhang III
 
+Lodoicea maldivica #13 (Seychellen)
+Seychellennuss
+Marojejya darianii
+Neodypsis decaryi #4
+Dreieckpalme, Dreikantpalme
+Ravenea louvelii
+Ravenea rivularis
+Satranala decussilvae
 Voanioala gerardii
 Papaveraceae Mohngewächse
 Meconopsis regia #1 (Nepal)
@@ -5824,6 +5751,19 @@ Gelber Himalaya-Mohn
 Passifloraceae Passionsblumen
 Adenia firingalavensis
 Adenia olaboensis
+
+164
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
 Adenia subsessilifolia
 Pedaliaceae Sesamgewächse
 Uncarina grandidieri
@@ -5835,40 +5775,13 @@ Pinus koraiensis #5 (Russland)
 Podocarpaceae Steineibengewächse
 Podocarpus neriifolius #1 (Nepal)
 Oleanderblättrige Steineibe
-
-162
-
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
 Podocarpus parlatorei
 Pinoholzbaum
 Portulacaceae Portulakgewächse
 Anacampseros spp. #4
 Liebesröschen
-Avonia spp. #4
-Lewisia serrata #4
-Primulaceae Primelgewächse
-Cyclamen51 spp. #4
-Alpenveilchen, Zyklamen
-Ranunculaceae Hahnenfussgewächse
-Adonis vernalis #2
-Frühlings-Adonisröschen
-Hydrastis canadensis #8
-Goldsiegelwurzel, Gelbwurzel
 
-51
-
-163
-
-Künstlich vermehrte Exemplare von Kultivaren von Cyclamen persicum unterstehen nicht den Bestimmungen des Übereinkommens. Diese Ausnahmebestimmung gilt jedoch nicht für Exemplare, welche als ruhende Knollen befördert werden.
+165
 
 0.453
 
@@ -5878,12 +5791,37 @@ Anhang I
 
 Anhang II
 
+Anhang III
+
+Avonia spp. #4
+Lewisia serrata #4
+Primulaceae Primelgewächse
+Cyclamen52 spp. #4
+Alpenveilchen, Zyklamen
+Ranunculaceae Hahnenfussgewächse
+Adonis vernalis #2
+Frühlings-Adonisröschen
+Hydrastis canadensis #8
+Goldsiegelwurzel, Gelbwurzel
 Rosaceae Rosengewächse
 Prunus africana #4
 Afrikanisches Stinkholz, Pygeum
 Rubiaceae Krappgewächse
 Balmea stormiae
 Ayuque
+52
+
+166
+
+Künstlich vermehrte Exemplare von Kultivaren von Cyclamen persicum unterstehen nicht den Bestimmungen des Übereinkommens. Diese Ausnahmebestimmung gilt jedoch nicht für Exemplare, welche als ruhende Knollen befördert werden.
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
 
 Santalaceae Sandelholzgewächse
 Osyris lanceolata #2
@@ -5896,20 +5834,6 @@ Schlauchpflanzen
 Sarracenia oreophila
 Gebirgs-Schlauchpflanze
 Sarracenia rubra ssp. alabamensis
-164
-
-Anhang III
-
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
 Alabama-Schlauchpflanze
 Sarracenia rubra ssp. jonesii
 Jones’ Schlauchpflanze
@@ -5918,78 +5842,6 @@ Picrorhiza kurrooa #2
 (enthält nicht Picrorhiza scrophulariiflora)
 Stangeriaceae Palmfarne
 Bowenia spp. #4
-Stangeria eriopus
-Taxaceae Eibengewächse
-Taxus chinensis
-einschliesslich Unterarten #2
-Chinesische Eibe (Taxol, Paclitaxel)
-Taxus cuspidata
-einschliesslich Unterarten52 #2
-Japanische Eibe (Taxol, Paclitaxel)
-52
-
-165
-
-Künstlich vermehrte, lebende Exemplare von Hybriden und Kultivaren von Taxus cuspidata (z.B. Taxus x media) in Töpfen oder anderen kleinen Gefässen
-unterstehen nicht den Bestimmungen des Übereinkommens, wenn die Sendung von einer Etikette oder einem Dokument begleitet ist, wo der Name der
-Hybride(n) oder des Kultivars/der Kultivare angegeben und der Text «künstlich vermehrt» enthalten ist.
-
-0.453
-
-Natur- und Heimatschutz
-
-Anhang I
-
-Anhang II
-
-Anhang III
-
-Taxus fuana
-einschliesslich Unterarten #2
-Eibe (Taxol, Paclitaxel)
-Taxus sumatrana
-einschliesslich Unterarten #2
-Eibe (Taxol, Paclitaxel)
-Taxus wallichiana #2
-Himalaya-Eibe, Wallichs Eibe
-(Taxol, Paclitaxel)
-Thymelaeaceae (Aquilariaceae) Seidelbastgewächse
-Aquilaria spp. #14
-Adlerholz, Agarholz
-Gonystylus spp. #4
-Ramin
-Gyrinops spp. #14
-Adlerholz, Agarholz
-Trochodendraceae (Tetracentraceae)
-Tetracentron sinense #1 (Nepal)
-Ährenblütiger Scheinjudasbaum
-Valerianaceae Baldriangewächse
-Nardostachys grandiflora #2
-Indische Narde
-166
-
-0.453
-
-Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
-
-Anhang I
-
-Anhang II
-
-Vitaceae Weinrebengewächse
-Cyphostemma elephantopus
-Cyphostemma laza
-Cyphostemma montagnacii
-Welwitschiaceae Weltwitschien
-Welwitschia mirabilis #4
-Welwitschie
-Zamiaceae Palmfarne
-ZAMIACEAE spp. #4
-Ceratozamia spp.
-Chigua spp.
-Encephalartos spp.
-Brotfrucht-Palmen, Brotpalmenfarne
-Microcycas calocoma
 
 167
 
@@ -6003,8 +5855,96 @@ Anhang I
 
 Anhang II
 
+Anhang III
+
+Stangeria eriopus
+Taxaceae Eibengewächse
+Taxus chinensis
+einschliesslich Unterarten #2
+Chinesische Eibe (Taxol, Paclitaxel)
+Taxus cuspidata
+einschliesslich Unterarten53 #2
+Japanische Eibe (Taxol, Paclitaxel)
+Taxus fuana
+einschliesslich Unterarten #2
+Eibe (Taxol, Paclitaxel)
+Taxus sumatrana
+einschliesslich Unterarten #2
+Eibe (Taxol, Paclitaxel)
+Taxus wallichiana #2
+Himalaya-Eibe, Wallichs Eibe
+(Taxol, Paclitaxel)
+
+53
+
+168
+
+Künstlich vermehrte, lebende Exemplare von Hybriden und Kultivaren von Taxus cuspidata (z.B. Taxus x media) in Töpfen oder anderen kleinen Gefässen
+unterstehen nicht den Bestimmungen des Übereinkommens, wenn die Sendung von einer Etikette oder einem Dokument begleitet ist, wo der Name der Hybride(n) oder des Kultivars/der Kultivare angegeben und der Text «künstlich vermehrt» enthalten ist.
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
+Anhang III
+
+Thymelaeaceae (Aquilariaceae) Seidelbastgewächse
+Aquilaria spp. #14
+Adlerholz, Agarholz
+Gonystylus spp. #4
+Ramin
+Gyrinops spp. #14
+Adlerholz, Agarholz
+Trochodendraceae (Tetracentraceae)
+Tetracentron sinense #1 (Nepal)
+Ährenblütiger Scheinjudasbaum
+Valerianaceae Baldriangewächse
+Nardostachys grandiflora #2
+Indische Narde
+Vitaceae Weinrebengewächse
+Cyphostemma elephantopus
+Cyphostemma laza
+Cyphostemma montagnacii
+
+169
+
+0.453
+
+Natur- und Heimatschutz
+
+Anhang I
+
+Anhang II
+
+Welwitschiaceae Weltwitschien
+Welwitschia mirabilis #4
+Welwitschie
+Zamiaceae Palmfarne
+ZAMIACEAE spp. #4
+Ceratozamia spp.
+Chigua spp.
+Encephalartos spp.
+Brotfrucht-Palmen, Brotpalmenfarne
+Microcycas calocoma
 Zingiberaceae Ingwergewächse
 Hedychium philippinense #4
+
+170
+
+Anhang III
+
+0.453
+
+Internationaler Handel mit gefährdeten Arten freilebender Tiere und Pflanzen. Übereink.
+
+Anhang I
+
+Anhang II
+
 Zygophyllaceae Jochblattgewächse
 Bulnesia sarmientoi #11 (Argentinien)
 Palo Santo, Paraguay Lignum-Vitae, Guaïac oil,
@@ -6012,20 +5952,18 @@ Guayacol
 Guaiacum spp. #2
 Guajakholz, Lignum-Vitae, Pockholz
 
-168
+171
 
 Anhang III
 
 0.453
 
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
 Anhang IV
 
 Übereinkommen über den internationalen Handel
 mit gefährdeten Arten freilebender Tiere und Pflanzen
-
 Ausfuhrgenehmigung Nr.:.........................
 Ausfuhrland:..........................................
 
@@ -6063,14 +6001,15 @@ ausstellt
 *
 **
 
+172
+
 Anzugeben ist die Art des Erzeugnisses
 Nichtzutreffendes streichen
 
-169
-
 0.453
 
-Natur- und Heimatschutz
+Internationaler Handel mit gefährdeten Arten
+freilebender Tiere und Pflanzen. Übereink.
 
 Beschreibung des Exemplars (der Exemplare) oder des Teils (der Teile) oder des
 Erzeugnisses (der Erzeugnisse) aus Exemplaren einschliesslich etwa angebrachter
@@ -6110,21 +6049,20 @@ und Vulgärbezeichnung)
 Stempel der abfertigenden Stellen
 a) bei der Ausfuhr
 
-53
+54
 
-170
-
-b) bei der Einfuhr53
+b) bei der Einfuhr54
 
 Dieser Stempel entwertet diese Genehmigung für den weiteren Handel;
 diese Genehmigung ist der Vollzugsbehörde auszuhändigen.
 
+173
+
 0.453
 
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
-Geltungsbereich des Übereinkommens 24. Juli 201454
+Geltungsbereich des Übereinkommens 24. Juli 201455
 Vertragsstaaten
 
 Ratifikation
@@ -6203,7 +6141,9 @@ Côte d’Ivoire
 30. Juni
 21. November
 
-54
+55
+
+174
 
 Inkrafttreten
 
@@ -6310,11 +6250,10 @@ AS 1975 1135, 1976 1428, 1977 979, 1978 1413, 1979 1188, 1981 951 1352, 1982 27
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
-171
-
 0.453
 
-Natur- und Heimatschutz
+Internationaler Handel mit gefährdeten Arten
+freilebender Tiere und Pflanzen. Übereink.
 
 Vertragsstaaten
 
@@ -6367,7 +6306,6 @@ Kanada
 Kap Verde
 Kasachstan
 Katar*
-Kenia
 
 26. Juli
 1977
@@ -6446,7 +6384,6 @@ Kenia
 2000 B
 8. Mai
 2001 B
-13. Dezember 1978
 
 24. Oktober
 1977
@@ -6523,15 +6460,11 @@ Kenia
 2000
 6. August
 2001
-13. März
-1979
-
-172
+175
 
 0.453
 
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
 Vertragsstaaten
 
@@ -6541,6 +6474,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kenia
 Kirgisistan
 Kolumbien
 Komoren
@@ -6584,6 +6518,7 @@ Niederlande*
 Aruba
 Curaçao
 
+13. Dezember 1978
 4. Juni
 2007 B
 31. August
@@ -6662,6 +6597,8 @@ Curaçao
 7. April
 1999
 
+13. März
+1979
 2. September 2007
 29. November 1981
 21. Februar
@@ -6737,9 +6674,12 @@ Curaçao
 6. Juni
 1999
 
-173
+176
 
 0.453
+
+Internationaler Handel mit gefährdeten Arten
+freilebender Tiere und Pflanzen. Übereink.
 
 Vertragsstaaten
 
@@ -6786,10 +6726,6 @@ Somalia
 Spanien*
 Sri Lanka
 Südafrika*
-Sudan*
-174
-
-Natur- und Heimatschutz
 
 Ratifikation
 Beitritt (B)
@@ -6869,8 +6805,6 @@ Inkrafttreten
 1979 B
 15. Juli
 1975
-26. Oktober
-1982
 
 6. Juni
 1999
@@ -6948,13 +6882,11 @@ Inkrafttreten
 1979
 13. Oktober
 1975
-24. Januar
-1983
+177
 
 0.453
 
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
 Vertragsstaaten
 
@@ -6964,6 +6896,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Sudan*
 Suriname*
 Swasiland
 Syrien*
@@ -7006,6 +6939,8 @@ Cunha)
 Vereinigte Staaten*
 Vietnam
 
+26. Oktober
+1982
 17. November 1980 B
 26. Februar
 1997 B
@@ -7049,6 +6984,8 @@ Vietnam
 2. August
 1976 B
 
+24. Januar
+1983
 15. Februar
 1981
 27. Mai
@@ -7159,11 +7096,12 @@ Vietnam
 1975
 1994
 
-175
+178
 
 0.453
 
-Natur- und Heimatschutz
+Internationaler Handel mit gefährdeten Arten
+freilebender Tiere und Pflanzen. Übereink.
 
 Vertragsstaaten
 
@@ -7177,16 +7115,6 @@ Zypern
 27. August
 18. Oktober
 
-*
-
-a
-
-b
-
-c
-
-176
-
 Inkrafttreten
 
 1980 B
@@ -7196,27 +7124,35 @@ Inkrafttreten
 1. Juli
 1975
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der CITES: www.cites.org/ eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a
+
 Vom 31. Okt. 1976 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
 Volksrepublik China. Auf Grund der chinesischen Erklärung vom 9. Juni 1997 ist das
 Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+
+b
+
 Vom 22 April 1987 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
 Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
-Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
-der chinesischen Erklärung vom 22. Nov. 1999 ist das Übereink. seit dem 20. Dez. 1999
-auch in der SAR Macau anwendbar.
+Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
+chinesischen Erklärung vom 22. Nov. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch
+in der SAR Macau anwendbar.
+
+c
+
 Das Übereink. gilt nicht für Tokelau.
+
+179
 
 0.453
 
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
 Geltungsbereich der Änderung
 von Artikel XI Ziffer 3 Buchstabe a am 15. Mai 2009
@@ -7268,6 +7204,7 @@ Gabun
 Georgien
 Grenada
 Griechenland
+Guinea-Bissau
 
 28. März
 1983
@@ -7341,6 +7278,8 @@ Griechenland
 1999
 8. Oktober
 1992
+16. Mai
+1990
 
 13. April
 1987
@@ -7415,11 +7354,15 @@ Griechenland
 28. November 1999
 6. Januar
 1993
-177
+14. August
+1990
+
+180
 
 0.453
 
-Natur- und Heimatschutz
+Internationaler Handel mit gefährdeten Arten
+freilebender Tiere und Pflanzen. Übereink.
 
 Staaten
 
@@ -7428,7 +7371,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Guinea-Bissau
 Guyana
 Indien
 Indonesien
@@ -7473,8 +7415,6 @@ Monaco
 Mongolei
 Montenegro
 
-16. Mai
-1990
 22. April
 1987
 5. Februar
@@ -7554,8 +7494,6 @@ Montenegro
 26. März
 2007 N
 
-14. August
-1990
 21. Juni
 1987
 13. April
@@ -7636,12 +7574,11 @@ Montenegro
 3. Juni
 2006
 
-178
+181
 
 0.453
 
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
 Staaten
 
@@ -7693,6 +7630,7 @@ Slowenien
 Simbabwe
 Slowakei
 Südafrika
+Surinam
 
 13. Juni
 1997
@@ -7786,6 +7724,8 @@ Südafrika
 1993 N
 1. Oktober
 1982
+17. August
+1981
 
 6. Juni
 6. Juni
@@ -7822,6 +7762,9 @@ Südafrika
 13. April
 1. Januar
 13. April
+13. April
+
+182
 
 1999
 1999
@@ -7858,12 +7801,12 @@ Südafrika
 1987
 1993
 1987
-
-179
+1987
 
 0.453
 
-Natur- und Heimatschutz
+Internationaler Handel mit gefährdeten Arten
+freilebender Tiere und Pflanzen. Übereink.
 
 Staaten
 
@@ -7872,7 +7815,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Surinam
 Swasiland
 Syrien
 Togo
@@ -7893,8 +7835,6 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
-17. August
-1981
 26. Februar
 1997
 30. April
@@ -7929,7 +7869,6 @@ Zypern
 20. August
 1986
 
-13. April
 27. Mai
 29. Juli
 13. April
@@ -7950,7 +7889,6 @@ Zypern
 20. April
 13. April
 
-1987
 1997
 2003
 1987
@@ -7972,7 +7910,7 @@ Zypern
 1987
 
 Geltungsbereich der Änderung des Artikels XXI
-am 29. November 201355
+am 29. November 201356
 Vertragsstaaten
 
 Ratifikation
@@ -8036,16 +7974,15 @@ Burkina Faso
 29. November 2013
 29. November 2013
 
-55
-
-180
+56
 
 AS 2013 4103 4101; BBl 1994 II 370
 
+183
+
 0.453
 
-Internationaler Handel mit gefährdeten Arten
-freilebender Tiere und Pflanzen. Übereink.
+Natur- und Heimatschutz
 
 Vertragsstaaten
 
@@ -8098,6 +8035,7 @@ Mauritius
 Mexiko
 Moldau
 Monaco
+Neuseeland
 
 6. September 1985
 7. Juli
@@ -8173,6 +8111,8 @@ Monaco
 28. November 2008
 24. August
 1983
+4. August
+1997
 
 29. November 2013
 29. November 2013
@@ -8218,11 +8158,14 @@ Monaco
 29. November 2013
 29. November 2013
 29. November 2013
-181
+29. November 2013
+
+184
 
 0.453
 
-Natur- und Heimatschutz
+Internationaler Handel mit gefährdeten Arten
+freilebender Tiere und Pflanzen. Übereink.
 
 Vertragsstaaten
 
@@ -8231,7 +8174,6 @@ Beitritt (B)
 
 Inkrafttreten
 
-Neuseeland
 Nicaragua
 Niederlande
 Niger
@@ -8271,8 +8213,6 @@ Venezuela
 Vereinigtes Königreich
 Zypern
 
-4. August
-1997
 20. September 2012
 12. Februar
 1985
@@ -8379,11 +8319,11 @@ Zypern
 29. November 2013
 29. November 2013
 29. November 2013
-29. November 2013
 
-Vorbehalte der Schweiz56
-56
+185
 
-182
+0.453
 
-S. Erläuterungen zu den Anhängen I–III Ziff. 8. Hievor.
+186
+
+Natur- und Heimatschutz
