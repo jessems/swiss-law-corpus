@@ -4,8 +4,8 @@ sr: "0.101.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598"
 title: "Protocollo n. 7 del 22 novembre 1984 alla Convenzione per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali"
 lang: "it"
-version: "2011-02-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20110203/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20110203-it-pdf-a.pdf"
+version: "2015-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20150205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20150205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Istrumento di ratificazione depositato dalla Svizzera il 24 febbraio 1988
 Entrato in vigore per la Svizzera il 1° novembre 1988
 Emendato dal Protocollo n. 11 dell’11 maggio 19943
 
-(Stato 3 febbraio 2011)
+(Stato 5 febbraio 2015)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 Risoluti ad adottare ulteriori misure per assicurare la garanzia collettiva di taluni
@@ -30,6 +30,7 @@ diritti e libertà mediante la Convenzione per la salvaguardia dei Diritti dell�
 delle Libertà fondamentali, firmata a Roma il 4 novembre 19504 (qui di seguito
 denominata «la Convenzione»),
 Hanno convenuto quanto segue:
+
 Art. 1
 
 Garanzie processuali in ordine all’espulsione di stranieri
@@ -60,8 +61,7 @@ di colpa o la condanna. L’esercizio di questo diritto, ivi inclusi i motivi pe
 può essere invocato, sarà stabilito per legge.
 RU 1988 1598; FF 1986 II 417
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1988 1596
 3
@@ -73,7 +73,7 @@ RS 0.101
 
 0.101.07
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 2. Tale diritto potrà essere oggetto di eccezioni in caso di infrazioni minori come
 stabilito da legge o in casi nei quali la persona interessata sia stata giudicata in prima
@@ -119,9 +119,9 @@ tale territorio il Protocollo entrerà in vigore il primo giorno del mese succes
 scadenza di due mesi dalla data di ricezione della dichiarazione da parte del Segretario Generale.
 2
 
-0.101.07
+Salvaguardia dei diritti dell’uomo e delle libertà fondamentali. Prot. n. 7
 
-Prot. n. 7
+0.101.07
 
 3. Qualsiasi dichiarazione fatta in virtù dei due paragrafi precedenti potrà essere ritirata o modificata per quel che concerne ogni territorio menzionato in detta dichiarazione, mediante notifica indirizzata al Segretario Generale. Il ritiro o la modifica
 avrà effetto esecutivo a decorrere dal primo giorno del mese successivo alla scadenza di un periodo di due mesi dopo la data di ricezione della notifica da parte del
@@ -168,7 +168,7 @@ scadenza di un periodo di due mesi dopo la data del deposito degli strumenti di 
 0.101.07
 Art. 10
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Funzioni del depositario
 
@@ -200,11 +200,11 @@ invierà copia conforme a ciascuno Stato membro del Consiglio d’Europa.
 
 4
 
+Salvaguardia dei diritti dell’uomo e delle libertà fondamentali. Prot. n. 7
+
 0.101.07
 
-Prot. n. 7
-
-Campo d’applicazione il 3 febbraio 20115
+Campo d’applicazione il 5 febbraio 20155
 Stati partecipanti
 
 Albaniaa
@@ -212,6 +212,7 @@ Andorra
 Armenia
 Austria*
 Azerbaigian*
+Belgio
 Bosnia e Erzegovina
 Bulgaria
 Cipro
@@ -245,7 +246,6 @@ San Marino* a
 Serbia
 Slovacchiab
 Sloveniaa
-Spagna*
 5
 
 Ratifica
@@ -257,6 +257,7 @@ successione (S)
 26 aprile
 14 maggio
 15 aprile
+13 aprile
 12 luglio
 4 novembre
 15 settembre
@@ -290,7 +291,6 @@ successione (S)
 3 marzo
 18 marzo
 28 giugno
-16 settembre
 
 Entrata in vigore
 
@@ -299,6 +299,7 @@ Entrata in vigore
 2002
 1986
 2002
+2012
 2002
 2000
 2000
@@ -332,12 +333,12 @@ Entrata in vigore
 2004
 1992
 1994
-2009
 
 1° gennaio
 1° agosto
 1° luglio
 1° novembre
+1° luglio
 1° luglio
 1° ottobre
 1° febbraio
@@ -372,13 +373,13 @@ Entrata in vigore
 1° giugno
 1° gennaio
 1° settembre
-1° dicembre
 
 1997
 2008
 2002
 1988
 2002
+2012
 2002
 2001
 2000
@@ -412,11 +413,10 @@ Entrata in vigore
 2004
 1993
 1994
-2009
 
-Vedi RU 2004 2007, 2006 3249 e 2011 805. Una versione aggiornata del campo
-d’applicazione è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+RU 2004 2007, 2006 3249, 2011 805 e 2015 587.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 5
 
@@ -424,6 +424,7 @@ d’applicazione è pubblicata sul sito internet del DFAE
 
 Stati partecipanti
 
+Spagna*
 Svezia* a
 Svizzera* a
 Ucrainaa
@@ -434,12 +435,13 @@ a
 
 b
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Ratifica
 Dichiarazione di
 successione (S)
 
+16 settembre
 8 novembre
 24 febbraio
 11 settembre
@@ -447,16 +449,19 @@ successione (S)
 
 Entrata in vigore
 
+2009
 1985
 1988
 1997
 1992
 
+1° dicembre
 1° novembre
 1° novembre
 1° dicembre
 1° febbraio
 
+2009
 1988
 1988
 1997
