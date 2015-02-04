@@ -4,8 +4,8 @@ sr: "0.101.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598"
 title: "Protocole n<sup>o</sup> 7 du 22 novembre 1984 à la Convention de sauvegarde des droits de l'homme et des libertés fondamentales"
 lang: "fr"
-version: "2011-02-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20110203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20110203-fr-pdf-a.pdf"
+version: "2015-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20150205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20150205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,16 +22,17 @@ Instrument de ratification déposé par la Suisse le 24 février 1988
 Entré en vigueur pour la Suisse le 1er novembre 1988
 Amendé par le Protocole no 11 du 11 mai 19942
 
-(Etat le 3
+(Etat le 5
 
-février 2011)
+février 2015)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Protocole,
-Résolus à prendre de nouvelles mesures propres à assurer la garantie collective de
+résolus à prendre de nouvelles mesures propres à assurer la garantie collective de
 certains droits et libertés par la Convention de sauvegarde des droits de l’homme et
 des libertés fondamentales, signée à Rome le 4 novembre 19503 (ci-après dénommée
 «la Convention»),
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
+
 Art. 1
 
 Garanties procédurales en cas d’expulsion d’étrangers
@@ -124,9 +125,9 @@ Général.
 
 2
 
-0.101.07
+Sauvegarde des droits de l’homme et des libertés fondamentales. Prot. no 7
 
-Protocole no 7
+0.101.07
 
 3. Toute déclaration faite en vertu des deux paragraphes précédents pourra être retirée ou modifiée en ce qui concerne tout territoire désigné dans cette déclaration, par
 notification adressée au Secrétaire Général. Le retrait ou la modification prendra
@@ -200,11 +201,11 @@ Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en comm
 
 4
 
+Sauvegarde des droits de l’homme et des libertés fondamentales. Prot. no 7
+
 0.101.07
 
-Protocole no 7
-
-Champ d’application le 3 février 20114
+Champ d’application le 5 février 20154
 Etats parties
 
 Ratification
@@ -215,6 +216,7 @@ Andorre
 Arménie
 Autriche*
 Azerbaïdjan*
+Belgique
 Bosnie et Herzégovine
 Bulgarie
 Chypre
@@ -254,6 +256,7 @@ Serbie
 26 avril
 14 mai
 15 avril
+13 avril
 12 juillet
 4 novembre
 15 septembre
@@ -297,6 +300,7 @@ Entrée en vigueur
 2002
 1986
 2002
+2012
 2002
 2000
 2000
@@ -335,6 +339,7 @@ Entrée en vigueur
 1er août
 1er juillet
 1er novembre
+1er juillet
 1er juillet
 1er octobre
 1er février
@@ -375,6 +380,7 @@ Entrée en vigueur
 2002
 1988
 2002
+2012
 2002
 2001
 2000
@@ -409,9 +415,9 @@ Entrée en vigueur
 1989
 2004
 
-RO 2004 2007, 2006 3249 et 2011 805.
+RO 2004 2007, 2006 3249, 2011 805, 2015 587.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(/www.dfae.admin.ch/traites).
 
 5
 
@@ -436,12 +442,6 @@ Ukrainea
 24 février
 11 septembre
 
-*
-
-a
-
-b
-
 Entrée en vigueur
 
 1992
@@ -462,17 +462,15 @@ Entrée en vigueur
 1988
 1997
 
-Réserves et déclarations.
-Les réserves et déclarations, à l’exception des réserves de la Suisse, ne sont pas publiées
-au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site
-Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-Cet Etat étend aux art. 1 à 5 du Prot. no 7 la reconnaissance du droit de recours individuel
-et de la juridiction obligatoire de la Cour (art. 34 et 46 de la Conv. de sauvegarde des
-droits de l’homme et des libertés fondamentales – RS 0.101) jusqu’à l’entrée en vigueur
-du Prot. no 11 (RS 0.101.09) le 1er nov. 1998.
-18.03.1992: date du dépôt de l’instrument de ratification par la République fédérative
-tchèque et slovaque.
+* Réserves et déclarations.
+Les réserves et déclarations, à l’exception des réserves de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Cet Etat étend aux art. 1 à 5 du Prot. no 7 la reconnaissance du droit de recours individuel et
+de la juridiction obligatoire de la Cour (art. 34 et 46 de la Conv. de sauvegarde des droits de
+l’homme et des libertés fondamentales – RS 0.101) jusqu’à l’entrée en vigueur du Prot. no
+11 (RS 0.101.09) le 1er nov. 1998.
+b 18.03.1992: date du dépôt de l’instrument de ratification par la République fédérative tchèque et slovaque.
 
 Réserves
 Suisse5
