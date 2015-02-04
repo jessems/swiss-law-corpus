@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Übereinkommen vom 10. Dezember 1984 gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2012-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20121106/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20121106-de-pdf-a.pdf"
+version: "2015-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20150205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20150205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 6. Oktober 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 2. Dezember 1986
 In Kraft getreten für die Schweiz am 26. Juni 1987
 
-(Stand am 28. September 2012)
+(Stand am 5. Februar 2015)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -82,7 +82,8 @@ von irgendeiner Person begangene Handlungen, die eine Mittäterschaft oder Teiln
 
 2
 
-Folter und andere grausame Behandlung
+Folter und andere grausame, unmenschliche oder erniedrigende Behandlung
+oder Strafe. Übereink.
 
 0.105
 
@@ -167,7 +168,8 @@ mit allen möglicherweise zwischen ihnen bestehenden Verträgen über gegenseiti
 Rechtshilfe nach.
 4
 
-Folter und andere grausame Behandlung
+Folter und andere grausame, unmenschliche oder erniedrigende Behandlung
+oder Strafe. Übereink.
 
 0.105
 
@@ -206,7 +208,6 @@ und angemessene Entschädigung einschliesslich der Mittel für eine möglichst v
 seine Hinterbliebenen Anspruch auf Entschädigung.
 2. Dieser Artikel berührt nicht einen nach innerstaatlichem Recht bestehenden
 Anspruch des Opfers oder anderer Personen auf Entschädigung.
-
 5
 
 0.105
@@ -249,7 +250,8 @@ diesen Versammlungen, die beschlussfähig sind, wenn zwei Drittel der Vertragsst
 
 6
 
-Folter und andere grausame Behandlung
+Folter und andere grausame, unmenschliche oder erniedrigende Behandlung
+oder Strafe. Übereink.
 
 0.105
 
@@ -288,14 +290,16 @@ und die Einrichtungen zur Verfügung, die dieser zur wirksamen Durchführung der
 ihm nach diesem Übereinkommen obliegenden Aufgaben benötigt.
 4. Der Generalsekretär der Vereinten Nationen beruft die erste Sitzung des Ausschusses ein. Nach seiner ersten Sitzung tritt der Ausschuss zu den in seiner Geschäftsordnung vorgesehenen Zeiten zusammen.
 5. Die Vertragsstaaten kommen für die Ausgaben auf, die im Zusammenhang mit
-der Abhaltung von Versammlungen der Vertragsstaaten und Sitzungen des Ausschusses entstehen; dazu gehört auch die Erstattung aller Ausgaben, wie beispielsweise der Kosten für Personal und Einrichtungen, die den Vereinten Nationen nach
-Absatz 3 entstanden sind.
+der Abhaltung von Versammlungen der Vertragsstaaten und Sitzungen des Ausschusses entstehen; dazu gehört auch die Erstattung aller Ausgaben, wie beispiels-
+
 7
 
 0.105
 
 Menschenrechte und Grundfreiheiten
 
+weise der Kosten für Personal und Einrichtungen, die den Vereinten Nationen nach
+Absatz 3 entstanden sind.
 Art. 19
 1. Die Vertragsstaaten legen dem Ausschuss über den Generalsekretär der Vereinten Nationen innerhalb eines Jahres nach Inkrafttreten dieses Übereinkommens für
 den betreffenden Vertragsstaat Berichte über die Massnahmen vor, die sie zur Erfüllung ihrer Verpflichtungen aus dem Übereinkommen getroffen haben. Danach legen
@@ -304,10 +308,8 @@ die Vertragsstaaten alle vier Jahre ergänzende Berichte über alle weiteren Mas
 3. Der Ausschuss prüft jeden Bericht; er kann ihn mit den ihm geeignet erscheinenden allgemeinen Bemerkungen versehen und leitet diese dem betreffenden Vertragsstaat zu. Dieser kann dem Ausschuss hierzu jede Stellungnahme übermitteln, die er
 abzugeben wünscht.
 4. Der Ausschuss kann nach eigenem Ermessen beschliessen, seine Bemerkungen
-nach Absatz 3 zusammen mit den hierauf eingegangenen Stellungnahmen des
-betreffenden Vertragsstaats in seinen gemäss Artikel 24 erstellten Jahresbericht
-aufzunehmen. Auf Ersuchen des betreffenden Vertragsstaats kann der Ausschuss
-auch eine Abschrift des nach Absatz 1 vorgelegten Berichts beifügen.
+nach Absatz 3 zusammen mit den hierauf eingegangenen Stellungnahmen des betreffenden Vertragsstaats in seinen gemäss Artikel 24 erstellten Jahresbericht aufzunehmen. Auf Ersuchen des betreffenden Vertragsstaats kann der Ausschuss auch
+eine Abschrift des nach Absatz 1 vorgelegten Berichts beifügen.
 Art. 20
 1. Erhält der Ausschuss zuverlässige Informationen, die nach seiner Meinung wohlbegründete Hinweise darauf enthalten, dass im Hoheitsgebiet eines Vertragsstaats
 systematisch Folterungen stattfinden, so fordert der Ausschuss diesen Vertragsstaat
@@ -322,14 +324,15 @@ Absatz 2 vorgelegten Untersuchungsergebnisse geprüft hat, übermittelt er sie z
 oder Vorschlägen dem betreffenden Vertragsstaat.
 5. Das gesamte in den Absätzen 1–4 bezeichnete Verfahren des Ausschusses ist
 vertraulich; in jedem Stadium des Verfahrens wird die Mitwirkung des betreffenden
-Vertragsstaats angestrebt. Nachdem das mit einer Untersuchung gemäss Absatz 2
-zusammenhängende Verfahren abgeschlossen ist, kann der Ausschuss nach Konsultation des betreffenden Vertragsstaats beschliessen, eine Zusammenfassung der
 8
 
-Folter und andere grausame Behandlung
+Folter und andere grausame, unmenschliche oder erniedrigende Behandlung
+oder Strafe. Übereink.
 
 0.105
 
+Vertragsstaats angestrebt. Nachdem das mit einer Untersuchung gemäss Absatz 2
+zusammenhängende Verfahren abgeschlossen ist, kann der Ausschuss nach Konsultation des betreffenden Vertragsstaats beschliessen, eine Zusammenfassung der
 Ergebnisse des Verfahrens in seinen nach Artikel 24 erstellten Jahresbericht aufzunehmen.
 Art. 21
 1. Ein Vertragsstaat kann aufgrund dieses Artikels jederzeit erklären, dass er die
@@ -343,12 +346,12 @@ Artikels behandeln, die einen Vertragsstaat betrifft, der keine derartige Erklä
 abgegeben hat. Auf Mitteilungen, die aufgrund dieses Artikels eingehen, ist folgendes Verfahren anzuwenden:
 a)
 
-Ist ein Vertragsstaat der Auffassung, dass ein anderer Vertragsstaat die Bestimmungen dieses Übereinkommens nicht durchführt, so kann er den anderen Staat durch eine schriftliche Mitteilung darauf hinweisen. Innerhalb von
-drei Monaten nach Zugang der Mitteilung hat der Empfangsstaat dem Staat,
-der die Mitteilung übersandt hat, in Bezug auf die Sache eine schriftliche
-Erklärung oder sonstige Stellungnahme zukommen zu lassen, die, soweit es
-möglich und angebracht ist, einen Hinweis auf die in der Sache durchgeführten, anhängigen oder zur Verfügung stehenden innerstaatlichen Verfahren
-und Rechtsbehelfe enthalten soll;
+Ist ein Vertragsstaat der Auffassung, dass ein anderer Vertragsstaat die Bestimmungen dieses Übereinkommens nicht durchführt, so kann er den anderen
+Staat durch eine schriftliche Mitteilung darauf hinweisen. Innerhalb von drei
+Monaten nach Zugang der Mitteilung hat der Empfangsstaat dem Staat, der
+die Mitteilung übersandt hat, in Bezug auf die Sache eine schriftliche Erklärung oder sonstige Stellungnahme zukommen zu lassen, die, soweit es möglich und angebracht ist, einen Hinweis auf die in der Sache durchgeführten,
+anhängigen oder zur Verfügung stehenden innerstaatlichen Verfahren und
+Rechtsbehelfe enthalten soll;
 
 b)
 
@@ -371,15 +374,15 @@ der Ausschuss berät über Mitteilungen aufgrund dieses Artikels in nichtöffent
 e)
 
 sofern die Voraussetzungen des Buchstabens c erfüllt sind, stellt der Ausschuss den beteiligten Vertragsstaaten seine guten Dienste zur Verfügung,
-um eine gütliche Regelung der Sache auf der Grundlage der Einhaltung der
-in diesem Übereinkommen vorgesehenen Verpflichtungen herbeizuführen.
-Zu diesem Zweck kann der Ausschuss gegebenenfalls eine Ad-hocVergleichskommission einsetzen;
 9
 
 0.105
 
 Menschenrechte und Grundfreiheiten
 
+um eine gütliche Regelung der Sache auf der Grundlage der Einhaltung der
+in diesem Übereinkommen vorgesehenen Verpflichtungen herbeizuführen.
+Zu diesem Zweck kann der Ausschuss gegebenenfalls eine Ad-hocVergleichskommission einsetzen;
 f)
 
 der Ausschuss kann in jeder ihm aufgrund dieses Artikels unterbreiteten Sache die unter Buchstabe b genannten beteiligten Vertragsstaaten auffordern,
@@ -422,15 +425,16 @@ keine derartige Erklärung abgegeben hat.
 2. Der Ausschuss erklärt jede nach diesem Artikel eingereichte Mitteilung für
 unzulässig, die anonym ist oder die er für einen Missbrauch des Rechts auf Einreichung solcher Mitteilungen oder für unvereinbar mit den Bestimmungen dieses
 Übereinkommens hält.
-3. Vorbehaltlich des Absatzes 2 bringt der Ausschuss jede ihm nach diesem Artikel
-eingereichte Mitteilung dem Vertragsstaat zur Kenntnis, der eine Erklärung nach
-Absatz 1 abgegeben hat und dem vorgeworfen wird, eine Bestimmung dieses Übereinkommens verletzt zu haben. Der Empfangsstaat hat dem Ausschuss innerhalb von
 10
 
-Folter und andere grausame Behandlung
+Folter und andere grausame, unmenschliche oder erniedrigende Behandlung
+oder Strafe. Übereink.
 
 0.105
 
+3. Vorbehaltlich des Absatzes 2 bringt der Ausschuss jede ihm nach diesem Artikel
+eingereichte Mitteilung dem Vertragsstaat zur Kenntnis, der eine Erklärung nach
+Absatz 1 abgegeben hat und dem vorgeworfen wird, eine Bestimmung dieses Übereinkommens verletzt zu haben. Der Empfangsstaat hat dem Ausschuss innerhalb von
 sechs Monaten schriftliche Erläuterungen oder Stellungnahmen zur Klärung der
 Sache zu übermitteln und die gegebenenfalls von ihm getroffenen Abhilfemassnahmen mitzuteilen.
 4. Der Ausschuss prüft die ihm nach diesem Artikel zugegangenen Mitteilungen
@@ -464,16 +468,17 @@ Artikel 21 Absatz 1 Buchstabe e bestimmt werden können, haben Anspruch auf die
 Erleichterungen, Vorrechte und Immunitäten, die in den einschlägigen Abschnitten des
 Übereinkommens über die Vorrechte und Immunitäten der Vereinten Nationen für die
 im Auftrag der Vereinten Nationen tätigen Sachverständigen vorgesehen sind.
-Art. 24
-Der Ausschuss legt den Vertragsstaaten und der Generalversammlung der Vereinten
-Nationen einen Jahresbericht über seine Tätigkeit aufgrund dieses Übereinkommens
-vor.
 
 11
 
 0.105
 
 Menschenrechte und Grundfreiheiten
+
+Art. 24
+Der Ausschuss legt den Vertragsstaaten und der Generalversammlung der Vereinten
+Nationen einen Jahresbericht über seine Tätigkeit aufgrund dieses Übereinkommens
+vor.
 
 Teil III
 Art. 25
@@ -499,22 +504,23 @@ und seinen Vorschlag beim Generalsekretär der Vereinten Nationen einreichen. De
 Generalsekretär übermittelt sodann den Änderungsvorschlag den Vertragsstaaten mit
 der Aufforderung, ihm mitzuteilen, ob sie eine Konferenz der Vertragsstaaten zur
 Beratung und Abstimmung über den Vorschlag befürworten. Befürwortet innerhalb
-von vier Monaten nach dem Datum der Übermittlung wenigstens ein Drittel der
-Vertragsstaaten eine solche Konferenz, so beruft der Generalsekretär die Konferenz
-unter der Schirmherrschaft der Vereinten Nationen ein. Jede Änderung, die von der
-Mehrheit der auf der Konferenz anwesenden und abstimmenden Vertragsstaaten
-beschlossen wird, wird vom Generalsekretär allen Vertragsstaaten zur Annahme
-vorgelegt.
 4
 
 12
 
 AS 2012 5901
 
-Folter und andere grausame Behandlung
+Folter und andere grausame, unmenschliche oder erniedrigende Behandlung
+oder Strafe. Übereink.
 
 0.105
 
+von vier Monaten nach dem Datum der Übermittlung wenigstens ein Drittel der
+Vertragsstaaten eine solche Konferenz, so beruft der Generalsekretär die Konferenz
+unter der Schirmherrschaft der Vereinten Nationen ein. Jede Änderung, die von der
+Mehrheit der auf der Konferenz anwesenden und abstimmenden Vertragsstaaten
+beschlossen wird, wird vom Generalsekretär allen Vertragsstaaten zur Annahme
+vorgelegt.
 2. Eine nach Absatz 1 beschlossene Änderung tritt in Kraft, wenn zwei Drittel der
 Vertragsstaaten dem Generalsekretär der Vereinten Nationen notifiziert haben, dass
 sie die Änderung nach Massgabe der in ihrer Verfassung vorgesehenen Verfahren
@@ -546,17 +552,16 @@ dem Wirksamwerden der Kündigung befasst war.
 3. Nach dem Tag, an dem die Kündigung eines Vertragsstaats wirksam wird, darf
 der Ausschuss nicht mit der Prüfung einer neuen diesen Staat betreffenden Sache
 beginnen.
-Art. 32
-Der Generalsekretär der Vereinten Nationen unterrichtet alle Mitgliedstaaten der
-Vereinten Nationen und alle Staaten, die dieses Übereinkommen unterzeichnet
-haben oder ihm beigetreten sind,
-
 13
 
 0.105
 
 Menschenrechte und Grundfreiheiten
 
+Art. 32
+Der Generalsekretär der Vereinten Nationen unterrichtet alle Mitgliedstaaten der
+Vereinten Nationen und alle Staaten, die dieses Übereinkommen unterzeichnet
+haben oder ihm beigetreten sind,
 a)
 
 von den Unterzeichnungen, Ratifikationen und Beitritten nach den Artikeln
@@ -579,11 +584,12 @@ Abschriften dieses Übereinkommens.
 
 14
 
+Folter und andere grausame, unmenschliche oder erniedrigende Behandlung
+oder Strafe. Übereink.
+
 0.105
 
-Folter und andere grausame Behandlung
-
-Geltungsbereich am 28. September 20125
+Geltungsbereich am 5. Februar 20155
 Vertragsstaaten
 
 Ratifikation
@@ -627,8 +633,6 @@ Costa Rica
 Côte d’Ivoire
 Dänemark**
 Deutschland* **
-Dominikanische Republik
-Dschibuti
 
 1. April
 1987
@@ -684,9 +688,6 @@ Dschibuti
 1987
 1. Oktober
 1990
-24. Januar
-2012
-5. November 2002 B
 
 26. Juni
 1987
@@ -747,14 +748,11 @@ Dschibuti
 1987
 31. Oktober
 1990
-23. Februar
-2012
-5. Dezember 2002
 
 5
 
 AS 1987 1307, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
-2005 1907, 2006 2967, 2008 647, 2011 509 6529 und 2012 5507.
+2005 1907, 2006 2967, 2008 647, 2011 509 6529, 2012 5507 und 2015 589.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -774,8 +772,11 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Dominikanische Republik
+Dschibuti
 Ecuador*
 El Salvador
+Eritrea*
 Estland
 Finnland**
 Frankreich* **
@@ -785,6 +786,7 @@ Ghana*
 Griechenland**
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Heiliger Stuhl*
 Honduras
@@ -799,7 +801,7 @@ Jemen
 Jordanien
 Kambodscha
 Kamerun
-Kanada**
+Kanada* **
 Kap Verde
 Kasachstan
 Katar*
@@ -812,15 +814,15 @@ Korea (Süd-)
 Kroatien
 Kuba*
 Kuwait*
-Laos*
-Lesotho
-Lettland**
-Libanon
 
+24. Januar
+2012
+5. November 2002 B
 30. März
 1988
 17. Juni
 1996 B
+25. September 2014 B
 21. Oktober
 1991 B
 30. August
@@ -837,6 +839,7 @@ Libanon
 1990 B
 10. Oktober
 1989
+24. September 2013
 19. Mai
 1988
 26. Juni
@@ -885,17 +888,16 @@ Libanon
 1995
 8. März
 1996 B
-26. September 2012
-12. November 2001 U
-14. April
-1992 B
-5. Oktober
-2000
 
+23. Februar
+2012
+5. Dezember 2002
 29. April
 1988
 17. Juli
 1996
+25. Oktober
+2014
 20. November 1991
 29. September 1989
 26. Juni
@@ -909,6 +911,8 @@ Libanon
 4. Februar
 1990
 9. November 1989
+24. Oktober
+2013
 18. Juni
 1988
 26. Juli
@@ -957,18 +961,13 @@ Libanon
 1995
 7. April
 1996
-26. Oktober
-2012
-12. Dezember 2001
-14. Mai
-1992
-4. November 2000
 
 16
 
-0.105
+Folter und andere grausame, unmenschliche oder erniedrigende Behandlung
+oder Strafe. Übereink.
 
-Folter und andere grausame Behandlung
+0.105
 
 Vertragsstaaten
 
@@ -978,114 +977,102 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-Liberia
-22. September 2004 B
-Libyen
-16. Mai
-1989 B
-Liechtenstein
-2. November 1990
-Litauen
-1. Februar
-1996 B
-Luxemburg* **
-29. September 1987
-Madagaskar
-13. Dezember 2005
-Malawi
-11. Juni
-1996 B
-Malediven
-20. April
-2004 B
-Mali
-26. Februar
-1999 B
-Malta
-13. September 1990 B
-Marokko*
-21. Juni
-1993
-Mauretanien*
-17. November 2004 B
-Mauritius
-9. Dezember 1992 B
-Mazedonien
-12. Dezember 1994 N
-Mexiko
-23. Januar
-1986
-Moldau
-28. November 1995 B
-Monaco*
-6. Dezember 1991 B
-Mongolei
-24. Januar
-2002 B
-Montenegro
-23. Oktober
-2006 N
-Mosambik
-14. September 1999 B
-Namibia
-28. November 1994 B
-Nauru
-26. September 2012
-Nepal
-14. Mai
-1991 B
-Neuseeland*
-10. Dezember 1989
-Nicaragua
-5. Juli
-2005
-Niederlandec * **
-21. Dezember 1988
-Aruba
-21. Dezember 1988
-Curaçao
-21. Dezember 1988
-Karibische Gebiete (Bonaire, Sint
-Eustatius und Saba)
-21. Dezember 1988
-Sint Maarten
-21. Dezember 1988
-Niger
-5. Oktober
-1998 B
-Nigeria
-28. Juni
-2001
-Norwegen**
-9. Juli
-1986
-Österreich* **
-29. Juli
-1987
-Pakistan*
-23. Juni
-2010
-Panama*
-24. August
-1987
-Paraguay
-12. März
-1990
-Peru
-7. Juli
-1988
-Philippinen
-18. Juni
-1986 B
-Polen**
-26. Juli
-1989
-Portugal**
-9. Februar
-1989
-
 Inkrafttreten
 
+Laos*
+Lesotho
+Lettland**
+Libanon
+Liberia
+Libyen
+Liechtenstein
+Litauen
+Luxemburg* **
+Madagaskar
+Malawi
+Malediven
+Mali
+Malta
+Marokko*
+Mauretanien*
+Mauritius
+Mazedonien
+Mexiko
+Moldau
+Monaco*
+Mongolei
+Montenegro
+Mosambik
+Namibia
+Nauru
+Nepal
+Neuseeland*
+Nicaragua
+Niederlandec * **
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
+Niger
+Nigeria
+Norwegen**
+Österreich* **
+Pakistan*
+Palästina
+
+26. September 2012
+12. November 2001 U
+14. April
+1992 B
+5. Oktober
+2000
+22. September 2004 B
+16. Mai
+1989 B
+2. November 1990
+1. Februar
+1996 B
+29. September 1987
+13. Dezember 2005
+11. Juni
+1996 B
+20. April
+2004 B
+26. Februar
+1999 B
+13. September 1990 B
+21. Juni
+1993
+17. November 2004 B
+9. Dezember 1992 B
+12. Dezember 1994 N
+23. Januar
+1986
+28. November 1995 B
+6. Dezember 1991 B
+24. Januar
+2002 B
+23. Oktober
+2006 N
+14. September 1999 B
+28. November 1994 B
+26. September 2012
+14. Mai
+1991 B
+10. Dezember 1989
+5. Juli
+2005
+21. Dezember 1988
+21. Dezember 1988
+21. Dezember 1988
+
+26. Oktober
+2012
+12. Dezember 2001
+14. Mai
+1992
+4. November 2000
 22. Oktober
 2004
 15. Juni
@@ -1137,6 +1124,22 @@ Inkrafttreten
 1989
 20. Januar
 1989
+
+21. Dezember 1988
+21. Dezember 1988
+5. Oktober
+1998 B
+28. Juni
+2001
+9. Juli
+1986
+29. Juli
+1987
+23. Juni
+2010
+2. April
+2014 B
+
 20. Januar
 1989
 20. Januar
@@ -1150,17 +1153,8 @@ Inkrafttreten
 1987
 23. Juli
 2010
-23. September 1987
-11. April
-1990
-6. August
-1988
-26. Juni
-1987
-25. August
-1989
-11. März
-1989
+2. Mai
+2014
 17
 
 0.105
@@ -1177,8 +1171,14 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Panama*
+Paraguay
+Peru
+Philippinen
+Polen**
+Portugal**
 Ruanda
-Rumänien
+Rumänien**
 Russland
 Sambia
 San Marino
@@ -1213,10 +1213,19 @@ Ungarn**
 Uruguay
 Usbekistan
 Vanuatu
-Venezuela
-Vereinigte Arabische Emirate*
-Vereinigte Staaten* **
 
+24. August
+1987
+12. März
+1990
+7. Juli
+1988
+18. Juni
+1986 B
+26. Juli
+1989
+9. Februar
+1989
 15. Dezember 2008 B
 18. Dezember 1990 B
 3. März
@@ -1279,13 +1288,18 @@ Vereinigte Staaten* **
 28. September 1995 B
 12. Juli
 2011 B
-29. Juli
-1991
-19. Juli
-2012 B
-21. Oktober
-1994
 
+23. September 1987
+11. April
+1990
+6. August
+1988
+26. Juni
+1987
+25. August
+1989
+11. März
+1989
 14. Januar
 2009
 17. Januar
@@ -1351,17 +1365,13 @@ Vereinigte Staaten* **
 1995
 11. August
 2011
-28. August
-1991
-18. August
-2012
-20. November 1994
 
 18
 
-0.105
+Folter und andere grausame, unmenschliche oder erniedrigende Behandlung
+oder Strafe. Übereink.
 
-Folter und andere grausame Behandlung
+0.105
 
 Vertragsstaaten
 
@@ -1373,6 +1383,9 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Venezuela
+Vereinigte Arabische Emirate*
+Vereinigte Staaten* **
 Vereinigtes Königreich* **
 Anguilla
 Bermudas
@@ -1390,8 +1403,15 @@ St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
 Turks- und Caicosinseln*
+Vietnam*
 Zypern
 
+29. Juli
+1991
+19. Juli
+2012 B
+21. Oktober
+1994
 8. Dezember 1988
 8. Dezember 1988
 8. Dezember 1992
@@ -1404,6 +1424,11 @@ Zypern
 8. Dezember 1988
 8. Dezember 1988
 
+28. August
+1991
+18. August
+2012
+20. November 1994
 7. Januar
 1989
 7. Januar
@@ -1431,15 +1456,19 @@ Zypern
 
 8. Dezember 1988
 8. Dezember 1988
+5. Februar
+2015
 18. Juli
 1991
 
 7. Januar
 7. Januar
+7. März
 17. August
 
 1989
 1989
+2015
 1991
 
 *
@@ -1497,6 +1526,7 @@ Ghana
 Griechenland
 Grossbritannien
 Guatemala
+Guinea-Bissau
 Irland
 Island
 Italien
