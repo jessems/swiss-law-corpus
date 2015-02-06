@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2014-03-22"
-source: "https://www.lexfind.ch/tolv/173913/fr"
+version: "2015-02-07"
+source: "https://www.lexfind.ch/tolv/173914/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -173,11 +173,24 @@ Art. 16(12) Rôle
 Le Conseil des déplacements est associé aux travaux stratégiques liés au domaine de la mobilité. Il émet un avis à la demande du département ou formule des propositions sur les
 questions importantes intéressant le domaine de la circulation.
 
+Section 3(27) Conseil du transport privé professionnel de marchandises
+Art. 16A(27) Composition
+1 Le Conseil d’Etat nomme une commission du transport professionnel, conseil du transport privé professionnel de marchandises, formée de 8 membres. Il en désigne le président.
+2 Quatre sièges sont attribués aux représentants des secteurs du transport de choses et du transport de personnes, à l’exclusion des secteurs des taxis et des limousines.
+3 Deux sièges sont attribués aux représentants du secteur de la construction et des artisans.
+
+4 Un siège est attribué aux représentants des milieux du commerce.
+5 Un siège est attribué à un représentant des milieux du tourisme.
+Art. 16B(27) Rôle
+1 Le conseil du transport privé professionnel de marchandises est associé aux travaux stratégiques liés au domaine de la mobilité ayant des implications sur le domaine du transport
+privé professionnel de marchandises. Il émet un avis à la demande du département ou formule des propositions sur les questions importantes intéressant le domaine de la circulation
+ou du stationnement des véhicules de transport privé professionnel de marchandises.
+2 La commission du transport professionnel, conseil du transport privé professionnel de marchandises, est consultée pour tout chantier d’importance touchant le réseau routier.
+
 Chapitre VI(16) Tribunal administratif de première instance(20)
 Art. 17(16) Compétence
 Le Tribunal administratif de première instance (20) est compétent pour statuer en première instance sur les recours portant sur les décisions prises par la direction générale des
 véhicules (26) en application de la loi fédérale sur la circulation routière, du 19 décembre 1958.
-
 [Art. 18, 19] (6)
 
 Chapitre VII Disposition pénale
@@ -264,12 +277,14 @@ Entrée en vigueur
 04.10.2013
 24.01.2014
 15.02.2014
+05.12.2014
 
 03.09.2012
 04.03.2013
 30.11.2013
 22.03.2014
 15.02.2014
+07.02.2015
 
 Modifications et commentaire :
 a. ad 10 : (autre date d’entrée en vigueur)
@@ -300,3 +315,4 @@ a. ad 10 : (autre date d’entrée en vigueur)
 24. n. : 8A
 25. n. : 3/2
 26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 5/2, 9, 12/5, 13, 17)
+27. n. : section 3 du chap. V, 16A, 16B
