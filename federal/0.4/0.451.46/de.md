@@ -4,8 +4,8 @@ sr: "0.451.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354"
 title: "Übereinkommen vom 23. Juni 1979 zur Erhaltung der wandernden wildlebenden Tierarten (mit Anhängen)"
 lang: "de"
-version: "2013-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20130426/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20130426-de-pdf-a.pdf"
+version: "2015-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20150208/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20150208-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 19941
 Schweizerische Beitrittsurkunde hinterlegt am 7. April 1995
 In Kraft getreten für die Schweiz am 1. Juli 1995
 
-(Stand am 26. April 2013)
+(Stand am 8. Februar 2015)
 
 Die Vertragsparteien –
 in der Erkenntnis, dass wildlebende Tiere in ihren zahlreichen Erscheinungsformen
@@ -37,8 +37,7 @@ in der Erkenntnis, dass die Staaten die Beschützer der wandernden Arten wildleb
 oder diesen durchqueren;
 in der Überzeugung, dass Erhaltung sowie wirksames Management wandernder
 Arten wildlebender Tiere gemeinsame Massnahmen aller Staaten erfordern, in deren
-nationalem Zuständigkeitsbereich diese Arten einen Teil ihres Lebenszyklus
-verbringen;
+nationalem Zuständigkeitsbereich diese Arten einen Teil ihres Lebenszyklus verbringen;
 eingedenk der Empfehlung 32 des von der Konferenz der Vereinten Nationen über
 die Umwelt des Menschen (Stockholm 1972) angenommenen und auf der siebenundzwanzigsten Tagung der Generalversammlung der Vereinten Nationen mit
 Befriedigung zur Kenntnis genommenen Aktionsprogramms –
@@ -116,7 +115,7 @@ i)
 bedeutet «der Natur entnehmen» entnehmen, jagen, fischen, fangen, absichtlich beunruhigen, vorsätzlich töten oder jeden derartigen Versuch;
 AS 2004 1039
 
-Erhaltung der wandernden wildlebenden Tierarten
+Erhaltung der wandernden wildlebenden Tierarten. Übereink.
 
 0.451.46
 
@@ -236,7 +235,7 @@ Ausnahmen gemäss Absatz 5.
 
 4
 
-Erhaltung der wandernden wildlebenden Tierarten
+Erhaltung der wandernden wildlebenden Tierarten. Übereink.
 
 Art. IV
 
@@ -315,8 +314,7 @@ beschränkt zu sein, folgendes vorsehen:
 
 a)
 
-eine regelmässig wiederholte Überprüfung der Erhaltungssituation der
-betreffenden wandernden Art sowie die Feststellung der für diese Situation
+eine regelmässig wiederholte Überprüfung der Erhaltungssituation der betreffenden wandernden Art sowie die Feststellung der für diese Situation
 möglicherweise schädlichen Einflüsse;
 
 b)
@@ -371,7 +369,7 @@ k)
 
 Verfahren zur Koordinierung der Massnahmen zur Bekämpfung gesetzwidriger Entnahmen aus der Natur;
 
-Erhaltung der wandernden wildlebenden Tierarten
+Erhaltung der wandernden wildlebenden Tierarten. Übereink.
 
 l)
 
@@ -480,7 +478,7 @@ Konferenz der Vertragsparteien durch Beobachter vertreten zu sein, werden zugela
 
 8
 
-Erhaltung der wandernden wildlebenden Tierarten
+Erhaltung der wandernden wildlebenden Tierarten. Übereink.
 
 0.451.46
 
@@ -612,7 +610,7 @@ Absatzes gefasst wurden;
 
 AS 2004 1039
 
-Erhaltung der wandernden wildlebenden Tierarten
+Erhaltung der wandernden wildlebenden Tierarten. Übereink.
 
 0.451.46
 
@@ -706,7 +704,7 @@ Vorbehalte
 bei Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde bezüglich der Aufführung einer wandernden Art in Anhang 1 oder Anhang 11
 12
 
-Erhaltung der wandernden wildlebenden Tierarten
+Erhaltung der wandernden wildlebenden Tierarten. Übereink.
 
 0.451.46
 
@@ -785,17 +783,17 @@ Geschehen zu Bonn am 23. Juni 1979.
 
 SR 0.120
 
-Erhaltung der wandernden wildlebenden Tierarten
+Erhaltung der wandernden wildlebenden Tierarten. Übereink.
 
 0.451.46
-Anhang I
+Anhang I6
 
 Gefährdete wandernde Arten
 Erläuterungen
 1. Die im vorliegenden Anhang aufgeführten wandernden Arten werden auf folgende Weise gekennzeichnet:
 a)
 
-mit dem Namen der Art oder Unterart oder
+mit dem Namen der Art oder Unterart; oder
 
 b)
 
@@ -803,53 +801,57 @@ als Gesamtheit der wandernden Arten eines höheren Taxon oder eines bestimmten T
 
 2. Sonstige Bezugnahmen auf höhere Taxa als Arten dienen nur der Information
 oder Klassifikation.
-3. Die Abkürzung «(s. 1.)» bedeutet, dass die wissenschaftliche Bezeichnung in
-ihrer erweiterten Bedeutung verwendet wird.
+3. Die Abkürzung für sensu lato «(s. l.)» bedeutet, dass die wissenschaftliche Bezeichnung in ihrer erweiterten Bedeutung verwendet wird.
 4. Ein Sternchen (*) neben dem Namen einer Art bedeutet, dass die Art oder eine
-abgegrenzte Population dieser Art oder ein höheres Taxon, welches diese Art einschliesst, in Anhang 11 aufgenommen ist.
+abgegrenzte Population dieser Art oder ein höheres Taxon, welches diese Art einschliesst, in Anhang II aufgenommen ist.
 
 Mammalia
+Sirenia
+Trichechidae
+
+Trichechus manatus* (Populationen zwischen Honduras und
+Panama)
+Trichechus senegalensis*
+
+Primates
+Hominidae
+
+Gorilla gorilla
+Gorilla beringei7
+
 Chiroptera
 Molossidae
 
 Tadarida brasiliensis
 
-Primates
-Pongidae
-
-Gorilla gorilla beringei
-
-Cetacea
-Balaenopteridae
-Balaenidae
-
-Balaenoptera musculus
-Megaptera novaengliae
-Balaena mysticetus
-Eubalaena glacialis6
-Eubalaena australis7
-
 Carnivora
 Felidae
-
-Panthera uncia
-
-Pinnipedia
-Phocidae
-
 6
 7
+8
 
-Monachus monachus*
+Uncia uncia8
 
-Frühere Benennung: Eubalaena glacialis (s. 1.)
-Frühere Bennenung: Eubalaena glacialis (s. 1.)
+Fassung gemäss der Änd. angenommen an der Konferenz der Vertragsparteien 1997,
+1999, 2002, 2005, 2011 und 2014, in Kraft seit 8. Febr. 2015 (AS 2016 777).
+Bisher unter Gorilla gorilla erfasst
+Frühere Benennung: Panthera uncia
 
 15
 
 0.451.46
 
 Natur- und Heimatschutz
+
+Acinonyx jubatus (ausgenommen die botswanischen, namibischen und simbabwischen Populationen)
+Mustelidae
+
+Lontra felina9
+Lontra provocax10
+
+Phocidae
+
+Monachus monachus*
 
 Perissodactyla
 Equidae
@@ -858,124 +860,143 @@ Equus grevyi
 
 Artiodactyla
 Camelidae
+
+Camelus bactrianus
+Vicugna vicugna* (ausgenommen die peruanische Population)
+
 Cervidae
+
+Cervus elaphus yarkandensis11* (kasachische, kirgisische,
+tadschikische, turkmenische, usbekische und afghanische
+Populationen)
+Cervus elaphus barbarus
+Hippocamelus bisulcus
+
 Bovidae
 
-Vicugna vicugna* (ausgenommen die peruanische
-Population)8
-Cervus elaphus barbarus
+Eudorcas rufifrons
 Bos sauveli
 Bos grunniens
 Addax nasomaculatus
 Gazella cuvieri
-Gazella dama
-Gazella dorcas (nur die nordwestafrikanische
-Population)
+Nanger dama12
+Gazella dorcas (nur die nordwestafrikanische Population)
 Gazella leptoceros
+Oryx dammah*
 
-Aves
-Procellariiformes
-Diomedeidae
-Procellariidae
+Cetacea
+Balaenidae
 
-Diomedea albatrus
-Pterodroma cahow
-Pterodroma phaeopygia
+Balaena mysticetus
+Eubalaena glacialis13 (Nordatlantik)
+Eubalaena japonica14 (Nordpazifik)
+Eubalaena australis15
 
-Pelecaniformes
-Pelecanidae
+Balaenopteridae
 
-Pelecanus crispus*
-Pelecanus onocrotalus* (nur die paläarktischen
-Populationen)
+Balaenoptera borealis*
+Balaenoptera physalus*
+Balaenoptera musculus
+Megaptera novaeangliae
 
-Ciconiiformes
-Ardeidae
-Ciconiidae
-Threskiomithidae
+Delphinidae
 
-Egretta eulophotes
-Ciconia boyciana
-Geronticus eremita
+Delphinus delphis* (nur die Population des Mittelmeers)
+Tursiops truncatus ponticus*
 
-Anseriformes
-Anatidae
-
-Chloephaga rubidiceps*
-
-Falconiformes
-Accipitridae
-
-8
+9
+10
+11
+12
+13
+14
+15
 
 16
 
-Haliaeetus albicilla*
-Haliaeetus pelagicus*
+Frühere Benennung: Lutra felina
+Frühere Benennung: Lutra provocax
+Frühere Benennung: Cervus elaphus bactrianus
+Frühere Benennung: Gazella dama
+Bisher unter Balaena glacialis glacialis erfasst
+Bisher unter Balaena glacialis glacialis erfasst
+Frühere Benennung: Balaena glacialis australis
 
-Frühere Bennennung: Lama vicugna* (ausgenommen die peruanische Population)
-
-Erhaltung der wandernden wildlebenden Tierarten
+Erhaltung der wandernden wildlebenden Tierarten. Übereink.
 
 0.451.46
 
-Grufformes
+Orcaella brevirostris*
+Sousa teuszii*
+Physeteridae
+
+Physeter macrocephalus*
+
+Platanistidae
+
+Platanista gangetica gangetica*
+
+Pontoporiidae
+
+Pontoporia blainvillei*
+
+Ziphiidae
+
+Ziphius cavirostris (nur die Subpopulation des Mittelmeers)
+
+Aves
+Anseriformes
+Anatidae
+
+Oxyura leucocephala*
+Branta ruficollis*
+Anser cygnoid16*
+Anser erythropus*
+Polysticta stelleri*
+Chloephaga rubidiceps*
+Marmaronetta angustirostris*
+Aythya baeri*
+Aythya nyroca*
+Sibirionetta formosa17*
+
+Phoenicopteriformes
+Phoenicopteridae
+
+Phoenicoparrus andinus18*
+Phoenicoparrus jamesi19*
+
+Gruiformes
+Rallidae
+
+Sarothrura ayresi*
+
 Gruidae
+
+Leucogeranus leucogeranus20
+Antigone vipio21*
+Grus japonensis*
+Grus monacha*
+Grus nigricollis*
+
+Otidiformes
 Otididae
 
-Grus japonensis*
-Grus leucogeranus*
-Grus nigricollis*
-Chlamydotis undulata* (nur die nordwestafrikanische
-Population)
+16
+17
+18
+19
+20
+21
 
-Charadriiformes
-Scolopacidae
-Laridae
+Otis tarda*
+Chlamydotis undulata (nur die nordwestafrikanische Population)
 
-Alcidae
-
-Numenius borealis*
-Numenius tenuirostris*
-Larus audouinii
-Larus leucophthalmus
-Larus relictus
-Larus saundersi
-Synthliboramphus wumizusume
-
-Passeriformes
-Parulidae
-Fringillidae
-
-Dendroica kirtlandii
-Serinus syriacus
-
-Reptilia
-Testudinata
-Cheloniidae
-
-Dermochelyidae
-Pelomedusidae
-
-Chelonia mydas*
-Caretta caretta*
-Eretmochelys imbricata*
-Lepidochelys kempii*
-Lepidochelys olivacea*
-Dennochelys coriacea*
-Podocnemis expansa* (nur die Populationen im oberen
-Amazonasgebiet)
-
-Crocodylia
-Gavialidae
-
-Gavialis gangeticus
-
-Pisces
-Siluriformes
-Schilbeidae
-
-Pangasianodon gigas
+Frühere Benennung: Anser cygnoides
+Frühere Benennung: Anas formosa
+Frühere Benennung: Phoenicopterus andinus
+Frühere Benennung: Phoenicopterus jamesi
+Frühere Benennung: Grus leucogeranus
+Frühere Benennung: Grus vipio
 
 17
 
@@ -983,14 +1004,286 @@ Pangasianodon gigas
 
 Natur- und Heimatschutz
 
-Anhang II
+Sphenisciformes
+Spheniscidae
+
+Spheniscus humboldti
+
+Procellariiformes
+Diomedeidae
+
+Diomedea amsterdamensis
+
+Procellariidae
+
+Phoebastria albatrus22
+Pterodroma atrata
+Pterodroma sandwichensis23
+Pterodroma phaeopygia
+Pterodroma cahow
+Ardenna creatopus24
+Puffinus mauretanicus
+Pelecanoides garnotii
+
+Ciconiiformes
+Ciconiidae
+
+Ciconia boyciana
+
+Pelecaniformes
+Threskiornithidae
+
+Platalea minor
+Geronticus eremita*
+
+Ardeidae
+
+Gorsachius goisagi
+Ardeola idae*
+Egretta eulophotes
+
+Pelecanidae
+
+Pelecanus crispus*
+Pelecanus onocrotalus* (nur die paläarktische Population)
+
+Charadriiformes
+Charadriidae
+
+Vanellus gregarius25*
+
+Scolopacidae
+
+Numenius tahitiensis*
+Numenius borealis*
+Numenius tenuirostris*
+Numenius madagascariensis*
+Calidris tenuirostris*
+Calidris canutus rufa*
+Calidris pygmaea26*
+Calidris subruficollis27*
+Calidris pusilla*
+Tringa guttifer*
+
+22
+23
+24
+25
+26
+27
+
+18
+
+Frühere Benennung: Diomedea albatrus
+Bisher unter Pterodroma phaeopygia (s. l.) erfasst
+Frühere Benennung: Puffinus creatopus
+Frühere Benennung: Chettusia gregaria
+Frühere Benennung: Eurynorhynchus pygmeus
+Frühere Benennung: Tryngites subruficollis
+
+Erhaltung der wandernden wildlebenden Tierarten. Übereink.
+
+Laridae
+
+Saundersilarus saundersi28
+Larus relictus
+Larus leucophthalmus*
+Larus audouinii*
+Larus atlanticus
+Sternula lorata29
+Thalasseus bernsteini30
+
+Alcidae
+
+Synthliboramphus wumizusume
+
+0.451.46
+
+Accipitriformes
+Accipitridae
+
+Neophron percnopterus*
+Clanga clanga31*
+Aquila adalberti32*
+Aquila heliaca*
+Haliaeetus leucoryphus*
+Haliaeetus albicilla*
+Haliaeetus pelagicus*
+
+Coraciiformes
+Coraciidae
+
+Coracias garrulus*
+
+Falconiformes
+Falconidae
+
+Falco naumanni*
+Falco vespertinus*
+Falco cherrug* (ausgenommen die mongolische Population)
+
+Psittaciformes
+Psittacidae
+
+Brotogeris pyrrhoptera33
+
+Passeriformes
+Tyrannidae
+
+Alectrurus risora*
+Alectrurus tricolor*
+
+Hirundinidae
+
+Hirundo atrocaerulea*
+
+Muscicapidae
+
+Acrocephalus griseldis*
+Acrocephalus paludicola*
+Acrocephalus sorghophilus*
+Zoothera guttata*
+
+Emberizidae
+
+Emberiza aureola
+
+28
+29
+30
+31
+32
+33
+
+Frühere Benennung: Larus saundersi
+Frühere Benennung: Sterna lorata
+Frühere Benennung: Sterna bernsteini
+Frühere Benennung: Aquila clanga
+Bisher unter Aquila heliaca (s. l.) erfasst
+Frühere Benennung: Brotogeris pyrrhopterus
+
+19
+
+0.451.46
+
+Natur- und Heimatschutz
+
+Sporophila zelichi*
+Sporophila cinnamomea*
+Sporophila hypochroma*
+Sporophila palustris*
+Parulidae
+
+Dendroica kirtlandii
+Dendroica cerulea
+
+Icteridae
+
+Agelaius flavus*
+
+Fringillidae
+
+Serinus syriacus
+
+Reptilia
+Testudinata
+Cheloniidae
+
+Chelonia mydas*
+Caretta caretta*
+Eretmochelys imbricata*
+Lepidochelys kempii*
+Lepidochelys olivacea*
+
+Dermochelyidae
+
+Dermochelys coriacea*
+
+Pelomedusidae
+
+Podocnemis expansa* (nur die Populationen im oberen Amazonasgebiet)
+
+Crocodylia
+Gavialidae
+
+Gavialis gangeticus
+
+Pisces
+Elasmobranchii
+Lamniformes
+Lamnidae
+
+Carcharodon carcharias*
+
+Cetorhinidae
+
+Cetorhinus maximus*
+
+Pristiformes
+Pristidae
+
+34
+
+20
+
+Anoxapristis cuspidata*
+Pristis clavata*
+Pristis pectinata*
+Pristis zijsron*
+Pristis pristis34*
+
+Schliesst Pristis microdon mit ein
+
+Erhaltung der wandernden wildlebenden Tierarten. Übereink.
+
+0.451.46
+
+Myliobatiformes
+Myliobatidae
+
+Manta alfredi*
+Manta birostris*
+Mobula mobular35*
+Mobula japanica36*
+Mobula thurstoni*
+Mobula tarapacana*
+Mobula eregoodootenkee*
+Mobula kuhlii*
+Mobula hypostoma*
+Mobula rochebrunei*
+Mobula munkiana*
+
+Actinopterygii
+Acipenseriformes
+Acipenseridae
+
+Acipenser sturio*
+
+Siluriformes
+Schilbeidae
+
+35
+36
+
+Pangasianodon gigas
+
+Schliesst Mobula diabolus mit ein
+Schliesst Mobula rancureli mit ein
+
+21
+
+0.451.46
+
+Natur- und Heimatschutz
+
+Anhang II37
 
 Wandernde Arten, für die Abkommen zu schliessen sind
 Erläuterungen
 1. Die im vorliegenden Anhang aufgeführten wandernden Arten werden auf folgende Weise gekennzeichnet:
 a)
 
-mit dem Namen der Art oder Unterart oder
+mit dem Namen der Art oder Unterart; oder
 
 b)
 
@@ -1003,213 +1296,663 @@ zur Bezeichnung aller wandernden Arten innerhalb dieser Familie oder Gattung
 verwendet.
 3. Sonstige Bezugnahmen auf höhere Taxa als Arten dienen nur der Information
 oder Klassifikation.
-4. Die Abkürzung «(s. 1.)» bedeutet, dass die wissenschaftliche Bezeichnung in
-ihrer erweiterten Bedeutung verwendet wird.
+4. Die Abkürzung «(s. l.)» bedeutet, dass die wissenschaftliche Bezeichnung in ihrer
+erweiterten Bedeutung verwendet wird.
 5. Ein Sternchen (*) neben dem Namen einer Art oder neben einem höheren Taxon
 bedeutet, dass die Art oder eine abgegrenzte Population dieser Art oder aber eine
 oder mehrere in dem höheren Taxon eingeschlossene Arten in Anhang I aufgenommen sind.
 
 Mammalia
-Chiroptera
-Rhinolophidae
-Vespertilionidae
-
-R. spp. (nur die europäischen Populationen)
-V. spp. (nur die europäischen Populationen)
-
-Cetacea
-Platanistidae
-Pontoporiidae
-Iniidae
-Monodontidae
-Phocoenidae
-
-18
-
-Platanista gangetica
-Pontoporia blainvillei
-Inia geoffrensis
-Delphinapterus leucas
-Monodon monoceros
-Phocoena phocoena (die Populationen der Nordund Ostsee, des westlichen Nordatlantiks sowie des
-Schwarzen Meeres)
-Neophocaena phocaenoides
-Phocoenoides dalli
-
-Erhaltung der wandernden wildlebenden Tierarten
-
-Delphinidae
-
-Delphinidae
-
-Ziphiidae
-
-0.451.46
-
-Sousa chinensis
-Sousa teuszii
-Sotalia fluviatilis
-Lagenorhynchus albirostris (nur die Populationen der
-Nord- und Ostsee)
-Lagenorhynchus acutus (nur die Populationen der Nordund Ostsee)
-Lagenorhynchus australis
-Grampus griseus (nur die Populationen der Nord- und
-Ostsee)
-Tursiops truncatus (die Populationen der Nord- und
-Ostsee, des westlichen Mittelmeeres und des Schwarzen
-Meeres)
-Stenella attenuata (die Population des östlichen
-tropischen Pazifiks)
-Stenella longirostris (die Population des östlichen
-tropischen Pazifiks)
-Stenella coeruleoalba (die Population des östlichen
-tropischen Pazifiks und des westlichen Mittelmeeres)
-Delphinus delphis (die Population der Nord- und Ostsee, des westlichen Mittelmeeres, des Schwarzen
-Meeres und des östlichen tropischen Pazifiks)
-Orcaella brevirostris
-Cephalorhynchus commersonii (die südamerikanische
-Population)
-Cephalorhynchus heavisidii
-Orcinus orca (die Populationen des östlichen Nordatlantiks und östlichen Nordpazifiks)
-Globicephala melas (nur die Populationen der Nordund Ostsee)9
-Berardius bairdii
-Hyperoodon ampullatus
-
-Pinnipedia
-Phocidae
-
-Phoca vitulina (nur die Populationen der Ostsee und des
-Wattenmeeres)
-Halichoerus grypus (nur die Ostsee-Populationen)
-Monachus monachus*
-
-Proboseidea
+Proboscidea
 Elephantidae
 
 Loxodonta africana
+Loxodonta cyclotis38
 
 Sirenia
 Dugongidae
 
-9
-
 Dugong dugon
 
-Frühere Benennung: Globicephala melaena (nur die Populationen der Nord- und Ostsee)
+Trichechidae
 
-19
+Trichechus manatus* (Populationen zwischen Honduras und
+Panama)
+Trichechus senegalensis*
+Trichechus inunguis
+
+37
+38
+
+22
+
+Fassung gemäss der Änd. angenommen an der Konferenz der Vertragsparteien 1997,
+1999, 2002, 2005, 2011 und 2014, in Kraft seit 8. Febr. 2015 (AS 2016 777).
+Bisher unter Loxodonta africana erfasst
+
+Erhaltung der wandernden wildlebenden Tierarten. Übereink.
 
 0.451.46
 
-Natur- und Heimatschutz
+Chiroptera
+Pteropodidae
+
+Eidolon helvum (nur die afrikanischen Populationen)
+
+Rhinolophidae
+
+R. spp. (nur die europäischen Populationen)
+
+Molossidae
+
+Otomops martiensseni (nur die afrikanischen Populationen)
+Otomops madagascariensis39
+Tadarida teniotis
+Tadarida insignis40
+Tadarida latouchei41
+
+Vespertilionidae
+
+V. spp. (nur die europäischen Populationen)
+Miniopterus schreibersii (nur die afrikanischen und europäischen Populationen)
+Miniopterus majori42
+Miniopterus natalensis43 (nur die afrikanischen Populationen)
+
+Carnivora
+Canidae
+
+Lycaon pictus
+
+Ursidae
+
+Ursus maritimus
+
+Otariidae
+
+Arctocephalus australis
+Otaria flavescens
+
+Phocidae
+
+Phoca vitulina (nur die Populationen der Ostsee und
+des Wattenmeeres)
+Halichoerus grypus (nur die Ostsee-Populationen)
+Monachus monachus*
+
+Perissodactyla
+Equidae
+
+Equus hemionus44
+Equus kiang45
 
 Artiodactyla
 Camelidae
+
+Vicugna vicugna*
+
+Cervidae
+
+Cervus elaphus yarkandensis46* (kasachische, kirgisische,
+tadschikische, turkmenische, usbekische und afghanische
+Populationen)
+
+39
+40
+41
+42
+43
+44
+45
+46
+
+Bisher unter Otomops martiensseni erfasst
+Bisher unter Tadarida teniotis erfasst
+Bisher unter Tadarida teniotis erfasst
+Bisher unter Miniopterus schreibersii erfasst
+Bisher unter Miniopterus schreibersii erfasst
+Schliesst Equus onager mit ein
+Bisher unter Equus hemionus (s. l.) erfasst
+Frühere Benennung: Cervus elaphus bactrianus
+
+23
+
+0.451.46
+
 Bovidae
 
-Vicugna vicugna*10
-Oryx dammah
+Natur- und Heimatschutz
+
+Oryx dammah*
 Gazella gazella (nur die asiatischen Populationen)
+Gazella erlangeri47
+Gazella subgutturosa
+Procapra gutturosa
+Saiga tatarica48
+Saiga borealis49
+Ammotragus lervia
+Ovis ammon
+Kobus kob leucotis
+
+Cetacea
+Balaenopteridae
+
+Balaenoptera bonaerensis
+Balaenoptera edeni
+Balaenoptera borealis*
+Balaenoptera omurai50
+Balaenoptera physalus*
+
+Neobalaenidae
+
+Caperea marginata
+
+Delphinidae
+
+Sousa chinensis
+Sousa teuszii*
+Sotalia fluviatilis
+Sotalia guianensis51
+Lagenorhynchus albirostris (nur Populationen der Nord- und
+Ostsee)
+Lagenorhynchus acutus (nur Populationen der Nord- und
+Ostsee)
+Lagenorhynchus obscurus
+Lagenorhynchus australis
+Grampus griseus (nur Populationen der Nord- und Ostsee
+sowie des Mittelmeers)
+Tursiops aduncus (Populationen der Arafurasee / der Timorsee)
+Tursiops truncatus* (Populationen der Nord- und Ostsee, des
+Mittelmeers und des Schwarzen Meers)
+Stenella attenuata (Populationen des östlichen tropischen
+Pazifiks und Südostasiens)
+Stenella longirostris (Populationen des östlichen tropischen
+Pazifiks und Südostasiens)
+Stenella coeruleoalba (Populationen des östlichen tropischen
+Pazifiks und des Mittelmeers)
+Stenella clymene (westafrikanische Population)
+
+47
+48
+49
+50
+51
+
+24
+
+Bisher unter Gazella gazella erfasst
+Bisher unter Saiga tatarica, sensu Wilson & Reeder 1993, erfasst
+Bisher unter Saiga tatarica, sensu Wilson & Reeder 1993, erfasst
+Bisher unter Balaenoptera edeni erfasst
+Bisher unter Sotalia fluviatilis erfasst
+
+Erhaltung der wandernden wildlebenden Tierarten. Übereink.
+
+0.451.46
+
+Delphinus delphis* (Populationen der Nord- und Ostsee,
+des Mittelmeers, des Schwarzen Meers und des östlichen
+tropischen Pazifiks)
+Lagenodelphis hosei (südostasiatische Population)
+Orcaella brevirostris*
+Orcaella heinsohni52
+Cephalorhynchus commersonii (südamerikanische Population)
+Cephalorhynchus eutropia
+Cephalorhynchus heavisidii
+Orcinus orca
+Globicephala melas (nur Populationen der Nord- und Ostsee)
+Monodontidae
+
+Delphinapterus leucas
+Monodon monoceros
+
+Phocoenidae
+
+Phocoena phocoena (Populationen der Nord- und Ostsee,
+des westlichen Nordatlantiks, des Schwarzen Meers und
+des westlichen Nordafrikas)
+Phocoena spinipinnis
+Phocoena dioptrica
+Neophocaena phocaenoides
+Neophocaena asiaeorientalis53
+Phocoenoides dalli
+
+Physeteridae
+
+Physeter macrocephalus*
+
+Platanistidae
+
+Platanista gangetica gangetica54*
+
+Iniidae
+
+Inia geoffrensis
+
+Pontoporiidae
+
+Pontoporia blainvillei*
+
+Ziphiidae
+
+Berardius bairdii
+Hyperoodon ampullatus
 
 Aves
-Pelecaniformes
-Pelecanidae
+Galliformes
+Phasianidae
 
-Pelecanus crispus*
-
-Ciconiiformes
-Ciconiidae
-Threskiornithidae
-Phoenicopteridae
-
-Ciconia ciconia
-Ciconia nigra
-Platalea leucorodia
-Plegadis falcinellus
-Ph. spp.
+Coturnix coturnix coturnix
 
 Anseriformes
 Anatidae
 
 A. spp.*
 
-Falconiformes
-Cathartidae
-Pandionidae
-Accipitridae
-Falconidae
+Podicipediformes
+Podicipedidae
 
-C. spp.
-Pandion haliaetus
-A. spp.*
-F. spp.
+52
+53
+54
 
-Galliformes
-Phasianidae
+Podiceps grisegena grisegena
+Podiceps auritus (Population der westlichen Paläarktis)
 
-Coturnix coturnix coturnix
+Bisher unter Orcaella brevirostris erfasst
+Bisher unter Neophocaena phocaenoides erfasst
+Frühere Benennung: Platanista gangetica
 
-Grufformes
-Gruidae
-Otididae
-
-Grus spp.*
-Anthropoides virgo
-Chlamydotis undulata * (nur die asiatischen
-Populationen)
-Otis tarda
-
-Charadriiformes
-Recurvirostridae
-Phalaropodidae
-Burhinidae
-Glareolidae
-
-10
-
-20
-
-R. spp.
-P. spp.
-Burhinus oedicnemus
-Glareola pratincola
-Glareola nordmanni
-
-Frühere Benennung: Lama vicugna*
-
-Erhaltung der wandernden wildlebenden Tierarten
-
-Charadriidae
-Scolopacidae
-Laridae
+25
 
 0.451.46
 
+Natur- und Heimatschutz
+
+Phoenicopteriformes
+Phoenicopteridae
+
+Ph. spp.*
+
+Columbiformes
+Columbidae
+
+Streptopelia turtur turtur
+
+Gruiformes
+Rallidae
+
+Sarothrura boehmi
+Sarothrura ayresi*
+Crex crex
+Porzana porzana (Populationen, die sich in der westlichen
+Paläarktis fortpflanzen)
+Zapornia parva55 (eurasische/westafrikanische Population)
+Zapornia pusilla intermedia56
+Amauronis marginalis57
+Fulica atra atra (Populationen des Mittelmeers und
+des Schwarzen Meers)
+
+Gruidae
+
+Leucogeranus leucogeranus58*
+Antigone spp.59*
+Bugeranus carunculatus60
+Anthropoides spp.61
+Grus spp.*
+
+Otifidormes
+Otididae
+
+Otis tarda*
+Chlamydotis macqueenii62
+
+Gaviiformes
+Gavidae
+
+Gavia stellata (Populationen der westlichen Paläarktis)
+Gavia arctica arctica63
+Gavia immer64 (nordwesteuropäische Population)
+Gavia adamsii (Population der westlichen Paläarktis)
+
+Sphenisciformes
+Spheniscidae
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+
+26
+
+Spheniscus demersus
+
+Frühere Benennung: Porzana parva parva
+Frühere Benennung: Porzana pusilla intermedia
+Frühere Benennung: Aenigmatolimnas marginalis
+Bisher unter Grus spp. erfasst
+Bisher unter Grus spp. erfasst
+Bisher unter Grus spp. erfasst
+Bisher unter Grus spp. erfasst
+Bisher unter Chlamydotis undulata erfasst
+Schliesst Gavia arctica suschkini mit ein
+Frühere Benennung: Gavia immer immer
+
+Erhaltung der wandernden wildlebenden Tierarten. Übereink.
+
+0.451.46
+
+Procellariiformes
+Diomedeidae
+
+Diomedea sanfordi65
+Diomedea epomophora
+Diomedea exulans
+Diomedea antipodensis66
+Diomedea dabbenena67
+Phoebetria fusca
+Phoebetria palpebrata
+Phoebastria irrorata68
+Phoebastria nigripes69
+Phoebastria immutabilis70
+Thalassarche chlororhynchos71
+Thalassarche carteri72
+Thalassarche chrysostoma73
+Thalassarche melanophris74
+Thalassarche impavida75
+Thalassarche bulleri76
+Thalassarche cauta77
+Thalassarche steadi78
+Thalassarche eremita79
+Thalassarche salvini80
+
+Procellariidae
+
+Macronectes halli
+Macronectes giganteus
+Procellaria cinerea
+Procellaria aequinoctialis
+Procellaria conspicillata81
+Procellaria westlandica
+Procellaria parkinsoni
+
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+
+Bisher unter Diomedea epomophora erfasst
+Bisher unter Diomedea exulans erfasst
+Bisher unter Diomedea exulans erfasst
+Frühere Benennung: Diomedea irrorata
+Frühere Benennung: Diomedea nigripes
+Frühere Benennung: Diomeda immutabilis
+Frühere Benennung: Diomedea chlororhynchos
+Bisher unter Diomedea chlororhynchos erfasst
+Frühere Benennung: Diomedea chrysostoma
+Frühere Benennung: Diomedea melanophris
+Bisher unter Diomedea melanophris erfasst
+Frühere Benennung: Diomedea bulleri
+Frühere Benennung: Diomedea cauta
+Bisher unter Diomedea cauta erfasst
+Bisher unter Diomedea cauta erfasst
+Bisher unter Diomedea cauta erfasst
+Bisher unter Procellaria aequinoctialis erfasst
+
+27
+
+0.451.46
+
+Natur- und Heimatschutz
+
+Ciconiiformes
+Ciconiidae
+
+Mycteria ibis
+Ciconia nigra
+Ciconia microscelis82
+Ciconia ciconia
+
+Pelecaniformes
+Threskiornithidae
+
+Platalea alba (ausgenommen die madagassische Population)
+Platalea leucorodia
+Threskiornis aethiopicus83 (afrikanische Populationen südlich
+der Sahara sowie südwestasiatische Populationen [Iran/Irak])
+Geronticus eremita*
+Plegadis falcinellus
+
+Ardeidae
+
+Botaurus stellaris stellaris (Population der westlichen Paläarktis)
+Ixobrychus minutus minutus (Population der westlichen Paläarktis)
+Ixobrychus sturmii
+Ardeola idae*
+Ardeola rufiventris
+Ardea purpurea purpurea (Populationen, die sich in der westlichen Paläarktis fortpflanzen)
+Ardea alba alba84 (Population der westlichen Paläarktis)
+Egretta vinaceigula
+
+Pelecanidae
+
+Pelecanus crispus*
+Pelecanus onocrotalus* (Population der westlichen Paläarktis)
+
+Suliformes
+Phalacrocoracidae
+
+Microcarbo pygmaeus85
+Phalacrocorax nigrogularis
+
+Charadriiformes
+Burhinidae
+
+Burhinus oedicnernus
+
+Recurvirostridae
+
+R. spp.
+
+Charadriidae
+
+C. spp.*
+
+Scolopacidae
+
+S. spp.86 *
+
+Dromadidae
+
+Dromas ardeola
+
+82
+83
+84
+85
+86
+
+28
+
+Frühere Benennung: Ciconia episcopus microscelis
+Frühere Benennung: Threskiornis aethiopicus aethiopicus
+Frühere Benennung: Casmerodius albus albus (Population der westlichen Paläarktis)
+Frühere Benennung: Phalacrocorax pygmaeus
+Schliesst die Unterfamilie der Phalaropodinae mit ein, die bisher in der Liste als Familie
+der Phalaropodidae aufgeführt wurde
+
+Erhaltung der wandernden wildlebenden Tierarten. Übereink.
+
+0.451.46
+
+Glareolidae
+
+Glareola pratincola
+Glareola nordmanni
+Glareola nuchalis
+
+Laridae
+
+Rynchops flavirostris
+Larus genei
+Larus ichthyaetus (westeurasische und afrikanische Populationen)
+Larus melanocephalus
+Larus hemprichii
+Larus leucophthalmus*
+Larus audouinii*
+Larus armenicus
+Sternula albifrons87
+Sternula saundersi88
+Sternula balaenarum89
+Gelochelidon nilotica nilotica90 (westeurasische und afrikanische Populationen)
+Hydroprogne caspia91 (westeurasische und afrikanische
+Populationen)
+Chlidonias leucopterus (westeurasische und afrikanische
+Populationen)
+Chlidonias niger niger
+Sterna dougallii (Population des Atlantiks)
+Sterna hirundo hirundo (Populationen, die sich in der westlichen Paläarktis fortpflanzen)
+Sterna repressa
+Sterna paradisaea (Population des Atlantiks)
+Thalasseus bengalensis92 (afrikanische und südwestasiatische
+Populationen)
+Thalasseus sandvicensis sandvicensis93
+Thalasseus maximus albididorsalis94
+Thalasseus bergii95 (afrikanische und südwestasiatische Populationen)
+
+Cathartiformes
+Cathartidae
+
+87
+88
+89
+90
+91
+92
+93
+94
+95
+
 C. spp.
-S. spp.*
-Sterna dougallii (die Atlantikpopulation)
+
+Frühere Benennung: Sterna albifrons
+Frühere Benennung: Sterna saundersi
+Frühere Benennung: Sterna balaenarum
+Frühere Benennung: Sterna nilotica nilotica
+Frühere Benennung: Sterna caspia
+Frühere Benennung: Sterna bengalensis
+Frühere Benennung: Sterna sandvicensis sandvicensis
+Frühere Benennung: Sterna maxima albididorsalis
+Frühere Benennung: Sterna bergii
+
+29
+
+0.451.46
+
+Natur- und Heimatschutz
+
+Accipitriformes
+Pandionidae
+
+Pandion haliaetus
+
+Accipitridae
+
+A. spp.*
 
 Coraciiformes
 Meropidae
-Coraciidae
 
 Merops apiaster
-Coracias garrulus
+
+Coraciidae
+
+Coracias garrulus*
+
+Falconiformes
+Falconidae
+
+F. spp.*
+
+Psittaciformes
+Psittacidae
+
+Amazona tucumana
 
 Passeriformes
 Muscicapidae
 
-M. (s. 1.) spp.
+M. (s. l.) spp.96 *
+
+Hirundinidae
+
+Hirundo atrocaerulea*
+
+Tyrannidae
+
+Alectrurus risora*
+Alectrurus tricolor*
+Pseudocolopteryx dinellianus
+Polystictus pectoralis pectoralis
+
+Emberizidae
+
+Sporophila ruficollis
+Sporophila zelichi*
+Sporophila cinnamomea*
+Sporophila hypochroma*
+Sporophila palustris*
+
+Parulidae
+
+Cardellina canadensis
+Agelaius flavus*
+
+Icteridae
+
+Dolichonyx oryzivorus
 
 Reptilia
 Testudinata
 Cheloniidae
-Dermochelyidae
-Pelomedusidae
 
 C. spp.*
+
+Dermochelyidae
+
 D. spp.*
+
+Pelomedusidae
+
 Podocnemis expansa*
+
+96
+
+30
+
+Schliesst die Unterfamilie der Sylviinae mit ein, die bisher in der Liste als Familie der
+Sylviidae aufgeführt wurde
+
+Erhaltung der wandernden wildlebenden Tierarten. Übereink.
+
+0.451.46
 
 Crocodylia
 Crocodylidae
@@ -1217,24 +1960,126 @@ Crocodylidae
 Crocodylus porosus
 
 Pisces
-Acipenseriformes
-Acipenseridae
+Elasmobranchii
+Orectolobiformes
+Rhinocodontidae
 
-A cipenser fulvescens
+Rhincodon typus
 
-Insecta
-Lepidoptera
-Danaidae
+Lamniformes
+Cetorhinidae
 
-Danaus plexippus
+Cetorhinus maximus*
 
-21
+Lamnidae
+
+Carcharodon carcharias*
+Isurus oxyrinchus
+Isurus paucus
+Lamna nasus
+
+Alopiidae
+
+Alopias pelagicus
+Alopias superciliosus
+Alopias vulpinus
+
+Carcharhiniformes
+Carcharhinidae
+
+Carcharhinus falciformis
+
+Sphyrnidae
+
+Sphyma lewini
+Sphyma mokarran
+
+Squaliformes
+Squalidae
+
+Squalus acanthias (Populationen der nördlichen Hemisphäre)
+
+Pristiformes
+Pristidae
+
+Anoxypristis cuspidata*
+Pristis clavata*
+Pristis pectinata*
+Pristis zijsron*
+Pristis pristis97*
+
+Myliobatiformes
+Myliobatidae
+
+97
+98
+99
+
+Manta alfredi*
+Manta birostris*
+Mobula mobular98*
+Mobula japanica99*
+
+Schliesst Pristis microdon mit ein
+Schliesst Mobula diabolus mit ein
+Schliesst Mobula rancureli mit ein
+
+31
 
 0.451.46
 
 Natur- und Heimatschutz
 
-Geltungsbereich am 26. April 201311
+Mobula thurstoni*
+Mobula tarapacana*
+Mobula eregoodootenkee*
+Mobula kuhlii*
+Mobula hypostoma*
+Mobula rochebrunei*
+Mobula munkiana*
+
+Actinopterygii
+Acipenseriformes
+Acipenseridae
+
+Huso huso
+Huso dauricus
+Acipenser baerii baicalensis
+Acipenser fulvescens
+Acipenser gueldenstaedtii
+Acipenser medirostris
+Acipenser mikadoi
+Acipenser naccarii
+Acipenser nudiventris
+Acipenser persicus
+Acipenser ruthenus (Donau-Population)
+Acipenser schrenckii
+Acipenser sinensis
+Acipenser stellatus
+Acipenser sturio*
+Pseudoscaphirhynchus kaufmanni
+Pseudoscaphirhynchus hermanni
+Pseudoscaphirhynchus fedtschenkoi
+Psephurus gladius
+
+Anguilliformes
+Anguillidae
+
+Anguilla anguilla
+
+Insecta
+Lepidoptera
+Danaidae
+
+32
+
+Danaus plexippus
+
+0.451.46
+
+Erhaltung der wandernden wildlebenden Tierarten. Übereink.
+
+Geltungsbereich am 25. Februar 2016100
 Vertragsstaaten
 
 Ratifikation
@@ -1243,6 +2088,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Afghanistan
 Ägypten
 Albanien
 Algerien
@@ -1250,36 +2096,39 @@ Angola
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien*
+Armenien
+Äthiopien
 Australien
 Bangladesch
 Belarus
 Belgien
 Benin
 Bolivien*
+Brasilien
 Bulgarien
 Burkina Faso
+Burundi
 Chile
 China*
 Hongkong
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
-Dänemarka*
+Dänemark a*
 Deutschland
 Dschibuti
 Ecuador
 Eritrea
+Estland
 Europäische Union
+Fidschi
 Finnland
 Frankreich*
+Gabun
 Gambia
-Georgien
-Ghana
-Griechenland
-Guinea
-Guinea-Bissau
-Honduras
 
+19. Mai
+2015 B
 11. Februar
 1982
 25. Mai
@@ -1294,6 +2143,9 @@ Honduras
 2010
 10. Oktober
 1991 B
+29. Dezember 2010 B
+23. Oktober
+2009 B
 26. Juni
 1991 B
 31. Juli
@@ -1305,12 +2157,18 @@ Honduras
 14. Januar
 1986 B
 16. Dezember 2002 B
+2. Juli
+2015 B
 30. August
 1999 B
 9. Oktober
 1989 B
+18. April
+2011 B
 15. September 1981 B
 
+1. August
+2015
 1. November 1983
 1. September 2001
 1. Dezember 2005
@@ -1321,6 +2179,10 @@ Honduras
 2010
 1. Januar
 1992
+1. März
+2011
+1. Januar
+2010
 1. September 1991
 1. Dezember 2005
 1. September 2003
@@ -1330,9 +2192,13 @@ Honduras
 1986
 1. März
 2003
+1. Oktober
+2015
 1. November 1999
 1. Januar
 1990
+1. Juli
+2011
 1. November 1983
 
 4. Juni
@@ -1350,25 +2216,19 @@ Honduras
 6. Dezember 2003 B
 21. November 2003
 24. November 2004 B
+9. Juli
+2008 B
 1. August
 1983 N
+4. Januar
+2013 B
 3. Oktober
 1988 B
 23. April
 1990
+23. Mai
+2008 B
 14. Dezember 2000 B
-15. März
-2000 B
-19. Januar
-1988 B
-29. Juli
-1999
-21. Mai
-1993 B
-19. Juni
-1995 B
-9. Januar
-2007 B
 
 1. Juli
 1997
@@ -1386,36 +2246,31 @@ Honduras
 2004
 1. Februar
 2005
+1. Oktober
+2008
 1. November 1983
+1. April
+2013
 1. Januar
 1989
 1. Juli
 1990
 1. August
-2001
-1. Juni
-2000
-1. April
-1988
-1. Oktober
-1999
+2008
 1. August
-1993
-1. September 1995
-1. April
-2007
+2001
 
-11
+100
 
-22
+AS 1996 2354, 2003 3265, 2004 1039, 2007 4395, 2008 2177, 2013 1271 und 2016 777.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
-AS 1996 2354, 2003 3265, 2004 1039, 2007 4395, 2008 2177 und 2013 1271.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+33
 
 0.451.46
 
-Erhaltung der wandernden wildlebenden Tierarten
+Natur- und Heimatschutz
 
 Vertragsstaaten
 
@@ -1425,16 +2280,24 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Georgien
+Ghana
+Griechenland
+Guinea
+Guinea-Bissau
+Honduras
 Indien
 Iran
 Irland
 Israel
 Italien
+Jemen
 Jordanien
 Kamerun
 Kap Verde
 Kasachstan
 Kenia
+Kirgisistan
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Kroatien
@@ -1445,6 +2308,7 @@ Libyen
 Liechtenstein
 Litauen
 Luxemburg
+Madagaskar
 Mali
 Malta
 Marokko*
@@ -1460,16 +2324,19 @@ Neuseeland
 Niederlande*
 Curaçao
 Karibische Gebiete (Bonaire,
-Sint Eustatius und Saba)
-Sint Maarten
-Niger
-Nigeria
-Norwegen
-Österreich
-Pakistan
-Palau
-Panama
 
+15. März
+2000 B
+19. Januar
+1988 B
+29. Juli
+1999
+21. Mai
+1993 B
+19. Juni
+1995 B
+9. Januar
+2007 B
 4. Mai
 1982
 13. November 2007 B
@@ -1479,6 +2346,7 @@ Panama
 1983 B
 26. August
 1983
+30. September 2006 B
 30. Oktober
 2000
 7. September 1981
@@ -1487,6 +2355,8 @@ Panama
 2006 B
 26. Februar
 1999 B
+20. Februar
+2014 B
 4. Oktober
 1999 B
 22. Juni
@@ -1505,10 +2375,12 @@ Panama
 8. Oktober
 2001 B
 30. November 1982
+13. Oktober
+2006
 28. Juli
 1987 B
-7. März
-2001
+1. März
+2001 B
 12. August
 1993
 7. April
@@ -1517,8 +2389,8 @@ Panama
 2004 B
 26. August
 1999 B
-28. Februar
-2001
+8. Januar
+2001 B
 1. März
 1993 B
 29. Juli
@@ -1532,13 +2404,27 @@ Panama
 1981
 5. Juni
 1981
+5. Juni
+1981
 
+1. Juni
+2000
+1. April
+1988
+1. Oktober
+1999
+1. August
+1993
+1. September 1995
+1. April
+2007
 1. November 1983
 1. Februar
 2008
 1. November 1983
 1. November 1983
 1. November 1983
+1. Dezember 2006
 1. März
 2001
 1. November 1983
@@ -1548,6 +2434,8 @@ Panama
 2006
 1. Mai
 1999
+1. Mai
+2014
 1. Januar
 2000
 1. September 1990
@@ -1563,6 +2451,8 @@ Panama
 1. Februar
 2002
 1. November 1983
+1. Januar
+2007
 1. Oktober
 1987
 1. Juni
@@ -1586,52 +2476,25 @@ Panama
 2000
 1. November 1983
 1. November 1983
+1. November 1983
 
-5. Juni
-1981
-5. Juni
-1981
-3. Juli
-1980
-15. Oktober
-1986 B
-30. Mai
-1985
-28. März
-2005 B
-22. September 1987 B
-20. November 2007 B
-20. Februar
-1989 B
-
-1. November 1983
-1. November 1983
-1. November 1983
-1. Januar
-1987
-1. August
-1985
-1. Juli
-2005
-1. Dezember 1987
-1. Februar
-2008
-1. Mai
-1989
-23
+34
 
 0.451.46
 
-Natur- und Heimatschutz
+Erhaltung der wandernden wildlebenden Tierarten. Übereink.
 
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
+Sint Eustatius und Saba)
+Sint Maarten
+Niger
+Nigeria
+Norwegen
+Österreich
+Pakistan
+Palau
+Panama
 Paraguay
 Peru
 Philippinen
@@ -1647,6 +2510,7 @@ Schweiz
 Senegal
 Serbien
 Seychellen
+Simbabwe
 Slowakei
 Slowenien
 Somalia
@@ -1666,10 +2530,27 @@ Ukraine
 Ungarn
 Uruguay
 Usbekistan
-Vereinigtes Königreich*
-Insel Man
-Zypern
 
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+5. Juni
+1981
+3. Juli
+1980
+15. Oktober
+1986 B
+30. Mai
+1985
+28. März
+2005 B
+22. September 1987 B
+20. November 2007 B
+20. Februar
+1989 B
 23. Oktober
 1998
 20. März
@@ -1697,6 +2578,8 @@ Zypern
 11. Dezember 2007
 4. Februar
 2005 B
+1. März
+2012 B
 14. Dezember 1994 B
 20. November 1998 B
 11. November 1985
@@ -1729,13 +2612,20 @@ Zypern
 1990 B
 12. Juni
 1998 B
-23. Juli
-1985
-20. August
-1992
-2. August
-2001
 
+1. November 1983
+1. November 1983
+1. Januar
+1987
+1. August
+1985
+1. Juli
+2005
+1. Dezember 1987
+1. Februar
+2008
+1. Mai
+1989
 1. Januar
 1999
 1. Juni
@@ -1762,6 +2652,8 @@ Zypern
 2008
 1. August
 2005
+1. Juni
+2012
 1. März
 1995
 1. Februar
@@ -1794,6 +2686,32 @@ Zypern
 1. Mai
 1990
 1. September 1998
+35
+
+0.451.46
+
+Natur- und Heimatschutz
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Vereinigtes Königreich*
+Insel Man
+Zypern
+
+23. Juli
+20. August
+2. August
+
+Inkrafttreten
+
+1985
+1992
+2001 B
+
 1. Oktober
 1985
 1. November 1992
@@ -1805,4 +2723,4 @@ Die französischen und englischen Texte können bei der Direktion für Völkerre
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
 a Das Übereinkommen gilt nicht für Grönland und Färöer.
 
-24
+36
