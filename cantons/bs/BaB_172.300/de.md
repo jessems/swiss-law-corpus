@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 172.300"
 title: "Reglement zur Aufsicht über die Christoph Merian Stiftung"
 lang: "de"
-version: "2007-03-11"
-source: "https://www.lexfind.ch/tolv/22130/de"
+version: "2015-02-08"
+source: "https://www.lexfind.ch/tolv/22132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5053"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Christoph Merian Stiftung: Aufsichtsreglement
 BaB 172.300
 
 Reglement zur Aufsicht über die Christoph Merian Stiftung
-Vom 24. Mai 2005 (Stand 11. März 2007)
+Vom 24. Mai 2005 (Stand 8. Februar 2015)
 Der Bürgerrat der Stadt Basel
 erlässt in Ausführung von § 14 Abs. 2 Ziff. 9 und 11 und § 26 der
 Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22. Oktober 1985 1) in Wahrnehmung seiner Aufsichtspflicht über die Christoph Merian Stiftung folgendes Reglement:
@@ -62,8 +62,7 @@ BaB 111.100.
 BaB 172.300
 4.
 5.
-6.
-
+6. 2)
 § 4.
 
 Basel: Bürgergemeinde
@@ -71,15 +70,15 @@ Basel: Bürgergemeinde
 genehmigt Investitionen und Rechtsgeschäfte über Eigentum
 und beschränkte dingliche Rechte an Grundstücken im Verwaltungsvermögen von CHF 1'500'000 bis CHF 3'000'000;
 beschliesst Investitionen und Rechtsgeschäfte über Eigentum
-und beschränkte dingliche Rechte an Grundstücken im Verwaltungsvermögen ab CHF 3'000'000;
-bestimmt auf Antrag der Stiftungskommission die Revisionsstelle und das Revisionsmandat.
+und beschränkte dingliche Rechte an Grundstücken im Verwaltungsvermögen ab CHF 3'000'000.
+…
 Schnittstelle zur Bürgergemeinde
 
 Die Christoph Merian Stiftung wird als Departement geführt.
+2
 Die Präsidentin oder der Präsident der Stiftungskommission ist Vorsteherin oder Vorsteher des Departements und vertritt im Bürgerrat
 die Geschäfte der Christoph Merian Stiftung.
 1
-2
 
 § 5.
 
@@ -124,20 +123,25 @@ stellt sicher, dass die ihnen zustehenden Aufgaben im Rahmen der Vorgaben erfül
 3.
 setzt die erforderlichen Führungsinstrumente ein und erfasst
 alle zur betrieblichen Steuerung notwendigen Daten;
-4.
-bereitet die Daten auf und stellt die für die politische Steuerung wesentlichen Erkenntnisse zuhanden der übergeordneten Organe zusammen;
 1
+
+2)
 
 2
 
+Aufgehoben am 27. Januar 2015, wirksam seit 8. Februar 2015 (KB
+07.02.2015)
+
 Christoph Merian Stiftung: Aufsichtsreglement
 
+4.
 5.
 6.
 7.
 
 BaB 172.300
 
+bereitet die Daten auf und stellt die für die politische Steuerung wesentlichen Erkenntnisse zuhanden der übergeordneten Organe zusammen;
 bestimmt im Rahmen der Vorgaben die Organisation und die
 Zuständigkeiten unter Vorbehalt der Genehmigung durch die
 Stiftungskommission;
@@ -229,7 +233,7 @@ Wer Vorkommnisse von grosser politischer oder finanzieller Bedeutung, von öffen
 Stelle.
 1
 
-V. Grundsätze der Geschäftsführung 2)
+V. Grundsätze der Geschäftsführung 3)
 § 13.
 
 Grundsatz
@@ -245,7 +249,7 @@ rechtswidriges Verhalten, namentlich strafbare Handlungen
 vermieden werden können.
 1
 
-2)
+3)
 
 4
 
@@ -253,7 +257,7 @@ Titel V. in der Fassung des BB vom 23. 1. 2007 (wirksam seit 11. 3. 2007).
 
 Christoph Merian Stiftung: Aufsichtsreglement
 
-§ 14. 3)
+§ 14. 4)
 1
 
 BaB 172.300
@@ -292,14 +296,14 @@ ausdrücklich zu regeln.
 1
 
 VI. Revision
-§ 16. 4)
+§ 16. 5)
 Die Stiftungskommission bestimmt die Revisionsstelle für die Christoph Merian Stiftung und legt das Revisionsmandat fest.
 2
 Die Revisionsstelle
 1.
 muss befähigt sein, ihre Aufgabe wahrzunehmen. Die Befähigung richtet sich nach Art. 1 der eidgenössischen Verordnung
 über die fachlichen Anforderungen an besonders befähigte
-Revisoren 5);
+Revisoren 6);
 2.
 prüft, ob die Buchführung und die Jahresrechnung (Erfolgsrechnung, Bilanz und Anhang) mit den gesetzlichen Vorschriften der Bürgergemeinde über die Rechnungslegung sowie mit den anerkannten kaufmännischen Grundsätzen im
 Einklang stehen;
@@ -309,10 +313,10 @@ prüft, ob die Summe der finanziellen Ergebnisse der Produktegruppen mit dem Erg
 
 § 14 in der Fassung des BB vom 23. 1. 2007 (wirksam seit 11. 3. 2007).
 § 16 in der Fassung des BB vom 23. 1. 2007 (wirksam seit 11. 3. 2007).
-5)
+6)
 SR 221.302.
-3)
 4)
+5)
 
 5
 
