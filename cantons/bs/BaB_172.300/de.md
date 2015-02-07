@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 172.300"
 title: "Reglement zur Aufsicht über die Christoph Merian Stiftung"
 lang: "de"
-version: "2007-03-11"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20172.300/versions/3248/show_as_json"
+version: "2015-02-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20172.300/versions/3293/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5053"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 172.300
 
 Reglement zur Aufsicht über die Christoph Merian Stiftung
 
-Vom 24. Mai 2005 (Stand 11. März 2007)
+Vom 24. Mai 2005 (Stand 8. Februar 2015)
 
 Der Bürgerrat der Stadt Basel
 
@@ -45,8 +45,8 @@ erlässt in Ausführung von § 14 Abs. 2 Ziff. 9 und 11 und § 26 der Gemeindeor
 - 2. genehmigt das von der Stiftungskommission erlassene Reglement über die Anlage des Vermögens;
 - 3. nimmt die von der Stiftungskommission genehmigten Bestimmungen über die Organisation und die Zuständigkeiten der Direktion zur Kenntnis und prüft, ob die Vorgaben des übergeordneten Rechts eingehalten werden;
 - 4. genehmigt Investitionen und Rechtsgeschäfte über Eigentum und beschränkte dingliche Rechte an Grundstücken im Verwaltungsvermögen von CHF 1'500'000 bis CHF 3'000'000;
-- 5. beschliesst Investitionen und Rechtsgeschäfte über Eigentum und beschränkte dingliche Rechte an Grundstücken im Verwaltungsvermögen ab CHF 3'000'000;
-- 6. bestimmt auf Antrag der Stiftungskommission die Revisionsstelle und das Revisionsmandat.
+- 5. beschliesst Investitionen und Rechtsgeschäfte über Eigentum und beschränkte dingliche Rechte an Grundstücken im Verwaltungsvermögen ab CHF 3'000'000.
+- 6. \* …
 
 ###### § 4 Schnittstelle zur Bürgergemeinde
 
@@ -189,12 +189,14 @@ KB 24.12.2005
 | 23.01.2007 | 11.03.2007 | Titel V. | geändert | - |
 | 23.01.2007 | 11.03.2007 | § 14 | totalrevidiert | - |
 | 23.01.2007 | 11.03.2007 | § 16 | totalrevidiert | - |
+| 27.01.2015 | 08.02.2015 | § 3 Abs. 1, lit. 6. | aufgehoben | KB 07.02.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.05.2005 | 01.01.2006 | Erstfassung | KB 24.12.2005 |
+| § 3 Abs. 1, lit. 6. | 27.01.2015 | 08.02.2015 | aufgehoben | KB 07.02.2015 |
 | Titel V. | 23.01.2007 | 11.03.2007 | geändert | - |
 | § 14 | 23.01.2007 | 11.03.2007 | totalrevidiert | - |
 | § 16 | 23.01.2007 | 11.03.2007 | totalrevidiert | - |
