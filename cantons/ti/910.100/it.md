@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "910.100"
 title: "Legge sull’agricoltura"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/181290/it"
+version: "2015-02-10"
+source: "https://www.lexfind.ch/tolv/181291/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32135"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ DELLA REPUBBLICA E CANTONE TICINO
 -
 
 richiamata la Legge federale sull’agricoltura e le relative norme di applicazione;
-visto il messaggio 6 giugno 2001 no. 5125 del Consiglio di Stato,
-visto il rapporto 19 novembre 2002 n. 5125 R della Commissione speciale bonifiche fondiarie,
+visto il messaggio 6 giugno 2001 no. 5125 del Consiglio di Stato;
+visto il rapporto 19 novembre 2002 n. 5125 R della Commissione speciale bonifiche fondiarie;
 decreta:
 Capitolo I
 Generalità
@@ -54,170 +54,273 @@ Art. 3
 Il Cantone promuove, in collaborazione con le organizzazioni agricole e le cerchie
 interessate, la formazione professionale e continua agricola giusta le disposizioni federali e
 cantonali in materia.
-Istituto agrario cantonale
-1L’istituto agrario cantonale di Mezzana, quale centro per la formazione agricola, cura,
+Centro professionale del verde e
+1
+Azienda Agraria Cantonale di Mezzana
+2
+1Il Centro professionale del verde, quale centro per la formazione agricola, cura,
 Art. 4
 coordina e organizza la formazione di base e continua.
-2L’azienda agricola dell’Istituto agrario cantonale serve per le necessità dell’insegnamento, della
-pratica dell’agricoltura e della sperimentazione in collaborazione con gli istituti di ricerca.
+2L’Azienda agraria cantonale di Mezzana serve per le necessità dell’insegnamento, della pratica
+dell’agricoltura e della sperimentazione in collaborazione con gli istituti di ricerca.
 Consulenza
 1Il Cantone assicura e sostiene un servizio di consulenza tecnica ed economica
 Art. 5
 aziendale dimensionato in base alle esigenze dell’agricoltura favorendo la formazione continua.
+1
+2
+
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+
 2Il servizio di consulenza può essere gestito in collaborazione con le organizzazioni agricole o con
+
 altri interessati, favorendo le possibili sinergie, per il tramite di mandati di prestazione specifici.
 3Il Cantone può sostenere centri che assistano i servizi di consulenza o servizi di consulenza
 intercantonali.
-
 Capitolo III
 Miglioramenti strutturali
+3
+
 Aiuti agli investimenti
+4
 Art. 6
 Il Cantone promuove il miglioramento strutturale dell’agricoltura attraverso la
-concessione di aiuti agli investimenti realizzati nel Cantone per:
-a) la costruzione, la trasformazione e il risanamento di edifici di economia rurale;
-b) la costruzione, la trasformazione e il risanamento di abitazioni per il conduttore e il personale
-agricolo;
+concessione di aiuti agli investimenti realizzati nel Cantone per i seguenti provvedimenti a
+condizione che gli interessati non possano già fare ragionevolmente capo o disporre di strutture
+analoghe:
+a) la costruzione, la trasformazione e il risanamento di edifici e impianti di economia rurale;
+b) la costruzione, la trasformazione e il risanamento di abitazioni per il capo azienda nelle
+regioni di montagna, nonché la trasformazione e il risanamento nelle altre zone;
 c) l’esecuzione di bonifiche di terreni agricoli in funzione di un impiego migliore dei mezzi
 meccanici;
-d) la costruzione, la trasformazione e il risanamento di edifici alpestri, comprese le installazioni e
-le infrastrutture di base;
-e) l’acquisto in alternativa a nuovi interventi edilizi, di edifici di economia rurale, di case
-coloniche o di edifici alpestri;
-f) la dotazione delle aziende e degli alpi di impianti per la mungitura e la lavorazione del latte;
-g) il miglioramento dei pascoli alpestri;
-h) l’esecuzione o il miglioramento d’impianti per il trasporto di prodotti alpestri;
+d) la costruzione, la trasformazione e il risanamento di edifici alpestri, compresi gli impianti;
+e) l’acquisto in alternativa a nuovi interventi edilizi, di edifici di economia rurale, di abitazioni per
+il capoazienda commisurate al fabbisogno dell’azienda o di edifici alpestri;
+f) il miglioramento dei pascoli alpestri e sui maggenghi;
+g) la costruzione, il miglioramento e l’adeguamento di impianti di collegamento per le aziende
+alpestri e aziende agricole abitate tutto l’anno, quali strade agricole, teleferiche e impianti di
+trasporto analoghi;
+h) la costruzione, la trasformazione o l’acquisto di strutture per lo stoccaggio, la lavorazione e la
+vendita della produzione agricola;
 i)
-gli investimenti fondiari per la raccolta, la lavorazione o lo smercio della produzione agricola;
+limitatamente all’interessenza agricola, l’approvvigionamento idrico e di energia, la
+costruzione o la trasformazione di impianti per la produzione o la trasformazione di energie
+rinnovabili e di impianti irrigui e di bilancio idrico del suolo;
 l)
-le opere agricole isolate;
-m) il riassetto di opere del genio rurale o di terreni coltivi danneggiati da eventi naturali;
-n) l’acquisto di fondi agricoli per favorire l’entrata in possesso di nuovi terreni nelle vicinanze del
+il ripristino di opere del genio rurale o di terreni agricoli danneggiati da eventi naturali, nonché
+il ripristino periodico di opere e impianti del genio rurale;
+m) l’acquisto di fondi agricoli per favorire l’entrata in possesso di nuovi terreni nelle vicinanze del
 centro aziendale;
-o) le misure atte a favorire il trasporto dei prodotti delle aziende alpestri prive di collegamenti
-appropriati;
-p) il ripristino di manufatti rurali ad alto valore naturalistico e o paesaggistico;
-q) la costruzione di serre in sostituzione dei tunnel;
-r) la trasformazione o l’ampliamento moderato - se gli edifici e gli impianti esistenti non offrono
-lo spazio sufficiente per l’insediamento di un’azienda accessoria non agricola - di edifici di
-economia rurale per installare un’azienda accessoria agrituristica e la costruzione di nuovi
-1
-edifici in zona edificabile per l’agriturismo;
-2
-s) la fase di acquisizione dei dati di base concernente i progetti di sviluppo regionale;
-3
-t) la realizzazione dei progetti di sviluppo regionale.
-Beneficiari
-1Possono beneficiare degli aiuti agli investimenti le aziende agricole:
+n) le misure atte a favorire il trasporto dei prodotti e del materiale necessario al carico e allo
+scarico delle aziende alpestri, come pure il trasporto del fieno dai maggenghi privi di
+collegamenti appropriati;
+o) il ripristino di manufatti rurali ad alto valore naturalistico e/o paesaggistico;
+p) la costruzione, la ristrutturazione e l’ampliamento di serre per l’orticoltura;
+q) la trasformazione o l’ampliamento moderato di edifici agricoli e la costruzione di nuovi edifici
+anche in zona edificabile per intraprendere un’attività accessoria agrituristica, a condizione
+che vi si vendano in prevalenza beni prodotti dall’azienda o nel cantone, in funzione della
+disponibilità;
+r) la fase di acquisizione dei dati di base concernente i progetti di sviluppo regionale;
+s) la realizzazione dei progetti di sviluppo regionale;
+t) studi di fattibilità e progetti relativi a nuove misure e programmi federali o cantonali nel campo
+agricolo, esclusa la loro realizzazione;
+u) l’acquisto di macchinari per la foraggicoltura destinati alle aziende con almeno il 50% delle
+superfici in zona di montagna.
+5
+
+Beneficiari e condizioni
+6
+1Possono beneficiare degli aiuti agli investimenti gli aventi diritto secondo il capitolo 1
 Art. 7
-a) che dispongono a lunga scadenza, possibilmente con fondi propri, di una superficie agricola
-utile atta a garantire un’esistenza sufficiente;
-b) che consentono l’esistenza a lungo termine, eventualmente con il concorso di un’attività non
-agricola complementare. Il reddito dopo l’investimento deve però pervenire per almeno la
-metà dall’agricoltura (azienda gestita a titolo principale);
-c) che sono gestite razionalmente;
-d) il cui indebitamento dopo l’investimento è sopportabile;
-e) il cui richiedente impiega, per quanto ragionevolmente esigibile, mezzi propri;
-f) il cui gestore dispone di una formazione adeguata.
-2Per garantire una sufficiente densità d’insediamento nella regione di montagna e in quella
-collinare possono essere accordati aiuti agli investimenti anche alle aziende che consentono una
-esistenza a lungo termine soltanto con il concorso di un’attività principale non agricola (aziende
-gestite a titolo accessorio). In tal caso il reddito agricolo dopo l’investimento deve ammontare
-almeno a un terzo del reddito complessivo.
-3Possono beneficiare degli aiuti agli investimenti le corporazioni di diritto pubblico, gli enti di diritto
-privato aventi scopi di pubblica utilità e le cooperative agricole con sede nel Cantone a condizione
-che gli interventi rivestano un interesse agricolo generale o siano attuati nell’ambito di un’azienda
-potenzialmente vitale affittata o da affittare.
-4Possono parimenti beneficiare degli aiuti agli investimenti gruppi di persone costituitesi in società
-semplice o sotto altra forma giuridica che eseguono opere aventi anche interessi agricoli. Per
-questi casi gli aiuti saranno commisurati all’interesse agricolo dell’opera.
-1
-
-Lett. introdotta dalla L 20.3.2007; in vigore dal 15.5.2007 - BU 2007, 271.
-Lett. introdotta dalla L 26.11.2013; in vigore dal 17.1.2014 - BU 2014, 10.
+dell’ordinanza federale sui miglioramenti strutturali nell’agricoltura del 7 dicembre 1998 (OMSt)
+che adempiono le condizioni ivi stabilite.
+2In deroga alle disposizioni di cui al cpv. 1, possono beneficiare degli aiuti agli investimenti:
 3
-Lett. introdotta dalla L 26.11.2013; in vigore dal 17.1.2014 - BU 2014, 10.
-2
 
-5Per le aziende accessorie agrituristiche l’operatore deve essere gestore di un’azienda ai sensi
+Nota marginale introdotta dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23; precedenti modifiche: BU
+2007, 271; BU 2014, 10.
+5
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+6
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23; precedenti modifiche: BU
+2007, 271; BU 2009, 177; BU 2014, 10.
 4
 
-dell’articolo 5 o 7 della legge federale del 4 ottobre 1991 sul diritto fondiario rurale.
-6Possono beneficiare degli aiuti agli investimenti le organizzazioni promotrici di progetti di sviluppo
+a)
+
+le corporazioni di diritto pubblico, gli enti di diritto privato aventi scopi di pubblica utilità e le
+cooperative agricole con sede nel Cantone a condizione che gli interventi rivestano un
+interesse agricolo generale o siano attuati nell’ambito di un’azienda potenzialmente vitale
+affittata o da affittare;
+b) gruppi di persone costituitesi in società semplice oppure in società anonima, in società a
+garanzia limitata o in società in accomandita per azioni con sede in Svizzera che eseguono
+opere aventi anche interessi agricoli; per questi casi gli aiuti sono commisurati all’interesse
+agricolo dell’opera;
+c) aziende agricole situate in aree a rischio con un fabbisogno in unità standard di manodopera
+(USM) inferiore a quanto previsto dall’OMSt, fino ad un minimo di 0,5 USM.
+3Per le aziende accessorie agrituristiche l’operatore deve essere gestore di un’azienda agricola ai
+sensi dell’art. 34 della presente legge.
+4Possono beneficiare degli aiuti agli investimenti le organizzazioni promotrici di progetti di sviluppo
 regionale che adempiono le seguenti condizioni:
-a) almeno la metà dell’offerta proviene dalla regione ed è di origine agricola, o
+a) almeno la metà dell’offerta proviene dalla regione ed è di origine agricola;
 b) almeno la metà delle prestazioni lavorative necessarie all’offerta è fornita da famiglie
-contadine, o
-5
+contadine; o
 c) almeno la metà dei voti nell’organizzazione promotrice è detenuta dai contadini.
 Modalità
+7
 1Gli aiuti agli investimenti possono essere concessi sotto forma di:
 Art. 8
 a) contributo;
-b) assunzione totale o parziale del tasso di interesse e dell’ammortamento per le operazioni di
-credito agricolo concesso dalla Banca dello Stato del Cantone Ticino.
-2Il contributo di cui al cpv. 1 lett. a non può superare il 50% del preventivo sussidiabile
+b) assunzione totale o parziale del tasso di interesse per i crediti di costruzione e per i mutui
+concessi dalla Banca dello Stato del Cantone Ticino a scopi agricoli;
+c) assunzione totale del tasso di interesse, fino ad un massimo del 3% e per un credito
+massimo di fr. 200’000.– per azienda, non cumulabile con la lett. b), per una durata massima
+di 12 anni, per i crediti garantiti da mutui concessi dalla Banca dello Stato del Cantone Ticino,
+limitatamente al provvedimento di cui all’art. 6 lett. u).
+2Il contributo di cui al cpv. 1 lett. a) non può superare il 50% del preventivo sussidiabile
 riconosciuto; può rivestire anche la forma di un contributo forfetario.
-3Il Consiglio di Stato stabilisce un elenco delle opere che possono beneficiare degli aiuti agli
-investimenti nonché i criteri per determinare le aliquote del contributo e la quota parte del tasso
-d’interesse assunto.
-4Per gli investimenti giusta l’art. 6 lett. n) può essere concesso solo l’aiuto previsto nell’art. 8 cpv. 1
+3Il Consiglio di Stato stabilisce:
+a) i criteri per determinare le aliquote del contributo e il contributo forfetario;
+b) la quota parte del tasso d’interesse assunto.
+4Per gli investimenti giusta l’art. 6 lett. m) può essere concesso solo l’aiuto previsto all’art. 8 cpv. 1
 lett. b).
+5Possono beneficiare degli aiuti agli investimenti unicamente provvedimenti non ancora iniziati.
+6L’inizio anticipato dei lavori deve essere preventivamente autorizzato per iscritto dall’ente
+sussidiante. In assenza di tale autorizzazione non sono computate le spese eseguite o deliberate
+prima della decisione di concessione degli aiuti agli investimenti. L’autorizzazione preventiva non
+conferisce diritto alla concessione degli aiuti.
+Garanzia delle opere:
+a) Divieto di modifica della destinazione
+8
+Art. 8a
+La destinazione agricola di fondi, opere, impianti ed edifici agricoli oggetto di migliorie,
+realizzati con aiuti agli investimenti cantonali, non può essere modificata per un periodo di 20 anni
+a contare dall’ultimo versamento dell’aiuto.
+b) Divieto di concorrenza nei confronti
+di aziende artigianali esistenti
+9
+1Gli aiuti agli investimenti per i provvedimenti di cui all’art. 6 lett. h) sono concessi se, al
+Art. 8b
+momento della pubblicazione della domanda di cui al cpv. 2, nessuna azienda artigianale
+direttamente interessata nella zona d’attività determinante sul piano economico è disposta ed è in
+grado di adempiere in modo equivalente il compito previsto o di fornire una prestazione di servizio
+equivalente.
+2Prima della concessione degli aiuti il Consiglio di Stato pubblica per un periodo di 30 giorni le
+domande relative ai provvedimenti di cui al cpv. 1 nel Foglio ufficiale rinviando al presente articolo.
+
+7
+
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+9
+Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+8
+
+3Nel termine di pubblicazione di cui al cpv. 2 le aziende artigianali direttamente interessate nella
+
+zona d’attività determinante sul piano economico possono fare opposizione agli aiuti presso il
+servizio competente.
+4Il servizio competente decide sulla domanda e sulle opposizioni entro 30 giorni dalla scadenza
+dei termini per le opposizioni.
+5Le decisioni di aiuto sono notificate all’istante e agli opponenti.
+c) Crediti di investimento
+10
+1I crediti d’investimento giusta l’OMSt sono depositati presso la Banca dello Stato.
+Art. 8c
+2La Banca dello Stato provvede all’esecuzione delle decisioni del Consiglio di Stato come pure al
+servizio di contabilità e di cassa.
+3Le modalità d’applicazione del presente articolo sono stabilite da una speciale convenzione tra il
+Cantone e la Banca dello Stato.
+4L’ipoteca di cui il Cantone ha ordinato la costituzione a garanzia dei crediti di costruzione può
+essere eccezionalmente postergata nel caso in cui:
+a) il nuovo credito richiesto è utilizzato per acquistare, estendere, mantenere o migliorare
+un’azienda agricola o un fondo agricolo;
+b) l’indebitamento complessivo, incluso il nuovo credito richiesto, è sopportabile per il debitore.
+Norme applicabili
+11
+Art. 8d
+Riservate le disposizioni del presente capitolo, sono applicabili per analogia le
+disposizioni generali di cui al capitolo 1 dell’OMSt.
 Capitolo IV
 Promozione dello smercio e della qualità dei prodotti agricoli
-Misure promozionali
-1La promozione dello smercio e della qualità dei prodotti agricoli spetta sia alle
+12
+
+Misure promozionali e di controllo
+13
+1Con le misure si promuove l’immagine, la conoscenza e la valorizzazione dei prodotti
 Art. 9
-organizzazioni dei produttori sia alle relative organizzazioni di categoria.
-2L’organizzazione di categoria è composta dalle associazioni dei produttori, dei trasformatori e, se
-del caso, dei commercianti.
-3Per potere beneficiare del sostegno del Cantone le organizzazioni dei produttori e di categoria
-devono essere riconosciute dal Consiglio di Stato in base a criteri di rappresentatività.
-Sostegno alle misure di
-promozione dello smercio
-1Il Cantone può sostenere con contributi finanziari e di altro tipo i provvedimenti
+ticinesi di qualità.
+2La promozione dello smercio e della qualità dei prodotti agricoli spetta sia alle organizzazioni dei
+produttori sia alle relative organizzazioni di categoria.
+3L’organizzazione di categoria è composta dalle organizzazioni dei produttori, dei trasformatori e,
+se del caso, dei commercianti.
+4Per potere beneficiare del sostegno del Cantone le organizzazioni dei produttori e di categoria
+devono essere riconosciute dal Consiglio di Stato in base a criteri di rappresentatività. Il
+riconoscimento è sottoposto a regolare riesame.
+5Il Consiglio di Stato può predisporre un servizio di controllo in modo da garantire un’applicazione
+efficace e coordinata delle normative federali che interessano il settore agricolo e può delegare
+determinati compiti ispettivi a enti di controllo esterni accreditati; esso può prelevare delle tasse a
+parziale o totale copertura dei costi di controllo.
+Sostegno alle misure di promozione dello smercio
+14
+1Il Cantone può sostenere con contributi finanziari e di altro tipo i provvedimenti presi a
 Art. 10
-coordinati presi a livello cantonale dalle organizzazioni sia dei produttori sia di categoria per
-promuovere lo smercio dei prodotti agricoli ticinesi.
-2Le organizzazioni coordinano i loro provvedimenti e elaborano direttive comuni nell’ambito della
-conferenza agroalimentare e istituiscono un organismo comune per promuovere lo smercio a
-livello cantonale, nazionale o all’estero.
+livello cantonale dalle organizzazioni sia dei produttori sia di categoria, nonché dalla conferenza
+agroalimentare, per promuovere lo smercio dei prodotti agricoli ticinesi.
+2Le organizzazioni concordano i loro provvedimenti ed elaborano strategie comuni nell’ambito
+della conferenza agroalimentare; istituiscono all’interno della stessa un comitato operativo per
+promuovere lo smercio.
 3I provvedimenti sostenuti concernono le seguenti attività:
-a) pubbliche relazioni;
-b) promozione delle vendite;
-c) pubblicità generale per l’agricoltura ticinese;
-d) manifestazioni e esposizioni;
-e) ricerche di mercato.
-Sostegno alle misure di promozione
-della qualità
+a) promozione dei prodotti (pubblicità generale, pubbliche relazioni e promozione delle vendite);
+b) manifestazioni e esposizioni;
+c) studi di mercato.
+Sostegno alle misure di promozione della qualità
+
+10
+
+Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+12
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+13
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+14
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+11
+
+15
+
+1Il Cantone può istituire o sostenere l’istituzione e la riqualifica di marchi di garanzia,
 Art. 11
-Il Cantone può istituire come pure sostenere l’istituzione e la riqualifica di marchi di
-garanzia, denominazioni di origine o di provenienza per prodotti agricoli ticinesi.
+denominazioni di origine o di provenienza e simili per prodotti o servizi ticinesi o sovraregionali
+oppure aderire a tali iniziative e delegarne la gestione a terzi.
+2Con l’accordo dei rispettivi Cantoni o regioni interessate, il Consiglio di Stato può estendere i
+marchi e le denominazioni di cui al cpv. 1 anche a regioni limitrofe o partecipare a marchi e
+denominazioni comuni.
+
 Contributo cantonale
 1Il credito per il sostegno delle misure promozionali viene definito con il preventivo.
 Art. 12
 2Per ogni azione il contributo finanziario di regola non può superare il 50% dei costi computabili.
-
-4
-
-Cpv. modificato dalla L 17.2.2009; in vigore dal 10.4.2009 - BU 2009, 177; precedente modifica: BU
-2007, 271.
-5
-Cpv. introdotto dalla L 26.11.2013; in vigore dal 17.1.2014 - BU 2014, 10.
-
-3Eccezionalmente per il sostegno delle misure promozionali di prodotti di montagna o di settori
-
-agricoli particolarmente deboli il contributo finanziario può raggiungere l’80% dei costi computabili.
+3Eccezionalmente per il sostegno delle misure promozionali di prodotti di montagna, di prodotti
+d’alpe o di settori agricoli particolarmente deboli il contributo finanziario può raggiungere l’80% dei
+16
+costi computabili.
 4Il Consiglio di Stato determina i criteri per la ripartizione dei mezzi finanziari e fissa le aliquote
 percentuali per le diverse misure di sostegno.
 Mercati bestiame da macello
-1Lo Stato stanzia un adeguato contributo annuo per l’organizzazione di mercati del
+17
+1Il Cantone stanzia un contributo annuo massimo di fr. 280’000.– per l’organizzazione
 Art. 13
-bestiame da macello.
-2Il contributo è assegnato alle associazioni di produttori ed è tale da coprire integralmente i costi
-organizzativi.
+di mercati del bestiame da macello.
+2Il contributo è assegnato all’associazione di categoria che rappresenta le associazioni di
+produttori ed è tale da coprire integralmente i costi organizzativi, compresi i costi per un premio
+per capo di bestiame.
+3L’ente presenta annualmente al Consiglio di Stato il rapporto di attività e il rendiconto finanziario.
 Misure di solidarietà
-6
+18
 1Qualora un’organizzazione riscuota contributi dai suoi membri per finanziare la
 Art. 14
 promozione dello smercio e della qualità, il Consiglio di Stato può estendere l’obbligo del
@@ -229,156 +332,288 @@ finanziamento dell’amministrazione delle organizzazioni dei produttori e delle
 categoria né al finanziamento di misure i cui benefici sono riservati ai membri di tali organizzazioni.
 3I contributi sono prelevati dalle organizzazioni sia dei produttori sia di categoria.
 4Contro l’imposizione della tassa è dato ricorso al Dipartimento delle finanze e dell’economia
-7
+19
 secondo le norme della legge sulla procedura amministrativa del 24 settembre 2013.
 5Le decisioni di tassazione cresciute in giudicato sono parificate alle sentenze esecutive ai sensi
 dell’art. 80 LEF.
 Capitolo V
 Provvedimenti complementari
-Avvicendamento generazionale generale
+20
+
+Avvicendamento generazionale
+21
 Art. 15
 Allo scopo di facilitare l’avvicendamento generazionale il Cantone può accordare
-contributi alle aziende agricole del Cantone.
-Aziende gestite da genitore - figlio
-a) beneficiario
-1Le aziende riconosciute come unità di produzione unica gestite da genitori e figli
+contributi a giovani agricoltori che rilevano in proprietà o in affitto un’azienda agricola per una
+gestione a lungo termine.
+22
+
+Contributo unico
+23
+1Ai beneficiari dell’aiuto iniziale secondo l’art. 43 OMSt che rilevano in proprietà l’intera
 Art. 16
-possono beneficiare di un contributo annuo.
-2Il contributo è versato a condizione che nell’anno di contributo:
-a) l’azienda necessiti di almeno una unità standard di manodopera;
-b) l’azienda sia al beneficio dei pagamenti diretti generali;
-c) il genitore abbia un’età massima di 65 anni e il figlio un’età minima di 20;
-d) il figlio disponga di una formazione adeguata;
-e) i gestori, di cui un genitore da almeno 20 anni, lavorino a titolo principale nell’azienda agricola
-e ne traggano il reddito familiare preponderante.
-3Non hanno diritto al contributo le aziende:
-a) i cui gestori svolgono un’altra attività commerciale regolare;
-b) gestite da persone al beneficio di rendite per invalidità superiore o uguale al 50%;
-c) che si avvalgono di manodopera extrafamiliare stabile.
-b) contributo
-1Il contributo annuo massimo per azienda ammonta a franchi 20’000.--.
-Art. 17
-2Il Consiglio di Stato può graduare i contributi secondo le difficoltà di produzione, nonché vincolare
-a oneri il versamento dei contributi.
-Azienda senza successione familiare
-a) beneficiari
+azienda agricola conformemente all’art. 5 OMSt, è concesso un contributo unico pari al 30% del
+credito d’investimento ottenuto.
+15
 
-6
-7
-
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+Cpv. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+17
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+18
 Art. modificato dalla L 26.11.2013; in vigore dal 1.9.2013 - BU 2014, 10.
+19
 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
+20
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+21
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+22
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+23
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+16
 
-1Ai giovani agricoltori che hanno seguito e concluso una formazione di base nel settore
+2Per i giovani che rilevano l’azienda agricola al di fuori della famiglia il contributo unico è pari al
+
+50% del credito d’investimento ottenuto.
+3Il contributo di cui ai cpv. 1 e 2 può essere concesso fino al compimento del quarantesimo anno
+di età ed è calcolato sulla base del credito iniziale che l’interessato avrebbe potuto ottenere se non
+avesse raggiunto il limite di età previsto dall’art. 43 OMSt. I due contributi non sono cumulabili.
+4Il contributo concesso non può superare i costi per l’acquisto dell’azienda o eventuali investimenti
+legati all’azienda stessa come previsto nell’OMSt.
+5Oltre a quanto previsto dai capoversi precedenti, le condizioni per l’attribuzione dei contributi di
+cui al cpv. 1 e 2 sono quelle definite all’art. 43 OMSt.
+6I contributi già ottenuti nell’ambito dei precedenti contributi per l’avvicendamento generazionale
+sono detratti da quanto concesso in base ai cpv. 1 e 2.
+24
+
+Importo del contributo
+25
+1Il contributo massimo per azienda secondo l’art. 16 cpv. 1 ammonta a
+Art. 17
+fr. 50’000.–. e secondo l’art. 16 cpv. 2 a fr. 100’000.–.
+2Il Consiglio di Stato può graduare i contributi secondo le difficoltà di produzione.
+Contributo per affitto d’aziende agricole
+26
+al di fuori della famiglia
+27
+1Il contributo unico di cui all’art. 16 può pure essere concesso ai giovani agricoltori che
 Art. 18
-agricolo e affittano a lunga scadenza o comperano un’azienda agricola, secondo i criteri dell’art.
-16 cpv. 2 lett. a) e b), senza successione può essere concesso un aiuto iniziale unico.
-2Possono pure beneficiare di questo aiuto persone che, con una formazione adeguata, intendono
-comperare o affittare un’azienda agricola.
-3Il gestore deve lavorare a titolo principale nell’agricoltura.
-4L’aiuto iniziale può essere concesso, di regola, fino al compimento del 40° anno di età.
+affittano per almeno 15 anni un’azienda agricola al di fuori della famiglia.
+2I principi per la concessione sono quelli definiti all’art. 16, compresa l’iscrizione dell’ipoteca legale
+sui fondi dell’azienda presa in affitto.
+28
 
-b) contributo
-1L’ammontare massimo dell’aiuto iniziale è di fr. 50'000.--.
+Credito di riqualifica professionale in agricoltura
+29
+1Ai giovani intenzionati a rilevare un’azienda e ad ottenere il contributi di cui all’art. 16 o
 Art. 19
-2Il Consiglio di Stato può graduare il contributo secondo le difficoltà di produzione, nonché
-vincolare a oneri il versamento del contributo.
+18, che già dispongono di una formazione di base secondo l’art. 4 cpv. 3 OMSt e che devono
+seguire dei corsi ai fini di ottenere un titolo conforme all’art. 4 cpv. 1 OMSt, può essere concesso
+un credito di formazione.
+2Il credito di formazione è concesso per un massimo di 2 anni e per un ammontare massimo di fr.
+20’000.– all’anno in funzione del tipo di formazione seguito.
+3Il credito di formazione è trasformato in contributo in aggiunta a quello di cui all’art. 16 o 18, se
+concessi.
 Contributi di declività
 1Per la promozione e la conservazione dell’agricoltura in condizioni di produzione
 Art. 20
 difficili nonché per la protezione e la cura del paesaggio colturale il Cantone versa annualmente, in
 aggiunta alle prestazioni federali, contributi di declività.
 2I contributi sono pagati alle aziende di gestori domiciliati nel Cantone per terreni situati in territorio
-ticinese per i quali vengono versati i contributi di declività generali federali.
+30
+ticinese per i quali vengono versati i contributi di declività federali.
 3Il Consiglio di Stato fissa il contributo di superficie per ettaro. Esso non può essere superiore a
-quello federale.
-Contributi per la qualità ecologica
-8
-Art. 20a 1Al fine di conservare e favorire la varietà naturale delle specie, il Cantone, con la
-Confederazione, promuove, mediante aiuti finanziari, superfici di compensazione ecologica di
-qualità biologica superiore e l’interconnessione di superfici di compensazione ecologica sulla
-superficie agricola utile.
+quello federale e per i vigneti tiene conto dei limiti di reddito e di sostanza previsti per i contributi di
+31
+transizione federali.
+Contributi per la biodiversità
+32
+e la qualità del paesaggio
+33 1
+Art. 20a
+Il Cantone accorda contributi sia per l’interconnessione e la gestione adeguata di
+superfici per la promozione della biodiversità, sia per la salvaguardia, la promozione e lo sviluppo
+di paesaggi rurali variati.
+24
+
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+26
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+27
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+28
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+29
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+30
+Cpv. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+31
+Cpv. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+32
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+33
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23; precedente modifica: BU
+2009, 542.
+25
+
 2Ottengono i contributi i gestori che hanno diritto ai pagamenti diretti conformemente all’ordinanza
-del 7 dicembre 1998 sui pagamenti diretti, per la gestione di fondi situati in Ticino.
-3Sono versati contributi per le superfici di compensazione ecologica che rispondono alle esigenze
-federali e cantonali in materia di qualità ecologica.
-4L’entità degli aiuti finanziari cantonali corrisponde al 20 per cento dei contributi computabili di cui
-all’art. 7 cpv. 2 dell’ordinanza sul promovimento regionale della qualità e dell’interconnessione
-delle superfici di compensazione ecologica nell’agricoltura del 4 aprile 2001.
+
+concernente i pagamenti diretti all’agricoltura del 23 ottobre 2013 (OPD), per la gestione di fondi
+situati in Ticino.
+3Il contributo cantonale copre la quota percentuale di finanziamento residua rispetto al contributo
+massimo accordato dalla Confederazione.
+4Nell’ambito dei contributi per la qualità del paesaggio il Consiglio di Stato definisce nel
+regolamento gli obiettivi e i provvedimenti, nonché le condizioni relative alla stipulazione delle
+convenzioni di gestione.
+5Il Cantone può sostenere l’allestimento, l’implementazione e l’accompagnamento di progetti
+d’interconnessione e per la qualità del paesaggio con un aiuto pari al 50% dei costi computabili,
+ritenuto un massimo di fr. 20’000.– per progetto.
 Agricoltura biologica
+34
 1Allo scopo di promuovere la conversione delle aziende agricole all’agricoltura
 Art. 21
 biologica il Cantone può accordare un contributo unico iniziale.
-2Il contributo è pagato alle aziende di gestori domiciliati nel Cantone che già hanno diritto ai
-pagamenti diretti generali federali.
-3L’ammontare del contributo unico iniziale non può superare i 15’000.-- fr.
-4Il Consiglio di Stato può graduare il contributo secondo le dimensioni dell’azienda nonché
-vincolare a oneri il versamento del contributo.
-Contingenti di produzione del latte
-1La vendita e l’affitto di contingenti di produzione del latte da parte dei titolari
+2Il contributo è pagato alle aziende che hanno sede nel Cantone e i cui gestori sono al beneficio
+dei pagamenti diretti federali e sono domiciliati nel Cantone.
+3L’ammontare del contributo unico iniziale non può superare i fr. 20’000.–.
+4Il Consiglio di Stato può graduare il contributo secondo il tipo di azienda e le sue dimensioni,
+nonché vincolare a oneri il contributo.
+5Aziende o gestori che hanno già beneficiato di questo contributo non possono più essere presi in
+considerazione per ulteriori contributi di cui al presente articolo.
+35
+
+Contributi d’estivazione
+36
+1Per favorire il mantenimento degli alpeggi siti sul territorio cantonale, il Consiglio di
 Art. 22
-sottostanno all’obbligo di notifica.
-2La lista dei contingenti in vendita o in affitto deve essere pubblicata sul Foglio ufficiale del
-Cantone Ticino per il tramite della Sezione agricoltura.
-Fecondazione artificiale
-1Il Cantone sostiene il servizio di fecondazione artificiale bovino in base agli UBG
+Stato può concedere dei contributi per il bestiame da latte caricato, a complemento dei contributi
+federali d’estivazione.
+2Il contributo non può superare quanto previsto dai contributi d’estivazione federali e può essere
+differenziato in funzione delle facilità di accesso.
+37
+
+Promozione della zootecnia indigena
+38
+1Il Cantone può contribuire alle spese per l’organizzazione di esposizioni di bestiame
 Art. 23
-presenti nelle aziende agricole del Cantone.
-2Il Cantone contribuisce alle spese relative al servizio pubblico di monta per il bestiame minuto
-qualora i tenitori si organizzano in consorzi di allevamento o in associazioni e assumono in proprio
-tale servizio.
-3Il Cantone è pure tenuto a contribuire alle spese per l’organizzazione di esposizioni per
-l’approvazione dei riproduttori maschi o le esposizioni consortili.
-
-8
-
-Art. introdotto dalla L 20.10.2009; in vigore dal 15.12.2009 - BU 2009, 542.
-
+bovino, ovino, caprino o equino da reddito nella misura massima di fr. 15’000.– per esposizione.
+2Il Consiglio di Stato definisce l’ammontare dei contributi per tipo di esposizione e le condizioni per
+la loro concessione.
 Capitolo VI
 Condotte veterinarie e assicurazione bestiame
 Condotte veterinarie
+39
 1Il territorio cantonale è suddiviso in condotte veterinarie.
 Art. 24
-2Queste ultime hanno lo scopo di assicurare a tutte le aziende del cantone l’accesso, alle
-medesime condizioni, alle cure veterinarie necessarie al proprio bestiame.
+2Queste ultime hanno lo scopo di garantire le cure veterinarie per il bestiame delle aziende
+agricole alle medesime condizioni.
 3Il Consiglio di Stato delimita o modifica il comprensorio e il numero delle condotte veterinarie
 tenendo conto della struttura agricola e della configurazione geografica regionale, della situazione
 finanziaria delle stesse e della presenza sufficiente di bestiame.
+4Esso definisce inoltre i compiti minimi delle condotte e dei veterinari di condotta.
+5Gli statuti delle condotte veterinarie soggiacciono all’approvazione del Consiglio di Stato.
+6La vigilanza sulle condotte veterinarie spetta al Consiglio di Stato.
 Finanziamento delle condotte
+40
 Art. 25
-Al finanziamento delle condotte veterinarie concorrono:
-a) i proprietari di bovini, bestiame minuto e di equini secondo la tariffa di condotta calcolata per
+Al finanziamento delle condotte veterinarie concorrono obbligatoriamente:
+
+34
+
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+36
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+37
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+38
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+39
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+40
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+35
+
+a)
+
+b)
+
+i detentori di bovini, bestiame minuto e di equini secondo la tariffa di condotta calcolata per
 unità di bestiame grosso approvata dal Consiglio di Stato e determinata sulla base della
 situazione finanziaria della condotta;
-b) lo Stato in modo sussidiario.
+il Cantone.
+
+Contributo cantonale
+41
+Art. 25a 1Il contributo cantonale complessivo ammonta al massimo a fr. 400’000.–.
+2Alle singole condotte è concesso un contributo forfetario annuo di fr. 20’000.– e un contributo
+complementare sulla base del rimanente credito annuo secondo una chiave di riparto stabilita dal
+Consiglio di Stato.
+3La chiave di riparto considera almeno il numero di aziende, il numero di unità di bestiame grosso
+(UBG) e la distanza delle aziende dal domicilio del veterinario di condotta.
+Mandato al veterinario
+42
+Art. 25b Il mandato di prestazioni tra la condotta veterinaria e il veterinario soggiace
+all’approvazione del Consiglio di Stato.
 Casse di assicurazione del bestiame
-1L’assicurazione del bestiame è obbligatoria quando la sua istituzione è decisa dalla
+43
+1L’assicurazione del bestiame è obbligatoria quando l’istituzione della relativa cassa è
 Art. 26
-maggioranza assoluta dei possessori di bestiame di un Distretto o di uno o più Comuni.
+decisa dalla maggioranza assoluta dei detentori di bestiame di un Distretto o di uno o più Comuni.
+In tal caso gli statuti della cassa soggiacciono all’approvazione del Consiglio di Stato.
 2Quando le condizioni economiche o sanitarie lo giustificano il Consiglio di Stato può decretare la
 costituzione o la fusione di una o più casse o modificarne il comprensorio.
-Contributo alle casse di assicurazione
-del bestiame
+3La vigilanza sulle casse spetta al Consiglio di Stato.
+Contributo alle casse di assicurazione del bestiame
+44
 1Il Cantone sostiene le casse di assicurazione del bestiame bovino, ovino e caprino
 Art. 27
-9
-con un contributo annuo forfetario, determinato annualmente dal Consiglio di Stato.
-2Per beneficiare del contributo le casse devono avere almeno 10 proprietari di bestiame affiliati o
-100 unità di bestiame grosso (UBG).
+con un contributo annuo, determinato annualmente dal Consiglio di Stato, pari al massimo al 40%
+dei contributi annui versati dai detentori di bestiame.
+2Per beneficiare del contributo le casse devono avere almeno 10 detentori di bestiame affiliati o
+100 UBG.
 Capitolo VII
 Aiuto in caso di calamità, protezione dei raccolti
 Azioni di aiuto in caso di calamità
 Art. 28
 Il Consiglio di Stato prende sollecitamente le misure necessarie per contenere i danni
 non assicurabili causati alla produzione agricola da calamità naturali.
-Servizio fitosanitario provvedimenti
-1Il Consiglio di Stato organizza un servizio fitosanitario ed emana disposizioni per
+45
+
+Servizio fitosanitario
+46
+1Il Consiglio di Stato organizza un servizio fitosanitario e ordina adeguate misure di
 Art. 29
-combattere i parassiti e le malattie che costituiscono un pericolo generale.
-2Il Consiglio di Stato può esigere l’eliminazione di focolai d’infezione, l’esecuzione di adeguati
-trattamenti fitosanitari come pure l’estirpazione di alberi da frutta, di ceppi di vigna, di altre colture
-agricole o piante ornamentali soggette a disposizioni federali sulla protezione dei vegetali, che
-costituiscono manifesti focolai di infezione.
+lotta o prevenzione contro organismi nocivi particolarmente pericolosi e piante infestanti
+particolarmente pericolose, in conformità alle disposizioni dell’ordinanza sulla protezione dei
+vegetali del 27 ottobre 2010 (OPV).
+2In particolare esso può esigere l’esecuzione di adeguati trattamenti fitosanitari, come pure
+l’eliminazione di alberi da frutta, di ceppi di vigna, di altre colture agricole o di piante ornamentali o
+invasive, che costituiscono potenziali o manifesti focolai di infezione.
+3In caso di altri organismi nocivi per il settore agricolo, il Consiglio di Stato può ordinare le misure
+di cui ai cpv. 1 e 2.
+4Il Consiglio di Stato può accordare ai gestori o, in assenza di gestori, ai proprietari di particelle,
+contributi per i costi derivanti da misure di lotta imposte in virtù dell’OPV.
+5Il Consiglio di Stato definisce i criteri e l’ammontare dei contributi di cui al cpv. 4 fino ad un
+massimo di fr. 20’000.– per ettaro.
+41
+
+Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+43
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+44
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23; precedente modifica: BU
+2009, 173.
+45
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+46
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+42
+
 Obbligo di tollerare
 Art. 30
 Nell’interesse della conservazione dell’agricoltura o se lo stato d’abbandono del terreno
@@ -387,18 +622,14 @@ gestione di terreni incolti.
 Capitolo VIII
 Organizzazioni agricole
 Unione contadini ticinesi
-1All’Unione contadini ticinesi, che raggruppa organizzazioni e associazioni agricole, è
+1All’Unione contadini ticinesi, quale organizzazione di categoria che raggruppa
 Art. 31
-concesso un contributo annuo.
+47
+organizzazioni e associazioni agricole, è concesso un contributo annuo.
 2Il versamento del contributo è subordinato allo svolgimento di opera fattiva a favore
 dell’agricoltura ticinese, coordinando l’attività delle associazioni agricole affiliate, allo scopo di
 assicurare un’unità d’azione nel contesto organizzativo e socio-economico dell’agricoltura.
-9
-
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 173.
-
 3L’ammontare del contributo è stabilito in sede di preventivo. Il Consiglio di Stato può subordinarlo
-
 ad un mandato di prestazione.
 4Il Consiglio di Stato collabora nell’incasso delle quote volontarie versate dalle aziende agricole.
 Organizzazioni agricole nazionali
@@ -406,33 +637,147 @@ Art. 32
 Il Cantone può aderire a enti o ad associazioni intercantonali o nazionali di interesse
 generale per il settore agricolo, contribuendo al loro finanziamento.
 Conferenza agro-alimentare
+48
+1La conferenza agro-alimentare istituita dal Cantone ha lo scopo di favorire la
 Art. 33
-Il Cantone promuove l’istituzione della Conferenza agro-alimentare con lo scopo di
-favorire la collaborazione tra l’agricoltura, le cerchie e gli altri settori economici interessati.
+collaborazione tra l’agricoltura e i settori economici interessati.
+2Il Consiglio di Stato definisce i compiti della Conferenza agro-alimentare e ne nomina i membri
+per un periodo di 4 anni, tenendo conto della rappresentatività delle organizzazioni dei differenti
+settori.
+3La Conferenza agro-alimentare può attribuire al massimo il 10% dell’importo destinato alla
+promozione dello smercio, per sostenere singoli progetti promozionali al di fuori delle
+organizzazioni riconosciute ai sensi dell’art. 9.
+4Per quanto attiene all’importo dei contributi per i singoli progetti promozionali e ai criteri per la loro
+ripartizione sono applicabili le disposizioni di cui all’art. 12.
 Capitolo IX
-Applicazione della legge e disposizioni varie
-Dipartimento competente e
-collaborazione con i Comuni
-1Il Consiglio di Stato designa il Dipartimento competente per l’applicazione della
+49
+Agriturismo
+50
+
+Definizione
+51
+1Per agriturismo si intende l’offerta di ristorazione e pernottamento svolta a titolo
 Art. 34
-presente Legge.
-2I Comuni collaborano all’applicazione della presente Legge.
-Organizzazioni accreditate e
-controllo della produzione
-1Le organizzazioni dei produttori o di categoria che si occupano della certificazione o
+accessorio da aziende agricole che raggiungono le unità standard di manodopera (USM) minime
+previste agli art. 5 e 7 della legge federale sul diritto fondiario rurale del 4 ottobre 1991 (LDFR) e
+all’art. 2 della legge sul diritto fondiario rurale e sull’affitto agricolo del 30 gennaio 2007 e le cui
+strutture agrituristiche:
+a) in zona non edificabile rispettano le condizioni definite dall’art. 24b della legge federale sulla
+pianificazione del territorio del 22 giugno 1979 (LPT);
+b) in zona edificabile, si trovano all’interno del nucleo aziendale o nelle sue immediate vicinanze.
+2L’agriturismo promuove principalmente il consumo e la vendita di beni alimentari ticinesi, in
+prevalenza prodotti dall’azienda o nella regione, in funzione della disponibilità.
+Campo di applicazione
+52
+Art. 34a 1La gestione di un agriturismo comportante attività di ristorazione e/o offerta di alloggio
+esercitata fino a 150 giorni per anno civile, soggiace alla presente legge; ore o parti di ore di
+apertura contano come giornate intere, il pernottamento, colazione compresa, come una singola
+giornata.
+47
+
+Cpv. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+49
+Titolo modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+50
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+51
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+52
+Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+48
+
+2Le
+
+attività superiori a tale periodo sono rette dalla legge sugli esercizi alberghieri e sulla
+ristorazione del 1° giugno 2010 (Lear).
+3Le disposizioni della presente legge non si applicano alle pensioni private di famiglia fino a
+quattro pensionanti ai sensi della Lear.
+Autorizzazione
+53
+Art. 34b 1La conduzione di un agriturismo è subordinata al rilascio di un’autorizzazione.
+2Il Consiglio di Stato concede l’autorizzazione a condizione che il richiedente produca
+l’attestazione del municipio dell’idoneità dei locali comprensiva del numero dei posti disponibili e
+l’attestazione dell’autorità competente del superamento dell’esame cantonale per l’esercizio
+dell’agriturismo da parte del gestore, secondo le modalità definite dal Consiglio di Stato.
+3L’autorizzazione può essere subordinata ad oneri e condizioni.
+4Al gestore che non dispone dell’attestazione di cui al cpv. 2 o di titolo equiparato, l’autorizzazione
+è concessa a titolo provvisorio; essa decade se entro 3 anni dall’attestazione del municipio
+dell’idoneità dei locali il gestore non presenta l’attestazione del superamento dell’esame cantonale
+per l’esercizio dell’agriturismo.
+Registro
+54
+Art. 34c 1Il gestore di un agriturismo è tenuto ad iscrivere i dati sull’attività agrituristica in un
+registro elettronico.
+2Nel registro vanno annunciati il genere d’offerta, gli orari di apertura e di chiusura, i giorni di
+riposo settimanale e i periodi di chiusura per vacanze o per altri motivi.
+3Per gli esercizi aperti estemporaneamente gli annunci di cui al cpv. 2 devono essere registrati
+con almeno 24 ore di anticipo.
+4In caso di aperture non prevedibili entro i termini di cui al cpv. 3, la registrazione va eseguita al
+più presto nel sistema e ne va data immediatamente informazione alla polizia comunale.
+5Il Consiglio di Stato definisce i diritti di accesso al registro, le modalità da rispettare riguardanti
+accessi e registrazioni; esso può, se del caso, prevedere ulteriori informazioni che devono figurare
+nel registro.
+6Il Consiglio di Stato definisce il gestore del registro; può delegare il compito a terzi.
+Obblighi
+55
+Art. 34d 1Il gestore è responsabile della conduzione dell’agriturismo e garantisce il rispetto delle
+leggi e dei regolamenti.
+2Salvo autorizzazione speciale o disposizione contraria delle autorità comunali, gli agriturismi non
+possono rimanere aperti tra le ore 01.00 e 05.00 per attività di ristorazione o mescita di bevande.
+Controlli
+56
+Art. 34e Gli agenti e gli assistenti della polizia cantonale e della polizia comunale come pure i
+funzionari preposti dell’autorità cantonale possono:
+a) ispezionare gli esercizi;
+b) accertare l’identità di chi vi si trova;
+c) ordinare lo sgombero dell’esercizio, qualora si verificassero disordini.
+Revoca
+57
+Art. 34f In caso di ripetuta inosservanza degli obblighi o di grave negligenza nella conduzione
+dell’agriturismo, l’autorizzazione alla gestione può essere revocata al gestore.
+58
+
+Capitolo X
+Applicazione della legge e disposizioni varie
+Autorità competenti
+
+53
+
+59
+
+Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+55
+Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+56
+Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+57
+Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+58
+Capitolo modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+59
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+54
+
+60
+
+1L’applicazione delle disposizioni della legislazione federale in materia di agricoltura
 Art. 35
-dei controlli devono essere accreditate per la loro attività conformemente all’ordinanza federale
-sull’accreditamento e sulla designazione.
-2Il Consiglio di Stato può fissare criteri minimi per la commercializzazione di prodotti agricoli
-ticinesi.
-Esecuzione
-1Il Consiglio di Stato emana le regolamentazioni delegate dal diritto federale ai Cantoni
+delegate ai Cantoni e delle disposizioni cantonali compete al Consiglio di Stato.
+2Il Consiglio di Stato può delegare alle organizzazioni dei produttori o di categoria, nonché a enti di
+controllo, compiti di esecuzione, di controllo e di sorveglianza. Le disposizioni di tali organizzazioni
+ed enti, relative ai compiti loro delegati, entrano in vigore con l’approvazione del Consiglio di Stato.
+3I Comuni collaborano all’applicazione della presente legge.
+
 Art. 36
-in materia di agricoltura, con facoltà di delega delle proprie competenze alle istanze ad esso
-subordinate.
-2L’esecuzione può essere delegata alle organizzazioni dei produttori o di categoria.
+
+61
+
+…
+
 Prestazioni finanziarie
-10
+62
 1Lo Stato garantisce le prestazioni finanziarie, quando la Confederazione subordina
 Art. 37
 alla partecipazione del Cantone la concessione di contributi e crediti federali.
@@ -442,12 +787,16 @@ massimo sussidiabile secondo la legislazione federale in materia.
 globalmente ogni quattro anni dal Gran Consiglio, all’inizio della legislatura.
 4Il Consiglio di Stato, nei limiti del credito quadro accordato dal Gran Consiglio di cui al cpv. 3, è
 competente per la concessione dei singoli contributi e per stabilire eventuali ordini di priorità.
-5…11
-Statistiche
+5…63
+64
+
+Statistiche e rilevamenti
+65
+1Il Consiglio di Stato può ordinare rilevamenti coordinati e indagini statistiche
 Art. 38
-Il Consiglio di Stato può ordinare rilevamenti coordinati e indagini statistiche
 concernenti il settore agricolo, avvalendosi della collaborazione dei Comuni e delle organizzazioni
 professionali.
+2Il rilevamento e lo scambio di dati tramite interfacce elettroniche può essere reso obbligatorio.
 Rispetto delle norme
 1I beneficiari di contributi e crediti sono responsabili della corretta manutenzione e
 Art. 39
@@ -455,87 +804,131 @@ dell’uso razionale delle opere e attrezzature realizzate con l’aiuto dello S
 2I beneficiari di contributi sono tenuti al rispetto delle norme particolari relative all’ottenimento dei
 contributi federali o cantonali specifici.
 Tasse e spese
-10
-11
-
-Art. modificato dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 173.
-Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 16.
-
+66
+1Il Consiglio di Stato fissa tasse e spese prelevate per prestazioni, accertamenti,
 Art. 40
-Il Consiglio di Stato fissa tasse e spese prelevate per gli accertamenti e per le decisioni
-prese in applicazione della presente legge, secondo il principio di copertura delle spese.
+decisioni e altri atti amministrativi presi in applicazione dei disposti di legge in materia agricola,
+secondo il principio di copertura delle spese.
+2L’importo massimo delle tasse è di fr. 1’000.–.
 Revoca e restituzione delle prestazioni
-1Il Consiglio di Stato revoca le prestazioni concesse in virtù della presente Legge,
+67
+1Il Consiglio di Stato revoca le prestazioni concesse in virtù della presente legge,
 Art. 41
 rispettivamente ne ordina la restituzione totale o parziale:
-a) quando, per il loro ottenimento, siano state date informazioni false o inesatte;
-b) quando, per il loro ottenimento, non siano state adempiute le condizioni o gli obblighi stabiliti
-dalla legge o dalle disposizioni esecutive;
+a) quando per il loro ottenimento siano state date informazioni false o inesatte;
+b) quando, per il loro ottenimento o successivamente, non siano adempiute le condizioni o gli
+obblighi stabiliti dalla legge o dalle disposizioni esecutive;
 c) quando siano state accertate infrazioni punibili dalle disposizioni penali in materia tributaria;
-d) quando per motivi ingiustificati, si verifica un cambiamento di destinazione delle opere
+d) quando per motivi ingiustificati si verifica un cambiamento di destinazione delle opere
 sussidiate.
-2L’obbligo di restituzione si estingue dopo un periodo di venti anni per le costruzioni rurali e dopo
-dieci anni per le attrezzature.
-3…12
+2L’obbligo di restituzione si estingue dopo un periodo di venti anni a contare dal versamento della
+liquidazione per le costruzioni rurali e dopo dieci anni per gli impianti.
+3L’importo da restituire è calcolato in base ai metodi di computo federali.
+
+60
+
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+Art. abrogato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+62
+Art. modificato dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 173.
+63
+Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 16.
+64
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+65
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+66
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+67
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23; precedente modifica: BU
+2009, 37.
+61
+
 Ipoteca legale
-13
+68
+1A garanzia della restituzione di cui all’articolo 41 è riconosciuta allo Stato un’ipoteca
 Art. 42
-A garanzia della restituzione di cui all’art. 41 è riconosciuta allo Stato un’ipoteca legale,
-che richiede per la sua validità l’iscrizione nel registro fondiario.
+legale, secondo l’articolo 836 del Codice civile svizzero, con l’obbligo di iscrizione a Registro
+fondiario.
+2La postergazione dell’ipoteca legale può unicamente avvenire nell’ambito di una richiesta di
+prestito garantito da pegno immobiliare, per il quale il Consiglio di Stato concede la preventiva
+autorizzazione, dopo avere accertato la sopportabilità, per il debitore, dell’indebitamento
+complessivo, incluso il nuovo credito richiesto.
 Rimedi di diritto
-14
-Art. 42a Contro le decisioni del Dipartimento in materia di miglioramenti strutturali sussidiati è
-dato ricorso al Consiglio di Stato, le cui decisioni sono impugnabili davanti al Tribunale cantonale
-amministrativo.
+69
+Art. 42a 1Contro le decisioni dell’autorità competente in materia di miglioramenti strutturali
+sussidiati è dato ricorso al Consiglio di Stato, le cui decisioni sono impugnabili davanti al Tribunale
+cantonale amministrativo.
+2Contro le decisioni degli organi comunali e delle organizzazioni dei produttori o di categoria prese
+in applicazione delle disposizioni di cui all’art. 35 è dato ricorso al Consiglio di Stato, le cui
+decisioni sono impugnabili al Tribunale cantonale amministrativo.
+3È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.
 Disposizioni penali
-1Le contravvenzioni alla presente Legge e alle disposizioni esecutive sono punibili con
+70
+1Le contravvenzioni alla presente legge e alle disposizioni esecutive sono punibili con
 Art. 43
-una multa fino a fr. 5'000.-- in base alla legge del 20 aprile 2010 di procedura per le
-15
-contravvenzioni.
-2La multa è inflitta dal Dipartimento competente.
+una multa fino a fr. 10’000.– in base alla legge di procedura per le contravvenzioni del 20 aprile
+2010.
+2La multa è inflitta dal Consiglio di Stato.
 3Sono riservate le decisioni circa la revoca e la restituzione delle prestazioni.
-Capitolo X
+71
+
+Capitolo XI
 Norme transitorie e finali
-Diritto applicabile
-Art. 44
-I contributi, i crediti e gli aiuti concessi in virtù delle disposizioni abrogate dalla presente
-legge, sono retti dalle stesse.
-Istituzione organismo promozionale
+72
+
+Esame cantonale per l’esercizio dell’agriturismo
+73
+1Sono parificati all’attestazione di superamento degli esami per l’esercizio
 Art. 45
-Entro 2 anni dall’entrata in vigore della presente Legge viene istituito un organismo
-comune per la promozione ai sensi dell’art. 10.
-Organizzazioni accreditate
+dell’agriturismo i certificati di capacità professionale rilasciati durante il regime delle previgenti
+legislazioni alla Lear, nonché i certificati ottenuti o riconosciuti nell’ambito dell’applicazione di
+quest’ultima.
+2Al gestore che non dispone dell’attestazione di cui all’art. 34b cpv. 2 o di titolo equiparato,
+l’autorizzazione è concessa a titolo provvisorio; essa decade se entro 3 anni dall’entrata in vigore
+della presente legge il gestore non presenta l’attestazione richiesta.
 Art. 46
-La misura relativa alle organizzazioni accreditate (art. 35 cpv. 1) è applicabile al più
-tardi 3 anni dopo l’entrata in vigore della presente legge.
+
+74
+
+…
+
 Abrogazione
 Art. 47
 Con l’entrata in vigore della presente legge sono abrogati:
-la Legge sulla salvaguardia e sul promovimento dell’agricoltura dell’11 novembre 1982
+la Legge sulla salvaguardia e sul promovimento dell’agricoltura dell’11 novembre 1982;
 la Legge concernente l’abrogazione della Legge dell’11 luglio 1958 circa l’istituzione della
-Cassa ticinese di credito agricolo del 4 luglio 1972
-l’art. 18 della Legge sulla conservazione del territorio agricolo del 19 dicembre 1989
+Cassa ticinese di credito agricolo del 4 luglio 1972;
+l’art. 18 della Legge sulla conservazione del territorio agricolo del 19 dicembre 1989;
 il Decreto legislativo del 6 febbraio 1995 concernente lo stanziamento di un contributo allo
 smercio del bestiame e un sussidio all’Unione contadini ticinesi.
 Entrata in vigore
-12
-
-Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
-Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 474.
-14
-Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
-15
-Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
-13
-
 1La presente Legge, trascorsi i termini per l’esercizio del diritto di referendum, è
 Art. 48
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa la data dell’entrata in vigore. 16
+68
+
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23; precedente modifica: BU
+2012, 474.
+69
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23; precedente modifica: BU
+2009, 37.
+70
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23; precedente modifica: BU
+2010, 260.
+71
+Capitolo modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+72
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+73
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+74
+Art. abrogato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+
+2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.75
 
 Pubblicata nel BU 2003, 129.
 
-16
+75
 
 Entrata in vigore: 1° gennaio 2003 - BU 2003, 137.
