@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "176.100"
 title: "Decreto legislativo concernente il finanziamento tramite il budget globale e il mandato di prestazione delle Unità Amministrative Autonome"
 lang: "it"
-version: "2014-01-17"
-source: "https://www.lexfind.ch/tolv/101833/it"
+version: "2015-02-10"
+source: "https://www.lexfind.ch/tolv/101835/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19803"
 format: "pdf"
 ---
@@ -173,7 +173,7 @@ Durata
 Art. 14
 Il presente decreto legislativo resta in vigore sino all’entrata in vigore della legge sul
 finanziamento tramite il budget globale e il mandato di prestazione delle Unità amministrative
-autonome, ma non oltre il 31 dicembre 2014.
+autonome, ma non oltre il 31 dicembre 2015.
 Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto
 Art. 15
@@ -184,7 +184,7 @@ Pubblicato nel BU 2006, 134.
 
 1
 
-Art. modificato dal DL 26.11.2013; in vigore dal 17.1.2014 - BU 2014, 18; precedenti modifiche: BU
-2012, 57; BU 2013, 137.
+Art. modificato dal DL 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 45; precedenti modifiche: BU
+2012, 57; BU 2013, 137; BU 2014, 18.
 2
 Entrata in vigore: 1° aprile 2006 - BU 2006, 137.
