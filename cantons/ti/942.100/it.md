@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "942.100"
 title: "Legge sugli esercizi alberghieri e sulla ristorazione"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/122577/it"
+version: "2015-02-10"
+source: "https://www.lexfind.ch/tolv/122580/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22103"
 format: "pdf"
 ---
@@ -50,7 +50,9 @@ c) centri diurni per anziani e disabili e centri giovanili, mense riservate alla
 dello stato, alle scuole, ai pompieri, al penitenziario e agli altri servizi di pronto intervento;
 d) rifugi e capanne di montagna non raggiungibili direttamente con strade carrozzabili o con
 impianti di risalita;
-e) mescite aperte saltuariamente.
+e) mescite aperte saltuariamente;
+1
+f) agriturismi ai sensi dell’art. 34a cpv. 1 della Legge sull’agricoltura del 3 dicembre 2002.
 Definizioni
 1L’esercizio è un immobile o una parte ben definita di esso dove, in forma commerciale,
 Art. 4
@@ -68,12 +70,14 @@ Art. 6
 a) esercizi con alloggio;
 b) esercizi senza alloggio;
 c) locali notturni;
+1
+
+Lett. introdotta dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 32.
+
 d) esercizi provvisori.
 2Di regola allo stesso gerente è rilasciata una sola autorizzazione, la quale può essere munita di
 oneri e condizioni.
-
 3Il Consiglio di Stato fissa le condizioni per le quali possono essere rilasciate eccezionalmente alla
-
 stessa persona più autorizzazioni di gerenza, nei casi in cui gli esercizi sono situati nello stesso
 stabile oppure costituiscono una sola unità turistica o commerciale.
 CAPITOLO III
@@ -104,7 +108,8 @@ Motivi di esclusione e di revoca
 Art. 9
 a) è stato condannato per reati intenzionali alla pena detentiva o alla pena pecuniaria, finché
 l’iscrizione non è stata cancellata dal casellario giudiziale;
-b) è fallito o si trova in stato di insolvenza comprovato da attestati di carenza di beni;
+2
+b) …
 c) è affetto da malattie o colpito da infermità tali da impedirgli la normale conduzione
 dell’esercizio.
 2Il Dipartimento può consentire eccezioni alla lett. a) trattandosi di pene detentive o pene
@@ -126,12 +131,15 @@ Definizione
 Art. 11
 Il diploma cantonale di esercente (in seguito: diploma), attesta che una persona
 possiede le conoscenze professionali necessarie per condurre un esercizio.
+2
+
+Lett. abrogata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 32.
+
 Diploma
 1Il Consiglio di Stato organizza l’esame per l’ottenimento del diploma.
 Art. 12
 2Sono esentati dall’esame per l’ottenimento del diploma coloro che hanno ottenuto il diploma di
 una scuola alberghiera riconosciuta dalla Confederazione.
-
 Condizioni
 1Il diploma si ottiene dopo aver svolto un periodo di pratica e superato l’esame finale.
 Art. 13
@@ -186,19 +194,19 @@ Art. 21
 presenza, il rispetto delle leggi e dei regolamenti.
 2Il regolamento fissa le modalità della sua presenza e reperibilità.
 Sostituzione
+
 1Il gerente in caso di assenza temporanea fino a 30 giorni è tenuto ad incaricare in sua
 Art. 22
 vece una persona in grado di assumersi le necessarie responsabilità.
 2Il gerente, assente per cause di forza maggiore deve chiedere al Dipartimento la sua sostituzione
 con una persona con adeguata pratica professionale per il periodo massimo di un anno.
-Limitazione della vendita di bevande alcoliche
 
+Limitazione della vendita di bevande alcoliche
 1Il gerente non deve servire bevande alcoliche:
 Art. 23
 a) alle persone di età inferiore ai 18 anni;
 b) alle persone che si trovano in stato di ebrietà.
 2A tale obbligo soggiacciono anche gli avventori.
-
 Bevande analcoliche
 1Il gerente deve mettere a disposizione della clientela almeno tre bevande analcoliche
 Art. 24
@@ -255,7 +263,6 @@ Art. 32
 a) ai municipi;
 b) alle associazioni di categoria.
 2Esso ne stabilisce le condizioni, la procedura e l’eventuale indennità nel regolamento.
-
 Insegne per gli esercizi
 1Qualsiasi esercizio deve disporre all’esterno di un’insegna con il proprio nome e il tipo
 Art. 33
@@ -275,7 +282,7 @@ Art. 35
 adibiti ai fumatori.
 3Il divieto di cui al cpv. 1 non si applica alle camere degli esercizi con alloggio.
 Interventi di controllo
-1
+3
 Art. 36
 Gli agenti e gli assistenti della polizia cantonale e della polizia comunale come pure i
 funzionari preposti dell’autorità cantonale possono:
@@ -313,14 +320,14 @@ Per ogni controllo è prelevata una tassa da fr. 50.– a fr. 500.– tenuto con
 prestazioni fornite dall’autorità.
 CAPITOLO XII
 Sanzioni
+3
+
+Art. modificato dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 296.
+
 Ammonimento
 Art. 43
 Le infrazioni di lieve gravità sono punibili con l’ammonimento.
 Multe
-1
-
-Art. modificato dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 296.
-
 1Le infrazioni alla legge e al regolamento di applicazione, sono punite con una multa da
 Art. 44
 un minimo di fr. 50.– ad un massimo di fr. 40’000.–.
@@ -349,7 +356,7 @@ Art. 47
 giudicato inerenti alle violazioni delle norme previste dalla presente legge.
 2La pubblicazione avviene sul Foglio ufficiale.
 Competenze
-2
+4
 1Il municipio punisce le infrazioni relative agli ambiti di sua competenza; è applicabile la
 Art. 48
 legge organica comunale del 10 marzo 1987.
@@ -370,27 +377,25 @@ le sentenze ed i decreti di accusa aventi tratto a comportamenti illeciti.
 CAPITOLO XIV
 Procedura di ricorso
 In generale
-3
+5
 1Contro le decisioni dei municipi e del Dipartimento è dato ricorso al Consiglio di Stato.
 Art. 50
 È riservato l’art. 52.
 2Le decisioni del Consiglio di Stato sono impugnabili davanti al Tribunale cantonale
 amministrativo.
+4
+5
+
+Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
+
 Art. 51
 
-4
+6
 
 …
 
 CAPITOLO XV
-2
-
-Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
-Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
-4
-Art. abrogato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
-3
-
 Norme finali, transitorie e abrogative
 Competenze comunali
 Art. 52
@@ -423,7 +428,7 @@ Art. 56
 Gli operatori attivi nella conduzione di agriturismo sono tenuti ad acquisire il diploma
 cantonale di esercente entro 5 anni dall’entrata in vigore della presente legge.
 e) tasse di promozione
-5
+7
 Art. 57
 Sino alla scadenza della validità della patente il calcolo delle aliquote di cui all’art. 23
 cpv. 4 della legge sul turismo del 25 giugno 2014 avviene sulla base del numero dei posti da essa
@@ -435,12 +440,14 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum la legge è pubblicata sul
 Art. 59
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore. 6
+2Il Consiglio di Stato fissa la data dell’entrata in vigore. 8
 
 Pubblicata nel BU 2011, 135.
 
-5
 6
 
+Art. abrogato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
 Art. modificato dalla L 25.6.2014; in vigore dal 1.1.2015 - BU 2014, 439.
+8
 Entrata in vigore: 1° aprile 2011 - BU 2011, 135.
+7
