@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.26"
 title: "Règlement du cycle d'orientation"
 lang: "fr"
-version: "2014-08-25"
-source: "https://www.lexfind.ch/tolv/179813/fr"
+version: "2015-02-11"
+source: "https://www.lexfind.ch/tolv/179814/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31862"
 format: "pdf"
 ---
@@ -177,9 +177,9 @@ fondamentales énoncés dans le plan d'études.
 Art. 22 Classes répondant à des besoins pédagogiques spécifiques
 1 Les classes d'accueil reçoivent des élèves non francophones, afin qu'ils acquièrent les connaissances suffisantes pour intégrer dans les meilleurs délais une classe ordinaire du cycle
 d'orientation. Les élèves bénéficient d'un programme spécifique.
-2 Les classes « sport et art » reçoivent en fonction des places disponibles des élèves dont les performances sportives ou les potentialités artistiques sont attestées par des organismes
-officiels reconnus par l'Etat de Genève et qui ont besoin d'un aménagement horaire leur permettant de pratiquer leur sport ou leur art. Les programmes correspondent à ceux des
-classes ordinaires.
+2 Les classes sport-art-études reçoivent en fonction des places disponibles des élèves dont les performances sportives ou les potentialités artistiques sont attestées par des
+organismes officiels reconnus par l'Etat de Genève et qui ont besoin d'un aménagement horaire leur permettant de pratiquer leur sport ou leur art. Les programmes correspondent à
+ceux des classes ordinaires.(6)
 3 Les classes-atelier reçoivent les élèves en grande difficulté scolaire qui accomplissent la dernière année de leur scolarité obligatoire et ont besoin d’un programme spécifique et d’un
 encadrement approprié pour compléter leur bagage scolaire en lien avec un projet professionnel.
 Art. 23 Elèves à besoins éducatifs particuliers ou handicapés
@@ -198,7 +198,7 @@ a) classes-atelier et classes d’accueil : 12 élèves;
 b) regroupement 1 et section CT : 14 élèves;
 c) regroupement 2 et section LC : 18 élèves;
 d) regroupement 3 et section LS : 24 élèves;
-e) classes sport et art : 20 élèves.
+e) classes sport-art-études : 20 élèves. (6)
 
 Chapitre VII Admission et inscription
 Art. 25 Elèves admis au cycle d’orientation
@@ -209,6 +209,18 @@ c) les élèves habitant en France voisine dont l'un des parents au moins est as
 dans le canton.
 2 L'admission des élèves qui ne sont pas issus d'une école publique genevoise doit être demandée auprès de la direction générale qui statue.
 3 Les inscriptions des élèves sont effectuées par les directions des établissements.
+Art. 25A(6) Lieu de scolarisation
+1 Sous réserve des alinéas 2 à 5, les élèves sont scolarisés dans l'établissement correspondant au secteur de recrutement, défini par la direction générale, du lieu de leur domicile.
+2 Si les élèves de ce secteur de recrutement sont en nombre insuffisant ou sont trop nombreux pour l'organisation rationnelle de l'enseignement, la direction de l’établissement peut les
+affecter dans une autre école. Cette décision n’est pas sujette à recours.
+3 La direction de l’établissement peut placer un élève dans une autre classe, en cours d'année ou pour l'année scolaire suivante, après avoir entendu les parents concernés, lorsque le
+bon déroulement de la scolarité de l’élève et/ou le bon fonctionnement de la classe le commande.
+4 La direction de l’établissement peut placer un élève dans un autre établissement, en cours d'année ou pour l'année scolaire suivante, après avoir entendu les parents concernés,
+lorsque le bon déroulement de la scolarité de l’élève et/ou le bon fonctionnement de l'établissement le commande.
+5 Pour les élèves qui fréquentent un dispositif spécifique, tel que les classes et institutions de l'enseignement spécialisé ou les classes sport-art-études, notamment, des exceptions au
+lieu de scolarisation peuvent être prévues par la direction générale. Cette décision n’est pas sujette à recours.
+6 Enfin, la direction de l’établissement peut, à titre exceptionnel, accorder des dérogations, notamment en cas de changement de domicile, de manière à permettre à l'élève de terminer
+l'année scolaire dans la classe où il l'a commencée.
 Art. 26 Taxe scolaire
 Les élèves qui remplissent les conditions de l'article 25, alinéa 1, bénéficient de la gratuité de la formation.
 Art. 27 Assurances
@@ -257,6 +269,7 @@ Art. 33 Ecoles privées
 3 Pour les admissions en 10 e et 11e années, les écoles genevoises de provenance peuvent présenter des demandes de dispenses d'épreuves en les motivant.
 Art. 34 Rattrapages
 1 Les élèves qui n'auraient pas étudié au préalable l'une des disciplines requises pour accéder à un regroupement ou une section peuvent être tenus à un rattrapage, notamment en
+
 langues.
 2 Le cycle d'orientation fournit à ses élèves le matériel, le programme à effectuer, les délais et des possibilités de soutien dans le cadre du soutien pédagogique. Le travail effectif relève
 de l'élève.
@@ -269,7 +282,6 @@ différentes formes ainsi que les modalités.
 2 L'évaluation porte sur les objectifs d'apprentissage du plan d'études et s'inscrit dans le cadre des progressions telles que définies dans celui-ci. Elle permet de vérifier le niveau de
 maîtrise de l'élève face aux attentes fixées par le plan d'études.
 3 Elle est utile à la progression, à l'orientation de l'élève et vise à mettre en valeur les acquisitions.
-
 Art. 36 Bases d'évaluation
 1 L'évaluation certificative est réalisée notamment au travers des travaux exécutés en classe, des interrogations écrites ou orales, des travaux personnels ou de groupe.
 2 Les notes attribuées aux travaux s'inscrivent sur une échelle de 1 à 6, sous réserve de l'alinéa 4. Une précision supérieure à la fraction ½ n'est pas autorisée.
@@ -344,6 +356,7 @@ Le conseil de classe
 
 1 Les maîtresses et les maîtres qui enseignent dans une même classe forment le conseil de classe qui est réuni au moins à la fin de chaque période par un membre de la direction. Il
 examine la situation de chaque élève de la classe et formule, le cas échéant, un préavis concernant les mesures d'orientation. Le conseil de classe débat également de questions
+
 touchant l'atmosphère générale de la classe.
 Le conseil d'école
 
@@ -358,7 +371,6 @@ Art. 45 Décision d’orientation
 2 La directrice ou le directeur peut statuer, dans des situations exceptionnelles, sur une orientation par dérogation dans un regroupement ou une section dont un élève ne remplit pas
 pleinement les conditions d’admission. La situation scolaire de l’élève est ensuite examinée à l’issue de la première période. En cas d’échec, une réorientation peut alors être imposée
 en cours d’année déjà.
-
 3 La direction générale précise par directive les conditions dans lesquelles une dérogation peut être examinée.
 4 Dans certains cas exceptionnels, d’autres mesures peuvent être prises par la directrice ou le directeur si elle ou il l’estime nécessaire.
 Art. 46 Soutien pédagogique
@@ -434,6 +446,7 @@ sont soumises, qu'elles soient d'ordre social, scolaire, personnel ou familial.
 6 L'infirmière ou l'infirmier du service de santé de l’enfance et de la jeunesse (4) répond à toutes les questions concernant la santé, organise des visites de santé et assure le suivi des
 élèves, en relation avec les parents, la direction de l'école et la ou le médecin traitant.
 7 Le rôle des conseillères et conseillers d'orientation scolaire et professionnelle détachés dans les établissements par l'office pour l'orientation, la formation professionnelle et continue
+
 est décrit à l'article 42, alinéa 4.
 8 La répartition des professionnels qualifiés peut varier d'un établissement à l'autre. Elle est assurée par la direction générale ou effectuée avec son accord lorsque les professionnels
 sont détachés dans les établissements par d'autres services ou offices.
@@ -449,7 +462,6 @@ Tolérances
 a) l’élève qui ne remplit pas la norme de base est néanmoins promu selon l'une des 3 tolérances suivantes : l'élève n'a pas plus de 3 moyennes annuelles entre 3,5 et 3,9, ou pas
 plus d'une moyenne annuelle entre 3,0 et 3,4 et une autre entre 3,5 et 3,9, ou enfin une seule moyenne annuelle entre 2,5 et 2,9;
 b) en outre, la moyenne générale ainsi que la moyenne des disciplines principales doivent être au moins égales à 4,0;
-
 c) dans tous les cas la moyenne annuelle minimale de 3,5 est exigée en français et mathématiques.
 3 Sauf dans des situations exceptionnelles, il faut un minimum de 2 périodes pour constituer des moyennes annuelles déterminant la promotion.
 Art. 54 Elèves promus
@@ -522,6 +534,7 @@ responsabilités.
 9 En matière disciplinaire, l'autorité des adultes de l'école s'exerce sur tous les élèves de l'établissement.
 Art. 62(1) Eloignement momentané
 1 La direction du collège peut éloigner un élève du collège, momentanément et avec effet immédiat, pour une durée qui ne peut dépasser 10 jours scolaires d’affilée.
+
 2 L’éloignement momentané est une mesure de protection urgente de l'élève ou d'autres élèves, ou de la communauté scolaire, indépendante de toute infraction à la discipline.
 3 Il est assorti en principe :
 a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou des représentants légaux, ou, le cas échéant, au sein du collège;
@@ -533,7 +546,6 @@ Art. 63(1) Obligation de suivre les cours
 représentants légaux.(1)
 Art. 64(1) Contrôle de la fréquentation scolaire
 Les enseignantes et les enseignants contrôlent la fréquentation scolaire, en conservent la trace et peuvent en rendre compte tout au long de l'année.
-
 Art. 65(1) Absences des élèves
 1 Les élèves ne sont autorisés à s'absenter que dans les cas de maladie, d'accident, de deuil ou de force majeure dûment motivés.
 2 Pour toute absence prévisible, les parents ou les représentants légaux sont tenus d'adresser au moins 15 jours auparavant à la direction du collège une demande de congé écrite et
@@ -596,11 +608,12 @@ Art. 74(1) Conseil de discipline
 1 Est de la compétence du conseil de discipline l'exclusion du collège d'une durée dépassant 20 jours scolaires d'affilée, et jusqu'à 50 jours scolaires d’affilée au maximum, au cours de
 la même année scolaire.
 2 Le conseil de discipline est saisi par la secrétaire générale ou le secrétaire général du département ou par sa représentante ou son représentant, sur proposition de la direction
-générale, au plus tard 5 jours scolaires après la commission des faits ou la prise de connaissance de ceux-ci par la direction du collège.(5)
+générale, au plus tard 10 jours scolaires après la commission des faits ou la prise de connaissance de ceux-ci par la direction du collège. (6)
 3 Le conseil de discipline statue dans les 30 jours dès sa saisine.
 4 Les conditions de la rémunération de l'activité déployée par les membres du conseil de discipline au sein du conseil et de remboursement de leurs frais sont fixées par un arrêté du
 Conseil d'Etat.
 Art. 75(1) Suspension provisoire
+
 1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la direction du collège, à compter du jour où elle apprend les faits, dans l'attente
 du prononcé d'une sanction disciplinaire.
 2 La suspension provisoire ne peut excéder 10 jours scolaires d’affilée.
@@ -613,7 +626,6 @@ l’enfance et de la jeunesse(4), de l'office médico‑pédagogique ou d'autres
 Chapitre XIII Voies de recours
 Art. 76(1) Recours hiérarchique
 1 Toute décision d'une direction de collège peut faire l'objet d'un recours auprès de la direction générale. (5)
-
 2 Le délai de recours contre les décisions prises en application des articles 62, 71, 72 et 75 est de 10 jours dès la communication de la décision. La direction générale statue dans un
 délai de 10 jours dès réception du recours.
 3 Dans les autres cas, le délai de recours est de 30 jours dès la communication de la décision.
@@ -669,8 +681,10 @@ R du cycle d’orientation
 01.05.2013
 
 25.06.2014
+04.02.2015
 
 25.08.2014
+11.02.2015
 
 Modifications :
 1. n. : (d. : 62-66 >> 63-67) 62, (d. : 70-74 >> 76-80) 70, 71, 72, 73, 74, 75;
@@ -681,3 +695,4 @@ a. : 67
 4. n.t. : Remplacement de « office de la jeunesse » et « service de santé de la jeunesse » par « office de l’enfance et de la jeunesse » et « service de santé de l'enfance
 et de la jeunesse » : 50/2b, 52/6, 62/4, 71/3, 75/4
 5. n.t. : 2/2a, 3/1, 41/2, 43/3, 57/1a, chap. XI, 59/3a, 65/7, 66/2b, 70/3, 73 (note), 73/1, 74/2, 76/1, 77/1
+6. n. : 25A; n.t. : 22/2, 24/3e, 74/2
