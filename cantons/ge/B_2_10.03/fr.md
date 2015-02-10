@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 10.03"
 title: "Règlement relatif à l’édition de la Feuille d’avis officielle de la République et canton de Genève"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/177942/fr"
+version: "2015-02-11"
+source: "https://www.lexfind.ch/tolv/177944/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31657"
 format: "pdf"
 ---
@@ -30,10 +30,10 @@ adjugé pour une durée de 5 ans.
 2 Le droit d’éditer la Feuille d’avis officielle s’applique également à la version électronique.
 3 A l’expiration de cette période, il est procédé à une nouvelle adjudication, conformément à l’article 2.
 4 Demeurent réservées les causes de cessation immédiate du contrat énoncées à l’article 32.
-Art. 2 Soumissions
-1 En cas de fin prématurée du contrat ou à l’expiration de la période pour laquelle le droit d’éditer la Feuille d’avis officielle a été adjugé, la chancellerie d’Etat procède par voie de
-soumissions.(45)
-2 Les soumissions doivent être adressées à la chancellerie d’Etat, sous pli cacheté, portant la suscription « Adjudication de la Feuille d’avis officielle ». (43)
+Art. 2 (50) Soumissions
+1 En cas de fin prématurée du contrat ou à l’expiration de la période pour laquelle le droit d’éditer la Feuille d’avis officielle a été adjugé, le département présidentiel procède par voie de
+soumissions.
+2 Les soumissions doivent être adressées au département présidentiel, sous pli cacheté, portant la suscription « Adjudication de la Feuille d’avis officielle ».
 Art. 3 Redevance
 1 Cette adjudication est faite sur la base d’un pourcentage sur la totalité des recettes brutes, soit abonnements, vente au numéro, publicité et avis payants, étant entendu que tous les
 frais, soit impression, papier, ports, mise en ligne de la version électronique et administration, sont à la charge de l’adjudicataire. (46)
@@ -60,16 +60,16 @@ Art. 6 (46) Modes de diffusion
 a) de contraintes techniques inhérentes à son mode de diffusion;
 b) de contraintes légales découlant de la protection de données personnelles.
 3 Les dispositions du présent chapitre ne s’appliquent qu’à l’édition papier, à l’exception de l’article 11, qui ne vaut que pour l’édition électronique.
-Art. 7 Classification des textes
-1 L’adjudicataire est tenu de se conformer, pour l’ordre des divers actes officiels, aux directives qui lui sont données par la chancellerie d’Etat.
-2 Les avis et annonces sont classés par rubriques de matière, en différents chapitres, et sont mis en page selon la charte graphique établie par la chancellerie d’Etat. (46)
+Art. 7 (50) Classification des textes
+1 L’adjudicataire est tenu de se conformer, pour l’ordre des divers actes officiels, aux directives qui lui sont données par le département présidentiel.
+2 Les avis et annonces sont classés par rubriques de matière, en différents chapitres, et sont mis en page selon la charte graphique établie par le département présidentiel.
 Art. 8 Qualité de l’impression
 L’impression de la Feuille d’avis officielle doit toujours être correcte et lisible et le matériel d’impression renouvelé dès que cela est nécessaire.
 Art. 9 Insertions incorrectes
 1 Lorsqu’un texte est imprimé d’une manière incorrecte, la rectification en est insérée gratuitement dans le numéro suivant de la Feuille d’avis officielle. En cas d’erreur très grave,
 l’intéressé peut exiger la réimpression gratuite du texte entier.
 2 La vérification de l’épreuve peut être exigée par le signataire des textes à insérer. Elle ne doit toutefois pas retarder l’impression.
-3 S’il s’agit d’un acte officiel, la chancellerie d’Etat peut appliquer à l’adjudicataire les dispositions des alinéas 1 et 2 de l’article 32.
+3 S’il s’agit d’un acte officiel, le département présidentiel peut appliquer à l’adjudicataire les dispositions des alinéas 1 et 2 de l’article 32. (50)
 Art. 10 Variation du nombre de pages (46)
 Le nombre de pages de la Feuille d’avis officielle varie suivant les besoins, l’adjudicataire s’engageant à prendre toutes les dispositions d’ordre technique pour donner sous ce rapport
 entière satisfaction à l’Etat.
@@ -79,40 +79,42 @@ Art. 11(46) Parution sur Internet
 3 Les archives de la Feuille d'avis officielle demeurent accessibles au public sur Internet pour une durée de 2 ans dès leur première publication électronique.
 Rectifications
 
-4 D’éventuelles rectifications de la Feuille d'avis officielle peuvent être opérées sur la version électronique, sur décision de la chancellerie d’Etat, et moyennant une inscription
-mentionnant la date et la cause de la rectification.
-Art. 12(46) Jours de publication
-La Feuille d’avis officielle paraît 2 fois par semaine, soit le mardi et le vendredi à l’exception des jours fériés officiels. Chaque feuille porte un numéro d’ordre, dont la série commence
-avec l’année. La version électronique de la Feuille d’avis officielle doit être en ligne les jours de publication à 9 h.
+4 D’éventuelles rectifications de la Feuille d'avis officielle peuvent être opérées sur la version électronique, sur décision du département présidentiel, et moyennant une inscription
+mentionnant la date et la cause de la rectification.(50)
+Art. 12(50) Jours de publication
+La Feuille d’avis officielle paraît 2 fois par semaine, soit le mardi et le vendredi à l’exception des jours fériés officiels. Le département présidentiel peut décider de n'éditer qu'une seule
+édition hebdomadaire de la Feuille d'avis officielle pendant la période de fin d'année. Chaque feuille porte un numéro d’ordre, dont la série commence avec l’année. La version
+électronique de la Feuille d’avis officielle doit être en ligne les jours de publication à 9 h.
 Art. 13(46) Distribution
 1 Chaque numéro de la Feuille d’avis officielle doit, le jour même de sa publication, être distribué à chaque abonné par la poste au premier courrier du matin.
 2 Chaque numéro de la Feuille d’avis officielle doit également être disponible dans les kiosques à journaux du canton de Genève.
 Art. 14 Personnel
+
 L’adjudicataire est responsable du personnel attaché à la Feuille d’avis officielle.
 
 Chapitre III Actes officiels et avis administratifs et judiciaires
 Art. 15 Obligation d’insérer
 L’adjudicataire est tenu d’insérer tous les actes officiels et avis administratifs et judiciaires.
 Art. 16 Transmission
-1 Les avis émanant de l’administration cantonale, à l’exception de ceux prévus à l’article 24, alinéa 3, doivent être remis à la chancellerie d’Etat en vue de leur publication. (5)
+1 Les avis émanant de l’administration cantonale, à l’exception de ceux prévus à l’article 24, alinéa 3, doivent être remis au département présidentiel en vue de leur publication. (50)
 2 Il est interdit aux services de transmettre à des tiers la copie des textes destinés à être publiés dans la Feuille d’avis officielle.
 Art. 17 Réception
 1 L’adjudicataire est tenu de prendre toutes les dispositions pour faciliter la réception des textes destinés à être insérés dans la Feuille d’avis officielle.
-2 L’adjudicataire doit refuser l’insertion de tout avis prévu à l’article 16 dont l’envoi ne lui a pas été fait par la chancellerie d’Etat. L’adjudicataire doit refuser la modification de tout avis
-prévu à l’article 16 sauf si la demande en est faite par la chancellerie d’Etat.(46)
+2 L’adjudicataire doit refuser l’insertion de tout avis prévu à l’article 16 dont l’envoi ne lui a pas été fait par le département présidentiel. L’adjudicataire doit refuser la modification de tout
+avis prévu à l’article 16 sauf si la demande en est faite par le département présidentiel. (50)
 3 L’adjudicataire peut refuser l’insertion de tout texte qui ne lui est pas remis avant 12 h l’avant-veille du jour de la publication. (46)
 4 Les avis d’urgence doivent toutefois être acceptés par l’adjudicataire s’ils lui sont remis avant 9 h le jour qui précède celui de la publication. (46)
 5 Les avis d’urgence du Conseil d'Etat et de la chancellerie d’Etat doivent être acceptés par l'adjudicataire s'ils lui sont remis avant 14 h le jour qui précède celui de la publication. (46)
-6 Les bons à tirer des textes rédactionnels et de la Une sont remis par la chancellerie d’Etat à l’adjudicataire au plus tard à 14 h le jour qui précède celui de la publication. (46)
+6 Les bons à tirer des textes rédactionnels et de la Une sont remis par le département présidentiel à l’adjudicataire au plus tard à 14 h le jour qui précède celui de la publication. (50)
 Art. 18(45) Dommages-intérêts
 En cas de non-insertion d’un texte remis dans les délais, l’adjudicataire est tenu de respecter les conditions générales de l’Association des sociétés suisses de publicité.
-Art. 19 Edition spéciale tous ménages
-1 Une édition spéciale tous ménages est éditée à l’occasion de certaines élections organisées dans le canton de Genève, selon les instructions de la chancellerie d’Etat. Elle est
-distribuée à tous les ménages du canton de Genève.(46)
-2 Les frais d’impression et de distribution ainsi que les recettes de ces éditions spéciales sont partagées à parts égales entre l’adjudicataire et la chancellerie d’Etat. (46)
-Art. 20(46) Compositions conservées
+Art. 19(50) Edition spéciale tous ménages
+1 Une édition spéciale tous ménages peut être éditée à l’occasion de certaines élections organisées dans le canton de Genève, selon les instructions du département présidentiel. Le
+cas échéant, pour les élections majoritaires, une telle édition est éditée pour le premier tour uniquement. Elle est distribuée à tous les ménages du canton de Genève.
+2 Les frais d’impression et de distribution ainsi que les recettes de ces éditions spéciales sont partagées à parts égales entre l’adjudicataire et le département présidentiel.
+Art. 20(50) Compositions conservées
 L’adjudicataire est tenu de conserver, par tous les moyens techniques appropriés, les fichiers de mise en page des éditions de la Feuille d’avis officielle, en vue de leur réimpression
-jusqu’à un délai de 5 ans. Les fichiers sources sont ensuite remis sous format électronique à la chancellerie d’Etat.
+jusqu’à un délai de 5 ans. Les fichiers sources sont ensuite remis sous format électronique au département présidentiel.
 
 Chapitre IV Avis et annonces du commerce, de l’industrie et des particuliers
 Art. 21 Insertions interdites
@@ -124,19 +126,19 @@ d) comportant des critiques ou paroles blessantes ou à caractère polémique;
 e) concernant des loteries ou entreprises non autorisées par l’Etat;
 f) à caractère confessionnel. (45)
 2 En dérogation à l’alinéa 1, lettre a, l’adjudicataire met à disposition des partis ou groupements qui présentent des candidats et en vue de présenter leurs programmes, selon l’ordre
-des numéros de dépôt de leurs listes, une surface maximum d’une demi-page dans les numéros spéciaux de la Feuille d’avis officielle adressés à tous les ménages du canton et édités
-à l’occasion des élections du Grand Conseil, du Conseil d’Etat ou des Chambres fédérales. (46)
+des numéros de dépôt de leurs listes, une surface maximum d’une demi-page dans les éditions spéciales de la Feuille d’avis officielle adressées à tous les ménages du canton et
+éditées à l’occasion des élections du Grand Conseil et du Conseil national, ainsi qu'au premier tour de celles du Conseil d’Etat et du Conseil des Etats.(50)
 3 Pour toutes les mesures d’application des dispositions du présent article et pour les interdictions décidées par le Conseil d’Etat, dont le droit à cet égard est réservé, l’adjudicataire
-doit se conformer strictement aux ordres qui lui sont donnés par la chancellerie d’Etat.(45)
-4 La chancellerie d’Etat tranche, sur la demande de l’adjudicataire, les cas douteux qui lui sont soumis en autorisant ou en refusant l’insertion par annotation écrite. Elle peut en outre en
-tout temps interdire à l’adjudicataire de procéder à une insertion impropre à la publication ou qui ne lui convient pas.(45)
+doit se conformer strictement aux ordres qui lui sont donnés par le département présidentiel. (50)
+4 Le département présidentiel tranche, sur la demande de l’adjudicataire, les cas douteux qui lui sont soumis en autorisant ou en refusant l’insertion par annotation écrite. Il peut en
+outre en tout temps interdire à l’adjudicataire de procéder à une insertion impropre à la publication ou qui ne lui convient pas. (50)
 Art. 22 Responsabilité de l’adjudicataire
 1 L’adjudicataire peut toujours exiger la signature de l’auteur d’un texte qu’il juge devoir entraîner pour lui une responsabilité légale.
 2 L’adjudicataire doit exiger qu’il lui soit donné la preuve de l’identité de ceux qui en demandent l’insertion et que ces derniers lui remettent la déclaration écrite qu’ils en prennent la
 responsabilité.
 3 L’adjudicataire peut, en outre, exiger d’eux une caution. Toutefois, l’adjudicataire peut, sans encourir aucune responsabilité, retarder, suspendre et même refuser l’insertion de toute
 annonce dont le contenu lui paraît équivoque ou au sujet de laquelle il a reçu notamment une réclamation ou une défense.
-4 La personne à laquelle il a été refusé une insertion par l’adjudicataire peut s’adresser à la chancelière d’Etat ou au chancelier d’Etat, qui statue. (46)
+4 La personne à laquelle il a été refusé une insertion par l’adjudicataire peut s’adresser au département présidentiel, qui statue. (50)
 
 Chapitre V Tarifs
 Art. 23(46) Indication
@@ -146,16 +148,16 @@ Art. 24(45) Gratuité des avis officiels
 l’étendue de ces avis et le nombre de pages employées, sous réserve de l’alinéa 3. Toutefois, la gratuité n’est pas accordée lorsqu’une taxe ou un émolument administratif sont perçus,
 ou lorsqu’une note de frais peut être établie à l’occasion d’une opération quelconque concernant une ou des personnes désignées nominalement et nécessitant une insertion dans la
 Feuille d’avis officielle.
-2 La chancellerie d’Etat sélectionne les textes rédactionnels qui peuvent être insérés gratuitement. (46)
+2 Le département présidentiel sélectionne les textes rédactionnels qui peuvent être insérés gratuitement. (50)
 3 L’office des faillites a droit à la gratuité des insertions se rapportant aux successions répudiées ou insolvables, lorsque l’office a constaté que ces frais sont irrécouvrables et ne
 peuvent être imposés pour un motif quelconque aux intéressés.
-4 Le même droit de gratuité est réservé à la chancellerie d’Etat pour la publication de certains avis fédéraux.
+4 Le même droit de gratuité est réservé au département présidentiel pour la publication de certains avis fédéraux. (50)
 Art. 25(46) Tarifs
 1 Les modalités tarifaires, les prix des abonnements et le prix de la vente au numéro sont fixés dans l’annexe du présent règlement. Ces tarifs doivent être supportables par le marché,
 les annonceurs et les entités administratives concernées.(47)
-2 Des rabais peuvent être accordés sur autorisation de la chancellerie d’Etat.
-Art. 26(46) Abonnement
-L’adjudicataire gère le fichier des abonnés, lequel doit être restitué à l’issue de l’adjudication à la chancellerie d’Etat qui en est propriétaire.
+2 Des rabais peuvent être accordés sur autorisation du département présidentiel. (50)
+Art. 26(50) Abonnement
+L’adjudicataire gère le fichier des abonnés, lequel doit être restitué à l’issue de l’adjudication au département présidentiel qui en est propriétaire.
 Art. 27(46) Expéditions gratuites
 L’adjudicataire expédie gratuitement, sous bandes, les exemplaires de la Feuille d’avis officielle qui lui sont demandés :
 a) à la chancellerie d’Etat de la République et canton de Genève;
@@ -168,8 +170,8 @@ g) aux chancelleries romandes;
 h) à la Chancellerie fédérale.
 
 Chapitre VI Dispositions financières
-Art. 28(46) Règlement des comptes
 
+Art. 28(46) Règlement des comptes
 Le règlement des comptes a lieu chaque mois et le paiement est effectué dans les 30 jours qui suivent la fin du mois.
 Art. 29(49) Contrôle
 Le service d'audit interne de l'Etat de Genève a le droit de vérifier en tout temps la comptabilité et d’exiger toutes justifications.
@@ -180,16 +182,16 @@ Art. 30 Cautionnement
 Art. 31 Emploi du cautionnement
 1 Le cautionnement est employé :
 a) à solder le prix de l’adjudication, s’il y a lieu;
-b) à subvenir au paiement des indemnités exigées par la chancellerie d’Etat pour violation du contrat; (45)
-c) à payer les indemnités nécessaires pour remplir les obligations de l’adjudicataire évincé envers les abonnés.
+b) à subvenir au paiement des indemnités exigées par le département présidentiel pour violation du contrat;
+c) à payer les indemnités nécessaires pour remplir les obligations de l’adjudicataire évincé envers les abonnés. (50)
 2 Le surplus, s’il y en a, est libéré.
 3 Le cautionnement, réduit le cas échéant en application de l’alinéa 1, est restitué à l’adjudicataire un an après la cessation de l’adjudication.
 
 Chapitre VII Dispositions finales et transitoires
 Art. 32(45) Violation du contrat
-1 En cas de non-respect par l’adjudicataire du présent règlement, la chancellerie d’Etat peut exiger de sa part pour la première violation une indemnité forfaitaire de 2 500 F.
-2 Elle peut de même exiger, pour chaque violation ultérieure, une indemnité qui peut s’élever jusqu’à 3 000 F sans préjudice pour le Conseil d’Etat de résilier le contrat avec effet
-immédiat sans aucune indemnité.
+1 En cas de non-respect par l’adjudicataire du présent règlement, le département présidentiel peut exiger de sa part pour la première violation une indemnité forfaitaire de 2 500 F. (50)
+2 Il peut de même exiger, pour chaque violation ultérieure, une indemnité qui peut s’élever jusqu’à 3 000 F sans préjudice pour le Conseil d’Etat de résilier le contrat avec effet immédiat
+sans aucune indemnité.(50)
 3 La faillite de l’adjudicataire met fin en outre de plein droit au contrat.
 Art. 33 Clause abrogatoire
 Sont abrogés :
@@ -209,13 +211,7 @@ Le présent règlement entre en vigueur le 1 er janvier 1963.
 ANNEXE(47)
 1) Abonnements
 Les abonnements, incluant la version papier et Internet, sont payables d'avance selon le tarif ci-après, frais de port compris :
-a)
-
-b)
-
-c)
-
-canton de Genève (TVA incluse à 2,5%)
+a) canton de Genève (TVA incluse à 2,5%)
 1°
 
 12 mois
@@ -246,7 +242,7 @@ AVS (12 mois)
 
 165 F
 
-hors du canton de Genève (TVA incluse à 2,5%)
+b) hors du canton de Genève (TVA incluse à 2,5%)
 1°
 
 12 mois
@@ -265,16 +261,17 @@ hors du canton de Genève (TVA incluse à 2,5%)
 
 181 F
 
-à l’étranger (TVA incluse à 2,5%)
 1°
 
 12 mois (uniquement)
+
+373 F
 
 2°
 
 Les abonnés ne doivent aucune gratification aux porteurs.
 
-373 F
+c) à l’étranger (TVA incluse à 2,5%)
 
 2) Vente au numéro
 Vente au numéro de la Feuille d’avis officielle
@@ -285,58 +282,56 @@ Vente au numéro de la Feuille d’avis officielle
 3)(48) Publicité et autres avis (hors TVA)
 a)
 
-b)
-
-c)
-
-d)
-
-e)
-
-Prix au module de base (51 x 40 mm
-cumulable)
+Prix au module de base (51 x 40 mm cumulable)
 noir/blanc
 quadrichromie
 
 85 F
 135 F
 
-Prix pleine page (216 x 265 mm miroir –
-216 mm x 285 mm franc-bord)
+b)
+
+Prix pleine page (216 x 265 mm miroir – 216 mm x 285 mm franc-bord)
 noir/blanc
 quadrichromie
 
 1 800 F
 2 500 F
 
-Prix ½ page (216 x 130 mm – 106 x 265
-mm)
+c)
+
+Prix ½ page (216 x 130 mm – 106 x 265 mm)
 noir/blanc
 quadrichromie
 
 950 F
 1 400 F
 
-Prix ¼ de page (106 x 130 mm – 161 x 85
-mm)
+d)
+
+Prix ¼ de page (106 x 130 mm – 161 x 85 mm)
 noir/blanc
 quadrichromie
 
 490 F
 750 F
 
+e)
+
 Prix 4 e de couverture (216 x 255 mm)
 noir/blanc
 quadrichromie
-
-2 100 F
-2 900 F
 
 f)
 
 Oreille de Une (51 x 55 mm)
 noir/blanc
 quadrichromie
+
+2 100 F
+2 900 F
+250 F
+300 F
 
 g)
 
@@ -349,8 +344,7 @@ quadrichromie
 
 h)
 
-Supplément divers : emplacement
-prescrit
+Supplément divers : emplacement prescrit
 
 + 20%
 
@@ -360,9 +354,25 @@ Les tarifs des éditions tous ménages sont les suivants :
 Module de base (51 x 40 mm cumulable)
 noir/blanc
 quadrichromie
+
+j)
+
+320 F
+420 F
+
 Oreille de Une (51 x 55 mm)
 noir/blanc
 quadrichromie
+
+800 F
+1 000 F
+
+Bandeau de Une (161 x 34 mm)
+noir/blanc
+quadrichromie
+
+1 100 F
+1 300 F
 
 1/1 page – 24 modules (216 x 265 mm)
 noir/blanc
@@ -371,8 +381,36 @@ quadrichromie
 7 000 F
 9 000 F
 
+1/2 page – 12 modules (216 x 130 mm)
+noir/blanc
+quadrichromie
+
+3 600 F
+4 680 F
+
+1/4 page – 6 modules (106 x 130 mm)
+noir/blanc
+quadrichromie
+
+1 900 F
+2 460 F
+
+Les tarifs des éditions spéciales des communes genevoises sont les suivants :
+Module de base (51 x 40 mm cumulable)
+noir/blanc
+quadrichromie
+
+k)
+
 170 F
 250 F
+
+Les tarifs de la rubrique Memento communal sont les suivants :
+4 Modules (106 x 85 mm ou 216 x 40 mm)
+noir/blanc
+quadrichromie
+
+l)
 
 370 F
 580 F
@@ -382,63 +420,14 @@ Module de base (51 x 40 mm cumulable)
 noir/blanc
 quadrichromie
 
-n)
-
-1 900 F
-2 460 F
-
-Les tarifs de la rubrique Memento communal sont les suivants :
-4 Modules (106 x 85 mm ou 216 x 40
-mm)
-noir/blanc
-quadrichromie
-
-m)
-
-3 600 F
-4 680 F
-
-Les tarifs des éditions spéciales des communes genevoises sont les suivants :
-Module de base (51 x 40 mm cumulable)
-noir/blanc
-quadrichromie
-
-l)
-
-800 F
-1 000 F
-
-1 100 F
-1 300 F
-
-1/4 page – 6 modules (106 x 130 mm)
-noir/blanc
-quadrichromie
-
-k)
-
-320 F
-420 F
-
-Bandeau de Une (161 x 34 mm)
-noir/blanc
-quadrichromie
-
-1/2 page – 12 modules (216 x 130 mm)
-noir/blanc
-quadrichromie
-
-j)
-
-250 F
-300 F
-
 70 F
 95 F
 
-Tarif Web emplacement unique
-Skyscraper
+m) Tarif Web emplacement unique Skyscraper
 120 x 600 pixels
+
+n)
+
 Page d’accueil
 
 par mois
@@ -457,18 +446,12 @@ par mois
 
 300 F
 
-Des prix spéciaux (tarifs d’encartage, triage augmenté et rabais) peuvent être définis par la chancellerie d’Etat en
-accord avec l’adjudicataire, pour autant qu’ils soient suffisamment diffusés.
+Des prix spéciaux (tarifs d’encartage, triage augmenté et rabais) peuvent être définis par le département présidentiel en accord avec l’adjudicataire, pour autant qu’ils soient
+suffisamment diffusés.(50)
 
 4) Actes et avis officiels (hors TVA) : largeur colonne 51 mm
-a)
-
-Tarif officiel, le
-mm
-
-b)
-
-Des prix spéciaux et rabais peuvent être définis par la chancellerie d’Etat en accord avec l’adjudicataire.
+a) Tarif officiel, le mm
+b) Des prix spéciaux et rabais peuvent être définis par le département présidentiel en accord avec l’adjudicataire. (50)
 
 1,57 F
 
@@ -476,17 +459,17 @@ RSG
 
 Intitulé
 
+Date d'adoption
+
 B 2 10.03
 
 R relatif à l’édition de la Feuille d’avis officielle de la République et canton de Genève
 
-Date d'adoption
-
-Entrée en vigueur
-
 18.12.1962
 
 01.01.1963
+
+Entrée en vigueur
 
 1. n.t. : 24, 26/1a, 26/3
 2. n.t. : 12
@@ -646,14 +629,17 @@ n. : 19/2; n.t. : 12, 21/2
 47. n. : 33A/3, annexe; n.t. : 25/1
 48. n.t. : annexe (3)
 49. n.t. : 29
+50. n.t. : 2, 7, 9/3, 11/4, 12, 16/1, 17/2, 17/6, 19, 20, 21/2, 21/3, 21/4, 22/4, 24/2, 24/4, 25/2, 26, 31/1, 32/1, 32/2, annexe (3/n, 4/b)
 
 21.08.2012
 21.05.2014
 28.05.2014
+04.02.2015
 
 01.01.2012
 14.09.2012
 03.06.2014
 01.06.2014
+11.02.2015
 
 Modifications :
