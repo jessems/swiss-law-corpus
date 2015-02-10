@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban"
 lang: "fr"
-version: "2015-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20150121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20150121-fr-pdf-a.pdf"
+version: "2015-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20150211/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20150211-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ au groupe «Al-Qaïda» ou aux Taliban1
 
 946.203
 
-du 2 octobre 2000 (Etat le 21 janvier 2015)
+du 2 octobre 2000 (Etat le 11 février 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -303,7 +303,7 @@ de fournir de l’équipement militaire
 
 Cette annexe et ses mod. ne sont pas publiées au RO (RO 2013 255 465 691 819 1217
 1365 2069 2445 2705 3201 3281 4097 5493, 2014 393 631 933 1407 2149 2471 2801
-3053 3265 4417 4687, 2015 373).
+3053 3265 4417 4687, 2015 373 637).
 Commande: SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne. Téléchargement:
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
