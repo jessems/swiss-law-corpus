@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2014-12-24"
-source: "https://www.lexfind.ch/tolv/172977/fr"
+version: "2015-02-11"
+source: "https://www.lexfind.ch/tolv/172978/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -692,55 +692,55 @@ Veyrier
 
 Gy
 
-ANNEXE 5(17)
+ANNEXE 5(22)
 Nombre de signatures pour une initiative populaire ou un référendum (art. 3C)
 1. Initiative populaire constitutionnelle cantonale
 (art. 56, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électeurs et électrices au 31 décembre 2013 et le nombre de signatures pour l'aboutissement d'une initiative populaire constitutionnelle sont les
+Le nombre des électeurs et électrices au 31 décembre 2014 et le nombre de signatures pour l'aboutissement d'une initiative populaire constitutionnelle sont les
 suivants :
 Nombre d’électeurs Pourcentage
 
-243 140
+246 778
 
 Nombre de
 signatures
 
 4%
 
-9 726
+9 871
 
 2. Initiative populaire législative cantonale
 (art. 57, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électeurs et électrices au 31 décembre 2013 et le nombre de signatures pour l'aboutissement d'une initiative populaire législative sont les
+Le nombre des électeurs et électrices au 31 décembre 2014 et le nombre de signatures pour l'aboutissement d'une initiative populaire législative sont les
 suivants :
 Nombre d’électeurs Pourcentage
 
-243 140
+246 778
 
 Nombre de
 signatures
 
 3%
 
-7 295
+7 403
 
 3. Référendum cantonal
 (art. 67, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électeurs et électrices au 31 décembre 2013 et le nombre de signatures pour l'aboutissement d'un référendum cantonal sont les suivants :
+Le nombre des électeurs et électrices au 31 décembre 2014 et le nombre de signatures pour l'aboutissement d'un référendum cantonal sont les suivants :
 Nombre d’électeurs Pourcentage
 
-243 140
+246 778
 
 Nombre de
 signatures
 
 3%
 
-7 295
+7 403
 
 4. Initiative populaire communale ou référendum communal
 (art. 71, al. 1, et art. 77, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électeurs et électrices au 31 décembre 2013 et le nombre de signatures pour l'aboutissement d'une initiative populaire communale ou d'un
+Le nombre des électeurs et électrices au 31 décembre 2014 et le nombre de signatures pour l'aboutissement d'une initiative populaire communale ou d'un
 référendum communal sont les suivants :
 Communes
 
@@ -753,55 +753,55 @@ signatures
 
 Aire-la-Ville
 
-784
+802
 
 20%
 
-157
+160
 
 Anières
 
-1 490
+1 508
 
 20%
 
-298
+302
 
 Avully
 
-1 292
+1 285
 
 20%
 
-259
+257
 
 Avusy
 
-1 025
+1 067
 
 20%
 
-205
+213
 
 Bardonnex
 
-1 622
+1 628
 
 20%
 
-325
+326
 
 Bellevue
 
-1 865
+1 878
 
 20%
 
-373
+376
 
 Bernex
 
-7 076
+7 157
 
 10%, mais au minimum 1 000
 
@@ -809,39 +809,39 @@ Bernex
 
 Carouge
 
-13 952
+14 214
 
 10%, mais au minimum 1 000
 
-1 396
+1 421
 
 Cartigny
 
-617
+624
 
 20%
 
-124
+125
 
 Céligny
 
-422
+440
 
 20%
 
-85
+88
 
 Chancy
 
-870
+979
 
 20%
 
-174
+196
 
 Chêne-Bougeries
 
-7 231
+7 478
 
 10%, mais au minimum 1 000
 
@@ -849,29 +849,29 @@ Chêne-Bougeries
 
 Chêne-Bourg
 
-5 612
+5 670
 
 10%, mais au minimum 1 000
 
 1 000
 
-723
+763
 
 20%
 
-145
+153
 
 Collex-Bossy
 
-1 012
+1 031
 
 20%
 
-203
+206
 
 Collonge-Bellerive
 
-5 141
+5 291
 
 10%, mais au minimum 1 000
 
@@ -879,55 +879,55 @@ Collonge-Bellerive
 
 Cologny
 
-3 291
+3 408
 
 20%
 
-659
+682
 
 Confignon
 
-3 099
+3 175
 
 20%
 
-620
+635
 
 Corsier
 
-1 335
+1 386
 
 20%
 
-267
+277
 
 Dardagny
 
-1 030
+1 040
 
 20%
 
-206
+208
 
 Choulex
 
 Genève
 
-117 598 5%, mais au minimum 3 000 et au maximum 4 000
+118 802 5%, mais au minimum 3 000 et au maximum 4 000
 
 4 000
 
 Genthod
 
-1 664
+1 671
 
 20%
 
-333
+334
 
 Grand-Saconnex
 
-6 673
+6 757
 
 10%, mais au minimum 1 000
 
@@ -935,31 +935,31 @@ Grand-Saconnex
 
 Gy
 
-338
+334
 
 20%
 
-68
+67
 
 Hermance
 
-632
+653
 
 20%
 
-127
+131
 
 Jussy
 
-868
+898
 
 20%
 
-174
+180
 
 Laconnex
 
-482
+484
 
 20%
 
@@ -967,47 +967,47 @@ Laconnex
 
 Lancy
 
-20 264
+21 118
 
 10%, mais au minimum 1 000
 
-2 027
+2 112
 
 Meinier
 
-1 476
+1 485
 
 20%
 
-296
+297
 
 Meyrin
 
-13 934
+14 121
 
 10%, mais au minimum 1 000
 
-1 394
+1 412
 
 Onex
 
-12 794
+12 990
 
 10%, mais au minimum 1 000
 
-1 280
+1 299
 
 Perly-Certoux
 
-2 189
+2 215
 
 20%
 
-438
+443
 
 Plan-les-Ouates
 
-6 967
+7 070
 
 10%, mais au minimum 1 000
 
@@ -1015,55 +1015,55 @@ Plan-les-Ouates
 
 Pregny-Chambésy
 
-1 806
+1 828
 
 20%
 
-362
+366
 
 Presinge
 
-445
+450
 
 20%
 
-89
+90
 
 Puplinge
 
-1 538
+1 531
 
 20%
 
-308
+306
 
 Russin
 
-351
+367
 
 20%
 
-71
+73
 
 Satigny
 
-2 559
+2 587
 
 20%
 
-512
+517
 
 Soral
 
-506
+528
 
 20%
 
-102
+106
 
 Thônex
 
-9 659
+9 882
 
 10%, mais au minimum 1 000
 
@@ -1071,31 +1071,31 @@ Thônex
 
 Troinex
 
-1 625
+1 644
 
 20%
 
-325
+329
 
 Vandœuvres
 
-1 701
+1 726
 
 20%
 
-341
+345
 
 Vernier
 
-22 867
+23 117
 
 10%, mais au minimum 1 000
 
-2 287
+2 312
 
 Versoix
 
-7 750
+7 867
 
 10%, mais au minimum 1 000
 
@@ -1103,7 +1103,7 @@ Versoix
 
 Veyrier
 
-7 338
+7 487
 
 10%, mais au minimum 1 000
 
@@ -1733,6 +1733,12 @@ a. : 30
 17.12.2014
 
 24.12.2014
+
+22. n.t. : annexe 5
+
+04.02.2015
+
+11.02.2015
 
 Modifications :
 
