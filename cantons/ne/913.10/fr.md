@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "913.10"
 title: "Règlement d'exécution de la loi sur les améliorations structurelles dans l'agriculture"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/59544/fr"
+version: "2015-02-11"
+source: "https://www.lexfind.ch/tolv/59546/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11270"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ janvier
 2000
 
 Règlement d'exécution
-de la loi sur les améliorations structurelles
-dans l'agriculture (RELASA)
+de la loi sur les améliorations structurelles dans
+l'agriculture (RELASA)
 
 Etat au
-er
-1 août 2013
+11 février 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les améliorations structurelles dans l'agriculture (LASA), du 10
@@ -872,92 +871,17 @@ financière cantonale.
 
 Lorsque le montant de la subvention est inférieur à 7000 francs, les
 constructions concernées ne sont pas subventionnées.
-Constructions
-rurales
-particulières
-a) dérogation
+Art. 53 à Art. 5522)
+Art. 5623)
+Art. 5724)
 
-Art. 5322) 1Les constructions destinées au logement de l'exploitant et au
-tourisme rural sont soumises à un régime de financement dérogatoire.
-
-b) logement de
-l'exploitant
-
-Art. 5423) 1Une
-subvention
-est
-accordée
-pour
-la
-construction,
-l'agrandissement et l'assainissement du logement de l'exploitant situé en
-région de montagne.
-
-2
-
-Pour ces constructions, les subventions ne sont pas liées au versement des
-contributions fédérales.
-
-2
-
-Ne sont pas subventionnés:
-
-a) les logements neufs de plus de 900 m3 SIA;
-b) les logements neufs dont le coût de construction dépasse 600.000 francs;
-c) les travaux d'assainissement et d'agrandissement dont le coût dépasse
-400.000 francs.
-3
-
-La subvention s'élève à 50% du coût admis selon devis, mais au maximum à
-100.000 francs.
-4
-
-Elle est réduite de 25% par tranche de 2500 francs supérieure à 50.000 francs
-de revenu imposable et de 25% par tranche de 25.000 francs supérieure à
-150.000 francs de fortune imposable, selon taxation fiscale cantonale la plus
-récente.
-5
-
-Chaque tranche de revenu supérieure aux limites précitées est augmentée de
-2000 francs par enfant ou personne à charge du requérant selon taxation
-fiscale cantonale la plus récente; pour la fortune, ces tranches sont
-augmentées de 15.000 francs.
-c) tourisme rural
-
-Art. 55 1Une subvention est accordée pour l'aménagement et
-l'assainissement de structures d'accueil destinées au tourisme rural, telles que
-logements de vacances, chambres d'hôtes, dortoirs et campings à la ferme.
-2
-
-La subvention est unique et s'élève à 15.000 francs, mais ne peut dépasser le
-25% du coût des travaux.
-d) laiteries et
-fromageries
-
-Art. 5624)
-Art. 5725)
-
-22)
-
-Teneur selon A du 11 décembre 2002 (FO 2002 N° 95) et selon R du 22 juin 2009 (FO 2009
-N° 25)
-23)
-Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
-24)
-Abrogé par R du 22 juin 2009 (FO 2009 N° 25)
-25)
-Abrogé par A du 11 décembre 2002 (FO 2002 N° 95)
-
-11
-
-913.10
 CHAPITRE 4
 Registre foncier
 Section 1: Tâches
 Tenue à jour des
 états de propriété
 
-Art. 5826) 1Le service de la géomatique et du registre foncier tient à jour les
+Art. 5825) 1Le service de la géomatique et du registre foncier tient à jour les
 états de propriété.
 2
 
@@ -970,7 +894,7 @@ servitudes et
 autres droits au
 nouvel état
 
-Art. 5927) 1Le service de la géomatique et du registre foncier établit, en
+Art. 5926) 1Le service de la géomatique et du registre foncier établit, en
 collaboration avec la commission d'experts et l'office des améliorations
 foncières, les documents nécessaires à l'enquête sur les servitudes.
 2
@@ -995,12 +919,29 @@ dépendance
 Art. 61 Lorsqu'une parcelle jouxtant une limite cantonale ou communale
 dépend d'un immeuble sis dans un autre canton ou une autre commune, le
 conservateur immatricule la parcelle de dépendance conformément à l'article
-32 de l'ordonnance sur le registre foncier (ORF, du 22 février 1910)28).
+32 de l'ordonnance sur le registre foncier (ORF, du 22 février 1910)27).
 
+22)
+
+Abrogés par A du 11 février 2015 (FO 2015 N° 6) avec effet immédiat
+Abrogé par R du 22 juin 2009 (FO 2009 N° 25)
+24)
+Abrogé par A du 11 décembre 2002 (FO 2002 N° 95)
+25)
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+26)
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+27)
+RS 211.432.1
+23)
+
+11
+
+913.10
 Etablissement du
 grand livre
 
-Art. 6229) Le service de la géomatique et du registre foncier établit le grand
+Art. 6228) Le service de la géomatique et du registre foncier établit le grand
 livre sur la base des documents remis par l'office des améliorations foncières,
 le cas échéant par le service des mensurations cadastrales.
 
@@ -1030,25 +971,11 @@ reçoivent un extrait du grand livre qui concerne leurs immeubles.
 
 Ce document vaut uniquement titre de propriété.
 
-26)
-
-Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
-Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
-28)
-RS 211.432.1
-29)
-Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
-27)
-
-12
-
-913.10
 Rectification de
-Art. 66
-surface et de limite
+Art. 66 Les rectifications de surface
+surface et de limite procédure de la mensuration officielle.
 
-Les rectifications de surface et de limite interviennent selon la
-procédure de la mensuration officielle.
+et de limite interviennent selon la
 
 Section 2: Mentions
 Services
@@ -1065,7 +992,7 @@ Les services compétents de l'administration cantonale requièrent l'inscription
 des mentions.
 Mention "A"
 
-Art. 6830) 1Dès la constitution du syndicat, tous les immeubles compris dans
+Art. 6829) 1Dès la constitution du syndicat, tous les immeubles compris dans
 un remaniement parcellaire font l'objet d'une mention d'améliorations foncières
 "A".
 2
@@ -1075,7 +1002,7 @@ immatriculé au registre foncier, le conservateur reporte la mention aux
 nouvelles parcelles.
 Mention "B"
 
-Art. 6931) 1Dès la dissolution du syndicat, le conservateur remplace l'indice
+Art. 6930) 1Dès la dissolution du syndicat, le conservateur remplace l'indice
 "A" par l'indice "B".
 2
 
@@ -1087,9 +1014,20 @@ Mention "C"
 Art. 70 Les améliorations foncières collectives autres que les remaniements
 parcellaires font l'objet d'une mention "C".
 
+28)
+
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
+30)
+Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
+29)
+
+12
+
+913.10
 Mention "D"
 
-Art. 7132) Les constructions rurales et les améliorations foncières autres que
+Art. 7131) Les constructions rurales et les améliorations foncières autres que
 les remaniements parcellaires, réalisées par des collectivités de droit privé ou
 par des particuliers, font l'objet d'une mention "D".
 
@@ -1107,25 +1045,14 @@ Art. 73 Dès le début de l'enquête sur les servitudes, les immeubles non
 compris dans le périmètre du syndicat mais concernés par des servitudes
 soumises à l'enquête, font l'objet d'une mention "F".
 
-Date du versement Art. 7433) 1Dès la dissolution du syndicat, la mention "B" est complétée par la
+Date du versement Art. 7432)
 des subventions
+
+1
+
+Dès la dissolution du syndicat, la mention "B" est complétée par la
 date à laquelle prennent fin l'interdiction de désaffecter et l'obligation de
-
 rembourser les subventions.
-
-30)
-
-Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
-Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
-32)
-Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
-33)
-Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
-31)
-
-13
-
-913.10
 2
 
 Dès le paiement final de la contribution versée par la Confédération, ou par le
@@ -1156,7 +1083,7 @@ transferts et modifications d'immeubles grevés d'une mention "A", "C", "D" et
 Mention de
 recours
 
-Art. 7734) Le service de la géomatique et du registre foncier inscrit la mention
+Art. 7733) Le service de la géomatique et du registre foncier inscrit la mention
 des recours pendants.
 
 Radiation d'office
@@ -1174,8 +1101,18 @@ Mesures conservatoires
 Interdiction de
 désaffecter et de
 morceler
+31)
 
-Art. 7935) 1Les immeubles grevés d'une mention "A" ne peuvent être ni
+Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
+Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
+33)
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+32)
+
+13
+
+913.10
+Art. 7934) 1Les immeubles grevés d'une mention "A" ne peuvent être ni
 aliénés, ni soustraits à leur affectation ni morcelés sans l'autorisation du
 service.
 2
@@ -1191,7 +1128,7 @@ l'interdiction de
 désaffecter et de
 morceler
 
-Art. 8036) 1Le service peut accorder pour de justes motifs des autorisations de
+Art. 8035) 1Le service peut accorder pour de justes motifs des autorisations de
 désaffectation et de morcellement, notamment:
 a) dans les cas prévus à l'article 36 de l'Ordonnance fédérale sur les
 améliorations structurelles, du 7 décembre 1998;
@@ -1199,21 +1136,9 @@ b) dans les cas prévus aux articles 59 et 60 de la loi fédérale sur le droit
 foncier rural;
 c) dans d'autres cas pour de justes motifs.
 2
-
 La demande d'autorisation doit avoir lieu au moyen d'une requête motivée
 jointe à la demande d'autorisation présentée en application de la LDFR.
 
-34)
-
-Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
-Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
-36)
-Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
-35)
-
-14
-
-913.10
 Remboursement
 de subventions
 
@@ -1252,27 +1177,39 @@ Art. 83 1Les subventions sont allouées conformément à l'ancien droit, si la
 demande en a été faite avant le 31 décembre 1998 et si les documents utiles
 pour l'octroi des subventions sont déposés jusqu'au 30 juin 2000.
 2
-
 Toutefois, le requérant est mis au bénéfice du nouveau droit si celui-ci lui est
 plus favorable.
+
 c) subventions
 pour les
 fumières et
 fosses à purin
 
-Art. 83a37) 1Les subventions sont allouées conformément au droit en vigueur
+Art. 83a36) 1Les subventions sont allouées conformément au droit en vigueur
 jusqu'au 31 décembre 2002, si la demande en a été faite avant cette date et si
+
+34)
+
+Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
+Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
+36)
+Introduit par A du 11 décembre 2002 (FO 2002 N° 95)
+35)
+
+14
+
+913.10
 les documents utiles pour l'octroi des subventions sont déposés jusqu'au 31
 décembre 2004.
 2
+
 Toutefois, le requérant est mis au bénéfice du nouveau droit si celui-ci lui est
 plus favorable.
-
 Dispositions
 abrogées
 
 Art. 84 Le règlement d'application de la loi sur les améliorations foncières, du
-15 juillet 198138), est abrogé.
+15 juillet 198137), est abrogé.
 
 Entrée en vigueur
 
@@ -1288,9 +1225,7 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 37)
-38)
 
-Introduit par A du 11 décembre 2002 (FO 2002 N° 95)
 RLN VIII 10
 
 15
