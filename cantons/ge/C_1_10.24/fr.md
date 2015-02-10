@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.24"
 title: "Règlement de l’enseignement secondaire"
 lang: "fr"
-version: "2014-08-25"
-source: "https://www.lexfind.ch/tolv/172723/fr"
+version: "2015-02-11"
+source: "https://www.lexfind.ch/tolv/172724/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31169"
 format: "pdf"
 ---
@@ -369,8 +369,8 @@ c) l’exclusion d'une filière à plein temps, pour 3 ans au plus.
 légaux des élèves mineurs. Les services de l’office de l'enfance et de la jeunesse (17), l'office médico-pédagogique, ou d'autres institutions peuvent être sollicités à cet effet.
 7 Les sanctions disciplinaires sont consignées dans le dossier de l'élève.
 Art. 34C(14) Conseil de discipline
-1 Le conseil de discipline est saisi par la secrétaire générale ou le secrétaire général du département ou par sa représentante ou son représentant, au plus tard 5 jours scolaires après
-la commission des faits ou la prise de connaissance de ceux-ci par la direction de l'établissement ou du centre.
+1 Le conseil de discipline est saisi par la secrétaire générale ou le secrétaire général du département ou par sa représentante ou son représentant, au plus tard 10 jours scolaires après
+la commission des faits ou la prise de connaissance de ceux-ci par la direction de l'établissement ou du centre.(20)
 2 Le conseil de discipline statue dans les 30 jours dès sa saisine.
 3 Les conditions de la rémunération de l'activité déployée par les membres du conseil de discipline au sein du conseil et de remboursement de leurs frais sont fixées par un arrêté du
 Conseil d'Etat.
@@ -561,6 +561,10 @@ R de l’enseignement secondaire
 03.06.2013
 25.08.2014
 
+04.02.2015
+
+11.02.2015
+
 Modifications :
 1. n.t. : 29-30, 33/6-7
 2. n.t. : 48
@@ -586,3 +590,4 @@ n.t. : 20, 28/1, 29, 30, 31, 32/2, 32/3, 33, 34
 19. n. : (d. : 22/2-3 >> 22/3-4) 22/2;
 n.t. : 3°cons., chap. II du titre II, 13, 15/1 phr. 1, 15/3, 15/4, 16 (note), 16/1, 16/3, 17 (note), 17/3, 17/4, 18, 21/3, 23A/3, 24/2, 24/3, 28/1, 29/1, 30, 34E/1, 34E/2,
 34E/4, 35/1d, 35/1e, 35/2, 44, 45/1
+20. n.t. : 34C/1
