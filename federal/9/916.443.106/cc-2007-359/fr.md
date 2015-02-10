@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-01-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150112/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150112-fr-pdf-a.pdf"
+version: "2015-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150211/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150211-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 12 janvier 2015)
+du 16 mai 2007 (Etat le 11 février 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -155,7 +155,7 @@ sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2012, en vigueur depuis le
 1er mars 2012 (RO 2012 807).
 
-O du DFI sur les contrôles OITE
+O sur les contrôles OITE
 
 916.443.106
 
@@ -227,12 +227,12 @@ proboscidiens; abeilles et
 bourdons
 
 Règlement (UE) no 206/2010 de la Commission du
-12 mars 2010 établissant des listes des pays tiers, territoires
-ou parties de pays tiers ou territoires en provenance desquels
+12 mars 2010 établissant des listes des pays tiers, territoires ou
+parties de pays tiers ou territoires en provenance desquels
 l’introduction dans l’Union européenne de certains animaux et
 viandes fraîches est autorisée, et définissant les exigences
-applicables en matière de certification vétérinaire, JO L 73
-du 20.3.2010, p. 1;
+applicables en matière de certification vétérinaire, JO L 73 du
+20.3.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 1044/2013, JO L 284 du 26.10.2013, p. 12.
 Décision 2007/453/CE de la Commission du 29 juin 2007
@@ -253,27 +253,25 @@ modifiée en dernier lieu par la décision d’exécution
 4
 
 Nouvelle teneur selon le ch. I al. 1 de l’O de l’OSAV du 9 nov. 2010 (RO 2010 5097).
-Mise à jour selon le ch. I des O de l’OSAV du 29 déc. 2011 (RO 2012 375), du
-16 janv. 2012 (RO 2012 461), le ch. II de l’O du DFI du 13 fév. 2012 (RO 2012 807), le
-ch. I des O de l’OSAV du 29 mars 2012 (RO 2012 1607), du 11 juin 2012
-(RO 2012 3469), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du 28 fév. 2013
-(RO 2013 801), du 26 mars 2013 (RO 2013 1061), du 26 juin 2013 (RO 2013 2129), du
-15 juil. 2013 (RO 2013 2343), du 6 août 2013 (RO 2013 2487), du 14 août 2013
-(RO 2013 2697), du 30 sept. 2013 (RO 2013 3265), du 6 nov. 2013 (RO 2013 4005), du
-11 nov. 2013 (RO 2013 4089), du 11 déc. 2013 (RO 2013 5345), du 7 janv. 2014
-(RO 2014 203), du 24 janv. 2014 (RO 2014 391), du 18 fév. 2014 (RO 2014 509), du
-13 mars 2014 (RO 2014 705), du 2 avr. 2014 (RO 2014 873), du 15 mai 2014
-(RO 2014 1209), du 26 mai 2014 (RO 2014 1265), du 12 juin 2014 (RO 2014 1711), du
-15 juil. 2014 (RO 2014 2377), du 16 juil. 2014 (RO 2014 2379), du 30 juil. 2014
-(RO 2014 2469), du 6 août 2014 (RO 2014 2497), du 15 sept. 2014 (RO 2014 3017), du
-24 sept. 2014 (RO 2014 3139), du 7 oct. 2014 (RO 2014 3191), du 10 nov. 2014
-(RO 2014 4051), du 2 déc. 2014 (RO 2014 4413), du 10 déc. 2014 (RO 2014 4679),
-du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014 (RO 2014 4517) et du 17 déc. 2014, en
-vigueur depuis le 12 janv. 2015 (RO 2015 43).
-
-O du DFI sur les contrôles OITE
+Mise à jour selon le ch. I de l’O de l’OSAV du 16 janv. 2012 (RO 2012 461), le ch. II de
+l’O du DFI du 13 fév. 2012 (RO 2012 807), le ch. I des O de l’OSAV du 29 mars 2012
+(RO 2012 1607), du 11 juin 2012 (RO 2012 3469), des 16 et 29 nov. 2012
+(RO 2012 6439 6883), du 28 fév. 2013 (RO 2013 801), du 26 mars 2013 (RO 2013 1061),
+du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
+(RO 2013 2487), du 14 août 2013 (RO 2013 2697), du 30 sept. 2013 (RO 2013 3265), du
+11 nov. 2013 (RO 2013 4089), du 11 déc. 2013 (RO 2013 5345), du 24 janv. 2014
+(RO 2014 391), du 18 fév. 2014 (RO 2014 509), du 13 mars 2014 (RO 2014 705), du
+2 avr. 2014 (RO 2014 873), du 15 mai 2014 (RO 2014 1209), du 26 mai 2014
+(RO 2014 1265), du 12 juin 2014 (RO 2014 1711), du 30 juil. 2014 (RO 2014 2469), du
+6 août 2014 (RO 2014 2497), du 15 sept. 2014 (RO 2014 3017), du 24 sept. 2014
+(RO 2014 3139), du 7 oct. 2014 (RO 2014 3191), du 10 nov. 2014 (RO 2014 4051), du
+2 déc. 2014 (RO 2014 4413), du 10 déc. 2014 (RO 2014 4679), du 17 déc. 2014
+(RO 2014 4683), du 4 déc. 2014 (RO 2014 4517), du 17 déc. 2014 (RO 2015 43) et du
+10 fév. 2015, en vigueur depuis le 11 fév. 2015 (RO 2015 565).
 
 916.443.106
+
+O sur les contrôles OITE
 
 Catégorie
 
@@ -285,8 +283,8 @@ traités destinés à la
 consommation humaine
 
 Décision 2007/777/CE de la Commission du
-29 novembre 2007 établissant les conditions sanitaires et
-de police sanitaire ainsi que les modèles de certificats pour
+29 novembre 2007 établissant les conditions sanitaires et de
+police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
@@ -311,8 +309,8 @@ embryons de l’espèce équine
 Décision 2004/211/CE de la Commission du 6 janvier 2004
 établissant la liste des pays tiers et des parties de territoires de
 ces pays en provenance desquels les Etats membres autorisent
-les importations d’équidés vivants et de sperme, d’ovules
-et d’embryons de l’espèce équine, et modifiant les décisions
+les importations d’équidés vivants et de sperme, d’ovules et
+d’embryons de l’espèce équine, et modifiant les décisions
 93/195/CEE et 94/63/CE, JO L 73 du 11.3.2004, p. 1;
 modifiée en dernier lieu par la décision d’exécution
 2014/523/UE, JO L 233 du 6.8.2014, p. 33.
@@ -437,9 +435,9 @@ modifiée en dernier lieu par la décision d’exécution
 
 6
 
-O du DFI sur les contrôles OITE
-
 916.443.106
+
+O sur les contrôles OITE
 
 Catégorie
 
@@ -551,27 +549,25 @@ gastéropodes marins destinés à l’alimentation humaine
 
 Décision 2006/766/CE de la Commission du 6 novembre 2006
 établissant les listes des pays tiers et territoires en provenance
-desquels l’importation de mollusques bivalves, d’échinodermes, de tuniciers, de gastéropodes marins et de produits
-de la pêche est autorisée, JO L 320 du 18.11.2006, p. 53;
+desquels l’importation de mollusques bivalves, d’échinodermes, de tuniciers, de gastéropodes marins et de produits de
+la pêche est autorisée, JO L 320 du 18.11.2006, p. 53;
 modifiée en dernier lieu par la décision d’exécution
 2014/472/UE, JO L 212 du 18.7.2014, p. 19.
 
 17. chiens, chats et furets
 
-Décision d’exécution 2011/874/UE de la Commission du
-15 décembre 2011 établissant la liste des pays tiers et des
-territoires en provenance desquels les importations de chiens,
-de chats et de furets ainsi que les mouvements non commerciaux à destination de l’Union d’un nombre de chiens, de chats
-ou de furets supérieur à cinq sont autorisés, et établissant les
-modèles de certificats pour l’importation et les mouvements
-non commerciaux de ces animaux à destination de l’Union,
-version du JO L 343 du 23.12.2011, p. 65.
+Décision d’exécution 2013/519/UE de la Commission du
+21 octobre 2013 établissant la liste des territoires et pays tiers
+en provenance desquels les importations de chiens, de chats et
+de furets sont autorisées ainsi que le modèle du certificat
+sanitaire devant accompagner ces importations, version du JO
+L 281 du 23.10.2013, p. 20.
 
 8
 
-O du DFI sur les contrôles OITE
-
 916.443.106
+
+O sur les contrôles OITE
 
 Catégorie
 
@@ -710,9 +706,9 @@ p. 94.
 
 10
 
-O du DFI sur les contrôles OITE
-
 916.443.106
+
+O sur les contrôles OITE
 
 3. Liste de la législation de l’UE concernant les certificats vétérinaires
 officiels
@@ -831,13 +827,11 @@ de ratites et de gibier à
 plumes sauvage, œufs et
 ovoproduits
 
-Règlement (CE) no 798/2008 de la Commission
-du 8 août 2008 établissant une liste des pays tiers, territoires,
-zones ou compartiments en provenance desquels les volailles
-et les produits de volailles peuvent être importés dans la
-Communauté et transiter par celle-ci ainsi que les règles en
-matière de certification vétérinaire, JO L 226 du 23.8.2008,
-p. 1;
+Règlement (CE) no 798/2008 de la Commission du 8 août 2008
+établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de
+volailles peuvent être importés dans la Communauté et transiter
+par celle-ci ainsi que les règles en matière de certification
+vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 952/2014, JO L 273 du 13.9.2014, p. 1.
 
@@ -872,9 +866,9 @@ modifiée en dernier lieu par la décision d’exécution
 
 12
 
-O du DFI sur les contrôles OITE
-
 916.443.106
+
+O sur les contrôles OITE
 
 Catégorie
 
@@ -933,14 +927,12 @@ portant modalités d’application de la directive 92/65/CEE en ce
 qui concerne les conditions d’importation des chats, chiens ou
 furets destinés à des organismes, instituts ou centres agréés,
 version du JO L 27 du 29.1.2005, p. 48.
-Décision d’exécution 2011/874/UE de la Commission du
-15 décembre 2011 établissant la liste des pays tiers et des
-territoires en provenance desquels les importations de chiens,
-de chats et de furets ainsi que les mouvements non commerciaux à destination de l’Union d’un nombre de chiens, de chats
-ou de furets supérieur à cinq sont autorisés, et établissant les
-modèles de certificats pour l’importation et les mouvements
-non commerciaux de ces animaux à destination de l’Union,
-version du JO L 343 du 23.12.2011, p. 65.
+Décision d’exécution 2013/519/UE de la Commission du
+21 octobre 2013 établissant la liste des territoires et pays tiers
+en provenance desquels les importations de chiens, de chats et
+de furets sont autorisées ainsi que le modèle du certificat
+sanitaire devant accompagner ces importations, version
+du JO L 281 du 23.10.2013, p. 20.
 
 13
 
@@ -1026,9 +1018,9 @@ no 209/2014, JO L 66 du 6.3.2014, p. 11.
 
 14
 
-O du DFI sur les contrôles OITE
-
 916.443.106
+
+O sur les contrôles OITE
 
 Catégorie
 
@@ -1174,9 +1166,9 @@ no 1012/2012, JO L 306 du 6.11.2012, p. 1.
 
 16
 
-O du DFI sur les contrôles OITE
-
 916.443.106
+
+O sur les contrôles OITE
 
 Catégorie
 
@@ -1310,9 +1302,9 @@ no 840/2014, JO L 231 du 2.8.2014, p. 3.
 
 18
 
-O du DFI sur les contrôles OITE
-
 916.443.106
+
+O sur les contrôles OITE
 
 Catégorie
 
@@ -1327,17 +1319,7 @@ et suspendant les importations dans la Communauté de lots de
 certains animaux d’aquaculture en provenance de Malaisie,
 version du JO L 337 du 16.12.2008, p. 76.
 
-6. denrées alimentaires ou
-aliments pour animaux
-contenant du lait ou des
-produits laitiers
-
-Règlement (CE) no 1135/2009 de la Commission du
-25 novembre 2009 soumettant l’importation de certains produits originaires ou en provenance de Chine à des conditions
-particulières et abrogeant la décision 2008/798/CE, version du
-JO L 311 du 26.11.2009, p. 3, rectifié au JO L 161 du
-29.6.2010, p. 12
-
+6. …
 7. produits d’origine animale
 destinés à l’alimentation
 animale
@@ -1415,7 +1397,7 @@ Abrogée par le ch. II de l’O du DFI du 31 oct. 2008, avec effet au 1er janv. 
 
 916.443.106
 
-O du DFI sur les contrôles OITE
+O sur les contrôles OITE
 
 Annexe 322
 (art. 5a)
@@ -1471,7 +1453,7 @@ jusqu’au
 4.3.2011
 
 Introduite par le ch. II de l’O du DFI du 27 août 2008 (RO 2008 4443). Nouvelle teneur
-selon le ch. I al. 2 de l’O de l’OVF du 22 avr. 2013, en vigueur depuis le 26 avr. 2013
+selon le ch. I al. 2 de l’O de l’OSAV du 22 avr. 2013, en vigueur depuis le 26 avr. 2013
 (RO 2013 1263).
 R (UE) no 142/2011 de la Commission du 25 février 2011 portant application du R (CE)
 no 1069/2009 du Parlement européen et du Conseil établissant des règles sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la consommation
@@ -1510,7 +1492,7 @@ jusqu’au
 
 916.443.106
 
-O du DFI sur les contrôles OITE
+O sur les contrôles OITE
 
 Annexe 424
 (art. 5b)
@@ -1547,6 +1529,11 @@ Viande et abats comestibles
 0401–0406
 0504 00
 
+Tous, sauf les cuisses de
+grenouilles
+Tous
+Tous
+
 4.
 
 1501 00
@@ -1580,27 +1567,26 @@ ex 1901
 Lait et produits de la laiterie
 Boyaux, vessies et estomacs d’animaux,
 sauf de poissons
-Graisses de porc, y compris le saindoux
-et la graisse de volaille
+Graisses de porc, y compris le saindoux et Toutes
+la graisse de volaille
+Toutes
 Graisses d’animaux des espèces bovine,
 ovine ou caprine
 Stéarine solaire, huile de saindoux,
+Toutes
 oléo-stéarine, oléo-margarine et huile
 de suif
+Toutes
 Autres graisses et huiles animales et
 leurs fractions non chimiquement
 modifiées
-Saucisses, saucissons et produits
-similaires, de viande, d’abats ou de
-sang; préparations alimentaires à base
-de ces produits
+Saucisses, saucissons et produits similaires, Tous
+de viande, d’abats ou de sang; préparations
+alimentaires à base de ces produits
+Toutes
 Autres préparations et conserves de
 viande, d’abats ou de sang
 Lactose et sirop de lactose
-
-Tous, sauf les cuisses de
-grenouilles
-Tous
 Tous
 
 11.
@@ -1612,21 +1598,13 @@ alimentaires de farines, gruaux,
 semoules, amidons, fécules ou extraits
 de malt
 
-Toutes
-Toutes
-Toutes
-Toutes
-Tous
-
-Toutes
-Tous
 Uniquement les préparations contenant des
 produits à base de viande,
 du lait ou des produits de
 la laiterie
 
 Introduite par le ch. II de l’O du DFI du 8 avr. 2009, en vigueur depuis le 1er mai 2009
-(RO 2009 1619). Mise à jour selon le ch. I de l’O de l’OVF du 26 juin 2013, en vigueur
+(RO 2009 1619). Mise à jour selon le ch. I de l’O de l’OSAV du 26 juin 2013, en vigueur
 depuis le 1er juil. 2013 (RO 2013 2129).
 
 23
@@ -1756,7 +1734,7 @@ capsules en gélatine vides;
 
 916.443.106
 
-O du DFI sur les contrôles OITE
+O sur les contrôles OITE
 
 g.
 
