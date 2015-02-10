@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2014-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20141217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20141217-fr-pdf-a.pdf"
+version: "2015-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20150211/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20150211-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 17 décembre 2014)
+du 8 juin 2012 (Etat le 11 février 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -228,6 +228,35 @@ financement en relation avec les activités visées à l’al. 1.
 
 des dérogations aux interdictions prévues aux al. 1 et 2 pour permettre d’honorer des
 contrats existants ou de servir des buts humanitaires.7
+Art. 4a8
+
+Interdictions concernant les carburéacteurs et les additifs
+pour carburants
+
+1 La vente, la fourniture, l’exportation et le transit des carburéacteurs et des additifs
+
+pour carburants cités à l’annexe 10 à destination de personnes ou d’entités syriennes
+ou destinés à un usage en Syrie sont interdits.
+2 Il est interdit de fournir des services de courtage et, directement ou indirectement,
+
+un financement ou une aide financière, y compris des produits financiers dérivés,
+ainsi que des produits d’assurance et de réassurance, en relation avec les activités
+liées à l’al. 1.
+3 Les interdictions visées aux al. 1 et 2 ne s’appliquent pas aux produits cités à
+
+l’annexe 10, ch. 1 à 8:
+a.
+
+qui sont utilisés par des aéronefs civils non syriens faisant escale en Syrie;
+
+b.
+
+qui sont utilisés par des transporteurs aériens syriens procédant à des évacuations.
+
+4 Le SECO peut, après avoir consulté les services compétents du DFAE, accorder
+
+des dérogations aux interdictions prévues aux al. 1 et 2 pour les produits cités à
+l’annexe 10, ch. 1 à 8, pour servir des buts humanitaires ou procéder à des évacuations.
 Art. 5
 
 Interdictions concernant la production d’électricité
@@ -237,6 +266,21 @@ Interdictions concernant la production d’électricité
 nique ou des aides financières destinés à la construction de nouvelles centrales à des
 personnes ou des entités syriennes impliquées dans la construction de nouvelles
 centrales visant la production d’électricité.
+
+7
+8
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
+(RO 2015 45).
+Introduit par le ch. I de l’O du 11 fév. 2015, en vigueur depuis le 11 fév. 2015
+(RO 2015 639).
+
+Mesures à l’encontre de la Syrie. O
+
+946.231.172.7
+
 2 Il est interdit d’acquérir ou d’augmenter une participation à des personnes ou des
 
 entités syriennes qui participent à la construction de nouvelles centrales pour la
@@ -249,17 +293,10 @@ nouvelles centrales pour la production d’électricité sont interdits.
 
 à disposition des produits d’assurance et de réassurance en relation avec la vente, la
 livraison, l’exportation et le transit des équipements et des technologies cités à
-l’annexe 4.8
+l’annexe 4.9
 5 Le SECO peut, après avoir consulté les services compétents du DFAE, accorder
 
 des dérogations:
-
-7
-8
-9
-
-4
-
 a.
 
 aux interdictions prévues aux al. 2 à 4 pour permettre d’honorer des contrats
@@ -268,20 +305,9 @@ existants;
 b.
 
 aux interdictions prévues aux al. 1 à 4 pour permettre de servir des buts
-humanitaires.9
-
-Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
-(RO 2015 45).
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
-(RO 2013 55).
-Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
-(RO 2015 45).
-
-Mesures à l’encontre de la Syrie. O
+humanitaires.10
 
 Art. 6
-
-946.231.172.7
 
 Interdictions concernant les équipements, technologies et logiciels
 destinés à être utilisés pour la surveillance
@@ -308,7 +334,23 @@ Art. 7
 Interdictions concernant les pièces et les billets
 
 Il est interdit de fournir, de vendre ou de faire parvenir d’une autre manière à la
-Banque centrale de Syrie des pièces ou des billets neufs libellés en monnaie syrienne, frappées ou imprimés en Suisse ainsi que de fournir une aide financière ou
+Banque centrale de Syrie des pièces ou des billets neufs libellés en monnaie sy-
+
+9
+10
+
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
+(RO 2015 45).
+
+5
+
+946.231.172.7
+
+Commerce extérieur
+
+rienne, frappées ou imprimés en Suisse ainsi que de fournir une aide financière ou
 une assistance technique dans ce cadre.
 Art. 8
 
@@ -339,13 +381,7 @@ Interdictions concernant la livraison d’articles de luxe
 
 Il est interdit de vendre, de fournir, d’exporter et de transférer en Syrie les articles de
 luxe figurant à l’annexe 8.
-
-5
-
-946.231.172.7
-Art. 9a10
-
-Commerce extérieur
+Art. 9a11
 
 Interdictions concernant les biens culturels
 
@@ -369,6 +405,10 @@ notamment lorsqu’ils figurent sur les inventaires de collections publiques, mu
 archives, bibliothèques ou institutions religieuses syriens.
 3 L’interdiction prévue à l’al. 1 ne s’applique pas s’il est établi:
 
+11
+
+6
+
 a.
 
 que les biens culturels ont été exportés de Syrie avant le 19 mai 2011,
@@ -377,6 +417,13 @@ b.
 
 que ces biens seront restitués en toute sécurité à leur propriétaire légitime en
 Syrie.
+
+Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
+(RO 2015 45).
+
+Mesures à l’encontre de la Syrie. O
+
+946.231.172.7
 
 Section 3
 Gel des valeurs patrimoniales et interdiction de mise à disposition
@@ -409,31 +456,13 @@ d.
 
 de sauvegarder des intérêts suisses; ou
 
-e.11 de fournir un appui financier à des ressortissants syriens non inscrits sur la
+e.12 de fournir un appui financier à des ressortissants syriens non inscrits sur la
 liste figurant à l’annexe 7 qui:
-10
-11
-
-6
-
-Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
-(RO 2015 45).
-Introduite par le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
-(RO 2013 55).
-
-Mesures à l’encontre de la Syrie. O
-
-1.
-2.
-
-946.231.172.7
-
-suivent un enseignement ou une formation professionnelle en Suisse, ou
-y sont engagés dans la recherche universitaire;
-
-f.12 de les utiliser à des fins humanitaires;
-g.13 de détruire des armes chimiques ou des installations destinées à la fabrication d’armes chimiques;
-h.14 de permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires syriennes.
+1. suivent un enseignement ou une formation professionnelle en Suisse, ou
+2. y sont engagés dans la recherche universitaire;
+f.13 de les utiliser à des fins humanitaires;
+g.14 de détruire des armes chimiques ou des installations destinées à la fabrication d’armes chimiques;
+h.15 de permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires syriennes.
 4 Le SECO peut, exceptionnellement, autoriser la libération d’avoirs et de ressources
 
 économiques gelés de la Banque centrale de Syrie ou d’avoirs et de ressources
@@ -442,8 +471,28 @@ disposition d’avoirs et de ressources économiques destinées à la Banque cen
 Syrie pour permettre:
 a.
 
+12
+13
+14
+15
+
 d’approvisionner en liquidités des établissements financiers ou de crédit
 pour le financement de transactions commerciales;
+
+Introduite par le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
+(RO 2015 45).
+Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
+(RO 2015 45).
+Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
+(RO 2015 45).
+
+7
+
+946.231.172.7
+
+Commerce extérieur
 
 b.
 
@@ -469,11 +518,6 @@ Interdictions concernant les obligations d’Etat ou garanties par l’Etat
 1 Il est interdit de vendre ou d’acheter des obligations de l’Etat syrien ou garanties
 
 par l’Etat syrien émises après l’entrée en vigueur de la présente ordonnance, directement ou indirectement à:
-
-12
-13
-14
-
 a.
 
 la Syrie ou à son gouvernement et à ses organismes, entreprises et agences
@@ -488,19 +532,8 @@ c.
 une personne physique ou morale, ou à une entité agissant pour le compte ou
 selon les instructions d’une personne morale ou d’une entité visée à la let. a
 ou b;
-Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
-(RO 2015 45).
-Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
-(RO 2015 45).
-Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
-(RO 2015 45).
 
-7
-
-946.231.172.7
 d.
-
-Commerce extérieur
 
 une personne morale ou à une entité détenue par ou sous le contrôle d’une
 personne ou d’une entité visée à la let. a, b, ou c.
@@ -513,7 +546,7 @@ ou à une entité visée à l’al. 1.
 
 d’obligations de l’Etat ou garanties par l’Etat, en fournissant des services de courtage, en faisant de la publicité pour ces obligations ou en fournissant tout autre
 service relatif à celles-ci.
-Art. 12a15
+Art. 12a16
 
 Restrictions au soutien financier des échanges commerciaux
 
@@ -523,7 +556,19 @@ engagements à moyen ou long terme pour couvrir des opérations avec la Syrie.
 2 Elle fait preuve de retenue lorsqu’elle prend de nouveaux engagements à court
 
 terme pour couvrir des opérations avec la Syrie.
+
+16
+
+8
+
+Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
+(RO 2015 45).
+
+Mesures à l’encontre de la Syrie. O
+
 Art. 13
+
+946.231.172.7
 
 Relations bancaires interdites avec la Syrie
 
@@ -555,7 +600,7 @@ b.
 
 d’acquérir une participation ou toute autre part de capital dans une banque.
 
-Art. 13a16
+Art. 13a17
 
 Dérogations à des fins humanitaires
 
@@ -569,21 +614,6 @@ Interdictions concernant les produits d’assurance et de réassurance
 1 Il est interdit de conclure, de prolonger ou de reconduire des conventions d’assu-
 
 rance ou de réassurance avec:
-
-15
-16
-
-8
-
-Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
-(RO 2015 45).
-Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
-(RO 2015 45).
-
-Mesures à l’encontre de la Syrie. O
-
-946.231.172.7
-
 a.
 
 la Syrie ou son gouvernement et ses organismes, entreprises et agences publics;
@@ -609,11 +639,22 @@ une personne ou une entité visée à l’al. 1, let. a.
 
 présente ordonnance peuvent être honorés.
 
+17
+
+Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
+(RO 2015 45).
+
+9
+
+946.231.172.7
+
+Commerce extérieur
+
 Section 4
 
 Autres restrictions
 
-Art. 1517
+Art. 1518
 
 Interdictions concernant le trafic aérien
 
@@ -625,14 +666,32 @@ Arab Airlines.
 à l’exception des vols mixtes pour les passagers et le fret.
 3 Les vols à but humanitaire sont autorisés.
 
-Art. 16
+Art. 1619
 
 Interdiction d’honorer certaines créances
 
 Il est interdit d’honorer les créances de personnes ou entités syriennes lorsque ces
 créances se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou
-affectée directement ou indirectement par des mesures imposées par la présente
-ordonnance.
+affectée, directement ou indirectement, par des mesures imposées par la présente
+ordonnance; cette interdiction s’applique aux créances:
+a.
+
+du gouvernement syrien;
+
+b.
+
+des personnes physiques, entreprises et entités citées à l’annexe 7;
+
+c.
+
+des personnes physiques, entreprises et entités sises en Syrie;
+
+d.
+
+des personnes physiques, entreprises et entités agissant selon les instructions
+ou pour le compte du gouvernement syrien ou des personnes physiques,
+entreprises et entités visées aux let. b et c.
+
 Art. 17
 
 Interdiction d’entrée en Suisse et de transit par la Suisse
@@ -640,22 +699,13 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées à l’annexe 7.
-2 Le Secrétariat d’Etat aux migrations (SEM)18 peut accorder des dérogations:
+2 Le Secrétariat d’Etat aux migrations (SEM)20 peut accorder des dérogations:
 
-17
 18
+19
+20
 
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
-(RO 2013 55).
-La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-
-9
-
-946.231.172.7
-
-Commerce extérieur
+10
 
 a.
 
@@ -669,13 +719,25 @@ c.
 
 si la sauvegarde d’intérêts suisses l’exige.
 
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+Nouvelle teneur selon le ch. I de l’O du 11 fév. 2015, en vigueur depuis le 11 fév. 2015
+(RO 2015 639).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+Mesures à l’encontre de la Syrie. O
+
 Section 5
 
 Exécution et dispositions pénales
 
-Art. 1819
+Art. 1821
 
 Contrôle et exécution
+
+946.231.172.7
 
 1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 2 à 9, 10
 
@@ -725,48 +787,10 @@ l’art. 10 LEmb.
 3 Le SECO poursuit et juge les infractions au sens des al. 1 et 2; il peut ordonner des
 saisies ou des confiscations.
 
-19
-
-10
+21
 
 Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
 (RO 2015 45).
-
-Mesures à l’encontre de la Syrie. O
-
-Section 6
-
-Publication et dispositions finales20
-
-Art. 20a21
-
-Publication
-
-946.231.172.7
-
-Le texte de l’annexe 7 n’est publié ni au Recueil officiel du droit fédéral (RO) ni au
-Recueil systématique du droit fédéral (RS).
-Art. 21
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 18 mai 2011 instituant des mesures à l’encontre de la Syrie22 est
-abrogée.
-Art. 22
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 9 juin 2012.
-
-20
-21
-22
-
-Nouvelle teneur selon le ch. I 18 de l’O du 19 déc. 2012 modifiant la publication des
-annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013(RO 2013 255).
-Introduit par le ch. I 18 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
-O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-[RO 2011 2193 4483 4515 6269, 2012 1209 2339 3257]
 
 11
 
@@ -774,6 +798,43 @@ O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 
 Commerce extérieur
 
+Section 6
+
+Publication et dispositions finales22
+
+Art. 20a23
+
+Publication
+
+Le texte de l’annexe 7 n’est publié ni au Recueil officiel du droit fédéral (RO) ni au
+Recueil systématique du droit fédéral (RS).
+Art. 21
+
+Abrogation du droit en vigueur
+
+L’ordonnance du 18 mai 2011 instituant des mesures à l’encontre de la Syrie24 est
+abrogée.
+Art. 22
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 9 juin 2012.
+
+22
+23
+24
+
+12
+
+Nouvelle teneur selon le ch. I 18 de l’O du 19 déc. 2012 modifiant la publication des
+annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013(RO 2013 255).
+Introduit par le ch. I 18 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+[RO 2011 2193 4483 4515 6269, 2012 1209 2339 3257]
+
+Mesures à l’encontre de la Syrie. O
+
+946.231.172.7
 Annexe 1
 (art. 2, al. 2)
 
@@ -781,32 +842,41 @@ Biens susceptibles d’être utilisés à des fins de répression interne
 1
 
 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance
-du 25 février 1998 sur le matériel de guerre (OMG)23 et dans l’annexe 3 de
-l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)24.
+du 25 février 1998 sur le matériel de guerre (OMG)25 et dans l’annexe 3 de
+l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)26.
 
 2
 
 Véhicules autres que ceux spécialement conçus pour la lutte contre l’incendie,
 comme suit:
-2.1 véhicules équipés d’un canon à eau, spécialement conçus ou modifiés à
+2.1
+véhicules équipés d’un canon à eau, spécialement conçus ou modifiés à
 des fins anti-émeutes;
-2.2 véhicules spécialement conçus ou modifiés pour être électrifiés en vue
+2.2
+véhicules spécialement conçus ou modifiés pour être électrifiés en vue
 de repousser des assaillants;
-2.3 véhicules spécialement conçus ou modifiés pour l’enlèvement de barricades;
-2.4 véhicules spécialement conçus pour le transport ou le transfèrement de
+2.3
+véhicules spécialement conçus ou modifiés pour l’enlèvement de barricades;
+2.4
+véhicules spécialement conçus pour le transport ou le transfèrement de
 prisonniers et/ou de détenus;
-2.5 véhicules et remorques spécialement conçus pour la mise en place de
+2.5
+véhicules et remorques spécialement conçus pour la mise en place de
 barrages mobiles;
-2.6 composants des véhicules mentionnés aux ch. 2.1 à 2.5 spécialement
+2.6
+composants des véhicules mentionnés aux ch. 2.1 à 2.5 spécialement
 conçus pour lutter contre les troubles et les débordements.
 
 3
 
 Explosifs et dispositifs connexes, autres que ceux cités dans l’annexe 1 de
 l’OMG et dans l’annexe 3 de l’OCB, comme suit:
-3.1 appareils et dispositifs spécialement conçus pour déclencher des explosions par des moyens électriques ou non électriques, y compris les dispositifs de mise à feu, détonateurs, igniteurs, relais de détonation et cordeaux détonants, et leurs composants spécialement conçus;
+3.1
+appareils et dispositifs spécialement conçus pour déclencher des explosions par des moyens électriques ou non électriques, y compris les dispositifs de mise à feu, détonateurs, igniteurs, relais de détonation et
+cordeaux détonants, et leurs composants spécialement conçus;
 font exception les appareils et dispositifs qui sont utilisés dans les produits industriels, par exemple les gonfleurs de coussins d’air de voiture;
-3.2 explosifs et substances connexes, comme suit:
+3.2
+explosifs et substances connexes, comme suit:
 a. amatol,
 b. nitrocellulose (contenant plus de 12,5 % d’azote),
 c. nitroglycol,
@@ -814,27 +884,29 @@ d. pentaérythritol tétranitrate (PETN),
 e. chlorure de picryle,
 f. 2,4,6-trinitrotoluène (TNT).
 
-23
-24
+25
+26
 
 RS 514.511
 RS 946.202.1. L’annexe 3 peut être consultée sur le site Internet suivant:
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
 l’exportation > Produits industriels > Bases légales et listes des biens.
 
-12
-
-Mesures à l’encontre de la Syrie. O
+13
 
 946.231.172.7
+
+Commerce extérieur
 
 4
 
 Equipements de protection autres que ceux cités dans la rubrique ML 13 de
 l’annexe 3 de l’OCB ou ceux spécialement conçus pour le sport et la protection au travail, comme suit:
-4.1 vêtements blindés offrant une protection balistique et/ou une protection
+4.1
+vêtements blindés offrant une protection balistique et/ou une protection
 contre les armes blanches;
-4.2 casques offrant une protection balistique et/ou une protection contre les
+4.2
+casques offrant une protection balistique et/ou une protection contre les
 éclats, casques anti-émeutes, boucliers anti-émeutes et boucliers balistiques.
 
 5
@@ -860,12 +932,16 @@ d’une longueur supérieure à 10 cm, autres que ceux cités au ch. 1 de l’an
 9
 
 Biens conçus pour exécuter des êtres humains, comme suit:
-9.1 potences et guillotines;
-9.2 chaises électriques;
-9.3 chambres hermétiques, en acier ou en verre par exemple, conçues pour
+9.1
+potences et guillotines;
+9.2
+chaises électriques;
+9.3
+chambres hermétiques, en acier ou en verre par exemple, conçues pour
 l’exécution d’êtres humains par l’administration d’un gaz ou d’un agent
 mortel;
-9.4 systèmes d’injection automatique conçus pour l’exécution d’êtres humains par l’administration d’un agent chimique mortel.
+9.4
+systèmes d’injection automatique conçus pour l’exécution d’êtres humains par l’administration d’un agent chimique mortel.
 
 10
 
@@ -884,21 +960,21 @@ mm en position verrouillée et qui n’ont pas été modifiées de façon à
 provoquer une douleur physique ou des souffrances;
 11.3 poucettes et vis pour les pouces, y compris les poucettes dentelées.
 
-13
-
-946.231.172.7
-
 12
-
-Commerce extérieur
 
 Dispositifs portatifs à décharge électrique, notamment les matraques à décharge électrique, les boucliers à décharges électriques, les armes
 d’étourdissement et les armes à fléchettes à décharge électrique et ayant une
+
+14
+
+Mesures à l’encontre de la Syrie. O
+
+946.231.172.7
+
 tension à vide supérieure à 10 000 V, autres que ceux cités au ch. 1 de
 l’annexe 5 de l’OCB;
 ne sont pas visés les dispositifs individuels à décharge électrique lorsqu’ils
 accompagnent leur utilisateur aux fins de la protection personnelle de celui-ci.
-
 13
 
 Agents utilisés à des fins de lutte contre les émeutes ou d’autoprotection et
@@ -922,11 +998,12 @@ présente liste.
 Technologies spécifiques requises pour la mise au point, la production ou
 l’utilisation des biens cités dans la présente liste.
 
-14
-
-Mesures à l’encontre de la Syrie. O
+15
 
 946.231.172.7
+
+Commerce extérieur
+
 Annexe 2
 (art. 3, al. 1)
 
@@ -969,12 +1046,11 @@ Mélanges bitumineux à base d’asphalte ou de bitume naturels,
 de bitume de pétrole, de goudron minéral ou de brai de goudron
 minéral (mastics bitumineux, cut-backs, par exemple)
 
-15
+16
+
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
-
-Commerce extérieur
-
 Annexe 3
 (art. 4, al. 1)
 
@@ -1012,11 +1088,11 @@ conçus ou adaptés aux fins de l’acquisition de données pour la prospection 
 2. Capteurs spécialement conçus pour les opérations de fond de puits dans les puits
 de pétrole et de gaz, notamment les capteurs de mesure en cours de forage et les
 
-16
-
-Mesures à l’encontre de la Syrie. O
+17
 
 946.231.172.7
+
+Commerce extérieur
 
 équipements associés spécialement conçus pour l’acquisition et le stockage de
 données provenant de ces capteurs.
@@ -1060,11 +1136,11 @@ que leurs composants spécialement conçus.
 spécialement conçus, répondant aux «spécifications API et ISO» et destinés aux
 puits de pétrole et de gaz.
 
-17
+18
+
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
-
-Commerce extérieur
 
 Note technique:
 Aux fins de la présente rubrique, on entend par «spécifications API et ISO» la
@@ -1106,11 +1182,11 @@ gaz et du premier traitement du pétrole extrait.
 provenant des études sismiques, électromagnétiques, magnétiques ou gravimétriques
 destinées à déterminer le potentiel de production de pétrole ou de gaz.
 
-18
-
-Mesures à l’encontre de la Syrie. O
+19
 
 946.231.172.7
+
+Commerce extérieur
 
 2. «Logiciels» spécialement conçus pour le stockage, l’analyse et l’interprétation
 d’informations acquises lors du forage et de la production afin d’évaluer les caractéristiques physiques et le comportement des gisements de pétrole ou de gaz.
@@ -1150,11 +1226,11 @@ transport de matières à une température inférieure à –120 °C.
 7. Unités de dessalage électrostatique spécialement conçues pour éliminer les contaminants présents dans le pétrole brut, tels que les sels, les substances solides et
 l’eau, ainsi que leurs composants spécialement conçus.
 
-19
+20
+
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
-
-Commerce extérieur
 
 8. Tous les craqueurs, y compris les hydrocraqueurs et les unités de cokéfaction,
 spécialement conçus pour la conversion des gazoles sous vide ou des résidus sous
@@ -1204,11 +1280,11 @@ réservoirs à toit flottant.
 17. Conduites sous-marines souples spécialement conçues pour le transport
 d’hydrocarbures et de fluides d’injection, d’eau ou de gaz, d’un diamètre supérieur à
 50 mm.
-20
-
-Mesures à l’encontre de la Syrie. O
+21
 
 946.231.172.7
+
+Commerce extérieur
 
 18. Conduites flexibles à haute pression pour applications sous-marines et de surface.
 19. Equipements d’isomérisation spécialement conçus pour la production d’essence
@@ -1258,33 +1334,32 @@ méthyl-tertio-butyl-éther (MTBE) (CAS 1634-04-4).
 de sous-éléments particuliers de telles installations.
 2. «Logiciels» spécialement conçus pour le «développement», la «production» ou
 «l’exploitation» d’installations (ainsi que leurs sous-éléments) de raffinage du pétrole.
-21
+22
+
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
 
-Commerce extérieur
-
 2. E. Technologie
 1. «Technologies» de conditionnement et de purification du gaz naturel brut (déshydratation, adoucissement, élimination des impuretés).
-2. «Technologies» de liquéfaction du gaz naturel, y compris les «technologies» nécessaires au «développement», à la «production» ou à «l’exploitation» d’installations de
-GNL.
+2. «Technologies» de liquéfaction du gaz naturel, y compris les «technologies»
+nécessaires au «développement», à la «production» ou à «l’exploitation»
+d’installations de GNL.
 3. «Technologies» de transport du gaz naturel liquéfié.
 4. «Technologies» «nécessaires» au «développement», à la «production» ou à
-«l’exploitation» de navires de transport maritime spécialement conçus pour le transport
-de gaz naturel liquéfié.
+«l’exploitation» de navires de transport maritime spécialement conçus pour le transport de gaz naturel liquéfié.
 5. «Technologie» de stockage du pétrole brut et des combustibles.
 6. «Technologies» «nécessaires» au «développement», à la «production» et à
 «l’exploitation» d’une raffinerie comme, par exemple:
-
 6.1. «Technologie» de conversion des oléfines légers en essence;
 6.2. Technologies de reformage catalytique et d’isomérisation;
 6.3. Technologies de craquage catalytique et thermique.
 
-22
+23
 
 946.231.172.7
 
-Mesures à l’encontre de la Syrie. O
+Commerce extérieur
 
 Annexe 4
 (art. 5, al. 3 et 4)
@@ -1307,12 +1382,11 @@ ex 8501
 
 Tous moteurs et machines génératrices électriques d’une puissance excédant 3 MW ou 5000 kVA
 
-23
+24
+
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
-
-Commerce extérieur
-
 Annexe 5
 (art. 6, al. 1)
 
@@ -1338,9 +1412,6 @@ logiciels qui se trouvent dans le domaine public.
 Les «équipements, technologies et logiciels» visés à l’art. 6 sont les suivants:
 
 A. Liste des équipements
-
-24
-
 –
 
 Equipements d’inspection approfondie des paquets.
@@ -1365,18 +1436,18 @@ Equipements d’infection à distance.
 
 Equipements de reconnaissance et de traitement de la voix.
 
-Mesures à l’encontre de la Syrie. O
-
 25
 
-26
+946.231.172.7
 
 27
 
 28
 
 29
+
 30
+
 31
 32
 33
@@ -1385,23 +1456,27 @@ Mesures à l’encontre de la Syrie. O
 36
 37
 38
+39
+40
 
-946.231.172.7
+26
+
+Commerce extérieur
 
 –
 
-Equipements d’interception et de surveillance IMSI25, MSISDN26, IMEI27 et
-TMSI28.
+Equipements d’interception et de surveillance IMSI27, MSISDN28, IMEI29 et
+TMSI30.
 
 –
 
 Equipements tactiques d’interception et de surveillance
-SMS29/GSM30/GPS31/GPRS32/UMTS33/CDMA34/PSTN35.
+SMS31/GSM32/GPS33/GPRS34/UMTS35/CDMA36/PSTN37.
 
 –
 
-Equipements d’interception et de surveillance de données DHCP36/SMTP37
-et GTP38.
+Equipements d’interception et de surveillance de données DHCP38/SMTP39
+et GTP40.
 
 –
 
@@ -1455,11 +1530,9 @@ SMTP est le sigle de «Simple Mail Transfer Protocol» (protocole de transfert d
 simple).
 GTP est le sigle de «GPRS Tunneling Protocol» (protocole tunnel GPRS).
 
-25
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
-
-Commerce extérieur
 
 B. «Logiciels» pour le «développement», la «production» ou
 l’«utilisation» de l’équipement spécifié au point A.
@@ -1472,11 +1545,12 @@ Aux fins de la présente annexe, on entend par «surveillance», l’acquisition
 l’extraction, le décodage, l’enregistrement, le traitement, l’analyse et l’archivage du
 contenu d’appels ou de données relatives à un réseau.
 
-26
-
-Mesures à l’encontre de la Syrie. O
+27
 
 946.231.172.7
+
+Commerce extérieur
+
 Annexe 6
 (art. 8)
 
@@ -1520,22 +1594,19 @@ or, sous formes brutes ou mi-ouvrées
 Déchets et débris de métaux précieux ou de plaqué ou doublé de métaux précieux; autres déchets et débris contenant des métaux précieux
 ou des composés de métaux précieux du type de ceux utilisés principalement pour la récupération des métaux précieux
 
-27
+28
+
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
-
-Commerce extérieur
-
-Annexe 739
+Annexe 741
 (art. 10, al. 1 et 17, al. 1)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
 
-39
-
-28
+41
 
 Cette annexe et ses mod. ne sont pas publiées au RO (voir RO 2013 255 583 1369 3675,
 2014 1891 2477 2941 4699).
@@ -1543,10 +1614,13 @@ L’annexe peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36,
 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique
 extérieure > Sanctions / Embargos.
 
-Mesures à l’encontre de la Syrie. O
+29
 
 946.231.172.7
-Annexe 840
+
+Commerce extérieur
+
+Annexe 842
 (art. 9)
 
 Articles de luxe
@@ -1603,7 +1677,9 @@ ex 9370
 6911 10 00,
 ex 6912 00 30,
 ex 6912 00 50
-40
+42
+
+30
 
 Cigares et cigarillos dont le prix de vente unitaire est supérieur à
 15 CHF
@@ -1625,11 +1701,9 @@ ou poterie fine dont le prix de vente unitaire est supérieur à 600 CHF
 Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 16 juil. 2012, en vigueur depuis le
 18 juil. 2012 (RO 2012 4061).
 
-29
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
-
-Commerce extérieur
 
 No du tarif
 
@@ -1678,8 +1752,6 @@ ex 9113, ex 9114
 Articles en cristal au plomb dont le prix de vente unitaire est supérieur à
 250 CHF
 
-30
-
 Véhicules de luxe pour le transport aérien, terrestre et maritime, ainsi
 que leurs accessoires et pièces de rechange, dans le cas des véhicules
 neufs, si les prix de vente sont supérieurs à 30 000 CHF; dans le cas des
@@ -1690,9 +1762,11 @@ dépasse 1000 CHF
 
 Objets d’art, de collection ou d’antiquité
 
-Mesures à l’encontre de la Syrie. O
+31
 
 946.231.172.7
+
+Commerce extérieur
 
 No du tarif
 
@@ -1744,17 +1818,16 @@ ex 9504 30,
 ex 9504 40 00,
 ex 9504 90 80
 
+32
+
 Articles et équipements pour les billards, les jeux de quilles automatiques (bowlings, par ex.), les jeux de casino et les jeux fonctionnant par
 l’introduction d’une pièce de monnaie ou d’un billet de banque, dont le
 prix de vente unitaire est supérieur à 600 CHF
 
-31
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
-
-Commerce extérieur
-
-Annexe 941
+Annexe 943
 (art. 9a, al. 1)
 
 Biens culturels
@@ -1829,20 +1902,19 @@ tout support;
 
 a.
 
-41
-
-32
+43
 
 collections et spécimens provenant de collections de zoologie, de botanique, de minéralogie ou d’anatomie;
 
 Introduite par le ch. II de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
 (RO 2015 45).
 
-Mesures à l’encontre de la Syrie. O
-
-b.
+33
 
 946.231.172.7
+b.
+
+Commerce extérieur
 
 collections présentant un intérêt historique, paléontologique, ethnographique ou numismatique;
 
@@ -1869,10 +1941,137 @@ a. ayant entre 50 et 100 ans:
 – armes,
 b. ayant plus de 100 ans.
 
-33
+34
+
+Mesures à l’encontre de la Syrie. O
+
+946.231.172.7
+Annexe 1044
+(art. 4a)
+
+Carburéacteurs et additifs pour carburants
+Ch.
+
+No du tarif
+
+Désignation
+
+2710 12 11
+2710 19 11
+
+Carburéacteurs (autres que le kérosène):
+– carburéacteurs type essence (huiles légères);
+– autres que le kérosène (huiles moyennes).
+
+2
+
+2710 19 11
+
+Carburéacteurs type kérosène (huiles moyennes).
+
+3
+
+2710 20 10
+
+Carburéacteurs type kérosène mélangés avec du biodiesel
+(pour autant qu’ils contiennent encore 70 % ou plus en poids
+d’huiles de pétrole ou de minéraux bitumineux).
+
+1
+
+4
+3811 21 00
+3811 29 00
+3811 90 90
+5
+3811 21 00
+3811 29 00
+3811 90 90
+6
+3811 21 00
+3811 29 00
+3811 90 90
+
+44
+
+Inhibiteurs d’oxydation
+Inhibiteurs d’oxydation utilisés dans les additifs pour huiles
+lubrifiantes:
+– inhibiteurs d’oxydation contenant des huiles de pétrole;
+– autres inhibiteurs d’oxydation;
+Inhibiteurs d’oxydation pour d’autres liquides utilisés aux
+mêmes fins que les huiles minérales.
+Additifs dissipateurs statiques
+Additifs dissipateurs statiques pour huiles lubrifiantes:
+– contenant des huiles de pétrole;
+– autres;
+Additifs dissipateurs statiques pour d’autres liquides utilisés
+aux mêmes fins que les huiles minérales.
+Désactivateurs de métaux
+Désactivateurs de métaux pour huiles lubrifiantes:
+– contenant des huiles de pétrole;
+– autres;
+Désactivateurs de métaux pour d’autres liquides utilisés aux
+mêmes fins que les huiles minérales.
+
+Introduite par le ch. II de l’O du 11 fév. 2015, en vigueur depuis le 11 fév. 2015
+(RO 2015 639).
+
+35
 
 946.231.172.7
 
-34
+Ch.
+
+No du tarif
+
+7
+3811 21 00
+3811 29 00
+3811 90 90
+8
+3811 21 00
+3811 29 00
+3811 90 90
+9
+3811 21 00
+3811 29 00
+3811 90 90
+10
+
+3811 21 00
+3811 29 00
+3811 90 90
+
+36
 
 Commerce extérieur
+
+Désignation
+
+Additifs biocides
+Additifs biocides pour huiles lubrifiantes:
+– contenant des huiles de pétrole;
+– autres;
+Additifs biocides pour d’autres liquides utilisés aux mêmes
+fins que les huiles minérales.
+Additifs améliorant la stabilité thermique
+Améliorants de stabilité thermique pour huiles lubrifiantes:
+– contenant des huiles de pétrole;
+– autres;
+Améliorants de stabilité thermique pour d’autres liquides
+utilisés aux mêmes fins que les huiles minérales.
+Inhibiteurs de corrosion
+Inhibiteurs de corrosion pour huiles lubrifiantes:
+– contenant des huiles de pétrole;
+– autres;
+Inhibiteurs de corrosion pour d’autres liquides utilisés aux
+mêmes fins que les huiles minérales.
+Additifs antiglace pour systèmes d’alimentation (additifs
+antigel)
+Additifs antiglace pour systèmes d’alimentation pour huiles
+lubrifiantes:
+– contenant des huiles de pétrole;
+– autres;
+Additifs antiglace pour systèmes d’alimentation pour d’autres
+liquides utilisés aux mêmes fins que les huiles minérales.
