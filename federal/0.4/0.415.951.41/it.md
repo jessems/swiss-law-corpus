@@ -4,648 +4,239 @@ sr: "0.415.951.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/443_443_443"
 title: "Accordo dell'8 aprile 1981 tra la Confederazione Svizzera e il Principato del Liechtenstein sulla collaborazione nel settore di Gioventù e Sport (con All.)"
 lang: "it"
-version: "1995-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/443_443_443/19950101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-443_443_443-19950101-it-pdf-a.pdf"
-format: "pdf"
+version: "2015-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/443_443_443/20150213/it/xml/fedlex-data-admin-ch-eli-cc-1982-443_443_443-20150213-it-xml-6.xml"
+format: "akn"
 ---
 
-Traduzione1
-
 0.415.951.41
 
-Accordo
-tra la Confederazione Svizzera
-e il Principato del Liechtenstein
-sulla collaborazione nel settore di Gioventù e Sport
-Conchiuso l’8 aprile 1981
-Approvato dall’Assemblea federale il 15 dicembre 19812
-Istrumenti di ratificazione scambiati il 9 marzo 1982
-Entrato in vigore l’8 aprile 1982
+RU **1982** 443; FF **1981** II 779
 
-La Confederazione Svizzera
-e
-il Principato del Liechtenstein
+Traduzione
+
+Accordo<br>tra la Confederazione Svizzera<br>e il Principato del Liechtenstein<br>sulla collaborazione nel settore di Gioventù e Sport
+
+Conchiuso l’8 aprile 1981<br>Approvato dall’Assemblea federale il 15 dicembre 1981[^1]<br>Istrumenti di ratificazione scambiati il 9 marzo 1982<br>Entrato in vigore l’8 aprile 1982
+
+(Stato 13 febbraio 2015)
+
+La Confederazione Svizzera<br>e<br>il Principato del Liechtenstein
+
 convengono quanto segue:
-Art. 1
+
+###### Art. 1
+
 La Confederazione Svizzera mette la sua organizzazione Gioventù e Sport, comprese tutte le prestazioni, a disposizione del Principato del Liechtenstein, contro rimborso delle spese.
-Art. 2
-Le basi legali proprie alla Svizzera e al Liechtenstein sono precisate nell’allegato I al
-presente accordo. Le modificazioni e i complementi saranno notificati reciprocamente per via diplomatica.
-Art. 3
-1 Gli organi competenti per l’organizzazione di Gioventù e Sport sono:
 
-in Svizzera, la Scuola federale di ginnastica e sport,
-nel Principato del Liechtenstein, il Consiglio dello sport del Governo del
-Principato.
-2 Detti due organi corrispondono direttamente tra loro.
+###### Art. 2
 
-Art. 4
-1 Il
+Le basi legali proprie alla Svizzera e al Liechtenstein sono precisate nell’allegato I al presente accordo. Le modificazioni e i complementi saranno notificati reciprocamente per via diplomatica.
 
-Principato del Liechtenstein partecipa a Gioventù e Sport nell’ambito delle
-disposizioni stabilite nell’allegato II al presente accordo.
+###### Art. 3
 
-RU 1982 443; FF 1981 II 779
-1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente
-Raccolta.
-2
-RU 1982 442
+<sup>1</sup>
 
-1
+Gli organi competenti per l’organizzazione di Gioventù e Sport sono:
 
-0.415.951.41
+- in Svizzera, la Scuola federale di ginnastica e sport, nel Principato del Liechtenstein, il Consiglio dello sport del Governo del Principato.
 
-Scuola
+<sup>2</sup> Detti due organi corrispondono direttamente tra loro.
 
-2 Le
+###### Art. 4
 
-prestazioni accordate dalla Confederazione Svizzera saranno rimborsate
-annualmente dal Principato del Liechtenstein secondo le spese effettive e conformemente alle disposizioni stabilite nell’allegato III al presente accordo.
-3 Gli allegati II e III possono essere modificati e completati se il Consiglio federale
-svizzero e il Governo del Principato del Liechtenstein lo decidono di comune accordo.
-Art. 5
-Ognuno dei due Stati può disdire il presente accordo per scritto e in ogni tempo. In
-tal caso, esso è abrogato sei mesi dopo la notifica della disdetta.
-Art. 6
+<sup>1</sup> Il Principato del Liechtenstein partecipa a Gioventù e Sport nell’ambito delle disposizioni stabilite nell’allegato II al presente accordo.
 
-1 Il presente accordo dev’essere ratificato e lo scambio degli strumenti di ratifica-
+<sup>2</sup> Le prestazioni accordate dalla Confederazione Svizzera saranno rimborsate annualmente dal Principato del Liechtenstein secondo le spese effettive e conformemente alle disposizioni stabilite nell’allegato III al presente accordo.
 
-zione avrà luogo a Berna non appena possibile.
-2 Il presente accordo entra in vigore il 30.mo giorno dopo lo scambio degli strumenti
+<sup>3</sup> Gli allegati II e III possono essere modificati e completati se il Consiglio federale svizzero e il Governo del Principato del Liechtenstein lo decidono di comune accordo.
 
-di ratificazione.
-3 A tale data, tutti gli accordi stipulati precedentemente in merito alla collaborazione
+###### Art. 5
 
-dei due Stati nel settore di Gioventù e Sport sono abrogati, segnatamente le note
-scambiate l’8 luglio 19773.
-In fede di che, i plenipotenziari dei due Stati hanno firmato il presente accordo.
+Ognuno dei due Stati può disdire il presente accordo per scritto e in ogni tempo. In tal caso, esso è abrogato sei mesi dopo la notifica della disdetta.
+
+###### Art. 6
+
+<sup>1</sup> Il presente accordo dev’essere ratificato e lo scambio degli strumenti di ratificazione avrà luogo a Berna non appena possibile.
+
+<sup>2</sup> Il presente accordo entra in vigore il 30.mo giorno dopo lo scambio degli strumenti di ratificazione.
+
+<sup>3</sup> A tale data, tutti gli accordi stipulati precedentemente in merito alla collaborazione dei due Stati nel settore di Gioventù e Sport sono abrogati, segnatamente le note scambiate l’8 luglio 1977[^2].
+
+*In fede di che,* i plenipotenziari dei due Stati hanno firmato il presente accordo.
+
 Fatto a Berna, l’8 aprile 1981.
 
-In nome
-della Confederazione Svizzera:
+| In nome<br>della Confederazione Svizzera: Diez | In nome<br>del Principato del Liechtenstein: Prinz Heinrich von Liechtenstein |
+|---|---|
 
-In nome
-del Principato del Liechtenstein:
+Allegato 1
 
-Diez
+# Basi legali concernenti Gioventù + Sport (G+S) <br>nel Liechtenstein e nella Svizzera
 
-Prinz Heinrich von Liechtenstein
+(Stato 13 febbraio 2015)
 
-3
+## 1. Confederazione Svizzera
 
-2
+- – Legge federale del 17 giugno 2011 sulla promozione dello sport e dell’attività fisica (Legge sulla promozione dello sport, LPSpo), RS *415.0*
+- – Ordinanza del 23 maggio 2012 sulla promozione dello sport e dell’attività fisica (Ordinanza sulla promozione dello sport, OPSpo), RS *415.01*
+- – Ordinanza del DDPS del 25 maggio 2012 su programmi e progetti per la promozione dello sport, (OPPSpo), RS *415.011*
+- – Ordinanza dell’UFSPO del 12 luglio 2012 concernente «Gioventù e Sport» (O-G+S-UFSPO), RS *415.011.2*
+- – Ordinanza del DDPS del 14 settembre 2012 sugli emolumenti dell’Ufficio federale dello sport (OEm UFSPO), RS *415.013*
+- – Legge federale del 17 giugno 2011 sui sistemi d’informazione della Confederazione nel campo dello sport (LSISpo), RS *415.1*
+- – Ordinanza del 5 settembre 2012 sui sistemi d’informazione della Confederazione nel campo dello sport (OSISpo), RS *415.11*
+- – Legge federale del 25 settembre 1952 sulle indennità di perdita di guadagno per chi presta servizio e in caso di maternità (Legge sulle indennità di perdita di guadagno, LIPG), RS *834.1*
+- – Ordinanza del 24 novembre 2004 sulle indennità di perdita di guadagno (OPIG), RS *834.11*
+- – Direttiva sulla formazione dei quadri Gioventù+Sport dell’Ufficio federale dello sport UFSPO a Macolin
 
-Non pubblicate nella RU.
+## 2. Principato del Liechtenstein
 
-Gioventù e Sport – Acc. con il Liechtenstein
+- – Sportgesetz vom 16. Dezember 1999 (LGBL 2000 Nr. 52) (Legge sullo sport del 16 dicembre 1999)
+- – Verordnung vom 4. Juli 2000 über den Spitzen- und Leistungssport (LGBL 2000 Nr. 148) (Ordinanza del 4 luglio 2000 concernente lo sport di punta e di prestazione)
+- – Verordnung vom 4. Juli 2000 über den Schulsport, «Jugend und Sport» und den Breiten-, Behinderten- und Seniorensport (LGBL 2000 Nr. 149) (Ordinanza del 4 luglio 2000 concernente l’educazione fisica scolastica, «Gioventù e Sport», lo sport di massa, lo sport per disabili e lo sport per anziani)
 
-0.415.951.41
-Allegato I4
+Allegato II
 
-Basi legali concernenti Gioventù + Sport (G + S)
-nel Liechtenstein e nella Svizzera
-(Stato il 1° gennaio 1995)
-1. Confederazione Svizzera
-–
+# Partecipazione al programma Gioventù e Sport (G+S)
 
-Legge federale del 17 marzo 1972 che promuove la ginnastica e lo sport
-(art. 7–9), RS 415.0
+(Stato 13 febbraio 2015)
 
-–
+## 1. Collaborazione
 
-Ordinanza del 21 ottobre 1987 sul promovimento della ginnastica e dello
-sport (art. 10–23), RS 415.01
+### 1.1 In generale
 
-–
+- a. Il Principato del Liechtenstein partecipa al programma G+S (G+S). Questa partecipazione è retta dalle disposizioni del diritto svizzero per la promozione dello sport, in particolare dalle basi legali di cui all’allegato I e dalla documentazione e dal materiale didattico G+S, salvo se di seguito non convenuto diversamente.
+- b. La Commissione dello sport (Sportkommission) del Governo del Principato del Liechtenstein, che agisce per il tramite della sezione per lo sport (Stabsstelle für Sport), è l’istanza competente per l’attuazione di G+S in Liechtenstein (G+S L). Nei limiti in cui il presente Accordo non preveda disposizioni speciali, è parificata alle autorità cantonali ai sensi dell’articolo 7 capoverso 2 LPSpo.
 
-Ordinanza del Dipartimento federale dell’interno del 10 novembre 1980
-concernente Gioventù + Sport (O G + S), RS 415.31
+### 1.2 Organizzatori del Liechtenstein di offerte G+S e di offerte<br>della formazione dei quadri G+S
 
-–
+- a. Gli organizzatori di offerte G+S sono persone giuridiche di diritto pubblico o privato, in particolare federazioni o società sportive, federazioni o associazioni giovanili o scuole, costituite secondo il diritto del Liechtenstein e che hanno la sede nel Principato del Liechtenstein. È applicabile l’articolo 10 capoverso 2 OPSpo.
+- b. Gli organizzatori della formazione dei quadri G+S sono la sezione per lo sport e le federazioni sportive del Liechtenstein, a condizione che siano state incaricate dall’UFSPO della formazione dei quadri G+S.
 
-Direttive della Scuola federale dello sport di Macolin concernenti Gioventù
-+ Sport (nella versione del maggio 1994).
+### 1.3 Cooperazione nell’ambito dello svolgimento di offerte G+S
 
-2. Principato del Liechtenstein
+- a. Gli organizzatori di offerte G+S svizzeri e del Liechtenstein possono svolgere offerte G+S (corsi e campi con bambini e giovani) in Svizzera o nel Principato del Liechtenstein. G+S L può autorizzare organizzatori del Liechtenstein a svolgere all’estero offerte G+S cui partecipano in maggioranza bambini o giovani domiciliati nel Principato del Liechtenstein.
+- b. Lo svolgimento delle offerte G+S e i loro contenuti sono retti esclusivamente alle disposizioni del diritto svizzero sulla promozione dello sport e dalla documentazione e dal materiale didattico G+S.
+- c.
+  Possono partecipare alle offerte G+S di organizzatori svizzeri o del Liechtenstein bambini e giovani:
+  - – cittadini svizzeri o del Liechtenstein o cittadini stranieri domiciliati in Svizzera o nel Principato del Liechtenstein; e
+  - – che soddisfano gli altri requisiti di cui all’articolo 6 capoverso 3 LPSpo e all’articolo 4 OPSpo.
+- d. Non sussiste alcun diritto alla partecipazione a offerte G+S.
 
-4
+### 1.4 Cooperazione nell’ambito della formazione dei quadri
 
-–
+- a. Lo svolgimento di corsi e moduli della formazione dei quadri G+S è retto esclusivamente dalle disposizioni del diritto svizzero sulla promozione dello sport, dalla documentazione e dal materiale didattico G+S e dalle direttive dell’UFSPO.
+- b. Le offerte della formazione dei quadri G+S devono svolgersi in linea di principio in Svizzera o nel Liechtenstein. L’UFSPO può autorizzare lo svolgimento all’estero.
+- c. Possono partecipare ai corsi e ai moduli della formazione dei quadri i candidati di cui all’articolo 21 OPSpo. Non sussiste alcun diritto alla partecipazione a una formazione dei quadri G+S.
+- d. I riconoscimenti G+S ottenuti nell’ambito della formazione dei quadri G+S autorizzano a svolgere l’attività in Svizzera o nel Principato del Liechtenstein.
 
-Gesetz vom 23. Juli 1964 betreffend die Schaffung eines Sportbeirates
-(LGBL 1964 Nr. 33)
-(Legge del 23 luglio 1964 concernente la creazione di un Consiglio dello
-sport)
+### 1.5 Cooperazione nell’ambito di questioni riguardanti lo<br>sviluppo ulteriore, la pianificazione e lo svolgimento di <br>offerte G+S e la formazione dei quadri G+S
 
-–
+- a. L’UFSPO coinvolge la sezione per lo sport del Liechtenstein nella cooperazione con i Cantoni e le federazioni di cui all’articolo 31 OPSpo e promuove uno scambio regolare di informazioni e di esperienze.
+- b. L’UFSPO mette a disposizione di G+S L materiale pubblicitario.
 
-Verordnung vom 14. September 1964 über den Sportbeirat der fürstlichen
-Regierung (LGBL 1964 Nr. 37)
-(Ordinanza del 14 settembre 1964 concernente il Consiglio dello sport del
-Governo del Principato)
+## 2. Contributi e altre prestazioni
 
-–
+### 2.1 Principio
 
-Verordnung vom 7. Juli 1992 betreffend die Abänderung der Verordnung
-über den Sportbeirat der Regierung (LGBL 1992 Nr. 64)
-(Ordinanza del 7 luglio 1992 concernente la modificazione dell’Ordinanza
-concernente il Consiglio dello sport del Governo del Principato)
+- a. Agli organizzatori di offerte G+S nei due Paesi sono versati contributi sulla base degli stessi principi.
+- b. G+S L stabilisce autonomamente i tassi di contribuzione per le offerte G+S svolte da organizzatori con sede nel Principato del Liechtenstein. Questi tassi possono differire da quelli previsti in Svizzera.
+- c. L’UFSPO calcola i contributi agli organizzatori del Liechtenstein sulla base dei tassi di contribuzione stabiliti da G+S L. Il versamento dei contributi avviene tramite G+S L.
+- d. G+S L versa contributi alla formazione dei quadri G+S svolta da organizzatori del Liechtenstein sulla base di un sistema di contribuzione autonomo.
 
-Nuovo testo giusta l’emendamento entrato in vigore il 1° gen. 1995 (RU 1996 1038).
+### 2.2 Stampati e ausili didattici
 
-3
+L’UFSPO mette a disposizione degli organizzatori del Liechtenstein stampati e ausili didattici dietro pagamento di un emolumento. L’importo di questo emolumento è calcolato sulla base dell’OEm UFSPO.
 
-0.415.951.41
+### 2.3 Materiale G+S e alloggi
 
-Scuola
+L’impiego di materiale G+S e l’uso di alloggi da parte di organizzatori del Liechtenstein sono retti dalle medesime disposizioni applicabili agli organizzatori svizzeri.
 
-Allegato II5
+### 2.4 Buoni viaggio a prezzo ridotto per la formazione dei quadri
 
-Struttura, organizzazione e prestazioni di Gioventù + Sport
-(G + S)
-(Stato il 1° gennaio 1995)
-1. Direzione e commissioni consultive di G + S
-(O G + S art. 2 e 35)
-L’Ufficio G + S del Liechtenstein (chiamato di seguito ufficio G + S L) è membro a
-parte intera della conferenza dei capi degli uffici cantonali G + S. I rappresentanti
-della Scuola federale dello sport di Macolin (SFSM) e dell’ufficio G + S L si riuniscono almeno una volta all’anno. Le federazioni del Liechtenstein interessate
-saranno invitate alla conferenza dei delegati G + S delle federazioni.
-Esperti del Liechtenstein possono essere ammessi nelle commissioni di disciplina
-sportiva.
-2. Riconoscimento e assunzione di quadri superiori e di monitori
-(O G + S art. 19 e 25–27)
-Gli svizzeri e i liechtensteinesi, come pure gli stranieri domiciliati in uno dei due
-Paesi, possono essere assunti come consulenti, formatori, esperti o monitori G + S in
-Svizzera e nel Principato del Liechtenstein, a condizione che soddisfino le esigenze
-stabilite nelle direttive della SFSM. È fatta salva la regolamentazione fissata per i
-frontalieri che lavorano in uno dei due Paesi.
-3. Partecipanti
-(LF art. 7 cpv. 1; O LF art. 156)
-Le ragazze e i ragazzi di nazionalità svizzera o del Liechtenstein, nonché gli stranieri
-domiciliati in uno dei due Paesi, possono partecipare alle attività G + S organizzate
-in Svizzera e nel Liechtenstein, a partire dal 1° gennaio dell’anno in cui compiono
-10 anni fino al 31 dicembre dell’anno in cui compiono 20 anni.
-4. Territorialità
-(O LF art. 18 cpv. 37)
-Le organizzazioni svizzere e del Liechtenstein possono organizzare liberamente le
-attività di G + S nei due Paesi (v. n. 6). L’ufficio G + S L può autorizzare attività
-all’estero.
+L’UFSPO fornisce a tutti i partecipanti ai corsi e ai moduli della formazione dei quadri residenti in Svizzera, indipendentemente dalla loro nazionalità, buoni a prezzo ridotto per il viaggio di andata e ritorno fra il loro domicilio in Svizzera e la sede del corso. L’UFSPO e G+S L possono concordare che l’UFSPO, dietro rimborso completo da parte di G+S L, fornisca detti buoni viaggio anche ai partecipanti domiciliati nel Principato del Liechtenstein.
 
-5
-6
-7
+### 2.5 Indennità per perdita di guadagno
 
-4
+Ai cittadini del Liechtenstein non domiciliati in Svizzera non sono corrisposte indennità per perdita di guadagno per la partecipazione a corsi e moduli della formazione dei quadri.
 
-Nuovo testo giusta l’emendamento entrato in vigore il 1° gen. 1995 (RU 1996 1038).
-Ora: art. 13 cpv. 1 dell’O del 21 ott. 1987 sul promovimento della ginnastica e dello sport
-(RS 415.01)
-Ora: art. 5a O G + S (RS 415.31)
+## 3. Organizzazione / Amministrazione
 
-Gioventù e Sport – Acc. con il Liechtenstein
+### 3.1 Annuncio delle offerte G+S
 
-0.415.951.41
+- a. Le offerte G+S nonché i corsi e i moduli della formazione dei quadri sono gestiti nel sistema nazionale d’informazione per lo sport (SIS).
+- b. A G+S L è concesso l’accesso elettronico al SIS in virtù dell’articolo 11 capoverso 1 lettera b LSISpo.
 
-5. Corsi di formazione e di perfezionamento per quadri superiori e per monitori
-(O G + S art. 14–33)
-I corsi di formazione e di perfezionamento per i quadri superiori e per i monitori dei
-due Paesi sono organizzati:
-–
+### 3.2 Autorizzazione delle offerte G+S
 
-presso la SFSM
+G+S L verifica e autorizza le offerte G+S degli organizzatori del Liechtenstein indirizzate ai gruppi di utilizzatori (GU) 1, 2, 3 e 5 nonché le offerte G+S dei Comuni del Liechtenstein indirizzate al GU 4 (art. 22 cpv. 5 lett. a OPSpo).
 
-–
+### 3.3 Conteggio delle offerte G+S
 
-dagli uffici cantonali G + S e dall’Ufficio G + S L
+- a. G+S L controlla la documentazione per il conteggio delle offerte G+S che ha autorizzato e la trasmette per via elettronica all’UFSPO tramite il SIS.
+- b. L’UFSPO controlla i conteggi trasmessi e calcola i contributi cui gli organizzatori hanno diritto. In base al calcolo dell’UFSPO, G+S L versa i contributi agli organizzatori del Liechtenstein.
+- c. La verifica dei dati su cui si basano i conteggi è di competenza del Principato del Liechtenstein. L’UFSPO può essere consultato in merito.
+- d. L’UFSPO effettua il rilevamento statistico delle offerte G+S come anche dei corsi e dei moduli della formazione dei quadri G+S.
 
-–
+Allegato III
 
-dalle federazioni svizzere e del Liechtenstein o da altre istituzioni autorizzate
-a formare monitori G + S.
+# Compensazione delle prestazioni
 
-Detti corsi sono organizzati conformemente alle direttive della SFSM.
-6. Formazione degli adolescenti
-(O G + S art. 6–13)
-I partecipanti sono formati nei due Paesi (v. n. 3) nell’ambito:
-–
+(Stato 13 febbraio 2015)
 
-di corsi di disciplina sportiva
+## 1. In generale
 
-–
+Le prestazioni accordate dalla Svizzera al Principato del Liechtenstein nell’ambito della cooperazione in G+S sono compensate secondo le presenti disposizioni.
 
-di prove sportive G + S.
+## 2. Spese amministrative
 
-7. Assistenza
-(O G + S art. 5 cpv. 2)
-7.1
+### 2.1 Principio
 
-Consulenti svizzeri e del Liechtenstein sono assunti nei due Paesi per aiutare
-e sorvegliare i monitori che organizzano le attività G + S.
+Il Principato del Liechtenstein partecipa alle spese amministrative sostenute dalla Confederazione Svizzera riguardo a G+S.
 
-7.2
+### 2.2 Base di calcolo
 
-Un rapporto dev’essere presentato all’ufficio che ha ordinato di curare l’attività G + S.
+- a.
+  Le spese amministrative della Confederazione Svizzera sono riportate nella contabilità analitica a costi integrati dell’UFSPO. Nella fattispecie si tratta essenzialmente di spese per:
+  - – i salari e gli oneri salariali accessori per i collaboratori G+S;
+  - – i posti di lavoro, inclusi la partecipazione alle spese di esercizio e alle spese generali (*overhead*);
+  - – la banca dati nazionale per lo sport;
+  - – la gestione del materiale G+S.
+- b. La partecipazione alle spese è ricalcolata ogni anno sulla base del conto delle spese amministrative dell’UFSPO dell’anno precedente.
+- c. La partecipazione del Principato del Liechtenstein alle spese è proporzionale al numero di bambini e giovani in età G+S (5–20 anni) nei due Paesi. Per il calcolo fanno stato i rilevamenti statistici a fine 2011: 1 341 298 per la Svizzera, 6471 per il Liechtenstein, ciò che corrisponde a una proporzione pari a 207,27:1.
+- d. La proporzione è ridefinita ogni 5 anni, per la prima volta nel 2018, sulla base del censimento della popolazione del 2016.
 
-7.3
+### 2.3 Emolumenti per la banca dati nazionale
 
-I rapporti annuali dei consulenti che hanno curato le attività G + S svizzere o
-liechtensteinesi sono inviati all’Ufficio G + S L e agli uffici cantonali G + S
-interessati; questi uffici trasmettono una copia dei rapporti alla SFSM.
+L’emolumento di cui all’articolo 21 OSISpo è dedotto dalla partecipazione alle spese amministrative di cui all’articolo 2.2.
 
-8. Prestazioni finanziarie
-(O G + S art. 39 e 42, incluso l’allegato)
-8.1
+## 3. Spese per la formazione dei quadri
 
-Principio
-Nei due Paesi vengono corrisposti per G + S gli stessi contributi e indennità.
+### 3.1 Principio
 
-8.2
+Il Principato del Liechtenstein indennizza la Confederazione Svizzera per:
 
-Non è accordato il sussidio per l’incoraggiamento di G + S (O G + S art. 40).
+- a. partecipanti a corsi e moduli della formazione dei quadri G+S domiciliati nel Principato del Liechtenstein; e
+- b. partecipanti stranieri (cittadini né svizzeri né del Liechtenstein) a corsi e moduli della formazione dei quadri G+S ammessi alla formazione dei quadri G+S in virtù dell’articolo 21 capoverso 1 OPPSpo in quanto esercitano regolarmente un’attività per un organizzatore del Liechtenstein di offerte G+S o di offerte della formazione dei quadri G+S.
 
-8.3
+### 3.2 Corsi e moduli soggetti all’indennizzo
 
-Commissioni consultive (O G + S, allegato n. 1 e 10)
-I rappresentanti del Liechtenstein nelle commissioni consultive di G + S
-sono indennizzati dalla Svizzera.
+L’indennizzo è dovuto per la partecipazione a corsi e moduli della formazione dei quadri G+S:
 
-8.4
+- a. svolti dall’UFSPO; o
+- b. sostenuti dall’UFSPO con contributi di cui all’articolo 50 OPPSpo.
 
-Indennità per perdita di guadagno (O G + S, allegato n. 6.2 e 7.3)
-Le persone domiciliate in Svizzera che partecipano a corsi di formazione o
-di perfezionamento G + S per quadri superiori e monitori nel Liechtenstein
-hanno diritto all’indennità per perdita di guadagno come se frequentassero
-corsi organizzati in Svizzera. Questa regolamentazione si fonda sulle dispo5
+### 3.3 Ammontare
 
-0.415.951.41
+L’indennità ammonta a:
 
-Scuola
+- a. 50 franchi per giorno di formazione per ogni partecipante a corsi di formazione o moduli di perfezionamento per monitori G+S e coach G+S.
+- b. 100 franchi per giorno di formazione per ogni partecipante a corsi per esperti G+S o a moduli di perfezionamento per esperti G+S.
+- c. oltre a quanto previsto alle lettere a. e b.: 44 franchi per giorno di formazione per ogni partecipante a corsi o moduli della formazione dei quadri G+S in cui sono impiegate guide di montagna ai sensi dell’articolo 48 OPPSpo.
 
-sizioni dell’articolo 1 capoverso 3 dell’ordinamento dell’indennità di perdita
-di guadagno8, le quali precisano che l’indennità è versata alle persone che
-partecipano a corsi federali o cantonali di formazione e di perfezionamento
-per i quadri superiori e i monitori. Le condizioni che permettono di ottenere
-detta indennità sono soddisfatte, dato che i corsi del Liechtenstein sostituiscono, per le persone menzionate, i corsi federali o cantonali e sono loro
-parificati.
-Per contro, le persone domiciliate nel Liechtenstein che partecipano in Svizzera a corsi di formazione e di perfezionamento G + S per i quadri superiori
-e i monitori non hanno diritto all’indennità per perdita di guadagno surriferita. In virtù del principio di cui sopra, esse sono indennizzate conformemente alle disposizioni del Liechtenstein.
-8.5
+### 3.4 Riduzione
 
-Formazione degli adolescenti (O G + S, allegato n. 2–4)
-L’ufficio G + S L trasmette i documenti contabili dei corsi di disciplina
-sportiva e delle prove sportive G + S da lui autorizzati alla SFSM; questa li
-controlla prima di inviarli al centro di calcolo dell’Amministrazione generale
-della Confederazione, il quale calcola le indennità e procede alla registrazione dei dati destinati alle statistiche. I documenti contabili e i risultati sono
-rinviati all’ufficio G + S L che verserà le indennità e i sussidi.
+L’importo dell’indennizzo si riduce della somma corrispondente alle persone domiciliate in Svizzera che partecipano a corsi o moduli svolti dagli organizzatori della formazione dei quadri G+S del Liechtenstein.
 
-8.6
-
-Indennizzo dei consulenti (O G + S, allegato n. 4 e 5)
-Ognuno dei due Paesi indennizza i suoi consulenti sulla scorta dei pertinenti
-rapporti.
-
-9. Altre prestazioni
-9.1
-
-Abrogato
-
-9.2
-
-Abrogato
-
-9.3
-
-Assicurazione di responsabilità civile (LF art. 9 cpv. 3 e O G + S art. 51)
-La conclusione di un’assicurazione di responsabilità civile per gli adolescenti, i quadri superiori e i monitori è affare dell’ufficio G + S L.
-
-9.4
-
-Esami medici (O G + S art. 43)
-L’ufficio G + S L regola esso stesso le questioni d’autorizzazione e
-d’indennizzo degli esami medici organizzati nel Liechtenstein per i quadri
-superiori, i monitori e i partecipanti.
-
-9.5
-
-Materiale (O + S art. 44)
-
-9.5.1
-
-La Svizzera presta il materiale G + S per le attività G + S tenute da organizzazioni del Liechtenstein.
-
-8
-
-6
-
-RS 834.1
-
-Gioventù e Sport – Acc. con il Liechtenstein
-
-0.415.951.41
-
-9.5.2
-
-L’ufficio G + S L non può assumere la gestione del materiale G + S dato in
-prestito. Il materiale destinato al Liechtenstein è fornito, di regola, dall’arsenale federale di Mels.
-
-9.5.3
-
-Il materiale dato in prestito a G + S è trasportato franco dall’arsenale svizzero di fornitura fino al luogo del corso nel Liechtenstein o in Svizzera e
-ritorno.
-
-9.5.4
-
-L’Ufficio federale di topografia presta le carte topografiche e fornisce, dietro
-pagamento, estratti di carte per le attività G + S organizzate nel Liechtenstein. Per il rinvio delle carte devono essere pagate le spese di porto.
-
-9.6
-
-Trasporto di persone (O G + S art. 45)
-La consegna di buoni G + S ai partecipanti ai corsi di formazione e di perfezionamento per i quadri superiori e i monitori è regolata nel modo seguente:
-I liechtensteinesi hanno parimente diritto al buono G + S, se partecipano a
-un’attività autorizzata da un’organizzazione svizzera (eccezion fatta per i
-corsi della SFSM).
-Nel caso di attività autorizzate dall’ufficio G + S L, il buono G + S è consegnato unicamente agli svizzeri, ai liechtenstenesi e altri stranieri domiciliati
-in Svizzera.
-
-9.7
-
-Veicoli a motore (O G + S art. 46)
-Per le attività G + S nel Liechtenstein non possono essere prestati veicoli a
-motore militari.
-
-9.8
-
-Abrogato
-
-9.9
-
-Alloggio (O G + S art. 48)
-Il Dipartimento militare federale (Stato maggiore dell’aggruppamento dell’istruzione9) accorda gli stessi vantaggi alle organizzazioni G + S del Liechtenstein come alle organizzazioni G + S della Svizzera.
-
-9.10
-
-Fornitura di viveri (O G + S art. 49)
-Il Dipartimento militare federale (Commissariato centrale di guerra10) accorda gli stessi vantaggi alle organizzazioni G + S del Liechtenstein come alle
-organizzazioni G + S della Svizzera. Le spese di porto sono fatturate alle
-organizzazioni.
-
-9.11
-
-Supporti audiovisivi e libri
-La SFSM mette a disposizione degli utenti del Liechtenstein supporti audiovisivi e libri a titolo gratuito. Per il rinvio del materiale devono essere pagate
-le spese di porto.
-
-9
-10
-
-Dal 1° gen. 1996 (Gruppo della condotta dell’istruzione).
-Dal 1996 (Ufficio federale delle intendenze delle forze terrestri).
-
-7
-
-0.415.951.41
-
-Scuola
-
-10. Documenti e insegne
-La Svizzera mette a disposizione del Liechtenstein tutti gli stampati e le insegne utilizzati per la formazione e l’organizzazione in seno a G + S, compreso il materiale di
-propaganda.
-11. Compensazione delle prestazioni
-La compensazione finanziaria delle prestazioni per G + S tra il Liechtenstein e la
-Svizzera è disciplinata nell’allegato III.
-12. Amministrazione
-L’ufficio G + S L è responsabile dei compiti amministrativi nei confronti della
-SFSM. Esso provvede a fornire i documenti necessari alla compilazione dei conti
-(O G + S art. 54 cpv. 1 e 2 lett. a e b).
-Il controllo finanziario è affare del Principato del Liechtenstein (O G + S art. 53). È
-possibile consultare la SFSM.
-
-8
-
-Gioventù e Sport – Acc. con il Liechtenstein
-
-0.415.951.41
-Allegato III11
-
-Compensazione delle prestazioni di Gioventù + Sport (G + S)
-(Stato il 1° gennaio 1995)
-1. In generale
-Le prestazioni accordate reciprocamente dalla Svizzera e dal Liechtenstein nell’ambito della loro collaborazione in G + S sono compensate secondo le presenti disposizioni. Le convenzioni stabilite nell’accordo e nell’allegato II in merito alla struttura,
-all’organizzazione e all’entità delle prestazioni sono determinanti al riguardo.
-2. Base di calcolo
-Gli importi destinati a coprire le spese sono stati calcolati in base alle seguenti indicazioni:
-–
-
-prestazioni secondo l’ordinanza del 10 novembre 1980 concernente Gioventù+Sport (O G + S), RS 415.31
-
-–
-
-ordinanza del DMF del 10 gennaio 1991 su le tasse e gli emolumenti per
-prestazioni
-
-–
-
-proporzione degli adolescenti in età d’essere ammessi a G + S in Svizzera
-(611 507) e nel Liechtenstein (3898 giovani in età tra i 10 e i 20 anni):
-157:1
-(conformemente ai dati dell’Ufficio federale di statistica, fine 1990)
-
-–
-
-rapporto d’attività e conteggio annuale della SFSM (1990).
-
-3. Indennità forfettaria per prestazioni della Svizzera accordate al Liechtenstein nell’ambito di G + S
-L’indennità forfettaria è verificata in occasione di cambiamenti strutturali, ma almeno ogni 10 anni e aggiornata conformemente alle spese effettive. La Svizzera presenta la fattura per l’indennizzo forfettario delle sue prestazioni accordate al Liechtenstein nel quadro di G + S, il 31 dicembre.
-
-11
-
-Nuovo testo giusta l’emendamento entrato in vigore il 1° gen. 1995 (RU 1996 1038).
-
-9
-
-0.415.951.41
-3.1
-
-3.2
-
-3.3
-
-3.4
-
-3.5
-
-Direzione generale di G + S
-Spese del personale della SFSM,
-1000 000 di franchi l’anno
-Indennità
-
-6 370.–
-
-Direzione delle discipline sportive
-34 discipline; salari: 1 400 000 franchi l’anno
-Indennità
-
-8 920.–
-
-Conteggi dei corsi di disciplina sportiva e
-delle prove di tenacia, compresa la statistica
-(v. allegato II, n. 6 e 8.5)
-All’anno, 200 attività a fr. 6.–
-
-1 200.–
-
-Alloggio (v. allegato II, n. 9.9)
-All’anno, 200 pernottamenti a fr. 2/notte
-Spese di fatturazione
-
-Supporti audiovisivi e libri
-(v. allegato II, n. 9.11)
-gratis
-
-3.7
-
-Materiale in prestito
-(v. allegato II, n. 9.5)
-All’anno:
-– Sostituzioni e acquisti
-(in totale fr. 1 027 500)
-– Spese per personale e salari
-(10 operai a fr. 63 000 ognuno)
-(totale fr. 630 000)
-– 20 invii a fr. 40.–
-– prestito di carte topografiche
-(partecipazioni alle spese globali
-per tutta la Svizzera)
-(totale fr. 300 000)
-Documenti e insegne
-(v. allegato II, n. 10)
-All’anno partecipazione alle spese
-per materiale didattico e stampati
-(totale fr. 883 000)
-
-Indennità forfettaria annuale
-
-10
-
-Fr.
-
-400.–
-200.–
-
-Fornitura di derrate alimentari
-(v. allegato II, n. 9.10)
-All’anno, 6 ore di lavoro a fr. 75.– l’ora
-
-3.6
-
-3.8
-
-Scuola
-
-600.–
-
-450.–
-
-6540.–
-4010.–
-800.–
-
-1910.–
-
-13 260.–
-
-5 620.–
-36 420.–
-
-Gioventù e Sport – Acc. con il Liechtenstein
-
-0.415.951.41
-
-4. Indennizzo per i corsi di formazione e di perfezionamento
-dei quadri superiori e dei monitori
-(O G + S, art. 14, 20 e 25–28)
-4.1
-4.1.1
-
-Corsi alla SFSM
-La Svizzera fattura all’ufficio G + S L, ogni anno in data 31 dicembre, le
-spese incorse durante i 12 mesi precedenti in seguito alla partecipazione di
-liechtensteinesi ai corsi G + S della SFSM, applicando i tassi forfettari
-seguenti (per giorno e per partecipante):
-Fr.
-
-Corsi di formazione e perfezionamento per quadri e monitori
-di tutte le categorie:
-– nelle discipline alpinismo, curling, disco su ghiaccio, pattinaggio, canottaggio, vela, sci, sci-escursionismo, squash
-– nelle altre discipline sportive
-4.1.2
-
-L’importo globale giornaliero secondo il numero 4.1.1 comprende:
-– partecipazione alle spese di vitto e alloggio, in ragione di fr. 30.–
-al giorno
-– spese del capo-corso di fr. 20.– al giorno
-– spese di corso supplementari nelle discipline sportive particolarmente
-dispendiose per l’infrastruttura di corso di fr. 10.– al giorno
-
-4.2
-
-Corsi degli uffici cantonali G + S
-
-60.–
-50.–
-
-Gli uffici cantonali G + S presentano periodicamente all’ufficio G + S L
-le loro fatture concernenti le spese occasionate da partecipanti del
-Liechtenstein:
-– Spese di viaggio
-Le spese effettive di viaggio dalla stazione di Buchs al luogo del corso
-e ritorno in seconda classe a metà prezzo, rimborsate durante il corso.
-– Indennità giornaliere
-– Corsi centrali: fr. 20.– al giorno per partecipante
-– Altri corsi: niente.
-– Spese di alloggio
-Secondo le spese effettive.
-– Spese di sussistenza
-Secondo le spese effettive.
-– Spese della direzione del corso
-– fr. 10.– al giorno per partecipante
-– fr. 20.– al giorno per partecipante a un corso d’alpinismo o di sci
-escursionismo.
-– Spese particolari
-Secondo le spese effettive (trasporti, locazione della pista di pattinaggio,
-ecc.).
-
-11
-
-0.415.951.41
-
-4.3
-
-Scuola
-
-Corsi di federazioni svizzere e di altre istituzioni
-La SFSM fattura all’ufficio G + S L, ogni anno in data 31 dicembre, i sussidi
-versati alle federazioni per i partecipanti del Liechtenstein, che ammontano a
-fr. 20.– al giorno per partecipante.
-
-4.4
-
-Corsi dell’ufficio G + S L
-– L’ufficio G + S L invia periodicamente tutte le liste di qualificazione alla
-SFSM. In base a queste liste, la SFSM versa all’ufficio G + S L
-l’indennità stabilita nell’ordinanza (allegato n. 7) per i partecipanti domiciliati in Svizzera.
-– L’ufficio G + S L fattura regolarmente ai Cantoni la parte di spese ch’essi
-devono assumere.
-
-4.5
-
-Manuali del monitore
-In tutti i corsi, i partecipanti che ricevono manuali del monitore devono
-pagare direttamente l’importo di fr. 10.– per esemplare (sci: fr. 30.– sci di
-fondo: fr. 20.–).
-Nei corsi svizzeri, l’importo corrispondente è detotto dai sussidi federali. Per
-i corsi del Liechtenstein, la SFSM presenta la fattura all’ufficio G + S L.
-
-12
+[^1]: RU 1982 442
+[^2]: Non pubblicate nella RU.

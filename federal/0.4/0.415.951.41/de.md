@@ -4,650 +4,239 @@ sr: "0.415.951.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/443_443_443"
 title: "Abkommen vom 8. April 1981 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Zusammenarbeit auf dem Gebiet von «Jugend und Sport» (mit Anlagen)"
 lang: "de"
-version: "1995-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/443_443_443/19950101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-443_443_443-19950101-de-pdf-a.pdf"
-format: "pdf"
+version: "2015-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/443_443_443/20150213/de/xml/fedlex-data-admin-ch-eli-cc-1982-443_443_443-20150213-de-xml-6.xml"
+format: "akn"
 ---
+
+0.415.951.41
+
+AS **1982** 443; BBl **1981** II 802
 
 Originaltext
 
-0.415.951.41
+Abkommen <br>zwischen der Schweizerischen Eidgenossenschaft <br>und dem Fürstentum Liechtenstein über die <br>Zusammenarbeit auf dem Gebiet von «Jugend und Sport»
 
-Abkommen
-zwischen der Schweizerischen Eidgenossenschaft
-und dem Fürstentum Liechtenstein über die
-Zusammenarbeit auf dem Gebiet von «Jugend und Sport»
-Abgeschlossen am 8. April 1981
-Von der Bundesversammlung genehmigt am 15. Dezember 19811
-Ratifikationsurkunden ausgetauscht am 9. März 1982
-In Kraft getreten am 8. April 1982
+Abgeschlossen am 8. April 1981 <br>Von der Bundesversammlung genehmigt am 15. Dezember 1981[^1] <br>Ratifikationsurkunden ausgetauscht am 9. März 1982 <br>In Kraft getreten am 8. April 1982
 
-Die Schweizerische Eidgenossenschaft
-und
-das Fürstentum Liechtenstein
+(Stand am 13. Februar 2015)
+
+Die Schweizerische Eidgenossenschaft <br>und <br>das Fürstentum Liechtenstein
+
 sind wie folgt übereingekommen:
-Art. 1
-Die Schweizerische Eidgenossenschaft stellt dem Fürstentum Liechtenstein ihre
-Organisation für «Jugend und Sport» einschliesslich aller Leistungen gegen finanzielle Abgeltung des Aufwandes zur Verfügung.
-Art. 2
-Die schweizerischen und die liechtensteinischen Rechtsgrundlagen über «Jugend
-und Sport» sind in der Anlage I zu diesem Abkommen aufgeführt. Änderungen und
-Ergänzungen werden gegenseitig auf dem diplomatischen Weg notifiziert.
-Art. 3
-1 Die für die Durchführung von «Jugend und Sport» zuständigen Stellen sind:
 
-in der Schweiz die Eidgenössische Turn- und Sportschule, im Fürstentum
-Liechtenstein der Sportbeirat der Fürstlichen Regierung.
-2 Die beiden Stellen verkehren direkt miteinander.
+###### Art. 1
 
-Art. 4
-1 Das
+Die Schweizerische Eidgenossenschaft stellt dem Fürstentum Liechtenstein ihre Organisation für «Jugend und Sport» einschliesslich aller Leistungen gegen finanzielle Abgeltung des Aufwandes zur Verfügung.
 
-Fürstentum Liechtenstein nimmt an «Jugend und Sport» im Rahmen der
-Bestimmungen der Anlage II zu diesem Abkommen teil.
+###### Art. 2
 
-2 Die von der Schweizerischen Eidgenossenschaft erbrachten Leistungen werden
+Die schweizerischen und die liechtensteinischen Rechtsgrundlagen über «Jugend und Sport» sind in der Anlage I zu diesem Abkommen aufgeführt. Änderungen und Ergänzungen werden gegenseitig auf dem diplomatischen Weg notifiziert.
 
-vom Fürstentum Liechtenstein jährlich nach effektivem Aufwand gemäss den
-Bestimmungen der Anlage III zu diesem Abkommen abgegolten.
-AS 1982 443; BBl 1981 II 802
-1
-AS 1982 442
+###### Art. 3
 
-1
+<sup>1</sup>
 
-0.415.951.41
+Die für die Durchführung von «Jugend und Sport» zuständigen Stellen sind:
 
-Schule
+- in der Schweiz die Eidgenössische Turn‑ und Sportschule, im Fürstentum Liechtenstein der Sportbeirat der Fürstlichen Regierung.
 
-3 Die Anlagen II und III können im gegenseitigen Einvernehmen des Schweizeri-
+<sup>2</sup> Die beiden Stellen verkehren direkt miteinander.
 
-schen Bundesrates und der Regierung des Fürstentums Liechtenstein abgeändert und
-ergänzt werden.
-Art. 5
-Jeder der beiden Staaten kann dieses Abkommen jederzeit schriftlich kündigen. Es
-tritt sechs Monate nach dem Datum der Kündigung ausser Kraft.
-Art. 6
-1 Dieses Abkommen soll ratifiziert und die Ratifikationsurkunden sollen so bald als
+###### Art. 4
 
-möglich in Bern ausgetauscht werden.
-2 Dieses Abkommen tritt am dreissigsten Tag nach Austausch der Ratifikations-
+<sup>1</sup> Das Fürstentum Liechtenstein nimmt an «Jugend und Sport» im Rahmen der Bestimmungen der Anlage II zu diesem Abkommen teil.
 
-urkunden in Kraft.
-3 Mit dem Inkrafttreten dieses Abkommens werden alle früheren Vereinbarungen
+<sup>2</sup> Die von der Schweizerischen Eidgenossenschaft erbrachten Leistungen werden vom Fürstentum Liechtenstein jährlich nach effektivem Aufwand gemäss den Bestimmungen der Anlage III zu diesem Abkommen abgegolten.
 
-zwischen den beiden Staaten über die Zusammenarbeit auf dem Gebiet von «Jugend
-und Sport», insbesondere der Notenwechsel vom 8. Juli 19772, aufgehoben.
-Zu Urkund dessen haben die Bevollmächtigten der beiden Staaten dieses Abkommen
-unterzeichnet.
+<sup>3</sup> Die Anlagen II und III können im gegenseitigen Einvernehmen des Schweizerischen Bundesrates und der Regierung des Fürstentums Liechtenstein abgeändert und ergänzt werden.
+
+###### Art. 5
+
+Jeder der beiden Staaten kann dieses Abkommen jederzeit schriftlich kündigen. Es tritt sechs Monate nach dem Datum der Kündigung ausser Kraft.
+
+###### Art. 6
+
+<sup>1</sup> Dieses Abkommen soll ratifiziert und die Ratifikationsurkunden sollen so bald als möglich in Bern ausgetauscht werden.
+
+<sup>2</sup> Dieses Abkommen tritt am dreissigsten Tag nach Austausch der Ratifikationsurkunden in Kraft.
+
+<sup>3</sup> Mit dem Inkrafttreten dieses Abkommens werden alle früheren Vereinbarungen zwischen den beiden Staaten über die Zusammenarbeit auf dem Gebiet von «Jugend und Sport», insbesondere der Notenwechsel vom 8. Juli 1977[^2], aufgehoben.
+
+*Zu Urkund dessen* haben die Bevollmächtigten der beiden Staaten dieses Abkommen unterzeichnet.
+
 Geschehen in Bern, am 8. April 1981.
 
-Für die
-Schweizerische Eidgenossenschaft:
+| Für die <br>Schweizerische Eidgenossenschaft: Diez | Für das <br>Fürstentum Liechtenstein: Prinz Heinrich von Liechtenstein |
+|---|---|
 
-Für das
-Fürstentum Liechtenstein:
+Anlage I
 
-Diez
+# Schweizerische und Liechtensteinische Rechtsgrundlagen <br>über Jugend und Sport (J+S)
 
-Prinz Heinrich von Liechtenstein
+(Stand 13. Februar 2015)
 
-2
+## 1. Schweizerische Eidgenossenschaft
 
-2
+- – Bundesgesetz vom 17. Juni 2011 über die Förderung von Sport und Bewegung (Sportförderungsgesetz, SpoFöG), SR *415.0*
+- – Verordnung vom 23. Mai 2012 über die Förderung von Sport und Bewegung (Sportförderungsverordnung, SpoFöV), SR *415.01*
+- – Verordnung des VBS vom 25. Mai 2012 über Sportförderungsprogramme und -projekte (VSpoFöp), SR *415.011*
+- – Verordnung des BASPO vom 12. Juli 2012 über «Jugend und Sport» (J+S-V BASPO), SR *415.011.2*
+- – Verordnung des VBS vom 14. September 2012 über die Gebühren des Bundesamtes für Sport (GebV-BASPO), SR *415.013*
+- – Bundesgesetz vom 17. Juni 2011 über die Informationssysteme des Bundes im Bereich Sport (IBSG), SR *415.1*
+- – Verordnung vom 5. September 2012 über die Informationssysteme des Bundes im Bereich Sport (IBSV), SR *415.11*
+- – Bundesgesetz vom 25. September 1952 über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG), SR *834.1*
+- – Verordnung vom 24. November 2004 zum Erwerbsersatzgesetz (EOV), SR *834.11*
+- – Weisung Kaderbildung Jugend + Sport des Bundesamts für Sport BASPO in Magglingen
 
-In der AS nicht veröffentlicht.
+## 2. Fürstentum Liechtenstein
 
-«Jugend und Sport» – Abkommen mit Liechtenstein
+- – Sportgesetz vom 16. Dezember 1999 (LGBL 2000 Nr. 52)
+- – Verordnung vom 4. Juli 2000 über den Spitzen- und Leistungssport (LGBL 2000 Nr. 148)
+- – Verordnung vom 4. Juli 2000 über den Schulsport, «Jugend und Sport» und den Breiten-, Behinderten- und Seniorensport (LGBL 2000 Nr. 149)
 
-0.415.951.41
-Anlage I3
+Anlage II
 
-Schweizerische und Liechtensteinische Rechtsgrundlagen
-über Jugend und Sport (J + S)
-(Stand 1. Januar 1995)
-1. Schweizerische Eidgenossenschaft
-–
+# Teilnahme am Programm Jugend und Sport (J+S)
 
-Bundesgesetz vom 17. März 1972 über die Förderung von Turnen und Sport
-(Artikel 7–9), SR 415.0
+(Stand 13. Februar 2015)
 
-–
+## 1. Zusammenarbeit
 
-Verordnung vom 21. Oktober 1987 über die Förderung von Turnen und
-Sport (Artikel 10–23), SR 415.01, AS 1995 1392
+### 1.1 Allgemein
 
-–
+- a. Das Fürstentum Liechtenstein nimmt am Programm J+S (J+S) teil. Die Teilnahme des Fürstentums Liechtenstein an J+S richtet sich nach den Bestimmungen des schweizerischen Sportförderungsrechts, namentlich den Rechtsgrundlagen nach Anlage I sowie den J+S-Ausbildungsunterlagen und ‑Dokumentationen, sofern nachfolgend nicht etwas anderes vereinbart wird.
+- b. Die Sportkommission der Regierung des Fürstentums Liechtenstein, handelnd durch die Stabsstelle für Sport, ist die zuständige Stelle für die Durchführung von J+S in Liechtenstein (J+S L). Soweit das vorliegende Abkommen keine besonderen Bestimmungen enthält, ist sie den kantonalen Behörden im Sinne von Artikel 7 Absatz 2 SpoFöG gleichgestellt.
 
-Verordnung des EDI vom 10. November 1980 über Jugend + Sport (J + SV),
-SR 415.31, AS 1995 1402
+### 1.2 Liechtensteinische Organisatoren von J+S Angeboten und <br>von Angeboten der J+S-Kaderbildung
 
-–
+- a. Organisatoren von J+S-Angeboten sind juristische Personen des privaten oder öffentlichen Rechts, insbesondere Sportverbände, Sportvereine, Jugendverbände, Jugendvereine oder Schulen, die nach liechtensteinischem Recht konstituiert sind und ihren Sitz im Fürstentum Liechtenstein haben. Artikel 10 Absatz 2 SpoFöV ist anwendbar.
+- b. Organisatoren von Angeboten der J+S-Kaderbildung sind die Stabsstelle für Sport sowie liechtensteinische Sportverbände, soweit sie vom BASPO mit der J+S-Kaderbildung betraut worden sind.
 
-Weisungen der Eidgenössischen Sportschule Magglingen über Jugend +
-Sport
-(in der Fassung vom Mai 1994)
+### 1.3 Zusammenarbeit bei der Durchführung von J+S-Angeboten
 
-2. Fürstentum Liechtenstein
+- a. Schweizerische und liechtensteinische Organisatoren von J+S-Angeboten können J+S-Angebote (Kurse und Lager mit Kindern und Jugendlichen) in der Schweiz oder im Fürstentum Liechtenstein durchführen. J+S L kann liechtensteinischen Organisatoren bewilligen, J+S-Angebote, an denen mehrheitlich Kinder und Jugendliche teilnehmen, die im Fürstentum Liechtenstein wohnhaft sind, im Ausland durchzuführen.
+- b. Die Durchführung der J+S-Angebote sowie deren inhaltliche Gestaltung richtet sich ausschliesslich nach den Bestimmungen des schweizerischen Sportförderungsrechts sowie den J+S-Ausbildungsunterlagen und ‑Dokumentationen.
+- c.
+  Die Teilnahme an J+S-Angeboten schweizerischer oder liechtensteinischer Organisatoren steht Kindern und Jugendlichen offen, die:
+  - – Schweizer oder liechtensteinische Staatsangehörige sind oder ausländische Staatsangehörige sind und ihren Wohnsitz in der Schweiz oder im Fürstentum Liechtenstein haben; und
+  - – die weiteren Voraussetzungen nach Artikel 6 Absatz 3 SpoFöG und Artikel 4 SpoFöV erfüllen.
+- d. Es besteht kein Rechtsanspruch auf Teilnahme an einem J+S-Angebot.
 
-3
+### 1.4 Zusammenarbeit im Bereich der J+S-Kaderbildung
 
-–
+- a. Die Durchführung der Kurse und Module der J+S-Kaderbildung sowie deren inhaltliche Gestaltung richtet sich ausschliesslich nach den Bestimmungen des schweizerischen Sportförderungsrechts, den J+S-Ausbildungsunterlagen und -Dokumentationen sowie den Weisungen des BASPO.
+- b. Die Angebote der J+S-Kaderbildung sind grundsätzlich in der Schweiz oder in Liechtenstein durchzuführen. Das BASPO kann eine Durchführung im Ausland bewilligen.
+- c. Die Teilnahme an den Kursen oder Modulen der J+S-Kaderbildung stehen Kandidatinnen und Kandidaten nach Artikel 21 VSpoFöP offen. Es besteht kein Rechtsanspruch auf Teilnahme an einer J+S-Kaderbildung.
+- d. Die im Rahmen der J+S-Kaderbildung erworbenen J+S-Anerkennungen berechtigen zur Tätigkeit in der Schweiz und im Fürstentum Liechtenstein.
 
-Gesetz vom 23. Juli 1964 betreffend die Schaffung eines Sportbeirates
-(LGBL 1964 Nr. 33)
+### 1.5 Zusammenarbeit in Fragen der Weiterentwicklung,<br>Planung und Durchführung von J+S-Angeboten und <br>der J+S-Kaderbildung
 
-–
+- a. Das BASPO bezieht die Stabsstelle für Sport in die Zusammenarbeit mit den Kantonen und Verbänden nach Artikel 31 SpoFöV mit ein und fördert den regelmässigen Informations- und Erfahrungsaustausch.
+- b. Das BASPO stellt J+S L Werbematerial zur Verfügung.
 
-Verordnung vom 14. September 1964 über den Sportbeirat der fürstlichen
-Regierung (LGBL 1964 Nr. 37)
+## 2. Beiträge und weitere Leistungen
 
-–
+### 2.1 Grundsatz
 
-Verordnung vom 7. Juli 1992 betreffend die Abänderung der Verordnung
-über den Sportbeirat der Regierung (LGBL 1992 Nr. 64)
+- a. Den Organisatoren von J+S-Angeboten werden in beiden Ländern Beiträge nach den gleichen Grundsätzen ausgerichtet.
+- b. J+S L legt die Beitragssätze für J+S-Angebote, die durch Organisatoren mit Sitz im Fürstentum Liechtenstein durchgeführt werden, eigenständig fest. Diese können von denjenigen in der Schweiz abweichen.
+- c. Das BASPO nimmt gestützt auf die von J+S L festgesetzten Beitragssätze die Berechnung der Beiträge an die liechtensteinischen Organisatoren vor. Die Auszahlung der Beiträge erfolgt durch J+S L.
+- d. J+S L leistet Beiträge an die J+S-Kaderbildung, die von liechtensteinischen Organisatoren durchgeführt wird, gestützt auf ein eigenständiges Beitragssystem.
 
-Fassung gemäss der am 1. Jan. 1995 in Kraft getretenen Änd. (AS 1996 1038).
+### 2.2 Drucksachen, Lehr- und Lernmedien
 
-3
+Das BASPO stellt den liechtensteinischen Organisatoren Drucksachen, Lehr- und Lernmittel gegen eine Gebühr zur Verfügung. Die Gebühr richtet sich nach der GebV-BASPO.
 
-0.415.951.41
+### 2.3 J+S-Material und Unterkünfte
 
-Schule
+Für den Bezug von J+S-Material und für die Belegung von Unterkünften durch liechtensteinische Organisatoren gelten die gleichen Bestimmungen wie für schweizerische Organisatoren.
 
-Anlage II4
+### 2.4 Gutscheine zur vergünstigten An- und Rückreise zur<br>Kaderbildung
 
-Struktur, Organisation und Leistungen in Jugend und Sport
-(J + S)
-(Stand 1. Januar 1995)
-1. Leitung und beratende Kommissionen von J + S
-(J + SV Art. 2 und 35)
-Die J + S-Stelle in Liechtenstein (nachstehend J + S L genannt) hat Sitz und Stimme
-in der Konferenz der Vorsteher der kantonalen Ämter für J + S. Ausserdem treffen
-sich die Vertreter der J + S L und der Eidgenössischen Sportschule Magglingen
-(ESSM) mindestens einmal jährlich zu einer Aussprache. Interessierte liechtensteinische Verbände werden zur Verbandsdelegiertenkonferenz eingeladen.
-Liechtensteinische Fachleute können in die Sportfachkommissionen aufgenommen
-werden.
-2. Anerkennung und Einsatz der Kader und Leiter
-(J + SV Art. 19, 25–27)
-Als Kader und Leiter von J + S im Fürstentum Liechtenstein und in der Schweiz
-dürfen Personen schweizerischer und liechtensteinischer Nationalität sowie in einem
-der beiden Länder niedergelassene Ausländer eingesetzt werden, sofern sie die in
-den Weisungen der ESSM festgelegten Bedingungen erfüllen. Vorbehalten bleibt die
-Regelung für in einem der beiden Länder arbeitende Grenzgänger.
-3. Teilnehmer
-(BG Art. 7 Abs. 1 und V BG Art. 155)
-Als Teilnehmer an J + S in Liechtenstein und in der Schweiz gelten Jugendliche
-beider Geschlechter schweizerischer oder liechtensteinischer Nationalität sowie
-Ausländer mit festem Wohnsitz in einem der beiden Länder; dies vom 1. Januar des
-Jahres, in welchem sie 10 Jahre alt werden, bis zum 31. Dezember des Jahres, in
-dem sie 20 Jahre alt werden.
-4. Örtliche Geltungsbereiche
-(V BG Art. 18 Abs. 36
-Schweizerische und liechtensteinische Organisationen können J + S-Anlässe
-(s. Ziff. 6) uneingeschränkt in beiden Ländern durchführen. Die J + S L kann Tätigkeiten im Ausland bewilligen.
+Das BASPO gibt allen in der Schweiz wohnhaften Teilnehmerinnen und Teilnehmern von Kursen und Modulen der Kaderbildung, unabhängig von ihrer Nationalität, Gutscheine für die vergünstigte An- und Rückreise von ihrem schweizerischen Wohnort zum Kursort ab. Das BASPO und J+S L können vereinbaren, dass das BASPO, gegen volle Entschädigung durch J+S L, Gutscheine auch an Teilnehmerinnen und Teilnehmer mit Wohnsitz im Fürstentum Liechtenstein abgibt.
 
-4
-5
-6
+### 2.5 Erwerbsausfallentschädigung
 
-4
+Für liechtensteinische Staatsangehörige mit Wohnsitz ausserhalb der Schweiz werden für die Teilnahme an Kursen und Modulen der Kaderbildung keine EO-Entschädigungen ausgerichtet.
 
-Fassung gemäss der am 1. Jan. 1995 in Kraft getretenen Änd. (AS 1996 1038).
-Heute: Art. 13 Abs. 1 der V vom 21. Okt. 1987 über die Förderung von Turnen und Sport
-(SR 415.01).
-Heute: Art. 5a J+SV (SR 415.31).
+## 3. Organisation / Administration
 
-«Jugend und Sport» – Abkommen mit Liechtenstein
+### 3.1 Anmeldung der J+S-Angebote
 
-0.415.951.41
+- a. Die J+S-Angebote sowie die Kurse und Module der J+S-Kaderbildung werden im Nationalen Informationssystem für Sport (NIS) administriert.
+- b. J+S L wird im Rahmen von Artikel 11 Absatz 1 Buchstabe b IBSG ein elektronischer Zugang auf das NIS gewährt.
 
-5. Aus- und Fortbildung der Kader und Leiter
-(J + SV Art. 14–33)
-Die Aus- und Fortbildung des Kaders und der Leiter beider Länder erfolgt
-–
+### 3.2 Bewilligung der J+S-Angebote
 
-an der ESSM
+J+S L prüft und bewilligt J+S-Angebote der Nutzergruppen (NG) 1, 2, 3 und 5 sowie J+S-Angebote von Gemeinden in der NG 4 von liechtensteinischen Organisatoren (Art. 22 Abs. 5 Bst. a SpoFöV).
 
-–
+### 3.3 Abrechnung der J+S-Angebote
 
-von den kantonalen Ämtern für J + S und der J + S L
+- a. J+S L prüft die Abrechnungsunterlagen der von ihr bewilligten J+S-Angebote und leitet diese elektronisch im NIS an das BASPO weiter.
+- b. Das BASPO prüft die weitergeleiteten Abrechnungen und berechnet die den Organisatoren zustehenden Beiträge. Gestützt auf die Berechnung des BASPO nimmt J+S L die Auszahlung der Beiträge an die liechtensteinischen Organisationen vor.
+- c. Die Überprüfung der den Abrechnungen zu Grunde liegenden Angaben ist Sache des Fürstentums Liechtenstein. Das BASPO kann zur Beratung beigezogen werden.
+- d. Das BASPO übernimmt die statistische Erfassung der J+S-Angebote sowie der Kurse und Module der J+S-Kaderbildung.
 
-–
+Anlage III
 
-von schweizerischen und liechtensteinischen Verbänden oder anderen zur
-J + S-Leiterausbildung berechtigten Institutionen.
+# Abgeltung der Leistungen
 
-Sie wird gemäss den Weisungen der ESSM durchgeführt.
-6. Ausbildung der Jugendlichen
-(J + SV Art. 6–13)
-Die Ausbildung der Teilnehmer (s. Ziff. 3) erfolgt in beiden Ländern im Rahmen
-von
-–
+(Stand 13. Februar 2015)
 
-Sportfachkursen
+## 1. Allgemeines
 
-–
+Die Leistungen, welche die Schweiz dem Fürstentum Liechtenstein im Rahmen der Zusammenarbeit in J+S erbringt, werden gemäss den nachfolgenden Bestimmungen abgegolten.
 
-J + S-Einzelanlässen.
+## 2. Verwaltungskosten
 
-7. Betreuung
-(J + SV Art. 5 Abs. 2)
-7.1
+### 2.1 Grundsatz
 
-Für Betreuung und Aufsicht von J + S-Anlässen werden in beiden Ländern
-schweizerische und liechtensteinische Betreuer eingesetzt.
+Das Fürstentum Liechtenstein beteiligt sich an den Verwaltungskosten der Schweizerischen Eidgenossenschaft betreffend J+S.
 
-7.2
+### 2.2 Berechnungsgrundlage
 
-Die Berichterstattung erfolgt jeweils an die Stelle, welche die Betreuung des
-J + S-Anlasses angeordnet hat.
+- a.
+  Die Verwaltungskosten der Schweizerischen Eidgenossenschaft werden in der Vollkostenrechnung des BASPO ausgewiesen. Es handelt sich dabei insbesondere um Kosten für:
+  - – Lohn- und Lohnnebenkosten der J+S-Mitarbeitenden;
+  - – Arbeitsplatzkosten inkl. Anteile Betriebsaufwendungen und Gemeinkosten (Overhead);
+  - – Nationale Datenbank für Sport;
+  - – Bewirtschaftung J+S Material.
+- b. Die Kostenbeteiligung wird jährlich gestützt auf die Verwaltungskostenrechnung des BASPO des Vorjahres neu errechnet.
+- c. Die Beteiligung des Fürstentums Liechtenstein erfolgt verhältnismässig in Bezug auf die Anzahl Kinder und Jugendliche im J+S-Alter (5–20-Jährige) in den beiden Ländern. Basis bilden die statistischen Erhebungen per Ende 2011: Für die Schweiz 1 341 298, für Liechtenstein 6471, was einer Verhältniszahl von 207,27 : 1 entspricht.
+- d. Die Verhältniszahl wird alle fünf Jahre neu festgelegt, erstmals im Jahr 2018, gestützt auf die Bevölkerungszahlen 2016.
 
-7.3
+### 2.3 Gebühr Nationale Datenbank
 
-Die Jahresberichte von Betreuern, die schweizerische und liechtensteinische
-J + S-Anlässe betreut haben, gehen sowohl an die J + S L als auch an die
-betreffenden kantonalen Ämter für J + S; diese leiten eine Kopie an die
-ESSM weiter.
+Die nach Ziffer 2.2 berechnete Verwaltungskostenbeteiligung reduziert sich um die Gebühr nach Artikel 21 IBSV.
 
-8. Finanzielle Leistungen
-(J + SV Art. 39 und 42, inkl. Anhang)
-8.1
+## 3. Kosten der Kaderbildung
 
-Grundsatz
-In beiden Ländern werden die gleichen Entschädigungen und Beiträge für
-J + S ausgerichtet.
+### 3.1 Grundsatz
 
-8.2
+Das Fürstentum Liechtenstein entschädigt die Schweizerische Eidgenossenschaft für:
 
-Der Beitrag für die Förderung von J + S (J + SV Art. 40) entfällt.
+- a. die im Fürstentum Liechtenstein wohnhaften Teilnehmerinnen und Teilnehmer von Kursen und Modulen der J+S-Kaderbildung; und
+- b. ausländische (nichtschweizerische und nichtliechtensteinische) Teilnehmerinnen und Teilnehmer von Kursen und Modulen der J+S-Kaderbildung, die nach Artikel 21 Absatz 2 VSpoFöP zur J+S-Kaderbildung zugelassen worden sind, weil sie regelmässig für einen liechtensteinischen Organisator von J+S-Angeboten oder von Angeboten der J+S-Kaderbildung tätig sind.
 
-8.3
+### 3.2 Entschädigungspflichtige Kurse und Module
 
-Beratende Kommissionen (J + SV Anhang Ziff. 1 und 10)
-Liechtensteinische Vertretungen in beratenden Kommissionen von J + S
-werden von der Schweiz entschädigt.
+Die Entschädigung wird für die Teilnahme an Kursen und Modulen der J+S-Kaderbildung geschuldet, die:
 
-8.4
+- a. vom BASPO durchgeführt werden; oder
+- b. vom BASPO nach Artikel 50 Absatz 2 VSpoFöP mit Beiträgen unterstützt werden.
 
-Erwerbsausfallentschädigung (J + SV Anhang Ziff. 6.2 und 7.3)
-In der Schweiz wohnhafte Personen, die aufgrund des Abkommens an
-J + S-Kader- und Leiteraus- und -fortbildungskursen im Fürstentum teilnehmen, erhalten die Erwerbsausfallentschädigung wie beim Besuch solcher
-5
+### 3.3 Umfang
 
-0.415.951.41
+Die Entschädigung beträgt:
 
-Schule
+- a. 50 Franken pro Ausbildungstag für jede Teilnehmerin oder jeden Teilnehmer von Ausbildungskursen und Weiterbildungsmodulen für J+S-Leiterinnen und -Leiter und J+S-Coaches;
+- b. 100 Franken pro Ausbildungstag für jede Teilnehmerin oder jeden Teilnehmer von J+S-Expertenkursen und Modulen der J+S-Expertenweiterbildung;
+- c. Zusätzlich zu Buchstabe a oder b: 44 Franken pro Ausbildungstag für jede Teilnehmerin oder jeden Teilnehmer von Kursen oder Modulen der J+S-Kaderbildung, in denen Bergführerinnen oder Bergführer im Sinne von Artikel 48 VSpoFöP eingesetzt werden.
 
-Kurse in der Schweiz. Diese Regelung ergibt sich aus den Bestimmungen
-von Artikel 1 Absatz 3 der Erwerbsersatzordnung7, wonach Teilnehmer an
-eidgenössischen und kantonalen Kader- und Leiteraus und -fortbildungskursen von J + S Anspruch auf die Erwerbsausfallentschädigung haben. Da
-die liechtensteinischen Kurse für die erwähnten Personen an die Stelle der
-eidgenössischen und kantonalen Kurse treten und diesen gleichgestellt sind,
-werden auch die Voraussetzungen für die Erwerbsausfallentschädigung
-erfüllt.
-Anderseits richten sich die Entschädigungsansprüche der im Fürstentum
-wohnhaften Personen, die eidgenössische oder kantonale Kader- und Leiteraus- und -fortbildungskurse von J + S in der Schweiz besuchen, aufgrund
-des gleichen Grundsatzes nach den liechtensteinischen Bestimmungen. Entschädigungen der schweizerischen Erwerbsersatzordnung kommen für sie
-nicht in Betracht.
-8.5
+### 3.4 Reduktion
 
-Ausbildung der Jugendlichen (J + SV Anhang Ziff. 2–4)
-Die J + S L leitet die Abrechnungsunterlagen der von ihr bewilligten Sportfachkurse und Einzelanlässe an die ESSM weiter; diese kontrolliert sie und
-übergibt sie dem Rechenzentrum der allgemeinen Bundesverwaltung zur
-Errechnung der Entschädigung und zur statistischen Erfassung. Die J + S L
-erhält die Abrechnungsunterlagen und Ergebnisse zurück und weist die Beiträge und Entschädigungen an.
+Die Entschädigung reduziert sich in dem Umfang, als in der Schweiz wohnhafte Personen an den Kursen und Modulen teilnehmen, die durch liechtensteinische Organisatoren der J+S-Kaderbildung durchgeführt werden.
 
-8.6
-
-Entschädigung für die Betreuung (J + AV Anhang Ziff. 4 und 5)
-Jedes Land entschädigt die von ihm eingesetzten Betreuer aufgrund der
-eingehenden Betreuerberichte.
-
-9. Andere Leistungen
-9.1
-
-Aufgehoben
-
-9.2
-
-Aufgehoben
-
-9.3
-
-Haftpflicht (BG Art. 9 Abs. 3 und J + SV Art. 51)
-Die J + S L regelt selbständig die Haftpflichtversicherung der Jugendlichen,
-des Kaders und der Leiter.
-
-9.4
-
-Ärztliche Untersuchungen (J + SV Art. 43)
-Die J + S L regelt selbst die Bewilligung und die Entschädigung von sportärztlichen Untersuchungen für Kader, Leiter und Teilnehmer im Fürstentum
-Liechtenstein.
-
-9.5
-
-Material (J + SV Art. 44)
-
-9.5.1
-
-Für J + S-Anlässe von Organisationen des Fürstentums Liechtenstein wird
-J + S-Leihmaterial von der Schweiz zur Verfügung gestellt.
-
-7
-
-6
-
-SR 834.1
-
-«Jugend und Sport» – Abkommen mit Liechtenstein
-
-0.415.951.41
-
-9.5.2
-
-Es erfolgt keine Abgabe von J + S-Leihmaterial zur direkten Verwaltung
-durch die J + S L. Das J + S-Leihmaterial für das Fürstentum Liechtenstein
-wird in der Regel vom Eidgenössischen Zeughaus Mels geliefert.
-
-9.5.3
-
-Der Transport des J + S-Leihmaterials erfolgt franko vom schweizerischen
-Lieferzeughaus bis zum Kursort in Liechtenstein oder in der Schweiz und
-zurück.
-
-9.5.4
-
-Das Bundesamt für Landestopographie gibt für J + S in Liechtenstein leihweise Landeskarten ab und liefert gegen Bezahlung Kartenausschnitte. Das
-Porto für Rücksendung ist zu bezahlen.
-
-9.6
-
-Personentransport (J + SV Art. 45)
-Die Abgabe von J + S-Gutscheinen in der Aus- und Fortbildung der Kader
-und Leiter ist wie folgt geregelt:
-Für sämtliche J + S-Tätigkeiten (ausgenommen die Kurse der ESSM), die
-von schweizerischen Stellen bewilligt werden, werden sie auch an Liechtensteiner abgegeben.
-Für sämtliche von der J + S L bewilligten Tätigkeiten werden sie nur an die
-in der Schweiz wohnhaften Schweizer, Liechtensteiner und übrigen Ausländer abgegeben.
-
-9.7
-
-Motorfahrzeuge (J + SV Art. 46)
-Für J + S-Anlässe des Fürstentums Liechtenstein entfällt die leihweise
-Abgabe von Militärmotorfahrzeugen.
-
-9.8
-
-Aufgehoben
-
-9.9
-
-Unterkunft (J + SV Art. 48)
-Das Eidgenössische Militärdepartement (Stab der Gruppe für Ausbildung)8
-gewährt den J + S-Organisationen des Fürstentums Liechtenstein die gleichen Vergünstigungen wie den schweizerischen J + S-Organisationen.
-
-9.10
-
-Lebensmittel (J + SV Ah. 49)
-Das Eidgenössische Militärdepartement (Oberkriegskommissariat)9 gewährt
-den J + S-Organisationen des Fürstentums Liechtenstein die gleichen Vergünstigungen wie den schweizerischen J + S-Organisationen. Das Porto wird
-den Organisationen in Rechnung gestellt.
-
-9.11
-
-Audiovisuelle Mittel und Bücher
-Die ESSM stellt den Bezügern aus dem Fürstentum Liechtenstein audiovisuelle Mittel und Bücher kostenlos zur Verfügung. Das Porto für Rücksendungen ist zu bezahlen.
-
-8
-9
-
-ab 1. Januar 1996 (UG Ausbildungsführung)
-ab 1. Januar 1996 (Bundesamt für Betriebe des Heeres)
-
-7
-
-0.415.951.41
-
-Schule
-
-10. Unterlagen und Abzeichen
-Die Schweiz stellt dem Fürstentum Liechtenstein alle für Ausbildung und Organisation von J + S inklusive Werbung verwendeten Drucksachen sowie Abzeichen zur
-Verfügung.
-11. Abgeltung der Leistungen
-Die finanzielle Abgeltung der Leistungen für J + S zwischen der Schweiz und dem
-Fürstentum Liechtenstein ist in der Anlage III festgelegt.
-12. Administration
-Die J + S L nimmt die administrativen Aufgaben gegenüber der ESSM wahr. Sie
-besorgt die für die Abrechnung notwendigen Unterlagen (J + SV Art. 54 Abs. 1 und
-Abs. 2 Bst. a und b).
-Die Revision ist Sache des Fürstentums Liechtenstein (J + SV Art. 53). Die ESSM
-kann zur Beratung beigezogen werden.
-
-8
-
-«Jugend und Sport» – Abkommen mit Liechtenstein
-
-0.415.951.41
-Anlage III10
-
-Abgeltung der Leistungen in Jugend + Sport (J + S)
-(Stand 1. Januar 1995)
-1. Allgemeines
-Die Leistungen, welche die Schweiz und das Fürstentum Liechtenstein gegenseitig
-im Rahmen der Zusammenarbeit in J + S erbringen, werden gemäss den nachfolgenden Bestimmungen abgegolten. Massgebend sind die im Abkommen sowie in der
-zugehörigen Anlage II getroffenen Vereinbarungen über Struktur, Organisation und
-Umfang der Leistungen.
-2. Berechnungsgrundlage
-Die für die Kostendeckung verwendeten Zahlen wurden anhand folgender Grundlagen errechnet:
-–
-
-Beitragsleistungen gemäss Verordnung vom 10. November 1980 über
-Jugend + Sport (J + SV), SR 415.31
-
-–
-
-Verordnung vom 10. Januar 1991 des EMD über die Gebühren für Dienstleistungen
-
-–
-
-Verhältniszahl der Jugendlichen im J + S-Alter in der Schweiz (611507) und
-in Liechtenstein (3898 10- bis 20jährige Jugendliche):
-157:1
-(gemäss Angaben des Bundesamtes für Statistik, Ende 1990)
-
-–
-
-Tätigkeitsbericht und Jahresrechnung der ESSM (1990).
-
-3. Pauschale Abgeltung für Leistungen der Schweiz für J + S im Fürstentum
-Liechtenstein
-Die Pauschale wird jeweils bei Strukturänderungen, spätestens jedoch alle 10 Jahre
-überprüft und gemäss den effektiven Aufwendungen dem neuesten Stand angepasst.
-Die Schweiz stellt jeweils auf 31. Dezember Rechnung für die pauschale Abgeltung
-ihrer Leistungen für J + S in Liechtenstein.
-
-10
-
-Fassung gemäss der am 1. Jan. 1995 in Kraft getretenen Änd. (AS 1996 1038).
-
-9
-
-0.415.951.41
-3.1
-
-3.2
-
-3.3
-
-3.4
-
-3.5
-
-Allgemeine Leitung von Jugend + Sport
-Personalaufwand der ESSM Fr. 1000 000.–
-pro Jahr
-Abgeltung
-
-6 370.–
-
-Fachleitung
-34 Sportfächer; Löhne: Fr. 1400 000.–
-pro Jahr
-Abgeltung
-
-8 920.–
-
-Abrechnung für Sportfachkurse und
-Ausdauerprüfungen inklusive Statistik
-(s. Anlage 11 Ziff. 6 und 8.5)
-pro Jahr 200 Anlässe zu Fr. 6.–
-
-1 200.–
-
-Unterkunft (s. Anlage II Ziff. 9.9)
-pro Jahr 200 Übernachtungen zu Fr. 2.–
-Aufwand für Rechnungstellung
-
-Audiovisuelle Mittel und Bücher
-(s. Anlage II Ziff. 9.11) gratis
-gratis
-
-3.7
-
-Leihmaterial (s. Anlage II Ziff. 9.5)
-pro Jahr:
-– Ersatz und Beschaffung
-(total Fr. 1 027 500.–)
-– Arbeitsplatzkosten und Löhne
-(Anteil an 10 Arbeiter zu Fr. 63 000.–)
-(total Fr. 630 000.–)
-– 20 Sendungen zu Fr. 40.–
-– Leihweise Abgabe von Landeskarten
-(Anteil am gesamtschweizerischen
-Aufwand)
-(total Fr. 300 000.–)
-Unterlagen und Abzeichen
-(s. Anlage II Ziff. 10)
-pro Jahr: Anteil an Lehrunterlagen
-und Drucksachen
-(total Fr. 883 000.–)
-
-Pauschale Abgeltung pro Jahr
-
-10
-
-Fr.
-
-400.–
-200.–
-
-Lebensmittel (s. Anlage II Ziff. 9.10)
-pro Jahr 6 Arbeitsstunden zu Fr. 75.–
-
-3.6
-
-3.8
-
-Schule
-
-600.–
-450.–
-
-6540.–
-4010.–
-800.–
-
-1910.–
-
-13 260.–
-
-5 620.–
-36 420.–
-
-«Jugend und Sport» – Abkommen mit Liechtenstein
-
-0.415.951.41
-
-4. Abgeltung für die Aus- und Fortbildung der Kader und Leiter
-(J + SV Art. 14, 20 und 25–28)
-4.1
-
-Kurse an der ESSM
-
-4.1.1
-
-Die Schweiz stellt jeweils per 31. Dezember für die vorangegangenen
-12 Monate Rechnung an die J + S L für Teilnehmer aus Liechtenstein an
-J + S-Kursen der ESSM nach folgenden pauschalen Ansätzen (pro Tag und
-Teilnehmer):
-Fr.
-
-Kurse für Aus- und Fortbildung der Kader und Leiter
-für alle Kategorien:
-– der Sportfächer Bergsteigen, Curling, Eishockey, Eislauf,
-Rudern, Segeln, Skifahren, Skitouren, Squash
-– der anderen Sportfächer
-
-60.–
-50.–
-
-4.1.2
-
-In den Tagespauschalen gemäss Ziff. 4.1.1 sind enthalten:
-– Unterkunfts- und Verpflegungsanteil zu Fr. 30.– pro Tag
-– Kursleiterspesen zu Fr. 20.– pro Tag
-– zusätzliche Kursspesen in Sportfächern mit erhöhten Aufwendungen für
-die Kurs-Infrastrukturen zu Fr. 10.– pro Tag
-
-4.2
-
-Kurse der kantonalen Ämter für J + S
-Die kantonalen Ämter für J + S L stellen der J + S L für Teilnehmer aus
-Liechtenstein laufend Rechnung für:
-– Reisespesen
-Im Kurs zurückerstattete effektive Reisespesen ab Bahnhof Buchs zum
-Kursort und zurück 2. Klasse ½ Fahrpreis
-– Taggelder
-– Zentralkurse: Fr. 20.– pro Tag und Teilnehmer
-– andere Kurse: nichts
-– Unterkunftsspesen
-Nach effektiven Aufwendungen
-– Verpflegungsspesen
-Nach effektiven Aufwendungen
-– Spesenbeiträge für die Kursleitung
-– Fr. 10.– pro Tag und Teilnehmer
-– Fr. 20.– pro Tag und Teilnehmer in den Sportfächern Bergsteigen und
-Skitouren
-– Besondere Spesen
-Nach effektiven Aufwendungen (Transporte, Eisbahnmiete usw.).
-
-4.3
-
-Kurse von schweizerischen Verbänden und anderen Institutionen
-Die ESSM stellt der J + S L jährlich auf 31. Dezember Rechnung für die an
-Verbände ausbezahlten Beiträge für Teilnehmer aus Liechtenstein in der
-Höhe von Fr. 20.– pro Tag und Teilnehmer.
-11
-
-0.415.951.41
-
-4.4
-
-Schule
-
-Kurse der J + S L
-– Die J + S L stellt der ESSM laufend die Qualifikationslisten sämtlicher
-Kurse zu. Aufgrund dieser zahlt die ESSM der J + S L für die in der
-Schweiz wohnhaften Teilnehmer den in der Verordnung (Anhang Ziff. 7)
-festgelegten Beitrag.
-– Die J + S L stellt den Kantonen laufend Rechnung für ihren Kostenanteil.
-
-4.5
-
-Leiterhandbücher
-Bei Abgabe von Leiterhandbüchern wird in allen Kursen von den betreffenden Teilnehmern der Betrag von Fr. 10.– pro Leiterhandbuch (Ski: Fr. 30.–;
-Skilanglauf: Fr. 20.–) direkt erhoben.
-In schweizerischen Kursen wird der entsprechende Betrag von den Bundesbeiträgen abgezogen. Für liechtensteinische Kurse stellt die ESSM Rechnung an die J + S L.
-
-12
+[^1]: AS 1982 442
+[^2]: In der AS nicht veröffentlicht.
