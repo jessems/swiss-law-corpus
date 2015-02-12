@@ -4,8 +4,8 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Convention du 30 mai 2008 sur les armes à sous-munitions"
 lang: "fr"
-version: "2013-05-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20130516/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20130516-fr-pdf-a.pdf"
+version: "2015-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20150213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20150213-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,13 +20,13 @@ Approuvée par l’Assemblée fédérale le 16 mars 20121
 Instrument de ratification déposé par la Suisse le 17 juillet 2012
 Entrée en vigueur pour la Suisse le 1er janvier 2013
 
-(Etat le 16 mai 2013)
+(Etat le 13 février 2015)
 
 Les Etats parties à la présente Convention,
 profondément préoccupés par le fait que les populations civiles et les personnes
 civiles continuent d’être les plus durement touchées par les conflits armés,
-déterminés à faire définitivement cesser les souffrances et les pertes en vies humaines causées par l’utilisation des armes à sous-munitions au moment de leur emploi,
-lorsqu’elles ne fonctionnent pas comme prévu ou lorsqu’elles sont abandonnées,
+déterminés à faire définitivement cesser les souffrances et les pertes en vies humaines causées par l’utilisation des armes à sous-munitions au moment de leur
+emploi, lorsqu’elles ne fonctionnent pas comme prévu ou lorsqu’elles sont abandonnées,
 préoccupés par le fait que les restes d’armes à sous-munitions tuent ou mutilent des
 civils, y compris des femmes et des enfants, entravent le développement économique
 et social, y compris par la perte des moyens de subsistance, font obstacle à la réhabilitation et la reconstruction post-conflit, retardent ou empêchent le retour des réfugiés et des personnes déplacées à l’intérieur de leur propre pays, peuvent avoir des
@@ -44,7 +44,6 @@ réadaptation et de soutien psychologique, et pour assurer leur insertion social
 économique,
 reconnaissant la nécessité de fournir une assistance aux victimes des armes à sousmunitions prenant en considération l’âge et les sexospécificités, et d’aborder les
 besoins particuliers des groupes vulnérables,
-
 RO 2012 5385; FF 2011 5495
 1
 RO 2012 5383
@@ -124,15 +123,15 @@ militaires; que les opérations militaires doivent être conduites en veillant c
 civil; et que la population civile et les personnes civiles jouissent d’une protection
 générale contre les dangers résultant d’opérations militaires,
 sont convenus de ce qui suit:
+
 Art. 1
 
 Obligations générales et champ d’application
 
 1. Chaque Etat partie s’engage à ne jamais, en aucune circonstance:
 (a) employer d’armes à sous-munitions;
-(b) mettre au point, produire, acquérir de quelque autre manière, stocker,
-conserver ou transférer à quiconque, directement ou indirectement, des
-armes à sous-munitions;
+(b) mettre au point, produire, acquérir de quelque autre manière, stocker, conserver ou transférer à quiconque, directement ou indirectement, des armes à
+sous-munitions;
 (c) assister, encourager ou inciter quiconque à s’engager dans toute activité
 interdite à un Etat partie en vertu de la présente Convention.
 2. Le par. 1 du présent article s’applique, mutatis mutandis, aux petites bombes
@@ -148,13 +147,13 @@ Aux fins de la présente Convention:
 
 On entend par «victimes d’armes à sous-munitions» toutes les personnes qui
 ont été tuées ou ont subi un préjudice corporel ou psychologique, une perte
-matérielle, une marginalisation sociale ou une atteinte substantielle à la
 3
 
 0.515.093
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
+matérielle, une marginalisation sociale ou une atteinte substantielle à la
 jouissance de leurs droits suite à l’emploi d’armes à sous-munitions; les victimes d’armes à sous-munitions englobent les personnes directement touchées par les armes à sous-munitions ainsi que leur famille et leur communauté affectées.
 
 4
@@ -169,7 +168,8 @@ désigne pas:
 munition conçue exclusivement à des fins de défense anti-aérienne;
 (b) une munition ou sous-munition conçue pour produire des effets électriques ou électroniques;
 (c) une munition qui, afin d’éviter les effets indiscriminés sur une zone et
-les risques posés par les sous-munitions non explosées, est dotée de toutes les caractéristiques suivantes:
+les risques posés par les sous-munitions non explosées, est dotée de
+toutes les caractéristiques suivantes:
 (i) chaque munition contient moins de dix sous-munitions explosives,
 (ii) chaque sous-munition explosive pèse plus de quatre kilogrammes,
 (iii) chaque sous-munition explosive est conçue pour détecter et attaquer une cible constituée d’un objet unique,
@@ -323,8 +323,7 @@ plus tard dix ans après la fin des hostilités actives au cours desquelles ces
 armes à sous-munitions sont devenues des restes d’armes à sous-munitions;
 et
 (c) lorsqu’il aura exécuté l’une ou l’autre des obligations définies aux al. (a) et
-(b) du présent paragraphe, cet Etat partie présentera une déclaration de
-conformité à l’Assemblée des Etats parties suivante.
+(b) du présent paragraphe, cet Etat partie présentera une déclaration de conformité à l’Assemblée des Etats parties suivante.
 2. En remplissant les obligations énoncées au par. 1 du présent article, chaque Etat
 partie prendra dans les meilleurs délais les mesures suivantes, en tenant compte des
 dispositions de l’art. 6 de la présente Convention relatives à la coopération et
@@ -346,8 +345,8 @@ par une clôture ou d’autres moyens afin d’empêcher de manière effective l
 civils d’y pénétrer. Des signaux d’avertissement faisant appel à des méthodes de marquage facilement reconnaissables par la collectivité affectée
 devraient être utilisés pour marquer les zones dont on soupçonne qu’elles
 sont dangereuses. Les signaux et autres dispositifs de marquage des limites
-d’une zone dangereuse devraient, autant que faire se peut, être visibles, lisibles, durables et résistants aux effets de l’environnement et devraient clairement indiquer de quel côté des limites se trouve la zone contaminée par des
-armes à sous-munitions et de quel côté on considère qu’il n’y a pas de
+d’une zone dangereuse devraient, autant que faire se peut, être visibles, lisibles, durables et résistants aux effets de l’environnement et devraient clairement indiquer de quel côté des limites se trouve la zone contaminée par
+des armes à sous-munitions et de quel côté on considère qu’il n’y a pas de
 danger;
 (d) enlever et détruire tous les restes d’armes à sous-munitions se trouvant dans
 les zones sous sa juridiction ou son contrôle; et
@@ -530,8 +529,8 @@ compétentes d’aider ses autorités à déterminer, entre autres:
 des zones sous sa juridiction ou son contrôle;
 (b) les ressources financières, technologiques et humaines nécessaires à la mise
 en œuvre du plan;
-(c) le temps estimé nécessaire à la dépollution et à la destruction de tous les restes d’armes à sous-munitions se trouvant dans les zones sous sa juridiction
-ou son contrôle;
+(c) le temps estimé nécessaire à la dépollution et à la destruction de tous les
+restes d’armes à sous-munitions se trouvant dans les zones sous sa juridiction ou son contrôle;
 (d) les programmes d’éducation à la réduction des risques et les activités de sensibilisation pour réduire le nombre de blessures ou pertes en vies humaines
 provoquées par les restes d’armes à sous-munitions;
 (e) l’assistance aux victimes d’armes à sous-munitions; et
@@ -549,11 +548,10 @@ possible et, en tout état de cause, au plus tard 180 jours après l’entrée e
 la présente Convention pour cet Etat partie, un rapport sur:
 (a) les mesures d’application nationales mentionnées à l’art. 9 de la présente
 Convention;
-(b) le total de l’ensemble des armes à sous-munitions, y compris les sousmunitions explosives, mentionnées au par. 1 de l’art. 3 de la présente
-Convention, comprenant une ventilation par type, quantité et, si cela est possible, par numéro de lot pour chaque type;
+(b) le total de l’ensemble des armes à sous-munitions, y compris les sousmunitions explosives, mentionnées au par. 1 de l’art. 3 de la présente Convention, comprenant une ventilation par type, quantité et, si cela est possible,
+par numéro de lot pour chaque type;
 (c) les caractéristiques techniques de chaque type d’armes à sous-munitions
-produites par cet Etat partie préalablement à l’entrée en vigueur de la
-Convention pour cet Etat, dans la mesure où elles sont connues, ainsi que de
+produites par cet Etat partie préalablement à l’entrée en vigueur de la Convention pour cet Etat, dans la mesure où elles sont connues, ainsi que de
 celles dont l’Etat partie est actuellement propriétaire ou détenteur, en
 indiquant, dans la mesure du possible, le genre de renseignements pouvant
 12
@@ -570,15 +568,11 @@ des installations de production d’armes à sous-munitions;
 (e) l’état et les progrès des programmes de destruction, conformément à l’art. 3
 de la présente Convention, des armes à sous-munitions, y compris les sousmunitions explosives, avec des précisions sur les méthodes qui seront utilisées pour la destruction, la localisation de tous les sites de destruction et les
 normes à respecter en matière de sécurité et de protection de l’environnement;
-(f) les types et quantités d’armes à sous-munitions, y compris les sousmunitions explosives, détruites conformément à l’art. 3 de la présente
-Convention, avec des précisions sur les méthodes de destruction qui ont été
-utilisées, la localisation des sites de destruction et les normes respectées en
-matière de sécurité et de protection de l’environnement;
+(f) les types et quantités d’armes à sous-munitions, y compris les sousmunitions explosives, détruites conformément à l’art. 3 de la présente Convention, avec des précisions sur les méthodes de destruction qui ont été utilisées, la localisation des sites de destruction et les normes respectées en matière de sécurité et de protection de l’environnement;
 (g) les stocks d’armes à sous-munitions, y compris les sous-munitions explosives, découverts après l’achèvement annoncé du programme mentionné à
 l’al. (e) du présent paragraphe, et les projets pour leur destruction conformément à l’art. 3 de la présente Convention;
 (h) dans la mesure du possible, la superficie et la localisation de toutes les zones
-contaminées par les armes à sous-munitions sous sa juridiction ou son
-contrôle, avec autant de précisions que possible sur le type et la quantité de
+contaminées par les armes à sous-munitions sous sa juridiction ou son contrôle, avec autant de précisions que possible sur le type et la quantité de
 chaque type de restes d’armes à sous-munitions dans chacune des zones
 affectées et la date de leur emploi;
 (i)
@@ -706,8 +700,7 @@ Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 (c) la coopération et l’assistance internationales conformément à l’art. 6 de la
 présente Convention;
 (d) le développement de technologies de dépollution des restes d’armes à sousmunitions;
-(e) les demandes des Etats parties en vertu des art. 8 et 10 de la présente
-Convention; et
+(e) les demandes des Etats parties en vertu des art. 8 et 10 de la présente Convention; et
 (f) les demandes des Etats parties prévues aux art. 3 et 4 de la présente Convention.
 2. Le Secrétaire général des Nations Unies convoquera la première Assemblée des
 Etats parties dans un délai d’un an après l’entrée en vigueur de la présente Convention. Le Secrétaire général des Nations Unies convoquera annuellement les assemblées ultérieures jusqu’à la première Conférence d’examen.
@@ -787,8 +780,8 @@ selon le barème dûment ajusté des quotes-parts des Nations Unies.
 2. Les coûts encourus par le Secrétaire général des Nations Unies en vertu des art. 7
 et 8 de la présente Convention seront pris en charge par les Etats parties selon le
 barème dûment ajusté des quotes-parts des Nations Unies.
-3. L’exécution par le Secrétaire général des Nations Unies des tâches administratives qui lui sont affectées aux termes de la présente Convention est sous réserve d’un
-mandat approprié des Nations Unies.
+3. L’exécution par le Secrétaire général des Nations Unies des tâches administratives qui lui sont affectées aux termes de la présente Convention est sous réserve
+d’un mandat approprié des Nations Unies.
 
 17
 
@@ -898,7 +891,7 @@ français et russe sont également authentiques.
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
-Champ d’application le 16 mai 20135
+Champ d’application le 13 février 20155
 Etats parties
 
 Ratification
@@ -912,6 +905,7 @@ Antigua-et-Barbuda
 Australie
 Autriche
 Belgique*
+Belize*
 Bolivie
 Bosnie et Herzégovine
 Botswana
@@ -922,6 +916,7 @@ Cameroun
 Cap-Vert
 Chili
 Comores
+Congo (Brazzaville)
 Costa Rica
 Croatie
 Côte d’Ivoire
@@ -934,15 +929,13 @@ France
 Ghana
 Grenade
 Guatemala
+Guinée
 Guinée-Bissau
+Guyana
 Honduras
 Hongrie
 Iles Cook
 Iraq
-Irlande
-Italie
-Japon
-Laos
 
 8 septembre
 16 juin
@@ -952,6 +945,7 @@ Laos
 8 octobre
 2 avril
 22 décembre
+2 septembre
 30 avril
 7 septembre
 27 juin
@@ -962,6 +956,7 @@ Laos
 19 octobre
 16 décembre
 28 juillet
+2 septembre
 28 avril
 17 août
 12 mars
@@ -974,15 +969,13 @@ Laos
 3 février
 29 juin
 3 novembre
+21 octobre
 29 novembre
+31 octobre
 21 mars
 3 juillet
 23 août
 14 mai
-3 décembre
-21 septembre
-14 juillet
-18 mars
 
 5
 
@@ -998,6 +991,7 @@ Entrée en vigueur
 2012
 2009
 2009
+2014 A
 2013
 2010
 2011
@@ -1008,6 +1002,7 @@ Entrée en vigueur
 2010
 2010
 2010
+2014
 2011
 2009
 2012
@@ -1020,15 +1015,13 @@ Entrée en vigueur
 2011
 2011 A
 2010
+2014
 2010
+2014 A
 2012
 2012
 2011
 2013
-2008
-2011
-2009
-2009
 
 1er mars
 1er août
@@ -1038,6 +1031,7 @@ Entrée en vigueur
 1er avril
 1er août
 1er août
+1er mars
 1er octobre
 1er mars
 1er décembre
@@ -1048,6 +1042,7 @@ Entrée en vigueur
 1er mai
 1er juin
 1er janvier
+1er mars
 1er octobre
 1er août
 1er septembre
@@ -1060,15 +1055,13 @@ Entrée en vigueur
 1er août
 1er décembre
 1er mai
+1er avril
 1er mai
+1er avril
 1er septembre
 1er janvier
 1er février
 1er novembre
-1er août
-1er mars
-1er août
-1er août
 
 2012
 2010
@@ -1078,6 +1071,7 @@ Entrée en vigueur
 2013
 2010
 2010
+2015
 2013
 2011
 2011
@@ -1088,6 +1082,7 @@ Entrée en vigueur
 2011
 2011
 2011
+2015
 2011
 2010
 2012
@@ -1100,17 +1095,15 @@ Entrée en vigueur
 2011
 2011
 2011
+2015
 2011
+2015
 2012
 2013
 2012
 2013
-2010
-2012
-2010
-2010
 
-RO 2012 5385, 2013 2093.
+RO 2012 5385, 2013 2093, 2015 697.
 Une version du champ d´application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1125,6 +1118,10 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Irlande
+Italie
+Japon
+Laos
 Lesotho
 Liban
 Liechtenstein
@@ -1145,15 +1142,18 @@ Nicaragua
 Niger
 Norvège*
 Nouvelle-Zélandeb
+Palestine
 Panama
 Pays-Bas
 Partie caraïbe (Bonaire, Sint
 Eustatius et Saba)
+Ile de Man
 Pérou
 Portugal
 Royaume-Uni
 République dominicaine
 République tchèque
+Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Siège*
 Saint-Vincent-et-les Grenadines
@@ -1163,14 +1163,11 @@ Sierra Leone
 Slovénie
 Suisse*
 Suède
-Swaziland
-Sénégal
-Tchad
-Togo
-Trinité-et-Tobago
-Tunisie
-Uruguay
 
+3 décembre
+21 septembre
+14 juillet
+18 mars
 28 mai
 5 novembre
 4 mars
@@ -1191,9 +1188,14 @@ Uruguay
 2 juin
 3 décembre
 22 décembre
+2 janvier
 29 novembre
 23 février
 
+2008
+2011
+2009
+2009
 2010
 2010
 2013
@@ -1214,9 +1216,14 @@ Uruguay
 2009
 2008
 2009
+2015 A
 2010
 2011
 
+1er août
+1er mars
+1er août
+1er août
 1er novembre
 1er juin
 1er septembre
@@ -1237,9 +1244,14 @@ Uruguay
 1er août
 1er août
 1er août
+1er juillet
 1er mai
 1er août
 
+2010
+2012
+2010
+2010
 2010
 2011
 2013
@@ -1260,15 +1272,18 @@ Uruguay
 2010
 2010
 2010
+2015
 2011
 2011
 
 23 février
+21 février
 26 septembre
 9 mars
 4 mai
 20 décembre
 22 septembre
+13 septembre
 10 juillet
 3 décembre
 29 octobre
@@ -1278,20 +1293,15 @@ Uruguay
 19 août
 17 juillet
 23 avril
-13 septembre
-3 août
-26 mars
-22 juin
-21 septembre
-28 septembre
-24 septembre
 
 2011
+2014
 2012
 2011
 2010
 2011
 2011
+2013 A
 2009
 2008
 2010
@@ -1301,19 +1311,14 @@ Uruguay
 2009
 2012
 2012
-2011 A
-2011
-2013
-2012
-2011 A
-2010
-2009
 
 1er août
+21 février
 1er mars
 1er septembre
 1er novembre
 1er juin
+1er mars
 1er mars
 1er août
 1er août
@@ -1324,20 +1329,15 @@ Uruguay
 1er août
 1er janvier
 1er octobre
-1er mars
-1er février
-1er septembre
-1er décembre
-1er mars
-1er mars
-1er août
 
 2011
+2014
 2013
 2011
 2010
 2012
 2012
+2014
 2010
 2010
 2011
@@ -1347,13 +1347,6 @@ Uruguay
 2010
 2013
 2012
-2012
-2012
-2013
-2012
-2012
-2011
-2010
 21
 
 0.515.093
@@ -1365,30 +1358,60 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Swaziland
+Sénégal
+Tchad
+Togo
+Trinité-et-Tobago
+Tunisie
+Uruguay
 Zambie
 
+13 septembre
+3 août
+26 mars
+22 juin
+21 septembre
+28 septembre
+24 septembre
 12 août
-
-*
-
-a
-b
 
 Entrée en vigueur
 
+2011 A
+2011
+2013
+2012
+2011 A
+2010
+2009
 2009
 
+1er mars
+1er février
+1er septembre
+1er décembre
+1er mars
+1er mars
+1er août
 1er août
 
+2012
+2012
+2013
+2012
+2012
+2011
+2010
 2010
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la
-Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site
-Internet des Nations Unies : http://treaties.un.org/ ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
-La Convention ne s’applique pas aux îles Féroé.
-La Convention ne s’applique pas aux Tokélaou.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse.
+Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des
+Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
+a La Convention ne s’applique pas aux îles Féroé.
+b La Convention ne s’applique pas aux Tokélaou.
 
 Déclaration
 Suisse
