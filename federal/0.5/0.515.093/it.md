@@ -4,8 +4,8 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Convenzione del 30 maggio 2008 sulle munizioni a grappolo"
 lang: "it"
-version: "2013-05-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20130516/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20130516-it-pdf-a.pdf"
+version: "2015-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20150213/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20150213-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,35 +20,34 @@ Approvata dall’Assemblea federale il 16 marzo 20122
 Ratificata con strumenti depositati dalla Svizzera il 17 luglio 2012
 Entrata in vigore per la Svizzera il 1° gennaio 2013
 
-(Stato 16 maggio 2013)
+(Stato 13 febbraio 2015)
 
 Gli Stati Parte della presente Convenzione,
 profondamente preoccupati dal fatto che le popolazioni civili e i civili continuano a
-essere le principali vittime dei conflitti armati,
+essere le principali vittime dei conflitti armati;
 determinati a far definitivamente cessare le sofferenze e le perdite di vite umane
 causate dall’utilizzo di munizioni a grappolo al momento del loro impiego, allorché
-non funzionano come previsto o vengono abbandonate,
+non funzionano come previsto o vengono abbandonate;
 preoccupati dal fatto che i residuati di munizioni a grappolo uccidono o mutilano i
 civili, compresi donne e bambini, ostacolano lo sviluppo economico e sociale, anche
 causando la perdita dei mezzi di sostentamento, ostacolano la riabilitazione e la
 ricostruzione postbellica, ritardano o impediscono il rimpatrio dei rifugiati e degli
-sfollati interni, possono avere conseguenze nefaste sugli sforzi nazionali e internazionali tesi a stabilire la pace e prestare assistenza umanitaria e hanno altre conseguenze gravi che possono perdurare per molti anni dopo l’utilizzo di detti ordigni,
+sfollati interni, possono avere conseguenze nefaste sugli sforzi nazionali e internazionali tesi a stabilire la pace e prestare assistenza umanitaria e hanno altre conseguenze gravi che possono perdurare per molti anni dopo l’utilizzo di detti ordigni;
 profondamente preoccupati anche dai pericoli rappresentati dalle ingenti scorte
 nazionali di munizioni a grappolo conservate per usi operativi, e determinati a
-garantirne la rapida distruzione,
+garantirne la rapida distruzione;
 convinti della necessità di contribuire realmente in modo efficace e coordinato a
-risolvere il problema della rimozione dei residuati di munizioni a grappolo disseminati in tutto il mondo provvedendo alla loro distruzione,
-determinati a garantire la piena realizzazione dei diritti di tutte le vittime di munizioni a grappolo, e riconoscendone la dignità intrinseca,
+risolvere il problema della rimozione dei residuati di munizioni a grappolo disseminati in tutto il mondo provvedendo alla loro distruzione;
+determinati a garantire la piena realizzazione dei diritti di tutte le vittime di munizioni a grappolo, e riconoscendone la dignità intrinseca;
 decisi a fare tutto il possibile per prestare assistenza alle vittime di munizioni a
-grappolo, anche attraverso le cure mediche, la riabilitazione e il sostegno psicologico, nonché ad assicurare il loro inserimento sociale e economico,
+grappolo, anche attraverso le cure mediche, la riabilitazione e il sostegno psicologico, nonché ad assicurare il loro inserimento sociale e economico;
 riconoscendo la necessità di prestare un’assistenza alle vittime delle munizioni a
 grappolo che sia commisurata all’età e alle caratteristiche di genere e di affrontare le
-specifiche esigenze dei gruppi vulnerabili,
+specifiche esigenze dei gruppi vulnerabili;
 
 RU 2012 5385; FF 2011 5323
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2012 5383
 
@@ -61,37 +60,37 @@ Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 richiamando la Convenzione sui diritti delle persone con disabilità che richiede, tra
 l’altro, che gli Stati Parte della stessa si impegnino a garantire e promuovere il pieno
 godimento di tutti i diritti dell’uomo e delle libertà fondamentali da parte di tutte le
-persone disabili senza alcuna discriminazione basata sulla disabilità,
+persone disabili senza alcuna discriminazione basata sulla disabilità;
 consapevoli della necessità di garantire un adeguato coordinamento degli sforzi
 avviati in diverse sedi per esaminare i diritti e le esigenze delle vittime di diversi tipi
 di armi, e decisi a evitare qualsiasi discriminazione tra le vittime di diversi tipi di
-armi,
+armi;
 ribadendo che, nei casi non contemplati dalla presente Convenzione o da altri accordi internazionali, i diritti dei civili e dei combattenti sono tutelati dai principi del
 diritto internazionale, ispirati dagli usi stabiliti, dai principi umanitari e dai dettami
-della coscienza pubblica,
+della coscienza pubblica;
 convinti altresì che i gruppi armati non appartenenti alle forze armate di uno Stato
 non debbano in nessun caso essere autorizzati a intraprendere qualsiasi attività
-vietata a uno Stato Parte della presente Convenzione,
+vietata a uno Stato Parte della presente Convenzione;
 apprezzando il forte sostegno internazionale a favore della regola internazionale che
 vieta le mine antiuomo, sancita dalla Convenzione del 1997 sul divieto dell’impiego,
 del deposito, della fabbricazione e del trasferimento delle mine antiuomo e sulla loro
-distruzione3,
+distruzione3;
 apprezzando inoltre l’adozione del Protocollo relativo ai residuati bellici esplosivi4,
 allegato alla Convenzione sul divieto o la limitazione dell’impiego di talune armi
 classiche che possano essere ritenute capaci di causare effetti traumatici eccessivi o
 di colpire in modo indiscriminato5, e della sua entrata in vigore il 12 novembre
 2006, e desiderosi di migliorare la protezione dei civili dagli effetti dei residuati di
-munizioni a grappolo nelle situazioni postbelliche,
+munizioni a grappolo nelle situazioni postbelliche;
 richiamando altresì la risoluzione 1325 del Consiglio di sicurezza dell’Organizzazione delle Nazioni Unite sulle donne, la pace e la sicurezza e la risoluzione 1612
-del Consiglio di sicurezza delle Nazioni Unite sui bambini nei conflitti armati,
+del Consiglio di sicurezza delle Nazioni Unite sui bambini nei conflitti armati;
 lieti d’altro canto delle misure di divieto, delle restrizioni e delle moratorie decise su
 scala nazionale, regionale e mondiale nel corso degli ultimi anni in merito
-all’impiego, al deposito, alla fabbricazione e al trasferimento di munizioni a grappolo,
+all’impiego, al deposito, alla fabbricazione e al trasferimento di munizioni a grappolo;
 sottolineando il ruolo della coscienza pubblica nel promovimento dei principi umanitari, come dimostra l’appello a mettere fine alle sofferenze causate ai civili dalle
 munizioni a grappolo e riconoscendo gli sforzi realizzati a tale scopo dalle Nazioni
 Unite, dal Comitato internazionale della Croce Rossa, dalla Coalizione contro le
 munizioni a grappolo e da molte altre organizzazioni non governative di tutto il
-mondo,
+mondo;
 ribadendo la Dichiarazione della Conferenza di Oslo sulle munizioni a grappolo con
 la quale gli Stati hanno riconosciuto, tra l’altro, le gravi conseguenze prodotte
 3
@@ -112,9 +111,9 @@ dall’impiego di munizioni a grappolo e si sono impegnati a stipulare entro il 
 uno strumento giuridico vincolante che vieti l’impiego, la fabbricazione, il trasferimento e il deposito di munizioni a grappolo che provocano danni inaccettabili ai
 civili e che istituisca un quadro di cooperazione e assistenza atto a garantire alle
 vittime cure congrue e percorsi di riabilitazione, la bonifica delle aree contaminate,
-l’educazione alla riduzione dei rischi e la distruzione delle scorte,
+l’educazione alla riduzione dei rischi e la distruzione delle scorte;
 sottolineando l’opportunità di stimolare l’adesione di tutti gli Stati alla presente
-Convenzione e determinati a adoperarsi energicamente per incoraggiarne l’universalizzazione e la piena attuazione,
+Convenzione e determinati a adoperarsi energicamente per incoraggiarne l’universalizzazione e la piena attuazione;
 basandosi sui principi e sulle norme del diritto internazionale umanitario, in particolare sul principio secondo cui il diritto delle parti di un conflitto armato a scegliere
 metodi o mezzi di guerra non è illimitato, e sulle norme che impongono alle parti di
 un conflitto di operare sempre una netta distinzione tra la popolazione civile e i
@@ -123,6 +122,7 @@ di dirigere le loro operazioni unicamente contro obiettivi militari; sul princip
 secondo cui le operazioni militari devono essere condotte premurandosi costantemente di risparmiare la popolazione civile, i singoli civili e i beni di natura civile; e
 su quello secondo cui la popolazione civile e i civili godono di una protezione generale dai pericoli derivanti da operazioni militari,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Obblighi generali e campo d’applicazione
@@ -148,15 +148,17 @@ abbiano perso la vita o abbiano subito un danno corporale o psicologico, una
 perdita materiale, un’emarginazione sociale o un pregiudizio sostanziale al
 godimento dei loro diritti a seguito dell’impiego di munizioni a grappolo;
 sono da considerarsi vittime di munizioni a grappolo le persone direttamente
-colpite dagli ordigni come pure i loro familiari e le comunità di appartenenza
-coinvolte.
+
 3
 
 0.515.093
 
-4
-
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
+colpite dagli ordigni come pure i loro familiari e le comunità di appartenenza
+coinvolte.
+
+4
 
 2.
 
@@ -164,7 +166,8 @@ L’espressione «munizioni a grappolo» indica una munizione convenzionale
 progettata per disseminare o rilasciare submunizioni esplosive, ciascuna delle quali di peso inferiore a 20 chilogrammi, e contenere dette submunizioni
 esplosive. Tale espressione non indica:
 (a) una munizione o submunizione ideata per lanciare illuminanti, fumogeni, artifizi pirotecnici o chaff, né una munizione esclusivamente ideata a fini di difesa antiaerea;
-(b) una munizione o submunizione ideata per produrre effetti elettrici o elettronici;
+(b) una munizione o submunizione ideata per produrre effetti elettrici o
+elettronici;
 (c) una munizione che, allo scopo di evitare effetti indiscriminati su una
 determinata area nonché i rischi causati dalle submunizioni inesplose,
 presenti le seguenti caratteristiche:
@@ -522,7 +525,8 @@ altri Stati Parte o ad altre istituzioni intergovernative o non governative comp
 di aiutare le proprie autorità a definire, tra l’altro:
 (a) la natura e la quantità dei residuati di munizioni a grappolo che si trovano in
 aree poste sotto la sua giurisdizione o il suo controllo;
-(b) le risorse finanziarie, tecnologiche e umane necessarie all’attuazione del piano;
+(b) le risorse finanziarie, tecnologiche e umane necessarie all’attuazione del
+piano;
 (c) il tempo ritenuto necessario per la rimozione e la distruzione di tutti i residuati di munizioni a grappolo che si trovano nelle aree poste sotto la sua giurisdizione o il suo controllo;
 (d) i programmi di educazione alla riduzione dei rischi e le attività di sensibilizzazione finalizzate a ridurre il numero di ferite o di perdite di vite umane
 provocate dai residuati di munizioni a grappolo;
@@ -874,7 +878,7 @@ I testi della presente Convenzione redatti nelle lingue inglese, araba, cinese, 
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Campo d’applicazione il 16 maggio 20136
+Campo d’applicazione il 13 febbraio 20156
 Stati Parte
 
 Ratifica
@@ -887,6 +891,7 @@ Antigua e Barbuda
 Australia
 Austria
 Belgio*
+Belize*
 Bolivia
 Bosnia ed Erzegovina
 Botswana
@@ -899,6 +904,7 @@ Ceca, Repubblica
 Ciad
 Cile
 Comore
+Congo (Brazzaville)
 Cook, Isole
 Costa d’Avorio
 Costa Rica
@@ -914,10 +920,9 @@ Ghana
 Giappone
 Grenada
 Guatemala
+Guinea
 Guinea-Bissau
-Honduras
-Iraq
-Irlanda
+Guyana
 
 8 settembre
 16 giugno
@@ -926,6 +931,7 @@ Irlanda
 8 ottobre
 2 aprile
 22 dicembre
+2 settembre
 30 aprile
 7 settembre
 27 giugno
@@ -938,6 +944,7 @@ Irlanda
 26 marzo
 16 dicembre
 28 luglio
+2 settembre
 23 agosto
 12 marzo
 28 aprile
@@ -953,10 +960,9 @@ Irlanda
 14 luglio
 29 giugno
 3 novembre
+21 ottobre
 29 novembre
-21 marzo
-14 maggio
-3 dicembre
+31 ottobre
 
 6
 
@@ -971,6 +977,7 @@ Entrata in vigore
 2012
 2009
 2009
+2014 A
 2013
 2010
 2011
@@ -983,6 +990,7 @@ Entrata in vigore
 2013
 2010
 2010
+2014
 2011
 2012
 2011
@@ -998,10 +1006,9 @@ Entrata in vigore
 2009
 2011 A
 2010
+2014
 2010
-2012
-2013
-2008
+2014 A
 
 1° marzo
 2012
@@ -1016,6 +1023,8 @@ Entrata in vigore
 2010
 1° agosto
 2010
+1° marzo
+2015
 1° ottobre
 2013
 1° marzo
@@ -1036,6 +1045,8 @@ Entrata in vigore
 1° giugno
 2011
 1° gennaio 2011
+1° marzo
+2015
 1° febbraio 2012
 1° settembre 2012
 1° ottobre
@@ -1061,14 +1072,16 @@ Entrata in vigore
 1° dicembre 2011
 1° maggio
 2011
+1° aprile
+2015
 1° maggio
 2011
-1° settembre 2012
-1° novembre 2013
-1° agosto
-2010
+1° aprile
+2015
 
-RU 2012 5385 e 2013 2093. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
+RU 2012 5385, 2013 2093 e 2015 697.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.515.093
 
@@ -1081,6 +1094,9 @@ Adesione (A)
 
 Entrata in vigore
 
+Honduras
+Iraq
+Irlanda
 Italia
 Laos
 Lesotho
@@ -1103,6 +1119,7 @@ Nicaragua
 Niger
 Norvegia*
 Nuova Zelandab
+Palestina
 Paesi Bassi
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
@@ -1110,6 +1127,8 @@ Panama
 Perù
 Portogallo
 Regno Unito
+Man, Isola di
+Saint Kitts e Nevis
 Saint Vincent e Grenadine
 Samoa
 San Marino
@@ -1120,11 +1139,10 @@ Sierra Leone
 Slovenia
 Spagna
 Svezia
-Svizzera*
-Swaziland
-Togo
-Trinidad e Tobago
 
+21 marzo
+14 maggio
+3 dicembre
 21 settembre
 18 marzo
 28 maggio
@@ -1147,8 +1165,12 @@ Trinidad e Tobago
 2 giugno
 3 dicembre
 22 dicembre
+2 gennaio
 23 febbraio
 
+2012
+2013
+2008
 2011
 2009
 2010
@@ -1171,8 +1193,13 @@ Trinidad e Tobago
 2009
 2008
 2009
+2015 A
 2011
 
+1° settembre 2012
+1° novembre 2013
+1° agosto
+2010
 1° marzo
 2012
 1° agosto
@@ -1212,6 +1239,8 @@ Trinidad e Tobago
 2010
 1° agosto
 2010
+1° luglio
+2015
 1° agosto
 2011
 
@@ -1220,6 +1249,8 @@ Trinidad e Tobago
 26 settembre
 9 marzo
 4 maggio
+21 febbraio
+13 settembre
 29 ottobre
 28 aprile
 10 luglio
@@ -1230,16 +1261,14 @@ Trinidad e Tobago
 19 agosto
 17 giugno
 23 aprile
-17 luglio
-13 settembre
-22 giugno
-21 settembre
 
 2011
 2010
 2012
 2011
 2010
+2014
+2013 A
 2010
 2010
 2009
@@ -1250,10 +1279,6 @@ Trinidad e Tobago
 2009
 2009
 2012
-2012
-2011 A
-2012
-2011 A
 
 1° agosto
 2011
@@ -1263,6 +1288,10 @@ Trinidad e Tobago
 2013
 1° settembre 2011
 1° novembre 2010
+21 febbraio
+2014
+1° marzo
+2014
 1° maggio
 2011
 1° ottobre
@@ -1281,13 +1310,6 @@ Trinidad e Tobago
 2010
 1° ottobre
 2012
-1° gennaio 2013
-1° marzo
-2012
-1° dicembre 2012
-1° marzo
-2012
-
 21
 
 0.515.093
@@ -1299,11 +1321,19 @@ Stati Parte
 Ratifica
 Adesione (A)
 
+Svizzera*
+Swaziland
+Togo
+Trinidad e Tobago
 Tunisia
 Ungheria
 Uruguay
 Zambia
 
+17 luglio
+13 settembre
+22 giugno
+21 settembre
 28 settembre
 3 luglio
 24 settembre
@@ -1316,27 +1346,40 @@ b
 
 Entrata in vigore
 
+2012
+2011 A
+2012
+2011 A
 2010
 2012
 2009
 2009
 
+1° gennaio
+1° marzo
+1° dicembre
+1° marzo
 1° marzo
 1° gennaio
 1° agosto
 1° agosto
 
+2013
+2012
+2012
+2012
 2011
 2013
 2010
 2010
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
-Svizzera. Il testo in francese e inglese può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-La Convenzione non si applica alle isole Faeröer.
-La Convenzione non si applica a Tokelau.
+Le riserve e dichiarazioni non sono pubblicate RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+La Conv. non si applica alle isole Faeröer.
+La Conv. non si applica a Tokelau.
 
 Dichiarazione
 Svizzera
