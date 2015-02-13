@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150211/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150211-it-pdf-a.pdf"
+version: "2015-02-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150214/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150214-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 11 febbraio 2015)
+del 16 maggio 2007 (Stato 14 febbraio 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -258,8 +258,8 @@ dic. 2013 (RU 2013 5345), del 24 gen. 2014 (RU 2014 391), del 18 feb. 2014 (RU 2
 del 30 lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU
 2014 3139), del 7 ott. 2014 (RU 2014 3191), del 10 nov. 2014 (RU 2014 4051), del 2 dic.
 2014 (RU 2014 4413), del 10 dic. 2014 (RU 2014 4679), del 17 dic. 2014 (RU 2014
-4683), del 4 dic. 2014 (RU 2014 4517), del 17 dic. 2014 (RU 2015 43) e del 10 feb. 2015,
-in vigore dall’11 feb. 2015 (RU 2015 565).
+4683), del 4 dic. 2014 (RU 2014 4517), del 17 dic. 2014 (RU 2015 43), del 10 feb. 2015,
+(RU 2015 565) e del 12 feb. 2015, in vigore dal 14 feb. 2015 (RU 2015 629).
 
 916.443.106
 
@@ -281,8 +281,8 @@ importazioni da paesi terzi di prodotti a base di carne e
 stomaci, vesciche e intestini trattati destinati al consumo
 umano e abroga la decisione 2005/432/CE, GU L 312 del
 30.11.2007, pag. 49;
-modificata da ultimo dalla decisione di esecuzione
-2014/759/UE, GU L 311 del 31.10.2014, pag. 78.
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/204, GU L 33 del 10.02.2015, pag. 45.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una delle
@@ -315,13 +315,12 @@ specifici; carni, carni macinate e carni separate meccanicamente di pollame, rat
 e selvaggina da penna selvatica; uova e ovoprodotti
 
 Regolamento (CE) n. 798/2008 della Commissione,
-dell’8 agosto 2008, che istituisce un elenco di paesi terzi,
-loro territori, zone o compartimenti da cui sono consentiti le
-importazioni e il transito nella Comunità di pollame e
+dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro
+territori, zone o compartimenti da cui sono consentiti le importazioni e il transito nella Comunità di pollame e
 prodotti a base di pollame e che definisce le condizioni di
 certificazione veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
-n. 952/2014, GU L 273 del 13.9.2014, pag. 1.
+2015/198, GU L 33 del 10.2.2015, pag. 9.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
@@ -813,8 +812,8 @@ loro territori, zone o compartimenti da cui sono consentiti le
 importazioni e il transito nella Comunità di pollame e
 prodotti a base di pollame e che definisce le condizioni di
 certificazione veterinaria, GU L 226 del 23.8.2008, pag. 1;
-modificato in ultimo dal regolamento di esecuzione (UE)
-n. 952/2014, GU L 273 del 13.9.2014, pag. 1.
+modificata da ultimo dalla decisione di esecuzione
+2015/198/UE, GU L 33 del 10.2.2015, pag. 9.
 
 8. embrioni di bovini
 
@@ -954,8 +953,8 @@ polizia sanitaria nonché i modelli dei certificati per le importazioni da paesi
 vesciche e intestini trattati destinati al consumo umano e
 abroga la decisione 2005/432/CE, GU L 312 del 30.11.2007,
 pag. 49;
-modificata in ultimo dalla decisione di esecuzione
-2014/759/UE, GU L 311 del 31.10.2014, pag. 78.
+modificata da ultimo dalla decisione di esecuzione
+2015/204/UE, GU L 33 del 10.2.2015, pag. 45.
 
 17. preparazioni di carni
 
