@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "561.120"
 title: "Verordnung über die Verwendung von Geldern aus dem Swisslos-Fonds"
 lang: "de"
-version: "2014-08-24"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/561.120/versions/3033/show_as_json"
+version: "2015-02-15"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/561.120/versions/3290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3678"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Verwendung von Geldern aus dem Swisslos-Fonds
 
 (Swisslos-Fonds-Verordnung)
 
-Vom 19. August 2014 (Stand 24. August 2014)
+Vom 19. August 2014 (Stand 15. Februar 2015)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -60,7 +60,7 @@ beschliesst:
 <sup>1</sup> Vom Swisslos-Fonds werden keine Beiträge ausgerichtet für:
 
 - a) Politische Parteien, Wahl- und Abstimmungskomitees sowie jegliche sonstigen politischen Aktivitäten;
-- b) Institutionen, die von vom Kanton bereits mitfinanziert werden, wenn das zu unterstützende Projekt Bestandteil einer gemäss Leistungsvereinbarung zu erbringenden Leistung ist;
+- b) Institutionen, die vom Kanton bereits mitfinanziert werden, wenn das zu unterstützende Projekt Bestandteil einer gemäss Leistungsvereinbarung zu erbringenden Leistung ist;
 - c) Tagungen, Kongresse, Konferenzen, Seminare, Workshops und ähnliche Anlässe;
 - d) Interne, nicht öffentliche Anlässe;
 - e) Dissertationen, Diplomarbeiten und ähnliche Schriften;
@@ -74,7 +74,9 @@ beschliesst:
 
 ###### § 5
 
-<sup>1</sup> Gesuche für Schwerpunktprojekte übersteigen in der Regel den Betrag von 100'000 Franken. Die Bewilligungsgrundsätze richten sich ausschliesslich nach § 2 dieser Verordnung, wobei auch Beiträge an gewinnorientierte Institutionen als gemeinnützig gelten, wenn die Unterstützung eines Projekts im Interesse der Allgemeinheit liegt.
+<sup>1</sup> Gesuche für Schwerpunktprojekte übersteigen in der Regel den Betrag von 100'000 Franken. Die Bewilligungsgrundsätze richten sich ausschliesslich nach § 2 dieser Verordnung. \*
+
+<sup>2</sup> Beiträge an gewinnorientierte Institutionen sind ausnahmsweise möglich, wenn sichergestellt ist, dass die Zuwendungen ausschliesslich gemeinnützigen oder wohltätigen Zwecken dienen. \*
 
 # V. Gesuchsverfahren
 
@@ -128,12 +130,16 @@ KB 23.08.2014
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 19.08.2014 | 24.08.2014 | Erlass | Erstfassung | KB 23.08.2014 |
+| 10.02.2015 | 15.02.2015 | § 5 Abs. 1 | geändert | KB 14.02.2015 |
+| 10.02.2015 | 15.02.2015 | § 5 Abs. 2 | eingefügt | KB 14.02.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.08.2014 | 24.08.2014 | Erstfassung | KB 23.08.2014 |
+| § 5 Abs. 1 | 10.02.2015 | 15.02.2015 | geändert | KB 14.02.2015 |
+| § 5 Abs. 2 | 10.02.2015 | 15.02.2015 | eingefügt | KB 14.02.2015 |
 
 [^1]: SG 561.100.
 [^2]: SG 561.110.
