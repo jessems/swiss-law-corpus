@@ -4,8 +4,8 @@ sr: "933.011.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/510"
 title: "Ordonnance de l'OFCL du 10 septembre 2014 sur la désignation d'actes d'exécution et d'actes délégués européens concernant les produits de construction"
 lang: "fr"
-version: "2014-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20141215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20141215-fr-pdf-a.pdf"
+version: "2015-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20150215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20150215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OFCL
 sur la désignation d’actes d’exécution et d’actes délégués
 européens concernant les produits de construction
-du 10 septembre 2014 (Etat le 15 décembre 2014)
+du 10 septembre 2014 (Etat le 15 février 2015)
 
 L’Office fédéral des constructions et de la logistique (OFCL),
 après avoir consulté le Secrétariat d’Etat à l’économie (SECO) et la Commission
@@ -34,10 +34,10 @@ RO 2014 3021
 RS 933.01
 2
 Nouvelle teneur selon le ch. I de l’O de l’OFCL du 24 nov. 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 4233).
+15 déc. 2014 (RO 2014 4233).
 3
 Nouvelle teneur selon le ch. I de l’O de l’OFCL du 24 nov. 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 4233).
+15 déc. 2014 (RO 2014 4233).
 4
 RS 933.0
 
@@ -70,7 +70,7 @@ l’art. 35, al. 3, LPCo8.
 2
 
 Introduite par le ch. II al. 2 de l’O de l’OFCL du 24 nov. 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 4233).
+15 déc. 2014 (RO 2014 4233).
 R (UE) no 305/2011 du Parlement européen et du Conseil du 9 mars 2011 établissant des
 conditions harmonisées de commercialisation pour les produits de construction et
 abrogeant la directive 89/106/CEE du Conseil, JO L 88 du 4.4.2011, p. 5.
@@ -93,11 +93,58 @@ Catégorie
 
 Acte de l’Union européenne
 
+Conditions dans lesquelles
+un produit de construction est
+présumé atteindre un certain
+niveau ou une certaine classe
+de performance sans essais
+(art. 3, let. b, OPCo)
+
+Règlement délégué (UE) no 1293/2014 de la Commission
+du 17 juillet 2014 sur les conditions de classification, sans
+essais, des lattis et cornières métalliques destinés à l’application d’enduits intérieurs relevant de la norme harmonisée
+EN 13658-1, des lattis et cornières métalliques destinés à
+l’application d’enduits extérieurs relevant de la norme
+harmonisée EN 13658-2, ainsi que des cornières et profilés
+métalliques relevant de la norme harmonisée EN 14353, en
+ce qui concerne leurs caractéristiques de réaction au feu,
+JO L 349 du 5.12.2014, p. 29
+
+Conditions dans lesquelles un
+produit de construction est
+présumé atteindre un certain
+niveau ou une certaine classe de
+performance sans essais
+(art. 3, let. b, OPCo)
+
+Règlement délégué (UE) no 1292/2014 de la Commission
+du 17 juillet 2014 concernant les conditions de la classification, sans essais complémentaires, de certains planchers et
+parquets en bois non revêtus conformes à la norme
+EN 14342 en ce qui concerne leur réaction au feu, JO L 349
+du 5.12.2014, p. 27
+
+Conditions dans lesquelles un
+produit de construction est
+présumé atteindre un certain
+niveau ou une certaine classe de
+performance sans essais
+(art. 3, let. b, OPCo)
+
+Règlement délégué (UE) no 1291/2014 de la Commission
+du 16 juillet 2014 relatif aux conditions de classification,
+sans essais, des panneaux à base de bois relevant de la
+norme EN 13986 et des lambris et bardages en bois relevant
+de la norme EN 14915 en ce qui concerne leur capacité de
+protection contre l’incendie, lorsqu’ils sont utilisés pour le
+revêtement des murs et plafonds, JO L 349 du 5.12.2014,
+p. 25
+
 Conditions de la mise à disposition de la déclaration des performances sur un site Internet
 (art. 9, al. 4, let. a, OPCo)
 
-Règlement délégué (UE) no 157/2014 de la Commission
-du 30 octobre 2013 concernant les conditions de publication sur un site internet d’une déclaration des performances
+Règlement délégué (UE) no 157/2014 de la Commission du
+30 octobre 2013 concernant les conditions de publication
+sur un site internet d’une déclaration des performances
 relative à des produits de construction, JO L 52 du
 21.2.2014, p. 1
 
@@ -112,8 +159,8 @@ construction, JO L 289 du 31.10.2013, p. 42
 9
 10
 
-Anciennement annexe. Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCL du
-24 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4233).
+Anciennement annexe. Nouvelle teneur selon le ch. I de l’O de l’OFCL du
+2 fév. 2015, en vigueur depuis le 15 fév. 2015 (RO 2015 515).
 RS 933.0
 
 3
