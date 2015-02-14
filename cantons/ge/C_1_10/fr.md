@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/174467/fr"
+version: "2015-02-15"
+source: "https://www.lexfind.ch/tolv/174468/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -570,8 +570,8 @@ subséquente.
 Art. 53B(119) Classes répondant à des besoins pédagogiques spécifiques
 1 Les classes d'accueil reçoivent des élèves non francophones, afin qu'ils acquièrent les connaissances suffisantes pour intégrer dans les meilleurs délais une classe ordinaire du cycle
 d'orientation.
-2 Les classes « sport et art » reçoivent en fonction des places disponibles des élèves dont les performances sportives ou les potentialités artistiques sont attestées par des organismes
-officiels reconnus par l'Etat de Genève et qui ont besoin d'un aménagement horaire leur permettant de pratiquer leur sport ou leur art.
+2 Les classes « sport-art-études »(144) reçoivent en fonction des places disponibles des élèves dont les performances sportives ou les potentialités artistiques sont attestées par des
+organismes officiels reconnus par l'Etat de Genève et qui ont besoin d'un aménagement horaire leur permettant de pratiquer leur sport ou leur art.
 3 Les classes-ateliers reçoivent les élèves en grande difficulté scolaire qui, dans la fin de leur scolarité obligatoire, ont besoin d’un programme spécifique et d’un encadrement approprié
 pour compléter leur bagage scolaire en lien avec un projet professionnel.
 Art. 53C(119) Effectifs
@@ -1427,6 +1427,7 @@ a. : chap. II du titre II, 24, chap. III du titre II ( d. : chap. IV et VI du ti
 141. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e, 90/2)
 142. n.t. : rectification selon 7C/1, B 2 05 (7/3, 16/6a)
 143. n.t. : rectification selon 7C/1, B 2 05 (90/2)
+144. n.t. : rectification selon 7C/1, B 2 05 (53B/2)
 
 18.05.2010 18.05.2010
 02.07.2010 31.08.2010
@@ -1452,3 +1453,4 @@ a. : chap. II du titre II, 24, chap. III du titre II ( d. : chap. IV et VI du ti
 15.02.2014 15.02.2014
 01.04.2014 01.04.2014
 01.09.2014 01.09.2014
+15.02.2015 15.02.2015
