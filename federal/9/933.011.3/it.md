@@ -4,8 +4,8 @@ sr: "933.011.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/510"
 title: "Ordinanza dell'UFCL del 10 settembre 2014 sulla designazione di atti normativi d'esecuzione e atti normativi delegati europei relativi a prodotti da costruzione"
 lang: "it"
-version: "2014-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20141215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20141215-it-pdf-a.pdf"
+version: "2015-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20150215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20150215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ da costruzione
 
 933.011.3
 
-del 10 settembre 2014 (Stato 15 dicembre 2014)
+del 10 settembre 2014 (Stato 15 febbraio 2015)
 
 L’Ufficio federale delle costruzioni e della logistica (UFCL),
 previa consultazione della Segreteria di Stato dell’economia (SECO) e della
@@ -92,6 +92,43 @@ Categoria
 
 Atto normativo dell’Unione europea
 
+Classificazione di prodotti da
+costruzione senza prove in
+determinati livelli o classi di
+prestazione
+(art. 3 lett. b OProdC)
+
+Regolamento delegato (UE) n. 1293/2014 della Commissione, del 17 luglio 2014, relativo alle condizioni per la
+classificazione, senza prove, dei profili e dei bordi di
+metallo per intonaco interno oggetto della norma armonizzata EN 13658-1, dei profili e dei bordi di metallo per
+intonaco esterno oggetto della norma EN 13658-2 e dei
+profili metallici oggetto della norma EN 14353, per quanto
+riguarda la loro reazione all’azione dell’incendio, GU L 349
+del 5.12.2014, pag. 29
+
+Classificazione di prodotti da
+costruzione senza prove in
+determinati livelli o classi di
+prestazione
+(art. 3 lett. b OProdC)
+
+Regolamento delegato (UE) n. 1292/2014 della Commissione, del 17 luglio 2014, relativo alle condizioni per la
+classificazione senza ulteriori prove di alcune pavimentazioni in legno non verniciate conformi alla norma EN
+14342 per quanto riguarda la loro reazione al fuoco,
+GU L 349 del 5.12.2014, pag. 27
+
+Classificazione di prodotti da
+costruzione senza prove in
+determinati livelli o classi di
+prestazione
+(art. 3 lett. b OProdC)
+
+Regolamento delegato (UE) n. 1291/2014 della Commissione, del 16 luglio 2014, relativo alle condizioni di classificazione, senza prove, dei pannelli a base di legno oggetto
+della norma EN 13986 e dei rivestimenti e pannelli in legno
+massiccio oggetto della norma EN 14915 per quanto
+riguarda la loro capacità di protezione dal fuoco se impiegati come rivestimento per pareti e soffitti, GU L 349 del
+5.12.2014, pag. 25
+
 Condizioni per la messa a
 disposizione della
 dichiarazione di prestazione su
@@ -114,8 +151,8 @@ GU L 289 del 31.10.2013, pag. 42
 9
 10
 
-Originario all. Nuovo testo giusta il n. II cpv. 1 dell’O dell’UFCL del 24 nov. 2014, in
-vigore dal 15 dic. 2014 (RU 2014 4233).
+Originario all. Nuovo testo giusta il n. I dell’O dell’UFCL del 2 feb. 2015, in vigore dal
+15 feb. 2015 (RU 2015 515).
 RS 933.0
 
 3
