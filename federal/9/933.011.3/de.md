@@ -4,8 +4,8 @@ sr: "933.011.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/510"
 title: "Verordnung des BBL vom 10. September 2014 über die Bezeichnung von europäischen Durchführungsrechtsakten und delegierten Rechtsakten betreffend Bauprodukte"
 lang: "de"
-version: "2014-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20141215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20141215-de-pdf-a.pdf"
+version: "2015-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20150215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20150215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BBL
 über die Bezeichnung von europäischen
 Durchführungsrechtsakten und delegierten Rechtsakten
 betreffend Bauprodukte
-vom 10. September 2014 (Stand am 15. Dezember 2014)
+vom 10. September 2014 (Stand am 15. Februar 2015)
 
 Das Bundesamt für Bauten und Logistik (BBL),
 nach Anhörung des Staatssekretariats für Wirtschaft (SECO)
@@ -83,14 +83,50 @@ delegierten Rechtsakten betreffend Bauprodukte. V des BBL
 933.011.3
 
 Anhang 29
+(Art. 1)
 
-Durchführungsrechtsakte und delegierte Rechtsakte der
-Europäischen Union gemäss Verordnung (EU) Nr. 305/2011
+Durchführungsrechtsakte und delegierte Rechtsakte
+der Europäischen Union gemäss Verordnung (EU) Nr. 305/2011
 Die nachfolgenden Durchführungsrechtsakte gelten als Ausführungsbestimmungen
 nach Artikel 35 Absatz 3 BauPG10.
 Kategorie
 
 Erlass der Europäischen Union
+
+Einordnung von Bauprodukten
+ohne Prüfung in bestimmte
+Leistungsstufen oder -klassen
+(Art. 3 Bst. b BauPV)
+
+Delegierte Verordnung (EU) Nr. 1293/2014 der Kommission vom 17. Juli 2014 über die Bedingungen für die ohne
+Prüfung erfolgende Klassifizierung von Putzträgern und
+Putzprofilen aus Metall für Innenputze, für die die harmonisierte Norm EN 13658-1 gilt, von Putzträgern und Putzprofilen aus Metall für Aussenputze, für die die harmonisierte
+Norm EN 13658-2 gilt, und von Hilfs- und Zusatzprofilen
+aus Metall, für die die harmonisierte Norm EN 14353 gilt,
+in Bezug auf ihr Brandverhalten; ABl. L 349 vom
+5.12.2014, S. 29
+
+Einordnung von Bauprodukten
+ohne Prüfung in bestimmte
+Leistungsstufen oder -klassen
+(Art. 3 Bst. b BauPV)
+
+Delegierte Verordnung (EU) Nr. 1292/2014 der Kommission vom 17. Juli 2014 über die Bedingungen für die ohne
+Prüfung erfolgende Klassifizierung bestimmter unter die
+Norm EN 14342 fallender unbeschichteter Holzfussböden
+im Hinblick auf deren Brandverhalten; ABl. L 349 vom
+5.12.2014, S. 27
+
+Einordnung von Bauprodukten
+ohne Prüfung in bestimmte
+Leistungsstufen oder -klassen
+(Art. 3 Bst. b BauPV)
+
+Delegierte Verordnung (EU) Nr. 1291/2014 der Kommission vom 16. Juli 2014 über die Bedingungen für eine ohne
+weitere Prüfungen vorgenommene Einstufung von Holzwerkstoffen gemäss der Norm EN 13986 sowie von Innenund Aussenbekleidungen aus Massivholz gemäss der Norm
+EN 14915 im Hinblick auf ihr Brandschutzvermögen, wenn
+sie für Wand- und Deckenbekleidungen verwendet werden;
+ABl. L 349 vom 5.12.2014, S. 25
 
 Bedingungen für die Zurverfügungstellung einer Leistungserklärung von Bauprodukten auf
 einer Webseite
@@ -113,8 +149,8 @@ Durchführungsverordnung (EU) Nr. 1062/2013 der Kommission vom 30. Oktober 2013 
 9
 10
 
-Ursprünglich: Anhang. Fassung gemäss Ziff. II Abs. 1 der V des BBL vom 24. Nov.
-2014, in Kraft seit 15. Dez. 2014 (AS 2014 4233).
+Ursprünglich: Anhang. Fassung gemäss Ziff. I der V des BBL vom 2. Febr. 2015, in Kraft
+seit 15. Febr. 2015 (AS 2015 515).
 SR 933.0
 
 3
