@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocole de Nagoya du 29 octobre 2010 sur l'accès aux ressources génétiques et le partage juste et équitable des avantages découlant de leur utilisation relatif à la Convention sur la diversité biologique (avec annexe)"
 lang: "fr"
-version: "2014-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20141012/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20141012-fr-pdf-a.pdf"
+version: "2015-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20150217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20150217-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 21 mars 20141
 Instrument de ratification déposé par la Suisse le 11 juillet 2014
 Entré en vigueur pour la Suisse le 12 octobre 2014
 
-(Etat le 12 octobre 2014)
+(Etat le 17 février 2015)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention sur la diversité biologique2, ci-après dénommée «la
@@ -43,7 +43,8 @@ reconnaissant que la sensibilisation du public à la valeur économique des éco
 d’incitation disponibles pour la conservation de la diversité biologique et l’utilisation durable de ses éléments constitutifs,
 reconnaissant la contribution potentielle de l’accès et du partage des avantages à la
 conservation et à l’utilisation durable de la diversité biologique, à l’éradication de la
-pauvreté et à un environnement durable, contribuant ainsi à la réalisation des Objectifs du millénaire pour le développement,
+pauvreté et à un environnement durable, contribuant ainsi à la réalisation des
+Objectifs du millénaire pour le développement,
 conscientes des liens qui existent entre l’accès aux ressources génétiques et le partage juste et équitable des avantages découlant de l’utilisation de ces ressources,
 
 RO 2014 3141; FF 2013 2659
@@ -76,16 +77,21 @@ connaissances traditionnelles associées aux ressources génétiques dans des si
 transfrontalières ou pour lesquelles il n’est pas possible d’accorder ou d’obtenir le
 consentement préalable donné en connaissance de cause,
 reconnaissant l’importance des ressources génétiques pour la sécurité alimentaire, la
-santé publique, la conservation de la diversité biologique, et l’atténuation des changements climatiques et l’adaptation à ceux-ci,
-reconnaissant la nature spéciale de la diversité biologique agricole, ses traits distinctifs et ses problèmes nécessitant des solutions particulières,
+santé publique, la conservation de la diversité biologique, et l’atténuation des
+changements climatiques et l’adaptation à ceux-ci,
+reconnaissant la nature spéciale de la diversité biologique agricole, ses traits
+distinctifs et ses problèmes nécessitant des solutions particulières,
 reconnaissant l’interdépendance de tous les pays en ce qui a trait aux ressources
-génétiques pour l’alimentation et l’agriculture ainsi que leur nature et leur importance particulières pour assurer la sécurité alimentaire à l’échelle mondiale et pour le
-développement durable de l’agriculture dans le contexte de l’atténuation de la pauvreté et des changements climatiques, et reconnaissant le rôle fondamental du Traité
-international sur les ressources phytogénétiques pour l’alimentation et l’agriculture3
-et de la Commission des ressources génétiques pour l’alimentation et l’agriculture de
-la FAO à cet égard,
-tenant compte du Règlement sanitaire international (2005)4 de l’Organisation mondiale de la santé et de l’importance d’assurer l’accès aux pathogènes humains aux
-fins de préparation et d’intervention pour la santé publique,
+génétiques pour l’alimentation et l’agriculture ainsi que leur nature et leur
+importance particulières pour assurer la sécurité alimentaire à l’échelle mondiale et
+pour le développement durable de l’agriculture dans le contexte de l’atténuation de
+la pauvreté et des changements climatiques, et reconnaissant le rôle fondamental du
+Traité international sur les ressources phytogénétiques pour l’alimentation et
+l’agriculture3 et de la Commission des ressources génétiques pour l’alimentation et
+l’agriculture de la FAO à cet égard,
+tenant compte du Règlement sanitaire international (2005)4 de l’Organisation
+mondiale de la santé et de l’importance d’assurer l’accès aux pathogènes humains
+aux fins de préparation et d’intervention pour la santé publique,
 reconnaissant les travaux en cours sur l’accès et le partage des avantages dans
 d’autres instances internationales,
 rappelant le Système multilatéral d’accès et de partage des avantages créé en vertu
@@ -100,30 +106,35 @@ l’agriculture développé en harmonie avec la Convention,
 RS 0.910.6
 RS 0.818.103
 
-Accès aux ressources génétiques et partage juste et équitable des avantages.
-Prot. de Nagoya
+Accès aux ressources génétiques et partage juste et équitable des avantages
+découlant de leur utilisation. Prot. de Nagoya
 
 0.451.432
 
 reconnaissant que les instruments internationaux relatifs à l’accès et au partage des
 avantages devraient être complémentaires en vue d’atteindre les objectifs de la
 Convention,
-rappelant l’art. 8 j) de la Convention, tel qu’il a trait aux connaissances traditionnelles associées aux ressources génétiques et au partage juste et équitable des avantages
-découlant de l’utilisation de ces connaissances,
+rappelant l’art. 8 j) de la Convention, tel qu’il a trait aux connaissances
+traditionnelles associées aux ressources génétiques et au partage juste et équitable
+des avantages découlant de l’utilisation de ces connaissances,
 notant le lien d’interdépendance entre les ressources génétiques et les connaissances
 traditionnelles, le fait que ces ressources et ces connaissances sont indissociables
 pour les communautés autochtones et locales, et l’importance des connaissances
 traditionnelles pour la conservation de la diversité biologique et l’utilisation durable
 de ses éléments constitutifs, ainsi que pour la pérennité des moyens de subsistance
 des communautés concernées,
-reconnaissant la diversité des contextes dans lesquelles les connaissances traditionnelles associées aux ressources génétiques sont détenues ou possédées par les communautés autochtones et locales,
+reconnaissant la diversité des contextes dans lesquelles les connaissances
+traditionnelles associées aux ressources génétiques sont détenues ou possédées par
+les communautés autochtones et locales,
 sachant que les communautés autochtones et locales ont le droit d’identifier les
 détenteurs légitimes de leurs connaissances traditionnelles associées aux ressources
 génétiques au sein de leurs communautés,
-reconnaissant également les formes particulières sous lesquelles certains pays possèdent des connaissances traditionnelles associées aux ressources génétiques, que ces
-formes soient orales, documentaires ou autres, et qui reflètent un riche patrimoine
-culturel présentant un intérêt pour la conservation et l’utilisation durable de la diversité biologique,
-prenant note de la Déclaration des Nations Unies sur les droits des peuples autochtones,
+reconnaissant également les formes particulières sous lesquelles certains pays
+possèdent des connaissances traditionnelles associées aux ressources génétiques, que
+ces formes soient orales, documentaires ou autres, et qui reflètent un riche patrimoine culturel présentant un intérêt pour la conservation et l’utilisation durable de la
+diversité biologique,
+prenant note de la Déclaration des Nations Unies sur les droits des peuples
+autochtones,
 affirmant qu’aucune disposition du présent Protocole ne peut être interprétée comme
 entraînant la diminution ou l’extinction de droits que les communautés autochtones
 et locales ont déjà,
@@ -133,8 +144,12 @@ Art. 1
 
 Objectif
 
-L’objectif du présent Protocole est le partage juste et équitable des avantages découlant de l’utilisation des ressources génétiques, notamment grâce à un accès satisfaisant aux ressources génétiques et à un transfert approprié des technologies pertinentes, compte tenu de tous les droits sur ces ressources et aux technologies et grâce
-à un financement adéquat, contribuant ainsi à la conservation de la diversité biologique et à l’utilisation durable de ses éléments constitutifs.
+L’objectif du présent Protocole est le partage juste et équitable des avantages
+découlant de l’utilisation des ressources génétiques, notamment grâce à un accès
+satisfaisant aux ressources génétiques et à un transfert approprié des technologies
+pertinentes, compte tenu de tous les droits sur ces ressources et aux technologies et
+grâce à un financement adéquat, contribuant ainsi à la conservation de la diversité
+biologique et à l’utilisation durable de ses éléments constitutifs.
 
 3
 
@@ -157,9 +172,10 @@ b)
 
 c)
 
-«Utilisation des ressources génétiques» les activités de recherche et de développement sur la composition génétique et/ou biochimique de ressources
-génétiques, notamment par l’application de la biotechnologie, conformément
-à la définition fournie à l’art. 2 de la Convention;
+«Utilisation des ressources génétiques» les activités de recherche et de
+développement sur la composition génétique et/ou biochimique de
+ressources génétiques, notamment par l’application de la biotechnologie,
+conformément à la définition fournie à l’art. 2 de la Convention;
 
 d)
 
@@ -179,45 +195,55 @@ Art. 3
 Champ d’application
 
 Le présent Protocole s’applique aux ressources génétiques qui entrent dans le champ
-d’application de l’art. 15 de la Convention ainsi qu’aux avantages découlant de l’utilisation de ces ressources. Le présent Protocole s’applique également aux connaissances traditionnelles associées aux ressources génétiques qui entrent dans le champ
-d’application de la Convention et aux avantages découlant de l’utilisation de ces
-connaissances.
+d’application de l’art. 15 de la Convention ainsi qu’aux avantages découlant de l’utilisation de ces ressources. Le présent Protocole s’applique également aux
+connaissances traditionnelles associées aux ressources génétiques qui entrent dans le
+champ d’application de la Convention et aux avantages découlant de l’utilisation de
+ces connaissances.
 Art. 4
 
 Relation avec les accords et instruments internationaux
 
-1. Les dispositions du présent Protocole ne modifient en rien les droits et obligations découlant pour une Partie d’un accord international existant, sauf si l’exercice
-de ces droits ou le respect de ces obligations devait causer des dommages graves à la
-diversité biologique ou constituer pour elle une menace grave. Le présent paragraphe n’a pas pour objet de créer une hiérarchie entre le présent Protocole et
+1. Les dispositions du présent Protocole ne modifient en rien les droits et
+obligations découlant pour une Partie d’un accord international existant, sauf si
+l’exercice de ces droits ou le respect de ces obligations devait causer des dommages
+graves à la diversité biologique ou constituer pour elle une menace grave. Le présent
+paragraphe n’a pas pour objet de créer une hiérarchie entre le présent Protocole et
 d’autres instruments internationaux.
 2. Rien dans le présent Protocole n’empêche les Parties d’élaborer et d’appliquer
 d’autres accords pertinents, y compris d’autres accords spéciaux en matière d’accès
-et de partage des avantages, à condition qu’ils favorisent les objectifs de la Convention et du présent Protocole et n’aillent pas à leur encontre.
+et de partage des avantages, à condition qu’ils favorisent les objectifs de la
+Convention et du présent Protocole et n’aillent pas à leur encontre.
 3. Le présent Protocole s’applique dans un esprit de complémentarité réciproque
 avec les autres instruments internationaux pertinents. Les travaux ou pratiques utiles
-et pertinents en cours dans le cadre de ces instruments internationaux et organisations internationales compétentes devraient être dûment pris en compte, à condition
-qu’ils favorisent les objectifs de la Convention et du présent Protocole et n’aillent
-pas à leur encontre.
+et pertinents en cours dans le cadre de ces instruments internationaux et
+organisations internationales compétentes devraient être dûment pris en compte, à
+condition qu’ils favorisent les objectifs de la Convention et du présent Protocole et
+n’aillent pas à leur encontre.
 
 4
 
-Accès aux ressources génétiques et partage juste et équitable des avantages.
-Prot. de Nagoya
+Accès aux ressources génétiques et partage juste et équitable des avantages
+découlant de leur utilisation. Prot. de Nagoya
 
 0.451.432
 
-4. Le présent Protocole est l’instrument d’application des dispositions de la Convention relatives à l’accès et au partage des avantages. Lorsqu’un instrument international spécial sur l’accès et le partage des avantages s’applique, est conforme aux
-objectifs de la Convention et du présent Protocole et ne va pas à l’encontre de ces
-objectifs, le présent Protocole ne s’applique pas pour la ou les Partie(s) à cet instrument spécial en ce qui concerne la ressource génétique spécifique couverte par ledit
-instrument et pour les besoins de celui-ci.
+4. Le présent Protocole est l’instrument d’application des dispositions de la
+Convention relatives à l’accès et au partage des avantages. Lorsqu’un instrument
+international spécial sur l’accès et le partage des avantages s’applique, est conforme
+aux objectifs de la Convention et du présent Protocole et ne va pas à l’encontre de
+ces objectifs, le présent Protocole ne s’applique pas pour la ou les Partie(s) à cet
+instrument spécial en ce qui concerne la ressource génétique spécifique couverte par
+ledit instrument et pour les besoins de celui-ci.
 Art. 5
 
 Partage juste et équitable des avantages
 
-1. Conformément aux par. 3 et 7 de l’art. 15 de la Convention, les avantages découlant de l’utilisation des ressources génétiques et des applications et de la commercialisation subséquentes sont partagés de manière juste et équitable avec la Partie qui
-fournit lesdites ressources et qui est le pays d’origine de ces ressources ou une Partie
-qui a acquis les ressources génétiques conformément à la Convention. Ce partage est
-soumis à des conditions convenues d’un commun accord.
+1. Conformément aux par. 3 et 7 de l’art. 15 de la Convention, les avantages
+découlant de l’utilisation des ressources génétiques et des applications et de la
+commercialisation subséquentes sont partagés de manière juste et équitable avec la
+Partie qui fournit lesdites ressources et qui est le pays d’origine de ces ressources ou
+une Partie qui a acquis les ressources génétiques conformément à la Convention. Ce
+partage est soumis à des conditions convenues d’un commun accord.
 2. Chaque Partie prend des mesures législatives, administratives ou de politique
 générale, selon qu’il convient, dans le but d’assurer que les avantages découlant de
 l’utilisation des ressources génétiques qui sont détenues par les communautés
@@ -238,20 +264,23 @@ Art. 6
 
 Accès aux ressources génétiques
 
-1. Dans l’exercice de ses droits souverains sur ses ressources naturelles et conformément aux dispositions législatives ou réglementaires internes en matière d’accès
-et de partage des avantages, l’accès aux ressources génétiques en vue de leur utilisation est soumis au consentement préalable donné en connaissance de cause de la
-Partie qui fournit lesdites ressources, qui est le pays d’origine desdites ressources ou
-une Partie qui les a acquises conformément à la Convention, sauf décision contraire
-de cette Partie.
+1. Dans l’exercice de ses droits souverains sur ses ressources naturelles et
+conformément aux dispositions législatives ou réglementaires internes en matière
+d’accès et de partage des avantages, l’accès aux ressources génétiques en vue de leur
+utilisation est soumis au consentement préalable donné en connaissance de cause de
+la Partie qui fournit lesdites ressources, qui est le pays d’origine desdites ressources
+ou une Partie qui les a acquises conformément à la Convention, sauf décision
+contraire de cette Partie.
 2. Conformément à son droit interne, chaque Partie prend, selon qu’il convient, les
-mesures nécessaires pour s’assurer que le consentement préalable donné en connaissance de cause ou l’accord et la participation des communautés autochtones et
+mesures nécessaires pour s’assurer que le consentement préalable donné en
+connaissance de cause ou l’accord et la participation des communautés autochtones
 5
 
 0.451.432
 
 Protection de la nature et du paysage
 
-locales sont obtenus pour l’accès aux ressources génétiques, dès lors que leur droit
+et locales sont obtenus pour l’accès aux ressources génétiques, dès lors que leur droit
 d’accorder l’accès à ces ressources est établi.
 3. Conformément au par. 1 ci-dessus, chaque Partie qui exige le consentement
 préalable donné en connaissance de cause prend, selon qu’il convient, les mesures
@@ -269,11 +298,13 @@ ressources génétiques;
 
 c)
 
-mettre à disposition des informations sur la manière de solliciter un consentement préalable en connaissance de cause;
+mettre à disposition des informations sur la manière de solliciter un
+consentement préalable en connaissance de cause;
 
 d)
 
-prévoir une décision écrite d’une autorité nationale compétente, qui soit rendue de façon claire et transparente, sans engendrer de coûts excessifs, et
+prévoir une décision écrite d’une autorité nationale compétente, qui soit
+rendue de façon claire et transparente, sans engendrer de coûts excessifs, et
 dans un délai raisonnable;
 
 e)
@@ -281,7 +312,8 @@ e)
 prévoir la délivrance, au moment de l’accès aux ressources génétiques, d’un
 permis ou d’un document équivalent attestant de l’adoption de la décision
 d’accorder le consentement préalable en connaissance de cause et de la
-conclusion de conditions convenues d’un commun accord, et notifier le Centre d’échange sur l’accès et le partage des avantages en conséquence;
+conclusion de conditions convenues d’un commun accord, et notifier le
+Centre d’échange sur l’accès et le partage des avantages en conséquence;
 
 f)
 
@@ -293,7 +325,8 @@ cause ou l’accord et la participation des communautés autochtones et locales
 g)
 
 établir des règles et des procédures claires relatives à la demande et à
-l’établissement de conditions convenues d’un commun accord. Ces conditions doivent être arrêtées par écrit et peuvent inclure, entre autres:
+l’établissement de conditions convenues d’un commun accord. Ces
+conditions doivent être arrêtées par écrit et peuvent inclure, entre autres:
 i) uUne clause sur le règlement des différends,
 ii) les conditions de partage des avantages, compte tenu également des
 droits de propriété intellectuelle,
@@ -306,15 +339,16 @@ Accès aux connaissances traditionnelles associées
 aux ressources génétiques
 
 Conformément à son droit interne, chaque Partie prend, selon qu’il convient, les
-mesures appropriées pour faire en sorte que l’accès aux connaissances traditionnelles associées aux ressources génétiques détenues par les communautés autochtones
-et locales soit soumis au consentement préalable donné en connaissance de cause ou
-à l’accord et à la participation de ces communautés autochtones et locales, et que des
-conditions convenues d’un commun accord soient établies.
+mesures appropriées pour faire en sorte que l’accès aux connaissances
+traditionnelles associées aux ressources génétiques détenues par les communautés
+autochtones et locales soit soumis au consentement préalable donné en connaissance
+de cause ou à l’accord et à la participation de ces communautés autochtones et
+locales, et que des conditions convenues d’un commun accord soient établies.
 
 6
 
-Accès aux ressources génétiques et partage juste et équitable des avantages.
-Prot. de Nagoya
+Accès aux ressources génétiques et partage juste et équitable des avantages
+découlant de leur utilisation. Prot. de Nagoya
 
 Art. 8
 
@@ -335,11 +369,13 @@ d’intention quant aux objectifs de cette recherche;
 
 b)
 
-prend dûment en considération les situations d’urgence actuelles ou imminentes qui menacent ou nuisent à la santé humaine, animale ou végétale, telles que définies au niveau national ou international. Les Parties peuvent
-prendre en considération la nécessité d’accélérer l’accès aux ressources
-génétiques et le partage juste et équitable des avantages découlant de leur
-utilisation, y compris l’accès à des traitements abordables pour ceux qui sont
-dans le besoin, en particulier dans les pays en développement;
+prend dûment en considération les situations d’urgence actuelles ou
+imminentes qui menacent ou nuisent à la santé humaine, animale ou
+végétale, telles que définies au niveau national ou international. Les Parties
+peuvent prendre en considération la nécessité d’accélérer l’accès aux
+ressources génétiques et le partage juste et équitable des avantages découlant
+de leur utilisation, y compris l’accès à des traitements abordables pour ceux
+qui sont dans le besoin, en particulier dans les pays en développement;
 
 c)
 
@@ -358,17 +394,23 @@ Art. 10
 Mécanisme multilatéral mondial de partage des avantages
 
 Les Parties examinent la nécessité et les modalités d’un mécanisme multilatéral
-mondial de partage des avantages pour traiter le partage juste et équitable des avantages résultant de l’utilisation des ressources génétiques et des connaissances traditionnelles associées aux ressources génétiques qui se trouvent dans des situations
-transfrontières ou pour lesquelles il n’est pas possible d’accorder ou d’obtenir le
-consentement préalable donné en connaissance de cause. Les avantages partagés au
-moyen de ce mécanisme par les utilisateurs de ressources génétiques et de connaissances traditionnelles associées aux ressources génétiques sont utilisés pour favoriser la conservation de la diversité biologique et l’utilisation durable de ses éléments constitutifs à l’échelle mondiale.
+mondial de partage des avantages pour traiter le partage juste et équitable des
+avantages résultant de l’utilisation des ressources génétiques et des connaissances
+traditionnelles associées aux ressources génétiques qui se trouvent dans des
+situations transfrontières ou pour lesquelles il n’est pas possible d’accorder ou
+d’obtenir le consentement préalable donné en connaissance de cause. Les avantages
+partagés au moyen de ce mécanisme par les utilisateurs de ressources génétiques et
+de connaissances traditionnelles associées aux ressources génétiques sont utilisés
+pour favoriser la conservation de la diversité biologique et l’utilisation durable de
+ses éléments constitutifs à l’échelle mondiale.
 Art. 11
 
 Coopération transfrontière
 
 1. Lorsque les mêmes ressources génétiques sont situées in situ sur le territoire de
 plus d’une Partie, les Parties concernées s’efforcent de coopérer, selon qu’il
-convient, en vue d’appliquer le présent Protocole, avec la participation des communautés autochtones et locales concernées, s’il y a lieu.
+convient, en vue d’appliquer le présent Protocole, avec la participation des
+communautés autochtones et locales concernées, s’il y a lieu.
 
 7
 
@@ -379,7 +421,8 @@ Protection de la nature et du paysage
 2. Lorsque les mêmes connaissances traditionnelles associées à des ressources
 génétiques sont partagées par des communautés autochtones et locales différentes
 dans plusieurs Parties, ces Parties s’efforcent de coopérer, selon qu’il convient, avec
-la participation des communautés autochtones et locales concernées en vue de réaliser l’objectif du présent Protocole.
+la participation des communautés autochtones et locales concernées en vue de
+réaliser l’objectif du présent Protocole.
 Art. 12
 
 Connaissances traditionnelles associées aux ressources génétiques
@@ -391,16 +434,18 @@ protocoles et procédures, pour tout ce qui concerne les connaissances tradition
 associées aux ressources génétiques.
 2. Avec la participation active des communautés autochtones et locales concernées,
 les Parties établissent des mécanismes pour informer les utilisateurs potentiels de
-connaissances traditionnelles associées aux ressources génétiques de leurs obligations, y compris les mesures diffusées par le biais du Centre d’échange sur l’accès et
-le partage des avantages en matière d’accès à ces connaissances et de partage juste et
-équitable des avantages découlant de leur utilisation.
+connaissances traditionnelles associées aux ressources génétiques de leurs
+obligations, y compris les mesures diffusées par le biais du Centre d’échange sur
+l’accès et le partage des avantages en matière d’accès à ces connaissances et de
+partage juste et équitable des avantages découlant de leur utilisation.
 3. Les Parties s’efforcent d’appuyer, selon qu’il convient, l’élaboration par les
 communautés autochtones et locales, y compris les femmes de ces communautés,
 de:
 a)
 
-protocoles communautaires relatifs à l’accès aux connaissances traditionnelles associées aux ressources génétiques et au partage juste et équitable des
-avantages découlant de leur utilisation;
+protocoles communautaires relatifs à l’accès aux connaissances
+traditionnelles associées aux ressources génétiques et au partage juste et
+équitable des avantages découlant de leur utilisation;
 
 b)
 
@@ -412,7 +457,8 @@ ressources génétiques; et
 c)
 
 clauses contractuelles types pour le partage des avantages découlant de
-l’utilisation des connaissances traditionnelles associées aux ressources génétiques.
+l’utilisation des connaissances traditionnelles associées aux ressources
+génétiques.
 
 4. En appliquant le présent Protocole, les Parties, dans la mesure du possible, ne
 limitent pas l’utilisation coutumière ou l’échange de ressources génétiques et de
@@ -433,14 +479,16 @@ procédures d’obtention du consentement préalable donné en connaissance de
 cause et sur l’établissement de conditions convenues d’un commun accord, y
 compris le partage des avantages;
 
-Accès aux ressources génétiques et partage juste et équitable des avantages.
-Prot. de Nagoya
+Accès aux ressources génétiques et partage juste et équitable des avantages
+découlant de leur utilisation. Prot. de Nagoya
 
 0.451.432
 
 b)
 
-aux demandeurs d’accès aux connaissances traditionnelles associées aux ressources génétiques, dans la mesure du possible, des informations sur les procédures d’obtention du consentement préalable donné en connaissance de
+aux demandeurs d’accès aux connaissances traditionnelles associées aux
+ressources génétiques, dans la mesure du possible, des informations sur les
+procédures d’obtention du consentement préalable donné en connaissance de
 cause ou l’accord et la participation, selon qu’il convient, des communautés
 autochtones et locales, et sur l’établissement de conditions convenues d’un
 commun accord, y compris le partage des avantages; et
@@ -459,14 +507,18 @@ une preuve écrite que les conditions d’accès ont été respectées, et de fo
 conseils sur les procédures et les conditions d’obtention du consentement préalable
 donné en connaissance de cause et de conclusion de conditions convenues d’un
 commun accord.
-3. Une Partie peut désigner une seule entité pour cumuler les fonctions de correspondant national et d’autorité nationale compétente.
+3. Une Partie peut désigner une seule entité pour cumuler les fonctions de
+correspondant national et d’autorité nationale compétente.
 4. Chaque Partie communique au Secrétariat, au plus tard à la date d’entrée en
-vigueur du présent Protocole pour elle, les coordonnées de son correspondant national et de son autorité ou ses autorités nationales compétentes. Lorsqu’une Partie
+vigueur du présent Protocole pour elle, les coordonnées de son correspondant
+national et de son autorité ou ses autorités nationales compétentes. Lorsqu’une Partie
 désigne plus d’une autorité nationale compétente, elle indique au Secrétariat, avec sa
 notification à cet effet, quels sont les domaines de responsabilité respectifs de ces
 autorités. Le cas échéant, il sera au moins précisé quelle est l’autorité compétente
-responsable des ressources génétiques sollicitées. Chaque Partie notifie immédiatement au Secrétariat toute modification de la désignation de son correspondant national ou des coordonnées ou des responsabilités de son ou ses autorités nationales
-compétentes.
+responsable des ressources génétiques sollicitées. Chaque Partie notifie
+immédiatement au Secrétariat toute modification de la désignation de son
+correspondant national ou des coordonnées ou des responsabilités de son ou ses
+autorités nationales compétentes.
 5. Le Secrétariat met cette information à disposition en vertu du par. 4 ci-dessus par
 le biais du Centre d’échange sur l’accès et le partage des avantages.
 Art. 14
@@ -481,7 +533,7 @@ particulier, il permet d’accéder aux informations pertinentes que fournit cha
 Partie pour l’application du présent Protocole.
 2. Sans préjudice de la protection des informations confidentielles, chaque Partie
 communique au Centre d’échange sur l’accès et le partage des avantages toute
-information qu’elle est tenue de fournir en vertu du présent Protocole et des déci-
+information qu’elle est tenue de fournir en vertu du présent Protocole et des
 
 9
 
@@ -489,8 +541,8 @@ information qu’elle est tenue de fournir en vertu du présent Protocole et des
 
 Protection de la nature et du paysage
 
-sions prises par la Conférence des Parties siégeant en tant que réunion des Parties au
-présent Protocole. Ces informations comprennent notamment:
+décisions prises par la Conférence des Parties siégeant en tant que réunion des
+Parties au présent Protocole. Ces informations comprennent notamment:
 a)
 
 les mesures législatives, administratives et de politique générale en matière
@@ -498,18 +550,21 @@ d’accès et de partage des avantages;
 
 b)
 
-les informations concernant le correspondant national et l’autorité ou les autorités nationales compétentes; et
+les informations concernant le correspondant national et l’autorité ou les
+autorités nationales compétentes; et
 
 c)
 
-les permis ou documents équivalents délivrés au moment de l’accès pour attester de la décision d’accorder le consentement préalable en connaissance
+les permis ou documents équivalents délivrés au moment de l’accès pour
+attester de la décision d’accorder le consentement préalable en connaissance
 de cause et de la conclusion de conditions convenues d’un commun accord.
 
 3. Des informations supplémentaires, le cas échéant et selon qu’il convient, peuvent
 inclure:
 a)
 
-les autorités compétentes pertinentes des communautés autochtones et locales, et des renseignements, selon qu’il en est décidé;
+les autorités compétentes pertinentes des communautés autochtones et
+locales, et des renseignements, selon qu’il en est décidé;
 
 b)
 
@@ -548,8 +603,8 @@ de violation présumée des dispositions législatives ou réglementaires intern
 
 10
 
-Accès aux ressources génétiques et partage juste et équitable des avantages.
-Prot. de Nagoya
+Accès aux ressources génétiques et partage juste et équitable des avantages
+découlant de leur utilisation. Prot. de Nagoya
 
 Art. 16
 
@@ -562,7 +617,8 @@ connaissances traditionnelles associées aux ressources génétiques
 1. Chaque Partie prend des mesures législatives, administratives ou de politique
 générale appropriées, efficaces et proportionnées, selon qu’il convient, afin de
 garantir que l’accès aux connaissances traditionnelles associées aux ressources génétiques utilisées sous sa juridiction a été soumis au consentement préalable donné en
-connaissance de cause ou à l’accord et à la participation des communautés autochtones et locales et que des conditions convenues d’un commun accord ont été établies, conformément aux dispositions législatives ou réglementaires internes relatives à l’accès et au partage des avantages de l’autre Partie où ces communautés
+connaissance de cause ou à l’accord et à la participation des communautés autochtones et locales et que des conditions convenues d’un commun accord ont été
+établies, conformément aux dispositions législatives ou réglementaires internes relatives à l’accès et au partage des avantages de l’autre Partie où ces communautés
 autochtones et locales sont situées.
 2. Chaque Partie prend des mesures appropriées, efficaces et proportionnées pour
 traiter des situations de non-respect des mesures adoptées conformément au par. 1
@@ -574,8 +630,9 @@ Art. 17
 
 Surveillance de l’utilisation des ressources génétiques
 
-1. Afin de favoriser le respect des règles applicables, chaque Partie prend des mesures appropriées pour surveiller l’utilisation des ressources génétiques et augmenter la
-transparence concernant cette utilisation. Ces mesures comprennent:
+1. Afin de favoriser le respect des règles applicables, chaque Partie prend des
+mesures appropriées pour surveiller l’utilisation des ressources génétiques et
+augmenter la transparence concernant cette utilisation. Ces mesures comprennent:
 a)
 
 la désignation d’un ou plusieurs points de contrôle, comme suit:
@@ -585,23 +642,29 @@ consentement préalable donné en connaissance de cause, la source de la
 ressource génétique, l’existence de conditions convenues d’un commun
 accord et/ou l’utilisation des ressources génétiques, le cas échéant,
 ii) chaque Partie, s’il y a lieu et selon les caractéristiques particulières du
-point de contrôle désigné, exige que les utilisateurs de ressources génétiques fournissent à un point de contrôle désigné les renseignements
-précisés dans le paragraphe ci-dessus. Chaque Partie prend des mesures
-appropriées, efficaces et proportionnées pour traiter les situations de
-non-respect,
-iii) ces renseignements, y compris ceux provenant de certificats de conformité reconnus à l’échelle internationale lorsqu’ils sont disponibles, doivent être donnés aux autorités nationales compétentes, à la Partie qui
-donne le consentement préalable en connaissance de cause et au Centre
-d’échange sur l’accès et le partage des avantages, selon qu’il convient
-et sans préjudice des informations confidentielles,
+point de contrôle désigné, exige que les utilisateurs de ressources
+génétiques fournissent à un point de contrôle désigné les
+renseignements précisés dans le paragraphe ci-dessus. Chaque Partie
+prend des mesures appropriées, efficaces et proportionnées pour traiter
+les situations de non-respect,
+iii) ces renseignements, y compris ceux provenant de certificats de
+conformité reconnus à l’échelle internationale lorsqu’ils sont
+disponibles, doivent être donnés aux autorités nationales compétentes, à
+la Partie qui donne le consentement préalable en connaissance de cause
+et au Centre d’échange sur l’accès et le partage des avantages, selon
+qu’il convient et sans préjudice des informations confidentielles,
 iv) les points de contrôle doivent être opérationnels et leurs fonctions
-devraient correspondre à l’application des dispositions du présent ali11
+devraient correspondre à l’application des dispositions du présent
+11
 
 0.451.432
 
 Protection de la nature et du paysage
 
-néa a). Ils devraient être en lien avec l’utilisation des ressources génétiques ou avec la collecte d’informations pertinentes, entre autres, à tout
-stade de la recherche, du développement, de l’innovation, de la précommercialisation ou de la commercialisation;
+alinéa a). Ils devraient être en lien avec l’utilisation des ressources
+génétiques ou avec la collecte d’informations pertinentes, entre autres, à
+tout stade de la recherche, du développement, de l’innovation, de la
+précommercialisation ou de la commercialisation;
 b)
 
 l’encouragement des utilisateurs et des fournisseurs de ressources génétiques
@@ -620,9 +683,11 @@ avantages constitue un certificat de conformité reconnu à l’échelle interna
 3. Un certificat de conformité reconnu à l’échelle internationale prouve que l’accès
 à la ressource génétique dont il traite a fait l’objet d’un consentement préalable
 donné en connaissance de cause et que des conditions convenues d’un commun
-accord ont été établies, conformément aux dispositions législatives ou réglementaires internes relatives à l’accès et au partage des avantages de la Partie accordant le
-consentement préalable donné en connaissance de cause.
-4. Le certificat de conformité reconnu à l’échelle internationale contient au minimum les renseignements suivants lorsqu’ils ne sont pas confidentiels:
+accord ont été établies, conformément aux dispositions législatives ou
+réglementaires internes relatives à l’accès et au partage des avantages de la Partie
+accordant le consentement préalable donné en connaissance de cause.
+4. Le certificat de conformité reconnu à l’échelle internationale contient au
+minimum les renseignements suivants lorsqu’ils ne sont pas confidentiels:
 a)
 
 l’autorité de délivrance;
@@ -674,14 +739,15 @@ règlement des différends, notamment:
 
 12
 
-Accès aux ressources génétiques et partage juste et équitable des avantages.
-Prot. de Nagoya
+Accès aux ressources génétiques et partage juste et équitable des avantages
+découlant de leur utilisation. Prot. de Nagoya
 
 0.451.432
 
 a)
 
-la juridiction à laquelle ils soumettront les procédures de règlement des différends;
+la juridiction à laquelle ils soumettront les procédures de règlement des
+différends;
 
 b)
 
@@ -692,7 +758,8 @@ c)
 la possibilité de recourir à d’autres modes de règlement des différends, tels
 que la médiation et l’arbitrage.
 
-2. Chaque Partie veille à garantir la possibilité de recours dans son système juridique, conformément aux règles juridictionnelles applicables, en cas de différend
+2. Chaque Partie veille à garantir la possibilité de recours dans son système
+juridique, conformément aux règles juridictionnelles applicables, en cas de différend
 concernant les conditions convenues d’un commun accord.
 3. Chaque Partie prend, selon qu’il convient, des mesures effectives concernant:
 a)
@@ -723,7 +790,8 @@ Codes de conduite, lignes directrices et
 bonnes pratiques et/ou normes
 
 1. Chaque Partie encourage, selon qu’il convient, l’élaboration, la mise à jour et
-l’utilisation de codes de conduite volontaires, de lignes directrices et bonnes pratiques et/ou normes relatifs à l’accès et au partage des avantages.
+l’utilisation de codes de conduite volontaires, de lignes directrices et bonnes
+pratiques et/ou normes relatifs à l’accès et au partage des avantages.
 2. La Conférence des Parties siégeant en tant que réunion des Parties au présent
 Protocole examine périodiquement l’utilisation de codes de conduite volontaires, de
 lignes directrices et bonnes pratiques et/ou normes et envisage l’adoption de codes
@@ -747,11 +815,13 @@ Protection de la nature et du paysage
 
 b)
 
-l’organisation de réunions de communautés autochtones et locales et de parties prenantes concernées;
+l’organisation de réunions de communautés autochtones et locales et de
+parties prenantes concernées;
 
 c)
 
-la mise en place et le maintien de bureaux d’assistance pour les communautés autochtones et locales, et les parties prenantes concernées;
+la mise en place et le maintien de bureaux d’assistance pour les
+communautés autochtones et locales, et les parties prenantes concernées;
 
 d)
 
@@ -759,7 +829,9 @@ la diffusion d’informations par le biais d’un centre d’échange national;
 
 e)
 
-la promotion de codes de conduite volontaires, de lignes directrices et bonnes pratiques et/ou normes en consultation avec les communautés autochtones et locales et les parties prenantes concernées;
+la promotion de codes de conduite volontaires, de lignes directrices et
+bonnes pratiques et/ou normes en consultation avec les communautés
+autochtones et locales et les parties prenantes concernées;
 
 f)
 
@@ -775,7 +847,8 @@ avantages;
 
 h)
 
-la participation des communautés autochtones et locales et des parties prenantes concernées à l’application du présent Protocole; et
+la participation des communautés autochtones et locales et des parties
+prenantes concernées à l’application du présent Protocole; et
 
 i)
 
@@ -786,7 +859,8 @@ Art. 22
 
 Capacités
 
-1. Les Parties coopèrent à la création et au développement de capacités et au renforcement des ressources humaines et des capacités institutionnelles en vue de
+1. Les Parties coopèrent à la création et au développement de capacités et au
+renforcement des ressources humaines et des capacités institutionnelles en vue de
 l’application effective du présent Protocole dans les pays en développement Parties,
 en particulier dans les pays les moins avancés et dans les petits Etats insulaires en
 développement parmi eux, ainsi que dans les Parties à économie en transition, y
@@ -796,25 +870,27 @@ participation des communautés autochtones et locales et des parties prenantes
 concernées, y compris les organisations non gouvernementales et le secteur privé.
 2. Les besoins des pays en développement Parties, en particulier ceux des pays les
 moins avancés et des petits Etats insulaires en développement parmi eux, ainsi que
-des Parties à économie en transition en matière de ressources financières conformément aux dispositions pertinentes de la Convention, sont pleinement pris en compte
-dans la création et le renforcement des capacités aux fins de l’application du présent
-Protocole.
+des Parties à économie en transition en matière de ressources financières
+conformément aux dispositions pertinentes de la Convention, sont pleinement pris
+en compte dans la création et le renforcement des capacités aux fins de l’application
+du présent Protocole.
 3. Pour servir de base à l’adoption de mesures appropriées pour l’application du
 présent Protocole, les pays en développement Parties, en particulier les pays les
 moins avancés et les petits Etats insulaires en développement parmi eux, ainsi que
-les Parties à économie en transition devraient identifier leurs besoins et leurs priorités en matière de capacités nationales au moyen d’autoévaluations des capacités
-nationales. Ce faisant, ces Parties devraient soutenir les besoins et les priorités des
-communautés autochtones et locales et des parties prenantes concernées en matière
+les Parties à économie en transition devraient identifier leurs besoins et leurs
+priorités en matière de capacités nationales au moyen d’autoévaluations des
+capacités nationales. Ce faisant, ces Parties devraient soutenir les besoins et les
+priorités des communautés autochtones et locales et des parties prenantes concernées
 
 14
 
-Accès aux ressources génétiques et partage juste et équitable des avantages.
-Prot. de Nagoya
+Accès aux ressources génétiques et partage juste et équitable des avantages
+découlant de leur utilisation. Prot. de Nagoya
 
 0.451.432
 
-de capacités recensés par celles-ci, en mettant l’accent sur les besoins de capacités et
-les priorités des femmes.
+en matière de capacités recensés par celles-ci, en mettant l’accent sur les besoins de
+capacités et les priorités des femmes.
 4. Pour favoriser l’application du présent Protocole, la création et le renforcement
 des capacités pourraient viser notamment les domaines essentiels suivants:
 a)
@@ -855,7 +931,8 @@ la surveillance du respect des règles et la mise en conformité avec celles-ci;
 
 d)
 
-l’emploi des meilleurs outils de communication et systèmes Internet disponibles pour les activités relatives à l’accès et au partage des avantages;
+l’emploi des meilleurs outils de communication et systèmes Internet
+disponibles pour les activités relatives à l’accès et au partage des avantages;
 
 e)
 
@@ -867,12 +944,14 @@ la bioprospection, la recherche associée et les études taxonomiques;
 
 g)
 
-le transfert de technologie ainsi que les infrastructures et la capacité technique permettant d’en assurer la pérennité;
+le transfert de technologie ainsi que les infrastructures et la capacité
+technique permettant d’en assurer la pérennité;
 
 h)
 
 l’augmentation de la contribution des activités d’accès et de partage des
-avantages à la conservation de la diversité biologique et à l’utilisation durable de ses éléments constitutifs;
+avantages à la conservation de la diversité biologique et à l’utilisation
+durable de ses éléments constitutifs;
 
 i)
 
@@ -904,16 +983,23 @@ Transfert de technologie, collaboration et coopération
 Conformément aux art. 15, 16, 18 et 19 de la Convention, les Parties collaborent et
 coopèrent aux programmes de recherche et de développement techniques et scientifiques, y compris les activités de recherche biotechnologique, afin de réaliser
 l’objectif du présent Protocole. Les Parties s’engagent à appuyer et à encourager
-l’accès des pays en développement Parties à la technologie et le transfert de technologie à ces pays, en particulier les pays les moins avancés et les petits Etats insulaires en développement parmi eux, ainsi que les Parties à économie en transition, afin
-de favoriser le développement et le renforcement d’une base technologique et scientifique solide et viable pour la réalisation des objectifs de la Convention et du présent Protocole. Dans la mesure du possible et selon qu’il convient, ces activités de
-collaboration ont lieu sur le territoire et avec la participation de la Partie ou des
-Parties fournissant les ressources génétiques, qui sont les pays d’origine de ces
-ressources, ou des Parties qui les ont acquises conformément à la Convention.
+l’accès des pays en développement Parties à la technologie et le transfert de
+technologie à ces pays, en particulier les pays les moins avancés et les petits Etats
+insulaires en développement parmi eux, ainsi que les Parties à économie en
+transition, afin de favoriser le développement et le renforcement d’une base
+technologique et scientifique solide et viable pour la réalisation des objectifs de la
+Convention et du présent Protocole. Dans la mesure du possible et selon qu’il
+convient, ces activités de collaboration ont lieu sur le territoire et avec la
+participation de la Partie ou des Parties fournissant les ressources génétiques, qui
+sont les pays d’origine de ces ressources, ou des Parties qui les ont acquises
+conformément à la Convention.
 Art. 24
 
 Non-parties
 
-Les Parties encouragent les non-Parties à respecter le présent Protocole et à communiquer au Centre d’échange sur l’accès et le partage des avantages des renseignements appropriés.
+Les Parties encouragent les non-Parties à respecter le présent Protocole et à
+communiquer au Centre d’échange sur l’accès et le partage des avantages des
+renseignements appropriés.
 Art. 25
 
 Mécanisme de financement et ressources financières
@@ -927,21 +1013,22 @@ présent Protocole, la Conférence des Parties siégeant en tant que réunion de
 au présent Protocole tient compte, lorsqu’elle fournit des orientations concernant le
 mécanisme de financement visé au par. 2 ci-dessus pour examen par la Conférence
 des Parties, du besoin de ressources financières des pays en développement Parties,
-en particulier des pays les moins avancés et des petits Etats insulaires en développement parmi eux, et des Parties à économie en transition, ainsi que des besoins de
-capacités et des priorités des communautés autochtones et locales, y compris les
-femmes de ces communautés.
+en particulier des pays les moins avancés et des petits Etats insulaires en
+développement parmi eux, et des Parties à économie en transition, ainsi que des
+besoins de capacités et des priorités des communautés autochtones et locales, y
+compris les femmes de ces communautés.
 4. Dans le cadre du par. 1 ci-dessus, les Parties tiennent également compte des
 besoins des pays en développement Parties, en particulier ceux des pays les moins
 avancés et des petits Etats insulaires en développement parmi eux, ainsi que ceux
-des Parties à économie en transition, lorsqu’elles s’efforcent de déterminer et satisfaire leurs besoins en matière de création et de renforcement de capacités aux fins de
-l’application du présent Protocole.
+des Parties à économie en transition, lorsqu’elles s’efforcent de déterminer et
+satisfaire leurs besoins en matière de création et de renforcement de capacités aux
+fins de l’application du présent Protocole.
 5. Les orientations fournies au mécanisme de financement de la Convention dans
 les décisions pertinentes de la Conférence des Parties, y compris celles qui ont été
-
 16
 
-Accès aux ressources génétiques et partage juste et équitable des avantages.
-Prot. de Nagoya
+Accès aux ressources génétiques et partage juste et équitable des avantages
+découlant de leur utilisation. Prot. de Nagoya
 
 0.451.432
 
@@ -963,13 +1050,16 @@ des Parties siégeant en tant que réunion des Parties au présent Protocole. Lo
 Conférence des Parties siège en tant que réunion des Parties au présent Protocole, les
 décisions qui sont prises en vertu du présent Protocole le sont seulement par les
 Parties au présent Protocole.
-3. Lorsque la Conférence des Parties siège en tant que réunion des Parties au présent Protocole, tout membre du Bureau de la Conférence des Parties représentant
+3. Lorsque la Conférence des Parties siège en tant que réunion des Parties au
+présent Protocole, tout membre du Bureau de la Conférence des Parties représentant
 une Partie à la Convention qui n’est pas Partie au présent Protocole à ce moment-là
 est remplacé par un nouveau membre qui est élu par les Parties au présent Protocole
 parmi elles.
 4. La Conférence des Parties siégeant en tant que réunion des Parties au présent
 Protocole suit régulièrement l’application du présent Protocole et prend, dans le
-cadre de son mandat, les décisions nécessaires pour en favoriser l’application effective. Elle s’acquitte des fonctions qui lui sont assignées par le présent Protocole et:
+cadre de son mandat, les décisions nécessaires pour en favoriser l’application
+effective. Elle s’acquitte des fonctions qui lui sont assignées par le présent Protocole
+et:
 a)
 
 formule des recommandations sur toute question concernant l’application du
@@ -988,7 +1078,10 @@ intergouvernementaux et non gouvernementaux compétents;
 
 d)
 
-détermine la présentation et la périodicité de la transmission des informations à communiquer en application de l’art. 29 du présent Protocole et examine ces informations ainsi que les rapports soumis par tout organe subsidiaire;
+détermine la présentation et la périodicité de la transmission des
+informations à communiquer en application de l’art. 29 du présent Protocole
+et examine ces informations ainsi que les rapports soumis par tout organe
+subsidiaire;
 
 e)
 
@@ -996,18 +1089,20 @@ examine et adopte, en tant que de besoin, les amendements au Protocole et à
 son annexe, ainsi que toutes annexes additionnelles au Protocole, jugés
 nécessaires pour son application; et
 
-f)
-
-exerce toute autre fonction que pourrait exiger l’application du présent Protocole.
 17
 
 0.451.432
+f)
 
 Protection de la nature et du paysage
 
-5. Le règlement intérieur de la Conférence des Parties et les règles de gestion financière de la Convention s’appliquent mutatis mutandis au présent Protocole, à moins
-que la Conférence des Parties siégeant en tant que réunion des Parties au présent
-Protocole n’en décide autrement par consensus.
+exerce toute autre fonction que pourrait exiger l’application du présent
+Protocole.
+
+5. Le règlement intérieur de la Conférence des Parties et les règles de gestion
+financière de la Convention s’appliquent mutatis mutandis au présent Protocole, à
+moins que la Conférence des Parties siégeant en tant que réunion des Parties au
+présent Protocole n’en décide autrement par consensus.
 6. La première réunion de la Conférence des Parties à la Convention siégeant en
 tant que réunion des Parties au présent Protocole est convoquée par le Secrétariat et
 tenue concurremment avec la première réunion de la Conférence des Parties qui se
@@ -1022,10 +1117,13 @@ Conférence des Parties siégeant en tant que réunion des Parties au présent P
 le juge nécessaire, ou à la demande écrite d’une Partie, sous réserve que cette
 demande soit appuyée par un tiers au moins des Parties dans les six mois suivant sa
 communication aux Parties par le Secrétariat.
-8. L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, ainsi que tout Etat membre desdites organisations
-ou tout observateur auprès desdites organisations qui n’est pas Partie à la Convention, peuvent être représentés en qualité d’observateur aux réunions de la Conférence des Parties siégeant en tant que réunion des Parties au présent Protocole. Tout
-organe ou institution, à caractère national ou international, gouvernemental ou non
-gouvernemental, compétent dans des domaines visés par le présent Protocole et
+8. L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence
+internationale de l’énergie atomique, ainsi que tout Etat membre desdites
+organisations ou tout observateur auprès desdites organisations qui n’est pas Partie à
+la Convention, peuvent être représentés en qualité d’observateur aux réunions de la
+Conférence des Parties siégeant en tant que réunion des Parties au présent Protocole.
+Tout organe ou institution, à caractère national ou international, gouvernemental ou
+non gouvernemental, compétent dans des domaines visés par le présent Protocole et
 ayant informé le Secrétariat de son souhait d’être représenté en qualité d’observateur
 à une réunion de la Conférence des Parties siégeant en tant que réunion des Parties
 au présent Protocole, peut être admis en cette qualité à moins qu’un tiers au moins
@@ -1045,60 +1143,66 @@ participer, en qualité d’observateur, aux travaux de toute réunion d’un te
 subsidiaire. Lorsqu’un organe subsidiaire de la Convention agit en tant qu’organe
 subsidiaire du présent Protocole, les décisions relevant du présent Protocole sont
 prises uniquement par les Parties au présent Protocole.
-3. Lorsqu’un organe subsidiaire de la Convention exerce ses fonctions sur des
-questions concernant le présent Protocole, tout membre du Bureau de cet organe
-subsidiaire représentant une Partie à la Convention qui n’est pas Partie au présent
+
 18
 
-Accès aux ressources génétiques et partage juste et équitable des avantages.
-Prot. de Nagoya
+Accès aux ressources génétiques et partage juste et équitable des avantages
+découlant de leur utilisation. Prot. de Nagoya
 
 0.451.432
 
+3. Lorsqu’un organe subsidiaire de la Convention exerce ses fonctions sur des
+questions concernant le présent Protocole, tout membre du Bureau de cet organe
+subsidiaire représentant une Partie à la Convention qui n’est pas Partie au présent
 Protocole à ce moment-là est remplacé par un nouveau membre qui est élu par les
 Parties au présent Protocole parmi elles.
 Art. 28
 
 Secrétariat
 
-1. Le Secrétariat établi en vertu de l’art. 24 de la Convention fait fonction de Secrétariat du présent Protocole.
+1. Le Secrétariat établi en vertu de l’art. 24 de la Convention fait fonction de
+Secrétariat du présent Protocole.
 2. Le par. 1 de l’art. 24 de la Convention relatif aux fonctions du Secrétariat
 s’applique mutatis mutandis au présent Protocole.
 3. Pour autant qu’ils sont distincts, les coûts des services de secrétariat afférents au
-présent Protocole sont pris en charge par les Parties au présent Protocole. La Conférence des Parties siégeant en tant que réunion des Parties au présent Protocole prend,
-à sa première réunion, les dispositions financières nécessaires à cet effet.
+présent Protocole sont pris en charge par les Parties au présent Protocole. La
+Conférence des Parties siégeant en tant que réunion des Parties au présent Protocole
+prend, à sa première réunion, les dispositions financières nécessaires à cet effet.
 Art. 29
 
 Suivi et établissement des rapports
 
 Chaque Partie veille au respect des obligations qui sont les siennes en vertu du
-présent Protocole et, à des intervalles réguliers et sous la forme décidés par la Conférence des Parties siégeant en tant que réunion des Parties au présent Protocole, fait
-rapport à la Conférence des Parties siégeant en tant que réunion des Parties au présent Protocole sur les mesures qu’elle a prises pour en appliquer les dispositions.
+présent Protocole et, à des intervalles réguliers et sous la forme décidés par la
+Conférence des Parties siégeant en tant que réunion des Parties au présent Protocole,
+fait rapport à la Conférence des Parties siégeant en tant que réunion des Parties au
+présent Protocole sur les mesures qu’elle a prises pour en appliquer les dispositions.
 Art. 30
 
 Procédures et mécanismes propres à encourager le respect
 des dispositions du présent Protocole
 
-La Conférence des Parties siégeant en tant que réunion des Parties au présent Protocole examine et approuve, à sa première réunion, des procédures et des mécanismes
-institutionnels de coopération propres à encourager le respect des dispositions du
-présent Protocole et à traiter les cas de non-respect. Ces procédures et mécanismes
-comportent des dispositions visant à offrir des conseils ou une assistance, le cas
-échéant. Ils sont distincts et sans préjudice de la procédure et des mécanismes de
-règlement des différends prévus à l’art. 27 de la Convention.
+La Conférence des Parties siégeant en tant que réunion des Parties au présent
+Protocole examine et approuve, à sa première réunion, des procédures et des
+mécanismes institutionnels de coopération propres à encourager le respect des
+dispositions du présent Protocole et à traiter les cas de non-respect. Ces procédures
+et mécanismes comportent des dispositions visant à offrir des conseils ou une
+assistance, le cas échéant. Ils sont distincts et sans préjudice de la procédure et des
+mécanismes de règlement des différends prévus à l’art. 27 de la Convention.
 Art. 31
 
 Evaluation et examen
 
-La Conférence des Parties siégeant en tant que réunion des Parties au présent Protocole procède, quatre ans après l’entrée en vigueur du présent Protocole, puis ensuite
-à des intervalles déterminés par la Conférence des Parties siégeant en tant que
-réunion des Parties au présent Protocole, à une évaluation de son efficacité.
+La Conférence des Parties siégeant en tant que réunion des Parties au présent
+Protocole procède, quatre ans après l’entrée en vigueur du présent Protocole, puis
+ensuite à des intervalles déterminés par la Conférence des Parties siégeant en tant
+que réunion des Parties au présent Protocole, à une évaluation de son efficacité.
 Art. 32
 
 Signature
 
 Le présent Protocole est ouvert à la signature des Parties à la Convention au Siège de
 l’Organisation des Nations Unies à New York du 2 février 2011 au 1er février 2012.
-
 19
 
 0.451.432
@@ -1120,8 +1224,9 @@ régionale d’intégration économique, de son instrument de ratification, d’
 d’approbation ou d’adhésion, soit au moment où la Convention entre en vigueur
 pour cet Etat ou cette organisation régionale d’intégration économique, la date la
 plus tardive étant retenue.
-3. Aux fins des par. 1 et 2 ci-dessus, aucun des instruments déposés par une organisation régionale d’intégration économique n’est considéré comme venant s’ajouter
-aux instruments déjà déposés par les Etats membres de ladite organisation.
+3. Aux fins des par. 1 et 2 ci-dessus, aucun des instruments déposés par une
+organisation régionale d’intégration économique n’est considéré comme venant
+s’ajouter aux instruments déjà déposés par les Etats membres de ladite organisation.
 Art. 34
 
 Réserves
@@ -1150,8 +1255,8 @@ Fait à Nagoya, le vingt-neuf octobre deux mil dix.
 
 20
 
-Accès aux ressources génétiques et partage juste et équitable des avantages.
-Prot. de Nagoya
+Accès aux ressources génétiques et partage juste et équitable des avantages
+découlant de leur utilisation. Prot. de Nagoya
 
 0.451.432
 
@@ -1186,7 +1291,8 @@ conservation et de l’utilisation durable de la diversité biologique;
 
 g)
 
-salaires et conditions préférentielles s’il en est convenu d’un commun accord;
+salaires et conditions préférentielles s’il en est convenu d’un commun
+accord;
 
 h)
 
@@ -1208,8 +1314,9 @@ partage des résultats de la recherche et de la mise en valeur;
 b)
 
 collaboration, coopération et contribution aux programmes de recherche
-scientifique et de mise en valeur, notamment aux activités de recherche biotechnologique, autant que possible dans la Partie qui fournit les ressources
-génétiques;
+scientifique et de mise en valeur, notamment aux activités de recherche
+biotechnologique, autant que possible dans la Partie qui fournit les
+ressources génétiques;
 
 c)
 
@@ -1243,7 +1350,8 @@ renforcement des capacités institutionnelles;
 
 i)
 
-ressources humaines et matérielles nécessaires au renforcement des capacités pour l’administration et l’application des règlements d’accès;
+ressources humaines et matérielles nécessaires au renforcement des
+capacités pour l’administration et l’application des règlements d’accès;
 
 21
 
@@ -1258,14 +1366,16 @@ pays qui les fournissent et, autant que possible, dans ces pays;
 
 k)
 
-accès à l’information scientifique ayant trait à la conservation et à l’utilisation durable de la diversité biologique, y compris les inventaires biologiques et les études taxonomiques;
+accès à l’information scientifique ayant trait à la conservation et à l’utilisation durable de la diversité biologique, y compris les inventaires
+biologiques et les études taxonomiques;
 
 l)
 
 apports à l’économie locale;
 
-m) recherche orientée vers les besoins prioritaires, tels que la sécurité alimentaire et la santé, compte tenu des utilisations internes des ressources génétiques
-dans la Partie qui fournit les ressources génétiques;
+m) recherche orientée vers les besoins prioritaires, tels que la sécurité
+alimentaire et la santé, compte tenu des utilisations internes des ressources
+génétiques dans la Partie qui fournit les ressources génétiques;
 n)
 
 22
@@ -1286,12 +1396,12 @@ q)
 
 copropriété et droits de propriété intellectuelle pertinents.
 
-Accès aux ressources génétiques et partage juste et équitable des avantages.
-Prot. de Nagoya
+Accès aux ressources génétiques et partage juste et équitable des avantages
+découlant de leur utilisation. Prot. de Nagoya
 
 0.451.432
 
-Champ d’application le 23 septembre 2014
+Champ d’application le 17 février 20155
 Etats parties
 
 Ratification
@@ -1305,7 +1415,9 @@ Burkina Faso
 Burundi
 Bélarus
 Bénin
+Cambodge
 Comores
+Congo (Kinshasa)
 Côte d’Ivoire
 Danemarka
 Egypte
@@ -1316,27 +1428,23 @@ Fidji
 Gabon
 Gambie
 Guatemala
+Guinée
 Guinée-Bissau
 Guyana
 Honduras
 Hongrie
+Iles Marshall
 Inde
 Indonésie
 Jordanie
 Kenya
 Laos
+Lesotho
 Madagascar
 Malawi
 Maurice
 Mexique
 Micronésie
-Mongolie
-Mozambique
-Myanmar
-Namibie
-Niger
-Norvège
-Ouganda
 
 10 janvier
 29 janvier
@@ -1346,7 +1454,9 @@ Ouganda
 3 juillet
 26 juin
 22 janvier
+19 janvier
 28 mai
+4 février
 24 septembre
 1er mai
 28 octobre
@@ -1357,27 +1467,25 @@ Ouganda
 11 novembre
 3 juillet
 18 juin
+7 octobre
 24 septembre
 22 avril
 12 août
 29 avril
+10 octobre
 9 octobre
 24 septembre
 10 janvier
 7 avril
 26 septembre
+12 novembre
 3 juillet
 26 août
 17 décembre
 16 mai
 30 janvier
-21 mai
-7 juillet
-8 janvier
-15 mai
-2 juillet
-1er octobre
-25 juin
+
+5
 
 Entrée en vigueur
 
@@ -1389,7 +1497,9 @@ Entrée en vigueur
 2014 A
 2014 A
 2014
+2015
 2013 A
+2015
 2013
 2014
 2013
@@ -1400,27 +1510,23 @@ Entrée en vigueur
 2011
 2014 A
 2014
+2014
 2013
 2014 A
 2013
 2014
+2014 A
 2012
 2013
 2012
 2014
 2012 A
+2014 A
 2014
 2014 A
 2012 A
 2012
 2013
-2013
-2014
-2014 A
-2014 A
-2014
-2013
-2014 A
 
 12 octobre
 12 octobre
@@ -1430,7 +1536,9 @@ Entrée en vigueur
 12 octobre
 12 octobre
 12 octobre
+19 avril
 12 octobre
+5 mai
 12 octobre
 12 octobre
 12 octobre
@@ -1441,24 +1549,20 @@ Entrée en vigueur
 12 octobre
 12 octobre
 12 octobre
+5 janvier
+12 octobre
+12 octobre
+12 octobre
+12 octobre
+8 janvier
 12 octobre
 12 octobre
 12 octobre
 12 octobre
 12 octobre
-12 octobre
-12 octobre
-12 octobre
-12 octobre
+10 février
 12 octobre
 24 novembre
-12 octobre
-12 octobre
-12 octobre
-12 octobre
-12 octobre
-12 octobre
-12 octobre
 12 octobre
 12 octobre
 12 octobre
@@ -1471,6 +1575,9 @@ Entrée en vigueur
 2014
 2014
 2014
+2015
+2014
+2015
 2014
 2014
 2014
@@ -1481,28 +1588,28 @@ Entrée en vigueur
 2014
 2014
 2014
+2015
+2014
+2014
+2014
+2014
+2015
 2014
 2014
 2014
 2014
 2014
+2015
 2014
 2014
 2014
 2014
 2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
+
+RO 2014 3141, 2015 695.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
 23
 
 0.451.432
@@ -1514,8 +1621,16 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Mongolie
+Mozambique
+Myanmar
+Namibie
+Niger
+Norvège
+Ouganda
 Panama
 Pérou
+République dominicaine
 Rwanda
 Samoa
 Seychelles
@@ -1528,8 +1643,16 @@ Uruguay
 Vanuatu
 Vietnam
 
+21 mai
+7 juillet
+8 janvier
+15 mai
+2 juillet
+1er octobre
+25 juin
 12 décembre
 8 juillet
+13 novembre
 20 mars
 20 mai
 20 avril
@@ -1544,7 +1667,15 @@ Vietnam
 
 Entrée en vigueur
 
+2013
+2014
+2014 A
+2014 A
+2014
+2013
+2014 A
 2012
+2014
 2014
 2012
 2014 A
@@ -1567,6 +1698,14 @@ Entrée en vigueur
 12 octobre
 12 octobre
 12 octobre
+11 février
+12 octobre
+12 octobre
+12 octobre
+12 octobre
+12 octobre
+12 octobre
+12 octobre
 12 octobre
 12 octobre
 12 octobre
@@ -1574,6 +1713,14 @@ Entrée en vigueur
 
 2014
 2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2015
 2014
 2014
 2014
@@ -1588,8 +1735,9 @@ Entrée en vigueur
 
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-peuvent être consultés à l’adresse du site Internet des Nations Unies : http://treaties.un.org/
-ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+peuvent être consultés à l’adresse du site Internet des Nations Unies : http://treaties.un.org
+ou obtenus à la Direction du droit international public (DDIP), Section des traités
+internationaux, 3003 Berne.
 a Le Protocole ne s’applique ni au Groenland ni aux îles Féoré.
 
 24
