@@ -4,14 +4,13 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protokoll von Nagoya vom 29. Oktober 2010 über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile zum Übereinkommen über die biologische Vielfalt (mit Anhang)"
 lang: "de"
-version: "2014-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20141012/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20141012-de-pdf-a.pdf"
+version: "2015-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20150217/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20150217-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
-
 0.451.432
+Übersetzung1
 
 Protokoll von Nagoya
 über den Zugang zu genetischen Ressourcen und die ausgewogene
@@ -22,7 +21,7 @@ Von der Bundesversammlung genehmigt am 21. März 20142
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Juli 2014
 In Kraft getreten für die Schweiz am 12. Oktober 2014
 
-(Stand am 12. Oktober 2014)
+(Stand am 17. Februar 2015)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens über die biologische Vielfalt3, im Folgenden als «Übereinkommen» bezeichnet;
@@ -43,9 +42,7 @@ wichtige Anreize für die Erhaltung der biologischen Vielfalt und die nachhaltig
 Nutzung ihrer Bestandteile sind;
 in Anerkennung des Beitrags, den der Zugang und die Aufteilung der Vorteile zur
 Erhaltung und nachhaltigen Nutzung der biologischen Vielfalt, zur Beseitigung der
-Armut und zu ökologischer Nachhaltigkeit und somit auch zur Erreichung der
-Millenniums-Entwicklungsziele leisten können;
-
+Armut und zu ökologischer Nachhaltigkeit und somit auch zur Erreichung der Millenniums-Entwicklungsziele leisten können;
 AS 2014 3141; BBl 2013 3009
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
@@ -95,8 +92,8 @@ Zusammenhang mit dem Zugang und der Aufteilung der Vorteile stehen;
 SR 0.910.6
 SR 0.818.103
 
-Zugang zu genetischen Ressourcen und die ausgewogene und
-gerechte Aufteilung des Nutzens. Prot. von Nagoya
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
@@ -202,8 +199,8 @@ unterstützen und den Zielen nicht zuwiderlaufen.
 
 4
 
-Zugang zu genetischen Ressourcen und die ausgewogene und
-gerechte Aufteilung des Nutzens. Prot. von Nagoya
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
@@ -305,8 +302,8 @@ klare Regeln und Verfahren, wie einvernehmlich festgelegte Bedingungen
 verlangt und vereinbart werden, einzuführen. Diese Bedingungen werden
 schriftlich abgefasst und können unter anderem Folgendes umfassen:
 
-Zugang zu genetischen Ressourcen und die ausgewogene und
-gerechte Aufteilung des Nutzens. Prot. von Nagoya
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
@@ -343,8 +340,7 @@ vereinfachte Massnahmen für den Zugang für nicht kommerzielle Forschungszwecke
 
 b)
 
-gegenwärtige oder drohende Notstandssituationen, wie sie auf nationaler
-oder internationaler Ebene bestimmt sind, welche die menschliche, tierische
+gegenwärtige oder drohende Notstandssituationen, wie sie auf nationaler oder internationaler Ebene bestimmt sind, welche die menschliche, tierische
 und pflanzliche Gesundheit gefährden oder schädigen, gebührend beachten.
 Die Vertragsparteien können die Notwendigkeit eines zügigen Zugangs zu
 genetischen Ressourcen und einer zügigen ausgewogenen und gerechten
@@ -416,8 +412,8 @@ der Frauen in diesen Gemeinschaften, zu unterstützen:
 
 8
 
-Zugang zu genetischen Ressourcen und die ausgewogene und
-gerechte Aufteilung des Nutzens. Prot. von Nagoya
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
@@ -528,8 +524,8 @@ Genehmigungen oder gleichwertige Dokumente, die zum Zeitpunkt des Zugangs als Na
 gegründete vorherige Zustimmung zu erteilen, oder als Nachweis für das
 Vorliegen einvernehmlich festgelegter Bedingungen ausgestellt wurden.
 
-Zugang zu genetischen Ressourcen und die ausgewogene und
-gerechte Aufteilung des Nutzens. Prot. von Nagoya
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
@@ -623,8 +619,8 @@ sind. Sie sollen von Belang sein für die Nutzung genetischer Ressourcen oder di
 jedem Stadium der Forschung, Entwicklung, Innovation sowie vor und
 während der Vermarktung;
 
-Zugang zu genetischen Ressourcen und die ausgewogene und
-gerechte Aufteilung des Nutzens. Prot. von Nagoya
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
@@ -764,8 +760,8 @@ Bedeutung von genetischen Ressourcen und sich auf genetische Ressourcen beziehen
 
 14
 
-Zugang zu genetischen Ressourcen und die ausgewogene und
-gerechte Aufteilung des Nutzens. Prot. von Nagoya
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
@@ -910,8 +906,8 @@ i)
 
 besondere Massnahmen zur Stärkung der Kapazität der einschlägigen Betroffenen im Zusammenhang mit dem Zugang und der Aufteilung der Vorteile; und
 
-Zugang zu genetischen Ressourcen und die ausgewogene und
-gerechte Aufteilung des Nutzens. Prot. von Nagoya
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 j)
 
@@ -996,8 +992,8 @@ im Rahmen ihres Auftrags die notwendigen Beschlüsse, um seine wirksame Durchfü
 
 18
 
-Zugang zu genetischen Ressourcen und die ausgewogene und
-gerechte Aufteilung des Nutzens. Prot. von Nagoya
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
@@ -1093,8 +1089,8 @@ dieser festzulegen sind, über die Massnahmen, die sie zur Durchführung des Pro
 
 20
 
-Zugang zu genetischen Ressourcen und die ausgewogene und
-gerechte Aufteilung des Nutzens. Prot. von Nagoya
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 Art. 30
 
@@ -1172,8 +1168,8 @@ Geschehen zu Nagoya am neunundzwanzigsten Oktober zweitausendzehn
 
 22
 
-Zugang zu genetischen Ressourcen und die ausgewogene und
-gerechte Aufteilung des Nutzens. Prot. von Nagoya
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
@@ -1304,12 +1300,12 @@ q)
 
 gemeinschaftliche Inhaberschaft an einschlägigen Rechten des geistigen Eigentums.
 
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
+
 0.451.432
 
-Zugang zu genetischen Ressourcen und die ausgewogene und
-gerechte Aufteilung des Nutzens. Prot. von Nagoya
-
-Geltungsbereich am 23. September 20146
+Geltungsbereich am 17. Februar 20156
 Vertragsstaaten
 
 Ratifikation
@@ -1317,8 +1313,8 @@ Beitritt (B)
 
 Inkrafttreten
 
-Albanien
 Ägypten
+Albanien
 Äthiopien
 Belarus
 Benin
@@ -1328,39 +1324,39 @@ Burkina Faso
 Burundi
 Côte d’Ivoire
 Dänemarka
+Dominikanische Republik
 Europäische Union*
 Fidschi
 Gabun
 Gambia
 Guatemala
+Guinea
 Guinea-Bissau
 Guyana
 Honduras
 Indien
 Indonesien
 Jordanien
+Kambodscha
 Kenia
 Komoren
+Kongo (Kinshasa)
 Laos
+Lesotho
 Madagaskar
 Malawi
+Marshallinseln
 Mauritius
 Mexiko
 Mikronesien
 Mongolei
 Mosambik
 Myanmar
-Namibia
-Niger
-Norwegen
-Panama
-Peru
-Ruanda
 
-29. Januar
-2013 B
 28. Oktober
 2013
+29. Januar
+2013 B
 16. November 2012 B
 26. Juni
 2014 B
@@ -1376,6 +1372,7 @@ Ruanda
 24. September 2013
 1. Mai
 2014
+13. November 2014
 16. Mai
 2014
 24. Oktober
@@ -1384,6 +1381,8 @@ Ruanda
 3. Juli
 2014 B
 18. Juni
+2014
+7. Oktober
 2014
 24. September 2013
 22. April
@@ -1395,14 +1394,21 @@ Ruanda
 24. September 2013
 10. Januar
 2012
+19. Januar
+2015
 7. April
 2014
 28. Mai
 2013 B
+4. Februar
+2015
 26. September 2012 B
+12. November 2014 B
 3. Juli
 2014
 26. August
+2014 B
+10. Oktober
 2014 B
 17. Dezember 2012 B
 16. Mai
@@ -1415,17 +1421,6 @@ Ruanda
 2014
 8. Januar
 2014 B
-15. Mai
-2014 B
-2. Juli
-2014
-1. Oktober
-2013
-12. Dezember 2012
-8. Juli
-2014
-20. März
-2012
 
 12. Oktober
 2014
@@ -1449,6 +1444,20 @@ Ruanda
 2014
 12. Oktober
 2014
+11. Februar
+2015
+12. Oktober
+2014
+12. Oktober
+2014
+12. Oktober
+2014
+12. Oktober
+2014
+12. Oktober
+2014
+5. Januar
+2015
 12. Oktober
 2014
 12. Oktober
@@ -1461,37 +1470,23 @@ Ruanda
 2014
 12. Oktober
 2014
+19. April
+2015
 12. Oktober
 2014
 12. Oktober
 2014
+5. Mai
+2015
 12. Oktober
 2014
-12. Oktober
-2014
-12. Oktober
-2014
-12. Oktober
-2014
-12. Oktober
-2014
-12. Oktober
-2014
+10. Februar
+2015
 12. Oktober
 2014
 24. November 2014
-12. Oktober
-2014
-12. Oktober
-2014
-12. Oktober
-2014
-12. Oktober
-2014
-12. Oktober
-2014
-12. Oktober
-2014
+8. Januar
+2015
 12. Oktober
 2014
 12. Oktober
@@ -1507,8 +1502,8 @@ Ruanda
 
 6
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2014 3141 und 2015 695. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 25
 
@@ -1523,6 +1518,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Namibia
+Niger
+Norwegen
+Panama
+Peru
+Ruanda
 Samoa
 Schweiz
 Seychellen
@@ -1538,6 +1539,17 @@ Vanuatu
 Vereinigte Arabische Emirate
 Vietnam
 
+15. Mai
+2014 B
+2. Juli
+2014
+1. Oktober
+2013
+12. Dezember 2012
+8. Juli
+2014
+20. März
+2012
 20. Mai
 2014 B
 11. Juli
@@ -1589,18 +1601,26 @@ Vietnam
 2014
 12. Oktober
 2014
+12. Oktober
+2014
+12. Oktober
+2014
+12. Oktober
+2014
+12. Oktober
+2014
+12. Oktober
+2014
+12. Oktober
+2014
 11. Dezember 2014
 12. Oktober
 2014
 
-*
-
-a
-
-26
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
 Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Protokoll gilt nicht für Grönland und die Färöer.
+a Das Protokoll gilt nicht für Grönland und die Färöer.
+
+26

@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocollo di Nagoya del 29 ottobre 2010 sull'accesso alle risorse genetiche e la giusta ed equa condivisione dei benefici derivanti dalla loro utilizzazione relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2014-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20141012/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20141012-it-pdf-a.pdf"
+version: "2015-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20150217/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20150217-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,35 +22,36 @@ Approvato dall’Assemblea federale il 21 marzo 20142
 Ratificato con strumenti depositati dalla Svizzera l’11 luglio 2014
 Entrato in vigore per la Svizzera il 12 ottobre 2014
 
-(Stato 12 ottobre 2014)
+(Stato 17 febbraio 2015)
 
 Le Parti del presente Protocollo,
-essendo Parti della Convenzione sulla diversità biologica3, qui di seguito denominata «la Convenzione»,
+essendo Parti della Convenzione sulla diversità biologica3, qui di seguito denominata «la Convenzione»;
 ricordando che la giusta ed equa condivisione dei benefici derivanti dall’utilizzazione delle risorse genetiche costituisce uno dei tre principali obiettivi della
 Convenzione, e riconoscendo che il presente Protocollo persegue la realizzazione di
-questo obiettivo nell’ambito della Convenzione,
+questo obiettivo nell’ambito della Convenzione;
 riaffermando i diritti sovrani degli Stati sulle loro risorse naturali e in conformità alle
-disposizioni della Convenzione,
-richiamando inoltre l’articolo 15 della Convenzione,
+disposizioni della Convenzione;
+richiamando inoltre l’articolo 15 della Convenzione;
 riconoscendo l’importante contributo dato allo sviluppo sostenibile dal trasferimento
 di tecnologie e dalla collaborazione, volto a creare capacità di ricerca e innovazione
 per dare valore aggiunto alle risorse genetiche dei Paesi in sviluppo, in conformità
-con gli articoli 16 e 19 della Convenzione,
+con gli articoli 16 e 19 della Convenzione;
 riconoscendo che la pubblica consapevolezza del valore economico degli ecosistemi
 e della biodiversità e la giusta ed equa condivisione di questo valore economico con
 i custodi della biodiversità costituiscono incentivi fondamentali per la conservazione
-della diversità biologica e per l’uso sostenibile dei suoi componenti,
+della diversità biologica e per l’uso sostenibile dei suoi componenti;
 riconoscendo il ruolo potenziale dell’accesso e della condivisione dei benefici nel
 contribuire alla conservazione e all’uso sostenibile della diversità biologica, allo
 sradicamento della povertà e alla sostenibilità ambientale, e contribuendo pertanto al
-raggiungimento degli Obiettivi di Sviluppo del Millennio,
+raggiungimento degli Obiettivi di Sviluppo del Millennio;
 riconoscendo il legame che esiste tra l’accesso alle risorse genetiche e la giusta ed
-equa condivisione dei benefici derivanti dall’utilizzazione di tali risorse,
-
+equa condivisione dei benefici derivanti dall’utilizzazione di tali risorse;
+riconoscendo l’importanza di fornire certezza legale in relazione all’accesso alle
+risorse genetiche e alla giusta ed equa condivisione dei benefici derivanti dalla loro
+utilizzazione;
 RU 2014 3141; FF 2013 2531
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2014 2629
 3
@@ -62,38 +63,37 @@ RS 0.451.43
 
 Protezione della natura e del paesaggio
 
-riconoscendo l’importanza di fornire certezza legale in relazione all’accesso alle
-risorse genetiche e alla giusta ed equa condivisione dei benefici derivanti dalla loro
-utilizzazione,
 riconoscendo inoltre l’importanza di promuovere la giustizia e l’equità nella negoziazione di condizioni reciprocamente concordate tra fornitori e utenti delle risorse
-genetiche,
+genetiche;
 riconoscendo anche il ruolo cruciale svolto dalle donne nell’accesso e nella condivisione dei benefici e affermando la necessità della piena partecipazione delle donne, a
-tutti i livelli, alla stesura e all’attuazione di un piano d’azione volto alla conservazione della biodiversità,
+tutti i livelli, alla stesura e all’attuazione di un piano d’azione volto alla conservazione della biodiversità;
 determinate a sostenere ulteriormente l’efficace applicazione delle disposizioni della
-Convenzione in materia di accesso e condivisione dei benefici,
+Convenzione in materia di accesso e condivisione dei benefici;
 riconoscendo che è necessaria una soluzione innovativa per affrontare il tema della
 giusta ed equa condivisione dei benefici derivanti dall’utilizzazione delle risorse
 genetiche e delle conoscenze tradizionali associate a tali risorse genetiche nelle
 situazioni transfrontaliere o in quelle in cui non sia possibile concedere od ottenere
-un consenso informato preventivo,
+un consenso informato preventivo;
 riconoscendo l’importanza delle risorse genetiche ai fini della sicurezza alimentare,
 della sanità pubblica, della conservazione della biodiversità e dell’attenuazione dei
-cambiamenti climatici e dell’adattamento ad essi,
+cambiamenti climatici e dell’adattamento ad essi;
 riconoscendo la particolare natura della biodiversità agricola, le sue caratteristiche e
-i suoi problemi peculiari che richiedono necessariamente soluzioni specifiche,
+i suoi problemi peculiari che richiedono necessariamente soluzioni specifiche;
 riconoscendo l’interdipendenza di tutti i Paesi in relazione alle risorse genetiche per
 l’alimentazione e l’agricoltura, come pure la loro particolare natura e importanza ai
 fini del raggiungimento della sicurezza alimentare su scala mondiale e per lo sviluppo sostenibile dell’agricoltura nel contesto della lotta alla povertà e dei cambiamenti
 climatici, e riconoscendo il ruolo fondamentale svolto a questo riguardo dal Trattato
 internazionale sulle risorse fitogenetiche per l’alimentazione e l’agricoltura4 e dalla
-Commissione delle risorse genetiche per l’alimentazione e l’agricoltura della FAO,
+Commissione delle risorse genetiche per l’alimentazione e l’agricoltura della FAO;
 tenendo in considerazione il Regolamento sanitario internazionale (2005)5 emanato
 dall’Organizzazione mondiale della sanità e consapevoli dell’importanza di garantire
 l’accesso agli agenti patogeni umani ai fini della preparazione e della risposta alle
-emergenze sanitarie,
+emergenze sanitarie;
 riconoscendo il lavoro in corso di svolgimento presso altri forum internazionali in
-relazione all’accesso e alla condivisione dei benefici,
-richiamando il Sistema multilaterale di accesso e di condivisione dei benefici stabilito nell’ambito del Trattato internazionale sulle risorse fitogenetiche per l’alimentazione e l’agricoltura, sviluppato in accordo con la Convenzione,
+relazione all’accesso e alla condivisione dei benefici;
+richiamando il Sistema multilaterale di accesso e di condivisione dei benefici stabilito nell’ambito del Trattato internazionale sulle risorse fitogenetiche per l’alimentazione e l’agricoltura, sviluppato in accordo con la Convenzione;
+riconoscendo che gli strumenti internazionali in relazione all’accesso e alla condivisione dei benefici dovrebbero sostenersi reciprocamente allo scopo di raggiungere
+gli obiettivi della Convenzione;
 
 4
 5
@@ -103,29 +103,27 @@ richiamando il Sistema multilaterale di accesso e di condivisione dei benefici s
 RS 0.910.6
 RS 0.818.103
 
-Accesso alle risorse genetiche e giusta ed equa condivisione dei benefici.
-Prot. di Nagoya
+Accesso alle risorse genetiche e giusta ed equa condivisione
+dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
 
 0.451.432
 
-riconoscendo che gli strumenti internazionali in relazione all’accesso e alla condivisione dei benefici dovrebbero sostenersi reciprocamente allo scopo di raggiungere
-gli obiettivi della Convenzione,
 richiamando l’importanza dell’articolo 8 j) della Convenzione in quanto riferito alle
-conoscenze tradizionali associate alle risorse genetiche e alla giusta ed equa condivisione dei benefici derivanti dall’utilizzazione di tali conoscenze,
+conoscenze tradizionali associate alle risorse genetiche e alla giusta ed equa condivisione dei benefici derivanti dall’utilizzazione di tali conoscenze;
 vista la reciproca relazione che intercorre tra le risorse genetiche e le conoscenze
 tradizionali, la loro natura inseparabile per le comunità indigene e locali, l’importanza delle conoscenze tradizionali per la conservazione della diversità biologica e
 l’uso sostenibile dei suoi componenti e per il mantenimento sostenibile di queste
-comunità,
+comunità;
 riconoscendo la diversità delle circostanze nelle quali le conoscenze tradizionali
 associate alle risorse genetiche sono detenute o possedute dalle comunità indigene e
-locali,
+locali;
 consapevoli del diritto delle comunità indigene e locali a identificare i legittimi
-detentori delle loro conoscenze tradizionali associate alle risorse genetiche, nell’ambito delle loro comunità,
+detentori delle loro conoscenze tradizionali associate alle risorse genetiche, nell’ambito delle loro comunità;
 riconoscendo inoltre le circostanze eccezionali nelle quali sono conservate nei Paesi
 le conoscenze tradizionali associate alle risorse genetiche, che possono essere di tipo
 orale, documentale o di altra forma, e che rispecchiano un ricco patrimonio culturale
-fondamentale per la conservazione e l’uso sostenibile della diversità biologica,
-vista la Dichiarazione delle Nazioni Unite sui diritti delle popolazioni indigene, e
+fondamentale per la conservazione e l’uso sostenibile della diversità biologica;
+vista la Dichiarazione delle Nazioni Unite sui diritti delle popolazioni indigene; e
 affermando che nulla di quanto contenuto nel presente Protocollo dovrà essere
 interpretato in maniera tale da diminuire o eliminare i diritti esistenti delle comunità
 indigene e locali,
@@ -147,13 +145,6 @@ Uso dei termini
 
 Al presente Protocollo si dovranno applicare i termini definiti nell’articolo 2 della
 Convenzione. Inoltre, ai fini del presente Protocollo:
-
-3
-
-0.451.432
-
-Protezione della natura e del paesaggio
-
 a)
 
 per «Conferenza delle Parti» si intende la Conferenza tra le Parti che aderiscono alla Convenzione;
@@ -161,6 +152,12 @@ per «Conferenza delle Parti» si intende la Conferenza tra le Parti che aderisc
 b)
 
 per «Convenzione» si intende la Convenzione sulla diversità biologica;
+
+3
+
+0.451.432
+
+Protezione della natura e del paesaggio
 
 c)
 
@@ -204,16 +201,16 @@ Si dovrebbe dedicare un’opportuna attenzione al lavoro o alle pratiche utili e
 fissati dalla Convenzione e dal presente Protocollo.
 4. Il presente Protocollo costituisce lo strumento di attuazione delle disposizioni
 relative all’accesso e alla condivisione dei benefici emanate dalla Convenzione.
-Qualora si applichi uno strumento internazionale specifico per l’accesso e la condi4
+Qualora si applichi uno strumento internazionale specifico per l’accesso e la condivisione dei benefici che sia coerente e non in contrasto con gli obiettivi della Convenzione e del presente Protocollo, il Protocollo stesso non si applica alla Parte o
+alle Parti di tale strumento specifico per ciò che riguarda la particolare risorsa genetica da esso coperta e per gli intendimenti dello strumento specifico.
+4
 
-Accesso alle risorse genetiche e giusta ed equa condivisione dei benefici.
-Prot. di Nagoya
+Accesso alle risorse genetiche e giusta ed equa condivisione
+dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
+
+Art. 5
 
 0.451.432
-
-visione dei benefici che sia coerente e non in contrasto con gli obiettivi della Convenzione e del presente Protocollo, il Protocollo stesso non si applica alla Parte o
-alle Parti di tale strumento specifico per ciò che riguarda la particolare risorsa genetica da esso coperta e per gli intendimenti dello strumento specifico.
-Art. 5
 
 Giusta ed equa condivisione dei benefici
 
@@ -249,17 +246,17 @@ Parte non abbia deciso altrimenti.
 2. In accordo con la legge nazionale, ciascuna delle Parti è tenuta ad adottare
 misure, secondo quanto opportuno, allo scopo di garantire che venga ottenuto il
 consenso informato preventivo, oppure l’approvazione e la partecipazione delle
+comunità indigene e locali per poter accedere alle risorse genetiche, nei casi in cui
+queste detengano il diritto a concedere l’accesso a tali risorse.
+3. Ai sensi del comma 1 del presente articolo, ciascuna delle Parti che richiede il
+consenso informato preventivo è tenuta ad adottare le necessarie misure legislative,
+amministrative o di carattere politico, secondo quanto opportuno, al fine di:
 5
 
 0.451.432
 
 Protezione della natura e del paesaggio
 
-comunità indigene e locali per poter accedere alle risorse genetiche, nei casi in cui
-queste detengano il diritto a concedere l’accesso a tali risorse.
-3. Ai sensi del comma 1 del presente articolo, ciascuna delle Parti che richiede il
-consenso informato preventivo è tenuta ad adottare le necessarie misure legislative,
-amministrative o di carattere politico, secondo quanto opportuno, al fine di:
 a)
 
 fornire certezza, chiarezza e trasparenza giuridica relativamente alla propria
@@ -313,15 +310,7 @@ tradizionali associate alle risorse genetiche detenute dalle comunità indigene 
 venga dato accesso con il consenso informato preventivo o con l’approvazione e la
 partecipazione di queste comunità indigene e locali, e che siano state stabilite delle
 condizioni reciprocamente concordate.
-
-6
-
-Accesso alle risorse genetiche e giusta ed equa condivisione dei benefici.
-Prot. di Nagoya
-
 Art. 8
-
-0.451.432
 
 Considerazioni speciali
 
@@ -329,11 +318,18 @@ Nello sviluppo e nell’adempimento dei propri requisiti legislativi o normativi
 relazione all’accesso e alla condivisione dei benefici, ciascuna delle Parti è tenuta a:
 a)
 
+6
+
 creare condizioni atte a promuovere e incoraggiare attività di ricerca che
 contribuiscano alla conservazione e all’uso sostenibile della diversità biologica, in particolare nei Paesi in sviluppo, che comprendano l’uso di procedure semplificate per l’accesso a scopo di ricerca di tipo non commerciale,
+
+Accesso alle risorse genetiche e giusta ed equa condivisione
+dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
+
+0.451.432
+
 tenendo presente la necessità di promuovere un cambiamento nelle finalità
 di tale ricerca;
-
 b)
 
 prestare la dovuta attenzione a casi di emergenza attuale o imminente che
@@ -374,16 +370,16 @@ Cooperazione transfrontaliera
 1. Nei casi in cui le stesse risorse genetiche vengono rinvenute in situ nell’ambito
 del territorio di più di una delle Parti, queste Parti sono tenute a sforzarsi di cooperare, secondo quanto opportuno, con la partecipazione delle comunità indigene e
 locali in questione, laddove pertinente, allo scopo di attuare il presente Protocollo.
-7
-
-0.451.432
-
-Protezione della natura e del paesaggio
-
 2. Laddove le stesse conoscenze tradizionali associate alle risorse genetiche vengano condivise da una o più comunità indigene e locali in diverse Parti, quelle Parti
 sono tenute a sforzarsi di cooperare, secondo quanto opportuno, con la partecipazione delle comunità indigene e locali in questione, laddove pertinente, allo scopo di
 attuare il presente Protocollo.
+
+7
+
+0.451.432
 Art. 12
+
+Protezione della natura e del paesaggio
 
 Conoscenze tradizionali associate alle risorse genetiche
 
@@ -420,19 +416,15 @@ Punti focali nazionali e autorità nazionali competenti
 1. Ciascuna delle Parti è tenuta a designare un punto focale a livello nazionale per
 quanto riguarda l’accesso e la condivisione dei benefici. Il punto focale nazionale
 dovrà rendere disponibili le informazioni come segue:
-a)
 
 8
+
+a)
 
 per i richiedenti che cercano di accedere alle risorse genetiche, informazioni
 riguardanti le procedure per ottenere il consenso informato preventivo e per
 definire le condizioni reciprocamente concordate, tra le quali la condivisione
 dei benefici;
-
-Accesso alle risorse genetiche e giusta ed equa condivisione dei benefici.
-Prot. di Nagoya
-
-0.451.432
 
 b)
 
@@ -440,7 +432,12 @@ per i richiedenti che cercano di accedere alle conoscenze tradizionali associate
 partecipazione, secondo quanto opportuno, delle comunità indigene e locali
 e per definire le condizioni reciprocamente concordate, tra le quali la condivisione dei benefici; e
 
+Accesso alle risorse genetiche e giusta ed equa condivisione
+dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
+
 c)
+
+0.451.432
 
 informazioni riguardanti le autorità nazionali competenti, le rispettive comunità indigene e locali e i relativi soggetti interessati.
 
@@ -475,6 +472,12 @@ dei benefici e condivisione delle informazioni
 1. Nell’ambito del meccanismo di scambi di cui all’articolo 18 paragrafo 3 della
 Convenzione, viene istituito un Centro di scambio d’informazioni sull’accesso e la
 condivisione dei benefici. Esso dovrà fungere da mezzo di condivisione delle informazioni riguardanti l’accesso e la condivisione dei benefici. In particolare, dovrà
+fornire l’accesso alle informazioni rese disponibili da ciascuna delle Parti e rilevanti
+ai fini dell’attuazione del presente Protocollo.
+2. Senza pregiudicare la tutela delle informazioni riservate, ciascuna delle Parti è
+tenuta a rendere disponibile al Centro di scambio d’informazioni sull’accesso e la
+condivisione dei benefici qualsiasi informazione richiesta dal presente Protocollo, e
+anche qualsiasi informazione richiesta a seguito delle decisioni adottate dalla Confe-
 
 9
 
@@ -482,12 +485,7 @@ condivisione dei benefici. Esso dovrà fungere da mezzo di condivisione delle in
 
 Protezione della natura e del paesaggio
 
-fornire l’accesso alle informazioni rese disponibili da ciascuna delle Parti e rilevanti
-ai fini dell’attuazione del presente Protocollo.
-2. Senza pregiudicare la tutela delle informazioni riservate, ciascuna delle Parti è
-tenuta a rendere disponibile al Centro di scambio d’informazioni sull’accesso e la
-condivisione dei benefici qualsiasi informazione richiesta dal presente Protocollo, e
-anche qualsiasi informazione richiesta a seguito delle decisioni adottate dalla Conferenza delle Parti che funge da riunione delle Parti per il presente Protocollo. Tali
+renza delle Parti che funge da riunione delle Parti per il presente Protocollo. Tali
 informazioni dovranno includere:
 a)
 
@@ -538,17 +536,17 @@ Parte.
 fronte a situazioni di non conformità rispetto a misure adottate sulla base del precedente comma 1.
 3. Le Parti sono tenute, per quanto possibile e appropriato, a cooperare in casi
 di presunta violazione della legislazione o dei requisiti normativi nazionali relativi
+all’accesso e alla condivisione dei benefici cui si fa riferimento nel precedente
+comma 1.
 
 10
 
-Accesso alle risorse genetiche e giusta ed equa condivisione dei benefici.
-Prot. di Nagoya
+Accesso alle risorse genetiche e giusta ed equa condivisione
+dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
+
+Art. 16
 
 0.451.432
-
-all’accesso e alla condivisione dei benefici cui si fa riferimento nel precedente
-comma 1.
-Art. 16
 
 Conformità alla legislazione nazionale o ai requisiti normativi
 relativi all’accesso e alla condivisione dei benefici per le conoscenze
@@ -589,16 +587,15 @@ adeguate a fare fronte a situazioni di non conformità,
 iii) tali informazioni, incluse quelle provenienti da certificati di conformità
 riconosciuti a livello internazionale, laddove disponibili, senza pregiudicare la tutela delle informazioni riservate, dovranno essere fornite alle
 relative autorità nazionali, alla Parte che offre un consenso informato
-
+preventivo e al Centro di scambio d’informazioni sull’accesso e la condivisione dei benefici, secondo quanto opportuno,
+iv) i punti di controllo devono essere efficaci e dovrebbero avere funzioni
+afferenti all’applicazione di questa lettera a). Essi dovrebbero essere
 11
 
 0.451.432
 
 Protezione della natura e del paesaggio
 
-preventivo e al Centro di scambio d’informazioni sull’accesso e la condivisione dei benefici, secondo quanto opportuno,
-iv) i punti di controllo devono essere efficaci e dovrebbero avere funzioni
-afferenti all’applicazione di questa lettera a). Essi dovrebbero essere
 funzionali all’utilizzazione delle risorse genetiche o alla raccolta delle
 informazioni pertinenti, fra l’altro, a ogni stadio di ricerca, sviluppo, innovazione, precommercializzazione o commercializzazione;
 b)
@@ -662,18 +659,18 @@ Art. 18
 Conformità a condizioni reciprocamente concordate
 
 1. Nell’applicazione dell’articolo 6 comma 3 g) i) e dell’articolo 7, ciascuna delle
-Parti è tenuta a incoraggiare fornitori e utenti delle risorse genetiche e/o delle conoscenze tradizionali associate alle risorse genetiche affinché includano nelle condi12
-
-Accesso alle risorse genetiche e giusta ed equa condivisione dei benefici.
-Prot. di Nagoya
-
-0.451.432
-
-zioni reciprocamente concordate, laddove appropriato, delle disposizioni per la
+Parti è tenuta a incoraggiare fornitori e utenti delle risorse genetiche e/o delle conoscenze tradizionali associate alle risorse genetiche affinché includano nelle condizioni reciprocamente concordate, laddove appropriato, delle disposizioni per la
 risoluzione delle controversie, tra cui:
 a)
 
+12
+
 le giurisdizioni alle quali verranno indirizzati gli eventuali processi di risoluzione delle controversie;
+
+Accesso alle risorse genetiche e giusta ed equa condivisione
+dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
+
+0.451.432
 
 b)
 
@@ -714,13 +711,7 @@ norme di carattere volontario in relazione all’accesso e alla condivisione dei
 2. La Conferenza delle Parti che funge da riunione delle Parti per il presente Protocollo è tenuta a fare periodicamente il punto per quanto riguarda l’uso di codici di
 condotta, linee guida e migliori prassi e/o norme di carattere volontario e a considerare l’adozione di specifici codici di condotta, linee guida e migliori prassi e/o
 norme.
-
-13
-
-0.451.432
 Art. 21
-
-Protezione della natura e del paesaggio
 
 Sensibilizzazione
 
@@ -730,6 +721,11 @@ includere, tra l’altro:
 a)
 
 la promozione del presente Protocollo, incluso il suo obiettivo;
+13
+
+0.451.432
+
+Protezione della natura e del paesaggio
 
 b)
 
@@ -788,13 +784,6 @@ dell’attuazione del presente Protocollo.
 3. Al fine di adottare misure appropriate per l’attuazione del presente Protocollo, i
 Paesi Parte in sviluppo, in particolare i Paesi meno sviluppati e, fra questi, gli Stati
 insulari in sviluppo e le Parti con un’economia di transizione dovrebbero individuare
-14
-
-Accesso alle risorse genetiche e giusta ed equa condivisione dei benefici.
-Prot. di Nagoya
-
-0.451.432
-
 le loro necessità e priorità nazionali attraverso delle autovalutazioni delle capacità
 nazionali. Nel fare ciò, tali Parti dovrebbero supportare le necessità e le priorità di
 capacità delle comunità indigene e locali e dei relativi soggetti interessati, così come
@@ -802,6 +791,13 @@ individuate da questi ultimi, dando rilievo alle necessità di capacità e alle 
 delle donne.
 4. A supporto dell’attuazione del presente Protocollo, la creazione e lo sviluppo di
 competenze potrebbe, tra l’altro, riguardare le seguenti aree chiave:
+14
+
+Accesso alle risorse genetiche e giusta ed equa condivisione
+dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
+
+0.451.432
+
 a)
 
 la capacità di applicare e di conformarsi alle obbligazioni del presente Protocollo;
@@ -871,13 +867,7 @@ e/o alle conoscenze tradizionali associate a tali risorse.
 
 6. Le informazioni riguardanti le iniziative volte a creare e a sviluppare capacità a
 livello nazionale, regionale e internazionale, assunte conformemente ai precedenti
-commi 1–5, dovrebbero essere trasmesse al Centro di scambio d’informazioni sul15
-
-0.451.432
-
-Protezione della natura e del paesaggio
-
-l’accesso e la condivisione dei benefici, avendo in mente la promozione della sinergia e del coordinamento in relazione alla creazione e allo sviluppo di capacità per
+commi 1–5, dovrebbero essere trasmesse al Centro di scambio d’informazioni sull’accesso e la condivisione dei benefici, avendo in mente la promozione della sinergia e del coordinamento in relazione alla creazione e allo sviluppo di capacità per
 l’accesso e per la condivisione dei benefici.
 Art. 23
 
@@ -885,6 +875,12 @@ Trasferimento tecnologico, collaborazione e cooperazione
 
 Conformemente agli articoli 15, 16, 18 e 19 della Convenzione, le Parti sono tenute
 a collaborare e a cooperare ai programmi di ricerca e sviluppo tecnico e scientifico,
+15
+
+0.451.432
+
+Protezione della natura e del paesaggio
+
 incluse le attività di ricerca biotecnologica, come mezzo atto a raggiungere l’obiettivo del presente Protocollo. Le Parti si assumono l’impegno di promuovere e incoraggiare l’accesso alla tecnologia e il trasferimento della tecnologia da parte e verso
 i Paesi Parte in sviluppo, in particolare i Paesi meno sviluppati e, fra questi, gli Stati
 insulari in sviluppo e le Parti con un’economia di transizione, al fine di consentire lo
@@ -920,19 +916,20 @@ necessità dei Paesi Parte in sviluppo, in particolare i Paesi meno sviluppati e
 questi, gli Stati insulari in sviluppo e le Parti con un’economia di transizione nei loro
 sforzi volti a identificare e adempiere i propri requisiti in termini di creazione e
 sviluppo delle capacità ai fini dell’attuazione del presente Protocollo.
-16
-
-Accesso alle risorse genetiche e giusta ed equa condivisione dei benefici.
-Prot. di Nagoya
-
-0.451.432
-
 5. Gli orientamenti inerenti il meccanismo finanziario della Convenzione espressi
 nelle relative decisioni della Conferenza delle Parti, incluse quelle concordate prima
 dell’adozione del presente Protocollo, si dovranno applicare, mutatis mutandis, alle
 disposizioni del presente articolo.
 6. I Paesi Parte sviluppati possono anche fornire finanziamenti e altre risorse mirate
 ad applicare le disposizioni del presente Protocollo tramite l’impiego di canali
+
+16
+
+Accesso alle risorse genetiche e giusta ed equa condivisione
+dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
+
+0.451.432
+
 bilaterali, regionali e multilaterali. I Paesi Parte in sviluppo e quelli con un’economia di transizione si potranno avvalere di tali risorse.
 Art. 26
 
@@ -975,14 +972,9 @@ organismo sussidiario;
 
 e)
 
-prendere in considerazione e adottare, secondo quanto richiesto, gli emendamenti al presente Protocollo e al suo Allegato, come pure qualsiasi Alle17
-
-0.451.432
-
-Protezione della natura e del paesaggio
-
-gato aggiuntivo del presente Protocollo che sia ritenuto necessario per
+prendere in considerazione e adottare, secondo quanto richiesto, gli emendamenti al presente Protocollo e al suo Allegato, come pure qualsiasi Allegato aggiuntivo del presente Protocollo che sia ritenuto necessario per
 l’attuazione del presente Protocollo; e
+
 f)
 
 esercitare tutte le altre funzioni che possano essere richieste per l’attuazione
@@ -990,6 +982,12 @@ del presente Protocollo.
 
 5. Il regolamento interno della Conferenza delle Parti e le regole finanziarie della
 Convenzione verranno applicati, mutatis mutandis, al presente Protocollo, con
+17
+
+0.451.432
+
+Protezione della natura e del paesaggio
+
 l’eccezione di quanto possa essere altrimenti deciso con il consenso generale della
 Conferenza delle Parti che funge da riunione delle Parti per il presente Protocollo.
 6. La prima riunione della Conferenza delle Parti che funge da riunione delle Parti
@@ -1020,14 +1018,6 @@ Organismi sussidiari
 1. Qualsiasi organismo sussidiario istituito da o ai sensi della Convenzione ha
 facoltà di servire il presente Protocollo anche sulla base di una decisione assunta
 dalla Conferenza delle Parti che funge da riunione delle Parti per il presente Protocollo. Una tale decisione dovrà specificare le funzioni da svolgere.
-
-18
-
-Accesso alle risorse genetiche e giusta ed equa condivisione dei benefici.
-Prot. di Nagoya
-
-0.451.432
-
 2. Le Parti della Convenzione che non sono Parti del presente Protocollo hanno la
 facoltà di partecipare in qualità di osservatori ai lavori di qualsiasi riunione di tali
 organismi sussidiari. Quando un organismo sussidiario della Convenzione funge da
@@ -1035,7 +1025,14 @@ organismo sussidiario per il presente Protocollo, le decisioni in seno al presen
 Protocollo dovranno essere assunte solamente dalle Parti del Protocollo stesso.
 3. Quando un organismo sussidiario della Convenzione esercita le sue funzioni in
 relazione ad argomenti che riguardano il presente Protocollo, qualsiasi membro del
-Bureau di quell’organismo sussidiario che rappresenti una delle Parti della Convenzione ma, allo stesso tempo, non rappresenti alcuna delle Parti del presente Protocollo, dovrà essere sostituito da un membro che dovrà essere eletto dalle Parti del
+Bureau di quell’organismo sussidiario che rappresenti una delle Parti della Conven18
+
+Accesso alle risorse genetiche e giusta ed equa condivisione
+dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
+
+0.451.432
+
+zione ma, allo stesso tempo, non rappresenti alcuna delle Parti del presente Protocollo, dovrà essere sostituito da un membro che dovrà essere eletto dalle Parti del
 presente Protocollo e che dovrà far parte di esse.
 Art. 28
 
@@ -1071,13 +1068,7 @@ casi di non conformità. Queste procedure e meccanismi dovranno includere misure
 atte a fornire consulenza o assistenza, secondo quanto opportuno. Esse saranno
 separate da, e senza compromettere, le procedure e i meccanismi di composizione
 delle controversie ai sensi dell’articolo 27 della Convenzione.
-
-19
-
-0.451.432
 Art. 31
-
-Protezione della natura e del paesaggio
 
 Valutazione ed esame
 
@@ -1086,7 +1077,13 @@ presente Protocollo, è tenuta, quattro anni dopo l’entrata in vigore del pres
 Protocollo e successivamente a intervalli stabiliti dalla Conferenza delle Parti che
 funge da riunione tra di esse per l’attuazione del presente Protocollo, a eseguire una
 valutazione dell’efficacia del Protocollo stesso.
+
+19
+
+0.451.432
 Art. 32
+
+Protezione della natura e del paesaggio
 
 Firma
 
@@ -1121,20 +1118,20 @@ per una determinata Parte, tale Parte può denunciare il Protocollo mediante not
 2. Tale denuncia avrà effetto allo scadere di un anno dalla data di notificazione al
 Depositario, o in qualsiasi data successiva eventualmente specificata nella suddetta
 notificazione.
-
-20
-
-Accesso alle risorse genetiche e giusta ed equa condivisione dei benefici.
-Prot. di Nagoya
-
 Art. 36
-
-0.451.432
 
 Testi autentici
 
 L’originale del presente Protocollo, i cui testi in lingua araba, cinese, inglese, francese, russa e spagnola sono parimenti autentici, sarà depositato presso il Segretario
 generale dell’Organizzazione delle Nazioni Unite.
+
+20
+
+Accesso alle risorse genetiche e giusta ed equa condivisione
+dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
+
+0.451.432
+
 In fede di che i sottoscritti, debitamente autorizzati a tal fine, hanno firmato il presente Protocollo alle date indicate.
 Fatto a Nagoya, il ventinove ottobre duemiladieci.
 (Seguono le firme)
@@ -1242,8 +1239,8 @@ j)
 
 la formazione in riferimento alle risorse genetiche con la piena partecipazione dei Paesi che forniscono risorse genetiche ed effettuata, laddove possibile, in tali Paesi;
 
-Accesso alle risorse genetiche e giusta ed equa condivisione dei benefici.
-Prot. di Nagoya
+Accesso alle risorse genetiche e giusta ed equa condivisione
+dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
 
 0.451.432
 
@@ -1284,22 +1281,25 @@ la proprietà congiunta dei relativi diritti di proprietà intellettuale.
 
 Protezione della natura e del paesaggio
 
-Campo d’applicazione il 23 settembre 2014
+Campo d’applicazione il 17 febbraio 20156
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Albania
-Bielorussia
 Benin
 Bhutan
+Bielorussia
 Botswana
 Burkina Faso
 Burundi
+Cambogia
 Comore
+Congo (Kinshasa)
 Costa d’Avorio
 Danimarcaa
+Dominicana, Repubblica
 Egitto
 Emirati Arabi Uniti
 Etiopia
@@ -1308,6 +1308,7 @@ Gabon
 Gambia
 Giordania
 Guatemala
+Guinea
 Guinea-Bissau
 Guyana
 Honduras
@@ -1315,8 +1316,10 @@ India
 Indonesia
 Kenya
 Laos
+Lesotho
 Madagascar
 Malawi
+Marshall, Isole
 Maurizio
 Messico
 Micronesia
@@ -1324,26 +1327,20 @@ Mongolia
 Mozambico
 Myanmar
 Namibia
-Niger
-Norvegia
-Panama
-Perù
-Ruanda
-Samoa
-Seicelle
-Siria
-Spagna
 
 29 gennaio
-26 giugno
 22 gennaio
 30 settembre
+26 giugno
 21 febbraio
 10 gennaio
 3 luglio
+19 gennaio
 28 maggio
+4 febbraio
 24 settembre
 1° maggio
+13 novembre
 28 ottobre
 12 settembre
 16 novembre
@@ -1352,6 +1349,7 @@ Spagna
 3 luglio
 10 gennaio
 18 giugno
+7 ottobre
 24 settembre
 22 aprile
 12 agosto
@@ -1359,8 +1357,10 @@ Spagna
 24 settembre
 7 aprile
 26 settembre
+12 novembre
 3 luglio
 26 agosto
+10 ottobre
 17 dicembre
 16 maggio
 30 gennaio
@@ -1368,29 +1368,25 @@ Spagna
 7 luglio
 8 gennaio
 15 maggio
-2 luglio
-1° ottobre
-12 dicembre
-8 luglio
-20 marzo
-20 maggio
-20 aprile
-5 aprile
-3 giugno
+
+6
 
 24
 
 Entrata in vigore
 
 2013 A
-2014 A
 2014
 2013
+2014 A
 2013 A
 2014
 2014 A
+2015
 2013 A
+2015
 2013
+2014
 2014
 2013
 2014 A
@@ -1400,6 +1396,7 @@ Entrata in vigore
 2014 A
 2012
 2014
+2014
 2013
 2014 A
 2013
@@ -1407,7 +1404,9 @@ Entrata in vigore
 2013
 2014
 2012 A
+2014 A
 2014
+2014 A
 2014 A
 2012 A
 2012
@@ -1416,15 +1415,6 @@ Entrata in vigore
 2014
 2014 A
 2014 A
-2014
-2013
-2012
-2014
-2012
-2014 A
-2012
-2013 A
-2014
 
 12 ottobre
 12 ottobre
@@ -1433,9 +1423,12 @@ Entrata in vigore
 12 ottobre
 12 ottobre
 12 ottobre
+19 aprile
+12 ottobre
+5 maggio
 12 ottobre
 12 ottobre
-12 ottobre
+11 febbraio
 12 ottobre
 11 dicembre
 12 ottobre
@@ -1444,6 +1437,7 @@ Entrata in vigore
 12 ottobre
 12 ottobre
 12 ottobre
+5 gennaio
 12 ottobre
 12 ottobre
 12 ottobre
@@ -1451,17 +1445,10 @@ Entrata in vigore
 12 ottobre
 12 ottobre
 12 ottobre
+10 febbraio
 12 ottobre
 24 novembre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
+8 gennaio
 12 ottobre
 12 ottobre
 12 ottobre
@@ -1470,6 +1457,23 @@ Entrata in vigore
 12 ottobre
 12 ottobre
 
+RU 2014 3141 e 2015 695.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2015
+2014
+2015
+2014
+2014
+2015
 2014
 2014
 2014
@@ -1478,6 +1482,7 @@ Entrata in vigore
 2014
 2014
 2014
+2015
 2014
 2014
 2014
@@ -1485,27 +1490,10 @@ Entrata in vigore
 2014
 2014
 2014
+2015
 2014
 2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
+2015
 2014
 2014
 2014
@@ -1514,14 +1502,25 @@ Entrata in vigore
 2014
 2014
 
-Accesso alle risorse genetiche e giusta ed equa condivisione dei benefici.
-Prot. di Nagoya
+0.451.432
+
+Accesso alle risorse genetiche e giusta ed equa condivisione
+dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Niger
+Norvegia
+Panama
+Perù
+Ruanda
+Samoa
+Seicelle
+Siria
+Spagna
 Sudafrica
 Sudan
 Svizzera
@@ -1533,6 +1532,15 @@ Uruguay
 Vanuatu
 Vietnam
 
+2 luglio
+1° ottobre
+12 dicembre
+8 luglio
+20 marzo
+20 maggio
+20 aprile
+5 aprile
+3 giugno
 10 gennaio
 7 luglio
 11 luglio
@@ -1544,10 +1552,17 @@ Vietnam
 1° luglio
 23 aprile
 
-0.451.432
-
 Entrata in vigore
 
+2014
+2013
+2012
+2014
+2012
+2014 A
+2012
+2013 A
+2014
 2013
 2014
 2014
@@ -1569,7 +1584,25 @@ Entrata in vigore
 12 ottobre
 12 ottobre
 12 ottobre
+12 ottobre
+12 ottobre
+12 ottobre
+12 ottobre
+12 ottobre
+12 ottobre
+12 ottobre
+12 ottobre
+12 ottobre
 
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
 2014
 2014
 2014
