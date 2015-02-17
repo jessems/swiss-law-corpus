@@ -4,8 +4,8 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Convention du 14 décembre 1973 sur la prévention et la répression des infractions contre les personnes jouissant d'une protection internationale, y compris les agents diplomatiques"
 lang: "fr"
-version: "2012-08-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20120806/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20120806-fr-pdf-a.pdf"
+version: "2015-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20150218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20150218-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,20 +22,21 @@ Approuvée par l’Assemblée fédérale le 29 novembre 19841
 Instrument d’adhésion déposé par la Suisse le 5 mars 1985
 Entrée en vigueur pour la Suisse le 4 avril 1985
 
-(Etat le 6 août 2012)
+(Etat le 18 février 2015)
 
 Les Etats parties à la présente Convention,
-Ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2
-concernant le maintien de la paix internationale et la promotion des relations amicales et de la coopération entre les Etats,
-Considérant que les infractions commises contre les agents diplomatiques et autres
+ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2 concernant le maintien de la paix internationale et la promotion des relations amicales et de
+la coopération entre les Etats,
+considérant que les infractions commises contre les agents diplomatiques et autres
 personnes jouissant d’une protection internationale, en compromettant la sécurité de
 ces personnes, créent une menace sérieuse au maintien des relations internationales
 normales qui sont nécessaires pour la coopération entre les Etats,
-Estimant que la perpétration de ces infractions est un motif de grave inquiétude pour
+estimant que la perpétration de ces infractions est un motif de grave inquiétude pour
 la communauté internationale,
-Convaincus de la nécessité d’adopter d’urgence des mesures appropriées et efficaces
+convaincus de la nécessité d’adopter d’urgence des mesures appropriées et efficaces
 pour la prévention et la répression de ces infractions,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
+
 Art. 1
 Aux fins de la présente Convention:
 1. L’expression «personne jouissant d’une protection internationale» s’entend:
@@ -72,20 +73,20 @@ Art. 2
 1. Le fait intentionnel:
 a)
 
-de commettre un meurtre, un enlèvement ou une autre attaque contre la personne ou la liberté d’une personne jouissant d’une protection internationale,
+de commettre un meurtre, un enlèvement ou une autre attaque contre la personne ou la liberté d’une personne jouissant d’une protection internationale;
 
 b)
 
 de commettre, en recourant à la violence, contre les locaux officiels, le logement privé ou les moyens de transport d’une personne jouissant d’une protection internationale une attaque de nature à mettre sa personne ou sa liberté
-en danger,
+en danger;
 
 c)
 
-de menacer de commettre une telle attaque,
+de menacer de commettre une telle attaque;
 
 d)
 
-de tenter de commettre une telle attaque, ou
+de tenter de commettre une telle attaque; ou
 
 e)
 
@@ -117,8 +118,8 @@ c)
 lorsque l’infraction est commise contre une personne jouissant d’une protection internationale au sens de l’article premier, qui jouit de ce statut en vertu
 même des fonctions qu’elle exerce au nom dudit Etat.
 
-Prévention et répression des infractions
-contre les personnes jouissant d’une protection internationale
+Prévention et répression des infractions contre les personnes jouissant
+d’une protection internationale, y compris les agents diplomatiques. Conv.
 
 0.351.5
 
@@ -137,8 +138,8 @@ l’intérieur ou en dehors de leur territoire;
 
 b)
 
-en échangeant des renseignements et en coordonnant les mesures administratives et autres à prendre, le cas échéant, afin de prévenir la perpétration de
-ces infractions.
+en échangeant des renseignements et en coordonnant les mesures
+administratives et autres à prendre, le cas échéant, afin de prévenir la perpétration de ces infractions.
 
 Art. 5
 1. L’Etat partie sur le territoire duquel ont été commises une ou plusieurs des infractions prévues à l’article 2, s’il a des raisons de croire qu’un auteur présumé de
@@ -178,8 +179,9 @@ d)
 
 e)
 
-à l’organisation intergouvernementale dont la personne jouissant d’une protection internationale est un fonctionnaire, une personnalité officielle ou un
-agent.
+à l’organisation intergouvernementale dont la personne jouissant d’une
+protection internationale est un fonctionnaire, une personnalité officielle ou
+un agent.
 
 2. Toute personne à l’égard de laquelle sont prises les mesures visées au paragraphe
 1 du présent article est en droit:
@@ -217,8 +219,8 @@ tenus d’établir leur compétence en vertu du paragraphe 1 de l’article 3.
 
 4
 
-Prévention et répression des infractions
-contre les personnes jouissant d’une protection internationale
+Prévention et répression des infractions contre les personnes jouissant
+d’une protection internationale, y compris les agents diplomatiques. Conv.
 
 0.351.5
 
@@ -296,8 +298,8 @@ b)
 la date à laquelle la présente Convention entrera en vigueur, conformément à
 l’article 17.
 
-Prévention et répression des infractions
-contre les personnes jouissant d’une protection internationale
+Prévention et répression des infractions contre les personnes jouissant
+d’une protection internationale, y compris les agents diplomatiques. Conv.
 
 0.351.5
 
@@ -308,7 +310,6 @@ les Etats.
 En foi de quoi, les soussignés, dûment autorisés par leurs gouvernements respectifs,
 ont signé la présente Convention ouverte à la signature à New York le 14 décembre
 1973.
-
 (Suivent les signatures)
 
 7
@@ -317,15 +318,13 @@ ont signé la présente Convention ouverte à la signature à New York le 14 dé
 
 Entraide judiciaire
 
-Champ d’application le 6 août 20123
+Champ d’application le 18 février 20153
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Afghanistan
 Afrique du Sud
@@ -359,69 +358,93 @@ Burkina Faso
 Burundi*
 Cambodge
 Cameroun
-Canada
+Canada*
 Cap-Vert
 Chili
+Chine*
+Hong Kong
 
-24 septembre 2003 A
-23 septembre 2003 A
+24 septembre
+23 septembre
 22 janvier
-2002 A
-7 novembre 2000 A
+7 novembre
 25 janvier
-1977
-23 septembre 2004 A
+23 septembre
 19 juillet
-1993 A
 1er mars
-2004 A
 18 mars
-1982 A
 18 mai
-1994 A
 20 juin
-1977
 3 août
-1977 A
 2 avril
-2001 A
 22 juillet
-1986 A
-16 septembre 2005 A
+16 septembre
 20 mai
-2005 A
 26 octobre
-1979 A
 5 février
-1976
 19 mai
-2004 A
-14 novembre 2001 A
+14 novembre
 31 juillet
-2003 A
 16 janvier
-1989 A
 22 janvier
-2002 A
-1er septembre 1993 S
+1er septembre
 25 octobre
-2000 A
 7 juin
-1999 A
-13 novembre 1997 A
+13 novembre
 18 juillet
-1974
-1er octobre 2003 A
-17 décembre 1980 A
+1er octobre
+17 décembre
 27 juillet
-2006 A
 8 juin
-1992 A
 4 août
-1976
-10 septembre 2002 A
+10 septembre
 21 janvier
+5 août
+6 juin
+
+3
+
+8
+
+Entrée en vigueur
+
+2003 A
+2003 A
+2002 A
+2000 A
+1977
+2004 A
+1993 A
+2004 A
+1982 A
+1994 A
+1977
 1977 A
+2001 A
+1986 A
+2005 A
+2005 A
+1979 A
+1976
+2004 A
+2001 A
+2003 A
+1989 A
+2002 A
+1993 S
+2000 A
+1999 A
+1997 A
+1974
+2003 A
+1980 A
+2006 A
+1992 A
+1976
+2002 A
+1977 A
+1987
+1997
 
 24 octobre
 23 octobre
@@ -458,10 +481,8 @@ Chili
 20 février
 10 octobre
 20 février
-
-3
-
-8
+4 septembre
+1er juillet
 
 2003
 2003
@@ -498,16 +519,16 @@ Chili
 1977
 2002
 1977
+1987
+1997
 
 RO 1985 439, 1986 512, 1987 772, 1988 2076, 1990 1154, 2004 2985, 2005 4993,
-2006 4205, 2008 621, 2009 3871 et 2012 4205.
+2006 4205, 2008 621, 2009 3871, 2012 4205, 2015 683.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-0.351.5
-
-Prévention et répression des infractions
-contre les personnes jouissant d’une protection internationale
+Prévention et répression des infractions contre les personnes jouissant
+d’une protection internationale, y compris les agents diplomatiques. Conv.
 
 Etats parties
 
@@ -516,10 +537,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
-Chine*
-Hong Kong
 Macao
 Chypre
 Colombie*
@@ -540,7 +557,7 @@ Emirats arabes unis
 Equateur
 Espagne
 Estonie
-Etats-Unis
+Etats-Unis*
 Ethiopie*
 Fidji
 Finlande*
@@ -558,81 +575,104 @@ Guyana
 Haïti
 Honduras
 Hongrie
+Iles Marshall
+Inde*
+Iran
+Iraq*
+Irlande
 
-5 août
-1987
-6 juin
-1997
-13 décembre 1999
-24 décembre 1975 A
+13 décembre
+24 décembre
 16 janvier
-1996 A
-25 septembre 2003 A
+25 septembre
 25 juillet
-1977 A
-1er décembre 1982 A
+1er décembre
 25 mai
-1983 A
-2 novembre 1977 A
+2 novembre
 13 mars
-2002 A
 12 octobre
-1992 S
 10 juin
-1998 A
 1er juillet
-1975
 1er juin
-2004 A
-24 septembre 2004 A
+24 septembre
 25 juin
-1986 A
 8 août
-1980 A
 25 février
-2003 A
 12 mars
-1975
 8 août
-1985 A
 21 octobre
-1991 A
 26 octobre
-1976
 16 avril
-2003 A
 15 mai
-2008 A
 31 octobre
-1978
 26 août
-2003 A
 14 octobre
-1981 A
 18 février
-2004 A
 25 avril
-1975 A
 3 juillet
-1984 A
-13 décembre 2001 A
+13 décembre
 18 janvier
-1983
-22 décembre 2004 A
+22 décembre
 6 août
-2008 A
 7 février
-2003 A
-12 septembre 2007 A
+12 septembre
 25 août
-1980 A
 29 janvier
-2003 A
 26 mars
-1975
+27 janvier
+11 avril
+12 juillet
+28 février
+30 juin
 
-4 septembre
-1er juillet
+0.351.5
+
+Entrée en vigueur
+
+1999
+1975 A
+1996 A
+2003 A
+1977 A
+1982 A
+1983 A
+1977 A
+2002 A
+1992 S
+1998 A
+1975
+2004 A
+2004 A
+1986 A
+1980 A
+2003 A
+1975
+1985 A
+1991 A
+1976
+2003 A
+2008 A
+1978
+2003 A
+1981 A
+2004 A
+1975 A
+1984 A
+2001 A
+1983
+2004 A
+2008 A
+2003 A
+2007 A
+1980 A
+2003 A
+1975
+2003 A
+1978 A
+1978 A
+1978 A
+2005 A
+
 20 décembre
 20 février
 15 février
@@ -671,9 +711,12 @@ Hongrie
 24 septembre
 28 février
 20 février
+26 février
+11 mai
+11 août
+30 mars
+30 juillet
 
-1987
-1997
 1999
 1977
 1996
@@ -712,7 +755,11 @@ Hongrie
 1980
 2003
 1977
-
+2003
+1978
+1978
+1978
+2005
 9
 
 0.351.5
@@ -726,11 +773,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Iles Marshall
-Inde*
-Iran
-Iraq*
-Irlande
 Islande
 Israël* **
 Italie**
@@ -769,12 +811,13 @@ Mongolie*
 Monténégro
 Mozambique*
 Myanmar*
+Nauru
+Népal
+Nicaragua
+Niger
+Nigéria
+Nioué
 
-27 janvier
-11 avril
-12 juillet
-28 février
-30 juin
 2 août
 31 juillet
 30 août
@@ -813,16 +856,17 @@ Myanmar*
 23 octobre
 14 janvier
 4 juin
+2 août
+9 mars
+10 mars
+17 juin
+25 septembre
+22 juin
 
 10
 
 Entrée en vigueur
 
-2003 A
-1978 A
-1978 A
-1978 A
-2005 A
 1977
 1980 A
 1985
@@ -861,86 +905,107 @@ Entrée en vigueur
 2006 S
 2003 A
 2004 A
+2005 A
+1990 A
+1975
+1985 A
+2012 A
+2009 A
 
-26 février
-2003
-11 mai
-1978
-11 août
-1978
-30 mars
-1978
-30 juillet
-2005
-1er septembre 1977
+1er septembre
 30 août
-1980
-29 septembre 1985
+29 septembre
 21 octobre
-1978
 8 juillet
-1987
 17 janvier
-1985
 22 mars
-1996
-16 décembre 2001
-1er novembre 2003
+16 décembre
+1er novembre
 15 octobre
-2005
 31 mars
-1989
-21 septembre 2002
-6 décembre 2009
+21 septembre
+6 décembre
 14 mai
-1992
 3 juillet
-1997
 20 février
-1977
 25 octobre
-2000
-28 décembre 1994
-22 novembre 2002
+28 décembre
+22 novembre
 9 juin
-2006
-17 novembre 1991
+17 novembre
 24 octobre
-2003
 24 octobre
-2003
 13 avril
-1977
-20 septembre 1990
+20 septembre
 12 mai
-2002
-11 décembre 2001
+11 décembre
 8 février
-2002
 24 octobre
-2003
 11 mars
-1998
 22 mai
-1980
 5 août
-2004
 8 octobre
-1997
-27 décembre 2002
+27 décembre
 20 février
-1977
 3 juin
-2006
 13 février
-2003
 4 juillet
+1er septembre
+8 avril
+20 février
+17 juillet
+25 octobre
+22 juillet
+
+1977
+1980
+1985
+1978
+1987
+1985
+1996
+2001
+2003
+2005
+1989
+2002
+2009
+1992
+1997
+1977
+2000
+1994
+2002
+2006
+1991
+2003
+2003
+1977
+1990
+2002
+2001
+2002
+2003
+1998
+1980
 2004
+1997
+2002
+1977
+2006
+2003
+2004
+2005
+1990
+1977
+1985
+2012
+2009
+
+Prévention et répression des infractions contre les personnes jouissant
+d’une protection internationale, y compris les agents diplomatiques. Conv.
 
 0.351.5
-
-Prévention et répression des infractions
-contre les personnes jouissant d’une protection internationale
 
 Etats parties
 
@@ -951,11 +1016,6 @@ succession (S)
 
 Entrée en vigueur
 
-Nauru
-Népal
-Nicaragua
-Niger
-Nioué
 Norvège
 Nouvelle-Zélande*
 Iles Cook
@@ -964,6 +1024,7 @@ Ouganda
 Ouzbékistan
 Pakistan*
 Palaos
+Palestine
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
@@ -993,12 +1054,12 @@ Iles Cayman
 Iles Falkland et dépendances
 (Géorgie du Sud et îles
 Sandwich du Sud)
+Iles Pitcairn (Ducie, Oeno,
+Henderson et Pitcairn)
+Iles Turques et Caïques
+Iles Vierges britanniques
+Jersey
 
-2 août
-9 mars
-10 mars
-17 juin
-22 juin
 28 avril
 12 novembre
 12 novembre
@@ -1007,6 +1068,7 @@ Sandwich du Sud)
 19 janvier
 29 mars
 14 novembre
+2 janvier
 17 juin
 30 septembre
 24 novembre
@@ -1014,11 +1076,6 @@ Sandwich du Sud)
 6 décembre
 6 décembre
 
-2005 A
-1990 A
-1975
-1985 A
-2009 A
 1980
 1985 A
 1985 A
@@ -1027,6 +1084,7 @@ Sandwich du Sud)
 1998 A
 1976 A
 2001 A
+2015 A
 1980 A
 2003 A
 1975
@@ -1034,38 +1092,36 @@ Sandwich du Sud)
 1988 A
 1988 A
 
-1er septembre 2005
-8 avril
-1990
-20 février
-1977
-17 juillet
-1985
-22 juillet
-2009
 28 mai
-1980
-12 décembre 1985
-12 décembre 1985
+12 décembre
+12 décembre
 21 avril
-1988
-5 décembre 2003
+5 décembre
 18 février
-1998
 20 février
-1977
-14 décembre 2001
+14 décembre
+1er février
 17 juillet
-1980
 30 octobre
-2003
 20 février
+5 janvier
+5 janvier
+5 janvier
+
+1980
+1985
+1985
+1988
+2003
+1998
 1977
-5 janvier
+2001
+2015
+1980
+2003
+1977
 1989
-5 janvier
 1989
-5 janvier
 1989
 
 6 décembre
@@ -1156,6 +1212,25 @@ Sandwich du Sud)
 
 1979
 
+2 mai
+2 mai
+2 mai
+2 mai
+
+1979
+1979
+1979
+1979
+
+1er juin
+1er juin
+1er juin
+1er juin
+
+1979
+1979
+1979
+1979
 11
 
 0.351.5
@@ -1169,15 +1244,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Iles Pitcairn (Ducie, Oeno,
-Henderson et Pitcairn)
-2 mai
-Iles Turques et Caïques
-2 mai
-Iles Vierges britanniques
-2 mai
-Jersey
-2 mai
 Montserrat
 2 mai
 Sainte-Hélène et dépendances
@@ -1194,7 +1260,13 @@ Rwanda
 29 novembre
 Saint-Kitts-et-Nevis
 28 juillet
+Saint-Marin
+16 décembre
+Saint-Siège*
+26 septembre
 Saint-Vincent-et-les Grenadines* 12 septembre
+Sainte-Lucie*
+12 novembre
 Sao Tomé-et-Principe
 12 avril
 Sénégal
@@ -1245,27 +1317,19 @@ Uruguay
 13 juin
 Venezuela*
 19 avril
+Vietnam*
+2 mai
+Yémen (Aden)*
+9 février
 
 12
 
 Entrée en vigueur
 
 1979
-1979
-1979
-1979
-1979
 
 1er juin
-1er juin
-1er juin
-1er juin
-1er juin
 
-1979
-1979
-1979
-1979
 1979
 
 1979
@@ -1281,7 +1345,10 @@ Entrée en vigueur
 1976
 1977
 2008 A
+2014 A
+2012 A
 2000 A
+2012 A
 2006 A
 2006 A
 2001 S
@@ -1307,12 +1374,17 @@ Entrée en vigueur
 1976
 1978 A
 2005 A
+2002 A
+1987 A
 
 1er juin
 20 février
 29 décembre
 27 août
+15 janvier
+26 octobre
 12 octobre
+12 décembre
 12 mai
 7 mai
 27 avril
@@ -1338,12 +1410,17 @@ Entrée en vigueur
 20 février
 13 juillet
 19 mai
+1er juin
+11 mars
 
 1979
 1977
 1977
 2008
+2015
+2012
 2000
+2012
 2006
 2006
 1992
@@ -1369,11 +1446,11 @@ Entrée en vigueur
 1977
 1978
 2005
+2002
+1987
 
-0.351.5
-
-Prévention et répression des infractions
-contre les personnes jouissant d’une protection internationale
+Prévention et répression des infractions contre les personnes jouissant
+d’une protection internationale, y compris les agents diplomatiques. Conv.
 
 Etats parties
 
@@ -1382,36 +1459,17 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Vietnam*
-Yémen (Aden)*
-
-2 mai
-9 février
-
-*
-**
-
-a
+0.351.5
 
 Entrée en vigueur
 
-2002 A
-1987 A
-
-1er juin
-11 mars
-
-2002
-1987
-
-Réserves et déclarations.
-Objections.
-Les réserves, déclarations et objections, à l’exception de la déclaration de la Suisse,
-ne sont pas publiées ni au RO, ni au RS. Les textes en français et en anglais pourront être
-consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à
-la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
-Pour le Royaume en Europe.
+* Réserves et déclarations.
+** Objections
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO.
+Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des
+Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
+a Pour le Royaume en Europe.
 
 Déclaration
 Suisse4
