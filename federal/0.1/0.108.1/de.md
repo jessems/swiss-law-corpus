@@ -4,8 +4,8 @@ sr: "0.108.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/44"
 title: "Fakultativprotokoll vom 6. Oktober 1999 zum Übereinkommen zur Beseitigung jeder Form von Diskriminierung der Frau"
 lang: "de"
-version: "2011-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20110526/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20110526-de-pdf-a.pdf"
+version: "2015-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20150218/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20150218-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 29. September 2008
 In Kraft getreten für die Schweiz am 29. Dezember 2008
 
-(Stand am 26. Mai 2011)
+(Stand am 18. Februar 2015)
 
 Die Vertragsstaaten dieses Protokolls,
 im Hinblick darauf, dass die Charta der Vereinten Nationen3 den Glauben an die
@@ -44,7 +44,7 @@ sind wie folgt übereingekommen:
 
 AS 2009 265; BBl 2006 9787
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltextes.
 2
 AS 2009 263
 3
@@ -106,7 +106,7 @@ Entscheidung in der Sache selbst getroffen worden ist, dem betreffenden Vertrags
 vorläufigen Massnahmen zu treffen, die gegebenenfalls erforderlich sind, um einen
 2
 
-Beseitigung jeder Form von Diskriminierung der Frau. Fakultativprot.
+Beseitigung jeder Form von Diskriminierung der Frau. Fakultativprotokoll
 
 0.108.1
 
@@ -183,7 +183,7 @@ eine Zusammenfassung seiner Tätigkeit nach diesem Protokoll auf.
 
 4
 
-Beseitigung jeder Form von Diskriminierung der Frau. Fakultativprot.
+Beseitigung jeder Form von Diskriminierung der Frau. Fakultativprotokoll
 
 0.108.1
 
@@ -259,11 +259,11 @@ Vereinten Nationen hinterlegt.
 
 6
 
+Beseitigung jeder Form von Diskriminierung der Frau. Fakultativprotokoll
+
 0.108.1
 
-Beseitigung jeder Form von Diskriminierung der Frau. Fakultativprot.
-
-Geltungsbereich am 26. Mai 20115
+Geltungsbereich am 18. Februar 20155
 Vertragsstaaten
 
 Ratifikation
@@ -293,6 +293,7 @@ Bulgarien
 Burkina Faso
 Cook-Inseln
 Costa Rica
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominikanische Republik
@@ -343,6 +344,8 @@ Kamerun
 2005
 27. November 2007 B
 20. September 2001
+20. Januar
+2012 B
 31. Mai
 2000
 15. Januar
@@ -405,6 +408,8 @@ Kamerun
 27. Februar
 2008
 20. Dezember 2001
+20. April
+2012
 22. Dezember 2000
 15. April
 2002
@@ -435,8 +440,7 @@ Kamerun
 
 5
 
-AS 2009 271 5373 und 2011 2963. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 2009 265 5373, 2011 2963 und 2015 1119. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 7
 
@@ -453,6 +457,7 @@ Nachfolgeerklärung (N)
 Inkrafttreten
 
 Kanada
+Kap Verde
 Kasachstan
 Kirgisistan
 Kolumbien*
@@ -476,8 +481,11 @@ Namibia
 Nepal
 Neuseelanda
 Niederlandeb
+Aruba
 Curaçao
 Sint Maarten
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Niger
 Nigeria
 Norwegen
@@ -492,12 +500,11 @@ Ruanda
 Rumänien
 Russland
 Salomoninseln
-San Marino
-Schweden
-Schweiz
 
 18. Oktober
 2002 B
+10. Oktober
+2011 B
 24. August
 2001
 22. Juli
@@ -544,35 +551,13 @@ Schweiz
 2002
 22. Mai
 2002
-30. September 2004 B
-22. November 2004
-5. März
+22. Mai
 2002
-6. September 2000
-9. Mai
-2001
-14. Mai
-2001
-9. April
-2001
-12. November 2003
-22. Dezember 2003 B
-26. April
-2002
-15. Dezember 2008 B
-25. August
-2003
-28. Juli
-2004
-6. Mai
-2002 B
-15. September 2005 B
-24. April
-2003
-29. September 2008
 
 18. Januar
 2003
+10. Januar
+2012
 24. November 2001
 20. Oktober
 2002
@@ -616,6 +601,36 @@ Schweiz
 2002
 22. August
 2002
+22. August
+2002
+
+22. Mai
+2002
+30. September 2004 B
+22. November 2004
+5. März
+2002
+6. September 2000
+9. Mai
+2001
+14. Mai
+2001
+9. April
+2001
+12. November 2003
+22. Dezember 2003 B
+26. April
+2002
+15. Dezember 2008 B
+25. August
+2003
+28. Juli
+2004
+6. Mai
+2002 B
+
+22. August
+2002
 30. Dezember 2004
 22. Februar
 2005
@@ -641,16 +656,12 @@ Schweiz
 2004
 6. August
 2002
-15. Dezember 2005
-24. Juli
-2003
-29. Dezember 2008
 
 8
 
-0.108.1
+Beseitigung jeder Form von Diskriminierung der Frau. Fakultativprotokoll
 
-Beseitigung jeder Form von Diskriminierung der Frau. Fakultativprot.
+0.108.1
 
 Vertragsstaaten
 
@@ -660,6 +671,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+San Marino
+Schweden
+Schweiz
 Senegal
 Serbien
 Seychellen
@@ -669,6 +683,7 @@ Spanien
 Sri Lanka
 St. Kitts und Nevis
 Südafrika
+Tadschikistan*
 Tansania
 Thailand
 Timor-Leste
@@ -686,6 +701,10 @@ Falklandinseln
 Insel Man
 Zypern
 
+15. September 2005 B
+24. April
+2003
+29. September 2008
 26. Mai
 2000
 31. Juli
@@ -702,6 +721,8 @@ Zypern
 2006 B
 18. Oktober
 2005 B
+22. Juli
+2014
 12. Januar
 2006 B
 14. Juni
@@ -729,6 +750,10 @@ Zypern
 26. April
 2002
 
+15. Dezember 2005
+24. Juli
+2003
+29. Dezember 2008
 22. Dezember 2000
 31. Oktober
 2003
@@ -745,6 +770,8 @@ Zypern
 2006
 18. Januar
 2006
+22. Oktober
+2014
 12. April
 2006
 22. Dezember 2000
@@ -775,18 +802,12 @@ Zypern
 26. Juli
 2002
 
-*
-
-a
-b
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Protokoll ist nicht auf Tokelau anwendbar.
-Für das Königreich in Europa.
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Das Protokoll ist nicht auf Tokelau anwendbar.
+b Für das Königreich in Europa.
 
 9
 
