@@ -4,8 +4,8 @@ sr: "0.108.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/44"
 title: "Protocollo facoltativo del 6 ottobre 1999 alla Convenzione sull'eliminazione di ogni forma di discriminazione nei confronti della donna"
 lang: "it"
-version: "2011-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20110526/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20110526-it-pdf-a.pdf"
+version: "2015-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20150218/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20150218-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,33 +21,33 @@ Approvato dall’Assemblea federale il 20 marzo 20082
 Ratificato con strumenti depositati dalla Svizzera il 29 settembre 2008
 Entrato in vigore per la Svizzera il 29 dicembre 2008
 
-(Stato 26 maggio 2011)
+(Stato 18 febbraio 2015)
 
 Gli Stati parte al presente Protocollo,
 visto lo Statuto delle Nazioni Unite3 che riafferma la fede nei diritti fondamentali
 dell’individuo, nella dignità e nel valore della persona umana e nell’uguaglianza dei
-diritti della donna e dell’uomo,
+diritti della donna e dell’uomo;
 vista la Dichiarazione universale dei diritti dell’uomo che dichiara che tutti gli esseri
 umani nascono liberi e uguali in dignità e diritto e che a ciascuno spettano tutti i
 diritti e tutte le libertà ivi enunciate senza distinzione alcuna, in particolare basata
-sul sesso,
+sul sesso;
 rammentando che i Patti internazionali relativi ai diritti dell’uomo e gli altri strumenti internazionali relativi ai diritti dell’uomo proibiscono la discriminazione
-basata sul sesso,
+basata sul sesso;
 rammentando inoltre che la Convenzione sull’eliminazione di ogni forma di discriminazione nei confronti della donna4 («Convenzione»), nella quale gli Stati parte
 condannano tutte le forme di discriminazione nei confronti della donna e convengono di perseguire con tutti i mezzi adeguati e senza indugio una politica mirante
-all’eliminazione della discriminazione nei confronti della donna,
+all’eliminazione della discriminazione nei confronti della donna;
 ribadendo la loro determinazione a garantire il pieno e paritario esercizio da parte
 delle donne di tutti i diritti e le libertà fondamentali e di adottare le misure efficaci
 atte a prevenire la violazione di tali diritti e libertà,
 hanno convenuto quanto segue:
+
 Art. 1
 Ogni Stato parte al presente Protocollo («Stato parte») riconosce la competenza del
 Comitato per l’eliminazione della discriminazione nei confronti della donna («Comitato») a ricevere e prendere in esame le comunicazioni presentate conformemente
 all’articolo 2.
 RU 2009 265; FF 2006 8961
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2009 263
 3
@@ -59,7 +59,7 @@ RS 0.108
 
 0.108.1
 
-Diritto dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Art. 2
 Possono essere presentate comunicazioni da parte di persone o gruppi di persone
@@ -149,7 +149,7 @@ parte interessato corredati, se del caso, di osservazioni e raccomandazioni.
 
 0.108.1
 
-Diritto dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 4. Dopo essere stato informato dei risultati dell’inchiesta e aver ricevuto le osservazioni e le raccomandazioni del Comitato, lo Stato parte presenta a quest’ultimo il
 suo parere in merito entro sei mesi.
@@ -219,7 +219,7 @@ accettati, stante che gli altri Stati parti restano vincolati dalle disposizioni
 
 0.108.1
 
-Diritto dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Art. 19
 1. Ogni Stato parte può in qualsiasi momento denunciare il presente Protocollo
@@ -261,7 +261,7 @@ Prot. facoltativo
 
 0.108.1
 
-Campo d'applicazione il 26 maggio 20115
+Campo d’applicazione il 18 febbraio 20155
 Stati partecipanti
 
 Ratifica
@@ -293,10 +293,12 @@ Burkina Faso
 Cambogia
 Camerun
 Canada
+Capo Verde
 Ceca, Repubblica
 Cipro
 Colombia*
 Corea (Sud)
+Costa d’Avorio
 Costa Rica
 Croazia
 Danimarca
@@ -306,8 +308,6 @@ Filippine
 Finlandia
 Francia
 Gabon
-Georgia
-Germania
 
 23 giugno
 2003 A
@@ -344,6 +344,8 @@ Germania
 2005 A
 18 ottobre
 2002 A
+10 ottobre
+2011 A
 26 febbraio
 2001
 26 aprile
@@ -352,6 +354,8 @@ Germania
 2007
 18 ottobre
 2006 A
+20 gennaio
+2012 A
 20 settembre 2001
 7 marzo
 2001
@@ -366,80 +370,94 @@ Germania
 9 giugno
 2000
 5 novembre 2004 A
-1° agosto
-2002 A
-15 gennaio
-2002
 
-23 settembre 2003
+23 settembre
 14 gennaio
-2003
-1° febbraio 2008
-5 settembre 2006
+1° febbraio
+5 settembre
 20 giugno
-2007
-14 dicembre 2006
+14 dicembre
 4 marzo
-2009
-22 dicembre 2000
-1° settembre 2001
-22 dicembre 2000
+22 dicembre
+1° settembre
+22 dicembre
 3 maggio
-2004
-17 settembre 2004
+17 settembre
 9 marzo
-2003
-27 dicembre 2000
-4 dicembre 2002
+27 dicembre
+4 dicembre
 21 maggio
-2007
-28 settembre 2002
-20 dicembre 2006
+28 settembre
+20 dicembre
 10 gennaio
-2006
 13 gennaio
-2011
 7 aprile
-2005
 18 gennaio
-2003
+10 gennaio
 26 maggio
-2001
 26 luglio
-2002
 23 aprile
-2007
 18 gennaio
-2007
-20 dicembre 2001
+20 aprile
+20 dicembre
 7 giugno
-2001
-22 dicembre 2000
-10 novembre 2001
+22 dicembre
+10 novembre
 5 maggio
-2002
 12 febbraio
-2004
 29 marzo
-2001
-22 dicembre 2000
+22 dicembre
 5 febbraio
-2005
-1° novembre 2002
-15 aprile
-2002
 
 5
 
-RU 2009 271 5373 e 2011 2963.
+2003
+2003
+2008
+2006
+2007
+2006
+2009
+2000
+2001
+2000
+2004
+2004
+2003
+2000
+2002
+2007
+2002
+2006
+2006
+2011
+2005
+2003
+2012
+2001
+2002
+2007
+2007
+2012
+2001
+2001
+2000
+2001
+2002
+2004
+2001
+2000
+2005
+
+RU 2009 265 5373, 2011 2963 e 2015 1119.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 7
 
 0.108.1
 
-Diritto dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Stati partecipanti
 
@@ -448,6 +466,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Georgia
+Germania
 Ghana
 Grecia
 Guatemala
@@ -482,16 +502,16 @@ Nuova Zelandaa
 Paesi Bassib
 Aruba
 Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Sint Maarten
 Panama
 Paraguay
 Perù
 Polonia
-Portogallo
-Regno Unito
-Falkland, Isole
-Man, Isola di
 
+1° agosto
+15 gennaio
 3 febbraio
 24 gennaio
 9 maggio
@@ -526,20 +546,9 @@ Man, Isola di
 22 maggio
 22 maggio
 22 maggio
-22 maggio
-9 maggio
-14 maggio
-9 aprile
-22 dicembre
-26 aprile
-17 dicembre
-17 dicembre
-17 dicembre
 
-8
-
-Entrata in vigore
-
+2002 A
+2002
 2011
 2002
 2002
@@ -574,103 +583,99 @@ Entrata in vigore
 2002
 2002
 2002
+
+1° novembre 2002
+15 aprile
+2002
+3 maggio
+2011
+24 aprile
+2002
+9 agosto
+2002
+16 gennaio
+2010
+5 novembre 2009
+22 dicembre 2000
+6 giugno
+2001
+27 febbraio
+2008
+22 dicembre 2000
+24 novembre 2001
+20 ottobre
+2002
+24 dicembre 2004
+18 settembre 2004
+24 gennaio
+2002
+5 novembre 2004
+1° ottobre
+2003
+17 gennaio
+2004
+13 giugno
+2006
+5 marzo
+2001
+31 gennaio
+2009
+15 giugno
+2002
+28 maggio
+2006
+28 giugno
+2002
+3 giugno
+2006
+4 febbraio
+2009
+22 dicembre 2000
+15 settembre 2007
+30 dicembre 2004
+22 febbraio
+2005
+5 giugno
+2002
+22 dicembre 2000
+22 agosto
+2002
+22 agosto
+2002
+22 agosto
+2002
+
+22 maggio
+22 maggio
+9 maggio
+14 maggio
+9 aprile
+22 dicembre
+
+2002
 2002
 2001
 2001
 2001
 2003 A
-2002
-2004 A
-2004
-2004
 
-3 maggio
-24 aprile
-9 agosto
-16 gennaio
-5 novembre
-22 dicembre
-6 giugno
-27 febbraio
-22 dicembre
-24 novembre
-20 ottobre
-24 dicembre
-18 settembre
-24 gennaio
-5 novembre
-1° ottobre
-17 gennaio
-13 giugno
-5 marzo
-31 gennaio
-15 giugno
-28 maggio
-28 giugno
-3 giugno
-4 febbraio
-22 dicembre
-15 settembre
-30 dicembre
-22 febbraio
-5 giugno
-22 dicembre
-22 agosto
-22 agosto
 22 agosto
 22 agosto
 9 agosto
 14 agosto
 9 luglio
 22 marzo
-26 luglio
-17 marzo
-17 marzo
-17 marzo
 
-2011
-2002
-2002
-2010
-2009
-2000
-2001
-2008
-2000
-2001
-2002
-2004
-2004
-2002
-2004
-2003
-2004
-2006
-2001
-2009
-2002
-2006
-2002
-2006
-2009
-2000
-2007
-2004
-2005
-2002
-2000
-2002
-2002
+8
+
+Entrata in vigore
+
 2002
 2002
 2001
 2001
 2001
 2004
-2002
-2005
-2005
-2005
 
 Eliminazione di ogni forma di discriminazione nei confronti della donna.
 Prot. facoltativo
@@ -682,6 +687,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Portogallo
+Regno Unito
+Falkland, Isole
+Man, Isola di
 Romania
 Ruanda
 Russia
@@ -698,6 +707,7 @@ Sri Lanka
 Sudafrica
 Svezia
 Svizzera
+Tagikistan*
 Tanzania
 Thailandia
 Timor-Leste
@@ -710,6 +720,10 @@ Uruguay
 Vanuatu
 Venezuela
 
+26 aprile
+17 dicembre
+17 dicembre
+17 dicembre
 25 agosto
 15 dicembre
 28 luglio
@@ -726,6 +740,7 @@ Venezuela
 18 ottobre
 24 aprile
 29 settembre
+22 luglio
 12 gennaio
 14 giugno
 16 aprile
@@ -742,6 +757,10 @@ Venezuela
 
 Entrata in vigore
 
+2002
+2004 A
+2004
+2004
 2003
 2008 A
 2004
@@ -758,6 +777,7 @@ Entrata in vigore
 2005 A
 2003
 2008
+2014
 2006 A
 2000
 2003 A
@@ -770,6 +790,10 @@ Entrata in vigore
 2007 A
 2002
 
+26 luglio
+17 marzo
+17 marzo
+17 marzo
 25 novembre
 15 marzo
 28 ottobre
@@ -786,6 +810,7 @@ Entrata in vigore
 18 gennaio
 24 luglio
 29 dicembre
+22 ottobre
 12 aprile
 22 dicembre
 16 luglio
@@ -798,6 +823,10 @@ Entrata in vigore
 17 agosto
 13 agosto
 
+2002
+2005
+2005
+2005
 2003
 2009
 2004
@@ -814,6 +843,7 @@ Entrata in vigore
 2006
 2003
 2008
+2014
 2006
 2000
 2003
@@ -827,10 +857,10 @@ Entrata in vigore
 2002
 
 * Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet delle Nazioni unite: http://treaties.un.org/
-oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
-Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultatoe sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Il Prot. non si applica a Tokelau.
 b Al Regno in Europa.
 
@@ -840,4 +870,4 @@ b Al Regno in Europa.
 
 10
 
-Diritto dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
