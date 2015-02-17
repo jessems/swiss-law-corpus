@@ -4,8 +4,8 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Convenzione del 14 dicembre 1973 sulla prevenzione e la repressione dei reati contro le persone che godono di una protezione internazionale, ivi compresi gli agenti diplomatici"
 lang: "it"
-version: "2012-08-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20120806/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20120806-it-pdf-a.pdf"
+version: "2015-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20150218/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20150218-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,19 +21,20 @@ Approvata dall’Assemblea federale il 29 novembre 19842
 Istrumento d’adesione depositato dalla Svizzera il 5 marzo 1985
 Entrata in vigore per la Svizzera il 4 aprile 1985
 
-(Stato 6 agosto 2012)
+(Stato 18 febbraio 2015)
 
 Gli Stati contraenti la presente Convenzione,
 Avendo presenti gli scopi e i principi della Carta delle Nazioni Unite3 concernenti il
 mantenimento della pace internazionale e la promozione delle relazioni amichevoli e
-della cooperazione tra gli Stati,
+della cooperazione tra gli Stati;
 Considerando che i reati commessi contro gli agenti diplomatici e le altre persone
 che godono di una protezione internazionale compromettono la sicurezza di tali persone e creano così una grave minaccia per il mantenimento delle normali relazioni
 internazionali, necessarie alla cooperazione tra gli Stati;
 Ritenendo che la perpetrazione di questi reati costituisce un grave motivo di preoccupazione per la comunità internazionale;
 Convinti della necessità di adottare urgentemente misure appropriate e efficaci per
-prevenire e reprimere questi reati;
-Hanno convenuto quanto segue:
+prevenire e reprimere questi reati,
+hanno convenuto quanto segue:
+
 Art. 1
 Ai sensi della presente Convenzione:
 1.
@@ -47,8 +48,7 @@ membri della sua famiglia che lo accompagnano;
 
 RU 1985 439; FF 1984 I 461
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1985 438
 3
@@ -119,7 +119,7 @@ b)
 quando il presunto autore del reato è cittadino di detto Stato;
 
 Prevenzione e repressione dei reati contro le persone che godono
-di una protezione internazionale
+di una protezione internazionale, ivi compresi gli agenti diplomatici. Conv.
 
 c)
 
@@ -224,7 +224,7 @@ stabilire la loro competenza in virtù del paragrafo 1 dell’articolo 3.
 4
 
 Prevenzione e repressione dei reati contro le persone che godono
-di una protezione internazionale
+di una protezione internazionale, ivi compresi gli agenti diplomatici. Conv.
 
 0.351.5
 
@@ -306,7 +306,7 @@ spagnolo fanno ugualmente fede, sarà depositato presso il Segretario generale
 6
 
 Prevenzione e repressione dei reati contro le persone che godono
-di una protezione internazionale
+di una protezione internazionale, ivi compresi gli agenti diplomatici. Conv.
 
 0.351.5
 
@@ -323,7 +323,7 @@ firmato la presente Convenzione, aperta alla firma a Nuova York il 14 dicembre
 
 Assistenza giudiziaria
 
-Campo d'applicazione il 6 agosto 20124
+Campo d’applicazione il 18 febbraio 20154
 Stati partecipanti
 
 Ratifica
@@ -361,13 +361,10 @@ Burkina Faso
 Burundi*
 Cambogia
 Camerun
-Canada
+Canada*
 Capo Verde
 Ceca, Repubblica
 Cile
-Cina*
-Hong Kong
-Macao
 
 24 settembre
 22 gennaio
@@ -403,9 +400,6 @@ Macao
 10 settembre
 22 febbraio
 21 gennaio
-5 agosto
-6 giugno
-13 dicembre
 
 4
 
@@ -447,9 +441,6 @@ Entrata in vigore
 2002 A
 1993 S
 1977 A
-1987 A
-1997
-1999
 
 24 ottobre
 21 febbraio
@@ -485,9 +476,6 @@ Entrata in vigore
 10 ottobre
 1° gennaio
 20 febbraio
-4 settembre
-1° luglio
-20 dicembre
 
 2003
 2002
@@ -523,19 +511,14 @@ Entrata in vigore
 2002
 1993
 1977
-1987
-1997
-1999
 
 RU 1985 439, 1986 512, 1987 772, 1988 2076, 1990 1154, 2004 2985, 2005 4993, 2006
-4205, 2008 621, 2009 3871 e 2012 4205.
+4205, 2008 621, 2009 3871, 2012 4205 e 2015 683.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 
-0.351.5
-
 Prevenzione e repressione dei reati contro le persone che godono
-di una protezione internazionale
+di una protezione internazionale, ivi compresi gli agenti diplomatici. Conv.
 
 Stati partecipanti
 
@@ -544,6 +527,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cina*
+Hong Kong
+Macao
 Cipro
 Colombia*
 Comore
@@ -551,7 +537,7 @@ Congo (Kinshasa)*
 Corea (Nord)*
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba*
 Danimarca
@@ -582,11 +568,10 @@ Guinea
 Guinea equatoriale
 Guinea-Bissau
 Guyana
-Haiti
-Honduras
-India*
-Iran
 
+5 agosto
+6 giugno
+13 dicembre
 24 dicembre
 16 gennaio
 25 settembre
@@ -625,13 +610,14 @@ Iran
 7 febbraio
 6 agosto
 12 settembre
-25 agosto
-29 gennaio
-11 aprile
-12 luglio
+
+0.351.5
 
 Entrata in vigore
 
+1987 A
+1997
+1999
 1975 A
 1996 A
 2003 A
@@ -670,11 +656,10 @@ Entrata in vigore
 2003 A
 2008 A
 2007 A
-1980 A
-2003 A
-1978 A
-1978 A
 
+4 settembre
+1° luglio
+20 dicembre
 20 febbraio
 15 febbraio
 25 ottobre
@@ -713,11 +698,10 @@ Entrata in vigore
 9 marzo
 5 settembre
 12 ottobre
-24 settembre
-28 febbraio
-11 maggio
-11 agosto
 
+1987
+1997
+1999
 1977
 1996
 2003
@@ -756,10 +740,6 @@ Entrata in vigore
 2003
 2008
 2007
-1980
-2003
-1978
-1978
 
 9
 
@@ -774,6 +754,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Haiti
+Honduras
+India*
+Iran
 Iraq*
 Irlanda
 Islanda
@@ -812,13 +796,11 @@ Mongolia*
 Montenegro
 Mozambico*
 Myanmar*
-Nauru
-Nepal
-Nicaragua
-Niger
-Niue
-Norvegia
 
+25 agosto
+29 gennaio
+11 aprile
+12 luglio
 28 febbraio
 30 giugno
 2 agosto
@@ -857,17 +839,15 @@ Norvegia
 23 ottobre
 14 gennaio
 4 giugno
-2 agosto
-9 marzo
-10 marzo
-17 giugno
-22 giugno
-28 aprile
 
 10
 
 Entrata in vigore
 
+1980 A
+2003 A
+1978 A
+1978 A
 1978 A
 2005 A
 1977
@@ -906,13 +886,14 @@ Entrata in vigore
 2006 S
 2003 A
 2004 A
-2005 A
-1990 A
-1975
-1985 A
-2009 A
-1980
 
+24 settembre 1980
+28 febbraio
+2003
+11 maggio
+1978
+11 agosto
+1978
 30 marzo
 1978
 30 luglio
@@ -977,22 +958,11 @@ Entrata in vigore
 2003
 4 luglio
 2004
-1° settembre 2005
-8 aprile
-1990
-20 febbraio
-1977
-17 luglio
-1985
-22 luglio
-2009
-28 maggio
-1980
-
-0.351.5
 
 Prevenzione e repressione dei reati contro le persone che godono
-di una protezione internazionale
+di una protezione internazionale, ivi compresi gli agenti diplomatici. Conv.
+
+0.351.5
 
 Stati partecipanti
 
@@ -1001,90 +971,73 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Nauru
+Nepal
+Nicaragua
+Niger
+Nigeria
+Niue
+Norvegia
 Nuova Zelanda*
-12 novembre
 Isole Cook
-12 novembre
 Oman
-22 marzo
 Paesi Bassi* ** a
-6 dicembre
 Aruba
-6 dicembre
 Curaçao
-6 dicembre
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
-6 dicembre
 Sint Maarten
-6 dicembre
 Pakistan*
-29 marzo
 Palau
-14 novembre
+Palestina
 Panama
-17 giugno
 Papua Nuova Guinea
-30 settembre
 Paraguay
-24 novembre
 Perù*
-25 aprile
 Polonia
-14 dicembre
 Portogallo*
-11 settembre
 Qatar
-3 marzo
 Regno Unito**
-2 maggio
 Akrotiri e Dhekelia
-2 maggio
 Anguilla
-16 novembre
 Bermuda
-2 maggio
 Gibilterra
-2 maggio
 Guernesey
-2 maggio
 Isola di Man
-2 maggio
 Isole Caimane
-2 maggio
 Isole Falkland e dipendenze
 (Georgia del Sud e Isole
 Sandwich del Sud)
-2 maggio
 Isole Turche e Caicos
-2 maggio
 Isole Vergini britanniche
-2 maggio
 Jersey
-2 maggio
 Montserrat
-2 maggio
-Sant'Elena e dipendenze
+Sant’Elena e dipendenze
 (Ascension e Tristan da Cunha)
-2 maggio
-Terra antartica britannica
-2 maggio
-Territorio britannico dell'Oceano
-Indiano
-2 maggio
-Rep. Centrafricana
-19 febbraio
-Romania
-15 agosto
-Ruanda
-29 novembre
-Russia
-15 gennaio
-Saint Kitts e Nevis
-28 luglio
 
-Entrata in vigore
+2 agosto
+9 marzo
+10 marzo
+17 giugno
+25 settembre
+22 giugno
+28 aprile
+12 novembre
+12 novembre
+22 marzo
+6 dicembre
+6 dicembre
+6 dicembre
 
+2005 A
+1990 A
+1975
+1985 A
+2012 A
+2009 A
+1980
 1985 A
 1985 A
 1988 A
@@ -1092,6 +1045,13 @@ Entrata in vigore
 1988 A
 1988 A
 
+1° settembre
+8 aprile
+20 febbraio
+17 luglio
+25 ottobre
+22 luglio
+28 maggio
 12 dicembre
 12 dicembre
 21 aprile
@@ -1099,6 +1059,13 @@ Entrata in vigore
 5 gennaio
 5 gennaio
 
+2005
+1990
+1977
+1985
+2012
+2009
+1980
 1985
 1985
 1988
@@ -1106,10 +1073,32 @@ Entrata in vigore
 1989
 1989
 
+6 dicembre
+6 dicembre
+29 marzo
+14 novembre
+2 gennaio
+17 giugno
+30 settembre
+24 novembre
+25 aprile
+14 dicembre
+11 settembre
+3 marzo
+2 maggio
+2 maggio
+16 novembre
+2 maggio
+2 maggio
+2 maggio
+2 maggio
+2 maggio
+
 1988 A
 1988 A
 1976 A
 2001 A
+2015 A
 1980 A
 2003 A
 1975
@@ -1130,6 +1119,7 @@ Entrata in vigore
 5 gennaio
 20 febbraio
 14 dicembre
+1° febbraio
 17 luglio
 30 ottobre
 20 febbraio
@@ -1150,6 +1140,7 @@ Entrata in vigore
 1989
 1977
 2001
+2015
 1980
 2003
 1977
@@ -1166,17 +1157,11 @@ Entrata in vigore
 1979
 1979
 
-1979
-1979
-1979
-1979
-1979
-
-1° giugno
-1° giugno
-1° giugno
-1° giugno
-1° giugno
+2 maggio
+2 maggio
+2 maggio
+2 maggio
+2 maggio
 
 1979
 1979
@@ -1184,13 +1169,132 @@ Entrata in vigore
 1979
 1979
 
+1° giugno
+1° giugno
+1° giugno
+1° giugno
+1° giugno
+
+1979
+1979
+1979
 1979
 1979
 
-1° giugno
+2 maggio
+
+1979
+
 1° giugno
 
 1979
+11
+
+0.351.5
+
+Stati partecipanti
+
+Assistenza giudiziaria
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Terra antartica britannica
+2 maggio
+Territorio britannico dell’Oceano
+Indiano
+2 maggio
+Rep. Centrafricana
+19 febbraio
+Romania
+15 agosto
+Ruanda
+29 novembre
+Russia
+15 gennaio
+Saint Kitts e Nevis
+28 luglio
+Saint Vincent e Grenadine*
+12 settembre
+San Marino
+16 dicembre
+Santa Lucia*
+12 novembre
+Santa Sede*
+26 settembre
+São Tomé e Príncipe
+12 aprile
+Seicelle
+29 maggio
+Senegal
+7 aprile
+Serbia
+12 marzo
+Sierra Leone
+26 settembre
+Singapore*
+2 maggio
+Siria*
+25 aprile
+Slovacchia
+28 maggio
+Slovenia
+6 luglio
+Spagna
+8 agosto
+Sri Lanka
+27 febbraio
+Stati Uniti d’America*
+26 ottobre
+Sudafrica
+23 settembre
+Sudan
+10 ottobre
+Svezia
+1° luglio
+Svizzera*
+5 marzo
+Swaziland
+4 aprile
+Tagikistan
+19 ottobre
+Thailandia*
+23 febbraio
+Togo
+30 dicembre
+Tonga
+9 dicembre
+Trinidad e Tobago*
+15 giugno
+Tunisia*
+21 gennaio
+Turchia
+11 giugno
+Turkmenistan
+25 giugno
+Ucraina*
+20 gennaio
+Uganda
+5 novembre
+Ungheria
+26 marzo
+Uruguay
+13 giugno
+Uzbekistan
+19 gennaio
+Venezuela*
+19 aprile
+
+12
+
+Entrata in vigore
+
+1979
+
+1° giugno
+
 1979
 
 1979
@@ -1199,113 +1303,10 @@ Entrata in vigore
 1977
 1976
 2008 A
-
-1° giugno
-20 marzo
-14 settembre
-29 dicembre
-20 febbraio
-27 agosto
-
-1979
-2008
-1978
-1977
-1977
-2008
-11
-
-0.351.5
-
-Assistenza giudiziaria
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Saint Vincent e Grenadine*
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
-Sierra Leone
-Singapore*
-Siria*
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Stati Uniti
-Sudafrica
-Sudan
-Svezia
-Svizzera*
-Swaziland
-Tagikistan
-Thailandia*
-Togo
-Tonga
-Trinidad e Tobago*
-Tunisia*
-Turchia
-Turkmenistan
-Ucraina*
-Uganda
-Ungheria
-Uruguay
-Uzbekistan
-Venezuela*
-Vietnam*
-Yemen *
-
-12 settembre
-12 aprile
-29 maggio
-7 aprile
-12 marzo
-26 settembre
-2 maggio
-25 aprile
-28 maggio
-6 luglio
-8 agosto
-27 febbraio
-26 ottobre
-23 settembre
-10 ottobre
-1° luglio
-5 marzo
-4 aprile
-19 ottobre
-23 febbraio
-30 dicembre
-9 dicembre
-15 giugno
-21 gennaio
-11 giugno
-25 giugno
-20 gennaio
-5 novembre
-26 marzo
-13 giugno
-19 gennaio
-19 aprile
-2 maggio
-9 febbraio
-
-*
-**
-
-a
-
-12
-
-Entrata in vigore
-
 2000 A
+2014 A
+2012 A
+2012 A
 2006 A
 1980 A
 2006 A
@@ -1337,10 +1338,17 @@ Entrata in vigore
 1978 A
 1998 A
 2005 A
-2002 A
-1987 A
 
+1° giugno
+20 marzo
+14 settembre
+29 dicembre
+20 febbraio
+27 agosto
 12 ottobre
+15 gennaio
+12 dicembre
+26 ottobre
 12 maggio
 28 giugno
 7 maggio
@@ -1372,10 +1380,17 @@ Entrata in vigore
 13 luglio
 18 febbraio
 19 maggio
-1° giugno
-11 marzo
 
+1979
+2008
+1978
+1977
+1977
+2008
 2000
+2015
+2012
+2012
 2006
 1980
 2006
@@ -1407,19 +1422,48 @@ Entrata in vigore
 1978
 1998
 2005
+
+Prevenzione e repressione dei reati contro le persone che godono
+di una protezione internazionale, ivi compresi gli agenti diplomatici. Conv.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Vietnam*
+Yemen*
+
+2 maggio
+9 febbraio
+
+*
+**
+
+a
+
+0.351.5
+
+Entrata in vigore
+
+2002 A
+1987 A
+
+1° giugno
+11 marzo
+
 2002
 1987
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, ad ecc. di quelle della Svizzera, non sono pubblicate nella RU. I testi originali si possono consultare sotto: http://treaties.un.org/ od ottenere
-presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultare sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Al Regno in Europa.
-
-Prevenzione e repressione dei reati contro le persone che godono
-di una protezione internazionale
-
-0.351.5
 
 Dichiarazione
 Svizzera5
