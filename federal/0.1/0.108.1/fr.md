@@ -4,8 +4,8 @@ sr: "0.108.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/44"
 title: "Protocole facultatif du 6 octobre 1999 se rapportant à la Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes"
 lang: "fr"
-version: "2011-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20110526/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20110526-fr-pdf-a.pdf"
+version: "2015-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20150218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20150218-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvé par l’Assemblée fédérale le 20 mars 20081
 Instrument de ratification déposé par la Suisse le 29 septembre 2008
 Entré en vigueur pour la Suisse le 29 décembre 2008
 
-(Etat le 26 mai 2011)
+(Etat le 18
+
+février 2015)
 
 Les Etats Parties au présent Protocole,
 notant que la Charte des Nations Unies2 réaffirme la foi dans les droits fondamentaux de l’individu, dans la dignité et la valeur de la personne humaine et dans
@@ -40,11 +42,11 @@ réaffirmant qu’ils sont résolus à assurer le plein exercice par les femmes,
 conditions d’égalité, de tous les droits fondamentaux et libertés fondamentales et de
 prendre des mesures efficaces pour prévenir les violations de ces droits et libertés,
 sont convenus de ce qui suit:
+
 Art. 1
 Tout Etat Partie au présent Protocole («l’Etat Partie») reconnaît la compétence du
 Comité pour l’élimination de la discrimination à l’égard des femmes («le Comité»)
 en ce qui concerne la réception et l’examen de communications soumises en application de l’art. 2.
-
 RO 2009 265; FF 2006 9253
 1
 RO 2009 263
@@ -128,8 +130,7 @@ particuliers ou groupes de particuliers ou en leur nom et par l’Etat Partie in
 2. Le Comité examine à huit clos les communications qui lui sont adressées en vertu
 du présent Protocole.
 3. Après avoir examiné une communication, le Comité transmet ses constatations à
-son sujet, éventuellement accompagnées de ses recommandations, aux parties
-concernées.
+son sujet, éventuellement accompagnées de ses recommandations, aux parties concernées.
 4. L’Etat Partie examine dûment les constatations et les éventuelles recommandations du Comité, auquel il soumet, dans un délai de six mois une réponse écrite,
 l’informant notamment de toute action menée à la lumière de ses constatations et
 recommandations.
@@ -256,8 +257,7 @@ Art. 21
 et russe font également foi, est versé aux archives de l’Organisation des Nations
 Unies.
 2. Le Secrétaire général de l’Organisation des Nations Unies transmet une copie
-certifiée conforme du présent Protocole à tous les Etats visés à l’art. 25 de la
-Convention.
+certifiée conforme du présent Protocole à tous les Etats visés à l’art. 25 de la Convention.
 (Suivent les signatures)
 
 6
@@ -267,7 +267,7 @@ Prot. facultatif
 
 0.108.1
 
-Champ d’application le 26 mai 20114
+Champ d’application le 18 février 20154
 Etats parties
 
 Ratification
@@ -299,10 +299,12 @@ Burkina Faso
 Cambodge
 Cameroun
 Canada
+Cap-Vert
 Chypre
 Colombie*
 Corée (Sud)
 Costa Rica
+Côte d’Ivoire
 Croatie
 Danemark
 Equateur
@@ -310,9 +312,6 @@ Espagne
 Finlande
 France
 Gabon
-Géorgie
-Ghana
-Grèce
 
 18 octobre
 23 juin
@@ -338,10 +337,12 @@ Grèce
 13 octobre
 7 janvier
 18 octobre
+10 octobre
 26 avril
 23 janvier
 18 octobre
 20 septembre
+20 janvier
 7 mars
 31 mai
 5 février
@@ -349,9 +350,6 @@ Grèce
 29 décembre
 9 juin
 5 novembre
-1er août
-3 février
-24 janvier
 
 4
 
@@ -381,10 +379,12 @@ Entrée en vigueur
 2010
 2005 A
 2002 A
+2011 A
 2002
 2007
 2006 A
 2001
+2012 A
 2001
 2000
 2002
@@ -392,9 +392,6 @@ Entrée en vigueur
 2000
 2000
 2004 A
-2002 A
-2011
-2002
 
 18 janvier
 23 septembre
@@ -420,10 +417,12 @@ Entrée en vigueur
 13 janvier
 7 avril
 18 janvier
+10 janvier
 26 juillet
 23 avril
 18 janvier
 20 décembre
+20 avril
 7 juin
 22 décembre
 5 mai
@@ -431,9 +430,6 @@ Entrée en vigueur
 29 mars
 22 décembre
 5 février
-1er novembre
-3 mai
-24 avril
 
 2006
 2003
@@ -459,10 +455,12 @@ Entrée en vigueur
 2011
 2005
 2003
+2012
 2002
 2007
 2007
 2001
+2012
 2001
 2000
 2002
@@ -470,12 +468,10 @@ Entrée en vigueur
 2001
 2000
 2005
-2002
-2011
-2002
 
-RO 2009 271 5373 et 2011 2963. Une version du champ d’application mise à jour est
-publiée sur le site web du DFAE (http://www.dfae.admin.ch/traites).
+RO 2009 271 5373, 2011 2963, 2015 1119.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 7
 
@@ -490,6 +486,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Géorgie
+Ghana
+Grèce
 Guatemala
 Guinée-Bissau
 Guinée équatoriale
@@ -525,15 +524,15 @@ Paraguay
 Pays-Basb
 Aruba
 Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Sint Maarten
 Pérou
 Philippines
-Pologne
-Portugal
-République dominicaine
-République tchèque
-Roumanie
 
+1er août
+3 février
+24 janvier
 9 mai
 5 août
 16 octobre
@@ -569,19 +568,10 @@ Roumanie
 22 mai
 22 mai
 22 mai
-22 mai
-9 avril
-12 novembre
-22 décembre
-26 avril
-10 août
-26 février
-25 août
 
-8
-
-Entrée en vigueur
-
+2002 A
+2011
+2002
 2002
 2009
 2009 A
@@ -617,15 +607,10 @@ Entrée en vigueur
 2002
 2002
 2002
-2002
-2001
-2003
-2003 A
-2002
-2001
-2001
-2003
 
+1er novembre
+3 mai
+24 avril
 9 août
 5 novembre
 16 janvier
@@ -661,15 +646,10 @@ Entrée en vigueur
 22 août
 22 août
 22 août
-22 août
-9 juillet
-12 février
-22 mars
-26 juillet
-10 novembre
-26 mai
-25 novembre
 
+2002
+2011
+2002
 2002
 2009
 2010
@@ -705,14 +685,30 @@ Entrée en vigueur
 2002
 2002
 2002
+
+22 mai
+22 mai
+9 avril
+12 novembre
+
 2002
-2001
-2004
-2004
 2002
-2001
 2001
 2003
+
+22 août
+22 août
+9 juillet
+12 février
+
+2002
+2002
+2001
+2004
+
+8
+
+Entrée en vigueur
 
 Elimination de toutes les formes de discrimination à l’égard des femmes.
 Prot. facultatif
@@ -724,6 +720,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Pologne
+Portugal
+République dominicaine
+République tchèque
+Roumanie
 Royaume-Uni
 Ile de Man
 Iles Falkland
@@ -740,6 +741,7 @@ Slovénie
 Sri Lanka
 Suède
 Suisse
+Tadjikistan*
 Tanzanie
 Thaïlande
 Timor-Leste
@@ -751,6 +753,11 @@ Uruguay
 Vanuatu
 Venezuela
 
+22 décembre
+26 avril
+10 août
+26 février
+25 août
 17 décembre
 17 décembre
 17 décembre
@@ -767,6 +774,7 @@ Venezuela
 15 octobre
 24 avril
 29 septembre
+22 juillet
 12 janvier
 14 juin
 16 avril
@@ -778,15 +786,15 @@ Venezuela
 17 mai
 13 mai
 
-*
-
-a
-b
-
 0.108.1
 
 Entrée en vigueur
 
+2003 A
+2002
+2001
+2001
+2003
 2004 A
 2004
 2004
@@ -803,6 +811,7 @@ Entrée en vigueur
 2002 A
 2003
 2008
+2014
 2006 A
 2000
 2003 A
@@ -814,6 +823,11 @@ Entrée en vigueur
 2007 A
 2002
 
+22 mars
+26 juillet
+10 novembre
+26 mai
+25 novembre
 17 mars
 17 mars
 17 mars
@@ -830,6 +844,7 @@ Entrée en vigueur
 15 janvier
 24 juillet
 29 décembre
+22 octobre
 12 avril
 22 décembre
 16 juillet
@@ -841,6 +856,11 @@ Entrée en vigueur
 17 août
 13 août
 
+2004
+2002
+2001
+2001
+2003
 2005
 2005
 2005
@@ -857,6 +877,7 @@ Entrée en vigueur
 2003
 2003
 2008
+2014
 2006
 2000
 2003
@@ -868,13 +889,12 @@ Entrée en vigueur
 2007
 2002
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies :
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Le protocole ne s’applique pas aux Tokélaou.
-Pour le Royaume en Europe.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+pourront être consultés à l’adresse du site Internet des Nations Unies : http://treaties.un.org/
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Le protocole ne s’applique pas aux Tokélaou.
+b Pour le Royaume en Europe.
 
 9
 
