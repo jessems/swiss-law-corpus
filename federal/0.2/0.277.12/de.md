@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Übereinkommen vom 10. Juni 1958 über die Anerkennung und Vollstreckung ausländischer Schiedssprüche"
 lang: "de"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20130501-de-pdf-a.pdf"
+version: "2015-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20150219/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20150219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. März 19652
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Juni 1965
 In Kraft getreten für die Schweiz am 30. August 1965
 
-(Stand am 1. Mai 2013)
+(Stand am 19. Februar 2015)
 
 Art. I
 1. Dieses Übereinkommen ist auf die Anerkennung und Vollstreckung von Schiedssprüchen anzuwenden, die in Rechtsstreitigkeiten zwischen natürlichen oder juristischen Personen in dem Hoheitsgebiet eines anderen Staates als desjenigen ergangen
@@ -57,7 +57,7 @@ AS 1965 793
 
 0.277.12
 
-Zivilrechtspflege
+Schiedssprüche
 
 2. Unter einer «schriftlichen Vereinbarung» ist eine Schiedsklausel in einem Vertrag
 oder eine Schiedsabrede zu verstehen, sofern der Vertrag oder die Schiedsabrede
@@ -98,7 +98,7 @@ zuständigen Behörde des Landes, in dem die Anerkennung und Vollstreckung nachg
 2
 
 Anerkennung und Vollstreckung ausländischer Schiedssprüche.
-Übereinkommen von New York
+Übereink.
 
 0.277.12
 
@@ -162,7 +162,7 @@ Partei auferlegen, angemessene Sicherheit zu leisten.
 
 0.277.12
 
-Zivilrechtspflege
+Schiedssprüche
 
 Art. VII
 1. Die Bestimmungen dieses Übereinkommens lassen die Gültigkeit mehrseitiger
@@ -201,7 +201,7 @@ SR 0.277.11
 SR 0.193.501
 
 Anerkennung und Vollstreckung ausländischer Schiedssprüche.
-Übereinkommen von New York
+Übereink.
 
 0.277.12
 
@@ -243,7 +243,7 @@ Kündigung wird ein Jahr, nachdem die Notifikation dem Generalsekretär zugegang
 
 0.277.12
 
-Zivilrechtspflege
+Schiedssprüche
 
 2. Jeder Staat, der gemäss Artikel X eine Erklärung abgegeben oder eine Notifikation vorgenommen hat, kann später jederzeit dem Generalsekretär der Vereinten
 Nationen notifizieren, dass die Ausdehnung des Übereinkommens auf das in Betracht kommende Gebiet ein Jahr, nachdem die Notifikation dem Generalsekretär
@@ -288,9 +288,9 @@ Vereinten Nationen hinterlegt.
 0.277.12
 
 Anerkennung und Vollstreckung ausländischer Schiedssprüche.
-Übereinkommen von New York
+Übereink.
 
-Geltungsbereich am 1. Mai 20136
+Geltungsbereich am 19. Februar 20156
 Vertragsstaaten
 
 Ratifikation
@@ -315,6 +315,7 @@ Barbados*
 Belarus*
 Belgien*
 Benin
+Bhutan*
 Bolivien
 Bosnien und Herzegowina*
 Botsuana*
@@ -322,6 +323,7 @@ Brasilien
 Brunei*
 Bulgarien*
 Burkina Faso
+Burundi*
 Chile
 China*
 Hongkong
@@ -333,8 +335,6 @@ Dänemark*
 Färöer
 Grönland
 Deutschland* **
-Dominica
-Dominikanische Republik
 
 30. November 2004 B
 9. März
@@ -364,6 +364,7 @@ Dominikanische Republik
 1975
 16. Mai
 1974 B
+25. September 2014 B
 28. April
 1995 B
 1. September 1993 N
@@ -376,6 +377,8 @@ Dominikanische Republik
 1961
 23. März
 1987 B
+23. Juni
+2014 B
 4. September 1975 B
 22. Januar
 1987
@@ -394,10 +397,6 @@ Dominikanische Republik
 12. November 1975 B
 30. Juni
 1961
-28. Oktober
-1988 B
-11. April
-2002 B
 
 28. Februar
 2005
@@ -429,6 +428,7 @@ Dominikanische Republik
 16. November 1975
 14. August
 1974
+24. Dezember 2014
 27. Juli
 1995
 6. März
@@ -442,6 +442,7 @@ Dominikanische Republik
 1962
 21. Juni
 1987
+21. September 2014
 3. Dezember 1975
 22. April
 1987
@@ -462,16 +463,12 @@ Dominikanische Republik
 10. Februar
 1976
 28. September 1961
-26. Januar
-1989
-10. Juli
-2002
 
 6
 
 AS 1965 795, 1976 617, 1977 152, 1978 72, 1979 720, 1980 377, 1982 258 1940,
 1983 1192, 1984 309, 1985 173, 1986 337, 1987 712, 1988 2072, 1990 716, 1993 2439,
-2004 3889, 2007 13, 2008 4053, 2011 875 und 2013 1479.
+2004 3889, 2007 13, 2008 4053, 2011 875, 2013 1479 und 2015 751.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -479,7 +476,7 @@ EDA (www.eda.admin.ch/vertraege).
 
 0.277.12
 
-Zivilrechtspflege
+Schiedssprüche
 
 Vertragsstaaten
 
@@ -489,6 +486,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dominica
+Dominikanische Republik
 Dschibuti
 Ecuador*
 El Salvador
@@ -504,6 +503,7 @@ Ghana
 Griechenland*
 Guatemala*
 Guinea
+Guyana
 Haiti
 Heiliger Stuhl*
 Honduras
@@ -512,7 +512,7 @@ Indonesien*
 Iran*
 Irland*
 Island
-Israel
+Israel*
 Italien
 Jamaika*
 Japan*
@@ -525,15 +525,16 @@ Katar
 Kenia*
 Kirgisistan
 Kolumbien
+Kongo (Kinshasa)
 Korea (Süd-)*
 Kroatien
 Kuba*
 Kuwait*
-Laos
-Lesotho
-Lettland
-Libanon*
 
+28. Oktober
+1988 B
+11. April
+2002 B
 14. Juni
 1983 N
 3. Januar
@@ -548,6 +549,10 @@ Libanon*
 26. Juni
 1959
 
+26. Januar
+1989
+10. Juli
+2002
 27. Juni
 1977
 3. April
@@ -573,6 +578,7 @@ Libanon*
 1984 B
 23. Januar
 1991 B
+25. September 2014 B
 5. Dezember 1983 B
 14. Mai
 1975 B
@@ -609,6 +615,7 @@ Libanon*
 1989 B
 18. Dezember 1996 B
 25. September 1979 B
+5. November 2014 B
 8. Februar
 1973 B
 26. Juli
@@ -616,14 +623,6 @@ Libanon*
 30. Dezember 1974 B
 28. April
 1978 B
-17. Juni
-1998 B
-13. Juni
-1989 B
-14. April
-1992 B
-11. August
-1998 B
 
 24. September 1959
 15. März
@@ -638,6 +637,7 @@ Libanon*
 1984
 23. April
 1991
+24. Dezember 2014
 4. März
 1984
 12. August
@@ -678,6 +678,8 @@ Libanon*
 18. März
 1997
 24. Dezember 1979
+3. Februar
+2015
 9. Mai
 1973
 8. Oktober
@@ -686,18 +688,13 @@ Libanon*
 1975
 27. Juli
 1978
-15. September 1998
-11. September 1989
-13. Juli
-1992
-9. November 1998
 
 8
 
 0.277.12
 
 Anerkennung und Vollstreckung ausländischer Schiedssprüche.
-Übereinkommen von New York
+Übereink.
 
 Vertragsstaaten
 
@@ -707,6 +704,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Laos
+Lesotho
+Lettland
+Libanon*
 Liberia
 Liechtenstein*
 Litauen*
@@ -741,16 +742,20 @@ Norwegen*
 Oman
 Österreich
 Pakistan*
+Palästina
 Panama
 Paraguay
 Peru
 Philippinen*
-Polen*
-Portugal*
-Ruanda
-Rumänien*
-Russland*
 
+17. Juni
+1998 B
+13. Juni
+1989 B
+14. April
+1992 B
+11. August
+1998 B
 16. September 2005 B
 7. Juli
 2011 B
@@ -795,6 +800,11 @@ Russland*
 24. April
 1964
 
+15. September 1998
+11. September 1989
+13. Juli
+1992
+9. November 1998
 15. Dezember 2005
 5. Oktober
 2011
@@ -838,83 +848,86 @@ Russland*
 1964
 
 24. April
-1964
 24. April
-1964
 14. Oktober
-1964 B
 17. März
-1970 B
 14. März
-1961 B
 25. Februar
-1999 B
 2. Mai
-1961 B
 14. Juli
-2005
+2. Januar
 10. Oktober
-1984 B
 8. Oktober
-1997 B
 7. Juli
-1988 B
 6. Juli
-1967
-3. Oktober
-1961
-18. Oktober
-1994 B
-31. Oktober
-2008 B
-13. September 1961 B
-24. August
-1960
 
 23. Juli
-1964
 23. Juli
-1964
 12. Januar
-1965
 15. Juni
-1970
 12. Juni
-1961
 26. Mai
-1999
 31. Juli
-1961
 12. Oktober
-2005
+2. April
 8. Januar
-1985
 6. Januar
-1998
 5. Oktober
-1988
 4. Oktober
+
+1964
+1964
+1964 B
+1970 B
+1961 B
+1999 B
+1961 B
+2005
+2015 B
+1984 B
+1997 B
+1988 B
 1967
-1. Januar
-1962
-16. Januar
-1995
-29. Januar
-2009
-12. Dezember 1961
-22. November 1960
+
+1964
+1964
+1965
+1970
+1961
+1999
+1961
+2005
+2015
+1985
+1998
+1988
+1967
 9
 
 0.277.12
 
 Vertragsstaaten
 
-Zivilrechtspflege
+Schiedssprüche
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Polen*
+3. Oktober
+1961
+Portugal*
+18. Oktober
+1994 B
+Ruanda
+31. Oktober
+2008 B
+Rumänien*
+13. September 1961 B
+Russland*
+24. August
+1960
 Sambia
 14. März
 2002 B
@@ -1012,28 +1025,23 @@ Vereinigtes Königreich*
 24. September 1975 B
 Bermudas*
 14. November 1979 B
+Britische Jungferninseln
+24. Februar
+2014
 Gibraltar*
 24. September 1975 B
-Guernsey*
-19. April
-1985 B
-Insel Man*
-22. Februar
-1979 B
-Jersey
-28. Mai
-2002
-Kaimaninseln*
-26. November 1980 B
-Vietnam*
-12. September 1995 B
-Zentralafrikanische Republik*
-15. Oktober
-1962 B
 10
 
 Inkrafttreten
 
+1. Januar
+1962
+16. Januar
+1995
+29. Januar
+2009
+12. Dezember 1961
+22. November 1960
 12. Juni
 2002
 15. August
@@ -1096,7 +1104,43 @@ Inkrafttreten
 23. Dezember 1975
 12. Februar
 1980
+25. Mai
+2014
 23. Dezember 1975
+
+0.277.12
+
+Anerkennung und Vollstreckung ausländischer Schiedssprüche.
+Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Guernsey*
+Insel Man*
+Jersey
+Kaimaninseln*
+Vietnam*
+Zentralafrikanische Republik*
+Zypern*
+
+19. April
+1985 B
+22. Februar
+1979 B
+28. Mai
+2002
+26. November 1980 B
+12. September 1995 B
+15. Oktober
+1962 B
+29. Dezember 1980 B
+
 18. Juli
 1985
 23. Mai
@@ -1108,33 +1152,11 @@ Inkrafttreten
 11. Dezember 1995
 13. Januar
 1963
-
-0.277.12
-
-Anerkennung und Vollstreckung ausländischer Schiedssprüche.
-Übereinkommen von New York
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-Zypern*
-
-29. Dezember 1980 B
-
 29. März
-
-*
-**
-
 1981
 
-Vorbehalte und Erklärungen
-Einwendungen
+* Vorbehalte und Erklärungen.
+** Einwendungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
@@ -1145,4 +1167,4 @@ http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sek
 
 12
 
-Zivilrechtspflege
+Schiedssprüche
