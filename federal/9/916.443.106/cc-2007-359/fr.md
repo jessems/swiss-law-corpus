@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-02-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150214/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150214-fr-pdf-a.pdf"
+version: "2015-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 14 février 2015)
+du 16 mai 2007 (Etat le 19 février 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -267,8 +267,8 @@ du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
 (RO 2014 3139), du 7 oct. 2014 (RO 2014 3191), du 10 nov. 2014 (RO 2014 4051), du
 2 déc. 2014 (RO 2014 4413), du 10 déc. 2014 (RO 2014 4679), du 17 déc. 2014
 (RO 2014 4683), du 4 déc. 2014 (RO 2014 4517), du 17 déc. 2014 (RO 2015 43), du
-10 fév. 2015 (RO 2015 565) et du 12 fév. 2015, en vigueur depuis le 14 fév. 2015
-(RO 2015 629).
+10 fév. 2015 (RO 2015 565), du 12 fév. 2015, (RO 2015 629) et du 17 fév. 2015,
+en vigueur depuis le 19 fév. 2015 (RO 2015 633).
 
 916.443.106
 
@@ -289,8 +289,8 @@ de police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
-modifiée en dernier lieu par la décision d’exécution (UE)
-2015/204, JO L 33 du 10.2.2015, p. 45.
+modifiée en dernier lieu par la décision d’exécution
+(UE) 2015/216, JO L 36 du 12.2.2015, p. 11.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -973,8 +973,8 @@ de police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant
 la décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
-modifié en dernier lieu par le règlement d’exécution (UE)
-2015/204, JO L 33 du 10.2.2015, p. 45.
+modifiée en dernier lieu par la décision d’exécution
+(UE) 2015/216, JO L 36 du 12.2.2015, p. 11.
 
 17. préparations de viandes
 
@@ -984,8 +984,8 @@ sanitaires et la certification vétérinaire pour les importations de
 viandes hachées et de préparations de viandes en provenance
 de pays tiers et abrogeant la décision 97/29/CE, JO L 240 du
 23.9.2000, p. 19;
-modifiée en dernier lieu par le règlement d’exécution
-(UE) no 191/2013, JO L 62 du 6.3.2013, p. 22.
+modifiée en dernier lieu par la décision d’exécution
+(UE) 2015/216, JO L 36 du 12.2.2015, p. 11.
 
 18. gélatine destinée à la
 consommation humaine,
