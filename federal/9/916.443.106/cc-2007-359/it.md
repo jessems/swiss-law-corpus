@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-02-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150214/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150214-it-pdf-a.pdf"
+version: "2015-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150219/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 14 febbraio 2015)
+del 16 maggio 2007 (Stato 19 febbraio 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -259,7 +259,8 @@ del 30 lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014 3017), del 24 set. 20
 2014 3139), del 7 ott. 2014 (RU 2014 3191), del 10 nov. 2014 (RU 2014 4051), del 2 dic.
 2014 (RU 2014 4413), del 10 dic. 2014 (RU 2014 4679), del 17 dic. 2014 (RU 2014
 4683), del 4 dic. 2014 (RU 2014 4517), del 17 dic. 2014 (RU 2015 43), del 10 feb. 2015,
-(RU 2015 565) e del 12 feb. 2015, in vigore dal 14 feb. 2015 (RU 2015 629).
+(RU 2015 565), del 12 feb. 2015 (RU 2015 629) e del 17 feb. 2015 in vigore dal 19 feb.
+2015 (RU 2015 633).
 
 916.443.106
 
@@ -281,8 +282,8 @@ importazioni da paesi terzi di prodotti a base di carne e
 stomaci, vesciche e intestini trattati destinati al consumo
 umano e abroga la decisione 2005/432/CE, GU L 312 del
 30.11.2007, pag. 49;
-modificata da ultimo dalla decisione di esecuzione (UE)
-2015/204, GU L 33 del 10.02.2015, pag. 45.
+modificata da ultimo dalla decisione di esecuzione
+(UE) 2015/216, GU L 36 del 12.2.2015, pag. 11.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una delle
@@ -954,7 +955,7 @@ vesciche e intestini trattati destinati al consumo umano e
 abroga la decisione 2005/432/CE, GU L 312 del 30.11.2007,
 pag. 49;
 modificata da ultimo dalla decisione di esecuzione
-2015/204/UE, GU L 33 del 10.2.2015, pag. 45.
+(UE) 2015/216, GU L 36 del 12.2.2015, pag. 11.
 
 17. preparazioni di carni
 
@@ -962,9 +963,9 @@ Decisione 2000/572/CE della Commissione, dell’8 settembre
 2000, che stabilisce le condizioni sanitarie e di polizia sanitaria
 e la certificazione veterinaria per l’importazione da paesi terzi
 di carni macinate e preparazioni di carni e che abroga
-la decisione 97/29/CE, GU L 240 del 23.09.2000, pag. 19;
-modificata in ultimo dal regolamento di esecuzione
-(UE) n. 191/2013, GU L 62 del 6.3.2013, pag. 22.
+la decisione 97/29/CE, GU L 240 del 23.9.2000, pag. 19;
+modificata da ultimo dalla decisione di esecuzione
+(UE) 2015/216, GU L 36 del 12.2.2015, pag. 11.
 
 18. gelatina commestibile,
 collagene e materie prime
