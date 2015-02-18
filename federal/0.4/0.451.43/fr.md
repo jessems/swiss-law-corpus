@@ -4,8 +4,8 @@ sr: "0.451.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408"
 title: "Convention du 5 juin 1992 sur la diversité biologique (avec annexes)"
 lang: "fr"
-version: "2011-10-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20111013/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20111013-fr-pdf-a.pdf"
+version: "2015-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20150219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20150219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,28 +20,29 @@ Approuvée par l’Assemblée fédérale le 28 septembre 19941
 Instrument de ratification déposé par la Suisse le 21 novembre 1994
 Entrée en vigueur pour la Suisse le 19 février 1995
 
-(Etat le 13 octobre 2011)
+(Etat le 19
+
+février 2015)
 
 Préambule
 Les Parties contractantes,
-Conscientes de la valeur intrinsèque de la diversité biologique et de la valeur de la
+conscientes de la valeur intrinsèque de la diversité biologique et de la valeur de la
 diversité et de ses éléments constitutifs sur les plans environnemental, génétique,
 social, économique, scientifique, éducatif, culturel, récréatif et esthétique,
-Conscientes également de l’importance de la diversité biologique pour l’évolution et
+conscientes également de l’importance de la diversité biologique pour l’évolution et
 pour la préservation des systèmes qui entretiennent la biosphère,
-Affirmant que la conservation de la diversité biologique est une préoccupation
-commune à l’humanité,
-Réaffirmant que les Etats ont des droits souverains sur leurs ressources biologiques,
-Réaffirmant également que les Etats sont responsables de la conservation de leur
+affirmant que la conservation de la diversité biologique est une préoccupation commune à l’humanité,
+réaffirmant que les Etats ont des droits souverains sur leurs ressources biologiques,
+réaffirmant également que les Etats sont responsables de la conservation de leur
 diversité biologique et de l’utilisation durable de leurs ressources biologiques,
-Préoccupées par le fait que la diversité biologique s’appauvrit considérablement par
+préoccupées par le fait que la diversité biologique s’appauvrit considérablement par
 suite de certaines des activités de l’homme,
-Conscientes du fait que les renseignements et les connaissances sur la diversité biologique font généralement défaut et qu’il est nécessaire de développer d’urgence les
+conscientes du fait que les renseignements et les connaissances sur la diversité biologique font généralement défaut et qu’il est nécessaire de développer d’urgence les
 moyens scientifiques, techniques et institutionnels propres à assurer le savoir fondamental nécessaire à la conception des mesures appropriées et à leur mise en
 œuvre,
-Notant qu’il importe au plus haut point d’anticiper et de prévenir les causes de la
+notant qu’il importe au plus haut point d’anticiper et de prévenir les causes de la
 réduction ou de la perte sensible de la diversité biologique à la source et de s’y attaquer,
-Notant également que lorsqu’il existe une menace de réduction sensible ou de perte
+notant également que lorsqu’il existe une menace de réduction sensible ou de perte
 de la diversité biologique, l’absence de certitudes scientifiques totales ne doit pas
 être invoquée comme raison pour différer les mesures qui permettraient d’en éviter
 le danger ou d’en atténuer les effets,
@@ -56,46 +57,47 @@ Art. 1 al. 1 de l’AF du 28 sept. 1994 (RO 1995 1407)
 
 Protection de la nature et du paysage
 
-Notant en outre que des mesures ex situ, de préférence dans le pays d’origine, revêtent également une grande importance,
-Reconnaissant qu’un grand nombre de communautés locales et de populations
+notant en outre que des mesures ex situ, de préférence dans le pays d’origine, revêtent également une grande importance,
+reconnaissant qu’un grand nombre de communautés locales et de populations
 autochtones dépendent étroitement et traditionnellement des ressources biologiques
 sur lesquelles sont fondées leurs traditions et qu’il est souhaitable d’assurer le partage équitable des avantages découlant de l’utilisation des connaissances, innovations et pratiques traditionnelles intéressant la conservation de la diversité biologique
 et l’utilisation durable de ses éléments,
-Reconnaissant également le rôle capital que jouent les femmes dans la conservation
+reconnaissant également le rôle capital que jouent les femmes dans la conservation
 et l’utilisation durable de la diversité biologique et affirmant la nécessité d’assurer
 leur pleine participation à tous les niveaux aux décisions politiques concernant la
 conservation de la diversité biologique et à leur application,
-Soulignant qu’il importe et qu’il est nécessaire de favoriser la coopération internationale, régionale et mondiale entre les Etats et les organisations intergouvernementales et le secteur non gouvernemental aux fins de conservation de la diversité
+soulignant qu’il importe et qu’il est nécessaire de favoriser la coopération internationale, régionale et mondiale entre les Etats et les organisations intergouvernementales et le secteur non gouvernemental aux fins de conservation de la diversité
 biologique et de l’utilisation durable de ses éléments,
-Reconnaissant que le fait d’assurer des ressources financières nouvelles et additionnelles ainsi qu’un accès satisfaisant aux techniques pertinentes devrait influer sensiblement sur la mesure dans laquelle le monde sera à même de s’attaquer à
+reconnaissant que le fait d’assurer des ressources financières nouvelles et additionnelles ainsi qu’un accès satisfaisant aux techniques pertinentes devrait influer sensiblement sur la mesure dans laquelle le monde sera à même de s’attaquer à
 l’appauvrissement de la diversité biologique,
-Reconnaissant en outre que des moyens spéciaux sont nécessaires pour satisfaire les
+reconnaissant en outre que des moyens spéciaux sont nécessaires pour satisfaire les
 besoins des pays en développement, notamment la fourniture de ressources financières nouvelles et additionnelles ainsi qu’un accès approprié aux techniques pertinentes,
-Notant à cet égard les conditions particulières des pays les moins avancés et des petits Etats insulaires,
-Reconnaissant que des investissements importants sont nécessaires pour assurer la
+notant à cet égard les conditions particulières des pays les moins avancés et des petits Etats insulaires,
+reconnaissant que des investissements importants sont nécessaires pour assurer la
 conservation de la diversité biologique, dont on peut escompter de nombreux avantages sur les plans environnemental, économique et social,
-Reconnaissant que le développement économique et social et l’éradication de la
+reconnaissant que le développement économique et social et l’éradication de la
 pauvreté sont les premières priorités des pays en développement qui prennent le pas
 sur toutes les autres,
-Conscientes du fait que la conservation et l’utilisation durable de la diversité biologique revêtent la plus haute importance pour la satisfaction des besoins alimentaires,
+conscientes du fait que la conservation et l’utilisation durable de la diversité biologique revêtent la plus haute importance pour la satisfaction des besoins alimentaires,
 sanitaires et autres de la population de la planète, qui ne cesse de croître, et que
 l’accès aux ressources génétiques et à la technologie ainsi que leur partage sont de ce
 fait indispensables,
-Notant qu’à terme la conservation et l’utilisation durable de la diversité biologique
+notant qu’à terme la conservation et l’utilisation durable de la diversité biologique
 renforceront les relations amicales entre Etats et contribueront à la paix de
 l’humanité,
-Désireuses d’améliorer et de compléter les arrangements internationaux existant en
+désireuses d’améliorer et de compléter les arrangements internationaux existant en
 matière de conservation de la diversité biologique et d’utilisation durable de ses
 éléments,
 2
 
-Diversité biologique
+Diversité biologique. Conv.
 
 0.451.43
 
-Déterminées à conserver et à utiliser durablement la diversité biologique au profit
-des générations présentes et futures,
-Sont convenues de ce qui suit:
+déterminées à conserver et à utiliser durablement la diversité biologique au profit des
+générations présentes et futures,
+sont convenues de ce qui suit:
+
 Art. 1
 
 Objectifs
@@ -133,7 +135,6 @@ Habitat: le lieu ou type de site dans lequel un organisme ou une population exis
 l’état naturel.
 Matériel génétique: le matériel d’origine végétale, animale, microbienne ou autre,
 contenant des unités fonctionnelles de l’hérédité.
-
 3
 
 0.451.43
@@ -179,16 +180,16 @@ Parties contractantes:
 
 a)
 
-Lorsqu’il s’agit des éléments de la diversité biologique de zones situées dans
+lorsqu’il s’agit des éléments de la diversité biologique de zones situées dans
 les limites de sa juridiction nationale;
 
 b)
 
-Lorsqu’il s’agit des processus et activités qui sont réalisés sous sa juridiction
+lorsqu’il s’agit des processus et activités qui sont réalisés sous sa juridiction
 ou son contrôle, que ce soit à l’intérieur de la zone relevant de sa juridiction
 nationale ou en dehors des limites de sa juridiction nationale, indépendamment de l’endroit où ces processus et activités produisent leurs effets.
 
-Diversité biologique
+Diversité biologique. Conv.
 
 Art. 5
 
@@ -210,14 +211,14 @@ Chacune des Parties contractantes, en fonction des conditions et moyens qui lui 
 propres:
 a)
 
-Elabore des stratégies, plans ou programmes nationaux tendant à assurer la
+élabore des stratégies, plans ou programmes nationaux tendant à assurer la
 conservation et l’utilisation durable de la diversité biologique ou adapte à
 cette fin ses stratégies, plans ou programmes existants qui tiendront compte,
 entre autres, des mesures énoncées dans la présente Convention qui la concernent;
 
 b)
 
-Intègre, dans toute la mesure possible et comme il convient, la conservation
+intègre, dans toute la mesure possible et comme il convient, la conservation
 et l’utilisation durable de la diversité biologique dans ces plans, programmes
 et politiques sectoriels ou intersectoriels pertinents.
 
@@ -229,12 +230,12 @@ Chaque Partie contractante, dans la mesure du possible et selon qu’il conviend
 notamment aux fins des art. 8 à 10:
 a)
 
-Identifie les éléments constitutifs de la diversité biologique importants pour
+identifie les éléments constitutifs de la diversité biologique importants pour
 sa conservation et son utilisation durable, en tenant compte de la liste indicative de catégories figurant à l’annexe I;
 
 b)
 
-Surveille par prélèvement d’échantillons et d’autres techniques, les éléments
+surveille par prélèvement d’échantillons et d’autres techniques, les éléments
 constitutifs de la diversité biologique identifiés en application de l’al. a)
 ci-dessus, et prête une attention particulière à ceux qui doivent d’urgence
 faire l’objet de mesures de conservation ainsi qu’à ceux qui offrent le plus de
@@ -242,14 +243,15 @@ possibilités en matière d’utilisation durable;
 
 c)
 
-Identifie les processus et catégories d’activités qui ont ou risquent d’avoir
+identifie les processus et catégories d’activités qui ont ou risquent d’avoir
 une influence défavorable sensible sur la conservation et l’utilisation durable
 de la diversité biologique et surveille leurs effets par prélèvement d’échantillons et d’autres techniques;
 
 d)
 
-Conserve et structure à l’aide d’un système les données résultant des activités d’identification et de surveillance entreprises conformément aux al. a), b)
-et c) ci-dessus.
+conserve et structure à l’aide d’un système les données résultant des activités
+d’identification et de surveillance entreprises conformément aux al. a), b) et
+c) ci-dessus.
 
 5
 
@@ -266,39 +268,39 @@ Chaque partie contractante, dans la mesure du possible et selon qu’il conviend
 
 a)
 
-Etablit un système de zones protégées ou de zones où des mesures spéciales
+établit un système de zones protégées ou de zones où des mesures spéciales
 doivent être prises pour conserver la diversité biologique;
 
 b)
 
-Elabore, si nécessaire, des lignes directrices pour le choix, la création et la
+élabore, si nécessaire, des lignes directrices pour le choix, la création et la
 gestion de zones protégées ou de zones où des mesures spéciales doivent être
 prises pour conserver la diversité biologique;
 
 c)
 
-Réglemente ou gère les ressources biologiques présentant une importance
+réglemente ou gère les ressources biologiques présentant une importance
 pour la conservation de la diversité biologique à l’intérieur comme à l’extérieur des zones protégées afin d’assurer leur conservation et leur utilisation
 durable;
 
 d)
 
-Favorise la protection des écosystèmes et des habitats naturels, ainsi que le
+favorise la protection des écosystèmes et des habitats naturels, ainsi que le
 maintien de populations viables d’espèces dans leur milieu naturel;
 
 e)
 
-Promeut un développement durable et écologiquement rationnel dans les
+promeut un développement durable et écologiquement rationnel dans les
 zones adjacentes aux zones protégées en vue de renforcer la protection de
 ces dernières;
 
 f)
 
-Remet en état et restaure les écosystèmes dégradés et favorise la reconstitution des espèces menacées moyennant, entre autres, l’élaboration et l’application de plans ou autres stratégies de gestion;
+remet en état et restaure les écosystèmes dégradés et favorise la reconstitution des espèces menacées moyennant, entre autres, l’élaboration et l’application de plans ou autres stratégies de gestion;
 
 g)
 
-Met en place ou maintient des moyens pour réglementer, gérer ou maîtriser
+met en place ou maintient des moyens pour réglementer, gérer ou maîtriser
 les risques associés à l’utilisation et à la libération d’organismes vivants et
 modifiés résultant de la biotechnologie qui risquent d’avoir sur l’environnement des impacts défavorables qui pourraient influer sur la conservation et
 l’utilisation durable de la diversité biologique, compte tenu également des
@@ -306,37 +308,37 @@ risques pour la santé humaine;
 
 h)
 
-Empêche d’introduire, contrôle ou éradique les espèces exotiques qui menacent des écosystèmes, des habitats ou des espèces;
+empêche d’introduire, contrôle ou éradique les espèces exotiques qui menacent des écosystèmes, des habitats ou des espèces;
 
 i)
 
-S’efforce d’instaurer les conditions nécessaires pour assurer la compatibilité
+s’efforce d’instaurer les conditions nécessaires pour assurer la compatibilité
 entre les utilisations actuelles et la conservation de la diversité biologique et
 l’utilisation durable de ses éléments constitutifs;
 
 j)
 
-Sous réserve des dispositions de sa législation nationale, respecte, préserve
-et maintient les connaissances, innovations et pratiques des communautés
-autochtones et locales qui incarnent des modes de vie traditionnels présentant un intérêt pour la conservation et l’utilisation durable de la diversité biologique et en favorise l’application sur une plus grande échelle, avec
-l’accord et la participation des dépositaires de ces connaissances, innovations et pratiques et encourage le partage équitable des avantages découlant
-de l’utilisation de ces connaissances, innovations et pratiques;
+sous réserve des dispositions de sa législation nationale, respecte, préserve et
+maintient les connaissances, innovations et pratiques des communautés autochtones et locales qui incarnent des modes de vie traditionnels présentant
+un intérêt pour la conservation et l’utilisation durable de la diversité biologique et en favorise l’application sur une plus grande échelle, avec l’accord
+et la participation des dépositaires de ces connaissances, innovations et pratiques et encourage le partage équitable des avantages découlant de
+l’utilisation de ces connaissances, innovations et pratiques;
 
 k)
 
-Formule ou maintient en vigueur les dispositions législatives et autres dispositions réglementaires nécessaires pour protéger les espèces et populations
+formule ou maintient en vigueur les dispositions législatives et autres dispositions réglementaires nécessaires pour protéger les espèces et populations
 menacées;
 
-Diversité biologique
+Diversité biologique. Conv.
 
 l)
 
 0.451.43
 
-Lorsqu’un effet défavorable important sur la diversité biologique a été
+lorsqu’un effet défavorable important sur la diversité biologique a été
 déterminé conformément à l’art. 7, réglemente ou gère les processus pertinents ainsi que les catégories d’activités;
 
-m) Coopère à l’octroi d’un appui financier et autre pour la conservation in situ
+m) coopère à l’octroi d’un appui financier et autre pour la conservation in situ
 visée aux al. a) à 1) ci-dessus, notamment aux pays en développement.
 Art. 9
 
@@ -346,28 +348,27 @@ Chaque Partie contractante, dans la mesure du possible et selon qu’il conviend
 au premier chef afin de compléter les mesures de conservation in situ:
 a)
 
-Adopte des mesures pour conserver ex situ des éléments constitutifs de la
-diversité biologique, de préférence dans le pays d’origine de ces éléments;
+adopte des mesures pour conserver ex situ des éléments constitutifs de la diversité biologique, de préférence dans le pays d’origine de ces éléments;
 
 b)
 
-Met en place et entretient des installations de conservation ex situ et de
+met en place et entretient des installations de conservation ex situ et de
 recherche pour les plantes, les animaux et les micro-organismes, de préférence dans le pays d’origine des ressources génétiques;
 
 c)
 
-Adopte des mesures en vue d’assurer la reconstitution et la régénération des
+adopte des mesures en vue d’assurer la reconstitution et la régénération des
 espèces menacées et la réintroduction de ces espèces dans leur habitat naturel dans de bonnes conditions;
 
 d)
 
-Réglemente et gère la collecte des ressources biologiques dans les habitats
+réglemente et gère la collecte des ressources biologiques dans les habitats
 naturels aux fins de la conservation ex situ de manière à éviter que soient
 menacés les écosystèmes et les populations d’espèces in situ, excepté lorsque des mesures ex situ particulières sont temporairement nécessaires, conformément à l’al. c) ci-dessus;
 
 e)
 
-Coopère à l’octroi d’un appui financier et autre pour la conservation ex situ
+coopère à l’octroi d’un appui financier et autre pour la conservation ex situ
 visée aux al. a) à d) ci-dessus, et à la création et au maintien de moyens de
 conservation ex situ dans les pays en développement.
 
@@ -379,25 +380,25 @@ de la diversité biologique
 Chaque Partie contractante, dans la mesure du possible et selon qu’il conviendra:
 a)
 
-Intègre les considérations relatives à la conservation et à l’utilisation durable
+intègre les considérations relatives à la conservation et à l’utilisation durable
 des ressources biologiques dans le processus décisionnel national;
 
 b)
 
-Adopte des mesures concernant l’utilisation des ressources biologiques pour
+adopte des mesures concernant l’utilisation des ressources biologiques pour
 éviter ou atténuer les effets défavorables sur la diversité biologique;
 
 c)
 
-Protège et encourage l’usage coutumier des ressources biologiques conformément aux pratiques culturelles traditionnelles compatibles avec les impératifs de leur conservation ou de leur utilisation durable;
+protège et encourage l’usage coutumier des ressources biologiques conformément aux pratiques culturelles traditionnelles compatibles avec les impératifs de leur conservation ou de leur utilisation durable;
 
 d)
 
-Aide les populations locales à concevoir et à appliquer des mesures correctives dans les zones dégradées où la diversité biologique a été appauvrie;
+aide les populations locales à concevoir et à appliquer des mesures correctives dans les zones dégradées où la diversité biologique a été appauvrie;
 
 e)
 
-Encourage ses pouvoirs publics et son secteur privé à coopérer pour mettre
+encourage ses pouvoirs publics et son secteur privé à coopérer pour mettre
 au point des méthodes favorisant l’utilisation durable des ressources biologiques.
 
 7
@@ -417,7 +418,7 @@ Recherche et formation
 Les Parties contractantes, tenant compte des besoins particuliers des pays en développement:
 a)
 
-Mettent en place et poursuivent des programmes d’éducation et de formation
+mettent en place et poursuivent des programmes d’éducation et de formation
 scientifiques et techniques pour identifier et conserver la diversité biologique
 et ses éléments constitutifs et en assurer l’utilisation durable, et apportent un
 appui à l’éducation et à la formation répondant aux besoins particuliers des
@@ -425,14 +426,14 @@ pays en développement;
 
 b)
 
-Favorisent et encouragent la recherche qui contribue à conserver la diversité
+favorisent et encouragent la recherche qui contribue à conserver la diversité
 biologique et à en assurer l’utilisation durable, en particulier dans les pays en
 développement, en se conformant entre autres aux décisions de la Conférence des Parties faisant suite aux recommandations de l’organe subsidiaire
 chargé de fournir des avis scientifiques, techniques et technologiques;
 
 c)
 
-Conformément aux dispositions des art. 16, 18 et 20, encouragent l’exploitation des progrès de la recherche scientifique sur la diversité biologique pour
+conformément aux dispositions des art. 16, 18 et 20, encouragent l’exploitation des progrès de la recherche scientifique sur la diversité biologique pour
 mettre au point des méthodes de conservation et d’utilisation durable des
 ressources biologiques, et coopèrent à cet effet.
 
@@ -443,13 +444,13 @@ Education et sensibilisation du public
 Les Parties contractantes:
 a)
 
-Favorisent et encouragent une prise de conscience de l’importance de la conservation de la diversité biologique et des mesures nécessaires à cet effet et
+favorisent et encouragent une prise de conscience de l’importance de la conservation de la diversité biologique et des mesures nécessaires à cet effet et
 en assurent la promotion par les médias, ainsi que la prise en compte de ces
 questions dans les programmes d’enseignement;
 
 b)
 
-Coopèrent, selon qu’il conviendra, avec d’autres Etats et des organisations
+coopèrent, selon qu’il conviendra, avec d’autres Etats et des organisations
 internationales, pour mettre au point des programmes d’éducation et de sensibilisation du public concernant la conservation et l’utilisation durable de la
 diversité biologique.
 
@@ -462,39 +463,39 @@ a)
 
 8
 
-Adopte des procédures permettant d’exiger l’évaluation des impacts sur
+adopte des procédures permettant d’exiger l’évaluation des impacts sur
 l’environnement des projets qu’elle a proposés et qui sont susceptibles de
 nuire sensiblement à la diversité biologique en vue d’éviter et de réduire au
 minimum de tels effets, et, s’il y a lieu, permet au public de participer à ces
 procédures;
 
-Diversité biologique
+Diversité biologique. Conv.
 
 0.451.43
 
 b)
 
-Prend les dispositions voulues pour qu’il soit dûment tenu compte des effets
+prend les dispositions voulues pour qu’il soit dûment tenu compte des effets
 sur l’environnement de ses programmes et politiques susceptibles de nuire
 sensiblement à la diversité biologique;
 
 c)
 
-Encourage, sur une base de réciprocité, la notification, l’échange de renseignements et les consultations au sujet des activités relevant de sa juridiction
+encourage, sur une base de réciprocité, la notification, l’échange de renseignements et les consultations au sujet des activités relevant de sa juridiction
 ou de son autorité et susceptibles de nuire sensiblement à la diversité biologique d’autres Etats ou de zones situées hors des limites de la juridiction
 nationale, en encourageant la conclusion d’accords bilatéraux, régionaux ou
 multilatéraux, selon qu’il conviendra;
 
 d)
 
-Dans le cas d’un danger ou d’un dommage imminent ou grave trouvant son
+dans le cas d’un danger ou d’un dommage imminent ou grave trouvant son
 origine sous sa juridiction ou son contrôle et menaçant la diversité biologique dans une zone relevant de la juridiction d’autres Etats ou dans des zones
 situées en dehors des limites de la juridiction des Etats, en informe immédiatement les Etats susceptibles d’être touchés par ce danger ou ce dommage, et prend les mesures propres à prévenir ce danger ou ce dommage ou
 à en atténuer autant que possible les effets;
 
 e)
 
-Facilite les arrangements nationaux aux fins de l’adoption de mesures
+facilite les arrangements nationaux aux fins de l’adoption de mesures
 d’urgence au cas où des activités ou des événements, d’origine naturelle ou
 autre, présenteraient un danger grave ou imminent pour la diversité biologique, et encourage la coopération internationale en vue d’étayer ces efforts
 nationaux et, selon qu’il est approprié et comme en conviennent les Etats ou
@@ -569,7 +570,7 @@ administratives, ou de politique générale, voulues pour que le secteur privé 
 l’accès à la technologie visée au par. 1 ci-dessus, sa mise au point conjointe et son
 10
 
-Diversité biologique
+Diversité biologique. Conv.
 
 0.451.43
 
@@ -658,7 +659,7 @@ visée à l’art. 21, selon la politique, la stratégie, les priorités du prog
 conditions d’attribution ainsi qu’une liste indicative des surcoûts établies par la
 12
 
-Diversité biologique
+Diversité biologique. Conv.
 
 0.451.43
 
@@ -752,7 +753,7 @@ sa première réunion.
 
 14
 
-Diversité biologique
+Diversité biologique. Conv.
 
 0.451.43
 
@@ -767,49 +768,48 @@ elle adopte le budget de l’exercice financier courant jusqu’à la session or
 cette fin:
 a)
 
-Etablit la forme et la fréquence de la communication des renseignements à
+établit la forme et la fréquence de la communication des renseignements à
 présenter conformément à l’art. 26 et examine ces renseignements ainsi que
 les rapports présentés par tout organe subsidiaire;
 
 b)
 
-Etudie les avis techniques, technologiques et scientifiques sur la diversité
+étudie les avis techniques, technologiques et scientifiques sur la diversité
 biologique fournis conformément à l’art. 25;
 
 c)
 
-Examine et adopte, en tant que de besoin, des protocoles conformément à
+examine et adopte, en tant que de besoin, des protocoles conformément à
 l’art. 28;
 
 d)
 
-Examine et adopte, selon qu’il convient, les amendements à la présente
-Convention et à ses annexes, conformément aux art. 29 et 30;
+examine et adopte, selon qu’il convient, les amendements à la présente Convention et à ses annexes, conformément aux art. 29 et 30;
 
 e)
 
-Examine les amendements à tout protocole, ainsi qu’à toute annexe audit
+examine les amendements à tout protocole, ainsi qu’à toute annexe audit
 protocole et, s’il en est ainsi décidé, recommande leur adoption aux Parties
 au protocole considéré;
 
 f)
 
-Examine et adopte, en tant que de besoin, et conformément à l’art. 30, les
+examine et adopte, en tant que de besoin, et conformément à l’art. 30, les
 annexes supplémentaires à la présente Convention;
 
 g)
 
-Crée les organes subsidiaires jugés nécessaires à l’application de la présente
+crée les organes subsidiaires jugés nécessaires à l’application de la présente
 Convention, en particulier pour donner des avis scientifiques et techniques;
 
 h)
 
-Se met en rapport, par l’intermédiaire du Secrétariat, avec les organes exécutifs des conventions traitant des questions qui font l’objet de la présente
+se met en rapport, par l’intermédiaire du Secrétariat, avec les organes exécutifs des conventions traitant des questions qui font l’objet de la présente
 Convention en vue de fixer avec eux les modalités de coopération appropriées;
 
 i)
 
-Examine et prend toutes autres mesures nécessaires à la poursuite des objectifs de la présente Convention en fonction des enseignements tirés de son
+examine et prend toutes autres mesures nécessaires à la poursuite des objectifs de la présente Convention en fonction des enseignements tirés de son
 application.
 
 5. L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, de même que tout Etat qui n’est pas Partie à la présente Convention, peuvent se faire représenter aux réunions de la Conférence des
@@ -833,26 +833,26 @@ Le Secrétariat
 1. Il est institué par les présentes un secrétariat. Ses fonctions sont les suivantes
 a)
 
-Organiser les réunions de la Conférence des Parties prévues à l’art. 23 et en
+organiser les réunions de la Conférence des Parties prévues à l’art. 23 et en
 assurer le service;
 
 b)
 
-S’acquitter des fonctions qui lui sont assignées en vertu de tout protocole à
-la présente Convention;
+s’acquitter des fonctions qui lui sont assignées en vertu de tout protocole à la
+présente Convention;
 
 c)
 
-Etablir des rapports sur l’exercice des fonctions qui lui sont assignées en vertu de la présente Convention et les présenter à la Conférence des Parties;
+établir des rapports sur l’exercice des fonctions qui lui sont assignées en vertu de la présente Convention et les présenter à la Conférence des Parties;
 
 d)
 
-Assurer la coordination avec les autres organismes internationaux compétents, et en particulier conclure les arrangements administratifs et contractuels qui pourraient lui être nécessaires pour s’acquitter efficacement de ses
+assurer la coordination avec les autres organismes internationaux compétents, et en particulier conclure les arrangements administratifs et contractuels qui pourraient lui être nécessaires pour s’acquitter efficacement de ses
 fonctions;
 
 e)
 
-S’acquitter de toutes autres fonctions que la Conférence des Parties pourrait
+s’acquitter de toutes autres fonctions que la Conférence des Parties pourrait
 décider de lui assigner.
 
 2. A sa première réunion ordinaire, la Conférence des Parties désigne le Secrétariat
@@ -874,32 +874,32 @@ aura établies, et sur sa demande, cet organe:
 
 a)
 
-Fournit des évaluations scientifiques et techniques sur la situation en matière
+fournit des évaluations scientifiques et techniques sur la situation en matière
 de diversité biologique;
 
 b)
 
-Réalise des évaluations scientifiques et techniques sur les effets des types de
+réalise des évaluations scientifiques et techniques sur les effets des types de
 mesures prises conformément aux dispositions de la présente Convention;
 
 c)
 
-Repère les technologies et savoir-faire de pointe, novateurs et efficaces concernant la conservation et l’utilisation durable de la diversité biologique et
+repère les technologies et savoir-faire de pointe, novateurs et efficaces concernant la conservation et l’utilisation durable de la diversité biologique et
 indique les moyens d’en promouvoir le développement ou d’en assurer le
 transfert;
 
-Diversité biologique
+Diversité biologique. Conv.
 
 0.451.43
 
 d)
 
-Fournit des avis sur les programmes scientifiques et la coopération internationale en matière de recherche-développement concernant la conservation
+fournit des avis sur les programmes scientifiques et la coopération internationale en matière de recherche-développement concernant la conservation
 et l’utilisation durable de la diversité biologique;
 
 e)
 
-Répond aux questions d’ordre scientifique, technique, technologique et
+répond aux questions d’ordre scientifique, technique, technologique et
 méthodologique que la Conférence des Parties et ses organes subsidiaires lui
 adressent.
 
@@ -927,12 +927,12 @@ accepte de considérer comme obligatoire l’un ou l’autre des modes de règle
 ci-après, ou les deux:
 a)
 
-L’arbitrage, conformément à la procédure énoncée à la première partie de
+l’arbitrage, conformément à la procédure énoncée à la première partie de
 l’annexe II;
 
 b)
 
-La soumission du différend à la Cour internationale de Justice.
+la soumission du différend à la Cour internationale de Justice.
 
 4. Si les Parties n’ont pas accepté la même procédure ou une procédure quelconque,
 conformément au par. 3 ci-dessus, le différend est soumis à la conciliation conformément à la deuxième partie de l’annexe II, à moins que les Parties n’en conviennent autrement.
@@ -992,18 +992,18 @@ Convention ou d’annexes à un protocole sont régies par la procédure suivant
 
 18
 
-Diversité biologique
+Diversité biologique. Conv.
 
 0.451.43
 
 a)
 
-Les annexes à la présente Convention ou à ses protocoles sont proposées et
+les annexes à la présente Convention ou à ses protocoles sont proposées et
 adoptées selon la procédure fixée à l’art. 29;
 
 b)
 
-Toute Partie qui ne peut approuver une annexe supplémentaire à la présente
+toute Partie qui ne peut approuver une annexe supplémentaire à la présente
 Convention ou une annexe à l’un de ses protocoles auquel elle est Partie en
 donne par écrit notification au Dépositaire dans l’année qui suit la date de
 communication de l’adoption par le Dépositaire. Ce dernier informe sans
@@ -1013,7 +1013,7 @@ l’égard de cette Partie sous réserve de l’al. c) ci-dessous;
 
 c)
 
-Un an après la communication par le Dépositaire de l’adoption de l’annexe,
+un an après la communication par le Dépositaire de l’adoption de l’annexe,
 celle-ci entre en vigueur à l’égard de toutes les Parties à la présente Convention ou au protocole considéré qui n’ont pas donné par écrit la notification
 prévue à l’al. b) ci-dessus.
 
@@ -1092,7 +1092,7 @@ d’intégration économique qui adhèrent à la présente Convention ou à l’
 
 20
 
-Diversité biologique
+Diversité biologique. Conv.
 
 Art. 36
 
@@ -1175,7 +1175,7 @@ Fait à Rio de Janeiro, le cinq juin mil neuf cent quatre-vingt-douze.
 
 22
 
-Diversité biologique
+Diversité biologique. Conv.
 
 0.451.43
 Annexe I
@@ -1233,7 +1233,7 @@ Sauf si les Parties au différend en décident autrement, le Tribunal arbitral �
 propres règles de procédure.
 24
 
-Diversité biologique
+Diversité biologique. Conv.
 
 0.451.43
 
@@ -1244,11 +1244,11 @@ Les Parties au différend facilitent les travaux du Tribunal arbitral et, en par
 utilisent tous les moyens à leur disposition pour:
 a)
 
-Fournir au Tribunal tous les documents, renseignements et facilités nécessaires;
+fournir au Tribunal tous les documents, renseignements et facilités nécessaires;
 
 b)
 
-Permettre au Tribunal, en cas de besoin, de faire comparaître des témoins ou
+permettre au Tribunal, en cas de besoin, de faire comparaître des témoins ou
 des experts et d’enregistrer leur déposition.
 
 Art. 8
@@ -1308,7 +1308,7 @@ question de savoir si elles ont le même intérêt, elles nomment leurs membres 
 
 26
 
-Diversité biologique
+Diversité biologique. Conv.
 
 0.451.43
 
@@ -1334,17 +1334,20 @@ celle-ci décide si elle est ou non compétente.
 
 Protection de la nature et du paysage
 
-Champ d’application le 13 octobre 20112
+Champ d’application le 19 février 20152
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
 Afghanistan
 Afrique du Sud
 Albanie
 Algérie
 Allemagne
+Andorre
 Angola
 Antigua-et-Barbuda
 Arabie Saoudite
@@ -1372,19 +1375,18 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
-Canada
+Canada*
 Cap-Vert
 Chili*
 Chine
 Hong Kong
-Macao
-Chypre
 
 19 septembre
 2 novembre
 5 janvier
 14 août
 21 décembre
+4 février
 1er avril
 9 mars
 3 octobre
@@ -1417,8 +1419,6 @@ Chypre
 9 septembre
 5 janvier
 9 mai
-15 décembre
-10 juillet
 
 2
 
@@ -1431,6 +1431,7 @@ Entrée en vigueur
 1994 A
 1995
 1993
+2015 A
 1998
 1993
 2001 A
@@ -1463,8 +1464,6 @@ Entrée en vigueur
 1994
 1993
 2011
-1999
-1996
 
 18 décembre 2002
 31 janvier
@@ -1474,6 +1473,8 @@ Entrée en vigueur
 12 novembre 1995
 21 mars
 1994
+5 mai
+2015
 30 juin
 1998
 29 décembre 1993
@@ -1523,25 +1524,24 @@ Entrée en vigueur
 29 décembre 1993
 9 mai
 2011
-20 décembre 1999
-8 octobre
-1996
 
-RO 1995 1435, 2003 3787, 2007 1399 et 2011 4885.
+RO 1995 1435, 2003 3787, 2007 1399, 2011 4885, 2015 757.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 0.451.43
 
-Diversité biologique
+Diversité biologique. Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
-Entrée en vigueur
-
+Macao
+Chypre
 Colombie
 Comores
 Congo (Brazzaville)
@@ -1584,91 +1584,101 @@ Iles Cook
 Iles Marshall
 Inde
 Indonésie
-Iran
-Iraq
-Irlande*
 
-28 novembre 1994
-29 septembre 1994
-1er août
-1996
-3 décembre 1994
-26 octobre
-1994
-3 octobre
-1994
-26 août
-1994
-29 novembre 1994
-7 octobre
-1996
-8 mars
-1994
-21 décembre 1993
-1er septembre 1994
-6 avril
-1994 A
-2 juin
-1994
-8 septembre 1994
-10 février
-2000
-23 février
-1993
-21 mars
-1996 A
-21 décembre 1993
-27 juillet
-1994
-5 avril
-1994
-25 février
-1993
-27 juillet
-1994
-1er juillet
-1994
-14 mars
-1997
-10 juin
-1994
-2 juin
-1994 A
-29 août
-1994
-4 août
-1994
-11 août
-1994
+15 décembre
 10 juillet
-1995
-7 mai
-1993
-6 décembre 1994 A
-27 octobre
-1995
+28 novembre
+29 septembre
+1er août
+3 décembre
+26 octobre
+3 octobre
+26 août
+29 novembre
+7 octobre
+8 mars
+21 décembre
+1er septembre
+6 avril
+2 juin
+8 septembre
+10 février
+23 février
+21 mars
+21 décembre
+27 juillet
+5 avril
+25 février
+27 juillet
+1er juillet
+14 mars
+10 juin
+2 juin
 29 août
-1994
-25 septembre 1996
+4 août
+11 août
+10 juillet
+7 mai
+6 décembre
+27 octobre
+29 août
+25 septembre
 31 juillet
-1995
 24 février
-1994
 20 avril
-1993
 8 octobre
-1992
 18 février
-1994
 23 août
-1994
-6 août
-1996
-28 juillet
-2009 A
-22 mars
-1996
 
+Entrée en vigueur
+
+1999
+1996
+1994
+1994
+1996
+1994
+1994
+1994
+1994
+1994
+1996
+1994
+1993
+1994
+1994 A
+1994
+1994
+2000
+1993
+1996 A
+1993
+1994
+1994
+1993
+1994
+1994
+1997
+1994
+1994 A
+1994
+1994
+1994
+1995
+1993
+1994 A
+1995
+1994
+1996
+1995
+1994
+1993
+1992
+1994
+1994
+
+20 décembre
+8 octobre
 26 février
 28 décembre
 30 octobre
@@ -1711,10 +1721,9 @@ Irlande*
 29 décembre
 19 mai
 21 novembre
-4 novembre
-26 octobre
-20 juin
 
+1999
+1996
 1995
 1994
 1996
@@ -1757,9 +1766,6 @@ Irlande*
 1993
 1994
 1994
-1996
-2009
-1996
 29
 
 0.451.43
@@ -1770,9 +1776,14 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
+Iran
+Iraq
+Irlande*
 Islande
-Israël
+Israël*
 Italie*
 Jamaïque
 Japon
@@ -1812,11 +1823,10 @@ Myanmar
 Namibie
 Nauru
 Népal
-Nicaragua
-Niger
-Nigéria
-Nioué
 
+6 août
+28 juillet
+22 mars
 12 septembre
 7 août
 15 avril
@@ -1858,15 +1868,14 @@ Nioué
 16 mai
 11 novembre
 23 novembre
-20 novembre
-25 juillet
-29 août
-28 février
 
 30
 
 Entrée en vigueur
 
+1996
+2009 A
+1996
 1994
 1995
 1994
@@ -1908,11 +1917,10 @@ Entrée en vigueur
 1997
 1993
 1993
-1995
-1995
-1994
-1996 A
 
+4 novembre
+26 octobre
+20 juin
 11 décembre
 5 novembre
 14 juillet
@@ -1954,11 +1962,10 @@ Entrée en vigueur
 14 août
 29 décembre
 29 décembre
-18 février
-23 octobre
-27 novembre
-27 mai
 
+1996
+2009
+1996
 1994
 1995
 1994
@@ -2000,22 +2007,24 @@ Entrée en vigueur
 1997
 1993
 1993
-1996
-1995
-1994
-1996
 
 0.451.43
 
-Diversité biologique
+Diversité biologique. Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
 Entrée en vigueur
 
+Nicaragua
+Niger
+Nigéria
+Nioué
 Norvège
 Nouvelle-Zélande
 Oman
@@ -2023,6 +2032,7 @@ Ouganda
 Ouzbékistan
 Pakistan
 Palaos
+Palestine
 Panama
 Papouasie-Nouvelle-Guinée*
 Paraguay
@@ -2044,6 +2054,7 @@ Roumanie
 Royaume-Uni*
 Gibraltar
 Iles Cayman
+Ile de Man
 Iles Vierges britanniques
 Jersey
 Sainte-Hélène et dépendances
@@ -2054,14 +2065,11 @@ Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Marin
-Saint-Vincent-et-les Grenadines
-Salomon, Iles
-Samoa
-Sao Tomé-et-Principe
-Sénégal
-Serbie
-Seychelles
 
+20 novembre
+25 juillet
+29 août
+28 février
 9 juillet
 16 septembre
 8 février
@@ -2069,6 +2077,7 @@ Seychelles
 19 juillet
 26 juillet
 6 janvier
+2 janvier
 17 janvier
 16 mars
 24 février
@@ -2076,6 +2085,10 @@ Seychelles
 4 juin
 4 juin
 
+1995
+1995
+1994
+1996 A
 1993
 1993
 1995
@@ -2083,6 +2096,7 @@ Seychelles
 1995 A
 1994
 1999 A
+2015 A
 1995
 1993
 1994
@@ -2090,6 +2104,10 @@ Seychelles
 1999
 1999
 
+18 février
+23 octobre
+27 novembre
+27 mai
 29 décembre
 29 décembre
 9 mai
@@ -2097,12 +2115,32 @@ Seychelles
 17 octobre
 24 octobre
 6 avril
+2 avril
 17 avril
 29 décembre
 25 mai
 10 octobre
 4 juin
 4 juin
+
+1996
+1995
+1994
+1996
+1993
+1993
+1995
+1993
+1995
+1994
+1999
+2015
+1995
+1993
+1994
+1994
+1999
+1999
 
 4 juin
 4 juin
@@ -2118,6 +2156,7 @@ Seychelles
 3 juin
 3 juin
 3 juin
+8 mai
 3 juin
 3 juin
 
@@ -2135,33 +2174,45 @@ Seychelles
 1994
 1994
 1994
+2012
 1994
 1994
 
 4 juin
-1999
 4 juin
-1999
-29 décembre 1993
+29 décembre
 6 janvier
-1994
 17 avril
-1996
 21 mars
-1994
-19 novembre 1996
+19 novembre
 13 juillet
-1995
 23 février
-1997
 3 mars
+15 novembre
+1er septembre
+1er septembre
+1er septembre
+8 août
+1er septembre
+1er septembre
+
+1999
+1999
+1993
 1994
-15 novembre 1994
-1er septembre 1994
-1er septembre 1994
-1er septembre 1994
-1er septembre 1994
-1er septembre 1994
+1996
+1994
+1996
+1995
+1997
+1994
+1994
+1994
+1994
+1994
+2012
+1994
+1994
 
 3 juin
 5 avril
@@ -2169,13 +2220,6 @@ Seychelles
 28 juillet
 7 janvier
 28 octobre
-3 juin
-3 octobre
-9 février
-29 septembre
-17 octobre
-1er mars
-22 septembre
 
 1994
 1995
@@ -2183,49 +2227,20 @@ Seychelles
 1993 A
 1993
 1994
-1996 A
-1995
-1994
-1999
-1994
-2002
-1992
 
-1er septembre 1994
+1er septembre
 4 juillet
-1995
 27 août
-1996
-29 décembre 1993
-29 décembre 1993
+29 décembre
+29 décembre
 26 janvier
+
+1994
 1995
-1er septembre 1996
-1er janvier
 1996
-10 mai
-1994
-28 décembre 1999
-15 janvier
-1995
-30 mai
-2002
-29 décembre 1993
-
 1993
 1993
 1995
-1993
-1995
-1994
-1999
-1995
-1993
-1994
-1994
-1999
-1999
-
 31
 
 0.451.43
@@ -2236,13 +2251,23 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
+Saint-Vincent-et-les Grenadines
+Salomon, Iles
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
 Sierra Leone
 Singapour
 Slovaquie
 Slovénie
 Somalie
 Soudan*
+Soudan du Sud
 Sri Lanka
 Suède
 Suisse*
@@ -2272,12 +2297,20 @@ Yémen
 Zambie
 Zimbabwe
 
+3 juin
+3 octobre
+9 février
+29 septembre
+17 octobre
+1er mars
+22 septembre
 12 décembre
 21 décembre
 25 août
 9 juillet
 11 septembre
 30 octobre
+17 février
 23 mars
 16 décembre
 21 novembre
@@ -2298,12 +2331,20 @@ Zimbabwe
 20 décembre
 7 février
 
+1996 A
+1995
+1994
+1999
+1994
+2002
+1992
 1994 A
 1995
 1994
 1996
 2009 A
 1995
+2014 A
 1994
 1993
 1994
@@ -2324,12 +2365,20 @@ Zimbabwe
 2002
 1995
 
+1er septembre
+1er janvier
+10 mai
+28 décembre
+15 janvier
+30 mai
+29 décembre
 12 mars
 20 mars
 23 novembre
 7 octobre
 10 décembre
 28 janvier
+18 mai
 21 juin
 16 mars
 19 février
@@ -2350,12 +2399,20 @@ Zimbabwe
 20 mars
 8 mai
 
+1996
+1996
+1994
+1999
+1995
+2002
+1993
 1995
 1996
 1994
 1996
 2009
 1996
+2014
 1994
 1994
 1995
@@ -2416,17 +2473,27 @@ Zimbabwe
 
 32
 
+Réserves et déclarations.
+
 Entrée en vigueur
 
-Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
-
-Diversité biologique
-
 0.451.43
+
+Diversité biologique. Conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
 
 Déclarations
 Suisse3
