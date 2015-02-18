@@ -4,8 +4,8 @@ sr: "0.451.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408"
 title: "Übereinkommen vom 5. Juni 1992 über die Biologische Vielfalt (mit Anhängen)"
 lang: "de"
-version: "2011-10-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20111013/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20111013-de-pdf-a.pdf"
+version: "2015-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20150219/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20150219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 28. September 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 21. November 1994
 In Kraft getreten für die Schweiz am 19. Februar 1995
 
-(Stand am 13. Oktober 2011)
+(Stand am 19. Februar 2015)
 
 Präambel
 Die Vertragsparteien –
@@ -42,7 +42,7 @@ schaffen, das für die Planung und Durchführung geeigneter Massnahmen erforderl
 in Anbetracht dessen, dass es von lebenswichtiger Bedeutung ist, die Ursachen der
 erheblichen Verringerung der biologischen Vielfalt oder des erheblichen Verlusts an
 biologischer Vielfalt an ihrem Ursprung vorherzusehen, zu verhüten und zu bekämpfen,
-sowie in Anbetracht dessen, dass in den Fällen, in denen eine erhebliche Verringerung der biologischen Vielfalt oder ein erheblicher Verlust an biologischer Vielfalt
+
 AS 1995 1408; BBl 1994 III 182
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -56,6 +56,7 @@ Art. 1 Abs. 1 des BB vom 28. Sept. 1994 (AS 1995 1407)
 
 Natur- und Heimatschutz
 
+sowie in Anbetracht dessen, dass in den Fällen, in denen eine erhebliche Verringerung der biologischen Vielfalt oder ein erheblicher Verlust an biologischer Vielfalt
 droht, das Fehlen einer völligen wissenschaftlichen Gewissheit nicht als Grund für
 das Aufschieben von Massnahmen zur Vermeidung oder weitestgehenden Verringerung einer solchen Bedrohung dienen sollte,
 ferner in Anbetracht dessen, dass die Grundvoraussetzung für die Erhaltung der
@@ -88,14 +89,13 @@ in der Erkenntnis, dass die wirtschaftliche und soziale Entwicklung und die Bese
 sind,
 in dem Bewusstsein, dass die Erhaltung und nachhaltige Nutzung der biologischen
 Vielfalt für die Befriedigung der Nahrungsmittel-, Gesundheits- und sonstigen
-Bedürfnisse einer wachsenden Weltbevölkerung von ausschlaggebender Bedeutung
-
 2
 
-Biologische Vielfalt
+Biologische Vielfalt. Übereink.
 
 0.451.43
 
+Bedürfnisse einer wachsenden Weltbevölkerung von ausschlaggebender Bedeutung
 sind und dass dazu der Zugang zu genetischen Ressourcen und zu Technologien
 sowie die Teilhabe daran wesentlich sind,
 in Anbetracht dessen, dass die Erhaltung und nachhaltige Nutzung der biologischen
@@ -106,6 +106,7 @@ biologischen Vielfalt und zur nachhaltigen Nutzung ihrer Bestandteile zu verbess
 und zu ergänzen,
 entschlossen, die biologische Vielfalt zum Nutzen heutiger und künftiger Generationen zu erhalten und nachhaltig zu nutzen –
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Ziele
@@ -133,7 +134,6 @@ bedeutet «domestizierte oder gezüchtete Arten» Arten, deren Evolutionsprozess
 Mensch beeinflusst hat, um sie seinen Bedürfnissen anzupassen;
 bedeutet «Ex-situ-Erhaltung» die Erhaltung von Bestandteilen der biologischen
 Vielfalt ausserhalb ihrer natürlichen Lebensräume;
-
 3
 
 0.451.43
@@ -173,7 +173,7 @@ bedeutet «Ursprungsland der genetischen Ressourcen» das Land, das diese geneti
 
 4
 
-Biologische Vielfalt
+Biologische Vielfalt. Übereink.
 
 Art. 3
 
@@ -256,9 +256,8 @@ sind;
 
 c)
 
-Vorgänge und Kategorien von Tätigkeiten bestimmen, die erhebliche
-nachteilige Auswirkungen auf die Erhaltung und nachhaltige Nutzung der
-biologischen Vielfalt haben oder wahrscheinlich haben, und durch Probennahmen und andere Verfahren deren Wirkungen überwachen;
+Vorgänge und Kategorien von Tätigkeiten bestimmen, die erhebliche nachteilige Auswirkungen auf die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt haben oder wahrscheinlich haben, und durch Probennahmen
+und andere Verfahren deren Wirkungen überwachen;
 
 d)
 
@@ -311,7 +310,7 @@ nachteilige Umweltauswirkungen haben können, welche die Erhaltung und
 nachhaltige Nutzung der biologischen Vielfalt beeinträchtigen könnten, wobei auch die Risiken für die menschliche Gesundheit zu berücksichtigen
 sind;
 
-Biologische Vielfalt
+Biologische Vielfalt. Übereink.
 
 0.451.43
 
@@ -448,7 +447,7 @@ c)
 in Übereinstimmung mit den Artikeln 16, 18 und 20 die Nutzung wissenschaftlicher Fortschritte auf dem Gebiet der Erforschung der biologischen
 Vielfalt zur Erarbeitung von Methoden zur Erhaltung und nachhaltigen Nutzung der biologischen Ressourcen fördern und dabei zusammenarbeiten.
 
-Biologische Vielfalt
+Biologische Vielfalt. Übereink.
 
 Art. 13
 
@@ -559,7 +558,7 @@ Zugang zur Technologie und Weitergabe von Technologie
 sowohl der Zugang zur Technologie als auch die Weitergabe von Technologie unter
 10
 
-Biologische Vielfalt
+Biologische Vielfalt. Übereink.
 
 0.451.43
 
@@ -639,7 +638,7 @@ Vertragsparteien zur Verfügung gestellten genetischen Ressourcen stützen, auf 
 
 12
 
-Biologische Vielfalt
+Biologische Vielfalt. Übereink.
 
 0.451.43
 
@@ -721,7 +720,7 @@ entwickelte Länder sind, sowie andere Länder und Geldgeber können auch freiwi
 der Vertragsparteien auf ihrer ersten Tagung die Politik, die Strategie, die Programmprioritäten sowie detaillierte Kriterien und Leitlinien für die Berechtigung
 14
 
-Biologische Vielfalt
+Biologische Vielfalt. Übereink.
 
 0.451.43
 
@@ -741,7 +740,8 @@ Verhältnis zu anderen völkerrechtlichen Übereinkünften
 (1) Dieses Übereinkommen lässt die Rechte und Pflichten einer Vertragspartei aus
 bestehenden völkerrechtlichen Übereinkünften unberührt, ausser wenn die Wahrnehmung dieser Rechte und Pflichten die biologische Vielfalt ernsthaft schädigen
 oder bedrohen würde.
-(2) Die Vertragsparteien führen dieses Übereinkommen hinsichtlich der Meeresumwelt im Einklang mit den Rechten und Pflichten der Staaten aufgrund des Seerechts durch.
+(2) Die Vertragsparteien führen dieses Übereinkommen hinsichtlich der Meeresumwelt im Einklang mit den Rechten und Pflichten der Staaten aufgrund des
+Seerechts durch.
 Art. 23
 
 Konferenz der Vertragsparteien
@@ -785,8 +785,7 @@ prüft sie und beschliesst gegebenenfalls nach den Artikeln 29 und 30 Änderunge
 e)
 
 prüft sie Änderungen von Protokollen sowie von Anlagen solcher Protokolle
-und empfiehlt, wenn sie sich dafür entscheidet, den Vertragsparteien des
-betreffenden Protokolls, die Änderungen zu beschliessen;
+und empfiehlt, wenn sie sich dafür entscheidet, den Vertragsparteien des betreffenden Protokolls, die Änderungen zu beschliessen;
 
 f)
 
@@ -837,7 +836,7 @@ c)
 es erarbeitet Berichte über die Ausübung seiner Aufgaben im Rahmen dieses
 Übereinkommens und legt sie der Konferenz der Vertragsparteien vor;
 
-Biologische Vielfalt
+Biologische Vielfalt. Übereink.
 
 0.451.43
 
@@ -949,7 +948,7 @@ betreffenden Protokolls vorgeschlagen werden.
 der Vertragsparteien beschlossen. Änderungen eines Protokolls werden auf einer
 18
 
-Biologische Vielfalt
+Biologische Vielfalt. Übereink.
 
 0.451.43
 
@@ -1044,7 +1043,7 @@ York zur Unterzeichnung auf.
 
 20
 
-Biologische Vielfalt
+Biologische Vielfalt. Übereink.
 
 Art. 34
 
@@ -1133,7 +1132,7 @@ Verfügung zu stellende Sekretariat ist für die Zeit vom Inkrafttreten dieses �
 Sekretariat nach Artikel 24 Absatz 2.
 22
 
-Biologische Vielfalt
+Biologische Vielfalt. Übereink.
 
 Art. 41
 
@@ -1173,7 +1172,7 @@ nachhaltigen Nutzung der biologischen Vielfalt, z. B. als Indikatorarten, von Be
 
 24
 
-Biologische Vielfalt
+Biologische Vielfalt. Übereink.
 
 0.451.43
 Anlage II
@@ -1251,7 +1250,7 @@ Das Schiedsgericht entscheidet sowohl in verfahrensrechtlichen als auch in mater
 
 26
 
-Biologische Vielfalt
+Biologische Vielfalt. Übereink.
 
 0.451.43
 
@@ -1314,18 +1313,20 @@ Kommission.
 
 0.451.43
 
-Biologische Vielfalt
+Biologische Vielfalt. Übereink.
 
-Geltungsbereich am 13. Oktober 20113
+Geltungsbereich am 19. Februar 20153
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Afghanistan
 Ägypten
 Albanien
 Algerien
+Andorra
 Angola
 Antigua und Barbuda
 Äquatorialguinea
@@ -1363,6 +1364,7 @@ Côte d’Ivoire
 2. Juni
 5. Januar
 14. August
+4. Februar
 1. April
 9. März
 6. Dezember
@@ -1404,6 +1406,7 @@ Inkrafttreten
 1994
 1994 B
 1995
+2015 B
 1998
 1993
 1994 B
@@ -1441,6 +1444,7 @@ Inkrafttreten
 31. August
 5. April
 12. November
+5. Mai
 30. Juni
 29. Dezember
 6. März
@@ -1478,6 +1482,7 @@ Inkrafttreten
 1994
 1994
 1995
+2015
 1998
 1993
 1995
@@ -1511,9 +1516,9 @@ Inkrafttreten
 1994
 1995
 
-AS 1995 1435, 2003 3787, 2007 1399 und 2011 4485. Eine aktualisierte Fassung des
-Geltungsbereiches findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+AS 1995 1408, 2003 3787, 2007 1399, 2011 4885 und 2015 757.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 29
 
@@ -1525,6 +1530,7 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Dänemark
 Deutschland
@@ -1557,7 +1563,7 @@ Irak
 Iran
 Irland*
 Island
-Israel
+Israel*
 Italien*
 Jamaika
 Japan
@@ -1565,7 +1571,7 @@ Jemen
 Jordanien
 Kambodscha
 Kamerun
-Kanada
+Kanada*
 Kap Verde
 Kasachstan
 Katar
@@ -1757,12 +1763,13 @@ Inkrafttreten
 
 0.451.43
 
-Biologische Vielfalt
+Biologische Vielfalt. Übereink.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Kirgisistan
 Kiribati
@@ -1807,7 +1814,6 @@ Namibia
 Nauru
 Nepal
 Neuseeland
-Nicaragua
 
 6. August
 16. August
@@ -1852,7 +1858,6 @@ Nicaragua
 11. November
 23. November
 16. September
-20. November
 
 Inkrafttreten
 
@@ -1899,7 +1904,6 @@ Inkrafttreten
 1993
 1993
 1993
-1995
 
 4. November
 14. November
@@ -1944,7 +1948,6 @@ Inkrafttreten
 29. Dezember
 29. Dezember
 29. Dezember
-18. Februar
 
 1996
 1994
@@ -1989,7 +1992,6 @@ Inkrafttreten
 1993
 1993
 1993
-1996
 
 31
 
@@ -2001,7 +2003,9 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
+Nicaragua
 Niederlande
 Aruba
 Curaçao
@@ -2015,6 +2019,7 @@ Norwegen
 Oman
 Österreich*
 Pakistan
+Palästina
 Palau
 Panama
 Papua-Neuguinea*
@@ -2044,22 +2049,23 @@ Slowakei
 Slowenien
 Somalia
 Spanien
-Sri Lanka
-St. Kitts und Nevis
-St. Lucia
 
+20. November
 12. Juli
 4. Juni
 4. Juni
 
+1995
 1994
 1999
 1999
 
+18. Februar
 10. Oktober
 4. Juni
 4. Juni
 
+1996
 1994
 1999
 1999
@@ -2073,6 +2079,7 @@ St. Lucia
 8. Februar
 18. August
 26. Juli
+2. Januar
 6. Januar
 17. Januar
 16. März
@@ -2102,9 +2109,6 @@ St. Lucia
 9. Juli
 11. September
 21. Dezember
-23. März
-7. Januar
-28. Juli
 
 1999
 1999
@@ -2115,6 +2119,7 @@ St. Lucia
 1995
 1994
 1994
+2015 B
 1999 B
 1995
 1993
@@ -2144,9 +2149,6 @@ St. Lucia
 1996
 2009 B
 1993
-1994
-1993
-1993 B
 
 4. Juni
 4. Juni
@@ -2157,6 +2159,7 @@ St. Lucia
 9. Mai
 16. November
 24. Oktober
+2. April
 6. April
 17. April
 29. Dezember
@@ -2186,9 +2189,6 @@ St. Lucia
 7. Oktober
 10. Dezember
 21. März
-21. Juni
-29. Dezember
-29. Dezember
 
 1999
 1999
@@ -2199,6 +2199,7 @@ St. Lucia
 1995
 1994
 1994
+2015
 1999
 1995
 1993
@@ -2228,9 +2229,6 @@ St. Lucia
 1996
 2009
 1994
-1994
-1993
-1993
 
 32
 
@@ -2238,18 +2236,21 @@ Inkrafttreten
 
 0.451.43
 
-Biologische Vielfalt
-
-Inkrafttreten
+Biologische Vielfalt. Übereink.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan*
+Südsudan
 Suriname
 Swasiland
 Syrien
@@ -2277,18 +2278,21 @@ Vereinigte Arabische Emirate
 Vereinigtes Königreich*
 Britische Jungferninseln
 Gibraltar
+Insel Man
 Jersey
 Kaimaninseln
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
 Vietnam
-Zentralafrikanische Republik
-Zypern
 
+23. März
+7. Januar
+28. Juli
 3. Juni
 2. November
 30. Oktober
+17. Februar
 12. Januar
 9. November
 4. Januar
@@ -2316,12 +2320,19 @@ Zypern
 3. Juni
 3. Juni
 3. Juni
+8. Mai
 3. Juni
 3. Juni
 
+Inkrafttreten
+
+1994
+1993
+1993 B
 1996 B
 1995
 1995
+2014 B
 1996
 1994
 1996
@@ -2349,12 +2360,21 @@ Zypern
 1994
 1994
 1994
+2012
 1994
 1994
 
+3. Juni
+1994
+16. November 1994
+
+21. Juni
+29. Dezember
+29. Dezember
 1. September
 31. Januar
 28. Januar
+18. Mai
 11. April
 7. Februar
 3. April
@@ -2382,12 +2402,17 @@ Zypern
 1. September
 1. September
 1. September
+8. August
 1. September
 1. September
 
+1994
+1993
+1993
 1996
 1996
 1996
+2014
 1996
 1995
 1996
@@ -2415,42 +2440,50 @@ Zypern
 1994
 1994
 1994
+2012
 1994
 1994
 
-3. Juni
-16. November
-15. März
-10. Juli
-
-1994
-1994
-1995
-1996
-
-1. September
+1. September 1994
 14. Februar
-13. Juli
-8. Oktober
-
-1994
 1995
-1995
-1996
-
-*
-
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 33
 
 0.451.43
 
 Natur- und Heimatschutz
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Zentralafrikanische Republik
+Zypern
+
+15. März
+10. Juli
+
+*
+
+Inkrafttreten
+
+1995
+1996
+
+13. Juli
+8. Oktober
+
+1995
+1996
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Erklärungen
 Schweiz4
