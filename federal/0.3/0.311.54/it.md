@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convenzione delle Nazioni Unite del 15 novembre 2000 contro la criminalità organizzata transnazionale"
 lang: "it"
-version: "2014-09-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20140909/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20140909-it-pdf-a.pdf"
+version: "2015-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20150223/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20150223-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 23 giugno 20062
 Ratificata con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrata in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 9 settembre 2014)
+(Stato 23 febbraio 2015)
 
 Art. 1
 
@@ -1202,7 +1202,8 @@ rispettive autorità, istituzioni e servizi competenti, al fine di rendere più
 
 Repressione di taluni reati
 
-semplice il sicuro e rapido scambio di informazioni riguardanti tutti gli aspetti dei reati di cui alla presente Convenzione, compresi, se gli Stati Parte
+semplice il sicuro e rapido scambio di informazioni riguardanti tutti gli
+aspetti dei reati di cui alla presente Convenzione, compresi, se gli Stati Parte
 lo ritengono opportuno, i collegamenti con altre attività criminali;
 b)
 
@@ -1689,7 +1690,7 @@ rispettivi Governi, hanno sottoscritto la presente Convenzione.
 
 Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
-Campo d’applicazione il 9 settembre 20143
+Campo d’applicazione il 23 febbraio 20153
 Stati partecipanti
 
 Ratifica
@@ -1712,6 +1713,7 @@ Azerbaigian*
 Bahamas*
 Bahrein*
 Bangladesh*
+Barbados
 Belarus*
 Belgio
 Belize*
@@ -1726,14 +1728,9 @@ Burkina Faso
 Burundi
 Cambogia
 Camerun
-Canada
+Canada*
 Capo Verde
 Ceca, Repubblica
-Ciad
-Cile
-Cina*
-Hong Kong
-Macao
 
 24 settembre
 21 agosto
@@ -1750,6 +1747,7 @@ Macao
 26 settembre
 7 giugno
 13 luglio
+11 novembre
 25 giugno
 11 agosto
 26 settembre
@@ -1767,11 +1765,6 @@ Macao
 13 maggio
 15 luglio
 24 settembre
-18 agosto
-29 novembre
-23 settembre
-27 settembre
-23 settembre
 
 3
 
@@ -1792,6 +1785,7 @@ Entrata in vigore
 2008
 2004 A
 2011 A
+2014
 2003
 2004
 2003 A
@@ -1809,11 +1803,6 @@ Entrata in vigore
 2002
 2004
 2013
-2009 A
-2004
-2003
-2006
-2003
 
 24 ottobre
 29 settembre
@@ -1830,6 +1819,7 @@ Entrata in vigore
 26 ottobre
 7 luglio
 12 agosto
+11 dicembre
 29 settembre
 10 settembre
 26 ottobre
@@ -1847,11 +1837,6 @@ Entrata in vigore
 29 settembre
 14 agosto
 24 ottobre
-17 settembre
-29 dicembre
-23 ottobre
-27 settembre
-23 ottobre
 
 2003
 2003
@@ -1868,6 +1853,7 @@ Entrata in vigore
 2008
 2004
 2011
+2014
 2003
 2004
 2003
@@ -1885,14 +1871,9 @@ Entrata in vigore
 2003
 2004
 2013
-2009
-2004
-2003
-2006
-2003
 
 RU 2006 5861, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309, 2012 1495 5605,
-2013 1587 e 2014 3193.
+2013 1587, 2014 3193 e 2015 753.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1909,6 +1890,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ciad
+Cile
+Cina*
+Hong Kong
+Macao
 Cipro
 Colombia*
 Comore
@@ -1945,14 +1931,12 @@ Guatemala
 Guinea
 Guinea equatoriale
 Guinea-Bissau
-Guyana
-Haiti
-Honduras
-India*
-Indonesia*
-Iraq
-Irlanda
 
+18 agosto
+29 novembre
+23 settembre
+27 settembre
+23 settembre
 22 aprile
 4 agosto
 25 settembre
@@ -1989,18 +1973,16 @@ Irlanda
 9 novembre
 7 febbraio
 10 settembre
-14 settembre
-19 aprile
-2 dicembre
-5 maggio
-20 aprile
-17 marzo
-17 giugno
 
 32
 
 Entrata in vigore
 
+2009 A
+2004
+2003
+2006
+2003
 2003
 2004
 2003 A
@@ -2037,14 +2019,12 @@ Entrata in vigore
 2004 A
 2003
 2007
-2004 A
-2011
-2003
-2011
-2009
-2008 A
-2010
 
+17 settembre
+29 dicembre
+23 ottobre
+27 settembre
+23 ottobre
 29 settembre
 3 settembre
 25 ottobre
@@ -2081,14 +2061,12 @@ Entrata in vigore
 9 dicembre
 29 settembre
 10 ottobre
-14 ottobre
-19 maggio
-1° gennaio
-4 giugno
-20 maggio
-16 aprile
-17 luglio
 
+2009
+2004
+2003
+2006
+2003
 2003
 2004
 2003
@@ -2125,13 +2103,6 @@ Entrata in vigore
 2004
 2003
 2007
-2004
-2011
-2004
-2011
-2009
-2008
-2010
 
 0.311.54
 
@@ -2144,6 +2115,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Guyana
+Haiti
+Honduras
+India*
+Indonesia*
+Iraq
+Irlanda
 Islanda
 Israele*
 Italia
@@ -2178,16 +2156,14 @@ Moldova*
 Monaco
 Mongolia
 Montenegro
-Mozambico
-Myanmar*
-Namibia
-Nauru
-Nepal*
-Nicaragua
-Niger
-Nigeria
-Niue
 
+14 settembre
+19 aprile
+2 dicembre
+5 maggio
+20 aprile
+17 marzo
+17 giugno
 13 maggio
 27 dicembre
 2 agosto
@@ -2222,18 +2198,16 @@ Niue
 5 giugno
 27 giugno
 23 ottobre
-20 settembre
-30 marzo
-16 agosto
-12 luglio
-23 dicembre
-9 settembre
-30 settembre
-28 giugno
-16 luglio
 
 Entrata in vigore
 
+2004 A
+2011
+2003
+2011
+2009
+2008 A
+2010
 2010
 2006
 2006
@@ -2268,16 +2242,20 @@ Entrata in vigore
 2001
 2008 A
 2006 S
-2006
-2004 A
-2002
-2012
-2011
-2002
-2004
-2001
-2012 A
 
+14 ottobre
+2004
+19 maggio
+2011
+1° gennaio 2004
+4 giugno
+2011
+20 maggio
+2009
+16 aprile
+2008
+17 luglio
+2010
 12 giugno
 2010
 26 gennaio
@@ -2335,21 +2313,6 @@ Entrata in vigore
 2008
 3 giugno
 2006
-20 ottobre
-2006
-29 aprile
-2004
-29 settembre 2003
-11 agosto
-2012
-22 gennaio
-2012
-29 settembre 2003
-30 ottobre
-2004
-29 settembre 2003
-15 agosto
-2012
 
 33
 
@@ -2364,6 +2327,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Mozambico
+Myanmar*
+Namibia
+Nauru
+Nepal*
+Nicaragua
+Niger
+Nigeria
+Niue
 Norvegia
 Nuova Zelandab
 Oman
@@ -2374,6 +2346,7 @@ Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Sint Maarten
 Pakistan*
+Palestina
 Panama*
 Paraguay
 Perù
@@ -2383,8 +2356,10 @@ Qatar*
 Regno Unito
 Bermuda
 Cayman, Isole
+Falkland, Isole
 Gibilterra
-Isole Falkland
+Guernesey
+Jersey
 Man, Isola di
 Vergini Britanniche, Isole
 Rep. Centrafricana
@@ -2393,21 +2368,16 @@ Ruanda
 Russia*
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
-San Marino
-Santa Lucia
-Santa Sede*
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
-Sierra Leone
-Singapore*
-Siria*
-Slovacchia*
-Slovenia
-Spagna*
-Sri Lanka
 
+20 settembre
+30 marzo
+16 agosto
+12 luglio
+23 dicembre
+9 settembre
+30 settembre
+28 giugno
+16 luglio
 23 settembre
 19 luglio
 13 maggio
@@ -2415,6 +2385,15 @@ Sri Lanka
 18 gennaio
 9 settembre
 
+2006
+2004 A
+2002
+2012
+2011
+2002
+2004
+2001
+2012 A
 2003
 2002
 2005 A
@@ -2422,6 +2401,15 @@ Sri Lanka
 2007
 2010
 
+20 ottobre
+29 aprile
+29 settembre
+11 agosto
+22 gennaio
+29 settembre
+30 ottobre
+29 settembre
+15 agosto
 23 ottobre
 29 settembre
 12 giugno
@@ -2429,6 +2417,15 @@ Sri Lanka
 18 gennaio
 9 settembre
 
+2006
+2004
+2003
+2012
+2012
+2003
+2004
+2003
+2012
 2003
 2003
 2005
@@ -2439,6 +2436,7 @@ Sri Lanka
 9 settembre
 9 settembre
 13 gennaio
+2 gennaio
 18 agosto
 22 settembre
 23 gennaio
@@ -2448,8 +2446,10 @@ Sri Lanka
 9 febbraio
 5 agosto
 17 maggio
-27 novembre
 11 gennaio
+27 novembre
+17 dicembre
+17 dicembre
 1° giugno
 17 maggio
 14 settembre
@@ -2458,24 +2458,11 @@ Sri Lanka
 26 maggio
 21 maggio
 29 ottobre
-20 luglio
-16 luglio
-25 gennaio
-12 aprile
-22 aprile
-27 ottobre
-6 settembre
-12 agosto
-28 agosto
-8 aprile
-3 dicembre
-21 maggio
-1° marzo
-22 settembre
 
 2010
 2010
 2010
+2015 A
 2004
 2004
 2002
@@ -2487,6 +2474,8 @@ Sri Lanka
 2012
 2007
 2007
+2014
+2014
 2012
 2012
 2004 A
@@ -2495,24 +2484,11 @@ Sri Lanka
 2004
 2004
 2010
-2010
-2013
-2012 A
-2006 A
-2003
-2003
-2001
-2014
-2007
-2009
-2003
-2004
-2002
-2006
 
 9 settembre
 9 settembre
 12 febbraio
+1° febbraio
 17 settembre
 22 ottobre
 29 settembre
@@ -2522,8 +2498,10 @@ Sri Lanka
 11 marzo
 5 agosto
 16 giugno
-27 novembre
 11 gennaio
+27 novembre
+17 dicembre
+17 dicembre
 1° luglio
 16 giugno
 14 ottobre
@@ -2532,24 +2510,11 @@ Sri Lanka
 25 giugno
 20 giugno
 28 novembre
-19 agosto
-15 agosto
-24 febbraio
-12 maggio
-29 settembre
-26 novembre
-29 settembre
-11 settembre
-27 settembre
-8 maggio
-2 gennaio
-20 giugno
-29 settembre
-22 ottobre
 
 2010
 2010
 2010
+2015
 2004
 2004
 2003
@@ -2561,28 +2526,16 @@ Sri Lanka
 2012
 2007
 2007
-2012
-2012
-2004
-2003
-2003
-2004
-2004
-2010
-2010
-2013
-2012
-2006
-2003
-2003
-2003
 2014
-2007
-2009
-2004
+2014
+2012
+2012
 2004
 2003
-2006
+2003
+2004
+2004
+2010
 
 34
 
@@ -2599,6 +2552,21 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Samoa
+San Marino
+Santa Lucia
+Santa Sede*
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Singapore*
+Siria*
+Slovacchia*
+Slovenia
+Spagna*
+Sri Lanka
 Stati Uniti*
 Sudafrica*
 Sudan
@@ -2625,10 +2593,22 @@ Uzbekistan*
 Vanuatu
 Venezuela*
 Vietnam*
-Yemen*
-Zambia
-Zimbabwe
 
+17 dicembre
+20 luglio
+16 luglio
+25 gennaio
+12 aprile
+22 aprile
+27 ottobre
+6 settembre
+12 agosto
+28 agosto
+8 aprile
+3 dicembre
+21 maggio
+1° marzo
+22 settembre
 3 novembre
 20 febbraio
 10 dicembre
@@ -2655,18 +2635,24 @@ Zimbabwe
 4 gennaio
 13 maggio
 8 giugno
-8 febbraio
-24 aprile
-12 dicembre
-
-*
-
-a
-b
-c
 
 Entrata in vigore
 
+2014 A
+2010
+2013
+2012 A
+2006 A
+2003
+2003
+2001
+2014
+2007
+2009
+2003
+2004
+2002
+2006
 2005
 2004
 2004
@@ -2693,10 +2679,22 @@ Entrata in vigore
 2006 A
 2002
 2012
-2010
-2005 A
-2007
 
+16 gennaio
+19 agosto
+15 agosto
+24 febbraio
+12 maggio
+29 settembre
+26 novembre
+29 settembre
+11 settembre
+27 settembre
+8 maggio
+2 gennaio
+20 giugno
+29 settembre
+22 ottobre
 3 dicembre
 21 marzo
 9 gennaio
@@ -2723,10 +2721,22 @@ Entrata in vigore
 3 febbraio
 29 settembre
 8 luglio
-10 marzo
-24 maggio
-11 gennaio
 
+2015
+2010
+2013
+2012
+2006
+2003
+2003
+2003
+2014
+2007
+2009
+2004
+2004
+2003
+2006
 2005
 2004
 2005
@@ -2753,28 +2763,60 @@ Entrata in vigore
 2006
 2003
 2012
-2010
-2005
-2008
-
-Riserve e dichiarazioni (nel campo d’applicazione qui sopra le notifiche degli Stati Parte
-trasmesse attraverso le autorità centrali conformemente all’art. 18 par. 13 nonché le
-notifiche conformemente agli art. 5 par. 3, 16 par. 5a e 5b, 18 par. 13 e 14 e 31 par. 6 non
-sono contrassegnate con *).
-Le riserve, le dichiarazioni e le notifiche degli Stati parte ai citati articoli non sono
-pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può
-essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-La Conv. non vale per la Groenlandia né per le Isole Faeröer.
-La Conv. non vale per il Tokelau.
-Per il Regno in Europa.
 
 35
 
 0.311.54
 
 Repressione di taluni reati
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Yemen*
+Zambia
+Zimbabwe
+
+8 febbraio
+24 aprile
+12 dicembre
+
+*
+
+a
+b
+c
+
+Entrata in vigore
+
+2010
+2005 A
+2007
+
+10 marzo
+24 maggio
+11 gennaio
+
+2010
+2005
+2008
+
+Riserve e dichiarazioni.
+Riserve e dichiarazioni (nel campo d’applicazione qui sopra le notifiche degli Stati Parte
+trasmesse attraverso le autorità centrali conformemente all’art. 18 par. 13 nonché le
+notifiche conformemente agli art. 5 par. 3, 16 par. 5a e 5b, 18 par. 14 e art. 31 par. 6 non
+sono contrassegnate con *).
+Le riserve, le dichiarazioni e le notifiche degli Stati parte ai citati articoli non sono
+pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può
+essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+La Conv. non vale per la Groenlandia né per le Isole Faeröer.
+La Conv. non vale per il Tokelau.
+Per il Regno in Europa.
 
 Notifica secondo l’articolo 18
 Svizzera
