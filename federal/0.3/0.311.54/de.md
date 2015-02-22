@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Übereinkommen der Vereinten Nationen vom 15. November 2000 gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2014-09-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20140909/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20140909-de-pdf-a.pdf"
+version: "2015-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20150223/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20150223-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 Für die Schweiz in Kraft getreten am 26. November 2006
 
-(Stand am 9. September 2014)
+(Stand am 23. Februar 2015)
 
 Art. 1
 
@@ -236,7 +236,8 @@ der Verfügung darüber oder des Eigentums oder der Rechte daran in der
 Kenntnis, dass es sich um Erträge aus Straftaten handelt;
 
 vorbehaltlich der Grundzüge seiner Rechtsordnung:
-i) den Erwerb, den Besitz oder die Verwendung von Vermögensgegenständen, wenn die betreffende Person bei Erhalt weiss, dass es sich um Erträge aus Straftaten handelt,
+i) den Erwerb, den Besitz oder die Verwendung von Vermögensgegenständen, wenn die betreffende Person bei Erhalt weiss, dass es sich um
+Erträge aus Straftaten handelt,
 ii) die Teilnahme an einer in Übereinstimmung mit diesem Artikel umschriebenen Straftat sowie die Vereinigung, die Verabredung, den Versuch, die Beihilfe, die Anstiftung, die Erleichterung und die Beratung in
 Bezug auf die Begehung einer solchen Straftat.
 
@@ -306,7 +307,7 @@ Ebene zusammenzuarbeiten und Informationen auszutauschen, und erwägt zu
 diesem Zweck die Schaffung eines Finanznachrichtendienstes, der als nationales Zentrum für die Sammlung, Analyse und Verbreitung von Informationen über mögliche Geldwäschetätigkeiten5 dient.
 
 (2) Die Vertragsstaaten erwägen die Ergreifung praktisch durchführbarer Massnahmen zur Aufdeckung und Überwachung grenzüberschreitender Bewegungen von
-Bargeld und in Betracht kommenden begebbaren6 Wertpapieren unter Einhaltung von
+Bargeld und in Betracht kommenden begebbaren6 Wertpapieren unter Einhaltung
 3
 4
 5
@@ -323,10 +324,9 @@ Schweiz: handelbaren
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Sicherheitsvorkehrungen, welche die ordnungsgemässe Verwendung der Informationen gewährleisten, und ohne jede Behinderung rechtmässiger Kapitalbewegungen.
-Unter anderem können Einzelpersonen und Unternehmen verpflichtet werden,
-grenzüberschreitende Transfers erheblicher Mengen von Bargeld und in Betracht
-kommenden begebbaren Wertpapieren zu melden.
+von Sicherheitsvorkehrungen, welche die ordnungsgemässe Verwendung der Informationen gewährleisten, und ohne jede Behinderung rechtmässiger Kapitalbewegungen. Unter anderem können Einzelpersonen und Unternehmen verpflichtet
+werden, grenzüberschreitende Transfers erheblicher Mengen von Bargeld und in
+Betracht kommenden begebbaren Wertpapieren zu melden.
 (3) Die Vertragsstaaten werden aufgefordert, sich bei der Schaffung eines innerstaatlichen Regulierungs- und Aufsichtssystems nach diesem Artikel unbeschadet
 aller anderen Artikel dieses Übereinkommens von den diesbezüglichen Initiativen der
 regionalen, interregionalen und multilateralen Organisationen gegen die Geldwäsche
@@ -484,8 +484,8 @@ einziehbarer Vermögensgegenstände nachweist, soweit dies mit den Grundsätzen
 ihres innerstaatlichen Rechts und der Art der Gerichts- und anderen Verfahren vereinbar ist.
 (8) Dieser Artikel darf nicht so ausgelegt werden, dass er die Rechte gutgläubiger
 Dritter beeinträchtigt.
-(9) Dieser Artikel lässt den Grundsatz unberührt, dass die darin bezeichneten
-Massnahmen in Übereinstimmung mit dem innerstaatlichen Recht eines Vertragsstaats und vorbehaltlich dieses Rechts festgelegt und durchgeführt werden.
+(9) Dieser Artikel lässt den Grundsatz unberührt, dass die darin bezeichneten Massnahmen in Übereinstimmung mit dem innerstaatlichen Recht eines Vertragsstaats
+und vorbehaltlich dieses Rechts festgelegt und durchgeführt werden.
 Art. 13
 
 Internationale Zusammenarbeit zum Zweck der Einziehung
@@ -655,8 +655,8 @@ Auslieferung
 
 (1) Dieser Artikel findet Anwendung auf die Straftaten nach diesem Übereinkommen
 oder in Fällen, in denen eine organisierte kriminelle Gruppe an einer in Artikel 3
-Absatz 1 Buchstabe a oder b genannten Straftat mitwirkt und die Person, die Gegenstand des Auslieferungsersuchens ist, sich im Hoheitsgebiet des ersuchten Vertragsstaats befindet, sofern die Straftat, derentwegen um Auslieferung ersucht wird,
-nach dem innerstaatlichen Recht sowohl des ersuchenden Vertragsstaats als auch des
+Absatz 1 Buchstabe a oder b genannten Straftat mitwirkt und die Person, die Gegenstand des Auslieferungsersuchens ist, sich im Hoheitsgebiet des ersuchten Vertragsstaats befindet, sofern die Straftat, derentwegen um Auslieferung ersucht wird, nach
+dem innerstaatlichen Recht sowohl des ersuchenden Vertragsstaats als auch des
 ersuchten Vertragsstaats strafbar ist.
 (2) Betrifft das Auslieferungsersuchen mehrere verschiedene schwere Straftaten, von
 denen einige nicht unter diesen Artikel fallen, so kann der ersuchte Vertragsstaat
@@ -983,20 +983,21 @@ das Ersuchen und dessen Inhalt vertraulich behandelt, soweit die Erledigung des
 Ersuchens nichts anderes gebietet. Kann der ersuchte Vertragsstaat der verlangten
 Vertraulichkeit nicht entsprechen, so setzt er den ersuchenden Vertragsstaat umgehend davon in Kenntnis.
 (21) Die Rechtshilfe kann verweigert werden:
-a)
 
 8
 
 18
-
-wenn das Ersuchen nicht in Übereinstimmung mit diesem Artikel gestellt
-wird;
 
 Schweiz: einvernommen
 
 Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
+
+a)
+
+wenn das Ersuchen nicht in Übereinstimmung mit diesem Artikel gestellt
+wird;
 
 b)
 
@@ -1039,15 +1040,13 @@ persönlichen Freiheit unterworfen werden. Dieses freie Geleit endet, wenn die
 Zeugen, Sachverständigen oder anderen Personen während fünfzehn aufeinander
 folgender Tage oder während einer anderen von den Vertragsstaaten vereinbarten
 Zeitspanne, nachdem ihnen amtlich mitgeteilt wurde, dass ihre Anwesenheit von den
-Justizbehörden nicht länger verlangt wird, die Möglichkeit gehabt haben, das Ho-
-
 19
 
 0.311.54
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-heitsgebiet des ersuchenden Staates zu verlassen, und trotzdem freiwillig dort bleiben
+Justizbehörden nicht länger verlangt wird, die Möglichkeit gehabt haben, das Hoheitsgebiet des ersuchenden Staates zu verlassen, und trotzdem freiwillig dort bleiben
 oder wenn sie nach Verlassen dieses Gebiets freiwillig dorthin zurückgekehrt sind.
 (28) Der ersuchte Vertragsstaat trägt die gewöhnlichen Kosten der Erledigung eines
 Ersuchens, sofern die Vertragsstaaten nichts anderes vereinbaren. Sind oder werden
@@ -1094,21 +1093,21 @@ Massnahmen, um die angemessene Anwendung der kontrollierten Lieferung und,
 soweit er dies für zweckmässig erachtet, anderer besonderer Ermittlungsmethoden,
 wie elektronische oder andere Formen der Überwachung und verdeckte Ermittlungen,
 durch seine zuständigen Behörden in seinem Hoheitsgebiet zum Zweck der wirksamen Bekämpfung der organisierten Kriminalität zu ermöglichen.
-(2) Zum Zweck der Ermittlung wegen Straftaten nach diesem Übereinkommen wird
-den Vertragsstaaten nahe gelegt, falls erforderlich, geeignete zwei- oder mehrseitige
+
 20
 
 Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
+(2) Zum Zweck der Ermittlung wegen Straftaten nach diesem Übereinkommen wird
+den Vertragsstaaten nahe gelegt, falls erforderlich, geeignete zwei- oder mehrseitige
 Übereinkünfte für die Anwendung solcher besonderen Ermittlungsmethoden im
 Rahmen der Zusammenarbeit auf internationaler Ebene zu schliessen. Diese Übereinkünfte werden unter uneingeschränkter Beachtung des Grundsatzes der souveränen Gleichheit der Staaten geschlossen und angewendet und streng nach den Bestimmungen dieser Übereinkünfte ausgeführt.
 (3) In Ermangelung einer Übereinkunft nach Absatz 2 werden Entscheidungen über
 die Anwendung solcher besonderen Ermittlungsmethoden auf internationaler Ebene
 von Fall zu Fall getroffen und können, falls erforderlich, finanzielle Vereinbarungen
-und Absprachen im Hinblick auf die Ausübung der Gerichtsbarkeit durch die
-betreffenden Vertragsstaaten in Betracht ziehen.
+und Absprachen im Hinblick auf die Ausübung der Gerichtsbarkeit durch die betreffenden Vertragsstaaten in Betracht ziehen.
 (4) Entscheidungen über die Anwendung der kontrollierten Lieferung auf internationaler Ebene können mit Zustimmung der betreffenden Vertragsstaaten auch
 Methoden umfassen, bei denen die Güter beispielsweise abgefangen und derart zur
 Weiterbeförderung freigegeben werden, dass sie entweder unangetastet bleiben oder
@@ -1144,14 +1143,14 @@ oder eine Aussage oder die Vorlage von Beweismaterial zu verhindern;
 b)
 
 die Anwendung von körperlicher Gewalt, Bedrohungen oder Einschüchterung, um im Zusammenhang mit der Begehung von Straftaten nach diesem
-Übereinkommen einen Justiz- oder Polizeibeamten an der Ausübung seiner
-Dienstpflichten zu hindern. Das Recht der Vertragsstaaten, Rechtsvorschrif21
+21
 
 0.311.54
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-ten zu haben, die andere Kategorien von Angehörigen des öffentlichen
+Übereinkommen einen Justiz- oder Polizeibeamten an der Ausübung seiner
+Dienstpflichten zu hindern. Das Recht der Vertragsstaaten, Rechtsvorschriften zu haben, die andere Kategorien von Angehörigen des öffentlichen
 Dienstes schützen, bleibt von dieser Bestimmung unberührt.
 Art. 24
 
@@ -1192,18 +1191,19 @@ gewähren.
 (3) Jeder Vertragsstaat ermöglicht vorbehaltlich seines innerstaatlichen Rechts, dass
 die Auffassungen und Anliegen der Opfer in geeigneten Abschnitten des Strafverfahrens gegen die Täter auf eine Weise, welche die Rechte der Verteidigung nicht
 beeinträchtigt, vorgetragen und behandelt werden.
+
+22
+
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
+
 Art. 26
+
+0.311.54
 
 Massnahmen zur Verstärkung der Zusammenarbeit mit
 den Strafverfolgungsbehörden
 
 (1) Jeder Vertragsstaat trifft geeignete Massnahmen, um Personen, die an organisierten kriminellen Gruppen beteiligt sind oder waren, zu ermutigen:
-22
-
-Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
-
-0.311.54
-
 a)
 
 den zuständigen Behörden beispielsweise zu folgenden Fragen für Ermittlungs- und Beweiszwecke nützliche Informationen zu liefern:
@@ -1246,12 +1246,7 @@ a)
 
 um Nachrichtenverbindungen zwischen seinen zuständigen Behörden, Stellen
 und Ämtern zu verbessern und erforderlichenfalls einzurichten, um den sicheren und raschen Informationsaustausch über alle Erscheinungsformen der
-Straftaten nach diesem Übereinkommen, einschliesslich – wenn die betreffenden Vertragsstaaten dies für zweckmässig erachten – der Verbindungen zu
-anderen Straftaten, zu erleichtern;
-
-b)
-
-um bei Ermittlungen zu folgenden Fragen in Bezug auf Straftaten nach diesem Übereinkommen mit den anderen Vertragsstaaten zusammenzuarbeiten:
+Straftaten nach diesem Übereinkommen, einschliesslich – wenn die betreffen-
 
 23
 
@@ -1259,13 +1254,17 @@ um bei Ermittlungen zu folgenden Fragen in Bezug auf Straftaten nach diesem Übe
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-i)
+den Vertragsstaaten dies für zweckmässig erachten – der Verbindungen zu
+anderen Straftaten, zu erleichtern;
+b)
 
-Identität, Aufenthaltsort und Tätigkeit von Personen, die der Beteiligung
+um bei Ermittlungen zu folgenden Fragen in Bezug auf Straftaten nach diesem Übereinkommen mit den anderen Vertragsstaaten zusammenzuarbeiten:
+i) Identität, Aufenthaltsort und Tätigkeit von Personen, die der Beteiligung
 an solchen Straftaten verdächtig sind, und Aufenthaltsort anderer betroffener Personen,
 ii) Bewegungen der aus der Begehung solcher Straftaten stammenden Erträge oder Vermögensgegenstände,
 iii) Bewegungen von bei der Begehung solcher Straftaten verwendeten oder
 dazu bestimmten Vermögensgegenständen, Geräten oder anderen Tatwerkzeugen;
+
 c)
 
 um gegebenenfalls die erforderlichen Gegenstände oder Mengen an Stoffen
@@ -1295,7 +1294,14 @@ regionale Organisationen in vollem Mass, um die Zusammenarbeit zwischen ihren
 Strafverfolgungsbehörden zu verstärken.
 (3) Die Vertragsstaaten bemühen sich, im Rahmen ihrer Möglichkeiten zusammenzuarbeiten, um Straftaten der grenzüberschreitenden organisierten Kriminalität, die
 mittels moderner Technologien begangen werden, zu begegnen.
+
+24
+
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
+
 Art. 28
+
+0.311.54
 
 Sammlung, Austausch und Analyse von Informationen über
 das Wesen der organisierten Kriminalität
@@ -1304,13 +1310,6 @@ das Wesen der organisierten Kriminalität
 seinem Hoheitsgebiet, die Verhältnisse, in denen organisierte Kriminalität stattfindet,
 sowie die beteiligten Berufsgruppen und die verwendeten Techniken in Konsultation
 mit der wissenschaftlichen und akademischen Fachwelt zu analysieren.
-
-24
-
-Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
-
-0.311.54
-
 (2) Die Vertragsstaaten erwägen, analytisches Fachwissen über organisierte kriminelle Tätigkeiten miteinander und über internationale und regionale Organisationen
 aufzubauen und zusammenzuführen. Zu diesem Zweck sollen gemeinsame Begriffsbestimmungen, Normen und Methoden entwickelt und nach Bedarf angewandt
 werden.
@@ -1363,23 +1362,19 @@ h)
 
 Methoden zur Bekämpfung von Straftaten der grenzüberschreitenden organisierten Kriminalität, die mittels Computern, Telekommunikationsnetzen
 oder anderer moderner Techniken begangen werden;
+25
 
+0.311.54
 i)
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Methoden zum Schutz von Opfern und Zeugen.
 
 (2) Die Vertragsstaaten unterstützen einander bei der Planung und Durchführung von
 Forschungs- und Ausbildungsprogrammen zum Austausch von Fachkenntnissen auf
 den in Absatz 1 genannten Gebieten und nutzen zu diesem Zweck gegebenenfalls
-auch regionale und internationale Konferenzen und Seminare, um die Zusammenar-
-
-25
-
-0.311.54
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-beit zu fördern und die Erörterung der Probleme von gemeinsamem Interesse anzuregen, einschliesslich der besonderen Probleme und Bedürfnisse der Transitstaaten.
+auch regionale und internationale Konferenzen und Seminare, um die Zusammenarbeit zu fördern und die Erörterung der Probleme von gemeinsamem Interesse anzuregen, einschliesslich der besonderen Probleme und Bedürfnisse der Transitstaaten.
 (3) Die Vertragsstaaten fördern Ausbildung und technische Hilfe, um die Auslieferung und die Rechtshilfe zu erleichtern. Diese Ausbildung und diese technische Hilfe
 können eine Sprachausbildung sowie die Abordnung und den Austausch von Personal
 zwischen den zentralen Behörden oder Einrichtungen mit einschlägigem Aufgabengebiet umfassen.
@@ -1418,19 +1413,18 @@ technische Hilfe dazu zu gewähren, dass sie ihre Bedürfnisse im Hinblick auf
 die Anwendung dieses Übereinkommens befriedigen können. Zu diesem
 Zweck bemühen sich die Vertragsstaaten, regelmässig angemessene freiwillige Beiträge auf ein dafür eingerichtetes Konto bei einem Finanzierungsmechanismus der Vereinten Nationen einzuzahlen. Die Vertragsstaaten
 können ferner besonders in Erwägung ziehen, im Einklang mit ihrem innerstaatlichen Recht und mit diesem Übereinkommen einen bestimmten Prozentsatz der Gelder oder des Gegenwerts von Erträgen aus Straftaten oder von
-Vermögensgegenständen, die im Einklang mit diesem Übereinkommen eingezogen wurden, auf das genannte Konto einzuzahlen;
-
-d)
-
-um andere Staaten und gegebenenfalls Finanzinstitutionen dazu zu ermutigen
-und zu bewegen, sich den im Einklang mit diesem Artikel unternommenen
-Anstrengungen anzuschliessen, indem sie insbesondere mehr Ausbildungsprogramme und moderne Ausrüstung für die Entwicklungsländer be-
 
 Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
-reitstellen, um ihnen bei der Verwirklichung der Ziele dieses Übereinkommens behilflich zu sein.
+Vermögensgegenständen, die im Einklang mit diesem Übereinkommen eingezogen wurden, auf das genannte Konto einzuzahlen;
+d)
+
+um andere Staaten und gegebenenfalls Finanzinstitutionen dazu zu ermutigen
+und zu bewegen, sich den im Einklang mit diesem Artikel unternommenen
+Anstrengungen anzuschliessen, indem sie insbesondere mehr Ausbildungsprogramme und moderne Ausrüstung für die Entwicklungsländer bereitstellen, um ihnen bei der Verwirklichung der Ziele dieses Übereinkommens behilflich zu sein.
+
 (3) Diese Massnahmen werden, soweit möglich, unbeschadet bestehender Zusagen
 auf dem Gebiet der Auslandshilfe oder sonstiger Übereinkünfte über finanzielle
 Zusammenarbeit auf bilateraler, regionaler oder internationaler Ebene getroffen.
@@ -1469,10 +1463,6 @@ d)
 
 die Verhütung des Missbrauchs juristischer Personen durch organisierte
 kriminelle Gruppen; dies könnte folgende Massnahmen umfassen:
-i) die Einrichtung öffentlicher Register juristischer und natürlicher Personen, die an der Gründung, Leitung und Finanzierung juristischer Personen beteiligt sind,
-ii) die Schaffung der Möglichkeit, Personen, die wegen Straftaten nach
-diesem Übereinkommen verurteilt wurden, durch eine gerichtliche
-Entscheidung oder ein anderes geeignetes Mittel für einen angemessenen
 
 27
 
@@ -1480,6 +1470,12 @@ Entscheidung oder ein anderes geeignetes Mittel für einen angemessenen
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+i)
+
+die Einrichtung öffentlicher Register juristischer und natürlicher Personen, die an der Gründung, Leitung und Finanzierung juristischer Personen beteiligt sind,
+ii) die Schaffung der Möglichkeit, Personen, die wegen Straftaten nach
+diesem Übereinkommen verurteilt wurden, durch eine gerichtliche
+Entscheidung oder ein anderes geeignetes Mittel für einen angemessenen
 Zeitraum das Recht zu entziehen, juristische Personen, die im Hoheitsbereich des betreffenden Vertragsstaats eingetragen sind, zu leiten,
 iii) die Aufstellung einzelstaatlicher Register der Personen, denen das Recht
 entzogen wurde, juristische Personen zu leiten, und
@@ -1508,11 +1504,6 @@ Konferenz der Vertragsparteien des Übereinkommens
 
 (1) Hiermit wird eine Konferenz der Vertragsparteien des Übereinkommens eingerichtet, um die Vertragsstaaten besser in die Lage zu versetzen, die grenzüberschreitende internationale Kriminalität zu bekämpfen, und die Anwendung dieses
 Übereinkommens zu fördern und zu überprüfen.
-(2) Die Konferenz der Vertragsparteien wird vom Generalsekretär der Vereinten
-Nationen spätestens ein Jahr nach Inkrafttreten dieses Übereinkommens einberufen.
-Die Konferenz der Vertragsparteien gibt sich eine Geschäftsordnung und beschliesst
-Regeln für die in den Absätzen 3 und 4 aufgeführten Tätigkeiten (einschliesslich
-Regeln für die Finanzierung der Ausgaben für diese Tätigkeiten).
 
 28
 
@@ -1520,6 +1511,11 @@ Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Natio
 
 0.311.54
 
+(2) Die Konferenz der Vertragsparteien wird vom Generalsekretär der Vereinten
+Nationen spätestens ein Jahr nach Inkrafttreten dieses Übereinkommens einberufen.
+Die Konferenz der Vertragsparteien gibt sich eine Geschäftsordnung und beschliesst
+Regeln für die in den Absätzen 3 und 4 aufgeführten Tätigkeiten (einschliesslich
+Regeln für die Finanzierung der Ausgaben für diese Tätigkeiten).
 (3) Die Konferenz der Vertragsparteien vereinbart Mechanismen zur Erreichung der
 in Absatz 1 genannten Ziele; insbesondere wird sie:
 a)
@@ -1572,19 +1568,17 @@ c)
 
 sorgt für die notwendige Abstimmung mit den Sekretariaten der zuständigen
 internationalen und regionalen Organisationen.
+29
 
+0.311.54
 Art. 34
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Anwendung des Übereinkommens
 
 (1) Jeder Vertragsstaat trifft im Einklang mit den wesentlichen Grundsätzen seines
-innerstaatlichen Rechts die erforderlichen Massnahmen, einschliesslich Gesetz29
-
-0.311.54
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-gebungs- und Verwaltungsmassnahmen, um die Erfüllung seiner Verpflichtungen aus
+innerstaatlichen Rechts die erforderlichen Massnahmen, einschliesslich Gesetzgebungs- und Verwaltungsmassnahmen, um die Erfüllung seiner Verpflichtungen aus
 diesem Übereinkommen sicherzustellen.
 (2) Die in Übereinstimmung mit den Artikeln 5, 6, 8 und 23 umschriebenen Straftaten werden im innerstaatlichen Recht jedes Vertragsstaats unabhängig von der
 grenzüberschreitenden Natur oder der Mitwirkung einer organisierten kriminellen
@@ -1622,14 +1616,15 @@ Palermo (Italien) und danach bis zum 12. Dezember 2002 am Sitz der Vereinten
 Nationen in New York zur Unterzeichnung auf.
 (2) Dieses Übereinkommen liegt auch für Organisationen der regionalen Wirtschaftsintegration zur Unterzeichnung auf, sofern mindestens ein Mitgliedstaat der
 betreffenden Organisation dieses Übereinkommen nach Absatz 1 unterzeichnet hat.
-(3) Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung.
-Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär der Vereinten Nationen hinterlegt. Eine Organisation der regionalen Wirtschaftsintegration kann ihre Ratifikations-, Annahme- oder Genehmigungsurkunde
+
 30
 
 Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
+(3) Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung.
+Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär der Vereinten Nationen hinterlegt. Eine Organisation der regionalen Wirtschaftsintegration kann ihre Ratifikations-, Annahme- oder Genehmigungsurkunde
 hinterlegen, wenn dies mindestens einer ihrer Mitgliedstaaten getan hat. In dieser
 Ratifikations-, Annahme- oder Genehmigungsurkunde erklärt die Organisation den
 Umfang ihrer Zuständigkeiten in Bezug auf die durch dieses Übereinkommen erfassten Angelegenheiten. Die Organisation teilt dem Verwahrer9 auch jede massgebliche Änderung des Umfangs ihrer Zuständigkeiten mit.
@@ -1660,24 +1655,24 @@ beziehungsweise die dieses Übereinkommen nach Hinterlegung der vierzigsten
 entsprechenden Urkunde ratifiziert, annimmt, genehmigt oder ihm beitritt, tritt das
 Übereinkommen am dreissigsten Tag nach Hinterlegung der entsprechenden Urkunde
 durch diesen Staat beziehungsweise diese Organisation in Kraft.
-Art. 39
 
-Änderung
-
-(1) Nach Ablauf von fünf Jahren nach dem Inkrafttreten dieses Übereinkommens
-kann ein Vertragsstaat eine Änderung vorschlagen und sie beim Generalsekretär der
-Vereinten Nationen einreichen; dieser leitet die vorgeschlagene Änderung den
-Vertragsstaaten und der Konferenz der Vertragsparteien zu, damit diese den Vor9
+9
 
 Österreich: Depositär
 
 31
 
 0.311.54
+Art. 39
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-schlag prüfen und darüber beschliessen können. Die Konferenz der Vertragsparteien
+Änderung
+
+(1) Nach Ablauf von fünf Jahren nach dem Inkrafttreten dieses Übereinkommens
+kann ein Vertragsstaat eine Änderung vorschlagen und sie beim Generalsekretär der
+Vereinten Nationen einreichen; dieser leitet die vorgeschlagene Änderung den
+Vertragsstaaten und der Konferenz der Vertragsparteien zu, damit diese den Vorschlag prüfen und darüber beschliessen können. Die Konferenz der Vertragsparteien
 bemüht sich nach Kräften um eine Einigung durch Konsens über jede Änderung. Sind
 alle Bemühungen um einen Konsens erschöpft und wird keine Einigung erzielt, so ist
 als letztes Mittel eine Zweidrittelmehrheit der auf der Sitzung der Konferenz der
@@ -1711,25 +1706,29 @@ Art. 41
 
 Verwahrer und Sprachen
 
-(1) Der Generalsekretär der Vereinten Nationen wird zum Verwahrer10 dieses Übereinkommens bestimmt.
-(2) Die Urschrift11 dieses Übereinkommens, dessen arabischer, chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich
-ist, wird beim Generalsekretär der Vereinten Nationen hinterlegt.
+(1) Der Generalsekretär der Vereinten Nationen wird zum Verwahrer 10 dieses
+Übereinkommens bestimmt.
 
 10
-11
 
 32
 
 Österreich: Depositär
-Österreich: Das Original
 
 Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
+(2) Die Urschrift11 dieses Übereinkommens, dessen arabischer, chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich
+ist, wird beim Generalsekretär der Vereinten Nationen hinterlegt.
+
 Zu Urkund dessen haben die unterzeichneten, von ihren Regierungen hierzu gehörig
 befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 (Es folgen die Unterschriften)
+
+11
+
+Österreich: Das Original
 
 33
 
@@ -1737,7 +1736,7 @@ befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 9. September 201412
+Geltungsbereich am 23. Februar 201512
 Vertragsstaaten
 
 Ratifikation
@@ -1762,6 +1761,7 @@ Australien
 Bahamas*
 Bahrain*
 Bangladesch*
+Barbados
 Belarus*
 Belgien
 Belize*
@@ -1781,9 +1781,6 @@ Macau
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
-Dänemarka
-Deutschland
-Dominica
 
 24. September 2003
 5. März
@@ -1813,6 +1810,7 @@ Dominica
 2004 B
 13. Juli
 2011 B
+11. November 2014
 25. Juni
 2003
 11. August
@@ -1845,11 +1843,6 @@ Dominica
 2003
 25. Oktober
 2012
-30. September 2003
-14. Juni
-2006
-17. Mai
-2013 B
 
 24. Oktober
 2003
@@ -1876,6 +1869,7 @@ Dominica
 2004
 12. August
 2011
+11. Dezember 2014
 29. September 2003
 10. September 2004
 26. Oktober
@@ -1902,20 +1896,14 @@ Dominica
 2004
 29. September 2003
 24. November 2012
-30. Oktober
-2003
-14. Juli
-2006
-16. Juni
-2013
 
 12
 
 34
 
-AS 2006 5861, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309, 2012 1495 5605, 2013
-1587 und 2014 3193. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
-Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2006 5861, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309, 2012 1495 5605,
+2013 1587, 2014 3193 und 2015 753. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
@@ -1929,6 +1917,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dänemarka
+Deutschland
+Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador*
@@ -1963,16 +1954,16 @@ Jemen*
 Jordanien
 Kambodscha
 Kamerun
-Kanada
+Kanada*
 Kap Verde
 Kasachstan
 Katar*
-Kenia
-Kirgisistan
-Kiribati
-Kolumbien*
-Komoren
 
+30. September 2003
+14. Juni
+2006
+17. Mai
+2013 B
 26. Oktober
 2006
 20. April
@@ -2037,15 +2028,13 @@ Komoren
 2008
 10. März
 2008 B
-16. Juni
-2004 B
-2. Oktober
-2003
-15. September 2005 B
-4. August
-2004
-25. September 2003 B
 
+30. Oktober
+2003
+14. Juli
+2006
+16. Juni
+2013
 25. November 2006
 20. Mai
 2005
@@ -2113,14 +2102,6 @@ Komoren
 2008
 9. April
 2008
-16. Juli
-2004
-1. November 2003
-15. Oktober
-2005
-3. September 2004
-25. Oktober
-2003
 
 35
 
@@ -2136,6 +2117,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kenia
+Kirgisistan
+Kiribati
+Kolumbien*
+Komoren
 Kongo (Kinshasa)
 Kroatien
 Kuba*
@@ -2172,14 +2158,15 @@ Namibia
 Nauru
 Nepal*
 Neuseelandb
-Nicaragua
-Niederlandec
-Aruba
-Curaçao
-Karibische Gebiete (Bonaire,
-Sint Eustatius und Saba)
-Sint Maarten
 
+16. Juni
+2004 B
+2. Oktober
+2003
+15. September 2005 B
+4. August
+2004
+25. September 2003 B
 28. Oktober
 2005 B
 24. Januar
@@ -2240,13 +2227,15 @@ Sint Maarten
 23. Dezember 2011
 19. Juli
 2002
-9. September 2002
-26. Mai
-2004
-18. Januar
-2007
-9. September 2010
 
+16. Juli
+2004
+1. November 2003
+15. Oktober
+2005
+3. September 2004
+25. Oktober
+2003
 27. November 2005
 29. September 2003
 11. März
@@ -2306,18 +2295,6 @@ Sint Maarten
 22. Januar
 2012
 29. September 2003
-29. September 2003
-25. Juni
-2004
-18. Januar
-2007
-9. September 2010
-
-9. September 2010
-9. September 2010
-
-9. September 2010
-9. September 2010
 
 36
 
@@ -2333,6 +2310,13 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Nicaragua
+Niederlandec
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Niue
@@ -2340,6 +2324,7 @@ Norwegen
 Oman
 Österreich
 Pakistan*
+Palästina
 Panama*
 Paraguay
 Peru
@@ -2350,6 +2335,7 @@ Ruanda
 Rumänien
 Russland*
 Sambia
+Samoa
 São Tomé und Príncipe
 San Marino
 Saudi-Arabien*
@@ -2365,18 +2351,23 @@ Slowakei*
 Slowenien
 Spanien*
 Sri Lanka
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrika*
-Sudan
-Suriname
-Swasiland
-Syrien*
-Tadschikistan
-Tansania
-Thailand*
 
+9. September 2002
+26. Mai
+2004
+18. Januar
+2007
+9. September 2010
+
+29. September 2003
+25. Juni
+2004
+18. Januar
+2007
+9. September 2010
+
+9. September 2010
+9. September 2010
 30. September 2004
 28. Juni
 2001
@@ -2388,6 +2379,8 @@ Thailand*
 23. September 2004
 13. Januar
 2010
+2. Januar
+2015 B
 18. August
 2004
 22. September 2004
@@ -2404,6 +2397,7 @@ Thailand*
 2004
 24. April
 2005 B
+17. Dezember 2014 B
 12. April
 2006 B
 20. Juli
@@ -2430,27 +2424,9 @@ Thailand*
 1. März
 2002
 22. September 2006
-21. Mai
-2004
-16. Juli
-2013
-29. Oktober
-2010
-20. Februar
-2004
-10. Dezember 2004
-25. Mai
-2007 B
-24. September 2012
-8. April
-2009
-8. Juli
-2002
-24. Mai
-2006
-17. Oktober
-2013
 
+9. September 2010
+9. September 2010
 30. Oktober
 2004
 29. September 2003
@@ -2464,6 +2440,8 @@ Thailand*
 2004
 12. Februar
 2010
+1. Februar
+2015
 17. September 2004
 22. Oktober
 2004
@@ -2479,6 +2457,8 @@ Thailand*
 2004
 24. Mai
 2005
+16. Januar
+2015
 12. Mai
 2006
 19. August
@@ -2502,25 +2482,6 @@ Thailand*
 29. September 2003
 22. Oktober
 2006
-20. Juni
-2004
-15. August
-2013
-28. November 2010
-21. März
-2004
-9. Januar
-2005
-24. Juni
-2007
-24. Oktober
-2012
-8. Mai
-2009
-29. September 2003
-23. Juni
-2006
-16. November 2013
 
 37
 
@@ -2536,6 +2497,17 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika*
+Sudan
+Suriname
+Swasiland
+Syrien*
+Tadschikistan
+Tansania
+Thailand*
 Timor-Leste
 Togo
 Tonga
@@ -2559,12 +2531,32 @@ Bermudas
 Britische Jungferninseln
 Falklandinseln
 Gibraltar
+Guernsey
 Insel Man
+Jersey
 Kaimaninseln
 Vietnam*
-Zentralafrikanische Republik
-Zypern
 
+21. Mai
+2004
+16. Juli
+2013
+29. Oktober
+2010
+20. Februar
+2004
+10. Dezember 2004
+25. Mai
+2007 B
+24. September 2012
+8. April
+2009
+8. Juli
+2002
+24. Mai
+2006
+17. Oktober
+2013
 9. November 2009 B
 2. Juli
 2004
@@ -2604,16 +2596,34 @@ Zypern
 11. Januar
 2007
 27. November 2007
+17. Dezember 2014
 1. Juni
 2012
+17. Dezember 2014
 17. Mai
 2012
 8. Juni
 2012
-14. September 2004 B
-22. April
-2003
 
+20. Juni
+2004
+15. August
+2013
+28. November 2010
+21. März
+2004
+9. Januar
+2005
+24. Juni
+2007
+24. Oktober
+2012
+8. Mai
+2009
+29. September 2003
+23. Juni
+2006
+16. November 2013
 9. Dezember 2009
 1. August
 2004
@@ -2651,38 +2661,53 @@ Zypern
 11. Januar
 2007
 27. November 2007
+17. Dezember 2014
 1. Juli
 2012
+17. Dezember 2014
 16. Juni
 2012
 8. Juli
 2012
-14. Oktober
-2004
-29. September 2003
-
-*
-
-a
-b
-c
 
 38
-
-Vorbehalte und Erklärungen (die Notifikationen der Vertragsstaaten über die zentralen
-Behörden, gemäss Art. 18 Abs. 13 sowie die Notifikationen gemäss den Art. 5 Abs. 3,
-16 Abs. 5a und 5b, 18 Abs. 13 und 14 und 31 Abs. 6, sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt).
-Die Vorbehalte, Erklärungen sowie die Notifikationen der Vertragsstaaten zu den erwähnten Artikeln werden mit Ausnahme jener der Schweiz in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
-Das Übereinkommen gilt nicht für Grönland und die Färöer.
-Das Übereinkommen gilt nicht für Tokelau.
-Für das Königreich in Europa.
 
 Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Zentralafrikanische Republik
+Zypern
+
+14. September 2004 B
+22. April
+2003
+
+14. Oktober
+2004
+29. September 2003
+
+* Vorbehalte und Erklärungen.
+Vorbehalte und Erklärungen (die Notifikationen der Vertragsstaaten über die zentralen
+Behörden, gemäss Art. 18 Abs. 13 sowie die Notifikationen gemäss den Art. 5 Abs. 3, 16
+Abs. 5a und 5b, Art. 18 Abs. 14 und Art. 31 Abs. 6, sind im oben erwähnten Geltungsbereich
+nicht mit * aufgeführt (die Notifikationen der Vertragsstaaten über die zentralen Behörden,
+gemäss Art. 18 Abs. 13 sowie die Notifikationen gemäss den Art. 5 Abs. 3,
+16 Abs. 5a und 5b, 18 Abs. 13 und 14 und 31 Abs. 6, sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt).
+Die Vorbehalte, Erklärungen sowie die Notifikationen der Vertragsstaaten zu den erwähnten
+Artikeln werden mit Ausnahme jener der Schweiz in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Übereinkommen gilt nicht für Grönland und die Färöer.
+b Das Übereinkommen gilt nicht für Tokelau.
+c Für das Königreich in Europa.
 
 Notifizierung auf Grund des Artikels 18
 Schweiz

@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convention des Nations Unies du 15 novembre 2000 contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2014-09-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20140909/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20140909-fr-pdf-a.pdf"
+version: "2015-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20150223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20150223-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,11 +20,11 @@ Approuvée par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entrée en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 9
+(Etat le 23
 
 Art. 1
 
-septembre 2014)
+février 2015)
 
 Objet
 
@@ -37,36 +37,38 @@ Terminologie
 Aux fins de la présente Convention:
 a)
 
-L’expression «groupe criminel organisé» désigne un groupe structuré de
-trois personnes ou plus existant depuis un certain temps et agissant de
-concert dans le but de commettre une ou plusieurs infractions graves ou infractions établies conformément à la présente Convention, pour en tirer, directement ou indirectement, un avantage financier ou un autre avantage matériel;
+l’expression «groupe criminel organisé» désigne un groupe structuré de trois
+personnes ou plus existant depuis un certain temps et agissant de concert
+dans le but de commettre une ou plusieurs infractions graves ou infractions
+établies conformément à la présente Convention, pour en tirer, directement
+ou indirectement, un avantage financier ou un autre avantage matériel;
 
 b)
 
-L’expression «infraction grave» désigne un acte constituant une infraction
+l’expression «infraction grave» désigne un acte constituant une infraction
 passible d’une peine privative de liberté dont le maximum ne doit pas être
 inférieur à quatre ans ou d’une peine plus lourde;
 
 c)
 
-L’expression «groupe structuré» désigne un groupe qui ne s’est pas constitué
+l’expression «groupe structuré» désigne un groupe qui ne s’est pas constitué
 au hasard pour commettre immédiatement une infraction et qui n’a pas nécessairement de rôles formellement définis pour ses membres, de continuité
 dans sa composition ou de structure élaborée;
 
 d)
 
-Le terme «biens» désigne tous les types d’avoirs, corporels ou incorporels,
+le terme «biens» désigne tous les types d’avoirs, corporels ou incorporels,
 meubles ou immeubles, tangibles ou intangibles, ainsi que les actes juridiques ou documents attestant la propriété de ces avoirs ou les droits y relatifs;
 
 e)
 
-L’expression «produit du crime» désigne tout bien provenant directement ou
+l’expression «produit du crime» désigne tout bien provenant directement ou
 indirectement de la commission d’une infraction ou obtenu directement ou
 indirectement en la commettant;
 
 f)
 
-Les termes «gel» ou «saisie» désignent l’interdiction temporaire du transfert,
+les termes «gel» ou «saisie» désignent l’interdiction temporaire du transfert,
 de la conversion, de la disposition ou du mouvement de biens, ou le fait
 d’assumer temporairement la garde ou le contrôle de biens sur décision d’un
 tribunal ou d’une autre autorité compétente;
@@ -83,22 +85,23 @@ Répression de certains délits
 
 g)
 
-Le terme «confiscation» désigne la dépossession permanente de biens sur
-décision d’un tribunal ou d’une autre autorité compétente;
+le terme «confiscation» désigne la dépossession permanente de biens sur décision d’un tribunal ou d’une autre autorité compétente;
 
 h)
 
-L’expression «infraction principale» désigne toute infraction à la suite de
-laquelle un produit est généré, qui est susceptible de devenir l’objet d’une infraction définie à l’art. 6 de la présente Convention;
+l’expression «infraction principale» désigne toute infraction à la suite de laquelle un produit est généré, qui est susceptible de devenir l’objet d’une infraction définie à l’art. 6 de la présente Convention;
 
 i)
 
-L’expression «livraison surveillée» désigne la méthode consistant à permettre le passage par le territoire d’un ou de plusieurs Etats d’expéditions illicites ou suspectées de l’être, au su et sous le contrôle des autorités compétentes de ces Etats, en vue d’enquêter sur une infraction et d’identifier les
-personnes impliquées dans sa commission;
+l’expression «livraison surveillée» désigne la méthode consistant à permettre
+le passage par le territoire d’un ou de plusieurs Etats d’expéditions illicites
+ou suspectées de l’être, au su et sous le contrôle des autorités compétentes de
+ces Etats, en vue d’enquêter sur une infraction et d’identifier les personnes
+impliquées dans sa commission;
 
 j)
 
-L’expression «organisation régionale d’intégration économique» désigne
+l’expression «organisation régionale d’intégration économique» désigne
 toute organisation constituée par des Etats souverains d’une région donnée, à
 laquelle ses Etats membres ont transféré des compétences en ce qui concerne
 les questions régies par la présente Convention et qui a été dûment mandatée, conformément à ses procédures internes, pour signer, ratifier, accepter,
@@ -114,12 +117,12 @@ Champ d’application
 aux enquêtes et aux poursuites concernant:
 a)
 
-Les infractions établies conformément aux art. 5, 6, 8 et 23 de la présente
+les infractions établies conformément aux art. 5, 6, 8 et 23 de la présente
 Convention; et
 
 b)
 
-Les infractions graves telles que définies à l’art. 2 de la présente Convention;
+les infractions graves telles que définies à l’art. 2 de la présente Convention;
 
 lorsque ces infractions sont de nature transnationale et qu’un groupe criminel organisé y est impliqué.
 2. Aux fins du par. 1 du présent article, une infraction est de nature transnationale
@@ -129,7 +132,7 @@ si:
 
 a)
 
-Elle est commise dans plus d’un Etat;
+elle est commise dans plus d’un Etat;
 
 b)
 
@@ -138,12 +141,12 @@ autre Etat;
 
 c)
 
-Elle est commise dans un Etat mais implique un groupe criminel organisé
-qui se livre à des activités criminelles dans plus d’un Etat; ou
+elle est commise dans un Etat mais implique un groupe criminel organisé qui
+se livre à des activités criminelles dans plus d’un Etat; ou
 
 d)
 
-Elle est commise dans un Etat mais a des effets substantiels dans un autre
+elle est commise dans un Etat mais a des effets substantiels dans un autre
 Etat.
 
 Criminalité transnationale organisée. Conv. des Nations Unies
@@ -168,14 +171,14 @@ Incrimination de la participation à un groupe criminel organisé
 conférer le caractère d’infraction pénale, lorsque commis intentionnellement:
 a)
 
-A l’un ou l’autre des actes suivants ou aux deux, en tant qu’infractions pénales distinctes de celles impliquant une tentative d’activité criminelle ou sa
+à l’un ou l’autre des actes suivants ou aux deux, en tant qu’infractions pénales distinctes de celles impliquant une tentative d’activité criminelle ou sa
 consommation:
-i) Au fait de s’entendre avec une ou plusieurs personnes en vue de commettre une infraction grave à une fin liée directement ou indirectement
+i) au fait de s’entendre avec une ou plusieurs personnes en vue de commettre une infraction grave à une fin liée directement ou indirectement
 à l’obtention d’un avantage financier ou autre avantage matériel et,
 lorsque le droit interne l’exige, impliquant un acte commis par un des
 participants en vertu de cette entente ou impliquant un groupe criminel
 organisé,
-ii) A la participation active d’une personne ayant connaissance soit du but
+ii) à la participation active d’une personne ayant connaissance soit du but
 et de l’activité criminelle générale d’un groupe criminel organisé soit de
 son intention de commettre les infractions en question:
 a. Aux activités criminelles du groupe criminel organisé,
@@ -184,7 +187,7 @@ criminel susmentionné;
 
 b)
 
-Au fait d’organiser, de diriger, de faciliter, d’encourager ou de favoriser au
+au fait d’organiser, de diriger, de faciliter, d’encourager ou de favoriser au
 moyen d’une aide ou de conseils la commission d’une infraction grave impliquant un groupe criminel organisé.
 
 2. La connaissance, l’intention, le but, la motivation ou l’entente visés au par. 1 du
@@ -219,18 +222,19 @@ ii)
 
 b)
 
-A la conversion ou au transfert de biens dont celui qui s’y livre sait
+à la conversion ou au transfert de biens dont celui qui s’y livre sait
 qu’ils sont le produit du crime, dans le but de dissimuler ou de déguiser
-l’origine illicite desdits biens ou d’aider toute personne qui est impliquée dans la commission de l’infraction principale à échapper aux
-conséquences juridiques de ses actes,
-A la dissimulation ou au déguisement de la nature véritable, de l’origine, de l’emplacement, de la disposition, du mouvement ou de la propriété de biens ou de droits y relatifs dont l’auteur sait qu’ils sont le
-produit du crime;
+l’origine illicite desdits biens ou d’aider toute personne qui est impliquée dans la commission de l’infraction principale à échapper aux conséquences juridiques de ses actes,
+à la dissimulation ou au déguisement de la nature véritable, de l’origine,
+de l’emplacement, de la disposition, du mouvement ou de la propriété
+de biens ou de droits y relatifs dont l’auteur sait qu’ils sont le produit du
+crime;
 
 et, sous réserve des concepts fondamentaux de son système juridique:
-i) A l’acquisition, à la détention ou à l’utilisation de biens dont celui qui
+i) à l’acquisition, à la détention ou à l’utilisation de biens dont celui qui
 les acquiert, les détient ou les utilise sait, au moment où il les reçoit,
 qu’ils sont le produit du crime,
-ii) A la participation à l’une des infractions établies conformément au présent article ou à toute autre association, entente, tentative ou complicité
+ii) à la participation à l’une des infractions établies conformément au présent article ou à toute autre association, entente, tentative ou complicité
 par fourniture d’une assistance, d’une aide ou de conseils en vue de sa
 commission.
 
@@ -240,24 +244,24 @@ commission.
 
 a)
 
-Chaque Etat partie s’efforce d’appliquer le par. 1 du présent article à l’éventail le plus large d’infractions principales;
+chaque Etat partie s’efforce d’appliquer le par. 1 du présent article à l’éventail le plus large d’infractions principales;
 
 b)
 
-Chaque Etat partie inclut dans les infractions principales toutes les infractions graves telles que définies à l’art. 2 de la présente Convention et les infractions établies conformément à ses art. 5, 8 et 23. S’agissant des Etats
+chaque Etat partie inclut dans les infractions principales toutes les infractions graves telles que définies à l’art. 2 de la présente Convention et les infractions établies conformément à ses art. 5, 8 et 23. S’agissant des Etats
 parties dont la législation contient une liste d’infractions principales spécifiques, ceux-ci incluent dans cette liste, au minimum, un éventail complet
 d’infractions liées à des groupes criminels organisés;
 
 c)
 
-Aux fins de l’al. b, les infractions principales incluent les infractions commises à l’intérieur et à l’extérieur du territoire relevant de la compétence de
+aux fins de l’al. b, les infractions principales incluent les infractions commises à l’intérieur et à l’extérieur du territoire relevant de la compétence de
 l’Etat partie en question. Toutefois, une infraction commise à l’extérieur du
 territoire relevant de la compétence d’un Etat partie ne constitue une infraction principale que lorsque l’acte correspondant est une infraction pénale en
 vertu du droit interne de l’Etat où il a été commis et constituerait une infraction pénale en vertu du droit interne de l’Etat partie appliquant le présent article s’il avait été commis sur son territoire;
 
 d)
 
-Chaque Etat partie remet au Secrétaire général de l’Organisation des Nations
+chaque Etat partie remet au Secrétaire général de l’Organisation des Nations
 Unies une copie de ses lois qui donnent effet au présent article ainsi qu’une
 copie de toute modification ultérieurement apportée à ces lois ou une description de ces lois et modifications ultérieures;
 
@@ -267,13 +271,15 @@ Criminalité transnationale organisée. Conv. des Nations Unies
 
 e)
 
-Lorsque les principes fondamentaux du droit interne d’un Etat partie
+lorsque les principes fondamentaux du droit interne d’un Etat partie
 l’exigent, il peut être disposé que les infractions énoncées au par. 1 du présent article ne s’appliquent pas aux personnes qui ont commis l’infraction
 principale;
 
 f)
 
-La connaissance, l’intention ou la motivation, en tant qu’éléments constitutifs d’une infraction énoncée au par. 1 du présent article, peuvent être déduites de circonstances factuelles objectives.
+la connaissance, l’intention ou la motivation, en tant qu’éléments constitutifs
+d’une infraction énoncée au par. 1 du présent article, peuvent être déduites
+de circonstances factuelles objectives.
 
 Art. 7
 
@@ -282,14 +288,15 @@ Mesures de lutte contre le blanchiment d’argent
 1. Chaque Etat partie:
 a)
 
-Institue un régime interne complet de réglementation et de contrôle des banques et institutions financières non bancaires, ainsi que, le cas échéant, des
-autres entités particulièrement exposées au blanchiment d’argent, dans les
-limites de sa compétence, afin de prévenir et de détecter toutes formes de
+institue un régime interne complet de réglementation et de contrôle des
+banques et institutions financières non bancaires, ainsi que, le cas échéant,
+des autres entités particulièrement exposées au blanchiment d’argent, dans
+les limites de sa compétence, afin de prévenir et de détecter toutes formes de
 blanchiment d’argent, lequel régime met l’accent sur les exigences en matière d’identification des clients, d’enregistrement des opérations et de déclaration des opérations suspectes;
 
 b)
 
-S’assure, sans préjudice des art. 18 et 27 de la présente Convention, que les
+s’assure, sans préjudice des art. 18 et 27 de la présente Convention, que les
 autorités administratives, de réglementation, de détection et de répression et
 autres, chargées de la lutte contre le blanchiment d’argent (y compris, quand
 son droit interne le prévoit, les autorités judiciaires) sont en mesure de coopérer et d’échanger des informations aux niveaux national et international,
@@ -297,13 +304,15 @@ dans les conditions définies par son droit interne et, à cette fin, envisage l
 création d’un service de renseignement financier qui fera office de centre national de collecte, d’analyse et de diffusion d’informations concernant
 d’éventuelles opérations de blanchiment d’argent.
 
-2. Les Etats parties envisagent de mettre en œuvre des mesures réalisables de détection et de surveillance du mouvement transfrontière d’espèces et de titres négociables appropriés, sous réserve de garanties permettant d’assurer une utilisation correcte des informations et sans entraver d’aucune façon la circulation des capitaux
+2. Les Etats parties envisagent de mettre en œuvre des mesures réalisables de détection et de surveillance du mouvement transfrontière d’espèces et de titres négociables appropriés, sous réserve de garanties permettant d’assurer une utilisation
+correcte des informations et sans entraver d’aucune façon la circulation des capitaux
 licites. Il peut être notamment fait obligation aux particuliers et aux entreprises de
 signaler les transferts transfrontières de quantités importantes d’espèces et de titres
 négociables appropriés.
 3. Lorsqu’ils instituent un régime interne de réglementation et de contrôle aux
-termes du présent article, et sans préjudice de tout autre article de la présente
-Convention, les Etats parties sont invités à prendre pour lignes directrices les initiatives pertinentes prises par les organisations régionales, interrégionales et multilatérales pour lutter contre le blanchiment d’argent.
+termes du présent article, et sans préjudice de tout autre article de la présente Convention, les Etats parties sont invités à prendre pour lignes directrices les initiatives
+pertinentes prises par les organisations régionales, interrégionales et multilatérales
+pour lutter contre le blanchiment d’argent.
 4. Les Etats parties s’efforcent de développer et de promouvoir la coopération
 mondiale, régionale, sous-régionale et bilatérale entre les autorités judiciaires, les
 services de détection et de répression et les autorités de réglementation financière en
@@ -322,19 +331,20 @@ Incrimination de la corruption
 conférer le caractère d’infraction pénale, lorsque les actes ont été commis intentionnellement:
 a)
 
-Au fait de promettre, d’offrir ou d’accorder à un agent public, directement
-ou indirectement, un avantage indu, pour lui-même ou pour une autre personne ou entité, afin qu’il accomplisse ou s’abstienne d’accomplir un acte
-dans l’exercice de ses fonctions officielles;
+au fait de promettre, d’offrir ou d’accorder à un agent public, directement ou
+indirectement, un avantage indu, pour lui-même ou pour une autre personne
+ou entité, afin qu’il accomplisse ou s’abstienne d’accomplir un acte dans
+l’exercice de ses fonctions officielles;
 
 b)
 
-Au fait pour un agent public de solliciter ou d’accepter, directement ou indirectement, un avantage indu pour lui-même ou pour une autre personne ou
+au fait pour un agent public de solliciter ou d’accepter, directement ou indirectement, un avantage indu pour lui-même ou pour une autre personne ou
 entité, afin d’accomplir ou de s’abstenir d’accomplir un acte dans l’exercice
 de ses fonctions officielles.
 
-2. Chaque Etat partie envisage d’adopter les mesures législatives et autres nécessaires pour conférer le caractère d’infraction pénale aux actes visés au par. 1 du présent
-article impliquant un agent public étranger ou un fonctionnaire international. De
-même, chaque Etat partie envisage de conférer le caractère d’infraction pénale à
+2. Chaque Etat partie envisage d’adopter les mesures législatives et autres nécessaires pour conférer le caractère d’infraction pénale aux actes visés au par. 1 du
+présent article impliquant un agent public étranger ou un fonctionnaire international.
+De même, chaque Etat partie envisage de conférer le caractère d’infraction pénale à
 d’autres formes de corruption.
 3. Chaque Etat partie adopte également les mesures nécessaires pour conférer le
 caractère d’infraction pénale au fait de se rendre complice d’une infraction établie
@@ -396,8 +406,9 @@ dans l’attente du jugement ou de la procédure d’appel tiennent compte de la
 à l’esprit la gravité des infractions visées par la présente Convention lorsqu’ils
 envisagent l’éventualité d’une libération anticipée ou conditionnelle de personnes
 reconnues coupables de ces infractions.
-5. Lorsqu’il y a lieu, chaque Etat partie détermine, dans le cadre de son droit interne, une période de prescription prolongée au cours de laquelle des poursuites peuvent être engagées du chef d’une des infractions visées par la présente Convention,
-cette période étant plus longue lorsque l’auteur présumé de l’infraction s’est soustrait à la justice.
+5. Lorsqu’il y a lieu, chaque Etat partie détermine, dans le cadre de son droit interne, une période de prescription prolongée au cours de laquelle des poursuites
+peuvent être engagées du chef d’une des infractions visées par la présente Convention, cette période étant plus longue lorsque l’auteur présumé de l’infraction s’est
+soustrait à la justice.
 6. Aucune disposition de la présente Convention ne porte atteinte au principe selon
 lequel la définition des infractions établies conformément à celle-ci et des moyens
 juridiques de défense applicables ainsi que d’autres principes juridiques régissant la
@@ -418,11 +429,11 @@ Répression de certains délits
 
 a)
 
-Du produit du crime provenant d’infractions visées par la présente Convention ou de biens dont la valeur correspond à celle de ce produit;
+du produit du crime provenant d’infractions visées par la présente Convention ou de biens dont la valeur correspond à celle de ce produit;
 
 b)
 
-Des biens, des matériels et autres instruments utilisés ou destinés à être utilisés pour les infractions visées par la présente Convention.
+des biens, des matériels et autres instruments utilisés ou destinés à être utilisés pour les infractions visées par la présente Convention.
 
 2. Les Etats parties adoptent les mesures nécessaires pour permettre l’identification,
 la localisation, le gel ou la saisie de tout ce qui est mentionné au par. 1 du présent
@@ -463,7 +474,7 @@ a)
 
 8
 
-Transmet la demande à ses autorités compétentes en vue de faire prononcer
+transmet la demande à ses autorités compétentes en vue de faire prononcer
 une décision de confiscation et, si celle-ci intervient, la faire exécuter; ou
 
 Criminalité transnationale organisée. Conv. des Nations Unies
@@ -472,7 +483,7 @@ b)
 
 0.311.54
 
-Transmet à ses autorités compétentes, afin qu’elle soit exécutée dans les limites de la demande, la décision de confiscation prise par un tribunal situé
+transmet à ses autorités compétentes, afin qu’elle soit exécutée dans les limites de la demande, la décision de confiscation prise par un tribunal situé
 sur le territoire de l’Etat partie requérant conformément au par. 1 de l’art. 12
 de la présente Convention, pour ce qui est du produit du crime, des biens,
 des matériels ou autres instruments visés au par. 1 de l’art. 12 situés sur le
@@ -481,27 +492,27 @@ territoire de l’Etat partie requis.
 2. Lorsqu’une demande est faite par un autre Etat partie qui a compétence pour
 connaître d’une infraction visée par la présente Convention, l’Etat partie requis
 prend des mesures pour identifier, localiser et geler ou saisir le produit du crime, les
-biens, les matériels ou les autres instruments visés au par. 1 de l’art. 12 de la présente Convention, en vue d’une éventuelle confiscation à ordonner soit par l’Etat partie
-requérant, soit comme suite à une demande formulée en vertu du par. 1 du présent
-article, par l’Etat partie requis.
+biens, les matériels ou les autres instruments visés au par. 1 de l’art. 12 de la présente Convention, en vue d’une éventuelle confiscation à ordonner soit par l’Etat
+partie requérant, soit comme suite à une demande formulée en vertu du par. 1 du
+présent article, par l’Etat partie requis.
 3. Les dispositions de l’art. 18 de la présente Convention s’appliquent mutatis
 mutandis au présent article. Outre les informations visées au par. 15 de l’art. 18, les
 demandes faites conformément au présent article contiennent:
 a)
 
-Lorsque la demande relève de l’al. a du par. 1 du présent article, une description des biens à confisquer et un exposé des faits sur lesquels se fonde l’Etat
+lorsque la demande relève de l’al. a du par. 1 du présent article, une description des biens à confisquer et un exposé des faits sur lesquels se fonde l’Etat
 partie requérant qui permettent à l’Etat partie requis de faire prononcer une
 décision de confiscation dans le cadre de son droit interne;
 
 b)
 
-Lorsque la demande relève de l’al. b du par. 1 du présent article, une copie
+lorsque la demande relève de l’al. b du par. 1 du présent article, une copie
 légalement admissible de la décision de confiscation rendue par l’Etat partie
 requérant sur laquelle la demande est fondée, un exposé des faits et des informations indiquant dans quelles limites il est demandé d’exécuter la décision;
 
 c)
 
-Lorsque la demande relève du par. 2 du présent article, un exposé des faits
+lorsque la demande relève du par. 2 du présent article, un exposé des faits
 sur lesquels se fonde l’Etat partie requérant et une description des mesures
 demandées.
 
@@ -544,13 +555,13 @@ art. 12 et 13 de la présente Convention, il peut envisager spécialement de con
 des accords ou arrangements prévoyant:
 a)
 
-De verser la valeur de ce produit ou de ces biens, ou les fonds provenant de
+de verser la valeur de ce produit ou de ces biens, ou les fonds provenant de
 leur vente, ou une partie de ceux-ci, au compte établi en application de l’al. c
 du par. 2 de l’art. 30 de la présente Convention et à des organismes intergouvernementaux spécialisés dans la lutte contre la criminalité organisée;
 
 b)
 
-De partager avec d’autres Etats parties, systématiquement ou au cas par cas,
+de partager avec d’autres Etats parties, systématiquement ou au cas par cas,
 ce produit ou ces biens, ou les fonds provenant de leur vente, conformément
 à son droit interne ou à ses procédures administratives.
 
@@ -563,12 +574,13 @@ l’égard des infractions établies conformément aux art. 5, 6, 8 et 23 de la 
 Convention dans les cas suivants:
 a)
 
-Lorsque l’infraction est commise sur son territoire; ou
+lorsque l’infraction est commise sur son territoire; ou
 
 b)
 
-Lorsque l’infraction est commise à bord d’un navire qui bat son pavillon ou
-à bord d’un aéronef immatriculé conformément à son droit interne au moment où ladite infraction est commise.
+lorsque l’infraction est commise à bord d’un navire qui bat son pavillon ou à
+bord d’un aéronef immatriculé conformément à son droit interne au moment
+où ladite infraction est commise.
 
 2. Sous réserve de l’art. 4 de la présente Convention, un Etat partie peut également
 établir sa compétence à l’égard de l’une quelconque de ces infractions dans les cas
@@ -578,11 +590,11 @@ suivants:
 
 a)
 
-Lorsque l’infraction est commise à l’encontre d’un de ses ressortissants;
+lorsque l’infraction est commise à l’encontre d’un de ses ressortissants;
 
 b)
 
-Lorsque l’infraction est commise par un de ses ressortissants ou par une personne apatride résidant habituellement sur son territoire; ou
+lorsque l’infraction est commise par un de ses ressortissants ou par une personne apatride résidant habituellement sur son territoire; ou
 
 Criminalité transnationale organisée. Conv. des Nations Unies
 
@@ -590,10 +602,10 @@ c)
 
 0.311.54
 
-Lorsque l’infraction est:
-i) Une de celles établies conformément au par. 1 de l’art. 5 de la présente
+lorsque l’infraction est:
+i) une de celles établies conformément au par. 1 de l’art. 5 de la présente
 Convention et est commise hors de son territoire en vue de la commission, sur son territoire, d’une infraction grave,
-ii) Une de celles établies conformément à l’al. b ii) du par. 1 de l’art. 6 de
+ii) une de celles établies conformément à l’al. b ii) du par. 1 de l’art. 6 de
 la présente Convention et est commise hors de son territoire en vue de
 la commission, sur son territoire, d’une infraction établie conformément
 aux al. a i) ou ii), ou b i) du par. 1 de l’art. 6 de la présente Convention.
@@ -610,8 +622,7 @@ article a été avisé, ou a appris de toute autre façon, qu’un ou plusieurs 
 parties mènent une enquête ou ont engagé des poursuites ou une procédure judiciaire
 concernant le même acte, les autorités compétentes de ces Etats parties se consultent, selon qu’il convient, pour coordonner leurs actions.
 6. Sans préjudice des normes du droit international général, la présente Convention
-n’exclut pas l’exercice de toute compétence pénale établie par un Etat partie
-conformément à son droit interne.
+n’exclut pas l’exercice de toute compétence pénale établie par un Etat partie conformément à son droit interne.
 Art. 16
 
 Extradition
@@ -644,12 +655,12 @@ les infractions auxquelles le présent article s’applique.
 5. Les Etats parties qui subordonnent l’extradition à l’existence d’un traité:
 a)
 
-Au moment du dépôt de leur instrument de ratification, d’acceptation,
+au moment du dépôt de leur instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion à la présente Convention, indiquent au Secrétaire général de l’Organisation des Nations Unies s’ils considèrent la présente Convention comme la base légale pour coopérer en matière d’extradition avec d’autres Etats parties; et
 
 b)
 
-S’ils ne considèrent par la présente Convention comme la base légale pour
+s’ils ne considèrent par la présente Convention comme la base légale pour
 coopérer en matière d’extradition, s’efforcent, s’il y a lieu, de conclure des
 traités d’extradition avec d’autres Etats parties afin d’appliquer le présent article.
 
@@ -739,42 +750,42 @@ personne morale peut être tenue responsable dans l’Etat partie requérant, co
 demandée aux fins suivantes:
 a)
 
-Recueillir des témoignages ou des dépositions;
+recueillir des témoignages ou des dépositions;
 
 b)
 
-Signifier des actes judiciaires;
+signifier des actes judiciaires;
 
 c)
 
-Effectuer des perquisitions et des saisies, ainsi que des gels;
+effectuer des perquisitions et des saisies, ainsi que des gels;
 
 d)
 
-Examiner des objets et visiter des lieux;
+examiner des objets et visiter des lieux;
 
 e)
 
-Fournir des informations, des pièces à conviction et des estimations
+fournir des informations, des pièces à conviction et des estimations
 d’experts;
 
 f)
 
-Fournir des originaux ou des copies certifiées conformes de documents et
+fournir des originaux ou des copies certifiées conformes de documents et
 dossiers pertinents, y compris des documents administratifs, bancaires, financiers ou commerciaux et des documents de sociétés;
 
 g)
 
-Identifier ou localiser des produits du crime, des biens, des instruments ou
+identifier ou localiser des produits du crime, des biens, des instruments ou
 d’autres choses afin de recueillir des éléments de preuve;
 
 h)
 
-Faciliter la comparution volontaire de personnes dans l’Etat partie requérant;
+faciliter la comparution volontaire de personnes dans l’Etat partie requérant;
 
 i)
 
-Fournir tout autre type d’assistance compatible avec le droit interne de l’Etat
+fournir tout autre type d’assistance compatible avec le droit interne de l’Etat
 partie requis.
 
 4. Sans préjudice de son droit interne, les autorités compétentes d’un Etat partie
@@ -805,10 +816,8 @@ tout autre traité bilatéral ou multilatéral régissant ou devant régir, enti
 partiellement, l’entraide judiciaire.
 7. Les par. 9 à 29 du présent article sont applicables aux demandes faites conformément au présent article si les Etats parties en question ne sont pas liés par un traité
 d’entraide judiciaire. Si lesdits Etats parties sont liés par un tel traité, les dispositions
-correspondantes de ce traité sont applicables, à moins que les Etats parties ne
-conviennent d’appliquer à leur place les dispositions des par. 9 à 29 du présent
-article. Les Etats parties sont vivement encouragés à appliquer ces paragraphes s’ils
-facilitent la coopération.
+correspondantes de ce traité sont applicables, à moins que les Etats parties ne conviennent d’appliquer à leur place les dispositions des par. 9 à 29 du présent article.
+Les Etats parties sont vivement encouragés à appliquer ces paragraphes s’ils facilitent la coopération.
 8. Les Etats parties ne peuvent invoquer le secret bancaire pour refuser l’entraide
 judiciaire prévue au présent article.
 9. Les Etats parties peuvent invoquer l’absence de double incrimination pour refuser
@@ -823,34 +832,35 @@ relatives aux infractions visées par la présente Convention, peut faire l’ob
 transfert si les conditions ci-après sont réunies:
 a)
 
-Ladite personne y consent librement et en toute connaissance de cause;
+ladite personne y consent librement et en toute connaissance de cause;
 
 b)
 
-Les autorités compétentes des deux Etats parties concernés y consentent,
-sous réserve des conditions que ces Etats parties peuvent juger appropriées.
+les autorités compétentes des deux Etats parties concernés y consentent, sous
+réserve des conditions que ces Etats parties peuvent juger appropriées.
 
 11. Aux fins du par. 10 du présent article:
 a)
 
-L’Etat partie vers lequel le transfert est effectué a le pouvoir et l’obligation
-de garder l’intéressé en détention, sauf demande ou autorisation contraire de
-la part de l’Etat partie à partir duquel la personne a été transférée;
+l’Etat partie vers lequel le transfert est effectué a le pouvoir et l’obligation de
+garder l’intéressé en détention, sauf demande ou autorisation contraire de la
+part de l’Etat partie à partir duquel la personne a été transférée;
 
 b)
 
-L’Etat partie vers lequel le transfert est effectué s’acquitte sans retard de
+l’Etat partie vers lequel le transfert est effectué s’acquitte sans retard de
 l’obligation de remettre l’intéressé à la garde de l’Etat partie à partir duquel
 le transfert a été effectué, conformément à ce qui aura été convenu au préalable ou à ce que les autorités compétentes des deux Etats parties auront autrement décidé;
 
 c)
 
-L’Etat partie vers lequel le transfert est effectué ne peut exiger de l’Etat partie à partir duquel le transfert est effectué qu’il engage une procédure
+l’Etat partie vers lequel le transfert est effectué ne peut exiger de l’Etat partie
+à partir duquel le transfert est effectué qu’il engage une procédure
 d’extradition pour que l’intéressé lui soit remis;
 
 d)
 
-Il est tenu compte de la période que l’intéressé a passée en détention dans
+il est tenu compte de la période que l’intéressé a passée en détention dans
 l’Etat partie vers lequel il a été transféré aux fins du décompte de la peine à
 purger dans l’Etat partie à partir duquel il a été transféré.
 
@@ -894,30 +904,30 @@ instruments de ratification, d’acceptation ou d’approbation ou d’adhésion
 
 a)
 
-La désignation de l’autorité dont émane la demande;
+la désignation de l’autorité dont émane la demande;
 
 b)
 
-L’objet et la nature de l’enquête, des poursuites ou de la procédure judiciaire
+l’objet et la nature de l’enquête, des poursuites ou de la procédure judiciaire
 auxquelles se rapporte la demande, ainsi que le nom et les fonctions de
 l’autorité qui en est chargée;
 
 c)
 
-Un résumé des faits pertinents, sauf pour les demandes adressées aux fins de
+un résumé des faits pertinents, sauf pour les demandes adressées aux fins de
 la signification d’actes judiciaires;
 
 d)
 
-Une description de l’assistance requise et le détail de toute procédure particulière que l’Etat partie requérant souhaite voir appliquée;
+une description de l’assistance requise et le détail de toute procédure particulière que l’Etat partie requérant souhaite voir appliquée;
 
 e)
 
-Si possible, l’identité, l’adresse et la nationalité de toute personne visée; et
+si possible, l’identité, l’adresse et la nationalité de toute personne visée; et
 
 f)
 
-Le but dans lequel le témoignage, les informations ou les mesures sont demandés.
+le but dans lequel le témoignage, les informations ou les mesures sont demandés.
 
 Criminalité transnationale organisée. Conv. des Nations Unies
 
@@ -951,25 +961,24 @@ requis ne peut satisfaire à cette exigence, il en informe sans délai l’Etat 
 21. L’entraide judiciaire peut être refusée:
 a)
 
-Si la demande n’est pas faite conformément aux dispositions du présent article;
+si la demande n’est pas faite conformément aux dispositions du présent article;
 
 b)
 
-Si l’Etat partie requis estime que l’exécution de la demande est susceptible
+si l’Etat partie requis estime que l’exécution de la demande est susceptible
 de porter atteinte à sa souveraineté, à sa sécurité, à son ordre public ou à
 d’autres intérêts essentiels;
 
 c)
 
-Au cas où le droit interne de l’Etat partie requis interdirait à ses autorités de
+au cas où le droit interne de l’Etat partie requis interdirait à ses autorités de
 prendre les mesures demandées s’il s’agissait d’une infraction analogue
 ayant fait l’objet d’une enquête, de poursuites ou d’une procédure judiciaire
 dans le cadre de sa propre compétence;
 
 d)
 
-Au cas où il serait contraire au système juridique de l’Etat partie requis
-concernant l’entraide judiciaire d’accepter la demande.
+au cas où il serait contraire au système juridique de l’Etat partie requis concernant l’entraide judiciaire d’accepter la demande.
 
 22. Les Etats parties ne peuvent refuser une demande d’entraide judiciaire au seul
 motif que l’infraction est considérée comme touchant aussi à des questions fiscales.
@@ -1001,10 +1010,9 @@ poursuivi, détenu, puni ou soumis à d’autres restrictions à sa liberté per
 ce territoire à raison d’actes, d’omissions ou de condamnations antérieurs à son
 départ du territoire de l’Etat partie requis. Cette immunité cesse lorsque le témoin,
 l’expert ou ladite personne ayant eu, pour une période de quinze jours consécutifs ou
-pour toute autre période convenue par les Etats parties, à compter de la date à laquelle ils ont été officiellement informés que leur présence n’était plus requise par les
-autorités judiciaires, la possibilité de quitter le territoire de l’Etat partie requérant, y
-sont néanmoins demeurés volontairement ou, l’ayant quitté, y sont revenus de leur
-plein gré.
+pour toute autre période convenue par les Etats parties, à compter de la date à laquelle ils ont été officiellement informés que leur présence n’était plus requise par
+les autorités judiciaires, la possibilité de quitter le territoire de l’Etat partie requérant, y sont néanmoins demeurés volontairement ou, l’ayant quitté, y sont revenus de
+leur plein gré.
 28. Les frais ordinaires encourus pour exécuter une demande sont à la charge de
 l’Etat partie requis, à moins qu’il n’en soit convenu autrement entre les Etats parties
 concernés. Lorsque des dépenses importantes ou extraordinaires sont ou se révèlent
@@ -1014,12 +1022,12 @@ manière dont les frais seront assumés.
 29. L’Etat partie requis:
 a)
 
-Fournit à l’Etat partie requérant copies des dossiers, documents ou renseignements administratifs en sa possession et auxquels, en vertu de son droit
+fournit à l’Etat partie requérant copies des dossiers, documents ou renseignements administratifs en sa possession et auxquels, en vertu de son droit
 interne, le public a accès;
 
 b)
 
-Peut, à son gré, fournir à l’Etat partie requérant intégralement, en partie ou
+peut, à son gré, fournir à l’Etat partie requérant intégralement, en partie ou
 aux conditions qu’il estime appropriées, copies de tous dossiers, documents
 ou renseignements administratifs en sa possession et auxquels, en vertu de
 son droit interne, le public n’a pas accès.
@@ -1060,8 +1068,7 @@ compétentes sur son territoire en vue de combattre efficacement la criminalité
 Etats parties sont encouragés à conclure, si nécessaire, des accords ou arrangements
 bilatéraux ou multilatéraux appropriés pour recourir aux techniques d’enquête spéciales dans le cadre de la coopération internationale. Ces accords ou arrangements
 sont conclus et appliqués dans le plein respect du principe de l’égalité souveraine
-des Etats et ils sont mis en œuvre dans le strict respect des dispositions qu’ils
-contiennent.
+des Etats et ils sont mis en œuvre dans le strict respect des dispositions qu’ils contiennent.
 3. En l’absence d’accords ou d’arrangements visés au par. 2 du présent article, les
 décisions de recourir à des techniques d’enquête spéciales au niveau international
 sont prises au cas par cas et peuvent, si nécessaire, tenir compte d’ententes et
@@ -1089,8 +1096,8 @@ Répression de certains délits
 
 Etablissement des antécédents judiciaires
 
-Chaque Etat partie peut adopter les mesures législatives ou autres qui sont nécessaires pour tenir compte, dans les conditions et aux fins qu’il juge appropriées, de toute
-condamnation dont l’auteur présumé d’une infraction aurait antérieurement fait
+Chaque Etat partie peut adopter les mesures législatives ou autres qui sont nécessaires pour tenir compte, dans les conditions et aux fins qu’il juge appropriées, de
+toute condamnation dont l’auteur présumé d’une infraction aurait antérieurement fait
 l’objet dans un autre Etat, afin d’utiliser cette information dans le cadre d’une procédure pénale relative à une infraction visée par la présente Convention.
 Art. 23
 
@@ -1100,14 +1107,14 @@ Chaque Etat partie adopte les mesures législatives et autres qui sont nécessai
 conférer le caractère d’infraction pénale, lorsque les actes ont été commis intentionnellement:
 a)
 
-Au fait de recourir à la force physique, à des menaces ou à l’intimidation ou
+au fait de recourir à la force physique, à des menaces ou à l’intimidation ou
 de promettre, d’offrir ou d’accorder un avantage indu pour obtenir un faux
 témoignage ou empêcher un témoignage ou la présentation d’éléments de
 preuve dans une procédure en rapport avec la commission d’infractions visées par la présente Convention;
 
 b)
 
-Au fait de recourir à la force physique, à des menaces ou à l’intimidation
+au fait de recourir à la force physique, à des menaces ou à l’intimidation
 pour empêcher un agent de la justice ou un agent des services de détection et
 de répression d’exercer les devoirs de leur charge lors de la commission
 d’infractions visées par la présente Convention. Rien dans le présent alinéa
@@ -1128,12 +1135,14 @@ sans préjudice des droits du défendeur, y compris du droit à une procédure r
 
 a)
 
-A établir, pour la protection physique de ces personnes, des procédures visant notamment, selon les besoins et dans la mesure du possible, à leur fournir un nouveau domicile et à permettre, le cas échéant, que les renseignements concernant leur identité et le lieu où elles se trouvent ne soient pas
-divulgués ou que leur divulgation soit limitée;
+à établir, pour la protection physique de ces personnes, des procédures visant
+notamment, selon les besoins et dans la mesure du possible, à leur fournir un
+nouveau domicile et à permettre, le cas échéant, que les renseignements concernant leur identité et le lieu où elles se trouvent ne soient pas divulgués ou
+que leur divulgation soit limitée;
 
 b)
 
-A prévoir des règles de preuve qui permettent aux témoins de déposer d’une
+à prévoir des règles de preuve qui permettent aux témoins de déposer d’une
 manière qui garantisse leur sécurité, notamment à les autoriser à déposer en
 recourant à des techniques de communication telles que les liaisons vidéo ou
 à d’autres moyens adéquats.
@@ -1167,18 +1176,18 @@ détection et de répression
 qui participent ou ont participé à des groupes criminels organisés:
 a)
 
-A fournir des informations utiles aux autorités compétentes à des fins
+à fournir des informations utiles aux autorités compétentes à des fins
 d’enquête et de recherche de preuves sur des questions telles que:
-i) L’identité, la nature, la composition, la structure ou les activités des
+i) l’identité, la nature, la composition, la structure ou les activités des
 groupes criminels organisés, ou le lieu où ils se trouvent,
-ii) Les liens, y compris à l’échelon international, avec d’autres groupes
+ii) les liens, y compris à l’échelon international, avec d’autres groupes
 criminels organisés,
-iii) Les infractions que les groupes criminels organisés ont commises ou
+iii) les infractions que les groupes criminels organisés ont commises ou
 pourraient commettre;
 
 b)
 
-A fournir une aide factuelle et concrète aux autorités compétentes, qui pourrait contribuer à priver les groupes criminels organisés de leurs ressources ou
+à fournir une aide factuelle et concrète aux autorités compétentes, qui pourrait contribuer à priver les groupes criminels organisés de leurs ressources ou
 du produit du crime.
 
 2. Chaque Etat partie envisage de prévoir la possibilité, dans les cas appropriés,
@@ -1203,48 +1212,53 @@ Art. 27
 
 Coopération entre les services de détection et de répression
 
-1. Les Etats parties coopèrent étroitement, conformément à leurs systèmes juridiques et administratifs respectifs, en vue de renforcer l’efficacité de la détection et de
-la répression des infractions visées par la présente Convention. En particulier, chaque Etat partie adopte des mesures efficaces pour:
+1. Les Etats parties coopèrent étroitement, conformément à leurs systèmes juridiques et administratifs respectifs, en vue de renforcer l’efficacité de la détection et
+de la répression des infractions visées par la présente Convention. En particulier,
+chaque Etat partie adopte des mesures efficaces pour:
 
 22
 
 a)
 
-Renforcer ou, si nécessaire, établir des voies de communication entre ses autorités, organismes et services compétents pour faciliter l’échange sûr et rapide d’informations concernant tous les aspects des infractions visées par la
-présente Convention, y compris, si les Etats parties concernés le jugent approprié, les liens avec d’autres activités criminelles;
+renforcer ou, si nécessaire, établir des voies de communication entre ses
+autorités, organismes et services compétents pour faciliter l’échange sûr et
+rapide d’informations concernant tous les aspects des infractions visées par
+la présente Convention, y compris, si les Etats parties concernés le jugent
+approprié, les liens avec d’autres activités criminelles;
 
 b)
 
-Coopérer avec d’autres Etats parties, s’agissant des infractions visées par la
+coopérer avec d’autres Etats parties, s’agissant des infractions visées par la
 présente Convention, dans la conduite d’enquêtes concernant les points suivants:
-i) Identité et activités des personnes soupçonnées d’implication dans lesdites infractions, lieu où elles se trouvent ou lieu où se trouvent les autres personnes concernées,
-ii) Mouvement du produit du crime ou des biens provenant de la commission de ces infractions,
-iii) Mouvement des biens, des matériels ou d’autres instruments utilisés ou
+i) identité et activités des personnes soupçonnées d’implication dans lesdites infractions, lieu où elles se trouvent ou lieu où se trouvent les
+autres personnes concernées,
+ii) mouvement du produit du crime ou des biens provenant de la commission de ces infractions,
+iii) mouvement des biens, des matériels ou d’autres instruments utilisés ou
 destinés à être utilisés dans la commission de ces infractions;
 
 c)
 
-Fournir, lorsqu’il y a lieu, les pièces ou quantités de substances nécessaires à
+fournir, lorsqu’il y a lieu, les pièces ou quantités de substances nécessaires à
 des fins d’analyse ou d’enquête;
 
 d)
 
-Faciliter une coordination efficace entre les autorités, organismes et services
+faciliter une coordination efficace entre les autorités, organismes et services
 compétents et favoriser l’échange de personnel et d’experts, y compris, sous
 réserve de l’existence d’accords ou d’arrangements bilatéraux entre les Etats
 parties concernés, le détachement d’agents de liaison;
 
 e)
 
-Echanger, avec d’autres Etats parties, des informations sur les moyens et
+échanger, avec d’autres Etats parties, des informations sur les moyens et
 procédés spécifiques employés par les groupes criminels organisés, y compris, s’il y a lieu, sur les itinéraires et les moyens de transport ainsi que sur
 l’usage de fausses identités, de documents modifiés ou falsifiés ou d’autres
 moyens de dissimulation de leurs activités;
 
 f)
 
-Echanger des informations et coordonner les mesures administratives et autres prises, comme il convient, pour détecter au plus tôt les infractions visées
-par la présente Convention.
+échanger des informations et coordonner les mesures administratives et
+autres prises, comme il convient, pour détecter au plus tôt les infractions visées par la présente Convention.
 
 Criminalité transnationale organisée. Conv. des Nations Unies
 
@@ -1292,11 +1306,11 @@ portent en particulier, dans la mesure où le droit interne l’autorise, sur le
 suivants:
 a)
 
-Méthodes employées pour prévenir, détecter et combattre les infractions visées par la présente Convention;
+méthodes employées pour prévenir, détecter et combattre les infractions visées par la présente Convention;
 
 b)
 
-Itinéraires empruntés et techniques employées par les personnes soupçonnées d’implication dans des infractions visées par la présente Convention, y
+itinéraires empruntés et techniques employées par les personnes soupçonnées d’implication dans des infractions visées par la présente Convention, y
 compris dans les Etats de transit, et mesures de lutte appropriées;
 
 23
@@ -1307,37 +1321,37 @@ Répression de certains délits
 
 c)
 
-Surveillance du mouvement des produits de contrebande;
+surveillance du mouvement des produits de contrebande;
 
 d)
 
-Détection et surveillance du mouvement du produit du crime, des biens, des
+détection et surveillance du mouvement du produit du crime, des biens, des
 matériels ou des autres instruments, et méthodes de transfert, de dissimulation ou de déguisement de ce produit, de ces biens, de ces matériels ou de
 ces autres instruments, ainsi que les méthodes de lutte contre le blanchiment
 d’argent et contre d’autres infractions financières;
 
 e)
 
-Rassemblement des éléments de preuve;
+rassemblement des éléments de preuve;
 
 f)
 
-Techniques de contrôle dans les zones franches et les ports francs;
+techniques de contrôle dans les zones franches et les ports francs;
 
 g)
 
-Matériels et techniques modernes de détection et de répression, y compris la
+matériels et techniques modernes de détection et de répression, y compris la
 surveillance électronique, les livraisons surveillées et les opérations d’infiltration;
 
 h)
 
-Méthodes utilisées pour combattre la criminalité transnationale organisée
+méthodes utilisées pour combattre la criminalité transnationale organisée
 perpétrée au moyen d’ordinateurs, de réseaux de télécommunication ou
 d’autres techniques modernes; et
 
 i)
 
-Méthodes utilisées pour la protection des victimes et des témoins.
+méthodes utilisées pour la protection des victimes et des témoins.
 
 2. Les Etats parties s’entraident pour planifier et exécuter des programmes de recherche et de formation conçus pour échanger des connaissances spécialisées dans
 les domaines visés au par. 1 du présent article et, à cette fin, mettent aussi à profit,
@@ -1374,16 +1388,16 @@ Criminalité transnationale organisée. Conv. des Nations Unies
 
 a)
 
-Pour développer leur coopération à différents niveaux avec les pays en développement, en vue de renforcer la capacité de ces derniers à prévenir et
+pour développer leur coopération à différents niveaux avec les pays en développement, en vue de renforcer la capacité de ces derniers à prévenir et
 combattre la criminalité transnationale organisée;
 
 b)
 
-Pour accroître l’assistance financière et matérielle à fournir aux pays en développement afin d’appuyer les efforts qu’ils déploient pour lutter efficacement contre la criminalité transnationale organisée et de les aider à appliquer la présente Convention avec succès;
+pour accroître l’assistance financière et matérielle à fournir aux pays en développement afin d’appuyer les efforts qu’ils déploient pour lutter efficacement contre la criminalité transnationale organisée et de les aider à appliquer la présente Convention avec succès;
 
 c)
 
-Pour fournir une assistance technique aux pays en développement et aux
+pour fournir une assistance technique aux pays en développement et aux
 pays à économie en transition afin de les aider à répondre à leurs besoins aux
 fins de l’application de la présente Convention. Pour ce faire, les Etats parties s’efforcent de verser volontairement des contributions adéquates et régulières à un compte établi à cet effet dans le cadre d’un mécanisme de financement des Nations Unies. Les Etats parties peuvent aussi envisager
 spécialement, conformément à leur droit interne et aux dispositions de la
@@ -1393,7 +1407,7 @@ en application des dispositions de la présente Convention;
 
 d)
 
-Pour encourager et convaincre d’autres Etats et des institutions financières,
+pour encourager et convaincre d’autres Etats et des institutions financières,
 selon qu’il convient, de s’associer aux efforts faits conformément au présent
 article, notamment en fournissant aux pays en développement davantage de
 programmes de formation et de matériel moderne afin de les aider à atteindre les objectifs de la présente Convention.
@@ -1416,7 +1430,7 @@ s’efforcent de réduire, par des mesures législatives, administratives ou aut
 devraient être axées sur:
 a)
 
-Le renforcement de la coopération entre les services de détection et de répression ou les magistrats du parquet et entités privées concernées, notamment dans l’industrie;
+le renforcement de la coopération entre les services de détection et de répression ou les magistrats du parquet et entités privées concernées, notamment dans l’industrie;
 
 25
 
@@ -1426,30 +1440,30 @@ Répression de certains délits
 
 b)
 
-La promotion de l’élaboration de normes et procédures visant à préserver
+la promotion de l’élaboration de normes et procédures visant à préserver
 l’intégrité des entités publiques et des entités privées concernées, ainsi que
 de codes de déontologie pour les professions concernées, notamment celles
 de juriste, de notaire, de conseiller fiscal et de comptable;
 
 c)
 
-La prévention de l’usage impropre par les groupes criminels organisés des
+la prévention de l’usage impropre par les groupes criminels organisés des
 procédures d’appel d’offres menées par des autorités publiques ainsi que des
 subventions et licences accordées par des autorités publiques pour une activité commerciale;
 
 d)
 
-La prévention de l’usage impropre par des groupes criminels organisés de
+la prévention de l’usage impropre par des groupes criminels organisés de
 personnes morales; ces mesures pourraient inclure:
-i) L’établissement de registres publics des personnes morales et physiques
+i) l’établissement de registres publics des personnes morales et physiques
 impliquées dans la création, la gestion et le financement de personnes
 morales,
-ii) La possibilité de déchoir les personnes reconnues coupables d’infractions visées par la présente Convention, par décision de justice ou par
+ii) la possibilité de déchoir les personnes reconnues coupables d’infractions visées par la présente Convention, par décision de justice ou par
 tout moyen approprié, pour une période raisonnable, du droit de diriger
 des personnes morales constituées sur leur territoire,
-iii) L’établissement de registres nationaux des personnes déchues du droit
+iii) l’établissement de registres nationaux des personnes déchues du droit
 de diriger des personnes morales, et
-iv) L’échange d’informations contenues dans les registres mentionnés aux
+iv) l’échange d’informations contenues dans les registres mentionnés aux
 sous-alinéas i) et iii) du présent alinéa avec les autorités compétentes
 des autres Etats parties.
 
@@ -1484,34 +1498,33 @@ Conférence des parties à la Convention
 
 1. Une Conférence des parties à la Convention est instituée pour améliorer la capacité des Etats parties à combattre la criminalité transnationale organisée et pour
 promouvoir et examiner l’application de la présente Convention.
-2. Le Secrétaire général de l’Organisation des Nations Unies convoquera la Conférence des parties au plus tard un an après l’entrée en vigueur de la présente
-Convention. La Conférence des parties adoptera un règlement intérieur et des règles
+2. Le Secrétaire général de l’Organisation des Nations Unies convoquera la Conférence des parties au plus tard un an après l’entrée en vigueur de la présente Convention. La Conférence des parties adoptera un règlement intérieur et des règles
 régissant les activités énoncées aux par. 3 et 4 du présent article (y compris des
 règles relatives au financement des dépenses encourues au titre de ces activités).
 3. La Conférence des parties arrête des mécanismes en vue d’atteindre les objectifs
 visés au par. 1 du présent article, notamment:
 a)
 
-Elle facilite les activités menées par les Etats parties en application des
+elle facilite les activités menées par les Etats parties en application des
 art. 29, 30 et 31 de la présente Convention, y compris en encourageant la
 mobilisation de contributions volontaires;
 
 b)
 
-Elle facilite l’échange d’informations entre Etats parties sur les caractéristiques et tendances de la criminalité transnationale organisée et les pratiques
+elle facilite l’échange d’informations entre Etats parties sur les caractéristiques et tendances de la criminalité transnationale organisée et les pratiques
 efficaces pour la combattre;
 
 c)
 
-Elle coopère avec les organisations régionales et internationales et les organisations non gouvernementales compétentes;
+elle coopère avec les organisations régionales et internationales et les organisations non gouvernementales compétentes;
 
 d)
 
-Elle examine à intervalles réguliers l’application de la présente Convention;
+elle examine à intervalles réguliers l’application de la présente Convention;
 
 e)
 
-Elle formule des recommandations en vue d’améliorer la présente Convention et son application;
+elle formule des recommandations en vue d’améliorer la présente Convention et son application;
 
 4. Aux fins des al. d et e du par. 3 du présent article, la Conférence des parties
 s’enquiert des mesures adoptées et des difficultés rencontrées par les Etats parties
@@ -1530,7 +1543,7 @@ secrétariat nécessaires à la Conférence des parties à la Convention.
 2. Le secrétariat:
 a)
 
-Aide la Conférence des parties à réaliser les activités énoncées à l’art. 32 de
+aide la Conférence des parties à réaliser les activités énoncées à l’art. 32 de
 la présente Convention, prend des dispositions et fournit les services nécessaires pour les sessions de la Conférence des parties;
 
 27
@@ -1541,13 +1554,12 @@ Répression de certains délits
 
 b)
 
-Aide les Etats parties, sur leur demande, à fournir des informations à la
-Conférence des parties comme le prévoit le par. 5 de l’art. 32 de la présente
+aide les Etats parties, sur leur demande, à fournir des informations à la Conférence des parties comme le prévoit le par. 5 de l’art. 32 de la présente
 Convention; et
 
 c)
 
-Assure la coordination nécessaire avec le secrétariat des organisations régionales et internationales compétentes.
+assure la coordination nécessaire avec le secrétariat des organisations régionales et internationales compétentes.
 
 Art. 34
 
@@ -1555,12 +1567,10 @@ Application de la Convention
 
 1. Chaque Etat partie prend les mesures nécessaires, y compris législatives et administratives, conformément aux principes fondamentaux de son droit interne, pour
 assurer l’exécution de ses obligations en vertu de la présente Convention.
-2. Les infractions établies conformément aux art. 5, 6, 8 et 23 de la présente
-Convention sont établies dans le droit interne de chaque Etat partie indépendamment
-de leur nature transnationale ou de l’implication d’un groupe criminel organisé
-comme énoncé au par. 1 de l’art. 3 de la présente Convention, sauf dans la mesure
-où, conformément à l’art. 5 de la présente Convention, serait requise l’implication
-d’un groupe criminel organisé.
+2. Les infractions établies conformément aux art. 5, 6, 8 et 23 de la présente Convention sont établies dans le droit interne de chaque Etat partie indépendamment de
+leur nature transnationale ou de l’implication d’un groupe criminel organisé comme
+énoncé au par. 1 de l’art. 3 de la présente Convention, sauf dans la mesure où, conformément à l’art. 5 de la présente Convention, serait requise l’implication d’un
+groupe criminel organisé.
 3. Chaque Etat partie peut adopter des mesures plus strictes ou plus sévères que
 celles qui sont prévues par la présente Convention afin de prévenir et de combattre
 la criminalité transnationale organisée.
@@ -1660,7 +1670,8 @@ soit adopté, un vote à la majorité des deux tiers des Etats parties présents
 2. Les organisations régionales d’intégration économique disposent, pour exercer,
 en vertu du présent article, leur droit de vote dans les domaines qui relèvent de leur
 compétence, d’un nombre de voix égal au nombre de leurs Etats membres parties à
-la présente Convention. Elles n’exercent pas leur droit de vote si leurs Etats membres exercent le leur, et inversement.
+la présente Convention. Elles n’exercent pas leur droit de vote si leurs Etats
+membres exercent le leur, et inversement.
 3. Un amendement adopté conformément au par. 1 du présent article est soumis à
 ratification, acceptation ou approbation des Etats parties.
 4. Un amendement adopté conformément au par. 1 du présent article entrera en
@@ -1707,7 +1718,7 @@ gouvernements respectifs, ont signé la présente Convention.
 
 Répression de certains délits
 
-Champ d’application le 9 septembre 20142
+Champ d’application le 23 février 20152
 Etats parties
 
 Ratification
@@ -1732,6 +1743,7 @@ Azerbaïdjan*
 Bahamas*
 Bahreïn*
 Bangladesh*
+Barbade
 Bélarus*
 Belgique
 Belize*
@@ -1746,7 +1758,7 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
-Canada
+Canada*
 Cap-Vert
 Chili
 Chine*
@@ -1769,6 +1781,7 @@ Hong Kong
 26 septembre
 7 juin
 13 juillet
+11 novembre
 25 juin
 11 août
 26 septembre
@@ -1812,6 +1825,7 @@ Entrée en vigueur
 2008
 2004 A
 2011 A
+2014
 2003
 2004
 2003 A
@@ -1849,6 +1863,7 @@ Entrée en vigueur
 26 octobre
 7 juillet
 12 août
+11 décembre
 29 septembre
 10 septembre
 26 octobre
@@ -1886,6 +1901,7 @@ Entrée en vigueur
 2008
 2004
 2011
+2014
 2003
 2004
 2003
@@ -1907,7 +1923,7 @@ Entrée en vigueur
 2006
 
 RO 2006 5861, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309, 2012 1495 5605,
-2013 1587, 2014 3193.
+2013 1587, 2014 3193, 2015 753.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -2401,6 +2417,7 @@ Oman
 Ouganda
 Ouzbékistan*
 Pakistan*
+Palestine
 Panama*
 Paraguay
 Pays-Basc
@@ -2421,10 +2438,12 @@ Roumanie
 Royaume-Uni
 Bermudes
 Gibraltar
+Guernesey
 Iles Falkland
 Ile de Man
 Iles Cayman
 Iles Vierges britanniques
+Jersey
 Russie*
 Rwanda
 Saint-Kitts-et-Nevis
@@ -2432,11 +2451,8 @@ Saint-Marin
 Saint-Siège*
 Saint-Vincent-et-les Grenadines
 Sainte-Lucie
+Samoa
 Sao Tomé-et-Principe
-Sénégal
-Serbie
-Seychelles
-Sierra Leone
 
 16 juillet
 23 septembre
@@ -2445,6 +2461,7 @@ Sierra Leone
 9 mars
 9 décembre
 13 janvier
+2 janvier
 18 août
 22 septembre
 26 mai
@@ -2458,6 +2475,7 @@ Sierra Leone
 2005
 2003
 2010
+2015 A
 2004
 2004
 2004
@@ -2471,6 +2489,7 @@ Sierra Leone
 8 avril
 8 janvier
 12 février
+1er février
 17 septembre
 22 octobre
 25 juin
@@ -2484,6 +2503,7 @@ Sierra Leone
 2005
 2004
 2010
+2015
 2004
 2004
 2004
@@ -2504,10 +2524,12 @@ Sierra Leone
 9 février
 5 août
 27 novembre
+17 décembre
 11 janvier
 1er juin
 17 mai
 17 mai
+17 décembre
 26 mai
 26 septembre
 21 mai
@@ -2515,11 +2537,8 @@ Sierra Leone
 25 janvier
 29 octobre
 16 juillet
+17 décembre
 12 avril
-27 octobre
-6 septembre
-22 avril
-12 août
 
 2010
 2010
@@ -2535,10 +2554,12 @@ Sierra Leone
 2006
 2014
 2007
+2014
 2007
 2012
 2012
 2012
+2014
 2004
 2003
 2004
@@ -2546,11 +2567,8 @@ Sierra Leone
 2012 A
 2010
 2013
+2014 A
 2006 A
-2003
-2001
-2003
-2014
 
 9 septembre
 9 septembre
@@ -2566,10 +2584,12 @@ Sierra Leone
 11 mars
 5 août
 27 novembre
+17 décembre
 11 janvier
 1er juillet
 16 juin
 16 juin
+17 décembre
 25 juin
 26 octobre
 20 juin
@@ -2577,11 +2597,8 @@ Sierra Leone
 24 février
 28 novembre
 15 août
+16 janvier
 12 mai
-26 novembre
-29 septembre
-29 septembre
-11 septembre
 
 2010
 2010
@@ -2597,10 +2614,12 @@ Sierra Leone
 2006
 2014
 2007
+2014
 2007
 2012
 2012
 2012
+2014
 2004
 2003
 2004
@@ -2608,11 +2627,8 @@ Sierra Leone
 2012
 2010
 2013
+2015
 2006
-2003
-2003
-2003
-2014
 
 35
 
@@ -2627,6 +2643,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
 Singapour*
 Slovaquie*
 Slovénie
@@ -2658,6 +2678,10 @@ Yémen*
 Zambie
 Zimbabwe
 
+27 octobre
+6 septembre
+22 avril
+12 août
 28 août
 3 décembre
 21 mai
@@ -2689,16 +2713,12 @@ Zimbabwe
 24 avril
 12 décembre
 
-*
-
-a
-b
-c
-
-36
-
 Entrée en vigueur
 
+2003
+2001
+2003
+2014
 2007
 2003
 2004
@@ -2730,6 +2750,10 @@ Entrée en vigueur
 2005 A
 2007
 
+26 novembre
+29 septembre
+29 septembre
+11 septembre
 27 septembre
 2 janvier
 20 juin
@@ -2761,6 +2785,10 @@ Entrée en vigueur
 24 mai
 11 janvier
 
+2003
+2003
+2003
+2014
 2007
 2004
 2004
@@ -2792,21 +2820,39 @@ Entrée en vigueur
 2005
 2008
 
-Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas
-les notifications des Etats parties concernant les autorités centrales, selon l’art. 18, par. 13
-ainsi que les notifications aux art. 5, par. 3, art. 16, par. 5, art. 18, par. 14 et art. 31,
-par. 6).
-Les réserves, déclarations et les notifications des Etats parties aux art. mentionnés cidessus, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en
-français et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+* Réserves et déclarations.
+Réserves et déclarations (la * du champ d’application ci-dessus ne comprend pas les
+notifications des Etats parties concernant les autorités centrales, selon l’art. 18, par. 13 ainsi
+que les notifications aux art. 5, par. 3, art. 16, par. 5a et 5b, art. 18, par. 14, et art. 31, par.
+6).
+Les réserves, déclarations et les notifications des Etats parties aux articles mentionnées
+cidessus ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en
+français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-La convention ne s’applique pas au Groenland et aux Iles Féroé.
-La convention ne s’applique pas à Tokélaou.
-Pour le Royaume en Europe.
+
+36
 
 Criminalité transnationale organisée. Conv. des Nations Unies
 
+Etats parties
+
+a
+b
+c
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
 0.311.54
+
+Entrée en vigueur
+
+La convention ne s’applique pas au Groenland et aux Iles Féroé.
+La convention ne s’applique pas à Tokélaou.
+Pour le Royaume en Europe.
 
 Notification en vertu de l’art 18
 Suisse
