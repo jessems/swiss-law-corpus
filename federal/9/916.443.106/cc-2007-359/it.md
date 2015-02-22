@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150221/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150221-it-pdf-a.pdf"
+version: "2015-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150223/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150223-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 21 febbraio 2015)
+del 16 maggio 2007 (Stato 23 febbraio 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -259,8 +259,8 @@ del 30 lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014 3017), del 24 set. 20
 2014 3139), del 7 ott. 2014 (RU 2014 3191), del 10 nov. 2014 (RU 2014 4051), del 2 dic.
 2014 (RU 2014 4413), del 10 dic. 2014 (RU 2014 4679), del 17 dic. 2014 (RU 2014
 4683), del 4 dic. 2014 (RU 2014 4517), del 17 dic. 2014 (RU 2015 43), del 10 feb. 2015,
-(RU 2015 565), del 17 feb. 2015 (RU 2015 633) e del 19 feb. 2015, in vigore dal
-21 feb. 2015 (RU 2015 671).
+(RU 2015 565), del 17 feb. 2015 (RU 2015 633), del 19 feb. 2015 (RU 2015 671) e del 9
+feb. 2015, in vigore dal 23 feb. 2015 (RU 2015 561).
 
 916.443.106
 
@@ -469,8 +469,8 @@ origine animale e ai prodotti derivati non destinati al consumo
 umano, e della direttiva 97/78/CE del Consiglio per quanto
 riguarda taluni campioni e articoli non sottoposti a controlli
 veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1;
-modificato in ultimo dal regolamento (UE) n. 717/2013,
-GU L 201 del 26.7.2013, pag. 31.
+modificato in ultimo dal regolamento (UE) 2015/9,
+GU L 3 del 7.1.2015, pag. 10.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una
@@ -682,8 +682,8 @@ origine animale e ai prodotti derivati non destinati al consumo
 umano, e della direttiva 97/78/CE del Consiglio per quanto
 riguarda taluni campioni e articoli non sottoposti a controlli
 veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1;
-modificato in ultimo dal regolamento (UE) n. 717/2013,
-GU L 201 del 26.7.2013, pag. 31.
+modificato in ultimo dal regolamento (UE) 2015/9,
+GU L 3 del 7.1.2015, pag. 10.
 
 9. animali d’acquacoltura
 
@@ -1031,10 +1031,6 @@ modificata in ultimo dalla decisione di esecuzione
 21. sottoprodotti di origine
 animale
 
-22. pesci, molluschi, crostacei d’acquacoltura e prodotti
-di questi animali e animali
-acquatici ornamentali
-
 Regolamento (CE) n. 1069/2009 del Parlamento europeo e del
 Consiglio, del 21 ottobre 2009, recante norme sanitarie relative
 ai sottoprodotti di origine animale e ai prodotti derivati non
@@ -1049,8 +1045,13 @@ del Consiglio recante norme sanitarie relative ai sottoprodotti
 di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto
 riguarda taluni campioni e articoli non sottoposti a controlli
 veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1;
-modificato in ultimo dal regolamento (UE) n. 717/2013,
-GU L 201 del 26.7.2013, pag. 31.
+modificato in ultimo dal regolamento (UE) 2015/9,
+GU L 3 del 7.1.2015, pag. 10.
+
+22. pesci, molluschi, crostacei d’acquacoltura e prodotti
+di questi animali e animali
+acquatici ornamentali
+
 Regolamento (CE) n. 1251/2008 della Commissione, del
 12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE per quanto riguarda le condizioni e le certificazioni necessarie per l’immissione sul mercato e
 l’importazione nella Comunità di animali d’acquacoltura e i
@@ -1386,60 +1387,61 @@ I prodotti animali la cui importazione è soggetta a oneri particolari secondo l
 seguenti certificati:
 Fonte
 
+valido dal
+
 1. Certificato 3(D) per la spedizione / il transito di alimenti greggi
-per animali da compagnia destinati alla vendita diretta o di
-sottoprodotti di origine animale per l’alimentazione di animali
-da pelliccia secondo l’allegato XV del regolamento (UE)
+per animali da compagnia destinati alla vendita diretta o di sottoprodotti di origine animale per l’alimentazione di animali da pelliccia secondo l’allegato XV del regolamento (UE)
 n. 142/201123.
+
+4.3.2011
+
 2. Certificato 3(F) per la spedizione / il transito di sottoprodotti di
-origine animale destinati alla fabbricazione di alimenti per
-animali da compagnia secondo l’allegato XV del regolamento
-(UE) n. 142/2011.
+origine animale destinati alla fabbricazione di alimenti per animali da compagnia secondo l’allegato XV del regolamento (UE)
+n. 142/2011.
+
+4.3.2011
+
 3. Certificato 8 per la spedizione / il transito di sottoprodotti di
 origine animale destinati ad usi esterni alla catena dei mangimi o
 da utilizzare come campioni commerciali secondo l’allegato XV
 del regolamento (UE) n. 142/2011.
+
+4.3.2011
+
 4. Certificato 10(B) per la spedizione / il transito di grassi fusi non
 destinati al consumo umano, da utilizzare per determinati usi
-esterni alla catena dei mangimi secondo l’allegato XV del
-regolamento (UE) n. 142/2011.
+esterni alla catena dei mangimi secondo l’allegato XV del regolamento (UE) n. 142/2011.
+
+4.3.2011
+
 5. Certificato 14(A) per la spedizione / il transito di derivati lipidici
 non destinati al consumo umano, da utilizzare per usi esterni alla
-catena dei mangimi secondo l’allegato XV del regolamento
-(UE) n. 142/2011.
+catena dei mangimi secondo l’allegato XV del regolamento (UE)
+n. 142/2011.
+
+4.3.2011
+
 6. Certificato 14(B) per la spedizione / il transito di derivati lipidici
 non destinati al consumo umano, da utilizzare come mangimi o
-per usi esterni alla catena dei mangimi secondo l’allegato XV
-del regolamento (UE) n. 142/2011
+per usi esterni alla catena dei mangimi secondo l’allegato XV del
+regolamento (UE) n. 142/2011
+
+4.3.2011
 
 22
 
 23
 
-valido dal
-
 valido fino al
 
-4.3.2011
-
-4.3.2011
-
-4.3.2011
-
-4.3.2011
-
-4.3.2011
-
-4.3.2011
-
 Introdotto dal n. II dell’O del DFI del 27 ago. 2008 (RU 2008 4443). Nuovo testo giusta il
-n. I cpv. 2 dell’O dell’USAV del 22 apr. 2013, in vigore dal 26 apr. 2013 (RU 2013
-1263).
-Regolamento (UE) n. 142/2011 della Commissione, del 25 feb. 2011, recante disposizioni
-di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto
-riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L
-54 del 26.2.2011, pag. 1; modificato in ultimo dal regolamento (UE) n. 294/2013,
-GU L 98 del 6.4.2013, pag. 1.
+n. I cpv. 2 dell’O dell’USAV del 22 apr. 2013 (RU 2013 1263). Aggiornato dal n. I dell’O
+dell’USAV del 9 feb. 2015, in vigore dal 23 feb. 2015 (RU 2015 561).
+Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del
+Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti
+derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per
+quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1 modificato in ultimo dal regolamento (UE) 2015/9,
+GU L 3 del 7.1.2015, pag. 10.
 
 21
 
@@ -1451,19 +1453,18 @@ Produzione agricola
 
 valido dal
 
-7. Modello di dichiarazione 16 per la dichiarazione dell’impor4.3.2011
-tatore per la spedizione di ossa e prodotti a base di ossa (esclusa
-la farina di ossa), corna e prodotti a base di corna (esclusa la
-farina di corna) o zoccoli e prodotti a base di zoccoli (esclusa la
-farina di zoccoli) da non utilizzare come materie prime per
-mangimi, fertilizzanti organici o ammendanti secondo l’allegato XV del regolamento (UE) n. 142/2011.
-4.3.2011
-8. Certificato 18 per la spedizione o il transito di corna e prodotti
-a base di corna, esclusa la farina di corna, e zoccoli e prodotti
-a base di zoccoli, esclusa la farina di zoccoli, destinati alla
-produzione di fertilizzanti organici o ammendanti secondo l’allegato XV del regolamento (UE) n. 142/2011.
+7. Modello di dichiarazione 16 per la dichiarazione dell’importatore 4.3.2011
+per la spedizione di ossa e prodotti a base di ossa (esclusa la farina di ossa), corna e prodotti a base di corna (esclusa la farina di
+corna) o zoccoli e prodotti a base di zoccoli (esclusa la farina di
+zoccoli) da non utilizzare come materie prime per mangimi, fertilizzanti organici o ammendanti secondo l’allegato XV del regolamento (UE) n. 142/2011.
+8. Certificato 18 per la spedizione o il transito di corna e prodotti a
+base di corna, esclusa la farina di corna, e zoccoli e prodotti a
+base di zoccoli, esclusa la farina di zoccoli, destinati alla produzione di fertilizzanti organici o ammendanti secondo l’allegato
+XV del regolamento (UE) n. 142/2011.
 
 22
+
+4.3.2011
 
 valido fino al
 
