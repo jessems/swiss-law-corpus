@@ -4,8 +4,8 @@ sr: "0.631.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/764_764_764"
 title: "Convention internationale du 21 octobre 1982 sur l'harmonisation des contrôles des marchandises aux frontières (avec annexes)"
 lang: "fr"
-version: "2012-08-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20120807/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20120807-fr-pdf-a.pdf"
+version: "2015-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20150224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20150224-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvée par l’Assemblée fédérale le 17 septembre 19851
 Instrument de ratification déposé par la Suisse le 21 janvier 1986
 Entrée en vigueur pour la Suisse le 21 avril 1986
 
-(Etat le 7
+(Etat le 24
 
-août 2012)
+février 2015)
 
 Préambule
 Les parties contractantes,
@@ -46,21 +46,16 @@ Définitions
 Aux fins de la présente Convention, on entend:
 a)
 
-Par «douane», les services administratifs responsables de l’application de la
+par «douane», les services administratifs responsables de l’application de la
 législation douanière et de la perception des droits et taxes à l’importation et
 à l’exportation et qui sont également chargés de l’application d’autres lois et
 règlements relatifs, entre autres, à l’importation, au transit et à l’exportation
-de marchandises,
+de marchandises;
 
 b)
 
-Par «contrôle de la douane», l’ensemble des mesures prises en vue d’assurer
+par «contrôle de la douane», l’ensemble des mesures prises en vue d’assurer
 l’observation des lois et règlements que la douane est chargée d’appliquer;
-
-c)
-
-Par «inspection médico-sanitaire», une inspection opérée pour la protection
-de la vie et de la santé des personnes, à l’exclusion de l’inspection vétérinaire,
 
 RO 1986 764; FF 1985 I 1193
 1
@@ -70,33 +65,38 @@ RO 1986 763
 
 0.631.122
 
-Régime général
+Régime général douanier
+
+c)
+
+par «inspection médico-sanitaire», une inspection opérée pour la protection
+de la vie et de la santé des personnes, à l’exclusion de l’inspection vétérinaire;
 
 d)
 
-Par «inspection vétérinaire», l’inspection sanitaire opérée sur les animaux et
+par «inspection vétérinaire», l’inspection sanitaire opérée sur les animaux et
 les produits d’origine animale en vue de protéger la vie et la santé des personnes et des animaux, ainsi que celle opérée sur les objets ou marchandises
 pouvant servir de vecteurs de maladies des animaux;
 
 e)
 
-Par «inspection phytosanitaire», l’inspection destinée à empêcher la propagation et l’introduction au-delà des frontières nationales d’ennemis des végétaux et produits végétaux;
+par «inspection phytosanitaire», l’inspection destinée à empêcher la propagation et l’introduction au-delà des frontières nationales d’ennemis des végétaux et produits végétaux;
 
 f)
 
-Par «contrôle de conformité aux normes techniques», le contrôle ayant pour
+par «contrôle de conformité aux normes techniques», le contrôle ayant pour
 but de vérifier que les marchandises satisfont aux normes internationales ou
 nationales minimales prévues par la législation et la réglementation y afférentes;
 
 g)
 
-Par «contrôle de la qualité», tout contrôle autre que ceux mentionnés cidessus visant à vérifier que les marchandises correspondent aux définitions
+par «contrôle de la qualité», tout contrôle autre que ceux mentionnés cidessus visant à vérifier que les marchandises correspondent aux définitions
 minimales de qualité, internationales ou nationales, prévues par la législation
 et la réglementation y afférentes;
 
 h)
 
-Par «service de contrôle», tout service chargé d’appliquer tout ou partie des
+par «service de contrôle», tout service chargé d’appliquer tout ou partie des
 contrôles ci-dessus définis ou tous autres contrôles normalement appliqués à
 l’importation, à l’exportation ou au transit de marchandises.
 
@@ -114,8 +114,7 @@ importées, exportées ou en transit, qui traversent une ou plusieurs frontière
 2. La présente Convention s’applique à tous les services de contrôle des Parties
 contractantes.
 
-Chapitre II
-Harmonisation des procédures
+Chapitre II Harmonisation des procédures
 Art. 4
 
 Coordination des contrôles
@@ -125,7 +124,8 @@ harmonisée l’intervention des services douaniers et des autres services de co
 
 2
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 Art. 5
 
@@ -137,16 +137,16 @@ Pour assurer le bon fonctionnement des services de contrôle, les Parties contra
 nationale, soient mis à leur disposition:
 a)
 
-Un personnel qualifié en nombre suffisant compte tenu des exigences du trafic;
+un personnel qualifié en nombre suffisant compte tenu des exigences du trafic;
 
 b)
 
-Des matériels et des installations appropriés au contrôle, compte tenu des
+des matériels et des installations appropriés au contrôle, compte tenu des
 modes de transport, des marchandises à contrôler et des exigences du trafic;
 
 c)
 
-Des instructions officielles destinées aux agents de ces services pour qu’ils
+des instructions officielles destinées aux agents de ces services pour qu’ils
 agissent conformément aux accords et arrangements internationaux et aux
 dispositions nationales en vigueur.
 
@@ -166,15 +166,15 @@ intéressées prendront, chaque fois que cela est possible, les mesures appropri
 pour faciliter le passage des marchandises et, notamment:
 a)
 
-Elles s’efforceront d’organiser le contrôle juxtaposé des marchandises et des
+elles s’efforceront d’organiser le contrôle juxtaposé des marchandises et des
 documents, par la mise en place d’installations communes;
 
 b)
 
-Elles s’efforceront d’assurer la correspondance:
-– Des heures d’ouverture des postes frontières,
-– Des services de contrôle qui y exercent leur activité,
-– Des catégories de marchandises, des modes de transport et des régimes
+elles s’efforceront d’assurer la correspondance:
+– des heures d’ouverture des postes frontières,
+– des services de contrôle qui y exercent leur activité,
+– des catégories de marchandises, des modes de transport et des régimes
 internationaux de transit douanier qui peuvent y être acceptés ou utilisés.
 
 Art. 8
@@ -189,12 +189,11 @@ Documents
 
 1. Les Parties contractantes s’efforceront de promouvoir, entre elles et avec les
 organismes internationaux compétents, l’utilisation de documents alignés sur la formule cadre des Nations Unies.
-
 3
 
 0.631.122
 
-Régime général
+Régime général douanier
 
 2. Les Parties contractantes accepteront les documents établis par tous procédés
 techniques appropriés, pourvu que les réglementations officielles relatives à leur
@@ -202,8 +201,7 @@ libellé, à leur authenticité et à leur certification aient été respectées
 lisibles et compréhensibles.
 3. Les Parties contractantes veilleront à ce que les documents nécessaires soient établis et authentifiés en stricte conformité avec la législation y afférente.
 
-Chapitre III
-Dispositions relatives au transit
+Chapitre III Dispositions relatives au transit
 Art. 10
 
 Marchandises en transit
@@ -216,8 +214,7 @@ s’efforceront de prévoir une extension des heures de dédouanement et de la c
 circulent sous le couvert d’un régime international de transit douanier.
 2. Elles s’efforceront de faciliter au maximum le transit des marchandises transportées dans des conteneurs ou autres unités de charge présentant une sécurité suffisante.
 
-Chapitre IV
-Dispositions diverses
+Chapitre IV Dispositions diverses
 Art. 11
 
 Ordre public
@@ -234,7 +231,8 @@ présente Convention, notamment celles qui font l’objet des art. 6 à 9.
 
 4
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 Art. 12
 
@@ -287,17 +285,17 @@ exercer individuellement ces droits, y compris le droit de vote.
 
 0.631.122
 
-Régime général
+Régime général douanier
 
 3. Les Etats et les organisations d’intégration économique régionale précitées peuvent devenir Parties contractantes à la présente Convention:
 a)
 
-En déposant un instrument de ratification, d’acceptation ou d’approbation
+en déposant un instrument de ratification, d’acceptation ou d’approbation
 après l’avoir signée; ou
 
 b)
 
-En déposant un instrument d’adhésion.
+en déposant un instrument d’adhésion.
 
 4. La présente Convention sera ouverte du 1er avril 1983 jusqu’au 31 mars 1984
 inclus, à l’Office des Nations Unies à Genève, à la signature de tous les Etats et des
@@ -339,7 +337,8 @@ effets à partir de la fin de ladite période de douze mois.
 
 6
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 Art. 20
 
@@ -390,7 +389,7 @@ Procédure d’amendement de la présente Convention
 
 0.631.122
 
-Régime général
+Régime général douanier
 
 2. Tout amendement proposé à la présente Convention sera examiné par un Comité
 de gestion composé de toutes les Parties contractantes conformément au Règlement
@@ -421,26 +420,26 @@ présente Convention, en indiquant les propositions à examiner à cette confér
 pareil cas:
 i)
 
-Le Secrétaire général de l’Organisation des Nations Unies notifiera cette
-demande à toutes les Parties contractantes et les invitera à présenter, dans un
+le Secrétaire général de l’Organisation des Nations Unies notifiera cette demande à toutes les Parties contractantes et les invitera à présenter, dans un
 délai de trois mois, les observations que ces propositions appellent de leur
 part, ainsi que les autres propositions qu’elles voudraient voir examiner par
 la conférence;
 
 ii)
 
-Le Secrétaire général de l’Organisation des Nations Unies communiquera de
+le Secrétaire général de l’Organisation des Nations Unies communiquera de
 même à toutes les Parties contractantes le texte des autres propositions éventuelles et convoquera une conférence de révision si, dans un délai de six
 mois à dater de cette communication, le tiers au moins des Parties contractantes lui notifient leur assentiment à cette convocation;
 
-iii) Toutefois, si le Secrétaire général de l’Organisation des Nations Unies
-estime qu’une proposition de révision est assimilable à une proposition
+iii) toutefois, si le Secrétaire général de l’Organisation des Nations Unies estime
+qu’une proposition de révision est assimilable à une proposition
 d’amendement au sens du par. 1 de l’art. 22, il pourra, avec l’accord de la
 Partie contractante qui a fait la proposition, mettre en œuvre la procédure
 d’amendement prévue par l’art. 22 au lieu de la procédure de révision.
 8
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 Art. 25
 
@@ -452,25 +451,25 @@ Outre les notifications et communications prévues aux art. 23 et 24, le Secrét
 général de l’Organisation des Nations Unies notifiera à tous les Etats:
 a)
 
-Les signatures, ratifications, acceptations, approbations et adhésions au titre
+les signatures, ratifications, acceptations, approbations et adhésions au titre
 de l’art. 16;
 
 b)
 
-Les dates d’entrée en vigueur de la présente Convention conformément à
+les dates d’entrée en vigueur de la présente Convention conformément à
 l’art. 17;
 
 c)
 
-Les dénonciations au titre de l’art. 18;
+les dénonciations au titre de l’art. 18;
 
 d)
 
-L’extinction de la présente Convention au titre de l’art. 19;
+l’extinction de la présente Convention au titre de l’art. 19;
 
 e)
 
-Les réserves formulées au titre de l’art. 21.
+les réserves formulées au titre de l’art. 21.
 
 Art. 26
 
@@ -488,7 +487,7 @@ Fait à Genève, le 21 octobre 1982, en un seul original dont les textes anglais
 
 0.631.122
 
-Régime général
+Régime général douanier
 
 Annexe 1
 
@@ -533,9 +532,11 @@ affectera aux marchandises le régime douanier approprié.
 
 10
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 0.631.122
+
 Annexe 2
 
 Inspection médico-sanitaire
@@ -553,15 +554,15 @@ Chaque Partie contractante fera en sorte que des renseignements sur les points
 ci-après puissent être facilement obtenus par toute personne intéressée:
 –
 
-Les marchandises assujetties à une inspection médico-sanitaire,
+les marchandises assujetties à une inspection médico-sanitaire,
 
 –
 
-Les lieux où les marchandises en cause peuvent être présentées à l’inspection,
+les lieux où les marchandises en cause peuvent être présentées à l’inspection,
 
 –
 
-Les prescriptions légales et réglementaires relatives à l’inspection médicosanitaire ainsi que leurs procédures d’application générale.
+les prescriptions légales et réglementaires relatives à l’inspection médicosanitaire ainsi que leurs procédures d’application générale.
 
 Art. 3
 
@@ -577,8 +578,7 @@ donner lieu à contamination pendant leur transport.
 de réduire autant que possible les contrôles matériels des marchandises périssables
 en cours de route.
 4. Lorsque les marchandises doivent être stockées en l’attente des résultats de
-l’inspection médico-sanitaire, les services de contrôle compétents des Parties
-contractantes feront le nécessaire pour que ce dépôt soit effectué dans des conditions
+l’inspection médico-sanitaire, les services de contrôle compétents des Parties contractantes feront le nécessaire pour que ce dépôt soit effectué dans des conditions
 permettant la conservation des marchandises et avec le minimum de formalités
 douanières.
 Art. 4
@@ -594,7 +594,7 @@ transit pour autant qu’aucun risque de contamination ne soit à craindre.
 0.631.122
 Art. 5
 
-Régime général
+Régime général douanier
 
 Coopération
 
@@ -606,9 +606,11 @@ l’interception et les mesures prises en ce qui concerne les marchandises.
 
 12
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 0.631.122
+
 Annexe 3
 
 Inspection vétérinaire
@@ -635,19 +637,19 @@ Chaque Partie contractante fera en sorte que des renseignements sur les points
 ci-après puissent être facilement obtenus par toute personne intéressée:
 –
 
-Les marchandises assujetties à une inspection vétérinaire,
+les marchandises assujetties à une inspection vétérinaire,
 
 –
 
-Les lieux où les marchandises peuvent être présentées à l’inspection,
+les lieux où les marchandises peuvent être présentées à l’inspection,
 
 –
 
-Les maladies dont la déclaration est obligatoire,
+les maladies dont la déclaration est obligatoire,
 
 –
 
-Les prescriptions légales et réglementaires relatives à l’inspection vétérinaire
+les prescriptions légales et réglementaires relatives à l’inspection vétérinaire
 ainsi que leurs procédures d’application générale.
 
 Art. 4
@@ -657,30 +659,30 @@ Organisation des contrôles
 1. Les Parties contractantes s’efforceront:
 –
 
-D’établir, en tant que de besoin et où cela est possible, des installations
+d’établir, en tant que de besoin et où cela est possible, des installations
 appropriées pour l’inspection vétérinaire, correspondant aux exigences du
 trafic,
 
 –
 
-De faciliter la circulation des marchandises, notamment par la coordination
+de faciliter la circulation des marchandises, notamment par la coordination
 des horaires de travail des services vétérinaires et des services douaniers, et
 l’acceptation de l’exécution des formalités en dehors des horaires normaux,
 lorsque l’arrivée des marchandises a été annoncée au préalable.
 
 2. L’inspection des produits animaux pourra aussi s’effectuer en des points situés à
 l’intérieur du pays pour autant que, en raison des justifications produites et des
-moyens de transport utilisés, les produits ne puissent s’altérer ni donner lieu à
-contamination pendant leur transport.
-3. Dans le cadre des conventions en vigueur, les Parties contractantes s’efforceront
-de réduire autant que possible les contrôles matériels des marchandises périssables
-en cours de route.
+moyens de transport utilisés, les produits ne puissent s’altérer ni donner lieu à contamination pendant leur transport.
+
 13
 
 0.631.122
 
-Régime général
+Régime général douanier
 
+3. Dans le cadre des conventions en vigueur, les Parties contractantes s’efforceront
+de réduire autant que possible les contrôles matériels des marchandises périssables
+en cours de route.
 4. Lorsque les marchandises doivent être stockées en l’attente des résultats de
 l’inspection vétérinaire, les services de contrôle compétents des Parties contractantes
 feront le nécessaire pour que ce dépôt soit effectué avec le minimum de formalités
@@ -704,9 +706,11 @@ marchandises.
 
 14
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 0.631.122
+
 Annexe 4
 
 Inspection phytosanitaire
@@ -720,9 +724,9 @@ Art. 2
 
 Définitions
 
-L’inspection phytosanitaire définie à l’al. e) de l’article premier de la présente
-Convention s’étend également à l’inspection des moyens et des conditions de transport des végétaux et des produits végétaux. Elle peut comprendre également la
-mesure visant la conservation des espèces végétales menacées d’extinction.
+L’inspection phytosanitaire définie à l’al. e) de l’article premier de la présente Convention s’étend également à l’inspection des moyens et des conditions de transport
+des végétaux et des produits végétaux. Elle peut comprendre également la mesure
+visant la conservation des espèces végétales menacées d’extinction.
 Art. 3
 
 Informations
@@ -731,21 +735,21 @@ Chaque Partie contractante fera en sorte que des renseignements sur les points
 ci-après puissent être facilement obtenus par toute personne intéressée:
 –
 
-Les marchandises assujetties à des conditions phytosanitaires spéciales,
+les marchandises assujetties à des conditions phytosanitaires spéciales,
 
 –
 
-Les lieux où certains végétaux et produits végétaux peuvent être présentés à
+les lieux où certains végétaux et produits végétaux peuvent être présentés à
 l’inspection,
 
 –
 
-La liste des ennemis des végétaux et produits végétaux pour lesquels des
+la liste des ennemis des végétaux et produits végétaux pour lesquels des
 interdictions ou des restrictions sont en vigueur,
 
 –
 
-Les prescriptions légales et réglementaires relatives à l’inspection phytosanitaire ainsi que leurs procédures d’application générale.
+les prescriptions légales et réglementaires relatives à l’inspection phytosanitaire ainsi que leurs procédures d’application générale.
 
 Art. 4
 
@@ -754,13 +758,13 @@ Organisation des contrôles
 1. Les Parties contractantes s’efforceront:
 –
 
-D’établir, en tant que de besoin et où cela est possible, des installations
+d’établir, en tant que de besoin et où cela est possible, des installations
 appropriées pour l’inspection phytosanitaire, le stockage, la désinsectisation
 et la désinfection, correspondant aux exigences du trafic,
 
 –
 
-De faciliter la circulation des marchandises, notamment par la coordination
+de faciliter la circulation des marchandises, notamment par la coordination
 des horaires de travail des services phytosanitaires et des services douaniers,
 et l’acceptation de l’exécution, en dehors des horaires normaux, des formalités pour les marchandises périssables, lorsque l’arrivée de celles-ci a été
 annoncée au préalable.
@@ -768,14 +772,15 @@ annoncée au préalable.
 2. L’inspection phytosanitaire des végétaux et des produits végétaux pourra aussi
 s’effectuer en des points situés à l’intérieur du pays, pour autant que, en raison des
 justifications produites et des moyens de transport utilisés, les marchandises ne puissent donner lieu à infestation pendant leur transport.
-3. Dans le cadre des conventions en vigueur, les Parties contractantes s’efforceront
-de réduire autant que possible les contrôles matériels des végétaux et produits végétaux périssables en cours de route.
+
 15
 
 0.631.122
 
-Régime général
+Régime général douanier
 
+3. Dans le cadre des conventions en vigueur, les Parties contractantes s’efforceront
+de réduire autant que possible les contrôles matériels des végétaux et produits végétaux périssables en cours de route.
 4. Lorsque les marchandises doivent être stockées en l’attente des résultats de
 l’inspection phytosanitaire, les services de contrôle compétents des Parties contractantes feront le nécessaire pour que ce dépôt soit effectué avec le minimum de formalités douanières, dans des conditions permettant la sécurité de quarantaine et la
 conservation des marchandises.
@@ -799,9 +804,11 @@ motifs de l’interception et les mesures prises en ce qui concerne les marchand
 
 16
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 0.631.122
+
 Annexe 5
 
 Contrôle de la conformité aux normes techniques
@@ -820,17 +827,15 @@ Chaque Partie contractante fera en sorte que des renseignements sur les points
 ci-après puissent être facilement obtenus par toute personne intéressée:
 –
 
-Les normes qu’elle applique,
+les normes qu’elle applique,
 
 –
 
-Les lieux où les marchandises peuvent être présentées à l’inspection,
+les lieux où les marchandises peuvent être présentées à l’inspection,
 
 –
 
-Les prescriptions légales et réglementaires relatives au contrôle de la
-conformité aux normes techniques, ainsi que leurs procédures d’application
-générale.
+les prescriptions légales et réglementaires relatives au contrôle de la conformité aux normes techniques, ainsi que leurs procédures d’application générale.
 
 Art. 3
 
@@ -845,14 +850,15 @@ Organisation des contrôles
 1. Les Parties contractantes s’efforceront:
 –
 
-D’établir, en tant que de besoin et où cela est possible, des postes de contrôle
+d’établir, en tant que de besoin et où cela est possible, des postes de contrôle
 de conformité aux normes techniques correspondant aux exigences du trafic,
 
 –
 
-De faciliter la circulation des marchandises, notamment par la coordination
-des horaires de travail du service chargé du contrôle de conformité aux normes techniques et des services douaniers, et l’acceptation de l’exécution, en
-dehors des horaires normaux, des formalités pour les marchandises périssables, lorsque l’arrivée de celles-ci a été annoncée au préalable.
+de faciliter la circulation des marchandises, notamment par la coordination
+des horaires de travail du service chargé du contrôle de conformité aux
+normes techniques et des services douaniers, et l’acceptation de l’exécution,
+en dehors des horaires normaux, des formalités pour les marchandises périssables, lorsque l’arrivée de celles-ci a été annoncée au préalable.
 
 2. Le contrôle de conformité aux normes techniques pourra aussi s’effectuer en des
 points situés à l’intérieur du pays, pour autant que, en raison des justifications produites et des moyens de transport utilisés, les marchandises et tout particulièrement
@@ -864,7 +870,7 @@ de réduire autant que possible les contrôles matériels, en cours de route, de
 
 0.631.122
 
-Régime général
+Régime général douanier
 
 4. Les Parties contractantes organiseront le contrôle de conformité aux normes
 techniques en harmonisant, chaque fois que cela est possible, les procédures respectives du service responsable de ces contrôles et, le cas échéant, des services compétents pour les autres contrôles et inspections.
@@ -891,9 +897,11 @@ le service homologue du pays d’exportation dans les délais les plus brefs, en
 
 18
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 0.631.122
+
 Annexe 6
 
 Contrôle de la qualité
@@ -911,11 +919,11 @@ Chaque Partie contractante fera en sorte que des renseignements sur les points
 ci-après puissent être facilement obtenus par toute personne intéressée:
 –
 
-Les lieux où les marchandises peuvent être présentées à l’inspection,
+les lieux où les marchandises peuvent être présentées à l’inspection,
 
 –
 
-Les prescriptions légales et réglementaires relatives au contrôle de la qualité,
+les prescriptions légales et réglementaires relatives au contrôle de la qualité,
 ainsi que leurs procédures d’application générale.
 
 Art. 3
@@ -925,12 +933,12 @@ Organisation des contrôles
 1. Les Parties contractantes s’efforceront:
 –
 
-D’établir, en tant que de besoin et où cela est possible, des postes de contrôle
+d’établir, en tant que de besoin et où cela est possible, des postes de contrôle
 de la qualité, correspondant aux exigences du trafic,
 
 –
 
-De faciliter la circulation des marchandises, notamment par la coordination
+de faciliter la circulation des marchandises, notamment par la coordination
 des horaires de travail du service chargé du contrôle de la qualité et des services douaniers, et l’acceptation de l’exécution, en dehors des horaires normaux, des formalités pour les marchandises périssables, lorsque l’arrivée de
 celles-ci a été annoncée au préalable.
 
@@ -954,7 +962,7 @@ Les contrôles de qualité ne s’appliquent normalement pas aux marchandises en
 0.631.122
 Art. 5
 
-Régime général
+Régime général douanier
 
 Coopération
 
@@ -967,19 +975,20 @@ pays d’exportation dans les délais les plus brefs, en indiquant les motifs de
 
 20
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 0.631.122
+
 Annexe 7
 
-Règlement intérieur du Comité de gestion visé à l’art. 22
-de la présente Convention
+Règlement intérieur du Comité de gestion visé à l’art. 22 de la
+présente Convention
 Art. 1
 
 Membres
 
-Les membres du Comité de gestion sont les Parties contractantes à la présente
-Convention.
+Les membres du Comité de gestion sont les Parties contractantes à la présente Convention.
 Art. 2
 
 Observateurs
@@ -1004,13 +1013,13 @@ Le Secrétaire exécutif de la Commission économique pour l’Europe convoque l
 Comité:
 i)
 
-Deux ans après l’entrée en vigueur de la Convention;
+deux ans après l’entrée en vigueur de la Convention;
 
 ii)
 
-Par la suite, à une date fixée par le Comité, mais au moins tous les cinq ans;
+par la suite, à une date fixée par le Comité, mais au moins tous les cinq ans;
 
-iii) A la demande des administrations compétentes d’au moins cinq Etats qui
+iii) à la demande des administrations compétentes d’au moins cinq Etats qui
 sont Parties contractantes.
 Art. 5
 
@@ -1029,7 +1038,7 @@ pour rendre des décisions.
 0.631.122
 Art. 7
 
-Régime général
+Régime général douanier
 
 Décisions
 
@@ -1048,8 +1057,7 @@ cas de vote que d’un nombre de voix égal au total des voix attribuables à
 leurs Etats membres également Parties à la Convention. Dans ce dernier cas
 ces Etats membres n’exercent pas leur droit de vote.
 iv) Sous réserve des dispositions de l’al. v) ci-dessous, les propositions sont
-adoptées à la majorité simple des membres présents et votants selon les
-conditions définies aux al. ii) et iii) ci-dessus.
+adoptées à la majorité simple des membres présents et votants selon les conditions définies aux al. ii) et iii) ci-dessus.
 v)
 
 Art. 8
@@ -1069,9 +1077,11 @@ en décide autrement.
 
 22
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 0.631.122
+
 Annexe 82
 
 Facilitation du passage des frontières en transport
@@ -1100,9 +1110,10 @@ Art. 3
 
 Opérations de transport routier international
 
-1. Afin de faciliter le transport international de marchandises, les Parties contractantes doivent informer régulièrement toutes les parties engagées dans ce type de transport, de manière harmonisée et coordonnée, sur les formalités en vigueur ou prévues
-aux frontières pour les opérations de transport international routier, ainsi que sur
-l’état réel de la situation aux frontières.
+1. Afin de faciliter le transport international de marchandises, les Parties contractantes doivent informer régulièrement toutes les parties engagées dans ce type de
+transport, de manière harmonisée et coordonnée, sur les formalités en vigueur ou
+prévues aux frontières pour les opérations de transport international routier, ainsi que
+sur l’état réel de la situation aux frontières.
 2. Les Parties contractantes doivent s’efforcer de faire effectuer toutes les formalités
 nécessaires, dans la mesure du possible et non pas seulement pour le trafic de transit,
 aux lieux d’origine et de destination des marchandises transportées par route, de
@@ -1115,24 +1126,27 @@ i)
 
 2
 
-Prendre les mesures nécessaires pour réduire au minimum les délais
-d’attente des véhicules ATP transportant des denrées périssables ou des véhicules transportant des animaux vivants, entre le moment d’arrivée à la
-frontière et le moment où ils sont soumis aux contrôles réglementaires, administratifs, douaniers et sanitaires;
+prendre les mesures nécessaires pour réduire au minimum les délais d’attente
+des véhicules ATP transportant des denrées périssables ou des véhicules
+transportant des animaux vivants, entre le moment d’arrivée à la frontière et
 Introduite par la mod. en vigueur pour la Suisse depuis le 20 mai 2008 (RO 2008 4847).
 
 23
 
 0.631.122
+
+Régime général douanier
+
+le moment où ils sont soumis aux contrôles réglementaires, administratifs,
+douaniers et sanitaires;
 ii)
 
-Régime général
-
-Faire en sorte que les contrôles réglementaires requis visés à l’al. i) ci-dessus
+faire en sorte que les contrôles réglementaires requis visés à l’al. i) ci-dessus
 soient effectués aussi rapidement que possible;
 
-iii) Autoriser, dans la mesure du possible, le fonctionnement des systèmes de
-réfrigération nécessaires sur les véhicules transportant des denrées périssables pendant le franchissement de la frontière, à moins que cela ne soit impossible en raison des modalités de contrôle requises;
-iv) Coopérer, en particulier par l’échange préalable d’informations, avec leurs
+iii) autoriser, dans la mesure du possible, le fonctionnement des systèmes de réfrigération nécessaires sur les véhicules transportant des denrées périssables
+pendant le franchissement de la frontière, à moins que cela ne soit impossible en raison des modalités de contrôle requises;
+iv) coopérer, en particulier par l’échange préalable d’informations, avec leurs
 homologues des autres Parties contractantes, afin d’accélérer les formalités
 de passage des frontières pour les denrées périssables et les animaux vivants
 dans le cas où ces chargements doivent faire l’objet de contrôles sanitaires.
@@ -1148,37 +1162,37 @@ pertinents, de faciliter le franchissement des frontières aux véhicules routie
 acceptant le Certificat international de contrôle technique comme prévu dans
 l’Accord précité. Un modèle de certificat de contrôle technique conforme à l’Accord
 au 1er janvier 2004 est reproduit à l’appendice 1 de la présente annexe.
-2. Pour permettre d’identifier les véhicules ATP transportant des denrées périssables, les Parties contractantes peuvent utiliser les marques d’identification apposées
-sur le matériel en question et le certificat ou la plaque d’attestation ATP prévus dans
-l’Accord relatif aux transports internationaux de denrées périssables et aux engins
-spéciaux à utiliser pour ces transports (1970).
+2. Pour permettre d’identifier les véhicules ATP transportant des denrées périssables, les Parties contractantes peuvent utiliser les marques d’identification apposées sur le matériel en question et le certificat ou la plaque d’attestation ATP prévus
+dans l’Accord relatif aux transports internationaux de denrées périssables et aux
+engins spéciaux à utiliser pour ces transports (1970).
 Art. 5
 
 Certificat international de pesée de véhicule
 
 1. Afin d’accélérer le passage des frontières, les Parties contractantes, en conformité
 avec les lois et réglementations nationales et internationales applicables, devraient
-s’efforcer d’éviter les pesages répétés de véhicules aux points de passage des frontières en acceptant et en reconnaissant mutuellement le Certificat international de pesée
-de véhicule tel qu’il est présenté à l’appendice 2 de la présente annexe. Au cas où les
-Parties contractantes acceptent ce certificat, il ne doit pas être effectué d’autre pesage du véhicule sauf à des fins de contrôle par sondage ou de contrôle en cas
+s’efforcer d’éviter les pesages répétés de véhicules aux points de passage des frontières en acceptant et en reconnaissant mutuellement le Certificat international de
+pesée de véhicule tel qu’il est présenté à l’appendice 2 de la présente annexe. Au cas
+où les Parties contractantes acceptent ce certificat, il ne doit pas être effectué d’autre
+pesage du véhicule sauf à des fins de contrôle par sondage ou de contrôle en cas
 d’irrégularité suspectée. Les mesures de poids du véhicule dont le résultat est enregistré dans ces certificats doivent s’effectuer seulement dans le pays d’origine de
 l’opération de transport international. Ces résultats doivent être dûment enregistrés
 et certifiés dans ces certificats.
 2. Chaque Partie contractante acceptant le Certificat international de pesée de véhicule doit publier la liste de toutes les stations de pesage agréées selon les principes
 internationaux existant dans son pays, ainsi que toute modification à celle-ci. Cette
 liste ainsi que les modifications à celle-ci doivent être transmises au Secrétaire
-exécutif de la Commission économique des Nations Unies pour l’Europe pour
-
 24
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 0.631.122
 
+exécutif de la Commission économique des Nations Unies pour l’Europe pour
 distribution à chaque Partie contractante et aux organisations internationales visées à
 l’art. 2 de l’annexe 7 à la présente Convention.
-3. Les exigences minimales s’appliquant aux stations de pesage agréées, les principes de délivrance de leur agrément, les éléments principaux des méthodes de pesage
-à appliquer sont énoncés à l’appendice 2 de la présente annexe.
+3. Les exigences minimales s’appliquant aux stations de pesage agréées, les principes de délivrance de leur agrément, les éléments principaux des méthodes de
+pesage à appliquer sont énoncés à l’appendice 2 de la présente annexe.
 Art. 6
 
 Points de passage aux frontières
@@ -1188,25 +1202,26 @@ aux conditions minimales suivantes pour les points de passage des frontières ou
 au transport international de marchandises:
 i)
 
-Prévoir des installations permettant de procéder à des contrôles communs
+prévoir des installations permettant de procéder à des contrôles communs
 entre Etats limitrophes (système de l’arrêt unique), 24 heures sur 24, dans la
-mesure où les nécessités commerciales le justifient et dans le respect des règles de la circulation routière;
+mesure où les nécessités commerciales le justifient et dans le respect des
+règles de la circulation routière;
 
 ii)
 
-Aménager des voies de circulation séparées selon le type de transport, de
-part et d’autre de la frontière, afin de pouvoir traiter en priorité les véhicules
+aménager des voies de circulation séparées selon le type de transport, de part
+et d’autre de la frontière, afin de pouvoir traiter en priorité les véhicules
 ayant un titre de transit douanier international valable ou transportant des
 animaux vivants ou des denrées périssables;
 
-iii) Prévoir des zones d’arrêt à l’écart pour les contrôles inopinés des chargements et des véhicules;
-iv) Aménager des parcs de stationnement et des terminaux adéquats;
+iii) prévoir des zones d’arrêt à l’écart pour les contrôles inopinés des chargements et des véhicules;
+iv) aménager des parcs de stationnement et des terminaux adéquats;
 v)
 
-Mettre à la disposition des conducteurs des installations sanitaires, des lieux
+mettre à la disposition des conducteurs des installations sanitaires, des lieux
 de réunion et des moyens de télécommunication convenables;
 
-vi) Favoriser l’installation de commissionnaires de transport aux points de passage, dotés des installations nécessaires et offrant des services aux transporteurs à des prix concurrentiels.
+vi) favoriser l’installation de commissionnaires de transport aux points de passage, dotés des installations nécessaires et offrant des services aux transporteurs à des prix concurrentiels.
 Art. 7
 
 Rapports périodiques
@@ -1219,7 +1234,7 @@ tous les deux ans une enquête auprès des Parties contractantes sur les progrè
 
 0.631.122
 
-Régime général
+Régime général douanier
 
 Appendice 1 de l’annexe 8 à la Convention
 
@@ -1240,9 +1255,10 @@ la ou des Règles pertinentes annexées à l’Accord de Vienne de 1997 applicab
 2.
 
 Le Certificat international de contrôle technique doit contenir les renseignements indiqués plus loin. Il peut se présenter sous la forme d’un livret de
-format A6 (148 × 105 mm), à couverture verte et à pages intérieures blanches, ou d’une feuille de papier vert ou blanc de format A4 (210 × 297 mm)
-pliée au format A6 de manière telle que la section où apparaît le signe distinctif du pays ou l’emblème des Nations Unies forme le dessus du certificat
-plié.
+format A6 (148 × 105 mm), à couverture verte et à pages intérieures
+blanches, ou d’une feuille de papier vert ou blanc de format A4 (210 × 297
+mm) pliée au format A6 de manière telle que la section où apparaît le signe
+distinctif du pays ou l’emblème des Nations Unies forme le dessus du certificat plié.
 
 3.
 
@@ -1251,9 +1267,8 @@ la Partie contractante émettrice, en conservant la numérotation.
 
 4.
 
-Les procès-verbaux de contrôle technique utilisés par les Parties contractantes à l’Accord peuvent aussi être admis. Un modèle de ces procès-verbaux
-doit être communiqué au Secrétaire général de l’Organisation des Nations
-Unies pour l’information des Parties contractantes.
+Les procès-verbaux de contrôle technique utilisés par les Parties contractantes à l’Accord peuvent aussi être admis. Un modèle de ces procès-verbaux doit être communiqué au Secrétaire général de l’Organisation
+des Nations Unies pour l’information des Parties contractantes.
 
 5.
 
@@ -1261,7 +1276,8 @@ Les autorités compétentes sont seules habilitées à porter des indications ma
 
 Version au 1er janv. 2004.
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 0.631.122
 
@@ -1290,7 +1306,7 @@ Titre en français.
 
 0.631.122
 
-Régime général
+Régime général douanier
 
 Certificat international de contrôle technique
 1.
@@ -1349,7 +1365,8 @@ Si possible, autorité et État ayant autorisé la première immatriculation du 
 construction.
 Sceau ou cachet de l’autorité délivrant le certificat.
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 12.
 
@@ -1374,7 +1391,7 @@ Nom, adresse et pays du Centre de contrôle technique agréé par l’autorité 
 
 0.631.122
 
-Régime général
+Régime général douanier
 
 Appendice 2 de l’annexe 8 à la Convention
 
@@ -1409,14 +1426,12 @@ b)
 
 Les stations et instruments de pesage doivent être bien entretenus. Les instruments doivent être régulièrement contrôlés et scellés par les autorités
 compétentes responsables des poids et mesures. Ces instruments de pesage,
-leur taux d’erreur maximum admissible et leur utilisation doivent être
-conformes aux Recommandations établies par l’Organisation internationale
-de métrologie légale (OIML).
+leur taux d’erreur maximum admissible et leur utilisation doivent être conformes aux Recommandations établies par l’Organisation internationale de
+métrologie légale (OIML).
 
 c)
 
-Les stations de pesage doivent être équipées d’instruments de pesage
-conformes:
+Les stations de pesage doivent être équipées d’instruments de pesage conformes:
 – soit à la Recommandation R 76 de l’OIML «Instruments de pesage à
 fonctionnement non automatique», avec une précision de classe III ou
 mieux;
@@ -1425,7 +1440,8 @@ dynamique de véhicules routiers à fonctionnement automatique» avec
 une précision de classe II ou mieux; de plus grandes tolérances sont
 admises en cas de mesure de la charge par essieu.
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 0.631.122
 
@@ -1457,7 +1473,7 @@ suffisante et sera acceptée par les autorités nationales compétentes.
 
 0.631.122
 
-Régime général
+Régime général douanier
 
 CERTIFICAT INTERNATIONAL DE PESÉE DE VÉHICULE (CIPV)
 
@@ -1609,7 +1625,8 @@ oui
 
 non
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 0.631.122
 
@@ -1655,7 +1672,7 @@ Ce numéro de série correspond à celui qui figure au registre de la station de
 
 0.631.122
 
-Régime général
+Régime général douanier
 
 Certificat international de pesée de véhicule (CIPV)
 Base juridique
@@ -1689,8 +1706,8 @@ Sanctions
 L’exploitant ou le conducteur de véhicules routiers transportant des marchandises fera
 l’objet des sanctions prévues par la législation nationale en cas de fausse déclaration consignée sur le Certificat international de pesée de véhicule (CIPV).
 Lors de la détermination de la valeur légale de la ou des pesées, l’erreur possible doit être
-estimée pour chaque système de pesage. La valeur obtenue, qui comprend l’erreur intrinsèque du matériel de pesage et l’erreur imputable à des facteurs externes, doit être déduite du
-poids mesuré pour éviter qu’une surcharge éventuellement constatée ne soit en fait due à
+estimée pour chaque système de pesage. La valeur obtenue, qui comprend l’erreur intrinsèque du matériel de pesage et l’erreur imputable à des facteurs externes, doit être déduite
+du poids mesuré pour éviter qu’une surcharge éventuellement constatée ne soit en fait due à
 l’imprécision du matériel et/ou à la méthode de pesage utilisée.
 En conséquence, il ne pourra être infligé d’amende au transporteur utilisant ce certificat que
 si les résultats de la ou des pesées portés sur le Certificat, minorés de l’erreur maximale
@@ -1700,7 +1717,8 @@ possible de pesée (c’est-à-dire 2 % ou 800 kg dans le cas d’un véhicule d
 
 0.631.122
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 Annexe au certificat international de pesée de véhicule (CIPV)
 Croquis représentant les types de véhicule mentionnés à la rubrique no 7.1 du CIPV
@@ -1761,7 +1779,7 @@ A5
 
 No
 
-Régime général
+Régime général douanier
 
 Véhicules routiers de transport
 de marchandises
@@ -1826,7 +1844,8 @@ A2C1
 
 A3C1
 
-Harmonisation des contrôles des marchandises aux frontières
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 No
 
@@ -1901,7 +1920,7 @@ AnSn
 
 0.631.122
 
-Régime général
+Régime général douanier
 
 Annexe 910
 
@@ -1942,22 +1961,23 @@ dans les gares frontière (d’échange), dans l’exercice de leurs fonctions, 
 la frontière de l’Etat en utilisant des documents établis par les Parties contractantes
 pour leurs ressortissants.
 
+Art. 4
+
+Prescriptions relatives aux gares frontière (d’échange)
+
+Afin de rationaliser et d’accélérer les formalités à accomplir dans les gares frontière
+(d’échange), les Parties contractantes doivent satisfaire aux conditions minimales
 10
 
 38
 
 Introduite par la mod. en vigueur pour la Suisse depuis le 30 nov. 2011 (RO 2011 5049).
 
-Harmonisation des contrôles des marchandises aux frontières
-
-Art. 4
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 0.631.122
 
-Prescriptions relatives aux gares frontière (d’échange)
-
-Afin de rationaliser et d’accélérer les formalités à accomplir dans les gares frontière
-(d’échange), les Parties contractantes doivent satisfaire aux conditions minimales
 suivantes pour les gares frontière (d’échange) ouvertes au transport international de
 marchandises par chemin de fer:
 (i)
@@ -1982,8 +2002,10 @@ dans les gares frontière (d’échange), en nombre suffisant compte tenu du
 volume du trafic de marchandises concerné;
 (vii) les gares frontière (d’échange) sont dotées des équipements, installations,
 systèmes informatiques et moyens de télécommunication permettant, avant
-l’arrivée du matériel roulant à la frontière, de recevoir et d’utiliser les données relatives à l’agrément technique et aux inspections techniques du matériel roulant effectuées par les autorités et les chemins de fer dans le cadre de
-leurs compétences respectives, à moins que les Parties contractantes ne mettent en œuvre d’autres arrangements en vue d’assurer ces fonctions.
+l’arrivée du matériel roulant à la frontière, de recevoir et d’utiliser les
+données relatives à l’agrément technique et aux inspections techniques du
+matériel roulant effectuées par les autorités et les chemins de fer dans le cadre de leurs compétences respectives, à moins que les Parties contractantes ne
+mettent en œuvre d’autres arrangements en vue d’assurer ces fonctions.
 Art. 5
 
 Coopération entre pays voisins dans les gares frontière (d’échange)
@@ -1992,18 +2014,18 @@ Conformément aux dispositions de l’art. 7 de la Convention, les Parties contr
 conteneurs, des semi-remorques aptes au ferroutage et des marchandises transportées, ainsi que pour le traitement des documents de transport et des documents
 d’accompagnement, et elles s’efforcent de mettre en place toutes les formes
 d’inspections communes sur la base d’accords bilatéraux.
-
-39
-
-0.631.122
 Art. 6
-
-Régime général
 
 Contrôles
 
 Les Parties contractantes:
+
+39
+
+0.631.122
 (i)
+
+Régime général douanier
 
 établissent un mécanisme de reconnaissance réciproque des contrôles de tous
 types portant sur le matériel roulant, les conteneurs, les semi-remorques
@@ -2043,16 +2065,16 @@ pays importateurs et de transit.
 2. Dans leurs relations, les Parties contractantes s’efforcent de réduire le recours aux
 documents sur support papier et de simplifier les procédures en matière de documentation, en utilisant des systèmes électroniques pour l’échange des informations
 figurant dans les lettres de voiture ferroviaires et les déclarations en douane accompagnant les marchandises, établies conformément à leurs législations respectives.
+3. Les Parties contractantes s’efforcent de communiquer à l’avance aux autorités
+douanières les informations relatives aux marchandises acheminées jusqu’aux gares
+frontière (d’échange), figurant dans les lettres de voiture ferroviaires et les déclara40
 
-40
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 0.631.122
 
-Harmonisation des contrôles des marchandises aux frontières
-
-3. Les Parties contractantes s’efforcent de communiquer à l’avance aux autorités
-douanières les informations relatives aux marchandises acheminées jusqu’aux gares
-frontière (d’échange), figurant dans les lettres de voiture ferroviaires et les déclarations en douane. Le format, les modalités et les délais de fourniture de ces informations sont déterminés par les Parties contractantes.
+tions en douane. Le format, les modalités et les délais de fourniture de ces informations sont déterminés par les Parties contractantes.
 Art. 9
 
 Utilisation de la lettre de voiture ferroviaire CIM/SMGS
@@ -2061,15 +2083,19 @@ Les Parties contractantes peuvent utiliser, à la place des documents de transpo
 actuellement prévus dans les traités internationaux, la lettre de voiture ferroviaire
 CIM/SMGS qui pourrait également être un document douanier.
 
-Champ d’application le 7 août 201211
+41
+
+0.631.122
+
+Régime général douanier
+
+Champ d’application le 24 février 201511
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Afrique du Sud*
 Albanie
@@ -2095,52 +2121,104 @@ Hongrie*
 Iran*
 Irlande
 Italie
+Jordanie
+Kazakhstan
+Kirghizistan
+Laos
+Lesotho
+Lettonie
+Libéria
+Lituanie
+Luxembourg
+Macédoine
+Maroc
+Moldova
+Mongolie
+Monténégro
 
 24 février
-1987 A
-28 décembre 2004 A
+28 décembre
 12 juin
-1987
-8 décembre 1993 A
+8 décembre
 22 juillet
-1987 A
 8 mai
-2000 A
 5 avril
-1993 A
 12 juin
-1987
-1er septembre 1993 S
+1er septembre
 27 février
-1998 A
 1er juillet
-2002 A
 20 mai
-1994 S
 15 avril
-1992 A
 12 juin
-1987
 2 juillet
-1984 A
 4 mars
-1996 A
 8 août
-1985 A
 12 juin
-1987
 2 juin
-1999 A
 12 juin
-1987
 26 janvier
-1984
 18 mai
+12 juin
+12 juin
+13 novembre
+25 janvier
+2 avril
+29 septembre
+30 mars
+18 décembre
+16 septembre
+7 décembre
+12 juin
+20 décembre
+25 septembre
+3 décembre
+2 novembre
+23 octobre
+
+11
+
+42
+
+Entrée en vigueur
+
+1987 A
+2004 A
+1987
+1993 A
+1987 A
+2000 A
+1993 A
+1987
+1993 S
+1998 A
+2002 A
+1994 S
+1992 A
+1987
+1984 A
+1996 A
+1985 A
+1987
+1999 A
+1987
+1984
 2010 A
-12 juin
 1987
-12 juin
 1987
+2008 A
+2005 A
+1998 A
+2008 A
+1988 A
+2003 A
+2005 A
+1995 A
+1987
+1999 S
+2012 A
+2008 A
+2007 A
+2006 S
 
 24 mai
 28 mars
@@ -2166,8 +2244,20 @@ Italie
 18 août
 12 septembre
 12 septembre
-
-11
+13 février
+25 avril
+2 juillet
+29 décembre
+30 juin
+18 mars
+16 décembre
+7 mars
+12 septembre
+17 novembre
+25 décembre
+3 mars
+2 février
+3 juin
 
 1987
 2005
@@ -2193,16 +2283,30 @@ Italie
 2010
 1987
 1987
+2009
+2005
+1998
+2008
+1988
+2004
+2005
+1996
+1987
+1991
+2012
+2009
+2008
+2006
 
-RO 1986 764, 1987 1016, 1989 314, 2004 3609, 2007 1405, 2009 7105 et 2012 4383.
+RO 1986 764, 1987 1016, 1989 314, 2004 3609, 2007 1405, 2009 7105, 2012 4383,
+2015 759.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-41
+Harmonisation des contrôles des marchandises aux frontières.
+Conv. internationale
 
 0.631.122
-
-Régime général
 
 Etats parties
 
@@ -2211,19 +2315,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Jordanie
-Kazakhstan
-Kirghizistan
-Laos
-Lesotho
-Lettonie
-Libéria
-Lituanie
-Luxembourg
-Macédoine
-Moldova
-Mongolie
-Monténégro
 Norvège
 Ouzbékistan
 Pays-Bas a
@@ -2251,77 +2342,30 @@ Slovaquie
 Slovénie
 Suède
 Suisse*
+Tadjikistan
+Tunisie
+Turquie*
+Ukraine
+Union européenne
 
-13 novembre
-25 janvier
-2 avril
-29 septembre
-30 mars
-18 décembre
-16 septembre
-7 décembre
-12 juin
-20 décembre
-3 décembre
-2 novembre
-23 octobre
 10 juillet
 27 novembre
 12 juin
 12 juin
 12 juin
 
-2008 A
-2005 A
-1998 A
-2008 A
-1988 A
-2003 A
-2005 A
-1995 A
-1987
-1999 S
-2008 A
-2007 A
-2006 S
 1985 A
 1996 A
 1987
 1987
 1987
 
-13 février
-25 avril
-2 juillet
-29 décembre
-30 juin
-18 mars
-16 décembre
-7 mars
-12 septembre
-17 novembre
-3 mars
-2 février
-3 juin
 15 octobre
 27 février
 12 septembre
 12 septembre
 12 septembre
 
-2009
-2005
-1998
-2008
-1988
-2004
-2005
-1996
-1987
-1991
-2009
-2008
-2006
 1985
 1997
 1987
@@ -2387,6 +2431,11 @@ Suisse*
 6 juillet
 15 juillet
 21 janvier
+28 décembre
+11 mars
+21 mars
+12 septembre
+12 juin
 
 1987
 1986 S
@@ -2395,6 +2444,11 @@ Suisse*
 1992 S
 1985 A
 1986
+2011 A
+2009 A
+2006 A
+2003 A
+1987
 
 12 septembre
 28 avril
@@ -2403,6 +2457,11 @@ Suisse*
 25 juin
 15 octobre
 21 avril
+28 mars
+11 juin
+21 juin
+12 décembre
+12 septembre
 
 1987
 1986
@@ -2411,64 +2470,30 @@ Suisse*
 1991
 1985
 1986
-
-42
-
-Entrée en vigueur
-
-Harmonisation des contrôles des marchandises aux frontières
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Tadjikistan
-Tunisie
-Turquie*
-Ukraine
-Union européenne
-
-28 décembre
-11 mars
-21 mars
-12 septembre
-12 juin
-
-*
-
-a
-
-0.631.122
-
-Entrée en vigueur
-
-2011 A
-2009 A
-2006 A
-2003 A
-1987
-
-28 mars
-11 juin
-21 juin
-12 décembre
-12 septembre
-
 2012
 2009
 2006
 2003
 1987
 
+*
+
+a
+
+Entrée en vigueur
+
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
 des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
+
+43
+
+0.631.122
+
+Régime général douanier
 
 Réserves et déclarations
 Suisse
@@ -2476,12 +2501,6 @@ La convention s’applique également à la Principauté de Liechtenstein aussi 
 
 12
 
-RS 0.631.112.514
-
-43
-
-0.631.122
-
 44
 
-Régime général
+RS 0.631.112.514
