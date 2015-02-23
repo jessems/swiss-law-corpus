@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordinanza delll'USAV del 21 ottobre 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina africana da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2014-10-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20141022/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20141022-it-pdf-a.pdf"
+version: "2015-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20150224/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20150224-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dellʼUSAV
 che istituisce provvedimenti per prevenire lʼintroduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 21 ottobre 2014 (Stato 22 ottobre 2014)
+del 21 ottobre 2014 (Stato 24 febbraio 2015)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto lʼarticolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -161,29 +161,25 @@ La presente ordinanza entra in vigore il 22 ottobre 2014.
 
 Produzione agricola
 
-Allegato
-(art. 2 cpv. 1 e 2, art. 3, art. 4, 5 cpv. 1, 6 cpv. 1, art. 7)
+Allegato8
+(art. 2 cpv. 1, 3, 4 cpv. 1 e 2, 5 cpv. 1, 6 cpv. 1, 7 cpv. 1 e 2)
 
 Stati membri e zone interessate
 1
 1.1
 
-Rischio riconducibile a un’eventuale prossimità
-alla popolazione di suini selvatici infetta dalla peste suina
-africana
+Rischio riconducibile a un’eventuale prossimità alla popolazione
+di suini selvatici infetta dalla peste suina africana
 Estonia
 
 Le seguenti zone in Estonia:
+–
+
+8
 
 4
 
-–
-
 la contea (maakond) di Põlvamaa;
-
-–
-
-la contea (maakond) di Võrumaa;
 
 –
 
@@ -216,6 +212,14 @@ il comune (vald) di Kõpu;
 –
 
 il comune (vald) di Laekvere;
+
+–
+
+il comune (vald) di Lasva;
+
+–
+
+il comune (vald) di Meremäe;
 
 –
 
@@ -269,6 +273,12 @@ il comune (vald) di Surju;
 
 il comune (vald) di Suure-Jaani;
 
+Aggiornato dal n. I dellʼO dellʼUSAV del 23 feb. 2015, in vigore dal 24 feb. 2015
+(RU 2015 677).
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
+
 –
 
 il comune (vald) di Tahkuranna;
@@ -279,10 +289,11 @@ il comune (vald) di Torma;
 
 –
 
-il comune (vald) di Viiratsi;
+il comune (vald) di Vastseliina;
 
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
+–
+
+il comune (vald) di Viiratsi;
 
 –
 
@@ -291,6 +302,14 @@ il comune (vald) di Vinni;
 –
 
 il comune (vald) di Viru-Nigula;
+
+–
+
+il comune (vald) di Võru;
+
+–
+
+la città (linn) di Võru;
 
 –
 
@@ -317,7 +336,8 @@ il comune (novads) di Alojas;
 
 –
 
-il comune (novads) di Alūksnes;
+nel comune (novads) di Alūksnes, le frazioni (pagasti) di Ilzenes, Zeltiņu,
+Kalncempju, Annas, Malienas, Jaunannas, Mālupes e Liepnas;
 
 –
 
@@ -325,7 +345,7 @@ il comune (novads) di Amatas;
 
 –
 
-il comune (novads) di Apes;
+nel comune (novads) di Apes, la frazione (pagasts) di Virešu;
 
 –
 
@@ -383,6 +403,9 @@ il comune (novads) di Līgatnes;
 
 il comune (novads) di Limbažu;
 
+5
+
+916.443.107
 –
 
 il comune (novads) di Mālpils;
@@ -410,9 +433,7 @@ il comune (novads) di Priekuļu;
 –
 
 il comune (novads) di Raunas;
-5
 
-916.443.107
 –
 
 il comune (novads) di Ropažu;
@@ -477,67 +498,61 @@ Le seguenti zone in Lituania:
 
 –
 
-il comune distrettuale (rajono savivaldybe) di Biržai;
+nel comune distrettuale (rajono savivaldybė) di Kėdainiai, i comuni (seniūnija) di Josvainių, Pernaravos, Krakių, Kėdainių miesto, Dotnuvos, Gudžiūnų
+e Surviliškio;
 
 –
 
-il comune distrettuale (rajono savivaldybe) di Jonava;
+nel comune distrettuale (rajono savivaldybė) di Panevežys, i comuni
+(seniūnija) di Krekenavos, Upytės, Velžio, Miežiškių, Karsakiškio, Naujamiesčio, Paįstrio, Panevėžio e Smilgių;
 
 –
 
-il comune distrettuale (rajono savivaldybe) di Kaišiadorys;
+nel comune distrettuale (rajono savivaldybė) di Radviliškis, i comuni
+(seniūnija) di Skėmių e Sidabravo;
 
 –
 
-il comune distrettuale (rajono savivaldybe) di Kaunas;
+il comune (miesto savivaldybė) di Kaunas;
 
 –
 
-il comune distrettuale (rajono savivaldybe) di Kedainiai;
+il comune (miesto savivaldybė) di Panevežys;
 
 –
 
-il comune distrettuale (rajono savivaldybe) di Panevežys;
+il comune distrettuale (rajono savivaldybė) di Kaišiadorys;
 
 –
 
-il comune distrettuale (rajono savivaldybe) di Pasvalys;
-
-–
-
-il comune distrettuale (rajono savivaldybe) di Prienai;
-
-–
-
-il comune (savivaldybe) di Birštonas;
-
-–
-
-il comune (savivaldybe) di Kazlu Ruda;
-
-–
-
-il comune (savivaldybe) di Marijampole;
-
-–
-
-il comune (savivaldybe) di Kalvarija;
-
-–
-
-il comune (miesto savivaldybe) di Kaunas;
-
-–
-
-il comune (miesto savivaldybe) di Panevežys;
-
-–
-
-il comune distrettuale (rajono savivaldybe) di Kupiškis, nei sottodistretti
-(seniūnija) di Alizava, Kupiškis, Noriūnai e Subačius.
+il comune distrettuale (rajono savivaldybė) di Kaunas;
 
 Provvedimenti per prevenire lʼintroduzione della peste suina africana
 da taluni Stati membri dell’UE. O dellʼUSAV
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Pasvalys;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Prienai;
+
+–
+
+il comune (savivaldybė) di Birštonas;
+
+–
+
+il comune (savivaldybė) di Kalvarija;
+
+–
+
+il comune (savivaldybė) di Kazlu Ruda;
+
+–
+
+il comune (savivaldybė) di Marijampole.
 
 1.4
 
@@ -604,11 +619,17 @@ il comune (gminy) di Rutki nella provincia (powiat) di Zambrow;
 i comuni (gminy) di Kobylin-Borzymy, Kulesze Kościelne, Sokoły,Wysokie
 Mazowieckie, con la città di Wysokie Mazowieckie, Nowe Piekuty, Szepietowo, Klukowo e Ciechanowiec nella provincia (powiat) di Wysokie Mazowieckie.
 
+7
+
+916.443.107
+
 2
 2.1
 
-Rischio riconducibile alla popolazione di suini selvatici infetta
-dal virus della peste suina africana
+Produzione agricola
+
+Rischio riconducibile alla presenza del virus della peste
+suina africana nella popolazione di suini selvatici
 Estonia
 
 Le seguenti zone in Estonia:
@@ -632,27 +653,67 @@ il comune (vald) di Halliste;
 
 il comune (vald) di Karksi;
 
-7
-
-916.443.107
 –
 
 il comune (vald) di Paistu;
 
 –
 
-il comune (vald) di Tarvastu.
+il comune (vald) di Tarvastu;
+
+–
+
+il comune (vald) di Antsla;
+
+–
+
+il comune (vald) di Mõniste;
+
+–
+
+il comune (vald) di Varstu;
+
+–
+
+il comune (vald) di Rõuge;
+
+–
+
+il comune (vald) di Sõmerpalu;
+
+–
+
+il comune (vald) di Haanja;
+
+–
+
+il comune (vald) di Misso;
+
+–
+
+il comune (vald) di Urvaste.
 
 2.2
-
-Produzione agricola
 
 Lettonia
 
 Le seguenti zone in Lettonia:
+
+8
+
 –
 
 il comune (novads) di Aknīstes;
+
+–
+
+nel comune (novads) di Alūksnes, le frazioni (pagasti) di Veclaicenes,
+Jaunlaicenes, Ziemeru, Alsviķu, Mārkalnes, Jaunalūksnes e Pededzes;
+
+–
+
+nel comune (novads) di Apes, le frazioni (pagasti) di Gaujienas, Trapenes e
+Apes;
 
 –
 
@@ -686,6 +747,9 @@ il comune (novads) di Krustpils;
 
 il comune (novads) di Līvānu;
 
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
+
 –
 
 il comune (novads) di Lubānas;
@@ -704,11 +768,30 @@ il comune (novads) di Varakļānu.
 
 2.3
 
+916.443.107
+
 Lituania
 
 Le seguenti zone in Lituania:
+–
 
-8
+nel comune distrettuale (rajono savivaldybe) di Anykščiai, i comuni
+(seniūnija) di Andrioniškis, Anykščiai, Debeikiai, Kavarskas, Kurkliai,
+Skiemonys, Traupis, Troškūnai, Viešintos e la parte di Svėdasai situata a sud
+della strada n. 118;
+
+–
+
+nel comune distrettuale (rajono savivaldybė) di Kėdainiai, i comuni (seniūnija) di Pelėdnagių, Vilainių, Truskavos e Šėtos;
+
+–
+
+nel comune distrettuale (rajono savivaldybė) di Kupiškis, i comuni (seniūnija) di Alizava, Kupiškis, Noriūnai e Subačius;
+
+–
+
+nel comune distrettuale (rajono savivaldybė) di Panevėžys, i comuni
+(seniūnija) di Ramygalos, Vadoklių e Raguvos;
 
 –
 
@@ -716,42 +799,41 @@ la contea (apskritis) di Alytus;
 
 –
 
-il comune distrettuale (rajono savivaldybe) di Šalcininkai;
+il comune (miesto savivaldybė) di Vilnius;
 
 –
 
-il comune distrettuale (rajono savivaldybe) di Širvintos;
+il comune distrettuale (rajono savivaldybė) di Biržai;
 
 –
 
-il comune distrettuale (rajono savivaldybe) di Trakai;
+il comune distrettuale (rajono savivaldybė) di Jonava;
 
 –
 
-il comune distrettuale (rajono savivaldybe) di Ukmerge;
+il comune distrettuale (rajono savivaldybė) di Šalcininkai;
 
 –
 
-il comune distrettuale (rajono savivaldybe) di Vilnius;
+il comune distrettuale (rajono savivaldybė) di Širvintos;
 
 –
 
-il comune (savivaldybe) di Elektrenai;
+il comune distrettuale (rajono savivaldybė) di Trakai;
 
 –
 
-il comune (miesto savivaldybe) di Vilnius;
+il comune distrettuale (rajono savivaldybė) di Ukmerge;
 
 –
 
-nel comune distrettuale (rajono savivaldybe) di Anykščiai, il distretto (seniūnija) di Andrioniškis, Anykščiai, Debeikiai, Kavarskas, Kurkliai, Skiemonys, Traupis, Troškūnai, Viešintos e la parte di Svėdasai situata a sud della strada n. 118.
+il comune distrettuale (rajono savivaldybė) di Vilnius;
 
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
+–
+
+il comune (savivaldybė) di Elektrenai.
 
 2.4
-
-916.443.107
 
 Polonia
 
@@ -765,6 +847,9 @@ i comuni (gminy) di Giby e Sejny, con la città di Sejny, nella provincia (powia
 
 i comuni (gminy) di Lipsk e Płaska nella provincia (powiat) di Augustów;
 
+9
+
+916.443.107
 –
 
 i comuni (gminy) di Czarna Białostocka, Gródek, Supraśl, Wasilków e Michałowo nella provincia (powiat) di Białystok;
@@ -858,9 +943,7 @@ il comune (novads) di Viļānu;
 –
 
 il comune (novads) di Zilupes;
-9
 
-916.443.107
 –
 
 la città (republikas pilsēta) di Daugavpils;
@@ -871,17 +954,22 @@ la città (republikas pilsēta) di Rēzekne.
 
 3.2
 
-Produzione agricola
-
 Lituania
 
 Le seguenti zone in Lituania:
+–
+10
+
+Produzione agricola
+
+il comune distrettuale (rajono savivaldybe) di Ignalina;
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
 
 4
 
-–
-
-il comune distrettuale (rajono savivaldybe) di Ignalina;
+916.443.107
 
 –
 
@@ -923,4 +1011,10 @@ infetta da tale virus: zone dove la malattia è endemica
 Le seguenti zone in Italia:
 tutto il territorio della Sardegna.
 
-10
+11
+
+916.443.107
+
+12
+
+Produzione agricola

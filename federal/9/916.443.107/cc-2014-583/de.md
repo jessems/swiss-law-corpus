@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Verordnung des BLV vom 21. Oktober 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2014-10-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20141022/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20141022-de-pdf-a.pdf"
+version: "2015-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20150224/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20150224-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 21. Oktober 2014 (Stand am 22. Oktober 2014)
+vom 21. Oktober 2014 (Stand am 24. Februar 2015)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes vom
@@ -175,8 +175,8 @@ Siehe Fussnote zu Art. 2 Abs. 2.
 
 Landwirtschaftliche Produktion
 
-Anhang
-(Art. 2 Abs. 1 und 2, Art. 3, 4, 5 Abs. 1, 6 Abs. 1, Art. 7)
+Anhang8
+(Art. 2 Abs. 1, 3, 4 Abs. 1 und 2, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 2)
 
 Betroffene Mitgliedstaaten und Gebiete
 1
@@ -188,15 +188,13 @@ Estland
 
 Die folgenden Gebiete in Estland:
 
+8
+
 4
 
 –
 
 Põlvamaa maakond;
-
-–
-
-Võrumaa maakond;
 
 –
 
@@ -229,6 +227,14 @@ Kõpu vald;
 –
 
 Laekvere vald;
+
+–
+
+Lasva vald;
+
+–
+
+Meremäe vald;
 
 –
 
@@ -282,6 +288,12 @@ Surju vald;
 
 Suure-Jaani vald;
 
+Bereinigt gemäss Ziff. I der V des BLV vom 23. Febr. 2015, in Kraft seit 24. Febr. 2015
+(AS 2015 677).
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
 –
 
 Tahkuranna vald;
@@ -292,10 +304,11 @@ Torma vald;
 
 –
 
-Viiratsi vald;
+Vastseliina vald;
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+–
+
+Viiratsi vald;
 
 –
 
@@ -304,6 +317,14 @@ Vinni vald;
 –
 
 Viru-Nigula vald;
+
+–
+
+Võru vald;
+
+–
+
+Võru linn;
 
 –
 
@@ -330,7 +351,8 @@ Alojas novads;
 
 –
 
-Alūksnes novads;
+im Alūksnes novads die pagasti Ilzenes, Zeltiņu, Kalncempju, Annas,
+Malienas, Jaunannas, Mālupes und Liepnas;
 
 –
 
@@ -338,7 +360,7 @@ Amatas novads;
 
 –
 
-Apes novads;
+im Apes novads die pagasts Virešu;
 
 –
 
@@ -396,6 +418,9 @@ Līgatnes novads;
 
 Limbažu novads;
 
+5
+
+916.443.107
 –
 
 Mālpils novads;
@@ -423,9 +448,7 @@ Priekuļu novads;
 –
 
 Raunas novads;
-5
 
-916.443.107
 –
 
 Ropažu novads;
@@ -490,67 +513,60 @@ Die folgenden Gebiete in Litauen:
 
 –
 
-Biržai rajono savivaldybe;
+im Kėdainiai rajono savivaldybė die seniūnija Josvainių, Pernaravos, Krakių,
+Kėdainių miesto, Dotnuvos, Gudžiūnų und Surviliškio;
 
 –
 
-Jonava rajono savivaldybe;
+im Panevežys rajono savivaldybė die seniūnija Krekenavos, Upytės, Velžio,
+Miežiškių, Karsakiškio, Naujamiesčio, Paįstrio, Panevėžio und Smilgių;
 
 –
 
-Kaišiadorys rajono savivaldybe;
+im Radviliškis rajono savivaldybė die seniūnija Skėmių und Sidabravo;
 
 –
 
-Kaunas rajono savivaldybe;
+Kaunas miesto savivaldybė;
 
 –
 
-Kedainiai rajono savivaldybe;
+Panevežys miesto savivaldybė;
 
 –
 
-Panevežys rajono savivaldybe;
+Kaišiadorys rajono savivaldybė;
 
 –
 
-Pasvalys rajono savivaldybe;
+Kaunas rajono savivaldybė;
 
 –
 
-Prienai rajono savivaldybe;
+Pasvalys rajono savivaldybė;
 
 –
 
-Birštonas savivaldybe;
-
-–
-
-Kazlu Ruda savivaldybe;
-
-–
-
-Marijampole savivaldybe;
-
-–
-
-Kalvarija savivaldybe;
-
-–
-
-Kaunas miesto savivaldybe;
-
-–
-
-Panevežys miesto savivaldybe;
-
-–
-
-Im Kupiškis rajono savivaldybe, die seniūnijos Alizava, Kupiškis, Noriūnai
-und Subačius.
+Prienai rajono savivaldybė;
 
 Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
 Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
+–
+
+Birštonas savivaldybė;
+
+–
+
+Kalvarija savivaldybė;
+
+–
+
+Kazlu Ruda savivaldybė;
+
+–
+
+Marijampole savivaldybė.
 
 1.4
 
@@ -635,7 +651,9 @@ Valgamaa maakond;
 –
 
 Abja vald;
+7
 
+916.443.107
 –
 
 Halliste vald;
@@ -650,11 +668,39 @@ Paistu vald;
 
 –
 
-Tarvastu vald.
+Tarvastu vald;
 
-7
+–
 
-916.443.107
+Antsla vald;
+
+–
+
+Mõniste vald;
+
+–
+
+Varstu vald;
+
+–
+
+Rõuge vald;
+
+–
+
+Sõmerpalu vald;
+
+–
+
+Haanja vald;
+
+–
+
+Misso vald;
+
+–
+
+Urvaste vald.
 
 2.2
 
@@ -666,6 +712,15 @@ Die folgenden Gebiete in Lettland:
 –
 
 Aknīstes novads;
+
+–
+
+im Alūksnes novads die pagasti Veclaicenes, Jaunlaicenes, Ziemeru,
+Alsviķu, Mārkalnes, Jaunalūksnes und Pededzes;
+
+–
+
+im Apes novads die pagasti Gaujienas, Trapenes und Apes;
 
 –
 
@@ -720,8 +775,32 @@ Varakļānu novads.
 Litauen
 
 Die folgenden Gebiete in Litauen:
-
 8
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
+916.443.107
+
+–
+
+im Anykščiai rajono savivaldybe, die seniūnijos Andrioniškis, Anykščiai,
+Debeikiai, Kavarskas, Kurkliai, Skiemonys, Traupis, Troškūnai und Viešintos sowie der Teil von Svėdasai, der südlich der Strasse Nr. 118 liegt.
+
+–
+
+im Kėdainiai rajono savivaldybė die seniūnija Pelėdnagių, Vilainių,
+Truskavos und Šėtos;
+
+–
+
+im Kupiškis rajono savivaldybė die seniūnija Alizava, Kupiškis, Noriūnai
+und Subačius;
+
+–
+
+im Panevėžys rajono savivaldybė die seniūnija Ramygalos, Vadoklių und
+Raguvos;
 
 –
 
@@ -729,43 +808,41 @@ Alytus apskritis;
 
 –
 
-Šalcininkai rajono savivaldybe;
+Vilnius miesto savivaldybė;
 
 –
 
-Širvintos rajono savivaldybe;
+Biržai rajono savivaldybė;
 
 –
 
-Trakai rajono savivaldybe;
+Jonava rajono savivaldybė;
 
 –
 
-Ukmerge rajono savivaldybe;
+Šalcininkai rajono savivaldybė;
 
 –
 
-Vilnius rajono savivaldybe;
+Širvintos rajono savivaldybė;
 
 –
 
-Elektrenai savivaldybe;
+Trakai rajono savivaldybė;
 
 –
 
-Vilnius miesto savivaldybe;
+Ukmerge rajono savivaldybė;
 
 –
 
-im Anykščiai rajono savivaldybe, die seniūnijos Andrioniškis, Anykščiai,
-Debeikiai, Kavarskas, Kurkliai, Skiemonys, Traupis, Troškūnai und Viešintos sowie der Teil von Svėdasai, der südlich der Strasse Nr. 118 liegt.
+Vilnius rajono savivaldybė;
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+–
+
+Elektrenai savivaldybė.
 
 2.4
-
-916.443.107
 
 Polen
 
@@ -786,6 +863,10 @@ im powiat białostocki die gminy Czarna Białostocka, Gródek, Supraśl, Wasilk�
 –
 
 im powiat sokólski die gminy Dąbrowa Białostocka, Janów, Krynki, Kuźnica, Nowy Dwór, Sidra, Sokółka und Szudziałowo.
+
+9
+
+916.443.107
 
 3
 
@@ -873,9 +954,7 @@ Viļānu novads;
 –
 
 Zilupes novads;
-9
 
-916.443.107
 –
 
 Daugavpils republikas pilsēta;
@@ -886,13 +965,13 @@ Rēzeneke republikas pilsēta.
 
 3.2
 
-Landwirtschaftliche Produktion
-
 Litauen
 
 Die folgenden Gebiete in Litauen:
 
-4
+10
+
+Landwirtschaftliche Produktion
 
 –
 
@@ -913,6 +992,13 @@ Rokiškis rajono savivaldybe;
 –
 
 Utena rajono savivaldybe;
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
+4
+
+916.443.107
 
 –
 
@@ -938,4 +1024,10 @@ denen die Krankheit endemisch vorkommt
 Die folgenden Gebiete in Italien:
 Alle Gebiete Sardiniens.
 
-10
+11
+
+916.443.107
+
+12
+
+Landwirtschaftliche Produktion
