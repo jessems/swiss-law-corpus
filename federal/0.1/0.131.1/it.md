@@ -4,8 +4,8 @@ sr: "0.131.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076"
 title: "Convenzione quadro europea del 21 maggio 1980 sulla cooperazione transfrontaliera delle collettività o autorità territoriali (con. All.)"
 lang: "it"
-version: "2012-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076/20121002/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1076_1076_1076-20121002-it-pdf-a.pdf"
+version: "2015-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076/20150224/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1076_1076_1076-20150224-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,15 +20,15 @@ Approvata dall’Assemblea federale il 3 dicembre 19812
 Istrumenti di ratificazione depositati dalla Svizzera il 3 marzo 1982
 Entrata in vigore per la Svizzera il 4 giugno 1982
 
-(Stato 2 ottobre 2012)
+(Stato 24 febbraio 2015)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
 Considerando che lo scopo del Consiglio d’Europa è di realizzare una più stretta
 unione tra i suoi membri e di promuovere la cooperazione tra essi;
-Considerando che ai sensi dell’articolo 1 dello Statuto del Consiglio d’Europa3 questo
-scopo sarà conseguito principalmente con la conclusione di accordi nell’ambito
-amministrativo;
+Considerando che ai sensi dell’articolo 1 dello Statuto del Consiglio d’Europa 3
+questo scopo sarà conseguito principalmente con la conclusione di accordi
+nell’ambito amministrativo;
 Considerando che il Consiglio d’Europa mira ad assicurare la partecipazione delle
 collettività o autorità territoriali d’Europa alla realizzazione del suo scopo;
 Considerando l’importanza che può rivestire per il raggiungimento di questo obiettivo
@@ -43,18 +43,18 @@ Decisi a favorire per quanto possibile questa cooperazione e a contribuire così
 progresso economico e sociale delle regioni di frontiera e alla solidarietà che unisce i
 popoli europei,
 Hanno stabilito quanto segue:
+
 Art. 1
 Ogni Parte contraente s’impegna ad agevolare e a promuovere la cooperazione
 transfrontaliera tra le collettività o autorità territoriali che dipendono dalla sua giurisdizione e le collettività o autorità territoriali dipendenti dalla competenza di altre
-Parti contraenti. Essa s’adopererà a promuovere la conclusione degli accordi e intese
 RU 1982 1076; FF 1981 II 801
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
-2
+Dal testo originale francese.
 RU 1982 1075
-3
 RS 0.192.030
+
+1
+2
+3
 
 1
 
@@ -62,6 +62,7 @@ RS 0.192.030
 
 Cooperazione transfrontaliera
 
+Parti contraenti. Essa s’adopererà a promuovere la conclusione degli accordi e intese
 che si renderanno necessari a tal fine, nel rispetto delle norme costituzionali proprie di
 ciascuna Parte.
 Art. 2
@@ -96,18 +97,21 @@ possibilità di agire le collettività e autorità territoriali interessate alla
 transfrontaliera. Ogni accordo può parimenti definire le collettività o organismi ai
 quali si applica.
 3. Le disposizioni che precedono non intaccano la facoltà delle Parti contraenti di
-ricorrere di comune accordo ad altre forme di cooperazione transfrontaliera. Ugualmente, le disposizioni della presente Convenzione non possono essere interpretate tali
-da rendere privi d’effetto gli accordi di cooperazione già esistenti.
+ricorrere di comune accordo ad altre forme di cooperazione transfrontaliera. Ugual-
+
 4
 
 2
 
 RU 1982 1352
 
+Cooperazione transfrontaliera delle collettività o autorità territorial.
 Conv.-quadro europea
 
 0.131.1
 
+mente, le disposizioni della presente Convenzione non possono essere interpretate tali
+da rendere privi d’effetto gli accordi di cooperazione già esistenti.
 4. Gli accordi e le intese saranno conclusi nel rispetto delle competenze previste dal
 diritto interno di ogni Parte contraente in materia di relazioni internazionali e di
 orientamento politico generale, come pure nel rispetto delle norme di controllo o di
@@ -198,6 +202,7 @@ e.
 ogni notificazione ricevuta in applicazione delle disposizioni dell’articolo 11
 e la data in cui la denuncia produrrà i suoi effetti.
 
+Cooperazione transfrontaliera delle collettività o autorità territorial.
 Conv.-quadro europea
 
 0.131.1
@@ -217,7 +222,7 @@ Stato invitato ad aderire alla presente Convenzione.
 
 Cooperazione transfrontaliera
 
-Campo d’applicazione il 2 ottobre 20125
+Campo d’applicazione il 24 febbraio 20155
 Stati partecipanti
 
 Ratifica
@@ -231,6 +236,7 @@ Belgio
 Bosnia e Erzegovina
 Bulgaria
 Ceca, Repubblica
+Cipro*
 Croazia
 Danimarca*
 Groenlandia
@@ -269,6 +275,7 @@ Turchia*
 28 marzo
 7 maggio
 20 dicembre
+18 dicembre
 17 settembre
 2 aprile
 2 aprile
@@ -313,6 +320,7 @@ Entrata in vigore
 2008
 1999
 1999
+2013 A
 2003
 1981
 1981
@@ -351,6 +359,7 @@ Entrata in vigore
 29 giugno
 8 agosto
 21 marzo
+19 marzo
 18 dicembre
 22 dicembre
 22 dicembre
@@ -389,6 +398,7 @@ Entrata in vigore
 2008
 1999
 2000
+2014
 2003
 1981
 1981
@@ -420,12 +430,13 @@ Entrata in vigore
 2001
 
 RU 1982 1076, 1984 195 1534, 1985 1320, 1989 2432, 1991 816, 2003 3312, 2005 3563,
-2009 1653 e 2012 5597.
+2009 1653, 2012 5597 e 2015 747.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
 0.131.1
 
+Cooperazione transfrontaliera delle collettività o autorità territorial.
 Conv.-quadro europea
 
 Stati partecipanti
@@ -453,10 +464,10 @@ Entrata in vigore
 1994
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
-oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
-Sezione Trattati internazionali, 3003 Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure
+ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna
 
 7
 
@@ -543,9 +554,10 @@ diritto pubblico»);
 Com’è indicato nell’art. 3 par. 1 secondo cpv. della Conv., i modelli e gli schemi di accordi,
 di statuti e di contratti, essendo di natura indicativa, non hanno valore contrattuale.
 
-0.131.1
-
+Cooperazione transfrontaliera delle collettività o autorità territorial.
 Conv.-quadro europea
+
+0.131.1
 
 2.6 Schema di accordo per la creazione
 di organismi di cooperazione
@@ -640,8 +652,9 @@ l’opportunità.
 
 10
 
-Questo paragrafo 2 è soppresso per i modelli di accordo 1.3, 1.4 e 1.5.
+Questo par. 2 è soppresso per i modelli di Acc. 1.3, 1.4 e 1.5.
 
+Cooperazione transfrontaliera delle collettività o autorità territorial.
 Conv.-quadro europea
 
 0.131.1
@@ -678,7 +691,8 @@ carattere amministrativo, tecnico, economico, sociale o culturale e atte a raffo
 a sviluppare i rapporti di vicinato tra zone situate dall’una o dall’altra parte della
 frontiera, come pure la conclusione di accordi al fine di risolvere i problemi che
 sorgono in questo campo.
-
+Queste misure potranno, in particolare, tendere al miglioramento delle condizioni
+dello sviluppo regionale e urbano, della protezione delle ricchezze naturali, dell’aiuto
 9
 
 RU 1982 1352
@@ -689,8 +703,6 @@ RU 1982 1352
 
 Cooperazione transfrontaliera
 
-Queste misure potranno, in particolare, tendere al miglioramento delle condizioni
-dello sviluppo regionale e urbano, della protezione delle ricchezze naturali, dell’aiuto
 reciproco in casi di sinistro e di calamità, come anche al miglioramento dei servizi per
 le popolazioni.
 Art. 2
@@ -729,6 +741,7 @@ necessario per la riuscita di azioni di collaborazione transfrontaliera.
 
 RU 1982 1352
 
+Cooperazione transfrontaliera delle collettività o autorità territorial.
 Conv.-quadro europea
 
 0.131.1
@@ -845,6 +858,7 @@ cooperazione. Essa non può essere interpretata come modifica delle competenze d
 autorità territoriali secondo il diritto interno. In effetti, in seno alla Commissione sono
 rappresentate tanto le autorità centrali che regionali.
 
+Cooperazione transfrontaliera delle collettività o autorità territorial.
 Conv.-quadro europea
 
 0.131.1
@@ -904,14 +918,15 @@ risultati conformi all’interesse delle popolazioni interessate.
 Art. 9
 1. I Comitati informano la Commissione delle questioni sottoposte al loro esame e
 delle conclusioni alle quali essi sono giunti.
-2. Se le conclusioni richiedono decisioni a livello della Commissione o dei rispettivi
-governi, i Comitati indirizzano raccomandazioni alla Commissione.
+
 15
 
 0.131.1
 
 Cooperazione transfrontaliera
 
+2. Se le conclusioni richiedono decisioni a livello della Commissione o dei rispettivi
+governi, i Comitati indirizzano raccomandazioni alla Commissione.
 Art. 10
 1. Tanto la Commissione come i Comitati sono abilitati a regolare, col consenso dei
 loro membri, le questioni di interesse comune, nella misura in cui i loro membri ne
@@ -947,6 +962,7 @@ campo della cooperazione transfrontaliera.
 
 16
 
+Cooperazione transfrontaliera delle collettività o autorità territorial.
 Conv.-quadro europea
 
 0.131.1
@@ -1037,6 +1053,7 @@ rescinderli, salvo il rispetto di un preavviso di almeno cinque anni, nel caso i
 
 RU 1982 1352
 
+Cooperazione transfrontaliera delle collettività o autorità territorial.
 Conv.-quadro europea
 
 0.131.1
@@ -1072,7 +1089,6 @@ Art. 4
 dell’associazione o del sindacato ed eventualmente le funzioni e il luogo di insediamento degli impianti destinati a realizzarli. Essi fissano le condizioni per la designazione degli organi di gestione e di amministrazione, la misura degli impegni degli
 associati e del loro contributo agli oneri comuni: gli organi di gestione devono
 comprendere almeno un rappresentante delle collettività locali membri di ciascun
-
 19
 
 0.131.1
@@ -1121,6 +1137,7 @@ del presente articolo hanno parimenti il diritto di farsi rappresentare da un de
 presso gli organi di gestione dell’associazione o sindacato, avendo tale delegato la
 20
 
+Cooperazione transfrontaliera delle collettività o autorità territorial.
 Conv.-quadro europea
 
 0.131.1
@@ -1161,7 +1178,6 @@ Schemi di accordi, di contratti e di statuti destinati alle autorità locali
 Come gli Stati, le collettività locali dovrebbero disporre di una raccolta di accordi e di
 contratti, raccolta che esiste già oggi in un certo numero di Stati, come dimostra
 l’assai copiosa documentazione sugli accordi.
-
 21
 
 0.131.1
@@ -1212,6 +1228,7 @@ fissate in un accordo interstatale (vedi modello 1.3).
 
 RU 1982 1352
 
+Cooperazione transfrontaliera delle collettività o autorità territorial.
 Conv.-quadro europea
 
 0.131.1
@@ -1293,6 +1310,7 @@ Ogni collettività è tenuta a contribuire alle spese di segretariato secondo i 
 qui di seguito:
 24
 
+Cooperazione transfrontaliera delle collettività o autorità territorial.
 Conv.-quadro europea
 
 0.131.1
@@ -1380,6 +1398,7 @@ interessate.
 
 RU 1982 1352
 
+Cooperazione transfrontaliera delle collettività o autorità territorial.
 Conv.-quadro europea
 
 0.131.1
@@ -1428,7 +1447,6 @@ un’intesa internazionale tra gli Stati interessati (vedi i modelli di accordi 
 Di regola, le associazioni di diritto privato devono attenersi alla disciplina prevista
 dalla legge del Paese in cui la associazione ha la sua sede. Qui di seguito figura la lista
 delle disposizioni che il loro statuto dovrebbe dare, nella misura in cui la legge
-
 27
 
 0.131.1
@@ -1500,6 +1518,7 @@ disciplina supplementare sviluppata nel contratto modello del tipo «di diritto 
 
 RU 1982 1352
 
+Cooperazione transfrontaliera delle collettività o autorità territorial.
 Conv.-quadro europea
 
 0.131.1
@@ -1604,18 +1623,19 @@ d’utilizzazione, ecc.);
 
 alle condizioni particolari di realizzazione dell’impresa o della gestione considerata, per esempio: abilitazione e autorizzazione richieste, procedure, ecc.;
 
+3.
+
+al capitolo d’oneri dell’impresa o della gestione;
+
 Questa formula potrebbe essere utile alle collettività di frontiera particolarmente in materia
 di inquinamento: una collettività potrebbe offrire il proprio concorso finanziario a un’altra
 collettività di frontiera affinché quest’ultima realizzi taluni lavori di sua competenza,
 ma che, nello stesso tempo, presentano un certo interesse per la prima.
 
+Cooperazione transfrontaliera delle collettività o autorità territorial.
 Conv.-quadro europea
 
 0.131.1
-
-3.
-
-al capitolo d’oneri dell’impresa o della gestione;
 
 4.
 
@@ -1681,20 +1701,19 @@ dell’associazione e i loro poteri;
 i rapporti dell’associazione con i membri, i terzi e le autorità superiori, in
 particolare per quanto concerne la comunicazione dei preventivi, dei consuntivi e dei conti;
 
-RU 1982 1352
-
-31
-
-0.131.1
-
-Cooperazione transfrontaliera
-
 8.
 
 le persone incaricate di esercitare controlli tecnici e finanziari sull’attività
 dell’associazione e le comunicazioni cui danno luogo le loro verifiche;
 
+RU 1982 1352
+
+31
+
+0.131.1
 9.
+
+Cooperazione transfrontaliera
 
 le condizioni di modificazione degli statuti e di scioglimento;
 
