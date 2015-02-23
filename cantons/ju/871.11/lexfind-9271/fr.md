@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "871.11"
 title: "Ordonnance sur la protection contre les incendies et les dangers naturels et sur le ramonage"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/49107/fr"
+version: "2015-02-24"
+source: "https://www.lexfind.ch/tolv/49111/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9271"
 format: "pdf"
 ---
@@ -44,12 +44,10 @@ d'annonce
 Art. 3 1 Après la réalisation des mesures de protection exigées, le
 propriétaire ou son représentant doit confirmer à l'autorité compétente que les
 travaux sont conformes aux prescriptions.
-2
+2 Un contrôle par l'autorité compétente demeure réservé.
 
 Contrôle
 périodique
-
-Un contrôle par l'autorité compétente demeure réservé.
 
 Art. 4 Au cours du contrôle périodique, l'autorité compétente doit notamment
 vérifier :
@@ -95,18 +93,16 @@ arrondissements.
 
 Chaque arrondissement assurera un plein emploi au maître ramoneur
 titulaire et, en règle générale, à un employé et à un apprenti.
-
 3
 
 Les communes peuvent, au besoin, être réparties entre plusieurs
 arrondissements.
-4
+4 Le
 
-Le département auquel est rattaché l'Etablissement cantonal d'assurance
+département auquel est rattaché l'Etablissement cantonal d'assurance
 immobilière et de prévention (dénommé ci-après : "le Département") est
 habilité à apporter des modifications mineures aux limites des
 arrondissements.
-
 Maîtres
 ramoneurs
 d'arrondissement
@@ -133,16 +129,15 @@ d'assurance immobilière et de prévention (dénommé ci-après : "ECA Jura")
 Le titulaire de l'arrondissement ou ses employés ont seuls le droit de
 nettoyer les installations thermiques soumises au ramonage en vertu de
 l'annexe 2.
-4
+4 Le titulaire est nommé pour la législature. Il peut être reconduit dans ses
 
-Le titulaire est nommé pour la législature. Il peut être reconduit dans ses
 fonctions jusqu'à la fin de l'année civile au cours de laquelle il atteint l'âge de
 la retraite AVS.6)
 5
 
 Après sa nomination, le maître ramoneur d'arrondissement doit faire la
 promesse solennelle devant le chef du Département, conformément à
-l'ordonnance du 28 septembre 1983 sur la promesse solennelle2).
+l'ordonnance du 28 septembre 1983 sur la promesse solennelle 2).
 b) Démission
 
 Art. 8 Le maître ramoneur d'arrondissement peut démissionner de ses
@@ -168,9 +163,7 @@ révocation
 Art. 10 1 Le maître ramoneur d'arrondissement qui enfreint les devoirs de sa
 charge, intentionnellement ou par négligence, est passible d’une sanction
 disciplinaire prononcée par le Département.
-2
-
-Les sanctions disciplinaires sont les suivantes :
+2 Les sanctions disciplinaires sont les suivantes :
 
 a) le blâme;
 b) l’amende jusqu’à 300 francs;
@@ -181,9 +174,8 @@ d) la révocation.
 
 871.11
 
-3
+3 Pour le surplus, la loi sur le statut des magistrats, fonctionnaires et employés
 
-Pour le surplus, la loi sur le statut des magistrats, fonctionnaires et employés
 de la République et Canton du Jura3) est applicable par analogie à la
 procédure disciplinaire.
 SECTION 2 : Employés et apprentis
@@ -196,11 +188,9 @@ Apprentis
 
 Art. 12 1 La formation d'apprentis se fait conformément à la législation
 fédérale et cantonale sur la formation professionnelle.
-2
+2 Le maître ramoneur d'arrondissement et ses employés qualifiés veillent à
 
-Le maître ramoneur d'arrondissement et ses employés qualifiés veillent à
 assurer l'encadrement nécessaire des apprentis.
-
 Responsabilité
 
 Art. 13 Le maître ramoneur d'arrondissement répond envers les tiers,
@@ -214,19 +204,16 @@ fréquence
 Art. 14 1 Toutes les installations thermiques soumises au ramonage,
 désignées à l'annexe 2, doivent être nettoyées conformément aux règles de
 l'art.
-2
+2 Les fréquences de nettoyage sont également fixées à l'annexe 2. En cas de
 
-Les fréquences de nettoyage sont également fixées à l'annexe 2. En cas de
 contestation, l'ECA Jura rend une décision.
-
 Contrôles
 
 Art. 15 1 Lors du nettoyage, les installations thermiques soumises au
 ramonage font l'objet d'un contrôle du respect des mesures de protection
 contre les incendies.
-2
+2 Les installations qui ne sont pas ou peu utilisées doivent être contrôlées au
 
-Les installations qui ne sont pas ou peu utilisées doivent être contrôlées au
 moins une fois par année.
 
 4
@@ -242,9 +229,9 @@ mesures de protection contre les incendies, il en informe immédiatement par
 délai raisonnable pour remédier aux défectuosités constatées. Si les
 défectuosités n'ont pas été éliminées à l'échéance du délai, il en informe
 l'autorité compétente qui ordonne les mesures nécessaires.
-2
+2 En cas de danger particulièrement grand, l'autorité compétente
 
-En cas de danger particulièrement grand, l'autorité compétente de même
+de même
 que le maître ramoneur d'arrondissement peuvent ordonner des mesures
 urgentes conformément aux articles 22 et 23 de la loi. L'exécution par
 substitution demeure réservée.
@@ -262,9 +249,8 @@ Art. 18 1 La date du nettoyage est communiquée au moins trois jours à
 l'avance, de la manière usuelle, aux personnes concernées. Il peut être
 renoncé à l'avis lorsque la situation le permet (entente avec les personnes
 concernées, accès libre à l'installation, etc.).
-2
+2 Si le nettoyage ne peut avoir lieu au moment prévu, la personne concernée
 
-Si le nettoyage ne peut avoir lieu au moment prévu, la personne concernée
 est tenue d'en avertir immédiatement le maître ramoneur d'arrondissement.
 L'article 33, alinéa 3, demeure réservé.
 Travaux
@@ -285,9 +271,7 @@ a) un inventaire de toutes les installations thermiques ainsi que des
 nettoyages effectués;
 b) une liste mentionnant les défectuosités constatées, les délais fixés pour y
 remédier ainsi que la date de mise en conformité de l'installation.
-2
-
-L'ECA Jura peut prendre connaissance en tout temps de ces documents.
+2 L'ECA Jura peut prendre connaissance en tout temps de ces documents.
 
 5
 
@@ -301,9 +285,8 @@ renseigner
 Art. 21 1 Le propriétaire de l'immeuble et ses locataires ne doivent pas gêner
 le maître ramoneur d'arrondissement et ses employés et apprentis dans
 l'accomplissement de leurs tâches.
-2
+2 Ils sont tenus de fournir tout renseignement qui pourrait leur être demandé
 
-Ils sont tenus de fournir tout renseignement qui pourrait leur être demandé
 au sujet des installations soumises au ramonage et au contrôle.
 Annonce des
 changements
@@ -330,15 +313,13 @@ l'indemnité
 Art. 25 1 L'indemnité rétribuant l'activité du maître ramoneur se compose de
 la taxe de base et de la taxe par objet ou de la taxe de base et de la taxe
 selon le temps effectif.
-2
+2 Le calcul de la taxe de base et de la taxe par objet n'est pas influencé par le
 
-Le calcul de la taxe de base et de la taxe par objet n'est pas influencé par le
 fait que les travaux sont exécutés par le maître ramoneur d'arrondissement,
 par un employé ou par un apprenti. Le salaire horaire du maître ramoneur est
 seul déterminant pour le calcul de la taxe.
-3
+3 La taxe de base, la taxe par objet, la taxe selon le temps effectif ainsi que le
 
-La taxe de base, la taxe par objet, la taxe selon le temps effectif ainsi que le
 salaire horaire sont mentionnés dans l'annexe 3.
 
 6
@@ -381,18 +362,16 @@ Facturation
 
 Art. 30 1 Le ramoneur délivre une facture établie sur un formulaire approuvé
 par l'ECA Jura, avec mention des travaux exécutés et des taxes appliquées.
-2
+2 La facture doit être payée dans les trente jours qui suivent l'exécution du
 
-La facture doit être payée dans les trente jours qui suivent l'exécution du
 travail. En cas de retard, un montant de 5 francs peut être perçu pour les frais
 de rappel.
-3
+3 Le
 
-Le ramoneur tient à la disposition des intéressés un exemplaire du tarif
+ramoneur tient à la disposition des intéressés un exemplaire du tarif
 officiel.
-4
+4 Le ramoneur qui présente une facture exagérée est passible des sanctions
 
-Le ramoneur qui présente une facture exagérée est passible des sanctions
 prévues à l'article 9 ci-dessus.
 Indemnités
 spéciales selon
@@ -412,16 +391,13 @@ majoration de la taxe de base.
 Nettoyage
 chimique
 
-1
+1 Un nettoyage chimique ne peut être exécuté qu'avec le
 Art. 32
-Un nettoyage chimique ne peut être exécuté qu'avec le
 consentement du propriétaire ou du locataire et moyennant communication de
 son coût prévisible.
-2
+2 Dans des cas particuliers, un nettoyage chimique peut toutefois être ordonné
 
-Dans des cas particuliers, un nettoyage chimique peut toutefois être ordonné
 par l'autorité compétente. La taxe selon le temps effectif est applicable.
-
 Cas particuliers
 
 Art. 33 1 Pour les travaux exécutés sur des installations thermiques de
@@ -429,27 +405,22 @@ bâtiments isolés, particulièrement éloignés ou difficilement accessibles, d
 même que pour les travaux demandés en dehors de la fréquence ordinaire du
 nettoyage, et pour lesquels la taxe de base ne couvre pas le coût réel du
 déplacement, celle-ci peut être majorée jusqu'à 100 %.
-2
+2 Lorsque des installations doivent
 
-Lorsque des installations doivent uniquement être contrôlées en vertu de
+uniquement être contrôlées en vertu de
 l'article 15, alinéa 2, ou à la suite d'un feu de suie, l'indemnité de contrôle se
 calcule selon le temps effectif auquel s'ajoute la taxe de base.
-3
+3 Lorsque le nettoyage ordinaire annoncé ne peut pas être exécuté pour une
 
-Lorsque le nettoyage ordinaire annoncé ne peut pas être exécuté pour une
 raison imputable au propriétaire ou au locataire, la taxe de base applicable
 peut être facturée.
+4 L'utilisation de produits courants pour le nettoyage est incluse dans la taxe
 
-4
-
-L'utilisation de produits courants pour le nettoyage est incluse dans la taxe
 par objet et dans la taxe selon le temps effectif. Toutefois, l’utilisation de gaz,
 de produits de conservation et de nettoyage chimique ainsi que d'enduits est
 facturée en plus.
+5 Pour les travaux effectués sur demande en dehors du temps ordinaire de
 
-5
-
-Pour les travaux effectués sur demande en dehors du temps ordinaire de
 travail, les suppléments suivants, calculés sur la taxe par objet ou sur la taxe
 selon le temps effectif peuvent être facturés :
 a)
@@ -477,10 +448,8 @@ réception; à défaut d'opposition, la facture est réputée acceptée.
 
 La décision de l'ECA Jura peut faire l'objet d'un recours auprès de la
 Chambre administrative du Tribunal cantonal.
+3 Pour le surplus, le Code de procédure administrative4) est applicable.
 
-3
-
-Pour le surplus, le Code de procédure administrative4) est applicable.
 8
 
 871.11
@@ -490,17 +459,22 @@ Clause
 abrogatoire
 
 Art. 35 Sont abrogés :
+
+
+
+
+
+
 l'ordonnance du 6 décembre 1978 concernant la police du feu;
 l'ordonnance du 2 juillet 1985 sur la rétribution des inspecteurs du feu;
 l'ordonnance du 6 décembre 1978 concernant le ramonage;
 l'ordonnance du 25 février 2003 fixant le tarif des ramoneurs;
 l'arrêté du 14 décembre 1999 concernant l'adaptation du tarif des
 ramoneurs;
-l'arrêté du 28 octobre 2003 fixant les délais de contrôle et de nettoyage des
+ l'arrêté du 28 octobre 2003 fixant les délais de contrôle et de nettoyage des
 installations de chauffage;
-l'arrêté du 14 juin 2005 portant déclaration de force obligatoire des
+ l'arrêté du 14 juin 2005 portant déclaration de force obligatoire des
 prescriptions techniques de protection incendie.
-
 Entrée en
 vigueur
 
@@ -533,190 +507,191 @@ et normes en vigueur au moment de l'établissement du dossier
 N°
 
 Titre du document
+I.
+
+1
+
+9)
 
 Auteur
 
 Réf.
 
-I. Protection contre les incendies
-1
-
-La norme de protection incendie
-
 AEAI
 
-1-03f
+1-15fr
+
+Protection contre les incendies
+
+Norme de protection incendie
+Directives de protection incendie
 
 2
 
-La directive de protection incendie "Prévention incendie –
-Sécurité dans les exploitations et sur les chantiers"
+Termes et définitions
 
 AEAI
 
-11-03f
+10-15fr
 
-La directive de protection incendie "Matériaux et parties de
-construction – Classification"
+3
 
-AEAI
-
-12-03f
-
-La directive de protection incendie "Utilisation de matériaux de
-construction combustibles"
+Assurance qualité en protection incendie
 
 AEAI
 
-13-03f
+11-15fr
+
+4
+
+Prévention des incendies et protection incendie
+organisationnelle
+
+AEAI
+
+12-15fr
 
 5
 
-La directive de protection incendie "Systèmes porteurs"
+Matériaux et éléments de construction
 
 AEAI
 
-14-03f
+13-15fr
 
 6
 
-La directive de protection incendie "Distances de sécurité Compartiments coupe feu"
+Utilisation des matériaux de construction
 
 AEAI
 
-15-03f
+14-15fr
 
-La directive de protection incendie "Voies d'évacuation et de
-sauvetage"
+7
 
-AEAI
-
-16-03f
-
-La directive de protection incendie "Signalisation des voies
-d'évacuation - Eclairage de sécurité - Alimentation de
-sécurité"
+Distance de sécurité incendie, systèmes porteurs et
+compartiments coupe-feu
 
 AEAI
 
-17-03f
+15-15fr
+
+8
+
+Voie d'évacuation de sauvetage
+
+AEAI
+
+16-15fr
 
 9
 
-La directive de protection incendie "Dispositifs d'extinction"
+Signalisation des voies d'évacuation – Eclairage de sécurité –
+Alimentation de sécurité
 
 AEAI
 
-18-03f
+17-15fr
 
 10
 
-La directive de protection incendie "Installations sprinklers"
+Dispositifs d'extinction
 
 AEAI
 
-19-03f
+18-15fr
 
 11
 
-La directive de protection incendie "Installations de détection
-incendie"
+Installations sprinklers
 
 AEAI
 
-20-03f
+19-15fr
 
-La directive de protection incendie "Installations de détection
-de gaz"
+12
 
-AEAI
-
-21-03f
-
-La directive de protection incendie "Installations d'extraction
-de fumée et de chaleur"
+Installations de détection incendie
 
 AEAI
 
-22-03f
+20-15fr
 
-La directive de protection incendie "Installations de protection
-contre la foudre"
+13
+
+Installations d'extraction de fumée et de chaleur
 
 AEAI
 
-23-03f
+21-15fr
+
+14
+
+Systèmes de protection contre la foudre
+
+AEAI
+
+22-15fr
 
 15
 
-La directive de protection incendie "Installations d'ascenseurs"
+Installations de transport
 
 AEAI
 
-24-03f
+23-15fr
 
 16
 
-La directive de protection incendie "Installations thermiques"
+Installations thermiques
 
 AEAI
 
-25-03f
+24-15fr
 
 17
 
-La directive de protection incendie "Installations aérauliques"
+Installations aérauliques
 
 AEAI
 
-26-03f
+25-15fr
 
 18
 
-La directive de protection incendie "Matières dangereuses"
+Matières dangereuses
 
 AEAI
 
-27-03f
+26-15fr
 
 19
 
-La directive de protection incendie "Liquides inflammables"
+Méthodes de preuves en protection incendie
 
 AEAI
 
-28-03f
+27-15fr
 
-3
-4
+20
 
-7
-8
+Procédure de reconnaissance AEAI
 
-12
-13
-14
+AEAI
+
+28-15fr
+
+21
+
+Répertoire "Autres dispositions"
+
+AEAI
+
+40-15fr
 
 10
 
 871.11
-20
-21
-
-Le répertoire "Définitions - Liste de termes importants pour les
-mesures de protection incendie"
-
-AEAI
-
-40-03f
-
-Le répertoire "Autres dispositions - Liste des autres
-prescriptions à respecter en plus des prescriptions de
-protection incendie de l'AEAI"
-
-AEAI
-
-41-03f
 
 II. Protection contre les dangers naturels
 1. Actions sur les structures porteuses
@@ -866,7 +841,7 @@ Installations avec brûleur à évaporation d'huile
 
 1.2
 
-Installations avec brûleur à air pulsé P 70 kW
+Installations avec brûleur à air pulsé ≤ 70 kW
 
 1 fois par an
 
@@ -908,14 +883,13 @@ salon,
 
 en cas d'exploitation purement occasionnelle : d'entente avec le propriétaire ou l'exploitant
 de l'immeuble
-
 3.
 
 Installations à combustibles gazeux
 
 3.1
 
-Installations avec brûleur à air pulsé P 70 kW
+Installations avec brûleur à air pulsé ≤ 70 kW
 
 1 fois tous les 2 ans
 
@@ -1128,7 +1102,6 @@ A partir de
 6
 
 1/10 du temps imparti
-temps effectif
 
 1.3
 
@@ -1138,6 +1111,8 @@ Nettoyages des installations de filtrage
 
 Cuisinières, poêles en faïence et fours à chauffage central avec 3
 carneaux
+
+temps effectif
 
 Jusqu'à
 
@@ -1204,11 +1179,11 @@ Majoration pour chauffe-eau et bouilleur intégrés
 Cuisinières à plaques
 
 Jusqu’à une surface de cuisinière de 30 dm2
-2
-
-Majoration pour chaque tranche de 10 dm supplémentaire
 
 18
+
+Majoration pour chaque tranche de 10 dm2 supplémentaire
+
 4
 
 15
@@ -1359,11 +1334,15 @@ Par heure
 
 Par minute
 
+
+
 Maîtres ramoneurs, employés
 
 Fr. 72.00
 
 Fr. 1.20
+
+
 
 Apprentis (uniquement pour le travail
 selon le temps effectif)
@@ -1388,8 +1367,6 @@ dernière adaptation.
 
 7)
 
-8)
-
 RSJU 871.1
 RSJU 173.31
 RSJU 173.11
@@ -1400,11 +1377,17 @@ Nouvelle teneur selon le ch. XXIV de l'ordonnance du 29 mai 2012 modifiant les a
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
 Nouvelle teneur de l'annexe selon le ch. I de l'ordonnance du 6 novembre 2012, en
 vigueur depuis le 1er janvier 2013
-Nouvelle teneur selon le ch. I de l'ordonnance du 6 novembre 2012, en vigueur depuis le
-1er janvier 2013
 
 17
 
 871.11
+
+8)
+
+9)
+
+Nouvelle teneur selon le ch. I de l'ordonnance du 6 novembre 2012, en vigueur depuis le
+1er janvier 2013
+Nouvelle teneur selon le ch. I de l'ordonnance du 24 février 2015
 
 18
