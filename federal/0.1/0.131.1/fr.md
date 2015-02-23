@@ -4,8 +4,8 @@ sr: "0.131.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076"
 title: "Convention-cadre européenne du 21 mai 1980 sur la coopération transfrontalière des collectivités ou autorités territoriales (avec annexe)"
 lang: "fr"
-version: "2012-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076/20121002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1076_1076_1076-20121002-fr-pdf-a.pdf"
+version: "2015-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076/20150224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1076_1076_1076-20150224-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvée par l’Assemblée fédérale le 3 décembre 19811
 Instrument de ratification déposé par la Suisse le 3 mars 1982
 Entrée en vigueur pour la Suisse le 4 juin 1982
 
-(Etat le 2
+(Etat le 24
 
-octobre 2012)
+février 2015)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
@@ -44,9 +44,7 @@ résolus à favoriser autant que possible cette coopération et à contribuer ai
 progrès économique et social des régions frontalières et à la solidarité qui unit les
 peuples européens,
 sont convenus de ce qui suit:
-Art. 1
-Chaque Partie contractante s’engage à faciliter et à promouvoir la coopération transfrontalière entre les collectivités ou autorités territoriales relevant de sa juridiction et
-les collectivités ou autorités territoriales relevant de la compétence d’autres Parties
+
 RO 1982 1076; FF 1981 II 801
 1
 RO 1982 1075
@@ -59,20 +57,24 @@ RS 0.192.030
 
 Coopération transfrontalière
 
+Art. 1
+Chaque Partie contractante s’engage à faciliter et à promouvoir la coopération transfrontalière entre les collectivités ou autorités territoriales relevant de sa juridiction et
+les collectivités ou autorités territoriales relevant de la compétence d’autres Parties
 contractantes. Elle s’efforcera de promouvoir la conclusion des accords et arrangements qui s’avéreront nécessaires à cette fin dans le respect des dispositions constitutionnelles propres à chaque Partie.
 Art. 2
 1. Est considérée comme coopération transfrontalière, au sens de la présente Convention, toute concertation visant à renforcer et à développer les rapports de voisinage entre collectivités ou autorités territoriales relevant de deux ou plusieurs Parties
 contractantes, ainsi que la conclusion des accords et des arrangements utiles à cette
 fin. La coopération transfrontalière s’exercera dans le cadre des compétences des
 collectivités ou autorités territoriales, telles qu’elles sont définies par le droit interne.
-L’étendue et la nature de ces compétences ne sont pas affectées par la présente Convention.
-2. Aux fins de la présente Convention, l’expression «collectivités ou autorités territoriales» s’entend des collectivités, autorités ou organismes exerçant des fonctions
-locales et régionales et considérées comme telles dans le droit interne de chaque
-Etat. Toutefois, chaque Partie contractante peut, au moment de la signature de la
-présente Convention ou par voie de communication ultérieure au Secrétaire Général
-du Conseil de l’Europe, désigner les collectivités, autorités ou organismes, les objets
-et les formes auxquels elle entend limiter le champ d’application ou qu’elle entend
-exclure du champ d’application de la présente Convention.
+L’étendue et la nature de ces compétences ne sont pas affectées par la présente
+Convention.
+2. Aux fins de la présente Convention, l’expression «collectivités ou autorités
+territoriales» s’entend des collectivités, autorités ou organismes exerçant des fonctions locales et régionales et considérées comme telles dans le droit interne de
+chaque Etat. Toutefois, chaque Partie contractante peut, au moment de la signature
+de la présente Convention ou par voie de communication ultérieure au Secrétaire
+Général du Conseil de l’Europe, désigner les collectivités, autorités ou organismes,
+les objets et les formes auxquels elle entend limiter le champ d’application ou
+qu’elle entend exclure du champ d’application de la présente Convention.
 Art. 3
 1. Aux fins de la présente Convention, les Parties contractantes favoriseront, sous
 réserve des dispositions de l’art. 2, par. 2, les initiatives des collectivités et autorités
@@ -87,28 +89,35 @@ modèles et schémas d’accords, de statuts et de contrats, étant de nature in
 n’ont pas de valeur conventionnelle.
 2. Dans le cas où les Parties contractantes estiment nécessaire de conclure des
 accords interétatiques, ceux-ci peuvent notamment fixer le cadre, les formes et les
-limites dans lesquelles ont la possibilité d’agir les collectivités et autorités territoriales concernées par la coopération transfrontalière. Chaque accord peut également
-déterminer les collectivités ou organismes auxquels il s’applique.
-3. Les dispositions qui précèdent n’affectent pas la faculté pour les Parties contractantes de recourir d’un commun accord à d’autres formes de coopération transfron-
+limites dans lesquelles ont la possibilité d’agir les collectivités et autorités territo-
 
 2
 
+Coopération transfrontalière des collectivités ou autorités territoriales.
 Conv.-cadre européenne
 
 0.131.1
 
-talière. De même, les dispositions de la présente Convention ne sauraient être interprétées comme rendant caducs des accords de coopération déjà existants.
-4. Les accords et arrangements seront conclus dans le respect des compétences prévues par le droit interne de chaque Partie contractante en matière de relations internationales et d’orientation politique générale, ainsi que dans le respect des règles de
-contrôle ou de tutelle auxquelles sont soumises les collectivités ou autorités territoriales.
-5. A cet effet, chaque Partie contractante peut, au moment de la signature de la présente Convention ou par voie de communication ultérieure au Secrétaire Général du
-Conseil de l’Europe, indiquer les autorités qui, selon son droit interne, sont compétentes pour exercer le contrôle ou la tutelle à l’égard des collectivités et autorités territoriales concernées.
+riales concernées par la coopération transfrontalière. Chaque accord peut également
+déterminer les collectivités ou organismes auxquels il s’applique.
+3. Les dispositions qui précèdent n’affectent pas la faculté pour les Parties contractantes de recourir d’un commun accord à d’autres formes de coopération transfrontalière. De même, les dispositions de la présente Convention ne sauraient être interprétées comme rendant caducs des accords de coopération déjà existants.
+4. Les accords et arrangements seront conclus dans le respect des compétences
+prévues par le droit interne de chaque Partie contractante en matière de relations
+internationales et d’orientation politique générale, ainsi que dans le respect des
+règles de contrôle ou de tutelle auxquelles sont soumises les collectivités ou autorités
+territoriales.
+5. A cet effet, chaque Partie contractante peut, au moment de la signature de la
+présente Convention ou par voie de communication ultérieure au Secrétaire Général
+du Conseil de l’Europe, indiquer les autorités qui, selon son droit interne, sont compétentes pour exercer le contrôle ou la tutelle à l’égard des collectivités et autorités
+territoriales concernées.
 Art. 4
 Chaque Partie contractante s’efforcera de résoudre les difficultés d’ordre juridique,
 administratif ou technique qui sont de nature à entraver les développements et le bon
 fonctionnement de la coopération transfrontalière et se concertera autant que de
 besoin avec la ou les autres Parties contractantes intéressées.
 Art. 5
-Dans le cas d’une coopération transfrontalière entreprise conformément aux dispositions de la présente Convention, les Parties contractantes envisageront l’opportunité d’accorder aux collectivités ou autorités territoriales qui y participent les mêmes
+Dans le cas d’une coopération transfrontalière entreprise conformément aux dispositions de la présente Convention, les Parties contractantes envisageront l’opportunité
+d’accorder aux collectivités ou autorités territoriales qui y participent les mêmes
 facilités que dans le cas où la coopération s’exercerait sur le plan interne.
 Art. 6
 Toute Partie contractante fournira dans toute la mesure du possible les informations
@@ -118,18 +127,20 @@ Art. 7
 Chaque Partie contractante veillera à ce que les collectivités ou autorités territoriales
 concernées soient informées des moyens d’action qui leur sont offerts par la présente
 Convention.
-Art. 8
-1. Les Parties contractantes transmettront au Secrétaire Général toute information
-appropriée relative aux accords et aux arrangements visés à l’art. 3.
-2. Toute proposition faite par l’une ou plusieurs Parties contractantes en vue de
-compléter ou de développer la Convention ou les modèles d’accords et d’arrangements sera transmise au Secrétaire Général du Conseil de l’Europe. Celui-ci la sou3
+
+3
 
 0.131.1
 
 Coopération transfrontalière
 
-mettra au Comité des Ministres du Conseil de l’Europe qui décidera des suites à
-donner.
+Art. 8
+1. Les Parties contractantes transmettront au Secrétaire Général toute information
+appropriée relative aux accords et aux arrangements visés à l’art. 3.
+2. Toute proposition faite par l’une ou plusieurs Parties contractantes en vue de
+compléter ou de développer la Convention ou les modèles d’accords et
+d’arrangements sera transmise au Secrétaire Général du Conseil de l’Europe. Celuici la soumettra au Comité des Ministres du Conseil de l’Europe qui décidera des
+suites à donner.
 Art. 9
 1. La présente Convention est ouverte à la signature des Etats membres du Conseil
 de l’Europe. Elle sera ratifiée, acceptée ou approuvée. Les instruments de ratification, d’acceptation ou d’approbation seront déposés auprès du Secrétaire Général du
@@ -152,11 +163,16 @@ Art. 11
 Convention en adressant une notification au Secrétaire Général du Conseil de
 l’Europe.
 2. La dénonciation prendra effet six mois après la date de la réception de la notification par le Secrétaire général.
-Art. 12
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil et à tout Etat ayant adhéré à la présente Convention:
 
 4
 
+Coopération transfrontalière des collectivités ou autorités territoriales.
+Conv.-cadre européenne
+
+0.131.1
+
+Art. 12
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil et à tout Etat ayant adhéré à la présente Convention:
 a.
 
 toute signature;
@@ -176,18 +192,15 @@ d.
 toute déclaration reçue en application des dispositions du par. 2 de l’art. 2 ou
 du par. 5 de l’art. 3;
 
-Conv.-cadre européenne
-
 e.
-
-0.131.1
 
 toute notification reçue en application des dispositions de l’art. 11 et la date
 à laquelle la dénonciation prendra effet.
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
 Convention.
-Fait à Madrid, le 21 mai 1980, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
+Fait à Madrid, le 21 mai 1980, en français et en anglais, les deux textes faisant
+également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
 l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie
 certifiée conforme à chacun des Etats membres du Conseil de l’Europe et à tout Etat
 invité à adhérer à la présente Convention.
@@ -199,7 +212,7 @@ invité à adhérer à la présente Convention.
 
 Coopération transfrontalière
 
-Champ d’application le 2 octobre 20123
+Champ d’application le 24 février 20153
 Etats parties
 
 Ratification
@@ -213,6 +226,7 @@ Azerbaïdjan*
 Belgique
 Bosnie et Herzégovine
 Bulgarie
+Chypre*
 Croatie
 Danemark*
 Groenland
@@ -242,6 +256,7 @@ Slovaquie*
 Slovénie
 Suède*
 Suisse
+Turquie*
 
 7 novembre
 21 septembre
@@ -251,6 +266,7 @@ Suisse
 6 avril
 28 mars
 7 mai
+18 décembre
 17 septembre
 2 avril
 2 avril
@@ -280,6 +296,7 @@ Suisse
 17 juillet
 23 avril
 3 mars
+11 juillet
 
 3
 
@@ -295,6 +312,7 @@ Entrée en vigueur
 1987
 2008
 1999
+2013 A
 2003
 1981
 1981
@@ -324,6 +342,7 @@ Entrée en vigueur
 2003
 1981
 1982
+2001
 
 8 février
 22 décembre
@@ -333,6 +352,7 @@ Entrée en vigueur
 7 juillet
 29 juin
 8 août
+19 mars
 18 décembre
 22 décembre
 22 décembre
@@ -362,6 +382,7 @@ Entrée en vigueur
 18 octobre
 22 décembre
 4 juin
+12 octobre
 
 2002
 1981
@@ -371,6 +392,7 @@ Entrée en vigueur
 1987
 2008
 1999
+2014
 2003
 1981
 1981
@@ -400,13 +422,15 @@ Entrée en vigueur
 2003
 1981
 1982
+2001
 
 RO 1982 1076, 1984 195 1534, 1985 1320, 1989 2432, 1991 816, 2003 3312, 2005 3563,
-2009 1653 et 2012 5597. Une version du champ d’application mise à jour est publiée sur
-le site web du DFAE (www.dfae.admin.ch/traites).
+2009 1653, 2012 5597, 2015 747. Une version du champ d’application mise à jour est
+publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 0.131.1
 
+Coopération transfrontalière des collectivités ou autorités territoriales.
 Conv.-cadre européenne
 
 Etats parties
@@ -416,24 +440,19 @@ Adhésion (A)
 
 Entrée en vigueur
 
-Turquie*
 Ukraine
 
-11 juillet
-2001
 21 septembre 1993 A
 
-12 octobre
 22 décembre
 
 *
 
-2001
 1993
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe:
 http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
@@ -445,9 +464,8 @@ Coopération transfrontalière
 
 Annexe4
 
-Modèles et schémas d’accords, de statuts et de contrats
-en matière de coopération transfrontalière des collectivités
-ou autorités territoriales
+Modèles et schémas d’accords, de statuts et de contrats en matière de coopération transfrontalière des collectivités ou autorités
+territoriales
 Ce système gradué d’accords modèles a été conçu en distinguant deux catégories
 principales définies d’après le niveau de conclusion de l’accord:
 –
@@ -460,75 +478,98 @@ niveaux régional et local;
 schémas d’accords, de contrats et de statuts pouvant servir de support à la
 coopération transfrontalière entre autorités ou collectivités territoriales.
 
-Comme le montre le tableau ci-après, seuls les deux modèles d’accords interétatiques sur la promotion de la coopération transfrontalière et sur la concertation régionale transfrontalière sont exclusivement de la compétence des Etats. Les autres
+Comme le montre le tableau ci-après, seuls les deux modèles d’accords interétatiques sur la promotion de la coopération transfrontalière et sur la concertation
+régionale transfrontalière sont exclusivement de la compétence des Etats. Les autres
 accords interétatiques ne font que fixer le cadre juridique permettant la réalisation
 d’accords ou de contrats entre autorités ou collectivités territoriales, dont les schémas respectifs sont classés dans la deuxième catégorie.
 1.
 
-Modèles d’accords
-interétatiques
+Modèles d’accords interétatiques 2.
 Clauses générales
 pour les accords interétatiques
 
-2.
+Schéma d’accords, de statuts et
+de contrats à conclure
 
-Schéma d’accords, de statuts
-et de contrats à conclure
+1.1
 
-1.1 Modèle d’accord interétatique
-sur la promotion de la coopération
+Modèle d’accord interétatique sur
+la promotion de la coopération
 transfrontalière;
 
-2.1 Schéma d’accord pour la création
+2.1
+
+Schéma d’accord pour la création
 d’un groupe de concertation entre
 autorités locales;
 
-1.2 Modèle d’accord interétatique
-sur la concertation régionale transfrontalière;
+1.2
 
-2.2 Schéma d’accord pour la
+Modèle d’accord interétatique sur
+la concertation régionale
+transfrontalière;
+
+2.2
+
+Schéma d’accord pour la
 coordination dans la gestion
-d’affaires publiques locales transfrontalières;
+d’affaires publiques locales
+transfrontalières;
 
-1.3 Modèle d’accord interétatique
-sur la concertation locale transfrontalière;
+1.3
 
-2.3 Schéma d’accord pour la création
+Modèle d’accord interétatique sur
+la concertation locale
+transfrontalière;
+
+2.3
+
+Schéma d’accord pour la création
 d’associations transfrontalières de
 droit privé;
 
-1.4 Modèle d’accord interétatique
-sur la coopération contractuelle
+1.4
+
+Modèle d’accord interétatique sur la 2.4
+coopération contractuelle
 transfrontalière entre autorités
 locales;
 
-2.4 Schéma de contrat de fourniture ou
+Schéma de contrat de fourniture ou
 de prestation de services entre
-collectivités locales frontalières
-(de type «droit privé»);
+collectivités locales frontalières (de
+type «droit privé»);
 
 4
-
-8
 
 Comme il est indiqué à l’art. 3, par. 1, al. 2, de la Conv., les modèles et schémas
 d’accords, de statuts et de contrats étant de nature indicative, n’ont pas de valeur
 conventionnelle.
 
-0.131.1
+8
 
+Coopération transfrontalière des collectivités ou autorités territoriales.
 Conv.-cadre européenne
 
-1.5 Modèle d’accord interétatique
-concernant les organismes
-de coopération transfrontalière
-entre autorités.
+1.5
 
-2.5 Schéma de contrat de fourniture ou
+Modèle d’accord interétatique
+concernant les organismes de
+coopération transfrontalière entre
+autorités.
+
+0.131.1
+
+2.5
+
+Schéma de contrat de fourniture ou
 de prestation de services entre
-collectivités locales frontalières
-(de type«droit public»);
-2.6 Schéma d accord pour la création
+collectivités locales frontalières (de
+type «droit public»);
+
+2.6
+
+Schéma d accord pour la création
 d’organismes de coopération
 intercommunale transfrontalière.
 
@@ -616,13 +657,15 @@ du présent accord.
 
 Ce paragraphe 2 est supprimé pour les modèles d’accord 1.3, 1.4 et 1.5.
 
+Coopération transfrontalière des collectivités ou autorités territoriales.
 Conv.-cadre européenne
 
 0.131.1
 
 Art. h
 Les Parties pourront apporter au présent accord, par simple échange de notes, des
-modifications de peu d’importance, dont l’expérience aurait fait ressortir l’opportunité.
+modifications de peu d’importance, dont l’expérience aurait fait ressortir
+l’opportunité.
 Art. i
 1. Chacune des Parties notifiera à l’autre l’accomplissement des procédures requises
 par son droit interne pour la mise en vigueur du présent accord, qui prendra effet à la
@@ -653,15 +696,14 @@ transfrontalière tant au niveau régional que local.
 Par coopération transfrontalière, elles entendent toutes mesures concertées à caractère administratif, technique, économique, social ou culturel et aptes à raffermir et à
 développer les rapports de voisinage entre des zones situées de chaque côté de la
 frontière, ainsi que la conclusion d’accords appropriés en vue de résoudre les problèmes qui se posent dans ce domaine.
-
 11
 
 0.131.1
 
 Coopération transfrontalière
 
-Ces mesures pourront tendre notamment à l’amélioration des conditions du développement régional et urbain, de la protection des richesses naturelles, de l’entraide
-en cas de sinistre et de calamité, ainsi qu’à l’amélioration des services aux populations.
+Ces mesures pourront tendre notamment à l’amélioration des conditions du développement régional et urbain, de la protection des richesses naturelles, de l’entraide en
+cas de sinistre et de calamité, ainsi qu’à l’amélioration des services aux populations.
 Art. 2
 Les Parties s’efforcent, en concertation entre elles, de procurer aux autorités régionales de leur ressort les moyens propres à leur permettre d’établir entre elles des
 liens de collaboration.
@@ -672,15 +714,16 @@ Art. 4
 Dans le cas d’une coopération transfrontalière entreprise conformément au présent
 accord, les autorités et collectivités locales et régionales qui y participent bénéficieront des mêmes facilités et protection que dans le cas où la coopération s’exercerait
 sur le plan interne.
-Les autorités compétentes de chaque Partie veilleront à ce que soient prévus les crédits nécessaires à la couverture des frais de fonctionnement des organes chargés de
-la promotion de la coopération transfrontalière visée par le présent accord.
+Les autorités compétentes de chaque Partie veilleront à ce que soient prévus les
+crédits nécessaires à la couverture des frais de fonctionnement des organes chargés
+de la promotion de la coopération transfrontalière visée par le présent accord.
 Art. 5
 Chaque Partie chargera tel organe, commission ou institution qu’elle désignera
-d’examiner la législation et la réglementation nationales en vigueur, en vue de proposer la modification des dispositions susceptibles d’entraver le développement de la
-coopération locale transfrontalière. Ces organes étudieront notamment l’amélioration
-des dispositions fiscales et douanières, les règles en matière de change et de transfert
-de capitaux, ainsi que les procédures réglant l’intervention des autorités supérieures,
-notamment en matière de tutelle ou de contrôle.
+d’examiner la législation et la réglementation nationales en vigueur, en vue de
+proposer la modification des dispositions susceptibles d’entraver le développement
+de la coopération locale transfrontalière. Ces organes étudieront notamment
+l’amélioration des dispositions fiscales et douanières, les règles en matière de change
+et de transfert de capitaux, ainsi que les procédures réglant l’intervention des autorités supérieures, notamment en matière de tutelle ou de contrôle.
 Avant de prendre les mesures visées à l’alinéa précédent, les Parties intéressées se
 concerteront, si nécessaire, et se communiqueront les informations nécessaires.
 Art. 6
@@ -689,6 +732,7 @@ nécessaire à la réussite des actions de collaboration transfrontalière.
 
 12
 
+Coopération transfrontalière des collectivités ou autorités territoriales.
 Conv.-cadre européenne
 
 0.131.1
@@ -708,8 +752,11 @@ de chacune des Parties.
 parmi lesquels 3 au moins représentent les autorités régionales. Les présidents des
 délégations aux Comités, ou leurs représentants, participent, avec voix consultative,
 aux travaux de la Commission6.
-3. Les Comités, formés de ... délégations de ... membres, sont constitués sur l’initiative de la Commission et d’entente avec les autorités régionales et locales des zones
-frontalières visées par le présent accord. Les délégations aux Comités seront composées de représentants de ces autorités ou d’organismes régionaux ou locaux. En outre, un délégué sera désigné par les autorités centrales. Ce dernier sera, le cas
+3. Les Comités, formés de ... délégations de ... membres, sont constitués sur
+l’initiative de la Commission et d’entente avec les autorités régionales et locales des
+zones frontalières visées par le présent accord. Les délégations aux Comités seront
+composées de représentants de ces autorités ou d’organismes régionaux ou locaux.
+En outre, un délégué sera désigné par les autorités centrales. Ce dernier sera, le cas
 échéant, choisi parmi les organes qui représentent les autorités centrales dans les
 zones frontalières qui relèvent de la compétence des Comités.
 4. La Commission se réunit une fois par an au moins. Les Comités se réunissent
@@ -723,11 +770,11 @@ constitué ces délégations.
 
 Les chiffres relatifs aux nombres des membres de la Commission n’ont qu’un caractère
 indicatif et devront être adaptés aux situations particulières, comme par ailleurs
-l’ensemble des dispositions de ce modèle d’accord. Les auteurs des modèles d’accord
-ont voulu souligner par ces chiffres la nécessité de créer des Commissions composées
-d’un nombre limité de membres et capables de travailler avec efficacité. Par ailleurs,
-ils ont également voulu donner des indications sur la proportion entre, d’une part,
-les représentants des autorités centrales et, d’autre part, les représentants des autorités
+l’ensemble des dispositions de ce modèle d’accord. Les auteurs des modèles d’accord ont
+voulu souligner par ces chiffres la nécessité de créer des Commissions composées d’un
+nombre limité de membres et capables de travailler avec efficacité. Par ailleurs, ils ont
+également voulu donner des indications sur la proportion entre, d’une part, les
+représentants des autorités centrales et, d’autre part, les représentants des autorités
 régionales.
 
 13
@@ -743,7 +790,8 @@ dont la composition, le siège, les modalités de fonctionnement et le financeme
 fixés par un arrangement ad hoc entre les Parties sur proposition de la Commission
 ou, à défaut, par la Commission elle-même.
 Art. 5
-Les zones frontalières auxquelles s’étend l’application du présent accord seront déterminées dans une annexe à l’accord, annexe dont le contenu pourra être modifié
+Les zones frontalières auxquelles s’étend l’application du présent accord seront
+déterminées dans une annexe à l’accord, annexe dont le contenu pourra être modifié
 par simple échange de notes.
 Art. 6
 1. Les questions qui font l’objet de la concertation transfrontalière sont celles qui se
@@ -773,7 +821,8 @@ etc.);
 
 –
 
-Protection des eaux (lutte contre la pollution, construction de stations d’épuration, etc.);
+Protection des eaux (lutte contre la pollution, construction de stations
+d’épuration, etc.);
 
 –
 
@@ -808,6 +857,7 @@ Elle ne peut être interprétée comme modifiant les compétences des différent
 territoriales d’après le droit interne. En effet, au sein de la Commission sont représentées
 aussi bien les autorités centrales que régionales.
 
+Coopération transfrontalière des collectivités ou autorités territoriales.
 Conv.-cadre européenne
 
 0.131.1
@@ -845,8 +895,9 @@ projets éventuels tendant à la conclusion d’accords internationaux.
 3. La Commission peut faire appel à des experts pour l’étude de questions particulières.
 Art. 8
 1. Les Comités ont principalement pour tâche d’étudier les problèmes qui se posent
-dans les domaines visés à l’article 6 et d’émettre des propositions et des recommandations à ce sujet. Ils peuvent en être saisis par la Commission, par les autorités centrales, régionales ou locales des Parties ainsi que par des institutions, associations ou
-autres organismes de droit public ou privé. Ils peuvent également s’en saisir euxmêmes.
+dans les domaines visés à l’article 6 et d’émettre des propositions et des recommandations à ce sujet. Ils peuvent en être saisis par la Commission, par les autorités
+centrales, régionales ou locales des Parties ainsi que par des institutions, associations
+ou autres organismes de droit public ou privé. Ils peuvent également s’en saisir euxmêmes.
 2. Les Comités peuvent, pour l’étude de ces problèmes, constituer des groupes de
 travail. Ils peuvent de même faire appel à des experts et demander des avis de droit
 ou des rapports techniques. Les Comités doivent faire en sorte qu’une consultation
@@ -866,13 +917,15 @@ Coopération transfrontalière
 
 Art. 10
 1. Tant la Commission que les Comités sont habilités à régler, de commun accord
-entre leurs membres, les questions d’intérêt commun, dans la mesure où leurs membres en ont la compétence d’après la législation respective des Parties.
+entre leurs membres, les questions d’intérêt commun, dans la mesure où leurs
+membres en ont la compétence d’après la législation respective des Parties.
 2. La Commission et les Comités s’informent mutuellement des décisions prises à
 ce sujet.
 Art. 11
 1. Les délégations au sein de la Commission ou des Comités s’informent mutuellement des mesures prises par les autorités compétentes à la suite des recommandations formulées ou des projets d’accords élaborés conformément à l’art. 7.2 et à
 l’art. 9.2.
-2. La Commission et les Comités examinent la suite à donner aux dispositions prises par les autorités compétentes visées à l’alinéa premier.
+2. La Commission et les Comités examinent la suite à donner aux dispositions
+prises par les autorités compétentes visées à l’alinéa premier.
 
 1.3 Modèle d’accord interétatique sur la concertation locale
 transfrontalière
@@ -894,13 +947,15 @@ la coopération transfrontalière.
 
 16
 
+Coopération transfrontalière des collectivités ou autorités territoriales.
 Conv.-cadre européenne
 
 0.131.1
 
 Art. 3
 La vocation des groupes de concertation est d’assurer l’échange d’informations, la
-consultation réciproque, l’étude de questions d’intérêt commun, la définition d’objectifs identiques.
+consultation réciproque, l’étude de questions d’intérêt commun, la définition
+d’objectifs identiques.
 Leur activité s’effectue dans le respect des responsabilités propres de leurs membres
 et n’implique aucun transfert de compétence.
 Cependant, dans le cadre d’accords de coopération, les membres de ces groupes
@@ -914,7 +969,9 @@ interne, des associations destinées à fournir un support juridique à leur coo
 Ces associations seront constituées sur la base du droit civil des associations ou du
 droit commercial de l’un des Etats concernés. Pour l’application du régime juridique
 adopté, il est fait, le cas échéant, abstraction des conditions, formalités ou autorisations particulières liées à la nationalité des membres de ces associations.
-Les informations procurées aux autorités supérieures, conformément à l’art. 2, comporteront tout renseignement sur les activités des associations visées au présent article.
+Les informations procurées aux autorités supérieures, conformément à l’art. 2,
+comporteront tout renseignement sur les activités des associations visées au présent
+article.
 
 1.4 Modèle d’accord interétatique sur la coopération transfrontalière
 contractuelle entre autorités locales
@@ -971,17 +1028,19 @@ du tribunal qui les a rendues.
 
 La cohérence de l’accord subsisterait même si cet alinéa n’y était pas inclus.
 
+Coopération transfrontalière des collectivités ou autorités territoriales.
 Conv.-cadre européenne
 
 0.131.1
 
 Art. 6
-Les contrats conclus dans le cadre du présent accord subsistent après sa dénonciation. Toutefois, les contrats comporteront une clause autorisant les parties à les résilier moyennant le respect d’un préavis d’au moins cinq ans dans le cas où le présent
-accord aurait été lui-même dénoncé. Les Etats parties auront la faculté de provoquer
-l’application de cette clause.
+Les contrats conclus dans le cadre du présent accord subsistent après sa dénonciation. Toutefois, les contrats comporteront une clause autorisant les parties à les
+résilier moyennant le respect d’un préavis d’au moins cinq ans dans le cas où le
+présent accord aurait été lui-même dénoncé. Les Etats parties auront la faculté de
+provoquer l’application de cette clause.
 
-1.5 Modèle d’accord interétatique concernant les organismes
-de coopération transfrontalière entre autorités locales
+1.5 Modèle d’accord interétatique concernant les organismes de
+coopération transfrontalière entre autorités locales
 Note liminaire: Cet accord peut soit être conclu individuellement, soit en conjonction avec un ou plusieurs des modèles d’accords interétatiques (textes 1. 1 à 1. 5).
 Art. 1
 Pour des objets qu’elles sont admises en vertu du droit interne à réaliser dans le
@@ -998,11 +1057,12 @@ Art. 3
 les modifications de ces actes sont soumis à l’approbation des autorités supérieures
 de toutes les collectivités locales participantes. Il en est de même de l’entrée dans
 une association ou un syndicat déjà existant.
-2. Ces actes et leur approbation seront portés à la connaissance de toutes les populations intéressées suivant les modes de publicité appliqués dans chaque Etat. Il en
-est de même pour tout changement du siège social ainsi que pour toute décision
-concernant les personnes aptes à engager l’association ou le syndicat et les limites de
-leur pouvoir.
-3. Les actes ci-dessus seront dressés dans les langues officielles en usage dans chacun des Etats où ceux-ci devront avoir effet. Les divers textes feront également foi.
+2. Ces actes et leur approbation seront portés à la connaissance de toutes les populations intéressées suivant les modes de publicité appliqués dans chaque Etat. Il en est
+de même pour tout changement du siège social ainsi que pour toute décision concernant les personnes aptes à engager l’association ou le syndicat et les limites de leur
+pouvoir.
+3. Les actes ci-dessus seront dressés dans les langues officielles en usage dans
+chacun des Etats où ceux-ci devront avoir effet. Les divers textes feront également
+foi.
 
 19
 
@@ -1016,9 +1076,8 @@ Dans tous les cas, ils en désignent les membres, le nom et le siège. Ils défi
 mission de l’association ou du syndicat et éventuellement les fonctions et le lieu
 d’implantation des installations appelées à les réaliser. Ils règlent les conditions dans
 lesquelles les organes de gestion et d’administration sont désignés, la mesure des
-engagements des associés et de leur contribution aux charges communes: Les organes de gestion doivent comporter au moins un représentant des collectivités locales
-membres de chaque pays. Ils fixent la composition et le mode de délibération de
-l’assemblée générale, la forme des procès-verbaux de séance, les modes de dissolution et de liquidation, ainsi que les règles applicables en matière de budgets et de
+engagements des associés et de leur contribution aux charges communes: Les organes de gestion doivent comporter au moins un représentant des collectivités locales membres de chaque pays. Ils fixent la composition et le mode de délibération
+de l’assemblée générale, la forme des procès-verbaux de séance, les modes de dissolution et de liquidation, ainsi que les règles applicables en matière de budgets et de
 comptes.
 2. Les statuts doivent en outre comporter une disposition permettant aux associés de
 se retirer de l’association moyennant un délai dont ils fixent la durée, la liquidation
@@ -1030,20 +1089,24 @@ Les Parties s’engagent à accorder les autorisations nécessaires à l’accom
 sur leur territoire, par l’association ou le syndicat, de la mission qui lui incombe,
 sous réserve des exigences de l’ordre et de la sécurité publics.
 Art. 6
-Lorsque, par l’application du droit interne, l’association ou syndicat ne pourra disposer, sur le territoire d’un Etat, de certains pouvoirs, droits ou avantages nécessaires au bon accomplissement de sa mission au profit des collectivités locales membres relevant de cet Etat, celles-ci auront le droit et le devoir d’intervenir aux lieu et
-place de l’association ou syndicat, en vue d’exercer ou d’obtenir ces pouvoirs, droits
-ou avantages.
+Lorsque, par l’application du droit interne, l’association ou syndicat ne pourra disposer, sur le territoire d’un Etat, de certains pouvoirs, droits ou avantages nécessaires
+au bon accomplissement de sa mission au profit des collectivités locales membres
+relevant de cet Etat, celles-ci auront le droit et le devoir d’intervenir aux lieu et place
+de l’association ou syndicat, en vue d’exercer ou d’obtenir ces pouvoirs, droits ou
+avantages.
 Art. 7
 1. Les pouvoirs de tutelle ou de contrôle sur l’association ou syndicat sont exercés,
 conformément au droit interne, par les autorités compétentes de l’Etat de son siège.
 Celles-ci veillent également à la sauvegarde des intérêts des collectivités locales
 relevant d’autres Etats.
-2. Les autorités compétentes des autres pays ont un droit d’information sur les activités et les décisions de l’association ou syndicat et les actes pris dans l’exercice de
-la tutelle ou du contrôle. Elles reçoivent notamment, à leur demande, les textes
+2. Les autorités compétentes des autres pays ont un droit d’information sur les
+activités et les décisions de l’association ou syndicat et les actes pris dans l’exercice
+de la tutelle ou du contrôle. Elles reçoivent notamment, à leur demande, les textes
 adoptés et les procès-verbaux des réunions des organes de l’association ou syndicat,
 les comptes annuels, ainsi que le projet de budget, s’il existe, dès lors que le droit
 20
 
+Coopération transfrontalière des collectivités ou autorités territoriales.
 Conv.-cadre européenne
 
 0.131.1
@@ -1054,20 +1117,26 @@ ainsi qu’avec les autorités de tutelle ou de contrôle de celui-ci, leur adre
 observations et leur demander d’être consultées directement dans des cas et sur des
 questions déterminées.
 3. Les autorités compétentes des autres Etats auront également le droit de notifier à
-l’association ou au syndicat qu’elles s’opposeront à ce que les collectivités qui relèvent de leur compétence continuent à participer à l’association ou au syndicat. Cette
-notification dûment motivée sera tenue pour une cause d’exclusion et reprise comme
-telle dans les statuts. Les autorités visées aux par. 1 et 2 du présent article ont également le droit de se faire représenter par un délégué auprès des organes de gestion
-de l’association ou syndicat, ce délégué ayant la faculté d’assister à toutes les réunions desdits organes et d’en recevoir les ordres du jour et procès-verbaux.
+l’association ou au syndicat qu’elles s’opposeront à ce que les collectivités qui
+relèvent de leur compétence continuent à participer à l’association ou au syndicat.
+Cette notification dûment motivée sera tenue pour une cause d’exclusion et reprise
+comme telle dans les statuts. Les autorités visées aux par. 1 et 2 du présent article
+ont également le droit de se faire représenter par un délégué auprès des organes de
+gestion de l’association ou syndicat, ce délégué ayant la faculté d’assister à toutes les
+réunions desdits organes et d’en recevoir les ordres du jour et procès-verbaux.
 Art. 8
-Les prestations ou fournitures dont l’association ou syndicat sera chargé sur le territoire de ses membres, en conformité avec ses statuts, seront effectuées sous sa responsabilité et à la décharge complète de ceux-ci. L’association ou syndicat en sera
-également responsable envers les usagers et les tiers. Toutefois, ceux-ci conserveront
-contre les autorités locales, aux lieu et place desquelles les prestations ou fournitures
-auront été effectuées, tous les droits, actions et recours dont ils bénéficieraient à
-l’égard desdites autorités si celles-ci avaient conservé par-devers elles la charge
-d’effectuer les prestations ou fournitures. Les autorités qui auront fait l’objet de tels
-action ou recours disposeront d’une action récursoire contre l’association ou le syndicat.
+Les prestations ou fournitures dont l’association ou syndicat sera chargé sur le
+territoire de ses membres, en conformité avec ses statuts, seront effectuées sous sa
+responsabilité et à la décharge complète de ceux-ci. L’association ou syndicat en
+sera également responsable envers les usagers et les tiers. Toutefois, ceux-ci conserveront contre les autorités locales, aux lieu et place desquelles les prestations ou
+fournitures auront été effectuées, tous les droits, actions et recours dont ils bénéficieraient à l’égard desdites autorités si celles-ci avaient conservé par-devers elles la
+charge d’effectuer les prestations ou fournitures. Les autorités qui auront fait l’objet
+de tels action ou recours disposeront d’une action récursoire contre l’association ou
+le syndicat.
 Art. 9
-1. A défaut de conciliation, les contestations relatives au fonctionnement de l’association ou syndicat et opposant celui-ci à ses membres, ou deux ou plusieurs membres entre eux, sont portées devant les autorités administratives et judiciaires de
+1. A défaut de conciliation, les contestations relatives au fonctionnement de
+l’association ou syndicat et opposant celui-ci à ses membres, ou deux ou plusieurs
+membres entre eux, sont portées devant les autorités administratives et judiciaires de
 l’Etat dans lequel l’association ou syndicat a son siège.
 2. Tous autres litiges que ceux prévus au par. 1 sont portés devant les autorités
 administratives et les juridictions compétentes selon les règles ordinaires applicables
@@ -1085,8 +1154,8 @@ par. 3.
 
 Coopération transfrontalière
 
-2. Schémas d’accords, de statuts et de contrats à conclure
-entre autorités locales
+2. Schémas d’accords, de statuts et de contrats à conclure entre
+autorités locales
 Note liminaire:
 Les schémas d’accords, de contrats et de statuts destinés aux autorités locales
 De la même manière que pour les Etats, les collectivités locales devraient disposer
@@ -1094,7 +1163,8 @@ d’un certain choix d’accords et de contrats, choix qui existe déjà aujourd
 certain nombre d’Etats, comme le démontre la documentation assez nombreuse
 réunie sur les accords.
 Le système proposé comporte six schémas d’accords, de contrats et de statuts correspondant à des degrés et à des formules différentes de coopération transfrontalière
-locale. Ces schémas sont, selon l’objet et l’état des législations nationales, soit susceptibles d’une utilisation immédiate, soit subordonnés à l’adoption d’un accord
+locale. Ces schémas sont, selon l’objet et l’état des législations nationales, soit
+susceptibles d’une utilisation immédiate, soit subordonnés à l’adoption d’un accord
 interétatique réglant leur utilisation.
 D’une manière générale, la conclusion d’accords interétatiques, même là où elle ne
 paraît pas absolument indispensable, pourrait contribuer à préciser les conditions de
@@ -1121,6 +1191,7 @@ moyens d’instaurer la participation du public pourrait être le recours à une
 
 22
 
+Coopération transfrontalière des collectivités ou autorités territoriales.
 Conv.-cadre européenne
 
 0.131.1
@@ -1151,8 +1222,9 @@ Art. 2
 Chaque autorité locale Partie est représentée au groupe par une délégation de ...
 membres délégués par elle. Chaque délégation peut en accord avec le groupe se faire
 accompagner de représentants d’organismes socio-économiques privés et d’experts
-(cette variante exclut la participation à titre de membres d’entités autres que les autorités locales, ce qui différencierait cette formule de l’association de droit privé visée
-sous 2.3).
+(cette variante exclut la participation à titre de membres d’entités autres que les
+autorités locales, ce qui différencierait cette formule de l’association de droit privé
+visée sous 2.3).
 Variante possible: Le nombre des membres de chaque délégation peut varier. Peuvent devenir membres du groupe les autorités locales et régionales, les groupes
 socio-économiques et les personnes physiques qui souscriront au présent accord. Le
 groupe décide de l’admission de nouveaux membres. Chaque délégation peut, en
@@ -1193,14 +1265,17 @@ doyen d’âge.
 
 24
 
+Coopération transfrontalière des collectivités ou autorités territoriales.
 Conv.-cadre européenne
 
 0.131.1
 
 Relations avec les tiers et les autorités supérieures
 Art. 8
-Dans ses rapports avec les tiers, le groupe est représenté par son Président sauf dispositions particulières du règlement intérieur. Les autorités supérieures dont relèvent
-les membres du groupe peuvent obtenir de celui-ci, à leur demande, toute information sur les travaux du groupe et sont habilitées à y envoyer un observateur.
+Dans ses rapports avec les tiers, le groupe est représenté par son Président sauf
+dispositions particulières du règlement intérieur. Les autorités supérieures dont
+relèvent les membres du groupe peuvent obtenir de celui-ci, à leur demande, toute
+information sur les travaux du groupe et sont habilitées à y envoyer un observateur.
 
 Secrétariat et financement
 Art. 9
@@ -1215,7 +1290,9 @@ Adhésions et retraits
 Art. 10
 Peuvent devenir membres du groupe les autorités locales et régionales qui souscriront au présent accord. Le groupe décide de l’admission de nouveaux membres.
 Art. 11
-Tout membre peut se retirer du groupe par simple notification de sa décision au Président. Le retrait d’un membre n’affecte pas le fonctionnement du groupe sauf délibération formelle du groupe.
+Tout membre peut se retirer du groupe par simple notification de sa décision au
+Président. Le retrait d’un membre n’affecte pas le fonctionnement du groupe sauf
+délibération formelle du groupe.
 Art. 12
 Les Parties informeront le Secrétaire Général du Conseil de l’Europe de la conclusion de cet accord et lui en transmettront le texte.
 
@@ -1264,6 +1341,7 @@ leurs attributions, les mesures nécessaires à la réalisation des objectifs vi
 
 les Parties s’engagent à ne rien faire qui puisse aller à l’encontre des objectifs communs visés par le présent accord.
 
+Coopération transfrontalière des collectivités ou autorités territoriales.
 Conv.-cadre européenne
 
 0.131.1
@@ -1290,7 +1368,8 @@ autorités concernées.
 Conciliation
 Art. 5
 Chaque membre du groupe de concertation (chaque Partie s’il n’y a pas de groupe)
-peut saisir le groupe (l’autre Partie s’il n’y a pas de groupe) chaque fois qu’elle considère que l’accord n’a pas été appliqué:
+peut saisir le groupe (l’autre Partie s’il n’y a pas de groupe) chaque fois qu’elle
+considère que l’accord n’a pas été appliqué:
 –
 
 soit que la consultation préalable n’est pas intervenue,
@@ -1316,15 +1395,14 @@ L’instance de contrôle exprime son avis sur le respect ou le non respect de l
 Elle est habilitée à rendre public son avis.
 Art. 7
 Les Parties informeront le Secrétaire Général du Conseil de l’Europe de la conclusion de cet accord et lui en transmettront le texte.
-
 27
 
 0.131.1
 
 Coopération transfrontalière
 
-2.3 Schéma pour la création d’associations transfrontalières
-de droit privé
+2.3 Schéma pour la création d’associations transfrontalières de droit
+privé
 Note liminaire: Il est présumé que la participation d’une collectivité locale d’un Etat
 à une association de droit privé d’un autre Etat est possible selon les mêmes règles et
 les mêmes conditions qui s’appliquent à la participation de ladite collectivité locale à
@@ -1371,8 +1449,8 @@ l’engagement, pour les Parties, d’informer le Secrétaire Général du Conse
 de l’Europe de la création d’une association transfrontalière et de lui en
 communiquer les statuts.
 
-2.4 Schéma de contrat de fourniture ou de prestation de services
-entre collectivités locales frontalières (de type «droit privé»)
+2.4 Schéma de contrat de fourniture ou de prestation de services entre
+collectivités locales frontalières (de type «droit privé»)
 Note liminaire: Il est présumé que les collectivités locales sont habilitées à conclure
 un tel type de contrat avec des autorités locales d’autres pays. Si cela n’est pas le
 cas, cette possibilité devrait être prévue dans le cadre d’un accord interétatique (voir
@@ -1381,13 +1459,14 @@ Il s’agit d’un type de contrat auquel peuvent avoir recours les collectivit�
 pour la vente, la location, un marché de travaux, la fourniture de biens ou de prestations, la cession de droits d’exploitation, etc. Le recours par les collectivités locales à
 des contrats type «droit privé» est plus ou moins admis selon les législations et les
 pratiques nationales, et la distinction entre contrats types de «droit privé» et de
+«droit public» est difficile à tracer. Néanmoins, on admet que ce type de contrat peut
 28
 
+Coopération transfrontalière des collectivités ou autorités territoriales.
 Conv.-cadre européenne
 
 0.131.1
 
-«droit public» est difficile à tracer. Néanmoins, on admet que ce type de contrat peut
 être utilisé chaque fois que, selon l’interprétation prévalant dans chaque pays, il
 s’agit d’une opération plutôt de type commercial ou économique qu’une personne
 physique ou morale de droit privé aurait également pu conclure. Pour toute opération
@@ -1431,23 +1510,24 @@ L’art. 6 stipule s’il y a lieu des questions liées au régime monétaire (m
 laquelle doit être payé le prix ainsi que le mode de réévaluation pour les prestations
 de longue durée) et les problèmes d’assurance.
 
+Procédure d’arbitrage
+L’art. 7 prévoit s’il y a lieu une procédure de conciliation et prévoit une procédure
+d’arbitrage.
+Dans cette dernière éventualité la commission d’arbitrage est composée comme suit:
 29
 
 0.131.1
 
 Coopération transfrontalière
 
-Procédure d’arbitrage
-L’art. 7 prévoit s’il y a lieu une procédure de conciliation et prévoit une procédure
-d’arbitrage.
-Dans cette dernière éventualité la commission d’arbitrage est composée comme suit:
 –
 
 chaque Partie ayant un intérêt opposé désigne (Variante: les présidents des
 juridictions compétentes en matière administrative, dont relève chacune des
 Parties, désignent) une personne en tant que membre de la commission
 d’arbitrage et les Parties ensemble procèdent à la désignation d’un ou deux
-membres indépendants de manière à parvenir à un chiffre impair de membres;
+membres indépendants de manière à parvenir à un chiffre impair de
+membres;
 
 –
 
@@ -1459,8 +1539,8 @@ contrat.
 Art. 9. Les Parties informeront le Secrétaire Général du Conseil de l’Europe de la
 conclusion de cet accord et lui en transmettront le texte.
 
-2.5 Schéma de contrat de fourniture ou de prestation de services
-entre collectivités locales frontalières (de type «droit public»)
+2.5 Schéma de contrat de fourniture ou de prestation de services entre
+collectivités locales frontalières (de type «droit public»)
 Note liminaire: Cette catégorie de contrats se rapproche de celle prévue sous 2.4
 (contrats conclus dans un but déterminé). Cette catégorie vise plus particulièrement
 la concession de services publics ou de travaux publics (ou en tout cas considérés
@@ -1469,31 +1549,34 @@ d’une commune à une autre commune ou à un autre organisme de l’autre côt�
 frontière. La concession de telles prestations de caractère public comporte des responsabilités et des risques particuliers liés aux services publics, qui nécessitent par
 conséquent l’introduction dans le contrat de dispositions supplémentaires à celles
 prévues pour le contrat de type «droit privé».
-La possibilité de «faire passer la frontière» à de tels types de contrats n’est pas forcément admise par tous les pays et, de ce fait, une telle possibilité et la détermination
-des conditions de recours à de tels contrats devraient souvent être préalablement
+La possibilité de «faire passer la frontière» à de tels types de contrats n’est pas
+forcément admise par tous les pays et, de ce fait, une telle possibilité et la détermination des conditions de recours à de tels contrats devraient souvent être préalablement
 réglées dans un accord interétatique, (voir modèle d’accord 1.4).
+Le recours à un tel contrat dont la conception et la réalisation sont finalement
+simples pourrait dans certains cas éviter la création d’un organisme commun de type
+«Syndicat intercommunal transfrontalier» (voir 2.6) qui pose d’autres problèmes
+juridiques.
 
 9
 
 30
 
 Cette formule pourrait rendre des services aux collectivités frontalières, notamment en
-matière de pollution: une collectivité pourrait offrir un concours financier à une autre
-pour que cette dernière réalise certains travaux relevant de sa compétence,
-mais présentant un certain intérêt pour la première.
+matière de pollution: une collectivité pourrait offrir un concours financier à une autre pour
+que cette dernière réalise certains travaux relevant de sa compétence, mais présentant un
+certain intérêt pour la première.
 
+Coopération transfrontalière des collectivités ou autorités territoriales.
 Conv.-cadre européenne
 
 0.131.1
 
-Le recours à un tel contrat dont la conception et la réalisation sont finalement simples pourrait dans certains cas éviter la création d’un organisme commun de type
-«Syndicat intercommunal transfrontalier» (voir 2.6) qui pose d’autres problèmes
-juridiques.
-
 Dispositions contractuelles à prévoir
 Dans, le cas où le contrat met en jeu, au moins dans un des pays, l’établissement ou
-la gestion du domaine public, d’un service public ou d’un ouvrage public d’une collectivité locale, il est nécessaire de prévoir des garanties contractuelles conformément aux règles en vigueur dans le ou les pays concernés.
-Par ailleurs, le contrat fera, pour autant que de besoin, référence aux conditions particulières suivantes:
+la gestion du domaine public, d’un service public ou d’un ouvrage public d’une
+collectivité locale, il est nécessaire de prévoir des garanties contractuelles conformément aux règles en vigueur dans le ou les pays concernés.
+Par ailleurs, le contrat fera, pour autant que de besoin, référence aux conditions
+particulières suivantes:
 1.
 
 au règlement fixant les conditions d’établissement ou de fonctionnement de
@@ -1518,8 +1601,9 @@ résulter;
 
 5.
 
-aux modalités des relations qui résulteront de l’entreprise ou de l’exploitation considérée entre, d’une part, les usagers de l’ouvrage ou du service, et,
-d’autre part, l’exploitant (par exemple, conditions d’accès, redevances, etc.);
+aux modalités des relations qui résulteront de l’entreprise ou de
+l’exploitation considérée entre, d’une part, les usagers de l’ouvrage ou du
+service, et, d’autre part, l’exploitant (par exemple, conditions d’accès, redevances, etc.);
 
 6.
 
@@ -1536,19 +1620,18 @@ l’exploitation d’un ouvrage ou équipement public ou d’un service public.
 La création et le fonctionnement de cette association ou de ce syndicat dépendront
 essentiellement de la législation applicable et des éventuelles précisions que comportera un accord interétatique préalable autorisant cette forme de coopération (voir
 modèle 1.5).
-
-31
-
-0.131.1
-
-Coopération transfrontalière
-
 Ci-après figure la liste des dispositions que les statuts devraient fixer, dans la mesure
 où la loi applicable ne les prévoit pas.
 Les statuts détermineront notamment:
 1.
 
 les membres fondateurs de l’association et les conditions d’adhésion de nouveaux membres;
+
+31
+
+0.131.1
+
+Coopération transfrontalière
 
 2.
 
