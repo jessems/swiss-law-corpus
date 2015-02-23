@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Verordnung vom 18. März 2004 zum Bundesgesetz über die Schweizerische Nationalbank (Nationalbankverordnung, NBV)"
 short: "NBV"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20150101-de-pdf-a.pdf"
+version: "2015-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20150224/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20150224-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Schweizerische Nationalbank
 951.131
 
 (Nationalbankverordnung, NBV)
-vom 18. März 2004 (Stand am 1. Januar 2015)
+vom 18. März 2004 (Stand am 24. Februar 2015)
 
 Die Schweizerische Nationalbank,
 gestützt auf die Artikel 15 Absatz 3, 17 Absatz 2, 18 Absatz 5, 20 Absatz 3
@@ -57,7 +57,8 @@ Sinne von Artikel 10 des Börsengesetzes vom 24. März 19954 verfügt;
 
 c.5 Fondsleitung eines Anlagefonds: jede Gesellschaft im Sinne von Artikel 28
 des Kollektivanlagengesetzes vom 23. Juni 20066;
-
+d.7 Vertreter eines ausländischen Anlagefonds: jede Person und Gesellschaft im
+Sinne von Artikel 123 des Kollektivanlagengesetzes vom 23. Juni 2006;
 AS 2004 2033
 1
 SR 951.11
@@ -73,6 +74,9 @@ Fassung gemäss Ziff. I der V der SNB vom 12. April 2007, in Kraft seit 1. Juli 
 (AS 2007 2791).
 6
 SR 951.31
+7
+Fassung gemäss Ziff. I der V der SNB vom 12. April 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2791).
 
 1
 
@@ -80,8 +84,6 @@ SR 951.31
 
 Kreditinstitute
 
-d.7 Vertreter eines ausländischen Anlagefonds: jede Person und Gesellschaft im
-Sinne von Artikel 123 des Kollektivanlagengesetzes vom 23. Juni 2006;
 e.8 Versicherung: jede Einrichtung im Sinne von Artikel 2 des Versicherungsaufsichtsgesetzes vom 17. Dezember 20049;
 f.
 
@@ -107,8 +109,11 @@ Effekten;
 l.15 zentrale Gegenpartei: jede auf förmlich vereinbarten, gemeinsamen Regeln
 und Verfahren beruhende Einrichtung, welche zwischen Gegenparteien eines an einem oder mehreren Märkten gehandelten Kontrakts tritt und somit
 als Käufer für jeden Verkäufer und als Verkäufer für jeden Käufer fungiert;
+m.16 Betreiber: jede Person und Gesellschaft, die eine Finanzmarktinfrastruktur
+betreibt;
+n.17 indirekter Teilnehmer: jede Gesellschaft, die über einen direkten Teilnehmer
+die Dienstleistungen einer Finanzmarktinfrastruktur in Anspruch nimmt;
 
-7
 8
 9
 10
@@ -117,11 +122,10 @@ als Käufer für jeden Verkäufer und als Verkäufer für jeden Käufer fungiert
 13
 14
 15
+16
 
 2
 
-Fassung gemäss Ziff. I der V der SNB vom 12. April 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2791).
 Fassung gemäss Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1987).
 SR 961.01
@@ -136,15 +140,13 @@ Eingefügt durch Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 
 (AS 2013 1987).
 Eingefügt durch Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1987).
+Eingefügt durch Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1987).
 
 Nationalbankverordnung
 
 951.131
 
-m.16 Betreiber: jede Person und Gesellschaft, die eine Finanzmarktinfrastruktur
-betreibt;
-n.17 indirekter Teilnehmer: jede Gesellschaft, die über einen direkten Teilnehmer
-die Dienstleistungen einer Finanzmarktinfrastruktur in Anspruch nimmt;
 o.18 operationelles Risiko: das Risiko, dass infolge der Unangemessenheit oder
 des Versagens von internen Verfahren, Menschen oder Systemen oder infolge von externen Ereignissen die Funktionsweise der Finanzmarktinfrastruktur beeinträchtigt wird oder finanzielle Verluste entstehen;
 p.19 allgemeines Geschäftsrisiko: das Risiko, dass ein Betreiber einer Finanzmarktinfrastruktur Verluste erleidet, die nicht in direktem Zusammenhang
@@ -163,7 +165,6 @@ im Meldeformular.
 
 (FINMA) über die Rechnungslegung der Banken24 verwendeten Begriffe massgebend.25
 
-16
 17
 18
 19
@@ -174,8 +175,6 @@ im Meldeformular.
 24
 25
 
-Eingefügt durch Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1987).
 Eingefügt durch Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1987).
 Eingefügt durch Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013
@@ -1245,9 +1244,8 @@ Arbeitstage für andere Finanzinstrumente.
 
 3 Eine zentrale Gegenpartei verwendet für die Berechnung der Ersteinschusszahlun-
 
-gen die Marktpreisveränderungen der den Forderungen und Verpflichtungen
-zugrunde liegenden Finanzinstrumente über mindestens die letzten zwölf Monate.
-Sie kann andere und zusätzliche Zeitperioden wählen, falls daraus höhere Ersteinschusszahlungen resultieren.
+gen die Marktpreisveränderungen der den Forderungen und Verpflichtungen zugrunde liegenden Finanzinstrumente über mindestens die letzten zwölf Monate. Sie
+kann andere und zusätzliche Zeitperioden wählen, falls daraus höhere Ersteinschusszahlungen resultieren.
 4 Eine zentrale Gegenpartei, die für die Berechnung der Ersteinschusszahlungen
 
 eines Teilnehmers dessen Forderungen und Verpflichtungen verrechnet, trifft auch
@@ -1608,9 +1606,7 @@ Verwahrungsstelle oder an das andere Effektenabwicklungssystem entstehen, mit ei
 b.
 
 erlaubt die zentrale Verwahrungsstelle oder das Effektenabwicklungssystem
-die Weiterverwendung der von der anderen zentralen Verwahrungsstelle
-oder dem anderen Effektenabwicklungssystem provisorisch erhaltenen Effekten erst, wenn der ursprüngliche Übertrag nicht mehr abgeändert oder
-widerrufen werden kann;
+die Weiterverwendung der von der anderen zentralen Verwahrungsstelle oder dem anderen Effektenabwicklungssystem provisorisch erhaltenen Effekten erst, wenn der ursprüngliche Übertrag nicht mehr abgeändert oder widerrufen werden kann;
 
 c.
 
@@ -1931,8 +1927,7 @@ Besondere Bestimmungen:
 
 Fassung gemäss Ziff. II der V der SNB vom 3. Sept. 2009 (AS 2009 6373). Bereinigt
 gemäss Ziff. I der V der SNB vom 23. Juni 2011 (AS 2011 5043), Ziff. II der V der SNB
-vom 10. Juni 2013 (AS 2013 1987) und vom 7. Mai 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3023).
+vom 10. Juni 2013 (AS 2013 1987), vom 7. Mai 2014 (AS 2014 3023) und gemäss Berichtigung vom 24. Febr. 2015 (AS 2015 643).
 4. Kapitel, Art. 25–42 der Bankenverordnung vom 30. April 2014 (SR 952.02).
 FINMA Rundschreiben RS 2015/1 vom 27. März 2014 betreffend Rechnungslegung
 Banken.
@@ -2523,173 +2518,6 @@ Nationalbankverordnung
 
 Bezeichnung der Erhebung:
 
-Erhebungen im Bereich der Zahlungsbilanz
-
-Erhebungsgegenstand:
-
-Grenzüberschreitender Handel mit Waren (ohne
-Aussenhandel gemäss Erhebung der Oberzolldirektion) und Dienstleistungen, Transithandel, grenzüberschreitende Arbeits- und Vermögenseinkommen,
-Übertragungen und Kapitalverkehr (Stromgrössen)
-gemäss den Richtlinien des Internationalen Währungsfonds (IWF) sowie den Anforderungen der
-Europäischen Union (EU) gemäss dem bilateralen
-Statistikabkommen47. Gliederung nach Ländern, Art
-der Transaktionen sowie nach Wirtschaftssektoren
-– Erhebung der Ertragsbilanz (Dienste, ausgewählte
-Waren, Vermögenseinkommen und Übertragungen) mittels allgemeinem Fragebogen bei
-Unternehmen aller Branchen sowie zusätzlichen
-branchenspezifischen Fragebögen bei Banken,
-Versicherungen und Speditions- und Logistikunternehmen
-– Erhebung der Direktinvestitionen (inkl. Erträge)
-– Erhebung der übrigen Guthaben und Verpflichtungen (inkl. Erträge)
-
-Art der Erhebung:
-
-Teilerhebungen
-
-Auskunftspflichtige Institute: Juristische Personen und Gesellschaften, wenn der Transaktionswert 100 000 Franken je Erhebungsgegenstand
-(1 Million Franken je Erhebungsgegenstand im
-Bereich des Kapitalverkehrs) überschreitet
-Erhebungsstufe:
-
-–
-
-Periodizität:
-
-Quartalsweise oder jährlich
-
-Einreichefrist nach Stichtag:
-
-Vierteljährliche Meldung: 1 Monat
-Jährliche Meldung: 3 Monate
-
-Besondere Bestimmungen:
-
-Die Auskunftspflicht ist ebenfalls erfüllt, wenn die
-am Zahlungsverkehr beteiligte Bank die Transaktion
-meldet
-
-47
-
-Abkommen vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft und
-der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik
-(SR 0.431.026.81).
-
-43
-
-951.131
-
-Kreditinstitute
-
-Bezeichnung der Erhebung:
-
-Erhebungen der Leistungsbilanz
-
-Erhebungsgegenstand:
-
-Grenzüberschreitender Handel mit Waren (ohne
-Aussenhandel gemäss Erhebung der Eidgenössischen
-Zollverwaltung) und Dienstleistungen, Transithandel,
-Handel im Zusammenhang mit Lohnveredelung und
-Produktion im Ausland, grenzüberschreitende
-Arbeits- und Vermögenseinkommen sowie Übertragungen gemäss den Richtlinien des Internationalen
-Währungsfonds (IWF) sowie den Anforderungen der
-Europäischen Union (EU) gemäss dem Abkommen
-vom 26. Oktober 200448 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
-Gemeinschaft über die Zusammenarbeit im Bereich
-der Statistik. Gliederung nach Ländern, Art der
-Transaktionen sowie nach Wirtschaftssektoren
-
-Art der Erhebung:
-
-Teilerhebungen
-
-Auskunftspflichtige Institute: Juristische Personen und Gesellschaften, wenn der
-Transaktionswert 100 000 Franken je Erhebungsgegenstand überschreitet
-Erhebungsstufe:
-
-–
-
-Periodizität:
-
-Quartalsweise oder jährlich
-
-Einreichefrist nach Stichtag:
-
-Vierteljährliche Meldung: 1 Monat
-Jährliche Meldung: 3 Monate
-
-Besondere Bestimmungen:
-
-48
-
-44
-
-SR 0.431.026.81
-
-Die Auskunftspflicht ist ebenfalls erfüllt, wenn die
-am Zahlungsverkehr beteiligte Bank die Transaktion
-meldet
-
-951.131
-
-Nationalbankverordnung
-
-Bezeichnung der Erhebung:
-
-Erhebungen der Kapitalverflechtungen
-mit dem Ausland
-
-Erhebungsgegenstand:
-
-Grenzüberschreitende Kapitalflüsse (Transaktionen),
-Kapitalbestände (Auslandaktiven und -passiven) und
-Kapitalerträge gemäss den Richtlinien des Internationalen Währungsfonds (IWF) sowie den Anforderungen der Europäischen Union (EU) gemäss dem
-Abkommen vom 26. Oktober 200449 zwischen der
-Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im
-Bereich der Statistik. Die Erhebung umfasst sowohl
-konzerninterne Beziehungen (Direktinvestitionen)
-als auch die Beziehungen zu Dritten
-Die Direktinvestoren melden auch operative Angaben über Mehrheitsbeteiligungen im Ausland (Personalbestand, Umsatz, Anzahl Unternehmen), die
-Direktinvestitionsunternehmen zusätzlich den Personalbestand im Inland. Gliederung nach Ländern,
-Kapitalarten, Währungen sowie nach Wirtschaftssektoren
-
-Art der Erhebung:
-
-Teilerhebungen
-
-Auskunftspflichtige Institute: Juristische Personen und Gesellschaften, wenn der
-Transaktionswert 1 Million Franken je Erhebungsgegenstand überschreitet bzw. wenn die Auslandaktiven oder -passiven zum Erhebungszeitpunkt
-10 Millionen Franken je Erhebungsgegenstand übersteigen
-Erhebungsstufe:
-
-–
-
-Periodizität:
-
-Quartalsweise oder jährlich
-
-Einreichefrist nach Stichtag:
-
-Vierteljährliche Meldung: 1 Monat
-Jährliche Meldung: 3 Monate
-
-Besondere Bestimmungen:
-
-49
-
-Die Auskunftspflicht ist ebenfalls erfüllt, wenn die
-am Zahlungsverkehr beteiligte oder mit der Verwahrung der Auslandaktiven beauftragte Bank den Erhebungsgegenstand meldet
-
-SR 0.431.026.81
-
-45
-
-951.131
-
-Kreditinstitute
-
-Bezeichnung der Erhebung:
-
 Devisen- und Derivaterhebung
 (BIS OTC Derivatives Statistics)
 
@@ -2724,11 +2552,119 @@ Besondere Bestimmungen:
 
 –
 
-46
+43
+
+951.131
+
+Kreditinstitute
+
+Bezeichnung der Erhebung:
+
+Erhebungen der Leistungsbilanz
+
+Erhebungsgegenstand:
+
+Grenzüberschreitender Handel mit Waren (ohne
+Aussenhandel gemäss Erhebung der Eidgenössischen
+Zollverwaltung) und Dienstleistungen, Transithandel,
+Handel im Zusammenhang mit Lohnveredelung und
+Produktion im Ausland, grenzüberschreitende
+Arbeits- und Vermögenseinkommen sowie Übertragungen gemäss den Richtlinien des Internationalen
+Währungsfonds (IWF) sowie den Anforderungen der
+Europäischen Union (EU) gemäss dem Abkommen
+vom 26. Oktober 200447 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Gemeinschaft über die Zusammenarbeit im Bereich
+der Statistik. Gliederung nach Ländern, Art der
+Transaktionen sowie nach Wirtschaftssektoren
+
+Art der Erhebung:
+
+Teilerhebungen
+
+Auskunftspflichtige Institute: Juristische Personen und Gesellschaften, wenn der
+Transaktionswert 100 000 Franken je Erhebungsgegenstand überschreitet
+Erhebungsstufe:
+
+–
+
+Periodizität:
+
+Quartalsweise oder jährlich
+
+Einreichefrist nach Stichtag:
+
+Vierteljährliche Meldung: 1 Monat
+Jährliche Meldung: 3 Monate
+
+Besondere Bestimmungen:
+
+47
+
+44
+
+SR 0.431.026.81
+
+Die Auskunftspflicht ist ebenfalls erfüllt, wenn die
+am Zahlungsverkehr beteiligte Bank die Transaktion
+meldet
 
 951.131
 
 Nationalbankverordnung
+
+Bezeichnung der Erhebung:
+
+Erhebungen der Kapitalverflechtungen
+mit dem Ausland
+
+Erhebungsgegenstand:
+
+Grenzüberschreitende Kapitalflüsse (Transaktionen),
+Kapitalbestände (Auslandaktiven und -passiven) und
+Kapitalerträge gemäss den Richtlinien des Internationalen Währungsfonds (IWF) sowie den Anforderungen der Europäischen Union (EU) gemäss dem
+Abkommen vom 26. Oktober 200448 zwischen der
+Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im
+Bereich der Statistik. Die Erhebung umfasst sowohl
+konzerninterne Beziehungen (Direktinvestitionen)
+als auch die Beziehungen zu Dritten
+Die Direktinvestoren melden auch operative Angaben über Mehrheitsbeteiligungen im Ausland (Personalbestand, Umsatz, Anzahl Unternehmen), die
+Direktinvestitionsunternehmen zusätzlich den Personalbestand im Inland. Gliederung nach Ländern,
+Kapitalarten, Währungen sowie nach Wirtschaftssektoren
+
+Art der Erhebung:
+
+Teilerhebungen
+
+Auskunftspflichtige Institute: Juristische Personen und Gesellschaften, wenn der
+Transaktionswert 1 Million Franken je Erhebungsgegenstand überschreitet bzw. wenn die Auslandaktiven oder -passiven zum Erhebungszeitpunkt
+10 Millionen Franken je Erhebungsgegenstand übersteigen
+Erhebungsstufe:
+
+–
+
+Periodizität:
+
+Quartalsweise oder jährlich
+
+Einreichefrist nach Stichtag:
+
+Vierteljährliche Meldung: 1 Monat
+Jährliche Meldung: 3 Monate
+
+Besondere Bestimmungen:
+
+48
+
+Die Auskunftspflicht ist ebenfalls erfüllt, wenn die
+am Zahlungsverkehr beteiligte oder mit der Verwahrung der Auslandaktiven beauftragte Bank den Erhebungsgegenstand meldet
+
+SR 0.431.026.81
+
+45
+
+951.131
+
+Kreditinstitute
 
 Bezeichnung der Erhebung:
 
@@ -2741,7 +2677,7 @@ Erhebungsgegenstand:
 Forderungen und Verpflichtungen (Bestandesgrössen) gegenüber dem Ausland, schweizerische Direktinvestitionen im Ausland und ausländische Direktinvestitionen in der Schweiz gemäss den Richtlinien
 des Internationalen Währungsfonds (IWF) sowie
 den Anforderungen der Europäischen Union (EU)
-gemäss dem bilateralen Statistikabkommen50. Gliederung nach Ländern, Art der Bestandesgrössen
+gemäss dem bilateralen Statistikabkommen49. Gliederung nach Ländern, Art der Bestandesgrössen
 sowie nach Wirtschaftssektoren. Die Erhebung der
 Direktinvestitionen umfasst auch Angaben zum
 Personalbestand der Direktinvestoren und der Direktinvestitionsunternehmen
@@ -2769,17 +2705,17 @@ Besondere Bestimmungen:
 
 –
 
-50
+49
+
+46
 
 Abkommen vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik
 (SR 0.431.026.81).
 
-47
-
 951.131
 
-Kreditinstitute
+Nationalbankverordnung
 
 Bezeichnung der Erhebung:
 
@@ -2813,11 +2749,11 @@ Besondere Bestimmungen:
 
 –
 
-48
+47
 
 951.131
 
-Nationalbankverordnung
+Kreditinstitute
 
 Bezeichnung der Erhebung:
 
@@ -2863,11 +2799,11 @@ Besondere Bestimmungen:
 
 –
 
-49
+48
 
 951.131
 
-Kreditinstitute
+Nationalbankverordnung
 
 Bezeichnung der Erhebung:
 
@@ -2901,51 +2837,7 @@ Besondere Bestimmungen:
 
 –
 
-50
-
-951.131
-
-Nationalbankverordnung
-
-Bezeichnung der Erhebung:
-
-Bargeldloser Zahlungsverkehr –
-Kundenzahlungen bei Banken
-
-Erhebungsgegenstand:
-
-Kundenzahlungen bei Banken, welche innerhalb
-eines Quartals ausgelöst respektive empfangen
-werden. Unterteilung nach Zahlungseingängen und
-Zahlungsausgängen; Gliederung nach inländischen
-und grenzüberschreitenden Zahlungen und nach
-Währungen. Zusätzliche Unterteilung der
-Zahlungsausgänge in Schweizer Franken nach Art
-der Auftragserteilung
-
-Art der Erhebung:
-
-Teilerhebung
-
-Auskunftspflichtige Institute: die 26 bedeutendsten Banken im schweizerischen
-Zahlungsverkehr
-Erhebungsstufe:
-
-Geschäftsstelle
-
-Periodizität:
-
-Quartalsweise
-
-Einreichefrist nach Stichtag:
-
-1 Monat
-
-Besondere Bestimmungen:
-
-–
-
-51
+49
 
 951.131
 
@@ -2980,4 +2872,4 @@ Besondere Bestimmungen:
 
 –
 
-52
+50

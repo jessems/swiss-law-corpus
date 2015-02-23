@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordonnance du 18 mars 2004 relative à la loi fédérale sur la Banque nationale suisse (Ordonnance de la Banque nationale, OBN)"
 short: "OBN"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20150101-fr-pdf-a.pdf"
+version: "2015-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20150224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20150224-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 relative à la loi fédérale sur la Banque nationale suisse
 (Ordonnance de la Banque nationale, OBN)
-du 18 mars 2004 (Etat le 1er janvier 2015)
+du 18 mars 2004 (Etat le 24 février 2015)
 
 La Banque nationale suisse,
 vu les art. 15, al. 3, 17, al. 2, 18, al. 5, 20, al. 3, et 23, al. 1, de la loi
@@ -114,8 +114,7 @@ k.14 dépositaire central: tout dispositif qui repose sur des règles et procéd
 communes, formellement convenues, et sert à la conservation centralisée de
 titres;
 l.15 contrepartie centrale: tout dispositif qui repose sur des règles et procédures
-communes, formellement convenues, et intervient entre les parties à un
-contrat négocié sur un ou plusieurs marchés en se substituant au vendeur visà-vis de chaque acheteur et à l’acheteur vis-à-vis de chaque vendeur;
+communes, formellement convenues, et intervient entre les parties à un contrat négocié sur un ou plusieurs marchés en se substituant au vendeur vis-àvis de chaque acheteur et à l’acheteur vis-à-vis de chaque vendeur;
 m.16 exploitant: toute personne ou société qui exploite une infrastructure des marchés financiers;
 8
 9
@@ -468,7 +467,6 @@ a.
 
 les pièces de monnaie courantes (sans les monnaies
 commémoratives ni les monnaies de thésaurisation):
-
 à 100 %
 
 b.
@@ -590,8 +588,8 @@ O de la Banque nationale
 
 Chapitre 4 Surveillance des infrastructures des marchés financiers31
 Section 132
-Détermination des infrastructures des marchés financiers
-et des processus opérationnels d’importance systémique
+Détermination des infrastructures des marchés
+financiers et des processus opérationnels d’importance systémique
 Art. 18
 
 Obligation d’informer
@@ -631,9 +629,9 @@ b.
 quels processus opérationnels d’une infrastructure des marchés financiers
 d’importance systémique sont importants pour la stabilité du système financier suisse.
 
-2 Elle demande à l’exploitant de lui fournir les informations et documents nécessai-
+2 Elle demande à l’exploitant de lui fournir les informations et documents néces-
 
-res dans un délai donné et fixe la forme sous laquelle ils doivent être remis.
+saires dans un délai donné et fixe la forme sous laquelle ils doivent être remis.
 3 Avant d'établir le constat au sens de l’al. 1, elle donne à l’exploitant la possibilité
 
 de prendre position et consulte la FINMA.
@@ -735,7 +733,8 @@ a.
 
 si sa non-disponibilité peut causer de lourdes pertes ou de graves problèmes
 de liquidités ou opérationnels à des intermédiaires financiers ou à d’autres
-infrastructures des marchés financiers, ou provoquer des perturbations graves sur les marchés financiers; et
+infrastructures des marchés financiers, ou provoquer des perturbations
+graves sur les marchés financiers; et
 
 b.
 
@@ -1214,15 +1213,13 @@ dépassés. Elles sont de plus habilitées à procéder à des appels de marge e
 journée et sont en mesure de le faire.
 3 Les marges et les contributions au fonds de défaillance couvrent les risques de
 
-crédit, effectifs et potentiels, dans un grand nombre de scénarios. Ceux-ci comprennent notamment la défaillance, dans des conditions de marché extrêmes mais plausibles, du participant ou groupe de participants et des deux participants ou groupes de
-participants vis-à-vis desquels les contreparties centrales présentent les risques de
+crédit, effectifs et potentiels, dans un grand nombre de scénarios. Ceux-ci comprennent notamment la défaillance, dans des conditions de marché extrêmes mais plausibles, du participant ou groupe de participants et des deux participants ou groupes
+de participants vis-à-vis desquels les contreparties centrales présentent les risques de
 crédit potentiels les plus élevés. Un groupe de participants comprend l’ensemble des
 participants appartenant à un même groupe d’entreprises.
-4 Pour
+4 Pour couvrir les pertes éventuelles en cas de défaillance d’un participant, les con-
 
-couvrir les pertes éventuelles en cas de défaillance d’un participant, les
-contreparties centrales recourent aux garanties et aux fonds propres dans l’ordre
-suivant:
+treparties centrales recourent aux garanties et aux fonds propres dans l’ordre suivant:
 a.
 
 marges du participant défaillant;
@@ -1262,9 +1259,9 @@ moins cinq jours ouvrables pour les produits dérivés négociés hors bourse et
 moins deux jours ouvrables pour les autres instruments financiers.
 3 Pour calculer les dépôts de garantie initiaux, les contreparties centrales se réfèrent
 
-aux variations de prix de marché des instruments financiers sous-jacents aux créances et engagements, sur une période couvrant au moins les douze mois précédents.
-Elles peuvent choisir d’autres périodes, en sus ou à la place, s’il en résulte des
-dépôts de garantie initiaux plus élevés.
+aux variations de prix de marché des instruments financiers sous-jacents aux
+créances et engagements, sur une période couvrant au moins les douze mois précédents. Elles peuvent choisir d’autres périodes, en sus ou à la place, s’il en résulte
+des dépôts de garantie initiaux plus élevés.
 4 Les contreparties centrales qui compensent les créances et les engagements d’un
 
 participant pour calculer le montant de ses dépôts de garantie initiaux, s’appuient, au
@@ -1560,9 +1557,9 @@ Art. 32c
 
 Centres de calcul
 
-1 L’exploitant dispose d’au moins deux centres de calcul, qui satisfont à des exigen-
+1 L’exploitant dispose d’au moins deux centres de calcul, qui satisfont à des exi-
 
-ces élevées, notamment pour ce qui concerne la sécurité physique, la protection
+gences élevées, notamment pour ce qui concerne la sécurité physique, la protection
 contre les incendies, l’approvisionnement énergétique, les systèmes de refroidissement et l’infrastructure de télécommunications.
 2 Il choisit l’implantation des centres de calcul à l’aide d’une analyse des risques et
 
@@ -1645,8 +1642,7 @@ d’intermédiaires financiers.
 3 Si une contrepartie centrale établit des liens avec une autre contrepartie centrale,
 
 elle couvre les risques de crédit effectifs et potentiels qui en découlent avec un
-niveau de confiance élevé en prélevant des garanties sur les dépôts de l’autre
-conformément à l’art. 28a.
+niveau de confiance élevé en prélevant des garanties sur les dépôts de l’autre conformément à l’art. 28a.
 
 23
 
@@ -1845,9 +1841,10 @@ Art. 38
 
 Recommandations38
 
-1 Si une infrastructure des marchés financiers ne satisfait pas aux exigences minima-
+1 Si une infrastructure des marchés financiers ne satisfait pas aux exigences mini-
 
-les du présent chapitre, la Banque nationale adresse une recommandation à l’exploitant.39
+males du présent chapitre, la Banque nationale adresse une recommandation à
+l’exploitant.39
 2 Avant d’adresser une recommandation, la Banque nationale consulte la FINMA et
 
 donne à l’exploitant la possibilité de prendre position.
@@ -1869,8 +1866,8 @@ Contrôle
 Art. 40
 1 Les organes de révision agréés des banques, des bourses, des négociants en valeurs
 
-mobilières et des fonds de placement doivent s’assurer, lors de la révision des comptes annuels, que les obligations de renseigner à des fins statistiques et de détenir des
-réserves minimales sont respectées.
+mobilières et des fonds de placement doivent s’assurer, lors de la révision des
+comptes annuels, que les obligations de renseigner à des fins statistiques et de détenir des réserves minimales sont respectées.
 2 Dans son rapport de révision, l’organe de révision doit se prononcer sur ces points
 
 et faire parvenir les passages concernés à la Banque nationale dans les six mois qui
@@ -1941,8 +1938,7 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 banques dont la somme du bilan et les opérations
 fiduciaires portent au total sur un montant supérieur
@@ -1960,12 +1956,11 @@ Fréquence:
 
 mensuelle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
-15 jours
-
+Délai de remise des données à 15 jours
+compter de la date de réfé17 jours (banques appelées à fournir des données
+rence de l’enquête:
+pour l’enquête sur les postes du bilan entrant dans la
+statistique monétaire)
 Dispositions particulières:
 
 41
@@ -1975,15 +1970,12 @@ Dispositions particulières:
 
 28
 
-17 jours (banques appelées à fournir des données
-pour l’enquête sur les postes du bilan entrant dans la
-statistique monétaire)
 –
 
 Nouvelle teneur selon le ch. II de l’O de la BNS du 3 sept. 2009 (RO 2009 6373). Mise à
 jour selon le ch. I de l’O de la BNS du 23 juin 2011 (RO 2011 5043), le ch. II des O de la
-BNS du 10 juin 2013 (RO 2013 1987) et du 7 mai 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 3023).
+BNS du 10 juin 2013 (RO 2013 1987) et du 7 mai 2014 (RO 2014 3023).
+Erratum du 24 fév. 2015 (RO 2015 643).
 Chap. 4, art. 25 à 42 de l’O du 30 avr. 2014 sur les banques et les caisses d’épargne
 (RS 952.02).
 Circ.-FINMA 2015/1 Comptabilité banques, du 27 mars 2014.
@@ -1994,8 +1986,7 @@ O de la Banque nationale
 
 Désignation de l’enquête:
 
-Postes du bilan entrant dans la statistique
-monétaire
+Postes du bilan entrant dans la statistique monétaire
 
 Objet de l’enquête:
 
@@ -2005,8 +1996,7 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 banques dont les postes du bilan entrant dans M3
 dépassent 1,5 milliard de francs
@@ -2019,12 +2009,9 @@ Fréquence:
 
 mensuelle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence de l’enquête:
 10 jours
-
 Dispositions particulières:
 
 –
@@ -2059,10 +2046,11 @@ Type d’enquête:
 enquête exhaustive
 enquête partielle pour la répartition par pays
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 toutes les banques
+répartition par pays: banques devant participer à la
+statistique des euro-monnaies
 
 Niveau de consolidation:
 
@@ -2073,23 +2061,17 @@ Fréquence:
 
 annuelle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence de l’enquête:
 3 mois
-
 Dispositions particulières:
-
-–
 
 44
 45
 
 30
 
-répartition par pays: banques devant participer à la
-statistique des euro-monnaies
+–
 
 Chap. 4, art. 25 à 42 de l’O du 30 avr. 2014 sur les banques et les caisses d’épargne
 (RS 952.02).
@@ -2116,8 +2098,7 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 banques dont les crédits octroyés au secteur non
 bancaire en Suisse dépassent 280 millions de francs
@@ -2130,12 +2111,9 @@ Fréquence:
 
 mensuelle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence de l’enquête:
 20 jours
-
 Dispositions particulières:
 
 –
@@ -2175,17 +2153,14 @@ Fréquence:
 
 trimestrielle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence de l’enquête:
 2 mois
-
 Dispositions particulières:
 
-–
-
 32
+
+–
 
 951.131
 
@@ -2258,8 +2233,7 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 banques dont les crédits au secteur non bancaire en
 Suisse dépassent 8 milliards de francs
@@ -2277,17 +2251,14 @@ Fréquence:
 trimestrielle
 tous les 2 ans
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence de l’enquête:
 20 jours
-
 Dispositions particulières:
 
-–
-
 34
+
+–
 
 951.131
 
@@ -2309,8 +2280,7 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 banques dont le total des dépôts de la clientèle et des
 obligations de caisse, libellés en francs suisses et
@@ -2325,12 +2295,9 @@ Fréquence:
 
 mensuelle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence de l’enquête:
 10 jours
-
 Dispositions particulières:
 
 –
@@ -2360,8 +2327,7 @@ Type d’enquête:
 
 enquête partielle; enquête exhaustive
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 enquête mensuelle pour les banques dont les stocks
 de titres dans les dépôts de la clientèle dépassent
@@ -2376,19 +2342,15 @@ Fréquence:
 
 mensuelle; annuelle
 
-Délai de remise des données
-à compter de la date
-de référence des enquêtes:
-
-enquête mensuelle: 25 jours
-
+Délai de remise des données à
+compter de la date de réféenquête mensuelle: 25 jours
+rence des enquêtes:
+enquête annuelle: 3 mois
 Dispositions particulières:
 
-–
-
-enquête annuelle: 3 mois
-
 36
+
+–
 
 951.131
 
@@ -2404,16 +2366,16 @@ mouvement, dû à des achats et ventes, dans les
 dépôts ouverts de titres de la clientèle; ventilation
 des titulaires de dépôts selon le siège ou le domicile
 (Suisse ou étranger); ventilation du mouvement selon
-la catégorie de titres (en particulier papiers monétaires, obligations de caisse, obligations, actions, parts
-de placements collectifs de capitaux, produits structurés), selon la provenance de l’émetteur (Suisse ou
-étranger) et selon la monnaie
+la catégorie de titres (en particulier papiers monétaires, obligations de caisse, obligations, actions,
+parts de placements collectifs de capitaux, produits
+structurés), selon la provenance de l’émetteur (Suisse
+ou étranger) et selon la monnaie
 
 Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 banques devant fournir des données mensuelles sur
 les stocks de titres en fin de mois
@@ -2426,12 +2388,9 @@ Fréquence:
 
 trimestrielle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence de l’enquête:
 25 jours
-
 Dispositions particulières:
 
 –
@@ -2466,8 +2425,7 @@ Type d’enquête:
 
 enquête exhaustive
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 directions des fonds suisses, sociétés suisses pour
 placements collectifs de capitaux selon la loi du
@@ -2481,21 +2439,18 @@ Fréquence:
 
 trimestrielle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence de l’enquête:
 20 jours
-
 Dispositions particulières:
-
-–
 
 46
 
 38
 
 RS 951.31
+
+–
 
 951.131
 
@@ -2516,10 +2471,10 @@ Type d’enquête:
 
 enquête exhaustive
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
-toutes les banques ou tous les groupements de banques
+toutes les banques ou tous les groupements de
+banques
 
 Niveau de consolidation:
 
@@ -2529,12 +2484,9 @@ Fréquence:
 
 trimestrielle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence de l’enquête:
 2 mois
-
 Dispositions particulières:
 
 lorsque les conditions prévues à l’art. 5, al. 2, OBN
@@ -2565,8 +2517,7 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 banques dont les dépôts de titres concernés dépassent
 1,8 milliard de francs
@@ -2579,17 +2530,14 @@ Fréquence:
 
 trimestrielle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence de l’enquête:
 25 jours
-
 Dispositions particulières:
 
-–
-
 40
+
+–
 
 951.131
 
@@ -2613,8 +2561,7 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 banques devant participer à l’enquête sur la statistique des euro-monnaies et qui sont en mains suisses
 ou dont la société mère à l’étranger ne dispose pas
@@ -2628,12 +2575,9 @@ Fréquence:
 
 trimestrielle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence de l’enquête:
 2 mois
-
 Dispositions particulières:
 
 –
@@ -2661,8 +2605,7 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 les banques dont la somme des actifs et des actifs à
 titre fiduciaire à l’étranger ou la somme des passifs et
@@ -2677,17 +2620,14 @@ Fréquence:
 
 trimestrielle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence de l’enquête:
 25 jours
-
 Dispositions particulières:
 
-–
-
 42
+
+–
 
 951.131
 
@@ -2707,8 +2647,7 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 statistique semestrielle: 2 principaux groupes bancaires
 tous les trois ans: banques dont le volume du sousjacent pour instruments financiers dérivés ouverts
@@ -2725,12 +2664,9 @@ Fréquence:
 chiffre d’affaires: tous les trois ans
 état: semestriellement et tous les trois ans
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence de l’enquête:
 2 mois
-
 Dispositions particulières:
 
 –
@@ -2751,8 +2687,9 @@ Objet de l’enquête:
 négoce transfrontière de marchandises (hors commerce extérieur, déjà recensé par l’Administration
 fédérale des douanes) et de services, commerce de
 transit, négoce en rapport avec les services de production manufacturière et la production à l’étranger,
-revenus transfrontières de facteurs (travail et capitaux) et transferts selon les règles du Fonds monétaire international (FMI) et les exigences de l’Union
-européenne (UE) telles qu’elles ressortent de
+revenus transfrontières de facteurs (travail et capitaux) et transferts selon les règles du Fonds
+monétaire international (FMI) et les exigences de
+l’Union européenne (UE) telles qu’elles ressortent de
 l’accord du 26 octobre 2004 entre la Confédération
 suisse et la Communauté européenne relatif à la
 coopération dans le domaine statistique47; ventilation
@@ -2763,8 +2700,7 @@ Type d’enquête:
 
 enquêtes partielles
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 personnes morales et sociétés dont le montant des
 transactions dépasse 100 000 francs par objet
@@ -2777,16 +2713,10 @@ Fréquence:
 
 trimestrielle ou annuelle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
-enquête trimestrielle: 1 mois
-
+Délai de remise des données à enquête trimestrielle: 1 mois
+compter de la date de réféenquête annuelle: 3 mois
+rence de l’enquête:
 Dispositions particulières:
-
-l’obligation de fournir des données est remplie
-également lorsque la banque participant au mouvement de fonds annonce la transaction
 
 47
 
@@ -2794,75 +2724,12 @@ l’obligation de fournir des données est remplie
 
 RS 0.431.026.81
 
-enquête annuelle: 3 mois
+l’obligation de fournir des données est remplie
+également lorsque la banque participant au mouvement de fonds annonce la transaction
 
 951.131
 
 O de la Banque nationale
-
-Désignation de l’enquête:
-
-Enquêtes en vue de dresser la balance
-des paiements
-
-Objet de l’enquête:
-
-négoce transfrontières de marchandises (sans le commerce extérieur, déjà recensé par la Direction générale des douanes) et de services, commerce de transit, revenus transfrontières de facteurs (travail et
-capitaux), transferts et mouvements de capitaux
-(flux) selon les règles du Fonds monétaire international (FMI) et les dispositions de l’accord bilatéral en
-matière de statistiques, conclu avec l’Union européenne (UE)48. Ventilation par pays, selon le genre
-de transactions et selon le secteur économique
-– enquête en vue de dresser la balance des transactions courantes (services, marchandises sélectionnées, revenus de capitaux et transferts) à l’aide de
-la formule d’enquête générale pour les entreprises
-de toutes les branches et des formules complémentaires réservées aux banques, aux compagnies
-d’assurances et aux entreprises d’expédition et de
-logistique
-– enquête sur les investissements directs (revenus
-inclus)
-– enquête sur les autres avoirs et engagements
-(revenus inclus)
-
-Type d’enquête:
-
-enquêtes partielles
-
-Etablissements tenus
-de renseigner:
-
-personnes morales et autres sociétés dont le montant
-des transactions, dépasse par objet 100 000 francs
-(1 million de francs dans les mouvements de capitaux)
-
-Niveau de consolidation:
-
-–
-
-Fréquence:
-
-trimestrielle ou annuelle
-
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
-enquête trimestrielle: 1 mois
-enquête annuelle: 3 mois
-
-Dispositions particulières:
-
-48
-
-l’obligation de fournir des données est remplie également lorsque la banque participant au mouvement de
-fonds annonce la transaction
-
-Ac. du 26 oct. 2004 entre la Confédération suisse et la Communauté européenne relatif à
-la coopération dans le domaine statistique (RS 0.431.026.81).
-
-45
-
-951.131
-
-Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -2876,21 +2743,21 @@ l’étranger) et revenus de capitaux selon les règles du
 Fonds monétaire international (FMI) et les exigences
 de l’Union européenne (UE) telles qu’elles ressortent
 de l’accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif à la
-coopération dans le domaine statistique49. L’enquête
+coopération dans le domaine statistique48. L’enquête
 porte sur les relations aussi bien au sein d’un groupe
 (investissements directs) qu’avec des tiers;
 les investisseurs directs fournissent également des
-données opérationnelles sur les participations majoritaires à l’étranger (effectifs, chiffre d’affaires, nombre d’entreprises); les entreprises d’investissements
-directs déclarent en outre leurs effectifs en Suisse.
-Ventilation par pays, selon le type de capitaux, la
-monnaie et la branche économique
+données opérationnelles sur les participations majoritaires à l’étranger (effectifs, chiffre d’affaires,
+nombre d’entreprises); les entreprises
+d’investissements directs déclarent en outre leurs
+effectifs en Suisse. Ventilation par pays, selon le
+type de capitaux, la monnaie et la branche économique
 
 Type d’enquête:
 
 enquêtes partielles
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 personnes morales et sociétés dont le montant des
 transactions dépasse 1 million de francs par objet ou
@@ -2906,13 +2773,12 @@ Fréquence:
 
 trimestrielle ou annuelle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
-enquête trimestrielle: 1 mois
-
+Délai de remise des données à enquête trimestrielle: 1 mois
+compter de la date de réféenquête annuelle: 3 mois
+rence de l’enquête:
 Dispositions particulières:
+
+48
 
 L’obligation de fournir des données est également
 remplie lorsque la banque participant au trafic des
@@ -2920,17 +2786,13 @@ paiements ou chargée de conserver des actifs à
 l’étranger transmet elle-même les informations
 requises.
 
-49
-
-46
-
 RS 0.431.026.81
 
-enquête annuelle: 3 mois
+45
 
 951.131
 
-O de la Banque nationale
+Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -2941,10 +2803,11 @@ extérieure nette)
 Objet de l’enquête:
 
 créances et engagements (état en fin de trimestre)
-vis-à-vis de l’étranger, investissements directs suisses à l’étranger et investissements directs étrangers
-en Suisse, selon les règles fixées par le Fonds monétaire international (FMI) et les dispositions de
+vis-à-vis de l’étranger, investissements directs
+suisses à l’étranger et investissements directs étrangers en Suisse, selon les règles fixées par le Fonds
+monétaire international (FMI) et les dispositions de
 l’accord bilatéral en matière de statistiques, conclu
-avec l’Union européenne (UE)50; ventilation par
+avec l’Union européenne (UE)49; ventilation par
 pays, selon le genre et selon la branche économique;
 l’enquête sur les investissements directs contient
 également des données sur les effectifs des investisseurs directs et des entreprises d’investissement
@@ -2954,8 +2817,7 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 personnes morales et sociétés dont les avoirs, les
 engagements ou les investissements directs dépassent, par objet, 10 millions de francs au moment de
@@ -2969,27 +2831,24 @@ Fréquence:
 
 trimestrielle ou annuelle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
-enquête trimestrielle: 1 mois
+Délai de remise des données à
+compter de la date de réféenquête trimestrielle: 1 mois
+rence de l’enquête:
 enquête annuelle: 3 mois
-
 Dispositions particulières:
 
-–
+49
 
-50
+46
+
+–
 
 Ac. du 26 oct. 2004 entre la Confédération suisse et la Communauté européenne relatif à
 la coopération dans le domaine statistique (RS 0.431.026.81).
 
-47
-
 951.131
 
-Instituts de crédit
+O de la Banque nationale
 
 Désignation de l’enquête:
 
@@ -3006,8 +2865,7 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 exploitants de systèmes de paiement réglant, au
 cours d’un exercice annuel, des paiements pour une
@@ -3022,21 +2880,18 @@ Fréquence:
 
 mensuelle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence de l’enquête:
 1 mois
-
 Dispositions particulières:
 
 –
 
-48
+47
 
 951.131
 
-O de la Banque nationale
+Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -3060,16 +2915,15 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 émetteurs et acquéreurs de cartes de crédit (y compris les acquéreurs en charge de distributeurs automatiques de billets) qui effectuent des paiements
 pour un montant brut supérieur à 100 millions de
 francs par exercice;
 émetteurs et acquéreurs de cartes de débit (y compris
-les acquéreurs en charge de distributeurs automatiques de billets) qui effectuent des paiements pour un
-montant brut supérieur à 100 millions de francs par
-exercice;
+les acquéreurs en charge de distributeurs automatiques de billets) qui effectuent des paiements pour
+un montant brut supérieur à 100 millions de francs
+par exercice;
 émetteurs et acquéreurs de monnaie électronique (y
 compris les acquéreurs en charge de distributeurs
 automatiques de billets) qui effectuent des paiements
@@ -3084,21 +2938,18 @@ Fréquence:
 
 mensuelle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence de l’enquête:
 1 mois
-
 Dispositions particulières:
+
+48
 
 –
 
-49
-
 951.131
 
-Instituts de crédit
+O de la Banque nationale
 
 Désignation de l’enquête:
 
@@ -3118,8 +2969,7 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 les 26 banques les plus importantes dans le trafic des
 paiements en Suisse
@@ -3132,67 +2982,14 @@ Fréquence:
 
 trimestrielle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence de l’enquête:
 1 mois
-
 Dispositions particulières:
 
 –
 
-50
-
-951.131
-
-O de la Banque nationale
-
-Désignation de l’enquête:
-
-Paiements sans numéraire –
-Paiements de la clientèle auprès des banques
-
-Objet de l’enquête:
-
-paiements de la clientèle auprès des banques au
-cours d’un trimestre; répartition en paiements
-entrants et en paiements sortants, ces deux catégories
-étant en outre ventilées en paiements intérieurs et en
-paiements transfrontières, mais aussi selon
-la monnaie; de plus, les paiements sortants qui sont
-effectués en francs suisses sont ventilés selon
-le type d’ordre
-
-Type d’enquête:
-
-enquête partielle
-
-Etablissements tenus
-de renseigner:
-
-les 26 banques les plus importantes dans le trafic
-des paiements en Suisse
-
-Niveau de consolidation:
-
-comptoir
-
-Fréquence:
-
-trimestrielle
-
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
-1 mois
-
-Dispositions particulières:
-
-–
-
-51
+49
 
 951.131
 
@@ -3210,8 +3007,7 @@ Type d’enquête:
 
 enquête exhaustive
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de renseigner:
 
 exploitants de réseaux de distributeurs automatiques
 de billets
@@ -3224,14 +3020,11 @@ Fréquence:
 
 mensuelle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence de l’enquête:
 1 mois
-
 Dispositions particulières:
 
-–
+50
 
-52
+–

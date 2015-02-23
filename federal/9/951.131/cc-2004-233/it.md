@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordinanza del 18 marzo 2004 relativa alla legge federale sulla Banca nazionale svizzera (Ordinanza sulla Banca nazionale, OBN)"
 short: "OBN"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20150101-it-pdf-a.pdf"
+version: "2015-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20150224/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20150224-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 relativa alla legge federale sulla Banca nazionale svizzera
 (Ordinanza sulla Banca nazionale, OBN)
-del 18 marzo 2004 (Stato 1° gennaio 2015)
+del 18 marzo 2004 (Stato 24 febbraio 2015)
 
 La Banca nazionale svizzera,
 visti gli articoli 15 capoverso 3, 17 capoverso 2, 18 capoverso 5, 20 capoverso 3 e 23
@@ -251,9 +251,8 @@ eloquenti.
 
 esistenti e sufficientemente eloquenti, oppure procurarsi tempestivamente in altro
 modo dati di qualità equivalente.
-4
+4 Essa può dispensare in tutto o in parte dall’obbligo fornire informazioni statistiche
 
-Essa può dispensare in tutto o in parte dall’obbligo fornire informazioni statistiche
 determinati gruppi di soggetti tenuti a informare.
 Art. 5
 
@@ -1877,7 +1876,7 @@ O sulla Banca nazionale
 Allegato41
 (art. 5 cpv. 1)
 
-Rilevazioni
+Rilioni
 Denominazione della
 rilevazione:
 
@@ -1938,8 +1937,8 @@ statistica relativa alla massa monetaria)
 
 Nuovo testo giusta il n. II dell’O della BNS del 3 set. 2009 (RU 2009 6373). Aggiornato
 dal n. I dell’O della BNS del 23 giu. 2011 (RU 2011 5043), dal n. II dell’O della BNS del
-10 giu. 2013 (RU 2013 1987) e dal n. II dell’O della BNS del 7 mag. 2014, in vigore dal
-1° gen. 2015 (RU 2014 3023).
+10 giu. 2013 (RU 2013 1987) e dal n. II dell’O della BNS del 7 mag. 2014. Correzione
+del 24 feb. 2015 (RU 2015 643).
 Cap. 4 art. 25–42 dell’O del 30 apr. 2014 sulle banche (RS 952.02).
 Circolare FINMA 2015/1 del 27 mar. 2014 Direttive contabili–banche.
 
@@ -2723,65 +2722,6 @@ Istituti di credito
 Denominazione della
 rilevazione:
 
-Rilevazioni nel settore della bilancia
-dei pagamenti
-
-Oggetto della rilevazione:
-
-Commercio internazionale di merci (tranne il commercio con l’estero in base alla rilevazione della
-Direzione generale delle dogane) e servizi, commercio di transito, redditi internazionali da lavoro e
-capitale, trasferimenti e movimenti di capitale (flussi) conformemente alle direttive del Fondo monetario
-internazionale (FMI) e ai requisiti dell’Unione europea (UE) secondo l’accordo bilaterale sulla cooperazione nel settore statistico48. Ripartizione per Stati,
-tipo di transazione e settori economici
-– Rilevazione della bilancia delle partite correnti
-(servizi, merci specifiche, redditi da capitale e trasferimenti) mediante questionari di carattere generale presso imprese di tutti i settori e questionari specifici supplementari presso banche,
-assicurazioni e ditte di spedizione e logistica
-– Rilevazione degli investimenti diretti
-(redditi inclusi)
-– Rilevazione degli altri crediti e impegni
-(redditi inclusi)
-
-Tipo di rilevazione:
-
-Rilevazioni parziali
-
-Istituti tenuti a informare:
-
-Persone giuridiche e società, se il valore di transazione supera i 100 000 franchi per oggetto di rilevazione (1 milione di franchi per oggetto di rilevazione nell’ambito del traffico dei capitali)
-
-Livello della rilevazione:
-
-–
-
-Periodicità:
-
-Trimestrale o annuale
-
-Termine d’inoltro dopo il
-giorno di riferimento:
-
-Notifica trimestrale: 1 mese
-Notifica annuale: 3 mesi
-
-Disposizioni speciali:
-
-L’obbligo di fornire informazioni è adempiuto anche
-se la transazione è annunciata dalla banca che partecipa alle operazioni di pagamento
-
-48
-
-44
-
-Acc. del 26 ott. 2004 tra la Confederazione Svizzera e la Comunità europea sulla
-cooperazione nel settore statistico (RS 0.431.026.81).
-
-951.131
-
-O sulla Banca nazionale
-
-Denominazione della
-rilevazione:
-
 Rilevazione relative ai legami patrimoniali
 internazionali
 
@@ -2791,7 +2731,7 @@ Flussi internazionali di capitali (transazioni), consistenze patrimoniali (attiv
 del mondo) e redditi di capitale conformemente alle
 direttive del Fondo monetario internazionale (FMI) e
 ai requisiti dell’Unione europea (UE) secondo
-l’accordo del 26 ottobre 200449 tra la Confederazione
+l’accordo del 26 ottobre 200448 tra la Confederazione
 Svizzera e la Comunità europea sulla cooperazione
 nel settore statistico. La rilevazione include sia i
 rapporti interni al gruppo di società (investimenti
@@ -2831,17 +2771,17 @@ se l’oggetto della rilevazione è comunicato dalla
 banca che partecipa alle operazioni di pagamento o
 che è incaricata di custodire le attività all’estero
 
-49
+48
 
-Notifica annuale: 3 mesi
+44
 
 RS 0.431.026.81
 
-45
+Notifica annuale: 3 mesi
 
 951.131
 
-Istituti di credito
+O sulla Banca nazionale
 
 Denominazione della
 rilevazione:
@@ -2855,7 +2795,7 @@ Oggetto della rilevazione:
 Crediti e impegni finanziari (entità) nei confronti
 dell’estero, investimenti diretti della Svizzera all’estero e investimenti diretti esteri in Svizzera conformemente alle direttive del Fondo monetario internazionale (FMI) e ai requisiti dell’Unione europea
 (UE) secondo l’accordo bilaterale sulla cooperazione
-nel settore statistico50. Ripartizione per Stato, entità e
+nel settore statistico49. Ripartizione per Stato, entità e
 settori economici. La rilevazione degli investimenti
 diretti include indicazioni sugli effettivi del personale degli investitori diretti e delle imprese d’investimento diretto
 
@@ -2887,15 +2827,15 @@ Disposizioni speciali:
 
 –
 
-50
-
-46
+49
 
 Acc. del 26 ott. 2004 tra la Confederazione Svizzera e la Comunità europea sulla cooperazione nel settore statistico (RS 0.431.026.81).
 
+45
+
 951.131
 
-O sulla Banca nazionale
+Istituti di credito
 
 Denominazione della
 rilevazione:
@@ -2935,11 +2875,11 @@ Disposizioni speciali:
 
 –
 
-47
+46
 
 951.131
 
-Istituti di credito
+O sulla Banca nazionale
 
 Denominazione della
 rilevazione:
@@ -2997,11 +2937,11 @@ Disposizioni speciali:
 
 –
 
-48
+47
 
 951.131
 
-O sulla Banca nazionale
+Istituti di credito
 
 Denominazione della
 rilevazione:
@@ -3042,53 +2982,7 @@ Disposizioni speciali:
 
 –
 
-49
-
-951.131
-
-Istituti di credito
-
-Denominazione della
-rilevazione:
-
-Traffico scritturale dei pagamenti –
-pagamenti della clientela presso le banche
-
-Oggetto della rilevazione:
-
-Pagamenti della clientela presso le banche effettuati
-o ricevuti nel corso di un trimestre; suddivisione dei
-pagamenti in entrata e in uscita; ripartizione per
-pagamenti in Svizzera e internazionali e per moneta;
-ulteriore ripartizione dei pagamenti in uscita in
-franchi svizzeri per tipo di ordine
-
-Tipo di rilevazione:
-
-Rilevazione parziale
-
-Istituti tenuti a informare:
-
-Le 26 banche più importanti per il traffico dei pagamenti in Svizzera
-
-Livello della rilevazione:
-
-Direzione
-
-Periodicità:
-
-Trimestrale
-
-Termine d’inoltro dopo il
-giorno di riferimento:
-
-1 mese
-
-Disposizioni speciali:
-
-–
-
-50
+48
 
 951.131
 
@@ -3129,10 +3023,10 @@ Disposizioni speciali:
 
 –
 
-51
+49
 
 951.131
 
-52
+50
 
 Istituti di credito
