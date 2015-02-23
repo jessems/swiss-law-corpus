@@ -4,8 +4,8 @@ sr: "0.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112"
 title: "Wiener Übereinkommen vom 23. Mai 1969 über das Recht der Verträge (mit Anhang)"
 lang: "de"
-version: "2012-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20120615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20120615-de-pdf-a.pdf"
+version: "2015-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20150224/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20150224-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 19892
 Schweizerische Beitrittsurkunde hinterlegt am 7. Mai 1990
 In Kraft getreten für die Schweiz am 6. Juni 1990
 
-(Stand am 15. Juni 2012)
+(Stand am 24. Februar 2015)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anbetracht der grundlegenden Rolle der Verträge in der Geschichte der internationalen Beziehungen,
@@ -121,7 +121,7 @@ Bedeutung, die ihnen im innerstaatlichen Recht gegebenenfalls zukommt.
 
 2
 
-Wiener Übereink.
+Recht der Verträge. Wiener Übereink.
 
 Art. 3
 
@@ -246,7 +246,7 @@ b)
 
 in Ermangelung eines solchen Verfahrens, durch Unterzeichnung, Unterzeichnung ad referendum oder Paraphierung des Vertragswortlauts oder einer den Wortlaut enthaltenden Schlussakte einer Konferenz durch die Vertreter dieser Staaten.
 
-Wiener Übereink.
+Recht der Verträge. Wiener Übereink.
 
 Art. 11
 
@@ -395,7 +395,7 @@ klargestellt wird, auf welche Bestimmungen sich die Zustimmung bezieht.
 
 6
 
-Wiener Übereink.
+Recht der Verträge. Wiener Übereink.
 
 Art. 18
 
@@ -451,6 +451,10 @@ Vorbehalt der Annahme durch alle Vertragsparteien.
 sieht er nichts anderes vor, so bedarf ein Vorbehalt der Annahme durch das zuständige Organ der Organisation.
 (4) In den nicht in den Absätzen 1 bis 3 bezeichneten Fällen und sofern der Vertrag
 nichts anderes vorsieht,
+a)
+
+macht die Annahme eines Vorbehalts durch einen anderen Vertragsstaat den
+den Vorbehalt anbringenden Staat zur Vertragspartei im Verhältnis zu jenem
 
 7
 
@@ -458,13 +462,8 @@ nichts anderes vorsieht,
 
 Recht der Verträge
 
-a)
-
-macht die Annahme eines Vorbehalts durch einen anderen Vertragsstaat den
-den Vorbehalt anbringenden Staat zur Vertragspartei im Verhältnis zu jenem
 anderen Staat, sofern der Vertrag für diese Staaten in Kraft getreten ist oder
 sobald er für sie in Kraft tritt;
-
 b)
 
 schliesst der Einspruch eines anderen Vertragsstaats gegen einen Vorbehalt
@@ -510,14 +509,14 @@ Zurückziehen von Vorbehalten und von Einsprüchen gegen Vorbehalte
 (1) Sofern der Vertrag nichts anderes vorsieht, kann ein Vorbehalt jederzeit zurückgezogen werden; das Zurückziehen bedarf nicht der Zustimmung eines Staates, der
 den Vorbehalt angenommen hat.
 (2) Sofern der Vertrag nichts anderes vorsieht, kann ein Einspruch gegen einen Vorbehalt jederzeit zurückgezogen werden.
+(3) Sofern der Vertrag nichts anderes vorsieht oder sofern nichts anderes vereinbart ist,
 
 8
 
-Wiener Übereink.
+Recht der Verträge. Wiener Übereink.
 
 0.111
 
-(3) Sofern der Vertrag nichts anderes vorsieht oder sofern nichts anderes vereinbart ist,
 a)
 
 wird das Zurückziehen eines Vorbehalts im Verhältnis zu einem anderen
@@ -627,7 +626,7 @@ Hoheitsgebiets.
 
 10
 
-Wiener Übereink.
+Recht der Verträge. Wiener Übereink.
 
 Art. 30
 
@@ -738,7 +737,7 @@ Zweck des Vertrags die Wortlaute am besten miteinander in Einklang bringt.
 
 12
 
-Wiener Übereink.
+Recht der Verträge. Wiener Übereink.
 
 0.111
 
@@ -851,7 +850,7 @@ wenn die betreffende Modifikation durch den Vertrag nicht verboten ist und
 i) die anderen Vertragsparteien in dem Genuss ihrer Rechte auf Grund des
 Vertrags oder in der Erfüllung ihrer Pflichten nicht beeinträchtigt und
 
-Wiener Übereink.
+Recht der Verträge. Wiener Übereink.
 
 ii)
 
@@ -962,7 +961,7 @@ erkennbar ist.
 
 16
 
-Wiener Übereink.
+Recht der Verträge. Wiener Übereink.
 
 Art. 47
 
@@ -1082,7 +1081,7 @@ notifizieren.
 
 18
 
-Wiener Übereink.
+Recht der Verträge. Wiener Übereink.
 
 Art. 57
 
@@ -1142,18 +1141,19 @@ solchem Masse unvereinbar sind, dass die beiden Verträge eine gleichzeitige
 Anwendung nicht zulassen.
 
 (2) Der frühere Vertrag gilt als nur suspendiert, wenn eine solche Absicht der Vertragsparteien aus dem späteren Vertrag hervorgeht oder anderweitig feststeht.
-
-19
-
-0.111
 Art. 60
-
-Recht der Verträge
 
 Beendigung oder Suspendierung eines Vertrags
 infolge Vertragsverletzung
 
 (1) Eine erhebliche Verletzung eines zweiseitigen Vertrags durch eine Vertragspartei berechtigt die andere Vertragspartei, die Vertragsverletzung als Grund für die
+
+19
+
+0.111
+
+Recht der Verträge
+
 Beendigung des Vertrags oder für seine gänzliche oder teilweise Suspendierung
 geltend zu machen.
 (2) Eine erhebliche Verletzung eines mehrseitigen Vertrags durch eine Vertragspartei
@@ -1201,18 +1201,17 @@ die Beendigung des Vertrags oder den Rücktritt vom Vertrag geltend machen, wenn
 sich die Unmöglichkeit aus dem endgültigen Verschwinden oder der Vernichtung
 eines zur Ausführung des Vertrags unerlässlichen Gegenstandes ergibt. Eine vorübergehende Unmöglichkeit kann nur als Grund für die Suspendierung des Vertrags
 geltend gemacht werden.
-
-20
-
-Wiener Übereink.
-
-0.111
-
 (2) Eine Vertragspartei kann die Unmöglichkeit der Vertragserfüllung nicht als
 Grund für die Beendigung des Vertrags, den Rücktritt vom Vertrag oder seine Suspendierung geltend machen, wenn sie die Unmöglichkeit durch die Verletzung einer
 Vertragsverpflichtung oder einer sonstigen, gegenüber einer anderen Vertragspartei
 bestehenden internationalen Verpflichtung selbst herbeigeführt hat.
+20
+
+Recht der Verträge. Wiener Übereink.
+
 Art. 62
+
+0.111
 
 Grundlegende Änderung der Umstände
 
@@ -1258,12 +1257,6 @@ Völkerrechts (ius cogens)
 Entsteht eine neue zwingende Norm des allgemeinen Völkerrechts, so wird jeder zu
 dieser Norm im Widerspruch stehende Vertrag nichtig und erlischt.
 
-21
-
-0.111
-
-Recht der Verträge
-
 Abschnitt 4
 Verfahren
 Art. 65
@@ -1274,6 +1267,12 @@ Rücktritt von einem Vertrag oder bei Suspendierung eines Vertrags
 (1) Macht eine Vertragspartei auf Grund dieses Übereinkommens entweder einen
 Mangel in ihrer Zustimmung, durch einen Vertrag gebunden zu sein, oder einen
 Grund zur Anfechtung der Gültigkeit eines Vertrags, zu seiner Beendigung, zum
+21
+
+0.111
+
+Recht der Verträge
+
 Rücktritt vom Vertrag oder zu seiner Suspendierung geltend, so hat sie den anderen
 Vertragsparteien ihren Anspruch zu notifizieren. In der Notifikation sind die in
 Bezug auf den Vertrag beabsichtigte Massnahme und die Gründe dafür anzugeben.
@@ -1294,9 +1293,6 @@ oder zum Vergleich
 
 Ist innerhalb von zwölf Monaten nach Erhebung eines Einspruchs keine Lösung
 nach Artikel 65 Absatz 3 erzielt worden, so sind folgende Verfahren anzuwenden:
-
-22
-
 a)
 
 jede Partei einer Streitigkeit über die Anwendung oder Auslegung des Artikels 53 oder 64 kann die Streitigkeit durch eine Klageschrift dem Internationalen Gerichtshof zur Entscheidung unterbreiten, sofern die Parteien nicht
@@ -1307,11 +1303,7 @@ b)
 jede Partei einer Streitigkeit über die Anwendung oder Auslegung eines
 sonstigen Artikels des Teiles V dieses Übereinkommens kann das im Anhang zu dem Übereinkommen bezeichnete Verfahren durch einen diesbezüglichen Antrag an den Generalsekretär der Vereinten Nationen einleiten.
 
-Wiener Übereink.
-
 Art. 67
-
-0.111
 
 Urkunden zur Ungültigerklärung oder Beendigung eines Vertrags,
 zum Rücktritt von einem Vertrag oder zur Suspendierung eines
@@ -1323,7 +1315,14 @@ nach Artikel 65 Absatz 2 oder 3 dieses Übereinkommens für ungültig erklärt o
 beendet wird, durch die der Rücktritt vom Vertrag erklärt oder dieser suspendiert
 wird, ist durch eine den anderen Vertragsparteien zu übermittelnde Urkunde vorzunehmen. Ist die Urkunde nicht vom Staatsoberhaupt, Regierungschef oder Aussenminister unterzeichnet, so kann der Vertreter des die Urkunde übermittelnden
 Staates aufgefordert werden, seine Vollmacht vorzulegen.
+
+22
+
+Recht der Verträge. Wiener Übereink.
+
 Art. 68
+
+0.111
 
 Rücknahme von Notifikationen und Urkunden
 nach den Artikeln 65 und 67
@@ -1360,13 +1359,7 @@ zuzurechnen ist.
 (4) Ist die Zustimmung eines bestimmten Staates, durch einen mehrseitigen Vertrag
 gebunden zu sein, mit einem Mangel behaftet, so finden die Absätze 1 bis 3 im
 Verhältnis zwischen diesem Staat und den Vertragsparteien Anwendung.
-
-23
-
-0.111
 Art. 70
-
-Recht der Verträge
 
 Folgen der Beendigung eines Vertrags
 
@@ -1380,10 +1373,19 @@ zu erfüllen;
 
 b)
 
-sie berührt nicht die vor Beendigung des Vertrags durch dessen Durchführung begründeten Rechte und Pflichten der Vertragsparteien und ihre dadurch geschaffene Rechtslage.
+sie berührt nicht die vor Beendigung des Vertrags durch dessen Durchführung begründeten Rechte und Pflichten der Vertragsparteien und ihre
+dadurch geschaffene Rechtslage.
 
 (2) Kündigt ein Staat einen mehrseitigen Vertrag oder tritt er von ihm zurück, so
-gilt Absatz 1 in den Beziehungen zwischen diesem Staat und jeder anderen Vertragspartei vom Zeitpunkt des Wirksamwerdens der Kündigung oder des Rücktritts an.
+gilt Absatz 1 in den Beziehungen zwischen diesem Staat und jeder anderen Ver-
+
+23
+
+0.111
+
+Recht der Verträge
+
+tragspartei vom Zeitpunkt des Wirksamwerdens der Kündigung oder des Rücktritts an.
 Art. 71
 
 Folgen der Ungültigkeit eines Vertrags, der im Widerspruch
@@ -1422,23 +1424,23 @@ anderes vereinbaren, hat die nach den Bestimmungen des Vertrags oder nach diesem
 Übereinkommen erfolgte Suspendierung des Vertrags folgende Wirkungen:
 a)
 
-24
-
 sie befreit die Vertragsparteien, zwischen denen der Vertrag suspendiert ist,
 in ihren gegenseitigen Beziehungen während der Suspendierung von der
 Verpflichtung, den Vertrag zu erfüllen;
 
-Wiener Übereink.
-
 b)
-
-0.111
 
 sie berührt anderweitig die durch den Vertrag zwischen den Vertragsparteien
 begründeten Rechtsbeziehungen nicht.
 
 (2) Während der Suspendierung haben sich die Vertragsparteien aller Handlungen
 zu enthalten, die der Wiederanwendung des Vertrags entgegenstehen könnten.
+
+24
+
+Recht der Verträge. Wiener Übereink.
+
+0.111
 
 Teil VI
 Verschiedene Bestimmungen
@@ -1482,16 +1484,18 @@ ist verpflichtet, diese Aufgaben unparteiisch wahrzunehmen. Insbesondere wird
 diese Verpflichtung nicht davon berührt, dass ein Vertrag zwischen einzelnen Vertragsparteien nicht in Kraft getreten ist oder dass zwischen einem Staat und einem
 Verwahrer über die Erfüllung von dessen Aufgaben Meinungsverschiedenheiten
 aufgetreten sind.
-25
-
-0.111
 Art. 77
-
-Recht der Verträge
 
 Aufgaben des Verwahrers
 
 (1) Sofern der Vertrag nichts anderes vorsieht oder die Vertragsstaaten nichts anderes vereinbaren, hat ein Verwahrer insbesondere folgende Aufgaben:
+
+25
+
+0.111
+
+Recht der Verträge
+
 a)
 
 Die Urschrift des Vertrags und die dem Verwahrer übergebenen Vollmachten zu verwahren;
@@ -1554,17 +1558,17 @@ b)
 sie gelten erst dann als von dem betreffenden Staat abgegeben, wenn sie – je
 nach Lage des Falles – der Staat, dem sie übermittelt werden, oder der Verwahrer empfangen hat;
 
-Wiener Übereink.
-
-0.111
-
 c)
 
 werden sie einem Verwahrer übermittelt, so gelten sie erst in dem Zeitpunkt
 als von dem Staat, für den sie bestimmt sind, empfangen, zu dem dieser nach
 Artikel 77 Absatz 1 Buchstabe e von dem Verwahrer unterrichtet wurde.
 
+Recht der Verträge. Wiener Übereink.
+
 Art. 79
+
+0.111
 
 Berichtigung von Fehlern im Text oder in den beglaubigten
 Abschriften von Verträgen
@@ -1615,14 +1619,14 @@ Art. 80
 Registrierung und Veröffentlichung von Verträgen
 
 (1) Verträge werden nach ihrem Inkrafttreten dem Sekretariat der Vereinten Nationen zur Registrierung beziehungsweise Aufnahme in die Akten (filing and recording) und zur Veröffentlichung übermittelt.
+(2) Ist ein Verwahrer bestimmt, so gilt er als befugt, die in Absatz 1 genannten
+Handlungen vorzunehmen.
+
 27
 
 0.111
 
 Recht der Verträge
-
-(2) Ist ein Verwahrer bestimmt, so gilt er als befugt, die in Absatz 1 genannten
-Handlungen vorzunehmen.
 
 Teil VIII
 Schlussbestimmungen
@@ -1663,24 +1667,16 @@ Authentische Texte
 
 Die Urschrift dieses Übereinkommens, dessen chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird beim
 Generalsekretär der Vereinten Nationen hinterlegt.
-
-28
-
-Wiener Übereink.
-
-0.111
-
 Zu Urkund dessen haben die unterzeichneten, von ihren Regierungen hierzu gehörig
 befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 Geschehen zu Wien am 23. Mai 1969.
 (Es folgen die Unterschriften)
 
-29
+28
+
+Recht der Verträge. Wiener Übereink.
 
 0.111
-
-Recht der Verträge
-
 Anhang
 
 (1) Der Generalsekretär der Vereinten Nationen erstellt und führt ein Verzeichnis
@@ -1722,15 +1718,14 @@ schriftlich oder mündlich darzulegen. Entscheidungen und Empfehlungen der
 Kommission bedürfen der Mehrheit der fünf Mitglieder.
 (4) Die Kommission kann den Streitparteien Massnahmen aufzeigen, die eine
 gütliche Beilegung erleichtern könnten.
-
-30
-
-Wiener Übereink.
+(5) Die Kommission hört die Parteien, prüft die Ansprüche und Einwendungen und
+macht den Parteien Vorschläge mit dem Ziel einer gütlichen Beilegung der Streitigkeit.
+29
 
 0.111
 
-(5) Die Kommission hört die Parteien, prüft die Ansprüche und Einwendungen und
-macht den Parteien Vorschläge mit dem Ziel einer gütlichen Beilegung der Streitigkeit.
+Recht der Verträge
+
 (6) Die Kommission erstattet innerhalb von zwölf Monaten nach ihrer Einsetzung
 Bericht. Der Bericht wird an den Generalsekretär gerichtet und den Streitparteien
 übermittelt. Der Bericht der Kommission, einschliesslich der darin niedergelegten
@@ -1740,13 +1735,13 @@ und hat nur den Charakter von Empfehlungen, die den Parteien zur Prüfung vorgel
 alle Einrichtungen zur Verfügung, deren sie bedarf. Die Kosten der Kommission
 werden von den Vereinten Nationen getragen.
 
-31
+30
 
 0.111
 
-Recht der Verträge
+Recht der Verträge. Wiener Übereink.
 
-Geltungsbereich am 15. Juni 20124
+Geltungsbereich am 24. Februar 20154
 Vertragsstaaten
 
 Ratifikation
@@ -1932,15 +1927,14 @@ Kanada* **
 
 4
 
-32
+AS 1990 1112, 1991 815, 1993 1902, 2003 4081, 2006 1147, 2009 1293, 2012 3599 und
+2015 745. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
-AS 1990 1112, 1991 815, 1993 1902, 2003 4081, 2006 1147, 2009 1293 und 2012 3599.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+31
 
 0.111
 
-Wiener Übereink.
+Recht der Verträge
 
 Vertragsstaaten
 
@@ -1972,6 +1966,7 @@ Malawi
 Malaysia
 Malediven
 Mali
+Malta
 Marokko*
 Mauritius
 Mazedonien
@@ -1988,12 +1983,11 @@ Niger
 Nigeria
 Oman*
 Österreich**
+Palästina
 Panama
 Paraguay
 Peru*
 Philippinen
-Polen
-Portugal*
 
 5. Januar
 1994 B
@@ -2034,6 +2028,7 @@ Portugal*
 14. September 2005 B
 31. August
 1998 B
+26. September 2012 B
 26. September 1972
 18. Januar
 1973 B
@@ -2063,16 +2058,14 @@ Portugal*
 1990 B
 30. April
 1979 B
+2. April
+2014 B
 28. Juli
 1980 B
 3. Februar
 1972 B
 14. September 2000
 15. November 1972
-2. Juli
-1990 B
-6. Februar
-2004 B
 
 4. Februar
 1994
@@ -2115,6 +2108,8 @@ Portugal*
 14. Oktober
 2005
 30. September 1998
+26. Oktober
+2012
 27. Januar
 1980
 27. Januar
@@ -2145,6 +2140,8 @@ Portugal*
 17. November 1990
 27. Januar
 1980
+2. Mai
+2014
 27. August
 1980
 27. Januar
@@ -2153,15 +2150,12 @@ Portugal*
 2000
 27. Januar
 1980
-1. August
-1990
-7. März
-2004
-33
+
+32
 
 0.111
 
-Recht der Verträge
+Recht der Verträge. Wiener Übereink.
 
 Vertragsstaaten
 
@@ -2171,6 +2165,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Polen
+Portugal*
 Ruanda
 Russland*
 Salomoninseln
@@ -2188,6 +2184,7 @@ Suriname
 Syrien*
 Tadschikistan
 Tansania*
+Timor-Leste
 Togo
 Tschechische Republik
 Tunesien*
@@ -2201,6 +2198,10 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+2. Juli
+1990 B
+6. Februar
+2004 B
 3. Januar
 1980 B
 29. April
@@ -2235,6 +2236,8 @@ Zypern
 1996 B
 12. April
 1976 B
+8. Januar
+2013 B
 28. Dezember 1979 B
 22. Februar
 1993 N
@@ -2257,6 +2260,10 @@ Zypern
 10. Dezember 1971 B
 28. Dezember 1976 B
 
+1. August
+1990
+7. März
+2004
 2. Februar
 1980
 29. Mai
@@ -2290,6 +2297,8 @@ Zypern
 1996
 27. Januar
 1980
+7. Februar
+2013
 27. Januar
 1980
 1. Januar
@@ -2314,14 +2323,16 @@ Zypern
 27. Januar
 1980
 
-*
-**
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
+französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+33
+
+0.111
 
 34
 
-Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Recht der Verträge
