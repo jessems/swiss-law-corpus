@@ -4,8 +4,8 @@ sr: "0.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112"
 title: "Convenzione di Vienna del 23 maggio 1969 sul diritto dei trattati (con. All.)"
 lang: "it"
-version: "2012-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20120615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20120615-it-pdf-a.pdf"
+version: "2015-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20150224/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20150224-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvata dall’Assemblea federale il 15 dicembre 19892
 Istrumento d’adesione depositato dalla Svizzera il 7 maggio 1990
 Entrata in vigore per la Svizzera il 6 giugno 1990
 
-(Stato 15 giugno 2012)
+(Stato 24 febbraio 2015)
 
 Gli Stati parti della presente convenzione,
 considerando l’importanza fondamentale dei trattati nella storia delle relazioni
@@ -46,8 +46,7 @@ hanno convenuto quanto segue:
 
 RU 1990 1112; FF 1989 II 589
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Dal testo originale francese.
 2
 RU 1990 1111
 3
@@ -59,7 +58,7 @@ RS 0.120
 
 Diritto dei trattati
 
-Parte 1
+Parte I
 Introduzione
 Art. 1
 
@@ -129,11 +128,11 @@ può venir loro dato nel diritto interno di uno Stato.
 
 2
 
-0.111
-
-Conv. di Vienna
+Diritto dei trattati. Conv. di Vienna
 
 Art. 3
+
+0.111
 
 Accordi internazionali che non rientrano nel quadro della presente
 convenzione
@@ -258,11 +257,11 @@ firma, lo scambio di strumenti che formano il trattato, la ratifica, l’accetta
 l’approvazione o l’adesione, o con ogni altro mezzo convenuto.
 4
 
-0.111
-
-Conv. di Vienna
+Diritto dei trattati. Conv. di Vienna
 
 Art. 12
+
+0.111
 
 Espressione, mediante la firma, del consenso ad essere vincolati
 da un trattato
@@ -418,9 +417,9 @@ quando ha espresso il proprio consenso ad essere vincolato da un trattato, nel
 periodo che precede l’entrata in vigore del trattato e a condizione che questa
 non sia indebitamente ritardata.
 
-0.111
+Diritto dei trattati. Conv. di Vienna
 
-Conv. di Vienna
+0.111
 
 Sezione 2
 Riserve
@@ -546,9 +545,9 @@ riserva o un’obiezione ad una riserva che siano anteriori alla conferma di que
 
 8
 
-0.111
+Diritto dei trattati. Conv. di Vienna
 
-Conv. di Vienna
+0.111
 
 4. Il ritiro di una riserva o di una obiezione ad una riserva deve essere formulato per
 iscritto.
@@ -645,9 +644,9 @@ misura in cui le sue disposizioni siano compatibili con quelle del trattato post
 
 10
 
-0.111
+Diritto dei trattati. Conv. di Vienna
 
-Conv. di Vienna
+0.111
 
 4. Quando le parti di un trattato anteriore non sono tutte parti del trattato posteriore:
 a)
@@ -773,9 +772,9 @@ quando lo Stato terzo acconsente. Si presume che vi sia consenso fintanto che no
 esista una contraria indicazione, a meno che il trattato non preveda altrimenti.
 12
 
-0.111
+Diritto dei trattati. Conv. di Vienna
 
-Conv. di Vienna
+0.111
 
 2. Uno Stato che eserciti un diritto in base al paragrafo 1, è tenuto a rispettare, per
 quanto riguarda l’esercizio del diritto stesso, le condizioni che sono previste dal
@@ -885,11 +884,11 @@ aver luogo che in applicazione delle disposizioni del trattato o della presente 
 
 14
 
-0.111
-
-Conv. di Vienna
+Diritto dei trattati. Conv. di Vienna
 
 Art. 43
+
+0.111
 
 Obblighi imposti dal diritto internazionale indipendentemente
 dai trattati
@@ -1005,11 +1004,11 @@ ne pregiudica la validità; in tal caso viene applicato l’articolo 79.
 
 16
 
-0.111
-
-Conv. di Vienna
+Diritto dei trattati. Conv. di Vienna
 
 Art. 49
+
+0.111
 
 Dolo
 
@@ -1137,9 +1136,9 @@ non rechi pregiudizio né al godimento dei diritti previsti dal trattato per
 altre parti né all’adempimento dei loro obblighi; e
 ii) non sia incompatibile con l’oggetto e lo scopo del trattato.
 
-0.111
+Diritto dei trattati. Conv. di Vienna
 
-Conv. di Vienna
+0.111
 
 2. Ove, nel caso previsto al comma a) del paragrafo 1, il trattato non disponga
 altrimenti, le parti in questione dovranno notificare alle altre parti la loro intenzione
@@ -1183,8 +1182,8 @@ ii) che fra tutte le parti;
 
 b)
 
-una parte particolarmente danneggiata dalla violazione, ad invocare detta violazione come motivo di sospensione dell’applicazione completa o parziale
-del trattato nelle relazioni fra di essa e lo Stato autore della violazione;
+una parte particolarmente danneggiata dalla violazione, ad invocare detta
+violazione come motivo di sospensione dell’applicazione completa o parziale del trattato nelle relazioni fra di essa e lo Stato autore della violazione;
 
 c)
 
@@ -1264,11 +1263,11 @@ ritirarsi da questo, essa può anche invocarla soltanto per sospendere l’appli
 del trattato.
 20
 
-0.111
-
-Conv. di Vienna
+Diritto dei trattati. Conv. di Vienna
 
 Art. 63
+
+0.111
 
 Rottura delle relazioni diplomatiche o consolari
 
@@ -1382,9 +1381,9 @@ b)
 gli atti compiuti in buona fede prima che venisse invocata la nullità non sono
 resi illeciti per il solo fatto della nullità del trattato.
 
-0.111
+Diritto dei trattati. Conv. di Vienna
 
-Conv. di Vienna
+0.111
 
 3. Nei casi di cui agli articoli 49 e 50, 51 o 52, il paragrafo 2 non si applica nei
 confronti della parte cui è imputabile il dolo, l’atto di corruzione o la violenza.
@@ -1503,11 +1502,11 @@ fatto che un trattato non sia entrato in vigore tra alcune delle parti o che vi 
 divergenza tra uno Stato ed il depositario circa l’esercizio delle funzioni di quest’ultimo non deve influire su tale obbligo.
 24
 
-0.111
-
-Conv. di Vienna
+Diritto dei trattati. Conv. di Vienna
 
 Art. 77
+
+0.111
 
 Funzioni dei depositari
 
@@ -1520,9 +1519,8 @@ verranno consegnati;
 
 b)
 
-preparare delle copie certificate conformi al testo originale e tutti gli altri
-testi in altre lingue che possono essere richiesti nel trattato, e comunicarli
-alle parti del trattato ed agli Stati che possono diventare parti del trattato;
+preparare delle copie certificate conformi al testo originale e tutti gli altri testi in altre lingue che possono essere richiesti nel trattato, e comunicarli alle
+parti del trattato ed agli Stati che possono diventare parti del trattato;
 
 c)
 
@@ -1641,9 +1639,9 @@ Registrazione e pubblicazione dei trattati
 1. Dopo la loro entrata in vigore, i trattati vengono trasmessi al Segretariato dell’Organizzazione delle Nazioni Unite perché siano, a seconda dei casi, registrati, classificati o iscritti al repertorio, nonché pubblicati.
 26
 
-0.111
+Diritto dei trattati. Conv. di Vienna
 
-Conv. di Vienna
+0.111
 
 2. La designazione di un depositario autorizza quest’ultimo a compiere gli atti di cui
 al paragrafo precedente.
@@ -1702,7 +1700,7 @@ Fatto a Vienna, il ventitré maggio millenovecentosessantanove.
 
 28
 
-Conv. di Vienna
+Diritto dei trattati. Conv. di Vienna
 
 0.111
 Allegato
@@ -1765,9 +1763,9 @@ cui possa aver bisogno. Le spese della Commissione sono a carico dell’Organizz
 
 0.111
 
-Conv. di Vienna
+Diritto dei trattati. Conv. di Vienna
 
-Campo d'applicazione il 15 giugno 20126
+Campo d’applicazione il 24 febbraio 20156
 Stati partecipanti
 
 Ratifica
@@ -1974,7 +1972,8 @@ Entrata in vigore
 1995
 1987
 
-RU 1990 1112, 1991 815, 1993 1902, 2003 4081, 2006 1147, 2009 1293 e 2012 3599.
+RU 1990 1112, 1991 815, 1993 1902, 2003 4081, 2006 1147, 2009 1293, 2012 3599 e
+2015 745.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -2018,6 +2017,7 @@ Malawi
 Malaysia
 Maldive
 Mali
+Malta
 Marocco*
 Maurizio
 Messico
@@ -2032,9 +2032,8 @@ Nigeria
 Nuova Zelanda**
 Oman*
 Paesi Bassi* **
+Palestina
 Panama
-Paraguay
-Perù*
 
 28 luglio
 2 luglio
@@ -2064,6 +2063,7 @@ Perù*
 14 settembre
 31 agosto
 26 settembre
+26 settembre
 18 gennaio
 25 settembre
 26 gennaio
@@ -2077,9 +2077,8 @@ Perù*
 4 agosto
 18 ottobre
 9 aprile
+2 aprile
 28 luglio
-3 febbraio
-14 settembre
 
 32
 
@@ -2112,6 +2111,7 @@ Entrata in vigore
 1994 A
 2005 A
 1998 A
+2012 A
 1972
 1973 A
 1974
@@ -2126,9 +2126,8 @@ Entrata in vigore
 1971
 1990 A
 1985 A
+2014 A
 1980 A
-1972 A
-2000
 
 27 gennaio
 1° agosto
@@ -2157,6 +2156,7 @@ Entrata in vigore
 26 agosto
 14 ottobre
 30 settembre
+26 ottobre
 27 gennaio
 27 gennaio
 27 gennaio
@@ -2171,9 +2171,8 @@ Entrata in vigore
 27 gennaio
 17 novembre
 9 maggio
+2 maggio
 27 agosto
-27 gennaio
-14 ottobre
 
 1980
 1981
@@ -2202,6 +2201,7 @@ Entrata in vigore
 1994
 2005
 1998
+2012
 1980
 1980
 1980
@@ -2216,13 +2216,12 @@ Entrata in vigore
 1980
 1990
 1985
+2014
 1980
-1980
-2000
 
 0.111
 
-Conv. di Vienna
+Diritto dei trattati. Conv. di Vienna
 
 Stati partecipanti
 
@@ -2231,6 +2230,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Paraguay
+Perù*
 Polonia
 Portogallo*
 Regno Unito* **
@@ -2252,6 +2253,7 @@ Svezia**
 Svizzera
 Tagikistan
 Tanzania*
+Timor-Est
 Togo
 Tunisia*
 Turkmenistan
@@ -2261,6 +2263,8 @@ Uruguay
 Uzbekistan
 Vietnam*
 
+3 febbraio
+14 settembre
 2 luglio
 6 febbraio
 25 giugno
@@ -2282,6 +2286,7 @@ Vietnam*
 7 maggio
 6 maggio
 12 aprile
+8 gennaio
 28 dicembre
 23 giugno
 4 gennaio
@@ -2296,6 +2301,8 @@ Vietnam*
 
 Entrata in vigore
 
+1972 A
+2000
 1990 A
 2004 A
 1971
@@ -2317,6 +2324,7 @@ Entrata in vigore
 1990 A
 1996 A
 1976 A
+2013 A
 1979 A
 1971 A
 1996 A
@@ -2326,6 +2334,8 @@ Entrata in vigore
 1995 A
 2001 A
 
+27 gennaio
+14 ottobre
 1° agosto
 7 marzo
 27 gennaio
@@ -2347,6 +2357,7 @@ Entrata in vigore
 6 giugno
 5 giugno
 27 gennaio
+7 febbraio
 27 gennaio
 27 gennaio
 3 febbraio
@@ -2356,6 +2367,8 @@ Entrata in vigore
 11 agosto
 9 novembre
 
+1980
+2000
 1990
 2004
 1980
@@ -2377,6 +2390,7 @@ Entrata in vigore
 1990
 1996
 1980
+2013
 1980
 1980
 1996
