@@ -4,8 +4,8 @@ sr: "0.631.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/764_764_764"
 title: "Convenzione internazionale del 21 ottobre 1982 sull'armonizzazione dei controlli delle merci alle frontiere (con All.)"
 lang: "it"
-version: "2012-08-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20120807/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20120807-it-pdf-a.pdf"
+version: "2015-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20150224/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20150224-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 17 settembre 19852
 Istrumento di ratificazione depositato dalla Svizzera il 21 gennaio 1986
 Entrata in vigore per la Svizzera il 21 aprile 1986
 
-(Stato 7 agosto 2012)
+(Stato 24 febbraio 2015)
 
 Preambolo
 Le Parti contraenti,
@@ -47,10 +47,14 @@ per «dogana», i servizi amministrativi responsabili dell’applicazione della
 legislazione doganale, della riscossione dei dazi e delle tasse all’importazione e all’esportazione e incaricati inoltre di applicare altre norme e regolamenti relativi, tra l’altro, all’importazione, al transito e all’esportazione di
 merci;
 
+b)
+
+per «controllo doganale», l’insieme delle misure prese al fine di garantire il
+rispetto delle leggi e dei regolamenti che la dogana ha il compito di applicare;
+
 RU 1986 764; FF 1985 I 1041
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1986 763
 
@@ -58,12 +62,7 @@ RU 1986 763
 
 0.631.122
 
-Ordinamento generale
-
-b)
-
-per «controllo doganale», l’insieme delle misure prese al fine di garantire il
-rispetto delle leggi e dei regolamenti che la dogana ha il compito di applicare;
+Ordinamento generale delle dogane
 
 c)
 
@@ -114,12 +113,6 @@ Campo d’applicazione
 1. La presente Convenzione si applica a tutti i movimenti di merci importate, esportate o in transito, che attraversano una o più frontiere marittime, aeree o terrestri.
 2. La presente Convenzione si applica a tutti i servizi di controllo delle Parti contraenti.
 
-2
-
-Armonizzazione dei controlli delle merci alle frontiere
-
-0.631.122
-
 Capitolo II
 Armonizzazione delle procedure
 Art. 4
@@ -128,7 +121,15 @@ Coordinamento dei controlli
 
 Le Parti contraenti s’impegnano, entro i limiti del possibile, ad organizzare in modo
 armonizzato l’intervento dei servizi doganali e degli altri servizi di controllo.
+
+2
+
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
+
 Art. 5
+
+0.631.122
 
 Mezzi a disposizione dei servizi
 
@@ -183,19 +184,20 @@ Scambio di informazioni
 
 Le Parti contraenti si comunicheranno a vicenda, su richiesta, le informazioni necessarie per l’applicazione della presente Convenzione, in conformità alle condizioni
 risultanti dagli allegati.
-
-3
-
-0.631.122
 Art. 9
-
-Ordinamento generale
 
 Documenti
 
 1. Le Parti contraenti si adopereranno per promuovere, tra di loro e con i competenti
 organismi internazionali, l’utilizzazione di documenti allineati alla formula-quadro
 delle Nazioni Unite.
+
+3
+
+0.631.122
+
+Ordinamento generale delle dogane
+
 2. Le Parti contraenti accetteranno i documenti compilati mediante qualsiasi procedimento tecnico appropriato, purché siano state osservate le norme ufficiali relative
 alla loro stesura, autenticità e certificazione, e purché siano leggibili e comprensibili.
 3. Le Parti contraenti vigileranno affinché i documenti necessari siano compilati ed
@@ -232,14 +234,7 @@ industriale, commerciale e intellettuale.
 controlli, le Parti contraenti cercheranno di applicare ai controlli per i quali si faccia
 ricorso alle misure di cui al precedente paragrafo 1 le disposizioni della presente
 Convenzione, in particolare quelle previste agli articoli da 6 a 9.
-
-4
-
-Armonizzazione dei controlli delle merci alle frontiere
-
 Art. 12
-
-0.631.122
 
 Misure d’urgenza
 
@@ -247,7 +242,14 @@ Misure d’urgenza
 seguito di circostanze particolari devono essere proporzionate alle cause che le giustificano ed essere sospese o abrogate qualora ne vengano meno i motivi.
 2. Ogni qualvolta sarà possibile e senza nuocere all’efficacia delle misure, le Parti
 contraenti pubblicheranno le disposizioni relative a tali misure.
+4
+
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
+
 Art. 13
+
+0.631.122
 
 Allegati
 
@@ -278,13 +280,6 @@ settori contemplati dalla presente Convenzione.
 potranno – per le questioni che rientrano nella loro competenza – esercitare a proprio
 nome i diritti e assumere le responsabilità che la presente Convenzione conferisce
 comunque ai loro Stati membri che sono Parti contraenti della presente Convenzione. In tal caso, gli Stati membri delle citate organizzazioni non saranno autorizzati ad esercitare singolarmente questi diritti, ivi compreso il diritto di voto.
-
-5
-
-0.631.122
-
-Ordinamento generale
-
 3. Gli Stati cui sopra possono divenire Parti contraenti della presente Convenzione:
 a)
 
@@ -301,7 +296,12 @@ delle organizzazioni di integrazione economica regionale di cui al paragrafo 1.
 5. A partire dal 1° aprile 1984, la Convenzione sarà aperta anche alla loro adesione.
 6. Gli strumenti di ratifica, di accettazione, di approvazione o di adesione saranno
 depositati presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
+5
+
+0.631.122
 Art. 17
+
+Ordinamento generale delle dogane
 
 Entrata in vigore
 
@@ -331,14 +331,7 @@ Qualora, dopo l’entrata in vigore della presente Convenzione, il numero degli 
 che sono Parti contraenti si riduca a meno di cinque per un periodo qualunque di
 12 mesi consecutivi, la presente Convenzione cesserà di essere valida a partire dalla
 fine del suddetto periodo di 12 mesi.
-
-6
-
-Armonizzazione dei controlli delle merci alle frontiere
-
 Art. 20
-
-0.631.122
 
 Composizione delle vertenze
 
@@ -348,9 +341,15 @@ all’applicazione della presente Convenzione sarà composta, nella misura del p
 all’applicazione della presente Convenzione, che non possa essere composta nel
 modo previsto al paragrafo 1 del presente articolo, sarà deferita, su richiesta di una
 di esse, ad un tribunale arbitrale così costituito: ciascuna delle Parti in lite designerà
-un arbitro e questi arbitri, a loro volta, designeranno un altro arbitro che sarà il presidente. Se, tre mesi dopo aver ricevuto una richiesta, una delle Parti non ha designato l’arbitro, o se gli arbitri non hanno potuto scegliere il presidente, una qualunque delle Parti potrà chiedere al Segretario generale dell’Organizzazione delle
-Nazioni Unite di procedere alla nomina dell’arbitro o del presidente del tribunale
-arbitrale.
+un arbitro e questi arbitri, a loro volta, designeranno un altro arbitro che sarà il presidente. Se, tre mesi dopo aver ricevuto una richiesta, una delle Parti non ha designato l’arbitro, o se gli arbitri non hanno potuto scegliere il presidente, una qualunque delle Parti potrà chiedere al Segretario generale dell’Organizzazione delle Nazioni Unite di procedere alla nomina dell’arbitro o del presidente del tribunale arbitrale.
+
+6
+
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
+
+0.631.122
+
 3. La decisione del tribunale arbitrale costituito in conformità delle disposizioni del
 paragrafo 2 sarà definitiva ed avrà forza vincolante per le Parti in lite.
 4. Il tribunale arbitrale stabilirà il proprio regolamento interno.
@@ -376,13 +375,7 @@ mediante notifica trasmessa al Segretario generale dell’Organizzazione delle N
 Unite.
 3. Fatta eccezione per le riserve previste al paragrafo 1 del presente articolo, non
 sarà ammessa alcuna riserva alla presente Convenzione.
-
-7
-
-0.631.122
 Art. 22
-
-Ordinamento generale
 
 Procedura di emendamento della presente Convenzione
 
@@ -396,7 +389,15 @@ Unite alle Parti contraenti per accettazione.
 del paragrafo precedente entrerà in vigore, per tutte le Parti contraenti, tre mesi dopo
 lo scadere di un periodo di 12 mesi successivi alla data in cui è stata trasmessa la
 comunicazione se, durante tale periodo, nessuna obiezione all’emendamento proposto è stata notificata al Segretario generale dell’Organizzazione delle Nazioni Unite
-da uno Stato che sia Parte contraente, o da un’organizzazione d’integrazione economica regionale, essa stessa Parte contraente, e che agisca pertanto alle condizioni
+da uno Stato che sia Parte contraente, o da un’organizzazione d’integrazione eco-
+
+7
+
+0.631.122
+
+Ordinamento generale delle dogane
+
+nomica regionale, essa stessa Parte contraente, e che agisca pertanto alle condizioni
 definite al paragrafo 2 dell’articolo 16 della presente Convenzione.
 4. Qualora un’obiezione all’emendamento proposto sia stata notificata in conformità
 delle disposizioni del paragrafo 3 del presente articolo, si riterrà che l’emendamento
@@ -414,9 +415,6 @@ Conferenza a scopo di revisione
 
 Dopo che la presente Convenzione sarà stata in vigore per 5 anni, tutte le Parti contraenti potranno, mediante notifica trasmessa al Segretario generale dell’Organizzazione delle Nazioni Unite, chiedere la convocazione di una conferenza al fine di
 rivedere la presente Convenzione, indicando le proposte da esaminare in tale conferenza. In tal caso:
-
-8
-
 i)
 
 Il Segretario generale dell’Organizzazione delle Nazioni Unite notificherà la
@@ -431,10 +429,6 @@ convocherà la Conferenza di revisione qualora, entro un termine di 6 mesi a
 decorrere da tale comunicazione, almeno un terzo delle Parti contraenti gli
 notifichi il proprio accordo su tale convocazione.
 
-Armonizzazione dei controlli delle merci alle frontiere
-
-0.631.122
-
 iii) Tuttavia, se il Segretario generale dell’Organizzazione delle Nazioni Unite
 ritenga che una proposta di revisione sia assimilabile ad una proposta di
 emendamento ai sensi del paragrafo 1 dell’articolo 22, potrà con l’accordo
@@ -445,6 +439,9 @@ Notifiche
 
 Oltre alle notifiche e comunicazioni previste dagli articoli 23 e 24, il Segretario
 generale dell’Organizzazione delle Nazioni Unite notificherà a tutti gli Stati:
+
+8
+
 a)
 
 le firme, ratifiche, accettazioni, approvazioni e adesioni in virtù dell’articolo
@@ -459,6 +456,9 @@ c)
 
 le denunce in virtù dell’articolo 18;
 
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
+
 d)
 
 l’estinzione della presente Convenzione in virtù dell’articolo 19;
@@ -470,6 +470,8 @@ le riserve formulate in virtù dell’articolo 21.
 Art. 26
 
 Esemplari certificati conformi
+
+0.631.122
 
 Dopo il 31 marzo 1984, il Segretario generale dell’Organizzazione delle Nazioni
 Unite trasmetterà due esemplari certificati conformi della presente Convenzione a
@@ -484,7 +486,7 @@ francese e russo facenti ugualmente fede.
 
 0.631.122
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Allegato 1
 
@@ -529,9 +531,11 @@ servizi competenti per gli altri controlli. In base a questa decisione, la dogan
 
 10
 
-Armonizzazione dei controlli delle merci alle frontiere
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
 
 0.631.122
+
 Allegato 2
 
 Ispezione medico-sanitaria
@@ -588,7 +592,7 @@ temere alcun rischio di contagio.
 0.631.122
 Art. 5
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Cooperazione
 
@@ -602,9 +606,11 @@ misure adottate per quel che riguarda le merci.
 
 12
 
-Armonizzazione dei controlli delle merci alle frontiere
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
 
 0.631.122
+
 Allegato 3
 
 Ispezione veterinaria
@@ -662,16 +668,16 @@ stato preventivamente annunciato il loro arrivo.
 situati all’interno del Paese purché, sulla base delle giustificazioni addotte e dei
 mezzi di trasporto utilizzati, risulti che i prodotti non possano alterarsi, né dar luogo
 a contagio nel corso del trasporto.
-3. Nell’ambito delle convenzioni vigenti, le Parti contraenti si adopereranno al fine
-di ridurre, per quanto possibile, i controlli materiali delle merci deperibili effettuati
-durante il percorso.
 
 13
 
 0.631.122
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
+3. Nell’ambito delle convenzioni vigenti, le Parti contraenti si adopereranno al fine
+di ridurre, per quanto possibile, i controlli materiali delle merci deperibili effettuati
+durante il percorso.
 4. Qualora le merci debbano essere poste in deposito in attesa dei risultati
 dell’ispezione veterinaria, i competenti servizi di controllo delle Parti contraenti
 faranno in modo che tale deposito avvenga con il minimo di formalità doganali e in
@@ -696,9 +702,11 @@ del fermo e le misure adottate per quel che riguarda le merci.
 
 14
 
-Armonizzazione dei controlli delle merci alle frontiere
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
 
 0.631.122
+
 Allegato 4
 
 Ispezione fitosanitaria
@@ -756,15 +764,16 @@ merci deperibili, qualora sia stato preventivamente annunciato il loro arrivo.
 anche in punti situati all’interno del Paese purché, sulla base delle motivazioni
 addotte e dei mezzi di trasporto utilizzati, risulti che le merci non possano dar luogo
 ad infestazione nel corso del trasporto.
-3. Nell’ambito delle convenzioni in vigore, le Parti contraenti si adopereranno al
-fine di ridurre, per quanto possibile, i controlli materiali dei vegetali e dei prodotti
-vegetali deperibili effettuati durante il percorso.
+
 15
 
 0.631.122
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
+3. Nell’ambito delle convenzioni in vigore, le Parti contraenti si adopereranno al
+fine di ridurre, per quanto possibile, i controlli materiali dei vegetali e dei prodotti
+vegetali deperibili effettuati durante il percorso.
 4. Qualora le merci debbano essere poste in deposito in attesa dei risultati
 dell’ispezione fitosanitaria, i competenti servizi di controllo delle Parti contraenti
 faranno il necessario affinché tale deposito sia effettuato con il minimo di formalità
@@ -790,9 +799,11 @@ fermo e le misure adottate per quel che riguarda le merci.
 
 16
 
-Armonizzazione dei controlli delle merci alle frontiere
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
 
 0.631.122
+
 Allegato 5
 
 Controllo della conformità alle norme tecniche
@@ -856,7 +867,7 @@ sulle merci deperibili soggette al controllo della conformità alle norme tecnic
 
 0.631.122
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 4. Le Parti contraenti organizzeranno il controllo della conformità alle norme tecniche armonizzando, ogniqualvolta ciò sia possibile, le procedure del servizio responsabile di tali controlli e, all’occorrenza, dei servizi competenti per gli altri controlli
 ed ispezioni.
@@ -880,9 +891,11 @@ motivi del fermo e le misure adottate per quel che riguarda le merci.
 
 18
 
-Armonizzazione dei controlli delle merci alle frontiere
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
 
 0.631.122
+
 Allegato 6
 
 Controllo della qualità
@@ -940,7 +953,7 @@ Di norma i controlli di qualità non si applicano alle merci in transito diretto
 0.631.122
 Art. 5
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Cooperazione
 
@@ -951,9 +964,11 @@ misure adottate per quel che riguarda le merci.
 
 20
 
-Armonizzazione dei controlli delle merci alle frontiere
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
 
 0.631.122
+
 Allegato 7
 
 Regolamento interno del Comitato di gestione di cui
@@ -1006,13 +1021,12 @@ Quorum
 
 Per prendere una decisione è necessario un quorum pari ad almeno un terzo degli
 Stati che sono Parti contraenti.
-
 21
 
 0.631.122
 Art. 7
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Decisioni
 
@@ -1051,9 +1065,11 @@ Comitato decida diversamente.
 
 22
 
-Armonizzazione dei controlli delle merci alle frontiere
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
 
 0.631.122
+
 Allegato 83
 
 Agevolazione dell’attraversamento delle frontiere
@@ -1093,13 +1109,11 @@ priorità è data alle spedizioni urgenti, ad esempio animali vivi e merci deper
 particolare, i servizi competenti ai valichi di frontiera:
 (i)
 
+3
+
 prendono i provvedimenti necessari per ridurre al minimo i tempi di attesa
 dei veicoli ATP che trasportano derrate deperibili o dei veicoli che trasportano animali vivi, tra il momento di arrivo alla frontiera e l’effettuazione dei
 controlli regolamentari, amministrativi, doganali e sanitari;
-
-(ii) fanno sì che i controlli regolamentari necessari menzionati nella lettera (i)
-siano effettuati il più rapidamente possibile;
-3
 
 Introdotto dalla mod. del 13 feb. 2008, in vigore per la Svizzera dal 20 mag. 2008
 (RU 2008 4847).
@@ -1108,8 +1122,10 @@ Introdotto dalla mod. del 13 feb. 2008, in vigore per la Svizzera dal 20 mag. 20
 
 0.631.122
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
+(ii) fanno sì che i controlli regolamentari necessari menzionati nella lettera (i)
+siano effettuati il più rapidamente possibile;
 (iii) consentono, per quanto possibile, il funzionamento, durante il tempo di
 attraversamento della frontiera, delle necessarie unità di refrigerazione dei
 veicoli che trasportano derrate deperibili, a meno che la procedura di controllo necessaria non lo impedisca;
@@ -1149,14 +1165,17 @@ attestati nel Certificato.
 veicolo dispongono la pubblicazione di un elenco di tutte le stazioni di pesatura dei
 loro Paesi autorizzate conformemente ai principi internazionali, nonché delle eventuali modifiche apportate all’elenco. Quest’ultimo e le relative eventuali modifiche
 sono trasmessi al Segretario esecutivo della Commissione economica per l’Europa
-delle Nazioni Unite (UN/ECE), che provvede a distribuirli a ciascuna Parte contraente e alle organizzazioni internazionali di cui all’allegato 7, articolo 2, della presente Convenzione.
+delle Nazioni Unite (UN/ECE), che provvede a distribuirli a ciascuna Parte con-
 
 24
 
-Armonizzazione dei controlli delle merci alle frontiere
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
 
 0.631.122
 
+traente e alle organizzazioni internazionali di cui all’allegato 7, articolo 2, della
+presente Convenzione.
 3. I requisiti minimi per le stazioni di pesatura autorizzate, i criteri di autorizzazione
 e gli elementi di base delle procedure di pesatura applicabili figurano nell’appendice 2 del presente allegato.
 Art. 6
@@ -1195,7 +1214,7 @@ delle frontiere.
 
 0.631.122
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Appendice 1 dell’allegato 8 alla Convenzione
 
@@ -1242,7 +1261,8 @@ le autorità competenti sono le sole autorizzate ad apporre indicazioni manoscri
 
 Versione del 1° gen. 2004.
 
-Armonizzazione dei controlli delle merci alle frontiere
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
 
 0.631.122
 
@@ -1270,7 +1290,7 @@ Titolo in francese.
 
 0.631.122
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Certificato internazionale di controllo tecnico
 1.
@@ -1328,7 +1348,8 @@ Se possibile, autorità e Stato che ha autorizzato la prima immatricolazione del
 dopo la sua costruzione.
 Timbro dell’autorità che rilascia il Certificato.
 
-Armonizzazione dei controlli delle merci alle frontiere
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
 
 12.
 
@@ -1353,7 +1374,7 @@ Nome, indirizzo e Paese del Centro di controllo tecnico abilitato dall’autorit
 
 0.631.122
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Appendice 2 dell’allegato 8 alla Convenzione
 
@@ -1396,7 +1417,8 @@ le stazioni di pesatura devono essere dotate di strumenti di pesatura conformi:
 – alla Raccomandazione OIML R 76 «Strumenti per pesare a funzionamento non automatico», classe di precisione III o superiore, oppure
 – alla Raccomandazione OIML R 134 «Strumenti a funzionamento automatico per la pesatura dinamica dei veicoli stradali», classe di precisione II o superiore. In caso di misurazione del peso per asse sono ammessi valori di errore più elevati.
 
-Armonizzazione dei controlli delle merci alle frontiere
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
 
 0.631.122
 
@@ -1425,7 +1447,7 @@ internazionale di pesatura del veicolo.
 
 0.631.122
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 CERTIFICATO INTERNAZIONALE DI PESATURA DEL VEICOLO (cipv)
 In conformità alle disposizioni dell'allegato 8 “Agevolazione delle procedure di
@@ -1582,7 +1604,8 @@ no
 
 0.631.122
 
-Armonizzazione dei controlli delle merci alle frontiere
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
 
 Compilazione a cura dell'operatore del trasporto/conducente del veicolo stradale merci DOPO la pesatura del
 veicolo
@@ -1622,7 +1645,7 @@ Questo numero di serie corrisponde a quello usato nei registri della stazione di
 
 0.631.122
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Certificato internazionale di pesatura del veicolo (CIPV)
 Base giuridica
@@ -1668,7 +1691,8 @@ autorizzato dalla legislazione nazionale.
 
 0.631.122
 
-Armonizzazione dei controlli delle merci alle frontiere
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
 
 Allegato del Certificato internazionale di pesatura del veicolo (CIPV)
 Figure dei tipi di veicoli stradali merci di cui al punto 7.1 del CIPV
@@ -1682,10 +1706,7 @@ alternativa degli assi
 ** seconda configurazione
 alternativa degli assi
 
-Distanza tra gli
-assi (in m)1
 1 Non precisata se
-non pertinente
 
 A2
 
@@ -1694,6 +1715,10 @@ D < 4.0
 A2*
 
 D ≥ 4.0
+
+Distanza tra gli
+assi (in m)1
+non pertinente
 
 I. Veicoli rigidi
 1
@@ -1728,7 +1753,7 @@ A5
 
 N.
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Veicoli stradali merci
 
@@ -1796,7 +1821,8 @@ A3C1
 
 0.631.122
 
-Armonizzazione dei controlli delle merci alle frontiere
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
 
 N.
 
@@ -1811,7 +1837,6 @@ alternativa degli assi
 Distanza tra gli
 assi (in m)1
 1 Non precisata se
-
 non pertinente
 
 III. Veicoli articolati
@@ -1869,7 +1894,7 @@ AnSn
 
 0.631.122
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Allegato 911
 
@@ -1915,8 +1940,7 @@ Requisiti delle stazioni di frontiera (di scambio)
 
 Al fine di razionalizzare ed accelerare l’espletamento delle formalità richieste alle
 stazioni di frontiera (di scambio), le Parti contraenti osservano i seguenti requisiti
-minimi per le stazioni di frontiera (di scambio) aperte al traffico internazionale di
-merci per ferrovia:
+
 11
 
 38
@@ -1924,11 +1948,14 @@ merci per ferrovia:
 Introdotto dalla mod. del 24 ago. 2011, in vigore per la Svizzera dal 30 nov. 2011
 (RU 2011 5049).
 
-Armonizzazione dei controlli delle merci alle frontiere
-
-(i)
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
 
 0.631.122
+
+minimi per le stazioni di frontiera (di scambio) aperte al traffico internazionale di
+merci per ferrovia:
+(i)
 
 le stazioni di frontiera (di scambio) dispongono di edifici (locali), impianti,
 strutture e attrezzature tecniche tali da consentire lo svolgimento di controlli
@@ -1972,16 +1999,15 @@ Le Parti contraenti:
 stabiliscono un meccanismo per il riconoscimento reciproco di tutti i tipi di
 controllo del materiale rotabile, dei container, dei semirimorchi strada-rotaia
 e delle merci, purché gli obiettivi di tali controlli coincidano;
-
-(ii) effettuano i controlli doganali secondo il principio della selezione sulla base
-della valutazione e della gestione del rischio; di norma non si procede a un
-controllo materiale delle merci se le informazioni richieste sulle stesse sono
 39
 
 0.631.122
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
+(ii) effettuano i controlli doganali secondo il principio della selezione sulla base
+della valutazione e della gestione del rischio; di norma non si procede a un
+controllo materiale delle merci se le informazioni richieste sulle stesse sono
 state fornite e se le merci sono contenute in un’unità di materiale rotabile, in
 un container, in un semirimorchio strada-rotaia o in un vagone adeguatamente chiusi e sigillati;
 (iii) effettuano controlli semplificati alle stazioni di frontiera (di scambio) e, nella
@@ -2016,20 +2042,28 @@ le informazioni sulle merci in arrivo alle stazioni di frontiera (di scambio) co
 nella lettera di vettura ferroviaria e nella dichiarazione doganale. Il formato di tali
 informazioni nonché le modalità e i termini della loro trasmissione sono determinati
 dalle Parti contraenti.
+
+40
+
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
+
 Art. 9
+
+0.631.122
 
 Utilizzo della lettera di vettura ferroviaria CIM/SMGS
 
 Le Parti contraenti possono utilizzare la lettera di vettura ferroviaria CIM/SMGS,
 che allo stesso tempo può fungere da documento doganale, al posto di altri documenti di spedizione attualmente previsti dai trattati internazionali.
 
-40
+41
 
 0.631.122
 
-Armonizzazione dei controlli delle merci alle frontiere
+Ordinamento generale delle dogane
 
-Campo d'applicazione il 7 agosto 201212
+Campo d’applicazione il 24 febbraio 201512
 Stati partecipanti
 
 Ratifica
@@ -2069,6 +2103,7 @@ Liberia
 Lituania
 Lussemburgo
 Macedonia
+Marocco
 Moldova
 Mongolia
 Montenegro
@@ -2106,12 +2141,15 @@ Norvegia
 7 dicembre
 12 giugno
 20 dicembre
+25 settembre
 3 dicembre
 2 novembre
 23 ottobre
 10 luglio
 
 12
+
+42
 
 Entrata in vigore
 
@@ -2147,6 +2185,7 @@ Entrata in vigore
 1995 A
 1987
 1999 S
+2012 A
 2008 A
 2007 A
 2006 S
@@ -2184,6 +2223,7 @@ Entrata in vigore
 7 marzo
 12 settembre
 17 novembre
+25 dicembre
 3 marzo
 2 febbraio
 3 giugno
@@ -2221,20 +2261,21 @@ Entrata in vigore
 1996
 1987
 1991
+2012
 2009
 2008
 2006
 1985
 
-RU 1986 764, 1987 1016, 1989 314, 2004 3609, 2007 1405, 2009 7105 e 2012 4383.
+RU 1986 764, 1987 1016, 1989 314, 2004 3609, 2007 1405, 2009 7105, 2012 4383 e
+2015 759.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
-41
-
 0.631.122
 
-Ordinamento generale
+Armonizzazione dei controlli delle merci alle frontiere.
+Conv. internazionale
 
 Stati partecipanti
 
@@ -2242,6 +2283,8 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
+
+Entrata in vigore
 
 Paesi Bassia
 Aruba
@@ -2254,13 +2297,13 @@ Portogallo
 Regno Unito
 Gibilterra
 Guernesey
-Isola di Man
 Jersey
+Man, Isola di
 Montserrat
-Sant'Elena e dipendenze
+Sant’Elena e dipendenze
 (Ascension e Tristan da Cunha)
 Romania
-Russia
+Russia*
 Serbia
 Slovacchia
 Slovenia
@@ -2410,8 +2453,6 @@ Uzbekistan
 
 *
 
-Entrata in vigore
-
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
@@ -2419,11 +2460,11 @@ delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Al Regno in Europa.
 
-42
-
-Armonizzazione dei controlli delle merci alle frontiere
+43
 
 0.631.122
+
+Ordinamento generale delle dogane
 
 Dichiarazione
 Svizzera
@@ -2432,12 +2473,6 @@ legato alla Svizzera da un trattato d’unione doganale13.
 
 13
 
-RS 0.631.112.514
-
-43
-
-0.631.122
-
 44
 
-Ordinamento generale
+RS 0.631.112.514
