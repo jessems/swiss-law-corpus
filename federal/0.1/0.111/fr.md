@@ -4,8 +4,8 @@ sr: "0.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112"
 title: "Convention de Vienne du 23 mai 1969 sur le droit des traités (avec annexe)"
 lang: "fr"
-version: "2012-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20120615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20120615-fr-pdf-a.pdf"
+version: "2015-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20150224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20150224-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,32 +20,30 @@ Approuvée par l’Assemblée fédérale le 15 décembre 19891
 Instrument d’adhésion déposé par la Suisse le 7 mai 1990
 Entrée en vigueur pour la Suisse le 6 juin 1990
 
-(Etat le 15
-
-juin 2012)
+(Etat le 24 février 2015)
 
 Les Etats Parties à la présente Convention,
-Considérant le rôle fondamental des traités dans l’histoire des relations internationales,
-Reconnaissant l’importance de plus en plus grande des traités en tant que source du
+considérant le rôle fondamental des traités dans l’histoire des relations internationales,
+reconnaissant l’importance de plus en plus grande des traités en tant que source du
 droit international et en tant que moyen de développer la coopération pacifique entre
 les nations, quels que soient leurs régimes constitutionnels et sociaux,
-Constatant que les principes du libre consentement et de la bonne foi et la règle
-pacta sunt servanda sont universellement reconnus,
-Affirmant que les différends concernant les traités doivent, comme les autres différends internationaux, être réglés par des moyens pacifiques et conformément aux
+constatant que les principes du libre consentement et de la bonne foi et la règle pacta
+sunt servanda sont universellement reconnus,
+affirmant que les différends concernant les traités doivent, comme les autres différends internationaux, être réglés par des moyens pacifiques et conformément aux
 principes de la justice et du droit international,
-Rappelant la résolution des peuples des Nations Unies de créer les conditions nécessaires au maintien de la justice et du respect des obligations nées des traités,
-Conscients des principes de droit international incorporés dans la Charte des Nations
+rappelant la résolution des peuples des Nations Unies de créer les conditions nécessaires au maintien de la justice et du respect des obligations nées des traités,
+conscients des principes de droit international incorporés dans la Charte des Nations
 Unies2, tels que les principes concernant l’égalité des droits des peuples et leur droit
 de disposer d’eux-mêmes, l’égalité souveraine et l’indépendance de tous les Etats, la
 non-ingérence dans les affaires intérieures des Etats, l’interdiction de la menace ou
 de l’emploi de la force et le respect universel et effectif des droits de l’homme et des
 libertés fondamentales pour tous,
-Convaincus que la codification et le développement progressif du droit des traités
+convaincus que la codification et le développement progressif du droit des traités
 réalisés dans la présente Convention serviront les buts des Nations Unies énoncés
 dans la Charte, qui sont de maintenir la paix et la sécurité internationales, de développer entre les nations des relations amicales et de réaliser la coopération internationale,
-Affirmant que les règles du droit international coutumier continueront à régir les
+affirmant que les règles du droit international coutumier continueront à régir les
 questions non réglées dans les dispositions de la présente Convention,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 
 RO 1990 1112
 1
@@ -60,7 +58,9 @@ RS 0.120
 Droit des traités
 
 Partie I
+
 Introduction
+
 Art. 1
 
 Portée de la présente Convention
@@ -126,20 +126,19 @@ l’expression «organisation internationale» s’entend d’une organisation i
 2. Les dispositions du paragraphe 1 concernant les expressions employées dans la
 présente Convention ne préjudicient pas à l’emploi de ces expressions ni au sens qui
 peut leur être donné dans le droit interne d’un Etat.
-
-2
-
-Convention de Vienne
-
 Art. 3
 
-0.111
-
-Accords internationaux n’entrant pas dans le cadre
-de la présente Convention
+Accords internationaux n’entrant pas dans le cadre de la Convention
 
 Le fait que la présente Convention ne s’applique ni aux accords internationaux
 conclus entre des Etats et d’autres sujets du droit international ou entre ces autres
+
+2
+
+Droit des traités. Conv. de Vienne
+
+0.111
+
 sujets du droit international, ni aux accords internationaux qui n’ont pas été conclus
 par écrit, ne porte pas atteinte:
 a)
@@ -148,8 +147,7 @@ a)
 
 b)
 
-à l’application à ces accords de toutes règles énoncées dans la présente
-Convention auxquelles ils seraient soumis en vertu du droit international
+à l’application à ces accords de toutes règles énoncées dans la présente Convention auxquelles ils seraient soumis en vertu du droit international
 indépendamment de ladite Convention;
 
 c)
@@ -172,8 +170,11 @@ au sein d’une organisation internationale
 La présente Convention s’applique à tout traité qui est l’acte constitutif d’une organisation internationale et à tout traité adopté au sein d’une organisation internationale, sous réserve de toute règle pertinente de l’organisation.
 
 Partie II
+Section 1
+
 Conclusion et entrée en vigueur des traités
-Section 1: Conclusion des traités
+Conclusion des traités
+
 Art. 6
 
 Capacité des Etats de conclure des traités
@@ -186,13 +187,6 @@ Pleins pouvoirs
 1. Une personne est considérée comme représentant un Etat pour l’adoption ou
 l’authentification du texte d’un traité ou pour exprimer le consentement de l’Etat à
 être lié par un traité:
-
-3
-
-0.111
-
-Droit des traités
-
 a)
 
 si elle produit des pleins pouvoirs appropriés; ou
@@ -209,6 +203,11 @@ a)
 
 les chefs d’Etat, les chefs de gouvernement et les ministres des affaires
 étrangères, pour tous les actes relatifs à la conclusion d’un traité;
+3
+
+0.111
+
+Droit des traités
 
 b)
 
@@ -257,20 +256,17 @@ Art. 11
 Modes d’expression du consentement à être lié par un traité
 
 Le consentement d’un Etat à être lié par un traité peut être exprimé par la signature,
-l’échange d’instruments constituant un traité, la ratification, l’acceptation, l’approbation ou l’adhésion, ou par tout autre moyen convenu.
-
-4
-
-Convention de Vienne
-
+l’échange d’instruments constituant un traité, la ratification, l’acceptation,
+l’approbation ou l’adhésion, ou par tout autre moyen convenu.
 Art. 12
-
-0.111
 
 Expression, par la signature, du consentement à être lié par un traité
 
 1. Le consentement d’un Etat à être lié par un traité s’exprime par la signature du
 représentant de cet Etat:
+
+4
+
 a)
 
 lorsque le traité prévoit que la signature aura cet effet;
@@ -285,6 +281,10 @@ c)
 lorsque l’intention de l’Etat de donner cet effet à la signature ressort des
 pleins pouvoirs de son représentant ou a été exprimée au cours de la négociation.
 
+Droit des traités. Conv. de Vienne
+
+0.111
+
 2. Aux fins du par. 1:
 a)
 
@@ -298,8 +298,8 @@ est confirmée par ce dernier, vaut signature définitive du traité.
 
 Art. 13
 
-Expression, par l’échange d’instruments constituant un traité,
-du consentement à être lié par un traité
+Expression, par l’échange d’instruments constituant un traité, du
+consentement à être lié par un traité
 
 Le consentement des Etats à être liés par un traité constitué par les instruments
 échangés entre eux s’exprime par cet échange:
@@ -314,8 +314,8 @@ des instruments aurait cet effet.
 
 Art. 14
 
-Expression, par la ratification, l’acceptation ou l’approbation,
-du consentement à être lié par un traité
+Expression, par la ratification, l’acceptation ou l’approbation, du
+consentement à être lié par un traité
 
 1. Le consentement d’un Etat à être lié par un traité s’exprime par la ratification:
 a)
@@ -339,13 +339,7 @@ la négociation.
 
 2. Le consentement d’un Etat à être lié par un traité s’exprime par l’acceptation ou
 l’approbation dans des conditions analogues à celles qui s’appliquent à la ratification.
-
-5
-
-0.111
 Art. 15
-
-Droit des traités
 
 Expression, par l’adhésion, du consentement à être lié par un traité
 
@@ -364,6 +358,12 @@ voie d’adhésion; ou
 c)
 
 lorsque toutes les parties sont convenues ultérieurement que ce consentement pourrait être exprimé par cet Etat par voie d’adhésion.
+
+5
+
+0.111
+
+Droit des traités
 
 Art. 16
 
@@ -403,9 +403,6 @@ Obligation de ne pas priver un traité de son objet et de son but avant
 son entrée en vigueur
 
 Un Etat doit s’abstenir d’actes qui priveraient un traité de son objet et de son but:
-
-6
-
 a)
 
 lorsqu’il a signé le traité ou a échangé les instruments constituant le traité
@@ -418,17 +415,19 @@ lorsqu’il a exprimé son consentement à être lié par le traité, dans la p�
 qui précède l’entrée en vigueur du traité et à condition que celle-ci ne soit
 pas indûment retardée.
 
-Convention de Vienne
+Section 2
 
-0.111
+Réserves
 
-Section 2: Réserves
 Art. 19
 
 Formulation des réserves
 
 Un Etat, au moment de signer, de ratifier, d’accepter, d’approuver un traité ou d’y
 adhérer, peut formuler une réserve, à moins:
+
+6
+
 a)
 
 que la réserve ne soit interdite par le traité;
@@ -443,7 +442,11 @@ c)
 que, dans les cas autres que ceux visés aux al. a) et b), la réserve ne soit
 incompatible avec l’objet et le but du traité.
 
+Droit des traités. Conv. de Vienne
+
 Art. 20
+
+0.111
 
 Acceptation des réserves et objections aux réserves
 
@@ -479,13 +482,7 @@ accepté la réserve.
 réserve est réputée avoir été acceptée par un Etat si ce dernier n’a pas formulé
 d’objection à la réserve soit à l’expiration des douze mois qui suivent la date à
 laquelle il en a reçu notification, soit à la date à laquelle il a exprimé son consentement à être lié par le traité, si celle-ci est postérieure.
-
-7
-
-0.111
 Art. 21
-
-Droit des traités
 
 Effets juridiques des réserves et des objections aux réserves
 
@@ -507,7 +504,12 @@ dans leurs rapports inter se.
 3. Lorsqu’un Etat qui a formulé une objection à une réserve ne s’est pas opposé à
 l’entrée en vigueur du traité entre lui-même et l’Etat auteur de la réserve, les dispositions sur lesquelles porte la réserve ne s’appliquent pas entre les deux Etats, dans la
 mesure prévue par la réserve.
+7
+
+0.111
 Art. 22
+
+Droit des traités
 
 Retrait des réserves et des objections aux réserves
 
@@ -531,8 +533,9 @@ Art. 23
 
 Procédure relative aux réserves
 
-1. La réserve, l’acceptation expresse d’une réserve et l’objection à une réserve doivent être formulées par écrit et communiquées aux Etats contractants et aux autres
-Etats ayant qualité pour devenir parties au traité.
+1. La réserve, l’acceptation expresse d’une réserve et l’objection à une réserve
+doivent être formulées par écrit et communiquées aux Etats contractants et aux
+autres Etats ayant qualité pour devenir parties au traité.
 2. Lorsqu’elle est formulée lors de la signature du traité sous réserve de ratification,
 d’acceptation ou d’approbation, une réserve doit être confirmée formellement par
 l’Etat qui en est l’auteur, au moment où il exprime son consentement à être lié par le
@@ -543,13 +546,8 @@ elles sont antérieures à la confirmation de cette dernière, n’ont pas besoi
 elles-mêmes confirmées.
 4. Le retrait d’une réserve ou d’une objection à une réserve doit être formulé par
 écrit.
-8
 
-Convention de Vienne
-
-0.111
-
-Section 3:
+Section 3
 Entrée en vigueur des traités et application à titre provisoire
 Art. 24
 
@@ -557,14 +555,23 @@ Entrée en vigueur
 
 1. Un traité entre en vigueur suivant les modalités et à la date fixées par ses dispositions ou par accord entre les Etats ayant participé à la négociation.
 2. A défaut de telles dispositions ou d’un tel accord, un traité entre en vigueur dès
-que le consentement à être lié par le traité a été établi pour tous les Etats ayant participé à la négociation.
+que le consentement à être lié par le traité a été établi pour tous les Etats ayant
+participé à la négociation.
 3. Lorsque le consentement d’un Etat à être lié par un traité est établi à une date
 postérieure à l’entrée en vigueur dudit traité, celui-ci, à moins qu’il n’en dispose
 autrement, entre en vigueur à l’égard de cet Etat à cette date.
-4. Les dispositions d’un traité qui réglementent l’authentification du texte, l’établissement du consentement des Etats à être liés par le traité, les modalités ou la date
-d’entrée en vigueur, les réserves, les fonctions du dépositaire, ainsi que les autres
-questions qui se posent nécessairement avant l’entrée en vigueur du traité, sont
-applicables dès l’adoption du texte.
+
+8
+
+Droit des traités. Conv. de Vienne
+
+0.111
+
+4. Les dispositions d’un traité qui réglementent l’authentification du texte,
+l’établissement du consentement des Etats à être liés par le traité, les modalités ou la
+date d’entrée en vigueur, les réserves, les fonctions du dépositaire, ainsi que les
+autres questions qui se posent nécessairement avant l’entrée en vigueur du traité,
+sont applicables dès l’adoption du texte.
 Art. 25
 
 Application à titre provisoire
@@ -587,8 +594,11 @@ autres Etats entre lesquels le traité est appliqué provisoirement son intentio
 pas devenir partie au traité.
 
 Partie III
+Section 1
+
 Respect, application et interprétation des traités
-Section 1: Respect des traités
+Respect des traités
+
 Art. 26
 
 Pacta sunt servanda
@@ -600,25 +610,32 @@ Droit interne et respect des traités
 
 Une partie ne peut invoquer les dispositions de son droit interne comme justifiant la
 non-exécution d’un traité. Cette règle est sans préjudice de l’art. 46.
+
+Section 2
+
+Application des traités
+
+Art. 28
+
+Non-rétroactivité des traités
+
+A moins qu’une intention différente ne ressorte du traité ou ne soit par ailleurs
+établie, les dispositions d’un traité ne lient pas une partie en ce qui concerne un acte
+ou fait antérieur à la date d’entrée en vigueur de ce traité au regard de cette partie ou
+une situation qui avait cessé d’exister à cette date.
+Art. 29
+
+Application territoriale des traités
+
+A moins qu’une intention différente ne ressorte du traité ou ne soit par ailleurs
+établie, un traité lie chacune des parties à l’égard de l’ensemble de son territoire.
+
 9
 
 0.111
 
 Droit des traités
 
-Section 2: Application des traités
-Art. 28
-
-Non-rétroactivité des traités
-
-A moins qu’une intention différente ne ressorte du traité ou ne soit par ailleurs établie, les dispositions d’un traité ne lient pas une partie en ce qui concerne un acte ou
-fait antérieur à la date d’entrée en vigueur de ce traité au regard de cette partie ou
-une situation qui avait cessé d’exister à cette date.
-Art. 29
-
-Application territoriale des traités
-
-A moins qu’une intention différente ne ressorte du traité ou ne soit par ailleurs établie, un traité lie chacune des parties à l’égard de l’ensemble de son territoire.
 Art. 30
 
 Application de traités successifs portant sur la même matière
@@ -628,8 +645,10 @@ droits et obligations des Etats parties à des traités successifs portant sur l
 matière sont déterminés conformément aux paragraphes suivants.
 2. Lorsqu’un traité précise qu’il est subordonné à un traité antérieur ou postérieur ou
 qu’il ne doit pas être considéré comme incompatible avec cet autre traité, les dispositions de celui-ci l’emportent.
-3. Lorsque toutes les parties au traité antérieur sont également parties au traité postérieur, sans que le traité antérieur ait pris fin ou que son application ait été suspendue en vertu de l’art. 59, le traité antérieur ne s’applique que dans la mesure où ses
-dispositions sont compatibles avec celles du traité postérieur.
+3. Lorsque toutes les parties au traité antérieur sont également parties au traité
+postérieur, sans que le traité antérieur ait pris fin ou que son application ait été
+suspendue en vertu de l’art. 59, le traité antérieur ne s’applique que dans la mesure
+où ses dispositions sont compatibles avec celles du traité postérieur.
 4. Lorsque les parties au traité antérieur ne sont pas toutes parties au traité postérieur:
 a)
 
@@ -648,20 +667,18 @@ de responsabilité qui peut naître pour un Etat de la conclusion ou de l’appl
 d’un traité dont les dispositions sont incompatibles avec les obligations qui lui
 incombent à l’égard d’un autre Etat en vertu d’un autre traité.
 
-10
+Section 3
 
-Convention de Vienne
+Interprétation des traités
 
-0.111
-
-Section 3: Interprétation des traités
 Art. 31
 
 Règle générale d’interprétation
 
 1. Un traité doit être interprété de bonne foi suivant le sens ordinaire à attribuer aux
 termes du traité dans leur contexte et à la lumière de son objet et de son but.
-2. Aux fins de l’interprétation d’un traité, le contexte comprend, outre le texte, préambule et annexes inclus:
+2. Aux fins de l’interprétation d’un traité, le contexte comprend, outre le texte,
+préambule et annexes inclus:
 a)
 
 tout accord ayant rapport au traité et qui est intervenu entre toutes les parties
@@ -675,8 +692,14 @@ rapport au traité.
 3. Il sera tenu compte, en même temps que du contexte:
 a)
 
+10
+
 de tout accord ultérieur intervenu entre les parties au sujet de l’interprétation
 du traité ou de l’application de ses dispositions;
+
+Droit des traités. Conv. de Vienne
+
+0.111
 
 b)
 
@@ -717,19 +740,15 @@ texte a été authentifié ne sera considérée comme texte authentique que si l
 prévoit ou si les parties en sont convenues.
 3. Les termes d’un traité sont présumés avoir le même sens dans les divers textes
 authentiques.
-
-11
-
-0.111
-
-Droit des traités
-
 4. Sauf le cas où un texte déterminé l’emporte conformément au par. 1, lorsque la
 comparaison des textes authentiques fait apparaître une différence de sens que
 l’application des art. 31 et 32 ne permet pas d’éliminer, on adoptera le sens qui,
 compte tenu de l’objet et du but du traité, concilie le mieux ces textes.
 
-Section 4: Traités et Etats tiers
+Section 4
+
+Traités et Etats tiers
+
 Art. 34
 
 Règle générale concernant les Etats tiers
@@ -742,6 +761,13 @@ Traités prévoyant des obligations pour des Etats tiers
 Une obligation naît pour un Etat tiers d’une disposition d’un traité si les parties à ce
 traité entendent créer l’obligation au moyen de cette disposition et si l’Etat tiers
 accepte expressément par écrit cette obligation.
+
+11
+
+0.111
+
+Droit des traités
+
 Art. 36
 
 Traités prévoyant des droits pour des Etats tiers
@@ -766,21 +792,17 @@ peut pas être révoqué ou modifié par les parties s’il est établi qu’il 
 pas être révocable ou modifiable sans le consentement de l’Etat tiers.
 Art. 38
 
-Règles d’un traité devenant obligatoires pour des Etats tiers
-par la formation d’une coutume internationale
+Règles d’un traité devenant obligatoires pour des Etats tiers par la
+formation d’une coutume internationale
 
 Aucune disposition des art. 34 à 37 ne s’oppose à ce qu’une règle énoncée dans un
 traité devienne obligatoire pour un Etat tiers en tant que règle coutumière de droit
 international reconnue comme telle.
 
-12
-
-Convention de Vienne
-
-0.111
-
 Partie IV
+
 Amendement et modification des traités
+
 Art. 39
 
 Règle générale relative à l’amendement des traités
@@ -796,6 +818,9 @@ Amendement des traités multilatéraux
 2. Toute proposition tendant à amender un traité multilatéral dans les relations entre
 toutes les parties doit être notifiée à tous les Etats contractants, et chacun d’eux est
 en droit de prendre part:
+
+12
+
 a)
 
 à la décision sur la suite à donner à cette proposition;
@@ -804,6 +829,10 @@ b)
 
 à la négociation et à la conclusion de tout accord ayant pour objet d’amender
 le traité.
+
+Droit des traités. Conv. de Vienne
+
+0.111
 
 3. Tout Etat ayant qualité pour devenir partie au traité a également qualité pour
 devenir partie au traité tel qu’il est amendé.
@@ -842,18 +871,14 @@ qu’elles tiennent du traité ni à l’exécution de leurs obligations; et
 ii) ne porte pas sur une disposition à laquelle il ne peut être dérogé sans
 qu’il y ait incompatibilité avec la réalisation effective de l’objet et du
 but du traité pris dans son ensemble.
-13
-
-0.111
-
-Droit des traités
 
 2. A moins que, dans le cas prévu à l’al. a) du par. 1, le traité n’en dispose autrement, les parties en question doivent notifier aux autres parties leur intention de
 conclure l’accord et les modifications que ce dernier apporte au traité.
 
 Partie V
 Nullité, extinction et suspension de l’application des traités
-Section 1: Dispositions générales
+Section 1
+Dispositions générales
 Art. 42
 
 Validité et maintien en vigueur des traités
@@ -863,13 +888,20 @@ peut être contestée qu’en application de la présente Convention.
 2. L’extinction d’un traité, sa dénonciation ou le retrait d’une partie ne peuvent
 avoir lieu qu’en application des dispositions du traité ou de la présente Convention.
 La même règle vaut pour la suspension de l’application d’un traité.
+
+13
+
+0.111
 Art. 43
+
+Droit des traités
 
 Obligations imposées par le droit international indépendamment
 d’un traité
 
 La nullité, l’extinction ou la dénonciation d’un traité, le retrait d’une des parties ou
-la suspension de l’application du traité, lorsqu’ils résultent de l’application de la présente Convention ou des dispositions du traité, n’affectent en aucune manière le
+la suspension de l’application du traité, lorsqu’ils résultent de l’application de la
+présente Convention ou des dispositions du traité, n’affectent en aucune manière le
 devoir d’un Etat de remplir toute obligation énoncée dans le traité à laquelle il est
 soumis en vertu du droit international indépendamment dudit traité.
 Art. 44
@@ -877,16 +909,14 @@ Art. 44
 Divisibilité des dispositions d’un traité
 
 1. Le droit pour une partie, prévu dans un traité ou résultant de l’art. 56, de dénoncer le traité, de s’en retirer ou d’en suspendre l’application ne peut être exercé qu’à
-l’égard de l’ensemble du traité, à moins que ce dernier n’en dispose ou que les parties n’en conviennent autrement.
+l’égard de l’ensemble du traité, à moins que ce dernier n’en dispose ou que les
+parties n’en conviennent autrement.
 2. Une cause de nullité ou d’extinction d’un traité, de retrait d’une des parties ou de
 suspension de l’application du traité reconnue aux termes de la présente Convention
 ne peut être invoquée qu’à l’égard de l’ensemble du traité, sauf dans les conditions
 prévues aux paragraphes suivants ou à l’art. 60.
 3. Si la cause en question ne vise que certaines clauses déterminées, elle ne peut être
 invoquée qu’à l’égard de ces seules clauses lorsque:
-
-14
-
 a)
 
 ces clauses sont séparables du reste du traité en ce qui concerne leur exécution;
@@ -902,10 +932,6 @@ c)
 
 il n’est pas injuste de continuer à exécuter ce qui subsiste du traité.
 
-Convention de Vienne
-
-0.111
-
 4. Dans les cas relevant des art. 49 et 50, l’Etat qui a le droit d’invoquer le dol ou la
 corruption peut le faire soit à l’égard de l’ensemble du traité soit, dans le cas visé au
 par. 3, à l’égard seulement de certaines clauses déterminées.
@@ -919,6 +945,9 @@ d’y mettre fin, de s’en retirer ou d’en suspendre l’application
 Un Etat ne peut plus invoquer une cause de nullité d’un traité ou un motif d’y mettre
 fin, de s’en retirer ou d’en suspendre l’application en vertu des art. 46 à 50 ou des
 art. 60 et 62 si, après avoir eu connaissance des faits, cet Etat:
+
+14
+
 a)
 
 a explicitement accepté de considérer que, selon le cas, le traité est valide,
@@ -929,11 +958,18 @@ b)
 doit, à raison de sa conduite, être considéré comme ayant acquiescé, selon le
 cas, à la validité du traité ou à son maintien en vigueur ou en application.
 
-Section 2: Nullité des traités
+Droit des traités. Conv. de Vienne
+
+Section 2
+
+Nullité des traités
+
 Art. 46
 
 Dispositions du droit interne concernant la compétence
 pour conclure des traités
+
+0.111
 
 1. Le fait que le consentement d’un Etat à être lié par un traité a été exprimé en
 violation d’une disposition de son droit interne concernant la compétence pour
@@ -957,13 +993,6 @@ Erreur
 1. Un Etat peut invoquer une erreur dans un traité comme viciant son consentement
 à être lié par le traité si l’erreur porte sur un fait ou une situation que cet Etat supposait exister au moment où le traité a été conclu et qui constituait une base essentielle
 du consentement de cet Etat à être lié par le traité.
-
-15
-
-0.111
-
-Droit des traités
-
 2. Le par. 1 ne s’applique pas lorsque ledit Etat a contribué à cette erreur par son
 comportement ou lorsque les circonstances ont été telles qu’il devait être averti de la
 possibilité d’une erreur.
@@ -983,6 +1012,13 @@ Si l’expression du consentement d’un Etat à être lié par un traité a ét
 moyen de la corruption de son représentant par l’action directe ou indirecte d’un
 autre Etat ayant participé à la négociation, l’Etat peut invoquer cette corruption
 comme viciant son consentement à être lié par le traité.
+
+15
+
+0.111
+
+Droit des traités
+
 Art. 51
 
 Contrainte exercée sur le représentant d’un Etat
@@ -1009,13 +1045,10 @@ par la communauté internationale des Etats dans son ensemble en tant que norme 
 laquelle aucune dérogation n’est permise et qui ne peut être modifiée que par une
 nouvelle norme du droit international général ayant le même caractère.
 
-16
+Section 3
 
-Convention de Vienne
+Extinction des traités et suspension de leur application
 
-0.111
-
-Section 3: Extinction des traités et suspension de leur application
 Art. 54
 
 Extinction d’un traité ou retrait en vertu des dispositions du traité ou
@@ -1047,9 +1080,15 @@ dispositions relatives à l’extinction, à la dénonciation ou au retrait
 1. Un traité qui ne contient pas de dispositions relatives à son extinction et ne prévoit pas qu’on puisse le dénoncer ou s’en retirer ne peut faire l’objet d’une dénonciation ou d’un retrait, à moins:
 a)
 
+16
+
 qu’il ne soit établi qu’il entrait dans l’intention des parties d’admettre la possibilité d’une dénonciation ou d’un retrait; ou
 
+Droit des traités. Conv. de Vienne
+
 b)
+
+0.111
 
 que le droit de dénonciation ou de retrait ne puisse être déduit de la nature du
 traité.
@@ -1080,13 +1119,6 @@ certaines parties seulement
 1. Deux ou plusieurs parties à un traité multilatéral peuvent conclure un accord
 ayant pour objet de suspendre, temporairement et entre elles seulement, l’application
 de dispositions du traité:
-
-17
-
-0.111
-
-Droit des traités
-
 a)
 
 si la possibilité d’une telle suspension est prévue par le traité; ou
@@ -1122,7 +1154,13 @@ temps.
 
 2. Le traité antérieur est considéré comme étant seulement suspendu s’il ressort du
 traité postérieur ou s’il est par ailleurs établi que telle était l’intention des parties.
+
+17
+
+0.111
 Art. 60
+
+Droit des traités
 
 Extinction d’un traité ou suspension de son application
 comme conséquence de sa violation
@@ -1130,9 +1168,6 @@ comme conséquence de sa violation
 1. Une violation substantielle d’un traité bilatéral par l’une des parties autorise
 l’autre partie à invoquer la violation comme motif pour mettre fin au traité ou suspendre son application en totalité ou en partie.
 2. Une violation substantielle d’un traité multilatéral par l’une des parties autorise:
-
-18
-
 a)
 
 les autres parties, agissant par accord unanime, à suspendre l’application du
@@ -1151,13 +1186,9 @@ c)
 toute partie autre que l’Etat auteur de la violation à invoquer la violation
 comme motif pour suspendre l’application du traité en totalité ou en partie
 en ce qui la concerne si ce traité est d’une nature telle qu’une violation substantielle de ses dispositions par une partie modifie radicalement la situation
-
-Convention de Vienne
-
-0.111
-
 de chacune des parties quant à l’exécution ultérieure de ses obligations en
 vertu du traité.
+
 3. Aux fins du présent article, une violation substantielle d’un traité est constituée
 par:
 a)
@@ -1179,22 +1210,30 @@ Art. 61
 Survenance d’une situation rendant l’exécution impossible
 
 1. Une partie peut invoquer l’impossibilité d’exécuter un traité comme motif pour y
-mettre fin ou pour s’en retirer si cette impossibilité résulte de la disparition ou destruction définitives d’un objet indispensable à l’exécution de ce traité. Si l’impossibilité est temporaire, elle peut être invoquée seulement comme motif pour suspendre l’application du traité.
+mettre fin ou pour s’en retirer si cette impossibilité résulte de la disparition ou destruction définitives d’un objet indispensable à l’exécution de ce traité. Si
+l’impossibilité est temporaire, elle peut être invoquée seulement comme motif pour
+suspendre l’application du traité.
 2. L’impossibilité d’exécution ne peut être invoquée par une partie comme motif
 pour mettre fin au traité, pour s’en retirer ou pour en suspendre l’application si cette
 impossibilité résulte d’une violation, par la partie qui l’invoque, soit d’une obligation du traité, soit de toute autre obligation internationale à l’égard de toute autre
 partie au traité.
+18
+
+Droit des traités. Conv. de Vienne
+
 Art. 62
+
+0.111
 
 Changement fondamental de circonstances
 
-1. Un changement fondamental de circonstances qui s’est produit par rapport à celles qui existaient au moment de la conclusion d’un traité et qui n’avait pas été prévu
-par les parties ne peut pas être invoqué comme motif pour mettre fin au traité ou
-pour s’en retirer, à moins que:
+1. Un changement fondamental de circonstances qui s’est produit par rapport à
+celles qui existaient au moment de la conclusion d’un traité et qui n’avait pas été
+prévu par les parties ne peut pas être invoqué comme motif pour mettre fin au traité
+ou pour s’en retirer, à moins que:
 a)
 
-l’existence de ces circonstances n’ait constitué une base essentielle du
-consentement des parties à être liées par le traité; et que
+l’existence de ces circonstances n’ait constitué une base essentielle du consentement des parties à être liées par le traité; et que
 
 b)
 
@@ -1209,17 +1248,13 @@ s’il s’agit d’un traité établissant une frontière, ou
 
 b)
 
-si le changement fondamental résulte d’une violation, par la partie qui l’invoque, soit d’une obligation du traité, soit de toute autre obligation internationale à l’égard de toute autre partie au traité.
-
-19
-
-0.111
-
-Droit des traités
+si le changement fondamental résulte d’une violation, par la partie qui
+l’invoque, soit d’une obligation du traité, soit de toute autre obligation internationale à l’égard de toute autre partie au traité.
 
 3. Si une partie peut, conformément aux paragraphes qui précèdent, invoquer un
 changement fondamental de circonstances comme motif pour mettre fin à un traité
-ou pour s’en retirer, elle peut également ne l’invoquer que pour suspendre l’application du traité.
+ou pour s’en retirer, elle peut également ne l’invoquer que pour suspendre
+l’application du traité.
 Art. 63
 
 Rupture des relations diplomatiques ou consulaires
@@ -1236,17 +1271,27 @@ général (jus cogens)
 Si une nouvelle norme impérative du droit international général survient, tout traité
 existant qui est en conflit avec cette norme devient nul et prend fin.
 
-Section 4: Procédure
+Section 4
+
+Procédure
+
 Art. 65
 
-Procédure à suivre concernant la nullité d’un traité, son extinction,
-le retrait d’une partie ou la suspension de l’application du traité
+Procédure à suivre concernant la nullité d’un traité, son extinction, le
+retrait d’une partie ou la suspension de l’application du traité
 
 1. La partie qui, sur la base des dispositions de la présente Convention, invoque
 soit un vice de son consentement à être liée par un traité, soit un motif de contester la
 validité d’un traité, d’y mettre fin, de s’en retirer ou d’en suspendre l’application,
 doit notifier sa prétention aux autres parties. La notification doit indiquer la mesure
 envisagée à l’égard du traité et les raisons de celle-ci.
+
+19
+
+0.111
+
+Droit des traités
+
 2. Si, après un délai qui, sauf en cas d’urgence particulière, ne saurait être inférieur
 à une période de trois mois à compter de la réception de la notification, aucune partie
 n’a fait d’objection, la partie qui a fait la notification peut prendre, dans les formes
@@ -1256,16 +1301,10 @@ rechercher une solution par les moyens indiqués à l’art. 33 de la Charte des
 Unies.
 4. Rien dans les paragraphes qui précèdent ne porte atteinte aux droits ou obligations des parties découlant de toute disposition en vigueur entre elles concernant le
 règlement des différends.
-5. Sans préjudice de l’art. 45, le fait qu’un Etat n’ait pas adressé la notification prescrite au paragraphe 1 ne l’empêche pas de faire cette notification en réponse à une
-autre partie qui demande l’exécution du traité ou qui allègue sa violation.
-
-20
-
-Convention de Vienne
-
+5. Sans préjudice de l’art. 45, le fait qu’un Etat n’ait pas adressé la notification
+prescrite au paragraphe 1 ne l’empêche pas de faire cette notification en réponse à
+une autre partie qui demande l’exécution du traité ou qui allègue sa violation.
 Art. 66
-
-0.111
 
 Procédures de règlement judiciaire, d’arbitrage et de conciliation
 
@@ -1287,9 +1326,8 @@ mettre en œuvre la procédure indiquée à l’annexe à la Convention en adres
 
 Art. 67
 
-Instruments ayant pour objet de déclarer la nullité d’un traité,
-d’y mettre fin, de réaliser le retrait ou de suspendre l’application
-du traité
+Instruments ayant pour objet de déclarer la nullité d’un traité, d’y
+mettre fin, de réaliser le retrait ou de suspendre l’application du traité
 
 1. La notification prévue au par. 1 de l’art. 65 doit être faite par écrit.
 2. Tout acte déclarant la nullité d’un traité, y mettant fin ou réalisant le retrait ou la
@@ -1306,9 +1344,15 @@ aux articles 65 et 67
 Une notification ou un instrument prévus aux art. 65 et 67 peuvent être révoqués à
 tout moment avant qu’ils aient pris effet.
 
-Section 5:
-Conséquences de la nullité, de l’extinction ou de la suspension
-de l’application d’un traité
+20
+
+Droit des traités. Conv. de Vienne
+
+0.111
+
+Section 5
+Conséquences de la nullité, de l’extinction ou de la suspension de
+l’application d’un traité
 Art. 69
 
 Conséquences de la nullité d’un traité
@@ -1320,12 +1364,6 @@ a)
 
 toute partie peut demander à toute autre partie d’établir pour autant que possible dans leurs relations mutuelles la situation qui aurait existé si ces actes
 n’avaient pas été accomplis;
-
-21
-
-0.111
-
-Droit des traités
 
 b)
 
@@ -1361,8 +1399,7 @@ impérative du droit international général
 1. Dans le cas d’un traité qui est nul en vertu de l’art. 53, les parties sont tenues:
 a)
 
-d’éliminer, dans la mesure du possible, les conséquences de tout acte accompli sur la base d’une disposition qui est en conflit avec la norme impérative
-du droit international général; et
+d’éliminer, dans la mesure du possible, les conséquences de tout acte accompli sur la base d’une disposition qui est en conflit avec la norme impérative du droit international général; et
 
 b)
 
@@ -1371,8 +1408,11 @@ international général.
 
 2. Dans le cas d’un traité qui devient nul et prend fin en vertu de l’art. 64, la fin du
 traité:
+21
 
-22
+0.111
+
+Droit des traités
 
 a)
 
@@ -1384,11 +1424,7 @@ ne porte atteinte à aucun droit, aucune obligation, ni aucune situation juridiq
 suite que dans la mesure où leur maintien n’est pas en soi en conflit avec la
 nouvelle norme impérative du droit international général.
 
-Convention de Vienne
-
 Art. 72
-
-0.111
 
 Conséquences de la suspension de l’application d’un traité
 
@@ -1405,17 +1441,21 @@ b)
 n’affecte pas par ailleurs les relations juridiques établies par le traité entre les
 parties.
 
-2. Pendant la période de suspension, les parties doivent s’abstenir de tous actes tendant à faire obstacle à la reprise de l’application du traité.
+2. Pendant la période de suspension, les parties doivent s’abstenir de tous actes
+tendant à faire obstacle à la reprise de l’application du traité.
 
 Partie VI
+
 Dispositions diverses
+
 Art. 73
 
-Cas de succession d’Etats, de responsabilité d’un Etat
-ou d’ouverture d’hostilités
+Cas de succession d’Etats, de responsabilité d’un Etat ou d’ouverture
+d’hostilités
 
 Les dispositions de la présente Convention ne préjugent aucune question qui pourrait
-se poser à propos d’un traité du fait d’une succession d’Etats ou en raison de la responsabilité internationale d’un Etat ou de l’ouverture d’hostilités entre Etats.
+se poser à propos d’un traité du fait d’une succession d’Etats ou en raison de la
+responsabilité internationale d’un Etat ou de l’ouverture d’hostilités entre Etats.
 Art. 74
 
 Relations diplomatiques ou consulaires et conclusion de traités
@@ -1433,14 +1473,16 @@ peuvent résulter à propos d’un traité, pour un Etat agresseur, de mesures p
 conformément à la Charte des Nations Unies au sujet de l’agression commise par cet
 Etat.
 
-23
+22
+
+Droit des traités. Conv. de Vienne
 
 0.111
 
-Droit des traités
-
 Partie VII
+
 Dépositaires, notifications, corrections et enregistrement
+
 Art. 76
 
 Dépositaires des traités
@@ -1498,16 +1540,17 @@ h)
 remplir les fonctions spécifiées dans d’autres dispositions de la présente
 Convention.
 
-2. Lorsqu’une divergence apparaît entre un Etat et le dépositaire au sujet de l’accomplissement des fonctions de ce dernier, le dépositaire doit porter la question à
-l’attention des Etats signataires et des Etats contractants ou, le cas échéant, de l’organe compétent de l’organisation internationale en cause.
+2. Lorsqu’une divergence apparaît entre un Etat et le dépositaire au sujet de
+l’accomplissement des fonctions de ce dernier, le dépositaire doit porter la question
+à l’attention des Etats signataires et des Etats contractants ou, le cas échéant, de
+l’organe compétent de l’organisation internationale en cause.
 
-24
-
-Convention de Vienne
-
-Art. 78
+23
 
 0.111
+Art. 78
+
+Droit des traités
 
 Notifications et communications
 
@@ -1575,11 +1618,11 @@ signataires et les Etats contractants n’en décident autrement.
 5. La correction du texte d’un traité qui a été enregistré est notifiée au Secrétariat de
 l’Organisation des Nations Unies.
 
-25
+24
+
+Droit des traités. Conv. de Vienne
 
 0.111
-
-Droit des traités
 
 6. Lorsqu’une erreur est relevée dans une copie certifiée conforme d’un traité, le
 dépositaire dresse un procès-verbal de rectification et en communique copie aux
@@ -1588,13 +1631,13 @@ Art. 80
 
 Enregistrement et publication des traités
 
-1. Après leur entrée en vigueur, les traités sont transmis au Secrétariat de l’Organisation des Nations Unies aux fins d’enregistrement ou de classement et inscription
-au répertoire, selon le cas, ainsi que de publication.
+1. Après leur entrée en vigueur, les traités sont transmis au Secrétariat de
+l’Organisation des Nations Unies aux fins d’enregistrement ou de classement et
+inscription au répertoire, selon le cas, ainsi que de publication.
 2. La désignation d’un dépositaire constitue autorisation pour celui-ci d’accomplir
 les actes visés au paragraphe précédent.
 
-Partie VIII
-Dispositions finales
+Partie VIII Dispositions finales
 Art. 81
 
 Signature
@@ -1602,7 +1645,8 @@ Signature
 La présente Convention sera ouverte à la signature de tous les Etats Membres de
 l’Organisation des Nations Unies ou membres d’une institution spécialisée ou de
 l’Agence internationale de l’énergie atomique, ainsi que de tout Etat partie au Statut
-de la Cour internationale de Justice et de tout autre Etat invité par l’Assemblée générale des Nations Unies à devenir partie à la Convention, de la manière suivante:
+de la Cour internationale de Justice et de tout autre Etat invité par l’Assemblée
+générale des Nations Unies à devenir partie à la Convention, de la manière suivante:
 jusqu’au 30 novembre 1969 au Ministère fédéral des Affaires étrangères de la République d’Autriche et ensuite jusqu’au 30 avril 1970 au Siège de l’Organisation des
 Nations Unies à New York.
 Art. 82
@@ -1628,34 +1672,35 @@ dépôt du trente-cinquième instrument de ratification ou d’adhésion.
 du trente-cinquième instrument de ratification ou d’adhésion, la Convention entrera
 en vigueur le trentième jour après le dépôt par cet Etat de son instrument de ratification ou d’adhésion.
 
-26
-
-Convention de Vienne
-
-Art. 85
+25
 
 0.111
+Art. 85
+
+Droit des traités
 
 Textes authentiques
 
-L’original de la présente Convention, dont les textes anglais, chinois, espagnol, français et russe sont également authentiques, sera déposé auprès du Secrétaire général
-des Nations Unies.
+L’original de la présente Convention, dont les textes anglais, chinois, espagnol,
+français et russe sont également authentiques, sera déposé auprès du Secrétaire
+général des Nations Unies.
 En foi de quoi, les plénipotentiaires soussignés, dûment autorisés par leurs gouvernements respectifs, ont signé la présente Convention.
 Fait à Vienne, le vingt-trois mai mil neuf cent soixante-neuf.
 (Suivent les signatures)
 
-27
+26
+
+Droit des traités. Conv. de Vienne
 
 0.111
-
-Droit des traités
-
 Annexe
+
 1. Le Secrétaire général des Nations Unies dresse et tient une liste de conciliateurs
 composée de juristes qualifiés. A cette fin, tout Etat Membre de l’Organisation des
-Nations Unies ou partie à la présente Convention est invité à désigner deux conciliateurs et les noms des personnes ainsi désignées composeront la liste. La désignation des conciliateurs, y compris ceux qui sont désignés pour remplir une vacance
-fortuite, est faite pour une période de cinq ans renouvelable. A l’expiration de la période pour laquelle ils auront été désignés, les conciliateurs continueront à exercer
-les fonctions pour lesquelles ils auront été choisis conformément au paragraphe suivant.
+Nations Unies ou partie à la présente Convention est invité à désigner deux conciliateurs et les noms des personnes ainsi désignées composeront la liste. La désignation
+des conciliateurs, y compris ceux qui sont désignés pour remplir une vacance fortuite, est faite pour une période de cinq ans renouvelable. A l’expiration de la période pour laquelle ils auront été désignés, les conciliateurs continueront à exercer
+les fonctions pour lesquelles ils auront été choisis conformément au paragraphe
+suivant.
 2. Lorsqu’une demande est soumise au Secrétaire général conformément à l’art. 66,
 le Secrétaire général porte le différend devant une commission de conciliation composée comme suit.
 L’Etat ou les Etats constituant une des parties au différend nomment:
@@ -1677,7 +1722,8 @@ Si la nomination du président ou de l’un quelconque des autres conciliateurs
 n’intervient pas dans le délai prescrit ci-dessus pour cette nomination, elle sera faite
 par le Secrétaire général dans les soixante jours qui suivent l’expiration de ce délai.
 Le Secrétaire général peut désigner comme président soit l’une des personnes inscrites sur la liste, soit un des membres de la Commission du droit international. L’un
-quelconque des délais dans lesquels les nominations doivent être faites peut être prorogé par accord des parties au différend.
+quelconque des délais dans lesquels les nominations doivent être faites peut être
+prorogé par accord des parties au différend.
 Toute vacance doit être remplie de la façon spécifiée pour la nomination initiale.
 3. La Commission de conciliation arrête elle-même sa procédure. La Commission
 avec le consentement des parties au différend, peut inviter toute partie au traité à lui
@@ -1689,34 +1735,33 @@ susceptible de faciliter un règlement amiable.
 des propositions aux parties en vue de les aider à parvenir à un règlement amiable du
 différend.
 
-28
-
-Convention de Vienne
+27
 
 0.111
+
+Droit des traités
 
 6. La Commission fait rapport dans les douze mois qui suivent sa constitution. Son
 rapport est déposé auprès du Secrétaire général et communiqué aux parties au différend. Le rapport de la Commission, y compris toutes conclusions y figurant sur les
 faits ou sur les points de droit, ne lie pas les parties et n’est rien de plus que l’énoncé
 de recommandations soumises à l’examen des parties en vue de faciliter un règlement amiable du différend.
 7. Le Secrétaire général fournit à la Commission l’assistance et les facilités dont elle
-peut avoir besoin. Les dépenses de la Commission sont supportées par l’Organisation des Nations Unies.
+peut avoir besoin. Les dépenses de la Commission sont supportées par
+l’Organisation des Nations Unies.
 
-29
+28
 
 0.111
 
-Droit des traités
+Droit des traités. Conv. de Vienne
 
-Champ d'application le 15 juin 20123
+Champ d'application le 24 février 20153
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Albanie
 Algérie
@@ -1758,70 +1803,85 @@ Grèce
 Guatemala*
 
 27 juin
-2001 A
-8 novembre 1988 A
+8 novembre
 21 juillet
-1987
 5 avril
-2004 A
 14 avril
-2003 A
-5 décembre 1972
+5 décembre
 17 mai
-2005 A
 13 juin
-1974 A
 30 avril
-1979 A
 24 juin
-1971
 1er mai
-1986 A
-1er septembre 1992 A
-1er septembre 1993 S
-25 septembre 2009
+1er septembre
+1er septembre
+25 septembre
 21 avril
-1987 A
 25 mai
-2006 A
 23 octobre
-1991 A
 14 octobre
-1970 A
 9 avril
-1981
-3 septembre 1997 A
-28 décembre 1976 A
+3 septembre
+28 décembre
 10 avril
-1985
 12 avril
-1982
 25 juillet
-1977 A
 27 avril
-1977
-22 novembre 1996
+22 novembre
 12 octobre
-1992 S
-9 septembre 1998 A
+9 septembre
 1er juin
-1976
 11 février
-1982 A
 11 février
-2005
 16 mai
-1972 A
 21 octobre
-1991 A
 19 août
-1977
-5 novembre 2004 A
+5 novembre
 8 juin
-1995 A
 30 octobre
-1974 A
 21 juillet
+
+3
+
+Entrée en vigueur
+
+2001 A
+1988 A
+1987
+2004 A
+2003 A
+1972
+2005 A
+1974 A
+1979 A
+1971
+1986 A
+1992 A
+1993 S
+2009
+1987 A
+2006 A
+1991 A
+1970 A
+1981
+1997 A
+1976 A
+1985
+1982
+1977 A
+1977
+1996
+1992 S
+1998 A
+1976
+1982 A
+2005
+1972 A
+1991 A
+1977
+2004 A
+1995 A
+1974 A
 1997
 
 27 juillet
@@ -1863,10 +1923,6 @@ Guatemala*
 27 janvier
 20 août
 
-3
-
-30
-
 2001
 1988
 1987
@@ -1906,13 +1962,15 @@ Guatemala*
 1980
 1997
 
-RO 1990 1112, 1991 815, 1993 1902, 2003 4081, 2006 1147, 2009 1293 et 2012 3599.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 1990 1112, 1991 815, 1993 1902, 2003 4081, 2006 1147, 2009 1293, 2012 3599,
+2015 745. Une version du champ d’application mise à jour est publiée sur le site web du
+DFAE (www.dfae.admin.ch/traites).
+
+29
 
 0.111
 
-Convention de Vienne
+Droit des traités
 
 Etats parties
 
@@ -1947,6 +2005,7 @@ Malaisie
 Malawi
 Maldives
 Mali
+Malte
 Maroc
 Maurice
 Mexique
@@ -1961,10 +2020,9 @@ Nigéria
 Nouvelle-Zélande**
 Oman*
 Ouzbékistan
+Palestine
 Panama
 Paraguay
-Pays-Bas* **
-Pérou*
 
 16 septembre
 15 septembre
@@ -1993,6 +2051,7 @@ Pérou*
 14 septembre
 31 août
 26 septembre
+26 septembre
 18 janvier
 25 septembre
 26 janvier
@@ -2006,10 +2065,11 @@ Pérou*
 4 août
 18 octobre
 12 juillet
+2 avril
 28 juillet
 3 février
-9 avril
-14 septembre
+
+30
 
 Entrée en vigueur
 
@@ -2039,6 +2099,7 @@ Entrée en vigueur
 1983 A
 2005 A
 1998 A
+2012 A
 1972
 1973 A
 1974
@@ -2053,10 +2114,9 @@ Entrée en vigueur
 1971
 1990 A
 1995 A
+2014 A
 1980 A
 1972 A
-1985 A
-2000
 
 16 octobre
 15 octobre
@@ -2084,6 +2144,7 @@ Entrée en vigueur
 22 septembre
 14 octobre
 30 septembre
+26 octobre
 27 janvier
 27 janvier
 27 janvier
@@ -2098,10 +2159,9 @@ Entrée en vigueur
 27 janvier
 17 novembre
 11 août
+2 mai
 27 août
 27 janvier
-9 mai
-14 octobre
 
 2005
 2005
@@ -2129,6 +2189,7 @@ Entrée en vigueur
 1983
 2005
 1998
+2012
 1980
 1980
 1980
@@ -2143,15 +2204,13 @@ Entrée en vigueur
 1980
 1990
 1995
+2014
 1980
 1980
-1985
-2000
-31
 
 0.111
 
-Droit des traités
+Droit des traités. Conv. de Vienne
 
 Etats parties
 
@@ -2160,6 +2219,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Pays-Bas* **
+Pérou*
 Philippines
 Pologne
 Portugal*
@@ -2183,6 +2244,7 @@ Suriname
 Syrie*
 Tadjikistan
 Tanzanie*
+Timor-Leste
 Togo
 Tunisie*
 Turkménistan
@@ -2190,6 +2252,8 @@ Ukraine*
 Uruguay
 Vietnam*
 
+9 avril
+14 septembre
 15 novembre
 2 juillet
 6 février
@@ -2213,6 +2277,7 @@ Vietnam*
 2 octobre
 6 mai
 12 avril
+8 janvier
 28 décembre
 23 juin
 4 janvier
@@ -2223,10 +2288,10 @@ Vietnam*
 *
 **
 
-32
-
 Entrée en vigueur
 
+1985 A
+2000
 1972
 1990 A
 2004 A
@@ -2250,6 +2315,7 @@ Entrée en vigueur
 1970 A
 1996 A
 1976 A
+2013 A
 1979 A
 1971 A
 1996 A
@@ -2257,6 +2323,8 @@ Entrée en vigueur
 1982
 2001 A
 
+9 mai
+14 octobre
 27 janvier
 1er août
 7 mars
@@ -2280,6 +2348,7 @@ Entrée en vigueur
 27 janvier
 5 juin
 27 janvier
+7 février
 27 janvier
 27 janvier
 3 février
@@ -2287,6 +2356,8 @@ Entrée en vigueur
 4 avril
 9 novembre
 
+1985
+2000
 1980
 1990
 2004
@@ -2310,6 +2381,7 @@ Entrée en vigueur
 1980
 1996
 1980
+2013
 1980
 1980
 1996
@@ -2321,5 +2393,13 @@ Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
 et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section
+des traités internationaux, 3003 Berne.
+
+31
+
+0.111
+
+32
+
+Droit des traités
