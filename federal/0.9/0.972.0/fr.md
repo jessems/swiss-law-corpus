@@ -4,8 +4,8 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Accord du 13 juin 1976 portant création du Fonds international de développement agricole (avec annexes)"
 lang: "fr"
-version: "2013-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20130115/fr/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20130115-fr-xml-3.xml"
+version: "2015-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20150225/fr/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20150225-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>portant création du Fonds international<br>de développement agricole
 
 Conclu à Rome le 13 juin 1976<br>Approuvé par l’Assemblée fédérale le 24 juin 1977[^1]<br>Instrument de ratification déposé par la Suisse le 21 octobre 1977<br>Entré en vigueur pour la Suisse le 30 novembre 1977
 
-(État le 15 janvier 2013)
+(État le 25 février 2015)
 
 *Préambule*
 
@@ -417,40 +417,40 @@ Annexe I
 | Venezuela | Dollar E.-U. | 66 000 000 |  | 57 720 630 |  |
 | Total partiel | 380 868 704 |  |  |  |  |
 
-| États | Unité monétaire | Montant |  | Équivalent en DTS<sup>b)</sup> |  |
+| États | Unité monétaire | Montant |  |  | Équivalent en DTS<sup>b)</sup> |
 |---|---|---|---|---|---|
 |  |  |  |  | Monnaies librement convertibles | Monnaies non librement convertibles |
 | Catégorie III |  |  |  |  |  |
 | Argentine | Peso argentin | 240 000 000 | <sup>f</sup> |  | 1 499 237 |
-| Bangladesh | Taka | Équivalent de<br>500 000<br>dollar E.-U. |  |  | 437 278 |
+| Bangladesh | Taka | Équivalent de 500 000 dollar E.-U. |  |  | 437 278 |
 | Cameroun | Dollar E.-U. | 10 000 |  | 8 746 |  |
 | Chili | Dollar E.-U. | 50 000 |  | 43 728 |  |
-| Corée (Sud) | Dollar E.-U.<br>Won | 100 000<br>Équivalent de<br>100 000<br>dollars E.-U. |  | 87 456 | 87 456 |
-| Égypte | Livre égyptienne | Équivalent de<br>300 000<br>dollar E.-U. |  |  | 262 367 |
+| Corée (Sud) | Dollar E.-U. Won | 100 000 Équivalent de 100 000 dollars E.-U. |  | 87 456 | 87 456 |
+| Égypte | Livre égyptienne | Équivalent de 300 000 dollars E.-U. |  |  | 262 367 |
 | Équateur | Dollar E.-U. | 25 000 |  | 21 864 |  |
 | Ghana | Dollar E.-U. | 100 000 |  | 87 456 |  |
 | Guinée | Syli | 25 000 000 | <sup>c</sup> |  | 1 012 145 |
 | Honduras | Dollar E.-U. | 25 000 |  | 21 864 |  |
-| Inde | Dollar E.-U.<br>Roupie indienne | 2 500 000<br>Équivalent de<br>2 500 000<br>dollars E.-U. |  | 2 186 388 | 2 186 388 |
-| Israël | Livre israélienne | Équivalent de<br>150 000<br>dollars E.-U. | <sup>c</sup> <sup>g</sup> |  | 131 183 |
-| Kenya | Shilling kenyan | Équivalent de<br>1 000 000<br>dollars E.-U. |  |  | 874 555 |
+| Inde | Dollar E.-U. Roupie indienne | 2 500 000 Équivalent de 2 500 000 dollars E.-U. |  | 2 186 388 | 2 186 388 |
+| Israël | Livre israélienne | Équivalent de 150 000 dollars E.-U. | <sup>c</sup> <sup>g</sup> |  | 131 183 |
+| Kenya | Shilling kenyan | Équivalent de 1 000 000 dollars E.-U. |  |  | 874 555 |
 | Mexique | Dollar E.-U. | 5 000 000 |  | 4 372 775 |  |
 | Nicaragua | Cordoba | 200 000 |  |  | 24 894 |
 | Ouganda | Shilling ougandais | 200 000 |  |  | 20 832 |
-| Pakistan | Dollar E.-U.<br>Roupie pakistanaise | 500 000<br>Équivalent de<br>500 000<br>dollars E.-U. |  | 437 278 | 437 278 |
+| Pakistan | Dollar E.-U. Roupie pakistanaise | 500 000 Équivalent de 500 000 dollars E.-U. |  | 437 278 | 437 278 |
 | Philippines | Dollar E.-U.<sup>h</sup> | 250 000 | <sup>h</sup> | 43 728 | 174 911 |
-| Roumanie | Leu | Équivalent de<br>1 000 000<br>dollars E.-U. |  |  | 874 555 |
+| Roumanie | Leu | Équivalent de 1 000 000 dollars E.-U. |  |  | 874 555 |
 | Sierra Leone | Leone | 20 000 |  |  | 15 497 |
 | Syrie | Livre syrienne | 500 000 |  |  | 111 409 |
-| Sri Lanka | Dollar E.-U.<br>Roupie de Sri Lanka | 500 000<br>Équivalent de<br>500 000<br>dollars E.-U. |  | 437 278 | 437 278 |
+| Sri Lanka | Dollar E.-U. Roupie de Sri Lanka | 500 000 Équivalent de 500 000 dollars E.-U. |  | 437 278 | 437 278 |
 | Tanzanie | Shilling tanzanien | 300 000 |  |  | 31 056 |
 | Thaïlande | Dollar E.-U. | 100 000 |  | 87 456 |  |
 | Tunisie | Dinar tunisien | 50 000 |  |  | 100 621 |
-| Turquie | Lire turque | Équivalent de<br>100 000<br>dollars E.-U. |  |  | 87 456 |
-| Yougoslavie | Dinar yougoslave | Équivalent de<br>300 000<br>dollars E.-U. |  |  | 262 367 |
+| Turquie | Lire turque | Équivalent de 100 000 dollars E.-U. |  |  | 87 456 |
+| Yougoslavie | Dinar yougoslave | Équivalent de 300 000 dollars E.-U. |  |  | 262 367 |
 | Total partiel |  | 7 836 017 | 9 068 763 |  |  |
 | Total, monnaies librement convertibles |  | 884 853 750 | <sup>i</sup> |  |  |
-| Total général (monnaies librement convertibles [tab]et non librement convertibles) |  | <br>893 922 543 |  |  |  |
+| Total général (monnaies librement convertibles et non librement convertibles) |  | 893 922 543 |  |  |  |
 
 Remarques
 
@@ -553,7 +553,7 @@ Modifications
 
 29. *Modification des par. 1 à 4, 7, 11 et 25 à 29**.* Les procédures énoncées aux par. 1 à 4, 7, 11 et 25 à 29 de la présente annexe peuvent être modifiées de temps à autre à la majorité des deux tiers du nombre total des voix du Conseil des gouverneurs. Sauf décision contraire, toute modification des par. 1 à 4, 7, 11 et 25 à 29 prend effet dès son adoption.
 
-Champ d’application le 15 janvier 2013
+Champ d’application le 25 février 2015
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -664,11 +664,14 @@ Champ d’application le 15 janvier 2013
 | Maurice | 29 janvier | 1979 A | 29 janvier | 1979 |
 | Mauritanie | 26 juin | 1979 A | 26 juin | 1979 |
 | Mexique | 31 octobre | 1977 | 30 novembre | 1977 |
+| Micronésie | 16 février | 2015 A | 16 février | 2015 |
 | Moldova | 17 janvier | 1996 A | 17 janvier | 1996 |
 | Mongolie | 9 février | 1994 A | 9 février | 1994 |
+| Monténégro | 16 février | 2015 A | 16 février | 2015 |
 | Mozambique | 16 octobre | 1978 A | 16 octobre | 1978 |
 | Myanmar | 23 janvier | 1990 A | 23 janvier | 1990 |
 | Namibie | 16 octobre | 1992 A | 16 octobre | 1992 |
+| Nauru | 13 février | 2013 A | 13 février | 2013 |
 | Népal | 5 mai | 1978 A | 5 mai | 1978 |
 | Nicaragua | 28 octobre | 1977 | 30 novembre | 1977 |
 | Niger | 13 décembre | 1977 A | 13 décembre | 1977 |
@@ -680,10 +683,11 @@ Champ d’application le 15 janvier 2013
 | Ouganda | 31 août | 1977 | 30 novembre | 1977 |
 | Ouzbékistan* | 19 février | 2011 A | 19 février | 2011 |
 | Pakistan | 9 mars | 1977 | 30 novembre | 1977 |
+| Palaos | 16 février | 2015 A | 16 février | 2015 |
 | Panama | 13 avril | 1977 | 30 novembre | 1977 |
 | Papouasie-Nouvelle-Guinée | 11 mai | 1978 | 11 mai | 1978 |
 | Paraguay | 23 mars | 1979 A | 23 mars | 1979 |
-| Pays-Bas <sup>a</sup> | 29 juillet | 1977 | 30 novembre | 1977 |
+| Pays-Bas a | 29 juillet | 1977 | 30 novembre | 1977 |
 | Aruba | 1<sup>er</sup> janvier | 1986 | 1<sup>er</sup> janvier | 1986 |
 | Pérou | 6 décembre | 1977 | 6 décembre | 1977 |
 | Philippines | 4 avril | 1977 | 30 novembre | 1977 |
@@ -693,6 +697,7 @@ Champ d’application le 15 janvier 2013
 | République dominicaine | 29 décembre | 1977 A | 29 décembre | 1977 |
 | Roumanie* | 25 novembre | 1977 | 30 novembre | 1977 |
 | Royaume-Uni* | 9 septembre | 1977 | 30 novembre | 1977 |
+| Russie | 19 février | 2014 A | 19 février | 2014 |
 | Rwanda | 29 novembre | 1977 | 30 novembre | 1977 |
 | Sainte-Lucie | 9 octobre | 1980 A | 9 octobre | 1980 |
 | Saint-Kitts-et-Nevis | 21 janvier | 1986 A | 21 janvier | 1986 |
@@ -721,7 +726,9 @@ Champ d’application le 15 janvier 2013
 | Trinité et Tobago | 24 mars | 1988 A | 24 mars | 1988 |
 | Tunisie | 23 août | 1977 | 30 novembre | 1977 |
 | Turquie | 14 décembre | 1977 | 14 décembre | 1977 |
+| Tuvalu | 13 février | 2013 A | 13 février | 2013 |
 | Uruguay | 16 décembre | 1977 | 16 décembre | 1977 |
+| Vanuatu | 13 février | 2013 A | 13 février | 2013 |
 | Venezuela* | 13 octobre | 1977 | 30 novembre | 1977 |
 | Vietnam | 13 décembre | 1977 A | 13 décembre | 1977 |
 | Yémen | 13 décembre | 1977 A | 13 décembre | 1977 |

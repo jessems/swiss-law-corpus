@@ -4,14 +4,14 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Accordo del 13 giugno 1976 per l'istituzione di un Fondo internazionale di sviluppo agricolo (con All.)"
 lang: "it"
-version: "2013-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20130115/it/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20130115-it-xml-3.xml"
+version: "2015-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20150225/it/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20150225-it-xml-4.xml"
 format: "akn"
 ---
 
 0.972.0
 
-<sup></sup>RU **1978** 840; FF **1977** I 1137
+RU **1978** 840; FF **1977** I 1137
 
 Traduzione
 
@@ -19,7 +19,7 @@ Accordo<br>per l’istituzione di un Fondo internazionale<br>di sviluppo agricol
 
 Conchiuso a Roma il 13 giugno 1976<br>Approvato dall’Assemblea federale il 24 giugno 1977[^1]<br>Ratificato con strumento depositato dalla Svizzera il 21 ottobre 1977<br>Entrato in vigore per la Svizzera il 30 novembre 1977
 
-(Stato 15 gennaio 2013)
+(Stato 25 febbraio 2015)
 
 *Preambolo*
 
@@ -468,7 +468,7 @@ Osservazioni
 
 Allegato II
 
-# Ripartizione dei voti ed elezione dei membri <br>del Consiglio di amministrazione
+# Ripartizione dei voti ed elezione dei membri del Consiglio di amministrazione
 
 1. A opportuni intervalli, e osservando le procedure definite al paragrafo 29 del presente allegato, il Consiglio dei Governatori stabilisce la ripartizione tra i Membri del Fondo dei seggi di membro e di supplente in seno al Consiglio di amministrazione tenendo conto: i) della necessità di rafforzare e salvaguardare la mobilizzazione di risorse per il Fondo; ii) della necessità di garantire una ripartizione geografica equa dei seggi in questione; e iii) del ruolo dei Paesi Membri in sviluppo nella conduzione del Fondo.
 
@@ -551,7 +551,7 @@ Modifiche
 
 29. *Modifica dei paragrafi 1–4, 7, 11 e 25–29.* Le procedure definite nei paragrafi 1–4, 7, 11 e 25–29 del presente allegato possono talora essere modificate con la maggioranza dei due terzi del totale dei voti del Consiglio dei Governatori. Salvo diversa decisione, tutte le modifiche relative ai paragrafi 1–4, 7, 11 e 25–29 entrano in vigore con effetto immediato al momento stesso dell’adozione.
 
-Campo d’applicazione il 15 gennaio 2013
+Campo d’applicazione il 25 febbraio 2015
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -595,7 +595,7 @@ Campo d’applicazione il 15 gennaio 2013
 | Costa Rica | 16 novembre | 1978 | 16 novembre | 1978 |
 | Côte d’Ivoire | 19 gennaio | 1982 A | 19 gennaio | 1982 |
 | Croazia | 24 marzo | 1997 A | 24 marzo | 1997 |
-| Cuba* | 15 novembre | 1977 | 30 novembre | 1977 |
+| Cuba<sup>*</sup> | 15 novembre | 1977 | 30 novembre | 1977 |
 | Danimarca | 28 giugno | 1977 | 30 novembre | 1977 |
 | Dominica | 29 gennaio | 1980 A | 29 gennaio | 1980 |
 | Ecuador | 19 luglio | 1977 | 30 novembre | 1977 |
@@ -608,7 +608,7 @@ Campo d’applicazione il 15 gennaio 2013
 | Figi | 28 marzo | 1978 A | 28 marzo | 1978 |
 | Filippine | 4 aprile | 1977 | 30 novembre | 1977 |
 | Finlandia | 30 novembre | 1977 | 30 novembre | 1977 |
-| Francia* | 12 dicembre | 1977 | 12 dicembre | 1977 |
+| Francia<sup>*</sup> | 12 dicembre | 1977 | 12 dicembre | 1977 |
 | Gabon | 5 giugno | 1978 A | 5 giugno | 1978 |
 | Gambia | 13 dicembre | 1977 A | 13 dicembre | 1977 |
 | Georgia | 1° febbraio | 1995 A | 1° febbraio | 1995 |
@@ -659,11 +659,14 @@ Campo d’applicazione il 15 gennaio 2013
 | Mauritania | 26 giugno | 1979 A | 26 giugno | 1979 |
 | Maurizio | 29 gennaio | 1979 A | 29 gennaio | 1979 |
 | Messico | 31 ottobre | 1977 | 30 novembre | 1977 |
+| Micronesia | 16 febbraio | 2015 A | 16 febbraio | 2015 |
 | Moldova | 17 gennaio | 1996 A | 17 gennaio | 1996 |
 | Mongolia | 9 febbraio | 1994 A | 9 febbraio | 1994 |
+| Montenegro | 16 febbraio | 2015 A | 16 febbraio | 2015 |
 | Mozambico | 16 ottobre | 1978 A | 16 ottobre | 1978 |
 | Myanmar | 23 gennaio | 1990 A | 23 gennaio | 1990 |
 | Namibia | 16 ottobre | 1992 A | 16 ottobre | 1992 |
+| Nauru | 13 febbraio | 2013 A | 13 febbraio | 2013 |
 | Nepal | 5 maggio | 1978 A | 5 maggio | 1978 |
 | Nicaragua | 28 ottobre | 1977 | 30 novembre | 1977 |
 | Niger | 13 dicembre | 1977 A | 13 dicembre | 1977 |
@@ -675,17 +678,19 @@ Campo d’applicazione il 15 gennaio 2013
 | Paesi Bassi <sup>a</sup> | 29 luglio | 1977 | 30 novembre | 1977 |
 | Aruba | 1° gennaio | 1986 | 1° gennaio | 1986 |
 | Pakistan | 9 marzo | 1977 | 30 novembre | 1977 |
+| Palau | 16 febbraio | 2015 A | 16 febbraio | 2015 |
 | Panama | 13 aprile | 1977 | 30 novembre | 1977 |
 | Papua Nuova Guinea | 11 maggio | 1978 | 11 maggio | 1978 |
 | Paraguay | 23 marzo | 1979 A | 23 marzo | 1979 |
 | Perù | 6 dicembre | 1977 | 6 dicembre | 1977 |
 | Portogallo | 30 novembre | 1978 | 30 novembre | 1978 |
 | Qatar | 13 dicembre | 1977 A | 13 dicembre | 1977 |
-| Regno Unito* | 9 settembre | 1977 | 30 novembre | 1977 |
+| Regno Unito<sup>*</sup> | 9 settembre | 1977 | 30 novembre | 1977 |
 | Rep. Centrafricana | 11 dicembre | 1978 A | 11 dicembre | 1978 |
 | Repubblica Dominicana | 29 dicembre | 1977 A | 29 dicembre | 1977 |
-| Romania* | 25 novembre | 1977 | 30 novembre | 1977 |
+| Romania<sup>*</sup> | 25 novembre | 1977 | 30 novembre | 1977 |
 | Ruanda | 29 novembre | 1977 | 30 novembre | 1977 |
+| Russia | 19 febbraio | 2014 A | 19 febbraio | 2014 |
 | Saint Kitts e Nevis | 21 gennaio | 1986 A | 21 gennaio | 1986 |
 | Saint Lucia | 9 ottobre | 1980 A | 9 ottobre | 1980 |
 | Saint Vincent e Grenadine | 8 marzo | 1990 A | 8 marzo | 1990 |
@@ -716,11 +721,13 @@ Campo d’applicazione il 15 gennaio 2013
 | Trinad e Tobago | 24 marzo | 1988 A | 24 marzo | 1988 |
 | Tunisia | 23 agosto | 1977 | 30 novembre | 1977 |
 | Turchia | 14 dicembre | 1977 | 14 dicembre | 1977 |
+| Tuvalu | 13 febbraio | 2013 A | 13 febbraio | 2013 |
 | Uganda | 31 agosto | 1977 | 30 novembre | 1977 |
 | Ungheria | 13 luglio | 2011 A | 13 luglio | 2011 |
 | Uruguay | 16 dicembre | 1977 | 16 dicembre | 1977 |
-| Uzbekistan* | 19 febbraio | 2011 A | 19 febbraio | 2011 |
-| Venezuela* | 13 ottobre | 1977 | 30 novembre | 1977 |
+| Uzbekistan<sup>*</sup> | 19 febbraio | 2011 A | 19 febbraio | 2011 |
+| Vanuatu | 13 febbraio | 2013 A | 13 febbraio | 2013 |
+| Venezuela<sup>*</sup> | 13 ottobre | 1977 | 30 novembre | 1977 |
 | Vietnam | 13 dicembre | 1977 A | 13 dicembre | 1977 |
 | Yemen | 13 dicembre | 1977 A | 13 dicembre | 1977 |
 | Zambia | 16 dicembre | 1977 A | 16 dicembre | 1977 |
