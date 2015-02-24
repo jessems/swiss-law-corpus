@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2015-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150223/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150223-de-pdf-a.pdf"
+version: "2015-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150225/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150225-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 23. Februar 2015)
+vom 16. Mai 2007 (Stand am 25. Februar 2015)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -249,13 +249,13 @@ Nov. 2013 (AS 2013 4089), vom 11. Dez. 2013 (AS 2013 5345), vom 24. Jan. 2014 (A
 2014 391), vom 18. Febr. 2014 (AS 2014 509), vom 13. März 2014 (AS 2014 705), vom
 2. April 2014 (AS 2014 873), vom 15. Mai 2014 (AS 2014 1209), vom 26. Mai 2014 (AS
 2014 1265), vom 12. Juni 2014 (AS 2014 1711), vom 30. Juli 2014 (AS 2014 2469), vom
-6. Aug. 2014 (AS 2014 2497), vom 15. Sept. 2014 (AS 2014 3017), vom 24. Sept. 2014
-(AS 2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 10. Nov. 2014 (AS 2014 4051),
-vom 2. Dez. 2014 (AS 2014 4413), vom 10. Dez. 2014 (AS 2014 4679), vom 17. Dez.
-2014 (AS 2014 4683), vom 4. Dez. 2014 (AS 2014 4517), vom 17. Dez. 2014 (AS 2015
-43), vom 10. Febr. 2015 (AS 2015 565), vom 17. Febr. 2015 (AS 2015 633), vom 19.
-Febr. 2015 (AS 2015 671) und vom 9. Febr. 2015, in Kraft seit 23. Febr. 2015 (AS 2015
-561).
+15. Sept. 2014 (AS 2014 3017), vom 24. Sept. 2014 (AS 2014 3139), vom 7. Okt. 2014
+(AS 2014 3191), vom 10. Nov. 2014 (AS 2014 4051), vom 2. Dez. 2014 (AS 2014 4413),
+vom 10. Dez. 2014 (AS 2014 4679), vom 17. Dez. 2014 (AS 2014 4683), vom 4. Dez.
+2014 (AS 2014 4517), vom 17. Dez. 2014 (AS 2015 43), vom 9. Febr. 2015 (AS 2015
+561), vom 10. Febr. 2015 (AS 2015 565), vom 17. Febr. 2015 (AS 2015 633), vom 19.
+Febr. 2015 (AS 2015 671) und vom 24. Febr. 2015, in Kraft seit 25. Febr. 2015 (AS 2015
+675).
 
 916.443.106
 
@@ -276,8 +276,8 @@ für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
 Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
-zuletzt geändert durch Durchführungsbeschluss (EU)
-2015/252, ABl. L 41 vom 17.2.2015, S. 52.
+zuletzt geändert durch Durchführungsbeschluss (EU)2015/267,
+ABl. L 45 vom 19.2.2015, S. 19.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSERisiko, ABl. L 172 vom 30.6.2007, S. 84;
 zuletzt geändert durch Durchführungsbeschluss 2013/429/EU,
@@ -939,7 +939,7 @@ Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
 zuletzt geändert durch Durchführungsbeschluss (EU)
-2015/252, ABl. L 41 vom 17.2.2015, S. 52.
+2015/267, ABl. L 45 vom 19.2.2015, S. 19.
 
 17. Fleischzubereitungen
 
@@ -1129,11 +1129,10 @@ verarbeitete Erzeugnisse
 tierischen und pflanzlichen
 Ursprungs enthalten
 
-Verordnung (EU) Nr. 28/2012 der Kommission vom
-11. Januar 2012 mit Bescheinigungsanforderungen für die
-Einfuhr in und die Durchfuhr durch die Europäische Union
-bestimmter zusammengesetzter Erzeugnisse und zur Änderung
-der Entscheidung 2007/275/EG und der Verordnung (EG)
+Verordnung (EU) Nr. 28/2012 der Kommission vom 11. Januar
+2012 mit Bescheinigungsanforderungen für die Einfuhr in und
+die Durchfuhr durch die Europäische Union bestimmter
+zusammengesetzter Erzeugnisse und zur Änderung der Entscheidung 2007/275/EG und der Verordnung (EG)
 Nr. 1162/2009, ABl. L 12 vom 14.1.2012, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
 Nr. 468/2012, ABl. L 144 vom 5.6.2012, S. 1.
