@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 55.03"
 title: "Règlement sur les commissions d’urbanisme et d’architecture"
 lang: "fr"
-version: "2014-11-05"
-source: "https://www.lexfind.ch/tolv/169927/fr"
+version: "2015-02-25"
+source: "https://www.lexfind.ch/tolv/169928/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30892"
 format: "pdf"
 ---
@@ -59,9 +59,10 @@ proposer à celui-ci, tous les travaux d’études et de recherches concernant d
 Art. 6 Fonctionnement
 1 La commission d’architecture est convoquée par son président.
 2 Elle élit, parmi ses membres, un vice-président qui remplace le président en son absence.
-3 La commission peut constituer des sous-commissions dont la composition, les attributions et le mode de fonctionnement sont fixés en accord avec le département (5).
-4 Le président, après un examen préliminaire des dossiers présentés par le département, les transmet aux sous-commissions respectives ou les soumet à la commission plénière. (6)
-5 L’office des autorisations de construire assume le secrétariat de la commission. (12)
+3 Un délégué de la commission des monuments, de la nature et des sites participe aux séances de la commission d'architecture à titre d'expert permanent avec voix consultative. (13)
+4 La commission peut constituer des sous-commissions dont la composition, les attributions et le mode de fonctionnement sont fixés en accord avec le département (5).(13)
+5 Le président, après un examen préliminaire des dossiers présentés par le département, les transmet aux sous-commissions respectives ou les soumet à la commission plénière. (13)
+6 L’office des autorisations de construire assume le secrétariat de la commission. (13)
 
 Chapitre III Dispositions communes
 Art. 7 (8)
@@ -115,6 +116,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 29.10.2014
+18.02.2015
 
 30.05.2006
 18.10.2007
@@ -124,6 +126,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 05.11.2014
+25.02.2015
 
 Modifications :
 1. n.t. : 4/1
@@ -141,3 +144,4 @@ a. : 2/3 (d. : 2/4 >> 2/3),
 10. n.t. : rectification selon 7C/1, B 2 05 (1, 3/5, 6/5)
 11. n.t. : rectification selon 7C/1, B 2 05 (1)
 12. n.t. : 6/5
+13. n. : (d. : 6/3-5 >> 6/4-6) 6/3
