@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150223/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150223-it-pdf-a.pdf"
+version: "2015-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150225/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150225-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 23 febbraio 2015)
+del 16 maggio 2007 (Stato 25 febbraio 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -250,17 +250,19 @@ Nuovo testo giusta il n. I cpv. 1 dell’O dell’USAV del 9 nov. 2010 (RU 2010 
 Aggiornato dai n. I delle O dell’USAV del 16 gen. 2012 (RU 2012 461), dal n. II dell’O
 del DFI del 13 feb. 2012 (RU 2012 807), dai n. I delle O dell’USAV del 29 mar. 2012
 (RU 2012 1607), dell’11 giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439),
-del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013 (RU 2013 1061), del 26 giu. 2013 (RU
-2013 2129), del 14 ago. 2013 (RU 2013 2697), del 30 set. 2013 (RU 2013 3265), dell’11
-dic. 2013 (RU 2013 5345), del 24 gen. 2014 (RU 2014 391), del 18 feb. 2014 (RU 2014
-509), del 13 mar. 2014 (RU 2014 705), del 2 apr. 2014 (RU 2014 873), del 15 mag. 2014
-(RU 2014 1209), del 26 mag. 2014 (RU 2014 1265), del 12 giu. 2014 (RU 2014 1711),
-del 30 lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU
-2014 3139), del 7 ott. 2014 (RU 2014 3191), del 10 nov. 2014 (RU 2014 4051), del 2 dic.
-2014 (RU 2014 4413), del 10 dic. 2014 (RU 2014 4679), del 17 dic. 2014 (RU 2014
-4683), del 4 dic. 2014 (RU 2014 4517), del 17 dic. 2014 (RU 2015 43), del 10 feb. 2015,
-(RU 2015 565), del 17 feb. 2015 (RU 2015 633), del 19 feb. 2015 (RU 2015 671) e del 9
-feb. 2015, in vigore dal 23 feb. 2015 (RU 2015 561).
+del 29 nov. 2012 (RU 2012 6883), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013
+(RU 2013 1061), del 26 giu. 2013 (RU 2013 2129), del 5 lug. 2013 (RU 2013 2343), del
+14 ago. 2013 (RU 2013 2697), del 30 set. 2013 (RU 2013 3265), dell’11 nov. 2013
+(RU 2013 4089), dell’11 dic. 2013 (RU 2013 5345), del 24 gen. 2014 (RU 2014 391), del
+18 feb. 2014 (RU 2014 509), del 13 mar. 2014 (RU 2014 705), del 2 apr. 2014 (RU 2014
+873), del 15 mag. 2014 (RU 2014 1209), del 26 mag. 2014 (RU 2014 1265), del 12 giu.
+2014 (RU 2014 1711), del 30 lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014
+3017), del 24 set. 2014 (RU 2014 3139), del 7 ott. 2014 (RU 2014 3191), del 10 nov.
+2014 (RU 2014 4051), del 2 dic. 2014 (RU 2014 4413), del 10 dic. 2014 (RU 2014 4679),
+del 17 dic. 2014 (RU 2014 4683), del 4 dic. 2014 (RU 2014 4517), del 17 dic. 2014
+(RU 2015 43), del 9 feb. 2015 (RU 2015 561), del 10 feb. 2015, (RU 2015 565), del 17
+feb. 2015 (RU 2015 633), del 19 feb. 2015 (RU 2015 671), e del 24 feb. 2015, in vigore
+dal 25 feb. 2015 (RU 2015 675).
 
 916.443.106
 
@@ -283,7 +285,7 @@ stomaci, vesciche e intestini trattati destinati al consumo
 umano e abroga la decisione 2005/432/CE, GU L 312 del
 30.11.2007, pag. 49;
 modificata da ultimo dalla decisione di esecuzione (UE)
-2015/252, GU L 41 del 17.2.2015, pag. 52.
+2015/267, GU L 45 del 19.2.2015, pag. 19.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una delle
@@ -956,7 +958,7 @@ vesciche e intestini trattati destinati al consumo umano e
 abroga la decisione 2005/432/CE, GU L 312 del 30.11.2007,
 pag. 49;
 modificata da ultimo dalla decisione di esecuzione (UE)
-2015/252, GU L 41 del 17.2.2015, pag. 52.
+2015/267, GU L 45 del 19.2.2015, pag. 19.
 
 17. preparazioni di carni
 
