@@ -4,8 +4,8 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Vereinbarung vom 13. Juni 1976 über die Errichtung des Internationalen Fonds für landwirtschaftliche Entwicklung (mit Anlagen)"
 lang: "de"
-version: "2013-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20130115/de/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20130115-de-xml-3.xml"
+version: "2015-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20150225/de/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20150225-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Vereinbarung <br>über die Errichtung des Internationalen Fonds <br>für landwir
 
 Abgeschlossen in Rom am 13. Juni 1976 <br>Von der Bundesversammlung genehmigt am 24. Juni 1977[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 21. Oktober 1977 <br>In Kraft getreten für die Schweiz am 30. November 1977
 
-(Stand am 15. Januar 2013)
+(Stand am 25. Februar 2015)
 
 *Präambel*
 
@@ -266,7 +266,7 @@ Der Fonds nimmt mit den Vereinten Nationen Verhandlungen im Hinblick auf eine ab
 
 Der Fonds arbeitet eng mit der Organisation der Vereinten Nationen für Landwirtschaft und Ernährung (FAO) und anderen Organen der Vereinten Nationen zusammen. Er wird auch eng mit anderen zwischenstaatlichen Organisationen, internationalen Finanzinstitutionen, nichtstaatlichen Organisationen und staatlichen, sich mit der landwirtschaftlichen Entwicklung befassenden Organen zusammenarbeiten. Dieserhalb bemüht sich der Fonds um die Zusammenarbeit mit der Organisation der Vereinten Nationen für Landwirtschaft und Ernährung und den andern oben vermerkten Körperschaften und kann Vereinbarungen und Arbeitsabsprachen mit anderen Körperschaften gemäss Beschluss des Verwaltungsrates treffen.
 
-###### Art. 9 Austritt, Suspendierung der Mitgliedschaft,<br>Beendigung der Geschäftstätigkeit
+###### Art. 9 Austritt, Suspendierung der Mitgliedschaft, <br>Beendigung der Geschäftstätigkeit
 
 ## Abschnitt 1 – Austritt
 
@@ -391,8 +391,6 @@ Anlage I
 | Italien | US-Dollar | 25 000 000 | <sup>c</sup> | 21 863 875 |  |
 | Japan | US-Dollar | 55 000 000 | <sup>c</sup> | 48 100 525 |  |
 | Kanada | kanadische Dollar | 33 000 000 | <sup>c</sup> | 29 497 446 |  |
-| Staat | Währungseinheit | Betrag | Gegenwert in<br>Sonderziehungs-<br>rechten<sup>b</sup> |  |  |
-| Kategorie I |  |  |  |  |  |
 | Luxemburg | Sonderziehungsrechte | 320 000 | <sup>c</sup> | 320 000 |  |
 | Neuseeland | neuseeländischer Dollar | 2 000 000 | <sup>c</sup> | 1 721 998 |  |
 | Niederlande | Gulden <br>US-Dollar | 100 000 000<br>3 000 000 | ⎫<br>⎬<br>⎭ |  | 34 594 265 |
@@ -448,11 +446,6 @@ Anlage I
 | Tansania | tansanischer Shilling | 300 000 |  |  | 31 056 |
 | Thailand | US-Dollar | 100 000 |  | 87 456 |  |
 | Tunesien | tunesischer Dinar | 50 000 |  |  | 100 621 |
-
-| Staat | Währungseinheit | Betrag |  | Gegenwert in Sonderziehungsrechten |  |
-|---|---|---|---|---|---|
-|  |  |  |  | frei<br>konvertierbare<br>Währungen | nicht frei<br>konvertierbare <br>Währungen |
-| Kategorie III (Fortsetzung) |  |  |  |  |  |
 | Türkei | türkisches Pfund | Gegenwert von<br>100 000<br>US-Dollar |  |  | 87 456 |
 | Uganda | ugandischer Shilling | 200 000 |  |  | 20 832 |
 | Zwischentotal |  | 7 836 017 | 9 068 763 |  |  |
@@ -542,11 +535,11 @@ Anlage II
 
 23. Die Namen der gewählten Mitglieder und stellvertretenden Mitglieder werden dem Präsidenten des Fonds mitgeteilt; das gleiche gilt für ihre jeweiligen Mandate und die Liste der Titelinhaber und Stellvertreter.
 
-Abstimmung im Verwaltungsrat
+#### Abstimmung im Verwaltungsrat
 
 24. Bei der Auszählung der Stimmen im Verwaltungsrat wird die Gesamtzahl der Stimmen der Länder jeder Unter-Liste gleichmässig auf die Mitglieder der betreffenden Unter-Liste verteilt.
 
-Änderungen
+#### Änderungen
 
 25. Teil III dieser Anlage (Absätze 12 bis 24) kann von Zeit zu Zeit mit einer Zweidrittelmehrheit der Mitgliedstaaten der Liste C abgeändert werden. Der Präsident wird über jegliche Änderung von Teil III dieser Anlage in Kenntnis gesetzt.
 
@@ -560,7 +553,7 @@ Abstimmung im Verwaltungsrat
 
 29. *Änderung der Absätze 1 bis 4, 7, 11 und 25 bis 29**.* Die Verfahren nach den Absätzen 1 bis 4, 7, 11 und 25 bis 29 dieser Anlage können von Zeit zu Zeit mit einer Zweidrittelmehrheit der Gesamtstimmenzahl des Gouverneursrates abgeändert werden. Sofern nicht anders vereinbart, wird jegliche Änderung der Absätze 1 bis 4, 7, 11 und 25 bis 29 mit ihrer Annahme wirksam.
 
-Geltungsbereich am 15. Januar 2013
+Geltungsbereich am 25. Februar 2015
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -665,16 +658,19 @@ Geltungsbereich am 15. Januar 2013
 | Mauritius | 29. Januar | 1979 B | 29. Januar | 1979 |
 | Mazedonien | 26. Januar | 1994 B | 26. Januar | 1994 |
 | Mexiko | 31. Oktober | 1977 | 30. November | 1977 |
+| Mikronesien | 16. Februar | 2015 B | 16. Februar | 2015 |
 | Moldau | 17. Januar | 1996 B | 17. Januar | 1996 |
 | Mongolei | 9. Februar | 1994 B | 9. Februar | 1994 |
+| Montenegro | 16. Februar | 2015 B | 16. Februar | 2015 |
 | Mosambik | 16. Oktober | 1978 B | 16. Oktober | 1978 |
 | Myanmar | 23. Januar | 1990 B | 23. Januar | 1990 |
 | Namibia | 16. Oktober | 1992 B | 16. Oktober | 1992 |
+| Nauru | 13. Februar | 2013 B | 13. Februar | 2013 |
 | Nepal | 5. Mai | 1978 B | 5. Mai | 1978 |
 | Neuseeland | 10. Oktober | 1977 | 30. November | 1977 |
 | Nicaragua | 28. Oktober | 1977 | 30. November | 1977 |
 | Niederlande<sup>a</sup> | 29. Juli | 1977 | 30. November | 1977 |
-| [tab]Aruba | 1. Januar | 1986 | 1. Januar | 1986 |
+| Aruba | 1. Januar | 1986 | 1. Januar | 1986 |
 | Niger | 13. Dezember | 1977 B | 13. Dezember | 1977 |
 | Nigeria | 25. Oktober | 1977 | 30. November | 1977 |
 | Niue | 20. Juli | 2006 B | 20. Juli | 2006 |
@@ -682,6 +678,7 @@ Geltungsbereich am 15. Januar 2013
 | Oman | 19. April | 1983 B | 19. April | 1983 |
 | Österreich | 12. Dezember | 1977 | 12. Dezember | 1977 |
 | Pakistan | 9. März | 1977 | 30. November | 1977 |
+| Palau | 16. Februar | 2015 B | 16. Februar | 2015 |
 | Panama | 13. April | 1977 | 30. November | 1977 |
 | Papua-Neuguinea | 11. Mai | 1978 | 11. Mai | 1978 |
 | Paraguay | 23. März | 1979 B | 23. März | 1979 |
@@ -690,6 +687,7 @@ Geltungsbereich am 15. Januar 2013
 | Portugal | 30. November | 1978 | 30. November | 1978 |
 | Ruanda | 29. November | 1977 | 30. November | 1977 |
 | Rumänien* | 25. November | 1977 | 30. November | 1977 |
+| Russland | 19. Februar | 2014 B | 19. Februar | 2014 |
 | Salomoninseln | 13. März | 1981 B | 13. März | 1981 |
 | Sambia | 16. Dezember | 1977 B | 16. Dezember | 1977 |
 | Samoa | 13. Dezember | 1977 B | 13. Dezember | 1977 |
@@ -723,10 +721,12 @@ Geltungsbereich am 15. Januar 2013
 | Tschad | 3. November | 1977 | 30. November | 1977 |
 | Tunesien | 23. August | 1977 | 30. November | 1977 |
 | Türkei | 14. Dezember | 1977 | 14. Dezember | 1977 |
+| Tuvalu | 13. Februar | 2013 B | 13. Februar | 2013 |
 | Uganda | 31. August | 1977 | 30. November | 1977 |
 | Ungarn | 13. Juli | 2011 B | 13. Juli | 2011 |
 | Uruguay | 16. Dezember | 1977 | 16. Dezember | 1977 |
 | Usbekistan* | 19. Februar | 2011 B | 19. Februar | 2011 |
+| Vanuatu | 13. Februar | 2013 B | 13. Februar | 2013 |
 | Venezuela* | 13. Oktober | 1977 | 30. November | 1977 |
 | Vereinigte Arabische Emirate | 28. Dezember | 1977 | 28. Dezember | 1977 |
 | Vereinigte Staaten | 4. Oktober | 1977 | 30. November | 1977 |
@@ -734,9 +734,8 @@ Geltungsbereich am 15. Januar 2013
 | Vietnam | 13. Dezember | 1977 B | 13. Dezember | 1977 |
 | Zentralafrikanische Republik | 11. Dezember | 1978 B | 11. Dezember | 1978 |
 | Zypern | 20. Dezember | 1977 B | 20. Dezember | 1977 |
-| * | Vorbehalte und Erklärungen |  |  |  |
-|  | Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org > Enregistrement et <br>Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
-| <sup>a</sup> | Für das Königreich in Europa. |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org > Enregistrement et <br>Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 1978 838
 [^2]: Ursprünglich Abschn. 4. Fassung gemäss Ziff. I der Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
