@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.3"
 title: "Interkantonale Vereinbarung über den schweizerischen Hochschulbereich"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/93348/de"
+version: "2015-02-26"
+source: "https://www.lexfind.ch/tolv/93350/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18569"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Interkantonale Vereinbarung über den schweizerischen
 Hochschulbereich (Hochschulkonkordat)
-vom 20. Juni 2013 (Stand 1. Januar 2015)
+vom 20. Juni 2013 (Stand 26. Februar 2015)
 
 Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK), gestützt
 auf Artikel 63a Absätze 3 und 4 der Schweizerischen Bundesverfassung (BV) 1), beschliesst:
@@ -183,10 +183,11 @@ VI. Schlussbestimmungen
 Art. 13 Vollzug
 1 Die Geschäftsführung im Vollzug dieser Vereinbarung obliegt dem Generalsekretariat der EDK. Unter Einbezug der zuständigen Amtschefinnen und Amtschefs der
 Kantone besorgt es die laufenden Arbeiten der Konferenz der Vereinbarungskantone
-sowie die übrigen hochschulpolitischen Geschäfte der EDK, soweit nicht andere Zuständigkeiten bestehen, und arbeitet mit dem zuständigen Bundesamt zusammen.
+sowie die übrigen hochschulpolitischen Geschäfte der EDK, soweit nicht andere
+Zuständigkeiten bestehen, und arbeitet mit dem zuständigen Bundesamt zusammen.
 2 Die Zusammenarbeit mit dem zuständigen Bundesamt bei der Geschäftsführung
-für den Hochschulrat der Schweizerischen Hochschulkonferenz erfolgt über die zuständigen Amtschefinnen und Amtschefs der im Hochschulrat vertretenen Kantone
-und eine Vertretung des Generalsekretariats der EDK.
+für den Hochschulrat der Schweizerischen Hochschulkonferenz erfolgt über die
+zuständigen Amtschefinnen und Amtschefs der im Hochschulrat vertretenen Kantone und eine Vertretung des Generalsekretariats der EDK.
 3 Die Kosten der Vereinbarungstätigkeit werden unter Vorbehalt von Artikel 8 nach
 Massgabe der Einwohnerzahl unter den Vereinbarungskantonen verteilt.
 Art. 14 Streitbeilegung
@@ -231,31 +232,35 @@ Hochschulkonkordat
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Anhang 1
 
 Beschluss
 20.06.2013
+26.02.2015
 
 Inkrafttreten
 01.01.2015
+26.02.2015
 
 Änderung
 Erstfassung
+Inhalt geändert
 
 Amtsblatt
 52/2014
+11/2015
 
 7
 
 414.3
 
-Anhang
+Anhang1)
 Vertretung im Hochschulrat gemäss Artikel 6 und Zuordnung
 von Punkten bei der Gewichtung der Stimmen bei Beschlüssen des Hochschulrats gemäss Artikel 7
 Die Berechnung der Punkte erfolgt alle zwei Jahre aufgrund der Durchschnittswerte der vorangehenden Jahre. Die Konferenz der Vereinbarungskantone veröffentlicht die jeweils aktuelle Zuteilung in diesem Anhang zur
 Vereinbarung. Die nachstehend aufgelisteten Punkte basieren auf dem
-Durchschnitt der Studierendenzahlen 2010/2011 und 2011/2012 (Quelle:
+Durchschnitt der Studierendenzahlen 2012/2013 und 2013/2014 (Quelle:
 Bundesamt für Statistik) sowie auf den Angaben der Kantone.
-
 Vertretung im Hochschulrat und Punkteverteilung
 1. Vertretung der Universitätskantone
 im Hochschulrat
@@ -265,27 +270,29 @@ Punkte
 Zürich: Universität Zürich, Zürcher Fachhochschule, Pädagogische
 Hochschule Zürich, Interkantonale Hochschule für Heilpädagogik
 
-42
+44
 
-Bern: Universität Bern, Berner Fachhochschule, Pädagogische Hochschule Bern, Standorte der Haute école pédagogique BEJUNE im Kanton
-Bern
+Bern: Universität Bern, Berner Fachhochschule, Pädagogische Hochschule Bern, Standorte der Haute école pédagogique BEJUNE und der
+Haute école spécialisée de Suisse occidentale im Kanton Bern
 
-22
+24
 
 Waadt: Universität Lausanne, Haute école pédagogique du canton de
 Vaud, Standorte der Haute école spécialisée de Suisse occidentale im
 Kanton Waadt
 
-19
+21
 
 Genf: Universität Genf, Standorte der Haute école spécialisée de Suisse
 occidentale im Kanton Genf
 
-18
+19
 
 Basel-Stadt: Universität Basel, Standorte der Fachhochschule Nordwestschweiz im Kanton Basel-Stadt
 
-15
+16
+
+1) Fassung gemäss Beschluss der Konferenz der Vereinbarungskantone vom 26. Februar 2015.
 
 1
 
@@ -294,31 +301,30 @@ Freiburg: Universität Freiburg, Pädagogische Hochschule Freiburg,
 Standorte der Haute école spécialisée de Suisse occidentale im Kanton
 Freiburg
 
-11
+13
 
-St. Gallen: Universität St. Gallen, Pädagogische Hochschule des Kantons
-St. Gallen, Standorte der Fachhochschule Ostschweiz im Kanton
-St. Gallen
+St. Gallen: Universität St. Gallen, Pädagogische Hochschule St. Gallen,
+Schweizer Hochschule für Logopädie Rorschach, Standorte der Fachhochschule Ostschweiz im Kanton St. Gallen
 
-11
+12
 
-Luzern: Universität Luzern, Standorte der Fachhochschule Zentralschweiz (Hochschule Luzern) im Kanton Luzern, Pädagogische Hochschule Luzern (ab 2013)
+Luzern: Universität Luzern, Standorte der Fachhochschule Zentralschweiz (Hochschule Luzern) im Kanton Luzern, Pädagogische Hochschule Luzern
 
-9
+10
+
+Tessin: Universität der italienischen Schweiz, Scuola universitaria professionale della Svizzera italiana
+
+7
 
 Neuenburg: Universität Neuenburg, Standorte der Haute école spécialisée de Suisse occidentale im Kanton Neuenburg, Standorte der Haute
 école pédagogique BEJUNE im Kanton Neuenburg
 
 6
 
-Tessin: Universität Tessin, Scuola universitaria professionale della Svizzera italiana
-
-6
-
 2. Weitere Vertretungen im Hochschulrat
 gemäss Artikel 6 Absatz 3
 Gemäss Artikel 6 Absatz 3 wählt die Konferenz der Vereinbarungskantone
-jeweils auf vier Jahre jene vier weiteren Trägerkantone, die im Hochschulrat Einsitz nehmen. Basierend auf dieser Bestimmung können die Erziehungsdirektorinnen oder Erziehungsdirektoren der Träger folgender Hochschulen in den Hochschulrat gewählt werden:
+jeweils auf vier Jahre jene vier weiteren Trägerkantone, die im Hochschulrat Einsitz nehmen. Basierend auf dieser Bestimmung können die Mitträgerkantone der unter Punkt 1 genannten Hochschulen und die Trägerkantone folgender Hochschulen in den Hochschulrat gewählt werden:
 •
 •
 •
@@ -334,8 +340,8 @@ Pädagogische Hochschule Wallis
 Pädagogische Hochschule Graubünden
 Pädagogische Hochschule Thurgau
 Pädagogische Hochschule Schaffhausen
-Pädagogische Hochschule Schwyz (ab 2013)
-Pädagogische Hochschule Zug (ab 2013)
+Pädagogische Hochschule Schwyz
+Pädagogische Hochschule Zug
 Standorte der Haute école pédagogique BEJUNE im Kanton Jura
 Standorte der Fachhochschule Nordwestschweiz in den Kantonen Aargau, BaselLandschaft, Solothurn
 
@@ -348,6 +354,6 @@ Jura
 Standorte der Fachhochschule Ostschweiz im Kanton Graubünden
 
 Die Zahl der Studierenden sämtlicher Hochschulen entspricht einem Total
-von 170 Punkten. Davon entfallen elf Punkte auf die unter Ziffer 2 des Anhangs aufgeführten Hochschulen.
+von 185 Punkten. Davon entfallen 13 Punkte auf die unter Ziffer 2 des Anhangs aufgeführten Hochschulen.
 
 3
