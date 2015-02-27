@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "721.53"
 title: "Submissionsverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/721.53/versions/788/show_as_json"
+version: "2015-02-28"
+source: "https://bgs.zg.ch/api/de/texts_of_law/721.53/versions/1415/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20786"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Submissionsverordnung
 
 (SubV)
 
-Vom 20. September 2005 (Stand 1. Januar 2012)
+Vom 20. September 2005 (Stand 28. Februar 2015)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -376,7 +376,7 @@ beschliesst:
 - b) bei einem Auftragswert über Fr. 150’000.– bis Fr. 500’000.– die jeweilige Direktion;
 - c) bei einem Auftragswert über Fr. 500'000.– bis Fr. 2 Mio. die für das betreffende Objekt zuständige regierungsrätliche Baudelegation;
 - d) bei einem Auftragswert über Fr. 2 Mio. der Regierungsrat; der Regierungsrat ist ferner zuständig zur Vergabe von Aufträgen mit einem Auftragswert von über Fr. 500'000.–, sofern für das betreffende Objekt keine regierungsrätliche Delegation besteht;
-- e) bei einem Auftragswert zwischen Fr. 500'000.– und Fr. 1,5 Mio. die Baudirektion für Strassenbauvorhaben gemäss § 3 Abs. 2 des Kantonsratsbeschlusses über das Strassenbauprogramm 2004 – 2014 vom 18. Dezember 2003[^4]
+- e) \* bei einem Auftragswert zwischen Fr. 500'000.– und Fr. 1,5 Mio. die Baudirektion für Strassenbauvorhaben gemäss dem jeweiligen Kantonsratsbeschluss über das Strassenbauprogramm, auf welchen sich das Projekt stützt[^4].
 
 <sup>2</sup> Die Direktion ist berechtigt, ihre Vergabekompetenz bis Fr. 250 000.– zu delegieren.
 
@@ -411,6 +411,7 @@ GS 28, 479
 |---|---|---|---|---|
 | 20.09.2005 | 01.10.2005 | Erlass | Erstfassung | GS 28, 479 |
 | 01.03.2011 | 01.01.2012 | § 40 Abs. 1 | geändert | GS 31, 143 |
+| 17.02.2015 | 28.02.2015 | § 40 Abs. 1, e) | geändert | GS 2015/007 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -418,6 +419,7 @@ GS 28, 479
 |---|---|---|---|---|
 | Erlass | 20.09.2005 | 01.10.2005 | Erstfassung | GS 28, 479 |
 | § 40 Abs. 1 | 01.03.2011 | 01.01.2012 | geändert | GS 31, 143 |
+| § 40 Abs. 1, e) | 17.02.2015 | 28.02.2015 | geändert | GS 2015/007 |
 
 [^1]: BGS 721.51
 [^2]: BGS 721.52
