@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "721.53"
 title: "Submissionsverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/111930/de"
+version: "2015-02-28"
+source: "https://www.lexfind.ch/tolv/111934/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20786"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Submissionsverordnung
 (SubV)
-Vom 20. September 2005 (Stand 1. Januar 2012)
+Vom 20. September 2005 (Stand 28. Februar 2015)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 2 des Submissionsgesetzes vom 2. Juni 20051),
@@ -547,10 +547,10 @@ betreffende Objekt zuständige regierungsrätliche Baudelegation;
 d) bei einem Auftragswert über Fr. 2 Mio. der Regierungsrat; der Regierungsrat ist ferner zuständig zur Vergabe von Aufträgen mit einem
 Auftragswert von über Fr. 500'000.–, sofern für das betreffende Objekt
 keine regierungsrätliche Delegation besteht;
-e) bei einem Auftragswert zwischen Fr. 500'000.– und Fr. 1,5 Mio. die
-Baudirektion für Strassenbauvorhaben gemäss § 3 Abs. 2 des
-Kantonsratsbeschlusses über das Strassenbauprogramm 2004 – 2014
-vom 18. Dezember 20031)
+e) * bei einem Auftragswert zwischen Fr. 500'000.– und Fr. 1,5 Mio. die
+Baudirektion für Strassenbauvorhaben gemäss dem jeweiligen
+Kantonsratsbeschluss über das Strassenbauprogramm, auf welchen
+sich das Projekt stützt1).
 2
 Die Direktion ist berechtigt, ihre Vergabekompetenz bis Fr. 250 000.– zu
 delegieren.
@@ -601,24 +601,30 @@ Inkrafttreten am 1. Okt. 2005
 Beschluss
 20.09.2005
 01.03.2011
+17.02.2015
 
 16
 
 Inkrafttreten
 01.10.2005
 01.01.2012
+28.02.2015
 
 Element
 Erlass
 § 40 Abs. 1
+§ 40 Abs. 1,
+e)
 
 Änderung
 Erstfassung
+geändert
 geändert
 
 GS Fundstelle
 GS 28, 479
 GS 31, 143
+GS 2015/007
 
 721.53
 
@@ -626,21 +632,26 @@ GS 31, 143
 Element
 Erlass
 § 40 Abs. 1
+§ 40 Abs. 1, e)
 
 Beschluss
 20.09.2005
 01.03.2011
+17.02.2015
 
 Inkrafttreten
 01.10.2005
 01.01.2012
+28.02.2015
 
 Änderung
 Erstfassung
+geändert
 geändert
 
 GS Fundstelle
 GS 28, 479
 GS 31, 143
+GS 2015/007
 
 17
