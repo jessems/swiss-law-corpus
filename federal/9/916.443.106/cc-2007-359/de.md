@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2015-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150225/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150225-de-pdf-a.pdf"
+version: "2015-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150228-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 25. Februar 2015)
+vom 16. Mai 2007 (Stand am 28. Februar 2015)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -254,8 +254,8 @@ Nov. 2013 (AS 2013 4089), vom 11. Dez. 2013 (AS 2013 5345), vom 24. Jan. 2014 (A
 vom 10. Dez. 2014 (AS 2014 4679), vom 17. Dez. 2014 (AS 2014 4683), vom 4. Dez.
 2014 (AS 2014 4517), vom 17. Dez. 2014 (AS 2015 43), vom 9. Febr. 2015 (AS 2015
 561), vom 10. Febr. 2015 (AS 2015 565), vom 17. Febr. 2015 (AS 2015 633), vom 19.
-Febr. 2015 (AS 2015 671) und vom 24. Febr. 2015, in Kraft seit 25. Febr. 2015 (AS 2015
-675).
+Febr. 2015 (AS 2015 671), vom 24. Febr. 2015 (AS 2015 675) und vom 26. Febr. 2015,
+in Kraft seit 28. Febr. 2015 (AS 2015 725).
 
 916.443.106
 
@@ -573,15 +573,16 @@ Embryonen von Equiden
 Beschluss 2010/471/EU der Kommission vom 26. August 2010
 über die Einfuhr von Samen, Eizellen und Embryonen von
 Equiden in die Union bezüglich der Listen der Besamungsstationen, Samendepots, Embryo-Entnahmeeinheiten und
-Embryo-Erzeugungseinheiten sowie bezüglich der Bescheinigungsanforderungen, Fassung gemäss ABl. L 228 vom
-31.8.2010, S. 52.
+Embryo-Erzeugungseinheiten sowie bezüglich der Bescheinigungsanforderungen, ABl. L 228 vom 31.8.2010, S. 52;
+zuletzt geändert durch Durchführungsbeschluss (EU) 2015/261,
+ABl. L 52 vom 24.2.2015, S. 1.
 Richtlinie 92/65/EWG des Rates vom 13. Juli 1992 über die
 tierseuchenrechtlichen Bedingungen für den Handel mit Tieren,
 Samen, Eizellen und Embryonen in der Gemeinschaft sowie für
-ihre Einfuhr in die Gemeinschaft, soweit sie diesbezüglich nicht
-den spezifischen Gemeinschaftsregelungen nach Anhang A
-Abschnitt I der Richtlinie 90/425/EWG unterliegen, ABl. L 268
-vom 14.9.1992, S. 54;
+ihre Einfuhr in die Gemeinschaft, soweit sie diesbezüglich
+nicht den spezifischen Gemeinschaftsregelungen nach Anhang
+A Abschnitt I der Richtlinie 90/425/EWG unterliegen,
+ABl. L 268 vom 14.9.1992, S. 54;
 zuletzt geändert durch Durchführungsverordnung (EU)
 Nr. 846/2014, ABl. L 232 vom 5.8.2014, S. 5.
 
@@ -639,10 +640,10 @@ ABl. L 331 vom 18.11.2014, S. 28.
 Richtlinie 92/65/EWG des Rates vom 13. Juli 1992 über die
 tierseuchenrechtlichen Bedingungen für den Handel mit Tieren,
 Samen, Eizellen und Embryonen in der Gemeinschaft sowie für
-ihre Einfuhr in die Gemeinschaft, soweit sie diesbezüglich nicht
-den spezifischen Gemeinschaftsregelungen nach Anhang A
-Abschnitt I der Richtlinie 90/425/EWG unterliegen, ABl. L 268
-vom 14.9.1992, S. 54;
+ihre Einfuhr in die Gemeinschaft, soweit sie diesbezüglich
+nicht den spezifischen Gemeinschaftsregelungen nach Anhang
+A Abschnitt I der Richtlinie 90/425/EWG unterliegen, ABl. L
+268 vom 14.9.1992, S. 54;
 zuletzt geändert durch Durchführungsverordnung (EU)
 Nr. 846/2014, ABl. L 232 vom 5.8.2014, S. 5.
 7. andere Vogelarten als
@@ -662,9 +663,9 @@ Nr. 1069/2009 des Europäischen Parlaments und des Rates mit
 Hygienevorschriften für nicht für den menschlichen Verzehr
 bestimmte tierische Nebenprodukte sowie zur Durchführung
 der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter
-gemäss der genannten Richtlinie von Veterinärkontrollen an der
-Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011,
-S. 1;
+gemäss der genannten Richtlinie von Veterinärkontrollen an
+der Grenze befreiter Proben und Waren, ABl. L 54 vom
+26.2.2011, S. 1;
 zuletzt geändert durch Verordnung (EU) 2015/9, ABl. L 3 vom
 7.1.2015, S. 10.
 
@@ -726,8 +727,8 @@ zuletzt geändert durch Durchführungsbeschluss 2011/630/EU,
 ABl. L 247 vom 24.9.2011, S. 32.
 2. Equiden
 
-Richtlinie 2009/156/EG des Rates vom 30. November 2009 zur
-Festlegung der tierseuchenrechtlichen Vorschriften für das
+Richtlinie 2009/156/EG des Rates vom 30. November 2009
+zur Festlegung der tierseuchenrechtlichen Vorschriften für das
 Verbringen von Equiden und für ihre Einfuhr aus Drittländern,
 ABl. L 192 vom 23.7.2010, S. 1;
 zuletzt geändert durch Richtlinie 2013/20/EU, ABl. L 158 vom
@@ -844,11 +845,14 @@ in die Europäische Union, Fassung gemäss ABl. L 64 vom
 11. Sperma, Eizellen und
 Embryonen von Equiden
 
-Beschluss 2010/471/EU der Kommission vom 26. August
-2010 über die Einfuhr von Samen, Eizellen und Embryonen
-von Equiden in die Union bezüglich der Listen der Besamungsstationen, Samendepots, Embryo-Entnahmeeinheiten
-und Embryo-Erzeugungseinheiten sowie bezüglich der Bescheinigungsanforderungen, Fassung gemäss ABl. L 228 vom
-31.8.2010, S. 52.
+Beschluss 2010/471/EU der Kommission vom
+26. August 2010 über die Einfuhr von Samen, Eizellen und
+Embryonen von Equiden in die Union bezüglich der Listen
+der Besamungsstationen, Samendepots, EmbryoEntnahmeeinheiten und Embryo-Erzeugungseinheiten sowie
+bezüglich der Bescheinigungsanforderungen, ABl. L 228 vom
+31.8.2010, S. 52;
+zuletzt geändert durch Durchführungsbeschluss (EU)
+2015/261, ABl. L 52 vom 24.2.2015, S. 1.
 
 12
 
@@ -901,9 +905,9 @@ Zentren, Fassung gemäss ABl. L 27 vom 29.1.2005, S. 48.
 Durchführungsbeschluss 2013/519/EU der Kommission vom
 21. Oktober 2013 zur Festlegung der Liste der für die Einfuhr
 von Hunden, Katzen und Frettchen zugelassenen Gebiete und
-Drittländer sowie der Mustergesundheitsbescheinigung für eine
-solche Einfuhr, Fassung gemäss ABl. L 281 vom 23.10.2013,
-S. 20.
+Drittländer sowie der Mustergesundheitsbescheinigung für
+eine solche Einfuhr, Fassung gemäss ABl. L 281 vom
+23.10.2013, S. 20.
 
 15. Fleisch von Nutzkaninchen, wildlebenden Kaninchen und Hasen und wildlebenden Landsäugetieren
 (ohne Huftiere)
@@ -964,8 +968,8 @@ Nr. 854/2004 des Europäischen Parlaments und des Rates und
 vorgesehenen amtlichen Kontrollen, zur Abweichung von der
 Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments
 und des Rates und zur Änderung der Verordnungen (EG) Nr.
-853/2004 und (EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005,
-S. 27;
+853/2004 und (EG) Nr. 854/2004, ABl. L 338 vom
+22.12.2005, S. 27;
 zuletzt geändert durch Durchführungsverordnung (EU)
 Nr. 1012/2012, ABl. L 306 vom 6.11.2012, S. 1.
 
@@ -1129,10 +1133,11 @@ verarbeitete Erzeugnisse
 tierischen und pflanzlichen
 Ursprungs enthalten
 
-Verordnung (EU) Nr. 28/2012 der Kommission vom 11. Januar
-2012 mit Bescheinigungsanforderungen für die Einfuhr in und
-die Durchfuhr durch die Europäische Union bestimmter
-zusammengesetzter Erzeugnisse und zur Änderung der Entscheidung 2007/275/EG und der Verordnung (EG)
+Verordnung (EU) Nr. 28/2012 der Kommission vom
+11. Januar 2012 mit Bescheinigungsanforderungen für die
+Einfuhr in und die Durchfuhr durch die Europäische Union
+bestimmter zusammengesetzter Erzeugnisse und zur Änderung
+der Entscheidung 2007/275/EG und der Verordnung (EG)
 Nr. 1162/2009, ABl. L 12 vom 14.1.2012, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
 Nr. 468/2012, ABl. L 144 vom 5.6.2012, S. 1.
