@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150225/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150225-it-pdf-a.pdf"
+version: "2015-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150228/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150228-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 25 febbraio 2015)
+del 16 maggio 2007 (Stato 28 febbraio 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -261,8 +261,8 @@ del 29 nov. 2012 (RU 2012 6883), del 28 feb. 2013 (RU 2013 801), del 26 mar. 201
 2014 (RU 2014 4051), del 2 dic. 2014 (RU 2014 4413), del 10 dic. 2014 (RU 2014 4679),
 del 17 dic. 2014 (RU 2014 4683), del 4 dic. 2014 (RU 2014 4517), del 17 dic. 2014
 (RU 2015 43), del 9 feb. 2015 (RU 2015 561), del 10 feb. 2015, (RU 2015 565), del 17
-feb. 2015 (RU 2015 633), del 19 feb. 2015 (RU 2015 671), e del 24 feb. 2015, in vigore
-dal 25 feb. 2015 (RU 2015 675).
+feb. 2015 (RU 2015 633), del 19 feb. 2015 (RU 2015 671), del 24 feb. 2015 (RU 2015
+675) e del 26 feb. 2015, in vigore dal 28 feb. 2015 (RU 2015 725).
 
 916.443.106
 
@@ -592,8 +592,10 @@ Decisione 2010/471/UE della Commissione, del
 26 agosto 2010, relativa alle importazioni nell’Unione di
 sperma, ovuli ed embrioni di animali della specie equina, per
 quanto attiene agli elenchi dei centri di raccolta e di magazzinaggio dello sperma e dei gruppi di raccolta e di produzione
-di embrioni e alle condizioni di certificazione, versione della
-GU L 228 del 31.8.2010, pag. 52.
+di embrioni e alle condizioni di certificazione, GU L 228 del
+31.8.2010, pag. 52;
+modificata in ultimo dalla decisione di esecuzione (UE)
+2015/261, GU L 52 del 24.2.2015, pag. 1.
 Direttiva 92/65/CEE del Consiglio, del 13 luglio 1992,
 che stabilisce norme sanitarie per gli scambi e le importazioni
 nella Comunità di animali, sperma, ovuli e embrioni non
@@ -616,15 +618,6 @@ pag. 206;
 modificato in ultimo dal regolamento (UE) n. 517/2013, GU L
 158 del 10.6.2013, pag. 1.
 
-4. sperma di animali domestici della specie bovina
-
-Direttiva 88/407/CEE del Consiglio, del 14 giugno 1988, che
-stabilisce le esigenze di polizia sanitaria applicabili agli scambi
-intracomunitari ed alle importazioni di sperma surgelato di
-animali della specie bovina, GU L 194 del 22.7.1988, pag. 10;
-modificata in ultimo dalla decisione di esecuzione
-2011/629/UE, GU L 247 del 24.9.2011, pag. 22.
-
 9
 
 916.443.106
@@ -634,6 +627,15 @@ Produzione agricola
 Categoria
 
 Testo normativo dell’UE
+
+4. sperma di animali domestici della specie bovina
+
+Direttiva 88/407/CEE del Consiglio, del 14 giugno 1988, che
+stabilisce le esigenze di polizia sanitaria applicabili agli scambi
+intracomunitari ed alle importazioni di sperma surgelato di
+animali della specie bovina, GU L 194 del 22.7.1988, pag. 10;
+modificata in ultimo dalla decisione di esecuzione
+2011/629/UE, GU L 247 del 24.9.2011, pag. 22.
 
 5. sperma di suini
 domestici
@@ -865,12 +867,14 @@ GU L 64 del 3.3.2012, pag. 29.
 
 11. sperma, ovuli ed embrioni della specie equina
 
-Decisione 2010/471/UE della Commissione, del 26 agosto
-2010, relativa alle importazioni nell’Unione di sperma, ovuli ed
-embrioni di animali della specie equina, per quanto attiene agli
-elenchi dei centri di raccolta e di magazzinaggio dello sperma e
-dei gruppi di raccolta e di produzione di embrioni e alle condizioni di certificazione, versione della GU L 228 del 31.8.2010,
-pag. 52.
+Decisione 2010/471/UE della Commissione, del
+26 agosto 2010, relativa alle importazioni nell’Unione di
+sperma, ovuli ed embrioni di animali della specie equina, per
+quanto attiene agli elenchi dei centri di raccolta e di magazzinaggio dello sperma e dei gruppi di raccolta e di produzione
+di embrioni e alle condizioni di certificazione, GU L 228 del
+31.8.2010, pag. 52;
+modificata in ultimo dalla decisione di esecuzione (UE)
+2015/261, GU L 52 del 24.2.2015, pag. 1.
 
 12. scambi e importazioni di
 animali, sperma, ovuli ed
@@ -918,18 +922,18 @@ Decisione di esecuzione 2013/519/UE della Commissione, del
 21 ottobre 2013, che stabilisce l’elenco dei territori e dei paesi
 terzi da cui sono autorizzate le importazioni di cani, gatti e
 furetti e i modelli di certificati sanitari per tali importazioni,
-versione della GU L 281 del 23.10.2013, pag. 20.
 
 13
 
 916.443.106
 
-Produzione agricola
-
 Categoria
+
+Produzione agricola
 
 Testo normativo dell’UE
 
+versione della GU L 281 del 23.10.2013, pag. 20.
 15. carni dei conigli
 d’allevamento, carni di
 leporidi selvatici, carni di
@@ -1003,8 +1007,6 @@ Regolamento (CE) n. 999/2001 del Parlamento europeo e
 del Consiglio, del 22 maggio 2001, recante disposizioni per
 la prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001,
 pag. 1;
-modificato in ultimo dal regolamento (UE) n. 1148/2014,
-GU L 308 del 29.10.2014, pag. 66.
 
 14
 
@@ -1016,6 +1018,8 @@ Categoria
 
 Testo normativo dell’UE
 
+modificato in ultimo dal regolamento (UE) n. 1148/2014,
+GU L 308 del 29.10.2014, pag. 66.
 Decisione 2003/779/CE della Commissione, del
 31 ottobre 2003, che stabilisce le norme di polizia sanitaria e
 di certificazione veterinaria per l’importazione di involucri
