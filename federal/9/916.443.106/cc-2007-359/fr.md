@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150225/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150225-fr-pdf-a.pdf"
+version: "2015-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150228-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 25 février 2015)
+du 16 mai 2007 (Etat le 28 février 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -269,9 +269,10 @@ du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
 15 sept. 2014 (RO 2014 3017), du 24 sept. 2014 (RO 2014 3139), du 7 oct. 2014
 (RO 2014 3191), du 10 nov. 2014 (RO 2014 4051), du 2 déc. 2014 (RO 2014 4413), du
 10 déc. 2014 (RO 2014 4679), du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014
-(RO 2014 4517), du 17 déc. 2014 (RO 2015 43), du 9 fév. 2015 (RO 2015 561). du
+(RO 2014 4517), du 17 déc. 2014 (RO 2015 43), du 9 fév. 2015 (RO 2015 561), du
 10 fév. 2015 (RO 2015 565), du 17 fév. 2015 (RO 2015 633), du 19 fév. 2015
-(RO 2015 671) et du 24 fév. 2015, en vigueur depuis le 25 fév. 2015 (RO 2015 675).
+(RO 2015 671), du 24 fév. 2015 (RO 2015 675) et du 26 fév. 2015, en vigueur depuis le
+28 dév. 2015 (RO 2015 725).
 
 916.443.106
 
@@ -617,18 +618,17 @@ embryons d’équidés
 
 Décision 2010/471/UE de la Commission du 26 août 2010
 relative aux importations de sperme, d’ovules et d’embryons
-d’équidés dans l’Union en ce qui concerne les listes des
-stations et des centres de collecte et de stockage de sperme et
-des équipes de collecte et de production d’embryons ainsi que
-les conditions de certification, version du JO L 228 du
-31.8.2010, p. 52.
+d’équidés dans l’Union en ce qui concerne les listes des stations et des centres de collecte et de stockage de sperme et des
+équipes de collecte et de production d’embryons ainsi que les
+conditions de certification, JO L 228 du 31.8.2010, p. 52;
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/261, JO L 52 du 24.2.2015, p. 1.
 Directive 92/65/CEE du Conseil du 13 juillet 1992 définissant
 les conditions de police sanitaire régissant les échanges et les
 importations dans la Communauté d’animaux, de spermes,
 d’ovules et d’embryons non soumis, en ce qui concerne les
-conditions de police sanitaire, aux réglementations
-communautaires spécifiques visées à l’annexe A section I de la
-directive 90/425/CEE, JO L 268 du 14.9.1992, p. 54;
+conditions de police sanitaire, aux réglementations communautaires spécifiques visées à l’annexe A section I de la directive
+90/425/CEE, JO L 268 du 14.9.1992, p. 54;
 modifiée en dernier lieu par le règlement d’exécution (UE)
 no 846/2014, JO L 232 du 5.8.2014, p. 5.
 
@@ -913,11 +913,11 @@ embryons d’équidés
 
 Décision 2010/471/UE de la Commission du 26 août 2010
 relative aux importations de sperme, d’ovules et d’embryons
-d’équidés dans l’Union en ce qui concerne les listes des
-stations et des centres de collecte et de stockage de sperme et
-des équipes de collecte et de production d’embryons ainsi que
-les conditions de certification, version du JO L 228 du
-31.8.2010, p. 52.
+d’équidés dans l’Union en ce qui concerne les listes des stations et des centres de collecte et de stockage de sperme et des
+équipes de collecte et de production d’embryons ainsi que les
+conditions de certification, JO L 228 du 31.8.2010, p. 52;
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/261, JO L 52 du 24.2.2015, p. 1.
 
 12. échanges et importations
 d’animaux, de spermes,
