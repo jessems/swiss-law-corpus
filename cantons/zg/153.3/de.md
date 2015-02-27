@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2014-04-12"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/1308/show_as_json"
+version: "2015-02-28"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/1414/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Delegationsverordnung
 
-Vom 23. November 1999 (Stand 12. April 2014)
+Vom 23. November 1999 (Stand 28. Februar 2015)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -59,7 +59,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 
 <sup>3</sup> Sistierungsverfügungen sind nur delegiert, sofern die Parteien die Sistierung einvernehmlich beantragen oder ihr zugestimmt haben. \*
 
-<sup>4</sup> Die zuständige Direktion kann in folgenden Fällen über Einsprachen gemäss § 38 des Planungs- und Baugesetzes vom 26. November 1998[^4], Verwaltungsbeschwerden, Rechtsverweigerungs- und Aufsichtsbeschwerden, die an den Regierungsrat gerichtet sind, entscheiden: \*
+<sup>4</sup> Die zuständige Direktion kann in folgenden Fällen über Einsprachen gemäss § 38 des Planungs- und Baugesetzes vom 26. November 1998[^4], Verwaltungsbeschwerden, Stimmrechtsbeschwerden, Rechtsverweigerungs- und Aufsichtsbeschwerden, die an den Regierungsrat gerichtet sind, entscheiden: \*
 
 - a) Der Regierungsrat ist offensichtlich nicht zuständig.
 - b) \* Die Beschwerdeführerin oder der Beschwerdeführer ist offensichtlich nicht zur Beschwerde legitimiert.
@@ -71,7 +71,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 
 <sup>5</sup> In Fällen von Abs. 4 entscheidet die zuständige Direktion im Entscheid ausserdem über Verfahrenskosten, die Parteientschädigung sowie die Bezifferung der finanziellen Entschädigung an den unentgeltlichen Rechtsbeistand. Soweit noch kein Zwischenentscheid über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes ergangen ist, wird darüber im Abschreibungsentscheid entschieden. \*
 
-<sup>6</sup> Wird gegen einen Beschwerdeentscheid des Regierungsrats ein Rechtsmittel ergriffen, erstellt die instruierende Direktion die eingeforderte Vernehmlassung und stellt diese dem Gericht zu. \*
+<sup>6</sup> Wird gegen einen Beschwerdeentscheid des Regierungsrats ein Rechtsmittel ergriffen, erstellt die instruierende Direktion die eingeforderte Vernehmlassung und stellt diese dem Gericht zu. Sie nimmt in Vertretung des Regierungsrats als Vorinstanz am Verwaltungsgerichtsverfahren teil. \*
 
 ###### § 4 Direktion des Innern
 
@@ -98,6 +98,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - t) \* Genehmigung von gemeindlichen Einbürgerungsreglementen (§ 15 Abs. 2 Bürgerrechtsgesetz vom 3. Sept. 1992; BGS 121.3), sofern diese vorbehaltlos erfolgen können.
 - u) \* Entscheid über den Antrag zur Sperrung der Veröffentlichung von Personenangaben im Internet gemäss § 149a Abs. 2 EG ZGB[^5] und Vollzug der Sperrung.
 - v) \* Beschluss über die Ausrichtung von Bundesbeiträgen, die dem Kanton im Rahmen einer Programmvereinbarung mit dem Bund zur Verfügung gestellt werden, an die Restaurierung von Denkmälern sowie an archäologischen Grabungen und Bauuntersuchungen. Diese Zuständigkeit betrifft Denkmäler sowie alle archäologischen Grabungen und Bauuntersuchungen, bei denen der mutmassliche Bundesbeitrag an die Restaurierung den Betrag von Fr. 200’000.– nicht übersteigen wird (§ 2 Abs. 1 und Abs. 3 des Organisationsgesetzes vom 29. Oktober 1998, BGS 153.1; § 10 Abs. 1 Bst. d und Abs. 2 sowie § 11 Abs. 3 des Denkmalschutzgesetzes vom 26. April 1990, BGS 423.11).
+- w) \* Entscheid über die Ausrichtung von Beiträgen aus einer Programmvereinbarung mit dem Bund betreffend Umsetzung der spezifischen Integrationsförderung im Kanton (KIP) (§ 2 Abs. 1 und Abs. 3 des Organisationsgesetzes vom 29. Oktober 1998[^6]; Art. 55 Abs. 1 des Bundesgesetzes über die Ausländerinnen und Ausländer, AuG,[^7] sowie Art. 17a Abs. 5 der Verordnung vom 24. Oktober 2007 über die Integration von Ausländerinnen und Ausländern, VIntA[^8]). Davon ausgenommen sind die Themenbereiche «Zugang Arbeitsmarkt für Frauen» sowie «Angebot IBA 20+».
 
 ###### § 5 Direktion für Bildung und Kultur
 
@@ -118,8 +119,8 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 
 - a) Anpassung der Mutterschaftsbeiträge an die Preisentwicklung (§ 8 des Gesetzes über die Ausrichtung kantonaler Mutterschaftsbeiträge vom 1. September 1988, BGS 826.25);
 - b) \* Änderung von Normalarbeitsverträgen Landwirtschaft und Privathaushalt (§ 5 Abs. 2 Bst. d EG OR; BGS 216.1 und § 2 Abs. 1 Bst. e EG Landwirtschaft; BGS 921.1);
-- c) \* Erlass und Änderung der Schulreglemente der Berufsfachschulen, Höheren Fachschulen und Fachhochschulinstitute (§ 2 Abs. 1 Bst. f EG zu den BG über die Berufsbildung und die Fachhochschulen vom 30. August 2001; BGS 413.11);
-- d) … [^6]
+- c) \* Erlass und Änderung der Schulreglemente der Berufsfachschulen, Brückenangebote, Höheren Fachschulen und Fachhochschulinstitute (§ 2 Abs. 1 Bst. f EG zu den BG über die Berufsbildung und die Fachhochschulen vom 30. August 2001; BGS 413.11);
+- d) … [^9]
 - e) \* Genehmigung von Budget und Rechnung des Vereins für Arbeitsmarktmassnahmen (§ 6 Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 29. August 1996, BGS 845.5);
 - f) \* Organisation der Kontroll- und Beratungsdienste im Bereich Landwirtschaft inkl. Qualitätsmanagement (§ 19 EG Landwirtschaft vom 29. Juni 2000, BGS 921.1);
 - g) \* Genehmigung der Rechnung der Zuger Techniker- und Informatikschule (§ 2 Abs. 1 Bst. f EG zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August 2001, BGS 413.11);
@@ -138,7 +139,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - u) \* …
 - v) \* …
 - w) \* Ausdehnung des Geltungsbereichs des EG Berufsbildung auf Berufe, die der Bundesgesetzgebung nicht unterstellt sind (§ 2 Abs. 1 Bst. c EG Berufsbildung, BGS 413.11);
-- x) \* Entscheid über die Angebotsbereiche und die Rahmenbedingungen der vom Kanton geführten oder unterstützten Berufsschulen, Höheren Fachschulen und Fachhochschulinstitute (§ 2 Abs. 1 Bst. f EG Berufsbildung, BGS 413.11);
+- x) \* Entscheid über die Angebotsbereiche und die Rahmenbedingungen der vom Kanton geführten oder unterstützten Berufsschulen, Brückenangebote, Höheren Fachschulen und Fachhochschulinstitute (§ 2 Abs. 1 Bst. f EG Berufsbildung, BGS 413.11);
 - y) \* Entscheid über die Delegation der Angebotsplanung von Höheren Fachschulen und Fachhochschulinstituten im Kanton Zug an Dritte, soweit keine wesentlichen Zusatzkosten entstehen (§ 2 Abs. 1 Bst. g EG Berufsbildung, BGS 413.11);
 - za) \* Vergabe von Leistungsaufträgen aus der beruflichen Grundausbildung, der tertiären Bildung und der berufsorientierten Weiterbildung an private Bildungsanbietende (§ 2 Abs. 1 Bst. h EG Berufsbildung, BGS 413.11);
 - zb) \* Gewährung von Beiträgen an Lernende für den ausserkantonalen Schulbesuch; (§ 2 Abs. 1 Bst. i, zweiter Satzteil, EG Berufsbildung; BGS 413.11);
@@ -154,10 +155,11 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - zm) \* Wahl der Mitglieder der Jury Zuger Innovationspreis (§ 1 Abs. 2 KRB betr. Vergabe von Innovationspreisen im Wirtschaftsbereich vom 23. März 2000);
 - zn) \* Wahl der Vertretung des Kantons Zug im Stiftungsrat der Stiftung Ferienhaus Valle;
 - zo) \* Unterzeichnung von Leistungsvereinbarungen gemäss Art. 7a Abs. 3 Entsendegesetz vom 8. Oktober 1999 (SR 823.20);
-- zp) \* Erlass und Änderung des Reglements Brückenangebote (§ 2 Bst. d des Gesetzes über die kantonalen Schulen vom 27. September 1990, BGS 414.11);
+- zp) \* …
 - zq) \* Erlass der Grundsätze im Verbundtarif (§ 4 Abs. 2 Bst. e des Gesetzes über den öffentlichen Verkehr vom 22. Februar 2007, BGS 751.31).
 - zr) \* Vollzug des Bundesgesetzes über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten vom 17. Dezember 2010 (SR 935.91).
 - zs) \* Vollzug des Kantonsratsbeschlusses betreffend Beiträge des Kantons an die Veranstalter von Grossanlässen für die Kosten von Extrabussen und Extrazügen vom 29. November 2012 (BGS 751.33).
+- zt) \* Entscheid über die Ausrichtung von Beiträgen aus einer Programmvereinbarung mit dem Bund betreffend Umsetzung der spezifischen Integrationsförderung im Kanton (KIP) (§ 2 Abs. 1 und Abs. 3 des Organisationsgesetzes vom 29. Oktober 1998[^10]; Art. 55 Abs. 1 des Bundesgesetzes über die Ausländerinnen und Ausländer, AuG[^11] sowie Art. 17a Abs. 5 der Verordnung vom 24. Oktober 2007 über die Integration von Ausländerinnen und Ausländern, VIntA[^12]) soweit die Themenbereiche «Zugang Arbeitsmarkt für Frauen» sowie «Angebot IBA 20+» betroffen sind.
 
 ###### § 7 Baudirektion
 
@@ -169,7 +171,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
   -  im kantonalen Verfahren eine Einsprache durch Sachentscheid zu beurteilen ist, oder
   -  im gemeindlichen Verfahren eine Einwendung nicht hat gütlich beigelegt werden können, oder wenn die Direktion erwägt, eine Genehmigung zu verweigern, sie nur teilweise auszusprechen oder mit Auflagen und Bedingungen zu versehen.
   -  Die Delegation entfällt auch im Falle einer Koordination eines Genehmigungsbeschlusses mit einem Verwaltungsbeschwerdeentscheid gemäss § 42 Abs. 2 PBG.
-- d) \* Kreditfreigabe (§ 3 Abs. 2 KRB über das Strassenbauprogramm, BGS 751.12); Vorprojekte für Strassenbauvorhaben, die mutmassliche Baukosten ab Fr. 500'000.– auslösen, sind dem Regierungsrat zur Genehmigung einzureichen. Sofern ein Projekt aus mehreren zusammenhängenden Einzelobjekten besteht, ist die Gesamtsumme massgebend.
+- d) \* Kreditfreigabe (§ 3 KRB über das Strassenbauprogramm, BGS 751.12); Vorprojekte für Strassenbauvorhaben, die mutmassliche Baukosten ab Fr. 500'000.– auslösen, sind dem Regierungsrat zur Genehmigung einzureichen. Sofern ein Projekt aus mehreren zusammenhängenden Einzelobjekten besteht, ist die Gesamtsumme massgebend.
 - e) \* Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte, die nicht dauernd der Nutzung für öffentliche Zwecke dienen (Finanzvermögen) bis zum Betrag von Fr. 500'000.– (§ 35 Abs. 2 Bst. b FHG, BGS 611.1);
 - f) \* Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte, die dauernd der Nutzung für öffentliche Zwecke dienen (Verwaltungsvermögen) gestützt auf einen Ausgabenbeschluss des Kantonsrats bis zum Betrag von Fr. 500'000.– (§ 35 Abs. 3 FHG, BGS 611.1);
 - g) \* Entscheid über die Öffentlichkeit von Strassen und Wegen (§ 4 Abs. 2 des Gesetzes über Strassen und Wege vom 30. Mai 1996, BGS 751.14);
@@ -190,7 +192,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - b) Unterstellung nicht öffentlicher Vorführungen in Vereinen, Klubs und anderen geschlossenen Gesellschaften unter die Vorschriften über die Vorführung von Filmen (§ 13 Abs. 3 des Filmgesetzes vom 6. Juli 1972, BGS 422.1);
 - c) \* …
 - d) \* …
-- e) ...[^7]
+- e) ...[^13]
 - f) \* …
 - g) \* Aufsicht über den zugerischen Winkelriedfonds (§ 8 der Verordnung über den zugerischen Winkelriedfonds vom 6. Dezember 1993, BGS 521.811);
 - h) \* Wahl der Verwaltungskommission des zugerischen Winkelriedfonds (§ 9 Abs. 1 der Verordnung über den zugerischen Winkelriedfonds vom 6. Dezember 1993, BGS 521.811);
@@ -215,7 +217,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 
 <sup>1</sup> Die Finanzdirektion entscheidet erstinstanzlich über folgende Geschäfte:
 
-- a) \* Abschluss von Versicherungsverträgen (§ 2 Abs. 3 Organisationsgesetz, BGS 151.1);
+- a) \* Abschluss von Versicherungsverträgen (§ 2 Abs. 3 Organisationsgesetz, BGS 153.1);
 - b) \* …
 - c) \* Gewährung von Darlehen bis 1 Mio. Franken an gemeinnützige Organisationen mit Leistungsvereinbarung, mit einer Laufzeit von maximal zwölf Monaten, Verlängerungsmöglichkeit um maximal sechs Monate und einem Zinssatz von 1 % über dem Festgeldsatz der Zuger Kantonalbank für die entsprechende Laufzeit (§ 35 Abs. 2 Bst. d FHG; BGS 611.1);
 - d) \* Bewilligung eines tieferen Abschreibungssatzes der Gemeinden für eine bestimmte Zeitdauer (§ 14 Abs. 5 des Finanzhaushaltgesetzes vom 31. August 2006, BGS 611.1).
@@ -262,11 +264,11 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 
 <sup>1</sup> Die Staatskanzlei führt eine Sammlung der wichtigsten direktionsübergreifenden Regierungsratsbeschlüsse. Sie stellt diese Sammlung allen Direktionen zu und aktualisiert sie.
 
-###### § 14 Änderung bisherigen Rechts[^8]
+###### § 14 Änderung bisherigen Rechts[^14]
 
 ###### § 15 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Zuteilung der verwaltungsrechtlichen Befugnisse der bisherigen Polizeidirektion vom 4. Dezember 1940 wird aufgehoben[^9].
+<sup>1</sup> Die Verordnung über die Zuteilung der verwaltungsrechtlichen Befugnisse der bisherigen Polizeidirektion vom 4. Dezember 1940 wird aufgehoben[^15].
 
 ###### § 16 Übergangsbestimmung
 
@@ -532,6 +534,15 @@ GS 26, 471
 | 01.04.2014 | 12.04.2014 | § 10 Abs. 1, b) | aufgehoben | GS 2014/008 |
 | 01.04.2014 | 12.04.2014 | § 12 Abs. 1, 2., a) | aufgehoben | GS 2014/008 |
 | 01.04.2014 | 12.04.2014 | § 12 Abs. 1, 2., b) | geändert | GS 2014/008 |
+| 17.02.2015 | 28.02.2015 | § 3 Abs. 4 | geändert | GS 2015/007 |
+| 17.02.2015 | 28.02.2015 | § 3 Abs. 6 | geändert | GS 2015/007 |
+| 17.02.2015 | 28.02.2015 | § 4 Abs. 1, w) | eingefügt | GS 2015/007 |
+| 17.02.2015 | 28.02.2015 | § 6 Abs. 1, c) | geändert | GS 2015/007 |
+| 17.02.2015 | 28.02.2015 | § 6 Abs. 1, x) | geändert | GS 2015/007 |
+| 17.02.2015 | 28.02.2015 | § 6 Abs. 1, zp) | aufgehoben | GS 2015/007 |
+| 17.02.2015 | 28.02.2015 | § 6 Abs. 1, zt) | eingefügt | GS 2015/007 |
+| 17.02.2015 | 28.02.2015 | § 7 Abs. 1, d) | geändert | GS 2015/007 |
+| 17.02.2015 | 28.02.2015 | § 10 Abs. 1, a) | geändert | GS 2015/007 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -571,6 +582,7 @@ GS 26, 471
 | § 3 Abs. 3 | 06.01.2004 | 01.01.2004 | eingefügt | GS 28, 7 |
 | § 3 Abs. 3 | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 3 Abs. 4 | 27.05.2008 | 01.06.2008 | eingefügt | GS 29, 749 |
+| § 3 Abs. 4 | 17.02.2015 | 28.02.2015 | geändert | GS 2015/007 |
 | § 3 Abs. 4, b) | 07.07.2009 | 01.07.2009 | geändert | GS 30, 225 |
 | § 3 Abs. 4, c) | 07.07.2009 | 01.07.2009 | geändert | GS 30, 225 |
 | § 3 Abs. 4, d) | 07.07.2009 | 01.07.2009 | geändert | GS 30, 225 |
@@ -580,6 +592,7 @@ GS 26, 471
 | § 3 Abs. 5 | 27.05.2008 | 01.06.2008 | eingefügt | GS 29, 749 |
 | § 3 Abs. 5 | 07.07.2009 | 01.07.2009 | geändert | GS 30, 225 |
 | § 3 Abs. 6 | 07.07.2009 | 01.07.2009 | eingefügt | GS 30, 225 |
+| § 3 Abs. 6 | 17.02.2015 | 28.02.2015 | geändert | GS 2015/007 |
 | § 4 Abs. 1, b) | 24.01.2012 | 01.03.2012 | geändert | GS 31, 395 |
 | § 4 Abs. 1, c) | 07.07.2009 | 01.07.2009 | geändert | GS 30, 225 |
 | § 4 Abs. 1, c) | 24.01.2012 | 01.03.2012 | geändert | GS 31, 395 |
@@ -619,6 +632,7 @@ GS 26, 471
 | § 4 Abs. 1, t) | 14.05.2013 | 01.06.2013 | geändert | GS 2013/020 |
 | § 4 Abs. 1, u) | 18.12.2012 | 01.01.2013 | eingefügt | GS 31, 719 |
 | § 4 Abs. 1, v) | 01.04.2014 | 12.04.2014 | eingefügt | GS 2014/008 |
+| § 4 Abs. 1, w) | 17.02.2015 | 28.02.2015 | eingefügt | GS 2015/007 |
 | § 5 Abs. 1, b) | 22.02.2011 | 01.03.2011 | aufgehoben | GS 31, 57 |
 | § 5 Abs. 1, c) | 27.05.2008 | 01.06.2008 | aufgehoben | GS 29, 749 |
 | § 5 Abs. 1, d) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
@@ -634,6 +648,7 @@ GS 26, 471
 | § 6 Abs. 1, b) | 22.02.2011 | 01.03.2011 | geändert | GS 31, 57 |
 | § 6 Abs. 1, c) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
 | § 6 Abs. 1, c) | 07.07.2009 | 01.07.2009 | geändert | GS 30, 225 |
+| § 6 Abs. 1, c) | 17.02.2015 | 28.02.2015 | geändert | GS 2015/007 |
 | § 6 Abs. 1, e) | 13.12.2011 | 17.12.2011 | geändert | GS 31, 345 |
 | § 6 Abs. 1, f) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
 | § 6 Abs. 1, g) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
@@ -661,6 +676,7 @@ GS 26, 471
 | § 6 Abs. 1, v) | 31.05.2005 | 11.06.2005 | aufgehoben | GS 28, 359 |
 | § 6 Abs. 1, w) | 18.12.2001 | 01.01.2002 | eingefügt | GS 27, 293 |
 | § 6 Abs. 1, x) | 18.12.2001 | 01.01.2002 | eingefügt | GS 27, 293 |
+| § 6 Abs. 1, x) | 17.02.2015 | 28.02.2015 | geändert | GS 2015/007 |
 | § 6 Abs. 1, y) | 18.12.2001 | 01.01.2002 | eingefügt | GS 27, 293 |
 | § 6 Abs. 1, za) | 18.12.2001 | 01.01.2002 | eingefügt | GS 27, 293 |
 | § 6 Abs. 1, zb) | 18.12.2001 | 01.01.2002 | eingefügt | GS 27, 293 |
@@ -686,9 +702,11 @@ GS 26, 471
 | § 6 Abs. 1, zo) | 22.02.2011 | 01.03.2011 | eingefügt | GS 31, 57 |
 | § 6 Abs. 1, zo) | 24.01.2012 | 01.03.2012 | geändert | GS 31, 395 |
 | § 6 Abs. 1, zp) | 24.01.2012 | 01.03.2012 | eingefügt | GS 31, 395 |
+| § 6 Abs. 1, zp) | 17.02.2015 | 28.02.2015 | aufgehoben | GS 2015/007 |
 | § 6 Abs. 1, zq) | 24.01.2012 | 01.03.2012 | eingefügt | GS 31, 395 |
 | § 6 Abs. 1, zr) | 14.05.2013 | 01.06.2013 | eingefügt | GS 2013/020 |
 | § 6 Abs. 1, zs) | 14.05.2013 | 01.06.2013 | eingefügt | GS 2013/020 |
+| § 6 Abs. 1, zt) | 17.02.2015 | 28.02.2015 | eingefügt | GS 2015/007 |
 | § 7 Abs. 1, a) | 18.12.2001 | 01.01.2002 | geändert | GS 27, 293 |
 | § 7 Abs. 1, a) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 7 Abs. 1, a) | 19.06.2012 | 01.07.2012 | aufgehoben | GS 31, 539 |
@@ -699,6 +717,7 @@ GS 26, 471
 | § 7 Abs. 1, c) | 22.02.2011 | 01.03.2011 | geändert | GS 31, 57 |
 | § 7 Abs. 1, c) | 19.06.2012 | 01.07.2012 | geändert | GS 31, 539 |
 | § 7 Abs. 1, d) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
+| § 7 Abs. 1, d) | 17.02.2015 | 28.02.2015 | geändert | GS 2015/007 |
 | § 7 Abs. 1, e) | 06.01.2004 | 01.01.2004 | aufgehoben | GS 28, 7 |
 | § 7 Abs. 1, e) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
 | § 7 Abs. 1, e) | 31.05.2005 | 11.06.2005 | geändert | GS 28, 359 |
@@ -752,6 +771,7 @@ GS 26, 471
 | § 9 Abs. 1, e) | 27.05.2008 | 01.06.2008 | eingefügt | GS 29, 749 |
 | § 9 Abs. 1, f) | 27.05.2008 | 01.06.2008 | eingefügt | GS 29, 749 |
 | § 10 Abs. 1, a) | 01.04.2014 | 12.04.2014 | geändert | GS 2014/008 |
+| § 10 Abs. 1, a) | 17.02.2015 | 28.02.2015 | geändert | GS 2015/007 |
 | § 10 Abs. 1, b) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 10 Abs. 1, b) | 01.04.2014 | 12.04.2014 | aufgehoben | GS 2014/008 |
 | § 10 Abs. 1, c) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
@@ -789,7 +809,13 @@ GS 26, 471
 [^3]: BGS 154.211
 [^4]: BGS 721.11
 [^5]: GS 10, 21 (BGS 211.1)
-[^6]: Das EG zum BG über die Berufsbildung vom 22. Mai 1986 ist aufgehoben.
-[^7]: Diese Bestimmung ist im Fachreglement aufgenommen.
-[^8]: Die Änderung ist im betreffenden Erlass aufgenommen und wird hier nicht abgedruckt.
-[^9]: GS 14, 345
+[^6]: BGS 153.1
+[^7]: SR 142.20
+[^8]: SR 142.205
+[^9]: Das EG zum BG über die Berufsbildung vom 22. Mai 1986 ist aufgehoben.
+[^10]: BGS 153.1
+[^11]: SR 142.20
+[^12]: SR 142.205
+[^13]: Diese Bestimmung ist im Fachreglement aufgenommen.
+[^14]: Die Änderung ist im betreffenden Erlass aufgenommen und wird hier nicht abgedruckt.
+[^15]: GS 14, 345
