@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "417.1"
 title: "Loi sur l’enseignement privé"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/48519/fr"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/48522/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9153"
 format: "pdf"
 ---
@@ -26,9 +26,7 @@ d'application
 Article premier 1 La présente loi garantit et règle le droit d’ouvrir et
 d’exploiter une école privée sise sur le territoire de la République et
 Canton du Jura, ainsi que le droit de donner un enseignement privé.
-2
-
-Elle régit l’aide de I’Etat aux écoles privées.
+2 Elle régit l’aide de I’Etat aux écoles privées.
 
 Définition
 
@@ -40,9 +38,8 @@ complémentaires
 
 Art. 3 1 Les dispositions de droit cantonal qui complètent la présente
 loi demeurent applicables.
-2
+2 La législation relative à la formation professionnelle, à la formation
 
-La législation relative à la formation professionnelle, à la formation
 des handicapés et à d’autres formations et institutions spéciales est
 réservée.
 TITRE DEUXIEME : Ouverture d’une école ou institution d’un
@@ -51,7 +48,7 @@ Autorisation
 
 Art. 4 1 L’ouverture ou la reprise d’une école privée dont le
 programme relève de la scolarité obligatoire sont soumises à
-l’autorisation préalable du Département de I’Education2) (dénommé ciaprès : "Département"); celui-ci sollicite le préavis des autorités et
+l’autorisation préalable du Département de I’Education 2) (dénommé ciaprès : "Département"); celui-ci sollicite le préavis des autorités et
 services concernés.
 
 1
@@ -73,8 +70,6 @@ Les autres écoles privées peuvent être ouvertes ou reprises
 moyennant une déclaration préalable au Département, accompagnée
 des pièces nécessaires à l’exercice de la surveillance officielle.
 
-a)
-
 le but et l’activité de l’école ne sont pas contraires à l’ordre
 public;
 12)14)
@@ -89,9 +84,10 @@ c)
 les locaux et autres moyens disponibles permettent d’enseigner
 dans des conditions conformes au programme annoncé, ainsi
 qu’aux exigences de la sécurité et de la salubrité.
-2
+a)
 
-Les écoles visées à l’article 4, alinéa 2, doivent également remplir
+2 Les écoles visées à l’article 4, alinéa 2, doivent également remplir
+
 ces conditions.
 b) Conditions
 supplémentaires
@@ -110,18 +106,15 @@ Durée de
 l'autorisation
 
 Art. 7 1 L’autorisation est accordée pour une période de quatre ans.
-2
+2 Le renouvellement doit en être demandé six mois avant l’échéance.
 
 Portée juridique
 de l'autorisation
 
-Le renouvellement doit en être demandé six mois avant l’échéance.
-
 Art. 8 1 L’autorisation accordée aux conditions de l’article 5 n’implique
 pas que I’Etat reconnaisse la valeur de l’enseignement proposé.
-2
+2 L’autorisation accordée aux conditions des articles 5 et 6 ne préjuge
 
-L’autorisation accordée aux conditions des articles 5 et 6 ne préjuge
 pas la reconnaissance officielle des diplômes, ni ne confère à une
 école le caractère d’utilité publique.
 
@@ -141,32 +134,32 @@ l’enseignement et les mesures prises pour assurer à l’enfant un
 enseignement correspondant aux exigences générales des plans
 d’études. L’avis doit être renouvelé au début de chaque année et lors
 de chaque changement de lieu de résidence de l’enfant.
-2
-
 La commission d’école annonce sans délai au Service de
 l’enseignement les enfants suivant un enseignement privé. Pour les
 enfants en âge de fréquenter la 6ème année, la commission de l’école
 primaire informe également la commission de l’école secondaire.
-3
+2
 
-Les conseillers pédagogiques procèdent à un contrôle régulier de
+3 Les
+
+conseillers pédagogiques procèdent à un contrôle régulier de
 l’enseignement en milieu privé.
-4
-
 Si l’enseignement se révèle insuffisant, le Département met en
 demeure les parents ou les représentants légaux de prendre les
 mesures appropriées. Si l’enseignement reste insuffisant après mise
 en demeure, le Département ordonne le placement de l’enfant dans
 une classe de l’école publique.
+4
+
 TITRE TROISIEME : Activité des écoles privées
 Publicité
 
 Art. 10 1 La publicité faite pour les écoles et l’enseignement privés ne
 doit pas être trompeuse ni recourir à des procédés contraires à la
 bonne foi.
-2
+2 Aucune
 
-Aucune publicité ne peut être faite avant l’octroi de l’autorisation
+publicité ne peut être faite avant l’octroi de l’autorisation
 prévue à l’article 4 de la présente loi.
 Programme
 
@@ -183,12 +176,11 @@ scolarité obligatoire veillent à une fréquentation régulière des leçons.
 
 417.1
 
-2
+2 Les écoles privées transmettent, chaque semestre, un certificat de
 
-Les écoles privées transmettent, chaque semestre, un certificat de
 fréquentation à la commission de l’école du lieu habituel de résidence
 de l’élève. Elles annoncent en outre sans délai tout départ au cours de
-l’année scolaire d’un élève en âge de scolarité obligatoire.10)
+l’année scolaire d’un élève en âge de scolarité obligatoire. 10)
 Surveillance
 
 Art. 13
@@ -198,16 +190,14 @@ privées.
 
 L’Etat exerce une surveillance générale sur les écoles
 
-2
+2 Les écoles privées
 
-Les écoles privées qui accueillent des élèves en âge de scolarité
+qui accueillent des élèves en âge de scolarité
 enfantine ou obligatoire sont placées sous la surveillance de I’Etat au
 même titre que les écoles publiques; toutefois, celui-ci respecte, dans
 l’accomplissement de leur tâche, l’autonomie et la spécificité de ces
 écoles.10)
-3
-
-…11)
+3 …11)
 
 Autorité de
 surveillance
@@ -230,9 +220,8 @@ diplômes
 
 Art. 16 1 Sur requête, le Département peut reconnaître les certificats
 et diplômes délivrés par une école privée.
-2
+2 Les prescriptions du droit fédéral concernant la reconnaissance des
 
-Les prescriptions du droit fédéral concernant la reconnaissance des
 certificats de maturité et autres titres sont réservées.
 b) Niveau de
 l'enseignement
@@ -240,9 +229,8 @@ l'enseignement
 Art. 17 1 Sur requête, le Département peut établir que l’enseignement
 dispensé par une école privée est d’une valeur suffisante pour être
 reconnu officiellement.
-2
+2 La reconnaissance du niveau de l’enseignement doit intervenir pour
 
-La reconnaissance du niveau de l’enseignement doit intervenir pour
 chaque cycle scolaire séparément lorsque l’école en comporte
 plusieurs.
 
@@ -250,10 +238,10 @@ plusieurs.
 
 417.1
 
-3
-
 Lorsqu’une école privée décerne un certificat ou un diplôme, la
 reconnaissance porte sur ces derniers.
+3
+
 c) Utilité
 publique
 
@@ -295,11 +283,9 @@ b) Formes
 
 Art. 21 1 L’aide de I’Etat consiste dans l’allocation d’une subvention
 en espèces.
-2
+2 Si les circonstances le justifient, elle peut revêtir d’autres formes.
 
 c) Procédure
-
-Si les circonstances le justifient, elle peut revêtir d’autres formes.
 
 Art. 22 1 La requête est adressée au Département.
 
@@ -307,9 +293,8 @@ Art. 22 1 La requête est adressée au Département.
 
 417.1
 
-2
+2 Le Gouvernement, sur proposition du Département, statue quant au
 
-Le Gouvernement, sur proposition du Département, statue quant au
 principe d’une aide octroyée par I’Etat; sa décision est valable pour
 une durée de quatre ans au plus.
 3
@@ -328,9 +313,8 @@ du type correspondant de niveau post-obligatoire. Les charges
 salariales déterminantes sont celles que l’on retient dans la répartition
 de la charge des traitements des enseignants de l’école publique,
 calculée selon les critères du deuxième pilier.3)
-2
+2 En outre, une subvention de 10 à 30 % peut être allouée pour les
 
-En outre, une subvention de 10 à 30 % peut être allouée pour les
 frais, reconnus nécessaires, qui portent sur la construction ou
 l’amélioration des bâtiments et autres installations; sont déterminantes
 les normes et les modalités qui découlent du décret concernant le
@@ -392,26 +376,21 @@ Subvention
 spéciale
 
 Art. 28 1 Pour autant qu’elle satisfasse aux exigences de la présente
-loi, I’Ecole jurassienne et Conservatoire de musique reçoit une
-subvention spéciale correspondant à 60 % de ses charges salariales
-totales, sous réserve que son budget soit approuvé par le
-Département.
-2
-
-L’article 23, alinéa 1, de la présente loi, n’est pas applicable.
+loi, I’Ecole jurassienne et Conservatoire de musique peut recevoir une
+subvention spéciale. La procédure et les conditions d'octroi sont régies
+par la loi sur les subventions16).15)
+2 L’article 23, alinéa 1, de la présente loi, n’est pas applicable.
 
 CHAPITRE Ill : Financement
 Financement
 
 Art. 29 1 Les subventions allouées selon l’article 23 figurent au
 budget de I’Etat.
-2
+2 Les subventions allouées selon l’article 28, alinéa 1, sont supportées
 
-Les subventions allouées selon l’article 28, alinéa 1, sont supportées
 par I’Etat.5)
-3
+3 La part imputable aux communes fait l’objet d’une répartition selon le
 
-La part imputable aux communes fait l’objet d’une répartition selon le
 domicile des élèves.
 TITRE SIXIEME : Sanctions administratives, émoluments et voies
 de droit
@@ -425,15 +404,13 @@ d’exécution sont passibles d’une amende de 100 à 10 000 francs.
 
 417.1
 
-2
-
 En outre, eux et les institutions qu’ils représentent peuvent être
 privés, totalement ou partiellement, des avantages que leur a
 accordés I’Etat ainsi que, pour une durée de quatre ans au plus, de la
 possibilité de les requérir à nouveau.
-3
+2
 
-Les sanctions prévues sont de la compétence du Département.
+3 Les sanctions prévues sont de la compétence du Département.
 
 Emoluments
 
@@ -454,18 +431,16 @@ existantes
 Art. 33 1 Les écoles privées qui existent lors de l’entrée en vigueur de
 la présente loi sont tenues de requérir, dans les douze mois à compter
 de cette date, l’autorisation prévue à l’article 4, alinéa 1.
-2
-
 Pour l’examen de ces requêtes, le Département introduit une
 procédure simplifiée.
-3
+2
 
-Jusqu’à droit connu sur leur requête, les écoles privées existantes
+3 Jusqu’à droit connu sur leur requête, les écoles privées existantes
+
 sont autorisées à poursuivre leurs activités dans les mêmes conditions
 que par le passé.
-4
+4 Les écoles privées au sens de l’article 4, alinéa 2, sont tenues de
 
-Les écoles privées au sens de l’article 4, alinéa 2, sont tenues de
 présenter leur déclaration dans les douze mois qui suivent l’entrée en
 vigueur de la présente loi.
 Diplômes
@@ -506,9 +481,9 @@ abrogatoire
 
 Art. 37 La présente loi abroge toutes dispositions contraires, en
 particulier :
-les articles 105 à 109 de la loi du 9 novembre 1978 sur l’école
+ les articles 105 à 109 de la loi du 9 novembre 1978 sur l’école
 primaire;
-les arrêtés concernant les subventions versées au Collège SaintCharles.
+ les arrêtés concernant les subventions versées au Collège SaintCharles.
 
 Modification du
 droit en vigueur
@@ -548,38 +523,29 @@ RSJU 101
 Nouvelle dénomination selon le décret d’organisation du Gouvernement et de
 l’administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier
 1991 (RSJU 172.111).
-3)
-Nouvelle teneur selon le ch. I de la loi du 22 décembre 1995, en vigueur depuis le
+3) Nouvelle teneur selon le ch. I de la loi du 22 décembre 1995, en vigueur depuis le
 1er janvier 1996
-4)
-Actuellement : décret du 23 mai 1985 réglant l’octroi de subventions pour
+4) Actuellement : décret du 23 mai 1985 réglant l’octroi de subventions pour
 installations scolaires (RSJU 410.316)
-5)
-Nouvelle teneur selon la section 7 de la loi du 14 décembre 1994 modifiant la
+5) Nouvelle teneur selon la section 7 de la loi du 14 décembre 1994 modifiant la
 répartition des tâches et des charges entre l'Etat et les communes, en vigueur
 depuis le 1er janvier 1995
-6)
-RSJU 176.21
-7)
-RSJU 175.1
-8)
-Texte inséré dans ledit décret
-9)
-1er août 1984
-10)
-Nouvelle teneur selon le ch. l de la loi du 16 mai 2001, en vigueur depuis le 1er
+6) RSJU 176.21
+7) RSJU 175.1
+8) Texte inséré dans ledit décret
+9) 1er août 1984
+10) Nouvelle teneur selon le ch. l de la loi du 16 mai 2001, en vigueur depuis le 1 er
 août 2001
-11)
-Abrogé par le ch. l de la loi du 16 mai 2001, en vigueur depuis le 1er août 2001
-12)
-Nouvelle teneur selon le ch. l de la loi du 22 août 2007, en vigueur depuis le 1er
+11) Abrogé par le ch. l de la loi du 16 mai 2001, en vigueur depuis le 1er août 2001
+12) Nouvelle teneur selon le ch. l de la loi du 22 août 2007, en vigueur depuis le 1er
 août 2008
-13)
-RSJU 410.11
-14)
-Nouvelle teneur selon le ch. XXV de la loi du 1er octobre 2014 portant modification
+13) RSJU 410.11
+14) Nouvelle teneur selon le ch. XXV de la loi du 1er octobre 2014 portant modification
 des actes législatifs liés au changement de statut des magistrats, fonctionnaires,
-employés de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
+employés de l'Etat et des enseignants, en vigueur depuis le 1 er janvier 2015
+15) Nouvelle teneur selon le ch. l de la loi du 17 décembre 2014, en vigueur depuis le
+1er mars 2015
+16) RSJU 621
 2)
 
 10
