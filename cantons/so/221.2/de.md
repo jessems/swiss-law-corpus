@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "221.2"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/81162/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/81163/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16432"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 221.2
 Einführungsgesetz zur Schweizerischen
 Zivilprozessordnung (EG ZPO)
-Vom 10. März 2010 (Stand 1. Januar 2012)
+Vom 10. März 2010 (Stand 1. März 2015)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Schweizerische Zivilprozessordnung (Zivilprozessordnung,
-ZPO) vom 19. Dezember 20081) und Artikel 87 und 89 der Verfassung des
+ZPO) vom 19. Dezember 2008 1) und Artikel 87 und 89 der Verfassung des
 Kantons Solothurn (KV) vom 8. Juni 1986 2)
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
 22. Dezember 2009 (RRB Nr. 2009/2466)
@@ -58,17 +58,18 @@ BGS 111.1.
 SR 272.
 BGS 125.12.
 
-GS 105
+GS 105, 61
 
 1
 
 221.2
+2
+
 Die sachliche Zuständigkeit richtet sich nach dem Gesetz über die Gerichtsorganisation1).
 3
 Das Richteramt Solothurn-Lebern beurteilt unabhängig vom Streitwert
 erstinstanzlich zivilrechtliche Ansprüche gegen den Kanton Solothurn (Art.
 10 Abs. 1 Bst. d ZPO).
-2
 
 3. Verfahrensrechtliche Bestimmungen
 § 4
@@ -90,11 +91,11 @@ die Friedensrichterin führt selbst Protokoll.
 3
 Sie stellen die Bescheinigung über die Rechtskraft eines Urteils aus.
 § 6
-3. Summarisches Verfahren2)
+3. Summarisches Verfahren 2)
 1
 In folgenden Fällen gilt das summarische Verfahren gemäss ZPO:
 a)
-Schweizerisches Zivilgesetzbuch (ZGB) 3):
+Schweizerisches Zivilgesetzbuch (ZGB)3):
 1.
 Losbildung bei der Erbteilung (Art. 611 Abs. 2);
 2.
@@ -118,8 +119,8 @@ Anordnung der Untersuchung des Tieres bei Gewährsmängeln
 (Art. 202 Abs. 1);
 3.
 Feststellung des Tatbestandes und Anordnung betreffend den
-Verkauf bei Bemängelung übersandter Sachen (Art. 204
-Abs. 2 und 3);
+Verkauf bei Bemängelung übersandter Sachen (Art. 204 Abs. 2
+und 3);
 4.
 Ermächtigung eines Ehegatten oder eines Partners bzw. einer
 Partnerin zur Wohnungskündigung (Art. 266m Abs. 2 und 3);
@@ -153,7 +154,7 @@ bis 988, 1072 bis 1080, 1098, 1143 Ziff. 19).
 § 7
 4. Instruktionsrichter und Instruktionsrichterinnen
 1
-Vorsitz hat der Instruktionsrichter oder die Instruktionsrichterin. In Verfahren vor dem Obergericht gilt § 34 des Gesetzes über die Gerichtsorganisation (GO)1).
+Vorsitz hat der Instruktionsrichter oder die Instruktionsrichterin. In Verfahren vor dem Obergericht gilt § 34 des Gesetzes über die Gerichtsorganisation (GO)2).
 2
 Er oder sie leitet den Schriftenwechsel, bereitet das Verfahren vor und
 entscheidet in den folgenden Fällen:
@@ -187,7 +188,7 @@ zuständig, entscheidet der Instruktionsrichter oder die Instruktionsrichterin.
 In Angelegenheiten, in welchen die ZPO ein Schlichtungsverfahren vorsieht, ist die entsprechende Schlichtungsbehörde für die Gewährung und
 den Entzug der unentgeltlichen Rechtspflege auch vor Eintritt der Rechtshängigkeit zuständig.
 
-1)
+2)
 
 BGS 125.12.
 
@@ -232,7 +233,8 @@ e) Nachzahlungspflicht / Verfahren
 1
 Die Partei, der die unentgeltliche Rechtspflege gewährt wurde, ist gegenüber dem unentgeltlichen Rechtsbeistand und gegenüber dem Staat unter
 der Voraussetzung von Artikel 123 ZPO zur Nachzahlung verpflichtet. Das
-Gericht weist im Urteil auf diese Nachzahlungspflicht hin und stellt das Urteilsdispositiv dem zuständigen Departement zu.
+Gericht weist im Urteil auf diese Nachzahlungspflicht hin und stellt das
+Urteilsdispositiv dem zuständigen Departement zu.
 2
 Das zuständige Departement macht die Forderung des Staates auf Nachzahlung mittels Verfügung geltend. Gegen die Verfügung kann innert 10
 Tagen seit Zustellung Beschwerde beim Verwaltungsgericht eingereicht
@@ -249,15 +251,15 @@ die vorstehenden Bestimmungen zur unentgeltlichen Rechtspflege sinngemäss.
 BGS 615.11.
 
 221.2
+2
+
 Der Gemeinderat macht die Forderung der Gemeinde auf Nachzahlung
-mittels Verfügung geltend. Gegen die Verfügung kann innert 10 Tagen
-seit Zustellung Beschwerde beim Verwaltungsgericht eingereicht werden.
+mittels Verfügung geltend. Gegen die Verfügung kann innert 10 Tagen seit
+Zustellung Beschwerde beim Verwaltungsgericht eingereicht werden.
 3
 Die sich aus der unentgeltlichen Rechtspflege ergebenden Kosten trägt
 die Gemeinde, soweit sie in Verfahren vor dem Friedensrichter oder der
 Friedensrichterin anfallen.
-2
-
 § 14
 6. Unentgeltliche Mediation
 1
@@ -334,12 +336,12 @@ Der Verkehr mit dem Bundesrat, mit Regierungen anderer Kantone oder
 fremder Staaten wird, vorbehältlich besonderer Staatsverträge, durch den
 Regierungsrat vermittelt.
 § 22
-7. Zeitbestimmungen
+7. Sonntage und Feiertage*
 1
-An Sonntagen und an staatlich anerkannten Feiertagen sollen keine Verhandlungen stattfinden.
+An Sonntagen und an vom Bundesrecht oder vom kantonalen Recht anerkannten Feiertagen sollen keine Verhandlungen stattfinden.*
 2
-Für die Fristbestimmung gemäss Artikel 142 ZPO sind der Pfingstmontag,
-der 1. Mai, Fronleichnam, Mariä Himmelfahrt und Allerheiligen den staatlich anerkannten Feiertagen gleichgestellt.
+Für die Fristbestimmung gemäss Artikel 142 ZPO gelten als vom kantonalen Recht anerkannte Feiertage: Neujahr, der 2. Januar, Karfreitag, der Ostermontag, Auffahrt, der Pfingstmontag, der 1. Mai, Fronleichnam, Mariä
+Himmelfahrt, Allerheiligen, der 25. und der 26. Dezember.*
 § 23
 8. Pilotprojekte
 1
@@ -370,7 +372,7 @@ SR 291.
 1
 Folgende Erlasse werden aufgehoben:
 a)
-Zivilprozessordnung vom 11. September 19661);
+Zivilprozessordnung vom 11. September 1966 1);
 b)
 Gesetz über die Arbeitsgerichte vom 20. Mai 19732);
 c)
@@ -384,7 +386,7 @@ Gesetz betreffend den Beitritt des Kantons Solothurn zum Konkordat über die Bef
 für die Prozesskosten vom 10. Dezember 19015);
 f)
 Beschluss vom 20. Mai 1979 betreffend Beitritt zum Konkordat über
-die Vollstreckung von Zivilurteilen 6);
+die Vollstreckung von Zivilurteilen6);
 g)
 Beschluss vom 24. September 1972 betreffend Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung
 öffentlich-rechtlicher Ansprüche7);
@@ -449,14 +451,28 @@ GS 85, 939 (BGS 232.51).
 Beschluss
 27.08.2011
 
-8
-
 Inkrafttreten
 01.01.2012
+
+12.11.2014
+
+01.03.2015
 
 Element
 § 6 Abs. 1, a),
 5.
+§ 22
+
+12.11.2014
+12.11.2014
+
+01.03.2015
+01.03.2015
+
+§ 22 Abs. 1
+§ 22 Abs. 2
+
+8
 
 Änderung
 aufgehoben
@@ -464,11 +480,19 @@ aufgehoben
 GS Fundstelle
 GS 2011, 19
 
+Sachüberschrift GS 2014, 63
+geändert
+geändert
+GS 2014, 63
+geändert
+GS 2014, 63
+
 221.2
 * Änderungstabelle - Nach Artikel
 Element
 § 6 Abs. 1, a),
 5.
+§ 22
 
 Beschluss
 27.08.2011
@@ -481,5 +505,25 @@ aufgehoben
 
 GS Fundstelle
 GS 2011, 19
+
+12.11.2014
+
+01.03.2015
+
+§ 22 Abs. 1
+§ 22 Abs. 2
+
+12.11.2014
+12.11.2014
+
+01.03.2015
+01.03.2015
+
+Sachüberschrift GS 2014, 63
+geändert
+geändert
+GS 2014, 63
+geändert
+GS 2014, 63
 
 9
