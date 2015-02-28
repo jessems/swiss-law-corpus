@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "831.917"
 title: "Organisationsreglement der SVA Aargau"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/6192/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/6193/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1639"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 831.917
 
 Organisationsreglement der SVA Aargau *
-Vom 4. Juni 2013 (Stand 1. Juni 2014)
+Vom 4. Juni 2013 (Stand 1. März 2015)
 
 Die Verwaltungskommission der SVA Aargau,
 gestützt auf § 6 des Einführungsgesetzes zu den Bundesgesetzen über die Altersund Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG)
@@ -53,15 +53,13 @@ AGS 2013/4-7
 1
 
 831.917
-e)
-
-die Wahl der Revisionsstelle für die SVA Aargau und die Arbeitgeberkontrolle,
+e) * die Wahl der Revisionsstelle für die SVA Aargau und die Arbeitgeberkontrolle; die Revisionsstelle ist periodisch auszuschreiben,
 f)
 die Festsetzung der Verwaltungskostenbeiträge,
 g)
 die Festsetzung der Vergütungen an die Gemeinden,
-h)
-die Verabschiedung der Jahresrechnung und des Jahresberichts.
+h) * die Verabschiedung der Jahresrechnung und des Jahresberichts,
+hbis) * der Ausweis der Vergütungen der Verwaltungskommission und der Geschäftsleitung im Jahresbericht gemäss PCG-Richtlinien.
 2
 Im Weiteren nimmt sie folgende Aufgaben wahr: Sie
 a)
@@ -108,7 +106,6 @@ Verkauf von Beteiligungen sowie für die Auslagerung von Aufgaben,
 q)
 nennt die zur Vertretung der SVA Aargau berechtigten Personen und erlässt
 ein Unterschriftenreglement,
-
 2
 
 831.917
@@ -132,7 +129,6 @@ Im Bereich des Vollzugs des Bundesrechts steht der Verwaltungskommission kein
 materielles Weisungsrecht zu.
 § 3
 Sitzungen
-1
 Die Präsidentin oder der Präsident führt den Vorsitz.
 2
 Die oder der Vorsitzende kann in begründeten Fällen die telefonische Teilnahme
@@ -149,6 +145,8 @@ der Behandlung von Budget und Jahresrechnung teil, ausserdem bei anderen Geschä
 Die oder der Vorsitzende kann Fachpersonen zu den Sitzungen einladen. Diese
 können fachliche Stellungnahmen abgeben und Fragen der Verwaltungskommission
 beantworten.
+1
+
 § 4
 Einberufung
 1
@@ -310,19 +308,18 @@ bezeichnet eine Stellvertreterin oder einen Stellvertreter unter Vorbehalt der
 Genehmigung durch die Verwaltungskommission,
 d) * ernennt die Mitglieder der Geschäftsleitung und beruft sie ab unter Vorbehalt
 der Genehmigung durch die Verwaltungskommission,
+
+6
+
+831.917
 e) * beaufsichtigt die Aufgabenerfüllung der Mitglieder der Geschäftsleitung und
 verantwortet die Zielvereinbarungen und die jährliche Beurteilung auf Basis
 der Unternehmensziele,
 f) * kann eine erweiterte Geschäftsleitung bilden,
 g) * entscheidet über die Einreichung von Strafanzeigen.
-6
-
-831.917
 h) * …
-Sie oder er kann Aufgaben im Rahmen des vorliegenden Reglements an die Mitglieder der Geschäftsleitung delegieren. Vorbehalten bleiben unübertragbare Aufgaben gemäss Bundesgesetzgebung.
-
 3
-
+Sie oder er kann Aufgaben im Rahmen des vorliegenden Reglements an die Mitglieder der Geschäftsleitung delegieren. Vorbehalten bleiben unübertragbare Aufgaben gemäss Bundesgesetzgebung.
 § 13
 Die Geschäftsleitung
 Die Direktorin oder der Direktor bildet zusammen mit den Bereichsleitenden die
@@ -495,6 +492,9 @@ Beschluss
 02.04.2014
 02.04.2014
 02.04.2014
+09.02.2015
+09.02.2015
+09.02.2015
 
 10
 
@@ -528,6 +528,9 @@ Inkrafttreten
 01.06.2014
 01.06.2014
 01.06.2014
+01.03.2015
+01.03.2015
+01.03.2015
 
 Element
 Erlasstitel
@@ -559,6 +562,9 @@ Titel 3.
 § 16 Abs. 1, lit. cbis)
 § 16 Abs. 2, lit. bbis)
 § 16 Abs. 2, lit. c)
+§ 2 Abs. 1, lit. e)
+§ 2 Abs. 1, lit. h)
+§ 2 Abs. 1, lit. hbis)
 
 Änderung
 geändert
@@ -590,6 +596,9 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2015/3-2
@@ -621,6 +630,9 @@ AGS 2015/3-2
 AGS 2015/3-2
 AGS 2015/3-2
 AGS 2015/3-2
+AGS 2015/3-5
+AGS 2015/3-5
+AGS 2015/3-5
 
 831.917
 
@@ -630,6 +642,9 @@ Erlasstitel
 Ingress
 § 2 Abs. 1
 § 2 Abs. 1, lit. c)
+§ 2 Abs. 1, lit. e)
+§ 2 Abs. 1, lit. h)
+§ 2 Abs. 1, lit. hbis)
 § 2 Abs. 2, lit. b)
 § 2 Abs. 2, lit. dbis)
 § 2 Abs. 2, lit. g)
@@ -661,6 +676,9 @@ Beschluss
 02.04.2014
 02.04.2014
 02.04.2014
+09.02.2015
+09.02.2015
+09.02.2015
 02.04.2014
 02.04.2014
 02.04.2014
@@ -692,6 +710,9 @@ Inkrafttreten
 01.06.2014
 01.06.2014
 01.06.2014
+01.03.2015
+01.03.2015
+01.03.2015
 01.06.2014
 01.06.2014
 01.06.2014
@@ -724,6 +745,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 eingefügt
@@ -754,6 +778,9 @@ AGS 2015/3-2
 AGS 2015/3-2
 AGS 2015/3-2
 AGS 2015/3-2
+AGS 2015/3-5
+AGS 2015/3-5
+AGS 2015/3-5
 AGS 2015/3-2
 AGS 2015/3-2
 AGS 2015/3-2
