@@ -4,332 +4,186 @@ sr: "172.327.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/6_6_6"
 title: "Ordonnance du 20 novembre 1996 sur la Commission fédérale d'experts pour la sécurité biologique"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/6_6_6/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-6_6_6-20120601-fr-pdf-a.pdf"
-format: "pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/6_6_6/20150301/fr/xml/fedlex-data-admin-ch-eli-cc-1997-6_6_6-20150301-fr-xml-6.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur la Commission fédérale d’experts
-pour la sécurité biologique
-
 172.327.8
 
-du 20 novembre 1996 (Etat le 1 juin 2012)
+Ordonnance<br>sur la Commission fédérale d’experts <br>pour la sécurité biologique
+
+du 20 novembre 1996 (État le 1<sup>er</sup> mars 2015)
 
 Le Conseil fédéral suisse,
-vu l’art. 52 de la loi sur l’organisation de l’administration1,
+
+vu l’art. 22, al. 1, de la loi du 21 mars 2003 sur le génie génétique[^1],<br>vu l’art. 57*c*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^2],[^3]
+
 arrête:
 
-Section 1
+# Section 1 Statut et tâches
 
-Statut et tâches
+###### Art. 1 Principe
 
-Art. 1
+<sup>1</sup> La Commission fédérale d’experts pour la sécurité biologique (CFSB) est une commission consultative permanente au sens de l’art 8*a*, al. 2, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^4].[^5]
 
-Principe
+<sup>2</sup>
 
-1 La Commission fédérale d’experts pour la sécurité biologique (CFSB) est une
+Elle exerce ses activités dans le domaine du génie génétique et de la biotechnologie en vue d’assurer la protection de l’homme et de l’environnement, notamment celle:
 
-commission administrative permanente de la Confédération.
-2 Elle exerce ses activités dans le domaine du génie génétique et de la biotechnologie
+- a. de la population contre les maladies transmissibles;
+- b. de la santé des travailleurs;
+- c. des animaux et des plantes, de leurs biocénoses et de leurs biotopes ainsi que de la fertilité du sol.
 
-en vue d’assurer la protection de l’homme et de l’environnement, notamment celle:
-a.
+###### Art. 2 Fonction de conseil
 
-de la population contre les maladies transmissibles;
+<sup>1</sup>
 
-b.
+La CFSB conseille:
 
-de la santé des travailleurs;
+- a. le Conseil fédéral et les services qui lui sont subordonnés en vue de l’élaboration de prescriptions, de directives et de recommandations;
+- b. les autorités fédérales et les autorités cantonales en vue de l’exécution de prescriptions fédérales.
 
-c.
+<sup>2</sup>
 
-des animaux et des plantes, de leurs biocénoses et de leurs biotopes ainsi que
-de la fertilité du sol.
+Elle donne notamment son avis sur les demandes d’autorisation pour:
 
-Art. 2
+- a. l’utilisation en milieu confiné d’organismes génétiquement modifiés, pathogènes ou exotiques;
+- b. les disséminations expérimentales d’organismes génétiquement modifiés, pathogènes ou exotiques;
+- c. la mise dans le commerce d’organismes génétiquement modifiés, pathogènes ou exotiques.[^6]
 
-Fonction de conseil
+###### Art. 3 Information
 
-1 La CFSB conseille:
+<sup>1</sup> …[^7]
 
-a.
+<sup>2</sup> La CFSB informe le public à intervalles réguliers sur des questions d’ordre général en relation avec son activité, notamment sur les nouvelles connaissances scientifiques et sur les besoins en matière de recherche.[^8]
 
-le Conseil fédéral et les services qui lui sont subordonnés en vue de l’élaboration de prescriptions, de directives et de recommandations;
+<sup>3</sup> Elle peut faire connaître au public son avis sur des demandes d’autorisation, toutefois seulement après que les autorités ont pris leur décision et pour autant qu’elles aient donné leur accord.
 
-b.
+# Section 2 Commission
 
-les autorités fédérales et les autorités cantonales en vue de l’exécution de
-prescriptions fédérales.
-
-2 Elle donne notamment son avis sur les demandes d’autorisation pour:
-
-a.
-
-l’utilisation en milieu confiné d’organismes génétiquement modifiés, pathogènes ou exotiques;
-
-RO 1997 6
-1
-[RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
-1990 3 art. 1er 1530 ch. II 1 1587 art. 1er, 1991 362, 1992 2 art. 1er 288 annexe ch. 2 510
-581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1er 5050 annexe
-ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63]. Voir actuellement «la LF du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration»
-(RS 172.010).
-
-1
-
-172.327.8
-
-Commissions extra-parlementaires
-
-b.
-
-les disséminations expérimentales d’organismes génétiquement modifiés,
-pathogènes ou exotiques;
-
-c.
-
-la mise dans le commerce d’organismes génétiquement modifiés, pathogènes
-ou exotiques.2
-
-Art. 3
-
-Information
-
-1 Chaque année, la CFSB remet un rapport de ses activités au Conseil fédéral.
-2 Elle informe le public, à intervalles réguliers et au moins tous les deux ans, sur des
-questions d’ordre général en relation avec son activité, notamment sur les nouvelles
-connaissances scientifiques et sur les besoins en matière de recherche.
-3 Elle peut faire connaître au public son avis sur des demandes d’autorisation, toute-
-
-fois seulement après que les autorités ont pris leur décision et pour autant qu’elles
-aient donné leur accord.
-
-Section 2
-
-Commission
-
-Art. 4
-
-Composition
+###### Art. 4 Composition
 
 La CFSB se compose d’experts n’appartenant pas à l’administration publique, qui:
-a.
 
-possèdent des connaissances spécifiques, notamment dans les domaines suivants:
-1. génie génétique et biotechnologie (p. ex. biologie moléculaire, microbiologie, génétique, biochimie),
-2. environnement (p. ex. écologie, botanique, zoologie, agronomie),
-3. santé (p. ex. pathologie, épidémiologie, hygiène, sciences vétérinaires,
-toxicologie), et
+- a.
+  possèdent des connaissances spécifiques, notamment dans les domaines suivants:
+  - 1. génie génétique et biotechnologie (p. ex. biologie moléculaire, microbiologie, génétique, biochimie),
+  - 2. environnement (p. ex. écologie, botanique, zoologie, agronomie),
+  - 3. santé (p. ex. pathologie, épidémiologie, hygiène, sciences vétérinaires, toxicologie), et
+- b.
+  représentent les divers intérêts en présence, notamment ceux:
+  - 1. des hautes écoles (enseignement et recherche),
+  - 2. des milieux économiques,
+  - 3. de l’agriculture et de la sylviculture,
+  - 4. des organisations de protection de l’environnement,
+  - 5. des organisations de défense des consommateurs.
 
-b.
+###### Art. 5[^9] Membres et présidence
 
-représentent les divers intérêts en présence, notamment ceux:
-1. des hautes écoles (enseignement et recherche),
-2. des milieux économiques,
-3. de l’agriculture et de la sylviculture,
-4. des organisations de protection de l’environnement,
-5. des organisations de défense des consommateurs.
+<sup>1</sup> La CFSB compte quinze membres.
 
-Art. 5
+<sup>2</sup> Le Conseil fédéral nomme les membres de la commission et choisit parmi eux le président et le vice-président.
 
-Membres et présidence
+###### Art. 6[^10]
 
-1 La CFSB compte seize membres. Ils sont nommés par le Conseil fédéral qui dési-
+# Section 3 Organisation
 
-gne parmi eux le président.
-2 La CFSB élit un de ses membres comme vice-président.
+###### Art. 7 Séances
 
-2
+<sup>1</sup> Avant fin octobre de chaque année, la CFSB fixe les dates de ses séances pour l’année suivante et les communique sur demande.
 
-2
+<sup>2</sup>
 
-Nouvelle teneur selon le ch. 1 de l’annexe 5 de l’O sur l’utilisation confinée du 9 mai
-2012, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+Le président convoque les membres aux séances de la CFSB. Il peut inviter d’autres personnes, en particulier:
 
-Commission fédérale d’experts pour la sécurité biologique
+- a. des représentants des autorités;
+- b. des experts externes à l’administration;
+- c. les personnes ayant présenté des demandes d’autorisation.
 
-Art. 6
+###### Art. 8 Préparation des dossiers et appel à des tiers[^11]
 
-172.327.8
+<sup>1</sup> La CFSB peut confier la préparation de dossiers à des comités, à des membres ou au secrétariat.
 
-Durée de fonction, période administrative, limite d’âge et indemnités
+<sup>2</sup> Lorsqu’elle ne dispose pas de connaissances spécifiques suffisantes sur des questions importantes, elle peut faire appel à des tiers, dans les limites du crédit annuel qui lui est alloué.[^12]
 
-La durée de fonction, la période administrative, la limite d’âge et les indemnités sont
-régis par l’ordonnance du 3 juin 19963 sur les commissions.
+###### Art. 9 Obligation de renseigner
 
-Section 3
+<sup>1</sup> Les autorités fédérales et cantonales qui s’occupent de sécurité biologique ont l’obligation de fournir à la CFSB tout renseignement nécessaire à l’exécution de son mandat.
 
-Organisation
+<sup>2</sup> Lorsque la CFSB estime nécessaire de connaître les lieux pour pouvoir se prononcer sur une demande d’autorisation, elle peut se rendre sur place ou demander à l’autorité chargée d’accorder les autorisations d’organiser une visite.
 
-Art. 7
+###### Art. 10 Avis
 
-Séances
+<sup>1</sup> La CFSB rédige un avis dûment motivé sur les requêtes qui lui sont présentées.
 
-1 Avant fin octobre de chaque année, la CFSB fixe les dates de ses séances pour
+<sup>2</sup> Lorsque les membres de la CFSB ne parviennent pas à formuler un avis commun sur des questions importantes, l’avis doit exposer les diverses opinions et leur motivation et donner la proportion des voix.
 
-l’année suivante et les communique sur demande.
-2 Le président convoque les membres aux séances de la CFSB. Il peut inviter d’au-
+<sup>3</sup> Les avis de la CFSB portent la signature du président et du secrétariat.
 
-tres personnes, en particulier:
-a.
+###### Art. 11 Décisions et droit de vote
 
-des représentants des autorités;
+<sup>1</sup> La CFSB prend ses décisions selon la volonté de la majorité des membres présents.
 
-b.
+<sup>2</sup> Le président vote avec les autres membres; s’il y a égalité, sa voix est prépondérante.
 
-des experts externes à l’administration;
+<sup>3</sup> Les personnes invitées et les représentants des autorités n’ont pas le droit de vote.
 
-c.
+###### Art. 12[^13] Secret de fonction
 
-les personnes ayant présenté des demandes d’autorisation.
+Tous les membres de la commission et toutes les personnes auxquelles la CFSB fait appel pour accomplir sa tâche sont tenus au secret de fonction, dans la mesure où ils n’ont pas été déliés expressément dudit secret par le Département fédéral de l’environnement, des transports, de l’énergie et de la communication.
 
-Art. 8
+###### Art. 13 Récusation obligatoire
 
-Comités, expertises
+<sup>1</sup>
 
-1 La CFSB peut confier la préparation de dossiers à des comités, à des membres ou
+Lorsque la CFSB prend position sur des tâches d’exécution, en particulier sur des demandes d’autorisation, ses membres doivent obligatoirement se récuser:
 
-au secrétariat.
-2 Lorsqu’elle ne dispose pas de connaissances spécifiques suffisantes pour l’appré-
+- a. s’ils ont un intérêt personnel dans le dossier en question;
+- b. s’ils représentent une des parties;
+- c. s’il est possible qu’ils soient pour toute autre raison, concernés par le dossier.
 
-ciation d’une demande d’autorisation, elle peut faire établir des expertises par des
-tiers, dans les limites du crédit annuel qui lui est alloué.
-Art. 9
+<sup>2</sup> S’il n’y a pas accord sur la récusation, le président transmet le dossier pour décision à l’autorité compétente en la matière.
 
-Obligation de renseigner
+<sup>3</sup> Sont réservées les dispositions sur la récusation en cas de procédure judiciaire.
 
-1 Les autorités fédérales et cantonales qui s’occupent de sécurité biologique ont
+###### Art. 14 Droit d’auteur
 
-l’obligation de fournir à la CFSB tout renseignement nécessaire à l’exécution de son
-mandat.
-2 Lorsque la CFSB estime nécessaire de connaître les lieux pour pouvoir se pronon-
+<sup>1</sup> Le Conseil fédéral ainsi que les services qui lui sont subordonnés sont autorisés, si l’intérêt des autorités l’exige, à utiliser les travaux réalisés par les membres de la CFSB dans le cadre des activités de cette dernière, même si ces travaux sont protégés par le droit d’auteur.
 
-cer sur une demande d’autorisation, elle peut se rendre sur place ou demander à
-l’autorité chargée d’accorder les autorisations d’organiser une visite.
-Art. 10
+<sup>2</sup> Le droit d’utilisation comprend la reproduction, la publication, la diffusion, la traduction dans les langues nationales et dans celles des organisations et réunions internationales, l’enregistrement sur support informatique de documents ou d’extraits de documents, ainsi que l’archivage sur microfilm.
 
-Avis
+<sup>3</sup> L’auteur du document ne peut faire valoir son droit à une indemnité supplémentaire que si son document est utilisé à des fins commerciales.
 
-1 La CFSB rédige un avis dûment motivé sur les requêtes qui lui sont présentées.
-2 Lorsque les membres de la CFSB ne parviennent pas à formuler un avis commun
+# Section 4 Secrétariat
 
-sur des questions importantes, l’avis doit exposer les diverses opinions et leur motivation et donner la proportion des voix.
-3 Les avis de la CFSB portent la signature du président et du secrétariat.
+###### Art. 15
 
-3
+<sup>1</sup> Le secrétariat est subordonné au président de la CFSB pour ce qui est de la matière spécifique, et à l’Office fédéral de l’environnement pour ce qui est de l’administration.[^14]
 
-RS 172.31
+<sup>2</sup> Le secrétariat accomplit les tâches administratives de la CFSB et assure les contacts et la collaboration avec les autorités concernées.
 
-3
+<sup>3</sup> Il encadre l’activité des membres de la CFSB conformément aux instructions du président.
 
-172.327.8
-Art. 11
-
-Commissions extra-parlementaires
-
-Décisions et droit de vote
-
-1 La CFSB prend ses décisions selon la volonté de la majorité des membres présents.
-2 Le président vote avec les autres membres; s’il y a égalité, sa voix est prépondé-
-
-rante.
-3 Les personnes invitées et les représentants des autorités n’ont pas le droit de vote.
-
-Art. 12
-
-Confidentialité
-
-1 Les membres de la CFSB et toutes les personnes auxquelles la CFSB fait appel
-
-pour accomplir sa tâche sont tenus au secret de fonction, sauf dans les cas où le
-Département fédéral de l’environnement, des transports, de l’énergie et de la communication4 les en libère expressément.
-2 Les débats de la CFSB, les dossiers et les documents sont confidentiels.
-3 Le secret de fonction et l’obligation de respecter le caractère confidentiel des tra-
-
-vaux s’appliquent aussi aux relations avec les milieux proches de la CFSB.
-Art. 13
-
-Récusation obligatoire
-
-1 Lorsque la CFSB prend position sur des tâches d’exécution, en particulier sur des
-
-demandes d’autorisation, ses membres doivent obligatoirement se récuser:
-a.
-
-s’ils ont un intérêt personnel dans le dossier en question;
-
-b.
-
-s’ils représentent une des parties;
-
-c.
-
-s’il est possible qu’ils soient pour toute autre raison, concernés par le dossier.
-
-2 S’il n’y a pas accord sur la récusation, le président transmet le dossier pour déci-
-
-sion à l’autorité compétente en la matière.
-3 Sont réservées les dispositions sur la récusation en cas de procédure judiciaire.
-
-Art. 14
-
-Droit d’auteur
-
-1 Le Conseil fédéral ainsi que les services qui lui sont subordonnés sont autorisés, si
-
-l’intérêt des autorités l’exige, à utiliser les travaux réalisés par les membres de la
-CFSB dans le cadre des activités de cette dernière, même si ces travaux sont protégés par le droit d’auteur.
-2 Le droit d’utilisation comprend la reproduction, la publication, la diffusion, la tra-
-
-duction dans les langues nationales et dans celles des organisations et réunions
-internationales, l’enregistrement sur support informatique de documents ou
-d’extraits de documents, ainsi que l’archivage sur microfilm.
-3 L’auteur du document ne peut faire valoir son droit à une indemnité supplémen-
-
-taire que si son document est utilisé à des fins commerciales.
-4
-
-4
-
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
-1998 sur les publications officielles (RS 170.512.1).
-
-Commission fédérale d’experts pour la sécurité biologique
-
-Section 4
-
-172.327.8
-
-Secrétariat
-
-Art. 15
-1 Sur le plan professionnel, le secrétariat est subordonné au président de la CFSB et,
-
-sur le plan administratif, à l’Office fédéral de l’environnement, des forêts et du paysage.
-2 Le secrétariat accomplit les tâches administratives de la CFSB et assure les con-
-
-tacts et la collaboration avec les autorités concernées.
-3 Il encadre l’activité des membres de la CFSB conformément aux instructions du
-
-président.
-4 Il rédige un procès-verbal de chaque séance et l’envoie aux membres de la CFSB
-
-ainsi qu’aux autorités intéressées.
-
-Section 5
-
-Entrée en vigueur
-
-Art. 16
-La présente ordonnance entre en vigueur le 1er janvier 1997.
-
-5
-
-172.327.8
-
-6
-
-Commissions extra-parlementaires
+<sup>4</sup> Il rédige un procès-verbal de chaque séance et l’envoie aux membres de la CFSB ainsi qu’aux autorités intéressées.
+
+# Section 5 Entrée en vigueur
+
+###### Art. 16
+
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1997.
+
+[^1]: RS 814.91
+[^2]: RS 172.010
+[^3]: Nouvelle teneur selon le ch. I 1 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
+[^4]: RS 172.010.1
+[^5]: Nouvelle teneur selon le ch. I 1 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
+[^6]: Nouvelle teneur selon le ch. 1 de l’annexe 5 de l’O sur l’utilisation confinée du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+[^7]: Abrogé par le ch. I 1 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, avec effet au 1er mars 2015 (RO 2015 427).
+[^8]: Nouvelle teneur selon le ch. I 1 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
+[^9]: Nouvelle teneur selon le ch. I 1 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
+[^10]: Abrogé par le ch. I 1 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, avec effet au 1er mars 2015 (RO 2015 427).
+[^11]: Nouvelle teneur selon le ch. I 1 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
+[^12]: Nouvelle teneur selon le ch. I 1 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
+[^13]: Nouvelle teneur selon le ch. I 1 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
+[^14]: Nouvelle teneur selon le ch. I 1 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
