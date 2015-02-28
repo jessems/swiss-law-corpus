@@ -4,8 +4,8 @@ sr: "451.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839"
 title: "Ordonnance du 1<sup>er</sup> mai 1996 sur la protection des sites marécageux d'une beauté particulière et d'importance nationale (Ordonnance sur les sites marécageux)"
 lang: "fr"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20081201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20081201-fr-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20150301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20150301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ particulière et d’importance nationale
 451.35
 
 (Ordonnance sur les sites marécageux)
-du 1er mai 1996 (Etat le 1er décembre 2008)
+du 1er mai 1996 (Etat le 1er mars 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 23b, al. 3, et 23c, al. 1, de la loi fédérale du 1er juillet 19661
 sur la protection de la nature et du paysage (LPN),
 arrête:
+
 Art. 1
 
 Inventaire fédéral
@@ -56,22 +57,17 @@ b.
 
 des exploitants, en particulier dans les domaines agricole et sylvicole;
 
-c.
-
-des bénéficiaires de concessions et d’autorisations pour des installations et
-constructions;
-
 RO 1996 1839
 1
 RS 451
 2
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
+de cette mod. dans tout le texte.
 3
-Nouvelle teneur selon le ch. I 5 de l’O du 15 janv. 2003 concernant la modification de la
-réglementation sur la consultation dans les ordonnances en matière de biotopes selon
-l’art. 18a LPN (RO 2003 249).
+Nouvelle teneur selon le ch. I 5 de l’O du 15 janv. 2003 concernant la mod. de la
+réglementation sur la consultation dans les O en matière de biotopes selon l’art. 18a LPN,
+en vigueur depuis le 1er fév. 2013 (RO 2003 249).
 4
 Nouvelle teneur selon le ch. II de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 4635).
@@ -79,9 +75,15 @@ Nouvelle teneur selon le ch. II de l’O du 19 sept. 2008, en vigueur depuis le 
 1
 
 451.35
-d.
 
 Protection de la nature et du paysage
+
+c.
+
+des bénéficiaires de concessions et d’autorisations pour des installations et
+constructions;
+
+d.
 
 des communes;
 
@@ -137,29 +139,28 @@ mesures de protection et d’entretien nécessaires pour atteindre les buts vis�
 protection.
 2 Ils veillent en particulier à ce que:
 
+a.
+
 5
 6
 
 2
 
-a.
-
 les plans et les prescriptions qui règlent le mode d’utilisation du sol au sens
 de la législation en matière d’aménagement du territoire soient conformes à
 la présente ordonnance;
+Nouvelle teneur selon le ch. II de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 4635).
+RS 451.1
+
+O sur les sites marécageux
+
+451.35
 
 b.
 
 les biotopes au sens de l’art. 18, al. 1bis LPN, qui se trouvent à l’intérieur
 d’un site marécageux soient désignés;
-
-Nouvelle teneur selon le ch. II de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008
-(RO 2008 4635).
-RS 451.1
-
-Ordonnance sur les sites marécageux
-
-451.35
 
 c.
 
@@ -212,7 +213,6 @@ Réparation des dommages
 
 Les cantons veillent à ce que les atteintes déjà portées à des objets soient réparées le
 mieux possible, chaque fois que l’occasion s’en présente.
-
 7
 8
 9
@@ -259,10 +259,7 @@ Art. 12
 
 Modification du droit en vigueur
 
-L’ordonnance du 24 janvier 199611 sur les contributions écologiques est modifiée
-comme suit:
-Art. 7, al. 3
-…
+…11
 Art. 1312
 Art. 14
 
@@ -277,12 +274,12 @@ La présente ordonnance entre en vigueur le 1er juillet 1996.
 4
 
 RS 451.1
-[RO 1996 1007 1842, 1997 2458, 1999 295 art. 6 let. b]
+La mod. peut être consultée au RO 1996 1839.
 Abrogé par le ch. I de l’O du 25 fév. 2004, avec effet au 1er mai 2004 (RO 2004 1833).
 
 451.35
 
-Ordonnance sur les sites marécageux
+O sur les sites marécageux
 
 Annexe 113
 (art. 1)
@@ -390,7 +387,7 @@ Révisions
 1996
 1996
 1996
-1966
+1996
 1996
 
 2007
@@ -410,8 +407,8 @@ Révisions
 2007
 2007
 
-Nouvelle teneur selon le ch. I al. 1 de l’O du 16 mai 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2655).
+Nouvelle teneur selon le ch. I al. 1 de l’O du 16 mai 2007 (RO 2007 2655). Mise à jour
+selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 433).
 
 5
 
@@ -567,6 +564,7 @@ Révisions
 1996
 
 2004
+2015
 
 1996
 1996
@@ -579,7 +577,7 @@ Révisions
 
 451.35
 
-Ordonnance sur les sites marécageux
+O sur les sites marécageux
 
 N° Localité
 
@@ -776,8 +774,6 @@ ZH
 
 Commune(s)
 
-Inscription
-
 Bubikon, Gossau,
 Grüningen, Hombrechtikon,
 Stäfa
@@ -803,6 +799,8 @@ AI, SG Altstätten, Oberriet, Rüte
 GR
 Poschiavo
 
+Inscription
+
 Révisions
 
 1996
@@ -823,7 +821,7 @@ Révisions
 
 451.35
 
-Ordonnance sur les sites marécageux
+O sur les sites marécageux
 
 Annexe 214
 (art. 2 et 4)
@@ -833,9 +831,12 @@ et d’importance nationale
 
 14
 
-Non publié au RO, le texte de cette annexe et de ses modifications ne figure pas dans le
-présent recueil (voir RO 2001 1894, 2004 1833, 2007 2655). Conformément à l’art. 2,
-al. 2, il peut être consulté à l’Office fédéral de l’environnement et auprès des cantons.
+Cette annexe et ses mod. ne sont pas publiées au RO (RO 2001 1894, 2004 1833,
+2007 2655, 2015 433). Conformément à l’art. 2, al. 2, elle peuvent être consultées
+gratuitement auprès de l’Office fédéral de l’environnement sous www.bafu.admin.ch >
+Thèmes > Zones protégées & inventaires des biotopes > Marais et sites marécageux >
+Sites marécageux > Descriptions des objets et auprès des services cantonaux
+responsables.
 
 9
 

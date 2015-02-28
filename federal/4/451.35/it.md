@@ -4,8 +4,8 @@ sr: "451.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839"
 title: "Ordinanza del 1° maggio 1996 sulla protezione delle zone palustri di particolare bellezza e di importanza nazionale (Ordinanza sulle zone palustri)"
 lang: "it"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20081201-it-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20150301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20150301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ di particolare bellezza e di importanza nazionale
 451.35
 
 (Ordinanza sulle zone palustri)
-del 1° maggio 1996 (Stato 1° dicembre 2008)
+del 1° maggio 1996 (Stato 1° marzo 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 23b capoverso 3 e 23c capoverso 1 della legge federale
 del 1° luglio 19661 sulla protezione della natura e del paesaggio (LPN),
 ordina:
+
 Art. 1
 
 Inventario federale
@@ -69,11 +70,11 @@ RS 451
 2
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
+mod. è tenuto conto in tutto il presente testo.
 3
 Nuovo testo giusta il n. I 5 dell’O del 15 gen. 2003 che modifica le disposizioni sulla
 consultazione delle pubblicazioni relative alle ordinanze sui biotopi conformemente
-all’art. 18a LPN (RU 2003 249).
+all’art. 18a LPN, in vigore dal 1° feb. 2003 (RU 2003 249).
 
 1
 
@@ -149,7 +150,7 @@ trovano all’interno di una zona palustre;
 c.
 
 la configurazione e l’utilizzazione ammissibili secondo l’articolo 23d capoverso 2 LPN non danneggino gli elementi caratteristici delle zone palustri;
-Nuovo testo giusta il n. II dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+Nuovo testo giusta il n. II dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4635).
 RS 451.1
 
@@ -250,10 +251,7 @@ Art. 12
 
 Modificazione del diritto previgente
 
-L’ordinanza del 24 gennaio 199610 sui contributi a fini ecologici è modificata come
-segue:
-Art. 7 cpv. 3
-…
+…10
 Art. 1311
 Art. 14
 
@@ -268,7 +266,7 @@ La presente ordinanza entra in vigore il 1° luglio 1996.
 4
 
 RS 451.1
-[RU 1996 1007 1842, 1997 2458, 1999 295 art. 6 lett. b]
+La mod. può essere consultata alla RU 1996 1839.
 Abrogato dal n. I dell’O del 25 feb. 2004, con effetto dal 1° mag. 2004 (RU 2004 1833).
 
 451.35
@@ -308,7 +306,6 @@ ZG, SZ
 22 Gamperfin
 25 Ibergeregg
 27 Les Pontins
-33 Les Gurles
 
 12
 
@@ -345,8 +342,7 @@ Interlaken, Oberried am
 Brienzersee, Schangnau
 OW, LU Alpnach, Entlebuch,
 Flühli, Giswil, Hasle,
-Sarnen, Schüpfheim,
-Schwarzenberg
+Sarnen, Schüpfheim, Schwarzenberg
 BE
 Châtelat, Saicourt
 BE
@@ -360,9 +356,6 @@ Alpthal, Einsiedeln, Ober
 iberg, Schwyz, Unteriberg
 BE
 Saint-Imier, Sonvilier
-FR
-Grangettes, Marsens,
-Maules, Riaz, Romanens
 
 Iscrizione
 
@@ -384,28 +377,31 @@ Revisioni
 1996
 1996
 1996
-1966
 1996
+1996
+
+2007
+
+1996
+
+1996
+1996
+1996
+1996
+1996
+
+2007
 
 2007
 
 1996
 
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-
 2007
+
 2001
-2007
-2007
 
-Nuovo testo giusta il n. I cpv. 1 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2655).
+Nuovo testo giusta il n. I cpv. 1 dell’O del 16 mag. 2007 (RU 2007 2655). Aggiornato dal
+n. I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 433).
 
 5
 
@@ -417,10 +413,11 @@ N. Località
 
 Cantoni
 
+33 Les Gurles
+
+FR
+
 35 La Chaux-d’Abel
-
-BE, JU
-
 37 Hirzel
 38 Rotmoos/Eriz
 39 Lac de Lussy
@@ -442,7 +439,9 @@ La Lécherette
 105 Unterägeri
 106 Wetzikon/Hinwil
 
-Le Noirmont, Les Bois,
+Grangettes, Marsens,
+Maules, Riaz, Romanens
+BE, JU Le Noirmont, Les Bois,
 Muriaux, Saint-Imier,
 Sonvilier
 ZH
@@ -508,30 +507,23 @@ Neuenberg
 SG
 163 Gurnigel/Gantrisch
 
-BE
-
-189 Lucomagno/Dötra
-204 Göscheneralp
-
-TI
-UR
-
 6
 
 Comuni
+
+BE
 
 Lauenen, Lenk
 Ebnat-Kappel, Gommiswald, Rieden, Wattwil
 Blumenstein, Guggisberg,
 Rüeggisberg, Rüschegg,
 Rüti bei Riggisberg
-Olivone
-Göschenen
 
 Iscrizione
 
 Revisioni
 
+1996
 1996
 1996
 1996
@@ -561,9 +553,8 @@ Revisioni
 1996
 
 2004
+2015
 
-1996
-1996
 1996
 1996
 1996
@@ -581,6 +572,12 @@ Cantoni
 
 Comuni
 
+189 Lucomagno/Dötra
+TI
+Olivone
+204 Göscheneralp
+UR
+Göschenen
 217 Alp Flix
 GR
 Sur
@@ -682,17 +679,13 @@ Poschiavo
 LU
 Escholzmatt, Flühli,
 Marbach
-378 Neeracher Ried
-ZH
-Dielsdorf, Hochfelden,
-Höri, Neerach, Niederglatt,
-Niederhasli, Stadel,
-Steinmaur
 
 Iscrizione
 
 Revisioni
 
+1996
+1996
 1996
 1996
 1996
@@ -738,22 +731,16 @@ Revisioni
 1996
 1996
 1996
-1996
 
 7
 
 451.35
 
-Protezione della natura e del paesaggio
-
 N. Località
 
-Cantoni
+378 Neeracher Ried
 
 385 Lützelsee
-
-ZH
-
 387 Gräppelen
 390 Bachsee
 391 Grosse Scheidegg
@@ -767,8 +754,19 @@ Passo del Bernina
 
 8
 
+Protezione della natura e del paesaggio
+
+Cantoni
+
+ZH
+
 Comuni
 
+Dielsdorf, Hochfelden,
+Höri, Neerach, Niederglatt,
+Niederhasli, Stadel,
+Steinmaur
+ZH
 Bubikon, Gossau,
 Grüningen,
 Hombrechtikon, Stäfa
@@ -799,6 +797,8 @@ Iscrizione
 Revisioni
 
 1996
+
+1996
 1996
 1996
 1996
@@ -825,10 +825,10 @@ e d’importanza nazionale
 
 13
 
-Il testo del presente allegato e le sue modifiche, non è pubblicato nè nella RU, nè nella RS
-(vedi RU 2001 1894, 2004 1833, 2007 2655). Conformemente all’art. 2 cpv. 2, può essere
-consultato presso l’Ufficio federale dell’ambiente (UFAM), 3003 Berna e presso i
-Cantoni.
+L’all. e le sue mod. non sono pubblicati nella RU (RU 2001 1894, 2004 1833,
+2007 2655 e 2015 433). Conformemente all’art. 2 cpv. 2 può essere consultato gratuitamente presso l’Ufficio federale dell’ambiente, indirizzo Internet:
+www.bafu.admin.ch/schutzgebiete-inventare/07845/08207/11538/index.html?lang=it, e
+presso i servizi cantonali competenti.
 
 9
 
