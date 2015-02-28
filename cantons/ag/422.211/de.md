@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.211"
 title: "Verordnung über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/4818/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/4820/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1326"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Berufs- und Weiterbildung (VBW)
-Vom 7. November 2007 (Stand 1. August 2014)
+Vom 7. November 2007 (Stand 1. März 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 3, 5 Abs. 3, 9 Abs. 3, 10 Abs. 1, 11 Abs. 3, 16 Abs. 2 und
@@ -119,7 +119,6 @@ Die Abteilung Berufsbildung und Mittelschule kann die Bewilligungen befristen
 oder mit Bedingungen oder Auflagen verbinden.
 § 9
 Aufsicht
-1
 Die Aufsicht wird namentlich wahrgenommen durch
 a)
 Betriebsbesuche,
@@ -131,6 +130,8 @@ d)
 Auswertung der Ergebnisse der Qualifikationsverfahren.
 2
 Die Anbietenden der Bildung in beruflicher Praxis haben dem Berufsbildungsinspektorat und den von diesem beigezogenen Fachpersonen die erforderlichen Auskünfte zu erteilen und den Besuch der Lernorte zuzulassen.
+1
+
 § 10
 Anordnung von qualitätssichernden Massnahmen
 1
@@ -162,7 +163,6 @@ Für die Bildung der Abteilungen ist die Anzahl Lernende in der zweiten Schulwoc
 Schuljahrs unverändert.
 § 13
 Informationsveranstaltungen
-1
 Die Abteilung Berufsbildung und Mittelschule kann Informationsveranstaltungen
 für Lehrpersonen der Grundbildung und der Vorbereitung auf die Grundbildung
 obligatorisch erklären.
@@ -171,6 +171,8 @@ Die Schulleitungen sind verpflichtet, ihre Lehrpersonen an obligatorisch erklär
 Veranstaltungen teilnehmen zu lassen.
 3
 Die Kosten für Organisation und Durchführung der obligatorisch erklärten Veranstaltungen trägt der Kanton.
+1
+
 § 14
 Mitsprache der Lernenden
 1
@@ -286,7 +288,6 @@ Lehrpersonenkonferenz
 Die Lehrpersonen jeder Berufsfachschule bilden eine Konferenz.
 2
 Das Organisationsstatut regelt Organisation, Aufgaben und Befugnisse der Lehrpersonenkonferenz sowie Art der Vertretung im Schulvorstand.
-
 1
 
 2.2.3. Schulübergreifende Sitzungen und Konferenzen
@@ -300,9 +301,9 @@ Die kantonale Lehrpersonenkonferenz kann zu berufsbildungspolitischen und berufs
 unterbreiteten Geschäfte und kann bei der Abteilung Berufsbildung und Mittelschule
 Anträge stellen.
 § 23 * Rektorenkonferenzen
+1
 Die Schulleitungen der öffentlichen Berufsfachschulen, der kantonalen Schule für
 Berufsbildung und der kantonalen Höheren Fachschulen bilden eine Rektorenkonferenz.
-1
 
 6
 
@@ -545,8 +546,7 @@ a) * Aufnahme in einen Lehrgang zur eidgenössischen Berufsmaturität für geler
 b)
 Aufnahmeverfahren an die Schweizerische Bauschule
 Aarau (SBA)
-c)
-Aufnahmeverfahren für Brückenangebote
+c) * …
 d)
 Prüfungswiederholung
 e)
@@ -560,9 +560,10 @@ Validierung nicht formal erworbener Bildung
 i) * pro Diplomarbeit an der SBA.
 1
 
+§ 47 *
+
 Fr. 300.–
 Fr. 200.–
-Fr. 300.–
 Fr. 200.–
 Fr. 400.–
 Fr. 40.–
@@ -570,14 +571,7 @@ Fr. 40.–
 Fr. 300.–
 Fr. 1'500.–
 
-§ 47
-Rückzug der Anmeldung für Brückenangebote
-Erfolgt der Rückzug der Anmeldung vor Schulbeginn unter Beilage eines amtlich
-genehmigten Lehrvertrags oder einer Aufnahmebestätigung einer weiterführenden
-Schule, wird die Hälfte der Gebühr für das Aufnahmeverfahren in der Höhe von
-Fr. 150.– von der Kantonalen Schule für Berufsbildung zurück erstattet.
-
-1
+…
 
 § 48
 Auslagen
@@ -585,9 +579,6 @@ Berufslernende und Studierende haben die Auslagen, namentlich für Unterrichtsma
 Transportkosten, selber zu tragen.
 1
 
-12
-
-422.211
 4.2. Grundbildung und Vorbereitung auf die berufliche
 Grundbildung
 4.2.1. Pauschalbeitrag des Kantons
@@ -600,7 +591,11 @@ Bildungsstatistik des Bundesamts für Statistik abgestellt.
 2
 Die Erhebung der Anzahl Lernenden ohne Lehrvertrag erfolgt am Montag der
 zweiten Schulwoche. Massgebend ist der stipendienrechtliche Wohnsitz.
+12
+
+422.211
 3
+
 Die erhobene Anzahl Lernende ist für die Berechnung des Pauschalbeitrags des
 folgenden Jahrs massgebend.
 § 50 *
@@ -631,15 +626,11 @@ Die Pflichtlektionenpauschale wird bei Abteilungen mit 6–12 Lernenden um
 16–18 Lernenden um 50 % erhöht.
 3
 Der massgebende Zeitpunkt für die Abteilungsbildung bestimmt sich nach § 12.
-
-13
-
-422.211
 § 53
 Auszahlung
-1
 Die Auszahlung des Pauschalbeitrags für das Kalenderjahr erfolgt in der Regel in
 drei Teilbeträgen.
+1
 
 4.2.2. Kantonsbeitrag an aargauische Schulen für ausserkantonale
 Lernende
@@ -650,6 +641,9 @@ der Vorbereitung auf die berufliche Grundbildung an einer nach § 15 GBW bezeich
 
 1
 
+13
+
+422.211
 4.2.3. Gemeindenbeiträge
 § 55
 Wohnsitz und Lehrort
@@ -665,6 +659,7 @@ Werden ausserkantonale Lernende mit aargauischen Lehrverhältnissen weniger als
 die Hälfte eines Lehrjahrs im gleichen Betrieb beschäftigt, gilt der erste Beschäftigungsort als Lehrort.
 § 56
 Rechnungsstellung im Allgemeinen
+1
 Die Gemeindebeiträge werden für das ganze Schuljahr in Rechnung gestellt. Bei
 Schulaustritt im ersten Semester wird den Gemeinden der Beitrag für das zweite
 Semester zurückerstattet.
@@ -673,29 +668,27 @@ Massgebender Stichtag für die Bestimmung der Wohnsitzgemeinde ist der Montag
 der zweiten Schulwoche.
 3
 Die Gemeindebeiträge werden drei Monate nach Schulbeginn zur Zahlung fällig.
-1
-
 § 57
 Rechnungsstellung durch die kantonale Schule für Berufsbildung
 Die Gemeindebeiträge werden für jedes Semester in Rechnung gestellt.
-
-1
-
-14
-
-422.211
 2
-
 Massgebender Stichtag für die Bestimmung der Wohnsitzgemeinde ist der Montag
 der zweiten Schulwoche jedes Semesters.
 3
 Die Gemeindebeiträge werden drei Monate nach Semesterbeginn zur Zahlung
 fällig.
+1
+
 § 58
 Einsichtsrecht
 1
 Die Gemeinden sind befugt, Einsicht in die Voranschläge und Rechnungen der
 nach § 15 GBW bezeichneten Berufsfachschulen zu nehmen.
+
+14
+
+422.211
+
 § 59
 Erziehungsheime und Anstalten
 Erziehungsheime und Anstalten übernehmen für ihre Berufslernenden bei innerkantonalem Schulbesuch die Gemeindebeiträge der besuchten Schule und bei ausserkantonalem Schulbesuch die Beiträge gemäss den interkantonalen Vereinbarungen 1).
@@ -706,13 +699,12 @@ den Erziehungsheimen und Anstalten einen Pauschalbeitrag in der Höhe des Gemein
 
 § 60
 Kantonale Angebote
+1
 Der Gemeindebeitrag für kantonale Angebote berechnet sich nach § 49 Abs. 6 und
 7 GBW. Er beträgt per 30. Juni 2007 Fr. 4'821.–.
-1
 
 4.2.4. Lehrwerkstätten, überbetriebliche Kurse und vergleichbare
-Angebote, Kurse zur Bildung von
-Berufsbildungsverantwortlichen
+Angebote, Kurse zur Bildung von Berufsbildungsverantwortlichen
 § 61
 Lehrwerkstätten
 Die Höhe der Beiträge für nicht vom Kanton geführte Lehrwerkstätten im Kanton
@@ -1072,6 +1064,8 @@ Beschluss
 14.05.2014
 14.05.2014
 14.05.2014
+14.01.2015
+14.01.2015
 
 22
 
@@ -1118,6 +1112,8 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.03.2015
+01.03.2015
 
 Element
 § 23
@@ -1162,6 +1158,8 @@ Titel 4.2.6.
 § 69 Abs. 1, lit. a)
 § 69 Abs. 1, lit. b)
 § 69 Abs. 1, lit. c)
+§ 46 Abs. 1, lit. c)
+§ 47
 
 Änderung
 totalrevidiert
@@ -1203,6 +1201,8 @@ aufgehoben
 geändert
 aufgehoben
 geändert
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1250,6 +1250,8 @@ AGS 2014/3-18
 AGS 2014/3-18
 AGS 2014/3-18
 AGS 2014/3-18
+AGS 2015/1-6
+AGS 2015/1-6
 
 422.211
 
@@ -1268,8 +1270,10 @@ Element
 § 43 Abs. 2
 § 46
 § 46 Abs. 1, lit. a)
+§ 46 Abs. 1, lit. c)
 § 46 Abs. 1, lit. f)
 § 46 Abs. 1, lit. i)
+§ 47
 § 50
 § 55 Abs. 1
 § 55 Abs. 1bis
@@ -1312,8 +1316,10 @@ Beschluss
 19.05.2010
 19.05.2010
 14.05.2014
+14.01.2015
 07.11.2012
 07.11.2012
+14.01.2015
 19.05.2010
 19.05.2010
 14.05.2014
@@ -1356,8 +1362,10 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.08.2014
+01.03.2015
 01.01.2013
 01.01.2013
+01.03.2015
 01.08.2010
 01.08.2010
 01.08.2014
@@ -1400,8 +1408,10 @@ geändert
 aufgehoben
 totalrevidiert
 geändert
+aufgehoben
 geändert
 eingefügt
+aufgehoben
 aufgehoben
 geändert
 eingefügt
@@ -1444,8 +1454,10 @@ AGS 2014/3-18
 AGS 2010 S. 89
 AGS 2010 S. 89
 AGS 2014/3-18
+AGS 2015/1-6
 AGS 2012/7-29
 AGS 2012/7-29
+AGS 2015/1-6
 AGS 2010 S. 89
 AGS 2010 S. 89
 AGS 2014/3-18
