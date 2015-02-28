@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "310.41"
 title: "Verordnung über die direkte Bussenausfällung durch die Kantonspolizei und weitere Kontrollorgane"
 lang: "de"
-version: "2007-12-15"
-source: "https://gdb.ow.ch/api/de/texts_of_law/310.41/versions/801/show_as_json"
+version: "2015-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/310.41/versions/1711/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13656"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Verordnung<br>über die direkte Bussenausfällung durch die Kantonspolizei und weitere Kontrollorgane
 
-(kantonale Ordnungsbussenverordnung)
+(kantonale Ordnungsbussenverordnung, kOBV)
 
-vom 25.10.2007 (Stand 15.12.2007)
+vom 25.10.2007 (Stand 01.03.2015)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -51,27 +51,27 @@ beschliesst:
 - 1.3 Verrichten der Notdurft auf Strassen, Plätzen usw. (Art. 13 KStR)
 - 1.4 Öffentliches Aufführen in einer Sitte und Anstand grob verletzenden Weise (Art. 13 KStR)
 - 1.5 Öffentliches Aufführen in einer Ruhe und Ordnung grob verletzenden Weise im Rauschzustand (Art. 14 KStR)
-- 1.6 Missachten eines amtlichen Verbots (Art. 20 KStR) auf Anzeige des Berechtigten: Busse analog Anhang I der eidgenössischen Ordnungsbussenverordnung[^5]
+- 1.6 \* …
 
 <sup>2</sup> **Umwelt- und Naturschutz** (Busse in Fr.)
 
-- 2.1 Verbotenes Verbrennen von Abfällen im Freien (Art. 30c Abs. 2 Umweltschutzgesetz[^6] [USG])
-- 2.2 Widerhandlungen gegen die Pilzschutzvorschriften (Art. 7 Pilzschutzverordnung[^7]), soweit der oder die Fehlbare mit dem Einzug der widerrechtlich erlangten Pilze einverstanden ist, durch:
+- 2.1 Verbotenes Verbrennen von Abfällen im Freien (Art. 30c Abs. 2 Umweltschutzgesetz[^5] [USG])
+- 2.2 Widerhandlungen gegen die Pilzschutzvorschriften (Art. 7 Pilzschutzverordnung[^6]), soweit der oder die Fehlbare mit dem Einzug der widerrechtlich erlangten Pilze einverstanden ist, durch:
   -  Überschreiten der Höchstmenge bis 2 kg
   -  Überschreiten der Höchstmenge bis 4 kg
   -  Überschreiten der Höchstmenge bis 6 kg
   -  Sammeln von Pilzen an Schontagen
   -  Sammeln von Pilzen in Schutzgebieten
   -  Sammeln von geschützten Pilzen
-- 2.3 Vernichten oder Sammeln von unter Schutz gestellten Pflanzenarten bzw. Entfernen solcher Pflanzenarten aus ihrem Lebensraum (Art. 14 Naturschutzverordnung[^8] [NSV]), soweit der oder die Fehlbare mit dem Einzug der widerrechtlich erlangten Pflanzen einverstanden ist
-- 2.4 Missachten von markierten Wildruhezonen, Wildschutzzonen und Jagdbanngebieten (Art. 7 Jagdgesetz[^9] [JagdG]; Art. 34 NSV)
+- 2.3 Vernichten oder Sammeln von unter Schutz gestellten Pflanzenarten bzw. Entfernen solcher Pflanzenarten aus ihrem Lebensraum (Art. 14 Naturschutzverordnung[^7] [NSV]), soweit der oder die Fehlbare mit dem Einzug der widerrechtlich erlangten Pflanzen einverstanden ist
+- 2.4 Missachten von markierten Wildruhezonen, Wildschutzzonen und Jagdbanngebieten (Art. 7 Jagdgesetz[^8] [JagdG]; Art. 34 NSV)
 
 <sup>3</sup> **Jagd** (Busse in Fr.)
 
-- 3.1 Verweigern, Verhindern oder Verunmöglichen von Massnahmen (Art. 46 Abs. 1 Bst. k Jagdverordnung[^10] [JV])
+- 3.1 Verweigern, Verhindern oder Verunmöglichen von Massnahmen (Art. 46 Abs. 1 Bst. k Jagdverordnung[^9] [JV])
 - 3.2 Nichtmelden einer erfolglosen Nachsuche (Art. 46 Abs. 1 Bst. m JV)
 
-<sup>4</sup> **Fischerei** (Art. 5 Fischereigesetz[^11]; Busse in Fr.)
+<sup>4</sup> **Fischerei** (Art. 5 Fischereigesetz[^10]; Busse in Fr.)
 
 - 4.1 Einmaliges Fischen und Köderfischen in Schonrevieren und innerhalb von Fischereiverboten (NSV)
 - 4.2 Widerhandlungen gegen die Vorschriften über das Fangmindestmass
@@ -127,6 +127,10 @@ Ursprüngliche Fundstelle: OGS 2007, 68
 
 Ursprüngliches Inkrafttreten: 15. Dezember 2007
 
+geändert durch:
+
+- das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 52 und 2015, 3)
+
 OGS 2007, 68
 
 # Änderungstabelle - Nach Beschluss
@@ -134,21 +138,22 @@ OGS 2007, 68
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 25.10.2007 | 15.12.2007 | Erlass | Erstfassung | OGS 2007, 68 |
+| 04.12.2014 | 01.03.2015 | Art. 3 Abs. 1, 1.6 | aufgehoben | OGS 2014, 52 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.10.2007 | 15.12.2007 | Erstfassung | OGS 2007, 68 |
+| Art. 3 Abs. 1, 1.6 | 04.12.2014 | 01.03.2015 | aufgehoben | OGS 2014, 52 |
 
 [^1]: GDB 134.1
 [^2]: GDB 101.0
 [^3]: Der Anhang zur kantonalen Bussenverordnung wird aus technischen Gründen im Gesetzestext nach Art. 3 Abs. 1 aufgeführt
 [^4]: GDB 310.1
-[^5]: SR 741.031
-[^6]: SR 814.01
-[^7]: GDB 786.21
-[^8]: GDB 786.11
-[^9]: GDB 651.1
-[^10]: GDB 651.11
-[^11]: GDB 651.2
+[^5]: SR 814.01
+[^6]: GDB 786.21
+[^7]: GDB 786.11
+[^8]: GDB 651.1
+[^9]: GDB 651.11
+[^10]: GDB 651.2
