@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "242.25"
 title: "Verordnung über die Notariatsverwaltung"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/242.25-071.html"
+version: "2015-03-01"
+source: "https://zh.odat.ch/cc/242.25-088.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23165"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -88,11 +88,11 @@ Das Notariatsinspektorat ist Anstellungsbehörde bezüglich seiner eigenen Anges
 
 <sup>2</sup> Das Notariatsinspektorat kann den Notariaten im Rahmen der zur Verfügung stehenden Mittel die Anstellung von Personal ausserhalb des Stellenplans für das einzelne Notariat bewilligen.
 
-<sup>3</sup> Für die Gewährung von Zulagen gemäss §§ 25, 26 Abs. 1 bis 3 und 27 Personalverordnung[^8] ist das Einvernehmen mit dem Notariatsinspektorat erforderlich.
+<sup>3</sup> Für die Gewährung von Zulagen gemäss §§ 25, 26 Abs. 1–3 und 27 Personalverordnung[^8] ist das Einvernehmen mit dem Notariatsinspektorat erforderlich.
 
 ###### § 13 Erweiterte Befugnisse
 
-Das Notariatsinspektorat erteilt die erweiterten Befugnisse im Sinne von § 13ff. NotG[^3] an Mitarbeiterinnen und Mitarbeiter.
+Das Notariatsinspektorat erteilt die erweiterten Befugnisse im Sinne von § 13 ff. NotG[^3] an Mitarbeiterinnen und Mitarbeiter.
 
 ###### § 14 Aus- und Weiterbildung
 
@@ -162,9 +162,9 @@ Dem Notar oder der Notarin obliegt die Führung des Amtes. Er oder sie erfüllt 
 
 # VII. Notariatsinspektorat
 
-###### § 28 Notariatsinspektoren
+###### § 28[^10] Geschäftsleitung
 
-Dem Notariatsinspektorat stehen ein oder mehrere Notariatsinspektoren oder -inspektorinnen vor. Stehen mehrere Inspektoren oder Inspektorinnen im Amt, betraut die Verwaltungskommission einen oder eine von ihnen mit der Geschäftsleitung.
+Dem Notariatsinspektorat steht ein Geschäftsleiter oder eine Geschäftsleiterin vor. Die Stellvertretung wird von einem Notariatsinspektor oder von einer Notariatsinspektorin ausgeübt. Bei mehreren bestimmt die Verwaltungskommission die Stellvertretung.
 
 ###### § 29 Aufsicht
 
@@ -186,7 +186,7 @@ Das Notariatsinspektorat erstattet der Verwaltungskommission jährlich Bericht �
 
 ###### § 32 Bestellung
 
-<sup>1</sup> Dem Notariatsinspektorat ist eine erweiterte Geschäftsleitung beigegeben. Sie besteht aus den Notariatsinspektoren oder -inspektorinnen sowie aus fünf Notaren oder Notarinnen. Der geschäftsleitende Notariatsinspektor oder die geschäftsleitende Notariatsinspektorin führt den Vorsitz.
+<sup>1</sup> Dem Notariatsinspektorat ist eine erweiterte Geschäftsleitung beigegeben. Sie besteht aus dem Geschäftsleiter oder der Geschäftsleiterin des Notariatsinspektorates und dessen bzw. deren Stellvertretung sowie aus fünf Notaren oder Notarinnen. Weitere Notariatsinspektoren oder -innen nehmen an Sitzungen mit beratender Stimme teil. Der Geschäftsleiter oder die Geschäftsleiterin führt den Vorsitz.[^10]
 
 <sup>2</sup> Die fünf Notare oder Notarinnen werden von der Verwaltungskommission auf eine Amtsdauer von zwei Jahren gewählt. Eine zweimalige Wiederwahl ist zulässig.
 
@@ -198,9 +198,9 @@ Das Sekretariat der erweiterten Geschäftsleitung wird vom Notariatsinspektorat 
 
 ###### § 34 Beschlussfassung
 
-<sup>1</sup> Die erweiterte Geschäftsleitung ist beschlussfähig, wenn drei Notare oder Notarinnen und ein Notariatsinspektor oder eine Notariatsinspektorin anwesend sind. Die Beschlüsse werden mit einfacher Mehrheit der Stimmen der anwesenden Mitglieder gefasst.
+<sup>1</sup> Die erweiterte Geschäftsleitung ist beschlussfähig, wenn drei Notare oder Notarinnen und der Geschäftsleiter oder die Geschäftsleiterin des Notariatsinspektorates oder dessen bzw. deren Stellvertretung anwesend sind. Die Beschlüsse werden mit einfacher Mehrheit der Stimmen der anwesenden Mitglieder gefasst.[^10]
 
-<sup>2</sup> Kommt ein Beschluss nicht einstimmig zu Stande, können zwei Mitglieder der erweiterten Geschäftsleitung verlangen, dass das Geschäft der Verwaltungskommission zum Entscheid unterbreitet wird.
+<sup>2</sup> Kommt ein Beschluss nicht einstimmig zustande, können zwei Mitglieder der erweiterten Geschäftsleitung verlangen, dass das Geschäft der Verwaltungskommission zum Entscheid unterbreitet wird.
 
 ###### § 35 Einberufung
 
@@ -238,3 +238,4 @@ Der erweiterten Geschäftsleitung obliegen:
 [^7]: LS 212.51.
 [^8]: LS 177.11.
 [^9]: LS 177.10.
+[^10]: Fassung gemäss B vom 3. Dezember 2014 (OS 70, 7; ABl 2014-12-12). In Kraft seit 1. März 2015.
