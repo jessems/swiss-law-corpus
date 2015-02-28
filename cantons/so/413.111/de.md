@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "413.111"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/80358/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/80359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16242"
 format: "pdf"
 ---
 
 413.111
 Volksschulgesetz
-Vom 14. September 1969 (Stand 1. August 2014)
+Vom 14. September 1969 (Stand 1. März 2015)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 47 der Kantonsverfassung vom 23. Oktober 1887
@@ -1489,10 +1489,25 @@ Februar 2013*
 1
 Die Schulträger, welche 2013/2014 ein fakultatives zwölftes Schuljahr geführt haben, dürfen ein solches auch noch in den Schuljahren 2014/2015
 und 2015/2016 anbieten.
+
+27
+
+413.111
+7.7. Übergangsbestimmungen zur Teilrevision vom
+30. November 2014*
+§ 104* Beitragsprozentsatz des Kantons an die ermittelten Schülerpauschalen für die ersten Vollzugsjahre
+1
+Der Kantonsrat legt auf den Inkraftsetzungszeitpunkt des Gesetzes über
+den Finanz- und Lastenausgleich der Einwohnergemeinden (Finanz- und
+Lastenausgleichsgesetz, FILAG EG) vom 30. November 20141) den Beitragsprozentsatz nach § 47bis Absatz 4 für die ersten vier Vollzugsjahre fest.
 Inkrafttreten am 15. April 1970.
 § 53 Absatz 2 am 16. September 1969.
 
-27
+1)
+
+28
+
+BGS 131.73.
 
 413.111
 * Änderungstabelle - Nach Beschluss
@@ -1618,12 +1633,14 @@ Titel 5.3.
 24.04.2005
 24.04.2005
 24.04.2005
+24.04.2005
 
 01.01.2005
 01.01.2005
 01.01.2005
 01.01.2005
 01.01.2005
+01.08.2006
 01.08.2006
 01.08.2006
 01.08.2006
@@ -1648,8 +1665,7 @@ Titel 5.3.
 § 13 Abs. 1
 § 13bis
 § 19 Abs. 3
-
-28
+§ 19 Abs. 4
 
 Änderung
 aufgehoben
@@ -1701,13 +1717,15 @@ totalrevidiert
 geändert
 eingefügt
 geändert
+geändert
 
 GS Fundstelle
 -
 
+29
+
 413.111
 Beschluss
-24.04.2005
 24.04.2005
 24.04.2005
 24.04.2005
@@ -1762,8 +1780,9 @@ Beschluss
 26.11.2006
 26.11.2006
 
+30
+
 Inkrafttreten
-01.08.2006
 01.08.2006
 01.08.2006
 01.08.2006
@@ -1819,7 +1838,6 @@ Inkrafttreten
 01.01.2008
 
 Element
-§ 19 Abs. 4
 § 22
 § 23
 § 24
@@ -1875,7 +1893,6 @@ Titel 5.1.
 § 19 Abs. 1
 
 Änderung
-geändert
 totalrevidiert
 totalrevidiert
 aufgehoben
@@ -1933,8 +1950,6 @@ geändert
 GS Fundstelle
 GS 101, 227
 -
-
-29
 
 413.111
 Beschluss
@@ -2102,8 +2117,6 @@ Titel 7.2.
 § 24ter Abs. 1
 § 24ter Abs. 3
 
-30
-
 Änderung
 aufgehoben
 totalrevidiert
@@ -2192,6 +2205,8 @@ GS 102, 124
 GS 102, 124
 -
 
+31
+
 413.111
 Beschluss
 16.05.2007
@@ -2250,7 +2265,6 @@ Inkrafttreten
 29.10.2008
 29.10.2008
 29.10.2008
-29.10.2008
 
 01.01.2008
 01.01.2008
@@ -2303,7 +2317,8 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
-01.01.2009
+
+32
 
 Element
 § 24ter Abs. 3,
@@ -2359,7 +2374,6 @@ Titel 6.3.
 § 87bis
 § 87ter
 § 87quater
-§ 87quinquies
 
 Änderung
 geändert
@@ -2418,7 +2432,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
 
 GS 102, 124
 GS 102, 124
@@ -2441,16 +2454,16 @@ GS 102, 124
 GS 102, 124
 -
 
-31
-
 413.111
 Beschluss
+29.10.2008
 10.03.2010
 10.03.2010
 10.03.2010
 10.03.2010
 
 Inkrafttreten
+01.01.2009
 01.08.2012
 01.08.2012
 01.08.2012
@@ -2554,15 +2567,15 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 
-32
-
 Element
+§ 87quinquies
 § 3bis Abs. 1, a)
 § 18
 § 18bis
 § 19
 
 Änderung
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -2574,7 +2587,8 @@ geändert
 eingefügt
 § 19 Abs. 3
 geändert
-§ 19 Abs. 4bis
+bis
+§ 19 Abs. 4
 eingefügt
 § 19 Abs. 5
 aufgehoben
@@ -2591,8 +2605,7 @@ geändert
 geändert
 § 29 Abs. 1
 geändert
-quater
-§5
+§ 5quater
 eingefügt
 Titel 6.1.1.
 geändert
@@ -2615,9 +2628,11 @@ aufgehoben
 eingefügt
 § 79 Abs. 2
 aufgehoben
-§ 5bis Abs. 1
+bis
+§ 5 Abs. 1
 geändert
-§ 5ter Abs. 1
+ter
+§ 5 Abs. 1
 geändert
 § 10 Abs. 1
 geändert
@@ -2645,7 +2660,9 @@ aufgehoben
 geändert
 § 37bis Abs. 2
 geändert
-§ 37quater Abs. 1 geändert
+quater
+§ 37
+Abs. 1 geändert
 § 48
 Sachüberschrift
 geändert
@@ -2705,6 +2722,8 @@ GS 2012, 5
 GS 2012, 5
 GS 2012, 5
 GS 2012, 5
+
+33
 
 413.111
 Beschluss
@@ -2825,7 +2844,6 @@ Titel 6.2.3.
 25.06.2014
 25.06.2014
 25.06.2014
-25.06.2014
 
 01.01.2014
 01.01.2014
@@ -2844,7 +2862,8 @@ Titel 6.2.3.
 01.08.2014
 01.08.2014
 01.08.2014
-01.08.2014
+
+34
 
 § 80 Abs. 1
 § 80 Abs. 3
@@ -2873,7 +2892,6 @@ Titel 7.6.
 § 36 Abs. 2, d)
 § 36bis Abs. 1
 § 36bis Abs. 2
-§ 36bis Abs. 3
 
 Änderung
 aufgehoben
@@ -2942,7 +2960,6 @@ eingefügt
 geändert
 geändert
 aufgehoben
-geändert
 
 GS 2012, 57
 GS 2012, 57
@@ -2958,7 +2975,6 @@ GS 2012, 57
 GS 2013, 7
 GS 2013, 7
 GS 2013, 7
-GS 2014, 27
 GS 2014, 27
 GS 2014, 27
 GS 2014, 27
@@ -2985,36 +3001,49 @@ GS 2012, 5
 GS 2012, 5
 GS 2012, 5
 GS 2012, 8
-
-33
 
 413.111
 Beschluss
 25.06.2014
 25.06.2014
 25.06.2014
-
-34
+25.06.2014
+30.11.2014
+30.11.2014
 
 Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2014
+01.03.2015
+01.03.2015
 
 Element
+§ 36bis Abs. 3
 § 36ter Abs. 1
 § 36ter Abs. 2
 § 36quater
+Titel 7.7.
+§ 104
 
 Änderung
+geändert
 aufgehoben
 geändert
+eingefügt
+eingefügt
 eingefügt
 
 GS Fundstelle
 GS 2014, 27
 GS 2014, 27
 GS 2014, 27
+GS 2014, 27
+GS 2014, 67
+GS 2014, 67
+
+35
 
 413.111
 * Änderungstabelle - Nach Artikel
@@ -3162,17 +3191,16 @@ Inkrafttreten
 § 19 Abs. 1
 § 19 Abs. 1
 § 19 Abs. 2
-§ 19 Abs. 2bis
 
 26.11.2006
 10.03.2010
 26.11.2006
-10.03.2010
 
 01.01.2008
 01.08.2012
 01.01.2008
-01.08.2012
+
+36
 
 Änderung
 totalrevidiert
@@ -3224,7 +3252,6 @@ geändert
 geändert
 geändert
 aufgehoben
-eingefügt
 
 GS Fundstelle
 GS 101, 227
@@ -3245,12 +3272,11 @@ GS 105, 49
 GS 105, 49
 GS 105, 49
 GS 105, 49
-GS 105, 49
-
-35
+-
 
 413.111
 Element
+§ 19 Abs. 2bis
 § 19 Abs. 3
 § 19 Abs. 3
 § 19 Abs. 4
@@ -3265,6 +3291,7 @@ Element
 § 21
 
 Beschluss
+10.03.2010
 24.04.2005
 10.03.2010
 24.04.2005
@@ -3279,6 +3306,7 @@ Beschluss
 10.03.2010
 
 Inkrafttreten
+01.08.2012
 01.08.2006
 01.08.2012
 01.08.2006
@@ -3291,6 +3319,63 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2012
+
+GS Fundstelle
+GS 105, 49
+GS 105, 49
+GS 102, 124
+GS 105, 49
+GS 105, 49
+GS 2012, 5
+GS 2012, 5
+GS 101, 227
+GS 102, 124
+GS 105, 49
+
+01.08.2012
+01.08.2012
+01.08.2006
+01.08.2006
+01.01.2005
+01.01.2008
+01.01.2008
+01.01.2005
+01.01.2008
+01.01.2008
+01.01.2008
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+totalrevidiert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+Sachüberschrift
+geändert
+aufgehoben
+geändert
+aufgehoben
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+totalrevidiert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 
 § 21
 § 21 Abs. 1
@@ -3356,64 +3441,6 @@ Titel 3.1.1.
 16.05.2007
 16.05.2007
 16.05.2007
-
-36
-
-GS Fundstelle
-GS 105, 49
-GS 102, 124
-GS 105, 49
-GS 105, 49
-GS 2012, 5
-GS 2012, 5
-GS 101, 227
-GS 102, 124
-GS 105, 49
-
-01.08.2012
-01.08.2012
-01.08.2006
-01.08.2006
-01.01.2005
-01.01.2008
-01.01.2008
-01.01.2005
-01.01.2008
-01.01.2008
-01.01.2008
-
-Änderung
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-Sachüberschrift
-geändert
-aufgehoben
-geändert
-aufgehoben
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-totalrevidiert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-
 25.01.2012
 
 01.01.2013
@@ -3505,6 +3532,8 @@ GS 2012, 5
 GS 2012, 5
 GS 2012, 5
 -
+
+37
 
 413.111
 Element
@@ -3605,7 +3634,6 @@ Titel 3.2.
 Titel 3.2.1.
 Titel 3.2.1.
 § 37
-§ 37
 
 26.11.2006
 24.01.2012
@@ -3639,7 +3667,6 @@ Titel 3.2.1.
 26.11.2006
 16.05.2007
 26.11.2006
-16.05.2007
 
 01.08.2011
 01.08.2012
@@ -3673,7 +3700,8 @@ Titel 3.2.1.
 01.08.2011
 01.01.2008
 01.08.2011
-01.01.2008
+
+38
 
 Änderung
 eingefügt
@@ -3729,7 +3757,6 @@ geändert
 geändert
 geändert
 totalrevidiert
-totalrevidiert
 
 GS Fundstelle
 GS 101, 227
@@ -3777,12 +3804,10 @@ GS 2014, 27
 GS 101, 227
 GS 101, 227
 GS 101, 227
--
-
-37
 
 413.111
 Element
+§ 37
 § 37 Abs. 1
 § 37bis
 § 37bis Abs. 2
@@ -3810,6 +3835,7 @@ Titel 3.2.2.
 § 48
 
 Beschluss
+16.05.2007
 24.01.2012
 16.05.2007
 24.01.2012
@@ -3837,6 +3863,7 @@ Beschluss
 24.01.2012
 
 Inkrafttreten
+01.01.2008
 01.08.2012
 01.01.2008
 01.08.2012
@@ -3944,9 +3971,8 @@ Titel 5.3.
 01.08.2001
 01.01.2005
 
-38
-
 Änderung
+totalrevidiert
 geändert
 eingefügt
 geändert
@@ -4015,6 +4041,8 @@ GS 2012, 5
 GS 2012, 5
 GS 2012, 5
 -
+
+39
 
 413.111
 Element
@@ -4147,7 +4175,6 @@ Titel 6.1.3.
 § 75
 Titel 6.1.4.
 § 76
-§ 77
 
 24.01.2012
 24.01.2012
@@ -4159,7 +4186,6 @@ Titel 6.1.4.
 03.11.2010
 03.11.2010
 29.10.2008
-24.04.2005
 24.04.2005
 24.04.2005
 24.04.2005
@@ -4183,7 +4209,8 @@ Titel 6.1.4.
 01.08.2006
 01.08.2006
 01.08.2006
-01.08.2006
+
+40
 
 Änderung
 aufgehoben
@@ -4232,7 +4259,6 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -4267,10 +4293,9 @@ GS 105, 218
 GS 105, 218
 -
 
-39
-
 413.111
 Element
+§ 77
 Titel 6.1.5.
 § 78
 § 78bis
@@ -4300,6 +4325,7 @@ Beschluss
 24.04.2005
 24.04.2005
 24.04.2005
+24.04.2005
 03.11.2010
 24.04.2005
 24.04.2005
@@ -4314,12 +4340,14 @@ Inkrafttreten
 01.08.2006
 01.08.2006
 01.08.2006
+01.08.2006
 01.01.1011
 01.08.2006
 01.08.2006
 01.08.2012
 
 Änderung
+aufgehoben
 geändert
 totalrevidiert
 eingefügt
@@ -4499,38 +4527,48 @@ eingefügt
 eingefügt
 eingefügt
 
-40
+GS 2012, 5
+GS 2012, 5
+GS 2012, 5
+GS 2012, 5
+GS 2012, 57
+GS 2012, 57
+GS 2012, 57
+GS 102, 124
+GS 102, 124
+GS 2012, 5
+GS 2012, 5
+GS 2012, 57
 
-GS 2012, 5
-GS 2012, 5
-GS 2012, 5
-GS 2012, 5
-GS 2012, 57
-GS 2012, 57
-GS 2012, 57
-GS 102, 124
-GS 102, 124
-GS 2012, 5
-GS 2012, 5
-GS 2012, 57
+41
 
 413.111
 Element
 § 101
 Titel 7.6.
 § 102
+Titel 7.7.
+§ 104
+
+42
 
 Beschluss
 04.09.2012
 27.02.2013
 27.02.2013
+30.11.2014
+30.11.2014
 
 Inkrafttreten
 01.01.2014
 01.08.2014
 01.08.2014
+01.03.2015
+01.03.2015
 
 Änderung
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4539,5 +4577,5 @@ GS Fundstelle
 GS 2012, 57
 GS 2013, 7
 GS 2013, 7
-
-41
+GS 2014, 67
+GS 2014, 67
