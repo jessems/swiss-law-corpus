@@ -4,8 +4,8 @@ sr: "191.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033"
 title: "Regolamento del servizio diplomatico e consolare svizzero, del 24 novembre 1967"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1994_2039_2033-20080101-it-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033/20150301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1994_2039_2033-20150301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,12 @@ del servizio diplomatico e consolare svizzero
 
 191.1
 
-del 24 novembre 1967 (Stato 1° gennaio 2008)
+del 24 novembre 1967 (Stato 1° marzo 2015)
 
 Il Consiglio federale svizzero,
 visto gli articoli 45bis e 102 numero 8 della Costituzione federale1,
 decreta:
+
 Art. 1
 Definizioni
 
@@ -66,8 +67,8 @@ RU 1967 2033
 1
 [RS 1 3]
 2
-Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione é stato tenuto conto in tutto il presente testo.
+Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997. Di detta mod. é
+stato tenuto conto in tutto il presente testo.
 
 1
 
@@ -92,10 +93,7 @@ Capisede e
 personale
 onorari
 
-1 Possono essere nominati capisede onorari cittadini svizzeri o, ecce-
-
-zionalmente, cittadini stranieri. La nomina è di competenza del Dipartimento federale degli affari esteri.3
-2 Il Dipartimento federale degli affari esteri può designare come viceconsoli onorari che non siano capisede dei cittadini svizzeri o, eccezionalmente, dei cittadini stranieri.
+1 e 2 ...3
 3 I capisede possono, d’intesa con il Dipartimento federale degli affari
 
 esteri, nominare personale onorario di cancelleria, svizzero o straniero.
@@ -118,27 +116,15 @@ rapporti diretti e ufficiali con le autorità centrali dello Stato accreditatari
 2 Tuttavia, nella misura in cui lo consentono gli usi dello Stato accre-
 
 ditatario e con l’approvazione della missione, le sedi possono comunicare con le autorità centrali.
+Art. 7
+Personale
+ausiliario
 
 3
 4
 5
 
 2
-
-Nuovo testo giusta il n. I dell’O del 6 set. 1978, in vigore dal 1° gen. 1979
-(RU 1978 1402).
-Nuovo testo giusta il n. I dell’O del 6 set. 1978, in vigore dal 1° gen. 1979
-(RU 1978 1402).
-Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione é stato tenuto conto in tutto il presente testo.
-
-Regolamento del servizio diplomatico e consolare svizzero
-
-191.1
-
-Art. 7
-Personale
-ausiliario
 
 Con l’autorizzazione del Dipartimento federale degli affari esteri, i
 capimissione o i capisede possono, tenuto conto delle leggi dello Stato
@@ -147,11 +133,21 @@ svizzera o straniera e porre fine ai loro rapporti di servizio. Mancando
 le disposizioni legali applicabili, il contratto di lavoro del personale
 ausiliario è disciplinato dalla legislazione svizzera.
 
+Abrogati dal n. II dell’O del 21 gen. 2015, con effetto dal 1° mar. 2015 (RU 2015 357).
+Nuovo testo giusta il n. I dell’O del 6 set. 1978, in vigore dal 1° gen. 1979
+(RU 1978 1402).
+Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997. Di detta mod. é
+stato tenuto conto in tutto il presente testo.
+
+Servizio diplomatico e consolare svizzero. R
+
+191.1
+
+Art. 8
 Agenti consolari
 
 1 Su proposta della rappresentanza competente, il Dipartimento federa-
 
-Art. 8
 le degli affari esteri può, esigendolo l’interesse del servizio e consentendovi lo Stato accreditatario, nominare degli agenti consolari per
 assistere i capimissione o i capisede nello svolgimento dei loro compiti. Gli agenti consolari non devono avere rapporti diretti con le autorità
 svizzere, nè con le autorità centrali dello Stato accreditatario.
@@ -184,6 +180,18 @@ loro funzioni.
 agenti consolari non sono affidate funzioni amministrative.
 Nondimeno, il Dipartimento federale degli affari esteri, su proposta
 della rappresentanza cui sono subordinati, può saltuariamente o durevolmente incaricarli di taluni compiti determinati.
+Art. 9
+
+Corrispondenti
+
+1 Ove occorra e con l’approvazione del Dipartimento federale degli
+
+affari esteri, le rappresentanze possono designare dei corrispondenti,
+preferibilmente scelti tra i cittadini svizzeri.
+2 Il corrispondente non esercita alcuna funzione ufficiale.
+3 Alle rappresentanze spetta di accettare le dimissioni di un corrispon-
+
+dente e, in ogni momento, di porre fine alla sua attività.
 
 6
 
@@ -196,17 +204,6 @@ Nuovo testo giusta il n. I dell’O del 6 set. 1978, in vigore dal 1° gen. 1979
 
 Relazioni diplomatiche e consolari
 
-Art. 9
-Corrispondenti
-
-1 Ove occorra e con l’approvazione del Dipartimento federale degli
-
-affari esteri, le rappresentanze possono designare dei corrispondenti,
-preferibilmente scelti tra i cittadini svizzeri.
-2 Il corrispondente non esercita alcuna funzione ufficiale.
-3 Alle rappresentanze spetta di accettare le dimissioni di un corrispon-
-
-dente e, in ogni momento, di porre fine alla sua attività.
 Art. 10
 Svizzeri
 dell’estero
@@ -241,28 +238,10 @@ Art. 12
 Obbligo di
 annunciarsi
 
-7
-8
-9
-
-4
-
 1 Il cittadino svizzero che intende prendere domicilio per oltre dodici
 mesi in una circoscrizione consolare deve annunciarsi, per l’immatricolazione, presso la rappresentanza competente. L’iscrizione del
 coniuge e dei figli minorenni di nazionalità svizzera che convivono
 con lui può essere chiesta dall’uno o dall’altro dei coniugi.9
-
-Nuovo testo giusta il n. I dell’O del 6 set. 1978, in vigore dal 1° gen. 1979
-(RU 1978 1402).
-Nuovo testo giusta il n. I dell’O del 6 set. 1978, in vigore dal 1° gen. 1979
-(RU 1978 1402).
-Nuovo testo giusta il n. I dell’O del 6 set. 1978, in vigore dal 1° gen. 1979
-(RU 1978 1402).
-
-Regolamento del servizio diplomatico e consolare svizzero
-
-191.1
-
 2 Ove circostanze particolari lo giustifichino, la rappresentanza può
 
 rinunciare all’immatricolazione previa approvazione del Dipartimento
@@ -270,6 +249,27 @@ federale degli affari esteri.10
 3 Il cittadino svizzero, che abbandona definitivamente la circoscrizione
 
 consolare, ne informa la rappresentanza presso la quale era stato iscritto.
+
+7
+8
+9
+10
+
+4
+
+Nuovo testo giusta il n. I dell’O del 6 set. 1978, in vigore dal 1° gen. 1979
+(RU 1978 1402).
+Nuovo testo giusta il n. I dell’O del 6 set. 1978, in vigore dal 1° gen. 1979
+(RU 1978 1402).
+Nuovo testo giusta il n. I dell’O del 6 set. 1978, in vigore dal 1° gen. 1979
+(RU 1978 1402).
+Nuovo testo giusta il n. I dell’O del 6 set. 1978, in vigore dal 1° gen. 1979
+(RU 1978 1402).
+
+Servizio diplomatico e consolare svizzero. R
+
+191.1
+
 Art. 1311
 Condizioni
 d’immatricolazione
@@ -290,10 +290,6 @@ registro d’immatricolazione.
 
 cia la sua partenza, oppure d’ufficio.
 3 Si procede segnatamente all’exmatricolazione:
-
-10
-11
-12
 
 a.
 
@@ -323,19 +319,6 @@ f.
 
 qualora l’immatricolato sia partito senza lasciare indirizzo.
 
-Nuovo testo giusta il n. I dell’O del 6 set. 1978, in vigore dal 1° gen. 1979
-(RU 1978 1402).
-Nuovo testo giusta il n. I dell’O del 6 set. 1978, in vigore dal 1° gen. 1979
-(RU 1978 1402).
-Abrogato dal n. I dell’O del 22 gen. 1975 (RU 1975 161). Nuovo testo giusta il n. I dell’O
-del 6 set. 1978, in vigore dal 1° gen. 1979 (RU 1978 1402).
-
-5
-
-191.1
-
-Relazioni diplomatiche e consolari
-
 Art. 1513
 Art. 16
 Tutela degli
@@ -351,6 +334,23 @@ agli interessati una protezione adeguata innanzi qualsiasi giurisdizione.
 2 Il Dipartimento federale degli affari esteri emana le istruzioni neces-
 
 sarie per la tutela degli interessi delle persone aventi la doppia nazionalità e delle persone giuridiche a carattere svizzero.
+11
+12
+13
+
+Nuovo testo giusta il n. I dell’O del 6 set. 1978, in vigore dal 1° gen. 1979
+(RU 1978 1402).
+Nuovo testo giusta il n. I dell’O del 6 set. 1978, in vigore dal 1° gen. 1979
+(RU 1978 1402).
+Abrogato dall’art. 99 cpv. 2 dell’O del 28 apr. 2004 sullo stato civile, con effetto dal
+1° lug. 2004 (RU 2004 2915).
+
+5
+
+191.1
+
+Relazioni diplomatiche e consolari
+
 3 Le rappresentanze, cui è noto che interessi svizzeri siano minacciati
 
 all’estero senza che gli aventi diritto, non essendo presenti o per qualsiasi altro motivo valido, possano difenderli, s’adoprano per tutelare
@@ -385,18 +385,6 @@ fiducia raccomandabili che si occupano di tali riscossioni.
 
 presentanze s’incaricano eccezionalmente di provvedere direttamente
 alle riscossioni.
-
-13
-
-6
-
-Abrogato dall’art. 99 cpv. 2 dell’O del 28 apr. 2004 sullo stato civile, con effetto dal
-1° lug. 2004 (RS 211.112.2).
-
-Regolamento del servizio diplomatico e consolare svizzero
-
-191.1
-
 Art. 19
 Depositi
 
@@ -418,6 +406,13 @@ dell’urgenza di tale provvedimento.
 
 conservati più di cinque anni, senza l’autorizzazione del Dipartimento
 federale degli affari esteri.
+
+6
+
+Servizio diplomatico e consolare svizzero. R
+
+191.1
+
 Art. 20
 Lettere di
 protezione
@@ -450,13 +445,6 @@ degli affari esteri dà le necessarie istruzioni alle missioni competenti.
 tutela degli interessi d’uno Stato straniero senza le istruzioni del Dipartimento federale degli affari esteri. Ove tuttavia il Dipartimento suddetto non possa essere consultato in tempo utile, il capomissione o il
 caposede può prendere, eccezionalmente e provvisoriamente, i provvedimenti idonei ad assicurare la tutela immediata di determinati
 interessi d’uno Stato, di cui la missione o la sede nello Stato accreditatario ha chiesto l’intervento. Sulle misure prese, il Dipartimento federale degli affari esteri dev’essere informato senza alcun indugio.
-
-7
-
-191.1
-
-Relazioni diplomatiche e consolari
-
 3 Se lo Stato accreditatario non vi si oppone, il Dipartimento federale
 
 degli affari esteri può eccezionalmente incaricare una rappresentanza
@@ -469,10 +457,22 @@ dei sigilli e
 delle firme
 ufficiali
 
+14
+
 1 Semprechè non sussista alcun dubbio circa l’autenticità dei sigilli e
 
 delle firme, le rappresentanze sono autorizzate a legalizzare i sigilli e
 le firme ufficiali apposte:
+
+Abrogati dall’art. 99 cpv. 2 dell’O del 28 apr. 2004 sullo stato civile, con effetto dal
+1° lug. 2004 (RU 2004 2915).
+
+7
+
+191.1
+
+Relazioni diplomatiche e consolari
+
 a.
 
 dalle autorità federali e cantonali;
@@ -512,21 +512,9 @@ Art. 28
 Legalizzazione
 di firme private
 
-14
-
-8
-
 1 Le rappresentanze sono autorizzate a legalizzare la firma dei cittadini
 
 svizzeri su documenti privati qualora:
-
-Abrogati dall’art. 99 cpv. 2 dell’O del 28 apr. 2004 sullo stato civile, con effetto dal
-1° lug. 2004 (RS 211.112.2).
-
-Regolamento del servizio diplomatico e consolare svizzero
-
-191.1
-
 a.
 
 la firma sia apposta in presenza di un funzionario della rappresentanza e non sussista alcun dubbio circa l’identità del firmatario:
@@ -548,7 +536,14 @@ Art. 29
 
 Certificati
 
+8
+
 Le rappresentanze sono autorizzate a rilasciare dei certificati concernenti fatti la cui esattezza è debitamente provata:
+
+Servizio diplomatico e consolare svizzero. R
+
+191.1
+
 a.
 
 a cittadini svizzeri e a persone giuridiche a carattere svizzero;
@@ -582,23 +577,12 @@ Art. 32
 Proprietà delle
 Confederazione
 
-15
-
 Gli archivi, i documenti e gli oggetti destinati ad essere ufficialmente
 usati dalle rappresentanze e dagli agenti consolari appartengono alla
 Confederazione. Il Dipartimento federale degli affari esteri emana le
 istruzioni concernenti la loro conservazione.
-
-Abrogato dal n. IV 8 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-
-9
-
-191.1
-
-Relazioni diplomatiche e consolari
-
 Art. 33
+
 Esecuzione
 
 Il Dipartimento federale degli affari esteri è incaricato di eseguire il
@@ -610,13 +594,22 @@ Entrata in vigore
 e abrogazione
 delle disposizioni anteriori
 
+15
 16
-
-10
 
 1 Il presente regolamento entra in vigore il 1° gennaio 1968.
 2 Alla stessa data è abrogato il regolamento consolare del 26 ottobre
 
 192316.
 
+Abrogato dal n. IV 8 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [CS 1 327; RU 1949 I 854, 1956 1229, 1957 323, 1963 726. RU 1965 157 art. 107].
+
+9
+
+191.1
+
+10
+
+Relazioni diplomatiche e consolari
