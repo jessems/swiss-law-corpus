@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2015-02-01"
-source: "https://www.lexfind.ch/tolv/181098/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/181099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. Februar 2015)
+vom 20. Dezember 2011 (Stand 1. März 2015)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -97,9 +97,11 @@ Bestimmung
 Erlass
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -107,19 +109,23 @@ nGS-Fundstelle
 47–55
 2015-013
 2015-036
+2015-048
 
 Erlassdatum
 20.12.2011
 09.09.2014
 09.12.2014
+27.01.2015
 
 Vollzugsbeginn
 01.01.2012
 01.09.2014
 01.02.2015
+01.03.2015
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -127,26 +133,30 @@ nGS-Fundstelle
 47–55
 2015-013
 2015-036
+2015-048
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 20.12.2011
 09.09.2014
 09.12.2014
+27.01.2015
 
 Vollzugsbeginn
 01.01.2012
 01.09.2014
 01.02.2015
+01.03.2015
 
 Bestimmung
 Erlass
 Anhang 1
 Anhang 1
+Anhang 1
 
 3
 
-381.181
+381.181
 Anhang
 
 Pflegeheimliste für den Kanton St.Gallen
@@ -282,7 +292,7 @@ Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
 Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
 
-381.181
+381.181
 Nr.
 (nach Pflege­heim-Versorgungsgebiet)
 
@@ -403,7 +413,7 @@ Widnau
 
 Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
 
-381.181
+381.181
 Nr.
 (nach Pflege­heim-Versorgungsgebiet)
 
@@ -428,6 +438,48 @@ Altersheim Forstegg
 Altersheim Gärbi
 4.081
 Wiitsicht-Pflegewohngruppe
+5 Wahlkreis Sarganserland
+5.01
+Altersheim Allmend
+5.02
+Alters- und Pflegeheim Kirchbünte
+5.032
+Reha Kliniken Valens
+5.04
+Altersheim Melibündte
+5.05
+Pflegeheim Sarganserland
+5.06
+Altersheim Monteluna
+5.07
+Alterszentrum Castelsriet
+5.08
+Alters- und Pflegeheim RIVA
+5.09
+Haus am Bach, Alters- und Pflegeheim
+Vilters-Wangs
+5.103
+…
+5.114
+Novellas Generationenhaus
+6 Wahlkreis See-Gaster
+6.01
+Alters- und Pflegeheim Aeschen
+6.02
+Altersheim Tschächli
+6.03 5
+Pension Mürtschen
+6.04
+Alters- und Pflegeheim Haldrain
+6.05
+Alters- und Pflegeheim Schönau
+6.06
+Altersheim Bürgerspital Rapperswil
+1
+2
+3
+4
+5
 
 Standort
 
@@ -453,29 +505,6 @@ Trübbach
 27
 10
 
-5 Wahlkreis Sarganserland
-5.01
-Altersheim Allmend
-5.02
-Alters- und Pflegeheim Kirchbünte
-5.032
-Reha Kliniken Valens
-5.04
-Altersheim Melibündte
-5.05
-Pflegeheim Sarganserland
-5.06
-Altersheim Monteluna
-5.07
-Alterszentrum Castelsriet
-5.08
-Alters- und Pflegeheim RIVA
-5.09
-Haus am Bach, Alters- und Pflegeheim
-Vilters-Wangs
-5.10
-Wohn- und Pflegeheim Quodera
-
 Bad Ragaz
 Flums
 Walenstadtberg
@@ -495,33 +524,18 @@ Walenstadt
 60
 
 Wangs
-Wangs
 
 31
-13
 
-6 Wahlkreis See-Gaster
-6.01
-Alters- und Pflegeheim Aeschen
-6.02
-Altersheim Tschächli
-6.03 3
-Pension Mürtschen
-6.04
-Alters- und Pflegeheim Haldrain
-6.05
-Alters- und Pflegeheim Schönau
-6.06
-Altersheim Bürgerspital Rapperswil
-6.07
-RaJoVita Pflegewohnung Porthof
+Vilters
+
+36
 
 Amden
 Benken
 Eschenbach
 Gommiswald
 Kaltbrunn
-Rapperswil-Jona
 Rapperswil-Jona
 
 22
@@ -530,20 +544,18 @@ Rapperswil-Jona
 26
 44
 41
-8
-
-1
-2
-3
 
 Eingefügt durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+Aufgehoben durch V. Nachtrag vom 27. Januar 2015, nGS 2015-048.
+Eingefügt durch V. Nachtrag vom 27. Januar 2015, nGS 2015-048.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 
-381.181
+381.181
 Nr.
 (nach Pflege­heim-Versorgungsgebiet)
 
+6.07
 6.08
 6.09
 6.10
@@ -559,6 +571,7 @@ Nr.
 
 Standort
 
+RaJoVita Pflegewohnung Porthof
 RaJoVita Pflegewohnung Spinnerei­
 strasse
 RaJoVita Pflegezentrum Bühl
@@ -572,6 +585,10 @@ Altersheim Städtli
 Pflegezentrum Linthgebiet
 Wohn- und Pflegezentrum Wismetpark
 Alters- und Pflegeheim St.Josef
+
+Rapperswil-Jona
+
+8
 
 Rapperswil-Jona
 Rapperswil-Jona
@@ -651,7 +668,6 @@ Alterszentrum Churfirsten
 7.13
 7.14
 7.15
-
 1
 2
 3
@@ -681,7 +697,7 @@ Aufgehoben durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 103
 21
 
-381.181
+381.181
 Nr.
 (nach Pflege­heim-Versorgungsgebiet)
 
