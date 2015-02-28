@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538"
 title: "Verordnung vom 30. November 1992 über den Wald (Waldverordnung, WaV)"
 short: "WaV"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20130701-de-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20150301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20150301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 921.01
 
 (Waldverordnung, WaV)
-vom 30. November 1992 (Stand am 1. Juli 2013)
+vom 30. November 1992 (Stand am 1. März 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 49 des Waldgesetzes vom 4. Oktober 19911 (WaG)
@@ -302,8 +302,8 @@ Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 SR 451
 SR 700
 SR 451.11
-[BS 1 3; AS 1988 352]. Der genannten Bestimmung entspricht heute Art. 147 der BV
-vom 18. April 1999 (SR 101).
+[BS 1 3; AS 1988 352]. Der genannten Bestimmung entspricht heute Art. 78 Abs. 5 der
+BV vom 18. April 1999 (SR 101).
 Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1983).
 Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013
@@ -612,6 +612,21 @@ c.
 
 diese einsehen kann.
 
+4 Sie berücksichtigen die raumwirksamen Ergebnisse der forstlichen Planung in ihrer
+
+Richtplanung.34
+
+34
+
+8
+
+Eingefügt durch Ziff. I 5 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die
+Programmperiode 2016–2019, in Kraft seit 1. März 2015 (AS 2015 427).
+
+921.01
+
+Waldverordnung
+
 Art. 19
 
 Waldbauliche Massnahmen
@@ -620,13 +635,6 @@ Waldbauliche Massnahmen
 1 Als waldbauliche Massnahmen gelten alle Pflegeeingriffe, die zur Erhaltung oder
 
 Wiederherstellung der Stabilität und der Qualität des Bestandes beitragen.
-
-8
-
-921.01
-
-Waldverordnung
-
 2 Massnahmen der Jungwaldpflege sind:
 
 a.
@@ -689,12 +697,6 @@ sicher.
 
 forstliches Vermehrungsgut gewonnen werden darf. Sie meldet die Erntebestände
 dem Bundesamt.
-3 Sie kontrolliert die gewerbliche Gewinnung von Saatgut und Pflanzenteilen und
-
-stellt Herkunftszeugnisse aus.
-4 Für forstliche Zwecke darf nur forstliches Vermehrungsgut verwendet werden, des-
-
-sen Herkunft nachgewiesen ist.
 
 9
 
@@ -702,6 +704,12 @@ sen Herkunft nachgewiesen ist.
 
 Forstwesen
 
+3 Sie kontrolliert die gewerbliche Gewinnung von Saatgut und Pflanzenteilen und
+
+stellt Herkunftszeugnisse aus.
+4 Für forstliche Zwecke darf nur forstliches Vermehrungsgut verwendet werden, des-
+
+sen Herkunft nachgewiesen ist.
 5 Das Bundesamt berät die Kantone in Fragen:
 
 a.
@@ -733,11 +741,11 @@ b.
 
 die Importeurin oder der Importeur schriftlich erklärt, dass das Vermehrungsgut ausschliesslich ausserhalb des Waldes Verwendung findet.
 
-2bis Für die Bewilligung der Einfuhr von gentechnisch verändertem forstlichem Vermehrungsgut ist die Freisetzungsverordnung vom 10. September 200834 anwendbar;
-dabei sind auch die Vorgaben dieser Verordnung zu berücksichtigen.35
+2bis Für die Bewilligung der Einfuhr von gentechnisch verändertem forstlichem Vermehrungsgut ist die Freisetzungsverordnung vom 10. September 200835 anwendbar;
+dabei sind auch die Vorgaben dieser Verordnung zu berücksichtigen.36
 3 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-tion36 (Departement) erlässt Vorschriften über das Ausstellen von Ausfuhrdokumenten für forstliches Vermehrungsgut.
+tion37 (Departement) erlässt Vorschriften über das Ausstellen von Ausfuhrdokumenten für forstliches Vermehrungsgut.
 Art. 23
 
 Betriebsführung
@@ -748,14 +756,11 @@ forstlichem Vermehrungsgut sowie über Vorräte an solchem Gut Buch führen.
 2 Sie informieren die Abnehmerinnen und Abnehmer von forstlichem Vermehrungs-
 
 gut in Angeboten, auf Waren und in Rechnungen über dessen Kategorie und Herkunft.
-3 Das Bundesamt kontrolliert die Betriebsführung. Es kann dafür die Kantone bei-
 
-ziehen.
-
-34
 35
-
 36
+
+37
 
 10
 
@@ -770,6 +775,9 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 Waldverordnung
 
+3 Das Bundesamt kontrolliert die Betriebsführung. Es kann dafür die Kantone bei-
+
+ziehen.
 Art. 24
 
 Technische Bestimmungen
@@ -782,10 +790,10 @@ dieses Abschnittes.
 eingeführt und verwendet werden darf, dessen Eignung und Herkunft nicht nachgewiesen sind.
 
 3. Abschnitt: Verwendung umweltgefährdender Stoffe
-Art. 2537
+Art. 2538
 Die ausnahmsweise Verwendung von umweltgefährdenden Stoffen im Wald richtet
-sich nach der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 200538.
-Art. 26–2739
+sich nach der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 200539.
+Art. 26–2740
 
 4. Abschnitt: Verhütung und Behebung von Waldschäden
 Art. 28
@@ -796,10 +804,10 @@ Verhütung von Waldschäden
 Die Kantone ergreifen gegen die Ursachen von Schäden, welche die Erhaltung des
 Waldes gefährden können (Waldschäden), insbesondere die folgenden Massnahmen:
 
-37
-
 38
+
 39
+40
 
 a.
 
@@ -843,9 +851,9 @@ a.
 
 das Aufrüsten und wenn nötig die Bringung geschädigter Bäume;
 
-b.40 das Entrinden oder das Behandeln von Holz, von dem eine besondere Gefahr
+b.41 das Entrinden oder das Behandeln von Holz, von dem eine besondere Gefahr
 der Ausbreitung von Schädlingen oder Krankheiten ausgeht, mit Pflanzenschutzmitteln im Sinne der Pflanzenschutzmittelverordnung vom 18. Mai
-200541 am Schlagort, wenn es ausnahmsweise nicht auf geeignete Plätze geführt werden kann;
+200542 am Schlagort, wenn es ausnahmsweise nicht auf geeignete Plätze geführt werden kann;
 c.
 
 die Schlagräumung sowie die Nutzung und Vernichtung von Rinde und Astmaterial, wenn eine Gefahr der Ausbreitung von Schädlingen und Krankheiten besteht;
@@ -862,7 +870,7 @@ Koordination, Information und Beratung
 1 Das
 
 Bundesamt koordiniert die Massnahmen der Kantone zur Verhütung und
-Behebung von Waldschäden in Schutzwäldern und bei Waldkatastrophen.42
+Behebung von Waldschäden in Schutzwäldern und bei Waldkatastrophen.43
 
 2 Die Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft (WSL)
 
@@ -884,15 +892,15 @@ sie berät die kantonalen Forstdienste in Forstschutzfragen.
 3 Die WSL arbeitet mit dem Eidgenössischen Pflanzenschutzdienst zusammen.
 4 Ausserdem gelten die Bestimmungen der Pflanzenschutzverordnung vom 28. Feb-
 
-ruar 200143.44
-
-40
+ruar 200144.45
 
 41
+
 42
 43
-
 44
+
+45
 
 12
 
@@ -926,7 +934,7 @@ ihrer Verhütung zu erstellen.
 Hege), den Schutz des Wildes vor Störung, den Abschuss einzelner schadenstiftender Tiere sowie eine Erfolgskontrolle.
 3 Es ist Bestandteil der forstlichen Planung.
 
-5. Kapitel: Ausbildung und Grundlagen45
+5. Kapitel: Ausbildung und Grundlagen46
 1. Abschnitt: Grundausbildung und Weiterbildung
 Art. 32
 
@@ -942,7 +950,7 @@ zu neuen Abschlüssen führen (Weiterbildung).
 Organisationen, Institutionen und Berufsverbänden für die Aufrechterhaltung der im
 Studium erworbenen Kenntnisse und Fähigkeiten sowie für die Einführung von
 theoretischen und praktischen Neuerungen (Fortbildung).
-Art. 3346
+Art. 3347
 
 Forstpersonal
 (Art. 29 Abs. 4 und 51 Abs. 2)
@@ -961,12 +969,12 @@ zusammen mit den zuständigen Organisationen der Arbeitswelt für die berufsorie
 2 Vor dem Erlass beziehungsweise der Genehmigung von Vorschriften im Bereich
 
 der forstlichen Ausbildung nach den Artikeln 19 Absatz 1, 28 Absatz 2 und 29
-Absatz 3 des Berufsbildungsgesetzes vom 13. Dezember 200247 (BBG) wird das
+Absatz 3 des Berufsbildungsgesetzes vom 13. Dezember 200248 (BBG) wird das
 Bundesamt angehört.
 
-45
 46
 47
+48
 
 Fassung gemäss Anhang 2 Ziff. 13 der V vom 21. Mai 2008 über Geoinformation, in
 Kraft seit 1. Juli 2008 (AS 2008 2809).
@@ -995,7 +1003,7 @@ Art. 35
 Koordination und Dokumentation
 (Art. 29 Abs. 1)
 
-1 …48
+1 …49
 2 Das Bundesamt führt für Massnahmen der forstlichen Ausbildung eine zentrale
 
 Koordinations- und Dokumentationsstelle.
@@ -1009,7 +1017,7 @@ Voraussetzungen
 
 Als Leiterin oder Leiter eines Kreisforstamtes oder eines anderen höheren Amtes im
 Forstdienst von Bund und Kantonen kann gewählt werden, wer sich ausweist über:
-a.49 den Besitz eines Diploms einer schweizerischen Hochschule im forstlichen
+a.50 den Besitz eines Diploms einer schweizerischen Hochschule im forstlichen
 Bereich oder eines als gleichwertig anerkannten ausländischen Diploms;
 b.
 
@@ -1021,25 +1029,22 @@ Forstliches Praktikum
 
 1 Der Bundesrat setzt eine Kommission ein, welche das forstliche Praktikum durch-
 
-führt sowie die beruflichen Fähigkeiten der Absolventinnen und Absolventen beurteilt.50
-2 Das Departement erlässt ein Reglement über:51
-
-48
-49
-50
-51
-52
-
-14
+führt sowie die beruflichen Fähigkeiten der Absolventinnen und Absolventen beurteilt.51
+2 Das Departement erlässt ein Reglement über:52
 
 a.
 
 die Zulassung zum forstlichen Praktikum, dessen Organisation und Dauer,
 die Ausbildungsziele und die Anforderungen zur Erlangung des Praktikumsausweises;
 
-b.
+b.53 …
+49
+50
+51
+52
+53
 
-…52
+14
 
 Aufgehoben durch Ziff. I 7.4 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2012 (AS 2011 5227).
 Fassung gemäss Ziff. I der V vom 13. Sept. 2006 (AS 2006 3865).
@@ -1059,7 +1064,7 @@ die Ausbildung und die Aufgaben der Lehrkräfte.
 
 und sorgen für eine angemessene Entschädigung der Praktikantinnen und Praktikanten.
 
-3. Abschnitt:53 Erhebungen
+3. Abschnitt:54 Erhebungen
 Art. 37a
 (Art. 33 und 34)
 1 Das Bundesamt ist zuständig für die Erhebungen der Daten zum Wald.
@@ -1075,7 +1080,7 @@ in einem langfristigen Forschungsprogramm die Belastung des Waldökosystems.
 
 3 Es informiert die Behörden und die Öffentlichkeit über die Erhebungen.
 
-6. Kapitel:54 Finanzhilfen (ohne Investitionskredite) und Abgeltungen
+6. Kapitel:55 Finanzhilfen (ohne Investitionskredite) und Abgeltungen
 1. Abschnitt: Allgemeine Bestimmung
 (Art. 35)
 
@@ -1086,8 +1091,8 @@ Allgemeine Voraussetzung der Bundeshilfe
 
 Finanzhilfen und Abgeltungen des Bundes werden nur gewährt, wenn:
 
-53
 54
+55
 
 a.
 
@@ -1126,7 +1131,7 @@ Fassung gemäss Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Fi
 Forstwesen
 
 2. Abschnitt: Massnahmen
-Art. 3955
+Art. 3956
 
 Schutz vor Naturereignissen
 (Art. 36)
@@ -1184,7 +1189,7 @@ dem Umfang und der Qualität der Massnahmen sowie von deren Planung.
 Unwetterschäden, erheblich belastet, so kann der Beitrag nach Absatz 3 ausnahmsweise auf höchstens 65 Prozent der Kosten der Massnahmen erhöht werden.
 5 Keine Abgeltungen werden gewährt an:
 
-55
+56
 
 16
 
@@ -1319,7 +1324,7 @@ Waldwirtschaft
 1 Die Höhe der globalen Finanzhilfen an Massnahmen, welche die Wirtschaftlichkeit
 der Waldbewirtschaftung verbessern, richtet sich:
 
-a.56 für überbetriebliche Planungsgrundlagen: nach der Grösse der kantonalen
+a.57 für überbetriebliche Planungsgrundlagen: nach der Grösse der kantonalen
 Waldfläche sowie der Waldfläche, die in die Planung einbezogen wird;
 b.
 
@@ -1364,7 +1369,7 @@ Förderung der Ausbildung
 an deren Entschädigung sowie an die praktikumsbegleitenden Kurse gewährt der
 Bund Finanzhilfen im Einzelfall bis zu 50 Prozent der anerkannten Kosten.
 
-56
+57
 
 18
 
@@ -1511,9 +1516,9 @@ leistet wurden, ihrem Zweck entfremdet, so kann das Bundesamt vom Kanton verlang
 4 Werden die Mängel nicht behoben oder wird die Zweckentfremdung nicht unter-
 
 lassen oder nicht rückgängig gemacht, so richtet sich die Rückforderung nach den
-Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 199057 (SuG).
+Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 199058 (SuG).
 
-57
+58
 
 20
 
@@ -1558,7 +1563,7 @@ nahmen trotz Mahnung nicht oder mangelhaft, so werden die Abgeltungen oder
 Finanzhilfen nicht ausbezahlt oder gekürzt.
 2 Sind Abgeltungen oder Finanzhilfen ausbezahlt worden und erfüllt der Empfänger
 
-trotz Mahnung die Massnahmen nicht oder mangelhaft, so richtet sich die Rückforderung nach Artikel 28 SuG58.
+trotz Mahnung die Massnahmen nicht oder mangelhaft, so richtet sich die Rückforderung nach Artikel 28 SuG59.
 3 Werden Anlagen oder Einrichtungen, an die Abgeltungen oder Finanzhilfen ge-
 
 leistet wurden, ihrem Zweck entfremdet, so kann das Bundesamt vom Kanton verlangen, dass er innerhalb einer angemessenen Frist die Unterlassung oder Rückgängigmachung der Zweckentfremdung erwirkt.
@@ -1573,7 +1578,7 @@ Für die Berichterstattung und die Kontrolle gilt Artikel 49 sinngemäss.
 Art. 55–59
 Aufgehoben
 
-58
+59
 
 SR 616.1
 
@@ -1608,10 +1613,10 @@ keiten auszuschöpfen und von Dritten erhältliche Beiträge geltend zu machen.
 4 Investitionskredite
 
 dürfen nicht mit Krediten nach dem Bundesgesetz vom
-23. März 196259 über Investitionskredite und Betriebshilfen in der Landwirtschaft
-oder nach dem Bundesgesetz vom 28. Juni 197460 über Investitionshilfe für Berggebiete kumuliert werden.
+23. März 196260 über Investitionskredite und Betriebshilfen in der Landwirtschaft
+oder nach dem Bundesgesetz vom 28. Juni 197461 über Investitionshilfe für Berggebiete kumuliert werden.
 5 Für ihre eigenen Investitionen erhalten die Kantone keine Kredite.
-6 …61
+6 …62
 
 Art. 61
 
@@ -1623,7 +1628,7 @@ globale Darlehen. Diese sind unverzinslich und auf 20 Jahre befristet.
 2 Der Kanton meldet dem Bundesamt jährlich seinen voraussichtlichen Darlehens-
 
 bedarf für das kommende Jahr.
-3 Die Aufteilung der verfügbaren Mittel richtet sich nach dem Bedarf.62
+3 Die Aufteilung der verfügbaren Mittel richtet sich nach dem Bedarf.63
 
 Art. 62
 
@@ -1632,12 +1637,12 @@ Gesuche
 
 1 Gesuche um Investitionskredite sind dem Kanton einzureichen.
 
-59
 60
-
 61
 
 62
+
+63
 
 22
 
@@ -1683,7 +1688,7 @@ a.
 
 als Baukredite bis zu 80 Prozent der Baukosten;
 
-b.63
+b.64
 
 zur Finanzierung der Restkosten von Massnahmen gemäss den Artikeln 39,
 40 und 43;
@@ -1713,7 +1718,7 @@ Dauer, Rückzahlung, Rückforderung
 schaftlichen Möglichkeiten der Kreditnehmerin oder des Kreditnehmers festzulegen.
 3 Die Rückzahlung beginnt:
 
-63
+64
 
 a.
 
@@ -1739,7 +1744,7 @@ Forstwesen
 Kreditnehmerin oder der Kreditnehmer kann den Kredit ohne Kündigung
 jederzeit ganz oder teilweise zurückzahlen.
 
-5 …64
+5 …65
 6 Zur Rückzahlung fällige Kredite oder Rückzahlungsraten, die ausstehen, sind zu
 
 5 Prozent zu verzinsen.
@@ -1758,7 +1763,7 @@ zug des WaG ermächtigt.
 
 Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes und
 der Kantone gilt Artikel 49 Absatz 2 WaG; gesetzliche Geheimhaltungspflichten
-bleiben vorbehalten.65
+bleiben vorbehalten.66
 
 Art. 66
 
@@ -1768,21 +1773,21 @@ Vollzug durch die Kantone
 1 Die Kantone erlassen die Ausführungsbestimmungen zum WaG und zu dieser Ver-
 
 ordnung innert fünf Jahren nach Inkrafttreten des Gesetzes.
-2 Sie teilen dem Bundesamt Verfügungen und Entscheide über Rodungen mit.66
+2 Sie teilen dem Bundesamt Verfügungen und Entscheide über Rodungen mit.67
 
-Art. 66a67
+Art. 66a68
 
 Geoinformation
 
 Das Bundesamt gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
-Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200868 als Fachstelle des Bundes bezeichnet ist.
-
-64
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200869 als Fachstelle des Bundes bezeichnet ist.
 
 65
+
 66
 67
 68
+69
 
 24
 
@@ -1808,34 +1813,34 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 1. Oktober 196569 betreffend die eidgenössische Oberaufsicht über die Forstpolizei;
+die Verordnung vom 1. Oktober 196570 betreffend die eidgenössische Oberaufsicht über die Forstpolizei;
 
 b.
 
-die Verordnung vom 23. Mai 197370 über die Wählbarkeit höherer Forstbeamter;
+die Verordnung vom 23. Mai 197371 über die Wählbarkeit höherer Forstbeamter;
 
 c.
 
-die Verordnung vom 28. November 198871 über ausserordentliche Massnahmen zur Walderhaltung;
+die Verordnung vom 28. November 198872 über ausserordentliche Massnahmen zur Walderhaltung;
 
 d.
 
-die Artikel 2–5 der Verordnung vom 16. Oktober 195672 über den forstlichen Pflanzenschutz;
+die Artikel 2–5 der Verordnung vom 16. Oktober 195673 über den forstlichen Pflanzenschutz;
 
 e.
 
-den Bundesratsbeschluss vom 16. Oktober 195673 betreffend Herkunft und
+den Bundesratsbeschluss vom 16. Oktober 195674 betreffend Herkunft und
 Verwendung von forstlichem Saatgut und Forstpflanzen;
 
 f.
 
-die Verordnung vom 22. Juni 197074 über Investitionskredite für die Forstwirtschaft im Berggebiet.
+die Verordnung vom 22. Juni 197075 über Investitionskredite für die Forstwirtschaft im Berggebiet.
 
 Art. 68
 
 Änderung bisherigen Rechts
 
-…75
+…76
 
 3. Abschnitt: Inkrafttreten
 Art. 69
@@ -1844,9 +1849,8 @@ Art. 69
 1. Januar 1993 in Kraft.
 2 Die Artikel 60–64 und 67 Buchstabe f treten am 1. Januar 1994 in Kraft.
 
-Schlussbestimmung der Änderung vom 2. Februar 200076
+Übergangsbestimmung der Änderung vom 2. Februar 200077
 Rodungsgesuche für Werke in kantonaler Zuständigkeit, die am 1. Januar 2000 hängig sind, werden nach altem Recht beurteilt.
-69
 70
 71
 72
@@ -1854,6 +1858,7 @@ Rodungsgesuche für Werke in kantonaler Zuständigkeit, die am 1. Januar 2000 h�
 74
 75
 76
+77
 
 [AS 1965 861, 1971 1192, 1977 2273 Ziff. I 18.1, 1985 670 Ziff. I 3 685 Ziff. I 6 2022]
 [AS 1973 964, 1987 608 Art. 16 Abs. 1 Bst. e]
@@ -1871,9 +1876,9 @@ AS 2000 703
 
 Forstwesen
 
-Anhang77
+Anhang78
 
-77
+78
 
 26
 
