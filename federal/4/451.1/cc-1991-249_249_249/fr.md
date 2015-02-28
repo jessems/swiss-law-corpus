@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
 title: "Ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage (OPN)"
 short: "OPN"
 lang: "fr"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20140501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20140501-fr-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20150301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20150301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection de la nature et du paysage
 451.1
 
 (OPN)
-du 16 janvier 1991 (Etat le 1er mai 2014)
+du 16 janvier 1991 (Etat le 1er mars 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 26 de la loi fédérale du 1er juillet 1966 sur la protection de la nature
@@ -537,15 +537,16 @@ Section 3
 
 Protection de la flore et de la faune indigènes
 
-Art. 13
+Art. 1337
 
 Principe
 
 La protection de la flore et de la faune indigènes doit si possible être assurée par une
 exploitation agricole et sylvicole appropriée de leur espace vital (biotope). Cette
-tâche exige une collaboration entre les organes de l’agriculture et de l’économie
-forestière et ceux de la protection de la nature et du paysage.
-Art. 1437
+tâche exige une collaboration entre les organes de l’agriculture et de la sylviculture,
+de la protection de la nature et du paysage, de la protection de l’environnement ainsi
+que de l’aménagement du territoire.
+Art. 1438
 
 Protection des biotopes
 
@@ -582,7 +583,23 @@ l’élaboration de données scientifiques de base.
 
 37
 
+38
+
 8
+
+Introduit par le ch. I de l’O du 18 déc. 1995 (RO 1996 225). Nouvelle teneur selon le
+ch. I 1 de l’O du 2 fév. 2011 (Développement des conventions-programmes dans le
+domaine de l’environnement), en vigueur depuis le 1er mars 2011 (RO 2011 649).
+Nouvelle teneur selon le ch. I 2 de l’O du 28 janv. 2015 sur les adaptations d’ordonnances
+dans le domaine de l’environnement, liées en particulier aux conventions-programmes à
+conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015
+(RO 2015 427).
+Nouvelle teneur selon le ch. I de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1869).
+
+Protection de la nature et du paysage. O
+
+451.1
 
 a.
 
@@ -592,23 +609,15 @@ b.
 
 des espèces de la flore et de la faune protégées en vertu de l’art. 20;
 
-Introduit par le ch. I de l’O du 18 déc. 1995 (RO 1996 225). Nouvelle teneur selon le
-ch. I 1 de l’O du 2 fév. 2011 (Développement des conventions-programmes dans le
-domaine de l’environnement), en vigueur depuis le 1er mars 2011 (RO 2011 649).
-Nouvelle teneur selon le ch. I de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1869).
-
-Protection de la nature et du paysage. O
-
-451.1
-
 c.
 
-des poissons et écrevisses menacés, conformément à la législation sur la pêche;
+des poissons et écrevisses menacés, conformément à la législation sur la
+pêche;
 
 d.
 
-des espèces végétales et animales rares et menacées, énumérées dans les Listes rouges publiées ou reconnues par l’OFEV;
+des espèces végétales et animales rares et menacées, énumérées dans les
+Listes rouges publiées ou reconnues par l’OFEV;
 
 e.
 
@@ -660,10 +669,10 @@ d’animer le paysage.
 
 de subventions pour des prestations écologiques particulières dans
 l’agriculture, la définition des contributions à la promotion de la biodiversité figurant
-dans l’ordonnance du 23 octobre 2013 sur les paiements directs38 est applicable.39
+dans l’ordonnance du 23 octobre 2013 sur les paiements directs39 est applicable.40
 
-38
 39
+40
 
 RS 910.13
 Introduit par le ch. I de l’O du 18 déc. 1995 (RO 1996 225). Nouvelle teneur selon le ch. 3
@@ -695,9 +704,9 @@ Protection et entretien des biotopes d’importance nationale
 
 d’entretien des biotopes d’importance nationale, ainsi que le financement de ces
 mesures.
-2 et 3 …40
+2 et 3 …41
 
-Art. 1841
+Art. 1842
 
 Indemnités pour les biotopes et la compensation écologique
 
@@ -732,16 +741,16 @@ de la qualité de la fourniture des prestations;
 
 g.
 
-de la charge assumée par le canton au titre de la protection des sites marécageux et des biotopes.42
+de la charge assumée par le canton au titre de la protection des sites marécageux et des biotopes.43
 
 2 Le montant est négocié entre l’OFEV et le canton concerné.
 3 Pour le reste, les art. 4 à 4b et 6 à 11 sont applicables.
 
-40
-
 41
 
 42
+
+43
 
 10
 
@@ -756,7 +765,7 @@ Nouvelle teneur selon le ch. I 1 de l’O du 2 fév. 2011 (Développement des co
 
 Protection de la nature et du paysage. O
 
-Art. 1943
+Art. 1944
 
 451.1
 
@@ -765,7 +774,7 @@ Rapport avec les prestations écologiques dans l’agriculture
 Il convient de déduire, des indemnités prévues à l’art. 18, les contributions versées
 pour la même prestation écologique fournie sur une surface agricole utile ou sur la
 surface de l’exploitation agricole conformément aux art. 55 à 62 de l’ordonnance du
-23 octobre 2013 sur les paiements directs44.
+23 octobre 2013 sur les paiements directs45.
 Art. 20
 
 Protection des espèces
@@ -774,7 +783,7 @@ Protection des espèces
 
 vente, vendre, acheter ou détruire, notamment par des atteintes d’ordre technique, les
 plantes sauvages des espèces désignées dans l’annexe 2.
-2 En plus des animaux protégés figurant dans la loi du 20 juin 1986 sur la chasse45,
+2 En plus des animaux protégés figurant dans la loi du 20 juin 1986 sur la chasse46,
 
 les espèces désignées dans l’annexe 3 sont considérées comme protégées. Il est
 interdit:
@@ -803,14 +812,14 @@ défaut, le remplacement adéquat des espèces concernées.
 
 4 Les cantons, après avoir pris l’avis de l’OFEV, règlent la protection appropriée des
 
-espèces végétales et animales mentionnées à l’annexe 4.46
-5 Quiconque contrevient aux al. 1 et 2 est punissable en vertu de l’art. 24a LPN.47
+espèces végétales et animales mentionnées à l’annexe 4.47
+5 Quiconque contrevient aux al. 1 et 2 est punissable en vertu de l’art. 24a LPN.48
 
-43
 44
 45
 46
 47
+48
 
 Nouvelle teneur selon le ch. 3 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements
 directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
@@ -834,7 +843,7 @@ Réintroduction de plantes et d’animaux
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication (DETEC), après entente avec les cantons concernés, peut autoriser la
 réintroduction d’espèces, sous-espèces et races autrefois indigènes et ne se trouvant
-plus à l’état sauvage en Suisse, pour autant:48
+plus à l’état sauvage en Suisse, pour autant:49
 a.
 
 qu’il existe un espace vital approprié de grandeur suffisante;
@@ -849,14 +858,14 @@ qu’il n’en résulte pas d’inconvénients pour le maintien de la diversité
 
 Section 3a
 Marais et sites marécageux d’une beauté particulière et d’importance
-nationale49
-Art. 21a50
+nationale50
+Art. 21a51
 
 Protection des marais
 
 La désignation des marais d’une beauté particulière et d’importance nationale ainsi
 que leur protection et leur entretien sont régis par les art. 16 à 19.
-Art. 2251
+Art. 2252
 
 Protection des sites marécageux
 
@@ -871,12 +880,12 @@ d’entretien, ainsi que leur financement.
 
 cageux est fonction:
 
-48
-
 49
-50
 
+50
 51
+
+52
 
 12
 
@@ -910,21 +919,21 @@ d.
 
 451.1
 
-de la charge assumée par le canton au titre de la protection des sites marécageux et des biotopes.52
+de la charge assumée par le canton au titre de la protection des sites marécageux et des biotopes.53
 
 3bis Le montant est négocié entre l’OFEV et le canton concerné. Pour le reste, les
 
-art. 4 à 4b, 6 à 11 et 18 et 19 s’appliquent à l’octroi des indemnités.53
+art. 4 à 4b, 6 à 11 et 18 et 19 s’appliquent à l’octroi des indemnités.54
 4 Les indemnités globales pour les biotopes d’importance nationale qui sont situés à
 
 l’intérieur de sites marécageux d’une beauté particulière et d’importance nationale
-sont régies par les art. 18 et 19.54
+sont régies par les art. 18 et 19.55
 
 Section 4
 
 Exécution
 
-Art. 2355
+Art. 2356
 
 Organes fédéraux
 
@@ -937,7 +946,8 @@ l’OFEV pour la protection de la nature et du paysage;
 
 b.
 
-l’OFC pour les monuments historiques, l’archéologie et la protection des sites construits;
+l’OFC pour les monuments historiques, l’archéologie et la protection des
+sites construits;
 
 c.
 
@@ -954,13 +964,13 @@ l’OFROU collaborent à l’exécution en vertu de l’art. 3, al. 4, LPN.
 Commission fédérale des monuments historiques (CFMH) sont les commissions
 consultatives compétentes de la Confédération pour les affaires touchant à la protection de la nature, à la protection du paysage et à la conservation des monuments historiques.
 
-52
-
 53
 
 54
 
 55
+
+56
 
 Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
@@ -982,7 +992,7 @@ publications officielles, en vigueur depuis le 1er janv. 2005 (RO 2004 4937).
 
 Protection de la nature et du paysage
 
-Art. 2456
+Art. 2457
 
 Organisation de la CFNP et de la CFMH
 
@@ -998,20 +1008,20 @@ CFMH, nommer à la fonction de consultant des personnes qui possèdent des conna
 l’OFC et l’OFROU, dans leurs propres domaines d’activité.
 3 Le règlement interne de la CFNP est soumis à l’approbation du DETEC et celui de
 
-la CFMH à l’approbation du Département fédéral de l’intérieur (DFI).57
+la CFMH à l’approbation du Département fédéral de l’intérieur (DFI).58
 4 L’OFEV et l’OFC se chargent des secrétariats. L’OFEV, l’OFC et l’OFROU les
 
 dédommagent en imputant les frais aux lignes budgétaires correspondantes.
 5 La CFNP et la CFMH font chaque année rapport respectivement au DETEC et au
 
-DFI sur leurs activités.58
+DFI sur leurs activités.59
 Art. 25
 
-Tâches de la CFNP et de la CFMH59
+Tâches de la CFNP et de la CFMH60
 
-1 La CFNP et la CFMH ont notamment les tâches suivantes:60
+1 La CFNP et la CFMH ont notamment les tâches suivantes:61
 
-a.61 elles conseillent les départements sur toutes les questions fondamentales touchant à la protection de la nature, à la protection du paysage et à la conservation des monuments historiques;
+a.62 elles conseillent les départements sur toutes les questions fondamentales touchant à la protection de la nature, à la protection du paysage et à la conservation des monuments historiques;
 b.
 
 elles coopèrent, par leurs conseils, à l’application de la LPN;
@@ -1021,17 +1031,17 @@ c.
 elles coopèrent à l’élaboration et à la mise à jour des inventaires d’objets
 d’importance nationale;
 
-d.62 elles établissent des expertises portant sur des questions de protection de la
-nature, de protection du paysage et de conservation des monuments histori56
-57
-
+d.63 elles établissent des expertises portant sur des questions de protection de la
+nature, de protection du paysage et de conservation des monuments histori57
 58
 
 59
+
 60
 61
-
 62
+
+63
 
 14
 
@@ -1060,7 +1070,7 @@ Protection de la nature et du paysage. O
 
 ques à l’intention des autorités fédérales et cantonales chargées d’accomplir
 des tâches de la Confédération au sens de l’art. 2 LPN (art. 7 et 8 LPN);
-e.63 elles établissent des expertises spéciales (art. 17a LPN) lorsqu’un projet qui
+e.64 elles établissent des expertises spéciales (art. 17a LPN) lorsqu’un projet qui
 ne constitue pas une tâche fédérale au sens de l’art. 2 LPN pourrait porter
 préjudice à un objet figurant dans un inventaire de la Confédération au sens
 de l’art. 5 LPN ou ayant une importance particulière sur un autre plan.
@@ -1073,10 +1083,10 @@ a.
 b.
 
 elle entretient une collaboration et des échanges scientifiques avec tous les
-milieux intéressés et encourage les travaux de base pratiques et théoriques.64
+milieux intéressés et encourage les travaux de base pratiques et théoriques.65
 
 3 L’OFC peut charger des membres de la CFMH, des consultants ou des experts
-ayant des connaissances particulières de prodiguer aux cantons des conseils techniques lors de l’exécution de mesures et d’assurer le suivi des projets.65
+ayant des connaissances particulières de prodiguer aux cantons des conseils techniques lors de l’exécution de mesures et d’assurer le suivi des projets.66
 
 Art. 26
 
@@ -1086,10 +1096,10 @@ Tâches des cantons
 
 constitution et la loi. Ils désignent à cet effet les services officiels qui seront chargés
 de la protection de la nature, de la protection du paysage et de la conservation des
-monuments historiques et en informent l’OFEV, l’OFC ou l’OFROU.66
+monuments historiques et en informent l’OFEV, l’OFC ou l’OFROU.67
 2 Dans leurs activités ayant des effets sur l’organisation du territoire (art. 1 de l’O du
 
-2 oct. 198967 sur l’aménagement du territoire), les cantons prennent en considération
+2 oct. 198968 sur l’aménagement du territoire), les cantons prennent en considération
 les mesures pour lesquelles la Confédération alloue des aides financières ou des
 indemnités en vertu de la présente ordonnance. Ils veillent notamment à ce que les
 plans et prescriptions réglant l’utilisation admissible du sol au sens de la législation
@@ -1101,14 +1111,14 @@ Communication des textes légaux et des décisions
 1 Les cantons communiquent à l’OFEV, à l’OFC ou à l’OFROU leurs actes norma-
 
 tifs concernant la protection de la nature, la protection du paysage et la conservation
-des monuments historiques.68
+des monuments historiques.69
 
-63
 64
 65
 66
 67
 68
+69
 
 Introduite par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 225)
@@ -1149,17 +1159,17 @@ d.
 
 décisions concernant la remise en état (art. 24e LPN);
 
-e.69 décisions concernant les constructions, les installations et les modifications
+e.70 décisions concernant les constructions, les installations et les modifications
 de la configuration du terrain dans les biotopes d’importance nationale
 (art. 18a LPN) ou les sites marécageux (art. 23b LPN);
-f.70 approbation de plans d’affectation (art. 26 de la loi du 22 juin 1979 sur
-l’aménagement du territoire71) s’ils portent atteinte à des paysages, des sites
+f.71 approbation de plans d’affectation (art. 26 de la loi du 22 juin 1979 sur
+l’aménagement du territoire72) s’ils portent atteinte à des paysages, des sites
 naturels, des biotopes ou des sites marécageux d’importance nationale.
 3 Lorsque la CFNP, la CFMH, l’OFEV, l’OFC ou l’OFROU ont coopéré à un projet
 
 au sens de l’art. 2, l’autorité compétente leur communique sur demande les décisions
 y relatives.
-Art. 27a72
+Art. 27a73
 
 Surveillance et suivi
 
@@ -1172,21 +1182,21 @@ dossiers à disposition.
 
 des mesures légales et leur efficacité. Ils y associent étroitement les offices fédéraux
 concernés et les cantons.
-Art. 27b73
+Art. 27b74
 
 Géoinformation
 
 L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est
 désigné comme service spécialisé de la Confédération dans l’annexe 1 de
-l’ordonnance du 21 mai 2008 sur la géoinformation74.
-
-69
+l’ordonnance du 21 mai 2008 sur la géoinformation75.
 
 70
+
 71
 72
 73
 74
+75
 
 16
 
@@ -1217,12 +1227,12 @@ Abrogation du droit en vigueur
 Sont abrogées:
 a.
 
-l’ordonnance d’exécution du 27 décembre 196675 de la loi fédérale sur la
+l’ordonnance d’exécution du 27 décembre 196676 de la loi fédérale sur la
 protection de la nature et du paysage;
 
 b.
 
-la décision du Conseil fédéral du 6 juin 198876 concernant l’application de
+la décision du Conseil fédéral du 6 juin 198877 concernant l’application de
 l’art. 18d LPN.
 
 Art. 29
@@ -1239,28 +1249,29 @@ les cantons veillent, par des mesures immédiates appropriées, à ce que l’é
 des biotopes considérés comme étant d’importance nationale sur la base des
 renseignements et des documents disponibles ne se détériore pas;
 
-b.77 lors de demandes de subventions, l’OFEV détermine l’importance d’un biotope ou d’un site marécageux en procédant cas par cas, sur la base des renseignements et des documents disponibles;
-c.78 les cantons veillent, par des mesures immédiates appropriées, à ce que l’état
+b.78 lors de demandes de subventions, l’OFEV détermine l’importance d’un biotope ou d’un site marécageux en procédant cas par cas, sur la base des renseignements et des documents disponibles;
+c.79 les cantons veillent, par des mesures immédiates appropriées, à ce que l’état
 des sites marécageux considérés comme étant d’importance nationale sur la
 base des renseignements et des documents disponibles ne se détériore pas.
-2 Le financement de mesures en vertu de l’al. 1, let. a et b, est régi par l’art. 17, en
+2 Le financement des mesures visées à l’al. 1, let. a et b, est régi par les art. 17 et 18,
 
-vertu de l’al. 1, let. c, par l’art. 22a.79
+le financement de celles visées à l’al. 1, let. c, par l’art. 22.80
 3 Les autorités, services, instituts et établissements fédéraux prennent les mesures
 
-immédiates prévues à l’al. 1, let. a et c, dans les domaines relevant de leur compétence en vertu de la législation fédérale spéciale y relative.80
+immédiates prévues à l’al. 1, let. a et c, dans les domaines relevant de leur compétence en vertu de la législation fédérale spéciale y relative.81
 Art. 30
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 1991.
 
-75
 76
 77
 78
 79
 80
+
+81
 
 [RO 1966 1703, 1967 288, 1970 888, 1977 2273 ch. I 41, 1985 670 ch. I 5, 1986 988]
 Non publiée au RO.
@@ -1268,8 +1279,10 @@ Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1
 (RO 1996 225).
 Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 225).
-Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
-(RO 1996 225).
+Nouvelle teneur selon le ch. I 2 de l’O du 28 janv. 2015 sur les adaptations d’ordonnances
+dans le domaine de l’environnement, liées en particulier aux conventions-programmes à
+conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015
+(RO 2015 427).
 Introduit par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 225).
 
@@ -1279,7 +1292,7 @@ Introduit par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév.
 
 Protection de la nature et du paysage
 
-Annexe 181
+Annexe 182
 (art. 14, al. 3)
 
 Liste des milieux naturels dignes de protection
@@ -1289,27 +1302,25 @@ français
 
 Sources, suintements et milieux aquatiques
 Adiantion
-Cratoneurion (commutati)
-Cardamino-Montion
-Ranunculion fluitantis
-Glycerio-Sparganion
-Charion
-Potamion
-Lemnion
-Nymphaeion
-
 Végétation des rochers calcaires humides
+Cratoneurion (commutati)
 Végétation des sources alcalines
+Cardamino-Montion
 Végétation des sources acides
+Ranunculion fluitantis
 Zone de la brême et du barbeau
 (épipotamon)
+Glycerio-Sparganion
 Végétation des rives d’eau courante
+Charion
 Eau avec végétation immergée non
 vasculaire
+Potamion
 Eau avec végétation immergée vasculaire
+Lemnion
 Eau avec végétation flottante libre
+Nymphaeion
 Eau avec végétation flottante fixée
-
 Tourbières, marais de transition
 Sphagnion magellanici
 Caricion lasiocarpae
@@ -1328,30 +1339,32 @@ Pessière sur tourbe
 
 Zones riveraines, associations d’atterissement et bas-marais
 Phragmition
+Roselière lacustre
 Phalaridion
+Roselière terrestre
 Littorellion
+Végétation temporaire des grèves
 Magnocaricion
+Magnocariçaies
 Cladietum
+Formation à marisque
 Caricion fuscae
+Parvocariçaie acidophile
 Caricion davallianae, Rhynchosporion
+Parvocariçaie neutro-basophile
 Calthion
+Prairie à populage
 Molinion
+Prairie à molinie
 Filipendulion
-
-81
+Mégaphorbiée marécageuse
+Pelouses sèches, prairies maigres et pâturages
+Alysso-Sedion
+Végétation des dalles calcaires de basse
+altitude
+82
 
 18
-
-Roselière lacustre
-Roselière terrestre
-Végétation temporaire des grèves
-Magnocariçaies
-Formation à marisque
-Parvocariçaie acidophile
-Parvocariçaie neutro-basophile
-Prairie à populage
-Prairie à molinie
-Mégaphorbiée marécageuse
 
 Nouvelle teneur selon le ch. II de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1869).
@@ -1364,8 +1377,6 @@ Nom scientifique
 
 français
 
-Pelouses sèches, prairies maigres et pâturages
-Alysso-Sedion
 Caricion ferrugineae
 Elynion
 Arabidion caeruleae
@@ -1376,8 +1387,6 @@ Xerobromion
 Diplachnion
 Mesobromion
 
-Végétation des dalles calcaires de basse
-altitude
 Pelouse calcaire fraîche
 Gazon des crêtes ventées
 Combe à neige calcaire
@@ -1416,32 +1425,39 @@ Frênaie humide
 
 Forêts de ravins, de pente, thermophiles
 Lunario-Acerion
-Tilion platyphylli
-Cephalanthero-Fagenion
-Carpinion betuli
-Quercion pubescenti-petraeae
-Orno-Ostryon
-Molinio-Pinion (incl. CephalantheroPinion)
-Erico-Pinion sylvestris, Cytiso-Pinion
-Ononido-Pinion
-Dicrano-Pinion
-Asplenio-Abieti-Piceetum (AbietiPiceion)
-Larici-Pinetum cembrae
-
 Erablaie de ravin méso-hygrophile
+Tilion platyphylli
 Tiliaie thermophile sur éboulis ou lapiez
+Cephalanthero-Fagenion
 Hêtraie xérothermophile (basophile)
+Carpinion betuli
 Chênaie à charme
+Quercion pubescenti-petraeae
 Chênaie buissonnante
+Orno-Ostryon
 Ostryaie buissonnante du sud des Alpes
-Pinède subatlantique des pentes
+Molinio-Pinion (incl. CephalantheroPinède subatlantique des pentes
+Pinion)
 marneuses
+Erico-Pinion sylvestris, Cytiso-Pinion
 Pinède subcontinentale basophile
+Ononido-Pinion
 Pinède continentale xérophile
+Dicrano-Pinion
 Pinède mésophile sur silice
-Pessière-sapinière des éboulis
+Asplenio-Abieti-Piceetum (AbietiPessière-sapinière des éboulis
+Piceion)
+Larici-Pinetum cembrae
 Forêt de mélèzes et d’aroles
+Cirsio tuberosi-Pinetum montanae
+Pinède de montagne à cirse tubéreux
+(Erico-Pinion mugo)
+Lisières, broussailles et landes
+Aegopodion, Alliarion
+Geranion sanguinei
 
+Ourlet nitrophile mésophile
+Ourlet maigre xérothermophile
 19
 
 451.1
@@ -1452,24 +1468,8 @@ Nom scientifique
 
 français
 
-Cirsio tuberosi-Pinetum montanae
-(Erico-Pinion mugo)
-
-Pinède de montagne à cirse tubéreux
-
-Lisières, broussailles et landes
-Aegopodion, Alliarion
-Geranion sanguinei
 Berberidion
-Calluno-Genistion
-Juniperion sabinae
-Ericion (carneae)
-Juniperion nanae
-Rhododendro-Vaccinion
-Loiseleurio-Vaccinion
 
-Ourlet nitrophile mésophile
-Ourlet maigre xérothermophile
 Buissons xérothermophiles sur sol neutre
 à alcalin
 Lande subatlantique acidophile
@@ -1480,6 +1480,12 @@ Lande subalpine méso-hygrophile sur sol
 acide
 Lande alpine ventée
 
+Calluno-Genistion
+Juniperion sabinae
+Ericion (carneae)
+Juniperion nanae
+Rhododendro-Vaccinion
+Loiseleurio-Vaccinion
 Rochers, éboulis et lapiez
 Asplenion serpentini
 Sedo-Veronicion
@@ -1488,6 +1494,12 @@ Drabion hoppeanae
 Petasition paradoxi
 Androsacion alpinae
 Galeopsion segetum
+Végétation ségétale et rudérale
+Chenopodion rubri
+Agropyro-Rumicion
+Onopordion (acanthii)
+
+20
 
 Serpentine avec végétation vasculaire
 Végétation des dalles siliceuses de basse
@@ -1497,14 +1509,6 @@ altitude
 Éboulis calcaire humide d’altitude
 Éboulis siliceux d’altitude
 Éboulis siliceux thermophile
-
-Végétation ségétale et rudérale
-Chenopodion rubri
-Agropyro-Rumicion
-Onopordion (acanthii)
-
-20
-
 Végétation adventice des sols argileux
 neutres à acides
 Endroits piétinés humides
@@ -1514,7 +1518,7 @@ Rudérales pluriannuelles thermophiles
 
 Protection de la nature et du paysage. O
 
-Annexe 282
+Annexe 283
 (art. 20, al. 1)
 
 Liste de la flore protégée
@@ -1523,9 +1527,6 @@ Nom scientifique
 français
 
 Angiospermae
-
-Plantes à fleurs
-
 Adonis vernalis L.
 Androsace sp.
 Anemone sylvestris L.
@@ -1561,7 +1562,9 @@ Leucojum aestivum L.
 Lilium bulbiferum L. s.l.
 Lilium martagon L.
 Lindernia procumbens (Krock.) Philcox
+Melampyrum nemorosum L.
 
+Plantes à fleurs
 Adonis du printemps
 Androsace, toutes les espèces
 Anémone des forêts
@@ -1597,8 +1600,9 @@ Nivéole d’été
 Lis à bulbilles et safrané
 Lis martagon
 Lindernie couchée
+Mélampyre des bois
 
-82
+83
 
 Nouvelle teneur selon le ch. II de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1869, 2001 1662).
@@ -1613,7 +1617,6 @@ Nom scientifique
 
 français
 
-Melampyrum nemorosum L.
 Myosotis rehsteineri Wartm.
 Nuphar sp.
 Nymphaea alba L.
@@ -1637,7 +1640,6 @@ Typha minima Hoppe
 Typha shuttleworthii W. D. J. Koch &
 Sond.
 
-Mélampyre des bois
 Myosotis de Rehsteiner
 Nénuphar, les deux espèces
 Nymphéa blanc
@@ -1659,9 +1661,6 @@ Petite massette
 Massette de Shuttleworth
 
 Pteridophyta
-
-Ptéridophytes (fougères)
-
 Adiantum capillus-veneris L.
 Botrychium sp. (ausgenommen B.
 lunaria)
@@ -1671,6 +1670,7 @@ Phyllitis scolopendrium (L.) Newman
 Polystichum braunii (Spenn.) Fée
 Polystichum setiferum (Forssk.) Woyn.
 
+Ptéridophytes (fougères)
 Capillaire, Cheveu-de-Vénus
 Botryche, toutes les espèces sauf B.
 lunaire
@@ -1694,6 +1694,9 @@ Leucobryum glaucum aggr.
 Phaeoceros laevis ssp. carolinianus
 (Michx.) Prosk.
 Riccia breidleri Steph.
+Ricciocarpos natans (L.) Corda
+Sphagnum sp.
+Sphaigne, toutes les espèces
 22
 
 451.1
@@ -1704,14 +1707,9 @@ Nom scientifique
 
 français
 
-Ricciocarpos natans (L.) Corda
-Sphagnum sp.
-Sphaigne, toutes les espèces
 Tayloria rudolphiana (Garov.) B., S. & G.
 Lichenes
-
 Lichens
-
 Gyalecta ulmi (Sw.) Zahlbr.
 Heterodermia sp.
 toutes les espèces
@@ -1741,9 +1739,6 @@ Usnea longissima Ach.
 Usnea wasmuthii (Räsänen)
 Usnée de Wasmuth
 Basidiomycetes
-
-Champignons
-
 Boletus regius Krombholz
 Clavaria zollingeri Léveille
 Hygrocybe calyptraeformis
@@ -1760,6 +1755,7 @@ Tricholoma colossum (Fr.) Quélet
 Verpa conica Swartz ex Pers.
 (=V. digitaliformis)
 
+Champignons
 Bolet royal
 Clavaire de Zollinger
 Hygrophore en capuchon
@@ -1779,7 +1775,7 @@ Verpe conique
 
 Protection de la nature et du paysage
 
-Annexe 383
+Annexe 384
 (art. 20, al. 2)
 
 Liste de la faune protégée
@@ -1792,9 +1788,6 @@ Invertebrata
 Invertébrés
 
 Mollusca
-
-mollusques (gastéropodes, bivalves)
-
 Charpentieria thomasiana (Pini)
 Tandonia nigra (K. Pfeiffer)
 Trichia biconica (Eder)
@@ -1802,17 +1795,13 @@ Unio crassus Philipsson
 Unio mancus Lamarck
 Zoogenetes harpa (Say)
 
-Mulette épaisse
-Mulette manchotte
+mollusques (gastéropodes, bivalves)
 
 Insecta
 
 Insectes
 
 Odonata
-
-Odonates (libellules)
-
 Aeshna caerulea Ström.
 Aeshna subarctica Walker
 Boyeria irene Fonsc.
@@ -1836,6 +1825,7 @@ Sympecma braueri Bianchi
 Sympetrum depressiusculum Selys
 Sympetrum flaveolum L.
 
+Odonates (libellules)
 Aeschne azurée
 Aeschne subarctique
 Aeschne paisible
@@ -1859,9 +1849,18 @@ Leste enfant
 Sympétrum à corps déprimé
 Sympétrum jaune d’or
 
-83
+Mantodea
+Mantis religiosa L.
+
+Mantes
+Mante religieuse
+
+84
 
 24
+
+Mulette épaisse
+Mulette manchotte
 
 Nouvelle teneur selon le ch. II de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1869).
@@ -1874,19 +1873,7 @@ Nom scientifique
 
 français
 
-Mantodea
-
-Mantes
-
-Mantis religiosa L.
-
-Mante religieuse
-
 Orthoptera
-
-Orthoptères
-(sauterelles, criquets et grillons)
-
 Aiolopus thalassinus (Fabr.)
 Calliptamus italicus (L.)
 Calliptamus siciliae Ramme
@@ -1907,6 +1894,8 @@ Sphingonotus caerulans (L.)
 Stethophyma grossum (L.)
 Tettigonia caudata (Charp.)
 
+Orthoptères
+(sauterelles, criquets et grillons)
 Oedipode émeraudine
 Caloptène italien
 Caloptène provençal
@@ -1928,17 +1917,12 @@ Criquet ensanglanté
 Sauterelle orientale ou des Grisons
 
 Neuroptera, Ascalaphidae
-
-Névroptères
-
 Libelloides sp.
 
+Névroptères
 Ascalaphe, les deux espèces
 
 Lepidoptera, Papilionidea
-
-Rhopalocères (papillons de jour)
-
 Arethusana arethusa Denis & Schiff.
 Chazara briseis L.
 Coenonympha hero L.
@@ -1954,7 +1938,12 @@ Lycaeides argyrognomon Bergstr.
 Lycaena dispar Haworth
 Maculinea alcon (Denis & Schiff.)
 Maculinea arion L.
+Maculinea nausithous Bergstr.
+Maculinea teleius Bergstr.
+Mellicta britomartis Assmann
+Mellicta deione Dup.
 
+Rhopalocères (papillons de jour)
 Mercure
 Hermite
 Mélibée
@@ -1969,6 +1958,10 @@ Azuré des Coronilles
 Cuivré des marais
 Azuré des mouillères
 Azuré du Serpolet
+Azuré des paluds
+Azuré de la Sanguisorbe
+Mélitée des Véroniques
+Mélitée des Linaires
 25
 
 451.1
@@ -1979,50 +1972,33 @@ Nom scientifique
 
 français
 
-Maculinea nausithous Bergstr.
-Maculinea teleius Bergstr.
-Mellicta britomartis Assmann
-Mellicta deione Dup.
 Parnassius apollo L.
 Parnassius mnemosyne L.
 
-Azuré des paluds
-Azuré de la Sanguisorbe
-Mélitée des Véroniques
-Mélitée des Linaires
 Apollon
 Semi Apollon
 
 Lepidoptera, Hesperioidea
-
-Hespériidés
-
 Carcharodus baeticus Rambur
 Pyrgus cirsii Rambur
 
+Hespériidés
 Syrichte des Cirses
 
 Lepidoptera, Sphingidae
-
-Sphinx
-
 Hyles hippophaes Esper
 Proserpinus proserpina Pallas
 
+Sphinx
 Sphinx de l’argousier
 
 Lepidoptera, Lasiocampidae
-
-Lasiocampides
-
 Eriogaster catax L.
 
+Lasiocampides
 Laineuse du prunelier ou du chêne
 
 Coleoptera, Carabidae
-
-Carabes
-
 Abax oblongus Dej.
 Calosoma inquisitor (L.)
 Calosoma sycophanta (L.)
@@ -2034,11 +2010,14 @@ Nebria crenatostriata Bassi
 Platynus cyaneus (Dej.)
 Poecilus kugelanni (Panz.)
 Trechus laevipes Jeann.
+
+Carabes
+
 Coleoptera, Dysticidae
+Graphoderus bilineatus (Geer)
 
 Dytiques
 
-Graphoderus bilineatus (Geer)
 Coleoptera, Buprestidae
 Anthaxia candens (Panz.)
 Anthaxia hungarica (Scop.)
@@ -2049,9 +2028,16 @@ Coroebus undatus (Fabr.)
 Dicerca aenea (L.)
 Dicerca alni (Fischer)
 Dicerca berolinensis (Herbst)
-26
+Dicerca furcata (Thunberg)
+Dicerca moesta (Fabr.)
+Eurythyrea austriaca (L.)
+Eurythyrea micans (Fabr.)
+Eurythyrea quercus (Hbst.)
+Poecilonota variolosa (Paykull)
 
 Buprestes
+
+26
 
 451.1
 
@@ -2061,37 +2047,24 @@ Nom scientifique
 
 français
 
-Dicerca furcata (Thunberg)
-Dicerca moesta (Fabr.)
-Eurythyrea austriaca (L.)
-Eurythyrea micans (Fabr.)
-Eurythyrea quercus (Hbst.)
-Poecilonota variolosa (Paykull)
 Scintillatrix dives (Guillebeau)
 Scintillatrix mirifica (Mulsant)
 Scintillatrix rutilans (Fabr.)
 Coleoptera, Scarabaeidae
-
-Scarabées
-
 Oryctes nasicornis (L.)
 Osmoderma eremita (Scop.)
 Polyphylla fullo (L.)
 
+Scarabées
 Rhinocéros
 
 Coleoptera, Lucanidae
-
-Lucanes
-
 Lucanus cervus (L.)
 
+Lucanes
 Lucane Cerf-volant
 
 Coleoptera, Cerambycidae
-
-Longicornes
-
 Akimerus schaefferi (Laich.)
 Cerambyx cerdo L.
 Cerambyx miles Bonelli
@@ -2118,6 +2091,18 @@ Saperda punctata (L.)
 Saperda similis Laich.
 Tragosoma depsarium (L.)
 
+Longicornes
+
+Hyménoptèra, Formicidae
+Formica s.str. (rufa, aquilonia, lugubris,
+paralugubris, polyctena, pratensis,
+truncorum)
+Polyergus rufescens (Latr.)
+
+Hyménoptères, fourmis
+Fourmi rousse des bois (Groupe Formica
+rufa)
+
 Hanneton foulon
 
 Grand Capricorne
@@ -2125,6 +2110,8 @@ Grand Capricorne
 Dorcadion fuligineux
 
 Rosalie
+
+Fourmi amazone
 
 27
 
@@ -2135,18 +2122,6 @@ Protection de la nature et du paysage
 Nom scientifique
 
 français
-
-Hyménoptèra, Formicidae
-
-Hyménoptères, fourmis
-
-Formica s.str. (rufa, aquilonia, lugubris,
-paralugubris, polyctena, pratensis,
-truncorum)
-Polyergus rufescens (Latr.)
-
-Fourmi rousse des bois (Groupe Formica
-rufa)
 
 Vertebrata
 
@@ -2166,30 +2141,24 @@ Mammalia
 
 Mammifères
 
-Fourmi amazone
-
 Insectivora
-
-Insectivores
-
 Crocidura leucodon (Hermann)
 Crocidura suaveolens (Pallas)
 Neomys anomalus Cabrera
 Neomys fodiens Pennant
 
+Insectivores
 Musaraigne bicolore
 Musaraigne des jardins
 Musaraigne de Miller
 Musaraigne aquatique
 
 Rodentia
-
-Rongeurs
-
 Dryomys nitedula (Pallas)
 Micromys minutus (Pallas)
 Muscardinus avellanarius L.
 
+Rongeurs
 Lérotin
 Souris des moissons
 Muscardin
@@ -2204,7 +2173,7 @@ toutes les chauves-souris
 
 Protection de la nature et du paysage. O
 
-Annexe 484
+Annexe 485
 (art. 20, al. 4)
 
 Liste des espèces à protéger au niveau cantonal
@@ -2214,22 +2183,18 @@ Nom scientifique
 français
 
 Angiospermae
-
-Plantes à fleurs
-
 Bromus grossus DC.
 Caldesia parnassifolia (L.) Parl.
 Najas flexilis (Willd.)
 Rostk. & W.L.E. Schmidt
 
+Plantes à fleurs
 Brome volumineux
 Caldésie à feuilles de parnassie
 Naïade flexible
 
 Bryophyta
-
 Bryophytes (mousses, etc.)
-
 Andreaea blyttii Schimp. ssp. angustata
 (Limpr.) Schultze-Mot. (=A. heinemannii)
 Andreaea rothii Web. & Mohr
@@ -2257,7 +2222,8 @@ Scapania scapanioides (Mass.) Grolle
 Seligeria austriaca Schauer
 Seligeria carniolica (Breidl. & Beck) Nyh.
 Tetrodontium ovatum (Funck) Schwaegr.
-84
+
+85
 
 Nouvelle teneur selon le ch. II de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1869, 2001 1662).
@@ -2278,19 +2244,15 @@ Ulota rehmannii Jur. ssp. macrospora
 
 Espèces animales
 Annelida
-
-Annélides
-
 Hirudo officinalis L.
 
+Annélides
 Sangsue médicinale
 
 Mollusca
-
-Mollusques
-
 Helix pomatia L.
 
+Mollusques
 Escargot de Bourgogne
 
 Mammalia
@@ -2298,21 +2260,17 @@ Mammalia
 Mammifères
 
 Insectivora
-
-Insectivores
-
 Erinaceus europaeus L.
 Soricidae, sp.
 
+Insectivores
 Hérisson
 toutes les musaraignes
 
 Rodentia
-
-Rongeurs
-
 Gliridae, sp.
 
+Rongeurs
 tous les gliridés (loir, lérot)
 
 30
