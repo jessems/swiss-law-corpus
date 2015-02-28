@@ -4,8 +4,8 @@ sr: "451.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839"
 title: "Verordnung vom 1. Mai 1996 über den Schutz der Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung (Moorlandschaftsverordnung)"
 lang: "de"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20081201-de-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20150301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20150301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,13 @@ Verordnung
 über den Schutz der Moorlandschaften
 von besonderer Schönheit und von nationaler Bedeutung
 (Moorlandschaftsverordnung)
-vom 1. Mai 1996 (Stand am 1. Dezember 2008)
+vom 1. Mai 1996 (Stand am 1. März 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 23b Absatz 3 und 23c Absatz 1 des Bundesgesetzes
 vom 1. Juli 19661 über den Natur- und Heimatschutz (NHG),
 verordnet:
+
 Art. 1
 
 Bundesinventar
@@ -70,7 +71,8 @@ SR 451
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 3
-Fassung gemäss Ziff. I 5 der V vom 15. Jan. 2003 über die Änderung der Einsichtnahmeregelung in den Biotopverordnungen nach Artikel 18a NHG (AS 2003 249).
+Fassung gemäss Ziff. I 5 der V vom 15. Jan. 2003 über die Änderung der Einsichtnahmeregelung in den Biotopverordnungen nach Artikel 18a NHG, in Kraft seit 1. Febr. 2003
+(AS 2003 249).
 
 1
 
@@ -98,8 +100,7 @@ Schutzziele
 
 a.
 
-ist die Landschaft vor Veränderungen zu schützen, welche die Schönheit
-oder die nationale Bedeutung der Moorlandschaft beeinträchtigen;
+ist die Landschaft vor Veränderungen zu schützen, welche die Schönheit oder die nationale Bedeutung der Moorlandschaft beeinträchtigen;
 
 b.
 
@@ -171,8 +172,7 @@ in Einklang stehen;
 f.
 
 dort, wo eine Wiederherstellung nach Artikel 25a NHG nicht möglich oder
-für die Erreichung der Schutzziele unverhältnismässig ist, angemessener
-Ersatz oder Ausgleich erfolgt, insbesondere durch die Schaffung, Vergrösserung oder Revitalisierung von Biotopen, die Aufwertung von für die Moorlandschaft charakteristischen Elementen und Strukturen, die Verbesserung
+für die Erreichung der Schutzziele unverhältnismässig ist, angemessener Ersatz oder Ausgleich erfolgt, insbesondere durch die Schaffung, Vergrösserung oder Revitalisierung von Biotopen, die Aufwertung von für die Moorlandschaft charakteristischen Elementen und Strukturen, die Verbesserung
 der nachhaltigen moor- und moorlandschaftstypischen Nutzung oder Massnahmen des ökologischen Ausgleichs nach Artikel 15 NHV6.
 
 Art. 6
@@ -184,9 +184,8 @@ Fristen
 getroffen werden.
 2 Für die finanzschwachen und mittelstarken Kantone, die durch den Moorland-
 
-schaftsschutz stark belastet sind, beträgt die Frist für jene Objekte, die in ihrer
-Erhaltung nicht gefährdet sind, sechs Jahre. Das Eidgenössische Departement für
-Umwelt, Verkehr, Energie und Kommunikation7 bezeichnet die betreffenden Kantone.
+schaftsschutz stark belastet sind, beträgt die Frist für jene Objekte, die in ihrer Erhaltung nicht gefährdet sind, sechs Jahre. Das Eidgenössische Departement für Umwelt,
+Verkehr, Energie und Kommunikation7 bezeichnet die betreffenden Kantone.
 Art. 7
 
 Vorsorglicher Schutz
@@ -200,7 +199,13 @@ Behebung von Beeinträchtigungen
 
 Die Kantone sorgen dafür, dass bestehende Beeinträchtigungen von Objekten bei
 jeder sich bietenden Gelegenheit soweit als möglich behoben werden.
+Art. 9
 
+Pflichten des Bundes
+
+1 Die Behörden und Amtsstellen des Bundes sowie seiner Anstalten und Betriebe
+
+sind bei ihrer Tätigkeit zur Einhaltung der Schutzziele verpflichtet.
 6
 7
 
@@ -211,15 +216,9 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 3
 
 451.35
-Art. 9
 
 Natur- und Heimatschutz
 
-Pflichten des Bundes
-
-1 Die Behörden und Amtsstellen des Bundes sowie seiner Anstalten und Betriebe
-
-sind bei ihrer Tätigkeit zur Einhaltung der Schutzziele verpflichtet.
 2 Sie treffen die Massnahmen nach den Artikeln 5, 7 und 8 in den Bereichen, in
 
 denen sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind.
@@ -243,9 +242,7 @@ Art. 12
 
 Änderung bisherigen Rechts
 
-Die Öko-Beitragsverordnung vom 24. Januar 19969 wird wie folgt geändert:
-Art. 7 Abs. 3
-…
+…9
 Art. 1310
 Art. 14
 
@@ -260,7 +257,7 @@ Diese Verordnung tritt am 1. Juli 1996 in Kraft.
 4
 
 SR 451.1
-[AS 1996 1007, 1997 2498 Art. 35. AS 1999 295 Art. 6 Bst. b]
+Die Änderung kann unter AS 1996 1839 konsultiert werden.
 Aufgehoben durch Ziff. I der V vom 25. Febr. 2004, mit Wirkung seit 1. Mai 2004
 (AS 2004 1833).
 
@@ -301,7 +298,6 @@ ZG, SZ
 22 Gamperfin
 25 Ibergeregg
 27 Les Pontins
-33 Les Gurles
 
 11
 
@@ -349,12 +345,11 @@ L’Abbaye, Le Chenit
 SG
 Grabs
 SZ
-Alpthal, Einsiedeln, Oberiberg, Schwyz, Unteriberg
+Alpthal, Einsiedeln,
+Oberiberg, Schwyz,
+Unteriberg
 BE
 Saint-Imier, Sonvilier
-FR
-Grangettes, Marsens,
-Maules, Riaz, Romanens
 
 Aufnahme Revisionen
 
@@ -374,28 +369,31 @@ Aufnahme Revisionen
 1996
 1996
 1996
-1966
 1996
+1996
+
+2007
+
+1996
+
+1996
+1996
+1996
+1996
+1996
+
+2007
 
 2007
 
 1996
 
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-
 2007
+
 2001
-2007
-2007
 
-Fassung gemäss Ziff. I Abs. 1 der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2655).
+Fassung gemäss Ziff. I Abs. 1 der V vom 16. Mai 2007 (AS 2007 2655). Bereinigt
+gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 433).
 
 5
 
@@ -407,10 +405,11 @@ Nr. Lokalität
 
 Kanton(e)
 
+33 Les Gurles
+
+FR
+
 35 La Chaux-d’Abel
-
-BE, JU
-
 37 Hirzel
 38 Rotmoos/Eriz
 39 Lac de Lussy
@@ -431,7 +430,9 @@ La Lécherette
 105 Unterägeri
 106 Wetzikon/Hinwil
 
-Le Noirmont, Les Bois,
+Grangettes, Marsens,
+Maules, Riaz, Romanens
+BE, JU Le Noirmont, Les Bois,
 Muriaux, Saint-Imier,
 Sonvilier
 ZH
@@ -497,28 +498,21 @@ Neuenberg
 SG
 163 Gurnigel/Gantrisch
 
-BE
-
-189 Lucomagno/Dötra
-204 Göscheneralp
-
-TI
-UR
-
 6
 
 Gemeinde(n)
+
+BE
 
 Lauenen, Lenk
 Ebnat-Kappel, Gommiswald, Rieden, Wattwil
 Blumenstein, Guggisberg,
 Rüeggisberg, Rüschegg,
 Rüti bei Riggisberg
-Olivone
-Göschenen
 
 Aufnahme Revisionen
 
+1996
 1996
 1996
 1996
@@ -548,9 +542,8 @@ Aufnahme Revisionen
 1996
 
 2004
+2015
 
-1996
-1996
 1996
 1996
 1996
@@ -568,6 +561,12 @@ Kanton(e)
 
 Gemeinde(n)
 
+189 Lucomagno/Dötra
+TI
+Olivone
+204 Göscheneralp
+UR
+Göschenen
 217 Alp Flix
 GR
 Sur
@@ -671,15 +670,11 @@ Poschiavo
 LU
 Escholzmatt, Flühli,
 Marbach
-378 Neeracher Ried
-ZH
-Dielsdorf, Hochfelden,
-Höri, Neerach, Niederglatt,
-Niederhasli, Stadel,
-Steinmaur
 
 Aufnahme Revisionen
 
+1996
+1996
 1996
 1996
 1996
@@ -725,13 +720,14 @@ Aufnahme Revisionen
 1996
 1996
 1996
-1996
 
 7
 
 451.35
 
 Nr. Lokalität
+
+378 Neeracher Ried
 
 385 Lützelsee
 387 Gräppelen
@@ -755,6 +751,11 @@ ZH
 
 Gemeinde(n)
 
+Dielsdorf, Hochfelden,
+Höri, Neerach, Niederglatt,
+Niederhasli, Stadel,
+Steinmaur
+ZH
 Bubikon, Gossau,
 Grüningen, Hombrechtikon,
 Stäfa
@@ -783,6 +784,8 @@ Poschiavo
 Aufnahme Revisionen
 
 1996
+
+1996
 1996
 1996
 1996
@@ -809,9 +812,9 @@ und von nationaler Bedeutung
 
 12
 
-Der Text dieses Anhangs und seiner Änd. wird in der AS nicht veröffentlicht
-(siehe AS 2001 1894, 2004 1833, 2007 2655). Nach Art. 2 Abs. 2 kann er jederzeit beim
-Bundesamt für Umwelt und bei den Kantonen eingesehen werden.
+Der Anhang und seine Änd. werden in der AS nicht veröffentlicht (AS 2001 1894,
+2004 1833, 2007 2655, 2015 433). Der Text kann nach Art. 2 Abs. 2 jederzeit unentgeltlich beim Bundesamt für Umwelt unter www.bafu.admin.ch > Themen > Schutzgebiete &
+Biotopinventare > Moore und Moorlandschaften > Moorlandschaften > Objektbeschreibungen und bei den zuständigen kantonalen Stellen eingesehen werden.
 
 9
 
