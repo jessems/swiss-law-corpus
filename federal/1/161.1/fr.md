@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/688_688_688"
 title: "Loi fédérale du 17 décembre 1976 sur les droits politiques (LDP)"
 short: "LDP"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20130101-fr-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20150301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20150301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les droits politiques
 
 161.1
 
-du 17 décembre 1976 (Etat le 1er janvier 2013)
+du 17 décembre 1976 (Etat le 1er mars 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 44, 66, 72 à 74, 90 et 122 de la constitution1,2
@@ -50,16 +50,16 @@ l’acte d’origine a été déposé.
 
 RO 1978 688
 1
-[RS 1 3; RO 1962 1695, 1971 329, 1984 290]. Aux dispositions mentionnées
-correspondent actuellement les art. 39, 136, 149 et 192 de la Constitution du 18 avril 1999
-(RS 101).
+[RS 1 3; RO 1962 1695, 1971 329, 1984 290]. Aux disp. mentionnées correspondent
+actuellement les art. 39, 136, 149 et 192 de la Constitution du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er mars 2000
 (RO 2000 411; FF 1999 7145).
 3
 FF 1975 I 1337
 4
-Abrogé par le ch. I de la LF du 21 juin 2002 (RO 2002 3193; FF 2001 6051).
+Abrogé par le ch. I de la LF du 21 juin 2002, avec effet au 1er janv. 2003 (RO 2002 3193;
+FF 2001 6051).
 5
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte,
 droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
@@ -131,16 +131,17 @@ Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15
 (RO 1994 2414; FF 1993 III 405).
 Phrase introduite par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3193; FF 2001 6051).
-Abrogés par le ch. I de la LF du 18 mars 1994 (RO 1994 2414; FF 1993 III 405).
+Abrogés par le ch. I de la LF du 18 mars 1994, avec effet au 15 nov. 1994 (RO 1994 2414;
+FF 1993 III 405).
 Nouvelle teneur selon le ch. I 1 de la LF du 23 mars 2007 sur la révision de la législation
 sur les droits politiques, en vigueur depuis le 1er janv. 2008 (RO 2007 4635;
 FF 2006 5001).
 
-161.1
-
-Loi fédérale
+Droits politiques. LF
 
 Art. 7
+
+161.1
 
 Vote anticipé
 
@@ -275,16 +276,14 @@ Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 
 Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 15 janv. 2009
 (RO 2009 1; FF 2006 8779 8797).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
+
+Droits politiques. LF
 
 161.1
 
-Loi fédérale
-
-ses arguments au Conseil fédéral, lequel les reprend dans ses explications. Le
-Conseil fédéral peut modifier ou refuser de reprendre des commentaires portant
-atteinte à l’honneur, manifestement contraires à la vérité ou trop longs. Il ne reprend
-les renvois à des sources électroniques que si leurs auteurs déclarent par écrit que ces
+ses arguments au Conseil fédéral, lequel les reprend dans ses explications. Le Conseil fédéral peut modifier ou refuser de reprendre des commentaires portant atteinte à
+l’honneur, manifestement contraires à la vérité ou trop longs. Il ne reprend les renvois à des sources électroniques que si leurs auteurs déclarent par écrit que ces
 sources ne contiennent pas d’indications illicites ni n’aiguillent l’internaute vers des
 publications électroniques au contenu illicite.21
 3 Les électeurs reçoivent, au plus tôt quatre semaines avant le jour de la votation
@@ -324,10 +323,7 @@ d.
 s’ils contiennent des remarques portant atteinte à l’honneur ou sont marqués
 de signes;
 
-e.
-
-…26.
-
+e.26 …
 2 Les causes de nullité et d’annulation découlant de la procédure cantonale (enve-
 
 loppe électorale, timbre de contrôle, etc.) sont réservées.
@@ -346,14 +342,15 @@ sur les droits politiques, en vigueur depuis le 1er janv. 2008 (RO 2007 4635;
 FF 2006 5001).
 Expression supprimée par le ch. II 4 de la LF du 20 mars 2008 relative à la mise à jour
 formelle du droit fédéral avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789). Il a
-été tenu compte de cette modification dans tout le présent texte.
+été tenu compte de cette mod. dans tout le texte.
 Phrase introduite par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3193; FF 2001 6051).
 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994
 (RO 1994 2414, 2006 2095; FF 1993 III 405).
-Abrogée par le ch. II de la LF du 22 mars 1991 (RO 1991 2388; FF 1990 III 429).
+Abrogée par le ch. II de la LF du 22 mars 1991, avec effet au 1er juil. 1992
+(RO 1991 2388; FF 1990 III 429).
 
 5
 
@@ -418,19 +415,19 @@ peuple et les cantons, à moins que le projet n’en dispose autrement.
 Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3193; FF 2001 6051).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
-Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avril 1997
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
+Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avr. 1997
 (RO 1997 753; FF 1993 III 405).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
-en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+Nouvelle teneur selon le ch. 2 de l’annexe à la L du 17 juin 2005 sur le TF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+
+Droits politiques. LF
 
 161.1
-
-Loi fédérale
 
 4 Si la modification du droit ne souffre aucun retard et que le résultat de la votation
 
@@ -460,7 +457,9 @@ la population35.
 
 2 Se fondant sur l’effectif de la population validé conformément à l’art. 13 de la loi
 
-du 22 juin 2007 sur le recensement de la population, le Conseil fédéral fixe le nombre de sièges attribués à chaque canton lors des prochaines élections pour le renouvellement intégral du Conseil national.
+du 22 juin 2007 sur le recensement de la population, le Conseil fédéral fixe le
+nombre de sièges attribués à chaque canton lors des prochaines élections pour le
+renouvellement intégral du Conseil national.
 Art. 1736
 
 Mode de répartition
@@ -482,11 +481,11 @@ n’atteint pas ce chiffre obtient un siège et ne participe plus à la réparti
 
 Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3193; FF 2001 6051).
-Nouvelle teneur selon l’art. 17 ch. 1 de la LF du 22 juin 2007 sur le recensement,
-en vigueur depuis le 1er janv. 2008 (RO 2007 6743; FF 2007 55).
+Nouvelle teneur selon l’art. 17 ch. 1 de la LF du 22 juin 2007 sur le recensement, en
+vigueur depuis le 1er janv. 2008 (RO 2007 6743; FF 2007 55).
 RS 431.112
-Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis
-le 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
+Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
+15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
 
@@ -502,9 +501,9 @@ Droits politiques
 
 le chiffre de la population de résidence des cantons restants est divisé
 par le nombre des sièges qui n’ont pas encore été attribués. Le nombre
-entier immédiatement supérieur au quotient obtenu constitue le deuxième chiffre de répartition. Chaque canton dont la population n’atteint pas
-ce chiffre obtient un siège et ne participe plus à la répartition des sièges
-restants.
+entier immédiatement supérieur au quotient obtenu constitue le deuxième chiffre de répartition. Chaque canton dont la population n’atteint
+pas ce chiffre obtient un siège et ne participe plus à la répartition des
+sièges restants.
 cette opération est répétée jusqu’à ce que les cantons restants atteignent
 le dernier chiffre de répartition.
 
@@ -548,17 +547,15 @@ Art. 20a40
 
 8
 
-Abrogé par le ch. II 1 de l’annexe à la loi du 13 déc. 2002 sur le Parlement, avec effet au
-premier jour de la session d’hiver 2007 (RO 2003 3543; FF 2001 3298 5181).
+Abrogé par le ch. II 1 de l’annexe à la L du 13 déc. 2002 sur le Parlement, avec effet au
+3 déc. 2007 (RO 2003 3543; FF 2001 3298 5181).
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er mars 2000
 (RO 2000 411; FF 1999 7145).
 Introduit par le ch. I de la LF du 18 mars 1994 (RO 1994 2414; FF 1993 III 405). Abrogé
 par le ch. II 4 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral,
 avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 
-161.1
-
-Loi fédérale
+Droits politiques. LF
 
 Chapitre 2
 Section 1
@@ -569,6 +566,8 @@ Candidatures
 Art. 2142
 
 Date limite du dépôt des listes de candidats
+
+161.1
 
 1 Le droit cantonal fixe un lundi compris entre le 1er août et le 30 septembre de
 
@@ -704,11 +703,11 @@ Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 
-161.1
-
-Loi fédérale
+Droits politiques. LF
 
 Art. 2751
+
+161.1
 
 Candidatures multiples
 
@@ -758,9 +757,10 @@ Listes électorales
 
 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
-Abrogé par le ch. I de la LF du 18 mars 1994 (RO 1994 2414; FF 1993 III 405).
+Abrogé par le ch. I de la LF du 18 mars 1994, avec effet au 15 nov. 1994 (RO 1994 2414;
+FF 1993 III 405).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
 Nouvelle teneur de la phrase selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 Nouvelle teneur de la phrase selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
@@ -828,7 +828,7 @@ Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
-Introduit par l’art. 21 ch. 1 de la loi du 18 juin 2004 sur les publications officielles
+Introduit par l’art. 21 ch. 1 de la L du 18 juin 2004 sur les publications officielles
 (RO 2004 4929; FF 2003 7047). Nouvelle teneur selon le ch. II 4 de la LF du 20 mars
 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008
 (RO 2008 3437; FF 2007 5789).
@@ -837,9 +837,9 @@ Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994
 (RO 1994 2414; FF 1993 III 405).
 
-161.1
+Droits politiques. LF
 
-Loi fédérale
+161.1
 
 2 Les cantons font remettre aux électeurs, au plus tard dix jours avant le jour fixé
 
@@ -944,16 +944,16 @@ d.
 s’ils contiennent des remarques portant atteinte à l’honneur ou sont marqués
 de signes;
 
-e.
-
-…68.
-
+e.68 …
 2 Lorsque le nom d’un candidat figure plus de deux fois sur un bulletin, les répéti-
 
 tions en surnombre sont biffées.
 3 Lorsqu’un bulletin électoral contient plus de noms qu’il n’y a de sièges à occuper,
 
 les derniers noms sont biffés.
+4 Les causes de nullité et d’annulation découlant de la procédure cantonale (enve-
+
+loppe électorale, timbre de contrôle, etc.) sont réservées.69
 
 64
 65
@@ -961,6 +961,7 @@ les derniers noms sont biffés.
 67
 
 68
+69
 
 14
 
@@ -973,15 +974,15 @@ Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 19
 Phrases abrogées par le ch. II 4 de la LF du 20 mars 2008 relative à la mise à jour formelle
 du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437;
 FF 2007 5789).
-Abrogée par le ch. II de la LF du 22 mars 1991 (RO 1991 2388; FF 1990 III 429).
+Abrogée par le ch. II de la LF du 22 mars 1991, avec effet au 1er juil. 1992
+(RO 1991 2388; FF 1990 III 429).
+Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994
+(RO 1994 2414; FF 1993 III 405).
+
+Droits politiques. LF
 
 161.1
 
-Loi fédérale
-
-4 Les causes de nullité et d’annulation découlant de la procédure cantonale (enve-
-
-loppe électorale, timbre de contrôle, etc.) sont réservées.69
 5 Le canton qui expérimente le vote électronique fixe dans son droit les conditions de
 
 la validité et les motifs de l’invalidité du vote.70
@@ -1009,7 +1010,8 @@ e.72 le total des suffrages nominatifs et des suffrages complémentaires obtenus
 par chacune des listes (suffrages de parti);
 f.
 
-pour les listes apparentées, le nombre total des suffrages obtenus par le groupe de listes;
+pour les listes apparentées, le nombre total des suffrages obtenus par le
+groupe de listes;
 
 g.
 
@@ -1028,7 +1030,6 @@ quotient obtenu constitue le chiffre de répartition.74
 contient de fois ce chiffre de répartition.75
 3 …76
 
-69
 70
 71
 72
@@ -1037,8 +1038,6 @@ contient de fois ce chiffre de répartition.75
 75
 76
 
-Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994
-(RO 1994 2414; FF 1993 III 405).
 Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3193; FF 2001 6051).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
@@ -1051,7 +1050,8 @@ Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
-Abrogé par le ch. I de la LF du 18 mars 1994 (RO 1994 2414; FF 1993 III 405).
+Abrogé par le ch. I de la LF du 18 mars 1994, avec effet au 15 nov. 1994
+(RO 1994 2414; FF 1993 III 405).
 
 15
 
@@ -1139,11 +1139,11 @@ Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 
-161.1
-
-Loi fédérale
+Droits politiques. LF
 
 Art. 4580
+
+161.1
 
 Election tacite
 
@@ -1235,10 +1235,7 @@ d.
 s’ils contiennent des remarques portant atteinte à l’honneur ou sont marqués
 de signes;
 
-e.
-
-…83.
-
+e.83 …
 2 Les causes de nullité et d’annulation découlant de la procédure cantonale (enve-
 
 loppe électorale, timbre de contrôle, etc.) sont réservées.84
@@ -1280,7 +1277,8 @@ Les art. 47 à 49 sont applicables aux élections de remplacement.
 
 18
 
-Abrogée par le ch. II de la LF du 22 mars 1991 (RO 1991 2388; FF 1990 III 429).
+Abrogée par le ch. II de la LF du 22 mars 1991, avec effet au 1er juil. 1992
+(RO 1991 2388; FF 1990 III 429).
 Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994
 (RO 1994 2414; FF 1993 III 405).
 Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
@@ -1292,9 +1290,7 @@ FF 2006 5001).
 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 
-161.1
-
-Loi fédérale
+Droits politiques. LF
 
 Chapitre 4
 
@@ -1303,6 +1299,8 @@ Publication des résultats et vérification des pouvoirs
 Art. 52
 
 Avis d’élection; publication des résultats de l’élection
+
+161.1
 
 1 Après l’établissement des résultats, le gouvernement cantonal donne connaissance
 
@@ -1351,9 +1349,9 @@ Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
-Phrase introduite par l’art. 21 ch. 1 de la loi du 18 juin 2004 sur les publications
+Phrase introduite par l’art. 21 ch. 1 de la L du 18 juin 2004 sur les publications
 officielles, en vigueur depuis le 1er janv. 2005 (RO 2004 4929; FF 2003 7047).
-Introduit par l’art. 17 ch. 1 de la loi du 21 mars 1986 sur les publications officielles,
+Introduit par l’art. 17 ch. 1 de la L du 21 mars 1986 sur les publications officielles,
 en vigueur depuis le 15 mai 1987 (RO 1987 600; FF 1983 III 441).
 Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994
 (RO 1994 2414; FF 1993 III 405).
@@ -1431,9 +1429,7 @@ Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
 
-161.1
-
-Loi fédérale
+Droits politiques. LF
 
 Titre 4100
 Chapitre 1
@@ -1444,6 +1440,8 @@ Référendum obligatoire
 Art. 58
 
 Publication
+
+161.1
 
 Les actes soumis au référendum obligatoire sont publiés après leur adoption par
 l’Assemblée fédérale. Le Conseil fédéral ordonne la votation.
@@ -1483,15 +1481,15 @@ Lorsque la demande de référendum a abouti, le Conseil fédéral ordonne l’or
 La modification du titre quatrième (art. 59 à 67) du 21 juin 1996 (RO 1997 753) est
 applicable uniquement aux actes législatifs que les Chambres fédérales adopteront après le
 31 mars 1997 (art. 2 al. 1 de l’O du 21 fév. 1997 – RO 1997 760).
-Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avril 1997
+Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avr. 1997
 (RO 1997 753; FF 1993 III 405).
 Abrogé par le ch. II 4 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avril 1997
+Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avr. 1997
 (RO 1997 753; FF 1993 III 405).
-Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avril 1997
+Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avr. 1997
 (RO 1997 753; FF 1993 III 405).
-Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avril 1997
+Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avr. 1997
 (RO 1997 753; FF 1993 III 405).
 
 21
@@ -1552,27 +1550,27 @@ d’écrire et il tait les instructions qu’il a reçues de lui.114
 
 22
 
-Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avril 1997
+Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avr. 1997
 (RO 1997 753; FF 1993 III 405).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
 RS 311.0
-Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avril 1997
+Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avr. 1997
 (RO 1997 753; FF 1993 III 405).
 Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3193; FF 2001 6051).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
-Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avril 1997
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
+Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avr. 1997
 (RO 1997 753; FF 1993 III 405).
 
-161.1
+Droits politiques. LF
 
-Loi fédérale
+161.1
 
 2 L’électeur doit donner toutes les autres indications permettant de vérifier son iden-
 
@@ -1622,11 +1620,13 @@ Art. 65118
 115
 
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
 116 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
-117 Abrogé par le ch. I de la LF du 21 juin 1996 (RO 1997 753; FF 1993 III 405).
-118 Abrogé par le ch. I de la LF du 21 juin 1996 (RO 1997 753; FF 1993 III 405).
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
+117 Abrogé par le ch. I de la LF du 21 juin 1996, avec effet au 1er avr. 1997 (RO 1997 753;
+FF 1993 III 405).
+118 Abrogé par le ch. I de la LF du 21 juin 1996, avec effet au 1er avr. 1997 (RO 1997 753;
+FF 1993 III 405).
 
 23
 
@@ -1683,7 +1683,7 @@ compétence de demander le référendum.
 24
 
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
@@ -1691,16 +1691,16 @@ Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
 Nouvelle teneur selon le ch. II 4 de la LF du 20 mars 2008 relative à la mise à jour
 formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437;
 FF 2007 5789).
-Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avril 1997
+Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avr. 1997
 (RO 1997 753; FF 1993 III 405).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
 
-161.1
-
-Loi fédérale
+Droits politiques. LF
 
 Art. 67a125
+
+161.1
 
 Forme
 
@@ -1768,17 +1768,16 @@ tiative populaire recueillent des signatures doivent contenir les indications su
 
 129
 
-Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avril 1997
+Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avr. 1997
 (RO 1997 753; FF 1993 III 405).
-Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avril 1997
+Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avr. 1997
 (RO 1997 753; FF 1993 III 405).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
-La modification du titre cinquième (art. 68 à 74) du 21 juin 1996 (RO 1997 753) est
-applicable uniquement aux initiatives populaires pour lesquelles la récolte des signatures
-commencera après le 31 mars 1997 (art. 2 al. 2 de l’O du 26 fév. 1997 – RO 1997 760).
+La mod. du titre cinquième (art. 68 à 74) du 21 juin 1996 (RO 1997 753) est applicable
+uniquement aux initiatives populaires pour lesquelles la récolte des signatures commencera après le 31 mars 1997 (art. 2 al. 2 de l’O du 26 fév. 1997 – RO 1997 760).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
 
 25
 
@@ -1834,27 +1833,27 @@ Quiconque télécharge, en vue d’une initiative populaire, une liste à faire 
 26
 
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009 (Retrait conditionnel
 d’une initiative populaire), en vigueur depuis le1er fév. 2010 (RO 2010 271;
 FF 2009 3143 3161).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
 RS 311.0
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
-Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avril 1997
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
+Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avr. 1997
 (RO 1997 753; FF 1993 III 405).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
 Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3193; FF 2001 6051).
 
-161.1
-
-Loi fédérale
+Droits politiques. LF
 
 Art. 70138
+
+161.1
 
 Dispositions complémentaires
 
@@ -1913,13 +1912,13 @@ comité d’initiative ayant encore le droit de vote.
 138
 
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
 139 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
 140 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
 141 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753; FF 1993 III 405).
+1er avr. 1997 (RO 1997 753; FF 1993 III 405).
 
 27
 
@@ -1991,11 +1990,11 @@ populaire), avec effet au 1er fév. 2010 (RO 2010 271; FF 2009 3143 3161).
 
 28
 
-161.1
-
-Loi fédérale
+Droits politiques. LF
 
 Art. 75a146
+
+161.1
 
 Votation populaire
 
@@ -2015,13 +2014,15 @@ initiative conçue en termes généraux est acceptée, la modification
 constitutionnelle y afférente, rédigée de toutes pièces, est soumise au vote du peuple
 et des cantons dans les dix mois qui suivent le vote final de l’Assemblée fédérale.
 
+3bis Les délais prévus aux al. 1 à 3 sont prolongés de six mois, lorsque le moment où
+ils commencent à courir se situe entre dix et trois mois avant le prochain renouvellement intégral du Conseil national.147
 4 Le traitement d’une initiative populaire par le Conseil fédéral et l’Assemblée fédé-
 
 rale ainsi que les délais y relatifs sont régis par la loi du 13 décembre 2002 sur le
-Parlement147.
-Art. 76148
+Parlement148.
+Art. 76149
 
-Contre-projet direct149
+Contre-projet direct150
 
 1 Lorsque l’Assemblée fédérale élabore un contre-projet, trois questions seront sou-
 
@@ -2048,16 +2049,20 @@ questions sans réponse ne sont pas prises en considération.
 tat donné par les réponses à la troisième question qui emporte la décision. Entre en
 vigueur le texte qui, à cette question, recueille le plus de voix d’électeurs et le plus
 de voix de cantons.
-
 146
+147
+148
+149
+150
 
 Introduit par le ch. I de la LF du 25 sept. 2009 (Retrait conditionnel d’une initiative
 populaire), en vigueur depuis le 1er fév. 2010 (RO 2010 271; FF 2009 3143 3161).
-147 RS 171.10
-148 Abrogé par le ch. II de la LF du 7 oct. 1988 (RO 1989 260; FF 1987 III 369 380).
+Introduit par le ch. I de la LF du 26 sept. 2014 (Election du Conseil National), en vigueur
+depuis le 1er mars 2015 (RO 2015 543; FF 2013 8255).
+RS 171.10
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er mars 2000
 (RO 2000 411; FF 1999 7145).
-149 Introduit par le ch. I de la LF du 25 sept. 2009 (Retrait conditionnel d’une initiative
+Introduit par le ch. I de la LF du 25 sept. 2009 (Retrait conditionnel d’une initiative
 populaire), en vigueur depuis le 1er fév. 2010 (RO 2010 271; FF 2009 3143 3161).
 
 29
@@ -2066,7 +2071,7 @@ populaire), en vigueur depuis le 1er fév. 2010 (RO 2010 271; FF 2009 3143 3161)
 
 Droits politiques
 
-Titre 5a150
+Titre 5a151
 
 Registre des partis politiques
 
@@ -2076,7 +2081,7 @@ Art. 76a
 a.
 
 qu’il revête la forme juridique d’une association au sens des art. 60 à 79 du
-code civil151;
+code civil152;
 
 b.
 
@@ -2114,22 +2119,21 @@ Recours
 
 1 Le recours au gouvernement cantonal est recevable contre:
 
-a.152 la violation des dispositions sur le droit de vote selon les art. 2 à 4, l’art. 5,
+a.153 la violation des dispositions sur le droit de vote selon les art. 2 à 4, l’art. 5,
 al. 3 et 6, et les art. 62 et 63 (recours touchant le droit de vote);
-b.153 des irrégularités affectant les votations (recours touchant les votations);
+b.154 des irrégularités affectant les votations (recours touchant les votations);
 c.
 
 des irrégularités affectant la préparation et l’exécution des élections au Conseil national (recours touchant les élections).
 
 2 Le recours doit être déposé par lettre recommandée dans les trois jours qui suivent
 
-la découverte du motif du recours, mais au plus tard le troisième jour après la publication des résultats dans la feuille officielle du canton.154
-
-150
+la découverte du motif du recours, mais au plus tard le troisième jour après la publication des résultats dans la feuille officielle du canton.155
 151
 152
 153
 154
+155
 
 30
 
@@ -2143,16 +2147,16 @@ Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3193; FF 2001 6051).
 
-161.1
-
-Loi fédérale
+Droits politiques. LF
 
 Art. 78
+
+161.1
 
 Mémoire de recours
 
 1 Les mémoires de recours doivent être motivés par un bref exposé des faits.
-2 …155
+2 …156
 
 Art. 79
 
@@ -2167,44 +2171,45 @@ autant que possible avant la clôture du scrutin de l’élection ou de la votat
 mesures permettant de remédier aux défauts constatés.
 2bis Le gouvernement cantonal rejette le recours sans approfondir l’examen de
 l’affaire s’il constate que les irrégularités invoquées ne sont ni d’une nature ni d’une
-importance telles qu’elles ont pu influencer de façon déterminante le résultat principal de la votation ou de l’élection.156
+importance telles qu’elles ont pu influencer de façon déterminante le résultat principal de la votation ou de l’élection.157
 3 Le gouvernement cantonal notifie sa décision sur recours et les autres mesures pri-
 
 ses conformément aux art. 34 à 38 et 61, al. 2, de la loi fédérale du 20 décembre
-1968 sur la procédure administrative157 et les communique aussi à la Chancellerie
-fédérale.158
-Art. 80159
+1968 sur la procédure administrative158 et les communique aussi à la Chancellerie
+fédérale.159
+Art. 80160
 
 Recours devant le Tribunal fédéral
 
 1 Les décisions sur recours des gouvernements cantonaux (art. 77) peuvent faire
 
 l’objet d’un recours devant le Tribunal fédéral conformément à la loi du 17 juin 2005
-sur le Tribunal fédéral160.
+sur le Tribunal fédéral161.
 2 Les décisions de la Chancellerie fédérale relatives au non-enregistrement d’un parti
 
 dans le registre des partis ou au non-aboutissement d’une initiative populaire ou d’un
 référendum peuvent faire l’objet d’un recours devant le Tribunal fédéral. Il n’est en
 revanche pas recevable contre la simple mention, dans la Feuille fédérale, que
 l’initiative populaire ou la demande de référendum n’a manifestement pas atteint le
-nombre de signatures visé aux art. 66, al. 1, et 72, al. 1.161
+nombre de signatures visé aux art. 66, al. 1, et 72, al. 1.162
 
-155
 156
 157
 158
 159
 160
 161
+162
 
-Abrogé par le ch. I de la LF du 18 mars 1994 (RO 1994 2414; FF 1993 III 405).
+Abrogé par le ch. I de la LF du 18 mars 1994, avec effet au 15 nov. 1994 (RO 1994 2414;
+FF 1993 III 405).
 Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994
 (RO 1994 2414; FF 1993 III 405).
 RS 172.021
 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
-en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+Nouvelle teneur selon le ch. 2 de l’annexe à la L du 17 juin 2005 sur le TF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 RS 173.110
 Nouvelle teneur selon le ch. I 1 de la LF du 23 mars 2007 sur la révision de la législation
 sur les droits politiques, en vigueur depuis le 1er janv. 2008 (RO 2007 4635;
@@ -2221,7 +2226,7 @@ Droits politiques
 Tribunal fédéral contre les décisions de la Chancellerie fédérale relatives à la validité
 formelle de la liste de signatures (art. 69, al. 1) ou au titre de l’initiative (art. 69,
 al. 2).
-Art. 81 et 82162
+Art. 81 et 82163
 
 Titre 7
 
@@ -2233,7 +2238,7 @@ Droit cantonal
 
 Le droit cantonal s’applique dans la mesure où la présente loi et les prescriptions
 d’exécution de la Confédération ne contiennent pas d’autres dispositions. La loi
-fédérale d’organisation judiciaire du 16 décembre 1943163 est réservée.
+fédérale d’organisation judiciaire du 16 décembre 1943164 est réservée.
 Art. 84
 
 Utilisation de techniques nouvelles
@@ -2241,42 +2246,42 @@ Utilisation de techniques nouvelles
 1 Le Conseil fédéral peut autoriser les gouvernements cantonaux à édicter des dis-
 
 positions dérogeant à la présente loi s’ils entendent utiliser des moyens techniques
-nouveaux pour établir les résultats des scrutins.164
+nouveaux pour établir les résultats des scrutins.165
 2 L’utilisation de moyens techniques lors des scrutins est soumise à l’autorisation du
 
-Conseil fédéral.165
+Conseil fédéral.166
 
-162
+163
 
-Abrogés par le ch. 2 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, avec effet
-au 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
-163 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+Abrogés par le ch. 2 de l’annexe à la L du 17 juin 2005 sur le TF, avec effet au
+1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+164 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
 ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
-art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
-ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
+art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 app. ch. 5,
+1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205
-art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 sur le Tribunal fédéral
+art. 131 al. 1]. Voir actuellement la L du 17 juin 2005 sur le Tribunal fédéral
 (RS 173.110).
-164 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
+165 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 15 nov. 1994 (RO 1994 2414; FF 1993 III 405).
-165 Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994
+166 Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994
 (RO 1994 2414; FF 1993 III 405).
 
 32
 
+Droits politiques. LF
+
 161.1
 
-Loi fédérale
-
-Art. 85166
-Art. 86167
+Art. 85167
+Art. 86168
 
 Gratuité des actes administratifs
 
@@ -2286,7 +2291,7 @@ vertu de la présente loi. Lorsqu’il s’agit de recours dilatoires ou contrai
 foi, les frais peuvent être mis à la charge du recourant.
 2 Pour la procédure devant le Tribunal fédéral, les frais sont régis par la loi du 17 juin
 
-2005 sur le Tribunal fédéral168.
+2005 sur le Tribunal fédéral169.
 Art. 87
 
 Relevés statistiques
@@ -2310,41 +2315,41 @@ Art. 88
 
 Modification de lois fédérales
 
-… 169
+… 170
 Art. 89
 
 Abrogation de lois fédérales
 
 Sont abrogées:
 
-166
 167
 168
 169
 170
 171
 172
+173
 
 a.
 
-la loi fédérale du 19 juillet 1872170 sur les élections et votations fédérales;
+la loi fédérale du 19 juillet 1872171 sur les élections et votations fédérales;
 
 b.
 
-la loi fédérale du 17 juin 1874171 concernant les votations populaires sur les
+la loi fédérale du 17 juin 1874172 concernant les votations populaires sur les
 lois et arrêtés fédéraux;
 
 c.
 
-la loi fédérale du 23 mars 1962172 concernant le mode de procéder pour les
+la loi fédérale du 23 mars 1962173 concernant le mode de procéder pour les
 initiatives populaires relatives à la revision de la Constitution (loi sur les initiatives populaires);
 
-Abrogé par le ch. 2 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, avec effet
-au 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
-en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+Abrogé par le ch. 2 de l’annexe à la L du 17 juin 2005 sur le TF, avec effet au
+1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+Nouvelle teneur selon le ch. 2 de l’annexe à la L du 17 juin 2005 sur le TF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 RS 173.110
-Les modifications peuvent être consultées au RO 1978 688.
+Les mod. peuvent être consultées au RO 1978 688.
 [RS 1 147; RO 1952 69, 1966 875 art. 9, 1971 1361]
 [RS 1 162; RO 1962 827 art. 11 al. 3]
 [RO 1962 827]
@@ -2357,16 +2362,16 @@ Droits politiques
 
 d.
 
-la loi fédérale du 25 juin 1965173 instituant des facilités en matière de votations et d’élections fédérales;
+la loi fédérale du 25 juin 1965174 instituant des facilités en matière de votations et d’élections fédérales;
 
 e.
 
-la loi fédérale du 8 mars 1963174 répartissant entre les cantons les députés au
+la loi fédérale du 8 mars 1963175 répartissant entre les cantons les députés au
 Conseil national;
 
 f.
 
-la loi fédérale du 14 février 1919175 concernant l’élection du Conseil national.
+la loi fédérale du 14 février 1919176 concernant l’élection du Conseil national.
 
 Chapitre 2
 Dispositions transitoires, exécution et entrée en vigueur
@@ -2382,10 +2387,10 @@ date. Le droit antérieur continue de régir ces cas.
 2 Dix-huit mois après l’entrée en vigueur de la présente loi, seules les listes de signa-
 
 tures conformes à ses dispositions seront admises.
-3 …176
-4 …177
+3 …177
+4 …178
 
-Art. 90a178
+Art. 90a179
 
 Disposition transitoire relative à la modification
 du 25 septembre 2009
@@ -2394,36 +2399,36 @@ Les initiatives populaires qui sont pendantes à l’entrée en vigueur de la mo
 du 25 septembre 2009 de la présente loi sont traitées conformément au nouveau
 droit.
 
-173
 174
 175
 176
+177
 
 [RO 1966 875]
 [RO 1963 415]
 [RS 1 168; RO 1975 601]
 Abrogé par le ch. II 4 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-177 Introduit par le ch. III de la LF du 9 mars 1978 (RO 1978 1694; FF 1977 III 850). Abrogé
+178 Introduit par le ch. III de la LF du 9 mars 1978 (RO 1978 1694; FF 1977 III 850). Abrogé
 par le ch. II 4 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral,
 avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-178 Introduit par le ch. I de la LF du 25 sept. 2009 (Retrait conditionnel d’une initiative
+179 Introduit par le ch. I de la LF du 25 sept. 2009 (Retrait conditionnel d’une initiative
 populaire), en vigueur depuis le 1er fév. 2010 (RO 2010 271; FF 2009 3143 3161).
 
 34
 
-161.1
-
-Loi fédérale
+Droits politiques. LF
 
 Art. 91
+
+161.1
 
 Exécution
 
 1 Le Conseil fédéral arrête les dispositions d’exécution.
 2 Pour être valables, les dispositions cantonales d’exécution doivent être approuvées
 
-par la Confédération179. Elles seront établies dans le délai de dix-huit mois à compter
+par la Confédération180. Elles seront établies dans le délai de dix-huit mois à compter
 de l’adoption de la présente loi par l’Assemblée fédérale.
 Art. 92
 
@@ -2432,14 +2437,14 @@ Référendum et entrée en vigueur
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 1978180
+Date de l’entrée en vigueur: 1er juillet 1978181
 
-179
+180
 
 Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
 des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362;
 FF 1988 II 1293).
-180 ACF du 24 mai 1978
+181 ACF du 24 mai 1978
 
 35
 
