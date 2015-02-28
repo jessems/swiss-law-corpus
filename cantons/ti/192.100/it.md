@@ -3,13 +3,13 @@ jurisdiction: "TI"
 number: "192.100"
 title: "Legge sulla Chiesa evangelica riformata nel Cantone Ticino"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/108072/it"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/108080/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20403"
 format: "pdf"
 ---
 
-2.3.2.1
+192.100
 Legge
 sulla Chiesa evangelica riformata nel Cantone Ticino
 (del 14 aprile 1997)
@@ -52,14 +52,25 @@ Art. 5
 Ogni appartenente alla Chiesa cantonale ed alle Comunità regionali di sedici anni
 compiuti, svizzero o residente, ha diritto di voto e di eleggibilità.
 Tale diritto viene esercitato nella Comunità regionale di residenza.
+Obbligo di notifica di un procedimento penale
+Art. 5a1 Il procuratore pubblico notifica al presidente del Consiglio sinodale, entro tre mesi
+dall’apertura dell’istruzione, l’esistenza di un procedimento penale a carico di un pastore o un
+diacono quando l’ipotesi di reato è tale da pregiudicare l’esercizio della funzione.
 Rimedi di diritto
-1Lo statuto della Chiesa cantonale stabilisce i rimedi di diritto contro le decisioni dei suoi
+1Lo statuto della Chiesa cantonale stabilisce i rimedi di diritto contro le decisioni dei
 Art. 6
-organi e delle Comunità regionali.
+suoi organi e delle Comunità regionali.
 2Le decisioni dell’ultima istanza sono impugnabili al Tribunale cantonale amministrativo secondo la
-1
-legge sulla procedura amministrativa del 24 settembre 2013.
+legge sulla procedura amministrativa del 24 settembre 2013.2
 Norma transitoria
+1
+2
+
+Art. introdotto dalla L 15.12.2014; in vigore dal 1.3.2015 - BU 2015, 52.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
+1
+
+192.100
 Art. 7
 La Chiesa cantonale e le Comunità regionali esistenti sono tenute a conformarsi alla
 presente legge entro il 31 dicembre 1998.
@@ -67,24 +78,11 @@ Entrata in vigore
 1Decorsi i termini per l'esercizio del diritto di referendum, la presente legge è pubblicata
 Art. 8
 nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-1
-
-Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
-serie II/97
-
-1
-
-0
-
-R
-
-2Il Consiglio di Stato ne stabilisce la data di entrata in vigore.2
-
+2Il Consiglio di Stato ne stabilisce la data di entrata in vigore.3
 Pubblicata nel BU 1997, 437.
+
+3
 
 2
 
 Entrata in vigore: 1 luglio 1998 - BU 1997, 437.
-serie II/97
-
-2
