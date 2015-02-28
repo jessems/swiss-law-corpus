@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "222.55.1"
 title: "ARRÊTÉ établissant un contrat-type de travail pour l'agriculture"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/97111/fr"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/97114/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19106"
 format: "pdf"
 ---
 
-Adopté le 03.04.2000, entrée en vigueur le 01.05.2000 - Etat au 01.04.2004 (en vigueur)
+Adopté le 03.04.2000, entrée en vigueur le 01.05.2000 - Etat au 01.03.2015 (en vigueur)
 
 ARRÊTÉ
 établissant un contrat-type de travail pour l'agriculture
@@ -23,8 +23,8 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu l'article 359 du Code des obligations A
 vu l'article premier de la loi du 29 novembre 1967 d'application de la législation fédérale sur le travail B
-vu la publication du projet de contrat-type de travail pour l'agriculture dans la Feuille des avis officiels No 3 du 11 janvier
-2000
+vu la publication du projet de contrat-type de travail pour l'agriculture dans la Feuille des avis officiels
+No 3 du 11 janvier 2000
 vu les oppositions formulées au projet de contrat-type de travail pour l'agriculture
 vu le préavis du Département de l'économie
 arrête
@@ -142,12 +142,13 @@ SECTION IV
 DURÉE DU TRAVAIL ET DU REPOS
 
 Art. 12
-Durée du travail 1
+Durée du travail 1, 3
 1
-La durée hebdomadaire du travail est de 52 heures en moyenne sur l'année pour les exploitations qui pratiquent l'élevage
-de bétail et de 50 heures pour les autres exploitations ; elle ne peut excéder 56 heures par semaine, sous réserve des heures
-supplémentaires compensées ou payées selon les principes de l'article 13 alinéa 2.
+La durée hebdomadaire du travail est de 51 heures 30 en moyenne sur l'année pour les exploitations qui pratiquent
+l'élevage de bétail et de 49 heures 30 pour les autres exploitations ; elle ne peut excéder 55 heures 30 par semaine, sous
+réserve des heures supplémentaires compensées ou payées selon les principes de l'article 13, alinéa 2.
 2
+
 Le travailleur jouit d'un repos nocturne ininterrompu de 9 heures au moins. Pour le personnel de moins de 19 ans révolus,
 cette durée est portée à 10 heures.
 3
@@ -220,17 +221,15 @@ SECTION VII
 Art. 18
 
 SALAIRE
-Salaire 1, 2
+Salaire 1, 2, 3
 a) En général
 
 1
 
-Les parties fixent le salaire avant l'entrée en service ou avant la fin du temps d'essai. Il est fixé au minimum à Fr. 3'300.–
-brut par mois dès le 1er janvier 2009.
+Les parties fixent le salaire avant l'entrée en service ou avant la fin du temps d'essai. Il est fixé au minimum à Fr. 3'420.brut par mois dès le 1er janvier 2016.
 2
-Le salaire minimal indiqué ci-dessus doit être adapté en début de chaque année civile à l'indice suisse des prix à la
-consommation du mois d'octobre précédent (indice de référence octobre 2002 = 100). Le calcul du renchérissement
-interviendra pour la première fois au 1er janvier 2010.
+Dès 2017, le salaire minimal sera adapté en début de chaque année civile à l'indice suisse des prix à la consommation du
+mois d'octobre précédent.
 3
 Les jours fériés légaux sont payés pour les travailleurs rétribués à l'heure. Pour les travailleurs au bénéfice d'un salaire
 mensualisé, ils sont accordés ou compensés par une journée de congé dans un délai de 8 semaines. Ils peuvent également,
@@ -242,12 +241,22 @@ service. Dans la mesure du travail déjà exécuté, l'employeur accorde au trav
 raisonnablement faire.
 5
 Un décompte est remis au travailleur.
-Art. 19
-
-b) En cas de décès du travailleur
-
+Art. 18a
+Salaire de base et évolution salariale des catégories de travailleurs
 1
+Les salaires mensuels bruts de base sont les suivants :
+a. Travailleur non qualifié
+Fr. 3'420.b. Travailleur qualifié avec AFP
+Fr. 3'600.c. Travailleur qualifié avec CFC
+Fr. 4'000.2
 
+Dès 24 mois d'expérience professionnelle dans l'entreprise, le salaire augmente de la manière suivante :
+a. Fr. 80.- de plus que le salaire de base pour un travailleur non qualifié ;
+b. Fr. 100.- de plus que le salaire de base pour un travailleur qualifié avec AFP ;
+c. Fr. 200.- de plus que le salaire de base pour un travailleur qualifié avec CFC.
+Art. 19
+Salaire en cas de décès du travailleur
+1
 Si le travailleur laisse un conjoint ou des enfants mineurs, ou à défaut , d'autres personnes en faveur desquelles il
 remplissait une obligation d'entretien, l'employeur doit payer le salaire, à partir du jour du décès, pour un mois encore et, si
 les rapports de travail ont duré plus de cinq ans, pour deux mois encore.
@@ -264,8 +273,15 @@ maladie A.
 2
 L'employeur informe le travailleur de ses droits à l'obtention du subside cantonal pour le paiement de la prime
 d'assurance-maladie frais médicaux et pharmaceutiques.
+
+222.55.1
+
+A. CTT agriculture
+
 3
+
 …
+
 Art. 21
 Assurance perte de gain en cas de maladie
 1
@@ -277,13 +293,7 @@ Les prestations doivent correspondre au moins à celles de l'assurance d'indemni
 sur l'assurance-maladie.
 3
 L'employeur et le travailleur supportent chacun la moitié des primes.
-
-222.55.1
-
-A. CTT agriculture
-
 4
-
 Par la conclusion d'une assurance perte de gain en cas de maladie conclue aux conditions précitées, l'employeur est libéré
 des obligations légales figurant à l'article 324 a du Code des obligations Ay compris pendant le délai d'attente de deux jours
 ; si le délai d'attente est supérieur à deux jours, il est tenu de payer le 100 % du salaire dès le 3ème jour.
@@ -358,7 +368,7 @@ Art. 28
 Le Département de l'économie est chargé de l'exécution du présent arrêté qui entre en vigueur le 1er mai 2000.
 
 en vigueur
-Etat au 01.04.2004
+Etat au 01.03.2015
 
 Tableau des modifications ( ACTT-agr )
 
@@ -500,10 +510,48 @@ Alinéa(s)
 
 1,2
 
+222.55.1-04
+
+En vigueur le
+
+modif. en
+bloc le 19.09.2017
+
+Etat
+Modification
+
+historique
+
+Modification
+
+historique
+
+(RA/FAO 26.09.2017)
+
+ev le 01.01.2018
+
+(RA/FAO 26.09.2017)
+Actes liés
+
+Art.
+18
+
+Alinéa(s)
+1
+
+18a
+19
+
+t
+
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+Introduction
 
 historique
 
