@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/695"
 title: "Ordonnance du 24 octobre 2012 sur l'organisation des marchés publics de l'administration fédérale (Org-OMP)"
 short: "Org-OMP"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/695/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-695-20130101-fr-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/695/20150301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-695-20150301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’administration fédérale
 172.056.15
 
 (Org-OMP)
-du 24 octobre 2012 (Etat le 1er janvier 2013)
+du 24 octobre 2012 (Etat le 1er mars 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2 et 3, et 47, al. 2, de la loi du 21 mars 1997 sur l’organisation
@@ -77,7 +77,7 @@ RS 172.010.21
 172.056.15
 Art. 3
 
-Règlements pour l’administration
+Conseil fédéral et administration fédérale
 
 Définitions
 
@@ -149,7 +149,7 @@ des constructions et de la logistique (OFCL).
 
 2
 
-Organisation des marchés publics de l’administration fédérale
+Organisation des marchés publics de l’administration fédérale. O
 
 Art. 6
 
@@ -215,7 +215,7 @@ marchés, JO L 222 du 3 septembre 1996, p. 10.
 
 172.056.15
 
-Règlements pour l’administration
+Conseil fédéral et administration fédérale
 
 Chapitre 2
 Section 1
@@ -299,7 +299,7 @@ obligatoire pour les services demandeurs. Dans l’acquisition de technologies
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
-Organisation des marchés publics de l’administration fédérale
+Organisation des marchés publics de l’administration fédérale. O
 
 172.056.15
 
@@ -375,7 +375,7 @@ effectuées en vertu de la délégation.
 
 172.056.15
 
-Règlements pour l’administration
+Conseil fédéral et administration fédérale
 
 6 La délégation doit être révoquée si les conditions requises ne sont plus remplies ou
 
@@ -436,7 +436,7 @@ possible ses commandes de biens ou de services de même nature.
 
 6
 
-Organisation des marchés publics de l’administration fédérale
+Organisation des marchés publics de l’administration fédérale. O
 
 172.056.15
 
@@ -507,7 +507,7 @@ de conseils pour la conduite et l’organisation.
 
 172.056.15
 
-Règlements pour l’administration
+Conseil fédéral et administration fédérale
 
 2 Les départements et la Chancellerie fédérale veillent à coordonner les tâches entre
 
@@ -583,7 +583,7 @@ e.
 elle assure la coordination entre les services d’achat centraux et les services
 demandeurs;
 
-Organisation des marchés publics de l’administration fédérale
+Organisation des marchés publics de l’administration fédérale. O
 
 172.056.15
 
@@ -623,15 +623,14 @@ Organisation
 1 La CA comprend un président et neuf autres membres au maximum.
 2 Ses membres se recrutent en particulier dans les services d’achat centraux, dans
 
-l’UPIC, à l’Office fédéral de l’environnement (OFEV), au Secrétariat d’Etat à
-l’économie (SECO), à la Direction du développement et de la coopération (DDC) et
-au Contrôle fédéral des finances (CDF).
+l’UPIC, à l’Office fédéral de l’environnement (OFEV), au Secrétariat d’Etat à l’économie (SECO) et à la Direction du développement et de la coopération (DDC).7
 3 Ils sont nommés pour quatre ans par le Conseil fédéral sur proposition du DFF et
 
 sont rééligibles.
-4 La CA peut accorder le statut d’observateurs à La Poste Suisse, aux CFF, au
+4 La Poste Suisse SA, les CFF SA, le domaine des EPF, le secrétariat de la Commis-
 
-domaine des EPF et au secrétariat de la Commission de la concurrence (COMCO).
+sion de la concurrence (COMCO) et le Contrôle fédéral des finances (CDF) peuvent
+avoir le statut d’observateurs au sein de la CA.8
 5 Elle
 
 peut accueillir des invités permanents, en particulier des représentants
@@ -647,6 +646,14 @@ Comités
 La CA peut mettre en place des comités et leur confier des tâches relevant de son
 domaine de responsabilité, soit pour examen préalable, soit pour exécution.
 
+7
+8
+
+Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
+(RO 2015 549).
+Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
+(RO 2015 549).
+
 9
 
 172.056.15
@@ -654,7 +661,7 @@ domaine de responsabilité, soit pour examen préalable, soit pour exécution.
 Chapitre 5
 Section 1
 
-Règlements pour l’administration
+Conseil fédéral et administration fédérale
 
 Services et activités de soutien
 Centre de compétences des marchés publics
@@ -736,7 +743,7 @@ f.
 il harmonise autant que possible ses instruments et normes avec ceux des
 autres services fédéraux, des cantons, des communes et des particuliers;
 
-Organisation des marchés publics de l’administration fédérale
+Organisation des marchés publics de l’administration fédérale. O
 
 g.
 
@@ -784,7 +791,7 @@ Activités de soutien en matière de conditions de travail
 1 Lorsque la prestation est exécutée en Suisse, la Direction du travail du SECO peut
 
 conseiller les services d’achat centraux et les services demandeurs sur les prescriptions en matière de conditions de travail qui sont visées à l’art. 7, al. 1 de
-l’ordonnance du 11 décembre 1995 sur les marchés publics (OMP)7.
+l’ordonnance du 11 décembre 1995 sur les marchés publics (OMP)9.
 2 Lorsque la prestation est exécutée à l’étranger, la Direction du travail du SECO
 
 peut conseiller les services d’achat centraux et les services demandeurs sur les
@@ -803,7 +810,7 @@ Activités de soutien en matière d’égalité entre femmes et hommes
 
 services d’achat centraux et les services demandeurs en matière d’égalité salariale
 entre femmes et hommes.
-7
+9
 
 RS 172.056.11
 
@@ -811,11 +818,11 @@ RS 172.056.11
 
 172.056.15
 
-Règlements pour l’administration
+Conseil fédéral et administration fédérale
 
 2 Le BFEG informe les services intéressés des résultats des contrôles effectués en
 
-vertu de l’art. 6, al. 4, OMP8.
+vertu de l’art. 6, al. 4, OMP10.
 
 Chapitre 6
 
@@ -869,13 +876,13 @@ Exécution
 
 Les unités de l’administration fédérale exécutent la présente ordonnance.
 
-8
+10
 
 12
 
 RS 172.056.11
 
-Organisation des marchés publics de l’administration fédérale
+Organisation des marchés publics de l’administration fédérale. O
 
 Art. 38
 
@@ -892,8 +899,8 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 22 novembre 2006 sur l’organisation des marchés publics de la
 
-Confédération9 est abrogée.
-2 …10
+Confédération11 est abrogée.
+2 …12
 
 Art. 40
 
@@ -908,14 +915,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2013.
 
-24 octobre 2012
-
-Au nom du Conseil fédéral suisse:
-La présidente de la Confédération, Eveline Widmer-Schlumpf
-La chancelière de la Confédération, Corina Casanova
-
-9
-10
+11
+12
 
 [RO 2006 5613, 2009 6149 ch. III 2, 2010 3175 annexe 3 ch. 3, 2011 6093 annexe ch. 2].
 La mod. peut être consultée au RO 2012 5935.
@@ -924,7 +925,7 @@ La mod. peut être consultée au RO 2012 5935.
 
 172.056.15
 
-Règlements pour l’administration
+Conseil fédéral et administration fédérale
 
 Annexe
 (art. 9)
@@ -1017,7 +1018,7 @@ des routes
 
 172.056.15
 
-Organisation des marchés publics de l’administration fédérale
+Organisation des marchés publics de l’administration fédérale. O
 
 Groupement
 armasuisse
@@ -1094,4 +1095,4 @@ x
 
 16
 
-Règlements pour l’administration
+Conseil fédéral et administration fédérale

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/695"
 title: "Verordnung vom 24. Oktober 2012 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung (Org-VöB)"
 short: "Org-VöB"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/695/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-695-20130101-de-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/695/20150301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-695-20150301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Organisation des öffentlichen Beschaffungswesens
 der Bundesverwaltung
 (Org-VöB)
-vom 24. Oktober 2012 (Stand am 1. Januar 2013)
+vom 24. Oktober 2012 (Stand am 1. März 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absätze 2 und 3 sowie 47 Absatz 2 des Regierungs- und
@@ -74,7 +74,7 @@ SR 172.010.21
 172.056.15
 Art. 3
 
-Weisungen an die Verwaltung
+Bundesrat und Bundesverwaltung
 
 Begriffe
 
@@ -143,7 +143,8 @@ Logistik (BBL).
 
 2
 
-Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung
+Organisation des öffentlichen Beschaffungswesens
+der Bundesverwaltung. V
 
 172.056.15
 
@@ -200,7 +201,6 @@ Monitoring nachhaltige Beschaffung
 
 stattung über die Berücksichtigung von Wirtschafts-, Umwelt- und Sozialaspekten
 bei der Vergabe von Aufträgen.
-2 Die Kenndaten werden durch die Bedarfsstellen elektronisch erfasst.
 
 5
 
@@ -211,7 +211,9 @@ CPV = Common Procurement Vocabulary der EU: Empfehlung der Kommission vom
 
 172.056.15
 
-Weisungen an die Verwaltung
+Bundesrat und Bundesverwaltung
+
+2 Die Kenndaten werden durch die Bedarfsstellen elektronisch erfasst.
 
 2. Kapitel:
 Zentrale Beschaffung von Gütern und Dienstleistungen
@@ -244,6 +246,11 @@ Weitere Beschaffungsstellen
 
 Die folgenden Güter und Dienstleistungen werden von den nachstehenden Stellen
 beschafft:
+
+6
+
+4
+
 a.
 
 Güter und Dienstleistungen für die internationale Entwicklungs- und Ostzusammenarbeit und für den Erweiterungsbeitrag: von den zuständigen Stellen
@@ -265,6 +272,14 @@ d.
 Güter und Dienstleistungen im Bereich der Kryptologie: von der zuständigen
 Stelle des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS).
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+
+Organisation des öffentlichen Beschaffungswesens
+der Bundesverwaltung. V
+
+172.056.15
+
 2. Abschnitt:
 Aufgaben und Zuständigkeiten der zentralen Beschaffungsstellen
 Art. 11
@@ -275,16 +290,6 @@ Strategisches und operatives Beschaffungsmanagement
 
 operative Beschaffungsmanagement.
 2 Sie erfüllen in ihrem Zuständigkeitsbereich insbesondere folgende Aufgaben:
-6
-
-4
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-
-Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung
-
-172.056.15
 
 a.
 
@@ -336,6 +341,12 @@ stellen erhobenen Daten. Sie stellen diese dem BBL zu.
 konferenz des Bundes (BKB) die zum Beschaffungscontrolling nötigen Ausführungsbestimmungen erlassen.
 5 Das BBL bietet Aus- und Weiterbildungen zum Beschaffungscontrolling an.
 
+5
+
+172.056.15
+
+Bundesrat und Bundesverwaltung
+
 3. Abschnitt: Delegation von Beschaffungskompetenzen
 Art. 13
 
@@ -350,12 +361,6 @@ Artikeln 14 und 15 an diese delegieren.
 2 Die Delegation ist zulässig, sofern die Stelle, an welche die Beschaffungskompe-
 
 tenz delegiert wird (Delegationsempfängerin), über die entsprechenden Fachkenntnisse verfügt.
-5
-
-172.056.15
-
-Weisungen an die Verwaltung
-
 3 Die zentrale Beschaffungsstelle und die Delegationsempfängerin halten die Moda-
 
 litäten schriftlich fest.
@@ -388,15 +393,21 @@ Zuständigkeitsbereich liegt, befristet an die Bedarfsstelle delegieren, sofern 
 Beschaffungen den massgebenden Schwellenwert für eine öffentliche Ausschreibung nicht erreichen. In diesem Fall nimmt es in Zusammenarbeit mit dem Informatiksteuerungsorgan des Bundes (ISB) die Aufgabe einer Koordinationsstelle nach
 den Artikeln 20 und 21 wahr.
 Art. 15
+1 Die
 
 Dauernde Delegation
-
-1 Die
 
 zentrale Beschaffungsstelle kann die Beschaffung bestimmter Güter oder
 Dienstleistungen gemäss Anhang dauernd einer Bedarfsstelle übertragen, sofern eine
 zentrale Beschaffung nicht zweckmässig ist. Über diese Delegation entscheidet die
 BKB.
+
+6
+
+Organisation des öffentlichen Beschaffungswesens
+der Bundesverwaltung. V
+
+172.056.15
 
 2 Eine Bedarfsstelle kann der BKB beantragen, ein Gut oder eine Dienstleistung
 
@@ -405,12 +416,6 @@ der öffentlichen Ordnung und Sicherheit als notwendig erweist.
 3 Ist die zentrale Beschaffungsstelle oder die Bedarfsstelle mit dem Entscheid der
 
 BKB nicht einverstanden, so entscheidet das Generalsekretariat des EFD abschliessend.
-
-6
-
-Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung
-
-172.056.15
 
 4. Abschnitt: Aufgaben und Zuständigkeiten der Bedarfsstellen
 Art. 16
@@ -460,6 +465,11 @@ zentrale Beschaffung nach Artikel 9 handelt, umgehend mit der zentralen Beschaff
 
 Beschaffung nicht einigen, so entscheidet das Generalsekretariat des EFD nach
 Konsultation der BKB.
+7
+
+172.056.15
+
+Bundesrat und Bundesverwaltung
 
 3. Kapitel: Dezentrale Beschaffung übriger Dienstleistungen
 Art. 19
@@ -468,13 +478,7 @@ Grundsatz
 
 Die Bedarfsstellen können Dienstleistungen, die nicht im Anhang aufgeführt sind,
 selbst beschaffen.
-
-7
-
-172.056.15
 Art. 20
-
-Weisungen an die Verwaltung
 
 Koordination der dezentralen Beschaffungen
 
@@ -527,6 +531,13 @@ von Dienstleistungen für klare Kompetenzen und Abläufe.
 
 der von den Bedarfsstellen erhobenen Daten. Sie stellen diese dem BBL zu.
 
+8
+
+Organisation des öffentlichen Beschaffungswesens
+der Bundesverwaltung. V
+
+172.056.15
+
 4. Kapitel: Beschaffungskonferenz des Bundes
 Art. 24
 
@@ -538,13 +549,7 @@ Dienstleistungsbeschaffung. Sie nimmt in diesem Bereich insbesondere folgende
 Aufgaben wahr:
 a.
 
-8
-
 Sie verabschiedet Leitbilder und Strategien für das öffentliche Beschaffungswesen.
-
-Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung
-
-172.056.15
 
 b.
 
@@ -603,28 +608,27 @@ Organisation
 1 Die BKB besteht aus einem oder einer Vorsitzenden und höchstens 9 weiteren
 
 Mitgliedern.
-2 Die Mitglieder rekrutieren sich insbesondere aus den zentralen Beschaffungsstel-
-
-len, dem ISB, dem Bundesamt für Umwelt (BAFU), dem Staatssekretariat für Wirtschaft (SECO), der Direktion für Entwicklung und Zusammenarbeit (DEZA) und
-der Eidgenössischen Finanzkontrolle (EFK).
-3 Sie werden auf Antrag des EFD vom Bundesrat für 4 Jahre gewählt und sind
-
-wiederwählbar.
-4 Die BKB kann der Schweizerischen Post, den SBB, dem ETH-Bereich und dem
-
-Sekretariat der Wettbewerbskommission (WEKO) den Status von Beobachtern in
-der BKB gewähren.
-5 Sie kann ständige Gäste aufnehmen, insbesondere Vertreterinnen und Vertreter
-
-kantonaler und kommunaler Organisationen.
-6 Die Geschäftsstelle der BKB wird vom BBL geführt.
 
 9
 
 172.056.15
 
-Weisungen an die Verwaltung
+Bundesrat und Bundesverwaltung
 
+2 Die Mitglieder rekrutieren sich insbesondere aus den zentralen Beschaffungsstel-
+
+len, dem ISB, dem Bundesamt für Umwelt (BAFU), dem Staatssekretariat für Wirtschaft (SECO) und der Direktion für Entwicklung und Zusammenarbeit (DEZA).7
+3 Sie werden auf Antrag des EFD vom Bundesrat für 4 Jahre gewählt und sind
+
+wiederwählbar.
+4 Die Schweizerische Post AG, die SBB AG, der ETH-Bereich, das Sekretariat der
+
+Wettbewerbskommission (WEKO) und die Eidgenössische Finanzkontrolle (EFK)
+können in der BKB den Status von Beobachtern einnehmen.8
+5 Sie kann ständige Gäste aufnehmen, insbesondere Vertreterinnen und Vertreter
+
+kantonaler und kommunaler Organisationen.
+6 Die Geschäftsstelle der BKB wird vom BBL geführt.
 7 Die BKB gibt sich ein Geschäftsreglement, in dem die Einzelheiten ihrer Organi-
 
 sation und ihrer Arbeit geregelt sind.
@@ -645,6 +649,11 @@ die Beschaffungsstellen und die Bedarfsstellen in den Bereichen der Güter- und
 Dienstleistungsbeschaffung.
 2 Es hat insbesondere folgende Aufgaben:
 
+7
+8
+
+10
+
 a.
 
 Es berät die Beschaffungsstellen und die Bedarfsstellen bei beschaffungsund vertragsrechtlichen Fragen.
@@ -660,9 +669,18 @@ c.
 Es konzipiert die Aus- und Weiterbildung in den Bereichen des öffentlichen
 Beschaffungs- und des Vertragswesens und bietet entsprechende Aus- und
 Weiterbildungsveranstaltungen an. Diese Veranstaltungen können für Teilnehmende aus kantonalen und kommunalen Beschaffungsstellen geöffnet
+Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 549).
+Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 549).
+
+Organisation des öffentlichen Beschaffungswesens
+der Bundesverwaltung. V
+
+172.056.15
+
 werden. Zur Festlegung kostendeckender Preise erlässt das BBL die dafür
 notwendigen Tarife.
-
 d.
 
 Es stellt Hilfsmittel wie Handbücher und Checklisten sowie Musterverträge
@@ -677,18 +695,13 @@ auf ein Mandat der BKB und legt diese der BKB zum Beschluss vor.
 
 2. Abschnitt: Weitere Fachstellen und Unterstützungsleistungen
 Art. 28
-1 Die
 
 Fachstelle ökologische öffentliche Beschaffung
 
+1 Die
+
 Fachstelle ökologische öffentliche Beschaffung fördert hauptsächlich die
 umwelt- und ressourcenschonende öffentliche Beschaffung.
-
-10
-
-Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung
-
-172.056.15
 
 2 Sie hat insbesondere folgende Aufgaben:
 
@@ -742,6 +755,11 @@ fördert den Einsatz der Informationstechnologien im öffentlichen Beschaffungsw
 a.
 
 Sie berät anfragende Stellen beim Einsatz geeigneter Informationstechnologien im Prozess der öffentlichen Beschaffungen.
+11
+
+172.056.15
+
+Bundesrat und Bundesverwaltung
 
 b.
 
@@ -766,15 +784,7 @@ Unterstützungsleistungen bei Fragen zu Arbeitsbedingungen
 
 1 Wird die Leistung in der Schweiz erbracht, so berät die Direktion für Arbeit des
 
-SECO die zentralen Beschaffungsstellen und die Bedarfsstellen nach Bedarf bezüg-
-
-11
-
-172.056.15
-
-Weisungen an die Verwaltung
-
-lich der Vorschriften zu Arbeitsbedingungen gemäss Artikel 7 Absatz 1 der Verordnung vom 11. Dezember 19957 über das öffentliche Beschaffungswesen (VöB).
+SECO die zentralen Beschaffungsstellen und die Bedarfsstellen nach Bedarf bezüglich der Vorschriften zu Arbeitsbedingungen gemäss Artikel 7 Absatz 1 der Verordnung vom 11. Dezember 19959 über das öffentliche Beschaffungswesen (VöB).
 2 Wird die Leistung im Ausland erbracht, so berät die Direktion für Arbeit des
 
 SECO die zentralen Beschaffungsstellen und Bedarfsstellen nach Bedarf bei Fragen
@@ -795,7 +805,20 @@ die zentralen Beschaffungsstellen und Bedarfsstellen nach Bedarf bei Fragen zur
 Lohngleichheit zwischen Frau und Mann.
 2 Das EBG informiert die interessierten Stellen über die Ergebnisse ihrer Kontroll-
 
-tätigkeit gemäss Artikel 6 Absatz 4 VöB8.
+tätigkeit gemäss Artikel 6 Absatz 4 VöB10.
+
+9
+10
+
+12
+
+SR 172.056.11
+SR 172.056.11
+
+Organisation des öffentlichen Beschaffungswesens
+der Bundesverwaltung. V
+
+172.056.15
 
 6. Kapitel:
 Weitere Zuständigkeiten und Pflichten der beteiligten Stellen
@@ -821,20 +844,7 @@ Art. 34
 Einsatz der Mittel
 
 Finanzielle Verpflichtungen dürfen erst eingegangen werden, wenn die erforderlichen Kredite gesprochen sind.
-
-7
-8
-
-12
-
-SR 172.056.11
-SR 172.056.11
-
-Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung
-
 Art. 35
-
-172.056.15
 
 Aufbewahrung der Unterlagen
 
@@ -860,14 +870,19 @@ Aufsicht
 
 Die Departemente und die Bundeskanzlei beaufsichtigen den Vollzug des öffentlichen Beschaffungsrechts und dieser Verordnung in ihrem Zuständigkeitsbereich; sie
 arbeiten zu diesem Zweck mit den zentralen Beschaffungsstellen sowie den Koordinationsstellen zusammen.
+13
+
+172.056.15
 Art. 39
+
+Bundesrat und Bundesverwaltung
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 22. November 20069 über die Organisation des öffentlichen
+1 Die Verordnung vom 22. November 200611 über die Organisation des öffentlichen
 
 Beschaffungswesens des Bundes wird aufgehoben.
-2 …10
+2 …12
 
 Art. 40
 
@@ -881,18 +896,19 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-9
-10
+11
+12
+
+14
 
 [AS 2006 5613, 2009 6149 Ziff. III 2, 2010 3175 Anhang 3 Ziff. 3,
 2011 6093 Anhang Ziff. 2]
 Die Änderung kann unter AS 2012 5935 konsultiert werden.
 
-13
-
 172.056.15
 
-Weisungen an die Verwaltung
+Organisation des öffentlichen Beschaffungswesens
+der Bundesverwaltung. V
 
 Anhang
 (Art. 9)
@@ -903,6 +919,14 @@ Gruppe
 armasuisse
 
 1. Nahrungsmittel und Getränke
+
+Bundesamt
+für Bauten
+und Logistik
+
+Bundesreise- Bundesamt
+zentrale
+für Strassen
 
 x
 
@@ -942,10 +966,6 @@ Erholung
 
 x
 
-Bundesamt
-für Bauten
-und Logistik
-
 9. Publikationen, Drucksachen und
 Informationsträger inkl. Sicherheitsdokumente und Ausweisschriften
 
@@ -975,13 +995,11 @@ x
 
 x
 
-14
+15
 
-Bundesreise- Bundesamt
-zentrale
-für Strassen
+172.056.15
 
-Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung
+Bundesrat und Bundesverwaltung
 
 Gruppe
 armasuisse
@@ -996,8 +1014,6 @@ für den Nachrichtendienst des Bundes
 Bundesamt
 für Bauten
 und Logistik
-
-172.056.15
 
 Bundesreise- Bundesamt
 zentrale
@@ -1040,15 +1056,9 @@ Einkauf, Organisation, Buchung und
 Vermittlung von Mietwagenleistungen
 und Limousinenservices
 
+16
+
 gemäss
 Zuständigkeitsbereich
 
 x
-
-15
-
-172.056.15
-
-16
-
-Weisungen an die Verwaltung
