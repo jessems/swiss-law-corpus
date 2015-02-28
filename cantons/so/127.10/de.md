@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "127.10"
 title: "Gesetz über die Rechtsanwälte und Rechtsanwältinnen"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/127.10/versions/3615/show_as_json"
+version: "2015-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/127.10/versions/4364/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15188"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Rechtsanwälte und Rechtsanwältinnen
 
 (Anwaltsgesetz, AnwG)
 
-Vom 10.05.2000 (Stand 01.01.2011)
+Vom 10.05.2000 (Stand 01.03.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### § 3\* Parteivertretung in besonderen Verfahren
 
-<sup>1</sup> Jede handlungsfähige Person ist berechtigt, Parteien zu vertreten vor dem Versicherungsgericht, dem Steuergericht, der Kantonalen Schätzungskommission und vor andern Spezialverwaltungsgerichten. In arbeitsrechtlichen Streitigkeiten im vereinfachten Verfahren sind zudem auch qualifizierte Angestellte einer Arbeitnehmer- oder Arbeitgeberorganisation als Parteivertreter zugelassen.
+<sup>1</sup> Jede handlungsfähige Person ist berechtigt, Parteien zu vertreten vor dem Versicherungsgericht, dem Steuergericht, der Kantonalen Schätzungskommission und vor andern Spezialverwaltungsgerichten. In arbeitsrechtlichen Streitigkeiten im vereinfachten Verfahren sind auch qualifizierte Vertreter und Vertreterinnen einer Arbeitnehmer- oder Arbeitgeberorganisation als Parteivertreter zugelassen. In summarischen Verfahren betreffend Miete und Pacht von Wohn- und Geschäftsräumen sind auch qualifizierte Vertreter und Vertreterinnen einer Mieter- oder Vermieterorganisation oder einer Liegenschaftsverwaltung zugelassen.\*
 
 <sup>2</sup> Im Übrigen richtet sich die Parteivertretung nach Artikel 68 und 204 Absatz 3 der Schweizerischen Zivilprozessordnung[^2] sowie nach Artikel 127 der Schweizerischen Strafprozessordnung[^3].
 
@@ -215,6 +215,7 @@ GS 95, 133
 | 10.03.2010 | 01.01.2011 | § 15<sup>bis</sup> | eingefügt | - |
 | 10.03.2010 | 01.01.2011 | § 16 Abs. 2 | geändert | - |
 | 10.03.2010 | 01.01.2011 | § 17 | totalrevidiert | - |
+| 12.11.2014 | 01.03.2015 | § 3 Abs. 1 | geändert | GS 2014, 63 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -223,6 +224,7 @@ GS 95, 133
 | Erlass | 10.05.2000 | 01.01.2001 | Erstfassung | GS 95, 133 |
 | § 2 Abs. 1 | 05.11.2003 | 01.08.2005 | geändert | - |
 | § 3 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
+| § 3 Abs. 1 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 13 Abs. 2 | 25.06.2003 | 01.01.2004 | geändert | - |
 | § 14 Abs. 3 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 15 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
