@@ -4,8 +4,8 @@ sr: "191.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033"
 title: "Règlement du Service diplomatique et consulaire suisse, du 24 novembre 1967"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1994_2039_2033-20080101-fr-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033/20150301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1994_2039_2033-20150301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,12 @@ du Service diplomatique et consulaire suisse
 
 191.1
 
-du 24 novembre 1967 (Etat le 1er janvier 2008)
+du 24 novembre 1967 (Etat le 1er mars 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 45bis et 102, ch. 8, de la constitution1,
 arrête:
+
 Art. 1
 Définitions
 
@@ -60,13 +61,13 @@ pondance importante.
 
 avec son préavis, les plaintes qui lui sont adressées contre les postes
 placés sous son autorité.
+1
+2
 
 RO 1967 2039
-1
 [RS 1 3]
-2
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
+cette mod. dans tout le texte.
 
 1
 
@@ -93,13 +94,7 @@ poste et
 personnel
 honoraire
 
-1 Des ressortissants suisses ou, exceptionnellement, des étrangers peu-
-
-vent être nommés chefs de poste honoraires. La nomination est du ressort du Département fédéral des affaires étrangères.3
-2 Le Département fédéral des affaires étrangères peut nommer des res-
-
-sortissants suisses comme vice-consuls honoraires non chefs de poste
-ou exceptionnellement des étrangers.
+1 et 2 …3
 3 Les chefs de poste peuvent, avec l’accord du Département fédéral des
 
 affaires étrangères, nommer du personnel honoraire de chancellerie de
@@ -129,6 +124,9 @@ l’Etat accréditaire.
 
 l’approbation de la mission, les postes peuvent toutefois s’adresser aux
 autorités centrales.
+Art. 7
+Personnel
+auxiliaire
 
 3
 4
@@ -136,38 +134,32 @@ autorités centrales.
 
 2
 
-Nouvelle teneur selon le ch I de l’O du 6 sept. 1978, en vigueur depuis le 1er janv. 1979
-(RO 1978 1402).
-Nouvelle teneur selon le ch I de l’O du 6 sept. 1978, en vigueur depuis le 1er janv. 1979
-(RO 1978 1402).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte
-decette modification dans tout le présent texte.
-
-Règlement du Service diplomatique et consulaire suisse
-
-191.1
-
-Art. 7
-Personnel
-auxiliaire
-
 Avec l’accord du Département fédéral des affaires étrangères, les chefs
 de mission ou de poste peuvent, compte tenu des lois de l’Etat accréditaire, engager sur place du personnel auxiliaire de nationalité suisse
 ou étrangère et mettre fin à ses rapports de service. En l’absence de
-dispositions légales applicables, la loi suisse régit les contrats de travail du personnel auxiliaire.
 
+Abrogés par le ch. II de l’O du 21 janv. 2015, avec effet au 1er mars 2015 (RO 2015 357).
+Nouvelle teneur selon le ch I de l’O du 6 sept. 1978, en vigueur depuis le 1er janv. 1979
+(RO 1978 1402).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
+cette mod. dans tout le texte.
+
+Service diplomatique et consulaire suisse. R
+
+191.1
+
+dispositions légales applicables, la loi suisse régit les contrats de travail du personnel auxiliaire.
+Art. 8
 Agents
 consulaires
 
 1 Sur
 
-Art. 8
 proposition de la représentation compétente, le Département
 fédéral des affaires étrangères peut, si l’intérêt du service le rend
-nécessaire et si l’Etat accréditaire y consent, nommer des agents
-consulaires. Ils secondent le chef de mission ou de poste dans
-l’exercice de son activité, mais n’entretiennent aucun rapport direct ni
-avec les autorités suisses ni avec les autorités centrales de l’Etat accréditaire.
+nécessaire et si l’Etat accréditaire y consent, nommer des agents consulaires. Ils secondent le chef de mission ou de poste dans l’exercice
+de son activité, mais n’entretiennent aucun rapport direct ni avec les
+autorités suisses ni avec les autorités centrales de l’Etat accréditaire.
 
 2 L’acte de nomination est établi par le Département fédéral des affai-
 
@@ -196,6 +188,13 @@ des agents consulaires; il peut mettre fin en tout temps à leurs fonctions.
 
 res. Sur proposition de la représentation dont ils dépendent, le Département fédéral des affaires étrangères peut néanmoins les charger,
 occasionnellement ou de manière durable, de certaines tâches déterminées.
+Art. 9
+Correspondants
+
+1 En cas de besoin et avec l’approbation du Département fédéral des
+
+affaires étrangères, les représentations peuvent désigner des correspondants, si possible des ressortissants suisses.
+2 Le correspondant n’exerce aucune fonction officielle.
 
 6
 
@@ -208,13 +207,6 @@ Nouvelle teneur selon le ch. I de l’O du 6 sept. 1978, en vigueur depuis le 1e
 
 Relations diplomatiques et consulaires
 
-Art. 9
-Correspondants
-
-1 En cas de besoin et avec l’approbation du Département fédéral des
-
-affaires étrangères, les représentations peuvent désigner des correspondants, si possible des ressortissants suisses.
-2 Le correspondant n’exerce aucune fonction officielle.
 3 Les représentations acceptent la démission d’un correspondant; elles
 
 peuvent mettre fin en tout temps à son activité.
@@ -250,28 +242,10 @@ Art. 12
 Obligation de
 s’annoncer
 
-7
-8
-9
-
-4
-
 1 Le ressortissant suisse qui a l’intention de prendre domicile pendant
 
 plus de douze mois dans une circonscription consulaire doit s’annoncer à la représentation compétente pour se faire immatriculer. L’inscription du conjoint et des enfants mineurs de nationalité suisse faisant
 ménage commun peut être demandée par l’un ou l’autre des époux.9
-
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 1978, en vigueur depuis le 1er janv. 1979
-(RO 1978 1402).
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 1978, en vigueur depuis le 1er janv. 1979
-(RO 1978 1402).
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 1978, en vigueur depuis le 1er janv. 1979
-(RO 1978 1402).
-
-Règlement du Service diplomatique et consulaire suisse
-
-191.1
-
 2 Si
 
 des circonstances particulières le justifient, les représentations
@@ -281,6 +255,27 @@ du Département fédéral des affaires étrangères.10
 3 Le ressortissant suisse qui quitte définitivement la circonscription
 
 consulaire en avise la représentation auprès de laquelle il était inscrit.
+
+7
+8
+9
+10
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 1978, en vigueur depuis le 1er janv. 1979
+(RO 1978 1402).
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 1978, en vigueur depuis le 1er janv. 1979
+(RO 1978 1402).
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 1978, en vigueur depuis le 1er janv. 1979
+(RO 1978 1402).
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 1978, en vigueur depuis le 1er janv. 1979
+(RO 1978 1402).
+
+Service diplomatique et consulaire suisse. R
+
+191.1
+
 Art. 1311
 Conditions de
 l’immatriculation
@@ -299,10 +294,6 @@ d’immatriculation.
 départ, ou s’opère d’office.
 3 On procédera à l’exmatriculation notamment:
 
-10
-11
-12
-
 a.
 
 lorsque l’intéressé renonce à son domicile dans la circonscription consulaire;
@@ -316,7 +307,9 @@ c.
 
 lorsqu’un jeune Suisse de l’étranger, inscrit jusqu’alors sur la
 carte de contrôle de son représentant légal, atteint la majorité
-selon le droit suisse et n’est pas annoncé dans un délai de trente jours à compter de la date à laquelle il a été invité à s’immatriculer;
+selon le droit suisse et n’est pas annoncé dans un délai de
+trente jours à compter de la date à laquelle il a été invité à
+s’immatriculer;
 
 d.
 
@@ -329,19 +322,6 @@ lors du décès de l’immatriculé;
 f.
 
 lorsque l’immatriculé est parti sans laisser d’adresse.
-
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 1978, en vigueur depuis le 1er janv. 1979
-(RO 1978 1402).
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 1978, en vigueur depuis le 1er janv. 1979
-(RO 1978 1402).
-Abrogé par le ch. I de l’O du 22 janv. 1975 (RO 1975 161). Nouvelle teneur selon le ch. I
-de l’O du 6 sept. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 1402).
-
-5
-
-191.1
-
-Relations diplomatiques et consulaires
 
 Art. 1513
 Art. 16
@@ -356,6 +336,24 @@ aide aux Suisses de l’étranger, aux Suisses de passage ou à ceux domiciliés
 2 Le Département fédéral des affaires étrangères donne les instructions
 
 nécessaires sur la défense des intérêts des double-nationaux et des personnes morales de caractère suisse.
+
+11
+12
+13
+
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 1978, en vigueur depuis le 1er janv. 1979
+(RO 1978 1402).
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 1978, en vigueur depuis le 1er janv. 1979
+(RO 1978 1402).
+Abrogé par l’art. 99 al. 2 de l’O du 28 avril 2004 sur l’état civil, avec effet au
+1er juil. 2004 (RO 2004 2915).
+
+5
+
+191.1
+
+Relations diplomatiques et consulaires
+
 3 Quand les représentations apprennent que des intérêts suisses sont
 
 menacés à l’étranger sans que les ayants droit puissent les défendre,
@@ -389,17 +387,6 @@ tions se limitent, en règle générale, à indiquer aux requérants des agences
 2 Les représentations se chargent exceptionnellement elles-mêmes du
 
 recouvrement dans les cas prévus par le Département fédéral des affaires étrangères.
-13
-
-6
-
-Abrogé par l’art. 99 al. 2 de l’O du 28 avril 2004 sur l’état civil, avec effet au
-1er juillet 2004 (RS 211.112.2).
-
-Règlement du Service diplomatique et consulaire suisse
-
-191.1
-
 Art. 19
 Dépôts
 
@@ -421,6 +408,12 @@ d’autre moyen de les mettre en sécurité et si elles sont convaincues de la n
 2 A l’exception des dispositions pour cause de mort, les dépôts ne sont
 
 pas conservés plus de cinq ans, sauf autorisation du Département fédéral des affaires étrangères.
+6
+
+Service diplomatique et consulaire suisse. R
+
+191.1
+
 Art. 20
 Lettres de
 protection
@@ -454,13 +447,6 @@ défendre les intérêts d’un Etat étranger sans instructions du Département
 consulté en temps utile, le chef de mission ou de poste peut prendre, à
 titre exceptionnel et provisoire, les mesures propres à assurer la sauvegarde immédiate de certains intérêts d’un Etat dont la mission ou un
 poste dans l’Etat accréditaire a sollicité une intervention de sa part. Il
-
-7
-
-191.1
-
-Relations diplomatiques et consulaires
-
 sera rendu compte au Département fédéral des affaires étrangères, dans
 le plus bref délai, des démarches entreprises.
 3 Si l’Etat accréditaire ne s’y oppose pas, le Département fédéral des
@@ -469,6 +455,18 @@ affaires étrangères peut charger exceptionnellement les représentations
 d’intervenir en faveur d’apatrides ou de réfugiés résidant habituellement en Suisse. Dans les cas urgents, les représentations peuvent agir
 de leur propre chef.
 Art. 23 à 2514
+
+14
+
+Abrogés par l’art. 99 al. 2 de l’O du 28 avril 2004 sur l’état civil, avec effet au
+1er juil. 2004 (RO 2004 2915).
+
+7
+
+191.1
+
+Relations diplomatiques et consulaires
+
 Art. 26
 Légalisation
 de sceaux et
@@ -512,18 +510,6 @@ présentés, ou sur tous les deux.
 
 légalisés par leurs soins qu’elles n’assument aucune responsabilité
 quant à leur validité et à leur contenu.
-
-14
-
-8
-
-Abrogés par l’art. 99 al. 2 de l’O du 28 avril 2004 sur l’état civil, avec effet au
-1er juillet 2004 (RS 211.112.2).
-
-Règlement du Service diplomatique et consulaire suisse
-
-191.1
-
 Art. 28
 Légalisation
 de signatures
@@ -548,6 +534,13 @@ qui leur est subordonné.
 
 tures apposées par des étrangers sur des actes sous seing privé destinés
 à être utilisés en Suisse ou en faveur d’intérêts suisses peuvent également être légalisées s’il n’existe aucun doute sur l’identité du signataire et sur la véracité de la signature.
+
+8
+
+Service diplomatique et consulaire suisse. R
+
+191.1
+
 Art. 29
 Attestations
 
@@ -568,8 +561,6 @@ Certificats
 portant sur le
 droit suisse
 
-15
-
 Si les lois ou l’usage de l’Etat accréditaire ne s’y opposent pas, les
 représentations sont habilitées à délivrer des certificats portant sur le
 droit suisse. En cas de doute sur le droit applicable en l’espèce
@@ -584,14 +575,6 @@ les missions s’adressent à l’Office fédéral de la justice15 du
 Département fédéral de justice et police pour les affaires de sa
 compétence et au Département fédéral des affaires étrangères
 dans les autres cas.
-
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-
-9
-
-191.1
-
-Relations diplomatiques et consulaires
 
 Art. 3116
 Art. 32
@@ -613,16 +596,24 @@ abrogation des
 dispositions
 antérieures
 
+15
 16
 17
-
-10
 
 1 Le présent règlement entre en vigueur le 1er janvier 1968.
 2 Le règlement consulaire du 26 octobre 192317, avec les modifications
 
 qui lui ont été apportées, est abrogé.
 
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 Abrogé par le ch. IV 8 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 [RS 1 325. RO 1949 I 852, 1956 1219, 1957 310, 1963 702. RO 1965 157 art. 107]
+
+9
+
+191.1
+
+10
+
+Relations diplomatiques et consulaires
