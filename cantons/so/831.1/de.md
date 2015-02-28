@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "831.1"
 title: "Sozialgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/80995/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/80996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16393"
 format: "pdf"
 ---
 
 831.1
 Sozialgesetz (SG)
-Vom 31. Januar 2007 (Stand 1. Januar 2015)
+Vom 31. Januar 2007 (Stand 1. März 2015)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 3, 22, 40, 50, 71, 73, 74, 78, 85, 94, 95, 96, 97, 99,
@@ -2370,7 +2370,8 @@ ist, dass der Verzicht für deren Wiedereingliederung notwendig ist.
 § 134 Schutz und Rechte des Opfers im Strafverfahren
 1
 Schutz und Rechte des Opfers im Strafverfahren richten sich nach der
-Bundesgesetzgebung und der kantonalen Strafprozessordnung.
+Bundesgesetzgebung und der Schweizerischen Strafprozessordnung (StPO)
+vom 5. Oktober 20071).*
 
 4.6. Suchthilfe
 § 135 Ziel und Zweck
@@ -2409,13 +2410,15 @@ c)
 Projekte der Suchthilfe fachlich begleiten und zu unterstützen.
 2
 Suchtmittelabhängige Personen können nach den Bestimmungen über
-die fürsorgerische Unterbringung1) zwangshospitalisiert oder in eine geeignete Institution eingewiesen werden.*
+die fürsorgerische Unterbringung2) zwangshospitalisiert oder in eine geeignete Institution eingewiesen werden.*
 1
 
 1)
+2)
 
 40
 
+SR 312.0.
 SR 210; BGS 211.1.
 
 831.1
@@ -3609,8 +3612,10 @@ Inkrafttreten
 01.01.2015
 
 24.06.2014
+12.11.2014
 
 01.01.2015
+01.03.2015
 
 Element
 § 39 Abs. 2, b)
@@ -3633,6 +3638,7 @@ Abs. 1bis
 § 85quinquies
 Abs. 1ter
 § 85septies Abs. 1
+§ 134 Abs. 1
 
 Änderung
 geändert
@@ -3675,8 +3681,10 @@ eingefügt
 GS 2014, 26
 
 geändert
+geändert
 
 GS 2014, 26
+GS 2014, 63
 
 55
 
@@ -4186,6 +4194,7 @@ GS 2011, 30
 Element
 § 109 Abs. 1
 § 126
+§ 134 Abs. 1
 § 137 Abs. 2
 § 144bis
 § 144ter
@@ -4195,6 +4204,7 @@ Element
 Beschluss
 25.01.2012
 10.03.2010
+12.11.2014
 25.01.2012
 09.11.2011
 09.11.2011
@@ -4204,6 +4214,7 @@ Beschluss
 Inkrafttreten
 01.01.2013
 01.01.2011
+01.03.2015
 01.01.2013
 01.01.2012
 01.01.2012
@@ -4237,6 +4248,7 @@ b), 5.
 
 GS Fundstelle
 GS 2012, 8
+GS 2014, 63
 GS 2012, 8
 GS 2011, 29
 GS 2011, 29
@@ -4255,6 +4267,7 @@ GS 2012, 8
 Änderung
 geändert
 aufgehoben
+geändert
 geändert
 eingefügt
 eingefügt
