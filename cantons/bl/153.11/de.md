@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/11943/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/11945/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zur Arbeitszeit
-Vom 4. Januar 2000 (Stand 1. Januar 2013)
+Vom 4. Januar 2000 (Stand 1. März 2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 39 Absatz 2 des Gesetzes über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Landschaft (Personalgesetz)
@@ -136,12 +136,13 @@ Der Zeitsaldo am Jahresende darf um maximal 80 Plusstunden oder 20 Minusstunden 
 4
 Abweichungen von mehr als 80 Plusstunden am Jahresende verfallen entschädigungslos.
 5
-Die zulässigen Plus- und Minusstunden auf dem Zeitkonto sind im Rahmen
-der betrieblichen Möglichkeiten und in Absprache mit der vorgesetzten Person
-zu kompensieren.
+…*
 6
-Bei Auflösung des Arbeitsverhältnisses ist ein positiver Zeitsaldo abzutragen.
-Ein verbleibender negativer Saldo wird mit dem letzten Lohn verrechnet.
+Bei Auflösung des Arbeitsverhältnisses ist ein positiver Zeitsaldo abzutragen,
+wobei die Anstellungsbehörde im Ausnahmefall auf Antrag der oder des Vorgesetzten eine Barvergütung ausrichten kann. Bei Mitarbeitenden in den Lohnklassen 1-7 legt der oder die Vorgesetzte dem Antrag eine Stellungnahme des
+Personalamts bei. *
+7
+Ein verbleibender, negativer Saldo wird bei Auflösung des Arbeitsverhältnisses mit dem letzten Lohn verrechnet oder in Rechnung gestellt. *
 § 7a *
 Berichterstattung
 1
@@ -154,10 +155,6 @@ Ampelsteuerung
 Während des Jahres erfolgt die Bewirtschaftung des Zeitkontos mit dem System der Ampelsteuerung.
 2
 Das Nähere regelt das Personalamt in einer Richtlinie.
-§ 8
-Arbeitstage
-1
-Mitarbeiterinnen und Mitarbeiter haben grundsätzlich Anspruch auf die 5Tage-Woche.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -167,8 +164,21 @@ GS 33.1033
 
 153.11
 
+§ 7c *
+Kompensation Zeitsaldo
+1
+Die Kompensation erfolgt im Rahmen der betrieblichen Möglichkeiten und in
+Absprache mit der vorgesetzten Person.
 2
-
+Der Zeitsaldo ist in der Regel stundenweise innerhalb der Gleitzeit zu kompensieren.
+3
+Solange der jährliche Ferienanspruch nicht vollständig bezogen oder geplant
+ist, darf pro Woche zudem maximal 1 Arbeitstag in Höhe der täglichen Sollarbeitszeit kompensiert werden. In derselben Woche darf keine Überzeit kompensiert werden.
+§ 8
+Arbeitstage
+1
+Mitarbeiterinnen und Mitarbeiter haben grundsätzlich Anspruch auf die 5Tage-Woche.
+2
 Die wöchentliche Arbeitszeit wird in der Regel von Montag bis Freitag erbracht.
 3
 Mitarbeiterinnen und Mitarbeiter, die im Gleitzeitmodell beschäftigt sind, können ihre Arbeit auch an Samstagen erbringen, sofern es die betrieblichen Anforderungen zulassen. Nicht angeordnete Samstagsarbeit berechtigt nicht zu
@@ -196,7 +206,16 @@ Die tägliche Höchstarbeitszeit, inklusive angeordneter Überzeit, beträgt
 12 Stunden.
 2
 Sie darf nur in Ausnahmefällen bzw. Notfällen überschritten werden.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+5
+
+153.11
+
 3
+
 Für Auszubildende und Mitarbeiterinnen und Mitarbeiter, die das 20. Lebensjahr nicht vollendet haben, beträgt die tägliche Höchstarbeitszeit 9 Stunden.
 4
 Für Chefärztinnen und Chefärzte und für Leitende Ärztinnen und Leitende
@@ -213,14 +232,6 @@ ab einer Tagesarbeitszeit von 8 Stunden: 20 Minuten pro Tag.
 Die bezahlten Pausen bleiben bei der Arbeitszeiterfassung unberücksichtigt.
 Sie dürfen insbesondere nicht zur Gutschrift von Sollarbeitszeit zu Beginn oder
 bei Beendigung der täglichen Arbeit verwendet werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-5
-
-153.11
-
 § 12 *
 Unbezahlte Pause
 1
@@ -254,6 +265,13 @@ Die in die Zeit von bezahltem oder unbezahltem Urlaub, von öffentlicher
 Dienstleistung (wie Militär-, Zivil-, Zivilschutz- oder Feuerwehrdienst), von Unfall oder Krankheit fallenden Feiertage oder weiteren, bezahlten, arbeitsfreien
 Tage oder Halbtage können nicht nachbezogen werden.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+153.11
+
+6
 3 Absenzen
 § 16
 
@@ -269,15 +287,7 @@ nicht planbarer bezahlter Kurzurlaube wird Teilzeitarbeitenden – unabhängig
 vom Arbeitszeitmodell – die individuell bestimmte feste Arbeitszeit oder, sofern
 nicht vorhanden, die ihrem vertraglichen Beschäftigungsgrad entsprechende
 tägliche Sollarbeitszeit der Arbeitszeit angerechnet. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-153.11
-
-6
 4
-
 Bei Teilzeitarbeitenden im Fixzeitmodell wird bei einer längeren Abwesenheit
 aufgrund Krankheit oder Unfall ab dem 15. Tag der Arbeitsunfähigkeit die Absenzen entsprechend dem vertraglich vereinbarten Beschäftigungsgrad angerechnet. *
 5
@@ -308,6 +318,14 @@ von Arbeitszeit im Einzelfall zu vereinbaren.
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+7
+
+153.11
+
 § 20
 Absenzen infolge höherer Gewalt
 1
@@ -321,15 +339,6 @@ Bei einer verspäteten Rückkehr von einer betrieblich bedingten Abwesenheit
 trägt der Arbeitgeber das Risiko.
 4
 Über Ausnahmen entscheidet die Anstellungsbehörde.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-7
-
-153.11
-
 § 21
 Unbezahlte Kurzabsenzen
 1
@@ -366,6 +375,14 @@ a.
 Arbeitsbeginn jeweils am Vormittag und am Nachmittag;
 b.
 Arbeitsende jeweils am Vormittag und am Nachmittag;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+8
+
+153.11
+
 c.
 jede an die Sollarbeitszeit anzurechnende Abwesenheit mit Begründung.
 2
@@ -379,20 +396,14 @@ Falsche Eintragungen
 Vorsätzlich falsche Eintragungen des Beginnes oder des Endes der Arbeitszeit oder die wahrheitswidrige Begründung von Absenzen können im Wiederholungsfall Grund zur fristlosen Auflösung des Arbeitsverhältnisses gemäss
 § 20 des Personalgesetzes sein.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-153.11
-
-8
 5 Überzeit
-
 § 25 *
 Definition
 1
-Überzeit ist die über die Sollarbeitszeit hinaus im Voraus angeordnete
-Arbeitszeit.
+Überzeit ist die in den Lohnklassen 8-28 über die Sollarbeitszeit hinaus im
+Voraus angeordnete oder nachträglich innert 1 Woche genehmigte Arbeitszeit. *
+2
+In den Lohnklassen 1-7 kann keine Überzeit angeordnet werden. *
 § 26 *
 Höchstdauer
 1
@@ -400,13 +411,30 @@ Der Saldo der angeordneten Überzeit darf 170 Stunden nicht überschreiten.
 § 27 *
 Anordnung von Überzeit
 1
-Überzeit wird von der bzw. dem Vorgesetzten in der Regel schriftlich angeordnet.
+Überzeit ist von der bzw. dem Vorgesetzten schriftlich anzuordnen oder zu
+genehmigen. *
 2
-Gleitzeitguthaben können nachträglich nicht in Überzeit umgewandelt werden. *
+…*
 § 28
-Zeitkompensation
+Kompensation Überzeit *
 1
-Die Überzeit ist in der Regel durch Freizeit innerhalb von 12 Monaten zu kompensieren.
+Die Kompensation erfolgt im Rahmen der betrieblichen Möglichkeiten und in
+Absprache mit der vorgesetzten Person. *
+2
+Die Überzeit ist in der Regel durch Freizeit innerhalb von 12 Monaten zu kompensieren. *
+3
+Solange der jährliche Ferienanspruch nicht vollständig bezogen oder geplant
+ist, darf pro Woche maximal ein Arbeitstag in Höhe der täglichen Sollarbeitszeit
+kompensiert werden. In derselben Woche darf Gleitzeit nur stundenweise kompensiert werden. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+153.11
+
+9
+
 § 29
 Barvergütung
 1
@@ -415,8 +443,7 @@ Die Barvergütung ist die Ausnahme.
 Die Ausrichtung einer Barvergütung ist von der oder dem Vorgesetzten
 schriftlich zu beantragen. Die Anstellungsbehörde entscheidet.
 3
-In den Lohnklassen 10 - 1 eingereihte Mitarbeiterinnen und Mitarbeiter haben
-keinen Anspruch auf Barvergütung. *
+…*
 § 30 *
 
 …
@@ -433,15 +460,6 @@ Feiertag fallen, von 06.00 Uhr bis 20.00 Uhr geleistete Arbeit.
 Als Sonntagsarbeit gilt die an Sonn- und gesetzlichen Feiertagen von
 20.00 Uhr des Vortages bis 06.00 Uhr des folgenden Werktages geleistete
 Arbeit.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-9
-
-153.11
-
 § 32
 Zuständigkeit
 1
@@ -464,6 +482,14 @@ Einsatz nicht übertreffen.
 6
 Für dauerhaft und regelmässig bezogene Inkonvenienzzulagen besteht während der Ferien ein Anspruch ab dem 1. Tag. *
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+10
+
+153.11
+
 7 Pikett- und Bereitschaftsdienst *
 § 34
 Begriff Pikettdienst *
@@ -479,16 +505,7 @@ sinngemäss.
 § 34a * Begriff Bereitschaftsdienst
 1
 Als Bereitschaftsdienst gilt die am Arbeitsort während der Arbeitszeit geleistete Einsatzbereitschaft.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-10
-
-153.11
-
 2
-
 Geleistete Einsätze im Rahmen des Bereitschaftsdienstes werden nicht zusätzlich entschädigt.
 § 34b *
 
@@ -513,6 +530,15 @@ Lohnklassen 28 bis und mit 11 pro Stunde 2 Fr. *
 Sie ist für die Dauer des Pikettdienstes bis zu einem allfälligen Einsatz geschuldet.
 3
 ... *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+11
+
+153.11
+
 § 37
 Auszahlung
 1
@@ -532,20 +558,18 @@ Arbeitszeit angerechnet.
 Übergangsbestimmungen
 1
 Die Verordnung ist bis spätestens 30. Juni 2000 umzusetzen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-153.11
-
-11
 2
-
 Erfolgt die Umstellung ganz oder teilweise erst per 30. Juni 2000 gelten die
 bisherigen Bestimmungen sinngemäss bis zu diesem Zeitpunkt weiter. Entsprechende Zeitsaldi sind auf die Sollarbeitszeit anzurechnen.
 3
 Bis zum 31. Dezember 2001 ist die 170 Stunden übersteigende Arbeitszeit
 gemäss § 26 anzupassen.
+§ 39a * Übergangsbestimmung zur Änderung vom 27. Januar 2015
+1
+In den Lohnklassen 1-7 bereits angeordnete Überzeit ist zu kompensieren
+und darf nicht vergütet werden.
+2
+Bei Auflösung des Arbeitsverhältnisses kann der Regierungsrat, resp. die Geschäftsleitung der Gerichte, im Ausnahmefall auf Antrag der oder des Vorgesetzten eine Barvergütung ausrichten.
 § 40
 Aufhebung bisherigen Rechts
 1
@@ -554,17 +578,29 @@ a.
 Verordnung vom 22. Januar 19801) über die Einteilung der Arbeitszeit;
 b.
 Verordnung vom 21. Dezember 19732) über die Zulagen für unregelmässige Arbeitszeit;
+
+1) GS 27.360, SGS 153.11
+2) GS 25.348, SGS 157.91
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+12
+
+153.11
+
 c.
-Verordnung vom 27. Januar 1970 3) über die arbeitsfreien Tage des
+
+Verordnung vom 27. Januar 1970 1) über die arbeitsfreien Tage des
 Staatspersonals.
+
 § 41
 Inkrafttreten
 1
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2000 in Kraft.
 
-1) GS 27.360, SGS 153.11
-2) GS 25.348, SGS 157.91
-3) GS 24.223, SGS 153.12
+1) GS 24.223, SGS 153.12
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -572,7 +608,7 @@ GS 33.1033
 
 153.11
 
-12
+13
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -971,7 +1007,7 @@ GS 33.1033
 
 153.11
 
-13
+14
 Beschluss
 
 Inkraft seit
@@ -1142,13 +1178,153 @@ geändert
 
 GS 37.1253
 
+27.01.2015
+
+01.03.2015
+
+§ 7 Abs. 5
+
+aufgehoben
+
+GS 2015.002
+
+27.01.2015
+
+01.03.2015
+
+§ 7 Abs. 6
+
+geändert
+
+GS 2015.002
+
+27.01.2015
+
+01.03.2015
+
+§ 7 Abs. 7
+
+eingefügt
+
+GS 2015.002
+
+27.01.2015
+
+01.03.2015
+
+§ 7c
+
+eingefügt
+
+GS 2015.002
+
+27.01.2015
+
+01.03.2015
+
+§ 25 Abs. 1
+
+geändert
+
+GS 2015.002
+
+27.01.2015
+
+01.03.2015
+
+§ 25 Abs. 2
+
+eingefügt
+
+GS 2015.002
+
+27.01.2015
+
+01.03.2015
+
+§ 27 Abs. 1
+
+geändert
+
+GS 2015.002
+
+27.01.2015
+
+01.03.2015
+
+§ 27 Abs. 2
+
+aufgehoben
+
+GS 2015.002
+
+27.01.2015
+
+01.03.2015
+
+§ 28
+
+Titel geändert
+
+GS 2015.002
+
+27.01.2015
+
+01.03.2015
+
+§ 28 Abs. 1
+
+geändert
+
+GS 2015.002
+
+27.01.2015
+
+01.03.2015
+
+§ 28 Abs. 2
+
+eingefügt
+
+GS 2015.002
+
+27.01.2015
+
+01.03.2015
+
+§ 28 Abs. 3
+
+eingefügt
+
+GS 2015.002
+
+27.01.2015
+
+01.03.2015
+
+§ 29 Abs. 3
+
+aufgehoben
+
+GS 2015.002
+
+27.01.2015
+
+01.03.2015
+
+§ 39a
+
+eingefügt
+
+GS 2015.002
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
 
 153.11
 
-14
+15
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1291,6 +1467,36 @@ geändert
 
 GS 37.1039
 
+§ 7 Abs. 5
+
+27.01.2015
+
+01.03.2015
+
+aufgehoben
+
+GS 2015.002
+
+§ 7 Abs. 6
+
+27.01.2015
+
+01.03.2015
+
+geändert
+
+GS 2015.002
+
+§ 7 Abs. 7
+
+27.01.2015
+
+01.03.2015
+
+eingefügt
+
+GS 2015.002
+
 § 7a
 
 25.10.2011
@@ -1320,6 +1526,16 @@ GS 37.1039
 eingefügt
 
 GS 37.664
+
+§ 7c
+
+27.01.2015
+
+01.03.2015
+
+eingefügt
+
+GS 2015.002
 
 § 8 Abs. 3
 
@@ -1501,6 +1717,23 @@ geändert
 
 GS 37.1039
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+153.11
+
+16
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 22 Abs. 2
 
 18.09.2012
@@ -1520,6 +1753,26 @@ GS 37.1039
 totalrevidiert
 
 GS 37.1039
+
+§ 25 Abs. 1
+
+27.01.2015
+
+01.03.2015
+
+geändert
+
+GS 2015.002
+
+§ 25 Abs. 2
+
+27.01.2015
+
+01.03.2015
+
+eingefügt
+
+GS 2015.002
 
 § 26
 
@@ -1541,22 +1794,15 @@ totalrevidiert
 
 GS 37.664
 
-* Änderungstabellen am Schluss des Erlasses
+§ 27 Abs. 1
 
-GS 33.1033
+27.01.2015
 
-153.11
+01.03.2015
 
-15
-Element
+geändert
 
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
+GS 2015.002
 
 § 27 Abs. 2
 
@@ -1568,6 +1814,56 @@ geändert
 
 GS 37.1039
 
+§ 27 Abs. 2
+
+27.01.2015
+
+01.03.2015
+
+aufgehoben
+
+GS 2015.002
+
+§ 28
+
+27.01.2015
+
+01.03.2015
+
+Titel geändert
+
+GS 2015.002
+
+§ 28 Abs. 1
+
+27.01.2015
+
+01.03.2015
+
+geändert
+
+GS 2015.002
+
+§ 28 Abs. 2
+
+27.01.2015
+
+01.03.2015
+
+eingefügt
+
+GS 2015.002
+
+§ 28 Abs. 3
+
+27.01.2015
+
+01.03.2015
+
+eingefügt
+
+GS 2015.002
+
 § 29 Abs. 3
 
 18.09.2012
@@ -1577,6 +1873,16 @@ GS 37.1039
 geändert
 
 GS 37.1039
+
+§ 29 Abs. 3
+
+27.01.2015
+
+01.03.2015
+
+aufgehoben
+
+GS 2015.002
 
 § 30
 
@@ -1717,6 +2023,16 @@ GS 37.1039
 totalrevidiert
 
 GS 37.1039
+
+§ 39a
+
+27.01.2015
+
+01.03.2015
+
+eingefügt
+
+GS 2015.002
 
 * Änderungstabellen am Schluss des Erlasses
 
