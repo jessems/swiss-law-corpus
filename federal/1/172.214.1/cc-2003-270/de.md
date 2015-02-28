@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Organisationsverordnung vom 7. März 2003 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (OV-VBS)"
 short: "OV-VBS"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20140101-de-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20150301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20150301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verteidigung, Bevölkerungsschutz und Sport
 172.214.1
 
 (OV-VBS)
-vom 7. März 2003 (Stand am 1. Januar 2014)
+vom 7. März 2003 (Stand am 1. März 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absätze 2 und 3 sowie 47 Absatz 2 des Regierungs- und
@@ -70,7 +70,7 @@ Eingefügt durch Anhang 4 Ziff. II 10 der V vom 4. Dez. 2009 über den Nachricht
 172.214.1
 Art. 2
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
 Grundsätze der Departementstätigkeiten
 
@@ -119,14 +119,12 @@ Ziele und Funktionen
 
 Das Generalsekretariat übt die Funktionen nach Artikel 42 RVOG aus und nimmt
 auf Departementsstufe folgende Kernfunktionen wahr:
-a.
 
 5
 6
 
 2
 
-Es unterstützt den Departementschef oder die Departementschefin als Mitglied des Bundesrates und bei der Leitung des VBS.
 Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6401).
 Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257). Fassung gemäss Ziff. I
@@ -134,7 +132,11 @@ der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5965).
 
 Organisationsverordnung für das VBS
 
+a.
+
 172.214.1
+
+Es unterstützt den Departementschef oder die Departementschefin als Mitglied des Bundesrates und bei der Leitung des VBS.
 
 b.7 Es ist betraut mit der Strategie sowie mit der internen Revision.
 bbis.8 Es initiiert, plant, koordiniert und kontrolliert die Departementsgeschäfte
@@ -162,9 +164,9 @@ g.
 
 Es sorgt für die Rechtsetzung, Rechtsanwendung und Rechtsberatung.
 
-h.
+h.11
 
-…11
+…
 
 Art. 5a12
 
@@ -209,7 +211,7 @@ Eingefügt durch Ziff. II der V vom 13. Sept. 2013, in Kraft seit 1. Jan. 2014
 
 172.214.1
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
 Art. 614
 Art. 6a15
@@ -355,7 +357,7 @@ Aufgehoben durch Anhang 4 Ziff. II 10 der V vom 4. Dez. 2009 über den Nachricht
 
 172.214.1
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
 2 Sie verfolgt entsprechend den politischen Vorgaben folgende Ziele:
 
@@ -368,8 +370,7 @@ Sie stellt die Bereitschaft der Armee sicher im Hinblick auf:
 
 b.
 
-Sie stellt die Weiterentwicklung der Armee im Hinblick auf zukünftige
-Anforderungen sicher.
+Sie stellt die Weiterentwicklung der Armee im Hinblick auf zukünftige Anforderungen sicher.
 
 3 Zur Verfolgung dieser Ziele nimmt sie folgende Funktionen wahr:
 
@@ -457,16 +458,15 @@ Sie erfüllt Querschnittsaufgaben des Heeres und der Luftwaffe und unterstützt 
 
 h.25 Führungsunterstützungsbasis:
 Sie erbringt in den Bereichen Informations- und Kommunikationstechnologie (IKT), Führungsinfrastruktur, Führungsmethoden, elektronische Kriegführung, Kryptologie und Botschaftsfunk Leistungen für die gesamtheitliche
-Führungsunterstützung der Armee und die technische Unterstützung des
-nationalen Krisenmanagements sowie im IKT-Bereich Grundleistungen zu
+Führungsunterstützung der Armee und die technische Unterstützung des nationalen Krisenmanagements sowie im IKT-Bereich Grundleistungen zu
 Gunsten der Verwaltung im VBS.
 Art. 11a26
 
 Informations- und Objektsicherheit
 
-1 Die Informations- und Objektsicherheit im Armeestab leitet das Sicherheitsmana-
+1 Die Informations- und Objektsicherheit im Armeestab leitet das Sicherheitsma-
 
-gement des VBS und der Armee in ausgewählten Bereichen wie Informationen,
+nagement des VBS und der Armee in ausgewählten Bereichen wie Informationen,
 Personen, Sachwerten und Umweltsicherheit im Sinne von Artikel 10 des Umweltschutzgesetzes vom 7. Oktober 198327.
 2 Sie erfüllt die Aufgaben nach Artikel 2 der Verordnung vom 14. Dezember 199828
 
@@ -503,7 +503,7 @@ Anhang Ziff. 2, 2009 6937 Anhang 4 Ziff. II 2. AS 2011 1031 Art. 31 Abs. 1]. Sie
 
 172.214.1
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
 die Aufgaben nach der Verordnung vom 9. Juni 200631 über die Personensicherheitsprüfungen im Bereich Kernanlagen.
 
@@ -533,114 +533,153 @@ tuts.
 
 Stabsoffiziere sowie weiterer Personen, soweit eine solche Beurteilung vorgeschrieben oder vorgesehen ist.
 
-6. Abschnitt: Gruppe armasuisse
+6. Abschnitt:33 Bundesamt für Rüstung
 Art. 12
 
-Ziele und Funktionen
+Ziel und Aufgaben
 
-1 Die
+1 Das Bundesamt für Rüstung (armasuisse) stellt als Zentrum für militärische und
 
-Gruppe armasuisse stellt als Zentrum für militärische und zivile Systeme
-entsprechend den politischen Vorgaben eine an wirtschaftlichen Grundsätzen orientierte, zeitgerechte Versorgung der Armee, des VBS und Dritter mit Produkten und
-Dienstleistungen in den Bereichen Waffensysteme, Informatiksysteme, Material und
-Bauten sicher.33
+zivile Systeme entsprechend den politischen Vorgaben eine an wirtschaftlichen
+Grundsätzen und an der Nachhaltigkeit orientierte, zeitgerechte Versorgung der
+Armee, des VBS und Dritter mit Produkten und Dienstleistungen in den Bereichen
+Waffensysteme, Informatiksysteme und Material sicher.
+2 Zur Verfolgung dieses Ziels erfüllt die armasuisse als zentrale Beschaffungsstelle
 
-2 Zur Verfolgung dieses Ziels nimmt die Gruppe armasuisse folgende Funktionen
-
-wahr:
-a.34 Sie evaluiert Güter und Dienstleistungen für das VBS, die Armee und die
-Bundesverwaltung und beschafft diese nach der Verordnung vom
-22. November 200635 über die Organisation des öffentlichen Beschaffungswesens des Bundes. Sie liquidiert aus dem militärischen Inventar ausscheidende Systeme, Material und Bauten.
-b.
+gemäss der Verordnung vom 24. Oktober 201234 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung (Org-VöB) folgende Aufgaben:
 
 31
 32
 33
 34
-35
 
 8
 
-Sie unterstützt die Armee und das VBS bei der Planung, beim Betrieb und
-bei der Instandhaltung von Systemen, Material und Bauten.
+a.
 
+Sie unterstützt die Armee und das VBS bei der Planung von Systemen und
+Material.
+
+b.
+
+Sie stellt die Vorevaluation und die Evaluation, die Erst- und die Nachbeschaffung und die Einführung technisch komplexer Systeme im Wehr- und
+Sicherheitsbereich sicher.
+
+c.
+
+Sie beschafft Güter und Dienstleistungen nach dem Anhang der Org-VöB
+für die gesamte Bundesverwaltung. Sie betreibt ein Kompetenzzentrum für
+WTO-Ausschreibungen.
 SR 732.143.3
 Eingefügt durch Anhang 2 Ziff. 1 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6493).
-Fassung gemäss Ziff. I der V vom 10. Dez. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5257).
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6405).
+Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 423).
 SR 172.056.15
 
 Organisationsverordnung für das VBS
 
 172.214.1
 
-c.
-
-Sie stellt wissenschaftlich-technische Kompetenzen für die Armee und das
-VBS sicher.
-
 d.
 
-Sie bietet als Kompetenzzentrum für landestopografische Belange des Bundes räumliche Referenzdaten an.
-
-Art. 1336
-
-Unterstellte Verwaltungseinheiten und ihre Funktionen
-
-Der Gruppe armasuisse sind mit den nachfolgenden Funktionen unterstellt:
-a.
-
-Das Bundesamt für Rüstungsbeschaffung:
-Es besteht aus den Kompetenzbereichen Führungs- und Aufklärungssysteme, Landsysteme und Luftfahrtsysteme. Die Kompetenzbereiche stellen je
-in dem ihnen zugewiesenen Fachbereich die Vorevaluation, die Evaluation,
-die Beschaffung, die Einführung sowie die Ausserdienststellung sicher und
-bringen ihre Kompetenzen für die Systemverantwortlichen in der Planungs-,
-Nutzungs- und Ausserdienststellungsphase ein.
-
-b.
-
-Der Kompetenzbereich Einkauf und Kooperationen:
-Er beschafft Güter und Dienstleistungen im zugewiesenen Fachbereich für
-die gesamte Bundesverwaltung, betreibt ein Kompetenzzentrum für WTOAusschreibungen und prüft systematisch die Möglichkeiten von Kooperationen.
-
-c.
-
-Der Kompetenzbereich armasuisse Immobilien:
-Er nimmt die Rolle des Bau- und Liegenschaftsorgans für das Immobilienportfolio des VBS wahr nach der Verordnung vom 14. Dezember 199837
-über das Immobilienmanagement und die Logistik des Bundes.
-
-d.
-
-Der Kompetenzbereich Wissenschaft und Technologie:
-Er stellt den Technologiesupport für armasuisse sicher und deckt die Wissenschafts- und Technologiebedürfnisse des VBS im Rahmen von Netzwerken und Kooperationen mit nationalen und internationalen Partnern ab.
+Sie unterstützt die Armee und das VBS beim Betrieb und bei der Instandhaltung von Systemen und Material.
 
 e.
 
-Das Bundesamt für Landestopografie (swisstopo):
-Es führt die geodätische, topografische und kartografische Landesvermessung durch, erstellt das Landeskartenwerk, übt die Oberleitung und Oberaufsicht für die amtliche Vermessung aus, stellt die geologische Landesaufnahme sicher und erbringt gewerbliche Leistungen in seinem Fachgebiet. Es
-koordiniert die Bedürfnisse der Bundesverwaltung in den Bereichen der
-Geoinformation und der Landesgeologie durch je ein weisungsberechtigtes
-Koordinationsorgan. Es erfüllt weitere Aufgaben, die ihm die Gesetzgebung
-über die Geoinformation zuweist.
+Sie liquidiert aus dem militärischen Inventar ausscheidende Systeme und
+Materialien.
 
+Art. 12a
+
+Unterstellte Einheiten und deren Aufgaben
+
+1 Der armasuisse unterstellt sind die Verwaltungseinheiten armasuisse Wissenschaft
+
+und Technologie und armasuisse Immobilien.
+2 Die armasuisse Wissenschaft und Technologie nimmt folgende Aufgaben wahr:
+
+a.
+
+Sie stellt als Technologiezentrum des VBS wissenschaftlich-technische
+Kompetenzen für die Armee und das VBS sicher und deckt die Wissenschafts- und Technologiebedürfnisse auch im Rahmen von Netzwerken und
+Kooperationen mit nationalen und internationalen Partnern ab.
+
+b.
+
+Sie testet und beurteilt die Einsatz-, Funktions- und Wirkungsfähigkeit sowie die Sicherheitserfordernisse aktueller und künftiger Systeme im Wehrund Sicherheitsbereich.
+
+3 Die armasuisse Immobilien nimmt für das Immobilienportfolio des VBS die Rolle
+
+des Bau- und Liegenschaftsorgans gemäss der Verordnung vom 5. Dezember 200835
+über das Immobilienmanagement und die Logistik des Bundes wahr.
+
+6a. Abschnitt: Bundesamt für Landestopografie36
+Art. 1337
+1 Das Bundesamt für Landestopografie (swisstopo) ist entsprechend den politischen
+
+Vorgaben das nationale Kompetenzzentrum der Schweizerischen Eidgenossenschaft
+für die Beschreibung, Darstellung und Archivierung von raumbezogenen Geodaten
+(Geoinformation).
+2 Zur Verfolgung der Ziele gemäss dem Geoinformationsgesetz vom 5. Oktober
+
+200738 (GeoIG) nimmt das swisstopo insbesondere folgende Aufgaben wahr:
+
+35
 36
 37
+38
 
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6405).
-[AS 1999 1167, 2000 1227 Anhang Ziff. 3, 2002 2047, 2003 4501 Anhang 2 Ziff. 1
-5047 Anhang Ziff. II 1, 2004 305 Anhang Ziff. II 2, 2005 481, 2006 5613 Art. 30 Abs. 2
-Ziff. 1, 2007 2819 5957 Anhang 4 Ziff. II 1. AS 2008 6279 Art. 42]. Siehe heute: die V
-vom 5. Dez. 2008 (SR 172.010.21).
+a.
+
+Es führt eine moderne, dreidimensionale Landesvermessung in erforderlicher Aktualität und Qualität durch.
+
+b.
+
+Es stellt die bedarfsgerechte Versorgung ziviler und militärischer Kunden
+mit geodätischen, topografischen, kartografischen und geologischen Produkten und Dienstleistungen sicher.
+
+SR 172.010.21
+Eingefügt durch Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 423).
+Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 423).
+SR 510.62
 
 9
 
 172.214.1
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
+
+c.
+
+Es sichert die historischen Geoinformationen zur Nachverfolgung der Entwicklung von Raum und Umwelt.
+
+d.
+
+Es erstellt geologische Grundlagen zur Bewirtschaftung des Untergrunds
+und stellt den Betrieb des Forschungslabors Mont Terri sicher.
+
+e.
+
+Es ist Leistungserbringer innerhalb der Bundesverwaltung in den Bereichen
+Geoinformatik und Geoinformation.
+
+f.
+
+Es koordiniert die Bedürfnisse der Bundesverwaltung in den Bereichen der
+Geoinformation und der Landesgeologie durch je ein weisungsberechtigtes
+Koordinationsorgan.
+
+g.
+
+Es übt die Oberleitung und Oberaufsicht für die amtliche Vermessung und
+den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen aus.
+
+h.
+
+Es erfüllt weitere Aufgaben, die ihm die Gesetzgebung über die Geoinformation zuweist.
 
 7. Abschnitt: Bundesamt für Bevölkerungsschutz
 Art. 14
@@ -650,8 +689,7 @@ Bundesamt für Bevölkerungsschutz verfolgt entsprechend den politischen
 Vorgaben folgende Ziele:
 a.
 
-Es trägt in Zusammenarbeit mit den Kantonen und Gemeinden zu einem
-umfassenden Schutz der Bevölkerung, ihrer Lebensgrundlagen und der Kulturgüter vor den Auswirkungen von Katastrophen, Notlagen und bewaffneten Konflikten bei.
+Es trägt in Zusammenarbeit mit den Kantonen und Gemeinden zu einem umfassenden Schutz der Bevölkerung, ihrer Lebensgrundlagen und der Kulturgüter vor den Auswirkungen von Katastrophen, Notlagen und bewaffneten Konflikten bei.
 
 b.
 
@@ -661,6 +699,9 @@ bei.
 2 Zur Verfolgung dieser Ziele nimmt das Bundesamt für Bevölkerungsschutz fol-
 
 gende Funktionen wahr:
+
+10
+
 a.
 
 Es erkennt Bedrohungen und Gefahren für die Bevölkerung, ihrer Lebensgrundlagen und die Kulturgüter, entwickelt Strategien und Technologien zu
@@ -685,30 +726,24 @@ Es überwacht den Vollzug der Bundesvorschriften über den Zivilschutz
 durch die Kantone und unterstützt sie bei der Ausbildung und beim Einsatz
 der Organisationen des Bevölkerungsschutzes.
 
-e.38 Es ermöglicht die Verbreitung von Informationen in ausserordentlichen Lagen, indem es beim Ausfall der zivilen ordentlichen Mittel die nötigen technischen Infrastrukturen zur Verfügung stellt.
-
-8. Abschnitt: Bundesamt für Sport
-Art. 1539
-1 Das Bundesamt für Sport ist das nationale Kompetenzzentrum des Bundes für die
-
-Belange des Sports. Es fördert entsprechend den politischen Vorgaben die nachhal38
-39
-
-10
-
-Fassung gemäss Ziff. I der V vom 10. Dez. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5257).
-Fassung gemäss Art. 82 Ziff. 2 der Sportförderungsverordnung vom 23. Mai 2012, in
-Kraft seit 1. Okt. 2012 (AS 2012 3967).
-
 Organisationsverordnung für das VBS
 
 172.214.1
 
-tige Entwicklung von Sport und Bewegung als Element der körperlichen Leistungsfähigkeit, der Gesundheit, der Bildung, der sozialen Integration und des gesellschaftlichen Zusammenhalts.
+e.39 Es ermöglicht die Verbreitung von Informationen in ausserordentlichen Lagen, indem es beim Ausfall der zivilen ordentlichen Mittel die nötigen technischen Infrastrukturen zur Verfügung stellt.
+
+8. Abschnitt: Bundesamt für Sport
+Art. 1540
+1 Das Bundesamt für Sport ist das nationale Kompetenzzentrum des Bundes für die
+
+Belange des Sports. Es fördert entsprechend den politischen Vorgaben die nachhaltige Entwicklung von Sport und Bewegung als Element der körperlichen Leistungsfähigkeit, der Gesundheit, der Bildung, der sozialen Integration und des gesellschaftlichen Zusammenhalts.
 2 Zur Verfolgung dieser Ziele nimmt das Bundesamt für Sport insbesondere folgen-
 
 de Aufgaben wahr:
+
+39
+40
+
 a.
 
 Es entwickelt Ziele und Strategien der Sport- und Bewegungsförderung und
@@ -721,8 +756,7 @@ ab.
 
 c.
 
-Es führt und unterstützt Programme und Projekte der Sport- und Bewegungsförderung für die ganze Bevölkerung, namentlich für Kinder und
-Jugendliche.
+Es führt und unterstützt Programme und Projekte der Sport- und Bewegungsförderung für die ganze Bevölkerung, namentlich für Kinder und Jugendliche.
 
 d.
 
@@ -730,8 +764,7 @@ Es gibt zur Unterstützung seiner Fördertätigkeiten Lehrmittel und Unterrichts
 
 e.
 
-Es fördert und unterstützt in Zusammenarbeit mit den nationalen Sportverbänden den leistungsorientierten Nachwuchssport und den Spitzensport
-sowie die Durchführung von internationalen Sportanlässen in der Schweiz.
+Es fördert und unterstützt in Zusammenarbeit mit den nationalen Sportverbänden den leistungsorientierten Nachwuchssport und den Spitzensport sowie die Durchführung von internationalen Sportanlässen in der Schweiz.
 
 f.
 
@@ -756,6 +789,17 @@ j.
 
 Es erbringt Dienstleistungen für den Sport in der Armee.
 
+Fassung gemäss Ziff. I der V vom 10. Dez. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5257).
+Fassung gemäss Art. 82 Ziff. 2 der Sportförderungsverordnung vom 23. Mai 2012, in
+Kraft seit 1. Okt. 2012 (AS 2012 3967).
+
+11
+
+172.214.1
+
+Bundesrat und Bundesverwaltung
+
 k.
 
 Es beschafft das Sportmaterial des Bundes.
@@ -776,17 +820,11 @@ Art. 16
 Geschäftsordnung
 
 Das VBS erlässt eine Geschäftsordnung im Sinne von Artikel 29 RVOV.
-
-11
-
-172.214.1
 Art. 17
-
-Bundeskanzlei und eidgenössische Departemente
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Organisationsverordnung vom 13. Dezember 199940 für das Eidgenössische
+1 Die Organisationsverordnung vom 13. Dezember 199941 für das Eidgenössische
 
 Departement für Verteidigung, Bevölkerungsschutz und Sport wird aufgehoben.
 2 Die Änderung bisherigen Rechts findet sich im Anhang.
@@ -797,7 +835,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-40
+41
 
 12
 
@@ -810,9 +848,9 @@ Anhang
 (Art. 17 Abs. 2)
 
 Änderung bisherigen Rechts
-…41
+…42
 
-41
+42
 
 Die Änderung kann unter AS 2003 1808 konsultiert werden.
 
@@ -822,4 +860,4 @@ Die Änderung kann unter AS 2003 1808 konsultiert werden.
 
 14
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
