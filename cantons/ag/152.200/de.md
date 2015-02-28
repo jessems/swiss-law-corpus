@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.200"
 title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und der Justizleitung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.200/versions/1504/show_as_json"
+version: "2015-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.200/versions/2067/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/803"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Grossen Rates und über den Verkehr zwische
 
 (Geschäftsverkehrsgesetz, GVG)
 
-Vom 19.06.1990 (Stand 01.01.2013)
+Vom 19.06.1990 (Stand 01.03.2015)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -101,17 +101,21 @@ beschliesst:
 
 <sup>4</sup> Sind Präsident und beide Vizepräsidenten verhindert, übernimmt das anwesende Ratsmitglied, das zuletzt Präsident war, den Vorsitz. \*
 
+<sup>5</sup> In der Regel nimmt der Ratssekretär an den Sitzungen des Präsidiums mit beratender Stimme teil. \*
+
 ## 2.2. Das Büro
 
 ###### § 11 Zusammensetzung, Wahl und Zuständigkeit
 
-<sup>1</sup> Das Büro des Grossen Rates besteht aus Präsident, beiden Vizepräsidenten und je einem Vertreter der Fraktionen. \*
+<sup>1</sup> Das Büro des Grossen Rates besteht aus Präsident, beiden Vizepräsidenten und je einem Vertreter der Fraktionen. Die Gewichtung der Stimmen der Fraktionsvertreter erfolgt grundsätzlich im Verhältnis der Mitgliederzahlen der Fraktionen. \*
 
-<sup>2</sup> Der Präsident, der erste und der zweite Vizepräsident werden in der konstituierenden Sitzung nach der Inpflichtnahme des Rates und dann jeweils in der letzten Sitzung im März für ein Jahr gewählt. \*
+<sup>2</sup> Der Präsident, der erste und der zweite Vizepräsident werden in der konstituierenden Sitzung nach der Inpflichtnahme des Rates und dann jeweils zu Beginn der ersten Sitzung des Amtsjahrs für ein Jahr gewählt. \*
+
+<sup>2<sup>bis</sup></sup> Der Präsident des vorangehenden Amtsjahrs eröffnet die erste Sitzung des neuen Amtsjahrs und sorgt für die Durchführung der Präsidiumswahlen. Nach Abschluss des Wahlgeschäfts obliegt die Sitzungsleitung dem neu gewählten Präsidium. \*
 
 <sup>3</sup> Die Fraktionen bestimmen ihren Vertreter selber.
 
-<sup>4</sup> An den Sitzungen des Büros nehmen der Landammann oder ein anderer Vertreter des Regierungsrates und der Ratssekretär mit beratender Stimme teil.
+<sup>4</sup> In der Regel nehmen an den Sitzungen des Büros der Landammann oder ein anderer Vertreter des Regierungsrates und der Ratssekretär mit beratender Stimme teil. \*
 
 ## 2.3. Kommissionen
 
@@ -123,13 +127,21 @@ beschliesst:
 
 <sup>3</sup> Die Bestellung der Kommissionen erfolgt grundsätzlich im Verhältnis der Mitgliederzahlen der Fraktionen. Die nichtständigen Kommissionen können ausnahmsweise durch höchstens zwei Mitglieder erweitert werden; diese müssen aus einer in der Kommission nicht vertretenen Fraktion stammen oder fraktionslos sein.
 
+<sup>3<sup>bis</sup></sup> Eine ausserordentliche Gesamterneuerung der Kommissionen für den Rest der Amtsdauer findet statt, wenn die Änderung der Mitgliederzahl einer Fraktion dazu führt, dass eine Fraktion in den ständigen Kommissionen mit mehr als einem Mitglied über- oder untervertreten ist, oder wenn eine neue Fraktion gebildet wird. \*
+
 <sup>4</sup> Hält eine Fraktion an einer vom Büro abgelehnten Kandidatur fest, entscheidet der Rat. Er kann ausserdem im Einzelfall den Wahlentscheid des Büros an sich ziehen.
+
+###### § 12a \* Ausscheiden
+
+<sup>1</sup> Mitglieder einer Kommission scheiden aus ihr aus, wenn sie fraktionslos werden, die Fraktion wechseln oder sich neu einer Fraktion anschliessen.
 
 ###### § 13 \* Stellvertretung
 
 <sup>1</sup> Die Mitglieder des Grossen Rates werden bei Abwesenheit in den Kommissionen durch andere Ratsmitglieder vertreten.
 
-<sup>2</sup> Das Büro bestimmt auf Vorschlag der Fraktionen pro Kommissionsmitglied einen Stellvertreter.
+<sup>2</sup> Die Fraktionen bestimmen, durch wen das Kommissionsmitglied vertreten wird. \*
+
+<sup>3</sup> Scheidet ein Kommissionsmitglied aus der Fraktion aus, kann seine bisherige Fraktion eine Vertretung bestimmen, solange das Büro den Kommissionssitz nicht neu besetzt hat. \*
 
 ###### § 14 Delegation von Entscheidungsbefugnissen
 
@@ -267,10 +279,7 @@ beschliesst:
 - a) wer an einem Geschäft als Gesuchsteller oder Vertragspartner persönlich interessiert ist,
 - b) wer in einer vom Grossen Rat vorzunehmenden Wahl für ein Vollamt Kandidat ist.
 
-<sup>2</sup> Eine Ausstandspflicht besteht zudem
-
-- a) \* …
-- b) bei der Behandlung von Tarifordnungen für die praktizierenden Angehörigen der entsprechenden Berufsgruppen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Bei Erlass und Genehmigung von allgemein verbindlichen Vorschriften und Nutzungsplänen gilt keine Ausstandspflicht.
 
@@ -310,9 +319,11 @@ beschliesst:
 
 ###### § 35 \* Redaktionslesung
 
-<sup>1</sup> Nach der Annahme in der Schlussabstimmung geht die Vorlage zur redaktionellen Überprüfung an den Regierungsrat.
+<sup>1</sup> Nach der Annahme in der Schlussabstimmung gehen Gesetzes- und Dekretsvorlagen zur redaktionellen Überprüfung an den Regierungsrat. \*
 
-<sup>2</sup> Dieser hat den endgültigen Wortlaut festzulegen und Widersprüche formaler Natur zu beseitigen. Das Ergebnis der Überprüfung unterbreitet er dem Grossen Rat zur Genehmigung. Stellt der Regierungsrat in einer Vorlage Widersprüche, Unklarheiten oder offensichtliche Lücken fest, die materielle Änderungen nötig machen, unterbreitet er nach Rücksprache mit der vorberatenden Kommission dem Rat schriftlich entsprechende Anträge.
+<sup>2</sup> Der Regierungsrat hat den endgültigen Wortlaut festzulegen und Widersprüche formaler Natur zu beseitigen. Das Ergebnis der Überprüfung unterbreitet er dem Grossen Rat zur Genehmigung, wenn er Änderungen am Erlasstext beantragt. \*
+
+<sup>3</sup> Stellt der Regierungsrat bei der redaktionellen Überprüfung einer Vorlage Widersprüche, Unklarheiten oder offensichtliche Lücken fest, die materielle Änderungen nötig machen, unterbreitet er nach Rücksprache mit der vorberatenden Kommission dem Rat schriftlich Antrag über die erforderliche materielle Bereinigung. Der Grosse Rat entscheidet über diesen Antrag in der Redaktionslesung. Er kann zudem mit zwei Dritteln der anwesenden Mitglieder für die von den materiellen Änderungen betroffenen Teile eine zusätzliche Beratung beschliessen. \*
 
 ###### § 36 \* …
 
@@ -348,6 +359,8 @@ beschliesst:
 
 <sup>2</sup> Das Büro weist die Angelegenheit der zuständigen Fachkommission zu. Diese entscheidet, ob sie die Information zur Kenntnis nimmt oder gegenüber dem Regierungsrat eine Stellungnahme abgibt.
 
+<sup>3</sup> Der Regierungsrat lässt die Stellungnahme der Fachkommission in die kantonale Vernehmlassung einfliessen. \*
+
 ###### § 40 Wahlen und Amtsdauer \*
 
 <sup>1</sup> Der Grosse Rat führt die ihm durch die Verfassung und andere Erlasse übertragenen Wahlen durch. Diese sind unter Vorbehalt der in der Geschäftsordnung festgelegten Voraussetzungen geheim vorzunehmen. \*
@@ -362,25 +375,25 @@ beschliesst:
 
 ###### § 41 Allgemeines
 
-<sup>1</sup> Die Mitglieder des Grossen Rates, die Fraktionen, die Kommissionen und das Büro sind berechtigt, in Bezug auf Gegenstände, die in die Zuständigkeit des Rates fallen, Anträge auf Direktbeschluss, parlamentarische Initiativen, Motionen, Postulate und Interpellationen einzureichen. \*
+<sup>1</sup> Die Mitglieder des Grossen Rates, die Fraktionen, die Kommissionen und das Büro sind berechtigt, Anträge auf Direktbeschluss, parlamentarische Initiativen, Motionen, Postulate und Interpellationen einzureichen. \*
 
 <sup>1<sup>bis</sup></sup> Die Ratsmitglieder sowie die Fraktionen können diese auch gemeinsam einreichen. \*
 
-<sup>2</sup> Der Wortlaut einer Motion oder eines Postulates kann im Verlaufe der Beratung nicht geändert werden. Zulässig ist die Umwandlung einer Motion in ein Postulat.
+<sup>2</sup> Der Wortlaut einer Motion oder eines Postulates kann im Verlaufe der Beratung mit Einverständnis des Motionärs beziehungsweise des Postulanten abgeändert werden. Zulässig ist mit Einverständnis des Motionärs auch die Umwandlung einer Motion in ein Postulat. \*
 
-<sup>3</sup> Kommissionen oder ein Viertel aller Mitglieder des Grossen Rates sind berechtigt, in Bezug auf Gegenstände, die in seine eigene Zuständigkeit oder in Zuständigkeiten des Regierungsrates fallen, Anträge für Aufträge an den Regierungsrat zu unterbreiten.[^1]
+<sup>3</sup> … \*
 
-<sup>4</sup> Der Wortlaut eines Auftrages kann im Verlaufe der Beratung vom Grossen Rat abgeändert werden. \*
+<sup>4</sup> … \*
 
 ###### § 42 Behandlung und Erledigung
 
-<sup>1</sup> Der Regierungsrat erstattet dem Grossen Rat innert drei Monaten nach Einreichung Bericht und Antrag zu Motionen, Postulaten und Aufträgen. Lehnt er ihre Entgegennahme ab, hat er dies schriftlich zu begründen. Innert der gleichen Frist beantwortet er Interpellationen. \*
+<sup>1</sup> Der Regierungsrat erstattet dem Grossen Rat innert drei Monaten nach Einreichung Bericht und Antrag zu Motionen und Postulaten. Lehnt er ihre Entgegennahme ab, hat er dies schriftlich zu begründen. Innert der gleichen Frist beantwortet er Interpellationen. \*
 
 <sup>1<sup>bis</sup></sup> Erstattet der Regierungsrat den Bericht zur Überweisung nicht innert Frist, kann das Geschäft traktandiert werden. \*
 
-<sup>2</sup> Wird ein hängiger parlamentarischer Vorstoss vom Erstunterzeichnenden zurückgezogen oder scheidet dieser aus dem Rat aus, ist das Geschäft erledigt.
+<sup>2</sup> Wird ein hängiger parlamentarischer Vorstoss vom Erstunterzeichnenden zurückgezogen, ist das Geschäft erledigt. Scheidet der Erstunterzeichnende aus dem Rat aus, ist das Geschäft erledigt, wenn nicht ein Ratsmitglied innert vier Wochen den Vorstoss übernimmt. \*
 
-<sup>3</sup> Überwiesene Motionen, Postulate und Aufträge, für die der Grosse Rat keine besondere Frist angesetzt hat, erledigt der Regierungsrat innert vier Jahren. \*
+<sup>3</sup> Überwiesene Motionen und Postulate, für die der Grosse Rat keine besondere Frist angesetzt hat, erledigt der Regierungsrat innert drei Jahren. \*
 
 <sup>4</sup> Kann der Regierungsrat diese Fristen nicht einhalten, so hat er dies zu begründen und neue Fristen für die Erledigung vorzuschlagen. \*
 
@@ -394,31 +407,29 @@ beschliesst:
 
 <sup>1</sup> Mit der parlamentarischen Initiative können ausgearbeitete Entwürfe für Erlass, Änderung, Ergänzung oder Aufhebung von Verfassungs-, Gesetzes- und Dekretsbestimmungen beantragt werden.
 
-<sup>2</sup> Der Präsident stellt fest, ob mindestens 60 anwesende Mitglieder die parlamentarische Initiative vorläufig unterstützen. Trifft dies zu, wird die Initiative einer Kommission zu Bericht und Antrag überwiesen. \*
+<sup>2</sup> Die parlamentarische Initiative wird einer Kommission zu Bericht und Antrag überwiesen, wenn mindestens 60 Ratsmitglieder sie vorläufig unterstützen. \*
 
 <sup>3</sup> Die Kommission kann das zuständige Departement zur Mitwirkung bei der Vorbereitung beiziehen, doch bleibt der Regierungsrat für seine Stellungnahme frei.
 
 ###### § 45 Motion
 
-<sup>1</sup> Die Motion verpflichtet den Regierungsrat, eine Verfassungs-, Gesetzes- oder Dekretsvorlage oder den Entwurf für einen Beschluss vorzulegen.
+<sup>1</sup> Die Motion verpflichtet den Regierungsrat, dem Grossen Rat eine Verfassungs-, Gesetzes- oder Dekretsvorlage zu unterbreiten, den Entwurf für einen Beschluss vorzulegen oder eine Massnahme zu treffen. \*
+
+<sup>2</sup> Ist der Regierungsrat für die Massnahme zuständig, trifft er das Erforderliche für deren Umsetzung oder unterbreitet dem Grossen Rat den Entwurf eines Erlasses beziehungsweise Beschlusses, mit dem die Motion umgesetzt werden kann. \*
+
+<sup>3</sup> Unzulässig ist eine Motion im Zuständigkeitsbereich des Regierungsrates, die auf Einzelfallentscheide im Personalbereich, auf einen in gesetzlich geordnetem Verfahren zu treffenden Entscheid oder einen Beschwerdeentscheid einwirkt. \*
+
+<sup>4</sup> Der Regierungsrat zeigt dem Grossen Rat in seiner Stellungnahme zur Motion die Konsequenzen der Umsetzung auf, insbesondere die Auswirkungen auf die Aufgaben- und Finanzplanung. \*
 
 ###### § 46 Postulat
 
-<sup>1</sup> Das Postulat verpflichtet den Regierungsrat, einen Bericht vorzulegen oder zu prüfen, ob eine Verfassungs-, Gesetzes- oder Dekretsvorlage, der Entwurf für einen Beschluss zu unterbreiten oder irgendeine andere Massnahme zu treffen sei.
+<sup>1</sup> Das Postulat verpflichtet den Regierungsrat, dem Grossen Rat einen Bericht vorzulegen oder zu prüfen, ob eine Verfassungs-, Gesetzes- oder Dekretsvorlage zu unterbreiten, der Entwurf für einen Beschluss vorzulegen oder eine andere Massnahme zu treffen ist. \*
 
 ###### § 47 Interpellation
 
 <sup>1</sup> Die Interpellation verlangt vom Regierungsrat Aufschluss über Angelegenheiten des Kantons. Sie wird in der Regel schriftlich beantwortet.
 
-###### § 48 \* Auftrag
-
-<sup>1</sup> Der Auftrag entfaltet für Geschäfte und Massnahmen im Kompetenzbereich des Grossen Rates gegenüber dem Regierungsrat die Wirkung einer Weisung und verpflichtet den Regierungsrat, einen Entwurf für einen Erlass des Grossen Rates vorzulegen oder Massnahmen zu treffen.[^2]
-
-<sup>2</sup> Der Auftrag verpflichtet den Regierungsrat in dessen eigenem Zuständigkeitsbereich, den Erlass oder die Änderung einer Verordnung oder eine andere Massnahme zu prüfen. Der Auftrag entfaltet die Wirkung einer Richtlinie, von der nur in begründeten Fällen abgewichen werden darf.[^3]
-
-<sup>3</sup> Unzulässig ist ein Auftrag, der auf Einzelfallentscheide im Personalbereich, auf eine in gesetzlich geordnetem Verfahren zu treffende Verwaltungsverfügung oder einen Beschwerdeentscheid einwirkt.[^4]
-
-<sup>4</sup> Der Regierungsrat zeigt dem Grossen Rat in seiner Stellungnahme zum Auftrag die Konsequenzen der Umsetzung auf, insbesondere die Auswirkungen auf die Aufgaben- und Finanzplanung. Er kann dem Grossen Rat Anträge für Vorentscheide unterbreiten.
+###### § 48 \* …
 
 ## 5.3. Petition
 
@@ -485,6 +496,8 @@ beschliesst:
 
 <sup>3</sup> Weicht eine Kommission in einem Geschäft von den Anträgen des Regierungrates ab, ist dieser spätestens nach Abschluss der Beratungen zur Stellungnahme einzuladen.
 
+<sup>4</sup> Zu Anträgen von Minderheiten von mindestens einem Drittel der anwesenden Kommissionsmitglieder ist der Regierungsrat ebenfalls zur Stellungnahme einzuladen, wenn die Vertreter der betreffenden Minderheit, die mindestens einem Drittel der anwesenden Kommissionsmitglieder entsprechen, dies verlangen. Der Kommissionspräsident führt darüber bei den Vertretern der Minderheit eine gesonderte Abstimmung durch. \*
+
 ## 6.3. Justizleitung \*
 
 ###### § 58 Vorlagen der Justizleitung \*
@@ -495,7 +508,7 @@ beschliesst:
 
 <sup>3</sup> Ein Mitglied der Justizleitung ist bei den Beratungen des Rats über den Aufgaben- und Finanzplan, das Budget, den Jahresbericht und die weiteren Vorlagen der richterlichen Behörden anwesend und hat das Recht, Anträge zu stellen. Es ist in der Regel auch zu den Sitzungen der vorberatenden Kommission einzuladen. \*
 
-<sup>4</sup> Im Übrigen gelten die §§ 28 ff. des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember 2011[^5]. \*
+<sup>4</sup> Im Übrigen gelten die §§ 28 ff. des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember 2011[^1]. \*
 
 # 6<sup>bis</sup>. Entschädigungen der Mitglieder des Grossen Rates \*
 
@@ -515,11 +528,11 @@ beschliesst:
 
 ###### § 59 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind alle diesem Gesetz widersprechenden Bestimmungen aufgehoben, insbesondere das Geschäftsreglement des Grossen Rates vom 16. September 1970[^6].
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind alle diesem Gesetz widersprechenden Bestimmungen aufgehoben, insbesondere das Geschäftsreglement des Grossen Rates vom 16. September 1970[^2].
 
 ###### § 60 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird in der Gesetzessammlung publiziert. Es tritt mit dem vom Grossen Rat zu erlassenden Dekret über die Geschäftsordnung[^7] in Kraft.
+<sup>1</sup> Dieses Gesetz wird in der Gesetzessammlung publiziert. Es tritt mit dem vom Grossen Rat zu erlassenden Dekret über die Geschäftsordnung[^3] in Kraft.
 
 Aarau, den 19. Juni 1990
 
@@ -619,6 +632,35 @@ Bd. 13 S. 531
 | 06.12.2011 | 01.01.2013 | § 58 Abs. 1 | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 58 Abs. 3 | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 58 Abs. 4 | geändert | 2012/5-02 |
+| 26.08.2014 | 01.03.2015 | § 10 Abs. 5 | eingefügt | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 11 Abs. 1 | geändert | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 11 Abs. 2 | geändert | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 11 Abs. 2<sup>bis</sup> | eingefügt | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 11 Abs. 4 | geändert | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 12 Abs. 3<sup>bis</sup> | eingefügt | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 12a | eingefügt | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 13 Abs. 2 | geändert | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 13 Abs. 3 | eingefügt | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 30 Abs. 2 | aufgehoben | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 35 Abs. 1 | geändert | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 35 Abs. 2 | geändert | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 35 Abs. 3 | eingefügt | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 39b Abs. 3 | eingefügt | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 41 Abs. 1 | geändert | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 41 Abs. 2 | geändert | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 41 Abs. 3 | aufgehoben | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 41 Abs. 4 | aufgehoben | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 42 Abs. 1 | geändert | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 42 Abs. 2 | geändert | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 42 Abs. 3 | geändert | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 44 Abs. 2 | geändert | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 45 Abs. 1 | geändert | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 45 Abs. 2 | eingefügt | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 45 Abs. 3 | eingefügt | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 45 Abs. 4 | eingefügt | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 46 Abs. 1 | geändert | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 48 | aufgehoben | 2015/1-03 |
+| 26.08.2014 | 01.03.2015 | § 57 Abs. 4 | eingefügt | 2015/1-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -632,10 +674,19 @@ Bd. 13 S. 531
 | § 10 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 10 Abs. 3 | 11.01.2005 | 01.04.2006 | geändert | 2005 S. 203 |
 | § 10 Abs. 4 | 11.01.2005 | 01.04.2006 | geändert | 2005 S. 203 |
+| § 10 Abs. 5 | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-03 |
 | § 11 Abs. 1 | 11.01.2005 | 01.04.2006 | geändert | 2005 S. 203 |
+| § 11 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
 | § 11 Abs. 2 | 11.01.2005 | 01.04.2006 | geändert | 2005 S. 203 |
+| § 11 Abs. 2 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
+| § 11 Abs. 2<sup>bis</sup> | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-03 |
+| § 11 Abs. 4 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
 | § 12 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
+| § 12 Abs. 3<sup>bis</sup> | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-03 |
+| § 12a | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-03 |
 | § 13 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 203 |
+| § 13 Abs. 2 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
+| § 13 Abs. 3 | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-03 |
 | § 15 Abs. 2 | 24.10.2006 | 01.07.2008 | geändert | 2008 S. 65 |
 | § 16 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 18 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
@@ -659,28 +710,47 @@ Bd. 13 S. 531
 | § 27 Abs. 1 | 08.06.2004 | 01.11.2004 | geändert | 2004 S. 124 |
 | § 28 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 29 Abs. 1 | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 318 |
+| § 30 Abs. 2 | 26.08.2014 | 01.03.2015 | aufgehoben | 2015/1-03 |
 | § 30 Abs. 2, lit. a) | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 203 |
 | § 33 Abs. 4 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 34a | 18.12.2001 | 01.01.2003 | eingefügt | 2002 S. 340 |
 | § 35 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 203 |
+| § 35 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
+| § 35 Abs. 2 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
+| § 35 Abs. 3 | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-03 |
 | § 36 | 01.07.2008 | 01.01.2009 | aufgehoben | 2008 S. 484 |
 | § 37 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 39a | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
 | § 39b | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
+| § 39b Abs. 3 | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-03 |
 | § 40 | 11.01.2005 | 01.08.2005 | Titel geändert | 2005 S. 203 |
 | § 40 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 40 Abs. 3 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 40 Abs. 3 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
 | § 40 Abs. 4 | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
 | § 41 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
+| § 41 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
 | § 41 Abs. 1<sup>bis</sup> | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
+| § 41 Abs. 2 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
+| § 41 Abs. 3 | 26.08.2014 | 01.03.2015 | aufgehoben | 2015/1-03 |
 | § 41 Abs. 4 | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
+| § 41 Abs. 4 | 26.08.2014 | 01.03.2015 | aufgehoben | 2015/1-03 |
 | § 42 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
+| § 42 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
 | § 42 Abs. 1<sup>bis</sup> | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
+| § 42 Abs. 2 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
 | § 42 Abs. 3 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
+| § 42 Abs. 3 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
 | § 42 Abs. 4 | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
 | § 44 Abs. 2 | 08.06.2004 | 01.11.2004 | geändert | 2004 S. 124 |
+| § 44 Abs. 2 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
+| § 45 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
+| § 45 Abs. 2 | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-03 |
+| § 45 Abs. 3 | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-03 |
+| § 45 Abs. 4 | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-03 |
+| § 46 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
 | § 48 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 203 |
+| § 48 | 26.08.2014 | 01.03.2015 | aufgehoben | 2015/1-03 |
 | Titel 6. | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 49a | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
 | § 50 Abs. 2 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 203 |
@@ -691,6 +761,7 @@ Bd. 13 S. 531
 | § 54 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 203 |
 | § 56 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 57 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
+| § 57 Abs. 4 | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-03 |
 | Titel 6.3. | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 58 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
 | § 58 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
@@ -703,10 +774,6 @@ Bd. 13 S. 531
 | § 58a | 24.02.2009 | 01.04.2009 | eingefügt | 2009 S. 162 |
 | § 58b | 24.02.2009 | 01.04.2009 | eingefügt | 2009 S. 162 |
 
-[^1]: Berichtigung: AGS 2005 S. 474
-[^2]: Berichtigung: AGS 2005 S. 474
-[^3]: Berichtigung: AGS 2005 S. 474
-[^4]: Berichtigung: AGS 2005 S. 474
-[^5]: SAR 155.200
-[^6]: AGS Bd. 7 S. 477; Bd. 8 S. 276, 783; Bd. 9 S. 363, 389, 466, 615; Bd. 10 S. 378; Bd. 11 S. 52, 449, 475; Bd. 13 S. 21, 171
-[^7]: AGS Bd. 13 S. 570
+[^1]: SAR 155.200
+[^2]: AGS Bd. 7 S. 477; Bd. 8 S. 276, 783; Bd. 9 S. 363, 389, 466, 615; Bd. 10 S. 378; Bd. 11 S. 52, 449, 475; Bd. 13 S. 21, 171
+[^3]: AGS Bd. 13 S. 570
