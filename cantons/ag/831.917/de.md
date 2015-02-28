@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "831.917"
 title: "Organisationsreglement der SVA Aargau"
 lang: "de"
-version: "2014-06-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.917/versions/2098/show_as_json"
+version: "2015-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.917/versions/2102/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1639"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Organisationsreglement der SVA Aargau \*
 
-Vom 04.06.2013 (Stand 01.06.2014)
+Vom 04.06.2013 (Stand 01.03.2015)
 
 Die Verwaltungskommission der SVA Aargau,
 
@@ -39,10 +39,11 @@ beschliesst:
 - b) die grundsätzliche Leitung und Überwachung der Geschäftsführung der SVA Aargau und der Gemeindezweigstellen,
 - c) \* der Erlass des Organisationsreglements,
 - d) der Erlass personalrechtlicher Vorschriften im Rahmen der Personalgesetzgebung,
-- e) die Wahl der Revisionsstelle für die SVA Aargau und die Arbeitgeberkontrolle,
+- e) \* die Wahl der Revisionsstelle für die SVA Aargau und die Arbeitgeberkontrolle; die Revisionsstelle ist periodisch auszuschreiben,
 - f) die Festsetzung der Verwaltungskostenbeiträge,
 - g) die Festsetzung der Vergütungen an die Gemeinden,
-- h) die Verabschiedung der Jahresrechnung und des Jahresberichts.
+- h) \* die Verabschiedung der Jahresrechnung und des Jahresberichts,
+- h<sup>bis</sup>) \* der Ausweis der Vergütungen der Verwaltungskommission und der Geschäftsleitung im Jahresbericht gemäss PCG-Richtlinien.
 
 <sup>2</sup> Im Weiteren nimmt sie folgende Aufgaben wahr: Sie
 
@@ -319,6 +320,9 @@ Merz
 | 02.04.2014 | 01.06.2014 | § 16 Abs. 1, lit. c<sup>bis</sup>) | eingefügt | 2015/3-02 |
 | 02.04.2014 | 01.06.2014 | § 16 Abs. 2, lit. b<sup>bis</sup>) | eingefügt | 2015/3-02 |
 | 02.04.2014 | 01.06.2014 | § 16 Abs. 2, lit. c) | geändert | 2015/3-02 |
+| 09.02.2015 | 01.03.2015 | § 2 Abs. 1, lit. e) | geändert | 2015/3-05 |
+| 09.02.2015 | 01.03.2015 | § 2 Abs. 1, lit. h) | geändert | 2015/3-05 |
+| 09.02.2015 | 01.03.2015 | § 2 Abs. 1, lit. h<sup>bis</sup>) | eingefügt | 2015/3-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -329,6 +333,9 @@ Merz
 | Ingress | 02.04.2014 | 01.06.2014 | geändert | 2015/3-02 |
 | § 2 Abs. 1 | 02.04.2014 | 01.06.2014 | geändert | 2015/3-02 |
 | § 2 Abs. 1, lit. c) | 02.04.2014 | 01.06.2014 | geändert | 2015/3-02 |
+| § 2 Abs. 1, lit. e) | 09.02.2015 | 01.03.2015 | geändert | 2015/3-05 |
+| § 2 Abs. 1, lit. h) | 09.02.2015 | 01.03.2015 | geändert | 2015/3-05 |
+| § 2 Abs. 1, lit. h<sup>bis</sup>) | 09.02.2015 | 01.03.2015 | eingefügt | 2015/3-05 |
 | § 2 Abs. 2, lit. b) | 02.04.2014 | 01.06.2014 | geändert | 2015/3-02 |
 | § 2 Abs. 2, lit. d<sup>bis</sup>) | 02.04.2014 | 01.06.2014 | eingefügt | 2015/3-02 |
 | § 2 Abs. 2, lit. g) | 02.04.2014 | 01.06.2014 | geändert | 2015/3-02 |
