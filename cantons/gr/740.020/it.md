@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.020"
 title: "Regierungsrätliche Jagdverordnung"
 lang: "it"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/42806/it"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/42810/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8040"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.020
 
 Ordinanza governativa sulla caccia (OGC)
-del 27 marzo 2007 (stato 1 giugno 2014)
+del 27 marzo 2007 (stato 1 marzo 2015)
 
 emanata dal Governo il 27 marzo 2007
 visto l'art. 38 della legge cantonale sulla caccia del 4 giugno 1989 1)
@@ -55,14 +55,16 @@ Documentazione
 1
 Al momento dell'acquisto della licenza devono essere presentati agli uffici di rilascio un documento d'identità valido, il libretto per le licenze di caccia e il certificato
 comprovante la stipulazione dell'assicurazione di responsabilità civile prescritta dalla legge. Deve inoltre essere inoltrato il modulo con la conferma firmata di proprio
-pugno che:
-a)
-non sussistono motivi di rifiuto conformemente all'articolo 7 della legge cantonale sulla caccia2) e che
-b)
-il tiro della propria arma da caccia è stato aggiustato personalmente.
+pugno circa l'assenza di motivi di rifiuto conformemente all'articolo 7 della legge
+cantonale sulla caccia. *
+a) * …
+b) * …
 2
 I cacciatori domiciliati in un comune grigionese devono inoltre confermare per
 iscritto sul modulo di essere domiciliati nel Cantone dei Grigioni da tre mesi conse cutivi.
+3
+Il richiedente deve dimostrare con un relativo modulo che il tiro della propria arma
+da caccia è stato aggiustato personalmente e che l'obbligo di tiro è stato adempito. *
 Art. 5
 Verifica dei dati
 1
@@ -94,15 +96,14 @@ Art. 8
 Le armi destinate alla caccia devono funzionare in modo ineccepibile e deve essere
 possibile mettere rispettivamente togliere la sicura. Prima di essere utilizzate devono
 essere controllate e registrate nel libretto per le licenze di caccia del cacciatore.
-2
-L'Ufficio per la caccia e la pesca dispone un controllo ogni dieci anni.
-2)
 
 2
-
-CSC 740.000
 
 740.020
+2
+
+L'Ufficio per la caccia e la pesca dispone un controllo ogni dieci anni.
+
 Art. 9
 Custodia di armi da caccia
 1
@@ -144,6 +145,10 @@ vengono parcheggiati allo scopo di esercitare la caccia nel Cantone dei Grigioni
 3
 Il Governo può designare parcheggi straordinari nelle prescrizioni per l'esercizio
 della caccia ed emanare regolamentazioni divergenti sull'utilizzo dei veicoli a moto re.
+
+3
+
+740.020
 Art. 12
 b) Inizio della caccia, fine della caccia, trasporto di ungulati
 1
@@ -152,12 +157,7 @@ dopo un'interruzione, il giorno della Festa federale di preghiera e quello della
 di ringraziamento i cacciatori in assetto di caccia possono utilizzare a partire dalle
 ore 16.00 i veicoli a motore per recarsi nella zona di caccia o per ritornare con l'arma
 da caccia nei loro rifugi. I veicoli devono essere parcheggiati la sera stessa su un posteggio autorizzato. *
-
-3
-
-740.020
 2
-
 Prima di un giorno in cui non viene esercitata la caccia e alla fine della caccia alta
 o bassa i veicoli a motore possono essere utilizzati per rientrare a casa dopo gli orari
 ammessi per la caccia.
@@ -195,6 +195,10 @@ L'utilizzo di elicotteri o di altre attrezzature per il volo (deltaplani, parape
 2
 In casi eccezionali gli elicotteri possono essere utilizzati per il trasporto di ungulati
 previo consenso degli organi di vigilanza sulla caccia.
+
+4
+
+740.020
 Art. 17
 Campeggi e bivacchi
 1
@@ -203,10 +207,6 @@ camper o altri veicoli a motore per il pernottamento sono consentiti soltanto su
 2
 Sono vietate le misure edilizie volte alla creazione di posti per dormire, nonché
 all'approntamento di depositi, scorte e simili.
-
-4
-
-740.020
 Art. 18
 Altri mezzi ausiliari vietati
 1
@@ -237,6 +237,14 @@ per il tiro con pallini ad al massimo 40 m.
 2
 La caccia alla selvaggina acquatica può essere praticata solo con un cane da caccia
 appositamente addestrato e solo con pallini senza piombo.
+
+1)
+
+RS 922.01
+
+5
+
+740.020
 Art. 21
 Comportamento dopo il tiro
 1
@@ -250,16 +258,7 @@ Art. 22
 Assegnazione della preda
 1
 Se un animale viene colpito da più persone, esso spetta al cacciatore che gli ha in ferto il primo colpo mortale.
-
-1)
-
-RS 922.01
-
-5
-
-740.020
 2
-
 Se durante la caccia con cani la selvaggina viene abbattuta da cacciatori non parte cipanti a questa caccia, essa spetta al conduttore del cane. Il cacciatore che ha abbattuto la selvaggina deve provvedere alla registrazione nell'elenco degli abbattimenti.
 3
 In caso di ricerca il diritto alla preda viene meno soltanto quando la ricerca è interrotta.
@@ -286,6 +285,10 @@ Art. 25
 Protezione della selvaggina da disturbi
 1
 Durante tutto l'anno è vietato l'utilizzo di luci orientabili, lampade alogene, rifletto ri e fonti luminose analoghe per la ricerca e l'osservazione della selvaggina.
+
+6
+
+740.020
 Art. 26
 Selvaggina malata, ferita o perita
 1
@@ -295,12 +298,7 @@ Imbalsamatura di animali protetti
 1
 Chi intende imbalsamare animali di specie protette, deve farsi registrare presso
 l'Ufficio per la caccia e la pesca.
-
-6
-
-740.020
 2
-
 Anche le dichiarazioni per l'imbalsamatura di specie protette elencate nell'articolo 5 capoverso 3 dell'ordinanza federale sulla caccia 1) devono essere presentate
 all'Ufficio.
 Art. 28
@@ -329,28 +327,20 @@ I comuni possono versare premi per l'abbattimento o la cattura di tassi, volpi, 
 2
 Essi disciplinano i presupposti per la concessione di premi di abbattimento e di cat tura ed eseguono il necessario controllo sugli abbattimenti e sulle catture effettuate.
 
-7. Polizia della caccia
-Art. 31
-Funzione degli organi ufficiali di vigilanza sulla caccia
-1
-I compiti e le competenze degli organi di vigilanza sulla caccia ai sensi dell'artico lo 44 capoverso 1 della legge cantonale sulla caccia 2) si conformano al Codice di
-procedura penale 3) e alla legge d'applicazione cantonale 4). *
-
 1)
-2)
-3)
-4)
 
 RS 926.01
-CSC 740.000
-RS 312.0
-CSC 350.100
 
 7
 
 740.020
+7. Polizia della caccia
+Art. 31
+Funzione degli organi ufficiali di vigilanza sulla caccia
+1
+I compiti e le competenze degli organi di vigilanza sulla caccia ai sensi dell'artico lo 44 capoverso 1 della legge cantonale sulla caccia 1) si conformano al Codice di
+procedura penale 2) e alla legge d'applicazione cantonale 3). *
 2
-
 Gli organi di vigilanza sulla caccia devono denunciare in particolare tutte le con travvenzioni alla legislazione sulla caccia di cui vengono a conoscenza, procedere ai
 primi accertamenti in caso di sospetto di un'azione punibile, rilevare e assicurare le
 prove del reato, nonché adottare tutte le misure urgenti per scoprire l'autore del reato.
@@ -381,6 +371,19 @@ Valutazione della cacciabilità
 1
 Se gli organi di vigilanza sulla caccia giudicano la selvaggina abbattuta non cacciabile e questa decisione non viene accettata, l'Ufficio per la caccia e la pesca richiede
 una perizia su domanda scritta del cacciatore.
+1)
+2)
+3)
+4)
+
+8
+
+CSC 740.000
+RS 312.0
+CSC 350.100
+CSC 740.000
+
+740.020
 Art. 35
 2. Spese
 1
@@ -391,14 +394,6 @@ viene accettato, il cacciatore deve assumersi le spese.
 3
 Se la valutazione della cacciabilità viene eseguita da un'autorità giudiziaria, essa
 decide sull'assunzione delle spese.
-
-4)
-
-8
-
-CSC 740.000
-
-740.020
 Art. 36
 Rimborso del valore
 1
@@ -440,6 +435,10 @@ Decisione
 21.12.2010
 05.07.2011
 01.04.2014
+20.01.2015
+20.01.2015
+20.01.2015
+20.01.2015
 
 10
 
@@ -452,6 +451,10 @@ Entrata in vigore
 01.01.2011
 01.08.2011
 01.06.2014
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
 
 Elemento
 atto normativo
@@ -462,6 +465,10 @@ Art. 3 cpv. 3
 Art. 31 cpv. 1
 Art. 12 cpv. 1
 Art. 20a
+Art. 4 cpv. 1
+Art. 4 cpv. 1, a)
+Art. 4 cpv. 1, b)
+Art. 4 cpv. 3
 
 Cambiamento
 prima versione
@@ -472,10 +479,17 @@ abrogazione
 modifica
 modifica
 introduzione
+modifica
+abrogazione
+abrogazione
+introduzione
 
 Rimando AGS
 2010, 4816
--
+2015-010
+2015-010
+2015-010
+2015-010
 
 740.020
 
@@ -485,6 +499,10 @@ atto normativo
 Art. 3 cpv. 1
 Art. 3 cpv. 2
 Art. 3 cpv. 3
+Art. 4 cpv. 1
+Art. 4 cpv. 1, a)
+Art. 4 cpv. 1, b)
+Art. 4 cpv. 3
 Art. 12 cpv. 1
 Art. 13 cpv. 1
 Art. 20a
@@ -495,6 +513,10 @@ Decisione
 17.11.2009
 17.11.2009
 09.11.2010
+20.01.2015
+20.01.2015
+20.01.2015
+20.01.2015
 05.07.2011
 17.11.2009
 01.04.2014
@@ -505,6 +527,10 @@ Entrata in vigore
 01.01.2010
 01.01.2010
 01.01.2011
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
 01.08.2011
 01.01.2010
 01.06.2014
@@ -516,11 +542,19 @@ modifica
 modifica
 abrogazione
 modifica
+abrogazione
+abrogazione
+introduzione
+modifica
 modifica
 introduzione
 modifica
 
 Rimando AGS
+2015-010
+2015-010
+2015-010
+2015-010
 2010, 4816
 
 11
