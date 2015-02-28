@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/67857/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/67858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13225"
 format: "pdf"
 ---
@@ -14,20 +14,9 @@ Verordnung
 über die Organisation des Regierungsrates und
 der kantonalen Verwaltung
 (Organisationsverordnung)
-vom 7. September 1989 (Stand 1. Januar 2011)
+vom 7. September 1989 (Stand 1. März 2015)
 Der Kantonsrat des Kantons Obwalden,
-gestützt
-auf
-19. Mai 19681),
-
-Artikel 72 Ziffer 1
-
-der
-
-Kantonsverfassung
-
-vom
-
+gestützt auf Artikel 72 Ziffer 1 der Kantonsverfassung vom 19. Mai 19681),
 erlässt als Verordnung:
 1. Der Regierungsrat
 1.1. Stellung und Aufgaben
@@ -48,8 +37,7 @@ a. Regierungstätigkeit
 
 Der Regierungsrat übt seine Regierungstätigkeit aus, indem er:
 a.
-die für den Kanton bedeutenden Entwicklungen beobachtet und
-beurteilt;
+die für den Kanton bedeutenden Entwicklungen beobachtet und beurteilt;
 b.
 die wesentlichen Ziele und Mittel des staatlichen Handelns festlegt;
 c.
@@ -58,10 +46,9 @@ d.
 den Kanton nach innen und aussen vertritt.
 2
 
-Die Regierungstätigkeit hat Vorrang vor den andern Aufgaben des
-Regierungsrates.
+Die Regierungstätigkeit hat Vorrang vor den andern Aufgaben des Regierungsrates.
 
-1
+1)
 
 GDB 101.0
 
@@ -74,32 +61,20 @@ b. Führung der kantonalen Verwaltung
 
 1
 
-Der Regierungsrat bestimmt im Rahmen der Gesetzgebung die zweckmässige Organisation der kantonalen Verwaltung und passt sie den
-Verhältnissen an.
+Der Regierungsrat bestimmt im Rahmen der Gesetzgebung die zweckmässige Organisation der kantonalen Verwaltung und passt sie den Verhältnissen an.
 2
 
 Er kann in Abweichung bisheriger gesetzlicher Vorschriften Aufgaben
-neu
-den
-Departementen
-und
-Amtsstellen
-zuweisen
-und
-Organisationseinheiten umbenennen.
+neu den Departementen und Amtsstellen zuweisen und Organisationseinheiten umbenennen.
 3
 
-Er fördert die Leistungs- und Innovationsfähigkeit der kantonalen
-Verwaltung.
+Er fördert die Leistungs- und Innovationsfähigkeit der kantonalen Verwaltung.
 4
 
-Er übt die ständige und systematische Aufsicht über die kantonale
-Verwaltung aus.
+Er übt die ständige und systematische Aufsicht über die kantonale Ver waltung aus.
 5
 
-Er beaufsichtigt nach Massgabe der besonderen Bestimmungen die
-dezentralisierten Verwaltungseinheiten und die Träger von kantonalen
-Verwaltungsaufgaben, die nicht der kantonalen Verwaltung angehören.
+Er beaufsichtigt nach Massgabe der besonderen Bestimmungen die dezentralisierten Verwaltungseinheiten und die Träger von kantonalen Verwaltungsaufgaben, die nicht der kantonalen Verwaltung angehören.
 Art. 4 *
 
 c. Verwaltungshandlungen
@@ -107,9 +82,7 @@ c. Verwaltungshandlungen
 1
 
 Der Regierungsrat nimmt jene Verwaltungshandlungen selbst vor, die
-wegen ihrer Bedeutung oder aufgrund der Gesetzgebung nicht
-nachgeordneten Instanzen übertragen werden können. Er kann jederzeit
-einzelne Geschäfte zum Entscheid an sich ziehen.
+wegen ihrer Bedeutung oder aufgrund der Gesetzgebung nicht nachgeordneten Instanzen übertragen werden können. Er kann jederzeit einzelne Geschäfte zum Entscheid an sich ziehen.
 Art. 5
 
 d. Rechtspflege
@@ -127,14 +100,9 @@ Der Regierungsrat wirkt bei der Rechtsetzung mit, indem er:
 a.
 das Verfahren zur Ausarbeitung von Erlassen leitet;
 b.
-dem Kantonsrat Vorlagen zu Gesetzen und Verordnungen
-unterbreitet;
+dem Kantonsrat Vorlagen zu Gesetzen und Verordnungen unterbreitet;
 c.
-im
-Rahmen
-seiner
-Verordnungsbefugnisse
-Ausführungsbestimmungen und zeitlich befristete Noterlasse erlässt;
+im Rahmen seiner Verordnungsbefugnisse Ausführungsbestimmungen und zeitlich befristete Noterlasse erlässt;
 d.
 die Vernehmlassungen zu Bundeserlassen verfasst.
 
@@ -171,22 +139,19 @@ Ausschüsse
 
 1
 
-Der Regierungsrat kann zur Planung, Koordination und Vorbereitung
-von Geschäften Ausschüsse aus seiner Mitte bezeichnen.
+Der Regierungsrat kann zur Planung, Koordination und Vorbereitung von
+Geschäften Ausschüsse aus seiner Mitte bezeichnen.
 2
 
-Er kann für die Behandlung besonderer Geschäfte Sachverständige
-beiziehen und Kommissionen bestellen, in die auch Nichtmitglieder
-gewählt werden können.
+Er kann für die Behandlung besonderer Geschäfte Sachverständige beiziehen und Kommissionen bestellen, in die auch Nichtmitglieder gewählt
+werden können.
 Art. 10
 
 Delegation
 
 1
 
-Soweit nicht übergeordnetes Recht entgegensteht, kann der
-Regierungsrat seine Befugnisse zum Entscheid über bestimmte
-Geschäfte einem Departement zur selbständigen Erledigung übertragen.
+Soweit nicht übergeordnetes Recht entgegensteht, kann der Regierungsrat seine Befugnisse zum Entscheid über bestimmte Geschäfte einem Departement zur selbständigen Erledigung übertragen.
 2
 
 Der Rechtsmittelweg an den Regierungsrat bleibt gewährleistet.
@@ -197,10 +162,8 @@ Stellvertretung des Landammanns
 
 1
 
-Ist der Landammann an der Amtsführung verhindert, so nimmt der
-Landstatthalter alle präsidialen Obliegenheiten wahr. Ist auch der
-Landstatthalter verhindert, so tritt das amtsälteste Mitglied des
-Regierungsrates an seine Stelle.
+Ist der Landammann an der Amtsführung verhindert, so nimmt der Land statthalter alle präsidialen Obliegenheiten wahr. Ist auch der Landstatthalter verhindert, so tritt das amtsälteste Mitglied des Regierungsrates an
+seine Stelle.
 2
 
 Der Regierungsrat kann bestimmte präsidiale Befugnisse dem Landstatthalter übertragen.
@@ -223,8 +186,7 @@ Geschäftszuweisung
 1
 
 Die Eingaben an den Regierungsrat werden von der Staatskanzlei dem
-Landammannamt oder einem Departement zur Antragstellung oder zur
-direkten Erledigung überwiesen.
+Landammannamt oder einem Departement zur Antragstellung oder zur direkten Erledigung überwiesen.
 2
 
 Die Staatskanzlei führt die Geschäftsverwaltung für die Regierungs- und
@@ -241,8 +203,7 @@ und zwar in der Form, in welcher sie vom Regierungsrat beschlossen
 werden sollen.
 2
 
-Die Staatskanzlei stellt sie allen Mitgliedern des Regierungsrates
-rechtzeitig zu.
+Die Staatskanzlei stellt sie allen Mitgliedern des Regierungsrates rechtzeitig zu.
 1.3. Verhandlungsregelung
 Art. 16
 
@@ -251,10 +212,7 @@ Sitzungen
 1
 
 Der Regierungsrat versammelt sich in der Regel einmal in der Woche
-zur ordentlichen Sitzung. Er legt die ordentlichen Sitzungsdaten und
-Ferienunterbrüche periodisch im voraus fest. Wenn es dringende,
-umfangreiche oder zahlreiche Geschäfte erfordern, kann er sich zu
-ausserordentlichen Sitzungen versammeln.
+zur ordentlichen Sitzung. Er legt die ordentlichen Sitzungsdaten und Ferienunterbrüche periodisch im voraus fest. Wenn es dringende, umfangreiche oder zahlreiche Geschäfte erfordern, kann er sich zu ausserordentlichen Sitzungen versammeln.
 2
 
 Der Landammann leitet die Verhandlungen des Regierungsrates. *
@@ -284,8 +242,7 @@ zugestimmt hat. Bei Stimmgleichheit zählt die Stimme des Landammanns
 doppelt. *
 3
 
-In dringenden Fällen können Beschlüsse im Zirkulationsverfahren
-gefasst werden. Der Beschluss kommt zu Stande, wenn mindestens drei
+In dringenden Fällen können Beschlüsse im Zirkulationsverfahren gefasst werden. Der Beschluss kommt zu Stande, wenn mindestens drei
 Mitglieder dem Antrag zugestimmt haben. *
 Art. 18
 
@@ -297,24 +254,21 @@ Der Regierungsrat trifft seine Entscheide als Kollegium. Die Mitglieder
 des Regierungsrates vertreten die Entscheide des Kollegiums. *
 2
 
-Gegen einen Beschluss kann jedes Mitglied seine Verwahrung zu
-Protokoll geben. Abgesehen davon, darf keine Minderheitsmeinung zu
-Protokoll gegeben werden.
+Gegen einen Beschluss kann jedes Mitglied seine Verwahrung zu Protokoll geben. Abgesehen davon, darf keine Minderheitsmeinung zu Protokoll gegeben werden.
 3
 
-Die Mitglieder wahren Verschwiegenheit über die Beratung und
-Beschlussfassung im Regierungsrat.
+Die Mitglieder wahren Verschwiegenheit über die Beratung und Beschlussfassung im Regierungsrat.
 Art. 19
 
 Ausstand
-a. im allgemeinen
+a. im Allgemeinen *
 
 1
 
 Die Mitglieder des Regierungsrates und der Landschreiber haben bei
-der Beratung und Beschlussfassung in Ausstand zu treten, wenn ein
-Ausschluss- oder Ablehnungsgrund nach den Bestimmungen der
-Verordnung über das Verwaltungsgerichtsverfahren 2) vorliegt. *
+der Beratung und Beschlussfassung in den Ausstand zu treten, wenn in
+sinngemässer Anwendung der Zivilprozessordnung 2) ein Ausstandsgrund
+vorliegt. *
 2
 
 …*
@@ -325,8 +279,7 @@ Bei der Beratung und Beschlussfassung über Rechtserlasse sowie bei
 Sachgeschäften des Kantonsrates besteht keine Ausstandspflicht. *
 4
 
-Das zum Ausstand verpflichtete Mitglied hat das Sitzungszimmer zu
-verlassen.
+Das zum Ausstand verpflichtete Mitglied hat das Sitzungszimmer zu verlassen.
 Art. 20
 
 b. bei öffentlicher Interessensvertretung
@@ -338,9 +291,9 @@ Anwendung bei Vertretungen des Regierungsrates in einer öffentlichen,
 gemischtwirtschaftlichen oder privaten Unternehmung, wo die Abordnung
 für die Wahrnehmung öffentlicher Interessen des Kantons erfolgt ist. *
 
-2
+2)
 
-GDB 134.14
+SR 272
 5
 
 133.11
@@ -348,13 +301,7 @@ GDB 134.14
 
 Der Ausstand ist jedoch in jedem Fall zu wahren, wenn:
 a.
-eine
-Unternehmung
-als
-Gesuchstellerin
-in
-einem
-Konzessionsverfahren vor dem Regierungsrat auftritt;
+eine Unternehmung als Gesuchstellerin in einem Konzessionsverfahren vor dem Regierungsrat auftritt;
 b.
 diese Unternehmung als Privatrechtssubjekt vor dem Regierungsrat
 auftritt (wie z.B. bei Baugesuchen);
@@ -368,12 +315,10 @@ c. Anzeigepflicht und Entscheid
 1
 
 Jeder Ausstandspflichtige hat ihm bekannte Ausstandsgründe von sich
-aus zu beachten oder im Zweifelsfall vor der Behandlung des
-betreffenden Geschäfts dem Regierungsrat zur Kenntnis zu bringen.
+aus zu beachten oder im Zweifelsfall vor der Behandlung des betreffenden Geschäfts dem Regierungsrat zur Kenntnis zu bringen.
 2
 
-Im Zweifelsfall entscheidet der Regierungsrat unter Ausschluss des
-Mitgliedes, dessen Ausstand streitig ist, über den Ausstand.
+Im Zweifelsfall entscheidet der Regierungsrat unter Ausschluss des Mitgliedes, dessen Ausstand streitig ist, über den Ausstand.
 Art. 22
 
 Weitere Teilnehmer
@@ -385,9 +330,7 @@ mit beratender Stimme teil. Er hat das Recht, Anträge zu stellen.
 2
 
 Der Regierungsrat kann zu seinen Verhandlungen Mitglieder anderer
-Behörden, Angestellte und ausserhalb der Verwaltung stehende
-Fachleute beiziehen. In Anwesenheit dieser Personen fasst er keine
-Beschlüsse. *
+Behörden, Angestellte und ausserhalb der Verwaltung stehende Fachleute beiziehen. In Anwesenheit dieser Personen fasst er keine Beschlüsse. *
 3
 
 Der Regierungsrat wird durch den Landweibel bedient.
@@ -407,8 +350,7 @@ Diskussionen von grundsätzlicher Bedeutung, die zu keinen eigentlichen
 Beschlüssen führen, ist eine Aktennotiz ins Protokoll aufzunehmen.
 3
 
-Das Stimmenverhältnis bei Abstimmungen und Wahlen darf nicht
-angegeben werden.
+Das Stimmenverhältnis bei Abstimmungen und Wahlen darf nicht angegeben werden.
 
 6
 
@@ -419,8 +361,7 @@ Eröffnung der Beschlüsse
 
 1
 
-Die Beschlüsse werden in der Regel durch Protokollauszug oder
-ausnahmsweise durch besondere Mitteilung eröffnet.
+Die Beschlüsse werden in der Regel durch Protokollauszug oder ausnahmsweise durch besondere Mitteilung eröffnet.
 Art. 25
 
 Unterzeichnung
@@ -460,17 +401,14 @@ Aufgaben
 
 Die Staatskanzlei:
 a.
-unterstützt den Landammann und den Regierungsrat bei der
-Führung, Planung und Koordination auf Regierungsebene;
+unterstützt den Landammann und den Regierungsrat bei der Führung, Planung und Koordination auf Regierungsebene;
 b.
 wirkt bei der Vorbereitung und Durchführung der Verhandlungen des
 Regierungsrates mit;
 c.
-bereitet in enger Zusammenarbeit mit den Departementen das
-Regierungsprogramm sowie den Amtsbericht vor;
+bereitet in enger Zusammenarbeit mit den Departementen das Regierungsprogramm sowie den Amtsbericht vor;
 d.
-übernimmt auf Anordnung des Landammanns oder des
-Regierungsrates Aufsichtsfunktionen;
+übernimmt auf Anordnung des Landammanns oder des Regierungsrates Aufsichtsfunktionen;
 e.
 unterstützt den Regierungsrat im Verkehr mit dem Kantonsrat.
 2
@@ -484,8 +422,7 @@ Die Staatskanzlei sorgt für die departementsübergreifende Koordination.
 
 Die Staatskanzlei trifft im Rahmen der Vorgaben des Regierungsrates
 die geeigneten Vorkehren zur Information der Öffentlichkeit und sorgt für
-die interne Information zwischen dem Regierungsrat und den
-Departementen.
+die interne Information zwischen dem Regierungsrat und den Departementen.
 Art. 28
 
 Rechtsdienst
@@ -498,11 +435,9 @@ als ständiger Rechtskonsulent des Regierungsrates amtet.
 
 Der Rechtsdienst: *
 a.
-wirkt bei der Rechtsetzung durch die Überarbeitung und
-Überprüfung von Erlassen mit;
+wirkt bei der Rechtsetzung durch die Überarbeitung und Überprüfung von Erlassen mit;
 b.
-begutachtet Rechtsfragen des Regierungsrates und des
-Kantonsrates;
+begutachtet Rechtsfragen des Regierungsrates und des Kantonsrates;
 c.
 unterstützt die Departemente bei der Beschwerdeinstruktion und
 berät sie in Rechtsfragen, die diese nicht selbständig erledigen bzw.
@@ -510,9 +445,7 @@ beantworten können;
 d.
 vertritt den Kanton in Rechtsstreitigkeiten;
 e.
-besorgt die Herausgabe der Gesetzessammlung sowie der
-Sammlung der Verwaltungsentscheide von grundlegender
-Bedeutung.
+besorgt die Herausgabe der Gesetzessammlung sowie der Sammlung der Verwaltungsentscheide von grundlegender Bedeutung.
 Art. 29 *
 
 …
@@ -536,16 +469,14 @@ das Bildungs- und Kulturdepartement;
 e.
 das Bau- und Raumentwicklungsdepartement. 4)
 
-3
+3)
 
-4
+4)
 
 8
 
-Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
-Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst (OGS 2008, 49)
-Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
-Publikationsgesetzes (GDB 131.1) auf 1. Januar 2005 angepasst (OGS 2004, 57)
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst (OGS 2008, 49)
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. Januar 2005 angepasst (OGS 2004, 57)
 
 133.11
 Art. 31 *
@@ -562,8 +493,7 @@ Für die Zuteilung der Aufgaben ist massgebend, dass der Sachzusammenhang gewahr
 und Aufsicht sichergestellt werden.
 3
 
-Bei der Zuteilung der Ämter an die Departemente ist zudem die
-sachliche und politische Ausgewogenheit zu beachten.
+Bei der Zuteilung der Ämter an die Departemente ist zudem die sachliche und politische Ausgewogenheit zu beachten.
 Art. 32 *
 
 Gliederung
@@ -571,9 +501,7 @@ Gliederung
 1
 
 Die Ämter sind die tragenden Verwaltungseinheiten. Sie besorgen die
-Verwaltungsgeschäfte in einem grösseren, zusammenhängenden
-Aufgabenbereich. Sie verfügen über die notwendigen personellen und
-sachlichen Mittel für wichtige Abläufe und flexibles Handeln.
+Verwaltungsgeschäfte in einem grösseren, zusammenhängenden Aufgabenbereich. Sie verfügen über die notwendigen personellen und sachlichen Mittel für wichtige Abläufe und flexibles Handeln.
 2
 
 Für die Gliederung der Ämter in Abteilungen und Dienststellen ist der
@@ -592,26 +520,20 @@ Der Departementsvorsteher oder die Departementsvorsteherin:
 a.
 leitet das Departement, gibt die Ziele vor und setzt die Prioritäten;
 b.
-überträgt, soweit erforderlich, die unmittelbare Erfüllung der
-departementalen Aufgaben auf die unterstellten Amtsstellen sowie
-Angestellten;
+überträgt, soweit erforderlich, die unmittelbare Erfüllung der departementalen Aufgaben auf die unterstellten Amtsstellen sowie Angestellten;
 c.
-legt im Rahmen der Gesetzgebung die nähere Organisation des
-Departements fest;
+legt im Rahmen der Gesetzgebung die nähere Organisation des Departements fest;
 d.
 informiert den Regierungsrat rechtzeitig über wichtige Vorgänge im
-Departement und bereitet die dem Regierungsrat zustehenden
-Entscheide vor;
+Departement und bereitet die dem Regierungsrat zustehenden Entscheide vor;
 e.
 trifft die departementalen Entscheide;
 f.
-beurteilt die Leistungen und überwacht die Zielerreichung der
-unterstellten Ämter sowie zugewiesenen Anstalten.
+beurteilt die Leistungen und überwacht die Zielerreichung der unterstellten Ämter sowie zugewiesenen Anstalten.
 3
 
 Der Departementsvorsteher oder die Departementsvorsteherin verfügt
-innerhalb des Departements grundsätzlich über uneingeschränkte
-Weisungs-, Kontroll- und Selbsteintrittsrechte.
+innerhalb des Departements grundsätzlich über uneingeschränkte Weisungs-, Kontroll- und Selbsteintrittsrechte.
 9
 
 133.11
@@ -633,24 +555,16 @@ insbesondere bei:
 a.
 der Planung und Organisation der Tätigkeit des Departementes;
 b.
-der Vorbereitung der Geschäfte des Regierungsrates, des
-Kantonsrates und der interkantonalen Konferenzen;
+der Vorbereitung der Geschäfte des Regierungsrates, des Kantonsrates und der interkantonalen Konferenzen;
 c.
-der Koordinierung innerhalb des Departementes, zwischen den
-Departementen und mit der Staatskanzlei;
+der Koordinierung innerhalb des Departementes, zwischen den Departementen und mit der Staatskanzlei;
 d.
 der Kommunikation und Öffentlichkeitsarbeit;
 e.
 der Verwaltungssteuerung (Controlling).
 2
 
-Die
-Aufgabe
-des
-Departementssekretärs
-oder
-der
-Departementssekretärin kann mit Linienaufgaben verbunden werden.
+Die Aufgabe des Departementssekretärs oder der Departementssekretärin kann mit Linienaufgaben verbunden werden.
 3
 
 Der Departementssekretär oder die Departementssekretärin leitet das
@@ -664,13 +578,11 @@ Amtsleitung
 1
 
 Die Amtsleiter und Amtsleiterinnen sind gegenüber ihren Vorgesetzten
-für die Führung der ihnen unterstellten Abteilungen und Dienststellen
-sowie für die Erfüllung der ihnen übertragenen Aufgaben verantwortlich.
+für die Führung der ihnen unterstellten Abteilungen und Dienststellen sowie für die Erfüllung der ihnen übertragenen Aufgaben verantwortlich.
 2
 
 Soweit die Gesetzgebung nichts anderes bestimmt, entscheiden die
-Amtsleiter oder Amtsleiterinnen im Rahmen der ihnen zugeordneten
-Aufgaben. *
+Amtsleiter oder Amtsleiterinnen im Rahmen der ihnen zugeordneten Aufgaben. *
 3
 
 Sie legen die Organisation ihrer Ämter im einzelnen fest und regeln für
@@ -691,8 +603,7 @@ von sich aus für die gegenseitige Information und Koordination zu sorgen.
 2
 
 Der Regierungsrat befindet über die Leitung eines Geschäfts, das in den
-Bereich mehrerer Departemente fällt, und er entscheidet über
-Kompetenzkonflikte zwischen Departementen.
+Bereich mehrerer Departemente fällt, und er entscheidet über Kompetenzkonflikte zwischen Departementen.
 3
 
 Sind mehrere Departemente an einem Geschäft interessiert, das vom
@@ -712,17 +623,9 @@ Departementssekretariaten;
 b.
 allgemeine Termin- und Geschäftsplanungen;
 c.
-Vorbereiten
-von
-Querschnittsgeschäften
-zuhanden
-des
-Regierungsrates, insbesondere im Bereich Steuerung (Vorbereitung
-der Regierungsplanung) und Berichterstattung (Geschäftsbericht);
+Vorbereiten von Querschnittsgeschäften zuhanden des Regierungsrates, insbesondere im Bereich Steuerung (Vorbereitung der Regierungsplanung) und Berichterstattung (Geschäftsbericht);
 d.
-Entwickeln von allgemeinen Richtlinien und Arbeitshilfen,
-insbesondere in Bezug auf Verwaltungsführung, Geschäftsverkehr,
-Information und Öffentlichkeitsarbeit;
+Entwickeln von allgemeinen Richtlinien und Arbeitshilfen, insbesondere in Bezug auf Verwaltungsführung, Geschäftsverkehr, Information und Öffentlichkeitsarbeit;
 e.
 Vorbereiten von departementsübergreifenden Projekten im Auftrag
 des Regierungsrates.
@@ -730,15 +633,7 @@ Sie zieht die Leiter und Leiterinnen von allgemeinen Stabs- und Dienstleistungss
 behandelt.
 2
 
-Der
-Regierungsrat
-kann
-weitere
-ständige
-StabsKoordinationsorgane als institutionalisierte Konferenzen einsetzen.
-
-und
-
+Der Regierungsrat kann weitere ständige Stabs- und Koordinationsorgane als institutionalisierte Konferenzen einsetzen.
 3
 
 Der Regierungsrat kann Projektorganisationen bilden zur Bearbeitung
@@ -755,11 +650,9 @@ Ausführungsbestimmungen
 
 1
 
-Der Regierungsrat erlässt die zum Vollzug dieser Verordnung
-erforderlichen Ausführungsbestimmungen, namentlich über den
-Geschäftsgang des Regierungsrates, die Zuteilung der Aufgaben an die
-Departemente und Ämter, die Gliederung der kantonalen Verwaltung
-sowie die Information und Öffentlichkeitsarbeit. *
+Der Regierungsrat erlässt die zum Vollzug dieser Verordnung erforderlichen Ausführungsbestimmungen, namentlich über den Geschäftsgang
+des Regierungsrates, die Zuteilung der Aufgaben an die Departemente
+und Ämter, die Gliederung der kantonalen Verwaltung sowie die Information und Öffentlichkeitsarbeit. *
 2
 
 …*
@@ -784,18 +677,17 @@ Ursprüngliche Fundstelle: OGS 1989, 128
 geändert durch
 - Nachtrag vom 27. März 1998, in Kraft seit 1. Juli 1998, Art. 30 und 35
 Abs. 2 seit Amtsjahresbeginn 1999/2000 (OGS 1999, 19),
-- Nachtrag zurKantonsverfassung (Staatsleitungsreform zur
-Verkleinerung des Regierungsrates auf fünf Mitglieder) vom 2. Dezember
-2001, in Kraft seit 1. Juli 2002 (OGS 1001, 84, S. 72 und OGS 2001, 73),
+- Nachtrag zurKantonsverfassung (Staatsleitungsreform zur Verkleinerung des Regierungsrates auf fünf Mitglieder) vom 2. Dezember 2001, in
+Kraft seit 1. Juli 2002 (OGS 1001, 84, S. 72 und OGS 2001, 73),
 - Nachtrag vom 28. Juni 2002, in Kraft seit 1. Juli 2002 (OGS 2002, 32
 und 41),
-- das Gesetz überdie Justizreform vom 21. Mai 2010, in Kraft seit 1.
-Januar 2011 (OGS 2010, 33 Ziff. III.2. und OGS 2011, 41)
-Titelnummerierung und redaktionelle Änderungen wurden formlos durch
-die Staatskanzlei angepasst bzw. vorgenommen
-
-5
-6
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III.2. und OGS 2011, 41).
+- das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats
+und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23.
+Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015
+(OGS 2014, 52 und 2015, 3)
+5)
+6)
 
 12
 
@@ -1026,22 +918,32 @@ Fundstelle
 28.06.2002
 28.06.2002
 21.05.2010
+04.12.2014
+04.12.2014
 
 01.07.2002
 01.07.2002
 01.01.2011
+01.03.2015
+01.03.2015
 
 Art. 34
 Art. 37 Abs. 1
+Art. 19 Abs. 1
+Art. 19
 Art. 19 Abs. 1
 
 totalrevidiert
 geändert
 geändert
+Titel geändert
+geändert
 
 OGS 2002, 32
 OGS 2002, 32
 OGS 2010, 33
+OGS 2014, 52
+OGS 2014, 52
 
 14
 
@@ -1075,6 +977,8 @@ Art. 17 Abs. 2
 Art. 17 Abs. 3
 Art. 18
 Art. 18 Abs. 1
+Art. 19
+Art. 19 Abs. 1
 Art. 19 Abs. 1
 Art. 19 Abs. 1
 Art. 19 Abs. 2
@@ -1094,8 +998,6 @@ Art. 33
 Art. 34
 Art. 34
 Art. 35
-Art. 35 Abs. 2
-Art. 37
 
 07.09.1989
 27.03.1998
@@ -1114,8 +1016,10 @@ Art. 37
 28.06.2002
 27.03.1998
 27.03.1998
+04.12.2014
 27.03.1998
 21.05.2010
+04.12.2014
 27.03.1998
 28.06.2002
 27.03.1998
@@ -1132,8 +1036,6 @@ Art. 37
 27.03.1998
 27.03.1998
 28.06.2002
-27.03.1998
-27.03.1998
 27.03.1998
 
 01.05.1990
@@ -1153,8 +1055,10 @@ Art. 37
 01.07.2002
 01.07.1998
 01.07.1998
+01.03.2015
 01.07.1998
 01.01.2011
+01.03.2015
 01.07.1998
 01.07.2002
 01.07.1998
@@ -1171,8 +1075,6 @@ Art. 37
 01.07.1998
 01.07.1998
 01.07.2002
-01.07.1998
-01.07.1999
 01.07.1998
 
 Erstfassung
@@ -1189,6 +1091,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+Titel geändert
 geändert
 Titel geändert
 geändert
@@ -1211,8 +1115,6 @@ totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
-geändert
-totalrevidiert
 
 OGS 1989, 128
 OGS 1999, 19
@@ -1231,8 +1133,10 @@ OGS 2002, 32
 OGS 2002, 32
 OGS 1999, 19
 OGS 1999, 19
+OGS 2014, 52
 OGS 1999, 19
 OGS 2010, 33
+OGS 2014, 52
 OGS 1999, 19
 OGS 2002, 32
 OGS 1999, 19
@@ -1250,8 +1154,6 @@ OGS 1999, 19
 OGS 1999, 19
 OGS 2002, 32
 OGS 1999, 19
-OGS 1999, 19
-OGS 1999, 19
 15
 
 133.11
@@ -1266,22 +1168,32 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 35 Abs. 2
+Art. 37
 Art. 37 Abs. 1
 Art. 38 Abs. 1
 Art. 38 Abs. 2
 
+27.03.1998
+27.03.1998
 28.06.2002
 27.03.1998
 27.03.1998
 
+01.07.1999
+01.07.1998
 01.07.2002
 01.07.1998
 01.07.1998
 
 geändert
+totalrevidiert
+geändert
 geändert
 aufgehoben
 
+OGS 1999, 19
+OGS 1999, 19
 OGS 2002, 32
 OGS 1999, 19
 OGS 1999, 19
