@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
 title: "Ordinanza del 16 gennaio 1991 sulla protezione della natura e del paesaggio (OPN)"
 short: "OPN"
 lang: "it"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20140501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20140501-it-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20150301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20150301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione della natura e del paesaggio
 451.1
 
 (OPN)
-del 16 gennaio 1991 (Stato 1° maggio 2014)
+del 16 gennaio 1991 (Stato 1° marzo 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 26 della legge federale del 1° luglio 19661 sulla protezione
@@ -521,13 +521,6 @@ nel singolo caso. Si applicano
 
 gli articoli 6, 9, 10a e 11 capoverso 3.
 
-Sezione 3: Protezione della flora e della fauna indigene
-Art. 13
-
-Principio
-
-La protezione della flora e della fauna indigene deve essere raggiunta, se possibile,
-per mezzo di un adeguato sfruttamento agricolo e forestale del loro spazio vitale
 33
 34
 35
@@ -551,9 +544,16 @@ ambientale), in vigore dal 1° mar. 2011 (RU 2011 649).
 
 Protezione della natura e del paesaggio
 
+Sezione 3: Protezione della flora e della fauna indigene
+Art. 1338
+
+Principio
+
+La protezione della flora e della fauna indigene deve essere raggiunta, se possibile,
+per mezzo di un adeguato sfruttamento agricolo e forestale del loro spazio vitale
 (biotopo). Questo compito richiede una collaborazione tra gli organi dell’agricoltura
-e dell’economia forestale e quelli della protezione della natura e del paesaggio.
-Art. 1438
+e dell’economia forestale, della protezione della natura e del paesaggio, della protezione dell’ambiente e della pianificazione del territorio.
+Art. 1439
 
 Protezione dei biotopi
 
@@ -566,7 +566,7 @@ e alle disposizioni sulla protezione delle specie (art. 20).
 a.
 
 da misure per la tutela e, se necessario, per il ripristino delle loro particolarità
-e della loro diversità biologica39;
+e della loro diversità biologica40;
 
 b.
 
@@ -585,6 +585,13 @@ e.
 dall’elaborazione di dati scientifici di base.
 
 3 I biotopi degni di protezione sono designati sulla base:
+
+38
+
+39
+40
+
+8
 
 a.
 
@@ -609,6 +616,18 @@ e.
 di altri criteri, quali le esigenze legate alla migrazione delle specie oppure il
 collegamento fra i biotopi.
 
+Nuovo testo giusta il n. I 2 dell’O del 28 gen. 2015 che adegua ordinanze nel settore
+ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in
+vigore dal 1° mar. 2015 (RU 2015 427).
+Nuovo testo giusta il n. I dell’O del 19 giu. 2000, in vigore dal 1° ago 2000
+(RU 2000 1869).
+Nuova espr. giusta il n. I 1 dell’O del 2 feb. 2011 (adeguamento allo sviluppo degli
+accordi programmatici nel settore ambientale), in vigore dal 1° mar. 2011 (RU 2011 649).
+
+Protezione della natura e del paesaggio. O
+
+451.1
+
 4 I Cantoni possono adattare gli elenchi conformemente al capoverso 3 lettere a–d
 
 alle particolarità regionali.
@@ -620,20 +639,6 @@ venire eventuali danni a biotopi degni di protezione oppure violazioni delle dis
 può essere autorizzato solo se è indispensabile nel luogo previsto e corrisponde ad
 un’esigenza preponderante. Per la valutazione del biotopo nell’ambito della ponderazione degli interessi, oltre al fatto che l’oggetto debba essere degno di protezione
 giusta il capoverso 3, sono determinanti in particolare:
-38
-39
-
-8
-
-Nuovo testo giusta il n. I dell’O del 19 giu. 2000, in vigore dal 1° ago 2000
-(RU 2000 1869).
-Nuova espr. giusta il n. I 1 dell’O del 2 feb. 2011 (adeguamento allo sviluppo degli
-accordi programmatici nel settore ambientale), in vigore dal 1° mar. 2011 (RU 2011 649).
-
-Protezione della natura e del paesaggio. O
-
-451.1
-
 a.
 
 la sua importanza per le specie vegetali e animali protette, minacciate e rare;
@@ -664,7 +669,7 @@ varietà delle specie, di ottenere un impiego del suolo il più possibile natura
 2 Ai sussidi per le prestazioni ecologiche particolari nell’agricoltura si applica la
 
 definizione dei contributi per la promozione della biodiversità data nell’ordinanza
-del 23 ottobre 201340 sui pagamenti diretti.41
+del 23 ottobre 201341 sui pagamenti diretti.42
 Art. 16
 
 Designazione dei biotopi d’importanza nazionale
@@ -675,27 +680,13 @@ scopi della protezione e la determinazione dei termini per ordinare i provvedime
 protettivi giusta l’articolo 18a LPN sono disciplinate in particolari ordinanze (inventari).
 2 Gli inventari non sono esaustivi; saranno regolarmente riesaminati ed aggiornati.
 
-Art. 17
-
-Protezione e manutenzione dei biotopi d’importanza nazionale
-
-1 I Cantoni, previa consultazione dell’UFAM, disciplinano i provvedimenti di prote-
-
-zione e di manutenzione dei biotopi d’importanza nazionale e ne regolano il finanziamento.
-2 e 3 …42
-
-40
 41
-
 42
 
 RS 910.13
 Introdotto dal n. I dell’O del 18 dic. 1995 (RU 1996 225). Nuovo testo giusta il n. 3
 dell’all. 9 all’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014
 (RU 2013 4145).
-Abrogati dal n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
-finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
-1° gen. 2008 (RU 2007 5823).
 
 9
 
@@ -703,7 +694,16 @@ finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), con effett
 
 Protezione della natura e del paesaggio
 
-Art. 1843
+Art. 17
+
+Protezione e manutenzione dei biotopi d’importanza nazionale
+
+1 I Cantoni, previa consultazione dell’UFAM, disciplinano i provvedimenti di prote-
+
+zione e di manutenzione dei biotopi d’importanza nazionale e ne regolano il finanziamento.
+2 e 3 …43
+
+Art. 1844
 
 Indennità per i biotopi e per la compensazione ecologica
 
@@ -738,45 +738,34 @@ alla qualità della fornitura della prestazione;
 
 g.
 
-agli oneri che il Cantone deve sostenere per la protezione dei paesaggi palustri e dei biotopi.44
+agli oneri che il Cantone deve sostenere per la protezione dei paesaggi palustri e dei biotopi.45
 
 2 L’ammontare delle indennità globali è negoziato tra l’UFAM e il Cantone interes-
 
 sato.
 3 Per il rimanente, si applicano gli articoli 4–4b e 6–11.
 
-Art. 1945
+Art. 1946
 
 Rapporto con le prestazioni ecologiche nell’agricoltura
 
 Dalle indennità di cui all’articolo 18 sono dedotti i sussidi concessi per la stessa
 prestazione ecologica sulla superficie agricola utile o sulla superficie aziendale
-secondo gli articoli 55–62 dell’ordinanza del 23 ottobre 201346 sui pagamenti diretti.
-Art. 20
-
-Protezione delle specie
-
-1 È vietato, senza autorizzazione, raccogliere, dissotterrare, sradicare, trasportare,
-
-offrire in vendita, vendere, acquistare o distruggere, segnatamente con interventi di
-natura tecnica, le piante selvatiche delle specie designate nell’allegato 2.
-2 Oltre agli animali protetti menzionati nella legge sulla caccia del 20 giugno 198647,
-
-le specie designate nell’allegato 3 sono considerate protette. È vietato:
-a.
+secondo gli articoli 55–62 dell’ordinanza del 23 ottobre 201347 sui pagamenti diretti.
 
 43
 
 44
+
 45
 46
 47
 
 10
 
-uccidere, ferire o catturare gli animali di queste specie nonché danneggiarne,
-distruggerne o sottrarne le uova, le larve, le pupe, i nidi o i luoghi di cova;
-
+Abrogati dal n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
+finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
+1° gen. 2008 (RU 2007 5823).
 Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della
 perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5823).
@@ -785,13 +774,28 @@ accordi programmatici nel settore ambientale), in vigore dal 1° mar. 2011 (RU 2
 Nuovo testo giusta il n. 3 dell’all. 9 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore
 dal 1° gen. 2014 (RU 2013 4145).
 RS 910.13
-RS 922.0
 
 Protezione della natura e del paesaggio. O
 
-b.
+Art. 20
 
 451.1
+
+Protezione delle specie
+
+1 È vietato, senza autorizzazione, raccogliere, dissotterrare, sradicare, trasportare,
+
+offrire in vendita, vendere, acquistare o distruggere, segnatamente con interventi di
+natura tecnica, le piante selvatiche delle specie designate nell’allegato 2.
+2 Oltre agli animali protetti menzionati nella legge sulla caccia del 20 giugno 198648,
+
+le specie designate nell’allegato 3 sono considerate protette. È vietato:
+a.
+
+uccidere, ferire o catturare gli animali di queste specie nonché danneggiarne,
+distruggerne o sottrarne le uova, le larve, le pupe, i nidi o i luoghi di cova;
+
+b.
 
 portare con sé, spedire, offrire in vendita, esportare, consegnare ad altre persone, acquistare o prendere in custodia detti animali, morti o vivi, compresi
 uova, larve, pupe e nidi, o partecipare a simili azioni.
@@ -801,7 +805,7 @@ previste dall’articolo 22 capoverso 1 LPN:
 
 a.
 
-se questi provvedimenti servono a mantenere la diversità biologica48;
+se questi provvedimenti servono a mantenere la diversità biologica49;
 
 b.
 
@@ -811,21 +815,22 @@ almeno una sostituzione confacente delle specie interessate.
 
 4 I Cantoni, previa consultazione dell’UFAM, disciplinano la protezione adeguata
 
-delle specie vegetali e animali contemplate nell’allegato 4.49
+delle specie vegetali e animali contemplate nell’allegato 4.50
 5 Chiunque contravviene alle disposizioni dei capoversi 1 e 2 è punibile secondo
 
-l’articolo 24a LPN.50
+l’articolo 24a LPN.51
 Art. 21
 
 Reintroduzione di piante e animali
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC), d’intesa con i Cantoni interessati, può autorizzare la reintroduzione
-di specie, sottospecie e razze che allo stato selvaggio sono estinte in Svizzera, a condizione che:51
+di specie, sottospecie e razze che allo stato selvaggio sono estinte in Svizzera, a condizione che:52
 
 48
 49
 50
 51
+52
 
 a.
 
@@ -840,7 +845,7 @@ c.
 
 non ne derivino inconvenienti per il mantenimento della varietà delle specie
 e la conservazione delle loro particolarità genetiche.
-
+RS 922.0
 Nuova espr. giusta il n. I 1 dell’O del 2 feb. 2011 (adeguamento allo sviluppo degli
 accordi programmatici nel settore ambientale), in vigore dal 1° mar. 2011 (RU 2011 649).
 Nuovo testo giusta il n. I dell’O del 19 giu. 2000, in vigore dal 1° ago 2000
@@ -857,13 +862,13 @@ semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° ma
 Protezione della natura e del paesaggio
 
 Sezione 3a:
-Paludi e zone palustri di particolare bellezza e d’importanza nazionale52
-Art. 21a53
+Paludi e zone palustri di particolare bellezza e d’importanza nazionale53
+Art. 21a54
 
 Protezione delle paludi
 
 La designazione delle paludi di particolare bellezza e di importanza nazionale, nonché la loro protezione e manutenzione sono rette dagli articoli 16–19.
-Art. 2254
+Art. 2255
 
 Protezione delle zone palustri
 
@@ -890,23 +895,23 @@ alla qualità della fornitura della prestazione;
 
 d.
 
-agli oneri che il Cantone deve sostenere per la protezione dei paesaggi palustri e dei biotopi.55
+agli oneri che il Cantone deve sostenere per la protezione dei paesaggi palustri e dei biotopi.56
 
-3bis L’ammontare delle indennità globali è negoziato tra l’UFAM e il Cantone interessato. Per il rimanente, per la concessione delle indennità si applicano gli articoli 4–4b, 6–11 e 18 e 19.56
+3bis L’ammontare delle indennità globali è negoziato tra l’UFAM e il Cantone interessato. Per il rimanente, per la concessione delle indennità si applicano gli articoli 4–4b, 6–11 e 18 e 19.57
 4 Le indennità globali per i biotopi d’importanza nazionale situati in zone palustri di
 
 particolare bellezza e d’importanza nazionale sono stabilite in base agli articoli 18
-e 19.57
+e 19.58
 
-52
 53
-
 54
-55
 
+55
 56
 
 57
+
+58
 
 12
 
@@ -931,7 +936,7 @@ Protezione della natura e del paesaggio. O
 451.1
 
 Sezione 4: Esecuzione
-Art. 2358
+Art. 2359
 
 Organi federali
 
@@ -961,7 +966,7 @@ le altre autorità federali competenti per l’esecuzione.
 
 la Commissione federale dei monumenti storici (CFMS) sono le commissioni consultive della Confederazione per le questioni riguardanti la protezione della natura, la
 protezione del paesaggio e la conservazione dei monumenti storici.
-Art. 2459
+Art. 2460
 
 Organizzazione della CFNP e della CFMS
 
@@ -975,15 +980,15 @@ presidente. Per il resto le commissioni si organizzano autonomamente.
 nominare persone con conoscenze specialistiche come consulenti stabili. Esse consigliano le commissioni nonché l’UFAM, l’UFC e l’USTRA nei loro settori di specializzazione.
 3 Il DATEC approva il regolamento interno della CFNP e il Dipartimento federale
 
-dell’interno (DFI) approva quello della CFMS.60
+dell’interno (DFI) approva quello della CFMS.61
 4 L’UFAM e l’UFC si incaricano dei segretariati. Le spese sono a carico dei corri-
 
 spondenti crediti dell’UFAM, dell’UFC e dell’USTRA.
 
-58
-
 59
+
 60
+61
 
 Aggiornato dai n. I dell’O del 18 dic. 1995 (RU 1996 225), n. II 1 dell’O del
 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure
@@ -1003,14 +1008,14 @@ Protezione della natura e del paesaggio
 
 5 La CFNP e la CFMS presentano annualmente al DATEC o al DFI un rapporto sulle
 
-loro attività.61
+loro attività.62
 Art. 25
 
-Compiti della CFNP e della CFMS 62
+Compiti della CFNP e della CFMS 63
 
 1 La CFNP e la CFMS hanno segnatamente i seguenti compiti:
 
-a.63 consigliano i Dipartimenti nelle questioni fondamentali riguardanti la protezione della natura, la protezione del paesaggio e la conservazione dei monumenti storici;
+a.64 consigliano i Dipartimenti nelle questioni fondamentali riguardanti la protezione della natura, la protezione del paesaggio e la conservazione dei monumenti storici;
 b.
 
 collaborano consultivamente all’applicazione della LPN;
@@ -1020,11 +1025,11 @@ c.
 collaborano all’elaborazione e all’aggiornamento degli inventari di oggetti
 d’importanza nazionale;
 
-d.64 elaborano perizie su questioni di protezione della natura, di protezione del
+d.65 elaborano perizie su questioni di protezione della natura, di protezione del
 paesaggio e di conservazione dei monumenti storici ad uso delle autorità
 federali e cantonali incaricate di adempiere i compiti della Confederazione
 secondo l’articolo 2 LPN (art. 7 e 8 LPN);
-e.65 elaborano perizie speciali (art. 17a LPN) allorché un progetto che non costituisce un compito della Confederazione giusta l’articolo 2 LPN potrebbe
+e.66 elaborano perizie speciali (art. 17a LPN) allorché un progetto che non costituisce un compito della Confederazione giusta l’articolo 2 LPN potrebbe
 danneggiare un oggetto figurante in un inventario della Confederazione giusta l’articolo 5 LPN o che riveste altrimenti un’importanza particolare.
 2 La CFMS ha inoltre i seguenti compiti:
 
@@ -1036,11 +1041,11 @@ finanziario relative alla conservazione dei monumenti storici;
 b.
 
 cura la collaborazione e gli scambi scientifici con tutte le cerchie interessate
-e promuove l’attività pratica e teorica di base.66
+e promuove l’attività pratica e teorica di base.67
 
 3 L’UFC può incaricare membri della CFMS, consulenti e altre persone qualificate di
 
-fornire perizie tecniche e sostegno ai Cantoni nell’attuazione di provvedimenti.67
+fornire perizie tecniche e sostegno ai Cantoni nell’attuazione di provvedimenti.68
 Art. 26
 
 Compiti dei Cantoni
@@ -1048,16 +1053,16 @@ Compiti dei Cantoni
 1 I Cantoni assicurano un’esecuzione adeguata ed efficace dei compiti fissati dalla
 
 Costituzione e dalla legge. A tale scopo designano i servizi ufficiali incaricati della
-61
-
 62
-63
 
+63
 64
 
 65
+
 66
 67
+68
 
 14
 
@@ -1081,8 +1086,8 @@ Protezione della natura e del paesaggio. O
 451.1
 
 protezione della natura, della protezione del paesaggio e della conservazione dei
-monumenti storici e li comunicano all’UFAM, all’UFC o all’USTRA.68
-2 I Cantoni, nelle loro attività d’incidenza territoriale (art. 1 dell’O del 2 ott. 198969
+monumenti storici e li comunicano all’UFAM, all’UFC o all’USTRA.69
+2 I Cantoni, nelle loro attività d’incidenza territoriale (art. 1 dell’O del 2 ott. 198970
 sulla pianificazione del territorio), prendono in considerazione le misure per le quali
 la Confederazione accorda aiuti finanziari o sussidi secondo la presente ordinanza.
 Vigilano segnatamente affinché i piani e le prescrizioni che disciplinano l’utilizzazione ammissibile del suolo secondo la legislazione sulla pianificazione del territorio
@@ -1096,7 +1101,7 @@ Comunicazione di testi legali e decisioni
 
 Cantoni comunicano all’UFAM, all’UFC o all’USTRA i loro atti legislativi
 riguardanti la protezione della natura, la protezione del paesaggio e la conservazione
-dei monumenti storici.70
+dei monumenti storici.71
 
 2 Le autorità competenti comunicano all’UFAM le seguenti decisioni:
 
@@ -1117,25 +1122,25 @@ d.
 
 decisioni riguardanti il ripristino (art. 24e LPN);
 
-e.71
+e.72
 
 decisioni riguardanti le costruzioni, gli impianti e le modifiche della configurazione del terreno nei biotopi d’importanza nazionale (art. 18a LPN) o nelle
 zone palustri (art. 23b LPN);
 
-f.72 approvazioni dei piani d’utilizzazione (art. 26 della L del 22 giu. 197973 sulla
+f.73 approvazioni dei piani d’utilizzazione (art. 26 della L del 22 giu. 197974 sulla
 pianificazione del territorio), se sono pregiudicati paesaggi, monumenti naturali, biotopi o zone palustri d’importanza nazionale.
 3 Se la CFNP, la CFMS, l’UFAM, l’UFC e l’USTRA hanno collaborato ad un pro-
 
 getto giusta l’articolo 2, l’autorità competente comunica loro, su domanda, le relative
 decisioni.
 
-68
 69
 70
 71
-
 72
+
 73
+74
 
 Nuovo testo del per. giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
 (RU 1996 225).
@@ -1155,7 +1160,7 @@ RS 700
 
 Protezione della natura e del paesaggio
 
-Art. 27a74
+Art. 27a75
 
 Sorveglianza e controllo dei risultati
 
@@ -1167,14 +1172,14 @@ completare tale sorveglianza. Essi la coordinano con l’UFAM mettendogli a disp
 
 verifica delle misure legali e della loro idoneità. Essi collaborano strettamente con gli
 Uffici federali e i Cantoni interessati.
-Art. 27b75
+Art. 27b76
 
 Geoinformazione
 
 L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i
 geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio
 specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio
-200876 sulla geoinformazione.
+200877 sulla geoinformazione.
 
 Sezione 5: Disposizioni finali
 Art. 28
@@ -1184,12 +1189,12 @@ Abrogazione del diritto previgente
 Sono abrogate:
 a.
 
-l’ordinanza d’esecuzione del 27 dicembre 196677 della legge federale sulla
+l’ordinanza d’esecuzione del 27 dicembre 196678 della legge federale sulla
 protezione della natura e del paesaggio;
 
 b.
 
-la decisione del Consiglio federale del 6 giugno 198878 concernente l’applicazione dell’articolo 18d LPN.
+la decisione del Consiglio federale del 6 giugno 198879 concernente l’applicazione dell’articolo 18d LPN.
 
 Art. 29
 
@@ -1204,15 +1209,15 @@ a.
 i Cantoni provvedono con adeguati provvedimenti d’urgenza affinché lo stato dei biotopi considerati d’importanza nazionale in base alle informazioni e
 alla documentazione disponibili non si deteriori;
 
-b.79 in caso di domande di sussidi l’UFAM stabilisce l’importanza di un biotopo
+b.80 in caso di domande di sussidi l’UFAM stabilisce l’importanza di un biotopo
 o di una zona palustre, caso per caso, sulla base delle informazioni e della
 documentazione disponibili;
-74
 75
 76
 77
 78
 79
+80
 
 16
 
@@ -1229,30 +1234,31 @@ Protezione della natura e del paesaggio. O
 
 451.1
 
-c.80 i Cantoni provvedono con adeguati provvedimenti d’urgenza affinché lo stato delle zone palustri considerate di particolare bellezza e d’importanza
+c.81 i Cantoni provvedono con adeguati provvedimenti d’urgenza affinché lo stato delle zone palustri considerate di particolare bellezza e d’importanza
 nazionale in base alle informazioni e alla documentazione disponibili non si
 deteriori.
-2 Il finanziamento secondo il capoverso 1 lettere a e b è disciplinato dall’articolo 17,
-
-quello secondo il capoverso 1 lettera c dall’articolo 22.81
+2 Il finanziamento secondo il capoverso 1 lettere a e b è disciplinato dagli articoli 17
+e 18, quello secondo il capoverso 1 lettera c dall’articolo 22.82
 3 Le autorità e i servizi ufficiali della Confederazione come pure i suoi istituti e
-
 aziende adottano i provvedimenti d’urgenza di cui al capoverso 1 lettere a e c negli
-ambiti che competono loro in virtù della speciale legislazione federale in materia.82
+ambiti che competono loro in virtù della speciale legislazione federale in materia.83
+
 Art. 30
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 1991.
 
-80
 81
 82
 
+83
+
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
 (RU 1996 225).
-Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
-(RU 1996 225).
+Nuovo testo giusta il n. I 2 dell’O del 28 gen. 2015 che adegua ordinanze nel settore
+ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in
+vigore dal 1° mar. 2015 (RU 2015 427).
 Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
 
 17
@@ -1261,7 +1267,7 @@ Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1
 
 Protezione della natura e del paesaggio
 
-Allegato 183
+Allegato 184
 (art. 14 cpv. 3)
 
 Elenco degli ambienti naturali degni di protezione
@@ -1322,7 +1328,7 @@ Calthion
 Molinion
 Filipendulion
 
-83
+84
 
 18
 
@@ -1490,7 +1496,6 @@ Thlaspion rotundifolii
 Drabion hoppeanae
 Petasition paradoxi
 Androsacion alpinae
-Galeopsion segetum
 
 20
 
@@ -1503,8 +1508,6 @@ Ghiaioni calcarei con vegetazione
 igrofila
 Ghiaioni silicatici d’altitudine ad
 androsace alpina
-Ghiaioni silicatici a vegetazione
-termofila
 
 451.1
 
@@ -1513,6 +1516,11 @@ Protezione della natura e del paesaggio. O
 Nome scientifico
 
 Italiano
+
+Galeopsion segetum
+
+Ghiaioni silicatici a vegetazione
+termofila
 
 Vegetazione segetale e ruderale
 Chenopodion rubri
@@ -1531,7 +1539,7 @@ Luoghi a vegetazione ruderale pluriennale termofila (onopordo tomentoso)
 
 Protezione della natura e del paesaggio
 
-Allegato 284
+Allegato 285
 (art. 20 cpv. 1)
 
 Elenco delle specie vegetali protette
@@ -1614,7 +1622,7 @@ le sottospecie Giglio rosso e cróceo)
 Giglio martagone
 
 Lilium martagon L.
-84
+85
 
 22
 
@@ -1708,8 +1716,7 @@ Bryum versicolor B. & S.
 Drepanocladus vernicosus (Mitt.) Warnst.
 Frullania parvistipula Steph.
 Leucobryum glaucum aggr.
-Phaeoceros laevis ssp. carolinianus
-(Michx.) Prosk.
+Phaeoceros laevis ssp. carolinianus (Michx.) Prosk.
 Riccia breidleri Steph.
 23
 
@@ -1791,7 +1798,7 @@ Agarico gigante
 
 Protezione della natura e del paesaggio. O
 
-Allegato 385
+Allegato 386
 (art. 20 cpv. 2)
 
 Elenco delle specie animali protette
@@ -1841,8 +1848,6 @@ Onychogomphus uncatus Charp.
 Ophiogomphus cecilia Fourc.
 Oxygastra curtisii Dale
 Sympecma braueri Bianchi
-Sympetrum depressiusculum Selys
-Sympetrum flaveolum L.
 
 Aeshna celeste
 Aeshna subarctica
@@ -1864,10 +1869,8 @@ Gonfo a uncini
 Gonfo serpentino
 Cordulia di Curtis
 Leste di Brauer
-Simpetro a corpo depresso
-Simpetro dorato
 
-85
+86
 
 Nuovo testo giusta il n. II dell’O del 19 giu. 2000, in vigore dal 1° ago 2000
 (RU 2000 1869).
@@ -1881,6 +1884,12 @@ Protezione della natura e del paesaggio
 Nome scientifico
 
 Italiano
+
+Sympetrum depressiusculum Selys
+Sympetrum flaveolum L.
+
+Simpetro a corpo depresso
+Simpetro dorato
 
 Mantodea
 
@@ -1942,8 +1951,6 @@ Lopinga achine Scop.
 Lycaeides argyrognomon Bergstr.
 Lycaena dispar Haworth
 Maculinea alcon (Denis & Schiff.)
-Maculinea arion L.
-Maculinea nausithous Bergstr.
 26
 
 Briseide
@@ -1956,6 +1963,8 @@ Nome scientifico
 
 Italiano
 
+Maculinea arion L.
+Maculinea nausithous Bergstr.
 Maculinea teleius Bergstr.
 Mellicta britomartis Assmann
 Mellicta deione Dup.
@@ -2014,8 +2023,6 @@ Coroebus florentinus (Herbst)
 Coroebus undatus (Fabr.)
 Dicerca aenea (L.)
 Dicerca alni (Fischer)
-Dicerca berolinensis (Herbst)
-Dicerca furcata (Thunberg)
 27
 
 451.1
@@ -2026,6 +2033,8 @@ Protezione della natura e del paesaggio
 
 Italiano
 
+Dicerca berolinensis (Herbst)
+Dicerca furcata (Thunberg)
 Dicerca moesta (Fabr.)
 Eurythyrea austriaca (L.)
 Eurythyrea micans (Fabr.)
@@ -2078,7 +2087,6 @@ Saperda perforata (Pallas)
 Saperda punctata (L.)
 Saperda similis Laich.
 Tragosoma depsarium (L.)
-
 28
 
 451.1
@@ -2154,7 +2162,7 @@ Chirotteri (pipistrelli) (tutte le specie)
 
 Protezione della natura e del paesaggio
 
-Allegato 486
+Allegato 487
 (art. 20 cpv. 4)
 
 Elenco delle specie da proteggere a livello cantonale
@@ -2207,7 +2215,7 @@ Scapania scapanioides (Mass.) Grolle
 Seligeria austriaca Schauer
 Seligeria carniolica (Breidl. & Beck) Nyh.
 Tetrodontium ovatum (Funck) Schwaegr.
-86
+87
 
 30
 
