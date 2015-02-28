@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "134.1"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/66939/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/66940/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13013"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 134.1
 Gesetz
 über die Gerichtsorganisation
-vom 22. September 1996 (Stand 1. Januar 2013)
+vom 22. September 1996 (Stand 1. März 2015)
 Das Volk des Kantons Obwalden,
 gestützt auf Artikel 78 der Kantonsverfassung vom 19. Mai 19681),
 beschliesst:
@@ -149,8 +149,8 @@ Verwaltungsgericht
 
 1
 
-Das Verwaltungsgericht besteht aus dem Präsidium (Präsidentin oder
-Präsident) und neun Mitgliedern.
+Das Verwaltungsgericht besteht aus dem Präsidium (der Präsidentin
+oder dem Präsidenten) und neun Mitgliedern. *
 2
 
 Es tagt in Dreierbesetzung, in besonderen Fällen in Fünferbesetzung. *
@@ -159,6 +159,18 @@ Es tagt in Dreierbesetzung, in besonderen Fällen in Fünferbesetzung. *
 
 Das Verwaltungsgericht regelt in einem Reglement die Besetzung. *
 
+Art. 10a *
+
+Steuerrekurskommission
+
+1
+
+Die Organisation der Steuerrekurskommission richtet sich nach dem
+Steuergesetz3).
+2
+
+Die Steuerrekurskommission ist der Aufsicht über die Gerichte unterstellt. Bezüglich Voranschlag, Rechnung und Rechenschaftsbericht gelten
+die Bestimmungen der Aufsicht über die Staatsanwaltschaft sinngemäss.
 Art. 11 *
 
 Gerichtsschreiberinnen und Gerichtsschreiber
@@ -170,20 +182,23 @@ zur Verfügung. Sie wirken bei der Instruktion der Fälle sowie bei der Entschei
 stellen.
 Art. 12 *
 
+3)
+
 …
 
+GDB 641.4
+3
+
+134.1
 Art. 12a *
 
 Amtseid und Amtsgelübde
 
 1
 
-Auf den Beginn der verfassungsmässigen Amtsdauer leisten die gewählten Präsidien und Mitglieder des Obergerichts, des Verwaltungsgerichts,
-des Kantonsgerichts und des Jugendgerichts vor dem Kantonsratspräsidium den Eid oder das Gelübde.
-
-3
-
-134.1
+Auf den Beginn der verfassungsmässigen Amtsdauer leisten die gewählten Präsidien und Mitglieder des Obergerichts, des Verwaltungsgerichts
+und des Kantonsgerichts vor dem Kantonsratspräsidium den Eid oder das
+Gelübde. *
 2
 
 Die Eides- oder Gelübdeformel lautet: «Ich schwöre oder ich gelobe, das
@@ -229,6 +244,9 @@ Art. 15 *
 
 …
 
+4
+
+134.1
 Art. 16 *
 
 …
@@ -237,9 +255,6 @@ Art. 17 *
 
 …
 
-4
-
-134.1
 Art. 18
 
 Ausstandsentscheid *
@@ -250,10 +265,8 @@ Der Entscheid über einen streitigen Ausstandsgrund wird gefällt:
 a. * im Verfahren vor der Schlichtungsbehörde oder vor dem Kantonsgerichtspräsidium durch das Obergerichtspräsidium;
 b.
 im Verfahren vor dem Kollegialgericht durch das urteilende Gericht;
-c.
-im Strafuntersuchungs- und im Anklageverfahren durch das Obergerichtspräsidium;
-d.
-im Jugendstrafverfahren durch das Jugendgericht.
+c. * im Straf- und Jugendstrafverfahren durch die nach Art. 59 StPO 4) zuständige Instanz.
+d. * …
 1.3. Aufsicht und Gerichtsverwaltung *
 Art. 19 *
 
@@ -283,6 +296,13 @@ Ausgenommen von der Aufsicht ist die Rechtsprechung.
 3
 
 Die Aufsicht bezweckt die gesetzmässige, zweckmässige und haushälterische Aufgabenerfüllung der beaufsichtigten Behörden.
+
+4)
+
+SR 312.0
+5
+
+134.1
 Art. 19b *
 
 3. Aufsichtsinstrumente
@@ -301,13 +321,8 @@ d.
 Untersuchungen;
 e.
 Mitteilungen an die Oberaufsicht;
-5
-
-134.1
 f.
-
 Erledigung von Aufsichtseingaben.
-
 2
 
 Das Einreichen von Aufsichtseingaben begründet keine Parteirechte.
@@ -347,6 +362,9 @@ Die Staatsanwaltschaft entscheidet unabhängig im Rahmen ihrer Strafbefugnisse.
 
 Das Obergericht als Aufsichtsbehörde im Untersuchungsverfahren ist jedoch befugt, von Amtes wegen die Einhaltung der Bestimmungen dieses
 Gesetzes durch die Staatsanwaltschaft zu überwachen und ihr nötigenfalls konkrete Weisungen zu erteilen.
+6
+
+134.1
 Art. 19f *
 
 2. Administrative Aufsicht
@@ -364,9 +382,6 @@ das Finanzwesen.
 
 Das Sicherheits- und Justizdepartement nimmt für den Regierungsrat
 die Aufsicht über die Staatsanwaltschaft wahr.
-6
-
-134.1
 Art. 19g *
 1
 
@@ -404,6 +419,10 @@ Das Obergericht leitet die Anträge betreffend Rechnung und Voranschlag sowie de
 Die Dienstleistungen der Staatsverwaltung, insbesondere der Finanzverwaltung, des Informatikleistungszentrums Obwalden – Nidwalden
 (ILZ), des Personalamtes und des Hoch- und Tiefbauamtes, stehen den
 Gerichten im Rahmen des Staatsvoranschlags und gegen interne Verrechnung zur Verfügung. *
+
+7
+
+134.1
 Art. 22
 
 b. Personalentscheide
@@ -420,9 +439,7 @@ Obergericht angefochten werden.
 Art. 23 *
 
 …
-7
 
-134.1
 1.4. Allgemeine Grundsätze
 Art. 23a *
 1
@@ -464,22 +481,26 @@ im Verfahren der Zivilrechtspflege:
 vor Eintritt der Rechtshängigkeit, wenn eine Schlichtungspflicht
 besteht, das Präsidium der Schlichtungsbehörde, andernfalls
 das Präsidium des für die Rechtssache zuständigen Gerichts,
-2.
-in hängigen Verfahren das Präsidium der befassten Schlichtungsbehörde oder des befassten Gerichts,
-3.
-nach Abschluss des Schlichtungs- oder erstinstanzlichen Verfahrens das Präsidium des für die Klage oder das Rechtsmittel
-zuständigen Gerichts;
-b.
-im Verfahren der Strafrechtspflege die zuständige Staatsanwältin
-oder der zuständige Staatsanwalt oder das Präsidium des für die
-Rechtssache zuständigen Gerichts;
-c.
-im Verfahren der Verwaltungsrechtspflege das Präsidium des für die
-Rechtsache zuständigen Gerichts.
 
 8
 
 134.1
+2.
+
+b.
+
+c.
+
+in hängigen Verfahren das Präsidium der befassten Schlichtungsbehörde oder des befassten Gerichts,
+3.
+nach Abschluss des Schlichtungs- oder erstinstanzlichen Verfahrens das Präsidium des für die Klage oder das Rechtsmittel
+zuständigen Gerichts;
+im Verfahren der Strafrechtspflege die zuständige Staatsanwältin
+oder der zuständige Staatsanwalt oder das Präsidium des für die
+Rechtssache zuständigen Gerichts;
+im Verfahren der Verwaltungsrechtspflege das Präsidium des für die
+Rechtsache zuständigen Gerichts.
+
 Art. 26a *
 
 Elektronischer Rechtsverkehr
@@ -499,8 +520,8 @@ Archivierung und Akteneinsicht
 
 1
 
-Das Obergericht erlässt Weisungen über die Aufbewahrungsdauer der
-Gerichtsakten.
+Das Obergericht erlässt ein Reglement über die Aufbewahrungsdauer
+der Gerichtsakten. Es kann ein Reglement über die Akteneinsicht erlassen. *
 2
 
 Gerichtsakten von langfristiger oder dauernder Bedeutung werden von
@@ -509,8 +530,17 @@ Ohne Zustimmung des Staatsarchivs dürfen keine Gerichtsakten vernichtet werden.
 3
 
 Die Einsichtnahme in Gerichtsakten setzt ein schützenswertes Interesse
-und die Bewilligung des zuständigen Gerichtes voraus. Der Einsichtnahme dürfen keine wichtigen privaten oder öffentlichen Interessen entgegenstehen. Für die Bewilligung zur Einsichtnahme in Akten, die älter als
-70 Jahre sind, ist das Staatsarchiv zuständig.
+und die Bewilligung der zuständigen Verfahrensleitung voraus. Der Einsichtnahme dürfen keine wichtigen privaten oder öffentlichen Interessen
+entgegenstehen. Für die Bewilligung zur Einsichtnahme in Akten, die älter
+als 70 Jahre sind, ist das Staatsarchiv zuständig. Vorbehalten bleiben Regelungen der StPO5) und der ZPO6). *
+5)
+6)
+
+SR 312.0
+SR 272
+9
+
+134.1
 4
 
 Im übrigen finden die Bestimmungen über das Staatsarchiv sinngemäss
@@ -529,10 +559,6 @@ beginnt, nicht mitgezählt.
 Der 2. Januar, Ostermontag, Pfingstmontag sowie der 26. Dezember
 werden bezüglich des Fristenlaufs den für den ganzen Kanton geltenden
 Feiertagen gleichgestellt. *
-
-9
-
-134.1
 3
 
 Eine Frist ist nur dann eingehalten, wenn die Handlung innerhalb derselben vorgenommen wird. Schriftliche Eingaben müssen spätestens am
@@ -553,14 +579,17 @@ Art. 31 *
 
 1.6. Gebühren und Entschädigungen
 Art. 32 *
+1
 
 Gebühren und Entschädigungen in Gerichtsverfahren
-
-1
 
 Der Kantonsrat regelt die Gebühren und Entschädigungen im Zivil- und
 Strafverfahren, im Verwaltungsgerichtsverfahren sowie für den Vollzug
 der in diesen Verfahren ergangenen Verfügungen und Urteile durch Verordnung.
+
+10
+
+134.1
 2. Zivilrechtspflege
 2.1. Sachliche Zuständigkeit
 Art. 33 *
@@ -578,12 +607,7 @@ a.
 für alle erstinstanzlichen Entscheide und Verfügungen im vereinfachten Verfahren;
 b.
 für alle erstinstanzlichen Entscheide und Verfügungen im summarischen Verfahren;
-
-10
-
-134.1
 c.
-
 bei Ehetrennungen und Ehescheidungen auf gemeinsames Begehren:
 1.
 mit ursprünglicher oder nachträglicher vollständiger Einigung
@@ -594,17 +618,23 @@ der Scheidung, die Genehmigung der Teileinigung und die Verteilung der Parteirol
 d.
 bei Ehetrennungen und Ehescheidungen, wenn die Parteien im Verlaufe des Klageverfahrens eine umfassende Vereinbarung getroffen
 haben;
-e.
-für die Abänderung rechtskräftig entschiedener Scheidungsfolgen;
-f.
-zur Erledigung der einer richterlichen Behörde obliegenden Aufgaben betreffend Streitigkeiten aus Miete und Pacht;
+e. * bei Ehescheidungen für Entscheide gemäss Art. 281 Abs. 1 ZPO
+und Überweisungen nach Art. 281 Abs. 3 ZPO, wenn allein die Teilung der Austrittsleistung strittig ist;
+f. * für die Abänderung rechtskräftig entschiedener Scheidungsfolgen;
 g.
 zur Erledigung von Rechtshilfegesuchen in Zivilsachen und auf dem
 Gebiet des Schuldbetreibungs- und Konkursrechts;
 h. * zur Beurteilung von Aufsichtsbeschwerden gegen Willensvollstrecker und Erbschaftsverwalter. Es findet das summarische Verfahren
-Anwendung;3)
+Anwendung;7)
 i. * zur Erledigung weiterer ihm durch die Gesetzgebung zugewiesener
 Aufgaben.
+
+7)
+
+Art. 249 Bst. a Ziff. 2 ZPO (SR 272), ferner Art. 308 ZPO
+11
+
+134.1
 Art. 35 *
 
 Kantonsgericht
@@ -614,25 +644,10 @@ Kantonsgericht
 Das Kantonsgericht ist zuständig:
 a.
 als erste Instanz für die Zivilstreitigkeiten, die nicht dem Kantonsgerichtspräsidium oder dem Obergericht zugewiesen sind;
-b. * als erste Instanz für öffentlich-rechtliche Streitigkeiten, die in unmittelbarem Zusammenhang mit Zivilrecht stehen4), insbesondere Streitigkeiten wegen fehlerhafter Behandlung in einem öffentlichen Spital
-nach kantonalem Haftungsrecht (medizinische Staatshaftung), Ansprüche aus Staatshaftung im Sinne von Art. 5 SchKG 5) sowie nach
-Art. 46, 454 und 955 ZGB6); das Verfahren richtet sich nach der Zivilprozessordnung7),
+b. * als erste Instanz für öffentlich-rechtliche Streitigkeiten, die in unmittelbarem Zusammenhang mit Zivilrecht stehen8), insbesondere Streitigkeiten wegen fehlerhafter Behandlung in einem öffentlichen Spital
+nach kantonalem Haftungsrecht (medizinische Staatshaftung), Ansprüche aus Staatshaftung im Sinne von Art. 5 SchKG 9) sowie nach
+Art. 46, 454 und 955 ZGB 10); das Verfahren richtet sich nach der Zivilprozessordnung11);
 c. * für die übrigen ihm durch die Gesetzgebung zugewiesenen Entscheide.
-
-3)
-4)
-5)
-6)
-7)
-
-Art. 249 Bst. a Ziff. 2 ZPO (SR 272), ferner Art. 308 ZPO
-Art. 72 Abs. 2 BGG
-SR 281.1
-SR 210 (Art. 426 in der ab 1. Januar 2013 geltenden Fassung)
-SR 272
-11
-
-134.1
 2
 
 Das Gericht ist für alle Entscheide, Verfügungen und Handlungen zuständig, soweit nicht das Gerichtspräsidium zuständig ist.
@@ -663,10 +678,27 @@ f.
 für die Gewährung der unentgeltlichen Rechtspflege und der Mediation;
 g.
 für die Festlegung der angemessenen Entschädigung des unentgeltlichen Rechtsbeistandes;
+8)
+9)
+10)
+11)
+
+12
+
+Art. 72 Abs. 2 BGG
+SR 281.1
+SR 210
+SR 272
+
+134.1
 h.
+i. *
+
 für die Erledigung von Rechtshilfegesuchen;
-i.
-für die Abschreibung von Verfahren.
+für die Abschreibung von Verfahren, die Nichteintretensentscheide
+nach Art. 59 Abs. 2 Bst. f ZPO, die Erledigung von Verfahren gemäss Art. 132 ZPO und bei fehlender Klagebewilligung im Sinne von
+Art. 209 Abs. 3 ZPO.
+
 5
 
 Beweisabnahmen, Instruktionsverhandlungen, Anhörungen und dergleichen können auch durch einzelne Gerichtsmitglieder oder durch Gerichtsdelegationen durchgeführt werden.
@@ -674,21 +706,15 @@ Beweisabnahmen, Instruktionsverhandlungen, Anhörungen und dergleichen können a
 
 Mit der Erledigung von Rechtshilfeersuchen, der Durchführung von Anhörungen, Einigungsversuchen und Instruktionsverhandlungen sowie mit
 weiteren administrativen Aufgaben können Gerichtsschreiberinnen oder
-Gerichtsschreiber beauftragt werden, soweit die Zivilprozessordnung 8)
+Gerichtsschreiber beauftragt werden, soweit die Zivilprozessordnung 12)
 hierfür nicht das Gericht oder ein Gerichtsmitglied vorsieht.
 Art. 36 *
-1
 
 Obergerichtspräsidium
 
+1
+
 Das Obergerichtspräsidium ist zuständig für alle ihm von der Gesetzgebung zugewiesenen Aufgaben.
-8)
-
-12
-
-SR 272
-
-134.1
 Art. 37 *
 
 Obergericht
@@ -715,10 +741,18 @@ Staatliche Gerichte der nationalen Schiedsgerichtsbarkeit
 
 1
 
-Zuständiges staatliches Gericht nach Art. 356 Abs. 1 der Zivilprozessordnung9) ist das Obergericht.
+Zuständiges staatliches Gericht nach Art. 356 Abs. 1 der Zivilprozessordnung13) ist das Obergericht.
 2
 
 Zuständiges staatliches Gericht nach Art. 356 Abs. 2 Bst. a und b der Zi vilprozessordnung ist das Kantonsgericht.
+12)
+13)
+
+SR 272
+SR 272
+13
+
+134.1
 3
 
 Zuständiges staatliches Gericht nach Art. 356 Abs. 2 Bst. c der Zivilprozessordnung ist das Kantonsgerichtspräsidium.
@@ -732,16 +766,8 @@ Art. 40
 
 Verweisung auf Zivilprozessordnung
 
-Die örtliche Zuständigkeit wird in der Zivilprozessordnung 10) geregelt.
+Die örtliche Zuständigkeit wird in der Zivilprozessordnung 14) geregelt.
 
-9)
-10)
-
-SR 272
-SR 272
-13
-
-134.1
 3. Strafrechtspflege
 3.1. Allgemeine Bestimmungen
 Art. 41 *
@@ -766,6 +792,14 @@ Bussenerhebung durch Polizei- und Kontrollorgane
 1
 
 Der Kantonsrat kann durch Verordnung Polizei- und Kontrollorgane ermächtigen, bei bestimmten Übertretungen Bussen bis Fr. 300.– auszufällen, wenn die fehlbare Person damit einverstanden ist.
+
+14)
+
+14
+
+SR 272
+
+134.1
 3.2. Strafverfolgungs- und Gerichtsbehörden im Strafverfahren
 gegen Erwachsene *
 Art. 43a *
@@ -775,12 +809,13 @@ a. Polizei
 
 1
 
-In den Fällen von Art. 59 Abs. 1 lit. a StPO 11) entscheidet die Oberstaatsanwältin oder der Oberstaatsanwalt.
+In den Fällen von Art. 59 Abs. 1 lit. a StPO 15) entscheidet die Oberstaatsanwältin oder der Oberstaatsanwalt.
 Art. 44 *
-1
 
 b. Staatsanwaltschaft
 1. Zusammensetzung
+
+1
 
 Die Staatsanwaltschaft gilt als Amt des Sicherheits- und Justizdepartements. Sie besteht aus:
 a.
@@ -789,13 +824,6 @@ b.
 den Staatsanwältinnen und den Staatsanwälten,
 c.
 der Jugendanwältin oder dem Jugendanwalt (Jugendanwaltschaft).
-11)
-
-14
-
-SR 312.0
-
-134.1
 2
 
 Der Staatsanwaltschaft stehen Assistentinnen und Assistenten zur Verfügung.
@@ -826,6 +854,21 @@ Jugendliche den Kanton bei Gerichtsstandssachen.
 4
 
 Sie oder er übt die Funktion der Oberjugendanwältin oder des Oberjugendanwalts aus.
+
+15)
+
+SR 312.0
+15
+
+134.1
+5
+
+Im Verhinderungsfall vertritt die stellvertretende Oberstaatsanwältin oder
+der stellvertretende Oberstaatsanwalt die Oberstaatsanwältin oder den
+Oberstaatsanwalt in sämtlichen Aufgabenbereichen. *
+6
+
+Einstellungsverfügungen, Sistierungsverfügungen, Nichtanhandnahmeverfügungen und Strafbefehle der Oberstaatsanwältin oder des Oberstaatsanwalts oder im Vertretungsfall der stellvertretenden Oberstaatsanwältin oder des stellvertretenden Oberstaatsanwalts bedürfen keiner Genehmigung. *
 Art. 44b *
 
 3. Staatsanwältinnen und Staatsanwälte, Jugendanwältin
@@ -845,10 +888,6 @@ Die Oberstaatsanwältin oder der Oberstaatsanwalt kann ausnahmsweise die Verfahr
 4
 
 Einstellungsverfügungen, Sistierungsverfügungen, Nichtanhandnahmeverfügungen sowie Strafbefehle betreffend Verbrechen und Vergehen bedürfen der Genehmigung durch die Oberstaatsanwältin oder den Oberstaatsanwalt.
-
-15
-
-134.1
 Art. 44c *
 
 4. Assistentinnen und Assistenten
@@ -871,6 +910,9 @@ Staatsanwälten vorbehalten.
 3
 
 Die Assistentinnen und die Assistenten nehmen die Aufgaben der Koordinationsstelle für das Strafregister wahr.
+16
+
+134.1
 4
 
 Eine Assistentin oder ein Assistent kann mit der Leitung des Sekretariats
@@ -893,18 +935,11 @@ Art. 46 *
 1
 
 Die Staatsanwaltschaft ist die Koordinationsstelle für die Bearbeitung
-von Daten im Strafregister gemäss Art. 367 Abs. 5 StGB 12).
+von Daten im Strafregister gemäss Art. 367 Abs. 5 StGB 16).
 Art. 47 *
-
-12)
-
-16
-
-SR 311.0
 
 …
 
-134.1
 Art. 48 *
 
 Gerichtsbehörden
@@ -912,7 +947,10 @@ a. Zwangsmassnahmengericht
 
 1
 
-Das Kantonsgerichtspräsidium entscheidet über alle Zwangsmassnahmen gemäss Art. 18 Abs. 1 StPO 13) sowie den Schutz des Berufsgeheimnisses gemäss Art. 271 Abs. 1 StPO.
+Das Kantonsgerichtspräsidium entscheidet über: *
+a. * alle Zwangsmassnahmen gemäss Art. 18 Abs. 1 StPO;
+b. * den Schutz des Berufsgeheimnisses gemäss Art. 271 Abs. 1 StPO;
+c. * weitere Fälle, die ihm durch die Gesetzgebung zugewiesen sind.
 Art. 49 *
 
 b. Kantonsgerichtspräsidium
@@ -925,8 +963,17 @@ a.
 b.
 Verbrechen und Vergehen, mit Ausnahme derer, für welche die
 Staatsanwaltschaft eine Freiheitsstrafe von mehr als einem Jahr,
-eine Verwahrung nach Art. 64 StGB 14), eine Behandlung nach Art. 59
+eine Verwahrung nach Art. 64 StGB 17), eine Behandlung nach Art. 59
 Abs. 3 StGB oder, bei gleichzeitig zu widerrufenden bedingten Sanktionen, einen Freiheitsentzug von mehr als einem Jahr beantragt.
+
+16)
+17)
+
+SR 311.0
+SR 311.0
+17
+
+134.1
 Art. 50
 
 c. Kantonsgericht *
@@ -946,7 +993,7 @@ d. Obergericht
 
 Das Obergericht ist zuständig für die Beurteilung von:
 a.
-Beschwerden gemäss Art. 393 ff. StPO15);
+Beschwerden gemäss Art. 393 ff. StPO18);
 b.
 Berufungen gemäss Art. 398 ff. StPO;
 c.
@@ -957,18 +1004,8 @@ Das Gerichtspräsidium ist zuständig für die Abschreibung von Verfahren.
 
 Art. 53 *
 
-13)
-14)
-15)
-
 …
 
-SR 312.0
-SR 311.0
-SR 312.0
-17
-
-134.1
 3.3. Strafverfolgungs- und Gerichtsbehörden im
 Jugendstrafverfahren *
 Art. 54 *
@@ -982,67 +1019,90 @@ a. Untersuchung gegen Jugendliche
 
 1
 
-In Verfahren gegen Jugendliche führt die Jugendanwaltschaft die Untersuchung gemäss der JStPO16).
+In Verfahren gegen Jugendliche führt die Jugendanwaltschaft die Untersuchung gemäss der JStPO19).
 2
 
 Für die Protokollführung ist sinngemäss Art. 44d dieses Gesetzes anwendbar.
 Art. 56
+1
 
 b. Strafbefehl, Anklage und übrige Aufgaben *
 
-1
-
 Einstellungsverfügungen, Sistierungsverfügungen, Nichtanhandnahmeverfügungen sowie Strafbefehle betreffend Verbrechen und Vergehen bedürfen der Genehmigung durch die Oberstaatsanwältin oder den Oberstaatsanwalt. *
+18)
+19)
+
+18
+
+SR 312.0
+SR 312.1
+
+134.1
 2
 
 Die Jugendanwaltschaft vertritt die Anklage vor den Gerichten. Sie entscheidet über die Ergreifung von Rechtsmitteln gegen Strafurteile.
 4
 
 Die Jugendanwaltschaft führt die Kontrolle über die hängigen Untersuchungsfälle.
+Art. 56a *
+
+Mediation
+
+1
+
+Der Regierungsrat kann in Ausführungsbestimmungen die Mediation im
+Sinne von Art. 17 JStPO regeln.
 Art. 57 *
 
-c. Beizug des Sozialdienstes
+c. Sozialarbeiterinnen und Sozialarbeiter *
 
 1
 
-Die Jugendanwaltschaft kann sich durch den Sozialdienst der Gemeinden beraten lassen.
+Die Jugendanwaltschaft verfügt über Sozialarbeiterinnen und Sozialarbeiter. Diese führen insbesondere die Persönlichkeitsabklärungen durch,
+die für die Entscheide der Jugendanwältin oder des Jugendanwalts erforderlich sind. *
 Art. 57a *
-1
 
 Gerichtsbehörden
 a. Zwangsmassnahmengericht
 
+1
+
 Das Kantonsgerichtspräsidium amtet als Zwangsmassnahmengericht im
-Jugendstrafverfahren.
-
-16)
-
-18
-
-SR 312.1
-
-134.1
+Jugendstrafverfahren, soweit nicht das Jugendgericht zuständig ist. *
 2
 
-Das Kantonsgerichtspräsidium entscheidet über alle Zwangsmassnahmen gemäss Art. 25a JStPO 17) sowie den Schutz des Berufsgeheimnisses
-gemäss Art. 271 Abs. 1 StPO18).
+Das Kantonsgerichtspräsidium entscheidet über alle Zwangsmassnahmen gemäss Art. 26 Abs. 2 JStPO sowie den Schutz des Berufsgeheimnisses gemäss Art. 271 Abs. 1 StPO20). *
+Art. 57b *
+
+b. Jugendgerichtspräsidium
+
+1
+
+Das Jugendgerichtspräsidium ist zuständig für die Beurteilung von Anklagen im Anschluss an Einsprachen gegen Strafbefehle, welche Übertretungen zum Gegenstand haben.
 Art. 58 *
 
-b. Jugendgericht
+c. Jugendgericht *
 
 1
 
 Das Kantonsgericht nimmt die Aufgaben des Jugendgerichts wahr. Das
 Kantonsgericht bestimmt aus dem Kreis der Kantonsrichterinnen und der
 Kantonsrichter die Jugendrichterinnen und die Jugendrichter.
+
+20)
+
+SR 312.0
+19
+
+134.1
 Art. 59 *
 
-c. Obergericht
+d. Obergericht *
 
 1
 
 Das Obergericht ist zuständig für die Beurteilung von Beschwerden und
-Berufungen gemäss JStPO19).
+Berufungen gemäss JStPO21).
 2
 
 Das Gerichtspräsidium ist zuständig für die Abschreibung von Verfahren.
@@ -1059,8 +1119,10 @@ Mitteilungsrechte und Mitteilungspflichten
 1
 
 Die Strafverfolgungsbehörden und die Gerichte dürfen andere Behörden
-über ihre Strafverfahren informieren, soweit diese zur Erfüllung ihrer gesetzlichen Aufgaben auf die Informationen angewiesen sind oder über andere berechtigte Interessen verfügen und das öffentliche Interesse an der
-Information gegenüber den Persönlichkeitsrechten der Parteien überwiegt.
+über ihre hängigen oder abgeschlossenen Strafverfahren informieren, soweit diese zur Erfüllung ihrer gesetzlichen Aufgaben auf die Informationen
+angewiesen sind oder über andere berechtigte Interessen verfügen und
+das öffentliche Interesse an der Information gegenüber den Persönlichkeitsrechten der Parteien überwiegt. Unter den gleichen Voraussetzungen
+darf die Jugendanwaltschaft in begründeten Einzelfällen auch Heimleitungen, Sozialdienste, Schulleitungen und Schulrektorate informieren. *
 2
 
 Die Strafverfolgungsbehörden und die Gerichte können die betroffenen
@@ -1068,26 +1130,13 @@ Behörden über drohende Gefährdungen informieren.
 3
 
 Vorbehalten bleiben Mitteilungsrechte und -pflichten aus anderen Erlassen.
-
-17)
-
-18)
-19)
-
-SR 312.1; der Verweis auf Art. 25a JStPO bezieht sich auf den Entwurf der Jugendstrafprozessordnung mit den Änderungen vom 22. August 2007 (BBl 2008, 3157);
-heute siehe Art. 26 JStPO
-SR 312.0
-SR 312.1
-19
-
-134.1
 Art. 60b *
 
 Belohnungen
 
 1
 
-Belohnungen nach Art. 211 Abs. 2 StPO 20) können durch die Verfahrensleitung ausgesprochen werden.
+Belohnungen nach Art. 211 Abs. 2 StPO 22) können durch die Verfahrensleitung ausgesprochen werden.
 2
 
 Soll die Belohnung höher ausfallen als Fr. 10 000.–, so bedarf ihre Aussetzung:
@@ -1095,6 +1144,16 @@ a.
 durch die Staatsanwaltschaft der Bewilligung der Departementsleitung;
 b.
 durch ein Gericht der Bewilligung des Präsidiums des Obergerichts.
+
+21)
+22)
+
+20
+
+SR 312.1
+SR 312.0
+
+134.1
 Art. 60c *
 
 Rechtshilfe
@@ -1107,35 +1166,46 @@ Die Strafbehörden leisten anderen Kantonen in Strafsachen des kantonalen Rechts
 Die Oberstaatsanwältin oder der Oberstaatsanwalt vertritt den Kanton im
 Verfahren zur Übernahme oder Übertragung der Strafverfolgung mit ausländischen Behörden, soweit nicht Staatsverträge den direkten Verkehr
 vorsehen.
+3
+
+Die Oberstaatsanwältin oder der Oberstaatsanwalt kann Aufgaben gemäss Absatz 2 dieses Artikels im Einzelfall einer Staatsanwältin oder einem Staatsanwalt übertragen. *
 Art. 60d *
 
-Ausserprozessualer Schutz von Beweispersonen
+Ausserprozessualer Zeugenschutz *
 
 1
 
-Die Polizei kann geeignete Schutzmassnahmen auch für Personen treffen, die ausserhalb eines Strafverfahrens gefährdet sind.
+Die Polizei kann in dringenden Fällen geeignete Schutzmassnahmen für
+Personen treffen, die ausserprozessualen Zeugenschutz benötigen, aber
+nicht in ein Zeugenschutzprogramm des Bundes aufgenommen werden
+können. *
 2
 
-Das Sicherheits- und Justizdepartement kann sie insbesondere mit einer
-Legende im Sinne von Art. 288 Abs. 1 StPO 21) und den dafür notwendigen
-Urkunden ausstatten.
+In nicht dringenden Fällen entscheiden die jeweils zuständigen Behörden über die einzelnen Schutzmassnahmen; die Polizei ist Leitbehörde
+und koordiniert das Verfahren mit den beteiligten Behörden und Privaten. *
+3
+
+Die Kosten trägt der Kanton. Soweit Massnahmen und Leistungen aufgrund wissentlich falscher Angaben der zu schützenden Person erfolgt
+sind, können die Kosten von dieser zurück gefordert werden. *
+4
+
+Die Polizei erstattet der Vorsteherin oder dem Vorsteher des Sicherheitsund Justizdepartements Bericht über die Tätigkeit im Bereich des kantonalen ausserprozessualen Zeugenschutzes im Sinne von Art. 32 Abs. 2
+ZeugSG23). *
 Art. 60e *
-1
 
 Anzeigepflichten und -rechte, Antragsrechte
 
+1
+
 Die Behörden und die Angestellten des Kantons und der Gemeinden
-sind im Sinne von Art. 302 Abs. 2 StPO 22) zur Mitteilung an die Strafverfolgungsbehörden verpflichtet, wenn ihnen in ihrer amtlichen Tätigkeit konkrete Verdachtsgründe für ein von Amtes wegen zu verfolgendes Verbrechen oder Vergehen bekannt werden.
+sind im Sinne von Art. 302 Abs. 2 StPO 24) zur Mitteilung an die Strafverfolgungsbehörden verpflichtet, wenn ihnen in ihrer amtlichen Tätigkeit konkrete Verdachtsgründe für ein von Amtes wegen zu verfolgendes Verbrechen oder Vergehen bekannt werden.
 
-20)
-21)
-22)
+23)
+24)
 
-20
-
+SR 312.
 SR 312.0
-SR 312.0
-SR 312.0
+21
 
 134.1
 2
@@ -1157,7 +1227,7 @@ Erlassen.
 4
 
 Zum Strafantrag wegen Vernachlässigung der Unterhaltspflichten im
-Sinne von Art. 217 Abs. 2 StGB 23) sind auch die Sozialhilfebehörden, welche Berechtigte unterstützen, und die Kindes- und Erwachsenenschutzbehörde befugt. *
+Sinne von Art. 217 Abs. 2 StGB25) sind auch die Sozialhilfebehörden, welche Berechtigte unterstützen, und die Kindes- und Erwachsenenschutzbehörde befugt. *
 3.5. Begnadigung *
 Art. 60f *
 
@@ -1187,10 +1257,11 @@ Wirkung
 
 Dem Begnadigungsgesuch kommt keine aufschiebende Wirkung zu.
 
-23)
+25)
+
+22
 
 SR 311.0
-21
 
 134.1
 2
@@ -1235,7 +1306,7 @@ Aufgaben.
 Ist das Verwaltungsgericht zuständig, richtet sich die Zuständigkeit des
 Gerichtspräsidiums nach Art. 37 Abs. 2 dieses Gesetzes.
 
-22
+23
 
 134.1
 4.2. Verwaltungsgericht
@@ -1263,10 +1334,6 @@ für welche andere Erlasse die verwaltungsgerichtliche Klage vorsehen.
 
 Den Gemeinden sind die öffentlich-rechtlichen Anstalten mit eigener
 Rechtspersönlichkeit, die Gemeindeverbände, die Wuhrgenossenschaften, die Flurgenossenschaften sowie die Korporationen gleichgestellt.
-
-23
-
-134.1
 Art. 63
 
 b. Versicherungsklagen
@@ -1291,7 +1358,15 @@ b.
 Entscheide, welche die Gesetzgebung als endgültig erklärt;
 c.
 Entscheide betreffend die Erledigung von Aufsichtsbeschwerden;
+
+24
+
+134.1
 d.
+
+e.
+f.
+
 Entscheide mit vorwiegend politischem Charakter, insbesondere:
 1.
 Entscheide betreffend den Erlass und die Genehmigung von
@@ -1305,21 +1380,12 @@ besteht,
 Entscheide betreffend die Erteilung, die Verweigerung oder die
 Übertragung von Konzessionen, auf die kein Rechtsanspruch
 besteht;
-e.
 Erlasse und Genehmigungen von Erlassen;
-f.
-Akte der Regierung im Sinne von Art. 88 Abs. 2 Satz 2 des Bundes gerichtsgesetzes24) .
+Akte der Regierung im Sinne von Art. 88 Abs. 2 Satz 2 des Bundes gerichtsgesetzes26) .
+
 3
 
 Wegen Rechtsverweigerung, Rechtsverzögerung und gegen selbstständig eröffnete Vor- und Zwischenentscheide letztinstanzlicher Verwaltungsbehörden kann nach Massgabe des Bundesgerichtsgesetzes beim Verwaltungsgericht Beschwerde geführt werden, auch wenn dessen Zuständigkeit in der Sache selbst nicht gegeben ist.
-
-24)
-
-24
-
-SR 173.110
-
-134.1
 Art. 65
 
 Verfahren der Verwaltungsgerichtsbeschwerde
@@ -1345,7 +1411,14 @@ des Ermessens;
 b.
 unrichtige oder unvollständige Feststellung des rechtserheblichen
 Sachverhalts;
+26)
+
+SR 173.110
+25
+
+134.1
 c.
+
 Unangemessenheit bei der Beurteilung:
 1.
 abgaberechtlicher Verfügungen einschliesslich Steuerstrafen,
@@ -1357,6 +1430,7 @@ zivilrechtlicher Ansprüche gemäss Art. 6 Ziff. 1 EMRK, wenn
 die Gesetzgebung oder Staatsvertragsrecht diese Rüge vorsieht oder als zulässig erklärt,
 4. * von sozialversicherungsrechtlichen Streitigkeiten oder wenn es
 die Gesetzgebung vorsieht.
+
 Art. 67
 
 c. Neue Vorbringen
@@ -1371,10 +1445,6 @@ massgebend.
 
 Neue Anträge oder die Ausdehnung der im vorinstanzlichen Verfahren
 gestellten Anträge sind unzulässig.
-
-25
-
-134.1
 3
 
 Das Vorbringen neuer Tatsachen ist in Steuerstrafverfahren unbeschränkt zulässig, in den andern Verfahren, soweit der angefochtene Entscheid dazu Anlass gibt. Neue Beweismittel sind immer zulässig.
@@ -1389,14 +1459,17 @@ In Verfahren über Versicherungsstreitigkeiten, für die das Bundesrecht
 die schiedsgerichtliche Behandlung vorschreibt, hat das Präsidium des
 Verwaltungsgerichts den Vorsitz. Es führt nötigenfalls vorgängig das Vermittlungsverfahren durch.
 Art. 68 *
+1
 
 Opferhilfegesetz
 a. Entschädigung und Genugtuung
 
-1
-
 Der Kantonsrat regelt das Verfahren zur Festsetzung von Entschädigung
 und Genugtuung durch Verordnung.
+
+26
+
+134.1
 Art. 69 *
 
 b. Rechtsmittel
@@ -1413,14 +1486,15 @@ a. Richterliche Behörde
 
 Das Kantonsgerichtspräsidium ist zuständig für die nach dem Bundesgesetz über Zwangsmassnahmen im Ausländerrecht von einer richterlichen Behörde zu treffenden Entscheide.
 Art. 71 *
-1
 
 b. Rechtsmittel
+
+1
 
 Das Obergericht beurteilt Beschwerden gegen Verfügungen der Abteilung Migration und des Kantonsgerichtspräsidiums im Bereich der
 Zwangsmassnahmen im Ausländerrecht.
 
-26
+27
 
 134.1
 Art. 72 *
@@ -1430,7 +1504,7 @@ Administrativmassnahmen im Strassenverkehr
 1
 
 Die Zuständigkeit und das Verfahren betreffend Administrativmassnahmen im Strassenverkehr richten sich nach der Vereinbarung über ein Ver kehrssicherheitszentrum der Kantone Obwalden und Nidwalden vom
-29. Januar 200225).
+29. Januar 200227).
 Art. 73 *
 
 …
@@ -1446,8 +1520,8 @@ a. richterliche Behörde
 
 1
 
-Das Kantonsgericht ist das zuständige Gericht im Sinne von Art. 439 des
-Schweizerischen Zivilgesetzbuches26).
+Das Kantonsgericht ist das zuständige Gericht im Sinne von Art. 439
+und Art. 450 des Schweizerischen Zivilgesetzbuches 28). *
 Art. 74b *
 
 b. Rechtsmittel
@@ -1460,29 +1534,29 @@ Art. 74c *
 
 c. Verfahren
 
-Das Verfahren richtet sich nach der Zivilprozessordnung 27).
+Das Verfahren richtet sich nach der Zivilprozessordnung 29).
 
 5. Zwangsvollstreckung und Freiheitsentzug
 5.1. Vollstreckung nach Schuldbetreibungs- und Konkursrecht
 Art. 75 *
+1
 
 Kantonsgerichtspräsidium
 
-1
-
 Das Kantonsgerichtspräsidium ist für Angelegenheiten nach Art. 251 der
-Zivilprozessordnung28) zuständig.
+Zivilprozessordnung30) zuständig.
 
-25)
-26)
 27)
 28)
+29)
+30)
+
+28
 
 GDB 771.4
 SR 210
 SR 272
 SR 272
-27
 
 134.1
 Art. 76 *
@@ -1493,13 +1567,13 @@ Obergericht
 
 Das Obergericht ist die fachliche und disziplinarische Aufsichtsbehörde
 über das Betreibungs- und Konkurswesen. Es erteilt im allgemeinen und
-einzelnen die notwendigen Weisungen für den richtigen Vollzug des Bundesgesetzes über Schuldbetreibung und Konkurs 29).
+einzelnen die notwendigen Weisungen für den richtigen Vollzug des Bundesgesetzes über Schuldbetreibung und Konkurs 31).
 2
 
 Das Obergericht entscheidet über Beschwerden gegen das Betreibungsund Konkursamt. Beschwerden sind schriftlich einzureichen. Sie haben
 einen Antrag und eine Begründung zu enthalten. Das Obergericht holt die
 Vernehmlassung des Amtes ein und erhebt den Sachverhalt, wenn die
-Beschwerde nicht offensichtlich unbegründet ist. Die Vorschriften der Zivilprozessordnung30) über das summarische Verfahren kommen sinngemäss zur Anwendung. Vorbehalten bleiben die Verfahrensvorschriften des
+Beschwerde nicht offensichtlich unbegründet ist. Die Vorschriften der Zivilprozessordnung32) über das summarische Verfahren kommen sinngemäss zur Anwendung. Vorbehalten bleiben die Verfahrensvorschriften des
 Bundesgesetzes über Schulbetreibung und Konkurs.
 3
 
@@ -1532,21 +1606,21 @@ Betreibungs- und Konkursamtes.
 Depositenanstalt ist die Obwaldner Kantonalbank.
 
 Art. 78 *
-1
 
 Verfahren
 
-Soweit nichts Besonderes vorgesehen ist, gelten bezüglich des Instanzenzuges und des Verfahrens die Vorschriften der Zivilprozessordnung 31).
+1
 
-29)
-30)
+Soweit nichts Besonderes vorgesehen ist, gelten bezüglich des Instanzenzuges und des Verfahrens die Vorschriften der Zivilprozessordnung 33).
+
 31)
-
-28
+32)
+33)
 
 SR 281.1
 SR 272
 SR 272
+29
 
 134.1
 Art. 79 *
@@ -1584,11 +1658,26 @@ Zuständige Behörden
 
 1
 
-Die Vollstreckung von Strafen und Massnahmen obliegt dem Sicherheits- und Justizdepartement32). Der Kantonsrat regelt das Nähere durch
+Die Vollstreckung von Strafen und Massnahmen obliegt dem Sicherheits- und Justizdepartement. Der Kantonsrat regelt das Nähere durch
 Verordnung. *
 2
 
-Für den Bereich des Jugendstrafrechts kann der Kantonsrat die Zuständigkeit durch Verordnung abweichend regeln.
+Beim vorzeitigen Straf- und Massnahmenvollzug ist die jeweilige Verfahrensleitung für die Durchführung des Vollzugs zuständig. Dies beinhaltet
+insbesondere die Anordnung des Vollzugsregimes und die Bewilligung
+von Vollzugslockerungen. Diese Zuständigkeit geht mit dem Eintritt der
+Rechtskraft des Urteils an die Vollzugsbehörde über. *
+3
+
+Im Bereich des Jugendstrafrechts ist die Jugendanwaltschaft für die
+Durchführung des vorzeitigen Straf- und Massnahmenvollzugs zuständig. *
+4
+
+Die Vollzugsbehörden unterstützen in administrativer und organisatorischer Hinsicht die Strafverfolgungsbehörden beim Vollzug des vorzeitigen
+Straf- und Massnahmenvollzugs. *
+
+30
+
+134.1
 Art. 82a *
 
 Zulassung von Privatanstalten
@@ -1596,20 +1685,8 @@ Zulassung von Privatanstalten
 1
 
 Der Regierungsrat kann privaten Anstalten und Einrichtungen den
-Vollzug von Strafen und Massnahmen im Sinne von Art. 379 StGB 33) und
-Art. 41 Abs. 2 JStPO34) bewilligen.
-
-32)
-
-33)
-34)
-
-Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst
-SR 311.0
-SR 312.1
-29
-
-134.1
+Vollzug von Strafen und Massnahmen im Sinne von Art. 379 StGB und
+Art. 1 Abs. 2 Bst. n JStG bewilligen. *
 2
 
 Die Anstalten und die Einrichtungen unterstehen im Umfang der Bewilligung der Aufsicht des Sicherheits- und Justizdepartements.
@@ -1646,14 +1723,15 @@ Soweit in diesem Gesetz auf das Bundesgesetz über Schuldbetreibung
 und Konkurs verwiesen wird, beziehen sich die Verweisungen auf die ab
 1. Januar 1997 geltende Fassung.
 Art. 84a *
-1
 
 Übergangsbestimmungen zum Nachtrag vom 21. Mai 2010
+
+1
 
 Verweisen die Bestimmungen des kantonalen oder kommunalen Rechts
 in öffentlich-rechtlichen Angelegenheiten auf die Verfahrensbestimmungen des Gerichtsorganisationsgesetzes, sind die Bestimmungen der Verordnung über das Verwaltungsgerichtsverfahren anwendbar.
 
-30
+31
 
 134.1
 2
@@ -1671,20 +1749,15 @@ Ergebnisse. Zeichnet sich ab, dass die vorhandene personelle und infrastrukturel
 beantragen sie gleichzeitig die notwendigen Massnahmen.
 Art. 84b *
 
-Übergangsbestimmung zum Nachtrag vom 4. Dezember
-2012
+…
 
-1
-
-Die Zuständigkeit der Instanz, bei welcher ein Verfahren im Zeitpunkt
-des Inkrafttretens der Justizreform am 1. Januar 2011 hängig war, besteht
-nach bisherigem Recht fort.
 Art. 85
-1
 
 Änderung bisherigen Rechts
 
-...35)
+1
+
+...34)
 
 Art. 86
 
@@ -1694,18 +1767,31 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a.
-das Gerichtsorganisationsgesetz vom 4. März 197336),
+das Gerichtsorganisationsgesetz vom 4. März 197335),
 b.
-...37),
+...36),
 c.
-...38),
+...37),
+Art. 87
+
+Inkrafttreten
+
+1
+
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 38) Art. 75
+bis 79 dieses Gesetzes bedürfen der Genehmigung des Bundes. 39)
+34)
 
 35)
-
 36)
+
 37)
 
 38)
+
+39)
+
+32
 
 Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1997, 30 konsultiert werden
 OGS 1973, 5, OGS 1983, 71, OGS 1989, 111
@@ -1713,27 +1799,9 @@ Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
 kann unter OGS 1997, 30 kosultiert werden
 Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
 kann unter OGS 1997, 30 kosultiert werden
-31
-
-134.1
-Art. 87
-
-Inkrafttreten
-
-1
-
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 39) Art. 75
-bis 79 dieses Gesetzes bedürfen der Genehmigung des Bundes. 40)
-
-39)
-
-40)
-
-32
-
 Vom Regierungsrat auf den 15. Februar 1997, Art. 72 bis 74 auf den 1. April 1997,
 in Kraft gesetzt
-Vom Eidgenössischen Justiz- und Polizeidepartement am 28. Januar 1997 genehmigt
+Vom Eidgenössischen Justiz- und Polizeidepartement am 28. Januar 1997 geneh-
 
 134.1
 Informationen zum Erlass
@@ -1767,9 +1835,26 @@ Abs. 3, Art. 24 und Art. 26a in Kraft seit 1. Juli 2010 (OGS 2010, 33 Ziff. I.
 - Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen
 Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS
 2012, 29 Anhang Ziff. II.2.),
-- Ausführungsbestimmungen zur Ergänzung des Gesetzes über die Justizreform (Übergangsrechtliche Anpassung von Erlassen) vom 4. Dezember 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 75)
-
+- Ausführungsbestimmungen zur Ergänzung des Gesetzes über die Justizreform (Übergangsrechtliche Anpassung von Erlassen) vom 4. Dezember 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 75),
+- das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats
+und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23.
+Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015
+migt
 33
+
+134.1
+(OGS 2014, 52 und 2015, 3),
+- das Gesetz über die Anpassungen im Anschluss an die Evaluation der
+Justizreform (Bereinigungen), Botschaft und Vorlage des Regierungsrats
+und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23.
+Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015
+(OGS 2014, 55 und 2015, 5)
+- Gesetz über die Anpassungen im Anschluss an die Evaluation der Justizreform (Rechtspflegebehörden) vom 4. Dezember 2014, Botschaft und
+Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014,
+Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014
+(22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 54 und 2015, 6)
+
+34
 
 134.1
 
@@ -1978,8 +2063,7 @@ Art. 84a
 eingefügt
 
 OGS 2008, 98
-
-34
+35
 
 134.1
 
@@ -2202,7 +2286,8 @@ OGS 2010, 33
 OGS 2010, 33
 OGS 2010, 33
 OGS 2010, 33
-35
+
+36
 
 134.1
 
@@ -2425,8 +2510,7 @@ OGS 2010, 33
 OGS 2010, 33
 OGS 2010, 33
 OGS 2010, 33
-
-36
+37
 
 134.1
 
@@ -2645,7 +2729,7 @@ eingefügt
 
 OGS 2012, 75
 
-37
+38
 
 134.1
 
@@ -2676,20 +2760,298 @@ eingefügt
 OGS 2012, 75
 
 04.12.2012
+04.12.2014
+04.12.2014
+04.12.2014
 
 01.01.2013
+01.03.2015
+01.03.2015
+01.03.2015
+
+eingefügt
+geändert
+geändert
+geändert
+
+OGS 2012, 75
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+
+04.12.2014
+
+01.03.2015
+
+aufgehoben
+
+OGS 2014, 52
+
+04.12.2014
+04.12.2014
+04.12.2014
+
+01.03.2015
+01.03.2015
+01.03.2015
+
+geändert
+geändert
+geändert
+
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+
+04.12.2014
+
+01.03.2015
+
+geändert
+
+OGS 2014, 52
+
+04.12.2014
+
+01.03.2015
+
+geändert
+
+OGS 2014, 52
+
+04.12.2014
+04.12.2014
+
+01.03.2015
+01.03.2015
+
+geändert
+geändert
+
+OGS 2014, 52
+OGS 2014, 52
+
+04.12.2014
+
+01.03.2015
+
+geändert
+
+OGS 2014, 52
+
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+
+04.12.2014
+
+01.03.2015
+
+eingefügt
+
+OGS 2014, 52
+
+04.12.2014
+
+01.03.2015
+
+eingefügt
+
+OGS 2014, 52
+
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
 
 Art. 35 Abs. 1,
 b.
 Art. 35 Abs. 1,
 c.
 Art. 84b
+Art. 10 Abs. 1
+Art. 12a Abs. 1
+Art. 18 Abs. 1,
+c.
+Art. 18 Abs. 1,
+d.
+Art. 27 Abs. 1
+Art. 27 Abs. 3
+Art. 34 Abs. 1,
+e.
+Art. 34 Abs. 1,
+f.
+Art. 34 Abs. 1,
+h.
+Art. 34 Abs. 1, i.
+Art. 35 Abs. 1,
+b.
+Art. 35 Abs. 1,
+c.
+Art. 35 Abs. 4, i.
+Art. 44a Abs. 5
+Art. 44a Abs. 6
+Art. 48 Abs. 1
+Art. 48 Abs. 1,
+a.
+Art. 48 Abs. 1,
+b.
+Art. 48 Abs. 1,
+c.
+Art. 56a
+Art. 57
+Art. 57 Abs. 1
+Art. 57a Abs. 1
+Art. 57a Abs. 2
+Art. 57b
+Art. 58
+Art. 59
 
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+Titel geändert
 
-OGS 2012, 75
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+39
 
-38
+134.1
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+
+Art. 60a Abs. 1
+Art. 60c Abs. 3
+Art. 60d
+Art. 60d Abs. 1
+Art. 60d Abs. 2
+Art. 60d Abs. 3
+Art. 60d Abs. 4
+Art. 82 Abs. 1
+Art. 82 Abs. 2
+Art. 82 Abs. 3
+Art. 82 Abs. 4
+Art. 82a Abs. 1
+Art. 84b
+Art. 10a
+Art. 74a Abs. 1
+
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 54
+OGS 2014, 55
+
+40
 
 134.1
 
@@ -2718,11 +3080,14 @@ Art. 6
 Art. 7
 Art. 8
 Art. 9
+Art. 10 Abs. 1
 Art. 10 Abs. 2
 Art. 10 Abs. 3
+Art. 10a
 Art. 11
 Art. 12
 Art. 12a
+Art. 12a Abs. 1
 Titel 1.2.
 Art. 13 Abs. 3
 Art. 13 Abs. 4
@@ -2736,12 +3101,8 @@ Art. 17
 Art. 18
 Art. 18 Abs. 1,
 a.
-Titel 1.3.
-Art. 19
-Art. 19
-Art. 19a
-Art. 19b
-Art. 19c
+Art. 18 Abs. 1,
+c.
 
 22.09.1996
 21.05.2010
@@ -2757,11 +3118,14 @@ Art. 19c
 21.05.2010
 21.05.2010
 21.05.2010
+04.12.2014
 21.05.2010
 21.05.2010
+04.12.2014
 21.05.2010
 21.05.2010
 15.10.1999
+04.12.2014
 21.05.2010
 21.05.2010
 24.05.2002
@@ -2783,11 +3147,14 @@ Art. 19c
 01.01.2011
 01.01.2011
 01.01.2011
+01.03.2015
 01.01.2011
 01.07.2010
+01.03.2015
 01.01.2011
 01.01.2011
 01.01.2000
+01.03.2015
 01.01.2011
 01.01.2011
 01.07.2002
@@ -2811,9 +3178,12 @@ totalrevidiert
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
 totalrevidiert
 aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -2835,11 +3205,14 @@ OGS 2010, 33
 OGS 2010, 33
 OGS 2010, 33
 OGS 2010, 33
+OGS 2014, 52
 OGS 2010, 33
 OGS 2010, 33
+OGS 2014, 54
 OGS 2010, 33
 OGS 2010, 33
 OGS 1999, 101
+OGS 2014, 52
 OGS 2010, 33
 OGS 2010, 33
 OGS 2002, 18
@@ -2871,480 +3244,14 @@ OGS 2010, 33
 OGS 2010, 33
 OGS 2010, 33
 
-21.05.2010
-14.10.2005
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
+04.12.2014
 
-01.01.2011
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
+01.03.2015
 
 geändert
-totalrevidiert
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
 
-OGS 2010, 33
-OGS 2005, 61
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-39
+OGS 2014, 52
 
-134.1
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Art. 19d
-Art. 19e
-Art. 19f
-Art. 19g
-Art. 21 Abs. 4
-Art. 23
-Art. 23a
-Art. 24
-Art. 25
-Art. 26
-Art. 26a
-Art. 28 Abs. 2
-Art. 28 Abs. 2
-Art. 29
-Art. 30
-Art. 31
-Art. 32
-Art. 33
-Art. 33 Abs. 2,
-h.
-Art. 34
-Art. 34
-Art. 34
-Art. 34 Abs. 1,
-h.
-Art. 34 Abs. 1, i.
-Art. 35
-Art. 35
-Art. 35 Abs. 1,
-b.
-Art. 35 Abs. 1,
-c.
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 41
-Art. 42
-Titel 3.2.
-Art. 43a
-Art. 44
-
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-15.03.2007
-24.05.2002
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-15.10.1999
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.04.2005
-21.05.2010
-15.10.1999
-
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.08.2007
-01.07.2002
-01.01.2011
-01.07.2010
-01.01.2011
-01.01.2011
-01.07.2010
-01.01.2000
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.07.2005
-01.01.2011
-01.01.2000
-
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-eingefügt
-totalrevidiert
-aufgehoben
-totalrevidiert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-eingefügt
-
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2007, 13
-OGS 2002, 15
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 1999, 101
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2005, 29
-OGS 2010, 33
-OGS 1999, 101
-
-15.10.1999
-15.03.2007
-21.05.2010
-04.12.2012
-
-01.01.2000
-01.08.2007
-01.01.2011
-01.01.2013
-
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-
-OGS 1999, 101
-OGS 2007, 13
-OGS 2010, 33
-OGS 2012, 75
-
-04.12.2012
-15.10.1999
-21.05.2010
-04.12.2012
-
-01.01.2013
-01.01.2000
-01.01.2011
-01.01.2013
-
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-
-OGS 2012, 75
-OGS 1999, 101
-OGS 2010, 33
-OGS 2012, 75
-
-04.12.2012
-
-01.01.2013
-
-eingefügt
-
-OGS 2012, 75
-
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
-geändert
-eingefügt
-totalrevidiert
-
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-
-40
-
-134.1
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Art. 44a
-Art. 44b
-Art. 44c
-Art. 44d
-Art. 45
-Art. 45 Abs. 2
-Art. 46
-Art. 47
-Art. 48
-Art. 48
-Art. 49
-Art. 50
-Art. 51
-Art. 52
-Art. 53
-Titel 3.3.
-Art. 54
-Art. 55
-Art. 55
-Art. 55
-Art. 56
-Art. 56 Abs. 1
-Art. 56 Abs. 3
-Art. 57
-Art. 57a
-Art. 58
-Art. 58
-Art. 59
-Art. 60
-Titel 3.4.
-Art. 60a
-Art. 60b
-Art. 60c
-Art. 60d
-Art. 60e
-Art. 60e Abs. 2,
-c.
-Art. 60e Abs. 4
-Titel 3.5.
-Art. 60f
-Art. 60g
-
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-14.10.2005
-21.05.2010
-21.05.2010
-14.10.2005
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-28.11.2002
-28.11.2002
-14.10.2005
-21.05.2010
-28.11.2002
-21.05.2010
-21.05.2010
-28.11.2002
-21.05.2010
-14.10.2005
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-03.05.2012
-
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2003
-01.01.2003
-01.01.2007
-01.01.2011
-01.01.2003
-01.01.2011
-01.01.2011
-01.01.2003
-01.01.2011
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2013
-
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-totalrevidiert
-aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
-Titel geändert
-aufgehoben
-totalrevidiert
-aufgehoben
-geändert
-aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
-Titel geändert
-geändert
-aufgehoben
-totalrevidiert
-eingefügt
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2005, 61
-OGS 2010, 33
-OGS 2010, 33
-OGS 2005, 61
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2002, 63
-OGS 2002, 63
-OGS 2005, 61
-OGS 2010, 33
-OGS 2002, 63
-OGS 2010, 33
-OGS 2010, 33
-OGS 2002, 63
-OGS 2010, 33
-OGS 2005, 61
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2012, 29
-
-03.05.2012
-21.05.2010
-21.05.2010
-21.05.2010
-
-01.01.2013
-01.01.2011
-01.01.2011
-01.01.2011
-
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-OGS 2012, 29
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
 41
 
 134.1
@@ -3359,6 +3266,678 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 18 Abs. 1,
+d.
+Titel 1.3.
+Art. 19
+Art. 19
+Art. 19a
+Art. 19b
+Art. 19c
+Art. 19d
+Art. 19e
+Art. 19f
+Art. 19g
+Art. 21 Abs. 4
+Art. 23
+Art. 23a
+Art. 24
+Art. 25
+Art. 26
+Art. 26a
+Art. 27 Abs. 1
+Art. 27 Abs. 3
+Art. 28 Abs. 2
+Art. 28 Abs. 2
+Art. 29
+Art. 30
+Art. 31
+Art. 32
+Art. 33
+Art. 33 Abs. 2,
+h.
+Art. 34
+Art. 34
+Art. 34
+Art. 34 Abs. 1,
+e.
+Art. 34 Abs. 1,
+f.
+Art. 34 Abs. 1,
+h.
+Art. 34 Abs. 1,
+h.
+
+04.12.2014
+
+01.03.2015
+
+aufgehoben
+
+OGS 2014, 52
+
+21.05.2010
+14.10.2005
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+15.03.2007
+24.05.2002
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+04.12.2014
+04.12.2014
+15.10.1999
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+21.04.2005
+21.05.2010
+15.10.1999
+
+01.01.2011
+01.01.2007
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.08.2007
+01.07.2002
+01.01.2011
+01.07.2010
+01.01.2011
+01.01.2011
+01.07.2010
+01.03.2015
+01.03.2015
+01.01.2000
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.07.2005
+01.01.2011
+01.01.2000
+
+geändert
+totalrevidiert
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+totalrevidiert
+aufgehoben
+totalrevidiert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+aufgehoben
+eingefügt
+
+OGS 2010, 33
+OGS 2005, 61
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2007, 13
+OGS 2002, 15
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2014, 52
+OGS 2014, 52
+OGS 1999, 101
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2005, 29
+OGS 2010, 33
+OGS 1999, 101
+
+15.10.1999
+15.03.2007
+21.05.2010
+04.12.2014
+
+01.01.2000
+01.08.2007
+01.01.2011
+01.03.2015
+
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+
+OGS 1999, 101
+OGS 2007, 13
+OGS 2010, 33
+OGS 2014, 52
+
+04.12.2014
+
+01.03.2015
+
+geändert
+
+OGS 2014, 52
+
+04.12.2012
+
+01.01.2013
+
+geändert
+
+OGS 2012, 75
+
+04.12.2014
+
+01.03.2015
+
+geändert
+
+OGS 2014, 52
+
+42
+
+134.1
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 34 Abs. 1, i.
+Art. 34 Abs. 1, i.
+Art. 35
+Art. 35
+Art. 35 Abs. 1,
+b.
+Art. 35 Abs. 1,
+b.
+Art. 35 Abs. 1,
+c.
+Art. 35 Abs. 1,
+c.
+Art. 35 Abs. 4, i.
+Art. 36
+Art. 37
+Art. 38
+Art. 39
+Art. 41
+Art. 42
+Titel 3.2.
+Art. 43a
+Art. 44
+Art. 44a
+Art. 44a Abs. 5
+Art. 44a Abs. 6
+Art. 44b
+Art. 44c
+Art. 44d
+Art. 45
+Art. 45 Abs. 2
+Art. 46
+Art. 47
+Art. 48
+Art. 48
+Art. 48 Abs. 1
+Art. 48 Abs. 1,
+a.
+Art. 48 Abs. 1,
+b.
+Art. 48 Abs. 1,
+c.
+Art. 49
+
+04.12.2012
+04.12.2014
+15.10.1999
+21.05.2010
+04.12.2012
+
+01.01.2013
+01.03.2015
+01.01.2000
+01.01.2011
+01.01.2013
+
+eingefügt
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+
+OGS 2012, 75
+OGS 2014, 52
+OGS 1999, 101
+OGS 2010, 33
+OGS 2012, 75
+
+04.12.2014
+
+01.03.2015
+
+geändert
+
+OGS 2014, 52
+
+04.12.2012
+
+01.01.2013
+
+eingefügt
+
+OGS 2012, 75
+
+04.12.2014
+
+01.03.2015
+
+geändert
+
+OGS 2014, 52
+
+04.12.2014
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+04.12.2014
+04.12.2014
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+14.10.2005
+21.05.2010
+21.05.2010
+14.10.2005
+21.05.2010
+04.12.2014
+04.12.2014
+
+01.03.2015
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.03.2015
+01.03.2015
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2007
+01.01.2011
+01.01.2011
+01.01.2007
+01.01.2011
+01.03.2015
+01.03.2015
+
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+aufgehoben
+totalrevidiert
+aufgehoben
+geändert
+eingefügt
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+totalrevidiert
+aufgehoben
+totalrevidiert
+totalrevidiert
+geändert
+eingefügt
+
+OGS 2014, 52
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2014, 52
+OGS 2014, 52
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2005, 61
+OGS 2010, 33
+OGS 2010, 33
+OGS 2005, 61
+OGS 2010, 33
+OGS 2014, 52
+OGS 2014, 52
+
+04.12.2014
+
+01.03.2015
+
+eingefügt
+
+OGS 2014, 52
+
+04.12.2014
+
+01.03.2015
+
+eingefügt
+
+OGS 2014, 52
+
+21.05.2010
+
+01.01.2011
+
+totalrevidiert
+
+OGS 2010, 33
+43
+
+134.1
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 50
+Art. 51
+Art. 52
+Art. 53
+Titel 3.3.
+Art. 54
+Art. 55
+Art. 55
+Art. 55
+Art. 56
+Art. 56 Abs. 1
+Art. 56 Abs. 3
+Art. 56a
+Art. 57
+Art. 57
+Art. 57 Abs. 1
+Art. 57a
+Art. 57a Abs. 1
+Art. 57a Abs. 2
+Art. 57b
+Art. 58
+Art. 58
+Art. 58
+Art. 59
+Art. 59
+Art. 60
+Titel 3.4.
+Art. 60a
+Art. 60a Abs. 1
+Art. 60b
+Art. 60c
+Art. 60c Abs. 3
+Art. 60d
+Art. 60d
+Art. 60d Abs. 1
+Art. 60d Abs. 2
+Art. 60d Abs. 3
+Art. 60d Abs. 4
+Art. 60e
+Art. 60e Abs. 2,
+c.
+
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+28.11.2002
+28.11.2002
+14.10.2005
+21.05.2010
+28.11.2002
+21.05.2010
+21.05.2010
+04.12.2014
+28.11.2002
+04.12.2014
+04.12.2014
+21.05.2010
+04.12.2014
+04.12.2014
+04.12.2014
+14.10.2005
+21.05.2010
+04.12.2014
+21.05.2010
+04.12.2014
+21.05.2010
+21.05.2010
+21.05.2010
+04.12.2014
+21.05.2010
+21.05.2010
+04.12.2014
+21.05.2010
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+21.05.2010
+03.05.2012
+
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2003
+01.01.2003
+01.01.2007
+01.01.2011
+01.01.2003
+01.01.2011
+01.01.2011
+01.03.2015
+01.01.2003
+01.03.2015
+01.03.2015
+01.01.2011
+01.03.2015
+01.03.2015
+01.03.2015
+01.01.2007
+01.01.2011
+01.03.2015
+01.01.2011
+01.03.2015
+01.01.2011
+01.01.2011
+01.01.2011
+01.03.2015
+01.01.2011
+01.01.2011
+01.03.2015
+01.01.2011
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.01.2011
+01.01.2013
+
+Titel geändert
+aufgehoben
+totalrevidiert
+aufgehoben
+geändert
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+totalrevidiert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+Titel geändert
+totalrevidiert
+Titel geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2002, 63
+OGS 2002, 63
+OGS 2005, 61
+OGS 2010, 33
+OGS 2002, 63
+OGS 2010, 33
+OGS 2010, 33
+OGS 2014, 52
+OGS 2002, 63
+OGS 2014, 52
+OGS 2014, 52
+OGS 2010, 33
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2005, 61
+OGS 2010, 33
+OGS 2014, 52
+OGS 2010, 33
+OGS 2014, 52
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2014, 52
+OGS 2010, 33
+OGS 2010, 33
+OGS 2014, 52
+OGS 2010, 33
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2010, 33
+OGS 2012, 29
+
+44
+
+134.1
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 60e Abs. 4
+Titel 3.5.
+Art. 60f
+Art. 60g
 Art. 60h
 Art. 60i
 Art. 61
@@ -3385,6 +3964,7 @@ Art. 73
 Art. 74
 Art. 74a
 Art. 74a
+Art. 74a Abs. 1
 Art. 74b
 Art. 74b
 Art. 74c
@@ -3395,12 +3975,11 @@ Art. 76
 Art. 76
 Art. 76a
 Art. 77
-Art. 78
-Art. 79
-Art. 80
-Art. 81
-Art. 82 Abs. 1
 
+03.05.2012
+21.05.2010
+21.05.2010
+21.05.2010
 21.05.2010
 21.05.2010
 21.05.2010
@@ -3410,6 +3989,10 @@ Art. 82 Abs. 1
 21.05.2010
 25.11.2008
 
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -3419,6 +4002,10 @@ Art. 82 Abs. 1
 01.01.2011
 01.01.2009
 
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 totalrevidiert
@@ -3428,6 +4015,10 @@ totalrevidiert
 totalrevidiert
 geändert
 
+OGS 2012, 29
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
 OGS 2010, 33
 OGS 2010, 33
 OGS 2010, 33
@@ -3472,6 +4063,7 @@ OGS 2010, 33
 21.05.2010
 25.05.2010
 03.05.2012
+04.12.2014
 25.05.2010
 03.05.2012
 21.05.2010
@@ -3482,11 +4074,6 @@ OGS 2010, 33
 21.05.2010
 21.05.2010
 21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-15.03.2007
 
 01.08.2007
 01.01.2011
@@ -3499,6 +4086,7 @@ OGS 2010, 33
 01.01.2011
 01.01.2011
 01.01.2013
+01.03.2015
 01.01.2011
 01.01.2013
 01.01.2011
@@ -3509,11 +4097,6 @@ OGS 2010, 33
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.08.2007
 
 eingefügt
 totalrevidiert
@@ -3526,21 +4109,17 @@ aufgehoben
 aufgehoben
 eingefügt
 totalrevidiert
-eingefügt
-totalrevidiert
-eingefügt
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-eingefügt
-totalrevidiert
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
 geändert
+eingefügt
+totalrevidiert
+eingefügt
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+eingefügt
+totalrevidiert
 
 OGS 2007, 13
 OGS 2010, 33
@@ -3553,6 +4132,7 @@ OGS 2010, 33
 OGS 2010, 33
 OGS 2010, 33
 OGS 2012, 29
+OGS 2014, 55
 OGS 2010, 33
 OGS 2012, 29
 OGS 2010, 33
@@ -3563,13 +4143,7 @@ OGS 2007, 13
 OGS 2010, 33
 OGS 2010, 33
 OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2007, 13
-
-42
+45
 
 134.1
 
@@ -3583,29 +4157,84 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 78
+Art. 79
+Art. 80
+Art. 81
+Art. 82 Abs. 1
+Art. 82 Abs. 1
+Art. 82 Abs. 2
+Art. 82 Abs. 3
+Art. 82 Abs. 4
 Art. 82a
+Art. 82a Abs. 1
 Art. 84a
 Art. 84a
 Art. 84b
+Art. 84b
 
 21.05.2010
+21.05.2010
+21.05.2010
+21.05.2010
+15.03.2007
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+21.05.2010
+04.12.2014
 25.11.2008
 21.05.2010
 04.12.2012
+04.12.2014
 
 01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.08.2007
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.01.2011
+01.03.2015
 01.01.2009
 01.01.2011
 01.01.2013
+01.03.2015
 
+totalrevidiert
+aufgehoben
+totalrevidiert
+aufgehoben
+geändert
+geändert
+geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 totalrevidiert
 eingefügt
+aufgehoben
 
 OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2010, 33
+OGS 2007, 13
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2010, 33
+OGS 2014, 52
 OGS 2008, 98
 OGS 2010, 33
 OGS 2012, 75
+OGS 2014, 52
 
-43
+46
