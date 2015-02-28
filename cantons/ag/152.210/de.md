@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.210"
 title: "Dekret über die Geschäftsführung des Grossen Rates"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.210/versions/1893/show_as_json"
+version: "2015-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.210/versions/2069/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1222"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Geschäftsführung des Grossen Rates
 
 (Geschäftsordnung, GO)
 
-Vom 04.06.1991 (Stand 01.01.2014)
+Vom 04.06.1991 (Stand 01.03.2015)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -53,7 +53,7 @@ beschliesst:
 - b) er legt nach Absprache mit dem Regierungsrat und auf Grund der Vorgaben des Büros die Traktandenliste fest;
 - c) er sorgt für eine beförderliche Abwicklung der Geschäfte;
 - d) er kann einem Redner das Wort entziehen, wenn sich dieser nicht an den Gegenstand der Beratung hält oder ausfällige Bemerkungen macht und eine Mahnung erfolglos bleibt;
-- e) \* er lässt den Ratsmitgliedern vierteljährlich zu Beginn des neuen Quartals ein Verzeichnis aller hängigen Geschäfte und ein Verzeichnis der eingereichten Volksinitiativen zustellen;
+- e) \* er bringt den Ratsmitgliedern vierteljährlich zu Beginn des neuen Quartals ein Verzeichnis aller hängigen Geschäfte und ein Verzeichnis der eingereichten Volksinitiativen zur Kenntnis;
 - e<sup>bis</sup>) \* er lässt dem Büro und den Kommissionspräsidien zu Beginn des neuen Quartals die Quartalsplanung der Sachgeschäfte zukommen und zeigt damit die gewünschten Endtermine der Behandlung sowie allfällige Abhängigkeiten auf;
 - f) er unterzeichnet, zusammen mit dem Protokollführer, die vom Rat ausgehenden Erlasse und Ausfertigungen (Protokollauszüge, Urkunden, Schreiben usw.);
 - g) er führt die Aufsicht über das Protokoll und über die Aktenaufbewahrung;
@@ -62,7 +62,8 @@ beschliesst:
 - k) \* er kann Bild- und Tonaufnahmen fallweise untersagen und orientiert darüber den Grossen Rat;
 - l) er vertritt den Grossen Rat nach aussen;
 - m) \* er regelt die Arbeitsteilung mit seinen Vizepräsidenten von Fall zu Fall;
-- n) \* er entscheidet in dringenden Fällen anstelle des Büros über die Gesuche betreffend Einholung von Rechtsauskünften beim Rechtsdienst des Regierungsrates.
+- n) \* er entscheidet in dringenden Fällen anstelle des Büros über die Gesuche betreffend Einholung von Rechtsauskünften beim Rechtsdienst des Regierungsrates;
+- o) \* er bestellt das Wahlbüro zur Durchführung von Wahlen.
 
 ## 2.2. Das Büro
 
@@ -73,6 +74,8 @@ beschliesst:
 <sup>2</sup> Der Präsident oder einer der beiden Vizepräsidenten führt den Vorsitz, stimmt mit und fällt bei Gleichheit der Stimmen den Stichentscheid.
 
 <sup>3</sup> Die Mitglieder des Büros sind zur Stimmabgabe verpflichtet. Die Abstimmung erfolgt offen.
+
+<sup>4</sup> Dem Präsidenten und den beiden Vizepräsidenten kommt je eine Stimme zu. Vertretern von Fraktionen mit weniger als 14 Mitgliedern kommt ebenfalls eine Stimme zu. Pro 14 Mitglieder einer Fraktion erhalten die entsprechenden Fraktionsvertreter eine zusätzliche Stimme. \*
 
 ###### § 6 Zuständigkeiten
 
@@ -85,7 +88,7 @@ beschliesst:
 - e) \* es plant und budgetiert im Rahmen der Vorgaben aus dem parlamentarischen Aufgabenbereich die im Anhang 1 der Geschäftsordnung festgelegte Produktegruppe;
 - f) es wählt den Ratssekretär und erlässt sein Pflichtenheft;
 - g) es legt den Sitzungskalender im Einvernehmen mit dem Regierungsrat fest;
-- h) es bestellt das Wahlbüro zur Durchführung von Wahlen;
+- h) \* …
 - i) \* es prüft das Ratsprotokoll und beschliesst über Berichtigungsanträge von Rednern;
 - k) es setzt die Entschädigung an die Kommissionsberichterstatter und an andere Referenten im Grossen Rat und in den Kommissionen fest;
 - l) es entscheidet über Begehren an den Regierungsrat zur Erstattung von Gutachten durch bestimmte Amtsstellen;
@@ -94,7 +97,10 @@ beschliesst:
 - o) \* es berät entsprechend dem Beschluss des Grossen Rates Anträge auf Direktbeschluss vor;
 - p) \* es koordiniert die Umsetzung der Geschäftsplanung mit den Kommissionspräsidenten;
 - q) \* es legt die Sitzungsdaten auf Grund der Geschäftsplanung für das ganze Jahr zum Voraus fest;
-- r) \* es weist Geschäfte im Bereich der Aussenbeziehungen der zuständigen Fachkommission zu. Diese übermittelt eine allfällige Stellungnahme dem Büro zuhanden des Regierungsrates.
+- r) \* es weist Geschäfte im Bereich der Aussenbeziehungen der zuständigen Fachkommission zu. Diese übermittelt eine allfällige Stellungnahme dem Büro zuhanden des Regierungsrates;
+- s) \* es wählt die Mitglieder des Grossen Rates, die in interparlamentarische Geschäftsprüfungskommissionen gemäss interkantonalen Vereinbarungen Einsitz nehmen;
+- t) \* es bereitet die durch den Grossen Rat vorzunehmenden Wahlen vor;
+- u) \* es entscheidet über die Form der Einsichtnahme in die Kommissionsprotokolle.
 
 ###### § 7 \* Abstimmungen
 
@@ -120,11 +126,7 @@ beschliesst:
 
 <sup>4</sup> Hält eine Fraktion an einer vom Büro abgelehnten Kandidatur fest, sind die Wahlvorschläge des Büros und der Fraktion dem Rat zum Entscheid zu unterbreiten.
 
-###### § 9 \* Beschränkung der Zugehörigkeit
-
-<sup>1</sup> Kein Ratsmitglied darf einer Kommission als Vollmitglied ununterbrochen länger als acht Jahre angehören, es sei denn, es werde für die anschliessenden Jahre zum Kommissionspräsidenten gewählt.
-
-<sup>2</sup> Scheidet ein Mitglied des Rates aus einer ständigen Kommission aus, ist es für die gleiche Kommission während vier Jahren als Vollmitglied nicht wählbar.
+###### § 9 \* …
 
 ###### § 10 Aufgabe der Kommissionen
 
@@ -134,7 +136,7 @@ beschliesst:
 
 <sup>1</sup> Kommissionsbeschlüsse auf Grund delegierter Entscheidungsbefugnisse sind dem Ratspräsidenten bekannt zu geben, sobald sie gefasst sind.
 
-<sup>2</sup> Der Ratspräsident traktandiert die Geschäfte auf eine der nächsten Sitzungen und gibt in der Einladung bekannt, dass das Kommissionsprotokoll und die Akten bei der Staatskanzlei zur Einsichtnahme aufliegen.
+<sup>2</sup> Der Ratspräsident traktandiert die Geschäfte auf eine der nächsten Sitzungen und gibt in der Einladung bekannt, dass das Kommissionsprotokoll und die Akten beim Parlamentsdienst zur Einsichtnahme aufliegen. \*
 
 <sup>3</sup> Das weitere Verfahren richtet sich sinngemäss nach § 8 Absatz 2 und 3.
 
@@ -153,6 +155,8 @@ beschliesst:
 <sup>1</sup> … \*
 
 <sup>2</sup> Die Kommissionen bestimmen die Ausführlichkeit des Protokolls selbst.
+
+<sup>2<sup>bis</sup></sup> Berichte und weitere Unterlagen, die den Kommissionen vorliegen, bilden Bestandteil des Protokolls. \*
 
 <sup>3</sup> Das Protokoll wird den Kommissions- und den Büromitgliedern, dem Ratssekretär sowie dem Regierungsrat und gegebenenfalls dem Obergericht zugestellt. Die übrigen Ratsmitglieder können in das Protokoll Einsicht nehmen. Das Amtsgeheimnis bleibt vorbehalten.
 
@@ -197,19 +201,19 @@ beschliesst:
 - 9. Geschäftsprüfungskommission;
 - 10. \* Einbürgerungskommission.
 
-<sup>2</sup> Der Rat legt zu Beginn jeder Amtsperiode auf Vorschlag des Büros die Zahl der Kommissionsmitglieder und ihrer Stellvertreter fest. Das Büro wählt daraufhin die Kommissionsmitglieder und ihre Stellvertreter.
+<sup>2</sup> Der Rat legt zu Beginn jeder Amtsperiode auf Vorschlag des Büros die Zahl der Kommissionsmitglieder fest. Das Büro wählt daraufhin die Kommissionsmitglieder. \*
 
 <sup>3</sup> Den Kommissionen sind ein oder mehrere Aufgabenbereiche zur laufenden Behandlung zu übertragen. Die Aufgabenbereiche und die jeweils verantwortliche Kommission sind in Anhang 1 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (DAF) vom 5. Juni 2012[^4] festgelegt. \*
 
 <sup>4</sup> Die Aufgaben der Geschäftsprüfungskommission werden durch das Büro bestimmt. \*
 
-###### § 18 \* Grundsätze der Zuständigkeit
+###### § 18 \* Grundsätze der Zuständigkeit, Mitberichte \*
 
 <sup>1</sup> Die Kommissionen sind in ihren Aufgabenbereichen zuständig für die Beurteilung der ihnen vom Büro zugewiesenen Vorlagen unter sachlichen und finanziellen Gesichtspunkten sowie für die Oberaufsicht. Das Büro legt die Zuständigkeiten und Aufgaben in einem Reglement fest. Vor dem Beschluss holt es eine Stellungnahme des Regierungsrates ein.
 
 <sup>2</sup> Bei Vorlagen, welche die Aufgabenbereiche mehrerer Kommissionen betreffen, legt das Büro mit der Zuweisung fest, welche Kommission federführend ist.
 
-<sup>3</sup> Die Beratungsergebnisse der übrigen betroffenen Kommissionen werden in den Bericht der federführenden Kommission an den Grossen Rat aufgenommen.
+<sup>3</sup> Die Mitberichte der übrigen betroffenen Kommissionen werden in den Bericht der federführenden Kommission an den Grossen Rat aufgenommen. \*
 
 <sup>4</sup> Der Präsident der federführenden Kommission regelt die Einzelheiten der Koordination.
 
@@ -339,7 +343,7 @@ beschliesst:
 <sup>1</sup> Zu den Aufgaben des Parlamentsdienstes zu Gunsten des Grossen Rates gehören insbesondere:
 
 - a) Vorbereitung der Sitzungen des Büros und der Präsidentenkonferenz;
-- b) Vorbereitung und Durchführung der Sessionen;
+- b) \* Vorbereitung und Organisation der Sitzungen und Sessionen;
 - c) Unterstützung des Ratspräsidiums;
 - d) Unterstützung der Kommissionspräsidien;
 - e) Protokollführung in den Kommissionen, im Plenum und in den übrigen Organen des Grossen Rates;
@@ -384,7 +388,7 @@ beschliesst:
 
 ###### § 43 Eingang neuer Geschäfte
 
-<sup>1</sup> Zu Beginn jeder Sitzung wird für die Ratsmitglieder eine Liste mit den neu eingegangenen Vorlagen aufgelegt.
+<sup>1</sup> Die Ratsmitglieder werden über die neu eingegangenen Vorlagen und Vorstösse laufend in Kenntnis gesetzt. \*
 
 ###### § 43a \* Verordnungen zum Bundesrecht
 
@@ -460,7 +464,7 @@ beschliesst:
 
 <sup>1</sup> Die Vorlagen sind allen Ratsmitgliedern mit den dazugehörenden Unterlagen in der Regel 7 Tage vor der Kommissionsberatung zuzustellen.
 
-<sup>2</sup> Abänderungsanträge der Kommissionen sollen in der Regel 17 Tage vor der Plenumsberatung im Besitz der Ratsmitglieder sein.
+<sup>2</sup> Abänderungsanträge der Kommissionen und der Komissionsminderheiten sollen in der Regel 17 Tage vor der Plenumsberatung im Besitz der Ratsmitglieder sein. \*
 
 ###### § 54 Anträge
 
@@ -542,9 +546,11 @@ beschliesst:
 
 <sup>1</sup> Der Grosse Rat kann stille Wahlen beschliessen, wenn die Anzahl der Kandidaten die Anzahl der zu besetzenden Funktionen nicht übersteigt.
 
+<sup>2</sup> Verlangt ein Ratsmitglied die Durchführung von Wahlen mit Wahlzetteln, sind stille Wahlen nicht zulässig. \*
+
 ###### § 63 Wahlbüro
 
-<sup>1</sup> Der Präsident gibt den Ratsmitgliedern das vom Büro bestellte Wahlbüro bekannt.
+<sup>1</sup> Der Präsident gibt den Ratsmitgliedern das vom Präsidium bestellte Wahlbüro bekannt. \*
 
 ###### § 64 Stimmengleichheit
 
@@ -620,7 +626,7 @@ beschliesst:
 
 ###### § 74 Dringliche Behandlung
 
-<sup>1</sup> Bei der Einreichung einer Motion, eines Postulates, eines Auftrags oder einer Interpellation kann eine dringliche Behandlung beantragt werden. \*
+<sup>1</sup> Bei der Einreichung einer Motion, eines Postulates oder einer Interpellation kann eine dringliche Behandlung beantragt werden. \*
 
 <sup>2</sup> Der Grosse Rat stimmt in der gleichen Sitzung über diesen Antrag ab. Die Annahme erfordert eine Mehrheit von zwei Dritteln der anwesenden Ratsmitglieder.
 
@@ -660,11 +666,11 @@ beschliesst:
 
 <sup>1</sup> Der Grosse Rat berät den Entwurf und die Anträge der Kommission im gleichen Verfahren wie einen vom Regierungsrat vorgelegten Entwurf.
 
-### 4.3.4. Motionen, Postulate und Aufträge \*
+### 4.3.4. Motionen und Postulate \*
 
 ###### § 80 Behandlung
 
-<sup>1</sup> Der Regierungsrat kann bei Motionen, Postulaten und Aufträgen, die er entgegennehmen will, eine kurze Erklärung abgeben. \*
+<sup>1</sup> Der Regierungsrat kann bei Motionen und Postulaten, die er entgegennehmen will, eine kurze Erklärung abgeben. \*
 
 <sup>2</sup> Eine Diskussion findet nur statt, wenn der Regierungsrat den Vorstoss oder dessen Form bekämpft, ein Gegenantrag gestellt wird oder der Grosse Rat Diskussion beschliesst. \*
 
@@ -676,15 +682,11 @@ beschliesst:
 
 <sup>1</sup> Der Rat kann auf Antrag des Regierungsrates oder eines Mitgliedes des Grossen Rates mit Zustimmung des Motionärs eine Motion als Postulat überweisen.
 
-###### § 82a \* Behandlung und Änderung von Aufträgen
-
-<sup>1</sup> Der Regierungsrat bezeichnet in seiner Stellungnahme zu Aufträgen gemäss § 48 Abs. 1 oder Abs. 2 GVG die massgeblichen rechtlichen Grundlagen und stellt gegebenenfalls einen Antrag auf Änderung des Auftragstextes.
-
-<sup>2</sup> Der Grosse Rat ändert einen Auftrag gemäss § 48 Abs. 2 GVG, der Weisungscharakter aufweist, auf Antrag des Regierungsrats in einen Auftrag zur Prüfung des Anliegens.
+###### § 82a \* …
 
 ###### § 83 Aufrechterhaltung, Abschreibung
 
-<sup>1</sup> Der Regierungsrat hat im Jahresbericht begründete Anträge zu stellen über die Aufrechterhaltung oder Abschreibung von überwiesenen Motionen, Postulaten und Aufträgen. \*
+<sup>1</sup> Der Regierungsrat hat im Jahresbericht begründete Anträge zu stellen über die Aufrechterhaltung oder Abschreibung von überwiesenen Motionen und Postulaten. \*
 
 ### 4.3.5. Interpellationen
 
@@ -750,11 +752,11 @@ beschliesst:
 
 ###### § 92 \* Abänderung der Geschäftsordnung
 
-<sup>1</sup> Änderungen der Geschäftsordnung können mit einem Antrag auf Direktbeschluss verlangt oder auf Antrag des Büros beschlossen werden. Dem Regierungsrat ist Gelegenheit zur Stellungnahme zu geben.
+<sup>1</sup> Änderungen der Geschäftsordnung und von Anhang 1 DAF können mit einem Antrag auf Direktbeschluss verlangt oder auf Antrag des Büros beschlossen werden. Dem Regierungsrat ist Gelegenheit zur Stellungnahme zu geben. \*
 
 <sup>2</sup> Das Büro oder eine Kommission erstattet dem Rat Bericht und stellt Antrag.
 
-<sup>3</sup> Bei Änderungen der Steuerungsbereiche wird das im Zeitpunkt der Änderung laufende Rechnungsjahr nach bisherigem Recht abgeschlossen. \*
+<sup>3</sup> … \*
 
 ###### § 92a \* …
 
@@ -907,6 +909,33 @@ Bd. 13 S. 547
 | 12.03.2013 | 01.01.2014 | § 20 Abs. 2 | aufgehoben | 2013/7-05 |
 | 12.03.2013 | 01.01.2014 | § 20 Abs. 3 | geändert | 2013/7-05 |
 | 12.03.2013 | 01.01.2014 | § 20a | eingefügt | 2013/7-05 |
+| 26.08.2014 | 01.03.2015 | § 4 Abs. 1, lit. e) | geändert | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 4 Abs. 1, lit. n) | geändert | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 4 Abs. 1, lit. o) | eingefügt | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 5 Abs. 4 | eingefügt | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 6 Abs. 1, lit. h) | aufgehoben | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 6 Abs. 1, lit. r) | geändert | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 6 Abs. 1, lit. s) | eingefügt | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 6 Abs. 1, lit. t) | eingefügt | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 6 Abs. 1, lit. u) | eingefügt | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 9 | aufgehoben | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 11 Abs. 2 | geändert | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 13 Abs. 2<sup>bis</sup> | eingefügt | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 17 Abs. 2 | geändert | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 18 | Titel geändert | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 18 Abs. 3 | geändert | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 39 Abs. 1, lit. b) | geändert | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 43 Abs. 1 | geändert | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 53 Abs. 2 | geändert | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 62a Abs. 2 | eingefügt | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 63 Abs. 1 | geändert | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 74 Abs. 1 | geändert | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | Titel 4.3.4. | geändert | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 80 Abs. 1 | geändert | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 82a | aufgehoben | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 83 Abs. 1 | geändert | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 92 Abs. 1 | geändert | 2015/1-04 |
+| 26.08.2014 | 01.03.2015 | § 92 Abs. 3 | aufgehoben | 2015/1-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -917,29 +946,44 @@ Bd. 13 S. 547
 | Ingress | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
 | § 1 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
 | § 4 Abs. 1, lit. e) | 11.01.2005 | 01.05.2005 | geändert | 2005 S. 82 |
+| § 4 Abs. 1, lit. e) | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 4 Abs. 1, lit. e<sup>bis</sup>) | 11.01.2005 | 01.05.2005 | eingefügt | 2005 S. 82 |
 | § 4 Abs. 1, lit. h) | 11.01.2005 | 01.05.2005 | aufgehoben | 2005 S. 82 |
 | § 4 Abs. 1, lit. k) | 11.01.2005 | 01.05.2005 | geändert | 2005 S. 82 |
 | § 4 Abs. 1, lit. m) | 11.01.2005 | 01.04.2006 | eingefügt | 2005 S. 82 |
 | § 4 Abs. 1, lit. n) | 11.01.2005 | 01.05.2005 | eingefügt | 2005 S. 82 |
+| § 4 Abs. 1, lit. n) | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
+| § 4 Abs. 1, lit. o) | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
+| § 5 Abs. 4 | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
 | § 6 Abs. 1, lit. e) | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
+| § 6 Abs. 1, lit. h) | 26.08.2014 | 01.03.2015 | aufgehoben | 2015/1-04 |
 | § 6 Abs. 1, lit. i) | 18.03.1997 | 28.04.1997 | geändert | 1997 S. 83 |
 | § 6 Abs. 1, lit. o) | 18.03.1997 | 28.04.1997 | eingefügt | 1997 S. 83 |
 | § 6 Abs. 1, lit. p) | 11.01.2005 | 01.05.2005 | eingefügt | 2005 S. 82 |
 | § 6 Abs. 1, lit. q) | 11.01.2005 | 01.05.2005 | eingefügt | 2005 S. 82 |
 | § 6 Abs. 1, lit. r) | 11.01.2005 | 01.05.2005 | eingefügt | 2005 S. 82 |
+| § 6 Abs. 1, lit. r) | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
+| § 6 Abs. 1, lit. s) | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
+| § 6 Abs. 1, lit. t) | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
+| § 6 Abs. 1, lit. u) | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
 | § 7 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
 | § 9 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
+| § 9 | 26.08.2014 | 01.03.2015 | aufgehoben | 2015/1-04 |
+| § 11 Abs. 2 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 13 Abs. 1 | 11.01.2005 | 01.05.2005 | aufgehoben | 2005 S. 82 |
+| § 13 Abs. 2<sup>bis</sup> | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
 | § 15 Abs. 2 | 11.01.2005 | 01.05.2005 | eingefügt | 2005 S. 82 |
 | § 15 Abs. 3 | 11.01.2005 | 01.05.2005 | eingefügt | 2005 S. 82 |
 | § 15 Abs. 4 | 11.01.2005 | 01.05.2005 | eingefügt | 2005 S. 82 |
 | § 15 Abs. 5 | 11.01.2005 | 01.05.2005 | eingefügt | 2005 S. 82 |
 | § 17 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
 | § 17 Abs. 1, lit. 10. | 08.05.2012 | 01.04.2013 | eingefügt | 2013/1-08 |
+| § 17 Abs. 2 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 17 Abs. 3 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-12 |
 | § 17 Abs. 4 | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 82 |
 | § 18 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 82 |
+| § 18 | 26.08.2014 | 01.03.2015 | Titel geändert | 2015/1-04 |
+| § 18 Abs. 3 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 19 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
 | § 19 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
 | § 19 Abs. 3 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
@@ -978,10 +1022,12 @@ Bd. 13 S. 547
 | § 37 Abs. 1 | 11.01.2005 | 01.05.2005 | aufgehoben | 2005 S. 82 |
 | § 38 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
 | § 39 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 82 |
+| § 39 Abs. 1, lit. b) | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 41 | 20.11.2001 | 01.01.2002 | Titel geändert | 2001 S. 266 |
 | § 41 Abs. 2 | 20.11.2001 | 01.01.2002 | geändert | 2001 S. 266 |
 | § 41 Abs. 3 | 20.11.2001 | 01.01.2002 | geändert | 2001 S. 266 |
 | § 42 Abs. 3 | 18.03.1997 | 28.04.1997 | geändert | 1997 S. 83 |
+| § 43 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 43a | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
 | § 45 Abs. 1 | 11.01.2005 | 01.05.2005 | geändert | 2005 S. 82 |
 | § 45 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
@@ -993,6 +1039,7 @@ Bd. 13 S. 547
 | § 52 Abs. 1 | 18.03.1997 | 28.04.1997 | geändert | 1997 S. 83 |
 | § 52 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
 | § 53 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
+| § 53 Abs. 2 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 56a | 18.12.2001 | 01.01.2003 | eingefügt | 2002 S. 346 |
 | § 56b | 11.01.2005 | 01.05.2005 | eingefügt | 2005 S. 82 |
 | § 58 Abs. 2 | 18.03.1997 | 28.04.1997 | geändert | 1997 S. 83 |
@@ -1001,6 +1048,8 @@ Bd. 13 S. 547
 | § 60 Abs. 1 | 11.01.2005 | 01.05.2005 | geändert | 2005 S. 82 |
 | § 60 Abs. 2 | 11.01.2005 | 01.05.2005 | geändert | 2005 S. 82 |
 | § 62a | 11.01.2005 | 01.05.2005 | eingefügt | 2005 S. 82 |
+| § 62a Abs. 2 | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
+| § 63 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 67 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
 | § 69 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
 | § 70 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
@@ -1014,15 +1063,20 @@ Bd. 13 S. 547
 | § 71 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
 | § 72 Abs. 2 | 11.01.2005 | 01.05.2005 | geändert | 2005 S. 82 |
 | § 74 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
+| § 74 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 76 Abs. 1 | 18.03.1997 | 28.04.1997 | geändert | 1997 S. 83 |
 | § 76 Abs. 2 | 18.03.1997 | 28.04.1997 | geändert | 1997 S. 83 |
 | Titel 4.3.4. | 11.01.2005 | 01.05.2005 | geändert | 2005 S. 82 |
+| Titel 4.3.4. | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 80 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
+| § 80 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 80 Abs. 2 | 18.03.1997 | 28.04.1997 | geändert | 1997 S. 83 |
 | § 81 | 18.03.1997 | 28.04.1997 | totalrevidiert | 1997 S. 83 |
 | § 82 | 18.03.1997 | 28.04.1997 | totalrevidiert | 1997 S. 83 |
 | § 82a | 11.11.2008 | 01.01.2009 | eingefügt | 2008 S. 508 |
+| § 82a | 26.08.2014 | 01.03.2015 | aufgehoben | 2015/1-04 |
 | § 83 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
+| § 83 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 85 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 82 |
 | § 87 Abs. 1 | 08.01.2008 | 01.04.2008 | geändert | 2008 S. 97 |
 | § 87 Abs. 2 | 20.11.2001 | 01.01.2002 | eingefügt | 2001 S. 266 |
@@ -1031,7 +1085,9 @@ Bd. 13 S. 547
 | § 90 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
 | Titel 6. | 11.01.2005 | 01.05.2005 | geändert | 2005 S. 82 |
 | § 92 | 18.03.1997 | 28.04.1997 | totalrevidiert | 1997 S. 83 |
+| § 92 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 92 Abs. 3 | 18.09.2007 | 01.11.2007 | eingefügt | 2007 S. 226 |
+| § 92 Abs. 3 | 26.08.2014 | 01.03.2015 | aufgehoben | 2015/1-04 |
 | § 92a | 18.09.2007 | 01.11.2007 | aufgehoben | 2007 S. 226 |
 | Anhang 1 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-12 |
 | Anhang 2 | 16.03.2010 | 01.01.2011 | Inhalt geändert | 2010/5-14 |
