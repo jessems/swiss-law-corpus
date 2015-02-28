@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "321.3"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/81175/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/81176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16434"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Einführungsgesetz zur Schweizerischen
 Strafprozessordnung und zur
 Schweizerischen
 Jugendstrafprozessordnung (EG StPO)
-Vom 10. März 2010 (Stand 1. Juli 2014)
+Vom 10. März 2010 (Stand 1. März 2015)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 445 der Schweizerischen Strafprozessordnung (StPO)
@@ -114,6 +114,10 @@ Rechtshilfeangelegenheiten beauftragen.
 In diesen Angelegenheiten kann auch der leitende Jugendanwalt oder
 die leitende Jugendanwältin einen Jugendanwalt oder eine Jugendanwältin oder einen Untersuchungsbeamten oder eine Untersuchungsbeamtin
 beauftragen.
+§ 6bis* Vollstreckbarerklärung von ausländischen Strafentscheiden
+1
+Zuständig für die Vollstreckbarerklärung von ausländischen Strafentscheiden ist der Amtsgerichtspräsident oder die Amtsgerichtspräsidentin. Gegen
+solche Entscheide ist die Beschwerde zulässig.
 
 1.4. Allgemeine Verfahrensvorschriften
 § 7
@@ -153,10 +157,6 @@ Personen, die um Einbürgerung nachsuchen;
 d)
 die zuständige Schulbehörde sowie öffentliche oder in öffentlichem
 Auftrag handelnde private Fachstellen der Jugendhilfe über Strafverfahren gegen Jugendliche.
-1ter
-Die Strafbehörden dürfen zudem andere Behörden von Bund, Kantonen
-oder Gemeinden über ein Strafverfahren informieren, soweit diese zur Erfüllung einer gesetzlichen Aufgabe auf die Information angewiesen sind
-und das Interesse an der Information gegenüber den Persönlichkeitsrechten der Parteien überwiegt.*
 1)
 
 BGS 511.515.
@@ -164,8 +164,12 @@ BGS 511.515.
 3
 
 321.3
-1quater
+1ter
 
+Die Strafbehörden dürfen zudem andere Behörden von Bund, Kantonen
+oder Gemeinden über ein Strafverfahren informieren, soweit diese zur Erfüllung einer gesetzlichen Aufgabe auf die Information angewiesen sind
+und das Interesse an der Information gegenüber den Persönlichkeitsrechten der Parteien überwiegt.*
+1quater
 Bei Informationen, die gestützt auf die Absätze 1 bis und 1ter erfolgen,
 informieren die Strafbehörden die Betroffenen in der Regel gleichzeitig
 mit der Information an die andere Behörde.*
@@ -189,6 +193,12 @@ Zustellung durch Veröffentlichung (Art. 88 StPO)
 1
 Die Zustellung durch Veröffentlichung erfolgt im Amtsblatt des Kantons
 Solothurn.
+§ 10bis* Feiertage (Art. 90 StPO)
+1
+Für die Fristbestimmung gemäss Artikel 90 Absatz 2 StPO gelten als vom
+kantonalen Recht anerkannte Feiertage: Neujahr, der 2. Januar, Karfreitag,
+der Ostermontag, Auffahrt, der Pfingstmontag, der 1. Mai, Fronleichnam,
+Mariä Himmelfahrt, Allerheiligen, der 25. und der 26. Dezember.
 § 11
 Datenbearbeitung gemäss ViCLAS-Konkordat2)
 1
@@ -203,13 +213,6 @@ Die zuständige Stelle des Departements des Innern trifft für Personen im
 Sinne von Artikel 149 Absatz 1 StPO ausserhalb eines Verfahrens die geeigneten Schutzmassnahmen.
 2
 Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
-§ 13
-Ständig bestellte amtliche Sachverständige (Art. 183 Abs. 2 StPO)
-1
-Die Amteiärzte oder Amteiärztinnen nehmen die Funktion von ständig
-bestellten amtlichen Sachverständigen wahr, insbesondere im Rahmen der
-Leichenschau.
-
 1)
 2)
 
@@ -218,10 +221,28 @@ Leichenschau.
 SR 312.0.
 BGS 511.515.
 
-1.6. Zwangsmassnahmen
-
 321.3
+§ 13
+Ständig bestellte amtliche Sachverständige (Art. 183 Abs. 2 StPO)
+1
+Die Funktion von ständig bestellten amtlichen Sachverständigen nehmen
+wahr:*
+a)*
+für Legalinspektionen, körperliche Untersuchungen an lebenden
+Personen und die Beurteilung von Substanzen (Betäubungsmittel,
+Toxikologie etc.): der Kantonsarzt oder die Kantonsärztin, die Amteiärzte und Amteiärztinnen sowie die wissenschaftlichen Mitarbeitenden der Institute für Rechtsmedizin;
+b)* für die Beurteilung der Hafterstehungsfähigkeit: der Gefängnisarzt
+oder die Gefängnisärztin sowie die Ärzteschaft der Psychiatrischen
+Dienste des Kantons Solothurn;
+c)*
+für die Beurteilung von Motorfahrzeugen (inkl. Zubehör): die technischen
+Verkehrsexperten
+und
+Verkehrsexpertinnen
+der
+Motorfahrzeugkontrolle Solothurn.
 
+1.6. Zwangsmassnahmen
 § 14
 Anordnung (Art. 198 StPO)
 1
@@ -250,6 +271,10 @@ Vorgehen bei vorläufiger Festnahme wegen Übertretungen
 Die polizeiliche Festnahme bedarf bei Verdacht auf blosse Übertretungen
 spätestens nach drei Stunden der Anordnung durch einen Polizeioffizier
 oder eine Polizeioffizierin der Kantonspolizei Solothurn.
+
+5
+
+321.3
 § 17
 Rechte und Pflichten der Inhaftierten (Art. 235 StPO)
 1
@@ -268,15 +293,7 @@ Stellung von verdeckten Ermittlerinnen und Ermittlern
 1
 Der Regierungsrat kann die personalrechtliche Stellung von verdeckten
 Ermittlerinnen und Ermittlern regeln. Er kann dabei zum Schutz der verdeckten Ermittler und Ermittlerinnen vom allgemeinen Personalrecht abweichen.
-1)
-2)
 
-SR 312.0.
-BGS 331.11.
-
-5
-
-321.3
 1.7. Vorverfahren
 § 20
 Anzeigepflichten und -rechte (Art. 253 und 302 StPO)
@@ -297,8 +314,20 @@ Erlassen.
 Antragsrecht der Sozialhilfebehörden und weiterer Behörden bei
 Vernachlässigung von Unterhaltspflichten (Art. 217 StGB)
 1
-Bei Vernachlässigung von Unterhaltspflichten können im Sinne von Artikel 217 Absatz 2 StGB1) das Departement des Innern, die Vorstehenden der
+Bei Vernachlässigung von Unterhaltspflichten können im Sinne von Artikel 217 Absatz 2 StGB3) das Departement des Innern, die Vorstehenden der
 Oberämter, die Sozialkommissionen der Sozialregionen sowie die Kindesund Erwachsenenschutzbehörden Strafantrag stellen.*
+
+1)
+2)
+3)
+
+6
+
+SR 312.0.
+BGS 331.11.
+SR 311.0.
+
+321.3
 § 22
 
 Genehmigung von Nichtanhandnahme-, Sistierungs und Einstellungsverfügungen; Rechtsmittel (Art. 310, 314 und 322 StPO)
@@ -315,16 +344,7 @@ Die Friedensrichter und Friedensrichterinnen sowie die zur Ahndung von
 Übertretungen zuständigen Verwaltungsstellen und Behörden wenden bei
 Ausübung ihrer Strafkompetenz sinngemäss die Vorschriften des Strafbefehlsverfahrens nach Artikel 352-357 StPO an.
 
-1)
-
-6
-
-SR 311.0.
-
 1.9. Rechtsmittel
-
-321.3
-
 § 24
 
 Einlegung von Rechtsmitteln durch die Staatsanwaltschaft
@@ -337,14 +357,25 @@ Dasselbe Recht steht bei Übertretungen nach eidgenössischem und kantonalem Neb
 Strafanzeige erstattet hat.
 3
 Der Staatsanwalt oder die Staatsanwältin, der oder die die Anklage vor
-dem erstinstanzlichen Gericht vertritt, kann die Berufung im Sinne von Artikel 399 Absatz 1 StPO erklären und nach Artikel 231 Absatz 2 StPO dem
-erstinstanzlichen Gericht zu Handen der Verfahrensleitung des Berufungsgerichts die Fortsetzung der Sicherheitshaft beantragen.
+dem erstinstanzlichen Gericht vertritt, kann die Berufung im Sinne von Artikel 399 Absatz 1 StPO anmelden und nach Artikel 231 Absatz 2 StPO dem
+erstinstanzlichen Gericht zu Handen der Verfahrensleitung des Berufungsgerichts die Fortsetzung der Sicherheitshaft beantragen.*
+4
+Der Staatsanwalt oder die Staatsanwältin ist zum Einlegen der Beschwerde gegen Entscheide des Haftrichters oder der Haftrichterin beim Obergericht und zum Einlegen von Rechtsmitteln gegen dessen Entscheide beim
+Bundesgericht befugt.*
 
 1.10. Kosten
 § 25
 Gebührentarif, Kosten (Art. 424 StPO)
 1
 Die Erhebung der Verfahrenskosten richtet sich nach dem Gebührentarif1), soweit die Schweizerische Strafprozessordnung keine Regelung enthält.
+
+1)
+
+BGS 615.11.
+
+7
+
+321.3
 § 26
 Entschädigung von Privatpersonen
 1
@@ -360,7 +391,7 @@ Freiheitsstrafen, gemeinnützige Arbeit und Massnahmen
 Für den Vollzug von Freiheitsstrafen, von gemeinnütziger Arbeit und von
 Massnahmen ist bei Erwachsenen das Departement des Innern zuständig.
 2
-Der Vollzug richtet sich nach dem Justizvollzugsgesetz 2).*
+Der Vollzug richtet sich nach dem Justizvollzugsgesetz 1).*
 3
 Die zuständige Stelle des Departements trifft die in diesem Bereich notwendigen nachträglichen Anordnungen, soweit diese nicht durch das Bundesrecht oder das kantonale Recht ausdrücklich einer anderen Behörde
 vorbehalten werden.
@@ -370,16 +401,6 @@ Eintreibung von finanziellen Leistungen (Art. 442 Abs. 3 StPO)
 Die Eintreibung von finanziellen Leistungen, namentlich von Verfahrenskosten, Geldstrafen und Bussen, erfolgt durch die Zentrale Gerichtskasse.
 2
 Der Regierungsrat regelt die Einzelheiten sowie Ausnahmen in einer Verordnung.
-
-1)
-2)
-
-BGS 615.11.
-BGS 331.11.
-
-7
-
-321.3
 § 29
 
 Verwertung von Gegenständen und Vermögenswerten
@@ -401,6 +422,13 @@ Konflikte zwischen der Staatsanwaltschaft und der Jugendanwaltschaft
 betreffend die innerkantonale Zuständigkeit und die Trennung von Verfahren (Art. 11 JStPO) entscheidet die Beschwerdekammer.
 2
 Sie entscheidet auch Zuständigkeitskonflikte zwischen der Jugendanwaltschaft und der Kindesschutzbehörde.*
+1)
+
+8
+
+BGS 331.11.
+
+321.3
 § 32
 Polizeiliche Erledigung
 1
@@ -408,7 +436,7 @@ In den durch die Gesetzgebung des Bundes und des Kantons vorgesehenen Fällen is
 verhängen und einzuziehen.
 2
 Anerkennt der oder die betroffene Jugendliche die strafbare Handlung
-nicht oder ist er oder sie mit dem Ordnungsbussenverfahren nicht einver standen, ist eine Anzeige an die Jugendanwaltschaft zu erstatten.
+nicht oder ist er oder sie mit dem Ordnungsbussenverfahren nicht einverstanden, ist eine Anzeige an die Jugendanwaltschaft zu erstatten.
 1.12.2. Verfahren
 § 33
 
@@ -416,17 +444,13 @@ Einvernahme durch den Jugendanwalt oder die Jugendanwältin
 im Strafbefehlsverfahren (Art. 32 Abs. 2 JStPO)
 1
 Im Einverständnis der Jugendlichen sowie von deren Vertretung kann der
-Jugendanwalt oder die Jugendanwältin in denjenigen Fällen, welche zu einem Strafbefehl führen, eine mündliche Verhandlung ohne förmliche Einvernahme durchführen.
+Jugendanwalt oder die Jugendanwältin in denjenigen Fällen, welche zu ei nem Strafbefehl führen, eine mündliche Verhandlung ohne förmliche Einvernahme durchführen.
 1.12.3. Vollstreckung
 § 34
 Nachträgliche Entscheide
 1
 Der Jugendanwalt oder die Jugendanwältin ist zuständig für die nachträglichen richterlichen Entscheide und die Vollzugsentscheide.
-8
-
-321.3
 2
-
 In folgenden Fällen ist das Jugendgericht zuständig:
 a)
 Änderung einer Schutzmassnahme gemäss Artikel 12-14 Jugendstrafgesetz in eine Unterbringung und Umwandlung einer offenen
@@ -450,6 +474,13 @@ Sicherung des Massnahmenvollzugs
 Zur Sicherung einer rechtskräftig angeordneten vorsorglichen oder definitiven, stationären Schutzmassnahme kann der Jugendanwalt oder die Jugendanwältin Jugendliche für längstens sieben Tage in Haft setzen. Dauert
 die Haft länger als sieben Tage, so ist die Zustimmung der Haftrichterin
 oder des Haftrichters erforderlich.
+§ 35bis* Vollstreckbarerklärung von ausländischen Strafentscheiden
+1
+Das Jugendgericht ist zuständig für die Vollstreckbarerklärung von ausländischen Strafentscheiden. Gegen solche Entscheide ist die Beschwerde
+zulässig.
+9
+
+321.3
 1.12.4. Kosten
 § 36
 
@@ -482,13 +513,8 @@ Strafen in mildere Strafarten umgewandelt werden.
 Das Recht der Begnadigung steht zu:
 a)
 dem Kantonsrat gegen Urteile, durch die eine zwei Jahre übersteigende Freiheitsstrafe ausgesprochen wurde;
-9
-
-321.3
 b)
-
 dem Regierungsrat in allen übrigen Fällen.
-
 § 39
 Legitimation
 1
@@ -509,6 +535,10 @@ die verurteilte Person unterzeichnen lässt.
 Das Gesuch hemmt den Vollzug nur, wenn dies der Vorsteher oder die
 Vorsteherin des zuständigen Departements anordnet. Vorbehalten bleibt
 der Rekurs an das kantonale Verwaltungsgericht.
+
+10
+
+321.3
 § 41
 Verfahren und Entscheid
 1
@@ -538,17 +568,6 @@ Kantons Solothurn zum Konkordat über die Rechtshilfe und die interkantonale Zus
 Folgender Erlass wird aus der Gesetzessammlung entfernt:
 a)
 Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 19923).
-1)
-2)
-3)
-
-10
-
-GS 85, 73 (BGS 321.1).
-GS 93, 120 (BGS 329.21).
-GS 93, 122 (BGS 329.22).
-
-321.3
 § 43
 Inkrafttreten
 1
@@ -557,6 +576,14 @@ Dieser Beschluss unterliegt dem fakultativen Referendum.
 Die Referendumsfrist ist am 2. Juli 2010 unbenutzt abgelaufen.
 Inkrafttreten am 1. Januar 2011.
 Publiziert im Amtsblatt vom 5. November 2010.
+
+1)
+2)
+3)
+
+GS 85, 73 (BGS 321.1).
+GS 93, 120 (BGS 329.21).
+GS 93, 122 (BGS 329.22).
 
 11
 
@@ -572,6 +599,15 @@ Beschluss
 11.03.2012
 13.11.2013
 13.11.2013
+12.11.2014
+12.11.2014
+12.11.2014
+12.11.2014
+12.11.2014
+12.11.2014
+12.11.2014
+12.11.2014
+12.11.2014
 
 12
 
@@ -585,6 +621,15 @@ Inkrafttreten
 01.07.2012
 01.07.2014
 01.07.2014
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
 
 Element
 § 9 Abs. 1bis
@@ -596,6 +641,15 @@ Element
 § 9ter
 § 17 Abs. 1
 § 27 Abs. 2
+§ 6bis
+§ 10bis
+§ 13 Abs. 1
+§ 13 Abs. 1, a)
+§ 13 Abs. 1, b)
+§ 13 Abs. 1, c)
+§ 24 Abs. 3
+§ 24 Abs. 4
+§ 35bis
 
 Änderung
 eingefügt
@@ -607,6 +661,15 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 2011, 28
@@ -618,41 +681,77 @@ GS 2012, 16
 GS 2012, 16
 GS 2013, 49
 GS 2013, 49
+GS 2014, 63
+GS 2014, 63
+GS 2014, 63
+GS 2014, 63
+GS 2014, 63
+GS 2014, 63
+GS 2014, 63
+GS 2014, 63
+GS 2014, 63
 
 321.3
 * Änderungstabelle - Nach Artikel
 Element
+§ 6bis
 § 9 Abs. 1bis
 § 9 Abs. 1ter
 § 9 Abs. 1quater
 § 9bis
 § 9ter
+§ 10bis
+§ 13 Abs. 1
+§ 13 Abs. 1, a)
+§ 13 Abs. 1, b)
+§ 13 Abs. 1, c)
 § 17 Abs. 1
 § 21 Abs. 1
+§ 24 Abs. 3
+§ 24 Abs. 4
 § 27 Abs. 2
 § 31 Abs. 2
+§ 35bis
 
 Beschluss
+12.11.2014
 09.11.2011
 09.11.2011
 09.11.2011
 11.03.2012
 11.03.2012
+12.11.2014
+12.11.2014
+12.11.2014
+12.11.2014
+12.11.2014
 13.11.2013
 25.01.2012
+12.11.2014
+12.11.2014
 13.11.2013
 25.01.2012
+12.11.2014
 
 Inkrafttreten
+01.03.2015
 01.03.2012
 01.03.2012
 01.03.2012
 01.07.2012
 01.07.2012
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
 01.07.2014
 01.01.2013
+01.03.2015
+01.03.2015
 01.07.2014
 01.01.2013
+01.03.2015
 
 Änderung
 eingefügt
@@ -660,20 +759,38 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
+eingefügt
 geändert
+geändert
+eingefügt
 
 GS Fundstelle
+GS 2014, 63
 GS 2011, 28
 GS 2011, 28
 GS 2011, 28
 GS 2012, 16
 GS 2012, 16
+GS 2014, 63
+GS 2014, 63
+GS 2014, 63
+GS 2014, 63
+GS 2014, 63
 GS 2013, 49
 GS 2012, 8
+GS 2014, 63
+GS 2014, 63
 GS 2013, 49
 GS 2012, 8
+GS 2014, 63
 
 13
