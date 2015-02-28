@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1135"
 title: "REGLEMENT über die Beurteilung und die Promotion an der Volksschule"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/88142/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/88143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17855"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Beurteilung und die Promotion an der Volksschule
 (Beurteilungsreglement)
-(vom 7. Dezember 2011 1 ; Stand am 1. August 2014)
+(vom 7. Dezember 2011 1 ; Stand am 1. März 2015)
 
 Der Erziehungsrat des Kantons Uri,
 gestützt auf Artikel 27 der Schulverordnung 2 ,
@@ -32,6 +32,8 @@ a) die Beurteilung der Schülerinnen und Schüler;
 b) die Niveauwechsel;
 c) die Promotion und den Wechsel der Stammklasse.
 2 Die besonderen Bestimmungen der Schulgesetzgebung bleiben vorbehalten.
+Artikel 1a 3
+Es regelt für den Kindergarten die Durchführung der Beurteilungsgespräche.
 Artikel 2
 
 Begriffe
@@ -42,13 +44,15 @@ b) Selbstkompetenz die Fähigkeit, Probleme und Aufgabenstellungen
 selbstständig, zielorientiert und sachgerecht zu lösen;
 c) Sozialkompetenz die Fähigkeit, auf andere einzugehen, Gemeinschaft
 im Kleinen wie im Grossen mitzutragen und mitzugestalten.
-
 ___________
 1
-2
 
 AB vom 6. Januar 2012
 RB 10.1115
+3
+Eingefügt durch ERB vom 25. Februar 2015, in Kraft gesetzt auf den 1. März 2015
+(AB vom 13. März 2015)
+2
 
 1
 
@@ -96,21 +100,25 @@ Artikel 6
 
 Durchführung
 
-1 Vom 1. bis 9. Schuljahr führt die Klassenlehrperson jährlich ein Beurtei-
+1 Im Kindergarten und vom 1. bis 9. Schuljahr führt die Klassenlehrperson
 
-lungsgespräch mit den Eltern durch. Sie verwendet dazu den von der Bildungs- und Kulturdirektion bestimmten Beurteilungsbogen.
-2 Das Beurteilungsgespräch kann in der 6. Klasse mit dem Übertrittsgespräch gemäss Artikel 4 des Übertrittsreglementes 3 und im 8. Schuljahr mit
-der Standortbestimmung gemäss Artikel 19 Absatz 2 verbunden werden.
+jährlich ein Beurteilungsgespräch mit den Eltern durch. Sie verwendet dazu
+die von der Bildungs- und Kulturdirektion zur Verfügung gestellten Unterlagen. 4
+
 ___________
-3
+4
 
-RB 10.1115
+Fassung gemäss ERB vom 25. Februar 2015; in Kraft gesetzt auf den 1. März 2015
+(AB vom 13. März 2015).
 
 2
 
 10.1135
-3 Die Teilnahme der Schülerin oder des Schülers am Beurteilungsgespräch
+2 Das
 
+Beurteilungsgespräch kann in der 6. Klasse mit dem Übertrittsgespräch gemäss Artikel 4 des Übertrittsreglementes 5 und im 8. Schuljahr mit
+der Standortbestimmung gemäss Artikel 19 Absatz 2 verbunden werden.
+3 Die Teilnahme der Schülerin oder des Schülers am Beurteilungsgespräch
 ist die Regel.
 4. Kapitel:
 
@@ -147,6 +155,15 @@ k) eine vorzeitige Entlassung.
 2 Die Einträge erfolgen durch die Klassenlehrperson.
 3 Die Klassenlehrperson verwendet für das Erstellen der Zeugnisse die von
 der Bildungs- und Kulturdirektion bestimmten Zeugnisformulare und die entsprechende Software.
+
+___________
+5
+
+RB 10.1115
+
+3
+
+10.1135
 2. Abschnitt Beurteilung der Sachkompetenz
 Artikel 9
 
@@ -158,31 +175,25 @@ bend sind die Lernziele der Klasse und auf der Oberstufe zusätzlich des
 Anspruchsniveaus.
 2 Im 1. und 2. Schuljahr wird der Eintrag «Lernziel erreicht» oder «Lernziel
 nicht erreicht» vorgenommen.
-3
-
-10.1135
 3 Im 3. bis 9. Schuljahr werden Noten eingetragen. Das gilt auch für die
-
 Wahlfächer und die Abschlussarbeit im 9. Schuljahr.
-4 Im Falle angepasster Lernziele mit integrativer Förderung wird im betref-
-
-fenden Fach oder in den betreffenden Fächern «Lernziel erreicht» oder
+4 Im Falle angepasster Lernziele mit integrativer Förderung wird im betreffenden Fach oder in den betreffenden Fächern «Lernziel erreicht» oder
 «Lernziel nicht erreicht» eingetragen.
 5 Bei Schülerinnen und Schülern mit einer geistigen oder mehrfachen Behinderung erfolgt die Beurteilung nach den Lebensbereichen gemäss der
 Internationalen Klassifikation der Funktionsfähigkeit, Behinderung und Gesundheit (ICF). Wo dies sinnvoll und möglich ist, können auch einzelne
-Fachbereiche beurteilt werden. Die Schulen können ergänzende Dokumente abgeben. Diese sind nicht Bestandteil des Zeugnisses. 4
+Fachbereiche beurteilt werden. Die Schulen können ergänzende Dokumente abgeben. Diese sind nicht Bestandteil des Zeugnisses. 6
 Artikel 10
 
 Noten
 
 1 Es gilt folgende Notenskala:
-
 6 = sehr gut 5 = gut
 4 = genügend 3 = ungenügend 2 = schwach
 1 = sehr schwach.
 2 Die Bewertung der Leistungen erfolgt in ganzen oder halben Noten mit
 den Ziffern 6 bis 1, wobei im Zeugnis für die halben Noten die Schreibweise
 5.5, 4.5 usw. gilt.
+
 Artikel 11
 
 Verzicht auf Noten
@@ -196,16 +207,8 @@ d) Informatik;
 e) themenspezifische Kurse im 9. Schuljahr;
 f) Projektunterricht im 1. Semester des 9. Schuljahres;
 g) konfessioneller Religionsunterricht der Landeskirchen.
-Artikel 12
-
-Verzicht auf die Beurteilung der Sachkompetenz
-
-Bei Fremdsprachigkeit kann für die Dauer des Unterrichts in Deutsch als
-Zweitsprache, längstens jedoch für zwei Jahre, in einzelnen oder in allen
-Fächern auf die Beurteilung der Sachkompetenz im Zeugnis verzichtet werden.
-
 ___________
-4
+6
 
 Fassung gemäss ERB vom 2. April 2014, in Kraft gesetzt auf den 1. August 2014
 (AB vom 11. April 2014).
@@ -213,6 +216,13 @@ Fassung gemäss ERB vom 2. April 2014, in Kraft gesetzt auf den 1. August 2014
 4
 
 10.1135
+Artikel 12
+
+Verzicht auf die Beurteilung der Sachkompetenz
+
+Bei Fremdsprachigkeit kann für die Dauer des Unterrichts in Deutsch als
+Zweitsprache, längstens jedoch für zwei Jahre, in einzelnen oder in allen
+Fächern auf die Beurteilung der Sachkompetenz im Zeugnis verzichtet werden.
 3. Abschnitt:
 
 Beurteilung der Selbst- und Sozialkompetenz
@@ -248,23 +258,18 @@ beurteilt.
 die Beurteilung ein.
 3 Werden eines oder mehrere Lernziele voraussichtlich mit «Ziele nicht erfüllt » beurteilt, hat die Klassenlehrperson spätestens zwei Monate vor dem
 Ende des Semesters mit den Eltern in Verbindung zu treten.
-Artikel 14a 5
-
-Beurteilung der Selbst- und Sozialkompetenz im
-Falle einer Verhaltensbehinderung
-
-Beim Vorliegen einer Verhaltensbehinderung mit dem Eintrag «Verhaltensbehinderung » gemäss Artikel 16 Absatz 1 Buchstabe f wird die Sozial- und
-Selbstkompetenz im Rahmen eines Lernberichts beurteilt. Im Zeugnis erfolgt kein Eintrag der Beurteilung.
-
-___________
-5
-
-Eingefügt durch ERB vom 2. April 2014, in Kraft gesetzt auf den 1. August 2014
-(AB vom 11. April 2014).
 
 5
 
 10.1135
+Artikel 14a 7
+
+Beurteilung der Selbst- und Sozialkompetenz
+im Falle einer Verhaltensbehinderung
+
+Beim Vorliegen einer Verhaltensbehinderung mit dem Eintrag «Integrative
+Sonderschulung» gemäss Artikel 16 Absatz 1 Buchstabe f wird die Sozialund Selbstkompetenz im Rahmen eines Lernberichts beurteilt. Im Zeugnis
+erfolgt kein Eintrag der Beurteilung.
 4. Abschnitt:
 
 Weitere Einträge
@@ -298,8 +303,21 @@ dispensiert von (Fach nennen)»;
 d) bei Verzicht auf die Beurteilung der Sachkompetenz gemäss Artikel 12:
 «Fremdsprachigkeit: keine Beurteilung» oder «Fremdsprachigkeit: teilweise keine Beurteilung»;
 e) bei einer vorzeitigen Entlassung: «Vorzeitige Entlassung per (Datum)»;
-f) bei integrativer Sonderschulung: «geistige Behinderung», «Mehrfachbehinderung», «Körperbehinderung»; «Hörbehinderung»; «Sehbehinderung»; «Sprachbehinderung»; «Verhaltensbehinderung». 6
+f) bei Integrative Sonderschulung: «Integrative Sonderschulung». 8
 2 Die Aufzählung ist abschliessend.
+
+___________
+7
+
+Fassung gemäss ERB vom 25. Februar 2015, in Kraft gesetzt auf den 1. März 2015
+(AB vom 13. März 2015).
+8
+Fassung gemäss ERB vom 25. Februar 2015, in Kraft gesetzt auf den 1. März 2015
+(AB vom 13. März 2015).
+
+6
+
+10.1135
 5. Abschnitt:
 
 Zeugnisabgabe
@@ -312,19 +330,9 @@ Zeugnisabgabe
 
 resende abgegeben.
 2 Als Ende des ersten Semesters gilt der 31. Januar.
-
-___________
-6
-
-Eingefügt durch ERB vom 2. April 2014, in Kraft gesetzt auf den 1. August 2014
-(AB vom 11. April 2014).
-
-6
-
-10.1135
 3 An der Sonderschule Uri wird das Zeugnis auf Schuljahresende abgege-
 
-ben. 7
+ben. 9
 
 Artikel 18
 
@@ -366,15 +374,8 @@ Bekanntgabe der Ergebnisse
 Klassenlehrperson gibt das individuelle Ergebnis aller Testbereiche
 bekannt:
 a) der einzelnen Schülerin oder dem einzelnen Schüler und deren Eltern;
-b) den Lehrpersonen, welche die Schülerin oder den Schüler in einem
-überprüften Testbereich unterrichten.
-2 Die Klassenlehrperson gibt das Klassenergebnis aller Testbereiche der
-Schulleitung bekannt.
-3 Die Schulleitung kann das Ergebnis ihrer Schule in anonymisierter Form
-mit den Ergebnissen der anderen Schulen im Kanton vergleichen.
-4 Die Schulleitung informiert den Schulrat über das Ergebnis der Schule.
 ___________
-7
+9
 
 Eingefügt durch ERB vom 2. April 2014, in Kraft gesetzt auf den 1. August 2014
 (AB vom 11. April 2014).
@@ -382,8 +383,14 @@ Eingefügt durch ERB vom 2. April 2014, in Kraft gesetzt auf den 1. August 2014
 7
 
 10.1135
+b) den Lehrpersonen, welche die Schülerin oder den Schüler in einem
+überprüften Testbereich unterrichten.
+2 Die Klassenlehrperson gibt das Klassenergebnis aller Testbereiche der
+Schulleitung bekannt.
+3 Die Schulleitung kann das Ergebnis ihrer Schule in anonymisierter Form
+mit den Ergebnissen der anderen Schulen im Kanton vergleichen.
+4 Die Schulleitung informiert den Schulrat über das Ergebnis der Schule.
 5 Die kantonale Schulaufsicht hat Zugang zu den Gesamtergebnissen der
-
 Schulen, nicht jedoch zu den Ergebnissen einzelner Klassen und Schülerinnen oder Schüler.
 6 Sie bringt die Gesamtergebnisse dem Erziehungsrat zur Kenntnis. Es
 werden keine Ranglisten veröffentlicht.
@@ -425,15 +432,18 @@ der Eltern sowie auf Empfehlung der Lehrperson erfolgen.
 
 richtet. Die Lehrperson hört vor ihrem Entscheid die Eltern und die Schülerin
 oder den Schüler an.
-3 Ist der Verbleib im Niveau A gefährdet, sind die Eltern und die Schulleitung
-zwei Monate vor dem Ende des Semesters schriftlich zu benachrichtigen.
-4 Niveauwechsel erfolgen in der Regel auf Beginn des zweiten Semesters
-oder des nächsten Schuljahres.
-5 Die Klassenlehrperson teilt den Niveauwechsel den Eltern und der Schulleitung schriftlich mit.
-
 8
 
 10.1135
+3 Ist der Verbleib im Niveau A gefährdet, sind die Eltern und die Schulleitung
+
+zwei Monate vor dem Ende des Semesters schriftlich zu benachrichtigen.
+4 Niveauwechsel erfolgen in der Regel auf Beginn des zweiten Semesters
+
+oder des nächsten Schuljahres.
+5 Die Klassenlehrperson teilt den Niveauwechsel den Eltern und der Schul-
+
+leitung schriftlich mit.
 Artikel 24
 
 Zeugniseintrag
@@ -475,13 +485,12 @@ Artikel 26
 Promotionsbereiche
 
 Promotionsbereiche sind die Fachbereiche Sprachen, Mathematik und Realien. Dabei umfasst:
-a) der Promotionsbereich Sprachen das Fach Deutsch und die obligatorischen Fremdsprachen;
-b) der Promotionsbereich Realien auf der Primarstufe das Fach Mensch
-und Umwelt und in der separierten Oberstufe die Fächer Geografie/Geschichte/ Politik und Naturlehre.
-
 9
 
 10.1135
+a) der Promotionsbereich Sprachen das Fach Deutsch und die obligatorischen Fremdsprachen;
+b) der Promotionsbereich Realien auf der Primarstufe das Fach Mensch
+und Umwelt und in der separierten Oberstufe die Fächer Geografie/Geschichte/ Politik und Naturlehre.
 Artikel 27
 
 Erfüllen der Promotion
@@ -526,7 +535,6 @@ sind Deutsch und Realien sowie die Niveaufächer
 gemäss Artikel 21 Absatz 2.
 2 Zum Promotionsbereich Realien zählen Geografie/Geschichte/Politik und
 Naturlehre.
-
 10
 
 10.1135
@@ -538,7 +546,7 @@ Promotion in der Stammklasse A
 
 a) wer am Ende des zweiten Semesters eines Schuljahres in der Stammklasse A als Durchschnitt der Zeugnisnoten in den Fächern Deutsch,
 Geografie/Geschichte/Politik und Naturlehre mindestens 4.0 erreicht und
-b) in mindestens einem Niveaufach dem Niveau A zugeteilt ist. 8
+b) in mindestens einem Niveaufach dem Niveau A zugeteilt ist. 10
 2 Wer in der Stammklasse A die Promotion gemäss Absatz 1 nicht erfüllt,
 repetiert entweder das Schuljahr oder wechselt von der Stammklasse A in
 die Stammklasse B.
@@ -564,7 +572,7 @@ Wechsel von der Stammklasse B in die Stammklasse A
 
 a) in der Stammklasse B in den Promotionsfächern Deutsch, Geografie/
 Geschichte/Politik und Naturlehre eine Durchschnittsnote über 5.0 erreicht und
-b) in einem Niveaufach dem Niveau A zugeteilt ist. 9
+b) in einem Niveaufach dem Niveau A zugeteilt ist. 11
 2 Schülerinnen und Schüler, die vom Unterricht in einer Fremdsprache befreit sind, können nicht in die Stammklasse A wechseln.
 3 Es sind Wechsel mit oder ohne Jahresverlust möglich.
 4 Wechsel erfolgen in der Regel auf Ende eines Schuljahres.
@@ -576,11 +584,11 @@ Die Klassenlehrperson bestätigt das Erfüllen bzw. das Nichterfüllen der
 Promotion und den Wechsel der Stammklasse durch Eintrag ins Zeugnis
 am Ende des zweiten Semesters eines Schuljahres.
 ___________
-8
+10
 
 Fassung gemäss ERB vom 16. Januar 2013, in Kraft gesetzt auf den 1. August 2013
 (AB vom 25. Januar 2013).
-9
+11
 Fassung gemäss ERB vom 16. Januar 2013, in Kraft gesetzt auf den 1. August 2013
 (AB vom 25. Januar 2013).
 
@@ -658,7 +666,7 @@ Artikel 41
 
 Rechtsschutz
 
-Der Rechtsschutz richtet sich nach dem Schulgesetz 10 .
+Der Rechtsschutz richtet sich nach dem Schulgesetz 12 .
 9. Kapitel: SCHLUSSBESTIMMUNGEN
 Artikel 42
 
@@ -670,7 +678,7 @@ Artikel 43
 Aufhebung bisherigen Rechts
 
 Das Reglement vom 29. Mai 2002 über die Beurteilung und die Promotion
-an der Volksschule (Promotionsreglement) 11 wird aufgehoben.
+an der Volksschule (Promotionsreglement) 13 wird aufgehoben.
 Artikel 44
 
 Inkrafttreten
@@ -681,8 +689,8 @@ Der Präsident: Josef Arnold
 Der Sekretär: Dr. Peter Horat
 
 ___________
-10
-11
+12
+13
 
 RB 10.1111
 RB 10.1135
