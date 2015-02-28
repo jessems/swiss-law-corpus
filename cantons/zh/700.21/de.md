@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.21"
 title: "Besondere Bauverordnung I"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/125976/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/125980/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22549"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ als Richtlinien und Normalien jene, die für beachtlich erklärt werden.
 werden von einer Verbindlich- oder Beachtlicherklärung nur erfasst,
 wenn dies ausdrücklich bestimmt wird.
 
-1. 10. 14 - 86
+1. 4. 15 - 88
 
 1
 
@@ -129,7 +129,7 @@ küchen sind zulässig.
 § 10. 1 Gemeinschaftsunterkünfte müssen neben Schlafräumen mit II. Gemeineiner der Belegung angemessenen Fläche in hinreichender Zahl, Grösse schaftsunterkünfte
 und Art enthalten:
 a. Kochgelegenheiten mit Wasseranschluss, sofern keine Gemeinschaftsverpflegung abgegeben wird,
-1. 10. 14 - 86
+1. 4. 15 - 88
 
 3
 
@@ -155,8 +155,9 @@ C. Bauten
 und Anlagen
 mit Publikumsverkehr
 
-§ 12. Für Bauten und Anlagen mit Publikumsverkehr, wie Verwaltungsgebäude, Hotels, Restaurants, Theater, Kinos, Spitäler, Grossläden und Sportanlagen, sind für das Publikum nach Geschlechtern
+§ 12. 1 Für Bauten und Anlagen mit Publikumsverkehr, wie Verwaltungsgebäude, Hotels, Restaurants, Theater, Kinos, Spitäler, Grossläden und Sportanlagen, sind für das Publikum nach Geschlechtern
 getrennte Abortanlagen in hinreichender Zahl, Grösse und Art bereitzustellen.
+2 In Gastwirtschaftsbetrieben sind ab 50 Plätzen nach Geschlechtern getrennte Abortanlagen erforderlich.64
 
 2. Abschnitt: Bezug neuerstellter Wohn- und Arbeitsräume23
 Grundsatz
@@ -174,7 +175,6 @@ Umweltschutzrechts
 § 13.27 Der Schutz gegen schädlichen oder lästigen Lärm bei der
 Anwendung des PBG richtet sich nach dem Umweltschutzgesetz9 und
 seinen Ausführungsbestimmungen.
-
 4
 
 Besondere Bauverordnung I (BBV I)
@@ -215,7 +215,7 @@ Wärmeschutz gewähren für Bauten und Anlagen, die auf weniger als
 10 °C aktiv beheizt werden oder die für höchstens drei Jahre bewilligt
 werden.
 
-1. 10. 14 - 86
+1. 4. 15 - 88
 
 5
 
@@ -299,7 +299,7 @@ nur dann direkt-elektrisch erwärmt werden, wenn es52
 a. während der Heizperiode mit dem Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt wird oder
 b. zu einem wesentlichen Anteil mittels erneuerbarer Energie oder
 nicht anders nutzbarer Abwärme erwärmt oder vorgewärmt wird.
-1. 10. 14 - 86
+1. 4. 15 - 88
 
 7
 
@@ -381,7 +381,7 @@ k.33 heb- und versenkbare Podien für ausschliesslich szenische Verwendung in B�
 Beförderungsanlage gelten folgende Anforderungen:
 a. Vorgängig sind die technischen Unterlagen sowie eine Erklärung
 beizubringen, welche die gemäss dem Stand der Technik angewendeten technischen Vorschriften, Normen oder Spezifikationen verbindlich aufführt.
-1. 10. 14 - 86
+1. 4. 15 - 88
 
 9
 
@@ -462,7 +462,7 @@ Belüftung auszurüsten.
 2 Erleichterungen sind in begründeten Fällen zulässig. Es dürfen
 dadurch keine hygienischen Missstände auftreten.
 
-1. 10. 14 - 86
+1. 4. 15 - 88
 
 11
 
@@ -550,7 +550,7 @@ vereinfachten Nachweis Standardlösungen festlegen.
 leistung von 2 Megawatt oder mehr können unter Berücksichtigung Wärmekraftvon Umweltverträglichkeit, Wirtschaftlichkeit und betrieblicher Gege- kopplungsanlagen59
 benheiten mit der Auflage zur Erstellung einer Wärmekraftkopplungsanlage verbunden werden.
 
-1. 10. 14 - 86
+1. 4. 15 - 88
 
 13
 
@@ -632,7 +632,7 @@ Feuerungen mit einer Leistung von 350 kW bis 1000 kW, die bis
 der Feuerungskontrollen der Baudirektion in den Jahren 2005 und 2006
 den Gemeinden zur Kontrolle und Bewilligung übertragen.
 
-1. 10. 14 - 86
+1. 4. 15 - 88
 
 15
 
@@ -661,12 +661,10 @@ Feuerungen
 2.2154 . . .
 2.2231 Richtlinien der Baudirektion über die Abgasverluste von Feuerungsanlagen mit Prozesstemperaturen über 110 °C, Ausgabe
 1992
-2.2331 Empfehlungen zur Messung der Abgase von Feuerungen für
-Heizöl «extra leicht» oder Gas, Bundesamt für Umweltschutz,
-Wald und Landschaft, Februar 1992
+2.2365 Empfehlungen des Bundesamtes für Umwelt, Emissionsmessung bei Feuerungen für Öl, Gas und Holz, Ausgabe 2013
 2.2454 . . .
-2.2529 Empfehlungen des Bundesamts für Umwelt, Wald und Landschaft über die Mindesthöhe von Kaminen über Dach vom
-15. Dezember 1989
+2.2565 Empfehlungen des Bundesamtes für Umwelt, Mindesthöhe
+von Kaminen über Dach, Ausgabe 2013
 2.3
 Klima-, Belüftungs- und Beleuchtungsanlagen
 2.3140 Richtlinie SWKI 96–1, Lüftungsanlagen für Fahrzeug-Einstellhallen, Ausgabe 1997, mit folgender Ergänzung:
@@ -688,15 +686,14 @@ Besondere Bauverordnung I (BBV I)
 2.635
 2.6135
 
-2.6255
+2.6265
 2.741
 2.7141
 2.7262
 
 2.7356
 2.847
-2.8147
-
+2.8165
 2.955
 2.9.155
 2.9.255
@@ -708,7 +705,7 @@ Empfehlung Wohnungsbau hindernisfrei – anpassbar, Schweizerische Fachstelle f�
 Abfallentsorgung
 Empfehlung SIA 430, Ausgabe 1993, Entsorgung von Bauabfällen bei Neubau-, Umbau- und Abbrucharbeiten (Norm
 SN 509 430)
-Verwertungsregel für die Entsorgung von belasteten Bauabfällen im Kanton Zürich, Ausgabe Mai 2005
+Richtlinie des Kantons Zürich, Verwertungsregel für die Entsorgung von belasteten Bauabfällen, Ausgabe März 2014
 Abwasserentsorgung
 Empfehlung SIA 431, Ausgabe 1997, Entwässerung von Baustellen (Norm SN 509 431)
 Norm VSA/suissetec, Anlagen für die Liegenschaftsentwässerung – Planung und Ausführung, Ausgabe 2012 (Norm SN
@@ -716,7 +713,8 @@ Norm VSA/suissetec, Anlagen für die Liegenschaftsentwässerung – Planung und 
 Richtlinie VSA, Regenwasserentsorgung, Ausgabe 2002, mit
 Update 2008
 Luftreinhaltung
-Richtlinie des Bundesamtes für Umwelt, Wald und Landschaft, Luftreinhaltung auf Baustellen, Baurichtlinie Luft, Ausgabe 2002
+Richtlinie des Bundesamtes für Umwelt, Luftreinhaltung auf
+Baustellen (Baurichtlinie Luft), Ausgabe 2009
 Erdbebenvorsorge
 Norm SIA 260–267 (2003), Tragwerksnormen
 Merkblatt SIA 2018 (2004), Überprüfung bestehender Gebäude bezüglich Erdbeben
@@ -726,14 +724,16 @@ Der privaten Kontrolle werden hinsichtlich Projekt und Ausführung
 unterstellt:
 3.140
 (im Fachbereich Schutz vor Lärm)
-a. die Bestimmungen über die Abschirmung von Gebäuden gegen äusseren und inneren Lärm (§§ 13–14);
+a. die Bestimmungen über die Abschirmung von Gebäuden gegen äusseren und inneren Lärm (§§ 13–14),
+b.64 die Bestimmungen über den Lärm von Luft/WasserWärmepumpen (Art. 7 Abs. 1, Art. 32 und Anhang 6 der
+Lärmschutz-Verordnung [LSV] vom 15. Dezember 198612);
 3.249
+
+1. 4. 15 - 88
 
 (im Fachbereich Wärmedämmung)
 a.53 die Bestimmungen über den Wärmeschutz von Bauten
 und Anlagen (§§ 15, 16 Abs. 1 lit. a, 18 und Wärmedämmvorschriften),
-
-1. 10. 14 - 86
 
 17
 
@@ -746,8 +746,6 @@ sofern die Zielerreichung ausschliesslich mittels Massnahmen an der Wärmedämmu
 die Bestätigung nur in Kombination mit der Bestätigung
 der entsprechenden Fachbereiche;
 3.342
-
-3.4.149
 
 18
 
@@ -768,27 +766,24 @@ EnerG7), und Elektrizitätserzeugungsanlagen (§ 12 b
 EnerG7),
 f.61 die Bestimmungen über den Höchstanteil an nichterneuerbaren Energien (§ 47 a, § 10 a EnerG7 und die entsprechenden Bestimmungen der Wärmedämmvorschriften),
 sofern die Zielerreichung ausschliesslich mittels heizungstechnischer Massnahmen erfolgt; sind zur Zielerreichung
-auch andere Massnahmen erforderlich, gilt die Bestätigung nur in Kombination mit der Bestätigung der entsprechenden Fachbereiche;
+auch andere Massnahmen erforderlich, gilt die Bestätigung nur in Kombination mit der Bestätigung der entsprechenden Fachbereiche,
+g.64 die Bestimmungen über den Lärm von Luft/WasserWärmepumpen (Art. 7 Abs. 1, Art. 32 und Anhang 6
+LSV12), sofern sie mittels einfacher Massnahmen gemäss
+Formular der Fachstelle Lärmschutz eingehalten werden
+können;
+
+Besondere Bauverordnung I (BBV I)
+
+3.4.149
+
+3.4.242
+
+700.21
+
 (im Fachbereich Klima- und Belüftungsanlagen)
 a.61 die Bestimmungen über Klima- und Belüftungsanlagen
 (§§ 29, 30, 37, 45 Abs. 2 und 3, 48 c sowie Anhang Ziff. 1.2
 und 2.3),
-
-Besondere Bauverordnung I (BBV I)
-
-3.4.242
-
-3.557
-3.6
-
-48
-
-3.762
-
-3.862
-
-700.21
-
 b.52 die Bestimmungen über den Wärmeschutz von Bauten
 und Anlagen (§§ 15, 16 Abs. 1 lit. c, 18 und Wärmedämmvorschriften),
 c.61 die Bestimmungen über den Höchstanteil an nichterneuerbaren Energien (§ 47 a, § 10 a EnerG7 und die entsprechenden Bestimmungen der Wärmedämmvorschriften),
@@ -798,7 +793,13 @@ d. die Bestimmungen über Abluftanlagen von Wirtschaftsküchen (§ 41 sowie Anha
 (im Fachbereich Beleuchtungsanlagen)
 a.61 die Bestimmungen über Beleuchtungsanlagen (§§ 29
 Abs. 1 und 45 Abs. 3 sowie Anhang Ziff. 1.2);
+
+3.557
+
 ...
+
+3.648
+
 (im Fachbereich Industrieabwasser und Industrieabfall)
 a.62 die Bestimmungen über Behandlung und Ableitung von
 Industrieabwasser (Art. 7 und 12 Gewässerschutzgesetz10,
@@ -811,18 +812,23 @@ a. die Bestimmungen über die Löschwasserrückhaltung
 (Art. 16 Gewässerschutzverordnung11 sowie Anhang
 Ziff. 2.4 BVV),
 b. die Bestimmungen über Absicherung von Güterumschlagplätzen (Art. 16 Gewässerschutzverordnung11 sowie Anhang Ziff. 2.4 BVV);
-(im Fachbereich Lager- und Betriebsanlagen sowie Gebindelager)
-a. die Bestimmungen über Lager- und Betriebsanlagen sowie Gebindelager mit wassergefährdenden Flüssigkeiten
-(Art. 22 ff. Gewässerschutzgesetz10 sowie Anhang Ziff. 2.5
-BVV);
 
-1. 10. 14 - 86
+3.762
+
+1. 4. 15 - 88
 
 19
 
 700.21
 
 Besondere Bauverordnung I (BBV I)
+
+3.862
+
+(im Fachbereich Lager- und Betriebsanlagen sowie Gebindelager)
+a. die Bestimmungen über Lager- und Betriebsanlagen sowie Gebindelager mit wassergefährdenden Flüssigkeiten
+(Art. 22 ff. Gewässerschutzgesetz10 sowie Anhang Ziff. 2.5
+BVV);
 
 3.948
 
@@ -858,12 +864,6 @@ LS 700.1.
 8 SR 730.01.
 9 SR 814.01.
 10 SR 814.20.
-11 SR 814.201.
-12 SR 814.41.
-13 SR 814.600.
-14 SR 814.610.
-15 SR 814.680.
-16 SR 814.911.
 2
 
 20
@@ -872,10 +872,16 @@ Besondere Bauverordnung I (BBV I)
 
 700.21
 
-17
+11
 
-Text siehe OS 48, 193 und 194.
-In Kraft seit 1. Januar 1982 (OS 48, 303).
+SR 814.201.
+SR 814.41.
+13 SR 814.600.
+14 SR 814.610.
+15 SR 814.680.
+16 SR 814.911.
+17 Text siehe OS 48, 193 und 194.
+18 In Kraft seit 1. Januar 1982 (OS 48, 303).
 19 Eingefügt durch RRB vom 6. November 1985 (OS 49, 553). Bisherige §§ 42–
 44 werden §§ 50–52.
 20 Eingefügt durch RRB vom 6. November 1985 (OS 49, 553). In Kraft seit 1. Juli
@@ -912,24 +918,24 @@ In Kraft seit 1. Januar 1982 (OS 48, 303).
 1997 (OS 54, 120).
 37 Eingefügt durch RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober
 1997 (OS 54, 120).
-38 Fassung gemäss RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober
+12
+
+1. 4. 15 - 88
+
+21
+
+700.21
+38
+
+Besondere Bauverordnung I (BBV I)
+
+Fassung gemäss RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober
 1997 (OS 54, 120).
 39 Eingefügt durch RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober
 1997.
 40 Fassung gemäss RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober
 1997.
-18
-
-1. 10. 14 - 86
-
-21
-
-700.21
-41
-
-Besondere Bauverordnung I (BBV I)
-
-Eingefügt durch RRB vom 2. Juli 1997 (OS 54, 132). In Kraft seit 1. August
+41 Eingefügt durch RRB vom 2. Juli 1997 (OS 54, 132). In Kraft seit 1. August
 1997.
 42 Fassung gemäss RRB vom 3. Februar 1999 (OS 55, 108). In Kraft seit 1. April
 1999.
@@ -968,11 +974,26 @@ seit 1. Juni 2013.
 seit 1. Juni 2013.
 60 Eingefügt durch RRB vom 27. Februar 2013 (OS 68, 192; ABl 2013-03-08). In
 Kraft seit 1. Juni 2013.
-61 Fassung gemäss RRB vom 27. Februar 2013 (OS 68, 192; ABl 2013-03-08). In
+
+22
+
+Besondere Bauverordnung I (BBV I)
+
+700.21
+
+61
+
+Fassung gemäss RRB vom 27. Februar 2013 (OS 68, 192; ABl 2013-03-08). In
 Kraft seit 1. Juni 2013.
 62 Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 236; ABl 2013-06-07). In Kraft
 seit 1. August 2013.
 63 Aufgehoben durch RRB vom 11. Juni 2014 (OS 69, 352; ABl 2014-06-20). In
 Kraft seit 1. Oktober 2014.
+64 Eingefügt durch RRB vom 29. Oktober 2014 (OS 70, 1; ABl 2014-11-07). In
+Kraft seit 1. März 2015.
+65 Fassung gemäss RRB vom 29. Oktober 2014 (OS 70, 1; ABl 2014-11-07). In
+Kraft seit 1. März 2015.
 
-22
+1. 4. 15 - 88
+
+23
