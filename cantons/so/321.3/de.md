@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "321.3"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2014-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/4291/show_as_json"
+version: "2015-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/4367/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16434"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerisch
 
 (EG StPO)
 
-Vom 10.03.2010 (Stand 01.07.2014)
+Vom 10.03.2010 (Stand 01.03.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -72,6 +72,10 @@ beschliesst:
 
 <sup>2</sup> In diesen Angelegenheiten kann auch der leitende Jugendanwalt oder die leitende Jugendanwältin einen Jugendanwalt oder eine Jugendanwältin oder einen Untersuchungsbeamten oder eine Untersuchungsbeamtin beauftragen.
 
+###### § 6<sup>bis</sup>\* Vollstreckbarerklärung von ausländischen Strafentscheiden
+
+<sup>1</sup> Zuständig für die Vollstreckbarerklärung von ausländischen Strafentscheiden ist der Amtsgerichtspräsident oder die Amtsgerichtspräsidentin. Gegen solche Entscheide ist die Beschwerde zulässig.
+
 ## 1.4. Allgemeine Verfahrensvorschriften
 
 ###### § 7 Ausstandsentscheide (Art. 59 StPO)
@@ -113,6 +117,10 @@ beschliesst:
 
 <sup>1</sup> Die Zustellung durch Veröffentlichung erfolgt im Amtsblatt des Kantons Solothurn.
 
+###### § 10<sup>bis</sup>\* Feiertage (Art. 90 StPO)
+
+<sup>1</sup> Für die Fristbestimmung gemäss Artikel 90 Absatz 2 StPO gelten als vom kantonalen Recht anerkannte Feiertage: Neujahr, der 2. Januar, Karfreitag, der Ostermontag, Auffahrt, der Pfingstmontag, der 1. Mai, Fronleichnam, Mariä Himmelfahrt, Allerheiligen, der 25. und der 26. Dezember.
+
 ###### § 11 Datenbearbeitung gemäss ViCLAS-Konkordat[^8]
 
 <sup>1</sup> Über Anträge der Zentralstelle ViCLAS gemäss Artikel 13 Absatz 1 Buchstabe b des ViCLAS-Konkordats entscheidet diejenige Strafbehörde, welche in der Strafsache als letzte Instanz entschieden hat.
@@ -127,7 +135,11 @@ beschliesst:
 
 ###### § 13 Ständig bestellte amtliche Sachverständige (Art. 183 Abs. 2 StPO)
 
-<sup>1</sup> Die Amteiärzte oder Amteiärztinnen nehmen die Funktion von ständig bestellten amtlichen Sachverständigen wahr, insbesondere im Rahmen der Leichenschau.
+<sup>1</sup> Die Funktion von ständig bestellten amtlichen Sachverständigen nehmen wahr:\*
+
+- a)\* für Legalinspektionen, körperliche Untersuchungen an lebenden Personen und die Beurteilung von Substanzen (Betäubungsmittel, Toxikologie etc.): der Kantonsarzt oder die Kantonsärztin, die Amteiärzte und Amteiärztinnen sowie die wissenschaftlichen Mitarbeitenden der Institute für Rechtsmedizin;
+- b)\* für die Beurteilung der Hafterstehungsfähigkeit: der Gefängnisarzt oder die Gefängnisärztin sowie die Ärzteschaft der Psychiatrischen Dienste des Kantons Solothurn;
+- c)\* für die Beurteilung von Motorfahrzeugen (inkl. Zubehör): die technischen Verkehrsexperten und Verkehrsexpertinnen der Motorfahrzeugkontrolle Solothurn.
 
 ## 1.6. Zwangsmassnahmen
 
@@ -195,7 +207,9 @@ beschliesst:
 
 <sup>2</sup> Dasselbe Recht steht bei Übertretungen nach eidgenössischem und kantonalem Nebenstrafrecht dem sachlich zuständigen Departement zu, welches Strafanzeige erstattet hat.
 
-<sup>3</sup> Der Staatsanwalt oder die Staatsanwältin, der oder die die Anklage vor dem erstinstanzlichen Gericht vertritt, kann die Berufung im Sinne von Artikel 399 Absatz 1 StPO erklären und nach Artikel 231 Absatz 2 StPO dem erstinstanzlichen Gericht zu Handen der Verfahrensleitung des Berufungsgerichts die Fortsetzung der Sicherheitshaft beantragen.
+<sup>3</sup> Der Staatsanwalt oder die Staatsanwältin, der oder die die Anklage vor dem erstinstanzlichen Gericht vertritt, kann die Berufung im Sinne von Artikel 399 Absatz 1 StPO anmelden und nach Artikel 231 Absatz 2 StPO dem erstinstanzlichen Gericht zu Handen der Verfahrensleitung des Berufungsgerichts die Fortsetzung der Sicherheitshaft beantragen.\*
+
+<sup>4</sup> Der Staatsanwalt oder die Staatsanwältin ist zum Einlegen der Beschwerde gegen Entscheide des Haftrichters oder der Haftrichterin beim Obergericht und zum Einlegen von Rechtsmitteln gegen dessen Entscheide beim Bundesgericht befugt.\*
 
 ## 1.10. Kosten
 
@@ -273,6 +287,10 @@ beschliesst:
 ###### § 35 Sicherung des Massnahmenvollzugs
 
 <sup>1</sup> Zur Sicherung einer rechtskräftig angeordneten vorsorglichen oder definitiven, stationären Schutzmassnahme kann der Jugendanwalt oder die Jugendanwältin Jugendliche für längstens sieben Tage in Haft setzen. Dauert die Haft länger als sieben Tage, so ist die Zustimmung der Haftrichterin oder des Haftrichters erforderlich.
+
+###### § 35<sup>bis</sup>\* Vollstreckbarerklärung von ausländischen Strafentscheiden
+
+<sup>1</sup> Das Jugendgericht ist zuständig für die Vollstreckbarerklärung von ausländischen Strafentscheiden. Gegen solche Entscheide ist die Beschwerde zulässig.
 
 ### 1.12.4. Kosten
 
@@ -362,21 +380,39 @@ GS 105, 51
 | 11.03.2012 | 01.07.2012 | § 9<sup>ter</sup> | eingefügt | GS 2012, 16 |
 | 13.11.2013 | 01.07.2014 | § 17 Abs. 1 | geändert | GS 2013, 49 |
 | 13.11.2013 | 01.07.2014 | § 27 Abs. 2 | geändert | GS 2013, 49 |
+| 12.11.2014 | 01.03.2015 | § 6<sup>bis</sup> | eingefügt | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 10<sup>bis</sup> | eingefügt | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 13 Abs. 1 | geändert | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 13 Abs. 1, a) | eingefügt | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 13 Abs. 1, b) | eingefügt | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 13 Abs. 1, c) | eingefügt | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 24 Abs. 3 | geändert | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 24 Abs. 4 | eingefügt | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 35<sup>bis</sup> | eingefügt | GS 2014, 63 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.03.2010 | 01.01.2011 | Erstfassung | GS 105, 51 |
+| § 6<sup>bis</sup> | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
 | § 9 Abs. 1<sup>bis</sup> | 09.11.2011 | 01.03.2012 | eingefügt | GS 2011, 28 |
 | § 9 Abs. 1<sup>ter</sup> | 09.11.2011 | 01.03.2012 | eingefügt | GS 2011, 28 |
 | § 9 Abs. 1<sup>quater</sup> | 09.11.2011 | 01.03.2012 | eingefügt | GS 2011, 28 |
 | § 9<sup>bis</sup> | 11.03.2012 | 01.07.2012 | eingefügt | GS 2012, 16 |
 | § 9<sup>ter</sup> | 11.03.2012 | 01.07.2012 | eingefügt | GS 2012, 16 |
+| § 10<sup>bis</sup> | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
+| § 13 Abs. 1 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
+| § 13 Abs. 1, a) | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
+| § 13 Abs. 1, b) | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
+| § 13 Abs. 1, c) | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
 | § 17 Abs. 1 | 13.11.2013 | 01.07.2014 | geändert | GS 2013, 49 |
 | § 21 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 24 Abs. 3 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
+| § 24 Abs. 4 | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
 | § 27 Abs. 2 | 13.11.2013 | 01.07.2014 | geändert | GS 2013, 49 |
 | § 31 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 35<sup>bis</sup> | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
 
 [^1]: SR 312.0.
 [^2]: BGS 111.1.
