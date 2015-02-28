@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "242.25"
 title: "Verordnung über die Notariatsverwaltung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/130320/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/130321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23165"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ stellt in der Regel Antrag.
 3 Es kann mit den Notariaten die Kontrakte abschliessen, durch
 welche das Globalbudget auf die einzelnen Ämter übertragen wird.
 
-1. 1. 11 - 71
+1. 4. 15 - 88
 
 1
 
@@ -111,8 +111,8 @@ Angestellte
 behörde für die ührigen Angestellten.
 2 Das Notariatsinspektorat kann den Notariaten im Rahmen der
 zur Verfügung stehenden Mittel die Anstellung von Personal ausserhalb des Stellenplans für das einzelne Notariat bewilligen.
-3 Für die Gewährung von Zulagen gemäss §§ 25, 26 Abs. 1 bis 3 und
-27 Personalverordnung4 ist das Einvernehmen mit dem Notariatsinspektorat erforderlich.
+3 Für die Gewährung von Zulagen gemäss §§ 25, 26 Abs. 1–3 und 27
+Personalverordnung4 ist das Einvernehmen mit dem Notariatsinspektorat erforderlich.
 § 13. Das Notariatsinspektorat erteilt die erweiterten Befugnisse Erweiterte
 Befugnisse
 im Sinne von § 13 ff. NotG8 an Mitarbeiterinnen und Mitarbeiter.
@@ -139,7 +139,7 @@ einem Notar-Stellvertreter oder einer Notar-Stellvertreterin obliegt und Verweis
 der Verwaltungskommission, gegenüber den übrigen Angestellten dem
 Notariatsinspektorat (§ 29 Personalgesetz3).
 
-1. 1. 11 - 71
+1. 4. 15 - 88
 
 3
 
@@ -154,8 +154,7 @@ dauernden Vakanzen.
 
 Amtsübergaben
 
-§ 21. Das Notariatsinspektorat trifft im Zusammenhang mit
-Amtsübergaben die erforderlichen Anordnungen.
+§ 21. Das Notariatsinspektorat trifft im Zusammenhang mit Amtsübergaben die erforderlichen Anordnungen.
 
 IV. Amtsräume
 Miete
@@ -202,32 +201,33 @@ Notariatsverwaltungsverordnung
 242.25
 
 VII. Notariatsinspektorat
-§ 28. Dem Notariatsinspektorat stehen ein oder mehrere Nota- Notariatsriatsinspektoren oder -inspektorinnen vor. Stehen mehrere Inspekto- inspektoren
-ren oder Inspektorinnen im Amt, betraut die Verwaltungskommission
-einen oder eine von ihnen mit der Geschäftsleitung.
+§ 28.10 Dem Notariatsinspektorat steht ein Geschäftsleiter oder Geschäftseine Geschäftsleiterin vor. Die Stellvertretung wird von einem Nota- leitung
+riatsinspektor oder von einer Notariatsinspektorin ausgeübt. Bei mehreren bestimmt die Verwaltungskommission die Stellvertretung.
 § 29. 1 Das Notariatsinspektorat inspiziert in der Regel einmal Aufsicht
 jährlich jedes seiner Aufsicht unterstehende Amt und lässt die Rechnungsführung dieser Ämter durch den Notariatsrevisor prüfen.
 2 Über Inspektionen und Revisionen werden der Verwaltungskommission schriftliche Berichte erstattet.
 § 30. 1 Das Notariatsinspektorat kann den Ämtern im Einzelfall, Anweisungen
 insbesondere im Zusammenhang mit Inspektionen und Revisionen,
 verbindliche Anweisungen, auch über die Rechtsanwendung, erteilen
-und Auflagen machen oder der Verwaltungskommission entsprechende Anträge stellen.
+und Auflagen machen oder der Verwaltungskommission entsprechende
+Anträge stellen.
 2 Der Erlass allgemeiner Dienstanweisungen in der Form von Kreisschreiben und Reglementen ist der Verwaltungskommission vorbehalten.
 § 31. Das Notariatsinspektorat erstattet der Verwaltungskom- Berichtmission jährlich Bericht über die Geschäftslast, die Geschäftsführung, erstattung
 die Personalsituation, die finanzielle Entwicklung, über den Stand der
 Grundbucheinführung und über die Tätigkeit des Notariatsinspektorates.
 
 VIII. Die erweiterte Geschäftsleitung
-§ 32. 1 Dem Notariatsinspektorat ist eine erweiterte Geschäftslei- Bestellung
-tung beigegeben. Sie besteht aus den Notariatsinspektoren oder -inspektorinnen sowie aus fünf Notaren oder Notarinnen. Der geschäftsleitende
-Notariatsinspektor oder die geschäftsleitende Notariatsinspektorin führt
-den Vorsitz.
+§ 32. 1 Dem Notariatsinspektorat ist eine erweiterte Geschäfts- Bestellung
+leitung beigegeben. Sie besteht aus dem Geschäftsleiter oder der
+Geschäftsleiterin des Notariatsinspektorates und dessen bzw. deren
+Stellvertretung sowie aus fünf Notaren oder Notarinnen. Weitere Notariatsinspektoren oder -innen nehmen an Sitzungen mit beratender
+Stimme teil. Der Geschäftsleiter oder die Geschäftsleiterin führt den
+Vorsitz.10
 2 Die fünf Notare oder Notarinnen werden von der Verwaltungskommission auf eine Amtsdauer von zwei Jahren gewählt. Eine zweimalige Wiederwahl ist zulässig.
 3 Die Notare und Notarinnen können der Verwaltungskommission
 Wahlvorschläge unterbreiten.
-§ 33. Das Sekretariat der erweiterten Geschäftsleitung wird vom Sekretariat
-Notariatsinspektorat besorgt.
-1. 1. 11 - 71
+
+1. 4. 15 - 88
 
 5
 
@@ -235,12 +235,17 @@ Notariatsinspektorat besorgt.
 
 Notariatsverwaltungsverordnung
 
+Sekretariat
+
+§ 33. Das Sekretariat der erweiterten Geschäftsleitung wird vom
+Notariatsinspektorat besorgt.
+
 Beschlussfassung
 
 § 34. 1 Die erweiterte Geschäftsleitung ist beschlussfähig, wenn
-drei Notare oder Notarinnen und ein Notariatsinspektor oder eine
-Notariatsinspektorin anwesend sind. Die Beschlüsse werden mit einfacher Mehrheit der Stimmen der anwesenden Mitglieder gefasst.
-2 Kommt ein Beschluss nicht einstimmig zu Stande, können zwei
+drei Notare oder Notarinnen und der Geschäftsleiter oder die Geschäftsleiterin des Notariatsinspektorates oder dessen bzw. deren Stellvertretung anwesend sind. Die Beschlüsse werden mit einfacher Mehrheit
+der Stimmen der anwesenden Mitglieder gefasst.10
+2 Kommt ein Beschluss nicht einstimmig zustande, können zwei
 Mitglieder der erweiterten Geschäftsleitung verlangen, dass das Geschäft der Verwaltungskommission zum Entscheid unterbreitet wird.
 
 Einberufung
@@ -298,8 +303,10 @@ In Kraft seit 1. Januar 2001 (OS 56, 184).
 8 LS 242.
 9 Fassung gemäss B vom 3. November 2010 (OS 65, 859; ABl 2010, 2525). In
 Kraft seit 1. Januar 2011.
+10 Fassung gemäss B vom 3. Dezember 2014 (OS 70, 7; ABl 2014-12-12). In Kraft
+seit 1. März 2015.
 2
 
-1. 1. 11 - 71
+1. 4. 15 - 88
 
 7
