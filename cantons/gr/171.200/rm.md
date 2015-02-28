@@ -1,18 +1,20 @@
 ---
 jurisdiction: "GR"
 number: "171.200"
-title: "Gesetz über die Einwohnerregister"
+title: "Gesetz über die Einwohnerregister und weitere Personen- und Objektregister"
 lang: "rm"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/52027/rm"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/52031/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9817"
 format: "pdf"
 ---
 
 171.200
 
-Lescha davart ils registers d'abitantas e d'abitants (LRAb)
-dals 15-06-2010 (versiun dals 01-12-2010)
+Lescha davart ils registers d'abitantas e d'abitants e davart
+ulteriurs registers da persunas e d'objects * (lescha da
+registers, LRAb)
+dals 15-06-2010 (versiun dals 01-03-2015)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 al. 1 da la constituziun chantunala2),
@@ -26,23 +28,18 @@ Intent
 Questa lescha regla l'execuziun da la lescha federala davart l'armonisaziun dals
 registers d'abitants e d'auters registers uffizials da persunas (lescha davart
 l'armonisaziun dals registers) 4). Ella regla en spezial la gestiun dals registers
-communals d'abitantas e d'abitants sco er il domicil e la dimora.
+communals d'abitantas e d'abitants sco er il domicil e la dimora. *
+2
+Plinavant regla ella la communicaziun da datas dals registers communals da
+persunas e d'objects al chantun sco er la gestiun d'ina plattafurma chantunala da
+datas. *
 Art. 2
 Cumpetenza
 1
 Per l'execuziun da questa lescha èn cumpetentas las vischnancas.
 2
 La regenza designescha las autoritads chantunalas cumpetentas.
-Art. 3
-Noziuns
-1
-La significaziun da las noziuns en questa lescha sa drizza tenor las definiziuns da la
-lescha davart l'armonisaziun dals registers sco er dals relaschs executivs respectivs.
-En spezial signifitgeschan:
-a)
-vischnanca da domicil: vischnanca, nua ch'ina persuna sa trategna cun
-l'intenziun da restar permanentamain per stabilir là il center da sia vita, che sto
-esser evident per terzas persunas;
+
 1)
 2)
 3)
@@ -58,14 +55,21 @@ CS 431.02
 1
 
 171.200
+Art. 3
+Noziuns
+1
+La significaziun da las noziuns en questa lescha sa drizza tenor las definiziuns da la
+lescha davart l'armonisaziun dals registers sco er dals relaschs executivs respectivs.
+En spezial signifitgeschan:
+a)
+vischnanca da domicil: vischnanca, nua ch'ina persuna sa trategna cun
+l'intenziun da restar permanentamain per stabilir là il center da sia vita, che sto
+esser evident per terzas persunas;
 b)
-c)
-
-d)
-
 vischnanca da dimora: vischnanca, nua ch'ina persuna sa trategna per in
 tschert intent senza l'intenziun da restar permanentamain, e quai durant almain
 90 dis successivs u durant almain 90 dis entaifer 1 onn;
+c)
 chasada collectiva: chasas da persunas attempadas e da tgira; chasas d'abitar e
 d'educaziun per uffants e per giuvenils; internats sco er chasas da dimora per
 scolaras e per scolars, per emprendistas e per emprendists sco er per studentas
@@ -73,9 +77,9 @@ e per students; instituziuns per persunas cun impediments; ospitals, chasas da
 cura ed instituziuns sumegliantas dal sectur da la sanadad; instituziuns da
 l'execuziun da chastis e da mesiras; alloschis collectivs per requirentas e per
 requirents d'asil; claustras ed auters alloschis d'uniuns religiusas;
+d)
 ovras industrialas: gestiunarias e gestiunaris privats u publics d'infrastructuras
 dal provediment d'aua e d'energia sin il territori d'ina vischnanca.
-
 Art. 4
 Gratuitadad
 1
@@ -102,6 +106,10 @@ Caracteristicas minimalas
 1
 Las caracteristicas che ston esser cuntegnidas minimalmain en ils registers
 d'abitantas e d'abitants sa drizzan tenor il dretg surordinà.
+
+2
+
+171.200
 Art. 7
 Ulteriuras caracteristicas
 1
@@ -112,14 +120,8 @@ Caracteristicas facultativas
 1
 Per ademplir sias incumbensas legalas po la vischnanca fixar ulteriuras
 caracteristicas che ston esser cuntegnidas en il register d'abitantas e d'abitants.
-
 2
-
-171.200
-2
-
 La regenza po restrenscher la schelta da las caracteristicas facultativas.
-
 Art. 9
 Registraziun da las caracteristicas
 1
@@ -158,6 +160,10 @@ ovras industrialas.
 3
 Las datas ston vegnir transmessas a la vischnanca, sch'ella dumonda quai. L'access
 a las datas po avair lieu tras ina procedura d'invista.
+
+3
+
+171.200
 Art. 11
 Indicaziuns da persunas privatas
 1
@@ -172,11 +178,7 @@ Art. 12
 Domicil e dimora
 1
 Il domicil sa chatta en la vischnanca da domicil (domicil principal).
-3
-
-171.200
 2
-
 Ultra da la vischnanca da domicil po ina persuna avair ina u pliras vischnancas da
 dimora (domicil secundar).
 Art. 13
@@ -208,6 +210,10 @@ entaifer 14 dis las persunas ch'èn entradas da nov e che sa trategnan durant al
 90 dis successivs u durant almain 90 dis entaifer 1 onn en questa chasada.
 2
 Da medema maniera ston vegnir annunziads las extradas ed ils mortoris.
+
+4
+
+171.200
 Art. 15
 2. locaturas e locaturs, patrunas e patruns
 1
@@ -227,10 +233,6 @@ Art. 16
 1
 Tgi che avra u terminescha in manaschi manà en moda commerziala, sto annunziar
 quai entaifer 14 dis a la vischnanca.
-
-4
-
-171.200
 Art. 17
 Scrittiras
 1
@@ -260,6 +262,10 @@ REA e register dals objects
 1
 Il numer administrativ u fisic da las abitaziuns sto vegnir manà sco caracteristica en
 il REA ed en il register dals objects.
+
+5
+
+171.200
 Art. 20
 Funtaunas da datas
 1
@@ -283,10 +289,6 @@ Sche las funtaunas da datas ch'èn numnadas qua survart e sch'ina inspecziun al 
 na bastan betg, èn las abitantas ed ils abitants da las immobiglias medemamain
 obligads da dar infurmaziuns davart las abitaziuns sco er davart las abitantas e davart
 ils abitants da l'immobiglia respectiva.
-
-5
-
-171.200
 Art. 21
 Dretg d'access e da montascha
 1
@@ -324,6 +326,10 @@ vegnia introducida.
 3
 Cur che la communicaziun e la publicaziun han gì lieu, vala la numeraziun da las
 abitaziuns sco introducida.
+
+6
+
+171.200
 Art. 24
 Contracts da locaziun e numer da l'abitaziun
 1
@@ -343,12 +349,7 @@ documents che vegnan inoltrads cun la dumonda da construcziun;
 b)
 da communitgar midadas che vegnan fatgas vi da questa numeraziun, suenter
 che la dumonda da construcziun è vegnida inoltrada;
-
-6
-
-171.200
 c)
-
 d'attribuir novs numers uffizials a tut quellas abitaziuns che vegnan partidas u
 reunidas e da communitgar quests novs numers.
 2
@@ -379,28 +380,78 @@ Art. 28
 En cas da partenzas, da midadas da chasa e d'arrivs da persunas cun domicil u cun
 dimora barattan las vischnancas las datas correspundentas tranter lur registers
 d'abitantas e d'abitants directamain sur la SEDEX.
+
+7
+
+171.200
 Art. 29
 3. cun il chantun
 1
-La vischnanca furnescha al chantun las datas da ses registers da persunas e dals
-objects. La regenza regla l'indemnisaziun per furniziuns da datas che surpassan las
-furniziuns da datas a la confederaziun.
+La vischnanca furnescha al chantun las datas da ses registers da persunas e
+d'objects. La regenza regla la furma e la periodicitad sco er l'indemnisaziun per
+furniziuns da datas che surpassan las furniziuns da datas a la confederaziun. *
 2
-Per quest intent po il chantun manar ina plattafurma da datas.
+…*
 3
-Las datas dastgan vegnir duvradas mo per evaluaziuns statisticas e per ulteriurs
-intents previs da la legislaziun. Las datas ston vegnir anonimisadas, uschespert che
-l'intent da l'elavuraziun permetta quai.
+…*
 Art. 30
 4. cun las ovras industrialas
 1
 La vischnanca po communitgar datas a las ovras industrialas, sche quai gida a
 garantir l'infrastructura sin ses territori communal. Quai po avair lieu tras ina
 procedura d'invista e cunter ina indemnisaziun.
+Art. 30a *
 
-7
+Plattafurma da datas
+1. register da persunas e d'objects
+1
+Il chantun po manar ina plattafurma da datas che sa cumpona en spezial d'in
+register central da persunas e d'in register central d'objects.
+2
+Il register central da persunas cuntegna las datas dals registers communals
+d'abitantas e d'abitants sco er d'ulteriurs registers communals, chantunals e federals
+da persunas.
+3
+Il register central d'objects cuntegna datas dals registers communals, chantunals e
+federals d'objects.
+4
+Las datas dal register central da persunas e d'objects pon vegnir colliadas ina cun
+l'autra.
+Art. 30b *
+2. intent ed access
+1
+Las datas dal register central da persunas e d'objects servan al chantun ed a las
+vischnancas per ademplir lur incumbensas legalas e per far evaluaziuns statisticas.
+2
+Ils uffizis chantunals survegnan access a las datas ch'els dovran per ademplir lur
+incumbensas legalas.
+3
+La regenza designescha, tge instituts da dretg public dal chantun che survegnan
+access a las datas ch'els dovran per ademplir lur incumbensas legalas.
+4
+La regenza conceda a las autoritads communalas access a las datas che pertutgan
+lur territori e ch'ellas dovran per ademplir lur incumbensas legalas.
+5
+L'access tenor ils alineas 2, 3 e 4 po avair lieu tras ina procedura d'invista.
+6
+La regenza regla la dimensiun da l'access dals posts e da las autoritads autorisadas
+sco er l'indemnisaziun. Ella retira il dretg d'access, sche las datas vegnan utilisadas
+en moda abusiva.
+
+8
 
 171.200
+Art. 30c *
+3. ulteriuras disposiziuns
+1
+Las datas ston vegnir anonimisadas, uschespert che l'intent da l'elavuraziun
+permetta quai.
+2
+Ils access a las datas da persunas ston vegnir protocollads e controllads.
+3
+La regenza regla ils detagls davart ils standards tecnics, davart las prescripziuns
+organisatoricas minimalas e davart las obligaziuns da cooperaziun dals posts e da las
+autoritads che han in dretg d'access.
 Art. 31
 Ulteriuras ed atgnas retschertgas da datas
 1
@@ -439,6 +490,9 @@ da las datas sco er la procedura d'infurmaziun.
 La vischnanca po incassar ina taxa per dar infurmaziuns or dal register d'abitantas e
 d'abitants.
 
+9
+
+171.200
 6. Dimora statistica
 Art. 33
 Definiziun e regulaziun speziala
@@ -452,10 +506,6 @@ Obligaziun d'annunziar l'arriv e la partenza
 1
 La regenza regla las obligaziuns d'annunziar l'arriv e la partenza per persunas cun
 ina dimora statistica.
-
-8
-
-171.200
 Art. 35
 Registraziun
 1
@@ -489,9 +539,9 @@ Svizzers dals 20 da matg 19841).
 
 1)
 
-CUL 1984, 1289
+10
 
-9
+CUL 1984, 1289
 
 171.200
 Art. 40
@@ -508,47 +558,135 @@ La regenza fixescha il termin da l'entrada en vigur da questa lescha 2).
 1)
 2)
 
-10
-
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 messa en vigur cun CR dals 26 d'october 2010 per il 1. december 2010
+
+11
 
 171.200
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 15-06-2010
+17-02-2015
+17-02-2015
+17-02-2015
+17-02-2015
+17-02-2015
+17-02-2015
+17-02-2015
+17-02-2015
+17-02-2015
+
+12
 
 Entrada en vigur
 01-12-2010
+01-03-2015
+01-03-2015
+01-03-2015
+01-03-2015
+01-03-2015
+01-03-2015
+01-03-2015
+01-03-2015
+01-03-2015
 
 Element
 relasch
+titel dal relasch
+Art. 1 al. 1
+Art. 1 al. 2
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 3
+Art. 30a
+Art. 30b
+Art. 30c
 
 Modificaziun
 emprima versiun
+midada
+midada
+integraziun
+midada
+aboliziun
+aboliziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
--
-
-11
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
 
 171.200
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
-
-12
+titel dal relasch
+Art. 1 al. 1
+Art. 1 al. 2
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 3
+Art. 30a
+Art. 30b
+Art. 30c
 
 Conclus
 15-06-2010
+17-02-2015
+17-02-2015
+17-02-2015
+17-02-2015
+17-02-2015
+17-02-2015
+17-02-2015
+17-02-2015
+17-02-2015
 
 Entrada en vigur
 01-12-2010
+01-03-2015
+01-03-2015
+01-03-2015
+01-03-2015
+01-03-2015
+01-03-2015
+01-03-2015
+01-03-2015
+01-03-2015
 
 Modificaziun
 emprima versiun
+midada
+midada
+integraziun
+midada
+aboliziun
+aboliziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
--
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+
+13

@@ -1,19 +1,18 @@
 ---
 jurisdiction: "GR"
 number: "171.200"
-title: "Gesetz über die Einwohnerregister"
+title: "Gesetz über die Einwohnerregister und weitere Personen- und Objektregister"
 lang: "de"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/52027/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/52031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9817"
 format: "pdf"
 ---
 
 171.200
 
-Gesetz über die Einwohnerregister
-(Einwohnerregistergesetz, ERG)
-Vom 15. Juni 2010 (Stand 1. Dezember 2010)
+Gesetz über die Einwohnerregister und weitere Personenund Objektregister * (Einwohnerregistergesetz, ERG)
+Vom 15. Juni 2010 (Stand 1. März 2015)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 der Kantonsverfassung2),
@@ -25,9 +24,12 @@ Art. 1
 Zweck
 1
 Dieses Gesetz dient dem Vollzug des Bundesgesetzes über die Harmonisierung der
-Einwohnerregister und anderer amtlicher Personenregister 4). Es regelt insbesondere
+Einwohnerregister und anderer amtlicher Personenregister. Es regelt insbesondere
 die Führung der kommunalen Einwohnerregister sowie die Niederlassung und den
-Aufenthalt.
+Aufenthalt. *
+2
+Es regelt zudem die Bekanntgabe von Daten aus den kommunalen Personen- und
+Objektregistern an den Kanton und den Betrieb einer kantonalen Datenplattform. *
 Art. 2
 Zuständigkeit
 1
@@ -38,12 +40,10 @@ Die Regierung bezeichnet die zuständigen kantonalen Behörden.
 1)
 2)
 3)
-4)
 
 GRP 2009/2010, 814
 BR 110.100
 Seite 707
-Registerharmonisierungsgesetz, SR 431.02
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -101,7 +101,8 @@ Die Regierung kann zusätzliche im Einwohnerregister zu führende Merkmale festl
 Art. 8
 Fakultative Merkmale
 1
-Die Gemeinde kann zur Erfüllung ihrer gesetzlichen Aufgaben weitere im Ein wohnerregister zu führende Merkmale festlegen.
+Die Gemeinde kann zur Erfüllung ihrer gesetzlichen Aufgaben weitere im
+Einwohnerregister zu führende Merkmale festlegen.
 2
 Die Regierung kann die Auswahl der fakultativen Merkmale einschränken.
 Art. 9
@@ -329,22 +330,64 @@ Art. 29
 3. mit dem Kanton
 1
 Die Gemeinde liefert dem Kanton die Daten ihrer Personen- und Objektregister.
-Die Regierung regelt die Entschädigung für Datenlieferungen, welche diejenigen an
-den Bund übertreffen.
+Die Regierung regelt die Form und die Periodizität sowie die Entschädigung für Da tenlieferungen, welche diejenigen an den Bund übertreffen. *
 2
-Der Kanton kann dafür eine Datenplattform betreiben.
+…*
 3
-Die Daten dürfen nur für statistische Auswertungen und weitere von der Gesetzge bung vorgesehene Zwecke verwendet werden. Die Daten sind zu anonymisieren, sobald es der Zweck des Bearbeitens erlaubt.
+…*
 Art. 30
 4. mit den industriellen Werken
 1
 Die Gemeinde kann den industriellen Werken Daten bekanntgeben, soweit dies
 dem Betrieb der Infrastruktur auf ihrem Gemeindegebiet dient. Dies kann durch ein
 Abrufverfahren und gegen Entgelt erfolgen.
+Art. 30a *
+
+Datenplattform
+1. Personen- und Objektregister
+1
+Der Kanton kann eine Datenplattform betreiben, welche namentlich aus einem
+zentralen Personen- und einem zentralen Objektregister besteht.
 
 7
 
 171.200
+2
+
+Das zentrale Personenregister enthält Daten der kommunalen Einwohnerregister
+sowie weiterer kommunaler, kantonaler und eidgenössischer Personenregister.
+3
+Das zentrale Objektregister enthält Daten der kommunalen, kantonalen und der
+eidgenössischen Objektregister.
+4
+Die Daten des zentralen Personen- und Objektregisters können miteinander verknüpft werden.
+Art. 30b *
+2. Zweck und Zugriff
+1
+Die Daten des zentralen Personen- und Objektregisters dienen dem Kanton und den
+Gemeinden zur Erfüllung ihrer gesetzlichen Aufgaben und zu statistischen Auswertungen.
+2
+Die Dienststellen des Kantons erhalten Zugriff auf die Daten, welche sie zur Erfül lung ihrer gesetzlichen Aufgaben benötigen.
+3
+Die Regierung bezeichnet die öffentlich-rechtlichen Anstalten des Kantons, welche
+Zugriff auf die Daten erhalten, die sie zur Erfüllung ihrer gesetzlichen Aufgaben
+benötigen.
+4
+Die Regierung gewährt Gemeindebehörden Zugriff auf die Daten, die ihr Gebiet
+betreffen und die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
+5
+Der Zugriff gemäss den Absätzen 2, 3 und 4 kann durch ein Abrufverfahren erfolgen.
+6
+Die Regierung regelt den Umfang des Zugriffs der berechtigten Stellen und Behörden sowie die Entschädigung. Sie entzieht die Zugriffsberechtigung bei missbräuchlicher Datenverwendung.
+Art. 30c *
+3. Weitere Bestimmungen
+1
+Die Daten sind zu anonymisieren, sobald es der Zweck des Bearbeitens erlaubt.
+2
+Die Zugriffe auf Personendaten sind zu protokollieren und zu überprüfen.
+3
+Die Regierung regelt die Details über technische Standards, organisatorische Mindestvorgaben und die Mitwirkungspflichten der zugriffsberechtigten Stellen und
+Behörden.
 Art. 31
 Zusätzliche und eigene Datenerhebungen
 1
@@ -353,6 +396,10 @@ Daten aus den Einwohnerregistern nicht ausreicht. Zudem kann sie eigene Datenerh
 2
 Ordnet die Regierung solche Datenerhebungen an, so sind die befragten Personen
 zur Auskunft verpflichtet.
+
+8
+
+171.200
 Art. 32
 Datenschutz
 1
@@ -390,10 +437,6 @@ An- und Abmeldepflicht
 1
 Die Regierung regelt die An- und Abmeldepflichten für Personen mit statistischem
 Aufenthalt.
-
-8
-
-171.200
 Art. 35
 Erfassung
 1
@@ -402,6 +445,10 @@ Art. 36
 Meldepflicht für Leitende von Kollektivhaushalten
 1
 Die Regierung regelt die Meldepflichten der Leiterinnen und Leiter von Kollektivhaushalten, welche statistischen Aufenthalt ihrer Bewohnenden begründen.
+
+9
+
+171.200
 Art. 37
 Datenlieferung an den Bund
 1
@@ -436,48 +483,136 @@ Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 3).
 2)
 3)
 
+10
+
 AGS 1984, 1289
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Mit RB vom 26. Oktober 2010 auf den 1. Dezember 2010 in Kraft gesetzt.
-
-9
 
 171.200
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 15.06.2010
-
-10
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
 
 Inkrafttreten
 01.12.2010
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
 
 Element
 Erlass
+Erlasstitel
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 3
+Art. 30a
+Art. 30b
+Art. 30c
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
--
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+
+11
 
 171.200
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 3
+Art. 30a
+Art. 30b
+Art. 30c
+
+12
 
 Beschluss
 15.06.2010
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
 
 Inkrafttreten
 01.12.2010
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
--
-
-11
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012

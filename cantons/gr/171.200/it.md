@@ -1,18 +1,20 @@
 ---
 jurisdiction: "GR"
 number: "171.200"
-title: "Gesetz über die Einwohnerregister"
+title: "Gesetz über die Einwohnerregister und weitere Personen- und Objektregister"
 lang: "it"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/52027/it"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/52031/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9817"
 format: "pdf"
 ---
 
 171.200
 
-Legge sui registri degli abitanti (LRAb)
-del 15 giugno 2010 (stato 1 dicembre 2010)
+Legge sui registri degli abitanti e su altri registri delle
+persone e degli oggetti * (legge sui registri degli abitanti,
+LRAb)
+del 15 giugno 2010 (stato 1 marzo 2015)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 cpv. 1 della Costituzione cantonale2); visto il messaggio del Governo
@@ -24,22 +26,17 @@ Art. 1
 Scopo
 1
 La presente legge serve all'esecuzione della legge federale sull'armonizzazione dei
-registri degli abitanti e di altri registri ufficiali di persone 4). Essa disciplina in particolare la tenuta dei registri degli abitanti comunali, nonché la residenza e il soggior no.
+registri degli abitanti e di altri registri ufficiali di persone 4). Essa disciplina in particolare la tenuta dei registri comunali degli abitanti, nonché la residenza e il soggior no. *
+2
+Essa disciplina inoltre la comunicazione al Cantone di dati dei registri comunali
+delle persone e degli oggetti, nonché la gestione di una piattaforma di dati cantonale. *
 Art. 2
 Competenza
 1
 La competenza per l'esecuzione della presente legge spetta ai comuni.
 2
 Il Governo designa le autorità cantonali competenti.
-Art. 3
-Definizioni
-1
-Il significato dei concetti espressi nella presente legge si conforma alle definizioni
-della legge sull'armonizzazione dei registri e delle relative disposizioni d'esecuzione.
-In particolare significano:
-a)
-comune di residenza: comune in cui una persona risiede con l'intenzione di
-stabilirvisi durevolmente per costituirvi il centro della propria vita in modo riconoscibile agli occhi di terzi;
+
 1)
 2)
 3)
@@ -55,20 +52,26 @@ Legge sull'armonizzazione dei registri, RS 431.02
 1
 
 171.200
+Art. 3
+Definizioni
+1
+Il significato dei concetti espressi nella presente legge si conforma alle definizioni
+della legge sull'armonizzazione dei registri e delle relative disposizioni d'esecuzione.
+In particolare significano:
+a)
+comune di residenza: comune in cui una persona risiede con l'intenzione di
+stabilirvisi durevolmente per costituirvi il centro della propria vita in modo riconoscibile agli occhi di terzi;
 b)
-c)
-
-d)
-
 comune di soggiorno: comune in cui una persona dimora per un determinato
 scopo almeno per 90 giorni consecutivi o per 90 giorni sull'arco di un anno,
 senza l'intenzione di stabilirvisi durevolmente;
+c)
 collettività: case per anziani e case di cura; alloggi e case di educazione per
 fanciulli e adolescenti; internati, nonché case per scolari, apprendisti e studenti; istituti per disabili; ospedali, cliniche e stabilimenti sanitari analoghi; istituti per l'esecuzione delle pene e delle misure; alloggi collettivi per richiedenti
 l'asilo; conventi e altri alloggi di organizzazioni religiose;
+d)
 servizi industriali: gestori di diritto privato o pubblico di infrastrutture per
 l'approvvigionamento idrico ed energetico sul territorio di un comune.
-
 Art. 4
 Carattere gratuito
 1
@@ -97,16 +100,15 @@ Caratteristiche supplementari
 1
 Il Governo può stabilire caratteristiche supplementari da tenere nel registro degli
 abitanti, se esiste una relativa base legale.
+2
+
+171.200
 Art. 8
 Caratteristiche facoltative
 1
 Per adempiere ai compiti conferitigli dalla legge, il comune può stabilire altre caratteristiche da tenere nei registri degli abitanti.
 2
 Il Governo può limitare la scelta delle caratteristiche facoltative.
-
-2
-
-171.200
 Art. 9
 Registrazione delle caratteristiche
 1
@@ -146,6 +148,9 @@ In singoli casi, per garantire l'attualità del registro degli oggetti e del REA
 per attribuire con sicurezza l'EWID, il comune può richiedere ai proprietari e alle
 amministrazioni immobiliari indicazioni sulle abitazioni, sugli inquilini e sugli utenti.
 
+3
+
+171.200
 3. Residenza e soggiorno
 Art. 12
 Domicilio e soggiorno
@@ -153,10 +158,6 @@ Domicilio e soggiorno
 Il domicilio si trova nel comune di residenza (domicilio principale, residenza).
 2
 Oltre a un comune di residenza, una persona può avere uno o più comuni di soggiorno (domicilio secondario, soggiorno).
-
-3
-
-171.200
 Art. 13
 Obbligo di annunciare l'arrivo e la partenza
 1
@@ -196,6 +197,10 @@ all'interno dello stesso immobile.
 3
 Il Governo può prevedere gli stessi obblighi di notifica anche per i datori di lavoro,
 per quanto riguarda i loro dipendenti.
+
+4
+
+171.200
 Art. 16
 3. Attività commerciali
 1
@@ -209,9 +214,7 @@ Chi si annuncia in un comune a scopo di soggiorno deve depositare l'autorizzazio
 3
 Chi parte da un comune ha diritto alla restituzione dei documenti depositati, fatte
 salve disposizioni di procedura penale.
-4
 
-171.200
 4. Numerazione delle abitazioni
 Art. 18
 Introduzione della numerazione
@@ -249,6 +252,10 @@ del comune, elenchi delle abitazioni e degli inquilini.
 Se le fonti di dati summenzionate e un sopralluogo non sono sufficienti, anche gli
 inquilini degli immobili sono tenuti a fornire informazioni in merito alle abitazioni e
 agli inquilini dell'immobile in questione.
+
+5
+
+171.200
 Art. 21
 Diritto di accedere e di apporre
 1
@@ -259,10 +266,6 @@ Obbligo di tollerare e di informare
 I proprietari e i conduttori devono tollerare il numero fisico dell'abitazione.
 2
 Se il numero viene danneggiato, cade o diviene illeggibile, devono informare il comune.
-
-5
-
-171.200
 Art. 23
 Comunicazione del numero dell'abitazione e pubblicazione
 1
@@ -302,14 +305,14 @@ interessate nuovi numeri ufficiali dell'abitazione e a notificare tali numeri.
 2
 Se il comune prescrive una numerazione fisica, in caso di nuove costruzioni e tra sformazioni, non appena le abitazioni sono agibili il committente deve apporre alle
 unità abitative dell'immobile, a proprie spese, in modo ben visibile e secondo il sistema prescritto, le targhette messe a disposizione gratuitamente dal comune.
+6
+
+171.200
 Art. 26
 Servizi industriali
 1
 Il comune può prescrivere ai servizi industriali l'utilizzo sul suo territorio del numero ufficiale dell'abitazione.
 
-6
-
-171.200
 5. Utilizzo dei dati
 Art. 27
 
@@ -324,18 +327,65 @@ In caso di partenza, trasloco e arrivo di persone con residenza o soggiorno, i c
 Art. 29
 3. con il Cantone
 1
-Il comune trasmette al Cantone i dati dei loro registri delle persone e degli oggetti.
-Il Governo disciplina l'indennità per le trasmissioni di dati che superano quelle alla
-Confederazione.
+Il comune trasmette al Cantone i dati dei suoi registri delle persone e degli oggetti.
+Il Governo disciplina la forma e la periodicità, nonché l'indennità per le trasmissioni
+di dati che superano quelle alla Confederazione. *
 2
-A questo scopo, il Cantone può gestire una piattaforma dati.
+…*
 3
-I dati possono essere utilizzati solo per valutazioni statistiche e per altri scopi previsti dalla legislazione. I dati vanno anonimizzati appena lo scopo dell'elaborazione
-lo consente.
+…*
 Art. 30
 4. con i servizi industriali
 1
 Il comune può comunicare dati ai servizi industriali per quanto ciò serva all'esercizio dell'infrastruttura sul suo territorio comunale. Ciò può avvenire tramite una procedura di richiamo e dietro indennizzo.
+Art. 30a *
+
+Piattaforma di dati
+1. Registro delle persone e degli oggetti
+1
+Il Cantone può gestire una piattaforma di dati che consiste segnatamente in un registro centrale delle persone e in un registro centrale degli oggetti.
+2
+Il registro centrale delle persone contiene i dati dei registri comunali degli abitanti,
+nonché di altri registri comunali, cantonali e federali delle persone.
+3
+Il registro centrale degli oggetti contiene i dati dei registri degli oggetti comunali,
+cantonali e federali.
+4
+I dati del registro centrale delle persone e degli oggetti possono essere collegati fra
+loro.
+
+7
+
+171.200
+Art. 30b *
+2. Scopo e accesso
+1
+I dati del registro centrale delle persone e degli oggetti servono al Cantone e ai comuni per l'adempimento dei compiti loro attribuiti dalla legge e per analisi statistiche.
+2
+I servizi del Cantone possono accedere ai dati di cui necessitano per adempiere i
+compiti loro attribuiti dalla legge.
+3
+Il Governo designa gli istituti di diritto pubblico del Cantone che sono autorizzati
+ad accedere ai dati di cui necessitano per adempiere i compiti loro attribuiti dalla
+legge.
+4
+Il Governo concede ad autorità comunali il diritto d'accesso ai dati che concernono
+il loro territorio e di cui necessitano per adempiere i compiti loro attribuiti dalla legge.
+5
+L'accesso conformemente ai capoversi 2, 3 e 4 può avvenire tramite una procedura
+di richiamo.
+6
+Il Governo disciplina l'estensione dell'accesso dei servizi e delle autorità aventi diritto, nonché l'indennità. In caso di utilizzo abusivo dei dati, esso revoca il diritto
+d'accesso.
+Art. 30c *
+3. Ulteriori disposizioni
+1
+I dati vanno anonimizzati appena lo scopo dell'elaborazione lo consente.
+2
+Gli accessi ai dati personali vanno documentati e controllati.
+3
+Il Governo disciplina i dettagli relativi a standard tecnici, prescrizioni organizzative
+minime e obblighi di partecipazione dei servizi e delle autorità aventi diritto d'acces so.
 Art. 31
 Rilevamenti supplementari e propri rilevamenti di dati
 1
@@ -352,19 +402,17 @@ Su richiesta, il comune fornisce informazioni sul nome, sull'anno di nascita e
 sull'indirizzo di singole persone tenute nel registro degli abitanti. Qualora questi dati
 vengano utilizzati esclusivamente per scopi ideali e non vengano trasmessi a terzi,
 possono essere resi noti tramite elenchi.
-
-7
-
-171.200
 2
-
 Il comune può comunicare altri dati riguardanti singole persone tenute nel registro
 degli abitanti, se è dimostrato un interesse legittimo.
 3
 È fatto salvo il diritto di bloccare la trasmissione di dati.
+8
+
+171.200
 4
+
 È vietata la trasmissione sistematica di dati a scopi di pubblicità commerciale.
-5
 Ogni residente o soggiornante può richiedere al comune informazioni in merito a
 tutti i dati che lo riguardano.
 6
@@ -373,6 +421,7 @@ concerne l'utilizzo dei dati, il diritto d'accesso, la procedura di correzione, 
 della conservazione e la cancellazione dei dati, la trasmissione dei dati e la procedura di informazione.
 7
 Il comune può riscuotere una tassa per informazioni dal registro degli abitanti.
+5
 
 6. Soggiorno statistico
 Art. 33
@@ -404,15 +453,17 @@ Trasmissione dei dati alla Confederazione
 Il Governo disciplina la trasmissione dei dati concernenti le persone con soggiorno
 statistico, in considerazione dei requisiti minimi dell'UST.
 
-8
-
-171.200
 7. Disposizioni finali
 Art. 38
 Pena
 1
 Chi infrange prescrizioni della presente legge viene punito dal comune con la mul ta fino a 2000 franchi.
+
+9
+
+171.200
 2
+
 In casi di lieve entità è possibile pronunciare un ammonimento o prescindere da
 un'azione penale.
 Art. 39
@@ -435,48 +486,136 @@ Il Governo stabilisce la data dell'entrata in vigore della presente legge 3).
 2)
 3)
 
+10
+
 AGS 1984, 1289
 Le modifiche del diritto previgente non vengono indicate.
 Posta in vigore il 1° dicembre 2010 con DG del 26 ottobre 2010
-
-9
 
 171.200
 
 Tabella modifiche - Secondo decisione
 Decisione
 15.06.2010
-
-10
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
 
 Entrata in vigore
 01.12.2010
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
 
 Elemento
 atto normativo
+titolo dell'atto normativo
+Art. 1 cpv. 1
+Art. 1 cpv. 2
+Art. 29 cpv. 1
+Art. 29 cpv. 2
+Art. 29 cpv. 3
+Art. 30a
+Art. 30b
+Art. 30c
 
 Cambiamento
 prima versione
+modifica
+modifica
+introduzione
+modifica
+abrogazione
+abrogazione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
--
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+
+11
 
 171.200
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+titolo dell'atto normativo
+Art. 1 cpv. 1
+Art. 1 cpv. 2
+Art. 29 cpv. 1
+Art. 29 cpv. 2
+Art. 29 cpv. 3
+Art. 30a
+Art. 30b
+Art. 30c
+
+12
 
 Decisione
 15.06.2010
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
 
 Entrata in vigore
 01.12.2010
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
 
 Cambiamento
 prima versione
+modifica
+modifica
+introduzione
+modifica
+abrogazione
+abrogazione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
--
-
-11
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
