@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/47163/fr"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/47165/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -1507,9 +1507,6 @@ Effectif probable des élèves du cercle
 209 à
 228 à
 
-Nombre de classes
-du cercle
-
 74
 95
 114
@@ -1520,6 +1517,8 @@ du cercle
 231
 252
 
+Nombre de classes
+du cercle
 4
 5
 6
@@ -1534,12 +1533,22 @@ du cercle
 
 Dès douze classes, le nombre de classes au tableau ci-dessus progresse
 d'une unité par tranche de dix-neuf à vingt et un élèves.
+3
+
+Lorsque l’effectif probable d’une classe est inférieur à 14, le Département
+peut déroger au nombre de classes fixé selon les alinéas précédents. Cas
+échéant, les dispositions sur l’ouverture et la fermeture de classes
+s’appliquent.58)
 c) Ecole
 secondaire
 
 Art. 9834) 1 Pour chaque degré du cercle scolaire secondaire, l'enseignement
 est organisé, en fonction de l'effectif des élèves, par modules de deux ou trois
 classes selon le tableau suivant :
+
+24
+
+410.111
 Effectif probable des élèves
 du degré considéré
 
@@ -1559,10 +1568,6 @@ Plus de 255
 4
 5
 6
-
-24
-
-410.111
 
 2
 
@@ -1607,6 +1612,10 @@ Art. 100 1 Les démarches des communes ou des syndicats scolaires tendant
 à l'ouverture et à la fermeture de classes doivent être portées à la
 connaissance du Département six mois au moins avant l'entrée en vigueur
 possible de ces mesures. Les cas exceptionnels demeurent réservés.
+
+25
+
+410.111
 2
 
 Les demandes et les décisions relatives à l'ouverture et à la fermeture de
@@ -1617,10 +1626,6 @@ perspectives d'admission à moyen terme (quatre années).41)
 Avant toute demande et toute décision d'ouverture et de fermeture de
 classe, l'ensemble des possibilités d'aménagement tendant à améliorer l'offre
 d'enseignement au sein même du cercle scolaire doivent être examinées.
-
-25
-
-410.111
 
 Ouverture de
 classes
@@ -1664,6 +1669,10 @@ Le Département peut surseoir à une fermeture de classe lorsque la
 répartition des élèves par classes d'un ou de deux degrés n'est pas
 possible.41)
 
+26
+
+410.111
+
 4
 
 Lorsque des raisons particulières le justifient, telles que l'impossibilité de
@@ -1672,11 +1681,6 @@ compte d'une situation difficile pour un enseignant dont l'emploi serait
 supprimé, le Département peut surseoir à la fermeture d'une classe pour une
 durée maximale de deux ans à partir du moment où la fermeture devrait
 normalement être ordonnée.42)
-
-26
-
-410.111
-
 Ouverture et
 fermeture de
 classe
@@ -1731,17 +1735,17 @@ partie des élèves d'une classe ou de plusieurs classes.
 
 En règle générale, la section de classe ne comptera pas moins de six élèves
 et pas plus de treize élèves.
+
+27
+
+410.111
+
 4
 
 Peuvent être enseignées par sections de classe les disciplines ou parties de
 disciplines suivantes : les activités manuelles (ACM, ACT), l'économie
 familiale, les travaux pratiques de biologie, le laboratoire de sciences et
 techniques et l'informatique.
-
-27
-
-410.111
-
 b) A l'école
 enfantine
 
@@ -1784,6 +1788,10 @@ niveau A : entre 15 et 23 élèves;
 niveau B : entre 13 et 21 élèves;
 niveau C : entre 9 et 14 élèves.
 
+28
+
+410.111
+
 Cas particuliers
 
 Art. 110 Dans des situations de rigueur, en particulier dans des cas d'effectifs
@@ -1792,12 +1800,8 @@ possible, le Service de l'enseignement peut autoriser, pour une durée
 n'excédant pas une année scolaire, un enseignement dispensé partiellement
 ou totalement par sections de classe, notamment en français, mathématique
 et allemand.
-
-28
-
-410.111
-
 CHAPITRE IV : Plan d'études
+
 Publication
 (art. 50 LS)
 
@@ -1838,6 +1842,11 @@ A l'école secondaire, ils peuvent bénéficier de structures particulières.
 Dans des cas exceptionnels, des élèves de moins de douze ans peuvent
 bénéficier de mesures limitées.
 Art. 114 et 11545)
+
+29
+
+410.111
+
 b) Renvoi
 
 Art. 11643) Le Gouvernement arrête, par voie de directives, les conditions
@@ -1845,10 +1854,6 @@ auxquelles doivent satisfaire les élèves concernés, le cadre général des
 aménagements et des allégements d'horaires, les ressources et le
 financement, ainsi que les dispositions de détail concernant les mesures pour
 les athlètes et artistes de haut niveau.
-
-29
-
-410.111
 
 Sport scolaire
 facultatif
@@ -1905,16 +1910,14 @@ b) une intervention auprès des élèves de quatrième année scolaire, précéd
 d'une information complète aux parents;
 c) une intervention auprès des élèves de sixième et huitième années
 scolaires.
+30
+
+410.111
 2
 
 Le directeur de l'école prend, en collaboration avec les enseignants
 concernés, les dispositions administratives en vue de la réalisation du
 programme dans les classes de son établissement.
-
-30
-
-410.111
-
 b) Renonciation
 
 Art. 123 1 Les parents qui entendent dispenser leur enfant du cours
@@ -1959,6 +1962,11 @@ chaque cycle primaire et secondaire une activité intensive au sens de l'article
 
 A cet effet, la section de la documentation et des moyens audiovisuels de
 l'Institut pédagogique apporte son appui et met ses moyens à disposition.
+
+31
+
+410.111
+
 Préparation au
 choix d'une
 profession
@@ -1968,11 +1976,6 @@ Art. 126 1 Le plan d'études de l'école secondaire comporte une activité
 pédagogique de sensibilisation au choix d'une profession ou d'une formation
 ultérieure. Cette activité est conduite par les enseignants, notamment dans le
 cadre de la discipline "éducation générale et sociale".
-
-31
-
-410.111
-
 2
 
 Le Centre d'orientation scolaire et professionnelle et de psychologie scolaire
@@ -2023,6 +2026,10 @@ Art. 128 Les dispositions de l'ordonnance concernant les bibliothèques et la
 promotion de la lecture publique11) s'appliquent aux bibliothèques scolaires et
 de la jeunesse.
 
+32
+
+410.111
+
 Activités sociales
 (art. 65 LS)
 
@@ -2030,15 +2037,12 @@ Art. 129 Le plan d'études propose, en particulier dans le cadre du cours
 d'éducation générale et sociale, des exemples d'activités à caractère social et
 de service à la communauté. Les classes ou les établissements participent en
 principe annuellement à de telles activités.
-32
-
-410.111
-
 CHAPITRE VI : Participation à la formation et au perfectionnement des
 enseignants
 Art. 13045)
 TITRE QUATRIEME : Parents et élèves
 CHAPITRE PREMIER : Parents
+
 Droits
 individuels,
 information
@@ -2078,17 +2082,16 @@ Art. 133 1 Sont notamment réputées justifiées les absences dues au
 changement de domicile, à la maladie, à un accident ou à un traitement
 médical ou dentaire de l'élève, de même que celles dues à la maladie grave
 ou au décès d'un proche.
+
+33
+
+410.111
 2
 
 Les absences dues aux séances et stages d'orientation professionnelle, aux
 mesures de pédagogie compensatoire, à la fréquentation des cours de langue
 et de culture reconnus et organisés par les autorités des pays d'émigration
 comptent comme temps scolaire.
-
-33
-
-410.111
-
 Violation des
 obligations
 scolaires
@@ -2142,21 +2145,20 @@ Participation des
 
 Art. 137 1 L'enseignant prête attention et intérêt à l'avis exprimé par l'élève
 dans la vie et l'organisation de la classe.
-2
-
-Dans la mesure du possible, les élèves sont associés à la vie et à la gestion
-de la classe et de l'école, en fonction de leur âge, en particulier pour les
-activités parascolaires.
-
-3
-
-Au besoin, le règlement scolaire local précise les modalités de cette
-participation.
 
 34
 
 410.111
 
+2
+
+Dans la mesure du possible, les élèves sont associés à la vie et à la gestion
+de la classe et de l'école, en fonction de leur âge, en particulier pour les
+activités parascolaires.
+3
+
+Au besoin, le règlement scolaire local précise les modalités de cette
+participation.
 Egalité entre
 garçons et filles
 (art. 75, al. 2, LS)
@@ -2211,6 +2213,11 @@ a) Principe
 
 Art. 142 1 Les communes assurent les élèves domiciliés sur leur territoire qui
 fréquentent un établissement soumis à la loi scolaire.
+
+35
+
+410.111
+
 2
 
 Le contrat peut prévoir que la couverture des frais médico-pharmaceutiques
@@ -2218,11 +2225,6 @@ est complémentaire à l'assurance personnelle des élèves (assuranceaccidents 
 ses prestations à titre principal s'il n'existe pas d'assurance personnelle au
 jour de l'accident ou si la couverture de cette dernière est suspendue en
 raison du non-paiement des primes.
-
-35
-
-410.111
-
 b) Activités
 couvertes
 
@@ -2270,11 +2272,15 @@ informations courantes nécessaires à la gestion des écoles et au suivi de la
 carrière scolaire des élèves. Sont notamment exclues les informations
 relatives au comportement, à la situation familiale ou au dossier médical des
 élèves.
+
+36
+
+410.111
+
 2
 
 Le catalogue des données est soumis, pour ratification, à la Commission
 cantonale pour la protection des données.
-
 3
 
 L'accès à tout ou partie d'une base de données est strictement limité pour
@@ -2282,11 +2288,6 @@ les contributeurs et pour les utilisateurs. Les contributeurs et les utilisateur
 n'ont accès qu'aux données qui les concernent, sur la base de listes établies
 préalablement par le Département. Pour les utilisateurs, les données sont
 rendues anonymes chaque fois que cela est possible.
-
-36
-
-410.111
-
 SECTION 2 : Admission et inscription des élèves
 Art. 14551)
 Admission et
@@ -2333,9 +2334,13 @@ canton ou d'un pays étranger, le conseiller pédagogique décide, sur
 proposition de la commission d'école, de l'affectation de l'élève à l'école
 enfantine et primaire; l'affectation à l'école secondaire est décidée par le
 Service de l'enseignement, sur proposition du directeur.
+
+37
+
+410.111
+
 SECTION 3 : Carrière scolaire des élèves
 Sous-section 1 : Généralités
-
 Evaluation du
 travail scolaire
 (art. 80 LS)
@@ -2347,9 +2352,6 @@ Art. 150 1 Durant la scolarité obligatoire, le travail scolaire des élèves es
 Un bulletin officiel du Département est remis au terme de chaque semestre à
 tout élève durant la scolarité obligatoire.
 
-37
-
-410.111
 3
 
 Le Département édicte les dispositions nécessaires sur les méthodes
@@ -2399,6 +2401,11 @@ travail
 Art. 153 1 Dans la seconde partie du cycle primaire 1, les résultats scolaires
 font l'objet d'appréciations codifiées. Le bulletin scolaire comporte une
 appréciation pour le français et la mathématique.55)
+
+38
+
+410.111
+
 2
 
 Au cycle primaire 2, les résultats scolaires sont appréciés de la manière
@@ -2411,11 +2418,6 @@ d'études, à l'exception de l'éducation générale et sociale et des cours
 facultatifs;
 c) au moyen de la mention "suivi" ou "non suivi" pour l'allemand au premier
 semestre de la cinquième année et pour les cours facultatifs.55)
-
-38
-
-410.111
-
 3
 
 Au degré secondaire, les disciplines qui déterminent l'orientation des élèves
@@ -2467,6 +2469,10 @@ année, de deuxième en troisième année et de troisième en quatrième année
 est en principe automatique; au cycle primaire 2, la promotion de cinquième
 en sixième année et de septième en huitième année est en principe
 automatique.
+
+39
+
+410.111
 2
 
 Lorsque les circonstances le justifient, la répétition de la première, de la
@@ -2477,10 +2483,6 @@ redoublement.
 3
 
 La répétition de la quatrième année est considérée comme redoublement.
-
-39
-
-410.111
 
 4
 
@@ -2535,17 +2537,15 @@ Art. 159 1 Exceptionnellement et sur demande des parents, l'élève qui, par
 ses aptitudes et son travail, se montre capable de suivre l'enseignement dans
 la classe supérieure peut obtenir une promotion anticipée ou la possibilité de
 sauter une classe.
+40
+
+410.111
 2
 
 Le Service de l'enseignement décide sur préavis du conseiller pédagogique
 et sur la base de la demande écrite des parents et des rapports du Centre
 d'orientation scolaire et professionnelle et de psychologie scolaire et du
 titulaire de la classe.
-
-40
-
-410.111
-
 II. Passage du
 degré primaire
 au degré
@@ -2614,9 +2614,14 @@ mêmes conditions et selon les mêmes modalités qu'à l'école primaire.
 promotion
 
 Art. 164 1 La note de promotion est constituée par la moyenne arithmétique
-des notes semestrielles. En cas de changement de niveaux ou d'options à
-l'issue du premier semestre, la note du second semestre constitue la note de
-promotion.
+des notes semestrielles. En cas de changement de niveaux à l'issue du
+premier semestre, la note du second semestre constitue la note de
+promotion.59)
+1bis
+
+En cas de changement d’option qui implique un changement de cours à
+l’issue du premier semestre, la note du second semestre constitue la note de
+promotion.58)
 2
 
 Demeure réservée la prise en compte des résultats obtenus aux épreuves
@@ -2664,14 +2669,15 @@ b) Périodicité
 Art. 167 1 Durant le premier semestre du degré sept, des changements de
 niveaux peuvent être effectués en tout temps jusqu'au terme de la douzième
 semaine, sur proposition des enseignants et avec l'accord des parents.
-2
-
-Les transitions ascendantes peuvent avoir lieu au terme de chaque
-semestre. Elles sont facultatives; les parents de l'élève décident.
 
 42
 
 410.111
+
+2
+
+Les transitions ascendantes peuvent avoir lieu au terme de chaque
+semestre. Elles sont facultatives; les parents de l'élève décident.
 3
 
 Les transitions descendantes ont lieu en principe au terme des degrés sept
@@ -2727,6 +2733,10 @@ d'une discipline à niveaux ou un changement d'option.
 
 Le Département arrête les modalités d'application.
 
+43
+
+410.111
+
 SECTION 4 : Sanctions disciplinaires
 Mesures
 éducatives
@@ -2736,10 +2746,6 @@ Art. 172 1 En cas d'écart de discipline ou de conduite de l'élève, l'enseigna
 prend à son égard les mesures éducatives appropriées. Il peut notamment
 rappeler l'élève à l'ordre, l'amener à expliquer, à comprendre les mobiles de
 son attitude et à en mesurer l'incidence.
-
-43
-
-410.111
 2
 
 Il peut également assigner à l'élève une tâche légère assumée partiellement
@@ -2787,6 +2793,14 @@ d'école
 Art. 175 1 L'enseignant est compétent pour charger l'élève de travaux
 particuliers effectués à domicile; il peut également décider de la retenue d'un
 élève, après en avoir informé le directeur.
+2
+
+La commission d'école est compétente pour ordonner la suspension d'un
+élève.
+
+44
+
+410.111
 
 b) Département
 
@@ -2803,16 +2817,6 @@ menace
 Art. 177 1 La commission d'école et le Département peuvent également
 infliger des sanctions moins graves que celles pour lesquelles ils sont
 compétents.
-
-2
-
-La commission d'école est compétente pour ordonner la suspension d'un
-élève.
-
-44
-
-410.111
-
 2
 
 La menace d'une sanction relève de l'autorité compétente pour prononcer la
@@ -2848,6 +2852,11 @@ de mesures d'appui et de soutien dans différentes écoles reçoivent les
 indemnités de déplacement prévues dans l'ordonnance concernant le
 remboursement des dépenses des magistrats, fonctionnaires et employés de
 la République et Canton du Jura15).
+
+45
+
+410.111
+
 b) Titulaire de
 poste partiel
 
@@ -2860,11 +2869,6 @@ sont pas indemnisés.
 L'enseignant titulaire d'un ou plusieurs postes partiels dans une seule école
 peut exceptionnellement recevoir l'indemnité de déplacement s'il s'agit
 d'assurer l'enseignement dans une école isolée.
-
-45
-
-410.111
-
 c) Limitation et
 versement de
 l'indemnité
@@ -2908,12 +2912,14 @@ suppléance
 Art. 201 1 En cas d'absence imprévisible ou de courte durée d'un enseignant,
 le directeur prend les dispositions nécessaires pour assurer la surveillance et
 veiller à l'occupation des élèves.
+46
+
+410.111
 2
 
 Dans la mesure où les circonstances le permettent, il sollicite la collaboration
 des autres enseignants en veillant à une répartition équitable du travail
 supplémentaire que cela représente.
-
 Excursions et
 manifestations
 scolaires ou
@@ -2923,10 +2929,6 @@ Art. 202 1 L'enseignant collabore avec ses collègues et les autorités scolaire
 locales pour l'organisation et l'animation des activités parascolaires telles que
 camps de sport, voyages d'étude, courses scolaires, semaines hors cadre,
 activités culturelles et sociales.
-46
-
-410.111
-
 2
 
 Toute activité parascolaire fait l'objet d'une approbation de la commission
@@ -2972,6 +2974,10 @@ scolaires.
 
 Il représente la classe auprès des parents.
 
+47
+
+410.111
+
 4
 
 A l'école secondaire, le maître de module s'efforce de promouvoir la
@@ -2982,11 +2988,6 @@ classes dont il a la charge.
 Le Service de l'enseignement émet les directives nécessaires.
 
 Art. 20647)
-
-47
-
-410.111
-
 CHAPITRE IV : Droits des enseignants
 Appui aux jeunes
 enseignants
@@ -3031,6 +3032,11 @@ d'école sur un objet qui le concerne personnellement.
 
 La consultation des enseignants s'effectue en principe par l'intermédiaire du
 collège des enseignants (art. 241).
+
+48
+
+410.111
+
 3
 
 Le corps enseignant est représenté à la commission d'école, conformément
@@ -3039,11 +3045,6 @@ Le corps enseignant est représenté à la commission d'école, conformément
 
 La loi instituant le Conseil scolaire16) règle la participation des enseignants à
 ce conseil.
-
-48
-
-410.111
-
 CHAPITRE V : Résiliation des rapports de service
 Art. 210 à 21247)
 CHAPITRE VI : Congés
@@ -3085,17 +3086,17 @@ Art. 216 Lorsque la nécessité de collaboration ne concerne que quelques
 cercles pour un seul niveau scolaire, le Département peut autoriser une
 convention entre communes portant uniquement sur l'accueil des élèves, sans
 gestion commune du cercle d'accueil.
-Art. 21742)
+49
 
+410.111
+
+Art. 21742)
 Dimension des
 cercles scolaires
 a) Ecole primaire
 
 Art. 21841) 1 Le cercle scolaire d'école primaire comporte quatre classes, soit
 une classe par cycle.
-49
-
-410.111
 2
 
 Dans des cas particuliers, le Département peut autoriser des dérogations.
@@ -3161,6 +3162,11 @@ Art. 222 1 Sous réserve de dispositions contraires dans la réglementation
 communale, la commission d'école décide de l'utilisation des locaux de l'école
 à des fins non scolaires. Elle précise les restrictions à l'utilisation de ces
 locaux dans l'intérêt de l'école.
+
+50
+
+410.111
+
 2
 
 L'autorité communale compétente ne peut autoriser l'occupation de locaux
@@ -3168,11 +3174,6 @@ scolaires par la troupe qu'avec l'accord de la commission d'école. Si l'armée
 occupe des locaux scolaires ou des locaux situés à leurs abords, le conseil
 communal rend attentive l'autorité militaire concernée à l'interdiction de la
 garde armée (art. 43, al. 3, LS).
-
-50
-
-410.111
-
 3
 
 Sauf cas particuliers, les autorités compétentes mettent gratuitement à
@@ -3227,6 +3228,10 @@ Art. 226 Dans tous les cas, la commission d'école comprend un nombre
 impair de membres.
 Art. 22735)
 
+51
+
+410.111
+
 Désignation des
 membres
 (art. 110, 111,
@@ -3236,11 +3241,6 @@ Art. 228 1 Les membres des commissions d'école des cercles d'école
 primaire et enfantine sont nommés ou élus par l'autorité désignée dans le
 règlement communal ou les statuts de l'entente intercommunale ou du
 syndicat scolaire.
-
-51
-
-410.111
-
 2
 
 Période de
@@ -3290,20 +3290,18 @@ b) les propositions de règlement scolaire local et de modifications de ce
 dernier;
 c) les sanctions disciplinaires relevant de la compétence de la commission
 d'école.
-3
-
-Un représentant des enseignants et un représentant des parents assistent
-aux travaux des sous-commissions.
-
-4
-
-Certaines tâches mineures peuvent être déléguées au bureau de la
-commission ou au président de cette dernière.
 
 52
 
 410.111
+3
 
+Un représentant des enseignants et un représentant des parents assistent
+aux travaux des sous-commissions.
+4
+
+Certaines tâches mineures peuvent être déléguées au bureau de la
+commission ou au président de cette dernière.
 Visites de l'école
 et des classes
 (art. 118 LS)
@@ -3357,17 +3355,16 @@ commission d'école lorsque le cercle scolaire compte moins de cinq classes,
 à deux représentants lorsqu'il en compte de cinq à dix et à trois représentants
 ou un représentant par bâtiment scolaire lorsque le cercle comprend plus de
 dix classes.
+
+53
+
+410.111
 2
 
 Le collège des enseignants du cercle scolaire ou, le cas échéant, de
 l'établissement ou du bâtiment, désigne ses représentants à la commission
 d'école. Le règlement scolaire local précise la durée du mandat qui est d'une
 année au moins et de cinq ans au plus.50)
-
-53
-
-410.111
-
 b) Occasionnelle
 
 Art. 235 La commission d'école entend tout enseignant personnellement
@@ -3412,16 +3409,20 @@ c) désignation d'un délégué par classe lors d'une réunion des parents des
 réunion des délégués.
 4
 
-Le règlement scolaire local apporte les précisions nécessaires.
-
 Formation des
 membres des
 commissions
 d'école
 
+Le règlement scolaire local apporte les précisions nécessaires.
+
 Art. 238
 Le Département organise, selon les besoins, des séances
 d'information à l'intention des membres des commissions d'école.
+
+54
+
+410.111
 
 Secret de
 fonction
@@ -3430,12 +3431,8 @@ Art. 239 Les personnes qui participent aux séances de la commission d'école
 ou qui, en raison de leur fonction, ont connaissance des procès-verbaux de
 ses délibérations sont tenues au secret de fonction de la même manière que
 les fonctionnaires de l'Etat.
-
-54
-
-410.111
-
 CHAPITRE III : Collège des enseignants et directeur
+
 Participation du
 corps enseignant
 (art. 101, al. 1 et
@@ -3484,6 +3481,10 @@ l'organisation et à la mission de l'établissement;
 c) il émet des préavis et des propositions en matière de répartition des
 classes, d'organisation de cours facultatifs et de devoirs surveillés.
 
+55
+
+410.111
+
 Directeur
 a) Mise au
 concours
@@ -3493,21 +3494,19 @@ LS)
 Art. 244 1 En cas de vacance, le poste de directeur est mis au concours de la
 même manière que les postes d'enseignants.
 
-55
-
-410.111
-
-2
-
-Dans les cercles primaires comptant moins de dix classes, la mise au
-concours peut s'effectuer par affichage à l'intérieur du cercle scolaire; le
-Service de l'enseignement doit préalablement être informé.
 b) Consultation
 des enseignants
 
 Art. 245 1 Dans la mesure du possible, le directeur associe les enseignants à
 la préparation de ses décisions et à l'élaboration des propositions destinées à
 la commission d'école ou aux autorités cantonales.
+
+2
+
+Dans les cercles primaires comptant moins de dix classes, la mise au
+concours peut s'effectuer par affichage à l'intérieur du cercle scolaire; le
+Service de l'enseignement doit préalablement être informé.
+
 2
 
 En matière d'admission et d'orientation des élèves et de sanctions
@@ -4435,6 +4434,11 @@ Introduit par le ch. l de l'ordonnance du 16 avril 2013, en vigueur depuis le 1e
 57)
 Abrogé par l'article 15 de l'ordonnance du 2 décembre 2014 sur les traitements du
 personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
+58)
+Introduit par le ch. l de l'ordonnance du 3 février 2015, en vigueur depuis le 1er mars 2015
+59)
+Nouvelle teneur selon le ch. I de l'ordonnance du 3 février 2015, en vigueur depuis le 1er
+mars 2015
 
 72
 
