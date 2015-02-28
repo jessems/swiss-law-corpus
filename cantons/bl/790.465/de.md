@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.465"
 title: "Verordnung über das Naturschutzgebiet «Ermitage-Chilchholz», Arlesheim"
 lang: "de"
-version: "2007-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.465/versions/1144/show_as_json"
+version: "2015-03-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.465/versions/1145/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4064"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Ermitage-Chilchholz», Arlesheim
 
-Vom 31.10.2006 (Stand 01.01.2007)
+Vom 31.10.2006 (Stand 01.03.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -23,9 +23,9 @@ beschliesst:
 
 ###### § 1 Schutzgebiet
 
-<sup>1</sup> Das Naturschutzgebiet «Ermitage-Chilchholz», Arlesheim, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus den Parzellen Nr. 68, 69, 407, 410, 1165 - 1167, 1177, 1183 - 1185, 1192 - 1194, 1196, 1197, 1211,1212 und 4254 sowie Teilflächen der Parzellen Nr. 67, 411, 412, 416, 1200, 1201 und 1226, alle im Grundbuch Arlesheim.
+<sup>1</sup> Das Naturschutzgebiet «Ermitage-Chilchholz», Gemeinde Arlesheim, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus den Parzellen Nr. 67 (Teilfläche), 68, 69, 407, 410, 411 (Teilfläche), 412 (Teilfläche), 416 (Teilfläche),1165 - 1167, 1177, 1183 - 1185, 1192 - 1194, 1196, 1197, 1200 (Teilfläche), 1201 (Teilfläche), 1211 - 1213, 1215, 1217, 1218 (Teilfläche) 1226 (Teilfläche), 1246 (Teilfläche), 1247 (Teilfläche), 1248, 1285 und 4254, alle im Grundbuch Arlesheim. \*
 
-<sup>2</sup> Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, welcher bei der kantonalen Naturschutzfachstelle eingesehen werden kann. Die Gesamtfläche des Naturschutzgebietes beträgt neu 242,18 ha.
+<sup>2</sup> Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann. Die Gesamtfläche des Naturschutzgebiets beträgt 301,23 ha. \*
 
 ###### § 2 Schutzziele
 
@@ -38,15 +38,16 @@ beschliesst:
 - e. Erhaltung und Förderung strukturreicher, stufig aufgebauter und extensiv genutzter Waldbestände;
 - f. Erhaltung und Förderung des Alt- und Totholz-Anteils;
 - g. Erhaltung und Förderung unerschlossener und ungenutzter Waldgebiete als Lebensraum für störungsempfindliche sowie für Alt- und Totholz bewohnende Arten;
-- h. Erhaltung und Förderung von lichten Wäldern mit offener Waldstruktur als Lebensräume für Licht und Wärme liebende Tier- und Pflanzenarten, insbesondere für Reptilien, Schmetterlinge, Eichen und andere Lichtbaumarten, insbesondere Schneeballblättriger Ahorn, Speierling und Wildbirne;
+- h. \* Erhaltung und Förderung von lichten Wäldern mit offener Waldstruktur als Lebensräume für Licht und Wärme liebende Tier- und Pflanzenarten, insbesondere für Reptilien, Schmetterlinge und Lichtbaumarten;
 - i. Förderung und Erhaltung der Felsstandorte mit ihren charakteristischen Lebensgemeinschaften;
-- j. Erhaltung der kleinräumig gegliederten Wald-Offenland-Verteilung und Förderung von naturnahen, stufig aufgebauten Waldrändern;
-- k. Erhaltung und Förderung der Weiher mit ihren charakteristischen Lebensgemeinschaften als Wasservogel-Brutplatz, Amphibien-Laichgewässer sowie als Ringelnatter-Lebensraum;
-- l. Erhaltung und Förderung der Fliessgewässer in naturnahem Zustand;
-- m. Förderung des Hangriedes «Wetzstapfel»;
-- n. Erhaltung und Förderung der seltenen und der geschützten Tier- und Pflanzenarten, insbesondere Mittelspecht, Hohltaube, Feuersalamander, Geburtshelferkörte, Heideschnecke, Grosse Turmschnecke sowie Orchideen, Türkenbundlilie, Blaustern, Märzenglöckchen und Knollige Spierstaude;
-- o. Erhaltung und Förderung von Elementen der traditionellen Kulturlandschaft wie hochstämmige Obstbäume, Trockenmauern und die traditionelle Rebflora;
-- p. Erhaltung der geologischen Naturobjekte.
+- j. \* Erhaltung und Förderung des Steinbruchareals als Amphibien- und Reptilienlebensraum;
+- k. \* Erhaltung der kleinräumig gegliederten Wald-Offenland-Verteilung und Förderung von naturnahen, stufig aufgebauten Waldrändern;
+- l. \* Erhaltung und Förderung der Weiher mit ihren charakteristischen Lebensgemeinschaften als Wasservogel-Brutplatz, Amphibien-Laichgewässer sowie als Ringelnatter-Lebensraum;
+- m. \* Erhaltung und Förderung der Fliessgewässer in naturnahem Zustand;
+- n. \* Förderung des Hangriedes «Wetzstapfel»;
+- o. \* Erhaltung und Förderung der seltenen und der geschützten Tier- und Pflanzenarten;
+- p. \* Erhaltung und Förderung von Elementen der traditionellen Kulturlandschaft wie hochstämmige Obstbäume, Trockenmauern und die traditionelle Rebflora;
+- q. \* Erhaltung der geologischen Naturobjekte.
 
 ###### § 3 Schutzmassnahmen
 
@@ -85,7 +86,7 @@ beschliesst:
 
 <sup>2</sup> Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder, wenn mehrere Einwohnergemeinden betroffen sind, das Forstamt beider Basel zuständig. Für Veranstaltungen im Offenland erteilt der Gemeinderat die Bewilligung im Einverständnis mit der kantonalen Naturschutzfachstelle.
 
-<sup>3</sup> Das «Konzept Natur, Erholung und Sport» vom Oktober 2006 bildet die rechtsverbindliche Grundlage für die Massnahmen zur Lenkung der Freizeit- und Erholungsnutzung innerhalb des Perimeters des Naturschutzgebietes; ausserhalb hat es empfehlenden Charakter.
+<sup>3</sup> Der Pflege- und Nutzungsplan vom 27. Mai 1999, das Nutz- und Schutzkonzept für das Waldreservat vom 27. September 2002 mit dazugehöriger Abgeltungsberechnung vom 20. März 2003 sowie das Nutz- und Schutzkonzept für die Wald-Naturschutzgebiete «Reichenstein, Gspänig» vom 31. Januar 2014, mit dazugehöriger Abgeltungsberechnung, bilden die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebietes. Für den Wald sind die Schutzziele nach 25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu zu ermitteln und für die nächste Periode zu entrichten. Für die 3 Altholzinseln in den Gebieten «Burg Reichenstein», «Gspänig» und «Steinbruch Arlesheim» gelten die Schutzziele mindestens 50 Jahre. \*
 
 ###### § 5 Aufsicht, Pflege und Unterhalt
 
@@ -140,12 +141,36 @@ GS 35.1016
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 31.10.2006 | 01.01.2007 | Erlass | Erstfassung | GS 35.1016 |
+| 03.02.2015 | 01.03.2015 | § 1 Abs. 1 | geändert | GS 2015.007 |
+| 03.02.2015 | 01.03.2015 | § 1 Abs. 2 | geändert | GS 2015.007 |
+| 03.02.2015 | 01.03.2015 | § 2 Abs. 1, Bst. h. | geändert | GS 2015.007 |
+| 03.02.2015 | 01.03.2015 | § 2 Abs. 1, Bst. j. | geändert | GS 2015.007 |
+| 03.02.2015 | 01.03.2015 | § 2 Abs. 1, Bst. k. | geändert | GS 2015.007 |
+| 03.02.2015 | 01.03.2015 | § 2 Abs. 1, Bst. l. | geändert | GS 2015.007 |
+| 03.02.2015 | 01.03.2015 | § 2 Abs. 1, Bst. m. | geändert | GS 2015.007 |
+| 03.02.2015 | 01.03.2015 | § 2 Abs. 1, Bst. n. | geändert | GS 2015.007 |
+| 03.02.2015 | 01.03.2015 | § 2 Abs. 1, Bst. o. | geändert | GS 2015.007 |
+| 03.02.2015 | 01.03.2015 | § 2 Abs. 1, Bst. p. | geändert | GS 2015.007 |
+| 03.02.2015 | 01.03.2015 | § 2 Abs. 1, Bst. q. | eingefügt | GS 2015.007 |
+| 03.02.2015 | 01.03.2015 | § 4 Abs. 3 | geändert | GS 2015.007 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 31.10.2006 | 01.01.2007 | Erstfassung | GS 35.1016 |
+| § 1 Abs. 1 | 03.02.2015 | 01.03.2015 | geändert | GS 2015.007 |
+| § 1 Abs. 2 | 03.02.2015 | 01.03.2015 | geändert | GS 2015.007 |
+| § 2 Abs. 1, Bst. h. | 03.02.2015 | 01.03.2015 | geändert | GS 2015.007 |
+| § 2 Abs. 1, Bst. j. | 03.02.2015 | 01.03.2015 | geändert | GS 2015.007 |
+| § 2 Abs. 1, Bst. k. | 03.02.2015 | 01.03.2015 | geändert | GS 2015.007 |
+| § 2 Abs. 1, Bst. l. | 03.02.2015 | 01.03.2015 | geändert | GS 2015.007 |
+| § 2 Abs. 1, Bst. m. | 03.02.2015 | 01.03.2015 | geändert | GS 2015.007 |
+| § 2 Abs. 1, Bst. n. | 03.02.2015 | 01.03.2015 | geändert | GS 2015.007 |
+| § 2 Abs. 1, Bst. o. | 03.02.2015 | 01.03.2015 | geändert | GS 2015.007 |
+| § 2 Abs. 1, Bst. p. | 03.02.2015 | 01.03.2015 | geändert | GS 2015.007 |
+| § 2 Abs. 1, Bst. q. | 03.02.2015 | 01.03.2015 | eingefügt | GS 2015.007 |
+| § 4 Abs. 3 | 03.02.2015 | 01.03.2015 | geändert | GS 2015.007 |
 
 [^1]: SGS 790, GS 31.59
 [^2]: SGS 790, GS 31.59
