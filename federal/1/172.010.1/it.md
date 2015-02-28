@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20150201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20150201-it-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20150301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20150301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 1° febbraio 2015)
+del 25 novembre 1998 (Stato 1° marzo 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43, 47 e 57g capoverso 1 della legge del 21 marzo 19971
@@ -2072,7 +2072,8 @@ dic. 2011 sull’informatica nell’Amministrazione federale (RU 2011 6093), dal
 dell’all. all’O del 21 nov. 2012 sull’Istituto federale di metrologia (RU 2012 6887), dal n.
 I 2 cpv. 1 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti (RU 2012 3631),
 dalla correzione del 28 dic. 2012 (RU 2012 7499), dalla correzione del 15 gen. 2013 (RU
-2013 199), dai n. II delle O dell’8 mag. 2013 (RU 2013 1447) e del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4451).
+2013 199), dai n. II delle O dell’8 mag. 2013 (RU 2013 1447), del 28 nov. 2014 (RU
+2014 4451) e del 28 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 423).
 
 Organizzazione del Governo e dell’Amministrazione. O
 
@@ -2353,10 +2354,10 @@ Basa da logistica da l’armada (BLA)
 Base d’aide au commandement BAC)
 Base d’aiuto alla condotta (BAC)
 Basa d’agid al commando (BAC)
-1.5 Gruppe armasuisse (ar)
-Groupement armasuisse (ar)
-Aggruppamento armasuisse (ar)
-Gruppa armasuisse (ar)
+1.5 Bundesamt für Rüstung (armasuisse)
+Office fédéral de l’armement (armasuisse)
+Ufficio federale dell’armamento (armasuisse)
+Uffizi federal da l’armament (armasuisse)
 
 36
 
@@ -2364,11 +2365,7 @@ Organizzazione del Governo e dell’Amministrazione. O
 
 172.010.1
 
-1.5.1 Bundesamt für Rüstungsbeschaffung
-Office fédéral pour l’acquisition d’armement
-Ufficio federale per l’acquisto di armamenti
-Uffizi federal per l’acquisiziun d’armaments
-1.5.2 Bundesamt für Landestopografie (swisstopo)
+1.5a Bundesamt für Landestopografie (swisstopo)
 Office fédéral de topographie (swisstopo)
 Ufficio federale di topografia (swisstopo)
 Uffizi federal da topografia (swisstopo)
@@ -2407,6 +2404,10 @@ Secretariat da stadi per dumondas finanzialas internaziunalas
 Administration fédérale des finances (AFF)
 Amministrazione federale delle finanze (AFF)
 Administraziun federala da finanzas (AFF)
+1.4 Eidgenössisches Personalamt (EPA)
+Office fédéral du personnel (OFPER)
+Ufficio federale del personale (UFPER)
+Uffizi federal da persunal (UFPER)
 
 37
 
@@ -2414,10 +2415,6 @@ Administraziun federala da finanzas (AFF)
 
 Consiglio federale e Amministrazione federale
 
-1.4 Eidgenössisches Personalamt (EPA)
-Office fédéral du personnel (OFPER)
-Ufficio federale del personale (UFPER)
-Uffizi federal da persunal (UFPER)
 1.5 Eidgenössische Steuerverwaltung (ESTV)
 Administration fédérale des contributions (AFC)
 Amministrazione federale delle contribuzioni (AFC)
@@ -2455,13 +2452,6 @@ Controlla federala da finanzas (CDF)
 Régie fédérale des alcools (RFA)
 Regìa federale degli alcool (RFA)
 Administraziun federala d’alcohol (AFA)
-
-38
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 2.2.2 Eidgenössische Finanzmarktaufsicht (FINMA)
 Autorité fédérale de surveillance des marchés financiers
 (FINMA)
@@ -2469,6 +2459,13 @@ Autorità federale di vigilanza sui mercati finanziari
 (FINMA)
 Autoritad federala per la surveglianza dals martgads da
 finanzas (FINMA)
+
+38
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
+
 2.2.3 Pensionskasse des Bundes PUBLICA
 Caisse fédérale de pensions PUBLICA
 Cassa pensioni della Confederazione PUBLICA
@@ -2506,17 +2503,18 @@ Segreteria di Stato per la formazione, la ricerca e l’innovazione
 (SEFRI)
 Secretariat da stadi per furmaziun, retschertga ed innovaziun
 (SEFRI)
+1.5 Bundesamt für Landwirtschaft (BLW)
+Office fédéral de l’agriculture (OFAG)
+Ufficio federale dell’agricoltura (UFAG)
+Uffizi federal d’agricultura (UFAG)
+1.6 Abrogato
+
 39
 
 172.010.1
 
 Consiglio federale e Amministrazione federale
 
-1.5 Bundesamt für Landwirtschaft (BLW)
-Office fédéral de l’agriculture (OFAG)
-Ufficio federale dell’agricoltura (UFAG)
-Uffizi federal d’agricultura (UFAG)
-1.6 Abrogato
 1.7 Bundesamt für wirtschaftliche Landesversorgung (BWL)
 Office fédéral pour l’approvisionnement économique du pays
 (OFAE)
@@ -2553,6 +2551,11 @@ Assurance suisse contre les risques à l’exportation
 Assicurazione svizzera contro i rischi delle esportazioni
 (ASRE)
 Assicuranza svizra cunter las ristgas da l’export (ASRE)
+2.2.4 Eidgenössisches Hochschulinstitut für Berufsbildung
+(EHB)
+Institut fédéral des hautes études en formation professionnelle (IFFP)
+Istituto universitario federale per la formazione professionale (IUFFP)
+Institut federal da scola auta per la furmaziun professiunala (IFFP)
 
 40
 
@@ -2560,11 +2563,6 @@ Organizzazione del Governo e dell’Amministrazione. O
 
 172.010.1
 
-2.2.4 Eidgenössisches Hochschulinstitut für Berufsbildung
-(EHB)
-Institut fédéral des hautes études en formation professionnelle (IFFP)
-Istituto universitario federale per la formazione professionale (IUFFP)
-Institut federal da scola auta per la furmaziun professiunala (IFFP)
 2.2.5 Eidgenössische Technische Hochschule Zürich (ETHZ)
 Ecole polytechnique fédérale de Zürich (EPFZ)
 Politecnico federale di Zurigo (PFZ)
@@ -2817,6 +2815,7 @@ Commissione federale degli ingegneri geometri
 45
 
 172.010.1
+
 1.3
 
 Consiglio federale e Amministrazione federale
