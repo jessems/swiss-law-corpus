@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20150201-fr-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20150301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20150301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 1er février 2015)
+du 25 novembre 1998 (Etat le 1er mars 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 43, 47 et 57g, al. 1, de la loi du 21 mars 1997 sur l’organisation
@@ -738,8 +738,8 @@ Art. 8l35
 
 Ayants droit
 
-Toute personne nommée membre ou membre suppléant d’une commission extraparlementaire touche, pour son activité au sein de cette commission, l’indemnité
-prévue par la présente section.
+Toute personne nommée membre ou membre suppléant d’une commission extraparlementaire touche, pour son activité au sein de cette commission, l’indemnité prévue
+par la présente section.
 Art. 8m
 
 Commissions politico-sociales et commissions de suivi du marché
@@ -2164,7 +2164,8 @@ dans l’administration fédérale (RO 2011 6093), le ch. 2 de l’annexe à l�
 sur l’Institut fédéral de métrologie (RO 2012 6887), le ch. I 2 al. 1 de l’O du 15 juin 2012
 (Réorganisation des départements) (RO 2012 3631), les errata du 28 déc. 2012
 (RO 2012 7499), du 15 janv. 2013 (RO 2013 199), le ch. II des O du 8 mai 2013
-(RO 2013 1447) et du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4451).
+(RO 2013 1447), du 28 nov. 2014 (RO 2014 4451) et du 28 janv. 2015, en vigueur depuis
+le 1er mars 2015 (RO 2015 423).
 
 31
 
@@ -2445,18 +2446,18 @@ Basa da logistica da l’armada (BLA)
 Base d’aide au commandement BAC)
 Base d’aiuto alla condotta (BAC)
 Basa d’agid al commando (BAC)
-1.5 Gruppe armasuisse (ar)
-Groupement armasuisse (ar)
-Aggruppamento armasuisse (ar)
-Gruppa armasuisse (ar)
-1.5.1 Bundesamt für Rüstungsbeschaffung
-Office fédéral pour l’acquisition d’armement
-Ufficio federale per l’acquisto di armamenti
-Uffizi federal per l’acquisiziun d’armaments
-1.5.2 Bundesamt für Landestopografie (swisstopo)
+1.5 Bundesamt für Rüstung (armasuisse)
+Office fédéral de l’armement (armasuisse)
+Ufficio federale dell’armamento (armasuisse)
+Uffizi federal da l’armament (armasuisse)
+1.5a Bundesamt für Landestopografie (swisstopo)
 Office fédéral de topographie (swisstopo)
 Ufficio federale di topografia (swisstopo)
 Uffizi federal da topografia (swisstopo)
+1.6 Bundesamt für Bevölkerungsschutz (BABS)
+Office fédéral de la protection de la population (OFPP)
+Ufficio federale della protezione della popolazione (UFPP)
+Uffizi federal da protecziun da la populaziun (UFPP)
 
 37
 
@@ -2464,10 +2465,6 @@ Uffizi federal da topografia (swisstopo)
 
 Conseil fédéral et administration fédérale
 
-1.6 Bundesamt für Bevölkerungsschutz (BABS)
-Office fédéral de la protection de la population (OFPP)
-Ufficio federale della protezione della popolazione (UFPP)
-Uffizi federal da protecziun da la populaziun (UFPP)
 1.7 Bundesamt für Sport (BASPO)
 Office fédéral du sport (OFSPO)
 Ufficio federale dello sport (UFSPO)
