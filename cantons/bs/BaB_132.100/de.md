@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 132.100"
 title: "Ordnung betreffend die politischen Rechte in der Bürgergemeinde der Stadt Basel"
 lang: "de"
-version: "1995-03-21"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20132.100/versions/3100/show_as_json"
+version: "2015-03-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20132.100/versions/3418/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5031"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 132.100
 
 Ordnung betreffend die politischen Rechte in der Bürgergemeinde der Stadt Basel[^1]
 
-Vom 8. Dezember 1992 (Stand 21. März 1995)
+Vom 8. Dezember 1992 (Stand 1. März 2015)
 
 Der Bürgergemeinderat der Stadt Basel
 
@@ -287,15 +287,15 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 <sup>2</sup> Sie werden je auf einem besonderen Blatt nach der vorgeschlagenen Reihenfolge der Personen gedruckt und mit einer Ordnungsnummer versehen.
 
-<sup>3</sup> Zwei oder mehreren Wahlvorschlägen kann bis spätestens am sechstletzten Montag vor dem Wahltag die übereinstimmende Erklärung der unterzeichneten Person (oder ihrer Vertretung) beigefügt werden, dass die Vorschläge miteinander verbunden seien (verbundene Listen). Eine Gruppe verbundener Listen gilt gegenüber andern Listen als eine Liste.
+<sup>3</sup> Listenverbindungen sind nicht zulässig. \*
 
-<sup>4</sup> Innerhalb einer Gruppe verbundener Listen sind keine weiteren Unterlistenverbindungen zulässig.
+<sup>4</sup> … \*
 
-<sup>5</sup> Die Listenbezeichnung und eine allfällige Erklärung betreffend Listenverbindung werden auf der Liste abgedruckt.
+<sup>5</sup> Die Listenbezeichnung wird auf der Liste abgedruckt. \*
 
 <sup>6</sup> Wenn Wahlvorschläge gleiche Überschriften tragen, so fordert die Bürgerratskanzlei die Vertretung der Vorschläge auf, die notwendigen Unterscheidungen anzubringen. Sofern dies nicht innert drei Tagen geschieht, werden diese Listen durch eine weitere Ordnungsnummer unterschieden. \*
 
-<sup>7</sup> Die Bürgerratskanzlei macht die Listen mit ihren Bezeichnungen und ihren Ordnungsnummern zwei Wochen vor dem Wahltag im Kantonsblatt bekannt. Bei verbundenen Listen wird die Listenverbindung mitgeteilt.
+<sup>7</sup> Die Bürgerratskanzlei macht die Listen mit ihren Bezeichnungen und ihren Ordnungsnummern zwei Wochen vor dem Wahltag im Kantonsblatt bekannt. \*
 
 ###### § 39 Freie Listen
 
@@ -369,13 +369,13 @@ erlässt gemäss § 9 Ziff. 6 in Verbindung mit Ziff. 8, § 10 und § 11 des Gem
 
 <sup>2</sup> Die zu wählenden Mitglieder des Bürgergemeinderates werden auf die einzelnen Listen im Verhältnis der Stimmenzahlen verteilt, die jede Liste erhalten hat.
 
-<sup>3</sup> Die Gesamtzahl der gültigen Stimmen aller Listen wird durch die um eins vermehrte Zahl der Mitglieder des Bürgergemeinderates geteilt, und die nächsthöhere ganze Zahl, die auf den so erhaltenen Quotienten folgt, gilt als Wahlzahl.
+<sup>3</sup> Die Gesamtzahl der gültigen Stimmen aller Listen wird durch die Zahl der Mitglieder des Bürgergemeinderates geteilt, und die nächsthöhere ganze Zahl, die auf den so erhaltenen Quotienten folgt, gilt als Wahlzahl. \*
 
 <sup>4</sup> Jeder Liste wird sovielmal ein Sitz zugeteilt, als die Wahlzahl in ihrer Gesamtstimmenzahl enthalten ist.
 
-<sup>5</sup> Ergibt sich aus dieser Verteilung die Zahl der zu besetzenden Sitze nicht, so ist die Gesamtstimmenzahl jeder Liste durch die um eins vermehrte Zahl der ihr schon zugewiesenen Sitze zu teilen. Der erste noch offene Sitz wird derjenigen Liste zugeteilt, die den grössten Quotienten aufweist. Das gleiche Verfahren wird fortgesetzt, bis die Zahl der zu wählenden Personen erreicht ist.
+<sup>5</sup> Ergibt sich aus dieser Verteilung die Zahl der zu besetzenden Sitze nicht, so ist die Gesamtstimmenzahl jeder Liste durch die zunächst verdoppelte und danach um eins vermehrte Zahl der ihr schon zugewiesenen Sitze zu teilen. Der erste noch offene Sitz wird derjenigen Liste zugeteilt, die den grössten Quotienten aufweist. Das gleiche Verfahren wird fortgesetzt, bis die Zahl der zu wählenden Personen erreicht ist. \*
 
-<sup>6</sup> Jede Gruppe miteinander verbundener Listen wird bei der Verteilung der Sitze zunächst als einzige Liste behandelt. Die Gesamtzahl der auf sie entfallenden Sitze wird sodann auf die Einzellisten der Gruppe unter entsprechender Anwendung der Vorschriften dieses Paragraphen verteilt.
+<sup>6</sup> … \*
 
 <sup>7</sup> Für die auf jede Liste entfallenden Sitze sind diejenigen Personen der Liste gewählt, die am meisten Stimmen erhalten haben. Bei Stimmengleichheit entscheidet das Zentralbüro durch das Los.
 
@@ -706,6 +706,13 @@ KB 13.01.1993
 | 14.02.1995 | 21.03.1995 | § 37 | totalrevidiert | - |
 | 14.02.1995 | 21.03.1995 | § 38 Abs. 6 | geändert | - |
 | 14.02.1995 | 21.03.1995 | § 59 | totalrevidiert | - |
+| 09.12.2014 | 01.03.2015 | § 38 Abs. 3 | geändert | KB 20.12.2014 |
+| 09.12.2014 | 01.03.2015 | § 38 Abs. 4 | aufgehoben | KB 20.12.2014 |
+| 09.12.2014 | 01.03.2015 | § 38 Abs. 5 | geändert | KB 20.12.2014 |
+| 09.12.2014 | 01.03.2015 | § 38 Abs. 7 | geändert | KB 20.12.2014 |
+| 09.12.2014 | 01.03.2015 | § 47 Abs. 3 | geändert | KB 20.12.2014 |
+| 09.12.2014 | 01.03.2015 | § 47 Abs. 5 | geändert | KB 20.12.2014 |
+| 09.12.2014 | 01.03.2015 | § 47 Abs. 6 | aufgehoben | KB 20.12.2014 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -725,7 +732,14 @@ KB 13.01.1993
 | § 30 | 14.02.1995 | 21.03.1995 | totalrevidiert | - |
 | § 35 | 14.02.1995 | 21.03.1995 | totalrevidiert | - |
 | § 37 | 14.02.1995 | 21.03.1995 | totalrevidiert | - |
+| § 38 Abs. 3 | 09.12.2014 | 01.03.2015 | geändert | KB 20.12.2014 |
+| § 38 Abs. 4 | 09.12.2014 | 01.03.2015 | aufgehoben | KB 20.12.2014 |
+| § 38 Abs. 5 | 09.12.2014 | 01.03.2015 | geändert | KB 20.12.2014 |
 | § 38 Abs. 6 | 14.02.1995 | 21.03.1995 | geändert | - |
+| § 38 Abs. 7 | 09.12.2014 | 01.03.2015 | geändert | KB 20.12.2014 |
+| § 47 Abs. 3 | 09.12.2014 | 01.03.2015 | geändert | KB 20.12.2014 |
+| § 47 Abs. 5 | 09.12.2014 | 01.03.2015 | geändert | KB 20.12.2014 |
+| § 47 Abs. 6 | 09.12.2014 | 01.03.2015 | aufgehoben | KB 20.12.2014 |
 | § 59 | 14.02.1995 | 21.03.1995 | totalrevidiert | - |
 
 [^1]: Vom Regierungsrat genehmigt am 5. 1. 1993 (betr. § 87: Änderung der Gemeindeordnung der Bürgergemeinde der Stadt Basel).
