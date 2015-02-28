@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 20.08"
 title: "Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la perception de diverses taxes, par l'office cantonal de la population et des migrations et les communes"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/169636/fr"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/169638/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30871"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Règlement relatif à la délivrance de
 renseignements et de documents, ainsi qu'à la
 perception de diverses taxes, par l'office cantonal
 de la population et des migrations(25) et les
-communes(20)
+communes
 (RDROCPMC)
 
 F 2 20.08
@@ -42,17 +42,17 @@ Art. 3 (23) Communication de données personnelles
 1 L'office est autorisé à renseigner le public, contre paiement d'une taxe , sur le nom, le prénom, la date et le lieu de naissance, le canton ou la commune d'origine (Suisses), la
 nationalité (étrangers), la date et le lieu de décès, et l'adresse actuelle sur territoire genevois de toute personne enregistrée. La communication des nom et prénom d'une personne selon
 une adresse indiquée n'est pas autorisée.
-2 L'office est autorisé à fournir au public, contre paiement d'une taxe et sur demande démontrant un intérêt privé prépondérant à l'obtention du renseignement, l'adresse ou le lieu de
-destination et la date de départ de toute personne ayant quitté le canton, même si elle est décédée depuis lors.
-3 L'office est autorisé à fournir au public, contre paiement d'une taxe et sur demande démontrant un intérêt privé prépondérant à l'obtention du renseignement, les nom et adresse de
-l'employeur d'un travailleur frontalier ou l'adresse du travailleur frontalier.
+2 L’office est autorisé à fournir au public, contre paiement d’une taxe et sur demande démontrant un intérêt privé légitime à l’obtention du renseignement, l’adresse ou le lieu de
+destination et la date de départ de toute personne ayant quitté le canton, même si elle est décédée depuis lors.(26)
+3 L’office est autorisé à fournir au public, contre paiement d’une taxe et sur demande démontrant un intérêt privé légitime à l’obtention du renseignement, les nom et adresse de
+l’employeur d’un travailleur frontalier ou l’adresse du travailleur frontalier.(26)
 Art. 4 (23) Communication de données personnelles au bailleur et sous‑bailleur
 1 L'office est autorisé à fournir au bailleur, contre paiement d'une taxe et sur présentation du contrat de bail, l'adresse et l'état civil du locataire, ainsi que les nom, prénom et adresse de
 son conjoint ou de son partenaire enregistré.
 2 L'office est autorisé à fournir au sous-bailleur, contre paiement d'une taxe et sur présentation du contrat de bail principal et du contrat de sous-location, l'adresse et l'état civil du souslocataire, ainsi que les nom, prénom et adresse de son conjoint ou de son partenaire enregistré.
 Art. 5 (23) Communication de données personnelles sur une personne décédée
 1 L'office peut fournir des renseignements et délivrer des attestations au conjoint survivant ou au partenaire enregistré survivant, ainsi qu’aux descendants et ascendants en ligne
-directe d'une personne décédée, si un intérêt privé prépondérant le justifie.
+directe d’une personne décédée, si un intérêt privé légitime le justifie. (26)
 Aux notaires et exécuteurs testamentaires
 
 2 L'office peut fournir aux notaires et exécuteurs testamentaires, contre paiement d'une taxe et sur demande motivée, des renseignements relatifs aux héritiers ou légataires d'une
@@ -86,7 +86,7 @@ Art. 10(23) Dispositions générales
 Compétences
 
 1 L'office et les communes sont chargés de percevoir les taxes afférentes au séjour et au domicile des Confédérés.
-2 Pour une demande de reconsidération, une taxe de 25 F est perçue.
+2 Pour une demande de reconsidération, une taxe de 100 F est perçue. (26)
 Encaissement
 
 3 Les taxes sont perçues d'avance. Elles sont dues même en cas de refus ou de retrait de la demande. Sur demande dûment motivée, la direction de l'office peut accorder l'exonération
@@ -94,8 +94,8 @@ ou la réduction des taxes.
 Majoration
 
 4 Les taxes prélevées en application du présent règlement pour les prestations d'une étendue extraordinaire ou présentant des difficultés particulières, peuvent être majorées jusqu'à
-concurrence de 50% du montant de base.
 
+concurrence de 50% du montant de base.
 Art. 11(23) Taxes générales
 1 Les frais d’acheminement postal sont à la charge du destinataire, sauf en cas d’envoi par lettre standard au tarif de base du courrier B (gratuit).
 2 Pour une opération effectuée en urgence, un supplément de 50% du montant de la taxe de base est perçu jusqu’à un maximum de 125 F.
@@ -112,18 +112,15 @@ c) enquête
 
 100 F
 
-Art. 12(23) Taxes pour communication de données personnelles
-1 La communication de données personnelles au sens des articles 3, alinéa 1, et 4 (par personne trouvée ou non) est soumise à une taxe de 10 F.
-2 La communication de données personnelles excédant le cadre fixé aux articles 3, alinéa 1, et 4 est soumise à une taxe de 25 F.
+Art. 12(26) Taxes pour communication de données personnelles
+1 La communication de données personnelles au sens des articles 3, alinéa 1, et 4 (par personne trouvée ou non) est soumise à une taxe de 20 F.
+2 La communication de données personnelles excédant le cadre fixé aux articles 3, alinéa 1, et 4 est soumise à une taxe de 30 F.
 Art. 13(23) Taxe pour délivrance d'une attestation
 1 La délivrance d'une attestation est soumise à une taxe de 25 F.
 2 La délivrance d'une attestation relative à une personne à la charge de l'Hospice général est gratuite.
 Art. 14(23) Taxes pour les Confédérés
 L'autorité communale du lieu de résidence ou l'office sont autorisés à percevoir les taxes suivantes pour :
-a) la délivrance d'un certificat de domicile (la taxe n'est pas perçue lors d'une naissance ou d'un changement d'adresse)
-
-50 F
-
+a) la délivrance d'un certificat de domicile (la taxe n'est pas perçue lors d'une naissance ou d'un changement d'adresse) 50 F
 b) la délivrance d'un certificat de séjour ou professionnel
 (la taxe n'est pas perçue lors d'une naissance ou d'un changement d'adresse)
 
@@ -164,10 +161,7 @@ f) la prolongation de la validité du livret pour étrangers établis
 
 65 F
 
-g) la prolongation du délai pendant lequel l'autorisation d'établissement d'un étranger séjournant hors de Suisse demeure valable
-
-65 F
-
+g) la prolongation du délai pendant lequel l'autorisation d'établissement d'un étranger séjournant hors de Suisse demeure valable 65 F
 h) l'examen de toute modification ou le remplacement (duplicata) d'un titre de séjour
 
 40 F
@@ -194,28 +188,32 @@ a) pour l'établissement, le remplacement et toute autre modification d'un titre
 
 22 F
 
-b) pour l'établissement, le remplacement et toute autre modification d'un titre de séjour non biométrique
-
-10 F
-
+b) pour l'établissement, le remplacement et toute autre modification d'un titre de séjour non biométrique 10 F
 3 Les tarifs des émoluments liés au relevé et à la saisie des données biométriques s'élèvent à 20 F.
-4 Les étrangers qui peuvent se prévaloir de l’accord entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation
-des personnes, du 21 juin 1999, ou de la convention instituant l'Association européenne de libre-échange, du 4 janvier 1960, paient un émolument de 65 F au maximum pour
-l'ensemble des prestations liées d'une part à la procédure d'autorisation en vertu de l'alinéa 1, lettre a, b, c ou d, et d'autre part à l'établissement et à la production de titres de séjour en
-vertu de l'alinéa 2, lettre b.
-5 Il n'est pas prélevé d'émolument supplémentaire pour les étrangers pouvant se prévaloir des dispositions de l’accord entre la Confédération suisse, d’une part, et la Communauté
-européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes, du 21 juin 1999, ou de la convention instituant l'Association européenne de libre-échange, du 4
-janvier 1960, qui produisent une assurance d'autorisation (al. 1, lettre a).
+4 Les ressortissants d’un Etat partie à l’accord entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des
+personnes, du 21 juin 1999 (ci-après : ALCP), ou d’un Etat membre de l’Association européenne de libre-échange (ci-après : AELE) instituée par la convention instituant l’Association
+européenne de libre-échange, du 4 janvier 1960, ainsi que les travailleurs détachés pour une durée supérieure à 90 jours ouvrables sur une année civile par une entreprise établie dans
+un Etat membre de l’AELE ou un Etat partie à l’ALCP, paient un émolument de 65 F au maximum pour l’ensemble des prestations liées, d’une part, à la procédure d’autorisation visée à
+l’alinéa 1, lettres a, b, c ou d, et, d’autre part, à l’établissement et à la production de titres de séjour visés à l’alinéa 2, lettre b.(26)
+5 Si un ressortissant d’un Etat partie à l’ALCP ou d’un Etat membre de l’AELE ou un travailleur détaché pour une durée supérieure à 90 jours ouvrables sur une année civile par une
+entreprise établie dans un Etat membre de l’AELE ou un Etat partie à l’ALCP produit une assurance d’autorisation (al. 1, lettre a), il n’est pas prélevé d’émolument supplémentaire. (26)
 6 Les personnes célibataires de moins de 18 ans paient un émolument de 18 F pour les prestations visées à l'alinéa 1, lettres i et j, et bénéficient d'une réduction de 50% pour les
 prestations visées à l'alinéa 1, lettres a à h et k. Il n'est pas perçu de taxe pour une naissance.
-7 Les personnes célibataires de moins de 18 ans qui peuvent se prévaloir des dispositions de l’accord entre la Confédération suisse, d’une part, et la Communauté européenne et ses
-Etats membres, d’autre part, sur la libre circulation des personnes, du 21 juin 1999, ou de la convention instituant l'Association européenne de libre-échange, du 4 janvier 1960, paient
-un émolument de 30 F au maximum pour l'ensemble des prestations liées d'une part aux procédures d'autorisation en vertu de l'alinéa 1, lettres a à g, et d'autre part à l'établissement et
-à la production du titre de séjour visé à l'alinéa 2, lettre b. Pour les prestations visées à l'alinéa 1, lettres i et j, l'émolument s'élève à 12 F au maximum.
-8 Les alinéas 4, 5 et 7 s'appliquent par analogie aux membres étrangers de la famille d'un ressortissant suisse qui peuvent se prévaloir de l'article 42, alinéa 2, de la loi fédérale sur les
-étrangers, du 16 décembre 2005.
-9 Pour les décisions et les prestations concernant plus de 12 personnes réunies, un émolument de groupe est perçu. Il s'élève au montant correspondant à 12 émoluments visés aux
-alinéas 1, 4, 5 et 7.
+7 S’ils sont célibataires et qu’ils ont moins de 18 ans, les ressortissants d’un Etat partie à l’ALCP ou d’un Etat membre de l’AELE, ainsi que les travailleurs détachés pour une durée
+supérieure à 90 jours ouvrables sur une année civile par une entreprise établie dans un Etat membre de l’AELE ou un Etat partie à l’ALCP paient un émolument de 30 F au maximum
+pour l’ensemble des prestations liées, d’une part, aux procédures d’autorisation visées à l’alinéa 1, lettres a à h, et d’autre part, à l’établissement et à la production du titre de séjour
+visés à l’alinéa 2, lettre b. Pour les prestations visées à l’alinéa 1, lettres i et j, l’émolument s’élève à 12 F au maximum.(26)
+8 Les ressortissants d’un Etat qui n’est ni partie à l’ALCP ni membre de l’AELE, membres de la famille d’un ressortissant d’un Etat partie à l’ALCP ou d’un Etat membre de l’AELE,
+ayant obtenu un droit de demeurer au sens de l’annexe I, article 4, de l’ALCP ou de l’annexe K, appendice 1, article 4, de la convention instituant l’Association européenne de libreéchange, du 4 janvier 1960, paient un émolument de 65 F au maximum pour l’ensemble des prestations liées, d’une part, à la procédure d’autorisation en vertu de l’alinéa 1, lettres a à
+g, et, d’autre part, à l’établissement et à la production du titre de séjour visés à l’alinéa 2, lettre a, et à l’alinéa 3. (26)
+9 Les ressortissants d’un Etat qui n’est ni partie à l’ALCP ni membre de l’AELE, membres de la famille d’un ressortissant d’un Etat partie à l’ALCP ou d’un Etat membre de l’AELE, qui
+sont célibataires, ont moins de 18 ans et ont obtenu un droit de demeurer au sens de l’annexe I, article 4, de l’ALCP ou de l’annexe K, appendice 1, article 4, de la convention instituant
+l’Association européenne de libre-échange, du 4 janvier 1960, paient un émolument de 30 F au maximum pour l’ensemble des prestations liées, d’une part, à la procédure d’autorisation
+en vertu de l’alinéa 1, lettres a à g, et, d’autre part, à l’établissement et à la production du titre de séjour visés à l’alinéa 2, lettre a, et à l’alinéa 3.(26)
+10 Pour les décisions et les prestations concernant plus de 12 personnes réunies, un émolument de groupe est perçu. Il s'élève au montant correspondant à 12 émoluments visés aux
+alinéas 1, 4, 5 et 7.(26)
+11 Les changements d’adresse annoncés en ligne sur le site Internet de l’office sont gratuits. (26)
+
 Art. 16(23) Autres taxes pour les étrangers
 Les taxes suivantes sont en outre perçues pour :
 a) l'envoi du titre de séjour en courrier recommandé
@@ -235,99 +233,56 @@ de la signature du requérant, d’un document de voyage
 
 25 F
 
-e) la délivrance d’une autorisation de séjour pour l’exercice d’un emploi journalier de durée limitée
+e) la délivrance d’une autorisation de séjour pour l’exercice d’un emploi journalier de durée limitée 20 F
 (sans prise de résidence)
-
-20 F
-
-f) la délivrance d’autorisations collectives de séjour
-et de travail d’un jour, par tranches de 10 personnes
-
-50 F
-
-g) la délivrance d’autorisations collectives de séjour
-et de travail, valables 2 jours ou plus,
-par tranches de 10 personnes :
-1° la première tranche
-
-250 F
-
-2° la deuxième tranche
-
-100 F
-
-3° puis, la tranche
-
-40 F
-
+f) (26)
+g) (26)
 h) la prolongation du délai de départ
 
 25 F
 
 Art. 17(23) Droit fédéral
 Les taxes pour étrangers sont pour le surplus soumises aux dispositions générales de l'ordonnance fédérale.
-Art. 18(23) Taxes pour fourniture de listes de données personnelles et statistiques
-1 Les listes de données personnelles, les statistiques et autres travaux annexes sont soumis à taxes.
+Art. 18(23) Taxes pour fourniture de listes de données personnelles (26)
+1 Les listes de données personnelles et autres travaux annexes sont soumis à taxes. (26)
 Calcul
 
-2 Les taxes sont fixées par tranche de 500 données. Toutefois, l'office peut tolérer un dépassement non cumulable du nombre de données de 10% par tranche.
+2 Les taxes sont fixées par tranche de 500 administrés. (26)
 Réduction de quantité
 
-3 Les taxes pour listes d'adresses sont réduites :
-a) de 5% dès 10 000 adresses;
-b) de 10% dès 25 000 adresses;
-c) de 15% dès 50 000 adresses.
+3 Les taxes pour listes sont réduites :
+a) de 5% dès 10 000 administrés;
+b) de 10% dès 25 000 administrés;
+c) de 15% dès 50 000 administrés. (26)
 Réduction pour services publics
 
-4 Les services des autres cantons, de la Confédération, les communes et les établissements de droit public bénéficient d'une réduction de 50% au maximum sur les taxes prévues par
-le présent règlement.
+4 Les services des autres cantons, de la Confédération, les communes et les établissements de droit public bénéficient d’une réduction de 50% sur les taxes prévues par le présent
+règlement.(26)
 Autres réductions
 
 5 Est réservée la communication de listes de données personnelles dont les taxes ou la gratuité sont prévues par une loi, un règlement, une convention spéciale ou des directives du
 département de la sécurité et de l’économie (25).
+6 Les réductions ne sont pas cumulables. Elles ne s’appliquent pas aux taxes perçues en vertu de l’article 19, lettre a, chiffre 2. (26)
 Art. 19(23) Tarifs
-Support papier
-
 Les tarifs sont les suivants pour :
 a) tarif de base :
-1° impression de listes d'adresses :
-jusqu'à 500 adresses et par tranche de 500
-2° impression de listes en application de l'article 9,
-dans les 3 mois précédant une opération électorale
+1° listes jusqu’à 500 administrés et par tranche de 500
+2° listes en application de l’article 9, dans les 3 mois précédant une opération électorale
 
-250 F
-100 F
-
-3° impression de listes de données statistiques :
-par liste
-
-100 F
+500 F
+100 F (26)
 
 b) suppléments :
 1° impression d'étiquettes autocollantes :
 jusqu'à 500 étiquettes et par tranche de 500
-
-200 F
-
 2° travaux de développement informatique,
 par personne et par heure
 
+200 F
 250 F
 
 3° travaux de traitement informatique, par heure
-
 375 F
-
-Support électronique
-
-c) listes d'adresses ou de données statistiques sur support électronique :
-1° jusqu'à 500 adresses et par tranche de 500
-
-500 F
-
-2° par liste de données statistiques
-
-150 F
 
 Chapitre V(23) Dispositions finales et transitoires
 Art. 20(23) Clause abrogatoire
@@ -413,9 +368,11 @@ vigueur
 
 03.09.2012
 15.05.2014
+18.02.2015
 
 03.09.2012
 15.05.2014
+01.03.2015
 
 Modifications :
 1. n.t. : 4/c
@@ -452,3 +409,6 @@ Renumérotation des articles et chapitre :
 (d. : chap. III >> chap. V)
 24. n.t. : rectification selon 7C/1, B 2 05 (18/5)
 25. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1, 18/5)
+26. n. : (d. : 15/9 >> 15/10) 15/9, 15/11, 18/6;
+n.t. : 3/2, 3/3, 5/1, 10/2, 12, 15/4, 15/5, 15/7, 15/8, 18 (note), 18/1, 18/2, 18/3, 18/4, 19/a;
+a. : 16/f, 16/g, 19/c
