@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20150201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20150201-de-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20150301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20150301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 1. Februar 2015)
+vom 25. November 1998 (Stand am 1. März 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47 und 57g Absatz 1 des Regierungs- und
@@ -1314,7 +1314,7 @@ Art. 23
 1 Die Bundeskanzlei ist, in Zusammenarbeit mit den Departementen, zuständig für
 
 die Information der Bundesversammlung, der Kantone und der Öffentlichkeit über
-
+Entscheide, Absichten und Vorkehren des Bundesrates. Sie sorgt für die nötige Planung und erarbeitet die Grundsätze für die Kommunikationspolitik des Bundesrates.
 51
 52
 53
@@ -1335,7 +1335,6 @@ Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 
 Bundesrat und Bundesverwaltung
 
-Entscheide, Absichten und Vorkehren des Bundesrates. Sie sorgt für die nötige Planung und erarbeitet die Grundsätze für die Kommunikationspolitik des Bundesrates.
 2 Die Departemente und die Bundeskanzlei tragen die Verantwortung für die interne
 
 und externe Information und Kommunikation über ihre Geschäfte. Sie stellen diese
@@ -1385,21 +1384,25 @@ der periodischen Überprüfung besonderer Fachbereiche.
 2 Mit Kontrollen sind in der Regel besondere Stellen befasst, die von der kontrol-
 
 lierten Verwaltungseinheit unabhängig sind.
-
-20
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
 Art. 2656
-
-172.010.1
 
 Kontrolle durch den Bundesrat
 (Art. 8 Abs. 3 und 4, 25 Abs. 2 Bst. c und d, 32 Bst. e RVOG)
 
 Der Bundesrat und die Bundespräsidentin oder der Bundespräsident werden bei der
 Ausübung der gesetzlichen Kontrollaufgaben von der Bundeskanzlei unterstützt. Für
-weitergehende departementsübergreifende Abklärungen können Projektorganisationen nach Artikel 56 RVOG oder eine externe Beratung nach Artikel 57 RVOG
+weitergehende departementsübergreifende Abklärungen können Projektorganisatio56
+
+20
+
+Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 2827).
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
+nen nach Artikel 56 RVOG oder eine externe Beratung nach Artikel 57 RVOG
 eingesetzt werden.
 Art. 2757
 
@@ -1436,13 +1439,19 @@ Administrativuntersuchung darf weder Strafuntersuchungen noch Untersuchungen der
 
 trativuntersuchung oder bricht sie ab.
 
-56
+Art. 27c
+
+Anordnende Stelle
+
+1 Die Departementsvorsteherinnen und Departementsvorsteher sowie die Bundes-
+
+kanzlerin oder der Bundeskanzler ordnen in den ihnen unterstehenden Verwaltungseinheiten Administrativuntersuchungen an. Sie können diese Zuständigkeit an die
+ihnen unterstellten Verwaltungseinheiten delegieren.
+
 57
 58
 59
 
-Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
-(AS 2002 2827).
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 2827).
 Eingefügt durch Ziff. I der V vom 10. Dez. 2004, in Kraft seit 1. Jan. 2005
@@ -1452,16 +1461,9 @@ SR 172.220.111.3
 21
 
 172.010.1
-Art. 27c
 
 Bundesrat und Bundesverwaltung
 
-Anordnende Stelle
-
-1 Die Departementsvorsteherinnen und Departementsvorsteher sowie die Bundes-
-
-kanzlerin oder der Bundeskanzler ordnen in den ihnen unterstehenden Verwaltungseinheiten Administrativuntersuchungen an. Sie können diese Zuständigkeit an die
-ihnen unterstellten Verwaltungseinheiten delegieren.
 2 Ist von einer Administrativuntersuchung mehr als ein Departement, einschliesslich
 
 die Bundeskanzlei, betroffen, so ordnet der Bundesrat die Untersuchung an.
@@ -1539,6 +1541,14 @@ die Termine.
 
 2 Dem Untersuchungsauftrag werden allfällige Vorakten beigelegt.
 
+Art. 27f
+
+Eröffnung
+
+1 Die anordnende Stelle gibt den betroffenen Verwaltungsstellen die Eröffnung der
+
+Administrativuntersuchung sowie deren Anlass und Zweck sowie das Untersuchungsorgan bekannt.
+
 60
 
 22
@@ -1547,15 +1557,8 @@ SR 172.021
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
-Art. 27f
-
 172.010.1
 
-Eröffnung
-
-1 Die anordnende Stelle gibt den betroffenen Verwaltungsstellen die Eröffnung der
-
-Administrativuntersuchung sowie deren Anlass und Zweck sowie das Untersuchungsorgan bekannt.
 2 Sie erlässt die erforderlichen Weisungen über Zutritts- und Einsichtsrechte der
 
 Untersuchungsorgane sowie über die Auskunftspflicht der betroffenen Angestellten.
@@ -1604,19 +1607,7 @@ Schutz von Personendaten
 Jede Dienststelle, die vom Untersuchungsorgan zur Bekanntgabe von Personendaten
 aufgefordert wird, hat in eigener Kompetenz sicherzustellen, dass dabei die Bestimmungen des Bundesgesetzes vom 19. Juni 199262 über den Datenschutz eingehalten
 werden.
-
-61
-62
-
-SR 172.021
-SR 235.1
-
-23
-
-172.010.1
 Art. 27j
-
-Bundesrat und Bundesverwaltung
 
 Ergebnisse
 
@@ -1626,6 +1617,18 @@ akten sowie einen Bericht ab.
 2 Es stellt im Bericht den Ablauf sowie die Ergebnisse der Untersuchung dar und
 
 präsentiert Vorschläge für das weitere Vorgehen.
+61
+62
+
+SR 172.021
+SR 235.1
+
+23
+
+172.010.1
+
+Bundesrat und Bundesverwaltung
+
 3 Die anordnende Stelle informiert die in eine Administrativuntersuchung einbezo-
 
 genen Behörden und Personen über das Ergebnis.
@@ -1674,6 +1677,15 @@ Genehmigung in nichtstreitigen Fällen
 (Art. 61b Abs. 2 RVOG)
 
 In nichtstreitigen Fällen erteilt das Departement die Genehmigung innert zwei Monaten nach der Einreichung. Es teilt die Genehmigung dem Kanton und der Bundeskanzlei mit.
+Art. 27n
+
+Genehmigung in streitigen Fällen
+(Art. 61b Abs. 3 RVOG)
+
+1 Kommt das Departement zum Schluss, dass die Genehmigung wegen Bundes-
+
+rechtswidrigkeit nicht oder nur mit Vorbehalt erteilt werden kann, so trifft es innert
+zwei Monaten nach Einreichung einen Zwischenentscheid. Es unterbreitet den
 
 63
 
@@ -1684,17 +1696,8 @@ Eingefügt durch Ziff. I der V vom 5. April 2006, in Kraft seit 1. Juni 2006
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
-Art. 27n
-
 172.010.1
 
-Genehmigung in streitigen Fällen
-(Art. 61b Abs. 3 RVOG)
-
-1 Kommt das Departement zum Schluss, dass die Genehmigung wegen Bundes-
-
-rechtswidrigkeit nicht oder nur mit Vorbehalt erteilt werden kann, so trifft es innert
-zwei Monaten nach Einreichung einen Zwischenentscheid. Es unterbreitet den
 Entscheid mit kurzer Begründung dem Kanton und setzt ihm eine Frist zur Stellungnahme.
 2 Kommt das Departement auf Grund der Stellungnahme des Kantons zum Schluss,
 
@@ -1742,7 +1745,13 @@ Orientierung der Drittkantone
 
 einer Bekanntmachung im Bundesblatt über einen ihr zur Kenntnis gebrachten
 Vertrag innert 14 Tagen seit Eingang des Vertrags.
+2 Sie nennt in der Bekanntmachung die Vertragskantone, den Titel des betreffenden
 
+Vertrags sowie die Stelle, bei welcher der Vertragstext bezogen oder eingesehen
+werden kann.
+3 Für Verträge der Kantone mit dem Ausland, die durch Vermittlung des Bundes
+
+abgeschlossen werden, gelten die Absätze 1 und 2 sinngemäss.
 64
 
 Eingefügt durch Ziff. I der V vom 5. April 2006, in Kraft seit 1. Juni 2006
@@ -1751,17 +1760,9 @@ Eingefügt durch Ziff. I der V vom 5. April 2006, in Kraft seit 1. Juni 2006
 25
 
 172.010.1
+Art. 27r
 
 Bundesrat und Bundesverwaltung
-
-2 Sie nennt in der Bekanntmachung die Vertragskantone, den Titel des betreffenden
-
-Vertrags sowie die Stelle, bei welcher der Vertragstext bezogen oder eingesehen
-werden kann.
-3 Für Verträge der Kantone mit dem Ausland, die durch Vermittlung des Bundes
-
-abgeschlossen werden, gelten die Absätze 1 und 2 sinngemäss.
-Art. 27r
 
 Weiterleitung an das zuständige Departement
 
@@ -1811,10 +1812,6 @@ Organisationsverordnung. Darin werden insbesondere geregelt:
 
 26
 
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
 a.
 
 die Ziele, Grundsätze und Zuständigkeiten der Departemente bzw. der Bundeskanzlei;
@@ -1822,6 +1819,10 @@ die Ziele, Grundsätze und Zuständigkeiten der Departemente bzw. der Bundeskanz
 b.
 
 die Ziele, Aufgaben und Zuständigkeiten der Gruppen und Ämter;
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
 
 c.65 die departementsinterne Zuordnung der dezentralen Verwaltungseinheiten
 und, sofern nicht anderweitig geregelt, deren Ziele, Aufgaben und Zuständigkeiten.
@@ -1845,7 +1846,10 @@ c.
 
 die Delegation von Unterschriften;
 
-d.66 der Beizug von externen Beraterinnen und Beratern durch Gruppen und Ämter.
+d.66
+
+der Beizug von externen Beraterinnen und Beratern durch Gruppen und Ämter.
+
 2 Für departementsübergreifende Aufgaben können die zuständigen Departemente
 
 bzw. die Bundeskanzlei eine gemeinsame Geschäftsordnung erlassen.
@@ -1862,17 +1866,16 @@ Bundeskanzlei sorgen mit Weisungen und Arbeitshilfen für den guten Gang der
 Verwaltung.
 2 Die Weisungen und Arbeitshilfen regeln insbesondere:
 
-65
-66
-67
-
 a.
 
 die Vorbereitung von Bundesratsgeschäften;
 
-b.67
+b.67 …
 
-…
+65
+66
+67
+68
 
 c.
 
@@ -1885,23 +1888,24 @@ die Ausarbeitung und Gestaltung von Erlassen des Bundes;
 e.
 
 die Grundsätze für eine stufengerechte Zuordnung von Zuständigkeiten;
+
+f.
+
+das Vorverfahren der Gesetzgebung, soweit es nicht in der Verordnung vom
+17. Juni 199168 über das Vernehmlassungsverfahren geregelt ist;
 Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3175).
 Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 2827).
 Aufgehoben durch Ziff. I der V vom 21. Aug. 2002, mit Wirkung seit 1. Okt. 2002
 (AS 2002 2827).
+[AS 1991 1632, 1996 1651 Art. 22. AS 2005 4103 Art. 22]. Siehe heute die Vernehmlassungsverordnung vom 17. Aug. 2005 (SR 172.061.1).
 
 27
 
 172.010.1
 
 Bundesrat und Bundesverwaltung
-
-f.
-
-das Vorverfahren der Gesetzgebung, soweit es nicht in der Verordnung vom
-17. Juni 199168 über das Vernehmlassungsverfahren geregelt ist;
 
 g.
 
@@ -1948,7 +1952,6 @@ zu unterbreiten.
 
 menten zuzustellen.73
 
-68
 69
 70
 71
@@ -1957,7 +1960,6 @@ menten zuzustellen.73
 
 28
 
-[AS 1991 1632, 1996 1651 Art. 22. AS 2005 4103 Art. 22]. Siehe heute die Vernehmlassungsverordnung vom 17. Aug. 2005 (SR 172.061.1).
 Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
 (AS 2004 433).
 SR 311.0
@@ -2087,8 +2089,8 @@ der V vom 30. Nov. 2011 (AS 2011 4589), Ziff. I der V vom 30. Nov. 2011
 Institut für Metrologie (AS 2012 6887) und Ziff. I 2 Abs. 1 der V vom 15. Juni 2012
 (Neugliederung der Departemente) (AS 2012 3631), Berichtigung vom 28. Dez. 2012
 (AS 2012 7499), Berichtigung vom 15. Jan. 2013 (AS 2013 199), Ziff. II der V vom
-8. Mai 2013 (AS 2013 1447) und vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4451).
+8. Mai 2013 (AS 2013 1447), vom 28. Nov. 2014 (AS 2014 4451) und vom 28. Jan. 2015,
+in Kraft seit 1. März 2015 (AS 2015 423).
 
 31
 
@@ -2390,10 +2392,10 @@ Basa da logistica da l’armada (BLA)
 Base d’aide au commandement BAC)
 Base d’aiuto alla condotta (BAC)
 Basa d’agid al commando (BAC)
-1.5 Gruppe armasuisse (ar)
-Groupement armasuisse (ar)
-Aggruppamento armasuisse (ar)
-Gruppa armasuisse (ar)
+1.5 Bundesamt für Rüstung (armasuisse)
+Office fédéral de l’armement (armasuisse)
+Ufficio federale dell’armamento (armasuisse)
+Uffizi federal da l’armament (armasuisse)
 
 37
 
@@ -2401,11 +2403,7 @@ Gruppa armasuisse (ar)
 
 Bundesrat und Bundesverwaltung
 
-1.5.1 Bundesamt für Rüstungsbeschaffung
-Office fédéral pour l’acquisition d’armement
-Ufficio federale per l’acquisto di armamenti
-Uffizi federal per l’acquisiziun d’armaments
-1.5.2 Bundesamt für Landestopografie (swisstopo)
+1.5a Bundesamt für Landestopografie (swisstopo)
 Office fédéral de topographie (swisstopo)
 Ufficio federale di topografia (swisstopo)
 Uffizi federal da topografia (swisstopo)
@@ -2446,6 +2444,10 @@ Administraziun federala da finanzas (AFF)
 Office fédéral du personnel (OFPER)
 Ufficio federale del personale (UFPER)
 Uffizi federal da persunal (UFPER)
+1.5 Eidgenössische Steuerverwaltung (ESTV)
+Administration fédérale des contributions (AFC)
+Amministrazione federale delle contribuzioni (AFC)
+Administraziun federala da taglia (AFT)
 
 38
 
@@ -2453,10 +2455,6 @@ Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
-1.5 Eidgenössische Steuerverwaltung (ESTV)
-Administration fédérale des contributions (AFC)
-Amministrazione federale delle contribuzioni (AFC)
-Administraziun federala da taglia (AFT)
 1.6 Eidgenössische Zollverwaltung (EZV)
 Administration fédérale des douanes (AFD)
 Amministrazione federale delle dogane (AFD)
@@ -2497,6 +2495,10 @@ Autorità federale di vigilanza sui mercati finanziari
 (FINMA)
 Autoritad federala per la surveglianza dals martgads da
 finanzas (FINMA)
+2.2.3 Pensionskasse des Bundes PUBLICA
+Caisse fédérale de pensions PUBLICA
+Cassa pensioni della Confederazione PUBLICA
+Cassa federala da pensiun PUBLICA
 
 39
 
@@ -2504,10 +2506,6 @@ finanzas (FINMA)
 
 Bundesrat und Bundesverwaltung
 
-2.2.3 Pensionskasse des Bundes PUBLICA
-Caisse fédérale de pensions PUBLICA
-Cassa pensioni della Confederazione PUBLICA
-Cassa federala da pensiun PUBLICA
 2.3 Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:
 Keine
 
@@ -2545,6 +2543,12 @@ Office fédéral de l’agriculture (OFAG)
 Ufficio federale dell’agricoltura (UFAG)
 Uffizi federal d’agricultura (UFAG)
 1.6 Aufgehoben
+1.7 Bundesamt für wirtschaftliche Landesversorgung (BWL)
+Office fédéral pour l’approvisionnement économique du pays
+(OFAE)
+Ufficio federale per l’approvvigionamento economico del Paese
+(UFAE)
+Uffizi federal per il provediment economic dal pajais (UFPE)
 
 40
 
@@ -2552,12 +2556,6 @@ Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
-1.7 Bundesamt für wirtschaftliche Landesversorgung (BWL)
-Office fédéral pour l’approvisionnement économique du pays
-(OFAE)
-Ufficio federale per l’approvvigionamento economico del Paese
-(UFAE)
-Uffizi federal per il provediment economic dal pajais (UFPE)
 1.8 Bundesamt für Wohnungswesen (BWO)
 Office fédéral du logement (OFL)
 Ufficio federale delle abitazioni (UFAB)
@@ -2588,13 +2586,6 @@ Assurance suisse contre les risques à l’exportation
 Assicurazione svizzera contro i rischi delle esportazioni
 (ASRE)
 Assicuranza svizra cunter las ristgas da l’export (ASRE)
-
-41
-
-172.010.1
-
-Bundesrat und Bundesverwaltung
-
 2.2.4 Eidgenössisches Hochschulinstitut für Berufsbildung
 (EHB)
 Institut fédéral des hautes études en formation professionnelle (IFFP)
@@ -2604,6 +2595,13 @@ Institut federal da scola auta per la furmaziun professiunala (IFFP)
 Ecole polytechnique fédérale de Zürich (EPFZ)
 Politecnico federale di Zurigo (PFZ)
 Scola politecnica federala Turitg (SPFT)
+
+41
+
+172.010.1
+
+Bundesrat und Bundesverwaltung
+
 2.2.6 Eidgenössische Technische Hochschule Lausanne (ETHL)
 Ecole polytechnique fédérale de Lausanne (EPFL)
 Politecnico federale di Losanna (PFL)
@@ -2635,13 +2633,6 @@ Istituto federale per l’approvvigionamento, la depurazione
 e la protezione delle acque (EAWAG)
 Institut federal per provediment, serenaziun e protecziun
 da las auas (EAWAG)
-
-42
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
 2.3 Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:
 2.3.1 Swiss Investment Fund for Emerging Markets
 (SIFEM AG)
@@ -2651,6 +2642,12 @@ Swiss Investment Fund for Emerging Markets
 (SIFEM SA)
 Swiss Investment Fund for Emerging Markets
 (SIFEM SA)
+
+42
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
 
 VII. Eidgenössisches Departement für Umwelt, Verkehr, Energie
 und Kommunikation (UVEK)
@@ -2683,13 +2680,6 @@ Uffizi federal d’energia (UFE)
 Office fédéral des routes (OFROU)
 Ufficio federale delle strade (USTRA)
 Uffizi federal da vias (UVIAS)
-
-43
-
-172.010.1
-
-Bundesrat und Bundesverwaltung
-
 1.6 Bundesamt für Kommunikation (BAKOM)
 Office fédéral de la communication (OFCOM)
 Ufficio federale delle comunicazioni (UFCOM)
@@ -2702,7 +2692,14 @@ Uffizi federal d’ambient (UFAM)
 Office fédéral du développement territorial (ARE)
 Ufficio federale dello sviluppo territoriale (ARE)
 Uffizi federal da svilup dal territori (ARE)
+
+43
+
+172.010.1
+
 2.
+
+Bundesrat und Bundesverwaltung
 
 Verwaltungseinheiten der dezentralen Bundesverwaltung:
 2.1 Organisatorisch verselbstständigte Verwaltungseinheiten
