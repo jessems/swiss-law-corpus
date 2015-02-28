@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/248"
 title: "Organisationsverordnung vom 20. April 2011 für das Eidgenössische Departement für auswärtige Angelegenheiten (OV-EDA)"
 short: "OV-EDA"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20150101-de-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20150301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20150301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für auswärtige Angelegenheiten
 172.211.1
 
 (OV-EDA)
-vom 20. April 2011 (Stand am 1. Januar 2015)
+vom 20. April 2011 (Stand am 1. März 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -47,11 +47,8 @@ b.
 Es stellt in Zusammenarbeit mit den anderen Departementen die Kohärenz
 der Aussenpolitik der Schweiz sicher.
 
-c.
-
-Es gewährleistet die Qualität und die Leistungsfähigkeit der diplomatischen
-und konsularischen Tätigkeit der Schweiz.
-
+c.3 Es gewährleistet die Qualität und die Leistungsfähigkeit der diplomatischen
+und konsularischen Tätigkeit sowie der Tätigkeit im Rahmen der internationalen Zusammenarbeit der Schweiz.
 d.
 
 Es fördert das Verständnis der Bevölkerung für die Aussenpolitik und für
@@ -64,16 +61,14 @@ a.
 Es plant und gestaltet in Zusammenarbeit mit den anderen Departementen
 die bilateralen und die multilateralen Beziehungen der Schweiz.
 
-b.
-
-Es bearbeitet völkerrechtliche Fragen und wirkt bei der Ausarbeitung der
-internationalen Verträge mit.
-
 AS 2011 1631
 1
 SR 172.010
 2
 SR 172.010.1
+3
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
 
 1
 
@@ -81,10 +76,15 @@ SR 172.010.1
 
 Bundesrat und Bundesverwaltung
 
+b.
+
+Es bearbeitet völkerrechtliche Fragen und wirkt bei der Ausarbeitung der
+internationalen Verträge mit.
+
 c.
 
 Es ist zuständig für die humanitäre Hilfe des Bundes und gestaltet in
-Zusammenarbeit mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung3 die Entwicklungspolitik des Bundes.
+Zusammenarbeit mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung4 die Entwicklungspolitik des Bundes.
 
 d.
 
@@ -130,14 +130,7 @@ Ziele und Funktionen der Verwaltungseinheiten
 Die Ziele und Funktionen nach den Artikeln 5–13 dienen den Verwaltungseinheiten
 des EDA als Richtschnur bei der Erfüllung ihrer Aufgaben und bei der Wahrnehmung ihrer Zuständigkeiten, wie sie in der Bundesgesetzgebung festgelegt sind.
 
-2. Kapitel: Ämter und weitere Verwaltungseinheiten
-1. Abschnitt: Generalsekretariat
-Art. 5
-1 Das Generalsekretariat (GS-EDA) übt die Funktionen nach Artikel 42 RVOG aus
-
-und nimmt insbesondere folgende Aufgaben wahr:
-
-3
+4
 
 2
 
@@ -148,6 +141,12 @@ Organisationsverordnung für das EDA
 
 172.211.1
 
+2. Kapitel: Ämter und weitere Verwaltungseinheiten
+1. Abschnitt: Generalsekretariat
+Art. 5
+1 Das Generalsekretariat (GS-EDA) übt die Funktionen nach Artikel 42 RVOG aus
+
+und nimmt insbesondere folgende Aufgaben wahr:
 a.
 
 Es unterstützt den Departementsvorsteher oder die Departementsvorsteherin
@@ -164,37 +163,56 @@ c.
 Es plant, gestaltet und koordiniert die Information und Kommunikation des
 EDA gegenüber der Öffentlichkeit im In- und Ausland.
 
-d.
-
-Es erfüllt die Aufgaben, die dem EDA durch die Gesetzgebung über die
+d.5 Es stellt die historischen Folgearbeiten im Nachgang zur Unabhängigen
+Expertenkommission «Schweiz – zweiter Weltkrieg» sicher, vertritt das
+EDA in der Kommission für die Veröffentlichung Diplomatischer Dokumente der Schweiz und ist zuständig für die Behandlung aller Gesuche um
+Einsichtnahme in das Archivgut des EDA, das noch einer Schutzfrist unterliegt.
+e.6 Es erfüllt die Aufgaben, die dem EDA durch die Gesetzgebung über die
 Landeskommunikation übertragen werden; namentlich informiert es im
 In- und Ausland über die Aussenpolitik der Schweiz und fördert das Ansehen der Schweiz im Ausland. Es koordiniert seine Tätigkeiten mit entsprechenden Tätigkeiten anderer bundesinterner oder -externer Stellen.
+f.7
 
-e.
+Es stellt in Zusammenarbeit mit dem Eidgenössischen Departement des Innern die aussenpolitische Koordination im Bereich Kulturpolitik sicher.
 
-Es übt die Aufsicht über die diplomatische und konsularische Geschäftsführung der schweizerischen Vertretungen im Ausland sowie über die finanzielle Geschäftsführung des EDA aus.
+g.8 Es übt die Aufsicht über die Geschäftsführung des EDA aus.
+h.9 Es stellt im EDA die Chancengleichheit in Bezug auf Geschlecht und Sprache sicher.
+i.10 Es führt das Kompetenzzentrum Verträge und Beschaffungen für das gesamte EDA und übt die Aufsicht über die öffentlichen Beschaffungen und das
+Vertragsmanagement für das EDA aus.
+5
+6
+7
+8
+9
+10
 
-f.
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
 
-Es übt die Aufsicht über die öffentlichen Beschaffungen für das EDA aus.
+3
 
-g.
+172.211.1
 
-Es stellt im EDA die Chancengleichheit in Bezug auf Geschlecht und Sprache sicher.
+Bundesrat und Bundesverwaltung
 
-h.
+j.11 Es führt das «Compliance Office» als Anlaufstelle für Meldungen von
+Unregelmässigkeiten und Missständen, die im Zusammenhang mit EDAAufgaben stehen, und ist in Zusammenarbeit mit der Interdepartementalen
+Arbeitsgruppe zur Korruptionsbekämpfung und mit der Abteilung Sektorielle Aussenpolitiken des EDA für die Korruptions- und Missbrauchsprävention im EDA zuständig.
+k.12 Es nimmt den internen Beschwerdedienst des EDA wahr.
+2 Die dem Generalsekretariat unterstellte Interne Revision EDA (IR EDA) übt ihre
 
-Es nimmt den internen Beschwerdedienst des EDA wahr.
-
-i.
-
-Es stellt in Zusammenarbeit mit dem Eidgenössischen Departement des
-Innern die aussenpolitische Koordination im Bereich Kulturpolitik sicher.
-
-2 Dem Generalsekretariat unterstellt ist die Interne Revision EDA (IR EDA). Diese
-
-übt ihre Tätigkeit im Rahmen der gesetzlichen Vorschriften und der Geschäftsordnung selbstständig und unabhängig aus. Sie unterstützt das Generalsekretariat und
-die Departementsleitung in der Wahrnehmung ihrer Aufsichtsverantwortung.
+Tätigkeit im Rahmen der gesetzlichen Vorschriften und der Geschäftsordnung
+selbstständig und unabhängig aus und unterstützt damit das Generalsekretariat und
+die Departementsleitung in der Wahrnehmung ihrer Aufsichtsverantwortung.13
 
 2. Abschnitt: Staatssekretariat
 Art. 6
@@ -218,14 +236,15 @@ c.
 hat in Vertretung der Vorsteherin oder des Vorstehers des EDA umfassende
 Weisungsbefugnisse gegenüber den Direktorinnen und Direktoren;
 
-3
-
-172.211.1
-
-Bundesrat und Bundesverwaltung
-
-d.4 ist zuständig für die Beziehungen zur Europäischen Union und nimmt departementsintern die dazugehörigen Aufsichtsaufgaben und für die Bundesverwaltung die entsprechenden Koordinationsaufgaben wahr.
+d.14 ist zuständig für die Beziehungen zur Europäischen Union und nimmt departementsintern die dazugehörigen Aufsichtsaufgaben und für die Bundesverwaltung die entsprechenden Koordinationsaufgaben wahr.
 3 Das Staatssekretariat:
+
+11
+12
+13
+14
+
+4
 
 a.
 
@@ -236,13 +255,31 @@ b.
 berät und unterstützt die Bundespräsidentin oder den Bundespräsidenten bei
 der Planung, Koordination und Wahrnehmung der aussenpolitischen Kontakte;
 
+Eingefügt durch Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Eingefügt durch Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Eingefügt durch Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
+Kraft seit 1. Jan. 2013 (AS 2012 3631).
+
+Organisationsverordnung für das EDA
+
+172.211.1
+
 c.
 
 koordiniert die aussenpolitischen Tätigkeiten innerhalb des EDA und zwischen den Departementen;
 
 d.
 
-nimmt den Protokolldienst wahr.
+nimmt den Protokolldienst wahr;
+
+e.15 ist verantwortlich für die Krisenprävention, die Krisenvorbereitung und das
+Krisenmanagement des EDA und bewältigt Krisen im Ausland, von denen
+Schweizer Bürgerinnen und Bürger betroffen sind; es ist verantwortlich für
+die Sicherheit der schweizerischen Auslandsvertretungen und ihres Personals und bewältigt Sicherheitszwischenfälle, die das Personal der schweizerischen Vertretungen betreffen.
 
 3. Abschnitt: Ämter
 Art. 7
@@ -257,7 +294,7 @@ Staatssekretärs.
 a.
 
 Sie wahrt die aussenpolitischen Interessen der Schweiz und sorgt für eine
-optimale Gestaltung der bilateralen und der multilateralen Beziehungen.
+koordinierte und strategische Gestaltung der bilateralen und der multilateralen Beziehungen.
 
 b.
 
@@ -265,21 +302,20 @@ Sie fördert die politische Integration der Schweiz in Europa.
 
 c.
 
-Sie stellt die Kohärenz der schweizerischen Haltung gegenüber internationalen Organisationen und Gremien sicher.
+Sie stellt die Kohärenz der schweizerischen Position in internationalen
+Organisationen und Gremien sicher.
 
 d.
 
 Sie stellt die aussenpolitische Koordination in den Bereichen Migrations-,
-Wirtschafts-, Finanzplatz-, Umwelt-, Gesundheits- und Wissenschaftspolitik
-sicher.
+Wirtschafts-, Finanzplatz-, Umwelt-, Gesundheits-, Verkehrs-, Energie-, Bildungs- und Wissenschaftspolitik sicher.16
 
 3 Zur Verfolgung dieser Ziele nimmt die Politische Direktion folgende Funktionen
 
 wahr:
 
-4
-
-4
+15
+16
 
 a.
 
@@ -295,29 +331,24 @@ In Absprache mit den zuständigen Departementen setzt sie friedenspolitische
 Massnahmen und Interventionen zum Schutz der Menschenrechte und der
 Demokratie um und bearbeitet Fragen der Sanktionenpolitik.
 
-Eingefügt durch Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
-Kraft seit 1. Jan. 2013 (AS 2012 3631).
+Eingefügt durch Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
 
-Organisationsverordnung für das EDA
+5
 
 172.211.1
 
-c.
+Bundesrat und Bundesverwaltung
 
-Sie wirkt in internationalen Organisationen und Gremien, wo die Federführung bei anderen Departementen liegt, bei der Bearbeitung politischer,
-institutioneller, personeller und budgetärer Fragen mit.
-
-d.
-
-Sie bearbeitet Fragen im Zusammenhang mit der Stellung der Schweiz als
-Gastland internationaler Organisationen sowie der Präsenz von Schweizerinnen und Schweizern in internationalen Organisationen.
-
-e.
-
-Sie betreut die internationale Sicherheits- und Abrüstungspolitik, trägt zur
-Rüstungskontrolle bei, unterstützt die Departementsleitung im Bereich des
-Krisenmanagements und führt ein Analyse-, Dokumentations- und Planungszentrum sowie einen historischen Dienst.
-
+c.17 Sie wirkt in internationalen Organisationen und Gremien bei der Bearbeitung politischer, institutioneller, personeller und budgetärer Fragen mit; dies
+gilt auch dort, wo die Federführung bei andern Departementen liegt.
+d.18 Sie fördert die Rolle der Schweiz als Gaststaat internationaler Organisationen sowie die Präsenz von Schweizerinnen und Schweizern in internationalen Organisationen.
+e.19 Sie betreut die internationale Sicherheits- und Abrüstungspolitik, trägt zur
+Rüstungskontrolle bei, unterstützt die Departementsleitung in den sicherheitspolitischen Organen des Bundes und führt einen Dokumentationsdienst.
+f.20 Sie erfüllt die Aufsichts- und Vollzugsaufgaben im Bereich der im Ausland
+erbrachten privaten Sicherheitsdienstleistungen.
 Art. 8
 
 Direktion für Völkerrecht
@@ -358,57 +389,147 @@ b.
 
 Sie wirkt bei der Erarbeitung des Völkerrechts mit, namentlich bei Verhandlungen, beim Abschluss und bei der Umsetzung internationaler Verträge.
 
-c.
+c.21 Sie pflegt die nachbarrechtliche und grenzüberschreitende Zusammenarbeit
+und kümmert sich um die rechtlichen Aspekte der Beziehungen zum Fürstentum Liechtenstein sowie um die Wahrung der Interessen der liechtensteinischen Staatsangehörigen im Ausland.
+17
+18
+19
+20
+21
 
-Sie pflegt die nachbarrechtliche und grenzüberschreitende Zusammenarbeit
-und namentlich die Beziehungen zum Fürstentum Liechtenstein.
+6
+
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Eingefügt durch Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+
+Organisationsverordnung für das EDA
 
 d.
+
+172.211.1
 
 Sie betreut das Verfahren zum Abschluss von Staatsverträgen, führt die
 dazugehörige Dokumentation und nimmt Depositarfunktionen wahr.
 
-e.
-
-Sie übt die Aufsichts- und Vollzugsaufgaben in der Seeschifffahrt aus,
-betreut das Seerecht und führt die Delegation bei der Zentralkommission für
-die Rheinschifffahrt.
-
+e.22 Sie übt die Aufsichts- und Vollzugsaufgaben in der Seeschifffahrt aus,
+betreut das Seerecht und das Recht der Antarktis und führt die Delegation
+bei der Zentralkommission für die Rheinschifffahrt.
 f.
 
 Sie koordiniert die Terrorismusbekämpfung auf aussenpolitischer Ebene.
 
-g.
-
-Sie bearbeitet überdies folgende Aufgabenbereiche:
-1. Menschenrechte und humanitäres Völkerrecht; die Zuständigkeit anderer Departemente bleibt vorbehalten,
-
-5
-
-172.211.1
-2.
-3.
+fbis.23 Sie definiert und vertritt die Haltung des EDA gegenüber schweizerischen
+Verwaltungs- und Justizorganen bei Rechtsfragen, die das Völkerrecht und
+die Aussenbeziehungen der Schweiz betreffen.
+g.24 Sie bearbeitet überdies folgende Aufgabenbereiche:
+1. Menschenrechte, humanitäres Völkerrecht und internationale Strafjustiz; die Zuständigkeit anderer Departemente bleibt vorbehalten,
+2. Rechtsfragen der internationalen Sicherheit und Neutralität,
+3. diplomatischer Schutz,
+4. diplomatisches und konsularisches Recht, einschliesslich der Vollzugsaufgaben, die dem EDA in den internationalen Abkommen über das
+diplomatische und konsularische Recht, insbesondere in den vom Bundesrat abgeschlossenen Abkommen mit institutionellen Begünstigten
+im Sinne des Gaststaatgesetzes vom 22. Juni 200725 zugewiesen werden,
+5. Koordination der schweizerischen Politik bezüglich unrechtmässig
+erworbener Vermögenswerte politisch exponierter Personen; die Zuständigkeit anderer Departemente bleibt vorbehalten.
 Art. 9
 
-Bundesrat und Bundesverwaltung
-
-Rechtsfragen der internationalen Sicherheit und Neutralität,
-diplomatisches und konsularisches Recht.
 Direktion für Entwicklung und Zusammenarbeit
 
 1 Die Direktion für Entwicklung und Zusammenarbeit (DEZA) verfolgt die Ziele,
 
-die im Bundesgesetz vom 19. März 19765 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe und im Bundesgesetz vom 24. März 20066
+die im Bundesgesetz vom 19. März 197626 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe und im Bundesgesetz vom 24. März 200627
 über die Zusammenarbeit mit den Staaten Osteuropas festgelegt sind.
-2 Zur Verfolgung dieser Ziele erarbeitet sie zusammen mit dem Staatssekretariat für
-Wirtschaft (SECO) und dem EFD die Gesamtkonzeption des schweizerischen Beitrages an die internationale Entwicklungszusammenarbeit.
-3 Sie ist verantwortlich für die humanitäre Hilfe des Bundes einschliesslich der
+2 Sie verfolgt dabei insbesondere folgende strategischen Ziele:
 
-Katastrophenhilfe im Ausland.
+22
+23
+24
+25
+26
+27
+
+a.
+
+Krisen, Konflikten und Katastrophen vorbeugen und solche überwinden;
+
+b.
+
+Zugang zu Ressourcen und Dienstleistungen für alle schaffen;
+
+c.
+
+nachhaltiges Wirtschaftswachstum fördern;
+
+d.
+
+Transition zu demokratischen, marktwirtschaftlichen Systemen unterstützen;
+
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Eingefügt durch Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+SR 192.12
+SR 974.0
+SR 974.1
+
+7
+
+172.211.1
+e.
+
+Bundesrat und Bundesverwaltung
+
+entwicklungsfördernde, umweltschonende und sozialverträgliche Globalisierung mitgestalten.28
+
+3 Zur Verfolgung dieser Ziele nimmt sie insbesondere folgende Funktionen wahr:
+
+a.
+
+Sie erarbeitet zusammen mit der Politischen Direktion, dem Staatssekretariat
+für Wirtschaft (SECO) und dem Eidgenössischen Finanzdepartement (EFD)
+sowie allfällig weiteren Verwaltungsstellen die Gesamtkonzeption der
+schweizerischen internationalen Zusammenarbeit und legt darüber Rechenschaft ab gegenüber dem Parlament.
+
+b.
+
+Sie setzt die internationale Zusammenarbeit um. Die Umsetzung in Partnerländern erfolgt mit staatlichen und zivilgesellschaftlichen Organisationen
+sowie in Partnerschaft mit dem Privatsektor. Auf internationaler Ebene
+arbeitet sie mit Staaten und internationalen Organisationen zusammen.
+
+c.
+
+Sie vertritt die Schweiz in multilateralen und internationalen Organisationen
+und Gremien, die sich mit Themen der internationalen Zusammenarbeit
+beschäftigen.
+
+d.
+
+Sie ist auf der Ebene des Bundes zuständig für die Gesamtkoordination der
+internationalen Zusammenarbeit.
+
+e.
+
+Sie fördert in enger Koordination mit anderen Ämtern die Kohärenz im
+Bereich der Entwicklungspolitik.
+
+f.
+
+Sie setzt gemeinsam mit dem SECO den Bundesbeschluss über den Beitrag
+der Schweiz zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der erweiterten Europäischen Union um.29
+
 4 Sie führt das Kompetenzzentrum Verträge und Beschaffungen für das gesamte
 
 EDA.
-Art. 9a7
+Art. 9a30
 
 Direktion für europäische Angelegenheiten
 
@@ -416,6 +537,12 @@ Direktion für europäische Angelegenheiten
 
 rum des Bundes für Fragen der europäischen Integration.
 2 Sie nimmt insbesondere folgende Funktionen wahr:
+
+28
+29
+30
+
+8
 
 a.
 
@@ -431,6 +558,16 @@ Zusammenarbeit mit den in der Sache zuständigen Stellen aus und koordiniert den
 c.
 
 Sie beobachtet und analysiert die Entwicklung des Europarechts.
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Eingefügt durch Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
+Kraft seit 1. Jan. 2013 (AS 2012 3631).
+
+Organisationsverordnung für das EDA
+
+172.211.1
 
 d.
 
@@ -450,21 +587,6 @@ Direktion für Ressourcen
 
 rum des EDA in Ressourcenfragen. Sie stellt die Ressourcen sicher, steuert sie und
 erbringt die für eine ergebnisorientierte Betriebsführung erforderlichen Dienstleistungen.
-5
-6
-7
-
-6
-
-SR 974.0
-SR 974.1
-Eingefügt durch Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
-Kraft seit 1. Jan. 2013 (AS 2012 3631).
-
-Organisationsverordnung für das EDA
-
-172.211.1
-
 2 Sie verfolgt dabei folgende Ziele:
 
 a.
@@ -494,23 +616,27 @@ a.
 
 Sie bewirtschaftet Personal und Finanzen und erbringt Logistik- und Telematikdienstleistungen.
 
-b.
-
-Sie trifft Massnahmen zum Schutz und zur Sicherheit von Mitarbeiterinnen
-und Mitarbeitern, Sachwerten und Informationen des EDA im In- und Ausland sowie der Funktionalität der Verwaltung im gesamten EDA; vorbehalten bleibt die Zuständigkeit anderer Departemente.
-
-c.
-
-Sie besorgt die Rechtsetzung, Rechtsanwendung und die Rechtsberatung für
-das EDA; vorbehalten bleiben die Zuständigkeiten der Direktion für Völkerrecht sowie der Direktion für Entwicklung und Zusammenarbeit.
-
+b.31 Sie ernennt die Honorarpostenchefinnen und -chefs und die Honorarvizekonsulinnen und -konsuln, die nicht Postenchefs sind.
+c.32 Sie besorgt die Rechtsetzung, Rechtsanwendung und Rechtsberatung für das
+EDA; vorbehalten bleiben die Zuständigkeiten der Direktion für Völkerrecht
+sowie des GS-EDA.
 4 Der Direktion für Ressourcen unterstellt sind:
 
-a.
+31
+32
 
-der Berater oder die Beraterin für Datenschutz und der Berater oder die
-Beraterin für das Öffentlichkeitsprinzip im EDA;
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
 
+9
+
+172.211.1
+
+Bundesrat und Bundesverwaltung
+
+a.33 die oder der Informationssicherheitsbeauftragte, die Beraterin oder der Berater für Datenschutz und die Beraterin oder der Berater für das Öffentlichkeitsprinzip im EDA.
 b.
 
 die Bundesreisezentrale.
@@ -518,9 +644,6 @@ die Bundesreisezentrale.
 5 Die Bundesreisezentrale erbringt namentlich folgende Leistungen zugunsten oder
 
 im Auftrag des Bundes:
-
-8
-
 a.
 
 weltweite Reisedienstleistungen und Sicherstellung günstiger Reisekonditionen;
@@ -531,33 +654,32 @@ Dienstleistungen im Zusammenhang mit dem Vollzug der Weg- und Ausweisung auslän
 
 c.
 
-Dienstleistungen im Zusammenhang mit der Organisation von Konferenzen.8
+Dienstleistungen im Zusammenhang mit der Organisation von Konferenzen.34
 
-Fassung gemäss Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
-Kraft seit 1. Jan. 2013 (AS 2012 3631).
-
-7
-
-172.211.1
-Art. 11
-
-Bundesrat und Bundesverwaltung
+Art. 1135
 
 Konsularische Direktion
 
-1 Die
+1 Die Konsularische Direktion (KD) sorgt als «Guichet unique» für effiziente und
 
-Konsularische Direktion (KD) sorgt für effiziente und kundenfreundliche
-konsularische Dienstleistungen.
+kundenfreundliche konsularische Dienstleistungen weltweit. Sie nimmt innerhalb
+der Bundesverwaltung die Koordinationsrolle als zentrale Anlaufstelle für Auslandschweizerangelegenheiten wahr.
+2 Zur
 
-2 Zur Verfolgung dieses Ziels nimmt die Konsularische Direktion folgende Funktio-
+Verfolgung dieser Ziele nimmt die Konsularische Direktion insbesondere
+folgende Funktionen wahr:
 
-nen wahr:
+33
+34
+35
+
+10
+
 a.
 
 Sie schafft die nötigen Grundlagen für die konsularischen Dienstleistungen,
-welche Auslandschweizerinnen und -schweizern, durchreisenden Bürgerinnen und Bürgern sowie ausländischen Leistungsbezügern weltweit erbracht
-werden.
+die für Auslandschweizerinnen und -schweizer, durchreisende Bürgerinnen
+und Bürger sowie ausländische Leistungsbezügerinnen und -bezüger weltweit erbracht werden.
 
 b.
 
@@ -567,12 +689,48 @@ c.
 
 Sie dient als Schnittstelle und Informationsdrehscheibe zwischen den Auslandvertretungen und den Ansprechpartnern in der Schweiz und im Ausland.
 
-d.9 Sie betreut konsularische Schutzfälle sowie Belange der Auslandschweizerinnen und Auslandschweizer; vorbehalten bleibt die Zuständigkeit des Eidgenössischen Justiz- und Polizeidepartements im Bereich der internationalen
-Kindsentführungen.
+d.
+
+Sie koordiniert und optimiert die Zusammenarbeit bei der Erbringung konsularischer Dienstleistungen innerhalb des EDA, mit anderen Bundesstellen
+und kantonalen Gremien sowie mit ausländischen Aussenministerien und
+weiteren internationalen Partnern.
+
 e.
 
-Sie koordiniert und optimiert die Zusammenarbeit bei der Erbringung konsularischer Dienstleistungen innerhalb des Departements, mit anderen Bundesstellen und kantonalen Gremien sowie mit internationalen Partnern anderer
-Aussenministerien.
+Sie betreibt eine Helpline, die rund um die Uhr Auskünfte über sämtliche
+konsularischen Dienstleistungen erteilt.
+
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Fassung gemäss Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
+Kraft seit 1. Jan. 2013 (AS 2012 3631).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+
+Organisationsverordnung für das EDA
+
+172.211.1
+
+f.
+
+Sie betreut konsularische Schutzfälle; vorbehalten bleibt die Zuständigkeit
+des Eidgenössischen Justiz- und Polizeidepartements im Bereich der internationalen Kindsentführungen.
+
+g.
+
+Sie betreut die Belange der Auslandschweizerinnen und -schweizer sowie
+von schweizerischen Institutionen im Ausland. Dabei unterstützt und fördert
+sie insbesondere die politischen, wirtschaftlichen und kulturellen Interessen
+der Auslandschweizergemeinschaft und stellt die Information zu auslandschweizerspezifischen Fragen sicher.
+
+h.
+
+Sie gewährt Sozialhilfe an bedürftige Auslandschweizerinnen und -schweizer.
+
+i.
+
+Sie unterhält einen Beratungsdienst. Die Beratung umfasst die Abgabe von
+allgemeinen Informationen zu Auslandaufenthalt, Aus- und Rückwanderung.
 
 4. Abschnitt: Schweizerische Vertretungen im Ausland
 Art. 12
@@ -590,55 +748,48 @@ ausländischen Behörden und Amtsstellen ermächtigt sind.
 4 Sie erbringen im Rahmen ihrer Zuständigkeit die nötigen konsularischen Dienst-
 
 leistungen.
+5 Sie sind der Politischen Direktion unterstellt; vorbehalten bleiben die Funktionen
 
-9
+anderer zuständiger Direktionen, insbesondere diejenigen der Direktion für Ressourcen nach Artikel 10.36
 
-8
+5. Abschnitt: …
+Art. 1337
 
-Fassung gemäss Ziff. I 1 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
-1. Jan. 2015 (AS 2014 3789).
+36
+37
 
-Organisationsverordnung für das EDA
+Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 357).
+Aufgehoben durch Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
+
+11
 
 172.211.1
 
-5 Sie sind der Politischen Direktion unterstellt; vorbehalten bleiben die Funktionen
-
-der Direktion für Ressourcen nach Artikel 10.
-
-5. Abschnitt: …
-Art. 1310
+Bundesrat und Bundesverwaltung
 
 3. Kapitel: Schlussbestimmungen
 Art. 14
 
 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 29. März 200011 für das Eidgenössische Departement für auswärtige Angelegenheiten wird aufgehoben.
+Die Organisationsverordnung vom 29. März 200038 für das Eidgenössische Departement für auswärtige Angelegenheiten wird aufgehoben.
 Art. 15
 
 Änderung bisherigen Rechts
 
-…12
+…39
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt am 15. Mai 2011 in Kraft.
 
-10
-11
+38
+39
+
 12
 
-Aufgehoben durch Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
 [AS 2000 1239, 2002 1155 2056, 2006 2625, 2008 6419 Art. 8 Ziff. 2]
 Die Änderung kann unter AS 2011 1631 konsultiert werden.
-
-9
-
-172.211.1
-
-10
-
-Bundesrat und Bundesverwaltung
