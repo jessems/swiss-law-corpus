@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2013-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/1128/show_as_json"
+version: "2015-03-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/1171/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Arbeitszeit
 
-Vom 04.01.2000 (Stand 01.01.2013)
+Vom 04.01.2000 (Stand 01.03.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -94,9 +94,11 @@ beschliesst:
 
 <sup>4</sup> Abweichungen von mehr als 80 Plusstunden am Jahresende verfallen entschädigungslos.
 
-<sup>5</sup> Die zulässigen Plus- und Minusstunden auf dem Zeitkonto sind im Rahmen der betrieblichen Möglichkeiten und in Absprache mit der vorgesetzten Person zu kompensieren.
+<sup>5</sup> … \*
 
-<sup>6</sup> Bei Auflösung des Arbeitsverhältnisses ist ein positiver Zeitsaldo abzutragen. Ein verbleibender negativer Saldo wird mit dem letzten Lohn verrechnet.
+<sup>6</sup> Bei Auflösung des Arbeitsverhältnisses ist ein positiver Zeitsaldo abzutragen, wobei die Anstellungsbehörde im Ausnahmefall auf Antrag der oder des Vorgesetzten eine Barvergütung ausrichten kann. Bei Mitarbeitenden in den Lohnklassen 1-7 legt der oder die Vorgesetzte dem Antrag eine Stellungnahme des Personalamts bei. \*
+
+<sup>7</sup> Ein verbleibender, negativer Saldo wird bei Auflösung des Arbeitsverhältnisses mit dem letzten Lohn verrechnet oder in Rechnung gestellt. \*
 
 ###### § 7a \* Berichterstattung
 
@@ -109,6 +111,14 @@ beschliesst:
 <sup>1</sup> Während des Jahres erfolgt die Bewirtschaftung des Zeitkontos mit dem System der Ampelsteuerung.
 
 <sup>2</sup> Das Nähere regelt das Personalamt in einer Richtlinie.
+
+###### § 7c \* Kompensation Zeitsaldo
+
+<sup>1</sup> Die Kompensation erfolgt im Rahmen der betrieblichen Möglichkeiten und in Absprache mit der vorgesetzten Person.
+
+<sup>2</sup> Der Zeitsaldo ist in der Regel stundenweise innerhalb der Gleitzeit zu kompensieren.
+
+<sup>3</sup> Solange der jährliche Ferienanspruch nicht vollständig bezogen oder geplant ist, darf pro Woche zudem maximal 1 Arbeitstag in Höhe der täglichen Sollarbeitszeit kompensiert werden. In derselben Woche darf keine Überzeit kompensiert werden.
 
 ###### § 8 Arbeitstage
 
@@ -259,7 +269,9 @@ beschliesst:
 
 ###### § 25 \* Definition
 
-<sup>1</sup> Überzeit ist die über die Sollarbeitszeit hinaus im Voraus angeordnete Arbeitszeit.
+<sup>1</sup> Überzeit ist die in den Lohnklassen 8-28 über die Sollarbeitszeit hinaus im Voraus angeordnete oder nachträglich innert 1 Woche genehmigte Arbeitszeit. \*
+
+<sup>2</sup> In den Lohnklassen 1-7 kann keine Überzeit angeordnet werden. \*
 
 ###### § 26 \* Höchstdauer
 
@@ -267,13 +279,17 @@ beschliesst:
 
 ###### § 27 \* Anordnung von Überzeit
 
-<sup>1</sup> Überzeit wird von der bzw. dem Vorgesetzten in der Regel schriftlich angeordnet.
+<sup>1</sup> Überzeit ist von der bzw. dem Vorgesetzten schriftlich anzuordnen oder zu genehmigen. \*
 
-<sup>2</sup> Gleitzeitguthaben können nachträglich nicht in Überzeit umgewandelt werden. \*
+<sup>2</sup> … \*
 
-###### § 28 Zeitkompensation
+###### § 28 Kompensation Überzeit \*
 
-<sup>1</sup> Die Überzeit ist in der Regel durch Freizeit innerhalb von 12 Monaten zu kompensieren.
+<sup>1</sup> Die Kompensation erfolgt im Rahmen der betrieblichen Möglichkeiten und in Absprache mit der vorgesetzten Person. \*
+
+<sup>2</sup> Die Überzeit ist in der Regel durch Freizeit innerhalb von 12 Monaten zu kompensieren. \*
+
+<sup>3</sup> Solange der jährliche Ferienanspruch nicht vollständig bezogen oder geplant ist, darf pro Woche maximal ein Arbeitstag in Höhe der täglichen Sollarbeitszeit kompensiert werden. In derselben Woche darf Gleitzeit nur stundenweise kompensiert werden. \*
 
 ###### § 29 Barvergütung
 
@@ -281,7 +297,7 @@ beschliesst:
 
 <sup>2</sup> Die Ausrichtung einer Barvergütung ist von der oder dem Vorgesetzten schriftlich zu beantragen. Die Anstellungsbehörde entscheidet.
 
-<sup>3</sup> In den Lohnklassen 10 - 1 eingereihte Mitarbeiterinnen und Mitarbeiter haben keinen Anspruch auf Barvergütung. \*
+<sup>3</sup> … \*
 
 ###### § 30 \* …
 
@@ -369,6 +385,12 @@ beschliesst:
 
 <sup>3</sup> Bis zum 31. Dezember 2001 ist die 170 Stunden übersteigende Arbeitszeit gemäss § 26 anzupassen.
 
+###### § 39a \* Übergangsbestimmung zur Änderung vom 27. Januar 2015
+
+<sup>1</sup> In den Lohnklassen 1-7 bereits angeordnete Überzeit ist zu kompensieren und darf nicht vergütet werden.
+
+<sup>2</sup> Bei Auflösung des Arbeitsverhältnisses kann der Regierungsrat, resp. die Geschäftsleitung der Gerichte, im Ausnahmefall auf Antrag der oder des Vorgesetzten eine Barvergütung ausrichten.
+
 ###### § 40 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Durch diese Verordnung werden unter Vorbehalt von § 39 Absatz 2 aufgehoben:
@@ -441,6 +463,20 @@ GS 33.1033
 | 18.09.2012 | 01.01.2013 | § 36 Abs. 3 | aufgehoben | GS 37.1039 |
 | 18.09.2012 | 01.01.2013 | § 38 | totalrevidiert | GS 37.1039 |
 | 18.12.2012 | 01.01.2013 | § 18 Abs. 1 | geändert | GS 37.1253 |
+| 27.01.2015 | 01.03.2015 | § 7 Abs. 5 | aufgehoben | GS 2015.002 |
+| 27.01.2015 | 01.03.2015 | § 7 Abs. 6 | geändert | GS 2015.002 |
+| 27.01.2015 | 01.03.2015 | § 7 Abs. 7 | eingefügt | GS 2015.002 |
+| 27.01.2015 | 01.03.2015 | § 7c | eingefügt | GS 2015.002 |
+| 27.01.2015 | 01.03.2015 | § 25 Abs. 1 | geändert | GS 2015.002 |
+| 27.01.2015 | 01.03.2015 | § 25 Abs. 2 | eingefügt | GS 2015.002 |
+| 27.01.2015 | 01.03.2015 | § 27 Abs. 1 | geändert | GS 2015.002 |
+| 27.01.2015 | 01.03.2015 | § 27 Abs. 2 | aufgehoben | GS 2015.002 |
+| 27.01.2015 | 01.03.2015 | § 28 | Titel geändert | GS 2015.002 |
+| 27.01.2015 | 01.03.2015 | § 28 Abs. 1 | geändert | GS 2015.002 |
+| 27.01.2015 | 01.03.2015 | § 28 Abs. 2 | eingefügt | GS 2015.002 |
+| 27.01.2015 | 01.03.2015 | § 28 Abs. 3 | eingefügt | GS 2015.002 |
+| 27.01.2015 | 01.03.2015 | § 29 Abs. 3 | aufgehoben | GS 2015.002 |
+| 27.01.2015 | 01.03.2015 | § 39a | eingefügt | GS 2015.002 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -459,9 +495,13 @@ GS 33.1033
 | § 7 | 25.10.2011 | 01.01.2012 | totalrevidiert | GS 37.664 |
 | § 7 Abs. 2 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 7 Abs. 3 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
+| § 7 Abs. 5 | 27.01.2015 | 01.03.2015 | aufgehoben | GS 2015.002 |
+| § 7 Abs. 6 | 27.01.2015 | 01.03.2015 | geändert | GS 2015.002 |
+| § 7 Abs. 7 | 27.01.2015 | 01.03.2015 | eingefügt | GS 2015.002 |
 | § 7a | 25.10.2011 | 01.01.2012 | eingefügt | GS 37.664 |
 | § 7a Abs. 2 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 7b | 25.10.2011 | 01.01.2012 | eingefügt | GS 37.664 |
+| § 7c | 27.01.2015 | 01.03.2015 | eingefügt | GS 2015.002 |
 | § 8 Abs. 3 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 9 Abs. 1 | 10.07.2001 | 01.01.2002 | geändert | GS 34.228 |
 | § 9 Abs. 3 | 18.09.2012 | 01.01.2013 | eingefügt | GS 37.1039 |
@@ -482,10 +522,19 @@ GS 33.1033
 | § 21 Abs. 1 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 22 Abs. 2 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 25 | 18.09.2012 | 01.01.2013 | totalrevidiert | GS 37.1039 |
+| § 25 Abs. 1 | 27.01.2015 | 01.03.2015 | geändert | GS 2015.002 |
+| § 25 Abs. 2 | 27.01.2015 | 01.03.2015 | eingefügt | GS 2015.002 |
 | § 26 | 18.09.2012 | 01.01.2013 | totalrevidiert | GS 37.1039 |
 | § 27 | 25.10.2011 | 01.01.2012 | totalrevidiert | GS 37.664 |
+| § 27 Abs. 1 | 27.01.2015 | 01.03.2015 | geändert | GS 2015.002 |
 | § 27 Abs. 2 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
+| § 27 Abs. 2 | 27.01.2015 | 01.03.2015 | aufgehoben | GS 2015.002 |
+| § 28 | 27.01.2015 | 01.03.2015 | Titel geändert | GS 2015.002 |
+| § 28 Abs. 1 | 27.01.2015 | 01.03.2015 | geändert | GS 2015.002 |
+| § 28 Abs. 2 | 27.01.2015 | 01.03.2015 | eingefügt | GS 2015.002 |
+| § 28 Abs. 3 | 27.01.2015 | 01.03.2015 | eingefügt | GS 2015.002 |
 | § 29 Abs. 3 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
+| § 29 Abs. 3 | 27.01.2015 | 01.03.2015 | aufgehoben | GS 2015.002 |
 | § 30 | 18.09.2012 | 01.01.2013 | aufgehoben | GS 37.1039 |
 | Titel 6 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 31 | 18.09.2012 | 01.01.2013 | totalrevidiert | GS 37.1039 |
@@ -500,6 +549,7 @@ GS 33.1033
 | § 36 Abs. 1 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 36 Abs. 3 | 18.09.2012 | 01.01.2013 | aufgehoben | GS 37.1039 |
 | § 38 | 18.09.2012 | 01.01.2013 | totalrevidiert | GS 37.1039 |
+| § 39a | 27.01.2015 | 01.03.2015 | eingefügt | GS 2015.002 |
 
 [^1]: SGS 150, GS 32.1008
 [^2]: SGS 150.1, GS 33.0017
