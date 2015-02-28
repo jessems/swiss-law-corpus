@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/77431/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/77434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 125.12
 Gesetz über die Gerichtsorganisation
 (GO)
-Vom 13. März 1977 (Stand 1. August 2013)
+Vom 13. März 1977 (Stand 1. März 2015)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 41 der Kantonsverfassung vom 23. Oktober 1887 1)
@@ -26,8 +26,8 @@ Die Gerichtsbarkeit in Zivil-, Straf- und Verwaltungssachen wird durch die
 in diesem Gesetz genannten Gerichtsbehörden ausgeübt.
 2
 Vorbehalten bleiben weitere Gerichtsbehörden, die in speziellen Erlassen
-vorgesehen sind, und die Tätigkeit der Polizei nach dem Bundesgesetz
-über Ordnungsbussen im Strassenverkehr.
+vorgesehen sind, und die Tätigkeit der Polizei nach dem Bundesgesetz über
+Ordnungsbussen im Strassenverkehr.
 § 1bis* Verfahrenssprache
 1
 Verfahrenssprache ist Deutsch.
@@ -63,8 +63,7 @@ GS 87, 195
 § 4
 1. Anzahl, Wahlart und Stellvertretung
 1
-In jeder Einwohnergemeinde wird ein Friedensrichter gewählt. Ist Urnenwahl vorgesehen, richtet sich das Verfahren nach den §§ 54 und 90 des
-Wahlgesetzes.*
+In jeder Einwohnergemeinde wird ein Friedensrichter gewählt. Ist Urnenwahl vorgesehen, richtet sich das Verfahren nach § 70 Absatz 1 des Gesetzes über die politischen Rechte (GpR) vom 22. September 1996 1).*
 2
 Stellvertreter des Friedensrichters ist der Gemeindepräsident der Einwohnergemeinde, in zweiter Linie der Gemeindevizepräsident, alsdann der
 amtsälteste Gemeinderat.*
@@ -75,16 +74,15 @@ Zwei oder mehrere Einwohnergemeinden können mittels öffentlich-rechtlichem Ver
 ist ein Friedensrichter für alle Einwohnergemeinden im Friedensrichterkreis
 zuständig. Der Vertrag unterliegt der Genehmigung durch die Gerichtsverwaltungskommission.*
 4
-Ist die Einwohnergemeinde als Partei am Verfahren beteiligt, so hat der
-Kläger den Friedensrichter einer benachbarten Gemeinde im Amtskreis anzurufen.
+…*
 § 5*
 
 2. Kompetenzen
 a) in Zivilsachen
 1
 Der Friedensrichter ist die zuständige Schlichtungsbehörde gemäss Artikel
-197 der Schweizerischen Zivilprozessordnung (ZPO) 1), sofern beide bzw.
-alle Parteien in derselben Gemeinde wohnen oder ihren Sitz haben.
+197 der Schweizerischen Zivilprozessordnung (ZPO) 2), sofern beide bzw. alle
+Parteien in derselben Gemeinde wohnen oder ihren Sitz haben.
 2
 Ein Schlichtungsverfahren vor dem Friedensrichter findet nicht statt:
 a)
@@ -105,13 +103,15 @@ b) in Strafsachen
 1
 …*
 2
-Der Friedensrichter ahndet mit Strafbefehl die Übertretungen des Gemeindestrafrechts und kann Bussen bis zum Höchstbetrag von 300 Franken
-sowie Ersatzfreiheitsstrafen (Art. 106 Abs. 2 StGB) bis zu 5 Tagen aussprechen. Gemeinnützige Arbeit (Art. 107 StGB) kann er nicht anordnen.*
+Der Friedensrichter ahndet mit Strafbefehl die Übertretungen des
+Gemeindestrafrechts und kann Bussen bis zum Höchstbetrag von 300 Franken sowie Ersatzfreiheitsstrafen (Art. 106 Abs. 2 StGB) bis zu 5 Tagen aussprechen. Gemeinnützige Arbeit (Art. 107 StGB) kann er nicht anordnen.*
 
 1)
+2)
 
 2
 
+BGS 113.111.
 SR 272.
 
 3.2. …*
@@ -181,13 +181,15 @@ c)*
 alle Verbrechen und Vergehen sowie die damit zusammenhängenden Übertretungen, soweit der Staatsanwalt in der Anklage eine
 Geldstrafe, gemeinnützige Arbeit oder eine Freiheitsstrafe von nicht
 mehr als 18 Monaten sowie eine Massnahme mit Ausnahme jener
-nach Artikel 59, 60, 61, 64 und 65 StGB beantragt. Der Amtsgerichtspräsident beurteilt auch Anklagen gegen Unternehmen nach Artikel 102 StGB, wenn ausser dem Unternehmen eine natürliche Person
-nach Artikel 102a Absatz 3 StGB angeklagt ist, für welche der Staatsanwalt eine der vorgenannten Sanktionen beantragt.
+nach Artikel 59, 60, 61, 64 und 65 StGB beantragt. Der Amtsgerichtspräsident beurteilt auch Anklagen gegen Unternehmen nach Artikel
+102 StGB, wenn ausser dem Unternehmen eine natürliche Person
+nach Artikel 112 Absatz 4 der Schweizerischen Strafprozessordnung
+(StPO) vom 5. Oktober 2007 1) angeklagt ist, für welche der Staatsanwalt eine der vorgenannten Sanktionen beantragt.
 d)*
 …
 2
 Überweist der Amtsgerichtspräsident den Fall in Anwendung von Artikel
-334 der Schweizerischen Strafprozessordnung (StPO) 1) dem Amtsgericht, so
+334 der Schweizerischen Strafprozessordnung (StPO) 2) dem Amtsgericht, so
 tritt er im Verfahren vor Amtsgericht in den Ausstand, falls die beschuldigte Person nicht ausdrücklich darauf verzichtet.*
 3
 …*
@@ -216,17 +218,19 @@ b) in Strafsachen
 1
 Das Amtsgericht beurteilt als Strafgericht in Dreierbesetzung alle Verbrechen und Vergehen, für die keine andere Gerichtsbehörde zuständig ist. Es
 beurteilt auch Anklagen gegen Unternehmen nach Artikel 102 StGB, wenn
-ausser dem Unternehmen eine natürliche Person nach Artikel 102a Absatz
-3 StGB angeklagt ist, für welche der Staatsanwalt eine Sanktion beantragt,
-deren Anordnung nicht in die Zuständigkeit des Amtsgerichtspräsidenten
-fällt.*
+ausser dem Unternehmen eine natürliche Person nach Artikel 112 Absatz 4
+der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007 3) angeklagt ist, für welche der Staatsanwalt eine Sanktion beantragt, deren
+Anordnung nicht in die Zuständigkeit des Amtsgerichtspräsidenten fällt.*
 2
 …*
-
 1)
+2)
+3)
 
 4
 
+SR 312.0.
+SR 312.0.
 SR 312.0.
 
 3.5. …*
@@ -286,9 +290,10 @@ SR 312.1.
 5
 
 125.12
+3
+
 Er trifft die weiteren Verfahrensentscheide, die ihm durch Gesetz oder
 Verordnung des Kantonsrates zugewiesen werden.
-3
 
 3.8. …*
 § 21*
@@ -305,10 +310,12 @@ Verordnung des Kantonsrates zugewiesen werden.
 1
 Das Obergericht umfasst 9-12 Richterstellen.*
 1bis
-Der Kantonsrat wählt die Oberrichter. Er kann nach Anhörung des
-Obergerichtes freie Stellen in teilamtliche Stellen mit einem Beschäftigungsgrad von mindestens 50 Prozent aufteilen. Die Mehrheit aller Oberrichter muss im Vollamt angestellt sein.*
+Der Kantonsrat wählt die Oberrichter. Er kann nach Anhörung des Obergerichtes freie Stellen in teilamtliche Stellen mit einem Beschäftigungsgrad
+von mindestens 50 Prozent aufteilen. Die Mehrheit aller Oberrichter muss
+im Vollamt angestellt sein.*
 2
-Der Kantonsrat wählt höchstens 5 Ersatzrichter.*
+Der Kantonsrat wählt höchstens 5 Ersatzrichter. Weitere Ersatzrichter sind
+die Ersatzrichter des Verwaltungs- und des Versicherungsgerichtes.*
 3
 Ausserordentliche Ersatzrichter sind die Amtsgerichtspräsidenten.
 § 24
@@ -335,15 +342,14 @@ Die Kammern werden für die Dauer von 2 Jahren bestellt.
 3. Präsidium
 1
 Der Kantonsrat wählt auf Antrag des Gesamtgerichts für die Dauer von
-4 Jahren den Präsidenten und den Vizepräsidenten des Obergerichtes.
-Wiederwahl ist zulässig.*
+4 Jahren den Präsidenten und den Vizepräsidenten des Obergerichtes. Wiederwahl ist zulässig.*
 2
 Die Präsidenten der Kammern werden für die Dauer von 2 Jahren vom
 Gesamtgericht gewählt.
 § 26
 4. Berichterstattung
 1
-Das Gesamtgericht bezeichnet alljährlich die Berichterstatter für die Aufsicht über die verschiedenen Zweige der Justizpflege und für die Herausga be der wichtigen Entscheide.
+Das Gesamtgericht bezeichnet alljährlich die Berichterstatter für die Aufsicht über die verschiedenen Zweige der Justizpflege und für die Herausgabe der wichtigen Entscheide.
 § 27* 5. Geschäftsreglement
 1
 Das Obergericht ordnet seine Geschäftsführung in einem Reglement.
@@ -560,7 +566,7 @@ Verwaltungsgericht zu. Dieses konstituiert sich selbst.*
 2
 Der Kantonsrat wählt 2 Ersatzrichter.*
 3
-Weitere Ersatzrichter des Verwaltungsgerichtes sind die übrigen Oberrichter und die Ersatzrichter des Obergerichtes.
+Weitere Ersatzrichter des Verwaltungsgerichtes sind die übrigen Oberrichter und die Ersatzrichter des Ober- und des Versicherungsgerichtes.*
 4
 Das Verwaltungsgericht tagt in Dreierbesetzung, zur Beurteilung grundsätzlicher Rechtsfragen in Fünferbesetzung.*
 5
@@ -593,12 +599,15 @@ Den Gemeinden gleichgestellt sind andere öffentlich-rechtliche Körperschaften 
 § 49* b) Verwaltungsgerichtsbeschwerde
 1
 Das Verwaltungsgericht beurteilt Beschwerden gegen Verfügungen und
-Entscheide in Verwaltungssachen von Behörden des Kantons und der Gemeinden, gegen die kein anderes ordentliches kantonales Rechtsmittel
+Entscheide in Verwaltungssachen von Behörden des Kantons und der
+Gemeinden, gegen die kein anderes ordentliches kantonales Rechtsmittel
 oder die Beschwerde an das Bundesverwaltungsgericht vorgesehen ist und
 die nicht von einem anderen oberen Gericht ausgehen.
 10
 
 125.12
+2
+
 Es beurteilt auch Beschwerden gegen Verfügungen und Entscheide der
 Kantonalen Schätzungskommission und ihres Präsidenten.*
 3
@@ -607,8 +616,6 @@ In Wahl- und Abstimmungsbelangen kann nach Massgabe des Gesetzes
 werden.
 4
 In Gemeindeangelegenheiten kann nach Massgabe des Gemeindegesetzes2) Beschwerde beim Verwaltungsgericht geführt werden.
-2
-
 § 50* c) Ausschluss
 1
 Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen
@@ -656,8 +663,7 @@ Das Obergericht teilt die Richter für die Dauer einer Amtsperiode dem
 Versicherungsgericht zu. Dieses konstituiert sich selbst und tagt in Dreierbesetzung.*
 2
 Der Kantonsrat wählt 2 Ersatzrichter.*
-3
-Weitere Ersatzmitglieder sind die übrigen Mitglieder des Obergerichtes.
+
 1)
 2)
 3)
@@ -669,6 +675,10 @@ Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
 11
 
 125.12
+3
+
+Weitere Ersatzrichter sind die übrigen Mitglieder des Obergerichtes sowie
+die Ersatzrichter des Ober- und des Verwaltungsgerichtes.*
 § 54* 2. Gesamtgerichtskompetenz
 1
 Das Versicherungsgericht beurteilt alle Streitigkeiten in Sozialversicherungssachen, mit Einschluss der beruflichen Vorsorge, im Rahmen der eidgenössischen und kantonalen Gesetzgebung.
@@ -679,8 +689,9 @@ Vorbehalten bleibt die Zuständigkeit der Schiedsgerichte.
 Der Präsident des Versicherungsgerichtes entscheidet als Einzelrichter
 über
 a)*
-Streitigkeiten nach § 54 mit einem Streitwert bis höchstens 8000
+Streitigkeiten nach § 54 mit einem Streitwert bis höchstens 30'000
 Franken; vorbehalten bleibt Absatz 3;
+abis)* Beschwerden gegen Zwischenverfügungen;
 b)
 Nichteintreten auf offensichtlich verspätete oder sonstwie unzulässige Eingaben sowie Abschreibung eines Verfahrens, wenn kein Urteil
 und kein Nichteintretensentscheid zu fällen sind;
@@ -691,14 +702,15 @@ Beschwerden gegen Bussenverfügungen nach der AHV-Gesetzgebung.
 2
 Der Präsident kann Streitsachen von grundsätzlicher Bedeutung dem Gesamtgericht übertragen.
 3
-Das Gesamtgericht beurteilt sämtliche Streitigkeiten nach dem Kinderzulagengesetz, Klagen nach Artikel 52 AHVG und Klagen gegen die Staatliche Pensionskasse.
+Das Gesamtgericht beurteilt sämtliche Streitigkeiten nach der Gesetzgebung über die Familienzulagen 1), Forderungen nach Artikel 52 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20.
+Dezember 19462) und Klagen gegen die Staatliche Pensionskasse.*
 § 54ter* 4. Verfahren
 1
 Der Kantonsrat regelt das Verfahren vor dem Versicherungsgericht in einer Verordnung.
 2
 Er bestimmt Organisation und Verfahren der Schiedsgerichte.
 
-3.14. Kantonales Steuergericht1)
+3.14. Kantonales Steuergericht3)
 § 55
 1. Bestand, Wahlart, Stellvertretung und Beschlussfähigkeit
 1
@@ -708,31 +720,32 @@ Der Kantonsrat wählt die Mitglieder und die Ersatzrichter. Er wählt den
 Präsidenten und den Vizepräsidenten aus der Mitte der Mitglieder.*
 3
 Das Steuergericht tagt in Dreierbesetzung, zur Beurteilung grundsätzlicher Rechtsfragen in Fünferbesetzung.*
-§ 56
-2. Kompetenzen
-1
-Das Kantonale Steuergericht beurteilt Beschwerden und Rekurse gegen
-Entscheide über öffentlich-rechtliche Abgaben an Bund, Kanton und Gemeinden, insbesondere*
-a)
-über direkte Staats- und Gemeindesteuer;
-
 1)
+2)
+3)
 
 12
 
+SR 836.1 und SR 836.2.
+SR 831.10.
 Fassung im ganzen Erlass nach § 260 Absatz 5 StG vom 1. Dezember 1985; GS 90,
 185.
 
 125.12
+§ 56
+2. Kompetenzen
+1
+Das Kantonale Steuergericht beurteilt Beschwerden und Rekurse gegen
+Entscheide über öffentlich-rechtliche Abgaben an Bund, Kanton und
+Gemeinden, insbesondere*
+a)
+über direkte Staats- und Gemeindesteuer;
 b)
-c)
-
 über Handänderungssteuer, Nachlasstaxe, Erbschafts- und Schenkungssteuer, Billettsteuer, Hundesteuer, Motorfahrzeugsteuer, Feuerwehrsteuer, Fronsteuer;
+c)
 über direkte Bundessteuer, Militärpflichtersatz, Verrechnungssteuer
 und Arbeitsbeschaffungsreserven.
-…
-
-d)*
+d)* …
 2
 …*
 3
@@ -759,7 +772,8 @@ Die Schätzungskommission tagt in Dreierbesetzung.*
 1
 Die Kantonale Schätzungskommission urteilt über:*
 a)
-Entschädigungen für Enteignungen und öffentlich-rechtliche Eigentumsbeschränkungen;
+Entschädigungen für Enteignungen und öffentlich-rechtliche
+Eigentumsbeschränkungen;
 b)
 Beiträge und Gebühren der Grundeigentümer an öffentliche Anlagen;
 c)*
@@ -774,10 +788,6 @@ Gegenstände.
 Der Präsident beurteilt als Einzelrichter Streitfälle bis zu einem Streitwert
 von 6000 Franken.*
 
-3.16. …*
-§ 59bis* 3. Geschäftsreglement
-1
-Die Kantonale Schätzungskommission ordnet ihre Geschäftsführung in einem Reglement.
 1)
 
 BGS 931.11.
@@ -785,6 +795,10 @@ BGS 931.11.
 13
 
 125.12
+3.16. …*
+§ 59bis* 3. Geschäftsreglement
+1
+Die Kantonale Schätzungskommission ordnet ihre Geschäftsführung in einem Reglement.
 § 59ter* …
 § 59quater*
 
@@ -821,6 +835,10 @@ Stimmen. Die Mitglieder sind verpflichtet, ihre Stimme abzugeben.
 Beschlüsse der Gerichtsverwaltungskommission sind gültig, wenn an der
 Sitzung oder am Zirkulationsverfahren alle Mitglieder oder deren Stellvertreter teilnehmen. Ist der Stellvertreter eines Mitglieds verhindert, so hat
 an seiner Stelle der Stellvertreter eines anderen Mitglieds mitzuwirken.*
+
+14
+
+125.12
 § 60quater*
 
 3. Kompetenzen
@@ -836,11 +854,7 @@ c)
 die Verabschiedung des Voranschlages, der Rechnung und des Rechenschaftsberichts der Gerichte zuhanden des Kantonsrates;
 d)
 Anstellungen, die ihr von diesem Gesetz übertragen sind;
-14
-
-125.12
 e)
-
 Absetzung von geschäftsleitenden Amtsgerichtspräsidenten, sofern
 wichtige Gründe dies gebieten;
 f)
@@ -879,6 +893,10 @@ Erledigung weiterer ihm durch Reglement oder von der Gerichtsverwaltungskommissi
 1
 Die Richterämter ordnen ihre Organisation und ihre Geschäftsführung in
 einem Reglement.
+
+15
+
+125.12
 § 60septies* 2. Geschäftsleitender Amtsgerichtspräsident
 1
 Die Amtsgerichtspräsidenten und die Amtsgerichtsschreiber jedes Richteramtes wählen aus der Mitte der Amtsgerichtspräsidenten einen geschäftsleitenden Amtsgerichtspräsidenten.
@@ -894,13 +912,9 @@ Richteramtes.
 Er ist insbesondere zuständig für:
 a)
 die Zuteilung der Mittel an die Abteilungen;
-15
-
-125.12
 b)
-c)
-
 abteilungsübergreifende Geschäfte;
+c)
 die Vertretung des Richteramtes nach aussen.
 
 3bis.4. Verwaltung der Spezialgerichte, des Jugendgerichts
@@ -913,7 +927,7 @@ Verwaltung selber, soweit nicht andere Organe zuständig sind.
 
 4. Gerichtsschreiber, Aktuare und
 Kanzleipersonal
-4.1. Amtsgerichtsschreiber und Gerichtsschreiber *
+4.1. Amtsgerichtsschreiber und Gerichtsschreiber*
 § 61* Anstellung
 1
 Die Gerichtsverwaltungskommission stellt für jedes Richteramt höchstens
@@ -926,7 +940,12 @@ Jugendgerichtsschreiber ist der Amtsgerichtsschreiber des Amtsgerichtes,
 welches der Jugendgerichtspräsident präsidiert; er wird vom Stellvertreter
 des Amtsgerichtsschreibers vertreten.
 
+16
+
 4.3. Haftgerichtsschreiber*
+
+125.12
+
 § 63* Anstellung und Stellvertretung
 1
 Die Gerichtsverwaltungskommission stellt einen oder mehrere Haftgerichtsschreiber an.*
@@ -935,13 +954,8 @@ Ausserordentliche Haftgerichtsschreiber sind die Amtsgerichtsschreiber.
 3
 In Ausnahmefällen kann der Haftgerichtssekretär anstelle der Haftgerichtsschreiber das Protokoll an Gerichtsverhandlungen führen.*
 
-16
-
-125.12
-
 4.4. Gerichtsschreiber des Obergerichtes, des
 Verwaltungsgerichtes und des Versicherungsgerichtes *
-
 § 64* 1. Anstellung und Stellvertretung
 1
 Die Gerichtsverwaltungskommission stellt den Obergerichtsschreiber, dessen Stellvertreter und die übrigen Gerichtsschreiber des Obergerichts an.
@@ -971,6 +985,9 @@ Schätzungskommission und dessen Stellvertreter an.
 4.8. …*
 § 68bis* …
 
+17
+
+125.12
 4.9. Kanzleipersonal
 § 69* Anstellung
 1
@@ -979,19 +996,20 @@ Die Gerichtsverwaltungskommission stellt das Kanzleipersonal an.
 
 …
 
-17
-
-125.12
 5. Staatsanwaltschaft*
 5.1. Oberstaatsanwalt*
 § 71* 1. Anzahl, Wahlart und Stellvertretung
 1
 Der Kantonsrat wählt einen Oberstaatsanwalt und dessen Stellvertreter.
+2
+Sind der Oberstaatsanwalt und sein Stellvertreter verhindert, wird die
+Stellvertretung durch einen leitenden Staatsanwalt ausgeübt.*
 § 72* 2. Kompetenzen
 1
 Der Oberstaatsanwalt ist für die gleichmässige Durchsetzung des staatlichen Strafanspruchs im Kanton verantwortlich. Er ist dabei nicht an Weisungen gebunden.
 2
-Der Oberstaatsanwalt leitet die Staatsanwaltschaft. Er ist den Staatsanwälten gegenüber allgemein und in der Führung der einzelnen Strafuntersuchungen weisungsberechtigt.
+Der Oberstaatsanwalt leitet die Staatsanwaltschaft. Er ist den Staatsanwälten gegenüber allgemein und in der Führung der einzelnen
+Strafuntersuchungen weisungsberechtigt.
 3
 Dem Oberstaatsanwalt stehen die gleichen Befugnisse wie den Staatsanwälten zu. Er kann jederzeit Untersuchungen, die bei einem Staatsanwalt
 oder einem Untersuchungsbeamten hängig sind, an sich ziehen oder andern Staatsanwälten oder Untersuchungsbeamten zuteilen.
@@ -1013,6 +1031,9 @@ Die Staatsanwälte vertreten einander gegenseitig.
 3
 Der Regierungsrat regelt die Organisation und Geschäftsführung der
 Staatsanwaltschaft. Er kann zur Führung einzelner Abteilungen der Staatsanwaltschaft leitende Staatsanwälte bestimmen.*
+18
+
+125.12
 § 75* 2. Kompetenzen
 1
 Der Staatsanwalt nimmt die Aufgaben und Befugnisse wahr, die die
@@ -1021,15 +1042,10 @@ Schweizerische Strafprozessordnung dem Staatsanwalt zuweist. Vorbehalten bleiben
 …*
 3
 …*
-
-18
-
-125.12
+4
 Die Staatsanwaltschaft nimmt Anträge von Verwaltungs- und weiteren
 Behörden auf Festlegung von Ersatzfreiheitsstrafen für Bussen und Geldstrafen (Art. 36 Abs. 2 und 106 Abs. 5 StGB) entgegen. Mit solchen Anträ gen verfährt der Staatsanwalt nach den Aufgaben und Befugnissen, die
 die Schweizerische Strafprozessordnung ihm zuweist. Die örtliche Zuständigkeit richtet sich sinngemäss nach Artikel 22 Absatz 1 des Bundesgesetzes über das Verwaltungsstrafrecht vom 22. März 1974.*
-4
-
 § 76* 3. Untersuchungsbeamte
 1
 Der Regierungsrat bestimmt die Zahl der Untersuchungsbeamten der
@@ -1070,13 +1086,13 @@ Zwangsmassnahmen, der Erlass von Strafbefehlen sowie die Anklageerhebung bleiben
 Der Kantonsrat wählt den leitenden und die weiteren Jugendanwälte.
 2
 Die Jugendanwälte vertreten einander gegenseitig.
-3
-Der leitende Jugendanwalt führt die Jugendanwaltschaft. Er hat im Jugendstrafverfahren die gleichen Kompetenzen wie der Oberstaatsanwalt
-(§§ 72 und 73). Der Regierungsrat regelt die Organisation und Geschäftsführung der Jugendanwaltschaft.*
-
 19
 
 125.12
+3
+
+Der leitende Jugendanwalt führt die Jugendanwaltschaft. Er hat im Jugendstrafverfahren die gleichen Kompetenzen wie der Oberstaatsanwalt
+(§§ 72 und 73). Der Regierungsrat regelt die Organisation und Geschäftsführung der Jugendanwaltschaft.*
 § 83*
 
 2. Kompetenzen des Jugendanwalts
@@ -1097,7 +1113,8 @@ Schutzmassnahmen und Freiheitsstrafen und fällt alle Entscheide über Jugendlic
 2
 Die vom Jugendanwalt angeordnete Verkehrsschulung wird von der
 Kantonspolizei und von den städtischen Polizeikorps vollzogen. Die Polizei
-ordnet gegenüber jungen Jugendlichen, welche Übertretungen der Strassenverkehrsgesetzgebung begangen haben, die auf der Ordnungsbussenliste aufgeführt sind, Verkehrsschulung an und vollzieht sie; die Verzeigung von jungen Jugendlichen, welche sich der Verkehrsschulung nicht unterziehen, an den Jugendanwalt bleibt vorbehalten.
+ordnet gegenüber jungen Jugendlichen, welche Übertretungen der
+Strassenverkehrsgesetzgebung begangen haben, die auf der Ordnungsbussenliste aufgeführt sind, Verkehrsschulung an und vollzieht sie; die Verzeigung von jungen Jugendlichen, welche sich der Verkehrsschulung nicht unterziehen, an den Jugendanwalt bleibt vorbehalten.
 § 85bis* 3. Untersuchungsbeamte
 1
 Der Regierungsrat bestimmt die Zahl der Untersuchungsbeamten der Jugendanwaltschaft und stellt sie an.
@@ -1118,17 +1135,17 @@ soweit dieses Gesetz keine Regeln enthält, das allgemeine Personalrecht.
 Amtssitz
 1
 Amtssitz für die Friedensrichter ist die Wahlgemeinde.
+20
+
+125.12
 2
+
 Amtssitz für die Amtsgerichtspräsidenten und die Amtsgerichte ist für die
 Amteien*
 a)
 Solothurn-Lebern: Solothurn;
-
-20
-
-125.12
 b)
-Bucheggberg-Wasseramt1): Solothurn;
+Bucheggberg-Wasseramt 1): Solothurn;
 c)
 Thal-Gäu2): Balsthal;
 d)
@@ -1161,8 +1178,10 @@ Kantons.
 a) Richter, Oberstaatsanwalt, Staatsanwälte, Sekretär des Kantonalen Steuergerichtes*
 1
 Wahlerfordernis für Oberrichter, Ersatzrichter des Obergerichtes und des
-Verwaltungsgerichtes, Versicherungsrichter und Ersatzrichter des Versicherungsgerichtes, Amtsgerichtspräsident, Oberstaatsanwalt und dessen Stellvertreter, Sekretär des Kantonalen Steuergerichtes sowie für die Haftrichter ist das Anwaltspatent eines schweizerischen Kantons und das Schweizer
-Bürgerrecht.*
+Verwaltungsgerichtes, Versicherungsrichter und Ersatzrichter des Versicherungsgerichtes, Amtsgerichtspräsident, Oberstaatsanwalt und dessen
+Stellvertreter, Sekretär des Kantonalen Steuergerichtes sowie für die
+Haftrichter ist das Anwaltspatent eines schweizerischen Kantons und das
+Schweizer Bürgerrecht.*
 2
 Wahlerfordernis für den Staatsanwalt ist das Anwaltspatent eines schweizerischen Kantons und das Schweizer Bürgerrecht. In Ausnahmefällen genügt eine an einer schweizerischen Hochschule abgeschlossene juristische
 oder andere fachbezogene Ausbildung.*
@@ -1173,12 +1192,9 @@ oder andere fachbezogene Ausbildung.*
 Wahlerfordernis für den Jugendanwalt ist eine an einer schweizerischen
 Hochschule abgeschlossene juristische Ausbildung sowie pädagogische und
 psychologische Kenntnisse.
-§ 90*
 
 1)
 2)
-
-…
 
 Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
 Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
@@ -1186,6 +1202,10 @@ Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
 21
 
 125.12
+§ 90*
+
+…
+
 § 91* d) Gerichtsschreiber und Untersuchungsbeamte
 1
 Wahlerfordernis für den Obergerichtsschreiber, die Gerichtsschreiber des
@@ -1244,7 +1264,8 @@ Schiedsrichter, Oberstaatsanwalt, Staatsanwalt, Jugendanwalt, Untersuchungsbeamt
 e)
 wenn er in der gleichen Sache bereits als Zeuge oder Sachverständiger einvernommen worden ist;
 f)*
-wenn er als Beamter, Notar, Vormund, Beistand oder in ähnlicher Eigenschaft die Handlung, deren Gültigkeit bestritten wird, allein
+wenn er als Beamter, Notar, Vormund, Beistand oder in ähnlicher
+Eigenschaft die Handlung, deren Gültigkeit bestritten wird, allein
 oder in Gemeinschaft mit anderen Personen vorgenommen hat.
 § 93
 2. Ablehnungsfälle
@@ -1285,8 +1306,8 @@ a) Frist
 1
 Eine Partei hat ihr Ausstandsbegehren sofort nach Bekanntwerden einzureichen, spätestens aber bei Beginn der Hauptverhandlung.
 2
-Wer bei der Einreichung eines Ausstandsbegehrens säumig ist, kann in
-die dadurch verursachten Kosten verfällt werden.
+Wer bei der Einreichung eines Ausstandsbegehrens säumig ist, kann in die
+dadurch verursachten Kosten verfällt werden.
 § 96
 b) Form
 1
@@ -1325,19 +1346,19 @@ f)*
 24
 
 125.12
+2
+
 Lautet der Entscheid auf Ausstand, so hat die zuständige Instanz zu befinden, ob und wieweit bereits erfolgte Prozesshandlungen der ausgestellten
 Gerichtsperson zu wiederholen sind.
 3
 Gegen Entscheide nach § 98 Absätze 1 und 2 ist die Beschwerde an die
 Beschwerdekammer des Obergerichts zulässig, ausgenommen gegen Entscheide des Obergerichtes selbst, der Kammern des Obergerichtes, des Verwaltungsgerichtes und des Versicherungsgerichtes sowie des Kantonalen
 Steuergerichtes.*
-2
-
 § 99
 c) missbräuchliches Ablehnungsgesuch
 1
-Wird ein Ablehnungsgesuch offensichtlich in der Absicht gestellt, ein geordnetes Gerichtsverfahren zu verunmöglichen, so kann die nach § 98 zuständige Instanz Nichteintreten beschliessen. Der Richter, der bloss über
-die Ablehnung zu befinden hat, kann nicht abgelehnt werden.
+Wird ein Ablehnungsgesuch offensichtlich in der Absicht gestellt, ein geordnetes Gerichtsverfahren zu verunmöglichen, so kann die nach § 98 zuständige Instanz Nichteintreten beschliessen. Der Richter, der bloss über die
+Ablehnung zu befinden hat, kann nicht abgelehnt werden.
 
 9.4. Rechtsfolgen*
 § 100 Rechtsfolgen
@@ -1359,8 +1380,8 @@ von der Gerichtsverwaltungskommission auf Antrag des Gerichtes angestellt werden
 Eine allfällige Verlängerung ist durch den Kantonsrat zu beschliessen.
 § 102bis* 3. Zuständigkeit des Regierungsrates
 1
-Treffen die Voraussetzungen der Anwendung von §§ 101 oder 102 auf
-die Staatsanwaltschaft oder auf die Jugendanwaltschaft zu, ist der Regierungsrat zum Entscheid zuständig.
+Treffen die Voraussetzungen der Anwendung von §§ 101 oder 102 auf die
+Staatsanwaltschaft oder auf die Jugendanwaltschaft zu, ist der Regierungsrat zum Entscheid zuständig.
 
 25
 
@@ -1389,6 +1410,10 @@ a) Aufsicht allgemein
 Die Gerichtsverwaltungskommission übt die administrative und die fachliche Aufsicht über alle Gerichte aus mit Ausnahme des Obergerichtes, der
 unter der Aufsicht des Obergerichtes stehenden Gerichte und Kammern
 (§ 105) sowie des Kantonalen Steuergerichtes.
+1bis
+Über die kantonale Schlichtungsbehörde für Gleichstellung von Frau
+und Mann sowie die Schlichtungsbehörden für Miet- und Pachtverhältnisse
+übt die Gerichtsverwaltungskommission nur die fachliche Aufsicht aus.*
 2
 Sie arbeitet dabei mit dem Obergericht und den unter der Aufsicht des
 Obergerichtes stehenden Gerichten und Kammern zusammen und sorgt
@@ -1406,13 +1431,14 @@ unter der Aufsicht des Obergerichtes stehenden Gerichte und Kammern.
 Beschwerden gegen die Amtsführung der ihrer Aufsicht unterstehenden
 Behörden und Funktionäre sind innert 10 Tagen, nachdem der Beschwerdegrund bekannt geworden ist, der Gerichtsverwaltungskommission
 schriftlich einzureichen.*
-2
-Sofern sich die Beschwerde nicht von vornherein als unbegründet erweist,
-ist sie den Beteiligten zur schriftlichen Stellungnahme mitzuteilen.
-
 26
 
 125.12
+2
+
+Sofern sich die Beschwerde nicht von vornherein als unbegründet erweist,
+ist sie den Beteiligten zur schriftlichen Stellungnahme mitzuteilen.
+3
 Der Obergerichtspräsident oder der von ihm bestimmte Referent kann
 die erforderlichen Erhebungen anordnen und in dringenden Fällen vorsorgliche Massnahmen treffen.
 4
@@ -1420,8 +1446,6 @@ Die Gerichtsverwaltungskommission kann eine Drittperson mit der Untersuchung bea
 5
 Auf Antrag der Gerichtsverwaltungskommission kann das Obergericht die
 Behandlung der Aufsichtsbeschwerde selber übernehmen oder dem Verwaltungs- oder Versicherungsgericht oder einer seiner Kammern übertragen.*
-3
-
 § 107* c) Disziplinarfälle
 1
 Die disziplinarische Verantwortlichkeit richtet sich nach dem Verantwortlichkeitsgesetz.
@@ -1516,7 +1540,8 @@ f)
 § 54 des Gesetzes über die Rechte am Wasser vom 27. September
 1959;
 § 15 der Vollzugsverordnung zum kantonalen Gesetz zur Einführung
-des Bundesgesetzes über die Arbeitslosenversicherung und die Arbeitsvermittlung vom 19. Dezember 1952.
+des Bundesgesetzes über die Arbeitslosenversicherung und die
+Arbeitsvermittlung vom 19. Dezember 1952.
 
 § 118 2. Ergänzung der Zivilprozessordnung
 1
@@ -1561,10 +1586,10 @@ der bisher nach altem Recht zuständigen Behörde weitergeführt.
 29
 
 125.12
-Beschwerdeverfahren, die bei Inkrafttreten dieses Gesetzes beim Regierungsrat hängig sind, werden an das Verwaltungsgericht zur Weiterbehandlung überwiesen, wenn nach neuem Recht der Regierungsrat nicht
-mehr zuständig und die Beschwerde ans Verwaltungsgericht nicht ausgeschlossen ist.
 2
 
+Beschwerdeverfahren, die bei Inkrafttreten dieses Gesetzes beim Regierungsrat hängig sind, werden an das Verwaltungsgericht zur Weiterbehandlung überwiesen, wenn nach neuem Recht der Regierungsrat nicht
+mehr zuständig und die Beschwerde ans Verwaltungsgericht nicht ausgeschlossen ist.
 § 122quater* 6quater. Übergangsbestimmung zur Gesetzesänderung vom 12.
 Dezember 2012 (Anpassungen bei den Spezialverwaltungsgerichten [Steuergericht und Schätzungskommission])
 1
@@ -2584,6 +2609,12 @@ Inkrafttreten
 12.12.2012
 12.12.2012
 12.12.2012
+12.11.2014
+12.11.2014
+12.11.2014
+12.11.2014
+12.11.2014
+12.11.2014
 
 01.01.2012
 01.01.2013
@@ -2597,6 +2628,12 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.05.2013
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
 
 Element
 § 34bis
@@ -2647,6 +2684,12 @@ Titel 9.4.
 § 59 Abs. 2
 § 91bis Abs. 3
 § 122quater
+§ 4 Abs. 1
+§ 4 Abs. 4
+§ 12 Abs. 1, c)
+§ 15 Abs. 1
+§ 23 Abs. 2
+§ 47 Abs. 3
 
 Änderung
 eingefügt
@@ -2703,6 +2746,12 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 GS 2011, 19
 GS 2012, 8
@@ -2716,16 +2765,78 @@ GS 2012, 84
 GS 2012, 84
 GS 2012, 84
 GS 2012, 84
+GS 2014, 63
+GS 2014, 63
+GS 2014, 63
+GS 2014, 63
+GS 2014, 63
+GS 2014, 63
 
 35
+
+125.12
+Beschluss
+12.11.2014
+12.11.2014
+
+Inkrafttreten
+01.03.2015
+01.03.2015
+
+12.11.2014
+
+01.03.2015
+
+12.11.2014
+12.11.2014
+12.11.2014
+
+01.03.2015
+01.03.2015
+01.03.2015
+
+36
+
+Element
+§ 53 Abs. 3
+§ 54bis Abs. 1,
+a)
+§ 54bis Abs. 1,
+abis)
+§ 54bis Abs. 3
+§ 71 Abs. 2
+§ 105bis Abs.
+1bis
+
+Änderung
+geändert
+geändert
+
+GS Fundstelle
+GS 2014, 63
+GS 2014, 63
+
+eingefügt
+
+GS 2014, 63
+
+geändert
+eingefügt
+eingefügt
+
+GS 2014, 63
+GS 2014, 63
+GS 2014, 63
 
 125.12
 * Änderungstabelle - Nach Artikel
 Element
 § 1bis
 § 4 Abs. 1
+§ 4 Abs. 1
 § 4 Abs. 2
 § 4 Abs. 3bis
+§ 4 Abs. 4
 §5
 § 6 Abs. 1
 § 6 Abs. 2
@@ -2740,6 +2851,7 @@ Titel 3.2.
 § 12 Abs. 1,
 bbis)
 § 12 Abs. 1, c)
+§ 12 Abs. 1, c)
 § 12 Abs. 1, d)
 § 12 Abs. 2
 § 12 Abs. 3
@@ -2751,6 +2863,7 @@ bbis)
 § 13 Abs. 3
 § 13 Abs. 4
 § 14
+§ 15 Abs. 1
 § 15 Abs. 1
 § 15 Abs. 2
 Titel 3.5.
@@ -2768,17 +2881,14 @@ Titel 3.8.
 § 22
 § 23 Abs. 1
 § 23 Abs. 1bis
-§ 23 Abs. 2
-§ 24 Abs. 2, c)
-§ 24 Abs. 2, d)
-
-36
 
 Beschluss
 10.03.2010
 16.02.1992
+12.11.2014
 16.05.2006
 10.03.2010
+12.11.2014
 10.03.2010
 10.03.2010
 10.03.2010
@@ -2795,8 +2905,10 @@ Beschluss
 Inkrafttreten
 01.01.2011
 01.07.1992
+01.03.2015
 01.01.2007
 01.01.2011
+01.03.2015
 01.01.2011
 01.01.2011
 01.01.2011
@@ -2814,7 +2926,9 @@ Inkrafttreten
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
+aufgehoben
 totalrevidiert
 aufgehoben
 geändert
@@ -2829,9 +2943,12 @@ geändert
 aufgehoben
 
 GS Fundstelle
+GS 2014, 63
+GS 2014, 63
 -
 
 10.03.2010
+12.11.2014
 10.03.2010
 10.03.2010
 10.03.2010
@@ -2844,6 +2961,7 @@ GS Fundstelle
 06.12.2006
 12.06.1994
 16.05.2006
+12.11.2014
 10.03.2010
 10.03.2010
 10.03.2010
@@ -2860,11 +2978,9 @@ GS Fundstelle
 07.03.1993
 23.06.2004
 23.06.2004
-23.06.2004
-02.12.1990
-05.11.2003
 
 01.01.2011
+01.03.2015
 01.01.2011
 01.01.2011
 01.01.2011
@@ -2877,6 +2993,7 @@ GS Fundstelle
 01.05.2007
 01.08.1994
 01.01.2007
+01.03.2015
 01.01.2011
 01.01.2011
 01.01.2011
@@ -2893,10 +3010,8 @@ GS Fundstelle
 01.08.1993
 01.08.2005
 01.08.2005
-01.08.2005
-01.04.1991
-01.08.2005
 
+geändert
 geändert
 aufgehoben
 geändert
@@ -2909,6 +3024,7 @@ geändert
 geändert
 geändert
 totalrevidiert
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -2926,17 +3042,22 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
-geändert
-aufgehoben
-aufgehoben
 
+GS 2014, 63
 GS 105, 37
 GS 105, 37
 GS 105, 37
+GS 2014, 63
 -
+
+37
 
 125.12
 Element
+§ 23 Abs. 2
+§ 23 Abs. 2
+§ 24 Abs. 2, c)
+§ 24 Abs. 2, d)
 § 24 Abs. 2, f)
 § 25 Abs. 1
 § 27
@@ -2978,6 +3099,7 @@ Titel 3.11.
 § 46
 § 47 Abs. 1
 § 47 Abs. 2
+§ 47 Abs. 3
 § 47 Abs. 4
 § 47 Abs. 5
 § 48 Abs. 1
@@ -2985,14 +3107,14 @@ Titel 3.11.
 § 48 Abs. 1, b)
 § 48 Abs. 1,
 bbis)
-§ 49
-§ 49 Abs. 2
-§ 50
-§ 50 Abs. 4
-§ 51
-§ 52
+
+38
 
 Beschluss
+23.06.2004
+12.11.2014
+02.12.1990
+05.11.2003
 05.11.2003
 23.06.2004
 24.09.1989
@@ -3001,6 +3123,10 @@ Beschluss
 23.06.2004
 
 Inkrafttreten
+01.08.2005
+01.03.2015
+01.04.1991
+01.08.2005
 01.08.2005
 01.08.2005
 01.01.1990
@@ -3011,12 +3137,17 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
 totalrevidiert
 geändert
 geändert
 eingefügt
 
 GS Fundstelle
+GS 2014, 63
 -
 
 23.06.2004
@@ -3059,6 +3190,7 @@ eingefügt
 05.11.2003
 23.06.2004
 23.06.2004
+12.11.2014
 12.06.1994
 12.06.1994
 12.06.1994
@@ -3098,6 +3230,7 @@ eingefügt
 01.08.2005
 01.08.2005
 01.08.2005
+01.03.2015
 01.08.1994
 01.08.1994
 01.08.1994
@@ -3138,6 +3271,7 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -3145,45 +3279,32 @@ geändert
 eingefügt
 
 GS 2011, 19
+GS 2014, 63
 -
-
-29.10.2008
-12.12.2012
-29.10.2008
-04.11.2009
-29.10.2008
-29.10.2008
-
-01.01.2009
-01.08.2013
-01.01.2009
-01.03.2010
-01.01.2009
-01.01.2009
-
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-aufgehoben
-aufgehoben
-
-GS 2012, 84
--
-
-37
 
 125.12
 Element
+§ 49
+§ 49 Abs. 2
+§ 50
+§ 50 Abs. 4
+§ 51
+§ 52
 § 52bis
 § 53
 § 53 Abs. 1
 § 53 Abs. 2
+§ 53 Abs. 3
 § 54
 § 54bis
 § 54bis
 § 54bis Abs. 1,
 a)
+§ 54bis Abs. 1,
+a)
+§ 54bis Abs. 1,
+abis)
+§ 54bis Abs. 3
 § 54ter
 § 55 Abs. 1
 § 55 Abs. 2
@@ -3217,43 +3338,51 @@ Titel 3bis.3.
 § 60septies
 Titel 3bis.4.
 § 60octies
-Titel 4.1.
-§ 61
-§ 62
-Titel 4.3.
-§ 63
-§ 63 Abs. 1
-§ 63 Abs. 3
-Titel 4.4.
-§ 64
-§ 65
-Titel 4.5.
-
-38
 
 Beschluss
+29.10.2008
+12.12.2012
+29.10.2008
+04.11.2009
+29.10.2008
+29.10.2008
 12.06.1994
 28.06.1987
 23.06.2004
 23.06.2004
+12.11.2014
 28.06.1987
 28.06.1987
 12.06.1994
 12.06.1994
 
 Inkrafttreten
+01.01.2009
+01.08.2013
+01.01.2009
+01.03.2010
+01.01.2009
+01.01.2009
 01.08.1994
 01.01.1988
 01.08.2005
 01.08.2005
+01.03.2015
 01.01.1988
 01.01.1988
 01.08.1994
 01.08.1994
 
 Änderung
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+aufgehoben
+aufgehoben
 eingefügt
 totalrevidiert
+geändert
 geändert
 geändert
 totalrevidiert
@@ -3262,8 +3391,27 @@ totalrevidiert
 geändert
 
 GS Fundstelle
+GS 2012, 84
+GS 2014, 63
 -
 
+12.11.2014
+
+01.03.2015
+
+geändert
+
+GS 2014, 63
+
+12.11.2014
+
+01.03.2015
+
+eingefügt
+
+GS 2014, 63
+
+12.11.2014
 28.06.1987
 12.12.2012
 12.12.2012
@@ -3290,6 +3438,7 @@ GS Fundstelle
 22.03.2011
 22.03.2011
 
+01.03.2015
 01.01.1988
 01.08.2013
 01.08.2013
@@ -3316,6 +3465,7 @@ GS Fundstelle
 01.09.2011
 01.09.2011
 
+geändert
 eingefügt
 geändert
 geändert
@@ -3342,6 +3492,7 @@ eingefügt
 geändert
 eingefügt
 
+GS 2014, 63
 GS 2012, 84
 GS 2012, 84
 GS 2012, 84
@@ -3359,32 +3510,10 @@ GS 9, 2011
 23.06.2004
 23.06.2004
 23.06.2004
-23.06.2004
-23.06.2004
-05.11.2003
-05.11.2003
-05.11.2003
-23.06.2004
-16.05.2006
-05.11.2003
-23.06.2004
-05.11.2003
-05.11.2003
 
 01.08.2005
 01.08.2005
 01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.01.2007
 01.08.2005
 01.08.2005
 01.08.2005
@@ -3397,22 +3526,24 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-eingefügt
-geändert
-totalrevidiert
-totalrevidiert
-aufgehoben
 
 -
 
+39
+
 125.12
 Element
+Titel 4.1.
+§ 61
+§ 62
+Titel 4.3.
+§ 63
+§ 63 Abs. 1
+§ 63 Abs. 3
+Titel 4.4.
+§ 64
+§ 65
+Titel 4.5.
 § 66
 § 67
 § 68
@@ -3423,6 +3554,7 @@ Titel 4.8.
 Titel 5.
 Titel 5.1.
 § 71
+§ 71 Abs. 2
 § 72
 § 73
 Titel 5.2.
@@ -3454,10 +3586,21 @@ Titel 6bis.
 § 86 Abs. 2
 § 86 Abs. 3
 § 87 Abs. 1, b)
-§ 87 Abs. 1, c)
-§ 88
+
+40
 
 Beschluss
+23.06.2004
+23.06.2004
+05.11.2003
+05.11.2003
+05.11.2003
+23.06.2004
+16.05.2006
+05.11.2003
+23.06.2004
+05.11.2003
+05.11.2003
 05.11.2003
 23.06.2004
 23.06.2004
@@ -3468,6 +3611,7 @@ Beschluss
 05.11.2003
 05.11.2003
 05.11.2003
+12.11.2014
 05.11.2003
 05.11.2003
 05.11.2003
@@ -3499,8 +3643,6 @@ Beschluss
 10.03.2010
 23.06.2004
 06.12.2006
-23.06.2004
-23.06.2004
 
 Inkrafttreten
 01.08.2005
@@ -3509,10 +3651,22 @@ Inkrafttreten
 01.08.2005
 01.08.2005
 01.08.2005
+01.01.2007
 01.08.2005
 01.08.2005
 01.08.2005
 01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.03.2015
 01.08.2005
 01.08.2005
 01.08.2005
@@ -3544,30 +3698,81 @@ Inkrafttreten
 01.01.2011
 01.08.2005
 01.05.2007
+
+Änderung
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+eingefügt
+geändert
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+totalrevidiert
+aufgehoben
+geändert
+geändert
+totalrevidiert
+eingefügt
+totalrevidiert
+totalrevidiert
+eingefügt
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+aufgehoben
+aufgehoben
+geändert
+totalrevidiert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+geändert
+totalrevidiert
+aufgehoben
+aufgehoben
+totalrevidiert
+totalrevidiert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2014, 63
+-
+
+125.12
+Element
+§ 87 Abs. 1, c)
+§ 88
+
+Beschluss
+23.06.2004
+23.06.2004
+
+Inkrafttreten
 01.08.2005
 01.08.2005
 
-§ 88 Abs. 1
-§ 88 Abs. 2
-§ 88 Abs. 3
-§ 89
-§ 90
-§ 91
-§ 91 Abs. 3
-Titel 8bis.
-§ 91bis
-§ 91bis Abs. 3
-
-05.11.2003
-05.11.2003
-23.06.2004
-05.11.2003
-05.11.2003
-05.11.2003
-16.05.2006
-23.06.2004
-23.06.2004
-12.12.2012
+GS Fundstelle
+-
 
 01.08.2005
 01.08.2005
@@ -3579,49 +3784,19 @@ Titel 8bis.
 01.08.2005
 01.08.2005
 01.08.2013
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2007
+01.08.2005
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
 
 Änderung
-aufgehoben
-totalrevidiert
-totalrevidiert
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-eingefügt
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-aufgehoben
-aufgehoben
-geändert
-totalrevidiert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-geändert
-totalrevidiert
-aufgehoben
-aufgehoben
-totalrevidiert
-totalrevidiert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
 geändert
 Sachüberschrift
 geändert
@@ -3635,14 +3810,28 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 
-GS Fundstelle
-GS 2012, 84
-
-39
-
-125.12
-Element
+§ 88 Abs. 1
+§ 88 Abs. 2
+§ 88 Abs. 3
+§ 89
+§ 90
+§ 91
+§ 91 Abs. 3
+Titel 8bis.
+§ 91bis
+§ 91bis Abs. 3
 Titel 9.1.
 § 91ter
 Titel 9.2.
@@ -3669,6 +3858,8 @@ Titel 11.
 § 104
 § 105
 § 105bis
+§ 105bis Abs.
+1bis
 § 106 Abs. 1
 § 106 Abs. 4
 § 106 Abs. 5
@@ -3682,19 +3873,17 @@ Titel 11.
 § 112
 § 113
 § 114
-§ 115
-§ 115 Abs. 1
-§ 115 Abs. 2
-Titel 11.4.
-§ 116
-§ 122 Abs. 3
-§ 122bis
-§ 122ter
-§ 122quater
 
-40
-
-Beschluss
+05.11.2003
+05.11.2003
+23.06.2004
+05.11.2003
+05.11.2003
+05.11.2003
+16.05.2006
+23.06.2004
+23.06.2004
+12.12.2012
 10.03.2010
 10.03.2010
 10.03.2010
@@ -3706,37 +3895,6 @@ Beschluss
 10.03.2010
 10.03.2010
 10.03.2010
-
-Inkrafttreten
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2007
-01.08.2005
-01.01.2013
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-
-Änderung
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-
-GS Fundstelle
-GS 2012, 8
--
-
 10.03.2010
 02.12.1990
 10.03.2010
@@ -3751,28 +3909,7 @@ GS 2012, 8
 05.11.2003
 23.06.2004
 23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-10.03.2010
-05.11.2003
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-05.11.2003
-05.11.2003
-24.09.1989
-23.06.2004
-10.03.2010
-05.12.2007
-05.12.2007
-05.11.2003
-23.06.2004
-29.10.2008
-12.12.2012
+12.11.2014
 
 01.01.2011
 01.04.1991
@@ -3788,6 +3925,40 @@ GS 2012, 8
 01.08.2005
 01.08.2005
 01.08.2005
+01.03.2015
+
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+aufgehoben
+aufgehoben
+totalrevidiert
+eingefügt
+eingefügt
+
+GS 2014, 63
+
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+10.03.2010
+05.11.2003
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+05.11.2003
+05.11.2003
+
 01.08.2005
 01.08.2005
 01.08.2005
@@ -3801,6 +3972,55 @@ GS 2012, 8
 01.08.2005
 01.08.2005
 01.08.2005
+
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+
+-
+
+GS 2012, 84
+GS 2012, 8
+-
+
+41
+
+125.12
+Element
+§ 115
+§ 115 Abs. 1
+§ 115 Abs. 2
+Titel 11.4.
+§ 116
+§ 122 Abs. 3
+§ 122bis
+§ 122ter
+§ 122quater
+
+42
+
+Beschluss
+24.09.1989
+23.06.2004
+10.03.2010
+05.12.2007
+05.12.2007
+05.11.2003
+23.06.2004
+29.10.2008
+12.12.2012
+
+Inkrafttreten
 01.01.1990
 01.08.2005
 01.01.2011
@@ -3811,33 +4031,7 @@ GS 2012, 8
 01.01.2009
 01.05.2013
 
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-aufgehoben
-aufgehoben
-totalrevidiert
-eingefügt
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
+Änderung
 totalrevidiert
 geändert
 geändert
@@ -3848,4 +4042,5 @@ eingefügt
 eingefügt
 eingefügt
 
+GS Fundstelle
 GS 2012, 84
