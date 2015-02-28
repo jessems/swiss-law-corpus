@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "122.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/122.1/versions/833/show_as_json"
+version: "2015-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/122.1/versions/924/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13384"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Ausübung der politischen Rechte \*
 
 (Abstimmungsgesetz)
 
-vom 17.02.1974 (Stand 01.01.2013)
+vom 17.02.1974 (Stand 01.03.2015)
 
 Das Volk des Kantons Obwalden erlässt,
 
@@ -423,7 +423,11 @@ als Gesetz:
 
 <sup>1</sup> Rücktritte aus Behörden auf das Ende eines Amtsjahres sind in der Regel bis Ende November des Vorjahres bekannt zu geben.
 
-<sup>2</sup> Wird ein Behördemitglied während des Amtsjahres in eine andere Behörde gewählt oder in ein anderes öffentliches Amt berufen oder liegen gesundheitliche oder andere wichtige Gründe vor, so kann der Kantonsrat den vom Volk oder vom Kantonsrat gewählten Behördemitgliedern, der Regierungsrat den übrigen kantonalen Behördemitgliedern sowie der Gemeinderat den kommunalen Behördemitgliedern einen vorzeitigen Rücktritt während des Amtsjahres bewilligen. \*
+<sup>2</sup> Wird ein Behördemitglied während des Amtsjahres in eine andere Behörde gewählt oder in ein anderes öffentliches Amt berufen oder liegen berufliche, gesundheitliche oder andere wichtige Gründe vor, so kann der Kantonsrat den vom Volk gewählten Behördemitgliedern, der Regierungsrat den übrigen kantonalen Behördemitgliedern sowie der Gemeinderat den kommunalen Behördemitgliedern einen vorzeitigen Rücktritt während des Amtsjahres bewilligen. \*
+
+<sup>3</sup> Die vom Kantonsrat gewählten Behördemitglieder können ihren vorzeitigen Rücktritt gegenüber der Wahlbehörde aus denselben Gründen jederzeit auf das Monatsende erklären unter Einhaltung einer Frist von vier Monaten. \*
+
+<sup>4</sup> Das Rücktrittsgesuch oder die Rücktrittserklärung ist der nach Art. 35a Abs. 2 und 3 dieses Gesetzes zuständigen Behörde einzureichen, gegebenenfalls über die betreffende administrative Aufsichtsbehörde. \*
 
 ### 4.3.2. Gesamterneuerungswahlen
 
@@ -731,7 +735,8 @@ geändert durch:
 - Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 65)
 - Nachtrag zur Kantonsverfassung (Ergänzung der Unvereinbarkeitsregelung) vom 16. Dezember 2007, in Kraft seit 16. Dezember 2007 (OGS 2007, 95),
 - Nachtrag vom 3. Dezember 2009, von der Bundeskanzlei genehmigt am 13. Januar 2010, in Kraft seit 1. Februar 2010 (OGS 2009, 53),
-- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43)
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43),
+- Gesetz über die Anpassungen im Anschluss an die Evaluation der Justizreform (Rechtspflegebehörden) vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 54 und 2015, 6)
 
 OGS 1976, 4
 
@@ -900,6 +905,9 @@ OGS 1976, 4
 | 03.12.2009 | 01.02.2010 | Art. 53a Abs. 4 | geändert | OGS 2009, 53 |
 | 03.12.2009 | 01.02.2010 | Art. 53e Abs. 1 | geändert | OGS 2009, 53 |
 | 03.05.2012 | 01.01.2013 | Art. 4 Abs. 2 | geändert | OGS 2012, 29 |
+| 04.12.2014 | 01.03.2015 | Art. 35a Abs. 2 | geändert | OGS 2014, 54 |
+| 04.12.2014 | 01.03.2015 | Art. 35a Abs. 3 | eingefügt | OGS 2014, 54 |
+| 04.12.2014 | 01.03.2015 | Art. 35a Abs. 4 | eingefügt | OGS 2014, 54 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -990,6 +998,9 @@ OGS 1976, 4
 | Art. 35 | 26.02.1984 | 01.01.1986 | totalrevidiert | OGS 1986, 2 |
 | Art. 35a | 23.10.2003 | 01.01.2004 | eingefügt | OGS 2003, 37 |
 | Art. 35a Abs. 2 | 03.12.2009 | 01.02.2010 | geändert | OGS 2009, 53 |
+| Art. 35a Abs. 2 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 54 |
+| Art. 35a Abs. 3 | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 54 |
+| Art. 35a Abs. 4 | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 54 |
 | Art. 37 Abs. 1 | 26.02.1984 | 01.01.1986 | geändert | OGS 1986, 2 |
 | Art. 37 Abs. 1 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
 | Art. 39 | 04.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 24 |
