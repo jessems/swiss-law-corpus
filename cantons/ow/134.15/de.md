@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "134.15"
 title: "Gebührenordnung für die Rechtspflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/134.15/versions/113/show_as_json"
+version: "2015-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/134.15/versions/1793/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13255"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gebührenordnung<br>für die Rechtspflege
 
-vom 28.09.1973 (Stand 01.01.2011)
+(GebOR)
+
+vom 28.09.1973 (Stand 01.03.2015)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -127,7 +129,7 @@ bei einem Streitwert von
   -  Streitwert über 50 000.– bis 100 000.–
   -  Streitwert über 100 000.– bis 300 000.–
   -  Streitwert über 300 000.–
-- 2. im Berufungsverfahren je nach Aufwand zwischen 70 bis 100 Prozent der für das Kantonsgericht festgelegten Tarife;
+- 2. \* im Berufungsverfahren je nach Aufwand zwischen 70 bis 100 Prozent der für das Kantonsgericht und das Kantonsgerichtspräsidium festgelegten Tarife;
 - 3. im Verfahren als einzige Instanz die für das Kantonsgericht festgelegten Tarife.
 
 ###### Art. 15 \* …
@@ -141,13 +143,14 @@ bei einem Streitwert von
 - a. wenn der Entscheid aufgrund der Akten erfolgt
 - b. wenn der Entscheid nach Vornahme von Untersuchungshandlungen (Verhör usw.) erfolgt
 
-<sup>2</sup> Die Gebühr der Jugendanwaltschaft für einen Strafbefehl beträgt Fr. 20.– bis Fr. 100.–. \*
+<sup>2</sup> Die Gebühr der Jugendanwaltschaft für einen Strafbefehl oder eine Einstellungsverfügung beträgt Fr. 20.– bis Fr. 1 000.–. \*
 
 <sup>3</sup> An Untersuchungskosten werden zusätzlich berechnet: \*
 
 - a. \* die tatsächlichen Auslagen der Polizei, der Staatsanwaltschaft und der Jugendanwaltschaft;
 - b. \* zehn Franken je angefangene Seite der von den Strafverfolgungsbehörden erstellten Akten;
-- c. 50 bis 400 Franken für Augenschein, Hausdurchsuchung oder Leichenschau.
+- c. \* 50 bis 400 Franken für Augenschein, Hausdurchsuchung oder Leichenschau;
+- d. \* 100 bis 300 Franken pro Einvernahme, soweit nicht bereits in den Untersuchungskosten enthalten.
 
 ###### Art. 17 \* …
 
@@ -186,7 +189,7 @@ bei einem Streitwert von
 
 ###### Art. 24 \* Verwaltungsgericht
 
-<sup>1</sup> Für die verwaltungsgerichtliche Klage (Art. 62 GOG) berechnet sich die Gerichtsgebühr bei einem Streitwert bis 30 000 Franken gemäss Art. 9 Ziff. 3, im Übrigen gemäss Art. 12 Abs. 1 Ziff. 2 dieser Verordnung. \*
+<sup>1</sup> Für die verwaltungsgerichtliche Klage (Art. 62 GOG) berechnet sich die Gerichtsgebühr bei einem Streitwert bis 30 000 Franken gemäss Art. 9 Ziff. 3[^10], im Übrigen gemäss Art. 12 Abs. 1 Ziff. 2[^11] dieser Verordnung. \*
 
 <sup>2</sup> Für das Beschwerdeverfahren beträgt die Gebühr Fr. 200.– bis Fr. 8 000.–. Stehen bedeutende wirtschaftliche Interessen auf dem Spiel, kann die Gebühr bis auf höchstens Fr. 20 000.– erhöht werden. \*
 
@@ -212,7 +215,7 @@ bei einem Streitwert von
 
 ###### Art. 25d \* Dienstleistungen ausserhalb eines Verfahrens
 
-<sup>1</sup> Für Dienstleistungen des Gerichts ausserhalb eines Verfahrens, wie nachträgliche Akteneinsicht, Erstellen von Kopien, Rechtskraftbescheinigungen usw., beträgt die Gebühr 10 bis 500 Franken.
+<sup>1</sup> Für Dienstleistungen des Gerichts oder der Behörden ausserhalb eines Verfahrens, wie nachträgliche Akteneinsicht, Erstellen von Kopien, Rechtskraftbescheinigungen usw., beträgt die Gebühr 10 bis 500 Franken. \*
 
 <sup>2</sup> Zur Akteneinsicht berechtigte Behörden und Amtsstellen haben keine Gebühr zu entrichten.
 
@@ -261,7 +264,7 @@ bei einem Streitwert von
 
 ###### Art. 29 Sachverständige und Übersetzer \*
 
-<sup>1</sup> Die Entschädigung des Sachverständigen wird aufgrund der eingereichten Honorarrechnung nach Ermessen festgesetzt.
+<sup>1</sup> Die Entschädigung des Sachverständigen wird aufgrund der eingereichten Honorarrechnung nach Ermessen festgesetzt. Als Sachverständige gelten auch Mediatoren und Mediatorinnen. \*
 
 <sup>2</sup> Die Entschädigung des Übersetzers wird aufgrund der aufgewendeten Zeit und der Schwierigkeit des Auftrages nach Ermessen festgesetzt. \*
 
@@ -278,6 +281,14 @@ bei einem Streitwert von
 ###### Art. 30a \* Parteien
 
 <sup>1</sup> Die Festsetzung der Parteientschädigung erfolgt nach richterlichem Ermessen. Soweit sich eine Partei eines Anwaltes bedient, bleiben die nachfolgenden Bestimmungen vorbehalten.
+
+###### Art. 30b \* Mediation
+
+<sup>1</sup> Die Parteien tragen die Kosten der Mediation. War die Mediation erfolgreich, so kann dies bei der Festsetzung der Prozesskosten berücksichtigt werden.
+
+<sup>2</sup> Das mit dem Verfahren befasste Gericht entscheidet über ein Gesuch um Kostenerleichterung im Sinne von Art. 218 Abs. 3 ZPO.
+
+<sup>3</sup> Eine Kostenerleichterung kann gewährt werden, wenn die Voraussetzungen von Art. 218 Abs. 2 Bst. a und b ZPO erfüllt sind. Im Übrigen gelten die Bestimmungen über die unentgeltliche Rechtspflege.
 
 # 3. Entschädigung der Anwälte
 
@@ -384,7 +395,7 @@ bei einem Streitwert von
 
 <sup>1</sup> Diese Verordnung unterliegt dem fakultativen Referendum.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^10]
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^12]
 
 ###### Art. 45 Übergangsrecht
 
@@ -392,7 +403,7 @@ bei einem Streitwert von
 
 ###### Art. 46 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Gebühren im Zivil- und Strafrechtsverfahren vom 9. März 1957[^11] mit der Änderung vom 2. Juli 1966[^12] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Gebühren im Zivil- und Strafrechtsverfahren vom 9. März 1957[^13] mit der Änderung vom 2. Juli 1966[^14] aufgehoben.
 
 **Informationen zum Erlass**
 
@@ -414,7 +425,8 @@ geändert durch
 - das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13),
 - den Nachtrag zur Verordnung über den Zivilprozess (Zivilprozessordnung) vom14. September 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 53),
 - die Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 98),
-- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011, Art. 43 in Kraft seit 1. Juli 2010 (OGS 2010, 33 Ziff. III. 6. und 1327)
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011, Art. 43 in Kraft seit 1. Juli 2010 (OGS 2010, 33 Ziff. III. 6. und 1327),
+- das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 52 und 2015, 3)
 
 OGS 1973, 11
 
@@ -594,6 +606,13 @@ OGS 1973, 11
 | 21.05.2010 | 01.01.2011 | Art. 38 Abs. 1, 2. | geändert | OGS 2010, 33 |
 | 21.05.2010 | 01.01.2011 | Art. 38 Abs. 1, 3. | geändert | OGS 2010, 33 |
 | 21.05.2010 | 01.07.2010 | Art. 43 | totalrevidiert | OGS 2010, 33 |
+| 04.12.2014 | 01.03.2015 | Art. 14 Abs. 1, 2. | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 16 Abs. 2 | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 16 Abs. 3, c. | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 16 Abs. 3, d. | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 25d Abs. 1 | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 29 Abs. 1 | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 30b | eingefügt | OGS 2014, 52 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -652,6 +671,7 @@ OGS 1973, 11
 | Art. 14 | 22.11.1996 | 15.02.1997 | totalrevidiert | OGS 1997, 40 |
 | Art. 14 | 30.11.2006 | 15.01.2007 | totalrevidiert | OGS 2006, 76 |
 | Art. 14 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 14 Abs. 1, 2. | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
 | Art. 15 | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
 | Art. 15 Abs. 2 | 22.11.1996 | 15.02.1997 | geändert | OGS 1997, 40 |
 | Art. 15 Abs. 3 | 25.03.1993 | 01.07.1993 | eingefügt | OGS 1993, 83 |
@@ -666,9 +686,12 @@ OGS 1973, 11
 | Art. 16 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 16 Abs. 2 | 30.11.2006 | 15.01.2007 | geändert | OGS 2006, 76 |
 | Art. 16 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 16 Abs. 2 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
 | Art. 16 Abs. 3 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 16 Abs. 3, a. | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 16 Abs. 3, b. | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 16 Abs. 3, c. | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
+| Art. 16 Abs. 3, d. | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
 | Art. 17 | 18.10.1985 | 01.01.1986 | totalrevidiert | OGS 1986, 87 |
 | Art. 17 | 25.03.1993 | 01.07.1993 | totalrevidiert | OGS 1993, 83 |
 | Art. 17 | 22.11.1996 | 15.02.1997 | totalrevidiert | OGS 1997, 40 |
@@ -717,6 +740,7 @@ OGS 1973, 11
 | Art. 25c | 25.03.1993 | 01.07.1993 | eingefügt | OGS 1993, 83 |
 | Art. 25c | 30.11.2006 | 15.01.2007 | totalrevidiert | OGS 2006, 76 |
 | Art. 25d | 25.03.1993 | 01.07.1993 | eingefügt | OGS 1993, 83 |
+| Art. 25d Abs. 1 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
 | Art. 25e | 26.03.1999 | 01.06.1999 | eingefügt | OGS 1999, 67 |
 | Art. 25e | 24.05.2002 | 01.07.2002 | Titel geändert | OGS 2002, 15 |
 | Art. 25e Abs. 1 | 24.05.2002 | 01.07.2002 | geändert | OGS 2002, 15 |
@@ -732,11 +756,13 @@ OGS 1973, 11
 | Art. 28 Abs. 2 | 18.10.1985 | 01.01.1986 | geändert | OGS 1986, 87 |
 | Art. 28 Abs. 2 | 25.03.1993 | 01.07.1993 | geändert | OGS 1993, 83 |
 | Art. 29 | 18.10.1985 | 01.01.1986 | Titel geändert | OGS 1986, 87 |
+| Art. 29 Abs. 1 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
 | Art. 29 Abs. 2 | 18.10.1985 | 01.01.1986 | eingefügt | OGS 1986, 87 |
 | Art. 29a | 15.10.1999 | 01.01.2000 | eingefügt | OGS 1999, 104 |
 | Art. 30 | 15.10.1999 | 01.01.2000 | totalrevidiert | OGS 1999, 104 |
 | Art. 30 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
 | Art. 30a | 18.10.1985 | 01.01.1986 | eingefügt | OGS 1986, 87 |
+| Art. 30b | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
 | Art. 35 | 21.05.2010 | 01.01.2011 | Titel geändert | OGS 2010, 33 |
 | Art. 35 Abs. 1 | 18.10.1985 | 01.01.1986 | geändert | OGS 1986, 87 |
 | Art. 35 Abs. 1 | 25.03.1993 | 01.07.1993 | geändert | OGS 1993, 83 |
@@ -781,6 +807,8 @@ OGS 1973, 11
 [^7]: GDB 134.14
 [^8]: SR 272
 [^9]: Das Administrativverfahren im Strassenverkehr wurde mit dem Gesetz über die Justizreform (Änderung von Art. 72 und Aufhebung von Art. 73 GOG) dem VSZ übertragen; Rechtsmittelinstanz ist das Verwaltungsgericht (Art. 12 Abs. 3 Bst. b Vereinbarung VSZ; GDB 771.4)
-[^10]: Vom Regierungsrat auf den 1. Januar 1974 in Kraft gesetzt
-[^11]: OGS 1958, 181
-[^12]: OGS 1966, 114
+[^10]: Gesetzgeberisches Versehen; der Verweis lautet korrekt Art. 9 Ziff. 2
+[^11]: Gesetzgeberisches Versehen; der Verweis lautet korrekt Art. 12 Abs. 1
+[^12]: Vom Regierungsrat auf den 1. Januar 1974 in Kraft gesetzt
+[^13]: OGS 1958, 181
+[^14]: OGS 1966, 114
