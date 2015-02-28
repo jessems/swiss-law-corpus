@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.111"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2014-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/413.111/versions/4321/show_as_json"
+version: "2015-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/413.111/versions/4371/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16242"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Volksschulgesetz
 
-Vom 14.09.1969 (Stand 01.08.2014)
+Vom 14.09.1969 (Stand 01.03.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -1050,6 +1050,12 @@ Im Streitfall entscheidet die kantonale Schätzungskommission über den Wert des
 
 <sup>1</sup> Die Schulträger, welche 2013/2014 ein fakultatives zwölftes Schuljahr geführt haben, dürfen ein solches auch noch in den Schuljahren 2014/2015 und 2015/2016 anbieten.
 
+## 7.7. Übergangsbestimmungen zur Teilrevision vom 30. November 2014\*
+
+###### § 104\* Beitragsprozentsatz des Kantons an die ermittelten Schülerpauschalen für die ersten Vollzugsjahre
+
+<sup>1</sup> Der Kantonsrat legt auf den Inkraftsetzungszeitpunkt des Gesetzes über den Finanz- und Lastenausgleich der Einwohnergemeinden (Finanz- und Lastenausgleichsgesetz, FILAG EG) vom 30. November 2014[^11] den Beitragsprozentsatz nach § 47<sup>bis</sup> Absatz 4 für die ersten vier Vollzugsjahre fest.
+
 Inkrafttreten am 15. April 1970.
 
 § 53 Absatz 2 am 16. September 1969.
@@ -1364,6 +1370,8 @@ GS 84, 361
 | 25.06.2014 | 01.08.2014 | § 36<sup>ter</sup> Abs. 1 | aufgehoben | GS 2014, 27 |
 | 25.06.2014 | 01.08.2014 | § 36<sup>ter</sup> Abs. 2 | geändert | GS 2014, 27 |
 | 25.06.2014 | 01.08.2014 | § 36<sup>quater</sup> | eingefügt | GS 2014, 27 |
+| 30.11.2014 | 01.03.2015 | Titel 7.7. | eingefügt | GS 2014, 67 |
+| 30.11.2014 | 01.03.2015 | § 104 | eingefügt | GS 2014, 67 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1673,6 +1681,8 @@ GS 84, 361
 | § 101 | 04.09.2012 | 01.01.2014 | eingefügt | GS 2012, 57 |
 | Titel 7.6. | 27.02.2013 | 01.08.2014 | eingefügt | GS 2013, 7 |
 | § 102 | 27.02.2013 | 01.08.2014 | eingefügt | GS 2013, 7 |
+| Titel 7.7. | 30.11.2014 | 01.03.2015 | eingefügt | GS 2014, 67 |
+| § 104 | 30.11.2014 | 01.03.2015 | eingefügt | GS 2014, 67 |
 
 [^1]: BGS 126.3.
 [^2]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
@@ -1684,3 +1694,4 @@ GS 84, 361
 [^8]: BGS 411.256.
 [^9]: GS 82, 461 (BGS 126.515.851.1).
 [^10]: GS 85, 197 (BGS 837.11).
+[^11]: BGS 131.73.
