@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "210.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/67146/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/67148/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13074"
 format: "pdf"
 ---
@@ -13,10 +13,9 @@ format: "pdf"
 Gesetz
 betreffend die Einführung des Schweizerischen
 Zivilgesetzbuches
-vom 30. April 1911 (Stand 1. Januar 2013)
+vom 30. April 1911 (Stand 1. März 2015)
 Die Landsgemeinde des Kantons Unterwalden ob dem Wald,
-in Vollziehung von Art. 52 des Schlusstitels des Schweizerischen
-Zivilgesetzbuches1),
+in Vollziehung von Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches1),
 erlässt folgendes Gesetz:
 1. Allgemeiner Teil
 1.1. Allgemeine Bestimmungen
@@ -45,7 +44,7 @@ Einwohnergemeinderat
 Behörde im Sinne dieses Gesetzes und des Zivilgesetzbuches ist der
 Einwohnergemeinderat, soweit nicht etwas anderes bestimmt ist.
 
-1
+1)
 
 SR 210
 
@@ -58,14 +57,10 @@ Weiterzug an den Regierungsrat
 
 1
 
-Die Entscheidungen des Einwohnergemeinderates können innert
-20 Tagen seit Zustellung an den Regierungsrat weitergezogen werden.
-Vorsorgliche Massnahmen bleiben bis zur Entscheidung durch den
-Regierungsrat in Kraft. *
+Die Entscheidungen des Einwohnergemeinderates können innert 20 Tagen seit Zustellung an den Regierungsrat weitergezogen werden. Vorsorgliche Massnahmen bleiben bis zur Entscheidung durch den Regierungsrat in Kraft. *
 2
 
-Für die Fristberechnung gelten die betreffenden Vorschriften der
-Zivilprozessordnung.
+Für die Fristberechnung gelten die betreffenden Vorschriften der Zivilprozessordnung.
 Art. 7 *
 
 …
@@ -109,17 +104,14 @@ Veröffentlichungen
 1
 
 Die Veröffentlichungen im Sinne dieses Gesetzes erfolgen durch das
-Amtsblatt des Kantons Unterwalden ob dem Wald und im
-schweizerischen Handelsamtsblatt, wenn das Zivilgesetzbuch dieses
-vorschreibt.
-
-2
-
-210.1
+Amtsblatt des Kantons Unterwalden ob dem Wald und im schweizerischen Handelsamtsblatt, wenn das Zivilgesetzbuch dieses vorschreibt.
 2
 
 Die Behörde, welche die Veröffentlichung erlässt, bestimmt zugleich, ob
 dieselbe auch noch in andern Blättern zu erfolgen hat.
+2
+
+210.1
 Art. 17
 
 Gebühren
@@ -127,13 +119,7 @@ Gebühren
 1
 
 Die Gebühren und Besoldungen, welche das Zivilgesetzbuch oder das
-vorliegende
-Einführungsgesetz
-vorsieht,
-werden
-durch
-eine
-kantonsrätliche Verordnung festgesetzt.
+vorliegende Einführungsgesetz vorsieht, werden durch eine kantonsrätliche Verordnung festgesetzt.
 2. Besonderer Teil
 2.1. Personenrecht
 2.1.1. Natürliche Personen
@@ -144,26 +130,14 @@ Verschollenheitserklärung
 1
 
 Gesuche um Verschollenheitserklärungen (36) sowie um Feststellung
-des Lebens oder des Todes einer Person sind unter Beilage allfälliger
-Akten an das Kantonsgerichtspräsidium zu richten. Es findet das
-summarische Verfahren Anwendung 2).
+des Lebens oder des Todes einer Person sind unter Beilage allfälliger Akten an das Kantonsgerichtspräsidium zu richten. Es findet das summarische Verfahren Anwendung2). *
 Art. 19 *
 
 Veröffentlichung und Entscheid
 
 1
 
-Das
-Kantonsgerichtspräsidium
-erlässt
-die
-notwendigen
-Veröffentlichungen und fällt den Entscheid. Dem Gesuchsteller ist hievon
-schriftlich Mitteilung zu machen. Wird die Verschollenheitserklärung oder
-die Feststellung des Todes ausgesprochen, so wird gleichzeitig der
-Beginn ihrer Wirksamkeit festgesetzt. Es erfolgt alsdann die
-Veröffentlichung des Entscheides und die Mitteilung an das
-Zivilstandsamt. *
+Das Kantonsgerichtspräsidium erlässt die notwendigen Veröffentlichungen und fällt den Entscheid. Dem Gesuchsteller ist hievon schriftlich Mitteilung zu machen. Wird die Verschollenheitserklärung oder die Feststellung des Todes ausgesprochen, so wird gleichzeitig der Beginn ihrer Wirksamkeit festgesetzt. Es erfolgt alsdann die Veröffentlichung des Entscheides und die Mitteilung an das Zivilstandsamt. *
 Art. 20
 
 Verschollenheit und Eheauflösung
@@ -173,13 +147,6 @@ Verschollenheit und Eheauflösung
 Wird mit der Verschollenheitserklärung gleichzeitig auch Auflösung der
 Ehe verlangt, so werden beide Begehren gemeinsam behandelt und vom
 ordentlichen Richter beurteilt.
-
-2
-
-Art. 249 Bst. a Ziff. 2 ZPO (SR 272), ferner Art. 308 ZPO
-3
-
-210.1
 Art. 21
 
 Zivilstandswesen
@@ -189,16 +156,20 @@ Zivilstandswesen
 Das Zivilstandswesen, die Anstellung und Besoldung der Angestellten
 und deren Beaufsichtigung wird durch eine kantonsrätliche Verordnung
 geregelt. *
+2)
+
+Art. 249 Bst. a Ziff. 2 ZPO (SR 272), ferner Art. 308 ZPO
+3
+
+210.1
 Art. 22
 
 Haftbarkeit
 
 1
 
-Für denjenigen Schaden, welcher durch den Zivilstandsbeamten
-verursacht und von ihm nicht gedeckt wird, steht dem Kanton für die
-Hälfte das Rückgriffsrecht auf die betreffende Einwohnergemeinde zu
-(42).
+Für denjenigen Schaden, welcher durch den Zivilstandsbeamten verursacht und von ihm nicht gedeckt wird, steht dem Kanton für die Hälfte das
+Rückgriffsrecht auf die betreffende Einwohnergemeinde zu (42).
 Art. 23 *
 
 Bereinigung
@@ -213,56 +184,37 @@ Findelkind
 
 1
 
-Wer ein Kind von unbekannter Abkunft findet (46), hat den Einwohner gemeindepräsidenten des Fundortes sofort zu benachrichtigen.
+Wer ein Kind von unbekannter Abkunft findet (46), hat den Einwohnergemeindepräsidenten des Fundortes sofort zu benachrichtigen.
 2.1.2. Juristische Personen
 Art. 25
-1
 
 Juristische Personen
 
-Juristische
-Persönlichkeit
-erlangen
-gemäss
-Art. 59
-des
-Zivilgesetzbuches:
+1
+
+Juristische Persönlichkeit erlangen gemäss Art. 59 des Zivilgesetzbuches:
 1.
 die Einwohner-, Bürger- und Kirchgemeinden;
 2.
 die Klöster und die kirchlichen Anstalten;
 3.
-die Korporationen und Teilsamen, soweit sie ein Statutarrecht
-besitzen;
+die Korporationen und Teilsamen, soweit sie ein Statutarrecht besitzen;
 4.
 die Wuhrgenossenschaften und Genossenschaften gemäss Art. 114
-des vorliegenden Gesetzes. Diese erlangen die Eigenschaft der
-juristischen Persönlichkeit durch den Erlass eines Reglementes
-abseite
-des
-Kantonsrates,
-beziehungsweise
-durch
-die
-regierungsrätliche Genehmigung eines von der Genossenschaft
-erlassenen Reglementes.
-
-4
-
-210.1
+des vorliegenden Gesetzes. Diese erlangen die Eigenschaft der juristischen Persönlichkeit durch den Erlass eines Reglementes abseite des Kantonsrates, beziehungsweise durch die regierungsrätliche
+Genehmigung eines von der Genossenschaft erlassenen Reglementes.
 2
 
-Schon bestehende Genossenschaften letzterer Art können sich den
-Bestimmungen dieses Gesetzes unterstellen, wenn sie die Genehmigung
-ihrer Statuten durch den Regierungsrat einholen.
+Schon bestehende Genossenschaften letzterer Art können sich den Bestimmungen dieses Gesetzes unterstellen, wenn sie die Genehmigung ihrer Statuten durch den Regierungsrat einholen.
 Art. 26
+1
 
 Vereine
 
-1
+Zur Klage auf Auflösung eines Vereines (78) ist der Regierungsrat zuständig.
+4
 
-Zur Klage auf Auflösung eines Vereines (78) ist der Regierungsrat
-zuständig.
+210.1
 Art. 27
 
 Stiftungen, Aufsichtsbehörde3)
@@ -271,43 +223,26 @@ Stiftungen, Aufsichtsbehörde3)
 
 Aufsichtsbehörde über die Stiftungen ist, je nach deren Bestimmung, der
 Einwohner-, Bürger-, Kirchgemeinde- oder der Regierungsrat. Hinsichtlich
-der kirchlichen Stiftungen bleibt das kantonale öffentliche Recht
-vorbehalten (87). Bei Kompetenzstreitigkeiten über Zuständigkeit der
-Aufsicht entscheidet der Regierungsrat oder, falls er selbst auf die
-Aufsicht Anspruch erhebt, das Obergericht.
+der kirchlichen Stiftungen bleibt das kantonale öffentliche Recht vorbehalten (87). Bei Kompetenzstreitigkeiten über Zuständigkeit der Aufsicht entscheidet der Regierungsrat oder, falls er selbst auf die Aufsicht Anspruch
+erhebt, das Obergericht.
 Art. 28
 
 Verwaltung
 
 1
 
-Auf die Verwaltung von Stiftungen finden die Vorschriften über die
-Verwaltung des Gemeinde- oder Staatsvermögens entsprechende
-Anwendung. Bei kirchlichen Stiftungen bleibt das kantonale öffentliche
-Recht vorbehalten (87).
+Auf die Verwaltung von Stiftungen finden die Vorschriften über die Ver waltung des Gemeinde- oder Staatsvermögens entsprechende Anwendung. Bei kirchlichen Stiftungen bleibt das kantonale öffentliche Recht
+vorbehalten (87).
 Art. 29
 
 Abänderung von Zweck und Organisation
 
 1
 
-Abänderungen im Zwecke (86) oder in der Organisation (85) einer
-Stiftung, welche unter der Aufsicht einer Gemeinde steht, erfolgen durch
-Beschluss des Regierungsrates. Unterliegt die Stiftung der Aufsicht des
-Regierungsrates, so entscheidet über diese Abänderungen der
-Kantonsrat.
+Abänderungen im Zwecke (86) oder in der Organisation (85) einer Stiftung, welche unter der Aufsicht einer Gemeinde steht, erfolgen durch Beschluss des Regierungsrates. Unterliegt die Stiftung der Aufsicht des Regierungsrates, so entscheidet über diese Abänderungen der Kantonsrat.
 2
 
-Handelt es sich um kirchliche Stiftungen, so ist die Zustimmung der
-zuständigen kirchlichen Behörde erforderlich.
-
-3
-
-Teilweise überholt durch Art. 1 der V über die berufliche Vorsorge vom 28. Juni
-1984 (GDB 856.11)
-5
-
-210.1
+Handelt es sich um kirchliche Stiftungen, so ist die Zustimmung der zuständigen kirchlichen Behörde erforderlich.
 2.2. Familienrecht
 2.2.1. Eherecht und eheliches Güterrecht
 Art. 30 *
@@ -320,12 +255,17 @@ Ungültigkeitsklage
 
 1
 
-Zuständig für die Erhebung der Ungültigkeitsklage (106) ist der
-Einwohnergemeinderat am Wohnsitz der Ehegatten.
+Zuständig für die Erhebung der Ungültigkeitsklage (106) ist der Einwohnergemeinderat am Wohnsitz der Ehegatten.
 Art. 32 *
+3)
 
 …
 
+Teilweise überholt durch Art. 1 der V über die berufliche Vorsorge vom 28. Juni
+1984 (GDB 856.11)
+5
+
+210.1
 Art. 33 *
 
 …
@@ -361,11 +301,8 @@ von Verhinderung oder Ausstand von seinem Stellvertreter verwaltet.
 2.2.2. Verwandtschaft
 Art. 40 *
 
-6
-
 …
 
-210.1
 Art. 41 *
 
 …
@@ -382,23 +319,18 @@ Art. 44 *
 
 …
 
+6
+
+210.1
 Art. 45
 
 Anfechtung der Kindesanerkennung
 
 1
 
-Zuständige Behörde, um die Anerkennung eines ausserehelichen
-Kindes
-anzufechten
-(Art. 259 Abs. 2
-und
-260a),
-ist
-der
-Bürgergemeinderat der Heimatgemeinde des Vaters. Demselben ist vom
-Zivilstandsbeamten von der erfolgten Anerkennung Mitteilung zu
-machen. *
+Zuständige Behörde, um die Anerkennung eines ausserehelichen Kindes anzufechten (Art. 259 Abs. 2 und 260a), ist der Bürgergemeinderat
+der Heimatgemeinde des Vaters. Demselben ist vom Zivilstandsbeamten
+von der erfolgten Anerkennung Mitteilung zu machen. *
 Art. 46 *
 
 …
@@ -431,9 +363,6 @@ Art. 53 *
 
 …
 
-7
-
-210.1
 Art. 54 *
 
 …
@@ -451,6 +380,9 @@ Kindes- und Erwachsenenschutzbehörde
 
 Die Kindes- und Erwachsenenschutzbehörde ist die Fachbehörde im
 Sinne des Bundesrechts (440). Sie ist für den ganzen Kanton zuständig. *
+7
+
+210.1
 Art. 57 *
 
 …
@@ -465,13 +397,11 @@ Die Mandatsführung ist Sache der Einwohnergemeinden.
 
 2
 
-Die Kindes- und Erwachsenenschutzbehörde ernennt für die
-Mandatsführung private oder berufsmässige Beistände (400); sie
-beaufsichtigt die Beistände.
+Die Kindes- und Erwachsenenschutzbehörde ernennt für die Mandatsführung private oder berufsmässige Beistände (400); sie beaufsichtigt die
+Beistände.
 3
 
-Der Kanton kann auf Gesuch einzelner Einwohnergemeinden die
-Mandatsführung entgeltlich übernehmen.
+Der Kanton kann auf Gesuch einzelner Einwohnergemeinden die Mandatsführung entgeltlich übernehmen.
 4
 
 Übertragen alle Einwohnergemeinden die Mandatsführung an den
@@ -494,37 +424,28 @@ Das Verwaltungsgericht ist die gerichtliche Beschwerdeinstanz (450).
 
 Das zuständige Gericht im Bereich der fürsorgerischen Unterbringung
 (439) wird durch das Gerichtsorganisationsgesetz4) bestimmt.
-
-4
-
-8
-
-GDB 134.1
-
-210.1
 Art. 61 *
 
 Ambulante Massnahmen
 
 1
 
-Die Kindes- und Erwachsenenschutzbehörde
-Massnahmen anordnen (437).
+Die Kindes- und Erwachsenenschutzbehörde kann ambulante Massnahmen anordnen (437).
 Art. 62 *
-
-kann
-
-ambulante
+1
 
 Fürsorgerische Unterbringung
 
-1
-
 Die Kindes- und Erwachsenenschutzbehörde ist für die Anordnung der
-Unterbringung und die Entlassung zuständig, soweit diese nicht der
-Einrichtung übertragen wurde (428). Durch Verordnung kann die
-Zuständigkeit zur Anordnung der Unterbringung auf bestimmte Ärzte
-erweitert werden (429).
+Unterbringung und die Entlassung zuständig, soweit diese nicht der Einrichtung übertragen wurde (428). Durch Verordnung kann die Zuständigkeit zur Anordnung der Unterbringung auf bestimmte Ärzte erweitert werden (429).
+
+4)
+
+8
+
+GDB 134.1
+
+210.1
 Art. 63 *
 
 Nachbetreuung
@@ -532,8 +453,7 @@ Nachbetreuung
 1
 
 Die Kindes- und Erwachsenenschutzbehörde ist für die Nachbetreuung
-(437) zuständig. Durch Verordnung oder im Einzelfall kann die
-Zuständigkeit der Einrichtung übertragen werden.
+(437) zuständig. Durch Verordnung oder im Einzelfall kann die Zuständigkeit der Einrichtung übertragen werden.
 Art. 64 *
 
 Überprüfung
@@ -542,8 +462,7 @@ Art. 64 *
 
 Die Kindes- und Erwachsenenschutzbehörde kann die Einhaltung von
 Anweisungen bei ambulanten Massnahmen oder bei Nachbetreuungen
-überprüfen. Sie kann Beistände oder Dritte mit der Überprüfung
-beauftragen.
+überprüfen. Sie kann Beistände oder Dritte mit der Überprüfung beauftragen.
 Art. 65 *
 1
 
@@ -557,18 +476,8 @@ Verantwortlichkeit
 
 1
 
-Haftet der Kanton (454) für eine Schadenverursachung durch eine
-Behörde, eine Kommission oder einen Angestellten eines anderen
-Gemeinwesens, ersetzt ihm dieses alle hierfür geleisteten Zahlungen. Im
-Übrigen gilt für den Rückgriff des Kantons und des Gemeinwesens das
-Haftungsgesetz5).
-
-5
-
-GDB 130.3
-9
-
-210.1
+Haftet der Kanton (454) für eine Schadenverursachung durch eine Behörde, eine Kommission oder einen Angestellten eines anderen Gemeinwesens, ersetzt ihm dieses alle hierfür geleisteten Zahlungen. Im Übrigen
+gilt für den Rückgriff des Kantons und des Gemeinwesens das Haftungsgesetz5).
 Art. 67 *
 
 Verordnung des Kantonsrats
@@ -576,10 +485,7 @@ Verordnung des Kantonsrats
 1
 
 Der Kantonsrat regelt das Nähere durch Verordnung, insbesondere die
-Organisation, die Zuständigkeiten, die ambulanten Massnahmen, die
-fürsorgerische Unterbringung, die Nachbetreuung, das Verfahren, die
-Abgeltung der Behördenorganisation sowie die Kosten im Kindes- und
-Erwachsenenschutz.
+Organisation, die Zuständigkeiten, die ambulanten Massnahmen, die fürsorgerische Unterbringung, die Nachbetreuung, das Verfahren, die Abgeltung der Behördenorganisation sowie die Kosten im Kindes- und Erwachsenenschutz.
 Art. 68 *
 
 …
@@ -592,6 +498,12 @@ Art. 70 *
 
 …
 
+5)
+
+GDB 130.3
+9
+
+210.1
 2.2.4. Jugendschutz
 Art. 71 *
 
@@ -605,9 +517,7 @@ Rente6)
 
 1
 
-Die Rente, welche der überlebende Ehegatte statt der Nutzniessung
-jederzeit verlangen kann (463), wird vom Kantonsgerichtspräsidenten
-festgesetzt.
+Die Rente, welche der überlebende Ehegatte statt der Nutzniessung jederzeit verlangen kann (463), wird vom Kantonsgerichtspräsidenten festgesetzt.
 Art. 73
 
 Sicherung der Miterben7)
@@ -615,28 +525,7 @@ Sicherung der Miterben7)
 1
 
 Die Sicherheitsleistung durch den überlebenden Ehegatten gegenüber
-den
-Miterben
-(464)
-wird
-im
-Streitfall
-durch
-den
-Kantonsgerichtspräsidenten festgesetzt.
-
-6
-
-7
-
-10
-
-Überholt durch Aufhebung von Art. 463 und 464a ZGB im neuen Ehe- und Erbrecht,
-BG vom 5. Oktober 1984 (AS 1986 I, 122)
-Überholt durch Aufhebung von Art. 463 und 464a ZGB im neuen Ehe- und Erbrecht,
-BG vom 5. Oktober 1984 (AS 1986 I, 122)
-
-210.1
+den Miterben (464) wird im Streitfall durch den Kantonsgerichtspräsidenten festgesetzt.
 Art. 74 *
 
 …
@@ -657,11 +546,20 @@ Letztwillige Verfügungen, Aufbewahrung
 1
 
 Die letztwilligen Verfügungen können im Archiv der Wohnsitzgemeinde
-des Erblassers zur Aufbewahrung übergeben werden (505). Über die
-Aufbewahrung weiterer Dokumente, insbesondere des Vorsorgeauftrags
-(361) und der Patientenverfügung (371) sowie über die Art der
-Aufbewahrung kann der Regierungsrat Ausführungsbestimmungen
-erlassen.
+des Erblassers zur Aufbewahrung übergeben werden (505). Über die Aufbewahrung weiterer Dokumente, insbesondere des Vorsorgeauftrags
+(361) und der Patientenverfügung (371) sowie über die Art der Aufbewah rung kann der Regierungsrat Ausführungsbestimmungen erlassen.
+6)
+
+7)
+
+10
+
+Überholt durch Aufhebung von Art. 463 und 464a ZGB im neuen Ehe- und Erbrecht,
+BG vom 5. Oktober 1984 (AS 1986 I, 122)
+Überholt durch Aufhebung von Art. 463 und 464a ZGB im neuen Ehe- und Erbrecht,
+BG vom 5. Oktober 1984 (AS 1986 I, 122)
+
+210.1
 Art. 77 *
 
 Niederlegung
@@ -669,8 +567,7 @@ Niederlegung
 1
 
 Die Niederlegung einer mündlichen letztwilligen Verfügung (507) oder
-die entsprechende Erklärung zu Protokoll, erfolgt vor dem
-Kantonsgerichtspräsidium.
+die entsprechende Erklärung zu Protokoll, erfolgt vor dem Kantonsgerichtspräsidium.
 Art. 78
 
 Willensvollstrecker
@@ -689,19 +586,13 @@ Verschollenheitserklärung bei Erbfällen
 
 Die zuständige Behörde für das Begehren auf Erlass einer Verschollenheitserklärung (550) ist der Bürgergemeinderat der Heimatgemeinde des
 Verschollenen oder diejenige Behörde, welche die Erbschaft verwaltet.
-
-11
-
-210.1
 Art. 80
 
 Sicherung der Erbschaft
 
 1
 
-Die zur Sicherung der Erbschaft notwendigen Massnahmen (551)
-werden vom Einwohnergemeinderat oder in dringenden Fällen vom
-Einwohnergemeindepräsidenten getroffen.
+Die zur Sicherung der Erbschaft notwendigen Massnahmen (551) werden vom Einwohnergemeinderat oder in dringenden Fällen vom Einwohnergemeindepräsidenten getroffen.
 Art. 81
 
 Siegelung
@@ -720,41 +611,36 @@ Beamte für die Siegelung
 1
 
 Die Siegelung erfolgt durch den Einwohnergemeindepräsidenten oder
-dessen Stellvertreter unter Mitwirkung des Gemeindeschreibers. Bei
-Todesfällen, bei welchen eine Siegelung stattzufinden hat, haben die
-Erben, die Familie und die Hausgenossen des Erblassers dem
-Einwohnergemeindepräsidenten unverzüglich Mitteilung zu machen.
+dessen Stellvertreter unter Mitwirkung des Gemeindeschreibers. Bei Todesfällen, bei welchen eine Siegelung stattzufinden hat, haben die Erben,
+die Familie und die Hausgenossen des Erblassers dem Einwohnergemeindepräsidenten unverzüglich Mitteilung zu machen.
+
+11
+
+210.1
 Art. 83
 
 Erbschaftsinventar
 
 1
 
-Das Erbschaftsinventar (553) wird durch den Einwohnergemeindepräsidenten oder dessen Stellvertreter unter Mitwirkung des
-Gemeindeschreibers aufgenommen. Es enthält ein Verzeichnis der
-Erbschaftsgegenstände und der Schulden des Erblassers.
+Das Erbschaftsinventar (553) wird durch den Einwohnergemeindepräsidenten oder dessen Stellvertreter unter Mitwirkung des Gemeindeschreibers aufgenommen. Es enthält ein Verzeichnis der Erbschaftsgegenstände und der Schulden des Erblassers.
 Art. 84
 
 Aufforderung an die Erben
 
 1
 
-Die Aufforderung an die Erben, sich zum Erbgang zu melden (555),
-erfolgt durch den Einwohnergemeinderat am Wohnsitz des Erblassers.
+Die Aufforderung an die Erben, sich zum Erbgang zu melden (555), erfolgt durch den Einwohnergemeinderat am Wohnsitz des Erblassers.
 Art. 85
-1
 
 Abgabe letztwilliger Verfügungen, Erbschaft, Zuweisung und
 Verwaltung
 
+1
+
 Findet sich beim Tode eines Erblassers eine letztwillige Verfügung, ein
 Erbvertrag oder ein Ehevertrag vor, so sind diese Urkunden unverweilt
-dem Einwohnergemeindepräsidenten zuhanden des Gemeinderates
-einzuhändigen.
-
-12
-
-210.1
+dem Einwohnergemeindepräsidenten zuhanden des Gemeinderates einzuhändigen.
 2
 
 Letzterer entscheidet über die Zuweisung der Erbschaft an die Erben
@@ -777,14 +663,16 @@ Ausschlagung einer Erbschaft
 Die Ausschlagung (570) einer Erbschaft ist dem Einwohnergemeindepräsidenten am Wohnort des Erblassers zuhanden des Gemeinderates
 zu erklären.
 Art. 88
+1
 
 Kenntnisgabe
 
-1
-
 Der Einwohnergemeinderat hat von der Ausschlagung der Erbschaft
-dem überlebenden Ehegatten (574), sowie allfällig den nachfolgenden
-Erben (575) Kenntnis zu geben.
+dem überlebenden Ehegatten (574), sowie allfällig den nachfolgenden Erben (575) Kenntnis zu geben.
+
+12
+
+210.1
 2
 
 Er entscheidet auch über allfällige Gesuche der Erben um Fristverlängerung oder erneute Fristansetzung (576).
@@ -795,70 +683,37 @@ Art. 89 *
 1
 
 Das Gesuch um Errichtung eines öffentlichen Inventars (580) ist an das
-Kantonsgerichtspräsidium
-zu
-richten.
-Dieses
-entscheidet
-im
-summarischen Verfahren über das Gesuch (581) und betraut im Falle der
-Genehmigung das Konkursamt mit der Durchführung. *
+Kantonsgerichtspräsidium zu richten. Dieses entscheidet im summarischen Verfahren über das Gesuch (581) und betraut im Falle der Genehmigung das Konkursamt mit der Durchführung. *
 2
 
-Innert der Auskündungsfrist (582) sind die Besitzer von
-Vermögensgegenständen und die Schuldner des Ausgekündeten
-verpflichtet, ihre Verbindlichkeiten beim Konkursamt anzumelden. Eine
-Verletzung der Meldepflicht kann nach den allgemeinen Bestimmungen
-des kantonalen Strafrechts geahndet werden.
+Innert der Auskündungsfrist (582) sind die Besitzer von Vermögensgegenständen und die Schuldner des Ausgekündeten verpflichtet, ihre Verbindlichkeiten beim Konkursamt anzumelden. Eine Verletzung der Meldepflicht kann nach den allgemeinen Bestimmungen des kantonalen Strafrechts geahndet werden.
 3
 
 Beschwerden betreffend die Errichtung des öffentlichen Inventars sind
-innert
-zehn
-Tagen
-seit
-Kenntnis
-desselben
-(584)
-beim
-Kantonsgerichtspräsidium anzubringen. *
+innert zehn Tagen seit Kenntnis desselben (584) beim Kantonsgerichtspräsidium anzubringen. *
 4
 
-Ist die Auflagefrist (584) abgelaufen, stellt das Konkursamt das
-öffentliche Inventar dem Einwohnergemeindepräsidenten zu, der die
-Erben auffordert, sich über den Erwerb der Erbschaft zu erklären (587).
-13
-
-210.1
+Ist die Auflagefrist (584) abgelaufen, stellt das Konkursamt das öffentliche Inventar dem Einwohnergemeindepräsidenten zu, der die Erben auffordert, sich über den Erwerb der Erbschaft zu erklären (587).
 5
 
-Über das Begehren um Fristverlängerung
-Kantonsgerichtspräsidium (587). *
-
-entscheidet
-
-das
-
+Über das Begehren um Fristverlängerung entscheidet das Kantonsgerichtspräsidium (587). *
 6
 
-Gegen Entscheide des Kantonsgerichtspräsidiums kann innert zehn
-Tagen seit Zustellung Beschwerde beim Obergericht erhoben werden. *
+Gegen Entscheide des Kantonsgerichtspräsidiums kann innert zehn Tagen seit Zustellung Beschwerde beim Obergericht erhoben werden. *
 Art. 90 *
 
 Liquidation einer Erbschaft
 
 1
 
-Die amtliche Liquidation (595) einer Erbschaft wird durch das
-Kantonsgerichtspräsidium angeordnet.
+Die amtliche Liquidation (595) einer Erbschaft wird durch das Kantonsgerichtspräsidium angeordnet.
 Art. 91
 
 Erbengemeinschaft
 
 1
 
-Die Bestellung eines Vertreters auf Begehren eines Erben bei einer
-Erbengemeinschaft (602) erfolgt durch den Einwohnergemeinderat.
+Die Bestellung eines Vertreters auf Begehren eines Erben bei einer Erbengemeinschaft (602) erfolgt durch den Einwohnergemeinderat.
 Art. 92
 
 Verschiebung der Teilung, vorsorgliche Massnahmen
@@ -867,20 +722,21 @@ Verschiebung der Teilung, vorsorgliche Massnahmen
 
 Über das Begehren um Verschiebung einer Erbschaftsteilung
 (604 Abs. 2) entscheidet der Kantonsgerichtspräsident.
+
+13
+
+210.1
 2
 
 Die vorsorglichen Massnahmen auf Begehren der Miterben (604 Abs. 3)
-zur Sicherung der Erbschaft werden vom Einwohnergemeinderate
-angeordnet.
+zur Sicherung der Erbschaft werden vom Einwohnergemeinderate angeordnet.
 Art. 93
 
 Behördliche Mitwirkung
 
 1
 
-Ist eine behördliche Mitwirkung bei einer Erbschaftsteilung (609)
-erforderlich, so bezeichnet der Einwohnergemeinderat zu dem Zwecke
-entweder eines seiner Mitglieder oder den Gemeindeschreiber oder den
+Ist eine behördliche Mitwirkung bei einer Erbschaftsteilung (609) erforderlich, so bezeichnet der Einwohnergemeinderat zu dem Zwecke entweder eines seiner Mitglieder oder den Gemeindeschreiber oder den
 Gemeindeweibel.
 Art. 94
 
@@ -894,27 +750,15 @@ vornimmt (611). Gegen diese Losbildung kann an den Einwohnergemeinderat rekurrie
 ihm der Rekurs begründet erscheint.
 2
 
-Gegen diesen neuen Entscheid ist der Rekurs an den Regierungsrat
-zulässig.
-
-14
-
-210.1
+Gegen diesen neuen Entscheid ist der Rekurs an den Regierungsrat zulässig.
 Art. 95
 
 Versteigerung
 
 1
 
-Der
-Einwohnergemeinderat
-entscheidet
-darüber,
-ob
-eine
-Erbschaftssache öffentlich oder nur unter den Erben versteigert werden
-soll (612 Abs. 3). Er entscheidet auch über Veräusserung oder Zuweisung
-bestimmter Erbschaftssachen (613) an einen Erben.
+Der Einwohnergemeinderat entscheidet darüber, ob eine Erbschaftssache öffentlich oder nur unter den Erben versteigert werden soll
+(612 Abs. 3). Er entscheidet auch über Veräusserung oder Zuweisung bestimmter Erbschaftssachen (613) an einen Erben.
 Art. 96
 
 Grundstücke
@@ -922,15 +766,15 @@ Grundstücke
 1
 
 Können sich die Erben über den Anrechnungswert eines Grundstückes
-nicht
-einigen,
-so
-wird
-er
-durch
-die
-kantonale
-Steuerverwaltung8) festgestellt (618). *
+nicht einigen, so wird er durch die kantonale Steuerverwaltung 8) festgestellt (618). *
+
+8)
+
+14
+
+Art. 4 Bst. d Schätzungs- und Grundpfandgesetz (GDB 213.7)
+
+210.1
 Art. 97
 
 Gewerbe
@@ -938,46 +782,30 @@ Gewerbe
 1
 
 Über die Zuweisung, Veräusserung oder Teilung eines Gewerbes (621,
-625) entscheidet das Kantonsgericht. Der Entscheid kann an das
-Obergericht weitergezogen werden. Der Richter ist an die Anbringen der
-Parteien nicht gebunden, sondern kann von sich aus diejenigen
-Beweisaufnahmen anordnen, die ihm notwendig erscheinen.
+625) entscheidet das Kantonsgericht. Der Entscheid kann an das Obergericht weitergezogen werden. Der Richter ist an die Anbringen der Parteien
+nicht gebunden, sondern kann von sich aus diejenigen Beweisaufnahmen
+anordnen, die ihm notwendig erscheinen.
 Art. 98
 
 Erbrecht des Gemeinwesens
 
 1
 
-Erbschaften, welche mangels gesetzlicher Erben oder letztwilliger
-Verfügung an den Staat fallen würden, werden zur einen Hälfte dem
-kantonalen
-Irrenfonds
-und
-dem
-Baufonds
-der
-kantonalen
-Krankenheilanstalt und zur andern Hälfte dem Schulfonds der Gemeinde,
-in welcher die Erbschaft gefallen ist, zugewiesen.
+Erbschaften, welche mangels gesetzlicher Erben oder letztwilliger Verfügung an den Staat fallen würden, werden zur einen Hälfte dem kantonalen Irrenfonds und dem Baufonds der kantonalen Krankenheilanstalt und
+zur andern Hälfte dem Schulfonds der Gemeinde, in welcher die Erb schaft gefallen ist, zugewiesen.
 Art. 99
 
 Kündigung einer Gemeinderschaft
 
 1
 
-Als landesüblicher Termin (338 und 622) bei Kündigung einer
-Gemeinderschaft gilt der 1. März und der 1. Wintermonat.
+Als landesüblicher Termin (338 und 622) bei Kündigung einer Gemeinderschaft gilt der 1. März und der 1. Wintermonat.
 2.4. Sachenrecht
 2.4.1. Eigentum
 Art. 100 *
-8
 
 …
 
-Art. 4 Bst. d Schätzungs- und Grundpfandgesetz (GDB 213.7)
-15
-
-210.1
 Art. 101
 
 Marchbereinigung
@@ -990,9 +818,12 @@ verlängern. Der Kantonsrat erlässt eine bezügliche Vermarchungsinstruktion.
 2
 
 Verweigert ein Grundeigentümer seine Mitwirkung bei der Bereinigung
-von Grenzzeichen, so werden vom Kantonsgerichtspräsidenten auf
-Gesuch des oder der Beteiligten die notwendigen Massnahmen getroffen
+von Grenzzeichen, so werden vom Kantonsgerichtspräsidenten auf Gesuch des oder der Beteiligten die notwendigen Massnahmen getroffen
 (669).
+
+15
+
+210.1
 Art. 102
 
 Bäume in oder an Hägen
@@ -1000,10 +831,8 @@ Bäume in oder an Hägen
 1
 
 Wenn ein Baum in einem Hag steht oder wenn er den Hag berührt oder
-aus ihm hervorgewachsen ist, so gehört er demjenigen, welcher die
-Hagpflicht hat. Diese Bestimmung hat auch Anwendung bei
-Grenzmauern. Für Grenzmauern und Steinwürfe gilt als grösste Breite ein
-Meter.
+aus ihm hervorgewachsen ist, so gehört er demjenigen, welcher die Hagpflicht hat. Diese Bestimmung hat auch Anwendung bei Grenzmauern.
+Für Grenzmauern und Steinwürfe gilt als grösste Breite ein Meter.
 Art. 103
 
 Fundanzeigen
@@ -1022,16 +851,12 @@ Betreten des nachbarlichen Grundstückes
 
 Ein Eigentümer ist berechtigt (695), zum Zwecke der Bewirtschaftung
 seiner Liegenschaft oder zur Vornahme von Ausbesserungen und Bauten
-das nachbarliche Grundstück vorübergehend und nach vorheriger
-Mitteilung an den Nachbarn zu betreten. Er hat den verursachten
-Schaden zu ersetzen.
+das nachbarliche Grundstück vorübergehend und nach vorheriger Mitteilung an den Nachbarn zu betreten. Er hat den verursachten Schaden zu
+ersetzen.
 Art. 105 *
-
-16
 
 …
 
-210.1
 Art. 106
 
 Hagpflicht der Anstösser
@@ -1044,29 +869,28 @@ hagpflichtig, sofern eine Einfriedung überhaupt notwendig ist und Vertrag
 und Herkommen nicht etwas anderes bestimmen.
 2.4.3. Pflanzungen
 Art. 107
+1
 
 Bäume und Sträucher
 
-1
-
 Das Kappen von Obstbäumen ist dem Eigentümer des anstossenden
 Grundstückes untersagt. Er hat Anspruch auf den Anries (688).
+
+16
+
+210.1
 2
 
 Nussbäume und nicht fruchttragende Hochstämme dürfen nur in einer
 Entfernung von 6 Meter, andere hochstämmige Obstbäume nur in einer
-Entfernung von 4 Meter, Zwergobstbäume und Sträucher nur in einer
-solchen von 50 Zentimeter von der Grenze gepflanzt werden. Besteht das
+Entfernung von 4 Meter, Zwergobstbäume und Sträucher nur in einer solchen von 50 Zentimeter von der Grenze gepflanzt werden. Besteht das
 angrenzende Land aus Waldboden, so dürfen Bäume und Sträucher jeder
 Art nicht näher als 50 Zentimeter an der Grenze stehen.
 3
 
-Gegen das Pflanzen von Bäumen an oder auf Strassen und auf
-öffentlichen Plätzen kann keine privatrechtliche Einsprache erhoben
-werden, wenn eine Entfernung der Stämme von mindestens 3 Meter von
-der Baulinie beobachtet wird. An schon bestehenden Strassen und in
-Anlagen dürfen abgehende Bäume auch bei geringerem Abstande durch
-neue ersetzt werden.
+Gegen das Pflanzen von Bäumen an oder auf Strassen und auf öffentlichen Plätzen kann keine privatrechtliche Einsprache erhoben werden,
+wenn eine Entfernung der Stämme von mindestens 3 Meter von der Baulinie beobachtet wird. An schon bestehenden Strassen und in Anlagen
+dürfen abgehende Bäume auch bei geringerem Abstande durch neue ersetzt werden.
 Art. 108
 
 Klageverjährung, Aufastung
@@ -1077,26 +901,17 @@ Die Klage auf Beseitigung von Bäumen verjährt nach zwei Jahren seit
 der Pflanzung des zu nahe stehenden Baumes.
 2
 
-Bäume, welche von Alters her oder infolge Zulassung des Nachbars
-näher an der Grenze stehen, werden zwar in ihrem Bestand geschützt;
-wenn dieselben aber abgehen, so tritt, abgesehen von besonderen
-Vereinbarungen und mit Ausnahme des bestehenden Waldbodens, für
-die Neupflanzung wieder die Regel ein.
+Bäume, welche von Alters her oder infolge Zulassung des Nachbars näher an der Grenze stehen, werden zwar in ihrem Bestand geschützt;
+wenn dieselben aber abgehen, so tritt, abgesehen von besonderen Vereinbarungen und mit Ausnahme des bestehenden Waldbodens, für die
+Neupflanzung wieder die Regel ein.
 3
 
-Überragende Äste und Wurzeln von anstossendem Wald oder
-Waldbäumen dürfen, wenn sie das Eigentum schädigen und auf
-Beschwerde hin binnen angemessener Frist nicht beseitigt werden, nur
-unter Aufsicht und Leitung des bezüglichen Revierförsters gekappt und
-das Material beeignet werden.
-
-17
-
-210.1
+Überragende Äste und Wurzeln von anstossendem Wald oder Waldbäumen dürfen, wenn sie das Eigentum schädigen und auf Beschwerde hin
+binnen angemessener Frist nicht beseitigt werden, nur unter Aufsicht und
+Leitung des bezüglichen Revierförsters gekappt und das Material beeignet werden.
 4
 
-Ohne Vorwissen des Forstpersonals erfolgte Aufastungen ziehen
-Bestrafung des anstossenden Grundeigentümers nach sich.
+Ohne Vorwissen des Forstpersonals erfolgte Aufastungen ziehen Bestrafung des anstossenden Grundeigentümers nach sich.
 Art. 109
 
 Wälder
@@ -1111,6 +926,9 @@ vom nachbarlichen Grundstück entfernt bleiben.
 
 Von dieser Bestimmung kann der Regierungsrat Ausnahmen gestatten.
 
+17
+
+210.1
 2.4.4. Grunddienstbarkeiten
 Art. 110
 
@@ -1126,14 +944,12 @@ Im übrigen wird der Inhalt der Wegrechte, soweit sie im Einzelfalle nicht
 speziell geordnet sind, durch den Ortsgebrauch bestimmt.
 3
 
-Die über den Notweg (694) geltenden Bestimmungen finden auf die
-notwendigen Holztransportwege, Tränkwege, Winterwege und Fahrwege
-für Vieh und Räderfuhrwerke entsprechende Anwendung.
+Die über den Notweg (694) geltenden Bestimmungen finden auf die notwendigen Holztransportwege, Tränkwege, Winterwege und Fahrwege für
+Vieh und Räderfuhrwerke entsprechende Anwendung.
 4
 
 Neue Wege dieser Art sollen übrigens nur dann bewilligt werden, wenn
-der Gesuchsteller auf andere Weise sich nicht oder nur allzuschwierig
-behelfen kann.
+der Gesuchsteller auf andere Weise sich nicht oder nur allzuschwierig behelfen kann.
 5
 
 Wenn solche früher wegen Nichtgebrauch eingegangene Wege wieder
@@ -1142,27 +958,26 @@ insoweit eine Entschädigung zu beanspruchen, als er für die Löschung
 einen Ersatz geleistet hat.
 2.4.5. Recht des Nutzniessers
 Art. 111
-1
 
 Sicherstellung
 
-Der Kantonsgerichtspräsident entscheidet über die Gesuche um
-Sicherstellung durch den Nutzniesser (760, 775), ordnet nötigenfalls die
-Beistandschaft an (762) und trifft die nötigen Vorkehrungen, wenn sich
+1
+
+Der Kantonsgerichtspräsident entscheidet über die Gesuche um Sicherstellung durch den Nutzniesser (760, 775), ordnet nötigenfalls die Beistandschaft an (762) und trifft die nötigen Vorkehrungen, wenn sich
 Eigentümer und Nutzniesser über die sofort zu ergreifenden Massnahmen
 nicht einigen können (773).
-18
-
-210.1
 Art. 112 *
+1
 
 Inventar
-
-1
 
 Das Inventar, welches vom Nutzniesser oder Eigentümer verlangt wird
 (763), wird vom Notar aufgenommen, welcher auch die Urkunde hierüber
 ausstellt.
+
+18
+
+210.1
 Art. 113
 
 Feuerversicherung
@@ -1170,9 +985,8 @@ Feuerversicherung
 1
 
 Der Nutzniesser hat auf Verlangen des Eigentümers Gebäude gegen
-Feuerschaden angemessen zu versichern und ebenso die Fahrhabe,
-sofern nicht besondere Umstände eine Ausnahme rechtfertigen (767).
-Der Nutzniesser kann im einzelnen Fall den Entscheid des Kantonsgerichtspräsidenten darüber anrufen, ob eine solche Ausnahme vorliege
+Feuerschaden angemessen zu versichern und ebenso die Fahrhabe, sofern nicht besondere Umstände eine Ausnahme rechtfertigen (767). Der
+Nutzniesser kann im einzelnen Fall den Entscheid des Kantonsgerichtspräsidenten darüber anrufen, ob eine solche Ausnahme vorliege
 oder nicht.
 2.4.6. Bodenverbesserungen
 Art. 114
@@ -1186,16 +1000,14 @@ Flurgenossenschaft vereinigen.
 2
 
 Wenn die Mehrheit der beteiligten Grundeigentümer, denen zugleich
-mehr als die Hälfte des beteiligten Bodens gehört, der Bildung einer
-solchen Flurgenossenschaft zustimmt, so sind die übrigen Beteiligten zum
+mehr als die Hälfte des beteiligten Bodens gehört, der Bildung einer solchen Flurgenossenschaft zustimmt, so sind die übrigen Beteiligten zum
 Beitritt verpflichtet.
 3
 
 Gebäude, Gärten, sowie Grundstücke, in denen Steinbrüche, Kies- oder
 Lehmgruben betrieben werden, können, soweit solche Betriebe gestört
-würden, nicht zwangsweise zu einem solchen Unternehmen
-herbeigezogen werden, es sei denn, dass das Unternehmen sonst nicht
-ausführbar ist.
+würden, nicht zwangsweise zu einem solchen Unternehmen herbeigezogen werden, es sei denn, dass das Unternehmen sonst nicht ausführbar
+ist.
 Art. 115 *
 
 Flurkommission
@@ -1209,9 +1021,6 @@ den vorläufigen Perimeterkreis, die Statuten, den Plan und den Kostenvoranschla
 Der Regierungsrat kann diese Aufgabe auf Ersuchen der beteiligten
 Grundeigentümer gegen entsprechende Entschädigung der kantonalen
 Verwaltung übertragen.
-19
-
-210.1
 Art. 116
 
 Statuten
@@ -1223,38 +1032,31 @@ Die Statuten müssen enthalten:
 Bestimmungen über Leitung und Ausführung des Unternehmens;
 2.
 Bezeichnung und Umschreibung der beteiligten Grundstücke;
+19
+
+210.1
 3.
-Bestimmungen
-über
-Deckung
-der
-Erstellungsund
-Unterhaltungskosten.
+
+Bestimmungen über Deckung der Erstellungs- und Unterhaltungskosten.
+
 Art. 117
 
 Plan und Kostenvoranschlag
 
 1
 
-Plan und Kostenvoranschlag müssen die Umschreibung der auszuführenden Arbeiten und des beteiligten Gebietes, sowie die neue
-Einteilung der Felder enthalten.
+Plan und Kostenvoranschlag müssen die Umschreibung der auszuführenden Arbeiten und des beteiligten Gebietes, sowie die neue Einteilung der Felder enthalten.
 Art. 118
 
-Auflage von Statuten, Plan und Kostenvoranschlag,
-Einsprachen
+Auflage von Statuten, Plan und Kostenvoranschlag, Einsprachen
 
 1
 
-Die Statuten, sowie Plan und Kostenvoranschlag sind während
-wenigstens 14 Tagen zur Einsicht der Beteiligten auf der
-Gemeindekanzlei derjenigen Gemeinden aufzulegen, in deren Gebiet die
-beteiligten Grundstücke liegen.
+Die Statuten, sowie Plan und Kostenvoranschlag sind während wenigstens 14 Tagen zur Einsicht der Beteiligten auf der Gemeindekanzlei derjenigen Gemeinden aufzulegen, in deren Gebiet die beteiligten Grundstücke liegen.
 2
 
-Die Auflage ist öffentlich bekannt zu machen mit der Aufforderung,
-allfällige Einsprachen während der Auflagefrist der Gemeindekanzlei
-schriftlich einzureichen. Wer nicht Einspruch erhebt, hat den Statuten und
-der vorgeschlagenen Ausführung des Unternehmens zugestimmt.
+Die Auflage ist öffentlich bekannt zu machen mit der Aufforderung, allfällige Einsprachen während der Auflagefrist der Gemeindekanzlei schriftlich
+einzureichen. Wer nicht Einspruch erhebt, hat den Statuten und der vor geschlagenen Ausführung des Unternehmens zugestimmt.
 Art. 119
 
 Genehmigung von Statuten, Plan und Kostenvoranschlag,
@@ -1266,19 +1068,16 @@ Statuten, Plan und Kostenvoranschlag unterliegen der Genehmigung
 des Regierungsrates.
 2
 
-Dem Regierungsrat sind mit diesen Akten auch die sämtlichen
-eingelangten Einsprachen zu übermitteln.
+Dem Regierungsrat sind mit diesen Akten auch die sämtlichen eingelangten Einsprachen zu übermitteln.
 3
 
-Die Genehmigung wird erteilt, wenn die Vorlagen den gesetzlichen
-Vorschriften entsprechen, die nötigen Bedingungen zu einer
-zweckmässigen und gesicherten Ausführung vorliegen und die Kosten
-des Unternehmens mit dessen Nutzen im Einklange stehen.
+Die Genehmigung wird erteilt, wenn die Vorlagen den gesetzlichen Vorschriften entsprechen, die nötigen Bedingungen zu einer zweckmässigen
+und gesicherten Ausführung vorliegen und die Kosten des Unternehmens
+mit dessen Nutzen im Einklange stehen.
 4
 
-Der Regierungsrat erledigt die eingelangten Einsprachen. Sofern
-dieselben zivilrechtlicher Natur sind, verweist er die Einsprecher auf den
-Zivilrechtsweg.
+Der Regierungsrat erledigt die eingelangten Einsprachen. Sofern dieselben zivilrechtlicher Natur sind, verweist er die Einsprecher auf den Zivil rechtsweg.
+
 20
 
 210.1
@@ -1291,10 +1090,8 @@ Festlegung der Beitragshöhe
 Die Festlegung der Grundlagen für die Berechnung der Beiträge, welche
 die Eigentümer der Grundstücke an das Unternehmen zu leisten haben,
 sowie die Feststellung des ihnen aus dem Unternehmen erwachsenden
-Nutzens obliegen der Flurkommission. Für das Festlegen des
-Perimetergebiets gemäss Wasserbaugesetz kann sie Fachleute
-beiziehen. Die Bestimmungen des Schätzungs- und Grundpfandgesetzes
-sind sinngemäss anwendbar. *
+Nutzens obliegen der Flurkommission. Für das Festlegen des Perimetergebiets gemäss Wasserbaugesetz kann sie Fachleute beiziehen. Die Bestimmungen des Schätzungs- und Grundpfandgesetzes sind sinngemäss
+anwendbar. *
 Art. 121
 
 Konstituierung, Zwangsenteignung
@@ -1304,11 +1101,9 @@ Konstituierung, Zwangsenteignung
 Durch die Genehmigung der Statuten, des Planes und Kostenvoranschlages ist die Flurgenossenschaft gesetzlich konstituiert.
 2
 
-Die Genehmigung berechtigt die Flurgenossenschaft, die zur
-Ausführung des Unternehmens erforderlichen Grundstücke und
-Rechtsamen auf dem Wege der Zwangsenteignung zu erwerben und die
-beteiligten Grundeigentümer zur Leistung eines verhältnismässigen
-Beitrages anzuhalten.
+Die Genehmigung berechtigt die Flurgenossenschaft, die zur Ausführung des Unternehmens erforderlichen Grundstücke und Rechtsamen auf
+dem Wege der Zwangsenteignung zu erwerben und die beteiligten
+Grundeigentümer zur Leistung eines verhältnismässigen Beitrages anzuhalten.
 Art. 122
 
 Beginn der Arbeiten, Veränderungen und Ergänzungen
@@ -1320,9 +1115,7 @@ durch den Regierungsrat in Angriff genommen werden. Der Beginn ist
 durch die Flurkommission rechtzeitig öffentlich bekannt zu machen.
 2
 
-Wenn sich im Verlaufe der Ausführung des Unternehmens
-Veränderungen oder Ergänzungen als notwendig herausstellen, so wird
-sie der Regierungsrat nach Anhörung der Beteiligten anordnen.
+Wenn sich im Verlaufe der Ausführung des Unternehmens Veränderungen oder Ergänzungen als notwendig herausstellen, so wird sie der Regierungsrat nach Anhörung der Beteiligten anordnen.
 Art. 123
 
 Neueinteilung der Grundstücke
@@ -1330,10 +1123,7 @@ Neueinteilung der Grundstücke
 1
 
 Bei der neuen Einteilung der Grundstücke soll jeder Eigentümer, soweit
-tunlich, für den Wert der abgetretenen Grundstücke den Ersatz in
-Grundstücken in möglichst gleicher Lage und von annähernd gleicher
-Bodengüte und Ertragsfähigkeit erhalten. Auf eine zweckmässige
-Güterzusammenlegung soll in jedem Falle Rücksicht genommen werden.
+tunlich, für den Wert der abgetretenen Grundstücke den Ersatz in Grundstücken in möglichst gleicher Lage und von annähernd gleicher Bodengüte und Ertragsfähigkeit erhalten. Auf eine zweckmässige Güterzusammenlegung soll in jedem Falle Rücksicht genommen werden.
 
 21
 
@@ -1346,8 +1136,7 @@ Entschädigung in Geld
 
 Eine Entschädigung in Geld darf nur stattfinden:
 1.
-zur Ausgleichung kleiner Wertunterschiede zwischen den
-ausgetauschten Grundstücken;
+zur Ausgleichung kleiner Wertunterschiede zwischen den ausgetauschten Grundstücken;
 2.
 wenn kleine Bodenstücke abzutreten sind und es an geeignetem
 Boden zum Ersatz mangelt.
@@ -1360,18 +1149,11 @@ Streitigkeiten unter den Beteiligten
 
 Alle Streitigkeiten, die sich aus dem Unternehmen unter den Beteiligten
 ergeben, werden im Rekurswege durch den Regierungsrat entschieden.
-Diejenigen Mitglieder, welche bei der Ausführung des Unternehmens
-mitgewirkt haben, befinden sich im Ausstand und es ergänzt sich der
-Regierungsrat aus den Mitgliedern des Kantonsrates.
+Diejenigen Mitglieder, welche bei der Ausführung des Unternehmens mitgewirkt haben, befinden sich im Ausstand und es ergänzt sich der Regierungsrat aus den Mitgliedern des Kantonsrates.
 2
 
-Entschädigungen an Dritte haben gemäss
-Gesetzgebung über Zwangsenteignung zu erfolgen.
+Entschädigungen an Dritte haben gemäss der kantonalen Gesetzgebung über Zwangsenteignung zu erfolgen.
 Art. 126
-
-der
-
-kantonalen
 
 Neue Flureinteilung, Öffentliche Beurkundung
 
@@ -1387,22 +1169,18 @@ Kanalisation
 
 1
 
-Bei der Durchführung einer Kanalisation durch eine Gruppe von
-Häusern oder Liegenschaften9) finden Art. 114 bis 126 des vorliegenden
-Gesetzes entsprechende Anwendung.
+Bei der Durchführung einer Kanalisation durch eine Gruppe von Häusern oder Liegenschaften9) finden Art. 114 bis 126 des vorliegenden Gesetzes entsprechende Anwendung.
 2
 
 Bei der Lastenverteilung ist sowohl auf den Wert des Grundbesitzes, als
-auch auf gewerbliche Einrichtungen, welche aus der Kanalisation in
-besonderem Masse Vorteil ziehen, Rücksicht zu nehmen und überhaupt
+auch auf gewerbliche Einrichtungen, welche aus der Kanalisation in besonderem Masse Vorteil ziehen, Rücksicht zu nehmen und überhaupt
 sind hiebei alle in Betracht fallenden Verhältnisse zu würdigen.
 
-9
+9)
 
 22
 
-Korrektur eines redaktionellen Fehlers: Es muss Liegenschaften heissen, nicht
-Liegenschaftsbesitzer
+Korrektur eines redaktionellen Fehlers: Es muss Liegenschaften heissen, nicht Liegenschaftsbesitzer
 
 210.1
 2.4.7. Quellen, Bäche, Flüsse, Wasserrechte
@@ -1437,11 +1215,8 @@ Ableitung in öffentliche Gewässer
 
 1
 
-Der Regierungsrat kann das Einführen von privaten oder öffentlichen
-Abwasserleitungen und Kanalisationen in die öffentlichen Gewässer
-gestatten. Sofern jedoch dadurch Wasserbezugs- und Tränkrechte
-benachteiligt werden sollten, sind diese Nachteile zu vergüten und die
-daherigen Entschädigungen im Nichteinigungsfalle auf dem Enteignungswege festzustellen.
+Der Regierungsrat kann das Einführen von privaten oder öffentlichen Abwasserleitungen und Kanalisationen in die öffentlichen Gewässer gestatten. Sofern jedoch dadurch Wasserbezugs- und Tränkrechte benachteiligt
+werden sollten, sind diese Nachteile zu vergüten und die daherigen Entschädigungen im Nichteinigungsfalle auf dem Enteignungswege festzustellen.
 2.4.8. Jagd und Fischerei
 Art. 131
 
@@ -1449,9 +1224,7 @@ Betreten von Wald, Weide- und Wiesland
 
 1
 
-Das Betreten von Wald, Weide- und Wiesland zum Zwecke der
-Ausübung von Jagd und Fischerei ist gestattet (699). Der verursachte
-Schaden ist zu ersetzen.
+Das Betreten von Wald, Weide- und Wiesland zum Zwecke der Ausübung von Jagd und Fischerei ist gestattet (699). Der verursachte Schaden ist zu ersetzen.
 2
 
 Wiesland an Privatgewässern darf zur Ausübung der Fischerei nur mit
@@ -1472,20 +1245,16 @@ die Besteuerung von Reklametafeln, Affichen und andere der Reklame
 dienenden Aufschriften.
 2
 
-Er ist berechtigt, zum Schutze und zur Erhaltung von Altertümern,
-Naturdenkmälern, Bäumen und seltenen Pflanzen, zur Sicherung der
-Landschafts- und Ortschaftsbilder und Aussichtspunkte vor Verunstaltung
-im Verordnungswege die nötigen Verfügungen zu treffen und Strafbestimmungen aufzustellen.
+Er ist berechtigt, zum Schutze und zur Erhaltung von Altertümern, Naturdenkmälern, Bäumen und seltenen Pflanzen, zur Sicherung der Landschafts- und Ortschaftsbilder und Aussichtspunkte vor Verunstaltung im
+Verordnungswege die nötigen Verfügungen zu treffen und Strafbestimmungen aufzustellen.
 3
 
 Diese Befugnis kann vom Regierungsrate auch auf die Gemeinden
 übertragen werden.
 4
 
-Staat und Gemeinden sind berechtigt, Gegenstände der in Absatz 2
-dieses Artikels aufgezählten Arten auf dem Wege der Zwangsenteignung,
-und besonders auch durch Errichtung einer öffentlich-rechtlichen
-Dienstbarkeit zu schützen und zugänglich zu machen.
+Staat und Gemeinden sind berechtigt, Gegenstände der in Absatz 2 dieses Artikels aufgezählten Arten auf dem Wege der Zwangsenteignung,
+und besonders auch durch Errichtung einer öffentlich-rechtlichen Dienstbarkeit zu schützen und zugänglich zu machen.
 2.4.10. Baurecht und Enteignung
 Art. 133 *
 
@@ -1503,8 +1272,7 @@ Berücksichtigung gezogen werden.
 2
 
 Bei Enteignung von Wasserkräften kann, wo die besondern Umstände
-dies als angezeigt erscheinen lassen, die Entschädigung ganz oder
-teilweise durch Zuweisung von elektrischer Kraft geleistet werden.
+dies als angezeigt erscheinen lassen, die Entschädigung ganz oder teilweise durch Zuweisung von elektrischer Kraft geleistet werden.
 Art. 135 *
 
 24
@@ -1518,13 +1286,10 @@ Anbringen von Bezeichnungstafeln
 
 1
 
-Die Gemeinde- und Ortsgemeindebehörden sind berechtigt, auf
-Privatgrundstücken oder an Privatbauten Tafeln mit Strassennamen,
-Höhenbezeichnungen, Vermessungs-Versicherungspunkte, Angaben
-betreffend Wasser- und Lichtleitungen, sowie öffentliche Beleuchtungsvorrichtungen und dgl. anzubringen, ohne dass dafür Entschädigung
-verlangt werden kann. Billige Wünsche der betreffenden Eigentümer über
-die Art und Weise der Anbringung derartiger Einrichtungen sind tunlichst
-zu berücksichtigen. In Streitfällen entscheidet der Regierungsrat.
+Die Gemeinde- und Ortsgemeindebehörden sind berechtigt, auf Privatgrundstücken oder an Privatbauten Tafeln mit Strassennamen, Höhenbezeichnungen, Vermessungs-Versicherungspunkte, Angaben betreffend
+Wasser- und Lichtleitungen, sowie öffentliche Beleuchtungsvorrichtungen
+und dgl. anzubringen, ohne dass dafür Entschädigung verlangt werden
+kann. Billige Wünsche der betreffenden Eigentümer über die Art und Weise der Anbringung derartiger Einrichtungen sind tunlichst zu berücksichtigen. In Streitfällen entscheidet der Regierungsrat.
 Art. 137
 
 Befugnisse der Gemeinden betreffend Bauten, Strassen,
@@ -1532,18 +1297,15 @@ Anlagen, Bäume, Zierpflanzen und dgl.
 
 1
 
-Die Gemeinden und Ortsgemeinden sind berechtigt, Bestimmungen
-aufzustellen:
+Die Gemeinden und Ortsgemeinden sind berechtigt, Bestimmungen aufzustellen:
 1. * …
 2.
-über die Bedingungen, unter welchen Privatstrassen errichtet
-werden dürfen und unter welchen dieselben von der Gemeinde oder
+über die Bedingungen, unter welchen Privatstrassen errichtet werden dürfen und unter welchen dieselben von der Gemeinde oder
 Ortsgemeinde übernommen werden;
 3.
-über die Anlage von Strassen und Trottoirs, Abzugskanälen,
-Kanalisationen, Beleuchtungs- und Wasserleitungsanlagen und
-Ähnliches, sowie über die Beiträge der Gebäude- und
-Grundeigentümer an die Erstellung und den Unterhalt derselben;
+über die Anlage von Strassen und Trottoirs, Abzugskanälen, Kanalisationen, Beleuchtungs- und Wasserleitungsanlagen und Ähnliches,
+sowie über die Beiträge der Gebäude- und Grundeigentümer an die
+Erstellung und den Unterhalt derselben;
 4.
 über die Erstellung von Güterstrassen und Güterwegen, sowie über
 die Beitragsleistung der Gebäude- und Grundeigentümer an die
@@ -1554,9 +1316,8 @@ erwachsen;
 Strassen und auf öffentlichen Plätzen.
 2
 
-Über die Verteilung der in Ziff. 3 und 4 vorgesehenen Beiträge
-entscheidet im Rekursfalle der Regierungsrat, unter Berücksichtigung der
-in Art. 127 dieses Gesetzes enthaltenen Grundsätze.
+Über die Verteilung der in Ziff. 3 und 4 vorgesehenen Beiträge entscheidet im Rekursfalle der Regierungsrat, unter Berücksichtigung der in
+Art. 127 dieses Gesetzes enthaltenen Grundsätze.
 3
 
 Die auf Grundlage dieses Artikels erlassenen Vorschriften unterliegen
@@ -1578,12 +1339,8 @@ Entschädigung bei veränderten Abstandsgrenzen
 
 1
 
-Wird bei der Wiederherstellung abgetragener oder abgebrannter
-Gebäude in Dörfern der Baugrundeigentümer zu einer veränderten
-Abstandsgrenze verhalten, so dass dadurch die bisherige Baufläche eine
-wesentliche Wertverminderung erleidet, so hat er ein Anrecht auf
-Entschädigung. Die Entschädigung kann auch durch Überlassung von
-hinter dem Grundstück gelegenem Land geleistet werden.
+Wird bei der Wiederherstellung abgetragener oder abgebrannter Gebäude in Dörfern der Baugrundeigentümer zu einer veränderten Abstandsgrenze verhalten, so dass dadurch die bisherige Baufläche eine wesentliche Wertverminderung erleidet, so hat er ein Anrecht auf Entschädigung.
+Die Entschädigung kann auch durch Überlassung von hinter dem Grundstück gelegenem Land geleistet werden.
 2.5. Grundpfandrecht: Zinsfuss, Schatzung, Belastungsgrenze und
 Kündigung
 Art. 141 *
@@ -1688,11 +1445,9 @@ Die Ermächtigung an Geldinstitute und Genossenschaften zur
 Abschliessung solcher Geschäfte wird durch den Regierungsrat erteilt.
 3
 
-Wird verpfändetes Vieh aus der Gemeinde, in deren Protokoll es
-verschrieben ist, in eine andere Gemeinde gebracht, so ist dem
-Betreibungsbeamten der letzteren Gemeinde durch denjenigen der
-erstern hievon Kenntnis zu geben.
-10
+Wird verpfändetes Vieh aus der Gemeinde, in deren Protokoll es ver schrieben ist, in eine andere Gemeinde gebracht, so ist dem Betreibungsbeamten der letzteren Gemeinde durch denjenigen der erstern hievon
+Kenntnis zu geben.
+10)
 
 Vgl. V betreffend die Viehverpfändung vom 24. April 1918 (GDB 213.31)
 27
@@ -1707,8 +1462,7 @@ Kreiseinteilung, untersagte Geschäfte *
 1
 
 Zur Führung und Verwaltung des Grundbuches werden Kreise gebildet.
-Die Kreise werden vom Kantonsrat nach Anhören der Gemeinden
-festgelegt. *
+Die Kreise werden vom Kantonsrat nach Anhören der Gemeinden festgelegt. *
 2
 
 …*
@@ -1719,8 +1473,7 @@ festgelegt. *
 
 4
 
-Den Beamten und Angestellten der Grundbuchverwaltung ist es
-untersagt, Grundstücke zum Kauf oder Verkauf zu vermitteln oder selber
+Den Beamten und Angestellten der Grundbuchverwaltung ist es untersagt, Grundstücke zum Kauf oder Verkauf zu vermitteln oder selber
 gewerbsmässig Liegenschaftsgeschäfte zu tätigen. *
 Art. 164 *
 
@@ -1728,14 +1481,10 @@ Verantwortlichkeit, Kaution
 
 1
 
-Die Beamten und Angestellten der Grundbuchverwaltung sind
-gegenüber dem Kanton für allen Schaden verantwortlich, der durch ihr
-Verschulden in der Grundbuchverwaltung entsteht.
+Die Beamten und Angestellten der Grundbuchverwaltung sind gegenüber dem Kanton für allen Schaden verantwortlich, der durch ihr Verschulden in der Grundbuchverwaltung entsteht.
 2
 
-Sie haben für allseitig treue Pflichterfüllung der Amtspflichten eine
-Kaution zu leisten. Die Art und Höhe der Kaution bestimmt der
-Regierungsrat.
+Sie haben für allseitig treue Pflichterfüllung der Amtspflichten eine Kaution zu leisten. Die Art und Höhe der Kaution bestimmt der Regierungsrat.
 Art. 165
 
 Verordnung betreffend Grundbuchwesen
@@ -1758,9 +1507,7 @@ Art. 167
 
 Nicht eingetragene Grundstücke
 
-Das Gesuch um Eintragung des Eigentums an einem nicht im
-Grundbuch aufgenommenen Grundstücke (662) wird durch den
-Kantonsgerichtspräsidenten beurteilt.
+Das Gesuch um Eintragung des Eigentums an einem nicht im Grundbuch aufgenommenen Grundstücke (662) wird durch den Kantonsgerichtspräsidenten beurteilt.
 28
 
 210.1
@@ -1784,41 +1531,26 @@ Grundpfänder und Grunddienstbarkeiten
 
 1
 
-Bis zum Inkrafttreten des eidgenössischen Zivilgesetzbuches hat in
-jeder Gemeinde die Aufnahme eines Liegenschaftsverzeichnisses zu
-erfolgen. Ebenso ist im Laufe der ersten zehn Jahre im ganzen Kanton
-die
-Bereinigung
-der
-Grundlasten,
-Grundpfänder
-und
-Grunddienstbarkeiten durchzuführen, so dass diese Bereinigung bis zum
-Jahre 1922 zum Abschlusse gelangt.
+Bis zum Inkrafttreten des eidgenössischen Zivilgesetzbuches hat in jeder Gemeinde die Aufnahme eines Liegenschaftsverzeichnisses zu erfolgen. Ebenso ist im Laufe der ersten zehn Jahre im ganzen Kanton die Bereinigung der Grundlasten, Grundpfänder und Grunddienstbarkeiten
+durchzuführen, so dass diese Bereinigung bis zum Jahre 1922 zum Abschlusse gelangt.
 2
 
-Bei Liegenschaftskäufen, welche vor der allgemeinen Dienstbarkeitenbereinigung in der betreffenden Gemeinde stattfinden, hat die
-Feststellung der auf dem bezüglichen Kaufsobjekt ruhenden Grundlasten
-nach dem vorgeschriebenen Verfahren von Fall zu Fall zu geschehen.
+Bei Liegenschaftskäufen, welche vor der allgemeinen Dienstbarkeitenbereinigung in der betreffenden Gemeinde stattfinden, hat die Feststellung der auf dem bezüglichen Kaufsobjekt ruhenden Grundlasten nach
+dem vorgeschriebenen Verfahren von Fall zu Fall zu geschehen.
 Art. 170
 
 Verfahren bei der Grundbuchbereinigung
 
 1
 
-Die Anlage der Grundbücher und die Feststellung der auf den
-Liegenschaften ruhenden Lasten erfolgt von Gemeinde zu Gemeinde und
-zwar nach Anordnung und unter Aufsicht des Regierungsrates. Derselbe
-wählt zu diesem Zweck für eine jede Gemeinde eine Kommission von drei
-Mitgliedern. Wenigstens zwei Mitglieder müssen der betreffenden
-Gemeinde entnommen werden und zwar auf unverbindlichen
-Doppelvorschlag des Einwohnergemeinderates. Für die Kommission
-werden zwei Ersatzmänner bestimmt, von denen wenigstens einer der
-betreffenden Gemeinde angehören muss. Für diese Wahl hat der
-Einwohnergemeinderat ebenfalls einen unverbindlichen Doppelvorschlag
-einzureichen.
+Die Anlage der Grundbücher und die Feststellung der auf den Liegenschaften ruhenden Lasten erfolgt von Gemeinde zu Gemeinde und zwar
+nach Anordnung und unter Aufsicht des Regierungsrates. Derselbe wählt
+zu diesem Zweck für eine jede Gemeinde eine Kommission von drei Mitgliedern. Wenigstens zwei Mitglieder müssen der betreffenden Gemeinde
+entnommen werden und zwar auf unverbindlichen Doppelvorschlag des
+Einwohnergemeinderates. Für die Kommission werden zwei Ersatzmänner bestimmt, von denen wenigstens einer der betreffenden Gemeinde
+angehören muss. Für diese Wahl hat der Einwohnergemeinderat ebenfalls einen unverbindlichen Doppelvorschlag einzureichen.
 
-11
+11)
 
 Vgl. Bereinigungsverordnung vom 6. September 1985 (GDB 213.51)
 29
@@ -1830,10 +1562,8 @@ Grunddienstbarkeitenbereinigung
 
 1
 
-Liegenschaftsverzeichnis und Dienstbarkeitenbereinigung werden
-hergestellt auf Grundlage der Grundbücher, Gültenprotokolle und der
-vorhandenen Vermessungen, sowie von Kauf- und Marchbriefen, Urteilen
-und Schiedssprüchen, Abkommen und den bestehenden Grenzmarchen.
+Liegenschaftsverzeichnis und Dienstbarkeitenbereinigung werden hergestellt auf Grundlage der Grundbücher, Gültenprotokolle und der vorhandenen Vermessungen, sowie von Kauf- und Marchbriefen, Urteilen und
+Schiedssprüchen, Abkommen und den bestehenden Grenzmarchen.
 Art. 172
 
 Aufnahme ins Grundbuch
@@ -1851,12 +1581,9 @@ Anmeldungspflicht
 1
 
 Derjenige, welcher an oder auf der Liegenschaft eines Dritten Rechte
-beansprucht, welche sich weder aus dem Grundbuch, noch aus dem
-Gültenprotokoll ergeben, hat dieselben binnen nützlicher Frist
-zuständigen Ortes anzumelden. Erfolgt eine solche Anmeldung nicht, so
-können diese Rechte später nur dann noch geltend gemacht werden,
-wenn der Berechtigte nachweist, dass diese Anmeldung ohne sein
-Verschulden unterlassen wurde.
+beansprucht, welche sich weder aus dem Grundbuch, noch aus dem Gül tenprotokoll ergeben, hat dieselben binnen nützlicher Frist zuständigen
+Ortes anzumelden. Erfolgt eine solche Anmeldung nicht, so können diese
+Rechte später nur dann noch geltend gemacht werden, wenn der Berechtigte nachweist, dass diese Anmeldung ohne sein Verschulden unterlassen wurde.
 Art. 174 *
 
 Fristen
@@ -1864,26 +1591,15 @@ Fristen
 1
 
 Die fatalen Fristen für alle für die Grundbuchbereinigung notwendigen
-Eingaben an das Grundbuchamt werden vom Grundbuchverwalter
-angesetzt. Derselbe bestimmt auch die Art und Weise der
-Veröffentlichung dieser Fristen.
+Eingaben an das Grundbuchamt werden vom Grundbuchverwalter angesetzt. Derselbe bestimmt auch die Art und Weise der Veröffentlichung dieser Fristen.
 Art. 175 *
 1
 
 Verständigungsversuch, Weisungsschein
 
 Wenn der Eigentümer eines angeblich belasteten Grundstückes ein von
-einem
-Dritten
-behauptetes
-Recht
-bestreitet,
-so
-soll
-die
-Bereinigungskommission der betreffenden Gemeinde zwischen den
-Beteiligten eine Verständigung herbeizuführen suchen. Wird eine solche
-nicht erzielt, so steht dem Ansprecher der Zivilprozessweg offen.
+einem Dritten behauptetes Recht bestreitet, so soll die Bereinigungskommission der betreffenden Gemeinde zwischen den Beteiligten eine Verständigung herbeizuführen suchen. Wird eine solche nicht erzielt, so steht
+dem Ansprecher der Zivilprozessweg offen.
 
 30
 
@@ -1894,32 +1610,17 @@ Planauflage
 
 1
 
-Pläne und die übrigen Bestandteile eines Vermessungswerkes
-bedürfen, um die Eigenschaften von öffentlichen Urkunden mit amtlicher
-Glaubwürdigkeit zu erhalten, der öffentlichen Auflage. Das bezügliche
-Verfahren wird auf dem Verordnungswege geregelt.
+Pläne und die übrigen Bestandteile eines Vermessungswerkes bedürfen,
+um die Eigenschaften von öffentlichen Urkunden mit amtlicher Glaubwürdigkeit zu erhalten, der öffentlichen Auflage. Das bezügliche Verfahren
+wird auf dem Verordnungswege geregelt.
 Art. 177
 
 Ausführungsverordnung
 
 1
 
-Alles
-weitere
-über
-das
-bei
-der
-Aufnahme
-des
-Liegenschaftsverzeichnisses
-und
-bei
-Bereinigung
-der
-Grunddienstbarkeiten zu beobachtende Verfahren, sowie über die
-Gebühren wird durch eine vom Kantonsrate auf Vorlage des
-Regierungsrates zu erlassende Verordnung festgesetzt.
+Alles weitere über das bei der Aufnahme des Liegenschaftsverzeichnisses und bei Bereinigung der Grunddienstbarkeiten zu beobachtende Verfahren, sowie über die Gebühren wird durch eine vom Kantonsrate auf
+Vorlage des Regierungsrates zu erlassende Verordnung festgesetzt.
 3. Ausführungs- und Übergangsbestimmungen
 Art. 178 *
 
@@ -1940,16 +1641,14 @@ Vollziehung einer Auflage
 1
 
 Die Klage auf Vollziehung einer Auflage (59, 273h der Anwendungs- und
-Einführungsbestimmungen) wird von derjenigen Behörde erhoben,
-welche das in Frage kommende öffentliche Interesse zu vertreten hat.
+Einführungsbestimmungen) wird von derjenigen Behörde erhoben, welche das in Frage kommende öffentliche Interesse zu vertreten hat.
 Art. 182 *
 
 …
 
 Art. 183
 
-Inkrafttreten, Aufhebung widersprechender Erlasse,
-Bekanntmachung und Vollziehung
+Inkrafttreten, Aufhebung widersprechender Erlasse, Bekanntmachung und Vollziehung
 
 1
 
@@ -1957,34 +1656,29 @@ Dieses Gesetz tritt mit dem 1. Januar 1912 in Kraft.
 
 2
 
-Alle entgegenstehenden Gesetzes- und Verordnungsbestimmungen
-sind dadurch aufgehoben.
-
-31
-
-210.1
+Alle entgegenstehenden Gesetzes- und Verordnungsbestimmungen sind
+dadurch aufgehoben.
 3
 
 Der Regierungsrat ist mit der Bekanntmachung und Vollziehung dieses
 Gesetzes beauftragt.
+31
+
+210.1
 4
 
 Es liegt ihm ob, dafür zu sorgen, dass die schon vor dem Inkrafttreten
-dieses Gesetzes zu treffenden Wahlen und Anordnungen rechtzeitig
-erfolgen.
+dieses Gesetzes zu treffenden Wahlen und Anordnungen rechtzeitig erfolgen.
 
 32
 
 210.1
 Informationen zum Erlass
-Durch Schlussnahme vom 28. April 1911 hat der Schweizerische
-Bundesrat vorstehendem Einführungsgesetz zum Schweizerischen
-Zivilgesetzbuch die Genehmigung erteilt.
+Durch Schlussnahme vom 28. April 1911 hat der Schweizerische Bundesrat vorstehendem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch die Genehmigung erteilt.
 Ursprüngliche Fundstelle: OGS 1922, 6
 geändert durch:
-- Gesetz betreffend Ergänzung des Einführungsgesetzes zum
-Schweizerischen Zivilgesetzbuchvom 26. April 1914, in Kraft seit 26. April
-1914 (OGS 1922, 36),
+- Gesetz betreffend Ergänzung des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuchvom 26. April 1914, in Kraft seit 26. April 1914
+(OGS 1922, 36),
 - die Ergänzung vom 27. April 1919, in Kraft seit 27. April 1919 (OGS
 1922, 78),
 - die Abänderung vom 24. Mai 1964, in Kraft seit 24. Mai 1964 (OGS
@@ -1996,9 +1690,8 @@ seit 1. Januar 1974 (OGS 1973, 5),
 - das Gesetz über die Jugendhilfe vom 2. Dezember 1973, in Kraft seit 2.
 Dezember 1973 (OGS 1974, 87),
 - die Ausführungsbestimmungen zum Kindes- und Adoptionsrecht vom 6.
-Dezember 1977, in Kraft seit 1. Januar 1978 (OGS 1978, 26); es wird
-zudem festgestellt, dass die Art. 40 bis 43 und 46 bis 54 durch die
-Änderung des ZGB materiell aufgehoben sind,
+Dezember 1977, in Kraft seit 1. Januar 1978 (OGS 1978, 26); es wird zudem festgestellt, dass die Art. 40 bis 43 und 46 bis 54 durch die Änderung
+des ZGB materiell aufgehoben sind,
 - das Gesetz über die öffentliche Beurkundung (Beurkundungsgesetz)
 vom 30. November 1980, in Kraft seit 1. März 1981 (OGS 1980, 59),
 - das Sozialhilfegesetz vom 23. Oktober 1983, in Kraft seit 1. Januar 1985
@@ -2027,17 +1720,18 @@ Grundpfandrecht (Schätzungs- und Grundpfandgesetz) vom 26. Oktober
 - das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
 (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007
 (OGS 2007, 13),
-- die Ausführungsbestimmungen über die Umsetzung der
-Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche
-Anpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar
-2009 (OGS 2008, 98),
-- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1.
-Januar 2011 (OGS 2010, 33 Ziff. I. 7. und OGS 2010, 41),
+- die Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung
+von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS
+2008, 98),
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. I. 7. und OGS 2010, 41),
 - Nachtrag vom 3. Mai 2012, in Kraft seit 1. August 2012 (OGS 2012, 29
 und 43),
 - die Ausführungsbestimmungen zur Ergänzung des Gesetzes über die
-Justizreform (Übergangsrechtliche Anpassung von Erlassen) vom 4.
-Dezember 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 75)
+Justizreform (Übergangsrechtliche Anpassung von Erlassen) vom 4. Dezember 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 75)
+- das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats
+und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23.
+Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015
+(OGS 2014, 52 und 2015, 3)
 
 34
 
@@ -2723,6 +2417,12 @@ Fundstelle
 04.12.2012
 04.12.2012
 04.12.2012
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
 
 01.01.2013
 01.01.2013
@@ -2738,6 +2438,12 @@ Fundstelle
 01.01.2013
 01.01.2013
 01.01.2013
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
 
 Art. 64
 Art. 65
@@ -2749,6 +2455,12 @@ Art. 70
 Art. 76
 Art. 18
 Art. 19
+Art. 89 Abs. 1
+Art. 89 Abs. 3
+Art. 89 Abs. 5
+Art. 89 Abs. 6
+Art. 18 Abs. 1
+Art. 19 Abs. 1
 Art. 89 Abs. 1
 Art. 89 Abs. 3
 Art. 89 Abs. 5
@@ -2768,6 +2480,12 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 OGS 2012, 29
 OGS 2012, 29
@@ -2783,6 +2501,12 @@ OGS 2012, 75
 OGS 2012, 75
 OGS 2012, 75
 OGS 2012, 75
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
+OGS 2014, 52
 
 38
 
@@ -2817,9 +2541,11 @@ Art. 15
 Art. 18
 Art. 18
 Art. 18
+Art. 18 Abs. 1
 Art. 19
 Art. 19
 Art. 19
+Art. 19 Abs. 1
 Art. 19 Abs. 1
 Art. 21 Abs. 1
 Art. 23
@@ -2835,8 +2561,6 @@ Art. 37
 Art. 38
 Art. 40
 Art. 41
-Art. 42
-Art. 43
 
 30.04.1911
 22.09.1996
@@ -2856,10 +2580,12 @@ Art. 43
 08.06.1986
 21.05.2010
 04.12.2012
+04.12.2014
 25.11.2008
 21.05.2010
 04.12.2012
 15.03.2007
+04.12.2014
 15.03.2007
 15.10.1999
 15.10.1999
@@ -2872,8 +2598,6 @@ Art. 43
 25.08.1987
 25.08.1987
 25.08.1987
-15.03.2007
-15.03.2007
 15.03.2007
 15.03.2007
 
@@ -2895,10 +2619,12 @@ Art. 43
 01.01.1989
 01.01.2011
 01.01.2013
+01.03.2015
 01.01.2009
 01.01.2011
 01.01.2013
 01.08.2007
+01.03.2015
 01.08.2007
 01.01.2000
 01.01.2000
@@ -2911,8 +2637,6 @@ Art. 43
 01.01.1988
 01.01.1988
 01.01.1988
-01.08.2007
-01.08.2007
 01.08.2007
 01.08.2007
 
@@ -2934,17 +2658,17 @@ aufgehoben
 totalrevidiert
 totalrevidiert
 totalrevidiert
+geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
 geändert
 geändert
+geändert
 totalrevidiert
 aufgehoben
 totalrevidiert
 totalrevidiert
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2973,10 +2697,12 @@ OGS 1980, 59
 OGS 1986, 117
 OGS 2010, 33
 OGS 2012, 75
+OGS 2014, 52
 OGS 2008, 98
 OGS 2010, 33
 OGS 2012, 75
 OGS 2007, 13
+OGS 2014, 52
 OGS 2007, 13
 OGS 1999, 103
 OGS 1999, 103
@@ -2989,8 +2715,6 @@ OGS 1989, 27
 OGS 1989, 27
 OGS 1989, 27
 OGS 1989, 27
-OGS 2007, 13
-OGS 2007, 13
 OGS 2007, 13
 OGS 2007, 13
 39
@@ -3007,6 +2731,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 42
+Art. 43
 Art. 44
 Art. 45 Abs. 1
 Art. 46
@@ -3046,9 +2772,9 @@ Art. 76
 Art. 77
 Art. 89
 Art. 89 Abs. 1
-Art. 89 Abs. 1
-Art. 89 Abs. 3
 
+15.03.2007
+15.03.2007
 03.05.2012
 06.12.1977
 15.03.2007
@@ -3088,9 +2814,9 @@ Art. 89 Abs. 3
 21.05.2010
 21.05.2010
 08.06.1986
-04.12.2012
-04.12.2012
 
+01.08.2007
+01.08.2007
 01.01.2013
 01.01.1978
 01.08.2007
@@ -3130,22 +2856,22 @@ Art. 89 Abs. 3
 01.01.2011
 01.01.2011
 01.01.1989
-01.01.2013
-01.01.2013
 
 aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 totalrevidiert
 geändert
 aufgehoben
@@ -3171,10 +2897,10 @@ aufgehoben
 totalrevidiert
 totalrevidiert
 totalrevidiert
-geändert
-geändert
 geändert
 
+OGS 2007, 13
+OGS 2007, 13
 OGS 2012, 29
 OGS 1978, 26
 OGS 2007, 13
@@ -3214,8 +2940,6 @@ OGS 2012, 29
 OGS 2010, 33
 OGS 2010, 33
 OGS 1986, 117
-OGS 2012, 75
-OGS 2012, 75
 
 40
 
@@ -3231,7 +2955,13 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 89 Abs. 1
+Art. 89 Abs. 1
+Art. 89 Abs. 3
+Art. 89 Abs. 3
 Art. 89 Abs. 5
+Art. 89 Abs. 5
+Art. 89 Abs. 6
 Art. 89 Abs. 6
 Art. 90
 Art. 96 Abs. 1
@@ -3266,15 +2996,15 @@ Art. 152
 Art. 153
 Art. 154
 Art. 155
-Art. 156
-Art. 157
-Art. 158
-Art. 159
-Art. 160
-Art. 161
 
 04.12.2012
+04.12.2014
 04.12.2012
+04.12.2014
+04.12.2012
+04.12.2014
+04.12.2012
+04.12.2014
 21.05.2010
 15.03.2007
 15.03.2007
@@ -3292,7 +3022,13 @@ Art. 161
 04.06.1972
 
 01.01.2013
+01.03.2015
 01.01.2013
+01.03.2015
+01.01.2013
+01.03.2015
+01.01.2013
+01.03.2015
 01.01.2011
 01.08.2007
 01.08.2007
@@ -3310,7 +3046,13 @@ Art. 161
 04.06.1972
 
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
 totalrevidiert
 geändert
 aufgehoben
@@ -3328,7 +3070,13 @@ aufgehoben
 aufgehoben
 
 OGS 2012, 75
+OGS 2014, 52
 OGS 2012, 75
+OGS 2014, 52
+OGS 2012, 75
+OGS 2014, 52
+OGS 2012, 75
+OGS 2014, 52
 OGS 2010, 33
 OGS 2007, 13
 OGS 2007, 13
@@ -3362,12 +3110,6 @@ OGS 1973, 14
 08.06.1986
 08.06.1986
 08.06.1986
-08.06.1986
-08.06.1986
-08.06.1986
-08.06.1986
-08.06.1986
-08.06.1986
 
 04.06.1972
 04.06.1972
@@ -3386,19 +3128,7 @@ OGS 1973, 14
 01.01.1989
 01.01.1989
 01.01.1989
-01.01.1989
-01.01.1989
-01.01.1989
-01.01.1989
-01.01.1989
-01.01.1989
 
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3419,12 +3149,6 @@ aufgehoben
 
 OGS 1973, 14
 OGS 1973, 14
-OGS 1986, 117
-OGS 1986, 117
-OGS 1986, 117
-OGS 1986, 117
-OGS 1986, 117
-OGS 1986, 117
 OGS 1986, 117
 OGS 1986, 117
 OGS 1986, 117
@@ -3454,6 +3178,12 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 156
+Art. 157
+Art. 158
+Art. 159
+Art. 160
+Art. 161
 Art. 163
 Art. 163
 Art. 163 Abs. 1
@@ -3469,6 +3199,12 @@ Art. 179
 Art. 180
 Art. 182
 
+08.06.1986
+08.06.1986
+08.06.1986
+08.06.1986
+08.06.1986
+08.06.1986
 24.05.1964
 15.03.2007
 15.03.2007
@@ -3484,6 +3220,12 @@ Art. 182
 15.03.2007
 26.10.2006
 
+01.01.1989
+01.01.1989
+01.01.1989
+01.01.1989
+01.01.1989
+01.01.1989
 24.05.1964
 01.08.2007
 01.08.2007
@@ -3499,6 +3241,12 @@ Art. 182
 01.08.2007
 01.01.2007
 
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 totalrevidiert
 Titel geändert
 geändert
@@ -3514,6 +3262,12 @@ aufgehoben
 aufgehoben
 aufgehoben
 
+OGS 1986, 117
+OGS 1986, 117
+OGS 1986, 117
+OGS 1986, 117
+OGS 1986, 117
+OGS 1986, 117
 OGS 1966, 46
 OGS 2007, 13
 OGS 2007, 13
