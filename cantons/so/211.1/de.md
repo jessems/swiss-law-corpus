@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2014-04-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4286/show_as_json"
+version: "2015-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4365/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15678"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches
 
-Vom 04.04.1954 (Stand 01.04.2014)
+Vom 04.04.1954 (Stand 01.03.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -280,7 +280,7 @@ beschliesst:
 
 ###### § 35 C. Verschollenerklärung, Art. 35-38 ZGB\*
 
-<sup>1</sup> Über Gesuche um Verschollenerklärung entscheidet das Amtsgericht.
+<sup>1</sup> Über Gesuche um Verschollenerklärung entscheidet der Amtsgerichtspräsident.\*
 
 <sup>2</sup> Der Amtsgerichtspräsident erlässt die öffentliche Aufforderung, wenn nötig verbunden mit dem Erbenruf.\*
 
@@ -3145,6 +3145,7 @@ GS 79, 186
 | 03.07.2013 | 01.04.2014 | § 250 Abs. 3 | geändert | GS 2013, 28 |
 | 03.07.2013 | 01.04.2014 | § 250 Abs. 6 | aufgehoben | GS 2013, 28 |
 | 03.07.2013 | 01.04.2014 | § 250<sup>bis</sup> | aufgehoben | GS 2013, 28 |
+| 12.11.2014 | 01.03.2015 | § 35 Abs. 1 | geändert | GS 2014, 63 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -3179,6 +3180,7 @@ GS 79, 186
 | § 34 | 16.03.2004 | 01.01.2005 | aufgehoben | - |
 | § 34<sup>bis</sup> | 20.05.1979 | 01.01.1980 | eingefügt | - |
 | § 35 | 07.09.1999 | 01.01.2000 | Sachüberschrift geändert | - |
+| § 35 Abs. 1 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 35 Abs. 2 | 20.05.1979 | 01.01.1980 | geändert | - |
 | § 36 | 07.09.1999 | 01.01.2000 | Sachüberschrift geändert | - |
 | § 36 Abs. 2 | 06.12.1987 | 01.01.1988 | eingefügt | - |
