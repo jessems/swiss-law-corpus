@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Ordinanza del 26 agosto 1998 sul risanamento dei siti inquinati (Ordinanza sui siti contaminati, OSiti)"
 short: "OSiti"
 lang: "it"
-version: "2012-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20120801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20120801-it-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20150301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20150301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul risanamento dei siti inquinati
 814.680
 
 (Ordinanza sui siti contaminati, OSiti)
-del 26 agosto 1998 (Stato 1° agosto 2012)
+del 26 agosto 1998 (Stato 1° marzo 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 32c capoverso 1 secondo periodo e 39 capoverso 1
@@ -569,7 +569,7 @@ d.
 
 le parti di responsabilità causale rispetto al sito contaminato, se chi è tenuto
 al risanamento chiede una decisione sulla ripartizione delle spese (art. 32d
-cpv. 3 LPAmb).
+cpv. 315 LPAmb).
 
 Art. 18
 
@@ -615,7 +615,7 @@ c.
 
 ulteriori oneri e condizioni per la protezione dell’ambiente.
 
-Art. 1915
+Art. 1916
 
 Controllo dei risultati
 
@@ -623,9 +623,11 @@ Chi è tenuto al risanamento deve notificare all’autorità i provvedimenti di 
 L’autorità si pronuncia in merito.
 
 15
+16
 
 8
 
+Ora: cpv. 4
 Nuovo testo giusta il n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento
 dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
 
@@ -651,7 +653,7 @@ progetto di risanamento e ad applicare i provvedimenti di risanamento se, con il
 comportamento, hanno causato l’inquinamento del sito.
 
 Sezione 7: Disposizioni finali
-Art. 2116
+Art. 2117
 
 Esecuzione
 
@@ -659,21 +661,21 @@ Esecuzione
 
 ti alla Confederazione. Alla fine di ogni anno civile comunicano all’UFAM le
 informazioni di cui agli articoli 5 capoverso 3 e 6 e, per i siti risanati, le informazioni
-di cui all’articolo 17.17
+di cui all’articolo 17.18
 1bis L’UFAM valuta le informazioni e informa regolarmente l’opinione pubblica
-sullo stato della gestione dei siti contaminati.18
+sullo stato della gestione dei siti contaminati.19
 2 Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali
 
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
 in tal ambito anche la presente ordinanza. La collaborazione dell’Ufficio federale e
 dei Cantoni è retta dall’articolo 41 capoversi 2 e 4 LPAmb; sono salve le disposizioni legali sull’obbligo di tutela del segreto. Allorché rinunciano a emettere decisioni concernenti provvedimenti di risanamento (art. 23 cpv. 3), le autorità federali
-consultano previamente i Cantoni interessati.19
-
-16
+consultano previamente i Cantoni interessati.20
 
 17
+
 18
 19
+20
 
 Nuovo testo giusta il n. II 16 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
 la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
@@ -694,11 +696,11 @@ Protezione dell’equilibrio ecologico
 3 Le autorità federali stabiliscono la procedura per quanto riguarda la suddivisione
 
 dei siti inquinati (art. 5 cpv. 4), la definizione dell’ordine di priorità (art. 5 cpv. 5) e
-lo stralcio di un’iscrizione nel catasto (art. 6 cpv. 2).20
+lo stralcio di un’iscrizione nel catasto (art. 6 cpv. 2).21
 4 Esse informano regolarmente i Cantoni interessati sul contenuto del catasto (art. 5
 
 e 6). Questi includono nel loro catasto un rinvio ai siti inquinati corrispondenti.
-Art. 2221
+Art. 2222
 Art. 23
 
 Collaborazione con gli interessati
@@ -744,8 +746,8 @@ Direttive
 Nell’elaborazione di direttive per l’applicazione della presente ordinanza, l’Ufficio
 federale collabora con i Cantoni e con le organizzazioni dell’economia interessate.
 
-20
 21
+22
 
 10
 
@@ -757,7 +759,7 @@ semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° 
 
 O sui siti contaminati
 
-Art. 25a22
+Art. 25a23
 
 814.680
 
@@ -766,12 +768,12 @@ Geoinformazione
 L’Ufficio federale stabilisce i modelli di geodati e i modelli di rappresentazione
 minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato
 quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza
-del 21 maggio 200823 sulla geoinformazione.
+del 21 maggio 200824 sulla geoinformazione.
 Art. 26
 
 Modifica del diritto vigente
 
-…24
+…25
 Art. 27
 
 Disposizione transitoria
@@ -783,9 +785,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1998.
 
-22
 23
 24
+25
 
 Introdotto dal n. 11 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore
 dal 1° lug. 2008 (RU 2008 2809).
@@ -798,7 +800,7 @@ Le mod. possono essere consultate alla RU 1998 2261.
 
 Protezione dell’equilibrio ecologico
 
-Allegato 125
+Allegato 126
 (art. 9 e 10)
 
 Valori di concentrazione ai fini della valutazione degli effetti
@@ -831,17 +833,19 @@ il valore di concentrazione più basso di ogni singola sostanza.
 
 è possibile prelevare campioni dell’acqua d’infiltrazione, detti campioni possono
 essere considerati come eluito.
-4 Per la valutazione degli effetti di sostanze facilmente volatili26, l’acqua d’infiltrazione vale come eluito; se il prelievo di campioni dell’acqua d’infiltrazione non è
+4 Per la valutazione degli effetti di sostanze facilmente volatili27, l’acqua d’infiltrazione vale come eluito; se il prelievo di campioni dell’acqua d’infiltrazione non è
 possibile, la concentrazione dell’acqua d’infiltrazione viene calcolata partendo da
 misurazioni delle concentrazioni dell’aria contenuta nei pori del suolo.
 5 Si può rinunciare all’esecuzione di una prova dell’eluito secondo il capoverso 2
 quando il superamento o meno del valore di concentrazione nell’eluito del materiale
 può essere accertato sulla base di altre indicazioni quali la composizione e la provenienza del materiale del sito, somma dei parametri, indagini ecotossicologiche o
 deduzione calcolata sulla base del tenore totale.
+6 L’Ufficio federale emana direttive sul prelievo di campioni, sulla preparazione
 
-25
-
+dell’eluito e sulla sua analisi nonché sulla valutazione degli effetti di sostanze facilmente volatili.
 26
+
+27
 
 12
 
@@ -854,9 +858,6 @@ Indicati nella tabella con *)
 
 O sui siti contaminati
 
-6 L’Ufficio federale emana direttive sul prelievo di campioni, sulla preparazione
-
-dell’eluito e sulla sua analisi nonché sulla valutazione degli effetti di sostanze facilmente volatili.
 Sostanza
 
 Valore di concentrazione
@@ -948,28 +949,35 @@ Idrocarburi alogenati
 Limite di accertamento.
 Valutazione giusta il capoverso 4.
 
+– Triclorometano (cloroformio)*
+– Cloruro di vinile*
+– Clorobenzene
+
+0.04 mg/l
+0.1 µg/l
+0.7 mg/l
 13
 
 814.680
 
 Sostanza
 
+–
+–
+–
+–
+–
+
+1,2-Diclorobenzene
+1,3-Diclorobenzene
+1,4-Diclorobenzene
+1,2,4-Triclorobenzene
+Bifenili policlorurati (PCB)1
+
 Protezione dell’equilibrio ecologico
 
 Valore di concentrazione
 
-– Triclorometano (cloroformio)*
-– Cloruro di vinile*
-– Clorobenzene
-– 1,2-Diclorobenzene
-– 1,3-Diclorobenzene
-– 1,4-Diclorobenzene
-– 1,2,4-Triclorobenzene
-– Bifenili policlorurati (PCB)1
-
-0.04 mg/l
-0.1 µg/l
-0.7 mg/l
 3 mg/l
 3 mg/l
 0.01 mg/l
@@ -1070,7 +1078,7 @@ nei pori del suolo dei siti inquinati
 di concentrazione riportati nella tabella seguente. Se provoca emissioni per le quali
 non sono stati definiti valori di concentrazione, segnatamente odori o polveri, un sito
 deve essere risanato se le emissioni possono portare a immissioni eccessive ai sensi
-dell’ordinanza del 16 dicembre 198527 contro l’inquinamento atmosferico.
+dell’ordinanza del 16 dicembre 198528 contro l’inquinamento atmosferico.
 2 Per il prelievo di campioni e per l’esecuzione delle analisi dell’aria contenuta nei
 pori del suolo valgono le seguenti esigenze:
 
@@ -1111,12 +1119,16 @@ Composti organici
 Benzina (esente da composti aromatici)
 Benzina leggera (tenore di composti aromatici 0–10vol.%)
 Metano
-
-27
+Idrocarburi alogenati
+– Clorobenzene
+– 1,1-Dicloroetano
+28
 
 500 ml/m3
 500 ml/m3
 10 000 ml/m3
+10 ml/m3
+100 ml/m3
 
 RS 814.318.142.1
 
@@ -1126,28 +1138,36 @@ RS 814.318.142.1
 
 Sostanza
 
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+1,2-Dicloroetano (EDC)
+1,1-Dicloroetilene
+1,2-Dicloroetilene
+Diclorometano
+1,2-Dicloropropano
+1,1,2,2-Tetracloroetano
+Tetracloroetilene (Per)
+Tetraclorometano
+1,1,1-Tricloroetano
+Tricloroetilene (Tri)
+Triclorometano
+Cloruro di vinile
+
 Protezione dell’equilibrio ecologico
 
 Valore di concentrazione
 
-Idrocarburi alogenati
-– Clorobenzene
-– 1,1-Dicloroetano
-– 1,2-Dicloroetano (EDC)
-– 1,1-Dicloroetilene
-– 1,2-Dicloroetilene
-– Diclorometano
-– 1,2-Dicloropropano
-– 1,1,2,2-Tetracloroetano
-– Tetracloroetilene (Per)
-– Tetraclorometano
-– 1,1,1-Tricloroetano
-– Tricloroetilene (Tri)
-– Triclorometano
-– Cloruro di vinile
-
-10 ml/m3
-100 ml/m3
 5 ml/m3
 2 ml/m3
 200 ml/m3
@@ -1185,7 +1205,7 @@ Idrocarburi policiclici aromatici (PAK)
 
 O sui siti contaminati
 
-Allegato 328
+Allegato 329
 (art. 12 cpv. 1)
 
 Valori di concentrazione per valutare la necessità
@@ -1226,68 +1246,73 @@ Benzo(a)pirene
 fluorantene, pirene, benz[a]antracene, crisene, benzo[a]pirene, benzo[b]fluorantene,
 benzo[k]fluorantene, dibenz[a,h]antracene, benzo[g,h,i]perilene, indeno[1,2,3-c,d]pirene
 
-28
-
-Introdotto dal n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento dei siti
-contaminati (RU 2008 4771). Aggiornato dal n. II dell’O del 9 mag. 2012, in vigore dal
-1° ago. 2012 (RU 2012 2905).
-
-17
-
-814.680
-
 2
-
-Protezione dell’equilibrio ecologico
 
 Siti in orti e giardini privati, in parchi giochi e altre aree
 su cui i bambini giocano regolarmente
 
 Sostanze
 
-Valore di concentrazione
-
 Inorganiche
 Antimonio
-Arsenico
-Piombo
-Cadmio
-Cromo (VI)
-Rame
-Nichel
-Mercurio
 Argento
-Zinco
+Arsenico
+Cadmio
+29
+
+Valore di concentrazione
 
 50 mg Sb/kg
-50 mg As/kg
-1000 mg Pb/kg
-20 mg Cd/kg
-100 mg CrVI/kg
-1000 mg Cu/kg
-1000 mg Ni/kg
-5 mg Hg/kg
 500 mg Ag/kg
+50 mg As/kg
+20 mg Cd/kg
+
+Introdotto dal n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento dei siti
+contaminati (RU 2008 4771). Aggiornato dal n. II dell’O del 9 mag. 2012 (RU 2012
+2905) e dal n. I dell’O del 14 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 317).
+
+17
+
+814.680
+
+Sostanze
+
+Protezione dell’equilibrio ecologico
+
+Valore di concentrazione
+
+Cromo (VI)
+Mercurio
+Nichel
+Piombo
+Rame
+Zinco
+
+100 mg CrVI/kg
+2 mg Hg/kg
+1000 mg Ni/kg
+1000 mg Pb/kg
+1000 mg Cu/kg
 2000 mg Zn/kg
 
 Organiche
-Idrocarburi clorurati volatili (VCHC)*
-Bifenili policlorurati (PCB)**
-Idrocarburi alifatici da C5 fino a C10***
-Idrocarburi alifatici C11–C40
-Idrocarburi monociclici aromatici (BTEX)****
 Benzene
-Idrocarburi policiclici aromatici (PAH)*****
 Benzo(a)pirene
+Bifenili policlorurati (PCB)**
+Idrocarburi alifatici C11–C40
+Idrocarburi alifatici da C5 fino a C10***
+Idrocarburi clorurati volatili (VCHC)*
+Idrocarburi monociclici aromatici (BTEX)****
+Idrocarburi policiclici aromatici (PAH)*****
 
 1 mg/kg
-1 mg/kg
-5 mg/kg
-500 mg/kg
-500 mg/kg
-1 mg/kg
-100 mg/kg
 10 mg/kg
+1 mg/kg
+500 mg/kg
+5 mg/kg
+1 mg/kg
+500 mg/kg
+100 mg/kg
 
 7 VCHC: Diclorometano, triclorometano, tetraclorometano, cis-1,2-dicloroetilene,
 1,1,1-tricloroetano, tricloroetilene (Tri), tetracloroetilene (Per)
