@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "721.54"
 title: "Gesetz über öffentliche Beschaffungen"
 lang: "de"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/78447/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/78449/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15742"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 721.54
 Gesetz über öffentliche Beschaffungen
 (Submissionsgesetz)
-Vom 22. September 1996 (Stand 1. Mai 2013)
+Vom 22. September 1996 (Stand 1. März 2015)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 71 der Kantonsverfassung vom 8. Juni 1986, in Ausführung des GATT-Übereinkommens vom 15. April 1994 über das öffentliche
@@ -36,8 +36,7 @@ Unternehmungen und Organisationen, die in den Bereichen der
 Wasser-, der Energie- und der Verkehrsversorgung sowie der Telekommunikation tätig sind, soweit diese völkerrechtlichen Verträgen
 oder interkantonalen Vereinbarungen unterstehen;
 d)
-andere öffentliche und private Organisationen für Objekte und Aufträge, an welche die öffentliche Hand Beiträge ausrichtet, die
-zusammen mehr als die Hälfte der anrechenbaren Kosten betragen.
+andere öffentliche und private Organisationen für Objekte und Aufträge, an welche die öffentliche Hand Beiträge ausrichtet, die zusammen mehr als die Hälfte der anrechenbaren Kosten betragen.
 § 2*
 
 …
@@ -119,11 +118,11 @@ Mann und Frau, insbesondere hinsichtlich Lohn, gleich behandeln.
 BGS 125.12.
 
 721.54
+2
+
 Die Auftraggeberin ist berechtigt, die Einhaltung der Bestimmungen über
 Arbeitsschutz und Arbeitsbedingungen sowie die Gleichbehandlung von
 Mann und Frau zu kontrollieren oder kontrollieren zu lassen.
-2
-
 § 10
 Eignung
 1
@@ -180,6 +179,8 @@ Auftraggeberinnen nach § 1 lit. b können in rechtsetzenden Reglementen tiefere
 3
 
 721.54
+2
+
 Der Regierungsrat kann durch Verordnung die Anwendung des offenen
 oder des selektiven Verfahrens für Objekte und Leistungen vorschreiben,
 an welche der Kanton Beiträge ausrichtet, die mehr als die Hälfte der anrechenbaren Kosten betragen.
@@ -189,11 +190,9 @@ von 10’070’000 Franken, so dürfen einzelne Bauaufträge nur soweit in einem
 werden, als ihr Wert zusammengerechnet einen bestimmten Teil des Gesamtwertes des Bauwerks nicht übersteigt, der Regierungsrat legt den
 massgebenden Teil des Gesamtwertes durch Verordnung fest.
 4
-Ein Bauwerk ist das Ergebnis der Gesamtheit von Hoch- und Tiefbauarbei ten nach § 4 Absatz 1 Buchstabe c.
+Ein Bauwerk ist das Ergebnis der Gesamtheit von Hoch- und Tiefbauarbeiten nach § 4 Absatz 1 Buchstabe c.
 5
 Der Regierungsrat kann die Schwellenwerte nach Absatz 1 durch Verordnung verändern.
-2
-
 § 14* b) Einladungsverfahren
 1
 Der Auftrag wird im Einladungsverfahren vergeben, wenn sein Gesamtwert (Schwellenwert) folgenden Betrag erreicht:
@@ -259,8 +258,8 @@ befristeten Gelegenheit zu einem Preis beschaffen, der erheblich unter den übli
 2.2. Ausschreibung
 § 16
 1
-Wird ein Auftrag im offenen oder im selektiven Verfahren vergeben,
-wird er im kantonalen Amtsblatt ausgeschrieben.
+Wird ein Auftrag im offenen oder im selektiven Verfahren vergeben, wird
+er im kantonalen Amtsblatt ausgeschrieben.
 2
 Aufträge, die für einen bestimmten Zeitraum geplant sind, können gesamthaft ausgeschrieben werden.
 3
@@ -284,6 +283,8 @@ Antrag auf Teilnahme einreichen.
 5
 
 721.54
+2
+
 Die Auftraggeberin bestimmt aufgrund der Eignung diejenigen Anbieter
 und Anbieterinnen, die ein Angebot einreichen können. Sie kann die Zahl
 der zur Angebotsabgabe einzuladenden Anbieter und Anbieterinnen beschränken, wenn die Vergabe sonst nicht wirtschaftlich abgewickelt werden kann.
@@ -291,8 +292,6 @@ der zur Angebotsabgabe einzuladenden Anbieter und Anbieterinnen beschränken, we
 Führt die Auftraggeberin ein Verzeichnis über geeignete Anbieter und
 Anbieterinnen, kann sie neben der Ausschreibung aus diesem Verzeichnis
 diejenigen Anbieter und Anbieterinnen auswählen, die sie zur Angebotsabgabe einlädt.
-2
-
 § 19
 c) Einladungsverfahren
 1
@@ -306,13 +305,12 @@ Im freihändigen Verfahren lädt die Auftraggeberin direkt zur Angebotsabgabe ei
 § 21
 Form
 1
-Der Anbieter oder die Anbieterin reicht das Angebot oder den Antrag
-auf Teilnahme schriftlich, vollständig und fristgerecht ein.
+Der Anbieter oder die Anbieterin reicht das Angebot oder den Antrag auf
+Teilnahme schriftlich, vollständig und fristgerecht ein.
 § 22
 Vergütung
 1
-Die Ausarbeitung der Angebote wird nicht vergütet. Vorbehalten sind
-abweichende Bestimmungen im Rahmen der Ausschreibung.
+Die Ausarbeitung der Angebote wird nicht vergütet. Vorbehalten sind abweichende Bestimmungen im Rahmen der Ausschreibung.
 
 2.4. Öffnung, Prüfung und Zuschlag
 § 23
@@ -425,7 +423,7 @@ Ist eine Beschwerde ohne aufschiebende Wirkung hängig, teilt die Auftraggeberin
 § 30
 Verfügung
 1
-Gegen Verfügungen der Auftraggeberin kann Beschwerde bei der Beschwerdeinstanz erhoben werden. Diese entscheidet endgültig.
+Gegen Verfügungen der Auftraggeberin kann unter Vorbehalt von Absatz 3 Beschwerde bei der Beschwerdeinstanz erhoben werden. Diese entscheidet endgültig.*
 2
 Verfügungen der Auftraggeberin sind:
 a)*
@@ -439,6 +437,9 @@ Ausschluss vom Vergabeverfahren;
 e)
 Aufnahme oder Nichtaufnahme des Anbieters oder der Anbieterin
 in ein Verzeichnis nach § 10 sowie Streichung aus dem Verzeichnis.
+3
+Bei Beschaffungen, deren Gesamtwert den Schwellenwert für das Einladungsverfahren nach § 14 Absatz 1 nicht erreicht, kann nicht Beschwerde
+erhoben werden.*
 § 31
 Beschwerdeinstanz
 1
@@ -463,28 +464,27 @@ Rechtsverletzungen; Überschreitung und Missbrauch des Ermessens
 gelten als Rechtsverletzung.
 2
 Unangemessenheit kann nicht gerügt werden.
+8
+
+721.54
 § 34
 Aufschiebende Wirkung
 1
 Die Beschwerde hat keine aufschiebende Wirkung.
-
-8
-
-721.54
+2
 Der Präsident der Beschwerdeinstanz oder der Instruktionsrichter kann
 der Beschwerde von Amtes wegen oder auf Antrag die aufschiebende Wirkung erteilen, wenn die Beschwerde als ausreichend begründet erscheint
 und keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
 3
 Wird der Beschwerde die aufschiebende Wirkung auf Antrag erteilt, kann
 die Beschwerdeinstanz den Beschwerdeführer oder die Beschwerdeführerin zur Leistung von Sicherheit für sämtliche Gerichtskosten und, auf Antrag, für die Parteikosten verpflichten. Wird die Sicherheit nicht fristgerecht geleistet, fällt die aufschiebende Wirkung dahin.
-2
-
 § 35
 Neue Verfügung
 1
 Die Auftraggeberin kann die angefochtene Verfügung in Wiedererwägung ziehen.
 2
-Sie eröffnet eine neue Verfügung unverzüglich der beschwerdeführenden Partei und der Beschwerdeinstanz.
+Sie eröffnet eine neue Verfügung unverzüglich der beschwerdeführenden
+Partei und der Beschwerdeinstanz.
 3
 Die Beschwerdeinstanz setzt die Behandlung der Beschwerde fort, soweit
 diese durch die neue Verfügung nicht gegenstandslos geworden ist.
@@ -501,7 +501,7 @@ Ergänzendes Recht
 1
 Im Beschwerdeverfahren gelten keine Gerichtsferien.
 2
-Im übrigen richtet sich der Rechtsschutz nach dem Gesetz über die Verwaltungsrechtspflege.1)
+Im übrigen richtet sich der Rechtsschutz nach dem Gesetz über die Ver waltungsrechtspflege.1)
 
 4. Schadenersatz
 § 38
@@ -594,6 +594,8 @@ Beschluss
 03.09.2003
 03.09.2003
 12.12.2012
+12.11.2014
+12.11.2014
 
 Inkrafttreten
 01.05.2004
@@ -609,6 +611,8 @@ Inkrafttreten
 01.05.2004
 01.05.2004
 01.05.2013
+01.03.2015
+01.03.2015
 
 Element
 § 1 Abs. 1, a)
@@ -624,6 +628,8 @@ Element
 § 30 Abs. 2, a)
 § 43bis
 § 31 Abs. 1
+§ 30 Abs. 1
+§ 30 Abs. 3
 
 Änderung
 geändert
@@ -639,9 +645,13 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2012, 84
+GS 2014, 63
+GS 2014, 63
 
 11
 
@@ -658,7 +668,9 @@ Element
 § 14
 § 16 Abs. 4
 § 26 Abs. 2, m)
+§ 30 Abs. 1
 § 30 Abs. 2, a)
+§ 30 Abs. 3
 § 31 Abs. 1
 § 43bis
 
@@ -675,7 +687,9 @@ Beschluss
 03.09.2003
 03.09.2003
 03.09.2003
+12.11.2014
 03.09.2003
+12.11.2014
 12.12.2012
 03.09.2003
 
@@ -690,7 +704,9 @@ Inkrafttreten
 01.05.2004
 01.05.2004
 01.05.2004
+01.03.2015
 01.05.2004
+01.03.2015
 01.05.2013
 01.05.2004
 
@@ -708,7 +724,11 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
 
 GS Fundstelle
+GS 2014, 63
+GS 2014, 63
 GS 2012, 84
 -
