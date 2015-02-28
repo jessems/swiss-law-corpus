@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "721.54"
 title: "Gesetz über öffentliche Beschaffungen"
 lang: "de"
-version: "2013-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/721.54/versions/4165/show_as_json"
+version: "2015-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/721.54/versions/4368/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15742"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über öffentliche Beschaffungen
 
 (Submissionsgesetz)
 
-Vom 22.09.1996 (Stand 01.05.2013)
+Vom 22.09.1996 (Stand 01.03.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -287,7 +287,7 @@ beschliesst:
 
 ###### § 30 Verfügung
 
-<sup>1</sup> Gegen Verfügungen der Auftraggeberin kann Beschwerde bei der Beschwerdeinstanz erhoben werden. Diese entscheidet endgültig.
+<sup>1</sup> Gegen Verfügungen der Auftraggeberin kann unter Vorbehalt von Absatz 3 Beschwerde bei der Beschwerdeinstanz erhoben werden. Diese entscheidet endgültig.\*
 
 <sup>2</sup> Verfügungen der Auftraggeberin sind:
 
@@ -296,6 +296,8 @@ beschliesst:
 - c) Auswahl der Teilnehmer und Teilnehmerinnen im selektiven Verfahren;
 - d) Ausschluss vom Vergabeverfahren;
 - e) Aufnahme oder Nichtaufnahme des Anbieters oder der Anbieterin in ein Verzeichnis nach § 10 sowie Streichung aus dem Verzeichnis.
+
+<sup>3</sup> Bei Beschaffungen, deren Gesamtwert den Schwellenwert für das Einladungsverfahren nach § 14 Absatz 1 nicht erreicht, kann nicht Beschwerde erhoben werden.\*
 
 ###### § 31 Beschwerdeinstanz
 
@@ -417,6 +419,8 @@ GS 93, 1110
 | 03.09.2003 | 01.05.2004 | § 30 Abs. 2, a) | geändert | - |
 | 03.09.2003 | 01.05.2004 | § 43<sup>bis</sup> | eingefügt | - |
 | 12.12.2012 | 01.05.2013 | § 31 Abs. 1 | geändert | GS 2012, 84 |
+| 12.11.2014 | 01.03.2015 | § 30 Abs. 1 | geändert | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 30 Abs. 3 | eingefügt | GS 2014, 63 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -433,7 +437,9 @@ GS 93, 1110
 | § 14 | 03.09.2003 | 01.05.2004 | totalrevidiert | - |
 | § 16 Abs. 4 | 03.09.2003 | 01.05.2004 | eingefügt | - |
 | § 26 Abs. 2, m) | 03.09.2003 | 01.05.2004 | eingefügt | - |
+| § 30 Abs. 1 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 30 Abs. 2, a) | 03.09.2003 | 01.05.2004 | geändert | - |
+| § 30 Abs. 3 | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
 | § 31 Abs. 1 | 12.12.2012 | 01.05.2013 | geändert | GS 2012, 84 |
 | § 43<sup>bis</sup> | 03.09.2003 | 01.05.2004 | eingefügt | - |
 
