@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.465"
 title: "Verordnung über das Naturschutzgebiet «Ermitage-Chilchholz», Arlesheim"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/17611/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/248765/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4064"
 format: "pdf"
 ---
@@ -16,20 +16,23 @@ format: "pdf"
 Verordnung
 über das Naturschutzgebiet «Ermitage-Chilchholz»,
 Arlesheim
-Vom 31. Oktober 2006 (Stand 1. Januar 2007)
-
+Vom 31. Oktober 2006 (Stand 1. März 2015)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
 beschliesst:
 § 1
 Schutzgebiet
 1
-Das Naturschutzgebiet «Ermitage-Chilchholz», Arlesheim, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht
-aus den Parzellen Nr. 68, 69, 407, 410, 1165 - 1167, 1177, 1183 - 1185, 1192 1194, 1196, 1197, 1211,1212 und 4254 sowie Teilflächen der Parzellen Nr. 67,
-411, 412, 416, 1200, 1201 und 1226, alle im Grundbuch Arlesheim.
+Das Naturschutzgebiet «Ermitage-Chilchholz», Gemeinde Arlesheim, durch
+Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar
+der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen,
+besteht aus den Parzellen Nr. 67 (Teilfläche), 68, 69, 407, 410, 411 (Teilfläche), 412 (Teilfläche), 416 (Teilfläche),1165 - 1167, 1177, 1183 - 1185, 1192 1194, 1196, 1197, 1200 (Teilfläche), 1201 (Teilfläche), 1211 - 1213, 1215,
+1217, 1218 (Teilfläche) 1226 (Teilfläche), 1246 (Teilfläche), 1247 (Teilfläche),
+1248, 1285 und 4254, alle im Grundbuch Arlesheim. *
 2
-Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, welcher bei der kantonalen Naturschutzfachstelle eingesehen werden kann. Die
-Gesamtfläche des Naturschutzgebietes beträgt neu 242,18 ha.
+Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher
+auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann.
+Die Gesamtfläche des Naturschutzgebiets beträgt 301,23 ha. *
 § 2
 Schutzziele
 1
@@ -44,11 +47,7 @@ Feuchtwiesen mit ihren charakteristischen Lebensgemeinschaften;
 d.
 Erhaltung und Förderung von standortgemässen Waldgesellschaften mit
 ihren typischen Faunen und Floren;
-e.
-Erhaltung und Förderung strukturreicher, stufig aufgebauter und extensiv
-genutzter Waldbestände;
-f.
-Erhaltung und Förderung des Alt- und Totholz-Anteils;
+
 1) SGS 790, GS 31.59
 
 * Änderungstabellen am Schluss des Erlasses
@@ -59,14 +58,18 @@ GS 35.1016
 
 790.465
 
-g.
+e.
 
+Erhaltung und Förderung strukturreicher, stufig aufgebauter und extensiv
+genutzter Waldbestände;
+Erhaltung und Förderung des Alt- und Totholz-Anteils;
 Erhaltung und Förderung unerschlossener und ungenutzter Waldgebiete
 als Lebensraum für störungsempfindliche sowie für Alt- und Totholz bewohnende Arten;
 Erhaltung und Förderung von lichten Wäldern mit offener Waldstruktur als
-Lebensräume für Licht und Wärme liebende Tier- und Pflanzenarten, insbesondere für Reptilien, Schmetterlinge, Eichen und andere Lichtbaumarten, insbesondere Schneeballblättriger Ahorn, Speierling und Wildbirne;
+Lebensräume für Licht und Wärme liebende Tier- und Pflanzenarten, insbesondere für Reptilien, Schmetterlinge und Lichtbaumarten;
 Förderung und Erhaltung der Felsstandorte mit ihren charakteristischen
 Lebensgemeinschaften;
+Erhaltung und Förderung des Steinbruchareals als Amphibien- und Reptilienlebensraum;
 Erhaltung der kleinräumig gegliederten Wald-Offenland-Verteilung und
 Förderung von naturnahen, stufig aufgebauten Waldrändern;
 Erhaltung und Förderung der Weiher mit ihren charakteristischen Lebensgemeinschaften als Wasservogel-Brutplatz, Amphibien-Laichgewässer
@@ -74,24 +77,22 @@ sowie als Ringelnatter-Lebensraum;
 Erhaltung und Förderung der Fliessgewässer in naturnahem Zustand;
 Förderung des Hangriedes «Wetzstapfel»;
 Erhaltung und Förderung der seltenen und der geschützten Tier- und
-Pflanzenarten, insbesondere Mittelspecht, Hohltaube, Feuersalamander,
-Geburtshelferkörte, Heideschnecke, Grosse Turmschnecke sowie Orchideen, Türkenbundlilie, Blaustern, Märzenglöckchen und Knollige Spierstaude;
+Pflanzenarten;
 Erhaltung und Förderung von Elementen der traditionellen Kulturlandschaft wie hochstämmige Obstbäume, Trockenmauern und die traditionelle Rebflora;
 Erhaltung der geologischen Naturobjekte.
 
-h.
-
+f.
+g.
+h. *
 i.
-j.
-k.
-
-l.
-m.
-n.
-
-o.
-
-p.
+j. *
+k. *
+l. *
+m. *
+n. *
+o. *
+p. *
+q. *
 
 § 3
 Schutzmassnahmen
@@ -107,8 +108,6 @@ nicht vorgesehen sind;
 b.
 Freizeitaktivitäten mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächigen Störungen oder Schädigungen von
 Standorten geschützter Arten, oder solche, die gebietsspezifische Naturwerte gefährden;
-c.
-Durchführen von nicht bewilligten Veranstaltungen;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.1016
@@ -117,9 +116,11 @@ GS 35.1016
 
 790.465
 
+c.
 d.
 e.
 
+Durchführen von nicht bewilligten Veranstaltungen;
 Campieren oder Modellfliegen;
 Lagern in Gruppen oder Entfachen von Feuer ausserhalb der bezeichneten Feuerstellen gemäss Konzept Natur, Erholung und Sport;
 f.
@@ -151,7 +152,8 @@ Nutzung der Gewässer als Fischaufzuchtgewässer.
 Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Parkpflegekonzept, Pflege- und Nutzungsplan sowie Nutz- und Schutzkonzept für das
 Waldnaturschutzgebiet.
 4
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 5
 Nutzung und Unterhalt der Gebäude im bisherigen Rahmen sowie die Rechte
 der Grundeigentümer bezüglich Eigengebrauch bleiben gewährleistet.
@@ -180,14 +182,17 @@ Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder,
 wenn mehrere Einwohnergemeinden betroffen sind, das Forstamt beider Basel
 zuständig. Für Veranstaltungen im Offenland erteilt der Gemeinderat die Bewilligung im Einverständnis mit der kantonalen Naturschutzfachstelle.
 3
-Das «Konzept Natur, Erholung und Sport» vom Oktober 2006 bildet die
-rechtsverbindliche Grundlage für die Massnahmen zur Lenkung der Freizeitund Erholungsnutzung innerhalb des Perimeters des Naturschutzgebietes;
-ausserhalb hat es empfehlenden Charakter.
+Der Pflege- und Nutzungsplan vom 27. Mai 1999, das Nutz- und Schutzkonzept für das Waldreservat vom 27. September 2002 mit dazugehöriger Abgeltungsberechnung vom 20. März 2003 sowie das Nutz- und Schutzkonzept für
+die Wald-Naturschutzgebiete «Reichenstein, Gspänig» vom 31. Januar 2014,
+mit dazugehöriger Abgeltungsberechnung, bilden die Grundlage für Nutzung,
+Pflege und Unterhalt des geschützten Gebietes. Für den Wald sind die Schutzziele nach 25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit
+den betroffenen Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu zu ermitteln und für die nächste Periode zu entrichten. Für die 3 Altholzinseln in den Gebieten «Burg Reichenstein», «Gspänig»
+und «Steinbruch Arlesheim» gelten die Schutzziele mindestens 50 Jahre. *
 § 5
 Aufsicht, Pflege und Unterhalt
 1
 Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem
-Forstamt beider Basel, dem Landwirtschaftlichen Zentrum und den Grundeigentümern für die Betreuung und Pflege des Naturschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes vom 20.November 1991 1) über den Natur- und Landschaftsschutz.
+Forstamt beider Basel, dem Landwirtschaftlichen Zentrum und den Grundeigentümern für die Betreuung und Pflege des Naturschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes vom 20.November 1991 2) über den Natur- und Landschaftsschutz.
 2
 Im Waldareal erfolgen Pflege und Aufsicht durch die Forstbetriebsgemeinschaft Arlesheim - Münchenstein. In gegenseitigem Einverständnis können
 Pflege und Aufsicht auch geeigneten Dritten übertragen werden.
@@ -195,13 +200,8 @@ Pflege und Aufsicht auch geeigneten Dritten übertragen werden.
 Der Pflege- und Nutzungsplan vom 27. Mai 1999 und das Nutz- und Schutzkonzept für das Waldreservat vom 27. September 2002 mit dazugehöriger Abgeltungsberechnung vom 20. März 2003 bilden die Grundlage für Nutzung,
 Pflege und Unterhalt des geschützten Gebietes. Für den Wald sind die Schutzziele nach 25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit
 den betroffenen Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu zu ermitteln und für die nächste Periode zu entrichten.
-4
-In der zum Landschaftsgarten zählenden Teilfläche des Naturschutzgebietes
-bleiben unter Beachtung der Naturschutzziele die denkmalpflegerischen Gesichtspunkte massgebend, insbesondere für den Wegunterhalt, die Weggestaltung, die Gestaltung der wegbegleitenden Bereiche sowie für die Pflege und
-Gestaltung der Uferbereiche der Weiher. Für den Wegunterhalt ist die Gemeinde zuständig.
-5
-Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
-1) SGS 790, GS 31.59
+
+2) SGS 790, GS 31.59
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -211,13 +211,20 @@ GS 35.1016
 
 790.465
 
+In der zum Landschaftsgarten zählenden Teilfläche des Naturschutzgebietes
+bleiben unter Beachtung der Naturschutzziele die denkmalpflegerischen Gesichtspunkte massgebend, insbesondere für den Wegunterhalt, die Weggestaltung, die Gestaltung der wegbegleitenden Bereiche sowie für die Pflege und
+Gestaltung der Uferbereiche der Weiher. Für den Wegunterhalt ist die Gemeinde zuständig.
+5
+Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+4
+
 § 6
 Haftung
 1
 Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
 sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
 2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn ver ursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
 § 7
 Waldareal
 1
@@ -238,19 +245,30 @@ verjüngt werden können.
 Übertretungen
 1
 Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
-2
-Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.1016
+
+6
+
+790.465
+
+Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
+Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
 Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
+2
+
 § 10
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 14. September 1999 1) über das Naturschutzgebiet «Ermitage», Arlesheim, wird aufgehoben.
+Die Verordnung vom 14. September 1999 3) über das Naturschutzgebiet «Ermitage», Arlesheim, wird aufgehoben.
 § 11
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-1) GS 33.777
+3) GS 33.777
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -258,7 +276,7 @@ GS 35.1016
 
 790.465
 
-6
+7
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -281,13 +299,133 @@ Erstfassung
 
 GS 35.1016
 
+03.02.2015
+
+01.03.2015
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2015.007
+
+03.02.2015
+
+01.03.2015
+
+§ 1 Abs. 2
+
+geändert
+
+GS 2015.007
+
+03.02.2015
+
+01.03.2015
+
+§ 2 Abs. 1, Bst. h.
+
+geändert
+
+GS 2015.007
+
+03.02.2015
+
+01.03.2015
+
+§ 2 Abs. 1, Bst. j.
+
+geändert
+
+GS 2015.007
+
+03.02.2015
+
+01.03.2015
+
+§ 2 Abs. 1, Bst. k.
+
+geändert
+
+GS 2015.007
+
+03.02.2015
+
+01.03.2015
+
+§ 2 Abs. 1, Bst. l.
+
+geändert
+
+GS 2015.007
+
+03.02.2015
+
+01.03.2015
+
+§ 2 Abs. 1, Bst. m.
+
+geändert
+
+GS 2015.007
+
+03.02.2015
+
+01.03.2015
+
+§ 2 Abs. 1, Bst. n.
+
+geändert
+
+GS 2015.007
+
+03.02.2015
+
+01.03.2015
+
+§ 2 Abs. 1, Bst. o.
+
+geändert
+
+GS 2015.007
+
+03.02.2015
+
+01.03.2015
+
+§ 2 Abs. 1, Bst. p.
+
+geändert
+
+GS 2015.007
+
+03.02.2015
+
+01.03.2015
+
+§ 2 Abs. 1, Bst. q.
+
+eingefügt
+
+GS 2015.007
+
+03.02.2015
+
+01.03.2015
+
+§ 4 Abs. 3
+
+geändert
+
+GS 2015.007
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.1016
 
 790.465
 
-7
+8
 
 Änderungstabelle - Nach Artikel
 Element
@@ -309,6 +447,126 @@ Erlass
 Erstfassung
 
 GS 35.1016
+
+§ 1 Abs. 1
+
+03.02.2015
+
+01.03.2015
+
+geändert
+
+GS 2015.007
+
+§ 1 Abs. 2
+
+03.02.2015
+
+01.03.2015
+
+geändert
+
+GS 2015.007
+
+§ 2 Abs. 1, Bst. h.
+
+03.02.2015
+
+01.03.2015
+
+geändert
+
+GS 2015.007
+
+§ 2 Abs. 1, Bst. j.
+
+03.02.2015
+
+01.03.2015
+
+geändert
+
+GS 2015.007
+
+§ 2 Abs. 1, Bst. k.
+
+03.02.2015
+
+01.03.2015
+
+geändert
+
+GS 2015.007
+
+§ 2 Abs. 1, Bst. l.
+
+03.02.2015
+
+01.03.2015
+
+geändert
+
+GS 2015.007
+
+§ 2 Abs. 1, Bst. m.
+
+03.02.2015
+
+01.03.2015
+
+geändert
+
+GS 2015.007
+
+§ 2 Abs. 1, Bst. n.
+
+03.02.2015
+
+01.03.2015
+
+geändert
+
+GS 2015.007
+
+§ 2 Abs. 1, Bst. o.
+
+03.02.2015
+
+01.03.2015
+
+geändert
+
+GS 2015.007
+
+§ 2 Abs. 1, Bst. p.
+
+03.02.2015
+
+01.03.2015
+
+geändert
+
+GS 2015.007
+
+§ 2 Abs. 1, Bst. q.
+
+03.02.2015
+
+01.03.2015
+
+eingefügt
+
+GS 2015.007
+
+§ 4 Abs. 3
+
+03.02.2015
+
+01.03.2015
+
+geändert
+
+GS 2015.007
 
 * Änderungstabellen am Schluss des Erlasses
 
