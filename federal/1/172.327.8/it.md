@@ -4,323 +4,186 @@ sr: "172.327.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/6_6_6"
 title: "Ordinanza del 20 novembre 1996 concernente la Commissione federale per la sicurezza biologica"
 lang: "it"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/6_6_6/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-6_6_6-20120601-it-pdf-a.pdf"
-format: "pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/6_6_6/20150301/it/xml/fedlex-data-admin-ch-eli-cc-1997-6_6_6-20150301-it-xml-6.xml"
+format: "akn"
 ---
 
-Ordinanza
-concernente la Commissione federale
-per la sicurezza biologica
-
 172.327.8
 
-del 20 novembre 1996 (Stato 1° giugno 2012)
+Ordinanza<br>concernente la Commissione federale<br>per la sicurezza biologica
+
+del 20 novembre 1996 (Stato 1° marzo 2015)
 
 Il Consiglio federale svizzero,
-visto l’articolo 52 della legge sull’organizzazione dell’amministrazione1,
+
+visto l’articolo 22 capoverso 1 della legge del 21 marzo 2003[^1] sull’ingegneria <br>genetica; <br>visto l’articolo 57*c* capoverso 2 della legge del 21 marzo 1997[^2] sull’organizzazione <br>del Governo e dell’Amministrazione,[^3]
+
 ordina:
 
-Sezione 1: Statuto e compiti
-Art. 1
+# Sezione 1: Statuto e compiti
 
-Principio
+###### Art. 1 Principio
 
-1 La Commissione federale per la sicurezza biologica (CFSB; di seguito «Commis-
+<sup>1</sup> La Commissione federale per la sicurezza biologica (CFSB; di seguito «Commissione») è una commissione consultiva permanente ai sensi dell’articolo 8*a* capoverso 2 dell’ordinanza del 25 novembre 1998[^4] sull’organizzazione del Governo e dell’Amministrazione.[^5]
 
-sione») è una commissione consultiva permanente della Confederazione.
-2 Nei settori dell’ingegneria genetica e della biotecnologia opera in favore della
+<sup>2</sup>
 
-protezione dell’uomo e dell’ambiente, segnatamente della protezione:
-a.
+Nei settori dell’ingegneria genetica e della biotecnologia opera in favore della protezione dell’uomo e dell’ambiente, segnatamente della protezione:
 
-della popolazione da malattie trasmissibili;
+- a. della popolazione da malattie trasmissibili;
+- b. della salute dei lavoratori;
+- c. di animali e piante, delle loro biocenosi e dei loro biotopi nonché della fertilità del suolo.
 
-b.
+###### Art. 2 Consulenza
 
-della salute dei lavoratori;
+<sup>1</sup>
 
-c.
+La Commissione presta consulenza:
 
-di animali e piante, delle loro biocenosi e dei loro biotopi nonché della fertilità del suolo.
+- a. al Consiglio federale e ai servizi subordinati, in occasione della preparazione di prescrizioni, direttive o raccomandazioni:
+- b. alle autorità federali e cantonali, in occasione dell’esecuzione delle prescrizioni del diritto federale.
 
-Art. 2
+<sup>2</sup>
 
-Consulenza
+Prende posizione segnatamente in merito alle domande di autorizzazione riguardanti:
 
-1 La Commissione presta consulenza:
+- a. l’impiego confinato di organismi geneticamente modificati, patogeni o alloctoni in sistemi chiusi;
+- b. le emissioni deliberate, a titolo sperimentale, di organismi geneticamente modificati, patogeni o alloctoni;
+- c. la messa in commercio di organismi geneticamente modificati, patogeni o alloctoni.[^6]
 
-a.
+###### Art. 3 Informazione
 
-al Consiglio federale e ai servizi subordinati, in occasione della preparazione
-di prescrizioni, direttive o raccomandazioni:
+<sup>1</sup> ...[^7]
 
-b.
+<sup>2</sup> La Commissione informa periodicamente l’opinione pubblica su questioni generali attinenti alla propria attività, segnatamente su nuove conoscenze specialistiche e sulla necessità di ulteriori ricerche.[^8]
 
-alle autorità federali e cantonali, in occasione dell’esecuzione delle prescrizioni del diritto federale.
+<sup>3</sup> Dopo che le autorità competenti in materia di autorizzazione hanno emesso la loro decisione e in accordo con esse, la Commissione può informare l’opinione pubblica sul proprio parere in merito a singole domande di autorizzazione.
 
-RU 1997 6
-1
-[RU 1979 114, 1983 170, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530
-n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510, 1993 1770,
-1995 978 4362 art. 1, 1996 1486; RU 1983 931 art. 59 n. 2, 1995 4093 all. n. 2 5050
-all. n. 1, 1996 546 all. n. 1 1498 all. n. 1, 1997 2187 all. n. 2. RU 1997 2022 art. 63].
-Vedi ora la L del 21 mar. 1997 sull’organizzazione del Governo e dell’Amministrazione
-(RS 172.010).
+# Sezione 2: Membri
 
-1
-
-172.327.8
-
-Commissioni extraparlamentari
-
-2 Prende posizione segnatamente in merito alle domande di autorizzazione riguar-
-
-danti:
-a.
-
-l’impiego confinato di organismi geneticamente modificati, patogeni o alloctoni in sistemi chiusi;
-
-b.
-
-le emissioni deliberate, a titolo sperimentale, di organismi geneticamente
-modificati, patogeni o alloctoni;
-
-c.
-
-la messa in commercio di organismi geneticamente modificati, patogeni o
-alloctoni.2
-
-Art. 3
-
-Informazione
-
-1 La Commissione presenta ogni anno al Consiglio federale un rapporto sulla propria
-
-attività.
-2 Informa l’opinione pubblica periodicamente, almeno ogni due anni, su questioni
-
-generali attinenti alla propria attività, segnatamente su nuove conoscenze specialistiche e sulla necessità di ulteriori ricerche.
-3 Dopo che le autorità competenti in materia di autorizzazione hanno emesso la loro
-
-decisione e in accordo con esse, la Commissione può informare l’opinione pubblica
-sul proprio parere in merito a singole domande di autorizzazione.
-
-Sezione 2: Membri
-Art. 4
-
-Composizione
+###### Art. 4 Composizione
 
 La Commissione si compone di specialisti esterni all’Amministrazione, i quali:
 
-2
+- a.
+  dispongono di specifiche conoscenze scientifiche, segnatamente nei settori:
+  - 1. dell’ingegneria genetica e della biotecnologia (p. es. biologia molecolare, microbiologia, genetica, biochimica),
+  - 2. dell’ambiente (p. es. ecologia, botanica, zoologia, agronomia),
+  - 3. della sanità (p. es. patologia, epidemiologia, igiene, veterinaria, tossicologia) e
+- b.
+  rappresentano i diversi interessi nell’ambito della protezione e dell’utilizzazione, segnatamente gli interessi:
+  - 1. delle università (insegnamento e ricerca),
+  - 2. dell’economia,
+  - 3. dell’agricoltura e della selvicoltura,
+  - 4. delle organizzazioni ambientaliste,
+  - 5. delle organizzazioni per la protezione dei consumatori.
 
-2
+###### Art. 5[^9] Numero e nomina dei membri
 
-a.
+<sup>1</sup> La Commissione si compone di 15 membri.
 
-dispongono di specifiche conoscenze scientifiche, segnatamente nei settori:
-1. dell’ingegneria genetica e della biotecnologia (p. es. biologia molecolare, microbiologia, genetica, biochimica),
-2. dell’ambiente (p. es. ecologia, botanica, zoologia, agronomia),
-3. della sanità (p. es. patologia, epidemiologia, igiene, veterinaria, tossicologia) e
+<sup>2</sup> Il Consiglio federale nomina i membri della commissione e designa tra di essi il presidente e il vicepresidente.
 
-b.
+###### Art. 6[^10]
 
-rappresentano i diversi interessi nell’ambito della protezione e dell’utilizzazione, segnatamente gli interessi:
-1. delle università (insegnamento e ricerca),
-2. dell’economia,
-3. dell’agricoltura e della selvicoltura,
-4. delle organizzazioni ambientaliste,
-5. delle organizzazioni per la protezione dei consumatori.
+# Sezione 3: Organizzazione
 
-Nuovo testo giusta il n. 1 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
-vigore dal 1° giu. 2012 (RU 2012 2777).
+###### Art. 7 Sedute
 
-Commissione federale per la sicurezza biologica
+<sup>1</sup> La Commissione fissa ogni anno entro la fine di ottobre le date delle sedute dell’anno seguente e, su richiesta, le rende note.
 
-Art. 5
+<sup>2</sup>
 
-172.327.8
+Il presidente convoca i membri della Commissione alle sedute. Può inoltre invitare altre persone, segnatamente:
 
-Numero di membri e presidenza
+- a. rappresentanti delle autorità;
+- b. periti esterni;
+- c. le persone che hanno inoltrato la domanda d’autorizzazione.
 
-1 La Commissione si compone di 16 membri. Il Consiglio federale nomina i membri
+###### Art. 8 Preparazione di singoli affari e coinvolgimento di terzi[^11]
 
-e ne elegge uno alla presidenza.
-2 I membri della Commissione eleggono il vicepresidente.
+<sup>1</sup> La Commissione può incaricare comitati di esperti, singoli membri della Commissione oppure il segretariato di preparare singole pratiche.
 
-Art. 6
+<sup>2</sup> Nel quadro del credito accordatole annualmente, può consultare terzi in caso di affari importanti per i quali non dispone di conoscenze specialistiche sufficienti.[^12]
 
-Durata del mandato, periodo amministrativo, età limite, indennità
+###### Art. 9 Obbligo d’informazione
 
-La durata del mandato, il periodo amministrativo, l’età limite come pure le indennità
-sono rette dall’ordinanza del 3 giugno 19963 sulle commissioni.
+<sup>1</sup> Le autorità federali e cantonali che trattano questioni di sicurezza biologica sono tenute a fornire alla Commissione le informazioni necessarie allo svolgimento del suo compito.
 
-Sezione 3: Organizzazione
-Art. 7
+<sup>2</sup> Se, per la valutazione di singole domande d’autorizzazione, ritiene necessaria una migliore conoscenza dei luoghi, la Commissione può procedere a un sopralluogo o disporre che le autorità competenti in materia di autorizzazione ne organizzino uno.
 
-Sedute
+###### Art. 10 Pareri
 
-1 La Commissione fissa ogni anno entro la fine di ottobre le date delle sedute del-
+<sup>1</sup> La Commissione redige un parere scritto e motivato in merito alle domande che le vengono sottoposte.
 
-l’anno seguente e, su richiesta, le rende note.
-2 Il presidente convoca i membri della Commissione alle sedute. Può inoltre invitare
+<sup>2</sup> Se, su questioni importanti, i membri della Commissione non pervengono a un’opinione comune, il parere esprime le diverse opinioni unitamente alle motivazioni e indica il numero dei voti.
 
-altre persone, segnatamente:
-a.
+<sup>3</sup> Il presidente e il segretariato firmano i pareri.
 
-rappresentanti delle autorità;
+###### Art. 11 Decisione e diritto di voto
 
-b.
+<sup>1</sup> La Commissione decide a maggioranza semplice dei membri presenti.
 
-periti esterni;
+<sup>2</sup> Il presidente partecipa al voto e, in caso di parità, decide.
 
-c.
+<sup>3</sup> Le persone invitate e i rappresentanti delle autorità non hanno diritto di voto.
 
-le persone che hanno inoltrato la domanda d’autorizzazione.
+###### Art. 12[^13] Segreto d’ufficio
 
-Art. 8
+I membri della commissione e tutte le persone consultate dalla Commissione nell’adempimento della propria attività sono tenuti al segreto d’ufficio, a meno che il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni non li esoneri espressamente nel singolo caso
 
-Comitati di esperti, perizie
+###### Art. 13 Ricusazione
 
-1 La Commissione può incaricare comitati di esperti, singoli membri della Commis-
+<sup>1</sup>
 
-sione oppure il segretariato di preparare singole pratiche.
-2 Può far elaborare perizie da terzi nell’ambito del credito annuo attribuito se, nella
+Se la Commissione prende posizione in merito a compiti esecutivi concreti, segnatamente a domande d’autorizzazione, i membri della stessa devono ricusarsi se:
 
-valutazione di singole domande d’autorizzazione, in importanti questioni non
-dispone di sufficienti conoscenze specialistiche.
-Art. 9
+- a. hanno un interesse personale nella questione;
+- b. rappresentano un partito;
+- c. sono implicati nella questione per altri motivi.
 
-Obbligo d’informazione
+<sup>2</sup> Se la ricusazione dà adito a controversie, il presidente sottopone l’affare per decisione all’autorità competente in materia.
 
-1 Le autorità federali e cantonali che trattano questioni di sicurezza biologica sono
+<sup>3</sup> È fatta salva la regolamentazione concernente la ricusazione in istanza di giudizio.
 
-tenute a fornire alla Commissione le informazioni necessarie allo svolgimento del
-suo compito.
-2 Se, per la valutazione di singole domande d’autorizzazione, ritiene necessaria una
+###### Art. 14 Diritto d’autore
 
-migliore conoscenza dei luoghi, la Commissione può procedere a un sopralluogo o
-disporre che le autorità competenti in materia di autorizzazione ne organizzino uno.
+<sup>1</sup> Il Consiglio federale e gli uffici subordinati sono abilitati, nell’ambito dell’interesse ufficiale, a utilizzare le opere che i membri della Commissione hanno elaborato nell’adempimento della loro attività in seno alla stessa, anche se protette dal diritto d’autore.
 
-3
+<sup>2</sup> Il diritto d’utilizzazione comprende la riproduzione, la pubblicazione, la diffusione, la traduzione nelle lingue nazionali e nelle lingue delle organizzazioni e manifestazioni internazionali nonché la memorizzazione completa o parziale in impianti per l’elaborazione elettronica dei dati e l’allestimento di microfilm.
 
-RS 172.31
+<sup>3</sup> L’autore ha diritto a un’indennità supplementare solo se la sua opera viene sfruttata a titolo commerciale.
 
-3
+# Sezione 4: Segretariato
 
-172.327.8
-Art. 10
+###### Art. 15
 
-Commissioni extraparlamentari
+<sup>1</sup> Il segretariato sottostà al presidente della Commissione dal punto di vista tecnico e all’Ufficio federale dell’ambiente da quello amministrativo.[^14]
 
-Pareri
+<sup>2</sup> Si occupa delle pratiche d’ordine amministrativo della Commissione e cura i contatti e la collaborazione con le autorità interessate.
 
-1 La Commissione redige un parere scritto e motivato in merito alle domande che le
+<sup>3</sup> Sostiene l’attività dei membri della Commissione conformemente alle istruzioni del presidente.
 
-vengono sottoposte.
-2 Se,
+<sup>4</sup> Redige il verbale delle sedute e lo trasmette ai membri della Commissione e alle autorità interessate.
 
-su questioni importanti, i membri della Commissione non pervengono a
-un’opinione comune, il parere esprime le diverse opinioni unitamente alle motivazioni e indica il numero dei voti.
+# Sezione 5: Entrata in vigore
 
-3 Il presidente e il segretariato firmano i pareri.
+###### Art. 16
 
-Art. 11
-
-Decisione e diritto di voto
-
-1 La Commissione decide a maggioranza semplice dei membri presenti.
-2 Il presidente partecipa al voto e, in caso di parità, decide.
-3 Le persone invitate e i rappresentanti delle autorità non hanno diritto di voto.
-
-Art. 12
-
-Confidenzialità
-
-1 I membri della Commissione e tutte le altre persone cui la Commissione si rivolge
-
-nell’adempimento della propria attività sono tenuti al segreto d’ufficio a meno che il
-Dipartimento federale dell’ambiente, dei trasporti dell’energia e delle comunicazioni4 non li esima esplicitamente di volta in volta.
-2 L’operato, i fascicoli e i documenti della Commissione sono confidenziali.
-3 L’obbligo di mantenere il segreto d’ufficio e la confidenzialità vale segnatamente
-
-anche per i contatti con le cerchie vicine.
-Art. 13
-
-Ricusazione
-
-1 Se la Commissione prende posizione in merito a compiti esecutivi concreti, segna-
-
-tamente a domande d’autorizzazione, i membri della stessa devono ricusarsi se:
-a.
-
-hanno un interesse personale nella questione;
-
-b.
-
-rappresentano un partito;
-
-c.
-
-sono implicati nella questione per altri motivi.
-
-2 Se la ricusazione dà adito a controversie, il presidente sottopone l’affare per deci-
-
-sione all’autorità competente in materia.
-3 È fatta salva la regolamentazione concernente la ricusazione in istanza di giudizio.
-
-Art. 14
-
-Diritto d’autore
-
-1 Il Consiglio federale e gli uffici subordinati sono abilitati, nell’ambito dell’in-
-
-teresse ufficiale, a utilizzare le opere che i membri della Commissione hanno elaborato nell’adempimento della loro attività in seno alla stessa, anche se protette dal
-diritto d’autore.
-4
-
-4
-
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-
-Commissione federale per la sicurezza biologica
-
-172.327.8
-
-2 Il diritto d’utilizzazione comprende la riproduzione, la pubblicazione, la diffusione,
-
-la traduzione nelle lingue nazionali e nelle lingue delle organizzazioni e manifestazioni internazionali nonché la memorizzazione completa o parziale in impianti per
-l’elaborazione elettronica dei dati e l’allestimento di microfilm.
-3 L’autore ha diritto a un’indennità supplementare solo se la sua opera viene sfruttata
-
-a titolo commerciale.
-
-Sezione 4: Segretariato
-Art. 15
-1 Il segretariato sottostà al presidente della Commissione dal punto di vista tecnico e
-
-all’Ufficio federale dell’ambiente, delle foreste e del paesaggio (UFAFP) da quello
-amministrativo.
-2 Si occupa delle pratiche d’ordine amministrativo della Commissione e cura i con-
-
-tatti e la collaborazione con le autorità interessate.
-3 Sostiene l’attività dei membri della Commissione conformemente alle istruzioni
-
-del presidente.
-4 Redige il verbale delle sedute e lo trasmette ai membri della Commissione e alle
-
-autorità interessate.
-
-Sezione 5: Entrata in vigore
-Art. 16
 La presente ordinanza entra in vigore il 1° gennaio 1997.
 
-5
-
-172.327.8
-
-6
-
-Commissioni extraparlamentari
+[^1]: RS 814.91
+[^2]: RS 172.010
+[^3]: Nuovo testo giusta il n. I 1 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
+[^4]: RS 172.010.1
+[^5]: Nuovo testo giusta il n. I 1 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
+[^6]: Nuovo testo giusta il n. 1 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
+[^7]: Abrogato dal n. I 1 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, con effetto dal 1° mar. 2015 (RU 2015 427).
+[^8]: Nuovo testo giusta il n. I 1 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
+[^9]: Nuovo testo giusta il n. I 1 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
+[^10]: Abrogato dal n. I 1 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, con effetto dal 1° mar. 2015 (RU 2015 427).
+[^11]: Nuovo testo giusta il n. I 1 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
+[^12]: Nuovo testo giusta il n. I 1 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
+[^13]: Nuovo testo giusta il n. I 1 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
+[^14]: Nuovo testo giusta il n. I 1 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
