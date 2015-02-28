@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.155.1"
 title: "Vollzugsverordnung zur Taxordnung des Universitätsspitals Zürich"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/132713/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/132715/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23641"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ stehen
 3.a Fremdtransport
 3.b Repatriierung ins Ausland
 
-1. 1. 14 - 83
+1. 4. 15 - 88
 
 Publikumspreis,
 zuzüglich 10%
@@ -175,8 +175,10 @@ h. Yoga in der Schwangerschaft (8 × 70 Min.)
 16. Zusatzbett für Begleitperson
 17. Alle weiteren Leistungen, für die keine Tarifpositionen in einem Tarifregelwerk vorhanden
 sind
+18.7 Von Patienten gewünschte Kopien der
+Patientendokumentation
 
-1. 1. 14 - 83
+1. 4. 15 - 88
 
 Fr. 100 pro Stunde
 
@@ -205,6 +207,8 @@ Fr. 60 pro Stunde
 Fr. 100 pro Nacht
 Fr. 120 pro Stunde,
 zuzüglich Sachkosten
+Fr. 1 pro Kopie /
+Fr. 50 pro Datenträger
 
 3
 
@@ -254,23 +258,23 @@ Chirurgie
 und weitere
 Leistungen
 
-§ 8.6 1 In der Kategorie ambulant Basis werden für folgende Eingriffe nachstehende Fallpauschalen/Pauschalen verrechnet (in Franken):
-a. Face Lift partiell
+§ 8. 1 In der Kategorie ambulant Basis werden für folgende Eingriffe nachstehende Fallpauschalen/Pauschalen verrechnet (in Franken):8
+1. Face Lift partiell
 
 6 000
 
-b. Rhinoplastik (einfach)
+2. Rhinoplastik (einfach)
 
 4 400
 
-c. Ohrenanlegeplastik
-einseitig
-beidseitig
+3. Ohrenanlegeplastik
+beidseitig in Lokalanästhesie
+beidseitig in Vollnarkose
 
-3 750
-5 000
+3 000
+3 500
 
-d. Blepharoplastik
+4. Blepharoplastik
 ambulant in Lokalanästhesie*
 in der Tagesklinik in Lokalanästhesie*
 in der Tagesklinik in Vollnarkose*
@@ -286,21 +290,18 @@ VVO zur Taxordnung des Universitätsspitals Zürich
 
 813.155.1
 
-e. Botulinumtoxin Behandlungen
+5. Botulinumtoxinbehandlungen
 Stirne
 Stirne und Augen
 einzelne kleine Region
 Hyperhidrosetherapie Achseln
 Hyperhidrosetherapie Hände und Füsse
 Filler
-Bei Kombination mehrerer Botulinumtoxinbehandlungen Preisreduktion
-f.
-
-Xanthelasmen Entfernung einseitig
+bei Kombination mehrerer Botulinumtoxinbehandlungen Preisreduktion
+6. Xanthelasmen Entfernung einseitig
 Xanthelasmen Entfernung beidseitig
-
-g. Narbenkorrektur klein ambulant in Lokalanästhesie
-h. Narbenkorrektur klein in Tagesklinik
+7. Narbenkorrektur klein ambulant in Lokalanästhesie
+8. Narbenkorrektur klein in Tagesklinik
 
 450
 500
@@ -314,81 +315,81 @@ h. Narbenkorrektur klein in Tagesklinik
 800
 4 000
 
-i.
-
-Eigenfettunterspritzung ambulant in Lokalanästhesie
+9. Eigenfettunterspritzung in Lokalanästhesie
 
 4 000
 
-j.
-
-Eigenfettunterspritzung in Tagesklinik in Vollnarkose
+10. Eigenfettunterspritzung in Tagesklinik in Vollnarkose
 
 6 000
 
-k. Liposuction eine Region
+11. Liposuction eine Region
 Liposuction pro weitere Region
-l.
-
-Zuschlag Zusatznacht pro Nacht
 
 4 500
 800
+
+12. Zuschlag Zusatznacht pro Nacht
+
 1 000
 
-m. Celulite Single Procedure Set
+13. Celulite Single Procedure Set
 
 2 900
 
-n. Laparoskopische Sterilisation
+14. Laparoskopische Sterilisation
 
 1 900
 
-o. Einlage Gynefix (ohne Operationssaalbenutzung)
+15. Einlage Gynefix
 
 400
 
-p. Einlage Kupferspirale (ohne Operationssaalbenutzung)
+16. Einlage Kupferspirale (ohne Operationssaalbenutzung)
 
 350
 
-q. Einlage Hormonspirale (ohne Operationssaalbenutzung)
+17. Einlage Hormonspirale (ohne Operationssaalbenutzung)
 
 550
 
-r. ambulante Beratung und Abgabe Pille danach
-s. PraenaTest®
+18. ambulante Beratung und Abgabe Pille danach
+19. PraenaTest®
 
 60
 1 500
 
-t. Vasektomie
-
-1 200
-
-u. Vaso Vasostomie
+20. Vaso Vasostomie
 
 7 500
 
-v. Hodenbiopsie
+21. Vasektomie
+
+1 200
+
+22. Hodenbiopsie
 
 1 500
 
-w. O-Arm/Iso-C (CT ähnliche Bildgebung), 1. Region
+23. O-Arm/Iso-C (CT-ähnliche Bildgebung), 1 Region
 O-Arm/Iso-C, pro weitere Region
 
 1 000
 200
 
-x. Excor Mobile Gerätewechsel
+24. Excor Mobile Gerätewechsel
 
 7 000
 
-y. SIRT Therapie
+25. SIRT Therapie
 
 32 000
 
-1. 1. 14 - 83
+26. Zirkumzision in Lokalanästhesie
+
+1 300
+
+1. 4. 15 - 88
 
 5
 
@@ -396,6 +397,21 @@ y. SIRT Therapie
 
 VVO zur Taxordnung des Universitätsspitals Zürich
 
+27. Endobarrier (Implantat) bei nichtoperativer Behandlung
+zur Gewichtsabnahme
+
+4 600
+
+28. Zuschlag Labor-Leistungen für ambulante Barzahler 1
+
+100
+
+29. Zuschlag Labor-Leistungen für ambulante Barzahler 2
+
+200
+
+30. Zuschlag Radiologie-Leistungen für ambulante Selbstzahler 1 150
+31. Zuschlag Radiologie-Leistungen für ambulante Selbstzahler 2 300
 2 Für die Kombination mehrerer Eingriffe werden deren Taxen wie
 folgt verrechnet:
 a. Kombination mehrerer ästhetischer Eingriffe
@@ -435,36 +451,39 @@ von Art. 49 Abs. 2 des Bundesgesetzes über die Krankenversicherung3
 nicht oder teilweise nicht in den allgemeinen Pauschalen enthalten
 sind (z. B. im SwissDRG Tarif unbewertete Transplantationsleistungen,
 Psychiatriepflege), werden gesondert in Rechnung gestellt.
-§ 11. Die Spital-Baserate beträgt (in Franken pro Fall):
-
-Spital-Baserate
-
-Zürcherische Schweizerische
-Patientinnen
-Patientinnen
-und
-und
-Patienten
-Patienten
-
-Baserate
 
 6
 
-13 300
+813.155.1
 
-14 600
+VVO zur Taxordnung des Universitätsspitals Zürich
+
+§ 11. Die Spital-Baserate beträgt (in Franken pro Fall):
+
+Baserate
+
+Spital-Baserate
+
+Zürcherische
+Patientinnen
+und
+Patienten
+
+Schweizerische
+Patientinnen
+und
+Patienten
 
 Ausländische
 Patientinnen
 und
 Patienten
 
+13 300
+
+14 600
+
 15 900
-
-813.155.1
-
-VVO zur Taxordnung des Universitätsspitals Zürich
 
 § 12. Die Tagespauschalen für Psychiatriepatienten betragen (in Tagespauschalen
 Franken pro Tag):
@@ -498,8 +517,7 @@ stimmt sich die Grundtaxe wie folgt:
 a. Im SwissDRG Tarif unbewertete Transplantationsleistungen werden
 nach den Ansätzen (Gesamtkosten) gemäss den gesamtschweizerisch geltenden Verträgen über die Fallabwicklung und Abgeltung
 von nicht durch SwissDRG geregelten Leistungen im Zusammenhang mit der Transplantation von Soliden Organen und hämatopoietischen Stammzellen abgegolten,
-b.6 weitere Eingriffe gemäss nachstehenden Fallpreispauschalen (in
-Franken):
+b.8 weitere Eingriffe, Leistungen und Implantate gemäss nachstehenden Fallpreispauschalen (in Franken):
 1. Face Lift Total
 12 000
 2. Rhinoplastik
@@ -532,6 +550,15 @@ Subkutane Mastektomie (beidseits)
 6 000
 15. Narben-/Weichteilkorrektur gross
 8 000
+
+1. 4. 15 - 88
+
+7
+
+813.155.1
+
+VVO zur Taxordnung des Universitätsspitals Zürich
+
 16. Eigenfettunterspritzung stationär
 8 000
 17. Celulite Single Procedure Se
@@ -543,17 +570,10 @@ Subkutane Mastektomie (beidseits)
 20. Gelegenheitssterilisation (bei gynäkologischen
 200
 Laparoskopieeingriffen oder bei Kaiserschnitt)
-1. 1. 14 - 83
-
-7
-
-813.155.1
-
-VVO zur Taxordnung des Universitätsspitals Zürich
-
 21. Abdominale Sterilisation post partum
 800
-22. PraenaTest®
+®
+22. PraenaTest
 1 500
 23. Einlage Spirale während geplantem Eingriff**
 30
@@ -567,6 +587,9 @@ O-Arm/Iso-C pro weitere Region
 200
 27. Excor Mobile Gerätewechsel
 7 000
+28. Endobarrier (Implantat) bei nichtoperativer
+4 600
+Behandlung zur Gewichtsabnahme
 2 Bei Eingriffen gemäss § 13 lit. b mit Implantaten werden diese
 separat verrechnet.
 * Brustimplantat (pro Implantat)
@@ -578,16 +601,56 @@ Preis je nach Modell
 4 Für die Kombination mehrerer Eingriffe und für die Korrektur
 ästhetischer Operationen richten sich die Preise nach § 8 Abs. 2 und 3
 dieser Verordnung.
-Zusatztaxe
+§ 13 a.7
 
-§ 14. 1 Die Zusatztaxen nach § 14 der Taxordnung USZ betragen
-(in Franken pro Tag):
+Unbewertete
+DRG
+
 Zürcherische Schweizerische
 Patientinnen
 Patientinnen
 und
 und
 Patienten
+Patienten
+
+Frührehabilitationen
+(in Franken pro Tag):
+Hotellerie-Leistungen für Pflegepatienten (in Franken pro Tag):
+
+8
+
+Ausländische
+Patientinnen
+und
+Patienten
+
+2786
+
+3065
+
+3371
+
+500
+
+500
+
+500
+
+VVO zur Taxordnung des Universitätsspitals Zürich
+
+813.155.1
+
+§ 14. 1 Die Zusatztaxen nach § 14 der Taxordnung USZ betragen Zusatztaxe
+(in Franken pro Tag):
+Zürcherische
+Patientinnen
+und
+Patienten
+
+Schweizerische
+Patientinnen
+und
 Patienten
 
 Ausländische
@@ -603,24 +666,15 @@ Privatabteilung
 1010
 1010
 1070
-2 Wenn der Patient / die Patientin auf der Intensiv-Verbrennungsoder Sterilpflegestation liegt, wird während dieser Zeit die Zusatztaxe
-nicht verrechnet.
-Verlegung
-
-§ 15. Bei einer Überweisung in ein anderes Spital und bei einer
+2 Wenn der Patient / die Patientin auf der Intensiv-, Verbrennungsoder Sterilpflegestation liegt, wird während dieser Zeit die Zusatztaxe
+nicht verrechnet.8
+§ 15. Bei einer Überweisung in ein anderes Spital und bei einer Verlegung
 Aufnahme von einem anderen Spital rechnet jedes involvierte Spital
 diejenigen Fallpauschalen ab, welche sich aus der Behandlung ergeben.
 Sowohl das verlegende als auch das aufnehmende Spital gewähren
 einen Abschlag, wenn die Aufenthaltsdauer des Patienten im betreffenden Spital unterhalb der mittleren Verweildauer der abgerechneten
 Fallgruppe gemäss Fallpauschalenkatalog liegt. Der Abschlag berechnet sich nach den Regeln und Definitionen zur Fallabrechnung unter
 SwissDRG.
-
-8
-
-VVO zur Taxordnung des Universitätsspitals Zürich
-
-813.155.1
-
 § 16. 1 Grundsätzlich wird jeder Wiedereintritt als neuer Fall be- Wiedereintritt
 trachtet.
 2 Erfolgt innerhalb von 18 Kalendertagen seit Austritt eine Wiederaufnahme in dasselbe Spital und fallen beide Fälle in dieselbe Hauptdiagnosekategorie (MDC = Major Diagnostic Categories), so werden
@@ -637,14 +691,27 @@ Inkrafttreten
 OS 66, 945; Begründung siehe ABl 2011, 3203.
 LS 813.155.
 3 SR 832.10.
-4 Eingefügt durch B vom 12. Dezember 2012 (OS 68, 76; ABl 2012-12-21). In
+2
+
+1. 4. 15 - 88
+
+9
+
+813.155.1
+
+4
+
+VVO zur Taxordnung des Universitätsspitals Zürich
+
+Eingefügt durch B vom 12. Dezember 2012 (OS 68, 76; ABl 2012-12-21). In
 Kraft seit 1. Januar 2013.
 5 Fassung gemäss B vom 12. Dezember 2012 (OS 68, 76; ABl 2012-12-21). In
 Kraft seit 1. Januar 2013.
 6 Fassung gemäss B vom 16. Oktober 2013 (OS 68, 445; ABl 2013-10-25). In
 Kraft seit 1. Januar 2014.
-2
+7 Eingefügt durch B vom 12. November 2014 (OS 70, 3; ABl 2014-11-28). In Kraft
+seit 1. März 2015.
+8 Fassung gemäss B vom 12. November 2014 (OS 70, 3; ABl 2014-11-28). In Kraft
+seit 1. März 2015.
 
-1. 1. 14 - 83
-
-9
+10
