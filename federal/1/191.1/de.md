@@ -4,8 +4,8 @@ sr: "191.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033"
 title: "Reglement des schweizerischen diplomatischen und konsularischen Dienstes vom 24. November 1967"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1994_2039_2033-20080101-de-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033/20150301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1994_2039_2033-20150301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,12 @@ konsularischen Dienstes
 
 191.1
 
-vom 24. November 1967 (Stand am 1. Januar 2008)
+vom 24. November 1967 (Stand am 1. März 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 45bis und 102 Ziffer 8 der Bundesverfassung1,
 beschliesst:
+
 Art. 1
 Bezeichnungen
 
@@ -58,7 +59,6 @@ Schweiz und dem Empfangsstaat.
 3 Die Posten übermitteln der zuständigen Mission Durchschläge der
 
 wichtigen Korrespondenz.
-
 AS 1967 1994
 1
 [BS 1 3]
@@ -93,15 +93,7 @@ Art. 5
 Honorarpostenchefs und
 Honorarpersonal
 
-1 Zu Honorarpostenchefs können Schweizer Bürger, ausnahmsweise
-
-auch ausländische Staatsangehörige, ernannt werden. Zuständig für die
-Ernennung ist das Eidgenössische Departement für auswärtige Angelegenheiten.3
-2 Das
-
-Eidgenössische Departement für auswärtige Angelegenheiten
-kann Schweizer Bürger, ausnahmsweise auch ausländische Staatsangehörige, zu Honorarvizekonsuln ernennen, die nicht Postenchefs sind.
-
+1 und 2…3
 3 Die
 
 Postenchefs können mit Zustimmung des Eidgenössischen
@@ -119,23 +111,6 @@ höchstens bis zum zurückgelegten 70. Altersjahre.4
 Eidgenössische Departement für auswärtige Angelegenheiten
 setzt die Entschädigung der Honorarpostenchefs und des Honorarpersonals der Posten im Einvernehmen mit dem Eidgenössischen Finanzdepartement5 fest.
 
-3
-4
-5
-
-2
-
-Fassung gemäss Ziff. I der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979
-(AS 1978 1402).
-Fassung gemäss Ziff. I der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979
-(AS 1978 1402).
-Neue Bezeichnung gemäss BRB vom 19. Dez. 1997 (nicht veröffentlicht).
-Diese Änd. ist im ganzen Erlass berücksichtigt.
-
-Reglement des schweizerischen diplomatischen und konsularischen Dienstes
-
-191.1
-
 Art. 6
 Beziehungen der
 Posten zu den
@@ -149,6 +124,24 @@ amtliche Beziehungen.
 2 Soweit es jedoch die Praxis des Empfangsstaates zulässt, dürfen sich
 
 die Posten mit Zustimmung der Mission direkt an die zentralen Behörden wenden.
+
+3
+4
+5
+
+2
+
+Aufgehoben durch Ziff. II der V vom 21. Jan. 2015, mit Wirkung seit 1. März 2015
+(AS 2015 357).
+Fassung gemäss Ziff. I der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979
+(AS 1978 1402).
+Neue Bezeichnung gemäss BRB vom 19. Dez. 1997 (nicht veröffentlicht). Diese Änd. ist
+im ganzen Erlass berücksichtigt.
+
+R des schweizerischen diplomatischen und konsularischen Dienstes
+
+191.1
+
 Art. 7
 Hilfspersonal
 
@@ -158,19 +151,19 @@ Gesetzgebung des Empfangsstaates an Ort und Stelle Hilfspersonal
 schweizerischer oder ausländischer Staatsangehörigkeit anstellen und
 dessen Dienstverhältnis beendigen. Fehlen anwendbare Gesetzesvorschriften, so unterliegen die Dienstverträge des Hilfspersonals dem
 schweizerischen Recht.
+Art. 8
 
 Konsularagenten
 
 1 Wenn es das dienstliche Interesse erfordert und der Empfangsstaat
 
-Art. 8
 zustimmt, kann das Eidgenössische Departement für auswärtige Angelegenheiten auf Vorschlag der zuständigen Vertretung Konsularagenten ernennen. Sie unterstützen den Missions- oder Postenchef in der
 Ausübung seiner Tätigkeit, unterhalten jedoch weder zu den schweizerischen Behörden noch zu den zentralen Behörden des Empfangsstaates direkte Beziehungen.
 2 Das
 
 Eidgenössische Departement für auswärtige Angelegenheiten
-stellt die Ernennungsurkunde aus. Die Anerkennung der Konsularagenten wird bei den ausländischen Behörden auf dem üblichen Wege
-eingeholt.
+stellt die Ernennungsurkunde aus. Die Anerkennung der Konsularagenten wird bei den ausländischen Behörden auf dem üblichen
+Wege eingeholt.
 
 3 Zu Konsularagenten können Schweizer Bürger, ausnahmsweise auch
 
@@ -189,7 +182,18 @@ die Entschädigung der Konsularagenten fest.
 Konsularagenten üben ihre Tätigkeit bis zum zurückgelegten
 65. Altersjahre aus. Das Eidgenössische Departement für auswärtige
 Angelegenheiten kann diese Altersgrenze im dienstlichen Interesse
+ausnahmsweise hinausschieben, jedoch höchstens bis zum zurückgelegten 70. Altersjahre.
 
+7 Das
+
+Eidgenössische Departement für auswärtige Angelegenheiten
+nimmt den Rücktritt der Konsularagenten an; es kann ihre Tätigkeit
+jederzeit beendigen.
+
+8 Die Konsularagenten werden nicht mit Verwaltungsaufgaben betraut.
+
+Auf Vorschlag der vorgesetzten Vertretung kann ihnen jedoch das
+Eidgenössische Departement für auswärtige Angelegenheiten gelegentlich oder dauernd bestimmte Aufgaben übertragen.
 6
 
 Fassung gemäss Ziff. I der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979
@@ -201,17 +205,6 @@ Fassung gemäss Ziff. I der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979
 
 Diplomatische und konsularische Beziehungen
 
-ausnahmsweise hinausschieben, jedoch höchstens bis zum zurückgelegten 70. Altersjahre.
-7 Das
-
-Eidgenössische Departement für auswärtige Angelegenheiten
-nimmt den Rücktritt der Konsularagenten an; es kann ihre Tätigkeit
-jederzeit beendigen.
-
-8 Die Konsularagenten werden nicht mit Verwaltungsaufgaben betraut.
-
-Auf Vorschlag der vorgesetzten Vertretung kann ihnen jedoch das
-Eidgenössische Departement für auswärtige Angelegenheiten gelegentlich oder dauernd bestimmte Aufgaben übertragen.
 Art. 9
 Korrespondenten 1 Sofern
 
@@ -251,18 +244,6 @@ erlässt die für die Führung dieses Registers erforderlichen Weisungen.
 durch das Eidgenössische Departement für auswärtige Angelegenheiten vorliegt, dürfen die darin enthaltenen Angaben Dritten, namentlich
 privaten Personen und Institutionen, ohne Zustimmung der eingetragenden Personen nicht mitgeteilt werden.
 
-7
-8
-
-4
-
-Fassung gemäss Ziff. I der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979 (AS 1978 1402)
-Fassung gemäss Ziff. I der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979 (AS 1978 1402)
-
-Reglement des schweizerischen diplomatischen und konsularischen Dienstes
-
-191.1
-
 Art. 12
 Anmeldepflicht
 
@@ -273,6 +254,24 @@ zuständigen Vertretung zur Eintragung anzumelden. Die Anmeldung
 des im gemeinsamen Haushalt lebenden schweizerischen Ehegatten
 und der minderjährigen schweizerischen Kinder kann durch einen der
 beiden Ehegatten vorgenommen werden.9
+
+7
+8
+9
+
+4
+
+Fassung gemäss Ziff. I der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979
+(AS 1978 1402).
+Fassung gemäss Ziff. I der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979
+(AS 1978 1402).
+Fassung gemäss Ziff. I der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979
+(AS 1978 1402).
+
+R des schweizerischen diplomatischen und konsularischen Dienstes
+
+191.1
+
 2 Wenn besondere Umstände es rechtfertigen, können die Vertretungen
 
 auf die Eintragung verzichten, nachdem sie die Zustimmung des
@@ -300,11 +299,6 @@ stehen.
 wegen.
 3 Die Exmatrikulation hat namentlich zu erfolgen:
 
-9
-10
-11
-12
-
 a.
 
 bei Aufgabe des Wohnsitzes im Konsularbezirk;
@@ -331,11 +325,21 @@ f.
 
 bei nachrichtenloser Abwesenheit.
 
-Fassung gemäss Ziff. I der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979 (AS 1978 1402)
-Fassung gemäss Ziff. I der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979 (AS 1978 1402)
-Fassung gemäss Ziff. I der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979 (AS 1978 1402)
-Aufgehoben durch Ziff. I der V vom 22. Jan. 1975 (AS 1975 161). Fassung gemäss Ziff. I
-der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979 (AS 1978 1402).
+Art. 1513
+
+10
+11
+12
+13
+
+Fassung gemäss Ziff. I der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979
+(AS 1978 1402).
+Fassung gemäss Ziff. I der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979
+(AS 1978 1402).
+Fassung gemäss Ziff. I der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979
+(AS 1978 1402).
+Aufgehoben durch Art. 99 Abs. 2 der Zivilstandsverordnung vom 28. April 2004,
+mit Wirkung seit 1. Juli 2004 (AS 2004 2915).
 
 5
 
@@ -343,7 +347,6 @@ der V vom 6. Sept. 1978, in Kraft seit 1. Jan. 1979 (AS 1978 1402).
 
 Diplomatische und konsularische Beziehungen
 
-Art. 1513
 Art. 16
 Schutz privater
 schweizerischer
@@ -395,22 +398,17 @@ Stellen oder Personen anzugeben, die sich mit solchen Fällen befassen.
 
 den vom Eidgenössischen Departement für auswärtige Angelegenheiten bezeichneten Fällen übernehmen die Vertretungen das
 Inkasso ausnahmsweise selbst.
+Art. 19
 
-13
+Hinterlagen
 
 6
 
-Aufgehoben durch Art. 99 Abs. 2 der Zivilstandsverordnung vom 28. April 2004,
-mit Wirkung seit 1. Juli 2004 (SR 211.112.2).
+1 Stehen schweizerische Interessen auf dem Spiele, so
 
-Reglement des schweizerischen diplomatischen und konsularischen Dienstes
+R des schweizerischen diplomatischen und konsularischen Dienstes
 
 191.1
-
-Art. 19
-Hinterlagen
-
-1 Stehen schweizerische Interessen auf dem Spiele, so
 
 a.
 
@@ -462,14 +460,14 @@ zuständigen Missionen die nötigen Weisungen.
 Eidgenössischen Departementes für auswärtige Angelegenheiten den
 Schutz der Interessen eines fremden Staates übernehmen. Kann jedoch
 das Departement nicht innert nützlicher Frist angefragt werden, so
-7
+dürfen die Missions- oder Postenchefs ausnahmsweise und provisorisch die geeigneten Massnahmen zur sofortigen Wahrung bestimmter
+Interessen eines Staates treffen, dessen Mission oder Posten im Emp7
 
 191.1
 
 Diplomatische und konsularische Beziehungen
 
-dürfen die Missions- oder Postenchefs ausnahmsweise und provisorisch die geeigneten Massnahmen zur sofortigen Wahrung bestimmter
-Interessen eines Staates treffen, dessen Mission oder Posten im Empfangsstaat sie um ihre Intervention ersucht haben. Das Eidgenössische
+fangsstaat sie um ihre Intervention ersucht haben. Das Eidgenössische
 Departement für auswärtige Angelegenheiten ist so rasch als möglich
 über die unternommenen Schritte zu unterrichten.
 3 Widersetzt sich der Empfangsstaat nicht, so kann das Eidgenössische
@@ -517,26 +515,26 @@ Art. 27
 Tragweite der
 Beglaubigungen
 
-14
-
-8
-
 1 Die von den Vertretungen ausgestellten Beglaubigungen beziehen
 
 sich entweder nur auf die Stempel oder die Unterschriften der ihnen
 vorgelegten Schriftstücke oder auf beides.
-
-Aufgehoben durch Art. 99 Abs. 2 der Zivilstandsverordnung vom 28. April 2004,
-mit Wirkung seit 1. Juli 2004 (SR 211.112.2).
-
-Reglement des schweizerischen diplomatischen und konsularischen Dienstes
-
-191.1
-
 2 Die Vertretungen können auf den von ihnen beglaubigten Schrift-
 
 stücken ausdrücklich erklären, dass sie für deren Rechtsgültigkeit und
 Inhalt keine Verantwortung übernehmen.
+
+14
+
+8
+
+Aufgehoben durch Art. 99 Abs. 2 der Zivilstandsverordnung vom 28. April 2004,
+mit Wirkung seit 1. Juli 2004 (AS 2004 2915).
+
+R des schweizerischen diplomatischen und konsularischen Dienstes
+
+191.1
+
 Art. 28
 Beglaubigung
 privater Unterschriften
@@ -592,6 +590,7 @@ b.
 
 wenden sich die Missionen an die Justizabteilung des Eidgenössischen Justiz- und Polizeidepartementes für die in dessen Zuständigkeit fallenden Angelegenheiten und an das Eidgenössische Departement für auswärtige Angelegenheiten in
 den übrigen Fällen.
+
 9
 
 191.1
