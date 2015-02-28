@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "211.51.1"
 title: "RÈGLEMENT d'exécution de la loi d'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger"
 lang: "fr"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/133158/fr"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/133160/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23718"
 format: "pdf"
 ---
 
-Adopté le 17.02.1987, entrée en vigueur le 01.07.1987 - Etat au 01.06.2011 (en vigueur)
+Adopté le 17.02.1987, entrée en vigueur le 01.07.1987 - Etat au 01.03.2015 (en vigueur)
 
 RÈGLEMENT
 211.51.1
@@ -70,11 +70,13 @@ vigueur le 1er juillet 1987.
 Approbation du Conseil fédéral : 23.04.1987.
 
 Liste annexe (art. 1)
+Aigle
 Avenches
 Bex
 Bullet
 Chardonne
 Château-d'Oex
+Chavannes-près-Renens
 Chexbres
 Corbeyrier
 Gryon
@@ -100,18 +102,19 @@ Yverdon-les-Bains
 
 (au-dessus de la cote 700 mètres)
 (sous réserve des restrictions introduites par l'arrêté du 25.02.1998)
+(quartier "Les Cèdres")
 
 (seulement les appartements dans un apparthôtel)
 
-Ecovets - Chesières - Villars - Arveyes
+Ecovets – Chesières – Villars – Arveyes
 
-(uniquement le secteur du Signal, constitué des parcelles RF 116,
-117, 150, 196, 198, 199, 200, 201 et 3158)
+(uniquement le secteur du Signal, constitué des parcelles RF 116, 117, 150,
+196, 198, 199, 200, 201 et 3158)
 
-(sous réserve des restrictions introduites par l’arrêté du 01.06.2011)
+(sous réserve des restrictions introduites par l'arrêté du 01.06.2011)
 
 en vigueur
-Etat au 01.06.2011
+Etat au 01.03.2015
 
 Tableau des modifications ( RLVLFAIE )
 
@@ -486,11 +489,13 @@ Comm. A : Loi du 19.11.1986 d'application de la loi fédérale du 16.12.1983 sur
 par des personnes à l'étranger (RSV 211.51)
 
 Liste annexe (art. 1)
+Aigle
 Avenches
 Bex
 Bullet
 Chardonne
 Château-d'Oex
+Chavannes-près-Renens
 Chexbres
 Corbeyrier
 Gryon
@@ -516,12 +521,13 @@ Yverdon-les-Bains
 
 (au-dessus de la cote 700 mètres)
 (sous réserve des restrictions introduites par l'arrêté du 25.02.1998)
+(quartier "Les Cèdres")
 
 (seulement les appartements dans un apparthôtel)
 
-Ecovets - Chesières - Villars - Arveyes
+Ecovets – Chesières – Villars – Arveyes
 
-(uniquement le secteur du Signal, constitué des parcelles RF 116,
-117, 150, 196, 198, 199, 200, 201 et 3158)
+(uniquement le secteur du Signal, constitué des parcelles RF 116, 117, 150,
+196, 198, 199, 200, 201 et 3158)
 
-(sous réserve des restrictions introduites par l’arrêté du 01.06.2011)
+(sous réserve des restrictions introduites par l'arrêté du 01.06.2011)
