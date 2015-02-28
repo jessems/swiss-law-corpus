@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.11"
 title: "Zivilstandsverordnung"
 lang: "de"
-version: "2004-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/211.11/versions/607/show_as_json"
+version: "2015-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/211.11/versions/1668/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12767"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Zivilstandsverordnung
 
-vom 25.06.2004 (Stand 01.07.2004)
+(kZStV)
+
+vom 25.06.2004 (Stand 01.03.2015)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -60,7 +62,7 @@ beschliesst:
 
 ###### Art. 5 Aufsichtsbehörde
 
-<sup>1</sup> Aufsichtsbehörde ist das zuständige Departement.
+<sup>1</sup> Aufsichtsbehörde ist das Amt für Justiz. \*
 
 <sup>2</sup> Sie:
 
@@ -69,9 +71,11 @@ beschliesst:
 
 ###### Art. 6 Zivilstandsinspektorat
 
-<sup>1</sup> Das Zivilstandsinspektorat wird vom Regierungsrat, allenfalls gemeinsam mit andern Kantonen, bestimmt.
+<sup>1</sup> Das Zivilstandsinspektorat ist für alle Aufgaben der Aufsichtsbehörde zuständig, soweit nicht ausdrücklich eine andere Behörde oder Instanz bezeichnet ist. \*
 
-<sup>2</sup> Es ist für alle Aufgaben der Aufsichtsbehörde zuständig, soweit nicht ausdrücklich eine andere Behörde oder Instanz bezeichnet ist.
+<sup>2</sup> Die Aufsichtsbehörde kann im Einzelfall oder in genereller Weise gegenüber dem Zivilstandsinspektorat Weisungen erteilen. Insbesondere kann sie anordnen, dass bestimmte Vollzugshandlungen der Aufsichtsbehörde vorbehalten sind oder deren Genehmigung bedürfen. \*
+
+<sup>3</sup> Der Regierungsrat kann mit Vereinbarung die Aufgaben des Zivilstandsinspektorats oder der Aufsichtsbehörde an einen anderen Kanton übertragen.[^5] \*
 
 # 4. Besondere Bestimmungen
 
@@ -89,19 +93,27 @@ beschliesst:
 
 ###### Art. 9 Rechtsmittel
 
-<sup>1</sup> Gegen Verfügungen der Zivilstandsbeamtin oder des Zivilstandsbeamten kann innert 20 Tagen schriftlich und begründet Beschwerde an das Zivilstandsinspektorat geführt werden.
+<sup>1</sup> Gegen Verfügungen der Zivilstandsbeamtin oder des Zivilstandsbeamten oder des Zivilstandsinspektorats kann innert 20 Tagen schriftlich und begründet Beschwerde an die Aufsichtsbehörde geführt werden. \*
 
-<sup>2</sup> Gegen Verfügungen und Entscheide des Zivilstandsinspektorats kann innert 20 Tagen schriftlich und begründet Beschwerde an das zuständige Departement geführt werden.
+<sup>2</sup> Gegen Verfügungen und Entscheide der Aufsichtsbehörde kann innert 20 Tagen schriftlich und begründet Beschwerde an das zuständige Departement geführt werden. \*
 
 # 6. Schlussbestimmungen
 
 ###### Art. 10 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Zivilstandsverordnung vom 13. November 1987[^5] wird aufgehoben.
+<sup>1</sup> Die Zivilstandsverordnung vom 13. November 1987[^6] wird aufgehoben.
 
 ###### Art. 11 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt, unter dem Vorbehalt der Genehmigung durch den Bund[^6], am 1. Juli 2004 in Kraft.
+<sup>1</sup> Diese Verordnung tritt, unter dem Vorbehalt der Genehmigung durch den Bund[^7], am 1. Juli 2004 in Kraft.
+
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2004, 47
+
+geändert durch:
+
+- das Gesetz über die Anpassungen im Anschluss an die Evaluation der Justizreform (Bereinigungen), Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), vom Eidgenössischen Justiz- und Polizeidepartement EJPD genehmigt am 20. Februar 2015 (OGS 2015, 14), in Kraft seit 1. März 2015 (OGS 2014, 55 und 2015, 5)
 
 OGS 2004, 47
 
@@ -110,16 +122,29 @@ OGS 2004, 47
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 25.06.2004 | 01.07.2004 | Erlass | Erstfassung | OGS 2004, 47 |
+| 04.12.2014 | 01.03.2015 | Art. 5 Abs. 1 | geändert | OGS 2014, 55 |
+| 04.12.2014 | 01.03.2015 | Art. 6 Abs. 1 | geändert | OGS 2014, 55 |
+| 04.12.2014 | 01.03.2015 | Art. 6 Abs. 2 | geändert | OGS 2014, 55 |
+| 04.12.2014 | 01.03.2015 | Art. 6 Abs. 3 | eingefügt | OGS 2014, 55 |
+| 04.12.2014 | 01.03.2015 | Art. 9 Abs. 1 | geändert | OGS 2014, 55 |
+| 04.12.2014 | 01.03.2015 | Art. 9 Abs. 2 | geändert | OGS 2014, 55 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.06.2004 | 01.07.2004 | Erstfassung | OGS 2004, 47 |
+| Art. 5 Abs. 1 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 55 |
+| Art. 6 Abs. 1 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 55 |
+| Art. 6 Abs. 2 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 55 |
+| Art. 6 Abs. 3 | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 55 |
+| Art. 9 Abs. 1 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 55 |
+| Art. 9 Abs. 2 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 55 |
 
 [^1]: SR 210
 [^2]: SR 211.112.2
 [^3]: GDB 101.0
 [^4]: GDB 210.1
-[^5]: OGS 1989, 44, OGS 1993, 136, OGS 1999, 4, OGS 2001, 83
-[^6]: Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 3. August 2004
+[^5]: Siehe Art. 84 Abs. 2 ZStV; SR 211.112.2
+[^6]: OGS 1989, 44, OGS 1993, 136, OGS 1999, 4, OGS 2001, 83
+[^7]: Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 3. August 2004
