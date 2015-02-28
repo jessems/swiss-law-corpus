@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "755.111"
 title: "Verordnung über die Steuern, Abgaben und Gebühren im Strassenverkehr"
 lang: "de"
-version: "2010-05-19"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/755.111/versions/1369/show_as_json"
+version: "2015-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/755.111/versions/2073/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/119"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Steuern, Abgaben und Gebühren im Strassenverkehr
 
-Vom 05.11.1984 (Stand 19.05.2010)
+Vom 05.11.1984 (Stand 01.03.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -348,7 +348,7 @@ beschliesst:
 
 ###### § 25 \* Deponierung
 
-<sup>1</sup> Für eine vorübergehende Deponierung der Kontrollschilder ist eine Verarbeitungsgebühr von Fr. 25.– zu bezahlen. Bei vorübergehender Stilllegung eines unter Wechselkontrollschildern immatrikulierten Fahrzeuges ist die gleiche Gebühr zu entrichten.
+<sup>1</sup> Für eine vorübergehende Deponierung eines Kontrollschildes beziehungsweise eines Kontrollschilderpaares ist bis zwölf Monate pauschal eine Verarbeitungsgebühr von Fr. 25.– zu bezahlen. \*
 
 ###### § 26 Fahrschulkontrolle
 
@@ -568,6 +568,7 @@ Bd. 11 S. 413
 | 11.11.2009 | 01.01.2010 | § 32 | totalrevidiert | 2009 S. 475 |
 | 11.11.2009 | 01.01.2010 | § 32a | eingefügt | 2009 S. 475 |
 | 19.05.2010 | 19.05.2010 | § 14 Abs. 1, lit. f) | aufgehoben | 2010 S. 197 |
+| 21.01.2015 | 01.03.2015 | § 25 Abs. 1 | geändert | 2015/1-08 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -624,6 +625,7 @@ Bd. 11 S. 413
 | § 24 Abs. 2 | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 475 |
 | § 24 Abs. 3 | 20.11.1996 | 01.01.1997 | eingefügt | 1996 S. 389 |
 | § 25 | 03.11.1993 | 01.01.1994 | totalrevidiert | Bd. 14 S. 483 |
+| § 25 Abs. 1 | 21.01.2015 | 01.03.2015 | geändert | 2015/1-08 |
 | § 26a | 04.09.2002 | 01.01.2003 | aufgehoben | 2002 S. 302 |
 | § 27 | 25.10.2000 | 01.01.2001 | Titel geändert | 2000 S. 291 |
 | § 27 | 11.11.2009 | 01.01.2010 | totalrevidiert | 2009 S. 475 |
