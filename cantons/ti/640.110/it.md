@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "640.110"
 title: "Regolamento della legge tributaria"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/119198/it"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/119203/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21598"
 format: "pdf"
 ---
@@ -349,9 +349,10 @@ Tassa per il rilascio di attestazioni fiscali
 27
 (191a LT)
 28
-1Per ogni attestazione fiscale rilasciata è prelevata una tassa da un minimo di fr. 30.-- a un
+1Per ogni attestazione fiscale rilasciata o fotocopie di documenti, può essere prelevata una
 Art. 23
-massimo di fr. 300.-- a dipendenza dell’aggravio amministrativo.
+29
+tassa da un minimo di fr. 30.-- a un massimo di fr. 300.-- a dipendenza dell’aggravio amministrativo.
 2Per le attestazioni vincolanti ai sensi dell’art. 252 cpv. 4 LT e i nulla osta ai sensi dell’art. 172 della
 Legge federale sull’imposta federale diretta, rilasciate dall’Ufficio esazione e condoni, è prelevata una
 tassa di fr. 150.--.
@@ -365,11 +366,11 @@ dell’imposta alla fonte comunale. Esso può versare ai Comuni una o più rate 
 2Ai fini della determinazione dell’appartenenza fiscale comunale delle persone assoggettate alle
 trattenute dell’imposta alla fonte valgono per analogia i criteri degli articoli 122 capoverso 4 e 277
 capoverso 3 e 3bis LT. Quando non è possibile fare una ripartizione secondo questi criteri, l’imposta è
-29
+30
 attribuita al Comune ove ha sede o domicilio il debitore della prestazione imponibile.
 Provvigione di rappresentanza
 (art. 296 LT)
-30
+31
 Art. 24a 1Nel caso in cui l’autorità cantonale rappresenta il Comune nelle procedure di riscossione
 particolarmente complesse può essere trattenuta una provvigione del 10% sulla parte d’imposta
 incassata di pertinenza comunale.
@@ -378,7 +379,7 @@ un aggravio amministrativo importante, in particolare i riscatti di attestati ca
 esecutive, l’allestimento delle domande di garanzia o di sequestro e le relative procedure
 amministrative.
 3L’Ufficio imposte alla fonte rappresenta il Comune nella procedura di riscossione dell’imposta alla
-31
+32
 fonte e trattiene una provvigione del 5% sulla parte d’imposta di pertinenza comunale.
 Capitolo VIII
 Disposizioni finali
@@ -389,9 +390,7 @@ a) il decreto esecutivo concernente la tassazione dei terreni agricoli e foresta
 1976;
 b) il decreto esecutivo concernente il Dipartimento competente in materia fiscale e l’organizzazione
 dell’Amministrazione cantonale delle contribuzioni del 1° settembre 1992;
-c) il decreto esecutivo concernente il Comune di iscrizione a ruolo dei coniugi ai fini della
-determinazione dell’ufficio giurisdizionale competente per la tassazione ed il riparto del 20
-dicembre 1988;
+
 26
 
 Cpv. modificato dal R 6.9.2005; in vigore dal 9.9.2005 - BU 2005, 277.
@@ -399,13 +398,17 @@ Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 55
 28
 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
 29
+Cpv. modificato dal R 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 57.
+30
 Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 566; precedente modifica: BU 2002,
 467.
-30
-Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
 31
+Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
+32
 Cpv. introdotto dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 566.
 27
+
+c)
 
 d)
 e)
@@ -415,6 +418,9 @@ h)
 i)
 l)
 
+il decreto esecutivo concernente il Comune di iscrizione a ruolo dei coniugi ai fini della
+determinazione dell’ufficio giurisdizionale competente per la tassazione ed il riparto del 20
+dicembre 1988;
 il decreto esecutivo concernente facilitazioni di pagamento dell’imposta di successione a carico di
 assuntori d’aziende agricole del 21 dicembre 1976;
 il decreto esecutivo concernente l’appartenenza fiscale in sede comunale delle persone
