@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "510.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/510.1/versions/567/show_as_json"
+version: "2015-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/510.1/versions/1624/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12898"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Polizeigesetz
 
-vom 11.03.2010 (Stand 01.01.2013)
+(PolG)
+
+vom 11.03.2010 (Stand 01.03.2015)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -65,7 +67,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat kann mit dem Bund und mit andern Kantonen Verwaltungsvereinbarungen über die polizeiliche Zusammenarbeit und den grenzüberschreitenden Polizeieinsatz abschliessen.
 
-<sup>2</sup> Das Sicherheits- und Justizdepartement kann andere Kantone und den Bund um Einsatz von Polizeikräften im Kanton ersuchen oder auf Gesuch hin den Einsatz von Polizeikräften ausserhalb des Kantons anordnen. In Fällen von hoher zeitlicher Dringlichkeit oder untergeordneter Bedeutung ist die Polizeikommandantin oder der Polizeikommandant zuständig.
+<sup>2</sup> Das Sicherheits- und Sozialdepartement[^2] kann andere Kantone und den Bund um Einsatz von Polizeikräften im Kanton ersuchen oder auf Gesuch hin den Einsatz von Polizeikräften ausserhalb des Kantons anordnen. In Fällen von hoher zeitlicher Dringlichkeit oder untergeordneter Bedeutung ist die Polizeikommandantin oder der Polizeikommandant zuständig.
 
 ###### Art. 6 Information der Öffentlichkeit
 
@@ -152,6 +154,14 @@ beschliesst:
 
 <sup>2</sup> Sobald ein konkreter Verdacht auf eine strafbare Handlung besteht, gelten für die Befragung die Bestimmungen der Strafprozessordnung.
 
+###### Art. 14a \* Delegation von Zeugeneinvernahmen
+
+<sup>1</sup> Die Kantonspolizei kann ausnahmsweise, wenn die Staatsanwaltschaft aus zwingenden Gründen die Einvernahme nicht selber durchführen kann, eine Person in deren Auftrag als Zeugin oder als Zeuge einvernehmen.
+
+<sup>2</sup> Die Polizeikommandantin oder der Polizeikommandant bezeichnet generell oder im Einzelfall die Angehörigen des Polizeikorps, die Zeuginnen und Zeugen einvernehmen können.
+
+<sup>3</sup> Die Angehörigen des Polizeikorps, welche Zeugeneinvernahmen durchführen, müssen über eine spezifische Ausbildung oder Erfahrung verfügen.
+
 ###### Art. 15 Vorladung
 
 <sup>1</sup> Die Kantonspolizei kann eine Person ohne die Beachtung besonderer Formvorschriften, jedoch unter der Nennung des Grundes vorladen, insbesondere für Befragungen, für Identitätsfeststellungen oder für erkennungsdienstliche Massnahmen sowie für die Herausgabe von Gegenständen.
@@ -198,11 +208,11 @@ beschliesst:
 - d. den Einsatz von Polizeikräften, Feuerwehren oder Rettungsdiensten behindern, stören oder sich in solche Einsätze einmischen;
 - e. die Polizeikräfte an der Durchsetzung vollstreckbarer Handlungen oder an der Erfüllung von polizeilichen Aufgaben hindern, stören oder sich einmischen.
 
-<sup>2</sup> Für Wegweisungen bei häuslicher Gewalt gelten die besonderen Bestimmungen der Gesetzgebung über den Schutz bei häuslicher Gewalt[^2].
+<sup>2</sup> Für Wegweisungen bei häuslicher Gewalt gelten die besonderen Bestimmungen der Gesetzgebung über den Schutz bei häuslicher Gewalt[^3].
 
 <sup>3</sup> Widersetzt sich eine Person der angeordneten Wegweisung oder Fernhaltung, so verfügt die Kantonspolizei schriftlich die Wegweisung oder die Fernhaltung für höchstens einen Monat.
 
-<sup>4</sup> In besonderen Fällen, namentlich wenn eine Person wiederholt von einem Ort weggewiesen oder ferngehalten werden musste, kann die Kantonspolizei das Verbot unter Androhung der Straffolgen von Art. 292 des Schweizerischen Strafgesetzbuches[^3] verfügen.
+<sup>4</sup> In besonderen Fällen, namentlich wenn eine Person wiederholt von einem Ort weggewiesen oder ferngehalten werden musste, kann die Kantonspolizei das Verbot unter Androhung der Straffolgen von Art. 292 des Schweizerischen Strafgesetzbuches[^4] verfügen.
 
 ###### Art. 19 Öffentliche Personennachforschung
 
@@ -215,13 +225,13 @@ beschliesst:
 
 ###### Art. 20 Überwachung des Fernmeldeverkehrs
 
-<sup>1</sup> Die Kantonspolizei kann zur Auffindung einer vermissten Person eine auf Teilnehmeridentifikation und auf Verkehrsdaten beschränkte Überwachung des Fernmeldeverkehrs gemäss Art. 3 des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs[^4] anordnen.
+<sup>1</sup> Die Kantonspolizei kann zur Auffindung einer vermissten Person eine auf Teilnehmeridentifikation und auf Verkehrsdaten beschränkte Überwachung des Fernmeldeverkehrs gemäss Art. 3 des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs[^5] anordnen.
 
 <sup>2</sup> Genehmigungsbehörde ist das Zwangsmassnahmengericht, Beschwerdeinstanz ist das Obergericht.
 
 ###### Art. 21 Erkennungsdienstliche Behandlung
 
-<sup>1</sup> Die Kantonspolizei kann an einer Person erkennungsdienstliche Massnahmen im Sinne der Strafprozessordnung[^5] vornehmen, wenn der Verdacht besteht, dass nach dieser Person gefahndet wird.
+<sup>1</sup> Die Kantonspolizei kann an einer Person erkennungsdienstliche Massnahmen im Sinne der Strafprozessordnung[^6] vornehmen, wenn der Verdacht besteht, dass nach dieser Person gefahndet wird.
 
 ###### Art. 22 Überwachung
 
@@ -233,19 +243,60 @@ beschliesst:
 
 <sup>4</sup> Die Kantonspolizei kann für die Überwachung des Strassenverkehrs in jedem Fall technische Hilfsmittel einsetzen, welche eine Personen- oder Nummernidentifikation zulassen.
 
-<sup>5</sup> Die Kantonspolizei kann zur Verhinderung oder zur Aufdeckung von Straftaten Personen in virtuellen Begegnungsräumen im Internet, die einem grösseren Benutzerkreis offen stehen, verdeckt überwachen. Hat die Überwachung einer bestimmten Person drei Wochen gedauert, ist die Staatsanwaltschaft zu informieren und die Überwachung darf nur fortgesetzt werden, wenn dies bewilligt wird.
+<sup>5</sup> Die Kantonspolizei kann zur Verhinderung oder zur Aufdeckung von Straftaten Personen in virtuellen Begegnungsräumen im Internet, die einem grösseren Benutzerkreis offen stehen, verdeckt überwachen. Hat die Überwachung einer bestimmten Person drei Wochen gedauert, ist die Polizeikommandantin oder der Polizeikommandant zu informieren und die Überwachung darf nur fortgesetzt werden, wenn dies bewilligt wird. \*
 
 <sup>6</sup> Eine missbräuchliche Verwendung des Aufzeichnungsmaterials ist durch geeignete technische und organisatorische Massnahmen auszuschliessen.
 
-###### Art. 23 Verdeckte Ermittlung und verdeckte Registrierung
+###### Art. 23 Präventive verdeckte Fahndung a. Definition \*
 
-<sup>1</sup> Die Kantonspolizei kann zur Verhinderung und zur Erkennung von schweren Straftaten an Orten, welche einem grösseren Personenkreis zugänglich sind und in virtuellen Begegnungsräumen im Internet, die einem grösseren Benutzerkreis offen stehen, verdeckt ermitteln.
+<sup>1</sup> Verdeckte Fahndung liegt vor, wenn Angehörige der Polizei oder Drittpersonen im Rahmen kurzer Einsätze in einer Art und Weise, bei der ihre wahre Identität und Funktion nicht erkennbar ist, Verbrechen und Vergehen zu verhindern versuchen und dabei insbesondere Scheingeschäfte abschliessen oder den Willen zum Abschluss vortäuschen. \*
 
-<sup>2</sup> Hat die verdeckte Ermittlung gegen eine bestimmte Person drei Wochen gedauert, ist die Staatsanwaltschaft zu informieren und die verdeckte Ermittlung darf nur fortgesetzt werden, wenn dies bewilligt wird.
+<sup>2</sup> Verdeckte Fahnderinnen und Fahnder werden nicht mit einer Legende im Sinne von Art. 23d Abs. 1 dieses Gesetzes ausgestattet. Ihre wahre Identität und Funktion wird in den Verfahrensakten und bei Einvernahmen offengelegt. \*
 
-<sup>3</sup> Eine missbräuchliche Verwendung des Aufzeichnungsmaterials ist durch geeignete technische und organisatorische Massnahmen auszuschliessen.
+<sup>3–4</sup> … \*
 
-<sup>4</sup> Die Kantonspolizei kann zur Abwehr von Gefahren für die öffentliche Sicherheit Personen und Fahrzeuge gemäss Art. 99 des Schengener Durchführungsübereinkommens[^6] verdeckt registrieren lassen.
+###### Art. 23a \* b. Anordnung und Genehmigung
+
+<sup>1</sup> Die Kantonspolizei kann im Vorfeld von Strafverfahren eine verdeckte Fahndung anordnen, wenn:
+
+- a. hinreichende Anzeichen bestehen, dass es zu Verbrechen oder Vergehen kommen könnte; und
+- b. andere Massnahmen erfolglos geblieben sind oder die Ermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.
+
+<sup>2</sup> Hat eine verdeckte Fahndung einen Monat gedauert, so bedarf ihre Fortsetzung der Genehmigung durch das Zwangsmassnahmengericht.
+
+###### Art. 23b \* c. Verweise
+
+<sup>1</sup> Die Art. 287, 289, 291–294, 298 Abs. 1 und 3 sowie 298d Abs. 1 und Abs. 3 der Schweizerischen Strafprozessordnung[^7] gelten sinngemäss. Art. 22 Abs. 6 dieses Gesetzes gilt ebenfalls sinngemäss.
+
+###### Art. 23c \* d. Anschlussverfahren
+
+<sup>1</sup> Sobald sich im Rahmen einer verdeckten Fahndung ein konkreter Tatverdacht gegen eine bestimmte Person ergibt, ist ein polizeiliches Ermittlungsverfahren nach Art. 306 der Strafprozessordnung einzuleiten und, falls die Voraussetzungen nach Art. 307 Abs. 1 der Strafprozessordnung erfüllt sind, die Staatsanwaltschaft zu informieren.
+
+###### Art. 23d \* Präventive verdeckte Ermittlung a. Definition
+
+<sup>1</sup> Verdeckte Ermittlung liegt vor, wenn Angehörige der Polizei oder Drittpersonen unter Verwendung einer durch Urkunden abgesicherten falschen Identität (Legende) durch täuschendes Verhalten zu Personen Kontakte knüpfen mit dem Ziel, ein Vertrauensverhältnis aufzubauen und in ein kriminelles Umfeld einzudringen, um besonders schwere Straftaten zu verhindern (Art. 286 Abs. 2 der Strafprozessordnung).
+
+###### Art. 23e \* b. Anordnung und Genehmigung
+
+<sup>1</sup> Die Polizeikommandantin oder der Polizeikommandant kann im Vorfeld von Strafverfahren eine verdeckte Ermittlung anordnen, wenn:
+
+- a. hinreichende Anzeichen bestehen, dass es zu einer in Art. 286 Abs. 2 der Strafprozessordnung genannten Straftat kommen könnte,
+- b. die Schwere der Straftat eine präventive verdeckte Ermittlung rechtfertigt und
+- c. andere Massnahmen erfolglos geblieben sind oder die Ermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.
+
+<sup>2</sup> Der Einsatz einer verdeckten Ermittlerin oder eines verdeckten Ermittlers bedarf der Genehmigung durch das Zwangsmassnahmengericht. Die Kantonspolizei stellt den Antrag innert 24 Stunden seit der Anordnung der verdeckten Ermittlung.
+
+###### Art. 23f \* c. Verweise
+
+<sup>1</sup> Die Art. 151 und 287–298 der Schweizerischen Strafprozessordnung gelten sinngemäss. Art. 22 Abs. 6 dieses Gesetzes gilt ebenfalls sinngemäss.
+
+###### Art. 23g \* d. Anschlussverfahren
+
+<sup>1</sup> Sobald sich im Rahmen einer verdeckten Ermittlung ein konkreter Tatverdacht gegen eine bestimmte Person ergibt, ist ein polizeiliches Ermittlungsverfahren nach Art. 306 der Strafprozessordnung einzuleiten und, falls die Voraussetzungen nach Art. 307 Abs. 1 der Strafprozessordnung erfüllt sind, die Staatsanwaltschaft zu informieren.
+
+###### Art. 23h \* Verdeckte Registrierung
+
+<sup>1</sup> Die Kantonspolizei kann zur Abwehr von Gefahren für die öffentliche Sicherheit Personen und Fahrzeuge gemäss Art. 99 des Schengener Durchführungsübereinkommens[^8] verdeckt registrieren lassen.
 
 ###### Art. 24 Durchsuchung von Personen
 
@@ -378,7 +429,7 @@ beschliesst:
 
 ###### Art. 36 Grundsatz
 
-<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, gelten die Vorschriften des Gesetzes über den Datenschutz[^7].
+<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, gelten die Vorschriften des Gesetzes über den Datenschutz[^9].
 
 <sup>2</sup> Privaten, die polizeiliche Aufgaben wahrnehmen, darf der Zugriff auf besonders schützenswerte Personendaten nicht gewährt werden.
 
@@ -480,13 +531,13 @@ beschliesst:
 
 <sup>1</sup> Die Kantonspolizei setzt sich aus den Angehörigen des Polizeikorps und den zivilen Angestellten zusammen.
 
-<sup>2</sup> Der Regierungsrat und in dringenden Fällen das Sicherheits- und Justizdepartement sind befugt, Personen als Hilfspolizisten und andere Organisationen zu bestimmten Dienstleistungen heranzuziehen.
+<sup>2</sup> Der Regierungsrat und in dringenden Fällen das Sicherheits- und Sozialdepartement sind befugt, Personen als Hilfspolizisten und andere Organisationen zu bestimmten Dienstleistungen heranzuziehen.
 
 <sup>3</sup> Die Durchführung von polizeilichen Massnahmen und polizeilichem Zwang ist den Angehörigen des Polizeikorps vorbehalten. Aufgaben, für die eine eingeschränkte oder keine polizeiliche Ausbildung erforderlich ist, können zivilen Angestellten übertragen werden.
 
 ###### Art. 47 Inpflichtnahme
 
-<sup>1</sup> Die Angehörigen des Polizeikorps haben vor der Vorsteherin oder dem Vorsteher des Sicherheits- und Justizdepartements einen Amtseid oder ein Amtsgelübde zu leisten.
+<sup>1</sup> Die Angehörigen des Polizeikorps haben vor der Vorsteherin oder dem Vorsteher des Sicherheits- und Sozialdepartements einen Amtseid oder ein Amtsgelübde zu leisten.
 
 <sup>2</sup> Die Eides- oder Gelübdeformel lautet: „Ich schwöre oder ich gelobe, das Recht von Bund, Kanton und Gemeinden getreu zu befolgen, die mir übertragenen Amtspflichten gewissenhaft, nach besten Kräften und ohne Ansehen der Person zu erfüllen, keine Geschenke oder andere mir nicht gebührende Vorteile anzunehmen und das Amtsgeheimnis stets zu wahren.“
 
@@ -516,7 +567,7 @@ beschliesst:
 
 <sup>2</sup> Der Kantonsrat bewilligt im Rahmen des Staatsvoranschlags den Stellenplan für die Kantonspolizei. Der Regierungsrat regelt die nähere Organisation der Kantonspolizei in Ausführungsbestimmungen.
 
-<sup>3</sup> Die Kantonspolizei ist der Vorsteherin oder dem Vorsteher des Sicherheits- und Justizdepartements unterstellt. Sie wird von der Polizeikommandantin oder vom Polizeikommandanten geführt.
+<sup>3</sup> Die Kantonspolizei ist der Vorsteherin oder dem Vorsteher des Sicherheits- und Sozialdepartements unterstellt. Sie wird von der Polizeikommandantin oder vom Polizeikommandanten geführt.
 
 ###### Art. 52 Dienstrecht
 
@@ -526,7 +577,7 @@ beschliesst:
 
 ###### Art. 53 Gebühren und Abgeltungen
 
-<sup>1</sup> Die Kantonspolizei erhebt Verwaltungsgebühren nach den Bestimmungen des Allgemeinen Gebührengesetzes[^8].
+<sup>1</sup> Die Kantonspolizei erhebt Verwaltungsgebühren nach den Bestimmungen des Allgemeinen Gebührengesetzes[^10].
 
 <sup>2</sup> Besondere Leistungen der Kantonspolizei sind grundsätzlich abzugelten. Kostenersatz kann insbesondere verlangt werden:
 
@@ -554,13 +605,13 @@ beschliesst:
 
 <sup>1</sup> Der Kanton gewährt den Angehörigen der Kantonspolizei für Anwalts- und Verfahrenskosten Rechtsschutz, wenn gegen sie im Zusammenhang mit der Ausübung ihres Dienstes ein Haftpflicht- oder Strafverfahren eröffnet wird.
 
-<sup>2</sup> Bei Straf- und Zivilklagen von Angehörigen der Kantonspolizei gegen Dritte ist für die Zuerkennung des Rechtsschutzes die Zustimmung der Vorsteherin oder des Vorstehers des Sicherheits- und Justizdepartements erforderlich.
+<sup>2</sup> Bei Straf- und Zivilklagen von Angehörigen der Kantonspolizei gegen Dritte ist für die Zuerkennung des Rechtsschutzes die Zustimmung der Vorsteherin oder des Vorstehers des Sicherheits- und Sozialdepartements erforderlich.
 
 <sup>3</sup> Die Kosten des Rechtsschutzes können ganz oder teilweise zurückgefordert werden, wenn sich ein persönliches Verschulden der oder des Angehörigen der Kantonspolizei ergibt.
 
 ###### Art. 57 Entschädigungen an Dritte a. aus polizeilicher Tätigkeit
 
-<sup>1</sup> Die Haftung des Kantons für Schaden, der Dritten durch rechtmässige polizeiliche Tätigkeit entsteht, richtet sich nach Art. 7 des Haftungsgesetzes[^9].
+<sup>1</sup> Die Haftung des Kantons für Schaden, der Dritten durch rechtmässige polizeiliche Tätigkeit entsteht, richtet sich nach Art. 7 des Haftungsgesetzes[^11].
 
 <sup>2</sup> Der Kanton leistet keinen Ersatz, wenn die geschädigte Person die polizeiliche Tätigkeit verursacht hat oder wenn sie ein grobes Verschulden an der Entstehung des Schadens trifft.
 
@@ -576,7 +627,7 @@ beschliesst:
 
 ###### Art. 59 Beschwerde
 
-<sup>1</sup> Soweit die Gesetzgebung nichts anderes bestimmt, richten sich Beschwerden gegen Verfügungen und Entscheide der Kantonspolizei nach dem Staatsverwaltungsgesetz[^10] und der Verordnung über das Verwaltungs- und Verwaltungsbeschwerdeverfahren[^11].
+<sup>1</sup> Soweit die Gesetzgebung nichts anderes bestimmt, richten sich Beschwerden gegen Verfügungen und Entscheide der Kantonspolizei nach dem Staatsverwaltungsgesetz[^12] und der Verordnung über das Verwaltungs- und Verwaltungsbeschwerdeverfahren[^13].
 
 <sup>2</sup> Beschwerden gegen, gestützt auf dieses Gesetz, ergangene Verfügungen betreffend Anhaltung, Personenkontrolle und Identitätsfeststellung (Art. 13), Wegweisung und Fernhaltung (Art. 18) sowie Überwachung (Art. 22) ist die aufschiebende Wirkung entzogen.
 
@@ -588,20 +639,20 @@ beschliesst:
 
 ###### Art. 61 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^12]
+<sup>1</sup> ...[^14]
 
 ###### Art. 62 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a. das Gesetz über die Kantonspolizei vom 4. Juni 1972[^13],
-- b. die Verordnung zum Gesetz über die Kantonspolizei vom 12. Januar 1973[^14],
-- c. das Dienstreglement für das Polizeikorps vom 7. März 1983[^15],
-- d. die Ausführungsbestimmungen über die Überwachung des Post- und Fernmeldeverkehrs ausserhalb von Strafverfahren vom 18. März 2008[^16].
+- a. das Gesetz über die Kantonspolizei vom 4. Juni 1972[^15],
+- b. die Verordnung zum Gesetz über die Kantonspolizei vom 12. Januar 1973[^16],
+- c. das Dienstreglement für das Polizeikorps vom 7. März 1983[^17],
+- d. die Ausführungsbestimmungen über die Überwachung des Post- und Fernmeldeverkehrs ausserhalb von Strafverfahren vom 18. März 2008[^18].
 
 ###### Art. 63 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^17] Es unterliegt dem fakultativen Referendum.
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^19] Es unterliegt dem fakultativen Referendum.
 
 **Informationen zum Erlass**
 
@@ -609,7 +660,8 @@ Ursprüngliche Fundstelle: OGS 2010, 14, 21 und 53
 
 Geändert durch:
 
-- Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43)
+- Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43),
+- das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 52 und 2015, 3)
 
 OGS 2010, 14
 
@@ -619,28 +671,60 @@ OGS 2010, 14
 |---|---|---|---|---|
 | 11.03.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 14 |
 | 03.05.2012 | 01.01.2013 | Art. 16 Abs. 4 | geändert | OGS 2012, 29 |
+| 04.12.2014 | 01.03.2015 | Art. 14a | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 22 Abs. 5 | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 23 | Titel geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 23 Abs. 1 | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 23 Abs. 2 | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 23 Abs. 3 | aufgehoben | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 23 Abs. 4 | aufgehoben | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 23a | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 23b | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 23c | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 23d | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 23e | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 23f | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 23g | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 23h | eingefügt | OGS 2014, 52 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.03.2010 | 01.01.2011 | Erstfassung | OGS 2010, 14 |
+| Art. 14a | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
 | Art. 16 Abs. 4 | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
+| Art. 22 Abs. 5 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
+| Art. 23 | 04.12.2014 | 01.03.2015 | Titel geändert | OGS 2014, 52 |
+| Art. 23 Abs. 1 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
+| Art. 23 Abs. 2 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
+| Art. 23 Abs. 3 | 04.12.2014 | 01.03.2015 | aufgehoben | OGS 2014, 52 |
+| Art. 23 Abs. 4 | 04.12.2014 | 01.03.2015 | aufgehoben | OGS 2014, 52 |
+| Art. 23a | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 23b | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 23c | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 23d | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 23e | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 23f | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 23g | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 23h | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
 
 [^1]: GDB 101.0
-[^2]: GDB 510.6
-[^3]: SR 311.0
-[^4]: SR 780.1
-[^5]: SR 312.0
-[^6]: ABl Europäische Gemeinschaft, 22.9.2000, S. 42
-[^7]: GDB 137.1
-[^8]: GDB 643.1
-[^9]: GDB 130.3
-[^10]: GDB 130.1
-[^11]: GDB 133.21
-[^12]: Die Änderungen sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2010, 14 konsultiert werden
-[^13]: OGS 1974, 22, OGS 2001, 83, OGS 2006, 74, OGS 2007, 13
-[^14]: OGS 1974, 23, OGS 1986, 93, OGS 1989, 138, OGS 2001, 83, OGS 2007, 13
-[^15]: OGS 1983, 79, OGS 1989, 126, OGS 1997, 64, OGS 1999, 5, OGS 1999, 53, OGS 2000, 40 und 48, OGS 2005, 33, OGS 2006, 72, OGS 2007, 26
-[^16]: OGS 2008, 34
-[^17]: Vom Regierungsrat auf 1. Januar 2011 in Kraft gesetzt (OGS 2010, 53)
+[^2]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
+[^3]: GDB 510.6
+[^4]: SR 311.0
+[^5]: SR 780.1
+[^6]: SR 312.0
+[^7]: SR 312.0
+[^8]: ABl Europäische Gemeinschaft, 22.9.2000, S. 42
+[^9]: GDB 137.1
+[^10]: GDB 643.1
+[^11]: GDB 130.3
+[^12]: GDB 130.1
+[^13]: GDB 133.21
+[^14]: Die Änderungen sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2010, 14 konsultiert werden
+[^15]: OGS 1974, 22, OGS 2001, 83, OGS 2006, 74, OGS 2007, 13
+[^16]: OGS 1974, 23, OGS 1986, 93, OGS 1989, 138, OGS 2001, 83, OGS 2007, 13
+[^17]: OGS 1983, 79, OGS 1989, 126, OGS 1997, 64, OGS 1999, 5, OGS 1999, 53, OGS 2000, 40 und 48, OGS 2005, 33, OGS 2006, 72, OGS 2007, 26
+[^18]: OGS 2008, 34
+[^19]: Vom Regierungsrat auf 1. Januar 2011 in Kraft gesetzt (OGS 2010, 53)
