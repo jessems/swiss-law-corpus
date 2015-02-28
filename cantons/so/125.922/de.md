@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.922"
 title: "Verordnung des Kantonsrates über das Verfahren vor dem Versicherungsgericht und über die Organisation und das Verfahren der Schiedsgerichte in den Sozialversicherungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.922/versions/3658/show_as_json"
+version: "2015-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.922/versions/4360/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15406"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Kantonsrates über das Verfahren vor dem Versicherungsgericht und über die Organisation und das Verfahren der Schiedsgerichte in den Sozialversicherungen\*
 
-Vom 22.09.1987 (Stand 01.01.2008)
+Vom 22.09.1987 (Stand 01.03.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1\*
 
-<sup>1</sup> Das Versicherungsgericht beurteilt alle Streitigkeiten in Sozialversicherungssachen, mit Einschluss der beruflichen Vorsorge und der Zusatzversicherungen zur sozialen Krankenversicherung, im Rahmen der eidgenössischen und kantonalen Gesetzgebung.
+<sup>1</sup> Das Versicherungsgericht beurteilt alle Streitigkeiten in Sozialversicherungssachen, mit Einschluss der beruflichen Vorsorge, im Rahmen der eidgenössischen und kantonalen Gesetzgebung.\*
 
 <sup>2</sup> Die Schiedsgerichte beurteilen im Rahmen der eidgenössischen und der kantonalen Gesetzgebung Streitigkeiten zwischen Leistungserbringenden und Trägerinnen der folgenden Sozialversicherungen:\*
 
@@ -175,6 +175,7 @@ GS 90, 962
 | 31.01.2007 | 01.01.2008 | Erlasstitel | geändert | - |
 | 31.01.2007 | 01.01.2008 | § 1 Abs. 2 | geändert | - |
 | 31.01.2007 | 01.01.2008 | § 8 | totalrevidiert | - |
+| 12.11.2014 | 01.03.2015 | § 1 Abs. 1 | geändert | GS 2014, 65 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -183,6 +184,7 @@ GS 90, 962
 | Erlass | 22.09.1987 | 01.01.1988 | Erstfassung | GS 90, 962 |
 | Erlasstitel | 31.01.2007 | 01.01.2008 | geändert | - |
 | § 1 | 03.04.1996 | 01.01.1996 | totalrevidiert | - |
+| § 1 Abs. 1 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 65 |
 | § 1 Abs. 2 | 31.01.2007 | 01.01.2008 | geändert | - |
 | § 6 Abs. 3 | 07.12.1994 | 31.03.1995 | geändert | - |
 | § 8 | 31.01.2007 | 01.01.2008 | totalrevidiert | - |
