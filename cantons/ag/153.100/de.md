@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/1848/show_as_json"
+version: "2015-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/2068/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Regierungsrates und der kantonalen Verwaltu
 
 (Organisationsgesetz)
 
-Vom 26.03.1985 (Stand 01.08.2013)
+Vom 26.03.1985 (Stand 01.03.2015)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -128,6 +128,8 @@ beschliesst:
 <sup>1</sup> Der Regierungsrat handelt die internationalen und interkantonalen Verträge aus und legt sie dem Grossen Rat zur Genehmigung vor, soweit er nicht nach diesem oder einem andern Gesetz für den endgültigen Abschluss zuständig ist.
 
 <sup>2</sup> Bei Verträgen oder Vertragsänderungen von geringfügiger Tragweite ist er zum endgültigen Abschluss ermächtigt.
+
+<sup>3</sup> Für die Kündigung von Verträgen gelten dieselben Zuständigkeiten wie bei deren Abschluss. Vorbehalten bleiben spezielle Bestimmungen in kantonalen Gesetzen oder in den Verträgen selbst. \*
 
 ###### § 11 \* …
 
@@ -430,6 +432,7 @@ Bd. 11 S. 565
 | 07.06.2011 | 01.01.2012 | § 2a | eingefügt | 2011/6-11 |
 | 06.12.2011 | 01.01.2013 | § 7 Abs. 1 | geändert | 2012/5-02 |
 | 05.06.2012 | 01.08.2013 | § 9a | eingefügt | 2013/1-09 |
+| 26.08.2014 | 01.03.2015 | § 10 Abs. 3 | eingefügt | 2015/1-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -447,6 +450,7 @@ Bd. 11 S. 565
 | § 7 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 9 | 16.09.1997 | 01.01.1998 | totalrevidiert | 1997 S. 346 |
 | § 9a | 05.06.2012 | 01.08.2013 | eingefügt | 2013/1-09 |
+| § 10 Abs. 3 | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-03 |
 | § 11 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 226 |
 | § 12 | 24.10.2006 | 01.07.2008 | totalrevidiert | 2008 S. 66 |
 | § 13 Abs. 3 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 226 |
