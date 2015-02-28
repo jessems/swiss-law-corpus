@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/133.11/versions/90/show_as_json"
+version: "2015-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/133.11/versions/915/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13225"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Organisation des Regierungsrates und der kantonalen Verw
 
 (Organisationsverordnung)
 
-vom 07.09.1989 (Stand 01.01.2011)
+vom 07.09.1989 (Stand 01.03.2015)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -145,9 +145,9 @@ erlässt als Verordnung:
 
 <sup>3</sup> Die Mitglieder wahren Verschwiegenheit über die Beratung und Beschlussfassung im Regierungsrat.
 
-###### Art. 19 Ausstand a. im allgemeinen
+###### Art. 19 Ausstand a. im Allgemeinen \*
 
-<sup>1</sup> Die Mitglieder des Regierungsrates und der Landschreiber haben bei der Beratung und Beschlussfassung in Ausstand zu treten, wenn ein Ausschluss- oder Ablehnungsgrund nach den Bestimmungen der Verordnung über das Verwaltungsgerichtsverfahren[^2] vorliegt. \*
+<sup>1</sup> Die Mitglieder des Regierungsrates und der Landschreiber haben bei der Beratung und Beschlussfassung in den Ausstand zu treten, wenn in sinngemässer Anwendung der Zivilprozessordnung[^2] ein Ausstandsgrund vorliegt. \*
 
 <sup>2</sup> … \*
 
@@ -351,9 +351,8 @@ geändert durch
 - Nachtrag vom 27. März 1998, in Kraft seit 1. Juli 1998, Art. 30 und 35 Abs. 2 seit Amtsjahresbeginn 1999/2000 (OGS 1999, 19),
 - Nachtrag zurKantonsverfassung (Staatsleitungsreform zur Verkleinerung des Regierungsrates auf fünf Mitglieder) vom 2. Dezember 2001, in Kraft seit 1. Juli 2002 (OGS 1001, 84, S. 72 und OGS 2001, 73),
 - Nachtrag vom 28. Juni 2002, in Kraft seit 1. Juli 2002 (OGS 2002, 32 und 41),
-- das Gesetz überdie Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III.2. und OGS 2011, 41)
-
-Titelnummerierung und redaktionelle Änderungen wurden formlos durch die Staatskanzlei angepasst bzw. vorgenommen
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III.2. und OGS 2011, 41).
+- das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 52 und 2015, 3)
 
 OGS 1989, 128
 
@@ -402,6 +401,8 @@ OGS 1989, 128
 | 28.06.2002 | 01.07.2002 | Art. 34 | totalrevidiert | OGS 2002, 32 |
 | 28.06.2002 | 01.07.2002 | Art. 37 Abs. 1 | geändert | OGS 2002, 32 |
 | 21.05.2010 | 01.01.2011 | Art. 19 Abs. 1 | geändert | OGS 2010, 33 |
+| 04.12.2014 | 01.03.2015 | Art. 19 | Titel geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 19 Abs. 1 | geändert | OGS 2014, 52 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -424,8 +425,10 @@ OGS 1989, 128
 | Art. 17 Abs. 3 | 28.06.2002 | 01.07.2002 | geändert | OGS 2002, 32 |
 | Art. 18 | 27.03.1998 | 01.07.1998 | Titel geändert | OGS 1999, 19 |
 | Art. 18 Abs. 1 | 27.03.1998 | 01.07.1998 | geändert | OGS 1999, 19 |
+| Art. 19 | 04.12.2014 | 01.03.2015 | Titel geändert | OGS 2014, 52 |
 | Art. 19 Abs. 1 | 27.03.1998 | 01.07.1998 | geändert | OGS 1999, 19 |
 | Art. 19 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 19 Abs. 1 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
 | Art. 19 Abs. 2 | 27.03.1998 | 01.07.1998 | aufgehoben | OGS 1999, 19 |
 | Art. 19 Abs. 3 | 28.06.2002 | 01.07.2002 | geändert | OGS 2002, 32 |
 | Art. 20 Abs. 1 | 27.03.1998 | 01.07.1998 | geändert | OGS 1999, 19 |
@@ -450,7 +453,7 @@ OGS 1989, 128
 | Art. 38 Abs. 2 | 27.03.1998 | 01.07.1998 | aufgehoben | OGS 1999, 19 |
 
 [^1]: GDB 101.0
-[^2]: GDB 134.14
+[^2]: SR 272
 [^3]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst (OGS 2008, 49)
 [^4]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. Januar 2005 angepasst (OGS 2004, 57)
 [^5]: OGS 1973, 13
