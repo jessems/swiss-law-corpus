@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "510.6"
 title: "Gesetz über den Schutz bei häuslicher Gewalt"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/510.6/versions/583/show_as_json"
+version: "2015-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/510.6/versions/1633/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13825"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über den Schutz bei häuslicher Gewalt
 
-vom 21.05.2010 (Stand 01.01.2013)
+vom 21.05.2010 (Stand 01.03.2015)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -33,13 +33,13 @@ beschliesst:
 
 ###### Art. 2 Aufsicht
 
-<sup>1</sup> Die Aufsicht wird durch das Sicherheits- und Justizdepartement ausgeübt.
+<sup>1</sup> Die Aufsicht wird durch das Sicherheits- und Sozialdepartement[^3] ausgeübt.
 
-<sup>2</sup> Das Sicherheits- und Justizdepartement kann in Weisungen insbesondere die Organisation, die Aufgaben sowie die Koordination der Beratungsstellen regeln.
+<sup>2</sup> Das Sicherheits- und Sozialdepartement kann in Weisungen insbesondere die Organisation, die Aufgaben sowie die Koordination der Beratungsstellen regeln.
 
 ###### Art. 3 1. Polizei a. Interventionsbehörde
 
-<sup>1</sup> Die Polizei ist zuständig für die sofortige Ausweisung gemäss Art. 28b Abs. 4 ZGB. Sie informiert die ausgewiesene Person über den räumlichen Bereich, auf welchen sich die Ausweisung und das Betretungsverbot beziehen, über die Folgen der Missachtung der polizeilichen Ausweisung (Art. 292 StGB[^3]) und über den Termin der Einvernahme bei der Staatsanwaltschaft.
+<sup>1</sup> Die Polizei ist zuständig für die sofortige Ausweisung gemäss Art. 28b Abs. 4 ZGB. Sie informiert die ausgewiesene Person über den räumlichen Bereich, auf welchen sich die Ausweisung und das Betretungsverbot beziehen, über die Folgen der Missachtung der polizeilichen Ausweisung (Art. 292 StGB[^4]) und über den Termin der Einvernahme bei der Staatsanwaltschaft.
 
 <sup>2</sup> Die Polizei nimmt der ausgewiesenen Person die Schlüssel zur Wohnung ab. Die ausgewiesene Person erhält Gelegenheit, die nötigen Gegenstände des persönlichen Bedarfs mitzunehmen. Sie gibt der Polizei eine Zustelladresse an.
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>1</sup> Die Polizei informiert die gefährdete Person über den unmittelbaren Fortgang des Verfahrens und über geeignete Beratungsstellen.
 
-<sup>2</sup> Die Polizei kann die Verfügung betreffend die Ausweisung und das Betretungsverbot der zuständigen Beratungsstelle übermitteln, wenn die Einwilligung der verletzenden Person oder ein Fall von Art. 5 Abs. 4 dieses Gesetzes vorliegt. Nach Eingang der Mitteilung kontaktiert die Beratungsstelle umgehend die verletzende Person. Lehnt diese eine Beratung ab, werden die übermittelten Unterlagen vernichtet.
+<sup>2</sup> Die Polizei übermittelt die Verfügung betreffend die Ausweisung und das Betretungsverbot der zuständigen Beratungsstelle. Nach Eingang der Mitteilung kontaktiert die Beratungsstelle umgehend die verletzende Person. Lehnt diese eine Beratung ab, werden die übermittelten Unterlagen vernichtet. \*
 
 ###### Art. 5 2. Staatsanwaltschaft a. Entscheid über Ausweisung
 
@@ -69,7 +69,7 @@ beschliesst:
 
 ###### Art. 7 3. Kantonsgerichtspräsidium
 
-<sup>1</sup> Hat die gefährdete Person innert der von der Staatsanwaltschaft verlängerten Frist, spätestens aber innert sieben Tagen nach Erlass des Entscheids der Staatsanwaltschaft beim Kantonsgerichtspräsidium um Anordnung von Schutzmassnahmen nach Art. 28 ff., Art. 172 und 175 ff. ZGB oder Art. 275 f. der Zivilprozessordnung (ZPO)[^4] ersucht, so verlängern sich die Ausweisung und das Betretungsverbot bis zum Entscheid des Kantonsgerichtspräsidiums, längstens aber um zehn Tage.
+<sup>1</sup> Hat die gefährdete Person innert der von der Staatsanwaltschaft verlängerten Frist, spätestens aber innert sieben Tagen nach Erlass des Entscheids der Staatsanwaltschaft beim Kantonsgerichtspräsidium um Anordnung von Schutzmassnahmen nach Art. 28 ff., Art. 172 und 175 ff. ZGB oder Art. 275 f. der Zivilprozessordnung (ZPO)[^5] ersucht, so verlängern sich die Ausweisung und das Betretungsverbot bis zum Entscheid des Kantonsgerichtspräsidiums, längstens aber um zehn Tage.
 
 <sup>2</sup> Das Kantonsgerichtspräsidium informiert die Staatsanwaltschaft unverzüglich über den Eingang des Gesuchs und teilt den Betroffenen die Verlängerung mit.
 
@@ -77,13 +77,13 @@ beschliesst:
 
 ###### Art. 8 Verweis
 
-<sup>1</sup> Das polizeiliche Verfahren sowie das Verfahren vor der Staatsanwaltschaft richtet sich nach dem Staatsverwaltungsgesetz[^5] und der Verwaltungsverfahrensverordnung[^6].
+<sup>1</sup> Das polizeiliche Verfahren sowie das Verfahren vor der Staatsanwaltschaft richtet sich nach dem Staatsverwaltungsgesetz[^6] und der Verwaltungsverfahrensverordnung[^7].
 
-<sup>2</sup> Das Verfahren vor dem Kantonsgerichtspräsidium richtet sich nach der Zivilprozessordnung[^7], soweit nicht andere Verfahrensbestimmungen zur Anwendung gelangen.
+<sup>2</sup> Das Verfahren vor dem Kantonsgerichtspräsidium richtet sich nach der Zivilprozessordnung[^8], soweit nicht andere Verfahrensbestimmungen zur Anwendung gelangen.
 
 ###### Art. 9 Rechtsmittel
 
-<sup>1</sup> Gegen die Verfügung betreffend Ausweisung und Betretungsverbot der Staatsanwaltschaft kann beim Kantonsgerichtspräsidium Beschwerde erhoben werden. Der Beschwerde kommt keine aufschiebende Wirkung zu.
+<sup>1</sup> Gegen die Verfügung betreffend Ausweisung und Betretungsverbot der Staatsanwaltschaft können die ausgewiesene Person und die gefährdete Person beim Kantonsgerichtspräsidium Beschwerde erheben. Der Beschwerde kommt keine aufschiebende Wirkung zu. \*
 
 <sup>2</sup> Der Entscheid des Kantonsgerichtspräsidiums kann beim Obergericht angefochten werden.
 
@@ -101,7 +101,7 @@ beschliesst:
 
 ###### Art. 12 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^8] Es unterliegt dem fakultativen Referendum.
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^9] Es unterliegt dem fakultativen Referendum.
 
 **Informationen zum Erlass**
 
@@ -109,7 +109,8 @@ Ursprüngliche Fundstelle: OGS 2010, 34
 
 geändert durch
 
-- den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43)
+- den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43),
+- das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 52 und 2015, 3)
 
 OGS 2010, 34
 
@@ -119,19 +120,24 @@ OGS 2010, 34
 |---|---|---|---|---|
 | 21.05.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 34 |
 | 03.05.2012 | 01.01.2013 | Art. 6 Abs. 3 | geändert | OGS 2012, 29 |
+| 04.12.2014 | 01.03.2015 | Art. 4 Abs. 2 | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 9 Abs. 1 | geändert | OGS 2014, 52 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.05.2010 | 01.01.2011 | Erstfassung | OGS 2010, 34 |
+| Art. 4 Abs. 2 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
 | Art. 6 Abs. 3 | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
+| Art. 9 Abs. 1 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
 
 [^1]: SR 220
 [^2]: GDB 101.0
-[^3]: SR 311.0
-[^4]: SR 272
-[^5]: GDB 130.1
-[^6]: GDB 133.21
-[^7]: SR 272
-[^8]: Vom Regierungsrat auf den 1. Januar 2011 in Kraft gesetzt (OGS 2010, 42)
+[^3]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
+[^4]: SR 311.0
+[^5]: SR 272
+[^6]: GDB 130.1
+[^7]: GDB 133.21
+[^8]: SR 272
+[^9]: Vom Regierungsrat auf den 1. Januar 2011 in Kraft gesetzt (OGS 2010, 42)
