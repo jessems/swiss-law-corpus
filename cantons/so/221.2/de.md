@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "221.2"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/221.2/versions/3903/show_as_json"
+version: "2015-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/221.2/versions/4366/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16432"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Zivilprozessordnung
 
 (EG ZPO)
 
-Vom 10.03.2010 (Stand 01.01.2012)
+Vom 10.03.2010 (Stand 01.03.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -192,11 +192,11 @@ beschliesst:
 
 <sup>4</sup> Der Verkehr mit dem Bundesrat, mit Regierungen anderer Kantone oder fremder Staaten wird, vorbehältlich besonderer Staatsverträge, durch den Regierungsrat vermittelt.
 
-###### § 22 7. Zeitbestimmungen
+###### § 22 7. Sonntage und Feiertage\*
 
-<sup>1</sup> An Sonntagen und an staatlich anerkannten Feiertagen sollen keine Verhandlungen stattfinden.
+<sup>1</sup> An Sonntagen und an vom Bundesrecht oder vom kantonalen Recht anerkannten Feiertagen sollen keine Verhandlungen stattfinden.\*
 
-<sup>2</sup> Für die Fristbestimmung gemäss Artikel 142 ZPO sind der Pfingstmontag, der 1. Mai, Fronleichnam, Mariä Himmelfahrt und Allerheiligen den staatlich anerkannten Feiertagen gleichgestellt.
+<sup>2</sup> Für die Fristbestimmung gemäss Artikel 142 ZPO gelten als vom kantonalen Recht anerkannte Feiertage: Neujahr, der 2. Januar, Karfreitag, der Ostermontag, Auffahrt, der Pfingstmontag, der 1. Mai, Fronleichnam, Mariä Himmelfahrt, Allerheiligen, der 25. und der 26. Dezember.\*
 
 ###### § 23 8. Pilotprojekte
 
@@ -253,6 +253,9 @@ GS 105, 61
 |---|---|---|---|---|
 | 10.03.2010 | 01.01.2011 | Erlass | Erstfassung | GS 105, 61 |
 | 27.08.2011 | 01.01.2012 | § 6 Abs. 1, a), 5. | aufgehoben | GS 2011, 19 |
+| 12.11.2014 | 01.03.2015 | § 22 | Sachüberschrift geändert | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 22 Abs. 1 | geändert | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 22 Abs. 2 | geändert | GS 2014, 63 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -260,6 +263,9 @@ GS 105, 61
 |---|---|---|---|---|
 | Erlass | 10.03.2010 | 01.01.2011 | Erstfassung | GS 105, 61 |
 | § 6 Abs. 1, a), 5. | 27.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 19 |
+| § 22 | 12.11.2014 | 01.03.2015 | Sachüberschrift geändert | GS 2014, 63 |
+| § 22 Abs. 1 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
+| § 22 Abs. 2 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 
 [^1]: SR 272.
 [^2]: BGS 111.1.
