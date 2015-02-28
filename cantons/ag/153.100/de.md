@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/3089/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/3091/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Organisation des Regierungsrates und der
 kantonalen Verwaltung (Organisationsgesetz)
-Vom 26. März 1985 (Stand 1. August 2013)
+Vom 26. März 1985 (Stand 1. März 2015)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 94 Abs. 1 der Kantonsverfassung,
@@ -30,10 +30,9 @@ Verfassung und Gesetz verpflichtet.
 2
 …*
 § 1a * Personenbezeichnungen
+1
 Die in diesem Gesetz verwendeten Personenbezeichnungen beziehen sich auf beide
 Geschlechter.
-1
-
 § 2
 Nebentätigkeit
 1
@@ -51,13 +50,14 @@ AGS Bd. 11 S. 565
 153.100
 § 2a * Offenlegung der Interessenbindungen
 1
-Jedes Mitglied des Regierungsrates orientiert die Staatskanzlei schriftlich über
-seine
+Jedes Mitglied des Regierungsrates orientiert die Staatskanzlei schriftlich über seine
 a)
 Beteiligungen an Unternehmen des privaten Rechts, die mindestens 5 % des
 Gesellschaftskapitals oder des Stimmrechts ausmachen,
 b)
-Tätigkeiten in Führungs- und Aufsichtsgremien von Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen Rechts sowie die Art dieser Tätigkeiten (amtlich oder privat),
+Tätigkeiten in Führungs- und Aufsichtsgremien von Körperschaften, Anstalten
+und Stiftungen des privaten und des öffentlichen Rechts sowie die Art dieser
+Tätigkeiten (amtlich oder privat),
 c)
 Vertretungsmandate für den Kanton in Organisationen des privaten und des
 öffentlichen Rechts (Konferenzen, Konkordate usw.).
@@ -68,31 +68,29 @@ Die Staatskanzlei führt darüber ein öffentliches Register.
 § 3
 Zugehörigkeit zur Bundesversammlung
 1
-Nicht mehr als ein Mitglied des Regierungsrates darf der Bundesversammlung
-angehören.
+Nicht mehr als ein Mitglied des Regierungsrates darf der Bundesversammlung angehören.
 2
 Wer als Regierungsratsmitglied schon bisher der Bundesversammlung angehörte,
 hat den Vorrang für die Ausübung beider Ämter.
 3
 Den Vorrang bei gleichzeitiger Wahl erhält das in den Ständerat gewählte Mitglied
-und von zwei Ständeräten das mit der grösseren Stimmenzahl gewählte Mitglied,
-sodann das nach Amtsjahren im Regierungsrat und schliesslich das nach Lebensjahren ältere Regierungsratsmitglied.
+und von zwei Ständeräten das mit der grösseren Stimmenzahl gewählte Mitglied, sodann das nach Amtsjahren im Regierungsrat und schliesslich das nach Lebensjahren
+ältere Regierungsratsmitglied.
 4
 Die gleichzeitige Ausübung beider Ämter ist auf 12 Jahre beschränkt, wenn ein
 weiteres Mitglied des Regierungsrates in die Bundesversammlung oder ein Mitglied
 der Bundesversammlung in den Regierungsrat gewählt wird.
 § 4
 Verantwortlichkeiten
-Die strafrechtliche Verfolgung von Mitgliedern des Regierungsrates wegen
-Verbrechen oder Vergehen im Amte bedarf der Ermächtigung des Grossen Rates.
 1
-
+Die strafrechtliche Verfolgung von Mitgliedern des Regierungsrates wegen Verbrechen oder Vergehen im Amte bedarf der Ermächtigung des Grossen Rates.
 § 5
 Verwaltungsorganisation
 1
 Der Regierungsrat schafft im Rahmen dieses Gesetzes eine zweckmässige Verwaltungsorganisation, soweit diese nicht durch andere gesetzliche Bestimmungen festgelegt ist.
 2
-Er passt die Verwaltungsorganisation, namentlich die Gliederung der Departemente und die Zuteilung der freien Aufgaben, veränderten Voraussetzungen an.
+Er passt die Verwaltungsorganisation, namentlich die Gliederung der Departemente
+und die Zuteilung der freien Aufgaben, veränderten Voraussetzungen an.
 § 5a *
 
 2
@@ -103,18 +101,14 @@ Er passt die Verwaltungsorganisation, namentlich die Gliederung der Departemente
 § 5b * Organisation der beruflichen Vorsorge
 1
 Der Grosse Rat kann für die Pensionskassen des kantonalen Personals und der
-Lehrkräfte der Volksschulen selbstständige öffentliche Anstalten mit eigener
-Rechtspersönlichkeit schaffen.
+Lehrkräfte der Volksschulen selbstständige öffentliche Anstalten mit eigener Rechtspersönlichkeit schaffen.
 2
 Die Pensionskassen versichern im Sinne der beruflichen Vorsorge das Alter sowie
 die Risiken Invalidität und Tod der Mitarbeiterinnen und Mitarbeiter des Kantons
-und der Lehrkräfte an den Volksschulen. Die beiden Personalkategorien sind
-gleichwertig zu behandeln.
+und der Lehrkräfte an den Volksschulen. Die beiden Personalkategorien sind gleich wertig zu behandeln.
 3
 Der Grosse Rat regelt Organisation, Verwaltung und Kontrolle der Anstalten sowie
-die Leistungen, die Finanzierung, das Verhältnis zu den Versicherten und Anspruchsberechtigten sowie die Frage der Aufnahme weiterer Arbeitgeber. Er kann
-diese Regelung teilweise den Organen der Anstalten überlassen. Die Regelungen der
-Anstalten bedürfen zu ihrer Gültigkeit der Genehmigung durch den Grossen Rat.
+die Leistungen, die Finanzierung, das Verhältnis zu den Versicherten und Anspruchsberechtigten sowie die Frage der Aufnahme weiterer Arbeitgeber. Er kann diese Re gelung teilweise den Organen der Anstalten überlassen. Die Regelungen der Anstalten bedürfen zu ihrer Gültigkeit der Genehmigung durch den Grossen Rat.
 § 5c *
 
 Umwandlung der Aargauischen Pensionskasse in eine selbstständige öffentliche Anstalt
@@ -128,26 +122,21 @@ oder in die dafür vorgesehene selbstständige öffentliche Anstalt ist die Best
 von Absatz 1 sinngemäss auf die Aargauische Lehrerwitwen- und -waisenkasse
 (ALWWK) anwendbar.
 § 5d * Organisation der kantonalen Unfallversicherung
-Der Grosse Rat kann für die Unfallversicherung des kantonalen Personals, der vom
-Kanton ganz oder teilweise besoldeten Lehrerschaft und des Personals gemeinnütziger Institutionen sowie der Schülerinnen und Schüler bzw. Studentinnen und Studenten an aargauischen Lehranstalten durch Dekret eine eigene Organisation als
-selbständige öffentliche Anstalt mit eigener Rechtspersönlichkeit schaffen.
-
 1
-
+Der Grosse Rat kann für die Unfallversicherung des kantonalen Personals, der vom
+Kanton ganz oder teilweise besoldeten Lehrerschaft und des Personals gemeinnützi ger Institutionen sowie der Schülerinnen und Schüler bzw. Studentinnen und Studenten an aargauischen Lehranstalten durch Dekret eine eigene Organisation als selbständige öffentliche Anstalt mit eigener Rechtspersönlichkeit schaffen.
 § 6
 Sitz der Verwaltung
+1
 Sitz der kantonalen Verwaltung ist Aarau.
 2
 Der Regierungsrat kann einzelne betrieblich geeignete Verwaltungseinheiten und
 unselbstständige Staatsanstalten örtlich ausgliedern.
-1
-
 § 7*
 Verhältnis zum Grossen Rat und zu den Gerichten
+1
 Der Regierungsrat spricht die administrative Zusammenarbeit mit dem Büro des
 Grossen Rates und der Justizleitung ab. *
-
-1
 
 3
 
@@ -161,40 +150,37 @@ aus. Er sorgt für die notwendige Zusammenarbeit zwischen Verwaltung und selbsts
 Die Oberaufsicht des Grossen Rates bleibt vorbehalten.
 § 9*
 Auslagerung von Vollzugsaufgaben
-Der Regierungsrat kann Teile des Vollzugs öffentlicher Aufgaben an Dritte übertragen. Soweit die Vorschriften über das Submissionsverfahren 1) nicht zur Anwendung kommen, gelten die entsprechenden Bestimmungen über die Arbeits- und
-Umweltschutzbedingungen sinngemäss.
+1
+Der Regierungsrat kann Teile des Vollzugs öffentlicher Aufgaben an Dritte übertragen. Soweit die Vorschriften über das Submissionsverfahren 1) nicht zur Anwendung
+kommen, gelten die entsprechenden Bestimmungen über die Arbeits- und Umweltschutzbedingungen sinngemäss.
 2
 Der Regierungsrat überwacht die Erfüllung solcher Aufgaben mittels Kontrolle der
 Leistungsvereinbarung, mittels Beteiligung oder durch andere geeignete Massnahmen. Er stellt den Rechtsschutz sicher.
-1
-
 § 9a * Eingehen von Beteiligungen
+1
 Der Regierungsrat beschliesst das Eingehen einer Beteiligung des Kantons an Unternehmungen zur Erfüllung öffentlicher Aufgaben. Finanzzuständigkeiten des
 Grossen Rates sowie spezialgesetzliche Bestimmungen bleiben vorbehalten.
 2
 Der Regierungsrat erlässt Richtlinien zur Steuerung und Kontrolle der Beteiligungen.
-1
-
 § 10
 Internationale und interkantonale Verträge
-Der Regierungsrat handelt die internationalen und interkantonalen Verträge aus
-und legt sie dem Grossen Rat zur Genehmigung vor, soweit er nicht nach diesem
-oder einem andern Gesetz für den endgültigen Abschluss zuständig ist.
+1
+Der Regierungsrat handelt die internationalen und interkantonalen Verträge aus und
+legt sie dem Grossen Rat zur Genehmigung vor, soweit er nicht nach diesem oder einem andern Gesetz für den endgültigen Abschluss zuständig ist.
 2
 Bei Verträgen oder Vertragsänderungen von geringfügiger Tragweite ist er zum
 endgültigen Abschluss ermächtigt.
-1
-
+3
+Für die Kündigung von Verträgen gelten dieselben Zuständigkeiten wie bei deren
+Abschluss. Vorbehalten bleiben spezielle Bestimmungen in kantonalen Gesetzen
+oder in den Verträgen selbst. *
 § 11 *
 
 …
 
 § 12 * Information
-Der Regierungsrat ist verpflichtet, die Öffentlichkeit nach den Vorschriften des
-Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006 2) zu informieren.
-
 1
-
+Der Regierungsrat ist verpflichtet, die Öffentlichkeit nach den Vorschriften des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006 2) zu informieren.
 1)
 2)
 
@@ -214,17 +200,15 @@ werden können.
 Er überträgt den Departementen durch Verordnung jene Aufgaben, die diese allein
 erfüllen können. Der Weiterzug mittels Verwaltungsbeschwerde bleibt vorbehalten.
 3
-Der Regierungsrat stellt die Befolgung von § 90 Abs. 5 der Kantonsverfassung
-sicher und regelt den Erlass von Richtlinien und Weisungen. *
+Der Regierungsrat stellt die Befolgung von § 90 Abs. 5 der Kantonsverfassung sicher und regelt den Erlass von Richtlinien und Weisungen. *
 4
-Bearbeitung, Archivierung und Schutz von Akten und Daten der kantonalen Verwaltung erfolgen nach den Vorschriften des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG). *
+Bearbeitung, Archivierung und Schutz von Akten und Daten der kantonalen Verwaltung erfolgen nach den Vorschriften des Gesetzes über die Information der Öf fentlichkeit, den Datenschutz und das Archivwesen (IDAG). *
 
 1.2. Der Regierungsrat als Kollegium
 § 14
 Regierungstätigkeit
 1
-Bei der Erfüllung der Regierungstätigkeit kommt der Kollegiumsarbeit Vorrang
-zu.
+Bei der Erfüllung der Regierungstätigkeit kommt der Kollegiumsarbeit Vorrang zu.
 2
 Der Regierungsrat sorgt für eine frühzeitige und wirksame Abstimmung der Tätigkeiten zwischen den Departementen.
 § 15
@@ -233,20 +217,17 @@ Sitzungen
 Der Regierungsrat tritt periodisch zusammen. Der Landammann kann ihn zu ausserordentlichen Sitzungen einberufen.
 § 16
 Landammann
+1
 Der Landammann leitet die Verhandlungen des Regierungsrates. Er sorgt für die
 speditive Vorlage und Erledigung der Geschäfte und stellt die Verbindung zum
 Grossen Rat sicher.
 2
 Bei Verhinderung des Landammanns tritt der Landstatthalter an seine Stelle. Ist
 auch dieser verhindert, so wird er durch das amtsälteste Mitglied vertreten.
-1
-
 § 17
 Protokoll
-Über die Sitzungen des Regierungsrates wird ein Protokoll geführt.
-
 1
-
+Über die Sitzungen des Regierungsrates wird ein Protokoll geführt.
 § 18
 Abstimmungen
 1
@@ -255,30 +236,26 @@ Um gültig verhandeln zu können, müssen wenigstens drei Mitglieder des Regieru
 Jedes anwesende Mitglied ist zur Stimmabgabe verpflichtet.
 3
 Der Regierungsrat entscheidet mit Stimmenmehrheit.
-
+4
+Bei Stimmengleichheit zählt die Stimme des Vorsitzenden doppelt.
 5
 
 153.100
-4
-
-Bei Stimmengleichheit zählt die Stimme des Vorsitzenden doppelt.
-Für das Zurückkommen auf einen Beschluss ist die Zustimmung von mindestens
-drei Mitgliedern erforderlich.
 5
 
+Für das Zurückkommen auf einen Beschluss ist die Zustimmung von mindestens
+drei Mitgliedern erforderlich.
 § 19
 Ausstand
 1
 Für die Verhandlungen des Regierungsrates gelten die Ausstandsvorschriften des
 Gesetzes über die Verwaltungsrechtspflege 1).
 2
-Die Mitglieder des Regierungsrates haben sich bei der Behandlung von Angelegenheiten von juristischen Personen, deren Verwaltungsrat sie von Amtes wegen
-angehören, nicht in den Ausstand zu begeben.
+Die Mitglieder des Regierungsrates haben sich bei der Behandlung von Angelegenheiten von juristischen Personen, deren Verwaltungsrat sie von Amtes wegen angehören, nicht in den Ausstand zu begeben.
 § 20
 Unterzeichnung
 1
-Der Regierungsrat regelt die Unterzeichnungsbefugnis. Die Staatskanzlei führt
-darüber ein öffentliches Register.
+Der Regierungsrat regelt die Unterzeichnungsbefugnis. Die Staatskanzlei führt darüber ein öffentliches Register.
 § 21
 Präsidialentscheide
 1
@@ -292,8 +269,8 @@ Diese sind dem Regierungsrat in der nächsten Sitzung zur Kenntnisnahme vorzuleg
 Staatskanzlei
 1
 Die Staatskanzlei ist die allgemeine Stabsstelle des Regierungsrates. Sie steht unter
-der Leitung des Staatsschreibers beziehungsweise der Staatsschreiberin. Für das
-Generalsekretariat der Staatskanzlei, die Vertretung und Kompetenzverteilung gelten die Bestimmungen über die Departemente sinngemäss. *
+der Leitung des Staatsschreibers beziehungsweise der Staatsschreiberin. Für das Generalsekretariat der Staatskanzlei, die Vertretung und Kompetenzverteilung gelten
+die Bestimmungen über die Departemente sinngemäss. *
 2
 Der Staatsschreiber bereitet die Sitzungen des Regierungsrates vor.
 3
@@ -305,6 +282,8 @@ Der Rechtsdienst des Regierungsrates wird vom Rechtskonsulenten geleitet und ist
 administrativ der Staatskanzlei unterstellt.
 2
 Der Rechtskonsulent ist der Berater des Regierungsrates in Rechtsfragen. Er bereitet für den Regierungsrat die Beschwerdenerledigung vor und prüft die Regierungsgeschäfte in rechtlicher Hinsicht.
+3
+Der Rechtsdienst instruiert Beschwerden gegen Entscheide der Departemente. *
 1)
 
 6
@@ -312,16 +291,11 @@ Der Rechtskonsulent ist der Berater des Regierungsrates in Rechtsfragen. Er bere
 SAR 271.200
 
 153.100
-3
-
-Der Rechtsdienst instruiert Beschwerden gegen Entscheide der Departemente. *
-
 § 24
 Weitere Stabsstellen
+1
 Der Regierungsrat kann unter dem Vorbehalt der Budgethoheit des Grossen Rates
 weitere Stabsstellen schaffen; er regelt deren Unterstellung.
-
-1
 
 3. Die Departemente
 § 25 * Gliederung
@@ -329,71 +303,62 @@ weitere Stabsstellen schaffen; er regelt deren Unterstellung.
 Die Verwaltung wird in 5 Departemente und die Staatskanzlei gegliedert.
 § 26
 Vorsteher
+1
 Jedes Mitglied des Regierungsrates leitet ein Departement.
 2
 Der Regierungsrat entscheidet über die Departementsverteilung zu Beginn jeder
 Amtsperiode und nach Ersatzwahlen. Er regelt die Stellvertretung unter den einzelnen Mitgliedern.
-1
-
 § 27
 Zuteilung der Aufgaben
+1
 Der Regierungsrat teilt die Aufgaben durch Verordnung den 5 Departementen, der
 Staatskanzlei sowie seinen weiteren Stabsstellen zu. *
 2
 Sachlich zusammengehörige Aufgaben teilt er möglichst der gleichen Stelle zu. Er
 strebt dabei eine gleichmässige Belastung und die Vermeidung von Interessenkollisionen an. *
 3
-Freie Aufgaben, die sachlich zusammengehören, sind so weit als möglich dem
-gleichen Departement zuzuweisen. Dabei sind eine gleichmässige Belastung und die
+Freie Aufgaben, die sachlich zusammengehören, sind so weit als möglich dem gleichen Departement zuzuweisen. Dabei sind eine gleichmässige Belastung und die
 Vermeidung von Interessenkollisionen anzustreben.
-1
-
 § 28
 Vorbereitung
-Soweit der Regierungsrat als Gesamtbehörde entscheidet, haben ihm die Departemente über die in ihren Aufgabenkreis fallenden Angelegenheiten Bericht zu erstatten und Antrag zu stellen.
-
 1
-
+Soweit der Regierungsrat als Gesamtbehörde entscheidet, haben ihm die Departemente über die in ihren Aufgabenkreis fallenden Angelegenheiten Bericht zu erstatten und Antrag zu stellen.
 § 29
 Departementsleitung
+1
 Der Vorsteher leitet sein Departement nach den Grundsätzen einer rechtmässigen
 und rationellen Verwaltungsführung im Rahmen der vom Regierungsrat beschlossenen Zielsetzungen. Er informiert den Regierungsrat über alle wichtigen Vorgänge in
 seinem Departement.
-
+§ 30 * Generalsekretariate
 1
+Die allgemeinen Geschäfte eines Departements werden durch dessen Generalsekretariat geführt.
 
 7
 
 153.100
-§ 30 * Generalsekretariate
-1
-Die allgemeinen Geschäfte eines Departements werden durch dessen Generalsekretariat geführt.
 2
+
 Das Generalsekretariat steht unter der Leitung des Generalsekretärs oder der Generalsekretärin, der oder die als Stabschef oder Stabschefin bei der Führung mitwirkt.
 § 31 * Vertretung und Kompetenzaufteilung
+1
 Der Vorsteher oder die Vorsteherin des Departements und der Generalsekretär oder
 die Generalsekretärin unterzeichnen die Verfügungen und Entscheide des Departements.
 2
 Die Departemente können weitere Personen für deren Aufgabenkreise zur Unterzeichnung ermächtigen.
-1
-
 § 32
 Gliederung
+1
 Der Regierungsrat gliedert die Departemente hierarchisch in Abteilungen und Sektionen, bezeichnet Ämter und teilt diese sowie die unselbstständigen Staatsanstalten
 zu.
 2
 Die Ämter und unselbstständigen Staatsanstalten handeln in dem ihnen übertragenen Bereich in eigenem Namen, jedoch unter der Aufsicht des Departements.
-1
-
 § 33
 Abteilungschef
-Der Abteilungschef führt seine Abteilung nach den Grundsätzen einer rechtmässigen und rationellen Verwaltung und im Rahmen der vom Departementsvorsteher
-gesetzten Ziele. Das Gleiche gilt sinngemäss für die unteren Führungsstufen.
-
 1
-
+Der Abteilungschef führt seine Abteilung nach den Grundsätzen einer rechtmässi gen und rationellen Verwaltung und im Rahmen der vom Departementsvorsteher ge setzten Ziele. Das Gleiche gilt sinngemäss für die unteren Führungsstufen.
 § 34
 Kommissionen
+1
 Die gesetzlich vorgesehenen, dem Regierungsrat unterstehenden Kommissionen
 sind den einzelnen Departementen zuzuordnen.
 2
@@ -405,15 +370,13 @@ Der Regierungsrat ist befugt, für die Vorberatung wichtiger Vorlagen oder für 
 4
 Der Regierungsrat legt bei den auf Amtsdauer gewählten Kommissionen Beginn
 und Ende der jeweiligen Amtsperiode fest. *
-1
-
 § 35
 Verwaltungsräte
+1
 Vom Kanton abgeordnete Mitglieder in Verwaltungsräten dürfen diesen während
 höchstens 20 Jahren und bis zum 70. Altersjahr angehören.
 2
 Diese Regelung gilt für Regierungsräte während ihrer Amtszeit nicht.
-1
 
 8
 
@@ -512,33 +475,29 @@ Berührt ein Geschäft mehrere Departemente oder Stabsstellen, bestimmt der Regi
 Der Regierungsrat entscheidet über Kompetenzkonflikte zwischen Departementen.
 § 42
 Mitberichtsverfahren
+1
 Sind mehrere Departemente oder Stabsstellen an einem Geschäft interessiert, wird
 ein Mitberichtsverfahren durchgeführt.
 2
 Die geschäftsleitende Stelle sorgt für die Vollständigkeit der Akten und eine zeitgerechte Abwicklung des Mitberichtsverfahrens.
-1
-
 § 43
 Interdepartementale Koordinationsstellen
+1
 Der Regierungsrat kann für die Abstimmung sachlich abgegrenzter Tätigkeiten
 zwischen den Departementen Koordinationsstellen wie Arbeitsgruppen und Projektleitungen einsetzen.
 2
 In die Koordinationsstellen können auch Mitglieder berufen werden, die der Verwaltung nicht angehören.
-1
 
 6. Übergangs- und Schlussbestimmungen
 § 44
 Verwaltungsrechtspflegegesetz
 1
-Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 2) wird wie folgt
-ergänzt:
+Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 2) wird wie folgt ergänzt:
 Text im betreffenden Erlass eingefügt.
 § 45
 Inkrafttreten, Vollzug
-Dieses Gesetz ist in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens und erlässt die zur Ausführung dieses Gesetzes erforderlichen Bestimmungen.
-
 1
-
+Dieses Gesetz ist in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens und erlässt die zur Ausführung dieses Gesetzes erforderlichen Bestimmungen.
 1)
 
 2)
@@ -589,8 +548,7 @@ Inkrafttreten: 1. Januar 1986 6)
 AGS Bd. 1 S. 121
 AGS Bd. 7 S. 171
 AGS Bd. 7 S. 229, 795
-§ 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons Aargau
-(Finanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit 1. September 1993, aufgehoben. (AGS Bd. 14 S. 421)
+§ 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit 1. September 1993, aufgehoben. (AGS Bd. 14 S. 421)
 AGS Bd. 2 S. 407
 RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
 
@@ -671,6 +629,7 @@ Inkrafttreten
 07.06.2011
 06.12.2011
 05.06.2012
+26.08.2014
 
 01.07.2011
 01.07.2011
@@ -680,6 +639,7 @@ Inkrafttreten
 01.01.2012
 01.01.2013
 01.08.2013
+01.03.2015
 
 12
 
@@ -723,6 +683,7 @@ Element
 § 2a
 § 7 Abs. 1
 § 9a
+§ 10 Abs. 3
 
 Änderung
 eingefügt
@@ -796,6 +757,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
 
 AGS 2011/3-4
 AGS 2011/3-4
@@ -805,6 +767,7 @@ AGS 2011/6-8
 AGS 2011/6-11
 AGS 2012/5-2
 AGS 2013/1-9
+AGS 2015/1-3
 
 153.100
 
@@ -821,6 +784,7 @@ Element
 § 7 Abs. 1
 §9
 § 9a
+§ 10 Abs. 3
 § 11
 § 12
 § 13 Abs. 3
@@ -862,6 +826,7 @@ Beschluss
 06.12.2011
 16.09.1997
 05.06.2012
+26.08.2014
 11.01.2005
 24.10.2006
 11.01.2005
@@ -890,6 +855,7 @@ Inkrafttreten
 01.01.2013
 01.01.1998
 01.08.2013
+01.03.2015
 01.08.2005
 01.07.2008
 01.08.2005
@@ -917,6 +883,7 @@ eingefügt
 totalrevidiert
 geändert
 totalrevidiert
+eingefügt
 eingefügt
 aufgehoben
 totalrevidiert
@@ -946,6 +913,7 @@ AGS 2005 S. 226
 AGS 2012/5-2
 AGS 1997 S. 346
 AGS 2013/1-9
+AGS 2015/1-3
 AGS 2005 S. 226
 AGS 2008 S. 66
 AGS 2005 S. 226
