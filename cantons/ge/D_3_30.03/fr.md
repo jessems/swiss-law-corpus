@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 30.03"
 title: "Règlement d’application de l'article 8A de la loi sur les droits d'enregistrement"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170118/fr"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/170119/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30912"
 format: "pdf"
 ---
@@ -35,11 +35,11 @@ Adaptation périodique et publication
 3 L'adaptation est calculée au mois de janvier de chaque année, la première fois en 2005.
 4 Les montants indexés, arrondis au franc, sont publiés dans le présent règlement; ils sont applicables pour les actes instrumentés et les opérations effectuées dès le 1 er mars de
 chaque année.
-Adaptation au 1er mars 2014
-5 Pour l’adaptation en 2014, le niveau de l’indice s’élève à 103,3 points. (10)
+Adaptation au 1er mars 2015
+5 Pour l’adaptation en 2015, le niveau de l’indice s’élève à 102,9 points. (12)
 6 Les montants indexés s’élèvent à :
-a) valeur maximale des opérations : 1 190 092 F;
-b) réduction du droit de vente : 17 851 F. (10)
+a) valeur maximale des opérations : 1 185 484 F;
+b) réduction du droit de vente : 17 782 F. (12)
 
 Chapitre II Réduction des droits
 Art. 2 Actes et opérations visés par la loi
@@ -124,6 +124,7 @@ Entrée en vigueur
 20.02.2013
 05.02.2014
 15.05.2014
+18.02.2015
 
 01.03.2005
 01.03.2006
@@ -136,6 +137,7 @@ Entrée en vigueur
 01.03.2013
 01.03.2014
 15.05.2014
+01.03.2015
 
 Modifications :
 1. n. : 1/5, 1/6
@@ -149,3 +151,4 @@ Modifications :
 9. n.t. : 1/5, 1/6
 10. n.t. : 1/5, 1/6
 11. n.t. : rectification selon 7C/1, B 2 05 (5/2)
+12. n.t. : 1/5, 1/6
