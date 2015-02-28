@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "130.3"
 title: "Haftungsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/130.3/versions/219/show_as_json"
+version: "2015-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/130.3/versions/1651/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12877"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Haftungsgesetz
 
-vom 24.09.1989 (Stand 01.01.2013)
+(HG)
+
+vom 24.09.1989 (Stand 01.03.2015)
 
 Das Volk des Kantons Obwalden erlässt,
 
@@ -163,8 +165,9 @@ geändert durch
 
 - Staatsverwaltungsgesetz vom 8. Juni 1997, in Kraft seit 1. Juli 1997 (OGS 1997, 83),
 - das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13),
-- den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29)
-- die Ausführungsbestimmungen zur Ergänzung des Gesetzes über die Justizreform (Übergangsrechtliche Anpassung von Erlassen), in Kraft seit 1. Januar 2013 (OGS 2012, 75)
+- den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29),
+- die Ausführungsbestimmungen zur Ergänzung des Gesetzes über die Justizreform (Übergangsrechtliche Anpassung von Erlassen), in Kraft seit 1. Januar 2013 (OGS 2012, 75),
+- das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 52 und 2015, 3)
 
 OGS 1989, 129
 
@@ -191,6 +194,7 @@ OGS 1989, 129
 | 15.03.2007 | 01.08.2007 | Art. 19 Abs. 2, b. | geändert | OGS 2007, 13 |
 | 03.05.2012 | 01.01.2013 | Art. 4 Abs. 2 | geändert | OGS 2012, 29 |
 | 04.12.2012 | 01.01.2013 | Art. 11 Abs. 2 | eingefügt | OGS 2012, 75 |
+| 04.12.2014 | 01.03.2015 | Art. 11 Abs. 2 | geändert | OGS 2014, 52 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -206,6 +210,7 @@ OGS 1989, 129
 | Art. 8 Abs. 2 | 08.06.1997 | 01.07.1997 | geändert | OGS 1997, 83 |
 | Art. 9 Abs. 1 | 08.06.1997 | 01.07.1997 | geändert | OGS 1997, 83 |
 | Art. 11 Abs. 2 | 04.12.2012 | 01.01.2013 | eingefügt | OGS 2012, 75 |
+| Art. 11 Abs. 2 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
 | Titel 3. | 08.06.1997 | 01.07.1997 | geändert | OGS 1997, 83 |
 | Art. 13 | 08.06.1997 | 01.07.1997 | totalrevidiert | OGS 1997, 83 |
 | Art. 14 | 08.06.1997 | 01.07.1997 | totalrevidiert | OGS 1997, 83 |
