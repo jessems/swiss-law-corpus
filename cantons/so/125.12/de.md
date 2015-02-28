@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/4172/show_as_json"
+version: "2015-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/4363/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gerichtsorganisation
 
 (GO)
 
-Vom 13.03.1977 (Stand 01.08.2013)
+Vom 13.03.1977 (Stand 01.03.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -53,7 +53,7 @@ beschliesst:
 
 ###### § 4 1. Anzahl, Wahlart und Stellvertretung
 
-<sup>1</sup> In jeder Einwohnergemeinde wird ein Friedensrichter gewählt. Ist Urnenwahl vorgesehen, richtet sich das Verfahren nach den §§ 54 und 90 des Wahlgesetzes.\*
+<sup>1</sup> In jeder Einwohnergemeinde wird ein Friedensrichter gewählt. Ist Urnenwahl vorgesehen, richtet sich das Verfahren nach § 70 Absatz 1 des Gesetzes über die politischen Rechte (GpR) vom 22. September 1996[^2].\*
 
 <sup>2</sup> Stellvertreter des Friedensrichters ist der Gemeindepräsident der Einwohnergemeinde, in zweiter Linie der Gemeindevizepräsident, alsdann der amtsälteste Gemeinderat.\*
 
@@ -61,11 +61,11 @@ beschliesst:
 
 <sup>3<sup>bis</sup></sup> Zwei oder mehrere Einwohnergemeinden können mittels öffentlich-rechtlichem Vertrag einen Friedensrichterkreis bilden. In diesem Falle ist ein Friedensrichter für alle Einwohnergemeinden im Friedensrichterkreis zuständig. Der Vertrag unterliegt der Genehmigung durch die Gerichtsverwaltungskommission.\*
 
-<sup>4</sup> Ist die Einwohnergemeinde als Partei am Verfahren beteiligt, so hat der Kläger den Friedensrichter einer benachbarten Gemeinde im Amtskreis anzurufen.
+<sup>4</sup> …\*
 
 ###### § 5\* 2. Kompetenzen a) in Zivilsachen
 
-<sup>1</sup> Der Friedensrichter ist die zuständige Schlichtungsbehörde gemäss Artikel 197 der Schweizerischen Zivilprozessordnung (ZPO)[^2], sofern beide bzw. alle Parteien in derselben Gemeinde wohnen oder ihren Sitz haben.
+<sup>1</sup> Der Friedensrichter ist die zuständige Schlichtungsbehörde gemäss Artikel 197 der Schweizerischen Zivilprozessordnung (ZPO)[^3], sofern beide bzw. alle Parteien in derselben Gemeinde wohnen oder ihren Sitz haben.
 
 <sup>2</sup> Ein Schlichtungsverfahren vor dem Friedensrichter findet nicht statt:
 
@@ -99,7 +99,7 @@ beschliesst:
 
 ###### § 9\* 2. Kompetenzen a) in Zivilsachen aa) Prozessleitung
 
-<sup>1</sup> Der Amtsgerichtspräsident ist Instruktionsrichter in Zivilsachen gemäss § 7 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EG ZPO)[^3].
+<sup>1</sup> Der Amtsgerichtspräsident ist Instruktionsrichter in Zivilsachen gemäss § 7 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EG ZPO)[^4].
 
 ###### § 10\* bb) als Einzelrichter
 
@@ -122,10 +122,10 @@ beschliesst:
 - a)\* …
 - b)\* Einsprachen gegen Strafbefehle der Staatsanwälte, der Untersuchungsbeamten der Staatsanwaltschaft, der Friedensrichter und weiterer Behörden;
 - b<sup>bis</sup>)\* …
-- c)\* alle Verbrechen und Vergehen sowie die damit zusammenhängenden Übertretungen, soweit der Staatsanwalt in der Anklage eine Geldstrafe, gemeinnützige Arbeit oder eine Freiheitsstrafe von nicht mehr als 18 Monaten sowie eine Massnahme mit Ausnahme jener nach Artikel 59, 60, 61, 64 und 65 StGB beantragt. Der Amtsgerichtspräsident beurteilt auch Anklagen gegen Unternehmen nach Artikel 102 StGB, wenn ausser dem Unternehmen eine natürliche Person nach Artikel 102a Absatz 3 StGB angeklagt ist, für welche der Staatsanwalt eine der vorgenannten Sanktionen beantragt.
+- c)\* alle Verbrechen und Vergehen sowie die damit zusammenhängenden Übertretungen, soweit der Staatsanwalt in der Anklage eine Geldstrafe, gemeinnützige Arbeit oder eine Freiheitsstrafe von nicht mehr als 18 Monaten sowie eine Massnahme mit Ausnahme jener nach Artikel 59, 60, 61, 64 und 65 StGB beantragt. Der Amtsgerichtspräsident beurteilt auch Anklagen gegen Unternehmen nach Artikel 102 StGB, wenn ausser dem Unternehmen eine natürliche Person nach Artikel 112 Absatz 4 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^5] angeklagt ist, für welche der Staatsanwalt eine der vorgenannten Sanktionen beantragt.
 - d)\* …
 
-<sup>2</sup> Überweist der Amtsgerichtspräsident den Fall in Anwendung von Artikel 334 der Schweizerischen Strafprozessordnung (StPO)[^4] dem Amtsgericht, so tritt er im Verfahren vor Amtsgericht in den Ausstand, falls die beschuldigte Person nicht ausdrücklich darauf verzichtet.\*
+<sup>2</sup> Überweist der Amtsgerichtspräsident den Fall in Anwendung von Artikel 334 der Schweizerischen Strafprozessordnung (StPO)[^6] dem Amtsgericht, so tritt er im Verfahren vor Amtsgericht in den Ausstand, falls die beschuldigte Person nicht ausdrücklich darauf verzichtet.\*
 
 <sup>3</sup> …\*
 
@@ -147,7 +147,7 @@ beschliesst:
 
 ###### § 15 b) in Strafsachen
 
-<sup>1</sup> Das Amtsgericht beurteilt als Strafgericht in Dreierbesetzung alle Verbrechen und Vergehen, für die keine andere Gerichtsbehörde zuständig ist. Es beurteilt auch Anklagen gegen Unternehmen nach Artikel 102 StGB, wenn ausser dem Unternehmen eine natürliche Person nach Artikel 102a Absatz 3 StGB angeklagt ist, für welche der Staatsanwalt eine Sanktion beantragt, deren Anordnung nicht in die Zuständigkeit des Amtsgerichtspräsidenten fällt.\*
+<sup>1</sup> Das Amtsgericht beurteilt als Strafgericht in Dreierbesetzung alle Verbrechen und Vergehen, für die keine andere Gerichtsbehörde zuständig ist. Es beurteilt auch Anklagen gegen Unternehmen nach Artikel 102 StGB, wenn ausser dem Unternehmen eine natürliche Person nach Artikel 112 Absatz 4 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^7] angeklagt ist, für welche der Staatsanwalt eine Sanktion beantragt, deren Anordnung nicht in die Zuständigkeit des Amtsgerichtspräsidenten fällt.\*
 
 <sup>2</sup> …\*
 
@@ -189,7 +189,7 @@ beschliesst:
 
 ###### § 20\* 2. Kompetenzen
 
-<sup>1</sup> Der Haftrichter nimmt die Aufgaben wahr, die die Schweizerische Strafprozessordnung und die Schweizerische Jugendstrafprozessordnung[^5] dem Zwangsmassnahmengericht zuweisen.\*
+<sup>1</sup> Der Haftrichter nimmt die Aufgaben wahr, die die Schweizerische Strafprozessordnung und die Schweizerische Jugendstrafprozessordnung[^8] dem Zwangsmassnahmengericht zuweisen.\*
 
 <sup>2</sup> …\*
 
@@ -209,7 +209,7 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Der Kantonsrat wählt die Oberrichter. Er kann nach Anhörung des Obergerichtes freie Stellen in teilamtliche Stellen mit einem Beschäftigungsgrad von mindestens 50 Prozent aufteilen. Die Mehrheit aller Oberrichter muss im Vollamt angestellt sein.\*
 
-<sup>2</sup> Der Kantonsrat wählt höchstens 5 Ersatzrichter.\*
+<sup>2</sup> Der Kantonsrat wählt höchstens 5 Ersatzrichter. Weitere Ersatzrichter sind die Ersatzrichter des Verwaltungs- und des Versicherungsgerichtes.\*
 
 <sup>3</sup> Ausserordentliche Ersatzrichter sind die Amtsgerichtspräsidenten.
 
@@ -273,7 +273,7 @@ beschliesst:
 - b) Streitigkeiten gemäss Artikel 5 ZPO;
 - c) direkte Klagen gemäss Artikel 8 ZPO;
 - d) Schiedssachen gemäss Artikel 356 Absatz 1 ZPO;
-- e) Beschwerden gegen Verfügungen des kantonalen Handelsregisteramtes gemäss Artikel 165 der Handelsregisterverordnung[^6].
+- e) Beschwerden gegen Verfügungen des kantonalen Handelsregisteramtes gemäss Artikel 165 der Handelsregisterverordnung[^9].
 - f)\* Beschwerden gegen Verfügungen der Grundbuchämter gemäss Artikel 956a-b ZGB.
 
 <sup>2</sup> In den Fällen von Absatz 1 Buchstaben b und c ist der Präsident der Zivilkammer auch für die Anordnung vorsorglicher Massnahmen vor Eintritt der Rechtshängigkeit einer Klage und für eine vorsorgliche Beweisführung (Art. 158 ZPO) zuständig.
@@ -310,7 +310,7 @@ beschliesst:
 
 ###### § 34<sup>ter</sup>\* 2. Sachliche Zuständigkeit
 
-<sup>1</sup> Die kantonale Schlichtungsbehörde ist bei Streitigkeiten nach dem Gleichstellungsgesetz[^7] im Bereich der privatrechtlichen Arbeitsverhältnisse zuständig.
+<sup>1</sup> Die kantonale Schlichtungsbehörde ist bei Streitigkeiten nach dem Gleichstellungsgesetz[^10] im Bereich der privatrechtlichen Arbeitsverhältnisse zuständig.
 
 ###### § 34<sup>quater</sup>\* 3. Sekretariat
 
@@ -376,7 +376,7 @@ beschliesst:
 
 <sup>2</sup> Der Kantonsrat wählt 2 Ersatzrichter.\*
 
-<sup>3</sup> Weitere Ersatzrichter des Verwaltungsgerichtes sind die übrigen Oberrichter und die Ersatzrichter des Obergerichtes.
+<sup>3</sup> Weitere Ersatzrichter des Verwaltungsgerichtes sind die übrigen Oberrichter und die Ersatzrichter des Ober- und des Versicherungsgerichtes.\*
 
 <sup>4</sup> Das Verwaltungsgericht tagt in Dreierbesetzung, zur Beurteilung grundsätzlicher Rechtsfragen in Fünferbesetzung.\*
 
@@ -400,15 +400,15 @@ beschliesst:
 
 <sup>2</sup> Es beurteilt auch Beschwerden gegen Verfügungen und Entscheide der Kantonalen Schätzungskommission und ihres Präsidenten.\*
 
-<sup>3</sup> In Wahl- und Abstimmungsbelangen kann nach Massgabe des Gesetzes über die politischen Rechte[^8] Beschwerde beim Verwaltungsgericht geführt werden.
+<sup>3</sup> In Wahl- und Abstimmungsbelangen kann nach Massgabe des Gesetzes über die politischen Rechte[^11] Beschwerde beim Verwaltungsgericht geführt werden.
 
-<sup>4</sup> In Gemeindeangelegenheiten kann nach Massgabe des Gemeindegesetzes[^9] Beschwerde beim Verwaltungsgericht geführt werden.
+<sup>4</sup> In Gemeindeangelegenheiten kann nach Massgabe des Gemeindegesetzes[^12] Beschwerde beim Verwaltungsgericht geführt werden.
 
 ###### § 50\* c) Ausschluss
 
 <sup>1</sup> Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Kantonsrates, ausgenommen solche betreffend Disziplinarmassnahmen und Auflösung von Dienstverhältnissen.
 
-<sup>2</sup> Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Regierungsrates über[^10]
+<sup>2</sup> Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Regierungsrates über[^13]
 
 - a) Begnadigungen;
 - b) Behördenwahlen;
@@ -437,7 +437,7 @@ beschliesst:
 
 <sup>2</sup> Der Kantonsrat wählt 2 Ersatzrichter.\*
 
-<sup>3</sup> Weitere Ersatzmitglieder sind die übrigen Mitglieder des Obergerichtes.
+<sup>3</sup> Weitere Ersatzrichter sind die übrigen Mitglieder des Obergerichtes sowie die Ersatzrichter des Ober- und des Verwaltungsgerichtes.\*
 
 ###### § 54\* 2. Gesamtgerichtskompetenz
 
@@ -449,14 +449,15 @@ beschliesst:
 
 <sup>1</sup> Der Präsident des Versicherungsgerichtes entscheidet als Einzelrichter über
 
-- a)\* Streitigkeiten nach § 54 mit einem Streitwert bis höchstens 8000 Franken; vorbehalten bleibt Absatz 3;
+- a)\* Streitigkeiten nach § 54 mit einem Streitwert bis höchstens 30'000 Franken; vorbehalten bleibt Absatz 3;
+- a<sup>bis</sup>)\* Beschwerden gegen Zwischenverfügungen;
 - b) Nichteintreten auf offensichtlich verspätete oder sonstwie unzulässige Eingaben sowie Abschreibung eines Verfahrens, wenn kein Urteil und kein Nichteintretensentscheid zu fällen sind;
 - c) Beschwerden, die sich als offensichtlich begründet oder unbegründet erweisen;
 - d) Beschwerden gegen Bussenverfügungen nach der AHV-Gesetzgebung.
 
 <sup>2</sup> Der Präsident kann Streitsachen von grundsätzlicher Bedeutung dem Gesamtgericht übertragen.
 
-<sup>3</sup> Das Gesamtgericht beurteilt sämtliche Streitigkeiten nach dem Kinderzulagengesetz, Klagen nach Artikel 52 AHVG und Klagen gegen die Staatliche Pensionskasse.
+<sup>3</sup> Das Gesamtgericht beurteilt sämtliche Streitigkeiten nach der Gesetzgebung über die Familienzulagen[^14], Forderungen nach Artikel 52 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^15] und Klagen gegen die Staatliche Pensionskasse.\*
 
 ###### § 54<sup>ter</sup>\* 4. Verfahren
 
@@ -464,7 +465,7 @@ beschliesst:
 
 <sup>2</sup> Er bestimmt Organisation und Verfahren der Schiedsgerichte.
 
-## 3.14. Kantonales Steuergericht[^11]
+## 3.14. Kantonales Steuergericht[^16]
 
 ###### § 55 1. Bestand, Wahlart, Stellvertretung und Beschlussfähigkeit
 
@@ -510,7 +511,7 @@ beschliesst:
 - a) Entschädigungen für Enteignungen und öffentlich-rechtliche Eigentumsbeschränkungen;
 - b) Beiträge und Gebühren der Grundeigentümer an öffentliche Anlagen;
 - c)\* …
-- d) Ersatz- und Ausgleichsabgaben nach § 5 des Waldgesetzes vom 29. Januar 1995[^12];
+- d) Ersatz- und Ausgleichsabgaben nach § 5 des Waldgesetzes vom 29. Januar 1995[^17];
 - e) weitere durch Gesetz oder Beschluss des Kantonsrates bezeichnete Gegenstände.
 
 <sup>2</sup> Der Präsident beurteilt als Einzelrichter Streitfälle bis zu einem Streitwert von 6000 Franken.\*
@@ -684,6 +685,8 @@ Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverw
 
 <sup>1</sup> Der Kantonsrat wählt einen Oberstaatsanwalt und dessen Stellvertreter.
 
+<sup>2</sup> Sind der Oberstaatsanwalt und sein Stellvertreter verhindert, wird die Stellvertretung durch einen leitenden Staatsanwalt ausgeübt.\*
+
 ###### § 72\* 2. Kompetenzen
 
 <sup>1</sup> Der Oberstaatsanwalt ist für die gleichmässige Durchsetzung des staatlichen Strafanspruchs im Kanton verantwortlich. Er ist dabei nicht an Weisungen gebunden.
@@ -787,8 +790,8 @@ Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverw
 <sup>2</sup> Amtssitz für die Amtsgerichtspräsidenten und die Amtsgerichte ist für die Amteien\*
 
 - a) Solothurn-Lebern: Solothurn;
-- b) Bucheggberg-Wasseramt[^13]: Solothurn;
-- c) Thal-Gäu[^14]: Balsthal;
+- b) Bucheggberg-Wasseramt[^18]: Solothurn;
+- c) Thal-Gäu[^19]: Balsthal;
 - d) Olten-Gösgen: Olten;
 - e) Dorneck-Thierstein: Dornach.
 
@@ -957,6 +960,8 @@ Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverw
 ###### § 105<sup>bis</sup>\* 3<sup>bis</sup>. Gerichtsverwaltungskommission a) Aufsicht allgemein
 
 <sup>1</sup> Die Gerichtsverwaltungskommission übt die administrative und die fachliche Aufsicht über alle Gerichte aus mit Ausnahme des Obergerichtes, der unter der Aufsicht des Obergerichtes stehenden Gerichte und Kammern (§ 105) sowie des Kantonalen Steuergerichtes.
+
+<sup>1<sup>bis</sup></sup> Über die kantonale Schlichtungsbehörde für Gleichstellung von Frau und Mann sowie die Schlichtungsbehörden für Miet- und Pachtverhältnisse übt die Gerichtsverwaltungskommission nur die fachliche Aufsicht aus.\*
 
 <sup>2</sup> Sie arbeitet dabei mit dem Obergericht und den unter der Aufsicht des Obergerichtes stehenden Gerichten und Kammern zusammen und sorgt für gegenseitige Information.
 
@@ -1367,6 +1372,18 @@ GS 87, 195
 | 12.12.2012 | 01.08.2013 | § 59 Abs. 2 | geändert | GS 2012, 84 |
 | 12.12.2012 | 01.08.2013 | § 91<sup>bis</sup> Abs. 3 | geändert | GS 2012, 84 |
 | 12.12.2012 | 01.05.2013 | § 122<sup>quater</sup> | eingefügt | GS 2012, 84 |
+| 12.11.2014 | 01.03.2015 | § 4 Abs. 1 | geändert | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 4 Abs. 4 | aufgehoben | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 12 Abs. 1, c) | geändert | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 15 Abs. 1 | geändert | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 23 Abs. 2 | geändert | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 47 Abs. 3 | geändert | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 53 Abs. 3 | geändert | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 54<sup>bis</sup> Abs. 1, a) | geändert | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 54<sup>bis</sup> Abs. 1, a<sup>bis</sup>) | eingefügt | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 54<sup>bis</sup> Abs. 3 | geändert | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 71 Abs. 2 | eingefügt | GS 2014, 63 |
+| 12.11.2014 | 01.03.2015 | § 105<sup>bis</sup> Abs. 1<sup>bis</sup> | eingefügt | GS 2014, 63 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1375,8 +1392,10 @@ GS 87, 195
 | Erlass | 13.03.1977 | 01.05.1977 | Erstfassung | GS 87, 195 |
 | § 1<sup>bis</sup> | 10.03.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1 | 16.02.1992 | 01.07.1992 | geändert | - |
+| § 4 Abs. 1 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 4 Abs. 2 | 16.05.2006 | 01.01.2007 | geändert | - |
 | § 4 Abs. 3<sup>bis</sup> | 10.03.2010 | 01.01.2011 | eingefügt | - |
+| § 4 Abs. 4 | 12.11.2014 | 01.03.2015 | aufgehoben | GS 2014, 63 |
 | § 5 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
 | § 6 Abs. 1 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 6 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
@@ -1390,6 +1409,7 @@ GS 87, 195
 | § 12 Abs. 1, b) | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 12 Abs. 1, b<sup>bis</sup>) | 05.11.2003 | 01.08.2005 | aufgehoben | - |
 | § 12 Abs. 1, c) | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 12 Abs. 1, c) | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 12 Abs. 1, d) | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 12 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 12 Abs. 3 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
@@ -1402,6 +1422,7 @@ GS 87, 195
 | § 13 Abs. 4 | 06.12.2006 | 01.05.2007 | geändert | - |
 | § 14 | 12.06.1994 | 01.08.1994 | totalrevidiert | - |
 | § 15 Abs. 1 | 16.05.2006 | 01.01.2007 | geändert | - |
+| § 15 Abs. 1 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 15 Abs. 2 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | Titel 3.5. | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 16 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
@@ -1419,6 +1440,7 @@ GS 87, 195
 | § 23 Abs. 1 | 23.06.2004 | 01.08.2005 | geändert | - |
 | § 23 Abs. 1<sup>bis</sup> | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 23 Abs. 2 | 23.06.2004 | 01.08.2005 | geändert | - |
+| § 23 Abs. 2 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 24 Abs. 2, c) | 02.12.1990 | 01.04.1991 | aufgehoben | - |
 | § 24 Abs. 2, d) | 05.11.2003 | 01.08.2005 | aufgehoben | - |
 | § 24 Abs. 2, f) | 05.11.2003 | 01.08.2005 | geändert | - |
@@ -1460,6 +1482,7 @@ GS 87, 195
 | § 46 | 05.11.2003 | 01.08.2005 | aufgehoben | - |
 | § 47 Abs. 1 | 23.06.2004 | 01.08.2005 | geändert | - |
 | § 47 Abs. 2 | 23.06.2004 | 01.08.2005 | geändert | - |
+| § 47 Abs. 3 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 47 Abs. 4 | 12.06.1994 | 01.08.1994 | geändert | - |
 | § 47 Abs. 5 | 12.06.1994 | 01.08.1994 | aufgehoben | - |
 | § 48 Abs. 1 | 12.06.1994 | 01.08.1994 | geändert | - |
@@ -1476,10 +1499,14 @@ GS 87, 195
 | § 53 | 28.06.1987 | 01.01.1988 | totalrevidiert | - |
 | § 53 Abs. 1 | 23.06.2004 | 01.08.2005 | geändert | - |
 | § 53 Abs. 2 | 23.06.2004 | 01.08.2005 | geändert | - |
+| § 53 Abs. 3 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 54 | 28.06.1987 | 01.01.1988 | totalrevidiert | - |
 | § 54<sup>bis</sup> | 28.06.1987 | 01.01.1988 | eingefügt | - |
 | § 54<sup>bis</sup> | 12.06.1994 | 01.08.1994 | totalrevidiert | - |
 | § 54<sup>bis</sup> Abs. 1, a) | 12.06.1994 | 01.08.1994 | geändert | - |
+| § 54<sup>bis</sup> Abs. 1, a) | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
+| § 54<sup>bis</sup> Abs. 1, a<sup>bis</sup>) | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
+| § 54<sup>bis</sup> Abs. 3 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 54<sup>ter</sup> | 28.06.1987 | 01.01.1988 | eingefügt | - |
 | § 55 Abs. 1 | 12.12.2012 | 01.08.2013 | geändert | GS 2012, 84 |
 | § 55 Abs. 2 | 12.12.2012 | 01.08.2013 | geändert | GS 2012, 84 |
@@ -1533,6 +1560,7 @@ GS 87, 195
 | Titel 5. | 05.11.2003 | 01.08.2005 | geändert | - |
 | Titel 5.1. | 05.11.2003 | 01.08.2005 | geändert | - |
 | § 71 | 05.11.2003 | 01.08.2005 | totalrevidiert | - |
+| § 71 Abs. 2 | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
 | § 72 | 05.11.2003 | 01.08.2005 | totalrevidiert | - |
 | § 73 | 05.11.2003 | 01.08.2005 | totalrevidiert | - |
 | Titel 5.2. | 05.11.2003 | 01.08.2005 | eingefügt | - |
@@ -1601,6 +1629,7 @@ GS 87, 195
 | § 104 | 05.11.2003 | 01.08.2005 | aufgehoben | - |
 | § 105 | 23.06.2004 | 01.08.2005 | totalrevidiert | - |
 | § 105<sup>bis</sup> | 23.06.2004 | 01.08.2005 | eingefügt | - |
+| § 105<sup>bis</sup> Abs. 1<sup>bis</sup> | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
 | § 106 Abs. 1 | 23.06.2004 | 01.08.2005 | geändert | - |
 | § 106 Abs. 4 | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 106 Abs. 5 | 23.06.2004 | 01.08.2005 | eingefügt | - |
@@ -1625,16 +1654,21 @@ GS 87, 195
 | § 122<sup>quater</sup> | 12.12.2012 | 01.05.2013 | eingefügt | GS 2012, 84 |
 
 [^1]: Aufgehoben. Es gilt die KV vom 8. Juni 1986.
-[^2]: SR 272.
-[^3]: BGS 221.2.
-[^4]: SR 312.0.
-[^5]: SR 312.1.
-[^6]: SR 221.411.
-[^7]: SR 151.1.
-[^8]: GS 93, 1060 (BGS 113.111).
-[^9]: GS 92, 325 (BGS 131.1).
-[^10]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^11]: Fassung im ganzen Erlass nach § 260 Absatz 5 StG vom 1. Dezember 1985; GS 90, 185.
-[^12]: BGS 931.11.
-[^13]: Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
-[^14]: Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
+[^2]: BGS 113.111.
+[^3]: SR 272.
+[^4]: BGS 221.2.
+[^5]: SR 312.0.
+[^6]: SR 312.0.
+[^7]: SR 312.0.
+[^8]: SR 312.1.
+[^9]: SR 221.411.
+[^10]: SR 151.1.
+[^11]: GS 93, 1060 (BGS 113.111).
+[^12]: GS 92, 325 (BGS 131.1).
+[^13]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+[^14]: SR 836.1 und SR 836.2.
+[^15]: SR 831.10.
+[^16]: Fassung im ganzen Erlass nach § 260 Absatz 5 StG vom 1. Dezember 1985; GS 90, 185.
+[^17]: BGS 931.11.
+[^18]: Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
+[^19]: Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
