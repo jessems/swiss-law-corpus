@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "132.1"
 title: "Gesetz über den Kantonsrat"
 lang: "de"
-version: "2012-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/132.1/versions/86/show_as_json"
+version: "2015-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/132.1/versions/925/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13595"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Kantonsrat
 
 (Kantonsratsgesetz)
 
-vom 21.04.2005 (Stand 01.07.2012)
+vom 21.04.2005 (Stand 01.03.2015)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -87,7 +87,9 @@ beschliesst:
 
 <sup>1</sup> Die Mitglieder des Kantonsrats und des Regierungsrats haben bei Wahlen und Sachgeschäften, die sie unmittelbar betreffen, in den Ausstand zu treten, insbesondere:
 
-- a. wenn sie selber oder eine ihnen gemäss Art. 14 Abs. 1 Bst. a und b des Gerichtsorganisationsgesetzes[^2] nahestehende Person in die Wahl kommen;
+- a. \* wenn sie selber oder eine der nachstehenden Personen in die Wahl kommen:
+  -  die Ehegattin oder der Ehegatte, die Partnerin oder der Partner einer eingetragenen Partnerschaft oder faktischen Lebensgemeinschaft, Verwandte in gerader Linie sowie bis und mit dem dritten Grade der Seitenlinie, Adoptiv- oder Stiefeltern oder Adoptiv- oder Stiefkinder oder Verschwägerte bis und mit dem dritten Grade; der durch eine Ehe, eingetragene Partnerschaft oder faktische Lebensgemeinschaft begründete Ausstandsgrund bleibt nach deren Auflösung bestehen;
+  -  Personen, für welche sie als Vormundin, Vormund, Beiständin oder Beistand tätig sind oder tätig waren;
 - b. wenn ein Geschäft einer natürlichen oder juristischen Person zur Beratung steht, an dem sie in Beratungsfunktion bzw. in deren Leitung oder Diensten sie mitgewirkt haben;
 - c. wenn sie aus einem Geschäft einen unmittelbaren und persönlichen Nutzen ziehen oder Nachteil erleiden können.
 
@@ -95,7 +97,7 @@ beschliesst:
 
 ###### Art. 9 Entschädigung
 
-<sup>1</sup> Die Entschädigung der Ratsmitglieder richtet sich nach dem Behördengesetz[^3].
+<sup>1</sup> Die Entschädigung der Ratsmitglieder richtet sich nach dem Behördengesetz[^2].
 
 ## 1.3. Fraktionen
 
@@ -143,7 +145,7 @@ beschliesst:
 
 ###### Art. 15 Einberufung
 
-<sup>1</sup> Die Ratspräsidentin oder der Ratspräsident beruft die Sitzungen in den Fällen von Art. 68 der Kantonsverfassung[^4] oder auf Beschluss der Ratsleitung ein.
+<sup>1</sup> Die Ratspräsidentin oder der Ratspräsident beruft die Sitzungen in den Fällen von Art. 68 der Kantonsverfassung[^3] oder auf Beschluss der Ratsleitung ein.
 
 <sup>2</sup> Die ordentlichen Sitzungsdaten werden von der Ratsleitung für das Amtsjahr im Voraus festgelegt, ausserordentliche Sitzungsdaten in der Regel mindestens vier Wochen vorher, und im Amtsblatt veröffentlicht.
 
@@ -221,7 +223,7 @@ beschliesst:
 - c. die Landschreiberin oder der Landschreiber;
 - d. \* die Ratssekretärin oder der Ratssekretär.
 
-<sup>2</sup> Sie fördern die Zusammenarbeit und gegenseitige Information zwischen Ratsleitung, Kommissionen, Fraktionen und Regierungsrat.[^5]
+<sup>2</sup> Sie fördern die Zusammenarbeit und gegenseitige Information zwischen Ratsleitung, Kommissionen, Fraktionen und Regierungsrat.[^4]
 
 <sup>3</sup> Eine Stellvertretung der Präsidentinnen und Präsidenten der Fraktionen ist nur ausnahmsweise bei Vorliegen eines ausserordentlichen Verhinderungsgrundes möglich, wenn die Fraktion sonst nicht in der Ratsleitung vertreten wäre. \*
 
@@ -296,8 +298,8 @@ beschliesst:
 
 <sup>1</sup> Die Rechtspflegekommission, unter Vorbehalt besonderer gesetzlicher Regelungen:
 
-- a. \* übt die Oberaufsicht über die Rechtspflege (Gerichtsbehörden, Strafuntersuchungsbehörden, Betreibungs- und Konkursamt) und den Datenschutz, eingeschlossen Budget und Rechnung, aus;
-- b. \* berät die Anträge zur Wahl der Staatsanwaltschaft vor und bereitet die Wahl der Gerichtspräsidien vor;
+- a. \* übt die Oberaufsicht über die Rechtspflege (Gerichtsbehörden, Strafuntersuchungsbehörden, Steuerrekurskommission, Betreibungs- und Konkursamt, Schlichtungsbehörde) und den Datenschutz, eingeschlossen Budget und Rechnung, aus;
+- b. \* berät die Anträge zur Wahl der Staatsanwaltschaft und der Steuerrekurskommission vor und bereitet die Wahl der Gerichtspräsidien vor;
 - c. berät die Erlasse der Gerichtsorganisation und der Rechtspflege vor;
 - d. berät vor oder entscheidet über Begnadigungsgesuche;
 - e. berät vor oder beantwortet Petitionen;
@@ -360,7 +362,7 @@ beschliesst:
 
 <sup>1</sup> Die Untersuchungskommission bestimmt die für ihre Ermittlung erforderlichen verfahrensmässigen und personellen Vorkehren.
 
-<sup>2</sup> Für die Ermittlung des Sachverhalts und die Beweiserhebung gelten sachgemäss die Bestimmungen der Verordnung über das Verwaltungsgerichtsverfahren[^6]. Anwendbar ist ebenfalls Art. 292 des Schweizerischen Strafgesetzbuchs[^7]. Die Untersuchungskommission kann insbesondere:
+<sup>2</sup> Für die Ermittlung des Sachverhalts und die Beweiserhebung gelten sachgemäss die Bestimmungen der Verordnung über das Verwaltungsgerichtsverfahren[^5]. Anwendbar ist ebenfalls Art. 292 des Schweizerischen Strafgesetzbuchs[^6]. Die Untersuchungskommission kann insbesondere:
 
 - a. Zeuginnen oder Zeugen einvernehmen und von ihnen Akten edieren;
 - b. Auskunftspersonen befragen;
@@ -598,7 +600,7 @@ beschliesst:
 - b. jährlich eine rollende Integrierte Aufgaben- und Finanzplanung;
 - c. besondere Planungsberichte oder Berichte zu einzelnen Sachbereichen.
 
-<sup>2</sup> Der Regierungsrat und das Obergericht unterbreiten dem Kantonsrat jährlich bzw. zweijährlich Geschäfts- und Verwaltungsberichte sowie jährlich Budget und Staatsrechnung. \*
+<sup>2</sup> Der Regierungsrat und das Obergericht unterbreiten dem Kantonsrat jährlich Geschäfts- und Verwaltungsberichte sowie Budget und Staatsrechnung. \*
 
 <sup>3</sup> Der Regierungsrat unterbreitet mit seiner Stellungnahme Geschäftsberichte und Rechnungen öffentlich-rechtlicher Anstalten und anderer Träger kantonaler öffentlicher Aufgaben, welche auf Grund besonderer Vorschriften der Genehmigung oder Kenntnisnahme durch den Kantonsrat bedürfen.
 
@@ -628,19 +630,19 @@ beschliesst:
 
 ###### Art. 66 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^8]
+<sup>1</sup> ...[^7]
 
 ###### Art. 67 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Geschäftsordnung für den Kantonsrat vom 12. März 1971[^9] wird aufgehoben.
+<sup>1</sup> Die Geschäftsordnung für den Kantonsrat vom 12. März 1971[^8] wird aufgehoben.
 
 ###### Art. 68 Inkrafttreten und Referendum
 
-<sup>1</sup> Das Gesetz tritt auf Beginn der kantonsrätlichen Amtsdauer 2006 in Kraft[^10]. Es unterliegt dem fakultativen Referendum.
+<sup>1</sup> Das Gesetz tritt auf Beginn der kantonsrätlichen Amtsdauer 2006 in Kraft[^9]. Es unterliegt dem fakultativen Referendum.
 
 **Informationen zum Erlass:**
 
-Urspüngliche Fundstelle: OGS 2005, 27 und 34;
+Urspüngliche Fundstelle: OGS 2005, 27 und 34
 
 geändert durch:
 
@@ -649,7 +651,9 @@ geändert durch:
 - den Nachtrag vom 11. März 2010, in Kraft seit 1. Mai 2010 (OGS 2010, 15 und 19),
 - das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. I. 4. und OGS 2010, 41),
 - Art. 105 des Finanzhaushaltsgesetzes vom 11. März 2010, in Kraft seit 1. Januar 2012 (OGS 2010, 13 und 20),
-- Nachtrag vom 15. März 2012, in Kraft seit 1. Juli 2012 (OGS 2012, 15 und 27)
+- Nachtrag vom 15. März 2012, in Kraft seit 1. Juli 2012 (OGS 2012, 15 und 27),
+- das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 52 und 2015, 3),
+- Gesetz über die Anpassungen im Anschluss an die Evaluation der Justizreform (Rechtspflegebehörden) vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 54 und 2015, 6)
 
 OGS 2005, 27
 
@@ -676,12 +680,21 @@ OGS 2005, 27
 | 15.03.2012 | 01.07.2012 | Art. 23 Abs. 4 | eingefügt | OGS 2012, 15 |
 | 15.03.2012 | 01.07.2012 | Art. 56 Abs. 3 | geändert | OGS 2012, 15 |
 | 15.03.2012 | 01.07.2012 | Art. 56 Abs. 4 | eingefügt | OGS 2012, 15 |
+| 04.12.2014 | 01.03.2015 | Art. 8 Abs. 1, a. | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 8 Abs. 1, a., 1. | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 8 Abs. 1, a., 2. | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 30 Abs. 1, a. | geändert | OGS 2014, 54 |
+| 04.12.2014 | 01.03.2015 | Art. 30 Abs. 1, b. | geändert | OGS 2014, 54 |
+| 04.12.2014 | 01.03.2015 | Art. 61 Abs. 2 | geändert | OGS 2014, 54 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.04.2005 | 30.06.2006 | Erstfassung | OGS 2005, 27 |
+| Art. 8 Abs. 1, a. | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
+| Art. 8 Abs. 1, a., 1. | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 8 Abs. 1, a., 2. | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
 | Art. 20 Abs. 1, f. | 15.03.2012 | 01.07.2012 | geändert | OGS 2012, 15 |
 | Art. 23 Abs. 1, d. | 26.06.2009 | 01.07.2009 | eingefügt | OGS 2009, 34 |
 | Art. 23 Abs. 3 | 15.03.2012 | 01.07.2012 | geändert | OGS 2012, 15 |
@@ -689,8 +702,10 @@ OGS 2005, 27
 | Art. 29 Abs. 1, e. | 11.03.2010 | 01.01.2012 | geändert | OGS 2010, 13 |
 | Art. 30 Abs. 1, a. | 25.01.2008 | 01.11.2008 | geändert | OGS 2008, 14 |
 | Art. 30 Abs. 1, a. | 11.03.2010 | 01.01.2012 | geändert | OGS 2010, 13 |
+| Art. 30 Abs. 1, a. | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 54 |
 | Art. 30 Abs. 1, b. | 11.03.2010 | 01.05.2010 | geändert | OGS 2010, 15 |
 | Art. 30 Abs. 1, b. | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 30 Abs. 1, b. | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 54 |
 | Art. 49 Abs. 1 | 26.06.2009 | 01.07.2009 | geändert | OGS 2009, 34 |
 | Art. 50 | 26.06.2009 | 01.07.2009 | totalrevidiert | OGS 2009, 34 |
 | Art. 51 | 26.06.2009 | 01.07.2009 | totalrevidiert | OGS 2009, 34 |
@@ -700,14 +715,14 @@ OGS 2005, 27
 | Art. 56 Abs. 3 | 15.03.2012 | 01.07.2012 | geändert | OGS 2012, 15 |
 | Art. 56 Abs. 4 | 15.03.2012 | 01.07.2012 | eingefügt | OGS 2012, 15 |
 | Art. 61 Abs. 2 | 11.03.2010 | 01.01.2012 | geändert | OGS 2010, 13 |
+| Art. 61 Abs. 2 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 54 |
 
 [^1]: GDB 101.0
-[^2]: GDB 134.1; Art. 14 des Gerichtsorganisationsgesetzes wurde mit dem Gesetz über die Justizreform vom 21. Mai 2010 (OGS 2010, 33) aufgehoben; lückenfüllend kann auf Art. 47 ZPO (SR 272) verwiesen werden (vgl. VVGE 1985 und 1986 Nr. 66 Erw. 3)
-[^3]: GDB 130.4
-[^4]: GDB 101.0
-[^5]: Mit Nachtrag vom 15. März 2012 (OGS 2012, 15) wurde Art. 23 Abs. 2 inhaltlich nicht geändert
-[^6]: GDB 134.14
-[^7]: SR 311.0
-[^8]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2005, 7 konsultiert werden
-[^9]: OGS 1973, 12, OGS 1980, 44, OGS 1986, 121, OGS 1989, 9, OGS 1993, 50, OGS 1999, 68
-[^10]: Vom Regierungsrat auf 30. Juni 2006 in Kraft gesetzt
+[^2]: GDB 130.4
+[^3]: GDB 101.0
+[^4]: Mit Nachtrag vom 15. März 2012 (OGS 2012, 15) wurde Art. 23 Abs. 2 inhaltlich nicht geändert
+[^5]: GDB 134.14
+[^6]: SR 311.0
+[^7]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2005, 7 konsultiert werden
+[^8]: OGS 1973, 12, OGS 1980, 44, OGS 1986, 121, OGS 1989, 9, OGS 1993, 50, OGS 1999, 68
+[^9]: Vom Regierungsrat auf 30. Juni 2006 in Kraft gesetzt
