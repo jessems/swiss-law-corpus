@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "127.10"
 title: "Gesetz über die Rechtsanwälte und Rechtsanwältinnen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/76027/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/76029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15188"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz über die Rechtsanwälte und
 Rechtsanwältinnen (Anwaltsgesetz,
 AnwG)
-Vom 10. Mai 2000 (Stand 1. Januar 2011)
+Vom 10. Mai 2000 (Stand 1. März 2015)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 71 Absatz 1 der Kantonsverfassung, in Ausführung des
@@ -42,30 +42,29 @@ Die gelegentliche Parteivertretung ist auch andern handlungsfähigen Personen ge
 Parteivertretung in besonderen Verfahren
 1
 Jede handlungsfähige Person ist berechtigt, Parteien zu vertreten vor
-dem Versicherungsgericht, dem Steuergericht, der Kantonalen Schätzungskommission und vor andern Spezialverwaltungsgerichten. In arbeitsrechtlichen Streitigkeiten im vereinfachten Verfahren sind zudem auch qualifizierte Angestellte einer Arbeitnehmer- oder Arbeitgeberorganisation als
-Parteivertreter zugelassen.
-2
-Im Übrigen richtet sich die Parteivertretung nach Artikel 68 und 204 Absatz 3 der Schweizerischen Zivilprozessordnung2) sowie nach Artikel 127
-der Schweizerischen Strafprozessordnung3).
+dem Versicherungsgericht, dem Steuergericht, der Kantonalen Schätzungskommission und vor andern Spezialverwaltungsgerichten. In arbeitsrechtlichen Streitigkeiten im vereinfachten Verfahren sind auch qualifizierte Vertreter und Vertreterinnen einer Arbeitnehmer- oder Arbeitgeberorganisation als Parteivertreter zugelassen. In summarischen Verfahren betreffend
+Miete und Pacht von Wohn- und Geschäftsräumen sind auch qualifizierte
+Vertreter und Vertreterinnen einer Mieter- oder Vermieterorganisation
+oder einer Liegenschaftsverwaltung zugelassen.*
+
 1)
-2)
-3)
 
 SR 935.61.
-SR 272.
-SR 312.0.
 
 GS 95, 133
 
 1
 
 127.10
+2
+
+Im Übrigen richtet sich die Parteivertretung nach Artikel 68 und 204 Absatz 3 der Schweizerischen Zivilprozessordnung 1) sowie nach Artikel 127
+der Schweizerischen Strafprozessordnung2).
 § 4
 Ausschluss von der Parteivertretung
 1
 In den Fällen von § 2 Absatz 2 und von § 3 kann das Gericht Personen von
-der Parteivertretung ausschliessen, wenn es zur gehörigen Wahrung der
-Interessen der Partei erforderlich erscheint.
+der Parteivertretung ausschliessen, wenn es zur gehörigen Wahrung der Interessen der Partei erforderlich erscheint.
 § 5
 Staatliche Aufsicht
 1
@@ -79,9 +78,13 @@ Prüfung
 1
 Die Anwaltsprüfung wird von der Juristischen Prüfungskommission abgenommen.
 2
-Die Juristische Prüfungskommission besteht aus 5 Mitgliedern und 5 Ersatzmitgliedern, darunter je zwei im solothurnischen Anwaltsregister eingetragenen und im Kanton praktizierenden Rechtsanwälten oder Rechtsanwältinnen.
+Die Juristische Prüfungskommission besteht aus 5 Mitgliedern und 5
+Ersatzmitgliedern, darunter je zwei im solothurnischen Anwaltsregister
+eingetragenen und im Kanton praktizierenden Rechtsanwälten oder
+Rechtsanwältinnen.
 3
-Der Regierungsrat wählt den Präsidenten oder die Präsidentin, den Vizepräsidenten oder die Vizepräsidentin, die übrigen Mitglieder und die Ersatzmitglieder. Ausserordentliche Stellvertretungen bezeichnet das zuständige Departement.
+Der Regierungsrat wählt den Präsidenten oder die Präsidentin, den Vizepräsidenten oder die Vizepräsidentin, die übrigen Mitglieder und die
+Ersatzmitglieder. Ausserordentliche Stellvertretungen bezeichnet das zuständige Departement.
 4
 Der Regierungsrat regelt die Zulassungsvoraussetzungen, das erforderliche Praktikum und die Prüfung in einer Verordnung.
 § 8
@@ -103,12 +106,18 @@ In das kantonale Anwaltsregister kann sich eintragen lassen, wer die fachlichen 
 Der Regierungsrat regelt die Anforderungen an die Berufshaftpflichtversicherung in einer Verordnung.
 3
 Die Eintragung im kantonalen Anwaltsregister wird im Amtsblatt veröffentlicht, ebenso die Löschung des Registereintrags.
-4
-Name, Vorname, Geburtsjahr und Geschäftsadresse der im Register eingetragenen Rechtsanwälte und Rechtsanwältinnen werden periodisch veröffentlicht.
+1)
+2)
 
 2
 
+SR 272.
+SR 312.0.
+
 127.10
+4
+
+Name, Vorname, Geburtsjahr und Geschäftsadresse der im Register eingetragenen Rechtsanwälte und Rechtsanwältinnen werden periodisch veröffentlicht.
 § 10
 Substitution
 1
@@ -131,8 +140,8 @@ Aufsichtsbehörde ist die Anwaltskammer.
 Die Anwaltskammer besteht aus 5 Mitgliedern und 5 Ersatzmitgliedern,
 wovon je 3 den solothurnischen Gerichten angehören und je 2 im kantonalen Anwaltsregister eingetragen sind.
 3
-Der Regierungsrat wählt den Präsidenten oder die Präsidentin, den Vizepräsidenten oder die Vizepräsidentin, die übrigen Mitglieder und die Ersatzmitglieder. Ausserordentliche Vertretungen bezeichnet das zuständige
-Departement.
+Der Regierungsrat wählt den Präsidenten oder die Präsidentin, den Vizepräsidenten oder die Vizepräsidentin, die übrigen Mitglieder und die
+Ersatzmitglieder. Ausserordentliche Vertretungen bezeichnet das zuständige Departement.
 4
 Das zuständige Departement führt das Sekretariat; der Sekretär oder die
 Sekretärin hat beratende Stimme.
@@ -156,6 +165,8 @@ Die Anwaltskammer wird von Amtes wegen oder auf Anzeige hin tätig.
 3
 
 127.10
+2
+
 Die Gerichte und die Verwaltungsbehörden des Kantons melden der Anwaltskammer unverzüglich Vorfälle, welche den Wegfall der Voraussetzungen für die Eintragung in das Anwaltsregister nach dem Bundesgesetz zur
 Folge haben oder die Berufsregeln verletzen könnten. Insbesondere melden:*
 a)
@@ -173,8 +184,6 @@ Frist zur schriftlichen Stellungnahme.
 Die Anwaltskammer beschliesst auf Antrag des Präsidenten oder der Präsidentin die Einleitung eines Disziplinarverfahrens. In Bagatellfällen kann
 sie von der Einleitung eines Verfahrens absehen; dieser Beschluss wird auch
 dem Anzeiger oder der Anzeigerin eröffnet.
-2
-
 § 14
 Instruktion
 1
@@ -198,7 +207,7 @@ informiert.
 Das Berufsausübungsverbot wird im Amtsblatt veröffentlicht.
 § 15bis* Anwendbares Verfahrensrecht
 1
-Soweit nichts anderes bestimmt ist, finden auf das Verfahren die Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen2) Anwendung.
+Soweit nichts anderes bestimmt ist, finden auf das Verfahren die Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen 2) Anwendung.
 
 1)
 2)
@@ -228,9 +237,9 @@ Franken, im Wiederholungsfall bis 100'000 Franken bestraft.
 § 18
 Parteivertretung in hängigen Verfahren
 1
-Wer die Voraussetzung nach § 2 Absatz 1 dieses Gesetzes nicht erfüllt
-und eine Partei in einem Verfahren vertritt, das am 1. Januar 2001 hängig
-ist, darf die Vertretung bis zum Entscheid der betreffenden Instanz weiterführen.
+Wer die Voraussetzung nach § 2 Absatz 1 dieses Gesetzes nicht erfüllt und
+eine Partei in einem Verfahren vertritt, das am 1. Januar 2001 hängig ist,
+darf die Vertretung bis zum Entscheid der betreffenden Instanz weiterführen.
 § 19
 Parteivertretung ohne Eintragung im Anwaltsregister
 1
@@ -242,7 +251,7 @@ handlungsfähig ist;
 b)
 ein juristisches Studium an einer schweizerischen Universität abgeschlossen hat;
 c)
-nicht strafrechtlich wegen Handlungen verurteilt ist, die mit der Parteivertretung nicht zu vereinbaren sind und deren Eintrag im Strafregister nicht gelöscht ist;
+nicht strafrechtlich wegen Handlungen verurteilt ist, die mit der Par teivertretung nicht zu vereinbaren sind und deren Eintrag im Strafregister nicht gelöscht ist;
 d)
 in der Lage ist, die Parteivertretung unabhängig auszuüben;
 e)
@@ -283,7 +292,7 @@ Publiziert im Amtsblatt vom 8. September 2000.
 BGS 128.211.
 
 127.10
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 25.06.2003
 05.11.2003
@@ -293,6 +302,7 @@ Beschluss
 10.03.2010
 10.03.2010
 10.03.2010
+12.11.2014
 
 Inkrafttreten
 01.01.2004
@@ -303,6 +313,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.03.2015
 
 Element
 § 13 Abs. 2
@@ -313,6 +324,7 @@ Element
 § 15bis
 § 16 Abs. 2
 § 17
+§ 3 Abs. 1
 
 Änderung
 geändert
@@ -323,17 +335,19 @@ geändert
 eingefügt
 geändert
 totalrevidiert
+geändert
 
 GS Fundstelle
--
+GS 2014, 63
 
 7
 
 127.10
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 2 Abs. 1
 §3
+§ 3 Abs. 1
 § 13 Abs. 2
 § 14 Abs. 3
 § 15 Abs. 2
@@ -346,6 +360,7 @@ Element
 Beschluss
 05.11.2003
 10.03.2010
+12.11.2014
 25.06.2003
 10.03.2010
 10.03.2010
@@ -356,6 +371,7 @@ Beschluss
 Inkrafttreten
 01.08.2005
 01.01.2011
+01.03.2015
 01.01.2004
 01.01.2011
 01.01.2011
@@ -369,9 +385,11 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 totalrevidiert
 
 GS Fundstelle
+GS 2014, 63
 -
