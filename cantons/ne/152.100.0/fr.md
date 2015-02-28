@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/60454/fr"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/60455/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ et de la chancellerie d'Etat
 
 Etat au
 er
-1 septembre 2014
+1 mars 2015
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -57,11 +57,11 @@ La chancellerie d'Etat est dirigée par la chancelière ou le chancelier d'Etat.
 
 Organisation
 
-Art. 3
+Art. 32)
 
 1
 
-Les départements et la chancellerie d'Etat disposent:
+Les départements disposent:
 
 a) d'un secrétariat général chargé des tâches de coordination, de planification,
 de conseil et d'information;
@@ -70,8 +70,24 @@ c) des établissements, institutions et autres organismes qui leur sont
 rattachés.
 2
 
+La chancellerie d'Etat dispose des services nécessaires à l'exécution de ses
+tâches.
+3
+
 Les services peuvent se subdiviser en offices ou autres unités administratives.
 
+o
+
+FO 2013 N 31
+1)
+RSN 152.100
+2)
+er
+Teneur selon A du 11 février 2015 (FO 2015 N° 6) avec effet au 1 mars 2015
+
+1
+
+152.100.0
 CHAPITRE 2
 Tâches générales
 Département des
@@ -81,18 +97,9 @@ santé
 Art. 4 Le Département des finances et de la santé (DFS) assume les tâches
 dévolues à l’Etat dans les domaines des finances, des contributions publiques,
 de la santé publique, des communes, des relations entre les Eglises et l'Etat,
-
-o
-
-FO 2013 N 31
-1)
-RSN 152.100
-
-1
-
-152.100.0
 ainsi qu'en matière de bâtiments et de logement, d'organisation et
 d'informatique.
+
 Département de la
 justice, de la
 sécurité et de la
@@ -161,105 +168,98 @@ Dispositions finales
 Abrogation du droit Art. 11
 en vigueur
 
-Les actes du Conseil d'Etat suivants sont abrogés:
-
-a) arrêté fixant les attributions et l'organisation des départements et de la
-chancellerie d'Etat, du 25 mai 20052) (RSN 152.100.0);
-b) arrêté fixant provisoirement les attributions et l'organisation
-départements et de la chancellerie d'Etat, du 28 mai 20133);
-2)
-
 2
 
-FO 2005 N° 40
+Les actes du Conseil d'Etat suivants sont abrogés:
+
+152.100.0
+a) arrêté fixant les attributions et l'organisation des départements et de la
+chancellerie d'Etat, du 25 mai 20053) (RSN 152.100.0);
+b) arrêté fixant provisoirement les attributions et l'organisation
+départements et de la chancellerie d'Etat, du 28 mai 20134);
 
 des
 
-152.100.0
 c) arrêté portant adaptation provisoire de la réglementation cantonale à l'arrêté
 fixant provisoirement les attributions et l'organisation des départements et
-de la chancellerie d'Etat, du 28 mai 20134);
+de la chancellerie d'Etat, du 28 mai 20135);
 d) arrêté complémentaire portant adaptation provisoire de la réglementation
 cantonale à l'arrêté fixant provisoirement les attributions et l'organisation
-des départements et de la chancellerie d'Etat, du 17 juin 20135);
+des départements et de la chancellerie d'Etat, du 17 juin 20136);
 e) règlement d'organisation du Département de la justice, de la sécurité et des
-finances, du 20 février 20066) (RSN 152.100.01);
+finances, du 20 février 20067) (RSN 152.100.01);
 f) arrêté instituant le Département de la justice, de la sécurité et des finances
 comme autorité cantonale de surveillance du contrôle des habitants, du 25
-mai 20057) (RSN 152.100.010);
+mai 20058) (RSN 152.100.010);
 g) arrêté instituant le Département de la justice, de la sécurité et des finances
-comme autorité cantonale de surveillance de l'état civil, du 25 mai 20058)
+comme autorité cantonale de surveillance de l'état civil, du 25 mai 20059)
 (RSN 152.100.011);
 h) règlement d'organisation du Département de la santé et des affaires
-sociales, du 24 mars 20109) (RSN 152.100.02);
+sociales, du 24 mars 201010) (RSN 152.100.02);
 i) règlement d'organisation du Département de la gestion du territoire, du 8
-mars 200610) (RSN 152.100.03);
+mars 200611) (RSN 152.100.03);
 j) arrêté instituant le Département de la gestion du territoire comme autorité
 cantonale de surveillance en matière d'exécution de la législation fédérale
-sur le droit foncier rural, du 25 mai 200511) (RSN 152.100.030);
+sur le droit foncier rural, du 25 mai 200512) (RSN 152.100.030);
 k) arrêté instituant le Département de la gestion du territoire comme autorité
-cantonale de surveillance du registre foncier, du 25 mai 200512) (RSN
+cantonale de surveillance du registre foncier, du 25 mai 200513) (RSN
 152.100.031);
 l) règlement d'organisation du Département de l'économie, du 10 décembre
-200713) (RSN 152.100.04);
+200714) (RSN 152.100.04);
 m) arrêté instituant le Département de l'économie comme autorité cantonale
 inférieure de surveillance des offices des poursuites et des faillites, du 25
-mai 200514) (RSN 152.100.040);
+mai 200515) (RSN 152.100.040);
 n) arrêté instituant le Département de l'économie comme autorité cantonale de
-surveillance du registre du commerce, du 25 mai 200515) (RSN
+surveillance du registre du commerce, du 25 mai 200516) (RSN
 152.100.041);
-o) règlement d'organisation du Département de l'éducation, de la culture et
-des sports, du 18 octobre 200616) (RSN 152.100.05);
-
 3)
 
-FO 2013 N° 22
+FO 2005 N° 40
 FO 2013 N° 22
 5)
-FO 2013 N° 25
+FO 2013 N° 22
 6)
-FO 2006 N° 15
+FO 2013 N° 25
 7)
-FO 2005 N° 40
+FO 2006 N° 15
 8)
 FO 2005 N° 40
 9)
-FO 2010 N° 12
-10)
-FO 2006 N° 19
-11)
 FO 2005 N° 40
+10)
+FO 2010 N° 12
+11)
+FO 2006 N° 19
 12)
 FO 2005 N° 40
 13)
-FO 2007 N° 96
-14)
 FO 2005 N° 40
+14)
+FO 2007 N° 96
 15)
 FO 2005 N° 40
 16)
-FO 2006 N° 80
+FO 2005 N° 40
 4)
 
 3
 
 152.100.0
-p) règlement d'organisation de la chancellerie d'Etat, du 14 février 2007 17)
+o) règlement d'organisation du Département de l'éducation, de la culture et
+des sports, du 18 octobre 200617) (RSN 152.100.05);
+p) règlement d'organisation de la chancellerie d'Etat, du 14 février 2007 18)
 (RSN 152.100.06).
-Adaptation du droit Art. 12
+Adaptation du droit Art. 12 1Le service juridique de l'Etat est chargé d'adapter, sans procédure
 en vigueur
-
-1
-
-Entrée en vigueur
-
-1
-
-Le service juridique de l'Etat est chargé d'adapter, sans procédure
 formelle, les actes du Conseil d'Etat figurant au Recueil systématique de la
+
 législation neuchâteloise (RSN) à la nouvelle dénomination des départements
 et à leurs nouvelles attributions.
+Entrée en vigueur
+
 Art. 13
+
+1
 
 Le présent arrêté entre en vigueur le 1er août 2013.
 
@@ -269,13 +269,15 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 17)
+18)
 
 4
 
+FO 2006 N° 80
 FO 2007 N° 14
 
 152.100.0
-ANNEXE18)
+ANNEXE
 NOUVELLE STRUCTURE DE L'ADMINISTRATION CANTONALE
 DÈS LE 1ER AOÛT 2013
 Composition des départements et de la chancellerie d'Etat
@@ -319,18 +321,16 @@ Service des poursuites et faillites
 Office des poursuites
 Office des faillites
 Police neuchâteloise
-18)
+Service de la sécurité civile et militaire
 19)
 
-Teneur selon A du 27 novembre 2013 (FO 2013 N° 48) avec effet immédiat
+Teneur selon A du 27 novembre 2013 (FO 2013 N° 48) avec effet immédiat et A du 19
 er
-Teneur selon A du 19 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 septembre
-2014
+novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 septembre 2014
 
 5
 
 152.100.0
-Service de la sécurité civile et militaire
 Service de la culture
 Office du patrimoine et de l'archéologie
 Office des archives de l'Etat
@@ -385,12 +385,11 @@ Station viticole et encavage de l'Etat
 Service de la consommation et des affaires vétérinaires
 Service de la géomatique et du registre foncier
 Office du registre foncier du Littoral et du Val-de-Travers
+Office du registre foncier des Montagnes et du Val-de-Ruz
 
 6
 
 152.100.0
-Office du registre foncier des Montagnes et du Val-de-Ruz
-
 Département de l'économie et de l'action sociale (DEAS)
 Secrétariat général
 Office de conciliation en matière du travail
@@ -417,5 +416,9 @@ Office de recouvrement et d'avances des contributions d'entretien
 Office des bourses
 Office cantonal de l'assurance-maladie
 Service de statistique
+
+Chancellerie d'Etat
+Office des relations extérieures et de la communication
+Service d'achat, de logistique et des imprimés
 
 7
