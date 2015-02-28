@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25.01"
 title: "Règlement d’application de la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2014-11-12"
-source: "https://www.lexfind.ch/tolv/175082/fr"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/175083/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31383"
 format: "pdf"
 ---
@@ -25,9 +25,9 @@ vu la loi sur les renseignements et les dossiers de police et la délivrance des
 arrête :
 
 Chapitre I Communication des renseignements
-Art. 1 Service des passeports et de la nationalité
-En cas de perte ou de vol de passeport, le service des passeports et de la nationalité est autorisé à recevoir des renseignements du service de police compétent en matière de
-renseignements(10) afin de pouvoir se conformer aux articles 8 et 9 de l’ordonnance du Conseil fédéral relative aux passeports, du 17 juillet 1959.
+Art. 1 (11) Service Suisses (secteur passeports)
+En cas de perte ou de vol de passeport, le service Suisses (secteur passeports) est autorisé à recevoir des renseignements du service de police compétent en matière de
+renseignements afin de pouvoir se conformer aux articles 8 et 9 de l’ordonnance du Conseil fédéral relative aux passeports, du 17 juillet 1959.
 Art. 2 (9) Direction générale des véhicules
 Le directeur général de la direction générale des véhicules est autorisé à recevoir des renseignements du service de police compétent en matière de renseignements (10) afin de
 pouvoir faire application des dispositions de la loi fédérale sur la circulation routière, du 19 décembre 1958, plus particulièrement de ses articles 14 et 16.
@@ -107,6 +107,10 @@ de bonne vie et mœurs
 23.04.2014
 12.11.2014
 
+28.01.2015
+
+01.03.2015
+
 Modifications :
 1. n.t. : 6/1
 2. n.t. : 6
@@ -120,3 +124,4 @@ Modifications :
 9. n.t. : 2
 10. n.t. : Remplacement de « service des dossiers » par « service de police compétent en matière de renseignements » : 1, 2, 3;
 n.t. : 4
+11. n.t. : 1
