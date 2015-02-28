@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.155.1"
 title: "Vollzugsverordnung zur Taxordnung des Universitätsspitals Zürich"
 lang: "de"
-version: "2014-01-01"
-source: "https://zh.odat.ch/cc/813.155.1-083.html"
+version: "2015-03-01"
+source: "https://zh.odat.ch/cc/813.155.1-088.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23641"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -82,6 +82,7 @@ Weitere Leistungen, soweit sie nicht bereits durch die Grundtaxe bzw. die Entsch
 | 15. Sitzwache | Fr. 60 pro Stunde |
 | 16. Zusatzbett für Begleitperson | Fr. 100 pro Nacht |
 | 17. Alle weiteren Leistungen, für die keine Tarifpositionen in einem Tarifregelwerk vorhanden sind | Fr. 120 pro Stunde, zuzüglich Sachkosten |
+| 18.<sup>[^5]</sup> Von Patienten gewünschte Kopien der Patientendokumentation | Fr. 1 pro Kopie / Fr. 50 pro Datenträger |
 
 ###### § 3 Schulunterricht
 
@@ -107,59 +108,60 @@ Das Spital verrechnet Leistungen der Kategorie ambulant Basis nach § 10 der Tax
 
 <sup>2</sup> Die Rechnungsstellung für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes richtet sich nach der von der Spitaldirektion bezeichneten Vorgehensweise in der Taxordnung § 16.
 
-###### § 8[^4] Ambulante Fallpauschalen für ästhetische Chirurgie und weitere Leistungen
+###### § 8 Ambulante Fallpauschalen für ästhetische Chirurgie und weitere Leistungen
 
-<sup>1</sup> In der Kategorie ambulant Basis werden für folgende Eingriffe nachstehende Fallpauschalen/Pauschalen verrechnet (in Franken):
+<sup>1</sup> In der Kategorie ambulant Basis werden für folgende Eingriffe nachstehende Fallpauschalen/Pauschalen verrechnet (in Franken):[^6]
 
-| a. Face Lift partiell | 6 000 |
+| 1. Face Lift partiell | 6 000 |
 |---|---|
-| b. Rhinoplastik (einfach) | 4 400 |
-| c. Ohrenanlegeplastik einseitig | 3 750 |
-| beidseitig | 5 000 |
-| d. Blepharoplastik ambulant in Lokalanästhesie \* | 3 000 |
-| in der Tagesklinik in Lokalanästhesie \* | 4 000 |
-| in der Tagesklinik in Vollnarkose \* | 5 000 |
+| 2. Rhinoplastik (einfach) | 4 400 |
+| 3. Ohrenanlegeplastik |  |
+| beidseitig in Lokalanästhesie | 3 000 |
+| beidseitig in Vollnarkose | 3 500 |
+| 4. Blepharoplastik ambulant in Lokalanästhesie\* | 3 000 |
+| in der Tagesklinik in Lokalanästhesie\* | 4 000 |
+| in der Tagesklinik in Vollnarkose\* \* Der Preis gilt immer für die Behandlung von 2 Lidern | 5 000 |
 
-\* Der Preis gilt immer für die Behandlung von 2 Lidern
+- 5. Botulinumtoxinbehandlungen Stirne 450 Stirne und Augen 500 einzelne kleine Region 150 Hyperhidrosetherapie Achseln 700 Hyperhidrosetherapie Hände und Füsse 1 200 Filler 450 bei Kombination mehrerer Botulinumtoxin-behandlungen Preisreduktion 100
+- 6. Xanthelasmen Entfernung einseitig 300 Xanthelasmen Entfernung beidseitig 500
+- 7. Narbenkorrektur klein ambulant in Lokalanästhesie 800
+- 8. Narbenkorrektur klein in Tagesklinik 4 000
+- 9. Eigenfettunterspritzung in Lokalanästhesie 4 000
+- 10. Eigenfettunterspritzung in Tagesklinik in Vollnarkose 6 000
+- 11. Liposuction eine Region 4 500 Liposuction pro weitere Region 800
+- 12. Zuschlag Zusatznacht pro Nacht 1 000
+- 13. Celulite Single Procedure Set 2 900
+- 14. Laparoskopische Sterilisation 1 900
+- 15. Einlage Gynefix 400
+- 16. Einlage Kupferspirale (ohne Operationssaalbenutzung) 350
+- 17. Einlage Hormonspirale (ohne Operationssaalbenutzung) 550
+- 18. ambulante Beratung und Abgabe Pille danach 60
+- 19. PraenaTest <sup>®</sup> 1 500
+- 20. Vaso Vasostomie 7 500
+- 21. Vasektomie 1 200
+- 22. Hodenbiopsie 1 500
+- 23. O-Arm/Iso-C (CT-ähnliche Bildgebung), 1 Region 1 000 O-Arm/Iso-C, pro weitere Region 200
+- 24. Excor Mobile Gerätewechsel 7 000
+- 25. SIRT Therapie 32 000
+- 26. Zirkumzision in Lokalanästhesie 1 300
+- 27. Endobarrier (Implantat) bei nichtoperativer Behandlung 4 600 zur Gewichtsabnahme
+- 28. Zuschlag Labor-Leistungen für ambulante Barzahler 1 100
+- 29. Zuschlag Labor-Leistungen für ambulante Barzahler 2 200
+- 30. Zuschlag Radiologie-Leistungen für ambulante Selbstzahler 1 150
+- 31. Zuschlag Radiologie-Leistungen für ambulante Selbstzahler 2 300
 
-| e. Botulinumtoxin Behandlungen |  |
-|---|---|
-| Stirne | 450 |
-| Stirne und Augen | 500 |
-| einzelne kleine Region | 150 |
-| Hyperhidrosetherapie Achseln | 700 |
-| Hyperhidrosetherapie Hände und Füsse | 1 200 |
-| Filler | 450 |
-| Bei Kombination mehrerer Botulinumtoxin-behandlungen Preisreduktion | 100 |
-| f. Xanthelasmen Entfernung einseitig | 300 |
-| Xanthelasmen Entfernung beidseitig | 500 |
-| g. Narbenkorrektur klein ambulant in Lokalanästhesie | 800 |
-| h. Narbenkorrektur klein in Tagesklinik | 4 000 |
-| i. Eigenfettunterspritzung ambulant in Lokalanästhesie | 4 000 |
-| j. Eigenfettunterspritzung in Tagesklinik in Vollnarkose | 6 000 |
-| k. Liposuction eine Region | 4 500 |
-| Liposuction pro weitere Region | 800 |
-| l. Zuschlag Zusatznacht pro Nacht | 1 000 |
-| m. Celulite Single Procedure Set | 2 900 |
-| n. Laparoskopische Sterilisation | 1 900 |
-| o. Einlage Gynefix (ohne Operationssaalbenutzung) | 400 |
-| p. Einlage Kupferspirale (ohne Operationssaalbenutzung) | 350 |
-| q. Einlage Hormonspirale (ohne Operationssaalbenutzung) | 550 |
-| r. ambulante Beratung und Abgabe Pille danach | 60 |
-| s. PraenaTest<sup>®</sup> | 1 500 |
-| t. Vasektomie | 1 200 |
-| u. Vaso Vasostomie | 7 500 |
-| v. Hodenbiopsie | 1 500 |
-| w. O-Arm/Iso-C (CT ähnliche Bildgebung), 1. Region | 1 000 |
-| O-Arm/Iso-C, pro weitere Region | 200 |
-| x. Excor Mobile Gerätewechsel | 7 000 |
-| y. SIRT Therapie | 32 000 |
+<sup>2</sup> Für die Kombination mehrerer Eingriffe werden deren Taxen wie folgt verrechnet:
 
-| <sup>2</sup>Für die Kombination mehrerer Eingriffe werden deren Taxen wie folgt verrechnet: a. Kombination mehrerer ästhetischer Eingriffe teuerster Eingriff | zu 100% |
+- a. Kombination mehrerer ästhetischer Eingriffe
+
+| teuerster Eingriff | zu 100% |
 |---|---|
 | ab dem zweiten Eingriff | zu 50% |
-| b. Kombination von Pflicht- und ästhetischen Leistungen in gleicher Körperregion |  |
+
+- b. Kombination von Pflicht- und ästhetischen Leistungen in gleicher Körperregion
+
 | Hauptleistung (Pflichtleistung) | zu 100% |
+|---|---|
 | erste zusätzliche Nichtpflichtleistung | zu 75% |
 | zweite zusätzliche Nichtpflichtleistung | zu 50% |
 
@@ -175,43 +177,40 @@ Das Spital verrechnet Leistungen der Kategorie ambulant Basis nach § 10 der Tax
 
 ###### § 10 Zusätzlich verrechenbare Grundleistungen
 
-Besondere diagnostische oder therapeutische Leistungen, die im Bereich der obligatorischen Krankenpflegeversicherung im Sinne von Art. 49 Abs. 2 des Bundesgesetzes über die Krankenversicherung[^5] nicht oder teilweise nicht in den allgemeinen Pauschalen enthalten sind (z.B. im SwissDRG Tarif unbewertete Transplantationsleistungen, Psychiatriepflege), werden gesondert in Rechnung gestellt.
+Besondere diagnostische oder therapeutische Leistungen, die im Bereich der obligatorischen Krankenpflegeversicherung im Sinne von Art. 49 Abs. 2 des Bundesgesetzes über die Krankenversicherung[^7] nicht oder teilweise nicht in den allgemeinen Pauschalen enthalten sind (z.B. im SwissDRG Tarif unbewertete Transplantationsleistungen, Psychiatriepflege), werden gesondert in Rechnung gestellt.
 
-*Spital-Baserate*
+###### § 11 Spital-Baserate – Tagespauschalen
 
-| § 11. | Die Spital-Baserate beträgt (in Franken pro Fall): Zürcherische Patientinnen und Patienten | Schweizerische Patientinnen und Patienten | Ausländische Patientinnen und Patienten |
-|---|---|---|---|
-| Baserate | 13 300 | 14 600 | 15 900 |
-
-###### § 12 Tagespauschalen
-
-Die Tagespauschalen für Psychiatriepatienten betragen (in Franken pro Tag):
+Die Spital-Baserate beträgt (in Franken pro Fall):
 
 |  | Zürcherische Patientinnen und Patienten | Schweizerische Patientinnen und Patienten | Ausländische Patientinnen und Patienten |
 |---|---|---|---|
-| Psychiatrie | 1190 | 1308 | 1427 |
+| Baserate § 12. Franken pro Tag): | 13 300 Die Tagespauschalen für Psychiatriepatienten betragen (in Zürcherische Patientinnen und Patienten | 14 600 Schweizerische Patientinnen und Patienten | 15 900 Ausländische Patientinnen und Patienten |
+| Psychiatrie § 13. <sup>1</sup>stimmt sich die Grundtaxe wie folgt: | 1190 Für die nachfolgenden Behandlungen und Eingriffe be | 1308 | 1427 |
 
-###### § 13 Sonderregelung Grundtaxe
-
-<sup>1</sup> Für die nachfolgenden Behandlungen und Eingriffe bestimmt sich die Grundtaxe wie folgt:
+*Sonderregelung Grundtaxe*
 
 - a. Im SwissDRG Tarif unbewertete Transplantationsleistungen werden nach den Ansätzen (Gesamtkosten) gemäss den gesamtschweizerisch geltenden Verträgen über die Fallabwicklung und Abgeltung von nicht durch SwissDRG geregelten Leistungen im Zusammenhang mit der Transplantation von Soliden Organen und hämatopoietischen Stammzellen abgegolten,
-- b. [^4] weitere Eingriffe gemäss nachstehenden Fallpreispauschalen (in Franken):
-  - 1. Face Lift Total 12 000
-  - 2. Rhinoplastik 7 800
-  - 3. Oberarmlift (beidseits) 7 000
-  - 4. Mammareduktionsplastik (beidseits) 11 000
-  - 5. Mammaaugmentationsplastik\*, Mammadeformität\* 8 000
-  - 6. Mammaimplantatewechsel\* 6 000
-  - 7. Mammaaugmentation mit Eigenfett Ersteingriff 12 000
-  - 8. Mammaaugmentation mit Eigenfett Folgeeingriff 8 000
-  - 9. Mastopexie 9 000
-  - 10. periareoläre Mastopexie 7 000 Subkutane Mastektomie (beidseits) 7 000
-  - 11. Abdominoplastik 11 000
-  - 12. Mini Abdominoplastik 7 000
-  - 13. Oberschenkellift (beidseitig) 12 000
-  - 14. Narben-/Weichteilkorrektur mittel 6 000
-  - 15. Narben-/Weichteilkorrektur gross 8 000
+- b. [^6] weitere Eingriffe, Leistungen und Implantate gemäss nachstehenden Fallpreispauschalen (in Franken):
+
+| 1. Face Lift Total | 12 000 |
+|---|---|
+| 2. Rhinoplastik | 7 800 |
+| 3. Oberarmlift (beidseits) | 7 000 |
+| 4. Mammareduktionsplastik (beidseits) | 11 000 |
+| 5. Mammaaugmentationsplastik\*, Mammadeformität\* | 8 000 |
+| 6. Mammaimplantatewechsel\* | 6 000 |
+| 7. Mammaaugmentation mit Eigenfett Ersteingriff | 12 000 |
+| 8. Mammaaugmentation mit Eigenfett Folgeeingriff | 8 000 |
+| 9. Mastopexie | 9 000 |
+| 10. periareoläre Mastopexie | 7 000 |
+| Subkutane Mastektomie (beidseits) | 7 000 |
+| 11. Abdominoplastik | 11 000 |
+| 12. Mini Abdominoplastik | 7 000 |
+| 13. Oberschenkellift (beidseitig) | 12 000 |
+| 14. Narben-/Weichteilkorrektur mittel | 6 000 |
+| 15. Narben-/Weichteilkorrektur gross | 8 000 |
+
   - 16. Eigenfettunterspritzung stationär 8 000
   - 17. Celulite Single Procedure Se 2 900
   - 18. Laparoskopische Sterilisation (Einzeleingriff) 1 900
@@ -224,12 +223,20 @@ Die Tagespauschalen für Psychiatriepatienten betragen (in Franken pro Tag):
 - 25. renale Symphatikusdenervation 13 000
 - 26. O-Arm/Iso-C (CT ähnliche Bildgebung), 1. Region 1 000 O-Arm/Iso-C pro weitere Region 200
 - 27. Excor Mobile Gerätewechsel 7 000
+- 28. Endobarrier (Implantat) bei nichtoperativer 4 600 Behandlung zur Gewichtsabnahme
 
 <sup>2</sup> Bei Eingriffen gemäss § 13 lit. b mit Implantaten werden diese separat verrechnet. \* Brustimplantat (pro Implantat) 1 000 \*\* Verrechnung von Spirale oder Implanon zusätzlich Preis je nach Modell
 
 <sup>3</sup> Für die Durchführung eines einseitigen Eingriffs bei einer Pauschale, die beide Seiten umfasst, werden 75% der Pauschale verrechnet.
 
 <sup>4</sup> Für die Kombination mehrerer Eingriffe und für die Korrektur ästhetischer Operationen richten sich die Preise nach § 8 Abs. 2 und 3 dieser Verordnung.
+
+*Unbewertete DRG*
+
+| § 13 a.<sup>[^5]</sup> Zürcherische Patientinnen und Patienten | Schweizerische Patientinnen und Patienten | Ausländische Patientinnen und Patienten |
+|---|---|---|
+| Frührehabilitationen (in Franken pro Tag): 2786 | 3065 | 3371 |
+| Hotellerie-Leistungen für Pflegepatienten (in Franken pro Tag): 500 | 500 | 500 |
 
 ###### § 14 Zusatztaxe
 
@@ -240,7 +247,7 @@ Die Tagespauschalen für Psychiatriepatienten betragen (in Franken pro Tag):
 | Halbprivatabteilung | 570 | 570 | 590 |
 | Privatabteilung | 1010 | 1010 | 1070 |
 
-<sup>2</sup> Wenn der Patient / die Patientin auf der Intensiv-Verbrennungs- oder Sterilpflegestation liegt, wird während dieser Zeit die Zusatztaxe nicht verrechnet.
+<sup>2</sup> Wenn der Patient / die Patientin auf der Intensiv-, Verbrennungs- oder Sterilpflegestation liegt, wird während dieser Zeit die Zusatztaxe nicht verrechnet.[^6]
 
 ###### § 15 Verlegung
 
@@ -262,5 +269,7 @@ Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 [^2]: LS 813.155.
 [^3]: Fassung gemäss B vom 12. Dezember 2012 (OS 68, 76; ABl 2012-12-21). In Kraft seit 1. Januar 2013.
 [^4]: Fassung gemäss B vom 16. Oktober 2013 (OS 68, 445; ABl 2013-10-25). In Kraft seit 1. Januar 2014.
-[^5]: SR 832.10.
-[^6]: Eingefügt durch B vom 12. Dezember 2012 (OS 68, 76; ABl 2012-12-21). In Kraft seit 1. Januar 2013.
+[^5]: Eingefügt durch B vom 12. November 2014 (OS 70, 3; ABl 2014-11-28). In Kraft seit 1. März 2015.
+[^6]: Fassung gemäss B vom 12. November 2014 (OS 70, 3; ABl 2014-11-28). In Kraft seit 1. März 2015.
+[^7]: SR 832.10.
+[^8]: Eingefügt durch B vom 12. Dezember 2012 (OS 68, 76; ABl 2012-12-21). In Kraft seit 1. Januar 2013.
