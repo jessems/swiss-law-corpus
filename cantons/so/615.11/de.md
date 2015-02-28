@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/77056/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/77058/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif
-KRB vom 24. Oktober 1979 (Stand 1. Januar 2015)
+KRB vom 24. Oktober 1979 (Stand 1. März 2015)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 371 des Gesetzes über die Einführung des Schweizerischen
@@ -3633,11 +3633,23 @@ Verteidiger und unentgeltlichen Rechtsbeistände sowie für die Ausfallhaftung d
 Die Stundenansätze beruhen auf dem Teuerungsstand vom 30. September 2006. Sie werden jeweils der Teuerung angepasst, wenn diese im Vergleich zur aktuellen Festsetzung 5 % beträgt. Die Gerichtsverwaltungskommission legt die neuen Stundenansätze durch Weisung fest.
 5
 Die Vergütung für Fotokopien beträgt 50 Rappen pro Stück. Für die Reiseauslagen gilt § 175 Absatz 3.
-§ 178. ...1)
+§ 177bis.1)
+Die Tätigkeiten des Anwalts der ersten Stunde werden durch den Kanton
+entschädigt, wenn sich nach einer vorläufigen Festnahme durch die Polizei
+erweist, dass keine amtliche Verteidigung zu gewähren ist, obwohl zum
+Zeitpunkt des Beizugs die Anordnung der amtlichen Verteidigung als
+wahrscheinlich erschien, und die Entschädigung bei der beschuldigten
+Person selber uneinbringlich ist. Der Staatsanwalt oder Jugendanwalt
+bestimmt die Entschädigung des Anwalts der ersten Stunde in Anwendung
+von § 177 Absätze 3 und 5. Artikel 135 Absätze 4 und 5 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 20072) gelten sinngemäss.
+
+1
+
+§ 178. ...3)
 
 D. Parteientschädigungen und Entschädigungen der
-unentgeltlichen Rechtsbeistände in Zivilverfahren2)
-§ 179.3)
+unentgeltlichen Rechtsbeistände in Zivilverfahren4)
+§ 179.5)
 1
 Der Richter setzt die Kosten der berufsmässigen Vertretung und die Entschädigung der unentgeltlichen Rechtsbeistände nach dem Aufwand fest,
 welcher für eine sorgfältige und pflichtgemässe Vertretung erforderlich
@@ -3648,44 +3660,46 @@ schätzt er den Aufwand nach pflichtgemässem Ermessen.
 Der Stundenansatz für die Bestimmung der Kosten der berufsmässigen
 Vertretung beträgt 230-330 Franken zuzüglich Mehrwertsteuer, soweit sie
 durch Anwälte wahrgenommen wird. § 3 ist analog anwendbar.
+
+________________
+
+1
+
+) § 177bis eingefügt am12. November 2014.
+SR 312.0.
 3
+) § 178 aufgehoben am 24. August 2010.
+4
+) Titel D Fassung vom 24. August 2010.
+5
+) § 179 Fassung vom 24. August 2010.
+
+)
+
+2
+
+48
+
+615.11
+3
+
 Der Stundenansatz für die Bestimmung der Entschädigung der unentgeltlichen Rechtsbeistände sowie für die Ausfallhaftung des Staates beträgt
 180 Franken zuzüglich Mehrwertsteuer.
 4
 Die Stundenansätze beruhen auf dem Teuerungsstand vom 30. September 2006. Sie werden jeweils der Teuerung angepasst, wenn diese im Vergleich zur aktuellen Festsetzung 5 % beträgt. Die Gerichtsverwaltungskommission legt die neuen Stundenansätze durch Weisung fest.
 5
 Die Vergütung für Fotokopien beträgt 50 Rappen pro Stück. Für die Reiseauslagen gilt § 175 Absatz 3.
-§ 180. ...4)
+§ 180. ...1)
 
-________________
-
-1
-
-)
-)
-)
-4
-)
-2
-3
-
-48
-
-§ 178 aufgehoben am 24. August 2010.
-Titel D Fassung vom 24. August 2010.
-§ 179 Fassung vom 24. August 2010.
-§ 180 aufgehoben am 24. August 2010.
-
-615.11
 Dbis. Parteientschädigungen und Entschädigungen der
 unentgeltlichen Rechtsbeistände in Verwaltungsgerichtsverfahren
-§ 181.1)
+§ 181.2)
 Im Verwaltungsgerichtsverfahren ist § 179 sinngemäss anwendbar.
-§§ 182.–188. ...2)
-§ 189. ...3)
+§§ 182.–188. ...3)
+§ 189. ...4)
 
 E. Entschädigung der Inventurbeamten
-§ 190.4)
+§ 190.5)
 1
 Für die Siegelung von Nachlassgegenständen, die Aufnahme eines Inventars, die Ausstellung einer Vermögenslosigkeitsbescheinigung, die Durchführung einer Schätzung und die Teilnahme an einer Inventarsverhandlung erhalten die Inventurbeamten eine Stundenentschädigung, die vom
 Regierungsrat festgesetzt wird.
@@ -3695,13 +3709,6 @@ Staatspersonal.
 3
 Die Entschädigung für die Ausstellung einer Vermögenslosigkeitsbescheinigung trägt der Staat.
 
-F. Erbschaftsverwalter
-§ 191.
-Die Entschädigungen der Erbschaftsverwalter werden auf Antrag des zuständigen Amtschreibers vom Regierungsrat festgesetzt.
-§ 192.
-Die Gebühren für den Vertreter der Erbengemeinschaft bestimmt nach
-dessen Anhören der zuständige Amtschreiber.
-
 ________________
 
 1
@@ -3711,9 +3718,12 @@ ________________
 )
 4
 )
+5
+)
 2
 3
 
+§ 180 aufgehoben am 24. August 2010.
 § 181 Fassung vom 24. August 2010.
 §§ 182–188 aufgehoben am 24. August 2010.
 § 189 aufgehoben am 29. April 1985.
@@ -3722,6 +3732,13 @@ ________________
 49
 
 615.11
+F. Erbschaftsverwalter
+§ 191.
+Die Entschädigungen der Erbschaftsverwalter werden auf Antrag des zuständigen Amtschreibers vom Regierungsrat festgesetzt.
+§ 192.
+Die Gebühren für den Vertreter der Erbengemeinschaft bestimmt nach
+dessen Anhören der zuständige Amtschreiber.
+
 G. Weibel usw.
 § 193.
 Die Entschädigungen für die Weibel, die Bezirksschätzungskommission
@@ -3893,5 +3910,6 @@ GS 87, 36.
 - 27. August 2013 am 1. Januar 2014;
 - 3. September 2014 am 1. Januar 2015;
 - 4. November 2014 am 1. Januar 2015.
+- 12. November 2014 am 1. März 2015.
 
 52
