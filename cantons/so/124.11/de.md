@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.11"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/124.11/versions/4089/show_as_json"
+version: "2015-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/124.11/versions/4362/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15377"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Rechtsschutz in Verwaltungssachen
 
 (Verwaltungsrechtspflegegesetz)
 
-Vom 15.11.1970 (Stand 01.01.2013)
+Vom 15.11.1970 (Stand 01.03.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -76,7 +76,7 @@ beschliesst:
 
 ###### § 9 III. Fristen 1. Im allgemeinen
 
-<sup>1</sup> Fristen, die nach Tagen oder anderen Zeiteinheiten bestimmt sind, beginnen an dem Tag zu laufen, der auf ihre Eröffnung oder auf das auslösende Ereignis folgt. Alle Fristen enden am letzten Tag um 24 Uhr. Ist der letzte Tag der Frist ein Samstag, Sonntag oder staatlich anerkannter Feiertag, so endet sie am nächstfolgenden Werktag. Diesen Tagen sind der 2. Januar, der Ostermontag und der Pfingstmontag gleichgestellt.\*
+<sup>1</sup> Fristen, die nach Tagen oder anderen Zeiteinheiten bestimmt sind, beginnen an dem Tag zu laufen, der auf ihre Eröffnung oder auf das auslösende Ereignis folgt. Alle Fristen enden am letzten Tag um 24 Uhr. Ist der letzte Tag der Frist ein Samstag, Sonntag oder ein vom Bundesrecht oder vom kantonalen Recht anerkannter Feiertag, so endet sie am nächstfolgenden Werktag. Für die Fristbestimmung gelten als vom kantonalen Recht anerkannte Feiertage: Neujahr, der 2. Januar, Karfreitag, der Ostermontag, Auffahrt, der Pfingstmontag, der 1. Mai, Fronleichnam, Mariä Himmelfahrt, Allerheiligen, der 25. und der 26. Dezember.\*
 
 <sup>2</sup> Eine Frist gilt als eingehalten, wenn die Eingabe spätestens am letzten Tag der Frist bei der Behörde eingereicht oder zu deren Handen der schweizerischen Post übergeben wird. Wird eine Eingabe innerhalb der Frist einer unzuständigen solothurnischen Verwaltungs- oder Gerichtsbehörde eingereicht, so gilt die Frist als eingehalten.\*
 
@@ -858,6 +858,7 @@ GS 85, 244
 | 10.03.2010 | 01.01.2011 | § 79 | totalrevidiert | - |
 | 25.01.2012 | 01.01.2013 | § 72 Abs. 2 | geändert | GS 2012, 8 |
 | 29.08.2012 | 01.01.2013 | § 77 Abs. 1 | geändert | GS 2012, 52 |
+| 12.11.2014 | 01.03.2015 | § 9 Abs. 1 | geändert | GS 2014, 63 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -869,6 +870,7 @@ GS 85, 244
 | § 8 Abs. 2 | 07.02.1999 | 01.08.2000 | geändert | - |
 | § 8<sup>bis</sup> | 10.03.2010 | 01.01.2011 | eingefügt | - |
 | § 9 Abs. 1 | 05.12.2007 | 01.04.2008 | geändert | - |
+| § 9 Abs. 1 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 9 Abs. 2 | 05.12.2007 | 01.04.2008 | geändert | - |
 | § 10 Abs. 1<sup>bis</sup> | 05.12.2007 | 01.04.2008 | eingefügt | - |
 | § 10<sup>bis</sup> | 05.12.2007 | 01.04.2008 | eingefügt | - |
