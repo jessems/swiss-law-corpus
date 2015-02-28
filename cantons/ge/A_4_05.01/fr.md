@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d’application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/172809/fr"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/172810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Art. 1 (9) Département de la sécurité et de l’économie (19)
 réserve des attributions conférées à la chancellerie d'Etat.
 2 Le département délègue cette tâche au service cantonal des naturalisations sous réserve des attributions conférées au service état civil et légalisations (22).
 Art. 2 (9) Autres autorités
-1 Le service des passeports et de la nationalité est l'autorité compétente pour :
+1 Le service Suisses (secteur passeports) est l'autorité compétente pour : (23)
 a) déterminer la nationalité genevoise d'une personne;
 b) tenir le registre des citoyens genevois;
 c) enregistrer les cas d'acquisition et de perte de la nationalité genevoise intervenant par seul effet de la loi;
@@ -203,7 +203,7 @@ a) à la chancellerie d’Etat;
 b) au service état civil et légalisations (22);
 c) à l’office cantonal de la population et des migrations (19);(1)
 d) à l'Office fédéral des migrations; (9)
-e) au service des passeports et de la nationalité. (9)
+e) au service Suisses (secteur passeports). (23)
 
 Chapitre VI Disposition finale
 Art. 34 Clause abrogatoire
@@ -259,6 +259,7 @@ a. : 11/4
 20. n.t. : 11
 21. n.t. : 12/2
 22. n.t. : Remplacement de « service de l’état civil » par « service état civil et légalisations » : 1/2, 3, 22/3, 26/1, 33/b
+23. n.t. : 2/1 phr. 1, 33/e
 
 24.02.1993
 22.12.1993
@@ -304,6 +305,7 @@ a. : 11/4
 23.07.2014
 27.08.2014
 17.12.2014
+28.01.2015
 
 03.09.2012
 18.05.2013
@@ -311,5 +313,6 @@ a. : 11/4
 01.09.2014
 06.09.2014
 01.01.2015
+01.03.2015
 
 Modifications :
