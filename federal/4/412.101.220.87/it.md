@@ -4,31 +4,26 @@ sr: "412.101.220.87"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/763"
 title: "Ordinanza della SEFRI del 3 novembre 2008 sulla formazione professionale di base Aiuto meccanica/Aiuto meccanico con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/763/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-763-20130101-it-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/763/20150301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-763-20150301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 412.101.220.87
-Ordinanza della SEFRI1
+Ordinanza della SEFRI
 sulla formazione professionale di base
 Aiuto meccanica/Aiuto meccanico
-con certificato federale di formazione pratica (CFP)2
-del 3 novembre 2008 (Stato 1° gennaio 2013)
+con certificato federale di formazione pratica (CFP)1
+Modifica del 23 gennaio 2015 (Stato 1° marzo 2015)
 
-Entrata in vigore: 1° gennaio 2009
+Entrata in vigore: 1° marzo 2015
 
 1
 
-2
-
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013.
-Questa O non è pubblicata né nella RU né nella RS (RU 2008 5491). Può essere ottenuta
-presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni
-federali, 3003 Berna, www.bundespublikationen.admin.ch. Il testo è pubblicato su
-Internet all’indirizzo www.sbfi.admin.ch
+Questa O e le sue mod. non sono pubblicate nella RU (RU 2008 5491,2015 617). Possono
+essere ottenute presso l’Ufficio federale delle costruzioni e della logistica, Vendita di
+pubblicazioni federali, 3003 Berna, www.pubblicazionifederali.admin.ch. Il testo è pubblicato su Internet all’indirizzo www.sbfi.admin.ch > Temi > Formazione professionale >
+Elenco delle professioni > Formazione professionale di base
 
 1
 
