@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordinanza del 29 febbraio 1988 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Ordinanza sulla caccia, OCP)"
 short: "OCP"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20140101-it-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20150301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20150301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e degli uccelli selvatici
 922.01
 
 (Ordinanza sulla caccia, OCP)
-del 29 febbraio 1988 (Stato 1° gennaio 2014)
+del 29 febbraio 1988 (Stato 1° marzo 2015)
 
 Il Consiglio federale svizzero,
 vista la legge del 20 giugno 19861 sulla caccia (Legge sulla caccia);
@@ -570,7 +570,7 @@ a.
 per l’autorizzazione di importazione: l’Ufficio federale della sicurezza alimentare e di veterinaria27, previa approvazione dell’UFAM;
 
 RS 453.0
-Nuovo testo giusta il n. II 5 dell’all. all’O del 4 sett. 2013 sulla circolazione delle specie di
+Nuovo testo giusta il n. II 5 dell’all. all’O del 4 set. 2013 sulla circolazione delle specie di
 fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3111).
 Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
 (RU 2012 3683).
@@ -829,16 +829,20 @@ Art. 15
 
 Esecuzione della legge sulla caccia39 da parte dei Cantoni
 
-I Cantoni emanano disposizioni d’esecuzione entro cinque anni dall’entrata in vigore
-della legge sulla caccia.
-Art. 15a40
+1 I Cantoni emanano disposizioni d’esecuzione entro cinque anni dall’entrata in
+
+vigore della legge sulla caccia.
+2 Nei loro piani direttori e di utilizzazione, essi tengono conto delle esigenze della
+
+protezione delle specie e dei biotopi.40
+Art. 15a41
 
 Esecuzione della legge sulla caccia da parte della Confederazione
 
 Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
 in tal ambito anche la presente ordinanza. Esse consultano i Cantoni prima di prendere una decisione. La collaborazione dell’UFAM è retta dagli articoli 62a e 62b
-della legge federale del 21 marzo 199741 sull’organizzazione del Governo e dell’Amministrazione.
+della legge federale del 21 marzo 199742 sull’organizzazione del Governo e dell’Amministrazione.
 Art. 16
 
 Statistica federale della caccia
@@ -848,29 +852,35 @@ Statistica federale della caccia
 importanti specie animali cacciabili e protette, il numero degli animali uccisi e morti
 nonché gli animali protetti imbalsamati annunciati. Inoltre danno indicazioni sul
 numero dei cacciatori, sui mezzi ausiliari di caccia vietati che sono stati usati e sui
-mezzi impiegati per la prevenzione e il risarcimento dei danni causati dalla selvaggina.
-2 In casi particolari, soprattutto quando l’effettivo di una specie aumenta o diminui-
-
-sce fortemente, l’UFAM può esigere dai Cantoni altre informazioni statistiche ed
-emanare direttive sul censimento degli effettivi. Consulta previamente i Cantoni.
 39
 40
 
 41
 
-Nuova espressione giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
+42
+
+Nuova espr. giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
 (RU 2012 3683). Di detta mod. é tenuto conto in tutto il testo.
-Introdotto dal n. II 19 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
-e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
-(RU 2000 703).
+Introdotto dal n. I 6 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale,
+legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal
+1° mar. 2015 (RU 2015 427).
+Introdotto dal n. II 19 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore
+dal 1° mar. 2000 (RU 2000 703).
 RS 172.010
 
 11
 
 922.01
-Art. 17
 
 Caccia
+
+mezzi impiegati per la prevenzione e il risarcimento dei danni causati dalla selvaggina.
+2 In casi particolari, soprattutto quando l’effettivo di una specie aumenta o diminui-
+
+sce fortemente, l’UFAM può esigere dai Cantoni altre informazioni statistiche ed
+emanare direttive sul censimento degli effettivi. Consulta previamente i Cantoni.
+Art. 17
 
 Ritiro dell’autorizzazione di caccia
 
@@ -883,13 +893,13 @@ UFAM
 1 L’UFAM vigila sull’esecuzione della legge sulla caccia.
 2 Esso emana le disposizioni secondo l’articolo 10 capoversi 1 e 3 e l’articolo 11
 
-capoverso 1.42
+capoverso 1.43
 3 Esso stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i
 
 geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio
 specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio
-200843 sulla geoinformazione.44
-Art. 18bis 45
+200844 sulla geoinformazione.45
+Art. 18bis 46
 
 Modifica degli elenchi di cui agli allegati 1 e 2
 
@@ -902,21 +912,14 @@ Art. 19
 
 Diritto previgente: abrogazione
 
-L’ordinanza d’esecuzione, del 7 giugno 197146, della legge federale su la caccia e la
+L’ordinanza d’esecuzione, del 7 giugno 197147, della legge federale su la caccia e la
 protezione degli uccelli è abrogata.
 Art. 20
 
 Modificazione del diritto vigente
 
-…47
-Art. 2148
-Art. 22
+…48
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° aprile 1988.
-
-42
 43
 44
 45
@@ -934,13 +937,29 @@ dal 1° lug. 2008 (RU 2008 2809).
 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 [RU 1971 851]
 Le mod. possono essere consultate alla RU 1988 517
-Abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 15 lug. 2012 (RU 2012 3683).
 
 922.01
 
 O sulla caccia
 
-Allegato 149
+Art. 2149
+Art. 22
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° aprile 1988.
+
+49
+
+Abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 15 lug. 2012 (RU 2012 3683).
+
+13
+
+922.01
+
+Caccia
+
+Allegato 150
 (art. 8bis cpv. 2)
 
 Specie animali non indigene la cui importazione e detenzione
@@ -994,23 +1013,23 @@ Parrocchetto monaco
 Parrocchetto dal collare
 Ibridi fra animali selvatici e
 animali domestici che secondo l’articolo 86
-dell’ordinanza del 23 aprile 200850 sulla
+dell’ordinanza del 23 aprile 200851 sulla
 protezione degli animali sono equiparati agli
 animali selvatici.
 
-49
 50
+51
+
+14
 
 Introdotto dall’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 RS 455.1
 
-13
-
 922.01
 
-Caccia
+O sulla caccia
 
-Allegato 251
+Allegato 252
 (art. 8bis cpv. 2)
 
 Specie animali non indigene la cui importazione e
@@ -1026,8 +1045,14 @@ Scoiattolo grigio
 Gobbo della Giamaica
 Ibridi di rapace
 
-51
-
-14
+52
 
 Introdotto dall’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+
+15
+
+922.01
+
+16
+
+Caccia

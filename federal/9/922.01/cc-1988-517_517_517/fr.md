@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordonnance du 29 février 1988 sur la chasse et la protection des mammifères et oiseaux sauvages (Ordonnance sur la chasse, OChP)"
 short: "OChP"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20140101-fr-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20150301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20150301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et oiseaux sauvages
 922.01
 
 (Ordonnance sur la chasse, OChP)
-du 29 février 1988 (Etat le 1er janvier 2014)
+du 29 février 1988 (Etat le 1er mars 2015)
 
 Le Conseil fédéral suisse,
 vu la loi du 20 juin 1986 sur la chasse et la protection des mammifères et
@@ -50,8 +50,9 @@ collets, lacets de fil de fer, filets, gluaux et hameçons;
 
 c.
 
-pour la chasse au terrier: gazage et enfumage des terriers, déterrage des blaireaux, pinces et pals, tirs d’effarouchement et utilisation simultanée de plus
-d’un chien par terrier;
+pour la chasse au terrier: gazage et enfumage des terriers, déterrage des
+blaireaux, pinces et pals, tirs d’effarouchement et utilisation simultanée de
+plus d’un chien par terrier;
 
 d.
 
@@ -134,17 +135,9 @@ b.
 couteaux et lances pour achever l’animal d’un coup dans le thorax, lorsque le
 gibier est blessé et que le tir pour donner le coup de grâce constitue une menace pour les personnes, les chiens de chasse ou les biens d’une valeur notable.7
 
-3 Les cantons peuvent interdire l’utilisation d’autres méthodes et engins de chasse.
 2bis Pour assurer une chasse respectant les principes de la protection des animaux, les
 
 cantons réglementent les moyens suivants:
-
-6
-7
-8
-
-2
-
 a.
 
 armes à feu: les munitions et calibres admis, les distances de tir maximales
@@ -156,18 +149,28 @@ b.
 chiens de chasse: leur dressage et leur engagement, en particulier pour la
 recherche, l’arrêt et le rapport, la chasse au terrier et la chasse au sanglier.8
 
+2ter L’OFEV peut édicter des directives pour l’utilisation de moyens et de méthodes.9
+6
+7
+8
+9
+
+2
+
 Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
 Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
 Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
+(RO 2012 3683).
 
 922.01
 
 O sur la chasse
 
-2ter L’OFEV peut édicter des directives pour l’utilisation de moyens et de méthodes.9
+3 Les cantons peuvent interdire l’utilisation d’autres méthodes et engins de chasse.
 
 Art. 3
 
@@ -191,10 +194,11 @@ lutter contre des épizooties;
 
 d.10 rechercher des animaux blessés et les tuer le cas échéant.
 2 Ils dressent une liste des personnes autorisées.
-3 L’Office fédéral de l’environnement (OFEV) peut autoriser, à des fins de recher-
+3 L’Office
 
-ches scientifiques et de marquage, le recours à des moyens et engins de chasse dont
-l’usage est prohibé.11
+fédéral de l’environnement (OFEV) peut autoriser, à des fins de recherches scientifiques et de marquage, le recours à des moyens et engins de chasse
+dont l’usage est prohibé.11
+
 Art. 3bis 12
 
 Espèces pouvant être chassées et périodes de protection
@@ -214,15 +218,13 @@ le corbeau freux peut être chassé.
 
 étendues comme suit:
 
-9
 10
 11
 12
 
 a.
 
-sanglier: du 1er mars au 30 juin; les sangliers de moins de deux ans ne
-bénéficient d’aucune période de protection hors des forêts;
+sanglier: du 1er mars au 30 juin; les sangliers de moins de deux ans ne bénéficient d’aucune période de protection hors des forêts;
 
 b.
 
@@ -234,8 +236,6 @@ corneille noire, corbeau freux, pie et geai des chênes: du 16 février au
 31 juillet; les bandes de corneilles noires ne bénéficient d’aucune période de
 protection sur les cultures qu’elles menacent de piller.
 
-Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
-(RO 2012 3683).
 Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
 Nouvelle teneur selon le ch. 17 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
@@ -732,7 +732,8 @@ la protection des ruches par des clôtures électriques.
 2 Si les mesures citées à l’al. 1 ne suffisent pas ou ne sont pas appropriées, il
 
 peut
-encourager d’autres mesures des cantons visant à protéger les troupeaux et les ruches.
+encourager d’autres mesures des cantons visant à protéger les troupeaux et les
+ruches.
 
 33
 34
@@ -868,6 +869,12 @@ Art. 14
 Le montant minimal de la couverture de l’assurance responsabilité civile est de
 2 millions de francs.
 
+11
+
+922.01
+
+Chasse
+
 Chapitre 6
 
 Exécution
@@ -876,26 +883,19 @@ Art. 15
 
 Exécution de la loi sur la chasse41 par les cantons
 
-Les cantons édictent des dispositions d’exécution dans un délai de cinq ans à dater de
-l’entrée en vigueur de la loi sur la chasse.
+1 Les cantons édictent des dispositions d’exécution dans un délai de cinq ans à dater
 
-41
+de l’entrée en vigueur de la loi sur la chasse.
+2 Ils tiennent compte, dans leurs plans directeurs et leurs plans d’affectation, des
 
-Nouvelle expression selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le
-15 juil. 2012 (RO 2012 3683). Il est tenu compte de cette mod. dans tout le texte.
-
-11
-
-922.01
-Art. 15a42
-
-Chasse
+besoins de la protection des espèces et des biotopes.42
+Art. 15a43
 
 Exécution de la loi sur la chasse par la Confédération
 
 Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords internationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. Elles consultent
 les cantons avant de rendre leur décision. La collaboration de l’OFEV est régie par
-les art. 62a et 62b de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration43.
+les art. 62a et 62b de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration44.
 Art. 16
 
 Statistique fédérale de la chasse
@@ -916,45 +916,44 @@ Art. 17
 Retrait de l’autorisation de chasser
 
 L’OFEV remet chaque année aux cantons une liste des personnes auxquelles
-l’autorisation de chasser a été retirée en vertu de l’art. 20, al. 1, de la loi sur la chasse.
-Art. 18
+l’autorisation de chasser a été retirée en vertu de l’art. 20, al. 1, de la loi sur la
+chasse.
 
-OFEV
-
-1 La surveillance de l’exécution de la loi sur la chasse incombe à l’OFEV.
-2 Il prend les décisions citées aux art. 10, al. 1 et 3, et 11, al. 1.44
-3 Il prescrit les modèles de géodonnées et les modèles de représentation minimaux
-
-pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné
-comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21
-mai 2008 sur la géoinformation45.46
-
+41
 42
 
 43
-44
 
-45
-46
+44
 
 12
 
+Nouvelle expression selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le
+15 juil. 2012 (RO 2012 3683). Il est tenu compte de cette mod. dans tout le texte.
+Introduit par le ch. I 6 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de
+l’environnement, liées en particulier aux conventions-programmes à conclure pour la
+période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2014 427).
 Introduit par le ch. II 19 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er mars 2000
 (RO 2000 703).
 RS 172.010
-Introduit par le ch. I 28 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences
-de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996
-(RO 1996 2243).
-RS 510.620
-Introduit par le ch. 14 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en
-vigueur depuis le 1er juil. 2008 (RO 2008 2809).
 
 922.01
 
 O sur la chasse
 
-Art. 18bis 47
+Art. 18
+
+OFEV
+
+1 La surveillance de l’exécution de la loi sur la chasse incombe à l’OFEV.
+2 Il prend les décisions citées aux art. 10, al. 1 et 3, et 11, al. 1.45
+3 Il prescrit les modèles de géodonnées et les modèles de représentation minimaux
+
+pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné
+comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21
+mai 2008 sur la géoinformation46.47
+Art. 18bis 48
 
 Modification des listes aux annexes 1 et 2
 
@@ -970,24 +969,34 @@ Art. 19
 
 Abrogation du droit en vigueur
 
-L’ordonnance d’exécution de la loi fédérale du 7 juin 197148 sur la chasse et la protection des oiseaux est abrogée.
+L’ordonnance d’exécution de la loi fédérale du 7 juin 197149 sur la chasse et la protection des oiseaux est abrogée.
 Art. 20
 
 Modification du droit en vigueur
 
-…49
-Art. 2150
+…50
+Art. 2151
 Art. 22
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 1988.
 
+45
+
+46
 47
 48
 49
 50
+51
 
+Introduit par le ch. I 28 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences
+de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996
+(RO 1996 2243).
+RS 510.620
+Introduit par le ch. 14 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en
+vigueur depuis le 1er juil. 2008 (RO 2008 2809).
 Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
 [RO 1971 850]
@@ -1000,11 +1009,11 @@ Abrogé par le ch. I de l’O du 27 juin 2012, avec effet au 15 juil. 2012 (RO 2
 
 Chasse
 
-Annexe 151
+Annexe 152
 (art. 8bis, al. 2)
 
-Liste des espèces animales non indigènes dont l’importation et
-la détention sont soumises à autorisation
+Liste des espèces animales non indigènes dont l’importation et la
+détention sont soumises à autorisation
 Nom scientifique
 
 Nom français
@@ -1055,10 +1064,10 @@ Perruche à collier
 Hybrides d’animaux sauvages et domestiques
 assimilés à des animaux sauvages selon l’art. 86
 de l’ordonnance du 23 avril 2008 sur la protection
-des animaux52.
+des animaux53.
 
-51
 52
+53
 
 14
 
@@ -1069,11 +1078,11 @@ RS 455.1
 
 O sur la chasse
 
-Annexe 253
+Annexe 254
 (art. 8bis, al. 2)
 
-Liste des espèces animales non indigènes dont l’importation et
-la détention sont interdites
+Liste des espèces animales non indigènes dont l’importation et la
+détention sont interdites
 Nom scientifique
 
 Nom français
@@ -1085,7 +1094,7 @@ Ecureuil gris
 Erismature rousse
 Rapaces hybrides
 
-53
+54
 
 Introduite par l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
 

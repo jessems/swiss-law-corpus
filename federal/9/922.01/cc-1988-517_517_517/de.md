@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Verordnung vom 29. Februar 1988 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV)"
 short: "JSV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20140101-de-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20150301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20150301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ wildlebender Säugetiere und Vögel
 922.01
 
 (Jagdverordnung, JSV)
-vom 29. Februar 1988 (Stand am 1. Januar 2014)
+vom 29. Februar 1988 (Stand am 1. März 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Jagdgesetz vom 20. Juni 19861 (Jagdgesetz),
@@ -350,10 +350,9 @@ Wege in geeigneter Art und Weise mitwirken kann.
 
 Wildruhezonen. Es unterstützt die Kantone bei der Bekanntmachung dieser Zonen in
 der Bevölkerung.
-4 Das Bundesamt für Landestopografie bezeichnet in den Landeskarten mit
-Schneesportthematik die Wildruhezonen sowie die darin zur Benutzung erlaubten
-Routen.
+4 Das Bundesamt für Landestopografie bezeichnet in den Landeskarten mit Schnee-
 
+sportthematik die Wildruhezonen sowie die darin zur Benutzung erlaubten Routen.
 Art. 5
 
 Präparation von geschützten Tieren
@@ -836,31 +835,36 @@ Art. 15
 
 Vollzug des Gesetzes durch die Kantone
 
-Die Kantone erlassen die Ausführungsbestimmungen innert fünf Jahren nach Inkrafttreten des Jagdgesetzes39.
-Art. 15a40
+1 Die
 
-Vollzug des Jagdgesetzes durch den Bund
+Kantone erlassen die Ausführungsbestimmungen innert fünf Jahren nach
+Inkrafttreten des Jagdgesetzes39.
 
-Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen
-sie dabei auch diese Verordnung. Sie hören vor ihrem Entscheid die Kantone an. Für
+2 Sie berücksichtigen in ihrer Richt- und Nutzungsplanung die Erfordernisse des
+
+Arten- und Lebensraumschutzes.40
 
 39
 40
 
 Ausdruck gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
 (AS 2012 3683). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-Eingefügt durch Ziff. II 19 der V vom 2. Feb. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
-(AS 2000 703).
+Eingefügt durch Ziff. I 6 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die
+Programmperiode 2016–2019, in Kraft seit 1. März 2015 (AS 2015 427).
 
 11
 
 922.01
+Art. 15a41
 
 Jagd
 
+Vollzug des Jagdgesetzes durch den Bund
+
+Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen
+sie dabei auch diese Verordnung. Sie hören vor ihrem Entscheid die Kantone an. Für
 die Mitwirkung des BAFU gelten die Artikel 62a und 62b des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 199741.
+Verwaltungsorganisationsgesetzes vom 21. März 199742.
 Art. 16
 
 Eidgenössische Jagdstatistik
@@ -887,26 +891,24 @@ BAFU
 1 Das BAFU hat die Aufsicht über den Vollzug des Jagdgesetzes.
 2 Es erlässt die Verfügungen nach den Artikeln 10 Absätze 1 und 3 sowie 11 Ab-
 
-satz 1.42
+satz 1.43
 3 Es gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisda-
 
-ten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200843 als Fachstelle des Bundes bezeichnet ist.44
-Art. 18bis 45
-
-Änderung der Listen der Anhänge 1 und 2
-
-Das Departement passt nach Anhörung der betroffenen Bundesstellen sowie der
-betroffenen Kreise die Listen der Anhänge 1 und 2 an, wenn es zu neuen Erkenntnissen über die Invasivität von Tierarten oder von deren natürlichen Ausbreitung gelangt.
+ten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200844 als Fachstelle des Bundes bezeichnet ist.45
 
 41
-42
 
+42
 43
+
 44
 45
 
 12
 
+Eingefügt durch Ziff. II 19 der V vom 2. Feb. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
+(AS 2000 703).
 SR 172.010
 Eingefügt durch Ziff. I 28 der V vom 26. Juni 1996 über die Neuzuordnung von
 Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
@@ -914,26 +916,31 @@ Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 SR 510.620
 Eingefügt durch Anhang 2 Ziff. 14 der V vom 21. Mai 2008 über Geoinformation, in
 Kraft seit 1. Juli 2008 (AS 2008 2809).
-Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
-(AS 2012 3683).
 
 922.01
 
 Jagdverordnung
+
+Art. 18bis 46
+
+Änderung der Listen der Anhänge 1 und 2
+
+Das Departement passt nach Anhörung der betroffenen Bundesstellen sowie der
+betroffenen Kreise die Listen der Anhänge 1 und 2 an, wenn es zu neuen Erkenntnissen über die Invasivität von Tierarten oder von deren natürlichen Ausbreitung gelangt.
 
 7. Abschnitt: Schlussbestimmungen
 Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die Vollziehungsverordnung vom 7. Juni 197146 zum Bundesgesetz über Jagd und
+Die Vollziehungsverordnung vom 7. Juni 197147 zum Bundesgesetz über Jagd und
 Vogelschutz wird aufgehoben.
 Art. 20
 
 Änderung bisherigen Rechts
 
-…47
-Art. 2148
+…48
+Art. 2149
 Art. 22
 
 Inkrafttreten
@@ -943,7 +950,10 @@ Diese Verordnung tritt am 1. April 1988 in Kraft.
 46
 47
 48
+49
 
+Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
+(AS 2012 3683).
 [AS 1971 848]
 Die Änderungen können unter AS 1988 517 konsultiert werden.
 Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 15. Juli 2012
@@ -955,7 +965,7 @@ Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 15. Juli 2012
 
 Jagd
 
-Anhang 149
+Anhang 150
 (Art. 8bis Abs. 2)
 
 Nicht einheimische Tierarten, deren Einfuhr und
@@ -1008,11 +1018,11 @@ Schwarzschwan
 Mönchssittich
 Halsbandsittich
 Hybriden zwischen wildlebenden Tieren und
-Haustieren, die gemäss Artikel 86 der Tierschutzverordnung vom 23. April 200850 den Wildtieren
+Haustieren, die gemäss Artikel 86 der Tierschutzverordnung vom 23. April 200851 den Wildtieren
 gleichgestellt sind.
 
-49
 50
+51
 
 14
 
@@ -1023,7 +1033,7 @@ SR 455.1
 
 Jagdverordnung
 
-Anhang 251
+Anhang 252
 (Art. 8bis Abs. 2)
 
 Nicht einheimische Tierarten, deren Einfuhr und
@@ -1039,7 +1049,7 @@ Grauhörnchen
 Schwarzkopfruderente
 Greifvogel-Arthybriden
 
-51
+52
 
 Eingefügt durch die V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
 
