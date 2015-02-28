@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.11"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/76759/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/76762/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15377"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz über den Rechtsschutz in
 Verwaltungssachen
 (Verwaltungsrechtspflegegesetz)
-Vom 15. November 1970 (Stand 1. Januar 2013)
+Vom 15. November 1970 (Stand 1. März 2015)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 37 Absatz 6, 40 und 41 der Kantonsverfassung vom
@@ -39,7 +39,7 @@ Behörden im Sinne des § 2 sind:
 a)
 die Verwaltungsbehörden des Kantons und der Gemeinden;
 b)* die kantonale Schätzungskommission, das Verwaltungsgericht, das
-Versicherungsgericht, das Kantonale Steuergericht 1) und weitere
+Versicherungsgericht, das Kantonale Steuergericht1) und weitere
 durch die Gesetzgebung bezeichnete Verwaltungsgerichtsbehörden.
 2
 Sind einzelne Beamte, Angestellte oder Amtsstellen verfügungsberechtigt, so gelten sie als Behörde.*
@@ -102,17 +102,20 @@ III. Fristen
 1
 Fristen, die nach Tagen oder anderen Zeiteinheiten bestimmt sind, beginnen an dem Tag zu laufen, der auf ihre Eröffnung oder auf das auslösende
 Ereignis folgt. Alle Fristen enden am letzten Tag um 24 Uhr. Ist der letzte
-Tag der Frist ein Samstag, Sonntag oder staatlich anerkannter Feiertag, so
-endet sie am nächstfolgenden Werktag. Diesen Tagen sind der 2. Januar,
-der Ostermontag und der Pfingstmontag gleichgestellt.*
+Tag der Frist ein Samstag, Sonntag oder ein vom Bundesrecht oder vom
+kantonalen Recht anerkannter Feiertag, so endet sie am nächstfolgenden
+Werktag. Für die Fristbestimmung gelten als vom kantonalen Recht anerkannte Feiertage: Neujahr, der 2. Januar, Karfreitag, der Ostermontag, Auffahrt, der Pfingstmontag, der 1. Mai, Fronleichnam, Mariä Himmelfahrt,
+Allerheiligen, der 25. und der 26. Dezember.*
+
 2
+
+124.11
+2
+
 Eine Frist gilt als eingehalten, wenn die Eingabe spätestens am letzten
 Tag der Frist bei der Behörde eingereicht oder zu deren Handen der
 schweizerischen Post übergeben wird. Wird eine Eingabe innerhalb der
 Frist einer unzuständigen solothurnischen Verwaltungs- oder Gerichtsbehörde eingereicht, so gilt die Frist als eingehalten.*
-2
-
-124.11
 § 10
 2. Erstreckung
 1
@@ -164,24 +167,24 @@ VII. Vertretung
 1
 Die an einem Verwaltungs- oder Verwaltungsgerichtsverfahren beteiligten Parteien können sich, soweit nicht persönliches Erscheinen erforderlich
 ist, vertreten lassen.
+3
+
+124.11
 2
+
 Zur Vertretung der Gemeinden ist der Gemeinderat befugt; er kann diese
 Befugnis generell oder im Einzelfall an ein anderes Gemeindeorgan delegieren. Die Gemeinden können in der Gemeindeordnung oder in einem
 allgemein-verbindlichen Reglement eine andere Ordnung vorschreiben.*
 3
 Zur Vertretung anderer Personen des öffentlichen Rechts ist das leitende
 Organ befugt.*
-3
-
-124.11
+4
 Das Vertretungsverhältnis ist durch schriftliche Vollmacht auszuweisen.
 Der im kantonalen Anwaltsregister eingetragene Rechtsanwalt und der gesetzliche Vertreter bedürfen keines Ausweises. Die Behörde ist berechtigt,
 eine schriftliche Vollmacht zu verlangen.*
 5
 Die Aktuare und Sekretäre von Spezialverwaltungsgerichten sowie ihre
 Stellvertreter werden als Parteivertreter in Verfahren im Zuständigkeitsbereich des Gerichts, dem sie angehören, nicht zugelassen.*
-4
-
 § 13bis* 2. Obligatorische Vertretung
 1
 Treten in einer Sache mehr als zehn Parteien mit kollektiven oder individuellen Eingaben auf, um gleiche Interessen wahrzunehmen, so kann die
@@ -210,7 +213,6 @@ wenn die rechtlich erheblichen Tatsachen in die Entscheidbegründung einfliessen
 I. Offizialprinzip
 1
 Die Verwaltungsbehörden werden im Rahmen ihrer Amtspflicht von Amtes wegen tätig. Sie nehmen die zur Abklärung des Sachverhaltes notwendigen Erhebungen selbständig vor und wenden das Recht von Amtes we gen an.
-
 4
 
 124.11
@@ -273,11 +275,11 @@ Rechtsmittelbelehrung zu versehen.
 5
 
 124.11
-Bei Dringlichkeit kann die Eröffnung mündlich erfolgen; sie ist ohne Verzug schriftlich zu bestätigen.
-3
-Ist die Zustellung der Verfügung nicht möglich, so kann sie amtlich publi ziert werden; Artikel 141 der Schweizerischen Zivilprozessordnung ist sinngemäss anwendbar.*
 2
 
+Bei Dringlichkeit kann die Eröffnung mündlich erfolgen; sie ist ohne Verzug schriftlich zu bestätigen.
+3
+Ist die Zustellung der Verfügung nicht möglich, so kann sie amtlich publiziert werden; Artikel 141 der Schweizerischen Zivilprozessordnung ist sinngemäss anwendbar.*
 § 21bis* 3bis. Verzicht auf eine Begründung
 1
 Auf die Begründung von Verfügungen und Entscheiden kann verzichtet
@@ -329,6 +331,8 @@ Den Parteien steht das Recht der Akteneinsichtnahme zu.
 6
 
 124.11
+2
+
 Die Einsichtnahme kann verweigert werden, wenn wichtige öffentliche
 oder schutzwürdige private Interessen zu wahren sind. Die entsprechenden
 Aktenstücke sind als vertraulich zu bezeichnen. Will bei der Verfügung,
@@ -338,8 +342,6 @@ Inhalt des Aktenstückes mündlich oder schriftlich bekanntzugeben und ihr
 Gelegenheit zu bieten, Gegenbeweismittel zu bezeichnen.
 3
 Im Vergabeverfahren nach dem Submissionsgesetz kann keine Akteneinsicht verlangt werden.*
-2
-
 § 25
 3. Folgen der Verweigerung
 1
@@ -424,9 +426,7 @@ ein Verschulden trifft.
 § 32
 IV. Beschwerdefrist
 1
-Beschwerden in Verwaltungssachen jeder Art sind innert 10 Tagen seit
-Zustellung der angefochtenen Verfügung oder des Entscheides bei der
-oberen Instanz einzureichen. Die besonderen Beschwerdefristen der Steuergesetzgebung bleiben vorbehalten.
+Beschwerden in Verwaltungssachen jeder Art sind innert 10 Tagen seit Zustellung der angefochtenen Verfügung oder des Entscheides bei der oberen Instanz einzureichen. Die besonderen Beschwerdefristen der Steuergesetzgebung bleiben vorbehalten.
 2
 Sind Verfügungen oder Entscheide nicht eröffnet worden, so läuft die Be schwerdefrist vom Zeitpunkt an, in welcher die Partei davon Kenntnis erhielt.
 3
@@ -504,7 +504,7 @@ des Nichteintretens verpflichtet werden, innert angemessener Frist Sicherheiten 
 Im Beschwerdeverfahren vor dem Regierungsrat stellt das instruierende
 Departement dem Regierungsrat Antrag. Es übt bis zum Entscheid die dem
 Regierungsrat als Beschwerdeinstanz zustehenden Befugnisse aus. Dieses
-Departement schreibt das Verfahren ab, wenn die Beschwerde zurückgezogen, von der Gegenpartei anerkannt, durch Vergleich erledigt oder gegenstandslos wird. Es entscheidet in diesen Fällen über Kosten und Parteientschädigung.*
+Departement schreibt das Verfahren ab, wenn die Beschwerde zurückgezogen, von der Gegenpartei anerkannt, durch Vergleich erledigt oder gegenstandslos wird. Es entscheidet in diesen Fällen über Kosten und Parteient schädigung.*
 2
 Der Regierungsrat beurteilt Beschwerden gegen Verfügungen des instruierenden Departementes nach Absatz 1.
 
@@ -526,9 +526,10 @@ Für Beweismassnahmen kann ein Vorschuss verlangt werden. Wird er
 nicht geleistet, so sind die Massnahmen nur soweit durchzuführen, als das
 öffentliche Interesse dies erfordert.
 2
-Im Beschwerdeverfahren kann die Bevorschussung oder Sicherstellung
-der Verfahrenskosten verlangt werden unter Androhung des Nichteintretens im Unterlassungsfalle. Wird die verlangte Bevorschussung oder Sicherstellung nicht oder nicht fristgerecht geleistet, wird auf die Beschwerde
-nicht eingetreten.*
+Im Beschwerdeverfahren kann die Bevorschussung oder Sicherstellung der
+Verfahrenskosten verlangt werden unter Androhung des Nichteintretens
+im Unterlassungsfalle. Wird die verlangte Bevorschussung oder Sicherstellung nicht oder nicht fristgerecht geleistet, wird auf die Beschwerde nicht
+eingetreten.*
 3
 Die besonderen Vorschriften der Steuergesetzgebung bleiben vorbehalten.
 § 39
@@ -656,10 +657,10 @@ Nach den Art. 17 Absatz 2 und 125 OG dürfen im Verfahren über Versicherungslei
 Geltung; Genehmigung des BR unter diesem Vorbehalt am 12. März 1971.
 
 124.11
-Neue tatsächliche Behauptungen und die Bezeichnung neuer Beweismittel sind, wenn sie mit dem Streitgegenstand zusammenhängen, bis zum
-Schluss des Beweisverfahrens erlaubt. § 31 bis Absatz 2 ist sinngemäss anwendbar.*
 2
 
+Neue tatsächliche Behauptungen und die Bezeichnung neuer Beweismittel sind, wenn sie mit dem Streitgegenstand zusammenhängen, bis zum
+Schluss des Beweisverfahrens erlaubt. § 31 bis Absatz 2 ist sinngemäss anwendbar.*
 § 53* 2. Beweismittel
 1
 Der Beweis wird durch Zeugen, Urkunden, Augenschein, Sachverständige,
@@ -693,7 +694,7 @@ Akten verfügt und entschieden.
 
 VII. Sinngemässe Anwendung der ZPO; Vorbehalt der Spezialgesetzgebung
 1
-Soweit nichts anderes bestimmt ist, finden auf das Verfahren vor den Verwaltungsgerichtsbehörden die Vorschriften der Schweizerischen Zivilprozessordnung sinngemäss Anwendung.*
+Soweit nichts anderes bestimmt ist, finden auf das Verfahren vor den Ver waltungsgerichtsbehörden die Vorschriften der Schweizerischen Zivilprozessordnung sinngemäss Anwendung.*
 2
 Die besonderen Vorschriften der Spezialgesetzgebung bleiben vorbehalten.
 § 59* VIII. Aufbewahrung von Akten
@@ -786,7 +787,8 @@ unrichtige oder unvollständige Feststellung des rechtserheblichen
 Sachverhaltes.
 2
 Richtet sich die Verwaltungsgerichtsbeschwerde gegen Verfügungen und
-Entscheide von Beamten oder Behörden, die in der Sache als erste und einzige Instanz verfügt oder entschieden haben, kann überdies Unangemessenheit geltend gemacht werden, unter Vorbehalt der Grundsätze der Gemeindeautonomie.
+Entscheide von Beamten oder Behörden, die in der Sache als erste und einzige Instanz verfügt oder entschieden haben, kann überdies Unangemessenheit geltend gemacht werden, unter Vorbehalt der Grundsätze der
+Gemeindeautonomie.
 3
 Mit Beschwerden gegen Nichtwiederwahlen (§ 200 Gemeindegesetz),
 Entlassungen aus wichtigen Gründen (§ 200 Gemeindegesetz), Kündigungen definitiver Anstellungsverhältnisse (§ 200 Gemeindegesetz), Kündigungen eines Dienstverhältnisses während und nach Ablauf der Probezeit
@@ -842,7 +844,7 @@ Hebt die Verwaltungsgerichtsbehörde den Entscheid oder die Verfügung
 auf, so entscheidet sie selber in der Sache. Ausnahmsweise kann sie die Angelegenheit zur neuen Entscheidung an die Vorinstanz zurückweisen.
 2
 Der angefochtene Entscheid oder die Verfügung darf nicht zum Nachteil
-des Beschwerdeführers abgeändert werden. Vorbehalten bleibt die Steuergesetzgebung sowie die Bestimmungen zum Kindes- und Erwachsenenschutz im Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 2).*
+des Beschwerdeführers abgeändert werden. Vorbehalten bleibt die Steuergesetzgebung sowie die Bestimmungen zum Kindes- und Erwachsenenschutz im Einführungsgesetz zum Schweizerischen Zivilgesetzbuch2).*
 
 4.6. Revision
 § 73
@@ -928,8 +930,10 @@ Für Beweismassnahmen kann ein Vorschuss verlangt werden. Wird er
 nicht geleistet, so sind die Massnahmen nur soweit durchzuführen, als das
 öffentliche Interesse dies erfordert.
 2
-Von der Beschwerde führenden oder klagenden Partei kann ein Vorschuss bis zur Höhe der mutmasslichen Gerichtskosten verlangt werden unter Androhung des Nichteintretens im Unterlassungsfalle. Wird er nicht innert der angesetzten Frist geleistet, so tritt das Gericht auf die Beschwerde
-oder Klage nicht ein.
+Von der Beschwerde führenden oder klagenden Partei kann ein Vorschuss
+bis zur Höhe der mutmasslichen Gerichtskosten verlangt werden unter Androhung des Nichteintretens im Unterlassungsfalle. Wird er nicht innert
+der angesetzten Frist geleistet, so tritt das Gericht auf die Beschwerde oder
+Klage nicht ein.
 § 77
 3. Verteilungsgrundsätze*
 1
@@ -996,9 +1000,10 @@ Zwangsmittel in Anspruch zu nehmen.
 2
 Die Vollstreckungsbehörde kann von den um Vollstreckung ersuchenden
 Parteien, mit Ausnahme der hoheitlich handelnden Verwaltungen von
-Kanton und Gemeinden, die Bevorschussung oder Sicherstellung der Kosten des Vollstreckungsverfahrens verlangen. Wird die verlangte Bevorschussung oder Sicherstellung nicht geleistet, wird das Vollstreckungsverfahren eingestellt.
+Kanton und Gemeinden, die Bevorschussung oder Sicherstellung der
+Kosten des Vollstreckungsverfahrens verlangen. Wird die verlangte Bevorschussung oder Sicherstellung nicht geleistet, wird das Vollstreckungsverfahren eingestellt.
 3
-Die unterlegene Partei trägt in der Regel die Kosten des Vollstreckungs verfahrens.
+Die unterlegene Partei trägt in der Regel die Kosten des Vollstreckungsverfahrens.
 § 87
 V. Fristansetzung
 1
@@ -1007,7 +1012,7 @@ ist eine angemessene Frist einzuräumen.
 § 88
 VI. Beseitigung eines rechtswidrigen Zustandes
 1
-Stellt eine Verwaltungsbehörde im Sinne des § 3 Absatz 1 litera a und Absatz 2 dieses Gesetzes einen nach dem anwendbaren öffentlichen Recht
+Stellt eine Verwaltungsbehörde im Sinne des § 3 Absatz 1 litera a und Ab satz 2 dieses Gesetzes einen nach dem anwendbaren öffentlichen Recht
 rechtswidrigen Zustand fest, so ordnet sie, falls sie in der Sache zuständig
 ist, die Wiederherstellung des rechtmässigen Zustandes auf Kosten des
 Fehlbaren oder Verantwortlichen an. Andernfalls erstattet sie der zuständigen Behörde Meldung.
@@ -1476,6 +1481,7 @@ Titel 6.5.
 10.03.2010
 25.01.2012
 29.08.2012
+12.11.2014
 
 01.01.2011
 01.01.2011
@@ -1483,6 +1489,7 @@ Titel 6.5.
 01.01.2011
 01.01.2013
 01.01.2013
+01.03.2015
 
 § 77 Abs. 1
 § 78
@@ -1490,6 +1497,7 @@ Titel 6.5.
 § 79
 § 72 Abs. 2
 § 77 Abs. 1
+§ 9 Abs. 1
 
 Änderung
 geändert
@@ -1544,10 +1552,12 @@ eingefügt
 totalrevidiert
 geändert
 geändert
+geändert
 
 GS Fundstelle
 GS 2012, 8
 GS 2012, 52
+GS 2014, 63
 
 23
 
@@ -1558,6 +1568,7 @@ Element
 § 3 Abs. 2
 § 8 Abs. 2
 § 8bis
+§ 9 Abs. 1
 § 9 Abs. 1
 § 9 Abs. 2
 § 10 Abs. 1bis
@@ -1575,6 +1586,7 @@ Beschluss
 07.02.1999
 10.03.2010
 05.12.2007
+12.11.2014
 05.12.2007
 05.12.2007
 05.12.2007
@@ -1591,6 +1603,7 @@ Inkrafttreten
 01.08.2000
 01.01.2011
 01.04.2008
+01.03.2015
 01.04.2008
 01.04.2008
 01.04.2008
@@ -1684,7 +1697,6 @@ Inkrafttreten
 § 39 Abs. 1
 § 39bis
 § 39ter
-§ 39ter Abs. 1
 
 05.12.2007
 07.02.1999
@@ -1694,7 +1706,6 @@ Inkrafttreten
 10.03.2010
 05.12.2007
 05.12.2007
-10.03.2010
 
 01.04.2008
 01.08.1999
@@ -1704,7 +1715,6 @@ Inkrafttreten
 01.01.2011
 01.04.2008
 01.04.2008
-01.01.2011
 
 24
 
@@ -1715,6 +1725,7 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1757,13 +1768,14 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
 
 GS Fundstelle
+GS 2014, 63
 -
 
 124.11
 Element
+§ 39ter Abs. 1
 Titel 3.5.
 § 39quater
 § 40 Abs. 1, a)
@@ -1789,6 +1801,7 @@ Titel 3.5.
 § 68
 
 Beschluss
+10.03.2010
 05.12.2007
 05.12.2007
 05.12.2007
@@ -1814,6 +1827,7 @@ Beschluss
 05.12.2007
 
 Inkrafttreten
+01.01.2011
 01.04.2008
 01.04.2008
 01.04.2008
@@ -1926,6 +1940,7 @@ Titel 6.5.
 01.04.2008
 
 Änderung
+geändert
 eingefügt
 eingefügt
 geändert
