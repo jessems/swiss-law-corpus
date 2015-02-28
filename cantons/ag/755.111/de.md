@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "755.111"
 title: "Verordnung über die Steuern, Abgaben und Gebühren im Strassenverkehr"
 lang: "de"
-version: "2010-05-19"
-source: "https://www.lexfind.ch/tolv/536/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/537/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/119"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Steuern, Abgaben und Gebühren im
 Strassenverkehr
-Vom 5. November 1984 (Stand 19. Mai 2010)
+Vom 5. November 1984 (Stand 1. März 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 8 Abs. 1 des Gesetzes über den Vollzug des Strassenverkehrsrechtes
@@ -66,17 +66,17 @@ AGS Bd. 11 S. 413
 
 755.111
 § 1a * Funktions-, Berufs- und Personenbezeichnungen
-1
 Funktions-, Berufs- und Personenbezeichnungen in dieser Verordnung beziehen
 sich auf beide Geschlechter.
+1
+
 § 2
 Führer- und Fahrzeugprüfungen
+1
 Das Strassenverkehrsamt setzt die Dauer der Führerprüfungen und der Prüfeinheiten pro Fahrzeugart fest. *
 2
 Die Gebühr für die Kontrolle des Prüfberichts 13.20 A aus Selbstabnahme durch
 Garagen beträgt Fr. 18.–. *
-1
-
 § 3*
 Theorieprüfungen
 Für Theorieprüfungen sind folgende Gebühren zu entrichten:
@@ -84,7 +84,6 @@ a)
 Gruppenprüfung: Basistheorie, Zusatztheorie
 b)
 Einzelprüfung: nach Stundenansatz von
-
 1
 
 Fr. 30.–
@@ -115,7 +114,6 @@ ist die Gebühr für die reservierte Zeit zu entrichten.
 Fahrlehrerprüfungen
 Die Gebühren für Fahrlehrerprüfungen, die von der Interkantonalen Prüfungskommission abgenommen werden, betragen je nach Umfang der Prüfung
 Fr. 50.– bis Fr. 1'500.–.
-
 1
 
 2
@@ -157,27 +155,31 @@ Behandlung von Gesuchen gemäss Absatz 1 kann zusätzlich eine nach Aufwand
 bemessene Bearbeitungsgebühr von bis Fr. 150.– erhoben werden.
 § 8
 Fahrzeugausweise
-1
 Die Gebühren für Fahrzeugausweise betragen:
 a) * Fahrzeugausweis für alle Kategorien
-Fr. 40.–
 b) * Versicherungswechsel
-Fr. 35.–
 c) * Duplikat, internationaler Zulassungsschein
-Fr. 30.–
 d) * Änderungen des Fahrzeugausweises auf Grund einer
 Fahrzeugprüfung (Gewichtserhöhung, Beschränkungen,
 usw.), Verlängerung eines internationalen Zulassungsscheines, Bescheinigung der Immatrikulationsdauer,
 Adressänderungen bei juristischen Personen infolge
 Änderung des Firmennamens, Änderungen infolge Heirat oder Einbürgerung
-Fr. 20.–
 e) * Ersatzfahrzeugausweise
 1.
 Für alle Kategorien
-Fr. 40.–
 2. * …
 3.
-Genereller Ersatzfahrzeugausweis, pro Fahrzeug Fr. 20.–, im Minimum Fr. 200.–
+Genereller Ersatzfahrzeugausweis, pro Fahrzeug
+im Minimum Fr. 200.–
+1
+
+Fr. 40.–
+Fr. 35.–
+Fr. 30.–
+
+Fr. 20.–
+Fr. 40.–
+Fr. 20.–,
 
 3
 
@@ -320,25 +322,22 @@ Fr. 50.– bis Fr. 500.–
 b)
 Jährliche Gebühr
 Fr. 20.– bis Fr. 2'000.–
-
 1
 
 § 13
 Sportliche Veranstaltung
+1
 Die Gebühr für die Bewilligung einer sportlichen Veranstaltung beträgt je nach
 Aufwand Fr. 100.– bis Fr. 3'000.–. *
 2
 …*
 3
 …*
-1
-
 5
 
 755.111
 § 14
 Übrige Bewilligungen
-1
 Für die folgenden Bewilligungen betragen die Gebühren:
 a)
 Gewerbliche Verwendung von landwirtschaftlichen
@@ -362,6 +361,7 @@ Fr. 20.– bis Fr. 750.–
 h)
 Für die übrigen nicht ausdrücklich genannten Bewilligungen
 bis Fr. 1'000.–
+1
 
 3bis. Ermächtigungen zur Durchführung von
 Verkehrskontrollen *
@@ -377,7 +377,6 @@ Erfordert die Behandlung des Ermächtigungsgesuchs nur einen geringfügigen
 Aufwand, kann die Gebühr nach Absatz 2 entsprechend dem Minderaufwand reduziert werden. *
 
 1)
-
 2)
 
 6
@@ -420,12 +419,12 @@ Abgaben gemäss den nachfolgenden Ansätzen ebenfalls erhoben.
 …*
 § 16
 Ausstellgebühr
+1
 Die Gebühr für die Ausstellung oder Erneuerung einer Sonderbewilligung beträgt
 Fr. 35.–. *
 2
 Wenn für die Bewilligungserteilung zusätzliche Abklärungen wie Streckenabklärungen usw. notwendig sind, wird die Gebühr nach dem zeitlichen Aufwand
 festgesetzt. Die Berechnung erfolgt nach dem Stundenansatz für Führerprüfungen.
-1
 
 1)
 
@@ -437,7 +436,6 @@ SR 741.11
 
 § 17
 Überschreiten der zulässigen Länge
-1
 Die Abgabe für die Sonderbewilligung für das Überschreiten der zulässigen Länge
 beträgt:
 a)
@@ -468,9 +466,10 @@ Fr. 300.–
 c)
 Streckendauerbewilligung über 30 m
 Fr. 450.–
+1
+
 § 18
 Überschreiten der zulässigen Breite
-1
 Die Abgabe für die Sonderbewilligung für das Überschreiten der zulässigen Breite
 beträgt:
 a)
@@ -478,8 +477,8 @@ Einzelbewilligung
 1.
 bis 2,5 m auf den für 2,5 m breite Fahrzeuge geöffneten Strassen
 abgabenfrei
-1bis. bis 2,5 m auf dem übrigen Strassennetz
 Fr. 10.–
+1bis. bis 2,5 m auf dem übrigen Strassennetz
 2.
 bis 3 m
 Fr. 30.–
@@ -524,13 +523,14 @@ Fr. 2'400.–
 über 5 m
 Fr. 3'600.–
 
+1
+
 8
 
 755.111
 
 § 19
 Überschreiten der zulässigen Höhe
-1
 Die Abgabe für die Sonderbewilligung für das Überschreiten der zulässigen Höhe
 beträgt:
 a)
@@ -552,9 +552,11 @@ Fr. 300.–
 2.
 über 4,5 m
 Fr. 600.–
+
+1
+
 § 20
 Überschreiten des zulässigen Gesamtgewichtes
-1
 Die Grundabgabe für eine Einzelbewilligung zum Überschreiten des zulässigen
 Gesamtgewichtes beträgt:
 a)
@@ -603,6 +605,7 @@ Für eine Streckendauerbewilligung zum Überschreiten des zulässigen Gesamtgewi
 Die Abgabe für eine Dauer- oder Streckendauerbewilligung für ausschliesslich
 Leerfahrten mit Ausnahmeanhängern, die im Kanton Aargau immatrikuliert sind,
 beläuft sich auf den fünffachen Betrag der Einzelbewilligung.
+1
 
 9
 
@@ -610,15 +613,17 @@ beläuft sich auf den fünffachen Betrag der Einzelbewilligung.
 
 § 21
 Ermässigung
-1
 Die Abgaben für die Bewilligung zum Überschreiten der zulässigen Länge, Breite,
 Höhe und des zulässigen Gesamtgewichtes werden ermässigt:
 a)
 um ⅔ bei Einzelbewilligungen bis 15 km (Luftlinie) und bei Dauer- oder Streckendauerbewilligungen bis 3 Monate,
 b)
 um ⅓ bei Einzelbewilligungen bis 30 km (Luftlinie) und bei Dauer- oder Streckendauerbewilligungen bis 6 Monate.
+1
+
 § 22
 Landwirtschaftliche Ausnahmefahrzeuge
+1
 Die Einzelbewilligung für landwirtschaftliche Ausnahmefahrzeuge ist abgabenfrei.
 2
 Die Abgabe für die Dauerbewilligung von landwirtschaftlichen Fahrzeugen beträgt:
@@ -631,8 +636,6 @@ pauschal Fr. 50.–
 c)
 landwirtschaftliche Arbeitsanhänger
 pauschal Fr. 50.–
-1
-
 § 23
 Übrige Sonderbewilligungen
 Für die übrigen nicht ausdrücklich genannten Sonderbewilligungen betragen die
@@ -644,7 +647,6 @@ Aargau werden ausschliesslich die Ausstellgebühren in Rechnung gestellt.
 
 5. Verschiedene Gebühren
 § 24 * Kontrollschilder, Versicherungsprämien
-1
 Die Gebühren für die Kontrollschilder betragen:
 a) * Kontrollschilder-Paar
 Fr. 40.–
@@ -661,34 +663,32 @@ Die Gebühr für die Übertragung von Kontrollschildern an Dritte beträgt pro E
 3
 Die Gebühr für die Abgabe von Vignetten für Fahrräder und das Inkasso der Kollektiv-Haftpflichtprämien für Fahrräder und Motorfahrräder beträgt Fr. 1.– bis
 Fr. 5.–. *
+1
 
 10
 
 755.111
 § 25 * Deponierung
+Für eine vorübergehende Deponierung eines Kontrollschildes beziehungsweise
+eines Kontrollschilderpaares ist bis zwölf Monate pauschal eine Verarbeitungsgebühr von Fr. 25.– zu bezahlen. *
 1
-Für eine vorübergehende Deponierung der Kontrollschilder ist eine Verarbeitungsgebühr von Fr. 25.– zu bezahlen. Bei vorübergehender Stilllegung eines
-unter Wechselkontrollschildern immatrikulierten Fahrzeuges ist die gleiche Gebühr
-zu entrichten.
+
 § 26
 Fahrschulkontrolle
+1
 Für die Kontrolle der Fahrschulen wird die Gebühr nach dem zeitlichen Aufwand
 festgesetzt. Die Berechnung erfolgt nach dem Stundenansatz für Führerprüfungen.
 Zusätzlich werden die Dienstkilometer und die Zuschläge für auswärtige Prüfungen
 gemäss § 4 verrechnet.
-
-1
-
 § 26a * …
 § 27 * Administrativmassnahmen im Strassenverkehr *
+1
 Die Gebühr für den Erlass von Verfügungen betreffend Administrativmassnahmen
 im Strassenverkehr (Entzug von Führerausweisen, Verwarnungen, usw.) beträgt bis
 Fr. 800.–.
 2
 Die Gebühr für den Verkehrsunterricht im Sinne einer Administrativmassnahme
 wird nach dem Aufwand festgesetzt. Sie beträgt im Maximum Fr. 600.–.
-1
-
 § 28 * Administrative Umtriebe
 Für zusätzliche Umtriebe beim Bezug der Verkehrssteuern, Abgaben und Gebühren, beim Entzug von Ausweisen und Kontrollschildern, bei Zeit raubenden Nachforschungen sowie bei der Zustellung von aufgefundenen Kontrollschildern betragen
 die Gebühren: *
@@ -715,6 +715,7 @@ bis Fr. 30.–
 § 29 *
 
 …
+
 11
 
 755.111
@@ -723,14 +724,11 @@ bis Fr. 30.–
 Die Waaggebühr beträgt je nach Gewicht Fr. 5.– bis Fr. 40.–.
 § 31
 Auskünfte
-Die Gebühr für Zeit raubende Auskünfte kann bis Fr. 200.– betragen.
-
 1
-
+Die Gebühr für Zeit raubende Auskünfte kann bis Fr. 200.– betragen.
 § 32 * Verkehrsgutachten
 Die Kosten der Polizei für Verkehrsgutachten werden nach dem Aufwand berechnet. Die Berechnung erfolgt nach dem Stundenansatz gemäss § 2d Abs. 1 der Verordnung über die von der Kantonspolizei zu beziehenden Gebühren vom 24. April
 1996 1).
-
 1
 
 § 32a * Versandkosten
@@ -738,14 +736,13 @@ Die Kosten der Polizei für Verkehrsgutachten werden nach dem Aufwand berechnet.
 Die Gebühr für den Versand von Kontrollschildern und Drucksachen wird nach
 dem Aufwand festgelegt.
 § 32b * Express-Schalter
+1
 Für die Inanspruchnahme des Express-Schalters im Strassenverkehrsamt wird ein
 Zuschlag von Fr. 10.– pro Geschäft erhoben.
-1
 
 6. Erlass oder Ermässigung der Gebühren und Abgaben
 § 33
 Erlass und Ermässigung
-1
 …*
 2
 Bei Rückzug eines Bewilligungsgesuches werden die Verwaltungsgebühren je
@@ -756,6 +753,7 @@ Gebühren erlassen oder ermässigen.
 4
 Der Regierungsrat kann bei Katastrophen, Notlagen oder vergleichbaren ausserordentlichen Ereignissen in Abwägung aller Interessen ausnahmsweise die Gebühren
 und Abgaben erlassen oder ermässigen. *
+1
 
 1)
 
@@ -772,14 +770,15 @@ Die Verkehrssteuer wird nach der Zahl der Tage der Verkehrszulassung bemessen.
 Davon ausgenommen sind die Verkehrssteuern mit dem Zusatz «pauschal». 1)
 § 35
 Beendigung der Steuerpflicht bei der Tagesbesteuerung
-1
 Setzt der Halter sein Fahrzeug ausser Verkehr, so hat er die Verkehrssteuer noch
-für den Tag zu entrichten, an dem er die Kontrollschilder zurückgibt. 1)
+für den Tag zu entrichten, an dem er die Kontrollschilder zurückgibt. 2)
 2
 Erfolgt die Rückgabe der Kontrollschilder am Ende des Kalenderjahres bis am
-5. Januar, so sind für diese Tage unter Vorbehalt von Absatz 3 keine Verkehrssteuern zu entrichten. 1)
+5. Januar, so sind für diese Tage unter Vorbehalt von Absatz 3 keine Verkehrssteuern zu entrichten. 3)
 3
-Bei der vorzeitigen Rückgabe der Kontrollschilder ist die Verkehrssteuer für mindestens 15 Tage zu entrichten. 1)
+Bei der vorzeitigen Rückgabe der Kontrollschilder ist die Verkehrssteuer für mindestens 15 Tage zu entrichten. 4)
+1
+
 § 36
 Auf- und Abrundung
 1
@@ -797,6 +796,7 @@ Zur Verminderung des Verwaltungsaufwandes können die Gebühren für den Lernfah
 
 § 38
 Verrechnung
+1
 Beim Wechsel des Fahrzeuges oder der Kontrollschild-Nummer werden dem gleichen Halter die bezahlten und nicht verfallenen Verkehrssteuern angerechnet.
 2
 Beim Halterwechsel erfolgt eine Verrechnung nur mit schriftlicher Zustimmung
@@ -805,18 +805,23 @@ des bisherigen Halters.
 Die Wechselschilderpauschale kann weder auf einen anderen Halter noch auf eine
 andere Kontrollschild-Nummer übertragen werden, ausgenommen bei Verlust der
 Kontrollschilder oder eines Fahrzeugausweises.
-4
-Pauschalsteuern werden unter sich und mit nach Tagen oder Kalendermonaten
-geschuldeten Verkehrssteuern verrechnet, ausgenommen bei Kontrollschilderdeponierungen oder Wechselkontrollschilderauflösungen.
-1
-
 1)
+2)
+3)
+4)
 
+Inkrafttreten: 1. Januar 1986
+Inkrafttreten: 1. Januar 1986
+Inkrafttreten: 1. Januar 1986
 Inkrafttreten: 1. Januar 1986
 
 13
 
 755.111
+4
+
+Pauschalsteuern werden unter sich und mit nach Tagen oder Kalendermonaten
+geschuldeten Verkehrssteuern verrechnet, ausgenommen bei Kontrollschilderdeponierungen oder Wechselkontrollschilderauflösungen.
 § 39
 Rückerstattung, Gutschrift
 1
@@ -826,13 +831,13 @@ Gutschriften werden bei einer Mutation verrechnet.
 3
 Vom Rückerstattungsbetrag werden die Spesen abgezogen. Verbleibende Restbeträge bis Fr. 5.– verfallen und werden nicht angewiesen. *
 § 40 * Pauschale Schwerverkehrsabgabe des Bundes
+1
 Der Bezug der pauschalen Schwerverkehrsabgabe des Bundes gemäss Verordnung
 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabeverordnung, SVAV) vom 6. März 2000 1) richtet sich nach den Bestimmungen dieser
 Verordnung.
 2
 Die Zahlungsfrist für die pauschale Jahresschwerverkehrsabgabe läuft längstens bis
 zum 30. April. Sie kann ausnahmsweise aus wichtigen Gründen erstreckt werden.
-1
 
 8. Übergangs- und Schlussbestimmungen
 § 41
@@ -849,11 +854,9 @@ Wird ein Fahrzeug ausser Verkehr und unter den gleichen Kontrollschildern im
 gleichen Monat ein neues Fahrzeug in Verkehr gesetzt, so ist für diesen Kalendermonat die Verkehrssteuer für das Fahrzeug mit dem höheren Steuertarif zu entrichten.
 § 42
 Aufhebung bisherigen Rechts
+1
 Die Verordnung über die Steuern und Gebühren im Strassenverkehr vom
 5. Dezember 1977 2) ist aufgehoben.
-
-1
-
 1)
 2)
 
@@ -865,10 +868,10 @@ AGS Bd. 9 S. 474; Bd. 10 S. 261; Bd. 11 S. 73
 755.111
 § 43
 Inkrafttreten
-1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt, mit Ausnahme der §§ 34 und 35, am 1. Januar 1985 in Kraft.
 2
 Die §§ 34 und 35 treten am 1. Januar 1986 in Kraft.
+1
 
 Aarau, den 5. November 1984
 
@@ -1216,6 +1219,7 @@ Beschluss
 11.11.2009
 11.11.2009
 19.05.2010
+21.01.2015
 
 Inkrafttreten
 01.01.2010
@@ -1227,6 +1231,7 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 19.05.2010
+01.03.2015
 
 Element
 § 24 Abs. 2
@@ -1238,6 +1243,7 @@ Element
 § 32
 § 32a
 § 14 Abs. 1, lit. f)
+§ 25 Abs. 1
 
 Änderung
 geändert
@@ -1249,6 +1255,7 @@ eingefügt
 totalrevidiert
 eingefügt
 aufgehoben
+geändert
 
 AGS Fundstelle
 AGS 2009 S. 475
@@ -1260,6 +1267,7 @@ AGS 2009 S. 475
 AGS 2009 S. 475
 AGS 2009 S. 475
 AGS 2010 S. 197
+AGS 2015/1-8
 
 17
 
@@ -1317,6 +1325,7 @@ Titel 3bis.
 § 24 Abs. 2
 § 24 Abs. 3
 § 25
+§ 25 Abs. 1
 § 26a
 § 27
 § 27
@@ -1328,7 +1337,6 @@ Titel 3bis.
 § 28 Abs. 1, lit. d)
 § 28 Abs. 1, lit. e)
 § 28 Abs. 1, lit. f)
-§ 28 Abs. 1, lit. g)
 
 18
 
@@ -1383,6 +1391,7 @@ Beschluss
 11.11.2009
 20.11.1996
 03.11.1993
+21.01.2015
 04.09.2002
 25.10.2000
 11.11.2009
@@ -1393,7 +1402,6 @@ Beschluss
 21.11.2001
 11.11.2009
 21.11.2001
-11.11.2009
 11.11.2009
 
 Inkrafttreten
@@ -1447,6 +1455,7 @@ Inkrafttreten
 01.01.2010
 01.01.1997
 01.01.1994
+01.03.2015
 01.01.2003
 01.01.2001
 01.01.2010
@@ -1457,7 +1466,6 @@ Inkrafttreten
 01.01.2002
 01.01.2010
 01.01.2002
-01.01.2010
 01.01.2010
 
 Änderung
@@ -1511,6 +1519,7 @@ geändert
 geändert
 eingefügt
 totalrevidiert
+geändert
 aufgehoben
 Titel geändert
 totalrevidiert
@@ -1520,7 +1529,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 eingefügt
 eingefügt
 
@@ -1575,6 +1583,7 @@ AGS 2009 S. 475
 AGS 2009 S. 475
 AGS 1996 S. 389
 AGS Bd. 14 S. 483
+AGS 2015/1-8
 AGS 2002 S. 302
 AGS 2000 S. 291
 AGS 2009 S. 475
@@ -1586,10 +1595,10 @@ AGS 2001 S. 273
 AGS 2009 S. 475
 AGS 2001 S. 273
 AGS 2009 S. 475
-AGS 2009 S. 475
 
 755.111
 Element
+§ 28 Abs. 1, lit. g)
 § 29
 § 30
 § 32
@@ -1601,6 +1610,7 @@ Element
 § 40
 
 Beschluss
+11.11.2009
 04.09.2002
 21.11.2001
 11.11.2009
@@ -1612,6 +1622,7 @@ Beschluss
 21.11.2001
 
 Inkrafttreten
+01.01.2010
 01.01.2003
 01.01.2002
 01.01.2010
@@ -1623,6 +1634,7 @@ Inkrafttreten
 01.01.2002
 
 Änderung
+eingefügt
 aufgehoben
 totalrevidiert
 totalrevidiert
@@ -1634,6 +1646,7 @@ geändert
 totalrevidiert
 
 AGS Fundstelle
+AGS 2009 S. 475
 AGS 2002 S. 302
 AGS 2001 S. 273
 AGS 2009 S. 475
