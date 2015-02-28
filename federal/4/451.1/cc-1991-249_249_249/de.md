@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
 title: "Verordnung vom 16. Januar 1991 über den Natur- und Heimatschutz (NHV)"
 short: "NHV"
 lang: "de"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20140501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20140501-de-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20150301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20150301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 451.1
 
 (NHV)
-vom 16. Januar 1991 (Stand am 1. Mai 2014)
+vom 16. Januar 1991 (Stand am 1. März 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 26 des Bundesgesetzes vom 1. Juli 19661 über den Natur- und
@@ -521,14 +521,15 @@ der V vom 2. Febr. 2011 (Weiterentwicklung der Programmvereinbarungen im Umweltb
 Natur- und Heimatschutz
 
 3. Abschnitt: Schutz der einheimischen Pflanzen- und Tierwelt
-Art. 13
+Art. 1338
 
 Grundsatz
 
 Der Schutz der einheimischen Pflanzen und Tiere soll wenn möglich durch angepasste land- und forstwirtschaftliche Nutzung ihrer Lebensräume (Biotope) erreicht
 werden. Diese Aufgabe erfordert die Zusammenarbeit zwischen den Fachorganen
-der Land- und Forstwirtschaft und jenen des Natur- und Heimatschutzes.
-Art. 1438
+der Land- und Forstwirtschaft, des Natur- und Heimatschutzes, des Umweltschutzes
+sowie der Raumplanung.
+Art. 1439
 
 Biotopschutz
 
@@ -589,14 +590,14 @@ gebenheiten anpassen.
 5 Die Kantone sehen ein zweckmässiges Feststellungsverfahren vor, mit dem mögli-
 
 chen Beeinträchtigungen schützenswerter Biotope sowie Verletzungen der Artenschutzbestimmungen des Artikels 20 vorgebeugt werden kann.
-6 Ein technischer Eingriff, der schützenswerte Biotope beeinträchtigen kann, darf nur
-
-bewilligt werden, sofern er standortgebunden ist und einem überwiegenden Bedürf-
-
 38
+
+39
 
 8
 
+Fassung gemäss Ziff. I 2 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die
+Programmperiode 2016–2019, in Kraft seit 1. März 2015 (AS 2015 427).
 Fassung gemäss Ziff. I der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1869).
 
@@ -604,7 +605,9 @@ Natur- und Heimatschutz. V
 
 451.1
 
-nis entspricht. Für die Bewertung des Biotops in der Interessenabwägung sind neben
+6 Ein technischer Eingriff, der schützenswerte Biotope beeinträchtigen kann, darf nur
+
+bewilligt werden, sofern er standortgebunden ist und einem überwiegenden Bedürfnis entspricht. Für die Bewertung des Biotops in der Interessenabwägung sind neben
 seiner Schutzwürdigkeit nach Absatz 3 insbesondere massgebend:
 a.
 
@@ -639,7 +642,7 @@ Bodennutzung zu erreichen, Natur in den Siedlungsraum einzubinden und das Landsc
 
 Beiträge für besondere ökologische Leistungen in der Landwirtschaft gilt
 der Begriff Biodiversitätsbeiträge, wie er in der Direktzahlungsverordnung vom
-23. Oktober 201339 verwendet wird.40
+23. Oktober 201340 verwendet wird.41
 
 Art. 16
 
@@ -659,12 +662,12 @@ Schutz und Unterhalt der Biotope von nationaler Bedeutung
 1 Für die Biotope von nationaler Bedeutung regeln die Kantone nach Anhören des
 
 BAFU die Schutz- und Unterhaltsmassnahmen sowie deren Finanzierung.
-2 und 3 …41
+2 und 3 …42
 
-39
 40
-
 41
+
+42
 
 SR 910.13
 Eingefügt durch Ziff. I der V vom 18. Dez. 1995 (AS 1996 225). Fassung gemäss
@@ -679,7 +682,7 @@ Aufgehoben durch Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Fi
 
 Natur- und Heimatschutz
 
-Art. 1842
+Art. 1843
 
 Abgeltungen für Biotope und den ökologischen Ausgleich
 
@@ -714,17 +717,17 @@ der Qualität der Leistungserbringung;
 
 g.
 
-der Belastung des Kantons durch den Moorlandschafts- und den Biotopschutz. 43
+der Belastung des Kantons durch den Moorlandschafts- und den Biotopschutz. 44
 
 2 Sie wird zwischen dem BAFU und dem betroffenen Kanton ausgehandelt.
 3 Im Übrigen gelten die Artikel 4–4b und 6–11.
 
-Art. 1944
+Art. 1945
 
 Verhältnis zu den ökologischen Leistungen in der Landwirtschaft
 
 Die Abgeltungen nach Artikel 18 werden um die Beiträge gekürzt, die für die gleiche
-ökologische Leistung auf der landwirtschaftlichen Nutzfläche oder der Betriebsfläche nach den Artikeln 55–62 der Direktzahlungsverordnung vom 23. Oktober 201345
+ökologische Leistung auf der landwirtschaftlichen Nutzfläche oder der Betriebsfläche nach den Artikeln 55–62 der Direktzahlungsverordnung vom 23. Oktober 201346
 gewährt werden.
 Art. 20
 
@@ -735,11 +738,11 @@ Artenschutz
 kaufen, Kaufen oder Vernichten, insbesondere durch technische Eingriffe, von
 wildlebenden Pflanzen der im Anhang 2 aufgeführten Arten ist untersagt.
 
-42
-
 43
+
 44
 45
+46
 
 10
 
@@ -754,7 +757,7 @@ Natur- und Heimatschutz. V
 
 451.1
 
-2 Zusätzlich zu den im Bundesgesetz vom 20. Juni 198646 über die Jagd und den
+2 Zusätzlich zu den im Bundesgesetz vom 20. Juni 198647 über die Jagd und den
 Schutz wildlebender Säugetiere und Vögel genannten gelten die wildlebenden Tiere
 der im Anhang 3 aufgeführten Arten als geschützt. Es ist untersagt, Tiere dieser
 Arten
@@ -778,25 +781,25 @@ wenn dies der Erhaltung der biologischen Vielfalt dient;
 
 b.
 
-für technische Eingriffe, die standortgebunden sind und einem überwiegenden Bedürfnis entsprechen. Ihr Verursacher ist zu bestmöglichen Schutzoder ansonst angemessenen Ersatzmassnahmen zu verpflichten.
+für technische Eingriffe, die standortgebunden sind und einem überwiegenden Bedürfnis entsprechen. Ihr Verursacher ist zu bestmöglichen Schutz- oder ansonst angemessenen Ersatzmassnahmen zu verpflichten.
 
 4 Die Kantone regeln nach Anhören des BAFU den angemessenen Schutz der im
 
-Anhang 4 aufgeführten Pflanzen- und Tierarten.47
+Anhang 4 aufgeführten Pflanzen- und Tierarten.48
 5 Wer gegen die Bestimmungen der Absätze 1 und 2 verstösst, ist strafbar nach Arti-
 
-kel 24a NHG.48
+kel 24a NHG.49
 Art. 21
 
 Wiederansiedlung von Pflanzen und Tieren
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) kann im Einvernehmen mit den betroffenen Kantonen die Wiederansiedlung von Arten, Unterarten und Rassen, die in der Schweiz wild lebend nicht
-mehr vorkommen, bewilligen, sofern:49
+mehr vorkommen, bewilligen, sofern:50
 
-46
 47
 48
 49
+50
 
 a.
 
@@ -827,13 +830,13 @@ Natur- und Heimatschutz
 
 3a. Abschnitt:
 Moore und Moorlandschaften von besonderer Schönheit und
-von nationaler Bedeutung50
-Art. 21a51
+von nationaler Bedeutung51
+Art. 21a52
 
 Schutz der Moore
 
 Die Bezeichnung der Moore von besonderer Schönheit und von nationaler Bedeutung sowie ihr Schutz und Unterhalt richtet sich nach den Artikeln 16–19.
-Art. 2252
+Art. 2253
 
 Schutz der Moorlandschaften
 
@@ -861,24 +864,24 @@ der Qualität der Leistungserbringung;
 
 d.
 
-der Belastung des Kantons durch den Moorlandschafts- und den Biotopschutz.53
+der Belastung des Kantons durch den Moorlandschafts- und den Biotopschutz.54
 
 3bis Sie wird zwischen dem BAFU und dem betroffenen Kanton ausgehandelt.
 Im Übrigen gelten für die Gewährung der Abgeltungen die Artikel 4–4b, 6–11
-und 18 und 19.54
+und 18 und 19.55
 4 Die globalen Abgeltungen für Biotope von nationaler Bedeutung, die sich innerhalb
 von Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung
-befinden, richten sich nach den Artikeln 18 und 19.55
+befinden, richten sich nach den Artikeln 18 und 19.56
 
-50
 51
-
 52
-53
 
+53
 54
 
 55
+
+56
 
 12
 
@@ -900,7 +903,7 @@ Natur- und Heimatschutz. V
 451.1
 
 4. Abschnitt: Vollzug
-Art. 2356
+Art. 2357
 
 Bundesorgane
 
@@ -926,7 +929,7 @@ BAK und das ASTRA nach Artikel 3 Absatz 4 NHG mit.
 
 genössische Kommission für Denkmalpflege (EKD) sind die beratenden Fachkommissionen des Bundes für Angelegenheiten des Naturschutzes, des Heimatschutzes
 und der Denkmalpflege.
-Art. 2457
+Art. 2458
 
 Organisation der ENHK und der EKD
 
@@ -942,19 +945,19 @@ Personen mit Spezialkenntnissen zu ständigen Konsulentinnen oder Konsulenten
 ernennen. Sie beraten in ihren Spezialgebieten die Kommissionen sowie das BAFU,
 das BAK und das ASTRA.
 3 Das UVEK genehmigt das Geschäftsreglement der ENHK und das Eidgenössische
-Departement des Innern (EDI) dasjenige der EKD.58
+Departement des Innern (EDI) dasjenige der EKD.59
 4 Das BAFU und das BAK führen die Sekretariate. BAFU, BAK und ASTRA ent-
 
 schädigen sie anteilsmässig zulasten der Sachkredite.
 5 Die ENHK und die EKD erstatten dem UVEK beziehungsweise dem EDI jährlich
 
-Bericht über ihre Tätigkeit.59
-56
-
+Bericht über ihre Tätigkeit.60
 57
-58
 
+58
 59
+
+60
 
 Bereinigt gemäss Ziff. I der V vom 18. Dez. 1995 (AS 1996 225), Ziff. I I 1 der V vom
 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von
@@ -974,11 +977,11 @@ Art. 25
 
 Natur- und Heimatschutz
 
-Aufgaben der ENHK und der EKD60
+Aufgaben der ENHK und der EKD61
 
 1 Die ENHK und die EKD haben insbesondere folgende Aufgaben:
 
-a.61 sie beraten die Departemente in grundsätzlichen Fragen des Naturschutzes,
+a.62 sie beraten die Departemente in grundsätzlichen Fragen des Naturschutzes,
 des Heimatschutzes und der Denkmalpflege;
 b.
 
@@ -988,10 +991,10 @@ c.
 
 sie wirken mit bei der Vorbereitung und Nachführung der Inventare von Objekten von nationaler Bedeutung;
 
-d.62 sie begutachten Fragen des Naturschutzes, des Heimatschutzes und der
+d.63 sie begutachten Fragen des Naturschutzes, des Heimatschutzes und der
 Denkmalpflege zuhanden der Behörden des Bundes und der Kantone, die
 Bundesaufgaben nach Artikel 2 NHG zu erfüllen haben (Art. 7 und 8 NHG);
-e.63 sie erstatten besondere Gutachten (Art. 17a NHG), sofern ein Vorhaben, das
+e.64 sie erstatten besondere Gutachten (Art. 17a NHG), sofern ein Vorhaben, das
 keine Bundesaufgabe nach Artikel 2 NHG darstellt, ein Objekt beeinträchtigen könnte, das in einem Inventar des Bundes nach Artikel 5 NHG aufgeführt oder anderweitig von besonderer Bedeutung ist.
 2 Die EKD hat zudem folgende Aufgaben:
 
@@ -1002,12 +1005,12 @@ der Denkmalpflege Stellung;
 
 b.
 
-sie pflegt die Zusammenarbeit und den wissenschaftlichen Austausch mit allen interessierten Kreisen und fördert die praktische und theoretische Grundlagenarbeit.64
+sie pflegt die Zusammenarbeit und den wissenschaftlichen Austausch mit allen interessierten Kreisen und fördert die praktische und theoretische Grundlagenarbeit.65
 
 3 Mitglieder der EKD, Konsulentinnen oder Konsulenten sowie weitere ausgewie-
 
 sene Personen können vom BAK als Expertinnen und Experten mit der fachlichen
-Beratung und Begleitung der Kantone bei der Ausführung von Massnahmen beauftragt werden.65
+Beratung und Begleitung der Kantone bei der Ausführung von Massnahmen beauftragt werden.66
 Art. 26
 
 Aufgaben der Kantone
@@ -1016,14 +1019,14 @@ Aufgaben der Kantone
 
 sungs- und Gesetzesauftrag. Sie bezeichnen dazu Amtsstellen als Fachstellen für
 
-60
 61
-
 62
 
 63
+
 64
 65
+66
 
 14
 
@@ -1045,10 +1048,10 @@ Natur- und Heimatschutz. V
 451.1
 
 Naturschutz, Heimatschutz und Denkmalpflege und geben diese dem BAFU, dem
-BAK oder dem ASTRA bekannt.66
+BAK oder dem ASTRA bekannt.67
 2 Die Kantone berücksichtigen bei ihren raumwirksamen Tätigkeiten (Art. 1 der V
 
-vom 2. Okt. 198967 über die Raumplanung) die Massnahmen, für die der Bund
+vom 2. Okt. 198968 über die Raumplanung) die Massnahmen, für die der Bund
 Finanzhilfen oder Abgeltungen nach der vorliegenden Verordnung ausrichtet. Sie
 sorgen insbesondere dafür, dass die Pläne und Vorschriften, welche die zulässige
 Nutzung des Bodens im Sinne der Raumplanungsgesetzgebung regeln, den Schutzmassnahmen Rechnung tragen.
@@ -1058,7 +1061,7 @@ Mitteilung von Erlassen und Verfügungen
 
 1 Die Kantone teilen dem BAFU, dem BAK oder dem ASTRA ihre Erlasse über den
 
-Naturschutz, den Heimatschutz und die Denkmalpflege mit.68
+Naturschutz, den Heimatschutz und die Denkmalpflege mit.69
 2 Die zuständigen Behörden teilen dem BAFU folgende Verfügungen mit:
 
 a.
@@ -1078,23 +1081,23 @@ d.
 
 Wiederherstellungsverfügungen (Art. 24e NHG);
 
-e.69 Verfügungen, die Bauten, Anlagen und Bodenveränderungen in Biotopen
+e.70 Verfügungen, die Bauten, Anlagen und Bodenveränderungen in Biotopen
 von nationaler Bedeutung (Art. 18a NHG) oder in Moorlandschaften
 (Art. 23b NHG) betreffen;
-f.70 Genehmigungen von Nutzungsplanungen (Art. 26 des Raumplanungsgesetzes vom 22. Juni 197971), wenn Landschaften, Naturdenkmäler, Biotope und
+f.71 Genehmigungen von Nutzungsplanungen (Art. 26 des Raumplanungsgesetzes vom 22. Juni 197972), wenn Landschaften, Naturdenkmäler, Biotope und
 Moorlandschaften von nationaler Bedeutung beeinträchtigt werden.
 3 Haben die ENHK, die EKD, das BAFU, das BAK oder das ASTRA bei einem
 
 Vorhaben im Sinne von Artikel 2 mitgewirkt, so teilt die zuständige Behörde ihnen
 auf Begehren die entsprechende Verfügung mit.
 
-66
 67
 68
 69
-
 70
+
 71
+72
 
 Fassung des Satzes gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
@@ -1113,7 +1116,7 @@ SR 700
 
 Natur- und Heimatschutz
 
-Art. 27a72
+Art. 27a73
 
 Überwachung und Erfolgskontrolle
 
@@ -1124,11 +1127,11 @@ Unterlagen zur Verfügung.
 2 Das BAFU, das BAK und das ASTRA führen Erfolgskontrollen durch, um den
 
 Vollzug der gesetzlichen Massnahmen und deren Eignung zu überprüfen. Sie arbeiten eng mit den betroffenen Bundesämtern und Kantonen zusammen.
-Art. 27b73
+Art. 27b74
 
 Geoinformation
 
-Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200874 als Fachstelle des Bundes bezeichnet ist.
+Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200875 als Fachstelle des Bundes bezeichnet ist.
 
 5. Abschnitt: Schlussbestimmungen
 Art. 28
@@ -1138,12 +1141,12 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Vollziehungsverordnung vom 27. Dezember 196675 zum Bundesgesetz
+die Vollziehungsverordnung vom 27. Dezember 196676 zum Bundesgesetz
 über den Natur- und Heimatschutz;
 
 b.
 
-der Bundesratsbeschluss vom 6. Juni 198876 über die Anwendung von Artikel 18d NHG.
+der Bundesratsbeschluss vom 6. Juni 198877 über die Anwendung von Artikel 18d NHG.
 
 Art. 29
 
@@ -1159,15 +1162,15 @@ sorgen die Kantone mit geeigneten Sofortmassnahmen dafür, dass sich der
 Zustand von Biotopen, denen aufgrund der vorhandenen Erkenntnisse und
 Unterlagen nationale Bedeutung zukommt, nicht verschlechtert;
 
-b.77 bestimmt das BAFU im Einzelfall aufgrund der vorhandenen Erkenntnisse
+b.78 bestimmt das BAFU im Einzelfall aufgrund der vorhandenen Erkenntnisse
 und Unterlagen bei Beitragsgesuchen die Bedeutung eines Biotops oder einer
 Moorlandschaft;
-72
 73
 74
 75
 76
 77
+78
 
 16
 
@@ -1185,28 +1188,29 @@ Natur- und Heimatschutz. V
 
 451.1
 
-c.78 sorgen die Kantone mit geeigneten Sofortmassnahmen dafür, dass sich der
+c.79 sorgen die Kantone mit geeigneten Sofortmassnahmen dafür, dass sich der
 Zustand von Moorlandschaften, denen aufgrund der vorhandenen Erkenntnisse und Unterlagen besondere Schönheit und nationale Bedeutung zukommt, nicht verschlechtert.
-2 Die Finanzierung gemäss Absatz 1 Buchstaben a und b richtet sich nach Artikel 17,
+2 Die Finanzierung gemäss Absatz 1 Buchstaben a und b richtet sich nach den Arti-
 
-jene gemäss Absatz 1 Buchstabe c nach Artikel 22.79
+keln 17 und 18, jene gemäss Absatz 1 Buchstabe c nach Artikel 22.80
 3 Die Behörden und Amtsstellen des Bundes sowie seiner Anstalten und Betriebe
 
-treffen dort, wo sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind, die Sofortmassnahmen nach Absatz 1 Buchstaben a und c.80
+treffen dort, wo sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind, die Sofortmassnahmen nach Absatz 1 Buchstaben a und c.81
 Art. 30
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 1991 in Kraft.
 
-78
 79
 80
 
+81
+
 Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
-Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
+Fassung gemäss Ziff. I 2 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die
+Programmperiode 2016–2019, in Kraft seit 1. März 2015 (AS 2015 427).
 Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
 
@@ -1216,7 +1220,7 @@ Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 
 Natur- und Heimatschutz
 
-Anhang 181
+Anhang 182
 (Art. 14 Abs. 3)
 
 Liste der schützenswerten Lebensraumtypen
@@ -1288,7 +1292,7 @@ Spierstaudenflur
 Trockenrasen, magere Wiesen und Weiden
 Alysso-Sedion
 Caricion ferrugineae
-81
+82
 
 18
 
@@ -1446,7 +1450,7 @@ Wärmeliebende Ruderalgesellschaften
 
 Natur- und Heimatschutz. V
 
-Anhang 282
+Anhang 283
 (Art. 20 Abs. 1)
 
 Liste der geschützten Pflanzen
@@ -1526,7 +1530,7 @@ Feuerlilie, beide Unterarten
 Lilium martagon L.
 Türkenbund
 Lindernia procumbens (Krock.) Philcox Büchsenkraut
-82
+83
 
 Fassung gemäss Ziff. II der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1869, 2001 1662).
@@ -1614,8 +1618,7 @@ Drepanocladus vernicosus (Mitt.)
 Warnst.
 Frullania parvistipula Steph.
 Leucobryum glaucum aggr.
-Phaeoceros laevis ssp. carolinianus
-(Michx.) Prosk.
+Phaeoceros laevis ssp. carolinianus (Michx.) Prosk.
 Riccia breidleri Steph.
 Ricciocarpos natans (L.) Corda
 22
@@ -1712,7 +1715,7 @@ Fingerhut-Verpel
 
 Natur- und Heimatschutz
 
-Anhang 383
+Anhang 384
 (Art. 20 Abs. 2)
 
 Liste der geschützten Tiere
@@ -1796,7 +1799,7 @@ Sibirische Winterlibelle
 Sumpf-Heidelibelle
 Gefleckte Heidelibelle
 
-83
+84
 
 24
 
@@ -2159,7 +2162,7 @@ alle Fledermäuse
 
 Natur- und Heimatschutz. V
 
-Anhang 484
+Anhang 485
 (Art. 20 Abs. 4)
 
 Liste der kantonal zu schützenden Arten
@@ -2224,7 +2227,7 @@ Scapania scapanioides (Mass.) Grolle
 ein Spaten-Lebermoos
 Seligeria austriaca Schauer
 ein Zwergmoos
-84
+85
 
 Fassung gemäss Ziff. II der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1869, 2001 1662).
