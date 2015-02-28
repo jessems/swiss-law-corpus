@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 1 05.03"
 title: "Règlement concernant l’application des prescriptions fédérales et cantonales sur la taxe d’exemption de l’obligation de servir"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/175403/fr"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/175404/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31419"
 format: "pdf"
 ---
@@ -47,8 +47,8 @@ Le service de la taxe d’exemption de l’obligation de servir établit une tax
 taxation définitive :
 a) une taxation intermédiaire au sens de l’article 9 de l’OTEO;
 b) une taxation en vue de la perception d’un impôt annuel spécial au sens de l’article 10 de l’OTEO.
-Art. 8 Retenue du passeport et des papiers de légitimation
-Le service des passeports et de la nationalité est l’autorité cantonale au sens de l’article 49, alinéa 3, de l’OTEO.
+Art. 8 (4) Retenue du passeport et des papiers de légitimation
+Le service Suisses (secteur passeports) est l’autorité cantonale au sens de l’article 49, alinéa 3, de l’OTEO.
 Art. 9 Successions
 Dès qu’elle en a connaissance, l’administration cantonale de l’enregistrement des droits de succession et impôts fonciers signale au service de la taxe d’exemption de l’obligation de
 servir tous les cas de succession entraînant, pour un homme âgé de 20 à 42 ans et absent du pays, la dévolution d’une fortune sise en Suisse.
@@ -83,12 +83,15 @@ l’obligation de servir
 28.02.2006
 01.01.2011
 15.05.2014
+28.01.2015
 
 28.02.2006
 01.01.2011
 15.05.2014
+01.03.2015
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1, 2)
 2. n.t. : rectification selon 7C/1, B 2 05 (11/1)
 3. n.t. : rectification selon 7C/1, B 2 05 (6)
+4. n.t. : 8
