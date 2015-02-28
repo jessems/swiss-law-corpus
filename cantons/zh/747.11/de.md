@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "747.11"
 title: "Schifffahrtsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/120149/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/120152/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21752"
 format: "pdf"
 ---
@@ -20,9 +20,9 @@ gestützt auf das Einführungsgesetz zum Bundesgesetz über die Binnenschifffahr
 Baurecht4,
 beschliesst:
 I. Geltungsbereich und Zuständigkeit
-§ 1. Diese Verordnung regelt die Schifffahrt auf den zürche- Geltungsbereich
-rischen Gewässern, soweit nicht internationale Vereinbarungen und
-darauf beruhende Vorschriften (Rhein), Bundesrecht und interkantonale Vorschriften (Zürichsee) unmittelbar Anwendung finden.
+§ 1. Diese Verordnung regelt die Schifffahrt auf den zürcherischen Geltungsbereich
+Gewässern, soweit nicht internationale Vereinbarungen und darauf
+beruhende Vorschriften (Rhein), Bundesrecht und interkantonale Vorschriften (Zürichsee) unmittelbar Anwendung finden.
 § 2.19
 § 3.18 1 Soweit nichts anderes bestimmt ist, obliegt der Vollzug des Strassenverkehrsamt
 Schifffahrtsrechtes dem Strassenverkehrsamt.
@@ -41,7 +41,7 @@ Wellenschlag geschützt werden müssen,
 h. die Festsetzung des Bestandes der Besatzung auf Güterschiffen,
 schwimmenden Geräten, Schleppern und Schubbooten,
 i. die Führung des Schiffsregisters.
-1. 1. 11 - 71
+1. 4. 15 - 88
 
 1
 
@@ -65,8 +65,7 @@ Stadt Zürich
 
 § 5.18 1 Die Bewilligung für nautische Veranstaltungen wird erteilt
 durch
-a. die Stadt Zürich auf ihrem Gebiet, wobei sie die öffentlichen
-Schifffahrtsunternehmen, deren Kurslinien im Bereich der Veranstaltung liegen, anhört,
+a. die Stadt Zürich auf ihrem Gebiet, wobei sie die öffentlichen Schifffahrtsunternehmen, deren Kurslinien im Bereich der Veranstaltung liegen, anhört,
 b. die Kantonspolizei auf dem übrigen Kantonsgebiet, wobei sie die
 Ufergemeinde, das Amt für Landschaft und Natur (ALN), das
 Amt für Abfall, Wasser, Energie und Luft (AWEL) und die öffentlichen Schifffahrtsunternehmen, deren Kurslinien im Bereich der
@@ -84,7 +83,8 @@ Aufsicht
 
 § 7. 1 Die Fachkommission steht unter der Aufsicht des Strassenverkehrsamtes18.
 2 Bestehen Zweifel über die ordnungsgemässe Prüfungsabnahme,
-kann das Strassenverkehrsamt18 dem Prüfungsbericht die Anerkennung versagen und die praktische Führerprüfung selber durchführen.
+kann das Strassenverkehrsamt18 dem Prüfungsbericht die Anerkennung
+versagen und die praktische Führerprüfung selber durchführen.
 
 2
 
@@ -106,9 +106,7 @@ In besonderen Fällen, namentlich zur sofortigen Behebung b. Ausnahmen
 unvorhergesehen eingetretener Gefahren für den Schiffsverkehr und
 die Umwelt, können Organe des Strassenverkehrsamtes18, der Kantonspolizei18, der Ufergemeinden und des Seerettungsdienstes an Ort
 und Stelle die erforderlichen Massnahmen treffen.
-2 Derartige Anordnungen müssen, wenn sie länger als acht Tage
-beibehalten werden sollen, von der Sicherheitsdirektion16 genehmigt
-werden.
+2 Derartige Anordnungen müssen, wenn sie länger als acht Tage beibehalten werden sollen, von der Sicherheitsdirektion16 genehmigt werden.
 § 10. 1 Für die vorübergehende oder periodische Sperrung be- c. Sperrgebiete
 grenzter Seeflächen ist die Ufergemeinde zuständig, soweit damit der
 Bereich öffentlicher Badeanlagen und Badeplätze abgegrenzt wird.
@@ -120,8 +118,7 @@ an.
 § 11. 1 Besondere örtliche Anordnungen, die durch Verbots- oder d. Vollzug
 Gebotssignale angezeigt werden, sind von der anordnenden Behörde
 im amtlichen Publikationsorgan der Ufergemeinde zu veröffentlichen,
-wenn sie länger als 30 Tage bestehen sollen oder sich periodisch
-wiederholen.
+wenn sie länger als 30 Tage bestehen sollen oder sich periodisch wiederholen.
 2 Verbots- und Gebotssignale dürfen erst angebracht werden, wenn
 die zuständige Behörde verfügt hat. Vorbehalten bleiben Signale, die
 eine allgemeine Vorschrift an Ort und Stelle anzeigen.
@@ -129,13 +126,13 @@ eine allgemeine Vorschrift an Ort und Stelle anzeigen.
 anordnende Behörde. Sie kann sie demjenigen verrechnen, der die
 überwiegende Ursache für die Anordnung gesetzt hat oder in dessen
 direktem Interesse sie ergeht.
-§ 12. Die Bezeichnung der Untiefen, welche die Schifffahrt be- Hinweissignale
-hindern, und das Anbringen weiterer für die Schifffahrt erforderlicher und andere
+§ 12. Die Bezeichnung der Untiefen, welche die Schifffahrt behin- Hinweissignale
+dern, und das Anbringen weiterer für die Schifffahrt erforderlicher und andere
 Signale und Anzeigen sind Sache der Kantonspolizei18, soweit dies Anzeigen
 nicht gemäss § 1 des Einführungsgesetzes zum Bundesgesetz über die
 Binnenschifffahrt5 den Ufergemeinden, den öffentlichen Schifffahrtsunternehmen oder anderen Interessierten obliegt.
 
-1. 1. 11 - 71
+1. 4. 15 - 88
 
 3
 
@@ -145,8 +142,8 @@ Beleuchtung
 Schifffahrtsverordnung
 
 § 13.18 Die Kantonspolizei bestimmt die Stellen und Signale, die
-nachts durch Lichter zu kennzeichnen oder zu beleuchten sind. Sie
-hört vor ihrem Entscheid die Ufergemeinde und die öffentlichen Schifffahrtsunternehmen an.
+nachts durch Lichter zu kennzeichnen oder zu beleuchten sind. Sie hört
+vor ihrem Entscheid die Ufergemeinde und die öffentlichen Schifffahrtsunternehmen an.
 
 IV. Sturmwarnung und Seerettung
 Anwendbares
@@ -156,16 +153,18 @@ Zuständigkeit
 § 14. 1 Für Sturmwarnung und Seerettung auf dem Greifensee
 und dem Pfäffikersee finden die interkantonalen Vorschriften für den
 Zürichsee6 sinngemäss Anwendung.
-2 Die Kantonspolizei18 organisiert den öffentlichen Sturmwarndienst für den Zürichsee, den Greifensee und den Pfäffikersee.
+2 Die Kantonspolizei18 organisiert den öffentlichen Sturmwarndienst
+für den Zürichsee, den Greifensee und den Pfäffikersee.
 3 Für den Seerettungsdienst der Ufergemeinden des Zürichsees,
 des Greifensees und des Pfäffikersees gelten zusätzlich die §§ 15–20.
 
 Seerettungsdienst
 a. Dienstbereitschaft
 
-§ 15. Der Seerettungsdienst ist das ganze Jahr aufrechtzuerhalten. Vom 1. April bis 31. Oktober haben an Samstagen und Sonntagen
-sowie an den übrigen Ruhetagen tagsüber mindestens zwei Mann auf
-Pikett zu stehen.
+§ 15. Der Seerettungsdienst ist das ganze Jahr aufrechtzuerhalten.
+Vom 1. April bis 31. Oktober haben an Samstagen und Sonntagen sowie
+an den übrigen Ruhetagen tagsüber mindestens zwei Mann auf Pikett
+zu stehen.
 
 b. Bestand
 
@@ -175,8 +174,7 @@ c. Übungen
 und Kurse
 
 § 17. 1 Jedes Jahr sind mindestens vier Übungen durchzuführen,
-wovon eine Hauptübung. Die Kantonspolizei18 hat auf Ersuchen
-geeignete Fachleute zur Instruktion abzuordnen.
+wovon eine Hauptübung. Die Kantonspolizei18 hat auf Ersuchen geeignete Fachleute zur Instruktion abzuordnen.
 2 Der Mannschaft soll ferner die Teilnahme an Lebensrettungskursen ermöglicht werden.
 
 d. Versicherungen
@@ -189,8 +187,9 @@ e. Kontrollstelle
 
 § 19. Jede Ufergemeinde bezeichnet eine Kontrollstelle, welche
 mindestens einmal jährlich die Bereitschaft der Mannschaft und die
-Ausrüstung inspiziert. Über diese Inspektion erstattet die Kontrollstelle dem Gemeinderat Bericht. Stellt sie Mängel fest, so veranlasst
-sie deren Behebung.
+Ausrüstung inspiziert. Über diese Inspektion erstattet die Kontrollstelle
+dem Gemeinderat Bericht. Stellt sie Mängel fest, so veranlasst sie deren
+Behebung.
 
 4
 
@@ -220,13 +219,14 @@ für die ein dringendes Bedürfnis besteht und die mit Fahrzeugen und
 Geräten ohne Maschinenantrieb nicht durchgeführt werden können,
 sofern die Sicherheit gewährleistet ist.
 
-VI. Beschränkungen der Schifffahrt auf den öffentlichen Gewässern
-mit Ausnahme des Zürichsees und des Rheins
-1. Allgemeine Beschränkungen für fliessende und stehende Gewässer
-§ 28. 1 Die Geschwindigkeit der Schiffe mit Maschinenantrieb ist Geschwindigunter Vorbehalt der Bundesvorschriften über die Häfen und die Ufer- keitsbeschränzone auf 20 km/h beschränkt. Auf fliessenden Gewässern ist dabei die kung
-Geschwindigkeit gegenüber dem Ufer massgebend.
-
-1. 1. 11 - 71
+VI. Beschränkungen der Schifffahrt auf dem Zürichsee21
+§ 27 a.21 Die Verwendung von Drachensegelbrettern (Kitesurfen) Kitesurfen
+ist auf dem Zürichsee erlaubt, ausgenommen
+a. im unteren Seebecken (nördlich der Linie Schiffstation Wollishofen-Bahnhof bis Südmole Hafen Tiefenbrunnen),
+b. im Umkreis von 150 m um die Landungsanlagen der Kursschifffahrt sowie in der Nähe von öffentlichen Badeanlagen und Hafeneinfahrten,
+c. im Umkreis von 300 m um die Inseln Ufenau und Lützelau auf dem
+Gebiet des Kantons Zürich.
+1. 4. 15 - 88
 
 5
 
@@ -234,6 +234,14 @@ Geschwindigkeit gegenüber dem Ufer massgebend.
 
 Schifffahrtsverordnung
 
+VII.22 Beschränkungen der Schifffahrt auf den öffentlichen Gewässern
+mit Ausnahme des Zürichsees und des Rheins
+1. Allgemeine Beschränkungen für fliessende und stehende Gewässer
+Geschwindigkeitsbeschränkung
+
+§ 28. 1 Die Geschwindigkeit der Schiffe mit Maschinenantrieb ist
+unter Vorbehalt der Bundesvorschriften über die Häfen und die Uferzone auf 20 km/h beschränkt. Auf fliessenden Gewässern ist dabei die
+Geschwindigkeit gegenüber dem Ufer massgebend.
 2 Von der Geschwindigkeitsbeschränkung ausgenommen sind die
 Schiffe der Polizei, des Rettungsdienstes und der staatlichen Fischereiaufseher, soweit es die dienstlichen Bedürfnisse erfordern.
 
@@ -241,7 +249,8 @@ Wasserskifahren
 
 § 29. Das Fahren mit Wasserski oder ähnlichen Geräten ist verboten.
 
-Weitere Beschränkungen
+Weitere
+Beschränkungen
 a. Auf fliessenden Gewässern
 
 § 30.18 1 Zur Schonung der Ufervegetation, der Fisch- und Vogelbrut sowie der Ufer muss mit Schiffen auf den fliessenden Gewässern
@@ -272,11 +281,6 @@ Schiffsarten
 
 § 33. 1 Diese Gewässer dürfen nicht befahren werden mit
 a. Schiffen von mehr als 7,5 m Länge oder mehr als 2,5 m Breite, ausgenommen Rennruderboote der üblichen Bauart,
-b. Schiffen mit festen oder beweglichen Aufbauten (einschliesslich
-Blachen) von mehr als 1,5 m Höhe über der Wasserlinie,
-c. Pedalos und ähnlichen Fahrzeugen,
-d. beweglichen Flossen.
-2 Desgleichen ist jedes Stationieren solcher Schiffe und Schwimmkörper auf diesen Gewässern untersagt.
 
 6
 
@@ -284,12 +288,16 @@ Schifffahrtsverordnung
 
 747.11
 
+b. Schiffen mit festen oder beweglichen Aufbauten (einschliesslich
+Blachen) von mehr als 1,5 m Höhe über der Wasserlinie,
+c. Pedalos und ähnlichen Fahrzeugen,
+d. beweglichen Flossen.
+2 Desgleichen ist jedes Stationieren solcher Schiffe und Schwimmkörper auf diesen Gewässern untersagt.
 § 34.18 Das Fahren mit Schiffen mit Maschinenantrieb bedarf der Schiffe mit
 Bewilligung des ALN. Das Stationieren von Schiffen richtet sich nach Maschinenantrieb
 der Stationierungsverordnung vom 14. Oktober 19927.
-§ 35. Schiffe und Schwimmkörper jeder Art dürfen nur im Be- Wassern
-reich der Hafenanlagen und an den vom ALN18 bezeichneten weitern
-Stellen ins Wasser oder an Land gebracht werden.
+§ 35. Schiffe und Schwimmkörper jeder Art dürfen nur im Bereich Wassern
+der Hafenanlagen und an den vom ALN18 bezeichneten weitern Stellen ins Wasser oder an Land gebracht werden.
 § 36. Das Verankern und das Stationieren von Schiffen und Stationieren
 Schwimmkörpern jeder Art sind, soweit sie nicht durch andere Vorschriften vollständig untersagt sind, nur an den vom AWEL18 bewilligten Orten gestattet.
 § 37.19
@@ -297,7 +305,7 @@ Schwimmkörpern jeder Art sind, soweit sie nicht durch andere Vorschriften volls
 ressen es rechtfertigen, kann die für die Bewilligung zuständige Stelle
 unter sichernden Bedingungen und Auflagen Ausnahmen von den Vorschriften dieses Abschnittes bewilligen.
 
-VII. Gebühren
+VIII.22 Gebühren
 § 39.15 1 Es werden folgende Gebühren erhoben:
 Gebührentarif
 a. Führer- und Schiffsausweise
@@ -310,9 +318,19 @@ eines typengeprüften Schiffes
 Fr. 30 bis Fr. 100
 b. Schiffsführerprüfungen
 Theorieprüfungen
-Fr. 30 bis Fr. 160
 Praktische Prüfungen je nach Kategorie
+
+1. 4. 15 - 88
+
+Fr. 30 bis Fr. 160
 Fr. 100 bis Fr. 500
+
+7
+
+747.11
+
+Schifffahrtsverordnung
+
 c. Schiffsprüfungen
 Schiffe ohne Maschinenantrieb
 Fr. 30 bis Fr. 50
@@ -332,18 +350,9 @@ nicht typengeprüfter Schiffe
 Fr. 30 bis Fr. 140
 Nachkontrollen oder Teilprüfungen
 Fr. 20 bis Fr. 140
-1. 1. 11 - 71
-
-7
-
-747.11
-
-Schifffahrtsverordnung
-
 2 Wer einem Aufgebot zur Schiffsführer- oder Schiffsprüfung auf
 den festgesetzten Termin nicht Folge leisten kann und dies der aufbietenden Amtsstelle nicht eine Woche zuvor mitteilt, hat die volle
 Gebühr zu entrichten.
-
 Besondere
 Untersuchungen
 
@@ -363,7 +372,7 @@ mindestens fünf Schiffe vor, so wird die Gebühr vom zweiten Schiff an
 auf 75 Prozent ermässigt.
 2 Berufsfischer haben für die Untersuchung ihrer der Berufsausübung dienenden Schiffe nur die halbe Gebühr zu entrichten.
 
-VIII. Verschiedene Vorschriften
+IX.22 Verschiedene Vorschriften
 Schleppangelfischerei
 
 § 43. Auf Schiffe, auf denen die Schleppangelfischerei ausgeübt
@@ -376,39 +385,32 @@ Schiffe
 
 § 44.13 Die Bewilligung zur Inbetriebnahme von Schiffen mit ausländischem Standort auf zürcherischen Gewässern mit Ausnahme des
 Rheins wird durch das Strassenverkehrsamt18 erteilt.
-
-Übertretungen
-
-§ 45. Zur Untersuchung und Beurteilung von Übertretungen der
-eidgenössischen, interkantonalen und kantonalen Vorschriften über
-die Schifffahrt auf zürcherischen Gewässern sind zuständig:
-a. für das Gebiet der Stadt Zürich das Stadtrichteramt18 im Rahmen
-seiner Strafbefugnis,
-b.20 in den übrigen Fällen die Statthalterämter.
-
 8
 
 Schifffahrtsverordnung
 
 747.11
 
-IX. Schlussbestimmungen
+§ 45. Zur Untersuchung und Beurteilung von Übertretungen der Übertretungen
+eidgenössischen, interkantonalen und kantonalen Vorschriften über
+die Schifffahrt auf zürcherischen Gewässern sind zuständig:
+a. für das Gebiet der Stadt Zürich das Stadtrichteramt18 im Rahmen
+seiner Strafbefugnis,
+b.20 in den übrigen Fällen die Statthalterämter.
+
+X.22 Schlussbestimmungen
 § 46. Die nachstehenden Verordnungen werden aufgehoben:
 Aufhebung
-a. die Vollziehungsverordnung zur Interkantonalen Vereinbarung bisherigen
+a. die Vollziehungsverordnung zur Interkantonalen Vereinbarung über bisherigen
 Rechts
-über die Schifffahrt auf dem Zürichsee und dem Walensee vom
-22. Dezember 1966,
+die Schifffahrt auf dem Zürichsee und dem Walensee vom 22. Dezember 1966,
 b. die Verordnung über die Schifffahrt auf dem Greifensee, dem Pfäffikersee, den Kleinseen und den fliessenden Gewässern vom 7. Dezember 1967.
 § 47.10 Die Verordnung über die Schifffahrt auf dem Rhein vom Änderung
 bisherigen
 10. Juni 1971 wird wie folgt geändert: . . .
 Rechts
 
-1
-
-§ 48.
-Diese Verordnung tritt mit Ausnahme der §§ 21 bis 25 am Inkrafttreten
+§ 48. 1 Diese Verordnung tritt mit Ausnahme der §§ 21 bis 25 am Inkrafttreten
 1. Juni 1980 in Kraft.
 2 Die §§ 21 bis 25 (Vorschriften über die Kostenbeiträge) treten am
 1. Januar 1981 in Kraft.
@@ -424,28 +426,27 @@ LS 131.1.
 7 LS 747.4.
 8 SR 747.201.
 9 SR 747.201.1.
-10 Gegenstandslos durch Aufhebung der Rheinschifffahrtsverordnung auf
-18. September 1991 (OS 51, 804).
-11 In Schutzgebieten, die auf kantonalen Verordnungen beruhen, befinden sich
-zurzeit folgende Gewässer: Der Greifensee, der Türlersee, der Hüttnersee,
-der Pfäffikersee, die Katzenseen, das Neeracherried, die Altläufe der Limmat
-im Naturschutzreservat Dietikon, der Lützelsee, der Seeweidsee und das
-Uetzikerried, die Weiher im Eigental, die Altläufe der Glatt. Weitere Kleinseen und Weiher sind durch Gemeindebeschlüsse unter Schutz gestellt.
-12 Aufgehoben durch RRB vom 5. März 1997 (OS 54, 87). In Kraft seit 1. April
-1997.
 2
 
-1. 1. 11 - 71
+1. 4. 15 - 88
 
 9
 
 747.11
 
-13
+10
 
 Schifffahrtsverordnung
 
-Fassung gemäss RRB vom 21. März 2001 (OS 56, 515). In Kraft seit 1. April
+Gegenstandslos durch Aufhebung der Rheinschifffahrtsverordnung auf 18. September 1991 (OS 51, 804).
+11 In Schutzgebieten, die auf kantonalen Verordnungen beruhen, befinden sich
+zurzeit folgende Gewässer: Der Greifensee, der Türlersee, der Hüttnersee, der
+Pfäffikersee, die Katzenseen, das Neeracherried, die Altläufe der Limmat im
+Naturschutzreservat Dietikon, der Lützelsee, der Seeweidsee und das Uetzikerried, die Weiher im Eigental, die Altläufe der Glatt. Weitere Kleinseen und
+Weiher sind durch Gemeindebeschlüsse unter Schutz gestellt.
+12 Aufgehoben durch RRB vom 5. März 1997 (OS 54, 87). In Kraft seit 1. April
+1997.
+13 Fassung gemäss RRB vom 21. März 2001 (OS 56, 515). In Kraft seit 1. April
 2001.
 14 Aufgehoben durch RRB vom 21. März 2001 (OS 56, 515). In Kraft seit 1. April
 2001.
@@ -461,5 +462,9 @@ seit 1. Juli 2010.
 Kraft seit 1. Juli 2010.
 20 Fassung gemäss RRB vom 3. November 2010 (OS 65, 817; ABl 2010, 2429). In
 Kraft seit 1. Januar 2011.
+21 Eingefügt durch RRB vom 19. November 2014 (OS 70, 12; ABl 2014-11-28).
+In Kraft seit 1. März 2015.
+22 Fassung gemäss RRB vom 19. November 2014 (OS 70, 12; ABl 2014-11-28).
+In Kraft seit 1. März 2015.
 
 10
