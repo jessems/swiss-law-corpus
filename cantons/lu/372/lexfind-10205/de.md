@@ -3,348 +3,280 @@ jurisdiction: "LU"
 number: "372"
 title: "Gesetz über den Zivilschutz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/54291/de"
+version: "2015-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/372/versions/2304/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10205"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 372
-Gesetz
-über den Zivilschutz
-vom 19. Juni 2007* (Stand 1. Januar 2008)
+372
+
+Gesetz<br>über den Zivilschutz
+
+(ZSG)
+
+vom 19.06.2007 (Stand 01.03.2015)
 
 Der Grosse Rat des Kantons Luzern,
-gestützt auf die Artikel 6, 27 Absatz 3, 38 Absatz 1, 47 und 75 Absatz 3 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 2002 1 und auf
-Artikel 4 des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 19662,
-nach Einsicht in die Botschaft des Regierungsrates vom 26. Januar 20073,
+
+gestützt auf die Artikel 6, 27 Absatz 3, 38 Absatz 1, 47 und 75 Absatz 3 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 2002[^1] und auf Artikel 4 des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966[^2],
+
+nach Einsicht in die Botschaft des Regierungsrates vom 26. Januar 2007[^3],
+
 beschliesst:
 
-I. Aufgaben
-§1
+# 1 Aufgaben
 
-Aufgaben
-Dem Zivilschutz obliegen namentlich folgende Aufgaben:
-a. Bereitstellung der Schutzinfrastruktur und der Mittel zur Alarmierung der Bevölkerung,
-b. Betreuung von schutzsuchenden und von obdachlosen Personen,
-c. Schutz von Kulturgütern,
-d. Unterstützung der Partnerorganisationen, insbesondere bei Katastrophen und Notlagen,
-e. Verstärkung der Führungsunterstützung und der Logistik,
-f. Instandstellungsarbeiten,
-g. Einsätze zu Gunsten der Gemeinschaft.
-1
-
-* K 2007 1753 und G 2007 277; Abkürzung ZSG
-1
-SR 520.1
-2
-SR 520.3
-3
-GR 2007 863
-
-2
-
-Nr. 372
-
-2
-Der Regierungsrat kann dem Zivilschutz in der Verordnung weitere Aufgaben übertragen.
-
-II. Organisation
-§2
-
-Einteilung der Schutzdienstpflichtigen
-Die zuständige Behörde entscheidet über die Einteilung der Schutzdienstpflichtigen
-und führt die Kontrolle. Die Gemeinden liefern die dazu notwendigen Daten.
-1
+###### § 1 Aufgaben
 
-2
-Schutzdienstpflichtige können in die Personalreserve eingeteilt werden, wenn
-a. die Bestände in der betreffenden Region oder Gemeinde gemäss den Vorgaben des
-Kantons erreicht sind,
-b. sie ein bestimmtes Alter erreicht haben oder
-c. sie den Anforderungen nicht genügen.
-
-§3
-
-Zivilschutzorganisationen und -formationen
-Die zuständige Behörde bestimmt unter Berücksichtigung der Bedürfnisse der Gemeinden die Anzahl und die Mindestbestände der Zivilschutzformationen.
-1
-
-2
-Die Gemeinden bilden nach den Vorgaben des Kantons regionale Zivilschutzorganisationen.
-3
-
-Der Regierungsrat kann Gemeinden verpflichten, regionale Zivilschutzorganisationen
-für den Zivilschutz zu bilden, wenn
-a. sie aufgrund der Bevölkerungszahl oder der zur Verfügung stehenden Schutzdienstpflichtigen nicht in der Lage sind, eine eigenständige Zivilschutzorganisation zu bilden und
-b. die Gemeinden einer Region keine einvernehmliche Lösung finden können.
-4
-
-Wird eine regionale Zivilschutzorganisation gebildet, ist die Zusammenarbeit gemäss
-Gemeindegesetz zu regeln. Die Regelung ist vom zuständigen Departement zu genehmigen.
-5
-
-Das zuständige Departement kann mit Gemeinden Leistungsvereinbarungen über Zivilschutzformationen zur Erfüllung besonderer Aufgaben abschliessen.
-
-III. Ausbildung und Aufgebot
-§4
-1
-
-Ausbildung
-Der Regierungsrat legt die Dauer der Grundausbildung fest.
+<sup>1</sup> Dem Zivilschutz obliegen namentlich folgende Aufgaben:
 
-Nr. 372
-2
+- a. Bereitstellung der Schutzinfrastruktur und der Mittel zur Alarmierung der Bevölkerung,
+- b. Betreuung von schutzsuchenden und von obdachlosen Personen,
+- c. Schutz von Kulturgütern,
+- d. Unterstützung der Partnerorganisationen, insbesondere bei Katastrophen und Notlagen,
+- e. Verstärkung der Führungsunterstützung und der Logistik,
+- f. Instandstellungsarbeiten,
+- g. Einsätze zu Gunsten der Gemeinschaft.
 
-3
+<sup>2</sup> Der Regierungsrat kann dem Zivilschutz in der Verordnung weitere Aufgaben übertragen.
 
-Das zuständige Departement genehmigt die Ausbildungskonzepte.
+# 2 Organisation
 
-§5
+###### § 2 Einteilung der Schutzdienstpflichtigen
 
-Aufgebot
-Die Schutzdienstpflichtigen werden zu den Ausbildungsdiensten für die Grund-, die
-Zusatz- und die Kaderausbildung, die Weiterbildung und die Wiederholungskurse
-schriftlich aufgeboten. Sie können auch für Ausbildungsdienste ausserhalb des Kantons
-aufgeboten werden.
-1
+<sup>1</sup> Die zuständige Behörde entscheidet über die Einteilung der Schutzdienstpflichtigen und führt die Kontrolle. Die Gemeinden liefern die dazu notwendigen Daten.
 
-2
+<sup>2</sup> Schutzdienstpflichtige können in die Personalreserve eingeteilt werden, wenn
 
-Die Schutzdienstpflichtigen sind rechtzeitig über die bevorstehende ordentliche Dienstleistung zu informieren. Die Fristen sind in der Verordnung zu regeln.
-3
-Zu Einsätzen werden die Schutzdienstpflichtigen mit dem geeigneten Mittel aufgeboten.
-4
+- a. die Bestände in der betreffenden Region oder Gemeinde gemäss den Vorgaben des Kantons erreicht sind,
+- b. sie ein bestimmtes Alter erreicht haben oder
+- c. sie den Anforderungen nicht genügen.
 
-Die Schutzdienstpflichtigen können jederzeit zu Alarmübungen aufgeboten werden.
+###### § 3 Zivilschutzorganisationen und -formationen
 
-§6
+<sup>1</sup> Die zuständige Behörde bestimmt unter Berücksichtigung der Bedürfnisse der Gemeinden die Anzahl und die Mindestbestände der Zivilschutzformationen.
 
-Pflichten der Kader
-Die Kader sind verpflichtet, die notwendigen Vorarbeiten für einen zweckmässigen Einsatz und für eine gute Ausbildung zu leisten.
+<sup>2</sup> Die Gemeinden bilden nach den Vorgaben des Kantons regionale Zivilschutzorganisationen.
 
-IV. Zuständigkeiten
-§7
+<sup>3</sup> Der Regierungsrat kann Gemeinden verpflichten, regionale Zivilschutzorganisationen für den Zivilschutz zu bilden, wenn
 
-Zuständigkeit des Kantons
-Der Kanton ist zuständig für
-a. die Einteilung der Schutzdienstpflichtigen und von Freiwilligen in die Zivilschutzorganisation,
-b. die Kontrollführung über die Schutzdienstpflichtigen, die Einteilung in die Personalreserve, die vorzeitige Entlassung zu Gunsten der Partnerorganisationen sowie den
-Ausschluss,
-c. die Durchführung der Grund-, der Zusatz-, der Kader- und der Weiterbildung,
-d. das Aufgebot, die Dispensation und die Verschiebung bei kantonalen Kursen,
-e. die Bewilligung der Einsätze zu Gunsten der Gemeinschaft,
-f. die Festlegung der Leistungsziele in der Ausbildung sowie deren Evaluation,
-g. die Festlegung des minimal notwendigen Materials der Zivilschutzformationen, einschliesslich der persönlichen Ausrüstung,
-h. die Bewilligung von Schutzräumen, die Festlegung der Ersatzbeiträge und die
-Schutzraumsteuerung,
-i. die Aufsicht über die Kontrolle von Schutzanlagen und Schutzräumen,
-j. alle weiteren, nicht ausdrücklich den Gemeinden zugeordneten Zivilschutzaufgaben.
-1
+- a. sie aufgrund der Bevölkerungszahl oder der zur Verfügung stehenden Schutzdienstpflichtigen nicht in der Lage sind, eine eigenständige Zivilschutzorganisation zu bilden und
+- b. die Gemeinden einer Region keine einvernehmliche Lösung finden können.
 
-4
+<sup>4</sup> Wird eine regionale Zivilschutzorganisation gebildet, ist die Zusammenarbeit gemäss Gemeindegesetz zu regeln. Die Regelung ist vom zuständigen Departement zu genehmigen.
 
-Nr. 372
+<sup>5</sup> Das zuständige Departement kann mit Gemeinden Leistungsvereinbarungen über Zivilschutzformationen zur Erfüllung besonderer Aufgaben abschliessen.
 
-2
-Er kann auf Gesuch hin Zivilschutzorganisationen zur Unterstützung anderer Kantone
-in der Katastrophen- und Nothilfe sowie für Einsätze zu Gunsten der Gemeinschaft aufbieten.
-3
+# 3 Ausbildung und Aufgebot
 
-Der Regierungsrat hat die Aufsicht über den Zivilschutz. Er erlässt Verordnungen, soweit sie für den Vollzug des Bundesrechts und dieses Gesetzes notwendig sind. Er bezeichnet die zuständige kantonale Behörde.
+###### § 4 Ausbildung
 
-§8
+<sup>1</sup> Der Regierungsrat legt die Dauer der Grundausbildung fest.
 
-Zuständigkeit der Gemeinden
-Die Gemeinden sind zuständig für
-a. die Durchführung der jährlichen Wiederholungskurse,
-b. das Aufgebot, die Dispensation und die Verschiebung bei Wiederholungskursen,
-c. das Aufgebot für Einsätze und deren Durchführung, sofern nicht der Kanton zuständig ist,
-d. die Beförderung der Schutzdienstpflichtigen ihrer Zivilschutzformationen,
-e. die persönliche Ausrüstung der Schutzdienstpflichtigen,
-f. die Beschaffung und die Instandhaltung des Materials sowie die Requisition,
-g. die Erstellung der Verzeichnisse und der erforderlichen Dokumentation der Kulturgüter,
-h. die Kontrolle der Schutzräume,
-i. die Wartung und den Unterhalt der Schutzanlagen.
+<sup>2</sup> Das zuständige Departement genehmigt die Ausbildungskonzepte.
 
-V. Schutzbauten
-§9
+###### § 5 Aufgebot
 
-Einsatzbereitschaft der Schutzbauten
-Private und öffentliche Schutzräume müssen die Schutzfunktion erfüllen. Bauliche
-Veränderungen sind von der zuständigen kantonalen Behörde zu bewilligen.
+<sup>1</sup> Die Schutzdienstpflichtigen werden zu den Ausbildungsdiensten für die Grund-, die Zusatz- und die Kaderausbildung, die Weiterbildung und die Wiederholungskurse schriftlich aufgeboten. Sie können auch für Ausbildungsdienste ausserhalb des Kantons aufgeboten werden.
 
-1
+<sup>2</sup> Die Schutzdienstpflichtigen sind rechtzeitig über die bevorstehende ordentliche Dienstleistung zu informieren. Die Fristen sind in der Verordnung zu regeln.
 
-2
-Die zivilschutzfremde Nutzung öffentlicher Schutzräume sowie von Schutzanlagen ist
-möglich, sofern die zivilschützerischen Bedürfnisse dies zulassen.
-3
+<sup>3</sup> Zu Einsätzen werden die Schutzdienstpflichtigen mit dem geeigneten Mittel aufgeboten.
 
-Bauliche und technische Änderungen von Schutzanlagen sind durch die zuständige
-kantonale Behörde zu bewilligen.
-4
+<sup>4</sup> Die Schutzdienstpflichtigen können jederzeit zu Alarmübungen aufgeboten werden.
 
-Die zuständige kantonale Behörde legt den Grad der Betriebsbereitschaft der Schutzanlagen fest.
+###### § 6 Pflichten der Kader
 
-§ 10
+<sup>1</sup> Die Kader sind verpflichtet, die notwendigen Vorarbeiten für einen zweckmässigen Einsatz und für eine gute Ausbildung zu leisten.
 
-Kontrolle der Schutzbauten
-Die Gemeinden kontrollieren nach den Vorgaben des Bundes und des Kantons periodisch die Betriebsbereitschaft und den Unterhalt der Schutzräume.
+# 4 Zuständigkeiten
 
-1
+###### § 7 Zuständigkeit des Kantons
 
-Nr. 372
+<sup>1</sup> Der Kanton ist zuständig für
 
-5
+- a. die Einteilung der Schutzdienstpflichtigen und von Freiwilligen in die Zivilschutzorganisation,
+- b. die Kontrollführung über die Schutzdienstpflichtigen, die Einteilung in die Personalreserve, die vorzeitige Entlassung zu Gunsten der Partnerorganisationen sowie den Ausschluss,
+- c. die Durchführung der Grund-, der Zusatz-, der Kader- und der Weiterbildung,
+- d. das Aufgebot, die Dispensation und die Verschiebung bei kantonalen Kursen,
+- e. die Bewilligung der Einsätze zu Gunsten der Gemeinschaft,
+- f. die Festlegung der Leistungsziele in der Ausbildung sowie deren Evaluation,
+- g. die Festlegung des minimal notwendigen Materials der Zivilschutzformationen, einschliesslich der persönlichen Ausrüstung,
+- h. die Bewilligung von Schutzräumen, die Festlegung der Ersatzbeiträge und die Schutzraumsteuerung,
+- i. die Aufsicht über die Kontrolle von Schutzanlagen und Schutzräumen,
+- j. alle weiteren, nicht ausdrücklich den Gemeinden zugeordneten Zivilschutzaufgaben.
 
-2
-Dem Kontrollpersonal ist Zugang zu den Schutzräumen, den Einrichtungen und zur
-Ausrüstung zu gewähren.
-3
+<sup>2</sup> Er kann auf Gesuch hin Zivilschutzorganisationen zur Unterstützung anderer Kantone in der Katastrophen- und Nothilfe sowie für Einsätze zu Gunsten der Gemeinschaft aufbieten.
 
-Die zuständige kantonale Behörde hat die Aufsicht über die Kontrolle der Betriebsbereitschaft und den Unterhalt der Schutzanlagen.
-4
+<sup>3</sup> Der Regierungsrat hat die Aufsicht über den Zivilschutz. Er erlässt Verordnungen, soweit sie für den Vollzug des Bundesrechts und dieses Gesetzes notwendig sind. Er bezeichnet die zuständige kantonale Behörde.
 
-Die Eigentümerinnen und Eigentümer beheben die bei der Kontrolle festgestellten
-Mängel.
+###### § 8 Zuständigkeit der Gemeinden
 
-§ 11
+<sup>1</sup> Die Gemeinden sind zuständig für
 
-Planung von Schutzräumen und -anlagen
-Die zuständige kantonale Behörde bestimmt nach den Vorgaben des Bundes die Beurteilungsgebiete für die Steuerung des Schutzraumbaus. Wenn innerhalb eines Beurteilungsgebietes der Schutzraumbedarf gedeckt ist, müssen keine weiteren Schutzräume
-gebaut werden. Die für die Schutzraumsteuerung erforderlichen Daten sind der zuständigen kantonalen Behörde von den Gemeinden zur Verfügung zu stellen.
-1
+- a. die Durchführung der jährlichen Wiederholungskurse,
+- b. das Aufgebot, die Dispensation und die Verschiebung bei Wiederholungskursen,
+- c. das Aufgebot für Einsätze und deren Durchführung, sofern nicht der Kanton zuständig ist,
+- d. die Beförderung der Schutzdienstpflichtigen ihrer Zivilschutzformationen,
+- e. die persönliche Ausrüstung der Schutzdienstpflichtigen,
+- f. die Beschaffung und die Instandhaltung des Materials sowie die Requisition,
+- g. die Erstellung der Verzeichnisse und der erforderlichen Dokumentation der Kulturgüter,
+- h. die Kontrolle der Schutzräume,
+- i. die Wartung und den Unterhalt der Schutzanlagen.
 
-2
+# 5 Schutzbauten
 
-Der Regierungsrat legt, soweit nicht bundesrechtlich geregelt, in der Verordnung die
-Ansätze für die Ersatzbeiträge fest. Die Gemeinden verwalten die Ersatzbeiträge. Die
-zuständige kantonale Behörde bewilligt auf Gesuch hin deren Verwendung.
-3
+###### § 9 Einsatzbereitschaft der Schutzbauten
 
-Der Regierungsrat legt den Bedarf an Schutzanlagen fest. Die Gemeinden sorgen nach
-den Vorgaben des Bundes für den Bau, die Ausrüstung, den Unterhalt und die Erneuerung der Schutzanlagen.
+<sup>1</sup> Private und öffentliche Schutzräume müssen die Schutzfunktion erfüllen. Bauliche Veränderungen sind von der zuständigen kantonalen Behörde zu bewilligen.
 
-VI. Kulturgüterschutz
-§ 12
-1
+<sup>2</sup> Die zivilschutzfremde Nutzung öffentlicher Schutzräume sowie von Schutzanlagen ist möglich, sofern die zivilschützerischen Bedürfnisse dies zulassen.
 
-Die Aufgabe des Kulturgüterschutzes in den Gemeinden wird mit fachlicher Unterstützung des Amtes für Denkmalpflege und Archäologie erfüllt.
-2
+<sup>3</sup> Bauliche und technische Änderungen von Schutzanlagen sind durch die zuständige kantonale Behörde zu bewilligen.
 
-Die zuständige kantonale Behörde entscheidet über bauliche und nichtbauliche
-Schutzmassnahmen.
+<sup>4</sup> Die zuständige kantonale Behörde legt den Grad der Betriebsbereitschaft der Schutzanlagen fest.
 
-VII. Finanzierung
-§ 13
+###### § 10 Kontrolle der Schutzbauten
 
-Kostentragung durch den Kanton
+<sup>1</sup> Die Gemeinden kontrollieren nach den Vorgaben des Bundes und des Kantons periodisch die Betriebsbereitschaft und den Unterhalt der Schutzräume.
 
-Der Kanton trägt die Kosten
-a. für die administrativen Arbeiten, die im Zusammenhang mit seiner Zuständigkeit
-entstehen,
-b. für die Grund-, Zusatz-, Kader- und Weiterausbildungskurse,
+<sup>2</sup> Dem Kontrollpersonal ist Zugang zu den Schutzräumen, den Einrichtungen und zur Ausrüstung zu gewähren.
 
-6
+<sup>3</sup> Die zuständige kantonale Behörde hat die Aufsicht über die Kontrolle der Betriebsbereitschaft und den Unterhalt der Schutzanlagen.
 
-Nr. 372
+<sup>4</sup> Die Eigentümerinnen und Eigentümer beheben die bei der Kontrolle festgestellten Mängel.
 
-c. für die von ihm gebauten Schutzräume,
-d. für die vom Bund nicht gedeckten Ausgaben für den Unterhalt der kantonalen
-Schutzanlagen,
-e. für die von ihm angeordneten Einsätze,
-f. aus den Leistungsvereinbarungen mit den Zivilschutzorganisationen.
+###### § 11 Planung von Schutzräumen und -anlagen
 
-§ 14
+<sup>1</sup> Die zuständige kantonale Behörde bestimmt nach den Vorgaben des Bundes die Beurteilungsgebiete für die Steuerung des Schutzraumbaus. Wenn innerhalb eines Beurteilungsgebietes der Schutzraumbedarf gedeckt ist, müssen keine weiteren Schutzräume gebaut werden. Die für die Schutzraumsteuerung erforderlichen Daten sind der zuständigen kantonalen Behörde von den Gemeinden zur Verfügung zu stellen.
 
-Kostentragung durch die Gemeinden
-Die Gemeinden tragen die Kosten für
-a. die administrativen Arbeiten, die im Zusammenhang mit ihrer Zuständigkeit entstehen,
-b. die Wiederholungskurse,
-c. die Beschaffung und den Unterhalt des Materials der Zivilschutzformationen,
-d. die von ihnen gebauten öffentlichen Schutzräume,
-e. die vom Bund nicht gedeckten Ausgaben für die Wartung und den Unterhalt der
-Schutzanlagen,
-f. die Einsatzbereitschaft der Zivilschutzformationen,
-g. die von ihnen angeordneten Einsätze,
-h. die periodische Kontrolle der privaten und öffentlichen Schutzräume.
-1
+<sup>2</sup> … \*
 
-2
+<sup>3</sup> Der Regierungsrat legt den Bedarf an Schutzanlagen fest. Die Gemeinden sorgen nach den Vorgaben des Bundes für den Bau, die Ausrüstung, den Unterhalt und die Erneuerung der Schutzanlagen.
 
-Bei Hilfeleistungen in Katastrophen und Notlagen sowie bei Instandstellungsarbeiten
-ausserhalb der eigenen Zivilschutzorganisation trägt grundsätzlich die Hilfe empfangende Gemeinde die Kosten für den Transport, die Betriebsstoffe, die Unterkunft und die
-Verpflegung von Personen beziehungsweise Mitteln. Die restlichen Kosten gehen zu
-Lasten der helfenden Gemeinde.
+###### § 11a \* Ersatzbeiträge
 
-§ 15
+<sup>1</sup> Der Regierungsrat legt, soweit nicht bundesrechtlich geregelt, in der Verordnung die Ansätze für die Ersatzbeiträge fest.
 
-Kostentragung bei Einsätzen zu Gunsten der Gemeinschaft
-Bei Einsätzen zu Gunsten der Gemeinschaft sind die Kosten in der Regel durch die Verursacherinnen und Verursacher der Leistungen zu übernehmen. Die aufbietende Behörde entscheidet über die Höhe des zu bezahlenden Betrags.
+<sup>2</sup> Die Gemeinden verwalten die bis zum 31. Dezember 2011 verfügten Ersatzbeiträge, solange sie diese nicht gemäss § 18a Absatz 1 an die zuständige kantonale Behörde überwiesen haben. Die zuständige kantonale Behörde bewilligt auf Gesuch hin die Verwendung dieser Beiträge.
 
-VIII. Datenabruf
-§ 16
-1
+<sup>3</sup> Die zuständige kantonale Behörde verwaltet die ab dem 1. Januar 2012 verfügten und die von den Gemeinden an sie überwiesenen Ersatzbeiträge. Sie beschliesst auf Gesuch hin sowie von Amtes wegen über deren Verwendung.
 
-Die Gemeinden können der zuständigen kantonalen Behörde mit öffentlichrechtlichem Vertrag das Recht einräumen, die für die Erfüllung ihrer Aufgaben erforderlichen Daten bei den Einwohnerkontrollen elektronisch abzurufen, beispielsweise für die
-Einteilung der Schutzdienstpflichtigen oder die Schutzraumplanung.
-2
+<sup>4</sup> Der kantonale Ersatzbeitragsfonds wird im Einzelfall durch die zuständige kantonale Behörde erst in Anspruch genommen, wenn die Mittel des Ersatzbeitragsfonds der gesuchstellenden beziehungsweise der von einem Gesuch betroffenen Gemeinde aufgebraucht sind oder an die zuständige kantonale Behörde überwiesen worden sind.
 
-Der Zugriff kann auf folgende Daten eingeräumt werden:
-a. Name,
+<sup>5</sup> Der Zins aus den Ersatzbeiträgen darf frei verwendet werden.
 
-Nr. 372
-b.
-c.
-d.
-e.
-f.
-g.
-h.
+# 6 Kulturgüterschutz
 
-7
+###### § 12
 
-Vorname,
-Geschlecht,
-Geburtsdatum,
-Adresse,
-Wohnungsnummer,
-Haushalt- oder Familiennummer,
-Ansprechperson innerhalb eines Haushalts.
+<sup>1</sup> Die Aufgabe des Kulturgüterschutzes in den Gemeinden wird mit fachlicher Unterstützung des Amtes für Denkmalpflege und Archäologie erfüllt.
 
-3
+<sup>2</sup> Die zuständige kantonale Behörde entscheidet über bauliche und nichtbauliche Schutzmassnahmen.
 
-Folgende Suchkriterien sind zulässig:
-a. Adresse,
-b. Wohnungsnummer,
-c. Haushalt- oder Familiennummer,
-d. Suche nach Strassenzügen.
-4
+# 7 Finanzierung
 
-Die Abrufung von Daten ist zu protokollieren.
+###### § 13 Kostentragung durch den Kanton
 
-IX. Schlussbestimmungen
-§ 17
+<sup>1</sup> Der Kanton trägt die Kosten
 
-Aufhebung eines Erlasses
-Das Gesetz über zivile Schutzmassnahmen vom 23. März 19874 wird aufgehoben.
+- a. für die administrativen Arbeiten, die im Zusammenhang mit seiner Zuständigkeit entstehen,
+- b. für die Grund-, Zusatz-, Kader- und Weiterausbildungskurse,
+- c. für die von ihm gebauten Schutzräume,
+- d. für die vom Bund nicht gedeckten Ausgaben für den Unterhalt der kantonalen Schutzanlagen,
+- e. für die von ihm angeordneten Einsätze,
+- f. aus den Leistungsvereinbarungen mit den Zivilschutzorganisationen.
 
-§ 18
+###### § 14 Kostentragung durch die Gemeinden
 
-Anpassung der Gemeindeorganisation
-Die Gemeinden passen ihre Organisation und ihre reglementarischen Bestimmungen innert zweier Jahren ab Inkrafttreten des Gesetzes an.
+<sup>1</sup> Die Gemeinden tragen die Kosten für
 
-§ 19
-Inkrafttreten
-Das Gesetz tritt am 1. Januar 2008 in Kraft. Es unterliegt dem fakultativen Referendum 5.
+- a. die administrativen Arbeiten, die im Zusammenhang mit ihrer Zuständigkeit entstehen,
+- b. die Wiederholungskurse,
+- c. die Beschaffung und den Unterhalt des Materials der Zivilschutzformationen,
+- d. die von ihnen gebauten öffentlichen Schutzräume,
+- e. die vom Bund nicht gedeckten Ausgaben für die Wartung und den Unterhalt der Schutzanlagen,
+- f. die Einsatzbereitschaft der Zivilschutzformationen,
+- g. die von ihnen angeordneten Einsätze,
+- h. die periodische Kontrolle der privaten und öffentlichen Schutzräume.
 
-Luzern, 19. Juni 2007
-Im Namen des Grossen Rates
-Die Präsidentin: Heidy Lang-Iten
-Der Staatsschreiber: Viktor Baumeler
-4
-5
+<sup>2</sup> Bei Hilfeleistungen in Katastrophen und Notlagen sowie bei Instandstellungsarbeiten ausserhalb der eigenen Zivilschutzorganisation trägt grundsätzlich die Hilfe empfangende Gemeinde die Kosten für den Transport, die Betriebsstoffe, die Unterkunft und die Verpflegung von Personen beziehungsweise Mitteln. Die restlichen Kosten gehen zu Lasten der helfenden Gemeinde.
 
-G 1987 126 (SRL Nr. 370)
-Die Referendumsfrist lief am 22. August 2007 unbenützt ab (K 2007 2277).
+###### § 15 Kostentragung bei Einsätzen zu Gunsten der Gemeinschaft
+
+<sup>1</sup> Bei Einsätzen zu Gunsten der Gemeinschaft sind die Kosten in der Regel durch die Verursacherinnen und Verursacher der Leistungen zu übernehmen. Die aufbietende Behörde entscheidet über die Höhe des zu bezahlenden Betrags.
+
+# 8 Datenabruf
+
+###### § 16
+
+<sup>1</sup> Die Gemeinden können der zuständigen kantonalen Behörde mit öffentlich-rechtlichem Vertrag das Recht einräumen, die für die Erfüllung ihrer Aufgaben erforderlichen Daten bei den Einwohnerkontrollen elektronisch abzurufen, beispielsweise für die Einteilung der Schutzdienstpflichtigen oder die Schutzraumplanung.
+
+<sup>2</sup> Der Zugriff kann auf folgende Daten eingeräumt werden:
+
+- a. Name,
+- b. Vorname,
+- c. Geschlecht,
+- d. Geburtsdatum,
+- e. Adresse,
+- f. Wohnungsnummer,
+- g. Haushalt- oder Familiennummer,
+- h. Ansprechperson innerhalb eines Haushalts.
+
+<sup>3</sup> Folgende Suchkriterien sind zulässig:
+
+- a. Adresse,
+- b. Wohnungsnummer,
+- c. Haushalt- oder Familiennummer,
+- d. Suche nach Strassenzügen.
+
+<sup>4</sup> Die Abrufung von Daten ist zu protokollieren.
+
+# 9 Schlussbestimmungen
+
+###### § 17 Aufhebung eines Erlasses
+
+<sup>1</sup> Das Gesetz über zivile Schutzmassnahmen vom 23. März 1987[^4] wird aufgehoben.
+
+###### § 18 Anpassung der Gemeindeorganisation
+
+<sup>1</sup> Die Gemeinden passen ihre Organisation und ihre reglementarischen Bestimmungen innert zweier Jahren ab Inkrafttreten des Gesetzes an.
+
+###### § 18a \* Übergangsbestimmungen zur Änderung vom 1. Dezember 2014
+
+<sup>1</sup> Die Gemeinden überweisen die bis zum 31. Dezember 2011 verfügten und bisher von den Gemeinden verwalteten Ersatzbeiträge bis spätestens 31. Dezember 2030 an die zuständige kantonale Behörde.
+
+<sup>2</sup> Bei Überweisungen nach dem 31. Dezember 2030 ist ein Verzugszins geschuldet, dessen Höhe vom Regierungsrat festgesetzt wird.
+
+<sup>3</sup> Von der Überweisung im Sinn von Absatz 1 können Zinserträge aus den Ersatzbeiträgen, die in die jeweiligen Ersatzbeitragsfonds eingezahlt wurden, in Abzug gebracht werden. Der Nachweis der Einzahlung der Zinserträge in die Ersatzbeitragsfonds obliegt den Gemeinden.
+
+###### § 19 Inkrafttreten
+
+<sup>1</sup> Das Gesetz tritt am 1. Januar 2008 in Kraft. Es unterliegt dem fakultativen Referendum[^5].
+
+K 2007 1753 | G 2007 277
+
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 19.06.2007 | 01.01.2008 | Erstfassung | K 2007 1753 \| G 2007 277 |
+| § 11 Abs. 2 | 01.12.2014 | 01.03.2015 | aufgehoben | G 2015 56 |
+| § 11a | 01.12.2014 | 01.03.2015 | eingefügt | G 2015 56 |
+| § 18a | 01.12.2014 | 01.03.2015 | eingefügt | G 2015 56 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 19.06.2007 | 01.01.2008 | Erlass | Erstfassung | K 2007 1753 \| G 2007 277 |
+| 01.12.2014 | 01.03.2015 | § 11 Abs. 2 | aufgehoben | G 2015 56 |
+| 01.12.2014 | 01.03.2015 | § 11a | eingefügt | G 2015 56 |
+| 01.12.2014 | 01.03.2015 | § 18a | eingefügt | G 2015 56 |
+
+[^1]: SR 520.1
+[^2]: SR 520.3
+[^3]: GR 2007 863
+[^4]: G 1987 126 (SRL Nr. 370)
+[^5]: Die Referendumsfrist lief am 22. August 2007 unbenützt ab (K 2007 2277).
