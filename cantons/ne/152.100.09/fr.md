@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.09"
 title: "Arrêté instituant une Conférence des secrétaires généraux"
 lang: "fr"
-version: "1999-02-17"
-source: "https://www.lexfind.ch/tolv/56888/fr"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/225858/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10769"
 format: "pdf"
 ---
@@ -16,6 +16,9 @@ février
 
 Arrêté
 instituant une Conférence des secrétaires généraux
+
+Etat au
+1er mars 2015
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation du Conseil d’Etat et de l’administration cantonale, du
@@ -31,21 +34,24 @@ Article premier Il est institué une Conférence des secrétaires généraux.
 
 Composition
 
-Art. 2 Cette conférence est composée du chancelier d’Etat qui la préside, des
-secrétaires généraux et secrétaires générales des départements et de la
-chancellerie. Cette dernière en assure le secrétariat.
+Art. 22) 1Cette conférence est composée du chancelier ou de la chancelière
+d'Etat qui la préside, des secrétaires généraux et secrétaires générales des
+départements, ainsi que du vice-chancelier ou de la vice-chancelière.
+2
+
+La chancellerie d'Etat en assure le secrétariat.
 
 Mission
 
 Art. 3 1La conférence coordonne les activités intéressant l’ensemble des
 départements de l’administration cantonale.
-2
-
 Elle agit de sa propre initiative ou sur mandat spécifique du Conseil d’Etat.
 
-3
+2
 
 Elle soumet, le cas échéant, des propositions au Conseil d’Etat.
+
+3
 
 Collaboration
 
@@ -72,8 +78,8 @@ Le présent arrêté entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 1999 No 15
-1)
-RSN 152.100
+FO 1999 N° 15
+1) RSN 152.100
+2) Teneur selon A du 11 février 2015 (FO 2015 N° 6) avec effet au 1 er mars 2015
 
 1
