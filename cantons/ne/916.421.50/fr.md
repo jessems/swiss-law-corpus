@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.421.50"
 title: "Arrêté concernant le pacage"
 lang: "fr"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/53834/fr"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/225876/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10122"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté
 concernant le pacage
 
 Etat au
-er
-1 avril 2013
+1er mars 2015
 
 Le Département de l'économie de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les épizooties (LFE), du 1er juillet 19661), et son
@@ -59,7 +58,7 @@ Le registre doit être tenu à jour.
 
 Identification
 
-Art. 3 1Les animaux à onglons doivent être identifiés de façon nette et
+Art. 35) 1Les animaux à onglons doivent être identifiés de façon nette et
 permanente au moyen de marques auriculaires.
 2
 
@@ -69,20 +68,14 @@ quitter l'estivage.
 3
 
 Au surplus, les directives concernant l'identification des animaux à onglons de
-l'Office vétérinaire fédéral sont applicables.
+l'Office de la sécurité alimentaire et des affaires vétérinaires sont applicables.
 
-o
-
-FO 2008 N 18
-1)
-RS 916.40
-2)
-RS 916.401
-3)
-RSN 916.421
-4)
-er
-Teneur selon A du 2 décembre 2010 (FO 2010 N° 49) avec effet au 1 janvier 2011
+FO 2008 No 18
+1) RS 916.40
+2) RS 916.401
+3) RSN 916.421
+4) Teneur selon A du 2 décembre 2010 (FO 2010 N° 49) avec effet au 1 er janvier 2011
+5) Teneur selon A du 12 février 2015 (FO 2015 N° 7) avec effet au 1er mars 2015
 
 1
 
@@ -99,7 +92,7 @@ d'accompagnement pour le retour du bétail en fin d'estivage, de même que
 pour tout animal à onglons quittant l'alpage en cours d'estivage.
 Annonces BDTA
 
-Art. 55) 1Chaque exploitation d’estivage doit être identifiée au moyen d’un
+Art. 56) 1Chaque exploitation d’estivage doit être identifiée au moyen d’un
 numéro BDTA d’exploitation.
 Tous les mouvements d’animaux des espèces bovine, équine et porcine
 doivent être notifiés à la banque de données sur le trafic des animaux (BDTA).
@@ -156,13 +149,11 @@ Clôtures
 Art. 10 Les pâturages doivent être clôturés de telle manière que les animaux
 ne puissent s'en échapper. Les clôtures doivent être maintenues constamment
 en bon état.
-5)
+6)
 
 2
 
-er
-
-Teneur selon A du 22 mars 2013 (FO 2013 N° 13) avec effet au 1 avril 2013
+Teneur selon A du 22 mars 2013 (FO 2013 N° 13) avec effet au 1 er avril 2013
 
 916.421.50
 Etables
@@ -179,7 +170,7 @@ Une réserve de fourrage pour au moins trois jours doit être à disposition dan
 chaque alpage ou à proximité.
 
 Section 3: inspecteurs du bétail
-Art. 12 à 146)
+Art. 12 à 147)
 
 Section 4: contrôles vétérinaires
 Art. 15 1Le vétérinaire cantonal désigne le vétérinaire chargé du contrôle des
@@ -199,7 +190,7 @@ retard à un vétérinaire la moindre suspicion d'épizootie.
 
 Avortements
 
-Art. 177) 1Tout animal des espèces bovine, ovine et caprine qui présente des
+Art. 178) 1Tout animal des espèces bovine, ovine et caprine qui présente des
 signes d'avortement imminent ou qui a avorté doit être immédiatement isolé du
 troupeau.
 2
@@ -211,11 +202,11 @@ prélèvements requis.
 
 L'animal est maintenu à l'isolement jusqu'à ce que soient connus les résultats
 du laboratoire.
-4
-
 Le fœtus et les enveloppes fœtales doivent être soigneusement gardés à
 l'écart jusqu'au prélèvement aux fins d'examen. Ils doivent ensuite être
 éliminés de manière non dommageable.
+4
+
 IBR-IPV
 
 Art. 18 1Chaque cas d'avortement doit être considéré comme suspect et
@@ -232,31 +223,28 @@ Hypodermose
 
 Art. 19 1Les bovins atteints d'hypodermose (varron) sont interdits d'estivage
 dans le canton.
-6)
 7)
+8)
 
-er
-
-Abrogés par A du 2 décembre 2010 (FO 2010 N° 49) avec effet au 1 janvier 2011
-er
-Teneur selon A du 22 mars 2013 (FO 2013 N° 13) avec effet au 1 avril 2013
+Abrogés par A du 2 décembre 2010 (FO 2010 N° 49) avec effet au 1er janvier 2011
+Teneur selon A du 22 mars 2013 (FO 2013 N° 13) avec effet au 1 er avril 2013
 
 3
 
 916.421.50
-2
-
 Les bovins porteurs de signes visibles d’hypodermose sont immédiatement
 exclus de l’estivage et annoncés au vétérinaire cantonal.
+2
+
 Maladie de la
 langue bleue
 
-Art. 19a8)
+Art. 19a9)
 
 Diarrhée virale
 bovine (BVD)
 
-Art. 19b9) 1Tous les avortements survenus sur les exploitations d'estivage
+Art. 19b10) 1Tous les avortements survenus sur les exploitations d'estivage
 doivent être examinés à l'égard de la BVD.
 2
 
@@ -265,14 +253,7 @@ Abrogé.
 3
 
 L'estivage de bovins en gestation placés en interdiction de déplacement est
-autorisé pour autant que le responsable d'estivage ait averti par écrit le
-vétérinaire cantonal qu'il acceptait de tels animaux. Le responsable d'estivage
-doit en outre informer au préalable et de manière appropriée tous les
-propriétaires d'animaux du risque plus élevé que leurs animaux encourent. Les
-animaux en gestation placés en interdiction de déplacement doivent être munis
-d'un document d'accompagnement rouge rédigé par un vétérinaire indiquant
-les dates d'insémination ou de saillie; ils ne peuvent quitter l'estivage que pour
-retourner dans leur exploitation d'origine.
+interdit.
 Gale
 
 Art. 20 1Les moutons estivés doivent avoir été soumis à un traitement
@@ -288,7 +269,7 @@ Le vétérinaire cantonal peut prescrire le traitement à appliquer.
 
 Charbon
 
-Art. 2110) En cas de mort par le charbon (sang de rate ou symptomatique), le
+Art. 2111) En cas de mort par le charbon (sang de rate ou symptomatique), le
 responsable d’estivage est tenu d'aviser immédiatement le propriétaire de
 l'animal ainsi que le vétérinaire chargé du contrôle, lesquels procèdent
 conformément à la législation en la matière.
@@ -296,7 +277,7 @@ conformément à la législation en la matière.
 Médicaments
 interdits
 
-Art. 21a11) L'application de médicaments vétérinaires à distance (au moyen
+Art. 21a12) L'application de médicaments vétérinaires à distance (au moyen
 de sarbacanes ou de fusils anesthésiants) est interdite, à l'exception de
 l'administration de tranquillisants.
 
@@ -305,24 +286,6 @@ Pacage international
 Art. 22 Le pacage franco-suisse est soumis aux dispositions édictées par la
 Confédération.
 
-8)
-
-Abrogé par A du 12 mars 2010 (FO 2010 N° 12)
-er
-Introduit par A du 1 avril 2009 (FO 2009 N° 14), modifié par A du 12 mars 2010 (FO 2010
-er
-N° 12) et A du 22 mars 2013 (FO 2013 N° 13) avec effet au 1 avril 2013
-10)
-er
-Teneur selon A du 2 décembre 2010 (FO 2010 N° 46) avec effet au 1 janvier 2011
-11)
-er
-Introduit par A du 22 mars 2013 (FO 2013 N° 13) avec effet au 1 avril 2013
-9)
-
-4
-
-916.421.50
 CHAPITRE 4
 Dispositions d'exécution et finales
 Infractions
@@ -338,8 +301,19 @@ qu'il jugera utiles en vue de l'exécution du présent arrêté.
 
 Abrogation
 
-Art. 25 L'arrêté concernant le pacage, du 13 janvier 200012), est abrogé.
+Art. 25 L'arrêté concernant le pacage, du 13 janvier 200013), est abrogé.
+9)
 
+Abrogé par A du 12 mars 2010 (FO 2010 N° 12)
+Teneur selon A du 12 mars 2010 (FO 2010 N° 12), A du 22 mars 2013 (FO 2013 N° 13) avec
+effet au 1er avril 2013 et A du 12 février 2015 (FO 2015 N° 7) avec effet au 1 er mars 2015
+11) Teneur selon A du 2 décembre 2010 (FO 2010 N° 46) avec effet au 1 er janvier 2011
+12) Introduit par A du 22 mars 2013 (FO 2013 N° 13) avec effet au 1er avril 2013
+10)
+
+4
+
+916.421.50
 Entrée en vigueur
 et publication
 
@@ -354,7 +328,7 @@ Le présent arrêté entre en vigueur le 1er mars 2008.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-12)
+13)
 
 FO 2000 N° 6
 
