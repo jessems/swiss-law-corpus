@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/695"
 title: "Ordinanza del 24 ottobre 2012 concernente l'organizzazione degli acquisti pubblici dell'Amministrazione federale (OOAPub)"
 short: "OOAPub"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/695/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-695-20130101-it-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/695/20150301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-695-20150301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’organizzazione degli acquisti pubblici
 dell’Amministrazione federale
 (OOAPub)
-del 24 ottobre 2012 (Stato 1° gennaio 2013)
+del 24 ottobre 2012 (Stato 1° marzo 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoversi 2 e 3 nonché 47 capoverso 2 della legge federale del
@@ -68,7 +68,7 @@ RS 172.010.21
 172.056.15
 Art. 2
 
-Regolamenti per l’Amministrazione federale
+Consiglio federale e Amministrazione federale
 
 Scopo
 
@@ -134,7 +134,7 @@ d.
 
 pilotaggio strategico degli acquisti da parte del Consiglio federale sulla scorta di rendiconti regolari sui processi di acquisto.
 
-Organizzazione degli acquisti pubblici
+Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
 
 Art. 5
 
@@ -203,7 +203,7 @@ CPV = Common Procurement Vocabulary dell’UE: Raccomandazione della Commissione
 
 172.056.15
 
-Regolamenti per l’Amministrazione federale
+Consiglio federale e Amministrazione federale
 
 3 Il sistema informatico dei pagamenti genera automaticamente la statistica dei paga-
 
@@ -275,7 +275,7 @@ La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
 con effetto dal 1° gen. 2013.
 
-Organizzazione degli acquisti pubblici
+Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
 
 172.056.15
 
@@ -349,7 +349,7 @@ degli acquisti.
 
 172.056.15
 
-Regolamenti per l’Amministrazione federale
+Consiglio federale e Amministrazione federale
 
 Sezione 3: Delega della competenza in materia di acquisti
 Art. 13
@@ -406,7 +406,7 @@ della tutela dell’ordine e della sicurezza pubblici.
 
 6
 
-Organizzazione degli acquisti pubblici
+Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
 
 172.056.15
 
@@ -470,7 +470,7 @@ non figurano nell’allegato.
 172.056.15
 Art. 20
 
-Regolamenti per l’Amministrazione federale
+Consiglio federale e Amministrazione federale
 
 Coordinamento degli acquisti decentralizzati
 
@@ -538,7 +538,7 @@ a.
 
 adotta linee guida e strategie per gli acquisti pubblici;
 
-Organizzazione degli acquisti pubblici
+Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
 
 172.056.15
 
@@ -595,28 +595,34 @@ Art. 25
 Organizzazione
 
 1 La CA si compone di un presidente e di altri nove membri al massimo.
-2 I membri sono scelti in seno ai servizi centrali d’acquisto, all’ODIC, all’Ufficio
+2 I membri sono scelti in particolare in seno ai servizi centrali d’acquisto, all’ODIC,
 
-federale dell’ambiente (UFAM), alla Segreteria di Stato dell’economia (SECO), alla
-Direzione dello sviluppo e della cooperazione (DSC) e al Controllo federale delle
-finanze (CDF).
+all’Ufficio federale dell’ambiente (UFAM), alla Segreteria di Stato dell’economia
+(SECO) e alla Direzione dello sviluppo e della cooperazione (DSC).7
 3 I membri sono eletti per quattro anni dal Consiglio federale su proposta del DFF e
 
 sono rieleggibili.
-4 La CA può concedere lo statuto di osservatore alla Posta Svizzera, alle FFS, al
+4 La Posta Svizzera SA, le FFS SA, il settore dei PF, la segreteria della Commis-
 
-settore dei PF e alla segreteria della Commissione della concorrenza (COMCO).
-5 La CA può accogliere ospiti permanenti, in particolare rappresentanti di organizza-
+sione della concorrenza (COMCO) e il Controllo federale delle finanze (CDF)
+possono assumere lo statuto di osservatore nella CA.8
 
-zioni cantonali e comunali.
-6 La segreteria della CA è diretta dall’UFCL.
+7
+8
+
+Nuovo testo giusta il n. I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 549).
+Nuovo testo giusta il n. I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 549).
 
 9
 
 172.056.15
 
-Regolamenti per l’Amministrazione federale
+Consiglio federale e Amministrazione federale
 
+5 La CA può accogliere ospiti permanenti, in particolare rappresentanti di organizzazioni cantonali e comunali.
+6 La segreteria della CA è diretta dall’UFCL.
 7 La CA adotta un proprio regolamento interno nel quale sono disciplinati i dettagli
 
 riguardanti la sua organizzazione e il suo lavoro.
@@ -666,6 +672,12 @@ presenta alla stessa per decisione;
 
 3 Il CCAP è aggregato dal profilo amministrativo all’UFCL.
 
+10
+
+Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
+
+172.056.15
+
 Sezione 2: Altri servizi specializzati e prestazioni di sostegno
 Art. 28
 
@@ -675,12 +687,6 @@ Servizio Acquisti pubblici ecologici
 
 rispettosi dell’ambiente e delle risorse.
 2 Adempie segnatamente i compiti seguenti:
-
-10
-
-Organizzazione degli acquisti pubblici
-
-172.056.15
 
 a.
 
@@ -746,7 +752,12 @@ acquisti pubblici e presenta tale strategia alle autorità competenti per decisi
 
 3 Esso è aggregato dal profilo amministrativo all’ODIC.
 
+11
+
+172.056.15
 Art. 30
+
+Consiglio federale e Amministrazione federale
 
 Prestazioni di sostegno nelle questioni concernenti le condizioni
 di lavoro
@@ -755,17 +766,7 @@ di lavoro
 
 della SECO fornisce consulenza ai servizi centrali d’acquisto e ai servizi richiedenti
 sulle prescrizioni concernenti le condizioni di lavoro di cui all’articolo 7 capoverso 1
-dell’ordinanza dell’11 dicembre 19957 sugli acquisti pubblici (OAPub).
-7
-
-RS 172.056.11
-
-11
-
-172.056.15
-
-Regolamenti per l’Amministrazione federale
-
+dell’ordinanza dell’11 dicembre 19959 sugli acquisti pubblici (OAPub).
 2 Se la prestazione è fornita all’estero, in caso di necessità la Direzione del lavoro
 
 della SECO fornisce consulenza ai servizi centrali d’acquisto e ai servizi richiedenti
@@ -787,7 +788,7 @@ necessità, i servizi centrali d’acquisto e i servizi richiedenti nelle questi
 2 L’UFU
 
 informa i servizi interessati sui risultati della sua attività di controllo
-secondo l’articolo 6 capoverso 4 OAPub8.
+secondo l’articolo 6 capoverso 4 OAPub10.
 
 Capitolo 6: Altri obblighi e competenze dei servizi interessati
 Art. 32
@@ -810,7 +811,20 @@ Obbligo di annuncio in caso di ostacoli alla libera concorrenza
 Se considera che la libera concorrenza sia ostacolata nel suo settore d’attività, il
 servizio d’acquisto, il servizio richiedente o il servizio di coordinamento lo annuncia
 alla segreteria della COMCO.
+
+9
+10
+
+12
+
+RS 172.056.11
+RS 172.056.11
+
+Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
+
 Art. 34
+
+172.056.15
 
 Impiego dei fondi
 
@@ -823,17 +837,7 @@ Conservazione dei documenti
 In assenza di disposizioni più restrittive, i servizi d’acquisto e i servizi richiedenti
 conservano tutti i documenti relativi alla procedura d’aggiudicazione per almeno tre
 anni dalla fine della procedura di aggiudicazione.
-8
-
-12
-
-RS 172.056.11
-
-Organizzazione degli acquisti pubblici
-
 Art. 36
-
-172.056.15
 
 Istruzioni del DFF per gli acquisti in caso di assenza di concorrenza
 
@@ -856,10 +860,10 @@ Art. 39
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 22 novembre 20069 concernente l’organizzazione degli acquisti
+1 L’ordinanza del 22 novembre 200611 concernente l’organizzazione degli acquisti
 
 pubblici della Confederazione è abrogata.
-2 ...10
+2 ...12
 
 Art. 40
 
@@ -868,14 +872,9 @@ Disposizione transitoria
 I Dipartimenti e la Cancelleria federale istituiscono un controllo gestionale degli
 acquisti efficiente entro il 31 dicembre 2015. I lavori necessari a tal fine sono diretti
 dal DFF.
-Art. 41
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 2013.
-
-9
-10
+11
+12
 
 [RU 2006 5613, 2009 6149 n. III 2, 2010 3175 all. 3 n. 3, 2011 6093 all. n. 2]
 La mod. può essere consultata alla RU 2012 5935.
@@ -883,9 +882,19 @@ La mod. può essere consultata alla RU 2012 5935.
 13
 
 172.056.15
+Art. 41
 
-Regolamenti per l’Amministrazione federale
+Consiglio federale e Amministrazione federale
 
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2013.
+
+14
+
+Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
+
+172.056.15
 Allegato
 (art. 9)
 
@@ -903,6 +912,10 @@ costruzioni
 Confederae della
 zione
 logistica
+
+Ufficio
+federale delle
+strade
 
 x
 
@@ -956,26 +969,14 @@ diplomatico
 
 x
 
-14. Tecnologie d’informazione e di
-telecomunicazione (TIC)
-
-x
-
-14
-
-Ufficio
-federale delle
-strade
+15
 
 172.056.15
 
-Organizzazione degli acquisti pubblici
+Consiglio federale e Amministrazione federale
 
 Gruppo
 Armasuisse
-
-15. Prestazioni di servizi informatici e
-personale a prestito nel settore TIC
 
 Ufficio
 Centrale
@@ -985,11 +986,19 @@ Confederae della
 zione
 logistica
 
+14. Tecnologie d’informazione e di
+telecomunicazione (TIC)
+
+x
+
+15. Prestazioni di servizi informatici e
+personale a prestito nel settore TIC
+
+x
+
 Ufficio
 federale delle
 strade
-
-x
 
 16. TIC per i sistemi d’informazione,
 x
@@ -1029,16 +1038,10 @@ acquisto, organizzazione, prenotazione e
 intermediazione di veicoli a noleggio e di
 servizi di limousine
 
+16
+
 secondo il
 settore di
 competenza
 
 x
-
-15
-
-172.056.15
-
-16
-
-Regolamenti per l’Amministrazione federale
