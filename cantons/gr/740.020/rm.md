@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.020"
 title: "Regierungsrätliche Jagdverordnung"
 lang: "rm"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/42806/rm"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/42810/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8040"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.020
 
 Ordinaziun da la regenza davart la chatscha (ORCh)
-dals 27-03-2007 (versiun dals 01-06-2014)
+dals 27-03-2007 (versiun dals 01-03-2015)
 
 sa basond sin l'art. 38 da la lescha chantunala da chatscha dals 4 da zercladur 1989 1)
 relaschada da la regenza ils 27 da mars 2007
@@ -61,16 +61,18 @@ Documents
 Per retrair la patenta ston vegnir preschentads als posts d'emissiun ina carta
 d'identitad valaivla, il cudeschet per la patenta da chatscha ed il mussament davart
 l'assicuranza legala da responsabladad. Plinavant sto vegnir inoltrà il formular cun la
-conferma suttascritta persunalmain che:
-a)
-i na dat nagins motivs da refusaziun tenor l'artitgel 7 da la lescha chantunala
-da chatscha2) e
-b)
-l'arma da chatscha è vegnida regulada persunalmain.
+conferma suttascritta persunalmain ch'i n'existan nagins motivs da refusa tenor
+l'artitgel 7 da la lescha chantunala da chatscha. *
+a) * …
+b) * …
 2
 Chatschadras e chatschaders cun domicil en ina vischnanca grischuna ston
 plinavant confermar en scrit sin il formular ch'ellas ed els han lur domicil en il
 chantun Grischun dapi 3 mais successivs.
+3
+La petenta u il petent sto cumprovar cun il formular correspundent che l'arma da
+chatscha è vegnida regulada persunalmain e che l'obligaziun da tir è vegnida
+ademplida. *
 Art. 5
 Controlla da las indicaziuns
 1
@@ -102,11 +104,7 @@ las disposiziuns ch'èn necessarias per quai.
 Per la realisaziun da la controlla da las armas fa il chantun in'assicuranza da
 responsabladad correspundenta.
 
-2)
-
 2
-
-DG 740.000
 
 740.020
 Art. 8
@@ -506,6 +504,10 @@ Conclus
 21-12-2010
 05-07-2011
 01-04-2014
+20-01-2015
+20-01-2015
+20-01-2015
+20-01-2015
 
 10
 
@@ -518,6 +520,10 @@ Entrada en vigur
 01-01-2011
 01-08-2011
 01-06-2014
+01-03-2015
+01-03-2015
+01-03-2015
+01-03-2015
 
 Element
 relasch
@@ -528,6 +534,10 @@ Art. 3 al. 3
 Art. 31 al. 1
 Art. 12 al. 1
 Art. 20a
+Art. 4 al. 1
+Art. 4 al. 1, a)
+Art. 4 al. 1, b)
+Art. 4 al. 3
 
 Modificaziun
 emprima versiun
@@ -538,10 +548,17 @@ aboliziun
 midada
 midada
 integraziun
+midada
+aboliziun
+aboliziun
+integraziun
 
 Publicaziun en la CUL
 2010, 4816
--
+2015-010
+2015-010
+2015-010
+2015-010
 
 740.020
 
@@ -551,6 +568,10 @@ relasch
 Art. 3 al. 1
 Art. 3 al. 2
 Art. 3 al. 3
+Art. 4 al. 1
+Art. 4 al. 1, a)
+Art. 4 al. 1, b)
+Art. 4 al. 3
 Art. 12 al. 1
 Art. 13 al. 1
 Art. 20a
@@ -561,6 +582,10 @@ Conclus
 17-11-2009
 17-11-2009
 09-11-2010
+20-01-2015
+20-01-2015
+20-01-2015
+20-01-2015
 05-07-2011
 17-11-2009
 01-04-2014
@@ -571,6 +596,10 @@ Entrada en vigur
 01-01-2010
 01-01-2010
 01-01-2011
+01-03-2015
+01-03-2015
+01-03-2015
+01-03-2015
 01-08-2011
 01-01-2010
 01-06-2014
@@ -582,11 +611,19 @@ midada
 midada
 aboliziun
 midada
+aboliziun
+aboliziun
+integraziun
+midada
 midada
 integraziun
 midada
 
 Publicaziun en la CUL
+2015-010
+2015-010
+2015-010
+2015-010
 2010, 4816
 
 11
