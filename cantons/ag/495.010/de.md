@@ -3,242 +3,207 @@ jurisdiction: "AG"
 number: "495.010"
 title: "Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/5497/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/5498/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1465"
 format: "pdf"
 ---
 
 495.010
 
-Vereinbarung
-über die interkantonale Zusammenarbeit im Bereich
-überregionaler Kultureinrichtungen
+Vereinbarung über die interkantonale Zusammenarbeit im
+Bereich überregionaler Kultureinrichtungen
 (Interkantonale Kulturlastenvereinbarung)
-Vom 1. Juli 2003
+Vom 1. Juli 2003 (Stand 1. Januar 2010)
 
-I. Allgemeines
-Art. 1
-Die Vereinbarung regelt die interkantonale Zusammenarbeit im Bereich Zweck
-überregionaler Kultureineinrichtungen im Sinn von Leistungskauf.
-Art. 2
+1. Allgemeines
+Art. 1 Zweck
 1
-Vereinbarungskanton ist ein Kanton, welcher der Vereinbarung beige- Begriffe
-treten ist. Zahlungspflichtiger Kanton ist ein Vereinbarungskanton, der für
-die Nutzung von überregionalen Kultureinrichtungen durch seine Bevölkerung Abgeltungen zu zahlen hat. Standortkanton ist ein Kanton, auf
-dessen Gebiet die überregionale Kultureinrichtung ihr Stammhaus hat.
+Die Vereinbarung regelt die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen im Sinn von Leistungskauf.
+Art. 2 Begriffe
+1
+Vereinbarungskanton ist ein Kanton, welcher der Vereinbarung beigetreten ist.
+Zahlungspflichtiger Kanton ist ein Vereinbarungskanton, der für die Nutzung von
+überregionalen Kultureinrichtungen durch seine Bevölkerung Abgeltungen zu zahlen hat. Standortkanton ist ein Kanton, auf dessen Gebiet die überregionale Kultureinrichtung ihr Stammhaus hat.
 2
 Eine überregionale Kultureinrichtung erfüllt folgende Kriterien:
-– Die Institution verfügt über ein Stammhaus, das hauptsächlich für eine
-professionelle künstlerische Nutzung bestimmt ist.
-– Im Stammhaus treten regelmässig ein eigenes professionelles Ensemble oder international anerkannte ausländische Ensembles auf.
-– Die künstlerische Qualität der Institution strahlt über den Standortkanton hinaus in die umliegenden Nachfragekantone und ist für deren
-Bevölkerung nachweisbar von Interesse.
+a)
+Die Institution verfügt über ein Stammhaus, das hauptsächlich für eine professionelle künstlerische Nutzung bestimmt ist.
+b)
+Im Stammhaus treten regelmässig ein eigenes professionelles Ensemble oder
+international anerkannte ausländische Ensembles auf.
+c)
+Die künstlerische Qualität der Institution strahlt über den Standortkanton hinaus in die umliegenden Nachfragekantone und ist für deren Bevölkerung
+nachweisbar von Interesse.
 3
-Für Kultureinrichtungen ohne eigenes Ensemble legen die Regierungen
-der Vereinbarungskantone die Kriterien fest, nach denen eine Veranstaltung im Stammhaus als überregionale Kulturveranstaltung anerkannt wird.
+Für Kultureinrichtungen ohne eigenes Ensemble legen die Regierungen der Vereinbarungskantone die Kriterien fest, nach denen eine Veranstaltung im Stammhaus
+als überregionale Kulturveranstaltung anerkannt wird.
+Art. 3 Grundsätze
+1
+Die zahlungspflichtigen Kantone leisten den Standortkantonen eine jährliche Abgeltung an die anrechenbaren Kosten für die überregionalen Kultureinrichtungen.
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2010 S. 1
 
 1
 
 495.010
-
-Grundsätze
-
-Interkantonale Kulturlastenvereinbarung
-
-Art. 3
-1
-Die zahlungspflichtigen Kantone leisten den Standortkantonen eine
-jährliche Abgeltung an die anrechenbaren Kosten für die überregionalen
-Kultureinrichtungen.
 2
+
 Die Bevölkerung der zahlungspflichtigen Kantone ist bei den überregionalen Kultureinrichtungen hinsichtlich Zugang zum Angebot und Eintrittspreisen der Bevölkerung des Standortkantons gleichgestellt.
-Art. 4
-Die Vereinbarungskantone halten beim Abschluss der Vereinbarung in
-einer Liste fest, welche Kultureinrichtungen als überregional im Sinne
-dieser Vereinbarung gelten. Die Liste wird als Anhang zu dieser Vereinbarung geführt. 1)
+
+Art. 4 Liste
+Die Vereinbarungskantone halten beim Abschluss der Vereinbarung in einer Liste
+fest, welche Kultureinrichtungen als überregional im Sinne dieser Vereinbarung
+gelten. Die Liste wird als Anhang zu dieser Vereinbarung geführt. 1)
 2
-Die Regierungen der Vereinbarungskantone können einstimmig die
-nachträgliche Aufnahme weiterer Kultureinrichtungen auf diese Liste
-beschliessen.
-
-Liste
-
+Die Regierungen der Vereinbarungskantone können einstimmig die nachträgliche
+Aufnahme weiterer Kultureinrichtungen auf diese Liste beschliessen.
 1
 
-Mitbestimmung
-
+Art. 5 Mitbestimmung
 1
-
-Verhältnis
-zu den Kultureinrichtungen
-
-1
-
-Art. 5
-Die zahlungspflichtigen Kantone verzichten auf die Geltendmachung
-eines betrieblichen Mitspracherechts bezüglich der Institutionen, die dieser
-Vereinbarung unterstehen.
+Die zahlungspflichtigen Kantone verzichten auf die Geltendmachung eines betrieblichen Mitspracherechts bezüglich der Institutionen, die dieser Vereinbarung unterstehen.
 2
-Vor jeder Änderung des Subventionsverhältnisses, die eine wesentliche
-Veränderung der Abgeltungen verursacht, sind die Regierungen der Vereinbarungskantone anzuhören.
-Art. 6
-Die Abgeltungen werden vom Standortkanton vereinnahmt und dienen
-der Entlastung seiner Staatskasse. Die Regelung der finanziellen
-Beziehungen mit dem einzelnen Institut und der innerkantonal zuständigen
-Trägergemeinde ist Angelegenheit des Standortkantons.
+Vor jeder Änderung des Subventionsverhältnisses, die eine wesentliche Veränderung der Abgeltungen verursacht, sind die Regierungen der Vereinbarungskantone
+anzuhören.
+Art. 6 Verhältnis zu den Kultureinrichtungen
+Die Abgeltungen werden vom Standortkanton vereinnahmt und dienen der Entlastung seiner Staatskasse. Die Regelung der finanziellen Beziehungen mit dem einzelnen Institut und der innerkantonal zuständigen Trägergemeinde ist Angelegenheit
+des Standortkantons.
 2
-Mit der Leistung der Abgeltung sind die Vereinbarungskantone samt
-ihren Gemeinden von weiteren finanziellen Verpflichtungen gegenüber
-den Trägerschaften der überregionalen Kultureinrichtungen in den Standortkantonen befreit.
+Mit der Leistung der Abgeltung sind die Vereinbarungskantone samt ihren Gemeinden von weiteren finanziellen Verpflichtungen gegenüber den Trägerschaften
+der überregionalen Kultureinrichtungen in den Standortkantonen befreit.
 3
-Der Standortkanton stellt gegenüber den zahlungspflichtigen Kantonen
-sicher, dass die überregionalen Kultureinrichtungen die Öffentlichkeit in
-angemessener Form auf die Abgeltungsleistungen aufmerksam machen.
+Der Standortkanton stellt gegenüber den zahlungspflichtigen Kantonen sicher, dass
+die überregionalen Kultureinrichtungen die Öffentlichkeit in angemessener Form auf
+die Abgeltungsleistungen aufmerksam machen.
+4
+Der Standortkanton gewährleistet den Einbezug der Anliegen der Institute und der
+innerkantonal zuständigen Gemeinde im Rahmen dieser Vereinbarung.
+1
 
-1) Vgl. Anhang 1
+Art. 7 Geschäftsstelle
+1
+Die Regierungen der Vereinbarungskantone bezeichnen die Geschäftsstelle dieser
+Vereinbarung.
+
+1)
 
 2
 
-Interkantonale Kulturlastenvereinbarung
+Vgl. Anhang 1
 
 495.010
-
-Der Standortkanton gewährleistet den Einbezug der Anliegen der Institute und der innerkantonal zuständigen Gemeinde im Rahmen dieser Vereinbarung.
-
-4
-
-Art. 7
-Die Regierungen der Vereinbarungskantone bezeichnen die Geschäfts- Geschäftsstelle
-stelle dieser Vereinbarung.
 2
-Ihr obliegen insbesondere folgende Aufgaben:
-– Information der Vereinbarungskantone,
-– Koordination,
-– Regelung von Verfahrensfragen,
-– Einsichtnahme und Kontrolle der Berechnungsgrundlagen.
-1
 
-II. Abgeltung
-Art. 8
+Ihr obliegen insbesondere folgende Aufgaben:
+a)
+Information der Vereinbarungskantone,
+b)
+Koordination,
+c)
+Regelung von Verfahrensfragen,
+d)
+Einsichtnahme und Kontrolle der Berechnungsgrundlagen.
+
+2. Abgeltung
+Art. 8 Abgeltungsperiode
 1
 Die Abgeltung wird für eine Periode von drei Kalenderjahren festgelegt.
 2
 Sie wird im ersten Jahr der Periode errechnet.
-
-Abgeltungsperiode
-
-Art. 9
-Der Standortkanton ermittelt die anrechenbaren Kosten für jede überre- Anrechenbare
-Kosten
-gionale Kultureinrichtung.
+Art. 9 Anrechenbare Kosten
+Der Standortkanton ermittelt die anrechenbaren Kosten für jede überregionale
+Kultureinrichtung.
 2
-Als Berechnungsgrundlage dienen die Betriebssubvention sowie die
-kalkulatorischen Kosten für Abschreibung und Verzinsung der
-Investitionsausgaben der öffentlichen Hand für die Kultureinrichtung.
+Als Berechnungsgrundlage dienen die Betriebssubvention sowie die kalkulatorischen Kosten für Abschreibung und Verzinsung der Investitionsausgaben der öffentlichen Hand für die Kultureinrichtung.
 3
-Als anrechenbare Betriebssubvention einer Abgeltungsperiode ist der
-Durchschnitt der Betreffnisse der beiden Kalenderjahre vor der Berechnung massgebend.
+Als anrechenbare Betriebssubvention einer Abgeltungsperiode ist der Durchschnitt
+der Betreffnisse der beiden Kalenderjahre vor der Berechnung massgebend.
 4
-Anrechenbar als Investitionsausgaben beim lnkrafttreten dieser Vereinbarung sind die Investitionsausgaben der öffentlichen Hand für die Kultureinrichtung der vorangegangenen zehn Jahre. Die Abschreibung und
-Verzinsung für diese Investitionen wird während ihrer ganzen betrieblichen Nutzungsdauer angerechnet.
+Anrechenbar als Investitionsausgaben beim lnkrafttreten dieser Vereinbarung sind
+die Investitionsausgaben der öffentlichen Hand für die Kultureinrichtung der vorangegangenen zehn Jahre. Die Abschreibung und Verzinsung für diese Investitionen
+wird während ihrer ganzen betrieblichen Nutzungsdauer angerechnet.
 5
-Nach lnkrafttreten dieser Vereinbarung getätigte neue Investitionsausgaben der öffentlichen Hand für die Kultureinrichtung sind jeweils ab einer
-neuen Abgeltungsperiode anzurechnen.
+Nach lnkrafttreten dieser Vereinbarung getätigte neue Investitionsausgaben der
+öffentlichen Hand für die Kultureinrichtung sind jeweils ab einer neuen Abgeltungsperiode anzurechnen.
 6
-Die Standortkantone haben über die anzurechnenden Investitionen und
-ihre Abschreibung anhand einer Anlagebuchhaltung Aufschluss zu geben.
+Die Standortkantone haben über die anzurechnenden Investitionen und ihre Abschreibung anhand einer Anlagebuchhaltung Aufschluss zu geben.
 7
-Für Kultureinrichtungen ohne eigenes Ensemble werden die anrechenbaren Kosten im Verhältnis des Anteils der überregionalen Kulturveranstal1
+Für Kultureinrichtungen ohne eigenes Ensemble werden die anrechenbaren Kosten
+im Verhältnis des Anteils der überregionalen Kulturveranstaltungen an der Gesamtzahl der Veranstaltungen im Stammhaus herabgesetzt.
+1
+
+Art. 10 Publikumsverteilung
+1
+Der Standortkanton ist für die Erfassung der Publikumsverteilung verantwortlich.
+2
+Zur Bestimmung der kantonalen Herkunft sind die vom Publikum angegebenen
+Wohnadressen massgeblich. Dafür werden die Abonnemente ausgewertet und bei
+den Einzeleintritten respräsentative Stichproben erhoben.
 
 3
 
 495.010
-
-Interkantonale Kulturlastenvereinbarung
-
-tungen an der Gesamtzahl der Veranstaltungen im Stammhaus herabgesetzt.
-
-Publikumsverteilung
-
-Berechnung der
-Abgeltung
-
-Zahlung
-
-Art. 10
-1
-Der Standortkanton ist für die Erfassung der Publikumsverteilung verantwortlich.
-2
-Zur Bestimmung der kantonalen Herkunft sind die vom Publikum angegebenen Wohnadressen massgeblich. Dafür werden die Abonnemente
-ausgewertet und bei den Einzeleintritten repräsentative Stichproben erhoben.
 3
-Die kantonale Verteilung des Publikums pro Kultureinrichtung wird im
-Durchschnitt der im laufenden Jahr endenden und der beiden vorangegangenen Spielzeiten bestimmt. Publikumsanteile aus Kantonen, die der
-Vereinbarung nicht beigetreten sind, und aus dem Ausland werden dem
-Standortkanton zugerechnet.
-Art. 11
+
+Die kantonale Verteilung des Publikums pro Kultureinrichtung wird im Durchschnitt der im laufenden Jahr endenden und der beiden vorangegangenen Spielzeiten
+bestimmt. Publikumsanteile aus Kantonen, die der Vereinbarung nicht beigetreten
+sind, und aus dem Ausland werden dem Standortkanton zugerechnet.
+
+Art. 11 Berechnung der Abgeltung
 Die Abgeltung wird wie folgt berechnet:
-a) Von den anrechenbaren Kosten wird ein Standortvorteil von 25 %
-abgezogen.
-b) An den restlichen Kosten beteiligen sich die zahlungspflichtigen
-Kantone im Verhältnis der Kantonsanteile am Publikum der überregionalen Kultureinrichtungen.
-Art. 12
+a)
+Von den anrechenbaren Kosten wird ein Standortvorteil von 25 % abgezogen.
+b)
+An den restlichen Kosten beteiligen sich die zahlungspflichtigen Kantone im
+Verhältnis der Kantonsanteile am Publikum der überregionalen Kultureinrichtungen.
 1
-Der Standortkanton stellt jedem zahlungspflichtigen Kanton jährlich
-Rechnung.
+
+Art. 12 Zahlung
+1
+Der Standortkanton stellt jedem zahlungspflichtigen Kanton jährlich Rechnung.
 2
 Die Abgeltung ist am 30. September fällig.
 3
 Standortkantone können ihre Abgeltungen gegenseitig verrechnen.
 
-III. Schlussbestimmungen
-
-Dauer der
-Vereinbarung
-
-Beitritt
-
-4
-
-Art. 13
+3. Schlussbestimmungen
+Art. 13 Dauer der Vereinbarung
+1
 Die Vereinbarung wird auf unbestimmte Zeit abgeschlossen.
-Art. 14
+Art. 14 Beitritt
 1
 Weitere Kantone können der Vereinbarung jederzeit beitreten.
 2
-Die Vereinbarungskantone verpflichten sich, auf den Beitritt anderer
-Kantone hinzuwirken.
+Die Vereinbarungskantone verpflichten sich, auf den Beitritt anderer Kantone hinzuwirken.
+3
+Der Beitritt eines Standortkantons erfordert die Zustimmung der Regierungen aller
+Vereinbarungskantone zur Ergänzung der Liste der überregionalen Kultureinrichtungen. Der Beitritt wird in der darauf folgenden Abgeltungsperiode wirksam.
+Art. 15 Kündigung
+1
+Die Regierung jedes Vereinbarungskantons kann die Vereinbarung unter Einhaltung einer Frist von zwei Jahren auf das Ende jeder Abgeltungsperiode kündigen.
+Art. 16 Anwendbares Recht
+1
+Auf diese Vereinbarung sind ergänzend die Bestimmungen der Interkantonalen
+Rahmenvereinbarung (IRV) anwendbar.
 
-Interkantonale Kulturlastenvereinbarung
+4
 
 495.010
-
-Der Beitritt eines Standortkantons erfordert die Zustimmung der Regierungen aller Vereinbarungskantone zur Ergänzung der Liste der
-überregionalen Kultureinrichtungen. Der Beitritt wird in der darauf folgenden Abgeltungsperiode wirksam.
-3
-
-Art. 15
-Die Regierung jedes Vereinbarungskantons kann die Vereinbarung unter Kündigung
-Einhaltung einer Frist von zwei Jahren auf das Ende jeder Abgeltungsperiode kündigen.
-Art. 16
-1
-Auf diese Vereinbarung sind ergänzend die Bestimmungen der Inter- Anwendbares
-Recht
-kantonalen Rahmenvereinbarung (IRV) anwendbar.
 2
-Solange die IRV nicht in Kraft getreten ist, bezeichnen die Vereinbarungskantone bei Streitigkeiten eine Schlichtungsstelle. bevor sie den
-Rechtsweg beschreiten. Können sie sich nicht auf eine Schlichtungsstelle
-einigen, wird sie vom Präsidenten des Bundesgerichts bestimmt.
-Art. 17
+
+Solange die IRV nicht in Kraft getreten ist, bezeichnen die Vereinbarungskantone
+bei Streitigkeiten eine Schlichtungsstelle. bevor sie den Rechtsweg beschreiten.
+Können sie sich nicht auf eine Schlichtungsstelle einigen, wird sie vom Präsidenten
+des Bundesgerichts bestimmt.
+Art. 17 Inkrafttreten
 1
-Die Vereinbarung tritt auf den Beginn des Kalenderjahres in Kraft, Inkrafttreten
-nachdem mindestens die vier Kantone Schwyz, Luzern, Zug und Zürich
-den Beitritt erklärt haben, frühestens auf 2004.
+Die Vereinbarung tritt auf den Beginn des Kalenderjahres in Kraft, nachdem mindestens die vier Kantone Schwyz, Luzern, Zug und Zürich den Beitritt erklärt haben,
+frühestens auf 2004.
 2
-Die erste Abgeltungsperiode beginnt in dem Jahr, in dem die Vereinbarung in Kraft tritt.
+Die erste Abgeltungsperiode beginnt in dem Jahr, in dem die Vereinbarung in
+Kraft tritt.
 
 Vom Grossen Rat genehmigt am: 15. September 2009
 Ablauf der Referendumsfrist: 28. Dezember 2009
@@ -247,105 +212,140 @@ Inkrafttreten und Beitritt des Kantons Aargau: 1. Januar 2010
 5
 
 495.010
-
-Interkantonale Kulturlastenvereinbarung
-
-Anhang 1
+Anhang 1 1 (Stand 1. Januar 2010)
 
 Liste der überregionalen Kultureinrichtungen
 Kanton Zürich
 Opernhaus Zürich
 Schauspielhaus Zürich
 Tonhalle Zürich
+
 Kanton Luzern
 Kultur- und Kongresszentrum Luzern (KKL)
 Luzerner Theater
 Luzerner Sinfonieorchester
 
-Anhang 2
+1
+
+Anhang 1 zur Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen (Interkantonale Kulturlastenvereinbarung) vom 1. Juli 2003
+(SAR 495.010)
+
+1
+
+495.010
+Anhang 2 1 (Stand 1. Januar 2010)
 
 Zusatzprotokoll der Kantone Luzern und Zug
 Die Kantone Luzern und Zug erklären zu Art. 2 Abs. 3 Folgendes:
-Unter Berücksichtigung des eigenen Angebots im Theater Casino Zug hat
-der Kanton Zug nur für 60 % der vorgesehenen 80 % (= 100 %) des kulturellen Angebots des KKL mit überregionaler Ausstrahlung Abgeltungen zu
-leisten.
+Unter Berücksichtigung des eigenen Angebots im Theater Casino Zug hat der Kanton Zug nur für 60 % der vorgesehenen 80 % (= 100 %) des kulturellen Angebots
+des KKL mit überregionaler Ausstrahlung Abgeltungen zu leisten.
 
-6
+1
 
-Interkantonale Kulturlastenvereinbarung
+Anhang 2 zur Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen (Interkantonale Kulturlastenvereinbarung) vom 1. Juli 2003
+(SAR 495.010)
+
+1
 
 495.010
-
-Anhang 3
+Anhang 3 1 (Stand 1. Januar 2010)
 
 Zusatzprotokoll der Kantone Zürich und Aargau
 Die Kantone Zürich und Aargau erklären zu Art. 11 Folgendes:
-1
-Der Kanton Aargau tritt der Vereinbarung als zahlungspflichtiger Kanton
-bei. Aufgrund des vielfältigen Kulturangebots des Kantons Aargau, das
-auch von Zürcher Besuchenden in Ergänzung zu ihrem überregionalen
-Kulturangebot genutzt wird, reduziert sich die errechnete Abgeltung um 10
-%.
-2
-Im Fall einer Übertragung der Schlossdomäne Wildegg vom Bund an den
-Kanton Aargau wird eine weitere Reduktion der errechneten Abgeltung im
-Umfang der anrechenbaren Kosten, jedoch maximal 5 %, gewährt. Die
-anrechenbaren Kosten werden nach den Grundsätzen der Vereinbarung
-(Art. 9–11) berechnet.
-3
-Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+Der Kanton Aargau tritt der Vereinbarung als zahlungspflichtiger Kanton bei.
+Aufgrund des vielfältigen Kulturangebots des Kantons Aargau, das auch von Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt
+wird, reduziert sich die errechnete Abgeltung um 10 %.
 
-Anhang 4
+1
+
+Im Fall einer Übertragung der Schlossdomäne Wildegg vom Bund an den Kanton
+Aargau wird eine weitere Reduktion der errechneten Abgeltung im Umfang der
+anrechenbaren Kosten, jedoch maximal 5 %, gewährt. Die anrechenbaren Kosten
+werden nach den Grundsätzen der Vereinbarung (Art. 9–11) berechnet.
+2
+
+Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird
+über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+
+3
+
+1
+
+Anhang 3 zur Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen (Interkantonale Kulturlastenvereinbarung) vom 1. Juli 2003
+(SAR 495.010)
+
+1
+
+495.010
+Anhang 4 1 (Stand 1. Januar 2010)
 
 Zusatzprotokoll der Kantone Luzern und Aargau
 Die Kantone Luzern und Aargau erklären zu Art. 11 Folgendes:
+Der Kanton Aargau tritt der Vereinbarung als zahlungspflichtiger Kanton bei.
+Aufgrund des vielfältigen Kulturangebots des Kantons Aargau, das auch von Luzerner Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt
+wird, reduziert sich die errechnete Abgeltung um 10 %.
 1
-Der Kanton Aargau tritt der Vereinbarung als zahlungspflichtiger Kanton
-bei. Aufgrund des vielfältigen Kulturangebots des Kantons Aargau, das
-auch von Luzerner Besuchenden in Ergänzung zu ihrem überregionalen
-Kulturangebot genutzt wird, reduziert sich die errechnete Abgeltung um
-10 %.
-2
-Im Fall einer Übertragung der Schlossdomäne Wildegg vom Bund an den
-Kanton Aargau wird eine weitere Reduktion der errechneten Abgeltung im
-Umfang der anrechenbaren Kosten, jedoch maximal 5 %, gewährt. Die
-anrechenbaren Kosten werden nach den Grundsätzen der Vereinbarung
-(Art. 9–11) berechnet.
-3
-Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
 
-7
+Im Fall einer Übertragung der Schlossdomäne Wildegg vom Bund an den Kanton
+Aargau wird eine weitere Reduktion der errechneten Abgeltung im Umfang der
+anrechenbaren Kosten, jedoch maximal 5 %, gewährt. Die anrechenbaren Kosten
+werden nach den Grundsätzen der Vereinbarung (Art. 9–11) berechnet.
+
+2
+
+Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird
+über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+3
+
+1
+
+Anhang 4 zur Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen (Interkantonale Kulturlastenvereinbarung) vom 1. Juli 2003
+(SAR 495.010)
+
+1
 
 495.010
-
-Interkantonale Kulturlastenvereinbarung
-
-Anhang 5
+Anhang 5 1 (Stand 1. Januar 2010)
 
 Zusatzprotokoll der Kantone Zürich und Uri
 Die Kantone Zürich und Uri erklären zu Art. 11 Folgendes:
 1
-Der Kanton Uri tritt der Vereinbarung als zahlungspflichtiger Kanton bei.
-Aufgrund seines eigenen überregional bedeutenden Angebots im
-Theater(uri) reduziert sich die für das Schauspielhaus Zürich errechnete
-Urner Abgeltung um 15 % auf 85 %.
-2
-Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
-3
-Die Kantone Zürich und Uri vereinbaren weiter, dass sich Uri in der
-ersten Abgeltungsperiode an den Zürcher Kulturinstitutionen mit maximal
-Fr. 85'000.– pro Jahr zu beteiligen hat.
+Der Kanton Uri tritt der Vereinbarung als zahlungspflichtiger Kanton bei. Aufgrund seines eigenen überregional bedeutenden Angebots im Theater(uri) reduziert
+sich die für das Schauspielhaus Zürich errechnete Urner Abgeltung um 15 % auf
+85 %.
 
-Anhang 6
+Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird
+über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+
+2
+
+3 Die Kantone Zürich und Uri vereinbaren weiter, dass sich Uri in der ersten Abgeltungsperiode an den Zürcher Kulturinstitutionen mit maximal Fr. 85'000.– pro Jahr
+zu beteiligen hat.
+
+1
+
+Anhang 5 zur Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen (Interkantonale Kulturlastenvereinbarung) vom 1. Juli 2003
+(SAR 495.010)
+
+1
+
+495.010
+Anhang 6 1 (Stand 1. Januar 2010)
 
 Zusatzprotokoll der Kantone Luzern und Uri
 Die Kantone Luzern und Uri erklären zu Art. 11 Folgendes:
 1
-Der Kanton Uri tritt der Vereinbarung als zahlungspflichtiger Kanton bei.
-Aufgrund seines eigenen überregional bedeutenden Angebots im
-Theater(uri) reduziert sich die für das Luzerner Theater errechnete Urner
-Abgeltung um 15 % auf 85 %.
-2
-Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+Der Kanton Uri tritt der Vereinbarung als zahlungspflichtiger Kanton bei. Aufgrund seines eigenen überregional bedeutenden Angebots im Theater(uri) reduziert
+sich die für das Luzerner Theater errechnete Urner Abgeltung um 15 % auf 85 %.
 
-8
+Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird
+über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+
+2
+
+1
+
+Anhang 6 zur Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen (Interkantonale Kulturlastenvereinbarung) vom 1. Juli 2003
+(SAR 495.010)
+
+1
