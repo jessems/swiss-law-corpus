@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.221"
 title: "Verordnung über die Kantonale Schule für Berufsbildung"
 lang: "de"
-version: "2012-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.221/versions/1447/show_as_json"
+version: "2015-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.221/versions/2071/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1348"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Kantonale Schule für Berufsbildung
 
-Vom 07.11.2007 (Stand 01.08.2012)
+Vom 07.11.2007 (Stand 01.03.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -92,7 +92,7 @@ beschliesst:
 
 ###### § 11 Ressourcensteuerung
 
-<sup>1</sup> Für Anmeldeverfahren, Abklärungsverfahren, Unterricht, Akquisition von Praktikumsplätzen, Begleitung der Lernenden an den Praktikumsplätzen sowie Coaching der Lernenden und sonstige im Zusammenhang mit den Brückenangeboten stehende Leistungen, die von der Kantonalen Schule für Berufsbildung erbracht werden, stehen dieser pro Lernender oder Lernendem Ressourcen im Umfang von insgesamt 2,5 Lehrpersonenlektionen pro Woche zur Verfügung. \*
+<sup>1</sup> Für die Mitarbeit im Rahmen des Triageprozesses, für den Unterricht, die Akquisition von Praktikumsplätzen, die Begleitung der Lernenden an den Praktikumsplätzen sowie für das Coaching der Lernenden und sonstige im Zusammenhang mit den Brückenangeboten stehende Leistungen, die von der Kantonalen Schule für Berufsbildung erbracht werden, stehen dieser pro Lernender oder Lernendem Ressourcen im Umfang von insgesamt 2,5 Lehrpersonenlektionen pro Woche zur Verfügung. \*
 
 ###### § 12 Informationsaustausch
 
@@ -124,56 +124,42 @@ beschliesst:
 
 ###### § 16 Aufnahmevoraussetzungen
 
-<sup>1</sup> Zugelassen werden Personen, die eine 4. Klasse der Oberstufe absolviert haben sowie lern- und leistungsbereit sind.
+<sup>1</sup> Zugelassen werden Personen, die eine Abschlussklasse der Oberstufe absolviert haben sowie lern- und leistungsbereit sind. \*
 
-<sup>2</sup> Ausnahmsweise können auch Personen zugelassen werden, die keine 4. Klasse der Oberstufe besucht haben.
+<sup>2</sup> Ausnahmsweise können auch Personen zugelassen werden, die keine Abschlussklasse der Oberstufe besucht haben. \*
 
-<sup>3</sup> Eine Nichtaufnahme allein auf Grund einer schwachen schulischen Leistungsfähigkeit oder mangelnder Sprachkenntnisse ist nicht zulässig.
+<sup>3</sup> … \*
 
 ###### § 17 Publikation des Anmeldetermins
 
-<sup>1</sup> Der von der Kantonalen Schule für Berufsbildung festgelegte Termin zur Einreichung der schriftlichen Anmeldung wird publiziert.
+<sup>1</sup> Die Abteilung Berufsbildung und Mittelschule bestimmt und publiziert den Termin zur Einreichung der schriftlichen Anmeldung. \*
 
-###### § 18 Aufnahmeentscheid; Abklärungen im Rahmen des Aufnahmeverfahrens
+###### § 18 Aufnahmeentscheid; Abklärungen im Rahmen des Triageprozesses \*
 
-<sup>1</sup> Die Schulleitung trifft den Aufnahmeentscheid.
+<sup>1</sup> Die Abteilung Berufsbildung und Mittelschule entscheidet über die Aufnahme in schulische oder kombinierte kantonale Brückenangebote auf Antrag eines Teams von Fachpersonen aus verschiedenen Bereichen (Triageprozess) unter Berücksichtigung des individuellen Förderbedarfs und der Aufnahmekapazität. \*
 
-<sup>2</sup> Sie kann angemeldete Personen im Rahmen des Aufnahmeverfahrens auffordern, Referenzen insbesondere der letzten Klassenlehrperson der Volksschule oder einer Beratungsstelle beizubringen, und die angemeldete Person aufbieten zu
+<sup>2</sup> Sie kann angemeldete Personen im Rahmen des Triageprozesses auffordern, Referenzen insbesondere der letzten Klassenlehrperson der Volksschule oder einer Beratungsstelle beizubringen, und die angemeldete Person aufbieten zu \*
 
-- a) Einstufungstests und Leistungstests,
+- a) \* …
 - b) Einzelgesprächen und Gruppengesprächen, die einer beruflichen und schulischen Standortbestimmung dienen.
 
-###### § 19 Zuteilung in ein Angebot
+<sup>3</sup> Die Lernenden haben keinen Anspruch auf Zuteilung in ein bestimmtes Angebot oder auf einen bestimmten Schulort. \*
 
-<sup>1</sup> Die Zuteilung in ein Angebot erfolgt durch die Schulleitung nach Massgabe des individuellen Lernbedarfs der Lernenden sowie der Aufnahmekapazität.
+###### § 19 \* …
 
-<sup>2</sup> Die Lernenden haben keinen Anspruch auf Zuteilung in ein bestimmtes Angebot oder auf einen bestimmten Schulort.
-
-###### § 20 Lernvertrag
-
-<sup>1</sup> Schulleitung und Lernende legen gemeinsam im Lernvertrag Dauer, inhaltliche und zeitliche Ausgestaltung des zugewiesenen Angebots, Belegung der Lernbereiche, Wochenpläne und Einteilung in abteilungsübergreifende Lerngruppen fest. Grundlage bilden fachspezifische Kompetenzraster, welche die individuellen Bedürfnisse im Hinblick auf die Berufsbildung aufzeigen.
+###### § 20 \* …
 
 ###### § 21 Nichtaufnahme; Wiederholung
 
-<sup>1</sup> Abgewiesene Personen sind auf deren Wunsch an geeignete Beratungsstellen weiter zu vermitteln.
+<sup>1</sup> Abgewiesene Personen sind auf deren Wunsch an geeignete Institutionen oder Beratungsstellen weiterzuvermitteln. \*
 
 <sup>2</sup> Das Aufnahmeverfahren kann einmal, frühestens bei der nächsten Ausschreibung der Brückenangebote, wiederholt werden.
 
-## 2.3. Hospitierende
+## 2.3. … \*
 
-###### § 22 Aufnahme und Schulung
+###### § 22 \* …
 
-<sup>1</sup> Die Kantonale Schule für Berufsbildung kann im Rahmen der von der Abteilung Berufsbildung und Mittelschule bewilligten Plätze Hospitierende aufnehmen.
-
-<sup>2</sup> Die Abteilung Berufsbildung und Mittelschule ist zuständig für den Abschluss von Vereinbarungen mit Dritten über die Aufnahme und Schulung von Hospitierenden an die Kantonale Schule für Berufsbildung sowie über allfällige Entschädigungen.
-
-<sup>3</sup> Die Vereinbarung regelt mindestens Voraussetzungen und Verfahren für eine Zusammenarbeit, inhaltliche, finanzielle und personelle Leistungen sowie Rechte und Pflichten der Beteiligten. Darüber hinaus sind die Verfahren der Finanzierung, des Controllings und des Berichtswesens festzulegen.
-
-###### § 23 Vereinbarung zwischen der Schule und den Hospitierenden
-
-<sup>1</sup> Hospitierende besuchen einzelne Fächer ihrer Wahl oder den gesamten Unterricht während einer im Voraus festgelegten Zeitspanne.
-
-<sup>2</sup> Schulleitung und Hospitierende legen gemeinsam im Lernvertrag Lernangebote, Zielsetzungen, Zeitspanne und gegenseitige Verpflichtungen fest.
+###### § 23 \* …
 
 # 3. Organe
 
@@ -239,6 +225,22 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | 07.11.2007 | 01.01.2008 | Erlass | Erstfassung | 2007 S. 424 |
 | 09.05.2012 | 01.08.2012 | § 11 Abs. 1 | geändert | 2012/3-15 |
+| 14.01.2015 | 01.03.2015 | § 11 Abs. 1 | geändert | 2015/1-06 |
+| 14.01.2015 | 01.03.2015 | § 16 Abs. 1 | geändert | 2015/1-06 |
+| 14.01.2015 | 01.03.2015 | § 16 Abs. 2 | geändert | 2015/1-06 |
+| 14.01.2015 | 01.03.2015 | § 16 Abs. 3 | aufgehoben | 2015/1-06 |
+| 14.01.2015 | 01.03.2015 | § 17 Abs. 1 | geändert | 2015/1-06 |
+| 14.01.2015 | 01.03.2015 | § 18 | Titel geändert | 2015/1-06 |
+| 14.01.2015 | 01.03.2015 | § 18 Abs. 1 | geändert | 2015/1-06 |
+| 14.01.2015 | 01.03.2015 | § 18 Abs. 2 | geändert | 2015/1-06 |
+| 14.01.2015 | 01.03.2015 | § 18 Abs. 2, lit. a) | aufgehoben | 2015/1-06 |
+| 14.01.2015 | 01.03.2015 | § 18 Abs. 3 | eingefügt | 2015/1-06 |
+| 14.01.2015 | 01.03.2015 | § 19 | aufgehoben | 2015/1-06 |
+| 14.01.2015 | 01.03.2015 | § 20 | aufgehoben | 2015/1-06 |
+| 14.01.2015 | 01.03.2015 | § 21 Abs. 1 | geändert | 2015/1-06 |
+| 14.01.2015 | 01.03.2015 | Titel 2.3. | aufgehoben | 2015/1-06 |
+| 14.01.2015 | 01.03.2015 | § 22 | aufgehoben | 2015/1-06 |
+| 14.01.2015 | 01.03.2015 | § 23 | aufgehoben | 2015/1-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -246,6 +248,22 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 07.11.2007 | 01.01.2008 | Erstfassung | 2007 S. 424 |
 | § 11 Abs. 1 | 09.05.2012 | 01.08.2012 | geändert | 2012/3-15 |
+| § 11 Abs. 1 | 14.01.2015 | 01.03.2015 | geändert | 2015/1-06 |
+| § 16 Abs. 1 | 14.01.2015 | 01.03.2015 | geändert | 2015/1-06 |
+| § 16 Abs. 2 | 14.01.2015 | 01.03.2015 | geändert | 2015/1-06 |
+| § 16 Abs. 3 | 14.01.2015 | 01.03.2015 | aufgehoben | 2015/1-06 |
+| § 17 Abs. 1 | 14.01.2015 | 01.03.2015 | geändert | 2015/1-06 |
+| § 18 | 14.01.2015 | 01.03.2015 | Titel geändert | 2015/1-06 |
+| § 18 Abs. 1 | 14.01.2015 | 01.03.2015 | geändert | 2015/1-06 |
+| § 18 Abs. 2 | 14.01.2015 | 01.03.2015 | geändert | 2015/1-06 |
+| § 18 Abs. 2, lit. a) | 14.01.2015 | 01.03.2015 | aufgehoben | 2015/1-06 |
+| § 18 Abs. 3 | 14.01.2015 | 01.03.2015 | eingefügt | 2015/1-06 |
+| § 19 | 14.01.2015 | 01.03.2015 | aufgehoben | 2015/1-06 |
+| § 20 | 14.01.2015 | 01.03.2015 | aufgehoben | 2015/1-06 |
+| § 21 Abs. 1 | 14.01.2015 | 01.03.2015 | geändert | 2015/1-06 |
+| Titel 2.3. | 14.01.2015 | 01.03.2015 | aufgehoben | 2015/1-06 |
+| § 22 | 14.01.2015 | 01.03.2015 | aufgehoben | 2015/1-06 |
+| § 23 | 14.01.2015 | 01.03.2015 | aufgehoben | 2015/1-06 |
 
 [^1]: SAR 422.200
 [^2]: SAR 400.300
