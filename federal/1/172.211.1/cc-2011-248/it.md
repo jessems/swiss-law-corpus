@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/248"
 title: "Ordinanza del 20 aprile 2011 sull'organizzazione del Dipartimento federale degli affari esteri (OOrg-DFAE)"
 short: "OOrg-DFAE"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20150101-it-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20150301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20150301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ degli affari esteri
 172.211.1
 
 (OOrg-DFAE)
-del 20 aprile 2011 (Stato 1° gennaio 2015)
+del 20 aprile 2011 (Stato 1° marzo 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge del 21 marzo 19971
@@ -45,11 +45,8 @@ b.
 
 assicura, in collaborazione con gli altri dipartimenti, la coerenza della politica estera della Svizzera;
 
-c.
-
-garantisce la qualità e l’efficacia dell’attività diplomatica e consolare della
-Svizzera;
-
+c.3 garantisce la qualità e l’efficacia dell’attività diplomatica e consolare nonché
+dell’attività nel quadro della cooperazione internazionale della Svizzera;
 d.
 
 sensibilizza la popolazione sull’importanza della politica estera e sui suoi
@@ -72,6 +69,9 @@ RU 2011 1631
 RS 172.010
 2
 RS 172.010.1
+3
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
 
 1
 
@@ -83,7 +83,7 @@ c.
 
 è responsabile dell’aiuto umanitario della Confederazione ed elabora,
 d’intesa con il Dipartimento federale dell’economia, della formazione e della
-ricerca3, la politica di sviluppo della Svizzera;
+ricerca4, la politica di sviluppo della Svizzera;
 
 d.
 
@@ -140,7 +140,7 @@ e adempie segnatamente i seguenti compiti:
 
 a.
 
-3
+4
 
 2
 
@@ -163,39 +163,67 @@ c.
 pianifica, sviluppa e coordina l’informazione e la comunicazione del DFAE
 nei confronti dell’opinione pubblica in Svizzera e all’estero;
 
-d.
-
-svolge gli incarichi conferiti al DFAE ai sensi della legislazione sulla comunicazione dell’immagine nazionale; in particolare, trasmette informazioni
+d.5 garantisce il proseguimento della ricerca storica nell’ambito dei lavori della
+commissione indipendente di esperti «Svizzera – Seconda guerra mondiale»,
+rappresenta il DFAE nella Commissione nazionale per la pubblicazione di
+documenti diplomatici svizzeri ed è responsabile del trattamento di tutte le
+richieste di consultazione di archivi del DFAE ancora soggetti a un termine
+di protezione;
+e.6 svolge gli incarichi conferiti al DFAE ai sensi della legislazione sulla comunicazione dell’immagine nazionale; in particolare, trasmette informazioni
 all’interno e all’esterno del Paese sulla politica estera della Svizzera e promuove l’immagine nazionale all’estero. Coordina le sue attività con quelle
 che altri uffici, interni o esterni alla Confederazione, svolgono in questo
 ambito;
+f.7
 
-e.
+assicura, d’intesa con il Dipartimento federale dell’interno, il coordinamento
+della politica estera in materia di politica culturale;
 
-esercita la vigilanza sulla gestione diplomatica e consolare delle rappresentanze svizzere all’estero e sulla gestione finanziaria del DFAE;
+g.8 esercita la vigilanza sulla gestione del DFAE;
+h.9 garantisce la parità delle opportunità all’interno del DFAE in relazione al
+sesso e alla lingua;
+i.10 dirige il Centro di competenza in contratti e acquisti pubblici per tutto il
+DFAE ed esercita la vigilanza sugli acquisti pubblici e la gestione dei contratti per il DFAE;
+j.11 dirige il «Compliance Office» come interlocutore per le segnalazioni di irregolarità e malfunzionamenti connessi a compiti del DFAE ed è responsabile,
+in collaborazione con il Gruppo di lavoro interdipartimentale per la lotta
+contro la corruzione e la Divisione Politiche estere settoriali del DFAE, della
+prevenzione della corruzione e degli abusi all’interno del DFAE;
+k.12 funge da servizio dei ricorsi interno del DFAE.
 
-f.
+5
+6
+7
+8
+9
+10
+11
+12
 
-esercita la vigilanza sugli acquisti pubblici per il DFAE;
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+Introdotta dal n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
+Introdotta dal n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
 
-g.
+3
 
-garantisce la parità delle opportunità in rapporto ai sessi e alla lingua nel
-DFAE;
+172.211.1
 
-h.
+Consiglio federale e Amministrazione federale
 
-funge da servizio dei ricorsi interno del DFAE;
+2 La Revisione interna DFAE (RI DFAE), sottoposta alla SG-DFAE, esercita la sua
 
-i.
-
-assicura, d’intesa con in Dipartimento federale dell’interno, il coordinamento della politica estera in materia di politica culturale.
-
-2 Alla
-
-Segreteria generale è sottoposta la Revisione interna DFAE (RI DFAE).
-Questa esercita la sua attività in modo autonomo e indipendente nel rispetto delle
-disposizioni legali e del suo regolamento. Sostiene la Segreteria generale e la direzione del Dipartimento nell’esercizio delle loro funzioni di vigilanza.
+attività in modo autonomo e indipendente nel rispetto delle disposizioni legali e del
+suo regolamento e in tal modo sostiene la SG-DFAE e la direzione del DFAE
+nell’esercizio delle loro funzioni di vigilanza.13
 
 Sezione 2: Segreteria di Stato
 Art. 6
@@ -215,21 +243,12 @@ c.
 dispone, come rappresentante del capo del DFAE, di un ampio potere di
 impartire istruzioni ai direttori;
 
-d.4 è responsabile per le relazioni con l’Unione europea e assume i relativi compiti di vigilanza in seno al Dipartimento e i pertinenti compiti di coordinamento per l’Amministrazione federale.
+d.14 è responsabile per le relazioni con l’Unione europea e assume i relativi compiti di vigilanza in seno al Dipartimento e i pertinenti compiti di coordinamento per l’Amministrazione federale.
 3 La Segreteria di Stato:
 
 a.
-4
 
 sviluppa strategie e concetti di politica estera;
-Introdotta dal n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore
-dal 1° gen. 2013 (RU 2012 3631).
-
-3
-
-172.211.1
-
-Consiglio federale e Amministrazione federale
 
 b.
 
@@ -241,7 +260,28 @@ coordina le attività di politica estera all’interno del DFAE e fra i dipartim
 
 d.
 
-gestisce il servizio del protocollo.
+gestisce il servizio del protocollo;
+
+e.15 è responsabile della prevenzione delle crisi, della preparazione alle crisi e
+della gestione delle crisi all’interno del DFAE e affronta le crisi all’estero in
+cui sono coinvolti cittadini svizzeri; è responsabile della sicurezza delle rappresentanze svizzere all’estero e del loro personale e affronta i problemi di
+sicurezza che coinvolgono il personale delle rappresentanze svizzere
+
+13
+14
+15
+
+4
+
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+Introdotta dal n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore
+dal 1° gen. 2013 (RU 2012 3631).
+Introdotta dal n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
+
+Organizzazione del DFAE. O
+
+172.211.1
 
 Sezione 3: Uffici
 Art. 7
@@ -254,7 +294,7 @@ Direzione politica
 a.
 
 difende gli interessi della Svizzera in materia di politica estera e assicura lo
-sviluppo ottimale delle relazioni bilaterali e multilaterali;
+sviluppo coordinato e strategico delle relazioni bilaterali e multilaterali;
 
 b.
 
@@ -262,16 +302,14 @@ promuove l’integrazione politica della Svizzera in Europa;
 
 c.
 
-garantisce la coerenza della posizione svizzera nei confronti delle organizzazioni e degli organismi internazionali;
+garantisce la coerenza della posizione svizzera in organizzazioni e organismi
+internazionali;
 
 d.
 
-assicura il coordinamento in materia di politica estera nei settori della politica delle migrazioni, della politica economica, della politica della piazza
-finanziaria nonché della politica ambientale, sanitaria e scientifica.
+assicura il coordinamento in materia di politica estera nei settori della politica delle migrazioni, della politica economica, della politica della piazza finanziaria nonché della politica ambientale, sanitaria, dei trasporti, dell’energia, della formazione e della politica scientifica.16
 
 3 Nel perseguire tali obiettivi, la Direzione politica svolge le seguenti funzioni:
-
-4
 
 a.
 
@@ -286,25 +324,37 @@ attua, d’intesa con i dipartimenti competenti, provvedimenti e interventi di
 politica di pace al fine di tutelare i diritti dell’uomo e la democrazia e tratta
 questioni relative alla politica delle sanzioni;
 
-c.
+c.17 partecipa, in organizzazioni e organismi internazionali, alla trattazione di
+questioni politiche, istituzionali, in materia di personale e budgetarie; questo
+vale anche quando la competenza spetta ad altri dipartimenti;
+d.18 promuove il ruolo della Svizzera quale Stato ospite di organizzazioni internazionali e la presenza di Svizzeri nelle organizzazioni internazionali;
+e.19 si occupa della politica internazionale in materia di sicurezza e disarmo, contribuisce al controllo degli armamenti, sostiene la direzione del DFAE negli
+organi della Confederazione che si occupano di politica della sicurezza e
+gestisce un centro di documentazione;
 
-partecipa, in organizzazioni e organismi internazionali nei quali la competenza spetta ad altri dipartimenti, alla trattazione di questioni politiche, istituzionali, in materia di personale e budgetarie;
+16
+17
+18
+19
 
-d.
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
 
-tratta le questioni relative alla posizione della Svizzera quale Paese ospite di
-organizzazioni internazionali nonché alla presenza di Svizzeri nelle organizzazioni internazionali;
-
-e.
-
-si occupa della politica internazionale in materia di sicurezza e disarmo, contribuisce al controllo degli armamenti, sostiene la direzione del Dipartimento
-nell’ambito della gestione delle crisi e gestisce un centro di analisi, documentazione e pianificazione, nonché un servizio storico.
-
-Organizzazione del DFAE. O
-
-Art. 8
+5
 
 172.211.1
+
+Consiglio federale e Amministrazione federale
+
+f.20 adempie i compiti esecutivi e di vigilanza nel campo dei servizi di sicurezza
+privati forniti all’estero.
+Art. 8
 
 Direzione del diritto internazionale pubblico
 
@@ -346,61 +396,136 @@ b.
 collabora nell’elaborazione del diritto internazionale pubblico, segnatamente
 nell’ambito di negoziati, della conclusione e dell’attuazione di trattati internazionali;
 
-c.
-
-si occupa del diritto di vicinato e della cooperazione transfrontaliera e in particolare delle relazioni con il Principato del Liechtenstein;
-
+c.21 si occupa della collaborazione nell’ambito del diritto di vicinato e transfrontaliera e cura gli aspetti giuridici delle relazioni con il Principato del Liechtenstein nonché la tutela degli interessi dei cittadini del Principato del Liechtenstein all’estero;
 d.
 
 cura la procedura in vista della conclusione di trattati internazionali, tiene la
 relativa documentazione e svolge le funzioni di depositario;
 
-e.
-
-esercita compiti esecutivi e di vigilanza nell’ambito della navigazione
-marittima, si occupa del diritto marittimo ed è a capo della delegazione svizzera presso la Commissione centrale per la navigazione sul Reno;
-
+e.22 esercita compiti esecutivi e di vigilanza nell’ambito della navigazione marittima, si occupa del diritto marittimo e del diritto dell’Antartide ed è a capo
+della delegazione svizzera presso la Commissione centrale per la navigazione sul Reno;
 f.
+
+20
+21
+22
+
+6
 
 coordina la lotta al terrorismo a livello di politica estera;
 
-g.
+Introdotta dal n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
 
-si occupa inoltre dei seguenti settori di attività:
-1. diritti dell’uomo e diritto internazionale umanitario; sono fatte salve le
-competenze di altri dipartimenti,
+Organizzazione del DFAE. O
+
+172.211.1
+
+fbis.23 definisce e rappresenta la posizione del DFAE nei confronti degli organi
+amministrativi e di giustizia svizzeri in questioni giuridiche che riguardano il
+diritto internazionale pubblico e le relazioni estere della Svizzera;
+g.24 si occupa inoltre dei seguenti settori di attività:
+1. diritti dell’uomo, diritto internazionale umanitario e giustizia penale internazionale; sono fatte salve le competenze di altri dipartimenti,
 2. questioni giuridiche relative alla sicurezza internazionale e alla neutralità,
-3. diritto diplomatico e consolare.
-
+3. protezione diplomatica,
+4. diritto diplomatico e consolare compresi i compiti esecutivi assegnati al
+DFAE dalle convenzioni internazionali relative al diritto diplomatico e
+consolare, in particolare dagli accordi conclusi dal Consiglio federale
+con beneficiari istituzionali ai sensi della legge del 22 giugno 200725
+sullo Stato ospite,
+5. coordinamento della politica svizzera in materia di valori patrimoniali
+di provenienza illecita di persone politicamente esposte; sono fatte salve le competenze di altri dipartimenti.
 Art. 9
 
 Direzione dello sviluppo e della cooperazione
 
 1 La Direzione dello sviluppo e della cooperazione (DSC) persegue gli obiettivi
 
-fissati nella legge federale del 19 marzo 19765 sulla cooperazione allo sviluppo e
+fissati nella legge federale del 19 marzo 197626 sulla cooperazione allo sviluppo e
+l’aiuto umanitario internazionali nonché nella legge federale del 24 marzo 200627
+sulla cooperazione con gli Stati dell’Europa dell’Est.
+2 Persegue in questo contesto segnatamente i seguenti obiettivi strategici:
 
-5
+a.
 
+prevenire e superare crisi, conflitti e catastrofi;
+
+b.
+
+garantire a tutti l’accesso alle risorse e ai servizi;
+
+c.
+
+promuovere una crescita economica sostenibile;
+
+d.
+
+sostenere la transizione verso sistemi democratici e conformi all’economia
+di mercato;
+
+e.
+
+contribuire a realizzare una globalizzazione favorevole allo sviluppo, rispettosa dell’ambiente e socialmente sostenibile.28
+
+3 Nel perseguire tali obiettivi svolge segnatamente le seguenti funzioni:
+
+a.
+
+23
+24
+25
+26
+27
+28
+
+elabora il programma globale della cooperazione internazionale della Svizzera, d’intesa con la Direzione politica, la Segreteria di Stato dell’economia
+Introdotta dal n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+RS 192.12
 RS 974.0
+RS 974.1
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
 
-5
+7
 
 172.211.1
 
 Consiglio federale e Amministrazione federale
 
-l’aiuto umanitario internazionali nonché nella legge federale del 24 marzo 20066
-sulla cooperazione con gli Stati dell’Europa dell’Est.
-2 Nel perseguire questi obiettivi essa elabora, d’intesa con la Segreteria di Stato
-dell’economia (SECO) e con il DFF, il programma globale del contributo svizzero
-alla cooperazione internazionale allo sviluppo.
-3 Essa è inoltre responsabile dell’aiuto umanitario della Confederazione e dell’aiuto
+(SECO) e il Dipartimento federale delle finanze (DFF) nonché eventuali altri
+uffici, e ne rende conto al Parlamento;
+b.
 
-in caso di catastrofe all’estero.
+attua la cooperazione internazionale. L’attuazione nei Paesi partner avviene
+in collaborazione con organizzazioni statali e della società civile e tramite
+partenariati con il settore privato. Sul piano internazionale collabora con altri
+Stati e organizzazioni internazionali;
+
+c.
+
+rappresenta la Svizzera in organizzazioni e organismi multilaterali e internazionali che si occupano di aspetti relativi alla cooperazione internazionale;
+
+d.
+
+è responsabile a livello federale del coordinamento generale della cooperazione internazionale;
+
+e.
+
+promuove la coerenza nell’ambito della politica di sviluppo, in stretto coordinamento con altri uffici;
+
+f.
+
+attua insieme alla SECO il decreto federale sul contributo della Svizzera alla
+riduzione delle disparità economiche e sociali nell’Unione europea allargata.29
+
 4 Essa dirige infine il centro di competenza Contratti e acquisti per tutto il DFAE.
 
-Art. 9a7
+Art. 9a30
 
 Direzione degli affari europei
 
@@ -440,12 +565,21 @@ Direzione delle risorse
 
 DFAE per le questioni relative alle risorse. Essa assicura le risorse, le gestisce e
 fornisce le prestazioni necessarie per una gestione in funzione dei risultati.
+29
+30
+
+8
+
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+Introdotto dal n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore
+dal 1° gen. 2013 (RU 2012 3631).
+
+Organizzazione del DFAE. O
+
+172.211.1
+
 2 Persegue in merito i seguenti obiettivi:
-
-6
-7
-
-6
 
 a.
 
@@ -460,15 +594,8 @@ c.
 
 crea le premesse per una gestione in funzione dei risultati e parsimoniosa
 nelle rappresentanze svizzere all’estero fornendo prestazioni adeguate e mettendo a disposizione i necessari strumenti di direzione e di supervisione;
-RS 974.1
-Introdotto dal n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore
-dal 1° gen. 2013 (RU 2012 3631).
-
-Organizzazione del DFAE. O
 
 d.
-
-172.211.1
 
 sostiene le rappresentanze svizzere all’estero nell’adempimento dei loro
 compiti e assicura, per mezzo della logistica e di prestazioni informatiche, la
@@ -481,24 +608,12 @@ a.
 
 gestisce il personale e le finanze e fornisce prestazioni logistiche e telematiche;
 
-b.
-
-adotta provvedimenti per la protezione e la sicurezza dei collaboratori, dei
-beni e delle informazioni del DFAE in Svizzera e all’estero nonché per
-garantire la funzionalità dell’amministrazione in tutto il DFAE; è fatta salva
-la competenza di altri dipartimenti;
-
-c.
-
-provvede alla legislazione, all’applicazione del diritto e alla consulenza giuridica per il DFAE; sono fatte salve le competenze della Direzione del diritto
-internazionale pubblico e della Direzione dello sviluppo e della cooperazione.
-
+b.31 nomina i capiposto onorari e i viceconsoli onorari che non sono capiposto;
+c.32 provvede alla legislazione, all’applicazione del diritto e alla consulenza giuridica per il DFAE; sono fatte salve le competenze della Direzione del diritto
+internazionale pubblico e della SG-DFAE.
 4 Sono subordinati alla Direzione delle risorse:
 
-a.
-
-il consulente per la protezione dei dati e il consulente per il principio di trasparenza nel DFAE;
-
+a.33 l’incaricato della sicurezza delle informazioni, il consulente per la protezione dei dati e il consulente per il principio di trasparenza nel DFAE;
 b.
 
 la Centrale viaggi della Confederazione.
@@ -506,6 +621,12 @@ la Centrale viaggi della Confederazione.
 5 La Centrale viaggi della Confederazione fornisce segnatamente le seguenti presta-
 
 zioni a profitto o su mandato della Confederazione:
+
+31
+32
+33
+34
+
 a.
 
 prestazioni di viaggio a livello mondiale, con garanzia di condizioni economicamente vantaggiose;
@@ -517,20 +638,33 @@ dell’espulsione di stranieri;
 
 c.
 
-prestazioni di servizi nell’ambito dell’organizzazione di conferenze.8
+prestazioni di servizi nell’ambito dell’organizzazione di conferenze.34
 
-Art. 11
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+Nuovo testo giusta il n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
+vigore dal 1° gen. 2013 (RU 2012 3631).
+
+9
+
+172.211.1
+Art. 1135
+
+Consiglio federale e Amministrazione federale
 
 Direzione consolare
 
-1 La
+1 In quanto «sportello unico», la Direzione consolare (DC) provvede affinché le
 
-Direzione consolare (DC) provvede affinché le prestazioni consolari siano
-efficienti e rispettose degli utenti.
-
-2 Nel perseguire questo obiettivo la Direzione consolare svolge le seguenti funzioni:
-
-8
+prestazioni consolari siano in tutto il mondo efficienti e rispettose delle esigenze dei
+clienti. All’interno dell’Amministrazione federale assume un ruolo di coordinamento
+quale interlocutore centrale per le questioni che riguardano gli Svizzeri all’estero.
+2 Nel perseguire questi obiettivi la Direzione consolare svolge segnatamente le
+seguenti funzioni:
 
 a.
 
@@ -546,22 +680,36 @@ c.
 
 funge da interfaccia e da piattaforma informativa tra le rappresentanze
 all’estero e gli interlocutori in Svizzera e all’estero;
-Nuovo testo giusta il n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
-vigore dal 1° gen. 2013 (RU 2012 3631).
 
-7
-
-172.211.1
-
-Consiglio federale e Amministrazione federale
-
-d.9 si occupa dei casi di protezione consolare, nonché delle questioni riguardanti
-gli Svizzeri all’estero; sono fatte salve le competenze del Dipartimento federale di giustizia e polizia nell’ambito del rapimento internazionale di minori;
-e.
+d.
 
 coordina e ottimizza la collaborazione nella fornitura di prestazioni consolari
-all’interno del Dipartimento, con altri servizi federali e organismi cantonali,
-nonché con interlocutori internazionali di altri ministeri degli esteri.
+all’interno del DFAE, con altri servizi federali e organismi cantonali nonché
+con ministeri degli esteri di altri Paesi e altri interlocutori internazionali.
+
+e.
+
+gestisce una helpline che fornisce 24 ore su 24 informazioni su tutte le prestazioni consolari;
+
+f.
+
+si occupa dei casi di protezione consolare; sono fatte salve le competenze del
+Dipartimento federale di giustizia e polizia nell’ambito del rapimento internazionale di minori;
+
+g.
+
+cura gli interessi degli Svizzeri e delle istituzioni svizzere all’estero. Sostiene e promuove in particolare gli interessi politici, economici e culturali della
+comunità svizzera all’estero e assicura l’informazione in merito a questioni
+che riguardano specificamente gli Svizzeri all’estero;
+
+h.
+
+concede aiuto sociale agli Svizzeri all’estero che ne hanno bisogno;
+
+i.
+
+gestisce un servizio di consulenza. La consulenza comprende informazioni
+generali sul soggiorno all’estero, l’emigrazione e il rientro in Svizzera.
 
 Sezione 4: Rappresentanze svizzere all’estero
 Art. 12
@@ -570,63 +718,65 @@ Art. 12
 ospiti e presso le organizzazioni internazionali. Assicurano all’estero la coerenza
 della politica estera della Svizzera.
 2 Riferiscono alle autorità competenti in Svizzera.
+
+35
+
+10
+
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+
+Organizzazione del DFAE. O
+
+172.211.1
+
 3 Curano o fungono da intermediari per le relazioni fra le autorità svizzere ed estere;
 
 sono fatti salvi i settori in cui le autorità svizzere sono autorizzate in virtù di norme
 speciali o di speciali accordi con il DFAE a intrattenere relazioni dirette con le
 autorità e gli uffici esteri.
 4 Nell’ambito della loro competenza, forniscono i necessari servizi consolari.
-5 Sono sottoposte alla Direzione politica; sono fatte salve le funzioni della Direzione
-delle risorse di cui all’articolo 10.
+5 Sono sottoposte alla Direzione politica; sono fatte salve le funzioni di altre Dire-
+
+zioni competenti, in particolare quelle della Direzione delle risorse di cui all’articolo 10.36
 
 Sezione 5: …
-Art. 1310
+Art. 1337
 
 Capitolo 3: Disposizioni finali
 Art. 14
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 29 marzo 200011 sull’organizzazione del Dipartimento federale
+L’ordinanza del 29 marzo 200038 sull’organizzazione del Dipartimento federale
 degli affari esteri è abrogata.
-
-9
-
-10
-11
-
-8
-
-Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2014 (adeguamento delle disposizioni legali
-in seguito al trasferimento del settore «Aiuto sociale agli Svizzeri all’estero» dal DFGP al
-DFAE), in vigore dal 1° gen. 2015 (RU 2014 3789).
-Abrogato dal n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con
-effetto dal 1° gen. 2013 (RU 2012 3631).
-[RU 2000 1239, 2002 1155 2055, 2006 2625, 2008 6419 art. 8 n. 2]
-
-Organizzazione del DFAE. O
-
 Art. 15
-
-172.211.1
 
 Modifica del diritto vigente
 
-…12
+…39
 Art. 16
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 maggio 2011.
 
-12
+36
+37
+38
+39
 
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+Abrogato dal n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con
+effetto dal 1° gen. 2013 (RU 2012 3631).
+[RU 2000 1239, 2002 1155 2055, 2006 2625, 2008 6419 art. 8 n. 2]
 La mod. può essere consultata alla RU 2011 1631.
 
-9
+11
 
 172.211.1
 
-10
+12
 
 Consiglio federale e Amministrazione federale
