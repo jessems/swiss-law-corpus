@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.020"
 title: "Regierungsrätliche Jagdverordnung"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/42806/de"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/42810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8040"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.020
 
 Regierungsrätliche Jagdverordnung (RJV)
-Vom 27. März 2007 (Stand 1. Juni 2014)
+Vom 27. März 2007 (Stand 1. März 2015)
 
 Gestützt auf Art. 38 des kantonalen Jagdgesetzes vom 4. Juni 19891)
 von der Regierung erlassen am 27. März 2007
@@ -54,14 +54,14 @@ Unterlagen
 1
 Beim Lösen des Patentes sind den Ausgabestellen ein gültiger Personalausweis, das
 Jagdpatentbüchlein und der Ausweis über die gesetzliche Haftpflichtversicherung
-vorzuweisen. Überdies ist das Formular mit der persönlich unterzeichneten Bestätigung einzureichen, dass:
-a)
-keine Verweigerungsgründe gemäss Artikel 7 des kantonalen Jagdgesetzes 2)
-vorliegen und
-b)
-die Jagdwaffe persönlich eingeschossen worden ist.
+vorzuweisen. Überdies ist das Formular mit der persönlich unterzeichneten Bestätigung einzureichen, dass keine Verweigerungsgründe gemäss Artikel 7 des kantonalen Jagdgesetzes vorliegen. *
+a) * …
+b) * …
 2
 Jägerinnen und Jäger mit Wohnsitz in einer Bündner Gemeinde haben auf dem Formular überdies schriftlich zu bestätigen, dass sie seit drei aufeinanderfolgenden Monaten ihren Wohnsitz im Kanton Graubünden haben.
+3
+Die Gesuchstellerin oder der Gesuchsteller hat mit dem entsprechenden Formular
+zu belegen, dass die Jagdwaffe persönlich eingeschossen und die Schiesspflicht erfüllt worden ist. *
 Art. 5
 Überprüfung der Angaben
 1
@@ -86,6 +86,10 @@ bezeichnet die zur Kontrolle ermächtigten Personen und erlässt die nötigen We
 2
 Für die Durchführung der Waffenkontrolle schliesst der Kanton eine entsprechende
 Haftpflichtversicherung ab.
+
+2
+
+740.020
 Art. 8
 2. Kontrolle und Eintrag im Jagdpatentbüchlein
 1
@@ -93,15 +97,7 @@ Für den Jagdgebrauch bestimmte Waffen müssen einwandfrei funktionieren und
 gesichert beziehungsweise entspannt werden können. Vor deren Verwendung müssen
 sie kontrolliert und im Jagdpatentbüchlein der Jägerin oder des Jägers eingetragen
 werden.
-2)
-
 2
-
-BR 740.000
-
-740.020
-2
-
 Das Amt für Jagd und Fischerei ordnet alle zehn Jahre eine Nachkontrolle der Waffen an.
 Art. 9
 Aufbewahren von Jagdwaffen
@@ -141,17 +137,16 @@ Jagdausübung im Kanton Graubünden erfolgt.
 3
 Die Regierung kann in den Jagdbetriebsvorschriften ausserordentliche Parkplätze
 bezeichnen und abweichende Regelungen über das Verwenden von Motorfahrzeugen erlassen.
+
+3
+
+740.020
 Art. 12
 b) Jagdbeginn, Jagdende, Transport von Schalenwild
 1
 Am Tag vor Jagdbeginn, am Tag vor Wiederaufnahme der Jagd nach einem Unterbruch, am Eidgenössischen Bettag und am Erntedankfest dürfen Jägerinnen und Jäger in Jagdausrüstung ab 16.00 Uhr Motorfahrzeuge für die Fahrt ins Jagdgebiet ver wenden oder mit der Jagdwaffe den Weg zu ihren Unterkünften antreten. Fahrzeuge
 müssen noch am gleichen Abend auf einem erlaubten Parkplatz abgestellt werden. *
-
-3
-
-740.020
 2
-
 Vor einem jagdfreien Tag und am Ende der Hoch- und Niederjagd dürfen
 Motorfahrzeuge nach Ende der Schusszeit für die Heimfahrt verwendet werden.
 3
@@ -187,6 +182,10 @@ Die Benützung von Helikoptern oder anderen Fluggeräten (Deltasegler, Hängegle
 2
 In Ausnahmefällen dürfen Helikopter mit vorgängiger Zustimmung der Wildhut für
 den Abtransport von Schalenwild verwendet werden.
+
+4
+
+740.020
 Art. 17
 Campieren und Biwakieren
 1
@@ -196,10 +195,6 @@ Benützung von Wohnwagen, Wohnmobilen oder anderen Motorfahrzeugen zur
 2
 Bauliche Massnahmen zum Einrichten von Schlafplätzen sowie das Anlegen von
 Depots, Vorräten und dergleichen sind verboten.
-
-4
-
-740.020
 Art. 18
 Weitere verbotene Hilfsmittel
 1
@@ -234,12 +229,6 @@ Verhalten nach dem Schuss
 Nach dem Schuss sind Verhalten und Fluchtweg des Tieres genau zu beobachten.
 Liegt das Wild nicht im Feuer, ist der eigene Standort und der Anschussort des Wil des zu kennzeichnen. Am Schussort ist vorsichtig nach Schusszeichen zu suchen.
 Sind die Schusszeichen ungünstig für das Auffinden des Tieres, ist ein Schweisshund anzufordern.
-Art. 22
-Eigentum an der Beute
-1
-Wird Wild von mehreren Personen beschossen, gehört es der Jägerin oder dem Jäger, welche oder welcher den ersten tödlichen Schuss anbrachte.
-2
-Wird Wild bei der Ausübung der Jagd mit Jagdhunden von nicht beteiligten Jäge rinnen oder Jägern erlegt, gehört es dem Hundeführer. Den Eintrag in die Abschussliste hat die Erlegerin oder der Erleger vorzunehmen.
 
 1)
 
@@ -248,8 +237,13 @@ SR 922.01
 5
 
 740.020
+Art. 22
+Eigentum an der Beute
+1
+Wird Wild von mehreren Personen beschossen, gehört es der Jägerin oder dem Jäger, welche oder welcher den ersten tödlichen Schuss anbrachte.
+2
+Wird Wild bei der Ausübung der Jagd mit Jagdhunden von nicht beteiligten Jäge rinnen oder Jägern erlegt, gehört es dem Hundeführer. Den Eintrag in die Abschussliste hat die Erlegerin oder der Erleger vorzunehmen.
 3
-
 Bei Nachsuchen erlischt das Recht auf die Beute erst, wenn die Suche aufgegeben
 wird.
 Art. 23
@@ -287,16 +281,12 @@ Art. 27
 Präparation von geschützten Tieren
 1
 Wer Tiere geschützter Arten präparieren will, muss sich beim Amt für Jagd und Fi scherei registrieren lassen.
-2
-Meldungen zur Präparation der in Artikel 5 Absatz 3 der eidgenössischen Jagdverordnung1) aufgeführten geschützten Arten sind ebenfalls dem Amt zu erstatten.
-
-1)
-
 6
 
-SR 922.01
-
 740.020
+2
+
+Meldungen zur Präparation der in Artikel 5 Absatz 3 der eidgenössischen Jagdverordnung1) aufgeführten geschützten Arten sind ebenfalls dem Amt zu erstatten.
 Art. 28
 Markierung wildlebender Säugetiere und Vögel
 1
@@ -333,15 +323,13 @@ Stellung der amtlichen Jagdaufsichtsorgane
 Die Aufgaben und Befugnisse der Jagdaufsichtsorgane gemäss Artikel 44 Absatz 1
 des kantonalen Jagdgesetzes 2) richten sich nach der Strafprozessordnung 3) und der
 kantonalen Einführungsgesetzgebung4). *
-2
-Die Jagdaufsichtsorgane haben namentlich alle ihnen zur Kenntnis gelangenden
-Widerhandlungen gegen die Jagdgesetzgebung anzuzeigen, bei Verdacht einer strafbaren Handlung die ersten Erhebungen vorzunehmen, die Spuren der Tat festzustellen und zu sichern sowie alle dringlichen Massnahmen zu treffen, um die Täterin
-oder den Täter zu ermitteln.
 
+1)
 2)
 3)
 4)
 
+SR 922.01
 BR 740.000
 SR 312.0
 BR 350.100
@@ -349,8 +337,12 @@ BR 350.100
 7
 
 740.020
-3
+2
 
+Die Jagdaufsichtsorgane haben namentlich alle ihnen zur Kenntnis gelangenden
+Widerhandlungen gegen die Jagdgesetzgebung anzuzeigen, bei Verdacht einer strafbaren Handlung die ersten Erhebungen vorzunehmen, die Spuren der Tat festzustellen und zu sichern sowie alle dringlichen Massnahmen zu treffen, um die Täterin
+oder den Täter zu ermitteln.
+3
 Sie sind insbesondere berechtigt, sich die Jagdausweise vorweisen zu lassen, Fahrzeuge zu kontrollieren, Rucksäcke, Weidtaschen und Transportmittel zu untersuchen
 sowie widerrechtlich erlegtes Wild und widerrechtlich verwendete Waffen, Jagdgeräte und Hilfsmittel sicherzustellen.
 Art. 32
@@ -388,21 +380,18 @@ anerkannt, hat die Jägerin oder der Jäger die Kosten zu übernehmen.
 3
 Erfolgt die Beurteilung der Jagdbarkeit durch eine richterliche Instanz, befindet
 diese über die Überbindung der Kosten.
-Art. 36
-Wertersatz
-1
-Der Wertersatz wird durch die Strafbehörde gemäss Artikel 52 Absatz 2 des kantonalen Jagdgesetzes2) festgelegt.
 1)
-2)
 
 8
 
 BR 740.000
-BR 740.000
 
 740.020
+Art. 36
+Wertersatz
+1
+Der Wertersatz wird durch die Strafbehörde gemäss Artikel 52 Absatz 2 des kantonalen Jagdgesetzes1) festgelegt.
 2
-
 Ist widerrechtlich erlegtes Wild aufgrund einer strafbaren Handlung bereits verwertet worden oder kann dieses aus anderen Gründen nicht beigebracht werden, ist der
 Wert eines gleichwertigen, lebenden Tieres zu bezahlen.
 
@@ -417,8 +406,10 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Juni 2007 in Kraft.
 
+1)
 2)
 
+BR 740.000
 AGS 1990, 2274 und Änderungen gemäss AGS 1994, 3057; AGS 1995, 3270; AGS 1996,
 3775; AGS 1998, 4143; AGS 1998, 4284 und AGS KA 2004, 2780
 
@@ -436,6 +427,10 @@ Beschluss
 21.12.2010
 05.07.2011
 01.04.2014
+20.01.2015
+20.01.2015
+20.01.2015
+20.01.2015
 
 10
 
@@ -448,6 +443,10 @@ Inkrafttreten
 01.01.2011
 01.08.2011
 01.06.2014
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
 
 Element
 Erlass
@@ -458,6 +457,10 @@ Art. 3 Abs. 3
 Art. 31 Abs. 1
 Art. 12 Abs. 1
 Art. 20a
+Art. 4 Abs. 1
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, b)
+Art. 4 Abs. 3
 
 Änderung
 Erstfassung
@@ -468,10 +471,17 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
 
 AGS Fundstelle
 2010, 4816
--
+2015-010
+2015-010
+2015-010
+2015-010
 
 740.020
 
@@ -481,6 +491,10 @@ Erlass
 Art. 3 Abs. 1
 Art. 3 Abs. 2
 Art. 3 Abs. 3
+Art. 4 Abs. 1
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, b)
+Art. 4 Abs. 3
 Art. 12 Abs. 1
 Art. 13 Abs. 1
 Art. 20a
@@ -491,6 +505,10 @@ Beschluss
 17.11.2009
 17.11.2009
 09.11.2010
+20.01.2015
+20.01.2015
+20.01.2015
+20.01.2015
 05.07.2011
 17.11.2009
 01.04.2014
@@ -501,6 +519,10 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2011
+01.03.2015
+01.03.2015
+01.03.2015
+01.03.2015
 01.08.2011
 01.01.2010
 01.06.2014
@@ -512,11 +534,19 @@ geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
 geändert
 eingefügt
 geändert
 
 AGS Fundstelle
+2015-010
+2015-010
+2015-010
+2015-010
 2010, 4816
 
 11
