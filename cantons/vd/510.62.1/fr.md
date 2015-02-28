@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "510.62.1"
 title: "RÈGLEMENT d'application de la loi du 8 mai 2012 sur la géoinformation"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/136164/fr"
+version: "2015-03-01"
+source: "https://www.lexfind.ch/tolv/136169/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24297"
 format: "pdf"
 ---
 
-Adopté le 28.11.2012, entrée en vigueur le 01.01.2013 - Etat au 01.01.2013 (en vigueur)
+Adopté le 28.11.2012, entrée en vigueur le 01.01.2013 - Etat au 01.03.2015 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 8 mai 2012 sur la géoinformation
@@ -41,7 +41,7 @@ mise à jour et la gestion de ces géodonnées (ci-après : le(s) service(s) com
 Art. 2
 Coordination (art. 4 LGéo-VD)
 1
-Le service en charge de la géoinformation A a notamment les compétences suivantes :
+Le service en charge de la géoinformation Aa notamment les compétences suivantes :
 a. il élabore la stratégie cantonale en matière de géoinformation et la soumet pour approbation au Conseil d'Etat ;
 b. il participe à la rédaction de normes techniques ;
 c. il gère le centre de compétences de la géoinformation qui informe, conseille et assiste les services compétents en
@@ -58,7 +58,7 @@ Registre des bâtiments (art. 5 LGéo-VD)
 Art. 3
 Administration et contenu
 1
-Le service en charge de la géoinformation A est le service chargé de l'administration du registre des bâtiments.
+Le service en charge de la géoinformation Aest le service chargé de l'administration du registre des bâtiments.
 2
 Il enregistre, sur la base des informations transmises par les communes, tous les bâtiments habités ou habitables, les
 logements qui en font partie, les bâtiments ne servant pas à l'habitat ainsi que les objets qui se trouvent à l'état de projet ou
@@ -93,7 +93,7 @@ R. d'applic. LGéo
 dans le registre des bâtiments.
 2
 En cas de délégation, la commune veille à respecter les directives établies par le service en charge de l'administration du
-registre A concernant la mise à jour du registre, l'utilisation et la communication des données qu'il contient.
+registre Aconcernant la mise à jour du registre, l'utilisation et la communication des données qu'il contient.
 
 Chapitre III
 
@@ -133,12 +133,12 @@ Il est tenu de sauvegarder les géodonnées de base dans le respect des normes r
 technique. Il veille notamment au transfert périodique des données dans des formats appropriés et conserve les données
 ainsi transférées en toute sécurité.
 3
-Le service en charge de la géoinformation A peut, d'entente avec le service compétent, fixer la durée minimale de
+Le service en charge de la géoinformation Apeut, d'entente avec le service compétent, fixer la durée minimale de
 conservation des géodonnées de base.
 Art. 8
 Archivage
 1
-Le service en charge de la géoinformation A édicte un concept d'archivage, sous la forme d'une directive, en collaboration
+Le service en charge de la géoinformation Aédicte un concept d'archivage, sous la forme d'une directive, en collaboration
 avec les Archives cantonales et la Direction des systèmes d'information.
 2
 Ce concept contient au moins les éléments suivants :
@@ -280,7 +280,7 @@ téléchargement.
 Les géométadonnées qui sont associées aux géodonnées de base sont rendues accessibles au moyen de services de
 recherche.
 4
-Le service en charge de la géoinformation A peut proposer d'autres géoservices d'intérêt cantonal.
+Le service en charge de la géoinformation Apeut proposer d'autres géoservices d'intérêt cantonal.
 5
 Il peut édicter des prescriptions relatives aux exigences qualitatives et techniques des géoservices visés aux alinéas qui
 précèdent en vue d'assurer une interconnexion optimale.
@@ -493,10 +493,9 @@ Art. 36
 Emolument de base
 1
 L'émolument de base est calculé comme suit :
-a. pour les géodonnées de base de type vectoriel, en multipliant le nombre des unités d'information remises (megabyte)
-par un prix unitaire de 10, 50, 100, 200, ou 500 francs fixé pour chaque géodonnée ;
-b. pour les géodonnées de base de type raster, en multipliant le nombre des unités d'information remises (fichier) par
-un prix unitaire de 5, 10, 50, 100, 200 ou 500 francs fixé pour chaque géodonnée ;
+a. pour les géodonnées de base, en multipliant la surface de base commandée (km2) par un prix unitaire de 1,
+10 ou 100 francs fixé pour chaque géodonnée ;
+b. ...
 c. pour les géoservices du canton, en multipliant le nombre des unités d'information consommées (megabyte ou
 megapixel) par un prix unitaire de 1, 2 ou 3 centimes fixé pour chaque géoservice.
 2
@@ -639,8 +638,8 @@ officielle portant sur les couches d'information "couverture du sol", "objets di
 Art. 47
 Exécution
 1
-Le département en charge de la géoinformation A est chargé de l'exécution du présent règlement qui entre en vigueur
-le 1er janvier 2013.
+Le département en charge de la géoinformation Aest chargé de l'exécution du présent règlement qui entre en vigueur le 1er
+janvier 2013.
 
 Registre foncier: désignation de l'immeuble,
 descriptif de l'immeuble, propriétaire, forme de
@@ -651,98 +650,50 @@ Comptage de la circulation routière - réseau
 régional et local
 Inventaire des voies de communication
 historiques de la Suisse - régionales et locales
-Autres biotopes d'importance régionale
-Autres biotopes d'importance locale
 
-RS 210 art. 949a al. 3; art. 970 al. 2
+RS 210 art. 949a al. 3, art. 970 al. 2
 RS 211.432.1 art. 26 al. 1 lit. a, art. 27
 
-Plan de base-MO-CH (mensuration officielle)
-Point fixes PFP2, PFA2, PFP3, PFA3
-(mensuration officielle)
-Couverture (mensuration officielle)
-Objets divers (mensuration officielle)
-Altimétrie (mensuration officielle)
-Nomenclature (mensuration officielle)
-Biens-fonds (mensuration officielle)
+[OFJ]
 
-Etat au : 1er janvier 2013
+DGF
 
+Canton
 RSV 211.61 art. 18
 
-[OFJ]
+RS 210 art. 949a al. 3, art. 970
+RSV 211.61 art. 18
+RS 211.432.1 art. 26 al. 1 lit. b, c, art. 98,
+101 ss
+RS 431.012.1 annexe
 
 [OFJ]
 
 [OFROU]
 
-SR
-
-RS 451 art. 5
-RS 451.1 art. 23 al. 1 lit. c
-RS 172.217.1 art. 10 al. 3 lit. a
-RS 451 art. 18b
-RS 451 art. 18b
+DGMR
 
 [OFROU]
 
 SIPAL
 
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 5
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 5
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 6
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 6
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 6
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 6
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 6
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 6
-
-A
-
-7
-
-B
-
-8
-
-RF
-
-A
-A
+Autres biotopes d'importance régionale
 
 RSV 450.11 art. 4a al. 1, 2
+
+[OFEV]
+
+DGE
+
+Autres biotopes d'importance locale
+
+RS 451 art. 18b
+
 RSV 450.11 art. 4a al. 1, 3
 
 [OFEV]
-[OFEV]
 
-RSV 450.11 art. 4a, 12, 19
-
-[OFEV]
-
-DGE
-Communes
-[DGE]
-DGE
-
-RSV 450.11 art. 4a, 12, 19
-
-[OFEV]
-
-DGE
-
-A
-A
-A
-A
+Communes [DGE]
 
 RSV 450.11 art. 4a, 12, 19
 
@@ -756,8 +707,19 @@ RSV 450.11 art. 4a, 12, 19
 
 DGE
 
-A
-A
+Etat au : 1 mars 2015
+
+RSV 450.11 art. 4a, 12, 19
+
+[OFEV]
+
+DGE
+
+RSV 450.11 art. 4a, 12, 19
+
+[OFEV]
+
+DGE
 
 RSV 510.62 (Lgéo-VD) art. 18
 
@@ -809,22 +771,27 @@ SG-DIRH/OIT
 
 Page 1
 
-Identificateur
+A
 
-RF
+7
 
-RS 210 art. 949a al. 3; art. 970
-RSV 211.61 art. 18
-RS 211.432.1 art. 26 al. 1 lit. b, c, art. 98,
-101 ss
-RS 431.012.1 annexe
+B
+
+8
+
+DGF
+
+RS 451 art. 5
+RS 451.1 art. 23 al. 1 lit. C
+RS 172.217.1 art. 10 al. 3 lit. a
+RS 451 art. 18b
 
 Inventaire cantonal des zones alluviales
 RS 451 art. 18a, 18b
 d'importance nationale et régionale et locale
 RS 451.31 art. 3
-RS 451 art. 18a, 18b
 Inventaire cantonal des hauts-marais et des
+RS 451 art. 18a, 18b
 marais de transition d'importance nationale et
 RS 451.31 art. 3
 régionale et locale
@@ -834,25 +801,48 @@ RS 451.31 art. 3
 Inventaire cantonal des sites de reproduction de RS 451 art. 18a, 18b
 batraciens d'importance nationale et régionale et RS 451.34 art. 5
 locale
-Plan du registre foncier (mensuration officielle)
+Plan du registre foncier (mensuration officielle) RS 510.62 art. 29 ss
+RS 211.432.2 art. 5
+Plan de base-MO-CH (mensuration officielle)
+RS 510.62 art. 29 ss
+RS 211.432.2 art. 5
+Point fixes PFP2, PFA2, PFP3, PFA3
+RS 510.62 art. 29 ss
+(mensuration officielle)
+RS 211.432.2 art. 6
+Couverture (mensuration officielle)
+RS 510.62 art. 29 ss
+RS 211.432.2 art. 6
+Objets divers (mensuration officielle)
+RS 510.62 art. 29 ss
+RS 211.432.2 art. 6
+Altimétrie (mensuration officielle)
+RS 510.62 art. 29 ss
+RS 211.432.2 art. 6
+Nomenclature (mensuration officielle)
+RS 510.62 art. 29 ss
+RS 211.432.2 art. 6
+Biens-fonds (mensuration officielle)
+RS 510.62 art. 29 ss
+RS 211.432.2 art. 6
 
-Canton
-
-Service de
-téléchargementment
-
-Confédération
+Identificateur
 
 Service compétent
 [Service spécialisé
 du Canton]
-(art. 7, al. 1, Lgéo-VD)
+(art. 7, al. 1-2, Lgéo-VD)
 
-Cadastre RDPPF
+Service de
+téléchargement
+
+Confédération
 
 Service spécialisé
 de la Confédération
 (art. 8, al. 1, LGéo)
+
+Cadastre RDPPF
 
 Designation
 
@@ -867,50 +857,81 @@ Annexe 1 - RLgéo-VD
 
 Etat de Vaud - Catalogue des géodonnées de base relevant du droit fédéral
 
-•
-•
-•
-•
-•
-•
-•
-•
-
-A
-A
-A
-A
-A
-A
-A
 A
 
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
 •
 
 14
+
+A
+
+•
+
 17
+
+A
+
 23A
+
+A
+
+•
+•
+•
+
+A
+
+•
+
+27
+
+A
+
+•
+
+28
+
+A
+
+•
+
+29
+
+A
+
+•
+•
+•
+•
+•
+•
+•
+•
+
+51
+
+A
+
+•
+•
+•
+•
+•
+•
+•
+•
+
+A
+A
+A
+A
+A
+A
+A
+
 23B
 26
-27
-28
-29
-51
+
 52
 54
 55
@@ -919,7 +940,7 @@ A
 58
 59
 
-Version 1.0
+Version 1.1
 
 Adresses de bâtiments (mensuration officielle)
 
@@ -947,46 +968,11 @@ RS 172.217.1 art. 10 al. 3 lit. a
 Réseaux des voies cyclables (communaux)
 RS 700 art. 3 al. 3 lit. c, art. 6 al. 3
 RS 172.217.1 art. 10 al. 3 lit. a
-Surfaces d'assolement selon le plan sectoriel
-RS 700 art. 6 al. 2 lit. a
-(SA)
+Surfaces d'assolement selon le plan sectoriel SA RS 700 art. 6 al. 2 lit. A
 RS 700.1 art. 26 ss, art. 28 al. 2
 Plans directeurs des cantons
 RS 700 art. 6 ss
 RS 700.1 art. 4 ss
-Plans d'affectation (cantonaux)
-
-Plans d'affectation (communaux)
-
-Etat de l'équipement
-
-RS 700 art. 14, 26
-
-RS 700 art. 14, 26
-
-Zones réservées cantonales
-
-RS 700 art. 19
-RS 700.1 art. 31 ss
-RS 700 art. 27
-
-Zones réservées communales
-
-RS 700 art. 27
-
-Chemins pour piétons et de randonnée pédestre RS 704 art. 4, 16
-(cantonaux)
-Chemins pour piétons et de randonnée pédestre RS 704 art. 4, 16
-(communaux)
-Protection et sécurité en cas de crues (autres
-relevés)
-
-Etat au : 1er janvier 2013
-
-RS 721.100 art. 14
-RS 721.100.1 art. 27
-
-RSV 510.62 (Lgéo-VD) art. 18
 
 [D+M]
 
@@ -996,7 +982,7 @@ RSV 510.62 (Lgéo-VD) art. 18
 
 [D+M]
 
-SG-DIRH/OIT
+SG-DIRH/OIT [DGE]
 
 RSV 510.62 (Lgéo-VD) art. 18
 RSV 175.11 art. 104 ss
@@ -1016,108 +1002,160 @@ RSV 510.62 (Lgéo-VD) art. 18
 
 SG-DIRH/OIT
 
+Plans d'affectation (cantonaux)
+
+Plans d'affectation (communaux)
+
+Etat de l'équipement
+
+RS 700 art. 14, 26
+
+RS 700 art. 14, 26
+
+Zones réservées cantonales
+
+RS 700 art. 19
+RS 700.1 art. 31ss
+RS 700 art. 27
+
+Zones réservées communales
+
+RS 700 art. 27
+
+Chemins pour piétons et de randonnée pédestre RS 704 art. 4, 16
+(cantonaux)
+Chemins pour piétons et de randonnée pédestre RS 704 art. 4, 16
+(communaux)
+Protection et sécurité en cas de crues (autres
+RS 721.100 art. 14
+relevés)
+RS 721.100.1 art. 27
+
+Etat au : 1 mars 2015
+
+Canton
+
 RSV 721.31 art. 1, 3, 17a
 RSV 721.31.1 art. 11-17
 RSV 725.01 art. 5
 
 [OFEV]
 
+Communes [SCAV]
+
+[OFROU]
+
+DGMR
+
 RSV 725.01 art. 6
 
 [OFROU]
 
-[OFROU]
+Communes [DGMR]
 
 RSV 700.11 art. 27
+
 [ARE]
-RSV 700.11.1 art. 7
+
+SDT
+
 RSV 700.11 art. 25-28, 29, 30-32, 33- [ARE]
 34
 RSV 700.11.1 art. 5, 7a-10
 RSV 700.11 art. 44 al. 1 lit. d, art. 47, [ARE]
 73 ss
 RSV 700.11.1 art. 11, 12, 14, 15, 17
-RSV 700.11 art. 44 al. 1 lit. a, b, art. [ARE]
+
+SDT
+
+RSV 700.11 art. 44 al. 1 lit. a, b, art.
 47, 48 ss, 56 ss
 RSV 700.11.1 art. 11, 12, 14, 15
 RSV 700.11 art. 49 al. 3
-[ARE]
 RSV 700.11.1 art. 11a
 RSV 700.11 art. 46
-[ARE]
 RSV 700.11.1 art. 18
 RSV 700.11 art. 46
-[ARE]
 RSV 700.11.1 art. 18
 RSV 725.01 art. 5
-[OFROU]
 
-A
-A
-A
-A
-A
+Communes [SDT]
 
-Communes
-[SCAV]
-SR
+[ARE]
 
 •
-•
-•
-•
-•
 
-C
-A
-
-Communes
-[SR]
-SDT
-
-A
 A
 
 60
+
+A
+
+•
+•
+•
+•
+
+A
+
+•
+
+64
+
+A
+A
+
+C
+A
+A
+A
+
 61
 62
 63
-64
+
 66
 
 •
 •
 •
 
+A
+
 67A
 67B
 68
+69
 
 SDT
-A
+
+[ARE]
+
+Communes [SDT]
+
+[ARE]
+
 SDT
 
-Communes
-[SDT]
-Communes
-[SDT]
-SDT
-Communes
-[SDT]
-SM
+[ARE]
+
+Communes [SDT]
+
+[OFROU]
+
+DGMR
 
 RSV 725.01 art. 6
 
 [OFROU]
 
-Communes
-[SM]
+Communes [DGMR]
 
 RSV 721.01 art. 2a, 2g
 
 [OFEV]
 
-DSE
+DGE
 
 Page 2
 
@@ -1125,21 +1163,20 @@ Page 2
 •
 •
 •
-•
 
 Identificateur
 
-Canton
-
-Service de
-téléchargementment
+RSV 510.62 (Lgéo-VD) art. 18
 
 Confédération
+
+Service de
+téléchargement
 
 Service compétent
 [Service spécialisé
 du Canton]
-(art. 7, al. 1, Lgéo-VD)
+(art. 7, al. 1-2, Lgéo-VD)
 
 Cadastre RDPPF
 
@@ -1160,8 +1197,6 @@ Annexe 1 - RLgéo-VD
 
 Etat de Vaud - Catalogue des géodonnées de base relevant du droit fédéral
 
-69
-
 •
 
 A
@@ -1175,82 +1210,41 @@ A
 A
 
 •
-•
-•
-•
-•
-•
 
 73B
 
 A
+
+•
+•
+•
+•
+•
+
+74
+
 A
 A
 A
 A
 A
 
-74
 76A
 76B
 79A
 79B
 81
 
-Version 1.0
+Version 1.1
 
-RS 747.201 art. 3
-RS 814.01 art. 10
-RS 814.012 art. 16
-Installations d'élimination des déchets
-RS 814.01 art. 31
-RS 814.600 art. 17, 18
-Inventaire des décharges contrôlées
-RS 814.01 art. 31
-RS 814.600 art. 23
-Cadastre des sites pollués
-RS 814.01 art. 32c
-RS 814.680 art. 5
-Relevés cantonaux de la pollution
-RS 814.01 art. 44
-atmosphérique (réseaux de mesure)
-RS 814.318.142.1 art. 27
-Résultats de la surveillance par les cantons des RS 814.12 art. 4
-atteintes portées aux sols
-RS 814.01 art. 44
-Planification régionale de l'évacuation des eaux RS 814.20 art. 7
-(PREE)
-RS 814.201 art. 4
-Planification communale/générale de
-RS 814.20 art. 7
-l'évacuation des eaux (PCEE/PGEE)
-RS 814.201 art. 5
-Secteurs de protection des eaux
-RS 814.20 art. 19
-RS 814.201 art. 29, 30, annexe 4
-Zones de protection des eaux souterraines
-RS 814.20 art. 20
-RS 814.201 art. 29, 30, annexe 4
-Périmètres de protection des eaux souterraines RS 814.20 art. 21
-RS 814.201 art. 29, 30, annexe 4
-Qualité de l'eau (autres relevés)
-RS 814.20 art. 58
-Conditions hydrologiques (autres relevés)
-Approvisionnement en eau potable (autres
-relevés)
-Inventaire des nappes souterraines et des
-installations servant à l'approvisionnement en
-eau
-Inventaire des prélèvements d'eau existants
-
-RS 814.20 art. 58
-RS 721.100 art. 14
-RS 814.20 art. 58
-
-[OFT]
-[OFEV]
+Restrictions pour la navigation intérieure
 
 DGE
+
+RSV 814.01.1 art. 8 al. 1
+
+[OFEV]
+
 DGE
 
 RSV 814.11 art. 4 al. 3
@@ -1289,15 +1283,16 @@ RSV 814.31 art. 21, 22a
 
 DGE
 
-RSV 814.31 art. 21, 24, 25, 30, 31
+RSV 814.31 art. 21, 24, 25, 30, 31 ,
 RSV 814.31.1 art. 18 ss
 RSV 814.31 art. 62
 
 [OFEV]
+
+Communes [DGE]
+
 [OFEV]
 
-Communes
-[DGE]
 DGE
 
 RSV 814.31 art. 63
@@ -1316,25 +1311,80 @@ RSV 721.31 art. 2
 
 [OFEV]
 
-Communes
-[DGE]
+Communes [DGE]
+
+[OFEV]
+
 DGE
 
 [OFEV]
+
+Communes [SCAV]
+
+[OFEV]
+
+DGE
+
+RS 747.201 art. 3
+
+Cadastre des risques (relevés des cantons)
+
+RS 814.01 art. 10
+RS 814.012 art. 16
+Installations d'élimination des déchets
+RS 814.01 art. 31
+RS 814.600 art. 17, 18
+Inventaire des décharges contrôlées
+RS 814.01 art. 31
+RS 814.600 art. 23
+Cadastre des sites pollués
+RS 814.01 art. 32c
+RS 814.680 art. 5
+Relevés cantonaux de la pollution
+RS 814.01 art. 44
+atmosphérique (réseaux de mesure)
+RS 814.318.142.1 art. 27
+Résultats de la surveillance par les cantons des RS 814.12 art. 4
+atteintes portées aux sols
+RS 814.01 art. 44
+Planification régionale de l'évacuation des eaux RS 814.20 art. 7
+PREE
+RS 814.201 art. 4
+Planification communale de l'évacuation des
+RS 814.20 art. 7
+eaux PCEE (PGEE)
+RS 814.201 art. 5
+Secteurs de protection des eaux
+RS 814.20 art. 19
+RS 814.201 art. 29, 30, annexe 4
+Zones de protection des eaux souterraines
+RS 814.20 art. 20
+RS 814.201 art. 29, 30, annexe 4
+Périmètres de protection des eaux souterraines RS 814.20 art. 21
+RS 814.201 art. 29, 30, annexe 4
+Qualité de l'eau (autres relevés)
+RS 814.20 art. 58
+Conditions hydrologiques (autres relevés)
+Approvisionnement en eau potable (autres
+relevés)
+Inventaire des nappes souterraines et des
+installations servant à l'approvisionnement en
+eau
+Inventaire des prélèvements d'eau existants
+
+RS 814.20 art. 58
+RS 721.100 art. 14
+RS 814.20 art. 58
+
 RSV 721.31 art. 1, 3, 7a
 
 RS 814.20 art. 58
 
-[OFEV]
-[OFEV]
-
 A
 
 •
 
-100
-
-C
+B
 A
 A
 
@@ -1342,10 +1392,6 @@ A
 
 A
 A
-
-Communes
-[SCAV]
-DGE
 
 RS 721.80 art. 29a
 RS 814.20 art. 82
@@ -1353,6 +1399,8 @@ RS 814.201 art. 36, 40
 RS 814.201 art. 30
 
 [OFEV]
+
+113
 
 •
 •
@@ -1416,8 +1464,7 @@ RSV 700.11 art. 47 al. 1
 
 [OFEV]
 
-Communes
-[SDT]
+Communes [SDT]
 
 Page 3
 
@@ -1430,7 +1477,7 @@ A
 •
 •
 
-113
+100
 
 A
 
@@ -1444,27 +1491,23 @@ RS 814.01 art. 44
 Degré de sensibilité au bruit (dans les zones
 RS 814.41 art. 43
 d'affectation)
-
-Etat au : 1er janvier 2013
-
-RSV 814.01.1 art. 8 al. 1
-
-Identificateur
-
-Restrictions pour la navigation intérieure
-Cadastre des risques (relevés des cantons)
+Etat au : 1 mars 2015
 
 Canton
 
-Service de
-téléchargementment
+Identificateur
+
+[OFT]
 
 Confédération
+
+Service de
+téléchargement
 
 Service compétent
 [Service spécialisé
 du Canton]
-(art. 7, al. 1, Lgéo-VD)
+(art. 7, al. 1-2, Lgéo-VD)
 
 Cadastre RDPPF
 
@@ -1504,27 +1547,20 @@ A
 
 145
 
-Version 1.0
+Version 1.1
 
 Cadastre viticole
+Terrains en pente
+Surfaces agricoles cultivées
 
-Limites de la forêt (dans des zones à bâtir)
+Surveillance du territoire, organismes nuisibles
+Constatation de la nature forestière
 
 RS 910.1 art. 61, 63
 RS 916.140 art. 4
 RS 910.13 art. 36, 38, 39
-RS 910.1 art. 70
-RS 910.13 art. 7 al. 3 et 5, art. 37, 40 al.
-3, annexe 1.2
-RS 910.14 art. 3, 4, annexe 1 et 2
-RS 910.17
-RS 910.91 art. 6, 13, 14, 16, 24
-RS 910.133 art. 3, 5, 9, 14
-RS 916.20 art. 41
-RS 921.0 art. 10
-RS 921.01 art. 12
-RS 921.0 art. 13
 
+Limites de la forêt (dans des zones à bâtir)
 Distances par rapport à la forêt
 
 RS 921.0 art. 17
@@ -1535,44 +1571,16 @@ RS 921.0 art. 20 al. 4
 RS 921.01 art. 41
 RS 921.0 art. 20
 RS 921.01 art. 18 al. 2
-RS 921.0 art. 36
-RS 721.100 art. 6
-RS 921.01 art. 15 ss
-RS 721.100.1 art. 21, 27
-RS 921.0 art. 36
-RS 721.100 art. 6
-RS 921.01 art. 15 ss
-RS 721.100.1 art. 21, 27
-RS 921.0 art. 36
-RS 721.100 art. 6
-RS 921.01 art. 15 ss
-RS 721.100.1 art. 21, 27
-RS 921.0 art. 36
-RS 721.100 art. 6
-RS 921.01 art. 15 ss
-RS 721.100.1 art. 21, 27
-
-Terrains en pente et en forte pente
-Surfaces agricoles cultivées
-
-Surveillance du territoire, organismes nuisibles
-Constatation de la nature forestière
 
 Planification forestière (conditions de station,
 fonctions de la forêt)
-Cartes des dangers naturels
-processus hydrologiques
+Cartes des dangers naturels processus
+hydrologiques
 
-Cartes des dangers naturels
-autres processus gravitaires
+Cartes des dangers naturels autres
+processus gravitaires
 
-Cartes des dangers naturels
-cartes synoptiques
-
-Cadastre des dangers naturels
-processus hydrologiques
-
-Etat au : 1er janvier 2013
+Etat au : 1 mars 2015
 
 RSV 916.125 art. 3
 
@@ -1581,53 +1589,37 @@ RSV 916.125 art. 3
 SAGR
 
 [OFAG]
+
+SAGR
+
 [OFAG]
 
 SAGR
-SAGR
 
-RSV 916.131.1
-RSV 921.01 art. 3
-RSV 921.01.1 art. 7
-RSV 921.01 art. 4
-RSV 921.01.1 art. 8
-RSV 921.01 art. 5
-
-[OFAG]
 [OFEV]
 
-SAGR
 DGE
 
 [OFEV]
+
+Communes [SDT]
+
+[OFEV]
+
+Communes [SDT]
 
 RSV 921.01 art. 24-26
 
 [OFEV]
 
-Communes
-[SDT]
-Communes
-[SDT]
 DGE
 
-RSV 921.01 art. 22 al.1 lit. a, art. 23
+RSV 921.01 art. 22 al. 1 lit. a, art. 23 [OFEV]
 RSV 921.01.1 art. 27-29
-RSV 721.01 art. 2h
-
-[OFEV]
 
 DGE
 
 [OFEV]
-
-Communes
-[SG-DSE]
-
-[OFEV]
-
-RSV 921.01 art. 35
-RSV 921.01.1 art. 44-46
 
 [OFEV]
 
@@ -1642,17 +1634,6 @@ RSV 721.01 art. 2h
 
 Page 4
 
-Communes
-[SG-DSE]
-
-Communes
-[SG-DSE]
-
-Communes
-[SG-DSE]
-
-151
-
 A
 A
 
@@ -1661,23 +1642,67 @@ A
 
 Identificateur
 
+SAGR
+
+RSV 921.01 art. 3
+RSV 921.01.1 art. 7
+RSV 921.01 art. 4
+RSV 921.01.1 art. 8
+RSV 921.01 art. 5
+
+RS 921.0 art. 36
+RSV 721.01 art. 2h
+RS 721.100 art. 6
+RS 921.01 art. 15 ss
+RS 721.100.1 art. 21, 27
+RS 921.0 art. 36
+RSV 921.01 art. 35
+RS 721.100 art. 6 , RS 921.01 art. 15 ss RSV 921.01.1 art. 44-46
+RS 721.100.1 art. 21, 27
+
+Cartes des dangers naturels cartes synoptiques RS 921.0 art. 36
+RS 721.100 art. 6
+RS 921.01 art. 15 ss
+RS 721.100.1 art. 21, 27
+Cadastre des dangers naturels processus
+RS 921.0 art. 36
+hydrologiques
+RS 721.100 art. 6
+RS 921.01 art. 15 ss
+RS 721.100.1 art. 21, 27
+
+[OFAG]
+
 Canton
 
-Service de
-téléchargementment
-
-Confédération
+RS 910.1 art. 70
+RS 910.13 art. 7 al. 3 et 5, art. 37, 40 al.
+3, annexe 1.2
+RS 910.14 art. 3, 4, annexe 1 et 2
+RS 910.17
+RS 910.91 art. 6, 13, 14, 16, 24
+RS 910.133 art. 3, 5, 9, 14
+RS 916.20 art. 41
+RSV 916.131.1
+RS 921.0 art. 10
+RS 921.01 art. 12
+RS 921.0 art. 13
 
 Service compétent
 [Service spécialisé
 du Canton]
-(art. 7, al. 1, Lgéo-VD)
+(art. 7, al. 1-2, Lgéo-VD)
 
-Cadastre RDPPF
+Service de
+téléchargement
+
+Confédération
 
 Service spécialisé
 de la Confédération
 (art. 8, al. 1, LGéo)
+
+Cadastre RDPPF
 
 Designation
 
@@ -1692,6 +1717,8 @@ Annexe 1 - RLgéo-VD
 
 Etat de Vaud - Catalogue des géodonnées de base relevant du droit fédéral
 
+151
+
 •
 
 152
@@ -1700,29 +1727,34 @@ A
 
 153
 
-C
+A
 
 154
 
 A
 
 156
-
-A
-A
-A
-A
-
-•
-•
-•
-•
-
 157
-159
-160
+
+A
+
+•
+•
+•
+
+A
+
+•
+
 161
 
+A
+A
+
+159
+160
+
+Communes [DGE]
 A
 
 166A
@@ -1739,70 +1771,120 @@ A
 
 167A
 
-Version 1.0
+Communes [DGE]
 
-Cadastre des dangers naturels
-autres processus gravitaires
+Communes [DGE]
+
+Communes [DGE]
+
+Version 1.1
+
+Cadastre des dangers naturels autres
+processus gravitaires
+
+[OFEV]
+
+Communes [DGE]
+
+[OFEV]
+
+DGE
+
+[OFEV]
+
+DGE
+
+[OFEV]
+
+DGE
+
+[OFSP]
+
+IRA
+
+[ElCom]
+
+DGE
+
+[OFROU]
+
+DGMR
+
+Canton
 
 Districts francs cantonaux
-Réserves d'oiseaux cantonales
-Zones de protection pour la pêche
-Banque de données du radon
-Sécurité de l'approvisionnement en électricité:
-Zones de desserte
 
 RS 921.0 art. 36
 RS 721.100 art. 6
 RS 921.01 art. 15 ss
 RS 721.100.1 art. 21, 27
 RS 922.0 art. 3, 11
+
+Réserves d'oiseaux cantonales
+
 RS 922.0 art. 11 al. 4
-RS 923.0 art. 4 al. 3
-RS 814.501 art. 118a
-RS 734.7 art. 5 al. 1
-
-RSV 921.01 art. 35
-RSV 921.01.1 art. 44-46
-
-[OFEV]
 
 RSV 922.03 art. 41
 RSV 922.03.3 art. 3
 RSV 922.03.3 art. 3 al. 2
+
+Zones de protection pour la pêche
+
+RS 923.0 art. 4 al. 3
+
 RSV 923.01 art. 29
 
-[OFEV]
+Banque de données du radon
 
-DGE
+RS 814.501 art. 118a
 
-[OFEV]
-[OFEV]
-[OFSP]
-[ElCom]
+A
 
-DGE
-DGE
-IRA
-DGE
+Sécurité de l'approvisionnement en électricité:
+RS 734.7 art. 5 al. 1
+Zones de desserte
+Itinéraires cantonaux pour convois exceptionnels RS 741.11 art. 78 ss
 
-[OFROU]
+RSV 730.11 art. 6 ss
 
-SR
+Défrichement et compensation du défrichement
+
+RS 921.0 art. 5, 7
+RS 921.01 art. 7, 8
+RS 451 art. 23e-23h
 
 RSV 921.01 art. 17-22
 RSV 921.01.1 art. 23-26
 RSV 451.15 art. 3, 11
+
+[OFEV]
+
+DGE
+
+[OFEV]
+
+DGE
+
+RS 520.31 art. 3
+
 RSV 524.11 art. 6
 
-[OFEV]
-
-DGE
-
-[OFEV]
 [OFPP]
 
-DGE
 SIPAL
+
+RS 451 art. 18a, 18b
+RS 451.37 art. 4
+RS 814.20 art. 36a
+RS 814.201 art. 41a, 41b
+RS 814.20 art. 38a
+RS 814.201 art. 41d
+RS 814.20 art. 83b
+RS 814.201 art. 41f, 42b
+RS 923.01 art. 9b
+RS 721.10 art. 3bis
+RS 721.102 art. 1, 21, 22
+RS 922.01 art. 4bis
 
 RSV 450.11 art. 4a, 12, 19
 
@@ -1826,47 +1908,22 @@ DGE
 
 DGE
 
-RSV 730.11 art. 6 ss
-
-Itinéraires cantonaux pour convois exceptionnels RS 741.11 art. 78 ss
-Défrichement et compensation du défrichement RS 921.0 art. 5, 7
-RS 921.01 art. 7, 8
 Parcs d'importance nationale
-RS 451 art. 23e-23h
 Inventaire cantonal des biens culturels
-RS 520.31 art. 3
 d'importance régionale et locale
 Inventaire cantonal des prairies et pâturages
-RS 451 art. 18a, 18b
-secs d'importance nationale, régionale et locale RS 451.37 art. 4
+secs d'importance nationale, régionale et locale
 Espace réservé aux eaux
-RS 814.20 art. 36a
-RS 814.201 art. 41a, 41b
 Planification de la revitalisation des eaux
-RS 814.20 art. 38a
-RS 814.201 art. 41d
-Planification et rapport de l'assainissement des RS 814.20 art. 83b
+Planification et rapport de l'assainissement des
 centrales hydroélectriques
-RS 814.201 art. 41f, 42b
-RS 923.01 art. 9b
 Barrages sous surveillance des cantons
-RS 721.10 art. 3bis
-RS 721.102 art. 1, 21, 22
-Zones de tranquilité pour la faune sauvage
-RS 922.01 art. 4bis
-(y compris réseau d'itinéraires)
+Zones de tranquilité pour la faune sauvage (y
+compris réseau d'itinéraires)
 
-Etat au : 1er janvier 2013
-
-Communes
-[SG-DSE]
+Etat au : 1 mars 2015
 
 A
-
-A
-A
-A
-B
 A
 A
 
@@ -1875,8 +1932,10 @@ A
 •
 •
 •
-•
-•
+
+B
+A
+A
 
 RSV 922.03 art. 7
 
@@ -1892,6 +1951,10 @@ DGE
 172
 174
 182
+
+•
+•
+
 183
 184
 
@@ -1916,29 +1979,22 @@ A
 •
 
 A
-A
-
-189
-190
-191
-192
-
-A
 [OFEN]
 
 Identificateur
 
-Canton
-
-Service de
-téléchargementment
+RSV 921.01 art. 35
+RSV 921.01.1 art. 44-46
 
 Confédération
+
+Service de
+téléchargement
 
 Service compétent
 [Service spécialisé
 du Canton]
-(art. 7, al. 1, Lgéo-VD)
+(art. 7, al. 1-2, Lgéo-VD)
 
 Cadastre RDPPF
 
@@ -1959,59 +2015,27 @@ Annexe 1 - RLgéo-VD
 
 Etat de Vaud - Catalogue des géodonnées de base relevant du droit fédéral
 
+A
+A
+
+189
+190
+191
+192
+
 •
 •
 
 194
 195
 
-Version 1.0
+Version 1.1
 
-Interdictions de périmètre
-Agglomérations
 Registre cantonal des bâtiments
-Cadastre géologique
-Données statistiques cantonales (publiques)
-Données statistiques cantonales (protégées)
-Inventaire des monuments naturels et des sites (IMNS)
-Plan de classement (Protection de la nature et des sites)
-Inventaire des monuments historiques et des antiquités
-Plan de classement (Protection de monuments historiques et des antiquités)
-Régions archéologiques
-Sites archéologiques
-Places de tir
-Cadastre de protection civile (données de base cantonales)
-Cadastre des ouvrages de protection civile
-Cadastre des sirènes
-Inventaire des biens culturels
-Hydrocarbures : Concessions d'exploitation
-Hydrocarbures : Permis d'exploration profonde
-Hydrocarbures : Permis de recherches en surface
-Plans directeurs communaux
-Plans directeurs localisés
-
-Etat au : 1er janvier 2013
-
-Page 1
+RSV 510.62 art. 5
 
 SG-DIRH/OIT
 
-Cadastre RDPPF
-
-Identificateur
-
-Districts
-
-RSV 101.01 art. 137
-RSV 132.15.1
-RSV 101.01 art. 158
-RSV 132.11
-RSV 132.15 art. 1 ss
-RSV 132.15.1
-RSV 125.93 art. 4
-RSV 125.15 art. 3, 4
-RSV 175.11 art. 128g ss
-RSV 510.62 art. 5
 RSV 211.65
 RSV 431.01
 RSV 431.01.1 art. 3, 4
@@ -2019,20 +2043,52 @@ RSV 431.01
 RSV 431.01.1 art. 3, 4
 RSV 450.11 art. 4a, 12 ss
 RSV 450.11.1 art. 27
+
+DGE
+
+Cadastre géologique
+Données statistiques cantonales (publiques)
+Données statistiques cantonales (protégées)
+Inventaire des monuments naturels et des sites (IMNS)
+
+STAT-VD
+STAT-VD
+
+Plan de classement (Protection de la nature et des sites)
+Inventaire des monuments historiques et des antiquités
+
 RSV 450.11 art. 20-22
 RSV 450.11 art. 49 ss
 RSV 450.11.1 art. 31
+
+DGE
+
 RSV 450.11 art. 52, 53
 RSV 450.11 art. 67
 RSV 450.11.1 art. 38
 RSV 450.11 art. 46
 RSV 450.11.1 art. 29
-RSV 503.11.1 art. 20-29
-RSV 520.11 art. 2 al. 3 lit. e
-RSV 520.21.1 art. 8 ss
-RSV 520.11 art. 4 al. 1 lit. b
-RSV 520.21.1 art. 8 ss
+
+SIPAL
+
+SIPAL
+
+Plan de classement (Protection de monuments historiques et des antiquités)
+Régions archéologiques
+Sites archéologiques
+
+SIPAL
+
+Places de tir
+Cadastre de protection civile (données de base cantonales)
+Cadastre des ouvrages de protection civile
+
+SSCM
+
 RSV 520.11.1 art. 14
+
+SSCM
+
 RSV 524.11 art. 6 al. 1 lit. c
 RSV 685.21 art. 2, 34
 RSV 685.21.1.1 art. 23-26
@@ -2040,84 +2096,48 @@ RSV 685.21 art. 2, 20, 23
 RSV 685.21.1.1 art. 8-22
 RSV 685.21 art. 2, 12, 14
 RSV 685.21.1 art. 1-7
-RSV 700.11 art. 35-38
-RSV 700.11.1 art. 5a, 7a-10
-RSV 700.11 art. 38a-38b
-RSV 700.11.1 art. 5b, 7a-10
+RSV 700.11 art. 44 al. 1 lit. d, art. 47, 73 ss
+RSV 700.11.1 art. 11, 12, 14, 15, 17
+RSV 700.11 art. 44 al. 1 lit. a, b, art. 47, 48 ss, 56 ss
+RSV 700.11.1 art. 11, 12, 14, 15
+RSV 700.11 art. 44, 45, 64 ss
+RSV 700.11.1 art. 16
 
-Service compétent
-[Service spécialisé
-du Canton]
-(art. 7, al. 1, Lgéo-VD)
-
-Service de
-téléchargementment
-
-Communes
-
-Base légale
-
-Géodonnée de
-référence
-
-Designation
-
-Niveau d'accès
-
-Annexe 2 - RLgéo-VD
-
-Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
-
-A
-
-•
-
-1-VD
-
-A
-
-•
-
-2-VD
-
-SG-DIRH/OIT
-
-POLCANT
-SECRI
-SG-DIRH/OIT
-SG-DSE
-SCRIS
-SCRIS
-DGE
-DGE
-SIPAL
-SIPAL
-SIPAL
-SIPAL
-SSCM
-SSCM
-Communes
-[SSCM]
-SSCM
 SERAC
-[DGE]
-[DGE]
+
+SSCM
+Communes [SSCM]
+
+Cadastre des sirènes
+Inventaire des biens culturels
+Hydrocarbures : Concessions d'exploitation
+Hydrocarbures : Permis d'exploration profonde
+Hydrocarbures : Permis de recherches en surface
+Plan d'affectation cantonal (extension du 73A)
+Plans d'affectation communaux (extension du 73B)
+Plans de quartier
+
+Etat au : 1er mars 2015
+
+Page 1
+
 DGE
-Communes
-[SDT]
-Communes
-[SDT]
+DGE
+DGE
+SDT
+Communes [SDT]
+Communes [SDT]
 
-A
+•
+•
+•
 
-3-VD
+Identificateur
 
-A
-B
-A
-
-4-VD
 5-VD
+
+A
+
 6-VD
 
 A
@@ -2127,8 +2147,6 @@ A
 B
 
 8-VD
-
-A
 
 •
 
@@ -2143,9 +2161,47 @@ A
 11-VD
 
 A
-A
 
 12-VD
+
+A
+
+SIPAL
+
+RSV 503.11.1 art. 20-29
+RSV 520.11 art. 2 al. 3 lit. E
+RSV 520.21.1 art. 8 ss
+RSV 520.11 art. 4 al. 1 lit. B
+RSV 520.21.1 art. 8 ss
+
+B
+
+A
+
+DGE
+
+Service de
+téléchargement
+
+Service compétent
+[Service spécialisé
+du Canton]
+(art. 7, al. 1-2, Lgéo-VD)
+
+Cadastre RDPPF
+
+Base légale
+
+Géodonnée de
+référence
+
+Designation
+
+Niveau d'accès
+
+Annexe 2 - RLgéo-VD
+
+Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
 
 •
 
@@ -2168,9 +2224,11 @@ A
 17-VD
 
 A
-A
 
 18-VD
+
+A
+
 19-VD
 
 A
@@ -2186,155 +2244,207 @@ B
 22-VD
 
 A
+A
+A
 
-23-VD
+•
+•
+•
+
+26-VD
+27-VD
+28-VD
+
+Version 1.1
+
+Plan de protection de Lavaux
+RSV 701.43 art. 2, 14, annexe
+
+SDT
+
+RSV 721.01 art. 2
+
+DGE
+
+RSV 721.01 art. 2g
+
+DGE
+
+RSV 721.03 art. 2
+
+DGE
+
+RSV 721.05.1 art. 1 ss
+
+DGE
+
+Cours d'eau
+
+•
+
+Concessions d'eau (eaux souterrains) cantonales
+Autorisations de pompage pour l'arrosage
+
+Etat au : 1er mars 2015
+
+Page 2
+
+Communes [DGMR]
+
+•
+•
+
+Communes [DGMR]
+DGMR
+DGE
+DGE
+DGE
+DGE
+DGE
+
+Identificateur
+
+B
+
+34-VD
 
 A
 
-24-VD
+35-VD
 
-Version 1.0
+A
+A
+A
+A
+A
+A
 
-RSV 700.11 art. 39-42
-RSV 700.11.1 art. 7a-10
-Plan d'affectation cantonal
-RSV 700.11 art. 44 al. 1 lit. d, art. 47, 73 ss
-(extension du 73A)
-RSV 700.11.1 art. 11, 12, 14, 15, 17
-Plans d'affectation communaux (extension du 73B)
-RSV 700.11 art. 44 al. 1 lit. a, b, art. 47, 48 ss, 56 ss
-RSV 700.11.1 art. 11, 12, 14, 15
-Plans de quartier
-RSV 700.11 art. 44, 45, 64 ss
-RSV 700.11.1 art. 16
-Plan de protection de Lavaux
-RSV 701.43 art. 2, 14, annexe
-Cours d'eau
-RSV 721.01 art. 2
-L'espace cours d'eau
-RSV 721.01 art. 2a, 2b, 3
+•
+•
+•
+•
+•
+•
+•
+•
+•
+
+36-VD
+37-VD
+38-VD
+39-VD
+40-VD
+41-VD
+42-VD
+44-VD
+45-VD
+
+B
+
+46-VD
+
+B
+
+48-VD
+
+B
+
+49-VD
+
+DGMR
+
+A
+
+DGMR
+
+A
+
+DGE
+
+A
+
+DGE
+
+30-VD
+32-VD
+
+A
+
+•
+•
+•
+
+29-VD
+
+B
+
+A
+
+DGMR
+DGMR
+
+•
+•
+
+A
+
+DGE
+DGMR
+
+A
+A
+
 Entretien des cours d'eau corrigés
-RSV 721.01 art. 2g
-Secteurs d'entretenien des corrections fluviales
-RSV 721.01.2 art. 1 al. 2
-Concessions d'eau (eaux souterrains) cantonales
-RSV 721.03 art. 2
-Autorisations de pompage pour l'arrosage
-RSV 721.05.1 art. 1 ss
-Entretien des corrections de la Glâne et du Fossé Neuf (cantons FR et VD) : secteurs, RSV 721.92 art. 1, 7 ss
+
+Entretien des corrections de la Glâne et du Fossé Neuf (cantons FR et VD) : secteurs,
+RSV 721.92 art. 1, 7 ss
 réseaux, périmètres
-Réseau des routes cantonales
 RSV 725.01 art. 5
+Réseau des routes cantonales
 RSV 725.01.2
-Réseaux des routes communales
 RSV 725.01 art. 6
+Réseaux des routes communales
 RSV 725.01.1 art. 2
 Plan sectoriel des routes cantonales
 RSV 725.01 art. 8
 Zones réservées des routes cantonales
 RSV 725.01 art. 9
-Zones réservées des routes communales
+Zones réservées des routes communales et cantonales en traversée de localité
 RSV 725.01 art. 9
 RSV 725.01 art. 9, 36
-Alignements des routes cantonales
+Limites des constructions des routes cantonales hors traversée de localité
 RSV 725.01.1 art. 6
-Cadastre des rejets de chaleur importants et des possibilités de valorisation, des sites RSV 730.01 art. 20
-potentiels de géothermie, des possibilités hydrauliques et des sites adaptés à l'énergie
-éolienne
 RSV 730.01 art. 21
 Conduites de gaz (cantonales)
 RSV 746.03.5
-Inventaire des zones potentiellement intéressantes pour l'installation de chauffages à RSV 730.01 art. 26
+Inventaire des zones potentiellement intéressantes pour l'installation de chauffages à
+RSV 730.01 art. 26
 distance
-Plans directeurs régionaux
-
-Pompes à chaleur (autorisations)
-Zones de desserte (approvisionnement en électricité)
-Concessions d'eau (eaux superficielles) cantonales : force motrice
-Concessions d'eau (eaux superficielles) cantonales : usages divers
-Réseau des transports publics
-
-Etat au : 1er janvier 2013
-
 RSV 730.01.1 art. 17
+Pompes à chaleur (autorisations)
 RSV 730.05.1
-RSV 730.11 art. 11
 RSV 731.01 art. 1-4, 5 ss
+Concessions d'eau (eaux superficielles) cantonales : force motrice
 RSV 731.01.1 art. 13 ss
 RSV 731.01 art. 1-4, 24 ss
+Concessions d'eau (eaux superficielles) cantonales : usages divers
 RSV 731.01.1 art. 79 ss
+Réseau des transports publics
 RSV 740.21 art. 4
-
-Page 2
-
-Communes
-[SDT]
-SDT
-Communes
-[SDT]
-Communes
-[SDT]
-SDT
-DGE
-DGE
-DGE
-DGE
-DGE
-DGE
-DGE
-SR
-Communes
-[SR]
-SR
-SR
-Communes [SR]
-SR
-
-A
-
-•
-•
-•
-•
-
-•
-
-A
-A
-A
-A
-A
-A
-B
-A
-B
-A
-A
-
-•
-•
-
-A
-A
-
-•
-•
-•
-
-A
-A
-A
-A
-
-Identificateur
+Installations de transport par câbles et skilifts sans concession fédérale
+RSV 743.91 art. 2
+Postes de distribution d'essence
+RSV 814.01.1.1 art. 1, 2
+Contrôle des installations de chauffage à combustion
+RSV 814.05.1 art. 1 ss
 
 Service de
-téléchargementment
+téléchargement
 
 Service compétent
 [Service spécialisé
 du Canton]
-(art. 7, al. 1, Lgéo-VD)
+(art. 7, al. 1-2, Lgéo-VD)
 
 Cadastre RDPPF
 
@@ -2351,121 +2461,28 @@ Annexe 2 - RLgéo-VD
 
 Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
 
-25-VD
-
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-
-26-VD
-27-VD
-28-VD
-29-VD
-30-VD
-31-VD
-32-VD
-33-VD
-34-VD
-35-VD
-36-VD
-37-VD
-38-VD
-39-VD
-40-VD
-41-VD
-42-VD
-
-DGE
-A
-DGE
-DGE
-DGE
-DGE
-DGE
-DGE
-SM
-
-A
-A
-
-43-VD
-
-•
-•
-
-B
-A
-
-44-VD
-45-VD
-46-VD
-
-•
-
-47-VD
-
 B
 
-48-VD
-
-B
-
-49-VD
-
-A
-
+•
+•
 •
 
 50-VD
+52-VD
+53-VD
+54-VD
 
-Version 1.0
+Version 1.1
 
-Police de circulation routière : catégories des communes
-Installations de transport par câbles et skilifts sans concession fédérale
-Postes de distribution d'essence
-Contrôle des installations de chauffage à combustion
-Plan de gestion des déchets
+DGE
+
 Mesures agroécologiques
 Améliorations foncières : Remaniement parcellaire agricole
 Améliorations foncières : Remaniement parcellaire viticole
 Améliorations foncières : Remaniement parcellaire forestier
 Améliorations foncières : Remaniement en corrélation avec de grands travaux
 Améliorations foncières : Remaniement parcellaire soumis à péréquation réelle
-Régions desservies par les commissaires régionaux (agriculture)
-Régions viticoles (Divisions et subdivisions du vignoble)
-Registre cantonal des vignes
-Réserves de chasse et de protection de la faune
-Réserves de pêches
-Mines (inventaire, concessions)
-Recherches et découvertes de mines (autorisations)
-Plan directeur des carrières
-Plans d'extraction (carrières)
-Terrains de camping et de caravaning
-District francs de l'exercice de la prostitution
-Réclames
-Services de défense contre l'incendie et de secours (SDIS) : postes et rayons
-Réseaux d'eau d'extinction, hydrantes, réserves incendie et réservoirs
-Cartes indicatives des dangers naturels - processus hydrologique
-Etat au : 1er janvier 2013
 
-RSV 741.01 art. 10, 11
-RSV 741.21.1
-RSV 743.91 art. 2
-RSV 814.01.1.1 art. 1, 2
-RSV 814.05.1 art. 1 ss
-RSV 814.11 art. 4 al. 3
-RSV 814.11.1 art. 8, 10, 11
 RSV 910.21.1
 RSV 913.11 art. 1, 27 al. 1, art. 53, 55-73
 RSV 913.11.1 art. 14-20
@@ -2477,11 +2494,43 @@ RSV 913.11 art. 1, 27 al. 1, art. 53, 94-98
 RSV 913.11.1 art. 14-20
 RSV 913.11 art. 1, 27 al. 1, art. 53, 98b-98d
 RSV 913.11.1 art. 14-20
-RSV 910.03.1 art. 34
-RSV 916.125 art. 28
-RSV 916.125.2 art. 1-12
-RSV 916.125.1 art. 1-3
+
+SAGR
+SDT
+SDT
+SDT
+SDT
+SDT
+
+Régions desservies par les commissaires régionaux (agriculture)
+Régions viticoles (Divisions et subdivisions du vignoble)
+
+SAGR
+
+Plans d'extraction (carrières)
+Terrains de camping et de caravaning
+Services de défense contre l'incendie et de secours (SDIS) : postes et rayons
+
+B
+A
+A
+A
+A
+A
+A
+
+Cadastre RDPPF
+
+SAGR
+
+A
+
 RSV 922.03 art. 26
+
+DGE
+
+A
+
 RSV 923.01 art. 12, 13
 RSV 931.11 art. 5, 17 ss
 RSV 931.11.1 art. 4 ss
@@ -2493,121 +2542,23 @@ RSV 931.15 art. 6-14
 RSV 931.15.1 art. 8-17
 RSV 935.61 art. 1 ss, art. 28 ss
 RSV 935.61.1
-RSV 943.05 art. 2, 6, 7
-RSV 943.05.1 art. 4
-RSV 943.11 art. 3, 23
 RSV 963.15 art. 2
 RSV 963.15.1 art. 3
-RSV 963.15.1 art. 7-14
-RSV 721.01 art. 2h
-Page 3
 
-SR
-
-A
-
-SM
-DGE
-DGE
 DGE
 
-A
-A
-B
-
-SAGR
-SDT
-
-B
-
-SDT
-SDT
-SDT
-SDT
-
-A
-
-A
-A
-A
-A
-A
-
-SAGR
-SAGR
-
-A
-
-SAGR
-DGE
-DGE
-DGE
-
-A
-A
 A
 
 DGE
 DGE
 DGE
-SELT
-Communes
-[POLCANT]
-Communes
-[SR]
+DGE
+DGMR
 ECA
-Communes [ECA]
-DGE
+
+Réseaux d'eau d'extinction et réserves incendie locales
 
 A
-
-Identificateur
-
-Service de
-téléchargementment
-
-Service compétent
-[Service spécialisé
-du Canton]
-(art. 7, al. 1, Lgéo-VD)
-
-Cadastre RDPPF
-
-Base légale
-
-Géodonnée de
-référence
-
-Designation
-
-Niveau d'accès
-
-Annexe 2 - RLgéo-VD
-
-Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
-
-51-VD
-
-•
-•
-•
-
-52-VD
-53-VD
-54-VD
-55-VD
-56-VD
-
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
 
 57-VD
 58-VD
@@ -2620,10 +2571,6 @@ Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
 65-VD
 66-VD
 
-A
-
-67-VD
-
 B
 
 68-VD
@@ -2635,79 +2582,88 @@ A
 B
 A
 A
-
-70-VD
-
-•
-•
-
 B
-A
-A
+
+RSV 721.01 art. 2h
+
+DGE
+
 A
 
-69-VD
+RSV 921.01.1 art. 44-45
 
-71-VD
-72-VD
-73-VD
+DGE
+
+A
+
+Page 3
 
 •
 •
 •
+•
+•
+•
+•
+•
+•
+•
 
-74-VD
-75-VD
-76-VD
-Version 1.0
+67-VD
+
+Communes [ECA]
 
 Cartes indicatives des dangers naturels - autres processus gravitaires
-Cadastre des ouvrages de protection - processus hydrologiques
-Cadastre des ouvrages de protection - autres processus gravitaires
-Alignement des routes communales
-Forêts protectrices
-Secteurs de faune
-Inventaire des géotopes
-Inventaire des liaisons et territoires d'intérêt biologique (réseau écologique cantonal)
-Inventaire des plantes invasives
 
-Etat au : 1er janvier 2013
+56-VD
 
-RSV 921.01.1 art. 44-45
-RSV 721.01 art. 2h
-RSV 921.01.1 art. 44-45
-RSV 725.01 art. 9, 36
-RSV 725.01.1 art. 6
-RSV 921.01 art. 38
-RSV 922.03.1 art. 11
-RSV 450.11 art. 12 al. 1bis
-RSV 450.11 art. 12 al. 1bis
-RSV 450.11 art. 12 al. 1bis
+A
 
-Page 4
+RSV 963.15.1 art. 8-14
+Cartes indicatives des dangers naturels - processus hydrologiques
 
-DGE
-DGE
-DGE
-Communes
-[SR]
-DGE
-DGE
-DGE
-DGE
-DGE
+Etat au : 1er mars 2015
+
+55-VD
+
+RSV 916.125.1 art. 1-3
+
+Réserves de pêches
+
+Plan directeur des carrières
+
+•
+
+SAGR
+
+Réserves de chasse et de protection de la faune
+
+Recherches et découvertes de mines (autorisations)
+
+A
+
+RSV 910.03.1 art. 34
+RSV 916.125 art. 28
+RSV 916.125.2 art. 1-12
+
+Registre cantonal des vignes
+
+Mines (inventaire, concessions)
 
 Identificateur
 
-Service de
-téléchargementment
+RSV 814.11 art. 4 al. 3
+RSV 814.11.1 art. 8, 10, 11
 
 Service compétent
 [Service spécialisé
 du Canton]
-(art. 7, al. 1, Lgéo-VD)
+(art. 7, al. 1-2, Lgéo-VD)
 
-Cadastre RDPPF
+Service de
+téléchargement
+
+Plan de gestion des déchets
 
 Base légale
 
@@ -2722,15 +2678,27 @@ Annexe 2 - RLgéo-VD
 
 Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
 
-A
-A
-A
+69-VD
+70-VD
 
 •
+•
+•
+•
+•
 
+71-VD
+74-VD
+75-VD
+76-VD
 77-VD
-78-VD
-79-VD
+
+Version 1.1
+
+Service de
+téléchargement
+
+•
 
 A
 
@@ -2740,32 +2708,170 @@ A
 •
 •
 •
+•
+•
+•
+•
+•
+•
+•
+•
+
+RSV 725.01 art. 9, 36
+RSV 725.01.1 art. 6
+
+Communes [DGMR]
+
+RSV 921.01 art. 38
+
+DGE
+
+A
+
+RSV 922.03.1 art. 11
+
+DGE
+
+A
+
+RSV 450.11 art. 12 al. 1bis
+
+DGE
+
+A
+
+RSV 450.11 art. 12 al. 1bis
+
+DGE
+
+A
+
+RSV 450.11 art. 12 al. 1bis
+
+DGE
+
+A
+
+RSV 963.15.1 art. 8-14
+
+Communes [ECA]
+
+A
+
+RSV 730.01 art. 20
+
+DGE
+
+A
+
+RSV 730.01 art. 20
+
+DGE
+
+A
+
+RSV 730.01 art. 20
+
+DGE
+
+A
+
+RSV 730.01 art. 20
+
+DGE
+
+A
+
+RSV 730.01 art. 20
+
+DGE
+
+A
+
+RSV 730.01 art. 20
+
+DGE
+
+A
+
+RSV 814.20 art. 58
+
+DGE
+
+A
+
+Secteurs de faune
+Inventaire des géotopes
+Réseau Écologique Cantonal (REC)
+Inventaire des plantes invasives
+Bornes hydrantes
+Cadastre des rejets de chaleur
+Cadastre de géothermie profonde
+Cadastre de géothermie basse température
+Cadastre des zones potentielles aux réseaux thermiques
+Cadastre des ressources hydroélectriques
+Cadastre des sites adaptés à l'énergie éolienne
+Bathymétrie
+
+Etat au : 1er mars 2015
+
+Niveau d'accès
+
+Service compétent
+[Service spécialisé
+du Canton]
+(art. 7, al. 1-2, Lgéo-VD)
+
+Cadastre RDPPF
+
+Limites des constructions des routes communales et des routes cantonales en
+traversée de localité
+Forêts protectrices
+
+Base légale
+
+Géodonnée de
+référence
+
+Designation
+
+Page 4
+
+Identificateur
+
+Annexe 2 - RLgéo-VD
+
+Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
 
 80-VD
-
-A
-A
-A
-A
-A
-
 81-VD
 82-VD
 83-VD
 84-VD
 85-VD
+86-VD
+87-VD
+88-VD
+89-VD
+90-VD
+91-VD
+92-VD
+93-VD
 
-Version 1.0
+Version 1.1
 
-510.62.1
+en vigueur
+Etat au 01.03.2015
 
 Tableau des modifications ( RLGéo-VD )
 
-en vigueur
-Etat au 01.01.2013
+510.62.1
 
 Règlement d'application de la loi du 8 mai 2012 sur la
 géoinformation (RLGéo-VD)
+
+510.62.1-01
+
 du 28.11.2012
 
 (RA/FAO 14.12.2012)
@@ -2773,6 +2879,61 @@ du 28.11.2012
 ev le 01.01.2013
 
 (RA/FAO 14.12.2012)
+
+modif. en
+bloc le 25.03.2015
+
+(RA/FAO 31.03.2015)
+
+ev le 01.03.2015
+
+(RA/FAO 31.03.2015)
+Actes liés
+
+Art.
+Annexe
+
+Alinéa(s)
+
+510.62.1-02
+
+En vigueur le
+
+modif. en
+bloc le 08.06.2016
+
+Etat
+Modification
+
+(RA/FAO 14.06.2016)
+
+historique
+
+ev le 01.09.2016
+
+(RA/FAO 14.06.2016)
+Actes liés
+
+Art.
+36
+
+Alinéa(s)
+1a
+
+36
+
+1b
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+Abrogation
+
+historique
 
 510.62.1
 
@@ -2828,98 +2989,50 @@ Comptage de la circulation routière - réseau
 régional et local
 Inventaire des voies de communication
 historiques de la Suisse - régionales et locales
-Autres biotopes d'importance régionale
-Autres biotopes d'importance locale
 
-RS 210 art. 949a al. 3; art. 970 al. 2
+RS 210 art. 949a al. 3, art. 970 al. 2
 RS 211.432.1 art. 26 al. 1 lit. a, art. 27
 
-Plan de base-MO-CH (mensuration officielle)
-Point fixes PFP2, PFA2, PFP3, PFA3
-(mensuration officielle)
-Couverture (mensuration officielle)
-Objets divers (mensuration officielle)
-Altimétrie (mensuration officielle)
-Nomenclature (mensuration officielle)
-Biens-fonds (mensuration officielle)
+[OFJ]
 
-Etat au : 1er janvier 2013
+DGF
 
+Canton
 RSV 211.61 art. 18
 
-[OFJ]
+RS 210 art. 949a al. 3, art. 970
+RSV 211.61 art. 18
+RS 211.432.1 art. 26 al. 1 lit. b, c, art. 98,
+101 ss
+RS 431.012.1 annexe
 
 [OFJ]
 
 [OFROU]
 
-SR
-
-RS 451 art. 5
-RS 451.1 art. 23 al. 1 lit. c
-RS 172.217.1 art. 10 al. 3 lit. a
-RS 451 art. 18b
-RS 451 art. 18b
+DGMR
 
 [OFROU]
 
 SIPAL
 
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 5
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 5
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 6
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 6
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 6
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 6
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 6
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 6
-
-A
-
-7
-
-B
-
-8
-
-RF
-
-A
-A
+Autres biotopes d'importance régionale
 
 RSV 450.11 art. 4a al. 1, 2
+
+[OFEV]
+
+DGE
+
+Autres biotopes d'importance locale
+
+RS 451 art. 18b
+
 RSV 450.11 art. 4a al. 1, 3
 
 [OFEV]
-[OFEV]
 
-RSV 450.11 art. 4a, 12, 19
-
-[OFEV]
-
-DGE
-Communes
-[DGE]
-DGE
-
-RSV 450.11 art. 4a, 12, 19
-
-[OFEV]
-
-DGE
-
-A
-A
-A
-A
+Communes [DGE]
 
 RSV 450.11 art. 4a, 12, 19
 
@@ -2933,8 +3046,19 @@ RSV 450.11 art. 4a, 12, 19
 
 DGE
 
-A
-A
+Etat au : 1 mars 2015
+
+RSV 450.11 art. 4a, 12, 19
+
+[OFEV]
+
+DGE
+
+RSV 450.11 art. 4a, 12, 19
+
+[OFEV]
+
+DGE
 
 RSV 510.62 (Lgéo-VD) art. 18
 
@@ -2986,22 +3110,27 @@ SG-DIRH/OIT
 
 Page 1
 
-Identificateur
+A
 
-RF
+7
 
-RS 210 art. 949a al. 3; art. 970
-RSV 211.61 art. 18
-RS 211.432.1 art. 26 al. 1 lit. b, c, art. 98,
-101 ss
-RS 431.012.1 annexe
+B
+
+8
+
+DGF
+
+RS 451 art. 5
+RS 451.1 art. 23 al. 1 lit. C
+RS 172.217.1 art. 10 al. 3 lit. a
+RS 451 art. 18b
 
 Inventaire cantonal des zones alluviales
 RS 451 art. 18a, 18b
 d'importance nationale et régionale et locale
 RS 451.31 art. 3
-RS 451 art. 18a, 18b
 Inventaire cantonal des hauts-marais et des
+RS 451 art. 18a, 18b
 marais de transition d'importance nationale et
 RS 451.31 art. 3
 régionale et locale
@@ -3011,25 +3140,48 @@ RS 451.31 art. 3
 Inventaire cantonal des sites de reproduction de RS 451 art. 18a, 18b
 batraciens d'importance nationale et régionale et RS 451.34 art. 5
 locale
-Plan du registre foncier (mensuration officielle)
+Plan du registre foncier (mensuration officielle) RS 510.62 art. 29 ss
+RS 211.432.2 art. 5
+Plan de base-MO-CH (mensuration officielle)
+RS 510.62 art. 29 ss
+RS 211.432.2 art. 5
+Point fixes PFP2, PFA2, PFP3, PFA3
+RS 510.62 art. 29 ss
+(mensuration officielle)
+RS 211.432.2 art. 6
+Couverture (mensuration officielle)
+RS 510.62 art. 29 ss
+RS 211.432.2 art. 6
+Objets divers (mensuration officielle)
+RS 510.62 art. 29 ss
+RS 211.432.2 art. 6
+Altimétrie (mensuration officielle)
+RS 510.62 art. 29 ss
+RS 211.432.2 art. 6
+Nomenclature (mensuration officielle)
+RS 510.62 art. 29 ss
+RS 211.432.2 art. 6
+Biens-fonds (mensuration officielle)
+RS 510.62 art. 29 ss
+RS 211.432.2 art. 6
 
-Canton
-
-Service de
-téléchargementment
-
-Confédération
+Identificateur
 
 Service compétent
 [Service spécialisé
 du Canton]
-(art. 7, al. 1, Lgéo-VD)
+(art. 7, al. 1-2, Lgéo-VD)
 
-Cadastre RDPPF
+Service de
+téléchargement
+
+Confédération
 
 Service spécialisé
 de la Confédération
 (art. 8, al. 1, LGéo)
+
+Cadastre RDPPF
 
 Designation
 
@@ -3044,50 +3196,81 @@ Annexe 1 - RLgéo-VD
 
 Etat de Vaud - Catalogue des géodonnées de base relevant du droit fédéral
 
-•
-•
-•
-•
-•
-•
-•
-•
-
-A
-A
-A
-A
-A
-A
-A
 A
 
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
 •
 
 14
+
+A
+
+•
+
 17
+
+A
+
 23A
+
+A
+
+•
+•
+•
+
+A
+
+•
+
+27
+
+A
+
+•
+
+28
+
+A
+
+•
+
+29
+
+A
+
+•
+•
+•
+•
+•
+•
+•
+•
+
+51
+
+A
+
+•
+•
+•
+•
+•
+•
+•
+•
+
+A
+A
+A
+A
+A
+A
+A
+
 23B
 26
-27
-28
-29
-51
+
 52
 54
 55
@@ -3096,7 +3279,7 @@ A
 58
 59
 
-Version 1.0
+Version 1.1
 
 Adresses de bâtiments (mensuration officielle)
 
@@ -3124,46 +3307,11 @@ RS 172.217.1 art. 10 al. 3 lit. a
 Réseaux des voies cyclables (communaux)
 RS 700 art. 3 al. 3 lit. c, art. 6 al. 3
 RS 172.217.1 art. 10 al. 3 lit. a
-Surfaces d'assolement selon le plan sectoriel
-RS 700 art. 6 al. 2 lit. a
-(SA)
+Surfaces d'assolement selon le plan sectoriel SA RS 700 art. 6 al. 2 lit. A
 RS 700.1 art. 26 ss, art. 28 al. 2
 Plans directeurs des cantons
 RS 700 art. 6 ss
 RS 700.1 art. 4 ss
-Plans d'affectation (cantonaux)
-
-Plans d'affectation (communaux)
-
-Etat de l'équipement
-
-RS 700 art. 14, 26
-
-RS 700 art. 14, 26
-
-Zones réservées cantonales
-
-RS 700 art. 19
-RS 700.1 art. 31 ss
-RS 700 art. 27
-
-Zones réservées communales
-
-RS 700 art. 27
-
-Chemins pour piétons et de randonnée pédestre RS 704 art. 4, 16
-(cantonaux)
-Chemins pour piétons et de randonnée pédestre RS 704 art. 4, 16
-(communaux)
-Protection et sécurité en cas de crues (autres
-relevés)
-
-Etat au : 1er janvier 2013
-
-RS 721.100 art. 14
-RS 721.100.1 art. 27
-
-RSV 510.62 (Lgéo-VD) art. 18
 
 [D+M]
 
@@ -3173,7 +3321,7 @@ RSV 510.62 (Lgéo-VD) art. 18
 
 [D+M]
 
-SG-DIRH/OIT
+SG-DIRH/OIT [DGE]
 
 RSV 510.62 (Lgéo-VD) art. 18
 RSV 175.11 art. 104 ss
@@ -3193,108 +3341,160 @@ RSV 510.62 (Lgéo-VD) art. 18
 
 SG-DIRH/OIT
 
+Plans d'affectation (cantonaux)
+
+Plans d'affectation (communaux)
+
+Etat de l'équipement
+
+RS 700 art. 14, 26
+
+RS 700 art. 14, 26
+
+Zones réservées cantonales
+
+RS 700 art. 19
+RS 700.1 art. 31ss
+RS 700 art. 27
+
+Zones réservées communales
+
+RS 700 art. 27
+
+Chemins pour piétons et de randonnée pédestre RS 704 art. 4, 16
+(cantonaux)
+Chemins pour piétons et de randonnée pédestre RS 704 art. 4, 16
+(communaux)
+Protection et sécurité en cas de crues (autres
+RS 721.100 art. 14
+relevés)
+RS 721.100.1 art. 27
+
+Etat au : 1 mars 2015
+
+Canton
+
 RSV 721.31 art. 1, 3, 17a
 RSV 721.31.1 art. 11-17
 RSV 725.01 art. 5
 
 [OFEV]
 
+Communes [SCAV]
+
+[OFROU]
+
+DGMR
+
 RSV 725.01 art. 6
 
 [OFROU]
 
-[OFROU]
+Communes [DGMR]
 
 RSV 700.11 art. 27
+
 [ARE]
-RSV 700.11.1 art. 7
+
+SDT
+
 RSV 700.11 art. 25-28, 29, 30-32, 33- [ARE]
 34
 RSV 700.11.1 art. 5, 7a-10
 RSV 700.11 art. 44 al. 1 lit. d, art. 47, [ARE]
 73 ss
 RSV 700.11.1 art. 11, 12, 14, 15, 17
-RSV 700.11 art. 44 al. 1 lit. a, b, art. [ARE]
+
+SDT
+
+RSV 700.11 art. 44 al. 1 lit. a, b, art.
 47, 48 ss, 56 ss
 RSV 700.11.1 art. 11, 12, 14, 15
 RSV 700.11 art. 49 al. 3
-[ARE]
 RSV 700.11.1 art. 11a
 RSV 700.11 art. 46
-[ARE]
 RSV 700.11.1 art. 18
 RSV 700.11 art. 46
-[ARE]
 RSV 700.11.1 art. 18
 RSV 725.01 art. 5
-[OFROU]
 
-A
-A
-A
-A
-A
+Communes [SDT]
 
-Communes
-[SCAV]
-SR
+[ARE]
 
 •
-•
-•
-•
-•
 
-C
-A
-
-Communes
-[SR]
-SDT
-
-A
 A
 
 60
+
+A
+
+•
+•
+•
+•
+
+A
+
+•
+
+64
+
+A
+A
+
+C
+A
+A
+A
+
 61
 62
 63
-64
+
 66
 
 •
 •
 •
 
+A
+
 67A
 67B
 68
+69
 
 SDT
-A
+
+[ARE]
+
+Communes [SDT]
+
+[ARE]
+
 SDT
 
-Communes
-[SDT]
-Communes
-[SDT]
-SDT
-Communes
-[SDT]
-SM
+[ARE]
+
+Communes [SDT]
+
+[OFROU]
+
+DGMR
 
 RSV 725.01 art. 6
 
 [OFROU]
 
-Communes
-[SM]
+Communes [DGMR]
 
 RSV 721.01 art. 2a, 2g
 
 [OFEV]
 
-DSE
+DGE
 
 Page 2
 
@@ -3302,21 +3502,20 @@ Page 2
 •
 •
 •
-•
 
 Identificateur
 
-Canton
-
-Service de
-téléchargementment
+RSV 510.62 (Lgéo-VD) art. 18
 
 Confédération
+
+Service de
+téléchargement
 
 Service compétent
 [Service spécialisé
 du Canton]
-(art. 7, al. 1, Lgéo-VD)
+(art. 7, al. 1-2, Lgéo-VD)
 
 Cadastre RDPPF
 
@@ -3337,8 +3536,6 @@ Annexe 1 - RLgéo-VD
 
 Etat de Vaud - Catalogue des géodonnées de base relevant du droit fédéral
 
-69
-
 •
 
 A
@@ -3352,82 +3549,41 @@ A
 A
 
 •
-•
-•
-•
-•
-•
 
 73B
 
 A
+
+•
+•
+•
+•
+•
+
+74
+
 A
 A
 A
 A
 A
 
-74
 76A
 76B
 79A
 79B
 81
 
-Version 1.0
+Version 1.1
 
-RS 747.201 art. 3
-RS 814.01 art. 10
-RS 814.012 art. 16
-Installations d'élimination des déchets
-RS 814.01 art. 31
-RS 814.600 art. 17, 18
-Inventaire des décharges contrôlées
-RS 814.01 art. 31
-RS 814.600 art. 23
-Cadastre des sites pollués
-RS 814.01 art. 32c
-RS 814.680 art. 5
-Relevés cantonaux de la pollution
-RS 814.01 art. 44
-atmosphérique (réseaux de mesure)
-RS 814.318.142.1 art. 27
-Résultats de la surveillance par les cantons des RS 814.12 art. 4
-atteintes portées aux sols
-RS 814.01 art. 44
-Planification régionale de l'évacuation des eaux RS 814.20 art. 7
-(PREE)
-RS 814.201 art. 4
-Planification communale/générale de
-RS 814.20 art. 7
-l'évacuation des eaux (PCEE/PGEE)
-RS 814.201 art. 5
-Secteurs de protection des eaux
-RS 814.20 art. 19
-RS 814.201 art. 29, 30, annexe 4
-Zones de protection des eaux souterraines
-RS 814.20 art. 20
-RS 814.201 art. 29, 30, annexe 4
-Périmètres de protection des eaux souterraines RS 814.20 art. 21
-RS 814.201 art. 29, 30, annexe 4
-Qualité de l'eau (autres relevés)
-RS 814.20 art. 58
-Conditions hydrologiques (autres relevés)
-Approvisionnement en eau potable (autres
-relevés)
-Inventaire des nappes souterraines et des
-installations servant à l'approvisionnement en
-eau
-Inventaire des prélèvements d'eau existants
-
-RS 814.20 art. 58
-RS 721.100 art. 14
-RS 814.20 art. 58
-
-[OFT]
-[OFEV]
+Restrictions pour la navigation intérieure
 
 DGE
+
+RSV 814.01.1 art. 8 al. 1
+
+[OFEV]
+
 DGE
 
 RSV 814.11 art. 4 al. 3
@@ -3466,15 +3622,16 @@ RSV 814.31 art. 21, 22a
 
 DGE
 
-RSV 814.31 art. 21, 24, 25, 30, 31
+RSV 814.31 art. 21, 24, 25, 30, 31 ,
 RSV 814.31.1 art. 18 ss
 RSV 814.31 art. 62
 
 [OFEV]
+
+Communes [DGE]
+
 [OFEV]
 
-Communes
-[DGE]
 DGE
 
 RSV 814.31 art. 63
@@ -3493,25 +3650,80 @@ RSV 721.31 art. 2
 
 [OFEV]
 
-Communes
-[DGE]
+Communes [DGE]
+
+[OFEV]
+
 DGE
 
 [OFEV]
+
+Communes [SCAV]
+
+[OFEV]
+
+DGE
+
+RS 747.201 art. 3
+
+Cadastre des risques (relevés des cantons)
+
+RS 814.01 art. 10
+RS 814.012 art. 16
+Installations d'élimination des déchets
+RS 814.01 art. 31
+RS 814.600 art. 17, 18
+Inventaire des décharges contrôlées
+RS 814.01 art. 31
+RS 814.600 art. 23
+Cadastre des sites pollués
+RS 814.01 art. 32c
+RS 814.680 art. 5
+Relevés cantonaux de la pollution
+RS 814.01 art. 44
+atmosphérique (réseaux de mesure)
+RS 814.318.142.1 art. 27
+Résultats de la surveillance par les cantons des RS 814.12 art. 4
+atteintes portées aux sols
+RS 814.01 art. 44
+Planification régionale de l'évacuation des eaux RS 814.20 art. 7
+PREE
+RS 814.201 art. 4
+Planification communale de l'évacuation des
+RS 814.20 art. 7
+eaux PCEE (PGEE)
+RS 814.201 art. 5
+Secteurs de protection des eaux
+RS 814.20 art. 19
+RS 814.201 art. 29, 30, annexe 4
+Zones de protection des eaux souterraines
+RS 814.20 art. 20
+RS 814.201 art. 29, 30, annexe 4
+Périmètres de protection des eaux souterraines RS 814.20 art. 21
+RS 814.201 art. 29, 30, annexe 4
+Qualité de l'eau (autres relevés)
+RS 814.20 art. 58
+Conditions hydrologiques (autres relevés)
+Approvisionnement en eau potable (autres
+relevés)
+Inventaire des nappes souterraines et des
+installations servant à l'approvisionnement en
+eau
+Inventaire des prélèvements d'eau existants
+
+RS 814.20 art. 58
+RS 721.100 art. 14
+RS 814.20 art. 58
+
 RSV 721.31 art. 1, 3, 7a
 
 RS 814.20 art. 58
 
-[OFEV]
-[OFEV]
-
 A
 
 •
 
-100
-
-C
+B
 A
 A
 
@@ -3519,10 +3731,6 @@ A
 
 A
 A
-
-Communes
-[SCAV]
-DGE
 
 RS 721.80 art. 29a
 RS 814.20 art. 82
@@ -3530,6 +3738,8 @@ RS 814.201 art. 36, 40
 RS 814.201 art. 30
 
 [OFEV]
+
+113
 
 •
 •
@@ -3593,8 +3803,7 @@ RSV 700.11 art. 47 al. 1
 
 [OFEV]
 
-Communes
-[SDT]
+Communes [SDT]
 
 Page 3
 
@@ -3607,7 +3816,7 @@ A
 •
 •
 
-113
+100
 
 A
 
@@ -3621,27 +3830,23 @@ RS 814.01 art. 44
 Degré de sensibilité au bruit (dans les zones
 RS 814.41 art. 43
 d'affectation)
-
-Etat au : 1er janvier 2013
-
-RSV 814.01.1 art. 8 al. 1
-
-Identificateur
-
-Restrictions pour la navigation intérieure
-Cadastre des risques (relevés des cantons)
+Etat au : 1 mars 2015
 
 Canton
 
-Service de
-téléchargementment
+Identificateur
+
+[OFT]
 
 Confédération
+
+Service de
+téléchargement
 
 Service compétent
 [Service spécialisé
 du Canton]
-(art. 7, al. 1, Lgéo-VD)
+(art. 7, al. 1-2, Lgéo-VD)
 
 Cadastre RDPPF
 
@@ -3681,27 +3886,20 @@ A
 
 145
 
-Version 1.0
+Version 1.1
 
 Cadastre viticole
+Terrains en pente
+Surfaces agricoles cultivées
 
-Limites de la forêt (dans des zones à bâtir)
+Surveillance du territoire, organismes nuisibles
+Constatation de la nature forestière
 
 RS 910.1 art. 61, 63
 RS 916.140 art. 4
 RS 910.13 art. 36, 38, 39
-RS 910.1 art. 70
-RS 910.13 art. 7 al. 3 et 5, art. 37, 40 al.
-3, annexe 1.2
-RS 910.14 art. 3, 4, annexe 1 et 2
-RS 910.17
-RS 910.91 art. 6, 13, 14, 16, 24
-RS 910.133 art. 3, 5, 9, 14
-RS 916.20 art. 41
-RS 921.0 art. 10
-RS 921.01 art. 12
-RS 921.0 art. 13
 
+Limites de la forêt (dans des zones à bâtir)
 Distances par rapport à la forêt
 
 RS 921.0 art. 17
@@ -3712,44 +3910,16 @@ RS 921.0 art. 20 al. 4
 RS 921.01 art. 41
 RS 921.0 art. 20
 RS 921.01 art. 18 al. 2
-RS 921.0 art. 36
-RS 721.100 art. 6
-RS 921.01 art. 15 ss
-RS 721.100.1 art. 21, 27
-RS 921.0 art. 36
-RS 721.100 art. 6
-RS 921.01 art. 15 ss
-RS 721.100.1 art. 21, 27
-RS 921.0 art. 36
-RS 721.100 art. 6
-RS 921.01 art. 15 ss
-RS 721.100.1 art. 21, 27
-RS 921.0 art. 36
-RS 721.100 art. 6
-RS 921.01 art. 15 ss
-RS 721.100.1 art. 21, 27
-
-Terrains en pente et en forte pente
-Surfaces agricoles cultivées
-
-Surveillance du territoire, organismes nuisibles
-Constatation de la nature forestière
 
 Planification forestière (conditions de station,
 fonctions de la forêt)
-Cartes des dangers naturels
-processus hydrologiques
+Cartes des dangers naturels processus
+hydrologiques
 
-Cartes des dangers naturels
-autres processus gravitaires
+Cartes des dangers naturels autres
+processus gravitaires
 
-Cartes des dangers naturels
-cartes synoptiques
-
-Cadastre des dangers naturels
-processus hydrologiques
-
-Etat au : 1er janvier 2013
+Etat au : 1 mars 2015
 
 RSV 916.125 art. 3
 
@@ -3758,53 +3928,37 @@ RSV 916.125 art. 3
 SAGR
 
 [OFAG]
+
+SAGR
+
 [OFAG]
 
 SAGR
-SAGR
 
-RSV 916.131.1
-RSV 921.01 art. 3
-RSV 921.01.1 art. 7
-RSV 921.01 art. 4
-RSV 921.01.1 art. 8
-RSV 921.01 art. 5
-
-[OFAG]
 [OFEV]
 
-SAGR
 DGE
 
 [OFEV]
+
+Communes [SDT]
+
+[OFEV]
+
+Communes [SDT]
 
 RSV 921.01 art. 24-26
 
 [OFEV]
 
-Communes
-[SDT]
-Communes
-[SDT]
 DGE
 
-RSV 921.01 art. 22 al.1 lit. a, art. 23
+RSV 921.01 art. 22 al. 1 lit. a, art. 23 [OFEV]
 RSV 921.01.1 art. 27-29
-RSV 721.01 art. 2h
-
-[OFEV]
 
 DGE
 
 [OFEV]
-
-Communes
-[SG-DSE]
-
-[OFEV]
-
-RSV 921.01 art. 35
-RSV 921.01.1 art. 44-46
 
 [OFEV]
 
@@ -3819,17 +3973,6 @@ RSV 721.01 art. 2h
 
 Page 4
 
-Communes
-[SG-DSE]
-
-Communes
-[SG-DSE]
-
-Communes
-[SG-DSE]
-
-151
-
 A
 A
 
@@ -3838,23 +3981,67 @@ A
 
 Identificateur
 
+SAGR
+
+RSV 921.01 art. 3
+RSV 921.01.1 art. 7
+RSV 921.01 art. 4
+RSV 921.01.1 art. 8
+RSV 921.01 art. 5
+
+RS 921.0 art. 36
+RSV 721.01 art. 2h
+RS 721.100 art. 6
+RS 921.01 art. 15 ss
+RS 721.100.1 art. 21, 27
+RS 921.0 art. 36
+RSV 921.01 art. 35
+RS 721.100 art. 6 , RS 921.01 art. 15 ss RSV 921.01.1 art. 44-46
+RS 721.100.1 art. 21, 27
+
+Cartes des dangers naturels cartes synoptiques RS 921.0 art. 36
+RS 721.100 art. 6
+RS 921.01 art. 15 ss
+RS 721.100.1 art. 21, 27
+Cadastre des dangers naturels processus
+RS 921.0 art. 36
+hydrologiques
+RS 721.100 art. 6
+RS 921.01 art. 15 ss
+RS 721.100.1 art. 21, 27
+
+[OFAG]
+
 Canton
 
-Service de
-téléchargementment
-
-Confédération
+RS 910.1 art. 70
+RS 910.13 art. 7 al. 3 et 5, art. 37, 40 al.
+3, annexe 1.2
+RS 910.14 art. 3, 4, annexe 1 et 2
+RS 910.17
+RS 910.91 art. 6, 13, 14, 16, 24
+RS 910.133 art. 3, 5, 9, 14
+RS 916.20 art. 41
+RSV 916.131.1
+RS 921.0 art. 10
+RS 921.01 art. 12
+RS 921.0 art. 13
 
 Service compétent
 [Service spécialisé
 du Canton]
-(art. 7, al. 1, Lgéo-VD)
+(art. 7, al. 1-2, Lgéo-VD)
 
-Cadastre RDPPF
+Service de
+téléchargement
+
+Confédération
 
 Service spécialisé
 de la Confédération
 (art. 8, al. 1, LGéo)
+
+Cadastre RDPPF
 
 Designation
 
@@ -3869,6 +4056,8 @@ Annexe 1 - RLgéo-VD
 
 Etat de Vaud - Catalogue des géodonnées de base relevant du droit fédéral
 
+151
+
 •
 
 152
@@ -3877,29 +4066,34 @@ A
 
 153
 
-C
+A
 
 154
 
 A
 
 156
-
-A
-A
-A
-A
-
-•
-•
-•
-•
-
 157
-159
-160
+
+A
+
+•
+•
+•
+
+A
+
+•
+
 161
 
+A
+A
+
+159
+160
+
+Communes [DGE]
 A
 
 166A
@@ -3916,70 +4110,120 @@ A
 
 167A
 
-Version 1.0
+Communes [DGE]
 
-Cadastre des dangers naturels
-autres processus gravitaires
+Communes [DGE]
+
+Communes [DGE]
+
+Version 1.1
+
+Cadastre des dangers naturels autres
+processus gravitaires
+
+[OFEV]
+
+Communes [DGE]
+
+[OFEV]
+
+DGE
+
+[OFEV]
+
+DGE
+
+[OFEV]
+
+DGE
+
+[OFSP]
+
+IRA
+
+[ElCom]
+
+DGE
+
+[OFROU]
+
+DGMR
+
+Canton
 
 Districts francs cantonaux
-Réserves d'oiseaux cantonales
-Zones de protection pour la pêche
-Banque de données du radon
-Sécurité de l'approvisionnement en électricité:
-Zones de desserte
 
 RS 921.0 art. 36
 RS 721.100 art. 6
 RS 921.01 art. 15 ss
 RS 721.100.1 art. 21, 27
 RS 922.0 art. 3, 11
+
+Réserves d'oiseaux cantonales
+
 RS 922.0 art. 11 al. 4
-RS 923.0 art. 4 al. 3
-RS 814.501 art. 118a
-RS 734.7 art. 5 al. 1
-
-RSV 921.01 art. 35
-RSV 921.01.1 art. 44-46
-
-[OFEV]
 
 RSV 922.03 art. 41
 RSV 922.03.3 art. 3
 RSV 922.03.3 art. 3 al. 2
+
+Zones de protection pour la pêche
+
+RS 923.0 art. 4 al. 3
+
 RSV 923.01 art. 29
 
-[OFEV]
+Banque de données du radon
 
-DGE
+RS 814.501 art. 118a
 
-[OFEV]
-[OFEV]
-[OFSP]
-[ElCom]
+A
 
-DGE
-DGE
-IRA
-DGE
+Sécurité de l'approvisionnement en électricité:
+RS 734.7 art. 5 al. 1
+Zones de desserte
+Itinéraires cantonaux pour convois exceptionnels RS 741.11 art. 78 ss
 
-[OFROU]
+RSV 730.11 art. 6 ss
 
-SR
+Défrichement et compensation du défrichement
+
+RS 921.0 art. 5, 7
+RS 921.01 art. 7, 8
+RS 451 art. 23e-23h
 
 RSV 921.01 art. 17-22
 RSV 921.01.1 art. 23-26
 RSV 451.15 art. 3, 11
+
+[OFEV]
+
+DGE
+
+[OFEV]
+
+DGE
+
+RS 520.31 art. 3
+
 RSV 524.11 art. 6
 
-[OFEV]
-
-DGE
-
-[OFEV]
 [OFPP]
 
-DGE
 SIPAL
+
+RS 451 art. 18a, 18b
+RS 451.37 art. 4
+RS 814.20 art. 36a
+RS 814.201 art. 41a, 41b
+RS 814.20 art. 38a
+RS 814.201 art. 41d
+RS 814.20 art. 83b
+RS 814.201 art. 41f, 42b
+RS 923.01 art. 9b
+RS 721.10 art. 3bis
+RS 721.102 art. 1, 21, 22
+RS 922.01 art. 4bis
 
 RSV 450.11 art. 4a, 12, 19
 
@@ -4003,47 +4247,22 @@ DGE
 
 DGE
 
-RSV 730.11 art. 6 ss
-
-Itinéraires cantonaux pour convois exceptionnels RS 741.11 art. 78 ss
-Défrichement et compensation du défrichement RS 921.0 art. 5, 7
-RS 921.01 art. 7, 8
 Parcs d'importance nationale
-RS 451 art. 23e-23h
 Inventaire cantonal des biens culturels
-RS 520.31 art. 3
 d'importance régionale et locale
 Inventaire cantonal des prairies et pâturages
-RS 451 art. 18a, 18b
-secs d'importance nationale, régionale et locale RS 451.37 art. 4
+secs d'importance nationale, régionale et locale
 Espace réservé aux eaux
-RS 814.20 art. 36a
-RS 814.201 art. 41a, 41b
 Planification de la revitalisation des eaux
-RS 814.20 art. 38a
-RS 814.201 art. 41d
-Planification et rapport de l'assainissement des RS 814.20 art. 83b
+Planification et rapport de l'assainissement des
 centrales hydroélectriques
-RS 814.201 art. 41f, 42b
-RS 923.01 art. 9b
 Barrages sous surveillance des cantons
-RS 721.10 art. 3bis
-RS 721.102 art. 1, 21, 22
-Zones de tranquilité pour la faune sauvage
-RS 922.01 art. 4bis
-(y compris réseau d'itinéraires)
+Zones de tranquilité pour la faune sauvage (y
+compris réseau d'itinéraires)
 
-Etat au : 1er janvier 2013
-
-Communes
-[SG-DSE]
+Etat au : 1 mars 2015
 
 A
-
-A
-A
-A
-B
 A
 A
 
@@ -4052,8 +4271,10 @@ A
 •
 •
 •
-•
-•
+
+B
+A
+A
 
 RSV 922.03 art. 7
 
@@ -4069,6 +4290,10 @@ DGE
 172
 174
 182
+
+•
+•
+
 183
 184
 
@@ -4093,29 +4318,22 @@ A
 •
 
 A
-A
-
-189
-190
-191
-192
-
-A
 [OFEN]
 
 Identificateur
 
-Canton
-
-Service de
-téléchargementment
+RSV 921.01 art. 35
+RSV 921.01.1 art. 44-46
 
 Confédération
+
+Service de
+téléchargement
 
 Service compétent
 [Service spécialisé
 du Canton]
-(art. 7, al. 1, Lgéo-VD)
+(art. 7, al. 1-2, Lgéo-VD)
 
 Cadastre RDPPF
 
@@ -4136,59 +4354,27 @@ Annexe 1 - RLgéo-VD
 
 Etat de Vaud - Catalogue des géodonnées de base relevant du droit fédéral
 
+A
+A
+
+189
+190
+191
+192
+
 •
 •
 
 194
 195
 
-Version 1.0
+Version 1.1
 
-Interdictions de périmètre
-Agglomérations
 Registre cantonal des bâtiments
-Cadastre géologique
-Données statistiques cantonales (publiques)
-Données statistiques cantonales (protégées)
-Inventaire des monuments naturels et des sites (IMNS)
-Plan de classement (Protection de la nature et des sites)
-Inventaire des monuments historiques et des antiquités
-Plan de classement (Protection de monuments historiques et des antiquités)
-Régions archéologiques
-Sites archéologiques
-Places de tir
-Cadastre de protection civile (données de base cantonales)
-Cadastre des ouvrages de protection civile
-Cadastre des sirènes
-Inventaire des biens culturels
-Hydrocarbures : Concessions d'exploitation
-Hydrocarbures : Permis d'exploration profonde
-Hydrocarbures : Permis de recherches en surface
-Plans directeurs communaux
-Plans directeurs localisés
-
-Etat au : 1er janvier 2013
-
-Page 1
+RSV 510.62 art. 5
 
 SG-DIRH/OIT
 
-Cadastre RDPPF
-
-Identificateur
-
-Districts
-
-RSV 101.01 art. 137
-RSV 132.15.1
-RSV 101.01 art. 158
-RSV 132.11
-RSV 132.15 art. 1 ss
-RSV 132.15.1
-RSV 125.93 art. 4
-RSV 125.15 art. 3, 4
-RSV 175.11 art. 128g ss
-RSV 510.62 art. 5
 RSV 211.65
 RSV 431.01
 RSV 431.01.1 art. 3, 4
@@ -4196,20 +4382,52 @@ RSV 431.01
 RSV 431.01.1 art. 3, 4
 RSV 450.11 art. 4a, 12 ss
 RSV 450.11.1 art. 27
+
+DGE
+
+Cadastre géologique
+Données statistiques cantonales (publiques)
+Données statistiques cantonales (protégées)
+Inventaire des monuments naturels et des sites (IMNS)
+
+STAT-VD
+STAT-VD
+
+Plan de classement (Protection de la nature et des sites)
+Inventaire des monuments historiques et des antiquités
+
 RSV 450.11 art. 20-22
 RSV 450.11 art. 49 ss
 RSV 450.11.1 art. 31
+
+DGE
+
 RSV 450.11 art. 52, 53
 RSV 450.11 art. 67
 RSV 450.11.1 art. 38
 RSV 450.11 art. 46
 RSV 450.11.1 art. 29
-RSV 503.11.1 art. 20-29
-RSV 520.11 art. 2 al. 3 lit. e
-RSV 520.21.1 art. 8 ss
-RSV 520.11 art. 4 al. 1 lit. b
-RSV 520.21.1 art. 8 ss
+
+SIPAL
+
+SIPAL
+
+Plan de classement (Protection de monuments historiques et des antiquités)
+Régions archéologiques
+Sites archéologiques
+
+SIPAL
+
+Places de tir
+Cadastre de protection civile (données de base cantonales)
+Cadastre des ouvrages de protection civile
+
+SSCM
+
 RSV 520.11.1 art. 14
+
+SSCM
+
 RSV 524.11 art. 6 al. 1 lit. c
 RSV 685.21 art. 2, 34
 RSV 685.21.1.1 art. 23-26
@@ -4217,84 +4435,48 @@ RSV 685.21 art. 2, 20, 23
 RSV 685.21.1.1 art. 8-22
 RSV 685.21 art. 2, 12, 14
 RSV 685.21.1 art. 1-7
-RSV 700.11 art. 35-38
-RSV 700.11.1 art. 5a, 7a-10
-RSV 700.11 art. 38a-38b
-RSV 700.11.1 art. 5b, 7a-10
+RSV 700.11 art. 44 al. 1 lit. d, art. 47, 73 ss
+RSV 700.11.1 art. 11, 12, 14, 15, 17
+RSV 700.11 art. 44 al. 1 lit. a, b, art. 47, 48 ss, 56 ss
+RSV 700.11.1 art. 11, 12, 14, 15
+RSV 700.11 art. 44, 45, 64 ss
+RSV 700.11.1 art. 16
 
-Service compétent
-[Service spécialisé
-du Canton]
-(art. 7, al. 1, Lgéo-VD)
-
-Service de
-téléchargementment
-
-Communes
-
-Base légale
-
-Géodonnée de
-référence
-
-Designation
-
-Niveau d'accès
-
-Annexe 2 - RLgéo-VD
-
-Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
-
-A
-
-•
-
-1-VD
-
-A
-
-•
-
-2-VD
-
-SG-DIRH/OIT
-
-POLCANT
-SECRI
-SG-DIRH/OIT
-SG-DSE
-SCRIS
-SCRIS
-DGE
-DGE
-SIPAL
-SIPAL
-SIPAL
-SIPAL
-SSCM
-SSCM
-Communes
-[SSCM]
-SSCM
 SERAC
-[DGE]
-[DGE]
+
+SSCM
+Communes [SSCM]
+
+Cadastre des sirènes
+Inventaire des biens culturels
+Hydrocarbures : Concessions d'exploitation
+Hydrocarbures : Permis d'exploration profonde
+Hydrocarbures : Permis de recherches en surface
+Plan d'affectation cantonal (extension du 73A)
+Plans d'affectation communaux (extension du 73B)
+Plans de quartier
+
+Etat au : 1er mars 2015
+
+Page 1
+
 DGE
-Communes
-[SDT]
-Communes
-[SDT]
+DGE
+DGE
+SDT
+Communes [SDT]
+Communes [SDT]
 
-A
+•
+•
+•
 
-3-VD
+Identificateur
 
-A
-B
-A
-
-4-VD
 5-VD
+
+A
+
 6-VD
 
 A
@@ -4304,8 +4486,6 @@ A
 B
 
 8-VD
-
-A
 
 •
 
@@ -4320,9 +4500,47 @@ A
 11-VD
 
 A
-A
 
 12-VD
+
+A
+
+SIPAL
+
+RSV 503.11.1 art. 20-29
+RSV 520.11 art. 2 al. 3 lit. E
+RSV 520.21.1 art. 8 ss
+RSV 520.11 art. 4 al. 1 lit. B
+RSV 520.21.1 art. 8 ss
+
+B
+
+A
+
+DGE
+
+Service de
+téléchargement
+
+Service compétent
+[Service spécialisé
+du Canton]
+(art. 7, al. 1-2, Lgéo-VD)
+
+Cadastre RDPPF
+
+Base légale
+
+Géodonnée de
+référence
+
+Designation
+
+Niveau d'accès
+
+Annexe 2 - RLgéo-VD
+
+Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
 
 •
 
@@ -4345,9 +4563,11 @@ A
 17-VD
 
 A
-A
 
 18-VD
+
+A
+
 19-VD
 
 A
@@ -4363,155 +4583,207 @@ B
 22-VD
 
 A
+A
+A
 
-23-VD
+•
+•
+•
+
+26-VD
+27-VD
+28-VD
+
+Version 1.1
+
+Plan de protection de Lavaux
+RSV 701.43 art. 2, 14, annexe
+
+SDT
+
+RSV 721.01 art. 2
+
+DGE
+
+RSV 721.01 art. 2g
+
+DGE
+
+RSV 721.03 art. 2
+
+DGE
+
+RSV 721.05.1 art. 1 ss
+
+DGE
+
+Cours d'eau
+
+•
+
+Concessions d'eau (eaux souterrains) cantonales
+Autorisations de pompage pour l'arrosage
+
+Etat au : 1er mars 2015
+
+Page 2
+
+Communes [DGMR]
+
+•
+•
+
+Communes [DGMR]
+DGMR
+DGE
+DGE
+DGE
+DGE
+DGE
+
+Identificateur
+
+B
+
+34-VD
 
 A
 
-24-VD
+35-VD
 
-Version 1.0
+A
+A
+A
+A
+A
+A
 
-RSV 700.11 art. 39-42
-RSV 700.11.1 art. 7a-10
-Plan d'affectation cantonal
-RSV 700.11 art. 44 al. 1 lit. d, art. 47, 73 ss
-(extension du 73A)
-RSV 700.11.1 art. 11, 12, 14, 15, 17
-Plans d'affectation communaux (extension du 73B)
-RSV 700.11 art. 44 al. 1 lit. a, b, art. 47, 48 ss, 56 ss
-RSV 700.11.1 art. 11, 12, 14, 15
-Plans de quartier
-RSV 700.11 art. 44, 45, 64 ss
-RSV 700.11.1 art. 16
-Plan de protection de Lavaux
-RSV 701.43 art. 2, 14, annexe
-Cours d'eau
-RSV 721.01 art. 2
-L'espace cours d'eau
-RSV 721.01 art. 2a, 2b, 3
+•
+•
+•
+•
+•
+•
+•
+•
+•
+
+36-VD
+37-VD
+38-VD
+39-VD
+40-VD
+41-VD
+42-VD
+44-VD
+45-VD
+
+B
+
+46-VD
+
+B
+
+48-VD
+
+B
+
+49-VD
+
+DGMR
+
+A
+
+DGMR
+
+A
+
+DGE
+
+A
+
+DGE
+
+30-VD
+32-VD
+
+A
+
+•
+•
+•
+
+29-VD
+
+B
+
+A
+
+DGMR
+DGMR
+
+•
+•
+
+A
+
+DGE
+DGMR
+
+A
+A
+
 Entretien des cours d'eau corrigés
-RSV 721.01 art. 2g
-Secteurs d'entretenien des corrections fluviales
-RSV 721.01.2 art. 1 al. 2
-Concessions d'eau (eaux souterrains) cantonales
-RSV 721.03 art. 2
-Autorisations de pompage pour l'arrosage
-RSV 721.05.1 art. 1 ss
-Entretien des corrections de la Glâne et du Fossé Neuf (cantons FR et VD) : secteurs, RSV 721.92 art. 1, 7 ss
+
+Entretien des corrections de la Glâne et du Fossé Neuf (cantons FR et VD) : secteurs,
+RSV 721.92 art. 1, 7 ss
 réseaux, périmètres
-Réseau des routes cantonales
 RSV 725.01 art. 5
+Réseau des routes cantonales
 RSV 725.01.2
-Réseaux des routes communales
 RSV 725.01 art. 6
+Réseaux des routes communales
 RSV 725.01.1 art. 2
 Plan sectoriel des routes cantonales
 RSV 725.01 art. 8
 Zones réservées des routes cantonales
 RSV 725.01 art. 9
-Zones réservées des routes communales
+Zones réservées des routes communales et cantonales en traversée de localité
 RSV 725.01 art. 9
 RSV 725.01 art. 9, 36
-Alignements des routes cantonales
+Limites des constructions des routes cantonales hors traversée de localité
 RSV 725.01.1 art. 6
-Cadastre des rejets de chaleur importants et des possibilités de valorisation, des sites RSV 730.01 art. 20
-potentiels de géothermie, des possibilités hydrauliques et des sites adaptés à l'énergie
-éolienne
 RSV 730.01 art. 21
 Conduites de gaz (cantonales)
 RSV 746.03.5
-Inventaire des zones potentiellement intéressantes pour l'installation de chauffages à RSV 730.01 art. 26
+Inventaire des zones potentiellement intéressantes pour l'installation de chauffages à
+RSV 730.01 art. 26
 distance
-Plans directeurs régionaux
-
-Pompes à chaleur (autorisations)
-Zones de desserte (approvisionnement en électricité)
-Concessions d'eau (eaux superficielles) cantonales : force motrice
-Concessions d'eau (eaux superficielles) cantonales : usages divers
-Réseau des transports publics
-
-Etat au : 1er janvier 2013
-
 RSV 730.01.1 art. 17
+Pompes à chaleur (autorisations)
 RSV 730.05.1
-RSV 730.11 art. 11
 RSV 731.01 art. 1-4, 5 ss
+Concessions d'eau (eaux superficielles) cantonales : force motrice
 RSV 731.01.1 art. 13 ss
 RSV 731.01 art. 1-4, 24 ss
+Concessions d'eau (eaux superficielles) cantonales : usages divers
 RSV 731.01.1 art. 79 ss
+Réseau des transports publics
 RSV 740.21 art. 4
-
-Page 2
-
-Communes
-[SDT]
-SDT
-Communes
-[SDT]
-Communes
-[SDT]
-SDT
-DGE
-DGE
-DGE
-DGE
-DGE
-DGE
-DGE
-SR
-Communes
-[SR]
-SR
-SR
-Communes [SR]
-SR
-
-A
-
-•
-•
-•
-•
-
-•
-
-A
-A
-A
-A
-A
-A
-B
-A
-B
-A
-A
-
-•
-•
-
-A
-A
-
-•
-•
-•
-
-A
-A
-A
-A
-
-Identificateur
+Installations de transport par câbles et skilifts sans concession fédérale
+RSV 743.91 art. 2
+Postes de distribution d'essence
+RSV 814.01.1.1 art. 1, 2
+Contrôle des installations de chauffage à combustion
+RSV 814.05.1 art. 1 ss
 
 Service de
-téléchargementment
+téléchargement
 
 Service compétent
 [Service spécialisé
 du Canton]
-(art. 7, al. 1, Lgéo-VD)
+(art. 7, al. 1-2, Lgéo-VD)
 
 Cadastre RDPPF
 
@@ -4528,121 +4800,28 @@ Annexe 2 - RLgéo-VD
 
 Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
 
-25-VD
-
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-
-26-VD
-27-VD
-28-VD
-29-VD
-30-VD
-31-VD
-32-VD
-33-VD
-34-VD
-35-VD
-36-VD
-37-VD
-38-VD
-39-VD
-40-VD
-41-VD
-42-VD
-
-DGE
-A
-DGE
-DGE
-DGE
-DGE
-DGE
-DGE
-SM
-
-A
-A
-
-43-VD
-
-•
-•
-
-B
-A
-
-44-VD
-45-VD
-46-VD
-
-•
-
-47-VD
-
 B
 
-48-VD
-
-B
-
-49-VD
-
-A
-
+•
+•
 •
 
 50-VD
+52-VD
+53-VD
+54-VD
 
-Version 1.0
+Version 1.1
 
-Police de circulation routière : catégories des communes
-Installations de transport par câbles et skilifts sans concession fédérale
-Postes de distribution d'essence
-Contrôle des installations de chauffage à combustion
-Plan de gestion des déchets
+DGE
+
 Mesures agroécologiques
 Améliorations foncières : Remaniement parcellaire agricole
 Améliorations foncières : Remaniement parcellaire viticole
 Améliorations foncières : Remaniement parcellaire forestier
 Améliorations foncières : Remaniement en corrélation avec de grands travaux
 Améliorations foncières : Remaniement parcellaire soumis à péréquation réelle
-Régions desservies par les commissaires régionaux (agriculture)
-Régions viticoles (Divisions et subdivisions du vignoble)
-Registre cantonal des vignes
-Réserves de chasse et de protection de la faune
-Réserves de pêches
-Mines (inventaire, concessions)
-Recherches et découvertes de mines (autorisations)
-Plan directeur des carrières
-Plans d'extraction (carrières)
-Terrains de camping et de caravaning
-District francs de l'exercice de la prostitution
-Réclames
-Services de défense contre l'incendie et de secours (SDIS) : postes et rayons
-Réseaux d'eau d'extinction, hydrantes, réserves incendie et réservoirs
-Cartes indicatives des dangers naturels - processus hydrologique
-Etat au : 1er janvier 2013
 
-RSV 741.01 art. 10, 11
-RSV 741.21.1
-RSV 743.91 art. 2
-RSV 814.01.1.1 art. 1, 2
-RSV 814.05.1 art. 1 ss
-RSV 814.11 art. 4 al. 3
-RSV 814.11.1 art. 8, 10, 11
 RSV 910.21.1
 RSV 913.11 art. 1, 27 al. 1, art. 53, 55-73
 RSV 913.11.1 art. 14-20
@@ -4654,11 +4833,43 @@ RSV 913.11 art. 1, 27 al. 1, art. 53, 94-98
 RSV 913.11.1 art. 14-20
 RSV 913.11 art. 1, 27 al. 1, art. 53, 98b-98d
 RSV 913.11.1 art. 14-20
-RSV 910.03.1 art. 34
-RSV 916.125 art. 28
-RSV 916.125.2 art. 1-12
-RSV 916.125.1 art. 1-3
+
+SAGR
+SDT
+SDT
+SDT
+SDT
+SDT
+
+Régions desservies par les commissaires régionaux (agriculture)
+Régions viticoles (Divisions et subdivisions du vignoble)
+
+SAGR
+
+Plans d'extraction (carrières)
+Terrains de camping et de caravaning
+Services de défense contre l'incendie et de secours (SDIS) : postes et rayons
+
+B
+A
+A
+A
+A
+A
+A
+
+Cadastre RDPPF
+
+SAGR
+
+A
+
 RSV 922.03 art. 26
+
+DGE
+
+A
+
 RSV 923.01 art. 12, 13
 RSV 931.11 art. 5, 17 ss
 RSV 931.11.1 art. 4 ss
@@ -4670,121 +4881,23 @@ RSV 931.15 art. 6-14
 RSV 931.15.1 art. 8-17
 RSV 935.61 art. 1 ss, art. 28 ss
 RSV 935.61.1
-RSV 943.05 art. 2, 6, 7
-RSV 943.05.1 art. 4
-RSV 943.11 art. 3, 23
 RSV 963.15 art. 2
 RSV 963.15.1 art. 3
-RSV 963.15.1 art. 7-14
-RSV 721.01 art. 2h
-Page 3
 
-SR
-
-A
-
-SM
-DGE
-DGE
 DGE
 
-A
-A
-B
-
-SAGR
-SDT
-
-B
-
-SDT
-SDT
-SDT
-SDT
-
-A
-
-A
-A
-A
-A
-A
-
-SAGR
-SAGR
-
-A
-
-SAGR
-DGE
-DGE
-DGE
-
-A
-A
 A
 
 DGE
 DGE
 DGE
-SELT
-Communes
-[POLCANT]
-Communes
-[SR]
+DGE
+DGMR
 ECA
-Communes [ECA]
-DGE
+
+Réseaux d'eau d'extinction et réserves incendie locales
 
 A
-
-Identificateur
-
-Service de
-téléchargementment
-
-Service compétent
-[Service spécialisé
-du Canton]
-(art. 7, al. 1, Lgéo-VD)
-
-Cadastre RDPPF
-
-Base légale
-
-Géodonnée de
-référence
-
-Designation
-
-Niveau d'accès
-
-Annexe 2 - RLgéo-VD
-
-Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
-
-51-VD
-
-•
-•
-•
-
-52-VD
-53-VD
-54-VD
-55-VD
-56-VD
-
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
 
 57-VD
 58-VD
@@ -4797,10 +4910,6 @@ Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
 65-VD
 66-VD
 
-A
-
-67-VD
-
 B
 
 68-VD
@@ -4812,79 +4921,88 @@ A
 B
 A
 A
-
-70-VD
-
-•
-•
-
 B
-A
-A
+
+RSV 721.01 art. 2h
+
+DGE
+
 A
 
-69-VD
+RSV 921.01.1 art. 44-45
 
-71-VD
-72-VD
-73-VD
+DGE
+
+A
+
+Page 3
 
 •
 •
 •
+•
+•
+•
+•
+•
+•
+•
 
-74-VD
-75-VD
-76-VD
-Version 1.0
+67-VD
+
+Communes [ECA]
 
 Cartes indicatives des dangers naturels - autres processus gravitaires
-Cadastre des ouvrages de protection - processus hydrologiques
-Cadastre des ouvrages de protection - autres processus gravitaires
-Alignement des routes communales
-Forêts protectrices
-Secteurs de faune
-Inventaire des géotopes
-Inventaire des liaisons et territoires d'intérêt biologique (réseau écologique cantonal)
-Inventaire des plantes invasives
 
-Etat au : 1er janvier 2013
+56-VD
 
-RSV 921.01.1 art. 44-45
-RSV 721.01 art. 2h
-RSV 921.01.1 art. 44-45
-RSV 725.01 art. 9, 36
-RSV 725.01.1 art. 6
-RSV 921.01 art. 38
-RSV 922.03.1 art. 11
-RSV 450.11 art. 12 al. 1bis
-RSV 450.11 art. 12 al. 1bis
-RSV 450.11 art. 12 al. 1bis
+A
 
-Page 4
+RSV 963.15.1 art. 8-14
+Cartes indicatives des dangers naturels - processus hydrologiques
 
-DGE
-DGE
-DGE
-Communes
-[SR]
-DGE
-DGE
-DGE
-DGE
-DGE
+Etat au : 1er mars 2015
+
+55-VD
+
+RSV 916.125.1 art. 1-3
+
+Réserves de pêches
+
+Plan directeur des carrières
+
+•
+
+SAGR
+
+Réserves de chasse et de protection de la faune
+
+Recherches et découvertes de mines (autorisations)
+
+A
+
+RSV 910.03.1 art. 34
+RSV 916.125 art. 28
+RSV 916.125.2 art. 1-12
+
+Registre cantonal des vignes
+
+Mines (inventaire, concessions)
 
 Identificateur
 
-Service de
-téléchargementment
+RSV 814.11 art. 4 al. 3
+RSV 814.11.1 art. 8, 10, 11
 
 Service compétent
 [Service spécialisé
 du Canton]
-(art. 7, al. 1, Lgéo-VD)
+(art. 7, al. 1-2, Lgéo-VD)
 
-Cadastre RDPPF
+Service de
+téléchargement
+
+Plan de gestion des déchets
 
 Base légale
 
@@ -4899,15 +5017,27 @@ Annexe 2 - RLgéo-VD
 
 Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
 
-A
-A
-A
+69-VD
+70-VD
 
 •
+•
+•
+•
+•
 
+71-VD
+74-VD
+75-VD
+76-VD
 77-VD
-78-VD
-79-VD
+
+Version 1.1
+
+Service de
+téléchargement
+
+•
 
 A
 
@@ -4917,19 +5047,154 @@ A
 •
 •
 •
+•
+•
+•
+•
+•
+•
+•
+•
+
+RSV 725.01 art. 9, 36
+RSV 725.01.1 art. 6
+
+Communes [DGMR]
+
+RSV 921.01 art. 38
+
+DGE
+
+A
+
+RSV 922.03.1 art. 11
+
+DGE
+
+A
+
+RSV 450.11 art. 12 al. 1bis
+
+DGE
+
+A
+
+RSV 450.11 art. 12 al. 1bis
+
+DGE
+
+A
+
+RSV 450.11 art. 12 al. 1bis
+
+DGE
+
+A
+
+RSV 963.15.1 art. 8-14
+
+Communes [ECA]
+
+A
+
+RSV 730.01 art. 20
+
+DGE
+
+A
+
+RSV 730.01 art. 20
+
+DGE
+
+A
+
+RSV 730.01 art. 20
+
+DGE
+
+A
+
+RSV 730.01 art. 20
+
+DGE
+
+A
+
+RSV 730.01 art. 20
+
+DGE
+
+A
+
+RSV 730.01 art. 20
+
+DGE
+
+A
+
+RSV 814.20 art. 58
+
+DGE
+
+A
+
+Secteurs de faune
+Inventaire des géotopes
+Réseau Écologique Cantonal (REC)
+Inventaire des plantes invasives
+Bornes hydrantes
+Cadastre des rejets de chaleur
+Cadastre de géothermie profonde
+Cadastre de géothermie basse température
+Cadastre des zones potentielles aux réseaux thermiques
+Cadastre des ressources hydroélectriques
+Cadastre des sites adaptés à l'énergie éolienne
+Bathymétrie
+
+Etat au : 1er mars 2015
+
+Niveau d'accès
+
+Service compétent
+[Service spécialisé
+du Canton]
+(art. 7, al. 1-2, Lgéo-VD)
+
+Cadastre RDPPF
+
+Limites des constructions des routes communales et des routes cantonales en
+traversée de localité
+Forêts protectrices
+
+Base légale
+
+Géodonnée de
+référence
+
+Designation
+
+Page 4
+
+Identificateur
+
+Annexe 2 - RLgéo-VD
+
+Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
 
 80-VD
-
-A
-A
-A
-A
-A
-
 81-VD
 82-VD
 83-VD
 84-VD
 85-VD
+86-VD
+87-VD
+88-VD
+89-VD
+90-VD
+91-VD
+92-VD
+93-VD
 
-Version 1.0
+Version 1.1
