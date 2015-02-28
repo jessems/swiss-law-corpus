@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordinanza del 17 febbraio 2010 sull'organizzazione del Dipartimento federale delle finanze (Org-DFF)"
 short: "Org-DFF"
 lang: "it"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20141001-it-pdf-a.pdf"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20150301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20150301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle finanze
 172.215.1
 
 (Org-DFF)
-del 17 febbraio 2010 (Stato 1° ottobre 2014)
+del 17 febbraio 2010 (Stato 1° marzo 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge federale
@@ -52,7 +52,8 @@ finanze della Confederazione:
 b.
 
 imposte:
-1. conformare il regime fiscale in modo da renderlo compatibile con le esigenze sociali, economiche e ambientali, rispettando in particolare i
+1. conformare il regime fiscale in modo da renderlo compatibile con le
+esigenze sociali, economiche e ambientali, rispettando in particolare i
 principi della competitività, della giustizia, dell’universalità, dell’uguaglianza, della semplicità e dell’imposizione secondo la capacità economica,
 
 RU 2010 635
@@ -85,7 +86,8 @@ merci per quanto possibile efficiente;
 
 e.
 
-alcol: conformare il controllo del mercato dell’alcol in modo tale che gli obiettivi fiscali e di politica sanitaria possano essere applicati in maniera efficace ed economica;
+alcol: conformare il controllo del mercato dell’alcol in modo tale che gli
+obiettivi fiscali e di politica sanitaria possano essere applicati in maniera efficace ed economica;
 
 f.
 
@@ -188,7 +190,8 @@ l’adempimento dei compiti loro affidati dalla legislazione federale.
 
 Capitolo 2:
 Unità amministrative dell’Amministrazione federale centrale
-Sezione 1: Segreteria generale e delegato federale al plurilinguismo7
+Sezione 1: Segreteria generale, delegato federale al plurilinguismo
+e vigilanza interna7
 Art. 5
 
 Segreteria generale8
@@ -205,8 +208,8 @@ adempie i seguenti compiti principali:
 RS 956.1
 RS 170.32
 RS 172.021
-Nuovo testo giusta il n. II 2 dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014
-(RU 2014 2987).
+Nuovo testo giusta il n. I dell’O del 18 feb. 2015, in vigore dal 1° mar. 2015
+(RU 2015 615).
 Nuovo testo giusta il n. II 2 dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014
 (RU 2014 2987).
 
@@ -250,15 +253,14 @@ Delegato federale al plurilinguismo
 2 Svolge i compiti che gli sono assegnati dall’ordinanza del 4 giugno 201014 sulle
 lingue.
 
-Sezione 2:
-Segreteria di Stato per le questioni finanziarie internazionali
-Art. 7
+Art. 6a15
 
-Obiettivi e funzioni
+Vigilanza interna
 
-1 La SFI persegue i seguenti obiettivi:
+1 Su mandato del capo del Dipartimento e conformemente alle sue direttive, la
 
-a.
+vigilanza interna svolge verifiche sull’attività amministrativa nel DFF.
+2 A livello amministrativo è aggregata alla SG.
 
 9
 10
@@ -266,11 +268,10 @@ a.
 12
 13
 14
+15
 
 4
 
-essa difende in particolare in collaborazione con il DFAE, il DEFR (economia esterna), la BNS e la FINMA nei confronti dell’estero gli interessi della
-Svizzera per quanto riguarda le questioni finanziarie, fiscali e monetarie internazionali;
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
 (RU 2011 3787).
 Introdotta dal n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
@@ -281,12 +282,26 @@ nell’Amministrazione federale, in vigore dal 1° gen. 2012 (RU 2011 6093).
 Nuovo testo giusta il n. II 2 dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014
 (RU 2014 2987).
 RS 411.11
+Introdotto dal n. I dell’O del 18 feb. 2015, in vigore dal 1° mar. 2015 (RU 2015 615).
 
 Organizzazione del DFF. O
 
 172.215.1
 
-b.15 promuove la competitività internazionale e l’integrità della piazza finanziaria svizzera nonché l’accesso a mercati finanziari esteri e la stabilità del settore finanziario svizzero e contribuisce, tenendo conto del consenso internazionale, a migliorare i fattori di localizzazione fiscali.
+Sezione 2:
+Segreteria di Stato per le questioni finanziarie internazionali
+Art. 7
+
+Obiettivi e funzioni
+
+1 La SFI persegue i seguenti obiettivi:
+
+a.
+
+essa difende in particolare in collaborazione con il DFAE, il DEFR (economia esterna), la BNS e la FINMA nei confronti dell’estero gli interessi della
+Svizzera per quanto riguarda le questioni finanziarie, fiscali e monetarie internazionali;
+
+b.16 promuove la competitività internazionale e l’integrità della piazza finanziaria svizzera nonché l’accesso a mercati finanziari esteri e la stabilità del settore finanziario svizzero e contribuisce, tenendo conto del consenso internazionale, a migliorare i fattori di localizzazione fiscali.
 2 Per raggiungere i suoi obiettivi, la SFI svolge le seguenti funzioni:
 
 a.
@@ -296,10 +311,10 @@ strategica in questioni finanziare, fiscali e monetarie internazionali, nonché
 in questioni doganali internazionali per quanto non siano oggetto di questioni di politica economica estera di competenza della Segreteria di Stato
 dell’economia (SECO);
 
-b.16 elabora le basi delle questioni finanziare, fiscali e monetarie internazionali,
+b.17 elabora le basi delle questioni finanziare, fiscali e monetarie internazionali,
 della politica dei mercati finanziari e della regolamentazione internazionale
 dei mercati finanziari;
-c.17 elabora atti normativi in ambito di questioni finanziarie, fiscali e monetarie
+c.18 elabora atti normativi in ambito di questioni finanziarie, fiscali e monetarie
 internazionali e di assistenza amministrativa in materia fiscale;
 d.
 
@@ -315,18 +330,12 @@ f.
 
 rappresenta la Svizzera presso organizzazioni internazionali e in organi specializzati che si occupano di questioni finanziare, fiscali e monetarie internazionali;
 
-g.18 cura le relazioni della Confederazione con la BNS in materia di cooperazione monetaria internazionale e di stabilità dei mercati finanziari nonché
-con la FINMA in ambito di politica dei mercati finanziari e di regolamentazione internazionale dei mercati finanziari;
-h.19 cura i contatti con le associazioni di categoria e con le autorità estere nel suo
-settore di competenza;
-i.20 informa sulle questioni finanziarie, fiscali e monetarie internazionali.
+g.19 cura le relazioni della Confederazione con la BNS in materia di cooperazione monetaria internazionale e di stabilità dei mercati finanziari nonché
 
-15
 16
 17
 18
 19
-20
 
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
 (RU 2011 3787).
@@ -336,15 +345,17 @@ Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 201
 (RU 2011 3787).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
 (RU 2011 3787).
-Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
-(RU 2011 3787).
-Introdotta dal n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
 
 5
 
 172.215.1
 
 Consiglio federale e Amministrazione federale
+
+con la FINMA in ambito di politica dei mercati finanziari e di regolamentazione internazionale dei mercati finanziari;
+h.20 cura i contatti con le associazioni di categoria e con le autorità estere nel suo
+settore di competenza;
+i.21 informa sulle questioni finanziarie, fiscali e monetarie internazionali.
 
 Sezione 3: Amministrazione federale delle finanze
 Art. 8
@@ -383,6 +394,7 @@ una posizione privilegiata nel mercato monetario e dei capitali;
 
 funzioni:
 
+20
 21
 
 6
@@ -402,11 +414,19 @@ c.
 rappresenta, dopo aver consultato la SFI e la SECO, la Svizzera presso organizzazioni internazionali e in organi specializzati che si occupano di questioni finanziare e monetarie, statistica finanziaria, gestione della tesoreria,
 contabilità e Public Corporate Governance;
 
+Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
+(RU 2011 3787).
+Introdotta dal n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
+
+Organizzazione del DFF. O
+
+172.215.1
+
 d.
 
 elabora atti normativi in ambito di:
 1. diritto in materia di finanze pubbliche,
-2.21 diritto monetario e riguardante la Banca nazionale, a meno che non attengano alla stabilità dei mercati finanziari.
+2.22 diritto monetario e riguardante la Banca nazionale, a meno che non attengano alla stabilità dei mercati finanziari.
 
 e.
 
@@ -416,19 +436,13 @@ f.
 
 coordina la gestione dei rischi e delle assicurazioni della Confederazione;
 
-Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
-(RU 2011 3787).
-
-Organizzazione del DFF. O
-
 g.
-
-Art. 9
-
-172.215.1
 
 cura le relazioni della Confederazione con la BNS per quanto non sia di
 competenza della SFI.
+
+Art. 9
+
 Disposizioni particolari
 
 1 L’AFF adempie i seguenti compiti particolari:
@@ -453,7 +467,7 @@ gestisce il «Centro Prestazioni di servizi Finanze» del DFF.
 2 L’AFF organizza la gestione finanziaria, la contabilità e i pagamenti nell’Ammini-
 
 strazione federale. Emana le istruzioni necessarie.
-3 Sono sottoposte all’AFF le seguenti unità:22
+3 Sono sottoposte all’AFF le seguenti unità:23
 
 a.
 
@@ -478,7 +492,24 @@ la Zecca svizzera (Swissmint).
 
 4 Le unità di cui al capoverso 3 sono gestite mediante mandati di prestazione e
 
-preventivo globale (GEMAP).23
+preventivo globale (GEMAP).24
+
+22
+23
+24
+
+Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
+(RU 2011 3787).
+Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
+(RU 2011 3787).
+Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
+(RU 2011 3787).
+
+7
+
+172.215.1
+
+Consiglio federale e Amministrazione federale
 
 Sezione 4: Ufficio federale del personale
 Art. 10
@@ -497,26 +528,9 @@ b.
 garantisce un impiego parsimonioso ed economico delle risorse finanziarie e
 del personale;
 
-c.24 promuove, all’interno dell’Amministrazione federale, la parità dei sessi;
-22
-23
-24
-
-Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
-(RU 2011 3787).
-Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
-(RU 2011 3787).
-Nuovo testo giusta il n. II 3 dell’all. all’O sulle lingue del 4 giu. 2010, in vigore dal
-1° lug. 2010 (RU 2010 2653).
-
-7
-
-172.215.1
-
-Consiglio federale e Amministrazione federale
-
-d.25 …
-e.26 garantisce una formazione e un perfezionamento del personale conformi alle
+c.25 promuove, all’interno dell’Amministrazione federale, la parità dei sessi;
+d.26 …
+e.27 garantisce una formazione e un perfezionamento del personale conformi alle
 esigenze e alla prassi; fa eccezione la formazione specializzata.
 2 Allo scopo di perseguire i suoi obiettivi, l’UFPER svolge in particolare le seguenti
 
@@ -561,6 +575,12 @@ Disposizioni particolari
 
 1 L’UFPER adempie i seguenti compiti particolari:
 
+25
+26
+27
+
+8
+
 a.
 
 gestisce un servizio di consulenza sociale per il personale;
@@ -569,16 +589,21 @@ b.
 
 gestisce il «Centro Prestazioni di servizi Personale» del DFF;
 
+Nuovo testo giusta il n. II 3 dell’all. all’O sulle lingue del 4 giu. 2010, in vigore dal
+1° lug. 2010 (RU 2010 2653).
+Abrogata dal n. II 2 dell’O del 27 ago. 2014, con effetto dal 1° ott. 2014 (RU 2014 2987).
+Introdotta dal n. II 3 dell’all. all’O sulle lingue del 4 giu. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2653).
+
+Organizzazione del DFF. O
+
 c.
+
+172.215.1
 
 gestisce il centro di formazione dell’Amministrazione federale.
 
 2 Sono aggregati amministrativamente all’UFPER:
-
-25
-26
-
-8
 
 a.
 
@@ -587,14 +612,6 @@ il segretariato dell’organo paritetico della Cassa di previdenza della Confede
 b.
 
 l’Organo di mediazione per il personale federale.
-
-Abrogata dal n. II 2 dell’O del 27 ago. 2014, con effetto dal 1° ott. 2014 (RU 2014 2987).
-Introdotta dal n. II 3 dell’all. all’O sulle lingue del 4 giu. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2653).
-
-Organizzazione del DFF. O
-
-172.215.1
 
 Sezione 5: Amministrazione federale delle contribuzioni
 Art. 12
@@ -625,18 +642,22 @@ b.
 attua, insieme ai Cantoni, l’armonizzazione formale delle imposte dirette
 della Confederazione, dei Cantoni e dei Comuni;
 
-c.27 informa sulle questioni fiscali nazionali e, d’intesa con la SFI, su questioni
+c.28 informa sulle questioni fiscali nazionali e, d’intesa con la SFI, su questioni
 relative alla trasposizione del diritto fiscale internazionale.
 d.
 
 fornisce il suo contributo per un buon clima fiscale e per l’evoluzione della
 fiscalità.
 
-Art. 1328
+Art. 1329
 
 Compiti particolari
 
 L’AFC adempie i seguenti compiti particolari:
+
+28
+29
+
 a.
 
 sostiene la SFI nella negoziazione di accordi internazionali in questioni fiscali e li applica. Coordina con la SFI i contatti necessari;
@@ -651,7 +672,17 @@ c.
 
 riscuote per altri Stati le imposte alla fonte convenute in accordi internazionali;
 
+Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
+(RU 2011 3787).
+Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
+(RU 2011 3787).
+
+9
+
+172.215.1
 d.
+
+Consiglio federale e Amministrazione federale
 
 allestisce la statistica fiscale svizzera e gestisce la documentazione sui regimi fiscali svizzeri e, in collaborazione con la SFI, su su quelli esteri.
 
@@ -661,19 +692,6 @@ Art. 14
 Obiettivi e funzioni
 
 1 L’AFD persegue i seguenti obiettivi:
-27
-28
-
-Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
-(RU 2011 3787).
-Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
-(RU 2011 3787).
-
-9
-
-172.215.1
-
-Consiglio federale e Amministrazione federale
 
 a.
 
@@ -725,6 +743,9 @@ Art. 15
 Compiti particolari
 
 L’AFD adempie i seguenti compiti particolari:
+
+10
+
 a.
 
 negozia, d’intesa con la SFI e nel rispetto delle sue direttive, trattati internazionali in materia doganale e li applica, per quanto non siano questioni di
@@ -735,6 +756,10 @@ b.
 rappresenta, d’intesa con la SFI e la SECO e nel rispetto delle loro direttive,
 la Svizzera presso organizzazioni internazionali e in organi specializzati che
 si occupano di questioni doganali.
+
+Organizzazione del DFF. O
+
+172.215.1
 
 Sezione 7: Ufficio federale dell’informatica e della telecomunicazione
 Art. 16
@@ -747,16 +772,10 @@ quale fornitore di prestazioni nel settore dell’informatica e della telecomuni
 i seguenti obiettivi:
 a.
 
-10
-
 fornisce prestazioni nel settore dell’informatica e della telecomunicazione a
 sostegno dei processi lavorativi dei beneficiari delle prestazioni e garantisce
 la sicurezza necessaria per i mezzi informatici e i dati; rispetta le direttive
 del Consiglio informatico della Confederazione (CIC);
-
-Organizzazione del DFF. O
-
-172.215.1
 
 b.
 
@@ -790,7 +809,8 @@ garantisce la gestione dei centri di calcolo per la prevenzione di catastrofi;
 
 e.
 
-mette la burotica a disposizione dei suoi clienti, la gestisce e sostiene gli utenti nella sua utilizzazione;
+mette la burotica a disposizione dei suoi clienti, la gestisce e sostiene gli
+utenti nella sua utilizzazione;
 
 f.
 
@@ -838,7 +858,7 @@ Obiettivi e funzioni
 obiettivi:
 a.
 
-provvede, secondo l’articolo 6 dell’ordinanza del 5 dicembre 200829 sulla
+provvede, secondo l’articolo 6 dell’ordinanza del 5 dicembre 200830 sulla
 gestione immobiliare e la logistica della Confederazione (OILC), in particolare per gli spazi:
 1. dell’Amministrazione federale,
 2. dell’Assemblea federale e dei Servizi del Parlamento,
@@ -890,11 +910,10 @@ b.
 
 dirige la Commissione degli acquisti della Confederazione (CA) e ne gestisce la segreteria;
 
-c.30 dirige il Centro di competenza per gli acquisti pubblici della Confederazione
+c.31 dirige il Centro di competenza per gli acquisti pubblici della Confederazione
 (CCAP);
-
-29
 30
+31
 
 12
 
@@ -909,14 +928,14 @@ d.
 172.215.1
 
 è l’autorità esecutiva della Confederazione secondo l’ordinanza del
-27 novembre 200031 sui prodotti da costruzione e gestisce la segreteria della
+27 novembre 200032 sui prodotti da costruzione e gestisce la segreteria della
 Commissione dei prodotti da costruzione.
 
 2 Secondo le direttive della legislazione sulle finanze della Confederazione, esso può
 
 offrire prestazioni anche a terzi.
 
-Sezione 9:32 Organo direzione informatica della Confederazione
+Sezione 9:33 Organo direzione informatica della Confederazione
 Art. 20a
 1 L’organo direzione informatica della Confederazione (ODIC) è un’unità ammini-
 
@@ -943,7 +962,7 @@ vitale in Svizzera.
 
 4 Allo scopo di perseguire i suoi obiettivi, l’ODIC svolge in particolare i compiti e le
 
-funzioni menzionati nell’ordinanza del 9 dicembre 201133 sull’informatica
+funzioni menzionati nell’ordinanza del 9 dicembre 201134 sull’informatica
 nell’Amministrazione federale.
 
 Capitolo 3:
@@ -957,10 +976,10 @@ Obiettivi e funzioni
 
 bevande distillate:
 a.
-31
 32
-
 33
+
+34
 
 procura alla Confederazione una parte delle entrate necessarie per finanziare
 i suoi compiti;
@@ -1004,10 +1023,7 @@ d.
 
 acquista, immagazzina e vende alcol ad alta gradazione.
 
-e.
-
-…34
-
+e. 35 …
 Art. 22
 
 Disposizioni particolari
@@ -1031,16 +1047,10 @@ Art. 23
 1 La FINMA è l’autorità che vigila sui mercati finanziari.
 2 Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disci-
 
-plinati nella LFINMA35.
+plinati nella LFINMA36.
 
-Sezione 3: Cassa pensioni della Confederazione PUBLICA
-Art. 24
-1 La Cassa pensioni della Confederazione PUBLICA attua la previdenza professio-
-
-nale per i datori di lavoro di cui all’articolo 4 della legge del 20 dicembre 200636 su
-PUBLICA.
-34
 35
+36
 
 14
 
@@ -1052,6 +1062,12 @@ Organizzazione del DFF. O
 
 172.215.1
 
+Sezione 3: Cassa pensioni della Confederazione PUBLICA
+Art. 24
+1 La Cassa pensioni della Confederazione PUBLICA attua la previdenza professio-
+
+nale per i datori di lavoro di cui all’articolo 4 della legge del 20 dicembre 200637 su
+PUBLICA.
 2 Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disci-
 
 plinati nella legge su PUBLICA.
@@ -1095,9 +1111,22 @@ Art. 28
 
 Diritto previgente: abrogazione
 
-Ordinanza dell’11 dicembre 200037 sull’organizzazione del Dipartimento federale
+Ordinanza dell’11 dicembre 200038 sull’organizzazione del Dipartimento federale
 delle finanze è abrogata.
+
+37
+38
+
+RS 172.222.1
+[RU 2001 267, 2003 1801 art. 19 2122 3687 all. n. II 1, 2007 1409, 2008 2181 n. II 1
+5363 all. n. 2]
+
+15
+
+172.215.1
 Art. 29
+
+Consiglio federale e Amministrazione federale
 
 Modifica del diritto vigente
 
@@ -1108,28 +1137,26 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2010.
 
-36
-37
+16
 
-RS 172.222.1
-[RU 2001 267, 2003 1801 art. 19 2122 3687 all. n. II 1, 2007 1409, 2008 2181 n. II 1
-5363 all. n. 2]
-
-15
+Organizzazione del DFF. O
 
 172.215.1
-
-Consiglio federale e Amministrazione federale
-
 Allegato
 (art. 29)
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…38
+…39
 
-38
-
-16
+39
 
 Le mod. possono essere consultate alla RU 2010 635.
+
+17
+
+172.215.1
+
+18
+
+Consiglio federale e Amministrazione federale
