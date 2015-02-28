@@ -1,0 +1,514 @@
+---
+jurisdiction: "CH"
+sr: "412.101.222.17"
+eli: "https://fedlex.data.admin.ch/eli/cc/2015/83"
+title: "Ordonnance du SEFRI du 19 décembre 2014 sur la formation professionnelle initiale d'horlogère de production/horloger de production avec certificat fédéral de capacité (CFC)"
+lang: "fr"
+version: "2015-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/83/20150301/fr/xml/fedlex-data-admin-ch-eli-cc-2015-83-20150301-fr-xml.xml"
+format: "akn"
+---
+
+412.101.222.17
+
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>Horlogère de production/Horloger de production <br>avec certificat fédéral de capacité (CFC)
+
+du 19 décembre 2014 (Etat le 1<sup>er</sup> mars 2015)
+
+| 49207 | Horlogère de production CFC/horloger de production CFC Uhrmacherin Produktion EFZ/ Uhrmacher Produktion EFZ Orologiaia di produzione AFC/Orologiaio di produzione AFC |
+|---|---|
+
+Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),<br>en accord avec le Secrétariat d’Etat à l’économie (SECO),
+
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation <br>professionnelle (OFPr)[^2], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)[^3],
+
+arrête:
+
+# Section 1 Objet, durée et forme de la formation
+
+###### Art. 1 Profil de la profession
+
+Les horlogers de production de niveau CFC maîtrisent notamment les activités suivantes et se distinguent par les connaissances, les aptitudes et les comportements ci-après:
+
+- a. Ils réalisent des opérations d’assemblage de composants horlogers de mouvements mécaniques, automatiques et électroniques simples et à petites complications ainsi que des mouvements chronographes et connaissent les principales caractéristiques de mouvements plus complexes.
+- b. Ils réalisent des opérations d’achevage et de réglage sur différents calibres.
+- c. Ils réalisent des opérations de posage et d’emboîtage en respectant les exigences de précision en vigueur dans la branche.
+- d. Ils fabriquent les outils et l’outillage simple nécessaires à l’assemblage des différents composants d’un mouvement ou d’un habillage.
+- e. Ils maîtrisent la terminologie spécifique à la branche et identifient aisément les différents composants des mouvements et de l’habillage horloger.
+- f. Ils appliquent les normes relatives à la santé et la sécurité au travail et la protection de l’environnement tout en respectant les normes techniques et de qualité en usage dans leur profession.
+- g. Ils sont actifs dans les ateliers de production et assurent un niveau élevé de qualité lors des différentes étapes de la production, en identifiant notamment des défauts liés à l’esthétique, des disfonctionnements et des pannes et en déterminant la source du problème.
+- h. Ils remédient aux défauts, aux disfonctionnements ou aux pannes constatées sur la ligne de production en effectuant un échange de composants de mouvement ou d’habillage.
+- i. Ils assurent le bon fonctionnement des lignes de production en référence à la démarche qualité en vigueur dans l’entreprise.
+
+###### Art. 2 Durée et début
+
+<sup>1</sup> La formation professionnelle initiale dure 3 ans.
+
+<sup>2</sup> Pour les titulaires d’une attestation fédérale de formation professionnelle d’opérateur en horlogerie AFP, la première année de la formation professionnelle initiale peut être prise en compte.
+
+<sup>3</sup> Le début de la formation professionnelle initiale est coordonné avec le début de la formation dispensée par l’école professionnelle fréquentée.
+
+###### Art. 3 Formation modulaire
+
+<sup>1</sup> La formation professionnelle initiale d’horloger de production peut également être proposée sous la forme de modules pour adultes en cours d’emploi.
+
+<sup>2</sup> Peut être admise dans la formation modulaire toute personne âgée de 20 ans révolus au début de la formation.
+
+<sup>3</sup> Les modules menant au CFC doivent être terminés dans les 5 ans qui suivent l’inscription à la voie menant au CFC, sous réserve de la répétition du module terminal.
+
+# Section 2 Objectifs et exigences
+
+###### Art. 4 Principes
+
+<sup>1</sup> Les objectifs et les exigences de la formation professionnelle initiale sont fixés en termes de compétences opérationnelles, regroupées en domaines de compétences opérationnelles.
+
+<sup>2</sup> Les compétences opérationnelles comprennent des compétences professionnelles, méthodologiques, sociales et personnelles.
+
+<sup>3</sup> Tous les lieux de formation contribuent à l’acquisition des compétences opérationnelles par les personnes en formation. Ils coordonnent les contenus de la formation et des procédures de qualification.
+
+###### Art. 5 Compétences opérationnelles
+
+La formation comprend les compétences opérationnelles ci-après dans les domaines de compétences opérationnelles suivants:
+
+- a.
+  Réalisation d’outils et d’outillage horlogers:
+  - 1. choisir l’outillage,
+  - 2. effectuer des usinages manuels et des usinages machines en vue de réaliser des outils et l’outillage personnel,
+  - 3. réaliser des opérations de pivotage;
+- b.
+  Assemblage de composants:
+  - 1. assembler et démonter différents types de mouvements simples mécaniques, automatiques et électroniques,
+  - 2. emboîter,
+  - 3. assembler et démonter différents types de mouvements à petites complications mécaniques et électroniques,
+  - 4. assembler et démonter des mouvements chronographes mécaniques et électroniques;
+  - 5. effectuer des mesures et des contrôles fonctionnels et esthétiques;
+- c.
+  Réalisation d’opérations d’achevage et de réglage:
+  - 1. effectuer des opérations d’achevage,
+  - 2. effectuer des réglages;
+- d.
+  Mise en conformité des mouvements et de l’habillage:
+  - 1. réaliser des opérations de décottage ou réaliser un échange de composants pour une remise en conformité sur un retour marché,
+  - 2. mettre en conformité les composants de l’habillage sur pièces actuelles;
+- e.
+  Participation au processus de production:
+  - 1. organiser le travail dans le cadre de la production,
+  - 2. réaliser et organiser les documents informatiques;
+- f.
+  Application des directives de sécurité au travail, de protection de la santé et de l’environnement:
+  - 1. veiller à la protection de la santé,
+  - 2. veiller à la sécurité au travail,
+  - 3. veiller au respect de l’environnement.
+
+# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+
+###### Art. 6
+
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
+
+<sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
+
+<sup>3</sup> Les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques d’accidents dont on peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent ni les identifier ni les prévenir[^4].
+
+<sup>5</sup> Cette dérogation, qui s’applique à une occupation selon l’al. 4, présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques élevés; ces dispositions particulières sont définies dans le plan de formation en tant que mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+
+# Section 4 Etendue de la formation dans les différents lieux de formation et langue d’enseignement
+
+###### Art. 7 Formation à la pratique professionnelle dans l’entreprise <br>et dans d’autres lieux de formation comparables
+
+La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 3 à 4 jours par semaine.
+
+###### Art. 8 Ecole professionnelle
+
+<sup>1</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 1360 périodes d’enseignement. Celles-ci sont réparties selon le tableau suivant:
+
+| Enseignement | 1<sup>re</sup> année | 2<sup>e</sup> année | 3<sup>e</sup> année | Total |
+|---|---|---|---|---|
+| a. Connaissances professionnelles |  |  |  |  |
+| – Réalisation d’outils et d’outillage horloger,Application des directives de sécurité au travail, de protection de la santé et de l’environnement | 100 | 100 | 80 | 280<br>(20) |
+| – Assemblage de composants | 220 | 150 | – | 370 |
+| – Réalisation d’opérations d’achevage et de réglage | – | 60 | 30 | 90 |
+| – Participation au processus de production | 40 | 50 | 50 | 140 |
+| Total | 360 | 360 | 160 | 880 |
+| b. Culture générale | 120 | 120 | 120 | 360 |
+| c. Sport | [tab]40 | [tab]40 | [tab]40 | [tab]120 |
+| Total des périodes d’enseignement | 520 | 520 | 320 | 1360 |
+
+<sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
+
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+
+<sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
+
+<sup>5</sup> L’enseignement bilingue est recommandé dans la langue nationale du lieu d’implantation de l’école et dans une autre langue nationale ou en anglais.
+
+<sup>6</sup> Les cantons peuvent admettre d’autres langues d’enseignement.
+
+###### Art. 9 Cours interentreprises
+
+<sup>1</sup> Les cours interentreprises comprennent 64 jours de cours, à raison de 8 heures de cours par jour.
+
+<sup>2</sup>
+
+Les jours et les contenus sont répartis sur 3 cours comme suit:
+
+- a.
+  le cours I a lieu durant la 1<sup>re</sup> année d’apprentissage, comprend 32 jours et porte sur les compétences opérationnelles ci-après:
+  - 1. choisir l’outillage,
+  - 2. effectuer des usinages manuels et des usinages machines en vue de réaliser des outils et l’outillage personnel;
+- b. le cours II a lieu durant la 2<sup>e</sup> année d’apprentissage, comprend 16 jours et porte sur la compétence opérationnelle «réaliser des opérations de pivotage»;
+- c. le cours III a lieu durant la 2<sup>e</sup> année d’apprentissage, comprend 16 jours et porte sur la compétence opérationnelle «effectuer des réglages».
+
+###### Art. 10 Formation modulaire
+
+<sup>1</sup> Dans le cadre de la formation modulaire, les compétences opérationnelles décrites à l’article 5 sont organisées selon les modules ci-après et selon le nombre de périodes suivant:
+
+| Modules | Formation à la pratique professionnelle | Connaissances professionnelles | Total périodes |
+|---|---|---|---|
+| [tab]1. module de base | 260 | 190 | 450 |
+| [tab]2. module d’assemblage | 220 | 105 | 325 |
+| [tab]3. module de posage-emboîtage | 205 | 75 | 280 |
+| [tab]4. module d’achevage-réglage | 380 | 80 | 460 |
+| [tab]5. module terminal | 500 | 425 | 925 |
+| Total des périodes de formation | 1565 | 875 | 2440 |
+
+<sup>2</sup> La répartition des compétences opérationnelles dans les modules est définie dans le règlement de la formation modulaire du 19 décembre 2014 édicté par la Convention patronale de l’industrie horlogère suisse.
+
+<sup>3</sup> Les objectifs évaluateurs des cours interentreprises fixés dans le plan de formation sont répartis dans les différents modules.
+
+<sup>4</sup> Les cantons sont responsables de l’organisation des modules de l’enseignement de la culture générale.
+
+# Section 5 Plan de formation
+
+###### Art. 11
+
+<sup>1</sup> Un plan de formation, élaboré par l’organisation du monde du travail compétente et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
+
+<sup>2</sup>
+
+Le plan de formation:
+
+- a.
+  contient le profil de qualification; celui-ci comprend:
+  - 1. le profil de la profession,
+  - 2. la vue d’ensemble des domaines de compétences opérationnelles et des compétences opérationnelles, et
+  - 3. le niveau d’exigences de la profession;
+- b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
+
+<sup>3</sup>
+
+Le plan de formation est assorti de:
+
+- a. la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des organes de diffusion;
+- b. les mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+
+# Section 6 Exigences minimales posées aux formateurs et nombre maximal <br>de personnes en formation dans l’entreprise
+
+###### Art. 12 Exigences minimales posées aux formateurs
+
+Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b, OFPr sont remplies par:
+
+- a. les horlogers de production CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- b. les horlogers praticiens qualifiés justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- c. les personnes titulaires d’un CFC dans une profession apparentée et justifiant des connaissances professionnelles requises propres aux horlogers de production CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent.
+
+###### Art. 13 Nombre maximal de personnes en formation
+
+<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
+
+<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.
+
+<sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité ou d’une qualification équivalente dans le domaine de la personne en formation.
+
+<sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.
+
+<sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
+
+# Section 7 Dossier de formation, rapport de formation et dossier des prestations
+
+###### Art. 14 Dossier de formation
+
+<sup>1</sup> Pendant la formation à la pratique professionnelle, la personne en formation tient un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants concernant les compétences opérationnelles à acquérir.
+
+<sup>2</sup> Au moins une fois par semestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par semestre.
+
+###### Art. 15 Rapport de formation
+
+<sup>1</sup> A la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
+
+<sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
+
+<sup>3</sup> A l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le prochain rapport de formation.
+
+<sup>4</sup> Si les objectifs liés aux mesures fixées ne sont pas atteints ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
+
+###### Art. 16 Dossier des prestations fournies à l’école professionnelle
+
+Les écoles professionnelles documentent les prestations de la personne en formation relatives aux domaines de compétences opérationnelles enseignés et à la culture générale, et établissent un bulletin à son intention au terme de chaque semestre.
+
+###### Art. 17 Dossier des prestations fournies durant les cours interentreprises
+
+<sup>1</sup> Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme d’un contrôle de compétence effectué après chaque cours interentreprises.
+
+<sup>2</sup> Les contrôles de compétence sont sanctionnés par des notes. Celles-ci sont prises en compte pour le calcul de la note d’expérience, selon l’art. 22, al. 3.
+
+# Section 8 Procédures de qualification
+
+###### Art. 18 Admission
+
+Est admise aux procédures de qualification la personne qui a suivi la formation professionnelle initiale:
+
+- a. conformément à la présente ordonnance;
+- b. dans une institution de formation accréditée par le canton, ou
+- c.
+  dans un cadre autre que celui d’une filière de formation réglementée et qui:
+  - 1. a acquis l’expérience professionnelle nécessaire visée à l’art. 32 OFPr,
+  - 2. a effectué 4 ans au minimum de cette expérience dans le domaine d’activité des horlogers de production CFC, et
+  - 3. démontre qu’elle satisfait aux exigences des procédures de qualification.
+
+###### Art. 19 Objet
+
+Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 5 ont été acquises.
+
+###### Art. 20 Etendue et organisation de la procédure de qualification <br>avec examen final
+
+<sup>1</sup>
+
+La procédure de qualification avec examen final porte sur les compétences opérationnelles dans les domaines de qualification ci-après selon les modalités suivantes:
+
+- a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 16 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides. Ce domaine de qualification porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
+
+| Point d’appré-ciation | Domaine de compétences opérationnelles | Pondération |
+|---|---|---|
+| 1. | Assemblage de composants | 30 % |
+| 2. | Réalisation d’opérations d’achevage et de réglage | 20 % |
+| 3. | Mise en conformité des mouvements et de l’habillage | 30 % |
+| 4. | Participation au processus de production | 20 % |
+
+- b. connaissances professionnelles d’une durée de 6 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. Il porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes selon les formes d’examen ci-dessous:
+
+| Point d’appré-ciation | Domaine de compétences opérationnelles | Durée et forme d’examen | Pondération |  |
+|---|---|---|---|---|
+|  |  | durée | forme |  |
+| 1. | Réalisation d’outils et d’outillage horlogers | 240 min | écrit | 40 % |
+| 2. | Assemblage de composants, Réalisation d’opérations d’achevage et de réglage | 90 min | écrit | 40 % |
+| 3. | Participation au processus de production, Application des directives de sécurité au travail, de protection de la santé et de l’environnement | 30 min | écrit | 20 % |
+
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+
+<sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
+
+###### Art. 21 Etendue et organisation de la procédure de qualification <br>de la formation modulaire
+
+<sup>1</sup> Chaque module fait l’objet d’un examen de fin de module.
+
+<sup>2</sup> Les cantons organisent l’examen de fin de formation du module terminal et des modules de culture générale.
+
+<sup>3</sup> Pour tous les autres examens de fin de modules, cette organisation est déléguée à la Convention patronale de l’industrie horlogère suisse sur demande de cette dernière en vertu de l’article 40, al. 2 LFPr.
+
+<sup>4</sup>
+
+Les examens de fin de modules se composent:
+
+- a. d’un travail pratique sous la forme d’un travail pratique prescrit (TPP);
+- b. d’un examen écrit des connaissances professionnelles.
+
+<sup>5</sup> Les examens de fin de modules sont organisés comme suit:
+
+| Modules | Durée d’examen de travail pratique | Durée d’examen des connaissances professionnelles |
+|---|---|---|
+| 1. Module de base | [tab]5 heures | [tab]3 heures |
+| 2. Module d’assemblage | [tab]6 heures | [tab]2 heures |
+| 3. Module de posage-emboîtage | [tab]4 heures | [tab]1 heure |
+| 4. Module d’achevage-réglage | [tab]8 heures | [tab]1.5 heure |
+| 5. Module terminal | [tab]8 heures | [tab]5 heures |
+
+###### Art. 22 Conditions de réussite, calcul et pondération des notes <br>dans la procédure de qualification avec examen final
+
+<sup>1</sup>
+
+La procédure de qualification avec examen final est réussie si:
+
+- a. la note du domaine de qualification «travail pratique» est supérieure ou égale à 4, et
+- b. la note globale est supérieure ou égale à 4.
+
+<sup>2</sup> La note globale correspond à la moyenne, arrondie à la première décimale, des notes pondérées des domaines de qualification de l’examen final et de la note d’expérience pondérée.
+
+<sup>3</sup>
+
+La note d’expérience correspond à la moyenne, arrondie à la première décimale, des notes ci-après:
+
+- a. l’enseignement des connaissances professionnelles;
+- b. les cours interentreprises.
+
+<sup>4</sup> La note de l’enseignement des connaissances professionnelles correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 6 notes semestrielles.
+
+<sup>5</sup> La note des cours interentreprises correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 3 notes des contrôles de compétence.
+
+<sup>6</sup>
+
+Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+
+- a. travail pratique: 30 %;
+- b. connaissances professionnelles 20 %;
+- c. culture générale: 20 %;
+- d. note d’expérience: 30 %.
+
+###### Art. 23 Conditions de réussite, calcul et pondération des notes <br>dans la procédure de qualification de la formation modulaire
+
+<sup>1</sup>
+
+La procédure de qualification de la formation modulaire est réussie si:
+
+- a. la note de chaque module, à l’exception de la culture générale, est supérieure ou égale à 4,
+- b. la note de travail pratique de chaque module est supérieure ou égale à 4, et
+- c. la note globale est supérieure ou égale à 4.
+
+<sup>2</sup>
+
+La note de module indique le résultat de fin de chaque module; elle correspond à la moyenne, arrondie à la première décimale, des 3 notes ci-après assorties des pondérations suivantes:
+
+- a. travail pratique: 50 %;
+- b. connaissances professionnelles: 25 %;
+- c. note d’expérience: 25 %.
+
+<sup>3</sup> La note d’expérience de chaque module correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes de l’enseignement des connaissances professionnelles de chaque module.
+
+<sup>4</sup>
+
+La note globale, arrondie à la première décimale correspond à la moyenne, arrondie à la première décimale, des 4 notes ci-après assorties des pondérations suivantes:
+
+- a. travail pratique du module terminal: 40 %;
+- b. connaissances professionnelles du module terminal: 20 %;
+- c. note d’expérience du module terminal: 20 %;
+- d. culture générale: 20 %.
+
+<sup>5</sup> Le domaine de qualification de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+
+###### Art. 24 Répétitions de la procédure de qualification avec examen final
+
+<sup>1</sup> La répétition de la procédure de qualification est régie par l’art. 33 OFPr.
+
+<sup>2</sup> Si un domaine de qualification doit être répété, il doit l’être dans sa globalité.
+
+<sup>3</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus l’enseignement des connaissances professionnelles, l’ancienne note d’expérience est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
+
+<sup>4</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau les deux derniers cours interentreprises évalués, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
+
+###### Art. 25 Répétitions de la procédure de qualification <br>de la formation modulaire
+
+<sup>1</sup> La répétition de la procédure de qualification est régie par l’art. 33 OFPr.
+
+<sup>2</sup> Si le travail pratique d’un module doit être répété, il doit l’être dans sa globalité.
+
+<sup>3</sup> Si l’examen des connaissances professionnelles d’un module doit être répété, il doit l’être dans sa globalité.
+
+<sup>4</sup> Pour les personnes qui répètent un examen de module et qui ne suivent plus l’enseignement des connaissances professionnelles, l’ancienne note d’enseignement est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles, seules les nouvelles notes sont prises en compte.
+
+###### Art. 26 Cas particulier
+
+<sup>1</sup> Pour les personnes qui ont suivi la formation préalable hors du cadre de la formation professionnelle initiale réglementée et subi l’examen final régi par la présente ordonnance, il n’y a pas de note d’expérience.
+
+<sup>2</sup>
+
+Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+
+- a. travail pratique: 40 %;
+- b. connaissances professionnelles: 40 %;
+- c. culture générale: 20 %.
+
+# Section 9 Certificat et titre
+
+###### Art. 27
+
+<sup>1</sup> La personne qui a réussi une procédure de qualification reçoit le certificat fédéral de capacité (CFC).
+
+<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé d’«horlogère de production CFC»/«horloger de production CFC».
+
+<sup>3</sup>
+
+Si le CFC a été obtenu par le biais de la procédure de qualification avec examen final, le bulletin de notes mentionne:
+
+- a. la note globale;
+- b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 26, al. 1, la note d’expérience.
+
+<sup>4</sup>
+
+Si le CFC a été obtenu par le biais de la procédure de qualification de la formation modulaire, le bulletin de notes mentionne:
+
+- a. la note globale;
+- b. les 4 notes du module terminal et la note d’expérience selon l’art. 23, al. 4.
+
+# Section 10 Développement de la qualité et organisation
+
+###### Art. 28 Commission suisse pour le développement de la profession <br>et la qualité de la formation desmétiers de l’horlogerie
+
+<sup>1</sup>
+
+La Commission suisse pour le développement de la profession et la qualité de la formation desmétiers de l’horlogerie (commission) comprend:
+
+- a. 8–9 représentants de la Convention patronale de l’industrie horlogère suisse (CP);
+- b. au moins 3 représentants du corps des enseignants spécialisés;
+- c. au moins un représentant de la Confédération et au moins un représentant des cantons.
+
+<sup>2</sup> Les régions linguistiques sont représentées équitablement.
+
+<sup>3</sup> Les domaines spécifiques des professions concernées par la commission doivent être représentés.
+
+<sup>4</sup> La commission s’auto-constitue.
+
+<sup>5</sup>
+
+Elle est notamment chargée des tâches suivantes:
+
+- a. examiner régulièrement, au moins tous les 5 ans, l’ordonnance et le plan de formation en fonction des développements économiques, technologiques, écologiques et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
+- b. demander à l’organisation du monde du travail compétente de proposer au SEFRI des modifications de l’ordonnance, pour autant que les développements constatés requièrent une adaptation de cette dernière;
+- c. proposer à l’organisation du monde du travail compétente de modifier le plan de formation, pour autant que les développements constatés requièrent une adaptation de ce dernier;
+- d. prendre position sur les instruments de validation des acquis de l’expérience;
+- e. prendre position sur les instruments servant à promouvoir la qualité de la formation professionnelle initiale, en particulier sur les dispositions d’exécution relatives aux procédures de qualification.
+
+###### Art. 29 Organe responsable et organisation des cours interentreprises
+
+- [tab] <sup>1</sup> L’organe responsable des cours interentreprises est la Convention patronale de l’industrie horlogère suisse (CP)
+- [tab] <sup>2</sup> Le canton peut, en concertation avec les organisations du monde du travail compétentes, confier l’organisation des cours interentreprises à une autre institution, notamment si la qualité ou l’organisation de ces cours ne peuvent plus être assurées.
+- [tab] <sup>3</sup> Les cantons déterminent l’organisation et le déroulement des cours interentreprises avec l’organe responsable.
+- [tab] <sup>4</sup> Les autorités cantonales compétentes ont accès aux cours en tout temps.
+
+# Section 11 Dispositions finales
+
+###### Art. 30 Abrogation du droit en vigueur
+
+<sup>1</sup>
+
+Sont abrogés:
+
+- a. le règlement du 23 février 2001 concernant l’apprentissage et l’examen de fin d’apprentissage d’horloger praticien[^8];
+- b. le programme d’enseignement professionnel du 23 février 2001 pour les horlogers praticiens[^9];
+- c. le règlement provisoire du 26 mars 2002 de formation pour adultes selon un système de formation modulaire;
+- d. le programme d’enseignement professionnel du 26 mars 2002 de formation pour adultes selon un système de formation modulaire.
+
+<sup>2</sup> L’approbation du règlement du 4 avril 2001 concernant les cours d’introduction pour les horlogers praticiens est révoquée.
+
+###### Art. 31 Dispositions transitoires
+
+<sup>1</sup> Les personnes qui ont commencé leur formation d’horloger praticien avant le 1<sup>er</sup> mars 2015 l’achèvent selon l’ancien droit.
+
+<sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2019 la procédure de qualification avec examen final d’horloger praticien verront leurs prestations appréciées selon l’ancien droit.
+
+###### Art. 32 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2015, les dispositions de l’al. 2 étant réservées.
+
+<sup>2</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 18 à 27) entrent en vigueur le 1<sup>er</sup> janvier 2018.
+
+[^1]: RS 412.10
+[^2]: RS 412.101
+[^3]: RS 822.115
+[^4]: RS 822.115.2
+[^5]: RS 412.101.241
+[^6]: RS 412.101.241
+[^7]: RS 412.101.241
+[^8]: FF 2001 1427
+[^9]: FF 2001 1427
