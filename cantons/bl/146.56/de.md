@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "146.56"
 title: "Dienstordnung der Schul- und Büromaterialverwaltung und des Verlags des Kantons Basel-Landschaft"
 lang: "de"
-version: "2003-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/146.56/versions/1194/show_as_json"
+version: "2015-03-03"
+source: "https://bl.clex.ch/api/de/texts_of_law/146.56/versions/1214/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3088"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Schul- und Büromaterialverwaltung und des Verlags des Kantons Basel-Landschaft
 
-Vom 09.09.2003 (Stand 01.08.2003)
+Vom 09.09.2003 (Stand 03.03.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 <sup>1</sup> Die Schul- und Büromaterialverwaltung mit dem Verlag des Kantons Basel-Landschaft (kurz: SBMV) ist eine Dienststelle der Bildungs-, Kultur- und Sportdirektion (kurz: Direktion) und untersteht deren Vorsteherin oder Vorsteher.
 
-<sup>2</sup> Die Landeskanzlei hat in Bezug auf die Büromaterialverwaltung das funktionelle Weisungsrecht.
+<sup>2</sup> … \*
 
 ###### § 2 Aufgaben
 
@@ -77,19 +77,21 @@ GS 34.1190
 
 # Anhänge
 
-- [Anhang 1: Organigramm](https://bl.clex.ch/api/annex_document_dictionaries/850)
+- [Anhang 1: Organigramm](https://bl.clex.ch/api/annex_document_dictionaries/876)
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 09.09.2003 | 01.08.2003 | Erlass | Erstfassung | GS 34.1190 |
+| 03.03.2015 | 03.03.2015 | § 1 Abs. 2 | aufgehoben | GS 2015.012 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 09.09.2003 | 01.08.2003 | Erstfassung | GS 34.1190 |
+| § 1 Abs. 2 | 03.03.2015 | 03.03.2015 | aufgehoben | GS 2015.012 |
 
 [^1]: SGS 140, GS 28.436
 [^2]: SGS 140.1, GS 28.448
