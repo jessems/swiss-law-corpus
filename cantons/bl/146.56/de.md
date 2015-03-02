@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "146.56"
 title: "Dienstordnung der Schul- und Büromaterialverwaltung und des Verlags des Kantons Basel-Landschaft"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/12320/de"
+version: "2015-03-03"
+source: "https://www.lexfind.ch/tolv/12323/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3088"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Dienstordnung
 der Schul- und Büromaterialverwaltung und des Verlags
 des Kantons Basel-Landschaft
-Vom 9. September 2003 (Stand 1. August 2003)
+Vom 9. September 2003 (Stand 3. März 2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 8 des Gesetzes vom 6. Juni 19831) über die Organisation des
@@ -28,7 +28,7 @@ Unterstellung
 Die Schul- und Büromaterialverwaltung mit dem Verlag des Kantons Basel-Landschaft (kurz: SBMV) ist eine Dienststelle der Bildungs-, Kultur- und
 Sportdirektion (kurz: Direktion) und untersteht deren Vorsteherin oder Vorsteher.
 2
-Die Landeskanzlei hat in Bezug auf die Büromaterialverwaltung das funktionelle Weisungsrecht.
+…*
 § 2
 Aufgaben
 1
@@ -49,6 +49,8 @@ die Betreuung der Kopierzentralen der Verwaltung, der Spitäler und der
 Schulen;
 f.
 die Herausgabe von Büchern und Lehrmitteln im Verlag des Kantons Basel-Landschaft;
+g.
+die Herausgabe der Schulnachrichten;
 1) SGS 140, GS 28.436
 2) SGS 140.1, GS 28.448
 
@@ -60,10 +62,8 @@ GS 34.1190
 
 146.56
 
-g.
 h.
 
-die Herausgabe der Schulnachrichten;
 das Rechnungswesen über die mit den oben aufgeführten Aufgaben verbundenen Budgetpositionen;
 die Kontrolle und die Überwachung der Voranschläge der Schulen;
 die Leitung der Budgetkommission für die Sekundarstufe I;
@@ -140,6 +140,16 @@ Erstfassung
 
 GS 34.1190
 
+03.03.2015
+
+03.03.2015
+
+§ 1 Abs. 2
+
+aufgehoben
+
+GS 2015.012
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1190
@@ -168,6 +178,16 @@ Erlass
 Erstfassung
 
 GS 34.1190
+
+§ 1 Abs. 2
+
+03.03.2015
+
+03.03.2015
+
+aufgehoben
+
+GS 2015.012
 
 * Änderungstabellen am Schluss des Erlasses
 
