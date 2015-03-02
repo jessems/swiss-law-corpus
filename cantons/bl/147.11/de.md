@@ -3,301 +3,101 @@ jurisdiction: "BL"
 number: "147.11"
 title: "Dienstordnung der Landeskanzlei"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/12230/de"
+version: "2015-03-03"
+source: "https://bl.clex.ch/api/de/texts_of_law/147.11/versions/2082/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3074"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 147.11
 
-Dienstordnung
-der Landeskanzlei
-Vom 14. August 2003 (Stand 1. Januar 2008)
-
-Der Landschreiber des Kantons Basel-Landschaft, gestützt auf § 10 Absatz 1
-des Dekrets vom 6. Juni 19831) zum Verwaltungsorganisationsgesetz, erlässt
-folgende Dienstordnung der Landeskanzlei:
-
-1 Organisation
-§ 1
-1
-Die Landeskanzlei ist wie folgt gegliedert:
-a.
-Landeskanzlei (Parlamentsdienst, Zentrale Dienste, Rechnungs- und Personalwesen, Publikationen/Informatik);
-b.
-Staatsarchiv;
-c.
-Büromaterialverwaltung.
-2
-Die Landeskanzlei wird vom Landschreiber bzw. der Landschreiberin geleitet.
-Sein Stellvertreter bzw. seine Stellvertreterin ist der 2. Landschreiber bzw. die
-2. Landschreiberin.
-3
-Die Aufsicht über die Landeskanzlei übt der Regierungspräsident bzw. die
-Regierungspräsidentin aus.
-§ 2
-1
-Das Organigramm gemäss Anhang ist integrierender Bestandteil dieser
-Dienstordnung.
-§ 3
-1
-Die organisatorischen Weisungen (Leistungsaufträge, Aufgabenverteilung,
-Stellvertretung, Unterschriftsberechtigung usw.) sind im Führungshandbuch der
-Landeskanzlei festgehalten.
-
-1) GS 28.448, SGS 140.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1142
-
-2
-
-147.11
-
-2 Aufgaben
-§ 4
-1
-In den Aufgabenbereich der Landeskanzlei fallen:
-a.
-Landrat und Regierungsrat
-1.
-Die Besorgung aller Kanzleigeschäfte des Landrates und des Regierungsrates;
-2.
-die Führung einer genauen Kontrolle über alle hängigen Geschäfte,
-Eingaben und Aufträge;
-3.
-die Vorbereitung der Sitzungen des Landrates und seiner Organe
-sowie des Regierungsrates;
-4.
-die Protokollführung in diesen Behörden;
-5.
-die Beratung des Landratspräsidenten bzw. der Landratspräsidentin
-und des Regierungsrates sowie des Büros, der Ratskonferenz und
-der Kommissionen des Landrates in den Sitzungen;
-6.
-die Beratung des Landrates und des Regierungsrates sowie der Direktionen in gesetzestechnischer und redaktioneller Hinsicht;
-7.
-der Informationsdienst des Landrates und des Regierungsrates;
-8.
-der Dokumentationsdienst;
-9.
-die Registratur der Protokolle des Landrates und des Regierungsrates sowie des Büros und der Ratskonferenz des Landrates;
-10. die Führung des Rechnungs- und des Personalwesens des Landrates und des Regierungsrates;
-11. der Weibeldienst in den Sitzungen des Landrates und des Regierungsrates;
-12. die Vervielfältigung und Spedition der Drucksachen des Landrates,
-des Regierungsrates und der Landeskanzlei;
-13. die Organisation der besonderen Anlässe des Landrates und des
-Regierungsrates;
-14. die Führung des Sekretariates der Interparlamentarischen Konferenz der Nordwestschweiz.
-b.
-Regierungsrat
-1.
-Die Leitung des Mitberichtsverfahrens;
-2.
-die Unterstützung des Regierungsrates in planerischen und organisatorischen Fragen;
-3.
-die Koordination und Dokumentation der grenzüberschreitenden
-Aufgaben und interregionalen Programme;
-4.
-die Führung des Sekretariates der Regionalkonferenz der Regierungen der nordwestschweizerischen Kantone.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1142
-
-3
-
-147.11
-
-c.
-
-Wahlen und Abstimmungen
-1.
-Die Vorbereitung und Durchführung der eidgenössischen und kantonalen Wahlen und Abstimmungen;
-2.
-die Antragstellung über alle die Wahlen und Abstimmungen betreffenden Sachgeschäfte.
-d.
-Publikationen
-1.
-Die Herausgabe der Gesetzessammlungen;
-2.
-die Herausgabe des Amtsblattes;
-3.
-die Pflege und Weiterentwicklung der Internet-Homepage des
-Kantons;
-4.
-die Redaktion des Amtskalenders;
-5.
-die Herausgabe des Informationsheftes der kantonalen Verwaltung.
-6. * Die Veröffentlichung der von den Direktionen gemeldeten wichtigen
-Entscheide im Internet.
-e.
-Weitere Aufgaben
-1.
-Die Beglaubigungen;
-2.
-die Vermietung der Landratsräumlichkeiten;
-3.
-die Führung des Sekretariates der der Landeskanzlei unterstellten
-Kommissionen.
-f.
-Übrige Dienste
-1.
-Die Besorgung des Staatsarchivs;
-2.
-die Büromaterialverwaltung.
-2
-Die Erfüllung dieser Aufgaben wird gemäss den Leistungsaufträgen und Stellenbeschreibungen den einzelnen Mitarbeitern und Mitarbeiterinnen der Landeskanzlei übertragen.
+Dienstordnung<br>der Landeskanzlei
 
-3 Besondere Bestimmungen
-§ 5
-1
-Für die Führung des Staatsarchivs ist das Reglement vom 21. Februar 1961 1)
-über die Besorgung und die Benützung des Staatsarchivs massgebend.
-§ 6
-1
-Die Büromaterialverwaltung wird zusammen mit der Schulmaterialverwaltung
-als Betriebseinheit geführt. Sie untersteht der Bildungs-, Kultur- und Sportdirektion.
-2
-Die Landeskanzlei hat in bezug auf die Büromaterialverwaltung das funktionelle Weisungsrecht.
-1) GS 21.711, SGS 147.12
+Vom 03.03.2015 (Stand 03.03.2015)
 
-* Änderungstabellen am Schluss des Erlasses
+Der Landschreiber des Kantons Basel-Landschaft,
 
-GS 34.1142
+gestützt auf § 10 Absatz 1 des Dekrets vom 6. Juni 1983[^1] zum Verwaltungsorganisationsgesetz,
 
-4
+erlässt folgende Dienstordnung der Landeskanzlei:
 
-147.11
+###### § 1 Gliederung
 
-4 Schlussbestimmungen
-§ 7
-1
-Die Dienstordnung der Landeskanzlei vom 8. Oktober 1991 1) wird aufgehoben.
-§ 8
-1
-Diese Dienstordnung tritt am 1. September 2003 in Kraft. Sie bedarf der Genehmigung durch den Regierungsrat 2).
+<sup>1</sup> Die Landeskanzlei besteht aus:
 
-1) GS 30.664, SGS 147.11
-2) Vom Regierungsrat am 19. August 2003 genehmigt.
+- a. der Landeskanzlei im engeren Sinn und
+- b. dem Staatsarchiv, das eine Dienststelle der Landeskanzlei ist.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Die Landeskanzlei wird vom Landschreiber oder der Landschreiberin geleitet. Die Stellvertretung obliegt dem 2. Landschreiber oder der 2. Landschreiberin.
 
-GS 34.1142
+<sup>3</sup> Die Aufsicht über die Landeskanzlei übt das Regierungspräsidium aus.
 
-147.11
+###### § 2 Organisation
 
-5
+<sup>1</sup> Die Organisation der Landeskanzlei ist Aufgabe der Leitung und wird in einem Organigramm abgebildet.
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+<sup>2</sup> Zur Regelung der Aufgaben und Leistungen des Staatsarchivs erlässt die Leitung der Landeskanzlei eine Dienstordnung. Diese ist vom Regierungsrat zu genehmigen.
 
-Inkraft seit
+###### § 3 Aufgaben
 
-Element
+<sup>1</sup> Die Landeskanzlei erbringt für den Landrat einschliesslich seiner Organe und für den Regierungsrat folgende Dienstleistungen:
 
-Wirkung
+- a. Die Vorbereitung der Sitzungen und die Protokollführung,
+- b. den Weibeldienst während der Sitzungen,
+- c. die Führung einer Kontrolle über die hängigen Geschäfte, Eingaben und Aufträge,
+- d. Informations- und Dokumentationsdienste,
+- e. die Beratung des Landratspräsidiums, der leitenden Organe und der Kommissionspräsidien des Landrates sowie des Regierungsrates in Fragen der Planung, der Organisation und der Geschäftsführung sowie hinsichtlich der Kommunikation einschliesslich der Öffentlichkeitsarbeit,
+- f. die Organisation besonderer Anlässe,
+- g. die Besorgung der Kanzleigeschäfte,
+- h. den Empfang und die Zuweisung aller Eingaben,
+- i. die Veröffentlichung, Vervielfältigung und Spedition der Unterlagen,
+- j. die Führung des Rechnungs- und des Personalwesens.
 
-Publiziert mit
+<sup>2</sup> Die Landeskanzlei hat im Rahmen der kantonalen Verwaltung folgende Aufgaben:
 
-14.08.2003
+- a. Die Beratung der kantonalen Verwaltung in gesetzestechnischer und redaktioneller Hinsicht,
+- b. die Kontrolle des Mitberichtsverfahrens,
+- c. die Herausgabe der Gesetzessammlungen und des Amtsblattes in geeigneter Form,
+- d. die Herausgabe eines internen Informationsmediums für die kantonalen Verwaltung,
+- e. die Pflege und Weiterentwicklung des Internet-Auftritts des Kantons,
+- f. die Federführung und Koordination von E-Government.
 
-01.09.2003
+<sup>3</sup> Die Landeskanzlei erbringt hinsichtlich der Aussenbeziehungen des Kantons folgende Leistungen:
 
-Erlass
+- a. Die Koordination und Dokumentation der interkantonalen und grenzüberschreitenden Aufgaben und Programme,
+- b. die Koordination, Beratung und Unterstützung in der Interessenvertretung des Kantons gegenüber dem Bund,
+- c. die Führung des Sekretariates der Nordwestschweizer Regierungskonferenz,
+- d. die Führung des Sekretariates der Interparlamentarischen Konferenz der Nordwestschweiz,
+- e. die Führung der Sekretariate interparlamentarischer Kommissionen.
 
-Erstfassung
+<sup>4</sup> Der Landeskanzlei obliegen betreffend Wahlen und Abstimmungen folgende Aufgaben:
 
-GS 34.1142
+- a. Die Abwicklung aller mit der Ausübung von Volksrechten in Beziehung stehenden Geschäfte,
+- b. die Vorbereitung und Durchführung der eidgenössischen und kantonalen Wahlen und Abstimmungen,
+- c. die Antragstellung zu allen Sachgeschäften betreffend Wahlen und Abstimmungen einschliesslich Stimmrechtsbeschwerden nach dem Gesetz über die politischen Rechte[^2].
 
-27.11.2007
+<sup>5</sup> Die Landeskanzlei übernimmt folgende weiteren Aufgaben:
 
-01.01.2008
+- a. Die Umsetzung des Öffentlichkeitsprinzips für die Belange des Regierungsrats sowie die weiteren Pflichten, die ihr in der Informations- und Datenschutzverordnung[^3] übertragen werden,
+- b. die Führung des Rechnungs- und des Personalwesens der Finanzkontrolle, des Ombudsman und der Aufsichtsstelle Datenschutz,
+- c. Beglaubigungen,
+- d. die Ordnung der Nutzung und der Vermietung von Räumlichkeiten im Regierungsgebäude sowie
+- e. weitere Aufgaben, die ihr in Gesetzen, Verordnungen und mit besonderen Beschlüssen zugewiesen werden.
 
-§ 4 Abs. 1, lit. d., 6.
+GS 2015.012
 
-eingefügt
+# Änderungstabelle - Nach Beschlussdatum
 
-GS 36.400
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 03.03.2015 | 03.03.2015 | Erlass | Erstfassung | GS 2015.012 |
 
-* Änderungstabellen am Schluss des Erlasses
+# Änderungstabelle - Nach Paragraf
 
-GS 34.1142
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 03.03.2015 | 03.03.2015 | Erstfassung | GS 2015.012 |
 
-147.11
-
-6
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-14.08.2003
-
-01.09.2003
-
-Erstfassung
-
-GS 34.1142
-
-§ 4 Abs. 1, lit. d., 6.
-
-27.11.2007
-
-01.01.2008
-
-eingefügt
-
-GS 36.400
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1142
-
-1
-
-Anhang zu SGS 147.11
-
-Anhang: Organigramm
-
-Landrat
-
-Regierungsrat
-
-Landeskanzlei
-
-Büromaterialverwaltung*
-
-Publkationen /
-Informatik
-
-....
-*
-
-Parlamentsdienst
-
-Staatsarchiv
-(mit Mikrofilmstelle)
-
-Zentrale
-Dienste
-
-Rechnungsu. Personalwesen
-
-= funktionelles Weisungsrecht.
-= administrativ/personell der Bildungs-, Kultur- und Sportdirektion unterstellt.
-
-80 - 1.1.2008
+[^1]: SGS 140.1, GS 28.448
+[^2]: GS 27.820, SGS 120
+[^3]: GS 37.1185, SGS 162.11
