@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 25.01"
 title: "Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/170676/fr"
+version: "2015-03-04"
+source: "https://www.lexfind.ch/tolv/170677/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30970"
 format: "pdf"
 ---
@@ -307,8 +307,7 @@ Art. 30B(19) Fréquence
 Les contrôles spécifiques sont effectués une fois tous les 2 ans. En cas de modification notable des émissions d'une installation, le délai peut être modifié en ce qui la concerne par le
 département chargé de l'environnement.
 Art. 30C(19) Types d’installations
-1 Les nouvelles installations d'une puissance calorifique inférieure ou égale à 350 kW ainsi que les installations existantes d'une puissance calorifique inférieure ou égale à 1 MW sont
-systématiquement contrôlées par les entreprises de ramonage.
+1 Les installations existantes ou nouvelles d'une puissance calorifique inférieure ou égale à 1 MW sont systématiquement contrôlées par les entreprises de ramonage. (22)
 2 Le contrôle des autres installations est de la responsabilité des organes désignés par le règlement sur la protection de l'air, du 22 février 2012.
 
 Section 2(3) Valeurs limites d’émissions – Exigences
@@ -709,9 +708,11 @@ R d’application de la loi sur le ramonage et les contrôles spécifiques des �
 
 07.11.2012
 19.12.2012
+25.02.2015
 
 14.11.2012
 01.01.2013
+04.03.2015
 
 Modifications :
 1. n. : 13A; n.t. : 58/d 24°
@@ -744,3 +745,4 @@ a. : paragraphe 2 de la section 2 du chap. IV, 19, 20
 a. : 10/e (d. : 10/f-m >> 10/e-l)
 20. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 1/3, 2/1b
 21. n.t. : 1/2, 2/1a, 2/2, 2/6
+22. n.t. : 30C/1
