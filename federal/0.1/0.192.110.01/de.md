@@ -4,8 +4,8 @@ sr: "0.192.110.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/896"
 title: "Übereinkommen vom 9. Dezember 1994 über die Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal"
 lang: "de"
-version: "2012-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/896/20120315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-896-20120315-de-pdf-a.pdf"
+version: "2015-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/896/20150304/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-896-20150304-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20072
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. November 2007
 In Kraft getreten für die Schweiz am 9. Dezember 2007
 
-(Stand am 15. März 2012)
+(Stand am 4. März 2015)
 
 Die Vertragsstaaten dieses Übereinkommens,
 zutiefst besorgt über die wachsende Zahl von Todesfällen und Verletzungen durch
@@ -69,6 +69,7 @@ von Angriffen gegen Personal der Vereinten Nationen und beigeordnetes Personal
 und zur Bestrafung derjenigen, die solche Angriffe durchgeführt haben, getroffen
 werden müssen,
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Begriffsbestimmungen
@@ -105,12 +106,14 @@ Vereinten Nationen durchgeführt wird,
 i) wenn der Einsatz dem Zweck der Wahrung oder Wiederherstellung des
 Weltfriedens und der internationalen Sicherheit dient, oder
 ii) wenn der Sicherheitsrat oder die Generalversammlung für die Zwecke
-dieses Übereinkommens erklärt hat, dass ein aussergewöhnliches Risiko für die Sicherheit des an dem Einsatz teilnehmenden Personals besteht;
+dieses Übereinkommens erklärt hat, dass ein aussergewöhnliches Risi-
 
-Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal
+Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal.
+Übereink.
 
 0.192.110.01
 
+ko für die Sicherheit des an dem Einsatz teilnehmenden Personals besteht;
 d)
 
 bedeutet «Gaststaat» ein Staat, in dessen Hoheitsgebiet ein Einsatz der Vereinten Nationen durchgeführt wird;
@@ -157,6 +160,7 @@ Gaststaat.
 3
 
 0.192.110.01
+
 Art. 6
 
 Internationale Organisationen
@@ -205,7 +209,8 @@ Abkommen von 1949 behandelt.
 
 4
 
-Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal
+Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal.
+Übereink.
 
 Art. 9
 
@@ -324,7 +329,8 @@ Auslieferung
 
 6
 
-Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal
+Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal.
+Übereink.
 
 0.192.110.01
 
@@ -434,7 +440,8 @@ Menschenrechtsstandards, wie sie in völkerrechtlichen Übereinkünften enthalte
 sowie des Personals der Vereinten Nationen und des beigeordneten Personals oder der Pflicht dieses Personals zur Achtung dieses Rechts und dieser
 Standards;
 
-Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal
+Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal.
+Übereink.
 
 0.192.110.01
 
@@ -491,7 +498,6 @@ Auf Antrag eines oder mehrerer Vertragsstaaten und mit Genehmigung der Mehrheit
 der Vertragsstaaten beruft der Generalsekretär der Vereinten Nationen eine Sitzung
 der Vertragsstaaten zur Überprüfung der Durchführung des Übereinkommens und
 im Zusammenhang mit seiner Anwendung etwa aufgetretener Probleme ein.
-
 9
 
 0.192.110.01
@@ -543,11 +549,12 @@ Geschehen zu New York am 9. Dezember 1994.
 
 10
 
-Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal
+Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal.
+Übereink.
 
 0.192.110.01
 
-Geltungsbereich am 15. März 20124
+Geltungsbereich am 4. März 20154
 Vertragsstaaten
 
 Ratifikation
@@ -580,6 +587,7 @@ Dänemark
 Deutschland*
 Dominikanische Republik
 Ecuador
+El Salvador*
 Estland*
 Fidschi
 Finnland
@@ -591,13 +599,11 @@ Guyana
 Irland
 Island
 Italien
-Jamaika
-Japan
 
 30. März
 2001 B
-6. Januar
 1997
+6. Januar
 3. August
 2000 B
 4. Dezember 2000
@@ -615,8 +621,8 @@ Japan
 2002 B
 4. Juni
 1998 B
-27. Oktober
 2008 B
+27. Oktober
 27. August
 1997 B
 22. September 2004 B
@@ -633,6 +639,8 @@ Japan
 16. März
 2012 B
 28. Dezember 2000 B
+25. Juni
+2013 B
 8. März
 2006 B
 1. April
@@ -653,9 +661,6 @@ Japan
 2001 B
 5. April
 1999
-8. September 2000 B
-6. Juni
-1995
 
 29. April
 2001
@@ -700,6 +705,8 @@ Japan
 2012
 27. Januar
 2001
+25. Juli
+2013
 7. April
 2006
 1. Mai
@@ -721,14 +728,12 @@ Japan
 2001
 5. Mai
 1999
-8. Oktober
-2000
-15. Januar
-1999
 
 4
 
-AS 2007 6929, 2009 3189 und 2012 1553. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2007 6929, 2009 3189, 2012 1553 und 2015 827.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 11
 
@@ -744,7 +749,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Kanada
+Jamaika
+Japan
+Kanada*
 Kenia
 Korea (Nord-)*
 Korea (Süd-)
@@ -775,6 +782,7 @@ Sint Eustatius und Saba)
 Sint Maarten
 Norwegen
 Österreich
+Palästina
 Panama
 Paraguay
 Philippinen
@@ -782,12 +790,10 @@ Polen
 Portugal
 Rumänien
 Russland
-Samoa
-Saudi-Arabien*
-Schweden
-Schweiz
-Senegal
 
+8. September 2000 B
+6. Juni
+1995
 3. April
 2002
 19. Oktober
@@ -831,6 +837,10 @@ Senegal
 7. Februar
 2002
 
+8. Oktober
+2000
+1999
+15. Januar
 3. Mai
 2002
 18. November 2004
@@ -886,6 +896,8 @@ Senegal
 3. Juli
 1995
 6. September 2000 B
+2. Januar
+2015 B
 4. April
 1996
 30. Dezember 2008 B
@@ -898,50 +910,37 @@ Senegal
 29. Dezember 1997
 25. Juni
 2001
-19. August
-2005
-22. März
-2010 B
-25. Juni
-1996
-9. November 2007 B
-9. Juni
-1999
 
 9. März
-2002
 9. März
-2002
 15. Januar
-1999
 6. Oktober
-2000
+1. Februar
 15. Januar
-1999
 29. Januar
-2009
 15. Januar
-1999
 21. Juni
-2000
 15. Januar
-1999
 15. Januar
-1999
 25. Juli
-2001
-18. September 2005
-21. April
-2010
-15. Januar
-1999
-9. Dezember 2007
-9. Juli
-1999
 
 12
 
-Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal
+2002
+2002
+1999
+2000
+2015
+1999
+2009
+1999
+2000
+1999
+1999
+2001
+
+Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal.
+Übereink.
 
 0.192.110.01
 
@@ -953,6 +952,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Samoa
+Saudi-Arabien*
+Schweden
+Schweiz
+Senegal
 Serbien
 Singapur
 Slowakei*
@@ -969,8 +973,18 @@ Ungarn
 Uruguay
 Usbekistan
 Vereinigtes Königreich**
+Insel Man
 Zypern**
 
+19. August
+2005
+22. März
+2010 B
+25. Juni
+1996
+9. November 2007 B
+9. Juni
+1999
 31. Juli
 2003 B
 26. März
@@ -999,15 +1013,25 @@ Zypern**
 1996 B
 6. Mai
 1998
+19. Februar
+2013
 1. Juli
 2003 B
 
+18. September 2005
+21. April
+2010
+1999
+15. Januar
+9. Dezember 2007
+9. Juli
+1999
 30. August
 2003
 15. Januar
 1999
-15. Januar
 1999
+15. Januar
 20. Februar
 2004
 15. Januar
@@ -1023,30 +1047,28 @@ Zypern**
 8. September 2004
 15. Januar
 1999
-15. Januar
 1999
+15. Januar
 12. August
 1999
 3. Oktober
 1999
-15. Januar
 1999
 15. Januar
+15. Januar
 1999
+21. März
+2013
 31. Juli
 2003
 
-*
-**
-
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
+französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 a
 
-Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
 
 13
