@@ -4,8 +4,8 @@ sr: "0.192.110.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/896"
 title: "Convenzione del 9 dicembre 1994 sulla sicurezza del personale delle Nazioni Unite e del personale associato"
 lang: "it"
-version: "2012-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/896/20120315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-896-20120315-it-pdf-a.pdf"
+version: "2015-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/896/20150304/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-896-20150304-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,39 +21,40 @@ Approvata dall'Assemblea federale il 22 giugno 20072
 Ratificata con strumenti depositati dalla Svizzera il 9 novembre 2007
 Entrata in vigore per la Svizzera il 9 dicembre 2007
 
-(Stato 15 marzo 2012)
+(Stato 4 marzo 2015)
 
 Gli Stati parte alla presente Convenzione,
 profondamente preoccupati per l’aumentato numero dei morti e dei feriti fra i membri del personale delle Nazioni Unite e del personale associato, causato da attacchi
-deliberati,
+deliberati;
 tenendo presente che gli attentati o gli altri maltrattamenti ai danni del personale che
 opera per conto delle Nazioni Unite sono ingiustificabili e inaccettabili, da parte di
-chiunque provengano,
+chiunque provengano;
 riconoscendo che le operazioni delle Nazioni Unite vengono condotte nell’interesse
 collettivo della comunità internazionale ed in conformità con i principi e con gli
-obiettivi dello Statuto delle Nazioni Unite3,
+obiettivi dello Statuto delle Nazioni Unite3;
 consapevoli dell’importante contributo apportato dal personale delle Nazioni Unite e
 dal personale associato agli sforzi compiuti dalle Nazioni Unite nel campo della
 diplomazia preventiva, del ripristino, del mantenimento e del consolidamento della
-pace e delle operazioni umanitarie e di altro genere,
+pace e delle operazioni umanitarie e di altro genere;
 consapevoli delle disposizioni esistenti che mirano a garantire la sicurezza del personale delle Nazioni Unite e del personale associato, ed in particolare dei provvedimenti adottati a tale riguardo dai principali organi dell’Organizzazione delle Nazioni
-Unite,
+Unite;
 riconoscendo tuttavia che le misure attualmente in vigore per proteggere il personale
-delle Nazioni Unite ed il personale associato sono insufficienti,
+delle Nazioni Unite ed il personale associato sono insufficienti;
 consapevoli che l’efficacia e la sicurezza delle operazioni delle Nazioni Unite è
-maggiore quando tali operazioni vengono condotte con il consenso e la collaborazione dello Stato ospite,
+maggiore quando tali operazioni vengono condotte con il consenso e la collaborazione dello Stato ospite;
 chiedendo a tutti gli Stati in cui è dispiegato il personale delle Nazioni Unite ed il
 personale associato, ed a tutti coloro sui quali tale personale deve poter contare, di
 potersi appoggiare senza riserve al fine di facilitare lo svolgimento delle operazioni
-delle Nazioni Unite e di garantire l’assolvimento del proprio mandato,
+delle Nazioni Unite e di garantire l’assolvimento del proprio mandato;
+
 RU 2007 6919; FF 2006 8161
-Il testo originale francese é pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
+Dal testo originale francese.
 RU 2007 6917
-3
 RS 0.120
+
 1
+2
+3
 
 1
 
@@ -64,6 +65,7 @@ Organizzazioni internazionali
 convinti che sia necessario adottare urgentemente misure adeguate ed efficaci per
 prevenire gli attentati contro il personale delle Nazioni Unite ed il personale associato, nonché punire gli autori di tali attentati,
 hanno concordato quanto segue:
+
 Art. 1
 
 Definizioni
@@ -106,18 +108,19 @@ d)
 per «Stato ospite» si intende uno Stato sul territorio del quale viene condotta
 un’operazione delle Nazioni Unite;
 
-Sicurezza del personale delle Nazioni Unite e del personale associato
-
 e)
-
-Art. 2
-
-0.192.110.01
 
 per «Stato di transito» si intende uno Stato, diverso dallo Stato ospite, sul
 territorio del quale si trovano in transito o sono temporaneamente presenti il
+
+Sicurezza del personale delle Nazioni Unite e del personale associato. Conv.
+
+0.192.110.01
+
 personale delle Nazioni Unite o il personale associato o il loro materiale,
 nell’ambito di un’operazione delle Nazioni Unite.
+Art. 2
+
 Campo di applicazione
 
 1. La presente Convenzione si applica al personale delle Nazioni Unite ed al personale associato, come pure alle operazioni delle Nazioni Unite, in base alle definizioni di cui all’articolo 1.
@@ -163,15 +166,14 @@ b)
 
 si asterranno dal compiere atti o svolgere attività incompatibili con l’imparzialità e l’internazionalità delle loro funzioni.
 
+2. Il Segretario Generale dell’Organizzazione delle Nazioni Unite adotterà tutte le
+misure adeguate per garantire il rispetto di tutti gli obblighi.
 3
 
 0.192.110.01
+Art. 7
 
 Organizzazioni internazionali
-
-2. Il Segretario Generale dell’Organizzazione delle Nazioni Unite adotterà tutte le
-misure adeguate per garantire il rispetto di tutti gli obblighi.
-Art. 7
 
 Obbligo di garantire la sicurezza del personale delle Nazioni Unite e
 del personale associato
@@ -232,14 +234,14 @@ d)
 
 tentare di commettere un attentato di tal genere; e
 
-Sicurezza del personale delle Nazioni Unite e del personale associato
-
 e)
-
-0.192.110.01
 
 partecipare come complice a tale attentato o ad un tentativo di commetterlo,
 ovvero di organizzarne od ordinarne l’esecuzione,
+
+Sicurezza del personale delle Nazioni Unite e del personale associato. Conv.
+
+0.192.110.01
 
 sarà considerato da ogni Stato parte un’infrazione secondo la propria legislazione
 interna.
@@ -298,18 +300,20 @@ a)
 adottando tutti i provvedimenti possibili al fine di impedire che nei rispettivi
 territori si preparino infrazioni destinate ad essere perpetrate all’interno o al
 di fuori dei loro territori;
-5
 
-0.192.110.01
 b)
-
-Art. 12
-
-Organizzazioni internazionali
 
 scambiando informazioni, in conformità con la legislazione nazionale, e
 coordinando i provvedimenti amministrativi e di altro genere da adottare, a
+5
+
+0.192.110.01
+
+Organizzazioni internazionali
+
 seconda dei casi, allo scopo di prevenire che vengano commesse le infrazioni.
+Art. 12
+
 Scambio di informazioni
 
 1. Nelle modalità previste dalla sua legislazione interna, qualora vi sia motivo di
@@ -359,7 +363,7 @@ Le autorità adotteranno le loro decisioni con le stesse modalità seguite per l
 
 6
 
-Sicurezza del personale delle Nazioni Unite e del personale associato
+Sicurezza del personale delle Nazioni Unite e del personale associato. Conv.
 
 Art. 15
 
@@ -476,7 +480,7 @@ sull’organizzazione dell’arbitrato, una delle due potrà sottoporre la contr
 
 8
 
-Sicurezza del personale delle Nazioni Unite e del personale associato
+Sicurezza del personale delle Nazioni Unite e del personale associato. Conv.
 
 0.192.110.01
 
@@ -554,11 +558,11 @@ Fatto a New York il 9 dicembre 1994.
 
 10
 
-Sicurezza del personale delle Nazioni Unite e del personale associato
+Sicurezza del personale delle Nazioni Unite e del personale associato. Conv.
 
 0.192.110.01
 
-Campo d'applicazione il 15 marzo 20124
+Campo d’applicazione il 4 marzo 20154
 Stati partecipanti
 
 Ratifica
@@ -582,7 +586,7 @@ Brasile
 Brunei
 Bulgaria
 Burkina Faso
-Canada
+Canada*
 Ceca, Repubblica
 Cile
 Cina*
@@ -592,11 +596,12 @@ Cipro**
 Corea (Nord)*
 Corea (Sud)
 Costa Rica*
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Danimarca
 Dominicana, Repubblica
 Ecuador
+El Salvador*
 Estonia*
 Figi
 Filippine
@@ -635,6 +640,7 @@ Germania*
 11 aprile
 16 marzo
 28 dicembre
+25 giugno
 8 marzo
 1° aprile
 17 giugno
@@ -677,6 +683,7 @@ Entrata in vigore
 1995
 2012 A
 2000 A
+2013 A
 2006 A
 1999
 1997
@@ -715,6 +722,7 @@ Entrata in vigore
 15 gennaio
 15 aprile
 27 gennaio
+25 luglio
 7 aprile
 1° maggio
 15 gennaio
@@ -753,6 +761,7 @@ Entrata in vigore
 1999
 2012
 2001
+2013
 2006
 1999
 1999
@@ -760,7 +769,7 @@ Entrata in vigore
 2000
 1999
 
-RU 2007 6929, 2009 3189 e 2012 1553.
+RU 2007 6919, 2009 3189, 2012 1553 e 2015 827.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -806,20 +815,20 @@ Nauru
 Nepal*
 Norvegia
 Nuova Zelanda
-Paesi Bassi*
+Paesi Bassi* a
 Aruba
 Curaçao
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Sint Maarten
+Palestina
 Panama
 Paraguay
 Polonia
 Portogallo
 Regno Unito**
+Man, Isola di
 Romania
-Russia
-Samoa
 
 8 settembre
 6 giugno
@@ -955,53 +964,53 @@ Samoa
 
 7 febbraio
 7 febbraio
+2 gennaio
 4 aprile
 30 dicembre
 22 maggio
 14 ottobre
 6 maggio
+19 febbraio
 29 dicembre
-25 giugno
-19 agosto
 
 2002
 2002
+2015 A
 1996
 2008 A
 2000
 1998
 1998
+2013
 1997
-2001
-2005
 
 9 marzo
 9 marzo
+1° febbraio
 15 gennaio
 29 gennaio
 21 giugno
 15 gennaio
 15 gennaio
+21 marzo
 15 gennaio
-25 luglio
-18 settembre
 
 2002
 2002
+2015
 1999
 2009
 2000
 1999
 1999
+2013
 1999
-2001
-2005
 
 12
 
 Entrata in vigore
 
-Sicurezza del personale delle Nazioni Unite e del personale associato
+Sicurezza del personale delle Nazioni Unite e del personale associato. Conv.
 
 Stati partecipanti
 
@@ -1010,6 +1019,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Russia
+Samoa
 Senegal
 Serbia
 Singapore
@@ -1028,6 +1039,8 @@ Ungheria
 Uruguay
 Uzbekistan
 
+25 giugno
+19 agosto
 9 giugno
 31 luglio
 26 marzo
@@ -1050,6 +1063,8 @@ Uzbekistan
 
 Entrata in vigore
 
+2001
+2005
 1999
 2003 A
 1996 A
@@ -1068,6 +1083,8 @@ Entrata in vigore
 1999
 1996 A
 
+25 luglio
+18 settembre
 9 luglio
 30 agosto
 15 gennaio
@@ -1086,6 +1103,8 @@ Entrata in vigore
 3 ottobre
 15 gennaio
 
+2001
+2005
 1999
 2003
 1999
@@ -1105,11 +1124,12 @@ Entrata in vigore
 1999
 
 * Riserve e dichiarazioni.
-**Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+** Obiezioni.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e
+inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Al Regno in Europa.
 
 13
 

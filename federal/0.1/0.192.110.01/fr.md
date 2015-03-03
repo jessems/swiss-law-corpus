@@ -4,8 +4,8 @@ sr: "0.192.110.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/896"
 title: "Convention du 9 décembre 1994 sur la sécurité du personnel des Nations Unies et du personnel associé"
 lang: "fr"
-version: "2012-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/896/20120315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-896-20120315-fr-pdf-a.pdf"
+version: "2015-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/896/20150304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-896-20150304-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 22 juin 20071
 Instrument de ratification déposé par la Suisse le 9 novembre 2007
 Entrée en vigueur pour la Suisse le 9 décembre 2007
 
-(Etat le 15 mars 2012)
+(Etat le 4 mars 2015)
 
 Les Etats parties à la présente Convention,
 profondément préoccupés par le nombre croissant de morts et de blessés causé,
@@ -62,6 +62,7 @@ convaincus de la nécessité d’adopter d’urgence des mesures appropriées et
 pour la prévention des atteintes contre le personnel des Nations Unies et le personnel
 associé, ainsi que pour le châtiment des auteurs de telles atteintes,
 sont convenus de ce qui suit:
+
 Art. 1
 
 Définitions
@@ -70,21 +71,22 @@ Aux fins de la présente Convention:
 a)
 
 «Personnel des Nations Unies» s’entend:
-i) Des personnes engagées ou déployées par le Secrétaire général de
+i) des personnes engagées ou déployées par le Secrétaire général de
 l’Organisation des Nations Unies en tant que membres des éléments
 militaire, de police ou civil d’une opération des Nations Unies;
-ii) Des autres fonctionnaires et experts en mission de l’Organisation des
+ii) des autres fonctionnaires et experts en mission de l’Organisation des
 Nations Unies ou de ses institutions spécialisées ou de l’Agence internationale de l’énergie atomique qui sont présents à titre officiel dans la
 zone où une opération des Nations Unies est menée;
 
 b)
 
 «Personnel associé» s’entend:
-i) Des personnes affectées par un gouvernement ou par une organisation
-intergouvernementale avec l’accord de l’organe compétent de l’Organisation des Nations Unies;
-ii) Des personnes engagées par le Secrétaire général de l’Organisation des
+i) des personnes affectées par un gouvernement ou par une organisation
+intergouvernementale avec l’accord de l’organe compétent de
+l’Organisation des Nations Unies;
+ii) des personnes engagées par le Secrétaire général de l’Organisation des
 Nations Unies, par une institution spécialisée ou par l’Agence internationale de l’énergie atomique; et
-iii) Des personnes déployées par une organisation ou une institution non
+iii) des personnes déployées par une organisation ou une institution non
 gouvernementale humanitaire en vertu d’un accord avec le Secrétaire
 général de l’Organisation des Nations Unies, avec une institution spécialisée ou avec l’Agence internationale de l’énergie atomique,
 pour mener des activités à l’appui de l’exécution du mandat d’une opération
@@ -97,9 +99,9 @@ c)
 «Opération des Nations Unies» s’entend d’une opération établie par l’organe
 compétent de l’Organisation des Nations Unies conformément à la Charte
 des Nations Unies et menée sous l’autorité et le contrôle des Nations Unies:
-i) Lorsque l’opération vise à maintenir ou à rétablir la paix et la sécurité
-internationales; ou
-ii) Lorsque le Conseil de sécurité ou l’Assemblée générale a déclaré aux
+i) lorsque l’opération vise à maintenir ou à rétablir la paix et la sécurité
+internationales, ou
+ii) lorsque le Conseil de sécurité ou l’Assemblée générale a déclaré aux
 fins de la présente Convention qu’il existe un risque exceptionnel pour
 la sécurité du personnel participant à l’opération;
 
@@ -108,19 +110,18 @@ d)
 «Etat hôte» s’entend d’un Etat sur le territoire duquel une opération des
 Nations Unies est menée;
 
+Sécurité du personnel des Nations Unies et du personnel associé. Conv.
+
 e)
-
-«Etat de transit» s’entend d’un Etat, autre que l’Etat hôte, sur le territoire
-duquel du personnel des Nations Unies ou du personnel associé ou leur
-matériel se trouvent en transit ou sont temporairement présents dans le cadre
-d’une opération des Nations Unies.
-
-Sécurité du personnel des Nations Unies
 
 Art. 2
 
 0.192.110.01
 
+«Etat de transit» s’entend d’un Etat, autre que l’Etat hôte, sur le territoire
+duquel du personnel des Nations Unies ou du personnel associé ou leur
+matériel se trouvent en transit ou sont temporairement présents dans le cadre
+d’une opération des Nations Unies.
 Champ d’application
 
 1. La présente Convention s’applique au personnel des Nations Unies et au personnel associé ainsi qu’aux opérations des Nations Unies, selon les définitions données
@@ -162,21 +163,21 @@ Respect des lois et règlements
 exigences de leurs fonctions, le personnel des Nations Unies et le personnel associé:
 a)
 
-Respectent les lois et règlements de l’Etat hôte et de l’Etat de transit; et
+respectent les lois et règlements de l’Etat hôte et de l’Etat de transit; et
 
 b)
 
-S’abstiennent de toute action ou activité incompatible avec le caractère
+s’abstiennent de toute action ou activité incompatible avec le caractère
 impartial et international de leurs fonctions.
-
-2. Le Secrétaire général de l’Organisation des Nations Unies prend toutes les mesures appropriées pour assurer le respect de ces obligations.
 
 3
 
 0.192.110.01
-Art. 7
 
 Organisations internationales
+
+2. Le Secrétaire général de l’Organisation des Nations Unies prend toutes les mesures appropriées pour assurer le respect de ces obligations.
+Art. 7
 
 Obligation d’assurer la sécurité du personnel des Nations Unies et
 du personnel associé
@@ -198,9 +199,10 @@ Art. 8
 Obligation de relâcher ou de rendre à l’Organisation le personnel des
 Nations Unies et le personnel associé capturé ou détenu
 
-Sauf disposition contraire d’un éventuel accord sur le statut des forces, si des membres du personnel des Nations Unies ou du personnel associé sont capturés ou détenus dans le cadre de l’exercice de leurs fonctions et si leur identité a été établie, ils
-ne peuvent être soumis à un interrogatoire et ils doivent être promptement relâchés
-et rendus à l’Organisation des Nations Unies ou à une autre autorité appropriée.
+Sauf disposition contraire d’un éventuel accord sur le statut des forces, si des
+membres du personnel des Nations Unies ou du personnel associé sont capturés ou
+détenus dans le cadre de l’exercice de leurs fonctions et si leur identité a été établie,
+ils ne peuvent être soumis à un interrogatoire et ils doivent être promptement relâchés et rendus à l’Organisation des Nations Unies ou à une autre autorité appropriée.
 Dans l’intervalle, ils doivent être traités conformément aux normes universellement
 reconnues en matière de droits de l’homme ainsi qu’aux principes et à l’esprit des
 Conventions de Genève de 1949.
@@ -215,34 +217,34 @@ le personnel associé
 
 a)
 
-De commettre un meurtre ou un enlèvement ou de porter toute autre atteinte
+de commettre un meurtre ou un enlèvement ou de porter toute autre atteinte
 contre la personne ou la liberté d’un membre du personnel des Nations
 Unies ou du personnel associé;
 
 b)
 
-De porter contre les locaux officiels, le domicile privé ou les moyens de
+de porter contre les locaux officiels, le domicile privé ou les moyens de
 transport d’un membre du personnel des Nations Unies ou du personnel
 associé une atteinte accompagnée de violences de nature à mettre sa personne ou sa liberté en danger;
 
 c)
 
-De menacer de commettre une telle atteinte dans le but de contraindre une
+de menacer de commettre une telle atteinte dans le but de contraindre une
 personne physique ou morale à accomplir un acte quelconque ou à s’en
 abstenir;
 
 d)
 
-De tenter de porter une telle atteinte; et
+de tenter de porter une telle atteinte; et
+
+Sécurité du personnel des Nations Unies et du personnel associé. Conv.
 
 e)
 
-De participer en tant que complice à une telle atteinte ou à une tentative de
-commettre une telle atteinte, ou d’en organiser ou ordonner la perpétration,
-
-Sécurité du personnel des Nations Unies
-
 0.192.110.01
+
+de participer en tant que complice à une telle atteinte ou à une tentative de
+commettre une telle atteinte, ou d’en organiser ou ordonner la perpétration,
 
 est considéré par chaque Etat partie comme une infraction au regard de sa propre
 législation interne.
@@ -256,26 +258,26 @@ Compétence
 fins de connaître des infractions visées à l’art. 9 dans les cas ci-après:
 a)
 
-Lorsque l’infraction est commise sur le territoire dudit Etat ou à bord d’un
+lorsque l’infraction est commise sur le territoire dudit Etat ou à bord d’un
 navire ou d’un aéronef immatriculé dans ledit Etat;
 
 b)
 
-Lorsque l’auteur présumé de l’infraction a la nationalité dudit Etat.
+lorsque l’auteur présumé de l’infraction a la nationalité dudit Etat.
 
 2. Un Etat partie peut également établir sa compétence aux fins de connaître de
 l’une quelconque de ces infractions:
 a)
 
-Lorsqu’elle est commise par une personne apatride qui a sa résidence habituelle dans ledit Etat; ou
+lorsqu’elle est commise par une personne apatride qui a sa résidence habituelle dans ledit Etat; ou
 
 b)
 
-Lorsque la victime est un ressortissant dudit Etat; ou
+lorsque la victime est un ressortissant dudit Etat; ou
 
 c)
 
-Lorsqu’elle est commise dans le but de contraindre ledit Etat à accomplir un
+lorsqu’elle est commise dans le but de contraindre ledit Etat à accomplir un
 acte quelconque ou à s’en abstenir.
 
 3. Tout Etat partie qui a établi sa compétence pour les cas visés au par. 2 le notifie
@@ -296,23 +298,22 @@ le personnel associé
 Les Etats parties coopèrent à la prévention des infractions visées à l’art. 9, notamment:
 a)
 
-En prenant toutes les mesures possibles pour empêcher que ne se préparent
+en prenant toutes les mesures possibles pour empêcher que ne se préparent
 sur leurs territoires respectifs de telles infractions destinées à être commises
 à l’intérieur ou en dehors de leurs territoires; et
-
-b)
-
-En échangeant des renseignements conformément à leur législation nationale
-et en coordonnant les mesures administratives et autres à prendre, le cas
-échéant, afin de prévenir la perpétration de ces infractions.
 
 5
 
 0.192.110.01
+b)
+
 Art. 12
 
 Organisations internationales
 
+en échangeant des renseignements conformément à leur législation nationale
+et en coordonnant les mesures administratives et autres à prendre, le cas
+échéant, afin de prévenir la perpétration de ces infractions.
 Echange de renseignements
 
 1. Dans les conditions prévues dans sa législation interne, s’il a des raisons de
@@ -339,21 +340,21 @@ législation interne et sans délai, au Secrétaire général de l’Organisatio
 Unies et, soit directement soit par l’entremise de ce dernier:
 a)
 
-A l’Etat sur le territoire duquel l’infraction a été commise;
+à l’Etat sur le territoire duquel l’infraction a été commise;
 
 b)
 
-A l’Etat ou aux Etats dont l’auteur présumé de l’infraction est ressortissant
+à l’Etat ou aux Etats dont l’auteur présumé de l’infraction est ressortissant
 ou, si celui-ci est apatride, à l’Etat sur le territoire duquel il a sa résidence
 habituelle;
 
 c)
 
-A l’Etat ou aux Etats dont la victime est ressortissant; et
+à l’Etat ou aux Etats dont la victime est ressortissant; et
 
 d)
 
-A tous les autres Etats intéressés.
+à tous les autres Etats intéressés.
 
 Art. 14
 
@@ -367,7 +368,7 @@ conditions que pour toute infraction de droit commun de nature grave conforméme
 
 6
 
-Sécurité du personnel des Nations Unies
+Sécurité du personnel des Nations Unies et du personnel associé. Conv.
 
 Art. 15
 
@@ -387,9 +388,10 @@ requis.
 3. Les Etats parties qui ne subordonnent pas l’extradition à l’existence d’un traité
 reconnaissent ces infractions comme cas d’extradition entre eux conformément aux
 conditions prévues par la législation de l’Etat requis.
-4. Entre Etats parties, chacune de ces infractions est considérée aux fins d’extradition comme ayant été commise tant au lieu de sa perpétration que sur le territoire
-des Etats parties qui ont établi leur compétence conformément au par. 1 ou 2 de
-l’art. 10.
+4. Entre Etats parties, chacune de ces infractions est considérée aux fins
+d’extradition comme ayant été commise tant au lieu de sa perpétration que sur le
+territoire des Etats parties qui ont établi leur compétence conformément au par. 1 ou
+2 de l’art. 10.
 Art. 16
 
 Entraide en matière pénale
@@ -410,13 +412,14 @@ poursuites.
 2. L’auteur présumé de l’infraction est en droit:
 a)
 
-De communiquer sans retard avec le représentant approprié le plus proche de
+de communiquer sans retard avec le représentant approprié le plus proche de
 l’Etat ou des Etats dont il est ressortissant ou qui sont autrement habilités à
-protéger ses droits ou, s’il est apatride, de l’Etat qui, sur demande de l’intéressé, est disposé à protéger ses droits; et
+protéger ses droits ou, s’il est apatride, de l’Etat qui, sur demande de
+l’intéressé, est disposé à protéger ses droits; et
 
 b)
 
-De recevoir la visite d’un représentant de cet Etat ou de ces Etats.
+de recevoir la visite d’un représentant de cet Etat ou de ces Etats.
 
 7
 
@@ -444,32 +447,32 @@ Clauses de sauvegarde
 Aucune disposition de la présente Convention n’affecte:
 a)
 
-L’applicabilité du droit international humanitaire et des normes universellement reconnues en matière de droits de l’homme consacrés dans des instruments internationaux en ce qui concerne la protection des opérations des
+l’applicabilité du droit international humanitaire et des normes universellement reconnues en matière de droits de l’homme consacrés dans des instruments internationaux en ce qui concerne la protection des opérations des
 Nations Unies ainsi que du personnel des Nations Unies et du personnel
 associé, ou le devoir de ces personnels de respecter ledit droit et lesdites
 normes;
 
 b)
 
-Les droits et obligations qu’ont les Etats, en conformité avec la Charte des
+les droits et obligations qu’ont les Etats, en conformité avec la Charte des
 Nations Unies, en ce qui concerne le consentement à l’entrée des personnes
 sur leur territoire;
 
 c)
 
-L’obligation du personnel des Nations Unies et du personnel associé de se
+l’obligation du personnel des Nations Unies et du personnel associé de se
 comporter d’une manière conforme au mandat d’une opération des Nations
 Unies;
 
 d)
 
-Le droit qu’ont les Etats qui fournissent volontairement du personnel en vue
+le droit qu’ont les Etats qui fournissent volontairement du personnel en vue
 d’une opération des Nations Unies de retirer ledit personnel en mettant fin à
 sa participation à l’opération; ou
 
 e)
 
-Le droit à une indemnisation appropriée en cas de décès, d’invalidité,
+le droit à une indemnisation appropriée en cas de décès, d’invalidité,
 d’accident ou de maladie de personnes affectées volontairement par un Etat
 à une opération des Nations Unies imputables à l’exercice de fonctions de
 maintien de la paix.
@@ -489,15 +492,16 @@ est soumis à l’arbitrage, à la demande de l’une des parties. Si, dans les 
 suivent la date de la demande d’arbitrage, les parties sont dans l’incapacité de
 8
 
-Sécurité du personnel des Nations Unies
+Sécurité du personnel des Nations Unies et du personnel associé. Conv.
 
 0.192.110.01
 
 s’entendre sur l’organisation de l’arbitrage, l’une d’entre elles peut soumettre le
 différend à la Cour internationale de Justice en déposant une requête conformément
 au Statut de la Cour.
-2. Tout Etat partie pourra, au moment où il signera la présente Convention, la ratifiera, l’acceptera, l’approuvera ou y adhérera, déclarer qu’il ne se considère pas lié
-par l’ensemble ou une partie des dispositions du par. 1. Les autres Etats parties ne
+2. Tout Etat partie pourra, au moment où il signera la présente Convention, la
+ratifiera, l’acceptera, l’approuvera ou y adhérera, déclarer qu’il ne se considère pas
+lié par l’ensemble ou une partie des dispositions du par. 1. Les autres Etats parties ne
 seront pas liés par le par. 1 ou la partie pertinente de ce paragraphe envers un Etat
 partie qui aura formulé une telle réserve.
 3. Tout Etat partie qui aura formulé une réserve conformément aux dispositions du
@@ -508,7 +512,8 @@ Art. 23
 Réunions d’examen
 
 A la demande d’un ou de plusieurs Etats parties, et avec l’approbation de la majorité
-des Etats parties, le Secrétaire général de l’Organisation des Nations Unies convoque une réunion des Etats parties en vue d’examiner la mise en oeuvre de la Convention ainsi que les problèmes rencontrés dans son application.
+des Etats parties, le Secrétaire général de l’Organisation des Nations Unies convoque une réunion des Etats parties en vue d’examiner la mise en oeuvre de la
+Convention ainsi que les problèmes rencontrés dans son application.
 Art. 24
 
 Signature
@@ -539,7 +544,8 @@ ratification, d’acceptation, d’approbation ou d’adhésion.
 2. Pour tout Etat ratifiant, acceptant ou approuvant la Convention ou y adhérant
 après le dépôt du 22e instrument de ratification, d’acceptation, d’approbation ou
 d’adhésion, la Convention entrera en vigueur le 30e jour suivant la date du dépôt par
-ledit Etat de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
+ledit Etat de son instrument de ratification, d’acceptation, d’approbation ou
+d’adhésion.
 
 9
 
@@ -566,11 +572,11 @@ Fait à New York, le 9 décembre 1994.
 
 10
 
+Sécurité du personnel des Nations Unies et du personnel associé. Conv.
+
 0.192.110.01
 
-Sécurité du personnel des Nations Unies
-
-Champ d’application le 15 mars 20123
+Champ d’application le 4 mars 20153
 Etats parties
 
 Ratification
@@ -595,7 +601,7 @@ Brésil
 Brunéi
 Bulgarie
 Burkina Faso
-Canada
+Canada*
 Chili
 Chine*
 Hong Kong
@@ -608,6 +614,7 @@ Côte d’Ivoire
 Croatie
 Danemark
 Equateur
+El Salvador*
 Espagne
 Estonie*
 Fidji
@@ -615,7 +622,6 @@ Finlande
 France
 Grèce**
 Guatemala
-Guinée
 
 30 mars
 22 avril
@@ -647,6 +653,7 @@ Guinée
 27 mars
 11 avril
 28 décembre
+25 juin
 13 janvier
 8 mars
 1er avril
@@ -654,7 +661,6 @@ Guinée
 9 juin
 3 août
 23 septembre
-7 septembre
 
 3
 
@@ -690,6 +696,7 @@ Entrée en vigueur
 2000 A
 1995
 2000 A
+2013 A
 1998
 2006 A
 1999
@@ -697,7 +704,6 @@ Entrée en vigueur
 2000
 2000 A
 2008 A
-2000 A
 
 29 avril
 15 janvier
@@ -729,6 +735,7 @@ Entrée en vigueur
 26 avril
 15 janvier
 27 janvier
+25 juillet
 15 janvier
 7 avril
 1er mai
@@ -736,7 +743,6 @@ Entrée en vigueur
 9 juillet
 2 septembre
 23 octobre
-7 octobre
 
 2001
 1999
@@ -768,6 +774,7 @@ Entrée en vigueur
 2000
 1999
 2001
+2013
 1999
 2006
 1999
@@ -775,9 +782,8 @@ Entrée en vigueur
 2000
 2000
 2008
-2000
 
-RO 2007 6929, 2009 3189 et 2012 1553
+RO 2007 6929, 2009 3189, 2012 1553, 2015 827.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -794,6 +800,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Guinée
 Guyana
 Hongrie
 Irlande
@@ -822,6 +829,7 @@ Népal*
 Norvège
 Nouvelle-Zélande
 Ouzbékistan
+Palestine
 Panama
 Paraguay
 Pays-Bas* a
@@ -835,9 +843,8 @@ Pologne
 Portugal
 République dominicaine
 République tchèque
-Roumanie
-Royaume-Uni**
 
+7 septembre
 21 mai
 13 juillet
 28 mars
@@ -866,12 +873,14 @@ Royaume-Uni**
 3 juillet
 16 décembre
 3 juillet
+2 janvier
 4 avril
 30 décembre
 7 février
 7 février
 7 février
 
+2000 A
 2004 A
 1999 A
 2002 A
@@ -900,12 +909,14 @@ Royaume-Uni**
 1995
 1998
 1996 A
+2015 A
 1996
 2008 A
 2002
 2002
 2002
 
+7 octobre
 20 juin
 12 août
 27 avril
@@ -934,12 +945,14 @@ Royaume-Uni**
 15 janvier
 15 janvier
 15 janvier
+1er février
 15 janvier
 29 janvier
 9 mars
 9 mars
 9 mars
 
+2000
 2004
 1999
 2002
@@ -968,6 +981,7 @@ Royaume-Uni**
 1999
 1999
 1999
+2015
 1999
 2009
 2002
@@ -981,8 +995,6 @@ Royaume-Uni**
 14 octobre
 16 mars
 13 juin
-29 décembre
-6 mai
 
 2002
 2002
@@ -991,8 +1003,6 @@ Royaume-Uni**
 1998
 2012 A
 1997
-1997
-1998
 
 9 mars
 9 mars
@@ -1000,8 +1010,6 @@ Royaume-Uni**
 21 juin
 15 janvier
 15 avril
-15 janvier
-15 janvier
 15 janvier
 
 2002
@@ -1011,16 +1019,12 @@ Royaume-Uni**
 1999
 2012
 1999
-1999
-1999
 
 12
 
 Entrée en vigueur
 
-0.192.110.01
-
-Sécurité du personnel des Nations Unies
+Sécurité du personnel des Nations Unies et du personnel associé. Conv.
 
 Etats parties
 
@@ -1029,6 +1033,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Roumanie
+Royaume-Uni**
+Ile de Man
 Russie
 Samoa
 Sénégal
@@ -1046,6 +1053,9 @@ Turquie*
 Ukraine
 Uruguay
 
+29 décembre
+6 mai
+19 février
 25 juin
 19 août
 9 juin
@@ -1063,13 +1073,13 @@ Uruguay
 17 août
 3 septembre
 
-*
-**
-
-a
+0.192.110.01
 
 Entrée en vigueur
 
+1997
+1998
+2013
 2001
 2005
 1999
@@ -1087,6 +1097,9 @@ Entrée en vigueur
 1995
 1999
 
+15 janvier
+15 janvier
+21 mars
 25 juillet
 18 septembre
 9 juillet
@@ -1104,6 +1117,9 @@ Entrée en vigueur
 15 janvier
 3 octobre
 
+1999
+1999
+2013
 2001
 2005
 1999
@@ -1121,13 +1137,13 @@ Entrée en vigueur
 1999
 1999
 
-Réserves et déclarations.
-Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies :
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Pour le Royaume en Europe.
+* Réserves et déclarations.
+** Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
+en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section
+des traités internationaux, 3003 Berne.
+a Pour le Royaume en Europe.
 
 13
 
