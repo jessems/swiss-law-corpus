@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.08"
 title: "Règlement sur la protection de l'air"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/173082/fr"
+version: "2015-03-04"
+source: "https://www.lexfind.ch/tolv/173083/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31202"
 format: "pdf"
 ---
@@ -174,22 +174,16 @@ l'arrêt de l'installation pour la durée de l'assainissement.
 dioxyde d'azote et les particules fines sont assainies dans un délai de 3 ans.
 
 Section 3 Autorités compétentes
-Art. 14(1) Installations stationnaires destinées au chauffage
-Installations nouvelles
-
-1 Les installateurs ont l'obligation d'annoncer toute nouvelle installation destinée au chauffage au service de l’air, du bruit et des rayonnements non ionisants (3).
-2 Lorsque l'installation est d'une puissance calorifique inférieure ou égale à 350 kW, les maîtres ramoneurs officiels procèdent au contrôle de la limitation préventive des émissions,
-conformément aux articles 30 et suivants du règlement d'application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée, du 24 mars 1982.
-3 Lorsque l'installation nouvelle est d'une puissance calorifique supérieure à 350 kW, le service de l’air, du bruit et des rayonnements non ionisants (3) délivre l'autorisation, procède au
-contrôle de la limitation préventive des émissions et, le cas échéant, ordonne l'assainissement.
-Installations existantes
-
-4 Le contrôle de la limitation préventive des émissions des installations stationnaires existantes destinées au chauffage des locaux d'une puissance calorifique :
-a) inférieure ou égale à 1 MW est du ressort des maîtres ramoneurs officiels;
-
-b) supérieure à 1 MW est du ressort du service de l’air, du bruit et des rayonnements non ionisants (3).
-5 L'assainissement des installations stationnaires existantes destinées au chauffage des locaux est du ressort du service de l’air, du bruit et des rayonnements non ionisants (3).
+Art. 14(8) Installations stationnaires destinées au chauffage
+1 Les installateurs ont l'obligation d'annoncer toute nouvelle installation destinée au chauffage au service de l’air, du bruit et des rayonnements non ionisants.
+2 Le contrôle de la limitation préventive des émissions des installations stationnaires existantes ou nouvelles destinées au chauffage des locaux d'une puissance calorifique :
+a) inférieure ou égale à 1 MW est du ressort des maîtres ramoneurs officiels, conformément aux articles 30 et suivants du règlement d'application de la loi sur le ramonage et les
+contrôles spécifiques des émanations de fumée, du 24 mars 1982;
+b) supérieure à 1 MW est du ressort du service de l’air, du bruit et des rayonnements non ionisants.
+3 L'assainissement des installations stationnaires existantes ou nouvelles destinées au chauffage des locaux est du ressort du service de l’air, du bruit et des rayonnements non
+ionisants.
 Art. 15(5) Installations stationnaires des entreprises
+
 1 Le service de l'air, du bruit et des rayonnements non ionisants est compétent pour l'exécution de l'ordonnance fédérale en ce qui concerne les installations stationnaires des
 entreprises, comprenant les installations de chauffage et les installations de production de chaleur industrielle, nouvelles et existantes.
 Formulaire d'auto-évaluation
@@ -270,11 +264,11 @@ d'office les mesures qui n'ont pas été exécutées dans les 24 heures qui suiv
 2 Toutefois, en cas de danger imminent, ces autorités peuvent prendre immédiatement les mesures nécessaires. Elles en informent les intéressés dans les délais les plus courts.
 3 Dans les autres cas, si le délai d'exécution est expiré sans résultat, il n'est procédé d'office aux mesures ordonnées qu'à l'échéance d'un nouveau délai de 5 jours.
 Art. 26 Réfection des travaux
-
 Les travaux qui ne sont pas exécutés conformément aux mesures prescrites et dans les règles de l'art doivent être refaits sur demande de l'autorité compétente ou être, au besoin,
 exécutés d'office.
 Art. 27 Sanctions
 1 Les autorités compétentes dénoncent les infractions qu'elles constatent et infligent les amendes qui relèvent de leur compétence.
+
 2 Les services du département chargé de l'environnement appliquent les articles 18 et 19 de la loi d’application de la loi fédérale sur la protection de l’environnement, du 2 octobre
 1997.
 
@@ -332,6 +326,7 @@ n.t. : 3/a, 6/1, 7/2a, 7/2b, 15, 17/1, 17/2 phr. 1, 20/1;
 a. : 17/3
 6. n.t. : 8
 7. n.t. : rectification selon 7C/1, B 2 05 (6/1)
+8. n.t. : 14
 
 06.06.2012 13.06.2012
 31.10.2012 07.11.2012
@@ -342,3 +337,4 @@ a. : 17/3
 
 16.04.2014 23.04.2014
 15.05.2014 15.05.2014
+25.02.2015 04.03.2015
