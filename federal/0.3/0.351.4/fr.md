@@ -4,8 +4,8 @@ sr: "0.351.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/429_429_429"
 title: "Convention internationale du 17 décembre 1979 contre la prise d'otages"
 lang: "fr"
-version: "2012-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20120924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20120924-fr-pdf-a.pdf"
+version: "2015-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20150305/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20150305-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,28 +20,28 @@ Approuvée par l’Assemblée fédérale le 29 novembre 19841
 Instrument de ratification déposé par la Suisse le 5 mars 1985
 Entrée en vigueur pour la Suisse le 4 avril 1985
 
-(Etat le 24 septembre 2012)
+(Etat le 5 mars 2015)
 
 Les Etats parties à la présente Convention,
-Ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2
-concernant le maintien de la paix et de la sécurité internationales et le développement des relations amicales et de la coopération entre les Etats,
-Reconnaissant en particulier que chacun a droit à la vie, à la liberté et à la sécurité de
+ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2 concernant le maintien de la paix et de la sécurité internationales et le développement des
+relations amicales et de la coopération entre les Etats,
+reconnaissant en particulier que chacun a droit à la vie, à la liberté et à la sécurité de
 sa personne ainsi qu’il est prévu dans la Déclaration universelle des droits de
 l’homme et dans le Pacte international relatif aux droits civils et politiques,
-Réaffirmant le principe de l’égalité de droits des peuples et de leur droit à disposer
+réaffirmant le principe de l’égalité de droits des peuples et de leur droit à disposer
 d’eux-mêmes consacré dans la Charte des Nations Unies et dans la Déclaration relative aux principes du droit international touchant les relations amicales et la coopération entre les Etats conformément à la Charte des Nations Unies, ainsi que dans les
 autres résolutions pertinentes de l’Assemblée générale,
-Considérant que la prise d’otages est un délit qui préoccupe gravement la communauté internationale et que, conformément aux dispositions de la présente Convention, quiconque commet un acte de prise d’otages doit être poursuivi ou extradé,
-Convaincus de la nécessité urgente de développer une coopération internationale
+considérant que la prise d’otages est un délit qui préoccupe gravement la communauté internationale et que, conformément aux dispositions de la présente Convention, quiconque commet un acte de prise d’otages doit être poursuivi ou extradé,
+convaincus de la nécessité urgente de développer une coopération internationale
 entre les Etats en ce qui concerne l’élaboration et l’adoption de mesures efficaces
 destinées à prévenir, réprimer et punir tous les actes de prise d’otages en tant que
 manifestations du terrorisme international,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
+
 Art. 1
 1. Commet l’infraction de prise d’otages au sens de la présente Convention, quiconque s’empare d’une personne (ci-après dénommée «otage»), ou la détient et menace de la tuer, de la blesser ou de continuer à la détenir afin de contraindre une
 tierce partie, à savoir un Etat, une organisation internationale intergouvernementale,
 une personne physique ou morale ou un groupe de personnes, à accomplir un acte
-quelconque ou à s’en abstenir en tant que condition explicite ou implicite de la libération de l’otage.
 
 RO 1985 429; FF 1984 I 689
 1
@@ -55,14 +55,15 @@ RS 0.120
 
 Entraide judiciaire
 
+quelconque ou à s’en abstenir en tant que condition explicite ou implicite de la libération de l’otage.
 2. Commet également une infraction aux fins de la présente Convention, quiconque:
 a)
 
-Tente de commettre un acte de prise d’otages ou
+tente de commettre un acte de prise d’otages; ou
 
 b)
 
-Se rend complice d’une personne qui commet ou tente de commettre un acte
+se rend complice d’une personne qui commet ou tente de commettre un acte
 de prise d’otages.
 
 Art. 2
@@ -77,7 +78,7 @@ Art. 4
 Les Etats parties collaborent à la prévention des infractions prévues à l’article premier, notamment:
 a)
 
-En prenant toutes les mesures possibles afin de prévenir la préparation, sur
+en prenant toutes les mesures possibles afin de prévenir la préparation, sur
 leurs territoires respectifs, de ces infractions destinées à être commises à
 l’intérieur ou en dehors de leur territoire, y compris des mesures tendant à
 interdire sur leur territoire les activités illégales des individus, des groupes et
@@ -86,7 +87,7 @@ actes de prise d’otages;
 
 b)
 
-En échangeant des renseignements et en coordonnant les mesures administratives et autres à prendre, le cas échéant, afin de prévenir la perpétration de
+en échangeant des renseignements et en coordonnant les mesures administratives et autres à prendre, le cas échéant, afin de prévenir la perpétration de
 ces infractions.
 
 Art. 5
@@ -97,25 +98,25 @@ fins de connaître des infractions prévues à l’article premier, qui sont com
 
 a)
 
-Sur son territoire ou à bord d’un navire ou d’un aéronef immatriculé dans ledit Etat;
+sur son territoire ou à bord d’un navire ou d’un aéronef immatriculé dans ledit Etat;
 
 b)
 
-Par l’un quelconque de ses ressortissants, ou, si cet Etat le juge approprié,
+par l’un quelconque de ses ressortissants, ou, si cet Etat le juge approprié,
 par les apatrides qui ont leur résidence habituelle sur son territoire;
 
 c)
 
-Pour le contraindre à accomplir un acte quelconque ou à s’en abstenir; ou
+pour le contraindre à accomplir un acte quelconque ou à s’en abstenir; ou
+
+Prise d’otages. Conv. internationale
 
 d)
 
-A l’encontre d’un otage qui est ressortissant de cet Etat lorsque ce dernier le
-juge approprié.
-
-Prise d’otages
-
 0.351.4
+
+à l’encontre d’un otage qui est ressortissant de cet Etat lorsque ce dernier le
+juge approprié.
 
 2. De même, tout Etat partie prend les mesures nécessaires pour établir sa compétence aux fins de connaître des infractions prévues à l’article premier dans le cas où
 l’auteur présumé de l’infraction se trouve sur son territoire et où l’Etat ne l’extrade
@@ -131,50 +132,49 @@ notifiées sans retard directement ou par l’entremise du Secrétaire général
 l’Organisation des Nations Unies:
 a)
 
-A l’Etat où l’infraction a été commise;
+à l’Etat où l’infraction a été commise;
 
 b)
 
-A l’Etat qui a fait l’objet de la contrainte ou de la tentative de contrainte;
+à l’Etat qui a fait l’objet de la contrainte ou de la tentative de contrainte;
 
 c)
 
-A l’Etat dont la personne physique ou morale qui a fait l’objet de la contrainte ou de la tentative de contrainte a la nationalité;
+à l’Etat dont la personne physique ou morale qui a fait l’objet de la contrainte ou de la tentative de contrainte a la nationalité;
 
 d)
 
-A l’Etat dont l’otage a la nationalité ou sur le territoire duquel il a sa résidence habituelle;
+à l’Etat dont l’otage a la nationalité ou sur le territoire duquel il a sa résidence habituelle;
 
 e)
 
-A l’Etat dont l’auteur présumé de l’infraction a la nationalité ou, si celui-ci
+à l’Etat dont l’auteur présumé de l’infraction a la nationalité ou, si celui-ci
 est apatride, à l’Etat sur le territoire duquel il a sa résidence habituelle;
 
 f)
 
-A l’organisation internationale intergouvernementale qui a fait l’objet de la
+à l’organisation internationale intergouvernementale qui a fait l’objet de la
 contrainte ou de la tentative de contrainte;
 
 g)
 
-A tous les autres Etats intéressés.
+à tous les autres Etats intéressés.
 
 3. Toute personne à l’égard de laquelle sont prises les mesures visées au paragraphe
 1 du présent article est en droit:
 a)
 
-De communiquer sans retard avec le représentant compétent le plus proche
+de communiquer sans retard avec le représentant compétent le plus proche
 de l’Etat dont elle a la nationalité ou qui est autrement habilité à établir cette
 communication ou, s’il s’agit d’une personne apatride, de l’Etat sur le territoire duquel elle a sa résidence habituelle;
 
 b)
 
-De recevoir la visite d’un représentant de cet Etat.
+de recevoir la visite d’un représentant de cet Etat.
 
 4. Les droits visés au paragraphe 3 du présent article doivent s’exercer dans le cadre
 des lois et règlements de l’Etat sur le territoire duquel se trouve l’auteur présumé de
 l’infraction, étant entendu toutefois que ces lois et règlements doivent permettre la
-pleine réalisation des fins pour lesquelles les droits sont accordés en vertu du paragraphe 3 du présent article.
 
 3
 
@@ -182,6 +182,7 @@ pleine réalisation des fins pour lesquelles les droits sont accordés en vertu 
 
 Entraide judiciaire
 
+pleine réalisation des fins pour lesquelles les droits sont accordés en vertu du paragraphe 3 du présent article.
 5. Les dispositions des paragraphes 3 et 4 du présent article sont sans préjudice du
 droit de tout Etat partie, ayant établi sa compétence conformément au paragraphe
 1b) de l’article 5, d’inviter le Comité international de la Croix-Rouge à communiquer avec l’auteur présumé de l’infraction et à lui rendre visite.
@@ -208,17 +209,17 @@ des raisons substantielles de croire:
 
 a)
 
-Que la demande d’extradition relative à une infraction prévue à l’article premier a été présentée aux fins de poursuivre ou de punir une personne en
-considération de sa race, de sa religion, de sa nationalité, de son origine ethnique ou de ses opinions politiques; ou
+que la demande d’extradition relative à une infraction prévue à l’article premier a été présentée aux fins de poursuivre ou de punir une personne en considération de sa race, de sa religion, de sa nationalité, de son origine ethnique
+ou de ses opinions politiques; ou
 
 b)
 
-Que la position de cette personne risque de subir un préjudice:
-i) Pour l’une quelconque des raisons visées à l’alinéa a) du présent paragraphe, ou
-ii) Pour la raison que les autorités compétentes de l’Etat ayant qualité pour
+que la position de cette personne risque de subir un préjudice:
+i) pour l’une quelconque des raisons visées à l’alinéa a) du présent paragraphe, ou
+ii) pour la raison que les autorités compétentes de l’Etat ayant qualité pour
 exercer les droits de protection ne peuvent communiquer avec elle.
 
-Prise d’otages
+Prise d’otages. Conv. internationale
 
 0.351.4
 
@@ -297,7 +298,7 @@ paragraphe 2 du présent article pourra à tout moment lever cette réserve par 
 
 6
 
-Prise d’otages
+Prise d’otages. Conv. internationale
 
 0.351.4
 
@@ -334,15 +335,13 @@ York le 18 décembre 1979.
 
 Entraide judiciaire
 
-Champ d’application le 24 septembre 20125
+Champ d’application le 5 mars 20155
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Afghanistan
 Afrique du Sud
@@ -382,65 +381,87 @@ Chine*
 Hong Kong* a
 Macaob
 
-24 septembre 2003 A
-23 septembre 2003 A
+24 septembre
+23 septembre
 22 janvier
-2002 A
-18 décembre 1996 A
-15 décembre 1980
-23 septembre 2004 A
+18 décembre
+15 décembre
+23 septembre
 6 août
-1986 A
 8 janvier
-1991 A
-18 septembre 1991 A
+18 septembre
 16 mars
-2004 A
 21 mai
-1990 A
 22 août
-1986
 29 février
-2000 A
 4 juin
-1981 A
-16 septembre 2005 A
+16 septembre
 20 mai
-2005 A
 9 mars
-1981 A
 1er juillet
-1987 A
 16 avril
-1999
-14 novembre 2001 A
+14 novembre
 31 juillet
-2003 A
 31 août
-1981 A
 7 janvier
-2002
-1er septembre 1993 S
-8 septembre 2000 A
+1er septembre
+8 septembre
 8 mars
-2000 A
 18 octobre
-1988 A
 10 mars
-1988 A
-1er octobre 2003 A
+1er octobre
 27 juillet
-2006 A
 9 mars
-1988 A
-4 décembre 1985
-10 septembre 2002 A
-12 novembre 1981
+4 décembre
+10 septembre
+12 novembre
 26 janvier
-1993 A
 6 juin
+3 décembre
+
+5
+
+8
+
+Entrée en vigueur
+
+2003 A
+2003 A
+2002 A
+1996 A
+1980
+2004 A
+1986 A
+1991 A
+1991 A
+2004 A
+1990 A
+1986
+2000 A
+1981 A
+2005 A
+2005 A
+1981 A
+1987 A
+1999
+2001 A
+2003 A
+1981 A
+2002
+1993 S
+2000 A
+2000 A
+1988 A
+1988 A
+2003 A
+2006 A
+1988 A
+1985
+2002 A
+1981
+1993 A
 1997
-3 décembre 1999
+1999
 
 24 octobre
 23 octobre
@@ -479,10 +500,6 @@ Macaob
 25 février
 1er juillet
 20 décembre
-
-5
-
-8
 
 2003
 2003
@@ -523,13 +540,13 @@ Macaob
 1999
 
 RO 1985 436, 1986 325, 1987 771, 1989 129, 1990 879, 2004 3605, 2005 4763, 2007
-1381, 2008 659, 2010 3983 et 2012 5381.
+1381, 2008 659, 2010 3983, 2012 5381, 2015 829.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.351.4
 
-Prise d’otages
+Prise d’otages. Conv. internationale
 
 Etats parties
 
@@ -560,7 +577,7 @@ Etats-Unis
 Ethiopie*
 Fidji
 Finlande
-France*
+France* **
 Gabon
 Géorgie
 Ghana
@@ -576,12 +593,12 @@ Honduras
 Hongrie
 Iles Marshall
 Inde*
+Iraq
 Iran*
 Irlande
 Islande
 Italie* **
 Jamaïque
-Japon
 
 13 septembre
 14 avril
@@ -621,12 +638,12 @@ Japon
 2 septembre
 27 janvier
 7 septembre
+26 août
 20 novembre
 30 juin
 6 juillet
 20 mars
 9 août
-8 juin
 
 Entrée en vigueur
 
@@ -668,12 +685,12 @@ Entrée en vigueur
 1987 A
 2003 A
 1994 A
+2013
 2006 A
 2005 A
 1981 A
 1986
 2005
-1987
 
 13 octobre
 14 mai
@@ -713,12 +730,12 @@ Entrée en vigueur
 2 octobre
 26 février
 7 octobre
+25 septembre
 20 décembre
 30 juillet
 3 juin
 19 avril
 8 septembre
-8 juillet
 
 1991
 2005
@@ -758,12 +775,12 @@ Entrée en vigueur
 1987
 2003
 1994
+2013
 2006
 2005
 1983
 1986
 2005
-1987
 9
 
 0.351.4
@@ -777,6 +794,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Japon
 Jordanie
 Kazakhstan
 Kenya*
@@ -813,15 +831,15 @@ Nauru
 Népal
 Nicaragua
 Niger
+Nigéria
 Nioué
 Norvège
 Nouvelle-Zélande
 Iles Cook
 Oman
 Ouganda
-Ouzbékistan
-Pakistan
 
+8 juin
 19 février
 21 février
 8 décembre
@@ -858,19 +876,19 @@ Pakistan
 9 mars
 24 septembre
 26 octobre
+24 septembre
 22 juin
 2 juillet
 12 novembre
 12 novembre
 22 juillet
 5 novembre
-19 janvier
-8 septembre
 
 10
 
 Entrée en vigueur
 
+1987
 1986 A
 1996 A
 1981 A
@@ -907,94 +925,107 @@ Entrée en vigueur
 1990 A
 2003 A
 2004 A
+2013 A
 2009 A
 1981
 1985
 1985
 1988 A
 2003
-1998 A
-2000 A
 
+8 juillet
 21 mars
-1986
 22 mars
-1996
 3 juin
-1983
-1er novembre 2003
+1er novembre
 15 octobre
-2005
 8 mars
-1989
-21 septembre 2002
+21 septembre
 3 juin
-1983
-14 décembre 2002
+14 décembre
 3 janvier
-1998
 4 avril
-2003
 25 octobre
-2000
-28 décembre 1994
+28 décembre
 4 mars
-2001
 29 mai
-1991
-17 novembre 1991
+17 novembre
 24 octobre
-2003
 28 juin
-2007
 16 avril
-1986
 10 mars
-1990
-11 décembre 2001
+11 décembre
 8 juin
-2007
 3 juin
-1983
 12 avril
-1998
 28 mai
-1987
 5 août
-2004
-9 novembre 2002
-15 novembre 2001
+9 novembre
+15 novembre
 9 juillet
-1992
 3 juin
-2006
 13 février
-2003
 4 juillet
-2004
-1er septembre 2005
+1er septembre
 8 avril
-1990
 24 octobre
-2003
-25 novembre 2004
+25 novembre
+24 octobre
 22 juillet
-2009
 3 juin
-1983
-12 décembre 1985
-12 décembre 1985
+12 décembre
+12 décembre
 21 août
-1988
-5 décembre 2003
-18 février
+5 décembre
+
+1987
+1986
+1996
+1983
+2003
+2005
+1989
+2002
+1983
+2002
 1998
-8 octobre
+2003
 2000
+1994
+2001
+1991
+1991
+2003
+2007
+1986
+1990
+2001
+2007
+1983
+1998
+1987
+2004
+2002
+2001
+1992
+2006
+2003
+2004
+2005
+1990
+2003
+2004
+2013
+2009
+1983
+1985
+1985
+1988
+2003
 
 0.351.4
 
-Prise d’otages
+Prise d’otages. Conv. internationale
 
 Etats parties
 
@@ -1005,6 +1036,8 @@ succession (S)
 
 Entrée en vigueur
 
+Ouzbékistan
+Pakistan
 Palaos
 Panama
 Papouasie-Nouvelle-Guinée
@@ -1029,7 +1062,9 @@ territoriale du Royaume-Uni
 Russie
 Rwanda
 Saint-Kitts-et-Nevis
+Saint-Marin
 Saint-Vincent-et-les Grenadines
+Sainte-Lucie*
 Sao Tomé-et-Principe
 Sénégal
 Serbie*
@@ -1045,26 +1080,30 @@ Suisse*
 Suriname
 Swaziland
 Tadjikistan
-Thaïlande*
-Tanzanie
-Tchad
-Togo
 
+19 janvier
+8 septembre
 14 novembre
 19 août
 30 septembre
 22 septembre
 
+1998 A
+2000 A
 2001 A
 1982
 2003 A
 2004 A
 
+18 février
+8 octobre
 14 décembre
 3 juin
 30 octobre
 22 octobre
 
+1998
+2000
 2001
 1983
 2003
@@ -1134,7 +1173,9 @@ Togo
 11 juin
 13 mai
 17 janvier
+16 décembre
 12 septembre
+17 octobre
 23 août
 10 mars
 12 mars
@@ -1150,16 +1191,14 @@ Togo
 5 novembre
 4 avril
 6 mai
-2 octobre
-22 janvier
-1er novembre
-25 juillet
 
 1982
 1987 A
 2002 A
 1991 A
+2014 A
 2000 A
+2012 A
 2006 A
 1987
 2001 S
@@ -1175,16 +1214,14 @@ Togo
 1981
 2003 A
 2002 A
-2007 A
-2003 A
-2006 A
-1986
 
 3 juin
 11 juillet
 12 juin
 16 février
+15 janvier
 12 octobre
+16 novembre
 22 septembre
 9 avril
 27 avril
@@ -1200,16 +1237,14 @@ Togo
 3 juin
 4 mai
 5 juin
-1er novembre
-21 février
-1er décembre
-24 août
 
 1983
 1987
 2002
 1991
+2015
 2000
+2012
 2006
 1987
 1992
@@ -1225,10 +1260,6 @@ Togo
 1983
 2003
 2002
-2007
-2003
-2006
-1986
 11
 
 0.351.4
@@ -1242,6 +1273,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Thaïlande*
+Tanzanie
+Tchad
+Togo
 Tonga
 Trinité-et-Tobago
 Tunisie*
@@ -1250,8 +1285,13 @@ Turquie*
 Ukraine*
 Uruguay
 Venezuela*
+Vietnam*
 Yémen
 
+2 octobre
+22 janvier
+1er novembre
+25 juillet
 9 décembre
 1er avril
 18 juin
@@ -1260,17 +1300,15 @@ Yémen
 19 juin
 4 mars
 13 décembre
+9 janvier
 14 juillet
-
-*
-**
-
-a
-
-b
 
 Entrée en vigueur
 
+2007 A
+2003 A
+2006 A
+1986
 2002 A
 1981 A
 1997 A
@@ -1279,8 +1317,13 @@ Entrée en vigueur
 1987 A
 2003 A
 1988 A
+2014 A
 2000 A
 
+1er novembre
+21 février
+1er décembre
+24 août
 8 janvier
 3 juin
 18 juillet
@@ -1289,8 +1332,13 @@ Entrée en vigueur
 19 juillet
 3 avril
 12 janvier
+8 février
 13 août
 
+2007
+2003
+2006
+1986
 2003
 1983
 1997
@@ -1299,23 +1347,23 @@ Entrée en vigueur
 1987
 2003
 1989
+2014
 2000
 
-Réserves et déclarations.
-Objections
+* Réserves et déclarations.
+** Objections.
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
+publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
+site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-Du 3 juin 1983 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
+a Du 3 juin 1983 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 10 juin 1997, la Convention est
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 10 juin 1997, la Convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Du 28 juin 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base
-d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
-devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 3 déc. 1999, la Convention est également applicable à la RAS Macao à partir du 20 déc. 1999.
+b Du 28 juin 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base d’une
+déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En
+vertu de la déclaration chinoise du 3 déc. 1999, la Convention est également applicable à la
+RAS Macao à partir du 20 déc. 1999.
 
 Réserves et déclarations
 Suisse6
