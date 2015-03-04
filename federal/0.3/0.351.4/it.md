@@ -4,8 +4,8 @@ sr: "0.351.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/429_429_429"
 title: "Convenzione internazionale del 17 dicembre 1979 contro la presa d'ostaggi"
 lang: "it"
-version: "2012-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20120924/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20120924-it-pdf-a.pdf"
+version: "2015-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20150305/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20150305-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,31 +20,31 @@ Approvata dall’Assemblea federale il 29 novembre 19842
 Istrumento di ratificazione depositato dalla Svizzera il 5 marzo 1985
 Entrata in vigore per la Svizzera il 4 aprile 1985
 
-(Stato 24 settembre 2012)
+(Stato 5 marzo 2015)
 
 Gli Stati contraenti la presente Convenzione,
-Avendo presenti gli scopi e i principi della Carta delle Nazioni Unite3 concernenti il
+avendo presenti gli scopi e i principi della Carta delle Nazioni Unite3 concernenti il
 mantenimento della pace e della sicurezza internazionale e lo sviluppo delle relazioni amichevoli e della cooperazione tra gli Stati;
-Riconoscendo in particolare che ognuno ha diritto alla vita, alla libertà e alla sicurezza della sua persona conformemente alla Dichiarazione universale dei diritti
+riconoscendo in particolare che ognuno ha diritto alla vita, alla libertà e alla sicurezza della sua persona conformemente alla Dichiarazione universale dei diritti
 dell’uomo e al Patto internazionale relativo ai diritti civili e politici;
-Riaffermando il principio dell’uguaglianza di diritti dei popoli e del loro diritto di
+riaffermando il principio dell’uguaglianza di diritti dei popoli e del loro diritto di
 disporre di sé stessi sancito nella Carta delle Nazioni Unite, nella Dichiarazione
 relativa ai principi del diritto internazionale in merito alle relazioni amichevoli e alla
 cooperazione tra gli Stati in conformità alla Carta delle Nazioni Unite, nonché nelle
 altre pertinenti Risoluzioni dell’Assemblea generale;
-Considerando che la presa d’ostaggi è un reato che preoccupa profondamente la
+considerando che la presa d’ostaggi è un reato che preoccupa profondamente la
 comunità internazionale e che, conformemente alle disposizioni della presente Convenzione, chiunque commette un atto di presa d’ostaggi deve essere perseguito o
 estradato;
-Convinti della necessità di sviluppare urgentemente una cooperazione internazionale
-tra gli Stati per quanto concerne l’elaborazione e l’adozione di misure efficaci destinate a prevenire, reprimere e punire tutti gli atti di presa d’ostaggi in quanto manifestazione del terrorismo internazionale;
+convinti della necessità di sviluppare urgentemente una cooperazione internazionale
+tra gli Stati per quanto concerne l’elaborazione e l’adozione di misure efficaci destinate a prevenire, reprimere e punire tutti gli atti di presa d’ostaggi in quanto manifestazione del terrorismo internazionale,
 hanno convenuto quanto segue:
+
 Art. 1
 1. Commette il reato di presa d’ostaggi ai sensi della presente Convenzione chiunque s’impadronisce di una persona (in seguito denominata «ostaggio») o comunque
 la detiene e minaccia di ucciderla, di ferirla o di continuare a detenerla al fine di costringere un terzo, segnatamente uno Stato, un’organizzazione internazionale intergovernativa, una persona fisica o giuridica oppure un gruppo di persone, a compiere
 RU 1985 429; FF 1984 I 461
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1985 428
 3
@@ -105,11 +105,11 @@ a)
 sul suo territorio o a bordo di una nave o di un aeromobile immatricolato in
 detto Stato;
 
-Presa d’ostaggi
-
-b)
+Presa d’ostaggi. Conv. internazionale
 
 0.351.4
+
+b)
 
 da qualsiasi suo cittadino oppure, se detto Stato lo ritiene opportuno, dagli
 apolidi che hanno la dimora abituale sul suo territorio;
@@ -230,7 +230,7 @@ b)
 
 che la posizione di questa persona rischia di essere aggavata:
 
-Presa d’ostaggi
+Presa d’ostaggi. Conv. internazionale
 
 i)
 ii)
@@ -324,7 +324,7 @@ RS 0.120
 RS 0.120
 RS 0.193.501
 
-Presa d’ostaggi
+Presa d’ostaggi. Conv. internazionale
 
 0.351.4
 
@@ -353,10 +353,6 @@ Art. 19
 Unite.
 2. La denunzia produrrà effetto un anno dopo la data in cui la notificazione sarà
 ricevuta dal Segretario generale dell’Organizzazione delle Nazioni Unite.
-Art. 20
-L’originale della Presente Convenzione, i cui testi arabo, cinese, francese, inglese,
-russo e spagnolo fanno ugualmente fede, sarà depositato presso il Segretario generale dell’Organizzazione delle Nazioni Unite, che ne farà pervenire copia certificata
-conforme a tutti gli Stati.
 
 7
 
@@ -364,6 +360,10 @@ conforme a tutti gli Stati.
 
 Assistenza giudiziaria
 
+Art. 20
+L’originale della Presente Convenzione, i cui testi arabo, cinese, francese, inglese,
+russo e spagnolo fanno ugualmente fede, sarà depositato presso il Segretario generale dell’Organizzazione delle Nazioni Unite, che ne farà pervenire copia certificata
+conforme a tutti gli Stati.
 In fede di che i sottoscritti, debitamente autorizzati dai loro governi rispettivi, hanno
 firmato la presente Convenzione, aperta alla firma a Nuova York il 18 dicembre
 1979.
@@ -374,9 +374,9 @@ firmato la presente Convenzione, aperta alla firma a Nuova York il 18 dicembre
 
 0.351.4
 
-Presa d’ostaggi
+Presa d’ostaggi. Conv. internazionale
 
-Campo d’applicazione il 24 settembre 20129
+Campo d’applicazione il 5 marzo 20159
 Stati partecipanti
 
 Ratifica
@@ -421,6 +421,7 @@ Ciad
 Cile*
 Cina*
 Hong Kong* a
+Macaob
 
 24 settembre
 22 gennaio
@@ -459,6 +460,7 @@ Hong Kong* a
 12 novembre
 26 gennaio
 6 giugno
+3 dicembre
 
 9
 
@@ -501,6 +503,7 @@ Entrata in vigore
 1981
 1993 A
 1997
+1999
 
 24 ottobre
 21 febbraio
@@ -539,6 +542,7 @@ Entrata in vigore
 3 giugno
 25 febbraio
 1° luglio
+20 dicembre
 
 2003
 2002
@@ -577,11 +581,12 @@ Entrata in vigore
 1983
 1993
 1997
+1999
 
-RU 1985 436, 1986 325, 1987 771, 1989 129, 1990 879, 2004 3605, 2005 4763,
-2007 1381, 2008 659, 2010 3983, 2012 5381.
+RU 1985 429, 1986 325, 1987 771, 1989 129, 1990 879, 2004 3605, 2005 4763, 2007
+1381, 2008 659, 2010 3983, 2012 5381 e 2015 829.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 9
 
@@ -596,7 +601,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Macaob
 Cipro
 Colombia*
 Comore
@@ -618,7 +622,7 @@ Etiopia*
 Figi
 Filippine
 Finlandia
-Francia*
+Francia* **
 Gabon
 Georgia
 Germania
@@ -631,17 +635,17 @@ Grecia
 Grenada
 Guatemala
 Guinea
-Guinea-Bissau
 Guinea equatoriale
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
 India*
 Iran*
+Iraq
 Irlanda
 Islanda
 
-3 dicembre
 13 settembre
 14 aprile
 25 settembre
@@ -676,13 +680,14 @@ Islanda
 10 dicembre
 11 marzo
 22 dicembre
-6 agosto
 7 febbraio
+6 agosto
 12 settembre
 17 maggio
 1° giugno
 7 settembre
 20 novembre
+26 agosto
 30 giugno
 6 luglio
 
@@ -690,7 +695,6 @@ Islanda
 
 Entrata in vigore
 
-1999
 1991 A
 2005 A
 2003 A
@@ -725,17 +729,17 @@ Entrata in vigore
 1990 A
 1983
 2004 A
-2008 A
 2003 A
+2008 A
 2007 A
 1989
 1981
 1994 A
 2006 A
+2013
 2005 A
 1981 A
 
-20 dicembre
 13 ottobre
 14 maggio
 25 ottobre
@@ -770,17 +774,17 @@ Entrata in vigore
 9 gennaio
 3 giugno
 21 gennaio
-5 settembre
 9 marzo
+5 settembre
 12 ottobre
 16 giugno
 3 giugno
 7 ottobre
 20 dicembre
+25 settembre
 30 luglio
 3 giugno
 
-1999
 1991
 2005
 2003
@@ -815,19 +819,20 @@ Entrata in vigore
 1991
 1983
 2005
-2008
 2003
+2008
 2007
 1989
 1983
 1994
 2006
+2013
 2005
 1983
 
 0.351.4
 
-Presa d’ostaggi
+Presa d’ostaggi. Conv. internazionale
 
 Stati partecipanti
 
@@ -835,8 +840,6 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-
-Entrata in vigore
 
 Isole Marshall
 Italia* **
@@ -875,13 +878,12 @@ Nauru
 Nepal
 Nicaragua
 Niger
+Nigeria
 Niue
 Norvegia
 Nuova Zelanda
-Isole Cook
+Cook, Isole
 Oman
-Paesi Bassi*
-Curaçao
 
 27 gennaio
 20 marzo
@@ -920,11 +922,14 @@ Curaçao
 9 marzo
 24 settembre
 26 ottobre
+24 settembre
 22 giugno
 2 luglio
 12 novembre
 12 novembre
 22 luglio
+
+Entrata in vigore
 
 2003 A
 1986
@@ -963,6 +968,7 @@ Curaçao
 1990 A
 2003 A
 2004 A
+2013 A
 2009 A
 1981
 1985
@@ -1033,6 +1039,8 @@ Curaçao
 24 ottobre
 2003
 25 novembre 2004
+24 ottobre
+2013
 22 luglio
 2009
 3 giugno
@@ -1042,18 +1050,57 @@ Curaçao
 21 agosto
 1988
 
-6 dicembre
-
-1988
-
-5 gennaio
-
-1989
 11
 
 0.351.4
 
 Stati partecipanti
+
+Paesi Bassi*
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
+Pakistan
+Palau
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
+Polonia
+Portogallo**
+Qatar*
+Regno Unito
+Territori sotto la sovranità
+territoriale del Regno Unito
+Romania
+Ruanda
+Russia
+Saint Kitts e Nevis
+Saint Vincent e Grenadine
+San Marino
+Santa Lucia*
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia*
+Sierra Leone
+Singapore*
+Slovacchia
+Slovenia
+Spagna**
+Sri Lanka
+Stati Uniti
+Sudafrica
+Sudan
+Suriname
+Svezia
+Svizzera*
+Swaziland
+Tagikistan
+Tanzania
+Thailandia*
+12
 
 Assistenza giudiziaria
 
@@ -1062,94 +1109,28 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)
-6 dicembre
-Sint Maarten
-6 dicembre
-Pakistan
-8 settembre
-Palau
-14 novembre
-Panama
-19 agosto
-Papua Nuova Guinea
-30 settembre
-Paraguay
-22 settembre
-Perù
-6 luglio
-Polonia
-25 maggio
-Portogallo**
-6 luglio
-Qatar*
-11 settembre
-Regno Unito
-22 dicembre
-Territori sotto la sovranità territoriale del Regno Unito
-22 dicembre
-Romania
-17 maggio
-Ruanda
-13 maggio
-Russia
-11 giugno
-Saint Kitts e Nevis
-17 gennaio
-Saint Vincent e Grenadine
-12 settembre
-São Tomé e Príncipe
-23 agosto
-Seicelle
-12 novembre
-Senegal
-10 marzo
-Serbia*
-12 marzo
-Sierra Leone
-26 settembre
-Singapore*
-22 ottobre
-Slovacchia
-28 maggio
-Slovenia
-6 luglio
-Spagna**
-26 marzo
-Sri Lanka
-8 settembre
-Stati Uniti
-7 dicembre
-Sudafrica
-23 settembre
-Sudan
-19 giugno
-Suriname
-5 novembre
-Svezia
-15 gennaio
-Svizzera*
-5 marzo
-Swaziland
-4 aprile
-Tagikistan
-6 maggio
-Tanzania
-22 gennaio
-Thailandia*
-2 ottobre
-Togo
-25 luglio
-Tonga
-9 dicembre
-Trinidad e Tobago
-1° aprile
-Tunisia*
-18 giugno
-12
-
 Entrata in vigore
+
+6 dicembre
+
+1988
+
+5 gennaio
+
+1989
+
+6 dicembre
+6 dicembre
+8 settembre
+14 novembre
+19 agosto
+30 settembre
+22 settembre
+6 luglio
+25 maggio
+6 luglio
+11 settembre
+22 dicembre
 
 1988
 1988
@@ -1190,12 +1171,43 @@ Entrata in vigore
 2012
 1983
 
+22 dicembre
+17 maggio
+13 maggio
+11 giugno
+17 gennaio
+12 settembre
+16 dicembre
+17 ottobre
+23 agosto
+12 novembre
+10 marzo
+12 marzo
+26 settembre
+22 ottobre
+28 maggio
+6 luglio
+26 marzo
+8 settembre
+7 dicembre
+23 settembre
+19 giugno
+5 novembre
+15 gennaio
+5 marzo
+4 aprile
+6 maggio
+22 gennaio
+2 ottobre
+
 1982
 1990 A
 2002 A
 1987 A
 1991 A
 2000 A
+2014 A
+2012 A
 2006 A
 2003 A
 1987
@@ -1216,10 +1228,6 @@ Entrata in vigore
 2002 A
 2003 A
 2007 A
-1986
-2002 A
-1981 A
-1997 A
 
 3 giugno
 16 giugno
@@ -1227,6 +1235,8 @@ Entrata in vigore
 11 luglio
 16 febbraio
 12 ottobre
+15 gennaio
+16 novembre
 22 settembre
 12 dicembre
 9 aprile
@@ -1247,10 +1257,6 @@ Entrata in vigore
 5 giugno
 21 febbraio
 1° novembre
-24 agosto
-8 gennaio
-3 giugno
-18 luglio
 
 1983
 1990
@@ -1258,6 +1264,8 @@ Entrata in vigore
 1987
 1991
 2000
+2015
+2012
 2006
 2003
 1987
@@ -1278,14 +1286,10 @@ Entrata in vigore
 2002
 2003
 2007
-1986
-2003
-1983
-1997
 
 0.351.4
 
-Presa d’ostaggi
+Presa d’ostaggi. Conv. internazionale
 
 Stati partecipanti
 
@@ -1294,6 +1298,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia*
 Turchia*
 Turkmenistan
 Ucraina*
@@ -1302,8 +1310,13 @@ Ungheria
 Uruguay
 Uzbekistan
 Venezuela*
+Vietnam*
 Yemen
 
+25 luglio
+9 dicembre
+1° aprile
+18 giugno
 15 agosto
 25 giugno
 19 giugno
@@ -1312,10 +1325,22 @@ Yemen
 4 marzo
 19 gennaio
 13 dicembre
+9 gennaio
 14 luglio
+
+*
+**
+
+a
+
+b
 
 Entrata in vigore
 
+1986
+2002 A
+1981 A
+1997 A
 1989 A
 1999 A
 1987 A
@@ -1324,8 +1349,13 @@ Entrata in vigore
 2003 A
 1998 A
 1988 A
+2014 A
 2000 A
 
+24 agosto
+8 gennaio
+3 giugno
+18 luglio
 14 settembre
 25 luglio
 19 luglio
@@ -1334,8 +1364,13 @@ Entrata in vigore
 3 aprile
 18 febbraio
 12 gennaio
+8 febbraio
 13 agosto
 
+1986
+2003
+1983
+1997
 1989
 1999
 1987
@@ -1344,25 +1379,21 @@ Entrata in vigore
 2003
 1998
 1989
+2014
 2000
 
-* Riserve e dichiarazioni.
-** Obiezioni.
-Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU, eccetto quelle della
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
 Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso
+la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
 3003 Berna.
-a
 Dal 3 giu. 1983 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è diventata
-una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
-della dichiarazione cinese del 10 giu. 1997, la Conv. è applicabile anche alla RAS Hong
-Kong dal 1° lug. 1997.
-b
-Dal 28 giu. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata una
-Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 3 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20
-dic. 1999.
+una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong
+dal 1° lug. 1997.
+Dal 28 giu. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 3 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic.
+1999.
 
 Dichiarazione
 Svizzera10
