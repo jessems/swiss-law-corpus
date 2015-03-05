@@ -4,8 +4,8 @@ sr: "0.192.110.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/484"
 title: "Fakultativprotokoll vom 8. Dezember 2005 zum Übereinkommen über die Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal"
 lang: "de"
-version: "2012-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/484/20120810/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-484-20120810-de-pdf-a.pdf"
+version: "2015-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/484/20150306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-484-20150306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 9. November 2007
 In Kraft getreten für die Schweiz am 19. August 2010
 
-(Stand am 10. August 2012)
+(Stand am 6. März 2015)
 
 Die Vertragsstaaten dieses Protokolls,
 eingedenk des am 9. Dezember 19943 in New York beschlossenen Übereinkommens
@@ -35,6 +35,7 @@ dem Übereinkommen vorgesehenen rechtlichen Schutzes für dieses Personal auszuw
 sicherzustellen, dass die Urheber von Angriffen gegen Personal der Vereinten Nationen und beigeordnetes Personal, das an Einsätzen der Vereinten Nationen beteiligt
 ist, vor Gericht gebracht werden,
 sind wie folgt übereingekommen:
+
 Art. I
 
 Verhältnis zwischen dem Protokoll und dem Übereinkommen
@@ -157,7 +158,7 @@ Geschehen zu New York am 8. Dezember 2005.
 
 Internationale Organisationen
 
-Geltungsbereich am 10. August 20125
+Geltungsbereich am 6. März 20155
 Vertragsstaaten
 
 Ratifikation
@@ -166,6 +167,7 @@ Beitritt (B)
 Inkrafttreten
 
 Aserbaidschan
+Belgien
 Bosnien und Herzegowina
 Botsuana
 Dänemark
@@ -182,6 +184,7 @@ Neuseeland
 Niederlandea
 Norwegen
 Österreich
+Palästina
 Polen
 Schweden
 Schweiz
@@ -192,9 +195,12 @@ Spanien
 Tschechische Republik
 Tunesien
 Vereinigtes Königreich
+Insel Man
 
 18. März
 2010
+2012
+3. Oktober
 1. Oktober
 2009 B
 13. Juni
@@ -222,6 +228,8 @@ Vereinigtes Königreich
 2006
 1. Oktober
 2007
+2. Januar
+2015 B
 1. November 2010
 30. August
 2006
@@ -238,9 +246,12 @@ Vereinigtes Königreich
 2008
 20. Juli
 2010 B
+19. Februar
+2013 B
 
 19. August
 2010
+2. November 2012
 19. August
 2010
 19. August
@@ -273,6 +284,8 @@ Vereinigtes Königreich
 2010
 19. August
 2010
+1. Februar
+2015
 1. Dezember 2010
 19. August
 2010
@@ -292,14 +305,15 @@ Vereinigtes Königreich
 2010
 19. August
 2010
+21. März
+2013
 
 a
 
-Für das Königreich in Europa.
-
 5
 
-AS 2010 3449 und 2012 4493. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
-
 4
+
+Für das Königreich in Europa.
+
+AS 2010 3449, 2012 4493 und 2015 939. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA www.eda.admin.ch/vertraege).
