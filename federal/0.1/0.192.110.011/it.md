@@ -4,8 +4,8 @@ sr: "0.192.110.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/484"
 title: "Protocollo facoltativo dell' 8 dicembre 2005 relativo alla Convenzione sulla sicurezza del personale delle Nazioni Unite e del personale associato"
 lang: "it"
-version: "2012-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/484/20120810/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-484-20120810-it-pdf-a.pdf"
+version: "2015-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/484/20150306/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-484-20150306-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 22 giugno 20072
 Ratificato con strumenti depositati dalla Svizzera il 9 novembre 2007
 Entrato in vigore per la Svizzera il 19 agosto 2010
 
-(Stato 10 agosto 2012)
+(Stato 6 marzo 2015)
 
 Gli Stati parte al presente Protocollo,
 ricordando i termini della Convenzione sulla sicurezza del personale delle Nazioni
@@ -37,6 +37,7 @@ convinti della necessità di disporre di un regime efficace che permetta di trad
 giudizio gli autori degli attacchi commessi contro il personale delle Nazioni Unite e
 il personale associato che partecipa a operazioni delle Nazioni Unite,
 hanno convenuto quanto segue:
+
 Art. I
 
 Relazione tra il presente Protocollo e la Convenzione
@@ -55,8 +56,7 @@ Nazioni Unite stabilite dall’organo competente delle Nazioni Unite, conforme-
 
 RU 2010 3449; FF 2006 8161
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2007 6917
 3
@@ -66,7 +66,7 @@ RS 0.192.110.01
 
 0.192.110.011
 
-Organizzazioni Internazionali
+Organizzazioni internazionali
 
 mente allo Statuto delle Nazioni Unite4 e condotte sotto l’autorità ed il controllo
 dell’Organizzazione delle Nazioni Unite per fornire:
@@ -157,9 +157,9 @@ Fatto a New York l’8 dicembre 2005.
 
 0.192.110.011
 
-Organizzazioni Internazionali
+Organizzazioni internazionali
 
-Campo d’applicazione il 10 agosto 20125
+Campo d’applicazione il 6 marzo 20155
 Stati partecipanti
 
 Ratifica
@@ -169,6 +169,7 @@ Entrata in vigore
 
 Austria
 Azerbaigian
+Belgio
 Bosnia e Erzegovina
 Botswana
 Ceca, Repubblica
@@ -185,8 +186,10 @@ Monaco
 Norvegia
 Nuova Zelanda
 Paesi Bassia
+Palestina
 Polonia
 Regno Unito
+Man, Isola di
 Singapore
 Slovacchia
 Slovenia
@@ -199,6 +202,8 @@ Tunisia
 2007
 18 marzo
 2010
+3 ottobre
+2012
 1° ottobre
 2009 A
 13 giugno
@@ -225,9 +230,13 @@ Tunisia
 2006
 20 settembre 2011
 12 settembre 2007
+2 gennaio
+2015 A
 1° novembre 2010
 20 luglio
 2010 A
+19 febbraio
+2013 A
 25 aprile
 2011 A
 7 maggio
@@ -243,6 +252,7 @@ Tunisia
 
 19 agosto
 19 agosto
+2 novembre
 19 agosto
 19 agosto
 19 agosto
@@ -259,8 +269,10 @@ Tunisia
 19 agosto
 20 ottobre
 19 agosto
+1° febbraio
 1° dicembre
 19 agosto
+21 marzo
 25 maggio
 19 agosto
 19 agosto
@@ -271,18 +283,19 @@ Tunisia
 
 a
 
-Per il Regno in Europa.
-
 5
-
-RU 2010 3449 e 2012 4493.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
 
 4
 
+Per il Regno in Europa.
+
+RU 2010 3449, 2012 4493 e 2015 939.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
 2010
 2010
+2012
 2010
 2010
 2010
@@ -299,8 +312,10 @@ DFAE (www.dfae.admin.ch/trattati).
 2010
 2011
 2010
+2015
 2010
 2010
+2013
 2011
 2010
 2010

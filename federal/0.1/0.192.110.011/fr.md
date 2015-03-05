@@ -4,8 +4,8 @@ sr: "0.192.110.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/484"
 title: "Protocole facultatif du 8 décembre 2005 relatif à la Convention sur la sécurité du personnel des Nations Unies et du personnel associé"
 lang: "fr"
-version: "2012-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/484/20120810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-484-20120810-fr-pdf-a.pdf"
+version: "2015-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/484/20150306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-484-20150306-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 22 juin 20071
 Instrument de ratification déposé par la Suisse le 9 novembre 2007
 Entré en vigueur pour la Suisse le 19 août 2010
 
-(Etat le 10 août 2012)
+(Etat le 6 mars 2015)
 
 Les Etats Parties au présent Protocole,
 rappelant les termes de la Convention sur la sécurité du personnel des Nations Unies
@@ -35,6 +35,7 @@ convaincus de la nécessité de disposer d’un régime efficace permettant de t
 en justice les auteurs d’attaques perpétrées contre le personnel des Nations Unies et
 le personnel associé participant à des opérations des Nations Unies,
 sont convenus de ce qui suit:
+
 Art. I
 
 Relation entre le présent Protocole et la Convention
@@ -158,7 +159,7 @@ Fait à New York, le 8 décembre 2005.
 
 Organisations internationales
 
-Champ d’application le 10 août 20124
+Champ d’application le 6 mars 20154
 Etats parties
 
 Ratification
@@ -167,6 +168,7 @@ Adhésion (A)
 Allemagne
 Autriche
 Azerbaïdjan
+Belgique
 Bosnie et Herzégovine
 Botswana
 Danemark
@@ -180,11 +182,13 @@ Mali
 Monaco
 Norvège
 Nouvelle-Zélande
+Palestine
 Pays-Basa
 Pologne
 République dominicaine
 République tchèque
 Royaume-Uni
+Ile de Man
 Singapour
 Slovaquie
 Slovénie
@@ -195,6 +199,7 @@ Tunisie
 17 décembre
 1er octobre
 18 mars
+3 octobre
 1er octobre
 13 juin
 20 avril
@@ -208,11 +213,13 @@ Tunisie
 19 avril
 24 février
 20 septembre
+2 janvier
 12 septembre
 1er novembre
 16 mars
 23 septembre
 20 juillet
+19 février
 25 avril
 7 mai
 20 avril
@@ -220,11 +227,18 @@ Tunisie
 9 novembre
 31 janvier
 
+a
+
+4
+
+4
+
 Entrée en vigueur
 
 2007
 2007
 2010
+2012
 2009 A
 2007 A
 2011 A
@@ -238,11 +252,13 @@ Entrée en vigueur
 2007 A
 2006
 2011
+2015 A
 2007
 2010
 2012 A
 2008
 2010 A
+2013 A
 2011 A
 2007
 2009
@@ -253,6 +269,7 @@ Entrée en vigueur
 19 août
 19 août
 19 août
+2 novembre
 19 août
 19 août
 20 mai
@@ -266,11 +283,13 @@ Entrée en vigueur
 19 août
 19 août
 20 octobre
+1er février
 19 août
 1er décembre
 15 avril
 19 août
 19 août
+21 mars
 25 mai
 19 août
 19 août
@@ -279,21 +298,6 @@ Entrée en vigueur
 19 août
 
 2010
-2010
-2010
-2010
-2010
-2011
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2011
 2010
 2010
 2012
@@ -305,15 +309,27 @@ Entrée en vigueur
 2010
 2010
 2010
-
-a
+2010
+2010
+2010
+2010
+2011
+2015
+2010
+2010
+2012
+2010
+2010
+2013
+2011
+2010
+2010
+2010
+2010
+2010
 
 Pour le Royaume en Europe.
 
-4
-
-RO 2010 3449 et 2012 4493.
+RO 2010 3449, 2012 4493, 2015 939.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
-
-4
