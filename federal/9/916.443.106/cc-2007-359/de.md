@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2015-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150228-de-pdf-a.pdf"
+version: "2015-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150307/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150307-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 28. Februar 2015)
+vom 16. Mai 2007 (Stand am 7. März 2015)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -82,6 +82,7 @@ Ein- und Durchfuhrbedingungen
 1 Die Erlasse der Europäischen Union (EU) über die Ein- und Durchfuhrbedingun-
 
 gen sind in Anhang 1 aufgeführt.
+
 2 Bestehen keine Regelungen der EU, so legt das Bundesamt für Lebensmittel-
 
 sicherheit und Veterinärwesen die Ein- und Durchfuhrbedingungen fest.9
@@ -165,8 +166,8 @@ Einfuhr im Reiseverkehr
 
 den Bestimmungen von Anhang 4.
 2 Die eingeführten Produkte dürfen ausschliesslich zum Eigengebrauch verwendet
-
 werden.
+
 Art. 6
 
 Änderung bisherigen Rechts
@@ -247,15 +248,14 @@ vom 29. Nov. 2012 (AS 2012 6883), vom 28. Febr. 2013 (AS 2013 801), vom 26. Mär
 2343), vom 14. Aug. 2013 (AS 2013 2697), vom 30. Sept. 2013 (AS 2013 3265), vom 11.
 Nov. 2013 (AS 2013 4089), vom 11. Dez. 2013 (AS 2013 5345), vom 24. Jan. 2014 (AS
 2014 391), vom 18. Febr. 2014 (AS 2014 509), vom 13. März 2014 (AS 2014 705), vom
-2. April 2014 (AS 2014 873), vom 15. Mai 2014 (AS 2014 1209), vom 26. Mai 2014 (AS
-2014 1265), vom 12. Juni 2014 (AS 2014 1711), vom 30. Juli 2014 (AS 2014 2469), vom
-15. Sept. 2014 (AS 2014 3017), vom 24. Sept. 2014 (AS 2014 3139), vom 7. Okt. 2014
-(AS 2014 3191), vom 10. Nov. 2014 (AS 2014 4051), vom 2. Dez. 2014 (AS 2014 4413),
-vom 10. Dez. 2014 (AS 2014 4679), vom 17. Dez. 2014 (AS 2014 4683), vom 4. Dez.
-2014 (AS 2014 4517), vom 17. Dez. 2014 (AS 2015 43), vom 9. Febr. 2015 (AS 2015
-561), vom 10. Febr. 2015 (AS 2015 565), vom 17. Febr. 2015 (AS 2015 633), vom 19.
-Febr. 2015 (AS 2015 671), vom 24. Febr. 2015 (AS 2015 675) und vom 26. Febr. 2015,
-in Kraft seit 28. Febr. 2015 (AS 2015 725).
+15. Mai 2014 (AS 2014 1209), vom 26. Mai 2014 (AS 2014 1265), vom 12. Juni 2014
+(AS 2014 1711), vom 30. Juli 2014 (AS 2014 2469), vom 15. Sept. 2014 (AS 2014 3017),
+vom 24. Sept. 2014 (AS 2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 10. Nov.
+2014 (AS 2014 4051), vom 2. Dez. 2014 (AS 2014 4413), vom 10. Dez. 2014 (AS 2014
+4679), vom 17. Dez. 2014 (AS 2014 4683), vom 4. Dez. 2014 (AS 2014 4517), vom 17.
+Dez. 2014 (AS 2015 43), vom 9. Febr. 2015 (AS 2015 561), vom 10. Febr. 2015 (AS
+2015 565), vom 17. Febr. 2015 (AS 2015 633), vom 26. Febr. 2015 (AS 2015 725) und
+vom 5. März 2015, in Kraft seit 7. März 2015 (AS 2015 793).
 
 916.443.106
 
@@ -1181,15 +1181,19 @@ ABl. L 348 vom 21.12.2002, S. 154;
 zuletzt geändert durch Durchführungsbeschluss 2012/482/EU,
 ABl. L 226 vom 22.8.2012, S. 5.
 Durchführungsverordnung (EU) Nr. 322/2014 der Kommission
-vom 28. März 2014 zum Erlass von Sondervorschriften für die
-Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder
-Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima , ABl. L 95 vom 29.3.2014, S. 1.
+vom 28. März 2014 zum Erlass von Sondervorschriften
+für die Einfuhr von Lebens- und Futtermitteln, deren Ursprung
+oder Herkunft Japan ist, nach dem Unfall im Kernkraftwerk
+Fukushima, ABl. L 95 vom 29.3.2014, S. 1;
+zuletzt geändert durch Durchführungsverordnung (EU)
+2015/328, ABl. L 58 vom 3.3.2015, S. 50.
 
 2. lebende Hausschweine
 
 Durchführungsverordnung (EU) Nr. 750/2014 der Kommission
 vom 10. Juli 2014 über Massnahmen zum Schutz vor der
-Epizootischen Virus-Diarrhoe in Bezug auf die tierseuchenrechtlichen Anforderungen für die Verbringung von Schweinen in die Union, ABl. L 203 vom 11.7.2014, S. 91;
+Epizootischen Virus-Diarrhoe in Bezug auf die tierseuchenrechtlichen Anforderungen für die Verbringung von Schweinen
+in die Union, ABl. L 203 vom 11.7.2014, S. 91;
 zuletzt geändert durch Durchführungsverordnung (EU)
 Nr. 1306/2014, ABl. L 351 vom 9.12.2014, S. 1.
 
@@ -1206,7 +1210,6 @@ vom 31. Juli 2013 mit Schutzmassnahmen in Bezug auf die
 Einfuhr von zum menschlichen Verzehr bestimmten Muscheln
 aus der Türkei, ABl. L 205 vom 1.8.2013, S. 1;
 zuletzt geändert durch Durchführungsverordnung
-(EU) Nr. 840/2014, ABl. L 231 vom 2.8.2014, S. 3.
 
 17
 
@@ -1267,6 +1270,8 @@ Verordnung (EG) Nr. 1252/2008 der Kommission vom
 Nr. 1251/2008 und zur Aussetzung der Einfuhr von Sendungen
 bestimmter Tiere in Aquakultur aus Malaysia in die Gemeinschaft, Fassung gemäss ABl. L 337 vom 16.12.2008, S. 76.
 
+(EU) Nr. 840/2014, ABl. L 231 vom 2.8.2014, S. 3.
+
 6. …
 7. Erzeugnisse tierischen
 Ursprungs, die für die
@@ -1323,9 +1328,9 @@ Equiden aus Mexiko, Fassung gemäss ABl. L 19 vom
 Katzen
 
 Entscheidung 2006/146/EG der Kommission vom
-21. Februar 2006 über Schutzmassnahmen gegenüber Flughunden, Hunden und Katzen mit Herkunft aus Malaysia (Halbinsel)
-und Australien, Fassung gemäss ABl. L 55 vom 25.2.2006, S.
-44.
+21. Februar 2006 über Schutzmassnahmen gegenüber Flughunden, Hunden und Katzen mit Herkunft aus Malaysia
+(Halbinsel) und Australien, Fassung gemäss ABl. L 55 vom
+25.2.2006, S. 44.
 
 12. Paarhufer und Equiden;
 Futtermittel
@@ -1554,17 +1559,17 @@ Alle
 Alle
 
 Malzextrakt sowie Lebensmittelzubereitun- Nur Fleisch-, Milch oder
-gen aus Mehl, Grütze, Griess, Stärke oder Molkereiprodukte enthalMalzextrakt
-tende Zubereitungen
-Teigwaren, z.B. Spaghetti, Makkaroni,
+gen aus Mehl, Grütze, Griess, Stärke oder Molkereiprodukte enthaltende Zubereitungen
+Malzextrakt
 Nur Fleisch-, Milch oder
+Teigwaren, z.B. Spaghetti, Makkaroni,
 Nudeln, Lasagne, Gnocchi, Ravioli,
 Molkereiprodukte enthalCannelloni oder Couscous
 tende Zubereitungen
-Brot, Kuchen, Biscuits und andere
 Nur Fleisch-, Milch oder
-Backwaren
-Molkereiprodukte enthaltende Zubereitungen
+Brot, Kuchen, Biscuits und andere
+Molkereiprodukte enthalBackwaren
+tende Zubereitungen
 
 23
 
