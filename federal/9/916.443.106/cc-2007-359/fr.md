@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150228-fr-pdf-a.pdf"
+version: "2015-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150307-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 28 février 2015)
+du 16 mai 2007 (Etat le 7 mars 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -84,6 +84,7 @@ Conditions d’importation et de transit
 1 Les actes de l’Union européenne (UE) relatifs aux conditions d’importation et de
 
 transit figurent à l’annexe 1.
+
 2 En l’absence de réglementations de l’UE, l’Office fédéral de la sécurité alimentaire
 
 et des affaires vétérinaires fixe les conditions d’importation et de transit.9
@@ -114,7 +115,6 @@ que les animaux n’ont pas été vaccinés contre la maladie de Newcastle
 (chap. IV B, ch. 8, de l’Accord).
 
 2 Le certificat additionnel doit être mentionné par le vétérinaire officiel dans le
-
 certificat Traces.
 3 Si les animaux sont importés en provenance de pays tiers, le vétérinaire officiel
 
@@ -264,15 +264,14 @@ du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
 (RO 2013 2487), du 14 août 2013 (RO 2013 2697), du 30 sept. 2013 (RO 2013 3265), du
 11 nov. 2013 (RO 2013 4089), du 11 déc. 2013 (RO 2013 5345), du 24 janv. 2014
 (RO 2014 391), du 18 fév. 2014 (RO 2014 509), du 13 mars 2014 (RO 2014 705), du
-2 avr. 2014 (RO 2014 873), du 15 mai 2014 (RO 2014 1209), du 26 mai 2014
-(RO 2014 1265), du 12 juin 2014 (RO 2014 1711), du 30 juil. 2014 (RO 2014 2469), du
-15 sept. 2014 (RO 2014 3017), du 24 sept. 2014 (RO 2014 3139), du 7 oct. 2014
-(RO 2014 3191), du 10 nov. 2014 (RO 2014 4051), du 2 déc. 2014 (RO 2014 4413), du
-10 déc. 2014 (RO 2014 4679), du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014
-(RO 2014 4517), du 17 déc. 2014 (RO 2015 43), du 9 fév. 2015 (RO 2015 561), du
-10 fév. 2015 (RO 2015 565), du 17 fév. 2015 (RO 2015 633), du 19 fév. 2015
-(RO 2015 671), du 24 fév. 2015 (RO 2015 675) et du 26 fév. 2015, en vigueur depuis le
-28 dév. 2015 (RO 2015 725).
+15 mai 2014 (RO 2014 1209), du 26 mai 2014 (RO 2014 1265), du 12 juin 2014
+(RO 2014 1711), du 30 juil. 2014 (RO 2014 2469), du 15 sept. 2014 (RO 2014 3017), du
+24 sept. 2014 (RO 2014 3139), du 7 oct. 2014 (RO 2014 3191), du 10 nov. 2014
+(RO 2014 4051), du 2 déc. 2014 (RO 2014 4413), du 10 déc. 2014 (RO 2014 4679),
+du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014 (RO 2014 4517), du 17 déc. 2014
+(RO 2015 43), du 9 fév. 2015 (RO 2015 561), du 10 fév. 2015 (RO 2015 565), du 17 fév.
+2015 (RO 2015 633), du 26 fév. 2015, en vigueur depuis le 28 dév. 2015 (RO 2015 725)
+et du 5 mars 2015, en vigueur depuis le 7 mars 2015 (RO 2015 793).
 
 916.443.106
 
@@ -1250,27 +1249,19 @@ Texte législatif de l’UE
 1. produits d’origine animale
 
 Décision 2002/994/CE de la Commission du
-20 décembre 2002 relative à certaines mesures de protection à
-l’égard des produits d’origine animale importés de Chine,
+20 décembre 2002 relative à certaines mesures de protection
+à l’égard des produits d’origine animale importés de Chine,
 JO L 348 du 21.12.2002, p. 154;
 modifiée en dernier lieu par la décision d’exécution
 2012/482/UE, JO L 226 du 22.8.2012, p. 5.
-Règlement d’exécution (UE) no 322/2014 de la Commission du
-28 mars 2014 imposant des conditions particulières à
+Règlement d’exécution (UE) no 322/2014 de la Commission
+du 28 mars 2014 imposant des conditions particulières à
 l’importation de denrées alimentaires et d’aliments pour
-animaux originaires ou en provenance du Japon à la suite de
-l’accident survenu à la centrale nucléaire de Fukushima,
-JO L 95 du 29.3.2014, p. 1.
-
-2. porcs domestiques vivants
-
-Règlement d’exécution (UE) no 750/2014 de la Commission du
-10 juillet 2014 établissant des mesures de protection relatives à
-la diarrhée épidémique porcine en ce qui concerne les conditions de police sanitaire applicables à l’introduction de porcins
-dans l’Union européenne, version du JO L 203 du 11.7.2014, p.
-91.
+animaux originaires ou en provenance du Japon à la suite
+de l’accident survenu à la centrale nucléaire de Fukushima,
+JO L 95 du 29.3.2014, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-No 1306/2014, JO L351 du 9.12.2014, p. 1.
+2015/328, JO L 58 du 3.3.2015, p. 50.
 
 18
 
@@ -1282,9 +1273,15 @@ Catégorie
 
 Texte législatif de l’UE
 
-3. mollusques bivalves
-vivants
+2. porcs domestiques vivants
 
+Règlement d’exécution (UE) no 750/2014 de la Commission du
+10 juillet 2014 établissant des mesures de protection relatives à
+la diarrhée épidémique porcine en ce qui concerne les conditions de police sanitaire applicables à l’introduction de porcins
+dans l’Union européenne, version du JO L 203 du 11.7.2014, p.
+91.
+modifié en dernier lieu par le règlement d’exécution (UE)
+No 1306/2014, JO L351 du 9.12.2014, p. 1.
 Décision 2008/866/CE de la Commission du
 12 novembre 2008 concernant des mesures d’urgence
 suspendant l’importation de certains mollusques bivalves
@@ -1298,6 +1295,19 @@ importations de mollusques bivalves de Turquie destinés à la
 consommation humaine, JO L 205 du 1.8.2013, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 840/2014, JO L 231 du 2.8.2014, p. 3.
+
+3. mollusques bivalves
+vivants
+
+19
+
+916.443.106
+
+Production agricole
+
+Catégorie
+
+Texte législatif de l’UE
 
 4. produits de la pêche et de
 l’aquaculture
@@ -1341,16 +1351,6 @@ consommation humaine, JO L 205 du 1.8.2013, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 840/2014, JO L 231 du 2.8.2014, p. 3.
 
-19
-
-916.443.106
-
-Production agricole
-
-Catégorie
-
-Texte législatif de l’UE
-
 5. poissons vivants et
 produits d’aquaculture
 
@@ -1361,6 +1361,17 @@ certains animaux d’aquaculture en provenance de Malaisie,
 version du JO L 337 du 16.12.2008, p. 76.
 
 6. …
+
+20
+
+916.443.106
+
+O sur les contrôles OITE
+
+Catégorie
+
+Texte législatif de l’UE
+
 7. produits d’origine animale
 destinés à l’alimentation
 animale
@@ -1423,23 +1434,24 @@ l’introduction du virus de la fièvre aphteuse dans l’Union à
 partir de l’Algérie, de la Libye, du Maroc et de la Tunisie,
 version du JO L 287 du 1.10.2014, p. 27.
 
-20
-
-O sur les contrôles OITE
-
-916.443.106
-Annexe 221
-
-21
-
-Abrogée par le ch. II de l’O du DFI du 31 oct. 2008, avec effet au 1er janv. 2009
-(RO 2008 5273).
-
 21
 
 916.443.106
 
 Production agricole
+
+Annexe 221
+
+21
+
+22
+
+Abrogée par le ch. II de l’O du DFI du 31 oct. 2008, avec effet au 1er janv. 2009
+(RO 2008 5273).
+
+916.443.106
+
+O sur les contrôles OITE
 
 Annexe 322
 (art. 5a)
@@ -1490,8 +1502,6 @@ règlement (UE) no 142/2011.
 
 23
 
-22
-
 valable
 jusqu’au
 
@@ -1514,9 +1524,11 @@ certains échantillons et articles exemptés des contrôles vétérinaires effec
 frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu
 par le R (UE) 2015/9, JO L 3 du 7.1.2015, p. 10.
 
+23
+
 916.443.106
 
-O sur les contrôles OITE
+Production agricole
 
 Source
 
@@ -1540,16 +1552,16 @@ l’annexe XV du règlement (UE) no 142/2011.
 
 4.3.2011
 
-valable
-jusqu’au
+24
 
 4.3.2011
 
-23
+valable
+jusqu’au
 
 916.443.106
 
-Production agricole
+O sur les contrôles OITE
 
 Annexe 424
 (art. 5b)
@@ -1627,8 +1639,8 @@ Boyaux, vessies et estomacs d’animaux,
 sauf de poissons
 Graisses de porc, y compris le saindoux et Toutes
 la graisse de volaille
-Toutes
 Graisses d’animaux des espèces bovine,
+Toutes
 ovine ou caprine
 Stéarine solaire, huile de saindoux, oléo- Toutes
 stéarine, oléo-margarine et huile de suif
@@ -1652,8 +1664,6 @@ Introduite par le ch. II de l’O du DFI du 8 avr. 2009, en vigueur depuis le 1e
 (RO 2009 1619). Mise à jour selon le ch. I de l’O de l’OSAV du 26 juin 2013, en vigueur
 depuis le 1er juil. 2013 (RO 2013 2129).
 
-24
-
 Extraits de malt et préparations alimentaires Uniquement les préparatide farines, gruaux, semoules, amidons,
 ons contenant des produits à
 fécules ou extraits de malt
@@ -1666,9 +1676,11 @@ raviolis, cannellonis ou couscous
 base de viande, du lait ou
 des produits de la laiterie
 
+25
+
 916.443.106
 
-O sur les contrôles OITE
+Production agricole
 
 Numéro de tarif
 des douanes
@@ -1715,8 +1727,8 @@ du lait ou des produits de
 la laiterie
 Sauces préparées et préparations pour
 Uniquement les
-préparations contenant des
 sauces
+préparations contenant des
 produits à base de viande,
 du lait ou des produits de
 la laiterie
@@ -1735,14 +1747,17 @@ produits à base de viande,
 du lait ou des produits de
 la laiterie
 Préparations alimentaires non mentionnées Uniquement les
-préparations contenant des
 sous ch. II ou III
+préparations contenant des
 produits à base de viande,
 du lait ou des produits de
 la laiterie
 
 II. Peuvent être importés sans restriction les produits animaux en provenance
 d’Andorre, de Norvège et de Saint-Marin ainsi que les denrées alimentaires suivantes, à condition qu’elles ne contiennent pas de viande:
+
+26
+
 a.
 
 biscuits et petits produits similaires de la biscuiterie;
@@ -1778,11 +1793,10 @@ extraits de viande et concentrés de viande;
 i.
 
 olives farcies de poisson;
-25
 
 916.443.106
 
-Production agricole
+O sur les contrôles OITE
 
 j.
 
@@ -1818,22 +1832,22 @@ Origine
 
 Conditions
 
-a. Lait en poudre pour nourrissons,
 Iles Féroé, Groenland, au maximum 10 kg
+a. Lait en poudre pour nourrissons,
+Islande
 aliments pour nourrissons et denrées
 par personne ou par
-Islande
 alimentaires spéciales requises pour des
 animal emporté avec soi
 raisons médicales pour l’homme et
 l’animal, à condition:
+autres pays tiers
 1. que ces produits se conservent à
 au maximum 2 kg
-autres pays tiers
-par personne ou par
 température ambiante;
-animal emporté avec soi
+par personne ou par
 2. qu’il s’agisse de produits
+animal emporté avec soi
 conditionnés de marque déposée
 destinés à la vente directe au
 consommateur final;
@@ -1845,21 +1859,27 @@ tous les pays tiers,
 au maximum 20 kg par
 base de poisson
 excepté les îles Féroé et personne ou un poisson
-entier éviscéré sans
 l’Islande
+entier éviscéré sans
 limitation de poids par
 personne
 c. Denrées alimentaires non mentionnées Iles Féroé, Groenland, au maximum 10 kg par
-sous les ch. I, II ou III, let. a et b, telles Islande
 personne
+sous les ch. I, II ou III, let. a et b, telles Islande
 que œufs et miel
-autres pays tiers
 au maximum 2 kg
+autres pays tiers
 par personne
 d. Denrées alimentaires mentionnées sous Iles Féroé, Groenland, au maximum 10 kg
-par personne
 le ch. I, let. b. et sous-produits animaux Islande
+par personne
 destinés à l’alimentation des animaux de
 compagnie
 
-26
+27
+
+916.443.106
+
+28
+
+Production agricole
