@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150228/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150228-it-pdf-a.pdf"
+version: "2015-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150307/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150307-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 28 febbraio 2015)
+del 16 maggio 2007 (Stato 7 marzo 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -86,8 +86,8 @@ Condizioni di importazione e transito
 
 zione e transito sono elencati nell’allegato 1.
 2 In mancanza di disposizioni dellʼUE, lʼUfficio federale della sicurezza alimentare e
-
 di veterinaria stabilisce le condizioni di importazione e transito.9
+
 Art. 4
 
 Certificati complementari
@@ -115,6 +115,7 @@ n. 8 dell’Accordo).
 2 Il rilascio del certificato complementare deve essere annotato dal veterinario uffi-
 
 ciale nel certificato Traces.
+
 3 Se gli animali provengono da Paesi terzi, occorre che il veterinario ufficiale rilasci
 
 un certificato complementare contenente le garanzie di polizia sanitaria di cui al
@@ -167,9 +168,11 @@ Importazione nel traffico turistico
 1 L’importazione nel traffico turistico di prodotti animali provenienti da Paesi terzi è
 
 disciplinata dalle disposizioni dell’allegato 4.
+
 2 I prodotti importati possono essere utilizzati esclusivamente per il consumo priva-
 
 to.
+
 Art. 6
 
 Modifica del diritto vigente
@@ -254,15 +257,14 @@ del 29 nov. 2012 (RU 2012 6883), del 28 feb. 2013 (RU 2013 801), del 26 mar. 201
 (RU 2013 1061), del 26 giu. 2013 (RU 2013 2129), del 5 lug. 2013 (RU 2013 2343), del
 14 ago. 2013 (RU 2013 2697), del 30 set. 2013 (RU 2013 3265), dell’11 nov. 2013
 (RU 2013 4089), dell’11 dic. 2013 (RU 2013 5345), del 24 gen. 2014 (RU 2014 391), del
-18 feb. 2014 (RU 2014 509), del 13 mar. 2014 (RU 2014 705), del 2 apr. 2014 (RU 2014
-873), del 15 mag. 2014 (RU 2014 1209), del 26 mag. 2014 (RU 2014 1265), del 12 giu.
-2014 (RU 2014 1711), del 30 lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014
-3017), del 24 set. 2014 (RU 2014 3139), del 7 ott. 2014 (RU 2014 3191), del 10 nov.
-2014 (RU 2014 4051), del 2 dic. 2014 (RU 2014 4413), del 10 dic. 2014 (RU 2014 4679),
-del 17 dic. 2014 (RU 2014 4683), del 4 dic. 2014 (RU 2014 4517), del 17 dic. 2014
-(RU 2015 43), del 9 feb. 2015 (RU 2015 561), del 10 feb. 2015, (RU 2015 565), del 17
-feb. 2015 (RU 2015 633), del 19 feb. 2015 (RU 2015 671), del 24 feb. 2015 (RU 2015
-675) e del 26 feb. 2015, in vigore dal 28 feb. 2015 (RU 2015 725).
+18 feb. 2014 (RU 2014 509), del 13 mar. 2014 (RU 2014 705), del 15 mag. 2014 (RU
+2014 1209), del 26 mag. 2014 (RU 2014 1265), del 12 giu. 2014 (RU 2014 1711), del 30
+lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU 2014
+3139), del 7 ott. 2014 (RU 2014 3191), del 10 nov. 2014 (RU 2014 4051), del 2 dic. 2014
+(RU 2014 4413), del 10 dic. 2014 (RU 2014 4679), del 17 dic. 2014 (RU 2014 4683), del
+4 dic. 2014 (RU 2014 4517), del 17 dic. 2014 (RU 2015 43), del 9 feb. 2015 (RU 2015
+561), del 10 feb. 2015, (RU 2015 565), del 17 feb. 2015 (RU 2015 633), del 26 feb. 2015
+(RU 2015 725) e del 5 mar. 2015, in vigore dal 7 mar. 2015 (RU 2015 793).
 
 916.443.106
 
@@ -1208,7 +1210,9 @@ Commissione, del 28 marzo 2014, che impone condizioni
 speciali per l’importazione di alimenti per animali e prodotti
 alimentari originari del Giappone o da esso provenienti, a
 seguito dell’incidente alla centrale nucleare di Fukushima,
-GU L 95 del 29.3.2014, pag. 1.
+GU L 95 del 29.3.2014, pag. 1;
+modificato in ultimo dal regolamento di esecuzione (UE)
+2015/328, GU L 58 del 3.3.2015, pag. 50.
 
 2. suini domestici vivi
 
