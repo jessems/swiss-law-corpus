@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "100.100"
 title: "Verfassung des Kantons Schwyz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/86155/de"
+version: "2015-03-08"
+source: "https://www.lexfind.ch/tolv/86162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17525"
 format: "pdf-layout"
 ---
@@ -368,7 +368,7 @@ Die Amtssprache ist Deutsch.
 
 <sup>2</sup> Jede Gemeinde bildet einen Wahlkreis. Die Sitze werden unter die Gemeinden im Verhältnis zu ihrer Wohnbevölkerung verteilt, wobei jede Gemeinde Anspruch auf mindestens einen Sitz hat.
 
-<sup>3</sup> …
+<sup>3</sup> Der Kantonsrat wird nach dem Verhältniswahlverfahren (Proporz) gewählt. Das Gesetz kann Mindestquoren vorsehen.
 
 ###### § 49 Rechtsetzung
 
@@ -701,7 +701,7 @@ Fasst der Kantonsrat vor dem Inkrafttreten der neuen Verfassung Beschlüsse, die
 
 <sup>3</sup> Mit dem Inkrafttreten ist die Verfassung des eidgenössischen Standes Schwyz vom 23. Oktober 1898 aufgehoben.
 
-[^1]: GS 22-136.
-[^2]: Angenommen in der Volksabstimmung vom 15. Mai 2011 mit 18 706 Ja gegen 12 588 Nein (Abl 2011 994). Von der Bundesversammlung mit Beschluss vom 14. März 2013 gewährleistet (BBl 2013 2621).
-[^3]: Abs. 3: „Der Kantonsrat wird innerhalb der Wahlkreise nach dem Grundsatz der Verhältniswahlen bestellt.“ Dieser Absatz wurde von der Bundesversammlung nicht gewährleistet (BBl 2013 2621).
-[^4]: Am 1. Januar 2013 in Kraft getreten (Abl 2012 2962).
+[^1]: GS 22-136 mit Änderungen vom 17. Dezember 2014 (GS 24-27).
+[^2]: Angenommen in der Volksabstimmung vom 15. Mai 2011 mit 18 706 Ja gegen 12 588 Nein (Abl 2011 994). Von der Bundesversammlung mit Beschluss vom 14. März 2013 (BBl 2013 2621) und vom 3. März 2016 (BBl 2016 2301) gewährleistet. Änderungen vom 17. Dezember 2014 in der Volksabstimmung vom 8. März 2015 angenommen mit 18 608 Ja gegen 16 142 Nein (Abl 2015 629).
+[^3]: Abs. 3 von der Bundesversammlung mit Beschluss vom 3. März 2016 gewährleistet (BBl 2016 2301).
+[^4]: Am 1. Januar 2013 in Kraft getreten (Abl 2012 2962); Änderungen vom 17. Dezember 2014 am 8. März 2015 (Beschlussziffer II publiziert in Abl 2014 2821) in Kraft getreten.
