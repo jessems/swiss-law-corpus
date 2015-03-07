@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "100.100"
 title: "Verfassung des Kantons Schwyz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/86155/de"
+version: "2015-03-08"
+source: "https://www.lexfind.ch/tolv/86162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17525"
 format: "pdf"
 ---
@@ -79,10 +79,11 @@ Der Kanton übernimmt jene Tätigkeiten, welche die Kräfte der Bezirke und
 Gemeinden übersteigen oder einer einheitlichen Regelung bedürfen.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 1
 
+100.100
 §6
 
 Demokratische Mitwirkung
@@ -101,11 +102,10 @@ mit Achtung und Respekt.
 Innovation und Nachhaltigkeit
 
 Staat und Gesellschaft öffnen sich der Zukunft durch stete Erneuerung.
+2
 Sie setzen sich in allen Bereichen für nachhaltige Lösungen ein und vermeiden
 Entscheide, die kommende Generationen belasten.
-
 1
-2
 
 §9
 
@@ -122,6 +122,7 @@ II. Grundrechte
 § 10
 Der Kanton gewährleistet die Grundrechte, die in der Bundesverfassung und
 dem für die Schweiz verbindlichen Völkerrecht verankert sind.
+
 III. Ausrichtung der Staatstätigkeit
 
 A. Grundsätze
@@ -140,12 +141,11 @@ Er berücksichtigt dabei die nachfolgenden Leitsätze für einzelne Staatstätig
 Auslagerung und Übertragung staatlicher Tätigkeit
 
 Der Staat kann Tätigkeiten durch Gesetz auslagern oder Privaten übertragen.
+2
 Ausgelagerte Bereiche und beauftragte Private unterstehen der Aufsicht und
 dem Rechtsschutz der Körperschaft, welche die staatliche Tätigkeit ausgelagert
 oder übertragen hat.
-
 1
-2
 
 2
 
@@ -219,18 +219,19 @@ wirtschaftlich zu integrieren.
 Wohnen
 
 Der Staat schafft günstige Rahmenbedingungen, damit ausreichender Wohnraum zur Verfügung steht.
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 3
 
+100.100
 § 21
 
 Gesundheit
 
+1
 Der Staat setzt sich ein für eine ausreichende und für alle tragbare Gesundheitsversorgung.
 2
 Er trifft Massnahmen zu einer breit gefächerten Gesundheitsvorsorge.
-1
 
 § 22
 
@@ -336,10 +337,11 @@ c) nicht offensichtlich undurchführbar ist.
 1
 2
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 5
 
+100.100
 § 31
 
 Behandlung
@@ -458,10 +460,11 @@ Die Bezirke, die Gemeinden, die politischen Parteien und die interessierten
 Kreise werden zur Stellungnahme eingeladen.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 7
 
+100.100
 V. Behörden
 
 A. Grundsätze
@@ -469,21 +472,21 @@ A. Grundsätze
 
 Wählbarkeit
 
+1
 In kantonale und kommunale Behörden sowie in den Ständerat ist wählbar, wer
 in kantonalen Angelegenheiten stimm- und wahlberechtigt ist.
 2
 Das Gesetz kann weitere Wählbarkeitsvoraussetzungen und Ausnahmen vorsehen.
-1
 
 § 42
 
 Unvereinbarkeit und Ausstand
 
+1
 Die Mitglieder des Kantonsrates, des Regierungsrates und der kantonalen
 Gerichte dürfen nur einer dieser Behörden angehören.
 2
 Das Gesetz regelt weitere Unvereinbarkeiten und den Ausstand.
-1
 
 § 43
 
@@ -547,7 +550,8 @@ Jede Gemeinde bildet einen Wahlkreis. Die Sitze werden unter die Gemeinden
 im Verhältnis zu ihrer Wohnbevölkerung verteilt, wobei jede Gemeinde Anspruch
 auf mindestens einen Sitz hat.
 3
-…
+Der Kantonsrat wird nach dem Verhältniswahlverfahren (Proporz) gewählt. Das
+Gesetz kann Mindestquoren vorsehen.
 1
 2
 
@@ -588,11 +592,11 @@ Planung
 
 Der Kantonsrat beteiligt sich an der Tätigkeits- und Finanzplanung sowie an der
 Erstellung des Gesetzgebungsprogramms.
-
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 9
 
+100.100
 § 53
 
 Finanzen
@@ -716,9 +720,11 @@ c) erfüllt weitere Aufgaben, die der Regierungsrat ihr überträgt.
 Sie arbeitet nach anerkannten Grundsätzen der guten Verwaltungsführung.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 11
+
+100.100
 
 D. Rechtspflege
 § 64
@@ -855,10 +861,11 @@ Rechts.
 
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 13
 
+100.100
 Ihr Bestand und ihre Selbstverwaltung im Rahmen der Rechtsordnung bleiben
 gewährleistet.
 3
@@ -880,7 +887,6 @@ d) durch die Aufnahme von Darlehen und Anleihen.
 
 Grundsätze der Steuererhebung
 
-1
 Kanton, Bezirke und Gemeinden erheben die zur Ausübung ihrer Tätigkeit
 notwendigen Steuern.
 2
@@ -889,6 +895,7 @@ Grundsätze der Allgemeinheit und Gleichmässigkeit der Besteuerung sowie die
 wirtschaftliche Leistungsfähigkeit.
 3
 Die Steuern sind so zu bemessen, dass der Leistungswille und die Wettbewerbsfähigkeit erhalten bleiben und die Selbstvorsorge gefördert wird.
+1
 
 § 78
 
@@ -974,13 +981,13 @@ werden.
 
 Aufgaben und Pflichten
 
+1
 Staatskirchenrechtliche Körperschaften unterstützen die Kirchen in der Erfüllung ihrer Aufgaben. Sie können im Rahmen ihrer Rechtsordnungen weitere
 Aufgaben übernehmen.
 2
 Sie organisieren sich nach demokratischen Grundsätzen und regeln das Stimmund Wahlrecht.
 3
 Sie verwalten ihr Vermögen und ihre Einkünfte nach den staatlichen Grundsätzen einer geordneten Haushaltsführung.
-1
 
 § 86
 
@@ -991,10 +998,11 @@ Die Kantonalkirchen können zur Erfüllung ihrer Tätigkeiten von ihren Kirchgem
 Sie sorgen für einen Finanzausgleich unter den Kirchgemeinden.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 15
 
+100.100
 § 87
 
 Kirchgemeinden
@@ -1053,6 +1061,7 @@ Politische Rechte
 
 Fasst der Kantonsrat vor dem Inkrafttreten der neuen Verfassung Beschlüsse, die
 dem Referendum unterstehen, so gilt für dieses die bisherige Verfassung.
+
 16
 
 100.100
@@ -1071,17 +1080,20 @@ vom 23. Oktober 1898 aufgehoben.
 
 1
 
-GS 22-136.
+GS 22-136 mit Änderungen vom 17. Dezember 2014 (GS 24-27).
 Angenommen in der Volksabstimmung vom 15. Mai 2011 mit 18 706 Ja gegen 12 588 Nein
-(Abl 2011 994). Von der Bundesversammlung mit Beschluss vom 14. März 2013 gewährleistet
-(BBl 2013 2621).
+(Abl 2011 994). Von der Bundesversammlung mit Beschluss vom 14. März 2013 (BBl 2013
+2621) und vom 3. März 2016 (BBl 2016 2301) gewährleistet.
+Änderungen vom 17. Dezember 2014 in der Volksabstimmung vom 8. März 2015 angenommen
+mit 18 608 Ja gegen 16 142 Nein (Abl 2015 629).
 3
-Abs. 3: „Der Kantonsrat wird innerhalb der Wahlkreise nach dem Grundsatz der Verhältniswahlen bestellt.“ Dieser Absatz wurde von der Bundesversammlung nicht gewährleistet (BBl 2013
-2621).
+Abs. 3 von der Bundesversammlung mit Beschluss vom 3. März 2016 gewährleistet (BBl 2016
+2301).
 4
-Am 1. Januar 2013 in Kraft getreten (Abl 2012 2962).
+Am 1. Januar 2013 in Kraft getreten (Abl 2012 2962); Änderungen vom 17. Dezember 2014
+am 8. März 2015 (Beschlussziffer II publiziert in Abl 2014 2821) in Kraft getreten.
 2
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 17
