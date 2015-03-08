@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 152.100"
 title: "Geschäftsordnung des Einwohnerrats der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2014-10-03"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20152.100/versions/3102/show_as_json"
+version: "2015-03-09"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20152.100/versions/3303/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4984"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 152.100
 
 Geschäftsordnung des Einwohnerrats der Einwohnergemeinde Riehen
 
-Vom 24. Oktober 2002 (Stand 3. Oktober 2014)
+Vom 24. Oktober 2002 (Stand 9. März 2015)
 
 Der Einwohnerrat der Einwohnergemeinde Riehen
 
@@ -316,11 +316,11 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>1</sup> Mit einer Motion wird der Gemeinderat verpflichtet, dem Einwohnerrat eine Vorlage zu einem Geschäft zu unterbreiten, das in die Zuständigkeit des Einwohnerrats fällt.
 
-<sup>2</sup> Eine Motion ist zwanzig Tage vor der Sitzung dem Ratssekretariat schriftlich und durch mindestens ein Mitglied des Einwohnerrats unterzeichnet einzureichen. Sie wird mit den Sitzungsunterlagen verschickt.
+<sup>2</sup> Eine Motion ist 20 Tage vor einer Einwohnerratssitzung dem Ratssekretariat schriftlich und durch mindestens ein Mitglied des Einwohnerrats unterzeichnet einzureichen. Sie wird zusammen mit der Stellungnahme des Gemeinderats für die übernächste Einwohnerratssitzung traktandiert. \*
 
-<sup>3</sup> Der Einwohnerrat entscheidet in der nächsten Sitzung über die Überweisung. Er kann eine Motion auch als Anzug überweisen. Wenn weder aus dem Rat noch seitens des Gemeinderats dagegen opponiert wird, gilt sie als überwiesen. Eine überwiesene Motion kann nicht mehr zurückgezogen werden.
+<sup>3</sup> Der Einwohnerrat entscheidet über die Überweisung. Er kann eine Motion auch als Anzug überweisen. Wenn weder aus dem Rat noch seitens des Gemeinderats dagegen opponiert wird, gilt sie als überwiesen. Eine überwiesene Motion kann nicht mehr zurückgezogen werden. \*
 
-<sup>4</sup> Der Gemeinderat unterbreitet eine entsprechende Vorlage innert zwei Jahren. Diese Frist kann aufgrund eines Zwischenberichts um ein Jahr verlängert werden.
+<sup>4</sup> Der Gemeinderat unterbreitet eine entsprechende Vorlage innert 12 Monaten. Diese Frist kann aufgrund eines Zwischenberichts um ein Jahr verlängert werden. \*
 
 <sup>5</sup> Tritt der Einwohnerrat auf die Vorlage ein, gilt die Motion als erfüllt und sie wird abgeschrieben.
 
@@ -342,25 +342,28 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>7</sup> Der Gemeinderat und die Kommissionen berichten jedes Jahr über nicht erledigte Anzüge.
 
-###### § 38 Parlamentarischer Auftrag
+###### § 38 Planungsauftrag \*
 
-<sup>1</sup> Mit einem Parlamentarischen Auftrag nimmt der Einwohnerrat im Rahmen seiner Zuständigkeiten Einfluss auf die beabsichtigte Wirkung und die wirkungsorientierte Aufgabenerfüllung, namentlich auf den Politikplan, die Leistungsaufträge, die Globalkredite sowie auf Menge und Qualität der Leistungen.
+<sup>1</sup> Mit einem Planungsauftrag nimmt der Einwohnerrat Einfluss auf die beabsichtigte Wirkung und die wirkungsorientierte Aufgabenerfüllung, namentlich auf den Politikplan, auf die Leistungsaufträge, auf die Globalkredite sowie auf Menge und Qualität der Leistungen. \*
 
-<sup>2</sup> Der Parlamentarische Auftrag verpflichtet den Gemeinderat, entweder dem Einwohnerrat eine Vorlage zu einem Geschäft in dessen Zuständigkeitsbereich zu unterbreiten oder zu prüfen, ob er eine Massnahme in seinem eigenen Zuständigkeitsbereich treffen will.
+<sup>2</sup> Der Planungsauftrag verpflichtet den Gemeinderat, entweder \*
 
-<sup>3</sup> Ein Parlamentarischer Auftrag ist durch wenigstens ein Mitglied des Einwohnerrats oder durch eine Kommission mindestens 20 Tage vor der Sitzung schriftlich und unterzeichnet einzureichen. Er wird mit den Sitzungsunterlagen verschickt.
+- a) \* dem Einwohnerrat eine Vorlage zu einem Geschäft zu unterbreiten, welches in die Zuständigkeit des Einwohnerrats fällt, oder
+- b) \* zu prüfen und zu berichten, ob eine Massnahme im Zuständigkeitsbereich des Gemeinderats zu treffen sei.
 
-<sup>4</sup> Der Einwohnerrat entscheidet in der nächsten Sitzung über die Überweisung. Er kann den Parlamentarischen Auftrag abändern und, falls nicht bereits der eingereichte Auftrag eine Frist enthält, dem Gemeinderat eine angemessene Frist zur Erledigung setzen. Der Gemeinderat kann zum Auftrag Stellung nehmen und Anträge stellen.
+<sup>3</sup> Ein Planungsauftrag ist durch wenigstens ein Mitglied des Einwohnerrats oder durch eine Kommission mindestens 20 Tage vor einer Einwohnerratssitzung schriftlich und unterzeichnet dem Ratssekretariat einzureichen. Er wird zusammen mit der Stellungnahme des Gemeinderats für die übernächste Einwohnerratssitzung traktandiert. \*
 
-<sup>5</sup> Der Gemeinderat unterbreitet dem Einwohnerrat innert der gesetzten Frist je nach Inhalt des Parlamentarischen Auftrags die verlangte Vorlage oder einen Bericht über das Ergebnis seiner Prüfung, in dem er gegebenenfalls auch darlegt, aus welchen Gründen er dem im Auftrag enthaltenen Begehren nicht folgen will. Die Frist für die Erfüllung des Auftrags kann aufgrund eines Zwischenberichts verlängert werden.
+<sup>4</sup> Der Einwohnerrat entscheidet über die Überweisung. Er kann den Planungsauftrag abändern und, falls nicht bereits der eingereichte Auftrag eine Frist enthält, dem Gemeinderat eine angemessene Frist zur Erledigung setzen. Der Gemeinderat kann zum Auftrag Stellung nehmen und Anträge stellen. \*
 
-<sup>6</sup> Der Parlamentarische Auftrag gilt als erledigt, wenn der Gemeinderat dem Einwohnerrat die Vorlage unterbreitet oder über das Ergebnis seiner Prüfung berichtet. Der Einwohnerrat entscheidet, ob er den Auftrag abschreiben oder stehen lassen will.
+<sup>5</sup> Der Gemeinderat unterbreitet dem Einwohnerrat innert der gesetzten Frist je nach Inhalt des Planungsauftrags die verlangte Vorlage oder einen Bericht über das Ergebnis seiner Prüfung, in dem er gegebenenfalls auch darlegt, aus welchen Gründen er dem Begehren nicht folgen will. Die Frist für die Erfüllung des Planungsauftrags kann aufgrund eines Zwischenberichts verlängert werden. \*
+
+<sup>6</sup> Der Planungsauftrag gilt als erledigt, wenn der Gemeinderat dem Einwohnerrat die Vorlage unterbreitet oder über das Ergebnis seiner Prüfung berichtet. Der Einwohnerrat entscheidet, ob er den Planungsauftrag abschreiben oder stehen lassen will. \*
 
 ###### § 39 \* Interpellation
 
 <sup>1</sup> Mit einer Interpellation wird der Gemeinderat verpflichtet, in der folgenden Sitzung mündlich Auskunft über eine die Gemeinde betreffende Angelegenheit zu geben. Die Interpellation soll aus wenigen kurzen und prägnanten Fragen bestehen.
 
-<sup>2</sup> Interpellationen müssen schriftlich und durch mindestens ein Mitglied des Einwohnerrats unterzeichnet spätestens am fünften Tag vor der Sitzung bis 12 Uhr beim Ratssekretariat eingetroffen sein. Sie werden den Ratsmitgliedern sofort zugestellt.
+<sup>2</sup> Interpellationen müssen schriftlich und durch mindestens ein Mitglied des Einwohnerrats unterzeichnet spätestens am sechsten Tag vor der Sitzung bis 12 Uhr beim Ratssekretariat eingetroffen sein. Sie werden den Ratsmitgliedern sofort zugestellt. \*
 
 <sup>3</sup> Bei der Behandlung einer Interpellation kann das interpellierende Ratsmitglied seinen Vorstoss begründen. Nach der Beantwortung durch den Gemeinderat kann Antrag auf Diskussion gestellt werden. Zum Abschluss erklärt das interpellierende Ratsmitglied kurz, ob es von der Antwort befriedigt ist oder nicht. Dem Gemeinderat steht das Recht auf eine knappe Erwiderung zu. Damit gilt eine Interpellation als erledigt.
 
@@ -604,6 +607,19 @@ KB 20.11.2002
 | 28.04.2010 | 07.06.2010 | § 57 | totalrevidiert | - |
 | 25.09.2013 | 01.05.2014 | § 50 Abs. 4 | eingefügt | - |
 | 27.08.2014 | 03.10.2014 | § 9 Abs. 3 | eingefügt | - |
+| 28.01.2015 | 09.03.2015 | § 36 Abs. 2 | geändert | KB 07.02.2015 |
+| 28.01.2015 | 09.03.2015 | § 36 Abs. 3 | geändert | KB 07.02.2015 |
+| 28.01.2015 | 09.03.2015 | § 36 Abs. 4 | geändert | KB 07.02.2015 |
+| 28.01.2015 | 09.03.2015 | § 38 | Titel geändert | KB 07.02.2015 |
+| 28.01.2015 | 09.03.2015 | § 38 Abs. 1 | geändert | KB 07.02.2015 |
+| 28.01.2015 | 09.03.2015 | § 38 Abs. 2 | geändert | KB 07.02.2015 |
+| 28.01.2015 | 09.03.2015 | § 38 Abs. 2, lit. a) | eingefügt | KB 07.02.2015 |
+| 28.01.2015 | 09.03.2015 | § 38 Abs. 2, lit. b) | eingefügt | KB 07.02.2015 |
+| 28.01.2015 | 09.03.2015 | § 38 Abs. 3 | geändert | KB 07.02.2015 |
+| 28.01.2015 | 09.03.2015 | § 38 Abs. 4 | geändert | KB 07.02.2015 |
+| 28.01.2015 | 09.03.2015 | § 38 Abs. 5 | geändert | KB 07.02.2015 |
+| 28.01.2015 | 09.03.2015 | § 38 Abs. 6 | geändert | KB 07.02.2015 |
+| 28.01.2015 | 09.03.2015 | § 39 Abs. 2 | geändert | KB 07.02.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -621,7 +637,20 @@ KB 20.11.2002
 | § 21 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 27 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
 | § 32 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
+| § 36 Abs. 2 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 36 Abs. 3 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 36 Abs. 4 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 38 | 28.01.2015 | 09.03.2015 | Titel geändert | KB 07.02.2015 |
+| § 38 Abs. 1 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 38 Abs. 2 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 38 Abs. 2, lit. a) | 28.01.2015 | 09.03.2015 | eingefügt | KB 07.02.2015 |
+| § 38 Abs. 2, lit. b) | 28.01.2015 | 09.03.2015 | eingefügt | KB 07.02.2015 |
+| § 38 Abs. 3 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 38 Abs. 4 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 38 Abs. 5 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 38 Abs. 6 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
 | § 39 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
+| § 39 Abs. 2 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
 | § 42 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 43 Abs. 4 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 43 Abs. 5 | 28.04.2010 | 07.06.2010 | geändert | - |
