@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 152.100"
 title: "Geschäftsordnung des Einwohnerrats der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2014-10-03"
-source: "https://www.lexfind.ch/tolv/21841/de"
+version: "2015-03-09"
+source: "https://www.lexfind.ch/tolv/21843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4984"
 format: "pdf"
 ---
@@ -15,14 +15,14 @@ RiE 152.100
 
 Geschäftsordnung des Einwohnerrats der
 Einwohnergemeinde Riehen
-Vom 24. Oktober 2002 (Stand 3. Oktober 2014)
+Vom 24. Oktober 2002 (Stand 9. März 2015)
 Der Einwohnerrat der Einwohnergemeinde Riehen
 erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21
 Abs. 3 lit. b, 22 Abs. 3 der Gemeindeordnung der Einwohnergemeinde
 Riehen vom 27. Februar 2002 1) folgende Geschäftsordnung:
 
 I. Allgemeines
-§ 1.
+§ 1
 
 Sitzungen
 
@@ -40,7 +40,7 @@ wenn dies mindestens zehn Ratsmitglieder unter Angabe des
 Verhandlungsgegenstandes schriftlich verlangen.
 1
 
-§ 2.
+§ 2
 
 Einberufung
 
@@ -56,7 +56,7 @@ Wird eine Fortsetzungssitzung geplant, so ist in der Einladung darauf
 hinzuweisen.
 1
 
-§ 3.
+§ 3
 
 Öffentlichkeit
 
@@ -87,7 +87,7 @@ während den Sitzungen nur mit Bewilligung der Präsidentin oder des
 Präsidenten und nach Bekanntgabe an den Rat gestattet.
 3
 
-§ 4.
+§ 4
 
 Teilnahmepflicht
 
@@ -96,7 +96,7 @@ Teilnahme an den Sitzungen verpflichtet. Eine Verhinderung ist dem
 Ratssekretariat zu Handen der Präsidentin oder des Präsidenten mitzuteilen.
 1
 
-§ 5.
+§ 5
 
 Ausstand
 
@@ -114,7 +114,7 @@ Differenzen bereinigt der Rat auf Antrag der Präsidentin oder des
 Präsidenten ohne Diskussion.
 1
 
-§ 6.
+§ 6
 
 Parlamentarische Immunität
 
@@ -122,14 +122,14 @@ Eine parlamentarische Immunität der Mitglieder des Einwohnerrats
 besteht nicht.
 1
 
-§ 7.
+§ 7
 
 Beschlussfähigkeit
 
 Abstimmungen und Wahlen sind nur gültig, wenn mindestens 21 Mitglieder des Einwohnerrats anwesend sind.
 1
 
-§ 8.
+§ 8
 
 Teilnahme des Gemeinderats
 
@@ -137,7 +137,7 @@ Die Mitglieder des Gemeinderats nehmen an den Sitzungen des Einwohnerrats berate
 und Anträge stellen wie die Mitglieder des Einwohnerrats.
 1
 
-§ 9.
+§ 9
 
 Entschädigung
 
@@ -162,7 +162,7 @@ Ratsmitglieder, denen durch die Teilnahme an Sitzungen ein Erwerbsausfall oder s
 Ein Kommissionsmitglied kann für seinen ausserordentlichen Aufwand in der Kommissionsarbeit mit Zustimmung des Kommissionspräsidiums begründeten Antrag an das Ratsbüro auf eine angemessene Entschädigung stellen. Die Einzelheiten regelt das Ratsbüro. 6)
 2
 
-§ 10.
+§ 10
 
 Rücktritt
 
@@ -175,7 +175,7 @@ vor dem Einwohnerrat.
 1
 
 II. Organisation
-§ 11.
+§ 11
 
 Konstituierende Sitzung
 
@@ -184,7 +184,7 @@ konstituierenden Sitzung. Diese wird bis zur Wahl der Präsidentin
 oder des Präsidenten vom an Lebensjahren ältesten Mitglied geleitet.
 1
 
-§ 12.
+§ 12
 
 Präsidium und Statthalteramt
 
@@ -198,7 +198,7 @@ Die Präsidentin oder der Präsident und die Statthalterin oder der
 Statthalter können unmittelbar nach Ablauf der Amtsdauer nicht wieder in die gleiche Funktion gewählt werden.
 1
 
-§ 13.
+§ 13
 
 Aufgaben des Präsidiums
 
@@ -226,7 +226,7 @@ Aufgaben übertragen.
 3
 
 RiE 152.100
-§ 14.
+§ 14
 
 Riehen: Einwohnergemeinde
 
@@ -238,7 +238,13 @@ eine Fraktion bilden.
 Eine Fraktion teilt dem Ratssekretariat ihre Bezeichnung, ihre Mitglieder sowie ihr Präsidium mit.
 1
 
-§ 15.
+4
+
+Geschäftsordnung des Einwohnerrates
+
+§ 15
+
+RiE 152.100
 
 Ratssekretariat
 
@@ -258,7 +264,7 @@ d)
 Führung der allgemeinen Kanzleigeschäfte.
 1
 
-§ 16. 7)
+§ 16 7)
 
 Protokoll
 
@@ -282,12 +288,13 @@ Das Tonprotokoll kann in der Gemeindeverwaltung abgehört werden.
 
 III. Geschäftsablauf
 (III.)A. Allgemeines
-§ 17.
+§ 17
 
 Vorlagen und Berichte
 
-Vorlagen und Berichte gehen vom Gemeinderat oder von den einwohnerrätlichen Kommissionen aus. Sie werden den Mitgliedern des
-Einwohnerrats und des Gemeinderats mit der Traktandenliste zugestellt.
+Vorlagen und Berichte gehen vom Gemeinderat oder von den
+einwohnerrätlichen Kommissionen aus. Sie werden den Mitgliedern
+des Einwohnerrats und des Gemeinderats mit der Traktandenliste zugestellt.
 2
 Erfolgt ein Bericht des Gemeinderats oder einer Kommission aus
 Gründen der Dringlichkeit in mündlicher Form, ist ein allfälliger Antrag spätestens vor Beginn der Sitzung schriftlich vorzulegen.
@@ -295,15 +302,14 @@ Gründen der Dringlichkeit in mündlicher Form, ist ein allfälliger Antrag spä
 
 7)
 
-4
-
 § 16 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 
-Geschäftsordnung des Einwohnerrates
-
-§ 18.
+5
 
 RiE 152.100
+§ 18
+
+Riehen: Einwohnergemeinde
 
 Beratung
 
@@ -320,7 +326,7 @@ Für die Behandlung von Volksanregungen im Einwohnerrat gelten
 sinngemäss die Bestimmungen über die Motion (§ 36).
 1
 
-§ 19. 9)
+§ 19 9)
 
 Berichterstattung
 
@@ -328,7 +334,7 @@ Ein Mitglied des Antrag stellenden Gremiums (Gemeinderat oder
 Kommissionen) vertritt die Vorlage im Einwohnerrat.
 1
 
-§ 20.
+§ 20
 
 Redeordnung
 
@@ -362,12 +368,13 @@ gestellt werden. Eine Begründung ist nicht zulässig.
 8)
 9)
 
-5
+6
+
+Geschäftsordnung des Einwohnerrates
+
+§ 21
 
 RiE 152.100
-§ 21.
-
-Riehen: Einwohnergemeinde
 
 Anträge
 
@@ -397,7 +404,7 @@ Diskussion einer Interpellation.
 Wiedererwägungsanträge bedürfen zu ihrer Annahme einer Mehrheit von zwei Dritteln der anwesenden Mitglieder.
 1
 
-§ 22.
+§ 22
 
 Disziplin
 
@@ -410,7 +417,7 @@ von der Sitzung. Ein Ausschluss hat den Verlust des Sitzungsgeldes zur
 Folge.
 1
 
-§ 23.
+§ 23
 
 Persönliche Erklärung
 
@@ -421,7 +428,7 @@ der Angriff erfolgt ist, eine kurze persönliche Erklärung abzugeben.
 1
 
 B. Ablauf der Sitzung
-§ 24.
+§ 24
 
 Präsenzkontrolle, Stimmenzählende, Traktandenliste
 
@@ -431,13 +438,13 @@ gibt Entschuldigungen bekannt. Ein Namensaufruf kann auch im Verlauf der Sitzung
 
 11)
 
-6
-
 § 21 Abs. 1 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 
-Geschäftsordnung des Einwohnerrates
+7
 
 RiE 152.100
+
+Riehen: Einwohnergemeinde
 
 Die Präsidentin oder der Präsident bezeichnet für jede Sitzung zwei
 Mitglieder als Stimmenzählende. Diese stehen unter der Aufsicht eines Mitglieds des Ratsbüros. Für Wahlen kann die Präsidentin oder
@@ -446,7 +453,7 @@ der Präsident weitere Stimmenzählende bezeichnen.
 Der Einwohnerrat bereinigt sodann die Traktandenliste.
 2
 
-§ 25.
+§ 25
 
 Eintretensdebatte
 
@@ -459,7 +466,7 @@ Jede Fraktion kann sich in der Eintretensdebatte mindestens einmal
 äussern.
 1
 
-§ 26.
+§ 26
 
 Detailberatung
 
@@ -475,7 +482,7 @@ auf diesen Antrag zu beschränken und darüber abzustimmen, bevor
 die inhaltliche Beratung weitergeführt wird.
 1
 
-§ 27. 12)
+§ 27 12)
 
 Zweite Lesung
 
@@ -485,7 +492,7 @@ sofern nicht zwei Drittel der im Saal anwesenden Mitglieder einem
 Antrag auf Verzicht auf zweite Lesung zustimmen.
 1
 
-§ 28.
+§ 28
 
 Schlussabstimmung, Referendum
 
@@ -498,18 +505,19 @@ seine Zuständigkeit fallen, der Gesamtheit der Stimmberechtigten
 zum Entscheid vorlegen (§ 47 der Ordnung der politischen Rechte).
 1
 
+§ 29
+
 12)
+
+8
+
+Schluss der Sitzung
 
 § 27 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 
-7
+Geschäftsordnung des Einwohnerrates
 
 RiE 152.100
-§ 29.
-
-Riehen: Einwohnergemeinde
-
-Schluss der Sitzung
 
 Ist die Traktandenliste aufgearbeitet oder ein Abbruch der Sitzung
 beschlossen worden, so erklärt die Präsidentin oder der Präsident die
@@ -517,7 +525,7 @@ Sitzung für geschlossen.
 1
 
 IV. Abstimmungen
-§ 30.
+§ 30
 
 Reihenfolge
 
@@ -531,11 +539,12 @@ Der nach der Bereinigung gemäss Abs. 2 obsiegende Änderungsantrag wird dem Hau
 gegenübergestellt.
 1
 
-§ 31.
+§ 31
 
 Stimmabgabe
 
 Die Stimmabgabe erfolgt in der Regel durch Handerheben.
+2
 Mindestens sieben Mitglieder können schriftlich eine namentliche
 Abstimmung verlangen.
 3
@@ -545,9 +554,8 @@ nicht mit, fällt aber den Stichentscheid. Der Stichentscheid kann begründet we
 Sieben Mitglieder können schriftlich geheime Abstimmung verlangen. Für die Durchführung gilt das Verfahren bei Wahlen. Bei geheimer Abstimmung stimmt die Präsidentin oder der Präsident mit. Im
 Falle einer Stimmengleichheit gilt der Antrag als abgelehnt.
 1
-2
 
-§ 32. 13)
+§ 32 13)
 
 Mehr
 
@@ -556,7 +564,7 @@ das einfache Mehr der im Saal anwesenden stimmenden Mitglieder.
 1
 
 V. Wahlen
-§ 33.
+§ 33
 
 Verfahren
 
@@ -566,28 +574,28 @@ den Wahlen teilnehmen.
 Vor der Wahl dürfen nur die Namen der Kandidierenden oder der
 Rückzug einer Kandidatur bekannt gegeben werden. Eine Diskussion
 findet nicht statt.
+3
+Die Stimmenzählenden stellen die Zahl der ausgeteilten und wieder
+eingegangenen Wahlzettel fest. Übersteigt die Zahl der eingegangenen Stimmzettel die Zahl der ausgeteilten, so ist der Wahlgang ungültig.
 1
 
 13)
 
-8
-
 § 32 geändert durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 
-Geschäftsordnung des Einwohnerrates
+9
 
 RiE 152.100
 
-Die Stimmenzählenden stellen die Zahl der ausgeteilten und wieder
-eingegangenen Wahlzettel fest. Übersteigt die Zahl der eingegangenen Stimmzettel die Zahl der ausgeteilten, so ist der Wahlgang ungültig.
-4
+Riehen: Einwohnergemeinde
+
 Sind Mitglieder einer Kommission zu wählen, so enthält der Wahlzettel ebenso viele Linien wie Sitze zu vergeben sind.
 5
 Kandidieren nicht mehr Personen als Sitze zu besetzen sind, erklärt
 sie die Präsidentin oder der Präsident als in stiller Wahl gewählt. Davon ausgenommen sind die Wahlen der Präsidentin oder des Präsidenten und der Statthalterin oder des Statthalters.
-3
+4
 
-§ 34.
+§ 34
 
 Gültigkeit
 
@@ -601,7 +609,7 @@ wird er nur einmal gezählt.
 Enthält ein Zettel mehr Namen als Personen zu wählen sind, so werden die am Schluss stehenden Namen als überzählig gestrichen.
 1
 
-§ 35.
+§ 35
 
 Mehr
 
@@ -616,31 +624,34 @@ Ermittlung der Gewählten erforderlich ist. Das Los wird von der Präsidentin od
 1
 
 VI. Parlamentarische Vorstösse
-§ 36.
+§ 36
 
 Motion
 
 Mit einer Motion wird der Gemeinderat verpflichtet, dem Einwohnerrat eine Vorlage zu einem Geschäft zu unterbreiten, das in die Zuständigkeit des Einwohnerrats fällt.
 2
-Eine Motion ist zwanzig Tage vor der Sitzung dem Ratssekretariat
-schriftlich und durch mindestens ein Mitglied des Einwohnerrats unterzeichnet einzureichen. Sie wird mit den Sitzungsunterlagen verschickt.
+Eine Motion ist 20 Tage vor einer Einwohnerratssitzung dem Ratssekretariat schriftlich und durch mindestens ein Mitglied des Einwohnerrats unterzeichnet einzureichen. Sie wird zusammen mit der Stellungnahme des Gemeinderats für die übernächste Einwohnerratssitzung traktandiert. 14)
 3
-Der Einwohnerrat entscheidet in der nächsten Sitzung über die
-Überweisung. Er kann eine Motion auch als Anzug überweisen. Wenn
-weder aus dem Rat noch seitens des Gemeinderats dagegen opponiert
-wird, gilt sie als überwiesen. Eine überwiesene Motion kann nicht
-mehr zurückgezogen werden.
+Der Einwohnerrat entscheidet über die Überweisung. Er kann eine
+Motion auch als Anzug überweisen. Wenn weder aus dem Rat noch
+seitens des Gemeinderats dagegen opponiert wird, gilt sie als überwiesen. Eine überwiesene Motion kann nicht mehr zurückgezogen werden. 15)
 1
 
-9
+14)
+15)
+
+Fassung vom 28. Januar 2015, wirksam seit 9. März 2015 (KB 07.02.2015)
+Fassung vom 28. Januar 2015, wirksam seit 9. März 2015 (KB 07.02.2015)
+
+10
+
+Geschäftsordnung des Einwohnerrates
 
 RiE 152.100
 
-Riehen: Einwohnergemeinde
-
-Der Gemeinderat unterbreitet eine entsprechende Vorlage innert
-zwei Jahren. Diese Frist kann aufgrund eines Zwischenberichts um ein
-Jahr verlängert werden.
+Der Gemeinderat unterbreitet eine entsprechende Vorlage innert 12
+Monaten. Diese Frist kann aufgrund eines Zwischenberichts um ein
+Jahr verlängert werden. 16)
 5
 Tritt der Einwohnerrat auf die Vorlage ein, gilt die Motion als erfüllt
 und sie wird abgeschrieben.
@@ -649,7 +660,7 @@ Der Gemeinderat berichtet jedes Jahr mit dem Geschäftsbericht
 über nicht erledigte Motionen.
 4
 
-§ 37.
+§ 37
 
 Anzug
 
@@ -677,45 +688,58 @@ Der Gemeinderat und die Kommissionen berichten jedes Jahr über
 nicht erledigte Anzüge.
 1
 
-§ 38.
+§ 38
 
-Parlamentarischer Auftrag
+Planungsauftrag 17)
 
-Mit einem Parlamentarischen Auftrag nimmt der Einwohnerrat im
-Rahmen seiner Zuständigkeiten Einfluss auf die beabsichtigte Wirkung und die wirkungsorientierte Aufgabenerfüllung, namentlich auf
-den Politikplan, die Leistungsaufträge, die Globalkredite sowie auf
-Menge und Qualität der Leistungen.
+Mit einem Planungsauftrag nimmt der Einwohnerrat Einfluss auf die
+beabsichtigte Wirkung und die wirkungsorientierte Aufgabenerfüllung, namentlich auf den Politikplan, auf die Leistungsaufträge, auf die
+Globalkredite sowie auf Menge und Qualität der Leistungen. 18)
 2
-Der Parlamentarische Auftrag verpflichtet den Gemeinderat, entweder dem Einwohnerrat eine Vorlage zu einem Geschäft in dessen Zuständigkeitsbereich zu unterbreiten oder zu prüfen, ob er eine Massnahme in seinem eigenen Zuständigkeitsbereich treffen will.
-3
-Ein Parlamentarischer Auftrag ist durch wenigstens ein Mitglied des
-Einwohnerrats oder durch eine Kommission mindestens 20 Tage vor
-der Sitzung schriftlich und unterzeichnet einzureichen. Er wird mit
-den Sitzungsunterlagen verschickt.
+Der Planungsauftrag verpflichtet den Gemeinderat, entweder 19)
+a) 20) dem Einwohnerrat eine Vorlage zu einem Geschäft zu unterbreiten, welches in die Zuständigkeit des Einwohnerrats fällt,
+oder
 1
 
-10
+Fassung vom 28. Januar 2015, wirksam seit 9. März 2015 (KB 07.02.2015)
+Fassung vom 28. Januar 2015, wirksam seit 9. März 2015 (KB 07.02.2015)
+Fassung vom 28. Januar 2015, wirksam seit 9. März 2015 (KB 07.02.2015)
+19)
+Fassung vom 28. Januar 2015, wirksam seit 9. März 2015 (KB 07.02.2015)
+20)
+Eingefügt am 28. Januar 2015, wirksam seit 9. März 2015 (KB 07.02.2015)
+16)
+17)
+18)
 
-Geschäftsordnung des Einwohnerrates
+11
 
 RiE 152.100
 
-Der Einwohnerrat entscheidet in der nächsten Sitzung über die
-Überweisung. Er kann den Parlamentarischen Auftrag abändern und,
-falls nicht bereits der eingereichte Auftrag eine Frist enthält, dem
-Gemeinderat eine angemessene Frist zur Erledigung setzen. Der
-Gemeinderat kann zum Auftrag Stellung nehmen und Anträge stellen.
-5
-Der Gemeinderat unterbreitet dem Einwohnerrat innert der gesetzten Frist je nach Inhalt des Parlamentarischen Auftrags die verlangte
-Vorlage oder einen Bericht über das Ergebnis seiner Prüfung, in dem
-er gegebenenfalls auch darlegt, aus welchen Gründen er dem im Auftrag enthaltenen Begehren nicht folgen will. Die Frist für die Erfüllung des Auftrags kann aufgrund eines Zwischenberichts verlängert
-werden.
-6
-Der Parlamentarische Auftrag gilt als erledigt, wenn der Gemeinderat dem Einwohnerrat die Vorlage unterbreitet oder über das Ergebnis seiner Prüfung berichtet. Der Einwohnerrat entscheidet, ob er den
-Auftrag abschreiben oder stehen lassen will.
-4
+Riehen: Einwohnergemeinde
 
-§ 39. 14)
+b) 21)
+
+zu prüfen und zu berichten, ob eine Massnahme im Zuständigkeitsbereich des Gemeinderats zu treffen sei.
+3
+Ein Planungsauftrag ist durch wenigstens ein Mitglied des Einwohnerrats oder durch eine Kommission mindestens 20 Tage vor einer
+Einwohnerratssitzung schriftlich und unterzeichnet dem Ratssekretariat einzureichen. Er wird zusammen mit der Stellungnahme des
+Gemeinderats für die übernächste Einwohnerratssitzung traktandiert. 22)
+4
+Der Einwohnerrat entscheidet über die Überweisung. Er kann den
+Planungsauftrag abändern und, falls nicht bereits der eingereichte
+Auftrag eine Frist enthält, dem Gemeinderat eine angemessene Frist
+zur Erledigung setzen. Der Gemeinderat kann zum Auftrag Stellung
+nehmen und Anträge stellen. 23)
+5
+Der Gemeinderat unterbreitet dem Einwohnerrat innert der gesetzten Frist je nach Inhalt des Planungsauftrags die verlangte Vorlage
+oder einen Bericht über das Ergebnis seiner Prüfung, in dem er gegebenenfalls auch darlegt, aus welchen Gründen er dem Begehren nicht
+folgen will. Die Frist für die Erfüllung des Planungsauftrags kann aufgrund eines Zwischenberichts verlängert werden. 24)
+6
+Der Planungsauftrag gilt als erledigt, wenn der Gemeinderat dem
+Einwohnerrat die Vorlage unterbreitet oder über das Ergebnis seiner
+Prüfung berichtet. Der Einwohnerrat entscheidet, ob er den Planungsauftrag abschreiben oder stehen lassen will. 25)
+§ 39 26)
 
 Interpellation
 
@@ -723,9 +747,9 @@ Mit einer Interpellation wird der Gemeinderat verpflichtet, in der
 folgenden Sitzung mündlich Auskunft über eine die Gemeinde betreffende Angelegenheit zu geben. Die Interpellation soll aus wenigen
 kurzen und prägnanten Fragen bestehen.
 2
-Interpellationen müssen schriftlich und durch mindestens ein Mitglied des Einwohnerrats unterzeichnet spätestens am fünften Tag vor
+Interpellationen müssen schriftlich und durch mindestens ein Mitglied des Einwohnerrats unterzeichnet spätestens am sechsten Tag vor
 der Sitzung bis 12 Uhr beim Ratssekretariat eingetroffen sein. Sie
-werden den Ratsmitgliedern sofort zugestellt.
+werden den Ratsmitgliedern sofort zugestellt. 27)
 3
 Bei der Behandlung einer Interpellation kann das interpellierende
 Ratsmitglied seinen Vorstoss begründen. Nach der Beantwortung
@@ -736,9 +760,30 @@ Recht auf eine knappe Erwiderung zu. Damit gilt eine Interpellation
 als erledigt.
 1
 
-§ 40.
+§ 40
 
 Kleine Anfrage
+
+Eingefügt am 28. Januar 2015, wirksam seit 9. März 2015 (KB 07.02.2015)
+Fassung vom 28. Januar 2015, wirksam seit 9. März 2015 (KB 07.02.2015)
+Fassung vom 28. Januar 2015, wirksam seit 9. März 2015 (KB 07.02.2015)
+24)
+Fassung vom 28. Januar 2015, wirksam seit 9. März 2015 (KB 07.02.2015)
+25)
+Fassung vom 28. Januar 2015, wirksam seit 9. März 2015 (KB 07.02.2015)
+26)
+§ 39 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
+27)
+Fassung vom 28. Januar 2015, wirksam seit 9. März 2015 (KB 07.02.2015)
+21)
+22)
+23)
+
+12
+
+Geschäftsordnung des Einwohnerrates
+
+RiE 152.100
 
 Mit einer Kleinen Anfrage kann jedes Mitglied des Einwohnerrats
 vom Gemeinderat Auskunft über Gemeindeangelegenheiten verlangen oder dem Gemeinderat eine Anregung unterbreiten.
@@ -751,16 +796,7 @@ Der Gemeinderat beantwortet die Kleine Anfrage schriftlich innerhalb eines halbe
 erledigt.
 1
 
-14)
-
-§ 39 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-
-11
-
-RiE 152.100
-§ 41.
-
-Riehen: Einwohnergemeinde
+§ 41
 
 Resolution
 
@@ -779,13 +815,13 @@ an bestimmte Personen, so wird sie diesen auch direkt mitgeteilt.
 VII. Kommissionen
 (VII.)A. In der Gemeindeordnung namentlich genannte
 Kommissionen
-§ 42.
+§ 42
 
 Ratsbüro
 
 Das Ratsbüro ist das Lenkungsorgan des Einwohnerrats. Es besteht
 aus der Präsidentin oder dem Präsidenten und der Statthalterin oder
-dem Statthalter des Rats und mindestens drei weiteren Mitgliedern. 15)
+dem Statthalter des Rats und mindestens drei weiteren Mitgliedern. 28)
 2
 Das Ratsbüro erlässt Richtlinien über Protokollführung, Archivierung von Ratsakten, Entschädigungen gemäss § 9 und, soweit erforderlich, weitere den Ratsbetrieb betreffende Angelegenheiten. Die
 Richtlinien werden dem Rat schriftlich zur Kenntnis gebracht.
@@ -794,14 +830,25 @@ Das Ratsbüro bestimmt, soweit erforderlich, die federführende Sachkommission (
 von Mitteln im Zusammenhang mit dem Ratsbetrieb sowie über strittige innere Angelegenheiten des Rats.
 1
 
-§ 43.
+§ 43
 
 Geschäftsprüfungskommission
 
 Die Geschäftsprüfungskommission besteht aus sieben Mitgliedern.
 Sie wählt für zwei Amtsjahre ihre Präsidentin oder ihren Präsidenten
 und ihre Vizepräsidentin oder ihren Vizepräsidenten. Eine unmittelbare Wiederwahl in dasselbe Amt ist nicht möglich.
-2
+1
+
+28)
+
+§ 42 Abs. 1 geändert durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
+
+13
+
+RiE 152.100
+
+Riehen: Einwohnergemeinde
+
 Die Geschäftsprüfungskommission unterstützt den Einwohnerrat in
 der Oberaufsicht über die gesamte Gemeindeverwaltung.
 3
@@ -813,28 +860,17 @@ b)
 die allgemeine Handhabung der Leistungs- und Kostenerfassung und des Berichtswesens;
 c)
 den ordnungsgemässen Vollzug der Beschlüsse des Einwohnerrats.
-1
-
-15)
-
-§ 42 Abs. 1 geändert durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-
-12
-
-Geschäftsordnung des Einwohnerrates
-
-RiE 152.100
-
+4
 Der Geschäftsprüfungskommission steht das Recht auf Akteneinsicht zu, soweit diese zur Erfüllung ihrer Aufgabe notwendig ist. Sie
-trifft Vorkehrungen zum Geheimnisschutz. 16)
+trifft Vorkehrungen zum Geheimnisschutz. 29)
 5
-Behördenmitglieder und Mitarbeitende der Gemeinde sind ihr gegenüber auskunftspflichtig. 17)
+Behördenmitglieder und Mitarbeitende der Gemeinde sind ihr gegenüber auskunftspflichtig. 30)
 6
 Die Geschäftsprüfungskommission erstattet mindestens einmal pro
-Jahr Bericht über ihre Feststellungen und stellt Antrag. 18)
-4
+Jahr Bericht über ihre Feststellungen und stellt Antrag. 31)
+2
 
-§ 43a. 19)
+§ 43a 32)
 
 Finanzkoordinationskommission
 
@@ -847,7 +883,7 @@ Die Finanzkoordinationskommission berät zuhanden des Einwohnerrats das jährlic
 weitere finanzpolitische Fragen.
 1
 
-§ 44.
+§ 44
 
 Wahlprüfungskommission
 
@@ -856,7 +892,7 @@ die Gültigkeit der Wahlen in den Einwohnerrat, in den Gemeinderat
 und in das Gemeindepräsidium. Sie erstattet dem Einwohnerrat Bericht und stellt Antrag.
 1
 
-§ 45. 20)
+§ 45 33)
 
 Kommission für Volksanregungen und Petitionen
 
@@ -868,36 +904,35 @@ Einwohnerrat innert sechs Monaten Bericht und stellt Antrag.
 Liegt ein Begehren nicht im Zuständigkeitsbereich des Einwohnerrats, so beantragt die Kommission dem Einwohnerrat die Überweisung an den Gemeinderat.
 1
 
+§ 43 Abs. 4 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
+§ 43 Abs. 5 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
+§ 43 Abs. 6 beigefügt durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
+32)
+§ 43a eingefügt durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
+33)
+§ 45 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
+29)
+30)
+31)
+
+14
+
+Geschäftsordnung des Einwohnerrates
+
+RiE 152.100
+
 (VII.)B Sachkommissionen
-§ 46.
+§ 46
 
 Allgemeines
 
 Der Einwohnerrat bestellt für die Behandlung und Vorberatung von
 Geschäften der verschiedenen Politikbereiche Sachkommissionen.
-1
-
-§ 43 Abs. 4 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-§ 43 Abs. 5 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-§ 43 Abs. 6 beigefügt durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-19)
-§ 43a eingefügt durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-20)
-§ 45 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-16)
-17)
-18)
-
-13
-
-RiE 152.100
-
-Riehen: Einwohnergemeinde
-
+2
 Er bestimmt in seiner konstituierenden Sitzung Anzahl und Grösse
 der Kommissionen und weist jeder Sachkommission einen oder mehrere Politikbereiche zu. Die Kommissionen sollen in der Regel nicht
 weniger als fünf und nicht mehr als neun Mitglieder aufweisen. Der
-Einwohnerrat kann die Zuweisung der Politikbereiche im Verlauf einer Amtsdauer verändern. 21)
+Einwohnerrat kann die Zuweisung der Politikbereiche im Verlauf einer Amtsdauer verändern. 34)
 3
 Die Sachkommissionen pflegen den Kontakt zum Gemeinderat und
 zur Gemeindeverwaltung. Sie laden in der Regel eine Vertretung des
@@ -905,9 +940,9 @@ Gemeinderats und der Verwaltung zu ihren Sitzungen ein.
 4
 Sie koordinieren ihre Tätigkeit, soweit ein Geschäft den Zuständigkeitsbereich von mehr als einer Kommission berührt. Das Ratsbüro
 bestimmt in diesen Fällen die federführende Kommission.
-2
+1
 
-§ 47.
+§ 47
 
 Zuständigkeiten
 
@@ -926,11 +961,11 @@ d)
 die Wirkungskontrolle anhand der periodischen Leistungsberichte.
 3
 Die Sachkommissionen können innerhalb ihres Aufgabenbereichs
-von sich aus Themen aufgreifen und parlamentarische Vorstösse einreichen. 22)
+von sich aus Themen aufgreifen und parlamentarische Vorstösse einreichen. 35)
 1
 
 (VII.)C. Spezialkommissionen
-§ 48.
+§ 48
 
 Allgemeines
 
@@ -939,25 +974,26 @@ oder zur parlamentarischen Begleitung komplexer Vorhaben Spezialkommissionen bes
 2
 Der Rat bestimmt die Zahl der Mitglieder und wählt diese umgehend aus seiner Mitte.
 3
-Die Kommissionen laden in der Regel eine Vertretung des Gemeinderats und der Verwaltung zu ihren Sitzungen ein. 23)
-4
-Spezialkommissionen werden aufgelöst, wenn sie ihre Aufgaben erfüllt haben oder wenn der Rat auf ihre weitere Tätigkeit verzichtet.
+Die Kommissionen laden in der Regel eine Vertretung des Gemeinderats und der Verwaltung zu ihren Sitzungen ein. 36)
 1
 
 § 46 Abs. 2 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 § 47 Abs. 3 geändert durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-23)
+36)
 § 48 Abs. 3 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-21)
-22)
+34)
+35)
 
-14
-
-Geschäftsordnung des Einwohnerrates
-
-§ 49.
+15
 
 RiE 152.100
+
+Riehen: Einwohnergemeinde
+
+Spezialkommissionen werden aufgelöst, wenn sie ihre Aufgaben erfüllt haben oder wenn der Rat auf ihre weitere Tätigkeit verzichtet.
+4
+
+§ 49
 
 Berichterstattung
 
@@ -969,7 +1005,7 @@ Stand ihrer Arbeiten.
 Sie erstatten dem Einwohnerrat nach Beendigung ihrer Arbeiten Bericht und stellen Antrag.
 1
 
-§ 49a. 24)
+§ 49a 37)
 
 Parlamentarische Untersuchungskommission
 
@@ -995,59 +1031,57 @@ Die Mitglieder der Untersuchungskommission und die weiteren beteiligten Personen
 1
 
 (VII.)D. Gemeinsame Bestimmungen
-§ 50.
+§ 50
 
 Wahl
 
-Der Einwohnerrat wählt in der konstituierenden Sitzung auf die gesamte Amtsdauer von vier Jahren die Mitglieder der ständigen Kommissionen sowie allfällige Delegierte in andere Gremien. 25)
+Der Einwohnerrat wählt in der konstituierenden Sitzung auf die gesamte Amtsdauer von vier Jahren die Mitglieder der ständigen Kommissionen sowie allfällige Delegierte in andere Gremien. 38)
 2
 Die Zusammensetzung der Finanzkoordinationskommission richtet
-sich nach § 43a. 26)
-3
-Bei der Zusammensetzung der Kommissionen berücksichtigt der
-Einwohnerrat, soweit nicht besondere Gründe vorliegen, die Stärke
-der Fraktionen. 27)
+sich nach § 43a. 39)
 1
 
 § 49a eingefügt durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 § 50 Abs. 1 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
+39)
 § 50 Abs. 2 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-27)
-§ 50 Abs. 3 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-24)
-25)
-26)
+37)
+38)
 
-15
+16
+
+Geschäftsordnung des Einwohnerrates
 
 RiE 152.100
 
-Riehen: Einwohnergemeinde
-
+Bei der Zusammensetzung der Kommissionen berücksichtigt der
+Einwohnerrat, soweit nicht besondere Gründe vorliegen, die Stärke
+der Fraktionen. 40)
+4
 Falls ein Mitglied einer Sachkommission, der Wahlprüfungskommission, der Kommission für Volksanregungen und Petitionen oder einer
 Spezialkommission aus persönlichen oder beruflichen Gründen länger
 als zwei Monate verhindert ist, an der Ratstätigkeit teilzunehmen,
 kann die Fraktion eine Stellvertretung bezeichnen. Die Dauer der Abwesenheit und die Stellvertretung sind dem Einwohnerrat schriftlich
-mitzuteilen. Die Regelung gilt ab diesem Datum. Dauert die Stellvertretung länger als sechs Monate, so muss der Einwohnerrat die Stell vertretung genehmigen. 28)
-4
+mitzuteilen. Die Regelung gilt ab diesem Datum. Dauert die Stellvertretung länger als sechs Monate, so muss der Einwohnerrat die Stell vertretung genehmigen. 41)
+3
 
-§ 51.
+§ 51
 
 Konstituierung und Beschlussfähigkeit
 
-Die Kommissionen konstituieren sich selbst. Bis zur Wahl des Präsidiums führt das Ratssekretariat den Vorsitz. 29)
+Die Kommissionen konstituieren sich selbst. Bis zur Wahl des Präsidiums führt das Ratssekretariat den Vorsitz. 42)
 2
 Die Kommissionen sind beschlussfähig, wenn die Mehrheit ihrer Mitglieder anwesend ist. Die Präsidentin oder der Präsident stimmt mit
 und fällt bei Stimmengleichheit den Stichentscheid.
 1
 
-§ 52.
+§ 52
 
 Einberufung
 
 Kommissionssitzungen finden auf Einladung ihrer Präsidentin oder
 ihres Präsidenten statt. Ausserdem kann ein Drittel der Kommissionsmitglieder oder die Präsidentin oder der Präsident des Einwohnerrats
-die Einberufung einer Sitzung verlangen. 30)
+die Einberufung einer Sitzung verlangen. 43)
 2
 Die Einladung mit Traktandenliste erfolgt in der Regel zehn Tage
 vor dem Sitzungstermin. Die Präsidentin oder der Präsident des Einwohnerrats und das Ratssekretariat erhalten eine Orientierungskopie.
@@ -1055,7 +1089,7 @@ vor dem Sitzungstermin. Die Präsidentin oder der Präsident des Einwohnerrats u
 Die Kommissionen können beschliessen, unter sich zu tagen.
 1
 
-§ 53.
+§ 53
 
 Präsidium und Protokoll
 
@@ -1063,36 +1097,38 @@ Die Präsidentin oder der Präsident der Kommission leitet die Sitzungen, vertri
 sachgerechte Erledigung der Aufgaben besorgt.
 2
 Das Ratssekretariat sorgt für die Protokollführung. Über die Sitzungen wird ein erweitertes Beschlussprotokoll erstellt. Es enthält mindestens die Namen der Anwesenden und die Traktandenliste, die
-Hauptgesichtspunkte der Diskussion sowie Gegenstand und Ergebnisse von Abstimmungen und Wahlen. 31)
-3
-Das Protokoll wird in der Regel im Entwurf dem Kommissionspräsidium zugestellt. Werden innert fünf Tagen keine Einwendungen erhoben, so wird es auch der Präsidentin oder dem Präsidenten des Einwohnerrats, dem Ratssekretariat, dem Gemeinderat und den an der
-Sitzung Teilnehmenden zugestellt. Die formelle Genehmigung erfolgt
-in der nächsten Kommissionssitzung. 32)
+Hauptgesichtspunkte der Diskussion sowie Gegenstand und Ergebnisse von Abstimmungen und Wahlen. 44)
 1
 
+§ 50 Abs. 3 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 § 50 Abs. 4 beigefügt durch ERB vom 25. 9. 2013 (wirksam seit 1. 5. 2014).
 § 51 Abs. 1 Satz 2 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6.
 2010).
-30)
+43)
 § 52 Abs. 1 geändert durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-31)
+44)
 § 53 Abs. 2 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-32)
-§ 53 Abs. 3 beigefügt durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-28)
-29)
+40)
+41)
+42)
 
-16
-
-Geschäftsordnung des Einwohnerrates
-
-§ 54. 33)
+17
 
 RiE 152.100
+
+Riehen: Einwohnergemeinde
+
+Das Protokoll wird in der Regel im Entwurf dem Kommissionspräsidium zugestellt. Werden innert fünf Tagen keine Einwendungen erhoben, so wird es auch der Präsidentin oder dem Präsidenten des Einwohnerrats, dem Ratssekretariat, dem Gemeinderat und den an der
+Sitzung Teilnehmenden zugestellt. Die formelle Genehmigung erfolgt
+in der nächsten Kommissionssitzung. 45)
+3
+
+§ 54 46)
 
 Geheimhaltung
 
 Kommissionssitzungen sind in der Regel nicht öffentlich.
+2
 Mitglieder des Einwohnerrats und des Gemeinderats dürfen über
 den Verlauf der Beratungen, nicht aber über die Voten einzelner
 Kommissionsmitglieder informiert werden.
@@ -1111,9 +1147,8 @@ ordnet das Ratsbüro die nötigen Massnahmen an.
 6.
 Vorbehalten bleiben übergeordnete Bestimmungen des Informations- und Datenschutzrechts.
 1
-2
 
-§ 55.
+§ 55
 
 Pflichten und Befugnisse
 
@@ -1121,7 +1156,7 @@ Der Gemeinderat unterstützt die Arbeit der Kommissionen und
 stellt ihnen auf Verlangen die für ihre Aufgabe benötigten Unterlagen,
 Berichte sowie Fachkenntnisse von Mitarbeitenden der Gemeinde zur
 Verfügung, soweit nicht überwiegende private oder öffentliche Interessen entgegenstehen. Das Ratssekretariat steht den Kommissionen
-zur Verfügung. 34)
+zur Verfügung. 47)
 2
 Die Kommissionen können Aussenstehende anhören oder mit speziellen Aufgaben betrauen. Entstehen dadurch ausserordentliche
 Kosten, ersuchen sie vorgängig das Ratsbüro um Bewilligung.
@@ -1130,12 +1165,25 @@ Sie können Subkommissionen bilden und gemeinsame Sitzungen mit
 andern Gremien, auch mit solchen anderer öffentlichrechtlicher Körperschaften, abhalten.
 1
 
-§ 56.
+§ 53 Abs. 3 beigefügt durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
+§ 54 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
+47)
+§ 55 Abs. 1 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
+45)
+46)
+
+18
+
+Geschäftsordnung des Einwohnerrates
+
+§ 56
+
+RiE 152.100
 
 Berichterstattung an den Einwohnerrat
 
 Die Kommissionen berichten dem Einwohnerrat in der Regel
-schriftlich. Sie können im Verlaufe ihrer Arbeiten mit einem Zwischenbericht den Einwohnerrat informieren und ihm Antrag stellen. 35)
+schriftlich. Sie können im Verlaufe ihrer Arbeiten mit einem Zwischenbericht den Einwohnerrat informieren und ihm Antrag stellen. 48)
 2
 Ist eine Minderheit von mindestens einem Drittel der Kommissionsmitglieder mit Bericht und Antrag nicht einverstanden, so kann sie
 dem Rat unter Namensnennung einen eigenen Bericht und Antrag
@@ -1145,19 +1193,7 @@ Berichterstattung.
 Vorbehalten bleiben die besonderen Bestimmungen über die Berichterstattung einzelner Kommissionen.
 1
 
-§ 54 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-§ 55 Abs. 1 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-35)
-§ 56 Abs. 1 geändert durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-33)
-34)
-
-17
-
-RiE 152.100
-§ 57. 36)
-
-Riehen: Einwohnergemeinde
+§ 57 49)
 
 Geltung der allgemeinen Bestimmungen über den Einwohnerrat
 
@@ -1168,11 +1204,11 @@ ist § 51 Abs. 2 massgeblich.
 1
 
 VIII. Übergangs- und Schlussbestimmungen
-§ 58.
+§ 58
 In Verfahrensfragen kann der Einwohnerrat befristet von dieser Geschäftsordnung abweichen, sofern zwei Drittel der anwesenden Mitglieder zustimmen.
 1
 
-§ 59.
+§ 59
 Die Geschäftsordnung des Einwohnerrats der Einwohnergemeinde
 Riehen vom 28. Januar 1987 ist aufgehoben.
 2
@@ -1180,9 +1216,11 @@ Diese Ordnung wird publiziert; sie unterliegt dem Referendum. Sie
 wird am 1. Januar 2003 wirksam.
 1
 
-36)
+48)
+49)
 
+§ 56 Abs. 1 geändert durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 § 57 Satz 1 geändert durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010); Satz
 2 beigefügt durch denselben ERB.
 
-18
+19
