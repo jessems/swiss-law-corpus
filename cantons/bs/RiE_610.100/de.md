@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 610.100"
 title: "Finanzhaushaltordnung der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2010-06-07"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20610.100/versions/3046/show_as_json"
+version: "2015-03-09"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20610.100/versions/3423/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4981"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 610.100
 
 Finanzhaushaltordnung der Einwohnergemeinde Riehen
 
-Vom 28. November 2002 (Stand 7. Juni 2010)
+Vom 28. November 2002 (Stand 9. März 2015)
 
 Der Einwohnerrat Riehen
 
@@ -88,7 +88,7 @@ erlässt auf Antrag des Gemeinderats und gestützt auf § 40 der Gemeindeordnung
 
 <sup>3</sup> Massgebend sind die §§ 33 und 38 der Gemeindeordnung.
 
-###### § 9
+###### § 9 Produktsummenrechnung und Leistungsberichte
 
 <sup>1</sup> Die jährlichen Ergebnisse werden in der Produktsummenrechnung zusammengefasst.
 
@@ -326,6 +326,8 @@ erlässt auf Antrag des Gemeinderats und gestützt auf § 40 der Gemeindeordnung
 
 <sup>1</sup> Beiträge Dritter dürfen zur Bestimmung der Zuständigkeit von der Gesamtausgabe abgezogen werden, wenn sie rechtlich verbindlich zugesichert und wirtschaftlich sichergestellt sind.
 
+<sup>2</sup> Im Kreditbegehren müssen Beiträge von Dritten oder anderweitige Finanzierungsbeiträge ausgewiesen werden. \*
+
 ###### § 38 Zuständigkeit zum Abschluss von Vergleichen
 
 <sup>1</sup> Der Gemeinderat kann zur Beilegung von Rechtsstreitigkeiten ungeachtet der damit verbundenen Aufwendungen für die Gemeinde Vergleiche abschliessen.
@@ -455,6 +457,7 @@ KB 04.12.2002
 | 28.04.2010 | 07.06.2010 | § 39 Abs. 1, lit. b) | geändert | - |
 | 28.04.2010 | 07.06.2010 | § 45 Abs. 2 | aufgehoben | - |
 | 28.04.2010 | 07.06.2010 | § 46 Abs. 3 | geändert | - |
+| 28.01.2015 | 09.03.2015 | § 37 Abs. 2 | eingefügt | KB 07.02.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -464,6 +467,7 @@ KB 04.12.2002
 | § 17 a | 28.04.2010 | 07.06.2010 | eingefügt | - |
 | § 28 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
 | § 33 Abs. 3 | 28.04.2010 | 07.06.2010 | geändert | - |
+| § 37 Abs. 2 | 28.01.2015 | 09.03.2015 | eingefügt | KB 07.02.2015 |
 | § 39 Abs. 1, lit. b) | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 45 Abs. 2 | 28.04.2010 | 07.06.2010 | aufgehoben | - |
 | § 46 Abs. 3 | 28.04.2010 | 07.06.2010 | geändert | - |
