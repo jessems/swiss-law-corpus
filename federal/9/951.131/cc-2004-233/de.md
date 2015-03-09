@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Verordnung vom 18. März 2004 zum Bundesgesetz über die Schweizerische Nationalbank (Nationalbankverordnung, NBV)"
 short: "NBV"
 lang: "de"
-version: "2015-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20150224/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20150224-de-pdf-a.pdf"
+version: "2015-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20150310/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20150310-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Schweizerische Nationalbank
 951.131
 
 (Nationalbankverordnung, NBV)
-vom 18. März 2004 (Stand am 24. Februar 2015)
+vom 18. März 2004 (Stand am 10. März 2015)
 
 Die Schweizerische Nationalbank,
 gestützt auf die Artikel 15 Absatz 3, 17 Absatz 2, 18 Absatz 5, 20 Absatz 3
@@ -1925,9 +1925,10 @@ Besondere Bestimmungen:
 
 –
 
-Fassung gemäss Ziff. II der V der SNB vom 3. Sept. 2009 (AS 2009 6373). Bereinigt
-gemäss Ziff. I der V der SNB vom 23. Juni 2011 (AS 2011 5043), Ziff. II der V der SNB
-vom 10. Juni 2013 (AS 2013 1987), vom 7. Mai 2014 (AS 2014 3023) und gemäss Berichtigung vom 24. Febr. 2015 (AS 2015 643).
+Fassung gemäss Ziff. II der V der SNB vom 3. Sept. 2009 (AS 2009 6373). Bereinigt gemäss Ziff. I der V der SNB vom 23. Juni 2011 (AS 2011 5043), Ziff. II der V der SNB
+vom 10. Juni 2013 (AS 2013 1987), vom 7. Mai 2014 (AS 2014 3023), in Kraft seit
+1. Jan. 2015, gemäss Berichtigungen vom 24. Febr. 2015 (AS 2015 643) und vom
+10. März 2015 (AS 2015 767).
 4. Kapitel, Art. 25–42 der Bankenverordnung vom 30. April 2014 (SR 952.02).
 FINMA Rundschreiben RS 2015/1 vom 27. März 2014 betreffend Rechnungslegung
 Banken.
@@ -2668,57 +2669,6 @@ Kreditinstitute
 
 Bezeichnung der Erhebung:
 
-Finanzielle Forderungen und Verpflichtungen
-gegenüber dem Ausland und Direktinvestitionen
-(Auslandsvermögensstatistik)
-
-Erhebungsgegenstand:
-
-Forderungen und Verpflichtungen (Bestandesgrössen) gegenüber dem Ausland, schweizerische Direktinvestitionen im Ausland und ausländische Direktinvestitionen in der Schweiz gemäss den Richtlinien
-des Internationalen Währungsfonds (IWF) sowie
-den Anforderungen der Europäischen Union (EU)
-gemäss dem bilateralen Statistikabkommen49. Gliederung nach Ländern, Art der Bestandesgrössen
-sowie nach Wirtschaftssektoren. Die Erhebung der
-Direktinvestitionen umfasst auch Angaben zum
-Personalbestand der Direktinvestoren und der Direktinvestitionsunternehmen
-
-Art der Erhebung:
-
-Teilerhebung
-
-Auskunftspflichtige Institute: Juristische Personen und Gesellschaften, deren Guthaben, Verpflichtungen oder Direktinvestitionen zum
-Erhebungszeitpunkt 10 Millionen Franken je Erhebungsgegenstand übersteigen
-Erhebungsstufe:
-
-–
-
-Periodizität:
-
-Quartalsweise oder jährlich
-
-Einreichefrist nach Stichtag:
-
-Vierteljährliche Meldung: 1 Monat
-Jährliche Meldung: 3 Monate
-
-Besondere Bestimmungen:
-
-–
-
-49
-
-46
-
-Abkommen vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft und
-der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik
-(SR 0.431.026.81).
-
-951.131
-
-Nationalbankverordnung
-
-Bezeichnung der Erhebung:
-
 Bargeldloser Zahlungsverkehr – Zahlungssysteme
 
 Erhebungsgegenstand:
@@ -2749,11 +2699,11 @@ Besondere Bestimmungen:
 
 –
 
-47
+46
 
 951.131
 
-Kreditinstitute
+Nationalbankverordnung
 
 Bezeichnung der Erhebung:
 
@@ -2799,11 +2749,11 @@ Besondere Bestimmungen:
 
 –
 
-48
+47
 
 951.131
 
-Nationalbankverordnung
+Kreditinstitute
 
 Bezeichnung der Erhebung:
 
@@ -2837,11 +2787,11 @@ Besondere Bestimmungen:
 
 –
 
-49
+48
 
 951.131
 
-Kreditinstitute
+Nationalbankverordnung
 
 Bezeichnung der Erhebung:
 
@@ -2872,4 +2822,10 @@ Besondere Bestimmungen:
 
 –
 
+49
+
+951.131
+
 50
+
+Kreditinstitute

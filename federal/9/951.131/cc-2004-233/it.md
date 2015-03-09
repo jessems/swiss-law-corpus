@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordinanza del 18 marzo 2004 relativa alla legge federale sulla Banca nazionale svizzera (Ordinanza sulla Banca nazionale, OBN)"
 short: "OBN"
 lang: "it"
-version: "2015-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20150224/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20150224-it-pdf-a.pdf"
+version: "2015-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20150310/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20150310-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 relativa alla legge federale sulla Banca nazionale svizzera
 (Ordinanza sulla Banca nazionale, OBN)
-del 18 marzo 2004 (Stato 24 febbraio 2015)
+del 18 marzo 2004 (Stato 10 marzo 2015)
 
 La Banca nazionale svizzera,
 visti gli articoli 15 capoverso 3, 17 capoverso 2, 18 capoverso 5, 20 capoverso 3 e 23
@@ -1876,7 +1876,7 @@ O sulla Banca nazionale
 Allegato41
 (art. 5 cpv. 1)
 
-Rilioni
+Rilevazioni
 Denominazione della
 rilevazione:
 
@@ -1937,8 +1937,9 @@ statistica relativa alla massa monetaria)
 
 Nuovo testo giusta il n. II dell’O della BNS del 3 set. 2009 (RU 2009 6373). Aggiornato
 dal n. I dell’O della BNS del 23 giu. 2011 (RU 2011 5043), dal n. II dell’O della BNS del
-10 giu. 2013 (RU 2013 1987) e dal n. II dell’O della BNS del 7 mag. 2014. Correzione
-del 24 feb. 2015 (RU 2015 643).
+10 giu. 2013 (RU 2013 1987) e dal n. II dell’O della BNS del 7 mag. 2014, in vigore dal
+1° gen. 2015 (RU 2014 3023). Correzione del 24 feb. 2015 (RU 2015 643) e del 10 mar.
+2015 (RU 2015 765).
 Cap. 4 art. 25–42 dell’O del 30 apr. 2014 sulle banche (RS 952.02).
 Circolare FINMA 2015/1 del 27 mar. 2014 Direttive contabili–banche.
 
@@ -2786,60 +2787,6 @@ O sulla Banca nazionale
 Denominazione della
 rilevazione:
 
-Crediti e impegni finanziari nei confronti
-dell’estero e investimenti diretti (statistica del
-patrimonio all’estero)
-
-Oggetto della rilevazione:
-
-Crediti e impegni finanziari (entità) nei confronti
-dell’estero, investimenti diretti della Svizzera all’estero e investimenti diretti esteri in Svizzera conformemente alle direttive del Fondo monetario internazionale (FMI) e ai requisiti dell’Unione europea
-(UE) secondo l’accordo bilaterale sulla cooperazione
-nel settore statistico49. Ripartizione per Stato, entità e
-settori economici. La rilevazione degli investimenti
-diretti include indicazioni sugli effettivi del personale degli investitori diretti e delle imprese d’investimento diretto
-
-Tipo di rilevazione:
-
-Rilevazione parziale
-
-Istituti tenuti a informare:
-
-Persone giuridiche e società i cui crediti, impegni o
-investimenti diretti al momento della rilevazione
-superano 10 milioni di franchi per oggetto di rilevazione
-
-Livello della rilevazione:
-
-–
-
-Periodicità:
-
-Trimestrale o annuale
-
-Termine d’inoltro dopo il
-giorno di riferimento:
-
-Notifica trimestrale: 1 mese
-notifica annuale: 3 mesi
-
-Disposizioni speciali:
-
-–
-
-49
-
-Acc. del 26 ott. 2004 tra la Confederazione Svizzera e la Comunità europea sulla cooperazione nel settore statistico (RS 0.431.026.81).
-
-45
-
-951.131
-
-Istituti di credito
-
-Denominazione della
-rilevazione:
-
 Traffico scritturale dei pagamenti – sistemi
 di pagamento
 
@@ -2875,11 +2822,11 @@ Disposizioni speciali:
 
 –
 
-46
+45
 
 951.131
 
-O sulla Banca nazionale
+Istituti di credito
 
 Denominazione della
 rilevazione:
@@ -2937,11 +2884,11 @@ Disposizioni speciali:
 
 –
 
-47
+46
 
 951.131
 
-Istituti di credito
+O sulla Banca nazionale
 
 Denominazione della
 rilevazione:
@@ -2982,11 +2929,11 @@ Disposizioni speciali:
 
 –
 
-48
+47
 
 951.131
 
-O sulla Banca nazionale
+Istituti di credito
 
 Denominazione della
 rilevazione:
@@ -3023,10 +2970,4 @@ Disposizioni speciali:
 
 –
 
-49
-
-951.131
-
-50
-
-Istituti di credito
+48
