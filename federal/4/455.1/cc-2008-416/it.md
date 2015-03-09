@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordinanza del 23 aprile 2008 sulla protezione degli animali (OPAn)"
 short: "OPAn"
 lang: "it"
-version: "2014-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20141229/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20141229-it-pdf-a.pdf"
+version: "2015-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20150310/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20150310-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione degli animali
 455.1
 
 (OPAn)
-del 23 aprile 2008 (Stato 29 dicembre 2014)
+del 23 aprile 2008 (Stato 10 marzo 2015)
 
 Il Consiglio federale svizzero,
 visto la legge federale del 16 dicembre 20051 sulla protezione degli animali (LPAn);
@@ -1627,14 +1627,13 @@ b.
 
 per il pollame domestico: nidi individuali o collettivi appropriati e protetti,
 provvisti di lettiera o di un rivestimento molle, come prati sintetici o tappeti
-
+di gomma; per i nidi individuali sono ammessi anche i contenitori di materiale sintetico;
 23
 
 455.1
 
 Protezione della natura e del paesaggio
 
-di gomma; per i nidi individuali sono ammessi anche i contenitori di materiale sintetico;
 c.
 
 per gli animali d’allevamento, le ovaiole e il pollame domestico riproduttore
@@ -1698,13 +1697,11 @@ Impiego dei cani
 
 1 A seconda dello scopo di utilizzo si distingue tra:
 
-a.
-
 24
 
-cani da lavoro;
+a.
 
-Protezione degli animali. O
+cani da lavoro;
 
 b.
 
@@ -1713,6 +1710,8 @@ cani da compagnia;
 c.
 
 cani da laboratorio.
+
+Protezione degli animali. O
 
 455.1
 
@@ -1785,7 +1784,10 @@ attorno alla catena mobile. L’impiego del collare a strozzo è vietato.44
 
 42
 43
+44
 
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3709).
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
@@ -1845,15 +1847,12 @@ c. trattare i cani con eccessivo rigore, ad esempio colpirli con oggetti duri.47
 
 idonei, in particolare, gli animali malati, quelli in gestazione avanzata o in lattazione. I cani devono essere bardati adeguatamente.
 
-44
 45
 46
 47
 
 26
 
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3709).
 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
@@ -2095,7 +2094,8 @@ nell’ambito dellʼesecuzione (ASAN) di cui allʼordinanza del 6 giugno 201457 
 57
 58
 
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709). La
+correzione del 10 mar. 2015 concerne solo il testo francese (RU 2015 765).
 Nuovo testo giusta il n. II 1 dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4315).
 Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3709).
@@ -2325,13 +2325,13 @@ rispettando le istruzioni del veterinario.
 2 L’impiego di sostanze narcotiche senza l’indicazione del veterinario è consentito,
 
 fatte salve le disposizioni legislative sugli agenti terapeutici, su pesci non destinati al
+consumo immediato per ottenere prodotti della riproduzione, per la marchiatura o
 32
 
 Protezione degli animali. O
 
 455.1
 
-consumo immediato per ottenere prodotti della riproduzione, per la marchiatura o
 altra identificazione nonché per lo stordimento e l’uccisione di pesci da acquario. I
 pesci devono rimanere in osservazione fino alla cessazione degli effetti di tali
 sostanze.

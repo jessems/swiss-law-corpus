@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordonnance du 23 avril 2008 sur la protection des animaux (OPAn)"
 short: "OPAn"
 lang: "fr"
-version: "2014-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20141229/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20141229-fr-pdf-a.pdf"
+version: "2015-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20150310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20150310-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des animaux
 455.1
 
 (OPAn)
-du 23 avril 2008 (Etat le 29 décembre 2014)
+du 23 avril 2008 (Etat le 10 mars 2015)
 
 Le Conseil fédéral suisse,
 vu la loi du 16 décembre 2005 sur la protection des animaux (LPA)1,
@@ -2214,8 +2214,8 @@ le résultat de l’utilisation.
 mordre doivent être adaptés à son anatomie et lui permettre de haleter suffisamment.
 6 L’utilisation de moyens auxiliaires pour empêcher le chien d’émettre des sons et
 
-d’exprimer sa douleur est interdite. Seuls sont admis les dispositifs qui n’émettent
-qu’un jet d’eau ou d’air.51
+d’exprimer sa douleur est interdite. Seuls sont admis les dispositifs fixés au collier
+qui n’émettent qu’un jet d’eau ou d’air lorsque le chien aboie.51
 Art. 7752
 
 Responsabilité des détenteurs et des éducateurs de chiens
@@ -2246,7 +2246,7 @@ un animal; et
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3709).
 Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
+(RO 2013 3709). Erratum du 10 mars 2015 (RO 2015 765).
 Nouvelle teneur selon le ch. II 1 de l’O du 6 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 4315).
 
@@ -5569,8 +5569,8 @@ ratites:
 
 h.
 
-gibier d’élevage
-à onglons:
+gibier d’élevage à
+onglons:
 
 – balle ou tige perforante atteignant le cerveau;
 
@@ -6579,7 +6579,6 @@ Emoluments cantonaux
 Art. 219
 Le service cantonal spécialisé peut percevoir pour les prestations ci-dessous, les
 émoluments suivants:
-
 Fr.
 
 a.
@@ -6596,7 +6595,8 @@ selon le temps investi
 
 c.
 
-prestations particulières ayant occasionné un travail plus important que les activités officielles
+prestations particulières ayant occasionné un
+travail plus important que les activités officielles
 habituelles
 
 selon le temps investi
@@ -6613,8 +6613,8 @@ Dispositions transitoires et dérogatoires
 
 Art. 221
 
-Dispositions transitoires relatives à la modification du 27 juin
-2001177
+Dispositions transitoires relatives à la modification
+du 27 juin 2001177
 
 Les établissements détenant des animaux sauvages qui existaient le 1er septembre
 2001, exception faite des enclos pour aras, cacatoès et grands iguanes, disposent
@@ -6792,8 +6792,11 @@ jusqu’à
 
 135 ±5 cm 145 ±5 cm
 
-1 Stabulation entravée2
-11 Largeur de la couche par animal
+1
+11
+
+Stabulation entravée2
+Largeur de la couche par animal
 
 cm
 
@@ -6817,9 +6820,13 @@ cm
 
 1203
 
-12 Longueur de la couche
-121 Couche courte4
-122 Couche moyenne
+12
+121
+122
+
+Longueur de la couche
+Couche courte4
+Couche moyenne
 
 cm
 cm
@@ -6854,9 +6861,13 @@ cm
 1953
 2403
 
-2 Détention en box
-21 Largeur
-22 Longueur
+2
+21
+22
+
+Détention en box
+Largeur
+Longueur
 
 cm
 cm
@@ -6891,7 +6902,14 @@ cm
 –
 –
 
-m2
+3
+31
+
+Détention en groupe dans l’étable en
+stabulation libre
+Surface de l’aire de repos recouverte de m2
+litière dans les systèmes sans logettes
+par animal
 
 –
 
@@ -6911,8 +6929,16 @@ m2
 
 5,03
 
+32
+321
+322
+323
+
+Logettes
 cm
-cm
+Largeur de la logette par animal
+Longueur des logettes le long de la paroi cm
+Longueur des logettes opposées
 cm
 
 –
@@ -6943,6 +6969,10 @@ cm
 240
 220
 
+1103
+2303
+2003
+
 1203,13
 2403
 2203
@@ -6951,66 +6981,10 @@ cm
 2603
 2353
 
-3
+33
 
-Détention en groupe dans l’étable en
-stabulation libre
-31 Surface de l’aire de repos recouverte de
-litière dans les systèmes sans logettes
-par animal
-32 Logettes
-321 Largeur de la logette par animal
-322 Longueur des logettes le long de la paroi
-323 Longueur des logettes opposées
-
-93
-
-4,03
-
-1103
-2303
-2003
-
-455.1
-
-Protection de la nature et du paysage
-
-Catégorie d’animaux
-
-33 Largeur de la place à la mangeoire par
+Largeur de la place à la mangeoire par
 animal
-34 Longueur de la place
-à la mangeoire, y compris couloir10
-35 Couloir derrière la rangée des logettes10
-
-Veaux
-
-cm
-cm
-cm
-
-Jeunes animaux
-
-Vaches et génisses en état de gestation
-avancée1 hauteur au garrot
-125 ±5 cm
-
-135 ±5 cm 145 ±5 cm
-
-jusqu’à
-2 sem.
-
-jusqu’à
-3 sem.
-
-4 semaines
-à 4 mois
-
-jusqu’à
-200 kg
-
-200–300 kg 300–400 kg plus de
-400 kg
 
 –
 
@@ -7032,7 +7006,50 @@ jusqu’à
 
 789
 
-–
+93
+
+cm
+
+4,03
+
+455.1
+
+Protection de la nature et du paysage
+
+Catégorie d’animaux
+
+34
+35
+
+Longueur de la place à la mangeoire, y cm
+compris couloir10
+Couloir derrière la rangée des logettes10 cm
+
+Veaux
+
+Jeunes animaux
+
+Vaches et génisses en état de gestation
+avancée1 hauteur au garrot
+
+jusqu’à
+2 sem.
+
+jusqu’à
+3 sem.
+
+4 semaines
+à 4 mois
+
+jusqu’à
+200 kg
+
+200–300 kg 300–400 kg plus de
+400 kg
+
+125 ±5 cm
+
+135 ±5 cm 145 ±5 cm
 
 –
 
@@ -7054,23 +7071,24 @@ jusqu’à
 
 –
 
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
 22012
 
 24012
 
 26012
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+–
 
 Notes du tableau 1 – Bovins
 1
@@ -7085,6 +7103,7 @@ Notes du tableau 1 – Bovins
 6
 7
 8
+9
 
 94
 
@@ -7107,27 +7126,22 @@ La surface de la logette doit être de 2,0 m2 au minimum.
 Suivant l’âge et la taille des veaux. La surface du box doit comporter au minimum 2,4 à 3,0 m2.
 L’aire de repos peut être réduite de 10 % au maximum, si les animaux disposent également d’une autre aire, au moins égale à l’aire de repos, à laquelle ils ont
 accès en tout temps.
+Est applicable aux places à la mangeoire nouvellement aménagées.
 
 Protection des animaux. O
 
-9
 10
-
-11
-12
-13
-
-95
 
 455.1
 
-Est applicable aux places à la mangeoire nouvellement aménagées.
 Si une stabulation libre est nouvellement installée dans une étable existante, les dimensions peuvent être inférieures de 40 cm au maximum, à condition que les
 séparations des logettes ne parviennent pas jusqu’à la poutre arrière, que le couloir concerné n’aboutisse pas à une impasse et que d’autres possibilités
 d’évitement soient prévues.
-Est applicable à la zone de la mangeoire en cas de nouvelle installation.
-Est applicable aux couloirs nouvellement aménagés.
-Dans ces étables, une tolérance de 1 cm est autorisée dans le cas d’arceaux qui n’ont pas d’appui à l’arrière
+11 Est applicable à la zone de la mangeoire en cas de nouvelle installation.
+12 Est applicable aux couloirs nouvellement aménagés.
+13 Dans ces étables, une tolérance de 1 cm est autorisée dans le cas d’arceaux qui n’ont pas d’appui à l’arrière
+
+95
 
 455.1
 
@@ -7138,15 +7152,19 @@ Tableau 2
 Bovins détenus sur sol entièrement perforé
 Catégorie d’animaux
 
-1 Détention en groupe dans l’étable à stabulation libre
-11 Surface au sol en cas de détention sur sol
-entièrement perforé, par animal
-m2
+Jeunes animaux
+jusqu’à 200 kg
+
+1
+11
 
 96
 
-Jeunes animaux
-jusqu’à 200 kg
+Détention en groupe dans l’étable à stabulation libre
+Surface au sol en cas de détention sur sol
+entièrement perforé, par animal
+m2
+1,8
 
 200–250 kg
 
@@ -7155,8 +7173,6 @@ jusqu’à 200 kg
 350–450 kg
 
 plus de 450 kg
-
-1,8
 
 2,0
 
@@ -7175,29 +7191,15 @@ Tableau 3
 Porcs (minipigs exceptés)
 Catégorie d’animaux
 
-1 Place à la mangeoire
-11 Place à la mangeoire par animal dans la détention
-en groupe
-2 Surfaces au sol
-21 Logette, stalles d’alimentation et de repos
-22 Largeur du couloir dans le cas des stalles
-d’alimentation et de repos
-23 Stalle d’alimentation pouvant être fermée
-3 Aire de repos
-31 Surface totale par animal5
-32 Dont aire de repos par animal8
-321 Jusqu’à 6 animaux
-322 7 à 20 animaux
-323 Plus de 20 animaux
-4
-5
-6
+1
+11
+2
+21
+22
 
-97
-
-Box de mises bas existants le 1er juillet 1997
-Box de mise bas installés après le 1er juillet 1997
-Box de mise bas nouvellement installés
+Place à la mangeoire
+Place à la mangeoire par animal dans la détention en
+groupe
 
 Porcelets sevrés
 
@@ -7291,6 +7293,28 @@ cm
 
 –
 
+23
+
+Surfaces au sol
+Logette, stalles d’alimentation et de repos
+Largeur du couloir dans le cas des stalles
+d’alimentation et de repos
+Stalle d’alimentation pouvant être fermée
+
+3
+31
+32
+321
+322
+323
+
+Aire de repos
+Surface totale par animal5
+Dont aire de repos par animal8
+Jusqu’à 6 animaux
+7 à 20 animaux
+Plus de 20 animaux
+
 m2
 m2
 m2
@@ -7353,6 +7377,14 @@ m2
 
 –
 
+4
+5
+6
+
+Box de mises bas existants le 1er juillet 1997
+Box de mise bas installés après le 1er juillet 1997
+Box de mise bas nouvellement installés
+
 m2
 m2
 m2
@@ -7397,42 +7429,35 @@ m2
 
 –
 
+97
+
 Protection de la nature et du paysage
 
 455.1
 
 Notes du tableau 3 – Porcs (minipigs exceptés)
 1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-
-98
 
 Ces dimensions concernent les groupes de porcs de même âge uniquement.
 Pour les places à la mangeoire existantes au 1er septembre 2008, un espace de 40 cm suffit.
-Pour les places à la mangeoire nouvellement aménagées, l’espace libre à l’endroit le plus étroit doit être de 45 cm au moins si les séparations utilisées sont
+3 Pour les places à la mangeoire nouvellement aménagées, l’espace libre à l’endroit le plus étroit doit être de 45 cm au moins si les séparations utilisées sont
 saillantes dans le box.
-Au maximum un tiers des logettes pour truies peut être réduit à 60 cm × 180 cm. Lorsque les logettes dans les box de mise bas ne sont pas réglables en largeur
-et en longueur, elles doivent avoir les dimensions de 65 cm × 190 cm.
-En cas de détention sur litière profonde, la surface au sol doit être augmentée de manière appropriée.
-Une surface de 2 m2 par animal est admise pour les systèmes de détention en groupe existants au 1er septembre 2008.
-La longueur de l’un des côtés du box doit être de 2 m au moins. Pour les verrats reproducteurs d’un poids de 110 à 160 kg détenus seuls, il suffit de prévoir une
+4 Au maximum un tiers des logettes pour truies peut être réduit à 60 cm × 180 cm. Lorsque les logettes dans les box de mise bas ne sont pas réglables en largeur et
+en longueur, elles doivent avoir les dimensions de 65 cm × 190 cm.
+5 En cas de détention sur litière profonde, la surface au sol doit être augmentée de manière appropriée.
+6 Une surface de 2 m2 par animal est admise pour les systèmes de détention en groupe existants au 1er septembre 2008.
+7 La longueur de l’un des côtés du box doit être de 2 m au moins. Pour les verrats reproducteurs d’un poids de 110 à 160 kg détenus seuls, il suffit de prévoir une
 surface de 4 m2, dont au moins la moitié doit être aménagée comme aire de repos.
-Au début de l’engraissement, les aires de repos peuvent être diminuées par des parois amovibles.
-’Si l’aire de repos est nouvellement aménagée, la largeur de l’un des côtés d’une aire de repos doit être de 2 m au moins.
-Dont au moins 1,6 m2 de sol en dur dans l’aire de repos de la truie et des porcelets.
-Dont au moins 2,25 m2 pour l’aire de repos de la truie et des porcelets. Dans les box de mise bas installés après le 31 octobre 2005, la truie doit disposer dans
+8 Au début de l’engraissement, les aires de repos peuvent être diminuées par des parois amovibles.
+9 Si l’aire de repos est nouvellement aménagée, la largeur de l’un des côtés d’une aire de repos doit être de 2 m au moins.
+10 Dont au moins 1,6 m2 de sol en dur dans l’aire de repos de la truie et des porcelets.
+11 Dont au moins 2,25 m2 pour l’aire de repos de la truie et des porcelets. Dans les box de mise bas installés après le 31 octobre 2005, la truie doit disposer dans
 la zone où elle se déplace d’une aire de repos d’un seul tenant d’au moins 1,2 m2, ayant une largeur et une longueur minimales, respectivement de 65 cm et
 de 125 cm. La largeur minimale des box de mise bas doit être de 150 cm. Dans les box plus étroits que 170 cm, aucun équipement ne doit occuper l’espace
 des derniers 150 cm du box.
+2
+
+98
 
 455.1
 
@@ -7603,6 +7628,24 @@ m2
 
 3,5
 
+3
+31
+32
+321
+322
+33
+331
+332
+
+Stabulation libre
+Largeur de la place à la mangeoire, par animal
+Nbre (n) de places à la mangeoire par animal pour:
+les groupes jusqu’à 15 animaux
+les groupes de plus de 15 animaux; pour chaque animal suppl.
+Surface de compartiment par animal3
+Groupes jusqu’à 15 animaux
+Groupes de plus de 15 animaux; pour chaque animal suppl.
+
 cm
 
 15
@@ -7651,16 +7694,6 @@ m2
 2,2
 2,0
 
-3
-Stabulation libre
-31 Largeur de la place à la mangeoire, par animal
-32 Nbre (n) de places à la mangeoire par animal pour:
-321 les groupes jusqu’à 15 animaux
-322 les groupes de plus de 15 animaux; pour chaque animal suppl.
-33 Surface de compartiment par animal3
-331 Groupes jusqu’à 15 animaux
-332 Groupes de plus de 15 animaux; pour chaque animal suppl.
-
 100
 
 Protection des animaux. O
@@ -7671,13 +7704,12 @@ Annexes du tableau 5 – Chèvres
 3
 4
 
-101
-
 Pour les femelles, le poids déterminant est celui de la femelle non gestante.
 La couche ne doit pas être perforée sur la longueur minimale exigée.
-Dont au moins 75 % d’aire de repos. Lorsque des niches surélevées sont installées, la surface peut-être comptée comme aire de repos à raison de
-80 %.
+Dont au moins 75 % d’aire de repos. Lorsque des niches surélevées sont installées, la surface peut-être comptée comme aire de repos à raison de 80 %.
 La surface du box doit être de 1 m2 au moins.
+
+101
 
 455.1
 
@@ -7695,20 +7727,20 @@ Catégorie d’animaux
 1
 11
 12
-13
-
-Surfaces des enclos
-Groupes comptant jusqu’à 6 animaux;
-Groupes de plus de 6 animaux, en plus:
-à partir du 7e au 12e animal, par animal
-à partir du 13e animal,
-par animal
 
 m2
 m2
 
 250
 30
+
+13
+
+Surfaces des enclos
+Groupes comptant jusqu’à 6 animaux;
+Groupes de plus de 6 animaux, en plus: à partir du 7e au
+12e animal, par animal
+à partir du 13e animal, par animal
 
 m2
 
@@ -7737,9 +7769,9 @@ m2
 Annotation du tableau 6 – Lamas et alpagas
 1
 
-102
-
 La détention des descendants dans le même enclos est admise jusqu’à l’âge de 6 mois.
+
+102
 
 455.1
 
@@ -7760,6 +7792,7 @@ Hauteur au garrot
 11
 12
 13
+2
 
 Surface par animal
 Box individuel1, 2 ou box pour groupe à un
@@ -7772,49 +7805,12 @@ m2
 m2
 m2
 
-21
-22
-
-Hauteur du local en m dans le secteur où se tiennent
-les chevaux
-Hauteur minimale
-Valeurs de tolérance5
-
-3
-31
-32
-4
-
-Aire de sortie3, 7 par cheval
-Accessible en permanence de l’écurie, surface minimale m2
-Non attenante à l’écurie, surface minimale
-m2
-Surface recommandée8 par cheval
-m2
-
-2
-
-103
-
-m
-m
-
 120–134 cm
 
 5,5
 –
 
-1,8
-
-148–162 cm
-
-162–175 cm
-
 >175 cm
-
-7
-
-8
 
 9
 
@@ -7848,16 +7844,24 @@ m
 2,5
 2,2
 
+21
+22
+
 –
+
+–
+
+3
+31
+32
 4
 
-134–148 cm
-
-1,9
-
-–
-
-–
+Aire de sortie3, 7 par cheval
+Accessible en permanence de l’écurie, surface minimale m2
+Non attenante à l’écurie, surface minimale
+m2
+Surface recommandée8 par cheval
+m2
 
 12
 18
@@ -7866,6 +7870,32 @@ m
 14
 21
 150
+
+103
+
+162–175 cm
+
+8
+
+Hauteur du local en m dans le secteur où se tiennent les
+chevaux
+Hauteur minimale
+m
+Valeurs de tolérance5
+m
+
+1,8
+
+148–162 cm
+
+7
+–
+
+4
+
+134–148 cm
+
+1,9
 
 16
 24
@@ -7897,21 +7927,21 @@ Notes du tableau 7 (Chevaux)
 7
 8
 
-104
-
-Si une jument est accompagnée de son poulain âgé de plus de deux mois, la surface doit être augmentée de 30 % au moins. Cette exigence est aussi applicable
-au box de poulinage.
+Si une jument est accompagnée de son poulain âgé de plus de deux mois, la surface doit être augmentée de 30 % au moins. Cette exigence est aussi applicable au
+box de poulinage.
 La largeur des box individuels doit être au moins équivalente à 1,5 fois la hauteur au garrot.
 Pour cinq chevaux ou plus qui s’entendent bien, la surface totale peut être réduite de 20 % au maximum.
 Des installations permettant l’évitement et le retrait doivent être prévues, sauf pour les jeunes chevaux.
-Les écuries existant le 1er septembre 2008 ne doivent pas être adaptées si leurs dimensions correspondent aux valeurs de tolérance. Si une écurie doit être
-adaptée parce que l’une des valeurs de tolérance n’est pas respectée, l’autre valeur de tolérance reste valable.
+Les écuries existant le 1er septembre 2008 ne doivent pas être adaptées si leurs dimensions correspondent aux valeurs de tolérance. Si une écurie doit être adaptée
+parce que l’une des valeurs de tolérance n’est pas respectée, l’autre valeur de tolérance reste valable.
 Les aires de repos et de sortie doivent être en permanence atteignables par un large passage ou deux passages plus étroits.
 Pour les groupes de jeunes chevaux de deux à cinq animaux, la surface minimale de l’aire de sortie doit correspondre à celle qui est requise pour cinq jeunes
 chevaux.
 La surface des aires de sortie à aménagement réversible, utilisables par tous les temps et non attenantes à l’écurie ne doit pas dépasser 800 m2, même si plus de
 cinq chevaux y sont détenus. Dans les écuries de groupe avec aire de sortie accessible en permanence, il est recommandé d’ajouter à compter du sixième cheval
 75 m2 par cheval supplémentaire.
+
+104
 
 455.1
 
@@ -8071,11 +8101,6 @@ Hauteur4
 62
 
 Surface par jeune animal jusqu’à 1,5 kg5, 6
-
-7
-71
-72
-
 Dans des groupes de moins de 40 animaux
 Dans des groupes de plus de 40 animaux
 
@@ -8110,6 +8135,11 @@ cm2
 1200
 
 Surface par jeune animal de plus de 1,5 kg5, 6
+
+7
+71
+72
+
 Dans des groupes de moins de 40 animaux
 Dans des groupes de plus de 40 animaux
 
@@ -8121,18 +8151,18 @@ Notes du tableau 8 – Lapins domestiques
 5
 6
 
-106
-
 Lapines avec leurs petits jusqu’au 35e jour de vie de ceux-ci environ, mâles, lapines sans portée. Si la surface minimale est double (box double), la lapine peut y
 être détenue avec ses petits jusqu’à leur 56e jour de vie.
-Les cages à lapins construites avant le 1er décembre 1991 ne doivent pas être adaptées si leur surface au sol est supérieure à 85 % de la surface au sol figurant
-au tableau 8, ch. 11.
+Les cages à lapins construites avant le 1er décembre 1991 ne doivent pas être adaptées si leur surface au sol est supérieure à 85 % de la surface au sol figurant au
+tableau 8, ch. 11.
 Un ou deux animaux adultes peuvent être détenus sur cette surface, à condition qu’ils s’entendent bien et qu’ils ne soient pas accompagnés de leur jeune.
 La cage doit présenter cette hauteur sur au moins 35 % de la surface totale.
 Si le groupe comporte plus de cinq animaux, la zone dans laquelle ils peuvent se retirer doit avoir plusieurs accès et si le groupe comporte plus de dix animaux,
 elle doit être compartimentée.
 Les surfaces minimales indiquées aux ch. 6 et 7 sont également applicables aux jeunes qui sont détenus avec la lapine et dont l’âge est compris entre le 36e jour
 ou le 57e jour (voir annotation 1) et leur maturité sexuelle.
+
+106
 
 455.1
 
@@ -8143,6 +8173,13 @@ Tableau 9
 Volailles domestiques
 Tableau 9-1
 
+1
+11
+111
+112
+
+Poules domestiques
+
 Catégorie d’animaux
 
 Poussins
@@ -8151,6 +8188,9 @@ Jeunes animaux
 
 Pondeuses,
 animaux d’élevage
+
+Animaux à
+l’engrais
 
 Semaine de vie
 
@@ -8209,9 +8249,27 @@ n
 
 30
 
-12 Perchoirs
-121 Longueur des perchoirs par animal
-122 Espacement horizontal entre les perchoirs3
+117
+
+Equipements du poulailler
+Equipements pour l’alimentation et l’abreuvement, par animal
+Longueur de la place à la mangeoire en cas d’alimentation manuelle
+longueur de la place à la mangeoire ou au ruban transporteur en cas
+d’alimentation mécanique
+Mangeoire à l’automate circulaire
+Gouttière latérale
+Gouttière circulaire
+Système d’abreuvement par pipettes, 1 pipette pour (n) animaux, au
+moins 2 par unité de détention
+Système d’abreuvement par godets2, 1 godet pour (n) animaux
+
+12
+121
+122
+
+Perchoirs
+Longueur des perchoirs par animal
+Espacement horizontal entre les perchoirs3
 
 cm
 cm
@@ -8228,9 +8286,13 @@ cm
 –
 –
 
-13 Emplacement pour la ponte
-131 Nids individuels: 1 nid pour (n) animaux
-132 Surface dans les nids collectifs4: 1 m2 par (n) animaux
+13
+131
+132
+
+Emplacement pour la ponte
+Nids individuels: 1 nid pour (n) animaux
+Surface dans les nids collectifs4: 1 m2 par (n) animaux
 
 animaux
 animaux
@@ -8247,8 +8309,11 @@ animaux
 –
 –
 
-14 Surfaces sur lesquelles les animaux peuvent se déplacer5
-141 Hauteur libre au-dessus de la surface6
+14
+141
+
+Surfaces sur lesquelles les animaux peuvent se déplacer5
+Hauteur libre au-dessus de la surface6
 
 cm
 
@@ -8260,34 +8325,12 @@ cm
 
 501
 
-1
-11
-111
-112
 113
 114
 115
 116
-117
 
 107
-
-Poules domestiques
-
-Equipements du poulailler
-Equipements pour l’alimentation et l’abreuvement, par animal
-Longueur de la place à la mangeoire en cas d’alimentation manuelle
-longueur de la place à la mangeoire ou au ruban transporteur en cas
-d’alimentation mécanique
-Mangeoire à l’automate circulaire
-Gouttière latérale
-Gouttière circulaire
-Système d’abreuvement par pipettes, 1 pipette pour (n) animaux,
-au moins 2 par unité de détention
-Système d’abreuvement par godets2, 1 godet pour (n) animaux
-
-Animaux à
-l’engrais
 
 21
 
@@ -8297,7 +8340,20 @@ Protection de la nature et du paysage
 
 Tableau 9-1
 
-Poules domestiques
+142
+143
+
+21
+22
+
+3
+31
+32
+33
+34
+4
+
+108
 
 Catégorie d’animaux
 
@@ -8325,21 +8381,19 @@ de la 11e à la 18e
 30
 12
 
-142 Largeur minimale
-143 Déclivité maximale
+Largeur minimale
+Déclivité maximale
 
 Tableau 9-1
+
+2
+
+Poules domestiques
 
 Poules domestiques
 
 cm
 %
-
-Catégorie
-d’animaux
-
-Animaux à
-l’engrais
 
 30
 0
@@ -8357,6 +8411,13 @@ de la 11e à la 18e
 
 jusqu’à 2 kg
 
+Surface sur lesquelles les animaux peuvent se
+déplacer, par animal7 dans les poulaillers comportant
+jusqu’à 150 animaux:
+nbre (n) d’animaux/m2 n
+plus de 150 animaux:
+nbre (n) d’animaux/m2 n
+
 14
 15
 
@@ -8370,10 +8431,20 @@ jusqu’à 2 kg
 + ½ x (m2 de surface recouverte de
 litière x 7 animaux)
 
+Surface sur lesquelles les animaux peuvent se
+déplacer7 dans les unités de détention8 comportant
+jusqu’à 20 animaux:
+poids total/m2
+kg
+21–40 animaux:
+poids total/m2
+kg
+41–80 animaux:
+poids total/m2
 kg
 kg
-kg
-kg
+plus de 80 animaux:
+poids total/m2
 
 –
 –
@@ -8391,8 +8462,6 @@ kg
 –
 
 cm2
-Surface sur lesquelles les animaux peuvent se
-déplacer Parents d’animaux à l’engrais, par animal
 
 –
 
@@ -8400,39 +8469,20 @@ déplacer Parents d’animaux à l’engrais, par animal
 
 1400
 
-Surface sur lesquelles les animaux peuvent se déplacer, par animal7 dans les poulaillers comportant
-21 jusqu’à 150 animaux: nbre (n) d’animaux/m2
-n
-22 plus de 150 animaux:
-nbre (n) n
-d’animaux/m2
+Surface sur lesquelles les animaux peuvent se
+déplacer
+Parents d’animaux à l’engrais, par animal
+
+Catégorie
+d’animaux
+
+Animaux à
+l’engrais
 
 Animaux à
 l’engrais
 
 plus de 2 kg
-
-2
-
-3
-31
-32
-33
-34
-4
-
-108
-
-Surface sur lesquelles les animaux peuvent se
-déplacer7 dans les unités de détention8 comportant
-jusqu’à 20 animaux:
-poids total/m2
-poids total/m2
-21–40 animaux:
-41–80 animaux:
-poids total/m2
-plus de 80 animaux:
-poids total/m2
 
 –
 –
@@ -8465,8 +8515,8 @@ visée à l’art. 82, al. 5
 Mesure sur les axes.
 Pour chaque nid collectif, il faut prévoir plusieurs ouvertures de nids si les nids ne sont pas munis de rideaux.
 Les déjections ne doivent pas joncher les surfaces sur lesquelles les animaux peuvent se déplacer.
-Pour les volières, l’OSAV peut autoriser des hauteurs moins élevées dans le cadre de la procédure d’autorisation pour les équipements d’étables visée
-à l’art. 82, al. 5.
+Pour les volières, l’OSAV peut autoriser des hauteurs moins élevées dans le cadre de la procédure d’autorisation pour les équipements d’étables visée à l’art. 82,
+al. 5.
 La plus petite unité de détention doit remplir les critères suivants:
 Surface de base: 4000 cm2 par 2 animaux; hauteur: 80 cm; zone avec litière: 1/3 de la surface; perchoirs surélevés.
 Si les animaux à l’engrais peuvent disposer de perchoirs, l’OSAV peut adapter la réglementation de la densité d’occupation de manière appropriée.
@@ -8497,14 +8547,17 @@ Tableau 9-3 Pigeons domestiques
 
 Surface minimale1, 2
 Enclos intérieur3, 4
+Enclos extérieur6, 7 si
+les pigeons n’ont pas la
+possibilité de voler
+librement hors de
+l’enclos
+
 m2
-Enclos extérieur6, 7
-si les pigeons n’ont pas
-Moins de m2
-la possibilité de voler
-8 couples
-librement hors de l’enclos A partir de m2
-8 couples
+Moins de
+8 couples m2
+A partir de
+8 couples m2
 
 Animaux en période d’élevage
 
@@ -8513,9 +8566,8 @@ Exigences supplémentaires
 0,55 par couple
 
 2 nids (p. ex. coque en terre cuite) ou nid d’une taille suffisante
-L’enclos extérieur doit présenter une longueur minimale
-de 3 m, une largeur minimale de 1 m et une hauteur minimale
-de 1,8 m
+L’enclos extérieur doit présenter une longueur minimale de 3 m,
+une largeur minimale de 1 m et une hauteur minimale de 1,8 m
 
 3,06
 75 % de l’enclos intérieur6
@@ -8533,8 +8585,6 @@ Notes du tableau 9-3 – Pigeons domestiques
 6
 7
 
-110
-
 Les surfaces minimales concernent les couples en période d’élevage et les jeunes jusqu’au sevrage.
 En cas de détention d’animaux adultes en dehors de la période d’élevage et de jeunes animaux, la densité d’occupation peut être augmentée de 50 %.
 Si les pigeons sont sortis une fois par jour de l’enclos pour voler librement à l’extérieur: enclos intérieur en m2 +50 %; enclos extérieur non requis.
@@ -8543,6 +8593,8 @@ enclos extérieur non requis.
 0,4 m2 pour les petites races.
 L’enclos extérieur est accessible en permanence tout au long de la journée.
 Des perchoirs adaptés à l’âge et au comportement des animaux doivent être également à disposition, à différentes hauteurs, dans l’enclos extérieur.
+
+110
 
 455.1
 
@@ -8632,11 +8684,12 @@ Notes du tableau 10 – Chiens domestiques
 1
 2
 
-111
-
-Lorsqu’un chien ne peut être intégré à un groupe ou qu’il ne s’entend avec aucun congénère, il doit être détenu dans un box dont la surface minimale correspond à celle d’un box pour deux chiens.
+Lorsqu’un chien ne peut être intégré à un groupe ou qu’il ne s’entend avec aucun congénère, il doit être détenu dans un box dont la surface minimale correspond
+à celle d’un box pour deux chiens.
 Si une chienne est détenue dans un chenil avec sa portée, elle doit disposer jusqu’au sevrage, en plus de la surface du chenil, d’un box toujours accessible d’une
 surface de 2 m2 si son poids est inférieur à 20 kg, de 4 m2 si son poids est compris entre 20 et 45 kg , et de 5 m2 si son poids supérieur à 45 kg.
+
+111
 
 455.1
 
@@ -8648,15 +8701,15 @@ Chats domestiques
 Chats adultes
 Exigences particulières
 
-1
-11
-12
-13
-
 Unité où le chat est détenu1, 2
 Hauteur
 Surface de base3 jusqu’à 4 chats
 Surface de base pour tout chat supplémentaire
+
+1
+11
+12
+13
 
 m
 m2
@@ -8667,20 +8720,20 @@ m2
 1,7
 
 Surfaces de repos surélevées, équipements permettant au
-chat de se retirer, de grimper, de griffer et de s’occuper;
-une caisse à déjection par chat
+chat de se retirer, de grimper, de griffer et de s’occuper; une
+caisse à déjection par chat
 
 Notes du tableau 11 – Chats domestiques
 1
 2
 3
 
-112
-
 Le tableau indique le nombre maximal d’animaux par unité de surface. Les jeunes animaux peuvent être détenus en plus jusqu’au sevrage.
 Détention individuelle temporaire de trois semaines au maximum: 1 m2 de surface sur laquelle les animaux peuvent se déplacer, sur trois niveaux au maximum,
 dont au moins 0,5 m2 de surface de base. La hauteur doit être de 1 m sur au moins 35 % de la surface de base.
 Le rapport entre la longueur et la largeur ne doit pas dépasser 2:1.
+
+112
 
 Protection des animaux. O
 
@@ -8947,8 +9000,7 @@ Kangourous arboricoles
 Kangourous de petite taille
 Rats-kangourous
 Wallabies de rochers
-Wallabies d’Australie et de Nouvelle-Guinée,
-thylogales
+Wallabies d’Australie et de Nouvelle-Guinée, thylogales
 Kangourous de grande taille
 
 c)e)
@@ -9188,8 +9240,7 @@ c)e)
 
 22
 
-Galago de petite taille,
-Tarsiers, happalémurs, chirogales
+Galago de petite taille, Tarsiers, happalémurs, chirogales
 
 c)e)
 c)e)
@@ -9302,11 +9353,9 @@ c)e)
 28
 
 Cercopithèques, macaques
-Singe laineux, atèles, semnopithèques
-de petite taille, varis
-
 c)d)e)
-c)e)
+Singe laineux, atèles, semnopithèques de petite taille, c)e)
+varis
 
 5
 
@@ -9326,8 +9375,8 @@ c)e)
 
 29
 
-Patas, cercocèbes, babouins, semnopithèques
-de grande taille (p. ex. colobes), propithèques
+Patas, cercocèbes, babouins, semnopithèques de
+grande taille (p. ex. colobes), propithèques
 
 c)e)
 c)e)
@@ -9533,12 +9582,10 @@ c)
 
 38
 
-Tanrek, espèces de petite taille de moins de 10 cm
-de longueur
-Tanrek, espèces de grande taille à partir de 10 cm
-de longueur
-
-c)
+Tanrek, espèces de petite taille de moins de 10 cm de c)
+longueur
+Tanrek, espèces de grande taille à partir de 10 cm de c)
+longueur
 
 1
 
@@ -9556,8 +9603,6 @@ c)
 
 2) 39) 41)
 
-c)
-
 1
 
 –
@@ -9573,37 +9618,6 @@ c)
 1,0
 
 2) 39) 41)
-
-40
-41
-42
-43
-44
-45
-46
-
-Cobaye/cochon d’Inde Cavia porcellus
-Hamster Mesocricetus sp.
-Souris Mus musculus
-Gerbille de Mongolie
-Rat Rattus norvegicus
-Degu
-Chinchilla
-
-d)f)g)
-d)
-d)
-d)
-d)
-d)
-
-2
-1
-2
-5
-5
-5
-2
 
 –
 –
@@ -9660,6 +9674,39 @@ d)
 39) 41) 42) 44) 45) 47)
 40) 41) 45) 46) 47)
 39) 41) 42) 43) 45) 46) 47)
+2) 39) 41) 42) 43) 48) 50)
+45) 50) couche à creuser
+de 80 cm
+2) 3) 4) 17) 19)
+2) 3) 15) 17) 19)
+2) 3) 6) 19)
+
+39
+40
+41
+42
+43
+44
+45
+46
+
+Cobaye/cochon d’Inde Cavia porcellus
+Hamster Mesocricetus sp.
+Souris Mus musculus
+Gerbille de Mongolie
+Rat Rattus norvegicus
+Degu
+Chinchilla
+
+d)
+
+2
+1
+2
+5
+5
+5
+2
 
 47
 48
@@ -9730,16 +9777,13 @@ c)e)
 3
 2
 
-2) 39) 41) 42) 43) 48) 50)
-45) 50) couche à creuser
-de 80 cm
-2) 3) 4) 17) 19)
-2) 3) 15) 17) 19)
-2) 3) 6) 19)
-
-39
-
 118
+
+d)f)g)
+d)
+d)
+d)
+d)
 
 455.1
 
@@ -10528,8 +10572,8 @@ Ichneumon des marais: 18)
 
 95
 
-Chat à pieds noirs, chat léopard du Bengale,
-chat rougeâtre, manul, viverridés arboricoles
+Chat à pieds noirs, chat léopard du Bengale, chat
+rougeâtre, manul, viverridés arboricoles
 
 c)
 
@@ -10552,8 +10596,8 @@ c)
 
 96
 
-Fossa, binturong, civette, chat sauvage,
-chat des marais, jaguarond
+Fossa, binturong, civette, chat sauvage, chat des
+marais, jaguarond
 
 c)
 
@@ -10577,8 +10621,6 @@ c)
 
 97
 
-c)
-
 2
 
 30
@@ -10595,10 +10637,9 @@ c)
 
 98
 
-Serval, félidés de taille moyenne, panthère
-nébuleuse, lynx
+Serval, félidés de taille moyenne, panthère nébuleuse, c)
+lynx
 Jaguar, léopard, puma, panthère des neiges
-
 c)e)
 
 2
@@ -11075,10 +11116,8 @@ c)e)
 4) 26) 52)
 33) 52) mâle: 26)
 
-129 Céphalophes de petite taille et de taille moyenne,
-dik-diks, antilopes naines
-
-c)e)
+129 Céphalophes de petite taille et de taille moyenne, dik- c)e)
+diks, antilopes naines
 
 2
 
@@ -11358,8 +11397,8 @@ un enclos intérieur ou une étable conforme aux indications du tableau.
 Prévoir des possibilités de s’agripper au plafond ou dans le tiers supérieur de l’enclos; pour les cavernicoles, prévoir une caisse pour dormir ouverte à l’avant.
 Diversifier les emplacements où l’animal s’alimente, en offrant également la possibilité à l’animal de les atteindre en y grimpant.
 Prévoir des possibilités de séparation ou d’isolement. Pour les espèces sociables, un contact visuel doit être possible entre les animaux.
-L’enclos intérieur n’est pas nécessaire pour les magots, les macaques du Tibet, les macaques du Japon et les geladas; une hutte isolée de protection suffit.
-En été, il en va de même pour les autres espèces détenues en plein air.
+L’enclos intérieur n’est pas nécessaire pour les magots, les macaques du Tibet, les macaques du Japon et les geladas; une hutte isolée de protection suffit. En
+été, il en va de même pour les autres espèces détenues en plein air.
 Box pour dormir pouvant être subdivisés pour les groupes et les individus.
 Permettre aux animaux de s’occuper en mettant différents objets adaptés à l’espèce à leur disposition, p. ex. des cordes permettant de se balancer, de la paille et
 des fûts en plastique, et en cachant de manière variée la nourriture en différents endroits. Les primates doivent être incités à l’exploration par des stimuli supplémentaires dans leur environnement.
@@ -11934,13 +11973,10 @@ e)
 
 4) 10) 11) 13) 14) 15)
 
-23
 24
 
-Faucons de taille moyenne (hobereau), éperviers
-de petite taille (épervier d’Europe)
-
-e)
+Faucons de taille moyenne (hobereau), éperviers de e)
+petite taille (épervier d’Europe)
 
 2
 
@@ -11967,11 +12003,6 @@ Faucons nains
 Strigidés de grande taille (hibou grand-duc)
 Strigidés de taille moyenne (chouette effraie)
 Strigidés de petite taille (chouette chevêche)
-
-e)
-e)
-e)
-e)
 
 2
 2
@@ -12060,8 +12091,8 @@ e)f)
 
 31
 
-Oiseaux jusqu’à la taille des perroquets gris
-de grande taille (grandes perruches et perroquets)
+Oiseaux jusqu’à la taille des perroquets gris de
+grande taille (grandes perruches et perroquets)
 
 2
 
@@ -12080,7 +12111,14 @@ de grande taille (grandes perruches et perroquets)
 14) 18) 19) 20) 21)
 23)
 
+23
+
 129
+
+e)
+e)
+e)
+e)
 
 455.1
 
@@ -12130,8 +12168,8 @@ m2
 
 32
 
-Oiseaux jusqu’à la taille des perruches
-calopsittes (perruches de taille moyenne)
+Oiseaux jusqu’à la taille des perruches calopsittes
+(perruches de taille moyenne)
 
 6
 
@@ -12297,8 +12335,8 @@ surface de base.
 Dans tous les enclos, la surface au sol doit être de 4 m2 au minimum.
 Dans les cas où le tableau 4 prévoit des dimensions minimales pour les bassins, la surface exigée doit être ajoutée aux surfaces figurant sur le tableau 2.
 Une autorisation au sens de l’art. 89 est obligatoire pour détenir ces animaux à titre privé.
-Les aras de grande taille: Anodorhynchus hyacinthinus, Anodorhynchus leari, Ara ambigua, Ara ararauna, Ara caninde, Ara chloroptera, Ara
-macao, Ara militaris, Ara rubrogenys, Cyanopsitta spixii.
+Les aras de grande taille: Anodorhynchus hyacinthinus, Anodorhynchus leari, Ara ambigua, Ara ararauna, Ara caninde, Ara chloroptera, Ara macao, Ara
+militaris, Ara rubrogenys, Cyanopsitta spixii.
 Les cacatoès de grande taille: Cacatua alba, Cacatua galerita, Cacatua moluccensis, Cacatua ophthalmica, Calyptorhynchus funereus, Calyptorhynchus
 lathami, Calyptorhynchus magnificus, Probosciger aterrimus.
 Les présentes dimensions minimales s’appliquent uniquement aux infrastructures existant le 1er septembre 2008. Lorsque les installations sont nouvellement
@@ -12882,8 +12920,7 @@ Espèces animales
 
 137
 
-Tortues terrestres (Testudinidés,
-Testudinidae)
+Tortues terrestres (Testudinidés, Testudinidae)
 Tortues géantes des Galapagos et
 a)
 des Seychelles
