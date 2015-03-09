@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordonnance du 18 mars 2004 relative à la loi fédérale sur la Banque nationale suisse (Ordonnance de la Banque nationale, OBN)"
 short: "OBN"
 lang: "fr"
-version: "2015-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20150224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20150224-fr-pdf-a.pdf"
+version: "2015-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20150310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20150310-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 relative à la loi fédérale sur la Banque nationale suisse
 (Ordonnance de la Banque nationale, OBN)
-du 18 mars 2004 (Etat le 24 février 2015)
+du 18 mars 2004 (Etat le 10 mars 2015)
 
 La Banque nationale suisse,
 vu les art. 15, al. 3, 17, al. 2, 18, al. 5, 20, al. 3, et 23, al. 1, de la loi
@@ -1974,8 +1974,9 @@ Dispositions particulières:
 
 Nouvelle teneur selon le ch. II de l’O de la BNS du 3 sept. 2009 (RO 2009 6373). Mise à
 jour selon le ch. I de l’O de la BNS du 23 juin 2011 (RO 2011 5043), le ch. II des O de la
-BNS du 10 juin 2013 (RO 2013 1987) et du 7 mai 2014 (RO 2014 3023).
-Erratum du 24 fév. 2015 (RO 2015 643).
+BNS du 10 juin 2013 (RO 2013 1987) et du 7 mai 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 3023). Errata du 24 fév. 2015 (RO 2015 643) et du 10 mars 2015
+(RO 2015 767).
 Chap. 4, art. 25 à 42 de l’O du 30 avr. 2014 sur les banques et les caisses d’épargne
 (RS 952.02).
 Circ.-FINMA 2015/1 Comptabilité banques, du 27 mars 2014.
@@ -2796,62 +2797,6 @@ Instituts de crédit
 
 Désignation de l’enquête:
 
-Créances et engagements financiers vis-à-vis
-de l’étranger et investissements directs (position
-extérieure nette)
-
-Objet de l’enquête:
-
-créances et engagements (état en fin de trimestre)
-vis-à-vis de l’étranger, investissements directs
-suisses à l’étranger et investissements directs étrangers en Suisse, selon les règles fixées par le Fonds
-monétaire international (FMI) et les dispositions de
-l’accord bilatéral en matière de statistiques, conclu
-avec l’Union européenne (UE)49; ventilation par
-pays, selon le genre et selon la branche économique;
-l’enquête sur les investissements directs contient
-également des données sur les effectifs des investisseurs directs et des entreprises d’investissement
-direct
-
-Type d’enquête:
-
-enquête partielle
-
-Etablissements tenus de renseigner:
-
-personnes morales et sociétés dont les avoirs, les
-engagements ou les investissements directs dépassent, par objet, 10 millions de francs au moment de
-l’enquête
-
-Niveau de consolidation:
-
-–
-
-Fréquence:
-
-trimestrielle ou annuelle
-
-Délai de remise des données à
-compter de la date de réféenquête trimestrielle: 1 mois
-rence de l’enquête:
-enquête annuelle: 3 mois
-Dispositions particulières:
-
-49
-
-46
-
-–
-
-Ac. du 26 oct. 2004 entre la Confédération suisse et la Communauté européenne relatif à
-la coopération dans le domaine statistique (RS 0.431.026.81).
-
-951.131
-
-O de la Banque nationale
-
-Désignation de l’enquête:
-
 Paiements sans numéraire – Systèmes
 de paiement
 
@@ -2885,13 +2830,13 @@ compter de la date de référence de l’enquête:
 1 mois
 Dispositions particulières:
 
-–
+46
 
-47
+–
 
 951.131
 
-Instituts de crédit
+O de la Banque nationale
 
 Désignation de l’enquête:
 
@@ -2943,13 +2888,13 @@ compter de la date de référence de l’enquête:
 1 mois
 Dispositions particulières:
 
-48
-
 –
+
+47
 
 951.131
 
-O de la Banque nationale
+Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -2987,13 +2932,13 @@ compter de la date de référence de l’enquête:
 1 mois
 Dispositions particulières:
 
-–
+48
 
-49
+–
 
 951.131
 
-Instituts de crédit
+O de la Banque nationale
 
 Désignation de l’enquête:
 
@@ -3025,6 +2970,12 @@ compter de la date de référence de l’enquête:
 1 mois
 Dispositions particulières:
 
+–
+
+49
+
+951.131
+
 50
 
-–
+Instituts de crédit
