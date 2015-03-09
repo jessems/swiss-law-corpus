@@ -1,137 +1,59 @@
 ---
 jurisdiction: "FR"
 number: "822.0.36"
-title: "Verordnung über die provisorischen Tarife der Spitäler und Geburtshäuser"
+title: "Verordnung über die provisorischen Tarife 2015 des freiburger spitals"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/31547/fr"
+version: "2015-03-10"
+source: "https://www.lexfind.ch/tolv/31549/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6496"
 format: "pdf"
 ---
 
 822.0.36
 Ordonnance
-du 14 février 2012
+du 10 mars 2015
 
-fixant les tarifs provisoires des hôpitaux et des maisons de
-naissance
+fixant les tarifs provisoires 2015 de l’hôpital fribourgeois
+
 Le Conseil d’Etat du canton de Fribourg
-Vu la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal) ;
+Vu la loi fédérale du 18 mars 1994 sur l’assurance-maladie ;
 Considérant :
-Le nouveau financement hospitalier est entré en vigueur le 1er janvier 2012.
-Selon l’article 49 al. 1 LAMal, les traitements hospitaliers sont rémunérés
-par des forfaits négociés entre les fournisseurs de prestations et les
-assureurs-maladie. En règle générale, il s’agit de forfaits par cas liés aux
-prestations, se fondant sur des structures tarifaires uniformes pour toute la
-Suisse. Par conséquent, les établissements hospitaliers doivent, à partir du
-1er janvier 2012, facturer les hospitalisations somatiques aiguës sur la base
-des SwissDRG (Swiss Diagnosis Related Groups). Dans le canton de
-Fribourg, ce système remplace, dans les hôpitaux publics, un système mixte
-de forfaits à la prestation en fonction du service de sortie des patients et
-patientes et de forfaits journaliers et, dans les cliniques privées, un système
-de forfaits à la prestation en fonction du service de sortie.
-Dans les domaines de la psychiatrie, de la réadaptation et des soins
-palliatifs, les systèmes cantonaux de rémunération restent en principe
-inchangés, à défaut de mise en place d’une structure tarifaire spécifique et
-uniforme sur le plan suisse. Dans le canton de Fribourg, ces systèmes de
-rémunération se fondent ainsi sur des forfaits journaliers.
-Les fournisseurs de prestations et les assureurs-maladie ont mené des
-négociations au cours de l’année 2011 afin de déterminer les nouveaux
-forfaits 2012. Les premières négociations ont abouti à la fin de décembre
-2011, d’autres n’ont pas abouti du tout.
-Compte tenu de cette situation et de la procédure à suivre, le Conseil d’Etat
-ne sera pas en mesure d’approuver, voire de fixer l’ensemble des tarifs
-avant la fin du premier semestre 2012. En outre, l’introduction du nouveau
-financement hospitalier ne permet pas non plus la prolongation des tarifs
-2011 dans l’attente de l’approbation des nouveaux tarifs ou, lorsque les
-négociations n’ont pas abouti, de leur fixation.
-1
-
-Hôpitaux et maisons de naissance, tarifs provisoires – O
-
-822.0.36
-
-Afin d’éviter un vide juridique et un manque de liquidités pour les
-établissements hospitaliers en attente de pouvoir facturer les tarifs
-définitifs, le Conseil d’Etat fixe des tarifs provisoires pour la durée de la
-procédure d’approbation ou de fixation des tarifs, conformément à l’article
-47 LAMal.
-Ces tarifs ont pour unique but d’éviter aux établissements hospitaliers un
-manque important de liquidités dans l’attente des tarifs définitifs. Ils n’ont
-aucune incidence ni aucun effet sur la procédure d’approbation ou de
-fixation des tarifs hospitaliers définitifs pour 2012. Ainsi, la présentation
-des tarifs provisoires sous trois colonnes en fonction du groupe d’assureurs
-ne signifie pas que l’Etat de Fribourg cautionne des tarifs différents en
-fonction de l’assureur-maladie pour une même prestation fournie par un
-même hôpital. La présentation choisie reflète les négociations tarifaires
-menées avec les fournisseurs de prestations par trois groupes d’assureurs.
-Etant donné la nature provisoire des présents tarifs, la Surveillance des prix
-n’a pas été consultée. Elle le sera toutefois lors de la procédure usuelle
-d’approbation ou de fixation des tarifs définitifs.
-Les parties contractuelles ont en revanche été appelées à donner un avis de
-principe sur les tarifs provisoires.
+Pour 2015, les partenaires tarifaires ne sont pas parvenus à s’entendre sur
+l’ensemble des tarifs. Ainsi, le baserate applicable aux assurés affiliés aux
+assureurs-maladie représentés par tarifsuisse SA et le forfait journalier pour
+la réadaptation cardio-vasculaire applicable aux assurés affiliés aux
+assureurs-maladie représentés par la communauté d’achat HSK (Helsana,
+Sanitas, KPT) doivent, en raison de l’échec des négociations, être fixés par
+le Conseil d’Etat.
+Dans l’attente de la fixation des tarifs définitifs, le Conseil d’Etat fixe des
+tarifs provisoires afin de permettre aux fournisseurs de prestations de
+facturer leurs prestations.
+Les tarifs provisoires n’ont aucune incidence ni aucun effet sur la procédure
+d’approbation ou de fixation des tarifs hospitaliers définitifs.
 En cas de différence entre les tarifs provisoires et les tarifs définitifs, des
 paiements de compensation entre les fournisseurs de prestations et les
 assureurs-maladie, ou l’Etat, restent réservés.
-Le nouveau financement hospitalier étant entré en vigueur le 1er janvier
-2012, la présente ordonnance doit entrer en vigueur avec effet rétroactif à la
-même date.
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête :
 Art. 1
-…
-Art. 2
-…
-Art. 3
-Les tarifs provisoires pour les hospitalisations psychiatriques sont des
-forfaits journaliers et sont fixés comme il suit :
+1 Le baserate provisoire pour les hospitalisations somatiques aiguës est de
+9950 francs pour l’année 2015 pour les assureurs-maladie représentés par
+tarifsuisse SA.
+2 Le forfait journalier pour la réadaptation cardio-vasculaire est de
+636 francs pour l’année 2015 pour les assureurs-maladie représentés par la
+communauté d’achat HSK.
 
-2
+1
 
 822.0.36
+Art. 2
+1 Les présents tarifs remplacent les tarifs provisoires de l’établissement que
+le Conseil d’Etat a fixés par ordonnance du 17 février 2014.
+2 Si le tarif définitif ne correspond pas au tarif provisoire, les parties et
+l’Etat procèdent aux paiements appropriés des compensations.
 
-Hôpitaux et maisons de naissance, tarifs provisoires – O
+Art. 3
+La présente ordonnance entre en vigueur immédiatement.
 
-tarifsuisse
-
-Helsana,
-Sanitas, KPT
-
-Autres assureurs
-
-Fr.
-
-Fr.
-
-Fr.
-
-Forfait journalier primaire
-(durée inférieure à 180 jours)
-
-703.80
-
-703.80
-
-703.80
-
-Forfait journalier secondaire (à
-partir du 181e jour)
-
-483.–
-
-483.–
-
-483.–
-
-Durée du séjour (en jours) = date de sortie – date d’entrée + 1.
-Les congés jusqu’à deux jours sont considérés comme journées entières
-d’hospitalisation.
-Art. 4
-La présente ordonnance peut, dans les trente jours dès sa publication, faire
-l’objet d’un recours au Tribunal administratif fédéral. Un éventuel recours
-n’aura pas d’effet suspensif.
-Art. 5
-Cette ordonnance entre en vigueur avec effet rétroactif au 1er janvier 2012.
-
-3
+2
