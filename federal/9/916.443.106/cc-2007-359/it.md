@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150307/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150307-it-pdf-a.pdf"
+version: "2015-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150310/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150310-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 7 marzo 2015)
+del 16 maggio 2007 (Stato 10 marzo 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -264,7 +264,8 @@ lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU 
 (RU 2014 4413), del 10 dic. 2014 (RU 2014 4679), del 17 dic. 2014 (RU 2014 4683), del
 4 dic. 2014 (RU 2014 4517), del 17 dic. 2014 (RU 2015 43), del 9 feb. 2015 (RU 2015
 561), del 10 feb. 2015, (RU 2015 565), del 17 feb. 2015 (RU 2015 633), del 26 feb. 2015
-(RU 2015 725) e del 5 mar. 2015, in vigore dal 7 mar. 2015 (RU 2015 793).
+(RU 2015 725), del 5 mar. 2015 (RU 2015 793) e del 6 mar. 2015, in vigore dal 10 mar.
+2015 (RU 2015 795).
 
 916.443.106
 
@@ -287,7 +288,7 @@ stomaci, vesciche e intestini trattati destinati al consumo
 umano e abroga la decisione 2005/432/CE, GU L 312 del
 30.11.2007, pag. 49;
 modificata da ultimo dalla decisione di esecuzione (UE)
-2015/267, GU L 45 del 19.2.2015, pag. 19.
+2015/349, GU L 60 del 4.3.2015, pag. 68.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una delle
@@ -325,8 +326,8 @@ loro territori, zone o compartimenti da cui sono consentiti le
 importazioni e il transito nella Comunità di pollame e
 prodotti a base di pollame e che definisce le condizioni di
 certificazione veterinaria, GU L 226 del 23.8.2008, pag. 1;
-modificato da ultimo dal regolamento di esecuzione (UE)
-2015/243, GU L 41 del 17.2.2015, pag. 5.
+modificato da ultimo dal regolamento di esecuzione (UE).
+2015/342, GU L 60 del 4.3.2015, pag. 31
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
@@ -821,7 +822,7 @@ importazioni e il transito nella Comunità di pollame e
 prodotti a base di pollame e che definisce le condizioni di
 certificazione veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
-2015/243, GU L 41 del 17.2.2015, pag. 5.
+2015/342, GU L 60 del 4.3.2015, pag. 31.
 
 8. embrioni di bovini
 
@@ -964,7 +965,7 @@ vesciche e intestini trattati destinati al consumo umano e
 abroga la decisione 2005/432/CE, GU L 312 del 30.11.2007,
 pag. 49;
 modificata da ultimo dalla decisione di esecuzione (UE)
-2015/267, GU L 45 del 19.2.2015, pag. 19.
+2015/349, GU L 60 del 4.3.2015, pag. 68.
 
 17. preparazioni di carni
 
@@ -1400,7 +1401,9 @@ Fonte
 valido dal
 
 1. Certificato 3(D) per la spedizione / il transito di alimenti greggi
-per animali da compagnia destinati alla vendita diretta o di sottoprodotti di origine animale per l’alimentazione di animali da pelliccia secondo l’allegato XV del regolamento (UE)
+per animali da compagnia destinati alla vendita diretta o di
+sottoprodotti di origine animale per l’alimentazione di animali da
+pelliccia secondo l’allegato XV del regolamento (UE)
 n. 142/201123.
 
 4.3.2011
@@ -1497,54 +1500,19 @@ b.
 
 le seguenti derrate alimentari, ad eccezione delle derrate alimentari di cui al
 numero II e dell’importazione di cui al numero III lettera d:
+
 Voce di tariffa
 
 Designazione
 
 Campo d’applicazione
 
-1.
-
-ex capitolo 2
+1. ex capitolo 2
 
 Carni e frattaglie commestibili
 
-2.
-3.
-
-0401–0406
-0504 00
-
-4.
-
-1501 00
-
-5.
-
-1502 00
-
-6.
-
-1503 00
-
-7.
-
-1506 00
-
-8.
-
-1601 00
-
-9.
-
-1602
-
-10.
-11.
-
-1702 11 00
-1702 19 00
-ex 1901
+2. 0401–0406
+3. 0504 00
 
 Latte e derivati del latte
 Budella, vesciche e stomaci di
@@ -1572,14 +1540,19 @@ cosce di rane
 Tutti
 Tutti
 
-12.
+4. 1501 00
+5. 1502 00
+6. 1503 00
+7. 1506 00
+8. 1601 00
 
-ex 1902
+9. 1602
+10. 1702 11 00
+1702 19 00
+11. ex 1901
+12. ex 1902
 
 24
-
-Introdotto dal n. II dell’O del DFI dell’8 apr. 2009 (RU 2009 1619). Aggiornato dal n. I
-dell’O dell’USAV del 26 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2129).
 
 Estratti di malto e preparazioni
 alimentari di farine, semole, semolini,
@@ -1603,6 +1576,9 @@ Soltanto preparazioni
 contenenti carne, latte o
 derivati del latte
 
+Introdotto dal n. II dell’O del DFI dell’8 apr. 2009 (RU 2009 1619). Aggiornato dal n. I
+dell’O dell’USAV del 26 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2129).
+
 23
 
 916.443.106
@@ -1615,31 +1591,19 @@ Designazione
 
 Campo d’applicazione
 
-13.
-
-ex 1905 90
+13. ex 1905 90
 
 Pane, torte, biscotti e altri prodotti
 della panetteria
 
-14.
-
-ex 2004,
+14. ex 2004,
 ex 2005
-
-15.
-
-ex 2103
 
 Ortaggi o legumi, a meno che siano
 preparati o conservati nell’aceto o
 nell’acido acetico
 Salse e preparazioni per salse
 
-16.
-
-ex 2104
-
 Soltanto preparazioni
 contenenti carne, latte o
 derivati del latte
@@ -1653,13 +1617,11 @@ Soltanto preparazioni
 contenenti carne, latte o
 derivati del latte
 
-17.
+15. ex 2103
+16. ex 2104
 
-ex 2105 00
-
-18.
-
-ex 2106
+17. ex 2105 00
+18. ex 2106
 
 Zuppe, minestre e brodi come pure
 preparazioni per zuppe, minestre e
@@ -1768,8 +1730,8 @@ base di pesce.
 ad eccezione delle
 Isole Faeröer e
 dell’Islanda
-c. Derrate alimentari non elencate al
 Isole Faeröer,
+c. Derrate alimentari non elencate al
 numero I, II o III lettere a e b,
 Groenlandia,
 come uova e miele.
