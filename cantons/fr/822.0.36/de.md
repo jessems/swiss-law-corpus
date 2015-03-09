@@ -1,23 +1,23 @@
 ---
 jurisdiction: "FR"
 number: "822.0.36"
-title: "Verordnung über die provisorischen Tarife der Spitäler und Geburtshäuser"
+title: "Verordnung über die provisorischen Tarife 2015 des freiburger spitals"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/31547/de"
+version: "2015-03-10"
+source: "https://www.lexfind.ch/tolv/31549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6496"
 format: "pdf"
 ---
 
 822.0.36
 Verordnung
-vom 14. Februar 2012
+vom 10. März 2015
 
-über die provisorischen Tarife der Spitäler und
-Geburtshäuser
+über die provisorischen Tarife 2015 des freiburger spitals
+
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz
-Krankenversicherung (KVG);
+Krankenversicherung;
 
 vom
 
@@ -32,139 +32,42 @@ März
 die
 
 in Erwägung:
-Am 1. Januar 2012 ist die neue Spitalfinanzierung in Kraft getreten.
-Gemäss Artikel 49 Abs. 1 KVG werden stationäre Behandlungen mit
-Pauschalen entlöhnt, die zwischen den Leistungserbringern und den
-Krankenversicherern ausgehandelt werden. Im Allgemeinen handelt es sich
-dabei um leistungsbezogene Fallpauschalen, die auf schweizweit
-einheitlichen
-Tarifstrukturen
-beruhen.
-Folglich
-müssen
-die
-Spitaleinrichtungen ab dem 1. Januar 2012 akutsomatische
-Spitalaufenthalte auf Grundlage der SwissDRG (Swiss Diagnosis Related
-Groups) verrechnen. Im Kanton Freiburg tritt dieses System in den
-öffentlichen Spitälern an die Stelle eines Mischsystems aus
-leistungsgebundenen Fallpauschalen entsprechend dem beim Spitalaustritt
-von der Patientin oder vom Patienten beanspruchten Fachbereich und aus
-Tagespauschalen; in den Privatkliniken ersetzt es ein System aus
-leistungsgebundenen Fallpauschalen entsprechend dem beim Spitalaustritt
-beanspruchten Fachbereich.
-In den Bereichen Psychiatrie, Rehabilitation und Palliativpflege bleiben die
-kantonalen Vergütungssysteme mangels spezifischer und schweizweit
-einheitlicher Tarifstruktur grundsätzlich unverändert. Im Kanton Freiburg
-beruhen diese Vergütungssysteme also auf Tagespauschalen.
-Leistungserbringer und Krankenversicherer haben im Verlaufe des Jahres
-2011 Verhandlungen zur Festlegung der neuen Pauschalen 2012 geführt.
-Erste Verhandlungen konnten Ende Dezember 2011 erfolgreich zu Ende
-geführt werden, andere gar nicht.
-Angesichts dieser Situation und aufgrund des Verfahrens wird es dem
-Staatsrat nicht möglich sein, alle Tarife vor Ende des ersten Semesters 2012
-zu genehmigen oder festzulegen. Darüber hinaus ist es aufgrund der neuen
-1
-
-Spitäler und Geburtshäuser, provisorische Tarife – V
-
-822.0.36
-
-Spitalfinanzierung nicht möglich, die Tarife 2011 zu verlängern, bis die
-neuen Tarife genehmigt oder festgelegt worden sind, wenn die
-Verhandlungen zu keinem Ergebnis geführt haben.
-Damit keine Gesetzeslücke entsteht und die Spitaleinrichtungen nicht in
-einen Liquiditätsengpass geraten, bis sie die definitiven Tarife verrechnen
-können, legt der Staatsrat für die Dauer des Genehmigungsverfahrens oder
-der Tariffestsetzung gemäss Artikel 47 KVG provisorische Tarife fest.
-Diese Tarife verfolgen ein einziges Ziel, nämlich zu verhindern, dass die
-Spitaleinrichtungen in einen schweren Liquiditätsengpass geraten, bis die
-definitiven Tarife bekannt sind. Sie wirken sich nicht auf das
-Genehmigungsverfahren oder die Festsetzung der definitiven Tarife 2012
-aus. Aus der untenstehenden Darstellung der provisorischen Tarife in drei
-Kolonnen nach Krankenversicherungsgruppen kann folglich nicht
-abgeleitet werden, dass der Kanton für eine gleiche Leistung eines
-einzelnen Leistungserbringers unterschiedliche Tarife nach Krankenkassen
-befürwortet.
-Die
-Darstellung
-widerspiegelt
-lediglich
-die
-Tarifverhandlungen,
-die
-drei
-Versicherungsgruppen
-mit
-den
-Leistungserbringern geführt haben.
-Weil diese Tarife vorübergehender Natur sind, wurde die
-Preisüberwachung nicht angehört, das wird jedoch im Rahmen des üblichen
-Genehmigungsverfahrens oder des Verfahrens zur Festsetzung der
-definitiven Tarife nachgeholt.
-Die Vertragsparteien hingegen wurden aufgefordert, ihre grundsätzliche
-Haltung zu den provisorischen Tarifen darzulegen.
+Die Parteien konnten sich für 2015 nicht auf alle Tarife einigen. Da die
+Verhandlungen gescheitert sind, werden die Baserate für Patientinnen und
+Patienten, die bei den von tarifsuisse AG vertretenen Krankenversicherern
+versichert sind, und die Tagespauschale für die kardiovaskuläre
+Rehabilitation für Patientinnen und Patienten, die bei den von der
+Einkaufsgemeinschaft HSK (Helsana, Sanitas, KPT) vertretenen
+Krankenversicherern versichert sind, vom Staatsrat festgesetzt.
+Für die Zeit bis zur Festlegung der definitiven Tarife legt der Staatsrat
+provisorische Tarife fest, damit die Leistungserbringer ihre Leistungen in
+Rechnung stellen können.
+Die provisorischen Tarife haben keinerlei Folgen und wirken sich nicht auf
+das Genehmigungsverfahren und die Festsetzung der definitiven Tarife aus.
 Sollten sich die provisorischen Tarife von den definitiven unterscheiden, so
-bleiben Kompensationszahlungen zwischen den Leistungserbringern und
-den Krankenversicherern oder dem Staat vorbehalten.
-Weil die neue Spitalfinanzierung am 1. Januar 2012 in Kraft getreten ist,
-muss diese Verordnung rückwirkend auf dasselbe Datum in Kraft gesetzt
-werden.
+bleiben Ausgleichszahlungen zwischen den Leistungserbringern und den
+Krankenversicherern, oder dem Staat, vorbehalten.
 Auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 Art. 1
-…
-Art. 2
-…
-2
+1 Die provisorische Baserate für akutsomatische Spitalaufenthalte beträgt
+für die von der tarifsuisse AG vertretenen Krankenversicherer für das Jahr
+2015 9950 Franken.
+2 Die Tagespauschale für die kardiovaskuläre Rehabilitation beträgt für das
+Jahr 2015 für die von der Einkaufsgemeinschaft HSK vertretenen
+Krankenversicherer 636 Franken.
+1
 
 822.0.36
-
-Spitäler und Geburtshäuser, provisorische Tarife – V
+Art. 2
+1 Diese Tarife ersetzen die vom Staatsrat per Verordnung vom 17. Februar
+2014 festgesetzten provisorischen Tarife.
+2 Entspricht der definitive Tarif nicht dem provisorischen, so führen die
+betroffenen Parteien und der Staat die entsprechenden Ausgleichszahlungen
+aus.
 
 Art. 3
-Die provisorischen Tarife für psychiatrische Spitalaufenthalte sind
-Tagespauschalen und werden wie folgt festgesetzt:
-tarifsuisse
+Diese Verordnung tritt sofort in Kraft.
 
-Helsana,
-Sanitas, KPT
-
-Andere
-Versicherer
-
-Fr.
-
-Fr.
-
-Fr.
-
-Tagespauschale für die
-ersten 180 Spitaltage
-
-703.80
-
-703.80
-
-703.80
-
-Tagespauschale ab dem
-181. Spitaltag
-
-483.–
-
-483.–
-
-483.–
-
-Aufenthaltsdauer (in Tagen) = Austrittsdatum – Eintrittsdatum + 1.
-Urlaube von bis zu 2 Tagen werden bei der Aufenthaltsdauer mitgezählt.
-Art. 4
-Diese Verordnung kann innert 30 Tagen nach der Veröffentlichung mit
-Beschwerde beim Bundesverwaltungsgericht angefochten werden.
-Allfällige Beschwerden haben keine aufschiebende Wirkung.
-Art. 5
-Diese Verordnung wird rückwirkend auf den 1. Januar 2012 in Kraft
-gesetzt.
-
-3
+2
