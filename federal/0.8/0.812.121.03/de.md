@@ -4,8 +4,8 @@ sr: "0.812.121.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/76"
 title: "Übereinkommen vom 20. Dezember 1988 der Vereinten Nationen gegen den unerlaubten Verkehr mit Betäubungsmitteln und psychotropen Stoffen (mit Anlage)"
 lang: "de"
-version: "2012-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/76/20120405/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-76-20120405-de-pdf-a.pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/76/20150311/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-76-20150311-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 16. März 20052
 Schweizerische Ratifikationsurkunde hinterlegt am 14. September 2005
 In Kraft getreten für die Schweiz am 13. Dezember 2005
 
-(Stand am 5. April 2012)
+(Stand am 11. März 2015)
 
 Die Vertragsparteien dieses Übereinkommens,
 tief besorgt über Ausmass und Zunahme der unerlaubten Gewinnung von Betäubungsmitteln und psychotropen Stoffen, der unerlaubten Nachfrage nach solchen
@@ -97,7 +97,8 @@ SR 0.812.121.01
 SR 0.812.121
 SR 0.812.121.02
 
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
 
 Art. 1
 
@@ -242,7 +243,8 @@ innerstaatlichen Gesetzgebung.
 
 4
 
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
 
 0.812.121.03
 
@@ -340,7 +342,8 @@ b)
 Die Vertragsparteien können vorsehen, dass sich der Täter neben der Verurteilung oder Bestrafung wegen einer in Übereinstimmung mit Absatz 1 umschriebenen Straftat Massnahmen wie zur Behandlung, Aufklärung und Erziehung, Nachsorge, Rehabilitation oder sozialen Wiedereingliederung
 unterziehen muss.
 
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
 
 0.812.121.03
 
@@ -407,7 +410,6 @@ zuständigen Behörden die Schwere der in Absatz 1 aufgeführten Straftaten sowi
 in Absatz 5 aufgeführten Umstände berücksichtigen, wenn sie die Möglichkeit der
 vorzeitigen oder bedingten Entlassung von Personen, die wegen solcher Straftaten
 verurteilt sind, in Erwägung ziehen.
-
 7
 
 0.812.121.03
@@ -459,7 +461,8 @@ iii) wenn die Straftat zu den in Übereinstimmung mit Artikel 3 Absatz 1
 Buchstabe c Ziffer iv umschriebenen Straftaten gehört und ausserhalb
 ihres Hoheitsgebiets in der Absicht begangen wird, eine in Überein-
 
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
 
 0.812.121.03
 
@@ -513,7 +516,6 @@ Bankgeheimnis ablehnen, diesen Bestimmungen Geltung zu verschaffen.
 Vertragspartei gestellt wird, die über eine in Übereinstimmung mit Artikel 3
 Absatz 1 umschriebene Straftat Gerichtsbarkeit hat, wird die Vertragspartei,
 in deren Hoheitsgebiet sich die in Absatz 1 genannten Erträge, Vermögensgegenstände, Tatwerkzeuge oder anderen Sachen befinden:
-
 9
 
 0.812.121.03
@@ -540,11 +542,8 @@ Buchstabe a gestellten Ersuchens – aufgrund einer Entscheidung der ersuchten V
 
 c)
 
-Die unter den Buchstaben a und b vorgesehenen Entscheidungen oder
-Massnahmen werden von der ersuchten Vertragspartei nach Massgabe und
-vorbehaltlich ihres innerstaatlichen Rechts und ihrer Verfahrensregeln oder
-der zwei- oder mehrseitigen Verträge, Abkommen oder sonstigen Vereinbarungen getroffen, an die sie gegebenenfalls in Bezug auf die ersuchende
-Vertragspartei gebunden ist.
+Die unter den Buchstaben a und b vorgesehenen Entscheidungen oder Massnahmen werden von der ersuchten Vertragspartei nach Massgabe und vorbehaltlich ihres innerstaatlichen Rechts und ihrer Verfahrensregeln oder der
+zwei- oder mehrseitigen Verträge, Abkommen oder sonstigen Vereinbarungen getroffen, an die sie gegebenenfalls in Bezug auf die ersuchende Vertragspartei gebunden ist.
 
 d)
 
@@ -568,7 +567,8 @@ Jede Vertragspartei übermittelt dem Generalsekretär den Wortlaut ihrer Gesetze
 sowie den Wortlaut jeder späteren Änderung dieser Gesetze und sonstigen
 Vorschriften.
 
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
 
 0.812.121.03
 
@@ -616,18 +616,18 @@ werden.
 
 (7) Jede Vertragspartei kann in Erwägung ziehen, die Umkehr der Beweislast im
 Hinblick auf den rechtmässigen Ursprung mutmasslicher Erträge oder anderer
-einziehbarer Vermögensgegenstände vorzuschreiben, soweit eine solche Massnahme
 11
 
 0.812.121.03
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
+einziehbarer Vermögensgegenstände vorzuschreiben, soweit eine solche Massnahme
 mit den Grundsätzen ihres innerstaatlichen Rechts und der Art der Gerichts- und
 anderen Verfahren vereinbar ist.
 (8) Dieser Artikel darf nicht so ausgelegt werden, als stehe er den Rechten gutgläubiger Dritter entgegen.
-(9) Dieser Artikel lässt den Grundsatz unberührt, dass die darin bezeichneten
-Massnahmen in Übereinstimmung mit dem innerstaatlichen Recht einer Vertragspartei und vorbehaltlich dieses Rechts festgelegt und durchgeführt werden.
+(9) Dieser Artikel lässt den Grundsatz unberührt, dass die darin bezeichneten Massnahmen in Übereinstimmung mit dem innerstaatlichen Recht einer Vertragspartei
+und vorbehaltlich dieses Rechts festgelegt und durchgeführt werden.
 Art. 6
 
 Auslieferung
@@ -657,13 +657,14 @@ betroffenen Person aus einem dieser Gründe erschwert werden könnte.
 und die diesbezüglichen Beweiserfordernisse für Straftaten zu vereinfachen, auf die
 dieser Artikel Anwendung findet.
 (8) Vorbehaltlich ihres innerstaatlichen Rechts und ihrer Auslieferungsverträge kann
-die ersuchte Vertragspartei, wenn sie festgestellt hat, dass die Umstände dies rechtfertigen und Eile geboten ist, auf Verlangen der ersuchenden Vertragspartei eine
-12
+die ersuchte Vertragspartei, wenn sie festgestellt hat, dass die Umstände dies recht12
 
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
 
 0.812.121.03
 
+fertigen und Eile geboten ist, auf Verlangen der ersuchenden Vertragspartei eine
 Person, um deren Auslieferung ersucht wird und die sich in ihrem Hoheitsgebiet
 befindet, in Haft nehmen oder andere geeignete Massnahmen treffen, um deren
 Anwesenheit bei dem Auslieferungsverfahren sicherzustellen.
@@ -714,6 +715,12 @@ c)
 
 Durchsuchung und Beschlagnahme;
 
+13
+
+0.812.121.03
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
 d)
 
 Untersuchung von Gegenständen und Inaugenscheinnahme von Örtlichkeiten;
@@ -721,11 +728,6 @@ Untersuchung von Gegenständen und Inaugenscheinnahme von Örtlichkeiten;
 e)
 
 Überlassung von Informationen und Beweismitteln;
-13
-
-0.812.121.03
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 f)
 
@@ -764,22 +766,22 @@ Sprachen werden dem Generalsekretär notifiziert. In dringenden Fällen und wenn
 Vertragsparteien dies vereinbaren, können Ersuchen mündlich gestellt werden; sie
 müssen jedoch umgehend schriftlich bestätigt werden.
 (10) Ein Rechtshilfeersuchen enthält folgende Angaben:
+a)
 
 14
 
-a)
-
 die Bezeichnung der Behörde, von der das Ersuchen ausgeht;
+
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
+
+0.812.121.03
 
 b)
 
 Gegenstand und Art der Ermittlung, der Strafverfolgung oder des Gerichtsverfahrens, auf die sich das Ersuchen bezieht, sowie Namen und Aufgaben
 der Behörde, welche die Ermittlung, die Strafverfolgung oder das Verfahren
 durchführt;
-
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
-
-0.812.121.03
 
 c)
 
@@ -829,7 +831,12 @@ c)
 wenn es den Behörden der ersuchten Vertragspartei nach ihrem innerstaatlichen Recht untersagt wäre, die Massnahme, um die ersucht wurde, in Bezug
 auf eine vergleichbare Straftat zu ergreifen, die Gegenstand von Ermittlungen, Strafverfolgungen oder Gerichtsverfahren unter ihrer eigenen Gerichtsbarkeit wäre;
 
+15
+
+0.812.121.03
 d)
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 wenn das Rechtshilferecht der ersuchten Vertragspartei es nicht zuliesse, dem
 Ersuchen stattzugeben.
@@ -837,13 +844,7 @@ Ersuchen stattzugeben.
 (16) Die Verweigerung der Rechtshilfe ist zu begründen.
 (17) Die Rechtshilfe kann von der ersuchten Vertragspartei mit der Begründung
 aufgeschoben werden, dass sie laufende Ermittlungen, Strafverfolgungen oder
-Gerichtsverfahren beeinträchtigt. In diesem Fall konsultiert die ersuchte Vertrags15
-
-0.812.121.03
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-partei die ersuchende Vertragspartei, um festzustellen, ob die Rechtshilfe unter den
+Gerichtsverfahren beeinträchtigt. In diesem Fall konsultiert die ersuchte Vertragspartei die ersuchende Vertragspartei, um festzustellen, ob die Rechtshilfe unter den
 von der ersuchten Vertragspartei als notwendig erachteten Bedingungen noch geleistet werden kann.
 (18) Ein Zeuge, ein Sachverständiger oder ein anderer, der bereit ist, im Hoheitsgebiet der ersuchenden Vertragspartei in einem Verfahren auszusagen oder bei
 Ermittlungen, Strafverfolgungsmassnahmen oder Gerichtsverfahren mitzuwirken,
@@ -879,20 +880,21 @@ Andere Formen der Zusammenarbeit und Ausbildung
 (1) Die Vertragsparteien arbeiten im Einklang mit ihrer jeweiligen innerstaatlichen
 Rechts- und Verwaltungsordnung eng zusammen mit dem Ziel, die Wirksamkeit der
 Massnahmen der Strafrechtspflege zur Bekämpfung der in Übereinstimmung mit
-Artikel 3 Absatz 1 umschriebenen Straftaten zu verstärken. Auf der Grundlage zweioder mehrseitiger Abkommen oder sonstiger Vereinbarungen werden sie insbesondere:
-a)
+Artikel 3 Absatz 1 umschriebenen Straftaten zu verstärken. Auf der Grundlage zwei16
 
-16
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
+
+0.812.121.03
+
+oder mehrseitiger Abkommen oder sonstiger Vereinbarungen werden sie insbesondere:
+a)
 
 Nachrichtenverbindungen zwischen ihren zuständigen Stellen und Ämtern
 einrichten und unterhalten, um den sicheren und raschen Informationsaustausch über alle Erscheinungsformen der in Übereinstimmung mit Artikel 3
 Absatz 1 umschriebenen Straftaten einschliesslich – wenn die betreffenden
-
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
-
-0.812.121.03
-
 Vertragsparteien dies für zweckmässig erachten – der Verbindungen zu anderen Straftaten zu erleichtern;
+
 b)
 
 bei folgenden Ermittlungen in Bezug auf die in Übereinstimmung mit Artikel 3 Absatz 1 umschriebenen Straftaten internationaler Art zusammenarbeiten:
@@ -929,6 +931,12 @@ a)
 Methoden zur Aufdeckung und Bekämpfung der in Übereinstimmung mit
 Artikel 3 Absatz 1 umschriebenen Straftaten;
 
+17
+
+0.812.121.03
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
 b)
 
 benutzte Wege und Techniken der Personen, die der Mitwirkung an den in
@@ -942,16 +950,11 @@ Stoffen und in Tabelle I und Tabelle II aufgeführten Stoffen;
 d)
 
 Aufdeckung und Überwachung der Bewegung von Erträgen und Vermögensgegenständen, die aus der Begehung der in Übereinstimmung mit Artikel
-17
-
-0.812.121.03
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
 3 Absatz 1 umschriebenen Straftaten stammen, sowie der Betäubungsmittel,
 der psychotropen Stoffe und der in Tabelle I und Tabelle II aufgeführten
 Stoffe sowie der bei der Begehung dieser Straftaten verwendeten oder dazu
 bestimmten Tatwerkzeuge;
+
 e)
 
 Methoden zur Übertragung, Verheimlichung oder Verschleierung dieser Erträge, Vermögensgegenstände und Tatwerkzeuge;
@@ -990,7 +993,15 @@ Infrastruktur auszubauen und zu verstärken.
 Vereinbarungen schliessen, um die Wirksamkeit der internationalen Zusammenarbeit
 nach diesem Artikel zu verstärken, und in dieser Hinsicht finanzielle Vereinbarungen
 in Betracht ziehen.
+
+18
+
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
+
 Art. 11
+
+0.812.121.03
 
 Kontrollierte Lieferung
 
@@ -1002,12 +1013,6 @@ die an den in Übereinstimmung mit Artikel 3 Absatz 1 umschriebenen Straftaten
 beteiligt sind und gerichtlich gegen sie vorzugehen.
 (2) Entscheidungen über die Anwendung der kontrollierten Lieferung werden von
 Fall zu Fall getroffen und können, falls erforderlich, finanzielle Vereinbarungen und
-18
-
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
-
-0.812.121.03
-
 Absprachen im Hinblick auf die Ausübung der Gerichtsbarkeit durch die betreffenden
 Vertragsparteien in Betracht ziehen.
 (3) Unerlaubte Sendungen, deren kontrollierte Lieferung vereinbart wird, können mit
@@ -1038,7 +1043,12 @@ a)
 dass der Stoff häufig bei der unerlaubten Herstellung eines Betäubungsmittels
 oder eines psychotropen Stoffes verwendet wird;
 
+19
+
+0.812.121.03
 b)
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 dass Ausmass und Umfang der unerlaubten Herstellung eines Betäubungsmittels oder eines psychotropen Stoffes ernste volksgesundheitliche oder soziale Probleme aufwirft, die ein internationales Vorgehen rechtfertigen, so
 leitet es der Kommission eine Bewertung des Stoffes zu, wobei es auf die zu
@@ -1047,13 +1057,7 @@ wären.
 
 (5) Die Kommission kann unter Berücksichtigung der von den Vertragsparteien
 vorgelegten Stellungnahmen und der Empfehlungen des Organs, dessen Bewertung in
-wissenschaftlicher Hinsicht entscheidend ist, sowie unter gebührender Berücksich19
-
-0.812.121.03
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-tigung aller anderen einschlägigen Umstände mit Zweidrittelmehrheit ihrer Mitglieder beschliessen, einen Stoff in Tabelle I oder Tabelle II aufzunehmen.
+wissenschaftlicher Hinsicht entscheidend ist, sowie unter gebührender Berücksichtigung aller anderen einschlägigen Umstände mit Zweidrittelmehrheit ihrer Mitglieder beschliessen, einen Stoff in Tabelle I oder Tabelle II aufzunehmen.
 (6) Jeden Beschluss der Kommission aufgrund dieses Artikels teilt der Generalsekretär allen Staaten und sonstigen Rechtsträgern, die Vertragsparteien dieses Übereinkommens sind oder zu werden berechtigt sind, und dem Organ mit. Der Beschluss
 tritt für jede Vertragspartei 180 Tage nach dem Datum dieser Mitteilung uneingeschränkt in Kraft.
 (7) a) Die von der Kommission aufgrund dieses Artikels gefassten Beschlüsse
@@ -1078,33 +1082,34 @@ Hoheitsgebiet die Herstellung und Verteilung der Stoffe in Tabelle I und
 Tabelle II zu überwachen.
 b)
 
+20
+
 Zu diesem Zweck können die Vertragsparteien:
 i) alle Personen und Unternehmen kontrollieren, die mit der Herstellung
 oder Verteilung dieser Stoffe befasst sind;
 ii) im Weg der Genehmigungspflicht die Betriebe und Räumlichkeiten
 kontrollieren, in denen die Herstellung oder Verteilung erfolgen kann;
+
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
+
+0.812.121.03
+
 iii) vorschreiben, dass die Inhaber einer Genehmigung eine Erlaubnis für die
 Durchführung der genannten Tätigkeiten erwirken;
 iv) verhindern, dass sich im Besitz von Herstellern und Verteilern Mengen
 dieser Stoffe ansammeln, welche die für den normalen Geschäftsgang
 und die unter Berücksichtigung der herrschenden Marktlage benötigten
 Mengen übersteigen.
-
 (9) Jede Vertragspartei trifft in Bezug auf die in Tabelle I und Tabelle II aufgeführten
 Stoffe folgende Massnahmen:
 a)
 
-20
-
 Sie errichtet und unterhält ein System zur Überwachung des internationalen
 Handels mit den in Tabelle I und Tabelle II aufgeführten Stoffen, um die
 Aufdeckung verdächtiger Geschäfte zu erleichtern. Diese Überwachungssysteme werden in enger Zusammenarbeit mit Herstellern, Importeuren,
-
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
-
-0.812.121.03
-
 Exporteuren, Grosshändlern und Einzelhändlern angewandt, welche die zuständigen Behörden über verdächtige Aufträge und Geschäfte unterrichten;
+
 b)
 
 sie sorgt für die Beschlagnahme jedes in Tabelle I oder Tabelle II aufgeführten Stoffes, wenn ausreichende Beweise vorliegen, dass der Stoff für die
@@ -1140,25 +1145,28 @@ Behörden folgende Angaben an die zuständigen Behörden des Einfuhrlandes
 weitergegeben werden:
 i) der Name und die Anschrift des Exporteurs und Importeurs und, soweit
 bekannt, des Empfängers;
-ii) die Bezeichnung des in Tabelle I aufgeführten Stoffes;
-iii) die Menge des auszuführenden Stoffes;
-iv) der vermutliche Ort der Einfuhr und das voraussichtliche Versanddatum;
-v) alle sonstigen Angaben, die von den Vertragsparteien untereinander
-vereinbart worden sind.
+21
+
+0.812.121.03
+ii)
+iii)
+iv)
+v)
 b)
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+die Bezeichnung des in Tabelle I aufgeführten Stoffes;
+die Menge des auszuführenden Stoffes;
+der vermutliche Ort der Einfuhr und das voraussichtliche Versanddatum;
+alle sonstigen Angaben, die von den Vertragsparteien untereinander
+vereinbart worden sind.
 
 Eine Vertragspartei kann strengere oder schärfere als in diesem Absatz vorgesehene Kontrollmassnahmen treffen, soweit dies nach ihrer Ansicht wünschenswert oder notwendig ist.
 
 (11) Übermittelt eine Vertragspartei einer anderen Vertragspartei Angaben nach den
 Absätzen 9 und 10, so kann die Vertragspartei, welche die Angaben macht, von der
 Vertragspartei, die sie erhält, verlangen, dass sie alle Handels-, Geschäfts-, Wirtschafts- oder Berufsgeheimnisse oder Vertriebsverfahren vertraulich behandelt.
-
-21
-
-0.812.121.03
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
 (12) Jede Vertragspartei reicht dem Organ jährlich in der von ihm vorgesehenen
 Form und Weise und auf den von ihm zur Verfügung gestellten Formblättern folgende
 Angaben ein:
@@ -1198,23 +1206,24 @@ Nachfrage nach Betäubungsmitteln und psychotropen Stoffen
 
 (1) Die von den Vertragsparteien aufgrund dieses Übereinkommens getroffenen
 Massnahmen dürfen nicht weniger streng sein als die für die Ausmerzung des unerlaubten Anbaus von Pflanzen, welche Betäubungsmittel und psychotrope Stoffe
+22
+
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
+
+0.812.121.03
+
 enthalten, und für die Beseitigung der unerlaubten Nachfrage nach Betäubungsmitteln
 und psychotropen Stoffen geltenden Bestimmungen des Übereinkommens von 1961,
 des Übereinkommens von 1961 in seiner geänderten Fassung und des Übereinkommens von 1971.
 (2) Jede Vertragspartei trifft geeignete Massnahmen, um in ihrem Hoheitsgebiet den
-unerlaubten Anbau von Pflanzen zu verhindern, die Betäubungsmittel oder psychotrope Stoffe enthalten, wie etwa Opiummohn, Cocastrauch und Cannabispflanze,
-und um solche in ihrem Hoheitsgebiet unerlaubt angebauten Pflanzen zu vernichten.
-Bei diesen Massnahmen sind die grundlegenden Menschenrechte zu achten und die
+unerlaubten Anbau von Pflanzen zu verhindern, die Betäubungsmittel oder psychotrope Stoffe enthalten, wie etwa Opiummohn, Cocastrauch und Cannabispflanze, und
+um solche in ihrem Hoheitsgebiet unerlaubt angebauten Pflanzen zu vernichten. Bei
+diesen Massnahmen sind die grundlegenden Menschenrechte zu achten und die
 traditionellen, erlaubten Verwendungen, sofern diese historisch belegt sind, sowie der
 Umweltschutz gebührend zu berücksichtigen.
 (3) a) Die Vertragsparteien können zusammenarbeiten, um die Wirksamkeit der
 Massnahmen zur Ausmerzung des unerlaubten Anbaus zu verstärken. Diese
-22
-
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
-
-0.812.121.03
-
 Zusammenarbeit kann unter anderem gegebenenfalls aus der Unterstützung
 einer integrierten ländlichen Erschliessung bestehen, die zu einem wirtschaftlich rentablen Ersatz für den unerlaubten Anbau führt. Vor Durchführung solcher ländlicher Erschliessungsprogramme sollen Faktoren wie
 Marktzugang, Verfügbarkeit von Ressourcen und die herrschenden sozioökonomischen Verhältnisse berücksichtigt werden. Die Vertragsparteien
@@ -1243,7 +1252,13 @@ Verringerung der unerlaubten Nachfrage nach Betäubungsmitteln und psychotropen
 Stoffen zum Ziel haben.
 (5) Die Vertragsparteien können auch die notwendigen Massnahmen treffen, um die
 beschlagnahmten oder eingezogenen Betäubungsmittel, psychotropen Stoffe und in
-Tabelle I und Tabelle II aufgeführten Stoffe umgehend zu vernichten oder rechtmässig zu verwerten und um ordnungsgemäss bestätigte notwendige Mengen solcher
+Tabelle I und Tabelle II aufgeführten Stoffe umgehend zu vernichten oder rechtmäs23
+
+0.812.121.03
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+sig zu verwerten und um ordnungsgemäss bestätigte notwendige Mengen solcher
 Stoffe als Beweismittel zuzulassen.
 Art. 15
 
@@ -1258,12 +1273,6 @@ gewerblichen Beförderungsunternehmern umfassen.
 zweckdienliche Vorsichtsmassnahmen zu treffen, um zu verhindern, dass ihre Beförderungsmittel für die Begehung von in Übereinstimmung mit Artikel 3 Absatz 1
 umschriebenen Straftaten benutzt werden. Diese Vorsichtsmassnahmen können
 folgendes umfassen:
-23
-
-0.812.121.03
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
 a)
 
 wenn sich der Hauptgeschäftssitz des gewerblichen Beförderungsunternehmers im Hoheitsgebiet der Vertragspartei befindet:
@@ -1295,6 +1304,13 @@ Artikel 31 des Übereinkommens von 1961 in seiner geänderten Fassung und nach
 Artikel 12 des Übereinkommens von 1971 müssen die Geschäftsunterlagen wie
 Rechnungen, Ladeverzeichnisse, Zollunterlagen, Frachtbriefe und sonstige Versandpapiere die in den jeweiligen Anhängen des Übereinkommens von 1961, des
 Übereinkommens von 1961 in seiner geänderten Fassung und des Übereinkommens
+24
+
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
+
+0.812.121.03
+
 von 1971 aufgeführten Bezeichnungen der ausgeführten Betäubungsmittel und
 psychotropen Stoffe, die ausgeführte Menge und den Namen und die Anschrift des
 Exporteurs, des Importeurs und, soweit bekannt, des Empfängers enthalten.
@@ -1310,12 +1326,6 @@ Flagge führt oder keine Flagge oder Registrierungszeichen zeigt, für unerlaubt
 Verkehr benutzt wird, kann andere Vertragsparteien um Hilfe bei der Bekämpfung
 seiner Verwendung zu diesem Zweck ersuchen. Die ersuchten Vertragsparteien
 leisten diese Hilfe im Rahmen der ihnen zur Verfügung stehenden Mittel.
-24
-
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
-
-0.812.121.03
-
 (3) Eine Vertragspartei, die den begründeten Verdacht hat, dass ein Schiff, das die
 Freiheit der Schifffahrt in Übereinstimmung mit dem Völkerrecht ausübt und die
 Flagge einer anderen Vertragspartei führt oder deren Registrierungszeichen zeigt, für
@@ -1349,6 +1359,12 @@ Bezug auf die Haftung.
 (7) Für die Zwecke der Absätze 3 und 4 beantwortet eine Vertragspartei ein Ersuchen
 einer anderen Vertragspartei um Feststellung, ob ein Schiff, das ihre Flagge führt,
 hierzu berechtigt ist, sowie Ersuchen um Genehmigung nach Absatz 3 zügig. Jede
+25
+
+0.812.121.03
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
 Vertragspartei des Übereinkommens bestimmt zu dem Zeitpunkt, in dem sie Vertragspartei wird, eine oder gegebenenfalls mehrere Behörden zur Entgegennahme und
 Beantwortung dieser Ersuchen. Die Bestimmung wird allen anderen Vertragsparteien
 innerhalb eines Monats über den Generalsekretär notifiziert.
@@ -1360,13 +1376,6 @@ Wirksamkeit der Bestimmungen dieses Artikels.
 (10) Massnahmen nach Absatz 4 werden nur von Kriegsschiffen oder Militärluftfahrzeugen oder von anderen Schiffen oder Luftfahrzeugen durchgeführt, die deutlich
 als im Staatsdienst stehend gekennzeichnet und als solche erkennbar sind und die
 hierzu befugt sind.
-
-25
-
-0.812.121.03
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
 (11) Jede nach diesem Artikel getroffene Massnahme trägt der Notwendigkeit gebührend Rechnung, die Rechte und Pflichten sowie die Ausübung der Hoheitsbefugnisse der Küstenstaaten in Übereinstimmung mit dem Seevölkerrecht nicht zu
 behindern oder zu beeinträchtigen.
 Art. 18
@@ -1403,12 +1412,16 @@ Benutzung des Postwegs
 (1) Die Vertragsparteien treffen nach Massgabe ihrer Verpflichtungen aus den
 Übereinkünften des Weltpostvereins und in Übereinstimmung mit den Grundsätzen
 ihrer jeweiligen innerstaatlichen Rechtsordnung Massnahmen, um die Benutzung des
+26
+
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
+
+0.812.121.03
+
 Postwegs für den unerlaubten Verkehr zu unterbinden, und arbeiten zu diesem Zweck
 untereinander zusammen.
 (2) Die in Absatz 1 genannten Massnahmen umfassen insbesondere:
-
-26
-
 a)
 
 koordinierte Massnahmen zur Verhütung und Eindämmung der Benutzung
@@ -1426,11 +1439,7 @@ c)
 
 Gesetzgebungsmassnahmen, die den Einsatz geeigneter Mittel zur Beschaffung des für Gerichtsverfahren benötigten Beweismaterials ermöglichen.
 
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
-
 Art. 20
-
-0.812.121.03
 
 Von den Vertragsparteien einzureichende Angaben
 
@@ -1473,6 +1482,11 @@ d)
 
 trifft die Kommission in jeder ihr vom Organ nach Artikel 22 Absatz 1
 Buchstabe b zugewiesenen Angelegenheit die von ihr für zweckmässig erachteten Massnahmen;
+27
+
+0.812.121.03
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 e)
 
@@ -1494,16 +1508,11 @@ dem Übereinkommen von 1961 in seiner geänderten Fassung und dem Übereinkommen
 a)
 
 Das Organ kann, wenn es aufgrund seiner Prüfung der ihm, dem Generalsekretär oder der Kommission vorliegenden oder von Organen der Vereinten
-27
-
-0.812.121.03
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
 Nationen übermittelten Angaben Grund zu der Annahme hat, dass die Ziele
 dieses Übereinkommens in Angelegenheiten im Zusammenhang mit seiner
 Zuständigkeit nicht verwirklicht werden, eine oder mehrere Vertragsparteien
 auffordern, einschlägige Angaben einzureichen;
+
 b)
 
 hinsichtlich der Artikel 12, 13 und 16:
@@ -1530,6 +1539,13 @@ einstimmig gefasst, so ist auch die Auffassung der Minderheit darzulegen.
 Organ die Vertraulichkeit aller in seinen Besitz gelangenden Angaben.
 (6) Die Verantwortlichkeit des Organs aufgrund dieses Artikels gilt nicht für die
 Durchführung von Verträgen oder sonstigen Übereinkünften, die in Übereinstimmung mit diesem Übereinkommen zwischen Vertragsparteien geschlossen werden.
+28
+
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
+
+0.812.121.03
+
 (7) Dieser Artikel findet keine Anwendung auf die unter Artikel 32 fallenden Streitigkeiten zwischen Vertragsparteien.
 Art. 23
 
@@ -1542,13 +1558,6 @@ die sie eingereicht haben, sowie alle Bemerkungen und Empfehlungen, die das Orga
 zu machen wünscht. Das Organ erstellt die von ihm für erforderlich gehaltenen
 Zusatzberichte. Die Berichte werden dem Rat über die Kommission vorgelegt; dieser
 steht es frei, dazu Stellung zu nehmen.
-
-28
-
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
-
-0.812.121.03
-
 (2) Die Berichte des Organs werden den Vertragsparteien übermittelt und sodann
 vom Generalsekretär veröffentlicht. Die Vertragsparteien gestatten ihre unbeschränkte Verbreitung.
 Art. 24
@@ -1588,7 +1597,12 @@ für Organisationen der regionalen Wirtschaftsintegration, die für die Aushandl
 über Angelegenheiten zuständig sind, die in den Geltungsbereich dieses
 Übereinkommens fallen; Bezugnahmen in dem Übereinkommen auf Vertragsparteien, Staaten oder innerstaatliche Dienste gelten auch für diese Organisationen innerhalb der Grenzen ihrer Zuständigkeit.
 
+29
+
+0.812.121.03
 Art. 27
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Ratifikation, Annahme, Genehmigung oder Akt der förmlichen
 Bestätigung
@@ -1601,13 +1615,6 @@ Ratifikations-, Annahme- und Genehmigungsurkunden sowie die Urkunden betreffend 
 regionalen Wirtschaftsintegration den Umfang ihrer Zuständigkeit hinsichtlich der
 Angelegenheiten dar, die in den Geltungsbereich dieses Übereinkommens fallen.
 Diese Organisationen teilen dem Generalsekretär auch jede Änderung des Umfangs
-
-29
-
-0.812.121.03
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
 ihrer Zuständigkeit hinsichtlich der Angelegenheiten mit, die in den Geltungsbereich
 des Übereinkommens fallen.
 Art. 28
@@ -1637,7 +1644,15 @@ in Kraft.
 (3) Für jede nach Artikel 26 Buchstabe c bezeichnete Organisation der regionalen
 Wirtschaftsintegration, die eine Urkunde betreffend einen Akt der förmlichen Bestätigung oder eine Beitrittsurkunde hinterlegt, tritt dieses Übereinkommen am neunzigsten Tag nach dieser Hinterlegung oder zum Zeitpunkt des Inkrafttretens des
 Übereinkommens nach Absatz 1, wenn dies der spätere ist, in Kraft.
+
+30
+
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
+
 Art. 30
+
+0.812.121.03
 
 Kündigung
 
@@ -1651,13 +1666,7 @@ Art. 31
 (1) Jede Vertragspartei kann zu diesem Übereinkommen Änderungen vorschlagen.
 Der Wortlaut und die Begründung jedes Änderungsvorschlags werden von der
 betreffenden Vertragspartei dem Generalsekretär übermittelt; dieser leitet sie den
-anderen Vertragsparteien zu mit der Frage, ob sie den Änderungsvorschlag anneh30
-
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
-
-0.812.121.03
-
-men. Ist ein derart verteilter Änderungsvorschlag binnen 24 Monaten nach seiner
+anderen Vertragsparteien zu mit der Frage, ob sie den Änderungsvorschlag annehmen. Ist ein derart verteilter Änderungsvorschlag binnen 24 Monaten nach seiner
 Verteilung von keiner Vertragspartei abgelehnt worden, so gilt er als angenommen;
 die Änderung tritt für eine Vertragspartei 90 Tage nach dem Zeitpunkt in Kraft, in
 dem sie beim Generalsekretär eine Urkunde hinterlegt hat, in der sie ihre Zustimmung
@@ -1682,6 +1691,16 @@ dem Internationalen Gerichtshof zur Entscheidung zu unterbreiten.
 Wirtschaftsintegration an einer Streitigkeit beteiligt, die nicht durch die in Absatz 1
 vorgesehenen Verfahren beigelegt werden kann, so kann die Organisation durch einen
 Mitgliedstaat der Vereinten Nationen den Rat ersuchen, vom Internationalen Gerichtshof nach Artikel 65 seines Statuts ein Gutachten einzuholen, das als entscheidend betrachtet wird.
+7
+
+SR 0.120
+
+31
+
+0.812.121.03
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
 (4) Jeder Staat kann bei der Unterzeichnung oder bei der Ratifikation, Annahme oder
 Genehmigung dieses Übereinkommens oder beim Beitritt dazu und jede Organisation
 der regionalen Wirtschaftsintegration kann bei der Unterzeichnung oder bei der
@@ -1690,17 +1709,7 @@ erklären, dass sie sich durch die Absätze 2 und 3 nicht als gebunden betrachte
 anderen Vertragsparteien sind durch die Absätze 2 und 3 gegenüber einer Vertragspartei, die eine solche Erklärung abgegeben hat, nicht gebunden.
 (5) Eine Vertragspartei, die eine Erklärung nach Absatz 4 abgegeben hat, kann diese
 jederzeit durch eine Notifikation an den Generalsekretär zurücknehmen.
-
-7
-
-SR 0.120
-
-31
-
-0.812.121.03
 Art. 33
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Verbindlicher Wortlaut
 
@@ -1717,11 +1726,12 @@ Geschehen zu Wien am 20. Dezember 1988 in einer Urschrift.
 
 32
 
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
 
 0.812.121.03
-Anlage
 
+Anlage
 Tabelle I
 
 Tabelle II
@@ -1771,7 +1781,7 @@ Schwefelsäure sind ausgenommen).
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-Geltungsbereich am 5. April 20128
+Geltungsbereich am 11. März 20158
 Vertragsstaaten
 
 Ratifikation
@@ -1816,8 +1826,6 @@ Macau
 Cook-Inseln*
 Costa Rica
 Côte d’Ivoire
-Dänemark* **
-Deutschland* **
 
 14. Februar
 1992
@@ -1837,19 +1845,19 @@ Deutschland* **
 1993
 13. September 1993 B
 22. September 1993 B
-11. Oktober
 1994 B
+11. Oktober
 16. November 1992
 30. Januar
 1989
-7. Februar
 1990
+7. Februar
 11. Oktober
 1990
 15. Oktober
 1992 B
-15. Oktober
 1990
+15. Oktober
 25. Oktober
 1995
 24. Juli
@@ -1880,11 +1888,9 @@ Deutschland* **
 15. Dezember 1999
 22. Februar
 2005 B
-8. Februar
 1991
+8. Februar
 25. November 1991
-19. Dezember 1991
-30. November 1993
 
 14. Mai
 1992
@@ -1945,21 +1951,25 @@ Deutschland* **
 1991
 23. Februar
 1992
+
+Dänemark* **
+
+19. Dezember 1991
+
 18. März
-1992
-28. Februar
-1994
 
 8
 
 34
 
-AS 2006 531, 2007 4217 und 2012 2375. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+1992
 
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
+AS 2006 531, 2007 4217, 2012 2375 und 2015 941. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.812.121.03
+
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
 
 Vertragsstaaten
 
@@ -1969,6 +1979,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Deutschland* **
 Dominica
 Dominikanische Republik
 Dschibuti
@@ -2009,9 +2020,8 @@ Kambodscha
 Kamerun
 Kanada
 Kap Verde
-Kasachstan
-Katar
 
+30. November 1993
 30. Juni
 1993 B
 21. September 1993 B
@@ -2035,8 +2045,8 @@ Katar
 2006
 23. April
 1996 B
-8. Januar
 1998 B
+8. Januar
 10. April
 1990
 10. Dezember 1990 B
@@ -2080,11 +2090,9 @@ Katar
 1990
 8. Mai
 1995 B
-29. April
-1997 B
-4. Mai
-1990 B
 
+28. Februar
+1994
 28. September 1993
 20. Dezember 1993
 23. Mai
@@ -2147,17 +2155,23 @@ Katar
 23. Juni
 1996
 11. November 1990
-5. Oktober
 2005
+5. Oktober
 26. Januar
 1992
 11. November 1990
 6. August
 1995
-28. Juli
-1997
-11. November 1990
 
+Kasachstan
+
+29. April
+
+28. Juli
+
+1997 B
+
+1997
 35
 
 0.812.121.03
@@ -2172,6 +2186,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Katar
 Kenia
 Kirgisistan
 Kolumbien*
@@ -2211,12 +2226,11 @@ Mongolei
 Montenegro
 Mosambik
 Myanmar*
-Namibia
-Nepal
-Neuseeland
 
-19. Oktober
+4. Mai
+1990 B
 1992 B
+19. Oktober
 7. Oktober
 1994 B
 10. Juni
@@ -2254,13 +2268,13 @@ Neuseeland
 1992
 12. März
 1991 B
-12. Oktober
 1995 B
+12. Oktober
 11. Mai
 1993
 7. September 2000
-31. Oktober
 1995 B
+31. Oktober
 28. Februar
 1996 B
 28. Oktober
@@ -2276,24 +2290,20 @@ Neuseeland
 1990
 6. Juli
 2004 B
-15. Februar
 1995 B
+15. Februar
 23. April
 1991
 25. Juni
 2003 B
-23. Oktober
 2006 N
+23. Oktober
 8. Juni
 1998 B
 11. Juni
 1991 B
-6. März
-2009 B
-24. Juli
-1991 B
-16. Dezember 1998
 
+11. November 1990
 17. Januar
 1993
 5. Januar
@@ -2361,16 +2371,21 @@ Neuseeland
 2006
 6. September 1998
 9. September 1991
+
+Namibia
+
+6. März
+
 4. Juni
-2009
-22. Oktober
-1991
-16. März
-1999
 
 36
 
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
+2009 B
+
+2009
+
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
 
 0.812.121.03
 
@@ -2382,6 +2397,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Nauru
+Nepal
+Neuseeland
 Nicaragua
 Niederlande* **
 Aruba*
@@ -2391,6 +2409,7 @@ Sint Eustatius und Saba)*
 Sint Maarten*
 Niger
 Nigeria
+Niue
 Norwegen
 Oman
 Österreich* **
@@ -2419,13 +2438,12 @@ Simbabwe
 Singapur*
 Slowakei
 Slowenien
-Spanien**
-Sri Lanka
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrika*
 
+12. Juli
+2012 B
+24. Juli
+1991 B
+16. Dezember 1998
 4. Mai
 1990
 8. September 1993
@@ -2434,6 +2452,12 @@ Südafrika*
 10. März
 1999
 
+10. Oktober
+2012
+22. Oktober
+1991
+16. März
+1999
 11. November 1990
 7. Dezember 1993
 10. März
@@ -2447,19 +2471,21 @@ Südafrika*
 1999
 10. November 1992 B
 1. November 1989
+16. Juli
+2012 B
 14. November 1994
 15. März
 1991 B
 11. Juli
 1997
-25. Oktober
 1991
+25. Oktober
 13. Januar
 1994
 23. August
 1990
-16. Januar
 1992
+16. Januar
 7. Juni
 1996
 26. Mai
@@ -2474,8 +2500,8 @@ Südafrika*
 1993
 19. August
 2005 B
-10. Oktober
 2000 B
+10. Oktober
 20. Juni
 1996 B
 9. Januar
@@ -2498,17 +2524,6 @@ Südafrika*
 1993 N
 6. Juli
 1992 N
-13. August
-1990
-6. Juni
-1991 B
-19. April
-1995 B
-21. August
-1995 B
-17. Mai
-1994 B
-14. Dezember 1998 B
 
 10. März
 1999
@@ -2517,6 +2532,8 @@ Südafrika*
 8. Februar
 1993
 11. November 1990
+14. Oktober
+2012
 12. Februar
 1995
 13. Juni
@@ -2549,8 +2566,8 @@ Südafrika*
 18. September 1996
 8. April
 1992
-20. Oktober
 1991
+20. Oktober
 13. Dezember 2005
 11. November 1990
 27. April
@@ -2558,23 +2575,22 @@ Südafrika*
 27. Mai
 1992
 4. September 1994
-28. Oktober
 1993
+28. Oktober
 21. Januar
 1998
 1. Januar
 1993
 25. Juni
 1991
+
+Spanien**
+
+13. August
+
 11. November 1990
-4. September 1991
-18. Juli
-1995
-19. November 1995
-15. August
-1994
-14. März
-1999
+
+1990
 
 37
 
@@ -2590,6 +2606,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika*
 Sudan
 Suriname
 Swasiland
@@ -2597,6 +2618,7 @@ Syrien*
 Tadschikistan
 Tansania*
 Thailand*
+Timor-Leste
 Togo
 Tonga
 Trinidad und Tobago
@@ -2618,6 +2640,7 @@ Vereinigtes Königreich* **
 Anguilla*
 Bermudas*
 Britische Jungferninseln*
+Gibraltar*
 Guernsey*
 Insel Man*
 Jersey*
@@ -2626,8 +2649,16 @@ Montserrat*
 Turks- und Caicosinseln*
 Vietnam*
 Zentralafrikanische Republik
-Zypern*
 
+6. Juni
+1991 B
+19. April
+1995 B
+21. August
+1995 B
+17. Mai
+1994 B
+14. Dezember 1998 B
 19. November 1993
 28. Oktober
 1992
@@ -2640,6 +2671,8 @@ Zypern*
 1996
 3. Mai
 2002 B
+3. Juni
+2014 B
 1. August
 1990
 29. April
@@ -2652,8 +2685,8 @@ Zypern*
 20. September 1990
 2. April
 1996
-21. Februar
 1996 B
+21. Februar
 20. August
 1990 B
 28. August
@@ -2673,12 +2706,14 @@ Zypern*
 1990
 28. Juni
 1991
+1995
+8. Februar
 8. Februar
 1995
 8. Februar
 1995
-8. Februar
-1995
+2. Juli
+2014
 3. April
 2002
 2. Dezember 1993
@@ -2688,14 +2723,20 @@ Zypern*
 1995
 8. Februar
 1995
-8. Februar
 1995
+8. Februar
 4. November 1997 B
 15. Oktober
 2001 B
-25. Mai
-1990
 
+4. September 1991
+18. Juli
+1995
+19. November 1995
+15. August
+1994
+14. März
+1999
 17. Februar
 1994
 26. Januar
@@ -2709,6 +2750,7 @@ Zypern*
 1996
 1. August
 2002
+1. September 2014
 11. November 1990
 28. Juli
 1996
@@ -2742,6 +2784,8 @@ Zypern*
 1995
 8. Februar
 1995
+2. Juli
+2014
 3. April
 2002
 2. Dezember 1993
@@ -2757,23 +2801,35 @@ Zypern*
 1998
 13. Januar
 2002
-11. November 1990
-
-*
-**
 
 38
 
-Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
-Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen.
+Übereink.
 
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Zypern*
+
+25. Mai
 
 0.812.121.03
+
+Inkrafttreten
+
+1990
+
+11. November 1990
+
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
+der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalte und Erklärungen
 Schweiz9

@@ -4,8 +4,8 @@ sr: "0.812.121.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/76"
 title: "Convenzione del 20 dicembre 1988 delle Nazioni Unite contro il traffico illecito di stupefacenti e di sostanze psicotrope (con All.)"
 lang: "it"
-version: "2012-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/76/20120405/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-76-20120405-it-pdf-a.pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/76/20150311/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-76-20150311-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 16 marzo 20052
 Strumento di ratifica depositato dalla Svizzera il 14 settembre 2005
 Entrata in vigore per la Svizzera il 13 dicembre 2005
 
-(Stato 5 aprile 2012)
+(Stato 11 marzo 2015)
 
 Le Parti alla presente Convenzione,
 profondamente preoccupate dall’ampiezza e dall’incremento della produzione, della
@@ -45,12 +45,11 @@ desiderose di eliminare le cause profonde del problema dell’abuso di stupeface
 di sostanze psicotrope, soprattutto la richiesta illecita di tali stupefacenti e sostanze
 ed i profitti considerevoli derivanti dal traffico illecito;
 in considerazione della necessità di adottare misure per controllare alcune sostanze,
-compresi i precursori, i prodotti chimici ed i solventi che sono utilizzati nella fabbri-
-
+compresi i precursori, i prodotti chimici ed i solventi che sono utilizzati nella fabbricazione di stupefacenti e di sostanze psicotrope e la cui disponibilità ha dato luogo
+ad un incremento della fabbricazione clandestina di tali stupefacenti e sostanze;
 RU 2006 531; FF 1996 I 521
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2006 529
 
@@ -58,10 +57,8 @@ RU 2006 529
 
 0.812.121.03
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
-cazione di stupefacenti e di sostanze psicotrope e la cui disponibilità ha dato luogo
-ad un incremento della fabbricazione clandestina di tali stupefacenti e sostanze;
 risolute a migliorare la cooperazione internazionale per la repressione del traffico
 illecito via mare;
 riconoscendo che l’eliminazione del traffico illecito spetta alla responsabilità collettiva di tutti gli Stati e che un’azione coordinata è necessaria a tal fine nell’ambito
@@ -85,6 +82,7 @@ dei vari aspetti dell’insieme del problema, soprattutto di quelli che non sono
 negli strumenti internazionali esistenti nel settore degli stupefacenti e delle sostanze
 psicotrope,
 convengono quanto segue:
+
 Art. 1
 
 Definizioni
@@ -114,7 +112,7 @@ RS 0.812.121.01
 RS 0.812.121
 RS 0.812.121.02
 
-Traffico illecito di stupefacenti e di sostanze psicotrope
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
 
 0.812.121.03
 
@@ -182,7 +180,8 @@ Convenzione del 1961 così come modificata;
 
 o)
 
-per «papavero da oppio» si intende la pianta della specie Papaver somniferum L.;
+per «papavero da oppio» si intende la pianta della specie Papaver
+somniferum L.;
 
 p)
 
@@ -194,7 +193,7 @@ all’atto della trasgressione;
 
 0.812.121.03
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 q)
 
@@ -258,7 +257,7 @@ spedizione in transito, al trasporto, all’importazione o all’esportazione
 di qualsiasi stupefacente o di qualunque sostanza psicotropa in violazione delle disposizioni della Convenzione del 1961, della Convenzione
 del 1961 così come modificata o della Convenzione del 1971,
 
-Traffico illecito di stupefacenti e di sostanze psicotrope
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
 
 0.812.121.03
 
@@ -311,7 +310,7 @@ ordinamento giuridico, ciascuna Parte adotta le misure necessarie per attribuire
 
 0.812.121.03
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 natura di reato, conformemente alla propria legislazione interna, qualora l’atto sia
 stato commesso intenzionalmente, alla detenzione ed all’acquisto di stupefacenti e di
@@ -329,7 +328,7 @@ gravità quali l’imprigionamento o altre pene privative della libertà, l’im
 b)
 
 Le Parti possono prevedere che l’autore del reato sarà sottoposto a misure di
-trattamento terapeutico, di istruzione, di assistenza sanitaria post-ospedaliera, di riadattamento o di reinserimento sociale, come misure complementari alla condanna o alla sanzione penale decretata per un reato determinato in conformità con il paragrafo 1 del presente articolo.
+trattamento terapeutico, di istruzione, di assistenza sanitaria postospedaliera, di riadattamento o di reinserimento sociale, come misure complementari alla condanna o alla sanzione penale decretata per un reato determinato in conformità con il paragrafo 1 del presente articolo.
 
 c)
 
@@ -376,7 +375,7 @@ f)
 
 l’abuso o l’utilizzazione di minori;
 
-Traffico illecito di stupefacenti e di sostanze psicotrope
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
 
 0.812.121.03
 
@@ -435,7 +434,7 @@ ii)
 
 b)
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 il reato è stato commesso a bordo di una nave battente la sua bandiera o
 di un aeronave immatricolata conformemente con la sua legislazione
@@ -493,7 +492,7 @@ b)
 degli stupefacenti, sostanze psicotrope, materiali ed attrezzature o altri strumenti utilizzati o destinati ad essere utilizzati in qualunque modo per i reati
 stabiliti conformemente con il paragrafo 1 dell’articolo 3.
 
-Traffico illecito di stupefacenti e di sostanze psicotrope
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
 
 0.812.121.03
 
@@ -548,7 +547,7 @@ ii) se la richiesta è di competenza del capoverso a) ii), una copia legalmente 
 
 0.812.121.03
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 che indichino entro quali limiti si chiede che la decisione venga applicata,
 iii) se la richiesta è di competenza del capoverso b), un esposto dei fatti sui
@@ -608,7 +607,7 @@ nella stessa misura dei prodotti.
 
 10
 
-Traffico illecito di stupefacenti e di sostanze psicotrope
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
 
 0.812.121.03
 
@@ -657,7 +656,7 @@ presente articolo.
 
 0.812.121.03
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 in detenzione una persona presente sul suo territorio e di cui si richiede l’estradizione, oppure prendere nei suoi confronti ogni altra misura adeguata per assicurare
 la sua presenza durante la procedura di estradizione.
@@ -717,7 +716,7 @@ d)
 
 esaminare oggetti e visitare luoghi;
 
-Traffico illecito di stupefacenti e di sostanze psicotrope
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
 
 0.812.121.03
 
@@ -774,7 +773,7 @@ che ne è incaricata;
 
 0.812.121.03
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 c)
 
@@ -834,7 +833,7 @@ reputate necessarie dalla Parte richiesta.
 
 14
 
-Traffico illecito di stupefacenti e di sostanze psicotrope
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
 
 0.812.121.03
 
@@ -888,7 +887,7 @@ svolgimento di inchieste concernenti:
 
 0.812.121.03
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 i)
 
@@ -956,7 +955,7 @@ f)
 
 la raccolta di elementi di prova;
 
-Traffico illecito di stupefacenti e di sostanze psicotrope
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
 
 g)
 
@@ -1015,7 +1014,7 @@ illecita di stupefacenti e di sostanze psicotrope e cooperano tra di loro a ques
 
 0.812.121.03
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 2. Se una Parte o l’Organo sono in possesso di informazioni che, a loro avviso,
 necessitano che una sostanza venga iscritta nella Tabella I o nella Tabella II, esse
@@ -1066,7 +1065,7 @@ pertinenti alla Commissione, all’Organo e a tutte le Parti, invitandole a pre-
 
 18
 
-Traffico illecito di stupefacenti e di sostanze psicotrope
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
 
 0.812.121.03
 
@@ -1126,7 +1125,7 @@ di trasporto ed altri documenti di spedizione devono indicare i nomi delle
 
 0.812.121.03
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 sostanze che sono oggetto dell’importazione o dell’esportazione così come
 figurano alla Tabella I o alla Tabella II, la quantità importata o esportata,
@@ -1181,7 +1180,7 @@ né estratte con mezzi agevoli da attuare.
 
 20
 
-Traffico illecito di stupefacenti e di sostanze psicotrope
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
 
 Art. 13
 
@@ -1239,7 +1238,7 @@ governativi, e l’iniziativa privata nel campo della prevenzione, del trattamen
 
 0.812.121.03
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 terapeutico e della riabilitazione. Le Parti possono concludere accordi o intese
 bilaterali volti a sopprimere o a ridurre la domanda illecita di stupefacenti e di
@@ -1289,7 +1288,7 @@ enunciate all’articolo 31 della Convenzione del 1961, all’articolo 31 della 
 ma i documenti commerciali come fatture, note di carico, documenti doganali, di
 22
 
-Traffico illecito di stupefacenti e di sostanze psicotrope
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
 
 0.812.121.03
 
@@ -1349,7 +1348,7 @@ presentate in applicazione del paragrafo 3. Nel momento in cui diviene Parte all
 
 0.812.121.03
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 presente Convenzione ciascun Stato designa l’autorità, o, se del caso, le autorità
 abilitate a ricevere tali domande ed a rispondervi. Entro il mese successivo a tale
@@ -1407,7 +1406,7 @@ servizi postali ai fini del traffico illecito e cooperano a tal fine tra di loro
 
 24
 
-Traffico illecito di stupefacenti e di sostanze psicotrope
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
 
 0.812.121.03
 
@@ -1487,7 +1486,7 @@ Convenzione affinché essi prevedano di adottare provvedimenti in conseguenza.
 0.812.121.03
 Art. 22
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 Funzioni dell’Organo
 
@@ -1532,7 +1531,7 @@ ai sensi delle disposizioni dell’articolo 32.
 
 26
 
-Traffico illecito di stupefacenti e di sostanze psicotrope
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
 
 Art. 23
 
@@ -1595,7 +1594,7 @@ d’integrazione economica di cui al capoverso c) dell’articolo 26. Gli strume
 
 0.812.121.03
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 ratifica, di accettazione o di approvazione e gli strumenti relativi agli atti di conferma formale saranno depositati presso il Segretario generale.
 2. Nei loro strumenti di conferma formale, le organizzazioni regionali d’integrazione economica specificheranno l’ambito della loro competenza nei settori di competenza della presente Convenzione. Inoltre, queste organizzazioni informeranno il
@@ -1640,7 +1639,7 @@ notifica scritta inviata al Segretario generale.
 notifica sarà stata ricevuta dal Segretario generale.
 28
 
-Traffico illecito di stupefacenti e di sostanze psicotrope
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
 
 Art. 31
 
@@ -1694,7 +1693,7 @@ RS 0.120
 
 0.812.121.03
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 5. Ogni Parte che ha effettuato una dichiarazione in base al paragrafo 4 del presente
 articolo può in ogni tempo ritirare questa dichiarazione mediante notifica inviata al
@@ -1718,7 +1717,7 @@ Fatto a Vienna, in un esemplare originale, il venti dicembre millenovecentottant
 
 30
 
-Traffico illecito di stupefacenti e di sostanze psicotrope
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
 
 0.812.121.03
 Annesso
@@ -1768,9 +1767,9 @@ dell’acido solforico sono exclusi).
 
 0.812.121.03
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Campo d’applicazione il 5 aprile 20128
+Campo d’applicazione l’11 marzo 20158
 Stati partecipanti
 
 Ratifica
@@ -1812,10 +1811,6 @@ Camerun
 Canada
 Capo Verde
 Ceca, Repubblica
-Ciad
-Cile
-Cina*
-Hong Kong
 
 14 febbraio
 27 giugno
@@ -1851,10 +1846,6 @@ Hong Kong
 5 luglio
 8 maggio
 30 dicembre
-9 giugno
-13 marzo
-25 ottobre
-6 giugno
 
 8
 
@@ -1896,10 +1887,6 @@ Entrata in vigore
 1990
 1995 A
 1993 S
-1995 A
-1990
-1989
-1997
 
 14 maggio
 25 settembre
@@ -1935,12 +1922,8 @@ Entrata in vigore
 11 novembre
 6 agosto
 1° gennaio
-7 settembre
-11 novembre
-11 novembre
-1° luglio
 
-Completa quelli in RU 2006 531, 2007 4217 e 2012 2375.
+RU 2006 531, 2007 4217, 2012 2375 e 2015 941.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1978,14 +1961,8 @@ DFAE (www.dfae.admin.ch/trattati).
 1990
 1995
 1993
-1995
-1990
-1990
-1997
 
-0.812.121.03
-
-Traffico illecito di stupefacenti e di sostanze psicotrope
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
 
 Stati partecipanti
 
@@ -1994,12 +1971,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ciad
+Cile
+Cina*
+Hong Kong
 Macao
 Cipro*
 Colombia*
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
+Cook, Isole *
 Corea (Nord)
 Corea (Sud)
 Costa Rica
@@ -2030,20 +2012,18 @@ Giappone
 Gibuti
 Giordania
 Grecia**
-Grenada
-Guatemala
-Guinea
-Guinea-Bissau
-Guyana
-Haiti
-Honduras
 
+9 giugno
+13 marzo
+25 ottobre
+6 giugno
 15 dicembre
 25 maggio
 10 giugno
 1° marzo
 3 marzo
 28 ottobre
+22 febbraio
 19 marzo
 28 dicembre
 8 febbraio
@@ -2074,22 +2054,22 @@ Honduras
 22 febbraio
 16 aprile
 28 gennaio
-10 dicembre
-28 febbraio
-27 dicembre
-27 ottobre
-19 marzo
-18 settembre
-11 dicembre
+
+0.812.121.03
 
 Entrata in vigore
 
+1995 A
+1990
+1989
+1997
 1999
 1990
 1994
 2000 A
 2004 A
 2005
+2005 A
 2007 A
 1998 A
 1991
@@ -2120,20 +2100,18 @@ Entrata in vigore
 2001 A
 1990
 1992
-1990 A
-1991
-1990 A
-1995 A
-1993 A
-1995 A
-1991
 
+7 settembre
+11 novembre
+11 novembre
+1° luglio
 20 dicembre
 11 novembre
 8 settembre
 30 maggio
 1° giugno
 26 gennaio
+23 maggio
 17 giugno
 28 marzo
 9 maggio
@@ -2164,20 +2142,18 @@ Entrata in vigore
 23 maggio
 11 novembre
 27 aprile
-10 marzo
-29 maggio
-27 marzo
-25 gennaio
-17 giugno
-17 dicembre
-10 marzo
 
+1995
+1990
+1990
+1997
 1999
 1990
 1994
 2000
 2004
 2006
+2005
 2007
 1999
 1991
@@ -2208,19 +2184,12 @@ Entrata in vigore
 2001
 1990
 1992
-1991
-1991
-1991
-1996
-1993
-1995
-1992
 
 33
 
 0.812.121.03
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 Stati partecipanti
 
@@ -2229,13 +2198,19 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Grenada
+Guatemala
+Guinea
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
 India
 Indonesia*
 Iran*
 Iraq
 Irlanda**
 Islanda
-Isole Cook*
 Israele*
 Italia**
 Kazakistan
@@ -2264,22 +2239,20 @@ Mauritania
 Maurizio
 Messico**
 Micronesia
-Moldova
-Monaco
-Mongolia
-Montenegro
-Mozambico
-Myanmar*
-Namibia
-Nepal
 
+10 dicembre
+28 febbraio
+27 dicembre
+27 ottobre
+19 marzo
+18 settembre
+11 dicembre
 27 marzo
 23 febbraio
 7 dicembre
 22 luglio
 3 settembre
 2 settembre
-22 febbraio
 20 marzo
 31 dicembre
 29 aprile
@@ -2308,26 +2281,24 @@ Nepal
 6 marzo
 11 aprile
 6 luglio
-15 febbraio
-23 aprile
-25 giugno
-23 ottobre
-8 giugno
-11 giugno
-6 marzo
-24 luglio
 
 34
 
 Entrata in vigore
 
 1990 A
+1991
+1990 A
+1995 A
+1993 A
+1995 A
+1991
+1990 A
 1999
 1992
 1998 A
 1996
 1997 A
-2005 A
 2002
 1990
 1997 A
@@ -2356,22 +2327,20 @@ Entrata in vigore
 2001
 1990
 2004 A
-1995 A
-1991
-2003 A
-2006 S
-1998 A
-1991 A
-2009 A
-1991 A
 
+10 marzo
+29 maggio
+27 marzo
+25 gennaio
+17 giugno
+17 dicembre
+10 marzo
 11 novembre
 24 maggio
 7 marzo
 20 ottobre
 2 dicembre
 1° dicembre
-23 maggio
 18 giugno
 31 marzo
 28 luglio
@@ -2400,22 +2369,20 @@ Entrata in vigore
 4 giugno
 11 novembre
 4 ottobre
-16 maggio
-22 luglio
-23 settembre
-3 giugno
-6 settembre
-9 settembre
-4 giugno
-22 ottobre
 
+1991
+1991
+1991
+1996
+1993
+1995
+1992
 1990
 1999
 1993
 1998
 1996
 1997
-2005
 2002
 1991
 1997
@@ -2444,18 +2411,10 @@ Entrata in vigore
 2001
 1990
 2004
-1995
-1991
-2003
-2006
-1998
-1991
-2009
-1991
+
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
 
 0.812.121.03
-
-Traffico illecito di stupefacenti e di sostanze psicotrope
 
 Entrata in vigore
 
@@ -2466,9 +2425,19 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Moldova
+Monaco
+Mongolia
+Montenegro
+Mozambico
+Myanmar*
+Namibia
+Nauru
+Nepal
 Nicaragua
 Niger
 Nigeria
+Niue
 Norvegia
 Nuova Zelanda
 Oman
@@ -2488,31 +2457,29 @@ Qatar
 Regno Unito* **
 Anguilla*
 Bermuda*
+Caimane, Isole *
+Gibilterra*
 Guernesey*
-Isola di Man*
-Isole Caimane*
-Isole Turche e Caicos*
-Isole Vergini britanniche*
 Jersey*
+Man, Isola di *
 Montserrat*
+Turche e Caicos, Isole *
+Vergini britanniche, Isole *
 Rep. Centrafricana
-Romania
-Ruanda
-Russia
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Samoa
-San Marino*
-Santa Sede*
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
 
+15 febbraio
+23 aprile
+25 giugno
+23 ottobre
+8 giugno
+11 giugno
+6 marzo
+12 luglio
+24 luglio
 4 maggio
 10 novembre
 1° novembre
+16 luglio
 14 novembre
 16 dicembre
 15 marzo
@@ -2520,9 +2487,19 @@ Serbia
 10 marzo
 10 marzo
 
+1995 A
+1991
+2003 A
+2006 S
+1998 A
+1991 A
+2009 A
+2012 A
+1991 A
 1990
 1992 A
 1989
+2012 A
 1994
 1998
 1991 A
@@ -2530,9 +2507,19 @@ Serbia
 1999
 1999
 
+16 maggio
+22 luglio
+23 settembre
+3 giugno
+6 settembre
+9 settembre
+4 giugno
+10 ottobre
+22 ottobre
 11 novembre
 8 febbraio
 11 novembre
+14 ottobre
 12 febbraio
 16 marzo
 13 giugno
@@ -2540,9 +2527,19 @@ Serbia
 10 marzo
 10 marzo
 
+1995
+1991
+2003
+2006
+1998
+1991
+2009
+2012
+1991
 1990
 1993
 1990
+2012
 1995
 1999
 1991
@@ -2562,27 +2559,15 @@ Serbia
 28 giugno
 8 febbraio
 8 febbraio
+8 febbraio
+2 luglio
 3 aprile
+7 luglio
 2 dicembre
 8 febbraio
 8 febbraio
 8 febbraio
-7 luglio
-8 febbraio
 15 ottobre
-21 gennaio
-13 maggio
-17 dicembre
-19 aprile
-21 agosto
-17 maggio
-19 agosto
-10 ottobre
-25 gennaio
-20 giugno
-27 febbraio
-27 novembre
-12 marzo
 
 1999
 1999
@@ -2596,27 +2581,15 @@ Serbia
 1991
 1995
 1995
+1995
+2014
 2002
+1997
 1993
 1995
 1995
 1995
-1997
-1995
 2001 A
-1993 A
-2002 A
-1990
-1995 A
-1995 A
-1994 A
-2005 A
-2000 A
-2012
-1996 A
-1992 A
-1989
-2001 S
 
 10 marzo
 10 marzo
@@ -2630,27 +2603,15 @@ Serbia
 26 settembre
 8 febbraio
 8 febbraio
+8 febbraio
+2 luglio
 3 aprile
+7 luglio
 2 dicembre
 8 febbraio
 8 febbraio
 8 febbraio
-7 luglio
-8 febbraio
 13 gennaio
-21 aprile
-11 agosto
-17 marzo
-18 luglio
-19 novembre
-15 agosto
-17 novembre
-8 gennaio
-24 aprile
-18 settembre
-27 maggio
-11 novembre
-27 aprile
 
 1999
 1999
@@ -2664,33 +2625,21 @@ Serbia
 1991
 1995
 1995
+1995
+2014
 2002
-1993
-1995
-1995
-1995
 1997
-1995
-2002
 1993
+1995
+1995
+1995
 2002
-1991
-1995
-1995
-1994
-2005
-2001
-2012
-1996
-1992
-1990
-1992
 
 35
 
 0.812.121.03
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 Stati partecipanti
 
@@ -2699,6 +2648,19 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Romania
+Ruanda
+Russia
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Samoa
+San Marino*
+Santa Sede*
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
 Sierra Leone
 Singapore*
 Siria*
@@ -2716,6 +2678,7 @@ Swaziland
 Tagikistan
 Tanzania*
 Thailandia*
+Timor Est
 Togo
 Tonga
 Trinidad e Tobago
@@ -2726,15 +2689,20 @@ Ucraina
 Uganda
 Ungheria
 Unione europea
-Uruguay
-Uzbekistan
-Vanuatu
-Venezuela*
-Vietnam*
-Yemen*
-Zambia
-Zimbabwe
 
+21 gennaio
+13 maggio
+17 dicembre
+19 aprile
+21 agosto
+17 maggio
+19 agosto
+10 ottobre
+25 gennaio
+20 giugno
+27 febbraio
+27 novembre
+12 marzo
 6 giugno
 23 ottobre
 3 settembre
@@ -2752,6 +2720,7 @@ Zimbabwe
 6 maggio
 17 aprile
 3 maggio
+3 giugno
 1° agosto
 29 aprile
 17 febbraio
@@ -2762,22 +2731,24 @@ Zimbabwe
 20 agosto
 15 novembre
 31 dicembre
-10 marzo
-24 agosto
-26 gennaio
-16 luglio
-4 novembre
-25 marzo
-28 maggio
-30 luglio
-
-*
-**
 
 36
 
 Entrata in vigore
 
+1993 A
+2002 A
+1990
+1995 A
+1995 A
+1994 A
+2005 A
+2000 A
+2012
+1996 A
+1992 A
+1989
+2001 S
 1994
 1997 A
 1991 A
@@ -2795,6 +2766,7 @@ Entrata in vigore
 1996 A
 1996
 2002 A
+2014 A
 1990
 1996 A
 1995
@@ -2805,15 +2777,20 @@ Entrata in vigore
 1990 A
 1996
 1990
-1995
-1995 A
-2006 A
-1991
-1997 A
-1996
-1993
-1993 A
 
+21 aprile
+11 agosto
+17 marzo
+18 luglio
+19 novembre
+15 agosto
+17 novembre
+8 gennaio
+24 aprile
+18 settembre
+27 maggio
+11 novembre
+27 aprile
 4 settembre
 21 gennaio
 2 dicembre
@@ -2831,6 +2808,7 @@ Entrata in vigore
 4 agosto
 16 luglio
 1° agosto
+1° settembre
 11 novembre
 28 luglio
 18 maggio
@@ -2841,15 +2819,20 @@ Entrata in vigore
 18 novembre
 13 febbraio
 31 marzo
-8 giugno
-22 novembre
-26 aprile
-14 ottobre
-2 febbraio
-23 giugno
-26 agosto
-28 ottobre
 
+1993
+2002
+1991
+1995
+1995
+1994
+2005
+2001
+2012
+1996
+1992
+1990
+1992
 1994
 1998
 1991
@@ -2867,6 +2850,7 @@ Entrata in vigore
 1996
 1996
 2002
+2014
 1990
 1996
 1995
@@ -2877,6 +2861,56 @@ Entrata in vigore
 1990
 1997
 1991
+
+Traffico illecito di stupefacenti e di sostanze psicotrope. Conv.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela*
+Vietnam*
+Yemen*
+Zambia
+Zimbabwe
+
+10 marzo
+24 agosto
+26 gennaio
+16 luglio
+4 novembre
+25 marzo
+28 maggio
+30 luglio
+
+0.812.121.03
+
+Entrata in vigore
+
+1995
+1995 A
+2006 A
+1991
+1997 A
+1996
+1993
+1993 A
+
+8 giugno
+22 novembre
+26 aprile
+14 ottobre
+2 febbraio
+23 giugno
+26 agosto
+28 ottobre
+
 1995
 1995
 2006
@@ -2886,17 +2920,13 @@ Entrata in vigore
 1993
 1993
 
-Riserve e dichiarazioni.
-Obiezioni.
-Riserve, dichiarazioni ed obiezioni, eccetto quelle della Svizzera, non sono pubblicate
-nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
+Svizzera. Il testo, in francese e inglese, può essere consultare sul sito Internet
+dell’Organizzazione delle Nazionip Unite: http://treaties.un.org/ oppure ottenuto presso la
 Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
 Berna.
-
-Traffico illecito di stupefacenti e di sostanze psicotrope
-
-0.812.121.03
 
 Riserve e dichiarazioni
 Svizzera9
@@ -2923,4 +2953,4 @@ Art. 1 cpv. 1 del DF del 16 mar. 2005 (RU 2005 529).
 
 38
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
