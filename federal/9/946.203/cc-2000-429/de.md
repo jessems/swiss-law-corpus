@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2015-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20150211/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20150211-de-pdf-a.pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20150311/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20150311-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 11. Februar 2015)
+vom 2. Oktober 2000 (Stand am 11. März 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -81,6 +81,7 @@ der natürlichen und juristischen Personen, Gruppen und Organisationen nach Anha
 
 Gruppen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
 Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
+
 3 Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen für Demokratisie-
 
 rungsprojekte oder humanitäre Massnahmen von den Bestimmungen der Absätze 1
@@ -99,6 +100,7 @@ Meldepflicht
 
 men ist, dass sie unter die Sperre nach Artikel 3 Absatz 1 fallen, müssen diese dem
 SECO unverzüglich melden.
+
 2 Personen und Institutionen, die Kenntnisse über wirtschaftliche Ressourcen haben,
 
 von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 3 Absatz 1
@@ -106,6 +108,7 @@ fallen, müssen diese dem SECO unverzüglich melden.14
 3 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.15
+
 10
 11
 12
@@ -140,6 +143,7 @@ Ein- und Durchreise
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in
 
 Anhang 2 aufgeführten natürlichen Personen verboten.17
+
 2 Das Staatssekretariat für Migration18 kann in Übereinstimmung mit den Beschlüs-
 
 sen des Sicherheitsrates der Vereinten Nationen oder zur Wahrung schweizerischer
@@ -222,7 +226,6 @@ kel 9 des Embargogesetzes bestraft.
 
 bargogesetzes bestraft.
 3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom SECO
-
 verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 4 Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
 
@@ -306,7 +309,7 @@ Lieferung von Rüstungsgütern richten
 
 Der Anhang und seine Änd. sind in der AS nicht veröffentlicht (AS 2013 255 465 691
 819 1217 1365 2069 2445 2705 3201 3281 4097 5493, 2014 393 631 933 1407 2149
-2471 2801 3053 3265 4417 4687, 2015 373 637). Der Inhalt des Anhangs kann beim
+2471 2801 3053 3265 4417 4687, 2015 373 637 801). Der Inhalt des Anhangs kann beim
 SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder eingesehen werden unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/ Embargos.
 
 7
