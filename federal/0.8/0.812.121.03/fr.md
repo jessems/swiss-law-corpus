@@ -4,8 +4,8 @@ sr: "0.812.121.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/76"
 title: "Convention du 20 décembre 1988 des Nations Unies contre le trafic illicite de stupéfiants et de substances psychotropes (avec annexe)"
 lang: "fr"
-version: "2012-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/76/20120405/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-76-20120405-fr-pdf-a.pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/76/20150311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-76-20150311-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 16 mars 20051
 Instrument de ratification déposé par la Suisse le 14 septembre 2005
 Entrée en vigueur pour la Suisse le 13 décembre 2005
 
-(Etat le 5 avril 2012)
+(Etat le 11 mars 2015)
 
 Les Parties à la présente Convention,
 profondément préoccupées par l’ampleur et l’augmentation de la production, de la
@@ -44,6 +44,9 @@ résolues à priver ceux qui se livrent au trafic illicite du fruit de leurs act
 désireuses d’éliminer les causes profondes du problème de l’abus des stupéfiants et
 des substances psychotropes, notamment la demande illicite de ces stupéfiants et
 substances et les gains énormes tirés du trafic illicite;
+considérant qu’il est nécessaire de prendre des mesures pour contrôler certaines
+substances, y compris les précurseurs, les produits chimiques et les solvants, qui
+sont utilisées dans la fabrication de stupéfiants et de substances psychotropes et dont
 
 RO 2006 531; FF 1996 I 557
 1
@@ -53,11 +56,8 @@ RO 2006 529
 
 0.812.121.03
 
-Substances thérapeutiques
+Substances thérapeutiques. Matériel médical et de laboratoire
 
-considérant qu’il est nécessaire de prendre des mesures pour contrôler certaines
-substances, y compris les précurseurs, les produits chimiques et les solvants, qui
-sont utilisées dans la fabrication de stupéfiants et de substances psychotropes et dont
 la disponibilité a entraîné un accroissement de la fabrication clandestine de ces
 stupéfiants et substances;
 résolues à améliorer la coopération internationale pour la répression du trafic illicite
@@ -77,9 +77,19 @@ graves conséquences;
 reconnaissant aussi qu’il importe de renforcer et d’accroître les moyens juridiques
 efficaces de coopération internationale en matière pénale pour mettre fin aux activités criminelles internationales que représente le trafic illicite;
 désirant conclure une convention internationale globale, efficace et opérationnelle
-visant spécifiquement à lutter contre le trafic illicite, dans laquelle il soit tenu compte des divers aspects de l’ensemble du problème, en particulier de ceux qui ne sont
-pas traités dans les instruments internationaux existant dans le domaine des stupéfiants et des substances psychotropes,
+visant spécifiquement à lutter contre le trafic illicite, dans laquelle il soit tenu
+compte des divers aspects de l’ensemble du problème, en particulier de ceux qui ne
+sont pas traités dans les instruments internationaux existant dans le domaine des
+stupéfiants et des substances psychotropes,
 conviennent de ce qui suit:
+
+Art. 1
+
+Définitions
+
+Sauf indication expresse en sens contraire ou sauf si le contexte exige qu’il en soit
+autrement, les définitions ci-après s’appliquent à toutes les dispositions de la présente Convention:
+a)
 
 2
 3
@@ -88,26 +98,18 @@ conviennent de ce qui suit:
 
 2
 
+le terme «Organe» désigne l’Organe international de contrôle des stupéfiants
+établi par la Convention unique sur les stupéfiants de 1961 et cette Convention telle que modifiée par le Protocole de 1972 portant amendement de la
+Convention unique sur les stupéfiants de 1961;
+
 RS 0.812.121.0
 RS 0.812.121
 RS 0.812.121.01
 RS 0.812.121.02
 
-Trafic illicite de stupéfiants et de substances psychotropes
-
-Art. 1
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
 
 0.812.121.03
-
-Définitions
-
-Sauf indication expresse en sens contraire ou sauf si le contexte exige qu’il en soit
-autrement, les définitions ci-après s’appliquent à toutes les dispositions de la présente Convention:
-a)
-
-le terme «Organe» désigne l’Organe international de contrôle des stupéfiants
-établi par la Convention unique sur les stupéfiants de 1961 et cette Convention telle que modifiée par le Protocole de 1972 portant amendement de la
-Convention unique sur les stupéfiants de 1961;
 
 b)
 
@@ -133,10 +135,9 @@ le terme «confiscation» désigne la dépossession permanente de biens sur déc
 
 g)
 
-l’expression «livraison surveillée» désigne les méthodes consistant à permettre le passage par le territoire d’un ou de plusieurs pays de stupéfiants ou de
-substances psychotropes, de substances inscrites au Tableau I ou au Tableau
-II annexés à la présente Convention, ou de substances qui leur sont substituées, expédiés illicitement ou suspectés de l’être, au su et sous le contrôle
-des autorités compétentes desdits pays, en vue d’identifier les personnes impliquées dans la commission des infractions établies conformément au paragraphe 1 de l’art. 3 de la Convention;
+l’expression «livraison surveillée» désigne les méthodes consistant à permettre le passage par le territoire d’un ou de plusieurs pays de stupéfiants ou
+de substances psychotropes, de substances inscrites au Tableau I ou au Tableau II annexés à la présente Convention, ou de substances qui leur sont
+substituées, expédiés illicitement ou suspectés de l’être, au su et sous le contrôle des autorités compétentes desdits pays, en vue d’identifier les personnes impliquées dans la commission des infractions établies conformément au paragraphe 1 de l’art. 3 de la Convention;
 
 h)
 
@@ -167,13 +168,6 @@ tribunal ou d’une autre autorité compétente;
 
 m) l’expression «trafic illicite» désigne les infractions visées aux par. 1 et 2 de
 l’art. 3 de la présente Convention;
-
-3
-
-0.812.121.03
-
-Substances thérapeutiques
-
 n)
 
 le terme «stupéfiant» désigne toute substance, qu’elle soit d’origine naturelle
@@ -189,6 +183,12 @@ p)
 le terme «produit» désigne tout bien provenant directement ou indirectement
 de la commission d’une infraction établie conformément au par. 1 de l’art. 3
 ou obtenu directement ou indirectement en la commettant;
+
+3
+
+0.812.121.03
+
+Substances thérapeutiques. Matériel médical et de laboratoire
 
 q)
 
@@ -209,8 +209,8 @@ des Nations Unies;
 
 t)
 
-les expressions «Tableau I» et «Tableau II» désignent les listes de substances annexées à la présente Convention, qui pourront être modifiées de temps
-à autre conformément à l’art. 12;
+les expressions «Tableau I» et «Tableau II» désignent les listes de substances annexées à la présente Convention, qui pourront être modifiées de
+temps à autre conformément à l’art. 12;
 
 u)
 
@@ -234,14 +234,7 @@ manière compatible avec les principes de l’égalité souveraine et de l’int
 d’autres Etats.
 3. Toute Partie s’abstient d’exercer sur le territoire d’une autre Partie une compétence ou des fonctions qui sont exclusivement réservées aux autorités de cette autre
 Partie par son droit interne.
-
-4
-
-Trafic illicite de stupéfiants et de substances psychotropes
-
 Art. 3
-
-0.812.121.03
 
 Infractions et sanctions
 
@@ -250,14 +243,25 @@ d’infractions pénales conformément à son droit interne, lorsque l’acte a 
 intentionnellement:
 a)
 
+4
+
 i)
 
 à la production, à la fabrication, à l’extraction, à la préparation, à
 l’offre, à la mise en vente, à la distribution, à la vente, à la livraison à
-quelque condition que ce soit, au courtage, à l’expédition, à l’expédition en transit, au transport, à l’importation ou à l’exportation de tout
-stupéfiant ou de toute substance psychotrope en violation des dispositions de la Convention de 1961, de la Convention de 1961 telle que
-modifiée ou de la Convention de 1971;
-ii) à la culture du pavot à opium, du cocaïer ou de la plante de cannabis
+quelque condition que ce soit, au courtage, à l’expédition, à
+l’expédition en transit, au transport, à l’importation ou à l’exportation
+de tout stupéfiant ou de toute substance psychotrope en violation des
+dispositions de la Convention de 1961, de la Convention de 1961 telle
+que modifiée ou de la Convention de 1971;
+
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
+
+0.812.121.03
+
+ii)
+
+à la culture du pavot à opium, du cocaïer ou de la plante de cannabis
 aux fins de la production de stupéfiants en violation des dispositions de
 la Convention de 1961 et de la Convention de 1961 telle que modifiée;
 iii) à la détention ou à l’achat de tout stupéfiant ou de toute substance psychotrope aux fins de l’une des activités énumérées au sous-al. i)
@@ -266,7 +270,6 @@ iv) à la fabrication, au transport ou à la distribution d’équipements, de m
 la production ou la fabrication illicites de stupéfiants ou de substances
 psychotropes;
 v) à l’organisation, à la direction ou au financement de l’une des infractions énumérées aux sous-al. i), ii), iii) ou iv) ci-dessus;
-
 b)
 
 i)
@@ -291,16 +294,7 @@ i) à l’acquisition, à la détention ou à l’utilisation de biens, dont cel
 les acquiert, les détient ou les utilise sait, au moment où il les reçoit,
 qu’ils proviennent de l’une des infractions établies conformément à
 l’al. a) du présent paragraphe ou de la participation à l’une de ces infractions;
-
-5
-
-0.812.121.03
-
-Substances thérapeutiques
-
-ii)
-
-à la détention d’équipements, de matériels ou de substances inscrites au
+ii) à la détention d’équipements, de matériels ou de substances inscrites au
 Tableau I ou au Tableau II, dont celui qui les détient sait qu’ils sont ou
 doivent être utilisés dans ou pour la culture, la production ou la fabrication illicites de stupéfiants ou de substances psychotropes;
 iii) au fait d’inciter ou d’amener publiquement autrui, par quelque moyen
@@ -309,8 +303,15 @@ présent article ou à faire illicitement usage de stupéfiants ou de substances
 iv) à la participation à l’une des infractions établies conformément au présent article ou à toute association, entente, tentative ou complicité par
 fourniture d’une assistance, d’une aide ou de conseils en vue de sa
 commission.
+
 2. Sous réserve de ses principes constitutionnels et des concepts fondamentaux de
 son système juridique, chaque Partie adopte les mesures nécessaires pour conférer le
+5
+
+0.812.121.03
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 caractère d’infraction pénale conformément à son droit interne, lorsque l’acte a été
 commis intentionnellement, à la détention et à l’achat de stupéfiants et de substances
 psychotropes et à la culture de stupéfiants destinés à la consommation personnelle
@@ -348,11 +349,8 @@ soit s’y ajouteront.
 5. Les Parties font en sorte que leurs tribunaux et autres autorités compétentes
 puissent tenir compte de circonstances factuelles conférant une particulière gravité
 aux infractions établies conformément au par. 1 du présent article telles que:
+
 6
-
-Trafic illicite de stupéfiants et de substances psychotropes
-
-0.812.121.03
 
 a)
 
@@ -383,8 +381,12 @@ g)
 
 le fait que l’infraction a été commise dans un établissement pénitentiaire
 dans un établissement d’enseignement, dans un centre de services sociaux ou
-dans leur voisinage immédiat ou en d’autres lieux où des écoliers et des étudiants se livrent à des activités éducatives, sportives ou sociales;
 
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
+
+0.812.121.03
+
+dans leur voisinage immédiat ou en d’autres lieux où des écoliers et des étudiants se livrent à des activités éducatives, sportives ou sociales;
 h)
 
 dans la mesure où le droit interne d’une Partie le permet, les condamnations
@@ -413,13 +415,6 @@ déroulement de la procédure pénale nécessaire.
 et en particulier de la coopération en vertu des art. 5 à 7 et 9, les infractions établies
 conformément au présent article ne sont pas considérées comme des infractions
 fiscales ou politiques, ni considérées comme ayant des motifs politiques, sans préjudice des limites constitutionnelles et de la législation fondamentale des Parties.
-
-7
-
-0.812.121.03
-
-Substances thérapeutiques
-
 11. Aucune disposition du présent article ne porte atteinte au principe selon lequel
 la définition des infractions qui y sont visées et des moyens juridiques de défense y
 relatifs relève exclusivement du droit interne de chaque Partie et selon lequel lesdites infractions sont poursuivies et punies conformément audit droit.
@@ -430,13 +425,22 @@ Compétence
 1. Chaque Partie:
 a)
 
-Adopte les mesures nécessaires pour établir sa compétence en ce qui concerne les infractions qu’elle a établies conformément au par. 1 de l’art. 3 lorsque:
+Adopte les mesures nécessaires pour établir sa compétence en ce qui concerne les infractions qu’elle a établies conformément au par. 1 de l’art. 3
+lorsque:
 i) l’infraction a été commise sur son territoire;
-ii) l’infraction a été commise à bord d’un navire battant son pavillon ou
-d’un aéronef immatriculé conformément à sa législation au moment où
-l’infraction a été commise;
+
+7
+
+0.812.121.03
+ii)
 
 b)
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
+l’infraction a été commise à bord d’un navire battant son pavillon ou
+d’un aéronef immatriculé conformément à sa législation au moment où
+l’infraction a été commise;
 
 Peut adopter les mesures nécessaires pour établir sa compétence en ce qui
 concerne les infractions qu’elle a établies conformément au par. 1 de l’art. 3
@@ -471,14 +475,7 @@ qu’elle ne l’extrade pas vers le territoire d’une autre Partie.
 
 3. La présente Convention n’exclut l’exercice d’aucune compétence en matière
 pénale établie par une Partie conformément à son droit interne.
-
-8
-
-Trafic illicite de stupéfiants et de substances psychotropes
-
 Art. 5
-
-0.812.121.03
 
 Confiscation
 
@@ -496,6 +493,12 @@ instruments utilisés ou destinés à être utilisés de quelque manière que ce
 pour les infractions établies conformément au par. 1 de l’art. 3.
 
 2. Chaque Partie adopte en outre les mesures qui se révèlent nécessaires pour permettre à ses autorités compétentes d’identifier, de détecter et de geler ou saisir les
+8
+
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
+
+0.812.121.03
+
 produits, les biens, les instruments ou toutes autres choses visés au par. 1 du présent
 article aux fins de confiscation éventuelle.
 3. Pour pouvoir appliquer les mesures prévues au présent article, chaque Partie
@@ -522,7 +525,9 @@ b)
 Lorsqu’une demande est faite en vertu du présent article par une autre Partie
 qui a compétence pour connaître d’une infraction établie conformément au
 par. 1 de l’art. 3, la Partie requise prend des mesures pour identifier, détecter
-et geler ou saisir les produits, les biens, les instruments ou toutes autres choses visés au par. 1 du présent article, aux fins de confiscation éventuelle ordonnée soit par la Partie requérante, soit, suite à une demande formulée en
+et geler ou saisir les produits, les biens, les instruments ou toutes autres
+choses visés au par. 1 du présent article, aux fins de confiscation éventuelle
+ordonnée soit par la Partie requérante, soit, suite à une demande formulée en
 vertu de l’al. a) du présent paragraphe, par la Partie requise.
 
 c)
@@ -531,12 +536,6 @@ Les décisions ou mesures prévues aux al. a) et b) du présent paragraphe sont
 prises par la Partie requise conformément à son droit interne et selon les dispositions dudit droit, et conformément à ses règles de procédure ou à tout
 traité, accord ou arrangement bilatéral ou multilatéral la liant à la Partie requérante.
 
-9
-
-0.812.121.03
-
-Substances thérapeutiques
-
 d)
 
 Les dispositions des par. 6 à 19 de l’art. 7 s’appliquent mutatis mutandis.
@@ -544,11 +543,17 @@ Outre les renseignements visés au par. 10 de l’art. 7, les demandes faites
 conformément au présent article contiennent les renseignements suivants:
 i) lorsque la demande relève de l’al. a) i) du présent paragraphe, une description des biens à confisquer et un exposé des faits sur lesquels se
 fonde la Partie requérante qui permette à la Partie requise de faire prononcer une décision de confiscation dans le cadre de son droit interne;
-ii) lorsque la demande relève de l’al. a) ii), une copie légalement admissible de la décision de confiscation rendue par la Partie requérante sur laquelle la demande est fondée, un exposé des faits, et des renseignements indiquant dans quelles limites il est demandé d’exécuter la
-décision;
+ii) lorsque la demande relève de l’al. a) ii), une copie légalement admissible de la décision de confiscation rendue par la Partie requérante sur
+laquelle la demande est fondée, un exposé des faits, et des renseignements indiquant dans quelles limites il est demandé d’exécuter la décision;
+
+9
+
+0.812.121.03
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 iii) lorsque la demande relève de l’al. b), un exposé des faits sur lesquels se
 fonde la Partie requérante et une description des mesures demandées.
-
 e)
 
 Chaque Partie communique au Secrétaire général le texte de ses lois et règlements qui donnent effet au présent paragraphe ainsi que le texte de toute
@@ -588,12 +593,6 @@ Si des produits ont été transformés ou convertis en d’autres biens, ces bie
 peuvent faire l’objet des mesures visées au présent article en lieu et place de
 ces produits.
 
-10
-
-Trafic illicite de stupéfiants et de substances psychotropes
-
-0.812.121.03
-
 b)
 
 Si des produits ont été mêlés à des biens acquis légitimement, ces biens, sans
@@ -609,8 +608,14 @@ iii) des biens auxquels ont été mêlés des produits;
 peuvent aussi faire l’objet des mesures visées au présent article de la même
 manière et dans la même mesure que des produits.
 
-7. Chaque Partie peut envisager de renverser la charge de la preuve en ce qui
-concerne l’origine licite des produits présumés ou autres biens pouvant faire l’objet
+7. Chaque Partie peut envisager de renverser la charge de la preuve en ce qui concerne l’origine licite des produits présumés ou autres biens pouvant faire l’objet
+
+10
+
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
+
+0.812.121.03
+
 d’une confiscation, dans la mesure où cela est conforme aux principes de son droit
 interne et à la nature de la procédure judiciaire et des autres procédures.
 8. L’interprétation des dispositions du présent article ne doit en aucun cas porter
@@ -639,12 +644,6 @@ que base légale de l’extradition envisageront l’adoption de telles mesures.
 requise ou par les traités d’extradition applicables, y compris les motifs pour lesquels la Partie requise peut refuser l’extradition.
 6. Lorsqu’elle examine les demandes reçues en application du présent article, la
 Partie requise peut refuser d’y faire droit si ses autorités judiciaires ou autres autorités compétentes ont de sérieuses raisons de penser que l’extradition faciliterait
-11
-
-0.812.121.03
-
-Substances thérapeutiques
-
 l’exercice de poursuites ou l’imposition d’une sanction pénale à l’encontre d’une
 personne en raison de sa race, de sa religion, de sa nationalité ou de ses opinions
 politiques, ou causerait un préjudice pour l’une quelconque de ces raisons à une
@@ -655,6 +654,13 @@ exigences en matière de preuve y relatives en ce qui concerne les infractions a
 qu’elle a conclus, la Partie requise peut, à la demande de la Partie requérante et si
 elle estime que les circonstances le justifient et qu’il y a urgence, placer en détention
 une personne présente sur son territoire dont l’extradition est demandée, ou prendre
+
+11
+
+0.812.121.03
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 à son égard toutes autres mesures appropriées pour assurer sa présence lors de la
 procédure d’extradition.
 9. Sans préjudice de l’exercice de la compétence pénale établie conformément à son
@@ -691,14 +697,11 @@ Entraide judiciaire
 1. Les Parties s’accordent mutuellement, conformément au présent article, l’entraide
 judiciaire la plus étendue pour toutes enquêtes, poursuites pénales et procédures
 judiciaires concernant les infractions établies conformément au par. 1 de l’art. 3.
-12
-
-Trafic illicite de stupéfiants et de substances psychotropes
-
-0.812.121.03
-
 2. L’entraide judiciaire qui est accordée en application du présent article peut être
 demandée aux fins suivantes:
+
+12
+
 a)
 
 recueillir des témoignages ou des dépositions;
@@ -718,6 +721,10 @@ examiner des objets et visiter des lieux;
 e)
 
 fournir des informations et des pièces à conviction;
+
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
+
+0.812.121.03
 
 f)
 
@@ -746,21 +753,13 @@ d’appliquer à leur place les dispositions des par. 8 à 19 du présent articl
 8. Les Parties désignent une autorité ou, si besoin est, des autorités qui ont la responsabilité et le pouvoir de répondre aux demandes d’entraide judiciaire ou de les
 transmettre aux autorités compétentes pour exécution. L’autorité ou les autorités
 désignées à cette fin font l’objet d’une notification adressée au Secrétaire général. La
-transmission des demandes d’entraide judiciaire et de toute communication y relative se fait entre les autorités désignées par les Parties; la présente disposition s’entend
-sans préjudice du droit de toute Partie d’exiger que ces demandes et communications
-lui soient adressées par la voie diplomatique et dans des cas urgents, si les Parties en
-conviennent, par l’intermédiaire de l’OIPC/Interpol si cela est possible.
+transmission des demandes d’entraide judiciaire et de toute communication y relative se fait entre les autorités désignées par les Parties; la présente disposition
+s’entend sans préjudice du droit de toute Partie d’exiger que ces demandes et communications lui soient adressées par la voie diplomatique et dans des cas urgents, si
+les Parties en conviennent, par l’intermédiaire de l’OIPC/Interpol si cela est possible.
 9. Les demandes sont adressées par écrit, dans une langue acceptable pour la Partie
 requise. La ou les langues acceptables pour chaque Partie sont notifiées au Secrétaire
 général. En cas d’urgence et si les Parties en conviennent, les demandes peuvent être
 faites oralement, mais doivent être confirmées sans délai par écrit.
-
-13
-
-0.812.121.03
-
-Substances thérapeutiques
-
 10. Les demandes d’entraide judiciaire doivent contenir les renseignements suivants:
 a)
 
@@ -776,6 +775,11 @@ c)
 
 un résumé des faits pertinents, sauf pour les demandes adressées aux fins de
 la signification d’actes judiciaires;
+13
+
+0.812.121.03
+
+Substances thérapeutiques. Matériel médical et de laboratoire
 
 d)
 
@@ -822,13 +826,6 @@ d)
 au cas où il serait contraire au système juridique de la Partie requise concernant l’entraide judiciaire d’accepter la demande.
 
 16. Tout refus d’entraide judiciaire doit être motivé.
-
-14
-
-Trafic illicite de stupéfiants et de substances psychotropes
-
-0.812.121.03
-
 17. L’entraide judiciaire peut être différée par la Partie requise au motif qu’elle
 entraverait une enquête, des poursuites pénales ou une procédure judiciaire en cours.
 En pareil cas, la Partie requise consulte la Partie requérante afin de déterminer si
@@ -839,6 +836,12 @@ d’une procédure ou à collaborer à une enquête, à des poursuites pénales 
 procédure judiciaire sur le territoire de la Partie requérante ne sera ni poursuivi, ni
 détenu, ni puni, ni soumis à aucune autre restriction de sa liberté personnelle sur ce
 territoire pour des actes, omissions ou condamnations antérieurs à son départ du
+14
+
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
+
+0.812.121.03
+
 territoire de la Partie requise. Cette immunité cessera lorsque le témoin, l’expert ou
 ladite personne, ayant eu, pour une période de 15 jours consécutifs ou pour toute
 autre période convenue par les Parties, à compter de la date à laquelle ils ont été
@@ -870,12 +873,6 @@ Elles établissent et maintiennent des canaux de communication entre les organis
 et rapide de renseignements concernant tous les aspects des infractions établies conformément au par. 1 de l’art. 3, y compris, si les Parties intéressées
 le jugent approprié, les liens de ce trafic avec d’autres activités délictueuses.
 
-15
-
-0.812.121.03
-
-Substances thérapeutiques
-
 b)
 
 Elles coopèrent entre elles, s’agissant d’infractions établies conformément
@@ -887,6 +884,11 @@ desdites infractions;
 iii) Le mouvement des stupéfiants, substances psychotropes, substances
 inscrites au Tableau I et au Tableau II de la présente Convention et instruments utilisés ou destinés à être utilisés dans la commission de ces
 infractions.
+15
+
+0.812.121.03
+
+Substances thérapeutiques. Matériel médical et de laboratoire
 
 c)
 
@@ -912,9 +914,6 @@ détachement d’agents de liaison.
 services de détection et de répression et autres personnels, y compris les agents des
 douanes, chargés de la répression des infractions établies conformément au par. 1 de
 l’art. 3. Ces programmes devront porter notamment sur les points suivants:
-
-16
-
 a)
 
 les méthodes employées pour détecter et réprimer les infractions établies
@@ -937,10 +936,6 @@ la détection et le contrôle du mouvement des produits et des biens provenant
 de la commission des infractions établies conformément au par. 1 de l’art. 3,
 et des stupéfiants, substances psychotropes substances inscrites au Tableau I
 et au Tableau II et instruments utilisés ou destinés à être utilisés pour commettre lesdites infractions;
-
-Trafic illicite de stupéfiants et de substances psychotropes
-
-0.812.121.03
 
 e)
 
@@ -965,7 +960,14 @@ domaines visés au par. 2 du présent article et, à cette fin, organisent aussi
 a lieu, des conférences et séminaires régionaux et internationaux pour stimuler la
 coopération et permettre l’examen de problèmes d’intérêt commun, y compris les
 problèmes et besoins particuliers des Etats de transit.
+
+16
+
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
+
 Art. 10
+
+0.812.121.03
 
 Coopération internationale et assistance aux Etats de transit
 
@@ -996,13 +998,7 @@ quant à l’exercice de leur compétence par les Parties intéressées.
 le consentement des Parties intéressées, être interceptées et autorisées à poursuivre
 leur acheminement, soit telles quelles, soit après que les stupéfiants ou les substances psychotropes en aient été soustraits ou aient été remplacés en tout ou en partie
 par d’autres produits.
-
-17
-
-0.812.121.03
 Art. 12
-
-Substances thérapeutiques
 
 Substances fréquemment utilisées dans la fabrication illicite de
 stupéfiants ou de substances psychotropes
@@ -1014,6 +1010,13 @@ elles à cette fin.
 2. Si une Partie ou l’Organe sont en possession de renseignements qui, à leur avis,
 rendent nécessaire l’inscription d’une substance au Tableau I ou au Tableau II, ils
 adressent au Secrétaire général une notification accompagnée de tous les renseignements pertinents à l’appui de celle-ci. La procédure exposée aux par. 2 à 7 du présent article s’applique également lorsqu’une Partie ou l’Organe sont en possession
+
+17
+
+0.812.121.03
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 de renseignements justifiant la radiation d’une substance du Tableau I ou du Tableau
 II, ou le passage d’une substance d’un tableau à l’autre.
 3. Le Secrétaire général communique cette notification et tous renseignements qu’il
@@ -1046,13 +1049,6 @@ pertinents, peut décider, à la majorité des deux tiers de ses membres, d’in
 substance au Tableau I ou au Tableau II.
 6. Toute décision prise par la Commission en vertu du présent article est communiquée par le Secrétaire général à tous les Etats et autres entités qui sont Parties à la
 présente Convention ou sont habilités à le devenir, et à l’Organe. Elle prend pleinement effet à l’égard de chaque Partie 180 jours après la date de sa communication.
-
-18
-
-Trafic illicite de stupéfiants et de substances psychotropes
-
-0.812.121.03
-
 7. a)
 
 Les décisions prises par la Commission en vertu du présent article sont
@@ -1071,6 +1067,12 @@ c)
 Le Conseil peut confirmer ou annuler la décision de la Commission. Sa décision est communiquée à tous les Etats et autres entités qui sont Parties à la
 présente Convention ou sont habilités à le devenir, à la Commission et à
 l’Organe.
+
+18
+
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
+
+0.812.121.03
 
 8. a)
 
@@ -1109,15 +1111,10 @@ c)
 
 Elle informe le plus rapidement possible les autorités et services compétents
 des Parties intéressées s’il y a des raisons de penser qu’une substance inscrite au Tableau I ou au Tableau II est importée, exportée ou acheminée en
-19
-
-0.812.121.03
-
-Substances thérapeutiques
-
 transit en vue de la fabrication illicite de stupéfiants ou de substances psychotropes, notamment en leur fournissant des informations sur les modes de
 paiement utilisés et tous autres éléments essentiels sur lesquels repose sa
 conviction.
+
 d)
 
 Elle exige que les envois faisant l’objet d’importations et d’exportations
@@ -1126,10 +1123,16 @@ Les documents commerciaux tels que factures, manifestes, documents douaniers, de
 noms des substances faisant l’objet de l’importation ou de l’exportation tels
 qu’ils figurent au Tableau I ou au Tableau II, la quantité importée ou exportée, ainsi que le nom et l’adresse de l’exportateur, de l’importateur et, lorsqu’il est connu, ceux du destinataire.
 
+19
+
+0.812.121.03
 e)
 
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 Elle fait en sorte que les documents visés à l’al. d) du présent paragraphe
-soient conservés pendant au moins deux ans et tenus à la disposition des autorités compétentes pour examen.
+soient conservés pendant au moins deux ans et tenus à la disposition des
+autorités compétentes pour examen.
 
 10. a) Outre les dispositions du par. 9, et sur demande adressée au Secrétaire
 général par la Partie intéressée, chaque Partie du territoire de laquelle une
@@ -1151,9 +1154,6 @@ par. 9 et 10 du présent article, elle peut exiger de la Partie qui les reçoit 
 préserve le caractère confidentiel de tout secret économique, industriel commercial
 ou professionnel ou procédé commercial qu’ils peuvent contenir.
 12. Chaque Partie fournit annuellement à l’Organe, sous la forme et selon la manière définies par celui-ci et en utilisant les formules qu’il lui fournira, des renseignements sur:
-
-20
-
 a)
 
 les quantités de substances inscrites au Tableau I et au Tableau II qui ont été
@@ -1168,15 +1168,18 @@ c)
 
 les méthodes de détournement et de fabrication illicite.
 
-Trafic illicite de stupéfiants et de substances psychotropes
-
-0.812.121.03
-
 13. L’Organe fait rapport chaque année à la Commission sur l’application du présent article, et la Commission examine périodiquement si le Tableau I et le Tableau II sont adéquats et pertinents.
 14. Les dispositions du présent article ne s’appliquent ni aux préparations pharmaceutiques, ni aux autres préparations contenant des substances inscrites au Tableau I
 ou au Tableau II et composées de telle manière que lesdites substances ne peuvent
 pas être facilement utilisées ni extraites par des moyens aisés à mettre en œuvre.
+
+20
+
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
+
 Art. 13
+
+0.812.121.03
 
 Matériels et équipements
 
@@ -1184,9 +1187,9 @@ Les Parties prennent les mesures qu’elles jugent appropriées pour prévenir l
 de la fabrication illicites de stupéfiants et de substances psychotropes, et elles coopèrent à cette fin.
 Art. 14
 
-Mesures visant à éliminer la culture illicite des plantes dont
-on extrait des stupéfiants et à supprimer la demande illicite
-de stupéfiants et de substances psychotropes
+Mesures visant à éliminer la culture illicite des plantes dont on
+extrait des stupéfiants et à supprimer la demande illicite de
+stupéfiants et de substances psychotropes
 
 1. Les mesures prises par les Parties en vertu de la présente Convention ne seront
 pas moins strictes que les dispositions applicables à l’élimination de la culture
@@ -1205,27 +1208,20 @@ de la protection de l’environnement.
 
 Les Parties peuvent coopérer pour rendre plus efficaces les efforts visant à
 éliminer la culture illicite. Cette coopération peut notamment comporter, le
-cas échéant, l’appui à un développement rural intégré aboutissant à des
-cultures de remplacement économiquement viables. Avant d’appliquer de
-tels programmes de développement rural, on devra tenir compte de facteurs
-tels que l’accès au marché, les ressources disponibles et la situation socioéconomique. Les Parties peuvent convenir d’autres mesures appropriées de
+cas échéant, l’appui à un développement rural intégré aboutissant à des cultures de remplacement économiquement viables. Avant d’appliquer de tels
+programmes de développement rural, on devra tenir compte de facteurs tels
+que l’accès au marché, les ressources disponibles et la situation socioéconomique. Les Parties peuvent convenir d’autres mesures appropriées de
 coopération.
 
 b)
 
 Les Parties facilitent aussi l’échange de renseignements scientifiques et
-techniques et l’exécution de travaux de recherche sur l’élimination de la
-culture illicite.
+techniques et l’exécution de travaux de recherche sur l’élimination de la culture illicite.
 
 c)
 
 Quand elles ont des frontières communes, les Parties s’efforcent de coopérer
 aux programmes d’élimination de la culture illicite dans leurs zones frontalières respectives.
-21
-
-0.812.121.03
-
-Substances thérapeutiques
 
 4. Les Parties adoptent les mesures appropriées pour supprimer ou réduire la demande illicite de stupéfiants et de substances psychotropes en vue de réduire les
 souffrances humaines et de faire disparaître les incitations d’ordre financier au trafic
@@ -1233,8 +1229,16 @@ illicite. Ces mesures peuvent être notamment fondées sur les recommandations d
 l’Organisation des Nations Unies, des institutions spécialisées des Nations Unies
 comme l’Organisation mondiale de la santé, et d’autres organisations internationales
 compétentes, et sur le Schéma multidisciplinaire complet adopté par la Conférence
-internationale sur l’abus et le trafic illicite des drogues tenue en 1987, dans la mesure où celui-ci concerne les efforts des organismes gouvernementaux et non gouvernementaux et l’initiative privée dans les domaines de la prévention, du traitement et
-de la réadaptation. Les Parties peuvent conclure des accords ou arrangements bilatéraux ou multilatéraux visant à supprimer ou à réduire la demande illicite de stupéfiants et de substances psychotropes.
+internationale sur l’abus et le trafic illicite des drogues tenue en 1987, dans la me21
+
+0.812.121.03
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
+sure où celui-ci concerne les efforts des organismes gouvernementaux et non gouvernementaux et l’initiative privée dans les domaines de la prévention, du traitement
+et de la réadaptation. Les Parties peuvent conclure des accords ou arrangements
+bilatéraux ou multilatéraux visant à supprimer ou à réduire la demande illicite de
+stupéfiants et de substances psychotropes.
 5. Les Parties peuvent aussi prendre les mesures nécessaires pour la destruction
 rapide ou l’utilisation licite des stupéfiants, des substances psychotropes et des
 substances inscrites au Tableau I et au Tableau II qui ont été saisis ou confisqués et
@@ -1248,9 +1252,6 @@ transport exploités par des transporteurs commerciaux ne servent pas à la comm
 comprendre la conclusion d’arrangements spéciaux avec les transporteurs commerciaux.
 2. Chaque Partie exige des transporteurs commerciaux qu’ils prennent des précautions raisonnables pour empêcher que leurs moyens de transport ne servent à la
 commission des infractions établies conformément au par. 1 de l’art. 3. Ces précautions peuvent notamment consister:
-
-22
-
 a)
 
 si le transporteur commercial a son établissement principal sur le territoire
@@ -1268,10 +1269,6 @@ iii) à informer les autorités compétentes dans les meilleurs délais de toute
 circonstance suspecte pouvant être liée à la commission des infractions
 établies conformément au par. 1 de l’art. 3.
 
-Trafic illicite de stupéfiants et de substances psychotropes
-
-0.812.121.03
-
 3. Chaque Partie veille à ce qu’aux points d’entrée et de sortie et dans les autres
 zones de contrôle douanier les transporteurs commerciaux et les autorités compétentes coopèrent en vue d’empêcher l’accès non autorisé aux moyens de transport et
 aux chargements et d’appliquer les mesures de sécurité appropriées.
@@ -1281,15 +1278,17 @@ Documents commerciaux et marquage des exportations
 
 1. Chaque Partie exige que les expéditions licites de stupéfiants et de substances
 psychotropes destinées à l’exportation soient accompagnées des documents nécessaires. Outre que les expéditions doivent satisfaire aux prescriptions en matière de
-documentation énoncées à l’art. 31 de la Convention de 1961, à l’art. 31 de la
-Convention de 1961 telle que modifiée et à l’art. 12 de la Convention de 1971, les
-documents commerciaux tels que factures, manifestes, documents douaniers, de
-transport et autres documents d’expédition doivent indiquer les noms des stupéfiants
-et des substances psychotropes faisant l’objet de l’exportation tels qu’ils figurent
-dans les tableaux pertinents de la Convention de 1961, de la Convention de 1961
-telle que modifiée et de la Convention de 1971, la quantité exportée, ainsi que le
-nom et l’adresse de l’exportateur, de l’importateur et, lorsqu’il est connu, ceux du
-destinataire.
+documentation énoncées à l’art. 31 de la Convention de 1961, à l’art. 31 de la Con22
+
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
+
+0.812.121.03
+
+vention de 1961 telle que modifiée et à l’art. 12 de la Convention de 1971, les documents commerciaux tels que factures, manifestes, documents douaniers, de transport et autres documents d’expédition doivent indiquer les noms des stupéfiants et
+des substances psychotropes faisant l’objet de l’exportation tels qu’ils figurent dans
+les tableaux pertinents de la Convention de 1961, de la Convention de 1961 telle que
+modifiée et de la Convention de 1971, la quantité exportée, ainsi que le nom et
+l’adresse de l’exportateur, de l’importateur et, lorsqu’il est connu, ceux du destinataire.
 2. Chaque Partie exige que les expéditions de stupéfiants et de substances psychotropes destinées à l’exportation ne soient pas marquées incorrectement.
 Art. 17
 
@@ -1323,11 +1322,6 @@ c)
 si des preuves de participation à un trafic illicite sont découvertes, prendre
 les mesures appropriées à l’égard du navire, des personnes qui se trouvent à
 bord et de la cargaison.
-23
-
-0.812.121.03
-
-Substances thérapeutiques
 
 5. Lorsqu’une mesure est prise en application du présent article, les Parties intéressées tiennent dûment compte de la nécessité de ne pas porter atteinte à la sécurité de
 la vie en mer et à celle du navire et de sa cargaison, et de ne pas porter préjudice aux
@@ -1336,6 +1330,13 @@ intérêts commerciaux et juridiques de l’Etat du pavillon ou de tout autre Et
 du par. 1 du présent article, subordonner son autorisation à des conditions arrêtées
 d’un commun accord entre lui et l’Etat requérant, notamment en ce qui concerne la
 responsabilité.
+
+23
+
+0.812.121.03
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 7. Aux fins des par. 3 et 4 du présent article, chaque Partie répond sans retard à
 toute demande que lui adresse une autre Partie en vue de déterminer si un navire qui
 bat son pavillon y est autorisé et aux demandes d’autorisation présentées en application du par. 3. Au moment où il devient Partie à la présente Convention, chaque Etat
@@ -1346,12 +1347,11 @@ général notifie à toutes les autres Parties l’autorité désignée par chac
 retard l’Etat du pavillon concerné des résultats de cette mesure.
 9. Les Parties envisageront de conclure des accords ou arrangements bilatéraux ou
 régionaux en vue de donner effet aux dispositions du présent article ou d’en renforcer l’efficacité.
-10. Les mesures prises en application du par. 4 ne sont exécutées que par des navires de guerre ou des aéronefs militaires, ou d’autres navires ou aéronefs à ce dûment
-habilités portant visiblement une marque extérieure et identifiables comme étant au
-service de l’Etat.
-11. Toute mesure prise conformément au présent article tient dûment compte
-conformément au droit international de la mer, de la nécessité de ne pas empiéter sur
-les droits et obligations et l’exercice de la compétence des Etats côtiers, ni de porter
+10. Les mesures prises en application du par. 4 ne sont exécutées que par des navires de guerre ou des aéronefs militaires, ou d’autres navires ou aéronefs à ce
+dûment habilités portant visiblement une marque extérieure et identifiables comme
+étant au service de l’Etat.
+11. Toute mesure prise conformément au présent article tient dûment compte conformément au droit international de la mer, de la nécessité de ne pas empiéter sur les
+droits et obligations et l’exercice de la compétence des Etats côtiers, ni de porter
 atteinte à ces droits, obligations ou compétence.
 Art. 18
 
@@ -1361,18 +1361,14 @@ Zones franches et ports francs
 zones franches et les ports francs, des mesures qui ne sont pas moins strictes que
 celles qu’elles appliquent dans les autres parties de leur territoire.
 2. Les Parties s’efforcent:
-a)
 
 24
 
-de surveiller le mouvement des marchandises et des personnes dans les zones franches et les ports francs et, à cette fin, habilitent les autorités compétentes à procéder à la visite des chargements et des navires entrant et sortant,
-y compris les navires de plaisance et de pêche, de même que les aéronefs et
-véhicules et, lorsqu’il y a lieu, à fouiller les membres de l’équipage et les
-passagers ainsi que leurs bagages;
+a)
 
-Trafic illicite de stupéfiants et de substances psychotropes
-
-0.812.121.03
+de surveiller le mouvement des marchandises et des personnes dans les
+zones franches et les ports francs et, à cette fin, habilitent les autorités compétentes à procéder à la visite des chargements et des navires entrant et sortant, y compris les navires de plaisance et de pêche, de même que les aéronefs et véhicules et, lorsqu’il y a lieu, à fouiller les membres de l’équipage et
+les passagers ainsi que leurs bagages;
 
 b)
 
@@ -1383,9 +1379,14 @@ franches et les ports francs ou qui en sortent;
 
 c)
 
-d’établir et de maintenir des systèmes de surveillance dans les bassins et entrepôts portuaires ainsi qu’aux aéroports et aux postes frontière dans les zones franches et les ports francs.
+d’établir et de maintenir des systèmes de surveillance dans les bassins et entrepôts portuaires ainsi qu’aux aéroports et aux postes frontière dans les
+zones franches et les ports francs.
+
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
 
 Art. 19
+
+0.812.121.03
 
 Utilisation des services postaux
 
@@ -1436,13 +1437,6 @@ Fonctions de la Commission
 
 La Commission est habilitée à examiner toutes les questions ayant trait aux buts de
 la présente Convention, et en particulier:
-
-25
-
-0.812.121.03
-
-Substances thérapeutiques
-
 a)
 
 Sur la base des renseignements présentés par les Parties conformément à
@@ -1458,11 +1452,16 @@ c)
 La Commission peut appeler l’attention de l’Organe sur toutes les questions
 qui peuvent avoir trait aux fonctions de celui-ci.
 
+25
+
+0.812.121.03
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 d)
 
-La Commission prend les mesures qu’elle juge appropriées en ce qui
-concerne toute question qui lui est renvoyée par l’Organe en application du
-par. lb) de l’art. 22.
+La Commission prend les mesures qu’elle juge appropriées en ce qui concerne toute question qui lui est renvoyée par l’Organe en application du par.
+lb) de l’art. 22.
 
 e)
 
@@ -1506,13 +1505,6 @@ contiendra aussi l’avis de la Partie intéressée si celle-ci le demande.
 2. Toute Partie sera invitée à se faire représenter aux séances de l’Organe au cours
 desquelles une question l’intéressant directement doit être examinée en application
 du présent article.
-
-26
-
-Trafic illicite de stupéfiants et de substances psychotropes
-
-0.812.121.03
-
 3. Dans les cas où une décision de l’Organe adoptée en vertu du présent article n’est
 pas unanime, l’opinion de la minorité doit être exposée.
 4. Les décisions de l’Organe en vertu du présent article doivent être prises à la
@@ -1520,6 +1512,12 @@ majorité des deux tiers du nombre total des membres de l’Organe.
 5. Dans l’exercice des fonctions qui lui incombent en vertu de l’al. a) du par. 1 du
 présent article, l’Organe préserve le caractère confidentiel de toutes les informations
 qu’il pourra avoir.
+26
+
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
+
+0.812.121.03
+
 6. L’exécution des traités ou des accords conclus entre Parties conformément aux
 dispositions de la présente Convention ne relève pas de la responsabilité incombant
 à l’Organe en vertu du présent article.
@@ -1560,13 +1558,6 @@ Signature
 La présente Convention sera ouverte, du 20 décembre 1988 au 28 février 1989, à
 l’Office des Nations Unies à Vienne et ensuite, jusqu’au 20 décembre 1989, au
 Siège de l’Organisation des Nations Unies à New York, à la signature:
-
-27
-
-0.812.121.03
-
-Substances thérapeutiques
-
 a)
 
 de tous les Etats;
@@ -1580,18 +1571,25 @@ c)
 des organisations régionales d’intégration économique ayant compétence en
 matière de négociation, de conclusion et d’application d’accords inter nationaux relatifs à des questions faisant l’objet de la présente Convention les références dans la Convention aux Parties, Etats ou services nationaux étant
 applicables à ces organisations dans la limite de leur compétence.
+27
 
+0.812.121.03
 Art. 27
+
+Substances thérapeutiques. Matériel médical et de laboratoire
 
 Ratification, acceptation, approbation ou acte de confirmation
 formelle
 
-1. La présente Convention est soumise à la ratification, l’acceptation ou l’approbation des Etats et de la Namibie, représentée par le Conseil des Nations Unies pour
-la Namibie, et à un acte de confirmation formelle des organisations régionales
-d’intégration économique visées à l’al. c) de l’art. 26. Les instruments de ratification, d’acceptation ou d’approbation et les instruments relatifs aux actes de confirmation formelle seront déposés auprès du Secrétaire général.
+1. La présente Convention est soumise à la ratification, l’acceptation ou
+l’approbation des Etats et de la Namibie, représentée par le Conseil des Nations
+Unies pour la Namibie, et à un acte de confirmation formelle des organisations
+régionales d’intégration économique visées à l’al. c) de l’art. 26. Les instruments de
+ratification, d’acceptation ou d’approbation et les instruments relatifs aux actes de
+confirmation formelle seront déposés auprès du Secrétaire général.
 2. Dans leurs instruments de confirmation formelle, les organisations régionales
-d’intégration économique préciseront l’étendue de leur compétence dans les domaines relevant de la présente Convention. En outre, ces organisations informeront le
-Secrétaire général de toute modification apportée à l’étendue de leur compétence
+d’intégration économique préciseront l’étendue de leur compétence dans les domaines relevant de la présente Convention. En outre, ces organisations informeront
+le Secrétaire général de toute modification apportée à l’étendue de leur compétence
 dans les domaines relevant de la Convention.
 Art. 28
 
@@ -1617,20 +1615,21 @@ Namibie, représentée par le Conseil pour la Namibie.
 2. Pour chacun des Etats et pour la Namibie, représentée par le Conseil pour la
 Namibie, qui ratifieront, accepteront ou approuveront la présente Convention ou y
 adhéreront après le dépôt du vingtième instrument de ratification, d’acceptation,
-d’approbation ou d’adhésion, la Convention entrera en vigueur le quatre-vingt28
-
-Trafic illicite de stupéfiants et de substances psychotropes
-
-0.812.121.03
-
-dixième jour après le dépôt de son instrument de ratification, d’acceptation
+d’approbation ou d’adhésion, la Convention entrera en vigueur le quatre-vingtdixième jour après le dépôt de son instrument de ratification, d’acceptation
 d’approbation ou d’adhésion.
 3. Pour chaque organisation régionale d’intégration économique visée à l’al. c) de
 l’art. 26 qui déposera un instrument relatif à un acte de confirmation formelle ou un
 instrument d’adhésion, la Convention entrera en vigueur à la plus éloignée des deux
 dates suivantes: le quatre-vingt-dixième jour après ledit dépôt ou la date à laquelle la
 Convention entrera en vigueur conformément au par. 1 du présent article.
+
+28
+
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
+
 Art. 30
+
+0.812.121.03
 
 Dénonciation
 
@@ -1667,7 +1666,13 @@ conciliation, d’arbitrage ou de recours à des organismes régionaux, par voie
 2. Tout différend de cette nature qui ne peut être réglé par les moyens prévus au par.
 1 du présent article est soumis, à la demande de l’un quelconque des Etats Parties au
 différend, à la Cour internationale de Justice, pour décision.
-
+3. Si une organisation régionale d’intégration économique visée à l’al. c) de l’art. 26
+est partie à un différend qui ne peut être réglé de la manière prévue au par. 1 du
+présent article, elle peut, par l’intermédiaire d’un Etat Membre de l’Organisation des
+Nations Unies, prier le Conseil de demander un avis consultatif à la Cour internationale de Justice en vertu de l’art. 65 du Statut de la Cour, avis qui sera considéré
+comme décisif.
+4. Chaque Etat, au moment où il signe, ratifie, accepte ou approuve la présente
+Convention ou y adhère, ou chaque organisation régionale d’intégration économique, au moment de la signature, du dépôt d’un acte de confirmation formelle ou
 6
 
 RS 0.120
@@ -1676,18 +1681,11 @@ RS 0.120
 
 0.812.121.03
 
-Substances thérapeutiques
+Substances thérapeutiques. Matériel médical et de laboratoire
 
-3. Si une organisation régionale d’intégration économique visée à l’al. c) de l’art. 26
-est partie à un différend qui ne peut être réglé de la manière prévue au par. 1 du
-présent article, elle peut, par l’intermédiaire d’un Etat Membre de l’Organisation des
-Nations Unies, prier le Conseil de demander un avis consultatif à la Cour internationale de Justice en vertu de l’art. 65 du Statut de la Cour, avis qui sera considéré
-comme décisif.
-4. Chaque Etat, au moment où il signe, ratifie, accepte ou approuve la présente
-Convention ou y adhère, ou chaque organisation régionale d’intégration économique, au moment de la signature, du dépôt d’un acte de confirmation formelle ou de
-l’adhésion, peut déclarer qu’il ne se considère pas lié par les dispositions des par. 2
-et 3 du présent article. Les autres Parties ne sont pas liées par les dispositions des
-par. 2 et 3 envers une Partie qui a fait une telle déclaration.
+de l’adhésion, peut déclarer qu’il ne se considère pas lié par les dispositions des
+par. 2 et 3 du présent article. Les autres Parties ne sont pas liées par les dispositions
+des par. 2 et 3 envers une Partie qui a fait une telle déclaration.
 5. Toute Partie qui a fait une déclaration en vertu du par. 4 du présent article peut à
 tout moment retirer cette déclaration par une notification adressée au Secrétaire
 général.
@@ -1707,7 +1705,7 @@ Fait à Vienne, en un exemplaire original, le 20 décembre 1988.
 
 30
 
-Trafic illicite de stupéfiants et de substances psychotropes
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
 
 0.812.121.03
 Annexe
@@ -1754,9 +1752,9 @@ sulfurique sont expressément exclus).
 
 0.812.121.03
 
-Substances thérapeutiques
+Substances thérapeutiques. Matériel médical et de laboratoire
 
-Champ d'application le 5 avril 20127
+Champ d’application le 11 mars 20157
 Etats parties
 
 Ratification
@@ -1970,12 +1968,10 @@ Entrée en vigueur
 1997
 1999
 
-RO 2006 531, 2007 4217, 2012 2375. Une version du champ d’application mise à jour est
-publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+RO 2006 531, 2007 4217, 2012 2375, 2015 941. Une version du champ d’application
+mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
-0.812.121.03
-
-Trafic illicite de stupéfiants et de substances psychotropes
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
 
 Etats parties
 
@@ -1992,7 +1988,7 @@ Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba*
 Danemark* **
@@ -2071,6 +2067,8 @@ Indonésie*
 5 novembre
 27 mars
 23 février
+
+0.812.121.03
 
 Entrée en vigueur
 
@@ -2210,7 +2208,7 @@ Entrée en vigueur
 
 0.812.121.03
 
-Substances thérapeutiques
+Substances thérapeutiques. Matériel médical et de laboratoire
 
 Etats parties
 
@@ -2260,8 +2258,8 @@ Monténégro
 Mozambique
 Myanmar*
 Namibie
+Nauru
 Népal
-Nicaragua
 
 7 décembre
 22 juillet
@@ -2304,8 +2302,8 @@ Nicaragua
 8 juin
 11 juin
 6 mars
+12 juillet
 24 juillet
-4 mai
 
 34
 
@@ -2352,8 +2350,8 @@ Entrée en vigueur
 1998 A
 1991 A
 2009 A
+2012 A
 1991 A
-1990
 
 7 mars
 1993
@@ -2424,13 +2422,12 @@ Entrée en vigueur
 9 septembre 1991
 4 juin
 2009
+10 octobre
+2012
 22 octobre
 1991
-11 novembre 1990
 
-0.812.121.03
-
-Trafic illicite de stupéfiants et de substances psychotropes
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
 
 Etats parties
 
@@ -2439,68 +2436,99 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Nicaragua
+4 mai
+Niger
+10 novembre
+Nigéria
+1er novembre
+Nioué
+16 juillet
+Norvège
+14 novembre
+Nouvelle-Zélande
+16 décembre
+Oman
+15 mars
+Ouganda
+20 août
+Ouzbékistan
+24 août
+Pakistan
+25 octobre
+Panama*
+13 janvier
+Paraguay
+23 août
+Pays-Bas* **
+8 septembre
+Aruba*
+10 mars
+Curaçao*
+10 mars
+Partie caraïbe
+(Bonaire, Sint Eustatius et Saba)* 10 mars
+Sint Maarten*
+10 mars
+Pérou*
+16 janvier
+Philippines
+7 juin
+Pologne
+26 mai
+Portugal**
+3 décembre
+Qatar
+4 mai
+République centrafricaine
+15 octobre
+République dominicaine
+21 septembre
+République tchèque
+30 décembre
+Roumanie
+21 janvier
+Royaume-Uni* **
+28 juin
+Anguilla*
+8 février
+Bermudes*
+8 février
+Gibraltar*
+2 juillet
+Guernesey*
+3 avril
+Ile de Man*
+2 décembre
+Iles Cayman*
+8 février
+Iles Turques et Caïques*
+8 février
+Iles Vierges britanniques*
+8 février
+Jersey*
+7 juillet
+Montserrat*
+8 février
+Russie
+17 décembre
+Rwanda
+13 mai
+Sainte-Lucie
+21 août
+Saint-Kitts-et-Nevis
+19 avril
+Saint-Marin*
+10 octobre
+
+0.812.121.03
+
 Entrée en vigueur
 
-Niger
-Nigéria
-Norvège
-Nouvelle-Zélande
-Oman
-Ouganda
-Ouzbékistan
-Pakistan
-Panama*
-Paraguay
-Pays-Bas* **
-Aruba*
-Curaçao*
-Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)*
-Sint Maarten*
-Pérou*
-Philippines
-Pologne
-Portugal**
-Qatar
-République centrafricaine
-République dominicaine
-République tchèque
-Roumanie
-Royaume-Uni* **
-Anguilla*
-Bermudes*
-Guernesey*
-Ile de Man*
-Iles Cayman*
-Iles Turques et Caïques*
-Iles Vierges britanniques*
-Jersey*
-Montserrat*
-Russie
-Rwanda
-Sainte-Lucie
-Saint-Kitts-et-Nevis
-Saint-Marin*
-Saint-Siège*
-Saint-Vincent-et-les Grenadines
-Samoa
-
-10 novembre
-1er novembre
-14 novembre
-16 décembre
-15 mars
-20 août
-24 août
-25 octobre
-13 janvier
-23 août
-8 septembre
-10 mars
-10 mars
-
+1990
 1992 A
 1989
+2012 A
 1994
 1998
 1991 A
@@ -2513,8 +2541,10 @@ Samoa
 1999
 1999
 
+11 novembre
 8 février
 11 novembre
+14 octobre
 12 février
 16 mars
 13 juin
@@ -2527,8 +2557,10 @@ Samoa
 10 mars
 10 mars
 
+1990
 1993
 1990
+2012
 1995
 1999
 1991
@@ -2540,36 +2572,6 @@ Samoa
 1993
 1999
 1999
-
-10 mars
-10 mars
-16 janvier
-7 juin
-26 mai
-3 décembre
-4 mai
-15 octobre
-21 septembre
-30 décembre
-21 janvier
-28 juin
-8 février
-8 février
-3 avril
-2 décembre
-8 février
-8 février
-8 février
-7 juillet
-8 février
-17 décembre
-13 mai
-21 août
-19 avril
-10 octobre
-25 janvier
-17 mai
-19 août
 
 1999
 1999
@@ -2585,6 +2587,7 @@ Samoa
 1991
 1995
 1995
+2014
 2002
 1993
 1995
@@ -2597,9 +2600,6 @@ Samoa
 1995 A
 1995 A
 2000 A
-2012
-1994 A
-2005 A
 
 10 mars
 10 mars
@@ -2615,6 +2615,7 @@ Samoa
 26 septembre
 8 février
 8 février
+2 juillet
 3 avril
 2 décembre
 8 février
@@ -2627,9 +2628,6 @@ Samoa
 19 novembre
 18 juillet
 8 janvier
-24 avril
-15 août
-17 novembre
 
 1999
 1999
@@ -2645,6 +2643,7 @@ Samoa
 1991
 1995
 1995
+2014
 2002
 1993
 1995
@@ -2657,15 +2656,12 @@ Samoa
 1995
 1995
 2001
-2012
-1994
-2005
 
 35
 
 0.812.121.03
 
-Substances thérapeutiques
+Substances thérapeutiques. Matériel médical et de laboratoire
 
 Etats parties
 
@@ -2674,6 +2670,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Saint-Siège*
+Saint-Vincent-et-les Grenadines
+Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie
@@ -2693,6 +2692,7 @@ Tadjikistan
 Tanzanie*
 Tchad
 Thaïlande*
+Timor-Leste
 Togo
 Tonga
 Trinité-et-Tobago
@@ -2709,6 +2709,9 @@ Yémen**
 Zambie
 Zimbabwe
 
+25 janvier
+17 mai
+19 août
 20 juin
 27 novembre
 12 mars
@@ -2728,6 +2731,7 @@ Zimbabwe
 17 avril
 9 juin
 3 mai
+3 juin
 1er août
 29 avril
 17 février
@@ -2744,13 +2748,13 @@ Zimbabwe
 28 mai
 30 juillet
 
-*
-**
-
 36
 
 Entrée en vigueur
 
+2012
+1994 A
+2005 A
 1996 A
 1989
 2001 S
@@ -2770,6 +2774,7 @@ Entrée en vigueur
 1996
 1995 A
 2002 A
+2014 A
 1990
 1996 A
 1995
@@ -2786,6 +2791,9 @@ Entrée en vigueur
 1993
 1993 A
 
+24 avril
+15 août
+17 novembre
 18 septembre
 11 novembre
 27 avril
@@ -2805,6 +2813,7 @@ Entrée en vigueur
 16 juillet
 7 septembre
 1er août
+1er septembre
 11 novembre
 28 juillet
 18 mai
@@ -2821,6 +2830,9 @@ Entrée en vigueur
 26 août
 28 octobre
 
+2012
+1994
+2005
 1996
 1990
 1992
@@ -2840,6 +2852,7 @@ Entrée en vigueur
 1996
 1995
 2002
+2014
 1990
 1996
 1995
@@ -2856,16 +2869,25 @@ Entrée en vigueur
 1993
 1993
 
-Réserves et déclarations
-Objections
-Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+Trafic illicite de stupéfiants et de substances psychotropes. Conv.
 
-Trafic illicite de stupéfiants et de substances psychotropes
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
 
 0.812.121.03
+
+Entrée en vigueur
+
+* Réserves et déclarations
+** Objections
+Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
+publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
+site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 Réserves et déclarations
 Suisse8
@@ -2891,4 +2913,4 @@ Art. 1 al. 1 de l’AF du 16 mars 2005 (RO 2006 529)
 
 38
 
-Substances thérapeutiques
+Substances thérapeutiques. Matériel médical et de laboratoire
