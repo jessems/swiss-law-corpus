@@ -4,8 +4,8 @@ sr: "131.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga"
 title: "Costituzione del Cantone di Soletta, dell'8 giugno 1986"
 lang: "it"
-version: "2014-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20140924/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20140924-it-pdf-a.pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20150311/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20150311-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 del Cantone di Soletta
-dell’8 giugno 1986 (Stato 24 settembre 2014)2
+dell’8 giugno 1986 (Stato 11 marzo 2015)2
 
 Il Popolo del Cantone di Soletta,
 conscio della sua responsabilità dinanzi a Dio nei confronti dell’essere umano, della
@@ -51,8 +51,7 @@ zioni in comune.
 Accettata nella votazione popolare dell’8 giu. 1986, in vigore dal 1° gen. 1988. Garanzia
 dell’AF del 21 set. 1987 (FF 1987 III 229 art. 1, II 526).
 1
-Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. della
-presente Raccolta.
+Dal testo originale tedesco.
 2
 La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il
 conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente
@@ -402,7 +401,8 @@ b.
 l’emanazione, l’abrogazione o la modifica di una legge;
 
 c.11 l’emanazione di un decreto del Gran Consiglio; non sono tuttavia ammesse
-iniziative riguardo alle decisioni menzionate nell’articolo 37, eccettuate le iniziative in materia di budget globale di cui all’articolo 33a;
+iniziative riguardo alle decisioni menzionate nell’articolo 37, eccettuate le
+iniziative in materia di budget globale di cui all’articolo 33a;
 d.
 
 il deposito di un’iniziativa cantonale in sede federale.
@@ -1913,28 +1913,39 @@ Art. 115
 Protezione della natura e del paesaggio
 
 Il Cantone e i Comuni proteggono e conservano gli spazi vitali della fauna e della
-flora indigene, nonché i siti e paesaggi caratteristici.
+flora indigene, nonché i siti e paesagg
+i caratteristici.
 Art. 116
 
 Approvvigionamento idrico
 
 Il Cantone e i Comuni assicurano un approvvigionamento con acqua potabile e industriale che soddisfi al fabbisogno idrico regionale.
-Art. 117
+Art. 11766
 
 Approvvigionamento energetico
 
-Il Cantone e i Comuni possono prendere provvedimenti per assicurare un approvvigionamento energetico rispettoso dell’ambiente ed economico, nonché un’utilizzazione moderata dell’energia.
+1 Il Cantone e i Comuni possono prendere provvedimenti per assicurare un approv-
+
+vigionamento energetico che promuova lo sviluppo economico, che sia rispettoso
+dell’ambiente, sicuro e gestito in modo economico.
 
 65
+66
 
 28
 
 Abrogato nella votazione popolare del 26 set. 2010, con effetto dal 1° ago. 2012.
 Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
+Accettato nella votazione popolare del 18 mag. 2014, in vigore dal 7 lug. 2015. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 3, 2014 7845).
 
 131.221
 
 Soletta
+
+2 Promuovono un consumo energetico parsimonioso, l’uso efficiente dell’energia,
+
+l’impiego di fonti di energia rinnovabili e la decentralizzazione dell’approvvigionamento energetico.
 
 VI. Assetto del territorio e trasporti
 Art. 118
@@ -1953,9 +1964,9 @@ Trasporti
 
 1 Il Cantone e i Comuni politici disciplinano il settore dei trasporti e delle strade.
 2 Essi promuovono insieme i trasporti pubblici.
-3 Il Cantone e i Comuni politici provvedono affinché l’ordinamento del traffico ri-
+3 Il Cantone e i Comuni politici provvedono affinché l’ordinamento del traffico
 
-spetti l’ambiente e sia per quanto possibile favorevole sotto il profilo economico.
+rispetti l’ambiente e sia per quanto possibile favorevole sotto il profilo economico.
 
 VII. Economia
 Art. 121
@@ -1979,8 +1990,19 @@ sue proprie attività che rivestano un’importanza economica.
 5 Esso prende provvedimenti per limitare quanto possibile la densità normativa e
 
 l’onere amministrativo per le imprese, segnatamente le piccole e medie imprese
-(PMI).66
+(PMI).67
+
+67
+
+Accettato nella votazione popolare dell’11 mar. 2009, in vigore dall’11 mar. 2009.
+Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 1 195).
+
+29
+
+131.221
 Art. 122
+
+Costituzioni cantonali
 
 Agricoltura
 
@@ -1990,17 +2012,7 @@ impatto ambientale.
 2 Esso sostiene provvedimenti volti a conservare e promuovere le aziende familiari
 
 indipendenti.
-66
-
-Accettato nella votazione popolare dell’11 mar. 2009, in vigore dall’11 mar. 2009.
-Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 1 195).
-
-29
-
-131.221
 Art. 123
-
-Costituzioni cantonali
 
 Economia forestale
 
@@ -2033,12 +2045,23 @@ ne. Rimangono salvi i diritti privati già esistenti.
 
 nomicamente l’attività di cui si tratta. Il Cantone può esercitare esso stesso questi
 diritti o delegarli a terzi.
-Art. 12767
+Art. 12768
 Art. 128
 
 Prescrizioni di polizia economica
 
 Il Cantone e i Comuni politici possono emanare prescrizioni per assicurare un esercizio razionale delle attività economiche.
+
+68
+
+30
+
+Abrogato nella votazione popolare del 4 dic. 1994, con effetto dal 16 dic. 1994. Garanzia
+dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 5, 1995 III 1241).
+
+131.221
+
+Soletta
 
 Sezione 7:
 
@@ -2054,18 +2077,6 @@ conforme alla sua destinazione.
 2 Il patrimonio finanziario dev’essere amministrato conformemente alle leggi del
 
 mercato, tenuto conto dell’interesse pubblico.
-
-67
-
-30
-
-Abrogato nella votazione popolare del 4 dic. 1994, con effetto dal 16 dic. 1994. Garanzia
-dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 5, 1995 III 1241).
-
-131.221
-
-Soletta
-
 Art. 130
 
 Principi di politica finanziaria
@@ -2147,6 +2158,11 @@ la tassa sui veicoli a motore;
 i.
 
 la tassa sui natanti;
+31
+
+131.221
+
+Costituzioni cantonali
 
 k.
 
@@ -2161,23 +2177,18 @@ la tassa sui cani.
 cessarie.
 3 L’introduzione di nuove imposte cantonali richiede una base costituzionale.
 
-31
-
-131.221
 Art. 133
-
-Costituzioni cantonali
 
 Principi per la riscossione delle imposte
 
 1 Tutti i contribuenti sono tenuti a partecipare alle spese del Cantone proporzional-
 
-mente ai loro mezzi. I redditi straordinari e non periodici possono essere tassati separatamente.68 Occorre preservare la volontà produttiva del singolo e l’efficienza
+mente ai loro mezzi. I redditi straordinari e non periodici possono essere tassati separatamente.69 Occorre preservare la volontà produttiva del singolo e l’efficienza
 dell’economia.
 2 Le imposte delle persone fisiche devono essere calcolate in modo da non comporta-
 
 re oneri supplementari importanti in caso di matrimonio; sono fatti salvi gli sgravi
-fiscali di cui all’articolo 134.69
+fiscali di cui all’articolo 134.70
 3 Nell’imposizione del reddito e della sostanza devono essere applicati i principi di
 
 un’adeguata progressività. Questi principi possono essere applicati anche ad altre
@@ -2202,7 +2213,8 @@ loro proprietari;
 
 d.
 
-la previdenza individuale, segnatamente la costituzione di un patrimonio adeguato;
+la previdenza individuale, segnatamente la costituzione di un patrimonio
+adeguato;
 
 e.
 
@@ -2215,15 +2227,9 @@ Tempi di crisi
 In tempi di crisi si può derogare ai principi ordinari della riscossione delle imposte al
 fine di adempiere compiti straordinari dello Stato; queste deroghe devono tuttavia
 essere limitate nel tempo ed essere decise in via legislativa.
-Art. 136
 
-Perequazione finanziaria
-
-Mediante la perequazione finanziaria devono essere create condizioni equilibrate nel
-carico fiscale e nelle prestazioni dei Comuni.
-
-68
 69
+70
 
 32
 
@@ -2236,6 +2242,13 @@ dell’AF del 21 giu. 1989 (FF 1989 II 776 art. 1 n. 4, I 457).
 131.221
 
 Soletta
+
+Art. 136
+
+Perequazione finanziaria
+
+Mediante la perequazione finanziaria devono essere create condizioni equilibrate nel
+carico fiscale e nelle prestazioni dei Comuni.
 
 Sezione 8:
 Disposizioni concernenti la revisione della Costituzione e disposizioni
@@ -2289,17 +2302,18 @@ principio, con o senza varianti; nei successivi lavori di elaborazione della nuo
 4 L’autorità incaricata della revisione sottopone al Popolo il progetto di Costituzione
 
 totalmente riveduta dopo averne deliberato in duplice lettura, con almeno un mese
-d’intervallo fra la prima e la seconda lettura. Essa può chiedere al Popolo di pronunciarsi simultaneamente sull’intera Costituzione o su sue parti, con o senza varianti.
-5 Se il Popolo respinge la Costituzione o parte di essa, l’autorità incaricata della re-
-
-visione elabora un secondo progetto. Se anche questo progetto è respinto dal Popolo,
-la revisione totale è considerata non riuscita.
 
 33
 
 131.221
 
 Costituzioni cantonali
+
+d’intervallo fra la prima e la seconda lettura. Essa può chiedere al Popolo di pronunciarsi simultaneamente sull’intera Costituzione o su sue parti, con o senza varianti.
+5 Se il Popolo respinge la Costituzione o parte di essa, l’autorità incaricata della re-
+
+visione elabora un secondo progetto. Se anche questo progetto è respinto dal Popolo,
+la revisione totale è considerata non riuscita.
 
 II. Disposizioni transitorie
 Art. 140
@@ -2311,7 +2325,7 @@ Art. 141
 
 Abrogazioni
 
-1 La Costituzione del Cantone di Soletta del 23 ottobre 188770 è abrogata. I suoi
+1 La Costituzione del Cantone di Soletta del 23 ottobre 188771 è abrogata. I suoi
 
 articoli 24, 26, 27 e 28 rimangono tuttavia applicabili a titolo transitorio, ma al massimo fino al rinnovo integrale del Gran Consiglio nel 1993.
 2 Le disposizioni del diritto attualmente in vigore il cui contenuto risulti contrario al-
@@ -2345,6 +2359,17 @@ popolari è retto da un’ordinanza del Gran Consiglio.
 2 Le richieste del Popolo ammissibili secondo la Costituzione del 23 ottobre 1887
 
 possono ancora essere presentate fino al 30 giugno 1989.
+
+71
+
+34
+
+Raccolta ufficiale delle leggi e delle ordinanze del Canton Soletta [GS 60 47]
+
+131.221
+
+Soletta
+
 Art. 145
 
 Periodi amministrativi
@@ -2357,16 +2382,6 @@ Domande di acquisto della cittadinanza
 
 Se pendenti al momento dell’entrata in vigore della presente Costituzione, le domande di acquisto della cittadinanza presentate da Svizzeri sono trattate dal Consiglio di
 Stato.
-70
-
-34
-
-Raccolta ufficiale delle leggi e delle ordinanze del Canton Soletta [GS 60 47]
-
-131.221
-
-Soletta
-
 Art. 147
 
 Corte criminale
@@ -2394,7 +2409,7 @@ b.
 
 i coniugi, nonché mogli e mariti di fratelli e sorelle.
 
-Art. 14971
+Art. 14972
 
 Privatizzazione della Banca cantonale
 
@@ -2406,7 +2421,7 @@ Stato prende definitivamente tutte le decisioni necessarie.
 
 nario della Banca cantonale solettese, fermo stante il suo diritto di approvazione.
 
-71
+72
 
 Accettato nella votazione popolare del 4 dic. 1994, in vigore dal 14 mar. 1996. Garanzia
 dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 5, 1995 III 1241).
@@ -2419,6 +2434,7 @@ Costituzioni cantonali
 
 Indice delle materie
 I numeri indicano gli articoli e parti d’articolo della Costituzione
+Ambiente 144 ss
 Amnistia 76
 Amministrazione
 – cantonale 84
@@ -2434,6 +2450,9 @@ Amministrazione
 – sulle professioni sanitarie 100
 – sulle scuole
 – private 108
+Approvvigionamento
+– energetico 117
+– indrico 116
 Arresto 19
 – giudice dell’ 90
 Associazioni
@@ -2467,12 +2486,12 @@ Autorità
 – Gran Consiglio 66 ss
 – gratuità del procedimento dinanzi a 18
 – tribunali 87 ss
-Banca cantonale 149
-Base legale
-– limiti dei diritti fondamentali 21
 
 36
 
+Banca cantonale 149
+Base legale
+– limiti dei diritti fondamentali 21
 – nuovi compiti ai Comuni 45
 Bilancio
 – approvazione del bilancio provvisionale 74
@@ -2522,13 +2541,13 @@ scuola 109
 – altre scuole pubbliche 105
 – istituti pedagogici speciali 105
 – istruzione civica 112
-– limiti dei diritti fondamentali 21
-– lotta tra le parti sociali 18
 
 131.221
 
 Soletta
 
+– limiti dei diritti fondamentali 21
+– lotta tra le parti sociali 18
 – membro della Confederazione 1
 – mezzi di comunicazione sociale 103
 – obiettivi
@@ -2586,9 +2605,9 @@ di guerra 93
 – vigilanza
 – sugli ospedali 101
 – sulle aree boschive 123
+
 – sulle parrocchie 57
 – sulle professioni sanitarie 100
-
 – sulle scuole
 – private 108
 Censura
@@ -2643,12 +2662,12 @@ Comune (i) 45 ss
 – politici 45, 49
 – compiti 50
 – riscossione di
-– imposte 46
-– tributi 46
 
 37
 
 131.221
+– imposte 46
+– tributi 46
 – sovranità territoriale 49
 – territorio 49
 – consorzi intercomunali 48
@@ -2705,12 +2724,12 @@ Comunità religiose
 – organizzazione delle comunità religiose
 riconosciute quali enti di diritto pubblico
 54
-Conflitti di competenza 76
 
 38
 
 Costituzioni cantonali
 
+Conflitti di competenza 76
 Consiglieri degli Stati
 – elezione dei 39
 Consiglieri nazionali
@@ -2765,10 +2784,10 @@ Consorzi intercomunali 48
 Conti dell’esercizio 13
 Costituente
 – revisione totale della Costituzione 139
-Costituzione cantonale
 
 Soletta
 
+Costituzione cantonale
 – disposizioni transitorie 140
 – divisione dei poteri 58
 – garanzia del diritto dei Comuni di autogestirsi 45
@@ -2820,9 +2839,9 @@ Diritti (o)
 – di credo, di coscienza e di culto 10
 – di domicilio 15
 – di opinione e d’informazione 11
-– di riunione e di associazione 13
 
 131.221
+– di riunione e di associazione 13
 – economica 17
 – personale e tutela della sfera privata 8
 – limiti dei diritti fondamentali 21
@@ -2879,11 +2898,11 @@ Elezioni
 – dei membri del
 – Consiglio degli Stati 27
 – Consiglio di Stato 27
-– ripartizione dei seggi 67
 
 39
 
 131.221
+– ripartizione dei seggi 67
 – Consiglio nazionale 27
 – Gran Consiglio 27
 – circondari elettorali 43
@@ -2940,12 +2959,12 @@ confini dei Comuni 47
 – membri dei Tribunali 75
 – procuratore in capo dei minorenni 75
 – procuratore pubblico superiore 75
-– procuratori dei minorenni 75
 
 40
 
 Costituzioni cantonali
 
+– procuratori dei minorenni 75
 – procuratori pubblici 75
 – organizzazione 69
 – partecipazione alle sedute del Gran Consiglio 70
@@ -3405,12 +3424,12 @@ Uguaglianza
 – dinanzi alla legge 7
 – uguaglianza giuridica 5, 7, 143
 – lavoro di pari valore 8
-Unità
 
 44
 
 Costituzioni cantonali
 
+Unità
 – delega di compiti a unità amministrative 85
 Vigilanza
 – degli ospedali e dei ricoveri 101
