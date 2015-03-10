@@ -4,8 +4,8 @@ sr: "131.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga"
 title: "Constitution du canton de Soleure, du 8 juin 1986"
 lang: "fr"
-version: "2014-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20140924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20140924-fr-pdf-a.pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20150311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20150311-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du canton de Soleure
-du 8 juin 1986 (Etat le 24 septembre 2014)2
+du 8 juin 1986 (Etat le 11 mars 2015)2
 
 Le peuple du canton de Soleure,
 conscient d’être responsable devant Dieu, de l’être humain, de la communauté et du
@@ -59,8 +59,7 @@ Relations avec les communes
 Acceptée en votation populaire du 8 juin 1986, en vigueur depuis le 1er janv. 1988. Garantie de
 l’Ass. féd. du 21 sept. 1987 (FF 1987 III 261 art. 1, II 626).
 1
-Le texte en langue originale est publié, sous le même chiffre, dans l’édition allemande du
-présent recueil.
+Texte original allemand.
 2
 Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce
 fait différer temporairement de la publication cantonale. La date de l’état est celle du
@@ -215,9 +214,9 @@ Art. 19
 
 Garanties accordées en cas de privation de liberté
 
-1 Une personne ne peut être privée de sa liberté que dans les cas et selon les procédu-
+1 Une personne ne peut être privée de sa liberté que dans les cas et selon les procé-
 
-res prévus par la loi.
+dures prévus par la loi.
 2 Celui qui est privé de sa liberté de mouvement doit être informé sans retard et dans
 
 une langue qu’il comprend des motifs de cette mesure.
@@ -557,7 +556,8 @@ sont visées à la let. e;
 d.19 les lois ainsi que les traités internationaux et concordats dont le contenu tient
 lieu de loi, quand ils ont été adoptés par moins des deux tiers des membres
 présents du Grand Conseil;
-e.20 les arrêtés du Grand Conseil qui portent sur des dépenses nouvelles et uniques dont le montant excède 5 millions de francs ou sur des dépenses annuellement renouvelables dont le montant excède 500 000 francs;
+e.20 les arrêtés du Grand Conseil qui portent sur des dépenses nouvelles et
+uniques dont le montant excède 5 millions de francs ou sur des dépenses annuellement renouvelables dont le montant excède 500 000 francs;
 f.
 
 17
@@ -838,9 +838,10 @@ Modifications de l’effectif, du territoire ou des limites des communes
 bourgeoises et de paroisses ainsi que la modification de leur effectif ou de leur
 territoire doivent être approuvées par les communes ou paroisses concernées et par le
 Grand Conseil.
-2 Les communes ou paroisses concernées peuvent décider des rectifications de limi-
+2 Les communes ou paroisses concernées peuvent décider des rectifications de li-
 
-tes qui n’entraînent aucune modification importante de leur territoire; de telles rectifications peuvent être entreprises par le Conseil d’Etat lorsqu’il existe des motifs
+mites qui n’entraînent aucune modification importante de leur territoire; de telles
+rectifications peuvent être entreprises par le Conseil d’Etat lorsqu’il existe des motifs
 impérieux et qu’une de ces communes ou paroisses lui en fait la demande. Un recours contre la décision du Conseil d’Etat peut être formé devant le Grand Conseil
 par les communes ou paroisses concernées.
 Art. 48
@@ -1401,10 +1402,11 @@ Compétences financières
 un montant de 250 000 francs et des dépenses se répétant annuellement jusqu’à un
 montant de 50 000 francs.50
 2 Il peut contracter et renouveler des emprunts.
-3 II dispose du patrimoine financier. Les prescriptions sur les compétences en matiè-
+3 II dispose du patrimoine financier. Les prescriptions sur les compétences en ma-
 
-re de dépenses s’appliquent aux participations financières à des entreprises de droit
-privé, dans la mesure où ces participations ne constituent pas seulement des placements.
+tière de dépenses s’appliquent aux participations financières à des entreprises de
+droit privé, dans la mesure où ces participations ne constituent pas seulement des
+placements.
 48
 49
 50
@@ -1878,9 +1880,9 @@ Ecoles publiques
 
 écoles de pédagogie curative; les écoles enfantines font partie des écoles primaires.
 Le canton participe aux coûts.64
-2 Le canton crée et gère les écoles de pédagogie curative et les autres écoles publi-
+2 Le canton crée et gère les écoles de pédagogie curative et les autres écoles pu-
 
-ques.65
+bliques.65
 3 Le canton exerce la surveillance sur toutes les écoles publiques.
 
 Art. 106
@@ -1986,24 +1988,33 @@ Approvisionnement en eau
 
 Le canton et les communes assurent un approvisionnement en eau qui satisfasse les
 besoins régionaux.
-Art. 117
+Art. 11767
 
 Approvisionnement en énergie
 
-Le canton et les communes peuvent prendre les mesures appropriées pour assurer un
-approvisionnement en énergie économique et respectueux de l’environnement ainsi
-qu’une utilisation mesurée de celle-ci.
+1 Le canton et les communes peuvent prendre des mesures pour assurer un approvi-
+
+sionnement énergétique propre à promouvoir l’économie, respectueux de
+l’environnement, sûr et géré selon des principes économiques.
 
 66
+67
 
 Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er août 2012. Garantie de
 l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
+Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juil. 2015.
+Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 3, 2014 8899).
 
 29
 
 131.221
 
 Constitutions cantonales
+
+2 Ils
+
+encouragent l’utilisation économe et efficiente de l’énergie, le recours aux
+énergies renouvelables et l’approvisionnement énergétique décentralisé.
 
 VI. Aménagement du territoire et transports
 Art. 118
@@ -2040,24 +2051,17 @@ maintien de l’emploi au plus haut niveau possible.
 2 Il encourage un développement de l’économie équilibré du point de vue structurel
 
 et régional.
-3 Les impératifs de la protection de l’environnement et de l’aménagement du territoi-
+3 Les impératifs de la protection de l’environnement et de l’aménagement du terri-
 
-re les intérêts de l’agriculture ainsi que la paix sociale doivent être pris en considération.
+toire les intérêts de l’agriculture ainsi que la paix sociale doivent être pris en considération.
 4 Le canton aligne celles de ses activités qui ont une importance économique sur les
 buts de la politique économique et sociale cantonale.
 5 Le canton prend des mesures pour limiter autant que possible la densité de la ré-
 
 glementation et la charge administrative auxquelles sont soumises les entreprises, en
-particulier les petites et moyennes entreprises (PME).67
-Art. 122
+particulier les petites et moyennes entreprises (PME).68
 
-Agriculture
-
-1 Le canton prend des mesures pour assurer une agriculture productive et respectueu-
-
-se de la nature.
-
-67
+68
 
 30
 
@@ -2068,6 +2072,13 @@ Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 1 193).
 
 Soleure
 
+Art. 122
+
+Agriculture
+
+1 Le canton prend des mesures pour assurer une agriculture productive et respec-
+
+tueuse de la nature.
 2 Il encourage le maintien et le développement des exploitations familiales indépen-
 
 dantes.
@@ -2105,13 +2116,24 @@ Les droits privés sont réservés.
 2 Les régales assurent au canton le droit exclusif à l’activité et à l’exploitation éco-
 
 nomiques. Il peut exercer lui-même ces droits ou les transférer à des tiers.
-Art. 12768
+Art. 12769
 Art. 128
 
 Prescriptions de police économique
 
 Le canton et les communes politiques peuvent édicter des prescriptions afin
 d’assurer un exercice rationnel des activités économiques.
+
+69
+
+Abrogé en votation populaire du 4 déc. 1994, avec effet au 16 déc. 1994. Garantie de
+l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
+
+31
+
+131.221
+
+Constitutions cantonales
 
 Section 7
 
@@ -2121,25 +2143,13 @@ Art. 129
 
 Utilisation du patrimoine de l’Etat
 
-1 Le
+1 Le canton utilise et gère le patrimoine administratif de façon économique et con-
 
-canton utilise et gère le patrimoine administratif de façon économique et
-conforme à sa destination.
-
+forme à sa destination.
 2 Le patrimoine financier doit être géré conformément aux lois du marché et dans le
 
 respect de l’intérêt public.
-68
-
-Abrogé en votation populaire du 4 déc. 1994, avec effet au 16 déc. 1994. Garantie de
-l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
-
-31
-
-131.221
 Art. 130
-
-Constitutions cantonales
 
 Principes de la politique financière
 
@@ -2188,6 +2198,8 @@ Impôts cantonaux
 
 1 Le canton peut percevoir les impôts suivants:
 
+32
+
 a.
 
 la taxe personnelle ainsi que l’impôt sur le revenu et sur la fortune des personnes physiques;
@@ -2216,6 +2228,10 @@ g.
 
 l’impôt et la taxe sur les successions;
 
+131.221
+
+Soleure
+
 h.
 
 la taxe sur les véhicules à moteur;
@@ -2237,12 +2253,6 @@ la taxe sur les chiens.
 longtemps qu’ils sont nécessaires.
 3 L’introduction de nouveaux impôts cantonaux exige une base constitutionnelle.
 
-32
-
-131.221
-
-Soleure
-
 Art. 133
 
 Principes régissant la perception des impôts
@@ -2250,12 +2260,12 @@ Principes régissant la perception des impôts
 1 Tous les contribuables sont tenus de participer aux dépenses du canton en propor-
 
 tion de leurs moyens. Les revenus extraordinaires et non périodiques peuvent être
-imposés séparément.69 Il convient de préserver la volonté d’entreprendre chez
+imposés séparément.70 Il convient de préserver la volonté d’entreprendre chez
 l’individu et le dynamisme de l’économie.
 2 Les impôts des personnes physiques doivent être calculés de façon à qu’aucune
 
 charge supplémentaire importante ne soit entraînée par le mariage; les allégements
-fiscaux selon l’art. 134 sont réservés.70
+fiscaux selon l’art. 134 sont réservés.71
 3 Le principe de la progressivité doit être équitablement appliqué lors de l’imposition
 
 du revenu et de la fortune. Ce principe peut aussi être appliqué à d’autres formes
@@ -2292,16 +2302,9 @@ Temps de crise
 
 En temps de crise, le canton peut déroger aux principes ordinaires de la perception
 des impôts afin d’accomplir les tâches extraordinaires qui lui incombent; ces dérogations doivent toutefois être limitées dans le temps et reposer sur une base légale.
-Art. 136
-
-Péréquation financière
-
-La péréquation financière doit réaliser un équilibre en ce qui concerne la charge
-fiscale supportée par les contribuables et les prestations des communes.
-
-69
-
 70
+
+71
 
 Nouvelle teneur de la phrase acceptée en votation populaire du 12 juin 1994, en vigueur
 depuis le 12 mai 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1
@@ -2312,8 +2315,14 @@ Garantie de l’Ass. féd. du 21 juin 1989 (FF 1989 II 882 art. 1 ch. 4 I 545).
 33
 
 131.221
+Art. 136
 
 Constitutions cantonales
+
+Péréquation financière
+
+La péréquation financière doit réaliser un équilibre en ce qui concerne la charge
+fiscale supportée par les contribuables et les prestations des communes.
 
 Section 8
 Dispositions concernant la révision de la Constitution et dispositions
@@ -2370,18 +2379,18 @@ principe, assorties ou non de variantes; elle est alors liée par le résultat d
 4 L’autorité chargée de la révision soumet, après en avoir délibéré à deux reprises, à
 
 un mois au moins d’intervalle, le projet de Constitution totalement révisée au peuple.
+34
+
+131.221
+
+Soleure
+
 Elle peut demander au peuple de se prononcer sur la Constitution dans son ensemble
 ou par parties, assortie ou non de variantes.
 5 Lorsque le peuple rejette la Constitution ou une partie de celle-ci, l’autorité chargée
 
 de la révision élabore un second projet. Si ce dernier est aussi refusé par le peuple, la
 révision totale est réputée avoir échoué.
-
-34
-
-131.221
-
-Soleure
 
 II. Dispositions transitoires
 Art. 140
@@ -2393,7 +2402,7 @@ Art. 141
 
 Abrogation de dispositions en vigueur
 
-1 La Constitution du canton de Soleure, du 23 octobre 188771, est abrogée. Ses
+1 La Constitution du canton de Soleure, du 23 octobre 188772, est abrogée. Ses
 
 art. 24, 26, 27 et 28 demeurent toutefois en vigueur jusqu’au renouvellement complet
 du Grand Conseil, soit au plus tard jusqu’en 1993.
@@ -2419,8 +2428,7 @@ Elaboration de nouvelles dispositions
 
 Si, en vertu de la présente Constitution, de nouvelles dispositions légales doivent être
 édictées ou si des dispositions actuelles doivent être modifiées, cette tâche doit être
-exécutée sans retard. Il faut examiner si les dispositions légales actuelles sont
-conformes aux droits fondamentaux, en particulier au principe de l’égalité de traitement.
+exécutée sans retard. Il faut examiner si les dispositions légales actuelles sont conformes aux droits fondamentaux, en particulier au principe de l’égalité de traitement.
 Art. 144
 
 Exercice des droits populaires
@@ -2433,23 +2441,22 @@ l’exercice de ces derniers est régi par une ordonnance du Grand Conseil.
 2 Les formes d’interventions populaires admises par la Constitution du 23 octobre
 
 1887 peuvent encore être utilisées jusqu’au 30 juin 1989.
-Art. 145
-
-Périodes administratives
-
-Les périodes administratives concernant les autorités et les fonctionnaires du canton
-et des communes sont régies par le droit actuel jusqu’en 1997 au plus tard.
-
-71
+72
 
 Recueil officiel des lois et ordonnances du canton de Soleure [GS 60 47]
 
 35
 
 131.221
-Art. 146
+Art. 145
 
 Constitutions cantonales
+
+Périodes administratives
+
+Les périodes administratives concernant les autorités et les fonctionnaires du canton
+et des communes sont régies par le droit actuel jusqu’en 1997 au plus tard.
+Art. 146
 
 Demandes d’octroi du droit de cité
 
@@ -2485,7 +2492,7 @@ b.
 
 les époux, ainsi que les conjoints des frères et sœurs.
 
-Art. 14972
+Art. 14973
 
 Privatisation de la Banque cantonale
 
@@ -2497,7 +2504,7 @@ prend toutes les décisions nécessaires; celles-ci sont définitives.
 
 dinaire de la Banque cantonale soleuroise sous réserve de son droit d’approbation.
 
-72
+73
 
 36
 
@@ -2738,7 +2745,7 @@ Entreprises
 Environnement, protection 114
 – principe pollueur-payeur 1142
 – recyclage des déchets 1144
-Établissements 851a
+Etablissements 851a
 Etat et Eglise 53 ss.
 – autonomie interne des Eglises 571
 – haute surveillance sur les synodes 571
