@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2015-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20150211/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20150211-fr-pdf-a.pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20150311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20150311-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 11 février 2015)
+du 8 juin 2012 (Etat le 11 mars 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -96,6 +96,7 @@ Interdiction de fournir des biens d’équipement militaires
 et des biens utilisés à des fins de répression interne
 
 1 La vente, la fourniture, l’exportation et le transit de biens d’équipement militaires
+
 de toute sorte, y compris les armes et les munitions, les véhicules et les équipements
 militaires, le matériel paramilitaire, de même que leurs accessoires et pièces de
 rechange, à destination de la Syrie ou à des fins d’utilisation en Syrie sont interdits.
@@ -109,7 +110,6 @@ de toute sorte, y compris les armes et les munitions, les véhicules et les équ
 militaires, le matériel paramilitaire, de même que leurs accessoires et pièces de
 rechange, en provenance de la Syrie ou originaire de Syrie sont interdits.2
 3 La fourniture de services de toute sorte, y compris les services financiers, les
-
 services de courtage et le conseil technique, l’octroi de moyens financiers ainsi que
 la mise à disposition de produits d’assurance et de réassurance et les services de
 courtage liés à ces produits en relation avec l’achat, la vente, l’acquisition, la livraison, l’importation, l’exportation, le transit, la fabrication ou l’utilisation des biens
@@ -176,20 +176,18 @@ d’acheter le pétrole et les produits pétroliers cités à l’annexe 2 si ce
 trouvent en Syrie ou en sont originaires.
 
 2 Il est interdit de fournir, directement ou indirectement, un financement ou une aide
-
 financière, y compris des produits financiers dérivés, ainsi que des produits
 d’assurance et de réassurance, en lien avec les activités visées à l’al. 1.
 3 Les interdictions prévues aux al. 1 et 2 ne s’appliquent pas à l’achat de pétrole et
-
 de produits pétroliers exportés depuis la Syrie avant le 24 septembre 2011.
 4 Il est interdit d’octroyer un prêt ou un crédit à une personne ou une entité syrienne
-
 exerçant des activités d’exploration, de production ou de raffinage de pétrole. Cette
 interdiction ne s’applique pas aux contrats conclus avant le 1er octobre 2011.
 5 Il est interdit d’acquérir ou d’augmenter une participation dans une personne ou
 
 entité syrienne participant à des activités d’exploration, de production ou de raffinage de pétrole et de créer une coentreprise avec elle. Cette interdiction ne
 s’applique pas aux contrats conclus avant le 1er octobre 2011.
+
 6 Le SECO peut, après avoir consulté les services compétents du DFAE, accorder
 
 des dérogations aux interdictions prévues aux al. 1, 2, 4 et 5 pour permettre de servir
@@ -224,6 +222,7 @@ gies cités à l’annexe 3, à destination de personnes ou d’entités syrienn
 2 Il est interdit de fournir une assistance technique, des services de courtage ou un
 
 financement en relation avec les activités visées à l’al. 1.
+
 3 Le SECO peut, après avoir consulté les services compétents du DFAE, accorder
 
 des dérogations aux interdictions prévues aux al. 1 et 2 pour permettre d’honorer des
@@ -238,7 +237,6 @@ pour carburants
 pour carburants cités à l’annexe 10 à destination de personnes ou d’entités syriennes
 ou destinés à un usage en Syrie sont interdits.
 2 Il est interdit de fournir des services de courtage et, directement ou indirectement,
-
 un financement ou une aide financière, y compris des produits financiers dérivés,
 ainsi que des produits d’assurance et de réassurance, en relation avec les activités
 liées à l’al. 1.
@@ -285,9 +283,7 @@ Mesures à l’encontre de la Syrie. O
 
 entités syriennes qui participent à la construction de nouvelles centrales pour la
 production d’électricité en Syrie et de créer des coentreprises avec elles.
-3 La vente, la livraison, l’exportation et le transit à destination de la Syrie des équi-
-
-pements et des technologies cités à l’annexe 4 devant servir pour la construction de
+3 La vente, la livraison, l’exportation et le transit à destination de la Syrie des équipements et des technologies cités à l’annexe 4 devant servir pour la construction de
 nouvelles centrales pour la production d’électricité sont interdits.
 4 Il est interdit de fournir une assistance technique et une aide financière et de mettre
 
@@ -313,7 +309,6 @@ Interdictions concernant les équipements, technologies et logiciels
 destinés à être utilisés pour la surveillance
 
 1 Il est interdit de vendre, de fournir, de transférer ou d’exporter, à des personnes ou
-
 des entités syriennes, des équipements, des technologies et des logiciels énumérés à
 l’annexe 5 et pouvant servir à la surveillance ou à l’interception des communications
 téléphoniques ou Internet.
@@ -325,10 +320,11 @@ mise à disposition, la fabrication, l’entretien ou l’utilisation des biens 
 
 nications téléphoniques ou Internet à des personnes ou des entités syriennes ou à des
 personnes ou des entités agissant selon leurs instructions.
+
 4 Le SECO peut, après avoir consulté les services compétents du DFAE, autoriser
+
 des dérogations aux interdictions prévues aux al. 1 et 2, dans la mesure où les biens
 et services concernés ne servent pas à la surveillance ou à l’interception de communications téléphoniques ou Internet.
-
 Art. 7
 
 Interdictions concernant les pièces et les billets
@@ -403,6 +399,7 @@ ont été exportés illégalement de Syrie.
 
 notamment lorsqu’ils figurent sur les inventaires de collections publiques, musées,
 archives, bibliothèques ou institutions religieuses syriens.
+
 3 L’interdiction prévue à l’al. 1 ne s’applique pas s’il est établi:
 
 11
@@ -434,11 +431,13 @@ Gel des avoirs et des ressources économiques
 1 Les avoirs et les ressources économiques appartenant à ou sous contrôle des per-
 
 sonnes physiques, entreprises et entités citées à l’annexe 7 sont gelés.
+
 2 Il est interdit de fournir des avoirs aux personnes physiques, entreprises et entités
 
 visées par le gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.
-3 Le SECO peut, exceptionnellement, autoriser des versements prélevés sur des
+3 Le SECO
 
+peut, exceptionnellement, autoriser des versements prélevés sur des
 comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin:
 a.
 
@@ -539,7 +538,6 @@ une personne morale ou à une entité détenue par ou sous le contrôle d’une
 personne ou d’une entité visée à la let. a, b, ou c.
 
 2 Il est interdit de fournir des services de courtage relatifs à des obligations garanties
-
 par l’Etat émises après l’entrée en vigueur de la présente ordonnance à une personne
 ou à une entité visée à l’al. 1.
 3 Il est interdit d’assister une personne ou une entité visée à l’al. 1 lors de l’émission
@@ -631,6 +629,7 @@ en Suisse.
 3 L’al. 1, let. b, ne s’applique pas à la livraison de services d’assurance à des particu-
 
 liers, ni aux services de réassurance connexes.
+
 4 L’al. 1, let. b, ne s’applique pas à la livraison de services d’assurance ou de réassu-
 
 rance au propriétaire d’un navire, d’un aéronef ou d’un véhicule affrété ou loué par
@@ -661,9 +660,11 @@ Interdictions concernant le trafic aérien
 1 L’accès aux aéroports suisses est interdit à tous les vols effectués par la Syrian
 
 Arab Airlines.
+
 2 Il est en outre interdit à tous les vols de fret effectués par des transporteurs syriens,
 
 à l’exception des vols mixtes pour les passagers et le fret.
+
 3 Les vols à but humanitaire sont autorisés.
 
 Art. 1619
@@ -742,6 +743,7 @@ Contrôle et exécution
 1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 2 à 9, 10
 
 à 14 et 16.
+
 2 L’Office fédéral de l’aviation civile surveille l’exécution des mesures prévues à
 
 l’art. 15.
@@ -749,12 +751,10 @@ l’art. 15.
 
 SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à
 l’art. 17.
-
 4 L’Office
 
 fédéral de la culture surveille l’exécution des mesures de coercition
 prévues à l’art. 9a.
-
 5 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 6 Sur instruction du SECO, les autorités compétentes prennent les mesures néces-
 
@@ -783,7 +783,6 @@ l’art. 9 LEmb.
 
 contrevient aux dispositions de l’art. 19 est puni conformément à
 l’art. 10 LEmb.
-
 3 Le SECO poursuit et juge les infractions au sens des al. 1 et 2; il peut ordonner des
 saisies ou des confiscations.
 
@@ -1608,8 +1607,8 @@ par les sanctions financières
 
 41
 
-Cette annexe et ses mod. ne sont pas publiées au RO (voir RO 2013 255 583 1369 3675,
-2014 1891 2477 2941 4699).
+Cette annexe et ses mod. ne sont pas publiées au RO (RO 2013 255 583 1369 3675,
+2014 1891 2477 2941 4699, 2015 807).
 L’annexe peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36,
 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique
 extérieure > Sanctions / Embargos.
