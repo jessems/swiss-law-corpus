@@ -4,8 +4,8 @@ sr: "131.224.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga"
 title: "Constitution du canton d'Appenzell Rhodes-Intérieures, du 24 novembre 1872"
 lang: "fr"
-version: "2013-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20130311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20130311-fr-pdf-a.pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20150311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20150311-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du Canton d’Appenzell Rhodes-Intérieures
-du 24 novembre 1872 (Etat le 11 mars 2013)2
+du 24 novembre 1872 (Etat le 11 mars 2015)2
 
 Section I
 
@@ -48,7 +48,7 @@ limites du contenu des dispositions y relatives.
 
 fédéral.4
 Acceptée par la Landsgemeinde extraordinaire du 24 nov. 1872, en vigueur depuis le
-27 avril 1873. Garantie de l’Ass. féd. du 23 déc. 1872 (RO XI 80; FF 1872 III 832).
+27 avr. 1873. Garantie de l’Ass. féd. du 23 déc. 1872 (RO XI 80; FF 1872 III 832).
 1
 Le texte en langue originale est publié, sous le même chiffre, dans l’édition allemande du
 présent recueil.
@@ -58,10 +58,10 @@ fait différer temporairement de la publication cantonale. La date de l’état 
 dernier AF publié dans la FF.
 3
 Anciennement al. 4, modifié et accepté comme al. 3 par la Landsgemeinde du
-24 avril 1966, en vigueur depuis le 24 avril 1966. Garantie de l’Ass. féd. du 6 oct. 1966
+24 avr. 1966, en vigueur depuis le 24 avr. 1966. Garantie de l’Ass. féd. du 6 oct. 1966
 (FF 1966 II 481 329).
 4
-Accepté par la Landsgemeinde du 30 avril 2000, en vigueur depuis le 30 avril 2000.
+Accepté par la Landsgemeinde du 30 avr. 2000, en vigueur depuis le 30 avr. 2000.
 Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 5, 2000 4851).
 
 1
@@ -109,19 +109,19 @@ des tribunaux arbitraux.
 
 2
 
-Accepté par la Landsgemeinde du 27 avril 2003, en vigueur depuis le 27 avril 2003.
+Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-Accepté par la Landsgemeinde du 24 avril 1960, en vigueur depuis le 24 avril 1960.
+Accepté par la Landsgemeinde du 24 avr. 1960, en vigueur depuis le 24 avr. 1960.
 Garantie de l’Ass. féd. du 29 juin 1960 (FF 1960 II 225 4).
-Accepté par la Landsgemeinde du 24 avril 1960, en vigueur depuis le 24 avril 1960.
+Accepté par la Landsgemeinde du 24 avr. 1960, en vigueur depuis le 24 avr. 1960.
 Garantie de l’Ass. féd. du 29 juin 1960 (FF 1960 II 225 4).
-Abrogé par la Landsgemeinde du 24 avril 1960, avec effet au 24 avril 1960.
+Abrogé par la Landsgemeinde du 24 avr. 1960, avec effet au 24 avr. 1960.
 Garantie de l’Ass. féd. du 29 juin 1960 (FF 1960 II 225 4).
-Accepté par la Landsgemeinde du 27 avril 2003, en vigueur depuis le 27 avril 2003.
+Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-Abrogé par la Landsgemeinde du 27 avril 2003, avec effet au 27 avril 2003.
+Abrogé par la Landsgemeinde du 27 avr. 2003, avec effet au 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-Accepté par la Landsgemeinde du 24 avril 1949, en vigueur depuis le 24 avril 1949.
+Accepté par la Landsgemeinde du 24 avr. 1949, en vigueur depuis le 24 avr. 1949.
 Garantie de l’Ass. féd. du 29 sept. 1949 (FF 1949 II 591 353).
 
 Appenzell Rhodes-Intérieures
@@ -172,9 +172,9 @@ ordonnance du Grand Conseil.
 12
 13
 
-Accepté par la Landsgemeinde du 25 avril 1982, en vigueur depuis le 25 avril 1982.
+Accepté par la Landsgemeinde du 25 avr. 1982, en vigueur depuis le 25 avr. 1982.
 Garantie de l’Ass. féd. du 16 déc. 1982 (FF 1982 III 1087 art. 1 ch. 3 725).
-Accepté par la Landsgemeinde du 25 avril 1982, en vigueur depuis le 25 avril 1982.
+Accepté par la Landsgemeinde du 25 avr. 1982, en vigueur depuis le 25 avr. 1982.
 Garantie de l’Ass. féd. du 16 déc. 1982 (FF 1982 III 1087 art. 1 ch. 3 725).
 
 3
@@ -186,14 +186,16 @@ Constitutions cantonales
 Art. 7ter 14
 1 Les décisions libres du Grand Conseil concernant des dépenses uniques d’au moins
 
-1 000 000 francs ou des prestations d’au moins 200 000 francs se répétant pendant au
-moins cinq ans sont soumises au référendum obligatoire.15
-2 200 personnes, habitant dans le canton et disposant du droit de vote, peuvent sou-
+1 000 000 francs ou des prestations d’au moins 250 000 francs se répétant pendant au
+moins quatre ans sont soumises au référendum.15
+2 Deux cents personnes, habitant dans le canton et disposant du droit de vote, peu-
 
-mettre au vote de la Landsgemeinde tout arrêté adopté librement par le Grand
-Conseil lorsque cet arrêté entraîne à charge de l’Etat une nouvelle dépense s’élevant
-pour le même objet à un montant unique de 250 000 francs et plus ou s’élevant à
-50 000 francs et plus, pour le cas de prestations se répétant durant 5 ans au minimum.16
+vent soumettre au vote de la Landsgemeinde tout arrêté adopté librement par le
+Grand Conseil lorsque cet arrêté entraîne à charge de l’Etat une nouvelle dépense
+s’élevant pour le même objet à un montant unique de 500 000 francs et plus ou
+s’élevant à 125 000 francs et plus, pour le cas de prestations se répétant durant quatre
+ans au minimum. Les dépenses liées à la rémunéraiton du personnel de l’Etat ne sont
+pas sujettes au référendum.16
 3 Une décision susceptible de référendum entre en force si, dans un délai de 30 jours
 
 dès sa publication officielle, une requête valable en droit demandant une décision de
@@ -222,17 +224,17 @@ Art. 10
 
 4
 
-Accepté par la Landsgemeinde du 25 avril 1982, en vigueur depuis le 25 avril 1982.
+Accepté par la Landsgemeinde du 25 avr. 1982, en vigueur depuis le 25 avr. 1982.
 Garantie de l’Ass. féd. du 16 déc. 1982 (FF 1982 III 1087 art. 1 ch. 3 725).
-Accepté par la Landsgemeinde du 28 avril 2002, en vigueur depuis le 28 avril 2002.
-Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 5 6213).
-Accepté par la Landsgemeinde du 26 avril 1992, en vigueur depuis le 26 avril 1992.
-Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 8, II 181).
-Abrogé par la Landsgemeinde du 30 avril 1995, avec effet au 1er janv. 1997.
+Accepté par la Landsgemeinde du 27 avr. 2014, en vigueur depuis le 27 avr. 2014.
+Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 7, 2014 8899).
+Accepté par la Landsgemeinde du 27 avr. 2014, en vigueur depuis le 27 avr. 2014.
+Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 7, 2014 8899).
+Abrogé par la Landsgemeinde du 30 avr. 1995, avec effet au 1er janv. 1997.
 Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 5, I 1249).
-Accepté par la Landsgemeinde du 27 avril 2003, en vigueur depuis le 27 avril 2003.
+Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-Abrogé par la Landsgemeinde du 30 avril 1995, avec effet au 1er janv. 1997.
+Abrogé par la Landsgemeinde du 30 avr. 1995, avec effet au 1er janv. 1997.
 Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 5, I 1249).
 
 Appenzell Rhodes-Intérieures
@@ -276,17 +278,17 @@ Les conditions de l’établissement sont réglées d’après les dispositions 
 24
 25
 
-Accepté par la Landsgemeinde du 30 avril 1995, en vigueur depuis le 1er janv. 1997.
+Accepté par la Landsgemeinde du 30 avr. 1995, en vigueur depuis le 1er janv. 1997.
 Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 5, I 1249).
-Abrogé par la Landsgemeinde du 27 avril 2003, avec effet au 27 avril 2003.
+Abrogé par la Landsgemeinde du 27 avr. 2003, avec effet au 27 avr. 2003.
 Garantie de l’Ass. féd. du 10 mars 2004 (FF 2004 1273 art. 1 ch. 4, 2003 7377).
-Abrogé par la Landsgemeinde du 24 avril 1994, avec effet au 30 avril 1995. Garantie de
-l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-Accepté par la Landsgemeinde du 25 avril 2004, en vigueur depuis le 25 avril 2004.
+Abrogé par la Landsgemeinde du 24 avr. 1994, avec effet au 30 avr. 1995.
+Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
+Accepté par la Landsgemeinde du 25 avr. 2004, en vigueur depuis le 25 avr. 2004.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-Accepté par la Landsgemeinde du 27 avril 2003, en vigueur depuis le 27 avril 2003.
+Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-Accepté par la Landsgemeinde du 25 avril 1993, en vigueur depuis le 25 avril 1993.
+Accepté par la Landsgemeinde du 25 avr. 1993, en vigueur depuis le 25 avr. 1993.
 Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 2, 1993 IV 473).
 
 5
@@ -350,10 +352,10 @@ de district, par le conseil de paroisse ou par la commission scolaire.28
 
 6
 
-Accepté par la Landsgemeinde du 26 avril 1992, en vigueur depuis le 26 avril 1992.
+Accepté par la Landsgemeinde du 26 avr. 1992, en vigueur depuis le 26 avr. 1992.
 Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 8, II 181).
 RS 210
-Accepté par la Landsgemeinde du 27 avril 2003, en vigueur depuis le 27 avril 2003.
+Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
 
 Appenzell Rhodes-Intérieures
@@ -380,9 +382,7 @@ naire sur décision du Grand Conseil.
 
 dimanche de mai.31
 Art. 20
-1 La Landsgemeinde exerce le pouvoir législatif et est la plus haute autorité électora-
-
-le.
+1 La Landsgemeinde exerce le pouvoir législatif et est la plus haute autorité électorale.
 2 Elle élit chaque année:
 
 1.32 le Conseil d’Etat, composé des sept membres suivants:
@@ -404,15 +404,15 @@ représentant de chaque district;
 32
 33
 
-Accepté par la Landsgemeinde du 24 avril 1994, en vigueur depuis le 30 avril 1995.
+Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995.
 Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-Accepté par la Landsgemeinde du 27 avril 2003, en vigueur depuis le 27 avril 2003.
+Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-Accepté par la Landsgemeinde du 29 avril 2007, en vigueur depuis le 29 avril 2007.
+Accepté par la Landsgemeinde du 29 avr. 2007, en vigueur depuis le 29 avr. 2007.
 Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 6, 2007 7197).
-Accepté par la Landsgemeinde du 30 avril 1995, en vigueur depuis le 1er janv. 1997.
+Accepté par la Landsgemeinde du 30 avr. 1995, en vigueur depuis le 1er janv. 1997.
 Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 5, I 1249).
-Abrogé par la Landsgemeinde du 24 avril 1994, avec effet au 30 avril 1995.
+Abrogé par la Landsgemeinde du 24 avr. 1994, avec effet au 30 avr. 1995.
 Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
 
 7
@@ -460,15 +460,16 @@ Art. 2338
 
 8
 
-Accepté par la Landsgemeinde du 27 avril 2003, en vigueur depuis le 27 avril 2003.
+Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-Anciennement ch. 2. L’ancien ch. 1 a été abrogé par la Landsgemeinde du 25 avril 1993,
-avec effet au 25 avril 1993. Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1
-ch. 2, 1993 IV 473).
+Anciennement ch. 2. L’ancien ch. 1 a été abrogé par la Landsgemeinde du 25 avr. 1993,
+avec effet au 25 avr. 1993. Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334
+art. 1 ch. 2, 1993 IV 473).
 Anciennement ch. 3.
-Accepté par la Landsgemeinde du 1er mai 2011, en vigueur depuis le 1er mai 2011. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 2, 2012 7877). Voir aussi les
-disp. trans. à la fin du texte.
-Accepté par la Landsgemeinde du 24 avril 1994, en vigueur depuis le 30 avril 1995.
+Accepté par la Landsgemeinde du 1er mai 2011, en vigueur depuis le 1er mai 2011.
+Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 2, 2012 7877). Voir aussi
+les disp. trans. à la fin du texte.
+Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995.
 Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
 
 Appenzell Rhodes-Intérieures
@@ -518,13 +519,13 @@ fédérale.
 41
 42
 
-Accepté par la Landsgemeinde du 24 avril 1994, en vigueur depuis le 30 avril 1995.
+Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995.
 Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-Accepté par la Landsgemeinde du 24 avril 1994, en vigueur depuis le 30 avril 1995.
+Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995.
 Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-Accepté par la Landsgemeinde du 24 avril 1994, en vigueur depuis le 30 avril 1995.
+Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995.
 Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-Accepté par la Landsgemeinde du 24 avril 1994, en vigueur depuis le 30 avril 1995.
+Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995.
 Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
 
 9
@@ -582,22 +583,22 @@ d’engagement.
 
 10
 
-Accepté par la Landsgemeinde du 29 avril 2007, en vigueur depuis le 29 avril 2007.
+Accepté par la Landsgemeinde du 29 avr. 2007, en vigueur depuis le 29 avr. 2007.
 Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 6, 2007 7197).
 Anciennement al. 2.
 RS 101
-Anciennement al. 3. Accepté par la Landsgemeinde du 27 avril 2003, en vigueur depuis le
-27 avril 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3,
+Anciennement al. 3. Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le
+27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3,
 2004 5287).
-Accepté par la Landsgemeinde du 24 avril 1994, en vigueur depuis le 30 avril 1995.
+Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995.
 Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-Accepté par la Landsgemeinde du 24 avril 1994, en vigueur depuis le 30 avril 1995.
+Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995.
 Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-Accepté par la Landsgemeinde du 27 avril 2003, en vigueur depuis le 27 avril 2003.
+Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-Accepté par la Landsgemeinde du 27 avril 2003, en vigueur depuis le 27 avril 2003.
+Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-Accepté par la Landsgemeinde du 24 avril 2005, en vigueur depuis le 24 avril 2005.
+Accepté par la Landsgemeinde du 24 avr. 2005, en vigueur depuis le 24 avr. 2005.
 Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 3, 2725).
 
 Appenzell Rhodes-Intérieures
@@ -635,8 +636,7 @@ de l’activité des autorités locales.55
 financières liées à une convention programme dépassent les montants prévus par
 l’art. 7ter de la Constitution cantonale ou si la conclusion d’une telle convention
 nécessite la révision de la Constitution, d’une loi ou d’une ordonnance, celle-ci doit
-être soumise au Grand Conseil ou à la Landsgemeinde. Dans ce cas, le Grand
-Conseil est impliqué dans les négociations.56
+être soumise au Grand Conseil ou à la Landsgemeinde. Dans ce cas, le Grand Conseil est impliqué dans les négociations.56
 10 Ne peuvent siéger en même temps au Conseil d’Etat ou dans les tribunaux:
 
 –
@@ -650,17 +650,17 @@ Conseil est impliqué dans les négociations.56
 
 deux personnes unies par le mariage ou vivant sous le régime du partenariat
 enregistré ou du concubinage. Ni la dissolution du mariage ni celle du partenariat enregistré ne met fin à l’incompatibilité;
-Accepté par la Landsgemeinde du 27 avril 2003, en vigueur depuis le 27 avril 2003.
+Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-Accepté par la Landsgemeinde du 25 avril 2010, en vigueur depuis le 1er janv. 2011.
+Accepté par la Landsgemeinde du 25 avr. 2010, en vigueur depuis le 1er janv. 2011.
 Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 2, 2012 7877).
-Anciennement al. 8. Accepté par la Landsgemeinde du 30 avril 1995, en vigueur depuis le
+Anciennement al. 8. Accepté par la Landsgemeinde du 30 avr. 1995, en vigueur depuis le
 1er janv. 1997. Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 5, I
 1249). L’ancien al. 7 a été abrogé par l’art. 209 ch. 1 de la loi d’introduction du Code civil
-suisse du 30 avril 1911.
-Anciennement al. 9. Accepté par la Landsgemeinde du 24 avril 1949, en vigueur depuis le
-24 avril 1949. Garantie de l’Ass. féd. du 29 sept. 1949 (FF 1949 II 591 353).
-Accepté par la Landsgemeinde du 29 avril 2007, en vigueur depuis le 29 avril 2007.
+suisse du 30 avr. 1911.
+Anciennement al. 9. Accepté par la Landsgemeinde du 24 avr. 1949, en vigueur depuis le
+24 avr. 1949. Garantie de l’Ass. féd. du 29 sept. 1949 (FF 1949 II 591 353).
+Accepté par la Landsgemeinde du 29 avr. 2007, en vigueur depuis le 29 avr. 2007.
 Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 6, 2007 7197).
 
 11
@@ -703,15 +703,15 @@ nement; ce dernier surveille l’exécution des décisions du Gouvernement.61
 
 12
 
-Accepté par la Landsgemeinde du 30 avril 2006, en vigueur depuis le 1er janv. 2007.
+Accepté par la Landsgemeinde du 30 avr. 2006, en vigueur depuis le 1er janv. 2007.
 Garantie de l’Ass. féd. du 18. juin 2007 (FF 2007 4689 art. 1 ch. 4 581).
-Accepté par la Landsgemeinde du 24 avril 1949, en vigueur depuis le 24 avril 1949.
+Accepté par la Landsgemeinde du 24 avr. 1949, en vigueur depuis le 24 avr. 1949.
 Garantie de l’Ass. féd. du 29 sept. 1949 (FF 1949 II 591 353).
-Accepté par la Landsgemeinde du 30 avril 1995, en vigueur depuis le 1er janv. 1997.
+Accepté par la Landsgemeinde du 30 avr. 1995, en vigueur depuis le 1er janv. 1997.
 Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 5, I 1249).
-Accepté par la Landsgemeinde du 24 avril 1994, en vigueur depuis le 30 avril 1995.
+Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995.
 Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-Accepté par la Landsgemeinde du 27 avril 2003, en vigueur depuis le 27 avril 2003.
+Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
 
 Appenzell Rhodes-Intérieures
@@ -758,21 +758,21 @@ conformément à la présente Constitution, dans l’intérêt commun.
 67
 68
 
-Accepté par la Landsgemeinde du 27 avril 2003, en vigueur depuis le 27 avril 2003.
+Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-Accepté par la Landsgemeinde du 24 avril 1994, en vigueur depuis le 30 avril 1995.
+Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995.
 Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-Accepté par la Landsgemeinde du 27 avril 2003, en vigueur depuis le 27 avril 2003.
+Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-Accepté par la Landsgemeinde du 29 avril 2012, en vigueur depuis le 29 avril 2012.
+Accepté par la Landsgemeinde du 29 avr. 2012, en vigueur depuis le 29 avr. 2012.
 Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 3, 193).
-Accepté par la Landsgemeinde du 29 avril 2012, en vigueur depuis le 29 avril 2012.
+Accepté par la Landsgemeinde du 29 avr. 2012, en vigueur depuis le 29 avr. 2012.
 Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 3, 193).
-Accepté par la Landsgemeinde du 29 avril 2012, en vigueur depuis le 29 avril 2012.
+Accepté par la Landsgemeinde du 29 avr. 2012, en vigueur depuis le 29 avr. 2012.
 Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 3, 193).
-Accepté par la Landsgemeinde du 29 avril 2007. Garantie de l’Ass. féd. du 6 mars 2008
-(FF 2008 2273 art. 1 ch. 6, 2007 7197). Abrogé par la Landsgemeinde du 29 avril 2012,
-avec effet au 29 avril 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1
+Accepté par la Landsgemeinde du 29 avr. 2007. Garantie de l’Ass. féd. du 6 mars 2008
+(FF 2008 2273 art. 1 ch. 6, 2007 7197). Abrogé par la Landsgemeinde du 29 avr. 2012,
+avec effet au 29 avr. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1
 ch. 3, 193).
 
 13
@@ -817,15 +817,15 @@ pénales soumises à sa juridiction en vertu de la législation.
 
 14
 
-Accepté par la Landsgemeinde du 24 avril 1994, en vigueur depuis le 30 avril 1995.
+Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995.
 Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-Accepté par la Landsgemeinde du 27 avril 2003, en vigueur depuis le 27 avril 2003.
+Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-Accepté par la Landsgemeinde du 27 avril 2003, en vigueur depuis le 27 avril 2003.
+Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-Accepté par la Landsgemeinde du 24 avril 1949, en vigueur depuis le 24 avril 1949.
+Accepté par la Landsgemeinde du 24 avr. 1949, en vigueur depuis le 24 avr. 1949.
 Garantie de l’Ass. féd. du 29 sept. 1949 (FF 1949 II 591 353).
-Accepté par la Landsgemeinde du 24 avril 2005, en vigueur depuis le 24 avril 2005.
+Accepté par la Landsgemeinde du 24 avr. 2005, en vigueur depuis le 24 avr. 2005.
 Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 3, 2725).
 
 Appenzell Rhodes-Intérieures
@@ -876,13 +876,13 @@ législation même à des autorités non judiciaires.
 76
 77
 
-Accepté par la Landsgemeinde du 26 avril 1998, en vigueur depuis le 26 avril 1999.
+Accepté par la Landsgemeinde du 26 avr. 1998, en vigueur depuis le 26 avr. 1999.
 Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 5, 2000 4851).
-Abrogés par la Landsgemeinde du 26 avril 1998, avec effet au 26 avril 1999. Garantie de
-l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 5, 2000 4851).
-Accepté par la Landsgemeinde du 27 avril 1986, en vigueur depuis le 27 avril 1986.
+Abrogés par la Landsgemeinde du 26 avr. 1998, avec effet au 26 avr. 1999.
+Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 5, 2000 4851).
+Accepté par la Landsgemeinde du 27 avr. 1986, en vigueur depuis le 27 avr. 1986.
 Garantie de l’Ass. féd. du 18 juin 1987 (FF 1987 II 978 art. 1 ch. 3, I 1).
-Accepté par la Landsgemeinde du 24 avril 1994, en vigueur depuis le 30 avril 1995.
+Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995.
 Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
 
 15
@@ -927,19 +927,19 @@ leur sont confiées en prenant, en particulier, toutes les initiatives de nature
 
 16
 
-Accepté par la Landsgemeinde du 29 avril 1979, en vigueur depuis le 29 avril 1979.
+Accepté par la Landsgemeinde du 29 avr. 1979, en vigueur depuis le 29 avr. 1979.
 Garantie de l’Ass. féd. du 13 déc. 1979 (FF 1979 III 1147 art. 1 ch. 2 849).
-Accepté par la Landsgemeinde du 29 avril 1979, en vigueur depuis le 29 avril 1979.
+Accepté par la Landsgemeinde du 29 avr. 1979, en vigueur depuis le 29 avr. 1979.
 Garantie de l’Ass. féd. du 13 déc. 1979 (FF 1979 III 1147 art. 1 ch. 2 849).
-Accepté par la Landsgemeinde du 29 avril 2007, en vigueur depuis le 29 avril 2007.
+Accepté par la Landsgemeinde du 29 avr. 2007, en vigueur depuis le 29 avr. 2007.
 Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 6, 2007 7197).
-Accepté par la Landsgemeinde du 27 avril 2003, en vigueur depuis le 27 avril 2003.
+Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
 Anciennement al. 2.
-Anciennement al. 3. Accepté par la Landsgemeinde du 27 avril 2008, en vigueur depuis le
-27 avril 2008. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 2 981).
+Anciennement al. 3. Accepté par la Landsgemeinde du 27 avr. 2008, en vigueur depuis le
+27 avr. 2008. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 2 981).
 Anciennement al. 1. La teneur de l’ancien al. 2 a été abrogé par la Landsgemeinde du
-25 avril 2004, avec effet au 25 avril 2004. Garantie de l’Ass. féd. du 14 mars 2005
+25 avr. 2004, avec effet au 25 avr. 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
 
 Appenzell Rhodes-Intérieures
@@ -982,15 +982,15 @@ pas au 1er juillet 1992 sont considérés comme abrogés.86
 
 87
 
-Accepté par la Landsgemeinde du 25 avril 1982, en vigueur depuis le 25 avril 1982.
+Accepté par la Landsgemeinde du 25 avr. 1982, en vigueur depuis le 25 avr. 1982.
 Garantie de l’Ass. féd. du 16 déc. 1982 (FF 1982 III 1087 art. 1 ch. 3 725).
-Anciennement al. 3. Accepté par la Landsgemeinde du 25 avril 1993, en vigueur depuis le
-25 avril 1993. Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 2,
-1993 IV 473). L’ancien al. 2 a été abrogé par la Landsgemeinde du 27 avril 2003, avec
-effet au 27 avril 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3,
+Anciennement al. 3. Accepté par la Landsgemeinde du 25 avr. 1993, en vigueur depuis le
+25 avr. 1993. Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 2,
+1993 IV 473). L’ancien al. 2 a été abrogé par la Landsgemeinde du 27 avr. 2003, avec
+effet au 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3,
 2004 5287).
-L’ancien al. 4 a été abrogé par la Landsgemeinde du 27 avril 2003, avec effet au
-27 avril 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3,
+L’ancien al. 4 a été abrogé par la Landsgemeinde du 27 avr. 2003, avec effet au
+27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3,
 2004 5287).
 
 17
@@ -1026,122 +1026,105 @@ administrative en cours.
 18
 
 Accepté par la Landsgemeinde du 1er mai 2011, en vigueur depuis le 1er mai 2011. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 2, 2012 7877).
-Accepté par la Landsgemeinde du 29 avril 2012, en vigueur depuis le 29 avril 2012.
-Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 3, 193).
+Accepté par la Landsgemeinde du 29 avr. 2012, en vigueur depuis le 29 avr. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 3, 193).
+
+131.224.2
 
 Appenzell Rhodes-Intérieures
 
-131.224.2
-
 Index des matières
 Les chiffres renvoient aux articles et divisions d’articles de la Constitution.
-– droit d’initiative 7bis
 Administration
-– astreint au service militaire 8
 – autorités cantonales 22–32
-– proposition par les 262
 – autorités du district 33–37
-– composant l’assemblée de district 33
 – autorités judiciaires 38–45
-– suisses domiciliés dans le canton 8, 16, 33
 – instance de recours contre les décisions des
-Commissions
 autorités administratives 402
-– scolaires 18, 464, 47
 Age 16, 18
-– du Grand-Conseil 29bis
 – obligation d’accepter son élection ou être
-Communes 4, 15, 19, 24
 libéré 18
-– surveillance par le Canton 102
 Assemblée de district 33–35
-– frontières des 272
 Association
-cf. aussi Ecoles, Eglises
 – le droit de 2
-Comptes 111
 Assurances
-Concubinage
-3010
 – instance de recours contre les décisions du
-Confédération
 droit des assurances sociales 402
-– membre de la 11
 Autorités
-–
-droit fédéral 14, 271
 – voeux et revendications présentés aux 7
-–
-recensement
-fédéral 222
-1
-– surveillance des 10, 29
-–
-conventions
-de
-programmes avec la 309
+– surveillance des 10, 291
 – siège des 15
-3
-Corporation de droit public 3, 5
-– autorité de recours 18
+– autorité de recours 183
 – autorité suprême du canton 191
-Conseil d’Etat (cant.) 30, 31
-1
-– la plus haute autorité électorale 20
-– accepter son élection au 18
+– la plus haute autorité électorale 201
 – cantonales 22–32
-– élection par la Landsgemeinde pour le
 – du district 33–37
-conseil d’Etat 202
 – judiciaires 38–45
-– membre du Grand Conseil 23
 – communale 37
-– convoquer des réunions du Grand
 – administratives du canton 402
-Conseil 232
-2
-– non judiciaires 45
-– établir les rapports annuels 292
+– non judiciaires 452
 – locales 46
-– présidence 32
 Biens
-– incompatibilités de fonctions 38, 44
 – coopératives d’exploitation 104, 407
-Constitution 1, 2
 Budget
-– révision 7bis, 26, 48
-– droits constitutionnels 7bis
 – ouvert au publique 11
 – fixé par le Grand Conseil 294
-Croyance
 Canton
-– liberté de 2, 3
-3
-– monopole 2
-Débats
-2
-– droits du Canton 4 , 10
-– publics des tribunaux 43
+– monopole 23
+– droits du Canton 42, 10
 – districts et chef-lieu 15
-Décisions
 Cession
-– valables du Conseil d’Etat 31
 – de propriété 4
-– valables des tribunaux 43
 Chancellerie d’Etat 323, 43
+Chef-lieu 15
+Citoyen/s
+– égalité des 1
+– droit de vote 16
+– droit d’initiative 7bis
+– astreint au service militaire 8
+– proposition par les 262
+– composant l’assemblée de district 33
+– suisses domiciliés dans le canton 8, 16, 33
+
+Commissions
+– scolaires 18, 464, 47
+– du Grand-Conseil 29bis
+Communes 4, 15, 19, 24
+– surveillance par le Canton 102
+– frontières des 272
+cf. aussi Ecoles, Eglises
+Comptes 111
+Concubinage 3010
+Confédération
+– membre de la 11
+– droit fédéral 14, 271
+– recensement fédéral 222
+– conventions de programmes avec la 309
+Corporation de droit public 3, 5
+Conseil d’Etat (cant.) 30, 31
+– accepter son élection au 18
+– élection par la Landsgemeinde pour le
+conseil d’Etat 202
+– membre du Grand Conseil 23
+– convoquer des réunions du Grand
+Conseil 232
+– établir les rapports annuels 292
+– présidence 32
+– incompatibilités de fonctions 38, 44
+Constitution 1, 2
+– révision 7bis, 26, 48
+– droits constitutionnels 7bis
+Croyance
+– liberté de 2, 3
+Débats
+– publics des tribunaux 43
+Décisions
+– valables du Conseil d’Etat 31
+– valables des tribunaux 43
 – du Gouvernement, surveiller l’exécution
 32
-Chef-lieu 15
 – du Grand Conseil, cf. Lois
-Citoyen/s
 Dépense/s
-– égalité des 1
 – soumis au référendum obligatoire 7ter
-– droit de vote 16
-
-19
-
-131.224.2
 – fixé par le Grand Conseil 294
 – des paroisses 465
 Diplomatie 304
@@ -1152,6 +1135,10 @@ Districts 33–37
 – nombre de députés 22
 – frontières des 27
 – consulter les présidents de 30
+
+19
+
+131.224.2
 – assemblée de 33, 34, 37, 38
 – conseil de 36, 37
 – office de conciliation par 38
@@ -1198,11 +1185,6 @@ Election/s 1
 – proportionnelles 22, 33
 – fédérales 334
 Eligibilité 202, 35, 38
-
-20
-
-Constitutions cantonales
-
 Enseignement, cf. Ecoles
 Etat
 – souveraineté 1
@@ -1213,6 +1195,11 @@ Exécution
 – pouvoir exécutif Grand Conseil 74, 271,
 – pouvoir exécutif Conseil d’Etat 303,
 – des décisions du Gouvernement 32, 37
+
+20
+
+Constitutions cantonales
+
 Finances 11, 12, 28
 – directeur des finances 20
 – compétences du Grand Conseil 29
@@ -1256,9 +1243,6 @@ Landammann 202, 31, 32
 Landsgemeinde 1, 19-21
 – décision sur les initiatives 7bis,
 – modification du système fiscal 9
-
-Appenzell Rhodes-Intérieures
-
 – ordre du jour 26
 – élection du Conseil d’Etat 30
 – présidence 321
@@ -1268,6 +1252,9 @@ Liberté 8
 – de conscience et de croyance 3
 – de l’individu 2, 8
 – d’expression 2, 10
+
+Appenzell Rhodes-Intérieures
+
 – du commerce, de la circulation et de
 l’industrie 2
 – libre établissement 22
@@ -1311,9 +1298,6 @@ Procédure
 Propriété
 – inviolable 4
 – cession de 4
-
-131.224.2
-
 Protection
 – sous la protection de l’Etat 5
 Publicité/publique
@@ -1322,6 +1306,8 @@ Publicité/publique
 – réunions du Grand Conseil publiques 24
 – finances de l’état 11
 – publication officielle 7, 342
+
+131.224.2
 – débats et prononcé de jugements publics
 43
 Rapport/s
@@ -1366,10 +1352,6 @@ Surveillance
 – par le président du Gouvernement 32
 Tribunal/tribunaux 38-45
 – tribunaux arbitraux 6
-
-21
-
-131.224.2
 – cantonal 18, 20, 29, 40
 – instance de recours 402
 – rapport annuel 29
@@ -1378,16 +1360,21 @@ Tribunal/tribunaux 38-45
 – office et juge de conciliation 33, 38
 – débats/prononcé des jugements 43
 cf. Incompatibilité
+
+21
+
+131.224.2
+
 Urgence
+– de dépenses 7
+Vote/Votations
+– à main levée 1
+– au bulletin secret au moyen des urnes 1, 7
 
 22
 
 Constitutions cantonales
 
-– de dépenses 7
-Vote/Votations
-– à main levée 1
-– au bulletin secret au moyen des urnes 1, 7
 – droit de vote 7, 16, 17, 33, 46
 – soumettre au vote de la Landsgemeinde 7
 – secret au Grand Conseil 7ter
