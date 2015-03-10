@@ -4,8 +4,8 @@ sr: "131.224.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga"
 title: "Verfassung für den Eidgenössischen Stand Appenzell I. Rh., vom 24. November 1872"
 lang: "de"
-version: "2013-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20130311/de/pdf-a/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20130311-de-pdf-a.pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20150311/de/pdf-a/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20150311-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ für den Eidgenössischen Stand Appenzell I. Rh.
 
 131.224.2
 
-vom 24. Wintermonat 1872 (Stand am 11. März 2013)1
+vom 24. Wintermonat 1872 (Stand am 11. März 2015)1
 
 I. Abschnitt: Allgemeine Bestimmungen
 Art. 1
@@ -175,13 +175,13 @@ Kantonsverfassungen
 Art. 7ter 13
 1 Freie Beschlüsse des Grossen Rates über einmalige Ausgaben von wenigstens
 
-1 000 000 Franken oder während mindestens fünf Jahren wiederkehrende Leistungen von wenigstens 200 000 Franken unterstehen dem obligatorischen Referendum.14
+1 000 000 Franken oder während mindestens 4 Jahren wiederkehrende Leistungen
+von wenigstens 250 000 Franken unterstehen dem obligatorischen Referendum.14
 2 200
 
 stimmberechtigte Kantonseinwohner können über einen freien Grossratsbeschluss den Entscheid der Landsgemeinde verlangen, wenn der Beschluss zulasten
-des Staates für den gleichen Gegenstand eine einmalige neue Ausgabe von wenigstens 250 000 Franken oder eine während mindestens fünf Jahren wiederkehrende
-Leistung von wenigstens 50 000 Franken bewirkt. Ausgaben für die Besoldung des
-Staatspersonals sind dem fakultativen Referendum entzogen.15
+des Staates für den gleichen Gegenstand eine einmalige neue Ausgabe von wenigstens 500 000 Franken oder eine während mindestens 4 Jahren wiederkehrende
+Leistung von wenigstens 125 000 bewirkt. Ausgaben für die Besoldung des Staatspersonals sind dem fakultativen Referendum entzogen.15
 
 3 Ein
 
@@ -213,10 +213,10 @@ Art. 917
 
 Angenommen an der Landsgemeinde vom 25. April 1982, in Kraft seit 25. April 1982.
 Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 3 765).
-Angenommen an der Landsgemeinde vom 28. April 2002, in Kraft seit 28. April 2002.
-Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 5, 2002 6686).
-Angenommen an der Landsgemeinde vom 26. April 1992, in Kraft seit 26. April 1992.
-Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 8 II 180).
+Angenommen an der Landsgemeinde vom 27. April 2014, in Kraft seit 27. April 2014.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 7, 2014 9091).
+Angenommen an der Landsgemeinde vom 27. April 2014, in Kraft seit 27. April 2014.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 7, 2014 9091).
 Aufgehoben an der Landsgemeinde vom 30. April 1995, mit Wirkung seit 1. Jan. 1997.
 Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301).
 Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003.
@@ -1013,8 +1013,7 @@ Die Zahlen verweisen auf die Artikel und Artikelteile der Verfassung
 
 Abstimmung s. Volksabstimmung
 Alter
-– als Voraussetzung zur Stimmberechtigung
-16
+– als Voraussetzung zur Stimmberechtigung 16
 – obere Altersgrenze für Amtszwang 18
 Amt
 – Amtsdauer
@@ -1031,7 +1030,8 @@ Aufsicht (Oberaufsicht, Überwachung)
 – Behörden 29
 – der Standeskommission
 – Kirchenwesen 30
-– Genossenschaftliche Nutzungsgüter 30
+– Genossenschaftliche Nutzungsgüter
+30
 – des Landammanns, Ausführung der Beschlüsse 32
 – des Staates
 – Behörden 10
@@ -1095,7 +1095,8 @@ Bürger
 – Niederlassung
 – Allgemeines 14
 – als Voraussetzung zur Stimmberechtigung 16
-– Kompetenz der Standeskommission 30
+– Kompetenz der Standeskommission
+30
 – Schweizer Bürger
 – Stimmberechtigung 16
 – Erwerb des Kantonsbürgerrechtes
@@ -1107,12 +1108,12 @@ Eigentum Garantie 4
 Enteignung 4
 Entschädigung
 – bei Zwangsabtretungen 4
-Expropriation 4
 
 19
 
 131.224.2
 
+Expropriation 4
 Finanzreferendum fakultatives 7ter
 Gemeinden
 – Staatsaufsicht 10
@@ -1165,12 +1166,12 @@ Grosser Rat
 – Präsidium 29bis
 – Wahl 22, 33
 – Übergangsbestimmungen
-Handels- und Gewerbefreiheit 2
 
 20
 
 Kantonsverfassungen
 
+Handels- und Gewerbefreiheit 2
 Hauptleute und Räte 37
 Hauptort des Kantons 15
 Hausrecht 2
@@ -1220,24 +1221,24 @@ Landsgemeinde
 – Geschäftsordnung 26
 – Kompetenz
 – bei Initiativen 7bis, 7ter
-– im Steuerwesen 9
-– zur Verfassungsrevision 48
 
 Appenzell I.Rh.
 
+– im Steuerwesen 9
+– zur Verfassungsrevision 48
 – Präsidium 32
 – Stimmfähigkeit 16
 – Teilnahmepflicht 17
 Lotteriemonopol 2 3
 Mehrheit
-– absolute, Volks- und Ratsabstimmungen 1
+– absolute, Volks- und Ratsabstimmungen
+1
 Meinungsäusserung freie 2
 Militär
 – Wehrpflicht, allgemeine 8
 Niederlassung
 – Allgemeines 14
-– als Voraussetzung zur Stimmberechtigung
-16
+– als Voraussetzung zur Stimmberechtigung 16
 – Kompetenz der Standeskommission 30
 Nutzungsgenossenschaften
 – Allgemeines 10
@@ -1274,11 +1275,10 @@ Rechte
 – Handels- und Gewerbefreiheit 2
 – Eigentum, Garantie 4
 – Petitionsrecht 7
-– Recht auf verfassungsmässigen Richter
-6
-Rechtspflege s. auch Gerichte
 
 131.224.2
+– Recht auf verfassungsmässigen Richter 6
+Rechtspflege s. auch Gerichte
 – Allgemeines 38–45
 – Schiedsgerichte 6
 – Beschwerden, Kompetenz der Standeskommission 30
@@ -1306,8 +1306,8 @@ Schweizer Bürger s. Bürger
 Staat
 – Staatsgewalt, Ausübung 1
 – Staatsrechnung
-– Entgegennahme durch den Grossen Rat
-295
+– Entgegennahme durch den Grossen
+Rat 295
 – Veröffentlichung 11
 – Staatsschutz
 – Korporationsvermögen 41
@@ -1328,19 +1328,20 @@ Statthalter Wahl 202
 Steuern
 – Kompetenz der Landsgemeinde 9
 – Kompetenz des Grossen Rates 293
-Stimmrecht
-– Allgemeines 16
-– Ausschluss von d. Stimmberechtigung 16
-Strafwesen s. Rechtspflege
 
 21
 
 131.224.2
 
+Stimmrecht
+– Allgemeines 16
+– Ausschluss von d. Stimmberechtigung 16
+Strafwesen s. Rechtspflege
 Unterrichtswesen s. Schulwesen
 Unvereinbarkeit
 – Standeskommission und Vermittler 38
-– Standeskommission, Grosser Rat, Bezirksrat und richterliche Behörden 301, 44
+– Standeskommission, Grosser Rat, Bezirksrat und richterliche Behörden 301,
+44
 Vereins- und Versammlungsrecht 2
 Verfassung
 – Volksabstimmung 1
