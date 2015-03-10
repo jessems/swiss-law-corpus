@@ -4,8 +4,8 @@ sr: "131.224.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga"
 title: "Costituzione del Cantone di Appenzello Interno, del 24 novembre 1872"
 lang: "it"
-version: "2013-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20130311/it/pdf-a/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20130311-it-pdf-a.pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20150311/it/pdf-a/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20150311-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 del Cantone di Appenzello Interno
-del 24 novembre 1872 (Stato 11 marzo 2013)2
+del 24 novembre 1872 (Stato 11 marzo 2015)2
 
 Sezione I:
 
@@ -44,11 +44,11 @@ nuto delle pertinenti disposizioni.
 3 Il monopolio sulle lotterie, per quanto non limitato dal diritto federale, compete al
 
 Cantone.4
+
 Accettata dalla Landsgemeinde straordinaria del 24 nov. 1872, in vigore dal 27 apr. 1873.
 Garanzia dell’AF del 23 dic. 1872 (RU XI 77; FF 1872 III 842 ediz. ted. 832 ediz. franc.).
 1
-Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. della
-presente Raccolta.
+Dal testo originale tedesco.
 2
 La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il
 conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente
@@ -181,14 +181,14 @@ Art. 7ter 14
 1 Le
 
 libere decisioni del Gran Consiglio concernenti spese uniche di almeno
-1 000 000 di franchi o prestazioni ricorrenti di almeno 200 000 franchi annui durante
-almeno cinque anni sottostanno a referendum obbligatorio.15
+1 000 000 di franchi o prestazioni ricorrenti di almeno 250 000 franchi annui durante
+almeno quattro anni sottostanno a referendum obbligatorio.15
 
 2 200 aventi diritto di voto residenti nel Cantone possono chiedere che la Landsge-
 
 meinde si pronunci su una libera decisione del Gran Consiglio che comporti a carico
-dello Stato, per lo stesso oggetto, una nuova spesa unica di almeno 250 000 franchi o
-una prestazione ricorrente di almeno 50 000 franchi annui durante almeno cinque
+dello Stato, per lo stesso oggetto, una nuova spesa unica di almeno 500 000 franchi o
+una prestazione ricorrente di almeno 125 000 franchi annui durante almeno quattro
 anni. Le spese per la retribuzione del personale dello Stato non sottostanno a referendum facoltativo.16
 3 Una decisione sottostante a referendum acquista piena efficacia se, entro 30 giorni
 
@@ -216,10 +216,10 @@ Le modifiche del sistema fiscale sono di competenza esclusiva della Landsgemeind
 
 Accettato dalla Landsgemeinde del 25 apr.1982, in vigore dal 25 apr.1982. Garanzia
 dell’AF del 16 dic. 1982 (FF 1982 III 1083 art. 1 n. 3 721).
-Accettato dalla Landsgemeinde del 28 apr. 2002, in vigore dal 28 apr. 2002. Garanzia
-dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 5, 2002 5948).
-Accettato dalla Landsgemeinde del 26 apr. 1992, in vigore dal 26 apr. 1992. Garanzia
-dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 8, II 163).
+Accettato dalla Landsgemeinde del 27 apr. 2014, in vigore dal 27 apr. 2014. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 7, 2014 7845).
+Accettato dalla Landsgemeinde del 27 apr. 2014, in vigore dal 27 apr. 2014. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 7, 2014 7845).
 Abrogato dalla Landsgemeinde del 30 apr. 1995, con effetto dal 1° gen. 1997. Garanzia
 dell’AF del 16 set. 1996 (FF 1996 IV 749 art. 1 n. 5, I 1101).
 Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia
@@ -999,6 +999,7 @@ legislatura.
 3 Il Consiglio di Stato abroga la presente disposizione transitoria dopo esecuzione del
 
 capoverso 2.
+
 Disposizione transitoria della modifica del 1° maggio 201190
 
 89
@@ -1069,8 +1070,8 @@ degli Stati 20bis
 – lancio di domanda di
 – referendum 27
 – un’iniziativa 27
-
 – membri
+
 – dei tribunali 44
 – delle parrocchie 46
 – monopolio sulle lotterie 2
@@ -1120,14 +1121,13 @@ Confederazione
 – membro confederale della 1
 Consiglio degli Stati
 – elezione il deputato del Cantone al 20bis
+Consiglio di Stato 30 ss
+– composizione del 20, 30
+– landamano 32
 
 19
 
 131.224.2
-
-Consiglio di Stato 30 ss
-– composizione del 20, 30
-– landamano 32
 – convocazione alla prima riunione della
 nuova legislatura 24
 – deliberazioni del Gran Consiglio 25
@@ -1182,14 +1182,14 @@ Costituzione
 – decisioni d’interesse comune 34
 – organizzazione e procedura della giustizia
 – amministrativa 45
+– civile 45
+– penale 45
+– revisione della 48 ss
 
 20
 
 Costituzioni cantonali
 
-– civile 45
-– penale 45
-– revisione della 48 ss
 – revisione
 – parziale della 48
 – totale della 48
@@ -1245,11 +1245,11 @@ Eleggibilità
 – rieleggibilità del landamano 20
 Elezioni
 – elezione
+– annuale 20
+– da parte del Gran Consiglio 29bis
 
 Appenzello Interno
 
-– annuale 20
-– da parte del Gran Consiglio 29bis
 – del deputato del Cantone al Consiglio
 degli Stati 20bis
 – presidente del Gran Consiglio 24
@@ -1283,7 +1283,8 @@ landsgemeinde 26
 – elaborazione di un progetto 7bis
 – elaborazione di una nuova Costituzione 48
 – elezione
-– dei membri del Gran Consiglio che spettano al Distretto 33
+– dei membri del Gran Consiglio che
+spettano al Distretto 33
 – per un anno
 – degli scrutatori del 29bis
 – del presidente del 29bis
@@ -1303,10 +1304,10 @@ legislazione
 d’iniziativa 7bis
 – progetti di revisione parziale della costituzione 48
 – pubblicità delle sedute del 24
-
-131.224.2
 – referendum
 – facoltativo 7ter
+
+131.224.2
 – obbligatorio 7ter
 – regolamento interno del 24
 – riunione della landsgemeinde straordinaria
@@ -1361,12 +1362,13 @@ Legge/i
 Libertà
 – piena libertà 2
 – libertà
+– personale 2
+– di commercio 2
 
 21
 
 131.224.2
-– personale 2
-– di commercio 2
+
 Nomine
 – nomina del conciliatore 38
 – obbligo d'accettazione dell'elezione 18
@@ -1417,14 +1419,14 @@ Stato 11
 – sedute del Gran Consiglio 24
 Referendum
 – decisione sottostante a 7ter
+– decisioni del Gran Consiglio in materia di
+spese 7ter
+– lancio di una domanda di referendum 27
 
 22
 
 Costituzioni cantonali
 
-– decisioni del Gran Consiglio in materia di
-spese 7ter
-– lancio di una domanda di referendum 27
 – referendum
 – facoltativo 7ter
 – obbligatorio 7ter
@@ -1476,11 +1478,11 @@ Territorio
 dis. trans. della mod. del 1° mag. 2011
 Tribunale (i)
 – bilancio di previsione dei tribunali 29
+– composizione del Tribunale cantonale 20
+– durata del mandato dei membri dei tribunali distrettuali 33
 
 Appenzello Interno
 
-– composizione del Tribunale cantonale 20
-– durata del mandato dei membri dei tribunali distrettuali 33
 – elezione
 – dei membri del tribunale distrettuale 33
 – del presidente dei tribunali distrettuali
@@ -1498,8 +1500,9 @@ Appenzello Interno
 29
 – tribunale cantonale
 – amministrativo 40
-– giurisdizione di ricorso contro le decisioni delle autorità amministrative del
-Cantone 40
+– giurisdizione di ricorso contro le
+decisioni delle autorità amministrative
+del Cantone 40
 – giurisdizione di appello contro le sentenze dei tribunali distrettuali 40
 – organizzazione del 40
 – tribunale di primo grado per le cause
@@ -1513,10 +1516,10 @@ Uguaglianza
 – dinanzi alla legge 2
 Vigilanza
 – diritto di vigilanza
-
-131.224.2
 – sull’attività delle autorità 10
 – sulla gestione delle autorità 10
+
+131.224.2
 – del Gran Consiglio 29
 – sull’
 – ambito ecclesiastico 30
