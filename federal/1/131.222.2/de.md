@@ -4,8 +4,8 @@ sr: "131.222.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga"
 title: "Verfassung des Kantons Basel-Landschaft, vom 17. Mai 1984"
 lang: "de"
-version: "2014-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20140924/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20140924-de-pdf-a.pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20150311/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20150311-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Basel-Landschaft
 
 131.222.2
 
-vom 17. Mai 1984 (Stand am 24. September 2014)1
+vom 17. Mai 1984 (Stand am 11. März 2015)1
 
 Das Baselbieter Volk,
 eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt,
@@ -47,6 +47,14 @@ Demokratische Staatsform
 1 Die Staatsgewalt beruht auf der Gesamtheit des Volkes.
 2 Sie wird durch die Stimmberechtigten und durch die Behörden ausgeübt.
 
+§3
+
+Interkantonale und regionale Zusammenarbeit
+
+1 Die Behörden arbeiten zur Erfüllung von Aufgaben, die im gemeinsamen Interesse
+
+liegen, mit anderen Kantonen und mit dem benachbarten Ausland zusammen.
+
 Angenommen in der Volksabstimmung vom 4. Nov. 1984, in Kraft seit 1. Jan. 1987.
 Gewährleistungsbeschluss vom 11. Juni 1986 (BBl 1986 II 681 Art. 1, 1985 II 1157).
 1
@@ -59,18 +67,10 @@ Gewährleistungsbeschluss vom 21. Juni 1989 (BBl 1989 II 954 Art. 1 Ziff. 6 I 56
 1
 
 131.222.2
-§3
 
 Kantonsverfassungen
 
-Interkantonale und regionale Zusammenarbeit
-
-1 Die Behörden arbeiten zur Erfüllung von Aufgaben, die im gemeinsamen Interesse
-
-liegen, mit anderen Kantonen und mit dem benachbarten Ausland zusammen.
-2 Sie sind insbesondere bestrebt, mit den Behörden des Kantons Basel-Stadt Verein-
-
-barungen abzuschliessen, gemeinsam Institutionen zu schaffen, den gegenseitigen Lastenausgleich zu ordnen und die Gesetzgebung anzugleichen.
+2 Sie sind insbesondere bestrebt, mit den Behörden des Kantons Basel-Stadt Vereinbarungen abzuschliessen, gemeinsam Institutionen zu schaffen, den gegenseitigen Lastenausgleich zu ordnen und die Gesetzgebung anzugleichen.
 3 Es sind Regeln für die wirksame Zusammenarbeit der Behörden aufzustellen.
 
 §4
@@ -131,10 +131,6 @@ g.
 
 der Schutz vor Datenmissbrauch;
 
-131.222.2
-
-Basel-Landschaft
-
 h.
 
 das Recht auf Ehe und Familie;
@@ -142,6 +138,10 @@ das Recht auf Ehe und Familie;
 i.
 
 die Niederlassungsfreiheit;
+
+131.222.2
+
+Basel-Landschaft
 
 k.
 
@@ -203,6 +203,8 @@ Eingaben an Behörden
 1 Jeder kann ohne Nachteil Petitionen und andere Eingaben an die Behörden richten.
 
 Diese antworten innert angemessener Frist.
+2 Jeder kann an den Ombudsman gelangen.
+
 3
 
 Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011.
@@ -211,12 +213,9 @@ Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2, 2010 
 3
 
 131.222.2
+§ 11
 
 Kantonsverfassungen
-
-2 Jeder kann an den Ombudsman gelangen.
-
-§ 11
 
 Rückwirkungsverbot
 
@@ -276,6 +275,7 @@ Staat stehen, dürfen zusätzlich nur soweit eingeschränkt werden, als es das b
 
 Gesetz vorgesehenen Fällen und Formen vorgenommen werden. Folterungen und
 andere menschenunwürdige Behandlungen sind in keinem Fall zulässig.
+
 4
 
 131.222.2
@@ -342,6 +342,7 @@ Persönliche Pflichten
 
 Jeder hat die Pflichten zu erfüllen, die ihm die Rechtsordnung des Bundes, des
 Kantons und der Gemeinde auferlegt.
+
 5
 
 131.222.2
@@ -1941,24 +1942,61 @@ Wohnung
 
 § 106a44
 
-Förderung des Wohneigentums
+Förderung des selbst genutzten Wohneigentums und des gemeinnützigen Wohnungsbaus45
 
-1 Der Kanton fördert den Wohnungsbau sowie den Erwerb von Wohnungs- und
+1 Der Kanton fördert den Wohnungsbau, den Erwerb von Wohneigentum, das von
 
-Hauseigentum, das dem Eigenbedarf Privater dient (selbst genutztes Wohneigentum), sowie die Tätigkeit von Trägern und Organisationen des gemeinnützigen
-Wohnungsbaus.
-2 Er erlässt insbesondere Vorschriften über die massvolle Festsetzung der Eigen-
+natürlichen Personen selbst genutzt wird, sowie die Bereitstellung von Wohnraum
+durch gemeinnützige Wohnbauträger. Dabei richtet er sich nach dem Grundsatz der
+haushälterischen Nutzung des Bodens durch verdichtetes Bauen und fördert das
+altersgerechte Wohnen.46
+2 Für gemeinnützige Wohnbauträger erlässt er insbesondere Vorschriften für Anreize
 
-mietwerte. Dabei sorgt er mit einer praktikablen und pauschalierten Regelung für die
-Gleichbehandlung von Wohneigentümern und Mietern bzw. Pächtern.
+zum Bau oder Erwerb von preisgünstigem Wohnraum im Kanton sowie zur Finanzierung von Wohnraumerneuerung im Kanton, namentlich im Energiespar- und
+Umweltschutzbereich.47
 3 Er erlässt insbesondere Vorschriften über Erleichterungen bei erstmaligem Erwerb
 
 von selbst genutztem Wohneigentum im Kanton sowie Erleichterungen für selbst
 nutzende Wohneigentümer, deren übrige Einkünfte und das nicht in die Liegenschaft
 investierte Vermögen in einem dauerhaften Missverhältnis zu den LiegenschaftsUnterhaltskosten und den Schuldzinsen stehen.
-4 Er erlässt insbesondere Vorschriften für Anreize zur Bildung von Bausparrücklagen
+4 Für das selbst genutzte Wohneigentum erlässt er insbesondere Vorschriften für An-
 
-für das selbst genutzte Wohneigentum.
+reize zur Bildung von gebundenen Sparrücklagen, die dem erstmaligen entgeltlichen
+Erwerb von Wohneigentum im Kanton sowie der Finanzierung von Energiespar- und
+Umweltschutzmassnahmen an bestehendem Wohneigentum im Kanton dienen.48
+5 Er erlässt insbesondere Vorschriften über die massvolle Festsetzung der Eigenmiet-
+
+werte.49
+
+43
+44
+45
+46
+47
+48
+49
+
+28
+
+Angenommen in der Volksabstimmung vom 19. Okt. 2003, in Kraft seit 1. Nov. 2003.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 3 2891).
+Angenommen in der Volksabstimmung vom 19. Okt. 2003, in Kraft seit 1. Nov. 2003.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 3 2891).
+Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
+Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
+Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
+Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
+Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
+
+131.222.2
+
+Basel-Landschaft
+
 § 107
 
 Familie, Jugend, Alter
@@ -1978,20 +2016,6 @@ Wohlfahrt und Eingliederung der Ausländer.
 Fahrende
 
 Kanton und Gemeinden helfen Fahrenden bei der Suche nach Standplätzen.
-
-43
-44
-
-28
-
-Angenommen in der Volksabstimmung vom 19. Okt. 2003, in Kraft seit 1. Nov. 2003.
-Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 3 2891).
-Angenommen in der Volksabstimmung vom 19. Okt. 2003, in Kraft seit 1. Nov. 2003.
-Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 3 2891).
-
-131.222.2
-
-Basel-Landschaft
 
 5. Gesundheit
 § 110
@@ -2026,6 +2050,12 @@ Haus- und Krankenpflege.
 medizinischen Lehre und ordnet die Ausübung der Heilberufe.
 5 Kanton und Gemeinden fördern die allgemeine sportliche Betätigung.
 
+29
+
+131.222.2
+
+Kantonsverfassungen
+
 6. Umwelt und Energie
 § 112
 
@@ -2042,12 +2072,7 @@ tigen Einwirkungen.
 der Landschaft zu bewahren, die Tier- und Pflanzenwelt mit ausreichenden Lebensräumen zu schützen und der Lärm einzudämmen.
 4 Der Kanton fördert die Anwendung umweltgerechter Technologien.
 
-29
-
-131.222.2
 § 113
-
-Kantonsverfassungen
 
 Abwässer und Abfälle
 
@@ -2079,10 +2104,23 @@ Verwendung.
 
 2 Der Kanton erlässt ein Konzept, das die Grundsätze der kantonalen Energiepolitik
 
-enthält. Er wirkt darauf hin, dass auf dem Kantonsgebiet oder in dessen Nachbarschaft keine Atomkraftwerke nach dem Prinzip der Kernspaltung, Aufbereitungsanlagen für Kernbrennstoffe und Lagerstätten für mittel- und hochradioaktive Rückstände errichtet werden.45
+enthält. Er wirkt darauf hin, dass auf dem Kantonsgebiet oder in dessen Nachbarschaft keine Atomkraftwerke nach dem Prinzip der Kernspaltung, Aufbereitungsanlagen für Kernbrennstoffe und Lagerstätten für mittel- und hochradioaktive Rückstände errichtet werden.50
 3 Kanton und Gemeinden können sich an Anlagen der Energieversorgung beteiligen
 
 und nötigenfalls solche Anlagen selbst erstellen und betreiben.
+
+50
+
+30
+
+Satz 2 Abs. 2 wurde nur unter Vorbehalt von Art. 24quinquies der alten BV (AS 1957 1027)
+und der darauf beruhenden Bundesgesetzgebung gewährleistet (Art. 1 des BB vom
+11. Juni 1986 – BBl 1986 II 681). Dieser Bestimmung entspricht heute Art. 90 der BV
+vom 18. April 1999 (SR 101).
+
+131.222.2
+
+Basel-Landschaft
 
 7. Raumordnung und Verkehr
 § 116
@@ -2096,20 +2134,6 @@ mässige Nutzung des Bodens und die Erhaltung von Erholungsraum sicher.
 
 Region darstellen und die Planungsmassnahmen von Kanton und Gemeinden aufeinander abstimmen, sowie Detailpläne zur Verwirklichung der Planungsziele.
 3 Die Gemeinden erlassen die Nutzungspläne im Rahmen der Richtplanung.
-
-45
-
-30
-
-Satz 2 Abs. 2 wurde nur unter Vorbehalt von Art. 24quinquies der alten BV (AS 1957 1027)
-und der darauf beruhenden Bundesgesetzgebung gewährleistet (Art. 1 des BB vom
-11. Juni 1986 – BBl 1986 II 681). Dieser Bestimmung entspricht heute Art. 90 der BV
-vom 18. April 1999 (SR 101).
-
-131.222.2
-
-Basel-Landschaft
-
 4 Erhebliche Vor- und Nachteile, die durch Planung entstehen, werden im Rahmen
 
 des Gesetzes angemessen ausgeglichen.
@@ -2151,6 +2175,12 @@ Verkehrswesen
 kehrsordnung.
 3 Der Kanton fördert zusammen mit den Gemeinden den öffentlichen Verkehr.
 
+31
+
+131.222.2
+
+Kantonsverfassungen
+
 8. Wirtschaft
 § 121
 
@@ -2166,13 +2196,7 @@ nehmungen, der Landwirtschaft, der Raumordnung und des Umweltschutzes Rechnung z
 3 Der Kanton richtet die eigenen volkswirtschaftlich bedeutsamen Tätigkeiten auf die
 
 Ziele der kantonalen Wirtschafts- und Sozialpolitik aus.
-
-31
-
-131.222.2
 § 122
-
-Kantonsverfassungen
 
 Detailhandel
 
@@ -2213,7 +2237,7 @@ f.
 
 die Kreditbeschaffung und das Versicherungswesen.
 
-§ 12446
+§ 12451
 
 Wald
 
@@ -2223,6 +2247,18 @@ erfüllen kann.
 1
 
 2 Der Kanton unterstützt zusammen mit den Einwohnergemeinden die Waldwirtschaft. Sie sorgen dafür, dass die Waldbewirtschaftung das Gemeinwohl berücksichtigt.
+
+51
+
+32
+
+Angenommen in der Volksabstimmung vom 27. Sept. 1998, in Kraft seit 1. Jan. 1999.
+Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+
+131.222.2
+
+Basel-Landschaft
+
 3 Die Einwohnergemeinden üben die Aufsicht über den Wald im Rahmen der Gebietshoheit aus.
 
 § 125
@@ -2237,18 +2273,6 @@ Regalrechte
 1 Dem Kanton stehen das Salzregal, das Bergregal und das Verfügungsrecht über das
 
 Grundwasser, den Gemeinden das Jagd- und das Fischereiregal zu. Bestehende Privatrechte bleiben vorbehalten.
-
-46
-
-32
-
-Angenommen in der Volksabstimmung vom 27. Sept. 1998, in Kraft seit 1. Jan. 1999.
-Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-
-131.222.2
-
-Basel-Landschaft
-
 2 Die Regalien vermitteln die ausschliessliche Befugnis zur Betätigung und wirt-
 
 schaftlichen Nutzung.
@@ -2261,7 +2285,7 @@ Kantonalbank
 
 Der Kanton unterhält eine Kantonalbank, die namentlich der Mittelbeschaffung und
 der Förderung der wirtschaftlichen und sozialen Entwicklung dient.
-§ 127a47
+§ 127a52
 
 Rheinhäfen
 
@@ -2287,6 +2311,18 @@ Auf die Dauer soll er ausgeglichen sein.
 2 Kanton und Gemeinden sorgen für eine auf die öffentlichen Aufgaben abgestimmte
 
 Finanzplanung.
+
+52
+
+Angenommen in der Volksabstimmung vom 6. Dez. 1992, in Kraft seit 1. Aug. 1993.
+Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 6 II 180).
+
+33
+
+131.222.2
+
+Kantonsverfassungen
+
 3 Alle Aufgaben und Ausgaben sind vor der entsprechenden Beschlussfassung und in
 
 der Folge periodisch auf ihre Notwendigkeit und Zweckmässigkeit sowie auf ihre
@@ -2300,8 +2336,6 @@ Einnahmen
 notwendigen Abgaben.
 2 Ihre Ausgaben werden ferner gedeckt durch:
 
-47
-
 a.
 
 Erträgnisse des Vermögens;
@@ -2310,15 +2344,6 @@ b.
 
 Beiträge und Anteile an Einnahmen des Bundes und anderer öffentlicher
 Körperschaften, Unternehmungen und Einrichtungen;
-
-Angenommen in der Volksabstimmung vom 6. Dez. 1992, in Kraft seit 1. Aug. 1993.
-Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 6 II 180).
-
-33
-
-131.222.2
-
-Kantonsverfassungen
 
 c.
 
@@ -2364,8 +2389,11 @@ g.
 
 Motorfahrzeugsteuern;
 
-h.48 Abgaben auf Spielautomaten, Spiellokale und Spielbanken;
-i.49 Gasttaxen.
+h.53
+
+Abgaben auf Spielautomaten, Spiellokale und Spielbanken;
+
+i.54 Gasttaxen.
 2 Die Einführung neuer kantonaler Steuern bedarf einer Verfassungsänderung. Diese ist
 gleichzeitig mit den gesetzlichen Ausführungsbestimmungen dem Volk vorzulegen.
 
@@ -2375,6 +2403,11 @@ Gemeindesteuern
 
 1 Die Gemeinden erheben:
 
+53
+54
+
+34
+
 a.
 
 Einkommens- und Vermögenssteuern von den natürlichen Personen;
@@ -2382,6 +2415,15 @@ Einkommens- und Vermögenssteuern von den natürlichen Personen;
 b.
 
 Ertrags- und Kapitalsteuern von den juristischen Personen.
+
+Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 1. Jan. 2001.
+Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 5 4879).
+Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 1. Jan. 2014.
+Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 5 3723).
+
+131.222.2
+
+Basel-Landschaft
 
 2 Sie erheben diese Steuern nach kantonalem Recht. Sie setzen den Steuerfuss inner-
 
@@ -2395,11 +2437,6 @@ Grundsätze der Steuererhebung
 
 1 Bei der Ausgestaltung der Steuern sind zu beachten:
 
-48
-49
-
-34
-
 a.
 
 die Grundsätze der Allgemeinheit, der Solidarität und der wirtschaftlichen
@@ -2408,15 +2445,6 @@ Leistungsfähigkeit;
 b.
 
 die Erhaltung des Leistungswillens des einzelnen;
-
-Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 1. Jan. 2001.
-Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 5 4879).
-Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 1. Jan. 2014.
-Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 5 3723).
-
-131.222.2
-
-Basel-Landschaft
 
 c.
 
@@ -2452,7 +2480,7 @@ das selbstgenutzte Wohnungseigentum.
 3 Steuerhinterziehung und Steuerbetrug sind mit wirksamen Sanktionen zu bekämp-
 
 fen.
-§ 133a50
+§ 133a55
 
 Einfaches, leicht verständliches und nachvollziehbares Steuergesetz
 
@@ -2471,7 +2499,18 @@ Finanzausgleich und Steueranteile der Gemeinden
 2 Durch
 
 den Finanzausgleich sollen ausgewogene Verhältnisse in der Steuerbelastung sowie in den Leistungen der Gemeinden erreicht werden.
+
+55
+
+Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 28. Nov. 2011.
+Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013 195).
+
+35
+
+131.222.2
 § 135
+
+Kantonsverfassungen
 
 Gesetzesgrundlage
 
@@ -2488,17 +2527,6 @@ Kirchen und Religionsgemeinschaften
 
 Kirche werden als Landeskirchen anerkannt.
 2 Sie sind öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichkeit.
-50
-
-Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 28. Nov. 2011.
-Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013 195).
-
-35
-
-131.222.2
-
-Kantonsverfassungen
-
 3 Andere Religionsgemeinschaften können die kantonale Anerkennung erlangen. Das
 
 Gesetz regelt Voraussetzungen, Inhalt und Verfahren.
@@ -2541,6 +2569,13 @@ persönlichkeit.
 3 Die Kirchenverfassungen bestimmen Stellung und Organisation der Kirchgemein-
 
 den. Sie ordnen das Verfahren bei Vereinigung und Teilung.
+
+36
+
+131.222.2
+
+Basel-Landschaft
+
 § 140
 
 Finanzwesen
@@ -2563,13 +2598,6 @@ Rechtspflege
 
 se und Erlasse ein. Diese kann von Kirchengliedern und Kirchgemeinden angerufen
 werden.
-
-36
-
-131.222.2
-
-Basel-Landschaft
-
 2 Die Landeskirchen können den Kirchgemeinden die Einrichtung einer Vorinstanz
 
 gestatten oder vorschreiben.
@@ -2607,6 +2635,13 @@ Totalrevision
 
 nach den Bestimmungen über die Landratswahlen gewählt wird. Die Vorschriften
 über die Unvereinbarkeit und die Amtsdauer finden keine Anwendung.
+
+37
+
+131.222.2
+
+Kantonsverfassungen
+
 3 Die total revidierte Verfassung kann als Ganzes oder in Teilen, gleichzeitig oder
 
 zeitlich gestaffelt, vorgelegt werden.
@@ -2624,12 +2659,6 @@ menhängende Bestimmungen betreffen.
 
 meindebegehren auf Teilrevision zu, so kann er diesen Beschluss dem Volk zur Abstimmung unterbreiten.
 
-37
-
-131.222.2
-
-Kantonsverfassungen
-
 Zehnter Abschnitt: Übergangsbestimmungen
 § 146
 
@@ -2641,7 +2670,7 @@ durch die Bundesversammlung am darauffolgenden 1. Januar in Kraft.
 
 Aufhebung bisherigen Rechts
 
-1 Die Staatsverfassung des Kantons Basel-Landschaft vom 4. April 189251 ist aufge-
+1 Die Staatsverfassung des Kantons Basel-Landschaft vom 4. April 189256 ist aufge-
 
 hoben.
 2 Bestimmungen,
@@ -2664,6 +2693,17 @@ nur auf dem Wege der Gesetzgebung geändert werden.
 Erlass neuen Rechts
 
 Ist neues Recht zu erlassen, so hat dies ohne Verzug zu geschehen.
+
+56
+
+38
+
+[GS 14 177]
+
+131.222.2
+
+Basel-Landschaft
+
 § 150
 
 Fakultatives Referendum
@@ -2693,16 +2733,6 @@ Behörden und Beamte
 1 Behörden und Beamte bleiben bis zum Ablauf der Amtsperiode nach bisherigem
 
 Recht im Amt.
-51
-
-38
-
-[GS 14 177]
-
-131.222.2
-
-Basel-Landschaft
-
 2 Für Neuwahlen und Ersatzwahlen gelten die Bestimmungen dieser Verfassung.
 3 Behörden, die durch die Verfassung neu geschaffen werden, sind ohne Verzug zu
 
@@ -2719,13 +2749,24 @@ Sozialversicherungssachen.
 Verfassungsrechtliche Grundlage
 
 Bestimmungen über die Erfüllung öffentlicher Aufgaben, die einer verfassungsmässigen Grundlage gemäss § 90 entbehren, bleiben bis zu ihrer Änderung in Kraft.
-§ 15552
+§ 15557
 
 Vermögensausscheidung betreffend das Laufental
 
 Entstehen dem Kanton Basel-Landschaft aus der Vermögensausscheidung mit dem
 Kanton Bern betreffend das Laufental Ausgaben, so gelten diese als endgültig bewilligt.
-§ 15653
+
+57
+
+Angenommen in der Volksabstimmung vom 22. Sept. 1991, in Kraft seit 1. Jan. 1994.
+Gewährleistungsbeschluss vom 9. Juni 1993 (BBl 1993 II 1129 I 1029).
+
+39
+
+131.222.2
+§ 15658
+
+Kantonsverfassungen
 
 Verkürzung der Amtsperiode infolge Umstellung auf das
 Staatsanwaltschaftsmodell
@@ -2740,33 +2781,30 @@ b.
 
 Leiterin oder Leiter des besonderes Untersuchungsrichteramtes.
 
-§ 15754
+§ 15759
 
 Amtsperiode des Verfahrensgerichts in Strafsachen
 
 Die Amtsperiode 2010–2014 des Präsidiums und der übrigen Mitglieder des Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren im Sinne
-von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung55 abgeschlossen
+von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung60 abgeschlossen
 sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die Nachfolgebehörde des
 Verfahrensgerichts in Strafsachen, sofern das Bundesrecht nicht eine andere Zuständigkeit vorsieht.
 
-52
-53
-54
-55
+58
+59
+60
 
-Angenommen in der Volksabstimmung vom 22. Sept. 1991, in Kraft seit 1. Jan. 1994.
-Gewährleistungsbeschluss vom 9. Juni 1993 (BBl 1993 II 1129 I 1029).
+40
+
 Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011.
 Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2, 2010 7945).
 Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011.
 Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2, 2010 7945).
 SR 312.0
 
-39
-
 131.222.2
 
-Kantonsverfassungen
+Basel-Landschaft
 
 Sachregister
 Die Zahlen verweisen auf die Paragraphen und Paragraphenteile der Verfassung
@@ -2813,17 +2851,16 @@ Bürgerrecht
 – Erwerb und Verlust 18
 – Verleihung des Kantonsbürgerrechtes an
 Ausländer 671f
-
-40
-
 – Verleihung des Kantonsbürgerrechtes an
 Schweizer 771f
+
 Dekrete als ausführende Bestimmung des
 Landrates 633
 Delegationsverbot vom Gesetzgeber auf
 andere Organe 36
 Durchsuchungen und Beschlagnahmen
 Gesetzmässigkeit 154
+Eigenmietwert 106a5
 Eigentum Garantie 63
 Eingaben an Behörden 10
 Einnahmen von Kanton und Gemeinden 130
@@ -2859,10 +2896,11 @@ Gemeinde 44–49
 – Organisation 45, 47
 – Selbständigkeit 45
 – Wahl der Organe 26
-
-Basel-Landschaft
-
 – Zusammenarbeit 48
+
+41
+
+131.222.2
 – Zusammenschluss, Aufteilung, Grenzänderung und Grenzbereinigung 46
 Gerichte
 – Amtsperiode 53
@@ -2916,9 +2954,12 @@ Kirchen
 – Zugehörigkeit 138
 – Religionsgemeinschaften
 – Anerkennung 1363
-
-131.222.2
 – Kantonsgericht 841a
+
+42
+
+Kantonsverfassungen
+
 Kirchgemeinden
 – Beschwerderecht beim Verwaltungsgericht 1413
 – Gliederung 1391
@@ -2970,13 +3011,11 @@ Vorbereitung von Erlassen und Beschlüssen des Landrates 341
 – Vernehmlassung politischer Parteien 342,
 351
 Natur- und Heimatschutz 102
-
-41
-
-131.222.2
-
 Obdachlose Betreuung durch die
 Gemeinden 1062
+
+Basel-Landschaft
+
 Öffentliche Aufgaben
 – Verfassungsrechtliche Grundlage 90, 154
 – Zusammenarbeit mit den Gemeinden 91
@@ -3026,13 +3065,11 @@ Rechtsschutz
 – der Kirchenglieder und Kirchgemeinden
 1413
 s. auch Gerichte. Ombudsman
-
-42
-
-Kantonsverfassungen
-
 Referendum s. Finanzreferendum.
 Volksabstimmungen
+
+131.222.2
+
 Regalrechte 126
 Regierungsrat
 – Amtsberichte, jährliche, Genehmigung
@@ -3081,10 +3118,12 @@ Staatsgewalt 2
 Staatsrechnung s. Voranschlag
 Staatsverträge
 – Abschluss 771d
-
-Basel-Landschaft
-
 – Genehmigung 641a
+
+43
+
+131.222.2
+
 Steuern
 – Anteile der Gemeinden 135
 – Erhebung
@@ -3138,9 +3177,12 @@ Verwaltung
 – Verwaltungsrechtspflege, Regelung durch
 Gesetz 811c
 – Zweckverbände, Beteiligung 802
-
-131.222.2
 s. auch Regierungsrat
+
+44
+
+Kantonsverfassungen
+
 Verwandte, Unvereinbarkeiten 52
 Volksabstimmungen
 – besondere Abstimmungen 32
@@ -3176,18 +3218,11 @@ Wirtschaft
 – Regalrechte 126
 – Waldwirtschaft 1242
 – Ziele der Wirtschaftspolitik 121
-Wohnungsbau Förderung 106
-Wohneigentum Förderung 106a
+Wohnung 106
+– Wohnungsbau Förderung 106 a
+– Wohneigentum Förderung 106a
 Zivilgerichtskreise 42, 432,3
 Zivilkreisgerichte 251c, 432, 831b
 Zusammenarbeit interkantonale und
 regionale 3
 Zwangsmassnahmengericht 841c, 851e
-
-43
-
-131.222.2
-
-44
-
-Kantonsverfassungen

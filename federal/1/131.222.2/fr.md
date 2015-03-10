@@ -4,8 +4,8 @@ sr: "131.222.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga"
 title: "Constitution du canton de Bâle-Campagne, du 17 mai 1984"
 lang: "fr"
-version: "2014-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20140924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20140924-fr-pdf-a.pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20150311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20150311-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du canton de Bâle-Campagne
-du 17 mai 1984 (Etat le 24 septembre 2014)2
+du 17 mai 1984 (Etat le 11 mars 2015)2
 
 Le peuple du canton de Bâle-Campagne,
 conscient d’être responsable devant Dieu, de l’homme, de la communauté et du
@@ -24,7 +24,8 @@ résolu à protéger la liberté et le droit dans le cadre de sa tradition et de
 démocratiques,
 sachant que la force d’une communauté se mesure au bien-être du plus faible de ses
 membres,
-désireux de faciliter l’épanouissement de l’homme comme individu et comme membre de la communauté,
+désireux de faciliter l’épanouissement de l’homme comme individu et comme
+membre de la communauté,
 décidé à renforcer le canton comme Etat souverain dans la Confédération et à préserver sa diversité,
 se donne la Constitution suivante:
 
@@ -70,9 +71,9 @@ Constitutions cantonales
 
 Collaboration intercantonale et régionale
 
-1 Les autorités collaborent avec d’autres cantons et avec les régions étrangères voisi-
+1 Les autorités collaborent avec d’autres cantons et avec les régions étrangères voi-
 
-nes en vue de l’accomplissement de tâches d’intérêt commun.
+sines en vue de l’accomplissement de tâches d’intérêt commun.
 2 Elles s’efforcent en particulier de conclure des conventions avec les autorités du
 
 canton de Bâle-Ville, de créer des institutions communes, de régler la répartition des
@@ -402,9 +403,9 @@ Exercice
 1 Le droit de vote est exercé dans la commune de domicile. La loi règle les excep-
 
 tions.
-2 Toute personne qui possède la nationalité suisse, acquiert le droit de vote en matiè-
+2 Toute personne qui possède la nationalité suisse, acquiert le droit de vote en ma-
 
-re cantonale et communale au moment de son établissement.
+tière cantonale et communale au moment de son établissement.
 3 Le secret du vote doit être préservé lors d’élections et de votations par la voie des
 
 urnes.
@@ -589,8 +590,8 @@ Votations facultatives
 
 a.
 
-les décisions prises par le Grand Conseil en matière de plans qui sont
-contraignantes, sont d’importance fondamentale et sont exposées au référendum facultatif selon la Constitution ou la loi;
+les décisions prises par le Grand Conseil en matière de plans qui sont contraignantes, sont d’importance fondamentale et sont exposées au référendum
+facultatif selon la Constitution ou la loi;
 
 b.
 
@@ -736,9 +737,9 @@ Section 4: Structure du canton
 
 Territoire du canton
 
-1 Le canton de Bâle-Campagne comprend le territoire qui lui est garanti par la
+1 Le canton de Bâle-Campagne comprend le territoire qui lui est garanti par la Con-
 
-Confédération suisse.
+fédération suisse.
 2 Les modifications du territoire cantonal doivent faire l’objet d’une votation popu-
 
 laire.
@@ -806,8 +807,10 @@ cercles de justice civile.
 Rôle et tâches
 
 1 Les communes sont des corporations autonomes de droit public.
-2 Les communes municipales exécutent les tâches d’importance locale dans la mesure où ces dernières ne sont pas de la compétence d’autres organisations, ainsi que les
-tâches qui leur sont déléguées par le canton.
+2 Les communes municipales exécutent les tâches d’importance locale dans la me-
+
+sure où ces dernières ne sont pas de la compétence d’autres organisations, ainsi que
+les tâches qui leur sont déléguées par le canton.
 3 Les communes bourgeoises confèrent le droit de cité, stimulent la vie culturelle,
 
 administrent les biens bourgeoisiaux et exploitent leurs forêts. Elles collaborent avec
@@ -882,7 +885,8 @@ voie des urnes et en assemblée communale, selon l’organisation communale extr
 15
 16
 
-Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
+Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998.
+Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
 Accepté en votation populaire du 27 nov. 2011, en vigueur depuis le 1er janv. 2012.
 Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 2 193).
 Accepté en votation populaire du 27 nov. 2011, en vigueur depuis le 1er janv. 2012.
@@ -957,8 +961,10 @@ Tout citoyen actif est éligible au Grand Conseil, au Conseil d’Etat et aux tr
 
 14
 
-Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
-Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
+Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998.
+Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
+Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998.
+Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
 
 131.222.2
 
@@ -1047,10 +1053,12 @@ La période administrative est de quatre ans pour les autorités et les employé
 
 Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avr. 2002.
 Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 II 6133 art. 1 ch. 5 3304).
-Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
+Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998.
+Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
 Accepté en votation populaire du 11 mars 2007, en vigueur depuis le 1er juin 2007.
 Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 4, 2007 7197).
-Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
+Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998.
+Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
 
 15
 
@@ -1118,7 +1126,8 @@ Accepté en votation populaire du 27 nov. 2011, en vigueur depuis le 1er janv. 2
 Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 2 193).
 Accepté en votation populaire du 27 nov. 2011, en vigueur depuis le 1er janv. 2013.
 Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 2 193).
-Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
+Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998.
+Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
 
 131.222.2
 
@@ -1183,7 +1192,8 @@ a.
 28
 
 les traités sujets au référendum;
-Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
+Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998.
+Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
 Accepté en votation populaire du 22 sept. 1991, en vigueur depuis le 1er janv. 1994.
 Garantie de l’Ass. féd. du 9 juin 1993 (FF 1993 II 1069 art. 1, I 965).
 
@@ -1327,7 +1337,8 @@ Incompatibilités
 
 1 Les membres du Conseil d’Etat ne peuvent exercer aucune activité rétribuée de
 
-caractère privé. Ils ne peuvent travailler pour des entreprises à but lucratif que comme représentants du canton.
+caractère privé. Ils ne peuvent travailler pour des entreprises à but lucratif que
+comme représentants du canton.
 2 Un seul membre du Conseil d’Etat peut faire partie de l’Assemblée fédérale.
 
 § 73
@@ -1389,9 +1400,9 @@ ne constituent pas seulement des placements.
 
 Direction et administration
 
-1 Le Conseil d’Etat est à la tête de l’administration cantonale. Il exerce la surveillan-
+1 Le Conseil d’Etat est à la tête de l’administration cantonale. Il exerce la surveil-
 
-ce sur les autres institutions qui assument des tâches publiques.
+lance sur les autres institutions qui assument des tâches publiques.
 2 Il veille à ce que l’administration agisse conformément au droit et de manière
 
 efficace et détermine, dans les limites de la Constitution et des lois, l’organisation
@@ -1793,7 +1804,8 @@ sur le respect mutuel des droits et de la personnalité de chacun.
 4 L’ensemble des écoles est soumis à la surveillance du canton.
 43
 
-Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
+Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998.
+Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
 
 25
 
@@ -1952,26 +1964,63 @@ logis.
 baux.
 § 106a45
 
-Encouragement de l’accession à la propriété du logement
+Encouragement de l’accession à la propriété du logement pour son
+usage personnel et de la construction de logements d’utilité publique46
 
-1 Le canton encourage la construction de logements et l’acquisition d’appartements
+1 Le
 
-et de maisons familiales destinés à l’usage personnel des particuliers (logement
-habité par son propriétaire) et les activités des maîtres d’ouvrage et des organisations
-œuvrant à la construction de logements d’utilité publique.
-2 Il adopte en particulier des dispositions sur l’estimation raisonnable de la valeur
+canton encourage la construction de logements, l’acquisition de logements
+destinés à l’usage personnel des personnes physiques et la réalisation de logements
+par des maîtres d’ouvrage d’utilité publique. Il tient compte du principe de
+l’utilisation mesurée du sol par une densification des constructions et encourage les
+logements adaptés aux personnes âgées.47
 
-locative. Ce faisant, il veille à assurer, par une réglementation simple et forfaitaire,
-l’égalité de traitement entre les propriétaires d’immeubles, les locataires et les fermiers.
+2 Il adopte en particulier, pour les maîtres d’ouvrage d’utilité publique, des disposi-
+
+tions instaurant des mesures incitatives en faveur de la construction et de
+l’acquisition de logements à bon marché dans le canton et des dispositions sur le
+financement de la rénovation immobilière dans le canton, notamment dans les domaines des économies d’énergie et de la protection de l’environnement.48
 3 Il réglemente en particulier les dégrèvements accordés lors de la première acquisi-
 
-tion dans le canton d’un logement habité par son propriétaire ainsi qu’aux propriétaires qui habitent leur logement dont les autres revenus et la fortune non investie dans
-le bien-fonds se trouvent dans un rapport de déséquilibre durable par rapport aux
-frais d’entretien de leur propriété foncière et aux intérêts hypothécaires.
-4 Il adopte en particulier des dispositions instaurant des mesures incitatives en faveur
+tion dans le canton d’un logement habité par son propriétaire ainsi qu’aux propriétaires qui habitent leur logement dont les autres revenus et la fortune non investie
+dans le bien-fonds se trouvent dans un rapport de déséquilibre durable par rapport
+aux frais d’entretien de leur propriété foncière et aux intérêts hypothécaires.
+4 Il adopte en particulier, pour les logements habités par leurs propriétaires, des
 
-de la constitution d’une épargne à investir dans l’achat d’un logement qui sera habité
-par son propriétaire.
+dispositions instaurant des mesures incitatives en faveur de la constitution d’une
+épargne liée à investir dans l’acquisition d’un premier logement dans le canton et des
+dispositions sur le financement des mesures d’économies d’énergie et de protection
+de l’environnement applicables aux logements en propriété existants dans le canton.49
+
+44
+45
+46
+47
+48
+49
+
+28
+
+Accepté en votation populaire du 19 oct. 2003, en vigueur depuis le 1er nov. 2003.
+Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 3 2715).
+Accepté en votation populaire du 19 oct. 2003, en vigueur depuis le 1er nov. 2003.
+Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 3 2715).
+Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2014.
+Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 5, 2014 8899).
+Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2014.
+Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 5, 2014 8899).
+Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2014.
+Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 5, 2014 8899).
+Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2014.
+Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 5, 2014 8899).
+
+131.222.2
+
+Bâle-Campagne
+
+5 Il adopte en particulier des dispositions sur l’estimation raisonnable de la valeur
+
+locative.50
 § 107
 
 Famille, jeunesse, personnes âgées
@@ -1987,21 +2036,6 @@ jeunesse et des personnes âgées.
 Etrangers
 
 Le canton et les communes favorisent, en collaboration avec les organisations privées, le bien-être et l’intégration des étrangers.
-
-44
-45
-
-28
-
-Accepté en votation populaire du 19 oct. 2003, en vigueur depuis le 1er nov. 2003.
-Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 3 2715).
-Accepté en votation populaire du 19 oct. 2003, en vigueur depuis le 1er nov. 2003.
-Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 3 2715).
-
-131.222.2
-
-Bâle-Campagne
-
 § 109
 
 Nomades
@@ -2038,6 +2072,17 @@ les soins à domicile et les soins infirmiers.
 4 Le canton assure la formation du personnel hospitalier, participe à l’enseignement
 
 de la médecine et règle l’exercice des professions médicales.
+50
+
+Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2014.
+Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 5, 2014 8899).
+
+29
+
+131.222.2
+
+Constitutions cantonales
+
 5 Le canton et les communes encouragent les activités sportives générales.
 
 6. Environnement et énergie
@@ -2058,12 +2103,7 @@ conserver la beauté et l’originalité des paysages, de protéger la faune et 
 l’octroi d’espaces suffisants et de limiter le bruit.
 4 Le canton encourage l’utilisation de technologies qui ménagent l’environnement.
 
-29
-
-131.222.2
 § 113
-
-Constitutions cantonales
 
 Eaux usées et déchets
 
@@ -2090,10 +2130,24 @@ Approvisionnement en énergie
 1 Le canton et les communes encouragent un approvisionnement en énergie qui soit
 
 sûr, économiquement optimal et respectueux de l’environnement, ainsi qu’une utilisation mesurée et économique de cette dernière.
-2 Le canton édicte une conception qui contient les principes de la politique énergéti-
+2 Le canton édicte une conception qui contient les principes de la politique énergé-
 
-que cantonale. Il veille à ce qu’aucune centrale nucléaire fonctionnant selon le principe de la fission nucléaire, aucune installation servant au retraitement de combustible nucléaire et aucun dépôt de déchets moyennement et hautement radioactifs ne
-soient érigés sur le territoire cantonal ou dans son voisinage.46
+tique cantonale. Il veille à ce qu’aucune centrale nucléaire fonctionnant selon le
+principe de la fission nucléaire, aucune installation servant au retraitement de combustible nucléaire et aucun dépôt de déchets moyennement et hautement radioactifs
+ne soient érigés sur le territoire cantonal ou dans son voisinage.51
+51
+
+30
+
+2e phrase acceptée en votation populaire du 4 nov. 1984, sous réserve de l’art. 24quinquies
+de la cst. fédérale (RO 1957 1041) et de la législation fédérale qui en résulte (art. 1 de
+l’AF du 11 juin 1986; FF 1986 II 699), en vigueur depuis le 1er janv. 1987. A cette disp.
+correspond actuellement l’art. 90 de la Cst. du 18 avr. 1999 (RS 101).
+
+131.222.2
+
+Bâle-Campagne
+
 3 Le
 
 canton et les communes peuvent participer à des installations destinées à
@@ -2110,22 +2164,9 @@ canton et les communes assurent l’occupation rationnelle du territoire,
 l’utilisation judicieuse du sol et le maintien de lieux de détente.
 
 2 Le canton édicte des plans directeurs qui constituent les buts du canton ou d’une
-région en matière d’aménagement et qui accordent les unes avec les autres les mesures d’aménagement du canton et des communes, ainsi que des plans de détail destinés à réaliser les buts de l’aménagement.
+région en matière d’aménagement et qui accordent les unes avec les autres les mesures d’aménagement du canton et des communes, ainsi que des plans de détail
+destinés à réaliser les buts de l’aménagement.
 3 Les communes édictent les plans d’aménagement dans les limites du plan directeur.
-
-46
-
-30
-
-2e phrase acceptée en votation populaire du 4 nov. 1984, sous réserve de l’art. 24quinquies
-de la cst. fédérale (RO 1957 1041) et de la législation fédérale qui en résulte (art. 1 de
-l’AF du 11 juin 1986; FF 1986 II 699), en vigueur depuis le 1er janv. 1987. A cette disp.
-correspond actuellement l’art. 90 de la Cst. du 18 avr. 1999 (RS 101).
-
-131.222.2
-
-Bâle-Campagne
-
 4 Les
 
 avantages et les inconvénients importants qui résultent des mesures
@@ -2168,6 +2209,12 @@ Transports
 2 Ils veillent à ce que le système des transports ménage l’environnement et soit
 
 économiquement le plus favorable possible.
+31
+
+131.222.2
+
+Constitutions cantonales
+
 3 Le canton, en collaboration avec les communes, encourage les transports publics.
 
 8. Economie
@@ -2189,19 +2236,11 @@ du territoire et de la protection de l’environnement.
 3 Le canton aligne celles de ses activités qui ont une importance économique sur les
 
 buts de la politique économique et sociale cantonale.
-
-31
-
-131.222.2
 § 122
-
-Constitutions cantonales
 
 Commerce de détail
 
-Le canton et les communes encouragent le commerce de détail décentralisé. Il
-convient en particulier de fixer des limites à la construction de nouveaux centres
-commerciaux et à l’agrandissement de centres commerciaux existants.
+Le canton et les communes encouragent le commerce de détail décentralisé. Il convient en particulier de fixer des limites à la construction de nouveaux centres commerciaux et à l’agrandissement de centres commerciaux existants.
 § 123
 
 Agriculture
@@ -2242,7 +2281,7 @@ f.
 
 l’octroi de crédits et l’assurance.
 
-§ 12447
+§ 12452
 
 centres
 
@@ -2258,9 +2297,20 @@ Forêts
 
 géographique. Il garantit que les forêts puissent remplir leurs fonctions de manière
 durable.
-2 Le canton et les communes municipales soutiennent ensemble l’économie forestiè-
+52
 
-re. Ils veillent à ce que l’exploitation forestière tienne compte de l’intérêt général.
+32
+
+Accepté en votation populaire du 27 sept. 1998, en vigueur depuis le 1er janv. 1999.
+Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
+
+131.222.2
+
+Bâle-Campagne
+
+2 Le canton et les communes municipales soutiennent ensemble l’économie fores-
+
+tière. Ils veillent à ce que l’exploitation forestière tienne compte de l’intérêt général.
 3 Les communes municipales exercent la surveillance sur les forêts qui relèvent de
 
 leur souveraineté territoriale.
@@ -2279,17 +2329,6 @@ Régales
 appartiennent au canton, les régales de la chasse et de la pêche aux communes. Les
 droits privés existants sont réservés.
 2 Les régales assurent le droit exclusif à l’activité et à l’exploitation économiques.
-47
-
-32
-
-Accepté en votation populaire du 27 sept. 1998, en vigueur depuis le 1er janv. 1999.
-Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
-
-131.222.2
-
-Bâle-Campagne
-
 3 Le canton et les communes peuvent exercer eux-mêmes ce droit ou le transférer à
 
 des tiers.
@@ -2299,7 +2338,7 @@ Banque cantonale
 
 Le canton entretient une banque cantonale qui a pour but de fournir des capitaux et
 de promouvoir le développement économique et social.
-§ 127a48
+§ 127a53
 
 Installations portuaires sur le Rhin
 
@@ -2324,9 +2363,20 @@ tifs de la conjoncture. A long terme, elles doivent être équilibrées.
 2 Le canton et les communes pourvoient à une planification financière qui soit adap-
 
 tée aux tâches publiques.
-3 Avant une décision, puis, périodiquement, il convient d’examiner chaque tâche et
+53
 
+Accepté en votation populaire du 6 déc. 1992, en vigueur depuis le 1er août 1993.
+Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 6, II 181).
+
+33
+
+131.222.2
+
+Constitutions cantonales
+
+3 Avant une décision, puis, périodiquement, il convient d’examiner chaque tâche et
 chaque dépense et de voir si elle est nécessaire et judicieuse, quelles sont ses conséquences financières et si ces dernières sont supportables.
+
 § 130
 
 Recettes
@@ -2335,8 +2385,6 @@ Recettes
 
 tions nécessaires à l’exécution de leurs tâches.
 2 Leurs dépenses sont en outre couvertes par:
-
-48
 
 a.
 
@@ -2354,15 +2402,6 @@ d’autres revenus éventuels;
 d.
 
 des emprunts.
-
-Accepté en votation populaire du 6 déc. 1992, en vigueur depuis le 1er août 1993. Garantie
-de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 6, II 181).
-
-33
-
-131.222.2
-
-Constitutions cantonales
 
 3 Les syndicats de communes ne perçoivent pas d’impôt.
 
@@ -2400,8 +2439,11 @@ g.
 
 une taxe sur les véhicules à moteur;
 
-h.49 une taxe sur les appareils à sous, les salons de jeu et les maisons de jeu;
-i.50 une taxe de séjour.
+h.54
+
+une taxe sur les appareils à sous, les salons de jeu et les maisons de jeu;
+
+i.55 une taxe de séjour.
 2 L’introduction de nouveaux impôts cantonaux exige une modification de la Consti-
 
 tution. Celle-ci doit être soumise au peuple en même temps que les dispositions
@@ -2414,15 +2456,29 @@ Impôts communaux
 
 a.
 
+54
+55
+
+34
+
 un impôt sur le revenu et la fortune des personnes physiques;
+
+Acceptée en votation populaire du 24 sept. 2000, en vigueur depuis le 1er janv. 2001.
+Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 5 4659).
+Acceptée en votation populaire du 3 mars 2013, en vigueur depuis le 1er janv. 2014.
+Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 5 3573).
+
+131.222.2
+
+Bâle-Campagne
 
 b.
 
 un impôt sur le bénéfice et le capital des personnes morales.
 
-2 Elles perçoivent ces impôts conformément au droit cantonal. Elles en fixent le taux
+2 Elles perçoivent ces impôts conformément au droit cantonal. Elles en fixent la
 
-dans les limites prévues par la loi.
+quotité dans les limites prévues par la loi.
 3 Une base dans la législation cantonale est nécessaire pour d’autres impôts commu-
 
 naux.
@@ -2433,12 +2489,6 @@ Principes régissant la perception des impôts
 1 Les éléments suivants doivent être pris en considération dans la définition des
 
 impôts:
-
-49
-50
-
-34
-
 a.
 
 les principes de la généralité, de la solidarité et de la capacité économique;
@@ -2451,15 +2501,6 @@ c.
 
 les limites découlant de la garantie de la propriété et la charge fiscale globale
 supportée par les contribuables;
-
-Acceptée en votation populaire du 24 sept. 2000, en vigueur depuis le 1er janv. 2001.
-Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 5 4659).
-Acceptée en votation populaire du 3 mars 2013, en vigueur depuis le 1er janv. 2014.
-Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 5 3573).
-
-131.222.2
-
-Bâle-Campagne
 
 d.
 
@@ -2489,10 +2530,10 @@ c.
 
 l’utilisation personnelle d’un logement par son propriétaire.
 
-3 La fraude et l’escroquerie fiscales doivent être combattues par des sanctions effica-
+3 La fraude et l’escroquerie fiscales doivent être combattues par des sanctions effi-
 
-ces.
-§ 133a 51
+caces.
+§ 133a 56
 
 Loi sur les impôts simple, facilement compréhensible et cohérente
 
@@ -2510,7 +2551,17 @@ Péréquation financière et parts fiscales des communes
 2 La péréquation financière doit permettre de réaliser un équilibre en ce qui concerne
 
 la charge fiscale supportée par les contribuables et les prestations des communes.
+56
+
+Accepté en votation populaire du 27 nov. 2011, en vigueur depuis le 28 nov. 2011.
+Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 2 193).
+
+35
+
+131.222.2
 § 135
+
+Constitutions cantonales
 
 Base légale
 
@@ -2527,18 +2578,6 @@ Eglises et communautés religieuses
 
 chrétienne sont reconnues comme Eglises nationales.
 2 Elles sont des corporations de droit public dotées de la personnalité juridique.
-
-51
-
-Accepté en votation populaire du 27 nov. 2011, en vigueur depuis le 28 nov. 2011.
-Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 2 193).
-
-35
-
-131.222.2
-
-Constitutions cantonales
-
 3 D’autres communautés religieuses peuvent être reconnues par le canton. La loi
 
 règle les conditions et le contenu de la reconnaissance aussi que la procédure de
@@ -2572,12 +2611,19 @@ Paroisses
 1 Les Eglises nationales se subdivisent en paroisses conformément aux dispositions
 
 de leur Constitution.
-2 Les paroisses sont des corporations de droit public dotées de la personnalité juridi-
+2 Les paroisses sont des corporations de droit public dotées de la personnalité juri-
 
-que.
+dique.
 3 Les Constitutions ecclésiastiques déterminent le rôle et l’organisation des paroisses.
 
 Elles règlent la procédure concernant les réunions ou les divisions de paroisses.
+
+36
+
+131.222.2
+
+Bâle-Campagne
+
 § 140
 
 Finances
@@ -2600,12 +2646,6 @@ Justice
 
 droit litigieux et de contrôler les actes législatifs contestés. Cette dernière peut être
 saisie par les membres des Eglises et par les paroisses.
-36
-
-131.222.2
-
-Bâle-Campagne
-
 2 Les Eglises nationales peuvent permettre ou prescrire aux paroisses d’instituer une
 
 autorité de première instance.
@@ -2640,6 +2680,13 @@ conformément aux dispositions sur les droits populaires.
 Révision totale
 
 1 Le peuple décide dans chaque cas s’il convient de procéder à une révision totale.
+
+37
+
+131.222.2
+
+Constitutions cantonales
+
 2 La révision totale est effectuée par une Assemblée constituante élue par le peuple
 
 conformément aux dispositions sur l’élection du Grand Conseil. Les prescriptions
@@ -2662,12 +2709,6 @@ dispositions matériellement en rapport les unes avec les autres.
 
 laire ou communale demandant une révision partielle, il peut soumettre cette décision au vote du peuple.
 
-37
-
-131.222.2
-
-Constitutions cantonales
-
 Section 10: Dispositions transitoires
 § 146
 
@@ -2679,7 +2720,7 @@ peuple et l’octroi de la garantie par l’Assemblée fédérale.
 
 Abrogation de dispositions en vigueur
 
-1 La Constitution du canton de Bâle-Campagne du 4 avril 189252 est abrogée.
+1 La Constitution du canton de Bâle-Campagne du 4 avril 189257 est abrogée.
 2 Les dispositions dont le contenu est contraire à la présente Constitution, cessent
 d’avoir effet.
 
@@ -2701,6 +2742,16 @@ Elaboration de nouvelles dispositions
 
 Si de nouvelles dispositions doivent être édictées, cette tâche doit être exécutée sans
 retard.
+57
+
+38
+
+[Recueil des lois du canton de Bâle-Campagne, GS 14 177]
+
+131.222.2
+
+Bâle-Campagne
+
 § 150
 
 Référendum facultatif
@@ -2714,11 +2765,6 @@ Participation des communes
 
 Jusqu’à l’entrée en vigueur de dispositions légales, la réglementation suivante sera
 appliquée:
-
-52
-
-38
-
 a.
 
 les initiatives ou demandes de référendum des communes conformément au
@@ -2729,12 +2775,6 @@ b.
 
 le droit des communes d’être entendues conformément au § 49, al. 3, est
 exercé par le conseil communal.
-
-[Recueil des lois du canton de Bâle-Campagne, GS 14 177]
-
-131.222.2
-
-Bâle-Campagne
 
 § 152
 
@@ -2762,24 +2802,32 @@ Base constitutionnelle
 
 Les dispositions concernant l’exécution de tâches publiques qui sont dénuées de base
 constitutionnelle conformément au § 90, restent en vigueur jusqu’à leur modification.
-§ 15553
+§ 15558
 
 Liquidation patrimoniale concernant le Laufonnais
 
 Si la liquidation patrimoniale avec le canton de Berne concernant le Laufonnais
 entraîne des dépenses pour le canton de Bâle-Campagne, elles sont définitivement
 acceptées.
-§ 15654
+
+58
+
+Accepté en votation populaire du 22 sept. 1991, en vigueur depuis le 1er janv. 1994.
+Garantie de l’Ass. féd. du 9 juin 1993 (FF 1993 II 1069 art. 1, I 965).
+
+39
+
+131.222.2
+
+Constitutions cantonales
+
+§ 15659
 
 Réduction de la période administrative en raison du passage
 au modèle «ministère public»
 
 La période administrative 2010–2014 expire le 31 décembre 2010 pour les membres
 des autorités suivants:
-
-53
-54
-
 a.
 
 les préfets;
@@ -2788,30 +2836,24 @@ b.
 
 le chef des juges d’instruction spéciaux.
 
-Accepté en votation populaire du 22 sept. 1991, en vigueur depuis le 1er janv. 1994.
-Garantie de l’Ass. féd. du 9 juin 1993 (FF 1993 II 1069 art. 1, I 965).
-Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011.
-Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 2, 2010 7239).
-
-39
-
-131.222.2
-§ 15755
-
-Constitutions cantonales
+§ 15760
 
 Période administrative du tribunal de procédure en matière pénale
 
-La période administrative 2010–2014 expirera pour les présidents et les autres membres du tribunal de procédure en matière pénale aussitôt que l’ensemble des procédures de recours au sens de l’art. 453, al. 1, du code de procédure pénale suisse56 seront
-closes. La division du droit pénal du Tribunal cantonal prendra ensuite la relève du
-tribunal de procédure en matière pénale, pour autant que le droit fédéral ne prévoie
-pas d’autre juridiction.
+La période administrative 2010–2014 expirera pour les présidents et les autres
+membres du tribunal de procédure en matière pénale aussitôt que l’ensemble des
+procédures de recours au sens de l’art. 453, al. 1, du code de procédure pénale
+suisse61 seront closes. La division du droit pénal du Tribunal cantonal prendra ensuite la relève du tribunal de procédure en matière pénale, pour autant que le droit
+fédéral ne prévoie pas d’autre juridiction.
 
-55
-56
+59
+60
+61
 
 40
 
+Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 2, 2010 7239).
 Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011.
 Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 2, 2010 7239).
 RS 312.0
@@ -2837,7 +2879,7 @@ Administration
 – syndicats et institutions publiques ou
 d’économie mixte, participation 802
 v. aussi Conseil d’Etat
-Âge comme condition pour le droit de vote
+Age comme condition pour le droit de vote
 212
 Agriculture v. Economie
 Aide sociale 103
@@ -2868,8 +2910,8 @@ Budget
 – arrêté par le Grand Conseil 66b
 – préparation du budget par le Conseil
 d’Etat 733
-
 Canton
+
 – administration v. Administration
 – autorités cantonales 49a–89
 – banque cantonale 127
@@ -2918,19 +2960,14 @@ Grand Conseil 671a
 – siège 402
 – tâches et attributions
 – autorité collégiale 78
+– autres attributions 77
+– décisions financières 75
 
 41
 
 131.222.2
-–
-–
-–
-–
-
-autres attributions 77
-décisions financières 75
-direction et administration 76, 79
-être membre de l’Assemblée fédérale
+– direction et administration 76, 79
+– être membre de l’Assemblée fédérale
 722
 – législation 74
 – planification 73
@@ -2946,6 +2983,7 @@ Constitution
 – principes et procédure 143
 – totale 144
 – juridiction constitutionnelle v. Tribunaux
+Constructions de logements 106a
 Constructions et mensurations cadastrales
 119
 Consultation des partis et organisations
@@ -3117,7 +3155,8 @@ Libertés individuelles
 – réalisation 14
 – responsabilité à cause des limitations
 injustifiées 133
-Logèrent encouragement 106
+Logements 106
+– encouragement à l’accession et construction 106a
 Lois
 – loi simple, compréhensible, cohérente
 133a
@@ -3127,7 +3166,6 @@ Lois
 – non-rétroactivité 11
 Maisons de jeu taxe 131 1/h
 Médiateur
-– accès libre 102
 – rôle et indépendance 88
 – tâches 89
 Mesures de contrainte 841c
@@ -3146,19 +3184,19 @@ Paroisses
 v. aussi Diocèse de Bâle
 Participation à la formation de l’opinion
 – audition lors de l’élaboration d’actes
-législatifs ou de décisions du Grand
-Conseil 341
+législatifs ou de décisions du Grand Conseil 341
 – consultation des partis politiques 342,
 351
-Partis et organisations politiques
 
 43
 
 131.222.2
-consultation 342
-dispositions d’exécution 38
-encouragement par le canton 352
-participation à la formation de l’opinion
+
+Partis et organisations politiques
+– consultation 342
+– dispositions d’exécution 38
+– encouragement par le canton 352
+– participation à la formation de l’opinion
 351
 Péréquation financière 134, 135
 Perquisitions, arrestations et saisies légalité 154
@@ -3198,10 +3236,6 @@ Régales 126
 Religion v. Eglises. Libertés individuelles
 Renseignements juridiques 92
 Requêtes aux autorités 10
-–
-–
-–
-–
 
 44
 
@@ -3245,6 +3279,7 @@ Tribunaux
 – Tribunal cantonal 841d, 157
 – tribunal des mesures de contrainte 841c
 – tribunal des mineurs 841b
+Valeur locative 106a5
 Votations populaires
 – délai selon l’ancien droit 150
 – facultatives 31
