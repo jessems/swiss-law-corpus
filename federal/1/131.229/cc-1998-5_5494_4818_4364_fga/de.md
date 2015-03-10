@@ -4,8 +4,8 @@ sr: "131.229"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga"
 title: "Verfassung von Republik und Kanton Tessin, vom 14. Dezember 1997"
 lang: "de"
-version: "2006-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/20060612/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-20060612-de-pdf-a.pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/20150311/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-20150311-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfassung
 von Republik und Kanton Tessin
-vom 14. Dezember 1997 (Stand am 11. Juli 2006)
+vom 14. Dezember 1997 (Stand am 11. März 2015)2
 
 Präambel
 Das Tessiner Volk,
@@ -41,8 +41,29 @@ Kultur und Sprache.
 
 2 Der Kanton ist ein Stand der Schweizerischen Eidgenossenschaft,
 
-dessen Souveränität nur durch die Bundesverfassung2 eingeschränkt
+dessen Souveränität nur durch die Bundesverfassung3 eingeschränkt
 wird.
+
+Angenommen in der Volksabstimmung vom 14. Dez. 1997, in Kraft seit 1. Jan. 1998
+(Amtliches Bulletin der Gesetze und Ausführungserlasse des Kantons Tessin, BU 123 575).
+Gewährleistungsbeschluss vom 3. Sept. 1999 (BBl 1999 2586, 1998 5494).
+1
+Der Text in der italenischen Originalsprache findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
+2
+Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der
+Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in
+der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des
+letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
+3
+SR 101
+
+1
+
+131.229
+
+Kantonsverfassungen
+
 Art. 2
 Staatsgewalt
 
@@ -52,31 +73,15 @@ auf die durch die Verfassung bestimmte Art und Weise ausgeübt.
 2 Die Stimme des Kantons wird vom Volk mit der Mehrheit der gülti-
 
 gen Stimmen abgegeben.
-Angenommen in der Volksabstimmung vom 14. Dez. 1997 (Amtliches Bulletin der Gesetze
-und Ausführungserlasse des Kantons Tessin, BU 123 575). Gewährleistungsbeschluss der
-BVers. vom 3. Sept. 1999 (BBl 1999 2586, 1998 5494).
-1
-Der italienische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
-2
-SR 101
-
-1
-
-131.229
-
-Kantonsverfassungen
-
 Art. 3
 Wappen
 
 Der Kanton hat folgendes Wappen:
 «Gespalten von Rot und von Blau».
 Art. 4
+1 Der Kanton gewährleistet und verwirklicht die persönliche Freiheit
 
 Ziel
-
-1 Der Kanton gewährleistet und verwirklicht die persönliche Freiheit
 
 sowie die Individual- und Sozialrechte derjenigen, die in seinem
 Gebiet leben, er fördert die Kultur, die Solidarität sowie das wirtschaftliche Wohlergehen und schützt die eigene Identität sowie die
@@ -84,6 +89,8 @@ Werte der Umwelt.
 2 Die gemeinschaftlichen Interessen werden unter Mitwirkung aller
 
 wahrgenommen.
+3 Der Kanton fördert die Chancengleichheit der Bürger.4
+
 Art. 5
 Hauptort
 
@@ -102,6 +109,18 @@ verbunden und ist zu schützen.
 3 Die Todesstrafe, die Folter und unmenschliche oder erniedrigende
 
 Behandlungen sind verboten.
+
+4
+
+2
+
+Angenommen in der Volksabstimmung vom 5. Juni 2011, in Kraft seit 28. Juni 2011.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
+
+131.229
+
+Tessin
+
 Art. 7
 Rechtsgleichheit
 
@@ -117,13 +136,6 @@ Lohn.
 
 chen Tätigkeit verwendeten Ausdrücke, die in der männlichen Form
 gehalten sind, beziehen sich auf beide Geschlechter.
-
-2
-
-131.229
-
-Tessin
-
 Art. 8
 Individualrechte
 
@@ -176,6 +188,12 @@ das Recht, Petitionen an Behörden zu richten, und der Anspruch, innert nützlic
 
 m) die Freiheit der Eltern, für ihre Kinder andere als die öffentlichen Schulen zu wählen, wenn solche hinsichtlich des Unterrichts den vom Staat aufgestellten Mindestanforderungen genügen, sowie die Freiheit, ihre Kinder nach der eigenen
 Überzeugung religiös und ethisch zu erziehen.
+3
+
+131.229
+
+Kantonsverfassungen
+
 3 Soweit ihr Kerngehalt gewahrt bleibt, können die Individualrechte
 
 durch das Gesetz eingeschränkt werden, wenn die Verhältnismässigkeit gewahrt bleibt und ein Überwiegendes öffentliches Interesse es
@@ -193,13 +211,6 @@ jeglicher Kommunikation sind unantastbar.
 2 Niemand darf, ausser in den vom Gesetz vorgesehenen Fällen und
 
 Formen, aus Sicherheitsgründen angehalten, verhaftet, durchsucht und
-
-3
-
-131.229
-
-Kantonsverfassungen
-
 interniert oder sonstwie in seiner persönlichen Freiheit eingeschränkt
 werden.
 3 Jede Person, die wegen Verdachts auf eine Straftat verhaftet worden
@@ -237,8 +248,14 @@ Art. 12
 
 Pflichten
 
+4
+
 Jedermann muss die Pflichten erfüllen, die ihm Verfassung und Gesetze auferlegen; jedermann ist gehalten, die Rechte der anderen zu
 respektieren und das Recht der künftigen Generationen auf Selbstbestimmung zu schützen.
+
+131.229
+
+Tessin
 
 Titel III: Sozialrechte und -ziele
 Art. 13
@@ -250,13 +267,6 @@ menschenwürdiges Leben notwendigen Mittel und auf die medizinische Grundversorg
 2 Jedes Kind hat Anspruch auf Schutz, Fürsorge und Betreuung. Es hat
 
 auch Anspruch auf eine seinen Fähigkeiten entsprechende, unentgeltliche Schulbildung.
-
-4
-
-131.229
-
-Tessin
-
 Art. 14
 Sozialziele
 
@@ -310,6 +320,12 @@ die natürliche Umwelt vor schädlichen und belastenden Einwirkungen geschützt 
 
 falt. Er fördert die Kunst und die wissenschaftliche Forschung.
 
+5
+
+131.229
+
+Kantonsverfassungen
+
 Titel IV: Gesellschaftliche Institutionen
 Art. 15
 Öffentliche
@@ -321,13 +337,6 @@ und von anderen öffentlich-rechtlichen Körperschaften und Institutionen nach M
 2 Der Kanton fördert die Zusammenarbeit und die Solidarität unter den
 
 Gemeinden und setzt sich für eine ausgeglichene Entwicklung zwischen den Regionen ein.
-
-5
-
-131.229
-
-Kantonsverfassungen
-
 Art. 16
 Gemeinde
 1. Garantie
@@ -376,11 +385,18 @@ zwischen
 Gemeinden und
 Gemeindeverbünden
 
+6
+
 1 Zur Wahrnehmung bestimmter öffentlicher Aufgaben können sich
 
 die Gemeinden zu Vereinigungen des öffentlichen Rechts mit eigener
 Rechtspersönlichkeit zusammenschliessen. Sie können auch andere
 öffentliche, private oder gemischte Organisationsformen wählen.
+
+131.229
+
+Tessin
+
 2 Der
 
 Staatsrat kann in den vom Gesetz vorgesehenen Fällen und
@@ -395,26 +411,19 @@ Zusammenschluss und
 Trennung von
 Gemeinden
 
-6
-
 1 Ohne die Zustimmung ihrer Bürgerinnen und Bürger und die Ge-
 
 nehmigung durch den Grossen Rat sind die Gemeinden nicht befugt,
-
-131.229
-
-Tessin
-
-sich mit anderen Gemeinden zusammenzuschliessen oder sich aufzuteilen.3
+sich mit anderen Gemeinden zusammenzuschliessen oder sich aufzuteilen.5
 2 Der Kanton fördert den Zusammenschluss von Gemeinden.
 3 Unter
 
 den vom Gesetz vorgesehenen Voraussetzungen kann der
-Grosse Rat den Zusammenschluss von zwei oder mehreren Gemeinden oder die Aufteilung von Gemeinden beschliessen.4
+Grosse Rat den Zusammenschluss von zwei oder mehreren Gemeinden oder die Aufteilung von Gemeinden beschliessen.6
 
 4 Unter Vorbehalt der Genehmigung des Grossen Rates vereinbaren
 
-die Gemeinden direkt Änderungen ihrer Grenzen und Gebietsabtretungen, soweit diese von untergeordneter Bedeutung sind.5
+die Gemeinden direkt Änderungen ihrer Grenzen und Gebietsabtretungen, soweit diese von untergeordneter Bedeutung sind.7
 Art. 21
 Bezirke
 
@@ -436,31 +445,17 @@ Rahmen der vom Gesetz festgelegten Grenzen autonom.
 
 und Gemeinden sowie mit anderen Körperschaften, um im allgemeinen Interesse die rationelle Nutzung der Güter der Bürgergemeinden
 zu gewährleisten.
-Art. 23
-Aufsicht
 
-Die Gemeinden, die Gemeindeverbände, die Bürgergemeinden und
-die anderen Körperschaften des öffentlichen Rechts unterstehen der
-Aufsicht des Kantons. Das Gesetz regelt deren Modalitäten und Grenzen.
-
-Religionsgemeinschaften
-
-1 Die römisch-katholische und die evangelisch-reformierte Kirche sind
-
-Art. 24
-
-3
-4
 5
+6
+7
 
-mit öffentlich-rechtlicher Rechtspersönlichkeit ausgestattet und organisieren sich selbständig.
-
-Angenommen in der Volksabstimmung vom 25. Sept. 2005. Gewährleistungsbeschluss
-der BVers vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
-Angenommen in der Volksabstimmung vom 25. Sept. 2005. Gewährleistungsbeschluss
-der BVers vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
-Angenommen in der Volksabstimmung vom 25. Sept. 2005. Gewährleistungsbeschluss
-der BVers vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
 
 7
 
@@ -468,6 +463,19 @@ der BVers vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
 
 Kantonsverfassungen
 
+Art. 23
+Aufsicht
+
+Die Gemeinden, die Gemeindeverbände, die Bürgergemeinden und
+die anderen Körperschaften des öffentlichen Rechts unterstehen der
+Aufsicht des Kantons. Das Gesetz regelt deren Modalitäten und Grenzen.
+Art. 24
+
+Religionsgemeinschaften
+
+1 Die römisch-katholische und die evangelisch-reformierte Kirche sind
+
+mit öffentlich-rechtlicher Rechtspersönlichkeit ausgestattet und organisieren sich selbständig.
 2 Das Gesetz kann anderen Religionsgemeinschaften die Öffentlich-
 
 rechtliche Rechtspersönlichkeit zuerkennen.
@@ -504,7 +512,20 @@ Art. 28
 kommunalen Abstimmungen und Wahlen.
 2 Es beinhaltet zudem das Recht, Initiativ- und Referendumsbegehren
 
-sowie Begehren um Abberufung des Staatsrates zu unterzeichnen.
+sowie Begehren um Abberufung des Staatsrates und um Abberufung
+des Gemeindevorstands zu unterzeichnen.8
+
+8
+
+8
+
+Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
+
+131.229
+
+Tessin
+
 3 Das Stimmrecht wird unter Vorbehalt der vom Gesetz bestimmten
 
 Ausnahmen in der Wohnsitzgemeinde ausgeübt.
@@ -521,13 +542,6 @@ meinde Wohnsitz hat.
 4 Das Gesetz bestimmt, innert welcher Frist ein Gewählter mit ausser-
 
 kantonalem Wohnsitz im Kanton Wohnsitz nehmen muss.
-
-8
-
-131.229
-
-Tessin
-
 Art. 30
 4. Tessiner im
 Ausland
@@ -535,11 +549,12 @@ Ausland
 Die Tessiner im Ausland erwerben die politischen Rechte mit dem
 vollendeten 18. Altersjahr. Das Gesetz regelt die Ausübung dieser
 Rechte.
-Art. 31
 
 Stimmgeheimnis
 
 1 Das Stimmgeheimnis ist unantastbar
+
+Art. 31
 2 Damit die Freiheit der Stimmberechtigten gewährleistet ist, sorgt das
 
 Gesetz dafür, dass die Kontrolle von Abstimmungen verhindert wird.
@@ -563,14 +578,77 @@ gen.
 Stimmabgabe
 2 Die Ausübung des Stimmrechts muss erleichtert werden.
 
-Titel VI: Wahlen, Volksinitiative und Referendum
+9
+
+131.229
+
+Kantonsverfassungen
+
+Titel Vbis:9 Finanzordnung
+Art. 34bis
+Allgemeine
+Grundsätze
+
+1 Der Finanzhaushalt des Staates richtet sich nach dem Legalitätsprin-
+
+zip und den Grundsätzen der Sparsamkeit und der Wirtschaftlichkeit;
+die Finanzen müssen unter Berücksichtigung der wirtschaftlichen Entwicklung mittelfristig im Gleichgewicht sein.
+2 Bevor der Kanton eine neue Aufgabe übernimmt, sind die finanzielle
+
+Tragbarkeit und die Modalitäten der Finanzierung zu prüfen.
+3 Jede
+
+Aufgabe ist regelmässig darauf zu überprüfen, ob sie noch
+notwendig und nützlich und ob sie finanziell tragbar ist.
+Art. 34ter
+
+Schuldenbremse: 1 Voranschlag und Staatsrechnung müssen grundsätzlich im GleichGrundsätze und
+Massnahmen für gewicht sein.
+das Haushalts2 Ein Fehlbetrag kann im Rahmen der im Gesetz festgelegten Schrangleichgewicht
+
+ken budgetiert werden; dabei sind die wirtschaftliche Situation und
+allfällige besondere finanzielle Bedürfnisse zu berücksichtigen.
+3 Die Einhaltung der im Gesetz festgelegten Schranken muss durch
+
+Massnahmen zur Verminderung von Ausgaben, Erhöhung der Erträge
+oder Anpassung des Steuerfusses sichergestellt werden.
+4 Allfällige
+
+Fehlbeträge der laufenden Staatsrechnung sind durch
+früher erwirtschaftete Überschüsse zu kompensieren; ist dies nicht
+möglich, so müssen die Fehlbeträge innerhalb der vom Gesetz festgelegten Frist abgetragen werden.
+
+5 Der Kanton ergreift rechtzeitig die notwendigen Massnahmen zur
+
+Erhaltung des finanziellen Gleichgewichts.
+6 Die Erhöhung des kantonalen Steuerfusses bedarf der Zustimmung
+
+von zwei Dritteln der Stimmen im Grossen Rat.
+
+Titel VI: Wahlen, Volksinitiative, Referendum und
+Abberufung10
 Art. 35
 Volkswahlen
+
+9
+10
+
+10
 
 1 In
 
 einem einzigen, den ganzen Kanton umfassenden Wahlkreis
-werden vom Volk gewählt;
+werden vom Volk gewählt:
+
+Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juli 2014.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
+Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
+
+131.229
+
+Tessin
+
 a)
 
 der Verfassungsrat;
@@ -593,14 +671,7 @@ die Vertreter im Nationalrat.
 
 2 Der Friedensrichter wird vom Volk in einem Wahlbezirk gewählt,
 
-der mit dem Gerichtsbezirk übereinstimmt,
-
-9
-
-131.229
-
-Kantonsverfassungen
-
+der mit dem Gerichtsbezirk übereinstimmt:
 3 In der Gemeinde werden vom Volk gewählt:
 
 a)
@@ -650,7 +721,7 @@ g)
 
 die in seine Zuständigkeit fallenden Mitglieder des Richterrates;
 
-h)6 die kantonalen Geschworenen.
+h)11 die kantonalen Geschworenen.
 2 Die Wahl in die Ämter gemäss Abs. l Bst. a–f erfolgt nach Aus-
 
 schreibung der Stelle und nachdem eine Kommission, die vom Grossen Rat gewählt wird und aus unabhängigen Experten besteht, die
@@ -659,10 +730,21 @@ Art. 37
 Gesetzesinitiative
 1. Grundsatz
 
+11
+
 1 7000
 
 Stimmberechtigte können beim Grossen Rat jederzeit eine
 Gesetzesinitiative einreichen.
+
+Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+
+11
+
+131.229
+
+Kantonsverfassungen
 
 2 Mit der Initiative kann dem Grossen Rat die Annahme, die Ausarbei-
 
@@ -674,29 +756,18 @@ des Initiativbegehrens im Amtsblatt gesammelt werden.
 Art. 38
 2. Gültigkeit
 
-6
-
-10
-
 Wird die Unterschriftenzahl erreicht, so überprüft der Grosse Rat
 zunächst die Gültigkeit der Initiative. Dabei überprüft er innert eines
 Jahres nach der Veröffentlichung des Zustandekommens im Amtsblatt
 die Übereinstimmung mit dem übergeordneten Recht, die Einheit der
 Form und der Materie und die Durchführbarkeit.
 
-Angenommen in der Volksabstimmung vom 25. Sept. 2005. Gewährleistungsbeschluss
-der BVers vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
-
-131.229
-
-Tessin
-
-Art. 39
 3. Form des
 Begehrens
 
 1 Die Volksinitiative kann in der Form eines ausgearbeiteten Entwurfs
 
+Art. 39
 oder der allgemeinen Anregung eingereicht werden.
 2 Im ersten Fall wird sie dem Volk zur Abstimmung unterbreitet, wenn
 
@@ -730,8 +801,15 @@ Art. 42
 Fakultatives
 Referendum
 
+12
+
 Der Volksabstimmung unterliegen, .wenn dies innert 45 Tagen nach
 der Veröffentlichung im Amtsblatt von mindestens 7000 Stimmberechtigten oder von einem Fünftel der Gemeinden verlangt wird:
+
+131.229
+
+Tessin
+
 a)
 
 die Gesetze und die rechtsetzenden Dekrete mit allgemeinverbindlichem Charakter;
@@ -753,12 +831,6 @@ Dringlichkeitsklausel
 
 allgemeinverbindlichem Charakter treten sofort in Kraft, wenn die
 Mehrheit der Mitglieder des Grossen Rates dies beschliesst.
-11
-
-131.229
-
-Kantonsverfassungen
-
 2 Der
 
 dringliche Beschluss tritt ein Jahr nach seinem Inkrafttreten
@@ -779,22 +851,52 @@ eingereicht werden.
 3 Die Unterschriften müssen innert 60 Tagen nach der Veröffentli-
 
 chung des Abberufungsbegehrens im Amtsblatt gesammelt werden.
-Art. 45
+Art. 44a12
+Abberufung des
+Gemeindevorstands
+
+1 In Gemeindeangelegenheiten Stimmberechtigte können beim Staats-
+
+rat ein Begehren um Abberufung des Gemeindevorstands einreichen.
+2 Im ersten und im letzten Jahr der Legislaturperiode kann kein Be-
+
+gehren um Abberufung eingereicht werden.
+3 Das Begehren kommt zustande, wenn es innerhalb der Frist von
+
+sechzig Tagen seit der Publikation im amtlichen Publikationsorgan der
+Gemeinde die Zustimmung von mindestens 30 Prozent der Stimmberechtigten findet.
+
+12
+
+Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
+
+13
+
+131.229
+
+Kantonsverfassungen
+
+Art. 4513
 Ausführungsbestimmungen
 
 Das Gesetz enthält die Ausführungsbestimmungen betreffend Abstimmungen, Wahlen, Initiativen, Referenden sowie Begehren um
-Abberufung des Staatsrates.
+Abberufung des Staatsrates und um Abberufung des Gemeindevorstands.
+Art. 46
 
 Abstimmungen
 
 1 Die Abstimmungen über eine Initiative, ein Referendum und die
 
-Art. 46
 Abberufung des Staatsrates müssen innert 60 Tagen nach Veröffentlichung des Zustandekommens im Amtsblatt bzw. nach Abschluss der
 Beratungen im Grossen Rat stattfinden.
 2 Die Volksabstimmung muss auf jeden Fall spätestens zwei Jahre
 
 nach Veröffentlichung des Zustandekommens der Initiative im Amtsblatt stattfinden.
+3 Die Abstimmung über die Abberufung des Gemeindevorstands muss
+
+innert sechzig Tagen seit der Veröffentlichung des Zustandekommens
+des Begehrens im amtlichen Publikationsorgan der Gemeinde erfolgen.14
 
 Titel VII:
 Verhältnis zum Bund, zu den Kantonen und zu den
@@ -814,23 +916,30 @@ Art. 48
 Vertreter im
 Ständerat
 
-12
-
 Die Vertreter im Ständerat werden gleichzeitig mit den Vertretern im
 Nationalrat und für vier Jahre gewählt; im ersten Wahlgang gilt das
 absolute Mehr.
+Art. 49
+
+Grenzüberschreitende
+Zusammenarbeit
+13
+14
+
+14
+
+Der Kanton erleichtert und fördert die grenzüberschreitende Zusammenarbeit.
+
+Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
+Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
 
 131.229
 
 Tessin
 
-Art. 49
-Grenzüberschreitende
-Zusammenarbeit
-
-Der Kanton erleichtert und fördert die grenzüberschreitende Zusammenarbeit.
 Art. 50
-
 Auftrag an die
 Behörden
 
@@ -863,8 +972,8 @@ Unvereinbarkeit
 
 1 Niemand darf gleichzeitig Staatsrat, Mitglied des Grossen Rates und
 
-Mitglied einer richterlichen Behörde sein. Der Friedensrichter kann
-Mitglied des Grossen Rates sein.
+Mitglied einer richterlichen Behörde des Kantons oder des Bundes
+sein.15
 2 Die Staatsräte und die Mitglieder der richterlichen Behörden dürfen
 
 nicht gleichzeitig Mitglieder des Ständerates, des Nationalrates oder
@@ -874,20 +983,24 @@ Mitglieder eines Gemeinderates sein.
 
 öffentlich-rechtlichen Anstellungsverhältnis im Kanton; das Gesetz
 regelt die Ausnahmen.
-
-13
-
-131.229
-
-Kantonsverfassungen
-
 4 Die
 
 Unvereinbarkeiten wegen Verwandtschaft, Auftragsverhältnis
 oder Beruf werden für die Behördenmitglieder durch das Gesetz
 geregelt.
-Art. 55
 
+15
+
+Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
+
+15
+
+131.229
+
+Kantonsverfassungen
+
+Art. 55
 Ausstand und
 Ablehnung
 
@@ -925,7 +1038,7 @@ regionale Vertretungen sicherzustellen.
 Art. 59
 Zuständigkeiten
 
-14
+16
 
 1 Der Grosse Rat:
 
@@ -946,15 +1059,15 @@ d)
 
 bewilligt die Erhebung von Steuern und beschliesst Über Ausgaben;
 
-131.229
-
-Tessin
-
 e)
 
 entscheidet über Programme, soweit das Gesetz dies vorsieht,
 prüft die vom Staatsrat erstellten Programme und überwacht
 deren Verwirklichung;
+
+131.229
+
+Tessin
 
 f)
 
@@ -999,7 +1112,7 @@ q)
 
 genehmigt die öffentlich-rechtlichen Vereinbarungen rechtsetzender Natur sowie diejenigen, die Ausgaben bedingen, welche dem fakultativen Referendum unterstehen;
 
-r)7 übt das Initiativ- und Referendumsrecht aus, welches die Bundesverfassung dem Kanton zuerkennt.
+r)16 übt das Initiativ- und Referendumsrecht aus, welches die Bundesverfassung dem Kanton zuerkennt.
 2 Jedes
 
 Mitglied des Grossen Rates hat das Recht, Initiativen auf
@@ -1015,25 +1128,24 @@ rat zur konstituierenden Sitzung einberufen.
 
 Erledigung der Geschäfte erforderlich ist und wenn dies vom Staatsrat
 oder von mindestens 30 Mitgliedern des Grossen Rates verlangt wird.
+Art. 61
+Präsidium
 
-7
+16
 
-Angenommen in der Volksabstimmung vom 25. Sept. 2005. Gewährleistungsbeschluss
-der BVers vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+Im Monat Mai wählt der Grosse Rat den Präsidenten, der ein Jahr im
+Amt bleibt und nicht unmittelbar wiedergewählt werden kann.
 
-15
+Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+
+17
 
 131.229
 
 Kantonsverfassungen
 
-Art. 61
-Präsidium
-
-Im Monat Mai wählt der Grosse Rat den Präsidenten, der ein Jahr im
-Amt bleibt und nicht unmittelbar wiedergewählt werden kann.
 Art. 62
-
 Beratungen
 
 1 Der Grosse Rat kann nur beraten und beschliessen, wenn das absolu-
@@ -1082,13 +1194,6 @@ Sitze.
 3 Jeder Gruppierung werden so viele Sitze zugeteilt, als der Quotient
 
 in der Summe ihrer Stimmen enthalten ist.
-
-16
-
-131.229
-
-Tessin
-
 4 Die
 
 verbleibenden Sitze werden verteilt, indem die Stimmenzahl
@@ -1096,8 +1201,14 @@ jeder Gruppierung durch die um eins erhöhte Zahl der ihr bereits
 zugeteilten Sitze geteilt wird, und zwar folgendermassen:
 a)
 
+18
+
 derjenigen Gruppierung, die den grössten Quotienten aufweist,
 wird ein weiterer Sitz zugeteilt;
+
+131.229
+
+Tessin
 
 b)
 
@@ -1149,12 +1260,6 @@ a)
 
 plant die Tätigkeiten des Kantons und setzt die entsprechenden Programme um;
 
-17
-
-131.229
-
-Kantonsverfassungen
-
 b)
 
 wacht über den Vollzug der eidgenössischen und kantonalen
@@ -1170,10 +1275,16 @@ d)
 
 leitet die kantonale Verwaltung und erstattet dem Grossen Rat
 jährlich Bericht darüber;
+19
+
+131.229
+
+Kantonsverfassungen
 
 e)
 
-ernennt die Bediensteten und diejenigen Personen, die ein kantonales Amt bekleiden; vorbehalten bleiben abweichende Bestimmungen der Verfassung und der Gesetze;
+ernennt die Bediensteten und diejenigen Personen, die ein kantonales Amt bekleiden; vorbehalten bleiben abweichende
+Bestimmungen der Verfassung und der Gesetze;
 
 f)
 
@@ -1220,14 +1331,7 @@ D. Richterliche Gewalt
 Art. 73
 Gerichte
 
-18
-
 1 Die Gerichte üben die richterliche Gewalt aus.
-
-131.229
-
-Tessin
-
 2 Sie sind in ihren Entscheiden unabhängig und an das Gesetz gebun-
 
 den; sie dürfen Normen des kantonalen Rechts, die gegen Bundesrecht
@@ -1235,15 +1339,21 @@ oder gegen die Kantonsverfassung verstossen, nicht anwenden.
 Art. 74
 Gerichtsbarkeit
 
+20
+
 Die Gerichte urteilen in Zivil-, Straf- und Verwaltungssachen. Einem
 Gericht können mehrere Bereiche der Gerichtsbarkeit zugewiesen
 werden.
 
+131.229
+
+Tessin
+
+Art. 75
 Zivilgerichte
 
 1 Die Zivilgerichtsbarkeit wird ausgeübt durch:
 
-Art. 75
 a)
 
 die Friedensrichter;
@@ -1285,8 +1395,6 @@ Verwaltungsbehörden Kompetenzen im Bussenbereich zuweisen.
 Art. 77
 Verwaltungsgerichte
 
-8
-
 1 Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
 
 a)
@@ -1305,19 +1413,7 @@ d)
 
 das Enteignungsgericht;
 
-e)
-
-…8
-
-Aufgehoben in der Volksabstimmung vom 25. Sept. 2005. Gewährleistungsbeschluss der
-BVers vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
-
-19
-
-131.229
-
-Kantonsverfassungen
-
+e)17 …
 2 Erstinstanzliche
 
 Entscheide können Verwaltungsbehörden übertra-
@@ -1331,14 +1427,25 @@ Strafuntersuchungen und
 öffentliche
 Anklage
 
+17
+
 Das Gesetz weist Richtern die Aufgabe zu, Strafuntersuchungen
 durchzuführen und die öffentliche Anklage zu vertreten.
 
-Richteramt
+Aufgehoben in der Volksabstimmung vom 25. Sept. 2005, mit Wirkung seit 14. Juli 2006.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+
+21
+
+131.229
+
+Kantonsverfassungen
+
+Art. 79
+Richterrat
 
 1 Die Aufsicht über die Richter wird durch den Richterrat ausgeübt,
 
-Art. 79
 welcher dem Grossen Rat Bericht darüber erstattet.
 2 Der Richterrat besteht aus sieben Mitgliedern: vier davon werden
 
@@ -1354,7 +1461,7 @@ Höchstalters der Richter fest.
 Amtsdauer und
 Wahl
 
-1 Die Richter werden für eine Amtsdauer von zehn Jahren gewählt.9
+1 Die Richter werden für eine Amtsdauer von zehn Jahren gewählt.18
 
 Art. 81
 2 Die Friedensrichter werden in Einerwahlkreisen nach dem Mehr-
@@ -1373,17 +1480,6 @@ höchstens zwei Varianten enthalten.
 3 Jede Verfassungsrevision muss dem Volk zur Abstimmung unter-
 
 breitet werden.
-9
-
-20
-
-Angenommen in der Volksabstimmung vom 25. Sept. 2005. Gewährleistungsbeschluss
-der BVers vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
-
-131.229
-
-Tessin
-
 Art. 83
 Totalrevision:
 1. Vorschlag
@@ -1406,6 +1502,17 @@ von mindestens 10 000 Stimmberechtigten.
 2 Die Unterschriften müssen innert 60 Tagen nach Veröffentlichung
 
 des Initiativbegehrens im Amtsblatt gesammelt werden.
+18
+
+22
+
+Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 1. Jan. 2006.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+
+131.229
+
+Tessin
+
 Art. 84
 2. Verfahren
 
@@ -1421,7 +1528,7 @@ Vorabstimmung zurückgezogen werden,
 
 Verfassungsrat wird innert sechs Monaten nach dem Wahlverfahren für den Grossen Rat gewählt; die Zahl der Mitglieder ist
 gleich wie beim Grossen Rat und ihre Amtsdauer beträgt höchstens
-fünf Jahre.10
+fünf Jahre.19
 
 4 Der Staatsrat und der Grosse Rat wenden dasselbe Verfahren wie für
 
@@ -1443,18 +1550,6 @@ ken; sie kann mehrere Bestimmungen umfassen.
 4 Die Unterschriften müssen innert 60 Tagen nach Veröffentlichung
 
 des Initiativbegehrens im Amtsblatt gesammelt werden.
-
-10
-
-Angenommen in der Volksabstimmung vom 25. Sept. 2005. Gewährleistungsbeschluss
-der BVers vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
-
-21
-
-131.229
-
-Kantonsverfassungen
-
 Art. 86
 3. Gültigkeit
 
@@ -1463,14 +1558,27 @@ zunächst die Gültigkeit der Initiative. Dabei überprüft er innert eines
 Jahres nach der Veröffentlichung des Zustandekommens im Amtsblatt
 die Übereinstimmung mit dem übergeordneten Recht, die Einheit der
 Form und der Materie sowie die Durchführbarkeit.
-Art. 87
 
 4. Form der
 Volksinitiative
 
 1 Die Volksinitiative kann in der Form eines ausgearbeiteten Entwurfs
 
+Art. 87
+
+19
+
 oder der allgemeinen Anregung eingereicht werden.
+
+Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+
+23
+
+131.229
+
+Kantonsverfassungen
+
 2 Im ersten Fall wird sie dem Volk zur Abstimmung unterbreitet; der
 
 Grosse Rat kann gleichzeitig einen Gegenvorschlag zur gleichen
@@ -1503,19 +1611,7 @@ im Amtsblatt die Vorlage ausarbeiten.
 
 der Veröffentlichung des Zustandekommens der Volksinitiative im
 Amtsblatt oder nach der Vorlage der Botschaft durch den Staatsrat die
-Beratungen abschliessen.11
-
-11
-
-22
-
-Angenommen in der Volksabstimmung vom 25. Sept. 2005. Gewährleistungsbeschluss
-der BVers vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
-
-131.229
-
-Tessin
-
+Beratungen abschliessen.20
 Art. 90
 Abstimmung
 
@@ -1532,6 +1628,17 @@ oder des Verfassungsrates stattfinden.
 
 Fall spätestens innert zwei Jahren nach der Veröffentlichung des
 Zustandekommens im Amtsblatt stattfinden.
+
+20
+
+24
+
+Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+
+131.229
+
+Tessin
 
 Titel X: Übergangs- und Schlussbestimmungen
 Art. 91
@@ -1576,31 +1683,28 @@ Referendum
 Das bisherige Recht ist anwendbar auf Initiativen, die vor Inkraftsetzung der neuen Verfassung eingereicht werden, sowie auf Referenden,
 die sich gegen Gesetze und rechtsetzende Dekrete richten, welche vor
 diesem Zeitpunkt verabschiedet werden.
+Art. 95
 
-23
+Behörden und
+Behördenmitglieder
+
+Behörden und Behördenmitglieder bleiben bis zum Ablauf der Amtszeit nach bisherigem Recht im Amt; eine allfällige Ersatzwahl vor
+Ablauf der Amtszeit richtet sich ebenfalls nach altem Recht.
+
+25
 
 131.229
 
 Kantonsverfassungen
 
-Art. 95
-Behörden und
-Behördenmitglieder
-
-24
-
-Behörden und Behördenmitglieder bleiben bis zum Ablauf der Amtszeit nach bisherigem Recht im Amt; eine allfällige Ersatzwahl vor
-Ablauf der Amtszeit richtet sich ebenfalls nach altem Recht.
-
-131.229
-
-Tessin
-
 Sachregister
 Die Zahlen verweisen auf die Artikel und Artikelteile der Verfassung
 Abberufung
-– des Staatsrates 44
+– Ausführungsbestimmungen 45
+– des Staatsrates 282, 44
+– des Gemeindevorstands 282, 44a, 463
 Abstimmungen
+– Ausführungsbestimmungen 45
 – Gesetzesänderungen 46
 – Stimmpflicht 32
 – Stimmrecht 28
@@ -1641,11 +1745,13 @@ Behörden
 – Ausstand 55
 – Gemeindebehörden 17
 – Gewaltenteilung 51
-– Grosser Rat 57 - 64
+– Grosser Rat 57–64
 – Information 56
-– richterliche Behörden 73 - 81
+– richterliche Behörden 73–81
 
-– Staatsrat 65 - 72
+26
+
+– Staatsrat 65–72
 – Unvereinbarkeit 54
 – Wahlen 52
 – Wählbarkeit 29
@@ -1667,10 +1773,12 @@ Bürgerrecht
 – Erwerbs des –s 112
 – kommunal und kantonal 111
 – Politische Rechte 271
+Chancengleichheit der Bürger 43
 Diskriminierung
 – Abschaffung der – 7
 Dringlichkeitsklausel 43
 Einbürgerung s. Bürgerrecht
+Finanzordnung 34bis, 34ter
 Freiheit s. Rechte
 Garantie
 – der Gemeinde 16
@@ -1689,13 +1797,11 @@ Gemeinderat s. Gemeinde
 Gemeindeverbände 19
 Gemeindevorstand
 – Kompetenz, Zusammensetzung, Wahl 18, 35
+
+Tessin
+
 – Amtsdauer 18
 – Organisation des –s 17
-
-25
-
-131.229
-
 Gericht(e)
 – Aufsicht 79
 – Gerichtsbarkeit, Rechtsprechung – 74
@@ -1730,6 +1836,7 @@ Information
 – über die Tätigkeit der Behörden 56
 Initiative
 – Abstimmung 46
+– Ausführungsbestimmungen 45
 – Form 39
 – Garantie des Initiativrechts 174, 282
 – Gegenvorschlag 40
@@ -1749,12 +1856,10 @@ Kassationshof s. Gerichte
 Nationalrat
 – Wahl 35, 48
 – Unvereinbarkeit 54
+
+131.229
+
 Nichtwählbarkeit 67
-
-26
-
-Kantonsverfassungen
-
 Ordnung, öffentliche 70g
 Parteien, politische
 – Konsultation der – 712
@@ -1802,16 +1907,19 @@ Rechtsschutz
 s. auch Gericht(e)
 Referendum
 – Abstimmung 46
-– fakultatives – 42, 45
+– Ausführungsbestimmungen 45
+– fakultatives – 42
 – Referendumsrecht – 174, 282
 Religion
 – Religionsgemeinschaften 24
 – religiöse Überzeugung 71
 – Religionsfreiheit – 8b
+
+27
+
+131.229
+
 Religionsgemeinschaften 24
-
-Tessin
-
 Richter
 – Anforderungen der – 80
 – Aufsicht 79
@@ -1821,6 +1929,7 @@ Richter
 – Unvereinbarkeit 54
 – Wählbarkeit 29
 s. auch Gericht(e)
+Schuldenbremse 34ter
 Schutz
 – der natürlichen Umwelt 14i
 – des Kindes 132
@@ -1864,7 +1973,9 @@ Verbände
 – Wirtschaftsverbände 26
 – Gewerkschaften und Berufsverbände 26
 
-131.229
+28
+
+Kantonsverfassungen
 
 Verfassung
 – Abstimmung 90
@@ -1899,6 +2010,7 @@ Volk
 s. auch Wahlen, Abstimmungen
 Wählbarkeit 29
 Wahl(en)
+– Ausführungsbestimmungen 45
 – des Friedensrichters 81
 – des Gemeinderates 18
 – der Grossräte 35, 52, 58
@@ -1918,11 +2030,3 @@ Wahlverfahren
 – der Verfassungsräte 843
 s. auch Wahlen
 Wappen 3
-
-27
-
-131.229
-
-28
-
-Kantonsverfassungen
