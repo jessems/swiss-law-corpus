@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/123899/it"
+version: "2015-03-11"
+source: "https://www.lexfind.ch/tolv/123905/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -524,7 +524,26 @@ DE conc. le convenzioni sottoscritte tra l’Ordine dei Medici del Cantone Ticin
 Cooperativa di acquisti Helsana-Sanitas-CPT (HSK), per quanto attiene al valore del punto
 TarMed per le prestazioni ambulatoriali dei medici liberi professionisti - 11 novembre 2014 (BU
 2014, 552).
+DE conc. la convenzione sottoscritta tra l’istituto per anziani Centro l’Orizzonte, Lugano e
+tarifsuisse per il pagamento delle spese di trasporto degli ospiti - 17 dicembre 2014 (BU 2015, 20).
+DE conc. il contratto di adesione alla convenzione amministrativa nazionale tra CURAVIVA
+Svizzera e la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), sottoscritto dall’Associazione
+dei Comuni in ambito socio-sanitario (ACAS) e HSK - 27 gennaio 2015 (BU 2015, 78).
+DE conc. l’accordo tariffale per l’anno 2012 sottoscritto tra la Ars Medica Clinic, Gravesano e gli
+assicuratori del gruppo CSS (CSS, Intras, Arcosana e Sanagate) - 4 febbraio 2015 (BU 2015, 79).
+DE conc. l’accordo tariffale sottoscritto tra la Ars Medica Clinic, Gravesano e gli assicuratori del
+gruppo CSS (CSS, Intras, Arcosana e Sanagate) dal 2013 al 2015 - 4 febbraio 2015 (BU 2015,
+80).
+DE conc. l’accordo tariffale per l’anno 2012 sottoscritto tra la Clinica Sant’Anna, Sorengo e gli
+assicuratori del gruppo CSS (CSS, Intras, Arcosana e Sanagate) - 4 febbraio 2015 (BU 2015, 80).
+DE conc. l’accordo tariffale sottoscritto tra la Clinica Sant’Anna, Sorengo e gli assicuratori del
+gruppo CSS (CSS, Intras, Arcosana e Sanagate) dal 2013 al 2015 - 4 febbraio 2015 (BU 2015,
+81).
+DE conc. la convenzione tra ALOSI – Associazione Logopedisti della Svizzera Italiana e gli
+assicuratori malattie, per la remunerazione del valore del punto tariffale delle prestazioni di
+logopedia secondo la LAMal - 11 febbraio 2015 (BU 2015, 93).
 
+DE conc. l’accordo tariffale sottoscritto tra la Clinica Fondazione Varini e gli assicuratori malattie 11 marzo 2015 (BU 2015, 206).
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
 all’Ufficio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel.
 091/814.30.10.
