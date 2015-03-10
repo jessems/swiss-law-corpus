@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "440.6"
 title: "Gesetz über den Beitritt zur interkantonalen Kulturlastenvereinbarung"
 lang: "de"
-version: "2012-10-24"
-source: "https://zh.odat.ch/cc/440.6-080.html"
+version: "2015-03-11"
+source: "https://zh.odat.ch/cc/440.6-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23717"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -188,27 +188,21 @@ Die Kantone Luzern und Zug erklären zu Art. 2 Abs. 3 Folgendes:
 
 In Berücksichtigung des eigenen Angebotes im Theater Casino Zug hat der Kanton Zug nur für 60% der vorgesehenen 80% (= 100%) des kulturellen Angebotes des KKL mit überregionaler Ausstrahlung Abgeltungen zu leisten.
 
-# Anhang 3[^4]
-
-# Zusatzprotokoll der Kantone Zürich und Aargau
+# Anhang 3[^4] Zusatzprotokoll der Kantone Zürich und Aargau
 
 Die Kantone Zürich und Aargau erklären zu Art. 11 Folgendes:
 
-<sup>1</sup> Der Kanton Aargau tritt der Vereinbarung als zahlungspflichtiger Kanton bei. Aufgrund des vielfältigen Kulturangebots des Kantons Aargau, das auch von Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird, reduziert sich die errechnete Abgeltung um 10%.
+<sup>1</sup> Aufgrund des vielfältigen Kulturangebots des Kantons Aargau, das auch von Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird, reduziert sich die errechnete Aargauer Abgeltung um 12%.
 
-<sup>2</sup> Im Falle einer Übertragung der Schlossdomäne Wildegg vom Bund an den Kanton Aargau wird eine weitere Reduktion der errechneten Abgeltung im Umfang der anrechenbaren Kosten, jedoch maximal 5% gewährt. Die anrechenbaren Kosten werden nach den Grundsätzen der Vereinbarung (Art. 9–11) berechnet.
-
-<sup>3</sup> Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+<sup>2</sup> Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
 
 # Anhang 4[^5] Zusatzprotokoll der Kantone Zürich und Uri
 
 Die Kantone Zürich und Uri erklären zu Art. 11 Folgendes:
 
-<sup>1</sup> Der Kanton Uri tritt der Vereinbarung als zahlungspflichtiger Kanton bei. Aufgrund seines eigenen überregional bedeutenden Angebots im Theater(uri) reduziert sich die für das Schauspielhaus Zürich errechnete Urner Abgeltung um 15% auf 85%.
+<sup>1</sup> Aufgrund des überregional bedeutenden Angebots im Theater(uri) reduziert sich die für das Schauspielhaus Zürich errechnete Urner Abgeltung um 15% auf 85%.
 
-<sup>2</sup> Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
-
-<sup>3</sup> Die Kantone Zürich und Uri vereinbaren weiter, dass sich Uri in der ersten Abgeltungsperiode an den Zürcher Kulturinstitutionen mit maximal Fr. 85 000 pro Jahr zu beteiligen hat.
+<sup>2</sup> Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
 
 # Anhang 5[^6] Zusatzprotokoll der Kantone Zürich und Schwyz
 
@@ -216,7 +210,7 @@ Die Kantone Zürich und Schwyz erklären zu Art. 11 Folgendes:
 
 <sup>1</sup> Aufgrund des Kulturangebots des Kantons Schwyz, das auch von Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird, reduziert sich die errechnete Abgeltung um 7,3%.
 
-<sup>2</sup> Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+<sup>2</sup> Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
 
 ###### § 2
 
@@ -233,6 +227,6 @@ Der Regierungsrat regelt die Einzelheiten über den Vollzug der Vereinbarung.
 [^1]: OS 64, 714.
 [^2]: ABl 2004, 595.
 [^3]: LS 615.
-[^4]: Eingefügt durch RRB vom 25. Februar 2009 (OS 66, 982).
-[^5]: Eingefügt durch RRB vom 27. Mai 2009 (OS 66, 983).
-[^6]: Eingefügt durch RRB vom 24. Oktober 2012 (OS 68, 61).
+[^4]: Fassung gemäss RRB vom 11. März 2015 (OS 70, 102).
+[^5]: Fassung gemäss RRB vom 11. März 2015 (OS 70, 103).
+[^6]: Fassung gemäss RRB vom 11. März 2015 (OS 70, 104).
