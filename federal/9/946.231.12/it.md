@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo"
 lang: "it"
-version: "2014-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20140812/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20140812-it-pdf-a.pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20150311/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20150311-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Repubblica democratica del Congo
 
 946.231.12
 
-del 22 giugno 2005 (Stato 12 agosto 2014)
+del 22 giugno 2005 (Stato 11 marzo 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -57,31 +57,28 @@ c.
 la fornitura di beni e servizi per organi statali della Repubblica democratica
 del Congo;
 
-d.
-
-l’esportazione temporanea di indumenti di protezione, inclusi i giubbotti
-antiproiettili e i caschi, per l’uso individuale del personale delle Nazioni Unite
-
 RU 2005 2551
-1
 RS 946.231
-2
 S/RES/1493 (2003), S/RES/1596 (2005) e S/RES/1807 (2008); consultabile al
 seguente indirizzo Internet dell’ONU: www.un.org/documents/scres.htm
 3
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008
 (RU 2008 3185).
+1
+2
 
 1
 
 946.231.12
+d.
 
 Commercio con l’estero
 
+l’esportazione temporanea di indumenti di protezione, inclusi i giubbotti
+antiproiettili e i caschi, per l’uso individuale del personale delle Nazioni Unite
 e della Svizzera, dei rappresentanti dei mass media e del personale umanitario.4
-3bis La fornitura di beni e servizi di cui al capoverso 3 lettere b e c deve essere noti-
 
-ficata alla Segreteria di Stato dell’economia (SECO) con almeno 30 giorni di anticipo.5
+3bis La fornitura di beni e servizi di cui al capoverso 3 lettere b e c deve essere notificata alla Segreteria di Stato dell’economia (SECO) con almeno 30 giorni di anticipo.5
 4 Sono fatte salve le disposizioni della legge del 13 dicembre 19966 sul controllo dei
 
 beni a duplice impiego e della legge federale del 13 dicembre 19967 sul materiale
@@ -132,8 +129,7 @@ istituti finanziari.
 
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008
 (RU 2008 3185).
-Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008
-(RU 2008 3185).
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008 (RU 2008 3185).
 RS 946.202
 RS 514.51
 
@@ -160,7 +156,8 @@ Divieto di entrata e di transito
 1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche elencate nell’allegato.
-2 L’Ufficio federale della migrazione può concedere deroghe in conformità alle
+
+2 La Segreteria di Stato della migrazione8 può concedere deroghe in conformità alle
 
 decisioni del competente comitato del Consiglio di sicurezza delle Nazioni Unite
 oppure per tutelare interessi svizzeri.
@@ -174,15 +171,17 @@ Controllo ed esecuzione
 
 Conformemente alla risoluzione 1807 (2008) essa notifica in via preliminare al
 Comitato competente del Consiglio di sicurezza dell’ONU la fornitura di beni e
-servizi di cui all’articolo 1 capoverso 3 lettere b e c.8
-2 L’Ufficio federale della migrazione sorveglia l’esecuzione del divieto di entrata e di
+servizi di cui all’articolo 1 capoverso 3 lettere b e c.9
 
-transito di cui all’articolo 4.
+2 La Segreteria di Stato della migrazione sorveglia l’esecuzione del divieto di entrata e
+
+di transito di cui all’articolo 4.
 3 Il controllo al confine è di competenza dell’Amministrazione federale delle dogane.
-4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro
+4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti ne-
+
+cessari al blocco delle risorse economiche, ad esempio la menzione nel registro
 fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento
 di beni di lusso.
-
 Art. 6
 
 Dichiarazioni obbligatorie
@@ -195,9 +194,13 @@ indugio alla SECO.
 2 Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e
 
 delle risorse economiche bloccati.
-
 8
 
+9
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008
 (RU 2008 3185).
 
@@ -213,6 +216,7 @@ Disposizioni penali
 1 Chiunque viola gli articoli 1, 2 o 4 della presente ordinanza è punito conformemente
 
 all’articolo 9 LEmb.
+
 2 Chiunque
 
 viola l’articolo 6 della presente ordinanza è punito conformemente
@@ -222,8 +226,8 @@ all’articolo 10 LEmb.
 
 SECO; esso può ordinare sequestri o confische.
 
-Sezione 3: Pubblicazione ed entrata in vigore9
-Art. 7a10
+Sezione 3: Pubblicazione ed entrata in vigore10
+Art. 7a11
 
 Pubblicazione
 
@@ -231,13 +235,13 @@ Il contenuto dell’allegato non è pubblicato né nella Raccolta ufficiale dell
 federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 Art. 8
 
-Entrata in vigore11
+Entrata in vigore12
 
 La presente ordinanza entra in vigore il 23 giugno 2005.
 
-9
 10
 11
+12
 
 4
 
@@ -248,24 +252,25 @@ alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 Introdotta dal n. I 6 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati
 alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 
-Provvedimenti nei confronti del Congo
+Provvedimenti nei confronti della Repubblica democratica del Congo. O
 
 946.231.12
-Allegato12
+
+Allegato13
 (art. 2 cpv. 1 e 4 cpv. 1)
 
 Persone fisiche interessate dalle sanzioni finanziarie e dal
 divieto di entrata e di transito nonché imprese e organizzazioni
 interessate dalle sanzioni finanziarie
 
-12
+13
 
 5
 
-Non pubblicato nella RU (vedi RU 2013 255 467 1367 e 2014 2509). È possibile ordinare il
-contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
-oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
-economica esterna > Sanzioni / Embarghi.
+Non pubblicato nella RU (RU 2013 255 467 1367, 2014 2509 e 2015 803). È possibile
+ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36,
+3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi
+> Politica economica esterna > Sanzioni / Embarghi
 
 946.231.12
 
