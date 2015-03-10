@@ -4,8 +4,8 @@ sr: "131.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/1136_fga"
 title: "Costituzione del Cantone di Vaud, del 14 aprile 2003"
 lang: "it"
-version: "2014-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20140924/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20140924-it-pdf-a.pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20150311/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20150311-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 del Cantone di Vaud
-del 14 aprile 2003 (Stato 24 settembre 2014)2
+del 14 aprile 2003 (Stato 11 marzo 2015)2
 
 Per favorire il pieno sviluppo di ognuno in una società armoniosa
 che rispetti il Creato come culla delle generazioni future,
@@ -59,8 +59,7 @@ partizione 2.
 Accettata nella votazione popolare del 22 set. 2002, in vigore dal 14 apr. 2003. Garanzia
 dell’AF del 24 set. 2003 (FF 2003 5993 3058).
 1
-Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il
 conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente
@@ -927,9 +926,7 @@ c.
 
 favoriscono le cure a domicilio;
 
-bis 5
-
-c . assicurano che per gli anziani e i disabili vi siano adeguati centri di accoglienza medico-sociali, adattati alle aspettative e ai
+cbis.5 assicurano che per gli anziani e i disabili vi siano adeguati centri di accoglienza medico-sociali, adattati alle aspettative e ai
 bisogni;
 d.
 
@@ -1191,24 +1188,19 @@ non chiede la revisione totale della Costituzione, di progetto elaborato.
 2 Per la sua riuscita formale essa deve raccogliere, entro quattro mesi,
 
 almeno 12 000 firme, o 18 000 se chiede la revisione totale della Costituzione.
-Art. 80
+Art. 808
 Validità
 dell’iniziativa
 
-1 Il Gran Consiglio dichiara valide le iniziative. Ne costata la nullità
+1 Il Consiglio di Stato dichiara valide le iniziative prima dell’inizio della
 
-se:
-a.
+raccolta delle firme. Ne costata la nullità se:
+a. sono contrarie al diritto di rango superiore;
+b. violano l’unità del rango, della forma o della materia.
 
-sono contrarie al diritto di rango superiore;
+2 La decisione del Consiglio di Stato è impugnabile con ricorso alla
 
-b.
-
-violano l’unità del rango, della forma o della materia.
-
-2 La decisione del Gran Consiglio è impugnabile con ricorso alla Corte
-
-costituzionale.
+Corte costituzionale.
 Art. 81
 Procedura
 
@@ -1234,6 +1226,8 @@ Art. 83
 Referendum
 obbligatorio
 
+8
+
 18
 
 1 Sono sottoposti obbligatoriamente al corpo elettorale:
@@ -1249,6 +1243,9 @@ i trattati internazionali o intercantonali che deroghino alla Costituzione o la 
 c.
 
 le modifiche del territorio cantonale;
+
+Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
 
 131.231
 
@@ -1304,7 +1301,9 @@ i diritti d’iniziativa e di referendum esercitati dal Gran Consiglio in virtù
 
 3 Per la sua riuscita formale, la domanda di referendum deve raccoglie-
 
-re almeno 12 000 firme entro 40 giorni dalla pubblicazione dell’atto.
+re almeno 12 000 firme entro 60 giorni dalla pubblicazione dell’atto.
+La legge prevede termini più lunghi per determinati periodi dell’anno
+in cui la raccolta di firme è più difficile.9
 
 Capitolo 4.
 
@@ -1321,21 +1320,27 @@ muovendo diverse forme di esperienze partecipative.
 Art. 86
 Partiti e associazioni
 
+9
+
 1 I partiti e le associazioni contribuiscono a formare l’opinione e la vo-
 
 lontà pubbliche.
-2 Essi sono consultati dallo Stato e dai Comuni sugli oggetti che li
 
-concernono.
-3 I partiti badano ad attuare il principio della rappresentanza equilibrata
+Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
 
-dei due sessi.
 19
 
 131.231
 
 Costituzioni cantonali
 
+2 Essi sono consultati dallo Stato e dai Comuni sugli oggetti che li
+
+concernono.
+3 I partiti badano ad attuare il principio della rappresentanza equilibrata
+
+dei due sessi.
 Art. 87
 Informazione
 pubblica
@@ -1395,16 +1400,17 @@ delega.
 3 I pubblici dipendenti dell’amministrazione cantonale non possono
 
 essere membri di un’autorità giudiziaria, fatte salve le eccezioni previste dalla legge.
-4 I quadri superiori dell’amministrazione cantonale non possono essere
-
-membri del Gran Consiglio.
-5 La legge può prevedere ulteriori incompatibilità.
 
 20
 
 131.231
 
 Vaud
+
+4 I quadri superiori dell’amministrazione cantonale non possono essere
+
+membri del Gran Consiglio.
+5 La legge può prevedere ulteriori incompatibilità.
 
 Capitolo 2. Gran Consiglio
 A Principio
@@ -1453,12 +1459,6 @@ Art. 95
 Sedute
 
 1 Il Gran Consiglio si riunisce periodicamente in sedute ordinarie.
-2 Esso si riunisce in seduta straordinaria a richiesta di un quinto dei
-
-suoi membri o a richiesta del Consiglio di Stato.
-3 Il Gran Consiglio può deliberare validamente soltanto se è presente la
-
-maggioranza assoluta dei suoi membri.
 
 21
 
@@ -1466,6 +1466,12 @@ maggioranza assoluta dei suoi membri.
 
 Costituzioni cantonali
 
+2 Esso si riunisce in seduta straordinaria a richiesta di un quinto dei
+
+suoi membri o a richiesta del Consiglio di Stato.
+3 Il Gran Consiglio può deliberare validamente soltanto se è presente la
+
+maggioranza assoluta dei suoi membri.
 Art. 96
 Pubblicità delle
 sedute
@@ -1520,7 +1526,13 @@ Art. 102
 Retribuzione
 dei deputati
 
+22
+
 I deputati hanno diritto a una retribuzione.
+
+131.231
+
+Vaud
 
 D Competenze
 Art. 103
@@ -1528,24 +1540,18 @@ Legislazione,
 trattati internazionali e
 intercantonali
 
-22
-
 1 Il Gran Consiglio emana le leggi e i decreti.
-2 Esso approva i trattati internazionali e intercantonali, eccetto quelli di
 
-competenza esclusiva del Consiglio di Stato.
-
-131.231
-
-Vaud
-
-Art. 104
 Programma
 di legislatura
 e pianificazione
 
 1 Il Gran Consiglio prende atto del programma di legislatura del Con-
 
+2 Esso approva i trattati internazionali e intercantonali, eccetto quelli di
+
+competenza esclusiva del Consiglio di Stato.
+Art. 104
 siglio di Stato nei due mesi dopo la sua presentazione.
 2 Esso adotta il piano direttore e i piani settoriali cantonali.
 
@@ -1604,18 +1610,9 @@ d.
 
 il mediatore amministrativo;
 
-e.8 il procuratore generale.
-2 Il Gran Consiglio designa inoltre i membri della Commissione per la
+e.10 il procuratore generale.
 
-nomina dei giudici prevista negli articoli 131 e 166.
-Art. 107
-Alta vigilanza
-
-1 Il Gran Consiglio esercita l’alta vigilanza sull’attività del Consiglio
-
-di Stato e sulla gestione del Tribunale cantonale. È fatta salva l’autonomia della giurisprudenza.
-
-8
+10
 
 Accettata nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009. Garanzia
 dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 3, 2010 4295).
@@ -1626,6 +1623,15 @@ dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 3, 2010 4295).
 
 Costituzioni cantonali
 
+2 Il Gran Consiglio designa inoltre i membri della Commissione per la
+
+nomina dei giudici prevista negli articoli 131 e 166.
+Art. 107
+Alta vigilanza
+
+1 Il Gran Consiglio esercita l’alta vigilanza sull’attività del Consiglio
+
+di Stato e sulla gestione del Tribunale cantonale. È fatta salva l’autonomia della giurisprudenza.
 2 Il Gran Consiglio si pronuncia annualmente sulla gestione dello Sta-
 
 to.
@@ -1638,7 +1644,7 @@ Partecipazioni
 1 Il Gran Consiglio decide circa la partecipazione dello Stato alle per-
 
 sone giuridiche.
-2 La legge prevede eccezioni.9
+2 La legge prevede eccezioni.11
 
 Art. 109
 Altre
@@ -1670,18 +1676,13 @@ proposta e
 elaborazione
 degli atti
 
+11
+
+24
+
 1 Hanno diritto d’iniziativa i membri, i gruppi e le commissioni del
 
 Gran Consiglio, nonché il Consiglio di Stato. Sono salve le disposizioni sull’iniziativa popolare.
-2 Gli atti la cui emanazione è di competenza del Gran Consiglio pos-
-
-sono essere elaborati dal Consiglio di Stato o dal Gran Consiglio medesimo.
-3 I membri del Gran Consiglio e quelli del Consiglio di Stato possono
-fare proposte relative a un oggetto in deliberazione.
-
-9
-
-24
 
 Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005. Garanzia
 dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 5 593).
@@ -1689,6 +1690,12 @@ dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 5 593).
 131.231
 
 Vaud
+
+2 Gli atti la cui emanazione è di competenza del Gran Consiglio pos-
+
+sono essere elaborati dal Consiglio di Stato o dal Gran Consiglio medesimo.
+3 I membri del Gran Consiglio e quelli del Consiglio di Stato possono
+fare proposte relative a un oggetto in deliberazione.
 
 Capitolo 3. Consiglio di Stato
 A Principio
@@ -1704,9 +1711,9 @@ carica
 1 Il Consiglio di Stato si compone di sette membri eletti per un quin-
 
 quennio.
-2 I seggi divenuti vacanti nel corso del quinquennio sono assegnati
+2 I seggi divenuti vacanti sono assegnati entro 90 giorni, se nei sei
 
-entro 90 giorni, eccetto che la legislatura termini nei sei mesi successivi.
+mesi seguenti non ha luogo il rinnovo integrale del Consiglio di Stato.12
 Art. 114
 Modo di
 elezione
@@ -1726,21 +1733,13 @@ Art. 116
 Collegialità
 e autonomia
 
+12
+
 1 Il Consiglio di Stato è un’autorità collegiale.
-
-Sistema
-dipartimentale
-e direzione
-dell’amministrazione
-
-1 Ogni membro del Consiglio di Stato dirige un dipartimento.
-
 2 Esso si organizza liberamente nei limiti fissati dalla legge.
 
-Art. 117
-2 Il presidente del Consiglio di Stato dispone dell’amministrazione ge-
-
-nerale, coordina l’attività dei dipartimenti e vigila sul loro buon funzionamento.
+Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
 
 25
 
@@ -1748,7 +1747,18 @@ nerale, coordina l’attività dei dipartimenti e vigila sul loro buon funzionam
 
 Costituzioni cantonali
 
+Art. 117
+Sistema
+dipartimentale
+e direzione
+dell’amministrazione
+
+1 Ogni membro del Consiglio di Stato dirige un dipartimento.
+2 Il presidente del Consiglio di Stato dispone dell’amministrazione ge-
+
+nerale, coordina l’attività dei dipartimenti e vigila sul loro buon funzionamento.
 Art. 118
+
 Conferenza degli
 affari federali
 
@@ -1788,6 +1798,13 @@ quelle dei membri del Gran Consiglio.
 2 Il Consiglio di Stato emana norme di diritto, per quanto la Costitu-
 
 zione o la legge lo autorizzino a farlo. Emana le disposizioni necessarie all’applicazione delle leggi e dei decreti.
+
+26
+
+131.231
+
+Vaud
+
 Art. 121
 Relazioni
 esterne
@@ -1799,18 +1816,11 @@ zionali se una legge o un trattato approvato dal Gran Consiglio lo preveda.
 3 Il Consiglio di Stato può concludere contratti amministrativi con la
 
 Confederazione o con gli altri Cantoni.
-
-26
-
-Vaud
-
-131.231
-
+Art. 122
 Finanze
 
 1 Il Consiglio di Stato prepara il progetto del bilancio di previsione e
 
-Art. 122
 presenta i conti.
 2 Esso decide circa le spese, nonché circa gli acquisti e le alienazioni di
 
@@ -1840,7 +1850,7 @@ provvedimenti necessari per far fronte a gravi minacce o ad altre situazioni di 
 2 La legge disciplina la procedura di ratifica da parte del Gran Consi-
 
 glio.
-Art. 125a10
+Art. 125a13
 Pubblico
 ministero
 
@@ -1855,18 +1865,7 @@ ti legali.
 
 petenze.
 
-Capitolo 4. Tribunali
-A Principi generali
-Art. 126
-Indipendenza
-e imparzialità
-
-1 L’indipendenza dei tribunali è garantita.
-2 I giudici esercitano le funzioni giudiziarie in modo indipendente e
-
-imparziale.
-
-10
+13
 
 Accettato nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009. Garanzia
 dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 3, 2010 4295).
@@ -1877,6 +1876,16 @@ dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 3, 2010 4295).
 
 Costituzioni cantonali
 
+Capitolo 4. Tribunali
+A Principi generali
+Art. 126
+Indipendenza
+e imparzialità
+
+1 L’indipendenza dei tribunali è garantita.
+2 I giudici esercitano le funzioni giudiziarie in modo indipendente e
+
+imparziale.
 3 Oltre alla funzione giudiziaria, essi non possono esercitare un’attività
 
 tale da turbare la loro indipendenza o da creare un’apparenza di parzialità. Sono fatte salve le norme relative alla composizione dei tribunali
@@ -1923,10 +1932,17 @@ Composizione,
 elezione dei
 giudici
 
+28
+
 1 I giudici e i giudici supplenti del Tribunale cantonale sono eletti dal
 
 Gran Consiglio per un quinquennio a contare dal 1° gennaio dell’anno
-che segue il rinnovo del Gran Consiglio, su preavviso di una commissione di nomina.11
+
+131.231
+
+Vaud
+
+che segue il rinnovo del Gran Consiglio, su preavviso di una commissione di nomina.14
 2 La commissione di nomina è designata dal Gran Consiglio. È com-
 
 posta di deputati e di esperti indipendenti.
@@ -1934,21 +1950,10 @@ posta di deputati e di esperti indipendenti.
 
 sulla loro formazione giuridica e sulla loro esperienza. Il Gran Consiglio bada inoltre affinché sia assicurata un’equa rappresentanza delle
 diverse sensibilità politiche.
-11
-
-28
-
-Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005. Garanzia
-dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 5 593).
-
-131.231
-
-Vaud
-
 4 La legge disciplina la designazione dei giudici assessori della Corte
 
 di diritto amministrativo e pubblico e della Corte delle assicurazioni
-sociali del Tribunale cantonale.12
+sociali del Tribunale cantonale.15
 Art. 132
 Organizzazione
 e autonomia
@@ -1990,9 +1995,23 @@ Art. 134
 Opinioni
 dissidenti
 
-I giudici del Tribunale cantonale possono esprimere pareri di minoranza nelle sentenze e decisioni.
-Art. 135
+14
+15
 
+I giudici del Tribunale cantonale possono esprimere pareri di minoranza nelle sentenze e decisioni.
+
+Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005. Garanzia
+dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 5 593).
+Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 30 nov. 2008. Garanzia
+dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 3 5165).
+
+29
+
+131.231
+
+Costituzioni cantonali
+
+Art. 135
 Alta vigilanza
 
 Fatta salva l’autonomia della giurisprudenza, il Tribunale cantonale è
@@ -2002,17 +2021,6 @@ C Corte costituzionale
 Art. 136
 1 La Corte costituzionale è una sezione del Tribunale cantonale.
 2 La Corte costituzionale:
-
-12
-
-Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 30 nov. 2008. Garanzia
-dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 3 5165).
-
-29
-
-131.231
-
-Costituzioni cantonali
 
 a.
 
@@ -2050,11 +2058,16 @@ muni assumono i compiti attribuiti loro dalla Costituzione o dalla legge. Essi s
 2 Lo Stato affida ai Comuni i compiti ch’essi sono in grado di eseguire
 
 meglio dello Stato medesimo.
+
+30
+
+131.231
+
+Vaud
+
 Art. 139
 Autonomia
 comunale
-
-30
 
 I Comuni dispongono di autonomia, in particolare per quanto concerne:
 a.
@@ -2082,10 +2095,6 @@ f.
 
 le relazioni intercomunali.
 
-131.231
-
-Vaud
-
 Art. 140
 Vigilanza
 dello Stato
@@ -2111,7 +2120,7 @@ politici
 1 Fanno parte del corpo elettorale comunale, se hanno compiuto i 18
 
 anni e non sono sotto curatela generale o mandato precauzionale a
-causa di durevole incapacità di discernimento:13
+causa di durevole incapacità di discernimento:16
 a.
 
 gli Svizzeri d’ambo i sessi domiciliati nel Comune;
@@ -2126,6 +2135,17 @@ Cantone da almeno tre.
 
 votazioni, l’eleggibilità e la firma delle domande d’iniziativa e, nei
 Comuni dove vi è un Consiglio comunale, di referendum.
+16
+
+Accettato nella votazione popolare del 14 apr. 2014, in vigore dal 25 nov. 2012. Garanzia
+dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 7 3183).
+
+31
+
+131.231
+
+Costituzioni cantonali
+
 3 La legge precisa le modalità d’esercizio di questi diritti. Sono appli-
 
 cabili gli articoli 74 capoverso 2 e 76 capoverso 2.
@@ -2141,18 +2161,6 @@ possono far parte del Consiglio comunale.
 3 Il regolamento comunale può limitare il cumulo di un mandato ese-
 
 cutivo comunale con mandati cantonali o federali.
-
-13
-
-Accettato nella votazione popolare del 14 apr. 2014, in vigore dal 25 nov. 2012. Garanzia
-dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 7 3183).
-
-31
-
-131.231
-
-Costituzioni cantonali
-
 b. Consiglio comunale o Consiglio generale
 Art. 144
 Composizione
@@ -2168,7 +2176,7 @@ un quinquennio.
 il quorum previsto dall’articolo 93 capoverso 4.
 3 Nei Comuni con meno di 3000 abitanti il regolamento comunale può
 
-prevedere che l’elezione si svolga secondo il sistema maggioritario.14
+prevedere che l’elezione si svolga secondo il sistema maggioritario.17
 Art. 145
 Composizione
 del Consiglio
@@ -2206,6 +2214,18 @@ f.
 approva i conti.
 
 2 La legge può conferirgli altre competenze.
+
+17
+
+32
+
+Accettato nella votazione popolare del 4 set. 2011, in vigore dal 4 set. 2011. Garanzia
+dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 5, 2012 7501).
+
+131.231
+
+Vaud
+
 3 Il Consiglio comunale o il Consiglio generale può, mediante mozio-
 
 ne, obbligare il Municipio a presentargli uno studio o un progetto. Può
@@ -2221,18 +2241,6 @@ vi è un Consiglio comunale, del diritto di referendum.
 2 La legge definisce l’esercizio di questi diritti e gli oggetti esclusi dal
 
 diritto di referendum o d’iniziativa.
-
-14
-
-32
-
-Accettato nella votazione popolare del 4 set. 2011, in vigore dal 4 set. 2011. Garanzia
-dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 5, 2012 7501).
-
-131.231
-
-Vaud
-
 c. Municipio
 Art. 148
 Composizione
@@ -2273,6 +2281,13 @@ Principi
 
 1 Lo Stato promuove e favorisce le aggregazioni di Comuni.
 2 A tal fine, la legge prevede incentivi, segnatamente finanziari.
+
+33
+
+131.231
+
+Costituzioni cantonali
+
 3 Lo Stato agevola il processo di aggregazione; non riscuote tasse né
 
 emolumenti a tal titolo.
@@ -2281,15 +2296,9 @@ emolumenti a tal titolo.
 ciascun Comune coinvolto. Le votazioni nei diversi Comuni si svolgono simultaneamente.
 5 In deroga agli articoli 144 e 148, in caso di aggregazione di Comuni,
 la durata dei mandati dei membri del Consiglio comunale e dei Municipi dei Comuni coinvolti può essere prolungata senza elezione fino
-
-33
-
-131.231
-
-Costituzioni cantonali
-
 all’entrata in vigore dell’aggregazione medesima, se questa ha luogo
-entro sei mesi dal termine di tali mandati.15
+entro sei mesi dal termine di tali mandati.18
+
 Art. 152
 Diritto
 d’iniziativa e
@@ -2306,8 +2315,8 @@ Comuni o da
 un’agglomerazione
 
 Una federazione di Comuni o un’agglomerazione può proporre l’aggregazione dei Comuni membri.
-Art. 154
 
+Art. 154
 Aggregazione
 proposta dallo
 Stato
@@ -2330,15 +2339,7 @@ federazioni.
 
 ad agglomerazioni o ad altri tipi di organizzazioni intercomunali; essi
 fanno in modo di scegliere la forma più appropriata.
-3 La legge può imporre una collaborazione quando sia necessaria per
-
-l’adempimento di certi compiti o per un’equa ripartizione degli oneri
-tra Comuni.
-4 La legge definisce l’organizzazione, il finanziamento e il controllo
-
-democratico delle diverse forme di collaborazione intercomunale.
-
-15
+18
 
 34
 
@@ -2349,6 +2350,13 @@ dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 6, 2011 7145).
 
 Vaud
 
+3 La legge può imporre una collaborazione quando sia necessaria per
+
+l’adempimento di certi compiti o per un’equa ripartizione degli oneri
+tra Comuni.
+4 La legge definisce l’organizzazione, il finanziamento e il controllo
+
+democratico delle diverse forme di collaborazione intercomunale.
 Art. 156
 Federazioni
 
@@ -2404,20 +2412,20 @@ Prefetto
 Stato.
 2 La legge ne definisce i compiti.
 
-Art. 160
-Modifiche
-territoriali
-
-1 Per decisione del proprio corpo elettorale, ogni Comune può doman-
-
-dare di essere incluso in un altro distretto, purché limitrofo.
-2 La legge disciplina la relativa procedura.
-
 35
 
 131.231
 
 Costituzioni cantonali
+
+Modifiche
+territoriali
+
+1 Per decisione del proprio corpo elettorale, ogni Comune può doman-
+
+Art. 160
+dare di essere incluso in un altro distretto, purché limitrofo.
+2 La legge disciplina la relativa procedura.
 
 Titolo VII:
 Capitolo 1.
@@ -2465,42 +2473,40 @@ Art. 165
 Risanamento
 finanziario
 
+36
+
 1 Qualora, negli ultimi conti, gli introiti non coprano gli oneri ante
 
 ammortamenti, le autorità cantonali prendono senza indugio provvedimenti di risanamento relativamente all’importo del disavanzo.
+
+131.231
+
+Vaud
+
 2 I provvedimenti che richiedano modifiche di rango legislativo sono
 
 sottoposti al voto del corpo elettorale. Per ciascuno di questi provvedimenti, nella votazione la modifica legislativa proposta è contrapposta a
 un aumento di effetto equivalente dell’aliquota dell’imposta cantonale
 diretta.
 
-36
-
-131.231
-
-Vaud
-
-Capitolo 2.
-
-Corte dei conti
-
+Capitolo 2.19 Vigilanza e controllo delle finanze
 Art. 166
-1 La Corte dei conti si compone di cinque membri, eletti per un perio-
+1 Il Cantone di Vaud dispone di più autorità che controllano, in piena
 
-do di sei anni e rieleggibili una sola volta. Questi membri sono eletti
-dal Gran Consiglio, su preavviso della commissione di nomina di cui
-all’articolo 131.
-2 La Corte dei conti assicura in piena indipendenza il controllo della
+indipendenza, l’impiego di tutti i fondi pubblici, segnatamente sotto il
+profilo della legalità, della conformità, dell’efficacia, dell’economicità
+e dell’efficienza.
+2 Tra queste autorità figurano segnatamente:
 
-gestione delle finanze delle istituzioni pubbliche designate dalla legge,
-nonché dell’impiego dei fondi pubblici sotto il profilo della legalità,
-della correttezza contabile e dell’efficacia.
-3 Essa stabilisce autonomamente il suo piano di lavoro. Eccezional-
+–
 
-mente, il Gran Consiglio può affidarle mandati.
-4 La Corte dei conti pubblica i risultati dei suoi lavori, per quanto nes-
+la Corte dei conti, cui è affidata la verifica delle prestazioni,
 
-sun interesse preponderante, pubblico o privato, vi si opponga.
+–
+
+un organo cui è affidato l’esame della conformità alle norme.
+
+3 I membri della Corte dei conti sono eletti dal Gran Consiglio.
 
 Capitolo 3.
 
@@ -2530,6 +2536,18 @@ trattamento. L’imposta rispetta inoltre il principio della capacità contribut
 4 La legge compensa gli effetti della progressione a freddo per ogni pe-
 
 riodo fiscale.
+
+19
+
+Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
+
+37
+
+131.231
+
+Costituzioni cantonali
+
 Art. 168
 Imposte comunali e perequazione intercomunale
 
@@ -2539,12 +2557,6 @@ deve presentare eccessive divergenze tra i Comuni.
 2 La perequazione finanziaria attenua le disparità di onere fiscale do-
 
 vute alla diversa capacità contributiva dei Comuni.
-
-37
-
-131.231
-
-Costituzioni cantonali
 
 Titolo VIII: Chiese e comunità religiose
 Art. 169
@@ -2593,6 +2605,12 @@ giuridico e della pace confessionale.
 
 democratici e alla trasparenza finanziaria.
 
+38
+
+131.231
+
+Vaud
+
 Titolo IX:
 
 Revisione della Costituzione
@@ -2606,13 +2624,6 @@ iniziativa popolare.
 2 La domanda è sottoposta al corpo elettorale, il quale decide se la re-
 
 visione totale debba avvenire e, in subordine, se essa debba essere affidata al Gran Consiglio o a una Costituente.
-
-38
-
-131.231
-
-Vaud
-
 3 Se la revisione è affidata a una Costituente, questa è eletta senza in-
 
 dugio. Si applicano le disposizioni sull’elezione del Gran Consiglio,
@@ -2659,6 +2670,13 @@ norme direttamente applicabili della presente Costituzione.
 
 stata emanata la legislazione di applicazione richiesta dalla presente
 Costituzione.
+
+39
+
+131.231
+
+Costituzioni cantonali
+
 Art. 177
 1 La legislazione di applicazione richiesta dalla presente Costituzione
 Emanazione
@@ -2675,14 +2693,9 @@ Art. 178
 1 La legislazione di applicazione richiesta dal rinnovo delle autorità
 Rinnovo delle
 autorità cantonali
-dev’essere emanata entro due anni dall’entrata in vigore della presente
+dev’essere
+emanata entro due anni dall’entrata in vigore della presente
 e comunali
-
-39
-
-131.231
-
-Costituzioni cantonali
 
 Costituzione. Il rinnovo si svolgerà conformemente alla presente Costituzione:
 –
@@ -2709,7 +2722,7 @@ dei diritti politici, nel tenore dell’8 giugno 1997. Ogni distretto dispone
 di almeno due seggi.
 4 Il mandato dei giudici e dei giudici supplenti del Tribunale cantonale
 
-e del Tribunale amministrativo è prorogato fino al 31 dicembre 2007.16
+e del Tribunale amministrativo è prorogato fino al 31 dicembre 2007.20
 Art. 179
 1. ad art. 52 cpv. 5
 Disposizioni
@@ -2722,28 +2735,25 @@ siano trasposti in norme legali in applicazione dell’articolo 52 capoverso 5 d
 2. ad art. 64 cpv. 1
 L’assicurazione cantonale maternità deve entrare in vigore il più tardi
 tre anni dopo l’entrata in vigore della presente Costituzione.
-3. ad titolo VI
-La legislazione di applicazione del titolo VI Comuni e distretti dev’essere emanata entro due anni dall’entrata in vigore della presente Costituzione.
-3bis.17
-La legislazione di applicazione richiesta dall’articolo 129 dev’essere
-emanata il più tardi alla scadenza del termine che l’articolo 130 della
-legge federale del 17 giugno 2005 sul Tribunale federale prevede per
-l’adattamento delle disposizioni cantonali in materia civile e penale.
 
-16
-17
+20
 
 40
 
 Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005. Garanzia
 dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 5 593).
-Accettato nella votazione popolare del 21 ott. 2007, in vigore dal 21 ott. 2007. Garanzia
-dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 3 5165).
 
 131.231
 
 Vaud
 
+3. ad titolo VI
+La legislazione di applicazione del titolo VI Comuni e distretti dev’essere emanata entro due anni dall’entrata in vigore della presente Costituzione.
+3bis.21
+La legislazione di applicazione richiesta dall’articolo 129 dev’essere
+emanata il più tardi alla scadenza del termine che l’articolo 130 della
+legge federale del 17 giugno 2005 sul Tribunale federale prevede per
+l’adattamento delle disposizioni cantonali in materia civile e penale.
 4. ad art. 151 cpv. 2
 Un premio sarà assegnato ai Comuni che si aggregheranno nei dieci
 anni successivi alla promulgazione della legge.
@@ -2756,9 +2766,7 @@ numero dei distretti sarà di otto a dodici.
 6. ad art. 165
 Fintanto che la nuova legge sulle finanze non sarà entrata in vigore,
 rimangono applicabili i capoversi dal 2 al 4 dell’articolo 48 della Costituzione del 1° marzo 1885.
-7. ad art. 166
-Parallelamente alla creazione della Corte dei conti, devono essere adattati il mandato e le competenze del Controllo cantonale delle finanze
-(CCF).
+7.22 …
 8. ad art. 13 e 14 della Costituzione del 1° marzo 1885
 Lo statuto e i diritti delle borse pubbliche con obblighi in materia di
 culto della Chiesa evangelica riformata e della Chiesa cattolica nei Comuni di Echallens, Assens, Bottens, Bioley-Orjulaz, Etagnières, Poliez-le-Grand, Poliez-Pittet, Saint-Barthélémy, Villars-le-Terroir e
@@ -2767,6 +2775,21 @@ quanto prevedevano gli articoli 13 capoverso 5 e 14 della Costituzione
 del 1° marzo 1885, fintanto che non saranno modificati dalla legge.
 9. ad art. 81 della Costituzione del 1° marzo 1885
 Sono fatti salvi, sotto l’arbitrato del Consiglio di Stato, i diritti consuetudinari dei patriziati, fondati sull’articolo 81 della Costituzione del 1°
+
+21
+22
+
+Accettato nella votazione popolare del 21 ott. 2007, in vigore dal 21 ott. 2007. Garanzia
+dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 3 5165).
+Abrogato nella votazione popolare del 9 giu. 2013, con effetto dal 10 giu. 2013. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
+
+41
+
+131.231
+
+Costituzioni cantonali
+
 marzo 1885. Le persone toccate dall’abrogazione di tale articolo sono
 informate mediante pubblicazione ufficiale.
 Art. 180
@@ -2781,28 +2804,25 @@ lanciati prima dell’entrata in vigore della presente Costituzione.
 ne del 1° marzo 1885 e che sia stata lanciata prima dell’entrata in vigore della presente Costituzione sarà trasformata dal Gran Consiglio in
 progetto di revisione di quest’ultima.
 
-41
+42
 
 131.231
 
-Costituzioni cantonali
+Vaud
 
 Indice delle materie
 I numeri indicano gli art. e parti di art. della Costituzione
 Aggregazioni 151
-– consenso del corpo elettorale di
-ciascun Comune coinvolto 151
+– consenso del corpo elettorale di ciascun
+Comune coinvolto 151
 – di Comuni 151 ss
-– promozione delle aggregazioni di
-Comuni 151
-– proposta d’aggregazione 152, 153,
-154
+– promozione delle aggregazioni di Comuni
+151
+– proposta d’aggregazione 152, 153, 154
 – proposta
-– d’aggregazione da parte dello
-Stato 154
+– d’aggregazione da parte dello Stato 154
 – di un’agglomerazione 153
-– di una federazione di Comuni
-153
+– di una federazione di Comuni 153
 Amministrazione
 – amministrazione comunale 150
 – autonomia
@@ -2811,21 +2831,20 @@ Amministrazione
 – direzione dell' 117, 123
 – diritti dei deputati 101
 – incompatibilità 90, 143
-– organizzazione del Tribunale
-cantonale 132
+– organizzazione del Tribunale cantonale 132
 – servizi dell’ 98
 Amnistia
 – accordo dell' 109
 Arresto
-– garanzie in caso di privazione della
-libertà 30
+– garanzie in caso di privazione della libertà
+30
 – stato di 30
 Associazione
 – libertà di 22
 – partiti e 86
 – protezione di Lavaux 52a
-– sostegno per le attività d’interesse
-generale delle 70
+– sostegno per le attività d’interesse generale
+delle 70
 Autorità
 – autorità
 – cantonali 89 ss
@@ -2840,16 +2859,14 @@ Autorità
 – autorità
 – gran Consiglio di Stato 112 ss
 – Consiglio 91 ss
-
-42
-
 – Tribunali 126 ss
 – diritto di petizione 31
 – divieto dell’arbitrarietà 11
-– equilibrata rappresentanza d’ambo i
-sessi in seno alle 6
-– garanzie in caso di privazione della
-libertà 30
+
+– equilibrata rappresentanza d’ambo i sessi
+in seno alle 6
+– garanzie in caso di privazione della libertà
+30
 – informazione pubblica 87
 – naturalizzazione 69
 – protezione della buona fede 11
@@ -2879,32 +2896,27 @@ Cantone
 – Stati 5
 – la Confederazione 5
 – le regioni vicine 5
-– comunità religiose d’interesse
-pubblico 171
+– comunità religiose d’interesse pubblico 171
 – corpo elettorale 74
 – corpo elettorale comunale 142
 – di Vaud 1
-– direzione dell’amministrazione del
-123
+– direzione dell’amministrazione del 123
 – diritto
-– d’iniziativa accordato dal diritto
-federale 109
+– d’iniziativa accordato dal diritto federale 109
 – di referendum accordato dal diritto federale 109
 – distretti 158
 – doppio grado di giurisdizione 129
 – incompatibilità 90
-– dipendenti dell’amministrazione
+– dipendenti dell’amministrazione 90
+– quadri superiori dell’amministrazione
 90
-
-131.231
-
-Vaud
-
-– quadri superiori
-dell’amministrazione 90
 – iniziativa popolare 78
 – lingua ufficiale del 3
 – modifiche del territorio del 83
+
+43
+
+131.231
 – piani settoriali 104
 – protezione sociale 60
 – rappresentazione del 121
@@ -2913,8 +2925,7 @@ dell’amministrazione 90
 – obbligatorio 83
 – risanamento finanziario 165
 – stemma del 2
-– trattati intercantonali 78, 83, 84,
-103
+– trattati intercantonali 78, 83, 84, 103
 Chiesa (e) e comunità religiose 169
 – contributo alla
 – coesione sociale 169
@@ -2929,14 +2940,10 @@ Commissione (i)
 – di giovani 85
 – di nomina 131
 – composizione della 131
-– permanente per lo scambio
-d’informazioni relative agli
-affari federali 118
-– preavviso della 166
+– permanente per lo scambio d’informazioni relative agli affari federali
+118
 – Conferenza degli affari federali 118
-– designazione dei membri della
-Commissione per la nomina dei
-giudici 106
+– designazione dei membri della Commissione per la nomina dei giudici 106
 – diritti delle 101
 – diritto d’iniziativa 111
 Compito/i
@@ -2949,14 +2956,14 @@ Compito/i
 – del prefetto 159
 – delega di compiti 39, 70, 155
 – educativo 46
-– esercizio dei compiti decentralizzati dello Stato 158
+– esercizio dei compiti decentralizzati dello
+Stato 158
 – pubblico ministero 125a
-– riscossione di imposte per
-l’esecuzione dei loro 167
+– riscossione di imposte per l’esecuzione dei
+loro 167
 – servizio pubblico 39
 Comune (i) 137 ss
 – aggregazione di Comuni 151 ss
-
 – alloggio 67
 – ambiente naturale 52
 – assetto territoriale 55
@@ -2965,15 +2972,18 @@ Comune (i) 137 ss
 – per le famiglie 63a
 – prescolastica per i bambini 63
 – autonomia comunale 139
+
+44
+
+Costituzioni cantonali
+
 – bisogni ed interessi particolari dei
 – fanciulli 62
 – giovani 62
 – collaborazione
 – all’aiuto umanitario 71
-– alla cooperazione allo sviluppo
-71
-– promozione di un commercio
-equo 71
+– alla cooperazione allo sviluppo 71
+– promozione di un commercio equo 71
 – collaborazioni intercomunali 155 ss
 – agglomerazione 157
 – collaborazioni tra i 155
@@ -2993,8 +3003,7 @@ equo 71
 manifestazione 21
 riunione 21
 – energia 56
-– enti pubblici con personalità
-giuridica 137
+– enti pubblici con personalità giuridica 137
 – formazione civica 85
 – gioventù 62
 – imposte comunali 168
@@ -3016,15 +3025,8 @@ giuridica 137
 – perequazione intercomunale 167 ss
 – potere fiscale dei 168
 – pratica dello sport 54
-
-43
-
-131.231
-
-Costituzioni cantonali
-
-– prestazioni dei Comuni a Chiese di
-diritto pubblico 170
+– prestazioni dei Comuni a Chiese di diritto
+pubblico 170
 – principio di
 – accessibilità 40
 – adattamento 40
@@ -3033,12 +3035,14 @@ diritto pubblico 170
 – qualità 40
 – uguaglianza 40
 – promozione
-– dell’accesso alla proprietà
-dell’abitazione 67
-– dell’integrazione degli stranieri
-68
-– dell’esercizio dei diritti politici
-88
+
+131.231
+
+Vaud
+
+– dell’accesso alla proprietà dell’abitazione 67
+– dell’integrazione degli stranieri 68
+– dell’esercizio dei diritti politici 88
 – protezione
 – dal fumo passivo 65a
 – sociale 60
@@ -3047,7 +3051,8 @@ dell’abitazione 67
 – riscossione di
 – imposte per l’esecuzione compiti 167
 – tasse
-– d’incentivazione il cui prodotto è integralmente ridistribuito 167
+– d’incentivazione il cui prodotto è
+integralmente ridistribuito 167
 – e emolumenti per le prestazioni 167
 – risorse naturali 56
 – sanità pubblica 65
@@ -3060,10 +3065,8 @@ dell’abitazione 67
 – vita associativa 70
 Comunità religiose 169 ss
 – autonomia delle 172
-– comunità religiose d’interesse
-pubblico 171
-– contributo delle comunità religiose
-alla
+– comunità religiose d’interesse pubblico 171
+– contributo delle comunità religiose alla
 – coesione sociale 169
 – trasmissione di valori fondamentali 169
 – organizzazione delle 172
@@ -3075,92 +3078,87 @@ Confederazione
 Consiglio degli Stati
 – elezione dei deputati vodesi al 77
 Consiglio di Stato 112
-
-44
-
-– alta vigilanza del Gran Consiglio
-sul 107
-– attuazione del programma di
-legislatura 119
+– alta vigilanza del Gran Consiglio sul 107
+– attuazione del programma di legislatura
+119
 – bilancio di previsione 132
 – clausola generale di polizia 125
 – collegialità 116
-– competenze in materia legislativa
-120
+– competenze in materia legislativa 120
 – composizione del 113
 – conferenza degli affari federali 118
 – conti 122, 132
 – direzione
-– dell’amministrazione cantonale
-123
+– dell’amministrazione cantonale 123
 – dipartimentale 117
-– diritto d’iniziativa dei membri delle
-commissioni del 111
+– diritto d’iniziativa dei membri delle commissioni del 111
 – durata della carica del 113
-– elezione popolare dei membri del
-77
+– elezione popolare dei membri del 77
 – finanze 105
 – gestione 132
+
 – incompatibilità 90
 – modo di elezione 114
 – nomina del prefetto 159
 – ordine pubblico 124
 – presidenza del 115
-– progetto del bilancio di previsione
-122
+– progetto del bilancio di previsione 122
 – programma di legislatura 104, 119
 – provvedimenti
 – compensativi 163
 – fiscali 163
 – pubblico ministero 125a
 – relazioni esterne 121
-– seduta straordinaria del Gran
-Consiglio 95
+– seduta straordinaria del Gran Consiglio 95
+– seggi divenuti vacanti 113
 – sicurezza 124
 – situazioni straordinarie 125
 – trattati
 – intercantonali 103
 – internazionali 103
+– validità dell'iniziativa 80
+Controllo
+– delle finanze 166
 Corpo elettorale 74
 – aggregazione di Comuni 151
-– aggregazione proposta dallo Stato
-154
+– aggregazione proposta dallo Stato 154
 – diritti politici 142
 – diritto
 – d’iniziativa 147, 152
 – di referendum 147
 – elezione da parte del Corpo elettorale dei
-– deputati vodesi al Consiglio degli Stati 77
+– deputati vodesi al Consiglio degli Stati
+77
 – membri del
-– Consiglio di Stato 77, 93,
-114
+– Consiglio di Stato 77, 93, 114
 – Gran Consiglio 77
-
-131.231
-
-Vaud
-
 – elezione
 – dei membri del Municipio 149
 – del Sindaco 149
 – modifiche territoriali 160
 – referendum obbligatorio 83
-– revisione totale della Costituzione
-173
+– revisione totale della Costituzione 173
 – risanamento finanziario 165
+Corte
+– Costituzionale 80 136
+– dei conti 90 106 166
+– delle assicurazioni sociali del Tribunale
+cantonale 131
+– di diritto amministrativo e pubblico 131
 Costituente
-– revisione totale della Costituzione
-173
+– revisione totale della Costituzione 173
 Costituzione
-– assunzione dei compiti affidati loro
-dalla 39
+– assunzione dei compiti affidati loro dalla
+39
 – competenze
 – del Cantone 1
 – in materia legislativa 120
-– compiti attribuiti ai Comuni dalla
-138
-– Corte costituzionale 136 ss
+– compiti attribuiti ai Comuni dalla 138
 – disposizioni transitorie e finali 175
+
+45
+
+131.231
 – forma dell'iniziativa popolare 79
 – referendum obbligatorio 83
 – revisione
@@ -3169,7 +3167,6 @@ dalla 39
 – richiesta di revisione
 – parziale 78
 – della totale della 78
-– validità dell’iniziativa 80
 Dignità umana 9
 – alloggio di emergenza 33
 – minimo vitale 33
@@ -3179,29 +3176,22 @@ Disposizioni transitorie e finali 175
 Divisione dei poteri 89
 – organizzazione delle autorità 89
 Durata
-– comunità religiose d’interesse
-pubblico 171
-– deputati vodesi al Consiglio degli
-Stati 77
+– comunità religiose d’interesse pubblico 171
+– deputati vodesi al Consiglio degli Stati 77
 – durata
-– del mandato dei membri del
-Municipio 148
-– della carica Consiglio di Stato
-113
+– del mandato dei membri del Municipio
+148
+– della carica Consiglio di Stato 113
 – forma degli atti 110
 – naturalizzazione 69
-– presidente del Consiglio di Stato
-115
-– revisione totale della Costituzione
-173
+– presidente del Consiglio di Stato 115
+– revisione totale della Costituzione 173
 – scuola a tempo pieno 63a
 Eleggibilità
 – diritti politici 75, 142
-
 Elezioni 77 ss
 – aggregazione di Comuni 151
-– calcolo della maggioranza assoluta
-nelle 76
+– calcolo della maggioranza assoluta nelle 76
 – circondari elettorali 93
 – dei giudici 131
 – diritti politici 75, 142
@@ -3211,34 +3201,43 @@ nelle 76
 – Municipio 149
 – elezioni da parte del Gran Consiglio 106
 – esercizio dei diritti politici 76
-– modo di elezione del Consiglio di
-Stato 114
+– modo di elezione del Consiglio di Stato
+114
 – referendum facoltativo 84
-– revisione totale della Costituzione
-173
+– revisione totale della Costituzione 173
 Espropriazione
 – garanzia della proprietà 25
 – piena indennità in caso di 25
+Finanze
+– controllo 166
+– gestione 163
+– pianificazione 105
+– vigilanza 166
 Giudice/i
 – composizione del Tribunale cantonale 131
-– elezione da parte del Gran Consiglio dei 106
-– garanzie in caso di privazione della
-libertà 30
+
+46
+
+Costituzioni cantonali
+
+– elezione da parte del Gran Consiglio dei
+106
+– garanzie in caso di privazione della libertà
+30
 – imparzialità dei 126
 – indipendenza dei 126
 Garanzia
 – del territorio comunale 137
 – della proprietà 25
 – dell'esistenza comunale 137
-– in caso di privazione della libertà
-30
+– in caso di privazione della libertà 30
 – nei procedimenti giudiziari 28
 – penali 29
 – procedurali generali 27
 Gran Consiglio 91 ss
-– alta vigilanza sul Tribunale cantonale da parte del 135
-– bilancio di previsione del Tribunale
-cantonale 132
+– alta vigilanza sul Tribunale cantonale da
+parte del 135
+– bilancio di previsione del Tribunale cantonale 132
 – celerità 128
 – clausola generale di polizia 125
 – competenze
@@ -3246,18 +3245,10 @@ cantonale 132
 – in materia legislativa 120
 – composizione del 92 ss
 – elezione dei
-– Giudici del Tribunale cantonale
-131
-– membri della Corte dei conti
-166
-– elezione, da parte del corpo elettorale, dei membri del 77, 114
-
-45
-
-131.231
-
-Costituzioni cantonali
-
+– Giudici del Tribunale cantonale 131
+– membri della Corte dei conti 166
+– elezione, da parte del corpo elettorale, dei
+membri del 77, 114
 – incompatibilità 94
 – iniziativa popolare 78, 81, 82
 – mediatore amministrativo 43
@@ -3272,53 +3263,55 @@ Costituzioni cantonali
 – totale della Costituzione 173
 – situazioni straordinarie 125
 – statuto dei membri del 94 ss
-– validità delle iniziative 80
 Imposta (e)
 – autonomia comunale nella
-– destinazione delle imposte comunali 139
-– determinazione delle imposte
-comunali 139
+– destinazione delle imposte comunali
+139
+– determinazione delle imposte comunali
+139
 – riscossione delle imposte comunali 139
 – capacità contributiva
-– imposte comunali e perequazione
-intercomunale 168
+– imposte comunali e perequazione intercomunale 168
 – risanamento finanziario 165
 – riscossione
 – cantonale di 167
 – comunale di 167
+
+131.231
+
+Vaud
+
 Indennità
 – espropriazione della proprietà 25
 – restrizioni della proprietà 25
 Iniziativa
-– Consiglio di Stato 120
+– Consiglio di Stato 80 120
 – contenuto dei diritti politici 75
 – diritti politici 142
 – diritto d’iniziativa
-– dei gruppi del Gran Consiglio
-111
+– dei gruppi del Gran Consiglio 111
 – membri del Gran Consiglio 111
 – del Consiglio di Stato 111
-– delle commissioni del Gran
-Consiglio 111
+– delle commissioni del Gran Consiglio
+111
 – diritto
-– d’iniziativa del corpo elettorale
-147
-– di referendum facoltativo esercitato dal Gran Consiglio in
-virtù del diritto federale 84
-– esercizio da parte del Gran Consiglio dei diritti d’iniziativa che il
-diritto federale accorda ai Cantoni
-109
+– d’iniziativa del corpo elettorale 147
+– di referendum facoltativo esercitato dal
+Gran Consiglio in virtù del diritto federale 84
+– esercizio da parte del Gran Consiglio dei
+diritti d’iniziativa che il diritto federale
+accorda ai Cantoni 109
 – iniziativa
 – individuale 39
 – privata 67
 – iniziativa popolare 78 ss
-
-46
-
-– forma dell' 79
-– procedura dell' 81
-– termine di trattazione dell' 82
-– validità dell' 80
+– costatazione di nullità 80
+– dichiarazione di validità 80
+– forma 79
+– procedura 81
+– raccolta delle firme 80
+– termine di trattazione 82
+– validità 80
 – revisione
 – parziale della Costituzione 174
 – totale della Costituzione 173
@@ -3332,8 +3325,7 @@ Interesse generale
 – attività d’ 70
 Libertà
 – d’informazione 17
-– dei mezzi di comunicazione sociale
-20
+– dei mezzi di comunicazione sociale 20
 – dell’arte 18
 – della scienza 19
 – di associazione 22
@@ -3344,22 +3336,21 @@ Libertà
 – di movimento 12
 – di opinione 17
 – di riunione 21
-– di scegliere un’altra forma di
-convivenza che il matrimonio 14
+– di scegliere un’altra forma di convivenza
+che il matrimonio 14
+
 – di scelta dell’insegnamento 36
 – diritto alla libertà personale 12
 – economica 26, 58
-– garanzie in caso di privazione della
-30
+– garanzie in caso di privazione della 30
 – politica 32
 – protezione statale della 6
-– repubblica democratica fondata
-sulla 1
+– repubblica democratica fondata sulla 1
 – sindacale 23
 – stemma del Cantone di Vaud 2
 Lingua
-– garanzie in caso di privazione della
-libertà 30
+– garanzie in caso di privazione della libertà
+30
 – garanzie penali 29
 – ufficiale 3
 – uguaglianza dinanzi alla legge 10
@@ -3370,13 +3361,7 @@ Maggioritario
 – di Stato 114
 – Municipio 149
 – esercizio dei diritti politici 76
-– sistema maggioritario 76, 114, 144,
-149
-
-131.231
-
-Vaud
-
+– sistema maggioritario 76, 114, 144, 149
 Municipio 148 ss
 – aggregazione di Comuni 151
 – autorità esecutiva del Comune 141
@@ -3391,12 +3376,11 @@ Municipio 148 ss
 – revoca dei membri del 149
 – sindaco 149
 Nomine
-– elezione su preavviso di una
-commissione di nomina 131
+– elezione su preavviso di una commissione
+di nomina 131
 – membri della
-– Commissione per la nomina dei
-giudici 106, 131
-– Corte dei conti 166
+– Commissione per la nomina dei giudici
+106, 131
 – nomina del prefetto 159
 Ordine pubblico
 – autonomia comunale 139
@@ -3412,6 +3396,11 @@ Ordine pubblico
 – manifestazione 21
 – riunione 21
 – sicurezza 44
+
+47
+
+131.231
+
 Organizzazione/i
 – aiuto umanitario 71
 – assistenza parascolastica 63a
@@ -3424,24 +3413,18 @@ Organizzazione/i
 – Pubblico ministero 125a
 – Tribunale cantonale 132
 – delle
-– Collaborazioni intercomunali
-155 ss
+– Collaborazioni intercomunali 155 ss
 – Chiese riconosciute 172
-– comunità religiose riconosciute
-172
-– organizzazione politica dei Comuni
-141
+– comunità religiose riconosciute 172
+– organizzazione politica dei Comuni 141
 Pace
 – attività dello Stato 6
 – del lavoro 23
-
 – pace confessionale 172
 – politica di 71
 Partiti
 – partiti e associazioni 86
 Periodo
-– dei membri della Corte dei conti
-166
 – periodo fiscale 167
 Perequazione finanziaria 168
 Petizione
@@ -3456,8 +3439,7 @@ Progetti
 – controprogetto 81, 82
 – forma dell’iniziativa popolare 79
 – preparazione del progetto di bilancio 122
-– presentazione al Gran Consiglio dei
-120
+– presentazione al Gran Consiglio dei 120
 – progetto di nuova Costituzione 173
 – progetto elaborato 79
 – pubblicazione dei 87
@@ -3474,6 +3456,11 @@ Proprietà
 – promozione dell’accesso alla 67
 Pubblicità
 – delle sedute del Gran Consiglio 96
+
+48
+
+Costituzioni cantonali
+
 Referendum
 – contenuto dei diritti politici 75
 – diritti politici 142
@@ -3483,19 +3470,13 @@ Referendum
 – facoltativo 78, 84
 – obbligatorio 78
 – popolare 83 ss
+– termine di 84
 Responsabilità
 – assunzione della 8
 – dei Cantoni 39 ss
 – dei Comuni 73 ss
 – dello Stato 39 ss, 73 ss
 – fondamento del Cantone di Vaud 1
-
-47
-
-131.231
-
-Costituzioni cantonali
-
 – individuale 8, 39, 67
 Revisione della Costituzione 173 ss
 – revisione
@@ -3510,8 +3491,8 @@ Scuola (e)
 – istruzione di base 46
 – ricerca 48
 Sesso
-– nessuno dev’essere discriminato a
-causa del 10
+– nessuno dev’essere discriminato a causa
+del 10
 – uguaglianza 10
 Sistema
 – alloggio 67
@@ -3537,10 +3518,14 @@ Stato
 – alloggio 67
 – approvazione dei conti dello 105
 – assetto territoriale 55
+
+131.231
+
+Vaud
+
 – assicurazione maternità 64
 – associazioni 86
-– bilancio di funzionamento dello
-164
+– bilancio di funzionamento dello 164
 – borse di studio 51
 – chiese di diritto pubblico 170
 – collaborazioni intercomunali 155
@@ -3549,17 +3534,13 @@ Stato
 – affidati ai Comuni dallo 138
 – dello 39 ss
 – comunicazioni 57
-– comunità religiose d’interesse
-pubblico 171
+– comunità religiose d’interesse pubblico 171
 – congedo parentale 64
 – cooperazione allo sviluppo 71
-
-48
-
 – creazione artistica 53
 – cultura 53
-– dimensione spirituale dell’essere
-umano 169
+– dimensione spirituale dell’essere umano
+169
 – diritto è fondamento
 – dell’attività dello 7
 – limite dell’attività dello 7
@@ -3600,8 +3581,9 @@ umano 169
 – organizzazione
 – dell'insegnamento pubblico 45
 – secondario superiore 47
-– di una formazione professionale
-iniziale 47
+
+– di una formazione professionale iniziale
+47
 – partecipazione dello 108, 162
 – partiti 86
 – patrimonio
@@ -3615,11 +3597,6 @@ iniziale 47
 – dal fumo passivo 65a
 – sociale 60
 – questioni prospettiche 72
-
-131.231
-
-Vaud
-
 – relazioni esterne 5
 – responsabilità dello 39 ss 73
 – ricerca 48
@@ -3638,25 +3615,21 @@ Vaud
 Stemma
 – del Cantone 2
 Territorio
-– aggregazione proposta dallo Stato
-154
+– aggregazione proposta dallo Stato 154
 – assetto territoriale 55
 – autonomia comunale 139
 – del Cantone 158
 – diritto d’iniziativa e procedura 152
 – distretti 158
-– esistenza del territorio cantonale
-137
+– esistenza del territorio cantonale 137
 – modifiche del 83
 – referendum obbligatorio 83
 Tribunale (i) 126 ss
-– alta vigilanza sulla gestione del
-Tribunale cantonale 107
-– Corte costituzionale 136 ss
-– divieto dei tribunali d’eccezione
-127
-– elezione dei giudici del Tribunale
-cantonale 106
+– alta vigilanza sulla gestione del Tribunale
+cantonale 107
+– Corte costituzionale 136
+– divieto dei tribunali d’eccezione 127
+– elezione dei giudici del Tribunale cantonale 106
 – garanzie nei procedimenti giudiziari 28
 – imparzialità dei 126
 – indipendenza dei 126
@@ -3665,21 +3638,30 @@ cantonale 106
 Uguaglianza
 – dinanzi alla legge 10
 – principi di 40
+
+49
+
+131.231
+
 Vigilanza
 – alta vigilanza
 – sul Tribunale cantonale 135
-– sull’attività del Consiglio di
-Stato 107
-– sulla gestione del Tribunale
-cantonale 107
+– sull’attività del Consiglio di Stato 107
+– sulla gestione del Tribunale cantonale
+107
+– delle finanze 166
 – dello Stato sui Comuni 140
 Votazioni
 – aggregazione di Comuni 151
-
 – diritti politici 142
 – diritti politici
 – contenuto dei 75
 – esercizio dei 76
+
+50
+
+Costituzioni cantonali
+
 Voto
 – diritti politici
 – contenuto dei 75
@@ -3687,11 +3669,3 @@ Voto
 – iniziativa popolare 81
 – referendum obbligatorio 83
 – risanamento finanziario 165
-
-49
-
-131.231
-
-Costituzioni cantonali
-
-50
