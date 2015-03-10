@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "440.6"
 title: "Gesetz über den Beitritt zur interkantonalen Kulturlastenvereinbarung"
 lang: "de"
-version: "2012-10-24"
-source: "https://www.lexfind.ch/tolv/133122/de"
+version: "2015-03-11"
+source: "https://www.lexfind.ch/tolv/133125/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23717"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ eine professionelle künstlerische Nutzung bestimmt ist.
 – Im Stammhaus treten regelmässig ein eigenes professionelles
 Ensemble oder international anerkannte ausländische Ensembles
 auf.
-1. 4. 13 - 80
+1. 7. 15 - 89
 
 1
 
@@ -131,7 +131,7 @@ die Kultureinrichtung der vorangegangenen zehn Jahre. Die Abschreibung und Verzi
 jeweils ab einer neuen Abgeltungsperiode anzurechnen.
 6 Die Standortkantone haben über die anzurechnenden Investitionen und ihre Abschreibung anhand einer Anlagebuchhaltung Aufschluss
 zu geben.
-1. 4. 13 - 80
+1. 7. 15 - 89
 
 3
 
@@ -214,7 +214,7 @@ Kultur- und Kongresszentrum Luzern (KKL)
 Luzerner Theater
 Luzerner Sinfonieorchester
 
-1. 4. 13 - 80
+1. 7. 15 - 89
 
 5
 
@@ -233,16 +233,9 @@ Abgeltungen zu leisten.
 Anhang 34
 Zusatzprotokoll der Kantone Zürich und Aargau
 Die Kantone Zürich und Aargau erklären zu Art. 11 Folgendes:
-1 Der Kanton Aargau tritt der Vereinbarung als zahlungspflichtiger
-Kanton bei. Aufgrund des vielfältigen Kulturangebots des Kantons
-Aargau, das auch von Zürcher Besuchenden in Ergänzung zu ihrem
-überregionalen Kulturangebot genutzt wird, reduziert sich die errechnete Abgeltung um 10%.
-2 Im Falle einer Übertragung der Schlossdomäne Wildegg vom Bund
-an den Kanton Aargau wird eine weitere Reduktion der errechneten
-Abgeltung im Umfang der anrechenbaren Kosten, jedoch maximal 5%
-gewährt. Die anrechenbaren Kosten werden nach den Grundsätzen
-der Vereinbarung (Art. 9–11) berechnet.
-3 Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten
+1 Aufgrund des vielfältigen Kulturangebots des Kantons Aargau,
+das auch von Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird, reduziert sich die errechnete Aargauer Abgeltung um 12%.
+2 Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten
 Reduktion neu verhandelt.
 
 6
@@ -254,23 +247,20 @@ Interkantonale Kulturlastenvereinbarung
 Anhang 45
 Zusatzprotokoll der Kantone Zürich und Uri
 Die Kantone Zürich und Uri erklären zu Art. 11 Folgendes:
-1 Der Kanton Uri tritt der Vereinbarung als zahlungspflichtiger Kanton bei. Aufgrund seines eigenen überregional bedeutenden Angebots
-im Theater(uri) reduziert sich die für das Schauspielhaus Zürich errechnete Urner Abgeltung um 15% auf 85%.
-2 Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten
+1 Aufgrund des überregional bedeutenden Angebots im Theater(uri)
+reduziert sich die für das Schauspielhaus Zürich errechnete Urner Abgeltung um 15% auf 85%.
+2 Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten
 Reduktion neu verhandelt.
-3 Die Kantone Zürich und Uri vereinbaren weiter, dass sich Uri in
-der ersten Abgeltungsperiode an den Zürcher Kulturinstitutionen mit
-maximal Fr. 85 000 pro Jahr zu beteiligen hat.
 
 Anhang 56
 Zusatzprotokoll der Kantone Zürich und Schwyz
 Die Kantone Zürich und Schwyz erklären zu Art. 11 Folgendes:
 1 Aufgrund des Kulturangebots des Kantons Schwyz, das auch von
 Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird, reduziert sich die errechnete Abgeltung um 7,3%.
-2 Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten
+2 Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten
 Reduktion neu verhandelt.
 
-1. 4. 13 - 80
+1. 7. 15 - 89
 
 7
 
@@ -293,9 +283,9 @@ weiter und erhöht innert dreier Jahre ihre Subventionen im entsprechenden Umfan
 OS 64, 714.
 ABl 2004, 595.
 3 LS 615.
-4 Eingefügt durch RRB vom 25. Februar 2009 (OS 66, 982).
-5 Eingefügt durch RRB vom 27. Mai 2009 (OS 66, 983).
-6 Eingefügt durch RRB vom 24. Oktober 2012 (OS 68, 61).
+4 Fassung gemäss RRB vom 11. März 2015 (OS 70, 102).
+5 Fassung gemäss RRB vom 11. März 2015 (OS 70, 103).
+6 Fassung gemäss RRB vom 11. März 2015 (OS 70, 104).
 2
 
 8
