@@ -4,2244 +4,1630 @@ sr: "131.224.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1_1021_965_841_fga"
 title: "Constitution du canton d'Appenzell (Rh.-Ext.), du 30 avril 1995"
 lang: "fr"
-version: "2011-09-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1_1021_965_841_fga/20110929/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1_1021_965_841_fga-20110929-fr-pdf-a.pdf"
-format: "pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1_1021_965_841_fga/20150311/fr/xml/fedlex-data-admin-ch-eli-cc-1996-1_1021_965_841_fga-20150311-fr-xml-4.xml"
+format: "akn"
 ---
 
 131.224.1
 
-Traduction1
+Traduction[^1]
 
-Constitution
-du canton d’Appenzell Rhodes-Extérieures
-du 30 avril 1995 (Etat le 29 septembre 2011)
+Constitution <br>du canton d’Appenzell Rhodes-Extérieures
 
-Nous, femmes et hommes d’Appenzell Rhodes-Extérieures, voulons respecter dans
-la foi la création dans sa diversité.
-Nous voulons, par-delà les frontières, contribuer à l’aménagement d’une collectivité
-vivant dans la liberté, la paix et la justice.
-Conscients du lien indissoluble entre le bien de la communauté et celui de l’individu,
-nous nous donnons la constitution suivante:
+du 30 avril 1995 (État le 11 mars 2015)[^2]
 
-1.
+Nous, femmes et hommes d’Appenzell Rhodes-Extérieures, voulons respecter dans la foi la création dans sa diversité.
 
-Principes
+Nous voulons, par-delà les frontières, contribuer à l’aménagement d’une collectivité vivant dans la liberté, la paix et la justice.
 
-Art. 1
+Conscients du lien indissoluble entre le bien de la communauté et celui de l’individu, nous nous donnons la constitution suivante:
 
-Le canton d’Appenzell Rhodes-Extérieures
+# 1. Principes
 
-1 Le canton d’Appenzell Rhodes-Extérieures est un Etat de droit libéral, démocrati-
+###### Art. 1 Le canton d’Appenzell Rhodes-Extérieures
 
-que et social.
-2 En tant que canton souverain, il fait partie intégrante de la Confédération suisse et
+<sup>1</sup> Le canton d’Appenzell Rhodes-Extérieures est un État de droit libéral, démocratique et social.
 
-coopère avec la Confédération, les autres cantons et les pays limitrophes.
-3 II participe activement au processus de décision au niveau fédéral.
+<sup>2</sup> En tant que canton souverain, il fait partie intégrante de la Confédération suisse et coopère avec la Confédération, les autres cantons et les pays limitrophes.
 
-Art. 2
+<sup>3</sup> II participe activement au processus de décision au niveau fédéral.
 
-Territoire cantonal
+###### Art. 2 Territoire cantonal
 
-Le canton d’Appenzell Rhodes-Extérieures se compose des communes d’Urnäsch,
-de Herisau, Schwellbrunn, Hundwil, Stein, Schönengrund, Waldstatt, Teufen, Bühler, Gais, Speicher, Trogen, Rehetobel, Wald, Grub, Heiden, Wolfhalden, Lutzenberg, Walzenhausen et Reute.
-Art. 3
+Le canton d’Appenzell Rhodes-Extérieures se compose des communes d’Urnäsch, de Herisau, Schwellbrunn, Hundwil, Stein, Schönengrund, Waldstatt, Teufen, Bühler, Gais, Speicher, Trogen, Rehetobel, Wald, Grub, Heiden, Wolfhalden, Lutzenberg, Walzenhausen et Reute.
 
-Droit de cité
+###### Art. 3 Droit de cité
 
-1 Le droit de cité communal fonde le droit de cité cantonal.
-2 La loi règle l’acquisition et la perte des droits de cité cantonal et communal.
+<sup>1</sup> Le droit de cité communal fonde le droit de cité cantonal.
 
-Acceptée par la landsgemeinde du 30 avril 1995. Garantie de l’Ass. féd. du 13 juin 2002
-(FF 1996 IV 884, I 965).
-1
-Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent
-recueil.
+<sup>2</sup> La loi règle l’acquisition et la perte des droits de cité cantonal et communal.
 
-1
+# 2. Droits fondamentaux
 
-131.224.1
-
-Constitutions cantonales
-
-2.
-
-Droits fondamentaux
-
-Art. 4
-
-Dignité humaine
+###### Art. 4 Dignité humaine
 
 La dignité humaine doit être respectée et protégée.
-Art. 5
 
-Egalité de droit, interdiction de discriminer
+###### Art. 5 Égalité de droit, interdiction de discriminer
 
-1 Tous les hommes sont égaux devant la loi.
-2 Nul ne doit être discriminé, notamment en raison de son sexe, de son âge, de sa
+<sup>1</sup> Tous les hommes sont égaux devant la loi.
 
-race, de la couleur de sa peau, de sa langue, de son origine, de ses convictions politiques, religieuses ou philosophiques, de son mode de vie ou de ses capacités physiques ou psychiques.
-Art. 6
+<sup>2</sup> Nul ne doit être discriminé, notamment en raison de son sexe, de son âge, de sa race, de la couleur de sa peau, de sa langue, de son origine, de ses convictions politiques, religieuses ou philosophiques, de son mode de vie ou de ses capacités physiques ou psychiques.
 
-Egalité entre hommes et femmes
+###### Art. 6 Égalité entre hommes et femmes
 
-1 Hommes et femmes sont égaux en droit.
-2 Ils ont droit à la même formation, à un salaire égal pour un travail de valeur égale
+<sup>1</sup> Hommes et femmes sont égaux en droit.
 
-ainsi qu’au même accès à la fonction publique.
-3 Le canton et les communes encouragent la réalisation de l’égalité de fait.
-4 Ils s’emploient à ce que les tâches publiques soient accomplies aussi bien par des
+<sup>2</sup> Ils ont droit à la même formation, à un salaire égal pour un travail de valeur égale ainsi qu’au même accès à la fonction publique.
 
-femmes que par des hommes.
-Art. 7
+<sup>3</sup> Le canton et les communes encouragent la réalisation de l’égalité de fait.
 
-Liberté de conscience et de croyance
+<sup>4</sup> Ils s’emploient à ce que les tâches publiques soient accomplies aussi bien par des femmes que par des hommes.
 
-1 La liberté de conscience et de croyance de même que son exercice sont garantis.
-2 Nul ne peut être contraint à accomplir un acte religieux ou à professer des convictions.
+###### Art. 7 Liberté de conscience et de croyance
 
-Art. 8
+<sup>1</sup> La liberté de conscience et de croyance de même que son exercice sont garantis.
 
-Interdiction de l’arbitraire et bonne foi; interdiction de la rétroactivité
+<sup>2</sup> Nul ne peut être contraint à accomplir un acte religieux ou à professer des convictions.
 
-1 La protection contre toute mesure arbitraire des pouvoirs publics et la protection de
+###### Art. 8 Interdiction de l’arbitraire et bonne foi; interdiction de la rétroactivité
 
-la bonne foi sont garanties.
-2 Les actes législatifs rétroactifs sont interdits.
+<sup>1</sup> La protection contre toute mesure arbitraire des pouvoirs publics et la protection de la bonne foi sont garanties.
 
-Art. 9
+<sup>2</sup> Les actes législatifs rétroactifs sont interdits.
 
-Liberté personnelle
+###### Art. 9 Liberté personnelle
 
-1 La liberté personnelle est garantie.
-2 La torture ainsi que les peines et les traitements inhumains ou dégradants sont
+<sup>1</sup> La liberté personnelle est garantie.
 
-interdits.
-3 Toute personne a droit au respect de sa vie privée, de son domicile, de sa corres-
+<sup>2</sup> La torture ainsi que les peines et les traitements inhumains ou dégradants sont interdits.
 
-pondance et des relations qu’elle établit au moyen des télécommunications.
+<sup>3</sup> Toute personne a droit au respect de sa vie privée, de son domicile, de sa correspondance et des relations qu’elle établit au moyen des télécommunications.
 
-2
+###### Art. 10 Mariage et autres formes de vie en commun
 
-Appenzell Rhodes-Extérieures
+<sup>1</sup> Le droit au mariage et à la vie familiale est protégé.
 
-Art. 10
+<sup>2</sup> La liberté de choisir une autre forme de vie en commun est garantie.
 
-131.224.1
-
-Mariage et autres formes de vie en commun
-
-1 Le droit au mariage et à la vie familiale est protégé.
-2 La liberté de choisir une autre forme de vie en commun est garantie.
-
-Art. 11
-
-Liberté d’établissement
+###### Art. 11 Liberté d’établissement
 
 La liberté d’établissement est garantie.
-Art. 12
 
-Liberté d’opinion et d’information
+###### Art. 12 Liberté d’opinion et d’information
 
-1 Toute personne peut librement former son opinion, l’exprimer sans contrainte et la
+<sup>1</sup> Toute personne peut librement former son opinion, l’exprimer sans contrainte et la diffuser par la parole, l’écriture et l’image ou de toute autre manière.
 
-diffuser par la parole, l’écriture et l’image ou de toute autre manière.
-2 Les pouvoirs publics ne peuvent exercer aucun contrôle sur l’expression d’opinions
+<sup>2</sup> Les pouvoirs publics ne peuvent exercer aucun contrôle sur l’expression d’opinions pour en influencer la teneur.
 
-pour en influencer la teneur.
-3 Toute personne fournissant la preuve d’un intérêt légitime a le droit, dans les limi-
+<sup>3</sup> Toute personne fournissant la preuve d’un intérêt légitime a le droit, dans les limites de la loi, de consulter les documents officiels, pour autant qu’aucun intérêt public ou privé prépondérant ne s’y oppose.
 
-tes de la loi, de consulter les documents officiels, pour autant qu’aucun intérêt public
-ou privé prépondérant ne s’y oppose.
-Art. 13
+###### Art. 13 Liberté de la science et droit d’enseigner
 
-Liberté de la science et droit d’enseigner
+<sup>1</sup> La liberté de la recherche et de la doctrine ainsi que le droit d’enseigner sont garantis.
 
-1 La liberté de la recherche et de la doctrine ainsi que le droit d’enseigner sont garan-
+<sup>2</sup> Toute personne qui exerce une activité scientifique a le devoir d’assumer ses responsabilités face à la vie humaine, animale et végétale et face aux éléments naturels qui sont nécessaires à celle-ci.
 
-tis.
-2 Toute personne qui exerce une activité scientifique a le devoir d’assumer ses res-
-
-ponsabilités face à la vie humaine, animale et végétale et face aux éléments naturels
-qui sont nécessaires à celle-ci.
-Art. 14
-
-Liberté de l’art
+###### Art. 14 Liberté de l’art
 
 La liberté de l’expression artistique est garantie.
-Art. 15
 
-Protection des données
+###### Art. 15 Protection des données
 
-1 Toute personne a droit à ce que ses données personnelles soient protégées.
-2 Toute personne peut obtenir des renseignements sur les données qui la concernent
+<sup>1</sup> Toute personne a droit à ce que ses données personnelles soient protégées.
 
-et peut exiger la rectification de celles qui sont inexactes.
-Art. 16
+<sup>2</sup> Toute personne peut obtenir des renseignements sur les données qui la concernent et peut exiger la rectification de celles qui sont inexactes.
 
-Droit de pétition
+###### Art. 16 Droit de pétition
 
-1 Toute personne a le droit d’adresser une pétition aux autorités et de récolter des
+<sup>1</sup> Toute personne a le droit d’adresser une pétition aux autorités et de récolter des signatures à cet effet. Elle ne doit pas encourir de préjudice de ce fait.
 
-signatures à cet effet. Elle ne doit pas encourir de préjudice de ce fait.
-2 Les autorités ont l’obligation d’examiner les pétitions quant au fond et d’y répondre
+<sup>2</sup> Les autorités ont l’obligation d’examiner les pétitions quant au fond et d’y répondre le plus vite possible.
 
-le plus vite possible.
+###### Art. 17 Liberté d’association et de réunion
 
-3
+<sup>1</sup> La liberté d’association et la liberté de réunion sont garanties.
 
-131.224.1
-Art. 17
+<sup>2</sup> La loi ou un règlement communal peut soumettre à autorisation les manifestations se déroulant sur le domaine public. Les manifestations sont autorisées si un déroulement ordonné paraît assuré et que l’atteinte portée aux intérêts des tiers semble supportable.
 
-Constitutions cantonales
+###### Art. 18 Garantie de la propriété
 
-Liberté d’association et de réunion
+<sup>1</sup> La propriété est garantie.
 
-1 La liberté d’association et la liberté de réunion sont garanties.
-2 La loi ou un règlement communal peut soumettre à autorisation les manifestations
+<sup>2</sup> Une pleine indemnité est accordée en cas d’expropriation ou de restriction de la propriété équivalant à une expropriation.
 
-se déroulant sur le domaine public. Les manifestations sont autorisées si un déroulement ordonné paraît assuré et que l’atteinte portée aux intérêts des tiers semble
-supportable.
-Art. 18
+###### Art. 19 Liberté économique; liberté du commerce et de l’industrie
 
-Garantie de la propriété
+Le libre choix de la profession et la libre activité économique ainsi que les droits d’association professionnelle et de groupement syndical sont garantis.
 
-1 La propriété est garantie.
-2 Une pleine indemnité est accordée en cas d’expropriation ou de restriction de la
+###### Art. 20 Garanties de procédure <br>a. Garanties juridiques
 
-propriété équivalant à une expropriation.
-Art. 19
+<sup>1</sup> Toute personne a droit à ce que sa cause soit entendue par des juges indépendants, impartiaux et établis par la loi.
 
-Liberté économique; liberté du commerce et de l’industrie
+<sup>2</sup> Les personnes dépourvues des ressources nécessaires ont droit à l’assistance judiciaire gratuite.
 
-Le libre choix de la profession et la libre activité économique ainsi que les droits
-d’association professionnelle et de groupement syndical sont garantis.
-Art. 20
+<sup>3</sup> Toute personne est présumée innocente tant qu’elle n’a pas été condamnée par un jugement entré en force de chose jugée. Le doute profite au prévenu.
 
-Garanties de procédure
-a. Garanties juridiques
+<sup>4</sup> Les parties ont dans toute procédure le droit d’être entendues et d’obtenir dans un délai raisonnable une décision motivée; les voies de recours doivent leur être indiquées.
 
-1 Toute personne a droit à ce que sa cause soit entendue par des juges indépendants,
+###### Art. 21 b. Garanties en cas de privation de liberté
 
-impartiaux et établis par la loi.
-2 Les personnes dépourvues des ressources nécessaires ont droit à l’assistance judi-
+<sup>1</sup> Nul ne peut être privé de sa liberté si ce n’est dans les cas et selon les formes prévus par la loi.
 
-ciaire gratuite.
-3 Toute personne est présumée innocente tant qu’elle n’a pas été condamnée par un
+<sup>2</sup> Toute personne privée de liberté doit être informée dans une langue qu’elle comprend des raisons de cette mesure et des droits qui sont les siens. Elle a le droit de faire informer ses proches parents.
 
-jugement entré en force de chose jugée. Le doute profite au prévenu.
-4 Les parties ont dans toute procédure le droit d’être entendues et d’obtenir dans un
+<sup>3</sup> Toute personne détenue et soupçonnée d’un délit doit être traduite dans les plus brefs délais devant une autorité judiciaire.
 
-délai raisonnable une décision motivée; les voies de recours doivent leur être indiquées.
-Art. 21
+<sup>4</sup> Toute personne privée de liberté a le droit d’être assistée par un conseil juridique et de faire contrôler la légalité de la privation de liberté par un tribunal selon une procédure simple et rapide.
 
-b. Garanties en cas de privation de liberté
+<sup>5</sup> Si la privation de liberté est injustifiée, les pouvoirs publics doivent à la personne qui en a été victime la réparation du préjudice subi et éventuellement du tort moral.
 
-1 Nul ne peut être privé de sa liberté si ce n’est dans les cas et selon les formes pré-
+<sup>6</sup> La libre communication avec le conseil juridique ne peut être limitée qu’en cas de risque d’abus et uniquement dans la mesure où la loi l’autorise.
 
-vus par la loi.
-2 Toute personne privée de liberté doit être informée dans une langue qu’elle com-
+###### Art. 22 Champ d’application des droits fondamentaux
 
-prend des raisons de cette mesure et des droits qui sont les siens. Elle a le droit de
-faire informer ses proches parents.
-3 Toute personne détenue et soupçonnée d’un délit doit être traduite dans les plus
+<sup>1</sup> Les droits fondamentaux doivent être réalisés dans l’ensemble de l’ordre juridique.
 
-brefs délais devant une autorité judiciaire.
-4 Toute personne privée de liberté a le droit d’être assistée par un conseil juridique et
+<sup>2</sup> Les étrangers jouissent aussi des droits fondamentaux à moins que le droit fédéral n’en dispose autrement.
 
-de faire contrôler la légalité de la privation de liberté par un tribunal selon une procédure simple et rapide.
+<sup>3</sup> Les mineurs capables de discernement peuvent faire valoir eux-mêmes les droits fondamentaux se rapportant à leur personnalité.
 
-4
+###### Art. 23 Restriction des droits fondamentaux
 
-Appenzell Rhodes-Extérieures
+<sup>1</sup> Quiconque use de ses droits fondamentaux doit respecter ceux d’autrui.
 
-131.224.1
+<sup>2</sup>
 
-5 Si la privation de liberté est injustifiée, les pouvoirs publics doivent à la personne
+Un droit fondamental ne peut être restreint que si:
 
-qui en a été victime la réparation du préjudice subi et éventuellement du tort moral.
-6 La libre communication avec le conseil juridique ne peut être limitée qu’en cas de
+- a. une base légale le permet;
+- b. un intérêt public prépondérant le justifie;
+- c. la restriction est proportionnée au but poursuivi.
 
-risque d’abus et uniquement dans la mesure où la loi l’autorise.
-Art. 22
+<sup>3</sup> Un droit fondamental peut être restreint temporairement sans base légale en cas de danger grave, imminent et manifeste.
 
-Champ d’application des droits fondamentaux
+<sup>4</sup> II ne peut être en aucun cas porté atteinte à l’essence des droits fondamentaux.
 
-1 Les droits fondamentaux doivent être réalisés dans l’ensemble de l’ordre juridique.
-2 Les étrangers jouissent aussi des droits fondamentaux à moins que le droit fédéral
+# 3. Droits sociaux et buts sociaux
 
-n’en dispose autrement.
-3 Les mineurs capables de discernement peuvent faire valoir eux-mêmes les droits
+###### Art. 24 a. Droits sociaux
 
-fondamentaux se rapportant à leur personnalité.
-Art. 23
+<sup>1</sup> Toute personne dans le besoin qui ne peut sortir de la gêne par ses propres moyens a droit à un logis, aux soins médicaux essentiels et aux moyens nécessaires pour mener une existence conforme aux exigences de la dignité humaine.
 
-Restriction des droits fondamentaux
+<sup>2</sup> Tout enfant a le droit d’être protégé et assisté. Il a droit, pendant la période de scolarité obligatoire, à une formation de base gratuite qui corresponde à ses aptitudes.
 
-1 Quiconque use de ses droits fondamentaux doit respecter ceux d’autrui.
-2 Un droit fondamental ne peut être restreint que si:
+<sup>3</sup> Les victimes d’infractions graves ont droit à une aide qui leur permette de surmonter leurs difficultés.
 
-a.
-
-une base légale le permet;
-
-b.
-
-un intérêt public prépondérant le justifie;
-
-c.
-
-la restriction est proportionnée au but poursuivi.
-
-3 Un droit fondamental peut être restreint temporairement sans base légale en cas de
-
-danger grave, imminent et manifeste.
-4 II ne peut être en aucun cas porté atteinte à l’essence des droits fondamentaux.
-
-3.
-
-Droits sociaux et buts sociaux
-
-Art. 24
-
-a. Droits sociaux
-
-1 Toute personne dans le besoin qui ne peut sortir de la gêne par ses propres moyens
-
-a droit à un logis, aux soins médicaux essentiels et aux: moyens nécessaires pour
-mener une existence conforme aux exigences de la dignité humaine.
-2 Tout enfant a le droit d’être protégé et assisté. Il a droit, pendant la période de
-
-scolarité obligatoire, à une formation de base gratuite qui corresponde à ses aptitudes.
-3 Les victimes d’infractions graves ont droit à une aide qui leur permette de surmonter leurs difficultés.
-
-5
-
-131.224.1
-Art. 25
-
-Constitutions cantonales
-
-b. Buts sociaux
+###### Art. 25 b. Buts sociaux
 
 Le canton et les communes, en complément de l’initiative privée et de la responsabilité personnelle, se fixent les buts suivants dans le cadre des moyens disponibles:
-a.
 
-que toute personne puisse subvenir à ses besoins par son travail;
+- a. que toute personne puisse subvenir à ses besoins par son travail;
+- b. que toute personne puisse se loger convenablement;
+- c. que toute personne puisse se former et se perfectionner en accord avec ses goûts et ses aptitudes;
+- d. que tous les parents jouissent de la sécurité matérielle avant et après la naissance d’un enfant;
+- e. que toute personne âgée, faible, malade ou handicapée qui a besoin d’aide soit convenablement soignée et encadrée.
 
-b.
+# 4. Devoirs de la personne
 
-que toute personne puisse se loger convenablement;
+###### Art. 26
 
-c.
+<sup>1</sup> Toute personne est responsable d’elle-même et porte sa part de responsabilité envers la collectivité et les générations futures, notamment en ce qui concerne la conservation des éléments naturels nécessaires à la vie.
 
-que toute personne puisse se former et se perfectionner en accord avec ses
-goûts et ses aptitudes;
+<sup>2</sup> Dans le but d’accomplir des tâches d’intérêt général, la loi peut obliger la population à des prestations personnelles. La prestation en nature peut être remplacée par une taxe d’exemption.
 
-d.
+# 5. Tâches publiques
 
-que tous les parents jouissent de la sécurité matérielle avant et après la naissance d’un enfant;
+## 5.1 Principes
 
-e.
+###### Art. 27
 
-que toute personne âgée, faible, malade ou handicapée qui a besoin d’aide
-soit convenablement soignée et encadrée.
+<sup>1</sup> Les tâches publiques doivent être accomplies de manière à ce que les éléments naturels nécessaires à la vie soient ménagés et préservés; elles doivent répondre aux besoins et concourir à la prospérité de tous.
 
-4.
+<sup>2</sup> II convient d’examiner constamment les tâches existantes et nouvelles afin de déterminer si elles sont nécessaires, si elles peuvent être financées et si elles peuvent être accomplies de manière rentable et appropriée.
 
-Devoirs de la personne
+<sup>3</sup> Le canton n’accomplit que des tâches qui ne peuvent être effectuées de manière aussi satisfaisante par les communes ou les particuliers. Il encourage l’initiative privée et la responsabilité personnelle ainsi que la coopération régionale.
 
-Art. 26
-1 Toute
+## 5.2 Tâches
 
-personne est responsable d’elle-même et porte sa part de responsabilité
-envers la collectivité et les générations futures, notamment en ce qui concerne la
-conservation des éléments naturels nécessaires à la vie.
+###### Art. 28 Ordre et sécurité publics
 
-2 Dans le but d’accomplir des tâches d’intérêt général, la loi peut obliger la popula-
+<sup>1</sup> Le canton assure l’ordre et la sécurité publics.
 
-tion à des prestations personnelles. La prestation en nature peut être remplacée par
-une taxe d’exemption.
+<sup>2</sup> II prend les mesures nécessaires pour maîtriser les situations extraordinaires.
 
-5.
-5.1
+###### Art. 29 Protection de l’environnement et de la nature
 
-Tâches publiques
-Principes
+<sup>1</sup> L’environnement naturel doit être préservé pour les générations présentes et futures et, dans la mesure du possible, assaini lorsqu’il a été altéré. Les activités étatiques et privées doivent lui nuire le moins possible.
 
-Art. 27
-1 Les tâches publiques doivent être accomplies de manière à ce que les éléments
+<sup>2</sup> Le canton et les communes protègent la faune et la flore dans leur diversité ainsi que leurs biotopes.
 
-naturels nécessaires à la vie soient ménagés et préservés; elles doivent répondre aux
-besoins et concourir à la prospérité de tous.
-2 II convient d’examiner constamment les tâches existantes et nouvelles afin de
+<sup>3</sup> Les éléments naturels nécessaires à la vie ne peuvent être mis à contribution que dans la mesure où leur durabilité reste garantie.
 
-déterminer si elles sont nécessaires, si elles peuvent être financées et si elles peuvent
-être accomplies de manière rentable et appropriée.
-3 Le canton n’accomplit que des tâches qui ne peuvent être effectuées de manière
+<sup>4</sup> Le canton et les communes peuvent introduire des mesures de type incitatif afin de ménager les éléments naturels nécessaires à la vie et de diminuer la production de déchets et de polluants.
 
-aussi satisfaisante par les communes ou les particuliers. Il encourage l’initiative
-privée et la responsabilité personnelle ainsi que la coopération régionale.
+<sup>5</sup> Ils encouragent la responsabilité personnelle et peuvent soutenir les organisations qui œuvrent en faveur du maintien des éléments naturels nécessaires à la vie.
 
-6
+<sup>6</sup> Les coûts des mesures de protection de l’environnement sont en règle générale mis à la charge des personnes qui les ont rendues nécessaires.
 
-Appenzell Rhodes-Extérieures
+<sup>7</sup> L’émission de polluants et autres nuisances doivent être combattues à la source, supprimées ou tout au moins diminuées.
 
-5.2
+###### Art. 30 Protection du patrimoine et du paysage
 
-Tâches
+<sup>1</sup> Le canton et les communes prennent des mesures pour sauvegarder et conserver les paysages et les sites dignes de protection ainsi que les biens culturels et les monuments naturels.
 
-Art. 28
+<sup>2</sup> Ils collaborent avec des organisations privées et peuvent participer au financement de leurs activités.
 
-Ordre et sécurité publics
+###### Art. 31 Aménagement du territoire et construction
 
-131.224.1
+<sup>1</sup> Le canton et les communes assurent une occupation rationnelle du territoire, une utilisation appropriée et mesurée du sol ainsi que la protection du paysage.
 
-1 Le canton assure l’ordre et la sécurité publics.
-2 II prend les mesures nécessaires pour maîtriser les situations extraordinaires.
+<sup>2</sup> L’environnement doit être respecté lors de la construction de bâtiments et d’installations de toutes sortes.
 
-Art. 29
+###### Art. 32 Transports
 
-Protection de l’environnement et de la nature
+<sup>1</sup> Le canton et les communes veillent à ce que les transports respectent l’environnement, à ce qu’ils soient sûrs et à ce que tous les usagers soient desservis.
 
-1 L’environnement naturel doit être préservé pour les générations présentes et futures
+<sup>2</sup> Ils encouragent le transfert des modes individuels aux modes collectifs de transport dans la mesure où un intérêt général important le justifie.
 
-et, dans la mesure du possible, assaini lorsqu’il a été altéré. Les activités étatiques et
-privées doivent lui nuire le moins possible.
-2 Le canton et les communes protègent la faune et la flore dans leur diversité ainsi
+###### Art. 33 Eau, énergie, déchets <br>a. Eau
 
-que leurs biotopes.
-3 Les éléments naturels nécessaires à la vie ne peuvent être mis à contribution que
+<sup>1</sup> Le canton et les communes assurent l’approvisionnement en eau et encouragent une utilisation économe de l’eau.
 
-dans la mesure où leur durabilité reste garantie.
-4 Le canton et les communes peuvent introduire des mesures de type incitatif afin de
+<sup>2</sup> Ils s’emploient à réduire le plus possible les atteintes à la qualité de l’eau et veillent à ce que les eaux usées soient épurées dans le respect de l’environnement.
 
-ménager les éléments naturels nécessaires à la vie et de diminuer la production de
-déchets et de polluants.
-5 Ils encouragent la responsabilité personnelle et peuvent soutenir les organisations
+###### Art. 34 b. Énergie
 
-qui œuvrent en faveur du maintien des éléments naturels nécessaires à la vie.
-6 Les coûts des mesures de protection de l’environnement sont en règle générale mis
+<sup>1</sup> Le canton et les communes encouragent un approvisionnement en énergie sûr et respectueux de l’environnement ainsi qu’une utilisation économe et rationnelle de l’énergie.
 
-à la charge des personnes qui les ont rendues nécessaires.
-7 L’émission de polluants et autres nuisances doivent être combattues à la source,
+<sup>2</sup> Ils encouragent en particulier l’utilisation d’énergies renouvelables.
 
-supprimées ou tout au moins diminuées.
-Art. 30
+###### Art. 35 c. Déchets
 
-Protection du patrimoine et du paysage
+<sup>1</sup> Le canton et les communes prennent des mesures dans le but de réduire la production de déchets et encouragent le recyclage.
 
-1 Le canton et les communes prennent des mesures pour sauvegarder et conserver les
+<sup>2</sup> Ils veillent à ce que les déchets soient éliminés de manière appropriée.
 
-paysages et les sites dignes de protection ainsi que les biens culturels et les monuments naturels.
-2 Ils collaborent avec des organisations privées et peuvent participer au financement
+###### Art. 36 Éducation et formation <br>a. Principes
 
-de leurs activités.
-Art. 31
+<sup>1</sup> L’éducation et la formation ont pour but de développer la responsabilité personnelle, la volonté de promouvoir la justice sociale et la responsabilité face au monde environnant.
 
-Aménagement du territoire et construction
+<sup>2</sup> L’école soutient les parents dans leur tâche éducative; avec eux, elle donne à l’enfant une formation correspondant à ses aptitudes et à ses possibilités.
 
-1 Le canton et les communes assurent une occupation rationnelle du territoire, une
+###### Art. 37 b. École
 
-utilisation appropriée et mesurée du sol ainsi que la protection du paysage.
-2 L’environnement
+<sup>1</sup> Le canton et les communes créent des jardins d’enfants et des écoles.
 
-doit être respecté lors de la construction de bâtiments et
-d’installations de toutes sortes.
+<sup>2</sup> Ils peuvent allouer des subsides aux écoles privées.
 
-7
+<sup>3</sup> Chacun est libre de fréquenter l’école publique ou, à ses frais, une école privée reconnue.
 
-131.224.1
-Art. 32
+###### Art. 38 c. Autres tâches
 
-Constitutions cantonales
+<sup>1</sup> Le canton et les communes encouragent la formation et le perfectionnement ainsi que la formation des adultes.
 
-Transports
+<sup>2</sup> Le canton favorise l’accès aux universités, aux hautes écoles spécialisées et aux écoles professionnelles.
 
-1 Le
+<sup>3</sup> II encourage la collaboration dans le domaine des écoles et de la formation.
 
-canton et les communes veillent à ce que les transports respectent
-l’environnement, à ce qu’ils soient sûrs et à ce que tous les usagers soient desservis.
+###### Art. 39 Affaires sociales <br>a. Aide sociale
 
-2 Ils encouragent le transfert des modes individuels aux modes collectifs de transport
+<sup>1</sup> Le canton et les communes soutiennent les personnes dans le besoin en collaboration avec d’autres organisations.
 
-dans la mesure où un intérêt général important le justifie.
-Art. 33
+<sup>2</sup> Ils s’efforcent de prévenir les situations de détresse sociale et encouragent les mesures personnelles de prévoyance.
 
-Eau, énergie, déchets
-a. Eau
+<sup>3</sup> Ils peuvent compléter les prestations sociales de la Confédération.
 
-1 Le canton et les communes assurent l’approvisionnement en eau et encouragent une
+<sup>4</sup> Le canton exerce la surveillance des établissements d’accueil.
 
-utilisation économe de l’eau.
-2 Ils s’emploient à réduire le plus possible les atteintes à la qualité de l’eau et veillent
+###### Art. 40 b. Emplois
 
-à ce que les eaux usées soient épurées dans le respect de l’environnement.
-Art. 34
+<sup>1</sup> Le canton et les communes coordonnent et soutiennent le placement des demandeurs d’emploi, la reconversion professionnelle et la réinsertion des chômeurs.
 
-b. Energie
+<sup>2</sup> En cas de conflits entre les partenaires sociaux, le canton offre son concours.
 
-1 Le canton et les communes encouragent un approvisionnement en énergie sûr et
+###### Art. 41 c. Familles, jeunes et personnes âgées
 
-respectueux de l’environnement ainsi qu’une utilisation économe et rationnelle de
-l’énergie.
-2 Ils encouragent en particulier l’utilisation d’énergies renouvelables.
+<sup>1</sup> Le canton et les communes soutiennent dans leurs tâches les familles et les autres communautés élevant des enfants; ils peuvent encourager la création d’un environnement approprié à l’encadrement des enfants.
 
-Art. 35
+<sup>2</sup> Ils se préoccupent des problèmes et des besoins des jeunes et des personnes âgées et collaborent avec d’autres organisations.
 
-c. Déchets
+###### Art. 42 d. Personnes handicapées
 
-1 Le canton et les communes prennent des mesures dans le but de réduire la produc-
+Le canton et les communes encouragent, en collaboration avec des organisations privées, la formation et l’intégration professionnelle et sociale des personnes handicapées.
 
-tion de déchets et encouragent le recyclage.
-2 Ils veillent à ce que les déchets soient éliminés de manière appropriée.
+###### Art. 43 Ordre économique <br>a. Principe
 
-Art. 36
+<sup>1</sup> Le canton et les communes créent des conditions propices à un développement économique diversifié et équilibré; ils s’efforcent de maintenir les emplois existants et d’en créer de nouveaux.
 
-Education et formation
-a. Principes
+<sup>2</sup> Ils peuvent soutenir les organisations de promotion économique.
 
-1 L’éducation et la formation ont pour but de développer la responsabilité personnel-
+<sup>3</sup> Ils veillent, dans le cadre de leurs possibilités, à atténuer les crises économiques et leurs conséquences.
 
-le, la volonté de promouvoir la justice sociale et la responsabilité face au monde
-environnant.
-2 L’école soutient les parents dans leur tâche éducative; avec eux, elle donne à
+###### Art. 44 b. Agriculture et sylviculture
 
-l’enfant une formation correspondant à ses aptitudes et à ses possibilités.
-Art. 37
+<sup>1</sup> Le canton prend des mesures dans le but de promouvoir une agriculture et une sylviculture productives et adaptées aux conditions topographiques.
 
-b. Ecole
+<sup>2</sup> II soutient en particulier les entreprises familiales, une gestion proche de la nature et une large formation agricole de base.
 
-1 Le canton et les communes créent des jardins d’enfants et des écoles.
-2 Ils peuvent allouer des subsides aux écoles privées.
-3 Chacun est libre de fréquenter l’école publique ou, à ses frais, une école privée
+<sup>3</sup> II assure le maintien des forêts dans leurs fonctions protectrice, économique et sociale.
 
-reconnue.
+###### Art. 45 c. Banque cantonale
 
-8
+Le canton peut prendre une participation dans une banque afin de couvrir les besoins en espèces et en crédits de la population et de l’économie du canton; il peut lui-même instituer une banque, à cet effet.
 
-Appenzell Rhodes-Extérieures
+###### Art. 46 d. Assurance
 
-Art. 38
+<sup>1</sup> Le canton peut instituer un organisme qui assure les bâtiments, les biens-fonds et les cultures contre les dommages ou prendre une participation dans une telle institution.
 
-131.224.1
+<sup>2</sup> Les bâtiments et les biens-fonds doivent être assurés.
 
-c. Autres tâches
+###### Art. 47 e. Régales
 
-1 Le canton et les communes encouragent la formation et le perfectionnement ainsi
+<sup>1</sup>
 
-que la formation des adultes.
-2 Le canton favorise l’accès aux universités, aux hautes écoles spécialisées et aux
+Les droits régaliens suivants confèrent au canton un droit exclusif d’exploitation économique:
 
-écoles professionnelles.
-3 II encourage la collaboration dans le domaine des écoles et de la formation.
+- a. la régale des eaux;
+- b. les régales de la chasse et de la pêche;
+- c. la régale des mines, y compris le droit d’entreposer des substances sous la surface de la terre et d’exploiter l’énergie géothermique;
+- d. la régale du sel.
 
-Art. 39
+<sup>2</sup> II peut exercer ces droits d’exploitation lui-même ou les concéder aux communes ou à des particuliers.
 
-Affaires sociales
-a. Aide sociale
+<sup>3</sup> Les droits privés existants sont réservés.
 
-1 Le canton et les communes soutiennent les personnes dans le besoin en collabora-
+###### Art. 48 Santé
 
-tion avec d’autres organisations.
-2 Ils s’efforcent de prévenir les situations de détresse sociale et encouragent les
+<sup>1</sup> Le canton et les communes créent les conditions nécessaires pour que l’assistance médicale et paramédicale de la population soit suffisante et d’un coût raisonnable.
 
-mesures personnelles de prévoyance.
-3 Ils peuvent compléter les prestations sociales de la Confédération.
-4 Le canton exerce la surveillance des établissements d’accueil.
+<sup>2</sup> Le canton encourage la collaboration des institutions privées et publiques, dans le canton et dans la région.
 
-Art. 40
+<sup>3</sup> Le canton et les communes encouragent la responsabilité personnelle; ils soutiennent la prévention et l’éducation à la santé et combattent les dangers engendrés par la dépendance.
 
-b. Emplois
+<sup>4</sup> Le canton et les communes encouragent les soins médicaux et les soins de santé à domicile.
 
-1 Le canton et les communes coordonnent et soutiennent le placement des deman-
+<sup>5</sup> Le canton exerce la surveillance sur les institutions publiques et privées de santé, les professions médicales et paramédicales et le secteur pharmaceutique.
 
-deurs d’emploi, la reconversion professionnelle et la réinsertion des chômeurs.
-2 En cas de conflits entre les partenaires sociaux, le canton offre son concours.
+<sup>6</sup> La libre activité thérapeutique est garantie.
 
-Art. 41
+###### Art. 49 Culture, science et loisirs
 
-c. Familles, jeunes et personnes âgées
+<sup>1</sup> Le canton et les communes encouragent la culture.
 
-1 Le canton et les communes soutiennent dans leurs tâches les familles et les autres
+<sup>2</sup> Ils soutiennent les activités scientifiques.
 
-communautés élevant des enfants; ils peuvent encourager la création d’un environnement approprié à l’encadrement des enfants.
-2 Ils se préoccupent des problèmes et des besoins des jeunes et des personnes âgées
+<sup>3</sup> Ils encouragent l’organisation judicieuse des loisirs.
 
-et collaborent avec d’autres organisations.
-Art. 42
+# 6. Droits politiques
 
-d. Personnes handicapées
+## 6.1 Droit de vote
 
-Le canton et les communes encouragent, en collaboration avec des organisations
-privées, la formation et l’intégration professionnelle et sociale des personnes handicapées.
-Art. 43
+###### Art. 50
 
-Ordre économique
-a. Principe
+Tous les Suisses qui sont domiciliés dans le canton et sont âgés de 18 ans révolus ont le droit de vote en matière cantonale.
 
-1 Le canton et les communes créent des conditions propices à un développement
+## 6.2 Initiative populaire
 
-économique diversifié et équilibré; ils s’efforcent de maintenir les emplois existants
-et d’en créer de nouveaux.
+###### Art. 51 a. Objet, nombre de signatures
 
-9
+<sup>1</sup>
 
-131.224.1
+L’initiative populaire peut demander:
 
-Constitutions cantonales
+- a. la révision totale ou partielle de la constitution;
+- b. l’adoption, l’abrogation ou la modification des lois et des actes soumis à la votation du peuple.
 
-2 Ils peuvent soutenir les organisations de promotion économique.
-3 Ils veillent, dans le cadre de leurs possibilités, à atténuer les crises économiques et
-leurs conséquences.
+<sup>2</sup> L’initiative populaire doit avoir été signée par 300 citoyens.
 
-Art. 44
+###### Art. 52 b. Forme
 
-b. Agriculture et sylviculture
+L’initiative populaire peut être conçue en termes généraux ou, à moins qu’elle ne demande la révision totale de la constitution, revêtir la forme d’un projet rédigé de toutes pièces.
 
-1 Le canton prend des mesures dans le but de promouvoir une agriculture et une
+###### Art. 53 c. Initiative de type unique
 
-sylviculture productives et adaptées aux conditions topographiques.
-2 II soutient en particulier les entreprises familiales, une gestion proche de la nature
+Dans la mesure où l’initiative ne demande pas une révision totale ni ne porte expressément sur une révision partielle de la constitution, le Grand Conseil décide si le projet doit être élaboré au niveau constitutionnel ou législatif.
 
-et une large formation agricole de base.
-3 II assure le maintien des forêts dans leurs fonctions protectrice, économique et
+###### Art. 54 d. Contre-projet; double oui
 
-sociale.
-Art. 45
+<sup>1</sup> Le Grand Conseil peut opposer un contre-projet aux initiatives.
 
-c. Banque cantonale
+<sup>2</sup> Les citoyens peuvent valablement approuver aussi bien l’initiative que le contre-projet et décider lequel des deux projets doit primer au cas où l’un et l’autre seraient acceptés.
 
-Le canton peut prendre une participation dans une banque afin de couvrir les besoins
-en espèces et en crédits de la population et de l’économie du canton; il peut luimême instituer une banque, à cet effet.
-Art. 46
+###### Art. 55 e. Procédure
 
-d. Assurance
+<sup>1</sup> Le Conseil d’État statue sur l’aboutissement des initiatives et le Grand Conseil sur leur validité.
 
-1 Le canton peut instituer un organisme qui assure les bâtiments, les biens-fonds et
+<sup>2</sup>
 
-les cultures contre les dommages ou prendre une participation dans une telle institution.
-2 Les bâtiments et les biens-fonds doivent être assurés.
+Une initiative est entièrement ou partiellement invalidée si:
 
-Art. 47
+- a. elle ne respecte pas le principe de l’unité de la matière;
+- b. elle viole le droit de rang supérieur, ou si
+- c. elle n’est pas exécutable.
 
-e. Régales
+<sup>3</sup> Les initiatives sont examinées sans retard.
 
-1 Les droits régaliens suivants confèrent au canton un droit exclusif d’exploitation
+## 6.3 Droit de participer au processus de décision
 
-économique:
-a.
+###### Art. 56[^3] a. Intervention populaire
 
-la régale des eaux;
+Tout habitant du canton peut remettre au Grand Conseil des propositions écrites concernant les affaires qui sont soumises au référendum obligatoire ou facultatif et les motiver en personne devant le Conseil, en se conformant au règlement.
 
-b.
+###### Art. 57 b. Procédures de consultation
 
-les régales de la chasse et de la pêche;
+<sup>1</sup> Les milieux intéressés sont consultés sur les projets constitutionnels et législatifs et sur les autres affaires importantes.
 
-c.
+<sup>2</sup> Les résultats de la procédure de consultation sont publiés.
 
-la régale des mines, y compris le droit d’entreposer des substances sous la
-surface de la terre et d’exploiter l’énergie géothermique;
+# 7.[^4] Les citoyens
 
-d.
+###### Art. 58 et 59
 
-la régale du sel.
-
-2 II peut exercer ces droits d’exploitation lui-même ou les concéder aux communes
-
-ou à des particuliers.
-3 Les droits privés existants sont réservés.
-
-Art. 48
-
-Santé
-
-1 Le canton et les communes créent les conditions nécessaires pour que l’assistance
-
-médicale et paramédicale de la population soit suffisante et d’un coût raisonnable.
-
-10
-
-Appenzell Rhodes-Extérieures
-
-131.224.1
-
-2 Le canton encourage la collaboration des institutions privées et publiques, dans le
-
-canton et dans la région.
-3 Le canton et les communes encouragent la responsabilité personnelle; ils soutien-
-
-nent la prévention et l’éducation à la santé et combattent les dangers engendrés par la
-dépendance.
-4 Le canton et les communes encouragent les soins médicaux et les soins de santé à
-
-domicile.
-5 Le canton exerce la surveillance sur les institutions publiques et privées de santé,
-
-les professions médicales et paramédicales et le secteur pharmaceutique.
-6 La libre activité thérapeutique est garantie.
-
-Art. 49
-
-Culture, science et loisirs
-
-1 Le canton et les communes encouragent la culture.
-2 Ils soutiennent les activités scientifiques.
-3 Ils encouragent l’organisation judicieuse des loisirs.
-
-6.
-6.1
-
-Droits politiques
-Droit de vote
-
-Art. 50
-Tous les Suisses qui sont domiciliés dans le canton et sont âgés de 18 ans révolus ont
-le droit de vote en matière cantonale.
-
-6.2
-
-Initiative populaire
-
-Art. 51
-
-a. Objet, nombre de signatures
-
-1 L’initiative populaire peut demander:
-
-a.
-
-la révision totale ou partielle de la constitution;
-
-b.
-
-l’adoption, l’abrogation ou la modification des lois et des actes soumis à la
-votation du peuple.
-
-2 L’initiative populaire doit avoir été signée par 300 citoyens.
-
-Art. 52
-
-b. Forme
-
-L’initiative populaire peut être conçue en termes généraux ou, à moins qu’elle ne
-demande la révision totale de la constitution, revêtir la forme d’un projet rédigé de
-toutes pièces.
-
-11
-
-131.224.1
-Art. 53
-
-Constitutions cantonales
-
-c. Initiative de type unique
-
-Dans la mesure où l’initiative ne demande pas une révision totale ni ne porte expressément sur une révision partielle de la constitution, le Grand Conseil décide si le
-projet doit être élaboré au niveau constitutionnel ou législatif.
-Art. 54
-
-d. Contre-projet; double oui
-
-1 Le Grand Conseil peut opposer un contre-projet aux initiatives.
-2 Les citoyens peuvent valablement approuver aussi bien l’initiative que le contre-
-
-projet et décider lequel des deux projets doit primer au cas où l’un et l’autre seraient
-acceptés.
-Art. 55
-
-e. Procédure
-
-1 Le Conseil d’Etat statue sur l’aboutissement des initiatives et le Grand Conseil sur
-
-leur validité.
-2 Une initiative est entièrement ou partiellement invalidée si:
-
-a.
-
-elle ne respecte pas le principe de l’unité de la matière;
-
-b.
-
-elle viole le droit de rang supérieur; ou si
-
-c.
-
-elle n’est pas exécutable.
-
-3 Les initiatives sont examinées sans retard.
-
-6.3
-
-Droit de participer au processus de décision
-
-Art. 562
-
-a. Intervention populaire
-
-Tout habitant du canton peut remettre au Grand Conseil des propositions écrites
-concernant les affaires qui sont soumises au référendum obligatoire ou facultatif et
-les motiver en personne devant le Conseil, en se conformant au règlement.
-Art. 57
-
-b. Procédures de consultation
-
-1 Les milieux intéressés sont consultés sur les projets constitutionnels et législatifs et
-
-sur les autres affaires importantes.
-2 Les résultats de la procédure de consultation sont publiés.
-
-2
-
-12
-
-Accepté en votation populaire du 21 mai 2000. Garantie de l’Ass. féd. du 20 mars 2001
-(FF 2001 1291 art. 1, ch. 4, 2000 4851).
-
-Appenzell Rhodes-Extérieures
-
-7.3
-
-131.224.1
-
-Les citoyens
-
-Art. 58 et 59
 Abrogés
-Art. 60
 
-Référendum obligatoire et élections4
+###### Art. 60 Référendum obligatoire et élections[^5]
 
-1 Les citoyens se prononcent sur:
+<sup>1</sup>
 
-a.
+Les citoyens se prononcent sur:
 
-les révisions totales ou partielles de la constitution;
+- a. les révisions totales ou partielles de la constitution;
+- [tab] b. et c.[^6] …
+- d. les arrêtés de principe;
+- e. les dépenses dépassant les attributions du Grand Conseil;
+- f.[^7] …
+- g.[^8] les initiatives que le Grand Conseil n’approuve pas ou auxquelles il oppose un contre-projet;
+- h.[^9] les décisions du Grand Conseil qui sont soumises au référendum facultatif selon l’art. 60<sup>bis</sup>, lorsqu’un tiers des membres présents l’exige.
 
-b. et c. ...5
-d.
+<sup>2</sup>
 
-les arrêtés de principe;
+Les citoyens élisent:
 
-e.
+- a. les membres du Conseil d’État et, parmi ceux-ci, le *landamman*;
+- b.[^10] les membres du Tribunal supérieur;
+- c. le représentant du canton au Conseil des États, pour une durée de quatre ans.
 
-les dépenses dépassant les attributions du Grand Conseil;
+###### Art. 60<sup>bis</sup>[^11] Référendum facultatif
 
-f.
+Lorsqu’au moins 300 personnes ayant le droit de vote l’exigent dans les 60 jours suivant la publication officielle, les citoyens se prononcent sur:
 
-...6
+- a. l’adoption, l’abrogation et la modification de lois;
+- b. les conventions intercantonales et internationales de nature législative.
 
-g.7 les initiatives que le Grand Conseil n’approuve pas ou auxquelles il oppose
-un contre-projet;
-h.8 les décisions du Grand Conseil qui sont soumises au référendum facultatif
-selon l’art. 60bis, lorsqu’un tiers des membres présents l’exige.
-2 Les citoyens élisent:
+# 8. Autorités
 
-a.
+## 8.1 Généralités
 
-les membres du Conseil d’Etat et, parmi ceux-ci, le landamman;
+###### Art. 61[^12] Séparation des pouvoirs
 
-b.9
+<sup>1</sup> Le Grand Conseil, le Conseil d’État et les tribunaux sont organisés selon le principe de la séparation des pouvoirs.
 
-les membres du Tribunal supérieur;
+<sup>2</sup> Les autorités collaborent entre elles et coordonnent leurs activités.
 
-c.
+###### Art. 61<sup>bis</sup>[^13] Principes de l’État de droit
 
-le représentant du canton au Conseil des Etats, pour une durée de quatre ans.
+<sup>1</sup> Toute personne qui assume une tâche publique doit se conformer à la constitution et à la loi. Elle doit agir dans l’intérêt public, selon les principes de la bonne foi, de l’interdiction de l’arbitraire et de la proportionnalité.
 
-Art. 60bis 10
+<sup>2</sup> Le Conseil d’État et les tribunaux n’appliquent pas les actes normatifs cantonaux qui violent le droit supérieur.
 
-Référendum facultatif
-
-Lorsqu’au moins 300 personnes ayant le droit de vote l’exigent dans les 60 jours
-suivant la publication officielle, les citoyens se prononcent sur:
-
-3
-4
-5
-6
-7
-8
-9
-10
-
-a.
-
-l’adoption, l’abrogation et la modification de lois;
-
-b.
-
-les conventions intercantonales et internationales de nature législative.
-
-Accepté en votation populaire du 28 sept. 1997. Garantie de l’Ass. féd. du 3 déc. 1998
-(FF 1999 232 art. 1, ch. 2, 1998 3441).
-Accepté en votation populaire du 21 mai 2000. Garantie de l’Ass. féd. du 20 mars 2001
-(FF 2001 1291 art. 1, ch. 4, 2000 4851).
-Abrogées en votation populaire du 21 mai 2000. Garantie de l’Ass. féd. du 20 mars 2001
-(FF 2001 1291 art. 1, ch. 4, 2000 4851).
-Abrogée en votation populaire du 21 mai 2000. Garantie de l’Ass. féd. du 20 mars 2001
-(FF 2001 1291 art. 1, ch. 4, 2000 4851).
-Acceptée en votation populaire du 21 mai 2000. Garantie de l’Ass. féd. du 20 mars 2001
-(FF 2001 1291 art. 1, ch. 4, 2000 4851).
-Acceptée en votation populaire du 21 mai 2000. Garantie de l’Ass. féd. du 20 mars 2001
-(FF 2001 1291 art. 1, ch. 4, 2000 4851).
-Acceptée en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
-Accepté en votation populaire du 21 mai 2000. Garantie de l’Ass. féd. du 20 mars 2001
-(FF 2001 1291 art. 1, ch. 4, 2000 4851).
-
-13
-
-131.224.1
-
-Constitutions cantonales
-
-8.
-8.1
-
-Autorités
-Généralités
-
-Art. 61
-
-Séparation des pouvoirs
-
-1 Le Grand Conseil, le Conseil d’Etat et les tribunaux accomplissent leurs tâches
-
-séparément. Aucune de ces autorités ne doit empiéter sur les domaines de compétence des autres.
-2 Toute personne qui assume une tâche publique est soumise à la constitution et à la
-
-législation. Elle doit agir dans l’intérêt public, selon les principes de la bonne foi, de
-l’interdiction de l’arbitraire et de la proportionnalité.
-3 Le Conseil d’Etat et les tribunaux ne doivent pas appliquer les actes normatifs
-
-cantonaux qui violent le droit supérieur.
-Art. 62
-
-Eligibilité
+###### Art. 62 Éligibilité
 
 Les citoyens du canton sont éligibles aux autorités cantonales. La loi règle les exceptions.
-Art. 63
 
-Incompatibilité
+###### Art. 63 Incompatibilité
 
-1 Nul ne peut être simultanément membre des autorités suivantes:
+<sup>1</sup>
 
-a.
+Nul ne peut être simultanément membre des autorités suivantes:
 
-du Grand Conseil, du Conseil d’Etat et d’une autorité judiciaire cantonale;
+- a. du Grand Conseil, du Conseil d’État et d’une autorité judiciaire cantonale;
+- b.[^14] d’un tribunal cantonal et d’un conseil communal ou du personnel du canton ou de l’un de ses établissements;
+- b<sup>bis</sup>.[^15] du Grand Conseil et du personnel du canton ou de l’un de ses établissements, s’il y assume une fonction supérieure désignée par la loi ou une fonction de soutien direct au Conseil d’État;
+- c. du Conseil d’État et d’un parlement ou d’un conseil communal;
+- d.[^16] du Tribunal cantonal et du Tribunal supérieur;
+- e.[^17] en tant que membre d’une autorité de conciliation, d’une autorité judiciaire cantonale.
 
-b.11
+<sup>2</sup> Les parents et les enfants, les frères et sœurs, les époux et les personnes liées par un partenariat enregistré ou menant de fait une vie de couple ne peuvent faire partie simultanément de la même autorité, à l’exception du Grand Conseil.[^18]
 
-du Tribunal supérieur ou du Tribunal cantonal et d’un conseil communal ou
-du personnel du canton ou de l’un de ses établissements;
+###### Art. 64 Récusation
 
-c.
+<sup>1</sup> Les membres des autorités et les agents de l’administration cantonale doivent se récuser lorsque sont traitées des affaires qui les concernent.
 
-du Conseil d’Etat et d’un parlement ou d’un conseil communal;
+<sup>2</sup> La loi fixe les modalités.
 
-d.12 du Tribunal cantonal et du Tribunal supérieur;
-e.13 en tant que membre d’une autorité de conciliation, d’une autorité judiciaire
-cantonale.
-2 Les parents et les enfants, les frères et sœurs, les époux et les personnes liées par un
+###### Art. 65 Durée du mandat
 
-partenariat enregistré ou menant de fait une vie de couple ne peuvent faire partie
-simultanément de la même autorité, à l’exception du Grand Conseil.14
-Art. 64
+<sup>1</sup> Les membres des autorités cantonales sont élus pour quatre ans.[^19]
 
-Récusation
+<sup>2</sup> Tous les candidats élus le sont pour la durée d’un mandat ou pour le reste de cette durée.
 
-1 Les membres des autorités et les agents de l’administration cantonale doivent se
+###### Art. 66[^20]
 
-récuser lorsque sont traitées des affaires qui les concernent.
-11
-12
-13
-14
+###### Art. 67 Obligation d’informer, publicité des débats
 
-14
+<sup>1</sup> Les autorités cantonales et communales doivent informer la population à temps et de manière suffisante.
 
-Acceptée en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
-Acceptée en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
-Acceptée en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
-Accepté en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
+<sup>2</sup> L’information concernant les objets soumis à votation doit permettre à la population de se faire librement une opinion.
 
-Appenzell Rhodes-Extérieures
+<sup>3</sup> Les débats du Grand Conseil et des tribunaux sont publics. La loi règle les exceptions.
 
-131.224.1
+<sup>4</sup> Les membres du Grand Conseil et du Conseil d’État rendent publics les liens qu’ils ont avec des groupes d’intérêts.[^21]
 
-2 La loi fixe les modalités.
+###### Art. 68 Délégation de compétences
 
-Art. 65
+<sup>1</sup> La loi peut déléguer des compétences au Grand Conseil ou au Conseil d’État si la délégation se limite à un domaine précis et que la loi en détermine le cadre. La délégation de compétences directe à d’autres autorités est exclue.[^22]
 
-Durée du mandat
+<sup>2</sup> La délégation de compétences du Grand Conseil au Conseil d’État est possible aux mêmes conditions.
 
-1 Les membres des autorités cantonales sont élus pour quatre ans.15
-2 Tous les candidats élus le sont pour la durée d’un mandat ou pour le reste de cette
+<sup>3</sup> Le Conseil d’État peut déléguer ses compétences aux départements et à d’autres organes si le Grand Conseil l’y autorise. Il peut déléguer les compétences des départements sans l’autorisation du Grand Conseil.[^23]
 
-durée.
-Art. 6616
+###### Art. 69 Formes législatives
 
-Limite d’âge
+Toutes les normes fondamentales ou importantes du droit cantonal doivent être édictées sous la forme d’une loi. Il en va notamment ainsi des dispositions dont la constitution prévoit expressément la forme légale et de celles qui concernent:
 
-Les membres du Conseil d’Etat et du Tribunal supérieur qui ont atteint l’âge de 65
-ans quittent leurs fonctions à la fin du mois de mai.
-Art. 67
+- a. les fondements du statut juridique des particuliers;
+- b. l’objet des contributions publiques, les principes du calcul et le cercle des assujettis, à l’exception des émoluments de moindre importance;
+- c. le but, la nature et le cadre des prestations cantonales importantes;
+- d. les grandes lignes de l’organisation et des tâches des autorités;
+- e. l’institution d’une tâche nouvelle et durable.
 
-Obligation d’informer, publicité des débats
+###### Art. 70 Responsabilité
 
-1 Les autorités cantonales et communales doivent informer la population à temps et
+<sup>1</sup> Le canton et les autres collectivités chargées de tâches publiques répondent du dommage que leurs organes causent de manière illicite dans l’exercice de la puissance publique.
 
-de manière suffisante.
-2 L’information concernant les objets soumis à votation doit permettre à la popula-
+<sup>2</sup> Ils répondent aussi du dommage que leurs organes causent de manière licite lorsque des particuliers subissent un préjudice grave et que l’on ne peut raisonnablement attendre d’eux qu’ils supportent eux-mêmes le dommage.
 
-tion de se faire librement une opinion.
-3 Les débats du Grand Conseil et des tribunaux sont publics. La loi règle les excep-
+<sup>3</sup> La loi règle la responsabilité des membres des autorités et des employés envers le canton et les autres collectivités chargées de tâches publiques.
 
-tions.
-Art. 68
+## 8.2 Le Grand Conseil
 
-Délégation de compétences
+###### Art. 70<sup>bis</sup>[^24] Statut
 
-1 Les citoyens peuvent déléguer des compétences au Grand Conseil ou au Conseil
+Le Grand Conseil est l’autorité législative du canton; il exerce la haute surveillance.
 
-d’Etat si la délégation se limite à un domaine précis et que la loi en détermine le
-cadre. La délégation de compétences directe à d’autres autorités est exclue.17
-2 La délégation de compétences du Grand Conseil au Conseil d’Etat est possible aux
+###### Art. 71 Composition, élection
 
-mêmes conditions.
-3 Le Conseil d’Etat peut déléguer ses compétences aux directions et à d’autres orga-
+<sup>1</sup> Le Grand Conseil compte 65 membres.
 
-nes si le Grand Conseil l’y autorise. Il peut déléguer les compétences des directions
-sans y être habilité par la loi.
-Art. 69
+<sup>2</sup> Chaque commune dispose d’un siège au moins.
 
-Formes législatives
+<sup>3</sup> Les sièges restants sont répartis entre les communes proportionnellement au nombre d’habitants.
 
-Toutes les normes fondamentales ou importantes du droit cantonal doivent être
-édictées sous la forme d’une loi. Il en va notamment ainsi des dispositions dont la
-constitution prévoit expressément la forme légale et de celles qui concernent:
-a.
+<sup>4</sup> Le Grand Conseil est élu selon le système majoritaire. Les communes sont les circonscriptions électorales; elles peuvent adopter le système proportionnel.
 
-15
-16
-17
+<sup>5</sup> La loi fixe les modalités.
 
-les fondements du statut juridique des particuliers;
+###### Art. 72 Compétences <br>a. Surveillance
 
-Accepté en votation populaire du 27 sept. 1998. Garantie de l’Ass. féd. du 10 juin 1999
-(FF 1999 4784 art. 1, ch. 6, 2299).
-Accepté en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
-Accepté en votation populaire du 28 sept. 1997. Garantie de l’Ass. féd. du 3 déc. 1998
-(FF 1999 232 art. 1, ch. 2, 1998 3441).
+<sup>1</sup> Le Grand Conseil exerce la surveillance sur le gouvernement et sur la gestion des tribunaux.
 
-15
+<sup>2</sup> II exerce la haute surveillance sur l’administration cantonale et les établissements de droit public.
 
-131.224.1
-b.
+###### Art. 73 b. Élections
 
-Constitutions cantonales
+<sup>1</sup>
 
-l’objet des contributions publiques, les principes du calcul et le cercle des
-assujettis, à l’exception des émoluments de moindre importance;
+Le Grand Conseil élit:
 
-c.
+- a. le président du Grand Conseil et les autres membres du Bureau du Grand Conseil pour un an;
+- a<sup>bis</sup>.[^25] le président et le vice-président du Tribunal supérieur;
+- b.[^26] le président, le vice-président et les autres membres du Tribunal cantonal;
+- b<sup>bis</sup>.[^27] les présidents et les autres membres des autorités de conciliation;
+- c.[^28] sur proposition du Conseil d’État, le chancelier d’État;
+- d. le chef du Service du Parlement;
+- e. le Contrôle des finances;
+- f. l’organe de contrôle en matière de protection des données.
 
-le but, la nature et le cadre des prestations cantonales importantes;
+<sup>2</sup> D’autres compétences électorales peuvent être attribuées au Grand Conseil par la loi.
 
-d.
+###### Art. 74[^29] c. Législation
 
-les grandes lignes de l’organisation et des tâches des autorités;
+<sup>1</sup> Le Grand Conseil approuve les projets de révision de la constitution cantonale à l’intention des citoyens. Il peut leur soumettre des propositions subsidiaires.
 
-e.
+<sup>2</sup> Il édicte les lois sous réserve du référendum facultatif et les ordonnances dans le cadre de la constitution et de la loi.[^30]
 
-l’institution d’une tâche nouvelle et durable.
+###### Art. 74<sup>bis</sup>[^31] Relations avec l’extérieur
 
-Art. 70
+<sup>1</sup> Le Grand Conseil participe à la définition des relations avec l’extérieur.
 
-Responsabilité
+<sup>2</sup> Il approuve ou dénonce les conventions intercantonales et internationales. Le référendum facultatif est réservé.
 
-1 Le canton et les autres collectivités chargées de tâches publiques répondent du
+<sup>3</sup> Il accompagne les projets de collaboration intercantonale ou internationale.
 
-dommage que leurs organes causent de manière illicite dans l’exercice de la puissance publique.
-2 Ils répondent aussi du dommage que leurs organes causent de manière licite lorsque
+###### Art. 75 d. Planification
 
-des particuliers subissent un préjudice grave et que l’on ne peut raisonnablement
-attendre d’eux qu’ils supportent eux-mêmes le dommage.
-3 La loi règle la responsabilité des membres des autorités et des employés envers le
+Le Grand Conseil débat la planification des affaires, des finances et des investissements et les autres planifications importantes du Conseil d’État.
 
-canton et les autres collectivités chargées de tâches publiques.
+###### Art. 76 e. Compétences financières
 
-8.2
+<sup>1</sup> Le Grand Conseil arrête le budget et la quotité de l’impôt en tenant compte du plan financier.
 
-Le Grand Conseil
+<sup>2</sup>
 
-Art. 71
+Sous réserve de dispositions légales contraires, il arrête:
 
-Composition, élection
+- a. les nouvelles dépenses uniques concernant un même objet qui sont comprises entre 1 et 5 pour cent d’une unité fiscale;
+- b. les nouvelles dépenses périodiques comprises entre 0,5 et 1 pour cent d’une unité fiscale.
 
-1 Le Grand Conseil compte 65 membres.
-2 Chaque commune dispose d’un siège au moins.
-3 Les sièges restants sont répartis entre les communes proportionnellement au nom-
+###### Art. 77 f. Autres compétences
 
-bre d’habitants.
-4 Le Grand Conseil est élu selon le système majoritaire. Les communes sont les
+<sup>1</sup>
 
-circonscriptions électorales; elles peuvent adopter le système proportionnel.
-5 La loi fixe les modalités.
+Le Grand Conseil:
 
-Art. 72
+- a. exerce les droits de participation que la constitution fédérale[^32] confère aux cantons;
+- b. adopte des arrêtés de principe dans le cadre de ses compétences;
+- c. statue sur les recours en grâce;
+- d. statue sur les conflits de compétences qui surgissent entre les autorités supérieures du canton;
+- e.[^33] approuve le compte d’État.
 
-Compétences
-a. Surveillance
+<sup>1bis</sup> Si un membre du Conseil d’État n’est, manifestement et durablement, plus en mesure d’exercer sa fonction, le Grand Conseil peut constater son incapacité à la majorité des trois quarts des membres présents.[^34]
 
-1 Le Grand Conseil exerce la surveillance sur le gouvernement et sur la gestion des
+<sup>2</sup> Le Grand Conseil peut charger le Conseil d’État de procéder à un examen préliminaire des affaires.
 
-tribunaux.
-2 II exerce la haute surveillance sur l’administration cantonale et les établissements
+<sup>3</sup> D’autres tâches peuvent être confiées au Grand Conseil par la loi.
 
-de droit public.
-Art. 73
+###### Art. 78[^35] Organisation<br>a. Principes
 
-b. Elections
+<sup>1</sup> La loi règle les principes de l’organisation et du déroulement des affaires du Grand Conseil.
 
-1 Le Grand Conseil élit:
+<sup>2</sup> Le Grand Conseil dispose d’un Service du Parlement.
 
-a.
+###### Art. 79 b. Commissions[^36]
 
-16
+<sup>1</sup> Le Grand Conseil peut instituer des commissions permanentes et confier à des commissions ad hoc l’examen préliminaire de certains, objets.
 
-le président du Grand Conseil et les autres membres du Bureau du Grand
-Conseil pour un an;
+<sup>2</sup> Le Conseil d’État et l’administration donnent aux commissions toutes les informations dont elles ont besoin pour leur activité.
 
-Appenzell Rhodes-Extérieures
+<sup>3</sup> La loi peut déléguer certaines compétences mineures aux commissions, à l’exclusion des compétences législatives.[^37]
 
-131.224.1
+###### Art. 80 c. Participation du Conseil d’État[^38]
 
-abis.18 le président et le vice-président du Tribunal supérieur;
-b.19 le président, le vice-président et les autres membres du Tribunal cantonal;
-bbis.20 les présidents et les autres membres des autorités de conciliation;
-c.21 sur proposition du Conseil d’Etat, le chancelier d’Etat;
-d.
+<sup>1</sup> Les membres du Conseil d’État prennent part aux réunions du Grand Conseil.
 
-le chef du Service du Parlement;
+<sup>2</sup> Ils ont une voix consultative et peuvent faire des propositions.
 
-e.
+###### Art. 81 d. Immunité, interdiction de recevoir des instructions[^39]
 
-le Contrôle des finances;
+<sup>1</sup> Les membres du Grand Conseil et du Conseil d’État s’expriment librement devant les Conseils et les commissions; ils ne peuvent être poursuivis sur le plan pénal ou civil que si deux tiers des membres présents en donnent l’autorisation.
 
-f.
+<sup>2</sup> Ils votent et délibèrent sans instructions.[^40]
 
-l’organe de contrôle en matière de protection des données.
+## 8.3 Le Conseil d’État
 
-2 D’autres compétences électorales peuvent être attribuées au Grand Conseil par la
+###### Art. 82 Statut
 
-loi.
-Art. 74
+<sup>1</sup> Le Conseil d’État est l’autorité dirigeante, planificatrice et exécutive supérieure du canton.
 
-c. Législation
+<sup>2</sup> Il dirige l’administration cantonale et exerce la surveillance sur le ministère public et les communes conformément à la loi.[^41]
 
-1 Le Grand Conseil élabore les projets législatifs à l’intention des citoyens. Il peut
+###### Art. 83 Nombre de sièges, activité à plein temps, réélection[^42]
 
-également leur soumettre des propositions subsidiaires.22
-2 Il édicte les lois sous réserve du référendum facultatif (art. 60bis) et les ordonnances
-dans le cadre de la constitution et de la loi.23
-3 Il approuve et dénonce les conventions intercantonales et internationales dans les
+<sup>1</sup> Le Conseil d’État compte cinq membres exerçant leur fonction à plein temps.[^43]
 
-cas où cette compétence n’est attribuée ni aux citoyens (art. 60bis) ni au Conseil
-d’Etat.24
-Art. 75
+<sup>1bis</sup> Ses membres peuvent être réélus trois fois.[^44]
 
-d. Planification
+<sup>2</sup> …[^45]
 
-Le Grand Conseil débat la planification des affaires, des finances et des investissements et les autres planifications importantes du Conseil d’Etat.
-Art. 76
+<sup>3</sup> Le Grand Conseil fixe le traitement et règle la prévoyance professionnelle des conseillers d’État.
 
-e. Compétences financières
+###### Art. 84 Landamman
 
-1 Le Grand Conseil arrête le budget et la quotité de l’impôt en tenant compte du plan
+<sup>1</sup> Le *landamman* préside le Conseil d’État.
 
-financier.
-2 Sous réserve de dispositions légales contraires, il arrête:
+<sup>2</sup> II dirige, planifie et coordonne les travaux du Conseil d’État.
 
-18
-19
-20
-21
-22
-23
-24
+<sup>3</sup> L’élection du *landamman* a lieu tous les deux ans. À la fin d’un mandat complet, il doit se retirer pendant la durée d’un mandat.[^46]
 
-Acceptée en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
-Acceptée en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
-Acceptée en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
-Acceptée en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
-Accepté en votation populaire du 28 sept. 1997. Garantie de l’Ass. féd. du 3 déc. 1998
-(FF 1999 232 art. 1, ch. 2, 1998 3441).
-Accepté en votation populaire du 21 mai 2000. Garantie de l’Ass. féd. du 20 mars 2001
-(FF 2001 1291 art. 1, ch. 4, 2000 4851).
-Accepté en votation populaire du 21 mai 2000. Garantie de l’Ass. féd. du 20 mars 2001
-(FF 2001 1291 art. 1, ch. 4, 2000 4851).
+###### Art. 85[^47]
 
-17
+###### Art. 86 Compétences <br>a. Planification et coordination
 
-131.224.1
+<sup>1</sup> Le Conseil d’État détermine, sous réserve des compétences des citoyens et du Grand Conseil, les objectifs et les moyens de l’activité étatique.[^48]
 
-Constitutions cantonales
+<sup>2</sup> II planifie et coordonne les activités étatiques. Il établit, pour le moyen terme, la planification des affaires et le calendrier, et il élabore à l’intention du Grand Conseil un plan financier, un plan d’investissement et les autres plans importants.
 
-a.
+###### Art. 87 b. Législation
 
-les nouvelles dépenses uniques concernant un même objet qui sont comprises
-entre 1 et 5 pour cent d’une unité fiscale;
+<sup>1</sup> Le Conseil d’État élabore à l’intention du Grand Conseil les actes législatifs et les arrêtés.
 
-b.
+<sup>2</sup> …[^49]
 
-les nouvelles dépenses périodiques comprises entre 0,5 et 1 pour cent d’une
-unité fiscale.
+<sup>3</sup> II édicte des ordonnances dans le cadre de la constitution et de la législation.
 
-Art. 77
+<sup>4</sup> En cas d’urgence, il peut édicter par voie d’ordonnance les dispositions qui sont nécessaires à l’introduction du droit supérieur; ces dispositions doivent être introduites dans le droit ordinaire sans retard.
 
-f. Autres compétences
+<sup>5</sup> Il peut édicter les dispositions nécessaires à l’exécution du droit supérieur, dans la mesure où elles se limitent à l’organisation et aux tâches des autorités cantonales.[^50]
 
-1 Le Grand Conseil
+###### Art. 87<sup>bis</sup>[^51] Relations avec l’extérieur
 
-a.
+<sup>1</sup> Le Conseil d’État définit la collaboration avec la Confédération, les autres cantons et l’étranger et représente le canton à l’extérieur.
 
-exerce les droits de participation que la constitution fédérale25 confère aux
-cantons;
+<sup>2</sup> Il conclut et dénonce les conventions intercantonales et internationales concernant des objets relevant de ses compétences ordinaires.
 
-b.
+<sup>3</sup> Il défend les intérêts du canton auprès de la Confédération.
 
-adopte des arrêtés de principe dans le cadre de ses compétences;
+<sup>4</sup> Il veille au respect des droits de participation du Grand Conseil.
 
-c.
+###### Art. 88 c. Compétences financières
 
-statue sur les recours en grâce;
+<sup>1</sup> Le Conseil d’État arrête le budget et le compte d’État à l’intention du Grand Conseil.
 
-d.
+<sup>2</sup>
 
-statue sur les conflits de compétences qui surgissent entre les autorités supérieures du canton;
+II arrête:
 
-e.26 approuve le compte d’Etat.
-2 Le Grand Conseil peut charger le Conseil d’Etat de procéder à un examen prélimi-
+- a. les dépenses liées et les modifications du patrimoine financier qui ne sont pas limitées;
+- b. les nouvelles dépenses uniques jusqu’à concurrence de 1 pour cent d’une unité fiscale;
+- c. les nouvelles dépenses périodiques jusqu’à concurrence de 0,5 pour cent d’une unité fiscale.
 
-naire des affaires.
-3 D’autres tâches peuvent être confiées au Grand Conseil par la loi.
+###### Art. 89 d. Autres compétences
 
-Art. 78
+<sup>1</sup> Toutes les compétences qui ne sont pas expressément attribuées à un autre organe incombent au Conseil d’État.
 
-Règlement, organisation
+<sup>2</sup>
 
-1 Le Grand Conseil arrête un règlement.
-2 II dispose d’un Service du Parlement.
-3 L’administration cantonale assiste le Grand Conseil dans l’accomplissement de ses
+II lui incombe en particulier:
 
-tâches.
-Art. 79
+- a. de répondre de l’ordre et de la sécurité publics;
+- b.[^52] …
+- c. de rédiger les avis lors des procédures de consultation fédérales;
+- d. de décider, en cas d’urgence, de déposer ou de soutenir un référendum des cantons;
+- e.[^53] d’exécuter la législation ainsi que les jugements entrés en force;
+- f. d’attribuer le droit de cité cantonal;
+- g. de nommer les membres de l’administration cantonale, dans la mesure où aucun autre organe n’est compétent en la matière;
+- h. d’élaborer un rapport de gestion annuel à l’intention du Grand Conseil.
 
-Commissions
+<sup>3</sup> La législation peut attribuer d’autres compétences au Conseil d’État.
 
-1 Le Grand Conseil peut instituer des commissions permanentes et confier à des
+###### Art. 90 e. Situations extraordinaires
 
-commissions ad hoc l’examen préliminaire de certains, objets.
-2 Le Conseil d’Etat et l’administration donnent aux commissions toutes les informa-
+<sup>1</sup> Le Conseil d’État prend des mesures, même sans base légale expresse, pour parer à des troubles effectifs ou imminents de l’ordre et de la sécurité publics ou à des situations de crise sociale.
 
-tions dont elles ont besoin pour leur activité.
-Art. 80
+<sup>2</sup> II doit soumettre immédiatement les ordonnances de nécessité au Grand Conseil pour approbation; celles-ci sont caduques au plus tard un an après leur entrée en vigueur.
 
-Participation du Conseil d’Etat
+###### Art. 91 Collégialité
 
-1 Les membres du Conseil d’Etat prennent part aux réunions du Grand Conseil.
-2 Ils ont une voix consultative et peuvent faire des propositions.
+Le Conseil d’État prend ses décisions selon le principe de la collégialité.
 
-25
-26
+###### Art. 92 Commissions
 
-18
+Des commissions permanentes ou des commissions ad hoc chargées de l’examen préliminaire de certains objets peuvent être instituées par une loi ou une ordonnance ou un arrêté du Conseil d’État.
 
-RS 101
-Acceptée en votation populaire du 21 mai 2000. Garantie de l’Ass. féd. du 20 mars 2001
-(FF 2001 1291 art. 1, ch. 4, 2000 4851).
+###### Art. 93 Administration cantonale
 
-Appenzell Rhodes-Extérieures
+<sup>1</sup> L’administration accomplit ses tâches conformément aux principes de la légalité, de l’efficacité et de la rentabilité.
 
-Art. 81
+<sup>2</sup> La loi règle les grandes lignes de l’organisation de l’administration et la procédure administrative.
 
-131.224.1
+<sup>3</sup> La Chancellerie d’État est l’organe d’état-major, de coordination et de liaison du Conseil d’État et du Grand Conseil; elle est dirigée par le chancelier d’État.
 
-Immunité
+## 8.4 Les tribunaux
 
-Les membres du Grand Conseil et du Conseil d’Etat s’expriment librement devant
-les Conseils et les commissions; ils ne peuvent être poursuivis sur le plan pénal ou
-civil que si deux tiers des membres présents en donnent l’autorisation.
+###### Art. 94 Organes judiciaires
 
-8.3
+<sup>1</sup>
 
-Le Conseil d’Etat
+Le pouvoir judiciaire est exercé par:
 
-Art. 82
+- a.[^54] les autorités de conciliation, en matière civile;
+- b.[^55] …
+- c.[^56] le Tribunal cantonal, chargé de la juridiction civile et pénale en première instance;
+- d.[^57] le Tribunal supérieur, chargé de la juridiction civile, pénale et administrative en tant qu’instance unique ou instance de recours;
+- e.[^58] …
 
-Statut
+<sup>2</sup> La loi règle l’organisation, la procédure et les compétences.
 
-1 Le Conseil d’Etat est l’autorité dirigeante, planificatrice et exécutive supérieure du
+<sup>3</sup> Le Grand Conseil fixe le traitement et règle la prévoyance professionnelle et les indemnités des membres de tribunaux.[^59]
 
-canton.
-2 Il dirige l’administration cantonale et exerce la surveillance sur le ministère public
+###### Art. 95 Obligation de motiver les jugements
 
-et les communes conformément à la loi.27
-Art. 83
+<sup>1</sup> Les jugements doivent être motivés par écrit.
 
-Nombre de sièges, activité principale
+<sup>2</sup> La loi règle les exceptions.
 
-1 Le Conseil d’Etat compte sept membres exerçant leur fonction à titre principal.
-2 La loi fixe les activités qui ne sont pas compatibles avec la fonction de conseiller
+# 9. Régime des finances
 
-d’Etat.
-3 Le Grand Conseil fixe le traitement et règle la prévoyance professionnelle des
+###### Art. 96 Principes généraux
 
-conseillers d’Etat.
-Art. 84
+<sup>1</sup> Le canton et les communes gèrent leurs finances de manière économe, efficace et rentable à moyen terme.
 
-Landamman
+<sup>2</sup> Ils veillent à établir une planification globale en matière financière et en matière d’investissement.
 
-1 Le landamman préside le Conseil d’Etat.
-2 II dirige, planifie et coordonne les travaux du Conseil d’Etat.
-3 L’élection du landamman a lieu tous les quatre ans. A la fin de cette période accomplie pleinement, il doit se retirer pendant un an au moins.28
+<sup>3</sup> De nouvelles tâches ne peuvent être entreprises que si leur financement est réglé.
 
-Art. 8529
-Art. 86
+<sup>4</sup> Des organes de contrôle indépendants de l’administration examinent si les finances sont gérées conformément aux dispositions légales.
 
-Compétences
-a. Planification et coordination
+<sup>5</sup> La loi règle les modalités.
 
-1 Le Conseil d’Etat détermine, sous réserve des compétences des citoyens et du
-
-Grand Conseil, les objectifs et les moyens de l’activité étatique.30
-27
-28
-29
-30
-
-Accepté en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
-Accepté en votation populaire du 27 sept. 1998. Garantie de l’Ass. féd. du 10 juin 1999
-(FF 1999 4784 art. 1, ch. 6, 2299).
-Abrogé en votation populaire du 27 sept. 1998. Garantie de l’Ass. féd. du 10 juin 1999
-(FF 1999 4784 art. 1, ch. 6, 2299).
-Accepté en votation populaire du 28 sept. 1997. Garantie de l’Ass. féd. du 3 déc. 1998
-(FF 1999 232 art. 1, ch. 2, 1998 3441).
-
-19
-
-131.224.1
-
-Constitutions cantonales
-
-2 II planifie et coordonne les activités étatiques. Il établit, pour le moyen terme, la
-
-planification des affaires et le calendrier, et il élabore à l’intention du Grand Conseil
-un plan financier, un plan d’investissement et les autres plans importants.
-Art. 87
-
-b. Législation
-
-1 Le Conseil d’Etat élabore à l’intention du Grand Conseil les actes législatifs et les
-
-arrêtés.
-2 II conclut et dénonce les conventions intercantonales et internationales concernant
-
-des objets relevant de ses compétences ordinaires.
-3 II édicté des ordonnances dans le cadre de la constitution et de la législation.
-4 En cas d’urgence, il peut édicter par voie d’ordonnance les dispositions qui sont
-
-nécessaires à l’introduction du droit supérieur; ces dispositions doivent être introduites dans le droit ordinaire sans retard.
-Art. 88
-
-c. Compétences financières
-
-1 Le Conseil d’Etat arrête le budget et le compte d’Etat à l’intention du Grand
-
-Conseil.
-2 II arrête:
-
-a.
-
-les dépenses liées et les modifications du patrimoine financier qui ne sont pas
-limitées;
-
-b.
-
-les nouvelles dépenses uniques jusqu’à concurrence de 1 pour cent d’une
-unité fiscale;
-
-c.
-
-les nouvelles dépenses périodiques jusqu’à concurrence de 0,5 pour cent
-d’une unité fiscale.
-
-Art. 89
-
-d. Autres compétences
-
-1 Toutes les compétences qui ne sont pas expressément attribuées à un autre organe
-
-incombent au Conseil d’Etat.
-2 II lui incombe en particulier
-
-20
-
-a.
-
-de répondre de l’ordre et de la sécurité publics;
-
-b.
-
-de défendre les intérêts du canton auprès de la Confédération;
-
-c.
-
-de rédiger les avis lors des procédures de consultation fédérales;
-
-d.
-
-de décider, en cas d’urgence, de déposer ou de soutenir un référendum des
-cantons;
-
-e.
-
-d’exécuter les lois, les ordonnances et les arrêtés du Grand Conseil ainsi que
-les jugements entrés en force;
-
-f.
-
-d’attribuer le droit de cité cantonal;
-
-Appenzell Rhodes-Extérieures
-
-131.224.1
-
-g.
-
-de nommer les membres de l’administration cantonale, dans la mesure où
-aucun autre organe n’est compétent en la matière;
-
-h.
-
-d’élaborer un rapport de gestion annuel à l’intention du Grand Conseil.
-
-3 La législation peut attribuer d’autres compétences au Conseil d’Etat.
-
-Art. 90
-
-e. Situations extraordinaires
-
-1 Le Conseil d’Etat prend des mesures, même sans base légale expresse, pour parer à
-
-des troubles effectifs ou imminents de l’ordre et de la sécurité publics ou à des situations de crise sociale.
-2 II doit soumettre immédiatement les ordonnances de nécessité au Grand Conseil
-
-pour approbation; celles-ci sont caduques au plus tard un an après leur entrée en
-vigueur.
-Art. 91
-
-Collégialité
-
-Le Conseil d’Etat prend ses décisions selon le principe de la collégialité.
-Art. 92
-
-Commissions
-
-Des commissions permanentes ou des commissions ad hoc chargées de l’examen
-préliminaire de certains objets peuvent être instituées par une loi ou une ordonnance
-ou un arrêté du Conseil d’Etat.
-Art. 93
-
-Administration cantonale
-
-1 L’administration accomplit ses tâches conformément aux principes de la légalité,
-
-de l’efficacité et de la rentabilité.
-2 La loi règle les grandes lignes de l’organisation de l’administration et la procédure
-
-administrative.
-3 La Chancellerie d’Etat est l’organe d’état-major, de coordination et de liaison du
-
-Conseil d’Etat et du Grand Conseil; elle est dirigée par le chancelier d’Etat.
-
-8.4
-
-Les tribunaux
-
-Art. 94
-
-Organes judiciaires
-
-1 Le pouvoir judiciaire est exercé par:
-
-a.31 les autorités de conciliation, en matière civile;
-b.
-31
-32
-
-...32
-
-Acceptée en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
-Abrogée en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
-
-21
-
-131.224.1
-
-Constitutions cantonales
-
-c.33 le Tribunal cantonal, chargé de la juridiction civile et pénale en première instance;
-d.34 le Tribunal supérieur, chargé de la juridiction civile, pénale et administrative
-en tant qu’instance unique ou instance de recours;
-e.
-
-...35
-
-2 La loi règle l’organisation, la procédure et les compétences.
-3 Le Grand Conseil fixe le traitement et règle la prévoyance professionnelle et les
-
-indemnités des membres de tribunaux.36
-Art. 95
-
-Obligation de motiver les jugements
-
-1 Les jugements doivent être motivés par écrit.
-2 La loi règle les exceptions.
-
-9.
-
-Régime des finances
-
-Art. 96
-
-Principes généraux
-
-1 Le canton et les communes gèrent leurs finances de manière économe, efficace et
-
-rentable à moyen terme.
-2 Ils veillent à établir une planification globale en matière financière et en matière
-
-d’investissement.
-3 De nouvelles tâches ne peuvent être entreprises que si leur financement est réglé.
-4 Des organes de contrôle indépendants de l’administration examinent si les finances
-
-sont gérées conformément aux dispositions légales.
-5 La loi règle les modalités.
-
-Art. 97
-
-Ressources financières
+###### Art. 97 Ressources financières
 
 Le canton tire ses ressources:
 
-33
-34
-35
-36
+- a. de la perception d’impôts et d’autres contributions publiques;
+- b. du rendement de sa fortune;
+- c. des prestations de la Confédération et de tiers;
+- d. de la conclusion de prêts et d’emprunts.
 
-22
+###### Art. 98 Impôts et autres contributions publiques
 
-a.
+<sup>1</sup> Le canton et les communes imposent le revenu et la fortune des personnes physiques ainsi que le bénéfice et le capital des personnes morales.
 
-de la perception d’impôts et d’autres contributions publiques;
+<sup>2</sup> La loi peut prévoir d’autres contributions publiques cantonales ou communales.
 
-b.
+<sup>3</sup> Le régime fiscal se fonde sur le principe de l’égalité de droit et tient compte de la capacité économique des contribuables.
 
-du rendement de sa fortune;
+###### Art. 99 Dépenses
 
-c.
+Toute dépense présuppose une base juridique, un crédit et une décision de l’organe financièrement compétent.
 
-des prestations de la Confédération et de tiers;
+# 10. Communes
 
-d.
+###### Art. 100 Communes municipales
 
-de la conclusion de prêts et d’emprunts.
+<sup>1</sup> La commune municipale est le seul type de commune existant dans le canton.
 
-Acceptée en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
-Acceptée en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
-Abrogée en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
-Accepté en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
+<sup>2</sup> La commune municipale est une collectivité de droit public dotée de la personnalité juridique.
 
-Appenzell Rhodes-Extérieures
+<sup>3</sup> Elle remplit toutes les tâches locales qui n’incombent pas à la Confédération ou au canton et qu’il n’est pas opportun de laisser à des particuliers.
 
-Art. 98
+###### Art. 101 Autonomie
 
-131.224.1
+<sup>1</sup> L’autonomie communale est garantie. Le droit cantonal et le droit fédéral déterminent son étendue.
 
-Impôts et autres contributions publiques
+<sup>2</sup> Les organes cantonaux accordent aux communes la plus grande autonomie possible.
 
-1 Le canton et les communes imposent le revenu et la fortune des personnes physi-
+###### Art. 102 Organisation
 
-ques ainsi que le bénéfice et le capital des personnes morales.
-2 La loi peut prévoir d’autres contributions publiques cantonales ou communales.
-3 Le régime fiscal se fonde sur le principe de l’égalité de droit et tient compte de la
+<sup>1</sup> Dans le cadre de la constitution et de la loi, les communes fixent leur organisation dans un règlement communal.
 
-capacité économique des contribuables.
-Art. 99
+<sup>2</sup> Le règlement communal doit être approuvé par le peuple; il est soumis à la sanction du Conseil d’État.
 
-Dépenses
+<sup>3</sup> Les communes peuvent instituer un parlement communal.
 
-Toute dépense présuppose une base juridique, un crédit et une décision de l’organe
-financièrement compétent.
+###### Art. 103 Relations des communes entre elles et avec le canton
 
-10.
+<sup>1</sup> Dans l’accomplissement de leurs tâches, les communes collaborent entre elles, avec le canton et, le cas échéant, avec des communes d’autres cantons.
 
-Communes
+<sup>2</sup> Elles peuvent, avec l’approbation du Conseil d’État, créer des syndicats de communes et participer à d’autres organisations.
 
-Art. 100
+<sup>3</sup> Le Conseil d’État peut contraindre deux ou plusieurs communes à collaborer lorsqu’une tâche ne peut être accomplie autrement.
 
-Communes municipales
-
-1 La commune municipale est le seul type de commune existant dans le canton.
-2 La commune municipale est une collectivité de droit public dotée de la personnalité
-juridique.
-3 Elle remplit toutes les tâches locales qui n’incombent pas à la Confédération ou au
-
-canton et qu’il n’est pas opportun de laisser à des particuliers.
-Art. 101
-
-Autonomie
-
-1 L’autonomie communale est garantie. Le ’droit cantonal et le droit fédéral détermi-
-
-nent son étendue.
-2 Les organes cantonaux accordent aux communes la plus grande autonomie possi-
-
-ble.
-Art. 102
-
-Organisation
-
-1 Dans le cadre de la constitution et de la loi, les communes fixent leur organisation
-
-dans un règlement communal.
-2 Le règlement communal doit être approuvé par le peuple; il est soumis à la sanction
-
-du Conseil d’Etat.
-3 Les communes peuvent instituer un parlement communal.
-
-Art. 103
-
-Relations des communes entre elles et avec le canton
-
-1 Dans l’accomplissement de leurs tâches, les communes collaborent entre elles, avec
-
-le canton et, le cas échéant, avec des communes d’autres cantons.
-2 Elles peuvent, avec l’approbation du Conseil d’Etat, créer des syndicats de com-
-
-munes et participer à d’autres organisations.
-
-23
-
-131.224.1
-
-Constitutions cantonales
-
-3 Le Conseil d’Etat peut contraindre deux ou plusieurs communes à collaborer lors-
-
-qu’une tâche ne peut être accomplie autrement.
-Art. 104
-
-Péréquation financière
+###### Art. 104 Péréquation financière
 
 La péréquation financière a pour but d’équilibrer la charge fiscale des communes.
-Art. 105
 
-Droit de vote
+###### Art. 105 Droit de vote
 
-1 Le droit de vote appartient à toute personne qui a le droit de vote en matière canto-
+<sup>1</sup> Le droit de vote appartient à toute personne qui a le droit de vote en matière cantonale.
 
-nale.
-2 Les communes peuvent en outre accorder le droit de vote aux étrangers qui sont
+<sup>2</sup> Les communes peuvent en outre accorder le droit de vote aux étrangers qui sont domiciliés en Suisse depuis dix ans, dont cinq ans dans le canton, et qui en font la demande.
 
-domiciliés en Suisse depuis dix ans, dont cinq ans dans le canton, et qui en font la
-demande.
-Art. 106
+###### Art. 106 Droit d’initiative
 
-Droit d’initiative
+<sup>1</sup> L’initiative peut demander l’adoption, la modification ou l’abrogation des règlements et des arrêtés qui sont sujets au référendum obligatoire ou au référendum facultatif.
 
-1 L’initiative peut demander l’adoption, la modification ou l’abrogation des règle-
+<sup>2</sup> L’initiative peut être conçue en termes généraux ou rédigée de toutes pièces.
 
-ments et des arrêtés qui sont sujets au référendum obligatoire ou au référendum
-facultatif.
-2 L’initiative peut être conçue en termes généraux ou rédigée de toutes pièces.
-3 Lorsqu’une initiative vise à l’adoption ou à la modification de plans ou de prescriptions soumis à une procédure d’opposition, seul le projet conçu en termes généraux
-est admis.
-4 Au demeurant, les art 51, al 1, 52, 54 et 55 sont applicables par analogie.
+<sup>3</sup> Lorsqu’une initiative vise à l’adoption ou à la modification de plans ou de prescriptions soumis à une procédure d’opposition, seul le projet conçu en termes généraux est admis.
 
-Art. 107
+<sup>4</sup> Au demeurant, les art 51, al 1, 52, 54 et 55 sont applicables par analogie.
 
-Loi communale
+###### Art. 107 Loi communale
 
 La loi règle en particulier les grandes lignes de l’organisation communale, la surveillance sur les communes et les finances.
 
-11.
+# 11. Collectivités et établissements de droit public
 
-Collectivités et établissements de droit public
+###### Art. 108
 
-Art. 108
-Dans la mesure où la loi le prévoit, des tâches publiques peuvent être accomplies par
-des collectivités et établissements de droit public.
+Dans la mesure où la loi le prévoit, des tâches publiques peuvent être accomplies par des collectivités et établissements de droit public.
 
-24
+# 12. État et Église
 
-Appenzell Rhodes-Extérieures
+## 12.1 Communautés religieuses de droit public
 
-12.
-12.1
+###### Art. 109 a. Principe; autonomie
 
-Etat et Eglise
-Communautés religieuses de droit public
+<sup>1</sup> L’Église réformée évangélique et l’Église catholique romaine sont des collectivités de droit public autonomes.
 
-Art. 109
+<sup>2</sup> Les communautés religieuses règlent librement leurs affaires intérieures. Elles sont habilitées à percevoir des impôts auprès de leurs membres.
 
-a. Principe; autonomie
+<sup>3</sup> Les arrêtés et les décisions des autorités ecclésiastiques ne peuvent faire l’objet de recours auprès d’organes de l’État.
 
-131.224.1
+###### Art. 110 b. Appartenance
 
-1 L’Eglise réformée évangélique et l’Eglise catholique romaine sont des collectivités
+L’appartenance à une Église est réglée par les statuts de celle-ci. Le droit de sortir d’une Église par une déclaration écrite est garanti.
 
-de droit public autonomes.
-2 Les communautés religieuses règlent librement leurs affaires intérieures. Elles sont
+## 12.2 Autres communautés religieuses
 
-habilitées à percevoir des impôts auprès de leurs membres.
-3 Les arrêtés et les décisions des autorités ecclésiastiques ne peuvent faire l’objet de
+###### Art. 111
 
-recours auprès d’organes de l’Etat.
-Art. 110
+Les autres communautés religieuses sont régies par le droit civil. Le Grand Conseil peut les reconnaître comme collectivités de droit public si leurs statuts ne contreviennent pas au droit fédéral et cantonal.
 
-b. Appartenance
+# 13. Révision de la constitution
 
-L’appartenance à une Eglise est réglée par les statuts de celle-ci. Le droit de sortir
-d’une Eglise par une déclaration écrite est garanti.
+###### Art. 112 Principe
 
-12.2
+<sup>1</sup> La constitution peut en tout temps faire l’objet d’une révision totale ou partielle.
 
-Autres communautés religieuses
+<sup>2</sup> Les révisions constitutionnelles se déroulent selon la procédure applicable aux lois.
 
-Art. 111
-Les autres communautés religieuses sont régies par le droit civil. Le Grand Conseil
-peut les reconnaître comme collectivités de droit public si leurs statuts ne contreviennent pas au droit fédéral et cantonal.
+###### Art. 113 Révision partielle
 
-13.
+La révision partielle permet de modifier une disposition ou plusieurs dispositions intrinsèquement liées.
 
-Révision de la constitution
+###### Art. 114 Révision totale
 
-Art. 112
+<sup>1</sup> Le Grand Conseil examine tous les vingt ans, à compter de l’entrée en vigueur de la présente constitution, s’il convient d’entreprendre une révision totale.
 
-Principe
+<sup>2</sup> La décision d’entreprendre une révision totale doit être soumise aux citoyens. Ceux-ci décident par ailleurs si la révision doit être entreprise par le Grand Conseil ou par une assemblée constituante.[^60]
 
-1 La constitution peut en tout temps faire l’objet d’une révision totale ou partielle.
-2 Les révisions constitutionnelles se déroulent selon la procédure applicable aux lois.
+# 14. Dispositions finales et transitoires
 
-Art. 113
+###### Art. 115 Communes bourgeoises
 
-Révision partielle
+<sup>1</sup> Une commune bourgeoise est réputée dissoute de plein droit si, dans les cinq ans qui suivent l’entrée en vigueur de la présente constitution, elle n’est pas transformée par décision de ses membres en corporation de droit public.
 
-La révision partielle permet de modifier une disposition ou plusieurs dispositions
-intrinsèquement liées.
-Art. 114
+<sup>2</sup> À la dissolution de la commune bourgeoise, la commune municipale lui est subrogée dans tous ses droits et obligations.
 
-Révision totale
+###### Art. 116 Édifices ecclésiastiques
 
-1 Le Grand Conseil examine tous les vingt ans, à compter de l’entrée en vigueur de la
+Lorsque les édifices ecclésiastiques appartiennent à la commune municipale, les droits de co-utilisation doivent être réglés et un accord relatif à l’utilisation et à l’entretien conclu dans les cinq ans qui suivent l’entrée en vigueur de la présente constitution.
 
-présente constitution, s’il convient d’entreprendre une révision totale.
+###### Art. 117[^61]
 
-25
+###### Art. 117<sup>bis</sup>[^62]
 
-131.224.1
+###### Art. 117<sup>ter</sup>[^63] Période de fonction
 
-Constitutions cantonales
+<sup>1</sup> Les incompatibilités découlant de la présente révision partielle de la constitution sont éliminées jusqu’à la fin de la période de fonction en cours.
 
-2 La
+<sup>2</sup> Au moment de l’entrée en vigueur de la présente révision partielle, les membres du Tribunal administratif élus pour la période de fonction en cours deviennent membres du Tribunal supérieur, jusqu’à la fin de la période.
 
-décision d’entreprendre une révision totale doit être soumise aux citoyens.
-Ceux-ci décident par ailleurs si la révision doit être entreprise par le Grand Conseil
-ou par une assemblée constituante.37
+<sup>3</sup> Les médiateurs élus par les citoyens des communes traitent d’ici à la fin de la période de fonction en cours les demandes de médiation qui leur parviennent jusqu’au 31 décembre 2010.
 
-14.
+###### Art. 118 Entrée en vigueur; abrogation
 
-Dispositions finales et transitoires
+<sup>1</sup> Après l’octroi de la garantie fédérale, la présente constitution entre en vigueur le 1<sup>er</sup> mai 1996.
 
-Art. 115
+<sup>2</sup> La constitution du canton d’Appenzell Rhodes-Extérieures du 26 avril 1908 est abrogée simultanément.
 
-Communes bourgeoises
+# Index des matières
 
-1 Une commune bourgeoise est réputée dissoute de plein droit si, dans les cinq ans
-
-qui suivent l’entrée en vigueur de la présente constitution, elle n’est pas transformée
-par décision de ses membres en corporation de droit public.
-2 A la dissolution de la commune bourgeoise, la commune municipale lui est subro-
-
-gée dans tous ses droits et obligations.
-Art. 116
-
-Edifices ecclésiastiques
-
-Lorsque les édifices ecclésiastiques appartiennent à la commune municipale, les
-droits de co-utilisation doivent être réglés et un accord relatif à l’utilisation et à
-l’entretien conclu dans les cinq ans qui suivent l’entrée en vigueur de la présente
-constitution.
-Art. 11738
-Art. 117bis 39
-Art. 117ter 40
-
-Période de fonction
-
-1 Les incompatibilités découlant de la présente révision partielle de la constitution
-
-sont éliminées jusqu’à la fin de la période de fonction en cours.
-2 Au moment de l’entrée en vigueur de la présente révision partielle, les membres du
-
-Tribunal administratif élus pour la période de fonction en cours deviennent membres
-du Tribunal supérieur, jusqu’à la fin de la période.
-3 Les médiateurs élus par les citoyens des communes traitent d’ici à la fin de la
-
-période de fonction en cours les demandes de médiation qui leur parviennent jusqu’au 31 décembre 2010.
-
-37
-38
-39
-40
-
-26
-
-Accepté en votation populaire du 28 sept. 1997. Garantie de l’Ass. féd. du 3 déc. 1998
-(FF 1999 232 art. 1, ch. 2, 1998 3441).
-Abrogé en votation populaire du 27 sept. 1998. Garantie de l’Ass. féd. du 10 juin 1999
-(FF 1999 4784 art. 1, ch. 6, 2299).
-Abrogé en votation populaire du 27 sept. 1998. Garantie de l’Ass. féd. du 10 juin 1999
-(FF 1999 4784 art. 1, ch. 6, 2299).
-Accepté en votation populaire du 13 juin 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1, ch. 6, 4149).
-
-Appenzell Rhodes-Extérieures
-
-Art. 118
-
-131.224.1
-
-Entrée en vigueur; abrogation
-
-1 Après l’octroi de la garantie fédérale, la présente constitution entre en vigueur le
-
-1er mai 1996.
-2 La constitution du canton d’Appenzell Rhodes-Extérieures du 26 avril 1908 est
-
-abrogée simultanément.
-
-27
-
-131.224.1
-
-Constitutions cantonales
-
-Index des matières
 Les chiffres renvoient aux articles et divisions d’articles de la constitution
-Acquisition et la perte des droits de cité
-v. Droit de cité
-Actes normatifs, contrôle 613
-Administration, cantonale 93
-Adultes, formation 381
-Agriculture et sylviculture 44
-Aménagement du territoire 31
-Appartenance à une Eglise 110
-Approvisionnement en eau et énergie 33
-Arbitraire, Interdiction de l’arbitraire 8
+
+**Acquisition et la perte des droits de cité** v. Droit de cité
+
+**Actes normatifs**, contrôle 61<sup>3</sup>
+
+**Administration**, cantonale 93
+
+**Adultes**, formation 38<sup>1</sup>
+
+**Agriculture**et sylviculture44
+
+**Aménagement du territoire** 31
+
+**Appartenance**à une Église110
+
+**Approvisionnement** en eau et énergie 33
+
+**Arbitraire**, Interdiction de l’arbitraire 8
+
 Arrêtés de principe
-– citoyens 601d
-– Grand Conseil 771b
-Assemblée constituante 1142
-Assistance judiciaire 20
-Assurance des bâtiments et biens-fonds
-46
-Assurance des cultures 46
+
+- – citoyens 60<sup>1d</sup>
+- – Grand Conseil 77<sup>1b</sup>
+
+**Assemblée constituante** 114<sup>2</sup>
+
+**Assistance judiciaire** 20
+
+**Assurance des bâtiments et biens-fonds** 46
+
+**Assurance des cultures** 46
+
 Autonomie
-– des communes 101
-– des communautés religieuses 109
-Autorités 61–95
-Banque cantonale 45
-Bonne foi 8
-Budget 761
-Buts sociaux 25
+
+- – des communes 101
+- – des communautés religieuses 109
+
+**Autorités** 61–95
+
+**Banque cantonale** 45
+
+**Bonne foi**8
+
+**Budget**76<sup>1</sup>
+
+**Buts sociaux** 25
+
 Canton
-– administration 93
-– banque cantonale 2
-– principes 1
-– territoire cantonal 2
-– Tribunal cantonal 941c, v. aussi Tribunaux
-Censure, interdiction d’exercer un
-contrôle 122
-Chancelier d’Etat
-– direction des la Chancellerie d’Etat 933
-– élection 731c
-Chancellerie d’Etat 933
+
+- – administration 93
+- – banque cantonale 2
+- – principes 1
+- – territoire cantonal 2
+- – Tribunal cantonal 94<sup>1c</sup>, v. aussi Tribunaux
+
+**Censure**, interdiction d’exercer un contrôle 12<sup>2</sup>
+
+Chancelier d’État
+
+- – direction des la Chancellerie d’État 93<sup>3</sup>
+- – élection 73<sup>1c</sup>
+
+**Chancellerie d’État** 93<sup>3</sup>
+
 Citoyens
-– compétences 60
 
-28
+- – compétences 60
+- – délégation de compétences 68<sup>1</sup>
+- – v. aussi Droit de cité, Droit de vote, Élections
 
-– délégation de compétences 681
-– v. aussi Droit de cité, Droit de vote,
-Elections
 Collaboration
-– avec la Confédération et les autres
-cantons 12 et 3
-– des communes avec le canton 103
-– des communes entre elles 103
-– régionale 273
-Collectivités de droit public 108, 1002
-– communautés religieuses 109–111
-Collégialité 91
-Commissions
-– du Grand Conseil 79
-– du Conseil d’Etat 92
-Commun, vie en commun
-– protection 10
-Communautés religieuses 109–111
-Commune municipale 100
-– comme successeur de la commune
-bourgeoise 1152
-Communes 2, 100–107
-– autonomie communale 101
-– communes bourgeoises 115
-– droit de cité 3
-– droit de vote 105
-– droit d’initiative 106
-– loi communale 107
-– organisation 102
-– parlement communal 1023
-– péréquation financière 104
-– relations des communes entre elles et
-avec le canton 103
-– syndicats 103
-– types 100
-Communes bourgeoises 115
-Compétences, conflits 771d
-– citoyens 60, 60bis
-– commune municipale 1003
-– Conseil d’Etat 82–93
-– Grand Conseil 72–77
-– tribunaux 94
-Compétences financières v. aussi Finances
-– Conseil d’Etat 88
-– Grand Conseil 76, 771e
 
-Appenzell Rhodes-Extérieures
+- – avec la Confédération et les autres cantons 1<sup>2 et 3</sup>
+- – des communes avec le canton 103
+- – des communes entre elles 103
+- – régionale 27<sup>3</sup>
+
+**Collectivités** de droit public 108, 100<sup>2</sup>
+
+- – communautés religieuses 109–111
+
+**Collégialité** 91
+
+Commissions
+
+- – du Grand Conseil 79
+- – du Conseil d’État 92
+
+Commun, vie en commun
+
+- – protection 10
+
+**Communautés religieuses** 109–111
+
+**Commune municipale** 100
+
+- – comme successeur de la commune bourgeoise 115<sup>2</sup>
+
+**Communes** 2, 100–107
+
+- – autonomie communale 101
+- – communes bourgeoises 115
+- – droit de cité 3
+- – droit de vote 105
+- – droit d’initiative 106
+- – loi communale 107
+- – organisation 102
+- – parlement communal 102<sup>3</sup>
+- – péréquation financière 104
+- – relations des communes entre elles et avec le canton 103
+- – syndicats 103
+- – types 100
+
+**Communes bourgeoises** 115
+
+Compétences, conflits 77<sup>1d</sup>
+
+- – citoyens 60, 60<sup>bis</sup>
+- – commune municipale 100<sup>3</sup>
+- – Conseil d’État 82–93
+- – Grand Conseil 72–77
+- – tribunaux 94
+
+**Compétences financières** v. aussi Finances
+
+- – Conseil d’État 88
+- – Grand Conseil 76, 77<sup>1e</sup>
 
 Compétences législatives
-– citoyens 51, 601
-– Conseil d’Etat 87
-– Grand Conseil 74
-Compte d’Etat 77 1e
+
+- – citoyens 51, 60<sup>1</sup>
+- – Conseil d’État 87
+- – Grand Conseil 74
+
+**Compte d’État** 77 <sup>1e</sup>
+
 Confédération
-– coopération 12 et 3
-Conflits de compétences 771d
-Conseil des Etats
-– élection 602c
-Conseil d’Etat
-– collaboration avec le Grand Conseil 80
-– collégialité 91
-– commissions 92
-– compétences 86–90
-– durée du mandat 65
-– élection 602
-– Landamman 84
-– limite d’âge 66
-– sièges, activité principale 83
-– statut 80
+
+- – coopération 1<sup>2 et 3</sup>
+
+**Conflits de compétences**77<sup>1d</sup>
+
+Conseil des États
+
+- – élection 60<sup>2c</sup>
+
+Conseil d’État
+
+- – collaboration avec le Grand Conseil 80
+- – collégialité 91
+- – commissions 92
+- – compétences 86–90
+- – durée du mandat 65
+- – élection 60<sup>2</sup>
+- – *landamman* 84
+- – limite d’âge 66
+- – sièges, activité principale 83
+- – statut 80
+
 Conseil juridique
-– en cas de privation de liberté 216
-Constitution
-– garantie fédérale 118
-– révision v. Révision
-Construction 31
-Consultations 57
-Contributions v. Impôts
-Contrôle des finances 964
-– élection 731e
-Conventions intercantonales et internationales, compétences 60bis b, 743, 872
-Croyance et conscience, liberté 7
-Culture 491
-Déchets 35
-Délégation de compétences 68
-Dépenses, v. aussi Compétences financières
-– conditions 99
-– dépenses liées 882a
-Détention, garanties 21
-Devoirs de la personne 26
-Dignité humaine 4
-Discrimination, interdiction 5
-Documents officiels, consultation 123
-Domaine public, manifestations 172
-Dommages-intérêts v. Responsabilité
-Données, protection 15
-– organe de contrôle, élection 731f
 
-131.224.1
+- – en cas de privation de liberté 21<sup>6</sup>
 
-Droit d’association professionnelle et
-de groupement syndical 19
+**Constitution**
+
+- – garantie fédérale118
+- – révision v. Révision
+
+**Construction** 31
+
+**Consultations** 57
+
+**Contributions** v. Impôts
+
+**Contrôle des finances** 96<sup>4</sup>
+
+- – élection 73<sup>1e</sup>
+
+**Conventions intercantonales et internationales**, compétences 60<sup>bis b</sup>, 74<sup>3</sup>, 87<sup>2</sup>
+
+**Croyance et conscience**, liberté 7
+
+**Culture**49<sup>1</sup>
+
+**Déchets** 35
+
+**Délégation** de compétences 68
+
+**Dépenses**, v. aussi Compétences financières
+
+- – conditions 99
+- – dépenses liées 88<sup>2a</sup>
+
+**Détention**, garanties 21
+
+**Devoirs de la personne**26
+
+**Dignité humaine** 4
+
+**Discrimination**, interdiction 5
+
+**Documents officiels**, consultation 12<sup>3</sup>
+
+**Domaine public**, manifestations 17<sup>2</sup>
+
+**Dommages-intérêts** v. Responsabilité
+
+**Données**, protection 15
+
+- – organe de contrôle, élection 73<sup>1f</sup>
+
+**Droit d’association professionnelle et de groupement syndical** 19
+
 Droit de cité
-– généralités 3
-– compétence 892f
-Droit d’être entendues 204
+
+- – généralités 3
+- – compétence 89<sup>2f</sup>
+
+**Droit d’être entendues**20<sup>4</sup>
+
 Droit de vote
-– aux communes 105
-– en général 50
-– étrangers 1052
-Droits fondamentaux 4–23
-– champ d’application 22
-– restriction 23
-Droits politiques 50–60bis
-Droits sociaux 24
-Durée du mandat 65
-Eau
-– approvisionnement 33
-– protection 29, 33
-Ecole 36–38
-Economie
-– liberté économique 19
-– ordre économique 43-47
-Edifices ecclésiastiques 116
-Education 36–38
-Egalité de droit 5
-Egalité entre hommes et femmes 6
-Eglise 109–111
-Elections
-– Chancelier d’Etat 731c
-– Conseil des Etats 602c
-– Conseil d’Etat 602
-– Contrôle des finances 731e
-– Grand Conseil 71
-– médiateur 941a
-– organe de contrôle en matière de
-protection des données 731f
-– président du Grand Conseil et les
-autres membres du Bureau, 731a
-– procureur général 731c
-– Service du Parlement 731d
-– Tribunal cantonal 731b
-– Tribunal des mineurs 731b
-– Tribunal supérieur 602, 731abis
-Eligibilité 62
-Emplois 40
-Energie 34
-Enfants, protection 242, 41
-Entrée en vigueur 118
-Environnement, protection 29
 
-29
+- – aux communes 105
+- – en général 50
+- – étrangers 105<sup>2</sup>
 
-131.224.1
+**Droits fondamentaux** 4–23
 
-Essence des droits fondamentaux 234
-Etablissements d’accueil, surveillance
-394
-Etablissements de droit public 108
-Etat et Eglise 109–111
-Etrangers
-– champ d’application des droits fondamentaux 222
-– droit de vote 1052
-Expropriation 182
-Famille 10, 41
-Finances, régime des finances 96–99
-Forêts, maintien 443
-Formation 36–38
+- – champ d’application 22
+- – restriction 23
+
+**Droits politiques** 50–60<sup>bis</sup>
+
+**Droits sociaux** 24
+
+**Durée du mandat** 65
+
+**Eau**
+
+- – approvisionnement 33
+- – protection 29, 33
+
+**École** 36–38
+
+**Économie**
+
+- – liberté économique19
+- – ordre économique 43-47
+
+**Édifices ecclésiastiques**116
+
+**Éducation** 36–38
+
+**Égalité de droit** 5
+
+**Égalité entre hommes et femmes** 6
+
+**Église** 109–111
+
+Élections
+
+- – Chancelier d’État 73<sup>1c</sup>
+- – Conseil des États 60<sup>2c</sup>
+- – Conseil d’État 60<sup>2</sup>
+- – Contrôle des finances 73<sup>1e</sup>
+- – Grand Conseil 71
+- – médiateur 94<sup>1a</sup>
+- – organe de contrôle en matière de protection des données 73<sup>1f</sup>
+- – président du Grand Conseil et les autres membres du Bureau, 73<sup>1a</sup>
+- – procureur général 73<sup>1c</sup>
+- – Service du Parlement 73<sup>1d</sup>
+- – Tribunal cantonal 73<sup>1b</sup>
+- – Tribunal des mineurs 73<sup>1b</sup>
+- – Tribunal supérieur 60<sup>2</sup>, 73<sup>1abis</sup>
+
+**Éligibilité** 62
+
+**Emplois**40
+
+**Énergie** 34
+
+**Enfants**, protection 24<sup>2</sup>, 41
+
+**Entrée en vigueur**118
+
+**Environnement**, protection29
+
+**Essence des droits fondamentaux**23<sup>4</sup>
+
+**Établissements d’accueil**, surveillance 39<sup>4</sup>
+
+**Établissements de droit public**108
+
+**État et Église**109–111
+
+Étrangers
+
+- – champ d’application des droits fondamentaux 22<sup>2</sup>
+- – droit de vote 105<sup>2</sup>
+
+**Expropriation** 18<sup>2</sup>
+
+**Famille** 10, 41
+
+**Finances**, régime des finances 96–99
+
+**Forêts**, maintien44<sup>3</sup>
+
+**Formation** 36–38
+
 Garanties
-– en cas de privation de liberté 21
-– garanties de procédure 20
-– propriété 18
-Grâce 771c
+
+- – en cas de privation de liberté 21
+- – garanties de procédure 20
+- – propriété 18
+
+**Grâce** 77<sup>1c</sup>
+
 Grand Conseil
-– commissions 79
-– compétences 72–77
-– composition / élection 71, 731a
-– durée du mandat 65
-– immunité 81
-– organisation 78
-– participation du Conseil d’Etat 80
-Handicapées 42
-Hautes écoles 382
-Hôpitaux et institutions publiques et
-privées de santé 48
-Immunité 81
-Impôts et contributions 97a, 98, 69b
-– communautés religieuses 109
-Incompatibilité 63, 832
-Information, liberté 12
-Information, obligation d’informer,
-publicité des débats 67
-Initiative populaire 51–55
-– aux communes 106
-– contre-projet; double oui 54
-– forme 52
-– initiative de type unique 53
-– objet, nombre de signatures 51
-– procédure 55
-– procédure, unité de la matière 552a
-Innocence, présomption 203
-Intervention populaire 56
-Jardins d’enfants 37
 
-30
+- – commissions 79
+- – compétences 72–77
+- – composition / élection 71, 73<sup>1a</sup>
+- – durée du mandat 65
+- – immunité 81
+- – organisation 78
+- – participation du Conseil d’État 80
 
-Constitutions cantonales
+**Handicapées** 42
 
-Jeunes 41
-Juges
-– durée du mandat 65
-– juges indépendants, impartiaux et
-établis par la loi 201
-– limite d’âge 66
-Justice, garanties 20/21
-Landamman
-– fonction au Conseil d’Etat 84
+**Hautes écoles** 38<sup>2</sup>
+
+**Hôpitaux** et institutions publiques et privées de santé 48
+
+**Immunité** 81
+
+**Impôts** et contributions 97<sup>a</sup>, 98, 69<sup>b</sup>
+
+- – communautés religieuses 109
+
+**Incompatibilité** 63, 83<sup>2</sup>
+
+**Information**, liberté 12
+
+**Information**, obligation d’informer, publicité des débats 67
+
+**Initiative populaire** 51–55
+
+- – aux communes 106
+- – contre-projet; double oui 54
+- – forme 52
+- – initiative de type unique 53
+- – objet, nombre de signatures 51
+- – procédure55
+- – procédure, unité de la matière55<sup>2a</sup>
+
+**Innocence**, présomption 20<sup>3</sup>
+
+**Intervention populaire** 56
+
+**Jardins d’enfants** 37
+
+**Jeunes** 41
+
+**Juges**
+
+- – durée du mandat 65
+- – juges indépendants, impartiaux et établis par la loi 20<sup>1</sup>
+- – limite d’âge 66
+
+**Justice**, garanties 20/21
+
+*Landamman*
+
+- – fonction au Conseil d’État 84
+
 Législation
-– formes 69
-– v. aussi Compétences législatives
-Liberté d’association et de réunion 17
-Liberté de l’art 14
-Liberté de la science et droit
-d’enseigner 13
-Liberté d’établissement 11
-Liberté d’opinion et d’information 12
-Liberté économique 19
-Liberté personnelle 9
-Limite d’âge 66
-Loi
-– forme légale prévue 69
-Loisirs 493
-Majoritaire, système majoritaire 714
-Manifestations 172
-Mariage
-– protection 10
-Médiateur 941a
-Mesures de type incitatif (protection de
-l’environnement) 294
-Mineurs
-– champ d’application des droits fondamentaux 223
-Motivation des jugements, obligation 95
-Nature, protection 29
-Ordonnances de nécessité 902
-Ordre et sécurité 172, 28, 892a, 901
-Participation, droits 56/57, 771a
-Patrimoine, protection 30
-Paysage, protection 30
-Péréquation financière 104
-Personne, liberté personnelle 9
-Personnes âgées 41
-Personnes handicapées 42
-Pétition, droit 16
 
-Appenzell Rhodes-Extérieures
+- – formes 69
+- – v. aussi Compétences législatives
+
+**Liberté d’association et de réunion**17
+
+**Liberté de l’art** 14
+
+**Liberté de la science et droit d’enseigner**13
+
+**Liberté d’établissement** 11
+
+**Liberté d’opinion et d’information** 12
+
+**Liberté économique**19
+
+**Liberté personnelle**9
+
+**Limite d’âge** 66
+
+Loi
+
+- – forme légale prévue 69
+
+**Loisirs** 49<sup>3</sup>
+
+**Majoritaire**, système majoritaire 71<sup>4</sup>
+
+**Manifestations** 17<sup>2</sup>
+
+Mariage
+
+- – protection 10
+
+**Médiateur** 94<sup>1a</sup>
+
+**Mesures de type incitatif** (protection de l’environnement) 29<sup>4</sup>
+
+Mineurs
+
+- – champ d’application des droits fondamentaux 22<sup>3</sup>
+
+**Motivation des jugements**, obligation 95
+
+**Nature**, protection 29
+
+**Ordonnances de nécessité** 90<sup>2</sup>
+
+**Ordre** et sécurité 17<sup>2</sup>, 28, 89<sup>2a</sup>, 90<sup>1</sup>
+
+**Participation**, droits 56/57, 77<sup>1a</sup>
+
+**Patrimoine**, protection 30
+
+**Paysage**, protection 30
+
+**Péréquation financière** 104
+
+**Personne**, liberté personnelle9
+
+**Personnes âgées** 41
+
+**Personnes handicapées** 42
+
+**Pétition**, droit 16
 
 Planification
-– aménagement du territoire 31
-– Conseil d’Etat 821, 86
-– en matière financière et
-d’investissement 962
-– Grand Conseil 75
-Planification globale en matière financière 962, 862, 75, 761
-Prestations personnelles 262
-Principe du pollueur-payeur 296
-Privation de liberté 21
+
+- – aménagement du territoire 31
+- – Conseil d’État 82<sup>1</sup>, 86
+- – en matière financière et d’investissement 96<sup>2</sup>
+- – Grand Conseil 75
+
+**Planification globale en matière financière**96<sup>2</sup>, 86<sup>2</sup>, 75, 76<sup>1</sup>
+
+**Prestations personnelles**26<sup>2</sup>
+
+**Principe du pollueur-payeur**29<sup>6</sup>
+
+**Privation de liberté** 21
+
 Procureur général
-– élection 731c
-Profession, libre choix de la 19
-Professions médicales et paramédicales
-485 et 6
-Promotion économique 43
-Proportionnel, système proportionnel
-714
-Propriété, garantie 18
-Protection de l’environnement et de la
-nature 29
+
+- – élection 73<sup>1c</sup>
+
+**Profession**, libre choix de la 19
+
+**Professions médicales et paramédicales** 48<sup>5 et 6</sup>
+
+**Promotion économique** 43
+
+**Proportionnel**, système proportionnel 71<sup>4</sup>
+
+**Propriété**, garantie18
+
+**Protection de l’environnement et de la nature**29
+
 Public/-que
-– ordre et sécurité 172, 28, 892a, 901
-– tâches 27–49
+
+- – ordre et sécurité 17<sup>2</sup>, 28, 89<sup>2a</sup>, 90<sup>1</sup>
+- – tâches 27–49
+
 Publicité des débats
-– du Grand Conseil et des tribunaux 67
-Recherche 13
-Récusation 64
-Référendum
-– facultatif 60bis
-– obligatoire 60
-Référendum des cantons 771a, 892d
-Régales 47
-Responsabilité 70
-Rétroactivité, interdiction 82
-Révision de la constitution 112–114
-– principe 112
-– révision partielle 113
-– révision totale 114
-Santé 48
 
-131.224.1
+- – du Grand Conseil et des tribunaux 67
 
-Science
-– liberté 13
-– soutien 492
-Sécurité publique 172, 28, 892a, 901
-Séparation des pouvoirs 61
-Service du Parlement 782
-– élection 731d
-Situations de détresse 241, 39
-Situations extraordinaires 282
-– compétences du Conseil d’Etat 90
-Sociale (buts, aide, affaires) 24–26, 39–
-42
-Subsidiarité 273, 1003
-Surveillance par le Grand Conseil 72
-Sylviculture 44
-Syndicats 103
-Tâches publiques 27–49
-Torture, peines et les traitements inhumains ou dégradants, interdiction 92
-Transports 32
-Tribunal cantonal 941c
+**Recherche** 13
+
+**Récusation** 64
+
+**Référendum**
+
+- – facultatif 60<sup>bis</sup>
+- – obligatoire 60
+
+**Référendum des cantons** 77<sup>1a</sup>, 89<sup>2d</sup>
+
+**Régales**47
+
+**Responsabilité** 70
+
+**Rétroactivité**, interdiction 8<sup>2</sup>
+
+**Révision** de la constitution 112–114
+
+- – principe 112
+- – révision partielle 113
+- – révision totale 114
+
+**Santé** 48
+
+**Science**
+
+- – liberté13
+- – soutien 49<sup>2</sup>
+
+Sécurité publique 17<sup>2</sup>, 28, 89<sup>2a</sup>, 90<sup>1</sup>
+
+**Séparation des pouvoirs** 61
+
+**Service du Parlement** 78<sup>2</sup>
+
+- – élection 73<sup>1d</sup>
+
+**Situations de détresse** 24<sup>1</sup>, 39
+
+**Situations extraordinaires**28<sup>2</sup>
+
+- – compétences du Conseil d’État 90
+
+**Social** (buts, aide, affaires) 24–26, 39–42
+
+**Subsidiarité** 27<sup>3</sup>, 100<sup>3</sup>
+
+**Surveillance** par le Grand Conseil 72
+
+**Sylviculture**44
+
+**Syndicats** 103
+
+**Tâches publiques**27–49
+
+**Torture**, peines et les traitements inhumains ou dégradants, interdiction 9<sup>2</sup>
+
+**Transports** 32
+
+**Tribunal cantonal** 94<sup>1c</sup>
+
 Tribunal supérieur
-– élection 602, 731abis
-– limite d’âge 66
-– organisation et compétences 941d
+
+- – élection 60<sup>2</sup>, 73<sup>1abis</sup>
+- – limite d’âge 66
+- – organisation et compétences 94<sup>1d</sup>
+
 Tribunaux
-– durée du mandat 65
-– limite d’âge 66
-– motivation des jugements 95
-– organisation, procédure, compétences
-94
-Universités 382
-Urgence, législation 874
-Victimes d’infractions, aide 243
-Vie privée et domicile, respect 93
-Voies de recours indiquées et décision
-motivée 204
-Vote v. Droit de vote, Elections
 
-31
+- – durée du mandat 65
+- – limite d’âge 66
+- – motivation des jugements 95
+- – organisation, procédure, compétences 94
 
-131.224.1
+**Universités** 38<sup>2</sup>
 
-32
+**Urgence**, législation 87<sup>4</sup>
 
-Constitutions cantonales
+**Victimes d’infractions**, aide 24<sup>3</sup>
+
+**Vie privée et domicile**, respect 9<sup>3</sup>
+
+**Voies de recours** indiquées et décision motivée 20<sup>4</sup>
+
+**Vote**v. Droit de vote, Élections
+
+[^1]: Le texte en langue originale est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
+[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
+[^3]: Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er juin 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
+[^4]: Accepté en votation populaire du 28 sept. 1997, en vigueur depuis le 28 sept. 1997. Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1, ch. 2, 1998 3441).
+[^5]: Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er juin 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
+[^6]: Abrogées en votation populaire du 21 mai 2000, avec effet au 1er juin 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
+[^7]: Abrogée en votation populaire du 21 mai 2000, avec effet au 1er juin 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
+[^8]: Acceptée en votation populaire du 21 mai 2000, en vigueur depuis le 1er juin 2000. de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
+[^9]: Acceptée en votation populaire du 21 mai 2000, en vigueur depuis le 1er juin 2000. de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
+[^10]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^11]: Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er juin 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
+[^12]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^13]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^14]: Acceptée en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^15]: Acceptée en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^16]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^17]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^18]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^19]: Accepté en votation populaire du 27 sept. 1998, en vigueur depuis le 27 sept. 1998. de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1, ch. 6, 2299).
+[^20]: Abrogé en votation populaire du 18 mai 2014, avec effet au 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^21]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^22]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^23]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^24]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^25]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^26]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^27]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^28]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^29]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^30]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^31]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^32]: RS 101
+[^33]: Acceptée en votation populaire du 21 mai 2000, en vigueur depuis le 1er juin 2000. de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
+[^34]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^35]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^36]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^37]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^38]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^39]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^40]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^41]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^42]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^43]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^44]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^45]: Abrogé en votation populaire du 18 mai 2014, avec effet au 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^46]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^47]: Abrogé en votation populaire du 27 sept. 1998, avec effet au 27 sept. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1, ch. 6, 2299).
+[^48]: Accepté en votation populaire du 28 sept. 1997, en vigueur depuis le 28 sept. 1997. de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1, ch. 2, 1998 3441).
+[^49]: Abrogé en votation populaire du 18 mai 2014, avec effet au 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^50]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^51]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^52]: Abrogée en votation populaire du 18 mai 2014, avec effet au 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^53]: Acceptée en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^54]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^55]: Abrogée en votation populaire du 13 juin 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^56]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^57]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^58]: Abrogée en votation populaire du 13 juin 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^59]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^60]: Accepté en votation populaire du 28 sept. 1997, en vigueur depuis le 28 sept. 1997. Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1, ch. 2, 1998 3441).
+[^61]: Abrogé en votation populaire du 27 sept. 1998, avec effet au 27 sept. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1, ch. 6, 2299).
+[^62]: Accepté par la Landsgemeinde du 27 avril 1997. Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1 ch. 2, 1998 3441). Abrogé en votation populaire du 27 sept. 1998, avec effet au 27 sept. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1, ch. 6, 2299).
+[^63]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
