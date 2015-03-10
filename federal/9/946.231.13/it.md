@@ -4,8 +4,8 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Costa d'Avorio"
 lang: "it"
-version: "2014-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20141217/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20141217-it-pdf-a.pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20150311/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20150311-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Costa d’Avorio
 
 946.231.13
 
-del 19 gennaio 2005 (Stato 17 dicembre 2014)
+del 19 gennaio 2005 (Stato 11 marzo 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -32,12 +32,14 @@ Divieto di fornire materiale d’armamento e materiale affine
 
 particolare di aeromobili militari e di equipaggiamento militare, a destinazione della Costa
 d’Avorio.
-2 È vietata la fornitura alla Costa d’Avorio di assistenza, consulenza o istruzione connesse con
-attività militari.
-3 La Segreteria di stato dell’economia (SECO)3 può, d’intesa con i competenti uffici del Dipar-
 
-timento federale degli affari esteri (DFAE), accordare deroghe ai divieti di cui ai capoversi 1 e
-2 per:
+2 È vietata la fornitura alla Costa d’Avorio di assistenza, consulenza o istruzione connesse con
+
+attività militari.
+
+3 La Segreteria di stato dell’economia (SECO)3 può, d’intesa con i competenti uffici del
+
+Dipartimento federale degli affari esteri (DFAE), accordare deroghe ai divieti di cui ai capoversi 1 e 2 per:
 a.
 
 l’esclusiva utilizzazione da parte della Missione delle Nazioni Unite in Costa d’Avorio
@@ -68,9 +70,9 @@ RS 946.231
 2
 www.un.org (Documentation, Maps/Security Council/Resolutions)
 3
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto
-conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è stato tenuto conto in
+tutto il presente testo.
 4
 RS 946.202
 5
@@ -86,13 +88,17 @@ Blocco degli averi e delle risorse economiche
 1 Gli averi e le risorse economiche di proprietà o sotto il controllo delle persone fisiche, delle
 
 imprese e delle organizzazioni menzionate nell’allegato sono bloccati.
-2 È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni che sottostan-
 
-no al blocco, oppure mettere a loro disposizione, direttamente o indirettamente, averi e risorse
-economiche.
+2 È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni che sotto-
+
+stanno al blocco, oppure mettere a loro disposizione, direttamente o indirettamente, averi e
+risorse economiche.
+
 3 D’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze, la
 
-SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati nonché la liberazione delle risorse economiche bloccate per tutelare interessi svizzeri o per prevenire casi di rigore.
+SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori
+patrimoniali bloccati nonché la liberazione delle risorse economiche bloccate per tutelare
+interessi svizzeri o per prevenire casi di rigore.
 Art. 3
 
 Definizioni
@@ -100,9 +106,13 @@ Definizioni
 Nella presente ordinanza si intende per:
 a.
 
-averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da
-valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di
-finanziamento delle esportazioni;
+averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito,
+cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni,
+obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati
+da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri
+impegni finanziari; accrediti, polizze di carico, contratti di assicurazione, documenti di
+titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento
+di finanziamento delle esportazioni;
 
 b.
 
@@ -113,7 +123,8 @@ dagli istituti finanziari;
 c.
 
 risorse economiche: i valori patrimoniali di ogni genere, indipendentemente dal fatto
-che siano materiali o immateriali, mobili o immobili, in particolare gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera a;
+che siano materiali o immateriali, mobili o immobili, in particolare gli immobili e i
+beni di lusso, fatti salvi gli averi di cui alla lettera a;
 
 d.
 
@@ -127,9 +138,22 @@ Divieto di entrata e di transito
 1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone fisiche
 
 elencate nell’allegato.
-2 L’Ufficio federale della migrazione può concedere deroghe in conformità alle decisioni del
+2 La Segreteria di Stato della migrazione6 può concedere deroghe in conformità alle decisioni
 
-competente comitato del Consiglio di sicurezza delle Nazioni Unite oppure per tutelare interessi svizzeri.
+del competente comitato del Consiglio di sicurezza delle Nazioni Unite oppure per tutelare
+interessi svizzeri.
+
+6
+
+2
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen 2015.
+Di detta mod. è tenuto conto in tutto il presente testo.
+
+946.231.13
+
+Provvedimenti nei confronti della Costa d’Avorio. O
 
 Sezione 2: Esecuzione e disposizioni penali
 Art. 5
@@ -137,16 +161,9 @@ Art. 5
 Controllo ed esecuzione
 
 1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.
+2 La Segreteria di Stato della migrazione sorveglia l’esecuzione del divieto di entrata e di
 
-2
-
-946.231.13
-
-Provvedimenti nei confronti della Costa d’Avorio. O
-
-2 L’Ufficio federale della migrazione sorveglia l’esecuzione del divieto di entrata e di transito
-
-di cui all’articolo 4.
+transito di cui all’articolo 4.
 3 Il
 
 controllo
@@ -170,8 +187,8 @@ delle
 
 4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al
 
-blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di
-disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
+blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto
+di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
 Art. 6
 
 Dichiarazioni obbligatorie
@@ -180,6 +197,7 @@ Dichiarazioni obbligatorie
 
 risorse economiche, presumibilmente rientranti nel campo d’applicazione del blocco di cui
 all’articolo 2 capoverso 1, li dichiarano senza indugio alla SECO.
+
 2 Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e delle
 
 risorse economiche bloccati.
@@ -191,27 +209,20 @@ Disposizioni penali
 
 viola gli articoli 1, 2 o 4 della presente ordinanza è punito conformemente
 all’articolo 9 LEmb.
-
 2 Chiunque viola l’articolo 6 della presente ordinanza è punito conformemente all’articolo 10
 LEmb.
 3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; esso
 
 può ordinare sequestri e confische.
 
-Sezione 3: Pubblicazione ed entrata in vigore6
-Art. 7a7
+Sezione 3: Pubblicazione ed entrata in vigore7
+Art. 7a8
 
 Pubblicazione
 
 Il contenuto dell’allegato non è pubblicato né nella Raccolta ufficiale delle leggi federali (RU)
 né nella Raccolta sistematica del diritto federale (RS).
-Art. 8
 
-Entrata in vigore8
-
-La presente ordinanza entra in vigore il 20 gennaio 2005.
-
-6
 7
 8
 
@@ -219,26 +230,45 @@ Nuovo testo giusta il n. I 7 dell’O del 19 dic. 2012 sulla modifica della pubb
 alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 Introdotto dal n. I 7 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle
 ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-Introdotta dal n. I 7 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle
-ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 
 3
 
 946.231.13
+Art. 8
 
 Commercio con l’estero
 
-Allegato 19
-(art. 1 cpv. 1 e 3 cpv. 1 e 2)
+Entrata in vigore9
 
-Persone fisiche interessate dalle sanzioni finanziarie e
-dal divieto di entrata e di transito nonché imprese e
-organizzazioni interessate dalle sanzioni finanziarie
+La presente ordinanza entra in vigore il 20 gennaio 2005.
 
 9
 
 4
 
-Non pubblicato nella RU (vedi RU 2013 255, 2014 4693). È possibile ordinare il contenuto dell’all.
-presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente
-indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+Introdotta dal n. I 7 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli all. alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+
+Provvedimenti nei confronti della Costa d’Avorio. O
+
+946.231.13
+Allegato10
+(art. 2 cpv. 1 e 4 cpv. 1)
+
+Persone fisiche interessate dalle sanzioni finanziarie e
+dal divieto di entrata e di transito nonché imprese e
+organizzazioni interessate dalle sanzioni finanziarie
+
+10
+
+L’all. e le sue mod. non sono pubblicati nella RU (RU 2013 255, 2014 4693, 2015 805). È possibile
+ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
+oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica
+esterna > Sanzioni / Embarghi
+
+5
+
+946.231.13
+
+6
+
+Commercio con l’estero
