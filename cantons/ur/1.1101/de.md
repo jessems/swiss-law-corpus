@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "1.1101"
 title: "VERFASSUNG des Kantons Uri"
 lang: "de"
-version: "2013-09-23"
-source: "https://www.lexfind.ch/tolv/88528/de"
+version: "2015-03-11"
+source: "https://www.lexfind.ch/tolv/88531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17919"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 1.1101
 VERFASSUNG
 des Kantons Uri
-(vom 28. Oktober 1984 1 ; Stand am 12. November 2013)
+(vom 28. Oktober 1984 1 ; Stand am 11. März 2015)
 
 Im Namen Gottes!
 Das Volk von Uri, das sich in seiner grossen Mehrheit zum christlichen
@@ -447,8 +447,8 @@ Enteignung zulässig.
 ___________
 11
 
-Fassung gemäss VA vom 24. September 1989, in Kraft gesetzt auf den
-24. September 1989 (AB vom 21. April 1989).
+Fassung gemäss VA vom 24. September 1989, in Kraft gesetzt auf den 24. September
+1989 (AB vom 21. April 1989).
 
 8
 
@@ -686,8 +686,8 @@ len sowie auf ihrem Allmendgebiet Konzessionen zu verleihen zur Ausbeutung von E
 ___________
 14
 
-Fassung gemäss VA vom 2. Dezember 2001, in Kraft gesetzt auf den
-1. September 2003 (AB vom 26. Oktober 2001).
+Fassung gemäss VA vom 2. Dezember 2001, in Kraft gesetzt auf den 1. September
+2003 (AB vom 26. Oktober 2001).
 
 12
 
@@ -851,19 +851,23 @@ Gemeindeverbände
 
 sen, um ihre Aufgaben gemeinsam zu erfüllen. Die Mitbestimmungsrechte
 der Stimmbürger müssen gewahrt bleiben.
-2 Die Satzungen der Zweckverbände sind vom Regierungsrat zu genehmigen.
 ___________
 15
 
 Fassung gemäss VA vom 22. September 2013, in Kraft gesetzt auf den 23. September
-2013 (AB vom 3. Mai 2013).
+2013 (AB vom 3. Mai 2013); von der Bundesversammlung gewährleistet am 11. März
+2015.
 16
 Fassung gemäss VA vom 22. September 2013, in Kraft gesetzt auf den 23. September
-2013 (AB vom 3. Mai 2013).
+2013 (AB vom 3. Mai 2013); von der Bundesversammlung gewährleistet am 11. März
+2015.
 
 15
 
 1.1101
+2 Die Satzungen der Zweckverbände sind vom Regierungsrat zu genehmi-
+
+gen.
 Übergangsbestimmung
 Bestehende Gemeindeverbände gelten als genehmigt und anerkannt.
 
@@ -919,7 +923,6 @@ Richter darf gleichzeitig Mitglied zweier ordentlicher Gerichte sein.
 2 Den Mitgliedern des Regierungsrates ist es untersagt:
 a) Mitglied einer Gemeindebehörde zu sein;
 b) dem Engeren Rat einer Korporation anzugehören;
-
 16
 
 1.1101
@@ -1094,11 +1097,11 @@ den grössten Restzahlen.
 ___________
 24
 
-Fassung gemäss VA vom 24. September 1989, in Kraft gesetzt auf den
-24. September 1989 (AB vom 21. April 1989).
+Fassung gemäss VA vom 24. September 1989, in Kraft gesetzt auf den 24. September
+1989 (AB vom 21. April 1989).
 25
-Fassung gemäss VA vom 24. September 1989, in Kraft gesetzt auf den
-24. September 1989 (AB vom 21. April 1989).
+Fassung gemäss VA vom 24. September 1989, in Kraft gesetzt auf den 24. September
+1989 (AB vom 21. April 1989).
 
 19
 
@@ -1156,8 +1159,8 @@ Aufgehoben durch VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Juni 2000
 Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001
 (AB vom 14. April 2000).
 28
-Fassung gemäss VA vom 2. Dezember 2001, in Kraft gesetzt auf den
-1. September 2003 (AB vom 26. Oktober 2001).
+Fassung gemäss VA vom 2. Dezember 2001, in Kraft gesetzt auf den 1. September
+2003 (AB vom 26. Oktober 2001).
 
 20
 
@@ -1666,7 +1669,7 @@ ___________
 51
 
 RB 1.1101
-Von der Bundesversammlung gewährleistet am 23. September 2013.
+Von der Bundesversammlung gewährleistet am 3. Oktober 1985.
 
 29
 
