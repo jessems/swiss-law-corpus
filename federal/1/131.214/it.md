@@ -4,8 +4,8 @@ sr: "131.214"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga"
 title: "Costituzione del Cantone di Uri, del 28 ottobre 1984"
 lang: "it"
-version: "2013-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20130923/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20130923-it-pdf-a.pdf"
+version: "2015-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20150311/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20150311-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 del Cantone di Uri
-del 28 ottobre 1984 (Stato 23 settembre 2013)2
+del 28 ottobre 1984 (Stato 11 marzo 2015)2
 
 Nel nome di Dio!
 Il Popolo di Uri,
@@ -57,8 +57,7 @@ Accettata nella votazione popolare del 28 ott. 1984, in vigore dal 1° gen. 1985
 (Raccolta sistematica del diritto del Canton Uri, RB 1.1101). Garanzia dell’AF
 del 3 ott. 1985 (FF 1985 II 1216 art. 1 II 589).
 1
-Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. della
-presente Raccolta.
+Dal testo originale tedesco.
 2
 La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il
 conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente
@@ -943,37 +942,15 @@ e le rettifiche di confine dai rispettivi Municipi. In ambo i casi, è richiesta
 2 Per le parrocchie fa stato lo Statuto ecclesiastico della Chiesa nazionale, per i
 
 Comuni corporativi, il diritto delle corporazioni.
-Art. 67
+Art. 6715
 
 Comuni politici
 
-Il Cantone di Uri è composto dei seguenti 20 Comuni politici:
-1. Altdorf
-2. Bürglen
-3. Silenen con Amsteg e Bristen
-4. Schattdorf
-5. Spiringen con Urnerboden
-6. Erstfeld
-7. Wassen con Meien
-8. Seelisberg
-9. Attinghausen
-10. Seedorf
-11. Sisikon
-14
+1 Il Cantone di Uri è suddiviso in Comuni politici la cui esistenza è garantita nei
 
-131.214
+limiti fissati dalla Costituzione e dalla legislazione.
+2 I Comuni politici possono aggregarsi. La legge disciplina i particolari.
 
-Uri
-
-12. Isenthal
-13. Flüelen
-14. Unterschächen
-15. Gurtnellen
-16. Bauen
-17. Göschenen con Göscheneralp
-18. Andermatt
-19. Hospental con Zumdorf
-20. Realp
 Art. 68
 
 Parrocchie
@@ -988,6 +965,20 @@ Comuni patriziali
 2 I decreti istitutivi, che richiedono l’approvazione del Consiglio di Stato, devono in-
 
 dicare le linee fondamentali dell’organizzazione e i compiti dei Comuni patriziali.
+15
+
+14
+
+Accettato nella votazione popolare del 22 set. 2013, in vigore dal 23 set. 2013. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 2, 2014 7845).
+
+131.214
+
+Uri
+
+3 Se un Comune politico è soppresso o si aggrega a un altro Comune politico, la
+
+soppressione o l’aggregazione valgono anche per i Comuni patriziali.16
 Disposizione transitoria
 I decreti istitutivi esistenti sono riconosciuti come tali secondo il capoverso 2. Devono essere adattati entro cinque anni dall’entrata in vigore della presente Costituzione. Scaduto infruttuosamente questo termine, il Consiglio di Stato può procedere
 esso stesso all’adattamento.
@@ -1007,12 +998,6 @@ piti. I diritti di partecipazione dei cittadini aventi diritto di voto devono es
 
 Disposizione transitoria
 Le associazioni intercomunali esistenti sono considerate approvate e riconosciute.
-
-15
-
-131.214
-
-Costituzioni cantonali
 
 Sezione 3:
 
@@ -1035,7 +1020,18 @@ Art. 73
 Patrimonio corporativo
 
 Il patrimonio corporativo permane garantito.
+
+16
+
+Accettato nella votazione popolare del 22 set. 2013, in vigore dal 23 set. 2013. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 2, 2014 7845).
+
+15
+
+131.214
 Art. 74
+
+Costituzioni cantonali
 
 Collaborazione
 
@@ -1066,25 +1062,14 @@ b.
 
 appartenere al Consiglio esecutivo di una corporazione comunale;
 
-c. 15 essere dipendenti a tempo pieno del Cantone o di un Comune;
+c. 17 essere dipendenti a tempo pieno del Cantone o di un Comune;
 d.
-
-15
-
-16
 
 fungere da avvocato dinanzi a un tribunale urano.
 
-Accettata nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
-dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-
-131.214
-
-Uri
-
 3 I dipendenti a tempo pieno del Cantone non possono essere membri del Gran Con-
 
-siglio.16
+siglio.18
 Art. 77
 
 Incompatibilità per parentela
@@ -1103,11 +1088,28 @@ i parenti di primo e secondo grado;
 c.
 
 i coniugi di parenti di primo o secondo grado, i partner registrati di parenti di
-primo o secondo grado e le persone che convivono durevolmente in comunione di vita con parenti di primo o secondo grado.17
+primo o secondo grado e le persone che convivono durevolmente in comunione di vita con parenti di primo o secondo grado.19
 
 2 La presente disposizione non si applica al Gran Consiglio.
 
-Art. 7818
+17
+18
+19
+
+16
+
+Accettata nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
+dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
+dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+Accettato nella votazione popolare del 26 nov. 2006, in vigore dal 1° gen. 2007. Garanzia
+dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 1, 2007 6913).
+
+131.214
+
+Uri
+
+Art. 7820
 
 Astensione obbligatoria
 
@@ -1132,7 +1134,7 @@ Quorum
 sono presenti.
 2 Sono salve le disposizioni della legge sull’organizzazione giudiziaria, nonché i casi
 
-di astensione o ricusazione previsti dalla legge.19
+di astensione o ricusazione previsti dalla legge.21
 Art. 81
 
 Decisioni
@@ -1140,31 +1142,10 @@ Decisioni
 1 Per quanto la legislazione non disponga altrimenti, una decisione è valida soltanto
 
 se presa a maggioranza assoluta dei votanti.
-
-16
-17
-18
-19
-
-Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
-dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-Accettato nella votazione popolare del 26 nov. 2006, in vigore dal 1° gen. 2007. Garanzia
-dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 1, 2007 6913).
-Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
-dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia
-dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
-
-17
-
-131.214
-
-Costituzioni cantonali
-
 2 I presidenti non votano, tranne nelle elezioni. In caso di parità di voti, decidono.
 
 Nelle elezioni, in caso di parità di voti decide la sorte.
-Art. 8220
+Art. 8222
 
 Giuramento
 
@@ -1176,11 +1157,32 @@ Durata delle funzioni
 1 La durata delle funzioni delle autorità cantonali è di quattro anni, quella del landa-
 
 mano e del suo vice di due. La durata delle funzioni dei pubblici dipendenti cantonali eletti dal Popolo è pure di quattro anni, eccetto che il Gran Consiglio disponga
-altrimenti.21
+altrimenti.23
 2 Per le autorità e i pubblici dipendenti comunali la durata delle funzioni è di due
 
 anni, eccetto che il regolamento comunale disponga altrimenti. Per certe categorie di
-dipendenti, il regolamento comunale può in particolare rinunciare alla rielezione periodica.22
+
+20
+21
+22
+23
+
+Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
+dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia
+dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
+Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
+dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
+dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+
+17
+
+131.214
+
+Costituzioni cantonali
+
+dipendenti, il regolamento comunale può in particolare rinunciare alla rielezione periodica.24
 3 Sono fatti salvi i provvedimenti disciplinari.
 
 Art. 84
@@ -1210,23 +1212,6 @@ Informazione del pubblico
 Le autorità informano il pubblico su problemi, progetti e decisioni importanti, per
 quanto interessi preponderanti non vi si oppongano.
 
-20
-21
-22
-
-18
-
-Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
-dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
-dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
-dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-
-131.214
-
-Uri
-
 Sezione 2: Cantone
 Sottosezione 1: Gran Consiglio
 Art. 87
@@ -1246,7 +1231,22 @@ Elezione
 1 Ogni Comune politico elegge tanti deputati quanti gli spettano. Nei Comuni cui
 
 spettano tre o più deputati, si applica il sistema proporzionale, negli altri, il sistema
-maggioritario. La legge disciplina i particolari.23
+maggioritario. La legge disciplina i particolari.25
+
+24
+25
+
+18
+
+Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
+dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+Accettato nella votazione popolare del 24 set. 1989, in vigore dal 24 set. 1989. Garanzia
+dell’AF del 14 dic. 1990 (FF 1990 III 1541 art. 1 n. 2, II 353).
+
+131.214
+
+Uri
+
 Disposizione transitoria
 La legge dev’essere sottoposta al voto del Popolo entro due anni dall’accettazione
 della presenta modifica costituzionale. Sino all’entrata in vigore di tale legge, il
@@ -1280,17 +1280,7 @@ vicepresidente.
 2 Esso emana un regolamento interno, non sottostante a referendum.
 3 Il Consiglio di Stato partecipa alle sedute del Gran Consiglio con voto consultivo.
 
-23
-
-Accettato nella votazione popolare del 24 set. 1989, in vigore dal 24 set. 1989. Garanzia
-dell’AF del 14 dic. 1990 (FF 1990 III 1541 art. 1 n. 2, II 353).
-
-19
-
-131.214
 Art. 90
-
-Costituzioni cantonali
 
 Competenze.
 a. legislazione
@@ -1321,7 +1311,12 @@ c.
 approva il conto di Stato, quello della Banca cantonale urana e quello
 dell’Ospedale cantonale.
 
+19
+
+131.214
 Art. 92
+
+Costituzioni cantonali
 
 Competenze.
 c. elezioni
@@ -1336,7 +1331,7 @@ b.
 
 il Consiglio dell’educazione, eccettuato il presidente;
 
-c.24
+c.26
 
 ...
 
@@ -1344,21 +1339,14 @@ d.
 
 il comandante del battaglione urano, conformemente alle prescrizioni federali;
 
-e.25 i pubblici dipendenti del Cantone, per quanto non ne sia competente il Consiglio di Stato;
-f.26 il Consiglio della Banca.
+e.27 i pubblici dipendenti del Cantone, per quanto non ne sia competente il Consiglio di Stato;
+f.28 il Consiglio della Banca.
 Art. 93
 
 Competenze.
 d. altre competenze
 
 Il Gran Consiglio:
-
-24
-25
-26
-
-20
-
 a.
 
 approva i concordati che contengano norme di diritto;
@@ -1367,22 +1355,22 @@ b.
 
 approva i rendiconti del Consiglio di Stato e del Tribunale d’appello;
 
-Abrogata nella votazione popolare del 21 mag. 2000, con effetto dal 1° giu. 2000. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-Accettata nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
-dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-Accettata nella votazione popolare del 2 dic. 2001, in vigore dal 1° set. 2003. Garanzia
-dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 2, 2002 5948).
-
-131.214
-
-Uri
-
 c.
 
 esercita i diritti di partecipazione che la Costituzione federale accorda ai
-Cantoni a livello federale (art. 86, 89, 89bis e 93 Cost.27);
+Cantoni a livello federale (art. 86, 89, 89bis e 93 Cost.29);
 
-d.28 ...
+d.30 ...
+
+26
+27
+28
+29
+
+30
+
+20
+
 e.
 
 esercita il diritto di grazia;
@@ -1402,6 +1390,21 @@ autorizza l’assunzione di prestiti;
 i.
 
 adempie altri compiti assegnatigli dalla legislazione.
+
+Abrogata nella votazione popolare del 21 mag. 2000, con effetto dal 1° giu. 2000. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+Accettata nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
+dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+Accettata nella votazione popolare del 2 dic. 2001, in vigore dal 1° set. 2003. Garanzia
+dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 2, 2002 5948).
+[RS 1 3, RU 1949 614 ediz. franc., 1977 807 2228]. Alle disp. menzionate corrispondono
+attualmente gli art. 45, 136, 140, 141, 151, 159, 160 e 165 della Cost. del 18 apr. 1999
+(RS 101).
+Abrogata nella votazione popolare del 28 nov. 2010, con effetto dal 1° gen. 2011.
+Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 1, 2011 7145).
+
+131.214
+
+Uri
 
 Sottosezione 2: Consiglio di Stato e amministrazione
 Art. 94
@@ -1440,22 +1443,6 @@ Attività governative
 1 Il Consiglio di Stato determina gli obiettivi importanti e i mezzi dell’operato stata-
 
 le. Pianifica e coordina le attività dello Stato.
-27
-
-28
-
-[RS 1 3, RU 1949 614 ediz. franc., 1977 807 2228]. Alle disp. menzionate corrispondono
-attualmente gli art. 45, 136, 140, 141, 151, 159, 160 e 165 della Cost. del 18 apr. 1999
-(RS 101).
-Abrogata nella votazione popolare del 28 nov. 2010, con effetto dal 1° gen. 2011.
-Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 1, 2011 7145).
-
-21
-
-131.214
-
-Costituzioni cantonali
-
 2 Inoltre, il Consiglio di Stato:
 
 a.
@@ -1479,7 +1466,10 @@ e.
 
 procede a elezioni, per quanto non ne siano incaricati altri organi;
 
-f.29 nei limiti fissati dalla legislazione, conferisce la cittadinanza cantonale,
+f.31 nei limiti fissati dalla legislazione, conferisce la cittadinanza cantonale,
+
+31
+
 g.
 
 sottopone regolarmente al Gran Consiglio il bilancio preventivo, il conto di
@@ -1490,7 +1480,15 @@ h.
 sbriga tutti gli affari di Stato e prende tutte le decisioni che rientrino nei
 compiti governativi e non siano espressamente assegnati a un’altra autorità.
 
+Accettata nella votazione popolare del 28 nov. 2010, in vigore dal 1° gen. 2011. Garanzia
+dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 1, 2011 7145).
+
+21
+
+131.214
 Art. 98
+
+Costituzioni cantonali
 
 Preparazione della legislazione
 
@@ -1528,17 +1526,6 @@ bri del Consiglio di Stato.
 
 nomi, a Comuni, a consorzi, a organizzazioni intercantonali o a imprese a economia
 mista.
-29
-
-22
-
-Accettata nella votazione popolare del 28 nov. 2010, in vigore dal 1° gen. 2011. Garanzia
-dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 1, 2011 7145).
-
-131.214
-
-Uri
-
 3 Eccezionalmente, l’adempimento di compiti pubblici può essere affidato a orga-
 
 nizzazioni di diritto privato, sempre che siano garantiti i diritti di partecipazione e la
@@ -1546,17 +1533,29 @@ tutela giurisdizionale dei cittadini, nonché la vigilanza da parte del Consigli
 Stato.
 
 Sottosezione 3: Autorità giudiziarie
-Art. 10230
+Art. 10232
 
 Principio
 
 1 Le autorità giudiziarie sono indipendenti e tenute a rispettare la legge e il diritto.
-2 Esse sottostanno all’alta vigilanza del Gran Consiglio. Il Tribunale d’appello sottopone regolarmente al Gran Consiglio un rendiconto sull’amministrazione della giustizia nel Cantone di Uri.
+2 Esse sottostanno all’alta vigilanza del Gran Consiglio. Il Tribunale d’appello sotto-
+
+pone regolarmente al Gran Consiglio un rendiconto sull’amministrazione della giustizia nel Cantone di Uri.
 3 Le autorità amministrative svolgono i compiti giudiziari affidati loro dalla legisla-
 
 zione.
+32
 
-Art. 10331
+22
+
+Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia
+dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
+
+131.214
+
+Uri
+
+Art. 10333
 
 Organizzazione, compiti e procedura
 
@@ -1564,9 +1563,9 @@ Organizzazione, compiti e procedura
 
 Per singoli tribunali può prevedere sezioni e commissioni.
 2 Per quanto la legislazione non disponga altrimenti, le competenze e le procedure
-sono disciplinate mediante ordinanza.32
+sono disciplinate mediante ordinanza.34
 
-Art. 10433
+Art. 10435
 
 Giurisdizione civile
 
@@ -1586,37 +1585,12 @@ i tribunali di primo grado di Uri e di Ursern;
 
 d.
 
-il Tribunale d’appello.34
+il Tribunale d’appello.36
 
 2 La legge può attribuire a organi speciali il giudizio su determinate cause civili.
-3 ... 35
+3 ... 37
 
-30
-31
-32
-33
-34
-35
-
-Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia
-dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
-Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia
-dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
-Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia
-dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 2 4015).
-Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia
-dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
-Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia
-dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 2 4015).
-Abrogato nella votazione popolare del 26 set. 2010, con effetto dal 1° gen. 2011.
-Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 2 4015).
-
-23
-
-131.214
-Art. 10536
-
-Costituzioni cantonali
+Art. 10538
 
 Giurisdizione penale
 
@@ -1640,9 +1614,17 @@ i tribunali di primo grado di Uri e di Ursern;
 
 e.
 
-il Tribunale d’appello.37
+il Tribunale d’appello.39
 
 2 Gli organi incaricati della giustizia penale minorile sono:
+
+33
+34
+35
+36
+37
+38
+39
 
 a.
 
@@ -1656,12 +1638,32 @@ c.
 
 la Commissione del Tribunale dei minorenni istituita in seno al Tribunale
 d’appello.
+Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia
+dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
+Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia
+dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 2 4015).
+Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia
+dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
+Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia
+dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 2 4015).
+Abrogato nella votazione popolare del 26 set. 2010, con effetto dal 1° gen. 2011.
+Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 2 4015).
+Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia
+dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
+Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia
+dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 2 4015).
+
+23
+
+131.214
+
+Costituzioni cantonali
 
 3 La legislazione può abilitare le autorità e i servizi amministrativi cantonali o comu-
 
 nali a infliggere multe di lieve entità. Permane garantito il diritto d’impugnazione in
 giudizio.
-Art. 105a38
+Art. 105a40
 
 Giurisdizione amministrativa
 
@@ -1685,27 +1687,8 @@ Autonomia
 
 organizzarsi da sé, di scegliere le proprie autorità e i propri dipendenti, di adempiere
 a discrezione i propri compiti e di amministrare autonomamente le cose pubbliche
-comunali.39
+comunali.41
 2 I Comuni sottostanno alla vigilanza del Consiglio di Stato.
-36
-37
-38
-39
-
-24
-
-Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia
-dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
-Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia
-dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 2 4015).
-Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia
-dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
-Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
-dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-
-131.214
-
-Uri
 
 Art. 107
 
@@ -1728,6 +1711,20 @@ Disposizione transitoria
 1 Qualsivoglia patrimonio a destinazione vincolata dev’essere trasferito al Comune
 
 che in futuro sarà chiamato ad adempiere il compito corrispondente. I relativi contratti devono essere conclusi il più tardi cinque anni dopo l’entrata in vigore della
+40
+41
+
+24
+
+Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia
+dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
+Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
+dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+
+131.214
+
+Uri
+
 presente Costituzione. Trascorso infruttuosamente questo termine, il Consiglio di
 Stato può prendere misure sostitutive.
 2 I decreti istitutivi esistenti sono riconosciuti come accordi contrattuali ai sensi
@@ -1743,7 +1740,7 @@ Ne fanno parte tutti gli aventi diritto di voto.
 2 Ogni Comune politico ha un Municipio, ogni parrocchia un Consiglio parrocchiale
 
 e ogni Comune patriziale un Consiglio patriziale. Per compiti particolari possono
-essere elette altre autorità, segnatamente un Consiglio scolastico e un Consiglio sociale.40
+essere elette altre autorità, segnatamente un Consiglio scolastico e un Consiglio sociale.42
 3 L’organizzazione dei Comuni corporativi è retta dal diritto delle corporazioni.
 
 Art. 109
@@ -1753,17 +1750,6 @@ Competenza
 Per quanto né la Costituzione né la legislazione dispongano altrimenti, il Municipio,
 il Consiglio parrocchiale e il Consiglio patriziale sono competenti ad agire in nome
 rispettivamente del Comune politico, della parrocchia e del Comune patriziale.
-
-40
-
-Accettato nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia
-dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
-
-25
-
-131.214
-
-Costituzioni cantonali
 
 Sottosezione 2: Comune politico
 Art. 110
@@ -1784,10 +1770,18 @@ c.
 
 stabilire i tributi del Comune;
 
-d.41 ...
-e.42 eleggere i membri del Gran Consiglio, il Municipio, il Consiglio scolastico e
+d.43
+
+...
+
+e.44 eleggere i membri del Gran Consiglio, il Municipio, il Consiglio scolastico e
 il Consiglio sociale nonché, se non vi è una parrocchia, il parroco o pastore
 locale;
+
+42
+43
+44
+
 f.
 
 deliberare i decreti istitutivi;
@@ -1796,6 +1790,18 @@ g.
 
 approvare gli accordi contrattuali relativi alla ripartizione dei compiti e al
 trasferimento di beni secondo l’articolo 107.
+
+Accettato nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia
+dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
+Abrogata nella votazione popolare del 28 nov. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 1, 2011 7145).
+Accettata nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia
+dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
+
+25
+
+131.214
+
+Costituzioni cantonali
 
 2 Le competenze di cui al capoverso 1 non possono essere delegate.
 3 Il regolamento comunale può assegnare altri compiti all’Assemblea comunale.
@@ -1806,7 +1812,7 @@ Municipio
 
 1 Il Municipio si compone del sindaco, del vicesindaco, dell’amministratore, del
 
-direttore delle opere sociali e di uno a tre altri membri.43
+direttore delle opere sociali e di uno a tre altri membri.45
 2 Il Municipio dirige e amministra il Comune e lo rappresenta all’esterno.
 3 Esso è segnatamente incaricato di:
 
@@ -1838,22 +1844,6 @@ Consiglio scolastico
 1 Il Consiglio scolastico si compone del presidente, del vicepresidente, dell’ammi-
 
 nistratore e di due a sei altri membri.
-41
-42
-43
-
-26
-
-Abrogata nella votazione popolare del 28 nov. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 1, 2011 7145).
-Accettata nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia
-dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
-Accettato nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia
-dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
-
-131.214
-
-Uri
-
 2 Esso è segnatamente incaricato di:
 
 a.
@@ -1872,7 +1862,7 @@ d.
 
 preparare gli affari dell’Assemblea comunale nel settore della pubblica educazione.
 
-Art. 11344
+Art. 11346
 
 Consiglio sociale
 
@@ -1880,6 +1870,11 @@ Consiglio sociale
 
 tore e di due a quattro altri membri.
 2 Esso è segnatamente incaricato di:
+
+45
+46
+
+26
 
 a.
 
@@ -1889,6 +1884,15 @@ b.
 
 eseguire le decisioni comunali e i mandati del Consiglio di Stato in materia
 di aiuto sociale;
+
+Accettato nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia
+dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
+Accettato nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia
+dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
+
+131.214
+
+Uri
 
 c.
 
@@ -1925,17 +1929,6 @@ Assemblea patriziale
 1 L’Assemblea patriziale ha le stesse attribuzioni dell’Assemblea comunale, ma li-
 
 mitate alle questioni del Comune patriziale.
-44
-
-Accettato nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia
-dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
-
-27
-
-131.214
-
-Costituzioni cantonali
-
 2 Essa elegge il Consiglio patriziale.
 
 Art. 117
@@ -1959,6 +1952,12 @@ Autonomia
 
 democratici.
 2 L’attività delle corporazioni comunali sottostà al controllo giuridico del Cantone.
+
+27
+
+131.214
+
+Costituzioni cantonali
 
 Capitolo 8: Revisione della Costituzione
 Art. 119
@@ -1988,18 +1987,12 @@ e del Consiglio di Stato sono eleggibili.
 
 cabili.
 
-28
-
-131.214
-
-Uri
-
 Capitolo 9: Disposizioni finali e transitorie
 Art. 122
 
 Diritto previgente: abrogazione
 
-La Costituzione del Cantone di Uri del 6 maggio 188845 è abrogata.
+La Costituzione del Cantone di Uri del 6 maggio 188847 è abrogata.
 Art. 123
 
 Entrata in vigore
@@ -2016,6 +2009,16 @@ gate.
 
 Costituzione rimangono in vigore. La loro eventuale modifica avverrà secondo le
 norme previste dalla presente Costituzione.
+47
+
+28
+
+[Foglio ufficiale del Canton Uri, AB 1888 108]
+
+131.214
+
+Uri
+
 Art. 125
 
 Elezioni
@@ -2027,10 +2030,6 @@ riodo amministrativo in corso, ma non oltre il 31 dicembre 1988.
 
 fine del periodo amministrativo in corso.
 
-45
-
-[Foglio ufficiale del Canton Uri, AB 1888 108]
-
 29
 
 131.214
@@ -2041,6 +2040,10 @@ Indice delle materie
 I numeri indicano gli articoli e parti d’articolo della Costituzione
 Adulti
 – educazione degli adulti 41
+Aggregazione
+– del comune
+– patriziale 69
+– politico 69
 Amministrazione
 – attività dell' 99
 – alta vigilanza sulla 87
@@ -2088,14 +2091,13 @@ Autorità
 
 – entrata in funzione 84
 
+30
+
 – Gran Consiglio 87 ss
 – giudiziarie 102 ss
 – indipendenza 102
 – multe di lieve entità 104
 – organizzazione 103
-
-30
-
 – giuramento 82
 – incompatibilità 76, 77
 – informazione del pubblico da parte
@@ -2117,7 +2119,8 @@ un’autorità comunale 29
 Banca cantonale 54
 – approvazione del conto della 91
 Base legale
-– limitazione ai diritto fondamentali 14
+– limitazione ai diritto fondamentali
+14
 – casi di pericolo serio, immediato e
 manifesto 14
 Bilancio
@@ -2140,16 +2143,15 @@ Cantone
 – diritti di regalìa 55 ss
 – legislazione 53
 – politica economica 51
-– educazione degli adulti e tempo libero 41
-– espropriazione 32
-– istruzione e promozione della cultura
-33 ss
-– educazione degli adulti e tempo
-libero 41
-– promozione della cultura 42
 
 Uri
 
+– educazione degli adulti e tempo libero 41
+– espropriazione 32
+– istruzione e promozione della cultura 33 ss
+– educazione degli adulti e tempo
+libero 41
+– promozione della cultura 42
 – scuole
 – pubbliche di base 33
 – private 39
@@ -2200,6 +2202,8 @@ Chiesa (e) 7 ss
 – autonomia delle 8
 – appartenenza a 64
 – cattolica romana 7
+
+131.214
 – Consiglio parrocchiale 108, 109, 114,
 115
 – controllo del Cantone 8
@@ -2208,8 +2212,6 @@ Chiesa (e) 7 ss
 – enti autonomi di diritto pubblico 7
 – evangelica riformata 7
 – nazionali 7
-
-131.214
 – parrocchia (e) 8, 9, 18, 64, 66, 68, 107,
 108, 109, 110, 114 ss
 – parroco 110, 114
@@ -2248,8 +2250,7 @@ Comune (i) 64 ss, 106 ss
 – economia 51 ss
 – educazione degli adulti e tempo libero 41
 – espropriazione 32
-– istruzione e promozione della cultura
-33 ss
+– istruzione e promozione della cultura 33 ss
 – promozione della cultura 42
 – scuole
 – pubbliche di base 33
@@ -2259,18 +2260,20 @@ Comune (i) 64 ss, 106 ss
 – spazio vitale 47
 – perequazione finanziaria
 – Comune
-– corporativo 64, 70
-– parrocchia 64
-– patriziale 17, 64, 69
-– politico 64, 67
-– Consiglio scolastico 112
-– consorzi 71
-– amministrazione 101
-– espropriazione 32
 
 31
 
 131.214
+– corporativo 64, 70
+– parrocchia 64
+– patriziale 17, 64, 69
+– politico 64, 67
+– aggregazione 69
+– sopressione del 69
+– Consiglio scolastico 112
+– consorzi 71
+– amministrazione 101
+– espropriazione 32
 – riscossione di imposte 59
 – scuole di base 35
 – corporazioni comunali 72 ss, 118
@@ -2294,7 +2297,6 @@ Comune (i) 64 ss, 106 ss
 – Municipio 108–111
 – sindaco 111
 – vicesindaco 111
-– numero dei 67
 – obbiettivi dello Stato 2
 – organizzazione 108
 – regolamento comunale
@@ -2321,6 +2323,11 @@ Comune (i) 64 ss, 106 ss
 – speciali 36
 – seggi in Gran Consiglio 88
 – territorio del Cantone 62
+
+32
+
+Costituzioni cantonali
+
 – vigilanza del 39, 87, 101, 102, 106
 – votazione popolare 26
 Comunità religiose
@@ -2330,11 +2337,6 @@ Comunità religiose
 – sovranità fiscale 9
 – controllo delle 8
 – diritto di voto 17
-
-32
-
-Costituzioni cantonali
-
 – ampliamento del 18
 – divisione dei poteri 75
 – parrocchie 68, 114 ss
@@ -2384,6 +2386,9 @@ sicurezza pubblici 97
 – entrata in funzione 84
 – incompatibilità 76
 – istituzione di Comuni corporativi 72
+
+Uri
+
 – landamano 94
 – modifiche territoriali 66
 – organizzazione 96
@@ -2393,9 +2398,6 @@ sicurezza pubblici 97
 – membri 94
 – partecipazione alle sedute del Gran
 Consiglio 89
-
-Uri
-
 – pianificazioni del Consiglio di Stato 93
 – preparazione della legislazione 98
 – presidente del 21
@@ -2441,6 +2443,9 @@ Dipendenti
 – giuramento 82
 – incompatibilità 76
 – responsabilità per 4
+
+131.214
+
 Diritti (o)
 – a un’indennità a titolo di riparazione
 morale 4
@@ -2451,8 +2456,6 @@ morale 4
 – cantonale 59
 – d’impugnazione in giudizio 104
 – delle corporazioni 66, 70, 107, 108
-
-131.214
 – di espropriare 32
 – di grazia 93
 – di partecipazione
@@ -2502,6 +2505,10 @@ termine ragionevole 13
 – di opinione 12
 – di petizione 12
 – di riunione 12
+
+33
+
+131.214
 – di stampa 12
 – economica 12
 – limite ai 14
@@ -2511,10 +2518,6 @@ termine ragionevole 13
 – rispetto del 102
 – segreto epistolare e delle telecomunicazioni 12
 – norme di 93, 110
-
-33
-
-131.214
 – obiettivi dello Stato 2
 – previgente 122
 – pubblico 107
@@ -2560,6 +2563,11 @@ regolamento comunale 23
 – popolari 21 ss
 – suppletive 84
 Entrata in funzione 84
+
+34
+
+Costituzioni cantonali
+
 Espropriazione
 – ammissibilità della 32
 – piena indennità in caso di 6
@@ -2570,11 +2578,6 @@ di base 33
 scuola di base 34
 – obbligatorietà della frequentazione della
 scuola di base 34
-
-34
-
-Costituzioni cantonali
-
 Firma
 – ufficialmente autenticate 29
 Giudice
@@ -2591,14 +2594,15 @@ Gran Consiglio 87 ss
 – dei rendiconti 93
 – di concordati che contengano
 norme di diritto 93
-– autorizzazione dell’assunzione di
-prestiti 93
+– autorizzazione dell’assunzione
+di prestiti 93
 – conferimento della cittadinanza
 cantonale 93
 – esercizio del diritto di grazia 93
 – presa d'atto delle pianificazioni
 del Consiglio di Stato 93
-– proposta della revisione della Costituzione 121
+– proposta della revisione della
+Costituzione 121
 – risoluzione dei conflitti di competenza 93
 – elezione 92, 110
 – dei capi delle direzioni del Consiglio di Stato 92
@@ -2616,19 +2620,18 @@ urano 92
 cantonale 28
 – deleghe 18, 101, 107, 110
 – dibattiti 79
+
+Uri
+
 – divisione dei poteri 75
 – durata delle funzioni 83
 – eleggibilità 17
 – elezione dei membri del 23
 – sistema proporzionale 30
 – elezione 92
-– dei capi delle direzioni del Consiglio
-di Stato 92
+– dei capi delle direzioni del Consiglio di Stato 92
 – del comandante del battaglione urano 92
 – del Consiglio dell’educazione 92
-
-Uri
-
 – del Consiglio della Banca 92
 – del pubblici dipendenti del Cantone
 92
@@ -2674,6 +2677,9 @@ Informazione
 – dovere delle autorità di 86
 – garanzia della libertà all' 12
 – libertà di 12
+
+131.214
+
 Iniziativa
 – popolare
 – cantonale 27
@@ -2684,8 +2690,6 @@ Iniziativa
 Interesse pubblico 14, 79
 Landamano
 – durata della funzione 83
-
-131.214
 – elezione del 21
 Libertà ingresso
 – d’informazione, di opinione e di stampa
@@ -2731,6 +2735,11 @@ Ordine giusto 1
 Organizzazioni
 – di diritto privato 101
 – intercantonali 101
+
+35
+
+131.214
+
 Ospedale cantonale 46, 91
 Parità di voti 81
 Perequazione finanziaria 61
@@ -2740,10 +2749,6 @@ Popolo
 – competenza del 91
 – di Uri ingresso
 – durata delle funzioni 83
-
-35
-
-131.214
 – elezione del Consiglio di Stato da parte
 del 95
 – obbligo d'informazione 86
@@ -2754,8 +2759,7 @@ del 95
 – sottoposizione
 – al più tardi
 – 12 mesi dopo il deposito 29 (iniziativa popolare comunale)
-– un anno e mezzo dopo il deposito
-28 (iniziativa popolare cantonale)
+– un anno e mezzo dopo il deposito 28 (iniziativa popolare cantonale)
 – al popolo 90 (leggi)
 – facoltativa al 25
 – obbligatoria al 24
@@ -2785,6 +2789,11 @@ Pubblicità
 – delle sedute 79
 – delle udienze 79
 Quorum 80
+
+36
+
+Costituzioni cantonali
+
 Referendum
 – firma di 17
 – popolari 25
@@ -2796,11 +2805,6 @@ Scuola
 – legislazione 43
 – obbligatoria 37
 – privata 39
-
-36
-
-Costituzioni cantonali
-
 – pubblica 33
 – pubblica di base 33, 37
 – professionale e superiore 38
@@ -2846,6 +2850,9 @@ Tribunale (i)
 – incompatibilità 76
 – organizzazione dei 103
 – udienze dei 79
+
+Uri
+
 – urano 76
 Uguaglianza
 – dinanzi alla legge 11
@@ -2857,10 +2864,9 @@ Uri
 – altri Cantoni 1
 – Confederazione 1
 – Comuni politici 67
+– aggregazione 69
+– sopressione dei 69
 – corporazioni comunali 72
-
-Uri
-
 – elezione dei Giudici 22
 – giurisdizione
 – amministrativa nel cantone di 105a
@@ -2875,6 +2881,8 @@ Vigilanza
 – su scuole private 39
 – sui Comuni 44
 – sul settore della salute pubblica 46
+
+131.214
 – del Consiglio
 – di Stato 99, 101, 102, 106
 – dell’educazione 100
@@ -2882,8 +2890,6 @@ Vigilanza
 – sugli insegnanti 112
 – sulle scuole 35
 – sui Comuni 106
-
-131.214
 – consorzi intercomunali 35
 – autorità giudiziarie 102
 Vita
