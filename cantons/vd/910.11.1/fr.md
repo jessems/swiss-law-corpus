@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "910.11.1"
 title: "RÈGLEMENT sur la promotion de l'économie agricole"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/94423/fr"
+version: "2015-03-12"
+source: "https://www.lexfind.ch/tolv/94424/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18729"
 format: "pdf"
 ---
 
-Adopté le 15.12.2010, entrée en vigueur le 01.01.2011 - Etat au 01.01.2015 (en vigueur)
+Adopté le 15.12.2010, entrée en vigueur le 01.01.2011 - Etat au 12.03.2015 (en vigueur)
 
 RÈGLEMENT
 sur la promotion de l'économie agricole
@@ -533,10 +533,89 @@ foncières Aou par celles de la loi sur l’appui au développement économique 
 
 Mesure d'encouragement
 
+SECTION III
+
+910.11.1
+
+AIDE INDIVIDUELLE À LA CONVERSION DES VERGERS (ART. 29A LVLAGR)3
+
+Art. 39a
+Principe3
+1
+Les exploitants arboricoles professionnels peuvent bénéficier d'une aide individuelle pour la conversion de leur verger
+commercial aux conditions du marché et à l'évolution des conditions de production et environnementales.
+2
+La production de fraises est assimilée à de l'arboriculture.
+Art. 39b
+Bénéficiaires3
+1
+L'aide est réservée aux exploitants arboricoles en production intégrée ou biologique bénéficiant des paiements directs.
+2
+Ils doivent être titulaires d'un titre arboricole spécialisé tels une patente, un CFC, un brevet, une maîtrise ou tout autre titre
+jugé équivalent par le service.
+Art. 39c
+Espèces soutenues3
+1
+Une liste annexée au présent règlement détermine les espèces dont la culture est soutenue ainsi que le montant de l'aide
+pouvant être accordé, en francs par mètre carré, relativement à chacune d'elles.
+Art. 39d
+Liste des variétés admises3
+1
+Pour chaque espèce soutenue, le service établit la liste des variétés admises, sur préavis de l'organisation représentative de
+la profession arboricole (ci-après : l'organisation représentative) et en fonction des besoins du marché et de l'évolution des
+conditions de production et environnementales.
+2
+Le service peut adapter cette liste pour chaque exercice annuel.
+Art. 39e
+Conditions d'octroi3
+1
+L'octroi de l'aide est en outre subordonné aux conditions cumulatives suivantes :
+a. les plantations ou installations de culture sur substrat concernées sont nouvelles ;
+b. elles sont sises sur territoire vaudois ;
+c. elles concernent des variétés admises au sens de l'article 39d ;
+d. leur surface est d'au minimum 2'000 m2 par exploitation et 1'000 m2 plantés par espèce et par parcelle ;
+e. elles respectent les conditions de densité suivantes :
+1. 1'000 arbres par hectare minimum pour les poiriers ;
+2. 450 arbres par hectare minimum pour les cerisiers et les pruniers ;
+3. 400 arbres par hectare minimum pour les abricotiers et les pêchers ;
+4. 650 plants minimum par hectare pour les plants de kiwis ;
+5. densité correspondant aux pratiques standard de la branche pour les cultures de baies sur substrat.
+2
+Le renouvellement annuel de cultures de baies sur substrat n'est pas considéré comme une plantation nouvelle.
+Art. 39f
+Montant maximal de l'aide3
+1
+La somme totale des aides dont une exploitation peut bénéficier est limitée à 20'000 francs par année.
+Art. 39g
+Demande d'octroi3
+1
+En dérogation à l'article 13, alinéa 1, le formulaire officiel de demande doit être adressé à l'organisation représentative
+avant le 31 mars de l'année précédant l'exercice concerné.
+2
+L'organisation représentative préavise les demandes et les transmet au service au plus tard 10 jours après leur réception,
+avec copie au requérant.
+3
+En cas de préavis négatif de l'organisation représentative, l'exploitant a la possibilité de se déterminer auprès du service
+dans les 10 jours suivant sa réception.
+Art. 39h
+Contrôle, versement et suivi3
+1
+Sur annonce de l'exploitant au service, un contrôle des plants est effectué par ce dernier au plus tard 30 jours après la
+plantation. Le versement de l'aide n'a lieu qu'après décision positive rendue suite au contrôle et sur présentation de la
+facture des plants et des nouvelles installations de baies sur substrat.
+2
+Le versement des aides a lieu sous la forme d'un paiement unique.
+3
+Les plants fruitiers et les nouvelles installations de baies sur substrat doivent être maintenus et entretenus selon les bonnes
+pratiques agricoles durant 5 ans à partir de la date d'octroi de l'aide. Le non respect de cette clause peut entraîner la
+restitution de tout ou partie de l'aide versée, cas de rigueurs signalés par écrit exclus. Durant cette période, le service peut
+effectuer des contrôles aléatoires.
+
+910.11.1
 Chapitre V
 SECTION I
 
-910.11.1
+R. promotion agricole
 
 Marchés agricoles
 MARCHÉS SURVEILLÉS DE BÉTAIL
@@ -618,9 +697,9 @@ Zones concernées
 Les zones concernées sont les zones de montagne I à IV et la région d’estivage au sens de l'ordonnance fédérale sur le
 cadastre de la production agricole et la délimitation de zones A.
 
-910.11.1
+Mesure d'encouragement
 
-R. promotion agricole
+910.11.1
 
 Art. 45
 Production agricole de diversification
@@ -706,9 +785,9 @@ A l'échéance de la procédure d'opposition, le Conseil d’Etat statue sur la 
 En cas d’acceptation, la contribution est déclarée obligatoire par la voie d’un arrêté qui fixe les conditions et les charges
 qui y sont liées.
 
-Mesure d'encouragement
-
 910.11.1
+
+R. promotion agricole
 
 Art. 53
 Notification des bordereaux
@@ -754,13 +833,71 @@ maraîchère (RLOCCM) ;
 e. le règlement du 6 octobre 1978 de la Commission consultative arboricole (RCCA) ;
 f. le règlement du 25 mars 1966 sur l’Office arboricole professionnel (ROAP) ;
 g. l'arrêté du 14 septembre 1994 relatif au placement du bétail (APB).
+Art. 56a
+Disposition transitoire relative à la modification du 11 mars 20153
+1
+Pour l'année 2015 et en dérogation à l'article 39g, alinéa 1, la demande d'octroi d'une aide financière pour la conversion
+d'un verger commercial doit avoir lieu avant la plantation mais au plus tard le 31 mars 2015.
 Art. 57
 Exécution et entrée en vigueur
 1
 Le Département de l'économie est chargé de l’exécution du présent règlement qui entre en vigueur le 1er janvier 2011.
 
+Annexe
+
+Conversion des vergers
+Liste des espèces fruitières
+pouvant faire l’objet d’un soutien au sens de l’article 29a de la loi du 7 septembre 2010
+sur l’agriculture vaudoise (LVLAgr) et des articles 39a et suivants du règlement
+du 15 décembre 2010 sur la promotion de l’économie agricole (RPEAgr)
+Les espèces énumérées ci-après peuvent faire l’objet d’un soutien dans le cadre de la conversion du
+verger vaudois, jusqu’à un maximum de 2 francs par mètre carré planté :
+Espèce
+
+Montant de l’aide (en francs par m2 planté)
+
+Poirier
+
+2
+
+Prunier
+
+1.5
+
+Abricotier
+
+1.5
+
+Pêcher
+
+1.5
+
+Cerisier
+
+2
+
+Kiwi
+
+1.5
+
+Fraisier
+
+2
+
+Framboisier
+
+2
+
+Culture de mûres
+
+2
+
+Myrtillier
+
+1.5
+
 en vigueur
-Etat au 01.01.2015
+Etat au 12.03.2015
 
 Tableau des modifications ( RPEAgr )
 
@@ -864,8 +1001,6 @@ Alinéa(s)
 
 41
 
-En vigueur le
-
 Etat
 Modification
 
@@ -888,6 +1023,92 @@ historique
 48
 
 3
+
+Introduction
+
+historique
+
+910.11.1-03
+
+En vigueur le
+
+modif. en
+bloc le 11.03.2015
+
+(RA/FAO 17.03.2015)
+
+ev le 12.03.2015
+
+(RA/FAO 17.03.2015)
+Actes liés
+
+Art.
+C4, S3
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
+
+Annexe
+
+Introduction
+
+historique
+
+39a
+
+Introduction
+
+historique
+
+39b
+
+Introduction
+
+historique
+
+39c
+
+Introduction
+
+historique
+
+39d
+
+Introduction
+
+historique
+
+39e
+
+Introduction
+
+historique
+
+39f
+
+Introduction
+
+historique
+
+39g
+
+Introduction
+
+historique
+
+39h
+
+Introduction
+
+historique
+
+56a
 
 Introduction
 
@@ -1001,3 +1222,56 @@ Art. 55
 lien vers article
 
 Comm. A : Actuellement Département de l'économie et du sport
+
+Annexe
+
+Conversion des vergers
+Liste des espèces fruitières
+pouvant faire l’objet d’un soutien au sens de l’article 29a de la loi du 7 septembre 2010
+sur l’agriculture vaudoise (LVLAgr) et des articles 39a et suivants du règlement
+du 15 décembre 2010 sur la promotion de l’économie agricole (RPEAgr)
+Les espèces énumérées ci-après peuvent faire l’objet d’un soutien dans le cadre de la conversion du
+verger vaudois, jusqu’à un maximum de 2 francs par mètre carré planté :
+Espèce
+
+Montant de l’aide (en francs par m2 planté)
+
+Poirier
+
+2
+
+Prunier
+
+1.5
+
+Abricotier
+
+1.5
+
+Pêcher
+
+1.5
+
+Cerisier
+
+2
+
+Kiwi
+
+1.5
+
+Fraisier
+
+2
+
+Framboisier
+
+2
+
+Culture de mûres
+
+2
+
+Myrtillier
+
+1.5
