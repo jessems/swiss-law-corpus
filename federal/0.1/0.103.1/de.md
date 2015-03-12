@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Internationaler Pakt vom 16. Dezember 1966 über wirtschaftliche, soziale und kulturelle Rechte"
 lang: "de"
-version: "2012-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20120522/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20120522-de-pdf-a.pdf"
+version: "2015-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20150313/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20150313-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19912
 Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992
 In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 22. Mai 2012)
+(Stand am 13. März 2015)
 
 Die Vertragsstaaten dieses Paktes
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -89,7 +89,7 @@ Art. 5
 Staat, eine Gruppe oder eine Person das Recht begründet, eine Tätigkeit auszuüben
 oder eine Handlung zu begehen, die auf die Abschaffung der in diesem Pakt aner2
 
-Wirtschaftliche, soziale und kulturelle Rechte
+Wirtschaftliche, soziale und kulturelle Rechte. Internationaler Pakt
 
 0.103.1
 
@@ -185,7 +185,7 @@ Gründung und solange sie für die Betreuung und Erziehung unterhaltsberechtigte
 
 SR 0.822.719.7
 
-Wirtschaftliche, soziale und kulturelle Rechte
+Wirtschaftliche, soziale und kulturelle Rechte. Internationaler Pakt
 
 0.103.1
 
@@ -296,7 +296,7 @@ zu schaffen und zu leiten, sofern die in Absatz 1 niedergelegten Grundsätze bea
 
 6
 
-Wirtschaftliche, soziale und kulturelle Rechte
+Wirtschaftliche, soziale und kulturelle Rechte. Internationaler Pakt
 
 0.103.1
 
@@ -381,7 +381,7 @@ Massnahmen und Fortschritte hinsichtlich der allgemeinen Beachtung der in diesem
 Pakt anerkannten Rechte erhalten hat.
 8
 
-Wirtschaftliche, soziale und kulturelle Rechte
+Wirtschaftliche, soziale und kulturelle Rechte. Internationaler Pakt
 
 0.103.1
 
@@ -454,7 +454,7 @@ Staaten
 
 10
 
-Wirtschaftliche, soziale und kulturelle Rechte
+Wirtschaftliche, soziale und kulturelle Rechte. Internationaler Pakt
 
 0.103.1
 
@@ -481,7 +481,7 @@ bezeichneten Staaten beglaubigte Abschriften dieses Paktes.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 22. Mai 20126
+Geltungsbereich am 13. März 20156
 Vertragsstaaten
 
 Ratifikation
@@ -507,6 +507,7 @@ Bangladesch*
 Barbados*
 Belarus
 Belgien*
+Belize
 Benin
 Bolivien
 Bosnien und Herzegowina
@@ -555,6 +556,8 @@ El Salvador
 12. November 1973
 21. April
 1983
+9. März
+2015
 12. März
 1992 B
 12. August
@@ -616,6 +619,8 @@ El Salvador
 1976
 21. Juli
 1983
+9. Juni
+2015
 12. Juni
 1992
 12. November 1982
@@ -658,12 +663,12 @@ El Salvador
 
 12
 
-AS 1993 725, 1993 3101, 1996 716, 2004 3875, 2006 591, 2007 413, 2009 587 und
-2012 3147. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1993 725 3101, 1996 716, 2004 3875, 2006 591, 2007 413, 2009 587, 2012 3147 und
+2015 989. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.103.1
 
-Wirtschaftliche, soziale und kulturelle Rechte
+Wirtschaftliche, soziale und kulturelle Rechte. Internationaler Pakt
 
 Vertragsstaaten
 
@@ -687,6 +692,7 @@ Guatemala
 Guinea*
 Guinea-Bissau
 Guyana
+Haiti
 Honduras
 Indien*
 Indonesien*
@@ -694,7 +700,7 @@ Irak*
 Iran
 Irland*
 Island
-Israel
+Israel*
 Italien**
 Jamaika
 Japan*
@@ -702,7 +708,7 @@ Jemen*
 Jordanien
 Kambodscha
 Kamerun
-Kanada
+Kanada*
 Kap Verde
 Kasachstan
 Kenia*
@@ -714,8 +720,6 @@ Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuwait*
-Laos
-Lesotho
 
 17. April
 2001 B
@@ -741,6 +745,8 @@ Lesotho
 1992 B
 15. Februar
 1977
+8. Oktober
+2013 B
 17. Februar
 1981
 10. April
@@ -791,9 +797,6 @@ Lesotho
 1992 N
 21. Mai
 1996 B
-13. Februar
-2007
-9. September 1992 B
 
 17. Juli
 2001
@@ -821,6 +824,8 @@ Lesotho
 1992
 15. Mai
 1977
+8. Januar
+2014
 17. Mai
 1981
 10. Juli
@@ -869,9 +874,6 @@ Lesotho
 1991
 21. August
 1996
-13. Mai
-2007
-9. Dezember 1992
 
 13
 
@@ -887,6 +889,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Laos
+Lesotho
 Lettland**
 Libanon
 Liberia
@@ -923,14 +927,15 @@ Nigeria
 Norwegen* **
 Österreich**
 Pakistan* **
+Palästina
 Panama
 Papua-Neuguinea
 Paraguay
 Peru
-Philippinen
-Polen
-Portugal**
 
+13. Februar
+2007
+9. September 1992 B
 14. April
 1992 B
 3. November 1972 B
@@ -972,6 +977,9 @@ Portugal**
 11. Dezember 1978
 11. Dezember 1978
 
+13. Mai
+2007
+9. Dezember 1992
 14. Juli
 1992
 3. Januar
@@ -1033,6 +1041,8 @@ Portugal**
 10. September 1978
 17. April
 2008
+2. April
+2014 B
 8. März
 1977
 21. Juli
@@ -1040,12 +1050,6 @@ Portugal**
 10. Juni
 1992 B
 28. April
-1978
-7. Juni
-1974
-18. März
-1977
-31. Juli
 1978
 
 11. März
@@ -1061,6 +1065,8 @@ Portugal**
 10. Dezember 1978
 17. Juli
 2008
+2. Juli
+2014
 8. Juni
 1977
 21. Oktober
@@ -1068,18 +1074,12 @@ Portugal**
 10. September 1992
 28. Juli
 1978
-3. Januar
-1976
-18. Juni
-1977
-31. Oktober
-1978
 
 14
 
 0.103.1
 
-Wirtschaftliche, soziale und kulturelle Rechte
+Wirtschaftliche, soziale und kulturelle Rechte. Internationaler Pakt
 
 Vertragsstaaten
 
@@ -1089,6 +1089,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Philippinen
+Polen
+Portugal**
 Ruanda
 Rumänien*
 Russland
@@ -1108,6 +1111,7 @@ Somalia
 Spanien**
 Sri Lanka
 St. Vincent und die Grenadinen
+Südafrika*
 Sudan
 Suriname
 Swasiland
@@ -1128,11 +1132,13 @@ Ukraine*
 Ungarn*
 Uruguay
 Usbekistan
-Venezuela
-Vereinigtes Königreich* **
-Bermudas
-Britische Jungferninseln
 
+7. Juni
+1974
+18. März
+1977
+31. Juli
+1978
 16. April
 1975 B
 9. Dezember 1974
@@ -1168,6 +1174,8 @@ Britische Jungferninseln
 11. Juni
 1980 B
 9. November 1981 B
+12. Januar
+2015
 18. März
 1986 B
 28. Dezember 1976 B
@@ -1202,15 +1210,13 @@ Britische Jungferninseln
 1. April
 1970
 28. September 1995 B
-10. Mai
-1978
-20. Mai
-1976
-20. Mai
-1976
-20. Mai
-1976
 
+3. Januar
+1976
+18. Juni
+1977
+31. Oktober
+1978
 3. Januar
 1976
 3. Januar
@@ -1246,6 +1252,8 @@ Britische Jungferninseln
 11. September 1980
 9. Februar
 1982
+12. April
+2015
 18. Juni
 1986
 28. März
@@ -1281,14 +1289,6 @@ Britische Jungferninseln
 3. Januar
 1976
 28. Dezember 1995
-10. August
-1978
-20. August
-1976
-20. August
-1976
-20. August
-1976
 
 15
 
@@ -1302,6 +1302,12 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Venezuela
+Vereinigtes Königreich* **
+Bermudas
+Britische Jungferninseln
 Falklandinseln
 Gibraltar
 Guernsey
@@ -1319,6 +1325,7 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern**
 
+10. Mai
 20. Mai
 20. Mai
 20. Mai
@@ -1326,7 +1333,14 @@ Zypern**
 20. Mai
 20. Mai
 20. Mai
+20. Mai
+20. Mai
+20. Mai
 
+1978
+1976
+1976
+1976
 1976
 1976
 1976
@@ -1335,6 +1349,10 @@ Zypern**
 1976
 1976
 
+10. August
+20. August
+20. August
+20. August
 20. August
 20. August
 20. August
@@ -1343,6 +1361,10 @@ Zypern**
 20. August
 20. August
 
+1978
+1976
+1976
+1976
 1976
 1976
 1976
@@ -1358,13 +1380,6 @@ Zypern**
 20. August
 
 1976
-
-*
-**
-
-16
-
-Inkrafttreten
 
 20. Mai
 1976
@@ -1386,9 +1401,10 @@ Inkrafttreten
 3. Januar
 1976
 
-Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+16
