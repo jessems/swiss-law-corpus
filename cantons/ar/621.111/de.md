@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/880/show_as_json"
+version: "2015-03-13"
+source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/904/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Steuergesetz
 
 (Steuerverordnung)
 
-vom 08.08.2000 (Stand 01.01.2015)
+vom 08.08.2000 (Stand 13.03.2015)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -222,10 +222,6 @@ verordnet:
 
 ###### Art. 30b \* Teilsatzverfahren (Art. 39 Abs. 4 StG) \*
 
-<sup>1</sup> Das Teilsatzverfahren ist auf verdeckte Gewinnausschüttungen oder Gewinnvorwegnahmen nicht anwendbar.
-
-<sup>2</sup> … \*
-
 ###### Art. 30c \* Vereinfachtes Abrechnungsverfahren (Art. 39b StG) \*
 
 <sup>1</sup> Sofern sich aus Art. 39a StG und aus den Bestimmungen dieses Artikels nichts anderes ergibt, gelten die Bestimmungen des StG und dieser Verordnung über die Quellensteuer sinngemäss auch im vereinfachten Abrechnungsverfahren.
@@ -250,9 +246,11 @@ verordnet:
 
 ###### Art. 31 Bewertung von Wertschriften (Art. 46 StG)
 
-<sup>1</sup> Der innere Wert bestimmt sich aufgrund der Wegleitung zur Bewertung nicht kotierter Wertpapiere.
+<sup>1</sup> Der innere Wert bestimmt sich aufgrund der Wegleitung zur Bewertung von Wertpapieren ohne Kurswert für die Vermögenssteuer. \*
 
-<sup>2</sup> Bei stark personenbezogenen Gesellschaften mit Sitz in Appenzell Ausserrhoden wird der Wert gemäss Abs. 1 um 20 Prozent ermässigt. Der Wert beträgt jedoch mindestens ein Drittel des Substanzwertes. \*
+<sup>2</sup> Bei stark personenbezogenen Gesellschaften mit Sitz in Appenzell Ausserrhoden wird der Wert gemäss Abs. 1 um 20 Prozent ermässigt. Keine Ermässigung wird gewährt, wenn die starke Personenbezogenheit des Unternehmens bereits bei der Bewertung des inneren Wertes berücksichtigt wurde. \*
+
+<sup>3</sup> Der Wert beträgt in jedem Fall mindestens einen Drittel des Substanzwertes. \*
 
 ###### Art. 31a \* Bewertung von Mitarbeiterbeteiligungen (Art. 46a StG) \*
 
@@ -692,6 +690,10 @@ Lf. Nr. / Abl. 1125
 | 17.12.2013 | 01.01.2014 | Titel 1.3.2. | geändert | 1264 / 2013, S. 1436 |
 | 17.12.2013 | 01.01.2014 | Art. 49 Abs. 3 | eingefügt | 1264 / 2013, S. 1436 |
 | 11.11.2014 | 01.01.2015 | Art. 50 Abs. 1 | geändert | 1276 / 2014, S. 1228 |
+| 10.03.2015 | 13.03.2015 | Art. 30b Abs. 1 | aufgehoben | 1284 / 2015, S. 297 |
+| 10.03.2015 | 13.03.2015 | Art. 31 Abs. 1 | geändert | 1284 / 2015, S. 297 |
+| 10.03.2015 | 13.03.2015 | Art. 31 Abs. 2 | geändert | 1284 / 2015, S. 297 |
+| 10.03.2015 | 13.03.2015 | Art. 31 Abs. 3 | eingefügt | 1284 / 2015, S. 297 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -718,11 +720,15 @@ Lf. Nr. / Abl. 1125
 | Art. 30a | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
 | Art. 30b | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
 | Art. 30b | 04.12.2012 | 01.01.2013 | Titel geändert | 1244 / 2012, S. 1468 |
+| Art. 30b Abs. 1 | 10.03.2015 | 13.03.2015 | aufgehoben | 1284 / 2015, S. 297 |
 | Art. 30b Abs. 2 | 04.12.2012 | 01.01.2013 | aufgehoben | 1244 / 2012, S. 1468 |
 | Art. 30c | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
 | Art. 30c | 17.12.2013 | 01.01.2014 | Titel geändert | 1264 / 2013, S. 1436 |
 | Art. 30d | 04.12.2012 | 01.01.2013 | eingefügt | 1244 / 2012, S. 1468 |
+| Art. 31 Abs. 1 | 10.03.2015 | 13.03.2015 | geändert | 1284 / 2015, S. 297 |
 | Art. 31 Abs. 2 | 26.05.2009 | 26.05.2009 | eingefügt | 1113 / 2009, S. 716 |
+| Art. 31 Abs. 2 | 10.03.2015 | 13.03.2015 | geändert | 1284 / 2015, S. 297 |
+| Art. 31 Abs. 3 | 10.03.2015 | 13.03.2015 | eingefügt | 1284 / 2015, S. 297 |
 | Art. 31a | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
 | Art. 31a | 04.12.2012 | 01.01.2013 | Titel geändert | 1244 / 2012, S. 1468 |
 | Art. 31a Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | 1244 / 2012, S. 1468 |
