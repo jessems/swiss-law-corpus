@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti economici, sociali e culturali"
 lang: "it"
-version: "2012-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20120522/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20120522-it-pdf-a.pdf"
+version: "2015-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20150313/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20150313-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19912
 Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992
 Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 22 maggio 2012)
+(Stato 13 marzo 2015)
 
 Gli Stati parti del presente Patto,
 considerato che, in conformità ai principi enunciati nello Statuto delle Nazioni Unite3,
@@ -36,7 +36,7 @@ diritti civili e politici;
 considerato che lo Statuto delle Nazioni Unite impone agli Stati l’obbligo di promuovere il rispetto e l’osservanza universale dei diritti e delle libertà dell’uomo;
 considerato infine che l’individuo, in quanto ha dei doveri verso gli altri e verso la
 collettività alla quale appartiene, è tenuto a sforzarsi di promuovere e di rispettare i
-diritti riconosciuti nel presente Patto;
+diritti riconosciuti nel presente Patto,
 hanno convenuto quanto segue:
 
 Parte prima
@@ -46,14 +46,16 @@ decidono liberamente del loro statuto politico e perseguono liberamente il loro
 sviluppo economico, sociale e culturale.
 2. Per raggiungere i loro fini, tutti i popoli possono disporre liberamente delle proprie
 ricchezze e delle proprie risorse naturali, senza pregiudizio degli obblighi derivanti
-dalla cooperazione economica internazionale, fondata sul principio del mutuo inteRU 1993 725; FF 1991 I 925
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
-della presente Raccolta.
-2
+dalla cooperazione economica internazionale, fondata sul principio del mutuo inte-
+
+RU 1993 725; FF 1991 I 925
+Dal testo originale francese.
 RU 1993 724
-3
 RS 0.120
+
+1
+2
+3
 
 1
 
@@ -98,7 +100,7 @@ implicare un diritto di qualsiasi Stato, gruppo o individuo di intraprendere att
 compiere atti miranti a sopprimere uno dei diritti o delle libertà riconosciuti nel
 2
 
-Diritti economici, sociali e culturale
+Diritti economici, sociali e culturale. Patto internazionale
 
 0.103.1
 
@@ -207,7 +209,7 @@ essere celebrato con il libero consenso dei futuri coniugi.
 
 RS 0.822.719.7
 
-Diritti economici, sociali e culturale
+Diritti economici, sociali e culturale. Patto internazionale
 
 0.103.1
 
@@ -329,7 +331,7 @@ che possono essere prescritti dallo Stato.
 
 6
 
-Diritti economici, sociali e culturale
+Diritti economici, sociali e culturale. Patto internazionale
 
 0.103.1
 
@@ -421,7 +423,7 @@ dei diritti riconosciuti nel presente Patto.
 
 8
 
-Diritti economici, sociali e culturale
+Diritti economici, sociali e culturale. Patto internazionale
 
 0.103.1
 
@@ -506,7 +508,7 @@ a)
 delle firme apposte al presente Patto e degli strumenti di ratifica e di adesione
 depositati in conformità all’articolo 26;
 
-Diritti economici, sociali e culturale
+Diritti economici, sociali e culturale. Patto internazionale
 
 b)
 
@@ -527,7 +529,7 @@ egualmente fede, sarà depositato negli archivi delle Nazioni Unite.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 22 maggio 20126
+Campo d’applicazione il 13 marzo 20156
 Stati partecipanti
 
 Ratifica
@@ -552,6 +554,7 @@ Bangladesh*
 Barbados*
 Belarus
 Belgio*
+Belize
 Benin
 Bolivia
 Bosnia e Erzegovina
@@ -561,7 +564,7 @@ Burkina Faso
 Burundi
 Cambogia
 Camerun
-Canada
+Canada*
 Capo Verde
 Ceca, Repubblica
 Ciad
@@ -573,7 +576,6 @@ Cipro**
 Colombia
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corea (Nord)
 
 24 gennaio
 1983 A
@@ -598,6 +600,8 @@ Corea (Nord)
 12 novembre 1973
 21 aprile
 1983
+9 marzo
+2015
 12 marzo
 1992 A
 12 agosto
@@ -636,7 +640,6 @@ Corea (Nord)
 5 ottobre
 1983 A
 1° novembre 1976 A
-14 settembre 1981 A
 
 24 aprile
 4 gennaio
@@ -653,6 +656,7 @@ Corea (Nord)
 3 gennaio
 3 gennaio
 21 luglio
+9 giugno
 12 giugno
 12 novembre
 6 marzo
@@ -674,7 +678,6 @@ Corea (Nord)
 3 gennaio
 5 gennaio
 1° febbraio
-14 dicembre
 
 6
 
@@ -695,6 +698,7 @@ Corea (Nord)
 1976
 1976
 1983
+2015
 1992
 1982
 1992
@@ -716,16 +720,15 @@ Corea (Nord)
 1976
 1984
 1977
-1981
 
-RU 1993 725, 1993 3101, 1996 716, 2004 3875, 2006 591, 2007 413, 2009 587 e
-2012 3147.
+RU 1993 725 3101, 1996 716, 2004 3875, 2006 591, 2007 413, 2009 587, 2012 3147 e
+2015 989.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
 0.103.1
 
-Diritti economici, sociali e culturale
+Diritti economici, sociali e culturale. Patto internazionale
 
 Stati partecipanti
 
@@ -734,6 +737,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Corea (Nord)
 Corea (Sud)
 Costa Rica
 Côte d’Ivoire
@@ -766,6 +770,7 @@ Guinea*
 Guinea equatoriale
 Guinea-Bissau
 Guyana
+Haiti
 Honduras
 India*
 Indonesia*
@@ -773,12 +778,11 @@ Iran
 Iraq*
 Irlanda*
 Islanda
-Israele
+Israele*
 Italia**
 Kazakstan
-Kenya*
-Kirghizistan
 
+14 settembre
 10 aprile
 29 novembre
 26 marzo
@@ -811,6 +815,7 @@ Kirghizistan
 25 settembre
 2 luglio
 15 febbraio
+8 ottobre
 17 febbraio
 10 aprile
 23 febbraio
@@ -821,11 +826,10 @@ Kirghizistan
 3 ottobre
 15 settembre
 24 gennaio
-1° maggio
-7 ottobre
 
 Entrata in vigore
 
+1981 A
 1990 A
 1968
 1992 A
@@ -858,6 +862,7 @@ Entrata in vigore
 1987 A
 1992 A
 1977
+2013 A
 1981
 1979 A
 2006 A
@@ -868,9 +873,8 @@ Entrata in vigore
 1991
 1978
 2006
-1972 A
-1994 A
 
+14 dicembre
 10 luglio
 3 gennaio
 26 giugno
@@ -903,6 +907,7 @@ Entrata in vigore
 25 dicembre
 2 ottobre
 15 maggio
+8 gennaio
 17 maggio
 10 luglio
 23 maggio
@@ -913,9 +918,8 @@ Entrata in vigore
 3 gennaio
 15 dicembre
 24 aprile
-3 gennaio
-7 gennaio
 
+1981
 1990
 1976
 1992
@@ -948,6 +952,7 @@ Entrata in vigore
 1987
 1992
 1977
+2014
 1981
 1979
 2006
@@ -958,8 +963,6 @@ Entrata in vigore
 1992
 1978
 2006
-1976
-1995
 13
 
 0.103.1
@@ -973,6 +976,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kenya*
+Kirghizistan
 Kuwait*
 Laos
 Lesotho
@@ -1011,13 +1016,13 @@ Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Sint Maarten
 Pakistan* **
+Palestina
 Panama
 Papua Nuova Guinea
 Paraguay
-Perù
-Polonia
-Portogallo**
 
+1° maggio
+7 ottobre
 21 maggio
 13 febbraio
 9 settembre
@@ -1050,6 +1055,8 @@ Portogallo**
 13 settembre
 28 dicembre
 
+1972 A
+1994 A
 1996 A
 2007
 1992 A
@@ -1082,6 +1089,8 @@ Portogallo**
 1972
 1978
 
+3 gennaio
+7 gennaio
 21 agosto
 13 maggio
 9 dicembre
@@ -1114,6 +1123,8 @@ Portogallo**
 3 gennaio
 28 marzo
 
+1976
+1995
 1996
 2007
 1992
@@ -1161,42 +1172,34 @@ Portogallo**
 11 dicembre
 11 dicembre
 17 aprile
+2 aprile
 8 marzo
 21 luglio
 10 giugno
-28 aprile
-18 marzo
-31 luglio
 
 1978
 1978
 2008
+2014 A
 1977
 2008 A
 1992 A
-1978
-1977
-1978
 
 11 marzo
 11 marzo
 17 luglio
+2 luglio
 8 giugno
 21 ottobre
 10 settembre
-28 luglio
-18 giugno
-31 ottobre
 
 1979
 1979
 2008
+2014
 1977
 2008
 1992
-1978
-1977
-1978
 
 14
 
@@ -1204,7 +1207,7 @@ Entrata in vigore
 
 0.103.1
 
-Diritti economici, sociali e culturale
+Diritti economici, sociali e culturale. Patto internazionale
 
 Stati partecipanti
 
@@ -1215,21 +1218,24 @@ successione (S)
 
 Entrata in vigore
 
+Perù
+Polonia
+Portogallo**
 Regno Unito* **
 Bermuda
+britanniche, Isole Vergini
+Caimane, Isole
+Falkland, Isole
 Gibilterra
 gruppo Pitcairn (Ducie,
-Oeno, Henderson e Pitcairn)*
+Oeno, Henderson e Pitcairn)
 Guernesey
-Isola di Man
-Isole Caimane
-Isole Falkland
-Isole Turche e Caicos
-Isole Vergini britanniche
 Jersey
+Man, Isola di
 Montserrat
 Sant’Elena e dipendenze
 (Ascension e Tristan da Cunha)
+Turche e Caicos, Isole
 Rep. Centrafricana
 Romania*
 Ruanda
@@ -1247,6 +1253,7 @@ Slovenia
 Somalia
 Spagna**
 Sri Lanka
+Sudafrica*
 Sudan
 Suriname
 Svezia* **
@@ -1255,30 +1262,10 @@ Swaziland
 Tagikistan
 Tanzania
 Thailandia*
-Timor-Leste
-Togo
-Trinidad e Tobago*
-Tunisia
 
-20 maggio
-20 maggio
-20 maggio
-
-1976
-1976
-1976
-
-20 agosto
-20 agosto
-20 agosto
-
-1976
-1976
-1976
-
-20 maggio
-20 maggio
-20 maggio
+28 aprile
+18 marzo
+31 luglio
 20 maggio
 20 maggio
 20 maggio
@@ -1286,10 +1273,42 @@ Tunisia
 20 maggio
 20 maggio
 
+1978
+1977
+1978
 1976
 1976
 1976
 1976
+1976
+1976
+
+28 luglio
+18 giugno
+31 ottobre
+20 agosto
+20 agosto
+20 agosto
+20 agosto
+20 agosto
+20 agosto
+
+1978
+1977
+1978
+1976
+1976
+1976
+1976
+1976
+1976
+
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+
 1976
 1976
 1976
@@ -1301,21 +1320,14 @@ Tunisia
 20 agosto
 20 agosto
 20 agosto
-20 agosto
-20 agosto
-20 agosto
-20 agosto
 
 1976
 1976
 1976
 1976
 1976
-1976
-1976
-1976
-1976
 
+20 maggio
 20 maggio
 8 maggio
 9 dicembre
@@ -1334,6 +1346,7 @@ Tunisia
 24 gennaio
 27 aprile
 11 giugno
+12 gennaio
 18 marzo
 28 dicembre
 6 dicembre
@@ -1342,11 +1355,8 @@ Tunisia
 4 gennaio
 11 giugno
 5 settembre
-16 aprile
-24 maggio
-8 dicembre
-18 marzo
 
+1976
 1976
 1981 A
 1974
@@ -1365,6 +1375,7 @@ Tunisia
 1990 A
 1977
 1980 A
+2015
 1986 A
 1976 A
 1971
@@ -1373,11 +1384,8 @@ Tunisia
 1999 A
 1976 A
 1999 A
-2003 A
-1984 A
-1978 A
-1969
 
+20 agosto
 20 agosto
 8 agosto
 3 gennaio
@@ -1396,6 +1404,7 @@ Tunisia
 24 aprile
 27 luglio
 11 settembre
+12 aprile
 18 giugno
 28 marzo
 3 gennaio
@@ -1404,11 +1413,8 @@ Tunisia
 4 aprile
 11 settembre
 5 dicembre
-16 luglio
-24 agosto
-8 marzo
-3 gennaio
 
+1976
 1976
 1981
 1976
@@ -1427,6 +1433,7 @@ Tunisia
 1990
 1977
 1980
+2015
 1986
 1977
 1976
@@ -1435,10 +1442,6 @@ Tunisia
 1999
 1976
 1999
-2003
-1984
-1979
-1976
 15
 
 0.103.1
@@ -1452,6 +1455,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Timor-Leste
+Togo
+Trinidad e Tobago*
+Tunisia
 Turchia*
 Turkmenistan
 Ucraina*
@@ -1465,6 +1472,10 @@ Yemen*
 Zambia**
 Zimbabwe
 
+16 aprile
+24 maggio
+8 dicembre
+18 marzo
 23 settembre
 1° maggio
 12 novembre
@@ -1478,13 +1489,12 @@ Zimbabwe
 10 aprile
 13 maggio
 
-*
-**
-
-16
-
 Entrata in vigore
 
+2003 A
+1984 A
+1978 A
+1969
 2003
 1997 A
 1973
@@ -1498,6 +1508,10 @@ Entrata in vigore
 1984 A
 1991 A
 
+16 luglio
+24 agosto
+8 marzo
+3 gennaio
 23 dicembre
 1° agosto
 3 gennaio
@@ -1512,6 +1526,10 @@ Entrata in vigore
 13 agosto
 
 2003
+1984
+1979
+1976
+2003
 1997
 1976
 1987
@@ -1524,9 +1542,11 @@ Entrata in vigore
 1984
 1991
 
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo, in francese
-e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e
+inglese, può essere consultare sul sito Internet dell’Organizzazione delle Nazionip Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+16

@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Pacte international du 16 décembre 1966 relatif aux droits économiques, sociaux et culturels"
 lang: "fr"
-version: "2012-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20120522/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20120522-fr-pdf-a.pdf"
+version: "2015-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20150313/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20150313-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 13 décembre 19911
 Instrument d’adhésion déposé par la Suisse le 18 juin 1992
 Entré en vigueur pour la Suisse le 18 septembre 1992
 
-(Etat le 22 mai 2012)
+(Etat le 13 mars 2015)
 
 Les Etats parties au présent Pacte,
 considérant que, conformément aux principes énoncés dans la Charte des Nations
@@ -44,7 +44,8 @@ déterminent librement leur statut politique et assurent librement leur dévelop
 économique, social et culturel.
 2. Pour atteindre leurs fins, tous les peuples peuvent disposer librement de leurs
 richesses et de leurs ressources naturelles, sans préjudice des obligations qui découlent de la coopération économique internationale, fondée sur le principe de l’intérêt
-
+mutuel, et du droit international. En aucun cas, un peuple ne pourra être privé de ses
+propres moyens de subsistance.
 RO 1993 725; FF 1991 I 1129
 1
 RO 1993 724
@@ -57,8 +58,6 @@ RS 0.120
 
 Droits de l’homme et libertés fondamentales
 
-mutuel, et du droit international. En aucun cas, un peuple ne pourra être privé de ses
-propres moyens de subsistance.
 3. Les Etats parties au présent Pacte, y compris ceux qui ont la responsabilité
 d’administrer des territoires non autonomes et des territoires sous tutelle, sont tenus
 de faciliter la réalisation du droit des peuples à disposer d’eux-mêmes, et de respecter ce droit, conformément aux dispositions de la Charte des Nations Unies.
@@ -91,14 +90,14 @@ pour un Etat, un groupement ou un individu un droit quelconque de se livrer à u
 activité ou d’accomplir un acte visant à la destruction des droits ou libertés reconnus
 dans le présent Pacte ou à des limitations plus amples que celles prévues dans ledit
 Pacte.
+2. Il ne peut être admis aucune restriction ou dérogation aux droits fondamentaux de
+l’homme reconnus ou en vigueur dans tout pays en vertu de lois, de conventions, de
 2
 
-Droits économiques, sociaux et culturels
+Droits économiques, sociaux et culturels. Pacte international
 
 0.103.1
 
-2. Il ne peut être admis aucune restriction ou dérogation aux droits fondamentaux de
-l’homme reconnus ou en vigueur dans tout pays en vertu de lois, de conventions, de
 règlements ou de coutumes, sous prétexte que le présent Pacte ne les reconnaît pas
 ou les reconnaît à un moindre degré.
 
@@ -122,7 +121,8 @@ La rémunération qui procure, au minimum, à tous les travailleurs:
 i) Un salaire équitable et une rémunération égale pour un travail de valeur
 égale sans distinction aucune; en particulier, les femmes doivent avoir
 la garantie que les conditions de travail qui leur sont accordées ne sont
-pas inférieures à celles dont bénéficient les hommes et recevoir la même rémunération qu’eux pour un même travail;
+pas inférieures à celles dont bénéficient les hommes et recevoir la
+même rémunération qu’eux pour un même travail;
 ii) Une existence décente pour eux et leur famille conformément aux dispositions du présent Pacte;
 
 b)
@@ -152,9 +152,9 @@ a)
 
 Le droit qu’a toute personne de former avec d’autres des syndicats et de
 s’affilier au syndicat de son choix, sous la seule réserve des règles fixées par
-l’organisation intéressée, en vue de favoriser et de protéger ses intérêts économiques et sociaux. L’exercice de ce droit ne peut faire l’objet que des seules restrictions prévues par la loi et qui constituent des mesures nécessaires,
-dans une société démocratique, dans l’intérêt de la sécurité nationale ou de
-l’ordre public, ou pour protéger les droits et les libertés d’autrui.
+l’organisation intéressée, en vue de favoriser et de protéger ses intérêts économiques et sociaux. L’exercice de ce droit ne peut faire l’objet que des
+seules restrictions prévues par la loi et qui constituent des mesures nécessaires, dans une société démocratique, dans l’intérêt de la sécurité nationale
+ou de l’ordre public, ou pour protéger les droits et les libertés d’autrui.
 
 b)
 
@@ -198,7 +198,7 @@ librement consenti par les futurs époux.
 
 RS 0.822.719.7
 
-Droits économiques, sociaux et culturels
+Droits économiques, sociaux et culturels. Pacte international
 
 0.103.1
 
@@ -318,7 +318,7 @@ assurer l’éducation religieuse et morale de leurs enfants conformément à le
 
 6
 
-Droits économiques, sociaux et culturels
+Droits économiques, sociaux et culturels. Pacte international
 
 0.103.1
 
@@ -400,8 +400,7 @@ au sujet de cette mise en œuvre.
 Art. 19
 Le Conseil économique et social peut renvoyer à la Commission des droits de l’homme
 aux fins d’étude et de recommandation d’ordre général ou pour information, s’il y a
-lieu, les rapports concernant les droits de l’homme que communiquent les Etats
-conformément aux art. 16 et 17 et les rapports concernant les droits de l’homme que
+lieu, les rapports concernant les droits de l’homme que communiquent les Etats conformément aux art. 16 et 17 et les rapports concernant les droits de l’homme que
 communiquent les institutions spécialisées conformément à l’art. 18.
 Art. 20
 Les Etats parties au présent Pacte et les institutions spécialisées intéressées peuvent
@@ -410,7 +409,7 @@ l’homme ou dans tout document mentionné dans ledit rapport.
 
 8
 
-Droits économiques, sociaux et culturels
+Droits économiques, sociaux et culturels. Pacte international
 
 0.103.1
 
@@ -430,8 +429,7 @@ mise en œuvre effective et progressive du présent Pacte.
 Art. 23
 Les Etats parties au présent Pacte conviennent que les mesures d’ordre international
 destinées à assurer la réalisation des droits reconnus dans ledit Pacte comprennent
-notamment la conclusion de conventions, l’adoption de recommandations, la fourniture d’une assistance technique et l’organisation, en liaison avec les gouvernements intéressés, de réunions régionales et de réunions techniques aux fins de
-consultations et d’études.
+notamment la conclusion de conventions, l’adoption de recommandations, la fourniture d’une assistance technique et l’organisation, en liaison avec les gouvernements intéressés, de réunions régionales et de réunions techniques aux fins de consultations et d’études.
 Art. 24
 Aucune disposition du présent Pacte ne doit être interprétée comme portant atteinte
 aux dispositions de la Charte des Nations Unies et des constitutions des institutions
@@ -490,7 +488,7 @@ la conférence sous les auspices de l’Organisation des Nations Unies. Tout ame
 
 RS 0.193.501
 
-Droits économiques, sociaux et culturels
+Droits économiques, sociaux et culturels. Pacte international
 
 0.103.1
 
@@ -530,7 +528,7 @@ certifiée conforme du présent Pacte à tous les Etats visés à l’art. 26.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 22 mai 20125
+Champ d’application le 13 mars 20155
 Etats parties
 
 Ratification
@@ -541,6 +539,7 @@ succession (S)
 Entrée en vigueur
 
 Afghanistan*
+Afrique du Sud*
 Albanie
 Algérie*
 Allemagne**
@@ -556,6 +555,7 @@ Bangladesh*
 Barbade*
 Bélarus
 Belgique*
+Belize
 Bénin
 Bolivie
 Bosnie et Herzégovine
@@ -565,7 +565,7 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
-Canada
+Canada*
 Cap-Vert
 Chili
 Chine*
@@ -575,12 +575,11 @@ Chypre**
 Colombie
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corée (Nord)
-Corée (Sud)
-Costa Rica
 
 24 janvier
 1983 A
+12 janvier
+2015
 4 octobre
 1991 A
 12 septembre 1989
@@ -603,6 +602,8 @@ Costa Rica
 12 novembre 1973
 21 avril
 1983
+9 mars
+2015
 12 mars
 1992 A
 12 août
@@ -637,12 +638,9 @@ Costa Rica
 5 octobre
 1983 A
 1er novembre 1976 A
-14 septembre 1981 A
-10 avril
-1990 A
-29 novembre 1968
 
 24 avril
+12 avril
 4 janvier
 12 décembre
 3 janvier
@@ -658,6 +656,7 @@ Costa Rica
 3 janvier
 3 janvier
 21 juillet
+9 juin
 12 juin
 12 novembre
 6 mars
@@ -677,15 +676,13 @@ Costa Rica
 3 janvier
 5 janvier
 1er février
-14 décembre
-10 juillet
-3 janvier
 
 5
 
 12
 
 1983
+2015
 1992
 1989
 1976
@@ -701,6 +698,7 @@ Costa Rica
 1976
 1976
 1983
+2015
 1992
 1982
 1992
@@ -720,17 +718,15 @@ Costa Rica
 1976
 1984
 1977
-1981
-1990
-1976
 
-RO 1993 725, 1993 3101, 1996 716, 2004 3875, 2006 591, 2007 413, 2009 587 et
-2012 3147. Une version du champ d’application mise à jour est publiée sur le site Internet
-du DFAE (www.dfae.admin.ch/traites).
+RO 1993 725, 1993 3101, 1996 716, 2004 3875, 2006 591, 2007 413, 2009 587,
+2012 3147, 2015 989.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.103.1
 
-Droits économiques, sociaux et culturels
+Droits économiques, sociaux et culturels. Pacte international
 
 Etats parties
 
@@ -739,6 +735,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Corée (Nord)
+Corée (Sud)
+Costa Rica
 Côte d’Ivoire
 Croatie
 Danemark* **
@@ -764,6 +763,7 @@ Guinée*
 Guinée-Bissau
 Guinée équatoriale
 Guyana
+Haïti
 Honduras
 Hongrie*
 Inde*
@@ -772,18 +772,17 @@ Iran
 Iraq*
 Irlande*
 Islande
-Israël
+Israël*
 Italie**
 Jamaïque
 Japon*
 Jordanie
 Kazakhstan
 Kenya*
-Kirghizistan
-Koweït*
-Laos
-Lesotho
 
+14 septembre
+10 avril
+29 novembre
 26 mars
 12 octobre
 6 janvier
@@ -809,6 +808,7 @@ Lesotho
 2 juillet
 25 septembre
 15 février
+8 octobre
 17 février
 17 janvier
 10 avril
@@ -824,13 +824,12 @@ Lesotho
 28 mai
 24 janvier
 1er mai
-7 octobre
-21 mai
-13 février
-9 septembre
 
 Entrée en vigueur
 
+1981 A
+1990 A
+1968
 1992 A
 1992 S
 1972
@@ -856,6 +855,7 @@ Entrée en vigueur
 1992 A
 1987 A
 1977
+2013 A
 1981
 1974
 1979 A
@@ -871,11 +871,10 @@ Entrée en vigueur
 1975
 2006
 1972 A
-1994 A
-1996 A
-2007
-1992 A
 
+14 décembre
+10 juillet
+3 janvier
 26 juin
 8 octobre
 3 janvier
@@ -901,6 +900,7 @@ Entrée en vigueur
 2 octobre
 25 décembre
 15 mai
+8 janvier
 17 mai
 3 janvier
 10 juillet
@@ -916,11 +916,10 @@ Entrée en vigueur
 3 janvier
 24 avril
 3 janvier
-7 janvier
-21 août
-13 mai
-9 décembre
 
+1981
+1990
+1976
 1992
 1991
 1976
@@ -946,6 +945,7 @@ Entrée en vigueur
 1992
 1987
 1977
+2014
 1981
 1976
 1979
@@ -961,10 +961,6 @@ Entrée en vigueur
 1976
 2006
 1976
-1995
-1996
-2007
-1992
 13
 
 0.103.1
@@ -978,6 +974,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Kirghizistan
+Koweït*
+Laos
+Lesotho
 Lettonie**
 Liban
 Libéria
@@ -1009,6 +1009,7 @@ Nouvelle-Zélande*
 Ouganda
 Ouzbékistan
 Pakistan* **
+Palestine
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
@@ -1017,12 +1018,11 @@ Aruba
 Curaçao
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
-Sint Maarten
-Pérou
-Philippines
-Pologne
-Portugal* **
 
+7 octobre
+21 mai
+13 février
+9 septembre
 14 avril
 3 novembre
 22 septembre
@@ -1054,6 +1054,7 @@ Portugal* **
 21 janvier
 28 septembre
 17 avril
+2 avril
 8 mars
 21 juillet
 10 juin
@@ -1061,6 +1062,10 @@ Portugal* **
 11 décembre
 11 décembre
 
+1994 A
+1996 A
+2007
+1992 A
 1992 A
 1972 A
 2004
@@ -1092,6 +1097,7 @@ Portugal* **
 1987 A
 1995 A
 2008
+2014 A
 1977
 2008 A
 1992 A
@@ -1099,6 +1105,10 @@ Portugal* **
 1978
 1978
 
+7 janvier
+21 août
+13 mai
+9 décembre
 14 juillet
 3 janvier
 22 décembre
@@ -1130,6 +1140,7 @@ Portugal* **
 21 avril
 28 décembre
 17 juillet
+2 juillet
 8 juin
 21 octobre
 10 septembre
@@ -1137,6 +1148,10 @@ Portugal* **
 11 mars
 11 mars
 
+1995
+1996
+2007
+1992
 1992
 1976
 2004
@@ -1168,6 +1183,7 @@ Portugal* **
 1987
 1995
 2008
+2014
 1977
 2008
 1992
@@ -1176,32 +1192,12 @@ Portugal* **
 1979
 
 11 décembre
-11 décembre
-28 avril
-7 juin
-18 mars
-31 juillet
 
-1978
-1978
-1978
-1974
-1977
 1978
 
 11 mars
-11 mars
-28 juillet
-3 janvier
-18 juin
-31 octobre
 
 1979
-1979
-1978
-1976
-1977
-1978
 
 14
 
@@ -1209,7 +1205,7 @@ Entrée en vigueur
 
 0.103.1
 
-Droits économiques, sociaux et culturels
+Droits économiques, sociaux et culturels. Pacte international
 
 Etats parties
 
@@ -1220,6 +1216,11 @@ succession (S)
 
 Entrée en vigueur
 
+Sint Maarten
+Pérou
+Philippines
+Pologne
+Portugal* **
 République centrafricaine
 République dominicaine
 République tchèque
@@ -1234,7 +1235,7 @@ Iles Falkland
 Iles Pitcairn (Ducie, Oeno,
 Henderson et Pitcairn)
 Iles Turques et Caïques
-Iles Vierges britanniques*
+Iles Vierges britanniques
 Jersey
 Montserrat
 Sainte-Hélène et dépendances
@@ -1259,12 +1260,12 @@ Suriname
 Swaziland
 Syrie*
 Tadjikistan
-Tanzanie
-Tchad
-Thaïlande*
-Timor-Leste
-Togo
 
+11 décembre
+28 avril
+7 juin
+18 mars
+31 juillet
 8 mai
 4 janvier
 22 février
@@ -1277,6 +1278,11 @@ Togo
 20 mai
 20 mai
 
+1978
+1978
+1974
+1977
+1978
 1981 A
 1978 A
 1993 S
@@ -1289,6 +1295,11 @@ Togo
 1976
 1976
 
+11 mars
+28 juillet
+3 janvier
+18 juin
+31 octobre
 8 août
 4 avril
 1er janvier
@@ -1301,6 +1312,11 @@ Togo
 20 août
 20 août
 
+1979
+1978
+1976
+1977
+1978
 1981
 1978
 1993
@@ -1358,11 +1374,6 @@ Togo
 26 mars
 21 avril
 4 janvier
-11 juin
-9 juin
-5 septembre
-16 avril
-24 mai
 
 1976
 1973
@@ -1385,11 +1396,6 @@ Togo
 2004 A
 1969 A
 1999 A
-1976 A
-1995 A
-1999 A
-2003 A
-1984 A
 
 20 août
 3 janvier
@@ -1412,11 +1418,6 @@ Togo
 26 juin
 3 janvier
 4 avril
-11 septembre
-9 septembre
-5 décembre
-16 juillet
-24 août
 
 1976
 1976
@@ -1439,11 +1440,6 @@ Togo
 2004
 1976
 1999
-1976
-1995
-1999
-2003
-1984
 15
 
 0.103.1
@@ -1457,6 +1453,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Tanzanie
+Tchad
+Thaïlande*
+Timor-Leste
+Togo
 Trinité-et-Tobago*
 Tunisie
 Turkménistan
@@ -1469,6 +1470,11 @@ Yémen*
 Zambie*
 Zimbabwe
 
+11 juin
+9 juin
+5 septembre
+16 avril
+24 mai
 8 décembre
 18 mars
 1er mai
@@ -1481,13 +1487,13 @@ Zimbabwe
 10 avril
 13 mai
 
-*
-**
-
-16
-
 Entrée en vigueur
 
+1976 A
+1995 A
+1999 A
+2003 A
+1984 A
 1978 A
 1969
 1997 A
@@ -1500,6 +1506,11 @@ Entrée en vigueur
 1984 A
 1991 A
 
+11 septembre
+9 septembre
+5 décembre
+16 juillet
+24 août
 8 mars
 3 janvier
 1er août
@@ -1512,6 +1523,11 @@ Entrée en vigueur
 10 juillet
 13 août
 
+1976
+1995
+1999
+2003
+1984
 1979
 1976
 1997
@@ -1524,9 +1540,11 @@ Entrée en vigueur
 1984
 1991
 
-Réserves et déclarations.
-Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+* Réserves et déclarations.
+** Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
+en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
+
+16
