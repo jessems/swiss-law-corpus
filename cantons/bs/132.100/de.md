@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "132.100"
 title: "Gesetz über Wahlen und Abstimmungen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.100/versions/3112/show_as_json"
+version: "2015-03-15"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.100/versions/3306/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3739"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Wahlen und Abstimmungen[^1]
 
 (Wahlgesetz)
 
-Vom 21. April 1994 (Stand 1. Januar 2015)
+Vom 21. April 1994 (Stand 15. März 2015)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -646,6 +646,10 @@ beschliesst:[^3]
 
 <sup>2</sup> Eine Ersatzwahl erfolgt für den Rest der laufenden Amtsperiode. Sie findet innert nützlicher Frist statt.
 
+###### § 77a \*
+
+<sup>1</sup> Die Bestimmungen des Bundesrechts zu den politischen Rechten der Auslandschweizerinnen und Auslandschweizer finden für deren Beteiligung an den Ständeratswahlen gemäss § 44 Abs. 3 der Verfassung sinngemäss Anwendung.
+
 ### 4.C.II.III. Wahlen in die Gerichte
 
 ###### § 78 Anwendbare Vorschriften
@@ -804,6 +808,7 @@ KB 16.11.1994
 | 13.11.2013 | 01.01.2015 | § 64 Abs. 2 | geändert | - |
 | 13.11.2013 | 01.01.2015 | § 66 | totalrevidiert | - |
 | 13.11.2013 | 01.01.2015 | § 68 | totalrevidiert | - |
+| 13.11.2013 | 15.03.2015 | § 77a | eingefügt | - |
 | 13.11.2013 | 22.06.2014 | § 87 Abs. 2 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
@@ -865,6 +870,7 @@ KB 16.11.1994
 | § 76a | 21.09.2011 | 06.11.2011 | aufgehoben | - |
 | § 76b | 21.09.2011 | 06.11.2011 | aufgehoben | - |
 | § 76c | 21.09.2011 | 06.11.2011 | totalrevidiert | - |
+| § 77a | 13.11.2013 | 15.03.2015 | eingefügt | - |
 | § 79 Abs. 2 | 27.06.2007 | 13.09.2007 | geändert | - |
 | § 82 | 15.11.2006 | 13.07.2006 | totalrevidiert | - |
 | § 84 | 15.11.2006 | 13.07.2006 | totalrevidiert | - |
