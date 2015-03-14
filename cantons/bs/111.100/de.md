@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "111.100"
 title: "Verfassung des Kantons Basel-Stadt"
 lang: "de"
-version: "2014-06-22"
-source: "https://www.lexfind.ch/tolv/13593/de"
+version: "2015-03-15"
+source: "https://www.lexfind.ch/tolv/13595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3293"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verfassung
 
 Verfassung des Kantons Basel-Stadt 1)
-Vom 23. März 2005 (Stand 22. Juni 2014)
+Vom 23. März 2005 (Stand 15. März 2015)
 In Verantwortung gegenüber der Schöpfung und im Wissen um die
 Grenzen menschlicher Macht, gibt sich das Volk des Kantons Basel-Stadt die folgende Verfassung:
 
@@ -306,7 +306,8 @@ des einzelnen Menschen.
 Er wirkt auf die Erhaltung der natürlichen Lebensgrundlagen und
 auf eine nachhaltige Entwicklung hin, die den Bedürfnissen der gegenwärtigen Generation entspricht, aber zugleich die ökologischen,
 wirtschaftlichen und sozialen Bedürfnisse künftiger Generationen und
-ihre Möglichkeiten nicht gefährdet, ihre eigene Lebensweise zu wählen.
+ihre Möglichkeiten nicht gefährdet, ihre eigene Lebensweise zu
+wählen.
 3
 Er sorgt für Chancengleichheit und fördert die kulturelle Vielfalt, die
 Integration und die Gleichberechtigung in der Bevölkerung sowie die
@@ -636,13 +637,6 @@ das Stimmrecht in Angelegenheiten des Kantons und der jeweiligen
 Einwohnergemeinde.
 1
 
-§ 43.
-
-Schutz
-
-Die Stimmberechtigten haben Anspruch darauf, dass bei Abstimmungen und Wahlen der Wille ihrer Gesamtheit zuverlässig und unverfälscht zum Ausdruck gelangt.
-1
-
 2)
 
 3)
@@ -651,19 +645,25 @@ Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
 -ziffern.
 § 40 Abs. 1 in der Fassung des GRB vom 13. 11. 2013, angenommen in der
 Volksabstimmung vom 9. 2. 2014 (wirksam seit 22. 6. 2014; Geschäftsnr.
-13.0303). Die eidgenössische Gewährleistung liegt noch nicht vor.
+13.0303); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom
+5. 3. 2015 und des Nationalrats vom 11. 3. 2015.
 
 9
 
 111.100
+§ 43.
 
 Kantonsverfassung
 
+Schutz
+
+Die Stimmberechtigten haben Anspruch darauf, dass bei Abstimmungen und Wahlen der Wille ihrer Gesamtheit zuverlässig und unverfälscht zum Ausdruck gelangt.
+2
 Die Stimmberechtigten können wegen Verletzungen des Stimmrechts Beschwerde beim Appellationsgericht führen.
 3
 Bei Abstimmungen und Wahlen ist das Stimmgeheimnis zu wahren.
 Vorbehalten bleiben Regelungen über Gemeindeversammlungen.
-2
+1
 
 IV.3. Wahlen
 § 44.
@@ -689,6 +689,11 @@ g)
 die baselstädtischen Mitglieder des National- und Ständerates.
 2
 Die Mitglieder der beiden eidgenössischen Räte werden für die gleiche Amtsdauer gewählt.
+3
+An der Wahl des Mitglieds des Ständerates können sich auch
+Schweizerinnen und Schweizer beteiligen, die im Ausland wohnen
+und in eidgenössischen Angelegenheiten im Kanton Basel-Stadt
+stimmberechtigt sind. 4)
 1
 
 § 45.
@@ -712,18 +717,26 @@ mindestens je einen Sitz.
 2
 Das Gesetz bestimmt das für die Zuteilung von Sitzen erforderliche
 Quorum.
-3
-Für die Wahl des Regierungsrates, des Regierungspräsidenten oder
-der Regierungspräsidentin, der Gerichtspräsidenten und Gerichtspräsidentinnen, der Statthalter und Statthalterinnen der Gerichte sowie
-der nebenamtlichen ordentlichen Richter und Richterinnen gilt das
-Majorzwahlverfahren.
 1
+
+4)
+
+§ 44 Abs. 3 beigefügt durch GRB vom 13. 11. 2013, angenommen in der
+Volksabstimmung vom 9. 2. 2014 (wirksam seit 15. 3. 2015; Geschäftsnr.
+13.0303); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom
+5. 3. 2013 und des Nationalrats vom 11. 3. 2015.
 
 10
 
 111.100
 
 Verfassung
+
+Für die Wahl des Regierungsrates, des Regierungspräsidenten oder
+der Regierungspräsidentin, der Gerichtspräsidenten und Gerichtspräsidentinnen, der Statthalter und Statthalterinnen der Gerichte sowie
+der nebenamtlichen ordentlichen Richter und Richterinnen gilt das
+Majorzwahlverfahren.
+3
 
 IV.4. Volksinitiative
 § 47.
@@ -777,7 +790,12 @@ Initiative auf der Stufe der Verfassung, eines Gesetzes oder eines
 Grossratsbeschlusses ausgearbeitet werden soll.
 1
 
+11
+
+111.100
 § 50.
+
+Kantonsverfassung
 
 Gegenvorschlag
 
@@ -791,12 +809,6 @@ gleichzeitig statt.
 Die Stimmberechtigten können beiden Vorlagen zustimmen und angeben, welcher sie im Falle der Annahme beider Vorlagen den Vorzug
 geben.
 1
-
-11
-
-111.100
-
-Kantonsverfassung
 
 IV.5. Referendum
 § 51.
@@ -847,21 +859,6 @@ Beschlüsse im Zusammenhang mit der Ausübung von Mitwirkungsrechten des Kantons
 c)
 Beschlüsse über das Budget und über die Genehmigung der
 Staatsrechnung,
-d)
-Beschlüsse über den Rahmen der Aufnahme von Fremdmitteln,
-e)
-Beschlüsse im Zusammenhang mit der Oberaufsicht,
-f)
-Beschlüsse betreffend kantonale Anerkennung von Kirchen
-und Religionsgemeinschaften,
-g)
-Grenzbereinigungen,
-h)
-Verfahrensbeschlüsse, Beschlüsse betreffend ausführende Bestimmungen zu seiner Organisation und Geschäftsordnung
-und Beschlüsse betreffend den Geschäftsverkehr mit anderen
-Behörden,
-i)
-Resolutionen.
 1
 
 12
@@ -869,6 +866,24 @@ Resolutionen.
 111.100
 
 Verfassung
+
+d)
+e)
+f)
+g)
+h)
+
+i)
+
+Beschlüsse über den Rahmen der Aufnahme von Fremdmitteln,
+Beschlüsse im Zusammenhang mit der Oberaufsicht,
+Beschlüsse betreffend kantonale Anerkennung von Kirchen
+und Religionsgemeinschaften,
+Grenzbereinigungen,
+Verfahrensbeschlüsse, Beschlüsse betreffend ausführende Bestimmungen zu seiner Organisation und Geschäftsordnung
+und Beschlüsse betreffend den Geschäftsverkehr mit anderen
+Behörden,
+Resolutionen.
 
 IV.6. Mitwirkung
 § 53.
@@ -914,22 +929,6 @@ Stadt Basel und in die Einwohnergemeinden von Bettingen und Riehen.
 2
 Der Kanton besorgt die Geschäfte der Einwohnergemeinde der
 Stadt Basel.
-3
-Auf dem Gebiet jeder Einwohnergemeinde besteht eine Bürgergemeinde.
-1
-
-§ 58.
-
-Bestand
-
-Bestand, Gebiet und Vermögen der Gemeinden sind gewährleistet.
-2
-Zusammenschluss, Aufteilung und Neueinteilung von Gemeinden
-bedürfen der Zustimmung der Stimmberechtigten der betroffenen
-Gemeinden sowie des Kantons.
-3
-Grenzbereinigungen zwischen den Einwohnergemeinden Bettingen
-und Riehen unterliegen der Genehmigung durch den Regierungsrat.
 1
 
 13
@@ -937,6 +936,23 @@ und Riehen unterliegen der Genehmigung durch den Regierungsrat.
 111.100
 
 Kantonsverfassung
+
+Auf dem Gebiet jeder Einwohnergemeinde besteht eine Bürgergemeinde.
+3
+
+§ 58.
+
+Bestand
+
+Bestand, Gebiet und Vermögen der Gemeinden sind gewährleistet.
+Zusammenschluss, Aufteilung und Neueinteilung von Gemeinden
+bedürfen der Zustimmung der Stimmberechtigten der betroffenen
+Gemeinden sowie des Kantons.
+3
+Grenzbereinigungen zwischen den Einwohnergemeinden Bettingen
+und Riehen unterliegen der Genehmigung durch den Regierungsrat.
+1
+2
 
 V.2. Gemeindeautonomie
 § 59.
@@ -990,7 +1006,14 @@ Finanzierung der Aufgaben
 Der Kanton und die Einwohnergemeinden decken den Aufwand für
 die Erfüllung ihrer Aufgaben je mit ihren eigenen Steuereinnahmen
 und weiteren Einkünften.
-2
+1
+
+14
+
+111.100
+
+Verfassung
+
 Der Kanton berücksichtigt bei der Regelung der Finanzierungsverantwortung zwischen Kanton und Einwohnergemeinden den Grundsatz, wonach Aufgaben von denjenigen Gemeinwesen zu finanzieren
 sind, die sie anordnen und denen sie nützen.
 3
@@ -999,13 +1022,7 @@ wirtschaftlichem Verhalten geschaffen werden, und berücksichtigt die
 Bedeutung steuerlich attraktiver Wohngemeinden für den Kanton.
 4
 Er gilt den Gemeinden die Erfüllung übertragener Aufgaben angemessen ab.
-1
-
-14
-
-111.100
-
-Verfassung
+2
 
 § 63.
 
@@ -1020,7 +1037,9 @@ V.3. Bürgergemeinden
 
 Aufgaben
 
-Die Bürgergemeinden verleihen das Gemeindebürgerrecht. Sie führen ihre Betriebe, verwalten ihre Vermögen und beaufsichtigen die ihnen zugeordneten Anstalten, Stiftungen und Korporationen. Es können ihnen weitere Aufgaben von öffentlichem Interesse übertragen
+Die Bürgergemeinden verleihen das Gemeindebürgerrecht. Sie
+führen ihre Betriebe, verwalten ihre Vermögen und beaufsichtigen die
+ihnen zugeordneten Anstalten, Stiftungen und Korporationen. Es können ihnen weitere Aufgaben von öffentlichem Interesse übertragen
 werden.
 1
 
@@ -1048,14 +1067,21 @@ Die Gemeinden sind bei der Vorbereitung von Erlassen und Beschlüssen des Grosse
 1
 
 § 67.
+1
 
 Zusammenarbeit
 
 Der Kanton fördert die Zusammenarbeit der Gemeinden.
+
+15
+
+111.100
+
+Kantonsverfassung
+
 Die Gemeinden können zur Erfüllung bestimmter Aufgaben im öffentlichen Interesse Zweckverbände oder gemeinsame Anstalten errichten, Verträge mit Gemeinden innerhalb und ausserhalb des
 Kantons sowie mit Gebietskörperschaften des benachbarten Auslandes abschliessen und sich an öffentlichen, gemischtwirtschaftlichen
 und privaten Unternehmungen beteiligen.
-1
 2
 
 § 68.
@@ -1064,17 +1090,10 @@ Aufsicht
 
 Die Gemeinden stehen unter der Aufsicht des Kantons. Diese wird
 durch den Regierungsrat ausgeübt.
-1
-
-15
-
-111.100
-
-Kantonsverfassung
-
+2
 Die Aufsicht beschränkt sich auf eine Rechtskontrolle, ausser wenn
 das Gesetz eine Überprüfung der Angemessenheit vorsieht.
-2
+1
 
 VI. Kantonale Behörden
 VI.1. Grundsätze
@@ -1113,7 +1132,14 @@ Beauftragte für das Beschwerdewesen, die Richter und Richterinnen
 aller richterlichen Behörden, die Gerichtsschreiber und Gerichtsschreiberinnen des Appellationsgerichtes sowie die Staatsanwälte und
 Staatsanwältinnen und die der Staatsanwaltschaft zugeteilten Mitglieder des Kriminalkommissariates können nur einer dieser Behörden
 angehören.
-2
+1
+
+16
+
+111.100
+
+Verfassung
+
 Personen, die in leitender Stellung in der Verwaltung oder als persönliche Mitarbeiter und Mitarbeiterinnen des Regierungsrates oder
 von Mitgliedern des Regierungsrates regelmässig und massgeblich
 den Regierungsrat bei seinen Beschlüssen und Entscheiden beraten
@@ -1121,7 +1147,7 @@ und bei deren Vorbereitung mitwirken, können dem Grossen Rat
 nicht angehören.
 3
 Das Gesetz bestimmt das Nähere. Es kann weitere Unvereinbarkeiten für andere Behörden festlegen.
-1
+2
 
 § 72.
 
@@ -1130,12 +1156,6 @@ Ausschluss von Verwandten und Angehörigen
 Das Gesetz regelt den Ausschluss von Verwandten und Angehörigen
 für die Zugehörigkeit zum Regierungsrat und zu richterlichen Behörden.
 1
-
-16
-
-111.100
-
-Verfassung
 
 § 73.
 
@@ -1178,10 +1198,10 @@ Steuerdaten gewährleistet bleibt.
 Amtssprache
 
 Amtssprache ist Deutsch.
+2
 Behörden und Amtsstellen sind befugt, auch in anderen Sprachen zu
 verkehren.
 1
-2
 
 § 77.
 
@@ -1190,7 +1210,12 @@ Verantwortlichkeit
 Das Gesetz regelt die Verantwortlichkeit der Behörden und des Personals der kantonalen Verwaltung.
 1
 
+17
+
+111.100
 § 78.
+
+Kantonsverfassung
 
 Haftung
 
@@ -1210,17 +1235,10 @@ Immunität
 
 Wer von seinem Rederecht im Grossen Rat und in seinen Kommissionen Gebrauch macht, kann für seine Äusserungen rechtlich nicht
 verantwortlich gemacht werden.
-1
-
-17
-
-111.100
-
-Kantonsverfassung
-
+2
 Der Grosse Rat kann jedoch mit der Zustimmung von zwei Dritteln
 der anwesenden Mitglieder die Immunität aufheben, wenn sie offensichtlich missbraucht wird.
-2
+1
 
 VI.2. Grosser Rat
 § 80.
@@ -1261,20 +1279,6 @@ Der Grosse Rat erlässt alle grundlegenden und wichtigen Bestimmungen in der For
 Grundlegend und wichtig sind Bestimmungen, für welche die Verfassung ausdrücklich das Gesetz vorsieht, sowie insbesondere Bestimmungen über:
 a)
 die Grundzüge der Rechtsstellung des Einzelnen,
-b)
-den Gegenstand der Abgaben, den Kreis der Abgabepflichtigen und die Bemessung der Abgaben mit Ausnahme der Gebühren von geringer Höhe,
-c)
-Zweck, Art und Rahmen von kantonalen Leistungen,
-d)
-die Grundzüge der Organisation und der Aufgaben der Behörden.
-1
-
-§ 84.
-
-Dringlichkeit
-
-Gesetze und Beschlüsse, deren Inkrafttreten keinen Aufschub erträgt, können sofort in Kraft gesetzt werden, wenn es der Grosse Rat
-mit der Mehrheit von zwei Dritteln der anwesenden Mitglieder beschliesst.
 1
 
 18
@@ -1283,6 +1287,21 @@ mit der Mehrheit von zwei Dritteln der anwesenden Mitglieder beschliesst.
 
 Verfassung
 
+b)
+c)
+d)
+
+§ 84.
+
+den Gegenstand der Abgaben, den Kreis der Abgabepflichtigen und die Bemessung der Abgaben mit Ausnahme der Gebühren von geringer Höhe,
+Zweck, Art und Rahmen von kantonalen Leistungen,
+die Grundzüge der Organisation und der Aufgaben der
+Behörden.
+Dringlichkeit
+
+Gesetze und Beschlüsse, deren Inkrafttreten keinen Aufschub erträgt, können sofort in Kraft gesetzt werden, wenn es der Grosse Rat
+mit der Mehrheit von zwei Dritteln der anwesenden Mitglieder beschliesst.
+2
 Auch gegen dringliche Gesetze und Beschlüsse kann das Referendum ergriffen werden. Geschieht dies, so werden sie mit Wirkung für
 die Zukunft hinfällig, wenn
 a)
@@ -1291,7 +1310,7 @@ Inkrafttreten des Gesetzes oder Beschlusses durchgeführt
 wird, oder
 b)
 die Vorlage in der Volksabstimmung abgelehnt wird.
-2
+1
 
 § 85.
 
@@ -1321,6 +1340,7 @@ das Gesetz vorsieht.
 1
 
 § 88.
+1
 
 Finanzbeschlüsse
 
@@ -1334,11 +1354,17 @@ c)
 über die Genehmigung der Staatsrechnung,
 d)
 den Rahmen der Aufnahme von Fremdmitteln.
-2
+
+19
+
+111.100
+
+Kantonsverfassung
+
 Bewilligt der Grosse Rat Mittel als gesamthafte Ausgabe oder in
 Form eines Globalbudgets, verbindet er diesen Beschluss mit einem
 Leistungsauftrag.
-1
+2
 
 § 89.
 
@@ -1350,12 +1376,7 @@ des Strafgerichts und des Sozialversicherungsgerichts sowie den Beauftragten ode
 Das Gesetz kann dem Grossen Rat weitere Wahlbefugnisse übertragen.
 1
 
-19
-
-111.100
 § 90.
-
-Kantonsverfassung
 
 Aufsicht
 
@@ -1383,7 +1404,7 @@ beschliesst über Amnestie und Begnadigungen,
 e)
 entscheidet über Grenzbereinigungen des Kantons- und
 Stadtgebietes,
-f) 4)
+f) 5)
 …
 g)
 entscheidet über die Zulässigkeit von Volksinitiativen oder
@@ -1395,6 +1416,18 @@ und Religionsgemeinschaften.
 2
 Das Gesetz kann dem Grossen Rat weitere Befugnisse übertragen.
 1
+
+5)
+
+§ 91 Abs. 1 lit. f aufgehoben durch GRB vom 21. 9. 2011, angenommen in der
+Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
+08.2131). Die eidgenössische Gewährleistung liegt noch nicht vor.
+
+20
+
+111.100
+
+Verfassung
 
 § 92.
 
@@ -1420,18 +1453,6 @@ der Gegenstand des Auftrages in die abschliessende Kompetenz des
 Regierungsrates fällt, hat dieser den Auftrag zu prüfen und dazu dem
 Grossen Rat zu berichten.
 1
-
-4)
-
-§ 91 Abs. 1 lit. f aufgehoben durch GRB vom 21. 9. 2011, angenommen in der
-Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
-08.2131). Die eidgenössische Gewährleistung liegt noch nicht vor.
-
-20
-
-111.100
-
-Verfassung
 
 § 94.
 
@@ -1477,7 +1498,12 @@ b)
 auf eigenen Beschluss, um das Gemeinwesen betreffende Fragen zu beraten oder sich über solche unterrichten zu lassen.
 1
 
+21
+
+111.100
 § 98.
+
+Kantonsverfassung
 
 Beschlussfähigkeit
 
@@ -1504,12 +1530,6 @@ Beschluss vorzulegen und Anträge zu stellen.
 Die Mitglieder des Regierungsrates nehmen an den Sitzungen des
 Grossen Rates mit beratender Stimme teil. Sie haben das Recht, zu jedem in Beratung liegenden Gegenstand Anträge zu stellen.
 1
-
-21
-
-111.100
-
-Kantonsverfassung
 
 VI.3. Regierungsrat und Verwaltung
 § 101.
@@ -1550,7 +1570,16 @@ insbesondere:
 a)
 die Entwicklung in Staat und Gesellschaft verfolgt und aufgrund seiner Beurteilung der Lage die Ziele, das Vorgehen
 und die Umsetzung des kantonalen und kommunalen Handelns bestimmt,
+1
+
+22
+
+111.100
+
+Verfassung
+
 b)
+
 die kantonalen und kommunalen Tätigkeiten plant und koordiniert,
 c)
 regelmässig die künftige Regierungstätigkeit festlegt und
@@ -1560,8 +1589,6 @@ den Kanton und die Stadt Basel nach innen und aussen vertritt.
 2
 Der Regierungsrat lässt sich in Fragen der nachhaltigen Entwicklung
 von unabhängigen Fachleuten beraten.
-1
-
 § 105.
 
 Rechtsetzung
@@ -1575,19 +1602,12 @@ der Verordnung, soweit er durch Verfassung oder Gesetz dazu ermächtigt ist.
 Das Gesetz kann vorsehen, dass der Regierungsrat weitere Bestimmungen erlässt, soweit sich das Gesetzgebungsverfahren dafür nicht
 eignet. Das Gesetz hat die Delegation auf einen bestimmten Bereich
 zu beschränken und ihren Rahmen festzulegen.
-1
-
-22
-
-111.100
-
-Verfassung
-
+4
 Zur Einführung übergeordneten Rechts kann der Regierungsrat in
 Fällen zeitlicher Dringlichkeit und sofern der Grosse Rat nicht selbst
 im ordentlichen oder dringlichen Gesetzgebungsverfahren beschliessen kann, Bestimmungen als Verordnung erlassen. Diese sind ohne
 Verzug durch ordentliches Recht abzulösen.
-4
+1
 
 § 106.
 
@@ -1624,11 +1644,18 @@ Er sorgt für eine rechtmässige, wirksame und bürgernahe Verwaltungstätigkeit
 die zweckmässige Organisation.
 3
 Er sorgt für einfache und rasche Verwaltungsabläufe.
-4
+1
+
+23
+
+111.100
+
+Kantonsverfassung
+
 Er entscheidet nach Massgabe des Gesetzes über Verwaltungsrekurse.
 5
 Er versagt Bestimmungen die Anwendung, wenn sie dem Bundesrecht oder kantonalem Verfassungs- oder Gesetzesrecht widersprechen.
-1
+4
 
 § 109.
 
@@ -1642,7 +1669,6 @@ Notstandsmassnahmen sind unverzüglich vom Grossen Rat genehmigen zu lassen. Sie
 1
 
 § 110.
-1
 
 Weitere Aufgaben
 
@@ -1652,24 +1678,18 @@ die Wahrung der öffentlichen Sicherheit und Ordnung,
 b)
 die Mitwirkung im Bund, soweit sie nicht dem Grossen Rat
 vorbehalten ist,
-
-23
-
-111.100
-
-Kantonsverfassung
-
 c)
-
 die Wahlen, soweit sie nicht anderen Organen übertragen
 sind,
-d) 5) die Verleihung des Kantonsbürgerrechts,
+d) 6) die Verleihung des Kantonsbürgerrechts,
 e)
 die jährliche Rechenschaftsablage über alle Teile der kantonalen Verwaltung zuhanden des Grossen Rates,
 f)
 die Erwahrung der kantonalen Volksabstimmungen.
 2
 Das Gesetz kann dem Regierungsrat weitere Aufgaben übertragen.
+1
+
 § 111.
 
 Kantonale Verwaltung
@@ -1691,6 +1711,18 @@ werden.
 6
 Das Gesetz regelt die Anstellung des Personals der kantonalen Verwaltung.
 1
+
+6)
+
+§ 110 Abs. 1 lit. d in der Fassung des GRB vom 21. 9. 2011, angenommen in
+der Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
+08.2131). Die eidgenössische Gewährleistung liegt noch nicht vor.
+
+24
+
+111.100
+
+Verfassung
 
 VI.4. Richterliche Behörden
 § 112.
@@ -1721,18 +1753,6 @@ werden, wie namentlich für die Jugendstrafgerichtsbarkeit.
 Durch Gesetz können Verwaltungsstrafbefugnisse auch auf die Verwaltungsbehörden des Kantons und der Gemeinden übertragen werden. Die richterliche Überprüfung bleibt vorbehalten.
 1
 
-5)
-
-§ 110 Abs. 1 lit. d in der Fassung des GRB vom 21. 9. 2011, angenommen in
-der Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
-08.2131). Die eidgenössische Gewährleistung liegt noch nicht vor.
-
-24
-
-111.100
-
-Verfassung
-
 § 115.
 
 Verwaltungsgerichtsbarkeit
@@ -1751,7 +1771,8 @@ Beschwerden wegen Verletzung von verfassungsmässigen
 Rechten der Bundesverfassung und der Kantonsverfassung,
 soweit diese Rüge nicht mit einem anderen Rechtsmittel geltend gemacht werden kann,
 b)
-auf Beschwerde oder auf Vorlage des Grossen Rates die Zulässigkeit von Volksinitiativen,
+auf Beschwerde oder auf Vorlage des Grossen Rates die
+Zulässigkeit von Volksinitiativen,
 c)
 Beschwerden wegen Missachtung von Inhalt und Zweck einer unformulierten Initiative durch den Grossen Rat,
 d)
@@ -1769,12 +1790,18 @@ vom Gesetz als Ausnahmen bezeichnete Beschlüsse des
 Grossen Rates und des Regierungsrates,
 d)
 die Dringlicherklärung eines Gesetzes,
-e)
-Beschlüsse, mit denen der Grosse Rat die kantonale Anerkennung von privatrechtlich organisierten Kirchen und Religionsgemeinschaften gewährt oder entzieht.
 1
+
+25
+
+111.100
+e)
 
 § 117.
 
+Kantonsverfassung
+
+Beschlüsse, mit denen der Grosse Rat die kantonale Anerkennung von privatrechtlich organisierten Kirchen und Religionsgemeinschaften gewährt oder entzieht.
 Organisation, Verfahren und Aufsicht
 
 Das Appellationsgericht wirkt als oberste kantonale Instanz in zivilrechtlichen, strafrechtlichen, verwaltungsrechtlichen und verfassungsrechtlichen Streitsachen.
@@ -1791,12 +1818,6 @@ Das Appellationsgericht übt die Aufsicht über alle Gerichte aus.
 5
 Die Gerichte erstatten dem Grossen Rat jährlich Bericht.
 1
-
-25
-
-111.100
-
-Kantonsverfassung
 
 VI.5. Ombudsstelle
 § 118.
@@ -1832,9 +1853,16 @@ Schuldenbremse
 Der Kanton sorgt dafür, dass seine Verschuldung im Verhältnis zu
 seiner wirtschaftlichen Leistungsfähigkeit mittelfristig einen vom Gesetzgeber zu definierenden Wert nicht überschreitet. Die nachhaltige
 Entwicklung des Finanzhaushaltes ist dabei zu gewährleisten.
-2
-Die jährlichen Ausgaben werden unter Berücksichtigung der Finanzlage und des Grundsatzes einer stabilen Ausgabenentwicklung festgelegt.
 1
+
+26
+
+111.100
+
+Verfassung
+
+Die jährlichen Ausgaben werden unter Berücksichtigung der Finanzlage und des Grundsatzes einer stabilen Ausgabenentwicklung festgelegt.
+2
 
 § 121.
 1
@@ -1861,12 +1889,6 @@ Das Gesetz bestimmt die Steuern, die der Kanton erhebt sowie die
 Abgaben, die Kanton, staatliche Körperschaften oder Anstalten des
 öffentlichen Rechts erheben können.
 1
-
-26
-
-111.100
-
-Verfassung
 
 § 123.
 
@@ -1896,6 +1918,12 @@ Kontrollorgane sicherzustellen.
 2
 Das Gesetz regelt die Aufsicht über die Verwendung staatlicher Leistungen an Dritte.
 1
+
+27
+
+111.100
+
+Kantonsverfassung
 
 VIII. Kirchen und Religionsgemeinschaften
 VIII.1. Öffentlichrechtlich anerkannte Kirchen und
@@ -1929,12 +1957,7 @@ Innerhalb der vorstehenden Bestimmungen regelt das Gesetz das
 Verfahren über die Genehmigung der Verfassungen und der Steuerordnungen sowie die Oberaufsicht über die Vermögensverwaltung.
 1
 
-27
-
-111.100
 § 128.
-
-Kantonsverfassung
 
 Zugehörigkeit, Stimm- und Wahlrecht
 
@@ -1955,14 +1978,21 @@ Untergeordnete Körperschaften und Anstalten
 Die öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften können in ihren Verfassungen die Gliederung in Kirchgemeinden, Quartiergemeinden oder andere untergeordnete Körperschaften vorsehen.
 2
 Diese sind öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichkeit.
-3
+1
+
+28
+
+111.100
+
+Verfassung
+
 Die Verfassungen der öffentlichrechtlich anerkannten Kirchen und
 Religionsgemeinschaften bestimmen die Stellung und die Grundzüge
 der Organisation der untergeordneten Körperschaften.
 4
 Die öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften können für ihre Bedürfnisse öffentlichrechtliche Anstalten
 mit eigener Rechtspersönlichkeit errichten.
-1
+3
 
 § 130.
 
@@ -1984,19 +2014,12 @@ Die öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften ordnen 
 2
 Erlasse und letztinstanzliche Entscheide der öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften können durch ihre
 Mitglieder und ihre eigenen Körperschaften und Anstalten beim Appellationsgericht angefochten werden.
-1
-
-28
-
-111.100
-
-Verfassung
-
+3
 Das Gericht überprüft die Übereinstimmung des angefochtenen
 Akts mit Bundesrecht und mit kantonalem Recht. Es überprüft ferner
 die Übereinstimmung mit dem Recht der öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaft, sofern es deren eigenes
 Recht vorsieht.
-3
+1
 
 VIII.2. Andere Kirchen und Religionsgemeinschaften
 § 132.
@@ -2016,6 +2039,14 @@ a)
 gesellschaftliche Bedeutung haben,
 b)
 den Religionsfrieden und die Rechtsordnung respektieren,
+1
+
+29
+
+111.100
+
+Kantonsverfassung
+
 c)
 über eine transparente Finanzverwaltung verfügen und
 d)
@@ -2027,8 +2058,6 @@ Die kantonale Anerkennung erfolgt mit Beschluss des Grossen Rates. Dieser bedarf
 Grossen Rates. Er unterliegt nicht dem Referendum.
 4
 Der Anerkennungsbeschluss legt die der Kirche oder Religionsgemeinschaft verliehenen Rechte und die von ihr zu erfüllenden Auflagen fest.
-1
-
 § 134.
 
 Entzug der kantonalen Anerkennung
@@ -2047,12 +2076,7 @@ Alle Kirchen und Religionsgemeinschaften kommen grundsätzlich
 selbst für die Kosten des Kultus auf.
 1
 
-29
-
-111.100
 § 136.
-
-Kantonsverfassung
 
 Staatliche Leistungen an Kirchen und Religionsgemeinschaften
 
@@ -2080,6 +2104,12 @@ Totalrevision
 Wird eine Totalrevision beschlossen, so legt der Gesetzgeber innert
 zweier Jahre das entsprechende Verfahren fest.
 1
+
+30
+
+111.100
+
+Verfassung
 
 § 139.
 
@@ -2109,19 +2139,13 @@ X. Übergangsbestimmungen
 Inkrafttreten
 
 Diese Verfassung tritt am Heinrichstag, 13. Juli 2006, in Kraft.
-2
 Auf diesen Tag ist die Verfassung des Kantons Basel-Stadt vom 2.
 Dezember 1889 aufgehoben.
 3
 Aufgehoben sind ferner alle Bestimmungen des bis dahin geltenden
 kantonalen Rechts, die sich mit unmittelbar anwendbarem Recht dieser Verfassung nicht vereinbaren lassen.
 1
-
-30
-
-111.100
-
-Verfassung
+2
 
 § 142.
 
@@ -2155,7 +2179,12 @@ Mitglieder von Behörden bleiben im Amt bis zum Ablauf ihrer nach
 bisherigem Recht bestimmten Amtszeit.
 1
 
+31
+
+111.100
 § 145.
+
+Kantonsverfassung
 
 Grosser Rat
 
@@ -2184,12 +2213,7 @@ Riehen
 Das Amt der Einzelrichter und Einzelrichterinnen in den Gemeinden Bettingen und Riehen endet mit dem Inkrafttreten dieser Verfassung. Zu diesem Zeitpunkt unerledigte Verfahren sind dem Zivilgericht zu übergeben.
 1
 
-31
-
-111.100
 § 148.
-
-Kantonsverfassung
 
 Dringliche Grossratsbeschlüsse
 
