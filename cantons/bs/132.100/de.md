@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "132.100"
 title: "Gesetz über Wahlen und Abstimmungen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/16067/de"
+version: "2015-03-15"
+source: "https://www.lexfind.ch/tolv/16068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3739"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Wahlgesetz
 
 Gesetz über Wahlen und Abstimmungen 1) (Wahlgesetz)
-Vom 21. April 1994 (Stand 1. Januar 2015)
+Vom 21. April 1994 (Stand 15. März 2015)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf die §§ 40 bis 43, § 45 Abs. 2, § 44 Abs. 1 lit. c, § 46 Abs. 2
 und 3, § 71, § 91 Abs. 1 lit. c, § 102, § 110 Abs. 1 lit. f sowie § 111 Abs. 2
@@ -1364,6 +1364,12 @@ Eine Ersatzwahl erfolgt für den Rest der laufenden Amtsperiode. Sie
 findet innert nützlicher Frist statt.
 1
 
+§ 77a. 62)
+Die Bestimmungen des Bundesrechts zu den politischen Rechten der
+Auslandschweizerinnen und Auslandschweizer finden für deren Beteiligung an den Ständeratswahlen gemäss § 44 Abs. 3 der Verfassung
+sinngemäss Anwendung.
+1
+
 4.C.II.III. Wahlen in die Gerichte
 § 78.
 
@@ -1371,7 +1377,7 @@ Anwendbare Vorschriften
 
 Auf die Wahlen nach § 31 lit. c finden neben den Vorschriften dieses
 Gesetzes die Bestimmungen des Gerichtsorganisationsgesetzes
-(GOG) 62) Anwendung.
+(GOG) 63) Anwendung.
 2
 Die Wahlen können mit anderen Urnengängen zusammengelegt
 werden.
@@ -1389,18 +1395,20 @@ eine Nachzählung an, sofern stichhaltige Gründe vorliegen, welche die
 zuverlässige Ermittlung des Ergebnisses einer Wahl oder einer Abstimmung in Frage stellen.
 2
 Für die Nachzählung sind die Beauftragten des Regierungsrates sowie Mitglieder des oder der betroffenen Wahlbüros zuständig. Die
-Mitglieder des oder der Wahlbüros werden vom zuständigen Departement bezeichnet. 63)
+Mitglieder des oder der Wahlbüros werden vom zuständigen Departement bezeichnet. 64)
 3
 Die Stimmberechtigten haben keinen Anspruch auf die Anordnung
 einer Nachzählung gemäss dieser Bestimmung.
 1
 
-62)
-63)
-
+§ 77a eingefügt durch GRB vom 13. 11. 2013 (wirksam seit 15. 3. 2015; Geschäftsnr. 13.0303).
 SG 154.100.
+64)
 § 79 Abs. 2 in der Fassung des GRB vom 27. 6. 2007 (wirksam seit 13. 9. 2007;
 Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02).
+62)
+
+63)
 
 21
 
@@ -1415,7 +1423,7 @@ Wahlen und Abstimmungen
 Anwendbare Vorschriften
 
 Für Beschwerden bei eidgenössischen Wahlen und Abstimmungen
-gelten Art. 77 ff. des Bundesgesetzes über die politischen Rechte 64).
+gelten Art. 77 ff. des Bundesgesetzes über die politischen Rechte 65).
 1
 
 6.B. Kantonale Wahlen und Abstimmungen
@@ -1433,7 +1441,7 @@ b)
 wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen und Abstimmungen (Wahl- und Abstimmungsbeschwerde).
 2
 Die Beschwerde ist innert fünf Tagen seit Kenntnis des Beschwerdegrundes, spätestens jedoch am fünften Tag nach Publikation der Ergebnisse im Kantonsblatt, schriftlich und begründet einzureichen.
-§ 82. 65)
+§ 82. 66)
 
 Aufschiebende Wirkung
 
@@ -1451,8 +1459,8 @@ Bei Vorliegen von Unregelmässigkeiten, die nach Art und Umfang
 geeignet waren, das Resultat wesentlich zu beeinflussen, hebt der Regierungsrat die Wahl oder Abstimmung auf.
 1
 
-64)
 65)
+66)
 
 SR 161.1.
 § 82 in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006; publi ziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
@@ -1464,7 +1472,7 @@ Nr. 05.0699.02).
 
 Wahlgesetz
 
-§ 84. 66)
+§ 84. 67)
 
 Beschwerde an das Verwaltungsgericht
 
@@ -1497,9 +1505,9 @@ Wird durch Aufhebung einer Wahl oder Abstimmung deren Wiederholung erforderlich,
 Ausübung des Mandates
 
 Sofern einer Beschwerde nicht ausdrücklich die aufschiebende Wirkung erteilt wird, haben die Gewählten bis zur Aufhebung der Wahl
-Sitz und Stimme. 67)
+Sitz und Stimme. 68)
 2
-In den übrigen Fällen üben die Gewählten ihr Amt bis zur Aufhebung der Wahl aus, sofern der gemäss § 81 oder § 84 erhobenen Beschwerde nicht die aufschiebende Wirkung erteilt wird. 68)
+In den übrigen Fällen üben die Gewählten ihr Amt bis zur Aufhebung der Wahl aus, sofern der gemäss § 81 oder § 84 erhobenen Beschwerde nicht die aufschiebende Wirkung erteilt wird. 69)
 1
 
 7. Abschnitt: Schlussbestimmungen
@@ -1508,22 +1516,22 @@ In den übrigen Fällen üben die Gewählten ihr Amt bis zur Aufhebung der Wahl 
 Änderung des bisherigen Rechts
 
 Das Gesetz über die Geschäftsordnung des Grossen Rates vom
-24. März 1988 69) wird wie folgt geändert: 70)
+24. März 1988 70) wird wie folgt geändert: 71)
 1
 
 § 84 samt Titel in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 13. 7.
 2006; publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02).
-67)
+68)
 § 87 Abs. 1 in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
 publiziert am 18. 11. 2006; Geschäftsnr. 05.0699).
-68)
+69)
 § 87 Abs. 2 in der Fassung des GRB vom 13. 11. 2013 (wirksam seit 22. 6.
 2014; Geschäftsnr. 13.0303).
-69)
-SG 152.100.
 70)
+SG 152.100.
+71)
 Diese Änderungen werden hier nicht abgedruckt.
-66)
+67)
 
 23
 
@@ -1553,10 +1561,10 @@ Dieses Gesetz ist nach Eintritt der Wirksamkeit der Änderung sowie
 der Übergangsbestimmung vom 21. April 1994 der §§ 26 Abs. 1 und 2
 und 57a der Verfassung des Kantons Basel-Stadt zu publizieren. Es
 unterliegt dem Referendum und wird mit Eintritt seiner Rechtskraft
-wirksam. 71)
+wirksam. 72)
 1
 
-71)
+72)
 
 Wirksam seit 30. 12. 1994.
 
