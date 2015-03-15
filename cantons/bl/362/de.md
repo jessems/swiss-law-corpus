@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/9626/de"
+version: "2015-03-16"
+source: "https://www.lexfind.ch/tolv/9627/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2684"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz über die
 Krankenversicherung (EG KVG)
-Vom 25. März 1996 (Stand 1. Januar 2015)
+Vom 25. März 1996 (Stand 16. März 2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
@@ -64,15 +64,19 @@ GS 32.474
 
 …
 
+2 bis Zahlungsverzug der Versicherten *
 § 6*
 Zahlungsverzug der Versicherten
 1
-Die Krankenversicherer melden dem Kantonalen Sozialamt unverzüglich und
-unaufgefordert diejenigen Schuldnerinnen und Schuldner, die wegen ausstehender Prämien oder Kostenbeteiligungen in der obligatorischen Krankenpflegeversicherung betrieben werden.
+Die Krankenversicherer melden der zuständigen Behörde unverzüglich und
+unaufgefordert diejenigen Versicherten, die wegen ausstehender Prämien oder
+Kostenbeteiligungen in der obligatorischen Krankenpflegeversicherung betrieben werden. Die Meldung umfasst die im Bundesrecht vorgesehenen Daten. *
 2
-Das Kantonale Sozialamt informiert die kommunalen Sozialhilfebehörden.
+Die Behörde informiert das kantonale Sozialamt über den Eingang der Meldung nach Absatz 1. Sie kann diesem die gemeldeten Daten weitergeben. Das
+kantonale Sozialamt informiert die kommunale Sozialhilfebehörde. *
 3
-Die Sozialhilfebehörde berät die Personen und unterstützt sie bei Bedürftigkeit gemäss der Sozialhilfegesetzgebung.
+Die Sozialhilfebehörde berät die ihr gemeldeten Versicherten und unterstützt
+sie bei Bedürftigkeit gemäss der Sozialhilfegesetzgebung. *
 § 6a *
 
 …
@@ -102,10 +106,6 @@ Kantonsbeiträge Gesundheitsförderung
 1
 Der Kanton beteiligt sich mit den Versicherern und den anderen Kantonen an
 der Institution zur Förderung der Gesundheit und zur Verhütung von Krankheiten gemäss Art. 19 KVG.
-2
-Der Regierungsrat beschliesst den Beitritt und legt den Beitrag an den Betrieb
-dieser Institution abschliessend fest.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.474
@@ -113,6 +113,11 @@ GS 32.474
 3
 
 362
+
+2
+
+Der Regierungsrat beschliesst den Beitritt und legt den Beitrag an den Betrieb
+dieser Institution abschliessend fest.
 
 4 Prämienverbilligung
 § 8*
@@ -147,18 +152,11 @@ den Prozentanteil am massgebenden Jahreseinkommen.
 2
 Der Regierungsrat legt fest: *
 a. * die Jahresrichtprämien für jede bundesrechtliche Prämienkategorie, wobei diejenige für Erwachsene mindestens 20% unter dem kantonalen Prämiendurchschnitt für die obligatorische Krankenpflegeversicherung liegt;
-*
-b.
-die Untergrenzen des massgebenden Jahreseinkommens für günstige,
+b. * die Untergrenzen des massgebenden Jahreseinkommens für günstige,
 wirtschaftliche Verhältnisse von Eltern junger Erwachsener, wobei diese
 mindestens um den Faktor 2,75 grösser sind als die anspruchsabschliessenden Obergrenzen des massgebenden Jahreinkommens der jeweiligen
 Berechnungseinheiten.
-§ 9*
-Massgebendes Jahreseinkommen
-1
-Das massgebende Jahreseinkommen entspricht dem Zwischentotal der steuerbaren Einkünfte (ohne Einkünfte aus Liegenschaften) vermehrt um *
-a.
-das Nettoeinkommen aus nicht selbst bewohnten Liegenschaften,
+
 1) SR 836.2
 
 * Änderungstabellen am Schluss des Erlasses
@@ -169,10 +167,15 @@ GS 32.474
 
 362
 
+§ 9*
+Massgebendes Jahreseinkommen
+1
+Das massgebende Jahreseinkommen entspricht dem Zwischentotal der steuerbaren Einkünfte (ohne Einkünfte aus Liegenschaften) vermehrt um *
+a.
+das Nettoeinkommen aus nicht selbst bewohnten Liegenschaften,
 b.
-c.
-
 20 Prozent des steuerbaren Vermögens, sowie vermindert um
+c.
 geleistete Unterhaltsbeiträge, für die bei der Staatsteuer ein Abzug
 gewährt wird,
 d.
@@ -212,10 +215,6 @@ a.
 bei Wegzug ins Ausland,
 b.
 bei Tod einer Person, die eine Berechnungseinheit gebildet hat.
-§ 9c *
-Verwirkung
-1
-Gesuche um Prämienverbilligung sind bis Ende des Anspruchsjahres einzureichen, ansonsten der Anspruch verwirkt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -224,8 +223,12 @@ GS 32.474
 362
 
 5
-2
 
+§ 9c *
+Verwirkung
+1
+Gesuche um Prämienverbilligung sind bis Ende des Anspruchsjahres einzureichen, ansonsten der Anspruch verwirkt.
+2
 Antragsformulare für Prämienverbilligung, die von Amtes wegen oder auf Gesuch hin zugestellt worden sind, sind innerhalb eines Jahres seit Zustellung
 einzureichen, ansonsten der Anspruch verwirkt.
 § 10 *
@@ -270,7 +273,6 @@ KVG einer Person mit Anspruch auf Prämienverbilligung.
 2
 Die im Kanton Basel-Landschaft tätigen Krankenversicherer melden der Ausgleichskasse auf Anfrage den gesamten Versichertenbestand nach KVG für
 den Abgleich der Datenbestände gemäss Verordnung des EDI über den Datenaustausch für die Prämienverbilligung1).
-
 1) SR 832.102.2
 
 * Änderungstabellen am Schluss des Erlasses
@@ -298,7 +300,7 @@ Rückerstattungen
 1
 Zu Unrecht ausgerichtete Leistungen sind zurückzuerstatten. Das Verfahren
 richtet sich nach den Bestimmungen des Bundesgesetzes vom 6. Oktober
-20001) über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG). *
+20002) über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG). *
 2
 Kleinbeträge werden nicht zurückerstattet. Der Regierungsrat legt die Grenze
 fest. *
@@ -319,7 +321,7 @@ Gegen Einspracheentscheide kann Beschwerde beim Kantonsgericht (Abteilung Sozial
 3
 Die Fristen für Einsprache und Beschwerde betragen 30 Tage. *
 
-1) SR 830.1
+2) SR 830.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -437,10 +439,10 @@ GS 32.474
 § 17
 Aufhebung bisherigen Rechts
 1
-Das Gesetz vom 18. Mai 1989 1) über die Krankenpflegeversicherung (GKV)
+Das Gesetz vom 18. Mai 1989 7) über die Krankenpflegeversicherung (GKV)
 wird aufgehoben.
 2
-Das Dekret vom 5. Juni 1989 2) über die Krankenpflegeversicherung (DKV)
+Das Dekret vom 5. Juni 1989 8) über die Krankenpflegeversicherung (DKV)
 wird aufgehoben.
 § 17a *
 
@@ -457,11 +459,11 @@ im Jahr 2011 entstanden ist.
 § 18
 Inkrafttreten
 1
-Dieses Gesetz tritt am 1. Januar 1996 in Kraft. Es untersteht der nachträglichen Volksabstimmung innert 6 Monaten gemäss § 63 Absatz 4 der Kantonsverfassung vom 17. Mai 19843).
+Dieses Gesetz tritt am 1. Januar 1996 in Kraft. Es untersteht der nachträglichen Volksabstimmung innert 6 Monaten gemäss § 63 Absatz 4 der Kantonsverfassung vom 17. Mai 19849).
 
-1) GS 30.160, SGS 362
-2) GS 30.166, SGS 362.1
-3) GS 29.276, SGS 100
+7) GS 30.160, SGS 362
+8) GS 30.166, SGS 362.1
+9) GS 29.276, SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -979,6 +981,56 @@ Name und Inhalt geändert
 
 GS 2014.078
 
+23.10.2014
+
+16.03.2015
+
+Titel 2bis
+
+eingefügt
+
+GS 2015.016
+
+23.10.2014
+
+16.03.2015
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2015.016
+
+23.10.2014
+
+16.03.2015
+
+§ 6 Abs. 2
+
+geändert
+
+GS 2015.016
+
+23.10.2014
+
+16.03.2015
+
+§ 6 Abs. 3
+
+geändert
+
+GS 2015.016
+
+23.10.2014
+
+16.03.2015
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2015.016
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.474
@@ -1028,6 +1080,16 @@ aufgehoben
 
 GS 34.598
 
+Titel 2bis
+
+23.10.2014
+
+16.03.2015
+
+eingefügt
+
+GS 2015.016
+
 §6
 
 01.12.2011
@@ -1037,6 +1099,36 @@ GS 34.598
 totalrevidiert
 
 GS 37.823
+
+§ 6 Abs. 1
+
+23.10.2014
+
+16.03.2015
+
+geändert
+
+GS 2015.016
+
+§ 6 Abs. 2
+
+23.10.2014
+
+16.03.2015
+
+geändert
+
+GS 2015.016
+
+§ 6 Abs. 3
+
+23.10.2014
+
+16.03.2015
+
+geändert
+
+GS 2015.016
 
 § 6a
 
@@ -1338,6 +1430,23 @@ geändert
 
 GS 35.1057
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.474
+
+362
+
+13
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 13 Abs. 2
 
 06.06.2002
@@ -1377,23 +1486,6 @@ GS 34.598
 geändert
 
 GS 34.598
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.474
-
-362
-
-13
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 15 Abs. 3
 
@@ -1495,6 +1587,16 @@ Name und Inhalt geändert
 
 GS 2014.078
 
+Anhang 1
+
+23.10.2014
+
+16.03.2015
+
+Inhalt geändert
+
+GS 2015.016
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.474
@@ -1527,9 +1629,14 @@ GS-Nr.
 
 In Kraft seit
 
+Bemerkungen
+
 23.10.2014
 
-Bemerkungen
+2015.016
+
+16.03.2015
+
 LRV 2014/090
 
 08.05.2014
