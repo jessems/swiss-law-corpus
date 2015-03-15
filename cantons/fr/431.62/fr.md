@@ -1,60 +1,66 @@
 ---
 jurisdiction: "FR"
 number: "431.62"
-title: "Verordnung über die Aufnahmekapazität und den Eignungstest für die Studiengänge der Human- und Zahnmedizin an der Universität Freiburg im akademischen Jahr 2014/15"
+title: "Verordnung über die Aufnahmekapazität und den Eignungstest für die Studiengänge der Human- und Zahnmedizin an der Universität Freiburg im akademischen Jahr 2015/16 --> 431.1.13"
 lang: "fr"
-version: "2014-03-24"
-source: "https://www.lexfind.ch/tolv/19973/fr"
+version: "2015-03-16"
+source: "https://www.lexfind.ch/tolv/19975/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4606"
 format: "pdf"
 ---
 
 431.62
 Ordonnance
-du 24 mars 2014
+du 16 mars 2015
 
 concernant la capacité d’accueil et le test d’aptitudes pour
 les voies d’études de médecine humaine et dentaire à
-l’Université de Fribourg pour l’année académique 2014/15
+l’Université de Fribourg pour l’année académique 2015/16
+
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l’Université ;
 Considérant :
-Le 14 mars 2014, la Conférence universitaire suisse, après avoir constaté
-que les capacités d’accueil étaient une nouvelle fois largement dépassées et
-que des transferts d’une université à l’autre ne parvenaient pas à résoudre
-les problèmes posés, a renouvelé sa recommandation aux cantons
-universitaires de Zurich, Berne, Bâle et Fribourg de procéder au test
-d’aptitudes pour les études de médecine humaine et dentaire.
+Le 26 février 2015, la Conférence suisse des hautes écoles, après avoir
+constaté que les capacités d’accueil étaient une nouvelle fois largement
+dépassées et que des transferts d’une université à l’autre ne parvenaient pas
+à résoudre les problèmes posés, a renouvelé sa recommandation aux
+cantons universitaires de Zurich, Berne, Bâle et Fribourg de procéder au
+test d’aptitudes pour les études de médecine humaine et dentaire.
 Procéder au test d’aptitudes à Fribourg assure aux étudiants et étudiantes la
 possibilité de poursuivre leurs études dans une autre université, étant donné
 qu’une grande partie d’entre eux continuent leurs études dans l’une des
 universités alémaniques qui ont introduit le test d’aptitudes.
-Le Rectorat de l’Université de Fribourg, en sa séance du 28 janvier 2014, a
+Le Rectorat de l’Université de Fribourg, en sa séance du 10 février 2015, a
 préavisé favorablement le recours au test d’aptitudes dans ces conditions.
 Sur la proposition de la Direction de l’instruction publique, de la culture et
 du sport,
 
 Arrête :
 Art. 1
+
 Champ d’application
+
 La présente ordonnance règle la limitation de l’accès aux voies d’études de
 médecine humaine et dentaire par le biais d’un test d’aptitudes.
 Art. 2
+
 Capacité d’accueil
-Pour l’année académique 2014/15, la capacité d’accueil a été fixée à 103
-places pour la première année d’études de médecine humaine et à 14 places
-pour la première année d’études de médecine dentaire.
+
+Pour l’année académique 2015/16, la capacité d’accueil a été fixée à
+103 places pour la première année d’études de médecine humaine et à
+14 places pour la première année d’études de médecine dentaire.
 1
 
 Université, capacité d'accueil en médecine humaine et dentaire – O
 
+Art. 3
+
 431.62
 
-Art. 3
 Inscription aux études de médecine
+
 L’inscription aux études de médecine humaine et dentaire doit se faire
-auprès de la Conférence des recteurs des universités suisses, dans les délais
-fixés.
+auprès de l’association swissuniversities, dans les délais fixés.
 Art. 4
 
 Test d’aptitudes
@@ -63,24 +69,34 @@ Toute personne qui s’est inscrite aux études de médecine humaine ou
 dentaire doit se soumettre à un test qui a pour but de déterminer ses
 aptitudes à entreprendre de telles études.
 Art. 5
+
 Organisation et déroulement
-La Conférence des recteurs des universités suisses est chargée de
-l’organisation et du déroulement du test d’aptitudes ainsi que de la
-procédure d’attribution des places d’études.
+
+swissuniversities est chargée de l’organisation et du déroulement du test
+d’aptitudes ainsi que de la procédure d’attribution des places d’études.
 Art. 6
+
 Participation aux frais
-1 Les candidats et candidates doivent s’acquitter d’une participation de 200
-francs aux frais liés au déroulement du test d’aptitudes.
-2 Toute personne n’ayant pas versé ce montant jusqu’au 20 mai 2014 au
-plus tard à la Conférence des recteurs des universités suisses n’est pas
-admise à passer le test d’aptitudes. Son inscription est considérée comme
-retirée.
+
+1
+
+Les candidats et candidates doivent s’acquitter d’une participation de
+200 francs aux frais liés au déroulement du test d’aptitudes.
+2 Toute personne n’ayant pas versé ce montant jusqu’au 19 mai 2015 au
+plus tard à swissuniversities n’est pas admise à passer le test d’aptitudes.
+Son inscription est considérée comme retirée.
 Art. 7
+
 Date du test d’aptitudes
-Conformément à la décision de la Conférence universitaire suisse, le test
-d’aptitudes pour l’année académique 2014/15 est fixé au 4 juillet 2014.
+
+Conformément à la décision de la Conférence suisse des hautes écoles, le
+test d’aptitudes pour l’année académique 2015/16 est fixé au 3 juillet 2015.
 Art. 8
+
 Irrégularités pendant le test d’aptitudes
+
+1
+
 Quiconque perturbe le bon déroulement du test d’aptitudes peut être
 renvoyé avant la fin du test par la personne chargée de la surveillance. Le
 résultat du test pris en compte est celui qui est atteint au moment de
@@ -93,7 +109,9 @@ du temps imparti.
 3 Lorsque le renvoi d’un candidat ou d’une candidate est prononcé en cours
 de test pour cause de fraude ou que la fraude est constatée à l’issue du test
 d’aptitudes, le résultat de celui-ci est de zéro point.
-1
+4 Cette réglementation s’applique aux candidats et candidates qui ont
+indiqué l’Université de Fribourg en premier choix, quel que soit l’endroit
+où se déroule le test d’aptitudes. Les candidats et candidates qui contestent
 
 2
 
@@ -101,25 +119,23 @@ Université, capacité d'accueil en médecine humaine et dentaire – O
 
 431.62
 
-Cette réglementation s’applique aux candidats et candidates qui ont
-indiqué l’Université de Fribourg en premier choix, quel que soit l’endroit
-où se déroule le test d’aptitudes. Les candidats et candidates qui contestent
 la mesure prise à leur égard peuvent demander au Rectorat de l’Université
 de rendre une décision sujette à recours.
-4
-
 Art. 9
+
 Attribution des places et des lieux d’études
-1 La Conférence des recteurs des universités suisses attribue les places
-d’études sur la base des résultats du test d’aptitudes.
+
+1 swissuniversities attribue les places d’études sur la base des résultats du
+
+test d’aptitudes.
 2 Elle répartit les candidats et candidates entre les universités qui ont
 introduit le test d’aptitudes. Lors de l’attribution, les capacités d’accueil des
 universités sont prises en compte.
-3 Lors de l’attribution des lieux d’études, la Conférence tient compte, dans
-la mesure du possible, des souhaits des candidats et candidates en prenant
-en considération d’abord les résultats du test d’aptitudes, puis le domicile
-et, dans des cas exceptionnels, la situation personnelle du candidat ou de la
-candidate.
+3 Lors de l’attribution des lieux d’études, swissuniversities tient compte,
+dans la mesure du possible, des souhaits des candidats et candidates en
+prenant en considération d’abord les résultats du test d’aptitudes, puis le
+domicile et, dans des cas exceptionnels, la situation personnelle du candidat
+ou de la candidate.
 4 Demeurent réservées les conditions d’admission de l’Université de
 Fribourg.
 Art. 10
@@ -140,6 +156,8 @@ Art. 11
 
 Décision d’admission
 
+1
+
 Le Service d’admission et d’inscription communique la décision
 d’admission aux candidats et candidates qui ont opté en premier choix pour
 l’Université de Fribourg.
@@ -147,27 +165,29 @@ l’Université de Fribourg.
 candidates qui ont opté en premier choix pour une autre université et qui, à
 la suite d’un transfert, ont obtenu une place d’études à l’Université de
 Fribourg.
-1
-
+Art. 12
+Confirmation de la place d’études
+1 Toute personne qui est admise et qui veut faire valoir sa place d’études
+doit le confirmer au Service d’admission et d’inscription dans les dix jours
+à compter de la réception de la décision d’admission.
 3
 
 Université, capacité d'accueil en médecine humaine et dentaire – O
 
 431.62
 
-Art. 12
-Confirmation de la place d’études
-1 Toute personne qui est admise et qui veut faire valoir sa place d’études
-doit le confirmer au Service d’admission et d’inscription dans les dix jours
-à compter de la réception de la décision d’admission.
 2 En l’absence de cette confirmation, la décision d’admission est annulée, et
+
 la place d’études devient disponible. Les places d’études vacantes sont
 alors attribuées, selon la procédure décrite à l’article 9, aux candidats et
 candidates de la même volée du test d’aptitudes qui n’ont pas encore
 obtenu de place d’études.
 Art. 13
+
 Changement d’université, changement de voie d’études
+
 1 Les étudiants et étudiantes en médecine humaine ou dentaire d’autres
+
 universités qui ont été admis aux études sur la base du test d’aptitudes
 peuvent être admis dès la deuxième année dans la voie d’études
 correspondante, dans la mesure où ils satisfont aux autres conditions
@@ -179,7 +199,13 @@ correspondent aux résultats exigés pour la volée d’études correspondante
 dans la voie d’études postulée. De surcroît, les autres conditions
 d’admission doivent être satisfaites et des places d’études doivent être
 disponibles.
-3 Les étudiants et étudiantes d’autres universités qui ont été admis aux
+3 Les étudiants et étudiantes qui, après des études de master réussies en
+médecine humaine, dentaire ou vétérinaire ou en chiropratique (M Med),
+souhaitent effectuer des études dans une autre voie d’études médicale
+offerte par l’Université de Fribourg peuvent être admis dans la mesure où
+ils satisfont aux autres conditions d’admission et où des places d’études
+sont disponibles.
+4 Les étudiants et étudiantes d’autres universités qui ont été admis aux
 études de médecine humaine ou dentaire sans passer le test d’aptitudes ainsi
 que ceux et celles qui sont issus d’autres branches d’études peuvent être
 admis aux études de médecine humaine ou dentaire, à condition qu’ils aient
@@ -198,24 +224,26 @@ Voies de droit
 1 Les décisions du Service d’admission et d’inscription peuvent faire l’objet
 
 d’un recours auprès du Rectorat.
-2 Les décisions du Rectorat peuvent faire l’objet d’un recours auprès de la
-Commission de recours de l’Université de Fribourg.
+
 4
 
 Université, capacité d'accueil en médecine humaine et dentaire – O
 
 431.62
 
+2 Les décisions du Rectorat peuvent faire l’objet d’un recours auprès de la
+
+Commission de recours de l’Université de Fribourg.
 Art. 16
+
 Abrogation
-L’ordonnance du 12 mars 2013 concernant la capacité d’accueil et le test
+
+L’ordonnance du 24 mars 2014 concernant la capacité d’accueil et le test
 d’aptitudes pour les voies d’études de médecine humaine et dentaire à
-l’Université de Fribourg pour l’année académique 2013/14 (RSF 431.62)
+l’Université de Fribourg pour l’année académique 2014/15 (RSF 431.62)
 est abrogée.
 Art. 17
-
 Entrée en vigueur
-
 La présente ordonnance entre en vigueur immédiatement.
 
 5
