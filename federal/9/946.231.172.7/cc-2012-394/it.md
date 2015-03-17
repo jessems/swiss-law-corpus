@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2015-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20150311/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20150311-it-pdf-a.pdf"
+version: "2015-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20150318/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20150318-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 11 marzo 2015)
+dell’8 giugno 2012 (Stato 18 marzo 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -86,23 +86,19 @@ essere utilizzati per repressioni interne
 Siria o per un uso in Siria, di materiale d’armamento d’ogni genere, compresi armi e
 munizioni, veicoli ed equipaggiamento militari, attrezzature paramilitari, nonché i
 relativi accessori e pezzi di ricambio.
-
 2 Sono vietati la vendita, la fornitura, l’esportazione e il transito, a destinazione della
 
 Siria o per un uso in Siria, dei beni di cui all’allegato 1, che possono essere utilizzati
 per la repressione interna.
-
 2bis Sono vietati l’acquisto, l’acquisizione, l’importazione e il transito di materiale
-
 d’armamento d’ogni genere proveniente dalla o originario della Siria, compresi armi
 e munizioni, veicoli ed equipaggiamento militari, attrezzature paramilitari, nonché i
 relativi accessori e pezzi di ricambio.2
-
 3 Sono vietati la fornitura di servizi di ogni genere, compresi i servizi finanziari, i
 
 servizi di mediazione, la consulenza tecnica, la concessione di mezzi finanziari, nonché la messa a disposizione e l’intermediazione assicurativa e riassicurativa in relazione con l’acquisto, la vendita, l’acquisizione, la fornitura, l’importazione, l’esportazione, il transito, la fabbricazione o l’impiego di beni di cui ai capoversi 1–2bis.3
-
 4 La Segreteria di Stato dell’economia (SECO) può, d’intesa con i competenti uffici
+
 del Dipartimento federale degli affari esteri (DFAE) autorizzare deroghe ai divieti di
 cui ai capoversi da 1–3 per:
 
@@ -161,7 +157,6 @@ l’acquisto, qualora si trovino in Siria o siano originari della Siria;
 2 È vietato mettere a disposizione direttamente o indirettamente mezzi finanziari o
 
 fornire sostegno finanziario, inclusi derivati, assicurazioni o riassicurazioni, concernenti le attività di cui al capoverso 1.
-
 3 I divieti di cui ai capoversi 1 e 2 non si applicano all’acquisto di petrolio e prodotti
 
 petroliferi esportati dalla Siria prima del 24 settembre 2011.
@@ -185,9 +180,7 @@ e la liquefazione di gas naturale
 1 È vietato vendere, fornire, trasferire o esportare, direttamente o indirettamente, le
 
 attrezzature o le tecnologie elencate nell’allegato 3 a qualsiasi persona, entità o organismo siriani, o per un uso in Siria.
-2È
-
-vietato fornire assistenza tecnica o servizi di intermediazione relativi alle
+2 È vietato fornire assistenza tecnica o servizi di intermediazione relativi alle
 attrezzature e tecnologie elencate di cui al capoverso 1.
 
 4
@@ -209,7 +202,6 @@ Commercio con l’estero
 
 divieti di cui ai capoversi 1 e 2 per rispettare i contratti esistenti o adempiere a scopi
 umanitari.7
-
 Art. 4a8
 
 Divieti concernenti carboturbi e additivi per carburanti
@@ -223,17 +215,15 @@ Siria.
 diazione nonché fornire direttamente o indirettamente finanziamenti o assistenza
 finanziaria, compresi i prodotti finanziari derivati, nonché assicurazioni e riassicurazioni.
 3 I divieti di cui ai capoversi 1 e 2 non si applicano ai prodotti di cui ai numeri 1–8
-
 dell’allegato 10 che:
+
 a.
 
 vengono utilizzati da aeromobili civili non siriani in Siria per il proseguimento del volo;
 
 b.
 
-vengono utilizzati da compagnie aeree siriane per operazioni di evacua-
-
-zione.
+vengono utilizzati da compagnie aeree siriane per operazioni di evacuazione.
 
 4 Per scopi umanitari o per operazioni di evacuazione la SECO può, d’intesa con i
 
@@ -252,13 +242,11 @@ costruzione di nuove centrali per la produzione di energia elettrica.
 zione di nuove centrali per la produzione di energia elettrica in Siria e costituire joint
 venture con esse.
 3 Sono vietati l’acquisto, la fornitura, l’esportazione e il transito di attrezzature e
-
 tecnologia utilizzate, di cui all’allegato 4, per la costruzione o l’installazione di nuove centrali di produzione di energia elettrica in Siria.
 4 È vietato fornire aiuti tecnici e finanziari, nonché mettere a disposizione assicura-
 
 zioni e riassicurazioni in relazione con la vendita, la fornitura, l’esportazione e il
 transito di attrezzature e tecnologia di cui all’allegato 4.9
-
 5 La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe:
 
 a.
@@ -293,7 +281,6 @@ fine di ispezione
 apparecchiature, tecnologie o software di cui all’allegato 5 e destinati a operare
 controlli o intercettazioni sulle comunicazioni via internet o telefoniche, a qualsiasi
 persona, entità o organismo in Siria.
-
 2 È vietato fornire aiuto tecnico o servizi di intermediazione nonché mezzi finanziari
 
 concernenti la vendita, la fornitura, l’esportazione, il transito, la messa a disposizione, la fabbricazione, la manutenzione o l’utilizzazione di beni di cui al capoverso 1.
@@ -392,11 +379,11 @@ Blocco degli averi e delle risorse economiche
 1 Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo delle
 
 persone fisiche, delle imprese o delle organizzazioni menzionate nell’allegato 7.
-
 2 È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni che
 
 sottostanno al blocco, oppure mettere a loro disposizione, direttamente o indirettamente, tali averi e risorse economiche.
 3 La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti
+
 di valori patrimoniali bloccati e la liberazione di risorse economiche bloccate per:
 
 11
@@ -451,8 +438,9 @@ c.
 
 l’adempimento di contratti commerciali, purché il pagamento non contribuisca ad una delle attività proibite dalla presente ordinanza.
 
-5 La SECO autorizza le attività di cui ai capoversi 3 e 4 d’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze (DFF).
+5 La SECO autorizza le attività di cui ai capoversi 3 e 4 d’intesa con gli uffici com-
 
+petenti del DFAE e del Dipartimento federale delle finanze (DFF).
 Art. 11
 
 Divieti concernenti la Banca Europea d’Investimento
@@ -468,12 +456,13 @@ dalle autorità pubbliche
 
 che siriane o garantite dalle autorità pubbliche siriane emesse dopo l’entrata in
 vigore della presente ordinanza:
-a.
 
 12
 13
 14
 15
+
+a.
 
 alla Siria, al suo governo e ai suoi enti, imprese e agenzie pubblici;
 
@@ -503,10 +492,8 @@ Introdotta dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 20
 Commercio con l’estero
 
 2 È vietato fornire servizi di intermediazione concernenti obbligazioni garantite da
-
 autorità pubbliche emesse dopo l’entrata in vigore della presente ordinanza a una
 persona o un’organizzazione di cui al capoverso 1.
-
 3È
 
 vietato assistere una persona o un’organizzazione di cui al capoverso 1
@@ -519,7 +506,6 @@ Restrizione al sostegno finanziario al commercio
 1 L’Assicurazione svizzera contro i rischi delle esportazioni non contrae impegni a
 
 medio e lungo termine a copertura di operazioni con la Siria.
-
 2 Pone limitazioni allorché assume impegni a breve termine a copertura di opera-
 
 zioni con la Siria.
@@ -595,13 +581,11 @@ Provvedimenti nei confronti della Siria. O
 messa a disposizione di assicurazioni per le rappresentanze diplomatiche o consolari
 siriane in Svizzera.
 3 Il capoverso 1 lettera b non si applica alle assicurazioni di privati e alle rispettive
-
 riassicurazioni.
-
 4 Il capoverso 1 lettera b non si applica alle assicurazioni o alle riassicurazioni di
+
 proprietari di navi, aeromobili o veicoli noleggiati da una persona o da un’organizzazione di cui al capoverso 1 lettera a.
 5 Gli accordi di assicurazione e riassicurazione conclusi prima dell’entrata in vigore
-
 della presente ordinanza possono essere rispettati.
 
 Sezione 4: Ulteriori restrizioni
@@ -646,7 +630,6 @@ Divieto d’entrata e di transito
 1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche di cui all’allegato 7.
-
 2 La Segreteria di Stato della migrazione (SEM)20 può concedere deroghe:
 18
 19
@@ -686,15 +669,12 @@ Controllo ed esecuzione
 1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 2–9,
 
 10–14 e 16.
-
 2 L’Ufficio federale dell’aviazione civile sorveglia l’esecuzione delle misure di cui
 
 all’articolo 15.
-
 3 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
 colo 17.
-
 4 L’Ufficio federale della cultura sorveglia l’esecuzione delle misure coercitive di
 
 cui all’articolo 9a.
@@ -702,10 +682,10 @@ cui all’articolo 9a.
 
 controllo al confine è di competenza dell’Amministrazione federale delle
 dogane.
-6 Su indicazione della SECO, le autorità competenti adottano i provvedimenti neces-
 
-sari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
+6 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
 beni di lusso.
+
 Art. 19
 
 Dichiarazioni obbligatorie
@@ -714,10 +694,9 @@ Dichiarazioni obbligatorie
 
 a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 10 capoverso 1, sono tenute a dichiararlo senza
 indugio alla SECO.
-
 2 Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli
-averi e delle risorse economiche bloccati.
 
+averi e delle risorse economiche bloccati.
 Art. 20
 
 Disposizioni penali
@@ -1518,9 +1497,9 @@ organizzazioni interessate dalle sanzioni finanziarie
 28
 
 L’all. e le sue mod. non sono pubblicati nella RU (RU 2013 255 583 1369 3675, 2014
-1891 2477 2941 4699, 2015 807). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente
-indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni /
-Embarghi
+1891 2477 2941 4699, 2015 807 987). È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al
+seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
+Sanzioni / Embarghi
 
 Provvedimenti nei confronti della Siria. O
 
@@ -1857,10 +1836,10 @@ Allegato 1044
 Carboturbi e additivi per carburanti
 N.
 
-1
-
 Voce di tariffa
 doganale
+
+1
 
 Descrizione
 
