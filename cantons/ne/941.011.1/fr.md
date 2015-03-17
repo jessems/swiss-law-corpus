@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.011.1"
 title: "Règlement d'exécution de la loi sur les heures d'ouverture des commerces"
 lang: "fr"
-version: "2014-12-10"
-source: "https://www.lexfind.ch/tolv/64586/fr"
+version: "2015-03-18"
+source: "https://www.lexfind.ch/tolv/64587/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12402"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ décembre
 Règlement
 d'exécution de la loi sur les heures d'ouverture des
 commerces (RELHOCom)
+
+Etat au
+18 mars 2015
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur les heures d'ouverture des commerces (LHOCom), du 19 février
@@ -38,7 +41,7 @@ service en charge de la police du commerce (ci-après: le service) est
 l'organe d'exécution du département.
 Définitions
 
-Art. 2 1Une vente de bienfaisance est un événement organisé par une entité
+Art. 22) 1Une vente de bienfaisance est un événement organisé par une entité
 ne poursuivant pas de but lucratif, au cours duquel les marchandises vendues
 le sont dans un but d'utilité publique ou de bienfaisance.
 2
@@ -65,23 +68,30 @@ spécialisé présente des marchandises nouvelles, accueille la clientèle de
 manière particulière et organise des animations, dans ses propres locaux.
 7
 
-Une manifestation importante est un événement non récurrent lié au
-commerce concerné tel l'inauguration de nouveaux locaux, une réouverture
-après transformations ou un anniversaire important.
-8
+Une manifestation importante est:
 
-Un rassemblement est considéré comme temporaire s'il n'excède pas 14
-jours.
+a) un événement non récurrent lié au commerce concerné tel l'inauguration de
+nouveaux locaux, une réouverture après transformations ou un anniversaire
+important ou;
 
 o
 
 FO 2014 N 50
 1)
 RSN 941.011
+2)
+Teneur selon A du 18 mars 2015 (FO 2015 N° 11) avec effet immédiat
 
 1
 
 941.011.1
+b) un événement traditionnellement organisé par les commerces d'une
+branche.
+8
+
+Un rassemblement est considéré comme temporaire s'il n'excède pas 14
+jours.
+
 CHAPITRE 2
 Entreprises exclues du champ d'application
 Exclusion en
@@ -151,18 +161,19 @@ Kiosques
 Art. 8 En l'absence de réglementation communale, les kiosques peuvent
 ouvrir de 6h00 à 22h00.
 
+2
+
+941.011.1
 Circonstances
 exceptionnelles
 1. nature
 
-Art. 9 1On entend par circonstances exceptionnelles au sens de l'article
+Art. 93) 1On entend par circonstances exceptionnelles au sens de l'article
 11 LHOCom des événements non récurrents de grande ampleur liés aux
 commerces concernés ou se déroulant à leur proximité, notamment:
-a) inauguration d'un nouveau centre commercial;
-
-2
-
-941.011.1
+a) inauguration d'un nouveau centre commercial, d'une extension importante
+d'un centre existant ou réouverture après transformation importante
+assimilable à une nouvelle construction;
 b) manifestation culturelle, sportive ou touristique, d'importance nationale ou
 cantonale.
 2
@@ -243,6 +254,13 @@ dérogations restantes peuvent être annulées.
 
 Pour les commerces sollicitant régulièrement des dérogations, le service peut
 prescrire l'utilisation du guichet unique.
+3)
+
+Teneur selon A du 18 mars 2015 (FO 2015 N° 11) avec effet immédiat
+
+3
+
+941.011.1
 5
 
 L'autorisation d'ouverture d'une exposition commerciale le dimanche doit faire
@@ -258,9 +276,6 @@ Si le rassemblement temporaire constitue également une manifestation
 publique au sens de la législation sur la police du commerce, l'organisateur
 doit requérir une autorisation du service.
 
-3
-
-941.011.1
 CHAPITRE 4
 Dispositions transitoires et finales
 Commerces hors
