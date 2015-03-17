@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2015-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20150311/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20150311-de-pdf-a.pdf"
+version: "2015-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20150318/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20150318-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 8. Juni 2012 (Stand am 11. März 2015)
+vom 8. Juni 2012 (Stand am 18. März 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -92,18 +92,14 @@ Repression
 aller Art, einschliesslich Waffen und Munition, Militärfahrzeugen und -ausrüstung,
 paramilitärischer Ausrüstung sowie Zubehör und Ersatzteilen dafür, nach Syrien
 oder zur Verwendung in Syrien sind verboten.
-
 2 Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Gütern nach
 
 Anhang 1, die zur internen Repression benützt werden können, nach Syrien oder zur
 Verwendung in Syrien sind verboten.
-
 2bis Der Kauf, die Beschaffung, die Einfuhr und Durchfuhr von Rüstungsgütern aller
-
 Art, einschliesslich Waffen und Munition, Militärfahrzeugen und -ausrüstung,
 paramilitärischer Ausrüstung sowie Zubehör und Ersatzteilen dafür, aus oder mit
 Ursprung in Syrien sind verboten.2
-
 3 Die
 
 Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleistungen, Vermittlungsdiensten und technischer Beratung, die Gewährung von
@@ -148,6 +144,7 @@ Westen und Helme, zur persönlichen Verwendung durch das Personal der Vereinten
 Nationen, der Europäischen Union oder des Bundes, durch Medienvertreterinnen
 und -vertreter sowie durch humanitäres Personal ist von den Verboten nach den
 Absätzen 1, 2 und 3 ausgenommen.4
+
 6 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnah-
 
 men von den Verboten nach den Absätzen 1–3 bewilligen, sofern die betreffende
@@ -176,7 +173,6 @@ sowie Versicherungen und Rückversicherungen bereitzustellen.
 3 Die Verbote nach den Absätzen 1 und 2 gelten nicht für den Kauf von Erdöl und
 
 Erdölprodukten, die vor dem 24. September 2011 aus Syrien ausgeführt wurden.
-
 4 Es ist verboten, syrischen Personen oder Organisationen, die an der Exploration,
 
 Förderung oder Raffination von Erdöl beteiligt sind, Darlehen oder Kredite zu
@@ -187,6 +183,7 @@ der Exploration, Förderung oder Raffination von Erdöl beteiligt sind, zu erwer
 oder auszuweiten und mit ihnen Jointventures zu gründen. Ausgenommen sind
 Verträge, die vor dem 1. Oktober 2011 abgeschlossen wurden.
 6 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA zur
+
 Erfüllung humanitärer Zwecke Ausnahmen von den Verboten nach den Absätzen 1,
 2, 4 und 5 bewilligen.6
 4
@@ -218,8 +215,8 @@ Verwendung in Syrien sind verboten.
 2 Es ist verboten, im Zusammenhang mit Tätigkeiten nach Absatz 1 technische Hilfe
 oder Vermittlungsdienste zu erbringen oder Finanzmittel bereitzustellen.
 3 Zur Erfüllung bestehender Verträge oder humanitärer Zwecke kann das SECO
-nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen.7
 
+nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen.7
 Art. 4a8
 
 Verbote betreffend Flugturbinenkraftstoffe und Kraftstoffzusätze
@@ -254,7 +251,6 @@ Verbote betreffend die Stromerzeugung
 
 werke zur Stromerzeugung beteiligt sind, Darlehen oder Kredite zu gewähren oder
 technische Unterstützung und Finanzmittel für den Bau neuer Kraftwerke bereitzustellen.
-
 2 Es ist verboten, Beteiligungen an syrischen Personen oder Organisationen, die am
 
 Bau neuer Kraftwerke zur Stromerzeugung beteiligt sind, zu erwerben oder auszuweiten und mit ihnen Jointventures zu gründen.
@@ -303,6 +299,7 @@ zu Überwachungszwecken
 Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Ausrüstung,
 Technologie und Software nach Anhang 5, die für die Überwachung und das Abhören des Internets und des Telefonverkehrs benützt werden können, an syrische
 Personen oder Organisationen sind verboten.
+
 2 Die Erbringung von technischer Hilfe oder Vermittlungsdiensten sowie die Ge-
 
 währung von Finanzmitteln im Zusammenhang mit dem Verkauf, der Lieferung, der
@@ -312,7 +309,6 @@ Verwendung von Gütern nach Absatz 1 sind verboten.
 
 deren Anweisung handeln, Dienstleistungen zur Überwachung oder zum Abhören
 des Telefonverkehrs oder des Internets zu erbringen.
-
 4 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnah-
 
 men von den Verboten nach den Absätzen 1 und 2 bewilligen, sofern die betroffenen
@@ -530,7 +526,9 @@ juristische Personen oder Organisationen, die im Eigentum oder unter der
 Kontrolle einer in Buchstabe a, b oder c genannten Person oder Organisation
 stehen.
 
-2 Es ist verboten, für eine in Absatz 1 genannte Person oder Organisation Vermittlungsdienste im Zusammenhang mit staatlich garantierten Anleihen, die nach Inkrafttreten dieser Verordnung ausgegeben worden sind, zu erbringen.
+2 Es ist verboten, für eine in Absatz 1 genannte Person oder Organisation Vermitt-
+
+lungsdienste im Zusammenhang mit staatlich garantierten Anleihen, die nach Inkrafttreten dieser Verordnung ausgegeben worden sind, zu erbringen.
 3 Es ist verboten, eine in Absatz 1 genannte Person oder Organisation bei der Aus-
 
 gabe von staatlichen oder staatlich garantierten Anleihen durch Vermittlungsdienste,
@@ -543,11 +541,9 @@ Beschränkung der finanziellen Unterstützung des Handels
 1 Die Schweizerische Exportrisikoversicherung geht keine mittel- und langfristigen
 
 Verpflichtungen zur Deckung von Geschäften mit Syrien ein.
-
 2 Sie übt Zurückhaltung, wenn sie kurzfristige Verpflichtungen zur Deckung von
 
 Geschäften mit Syrien eingeht.
-
 16
 
 8
@@ -624,6 +620,7 @@ gen für syrische Personen oder Organisationen in der Schweiz und für die Berei
 
 entsprechenden Rückversicherungen.
 4 Absatz 1 Buchstabe b gilt nicht für Versicherungen oder Rückversicherungen für
+
 Eigentümer von Schiffen, Luft- oder Kraftfahrzeugen, die von einer in Absatz 1
 Buchstabe a genannten Person oder Organisation gechartert oder angemietet wurden.
 
@@ -638,7 +635,9 @@ Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
 
 Aussenhandel
 
-5 Versicherungs- oder Rückversicherungsvereinbarungen, die vor Inkrafttreten
+5 Versicherungs-
+
+oder Rückversicherungsvereinbarungen, die vor Inkrafttreten
 dieser Verordnung geschlossen wurden, dürfen erfüllt werden.
 
 4. Abschnitt: Weitere Beschränkungen
@@ -649,7 +648,6 @@ Verbote betreffend den Luftverkehr
 1 Schweizer Flughäfen sind für alle von der Syrian Arab Airlines durchgeführten
 
 Flüge gesperrt.
-
 2 Sie sind zudem für alle von syrischen Luftverkehrsunternehmen durchgeführten
 
 Frachtflüge gesperrt, ausgenommen sind gemischte Passagier- und Frachtflüge.
@@ -733,11 +731,11 @@ Artikel 15.
 4 Das Bundesamt für Kultur überwacht den Vollzug der Zwangsmassnahmen nach
 
 Artikel 9a.
-
 5 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
-6 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die
-Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
+6 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
+rung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die
+Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 Art. 19
 
 Meldepflichten
@@ -756,6 +754,7 @@ Strafbestimmungen
 1 Wer gegen die Artikel 2–17 verstösst, wird nach Artikel 9 EmbG bestraft.
 2 Wer gegen Artikel 19 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Absätzen 1 und 2 werden vom SECO verfolgt und beurteilt;
+
 dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
 21
@@ -1515,8 +1514,8 @@ Finanzsanktionen richten
 41
 
 Der Anhang und seine Änd. werden in der AS nicht veröffentlicht (AS 2013 255 583
-1369 3675, 2014 1891 2477 2941 4699, 2015 807). Der Text kann beim SECO, Ressort
-Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter
+1369 3675, 2014 1891 2477 2941 4699, 2015 807 987). Der Text kann beim SECO,
+Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter
 www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
 werden.
 
@@ -1660,6 +1659,10 @@ Fr. 250.–/Stück
 
 97
 
+Kunstgegenstände, Sammlungsstücke und Antiquitäten
+Sportartikel und -ausrüstung für Ski-, Golf- und Wassersport mit einem
+Verkaufspreis von mehr als Fr. 600.–/Stück
+
 ex 4015 19 00,
 ex 4015 90 00,
 ex 6112 20 00,
@@ -1681,10 +1684,6 @@ Verkaufspreis von mehr als Fr. 20 000.–
 
 Uhren und Teile davon mit einem Verkaufspreis von mehr als
 Fr. 1000.–/Stück
-
-Kunstgegenstände, Sammlungsstücke und Antiquitäten
-Sportartikel und -ausrüstung für Ski-, Golf- und Wassersport mit einem
-Verkaufspreis von mehr als Fr. 600.–/Stück
 
 31
 
@@ -1858,8 +1857,6 @@ Anhang 1044
 Flugturbinenkraftstoffe und Kraftstoffzusätze
 Ziff.
 
-1
-
 Zolltarifnummer
 
 Beschreibung
@@ -1871,6 +1868,8 @@ Flugturbinenkraftstoff (ausser Kerosin):
 – leichter Flugturbinenkraftstoff (Leichtöle);
 – anderer Flugturbinenkraftstoff als Kerosin (mittelschwere
 Öle).
+
+1
 
 2
 
