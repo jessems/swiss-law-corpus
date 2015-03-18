@@ -4,13 +4,12 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 25 novembre 1992"
 lang: "fr"
-version: "2012-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20120307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20120307-fr-pdf-a.pdf"
+version: "2015-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20150319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20150319-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.814.021.2
-
 Texte original
 
 Amendement au Protocole de Montréal
@@ -21,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 11 juin 19961
 Instrument de ratification déposé par la Suisse le 16 septembre 1996
 Entré en vigueur pour la Suisse le 15 décembre 1996
 
-(Etat le 7 mars 2012)
+(Etat le 19 mars 2015)
 
 Art. 1
 
@@ -39,7 +38,8 @@ D. Art. 2, par. 5bis
 Après le par. 5 de l’art. 2 du Protocole, ajouter le paragraphe suivant:
 5bis. Toute Partie qui n’est pas visée par le par. 1 de l’art. 5 peut, pour l’une quelconque ou plusieurs des périodes de réglementation, transférer à une autre Partie une
 partie de son niveau calculé de consommation indiqué à l’art. 2F, à condition que le
-niveau calculé de consommation des substances réglementées figurant dans le Groupe I de l’annexe A de la Partie qui reçoit une partie de son niveau calculé de
+niveau calculé de consommation des substances réglementées figurant dans le
+Groupe I de l’annexe A de la Partie qui reçoit une partie de son niveau calculé de
 consommation n’ait pas excédé 0,25 kilogramme par habitant en 1989 et que le total
 combiné des niveaux calculés de consommation des Parties en cause n’excède pas
 les limites de consommation fixées à l’art. 2F. En cas de transfert de consommation
@@ -82,7 +82,8 @@ trois virgule un pour cent de son niveau calculé de consommation des substances
 
 b)
 
-son niveau calculé de consommation des substances réglementées du Groupe I de l’annexe C en 1989.
+son niveau calculé de consommation des substances réglementées du
+Groupe I de l’annexe C en 1989.
 
 2. Pendant la période de douze mois commençant le 1er janvier 2004 et, ensuite,
 pendant chaque période de douze mois, chacune des Parties veille à ce que son
@@ -104,7 +105,7 @@ l’annexe C n’excède pas annuellement zéro virgule cinq pour cent de la som
 2
 
 Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal du 25 nov. 1992
+Am. du 25 nov. 1992 au Prot. de Montréal
 
 0.814.021.2
 
@@ -204,7 +205,7 @@ Etat non Partie au présent Protocole.
 RS 0.814.02
 
 Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal du 25 nov. 1992
+Am. du 25 nov. 1992 au Prot. de Montréal
 
 0.814.021.2
 
@@ -303,7 +304,7 @@ les quantités utilisées comme matières premières,
 les quantités détruites par des techniques approuvées par les Parties,
 
 Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal du 25 nov. 1992
+Am. du 25 nov. 1992 au Prot. de Montréal
 
 –
 
@@ -341,7 +342,6 @@ A l’art. 17 du Protocole, remplacer: «art. 2A à 2E» par: «art. 2A à 2H».
 Protection de l’équilibre écologique
 
 EE. Annexes
-
 1. Annexe C
 L’annexe ci-après remplacera l’annexe C du Protocole:
 Substances réglementées
@@ -456,27 +456,24 @@ C3HF4Cl3
 C3HF5Cl2
 CF3CF2CHCl2
 CF2ClCF2CHClF
-*
 
-**
-
-8
-
-Lorsqu’une fourchette est indiquée pour les valeurs du potentiel de réduction de l’ozone,
+* Lorsqu’une fourchette est indiquée pour les valeurs du potentiel de réduction de l’ozone,
 c’est la valeur la plus élevée de cette fourchette qui sera utilisée aux fins du Protocole.
 Lorsqu’un seul chiffre est indiqué comme valeur du potentiel de destruction de l’ozone,
 celle-ci a été déterminée à partir de calculs reposant sur des mesures en laboratoire.
 Les valeurs indiquées pour la fourchette reposent sur des estimations et sont donc moins
 certaines. La fourchette se rapporte à un groupe d’isomères. La valeur supérieure
-correspond à l’estimation du potentiel de l’isomère au potentiel le plus élevé et la valeur
+corres-pond à l’estimation du potentiel de l’isomère au potentiel le plus élevé et la valeur
 inférieure à l’estimation du potentiel de l’isomère au potentiel le plus faible.
-Désigne les substances les plus viables commercialement dont les valeurs indiquées pour
-le potentiel de destruction de l’ozone doivent être utilisées aux fins du Protocole.
+** Désigne les substances les plus viables commercialement dont les valeurs indiquées pour le
+potentiel de destruction de l’ozone doivent être utilisées aux fins du Protocole.
+
+8
 
 0.814.021.2
 
 Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal du 25 nov. 1992
+Am. du 25 nov. 1992 au Prot. de Montréal
 
 Groupe
 
@@ -610,18 +607,15 @@ C3HFBr6
 C3HF2Br5
 C3HF3Br4
 C3HF4Br3
-*
 
 (HBFC-22B1)
 
-Lorsqu’une fourchette est indiquée pour les valeurs du potentiel de réduction de l’ozone,
+* Lorsqu’une fourchette est indiquée pour les valeurs du potentiel de réduction de l’ozone,
 c’est la valeur la plus élevée de cette fourchette qui sera utilisée aux fins du Protocole.
 Lorsqu’un seul chiffre est indiqué comme valeur du potentiel de destruction de l’ozone,
 celle-ci a été déterminée à partir de calculs reposant sur des mesures en laboratoire.
 Les valeurs indiquées pour la fourchette reposent sur des estimations et sont donc moins
-certaines. La fourchette se rapporte à un groupe d’isomères. La valeur supérieure
-correspond à l’estimation du potentiel de l’isomère au potentiel le plus élevé et la valeur
-inférieure à l’estimation du potentiel de l’isomère au potentiel le plus faible.
+certaines. La fourchette se rapporte à un groupe d’isomères. La valeur supérieure correspond à l’estimation du potentiel de l’isomère au potentiel le plus élevé et la valeur inférieure à l’estimation du potentiel de l’isomère au potentiel le plus faible.
 
 9
 
@@ -650,7 +644,6 @@ C3H4F3Br
 C3H5FBr2
 C3H5F2Br
 C3H6FBr
-*
 
 Nombre d’isomères
 
@@ -694,14 +687,12 @@ la couche d’ozone*
 0,07– 0,8
 0,02– 0,7
 
-Lorsqu’une fourchette est indiquée pour les valeurs du potentiel de réduction de l’ozone,
+* Lorsqu’une fourchette est indiquée pour les valeurs du potentiel de réduction de l’ozone,
 c’est la valeur la plus élevée de cette fourchette qui sera utilisée aux fins du Protocole.
 Lorsqu’un seul chiffre est indiqué comme valeur du potentiel de destruction de l’ozone,
 celle-ci a été déterminée à partir de calculs reposant sur des mesures en laboratoire.
 Les valeurs indiquées pour la fourchette reposent sur des estimations et sont donc moins
-certaines. La fourchette se rapporte à un groupe d’isomères. La valeur supérieure
-correspond à l’estimation du potentiel de l’isomère au potentiel le plus élevé et la valeur
-inférieure à l’estimation du potentiel de l’isomère au potentiel le plus faible.
+certaines. La fourchette se rapporte à un groupe d’isomères. La valeur supérieure correspond à l’estimation du potentiel de l’isomère au potentiel le plus élevé et la valeur inférieure à l’estimation du potentiel de l’isomère au potentiel le plus faible.
 
 2. Annexe E
 L’annexe suivante est ajoutée au Protocole:
@@ -725,7 +716,7 @@ CH3Br
 10
 
 Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal du 25 nov. 1992
+Am. du 25 nov. 1992 au Prot. de Montréal
 
 Art. 2
 
@@ -764,7 +755,7 @@ RS 0.814.021
 
 Protection de l’équilibre écologique
 
-Champ d'application le 7 mars 20125
+Champ d’application le 19 mars 20155
 Etats parties
 
 Ratification
@@ -808,6 +799,8 @@ Cameroun
 Canada
 Cap-Vert
 Chili
+Chine*
+Hong Kong a
 
 17 juin
 13 mars
@@ -845,6 +838,8 @@ Chili
 16 mars
 31 juillet
 14 janvier
+22 avril
+6 juin
 
 5
 
@@ -888,6 +883,8 @@ Entrée en vigueur
 1994
 2001 A
 1994
+2003 A
+1997
 
 15 septembre
 11 juin
@@ -925,6 +922,8 @@ Entrée en vigueur
 14 juin
 29 octobre
 14 juin
+21 juillet
+1er juillet
 
 2004
 2001
@@ -962,15 +961,17 @@ Entrée en vigueur
 1994
 2001
 1994
+2003
+1997
 
 RO 2002 2805, 2004 3921, 2005 2341, 2006 3031, 2007 5083, 2009 2559, 2011 3779 et
-2012 1565. Une version du champ d’application mise à jour est publiée sur le site web du
-DFAE (www.dfae.admin.ch/traites).
+2012 1565, 2015 991. Une version du champ d’application mise à jour est publiée sur le
+site web du DFAE (www.dfae.admin.ch/traites).
 
 0.814.021.2
 
 Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal du 25 nov. 1992
+Am. du 25 nov. 1992 au Prot. de Montréal
 
 Etats parties
 
@@ -979,8 +980,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Chine*
-Hong Kong a
 Macao
 Chypre
 Colombie
@@ -1019,9 +1018,12 @@ Guatemala
 Guinée
 Guinée-Bissau
 Guinée équatoriale
+Guyana
+Haïti
+Honduras
+Hongrie
+Iles Cook
 
-22 avril
-6 juin
 22 avril
 2 juin
 5 août
@@ -1060,11 +1062,14 @@ Guinée équatoriale
 28 février
 12 novembre
 11 juillet
+23 juillet
+29 mars
+24 janvier
+17 mai
+22 décembre
 
 Entrée en vigueur
 
-2003 A
-1997
 2003 A
 2003
 1997
@@ -1103,9 +1108,12 @@ Entrée en vigueur
 2012 A
 2002 A
 2007 A
+1999
+2000 A
+2002
+1994 A
+2003 A
 
-21 juillet
-1er juillet
 21 juillet
 31 août
 3 novembre
@@ -1144,9 +1152,12 @@ Entrée en vigueur
 28 mai
 10 février
 9 octobre
+21 octobre
+27 juin
+24 avril
+15 août
+21 mars
 
-2003
-1997
 2003
 2003
 1997
@@ -1185,7 +1196,11 @@ Entrée en vigueur
 2012
 2003
 2007
-
+1999
+2000
+2002
+1994
+2004
 13
 
 0.814.021.2
@@ -1199,11 +1214,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Guyana
-Haïti
-Honduras
-Hongrie
-Iles Cook
 Iles Marshall
 Iles Salomon
 Inde
@@ -1240,12 +1250,14 @@ Mali
 Malte
 Maroc
 Maurice
+Mauritanie
+Mexique
+Micronésie
+Moldova
+Monaco
+Mongolie
+Monténégro
 
-23 juillet
-29 mars
-24 janvier
-17 mai
-22 décembre
 24 mai
 17 août
 3 mars
@@ -1282,16 +1294,18 @@ Maurice
 22 décembre
 28 décembre
 30 novembre
+22 juillet
+16 septembre
+27 novembre
+25 juin
+15 juin
+mars
+23 octobre
 
 14
 
 Entrée en vigueur
 
-1999
-2000 A
-2002
-1994 A
-2003 A
 1993 A
 1999 A
 2003 A
@@ -1328,12 +1342,14 @@ Entrée en vigueur
 2003
 1995 A
 1993
+2005
+1994
+2001 A
+2001 A
+1999
+1996 A
+2006 S
 
-21 octobre
-27 juin
-24 avril
-15 août
-21 mars
 14 juin
 15 novembre
 1er juin
@@ -1370,12 +1386,14 @@ Entrée en vigueur
 21 mars
 27 mars
 14 juin
+20 octobre
+15 décembre
+25 février
+23 septembre
+13 septembre
+5 juin
+3 juin
 
-1999
-2000
-2002
-1994
-2004
 1994
 1999
 2003
@@ -1412,11 +1430,18 @@ Entrée en vigueur
 2004
 1996
 1994
+2005
+1994
+2002
+2001
+1999
+1996
+2006
 
 0.814.021.2
 
 Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal du 25 nov. 1992
+Am. du 25 nov. 1992 au Prot. de Montréal
 
 Etats parties
 
@@ -1425,17 +1450,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Mauritanie
-Mexique
-Micronésie
-Moldova
-Monaco
-Mongolie
-Monténégro
+Entrée en vigueur
+
 Mozambique
 Myanmar
 Namibie
 Nauru
+Népal
 Nicaragua
 Niger
 Nigéria
@@ -1462,22 +1483,24 @@ République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni*
+Gibraltar
 Guernesey
 Iles Vierges britanniques
 Jersey
 Russie
+Rwanda
+Saint-Kitts-et-Nevis
+Sainte-Lucie
+Saint-Marin
+Saint-Siège*
+Saint-Vincent-et-les
+Grenadines
 
-22 juillet
-16 septembre
-27 novembre
-25 juin
-15 juin
-mars
-23 octobre
 9 septembre
 22 mai
 28 juillet
 10 septembre
+18 mai
 13 décembre
 8 octobre
 27 septembre
@@ -1504,24 +1527,22 @@ mars
 18 décembre
 28 novembre
 4 janvier
+5 août
 4 janvier
 30 octobre
 4 janvier
 14 décembre
+7 janvier
+8 juillet
+24 août
+23 avril
+5 mai
 
-Entrée en vigueur
-
-2005
-1994
-2001 A
-2001 A
-1999
-1996 A
-2006 S
 1994 A
 2009 A
 2003
 2004 A
+2012 A
 1999
 1999
 2001
@@ -1548,22 +1569,22 @@ Entrée en vigueur
 1996 A
 2000
 1995
+2014
 1995
 1995
 1995
 2005
+2004 A
+1998 A
+1999 A
+2009 A
+2008 A
 
-20 octobre
-15 décembre
-25 février
-23 septembre
-13 septembre
-5 juin
-3 juin
 8 décembre
 20 août
 26 octobre
 9 décembre
+16 août
 12 mars
 6 janvier
 26 décembre
@@ -1590,22 +1611,22 @@ Entrée en vigueur
 18 mars
 26 février
 4 avril
+5 août
 4 avril
 30 octobre
 4 avril
 14 mars
+6 avril
+6 octobre
+22 novembre
+22 juillet
+3 août
 
-2005
-1994
-2002
-2001
-1999
-1996
-2006
 1994
 2009
 2003
 2004
+2012
 2000
 2000
 2001
@@ -1632,11 +1653,24 @@ Entrée en vigueur
 1997
 2001
 1995
+2014
 1995
 1995
 1995
 2006
+2004
+1998
+1999
+2009
+2008
 
+2 décembre
+
+1996 A
+
+2 mars
+
+1997
 15
 
 0.814.021.2
@@ -1650,13 +1684,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Rwanda
-Saint-Kitts-et-Nevis
-Sainte-Lucie
-Saint-Marin
-Saint-Siège*
-Saint-Vincent-et-les
-Grenadines
 Samoa
 Sao Tomé-et-Principe
 Sénégal
@@ -1668,6 +1695,7 @@ Slovaquie
 Slovénie
 Somalie
 Soudan
+Soudan du Sud
 Sri Lanka
 Suède
 Suisse
@@ -1691,32 +1719,11 @@ Union européenne (UE)
 Uruguay
 Vanuatu
 Venezuela
+Vietnam
+Yémen
+Zambie
+Zimbabwe
 
-7 janvier
-8 juillet
-24 août
-23 avril
-5 mai
-
-2004 A
-1998 A
-1999 A
-2009 A
-2008 A
-
-6 avril
-6 octobre
-22 novembre
-22 juillet
-3 août
-
-2004
-1998
-1999
-2009
-2008
-
-2 décembre
 4 octobre
 19 novembre
 12 août
@@ -1728,6 +1735,7 @@ Venezuela
 13 novembre
 1er août
 2 janvier
+16 octobre
 7 juillet
 9 août
 16 septembre
@@ -1751,8 +1759,13 @@ Venezuela
 3 juillet
 21 novembre
 10 décembre
+26 janvier
+23 avril
+11 octobre
+3 juin
 
-1996 A
+Entrée en vigueur
+
 2001
 2001 A
 1999 A
@@ -1764,6 +1777,7 @@ Venezuela
 1998
 2001 A
 2002 A
+2012 A
 1997 A
 1993
 1996
@@ -1787,8 +1801,11 @@ Venezuela
 1997 A
 1994
 1997
+1994 A
+2001 A
+2007 A
+1994
 
-2 mars
 2 janvier
 17 février
 10 novembre
@@ -1800,6 +1817,7 @@ Venezuela
 11 février
 30 octobre
 2 avril
+14 janvier
 5 octobre
 14 juin
 15 décembre
@@ -1823,8 +1841,11 @@ Venezuela
 1er octobre
 19 février
 10 mars
+14 juin
+22 juillet
+9 janvier
+1er septembre
 
-1997
 2002
 2002
 1999
@@ -1836,6 +1857,7 @@ Venezuela
 1999
 2001
 2002
+2013
 1997
 1994
 1996
@@ -1859,61 +1881,36 @@ Venezuela
 1997
 1995
 1998
+1994
+2001
+2008
+1994
+
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 16
 
-Entrée en vigueur
-
-0.814.021.2
-
 Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal du 25 nov. 1992
+Am. du 25 nov. 1992 au Prot. de Montréal
 
 Etats parties
+
+a
+
+b
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
-Vietnam
-Yémen
-Zambie
-Zimbabwe
-
-26 janvier
-23 avril
-11 octobre
-3 juin
-
-*
-
-a
-
-b
+0.814.021.2
 
 Entrée en vigueur
 
-1994 A
-2001 A
-2007 A
-1994
-
-14 juin
-22 juillet
-9 janvier
-1er septembre
-
-1994
-2001
-2008
-1994
-
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
 Du 4 avril 1995 au 30 juin 1997, l’amendement était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République

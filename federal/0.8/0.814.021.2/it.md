@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 25 novembre 1992"
 lang: "it"
-version: "2012-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20120307/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20120307-it-pdf-a.pdf"
+version: "2015-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20150319/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20150319-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale l’11 giugno 19962
 Ratificato con strumento depositato dalla Svizzera il 16 settembre 1996
 Entrato in vigore per la Svizzera il 15 dicembre 1996
 
-(Stato 7 marzo 2012)
+(Stato 19 marzo 2015)
 
 Art. 1
 
@@ -48,8 +48,7 @@ del medesimo.»
 
 RU 2002 2793; FF 1996 I 469
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Dal testo originale francese.
 2
 RU 2002 2793
 3
@@ -59,7 +58,7 @@ RS 0.814.021
 
 0.814.021.2
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 E. Articolo 2 paragrafi 8 lettera a) e 11
 Nei paragrafi 8 lettera a) e 11 dell’articolo 2 del protocollo sostituire, ogni qualvolta
@@ -112,7 +111,7 @@ zero.
 2
 
 Sostanze che impoveriscono lo strato di ozono.
-Emendamento del Prot. di Montreal del 25 nov. 1992
+Emendamento del 1992 del Prot. di Montreal
 
 0.814.021.2
 
@@ -172,7 +171,7 @@ fini sanitari e prima del trasporto.»
 
 0.814.021.2
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 J. Articolo 3
 All’articolo 3 del protocollo sostituire le parole da «2A a 2E» con le parole da «2A a
@@ -213,7 +212,7 @@ sia Parte contraente del presente protocollo.»
 RS 0.814.02
 
 Sostanze che impoveriscono lo strato di ozono.
-Emendamento del Prot. di Montreal del 25 nov. 1992
+Emendamento del 1992 del Prot. di Montreal
 
 0.814.021.2
 
@@ -254,7 +253,7 @@ applichino alle Parti che operano ai sensi del paragrafo 1 del presente articolo
 
 0.814.021.2
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 b)
 
@@ -304,7 +303,7 @@ elencate negli allegati A, B, C ed E e, separatamente, per ciascuna sostanza:
 6
 
 Sostanze che impoveriscono lo strato di ozono.
-Emendamento del Prot. di Montreal del 25 nov. 1992
+Emendamento del 1992 del Prot. di Montreal
 
 0.814.021.2
 
@@ -350,7 +349,7 @@ All’articolo 17 del protocollo sostituire alle parole «da 2A a 2E» le parole
 
 0.814.021.2
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 EE. Allegati
 1. Allegato C
@@ -490,7 +489,7 @@ che debbono essere utilizzati ai fini del presente protocollo.
 0.814.021.2
 
 Sostanze che impoveriscono lo strato di ozono.
-Emendamento del Prot. di Montreal del 25 nov. 1992
+Emendamento del 1992 del Prot. di Montreal
 
 Gruppo
 
@@ -643,7 +642,7 @@ alto e il valore più basso o la stima del PRO dell’isomero con il PRO più ba
 
 Gruppo
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Sostanza
 
@@ -730,7 +729,7 @@ CH3Br
 10
 
 Sostanze che impoveriscono lo strato di ozono.
-Emendamento del Prot. di Montreal del 25 nov. 1992
+Emendamento del 1992 del Prot. di Montreal
 
 Art. 2
 
@@ -769,13 +768,15 @@ RS 0.814.021
 
 0.814.021.2
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 7 marzo 20126
+Campo d’applicazione il 19 marzo 20156
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Afghanistan
 Albania
@@ -811,9 +812,6 @@ Camerun
 Canada
 Capo Verde
 Ceca, Repubblica
-Centrafricana, Repubblica
-Ciad
-Cile
 
 17 giugno
 25 maggio
@@ -849,9 +847,6 @@ Cile
 16 marzo
 31 luglio
 18 dicembre
-29 maggio
-30 maggio
-14 gennaio
 
 6
 
@@ -893,9 +888,6 @@ Entrata in vigore
 1994
 2001 A
 1996 A
-2008
-2001
-1994
 
 15 settembre
 23 agosto
@@ -931,9 +923,6 @@ Entrata in vigore
 14 giugno
 29 ottobre
 18 marzo
-27 agosto
-28 agosto
-14 giugno
 
 2004
 2006
@@ -969,25 +958,27 @@ Entrata in vigore
 1994
 2001
 1997
-2008
-2001
-1994
 
-RU 2002 2805, 2004 3921, 2005 2341, 2006 3031, 2007 5083, 2009 2559, 2011 3779 e
-2012 1565.
+RU 2002 2793, 2004 3921, 2005 2341, 2006 3031, 2007 5083, 2009 2559, 2011 3779, 2012
+1565 e 2015 991.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
 0.814.021.2
 
 Sostanze che impoveriscono lo strato di ozono.
-Emendamento del Prot. di Montreal del 25 nov. 1992
+Emendamento del 1992 del Prot. di Montreal
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Centrafricana, Repubblica
+Ciad
+Cile
 Cina*
 Hong Konga
 Macao
@@ -1026,13 +1017,10 @@ Giamaica
 Giappone
 Gibuti
 Giordania
-Grecia
-Grenada
-Guatemala
-Guinea
-Guinea equatoriale
-Guinea-Bissau
 
+29 maggio
+30 maggio
+14 gennaio
 22 aprile
 6 giugno
 22 aprile
@@ -1071,15 +1059,12 @@ Guinea-Bissau
 20 dicembre
 30 luglio
 30 giugno
-30 gennaio
-20 maggio
-21 gennaio
-28 febbraio
-11 luglio
-12 novembre
 
 Entrata in vigore
 
+2008
+2001
+1994
 2003 A
 1997
 2003 A
@@ -1118,13 +1103,10 @@ Entrata in vigore
 1994
 1999 A
 1995
-1995
-1999 A
-2002 A
-2012 A
-2007 A
-2002 A
 
+27 agosto
+28 agosto
+14 giugno
 21 luglio
 1° luglio
 21 luglio
@@ -1163,13 +1145,10 @@ Entrata in vigore
 20 marzo
 28 ottobre
 28 settembre
-30 aprile
-18 agosto
-21 aprile
-28 maggio
-9 ottobre
-10 febbraio
 
+2008
+2001
+1994
 2003
 1997
 2003
@@ -1208,23 +1187,26 @@ Entrata in vigore
 1995
 1999
 1995
-1995
-1999
-2002
-2012
-2007
-2003
+
 13
 
 0.814.021.2
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Grecia
+Grenada
+Guatemala
+Guinea
+Guinea equatoriale
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
@@ -1261,16 +1243,13 @@ Mali
 Malta
 Marocco
 Mauritania
-Maurizio
-Messico
-Micronesia
-Moldavia
-Monaco
-Mongolia
-Montenegro
-Mozambico
-Myanmar
 
+30 gennaio
+20 maggio
+21 gennaio
+28 febbraio
+11 luglio
+12 novembre
 23 luglio
 29 marzo
 24 gennaio
@@ -1307,20 +1286,17 @@ Myanmar
 22 dicembre
 28 dicembre
 22 luglio
-30 novembre
-16 settembre
-27 novembre
-25 giugno
-15 giugno
-7 marzo
-23 ottobre
-9 settembre
-22 maggio
 
 14
 
 Entrata in vigore
 
+1995
+1999 A
+2002 A
+2012 A
+2007 A
+2002 A
 1999
 2000 A
 2002
@@ -1357,16 +1333,13 @@ Entrata in vigore
 2003
 1995 A
 2005
-1993
-1994
-2001 A
-2001 A
-1999
-1996 A
-2006 S
-1994 A
-2009 A
 
+30 aprile
+18 agosto
+21 aprile
+28 maggio
+9 ottobre
+10 febbraio
 21 ottobre
 27 giugno
 24 aprile
@@ -1403,16 +1376,13 @@ Entrata in vigore
 21 marzo
 27 marzo
 20 ottobre
-14 giugno
-15 dicembre
-25 febbraio
-23 settembre
-13 settembre
-5 giugno
-3 giugno
-8 dicembre
-20 agosto
 
+1995
+1999
+2002
+2012
+2007
+2003
 1999
 2000
 2002
@@ -1449,28 +1419,31 @@ Entrata in vigore
 2004
 1996
 2005
-1994
-1994
-2002
-2001
-1999
-1996
-2006
-1994
-2009
 
 0.814.021.2
 
 Sostanze che impoveriscono lo strato di ozono.
-Emendamento del Prot. di Montreal del 25 nov. 1992
+Emendamento del 1992 del Prot. di Montreal
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Maurizio
+Messico
+Micronesia
+Moldavia
+Monaco
+Mongolia
+Montenegro
+Mozambico
+Myanmar
 Namibia
 Nauru
+Nepal
 Nicaragua
 Niger
 Nigeria
@@ -1490,6 +1463,7 @@ Polonia
 Portogallo
 Qatar
 Regno Unito*
+Gibilterra
 Guernesey
 Isole Vergini britanniche
 Jersey
@@ -1499,23 +1473,19 @@ Russia
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincenzo e Grenadine
-Salomone, Isole
-Samoa
-San Marino
-Santa Sede*
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
-Sierra Leone
-Singapore
-Siria
-Slovacchia
-Slovenia
-Somalia
 
+30 novembre
+16 settembre
+27 novembre
+25 giugno
+15 giugno
+7 marzo
+23 ottobre
+9 settembre
+22 maggio
 28 luglio
 10 settembre
+18 maggio
 13 dicembre
 8 ottobre
 27 settembre
@@ -1535,6 +1505,7 @@ Somalia
 24 febbraio
 22 gennaio
 4 gennaio
+5 agosto
 4 gennaio
 30 ottobre
 4 gennaio
@@ -1544,25 +1515,21 @@ Somalia
 8 luglio
 24 agosto
 2 dicembre
-17 agosto
-4 ottobre
-23 aprile
-5 maggio
-19 novembre
-27 maggio
-12 agosto
-22 marzo
-29 agosto
-22 settembre
-30 novembre
-8 gennaio
-13 novembre
-1° agosto
 
 Entrata in vigore
 
+1993
+1994
+2001 A
+2001 A
+1999
+1996 A
+2006 S
+1994 A
+2009 A
 2003
 2004 A
+2012 A
 1999
 1999
 2001
@@ -1582,6 +1549,7 @@ Entrata in vigore
 1998
 1996 A
 1995
+2014
 1995
 1995
 1995
@@ -1591,23 +1559,19 @@ Entrata in vigore
 1998 A
 1999 A
 1996 A
-1999 A
-2001
-2009 A
-2008 A
-2001 A
-1993
-1999 A
-2005 A
-2001 A
-2000 A
-1999 A
-1998 A
-1998
-2001 A
 
+14 giugno
+15 dicembre
+25 febbraio
+23 settembre
+13 settembre
+5 giugno
+3 giugno
+8 dicembre
+20 agosto
 26 ottobre
 9 dicembre
+16 agosto
 12 marzo
 6 gennaio
 26 dicembre
@@ -1627,6 +1591,7 @@ Entrata in vigore
 25 maggio
 21 aprile
 4 aprile
+5 agosto
 4 aprile
 30 ottobre
 4 aprile
@@ -1636,23 +1601,19 @@ Entrata in vigore
 6 ottobre
 22 novembre
 2 marzo
-15 novembre
-2 gennaio
-22 luglio
-3 agosto
-17 febbraio
-14 giugno
-10 novembre
-20 giugno
-27 novembre
-21 dicembre
-28 febbraio
-8 aprile
-11 febbraio
-30 ottobre
 
+1994
+1994
+2002
+2001
+1999
+1996
+2006
+1994
+2009
 2003
 2004
+2012
 2000
 2000
 2001
@@ -1672,6 +1633,7 @@ Entrata in vigore
 1998
 1996
 1995
+2014
 1995
 1995
 1995
@@ -1681,36 +1643,40 @@ Entrata in vigore
 1998
 1999
 1997
-1999
-2002
-2009
-2008
-2002
-1994
-1999
-2005
-2001
-2000
-2000
-1998
-1999
-2001
+
 15
 
 0.814.021.2
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Salomone, Isole
+Samoa
+San Marino
+Santa Sede*
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Singapore
+Siria
+Slovacchia
+Slovenia
+Somalia
 Spagna
 Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
+Sudan del Sud
 Suriname
 Svezia
 Svizzera
@@ -1733,17 +1699,27 @@ Unione europea
 Uruguay
 Uzbekistan
 Vanuatu
-Venezuela
-Vietnam
-Yemen
-Zambia
-Zimbabwe
 
+17 agosto
+4 ottobre
+23 aprile
+5 maggio
+19 novembre
+27 maggio
+12 agosto
+22 marzo
+29 agosto
+22 settembre
+30 novembre
+8 gennaio
+13 novembre
+1° agosto
 5 giugno
 7 luglio
 2 marzo
 13 marzo
 2 gennaio
+16 ottobre
 29 marzo
 9 agosto
 16 settembre
@@ -1766,21 +1742,31 @@ Zimbabwe
 3 luglio
 10 giugno
 21 novembre
-10 dicembre
-26 gennaio
-23 aprile
-11 ottobre
-3 giugno
 
-*
+16
 
 Entrata in vigore
 
+1999 A
+2001
+2009 A
+2008 A
+2001 A
+1993
+1999 A
+2005 A
+2001 A
+2000 A
+1999 A
+1998 A
+1998
+2001 A
 1995
 1997 A
 1994
 2001 A
 2002 A
+2012 A
 2006 A
 1993
 1996
@@ -1803,17 +1789,27 @@ Entrata in vigore
 1997 A
 1998 A
 1994
-1997
-1994 A
-2001 A
-2007 A
-1994
 
+15 novembre
+2 gennaio
+22 luglio
+3 agosto
+17 febbraio
+14 giugno
+10 novembre
+20 giugno
+27 novembre
+21 dicembre
+28 febbraio
+8 aprile
+11 febbraio
+30 ottobre
 3 settembre
 5 ottobre
 14 giugno
 11 giugno
 2 aprile
+14 gennaio
 27 giugno
 14 giugno
 15 dicembre
@@ -1836,17 +1832,27 @@ Entrata in vigore
 1° ottobre
 8 settembre
 19 febbraio
-10 marzo
-14 giugno
-22 luglio
-9 gennaio
-1° settembre
 
+1999
+2002
+2009
+2008
+2002
+1994
+1999
+2005
+2001
+2000
+2000
+1998
+1999
+2001
 1995
 1997
 1994
 2001
 2002
+2013
 2006
 1994
 1996
@@ -1869,21 +1875,67 @@ Entrata in vigore
 1997
 1998
 1995
+
+0.814.021.2
+
+Sostanze che impoveriscono lo strato di ozono.
+Emendamento del 1992 del Prot. di Montreal
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Venezuela
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+
+10 dicembre
+26 gennaio
+23 aprile
+11 ottobre
+3 giugno
+
+Entrata in vigore
+
+1997
+1994 A
+2001 A
+2007 A
+1994
+
+10 marzo
+14 giugno
+22 luglio
+9 gennaio
+1° settembre
+
 1998
 1994
 2001
 2008
 1994
 
+*
+
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU.
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle
 Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Dal 4 apr. 1995 al 30 giu. 1997, l’emendamento era applicabile a Hong Kong in base a una
-dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
-diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
 virtù della dichiarazione cinese del 6 giu. 1997, l’emendamento è applicabile anche alla RAS
 Hong Kong dal 1° lug. 1997.
-b L'emendamento s'applica al Regno in Europa.
+b L’emendamento s’applica al Regno in Europa.
 
-16
+17
+
+0.814.021.2
+
+18
+
+Protezione dell’equilibrio ecologico
