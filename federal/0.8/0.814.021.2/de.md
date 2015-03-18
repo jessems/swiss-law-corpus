@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 25. November 1992"
 lang: "de"
-version: "2012-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20120307/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20120307-de-pdf-a.pdf"
+version: "2015-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20150319/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20150319-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 11. Juni 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1996
 In Kraft getreten für die Schweiz am 15. Dezember 1996
 
-(Stand am 7. März 2012)
+(Stand am 19. März 2015)
 
 Art. 1
 
@@ -111,7 +111,8 @@ jährlich 0,5 v.H. der in Absatz 1 genannten Summe nicht übersteigt.
 
 2
 
-Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992 des Prot.
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992
+des Montrealer Prot.
 
 0.814.021.2
 
@@ -159,16 +160,14 @@ am 1. Januar 1995 beginnt, und in jedem Zwölfmonatszeitraum danach der berechne
 während derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktion
 dieses Stoffes jährlich denjenigen von 1991 nicht übersteigt. Zur Befriedigung der
 grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um
-bis zu 10 v.H. desjenigen von 1991 übersteigen. Der berechnete Umfang des
 3
 
 0.814.021.2
 
 Schutz des ökologischen Gleichgewichts
 
-Verbrauchs und der Produktion nach diesem Artikel schliesst nicht die Mengen ein,
-die von der Vertragspartei in Quarantänefällen und vor dem Transport verwendet
-werden.
+bis zu 10 v.H. desjenigen von 1991 übersteigen. Der berechnete Umfang des Verbrauchs und der Produktion nach diesem Artikel schliesst nicht die Mengen ein, die
+von der Vertragspartei in Quarantänefällen und vor dem Transport verwendet werden.
 J. Artikel 3
 In Artikel 3 des Protokolls werden die Worte «2A bis 2E» durch die Worte «2A bis
 2H» und die Worte «oder Anlage B» jedes Mal, wenn dieser Ausdruck vorkommt,
@@ -196,17 +195,18 @@ mit geregelten Stoffen in Gruppe II der Anlage C hergestellt werden, jedoch kein
 solchen Stoffe enthalten, aus Staaten, die nicht Vertragsparteien des Protokolls sind,
 zu verbieten oder zu beschränken. Wenn dies für durchführbar befunden wird,
 erarbeiten die Vertragsparteien nach den in Artikel 10 des Übereinkommens vorgesehenen Verfahren in einer Anlage eine Liste solcher Erzeugnisse. Vertragsparteien,
-die gegen die Anlage nicht Einspruch nach diesen Verfahren eingelegt haben, verbieten oder beschränken innerhalb eines Jahres nach Inkrafttreten der Anlage die
-4
+die gegen die Anlage nicht Einspruch nach diesen Verfahren eingelegt haben, ver4
 
 4
 
 SR 0.814.02
 
-Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992 des Prot.
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992
+des Montrealer Prot.
 
 0.814.021.2
 
+bieten oder beschränken innerhalb eines Jahres nach Inkrafttreten der Anlage die
 Einfuhr dieser Erzeugnisse aus Staaten, die nicht Vertragsparteien des Protokolls
 sind.
 O. Artikel 4 Absätze 5, 6 und 7
@@ -242,7 +242,6 @@ a)
 
 in Bezug auf Artikel 2F Absätze 1 bis 6 das Bezugsjahr, die Ausgangsmengen, die Regelungszeitpläne und die Auslauffristen für den Verbrauch der
 geregelten Stoffe in Gruppe I der Anlage C, die auf die in Absatz 1 des vorliegenden Artikels bezeichneten Vertragsparteien Anwendung finden;
-
 5
 
 0.814.021.2
@@ -251,9 +250,8 @@ Schutz des ökologischen Gleichgewichts
 
 b)
 
-in Bezug auf Artikel 2G, die Auslauffrist für die Produktion und den
-Verbrauch der geregelten Stoffe in Gruppe II der Anlage C, die auf die in
-Absatz 1 des vorliegenden Artikels bezeichneten Vertragsparteien Anwendung findet, und
+in Bezug auf Artikel 2G, die Auslauffrist für die Produktion und den Verbrauch der geregelten Stoffe in Gruppe II der Anlage C, die auf die in Absatz 1 des vorliegenden Artikels bezeichneten Vertragsparteien Anwendung
+findet, und
 
 c)
 
@@ -293,7 +291,8 @@ oder, wenn solche Daten nicht vorliegen, bestmögliche Schätzungen.
 
 6
 
-Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992 des Prot.
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992
+des Montrealer Prot.
 
 0.814.021.2
 
@@ -482,7 +481,8 @@ Ozonabbaupotentials des Isomers mit dem geringsten Ozonabbaupotential.
 Bezeichnet die wirtschaftlich bedeutendsten Stoffe samt Ozonabbaupotentialwerten, die
 für die Zwecke des Protokolls verwendet werden sollen.
 
-Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992 des Prot.
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992
+des Montrealer Prot.
 
 0.814.021.2
 
@@ -728,7 +728,8 @@ haben oder gleichzeitig zu hinterlegen.
 
 10
 
-Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992 des Prot.
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992
+des Montrealer Prot.
 
 Art. 3
 
@@ -758,11 +759,12 @@ SR 0.814.021
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 7. März 20126
+Geltungsbereich am 19. März 20156
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -942,17 +944,20 @@ Côte d’Ivoire
 
 12
 
-AS 2002 2805, 2004 3921, 2005 2341, 2006 3031, 2007 5083, 2009 2559, 2011 3779 und
-2012 1565. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
-
-Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992 des Prot.
+AS 2002 2805, 2004 3921, 2005 2341, 2006 3031, 2007 5083, 2009 2559, 2011 3779,
+2012 1565 und 2015 991. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.814.021.2
+
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992
+des Montrealer Prot.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -998,9 +1003,6 @@ Jordanien
 Kambodscha
 Kamerun
 Kanada
-Kap Verde
-Kasachstan
-Katar
 
 21. Dezember 1993
 24. Oktober
@@ -1074,12 +1076,6 @@ Katar
 1996
 16. März
 1994
-31. Juli
-2001 B
-28. Juni
-2011 B
-22. Januar
-1996 B
 
 14. Juni
 1994
@@ -1161,11 +1157,7 @@ Katar
 23. September 1996
 14. Juni
 1994
-29. Oktober
-2001
-26. September 2011
-21. April
-1996
+
 13
 
 0.814.021.2
@@ -1176,9 +1168,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kap Verde
+Kasachstan
+Katar
 Kenia
 Kirgisistan
 Kiribati
@@ -1218,12 +1214,13 @@ Monaco
 Mongolei
 Montenegro
 Mosambik
-Myanmar
-Namibia
-Nauru
-Neuseeland
-Tokelau
 
+31. Juli
+2001 B
+28. Juni
+2011 B
+22. Januar
+1996 B
 27. September 1994
 13. Mai
 2003
@@ -1287,16 +1284,12 @@ Tokelau
 23. Oktober
 2006 N
 9. September 1994 B
-22. Mai
-2009 B
-28. Juli
-2003
-10. September 2004 B
-4. Juni
-1993
-4. Juni
-1993
 
+29. Oktober
+2001
+26. September 2011
+21. April
+1996
 26. Dezember 1994
 11. August
 2003
@@ -1364,29 +1357,28 @@ Tokelau
 3. Juni
 2006
 8. Dezember 1994
-20. August
-2009
-26. Oktober
-2003
-9. Dezember 2004
-14. Juni
-1994
-14. Juni
-1994
 
 14
 
-Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992 des Prot.
-
 0.814.021.2
+
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992
+des Montrealer Prot.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Myanmar
+Namibia
+Nauru
+Nepal
+Neuseeland
+Tokelau
 Nicaragua
 Niederlandeb
 Niger
@@ -1423,16 +1415,18 @@ Simbabwe
 Singapur
 Slowakei
 Slowenien
-Somalia
-Spanien
-Sri Lanka
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrika
-Sudan
-Suriname
 
+22. Mai
+2009 B
+28. Juli
+2003
+10. September 2004 B
+18. Mai
+2012 B
+4. Juni
+1993
+4. Juni
+1993
 13. Dezember 1999
 25. April
 1994
@@ -1494,24 +1488,18 @@ Suriname
 8. Januar
 1998 B
 13. November 1998
-1. August
-2001 B
-5. Juni
-1995
-7. Juli
-1997 B
-8. Juli
-1998 B
-24. August
-1999 B
-2. Dezember 1996 B
-13. März
-2001 B
-2. Januar
-2002 B
-29. März
-2006 B
 
+20. August
+2009
+26. Oktober
+2003
+9. Dezember 2004
+16. August
+2012
+14. Juni
+1994
+14. Juni
+1994
 12. März
 2000
 24. Juli
@@ -1572,22 +1560,7 @@ Suriname
 1998
 11. Februar
 1999
-30. Oktober
-2001
-3. September 1995
-5. Oktober
-1997
-6. Oktober
-1998
-22. November 1999
-2. März
-1997
-11. Juni
-2001
-2. April
-2002
-27. Juni
-2006
+
 15
 
 0.814.021.2
@@ -1598,9 +1571,20 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Somalia
+Spanien
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Sudan
+Südsudan
+Suriname
 Swasiland
 Syrien
 Tadschikistan
@@ -1627,12 +1611,30 @@ Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich*
 Britische Jungferninseln
+Gibraltar
 Guernsey
 Jersey
 Vietnam
-Zentralafrikanische Republik
-Zypern
 
+1. August
+2001 B
+5. Juni
+1995
+7. Juli
+1997 B
+8. Juli
+1998 B
+24. August
+1999 B
+2. Dezember 1996 B
+13. März
+2001 B
+2. Januar
+2002 B
+16. Oktober
+2012 B
+29. März
+2006 B
 16. Dezember 2005 B
 30. November 1999 B
 7. Mai
@@ -1674,17 +1676,33 @@ Zypern
 1995
 30. Oktober
 1995
+5. August
+2014
 4. Januar
 1995
 4. Januar
 1995
 26. Januar
 1994 B
-29. Mai
-2008
-2. Juni
-2003
 
+30. Oktober
+2001
+3. September 1995
+5. Oktober
+1997
+6. Oktober
+1998
+22. November 1999
+2. März
+1997
+11. Juni
+2001
+2. April
+2002
+14. Januar
+2013
+27. Juni
+2006
 16. März
 2006
 28. Februar
@@ -1733,29 +1751,64 @@ Zypern
 1995
 30. Oktober
 1995
+5. August
+2014
 4. April
 1995
 4. April
 1995
 14. Juni
 1994
-27. August
-2008
-31. August
-2003
-
-*
-
-a
-
-b
 
 16
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+0.814.021.2
+
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992
+des Montrealer Prot.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Zentralafrikanische Republik
+Zypern
+
+29. Mai
+2. Juni
+
+Inkrafttreten
+
+2008
+2003
+
+27. August
+31. August
+
+2008
+2003
+
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a
+
 Vom 4. April 1995 bis zum 30. Juni 1997 war die Änderung auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist die
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
+China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist die
 Änderung seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+
+b
+
 Die Änderung gilt für das Königreich in Europa.
+
+17
+
+0.814.021.2
+
+18
+
+Schutz des ökologischen Gleichgewichts
