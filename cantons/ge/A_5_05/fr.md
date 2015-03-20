@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2014-12-06"
-source: "https://www.lexfind.ch/tolv/169881/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/169882/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -56,9 +56,10 @@ Art. 7 (9)
 Art. 8 (9) Changement de domicile
 En cas de changement de domicile politique, l’électeur et l’électrice sont inscrits d’office sur les rôles électoraux de l’arrondissement électoral de leur nouveau domicile. Ils sont avisés
 de cette inscription.
-Art. 9 (50) Citoyens et citoyennes ne pouvant être inscrits
-Les personnes qui, en raison d’une incapacité durable de discernement, sont protégées par une curatelle de portée générale ou par un mandat pour cause d’inaptitude ne peuvent être
+Art. 9 (66) Citoyens et citoyennes ne pouvant être inscrits
+1 Les personnes dont les droits politiques ont été suspendus par décision de l’autorité judiciaire compétente en raison d’une incapacité durable de discernement ne peuvent être
 inscrites sur les rôles électoraux.
+2 L’article 2 de la loi fédérale sur les droits politiques, du 17 décembre 1976, concernant les droits politiques en matière fédérale est réservé.
 Art. 10(9) Radiation d’office
 Sont radiés d’office des rôles électoraux :
 a) les noms des électeurs et électrices décédés après transmission de l’avis de décès par les officiers de l’état civil;
@@ -82,9 +83,9 @@ Art. 15 Domicile politique
 3 Nul ne peut avoir plusieurs domiciles politiques.
 Art. 16(9)
 Art. 17(9) Lieu où s’exerce le droit de vote
+
 1 L’électeur ou l’électrice exerce son droit de vote dans l’arrondissement électoral où il a son domicile politique.
 2 Le Suisse ou la Suissesse de l’étranger exerce son droit de vote conformément à la loi fédérale sur les droits politiques des Suisses de l’étranger, du 19 décembre 1975.
-
 Etablissements hospitaliers ou de retraite
 
 3 L’électeur ou l’électrice séjournant durablement dans un établissement hospitalier ou de retraite a la faculté d’exercer son droit de vote dans l’arrondissement électoral où se trouvait
@@ -171,9 +172,9 @@ b) 15 électeurs ou électrices pour les communes de 801 à 3 000 habitants;
 c) 25 électeurs ou électrices pour les communes de 3 001 à 50 000 habitants;
 d) 50 électeurs ou électrices pour les communes de 50 001 habitants et plus. (64)
 5 Pour le second tour d’une élection, les listes doivent être signées par les candidats. (64)
+
 6 Pour les élections cantonales et communales, si un bulletin contient un nombre de noms supérieur à celui des sièges à pourvoir, les noms en surnombre sont radiés, en partant de la
 fin de l’énumération.(64)
-
 7 Pour les deux tours des élections au système majoritaire, un candidat ne peut figurer que sur une seule liste pour une fonction identique. (64)
 Art. 26 Conditions
 1 Un électeur ne peut signer qu’une liste de candidats ou qu’une prise de position.
@@ -257,8 +258,8 @@ des votations et élections(34).
 Chapitre VII Organisation, aménagement du local de vote et matériel de vote
 Art. 32(9) Désignation des présidents et vice-présidents
 Lors de la session d’automne, le Conseil municipal, sur proposition du Conseil administratif ou du maire, désigne pour l’année à venir et selon les directives du service des votations et
-élections(34), les présidents et vice-présidents titulaires, ainsi que leurs suppléants, de chaque arrondissement électoral de la commune.
 
+élections(34), les présidents et vice-présidents titulaires, ainsi que leurs suppléants, de chaque arrondissement électoral de la commune.
 Art. 33(9) Choix
 1 Les personnes proposées sont désignées parmi les électeurs et électrices de la commune; les conseillers municipaux peuvent être désignés, sous réserve de l’article 39.
 2 Le choix doit s’opérer en respectant autant que possible une juste répartition entre les diverses tendances politiques.
@@ -333,8 +334,8 @@ Armoiries publiques
 3 L’utilisation des armoiries publiques est interdite sauf pour le bulletin officiel. (46)
 
 Section 2 Expédition
-§ 1 Expédition aux électeurs
 
+§ 1 Expédition aux électeurs
 Art. 52(20) Votations fédérales
 Les électeurs reçoivent, au plus tôt 4 semaines avant le jour de la votation mais au plus tard 3 semaines avant cette date, les bulletins de vote, les textes soumis à la votation et les
 explications y relatives.
@@ -386,8 +387,8 @@ des questions posées.
 « initiative » ou la case « contreprojet » pour répondre à la question subsidiaire posée.
 Assainissement financier
 
-3 Lors d’un vote sur une mesure d’assainissement financier au sens de l’article 53B de la constitution de la République et canton de Genève, du 24 mai 1847, l’électeur doit exprimer sa
-volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « variante 1 » ou la case « variante 2 » pour répondre à la question posée.(51)
+3 Lors d’un vote sur une mesure d’assainissement financier au sens de l’article 66 de la constitution de la République et canton de Genève, du 14 octobre 2012, l’électeur doit exprimer
+sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « variante 1 » ou la case « variante 2 » pour répondre à la question posée. (66)
 Art. 58 Choix des candidats
 1 L’électeur ne peut porter son choix que sur les candidats dont les noms figurent sur une liste régulièrement déposée.
 Absence de liste
@@ -417,8 +418,8 @@ confidentialité. Le Conseil d'Etat fixe les conditions et modalités de ce test
 Art. 61(38) Vote par correspondance : principe
 1 L'électeur peut voter par correspondance.
 2 Le vote par correspondance est ouvert dès réception par l'électeur de son matériel électoral.
-Art. 62(9) Vote par correspondance : exercice (38)
 
+Art. 62(9) Vote par correspondance : exercice (38)
 1 L’Etat envoie à l’électeur le matériel nécessaire pour exercer son droit de vote et prend en charge les frais d’acheminement postal, sur territoire suisse, des votes par
 correspondance.(46)
 2 A la demande d’une commune, l’impression et l’envoi à l’électeur du matériel nécessaire pour une votation communale peuvent être confiés au service des votations et élections, qui
@@ -574,8 +575,8 @@ Art. 83B(46) Principes
 Les partis politiques sont reconnus d’utilité publique.
 Art. 83C(46) Obligations
 1 Les partis politiques représentés au Grand Conseil sont tenus de se conformer aux exigences de transparence de l’article 29A.
-2 A défaut, les montants prévus à l’alinéa 5 de l’article 47 de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985,ne sont pas
 
+2 A défaut, les montants prévus à l’alinéa 5 de l’article 47 de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985,ne sont pas
 versés ou doivent être remboursés.
 
 Titre II Votations et élections
@@ -662,6 +663,7 @@ e) les informations exigées par l’article 87, alinéa 1, lettre c, sont incom
 4 Quand un électeur a signé plusieurs fois, il n’est tenu compte que d’une seule signature.
 5 L’électeur ou l’électrice est considéré comme inscrit dans le canton ou la commune lorsqu’il a été inscrit dans le rôle électoral concerné à un moment quelconque pendant le délai de
 récolte des signatures du référendum ou de l’initiative.(39)
+
 Consultation
 
 6 Les tiers n’ont pas accès aux listes de signatures. En cas d’invalidation d’une signature, le mandataire ou son remplaçant peut consulter les listes de signatures déposées. (46)
@@ -730,7 +732,8 @@ Art. 102 (53) Mode et date
 Art. 103 Mode et date
 1 L’élection des conseillers administratifs, des maires et des adjoints a lieu conformément aux articles 53, 55 et 141 de la constitution de la République et canton de Genève, du 14
 octobre 2012. Les conseillers administratifs, maires et adjoints entrent en fonction le 1er juin. La prestation de serment a lieu entre le 15 mai et le 1 er juin.(53)
-2 Les candidats doivent être choisis parmi les électeurs de la commune. Les conseillers d’Etat et le chancelier ne sont pas éligibles. (46)
+2 Les candidats doivent être choisis parmi les titulaires des droits politiques au sens de l’article 48, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre
+2012.(66)
 3 Les magistrats sortants sont immédiatement rééligibles.
 Démission
 
@@ -738,9 +741,9 @@ Démission
 Art. 104 Présentation du bulletin de vote
 L’élection des maires et des adjoints se fait sur le même bulletin qui précise à quelle fonction chaque candidat est présenté.
 Art. 105 (53)
+
 Art. 106 Incompatibilité pour cause de parenté
 1 Ne peuvent être élus simultanément dans une même commune aux fonctions de conseiller administratif, de maire et d’adjoint : des conjoints, des partenaires enregistrés, des parents
-
 en ligne directe, des frères et des sœurs, ainsi que des alliés au premier degré.(37)
 2 En cas d’incompatibilité, le candidat ayant obtenu le plus de suffrages est élu.
 3 En cas d’égalité de voix, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat. (64)
@@ -816,9 +819,9 @@ Art. 123 (17) Liste de candidats
 1 Les organisations professionnelles qui désirent participer à l’élection, déposent au service des votations et élections (34) leur liste de candidats.
 2 Les listes de candidats doivent être signées par 20 employeurs ou salariés éligibles, appartenant au même groupe professionnel et déposées le lundi avant midi 5 semaines au moins
 avant le jour du scrutin.
+
 3 Les listes de candidats doivent porter le nom d’un candidat au moins et être accompagnées de l’acceptation écrite de chaque candidat.
 4 Les listes sont pourvues d’un numéro d’ordre selon la date de leur dépôt.
-
 5 Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections (34), au plus tard 2 jours après le dépôt des listes de candidats
 (mercredi à midi). Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel au plus tard 3 jours après le dépôt des listes de candidats (jeudi à midi).
 Art. 124 (17) Bulletins
@@ -892,9 +895,9 @@ Art. 139 (17) Election complémentaire en cours de législature
 Lorsque, dans un groupe professionnel, le nombre de juges s’avère insuffisant, en raison soit de nombreux sièges vacants, soit d’une augmentation importante du nombre de litiges, le
 président ou le vice-président du groupe concerné en informe le Conseil d’Etat, lequel peut décider, après consultation des organisations professionnelles, de procéder à un scrutin
 complémentaire.
+
 Art. 140 (17) Fin de la fonction de prud’hommes
 1 La fonction de prud’hommes prend fin, sous réserve de l’âge limite fixé par la loi sur l’organisation judiciaire, du 26 septembre 2010 (44) :
-
 a) lorsque le titulaire employeur ou salarié :
 1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur,
 2° est tombé en faillite ou a été l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
@@ -969,6 +972,7 @@ Art. 163 Elus
 Art. 164 (9) Sièges non pourvus lors d’élections générales
 1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de
 candidats égal à celui des sièges restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale.
+
 Election tacite
 
 2 Les candidats sont déclarés élus sans scrutin.
@@ -1000,7 +1004,8 @@ Art. 171 (53) Mode et date
 L’élection des membres des conseils municipaux a lieu, conformément aux articles 54 et 140 de la constitution de la République et canton de Genève, du 14 octobre 2012, et à la loi sur
 l’administration des communes, du 13 avril 1984, au cours de la période allant du 1 er mars au 30 avril.
 Art. 172 Choix des candidats
-1 Les conseillers municipaux doivent être choisis parmi les électeurs de la commune. (46)
+1 Les conseillers municipaux doivent être choisis parmi les titulaires des droits politiques au sens de l’article 48, alinéa 2, de la constitution de la République et canton de Genève, du 14
+octobre 2012.(66)
 2 Les conseillers d’Etat et le chancelier ne sont pas éligibles.
 3 Les conseillers municipaux sont considérés comme démissionnaires lorsqu’ils cessent d’être électeurs dans la commune où ils ont été élus ou lorsqu’ils ont accepté les fonctions de
 conseiller administratif ou de maire.
@@ -1042,11 +1047,11 @@ a) concernant l’exercice du droit de vote :
 2° biffe frauduleusement le nom d’un électeur sur les registres électoraux, (9)
 3° obtient ou tente d’obtenir l’inscription d’un électeur sur les registres électoraux ou sa radiation de ces registres par la production de pièces ou par l’allégation de faits dont il
 connaît la fausseté,
+
 4° valide sans droit un bulletin électronique, (38)
 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité,
 6° vote plus d’une fois dans une même opération électorale;
 b) (9)
-
 c) concernant le bulletin :
 1° reproduit sans droit ou contrefait un bulletin,
 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait,
@@ -1281,9 +1286,11 @@ a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la section 2 du chap. II du titre II, 
 n.t. : 19/3, 23/2c, 23/2d, 24/1b, 24/8, 25/3, 25/4, 54, 58/2, 65/1b, 66/3, 82/2b, 99, 100, 106/3, 163/2, 176/2;
 a. : 106/4 (d. : 106/5 >> 106/4), 163/3, 176/3 ( d. : 176/4-5 >> 176/3-4)
 65. a. : 100/2 phr. 2
+66. n.t. : 9, 57/3, 103/2, 172/1
 
 13.03.2014 01.06.2014
 11.04.2014 14.06.2014
 06.06.2014 06.09.2014
 
 10.10.2014 06.12.2014
+23.01.2015 21.03.2015
