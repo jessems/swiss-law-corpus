@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/175054/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/175055/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31380"
 format: "pdf"
 ---
@@ -556,7 +556,7 @@ Indépendance et autonomie
 présidentiel, aux fins de l’exercice des droits et de l’allocation des moyens garantis par la présente loi, en vue de l’accomplissement de leurs tâches légales.(8)
 Récusation
 
-2 Il doit se récuser aux conditions fixées par l’article 15, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985.
+2 Il doit se récuser aux conditions fixées par l’article 15, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985. (12)
 Rémunération
 
 3 Le Conseil d’Etat fixe le mode de rémunération du préposé cantonal et du préposé adjoint. (8)
@@ -715,9 +715,9 @@ lettre a, et sa vérification par l’autorité requise, en application de l’a
 g) la communication subséquente au responsable, au sens de l’article 39, alinéa 2;
 h) l’obligation de consultation préalable des personnes concernées, au sens de l’article 39, alinéa 10.
 3 Dans le cadre de la mise en œuvre, de l’exploitation et du développement des 10 prestations d’impulsion visées à l’alinéa 1, les institutions publiques soumises tant à la présente loi
-qu’à la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, sont également autorisées :
-a) à se prévaloir de l’article 2A, alinéa 1, de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, même lorsque les informations ou les
-documents sollicités contiennent des données personnelles;
+qu’à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, sont également autorisées : (12)
+a) à se prévaloir de l’article 9 de la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993, même lorsque les
+informations ou les documents sollicités contiennent des données personnelles;(12)
 b) à ne pas appliquer la procédure prévue aux articles 39, alinéas 1, 2, 3, 10 et 11.
 4 Les compétences du préposé cantonal selon l’article 56 sont réservées.
 But
@@ -800,3 +800,5 @@ n.t. : 54/1, 55/3
 29.11.2013 01.02.2014
 11. n.t. : 41/2, 55/2
 13.03.2014 01.06.2014
+12. n.t. : 54/2, 69/3 phr. 1, 69/3a
+23.01.2015 21.03.2015
