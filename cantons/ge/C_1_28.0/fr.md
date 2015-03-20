@@ -1,52 +1,43 @@
 ---
 jurisdiction: "GE"
 number: "C 1 28.0"
-title: "Loi autorisant le Conseil d'Etat à adhérer à la convention intercantonale relative au contrôle parlementaire sur la Haute école spécialisée de Suisse occidentale"
+title: "Loi autorisant le Conseil d’Etat à adhérer à la convention intercantonale relative au contrôle parlementaire sur la Haute école spécialisée de Suisse occidentale"
 lang: "fr"
-version: "2003-04-26"
-source: "https://www.lexfind.ch/tolv/170014/fr"
+version: "2015-03-21"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_c1_28p0.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30901"
-format: "pdf"
+format: "portal-html"
 ---
 
-Loi autorisant le Conseil d'Etat à adhérer à la
-convention intercantonale relative au contrôle
-parlementaire sur la Haute école spécialisée de
-Suisse occidentale
-(L-CCPHES-SO)
+**Dernières modifications au 21 mars 2015**
 
-C 1 28.0
+Loi autorisant le Conseil d’Etat à adhérer à la convention intercantonale relative au contrôle parlementaire sur la Haute école spécialisée de Suisse occidentale<br>(L-CCPHES-SO)
 
-Tableau historique
 du 28 février 2003
+
 (Entrée en vigueur : 26 avril 2003)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l'article 99 de la constitution de la République et canton de Genève, du 24 mai 1847;
-vu la convention relative à la négociation, à la ratification, à l'exécution et à la modification des conventions intercantonales et des traités des cantons avec l'étranger, du 9 mars 2001;
-vu les articles 37 à 39 de la loi sur l'enseignement professionnel supérieur, du 19 mars 1998;
-vu les articles 1, 2 et 8 du protocole d'accord entre les Bureaux des Grands Conseils et les Conseils d'Etat des cantons de Fribourg, Vaud, Valais Neuchâtel et Genève et le Bureau du
-Parlement jurassien et le gouvernement jurassien concernant l'approbation de la convention intercantonale relative au contrôle parlementaire sur la HES-SO, du 28 janvier 2000,
+
+vu l’article 93 de la constitution de la République et canton de Genève, du 14 octobre 2012;[^1]
+
+vu la convention relative à la négociation, à la ratification, à l’exécution et à la modification des conventions intercantonales et des traités des cantons avec l’étranger, du 9 mars 2001;
+
+vu les articles 37 à 39 de la loi sur l’enseignement professionnel supérieur, du 19 mars 1998;
+
+vu les articles 1, 2 et 8 du protocole d’accord entre les Bureaux des Grands Conseils et les Conseils d’Etat des cantons de Fribourg, Vaud, Valais Neuchâtel et Genève et le Bureau du Parlement jurassien et le gouvernement jurassien concernant l’approbation de la convention intercantonale relative au contrôle parlementaire sur la HES-SO, du 28 janvier 2000,
+
 décrète ce qui suit :
-Art. 1 Adhésion
-Le Conseil d'Etat est autorisé à adhérer, au nom de la République et canton de Genève, à la convention intercantonale relative au contrôle parlementaire sur la Haute école spécialisée
-de Suisse ocidentale (HES-SO) (état au 27 septembre 2002) dont le texte est annexé à la présente loi.
 
-RSG
+###### Art. 1 Adhésion
 
-Intitulé
+Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, à la convention intercantonale relative au contrôle parlementaire sur la Haute école spécialisée de Suisse ocidentale (HES-SO) (état au 27 septembre 2002) dont le texte est annexé à la présente loi.
 
-C 1 28.0
+# Tableau des modifications
 
-L autorisant le Conseil d'Etat à adhérer à la convention intercantonale relative au contrôle parlementaire
-sur la Haute école spécialisée de Suisse occidentale
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| C 1 28.0 L autorisant le Conseil d'Etat à adhérer à la convention intercantonale relative au contrôle parlementaire sur la Haute école spécialisée de Suisse occidentale | 28.02.2003 | 26.04.2003 |
+| Modification : |  |  |
 
-Modification : néant
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-28.02.200340 26.04.2003
+[^1]: *n.t.* : 1°cons. (adopté 23.01.2015, en vigueur 21.03.2015)
