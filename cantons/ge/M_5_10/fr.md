@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10"
 title: "Loi sur les forêts"
 lang: "fr"
-version: "2015-02-04"
-source: "https://www.lexfind.ch/tolv/173626/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/173627/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31258"
 format: "pdf"
 ---
@@ -260,8 +260,8 @@ Art. 42 Lutte contre les parasites
 
 Art. 43 Gibier
 1 Les effectifs et la répartition des populations de gibier ne doivent pas compromettre la conservation des forêts, ni la réalisation des objectifs d'aménagement.
-2 Pour le surplus, le département prend les mesures découlant de l'article 178A de la constitution de la République et canton de Genève, du 24 mai 1847, qui interdit la chasse aux
-mammifères et aux oiseaux sur l'ensemble du territoire cantonal.
+2 Pour le surplus, le département prend les mesures découlant de l’article 162 de la constitution de la République et canton de Genève, du 14 octobre 2012, qui interdit la chasse aux
+mammifères et aux oiseaux sur l’ensemble du territoire cantonal. (14)
 
 Section 5 Matériel forestier de reproduction
 Art. 44 Semences
@@ -337,8 +337,8 @@ c) l'interdiction d'utiliser une installation ou une chose;
 d) la suppression d'une installation ou d'une chose;
 e) la remise en état des lieux.
 Art. 60 Exécution d'office
-Lorsque les mesures ordonnées en application de l'article 59 de la présente loi ne sont pas exécutées, le département y pourvoit d'office, aux frais des responsables.
 
+Lorsque les mesures ordonnées en application de l'article 59 de la présente loi ne sont pas exécutées, le département y pourvoit d'office, aux frais des responsables.
 Art. 61 Constatation des infractions
 Les gardes assermentés de chaque secteur forestier, les agents de la force publique et tous autres agents ayant mandat de veiller à l'observation de la présente loi et de son règlement
 d'application, sont compétents pour prendre toutes dispositions nécessaires afin de prévenir ou faire cesser un acte illicite et pour dresser des procès-verbaux de contravention.
@@ -411,10 +411,12 @@ Entrée en vigueur
 04.10.2013
 24.01.2014
 15.02.2014
+23.01.2015
 
 01.01.2014
 04.02.2015
 15.02.2014
+21.03.2015
 
 Modifications :
 1. n.t. : 11/2 phr. 1, 47
@@ -432,3 +434,4 @@ Modifications :
 11. n.t. : 58/2a
 12. n.t. : 4/5
 13. n.t. : rectification selon 7C/1, B 2 05 (11/2)
+14. n.t. : 43/2
