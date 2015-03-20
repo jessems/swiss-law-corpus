@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 38"
 title: "Loi instituant une commission consultative de la diversité biologique"
 lang: "fr"
-version: "2015-02-04"
-source: "https://www.lexfind.ch/tolv/178311/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/178312/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31691"
 format: "pdf"
 ---
@@ -53,12 +53,12 @@ Art. 4 Composition et présidence
 2 Les membres de la commission sont nommés à raison d’un représentant par parti siégeant au Grand Conseil et désigné par lui et de 13 représentants nommés par le Conseil d’Etat,
 l’effectif total de la commission ne devant en aucun cas dépasser 20 membres.(3)
 3 Les membres nommés par le Conseil d’Etat doivent comprendre :
-a) 3 représentants des milieux de protection de la nature, dont un membre de la commission constitutionnelle de la faune;
+a) 3 représentants des milieux de protection de la nature, dont un membre de la commission consultative de régulation de la faune; (6)
 b) au maximum 3 spécialistes de la flore, de la faune, ainsi que des sites etbiotopes; (3)
 c) au maximum 3 représentants des milieux agricoles; (3)
 d) 1 représentant de l’Association des communes genevoises;
 e) 1 représentant des milieux cynégétiques;
-f) 1 représentant des milieux de protection des animaux, membre de la commission constitutionnelle de la faune;
+f) 1 représentant des milieux de protection des animaux, membre de la commission consultative de régulation de la faune; (6)
 g) 2 représentants des milieux forestiers;
 h) 1 représentant des pêcheurs, proposé par la commission de la pêche.
 Art. 5 Vice-présidence et secrétariat
@@ -71,8 +71,7 @@ Art. 6 Fonctionnement
 2 Elle peut faire appel à des experts, en cas de besoin, notamment au vétérinaire cantonal.
 3 Elle tient un procès-verbal de ses séances.
 4 Les préavis relatifs aux mesures régulatrices de la faune, visés à l’article 3, alinéa 2, lettre a, de la présente loi, mentionnent expressément la position adoptée par les membres de la
-commission constitutionnelle de la faune. Avec cette mention, ils valent préavis au sens de l’article 178A, alinéa 2, de la constitution de la République et canton de Genève, du 24 mai
-1847.
+commission consultative de régulation de la faune. (6)
 5 La commission établit un rapport sur ses activités à la fin de chaque législature, qu’elle soumet au Conseil d’Etat.
 6 Le Conseil d’Etat transmet ce rapport au Grand Conseil, qui en prend acte après l’avoir étudié.
 Art. 7 Sous-commissions
@@ -115,12 +114,14 @@ Entrée en vigueur
 02.07.2010
 14.09.2012
 24.01.2014
+23.01.2015
 
 30.05.2006
 11.11.2008
 31.08.2010
 10.11.2012
 04.02.2015
+21.03.2015
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (5)
@@ -128,3 +129,4 @@ Modifications :
 3. n.t. : 4/2, 4/3b, 4/3c
 4. n. : 3/1d
 5. n. : 3/5
+6. n.t. : 4/3a, 4/3f, 6/4
