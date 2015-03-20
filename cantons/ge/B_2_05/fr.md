@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 05"
 title: "Loi sur la forme, la publication et la promulgation des actes officiels"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/177509/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/177510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31612"
 format: "pdf"
 ---
@@ -34,15 +34,15 @@ LOI CONSTITUTIONNELLE
 du .............
 LE GRAND CONSEIL (2)
 vu ............ (considérants éventuels),
-Décrète ce qui suit:
+Décrète ce qui suit :
 (texte)
 Le Conseil d’Etat est chargé de promulguer les présentes dans la forme et le terme prescrits.
-Fait et donné à Genève, le ............., sous le sceau de la République et les signatures du président et du secrétaire du Grand Conseil.
-(Loi constitutionnelle acceptée en Conseil général le ...............)
+Fait et donné à Genève, le ............., sous le sceau de la République et les signatures du président et du membre du bureau (12) du Grand Conseil.
+(Loi constitutionnelle acceptée par le corps électoral (11) le ...............)
 2 Les lois constitutionnelles adoptées par le peuple en tant qu’initiatives ou contreprojets comportent uniquement :
 a) un intitulé dans lequel figure la mention : « émanant de l’initiative populaire » ou « contreprojet à l’initiative populaire »;
 b) le texte proprement dit;
-c) les mots « (Loi constitutionnelle acceptée en Conseil général le ...) ». (7)
+c) les mots « (Loi constitutionnelle acceptée par le corps électoral (11) le ...) ».(7)
 Art. 4 Lois
 1 Les lois (2) n’émanant pas de l’initiative populaire sont ainsi conçues :
 LOI
@@ -53,19 +53,19 @@ vu ............ (considérants éventuels),
 Décrète ce qui suit :
 (texte)
 Le Conseil d’Etat est chargé de promulguer les présentes dans la forme et le terme prescrits.
-Fait et donné à Genève, le ............., sous le sceau de la République et les signatures du président et du secrétaire du Grand Conseil.
+Fait et donné à Genève, le ............., sous le sceau de la République et les signatures du président et du membre du bureau (12) du Grand Conseil.
 2 Les lois adoptées par le peuple en tant qu’initiatives ou contreprojets comportent uniquement :
 a) un intitulé dans lequel figure la mention « émanant de l’initiative populaire » ou « contreprojet à l’initiative populaire »;
 b) le texte proprement dit;
-c) les mots « (Loi acceptée en Conseil général le ...) ». (7)
-Art. 5 (7) Initiatives
+c) les mots « (Loi acceptée par le corps électoral (11) le ...) ». (7)
+Art. 5 (11) Initiatives
 Publications de procédure
 
-1 Le lancement d’une initiative, la constatation qu’elle n’a pas été déposée dans le délai imparti ou la décision du Conseil d’Etat relative à son aboutissement ainsi que les décisions du
-Grand Conseil relatives à sa validité et à sa prise en considération sont publiées sans retard dans la Feuille d’avis officielle.
-2 Si le Grand Conseil ne s’est pas prononcé à l’échéance des délais prescrits aux articles 120, 121, 122 ou 123A de la loi portant règlement du Grand Conseil de la République et
-canton de Genève, du 13 septembre 1985, les décisions prévues par ces dispositions sont publiées avec la mention que le délai imparti pour la procédure d’examen de l’initiative par le
-Grand Conseil est échu.
+1 Le lancement d’une initiative, la constatation qu’elle n’a pas été déposée dans le délai imparti ou les décisions du Conseil d’Etat relatives à son aboutissement et à sa validité ainsi
+que la décision du Grand Conseil relative à sa prise en considération sont publiées sans retard dans la Feuille d’avis officielle.
+2 Si le Grand Conseil ne s’est pas prononcé à l’échéance des délais prescrits respectivement aux articles 121, 122 ou 123A de la loi portant règlement du Grand Conseil de la
+République et canton de Genève, du 13 septembre 1985, les décisions prévues par ces dispositions sont publiées avec la mention que le délai imparti pour la procédure d’examen de
+l’initiative par le Grand Conseil est échu.
 Art. 6 (7) Initiative non formulée
 1 Si le Grand Conseil refuse une initiative non formulée sans contreprojet, le texte en est publié suivi des précisions ci-après :
 a) le Grand Conseil, dans sa séance du ..., a refusé d’entrer en matière sur cette initiative;
@@ -89,8 +89,8 @@ subsidiaire.
 Art. 6B (7) Initiative législative
 1 Si le Grand Conseil refuse une initiative législative sans contreprojet, le texte en est publié suivi des précisions ci-après :
 a) le Grand Conseil, dans sa séance du ..., a refusé cette initiative;
-b) cette initiative doit être soumise au vote du corps électoral;
 
+b) cette initiative doit être soumise au vote du corps électoral;
 c) l’électeur qui l’accepte doit voter « oui »; celui qui la rejette doit voter « non ».
 2 Si le Grand Conseil adopte un contreprojet, le texte de l’initiative et du contreprojet sont publiés suivis des précisions ci-après :
 a) le Grand Conseil, dans sa séance du ..., a refusé d’entrer en matière sur cette initiative et, dans sa séance du ..., a adopté un contreprojet;
@@ -132,19 +132,22 @@ En général
 2 La publication a lieu sans retard dans la Feuille d’avis officielle. Le texte entier doit être publié. (5)
 3 Une affiche indique les lois adoptées par le Grand Conseil, en mentionnant simplement leur date, leur intitulé et la date de leur publication dans la Feuille d’avis officielle, ainsi que
 l’expiration du délai de référendum.(3)
-4 Les lois soumises au référendum obligatoire font l'objet, sur décision du Conseil d'Etat, d'une publication particulière. (8)
+4 Les lois constitutionnelles et les lois que le Grand Conseil décide de soumettre au corps électoral en application de l’article 67, alinéa 3, de la constitution de la République et canton
+de Genève, du 14 octobre 2012, font l’objet, sur décision du Conseil d’Etat, d’une publication particulière.(11)
 5 Sous réserve de l’article 9, ces actes ne peuvent être promulgués qu’après avoir été publiés. (8)
 Art. 9 Clause d’urgence
 Pour les actes munis de la clause d’urgence, la publication du texte a lieu en même temps que celle de l’arrêté de promulgation.
 Art. 10 Circonstances particulières
 Si des circonstances particulières le justifient, les actes des autorités peuvent être portés à la connaissance du public par voie d’affiches ou par tout autre moyen, nonobstant leur
 publication dans la Feuille d’avis officielle.
-Art. 11 Promulgation
-Le Conseil d’Etat doit promulguer, par voie d’arrêtés, les lois constitutionnelles et les lois (2) régulièrement adoptées par le Conseil général ou par le Grand Conseil.
-Art. 12 Délais
-1 Les lois constitutionnelles et les lois (2) acceptées par le Conseil général sont promulguées dans le plus bref délai après la validation des opérations électorales.
-2 Les lois (2) soumises au référendum sont promulguées dans le plus bref délai après l’échéance fixée pour l’exercice de ce droit. L’article 94, alinéa 1, de la constitution est réservé.
-3 Les lois (2) munies de la clause d’urgence sont promulguées dans le plus bref délai après leur adoption par le Grand Conseil. L’article 94, alinéa 1, de la constitution est réservé.
+Art. 11(11) Promulgation
+Le Conseil d’Etat doit promulguer, par voie d’arrêtés, les lois constitutionnelles et les lois régulièrement adoptées par le corps électoral ou par le Grand Conseil.
+Art. 12(11) Délais
+1 Les lois constitutionnelles et les lois acceptées par le corps électoral sont promulguées dans le plus bref délai après la validation des opérations électorales.
+2 Les lois soumises au référendum sont promulguées dans le plus bref délai après l’échéance fixée pour l’exercice de ce droit. L’article 109, alinéa 5, de la constitution de la République
+et canton de Genève, du 14 octobre 2012, est réservé.
+3 Les lois munies de la clause d’urgence sont promulguées dans le plus bref délai après leur adoption par le Grand Conseil. L’article 109, alinéa 5, de la constitution de la République et
+canton de Genève, du 14 octobre 2012, est réservé.
 Art. 13 Publication définitive
 1 L’arrêté de promulgation est publié sans retard dans la Feuille d’avis officielle. (3)
 2 Si des circonstances particulières le justifient, il peut être porté à la connaissance du public par tout autre moyen.
@@ -167,11 +170,11 @@ c) les autres actes dont le Conseil d’Etat ordonne l’insertion en raison de 
 Art. 18 Recueil systématique
 Il est publié un Recueil officiel systématique de la législation genevoise.
 Art. 19 Contenu
+
 1 Le recueil systématique de la législation genevoise contient l’ensemble des textes en vigueur adoptés par le Conseil général, par le Grand Conseil, par le Conseil d’Etat, ou par une
 autre autorité lorsque la loi le prévoit, à l’exclusion des actes qui concernent :(10)
 a) une personne privée considérée isolément;
 b) un événement considéré isolément;
-
 c) une chose ou un lieu considérés isolément;
 d) l’applicabilité d’un acte, d’un texte ou d’un plan déterminés;
 e) l’expression d’un vœu ou ne créant pas de droit;
@@ -219,6 +222,7 @@ Entrée en vigueur
 23.06.2005
 26.06.2008
 26.09.2010
+23.01.2015
 
 06.05.1960
 26.08.1960
@@ -229,6 +233,11 @@ Entrée en vigueur
 30.08.2005
 02.09.2008
 01.01.2011
+21.03.2015
+
+21.03.2015
+
+21.03.2015
 
 Modifications :
 1. n.t. : 4/1 préambule
@@ -242,3 +251,6 @@ Création du RSG
 8. n. : 7A-7D, ( d. : 8/4 >> 8/5) 8/4
 9. n.t. : 7A phr.1, 7B/1 phr. 1, 7B/2 phr. 1
 10. n.t. : 19/1 phr. 1
+11. n.t. : Remplacement de « en Conseil général » par « par le corps électoral » : 3/1, 3/2, 4/2c;
+n.t. : 5, 8/4, 11, 12
+12. n.t. : rectification selon 7C/1, B 2 05 (3/1, 4/1)
