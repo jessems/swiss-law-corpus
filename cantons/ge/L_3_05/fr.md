@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 3 05"
 title: "Loi sur les mines"
 lang: "fr"
-version: "2012-11-07"
-source: "https://www.lexfind.ch/tolv/169900/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/169901/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30889"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Tableau historique
 du 8 mai 1940
 (Entrée en vigueur : 12 juin 1940)
 
-Le GRAND CONSEIL de la République et canton de Genève
+Le GRAND CONSEIL de la République et canton de Genève,
+vu l’article 170 de la constitution de la République et canton de Genève, du 14 octobre 2012, (3)
 décrète ce qui suit :
 Art. 1
 1 Sont propriété de l’Etat tous les gisements de substances minérales dont il peut être extrait des métaux, des métalloïdes et leurs combinaisons, les gisements de combustibles
@@ -80,10 +81,13 @@ Entrée en vigueur
 01.04.1959
 
 13.10.2011
+23.01.2015
 
 07.11.2012
+21.03.2015
 
 Modifications :
 1. n.t. : 7 phr. 1, 8
 Création du RSG
 2. n.t. : 8
+3. n. : cons.
