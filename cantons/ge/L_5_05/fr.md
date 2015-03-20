@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2015-02-04"
-source: "https://www.lexfind.ch/tolv/171257/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/171258/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -863,10 +863,12 @@ chacune de ces constructions ou pour chacun de ces corps de bâtiments.
 7 Les constructions de peu d’importance ne sont pas prises en considération pour le calcul du rapport des surfaces.(7)
 
 8 La surface des constructions en sous-sol, exprimée en m2 de plancher brut, ne doit pas excéder la surface de plancher
+
 hors sol qui peut être autorisée en application de l’alinéa 1.(3)
 9 Dans tous les cas, la surface du sous-sol, y compris celle du sous-sol des constructions de peu d’importance, ne peut
-excéder le 20% de la surface de la parcelle.(3)
-
+excéder le 20% de la surface de la parcelle. Cette surface peut être portée à 22% lorsque la construction est conforme à un
+standard de haute performance énergétique, respectivement à 24% lorsque la construction est conforme à un standard de
+très haute performance énergétique, reconnue comme telle par le service compétent.(60)
 10 Le département peut, toutefois, admettre une surface de sous-sol non comprise dans le calcul du rapport des surfaces,
 tel que défini aux alinéas 8 et 9 du présent article, si la construction de garages au sous-sol permet de renoncer à
 l’édification de constructions de peu d’importance à destination de garages en surface.(3)
@@ -877,32 +879,20 @@ installations d’intérêt général dont l’emplacement est imposé par leur 
 Section 2 Gabarit de hauteur des constructions
 Art. 60 Gabarit
 1 Les constructions ne doivent en aucun cas dépasser un gabarit limité par un alignement et une ligne verticale de façade
-dont la hauteur est définie aux articles 61 et 62.
+dont la hauteur est définie à l’article 61.(60)
 2 Le même gabarit doit être appliqué à toutes les faces d’une construction, à l’exception des murs en attente.
-
 Art. 61 Dimensions du gabarit
-1 Les dimensions verticales des constructions sont fonction du nombre d’étages, selon les dispositions de l’article 62.
 
-2 Toutefois, à front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la
+1 (60)
+2 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la distance fixée
 
-distance fixée entre alignements augmentée de 1 m (H ≤ ½ D + 1).(54)
+entre alignements augmentée de 1 m (H ≤ ½ D + 1).(60)
 3 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l’article
 69 (H ≤ D + 1).(54)
 4 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 10 m au niveau supérieur de la dalle de couverture;
 restent toutefois réservées les dispositions des plans localisés de quartier et celles des articles 10 et 11 en ce qui concerne
 les constructions agricoles et les édifices d’utilité publique, notamment les églises, les salles de réunions et les cliniques.
-Art. 62 Nombre de niveaux habitables
-1 Pour les constructions isolées, le nombre des niveaux habitables, rez-de-chaussée et combles habitables compris, est
-limité à :
-
-a) 1 niveau lorsque la surface au sol de la construction est inférieure à 80 m2;
-
-b) 2 niveaux lorsque la surface au sol de la construction est au moins égale à 80 m2 ;
-c) 3 niveaux lorsque la surface au sol de la construction est supérieure à 180 m2.
-
-2 Dans le cas de l’alinéa 1, lettre b, la surface minimum peut, après consultation de la commission d’architecture, être
-ramenée à 70 m2 si cette réduction ne nuit pas à l’esthétique de la construction.
-
+Art. 62(60)
 Art. 63 Calcul du gabarit
 1 La hauteur de la ligne verticale du gabarit se mesure, pour chaque construction, à partir du niveau moyen du sol adjacent.
 2 Sur les voies en pente, la façade d’une construction d’une longueur supérieure à 25 m est divisée en sections de 25 m au
@@ -915,8 +905,6 @@ Des dérogations peuvent toutefois être accordées, sur préavis de la commissi
 justifient.
 2 Des dérogations peuvent également être accordées en vue de faciliter la pose d’installations de captage de l’énergie
 solaire.
-3 Lorsque les constructions sont couvertes par un toit à pentes, les combles formés par cette toiture ne peuvent être
-éclairés par des jours verticaux (lucarnes), sous réserve des dispositions de l’article 62.
 
 Art. 65 Saillies
 Le règlement d’application fixe les dimensions et la nature des saillies dont la construction peut être autorisée en dehors de la
@@ -964,8 +952,8 @@ lois en vigueur.
 
 Art. 71 Servitudes
 1 Lorsque les distances aux limites de propriétés et les distances entre constructions ne sont assurées que par un accord
-entre propriétaires voisins, sans modification des limites de leurs parcelles, cet accord doit faire l’objet d’une servitude
 
+entre propriétaires voisins, sans modification des limites de leurs parcelles, cet accord doit faire l’objet d’une servitude
 inscrite au registre foncier.
 2 L’autorisation de construire est subordonnée à la remise d’un extrait du registre foncier attestant que cette inscription a
 été opérée.
@@ -973,6 +961,7 @@ inscrite au registre foncier.
 
 Section 4 Vues droites
 Art. 72 Baies et vues droites
+
 Les pièces servant à l’habitation de jour ou de nuit, les cuisines et les locaux où l’on travaille en permanence doivent être
 pourvus de baies ouvrant directement sur l’extérieur et disposant d’un champ de vue libre dénommé vue droite.
 Art. 73 Calcul des vues droites
@@ -1051,6 +1040,7 @@ de l’agriculture; de même, sur préavis dudit département, la caducité d’
 cette ordonnance, pourra être constatée.(32)
 
 Chapitre IX Zones protégées
+
 Section 1 Vieille-Ville et secteur sud des anciennes fortifications
 Art. 83 Principe
 1 L’aménagement et le caractère architectural original des quartiers de la Vieille-Ville et du secteur sud des anciennes
@@ -1118,8 +1108,8 @@ ou photovoltaïques peuvent être autorisés en toiture.(53)
 
 protection en application de la loi sur la protection des monuments, de la nature et des sites.(53)
 4 Le département établit et publie sans tarder une liste indicative des ensembles visés à l’alinéa 1.(53)
-Art. 91 Dispositions applicables
 
+Art. 91 Dispositions applicables
 Sous réserve des dispositions spéciales de la présente section, les dispositions générales de la loi sont applicables aux
 immeubles visés à l’article 89.
 Art. 92 Reconstruction
@@ -1130,6 +1120,7 @@ reconstruits au sein des ensembles visés à l’article 89 doivent être mainte
 Dérogation
 
 2 Une dérogation quant au nombre de niveaux peut être accordée par le département si l’esthétique de l’ensemble le justifie.
+
 Art. 93(36) Préavis
 1 Les demandes d'autorisation, ainsi que les travaux de réfection de façades et de toitures concernant des immeubles visés
 à l'article 89 sont soumis, pour préavis, à la commission des monuments, de la nature et des sites.
@@ -1195,9 +1186,9 @@ voisines, ou pour d'autres motifs d'ordre esthétique.(45)
 
 Art. 100 Lucarnes
 1 Des lucarnes isolées ou groupées peuvent être établies sur cour au-dessus du gabarit défini par l’article 98, si elles ne
-
 nuisent pas à l’ordonnance générale des toitures et au caractère architectural du vieux Carouge.
 2 Dans les mêmes conditions, des lucarnes isolées peuvent être établies sur rue.
+
 Art. 101 Distances aux limites de propriétés
 1 Sous réserve des autres dispositions de la loi, la distance entre une construction et une limite de propriétés privées doit
 être au moins égale aux deux tiers de la hauteur du gabarit de la construction envisagée et en aucun cas inférieure à 4 m
@@ -1269,9 +1260,10 @@ Art. 108 Constructions spéciales
 1 Le règlement d’application détermine les conditions que doivent remplir les constructions à destination spéciale, celles qui
 présentent des inconvénients particuliers pour le voisinage et celles destinées à recevoir un grand nombre de personnes.
 2 L’article 121, alinéa 2, est réservé.(21)
-Art. 108A(1) Edification et exploitation de garages collectifs
 
+Art. 108A(1) Edification et exploitation de garages collectifs
 1 L’édification et l’exploitation de garages collectifs, en élévation ou en excavation, sont autorisées si une telle réalisation est
+
 conforme aux exigences du plan directeur des transports, et s’il n’en résulte pas d’inconvénients graves pour
 l’environnement, le voisinage ou la circulation. Elles doivent en outre ne pas nuire au bon fonctionnement des transports
 publics.
@@ -1282,6 +1274,7 @@ exigences précitées.
 
 immeuble d’habitation ou d’activités professionnelles, notamment s’il en résulte une amélioration sensible de l’environnement
 ou de la circulation.
+
 Art. 109(9) Accessibilité des constructions et installations(49)
 1 Les constructions et installations, de même que leurs abords, doivent être conçus et aménagés de manière à en
 permettre l’accès et l’utilisation par tous les usagers, y compris ceux qui éprouvent des difficultés à s’orienter, à se mouvoir
@@ -1354,8 +1347,8 @@ surface.
 
 reconnaissance de la haute performance énergétique selon l'article 59, alinéas 1 et 4.
 3 En cas d'isolation périphérique des constructions existantes, l'épaisseur de cette isolation n'est pas prise en compte, ni
-
 dans le calcul du gabarit, ni dans celui des distances aux limites de propriété ou entre constructions.
+
 Art. 115 Installations de chauffage
 1 Les installations de chauffage doivent être dimensionnées conformément à la nature et à la destination de la construction
 et munies d’une régulation adéquate, permettant notamment une adaptation automatique de la température du fluide à la
@@ -1365,6 +1358,7 @@ température extérieure, aux horaires naturels et aux horaires d’utilisation.
 
 ramonage et les contrôles spécifiques des émanations de fumées, afin de déterminer notamment si elles respectent les
 prescriptions de sécurité et de rendement thermique optimal.
+
 Art. 116(30) Dispositions spéciales
 Au surplus, les dispositions de la loi sur l’énergie, du 18 septembre 1986, sont réservées.
 [Art. 117, 118, 119](30)
@@ -1430,8 +1424,8 @@ dépendent par une porte ou par tout autre dispositif.
 
 Art. 127 Logements en sous-sol
 1 Il est interdit d’utiliser, pour l’habitation, des locaux dont le plancher est situé au-dessous du niveau général du sol adjacent.
-
 2 Ces logements doivent être supprimés sur demande du département.
+
 Art. 128 Stockage des résidus
 1 Tout immeuble destiné à l’habitation ou au travail doit être pourvu de locaux réservés à la remise de conteneurs. Ces
 
@@ -1440,6 +1434,7 @@ locaux doivent en principe être dimensionnés de manière à permettre un tri e
 conteneurs et du mode de conditionnement des résidus.
 3 Les locaux doivent être conçus de manière à permettre un maniement aisé des conteneurs. Ils doivent disposer d’un accès
 satisfaisant à la voie publique.
+
 4 Le règlement d’application fixe les normes relatives aux dimensions et à l’aménagement des locaux.
 
 Titre V Mesures administratives
@@ -1508,9 +1503,9 @@ conforme à la réalité.(43)
 collectif ou d’une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir
 en son nom, la personne morale, la société ou le propriétaire de l’entreprise individuelle répondant solidairement des
 amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas de prime
-
 abord quelles sont les personnes responsables.(43)
 5 La poursuite et la sanction administrative se prescrivent par 7 ans.(43)
+
 Art. 138 Procès-verbaux
 1 Les amendes sont infligées par le département sans préjudice de plus fortes peines en cas de crimes ou délits.
 
@@ -1518,6 +1513,7 @@ Art. 138 Procès-verbaux
 l’observation de la loi.
 
 Art. 139 Redevance
+
 1 Lorsqu’une construction ou une installation n’est pas conforme à l’autorisation donnée ou si, entreprise sans autorisation,
 
 elle n’est pas conforme aux prescriptions légales, le Conseil d’Etat peut la laisser subsister, à titre précaire, si elle ne nuit pas
@@ -2067,3 +2063,9 @@ n.t. : 3A/2, 4/1
 05.12.2014
 
 07.02.2015
+
+60. n.t. : 59/9, 60/1, 61/2; a. : 61/1, 62, 64/3
+
+23.01.2015
+
+21.03.2015
