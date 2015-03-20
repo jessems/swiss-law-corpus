@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/173203/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/173205/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31217"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ construire et acquérir des logements d'utilité publique et pour financer toute
 5 L'attribution des ressources financières du Fonds est décidée par le département après consultation d'une commission d'attribution composée d'un représentant de l'office cantonal
 du logement et de la planification foncière(42), qui la préside, d'un représentant d'une fondation immobilière de droit public, d'un représentant de la Fondation pour la promotion du
 logement bon marché et de l'habitat coopératif, d'un représentant des associations professionnelles représentatives de l'immobilier et de la construction, d'un représentant des milieux
-de défense des locataires et d'un représentant désigné par l'association des communes genevoises. La composition de la commission d'attribution fait l'objet d'un arrêté du
+de défense des locataires et d'un représentant désigné par l'Association des communes genevoises. La composition de la commission d'attribution fait l'objet d'un arrêté du
 département.
 6 Les ressources financières du Fonds sont affectées à concurrence de 70% au moins à l'acquisition de terrains constructibles et la réalisation de logements d'utilité publique neufs.
 7 Le solde des ressources financières du Fonds peut être affecté à l'acquisition d'immeubles de logements existants.
@@ -207,8 +207,8 @@ présent article.(31)
 Art. 14B(28) Fortune
 1 La fortune des fondations immobilières est constituée par des dotations de l’Etat ou des communes. (35)
 2 La dotation peut consister dans l’octroi de crédits ou dans la donation d’immeubles.
-3 Les biens immobiliers propriété des fondations immobilières ne peuvent être cédés que conformément à l’article 80A de la constitution de la République et canton de Genève, du 24
-mai 1847.
+3 Les biens immobiliers propriété des fondations immobilières ne peuvent être cédés que conformément à l’article 98 de la constitution de la République et canton de Genève, du 14
+octobre 2012.(43)
 Art. 14C(28) Ressources
 Les ressources des fondations immobilières sont constituées notamment par :
 a) le produit de l’exploitation de leurs immeubles ou de ceux qui leur sont confiés;
@@ -825,6 +825,7 @@ n.t. : 30/3, 31/4, 31B/2, 31C/1a
 40. n.t. : 35/2, 44/5, 46/1
 41. n.t. : 35/2
 42. n.t. : rectification selon 7C/1, B 2 05 (2A/5, 14D/1c, 14F/1b, 31C/1f, 39D/2)
+43. n.t. : 14B/3
 
 30.08.2001 27.10.2001
 
@@ -844,3 +845,4 @@ n.t. : 30/3, 31/4, 31B/2, 31C/1a
 28.11.2010 01.01.2011
 11.10.2012 01.01.2013
 15.05.2014 15.05.2014
+23.01.2015 21.03.2015
