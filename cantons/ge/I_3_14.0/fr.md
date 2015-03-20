@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "I 3 14.0"
-title: "Loi autorisant le Conseil d'Etat à adhérer à la convention intercantonale sur la surveillance, l'autorisation et la répartition du bénéfice de loteries et paris exploités sur le plan intercantonal ou sur l'ensemble de la Suisse"
+title: "Loi autorisant le Conseil d’Etat à adhérer à la convention intercantonale sur la surveillance, l'autorisation et la répartition du bénéfice de loteries et paris exploités sur le plan intercantonal ou sur l'ensemble de la Suisse"
 lang: "fr"
-version: "2006-02-07"
-source: "https://www.lexfind.ch/tolv/178586/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/178587/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31719"
 format: "pdf"
 ---
 
-Loi autorisant le Conseil d'Etat à adhérer à la
+Loi autorisant le Conseil d’Etat à adhérer à la
 convention intercantonale sur la surveillance,
 l'autorisation et la répartition du bénéfice de
 loteries et paris exploités sur le plan
@@ -26,7 +26,7 @@ Le GRAND CONSEIL de la République et canton de Genève,
 vu les articles 15, 16 et 34 de la loi fédérale sur les loteries et les paris professionnels, du 8 juin 1923;
 vu la convention intercantonale du 7 janvier 2005 sur la surveillance, l'autorisation et la répartition du bénéfice de loteries et des paris exploités sur le plan intercantonal ou sur
 l'ensemble de la Suisse;
-vu les articles 78 et 99 de la constitution de la République et canton de Genève, du 24 mai 1847,
+vu l’article 93 de la constitution de la République et canton de Genève, du 14 octobre 2012, (1)
 décrète ce qui suit :
 Art. 1 Adhésion
 Le Conseil d'Etat est autorisé à adhérer, au nom de la République et canton de Genève, à la convention intercantonale sur la surveillance, l'autorisation et la répartition du bénéfice des
@@ -45,8 +45,6 @@ I 3 14.0
 L autorisant le Conseil d’Etat à adhérer à la convention intercantonale sur la surveillance, l'autorisation et la
 répartition du bénéfice de loteries et paris exploités sur le plan intercantonal ou sur l'ensemble de la Suisse
 
-Modification : néant
-
 Date
 d'adoption
 
@@ -54,3 +52,8 @@ Entrée en
 vigueur
 
 02.12.2005 07.02.2006
+
+Modification :
+1. n.t. : 3°cons.
+
+23.01.2015 21.03.2015
