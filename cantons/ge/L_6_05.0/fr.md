@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.0"
 title: "Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur les marchés publics"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/173478/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/173480/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31241"
 format: "pdf"
 ---
@@ -20,23 +20,28 @@ du 12 juin 1997
 (Entrée en vigueur : 9 août 1997)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l’article 99 de la constitution de la République et canton de Genève, du 24 mai 1847,
+vu l’article 93 de la constitution de la République et canton de Genève, du 14 octobre 2012, (4)
 décrète ce qui suit :
 Art. 1 Adhésion
 1 Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, à l’accord intercantonal sur les marchés publics (ci-après : l’accord intercantonal), adopté le
 25 novembre 1994 par la Conférence suisse des directeurs cantonaux des travaux publics, de l’aménagement du territoire et de la protection de l’environnement et par la Conférence
 des chefs des départements cantonaux de l’économie publique, et approuvé par le Conseil fédéral le 14 mars 1996. Le texte de l’accord est annexé à la présente loi.
 2 Il est également autorisé à adhérer à l'accord intercantonal du 15 mars 2001 modifiant l'accord intercantonal sur les marchés publics, du 25 novembre 1994. (1)
-Art. 2 (1) Sanctions administratives
-1 En cas de violation des dispositions en matière de marchés publics, l’adjudicateur peut infliger les sanctions suivantes :
+Art. 2 (5) Sanctions et mesures administratives
+1 En cas de violation du droit des marchés publics, pendant la procédure d’adjudication ou l’exécution du contrat, l’adjudicateur peut infliger les sanctions suivantes :
 a) l’exclusion de la procédure;
 b) la révocation de l’adjudication;
-c) le prononcé d’une amende administrative jusqu’à 60 000 F;
-d) l’exclusion pendant une période n’excédant pas 5 ans de la participation à tous ses marchés.
-2 Les sanctions visées à l'alinéa 1 sont infligées en tenant compte de la gravité de l’infraction ainsi que des circonstances dans lesquelles elle a été commise. Elles peuvent être
+c) une amende administrative pouvant aller jusqu’à 10% du prix total du marché.
+2 En cas de violation des dispositions relatives à la protection des travailleurs, aux conditions de travail et à l’égalité de traitement entre femmes et hommes, l’office cantonal de
+l’inspection et des relations du travail peut en outre prononcer à l’encontre des entreprises en infraction les sanctions prévues par la loi sur l’inspection et les relations du travail, du 12
+mars 2004.
+3 Sur préavis de la commission instituée par l’article 5, alinéa 2, le Conseil d’Etat peut exclure un prestataire de tous les marchés publics pour 5 ans au plus, si ce dernier a commis des
+violations répétées du droit des marchés publics ou d’autres infractions graves dans le cadre de son activité professionnelle.
+4 Pour les marchés de construction, si une entreprise participant à l’exécution du marché refuse de collaborer avec l’adjudicateur ou avec les organes de contrôle visés à l’article 5,
+alinéa 3, respectivement les commissions paritaires chargées du contrôle par délégation, elle peut se voir refuser l’accès au chantier. Il en va de même si l’entreprise ne peut prouver
+qu’elle respecte ses obligations relatives à la protection des travailleurs et aux conditions de travail.
+5 Les sanctions sont infligées en tenant compte de la gravité de l’infraction ainsi que des circonstances dans lesquelles elle a été commise. Les sanctions et les mesures peuvent être
 cumulées.
-3 Les sanctions visées à l'alinéa 1, lettres a, b et d, peuvent également être infligées au prestataire qui aurait commis des infractions graves dans le cadre de son activité
-professionnelle. Dans ce cas, le prononcé de la sanction doit être préavisé favorablement par la commission consultative concernée instituée par l’article 5.
 Art. 3 Recours contre les décisions de l'adjudicateur (1)
 1 La chambre administrative de la Cour de justice (3) est l’autorité judiciaire compétente au sens de l’article 15 de l’accord intercantonal pour statuer sur recours contre les décisions de
 l’adjudicateur.
@@ -45,17 +50,24 @@ l’adjudicateur.
 relation avec les procédures de soumission et de recours. Le cas échéant, la chambre administrative de la Cour de justice (3) donne un délai au recourant permettant à celui-ci de
 quantifier et de motiver sa prétention. (2)
 4 Sauf disposition contraire contenue dans l’accord intercantonal, la procédure est réglée par la loi sur la procédure administrative.
-Art. 3A (1) Recours contre les sanctions
-Les recours à la chambre administrative de la Cour de justice (3) contre les sanctions prévues à l'article 2, alinéa 1, lettres c et d, sont régis par la loi sur la procédure administrative, du
-12 septembre 1985, notamment en ce qui concerne l'effet suspensif et le délai de recours.
+Art. 3A (5) Recours contre les sanctions
+Les recours à la chambre administrative de la Cour de justice contre les sanctions prévues à l’article 2, alinéas 1, lettre c, 2 et 3, sont régis par la loi sur la procédure administrative, du
+12 septembre 1985, notamment en ce qui concerne l’effet suspensif et le délai de recours.
 Art. 4 (1) Dispositions d’exécution
 Le Conseil d'Etat édicte les dispositions d'exécution de l'accord intercantonal.
-Art. 5 Commissions
-1 Le Conseil d’Etat nomme les commissions chargées de la vérification du respect des dispositions en matière de marchés publics, conformément à l’article 19 de l’accord
-intercantonal.
-2 Pour les marchés de construction, la commission est composée de représentants de l’Etat, des associations d’entrepreneurs et des syndicats de travailleurs.
-3 L’office cantonal de l’inspection et des relations du travail est chargé de contrôler que les soumissionnaires ont pris l’engagement de respecter les conditions de travail en vigueur à
-Genève. Ils sont tenus de mettre à sa disposition tous les documents nécessaires à ce contrôle.
+Art. 5 (5) Vérification
+Dispositions sur la passation des marchés
+
+1 La vérification du respect des dispositions en matière de marchés publics par les pouvoirs adjudicateurs incombe à leurs autorités de surveillance et aux organes instaurés par la loi
+sur la surveillance de l’Etat, du 13 mars 2014.
+2 Le Conseil d’Etat nomme une commission consultative chargée de traiter des thématiques liées à l’application de l’accord intercantonal.
+Conditions de travail et de salaire
+
+3 La vérification du respect des dispositions relatives à la protection des travailleurs, aux conditions de travail et à l’égalité de traitement entre femmes et hommes incombe aux organes
+instaurés par la loi sur l’inspection et les relations du travail, du 12 mars 2004, respectivement aux commissions paritaires chargées du contrôle par délégation. Les soumissionnaires et
+entreprises participant à l’exécution du marché sont tenus de collaborer; ils doivent notamment mettre à la disposition desdits organes tous les documents nécessaires au contrôle.
+4 En cas de violations importantes, la coordination des actions à entreprendre est assurée par la commission pour la surveillance des marchés publics, instituée par l’article 16 de la loi
+sur le service de l’emploi et la location de services, du 18 septembre 1992.
 Art. 6 Clause abrogatoire
 La loi sur les soumissions et adjudications publiques des travaux de l’Etat, du 2 novembre 1892, est abrogée.
 Art. 7 (1) Entrées en vigueur des accords intercantonaux
@@ -82,12 +94,15 @@ Entrée en vigueur
 30.11.2006
 18.09.2008
 01.01.2011
+23.01.2015
 
 01.01.2008
 01.01.2009
 01.01.2011
+21.03.2015
 
 Modifications :
 1. n. : 1/2, 3A; n.t. : 2, 3 (note), 4, 7; a. : 3/2
 2. n.t. : 3/3
 3. n.t. : rectification selon 7C/1, B 2 05 (3/1, 3/3, 3A)
+4. n.t. : cons.
