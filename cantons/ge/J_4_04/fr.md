@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04"
 title: "Loi sur l’insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2014-09-06"
-source: "https://www.lexfind.ch/tolv/179026/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/179028/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31759"
 format: "pdf"
 ---
@@ -19,10 +19,10 @@ du 22 mars 2007
 (Entrée en vigueur : 19 juin 2007)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu les articles 12 et 115 de la constitution fédérale, du 18 avril 1999;
+vu les articles 12 et 115 de la Constitution fédérale, du 18 avril 1999;
 vu la loi fédérale sur la compétence en matière d'assistance des personnes dans le besoin (loi fédérale en matière d’assistance), du 24 juin 1977;
 vu la loi fédérale sur l'assistance des Suisses de l'étranger, du 21 mars 1973;
-vu les articles 168 à 170B de la constitution de la République et canton de Genève, du 24 mai 1847,
+vu les articles 39, 149 et 212 à 215 de la constitution de la République et canton de Genève, du 14 octobre 2012, (10)
 décrète ce qui suit :
 
 Titre I Dispositions générales
@@ -92,6 +92,7 @@ b) de l'obligation d'entretien des père et mère prévue par les articles 276 e
 3 En cas de désaccord ou lorsque le débiteur refuse de s'acquitter de sa contribution, l'Hospice général est habilité à saisir les tribunaux. (3)
 4 Le département des finances est autorisé à communiquer au personnel de l'Hospice général chargé de l'application de la présente disposition les renseignements nécessaires pour
 évaluer les ressources des personnes visées par l'alinéa 2, soit en particulier leur revenu net retenu pour déterminer le taux d’imposition, ainsi que leur fortune nette avant déductions
+
 sociales, selon la législation genevoise sur l’imposition des personnes physiques.(3)
 
 Section 2 Bénéficiaires
@@ -180,8 +181,8 @@ ne dépasse pas les limites fixées par règlement du Conseil d'Etat.
 2 Font partie des besoins de base :
 a) le forfait pour l'entretien fixé par règlement du Conseil d'Etat;
 b) le loyer ainsi que les charges ou, si le demandeur est propriétaire de sa demeure permanente, les intérêts hypothécaires, dans les limites fixées par règlement du Conseil
-d'Etat;
 
+d'Etat;
 c) la prime d'assurance-maladie obligatoire des soins, mais au maximum le montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l'intérieur,
 sous réserve des exceptions temporaires prévues par règlement du Conseil d'Etat pour les nouvelles personnes présentant une demande d'aide sociale et dont la prime
 d'assurance-maladie obligatoire dépasse la prime moyenne cantonale;
@@ -266,8 +267,8 @@ Les prestations d'aide financière prévues par la présente loi doivent faire l
 Art. 32 Collaboration du demandeur
 1 Le demandeur ou son représentant légal doit fournir gratuitement tous les renseignements nécessaires pour établir son droit et fixer le montant des prestations d'aide financière.
 2 Il doit autoriser l'Hospice général à prendre des informations à son sujet qui sont nécessaires pour déterminer son droit. En particulier, il doit lever le secret bancaire et fiscal à la
-demande de l'Hospice général.
 
+demande de l'Hospice général.
 3 Il doit se soumettre à une enquête de l’Hospice général lorsque celui-ci le demande.
 4 Ces obligations valent pour tous les membres du groupe familial.
 Art. 33 Information obligatoire en cas de modification des circonstances
@@ -351,8 +352,8 @@ Art. 42 Remise
 Chapitre III(6) Insertion professionnelle
 Art. 42A(6) Principe
 1 Toute personne majeure bénéficiant de prestations d'aide financière met tout en œuvre pour retrouver un emploi.
-2 A cette fin, elle peut bénéficier des mesures d'insertion professionnelle mises en place par l'Etat dans le cadre des dispositifs prévus par la présente loi ainsi que de l'allocation de
 
+2 A cette fin, elle peut bénéficier des mesures d'insertion professionnelle mises en place par l'Etat dans le cadre des dispositifs prévus par la présente loi ainsi que de l'allocation de
 retour en emploi et du programme d'emplois de solidarité sur le marché complémentaire prévus par la loi en matière de chômage, du 11 novembre 1983.
 3 Dans la mise en place des mesures d'insertion professionnelle, l'Etat veille à éviter toute concurrence tant avec les entreprises commerciales genevoises, en particulier celles régies
 par des conventions collectives de travail, qu'au sein du secteur public ou subventionné.
@@ -436,6 +437,7 @@ Art. 46 Information
 Les organes d'application veillent à ce que les personnes concernées disposent de l'information sur l'obtention et la nature de ces prestations d'aide.
 Art. 47 Décisions et voies de droit
 Les décisions rendues en application des dispositions du présent chapitre sont écrites et motivées. Elles indiquent les voies de droit, sont notifiées sans délai et remises en mains
+
 propres du destinataire.
 
 Titre III Procédure, voies de droit, dispositions pénales
@@ -527,8 +529,8 @@ du bénéficiaire ou en cas d'aliénation de l'immeuble. (6)
 Hypothèques légales
 
 11 Les hypothèques légales constituées en application des articles 8 et 25 de l'ancienne loi sont maintenues et garantissent la créance de l'Hospice général pour les prestations
-accordées sur la base de ladite loi. (6)
 
+accordées sur la base de ladite loi. (6)
 Principe et calcul des prestations d’aide financière
 
 12 Dans le règlement d’application, le Conseil d’Etat aligne les montants maximaux prévus sur ceux figurant, au moment de l’adoption de la présente loi, dans l’ancienne loi, ou son
@@ -566,6 +568,7 @@ a. : 19
 7. n.t. : 3/2
 8. n.t. : rectification selon 7C/1, B 2 05 (3/1, 45/3)
 9. n. : (d. : 23/4 >> 23/5) 23/4; n.t. : 22, 23/1
+10. n.t. : 4°cons.
 
 26.06.2008
 11.11.2008
@@ -580,6 +583,12 @@ a. : 19
 01.01.2011 01.01.2011
 11.02.2011 01.02.2012
 
-11.02.2011 01.11.2012
-15.05.2014 15.05.2014
-05.06.2014 06.09.2014
+11.02.2011
+15.05.2014
+05.06.2014
+23.01.2015
+
+01.11.2012
+15.05.2014
+06.09.2014
+21.03.2015
