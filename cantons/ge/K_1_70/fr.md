@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70"
 title: "Loi d’application de la loi fédérale sur la protection de l’environnement"
 lang: "fr"
-version: "2012-11-07"
-source: "https://www.lexfind.ch/tolv/173034/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/173035/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31197"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 2 octobre 1997
 
 Le GRAND CONSEIL de la République et canton de Genève
 vu la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et ses ordonnances d’exécution;
-vu l’article 160B de la constitution de la République et canton de Genève, du 24 mai 1847,
+vu l’article 157 de la constitution de la République et canton de Genève, du 14 octobre 2012, (11)
 décrète ce qui suit :
 
 Chapitre I Dispositions générales
@@ -248,11 +248,13 @@ vigueur
 31.08.2010
 01.01.2011
 13.10.2011
+23.01.2015
 
 01.01.2011
 31.08.2010
 01.01.2011
 07.11.2012
+21.03.2015
 
 Modifications :
 1. n.t. : 17/3
@@ -268,3 +270,4 @@ n.t. : 6/3, 6/4, chap. VI, chap. VII, 16
 8. n.t. : rectification selon 7C/1, B 2 05 (7/3)
 9. n.t. : rectification selon 7C/1, B 2 05 (25)
 10. n. : 18/2, 18/3
+11. n.t. : 2°cons.
