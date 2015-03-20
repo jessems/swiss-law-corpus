@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30"
 title: "Loi sur l’énergie"
 lang: "fr"
-version: "2015-02-04"
-source: "https://www.lexfind.ch/tolv/177552/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/177554/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31615"
 format: "pdf"
 ---
@@ -24,7 +24,8 @@ décrète ce qui suit :
 Chapitre I Dispositions générales
 Art. 1 (4) Buts
 1 La présente loi a pour but de favoriser un approvisionnement énergétique suffisant, sûr, économique, diversifié et respectueux de l’environnement.
-2 Elle détermine les mesures visant notamment à l’utilisation rationnelle et économe de l’énergie et au développement prioritaire de l’exploitation des sources d’énergies renouvelables.
+2 Elle détermine les mesures visant notamment à l’utilisation rationnelle et économe de l’énergie et au développement prioritaire de l’exploitation des sources d’énergies renouvelables
+et indigènes. (13)
 Art. 2 Champ d’application
 La loi s’applique à la production, à l’approvisionnement, au stockage, au transport, à la transformation, à la distribution et à l’utilisation d’énergie, ainsi qu’à la planification énergétique.
 Art. 3 Collaboration des milieux intéressés
@@ -38,10 +39,10 @@ Art. 4 Rapport avec le droit fédéral et cantonal
 2 La présente loi s’applique sans préjudice des dispositions sur l’énergie figurant dans d’autres textes légaux et réglementaires cantonaux. (7)
 3 Dans l’ensemble de leurs activités, le canton et les communes se préoccupent de la nécessité d’économiser l’énergie et d’assurer un approvisionnement énergétique diversifié et
 respectueux de l’environnement.
-Art. 5 Recherche
+Art. 5 (13) Recherche
 En collaboration avec les établissements et fondations de droit public, notamment avec les Services industriels et les établissements d’enseignement, ainsi qu’avec les entreprises du
-secteur privé, le canton peut participer à la recherche et au développement des énergies renouvelables. Il peut aussi faciliter l’exploitation de ces énergies ou prendre part à toute
-recherche permettant d’améliorer des procédés de production, d’utilisation et d’économies de diverses énergies.
+secteur privé, le canton peut participer à la recherche et au développement prioritaire des énergies renouvelables et indigènes. Il peut aussi faciliter l’exploitation de ces énergies ou
+prendre part à toute recherche permettant d’améliorer des procédés de production, d’utilisation et d’économies de diverses énergies.
 Art. 6 (10) Définitions
 Energies renouvelables
 
@@ -120,7 +121,6 @@ installations.
 Contrat à la performance
 
 17 On entend par contrat à la performance un contrat rémunéré en tout ou partie en fonction de l'atteinte d'objectifs de performance énergétique.
-
 Ecologie industrielle
 
 18 Par écologie industrielle, on entend la prise en compte de synergies possibles entre activités économiques en termes de flux énergétiques et de matières en vue de minimiser leur
@@ -187,9 +187,9 @@ c) d'aération;
 d) d'éclairage;
 e) de chauffage et de climatisation;
 f) d'indice de dépense d'énergie.
-2 Lors de la construction ou de la rénovation de bâtiments ou d'installations, l'autorité compétente peut prescrire au cas par cas la prise de dispositions constructives et techniques pour
-permettre l'intégration future d’installations techniques contribuant à une plus grande efficacité énergétique ou recourant aux énergies renouvelables. Tel est notamment le cas
-s'agissant d'un système de distribution de chaleur pour le chauffage à basse température ou de dispositifs permettant un raccordement ultérieur à une conduite à distance.
+2 Lors de la construction ou de la rénovation de bâtiments ou d’installations, l’autorité compétente peut prescrire au cas par cas la prise de dispositions constructives et techniques pour
+permettre l’intégration future d’installations techniques contribuant à une plus grande efficacité énergétique ou recourant aux énergies renouvelables et indigènes. Tel est notamment le
+cas s’agissant d’un système de distribution de chaleur pour le chauffage à basse température ou de dispositifs permettant un raccordement ultérieur à une conduite à distance.(13)
 3 L’autorité compétente peut contrôler la consommation d'énergie de tout bâtiment ou installation. En cas de dépassement des prescriptions applicables au cas d'espèce dans les
 domaines régis par l'alinéa 1, elle peut ordonner au propriétaire de réaliser, à ses frais, un audit énergétique et des mesures raisonnables, au sens de l'article 12 de la présente loi,
 d'optimisation de la gestion énergétique du bâtiment ou de l'installation concernés. S'il n'y a pas de dépassement des prescriptions applicables, les frais de contrôle ne peuvent pas être
@@ -212,7 +212,6 @@ Bâtiments neufs
 
 1 Les prescriptions minimales fixées par le règlement dans les domaines régis par l'article 14, alinéa 1, de la présente loi sont respectées lors de la construction, de l'équipement et de
 l'exploitation d'un nouveau bâtiment ou de l'extension d'un bâtiment existant. Ils respectent des standards de haute performance énergétique.
-
 2 Tout nouveau bâtiment ou toute extension d'un bâtiment existant sont en principe équipés de capteurs solaires thermiques, lesquels couvrent au minimum 30% des besoins de
 chaleur admissibles pour l'eau chaude sanitaire. Le règlement prévoit des exceptions, notamment lorsque ces besoins sont couverts par d'autres énergies renouvelables, ou en cas de
 toiture mal orientée, de locaux inoccupés pendant l'été ou de faible besoin en eau chaude sanitaire en raison notamment de l'affectation de l'immeuble.
@@ -244,10 +243,10 @@ commerciaux, du 9 mai 1990 :
 12 Pour les loyers correspondant, avant travaux, aux besoins prépondérants de la population, le loyer après travaux n'excédera pas le montant maximum de la fourchette des loyers
 correspondant aux besoins prépondérants de la population, majoré :
 a) d'un montant correspondant à la baisse prévisible des charges énergétiques du locataire, auquel peut être rajouté, si nécessaire :
-b) un montant correspondant à la contribution énergétique du locataire, qui ne pourra pas dépasser 10 F par pièce, par mois.
+b) un montant correspondant à la contribution énergétique du locataire, qui ne pourra pas dépasser 10 francs par pièce, par mois.
 13 Pour les loyers situés, avant travaux, au-delà des besoins prépondérants de la population, la hausse mentionnée ci-dessus n'excédera pas la baisse prévisible des charges
-énergétiques du locataire, à laquelle peut être rajouté, si nécessaire, un montant correspondant à la contribution énergétique du locataire qui ne pourra pas dépasser 10 F par pièce, par
-mois.
+énergétiques du locataire, à laquelle peut être rajouté, si nécessaire, un montant correspondant à la contribution énergétique du locataire qui ne pourra pas dépasser 10 francs par
+pièce, par mois.
 14 Le Conseil d’Etat détermine une fois l’an le prix moyen du kilojoule, par agent énergétique, utile à la détermination du montant de la baisse prévisible des charges énergétiques dont
 la méthode de calcul est précisée par voie réglementaire.
 Art. 15A(10) Bonus conjoncturel à l'énergie
@@ -314,6 +313,7 @@ a) une évaluation de la consommation et de l'utilisation de l'énergie électri
 b) d'éviter pour les bâtiments existants que le non-assujettissement au décompte conduise à une augmentation à cette fin de la consommation d'électricité;
 c) de fixer des objectifs pour les bâtiments à construire.
 8 Chaque fois que cela est possible, les autorités compétentes fixent, par voie législative ou réglementaire, pour les divers types de bâtiments, neufs ou déjà construits, les indices de
+
 dépense d'électricité, ainsi que leur modalité d'application, notamment en ce qui concerne les communs d'immeuble.
 Certificats énergétiques
 
@@ -344,8 +344,8 @@ maintenues de manière à satisfaire à un standard de haute performance énerg�
 règlement pour les bâtiments d'importance. Le calcul de la rentabilité intègre le coût externe de l'énergie.
 3 Les bâtiments existants desdites entités font l'objet d'une certification énergétique dans les conditions définies par le règlement. L'affichage du certificat énergétique mesuré est exigé
 à l'entrée des bâtiments desdites entités. Les données ayant permis d'établir le certificat énergétique desdits bâtiments sont communiquées à quiconque en fait la demande.
-4 Les éclairages et illuminations publics sont conçus, réalisés et exploités de manière à garantir une utilisation économe et rationnelle de l’énergie ainsi qu'à privilégier l'utilisation
-d'énergies renouvelables.
+4 Les éclairages et illuminations publics sont conçus, réalisés et exploités de manière à garantir une utilisation économe et rationnelle de l’énergie ainsi qu’à privilégier l’utilisation
+d’énergies renouvelables et indigènes.(13)
 5 Le Conseil d'Etat peut prescrire aux collectivités publiques, établissements et fondations de droit public et leurs caisses de pension ainsi qu'aux organismes subventionnés
 notamment :
 a) des catégories minimales de classe d'efficacité énergétique pour les bâtiments en exploitation;
@@ -362,9 +362,9 @@ Art. 18 Informations et conseils
 En collaboration avec les établissements de droit public, notamment avec les Services industriels et les établissements d’enseignement, ainsi qu’avec les entreprises du secteur privé,
 le canton et les communes mettent à la disposition de la population les informations utiles et conseils se rapportant à l’énergie et à son utilisation rationnelle et économe, afin de
 sensibiliser les consommateurs sur la nécessité d’économiser l’énergie.
-Art. 19 Encouragement aux économies et à la diversification
+Art. 19(13) Encouragement aux économies et à la diversification
 Le canton et les communes encouragent une consommation d’énergie économe, rationnelle et respectueuse de l’environnement. Ils favorisent la diversification énergétique, la
-recherche, l’essai et l’application d’énergies renouvelables.
+recherche, l’essai et l’application d’énergies renouvelables et indigènes.
 Art. 20 Participation financière de l’Etat
 1 En collaboration avec les communes, le canton peut favoriser, par des subventions, des dégrèvements fiscaux ou des prêts, l'utilisation rationnelle de l'énergie et l'utilisation d'énergie
 renouvelable.(10)
@@ -401,9 +401,9 @@ b) elle satisfait pour l’usager au principe de la proportionnalité.
 par le Conseil d'Etat.(10)
 4 Il n'y a pas d'obligation de raccordement à un réseau d'énergie utilisant une énergie non renouvelable, s'il existe une alternative recourant à une source renouvelable. (10)
 Art. 22A(7) Chauffage d’endroits ouverts
+
 1 Les installations de chauffage d’endroits ouverts tels que terrasses, rampes, passages et autres emplacements analogues, ainsi que les piscines et rideaux d’air chaud à l’entrée des
 immeubles, ne sont autorisées que si ce chauffage se fait exclusivement à l’aide d’énergies renouvelables ou de rejets de chaleur.
-
 2 L’autorité compétente peut accorder des dérogations si le requérant justifie d’un besoin impératif, d’un intérêt public ou de mesures visant à la conservation de l’énergie.
 Art. 22B(10) Climatisation
 Autorisation
@@ -495,13 +495,12 @@ Le propriétaire a l’obligation d’informer au préalable et par écrit les l
 individuelle d’énergie de chauffage et d’eau chaude sanitaire.
 
 Chapitre IV Sanctions administratives et voies de recours
-
 Art. 23 Sanctions administratives
-1 Est passible d’une amende administrative de 100 F à 60 000 F tout contrevenant :
+1 Est passible d’une amende administrative de 100 francs à 60 000 francs tout contrevenant :
 a) à la présente loi;
 b) aux règlements et arrêtés en vertu de la présente loi.
 2 Il est tenu compte, dans la fixation du montant de l’amende, du degré de gravité de l’infraction.
-3 Le montant maximum de l’amende est de 20 000 F lorsqu’une installation ou tout autre ouvrage a été entrepris sans autorisation, mais que les travaux sont conformes aux
+3 Le montant maximum de l’amende est de 20 000 francs lorsqu’une installation ou tout autre ouvrage a été entrepris sans autorisation, mais que les travaux sont conformes aux
 prescriptions légales.
 4 L’autorité compétente peut faire modifier les installations non conformes à la présente loi. La loi sur les constructions et les installations diverses est réservée.
 5 Les frais occasionnés par ces modifications incombent au contrevenant.
@@ -567,9 +566,11 @@ Entrée en vigueur
 
 31.08.2010
 24.01.2014
+23.01.2015
 
 31.08.2010
 04.02.2015
+21.03.2015
 
 Modifications :
 1. n.t. : 27 (concrétisation partielle de l’IN 5)
@@ -589,3 +590,4 @@ n.t. : 6, 11, 13, 14, 15, 15A, 15B, 15C, 16, 20/1, 21, 22 (note), 22/1, 22B, 22E
 a. : 6A/3, 6A/4, 22I/2
 11. n.t. : rectification selon 7C/1, B 2 05 (9)
 12. n.t. : 6A/2
+13. n.t. : 1/2, 5, 14/2, 16/4, 19
