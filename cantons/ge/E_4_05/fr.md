@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 05"
 title: "Loi pénale genevoise"
 lang: "fr"
-version: "2011-06-16"
-source: "https://www.lexfind.ch/tolv/174354/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/174355/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31323"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ Art. 1A (2)
 Art. 2 Conditions de lieu
 La présente loi s'applique également aux infractions commises dans un autre canton suisse ou à l'étranger contre :
 a) la République et canton de Genève;
-b) les droits et les devoirs fixés par la constitution de la République et canton de Genève, du 24 mai 1847;
+b) les droits et les devoirs fixés par la constitution de la République et canton de Genève, du 14 octobre 2012; (4)
 c) l'ordre public genevois.
 
 Titre II Dispositions spéciales
@@ -104,12 +104,15 @@ Entrée en vigueur
 30.11.2007
 26.09.2010
 14.04.2011
+23.01.2015
 
 29.01.2008
 01.01.2011
 16.06.2011
+21.03.2015
 
 Modifications :
 1. n. : 1A, 11A
 2. a. : 1A
 3. n. : 1/2, 11B
+4. n.t. : 2/b
