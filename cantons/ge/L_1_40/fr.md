@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/173517/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/173518/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31245"
 format: "pdf"
 ---
@@ -28,16 +28,19 @@ Chapitre I(15) Plans localisés de quartier
 Art. 1 (20) Développement normal
 1 En vue d’assurer le développement normal des voies de communication et l’aménagement des quartiers ou localités dans les zones ordinaires, le Conseil d’Etat peut, au fur et à
 mesure des besoins, adopter, modifier ou abroger des plans localisés de quartier.
-Elaboration du projet de plan localisé de quartier par le département de l’aménagement, du logement et de l’énergie (43)
+Elaboration du projet de plan localisé de quartier par le département de l’aménagement, du logement et de l’énergie
 
-2 A cet effet, un projet de plan localisé de quartier est élaboré par le département de l’aménagement, du logement et de l’énergie (43) (ci-après : département) de sa propre initiative ou
-sur demande du Conseil d’Etat ou d’une commune; il est mis au point par le département, en collaboration avec la commune et la commission d’urbanisme, sur la base d’un avantprojet étudié par le département, la commune ou des particuliers.
+2 A cet effet, un projet de plan localisé de quartier est élaboré par le département de l’aménagement, du logement et de l’énergie (ci-après : département) de sa propre initiative ou sur
+demande du Conseil d’Etat ou d’une commune; il est mis au point par le département, en collaboration avec la commune, et la commission d’urbanisme et les particuliers intéressés à
+développer le périmètre, sur la base d’un avant-projet étudié par le département, la commune ou des particuliers intéressés à développer le périmètre dans le cadre d’un processus de
+concertation avec ces derniers, les habitants, propriétaires et voisins du quartier ainsi que les associations et la commune concernées.(44)
 Elaboration du projet de plan localisé de quartier par la commune
 
 3 Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou l’abrogation d’un plan localisé de quartier concernant leur territoire. A cet
-effet, le Conseil administratif, le maire, élabore, en liaison avec le département et la commission d’urbanisme, un projet de plan localisé de quartier. Sur préavis du Conseil municipal
-exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la
-procédure prévue à l’article 5.
+effet, le Conseil administratif, le maire, élabore, en liaison avec le département et la commission d’urbanisme, un projet de plan localisé de quartier, dans le cadre d'un processus de
+concertation avec les particuliers intéressés à développer le périmètre, les habitants, propriétaires et voisins du quartier ainsi que les associations concernés. Sur préavis du Conseil
+municipal exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu
+d’engager la procédure prévue à l’article 5.(44)
 Proposition du Grand Conseil
 
 4 Lorsque le Grand Conseil le demande par voie de motion, le département met au point un projet de plan localisé de quartier, conformément à l’alinéa 2 et en liaison avec les
@@ -50,61 +53,72 @@ Art. 3 (28) Plans localisés de quartier
 Contenu
 
 1 Les plans localisés de quartier prévoient notamment :
-a) le périmètre d’implantation, le gabarit et la destination des bâtiments à construire;
+a) l’implantation à l’intérieur d’une aire d’implantation d’une surface supérieure d’au plus le double de celle d’implantation, le gabarit et la destination des bâtiments à
+construire; (44)
 b) les espaces libres, privés ou publics, notamment les places, promenades, espaces verts et places de jeux pour enfants;
-c) les terrains réservés aux équipements publics;
+c) les terrains réservés aux équipements publics autres que ceux visés à l’alinéa 3; (44)
 d) la végétation à sauvegarder ou à créer;
-e) les places de parcage et les garages;
-f) un concept énergétique territorial au sens de l'article 6, alinéa 12, de la loi sur l'énergie, du 18 septembre 1986. (34)
+e) le nombre de places de parcage, les places extérieures, l’aire d’implantation des places extérieures et des garages souterrains, ainsi que les secteurs d’accès aux places de
+parcage et aux garages souterrains;(44)
+f) un concept énergétique territorial au sens de l'article 6, alinéa 12, de la loi sur l'énergie, du 18 septembre 1986; (34)
+g) un tableau et schéma de répartition et localisation des droits à bâtir, auquel seul peut se substituer celui résultant d’un éventuel accord ultérieur de tous les propriétaires
+concernés et du département, l’indice d’utilisation du sol et l’indice de densité.(44)
 2 En outre, ils prévoient les éléments de base du programme d’équipement, soit :
 a) le tracé des voies de communication projetées et les modifications à apporter aux voies existantes, ainsi que les alignements le long ou en retrait de ces voies, en distinguant
 les voies publiques cantonales, communales ou privées; dans tous les cas, il est tenu compte de la protection du cadre de vie;
 b) les conduites d’eau et d’énergie ainsi que les systèmes d’assainissement des eaux usées et pluviales nouveaux ou existants, établis en coordination avec la planification
 pouvant résulter d’autres instruments. Sont également prévus, le cas échéant, les secteurs contraignants de gestion des eaux pluviales, conformément au plan général
 d’évacuation des eaux de la commune.
-3 Les plans localisés de quartier mentionnent expressément le contenu de l’alinéa 5 ci-après. Ils indiquent, le cas échéant :
+3 Les plans localisés de quartier indiquent, le cas échéant : (44)
 a) les bâtiments déclarés maintenus en raison de leur intérêt, l’article 90, alinéa 1, de la loi sur les constructions et les installations diverses, du 14 avril 1988, étant applicable par
 analogie aux travaux exécutés dans ces immeubles, sous réserve de cas d’intérêts public;
 b) les remaniements parcellaires nécessaires à la réalisation du plan;
 c) les bâtiments dont la démolition est prévue et les arbres à abattre. (32)
 Effets
 
-4 Les projets de construction concernant des parcelles comprises dans le périmètre d’un plan localisé de quartier doivent être conformes à celui-ci. Toutefois, lors du contrôle de
-conformité des requêtes en autorisation de construire avec le plan localisé de quartier, le département(33) peut admettre que le projet s’écarte légèrement du plan dans la mesure où la
-mise au point technique du dossier ou un autre motif d’intérêt général le justifie. Il en va de même pour la réalisation des éléments d’équipement de base visés à l’alinéa 2, lettre b.
-5 La haute performance énergétique, reconnue comme telle par le service compétent, d’une construction prévue par un plan localisé de quartier constitue un motif d’intérêt général
-justifiant que le projet de construction s’écarte de ce plan. Dans cette hypothèse, la surface de plancher constructible peut excéder de 10% au maximum celle qui résulterait de la stricte
-application du plan.(34)
+4 Les projets de construction établis selon les normes d’une zone de développement doivent être conformes aux plans localisés de quartier adoptés en application de l’article 2.
+Toutefois, lors du contrôle de conformité des requêtes en autorisation de construire avec le plan localisé de quartier, le département peut admettre, ou même prescrire s'agissant du
+nombre de places de parcage pour autant que ce nombre ne varie pas de plus de 10%, que le projet s’écarte du plan, pour autant que l’indice d’utilisation du sol et l’indice de densité
+soient respectés et dans la mesure où la mise au point technique du dossier ou un autre motif d’intérêt général, notamment la construction de logements supplémentaires, le justifie. Il
+en va de même pour la réalisation des éléments d’équipement de base visés à l’alinéa 2, lettre b.(44)
+5 Sont réputés conformes au plan localisé de quartier au sens de l’alinéa précédent les projets de construction prévoyant des implantations différentes de bâtiments, places extérieures
+ou garages souterrains à construire, mais respectant les aires d’implantation visées à l’alinéa 1, lettres a et e, ou prévoyant des accès aux places de parcage et aux garages souterrains
+différents de ceux pouvant figurer sur le plan mais situées dans les secteurs d’accès aux places de parcage et aux garages souterrains. Il en va de même des modifications des
+espaces libres jouxtant l’implantation des bâtiments et compris à l’intérieur de l’aire d’implantation. (44)
+6 Est réputée de peu d’importance et constitutive d'un motif d'intérêt général ou technique au sens de l'alinéa 5, justifiant que le projet de construction s'écarte d'un plan localisé de
+quartier, la diminution du nombre de places de parcage pour tenir compte d’écarts des projets de construction par rapport au plan ou d’éventuelles modifications du règlement relatif
+aux places de stationnement sur fonds privés, du 23 juillet 2008, en particulier des ratios de stationnement en matière de logements d’utilité publique, survenues postérieurement à
+l’adoption de ce plan.(44)
 Déclaration d’utilité publique
 
-6 L’aliénation des droits et immeubles nécessaires à la réalisation des éléments de base du programme d’équipement visés à l’alinéa 2 est déclarée d’utilité publique au sens de l’article
+7 L’aliénation des droits et immeubles nécessaires à la réalisation des éléments de base du programme d’équipement visés à l’alinéa 2 est déclarée d’utilité publique au sens de l’article
 3, alinéa 1, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933 (39). Les propriétaires peuvent, si nécessaire, demander au Conseil d’Etat de décréter
-l’expropriation à leur profit, selon les modalités prévues par les articles 30 et suivants de cette loi. (32)
+l’expropriation à leur profit, selon les modalités prévues par les articles 30 et suivants de cette loi. (44)
 Délais pour équiper
 
-7 Dans un délai de 2 ans à compter du dépôt d’une demande définitive d’autorisation de construire fondée sur un plan localisé de quartier entré définitivement en force, la commune
+8 Dans un délai de 2 ans à compter du dépôt d’une demande définitive d’autorisation de construire fondée sur un plan localisé de quartier entré définitivement en force, la commune
 intéressée est tenue d’adopter les crédits destinés au financement des travaux nécessaires à la réalisation des équipements prévus par ce plan. Le département(33) informe
 immédiatement la commune du dépôt d’une telle demande d’autorisation. Ce délai est toutefois suspendu en cas de référendum municipal ou de recours dirigé contre le crédit
-municipal destiné à financer les travaux d’équipement.(32)
-8 A l’issue du délai visé à l’alinéa précédent, si l’instruction de la demande d’autorisation est terminée et s’il se déclare prêt à délivrer l’autorisation sollicitée, le département (33), d’office
+municipal destiné à financer les travaux d’équipement.(44)
+9 A l’issue du délai visé à l’alinéa précédent, si l’instruction de la demande d’autorisation est terminée et s’il se déclare prêt à délivrer l’autorisation sollicitée, le département (33), d’office
 ou sur requête des propriétaires, demande à la commune de s’engager à commencer les travaux nécessaires à la réalisation des équipements prévus par le plan localisé de quartier
-au plus tard à l’ouverture du chantier. Ceux-ci, une fois commencés, doivent être poursuivis sans interruption.(32)
-9 La commune dispose d’un délai d’un mois pour produire l’engagement visé à l’alinéa précédent. (32)
-10 A défaut, les propriétaires peuvent demander au département (33) de mettre la commune défaillante en demeure de les réaliser. Si la sommation demeure sans suite, les
+au plus tard à l’ouverture du chantier. Ceux-ci, une fois commencés, doivent être poursuivis sans interruption.(44)
+10 La commune dispose d’un délai d’un mois pour produire l’engagement visé à l’alinéa précédent. (44)
+11 A défaut, les propriétaires peuvent demander au département (33) de mettre la commune défaillante en demeure de les réaliser. Si la sommation demeure sans suite, les
 propriétaires peuvent demander au département, soit de procéder d’office aux travaux prévus par la loi sur les routes, du 28 avril 1967, ou la loi sur les eaux, du 5 juillet 1961, soit de
-leur permettre d’équiper eux-mêmes leurs terrains selon les plans approuvés par ledit département.(32)
-11 Dans les deux cas prévus à l’alinéa 10, les propriétaires peuvent faire l’avance des frais nécessaires; ces frais sont répartis en proportion des surfaces brutes de plancher
+leur permettre d’équiper eux-mêmes leurs terrains selon les plans approuvés par ledit département.(44)
+
+12 Dans les deux cas prévus à l’alinéa 11, les propriétaires peuvent faire l’avance des frais nécessaires; ces frais sont répartis en proportion des surfaces brutes de plancher
 constructibles dont chaque parcelle dispose selon le plan. Dans un délai d’un an à compter de l’achèvement des travaux d’équipement à charge de la commune, celle-ci rembourse aux
-propriétaires la totalité de leurs avances de frais, y compris les intérêts. Dans ce cas, la taxe d’équipement prévue à l’article 4 est exigible sitôt le remboursement effectué.(32)
-12 Le délai de 2 ans visé à l’alinéa 7 s’applique également aux Services industriels de Genève pour la réalisation des éléments de base du programme d’équipement visés à l’alinéa 2,
-lettre b.(32)
+propriétaires la totalité de leurs avances de frais, y compris les intérêts.(44)
+13 Le délai de 2 ans visé à l’alinéa 8 s’applique également aux Services industriels de Genève pour la réalisation des éléments de base du programme d’équipement visés à l’alinéa 2,
+lettre b.(44)
 Art. 4 (38) Catégories de logements dans le quartier « Praille-Acacias-Vernets »
-1 Les logements construits dans le périmètre du quartier « Praille-Acacias-Vernets » sur toutes les parcelles propriété d'une collectivité publique, au sens de l'article 80A de la
-constitution de la République et canton de Genève, du 24 mai 1847, sont des appartements à louer.
+1 Les logements construits dans le périmètre du quartier « Praille-Acacias-Vernets » sur toutes les parcelles propriété d’une collectivité publique, au sens de l’article 98 de la
+constitution de la République et canton de Genève, du 14 octobre 2012, sont des appartements à louer.(45)
 2 A l'échelle de l'ensemble du périmètre, deux tiers des logements réalisés sur des parcelles propriété d'une collectivité publique sont des logements d'utilité publique au sens de la loi
 pour la construction de logements d'utilité publique, du 24 mai 2007.
 3 A l'échelle de l'ensemble du périmètre, la moitié des logements réalisés sur des parcelles propriété d'une collectivité publique sont soumis au régime de l'article 16 de la loi générale
-
 sur le logement et la protection des locataires, du 4 décembre 1977, étant précisé que 22% de l'ensemble des logements réalisés sur des parcelles propriété d'une collectivité publique
 sont des logements de la catégorie HBM (article 16, alinéa 1, lettre a).
 4 Afin de réaliser un aménagement du territoire équilibré et de qualité, les échanges entre, d'une part, des parcelles propriété d'une collectivité publique dans le périmètre « PrailleAcacias-Vernets » et, d'autre part, des parcelles privées hors du périmètre « Praille-Acacias-Vernets » sont admis. Les terrains acquis hors du périmètre « Praille-Acacias-Vernets » par
@@ -187,6 +201,7 @@ Art. 12
 1 A partir de l’approbation par le Grand Conseil d’un plan d’extension, il ne peut être construit ou reconstruit aucun bâtiment qui nuirait d’une manière quelconque à l’exécution du plan.
 2 Il ne peut être fait aux bâtiments existants sur l’emplacement des voies projetées que des réparations d’entretien proprement dit. Il ne peut être fait exception à cette règle que dans
 les cas d’incendie. Sur la demande des intéressés, le département(33) peut les autoriser à construire sur l’emplacement des voies projetées, mais sans qu’il en résulte, en cas
+
 d’expropriation, une aggravation quelconque des charges de l’Etat ou des communes.
 Art. 13
 1 Les restrictions au droit de bâtir résultant de l’article 12 sont d’une durée indéterminée. Toutefois, dès l’approbation des plans de voies nouvelles par le Grand Conseil, l’Etat est tenu
@@ -198,7 +213,6 @@ suppression du tracé d’une rue, route ou chemin qui n’a pas été amorcé.
 confirmation du tracé précédemment adopté.
 4 Une nouvelle demande du propriétaire intéressé ne peut être présentée que six ans après le rejet de la précédente par le Grand Conseil.
 Art. 14
-
 Lorsqu’un plan d’extension est modifié ou supprimé, le propriétaire qui a subi un préjudice du fait de l’interdiction de bâtir peut en demander la réparation.
 Art. 15
 Toute demande de réparation du préjudice causé du fait de changement apporté à un plan d’extension doit être adressée par écrit, et à peine de forclusion, au Conseil d’Etat, dans un
@@ -268,6 +282,7 @@ tableau de contribution de plus-value dans les mairies des communes respectives 
 2 Elle avise en même temps les propriétaires intéressés du dépôt du plan et du tableau des contributions.
 3 En cas de contestation, les propriétaires ont les droits de recours prévus aux articles 145, 146 et 149 de la loi sur les constructions et les installations diverses, du 14 avril 1988. (16)
 4 Ils peuvent les exercer pendant les 30 jours qui s’écoulent après le terme du dépôt des plans.
+
 5 Pour tous les propriétaires qui n’ont pas formulé d’opposition dans les délais prévus par la loi, le plan de zone et le tableau de contribution deviennent définitifs à l’expiration du délai
 de recours.
 Art. 21
@@ -278,7 +293,6 @@ Art. 22
 Il y a compensation à due concurrence entre l’indemnité d’expropriation et la contribution de plus-value due par le propriétaire exproprié.
 Art. 23(16)
 Les contributions prévues à l’article 19 sont recouvrées auprès des intéressés par un bordereau qu’envoie le département compétent. Il peut être recouru contre ce bordereau
-
 conformément aux articles 145, 146 et 149 de la loi sur les constructions et les installations diverses, du 14 avril 1988. Lorsque le bordereau est définitif, son recouvrement est poursuivi
 comme en matière d’impôts.
 Art. 24
@@ -321,11 +335,15 @@ Chapitre VI Dispositions finales et transitoires
 Art. 34(15)
 Le département est chargé d’établir les plans localisés de quartier et d’extension ainsi que tous les plans d’alignement, servant à fixer l’emplacement des constructions.
 Art. 35(28) Dispositions transitoires
-1 L’article 3, alinéa 5, de la présente loi est également applicable aux plans localisés de quartier adoptés avant l’entrée en vigueur de la loi 8953. (32)
+1 (44)
 2 L’article 3, alinéa 6 (42), de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier 1980.(32)
 Modifications du 29 novembre 2002
 
 3 La modification de l’article 15C survenue le 29 novembre 2002 n’est pas applicable aux plans d'utilisation du sol et leurs règlements adoptés avant cette date. (32)
+Modifications du 23 janvier 2015
+
+4 La teneur de l’article 3, alinéa 1, qui prévalait avant le 21 mars 2015 reste applicable aux plans localisés de quartier adoptés ou aux projets de plans localisés de quartier mis à
+l’enquête publique avant cette date.(44)
 Art. 36(6)
 Art. 37(4)
 Art. 38
@@ -455,6 +473,14 @@ Entrée en vigueur
 11.11.2013
 15.05.2014
 
+23.01.2015
+
+21.03.2015
+
+23.01.2015
+
+21.03.2015
+
 Modifications :
 1. n. : 1bis, 4/2 phr. 2; n.t. : chap. V, 33
 2. n.t. : 35-36
@@ -506,3 +532,7 @@ n.t. : 3/3, 3/11-12
 42. n.t. : rectification selon 7C/1, B 2 05 (35/2)
 43. n.t. : rectification selon 7C/1, B 2 05
 (1/2 (sous-note), 1/2)
+44. n. : 3/1g, (d. : 3/6-12 >> 3/7-13) 3/6, 35/4;
+n.t. : 1/2, 1/3, 3/1a, 3/1c, 3/1e, 3/3 phr. 1, 3/4, 3/5, 3/12, 3/13;
+a. : 35/1
+45. n.t. : 4/1
