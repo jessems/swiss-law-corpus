@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/174235/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/174236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
@@ -26,8 +26,7 @@ décrète ce qui suit :
 Titre I Dispositions générales
 Art. 1 (17) Champ d’application
 1 La présente loi s’applique :
-a) aux membres du personnel administratif, technique et manuel de l’administration cantonale, sous réserve des dispositions de l’article 120 de la constitution de la République et
-canton de Genève, du 24 mai 1847;
+a) aux membres du personnel administratif, technique et manuel de l’administration cantonale; (24)
 b) aux fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 26 octobre 1957;
 c) aux fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984;
 d) aux membres du personnel du pouvoir judiciaire;
@@ -172,8 +171,8 @@ personnel de l’Etat pour les membres du personnel n’ayant pas la qualité de
 6 Le conseil d’administration peut autoriser la sous-délégation de cette compétence en faveur des services de l’établissement pour les membres du personnel n’ayant pas la qualité de
 fonctionnaire.(12)
 Art. 18 Non-licenciement d’une femme enceinte
-
 1 Une femme enceinte ne peut pas être licenciée pendant la grossesse et au cours des 16 semaines qui suivent l’accouchement, période portée à 20 semaines en cas d’allaitement.
+
 2 Les cas de licenciement avec effet immédiat sont réservés.
 Art. 19 Non-licenciement pour fait syndical
 Nul ne peut être licencié pour activité syndicale.
@@ -252,8 +251,8 @@ l'intéressé.(12)
 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. Une décision de révocation avec
 effet immédiat peut cependant agir rétroactivement au jour de l'ouverture de l'enquête administrative.(9)
 Art. 29 Coordination avec d’autres procédures administrative, civile et pénale
-
 1 Lorsque les faits reprochés à un membre du personnel relèvent également d’une autre autorité disciplinaire administrative, celle-ci est saisie préalablement.
+
 2 Lorsque les faits reprochés à un membre du personnel peuvent faire l’objet d’une sanction civile ou pénale, l’autorité disciplinaire administrative applique, dans les meilleurs délais, les
 dispositions des articles 16, 21 et 27, sans préjudice de la décision de l’autorité judiciaire civile ou pénale saisie.
 
@@ -366,6 +365,8 @@ n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 
 18.03.2011
 23. n. : 1/2c
 29.08.2013
+24. n.t. : 1/1a
+23.01.2015
 
 01.01.2000
 16.08.2001
@@ -394,3 +395,4 @@ Modifications :
 01.01.2011
 01.01.2012
 01.04.2014
+21.03.2015
