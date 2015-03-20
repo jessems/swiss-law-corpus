@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 55.0"
 title: "Loi autorisant le Conseil d'Etat à adhérer au concordat sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (concordat latin sur la détention pénale des adultes)"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170007/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/170008/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30900"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ du 13 octobre 2006
 (Entrée en vigueur : 1 er novembre 2007)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l'article 99 de la constitution de la République et canton de Genève, du 24 mai 1847,
+vu l’article 93 de la constitution de la République et canton de Genève, du 14 octobre 2012, (4)
 décrète ce qui suit :
 Art. 1 Adhésion
 Le Conseil d'Etat est autorisé à adhérer, au nom de la République et canton de Genève, au concordat sur l'exécution des peines privatives de liberté et des mesures concernant les
@@ -56,7 +56,9 @@ Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
 2. n.t. : rectification selon 7C/1, B 2 05 (2)
 3. n.t. : rectification selon 7C/1, B 2 05 (2)
+4. n.t. : cons.
 
 18.05.2010 18.05.2010
 03.09.2012 03.09.2012
 15.05.2014 15.05.2014
+23.01.2015 21.03.2015
