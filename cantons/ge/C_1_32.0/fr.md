@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 32.0"
 title: "Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal universitaire"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177762/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/177763/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31639"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 20 février 1998
 (Entrée en vigueur : 25 avril 1998)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l’article 99 de la constitution de la République et canton de Genève, du 24 mai 1847,
+vu l’article 93 de la constitution de la République et canton de Genève, du 14 octobre 2012, (2)
 décrète ce qui suit :
 Art. 1 Adhésion
 Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, à l’accord intercantonal universitaire, du 20 février 1997, adopté par la conférence des
@@ -51,8 +51,11 @@ Entrée en vigueur
 25.04.1998
 
 18.05.2010
+23.01.2015
 
 18.05.2010
+21.03.2015
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+2. n.t. : cons.
