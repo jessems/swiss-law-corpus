@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/173537/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/173538/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31246"
 format: "pdf"
 ---
@@ -98,7 +98,7 @@ b) ne pas avoir été l’objet d’une ou de plusieurs condamnations révélant
 c) jouir d’une bonne réputation;
 d) avoir une situation permettant de subvenir à ses besoins et à ceux des membres de sa famille dont il a la charge;
 e) ne pas être, par sa faute ou par abus, à la charge des organismes responsables de l’assistance publique;
-f) s’être intégré dans la communauté genevoise, et respecter la déclaration des droits individuels fixée dans la constitution du 24 mai 1847.
+f) s’être intégré dans la communauté genevoise, et respecter les droits fondamentaux garantis par la constitution de la République et canton de Genève, du 14 octobre 2012. (11)
 Art. 13 Procédure
 1 L’étranger adresse sa demande de naturalisation au Conseil d’Etat.
 2 Il doit indiquer la commune dont il veut obtenir le droit de cité.
@@ -173,7 +173,6 @@ Art. 29 Effets de la réintégration
 Confédéré
 
 1 La réintégration dans la nationalité genevoise d’un Confédéré s’étend à ses enfants mineurs suisses s’ils sont soumis à son autorité parentale.
-
 Etranger
 
 2 La réintégration dans la nationalité genevoise d’un étranger s’étend aux membres de sa famille compris dans l’acte de réintégration établi par l’autorité fédérale.
@@ -347,6 +346,7 @@ Art. 56 Entrée en vigueur
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 Art. 57 Dispositions transitoires
 1 La présente loi s’applique à toutes les demandes pendantes lors de son entrée en vigueur.
+
 2 Elle n’est néanmoins pas applicable aux demandes de naturalisation dont le Grand Conseil est déjà saisi lors de son entrée en vigueur, lesquelles restent régies par l’ancien droit.
 
 RSG
@@ -393,9 +393,11 @@ Entrée en vigueur
 
 21.03.2013
 15.05.2014
+23.01.2015
 
 18.05.2013
 15.05.2014
+21.03.2015
 
 Modifications :
 1. a. : 23
@@ -414,3 +416,4 @@ a. : 9
 a. : 17, 20, 21, 46/2, chap. I du titre V, 53A
 9. n.t. : 11/3
 10. n.t. : rectification selon 7C/1, B 2 05 (45, 52)
+11. n.t. : 12/f
