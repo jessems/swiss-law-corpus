@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 7 05"
 title: "Loi sur l’expropriation pour cause d’utilité publique"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/177718/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/177721/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31630"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 10 juin 1933
 (Entrée en vigueur : 22 juillet 1933)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l’article 6 de la constitution de la République et canton de Genève, du 24 mai 1847,
+vu l’article 34 de la constitution de la République et canton de Genève, du 14 octobre 2012, (30)
 décrète ce qui suit :
 
 Titre I Droit d’expropriation
@@ -28,8 +28,11 @@ Art. 1 But
 1 Le droit d’expropriation pour cause d’utilité publique peut être exercé pour des travaux ou des opérations d’aménagement qui sont dans l’intérêt du canton ou d’une commune.
 2 Il ne peut être exercé que dans la mesure nécessaire pour atteindre le but poursuivi.
 Art. 2 Objet
-1 Peuvent faire l’objet de l’expropriation : les droits réels immobiliers (propriété et droits réels restreints), les droits immobiliers résultant des dispositions légales en matière de rapports
-de voisinage, les droits personnels portant sur des immeubles, qu’ils appartiennent à des communes, à des établissements publics ou à des particuliers.
+1 Peuvent faire l'objet de l'expropriation : les droits réels immobiliers (propriété et droits réels restreints), les droits immobiliers résultant des dispositions légales en matière de rapports
+de voisinage, les droits personnels portant sur des immeubles, qu'ils appartiennent à des communes, à des établissements publics ou à des particuliers, ainsi que les droits à bâtir
+résultant des schémas de répartition et de localisation de tels droits figurant dans les plans localisés de quartier ou résultant de l'accord du département de l’aménagement, du
+logement et de l’énergie et de tous les propriétaires concernés qui pourrait s'y substituer et qui doivent être exercés sur une autre surface que celles correspondant aux parcelles
+auxquelles ils sont attachés.(29)
 2 L’expropriation peut être totale ou partielle, définitive ou temporaire.
 Art. 3 (15) Constatation de l’utilité publique
 1 La constatation de l’utilité publique ne peut résulter que :
@@ -94,10 +97,10 @@ délai pour ouvrir l’action en dommages-intérêts court dès l’expiration d
 Art. 13 Mesures préparatoires
 1 Tout propriétaire, locataire ou fermier est tenu de laisser procéder, moyennant production de l’autorisation du Conseil d’Etat, aux actes préparatoires nécessaires à l’exécution d’un
 travail pouvant donner lieu à expropriation, tels que notamment visites des lieux, levés de plans, piquetages, mesurages.
+
 2 L’expropriant est tenu de réparer le dommage que peuvent occasionner ces actes préparatoires.
 
 Titre II Indemnités
-
 Art. 14 Principe
 L’expropriation ne peut avoir lieu que moyennant indemnité pleine et entière.
 Art. 15 Nature de l’indemnité
@@ -182,10 +185,10 @@ c) fournir la désignation, conforme au registre foncier, des immeubles ou des d
 l’inscription ou l’annotation (code civil, art. 959) au registre foncier doit être radiée ou modifiée et ceux que l’expropriation laisse subsister. Cette indication ne comprend ni les
 usufruits et droits d’habitation, ni les charges foncières, ni les droits de gage, ni les saisies et autres restrictions au droit d’aliéner mentionnées à l’article 960 du code civil;(3)
 d) contenir un tableau récapitulatif indiquant les noms et domicile de toutes les personnes dont les immeubles ou les droits sont atteints par l’expropriation, au sens de la lettre c
+
 ci-dessus.(3)
 2 En outre, le Conseil d’Etat peut exiger que le projet d’expropriation soit accompagné de plans précisant la nature de l’entreprise et des travaux à exécuter, si cela est nécessaire pour
 procéder à l’estimation des indemnités d’expropriation, notamment lorsqu’il est procédé à une expropriation partielle.(3)
-
 Art. 25 Examen du projet par le Conseil d’Etat
 1 Le projet est soumis au Conseil d’Etat :
 a) par le département de l’aménagement, du logement et de l’énergie (28) (ci‑après : département), en ce qui concerne les travaux ou opérations d’aménagement qui sont dans
@@ -264,10 +267,10 @@ Art. 45(21) A la requête d’une partie
 L’expropriant, l’exproprié ou tout autre ayant droit peut, par requête déposée au greffe du Tribunal administratif de première instance (24), saisir le tribunal (25) de toute réclamation ou
 demande non comprise dans la procédure générale, ou distincte de celle-ci.
 Art. 45A(10) Parties
+
 1 L’Etat n’est pas partie à la procédure d’estimation des droits expropriés dans l’intérêt d’autrui. Il peut cependant assister aux audiences à titre consultatif.
 2 Le greffe du tribunal (25) communique au département copie des décisions finales rendues.
 Art. 46 Conciliation
-
 Essai préalable
 
 1 Après avoir pris connaissance du dossier, le tribunal (25) convoque les parties en audience de conciliation.
@@ -342,10 +345,10 @@ Art. 63(10) Parties
 titre consultatif. Le bénéficiaire du droit d’expropriation a qualité de partie opposante aux recours.
 2 Le greffe de la chambre administrative de la Cour de justice (24) donne avis au département des procédures ouvertes et lui communique copies des décisions finales rendues.
 [Art. 64, 65, 66, 67, 68, 69, 70] (5)
+
 Art. 71(7) Conséquence
 1 Dans tous les cas où la chambre administrative de la Cour de justice (24) prononce l’annulation d’un arrêté du Conseil d’Etat décrétant l’expropriation, cette annulation entraîne celle
 de toutes les conséquences de cet arrêté.
-
 2 Si l’annulation n’est demandée que par un recourant ou si l’arrêté du Conseil d’Etat ne vise qu’un recourant, alors que la même opération comprend plusieurs immeubles appartenant
 à des propriétaires différents, l’annulation prononcée par la chambre administrative de la Cour de justice(24) s’étend néanmoins à l’ensemble de l’opération.
 [Art. 72, 73] (5)
@@ -395,12 +398,12 @@ Art. 81B(1) Conditions
 La prise de possession ne peut avoir lieu que lorsque :
 a) la loi déclarant d’utilité publique l’expropriation des terrains ou des droits nécessaires à l’exécution du projet est entrée en vigueur;
 b) le Tribunal administratif de première instance(25) a fait les constatations nécessaires à l’estimation de l’indemnité d’expropriation et à la révision éventuelle de cette estimation
-par la chambre administrative de la Cour de justice (24);(8)
+par la chambre administrative de la Cour de justice (24);
 c) l’expropriant a fourni des sûretés d’un montant convenable garantissant le paiement des indemnités d’expropriation.
 Art. 81C(1) Procédure
 1 Le Tribunal administratif de première instance (25) fixe, à la requête de l’expropriant, le montant et la nature des sûretés que celui-ci doit fournir; si l’équité l’exige, il peut ordonner le
 versement d’acomptes ou, le cas échéant, de la totalité de l’indemnité d’expropriation arrêtée par le Tribunal administratif de première instance(25) ou par la chambre administrative de
-la Cour de justice(24).(8)
+la Cour de justice(24).
 2 Le président du Tribunal administratif de première instance (25), à la requête de l’expropriant, après avoir constaté que les conditions prévues à l’article 81B de la présente loi sont
 remplies, délivre l’autorisation de prise de possession anticipée.
 3 Si un recours a été introduit conformément à l’article 62, lettre b, de la présente loi, au moment où la procédure de prise de possession anticipée est ouverte, la chambre
@@ -426,10 +429,10 @@ délai.
 Art. 83 Aux autres titulaires de droits réels
 Si, dans un délai convenable imparti par le conservateur du registre foncier, qui ne dépasse pas trois mois, le propriétaire exproprié ou l’ayant droit d’une servitude expropriée ne prouve
 pas que tous les titulaires de droits réels restreints consentent au paiement en ses mains ou à une convention de répartition, le conservateur du registre foncier procède à la répartition
+
 du montant de l’indemnité, conformément aux articles 96 à 100 de la loi fédérale sur l’expropriation du 20 juin 1930.
 Art. 84 Mise à jour du registre foncier et des titres
 1 Après avoir procédé à la répartition, le conservateur du registre foncier pourvoit aux modifications et radiations nécessaires au registre foncier, à la rectification ou à l’annulation des
-
 titres de gage.
 2 Si un titre de gage n’est pas produit, les modifications et radiations sont néanmoins opérées au registre foncier et portées à la connaissance des intéressés par une publication et de
 plus, pour ceux dont les noms et le domicile sont connus, par lettre recommandée. Avis est donné aux intéressés que l’aliénation ou la mise en gage du titre sans indication du
@@ -478,7 +481,7 @@ L sur l’expropriation pour cause d’utilité publique
 05.07.1958
 2. n.t. : intitulé de la loi
 15.11.1958
-Création du RSG
+Création du rs/GE
 3. n. : 24/2;
 25.02.1961
 n.t. : 52/3;
@@ -543,6 +546,10 @@ a. : 35, 36/2, 36/3, 36/4, 37, 38, 39, 40, 41, 42, 48, 49, 56, 61
 11.10.2012
 28. n.t. : rectification selon 7C/1, B 2 05 (25/1a)
 15.05.2014
+29. n.t. : 2/1
+23.01.2015
+30. n.t. : cons.
+23.01.2015
 
 15.08.1958
 01.04.1959
@@ -578,3 +585,5 @@ Modifications :
 03.09.2012
 01.01.2013
 15.05.2014
+21.03.2015
+21.03.2015
