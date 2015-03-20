@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170877/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/170878/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -509,26 +509,12 @@ Art. 110A(19) Exonération de certaines successions d’étrangers
 exonérées de tous droits de mutation pour les successibles de la première et de la seconde catégorie (héritiers en ligne directe et époux sans enfants).
 2 L’exonération n’est accordée que pour autant que le conjoint réalise lui-même les conditions prévues par l’alinéa précédent.
 3 L’exonération ne s’applique pas aux immeubles sis dans le canton.
-Art. 111 Exonération de certaines institutions
-1 Sont exempts de tous droits pour toute succession, les legs et donations faits :
-a) aux Eglises, pour les besoins des cultes;
-b) aux établissements à la charge de l’Etat;
-c) aux communes et aux établissements qui en dépendent;
-d) aux organismes d’assistance publique prévus par l’article 169 et aux établissements publics médicaux prévus par l’article 172 de la constitution de la République et canton de
-Genève, du 24 mai 1847;(122)
-e) aux caisses de secours des sapeurs-pompiers, instituées par la loi du 22 mars 1899;
-f) à la société de secours mutuels aux orphelins;
-g) à la maison de retraite du Petit-Saconnex et à l’assurance pour la vieillesse de cette maison;
-h) (98)
-i) aux caisses de prévoyance établies par l’Etat ou les communes;
-j) au bureau central d’aide sociale. (92)
-2 En outre, le Conseil d’Etat est autorisé à mettre au bénéfice de l’exemption complète des droits d’autres sociétés et établissements, ayant la personnalité civile, qui poursuivent un but
-d’utilité publique, philanthropique ou de charité. Le Conseil d’Etat statue sur chaque cas particulier qui lui est soumis.
+Art. 111 (244)
 
 § 3 Donations entre vifs
-Art. 112 Assimilation aux droits de succession
-Les dispositions des articles 97, 100, 101, 102, 104, 106, 107, 108, 110 et 111 concernant les transmissions de biens résultant d’un décès sont applicables aux cas où la mutation
-s’effectue par une donation entre vifs, sauf les modifications mentionnées dans les articles suivants.
+Art. 112 (244) Assimilation aux droits de succession
+Les dispositions des articles 97, 100, 101, 102, 104, 106, 107, 108 et 110 concernant les transmissions de biens résultant d’un décès sont applicables aux cas où la mutation s’effectue
+par une donation entre vifs, sauf les modifications mentionnées dans les articles suivants.
 Art. 113
 1 Les droits sont perçus sur la valeur des choses données à chaque donataire, sans aucune diminution pour les charges imposées au donataire.
 Donations successives
@@ -542,7 +528,6 @@ legs mais, dans ce cas, sous déduction des charges qui peuvent avoir été ant�
 4 Toutefois, dans les cas prévus par les deux alinéas précédents, il n’est pas tenu compte des donations antérieures pour le calcul des droits, quand il s’est écoulé un délai de plus de
 dix ans depuis la dernière donation.
 Art. 114 Donation par contrat de mariage
-
 Dans toute donation faite par contrat de mariage aux futurs époux ou à l’un d’eux, il n’est dû que le demi-droit.
 Art. 115 Donation en cas de survie
 Dans toute donation faite en cas de survie du donataire, le droit n’est exigible qu’après le décès du donateur et conformément aux règles établies pour les mutations par décès.
@@ -554,6 +539,7 @@ b) du retour légal ou conventionnel effectué au profit du donateur, par le dé
 § 4 Ventes
 1. Vente de biens immeubles
 Art. 117 (61) En général
+
 1 Les adjudications, ventes, apports et tous autres actes civils et judiciaires translatifs, à titre onéreux, de la propriété ou de l’usufruit de biens immeubles situés dans le canton, sont
 soumis au droit de 3%, sauf les exceptions mentionnées dans les articles suivants.
 Affectation partielle
@@ -574,10 +560,7 @@ Art. 121 (57) Promesses de vente, pactes d’emption
 1 Les actes portant promesse de vente ou d’achat ainsi que les pactes d’emption sont soumis au droit de 1‰, calculé sur la valeur vénale de l’immeuble, sans aucune déduction pour
 les dettes et les charges qui peuvent le grever.
 2 Les acomptes payés sur le prix de vente et les sommes versées comme dédit ne sont soumis à aucun droit de quittance.
-Art. 122 (57) Utilité publique
-1 Les communes et les institutions mentionnées à l’article 111 sont exemptées des droits prévus à l’article 121, alinéa 1, lorsque les promesses de vente ou d’achat et les pactes
-d’emption revêtent un caractère d’utilité publique.
-2 Dans chaque cas, le Conseil d’Etat constate par un arrêté spécial que les conditions posées à l’alinéa précédent sont remplies.
+Art. 122 (244)
 Art. 123 (54)
 Art. 124 Immeubles situés hors du canton
 Il n’est perçu qu’un droit fixe de 5 F sur les actes de vente de biens immeubles situés hors du canton.
@@ -586,9 +569,7 @@ Il n’est perçu que 1‰ sur l’acte constatant l’annulation d’une vente,
 Art. 126 Rescision de vente
 Dans le cas de rescision d’une vente pour cause de nullité ou de lésion, les droits perçus sur l’acte primitif sont restitués lorsque le jugement qui l’a prononcée a acquis l’autorité de la
 chose jugée.
-Art. 127 Acquisition d’immeubles par communes ou institutions
-1 Les acquisitions d’immeubles faites par les communes ou par les institutions mentionnées dans l’article 111 dans un but d’utilité publique sont exemptes des droits d’enregistrement.
-2 Le Conseil d’Etat constate, dans chaque cas, par un arrêté spécial, que l’acquisition a un but d’utilité publique et remplit les conditions ci-dessus.
+Art. 127 (244)
 Art. 128 Exemption de centimes additionnels
 1 Il ne peut être perçu au profit de l’Etat ou des communes aucun centime additionnel sur les droits de vente immobilière.
 2 Toutefois, ces centimes sont perçus lorsqu’il s’agit d’actes portant promesse de vente ou d’achat, ou de pactes d’emption. (57)
@@ -621,7 +602,6 @@ des droits éludés; dans tous les cas, l’amende s’élève au minimum à 20 
 2. Ventes de biens meubles
 Art. 135 Ventes
 Il est perçu un droit de 1% sur les adjudications, ventes, apports et tous autres actes civils et judiciaires, translatifs à titre onéreux de la propriété ou de l’usufruit de biens meubles.
-
 Art. 136 Apports
 Il n’est perçu aucun droit sur les apports de biens meubles ou mise de fonds des commerçants qui forment une société commerciale.
 3. Dispositions communes aux ventes
@@ -705,7 +685,6 @@ b) de celui qui, étant tenu avec d’autres et pour d’autres au paiement de l
 c) de l’héritier bénéficiaire qui a payé de ses deniers les dettes de la succession.
 Art. 158 Transfert de valeurs mobilières
 1 Les actes faits dans le canton, portant cession ou transfert de fonds publics, actions, obligations et autres valeurs industrielles ou commerciales, sont soumis au droit de 1‰ de la
-
 somme formant le prix desdits transferts.
 Transports de créances sur immeubles hors du canton
 
@@ -722,6 +701,7 @@ Art. 161 Rente perpétuelle
 Quelle que soit l’énonciation de l’acte constitutif d’une rente perpétuelle, le capital ne peut être inférieur à vingt fois la rente stipulée pour une année.
 
 § 11 Cautionnements
+
 Art. 162 Droit fixe
 Tout cautionnement, même garanti par une constitution d’hypothèque, est soumis à un droit fixe de 1 F lorsque l’obligation principale résulte d’un titre enregistré. Dans le cas contraire,
 le droit afférent au titre constitutif de la dette est perçu en sus du droit de 1 F.
@@ -793,7 +773,6 @@ b) au droit proportionnel de ¾%, s’il s’agit de toute autre condamnation en
 Art. 177 Jugement rendu sur titre enregistré
 Si le jugement est rendu sur un titre enregistré qui ait été soumis à un droit inférieur à ¾%, il n’est perçu que le complément de ce droit proportionnel.
 Art. 178 Autres jugements
-
 Les jugements non compris dans les dispositions des deux articles précédents ne sont soumis qu’à un droit fixe, savoir :
 a) à un droit de 50 centimes :
 les jugements rendus par les tribunaux des justices de paix et les conciliations exécutoires intervenues par-devant les juges de paix;
@@ -812,6 +791,7 @@ a) à un droit de 5 F :
 3° ceux sur les jugements compris sous la lettre b de l’article 178;
 4° ceux sur les jugements de justice de paix pénale;
 b) à un droit de 15 F, tous les autres jugements.
+
 Art. 180 Rescision d’une vente
 Tout jugement portant rescision d’une vente prononcée pour cause de nullité, lésion ou non-paiement du prix est soumis à un droit fixe de 5 F.
 Art. 181 Pensions alimentaires inférieures à 1 200 F
@@ -881,7 +861,6 @@ concordat;
 e) les registres des tribunaux, des justices de paix, des mairies, les minutes des jugements et des rapports d’experts;
 f) les procès-verbaux des employés et fonctionnaires régulièrement autorisés à les dresser;
 g) les actes émanant des autorités législatives et administratives du canton ou d’autorités étrangères;
-
 h) les actes ayant une date certaine antérieure au 20 novembre 1816;
 i) les ventes publiques de meubles faites par les établissements de charité;
 j) les actes de nomination des tuteurs d’enfants et des curateurs; (241)
@@ -900,6 +879,7 @@ u) les actes de signification, actes d’ajournement et d’appel, citations et 
 v) tous les autres cas spécialement prévus par des lois ou des règlements.
 
 Sous-section 4 Actes passés hors du canton
+
 Art. 199 Principe
 Nul acte passé hors du canton ne peut être rappelé dans un acte soumis à l’enregistrement, sans avoir été enregistré, excepté dans une procuration, dans un acte portant décharge de
 mandat ou dans un inventaire.
@@ -972,7 +952,6 @@ Justifications
 4 Les déclarations doivent être signées par les héritiers ou par leur mandataire. Le département peut exiger des signataires de la déclaration qu’ils en confirment l’exactitude sous la foi
 du serment ou par promesse solennelle.
 Art. 214 Délai pour la remise des déclarations
-
 1 Le délai pour la remise des déclarations est de trois mois, à dater du décès, lorsque la personne dont on recueille la succession est décédée dans le canton et de six mois si elle est
 décédée hors du canton.
 2 L’accomplissement de cette formalité, ainsi que le paiement des droits prévus à l’article suivant, n’emporte pas renonciation au droit d’accepter la succession sous bénéfice
@@ -988,6 +967,7 @@ Art. 217 Obligation de déposer la déclaration
 1 Lors même qu’il résulte de l’état d’une succession qu’elle n’est passible d’aucun droit, la déclaration ne doit pas moins en être faite dans les délais prescrits par l’article 214, sous
 peine d’une amende de 5 F.
 2 Les liquidateurs de successions liquidées d’office et les curateurs chargés d’administrer des successions sont tenus de déposer les déclarations, même s’il n’y a aucun excédent
+
 d’actif.
 3 Dans le cas de liquidation officielle d’une succession (art. 593 et suivants du code civil), les ayants droit qui entrent en possession de l’actif sont, avec le liquidateur, solidairement
 débiteurs des droits, à concurrence toutefois du montant dont ils entrent en possession, évalué en application des dispositions de la présente loi, sans déduction des droits dont ils
@@ -1057,7 +1037,6 @@ d) par les parties, pour les actes sous signatures privées et pour ceux passés
 Art. 230 Débiteurs selon la nature des actes
 1 Les droits de tous les actes emportant obligation, libération et transmission de propriété ou d’usufruit sont à la charge des débiteurs et des nouveaux possesseurs. Le droit, pour les
 autres actes, est supporté par les parties auxquelles ils profitent.
-
 2 Le tout à moins de stipulations contraires.
 
 Sous-section 3 Délais pour l’enregistrement des actes
@@ -1078,6 +1057,7 @@ c) ceux des greffiers dans le délai de 15 jours.
 Art. 232 Testaments
 Les testaments déposés en mains du juge de paix, des notaires ou reçus par eux ne sont enregistrés qu’après le décès des testateurs.
 Art. 233 Computation des délais
+
 1 Dans tous les délais fixés par le présente loi, le jour de la date de l’acte n’est point compté.
 2 Si le dernier jour du délai est un dimanche ou un jour de fête légale, il n’est également pas compté.
 Art. 234 Vacations
@@ -1144,7 +1124,6 @@ d) les noms et prénoms des parties;
 e) la relation de l’enregistrement.
 Art. 251 Présentation pour visa
 Ces répertoires sont présentés dans la première quinzaine des mois de janvier, avril, juillet et octobre au receveur de l’enregistrement, qui les vise et qui indique sur son visa le nombre
-
 des actes inscrits.
 Art. 252 Retard
 Tout retard donne lieu à une amende de 10 F, laquelle est triplée s’il se prolonge au-delà du mois dans lequel le visa devait avoir lieu.
@@ -1271,6 +1250,10 @@ Moyen papier (la feuille)
 
 1260 cm2
 
+18 cm
+
+432 cm 2
+
 6,00 F
 
 Grand papier (la feuille)
@@ -1280,10 +1263,6 @@ Grand papier (la feuille)
 48 cm
 
 1728 cm2
-
-18 cm
-
-432 cm 2
 
 Art. 272 (132) Droit maximum
 Il n’y a pas de droit fixe supérieur à 6 F, quelle que soit la dimension du papier.
@@ -1354,7 +1333,6 @@ Art. 286 Fraudes
 Ceux qui abusent des timbres ou estampilles pour timbrer et vendre frauduleusement du papier timbré sont poursuivis criminellement comme coupables de faux.
 
 Chapitre III Dispositions générales
-
 Art. 287 Organisation des bureaux
 Le Conseil d’Etat fixe :
 a) l’organisation des bureaux de l’enregistrement et du timbre;
@@ -1448,7 +1426,6 @@ communes intéressées, proportionnellement au bénéfice réalisé et au capita
 Art. 296 (101) Séjour dans une autre commune que celle du domicile
 Lorsqu’un contribuable séjourne pendant plus de 3 mois dans une autre commune du canton que celle où il est domicilié, la part proportionnelle de l’impôt cantonal sur le revenu et sur
 la fortune qui serait afférente à la commune du domicile est répartie entre cette commune et celle où le contribuable a séjourné, proportionnellement au temps pendant lequel il a habité
-
 dans chacune d’elles, la commune du domicile ayant seule droit à l’attribution de la part privilégiée prévue à l’article 295A.
 Art. 297 Déclarations des contribuables
 1 Pour permettre d’effectuer le fractionnement de l’impôt cantonal entre les communes intéressées, les contribuables qui sont imposables dans plusieurs communes doivent, dans leur
@@ -1464,6 +1441,7 @@ Art. 299 Répartition par le canton
 1 La répartition entre les communes intéressées des impôts cantonaux sur lesquels les centimes additionnels communaux sont applicables est faite par le département.
 2 Cette répartition doit être soumise à chaque commune intéressée et au contribuable.
 3 En cas de désaccord entre les communes intéressées ou avec le contribuable, le différend est tranché par le chef du département, sauf recours au Conseil d’Etat. (88)
+
 Art. 300 Perception par le canton
 1 La perception des centimes additionnels communaux est faite par le département, en même temps que celle des impôts cantonaux auxquels ils sont afférents.
 2 Le département doit verser mensuellement à chaque commune le montant des centimes additionnels lui revenant.
@@ -1533,7 +1511,6 @@ temporaire, à l’exclusion des apprentis sous contrat.
 2 Les contribuables exerçant une activité indépendante, même s’ils travaillent seuls, sont assimilés à des chefs d’entreprises.
 3 La part de taxe relative au personnel à temps partiel ou temporaire est calculée proportionnellement. Les administrateurs qui n’exercent pas une activité continue dans l’entreprise ne
 sont pas comptés dans l’effectif du personnel de celle-ci.
-
 Art. 307 (150) Groupes professionnels
 1 Les contribuables sont classés par l’autorité de taxation dans le groupe professionnel correspondant à leur activité principale ou auquel elle peut être rattachée par analogie.
 2 Les coefficients prévus pour les groupes professionnels correspondant aux éventuelles activités accessoires des contribuables sont applicables au chiffre des affaires provenant de
@@ -1550,6 +1527,7 @@ Art. 307B(150) Calcul des coefficients sur le chiffre des affaires
 Principes
 
 1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l’intensité de rendement moyen des activités prises en
+
 considération.
 2 Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5 ans.
 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate pour l’ensemble de ce groupe une modification sensible et durable des
@@ -1628,7 +1606,6 @@ pas sujettes à recours.
 Art. 310D(150) Renseignements
 1 A la demande de l’autorité communale de taxation, le département fournit les renseignements nécessaires à la détermination de la taxe professionnelle communale.
 2 Conformément à l’article 14 de la loi de procédure fiscale, du 4 octobre 2001, les autres administrations publiques sont également tenues de fournir des informations. (210)
-
 3 Les renseignements visés aux alinéas 1 et 2 sont soumis au secret le plus absolu, tel que prévu à l’article 313, alinéa 1.
 Art. 311 (150) Autorité de taxation
 1 L’autorité de taxation est constituée par le maire ou un conseiller administratif.
@@ -1644,6 +1621,7 @@ b) 5 membres pour les autres communes.
 4 Le mode de nomination des commissaires est le suivant :
 a) dans les communes de plus de 10 000 habitants, 2 membres sont nommés par le Conseil d’Etat, 2 par le conseil administratif et 5 par le conseil municipal;
 b) dans les autres communes, 1 membre est nommé par le Conseil d’Etat, 1 par le conseil administratif ou le maire et ses adjoints et 3 par le conseil municipal.
+
 5 Les commissaires peuvent être pris en dehors de ces autorités, mais ils doivent être choisis parmi les citoyens éligibles au conseil municipal. Le mandat de celui qui cesse d’être
 éligible dans la commune prend fin après un délai de 3 mois.
 6 Les membres désignent leur président et leur secrétaire lors de leur première séance. (234)
@@ -1717,6 +1695,7 @@ Titre V(210)
 
 Titre VI Perception(225)
 [Art. 360, 361, 362, 363, 363A, 364, 365, 366, 367, 367A](225)
+
 [Art. 368, 369] (210)
 Art. 370 Répartition aux communes et frais à leur charge
 1 Les impôts, taxes et centimes additionnels perçus par l’Etat pour le compte des communes sont répartis entre celles-ci et l’Etat par le département conformément à la loi.
@@ -1784,7 +1763,6 @@ d) les personnes qui sont de manière régulière au bénéfice des prestations 
 e) (103)
 f) les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
 h) les catégories de chômeurs désignées par le Conseil d’Etat.
-
 Art. 378 (213) Recouvrement
 La taxe est recouvrée par l'administration fiscale.
 
@@ -1799,6 +1777,7 @@ Art. 391 (237) Autorité de taxation et de perception
 L'autorité compétente pour procéder à la taxation et à la perception de l'impôt sur les chiens est le département des finances, soit pour lui l'administration fiscale cantonale.
 Art. 392 (237) Principes
 1 Le détenteur de chien (ci-après : détenteur) au sens de la loi sur les chiens, du 18 mars 2011, domicilié dans le canton, est soumis à un impôt annuel.
+
 2 L'impôt est dû à compter du trimestre dans lequel le chien atteint l'âge de 6 mois et pour autant que la détention ait duré au moins un trimestre durant l'année.
 3 Lorsque la détention du chien prend fin en cours d'exercice, il est accordé un remboursement correspondant aux trimestres restant à courir, tout trimestre entamé restant dû.
 4 Les centimes additionnels communaux, ainsi que les taxes destinées à lutter contre les épizooties, au sens de la loi sur le fonds cantonal des épizooties, du 18 juin 1938, et à la
@@ -1858,7 +1837,6 @@ prévues par le présent titre.
 Art. 410 (60)
 
 Titre VI(60) Impôts sur les véhicules à moteur et sur leurs remorques
-
 Chapitre I Principe
 Art. 411 (228) Assiette
 Il est perçu un impôt annuel sur les véhicules à moteur et sur leurs remorques qui sont immatriculés ou auraient dû être immatriculés dans le canton de Genève.
@@ -1873,6 +1851,7 @@ Art. 415 (209) Voitures de tourisme
 1 Les véhicules automobiles destinés au transport de personnes et comportant 9 places au plus (y compris celle du conducteur) sont taxés d'après la puissance effective de leur moteur
 calculée en kilowatts (kW) et d'après leurs émissions de CO2 exprimées en grammes par kilomètre (g/km).(230)
 2 Le barème est le suivant :
+
 a) jusqu’à 31 kW
 
 165 F
@@ -2154,7 +2133,6 @@ contre les incendies, à une taxe annuelle minimale de 5 centimes pour 1 000 F d
 Art. 456 (167) Obligation des compagnies d’assurance
 Les compagnies d’assurance doivent indiquer chaque année, avant la fin avril, au département des finances (184), le montant de la somme assurée l’année précédente.
 Art. 457 (81) Répartition
-
 Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusqu’à concurrence de 2% du montant perçu chaque année, est réparti comme suit :
 a) 40% aux caisses de secours des sapeurs-pompiers du canton, au prorata du nombre des sapeurs;
 b) 15% à la Ville de Genève; (193)
@@ -2172,6 +2150,7 @@ la dernière augmentation légale ultérieure du montant de la contribution en c
 
 5e partie(234) Dispositions finales et transitoires
 Art. 459 (234) Dispositions transitoires
+
 Les membres des commissions de réclamation instituées par l’article 312 nommés au moment de l’entrée en vigueur de la présente modification restent en fonction jusqu’au 31 mai
 2011. Le mandat suivant court du 1er juin 2011 au 31 mai 2014. Dès 2014, la durée du mandat et le moment du renouvellement correspondent à ce qui est prévu par l’article 2, alinéa
 2, de la loi sur les commissions officielles, du 18 septembre 2009.
@@ -2861,9 +2840,11 @@ a. : titre IX de la 4 e partie, 443, 444, 445, 448, 450, 452
 241. n.t. : 175/b, 197/h, 198/j, 198/k, 198/r, 212/3, 221/1, 227/1
 242. n.t. : rectification selon 7C/1, B 2 05 (424, 429/2, 436/2)
 243. n.t. : rectification selon 7C/1, B 2 05 (266, 404, 424, 429/2, 436/2)
+244. n.t. : 112; a. : 111, 122, 127
 
 21.02.2012 21.02.2012
 03.09.2012 03.09.2012
 11.10.2012 01.01.2013
 04.03.2013 04.03.2013
 15.05.2014 15.05.2014
+23.01.2015 21.03.2015
