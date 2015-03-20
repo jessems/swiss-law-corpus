@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 55"
 title: "Loi sur les Transports publics genevois"
 lang: "fr"
-version: "2014-12-14"
-source: "https://www.lexfind.ch/tolv/171904/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/171905/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31083"
 format: "pdf"
 ---
@@ -23,9 +23,9 @@ décrète ce qui suit :
 
 Titre I Généralités
 Art. 1 But
-1 En application de l’article 160A de la constitution, les Transports publics genevois (ci-après : TPG), établissement de droit public genevois, ont pour but, dans le cadre d’un contrat de
-prestations conclu avec l’Etat, de mettre à la disposition de la population du canton de Genève un réseau de communications, exploitées régulièrement, pour le transport des
-voyageurs et de pratiquer une politique tarifaire incitative.(2)
+1 En application de l’article 191 de la constitution de la République et canton de Genève, du 14 octobre 2012, les Transports publics genevois (ci‑après : TPG), établissement de droit
+public genevois, ont pour but, dans le cadre d’un contrat de prestations conclu avec l’Etat, de mettre à la disposition de la population du canton de Genève un réseau de
+communications, exploitées régulièrement, pour le transport des voyageurs et de pratiquer une politique tarifaire incitative.(16)
 2 Les TPG développent leur réseau de manière à desservir les secteurs les plus importants du canton de Genève et à assurer notamment la liaison entre les zones d’habitation et les
 zones de travail, et ce dans les meilleures conditions possibles pour les usagers.
 3 Dans la mesure justifiée par l’intérêt public, les TPG prennent toutes dispositions pour intensifier la fréquence et la rapidité des courses, améliorer la qualité des véhicules et le confort
@@ -483,6 +483,7 @@ Entrée en vigueur
 18.05.2014
 09.10.2014
 10.10.2014
+23.01.2015
 
 01.01.2006
 05.07.2007
@@ -493,6 +494,7 @@ Entrée en vigueur
 14.12.2014
 06.12.2014
 14.12.2014
+21.03.2015
 
 Modifications :
 1. n. : 7A
@@ -515,3 +517,4 @@ a. : 30, 37/f-g
 13. n. : 36/3, 36/4; n.t. : 42; a. : 37/a
 14. n.t. : 11/3
 15. n. : 36/5, n.t. : 36/3, 42
+16. n.t. : 1/1
