@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 58.0"
 title: "Loi autorisant le Conseil d'Etat à adhérer au concordat sur l'exécution de la détention pénale des personnes mineures des cantons romands (et partiellement du Tessin)"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/178862/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/178863/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31745"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ du 22 septembre 2006
 (Entrée en vigueur : 1 er janvier 2007)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l'article 99 de la constitution de la République et canton de Genève, du 24 mai 1847;
+vu l’article 93 de la constitution de la République et canton de Genève, du 14 octobre 2012; (4)
 vu l'article 2, lettre f, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985,
 décrète ce qui suit :
 Art. 1 Approbation
@@ -57,12 +57,15 @@ vigueur
 18.05.2010
 03.09.2012
 15.05.2014
+23.01.2015
 
 18.05.2010
 03.09.2012
 15.05.2014
+21.03.2015
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3)
 2. n.t. : rectification selon 7C/1, B 2 05 (3)
 3. n.t. : rectification selon 7C/1, B 2 05 (3)
+4. n.t. : 1°cons.
