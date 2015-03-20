@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 23.0"
 title: "Loi autorisant le Conseil d'Etat à adhérer à la Convention intercantonale relative à la Haute école de théâtre de Suisse romande"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177884/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/177885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31650"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 26 juin 2003
 (Entrée en vigueur : 1 er août 2004)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l'article 99 de la constitution de la République et canton de Genève, du 24 mai 1847,
+vu l’article 93 de la constitution de la République et canton de Genève, du 14 octobre 2012, (2)
 décrète ce qui suit :
 Art. 1 Adhésion
 Le Conseil d'Etat est autorisé à adhérer, au nom de la République et canton de Genève, à la Convention intercantonale relative à la Haute école de théâtre de Suisse romande
@@ -50,8 +50,11 @@ théâtre de Suisse romande
 01.08.2004
 
 18.05.2010
+23.01.2015
 
 18.05.2010
+21.03.2015
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/2)
+2. n.t. : cons.
