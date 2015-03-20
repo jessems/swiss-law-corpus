@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 14.0"
 title: "Loi concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172938/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/172939/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31190"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ du 2 décembre 1999
 Le GRAND CONSEIL de la République et canton de Genève,
 vu l’approbation par le Département fédéral de justice et police, le 17 décembre 1996, du concordat sur les entreprises de sécurité, du 18 octobre 1996 (ci-après : le concordat); (1)
 vu l’approbation par le Département fédéral de justice et police, le 22 avril 2002, de la convention portant révision du concordat sur les entreprises de sécurité, du 3 juillet 2003; (1)
-vu les articles 78 et 99 de la constitution de la République et canton de Genève, du 24 mai 1847, (1)
+vu l’article 93 de la constitution de la République et canton de Genève, du 14 octobre 2012, (7)
 décrète ce qui suit :
 
 Chapitre I Adhésion au concordat
@@ -97,6 +97,7 @@ Entrée en vigueur
 03.09.2012
 07.06.2013
 15.05.2014
+23.01.2015
 
 01.09.2004
 30.05.2006
@@ -104,6 +105,7 @@ Entrée en vigueur
 03.09.2012
 01.04.2014
 15.05.2014
+21.03.2015
 
 Modifications :
 1. n.t. : 1°-3°cons., 1, 4/1a-b, 8; a. : 3
@@ -112,3 +114,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (2)
 5. n. : 1/3, 8/4, 8/5, 8/6, 8/7; n.t. : 2, 4/1
 6. n.t. : rectification selon 7C/1, B 2 05 (2)
+7. n.t. : 3°cons.
