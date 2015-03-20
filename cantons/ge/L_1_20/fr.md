@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20"
 title: "Loi sur la gestion des déchets"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/172111/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/172113/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31108"
 format: "pdf"
 ---
@@ -18,7 +18,9 @@ Tableau historique
 du 20 mai 1999
 (Entrée en vigueur : 5 août 1999)
 
-Le GRAND CONSEIL de la République et canton de Genève
+Le GRAND CONSEIL de la République et canton de Genève,
+vu la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et ses ordonnances d’exécution;
+vu les articles 157 et 161 de la constitution de la République et canton de Genève, du 14 octobre 2012, (14)
 décrète ce qui suit :
 
 Chapitre I Dispositions générales
@@ -98,9 +100,9 @@ d) de mettre en place une récupération sélective des déchets, plus particuli
 e) de prévoir les modes de transports et d’éliminations par des procédés respectueux de l’environnement;
 f) de définir les zones d’apport des différents types de déchets et les installations d’élimination appropriées.
 2 Le plan et ses mises à jour régulières sont adoptés par le Conseil d’Etat et communiqués à l’autorité fédérale compétente. Ils ont force obligatoire pour les autorités.
+
 3 Le département veille à la mise en œuvre du plan avec le concours des communes et, au besoin, avec les détenteurs d’installations d’élimination des déchets.
 Art. 8 Informations et conseils
-
 1 Le département informe et conseille les particuliers et les communes notamment sur les possibilités de réduire les déchets, sur la collecte, le tri, le recyclage, la valorisation et
 l’élimination des déchets.
 2 Le département établit chaque année des inventaires des déchets produits et éliminés dans le canton. A cet effet, les communes et les détenteurs d’installations d’élimination
@@ -179,10 +181,10 @@ des procédures est assurée de la manière suivante :
 a) l’autorisation d’exploiter est la procédure directrice;
 b) les demandes en autorisation d’exploiter et de construire sont déposées ensemble auprès du département chargé d’appliquer la loi sur les constructions et les installations
 diverses qui les instruit pour le compte de l’autorité directrice; la procédure d’autorisation est régie notamment par les articles 3 et 4 de la loi sur les constructions et les
+
 installations diverses, le délai de réponse prévu à l’article 4, alinéa 1, de la loi sur les constructions et les installations diverses étant toutefois porté à 90 jours;
 c) à l’issue de l’instruction, le département chargé d’appliquer la loi sur les constructions et les installations diverses transmet le dossier à l’autorité directrice en lui indiquant si
 l’autorisation de construire peut être délivrée.
-
 2 L’autorité directrice rend une seule décision portant sur les deux autorisations susmentionnées (décision globale).
 
 Section 2 Contrôle
@@ -273,11 +275,11 @@ Coordination des procédures
 11 Lorsque la création d'une décharge pour matériaux d'excavation non pollués fait l'objet d'une autorisation de construire au sens de la loi sur les constructions et les installations
 diverses, du 14 avril 1988, l'article 22 de la présente loi est applicable au stade de la délivrance d'une autorisation d'exploiter une décharge pour matériaux d'excavation non pollués au
 sens de l'article 28 de la présente loi.
+
 Modalités financières
 
 12 Un montant – fixé dans le règlement d'application de la présente loi – est prélevé auprès de l'exploitant en fonction du volume global d'exploitation afin de couvrir les frais de
 prospection et de remédier aux impacts liés à la décharge pour matériaux d'excavation non pollués. Il est affecté à raison de 40% à l'Etat de Genève et de 60% à la commune sur le
-
 territoire de laquelle se trouve ladite décharge. Si cette dernière est exploitée sur le territoire de plusieurs communes, le montant est réparti entre elles proportionnellement à la surface
 de la décharge pour matériaux d'excavation non pollués sur chacune d'entre elles.
 Accessibilité
@@ -298,7 +300,7 @@ situés aux Cheneviers, commune d'Aire-la-Ville (ci-après : usine des Chenevier
 Art. 32B(2) But
 1 L’usine des Cheneviers assure le traitement des déchets consistant en ordures ménagères, en déchets industriels assimilables aux ordures ménagères et en déchets spéciaux (ciaprès : les déchets) ainsi que la valorisation dudit traitement, des installations et du savoir-faire du personnel de l’usine.
 2 L’usine des Cheneviers remplit des tâches, relevant d’un service public, exécutées dans le respect :
-a) de l’article 160D de la constitution de la République et canton de Genève, du 24 mai 1847; (5)
+a) de l’article 157 de la constitution de la République et canton de Genève, du 14 octobre 2012; (14)
 b) de la loi d’application de la loi fédérale sur la protection de l’environnement, du 2 octobre 1997;
 c) de la législation applicable en matière de gestion des déchets;
 d) d’une gestion intégrée de l’environnement, conformément au plan cantonal de gestion des déchets et à l’autorisation d’exploiter.
@@ -359,14 +361,14 @@ Art. 32I(2) Droit supplétif
 La loi sur l’organisation des Services industriels de Genève, du 5 octobre 1973, est applicable à titre supplétif à l’usine des Cheneviers.
 
 Chapitre V Financement
+
 Art. 33 Principe de causalité
 Le détenteur des déchets assume le coût de leur élimination sous réserve des dispositions prévues par le droit fédéral ou la présente loi.
-
 Art. 34 Fonds cantonal pour la gestion des déchets
 1 Il est constitué un fonds cantonal pour la gestion des déchets, géré par la commission de gestion globale des déchets. (13)
 2 Ce fonds est alimenté par une redevance calculée en fonction de la quantité de déchets incinérés ou stockés en décharge contrôlée.
 Art. 35 Redevance
-1 Une redevance de maximum 30 F/tonne prélevée sur chaque tonne de déchets incinérés ou stockés en décharge contrôlée peut être perçue par l'Etat auprès des clients des
+1 Une redevance de maximum 30 francs/tonne prélevée sur chaque tonne de déchets incinérés ou stockés en décharge contrôlée peut être perçue par l'Etat auprès des clients des
 exploitants d'installations d'incinération de déchets ou de décharges contrôlées. Les exploitants sont chargés de percevoir cette redevance au nom et pour le compte de l'Etat.(3)
 2 La redevance est perçue chaque année par le département. Le règlement d’application fixe le montant de la redevance et les modalités de sa perception. Il peut prévoir des tarifs
 différenciés pour les déchets incinérés et ceux stockés en décharge contrôlée.
@@ -411,7 +413,7 @@ le libère des conséquences civiles, pénales et administratives des infraction
 
 Section 2 Sanctions
 Art. 43 Amendes
-1 Est passible d’une amende administrative de 200 F à 400 000 F tout contrevenant : (7)
+1 Est passible d’une amende administrative de 200 francs à 400 000 francs tout contrevenant : (7)
 a) à la présente loi;
 b) aux règlements et arrêtés édictés en vertu de la présente loi;
 c) aux ordres donnés par l’autorité compétente dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.
@@ -442,9 +444,9 @@ Art. 48 Hypothèque légale
 la présente loi, sont garantis par une hypothèque légale (art. 836 du code civil); il en est de même des amendes administratives infligées aux propriétaires.
 2 L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle garantit. Elle est en premier rang en concours avec les autres hypothèques légales de droit
 public et prime tout autre gage immobilier.
+
 3 Les intérêts, les frais de réalisation et autres légitimes accessoires de la créance sont garantis au même rang que le capital.
 4 Si les créances visées à l’alinéa 1 intéressent plusieurs immeubles, chacun d’eux n’est grevé par l’hypothèque que pour la part le concernant.
-
 5 L’hypothèque est inscrite au registre foncier à titre déclaratif sur la seule réquisition du département accompagnée de la décision ou du bordereau de l’autorité compétente, dûment
 visé par le département.
 
@@ -472,16 +474,18 @@ Art. 55 Clause abrogatoire
 La loi sur l’élimination des résidus, du 16 décembre 1966, est abrogée.
 Art. 56 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
-Art. 57(2) Dispositions transitoires de la modification du 31 août 2000
-Article 32C
+Art. 57(2) Dispositions transitoires
+Modification du 31 août 2000 – Article 32C
 
 1 Le Conseil d’Etat fait rapport au Grand Conseil sur la première autorisation d’exploiter délivrée aux Services industriels.
-Article 32G
+Modification du 31 août 2000 – Article 32G
 
 2 Le personnel de l’usine des Cheneviers et des activités qui lui sont rattachées au moment de l’entrée en vigueur de la loi 8214 est assujetti au statut du personnel de l’Etat et affilié à
 la caisse de retraite de celui-ci. Si la majorité dudit personnel le décide lors d’un vote au bulletin secret, et avec l’accord du Conseil d’Etat, il est soumis au statut des Services industriels
 et affilié à la caisse de pension de cet établissement.
-Art. 58(11) Dispositions transitoires de la modification du 13 octobre 2011
+Art. 58(11) Dispositions transitoires
+Modification du 13 octobre 2011
+
 La modification du 13 octobre 2011 est directement applicable aux procédures en cours.
 
 RSG
@@ -528,9 +532,11 @@ Entrée en vigueur
 
 13.10.2011
 04.10.2013
+23.01.2015
 
 07.11.2012
 01.01.2014
+21.03.2015
 
 Modifications :
 1. n.t. : 49-51
@@ -550,3 +556,4 @@ n.t. : 3/5, 30/4;
 a. : chap. IV (d. : chap. IVA >> chap. IV)
 12. n. : 43/3; n.t. : 43/2
 13. n.t. : 34/1; a. : 34/3
+14. n. : cons.; n.t. : 32B/2a
