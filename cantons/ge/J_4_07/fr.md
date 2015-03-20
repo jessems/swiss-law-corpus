@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 07"
 title: "Loi sur l'Hospice général"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/178621/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/178622/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31723"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du 17 mars 2006
 (Entrée en vigueur : 16 mai 2006)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu les articles 168 à 170B de la constitution de la République et canton de Genève, du 24 mai 1847 (ci-après : la constitution),
+vu les articles 39, 149 et 212 à 215 de la constitution de la République et canton de Genève, du 14 octobre 2012 (ci-après : la constitution), (7)
 décrète ce qui suit :
 
 Titre I Dispositions générales
@@ -28,10 +28,10 @@ Art. 1 Buts
 2 Elle fixe les principes qui visent à instaurer, tout en maintenant la capacité de décision et l'efficacité, la transparence et un rapport équilibré entre les tâches d'administration, de
 direction et de contrôle.
 Art. 2 Statut
-1 L'Hospice général est un établissement de droit public doté de la personnalité juridique.
+1 L’Hospice général est un établissement autonome de droit public doté de la personnalité juridique. (7)
 2 Il a son siège à Genève.
 Art. 3 Missions
-1 Conformément à l'article 169, lettre a, de la constitution, l'Hospice général est un organisme chargé de l'aide sociale.
+1 Conformément à l’article 214, alinéa 2, de la constitution, l’Hospice général est chargé de l’aide sociale. (7)
 2 A ce titre, il est l’organe d'exécution de la législation cantonale sur l'aide sociale, dans les limites définies par cette législation.
 3 Il est également chargé des tâches d'assistance qui incombent au canton en vertu de la législation fédérale sur l'asile.
 4 Le Conseil d'Etat peut lui confier d'autres tâches. Dans ce cas, il les fixe dans le mandat de prestations mentionné à l'article 4 de la présente loi.
@@ -59,10 +59,11 @@ b) des subventions fédérales et cantonales;
 c) des dons et legs sans affectation spéciale;
 d) (3)
 e) de toutes autres prestations en sa faveur prévues par les lois et règlements.
-3 Les biens immobiliers de l’Hospice général peuvent être aliénés conformément aux dispositions de l’article 80A de la constitution et de l’article 41, alinéa 1, de la loi générale sur le
-logement et la protection des locataires, du 4 décembre 1977.
-Art. 7 Subvention cantonale
-Le Conseil d'Etat inscrit la contribution annuelle, telle qu'elle est déterminée dans le mandat de prestations, au budget de l'Etat de Genève.
+3 Les biens immobiliers de l’Hospice général peuvent être aliénés conformément aux dispositions de l’article 98 de la constitution et de l’article 41, alinéa 1, de la loi générale sur le
+logement et la protection des locataires, du 4 décembre 1977.(7)
+Art. 7 (7) Subvention cantonale
+Le Conseil d’Etat inscrit la contribution annuelle au budget de l’Etat de Genève permettant de garantir les prestations de l’Hospice général, en conformité avec l’article 215 de la
+constitution.
 
 Titre II Organes et organisation
 Chapitre I Organes
@@ -91,9 +92,9 @@ Art. 10 Représentant du département
 2 Il obtient l'ensemble des documents remis au conseil d'administration.
 3 Il assure notamment la communication des informations entre le conseil d'administration et le département.
 Art. 11 Qualifications des administrateurs
+
 1 Le conseil d’administration de l’Hospice général comprend des membres aux compétences spécifiques dans les différents domaines d'activité de l'établissement ainsi qu'en matière
 de gestion d'un établissement de cette importance.
-
 2 Sa composition doit refléter, dans la mesure du possible, les différentes composantes de la vie économique et sociale du canton.
 3 Les membres doivent être dotés des aptitudes nécessaires pour garantir la formation de décisions dans le cadre d'un échange de vues pertinent avec la direction.
 4 Ils doivent exercer leur mandat de manière indépendante.
@@ -179,9 +180,9 @@ attributions du conseil d’administration;
 e) elle informe le conseil d'administration de tout fait qui relève des attributions de celui-ci.
 
 Chapitre IV Organe de révision
+
 Art. 22 Organe de révision
 1 L'organe de révision est nommé, en principe, pour une période initiale de 2 ans, renouvelable deux fois.
-
 2 Il révise les comptes de l'établissement annuellement.
 3 Il s'acquitte des tâches que la loi lui attribue selon les directives et le cahier des charges édictés à son intention par le conseil d'administration et collabore de manière appropriée avec
 les personnes responsables du contrôle interne.
@@ -283,6 +284,7 @@ Entrée en vigueur
 04.10.2013
 15.02.2014
 13.03.2014
+23.01.2015
 
 01.01.2011
 31.08.2010
@@ -290,6 +292,7 @@ Entrée en vigueur
 01.01.2014
 15.02.2014
 01.06.2014
+21.03.2015
 
 Modifications :
 1. n.t. : 24/7
@@ -298,3 +301,4 @@ Modifications :
 4. n.t. : 30/1, 31; a. : 30/2b
 5. n.t. : rectification selon 7C/1, B 2 05 (5/1)
 6. a. : 22/5
+7. n.t. : cons., 2/1, 3/1, 6/3, 7
