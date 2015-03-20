@@ -3,45 +3,45 @@ jurisdiction: "GE"
 number: "M 4 03.0"
 title: "Loi approuvant le concordat sur la pêche dans le lac Léman"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/178371/fr"
+version: "2015-03-21"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_m4_03p0.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31699"
-format: "pdf"
+format: "portal-html"
 ---
 
-Loi approuvant le concordat sur la pêche dans le
-lac Léman
-(L-CPL)
+**Dernières modifications au 21 mars 2015**
 
-M 4 03.0
+Loi approuvant le concordat sur la pêche dans le lac Léman<br>(L-CPL)
 
-Tableau historique
-du 1 er décembre 2000
-(Entrée en vigueur : 1 er janvier 2001)
+du 1<sup>er</sup> décembre 2000
+
+(Entrée en vigueur : 1<sup>er</sup> janvier 2001)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l'article 99 de la constitution de la République et canton de Genève, du 24 mai 1847;
-vu l'article 2, lettre f, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985,
+
+vu l’article 93 de la constitution de la République et canton de Genève, du 14 octobre 2012;[^1]
+
+vu l’article 2, lettre f, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985,
+
 décrète ce qui suit :
-Art. 1 Approbation
+
+###### Art. 1 Approbation
+
 Le concordat, du 7 octobre 1999, entre les cantons du Valais, Vaud et Genève sur la pêche dans le lac Léman et dont le texte est annexé à la présente loi, est approuvé.
-Art. 2 Clause abrogatoire
+
+###### Art. 2 Clause abrogatoire
+
 Le concordat sur la pêche dans le lac Léman, du 4 juin 1984, est abrogé.
-Art. 3 Entrée en vigueur
-Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
-RSG
+###### Art. 3 Entrée en vigueur
 
-Intitulé
+Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
-M 4 03.0
+# Tableau des modifications
 
-L approuvant le concordat sur la pêche dans le lac Léman
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| M 4 03.0 L approuvant le concordat sur la pêche dans le lac Léman | 01.12.2000 | 01.01.2001 |
+| Modification : |  |  |
 
-Modification : néant
-
-Date d'adoption
-01.12.2000
-
-Entrée en vigueur
-01.01.2001
+[^1]: *n.t.* : 1°cons. (adopté 23.01.2015, en vigueur 21.03.2015)
