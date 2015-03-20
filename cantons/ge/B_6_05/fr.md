@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2015-01-17"
-source: "https://www.lexfind.ch/tolv/176013/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/176014/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -306,8 +306,8 @@ Majorité simple
 1 En règle générale, les décisions du conseil municipal sont prises à la majorité simple.
 Majorité qualifiée
 
-2 Les délibérations portant sur la clause d’urgence, l’achat ou la vente d’immeubles, l’échange ou le partage de biens communaux, la constitution de servitudes ou d’autres droits réels,
-ainsi que les emprunts et les cautionnements communaux ne peuvent être prises qu’à la majorité absolue des membres présents.
+2 Les délibérations portant sur l’achat ou la vente d’immeubles, l’échange ou le partage de biens communaux, la constitution de servitudes ou d’autres droits réels, ainsi que les
+emprunts et les cautionnements communaux ne peuvent être prises qu’à la majorité absolue des membres présents. L’article 32 est réservé.(45)
 Ville de Genève
 
 3 La disposition de l’alinéa 2 ne s’applique pas à la Ville de Genève.
@@ -951,10 +951,12 @@ Entrée en vigueur
 11.04.2014
 15.05.2014
 14.11.2014
+23.01.2015
 
 14.06.2014
 15.05.2014
 17.01.2015
+21.03.2015
 
 Modifications :
 1. n.t. : 86/2
@@ -1010,3 +1012,4 @@ n.t. : 30/1k 5°, 83/1
 42. n.t. : 6, 39/2
 43. n.t. : rectification selon 7C/1, B 2 05 (49)
 44. n.t. : 36C/1
+45. n.t. : 20/2
