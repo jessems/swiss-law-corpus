@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 11"
 title: "Loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/177772/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/177773/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31640"
 format: "pdf"
 ---
@@ -21,7 +21,6 @@ du 15 mai 1998
 (Entrée en vigueur : 11 juillet 1998)
 
 Le GRAND CONSEIL de la République et canton de Genève
-vu l’article 175 de la constitution de la République et canton de Genève, du 24 mai 1847;
 vu la loi sur les fondations de droit public, du 15 novembre 1958;
 vu l’article 1 de la loi sur l’office de l’enfance et de la jeunesse (5), du 28 juin 1958,
 décrète ce qui suit :
@@ -145,11 +144,13 @@ Entrée en vigueur
 18.05.2010
 23.09.2011
 03.06.2013
+23.01.2015
 
 10.02.2009
 18.05.2010
 22.11.2011
 03.06.2013
+21.03.2015
 
 Modifications :
 1. n. : 2A, 5/2, ( d. : 6/2-5 >> 6/3-6) 6/2, 8/2;
@@ -158,3 +159,4 @@ n.t. : 1, 4, 6/4, 14/2
 3. n.t. : rectification selon 7C/1, B 2 05 (11/2)
 4. n. : 7A
 5. n.t. : rectification selon 7C/1, B 2 05 (3°cons.)
+6. a. : 1°cons.
