@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 15"
 title: "Loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/174860/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/174861/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31365"
 format: "pdf"
 ---
@@ -27,15 +27,16 @@ Le Conseil d’Etat exerce le pouvoir exécutif. Il prend les décisions de sa c
 Art. 2 (1) Compétences déléguées
 1 Il règle les attributions des départements, en constituant des offices ou des services et en leur déléguant les compétences nécessaires.
 2 Lorsque des attributions leur ont été conférées directement par la loi, les départements, les offices ou les services les exercent sous l’autorité du Conseil d’Etat.
-Compétence décisionnelle déléguée au Conseil d'Etat
+Compétence décisionnelle déléguée au Conseil d’Etat
 
-3 Lorsque la loi attribue une compétence au Conseil d'Etat, celui-ci peut la déléguer, par voie réglementaire, à un département, un service ou une autre entité subordonnée, sauf si la loi
-interdit expressément la sous-délégation de cette compétence. Dans tous les cas, les pouvoirs conférés au Conseil d'Etat par la constitution de la République et canton de Genève, du
-24 mai 1847, sont réservés.(2)
-Compétence décisionnelle déléguée à une entité subordonnée au Conseil d'Etat
+3 Lorsque la loi attribue une compétence au Conseil d’Etat, celui-ci peut la déléguer, par voie réglementaire, à un département, un service ou une autre entité subordonnée, sauf si la loi
+interdit expressément la sous-délégation de cette compétence. Dans tous les cas, les pouvoirs conférés au Conseil d’Etat par la constitution de la République et canton de Genève, du
+14 octobre 2012, sont réservés.(5)
+Compétence décisionnelle déléguée à une entité subordonnée au Conseil d’Etat
 
-4 Lorsque la loi attribue directement une compétence à un département, un service ou une autre entité subordonnée au Conseil d'Etat, celui-ci peut, en vertu des pouvoirs généraux qui
-lui sont conférés par la constitution de la République et canton de Genève, du 24 mai 1847, attribuer, par voie réglementaire, cette compétence à un autre département ou service. (2)
+4 Lorsque la loi attribue directement une compétence à un département, un service ou une autre entité subordonnée au Conseil d’Etat, celui-ci peut, en vertu des pouvoirs généraux qui
+lui sont conférés par la constitution de la République et canton de Genève, du 14 octobre 2012, attribuer, par voie réglementaire, cette compétence à un autre département ou
+service.(5)
 Compétence réglementaire, de surveillance et de juridiction administrative
 
 5 Le Conseil d'Etat ne peut pas déléguer à un département :
@@ -98,10 +99,12 @@ Entrée en vigueur
 02.07.2010
 26.04.2013
 04.10.2013
+23.01.2015
 
 31.08.2010
 01.06.2013
 01.01.2014
+21.03.2015
 
 Modifications :
 1. Restructuration de la loi en plusieurs articles : article unique/1 >> 1, article unique/2-3 >> 2, article unique/4 >> 3;
@@ -109,3 +112,4 @@ n. : 4, 5
 2. n. : 2/3, 2/4, 2/5; n.t. : 3
 3. n. : 6; n.t. : cons.
 4. n. : 7, 8, 9
+5. n.t. : 2/3, 2/4
