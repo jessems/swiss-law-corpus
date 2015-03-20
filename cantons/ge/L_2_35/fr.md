@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 35"
 title: "Loi sur l’organisation des Services industriels de Genève"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/175716/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/175717/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31448"
 format: "pdf"
 ---
@@ -285,8 +285,8 @@ Art. 29 Crédit
 2 Les emprunts sont soumis à l’approbation du Conseil d’Etat lorsque leur montant dépasse 5 000 000 F ou que leur durée excède 3 ans.
 Art. 30 Etudes et travaux pour l’Etat, la Ville de Genève et les autres communes genevoises
 1 Les Services industriels étudient et exécutent les travaux relevant de leur but qui leur sont demandés par l’Etat, la Ville de Genève et les autres communes genevoises. Pour la
-réalisation des éléments de base du programme d’équipement fixés par les plans localisés de quartier, ils se conforment au délai fixé par les articles 3, alinéa 11, de la loi générale sur
-les zones de développement, du 26 juin 1957, et 3, alinéa 11, de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 29 mars 1929. (8)
+réalisation des éléments de base du programme d’équipement fixés par les plans localisés de quartier, ils se conforment au délai fixé par les articles 3, alinéa 13, de la loi générale sur
+les zones de développement, du 26 juin 1957, et 3, alinéa 12, de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 29 mars 1929. (22)
 2 Ils facturent leurs prestations au prix de revient.
 Art. 31(4) Fournitures à l’Etat, à la Ville de Genève et aux autres communes genevoises
 1 Les Services industriels procurent à l’Etat, à la Ville de Genève et aux autres communes genevoises, l’eau, le gaz et l’électricité à des tarifs réduits comportant les rabais suivants sur
@@ -441,6 +441,7 @@ n.t. : 1/1, 1/5, 16/2i, 16/2q, 25/2, 38/a
 a. annulation de la loi 10900 (ad 42/8)
 (Arrêt TF 2C_226/2012)
 21. n.t. : 24, 37/b; a. : 25
+22. n.t. : 30/1
 
 20.11.1998
 17.12.1998
@@ -488,7 +489,9 @@ a. annulation de la loi 10900 (ad 42/8)
 10.06.2013
 
 04.10.2013
+23.01.2015
 
 01.01.2014
+21.03.2015
 
 Modifications et commentaire :
