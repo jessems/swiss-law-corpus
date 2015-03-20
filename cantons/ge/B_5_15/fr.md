@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/175948/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/175949/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
@@ -40,12 +40,6 @@ Chapitre I Détermination
 Art. 2 (29) Echelle des traitements
 1 Les traitements annuels, 13 e salaire inclus, sont déterminés selon l'échelle suivante, état au 31 décembre 2007 :
 Classe
-Pos.
-1 à 3 et
-Augmentations 12 à 22
-annuelles
-Pos.
-4 à 11
 
 4
 
@@ -55,6 +49,12 @@ Pos.
 
 7
 
+Pos.
+Augmentations
+1 à 3 et
+annuelles
+12 à 22
+
 564
 
 562
@@ -62,6 +62,9 @@ Pos.
 566
 
 591
+
+Pos.
+4 à 11
 
 1'493 1'490 1'498 1'565
 
@@ -159,12 +162,6 @@ Position
 70'574 72'804 75'310 78'690
 
 Classe
-Pos.
-1 à 3 et
-Augmentations 12 à 22
-annuelles
-Pos.
-4 à 11
 
 8
 
@@ -180,6 +177,12 @@ Pos.
 
 14
 
+Pos.
+Augmentations
+1 à 3 et
+annuelles
+12 à 22
+
 618
 
 633
@@ -194,12 +197,12 @@ Pos.
 
 788
 
-1'636 1'676 1'751 1'830 1'912
-
-1'998
+1'636 1'676 1'751 1'830 1'912 1'998
 
 2'088
 
+Pos.
+4 à 11
 Position
 0
 
@@ -294,12 +297,6 @@ Position
 82'241 85'494 89'330 93'354 97'552 101'934 106'523
 
 Classe
-Pos.
-1 à 3 et
-Augmentations 12 à 22
-annuelles
-Pos.
-4 à 11
 
 15
 
@@ -315,6 +312,12 @@ Pos.
 
 21
 
+Pos.
+Augmentations
+1 à 3 et
+annuelles
+12 à 22
+
 824
 
 861
@@ -329,7 +332,8 @@ Pos.
 
 1'073
 
-2'182
+Pos.
+4 à 11
 
 2'280
 
@@ -342,6 +346,8 @@ Pos.
 2'719
 
 2'842
+
+2'182
 
 Position
 0
@@ -437,12 +443,6 @@ Position
 111'325 116'331 121'573 127'035 132'746 138'731 144'976
 
 Classe
-Pos.
-1 à 3 et
-Augmentations 12 à 22
-annuelles
-Pos.
-4 à 11
 
 22
 
@@ -456,6 +456,12 @@ Pos.
 
 27
 
+Pos.
+Augmentations
+1 à 3 et
+annuelles
+12 à 22
+
 1'121
 
 1'171
@@ -468,7 +474,8 @@ Pos.
 
 1'397
 
-2'970
+Pos.
+4 à 11
 
 3'103
 
@@ -479,6 +486,8 @@ Pos.
 3'541
 
 3'701
+
+2'970
 
 Position
 0
@@ -588,11 +597,10 @@ Classe
 33
 
 Pos.
+Augmentations
 1 à 3 et
-Augmentations 12 à 22
 annuelles
-Pos.
-4 à 11
+12 à 22
 
 1'460
 
@@ -606,7 +614,8 @@ Pos.
 
 1'819
 
-3'867
+Pos.
+4 à 11
 
 4'041
 
@@ -619,6 +628,9 @@ Pos.
 4'819
 
 Position
+
+3'867
+
 0
 
 145'908 152'474 159'336 166'506 173'999 181'828
@@ -737,7 +749,7 @@ Art. 3 Traitements « hors classes »
 1 Le Conseil d’Etat peut, pour tenir compte de circonstances exceptionnelles, attribuer aux titulaires de certaines fonctions exigeant des connaissances tout à fait spéciales ou
 comportant des responsabilités particulièrement importantes un traitement annuel « hors classes » qu’il fixe lui-même sans être tenu de se conformer aux minimums ou aux maximums
 prévus à l’article 2.
-2 Il ne peut prendre une telle décision que sous réserve de l’article 119 de la constitution de la République et canton de Genève, du 24 mai 1847.
+2 Il ne peut prendre une telle décision que sous réserve de l’article 96 de la constitution de la République et canton de Genève, du 14 octobre 2012. (43)
 3 Les autres autorités ou organes de nomination doivent préalablement requérir l’approbation du Conseil d’Etat agissant en sa qualité d’autorité de surveillance sur l’application de la
 présente loi.
 Art. 4 Classement des fonctions
@@ -771,13 +783,13 @@ Rémunérations complémentaires
 ou d’indemnités quelconques, sans que ceux-ci soient fixés par l’autorité ou l’organe de nomination ou d’engagement.
 3 Les rémunérations complémentaires doivent être prévues au budget et figurer dans les états financiers de l'exercice écoulé. (42)
 Art. 10(2) Droit au traitement
-
 1 Le droit au traitement prend naissance le jour de l’entrée en fonctions et s’éteint le jour de la cessation des rapports de service.
 2 Le traitement est payé en 13 mensualités égales. (29)
 Art. 11(7) Traitement initial
 1 Durant une période probatoire, le traitement initial peut se situer au-dessous de celui fixé pour la fonction.
 2 L’autorité ou l’organe d’engagement ou de nomination fixe la durée de la période probatoire. Il détermine également le traitement initial en tenant compte, notamment, de l’âge de la
 personne candidate, des années consacrées à l’éducation des enfants, de l’absence de qualifications professionnelles requises ou, à l’inverse, de l’expérience professionnelle
+
 antérieure à l’engagement. (19)
 3 A l’échéance de la période probatoire et s’il donne satisfaction, le membre du personnel accède à sa classe de fonction. Les conséquences de l’absence de qualification
 professionnelle sont réservées.
@@ -865,6 +877,7 @@ Art. 20(2) Gratification pour années de service
 1 Les membres du personnel reçoivent, après 25 ans de service, une gratification de 2 000 F. Une nouvelle gratification de 2 000 F leur est versée après 30 ans de service. (13)
 2 Les années de service sont comptées conformément aux dispositions de l’article 17.
 3 Au 1 er janvier 1990, tous les membres du personnel qui ont plus de 25 ans de service reçoivent une gratification de 2 000 F. (13)
+
 Art. 21(30) Allocation à la naissance
 Les membres du personnel reçoivent une allocation de 500 F lors de la naissance ou de l’adoption de chacun de leurs enfants, sans préjudice des prestations prévues par la loi sur les
 allocations familiales, du 1er mars 1996.
@@ -933,7 +946,6 @@ membres de la communauté universitaire qui assument des responsabilités partic
 4 Le Conseil d’Etat peut autoriser, sur dérogation et dans l’intérêt de l’enseignement et de la recherche, le rectorat à dépasser le traitement maximum pour la fonction afin de s’assurer
 ou de conserver la collaboration d’une professeure éminente ou d’un professeur éminent.
 Art. 40(40) Compétences du Conseil d’Etat et de la Haute école spécialisée de Suisse occidentale – Genève
-
 1 La Haute école spécialisée de Suisse occidentale – Genève fixe dans le règlement interne sur le personnel le traitement des enseignantes et enseignants et des collaboratrices et
 collaborateurs de l’enseignement et de la recherche.
 2 La Haute école spécialisée de Suisse occidentale – Genève fixe, dans le règlement interne sur le personnel et selon l’importance des responsabilités assumées, les indemnités
@@ -1068,6 +1080,7 @@ vigueur
 29.08.2013
 03.10.2013
 04.10.2013
+23.01.2015
 
 25.08.2009
 01.06.2010
@@ -1082,6 +1095,7 @@ vigueur
 01.04.2014
 01.01.2014
 01.01.2014
+21.03.2015
 
 Modifications :
 1. n. : (d. : chap. IV (15-18) >> chap. V (28‑31) ) chap. IV (15-27), 32;
@@ -1138,3 +1152,4 @@ a. : 17/4, 19
 40. n. : 40; n.t. : 1/1c, titre V
 41. n.t. : 23
 42. n.t. : 9/3
+43. n.t. : 3/2
