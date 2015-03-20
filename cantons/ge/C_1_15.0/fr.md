@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 15.0"
 title: "Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur la reconnaissance des diplômes de fin d’études"
 lang: "fr"
-version: "2014-11-15"
-source: "https://www.lexfind.ch/tolv/172018/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/172019/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31099"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 24 juin 1994
 (Entrée en vigueur : 1 er janvier 1995)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l’article 99 de la constitution de la République et canton de Genève, du 24 mai 1847,
+vu l’article 93 de la constitution de la République et canton de Genève, du 14 octobre 2012, (8)
 décrète ce qui suit :
 Art. 1 (2) Adhésion
 1 Le Conseil d'Etat est autorisé à adhérer, au nom de la République et canton de Genève, à l'accord intercantonal sur la reconnaissance des diplômes de fin d’études, du 18 février
@@ -69,6 +69,7 @@ de fin d’études
 18.05.2010
 15.05.2014
 19.09.1014
+23.01.2015
 
 01.01.1995
 30.05.2006
@@ -78,6 +79,7 @@ de fin d’études
 18.05.2010
 15.05.2014
 15.11.2014
+21.03.2015
 
 Modifications et commentaire :
 a. ad 3 : (modification à une autre loi)
@@ -88,3 +90,4 @@ a. ad 3 : (modification à une autre loi)
 5. n.t. : rectification selon 7C/1, B 2 05 (2/2, 3A/1)
 6. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 7. n. : 1/3
+8. n.t. : cons.
