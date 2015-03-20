@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 lang: "fr"
-version: "2014-01-23"
-source: "https://www.lexfind.ch/tolv/179621/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/179622/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31840"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 20 février 2009
 (Entrée en vigueur : 1 er janvier 2010)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l'article 125A, alinéa 3, de la constitution de la République et canton de Genève, du 24 mai 1847,
+vu l’article 184, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012, (5)
 décrète ce qui suit :
 
 Chapitre I Agents de la police municipale
@@ -183,8 +183,10 @@ auxiliaires des communes
 01.09.2013
 
 23.01.2014
+23.01.2015
 
 23.01.2014
+21.03.2015
 
 Modifications :
 1. n.t. : 11/5, 18/2 phr. 3
@@ -192,3 +194,4 @@ Modifications :
 3. n. : 10A, ( d. : 11/4-5 >> 11/5-6) 11/4, 11A;
 n.t. : 1, 5/2, 5/4, 9, 10 phr. 1, 10/b, 11/2, 11/3
 4. n.t. : rectification selon 216A/3a, B 1 01 (11)
+5. n.t. : cons.
