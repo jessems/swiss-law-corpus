@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45"
 title: "Loi sur les chiens"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/173171/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/173174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31214"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 18 mars 2011
 Le GRAND CONSEIL de la République et canton de Genève,
 vu la loi fédérale sur la protection des animaux, du 16 décembre 2005;
 vu la loi fédérale sur les épizooties, du 1 er juillet 1966;
-vu l'article 178C de la constitution de la République et canton de Genève, du 24 mai 1847,
+vu l’article 177 de la constitution de la République et canton de Genève, du 14 octobre 2012, (3)
 décrète ce qui suit :
 
 Chapitre I Dispositions générales
@@ -245,7 +245,7 @@ Art. 34 Contenu et utilisation
 2 Cette banque de données sert également de base pour l’établissement du registre fiscal en vue de la perception des impôts cantonal et communal sur les chiens. A cette fin, les
 détenteurs de chiens sont identifiés au moyen d’un numéro d’identification personnel commun délivré par l’office cantonal de la population et des migrations (2). Les dispositions de la
 loi instituant les numéros d’identification personnels communs, du 20 septembre 2013, sont applicables. (1)
-3 Sur demande du département, les données actualisées relatives aux détenteurs lui sont communiquées par l’office cantonal de la population et des migrations (2).(1)
+3 Sur demande du département, les données actualisées relatives aux détenteurs lui sont communiquées par l’office cantonal de la population et des migrations (2).
 Art. 35 Accès aux données
 1 Les autorités chargées de la taxation et de la délivrance de la marque de contrôle ainsi que les agents de la force publique, les gardes-faune et les agents de la police municipale
 peuvent obtenir la communication des données contenues dans la banque de données et exploiter celles-ci dans la mesure nécessaire à l'accomplissement de leurs tâches légales.
@@ -352,10 +352,13 @@ Entrée en vigueur
 01.12.2013
 
 15.02.2014
+23.01.2015
 
 15.02.2014
+21.03.2015
 
 Modifications :
 1. n. : 34/3, (d. : 35/2 >> 35/3) 35/2;
 n.t. : 28/3, 34/2
 2. n.t. : rectification selon 7C/1, B 2 05 (28/3, 34/2, 34/3, 35/2)
+3. n.t. : 3°cons.
