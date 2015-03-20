@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 18"
 title: "Loi sur l'interdiction de fumer dans les lieux publics"
 lang: "fr"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/179503/fr"
+version: "2015-03-21"
+source: "https://www.lexfind.ch/tolv/179504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31826"
 format: "pdf"
 ---
@@ -20,12 +20,12 @@ du 22 janvier 2009
 (Entrée en vigueur : 31 octobre 2009)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l'article 178B de la constitution de la République et canton de Genève, du 24 mai 1847 (ci-après : la constitution),
+vu l’article 176 de la constitution de la République et canton de Genève, du 14 octobre 2012 (ci-après : la constitution), (4)
 décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 But
-1 La présente loi a pour but de protéger la population contre le tabagisme passif et de mettre en œuvre l'interdiction de fumer prévue par l'article 178B de la constitution.
+1 La présente loi a pour but de protéger la population contre le tabagisme passif et de mettre en œuvre l’interdiction de fumer prévue par l’article 176 de la constitution. (4)
 2 Les dispositions fédérales sur la protection contre le tabagisme passif et la protection du travailleur sont réservées.
 Art. 2 Principe
 1 Il est interdit de fumer dans les lieux publics ou accessibles au public, intérieurs ou fermés (ci-après : lieux publics).
@@ -127,12 +127,15 @@ Entrée en vigueur
 01.05.2012
 20.09.2013
 29.11.2013
+23.01.2015
 
 01.05.2012
 16.11.2013
 01.02.2014
+21.03.2015
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4/2)
 2. n. : 7/5
 3. n. : 8A
+4. n.t. : cons., 1/1
