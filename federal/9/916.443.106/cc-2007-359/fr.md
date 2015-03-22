@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150310-fr-pdf-a.pdf"
+version: "2015-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150323/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150323-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 10 mars 2015)
+du 16 mai 2007 (Etat le 23 mars 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -269,10 +269,10 @@ du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
 24 sept. 2014 (RO 2014 3139), du 7 oct. 2014 (RO 2014 3191), du 10 nov. 2014
 (RO 2014 4051), du 2 déc. 2014 (RO 2014 4413), du 10 déc. 2014 (RO 2014 4679),
 du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014 (RO 2014 4517), du 17 déc. 2014
-(RO 2015 43), du 9 fév. 2015 (RO 2015 561), du 10 fév. 2015 (RO 2015 565), du 17 fév.
-2015 (RO 2015 633), du 26 fév. 2015, en vigueur depuis le 28 dév. 2015 (RO 2015 725),
-du 5 mars 2015 (RO 2015 793) et du 6 mars 2015, en vigueur depuis le 10 mars 2015
-(RO 2015 795).
+(RO 2015 43), du 9 fév. 2015 (RO 2015 561), du 10 fév. 2015 (RO 2015 565), du
+17 fév. 2015 (RO 2015 633), du 26 fév. 2015, en vigueur depuis le 28 dév. 2015
+(RO 2015 725), du 5 mars 2015 (RO 2015 793), du 6 mars 2015 (RO 2015 795) et du
+13 mars 2015, en vigueur depuis le 23 mars 2015 (RO 2015 931).
 
 916.443.106
 
@@ -768,9 +768,8 @@ modifiée en dernier lieu par la décision d’exécution
 2. équidés
 
 Directive 2009/156/CE du Conseil du 30 novembre 2009
-relative aux conditions de police sanitaire régissant les
-mouvements d’équidés et les importations d’équidés en
-provenance des pays tiers, JO L 192 du 23.7.2010, p. 1 ;
+relative aux conditions de police sanitaire régissant les mouvements d’équidés et les importations d’équidés en provenance
+des pays tiers, JO L 192 du 23.7.2010, p. 1;
 modifiée en dernier lieu par la directive 2013/20/UE, JO L 158
 du 10.6.2013, p. 234.
 Décision 2010/57/UE de la Commission du 3 février 2010
@@ -778,6 +777,21 @@ Décision 2010/57/UE de la Commission du 3 février 2010
 transportés à travers les territoires mentionnés à l’annexe I de
 la directive 97/78/CE du Conseil, version du JO L 32 du
 4.2.2010, p. 9.
+Règlement d’exécution (UE) 2015/262 de la Commission du
+17 février 2015 établissant des règles conformément aux
+directives du Conseil 90/427/CEE et 2009/156/CE en ce qui
+concerne les méthodes d’identification des équidés (règlement
+sur le passeport équin), version du JO L 59 du 3.3.2015, p. 1.
+
+11
+
+916.443.106
+
+Production agricole
+
+Catégorie
+
+Texte législatif de l’UE
 
 3. chevaux enregistrés
 
@@ -791,16 +805,6 @@ Décision 2008/698/CE de la Commission du 8 août 2008
 concernant l’admission temporaire et les importations dans la
 Communauté de chevaux enregistrés en provenance d’Afrique
 du Sud, version du JO L 235 du 2.9.2008, p. 16.
-
-11
-
-916.443.106
-
-Production agricole
-
-Catégorie
-
-Texte législatif de l’UE
 
 4. chevaux enregistrés en
 vue des courses, de la
@@ -863,6 +867,16 @@ JO L 57 du 28.2.2006, p. 19;
 modifiée en dernier lieu par la décision d’exécution
 2013/309/UE, JO L 172 du 25.6.2013, p. 32.
 
+12
+
+916.443.106
+
+O sur les contrôles OITE
+
+Catégorie
+
+Texte législatif de l’UE
+
 9. sperme d’animaux
 domestiques de l’espèce
 bovine
@@ -880,16 +894,6 @@ porcine en provenance du Canada et modifiant la décision
 2004/639/CE, JO L 93 du 12.4.2005, p. 34;
 modifiée en dernier lieu par la décision d’exécution
 2011/630/UE, JO L 247 du 24.9.2011, p. 32.
-
-12
-
-916.443.106
-
-O sur les contrôles OITE
-
-Catégorie
-
-Texte législatif de l’UE
 
 10. sperme de porcs
 domestiques
@@ -940,6 +944,16 @@ propriétaire, JO L 8 du 13.1.2007, p. 29;
 modifiée en dernier lieu par la décision d’exécution
 2013/635/UE, JO L 293 du 5.11.2013, p. 40.
 
+13
+
+916.443.106
+
+Production agricole
+
+Catégorie
+
+Texte législatif de l’UE
+
 14. chiens, chats et furets
 
 Décision 2005/64/CE de la Commission du 26 janvier 2005
@@ -953,16 +967,6 @@ en provenance desquels les importations de chiens, de chats et
 de furets sont autorisées ainsi que le modèle du certificat
 sanitaire devant accompagner ces importations, version du
 JO L 281 du 23.10.2013, p. 20.
-
-13
-
-916.443.106
-
-Production agricole
-
-Catégorie
-
-Texte législatif de l’UE
 
 15. viandes de lapins
 d’élevage, de léporidés
@@ -1026,6 +1030,16 @@ no 854/2004, JO L 338 du 22.12.2005, p. 27;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 1012/2012, JO L 306 du 6.11.2012, p. 1.
 
+14
+
+916.443.106
+
+O sur les contrôles OITE
+
+Catégorie
+
+Texte législatif de l’UE
+
 19. lait et produits laitiers
 
 Règlement (UE) no 605/2010 de la Commission du
@@ -1036,16 +1050,6 @@ cru et de produits laitiers destinés à la consommation humaine,
 JO L 175 du 10.7.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 209/2014, JO L 66 du 6.3.2014, p. 11.
-
-14
-
-916.443.106
-
-O sur les contrôles OITE
-
-Catégorie
-
-Texte législatif de l’UE
 
 20. boyaux d’animaux pour
 enveloppes à saucisses
@@ -1090,6 +1094,16 @@ directive, JO L 54 du 26.2.2011, p. 1;
 modifié en dernier lieu par le règlement (UE) 2015/9, JO L 3
 du 7.1.2015, p. 10.
 
+15
+
+916.443.106
+
+Production agricole
+
+Catégorie
+
+Texte législatif de l’UE
+
 22. poissons, mollusques
 crustacés d’aquaculture et
 produits de ces animaux et
@@ -1110,16 +1124,6 @@ Décision 2008/946/CE de la Commission du 12 décembre
 en ce qui concerne les exigences liées à la mise en quarantaine
 des animaux d’aquaculture, version du JO L 337 du
 16.12.2008, p. 94.
-
-15
-
-916.443.106
-
-Production agricole
-
-Catégorie
-
-Texte législatif de l’UE
 
 23. produits de la pêche et
 d’aquaculture, mollusques
@@ -1172,6 +1176,16 @@ p. 74;
 modifiée en dernier lieu par la décision d’exécution
 2014/802/UE, JO L 331 du 18.11.2014, p. 28.
 
+16
+
+916.443.106
+
+O sur les contrôles OITE
+
+Catégorie
+
+Texte législatif de l’UE
+
 26. miel et autres produits de
 l’apiculture
 
@@ -1187,16 +1201,6 @@ Conseil et modifiant les règlements (CE) no 853/2004 et (CE)
 no 854/2004, JO L 338 du 22.12.2005, p. 27;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 1012/2012, JO L 306 du 6.11.2012, p. 1.
-
-16
-
-916.443.106
-
-O sur les contrôles OITE
-
-Catégorie
-
-Texte législatif de l’UE
 
 27. denrées alimentaires
 contenant à la fois des
@@ -1236,6 +1240,16 @@ Catégorie
 
 Texte législatif de l’UE
 
+17
+
+916.443.106
+
+Production agricole
+
+Catégorie
+
+Texte législatif de l’UE
+
 1. produits d’origine animale
 
 Décision 2002/994/CE de la Commission du
@@ -1252,16 +1266,6 @@ de l’accident survenu à la centrale nucléaire de Fukushima,
 JO L 95 du 29.3.2014, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
 2015/328, JO L 58 du 3.3.2015, p. 50.
-
-17
-
-916.443.106
-
-Production agricole
-
-Catégorie
-
-Texte législatif de l’UE
 
 2. porcs domestiques vivants
 
