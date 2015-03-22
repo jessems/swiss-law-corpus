@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.107"
 title: "Arrêté sur les opérations mécaniques lourdes dans les milieux naturels"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/61649/fr"
+version: "2015-03-23"
+source: "https://www.lexfind.ch/tolv/61653/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11649"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ sur les opérations mécaniques lourdes dans les milieux
 naturels
 
 Etat au
-er
-1 août 2013
+23 mars 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de la nature (LPN), du 1er juillet 19661);
@@ -45,16 +44,19 @@ girobroyage (ci-après: opérations mécaniques).
 
 Autorisation
 
-Art. 26) 1Les opérations mécaniques sont soumises à autorisation du
-Département du développement territorial et de l'environnement (ci-après: le
-département):
-a) dans les pâturages situés en zone de montagne et en zone d'estivage;
-b) dans les sites naturels et paysagers d'importance nationale désignés par le
-Conseil fédéral (inventaire IFP);
-c) dans les périmètres figurant dans les données de base de l'inventaire
-fédéral des prairies et pâturages secs d'importance nationale, mais non
-retenus dans ledit inventaire;
+Art. 26) 1Les opérations mécaniques entreprises hors de la zone à bâtir dans
+les prairies permanentes et les pâturages sont soumises à autorisation du
+Département du développement territorial et de l'environnement7) (ci-après: le
+département).
+2
 
+L'autorisation est accordée si aucun intérêt public prépondérant lié à la
+protection de la nature et du paysage ne s'y oppose.
+Interdiction
+
+Art. 38) 1Les opérations mécaniques sont interdites dans les périmètres
+suivants:
+a) les biotopes d'importance nationale désignés par le Conseil fédéral;
 o
 
 FO 2005 N 29
@@ -69,28 +71,19 @@ RSN 910.1
 5)
 RSN 921.10
 6)
-Teneur selon A du 12 mai 2010 (FO 2010 N° 20). La désignation du département a été
-adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+Teneur selon A du 12 mai 2010 (FO 2010 N° 20) et A du 23 mars 2015 (FO 2015 N° 12)
+avec effet immédiat
+7)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
-1 août 2013.
+(FO 2013 N° 31), avec effet au 1 août 2013.
+8)
+Teneur selon A du 12 mai 2010 (FO 2010 N° 20)
 
 1
 
 461.107
-d) dans les périmètres figurant à l'inventaire des biotopes, objets géologiques
-et sites naturels d'importance régionale que l'Etat entend mettre sous
-protection;
-e) abrogée.
-2
-
-L'autorisation est accordée si aucun intérêt public prépondérant lié à la
-protection de la nature et du paysage ne s'y oppose.
-Interdiction
-
-Art. 37) 1Les opérations mécaniques sont interdites dans les périmètres
-suivants:
-a) les biotopes d'importance nationale désignés par le Conseil fédéral;
 b) les objets, les zones à protéger et les réserves naturelles délimités en
 application de la LCPN;
 c) les pâturages boisés.
@@ -118,11 +111,24 @@ construire et d'autorisation exceptionnelle de défrichement, demeure réservée
 Procédure et
 coordination
 
-Art. 68) 1Les demandes d'autorisation et de dérogation doivent être motivées
-et adressées à la section nature du service de la faune, des forêts et de la
+Art. 69) 1Les demandes doivent être adressées au plus tard le 31 mai de
+l'année en cours à la section nature du service de la faune, des forêts et de la
 nature (ci-après: la section nature), qui est désignée comme organe de
 coordination.
 2
+
+Elles doivent être motivées et accompagnées d'un plan localisant l'ensemble
+des surfaces concernées par les travaux.
+3
+
+Le cas échéant, ce plan localisera également:
+
+a) les surfaces concernées par les travaux qui atteignent les niveaux de
+qualité de la biodiversité II et III au sens de l'ordonnance sur les paiements
+directs versés dans l'agriculture, du 23 octobre 2013;
+b) les espèces végétales protégées au niveau fédéral ou cantonal se trouvant
+sur les surfaces concernées par les travaux.
+4
 
 La section nature est notamment chargée de:
 
@@ -131,22 +137,11 @@ b) informer les communes;
 c) mettre les dossiers en circulation dans les services concernés;
 d) transmettre les demandes aux autorités appelées à rendre des décisions en
 application d'autres législations.
-3
+5
 
 Sauf justification particulière et sous réserve des autres dispositions
 applicables, le département se prononce sur les demandes d'autorisation dans
-un délai de 30 jours dès réception de la requête dûment motivée, et dans un
-délai de 60 jours sur les demandes de dérogation.
-
-7)
-8)
-
-2
-
-Teneur selon A du 12 mai 2010 (FO 2010 N° 20)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52
-
-461.107
+un délai permettant d'accomplir les travaux durant l'année en cours.
 Exécution, entrée
 en vigueur et
 publication
@@ -158,4 +153,9 @@ immédiatement en vigueur.
 L'arrêté sera publié dans la Feuille officielle et inséré au Recueil de la
 législation neuchâteloise.
 
-3
+9)
+
+2
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 23 mars 2015 (FO 2015 N°
+12) avec effet immédiat
