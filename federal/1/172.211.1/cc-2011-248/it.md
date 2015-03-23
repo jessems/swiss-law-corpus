@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/248"
 title: "Ordinanza del 20 aprile 2011 sull'organizzazione del Dipartimento federale degli affari esteri (OOrg-DFAE)"
 short: "OOrg-DFAE"
 lang: "it"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20150301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20150301-it-pdf-a.pdf"
+version: "2015-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20150324/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20150324-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ degli affari esteri
 172.211.1
 
 (OOrg-DFAE)
-del 20 aprile 2011 (Stato 1° marzo 2015)
+del 20 aprile 201 (Stato 24 marzo 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge del 21 marzo 19971
@@ -523,9 +523,9 @@ f.
 attua insieme alla SECO il decreto federale sul contributo della Svizzera alla
 riduzione delle disparità economiche e sociali nell’Unione europea allargata.29
 
-4 Essa dirige infine il centro di competenza Contratti e acquisti per tutto il DFAE.
+4 ... 30
 
-Art. 9a30
+Art. 9a31
 
 Direzione degli affari europei
 
@@ -533,6 +533,12 @@ Direzione degli affari europei
 
 federazione per le questioni inerenti all’integrazione europea.
 2 Svolge segnatamente le seguenti funzioni:
+
+29
+30
+31
+
+8
 
 a.
 
@@ -557,7 +563,18 @@ e.
 
 informa sulla politica svizzera in materia di integrazione europea, sull’integrazione europea in generale e sul diritto europeo.
 
+Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 357).
+Abrogato dal n. I dell’O del 21 gen. 2015, con effetto dal 1° mar. 2015
+(RU 2015 357). Correzione del 24 mar. 2015 (RU 2015 967).
+Introdotto dal n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore
+dal 1° gen. 2013 (RU 2012 3631).
+
+Organizzazione del DFAE. O
+
 Art. 10
+
+172.211.1
 
 Direzione delle risorse
 
@@ -565,20 +582,6 @@ Direzione delle risorse
 
 DFAE per le questioni relative alle risorse. Essa assicura le risorse, le gestisce e
 fornisce le prestazioni necessarie per una gestione in funzione dei risultati.
-29
-30
-
-8
-
-Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
-(RU 2015 357).
-Introdotto dal n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore
-dal 1° gen. 2013 (RU 2012 3631).
-
-Organizzazione del DFAE. O
-
-172.211.1
-
 2 Persegue in merito i seguenti obiettivi:
 
 a.
@@ -608,12 +611,12 @@ a.
 
 gestisce il personale e le finanze e fornisce prestazioni logistiche e telematiche;
 
-b.31 nomina i capiposto onorari e i viceconsoli onorari che non sono capiposto;
-c.32 provvede alla legislazione, all’applicazione del diritto e alla consulenza giuridica per il DFAE; sono fatte salve le competenze della Direzione del diritto
+b.32 nomina i capiposto onorari e i viceconsoli onorari che non sono capiposto;
+c.33 provvede alla legislazione, all’applicazione del diritto e alla consulenza giuridica per il DFAE; sono fatte salve le competenze della Direzione del diritto
 internazionale pubblico e della SG-DFAE.
 4 Sono subordinati alla Direzione delle risorse:
 
-a.33 l’incaricato della sicurezza delle informazioni, il consulente per la protezione dei dati e il consulente per il principio di trasparenza nel DFAE;
+a.34 l’incaricato della sicurezza delle informazioni, il consulente per la protezione dei dati e il consulente per il principio di trasparenza nel DFAE;
 b.
 
 la Centrale viaggi della Confederazione.
@@ -622,7 +625,6 @@ la Centrale viaggi della Confederazione.
 
 zioni a profitto o su mandato della Confederazione:
 
-31
 32
 33
 34
@@ -636,25 +638,23 @@ b.
 prestazioni di servizi nell’ambito dell’esecuzione dell’allontanamento e
 dell’espulsione di stranieri;
 
-c.
-
-prestazioni di servizi nell’ambito dell’organizzazione di conferenze.34
-
 Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
 (RU 2015 357).
 Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
 (RU 2015 357).
 Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
 (RU 2015 357).
-Nuovo testo giusta il n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
-vigore dal 1° gen. 2013 (RU 2012 3631).
 
 9
 
 172.211.1
-Art. 1135
+c.
 
 Consiglio federale e Amministrazione federale
+
+prestazioni di servizi nell’ambito dell’organizzazione di conferenze.35
+
+Art. 1136
 
 Direzione consolare
 
@@ -665,6 +665,11 @@ clienti. All’interno dell’Amministrazione federale assume un ruolo di coordi
 quale interlocutore centrale per le questioni che riguardano gli Svizzeri all’estero.
 2 Nel perseguire questi obiettivi la Direzione consolare svolge segnatamente le
 seguenti funzioni:
+
+35
+36
+
+10
 
 a.
 
@@ -711,18 +716,8 @@ i.
 gestisce un servizio di consulenza. La consulenza comprende informazioni
 generali sul soggiorno all’estero, l’emigrazione e il rientro in Svizzera.
 
-Sezione 4: Rappresentanze svizzere all’estero
-Art. 12
-1 Le rappresentanze svizzere all’estero tutelano gli interessi della Svizzera negli Stati
-
-ospiti e presso le organizzazioni internazionali. Assicurano all’estero la coerenza
-della politica estera della Svizzera.
-2 Riferiscono alle autorità competenti in Svizzera.
-
-35
-
-10
-
+Nuovo testo giusta il n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
+vigore dal 1° gen. 2013 (RU 2012 3631).
 Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
 (RU 2015 357).
 
@@ -730,6 +725,13 @@ Organizzazione del DFAE. O
 
 172.211.1
 
+Sezione 4: Rappresentanze svizzere all’estero
+Art. 12
+1 Le rappresentanze svizzere all’estero tutelano gli interessi della Svizzera negli Stati
+
+ospiti e presso le organizzazioni internazionali. Assicurano all’estero la coerenza
+della politica estera della Svizzera.
+2 Riferiscono alle autorità competenti in Svizzera.
 3 Curano o fungono da intermediari per le relazioni fra le autorità svizzere ed estere;
 
 sono fatti salvi i settori in cui le autorità svizzere sono autorizzate in virtù di norme
@@ -738,33 +740,33 @@ autorità e gli uffici esteri.
 4 Nell’ambito della loro competenza, forniscono i necessari servizi consolari.
 5 Sono sottoposte alla Direzione politica; sono fatte salve le funzioni di altre Dire-
 
-zioni competenti, in particolare quelle della Direzione delle risorse di cui all’articolo 10.36
+zioni competenti, in particolare quelle della Direzione delle risorse di cui all’articolo 10.37
 
 Sezione 5: …
-Art. 1337
+Art. 1338
 
 Capitolo 3: Disposizioni finali
 Art. 14
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 29 marzo 200038 sull’organizzazione del Dipartimento federale
+L’ordinanza del 29 marzo 200039 sull’organizzazione del Dipartimento federale
 degli affari esteri è abrogata.
 Art. 15
 
 Modifica del diritto vigente
 
-…39
+…40
 Art. 16
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 maggio 2011.
 
-36
 37
 38
 39
+40
 
 Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015
 (RU 2015 357).

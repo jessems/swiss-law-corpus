@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/248"
 title: "Organisationsverordnung vom 20. April 2011 für das Eidgenössische Departement für auswärtige Angelegenheiten (OV-EDA)"
 short: "OV-EDA"
 lang: "de"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20150301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20150301-de-pdf-a.pdf"
+version: "2015-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20150324/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20150324-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für auswärtige Angelegenheiten
 172.211.1
 
 (OV-EDA)
-vom 20. April 2011 (Stand am 1. März 2015)
+vom 20. April 2011 (Stand am 24. März 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -83,8 +83,7 @@ internationalen Verträge mit.
 
 c.
 
-Es ist zuständig für die humanitäre Hilfe des Bundes und gestaltet in
-Zusammenarbeit mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung4 die Entwicklungspolitik des Bundes.
+Es ist zuständig für die humanitäre Hilfe des Bundes und gestaltet in Zusammenarbeit mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung4 die Entwicklungspolitik des Bundes.
 
 d.
 
@@ -155,18 +154,16 @@ als Mitglied des Bundesrates und als Chef oder Chefin des EDA.
 b.
 
 Es plant, koordiniert, kontrolliert und initiiert die Departementsgeschäfte
-und begleitet insbesondere die wichtigen departementsübergreifenden
-Geschäfte.
+und begleitet insbesondere die wichtigen departementsübergreifenden Geschäfte.
 
 c.
 
 Es plant, gestaltet und koordiniert die Information und Kommunikation des
 EDA gegenüber der Öffentlichkeit im In- und Ausland.
 
-d.5 Es stellt die historischen Folgearbeiten im Nachgang zur Unabhängigen
-Expertenkommission «Schweiz – zweiter Weltkrieg» sicher, vertritt das
-EDA in der Kommission für die Veröffentlichung Diplomatischer Dokumente der Schweiz und ist zuständig für die Behandlung aller Gesuche um
-Einsichtnahme in das Archivgut des EDA, das noch einer Schutzfrist unterliegt.
+d.5 Es stellt die historischen Folgearbeiten im Nachgang zur Unabhängigen Expertenkommission «Schweiz – zweiter Weltkrieg» sicher, vertritt das EDA
+in der Kommission für die Veröffentlichung Diplomatischer Dokumente der
+Schweiz und ist zuständig für die Behandlung aller Gesuche um Einsichtnahme in das Archivgut des EDA, das noch einer Schutzfrist unterliegt.
 e.6 Es erfüllt die Aufgaben, die dem EDA durch die Gesetzgebung über die
 Landeskommunikation übertragen werden; namentlich informiert es im
 In- und Ausland über die Aussenpolitik der Schweiz und fördert das Ansehen der Schweiz im Ausland. Es koordiniert seine Tätigkeiten mit entsprechenden Tätigkeiten anderer bundesinterner oder -externer Stellen.
@@ -178,6 +175,7 @@ g.8 Es übt die Aufsicht über die Geschäftsführung des EDA aus.
 h.9 Es stellt im EDA die Chancengleichheit in Bezug auf Geschlecht und Sprache sicher.
 i.10 Es führt das Kompetenzzentrum Verträge und Beschaffungen für das gesamte EDA und übt die Aufsicht über die öffentlichen Beschaffungen und das
 Vertragsmanagement für das EDA aus.
+
 5
 6
 7
@@ -204,8 +202,7 @@ Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
 
 Bundesrat und Bundesverwaltung
 
-j.11 Es führt das «Compliance Office» als Anlaufstelle für Meldungen von
-Unregelmässigkeiten und Missständen, die im Zusammenhang mit EDAAufgaben stehen, und ist in Zusammenarbeit mit der Interdepartementalen
+j.11 Es führt das «Compliance Office» als Anlaufstelle für Meldungen von Unregelmässigkeiten und Missständen, die im Zusammenhang mit EDAAufgaben stehen, und ist in Zusammenarbeit mit der Interdepartementalen
 Arbeitsgruppe zur Korruptionsbekämpfung und mit der Abteilung Sektorielle Aussenpolitiken des EDA für die Korruptions- und Missbrauchsprävention im EDA zuständig.
 k.12 Es nimmt den internen Beschwerdedienst des EDA wahr.
 2 Die dem Generalsekretariat unterstellte Interne Revision EDA (IR EDA) übt ihre
@@ -302,8 +299,7 @@ Sie fördert die politische Integration der Schweiz in Europa.
 
 c.
 
-Sie stellt die Kohärenz der schweizerischen Position in internationalen
-Organisationen und Gremien sicher.
+Sie stellt die Kohärenz der schweizerischen Position in internationalen Organisationen und Gremien sicher.
 
 d.
 
@@ -416,12 +412,10 @@ d.
 
 172.211.1
 
-Sie betreut das Verfahren zum Abschluss von Staatsverträgen, führt die
-dazugehörige Dokumentation und nimmt Depositarfunktionen wahr.
+Sie betreut das Verfahren zum Abschluss von Staatsverträgen, führt die dazugehörige Dokumentation und nimmt Depositarfunktionen wahr.
 
-e.22 Sie übt die Aufsichts- und Vollzugsaufgaben in der Seeschifffahrt aus,
-betreut das Seerecht und das Recht der Antarktis und führt die Delegation
-bei der Zentralkommission für die Rheinschifffahrt.
+e.22 Sie übt die Aufsichts- und Vollzugsaufgaben in der Seeschifffahrt aus, betreut das Seerecht und das Recht der Antarktis und führt die Delegation bei
+der Zentralkommission für die Rheinschifffahrt.
 f.
 
 Sie koordiniert die Terrorismusbekämpfung auf aussenpolitischer Ebene.
@@ -436,8 +430,7 @@ g.24 Sie bearbeitet überdies folgende Aufgabenbereiche:
 4. diplomatisches und konsularisches Recht, einschliesslich der Vollzugsaufgaben, die dem EDA in den internationalen Abkommen über das
 diplomatische und konsularische Recht, insbesondere in den vom Bundesrat abgeschlossenen Abkommen mit institutionellen Begünstigten
 im Sinne des Gaststaatgesetzes vom 22. Juni 200725 zugewiesen werden,
-5. Koordination der schweizerischen Politik bezüglich unrechtmässig
-erworbener Vermögenswerte politisch exponierter Personen; die Zuständigkeit anderer Departemente bleibt vorbehalten.
+5. Koordination der schweizerischen Politik bezüglich unrechtmässig erworbener Vermögenswerte politisch exponierter Personen; die Zuständigkeit anderer Departemente bleibt vorbehalten.
 Art. 9
 
 Direktion für Entwicklung und Zusammenarbeit
@@ -502,14 +495,12 @@ schweizerischen internationalen Zusammenarbeit und legt darüber Rechenschaft ab
 b.
 
 Sie setzt die internationale Zusammenarbeit um. Die Umsetzung in Partnerländern erfolgt mit staatlichen und zivilgesellschaftlichen Organisationen
-sowie in Partnerschaft mit dem Privatsektor. Auf internationaler Ebene
-arbeitet sie mit Staaten und internationalen Organisationen zusammen.
+sowie in Partnerschaft mit dem Privatsektor. Auf internationaler Ebene arbeitet sie mit Staaten und internationalen Organisationen zusammen.
 
 c.
 
 Sie vertritt die Schweiz in multilateralen und internationalen Organisationen
-und Gremien, die sich mit Themen der internationalen Zusammenarbeit
-beschäftigen.
+und Gremien, die sich mit Themen der internationalen Zusammenarbeit beschäftigen.
 
 d.
 
@@ -518,18 +509,16 @@ internationalen Zusammenarbeit.
 
 e.
 
-Sie fördert in enger Koordination mit anderen Ämtern die Kohärenz im
-Bereich der Entwicklungspolitik.
+Sie fördert in enger Koordination mit anderen Ämtern die Kohärenz im Bereich der Entwicklungspolitik.
 
 f.
 
 Sie setzt gemeinsam mit dem SECO den Bundesbeschluss über den Beitrag
 der Schweiz zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der erweiterten Europäischen Union um.29
 
-4 Sie führt das Kompetenzzentrum Verträge und Beschaffungen für das gesamte
+4 …30
 
-EDA.
-Art. 9a30
+Art. 9a31
 
 Direktion für europäische Angelegenheiten
 
@@ -541,6 +530,7 @@ rum des Bundes für Fragen der europäischen Integration.
 28
 29
 30
+31
 
 8
 
@@ -552,16 +542,15 @@ vor und instruiert die Mission der Schweiz bei der Europäischen Union.
 
 b.
 
-Sie bereitet Verträge mit der Europäischen Union vor, handelt sie in
-Zusammenarbeit mit den in der Sache zuständigen Stellen aus und koordiniert den Vollzug und die Weiterentwicklung der Verträge.
+Sie bereitet Verträge mit der Europäischen Union vor, handelt sie in Zusammenarbeit mit den in der Sache zuständigen Stellen aus und koordiniert
+den Vollzug und die Weiterentwicklung der Verträge.
 
-c.
-
-Sie beobachtet und analysiert die Entwicklung des Europarechts.
 Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
 (AS 2015 357).
 Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
 (AS 2015 357).
+Aufgehoben durch Ziff. I der V vom 21. Jan. 2015, mit Wirkung seit 1. März 2015
+(AS 2015 357). Berichtigung vom 24. März 2015 (AS 2015 967).
 Eingefügt durch Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
 Kraft seit 1. Jan. 2013 (AS 2012 3631).
 
@@ -569,10 +558,13 @@ Organisationsverordnung für das EDA
 
 172.211.1
 
+c.
+
+Sie beobachtet und analysiert die Entwicklung des Europarechts.
+
 d.
 
-Sie koordiniert die Europapolitik für die gesamte Bundesverwaltung und
-berät diese in rechtlichen Angelegenheiten der europäischen Integration.
+Sie koordiniert die Europapolitik für die gesamte Bundesverwaltung und berät diese in rechtlichen Angelegenheiten der europäischen Integration.
 
 e.
 
@@ -601,8 +593,8 @@ Ausland angepasst ist.
 
 c.
 
-Sie schafft die Voraussetzungen für eine ergebnisorientierte und wirtschaftliche Betriebsführung in den schweizerischen Vertretungen im Ausland,
-indem sie geeignete Dienstleistungen erbringt und die nötigen Führungsund Controllinginstrumente bereitstellt.
+Sie schafft die Voraussetzungen für eine ergebnisorientierte und wirtschaftliche Betriebsführung in den schweizerischen Vertretungen im Ausland, indem sie geeignete Dienstleistungen erbringt und die nötigen Führungs- und
+Controllinginstrumente bereitstellt.
 
 d.
 
@@ -616,14 +608,14 @@ a.
 
 Sie bewirtschaftet Personal und Finanzen und erbringt Logistik- und Telematikdienstleistungen.
 
-b.31 Sie ernennt die Honorarpostenchefinnen und -chefs und die Honorarvizekonsulinnen und -konsuln, die nicht Postenchefs sind.
-c.32 Sie besorgt die Rechtsetzung, Rechtsanwendung und Rechtsberatung für das
+b.32 Sie ernennt die Honorarpostenchefinnen und -chefs und die Honorarvizekonsulinnen und -konsuln, die nicht Postenchefs sind.
+c.33 Sie besorgt die Rechtsetzung, Rechtsanwendung und Rechtsberatung für das
 EDA; vorbehalten bleiben die Zuständigkeiten der Direktion für Völkerrecht
 sowie des GS-EDA.
 4 Der Direktion für Ressourcen unterstellt sind:
 
-31
 32
+33
 
 Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
 (AS 2015 357).
@@ -636,7 +628,7 @@ Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
 
 Bundesrat und Bundesverwaltung
 
-a.33 die oder der Informationssicherheitsbeauftragte, die Beraterin oder der Berater für Datenschutz und die Beraterin oder der Berater für das Öffentlichkeitsprinzip im EDA.
+a.34 die oder der Informationssicherheitsbeauftragte, die Beraterin oder der Berater für Datenschutz und die Beraterin oder der Berater für das Öffentlichkeitsprinzip im EDA.
 b.
 
 die Bundesreisezentrale.
@@ -654,9 +646,9 @@ Dienstleistungen im Zusammenhang mit dem Vollzug der Weg- und Ausweisung auslän
 
 c.
 
-Dienstleistungen im Zusammenhang mit der Organisation von Konferenzen.34
+Dienstleistungen im Zusammenhang mit der Organisation von Konferenzen.35
 
-Art. 1135
+Art. 1136
 
 Konsularische Direktion
 
@@ -669,9 +661,9 @@ der Bundesverwaltung die Koordinationsrolle als zentrale Anlaufstelle für Ausla
 Verfolgung dieser Ziele nimmt die Konsularische Direktion insbesondere
 folgende Funktionen wahr:
 
-33
 34
 35
+36
 
 10
 
@@ -750,13 +742,13 @@ ausländischen Behörden und Amtsstellen ermächtigt sind.
 leistungen.
 5 Sie sind der Politischen Direktion unterstellt; vorbehalten bleiben die Funktionen
 
-anderer zuständiger Direktionen, insbesondere diejenigen der Direktion für Ressourcen nach Artikel 10.36
+anderer zuständiger Direktionen, insbesondere diejenigen der Direktion für Ressourcen nach Artikel 10.37
 
 5. Abschnitt: …
-Art. 1337
+Art. 1338
 
-36
 37
+38
 
 Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015
 (AS 2015 357).
@@ -774,20 +766,20 @@ Art. 14
 
 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 29. März 200038 für das Eidgenössische Departement für auswärtige Angelegenheiten wird aufgehoben.
+Die Organisationsverordnung vom 29. März 200039 für das Eidgenössische Departement für auswärtige Angelegenheiten wird aufgehoben.
 Art. 15
 
 Änderung bisherigen Rechts
 
-…39
+…40
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt am 15. Mai 2011 in Kraft.
 
-38
 39
+40
 
 12
 
