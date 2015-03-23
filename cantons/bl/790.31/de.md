@@ -1,288 +1,349 @@
 ---
 jurisdiction: "BL"
 number: "790.31"
-title: "Verordnung über Abgeltungsbeiträge zur Schaffung und Erhaltung von ökologischen Ausgleichsflächen in der Landwirtschaftszone"
+title: "Verordnung über die Förderung der Biodiversität und Landschaftsqualität im Landwirtschaftsgebiet"
 lang: "de"
-version: "2002-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.31/versions/317/show_as_json"
+version: "2015-03-24"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.31/versions/3290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3538"
 format: "lexwork"
 ---
 
 790.31
 
-Verordnung<br>über Abgeltungsbeiträge zur Schaffung und Erhaltung von ökologischen Ausgleichsflächen in der Landwirtschaftszone
+Verordnung<br>über die Förderung der Biodiversität und Landschaftsqualität im Landwirtschaftsgebiet
 
-Vom 18.12.2001 (Stand 01.01.2002)
+Vom 24.03.2015 (Stand 24.03.2015)
 
-Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf das Gesetz über den Natur- und Landschaftsschutz vom 20. November 1991[^1],
+
+beschliesst:
 
 # 1 Allgemeine Bestimmungen
 
 ###### § 1 Gegenstand
 
-<sup>1</sup> Diese Verordnung regelt die Auszahlung von Abgeltungsbeiträgen für den ökologischen Ausgleich im Sinne des Gesetzes vom 20. November 1991[^1] über den Natur- und Landschaftsschutz.
+<sup>1</sup> Diese Verordnung regelt die Auszahlung von Abgeltungsbeiträgen zur Förderung der Biodiversität, der Landschaftsqualität sowie der Biotopvernetzung im Landwirtschaftsgebiet.
 
 ###### § 2 Grundsätze
 
-<sup>1</sup> Im Rahmen der vom Landrat bewilligten Kredite können jährliche Abgeltungsbeiträge ausbezahlt werden für:
+<sup>1</sup> Im Rahmen der vom Landrat bewilligten Kredite und Voranschläge werden jährlich Abgeltungsbeiträge für Biodiversitätsflächen, für Landschaftsqualitätsmassnahmen sowie für die Biotopvernetzung ausbezahlt.
 
-- a. Extensiv genutzte Wiesen,
-- b. Wenig intensiv genutzte Wiesen,
-- c. Extensiv genutzte Weiden,
-- d. Hecken,
-- e. Buntbrachen,
-- f. Streuobstbestände,
-- g. Spezialstandorte.
+<sup>2</sup> Die Voraussetzungen für die Auszahlung von Abgeltungsbeiträgen richten sich nach der Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013[^2].
 
-<sup>2</sup> Abgeltungsbeiträge werden nur an Objekte ausserhalb der rechtskräftigen Bauzonen gewährt.
+###### § 3 Biodiversität und Artenschutz
 
-<sup>3</sup> Die Ziele im Hinblick auf die Förderung der botanischen und faunistischen Vielfalt basieren auf nationalen, regionalen oder lokalen Inventaren, wissenschaftlichen Grundlagen, Zielvorstellungen oder Leitbildern. Sie berücksichtigen das spezifische Entwicklungspotenzial für Flora und Fauna des betreffenden Gebietes.
+<sup>1</sup> Die Ziele und Massnahmen für die Förderung der Biodiversität basieren auf nationalen, regionalen oder lokalen Inventaren, wissenschaftlichen Grundlagen und Konzepten.
 
-<sup>4</sup> Beiträge für die Vernetzung von ökologischen Ausgleichsflächen können gewährt werden, wenn die Flächen nach den Vorgaben eines fachlich anerkannten Vernetzungsplanes angelegt und bewirtschaftet werden.
+<sup>2</sup> Beiträge werden nur an Objekte ausserhalb der Bauzonen und in Ausnahmefällen an nicht überbaubare Flächen im Baugebiet gewährt.
 
-<sup>5</sup> Die Auszahlung von Abgeltungsbeiträgen wird zwischen Kanton und Bewirtschaftern oder Bewirtschafterinnen durch Vereinbarung geregelt.
+<sup>3</sup> Die Höhe und die Zusammensetzung der Beiträge wird jährlich von der Kommission für Biodiversität und Landschaftsqualität im Landwirtschaftsgebiet (in dieser Verordnung kurz «Kommission» genannt) festgelegt, im Internet publiziert und auf andere, geeignete Weise bekannt gemacht.
 
-###### § 3 Vermeidung von Doppelzahlungen
+###### § 4 Landschaftsqualität
 
-<sup>1</sup> Sind für die gleiche Leistung auf derselben landwirtschaftlichen Nutzfläche Beiträge aufgrund anderer Rechtsgrundlagen des Bundes oder des Kantons möglich, so werden die Beiträge gemäss dieser Verordnung entsprechend reduziert.
+<sup>1</sup> Das vom Bund genehmigte Konzept «Landschaftsqualitätsbeiträge des Kanton Basel-Landschaft» vom 15. Mai 2014 legt die Ziele für die Landschaftsqualität, die Massnahmen und die Beitragssätze fest.
 
-# 2 Beitragsberechtigte Objekte
+###### § 5 Vermeidung von Doppelzahlungen
 
-###### § 4 Extensiv genutzte Wiesen, wenig intensiv genutzte Wiesen und extensiv genutzte Weiden
+<sup>1</sup> Beiträge an Leistungen zur Förderung der Biodiversität können nur dann mit Landschaftsqualitätsbeiträgen kumuliert werden, wenn es sich um verschiedene, sich ergänzende Leistungen handelt. Doppelzahlungen für dieselbe Leistung sind ausgeschlossen.
 
-<sup>1</sup> Als extensiv genutzte Wiesen, wenig intensiv genutzte Wiesen und extensiv genutzte Weiden gelten Wies- und Weideflächen mit einem Pflanzen- oder Tierbestand, der seltene oder besonders viele Arten enthält sowie geeignete Renaturierungsflächen und Vernetzungsflächen.
+<sup>2</sup> Werden für die gleiche Leistung auf derselben landwirtschaftlichen Nutzfläche Beiträge aufgrund anderer Rechtsgrundlagen des Bundes oder des Kantons ausgerichtet, so reduzieren sich die Beiträge gemäss dieser Verordnung entsprechend.
 
-<sup>2</sup> Die Mindestfläche pro Objekt beträgt 30 Aren, die Mindestbreite 10 Meter.
+# 2 Biodiversitätsbeiträge
 
-###### § 5 Hecken
+###### § 6 Extensiv genutzte Wiesen, wenig intensiv genutzte Wiesen, Ausmagerungswiesen
 
-<sup>1</sup> Als Hecken gelten mit verschiedenen einheimischen und standortgerechten Sträuchern und Bäumen bestockte Flächen, die nicht Waldareal darstellen.
+<sup>1</sup> Extensiv genutzte und wenig intensiv genutzte Wiesen sind nicht oder wenig gedüngte Wiesen mit charakteristischem Tier- oder Pflanzenbestand.
+
+<sup>2</sup> Als Ausmagerungswiesen gelten Wiesenflächen und stillgelegte Ackerflächen, welche sich als Renaturierungs- oder Vernetzungsflächen eignen.
+
+<sup>3</sup> Die Mindestfläche pro Objekt beträgt 15 Aren, die Mindestbreite 10 m. Die Bewirtschaftungsgrundsätze wie Schnittzeitpunkte oder Düngermengen sind in den Weisungen definiert.
+
+<sup>4</sup> Die Beiträge pro Are und Jahr setzen sich zusammen aus den Qualitätsstufen I–III gemäss Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013[^3], einem Zuschlag für die Vernetzung sowie Bewirtschaftungs- und Qualitätszuschlägen für spezielle Bewirtschaftungsauflagen und erreichte Artenvielfalt.
+
+<sup>5</sup> An die Neuanlage von extensiv genutzten Wiesen wird ein Beitrag pro Are stillgelegtem Ackerland ausgerichtet.
+
+###### § 7 Extensiv genutzte Weiden, Waldweiden
+
+<sup>1</sup> Als extensiv genutzte Weiden gelten strukturreiche Weideflächen mit charakteristischem Tier- oder Pflanzenbestand und einem Anteil an Bäumen, Sträuchern und Kleinstrukturen von maximal 20 % sowie geeignete Renaturierungs- und Vernetzungsflächen.
+
+<sup>2</sup> Die Mindestfläche pro Objekt beträgt 15 Aren.
+
+<sup>3</sup> Die Beiträge pro Are und Jahr setzen sich zusammen aus den Qualitätsstufen I–III gemäss Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013[^4], einem Zuschlag für die Vernetzung sowie einem Qualitätszuschlag für die erreichte Artenvielfalt.
+
+<sup>4</sup> Für Waldweiden gelten unter Berücksichtigung des Waldrechts dieselben Ansätze und Bestimmungen wie für extensiv genutzte Weiden. Voraussetzung für den Abschluss eines Vertrags ist das Einverständnis des Amtes für Wald.
+
+###### § 8 Hecken, Feld- und Ufergehölze
+
+<sup>1</sup> Als Hecken gelten linear angeordnete Bestände aus einheimischen und standortgerechten Sträuchern und Bäumen, die nicht als Waldareal ausgeschieden sind.
 
 <sup>2</sup> Zu den Hecken zählen Nieder-, Hoch- und Baumhecken. Den Hecken gleichgestellt sind Strauchgruppen, Feld- und Ufergehölze.
 
-<sup>3</sup> Zur Hecke gehört auf beiden Seiten ein Krautsaum von je mindestens 3 Metern Breite. Dieser wird in der Regel alle 2 Jahre einmal gemäht. Entlang von Wegen und Gewässern sowie bei Grenzhecken zwischen zwei Bewirtschaftern kann der Krautsaum einseitig fehlen.
+<sup>3</sup> Zur Hecke gehört auf beiden Seiten ein Krautsaum von je mindestens 4 m Breite oder ein ungedüngter Weidestreifen von mindestens 10 m Breite.
 
-<sup>4</sup> Die Mindestfläche inkl. Krautsaum beträgt 5 Aren.
+<sup>4</sup> Die Mindestfläche inklusive Krautsaum oder ungedüngtem Weidestreifen beträgt 5 Aren.
 
-<sup>5</sup> Neu gepflanzte Hecken müssen in der Regel eingezäunt werden.
+<sup>5</sup> Um Fegeschäden durch das Rehwild zu vermeiden, müssen neu gepflanzte Hecken in der Regel eingezäunt werden.
 
-###### § 6 Streuobstbestände
+<sup>6</sup> Die Beiträge pro Are und Jahr setzen sich zusammen aus den Qualitätsstufen I und II gemäss Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013[^5] und einem Zuschlag für die Vernetzung.
 
-<sup>1</sup> Beitragsberechtigt sind Streuobstbestände von Hochstamm-Feldobstbäumen, wenn eine Mindestfläche von 100 Aren sowie eine Baumdichte von mindestens 30 Bäumen pro 100 Aren vorliegt, die Unternutzung extensiv erfolgt und der ökologische Wert des Bestandes nachgewiesen ist.
+<sup>7</sup> Für die Berechnung der Beiträge werden die bestockte Fläche und die Krautsaumfläche bzw. der Weidestreifen zusammengezählt. Insgesamt werden maximal 10 m Krautsaumbreite bzw. Weidestreifen angerechnet.
 
-<sup>2</sup> Nicht beitragsberechtigt sind Bäume in Obstanlagen.
+<sup>8</sup> An die Anlage neuer Hecken wird pro gepflanzten Strauch ein Beitrag ausgerichtet.
 
-<sup>3</sup> Beitragsberechtigt sind zudem Hochstamm-Feldobstbäume auf Flächen mit Beiträgen gemäss dieser Verordnung.
+###### § 9 Krautsäume
 
-###### § 7 Buntbrachen
+<sup>1</sup> Krautsäume sind streifenförmige, extensiv genutzte Biodiversitätsflächen. Sie werden 1-mal jährlich zur Hälfte gemäht. Die andere Hälfte wird jeweils im Folgejahr geschnitten.
 
-<sup>1</sup> Buntbrachen sind mehrjährige Streifen auf Ackerland, auf welchen eine empfohlene Mischung aus einheimischen Wildkräutern angesät wurde.
+<sup>2</sup> Beitragsberechtigt sind Säume mit einer Breite von mindestens 4 und maximal 12 m, welche eine gute ökologische Vernetzung ermöglichen.
 
-<sup>2</sup> Beitragsberechtigt sind Buntbrachestreifen mit einer Breite von mindestens 9 und maximal 20 Meter, welche eine gute ökologische Vernetzung ermöglichen.
+<sup>3</sup> Die Beiträge pro Are und Jahr setzen sich zusammen aus den Qualitätsstufen I und II gemäss Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013[^6], einem Zuschlag für die Vernetzung, einem Qualitätszuschlag für die erreichte Artenvielfalt und einem Bonus entlang ausgedolter Bäche.
 
-###### § 8 Spezialstandorte
+###### § 10 Kleinstrukturen und Spezialstandorte
 
-<sup>1</sup> Als Spezialstandorte gelten
+<sup>1</sup> Als Kleinstrukturen und Spezialstandorte gelten Objekte, welche Tieren als Unterschlupf, Balz-, Fortpflanzungs- oder Nahrungsplatz dienen, wie:
 
-- a. Feucht- und Nassbiotope,
-- b. Kleinbiotope,
-- c. weitere ökologische Ausgleichsflächen.
+- a. Lesestein- und Asthaufen;
+- b. Trockensteinmauern, Ruderalflächen und offener Boden;
+- c. Buschgruppen mit hohem Anteil an Dornsträuchern;
+- d. Tümpel, Weiher und Feuchtbiotope.
 
-<sup>2</sup> Die Mindestfläche der Spezialstandorte beträgt 5 Aren.
+<sup>2</sup> Zu jeder Kleinstruktur und jedem Spezialstandort gehört ein Krautsaum, sofern nicht spezifische Artenschutzgründe in Widerspruch dazu stehen. Die Mindestfläche einer einzelnen Kleinstruktur inklusive Krautsaum beträgt 1 Are.
 
-###### § 9 Aneinander grenzende ökologische Ausgleichsflächen
+<sup>3</sup> Spezialstandorte können aus mehreren Kleinstrukturen bestehen. Die Mindestgesamtfläche der Spezialstandorte inklusive Krautsaum beträgt 5 Aren.
 
-<sup>1</sup> Gleichartige aneinander grenzende sowie nahe gelegene ökologische Ausgleichsflächen desselben oder verschiedener Bewirtschafter oder Bewirtschafterinnen sind beitragsberechtigt, wenn sie zusammengefasst die jeweiligen Mindestbedingungen erfüllen und der ökologische Wert der Gesamtfläche erwiesen ist.
+<sup>4</sup> Die Beiträge pro Are und Jahr setzen sich zusammen aus einem Beitrag für die Vernetzung, einem Bewirtschaftungszuschlag für spezielle Bewirtschaftungsauflagen sowie einem Qualitätszuschlag für die erreichte Qualitätsstufe.
 
-###### § 10 Ausnahmen
+<sup>5</sup> An die Anlage neuer Objekte wird ein Beitrag pro Objekt ausgerichtet.
 
-<sup>1</sup> In begründeten Fällen kann von den Mindest- und Höchstanforderungen abgewichen werden, sofern einem Objekt aufgrund seines ökologischen Wertes regionale oder nationale Bedeutung zukommt[^2].
+###### § 11 Hochstamm-Obstbäume
 
-# 3 Höhe der Beiträge
+<sup>1</sup> Beitragsberechtigt sind Hochstamm-Obstbäume, wenn mindestens 30 Bäume einen zusammenhängenden Obstgarten bilden. Zudem muss zusätzlich pro Baum mindestens 1 Are an Biodiversitätsfläche gemäss dieser Verordnung in maximal 50 m Distanz zum Obstgarten vorliegen, und der ökologische Wert des Bestandes muss nachgewiesen sein.
 
-###### § 11 Extensiv genutzte Wiesen, wenig intensiv genutzte Wiesen und extensiv genutzte Weiden
+<sup>2</sup> Beitragsberechtigt sind zudem Hochstamm-Obstbäume auf Flächen mit Biodiversitätsbeiträgen gemäss dieser Verordnung ab einer Mindestzahl von 10 Bäumen.
 
-<sup>1</sup> Die Beiträge werden im Rahmen der folgenden Ansätze pro Are und Jahr festgelegt:
+<sup>3</sup> Nicht beitragsberechtigt sind Bäume in Obstanlagen.
 
-| Bezeichnung | Kategorie | Grundbeitrag / Bundesbeitrag DZV[^3] | Zuschlag-Vernetzung: | Max. Zuschlag-Qualität: | Maximalbeitrag: |
-|---|---|---|---|---|---|
-| Ackerbauzone / Übergangszonen | Extensiv genutzte Wiesen | 15.- | 4.- | 11.- | 30.- |
-| Hügelzone | Extensiv genutzte Wiesen | 12.- | 4.- | 11.- | 27.- |
-| Bergzonen | Extensiv genutzte Wiesen | 7.- | 4.- | 11.- | 22.- |
-| Talzonen | Wenig intensiv genutzte Wiesen | 6.50 | 3.50 | 8.- | 18.- |
-| Bergzonen | Wenig intensiv genutzte Wiesen | 4.50 | 3.50 | 8.- | 16.- |
-| Weiden | extensiv genutzte Weiden | - | 3.- | 6.- | 9.- |
+<sup>4</sup> Ein fachgerechter, altersabhängiger Baumschnitt ist Voraussetzung für die Auszahlung der Beiträge.
 
-###### § 12 Hecken
+<sup>5</sup> Der Beitrag für Hochstamm-Obstbäume berechnet sich aufgrund ihrer Anzahl. Er setzt sich zusammen aus den Qualitätsstufen I und II gemäss Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013[^7], einem Zuschlag für die Vernetzung sowie einem Nachhaltigkeitszuschlag für Jungbäume.
 
-<sup>1</sup> Die Beiträge für Hecken beinhalten einen Anteil an die Abgeltung des Minderertrages sowie einen Anteil an die Pflegekosten.
+###### § 12 Rebflächen mit natürlicher Artenvielfalt
 
-<sup>2</sup> Für die Berechnung der Beiträge werden bestockte Fläche und Krautsaumfläche zusammengezählt. Insgesamt werden maximal 10 Meter Krautsaumbreite angerechnet.
+<sup>1</sup> Beitragsberechtigt sind Rebflächen innerhalb des Rebbaukatasters mit wertvollen Kleinstrukturen und/oder Vorkommen seltener oder charakteristischer Arten. Als charakteristisch gelten Arten der Begleitflora von Rebbergen (Weinbergslauch-Gesellschaft) sowie Arten von Magerwiesen.
 
-<sup>3</sup> Die Beiträge pro Are und Jahr betragen:
+<sup>2</sup> Die Mindestfläche pro Objekt beträgt 5 Aren.
 
-| Bezeichnung | Grundbeitrag | Vernetzung | Beitrag |
-|---|---|---|---|
-| Ackerland Neupflanzung | 65.- | 5.- | 70.- |
-| Wiesland Neupflanzung | 55.- | 5.- | 60.- |
-| Wiesland bestehende Hecken | 40.- | 5.- | 45.- |
-| Weideland und Hecken in Bergzonen | 35.- | 5.- | 40.- |
+<sup>3</sup> Die Beiträge pro Are und Jahr setzen sich zusammen aus der Qualitätsstufe II gemäss Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013[^8], einem Zuschlag für die Vernetzung, einem Bewirtschaftungszuschlag für spezielle Bewirtschaftungsauflagen sowie einem Qualitätsbeitrag für die erreichte Qualitätsstufe.
 
-<sup>4</sup> An die Anlage neuer Hecken wird ein Beitrag von 5 Franken pro gepflanztem Busch ausgerichtet.
+<sup>4</sup> Es können keine Beiträge ausbezahlt werden bei neu angelegten Reben auf Magerwiesen.
 
-<sup>5</sup> An die Einzäunung neuer Hecken wird ein Beitrag von 2 Franken pro Laufmeter Zaun ausgerichtet.
+###### § 13 Brachen und Säume auf Ackerland
 
-###### § 13 Buntbrachen
+<sup>1</sup> Brachen und Säume sind mehrjährige Streifen auf Ackerland, auf welchen eine empfohlene Mischung aus einheimischen Wildkräutern angesät wurde.
 
-<sup>1</sup> Der Beitrag für Buntbrachen in den Talzonen beträgt 45 Franken pro Are und Jahr, für die Vernetzung wird ein zusätzlicher Beitrag von 5 Franken gewährt.
+<sup>2</sup> Beitragsberechtigt sind Bunt- und Rotationsbrachen mit einer Breite von mindestens 9 und maximal 25 m sowie Säume von mindestens 5 und maximal 12 m Breite, welche eine gute ökologische Vernetzung ermöglichen.
 
-<sup>2</sup> Bei der Anlage neuer Buntbrachen werden die Kosten für das Saatgut vergütet.
+<sup>3</sup> Die Mindestfläche bei Brachen beträgt 20 Aren.
 
-###### § 14 Streuobstbestände
+<sup>4</sup> Die Vertragsdauer für Brachen und Säume beträgt 6 Jahre. Rotationsbrachen müssen alle 2–3 Jahre an einem neuen Ort in unmittelbarer Nähe neu angesät werden.
 
-<sup>1</sup> Der Beitrag für Streuobstbestände berechnet sich aufgrund der Anzahl Hochstamm-Feldobstbäume.
+<sup>5</sup> Die Beiträge pro Are und Jahr setzen sich zusammen aus der Qualitätsstufe I gemäss Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013[^9], einem Zuschlag für die Vernetzung, einem Bewirtschaftungszuschlag für spezielle Bewirtschaftungsauflagen und einem Qualitätsbeitrag für die erreichte Qualitätsstufen.
 
-<sup>2</sup> Pro beitragsberechtigtem Obstbaum wird ein jährlicher Grundbeitrag von 35 Franken ausbezahlt.
+###### § 14 Beitragsberechtigung bei aneinander grenzenden Vertragsflächen
 
-<sup>3</sup> Für ökologisch besonders wertvolle Objekte oder Einzelbäume wird ein jährlicher Zuschlag von höchstens 10 Franken pro Baum ausbezahlt.
+<sup>1</sup> Gleichartige, aneinander grenzende sowie nahe gelegene Biodiversitätsflächen desselben oder verschiedener Bewirtschafter oder Bewirtschafterinnen sind beitragsberechtigt, wenn sie zusammengefasst die jeweiligen Mindestbedingungen erfüllen und der ökologische Wert der Gesamtfläche gegeben ist.
 
-<sup>4</sup> Die Beiträge werden in der Regel für eine Baumdichte von maximal 75 Bäumen pro 100 Aren ausgerichtet.
+###### § 15 Artenschutzmassnahmen
 
-###### § 15 Spezialstandorte
+<sup>1</sup> Beitragsberechtigt sind auch Flächen, Massnahmen und Leistungen, welche sich auf gezielte Projekte zur Artenförderung stützen.
 
-<sup>1</sup> Für Spezialstandorte wird der jährliche Beitrag nach Pflegeaufwand sowie nach allfälligen Mindererträgen festgesetzt.
+<sup>2</sup> Artenförderungsprojekte beinhalten definierte Zielarten, messbare Projektziele, Förderungsmassnahmen sowie eine Erfolgskontrolle.
+
+<sup>3</sup> Die Mindestfläche von Artenschutzmassnahmen beträgt 5 Aren.
+
+<sup>4</sup> Die Beiträge pro Are und Jahr setzen sich zusammen aus einer Entschädigung des Minderertrags und des Mehraufwands, einem Bewirtschaftungszuschlag für spezielle Bewirtschaftungsauflagen sowie einem Qualitätsbeitrag für die erreichte Qualitätsstufe.
 
 ###### § 16 Ausnahmen
 
-<sup>1</sup> In begründeten Ausnahmefällen kann von den regulären Beitragsansätzen abgewichen werden.
+<sup>1</sup> In begründeten Fällen kann von den Mindest- und Höchstanforderungen oder von den regulären Beitragsansätzen abgewichen werden, sofern einem Objekt aufgrund seines ökologischen Werts oder einer Massnahme regionale oder nationale Bedeutung zukommt.
 
-# 4 Beitragsempfänger
+# 3 Landschaftsqualitätsbeiträge
 
-###### § 17 Bewirtschafter
+###### § 17 Voraussetzung
 
-<sup>1</sup> Die Beiträge werden dem Bewirtschafter oder der Bewirtschafterin ausgerichtet.
+<sup>1</sup> Landschaftsqualitätsbeiträge werden nur dann entrichtet, wenn die vereinbarten Massnahmen und Leistungen innerhalb eines Projektperimeters gemäss genehmigtem Konzept realisiert werden und sich der Bewirtschafter oder die Bewirtschafterin am Projekt beteiligt.
 
-<sup>2</sup> Bewirtschafter oder Bewirtschafterin ist diejenige natürliche oder juristische Person oder Personengesamtheit, die das Objekt auf eigene Rechnung und Gefahr bewirtschaftet und mindestens 50 Prozent der für die Bewirtschaftung erforderlichen Arbeiten durch betriebseigene Arbeitskräfte ausführt.
+###### § 18 Beitragsberechtigte Landschaftselemente
 
-<sup>3</sup> Als Bewirtschafter oder Bewirtschafterinnen gelten auch Naturschutzvereine und zielverwandte gemeinnützige Personengemeinschaften, die die Objekte durch eigene Mitglieder bewirtschaften lassen.
+<sup>1</sup> Landschaftsqualitätsbeiträge werden entrichtet, wenn die Massnahmen eine hohe regionaltypische Landschaftsqualität gewährleisten oder zur Verbesserung des Landschaftsbildes beitragen.
 
-<sup>4</sup> Keine Beiträge werden an politische Gemeinden, Kanton und Bund ausgerichtet, auch wenn sie Bewirtschafter oder Bewirtschafterinnen im Sinne von Absatz 2 sind.
+<sup>2</sup> Beitragsberechtigt sind insbesondere folgende Landschaftselemente:
+
+- a. markante Einzelbäume und Baumgruppen;
+- b. einheimische Laubbäume;
+- c. Hochstamm-Obstbäume;
+- d. Hecken, Feld- und Ufergehölze;
+- e. strukturreiche Weiden;
+- f. Kleingewässer;
+- g. Trockensteinmauern;
+- h. unbefestigte Bewirtschaftungswege und historische Verkehrswege;
+- i. besondere oder charakteristische Oberflächenformen;
+- j. vielfältige oder farbige Fruchtfolgen.
+
+<sup>3</sup> Die in Abs. 2 aufgeführten Massnahmen müssen gewisse Minimalanforderungen erfüllen, damit Landschaftsqualitätsbeiträge entrichtet werden können. Diese Anforderungen sind im vom Bund jeweils genehmigten Konzept definiert.
+
+# 4 Beiträge
+
+###### § 19 Höhe der Beiträge
+
+<sup>1</sup> Die Kommission legt jährlich auf Basis der verfügbaren Bundesbeiträge und der kantonal bewilligten Verpflichtungskredite und Voranschläge die Höhe und die Zusammensetzung der Beiträge fest. Sie gewährt dabei im Minimum die vom Bund festgelegten Beiträge.
+
+<sup>2</sup> Die Ansätze der Biodiversitätsbeiträge für die einzelnen Biotoptypen und die entsprechenden Fördermassnahmen sowie die aufgrund des Konzepts festgesetzten Beitragssätze für Landschaftsqualitätsmassnahmen werden im Internet publiziert sowie auf andere, geeignete Weise bekannt gemacht.
 
 # 5 Bewirtschaftungsvereinbarung
 
-###### § 18 Abschluss von Bewirtschaftungsvereinbarungen
+###### § 20 Bewirtschafter und Bewirtschafterinnen
 
-<sup>1</sup> Für ökologische Ausgleichsflächen, welche in Zonenplänen ausgeschieden oder ins kantonale Inventar der geschützten Naturobjekte aufgenommen worden sind, können auf Gesuch hin Bewirtschaftungsvereinbarungen abgeschlossen werden, wenn die Objekte die Mindestanforderungen gemäss §§ 4-8 erfüllen.
+<sup>1</sup> Die Beiträge gemäss dieser Verordnung werden dem Bewirtschafter oder der Bewirtschafterin ausgerichtet.
 
-<sup>2</sup> Noch nicht geschützte sowie neu zu schaffende ökologische Ausgleichsflächen können durch den Abschluss einer Bewirtschaftungsvereinbarung[^4] geschützt werden, wenn das betreffende Objekt eine zusätzliche ökologische Funktion gemäss § 2 Absatz 3 erfüllt und die Kommission zustimmt.
+<sup>2</sup> Bewirtschafter oder Bewirtschafterin ist diejenige natürliche oder juristische Person oder Personengesamtheit, die das Objekt bewirtschaftet oder pflegt.
 
-<sup>3</sup> Der Abschluss einer Bewirtschaftungsvereinbarung nach Absatz 2 kann auf die Dauer von 6 Jahren verweigert werden, wenn der Bewirtschafter oder die Bewirtschafterin einer ökologischen Ausgleichsfläche einem ein landwirtschaftliches Gewerbe führenden Pächter folgt, der sich bereit erklärt hatte, die ökologische Ausgleichsfläche in der beitragsauslösenden Art weiter zu bewirtschaften. Die sechsjährige Frist beginnt zu laufen mit der Beendigung des Pachtverhältnisses. Bei Vorliegen besonderer Umstände, insbesondere bei Eigentums- oder Pachtübertragungen innerhalb der Familie, kann diese Frist verkürzt oder auf die Verweigerung des Vereinbarungsabschlusses ganz verzichtet werden.
+<sup>3</sup> Als Bewirtschafter oder Bewirtschafterin gelten auch Bürgergemeinden, Naturschutzvereine und zielverwandte gemeinnützige Personengemeinschaften. Landschaftsqualitätsbeiträge werden hingegen nur an beitragsberechtigte Bewirtschafter oder Bewirtschafterinnen gemäss Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013[^10] entrichtet.
 
-###### § 19 Inhalt der Bewirtschaftungsvereinbarung
+<sup>4</sup> Keine Beiträge werden an politische Gemeinden, Kantone und Bund ausgerichtet, auch wenn diese Bewirtschafter oder Bewirtschafterin im Sinne von Abs. 2 sind.
+
+###### § 21 Abschluss von Bewirtschaftungsvereinbarungen
+
+<sup>1</sup> Voraussetzung für den Bezug von Beiträgen für Biodiversitätsflächen der Qualitätsstufe II gemäss Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013[^11] ist der Abschluss einer Bewirtschaftungsvereinbarung gemäss dieser Verordnung mit dem Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung als zuständiger kantonaler Dienststelle.
+
+###### § 22 Inhalt der Bewirtschaftungsvereinbarung
 
 <sup>1</sup> Die Bewirtschaftungsvereinbarung zwischen dem Kanton und dem Bewirtschafter oder der Bewirtschafterin legt insbesondere fest:
 
-- a. Art, Lage und Umfang der ökologischen Ausgleichsfläche;
-- b. die einzelnen Verpflichtungen, die der Bewirtschafter oder die Bewirtschafterin zum Schutz, zum Unterhalt und zur Pflege der ökologischen Ausgleichsfläche übernimmt;
+- a. Art, Lage und Umfang von Biodiversitätsflächen, Kleinstrukturen und Spezialstandorten bzw. von Landschaftselementen;
+- b. die einzelnen Verpflichtungen, die der Bewirtschafter oder die Bewirtschafterin zum Schutz, zum Unterhalt und zur Pflege der Biodiversitätsfläche oder des Landschaftselements übernimmt;
 - c. die Höhe der jährlichen Beiträge;
 - d. die Dauer der Bewirtschaftungsvereinbarung;
 - e. eine Regelung über die Auflösung der Bewirtschaftungsvereinbarung;
-- f. Vorbehalte betreffend Rückforderung von Beiträgen und betreffend Bewilligung des jährlichen kantonalen Budgets.
+- f. Vorbehalte betreffend Rückforderung von Beiträgen sowie den Budgetvorbehalt bezüglich des jährlichen Budgets des Kantons.
 
 <sup>2</sup> Die Bewirtschaftungsvereinbarungen nehmen Rücksicht auf die kommunalen Zonenvorschriften Landschaft und das kantonale Inventar der geschützten Naturobjekte.
 
-###### § 20 Dauer der Bewirtschaftungsvereinbarung
+###### § 23 Dauer der Bewirtschaftungsvereinbarung
 
-<sup>1</sup> Die Dauer der Bewirtschaftungsvereinbarung beträgt mindestens 6 Jahre, für neugepflanzte Hecken mindestens 9 Jahre.
+<sup>1</sup> Die Dauer der Bewirtschaftungsvereinbarung beträgt mindestens 8 Jahre, bei Brachen und Säumen 6 Jahre. Vereinbarungen für Landschaftsqualitätsmassnahmen dauern jeweils bis Ende Umsetzungsperiode und maximal 8 Jahre. Sie können verlängert werden.
 
-<sup>2</sup> Die Bewirtschaftungsvereinbarung kann vom Kanton nach Anhören des Bewirtschafters oder der Bewirtschafterin jederzeit fristlos gekündigt werden,
+<sup>2</sup> Die Bewirtschaftungsvereinbarung kann jederzeit einvernehmlich oder vom Kanton nach Anhörung des Bewirtschafters oder der Bewirtschafterin fristlos gekündigt werden, wenn der Bewirtschafter oder die Bewirtschafterin die vereinbarten Verpflichtungen nicht oder nur teilweise erfüllt.
 
-- a. wenn beide Parteien einverstanden sind oder
-- b. wenn der Bewirtschafter oder die Bewirtschafterin die vereinbarten Verpflichtungen nicht oder nur teilweise erfüllt.
+<sup>3</sup> Die Bewirtschaftungsvereinbarung fällt vor Ablauf der vereinbarten Dauer dahin, wenn:
 
-<sup>3</sup> Die Bewirtschaftungsvereinbarung fällt vor Ablauf der vereinbarten Dauer dahin,
+- a. der Vertragsnehmer oder die Vertragsnehmerin stirbt;
+- b. der Vertragsnehmer oder die Vertragsnehmerin das Recht zur Bewirtschaftung oder Pflege der Biodiversitätsfläche oder des Landschaftselements wegen einer Handänderung oder wegen der Auflösung des Pachtverhältnisses verliert.
 
-- a. wenn der Bewirtschafter oder die Bewirtschafterin stirbt;
-- b. wenn der Bewirtschafter oder die Bewirtschafterin das Recht zur Bewirtschaftung der ökologischen Ausgleichsfläche wegen einer Handänderung oder wegen der Auflösung des Pachtverhältnisses verliert.
-
-###### § 21 Auszahlung von Beiträgen
+###### § 24 Auszahlung von Beiträgen
 
 <sup>1</sup> Die Beiträge werden jährlich am Schluss des Kalenderjahres fällig.
 
-###### § 22 Rückforderung von Beiträgen
+<sup>2</sup> Ein Anspruch auf Auszahlung vereinbarter Beiträge besteht nur so weit, wie die Beiträge im jeweiligen Kalenderjahr gemäss Bundeszusagen und kantonalem Voranschlag verfügbar sind.
 
-<sup>1</sup> Werden die Bewirtschaftungsvereinbarungen nicht eingehalten, können bereits geleistete Beiträge ganz oder teilweise zurückgefordert werden.
+<sup>3</sup> Der Budgetvorbehalt gemäss Abs. 2 ist in den Weisungen festzuhalten. Diese sind verbindlicher Bestandteil der Bewirtschaftungsvereinbarungen.
 
-###### § 23 Reversibilität
+<sup>4</sup> In den Weisungen ist festgelegt, für welche Leistungen und Massnahmen keine Beiträge der Qualitätsstufe I gemäss Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013[^12] an nicht direktzahlungsberechtigte Bewirtschafter und Bewirtschafterinnen entrichtet werden.
 
-<sup>1</sup> Alle auf Grund von Bewirtschaftungsvereinbarungen neu erstellten ökologischen Ausgleichsflächen können, sofern nicht andere Schutzmassnahmen ergriffen worden sind, nach Ablauf der Vereinbarungsdauer wieder rückgängig gemacht werden.
+###### § 25 Rückforderung von Beiträgen
 
-<sup>2</sup> Die zuständige Direktion ist im Rahmen der gesetzlichen Bestimmungen verpflichtet, die Bewilligung um Rodung der neuerstellten Hecken zu erteilen.
+<sup>1</sup> Werden die Bedingungen und Auflagen von Bewirtschaftungsvereinbarungen vom Bewirtschafter oder von der Bewirtschafterin nicht eingehalten, können bereits geleistete Beiträge ganz oder teilweise zurückgefordert werden.
+
+###### § 26 Reversibilität
+
+<sup>1</sup> Alle aufgrund von Bewirtschaftungsvereinbarungen neu erstellten Biodiversitätsflächen, Objekte oder Landschaftselemente können, sofern nicht andere Schutzmassnahmen ergriffen worden sind, nach Ablauf der Vereinbarungsdauer wieder rückgängig gemacht werden.
+
+###### § 27 Erfolgskontrolle
+
+<sup>1</sup> Die Erfolgskontrolle besteht aus der Umsetzungs- und der Wirkungskontrolle.
+
+<sup>2</sup> Die Umsetzungskontrolle erfolgt jährlich und überwacht die Einhaltung der Bewirtschaftungsvereinbarungen.
+
+<sup>3</sup> Die botanische Wirkungskontrolle erfasst mindestens 1-mal pro Vertragsperiode die ökologische Qualität des Pflanzenbestandes der Vertragsfläche.
+
+<sup>4</sup> Die faunistische Wirkungskontrolle erfasst unter Berücksichtigung der vertraglichen Verpflichtungen sowie methodischer und finanzieller Rahmenbedingungen alle 5 Jahre die faunistische Qualität des Landwirtschaftsgebiets anhand ausgewählter Tiergruppen. Pro Jahr wird 1/5 der Zählstrecken zur Erfassung der Tagfalter und Heuschrecken bearbeitet.
 
 # 6 Organisation
 
-###### § 24 Zuständige Dienststelle
+###### § 28 Zuständigkeiten
 
-<sup>1</sup> Das Landwirtschaftliche Zentrum Ebenrain wird mit dem Vollzug beauftragt.
+<sup>1</sup> Das Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung («Der Ebenrain») ist mit dem Vollzug dieser Verordnung beauftragt.
 
-<sup>2</sup> Das Landwirtschaftliche Zentrum Ebenrain hat folgende Aufgaben:
+<sup>2</sup> Der Ebenrain ist insbesondere für folgende Aufgaben zuständig:
 
-- a. es schliesst auf Antrag der Kommission die Bewirtschaftungsvereinbarungen ab und zahlt die Beiträge aus;
-- b. es löst auf Antrag der Kommission die Bewirtschaftungsvereinbarungen auf und fordert Beiträge zurück;
-- c. es fordert Bundesbeiträge ein.
+- a. Abschliessen von Bewirtschaftungsvereinbarungen;
+- b. Auflösen von Bewirtschaftungsvereinbarungen sowie Rückforderung von Beiträgen auf Antrag der Kommission;
+- c. Führen von Vereinbarungsverhandlungen mit den Bewirtschaftern oder den Bewirtschafterinnen zur Förderung der Landschaftsqualität;
+- d. Auszahlen der Beiträge und Einfordern der Bundesbeiträge;
+- e. Überwachen der Einhaltung von Vereinbarungsbestimmungen;
+- f. Sicherstellen der Umsetzungskontrolle;
+- g. Koordination mit den Bundesstellen (BLW, BAFU und Finanzkontrolle);
+- h. Verfassen der Jahresberichte zuhanden der Direktion.
 
-###### § 25 Kommission
+<sup>3</sup> Die kantonale Naturschutzfachstelle im Ebenrain nimmt insbesondere folgende Aufgaben wahr:
 
-<sup>1</sup> Der Regierungsrat setzt eine Kommission für ökologischen Ausgleich (jeweils Kommission genannt) ein.
+- a. Führen von Vereinbarungsverhandlungen mit den Bewirtschaftern oder den Bewirtschafterinnen zur Förderung der Biodiversität;
+- b. Zieldefinition und Zielkontrolle;
+- c. Massnahmenbeurteilung;
+- d. Durchführung der botanischen und faunistischen Wirkungskontrolle;
+- e. Festlegung und Begleitung von Artenschutzprojekten;
+- f. Vorbereitung von Kreditanträgen an den Landrat;
+- g. Budgetierung.
 
-<sup>2</sup> Die Kommission besteht aus je einem Vertreter oder einer Vertreterin des Landwirtschaftlichen Zentrums Ebenrain, der Abteilung Natur- und Landschaft des Amtes für Raumplanung, des Bauernverbandes beider Basel, der Naturschutzorganisationen sowie 1 bis 2 weiteren Fachexperten oder Fachexpertinnen. Der Vertreter oder die Vertreterin des Landwirtschaftlichen Zentrums Ebenrain führt den Vorsitz.
+<sup>4</sup> Die Aufgaben zur Bewertung und Beurteilung von Biodiversitätsförderflächen, Landschaftsqualitäts- und Biotopvernetzungsmassnahmen, die Vereinbarungsverhandlungen, die wissenschaftliche Begleitung und die Kontrollen können geeigneten Dritten übertragen werden.
 
-<sup>3</sup> Die Kommission hat folgende Aufgaben:
+###### § 29 Kommission
 
-- a. sie führt die Vereinbarungsverhandlungen mit den Bewirtschaftern oder den Bewirtschafterinnen. Dabei kann sie vorrangig Gebiete berücksichtigen, die ökologisch besonders wertvoll oder besonders verarmt sind;
-- b. sie stellt dem Landwirtschaftlichen Zentrum Ebenrain Antrag über den Abschluss von Bewirtschaftungsvereinbarungen;
-- c. sie überwacht die Einhaltung der Vereinbarungen;
-- d. sie stellt Erfolgskontrollen über die ökologische Wirksamkeit der Massnahmen sicher;
-- e. sie stellt dem Landwirtschaftlichen Zentrum Ebenrain Antrag auf Auflösung von Bewirtschaftungsvereinbarungen und Rückforderung von Beiträgen;
-- f. sie stellt die Koordination und Information innerhalb der kantonalen Verwaltung sicher;
-- g. sie berichtet im Rahmen des Amtsberichtes jährlich über Vollzug und Erfolg der Massnahmen zur Erhaltung und Schaffung von ökologischen Ausgleichsflächen;
-- h. sie kann zusammen mit den Bewirtschaftern oder Bewirtschafterinnen Vernetzungsprojekte von ökologischen Ausgleichsflächen planen.
+<sup>1</sup> Der Regierungsrat ernennt die Kommission für Biodiversität und Landschaftsqualität im Landwirtschaftsgebiet.
 
-<sup>4</sup> Die Kommission kann im Einvernehmen mit dem Landwirtschaftlichen Zentrum Ebenrain die Bewertung und Beurteilung, die Vereinbarungsverhandlungen, die wissenschaftliche Begleitung und die Kontrollen geeigneten Dritten übertragen.
+<sup>2</sup> Die Kommission besteht aus je 1 Vertreter oder 1 Vertreterin des Ebenrains, der kantonalen Naturschutzfachstelle, des Bauernverbandes beider Basel, der Naturschutzorganisationen sowie 1–2 weiteren Fachpersonen. Die Kommission konstituiert sich selbst.
 
-###### § 26 Betriebsberatung
+<sup>3</sup> Die Kommission hat insbesondere folgende Aufgaben:
 
-<sup>1</sup> Das Landwirtschaftliche Zentrum Ebenrain berät in Zusammenarbeit mit der Kommission Landwirtschaftsbetriebe, bei denen die Schaffung neuer und die Sicherstellung bestehender ökologischer Ausgleichsflächen eine Betriebsumstellung erfordert.
+- a. Sie begleitet die Entwicklung und die Umsetzung übergeordneter fachlicher und finanzieller Grundlagen und Konzepte, das Vernetzungskonzept, das Landschaftsqualitätskonzept, die Rahmenbedingungen für die Erfolgskontrollen sowie die Jahresberichte.
+- b. Sie setzt im Rahmen der gesetzlichen Vorschriften die Beiträge und die Bedingungen für die beitragsberechtigten Objekte fest und beschliesst über allfällige Ausnahmen.
+- c. Sie beschliesst über Abzüge der Beiträge bei Nichteinhalten der Bedingungen.
+- d. Sie stellt dem Ebenrain Antrag auf Auflösung von Bewirtschaftungsvereinbarungen und Rückforderung von Beiträgen.
+- e. Sie führt Weiterbildungsanlässe für die Bewirtschafterinnen und Bewirtschafter durch.
+- f. Sie informiert sich über die Ergebnisse der Wirkungskontrolle.
+- g. Sie unterstützt im Bedarfsfall den Ebenrain bei Vereinbarungsverhandlungen.
+- h. Sie stellt die Koordination und Information innerhalb der kantonalen Verwaltung sowie zwischen dem Kanton und den privaten Organisationen gemäss Abs. 2 sicher.
 
-# 7 Schlussbestimmungen
+###### § 30 Betriebsberatung
 
-###### § 27 Aufhebung bisherigen Rechtes
+<sup>1</sup> Der Ebenrain berät in Zusammenarbeit mit der Kommission Landwirtschaftsbetriebe, bei denen die Schaffung neuer und die Sicherstellung bestehender Biodiversitätsflächen und Landschaftselemente eine Betriebsumstellung erfordert.
 
-<sup>1</sup> Die Verordnung vom 8. Februar 1994[^5] über Abgeltungsbeiträge zur Schaffung und Erhaltung von ökologischen Ausgleichsflächen in der Landwirtschaftszone wird aufgehoben.
-
-<sup>2</sup> Bewirtschaftungsvereinbarungen, welche gestützt auf die aufgehobene Verordnung abgeschlossen wurden, bleiben bis zum Ablauf der vereinbarten Dauer gültig. Sie können im gegenseitigen Einvernehmen ganz oder teilweise dem neuen Recht angepasst werden.
-
-###### § 28 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2002 in Kraft.
-
-GS 34.0345
+GS 2015.021
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
-| 18.12.2001 | 01.01.2002 | Erlass | Erstfassung | GS 34.0345 |
+| 24.03.2015 | 24.03.2015 | Erlass | Erstfassung | GS 2015.021 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
-| Erlass | 18.12.2001 | 01.01.2002 | Erstfassung | GS 34.0345 |
+| Erlass | 24.03.2015 | 24.03.2015 | Erstfassung | GS 2015.021 |
 
-[^1]: GS 31.59, SGS 790
-[^2]: Vgl. §§ 17 und 27 Natur- und Landschaftsschutzgesetz (GS 31.59, SGS 790)
-[^3]: Verordnung vom 7. Dezember 1998 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, SR 910.13, AS 1999 229)
-[^4]: Vgl. § 10 Natur- und Landschaftsschutzgesetz (GS 31.59, SGS 790).
-[^5]: GS 31.585, SGS 790.31
+[^1]: SGS 790
+[^2]: SR 910.13
+[^3]: SR 910.13
+[^4]: SR 910.13
+[^5]: SR 910.13
+[^6]: SR 910.13
+[^7]: SR 910.13
+[^8]: SR 910.13
+[^9]: SR 910.13
+[^10]: SR 910.13
+[^11]: SR 910.13
+[^12]: SR 910.13
