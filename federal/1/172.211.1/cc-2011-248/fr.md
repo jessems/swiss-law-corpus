@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/248"
 title: "Ordonnance du 20 avril 2011 sur l'organisation du Département fédéral des affaires étrangères (Org DFAE)"
 short: "Org DFAE"
 lang: "fr"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20150301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20150301-fr-pdf-a.pdf"
+version: "2015-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20150324/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20150324-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des affaires étrangères
 172.211.1
 
 (Org DFAE)
-du 20 avril 2011 (Etat le 1er mars 2015)
+du 20 avril 2011 (Etat le 24 mars 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi du 21 mars 1997 sur l’organisation
@@ -555,10 +555,9 @@ elle assure, avec le SECO, la mise en œuvre de l’arrêté fédéral concernan
 contribution de la Suisse à l’atténuation des disparités économiques et
 sociales dans l’Union européenne élargie.29
 
-4 Elle gère le centre de compétence en contrats et marchés publics pour l’ensemble
+4 …30
 
-du DFAE.
-Art. 9a30
+Art. 9a31
 
 Direction des affaires européennes
 
@@ -570,6 +569,7 @@ la Confédération pour les questions concernant l’intégration européenne.
 28
 29
 30
+31
 
 8
 
@@ -588,6 +588,8 @@ Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1
 (RO 2015 357).
 Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er mars 2015
 (RO 2015 357).
+Abrogé par le ch. I de l’O du 21 janv. 2015, avec effet au 1er mars 2015 (RO 2015 357).
+Erratum du 24 mars 2015 (RO 2015 967).
 Introduit par le ch. I 3 de l’O du 15 juin 2012 (Réorganisation des départements), en
 vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 
@@ -649,13 +651,13 @@ a.
 elle gère le personnel et les finances et fournit des services en matière de
 logistique et de télématique;
 
-b.31 elle nomme les chefs de poste honoraires et les vice-consuls honoraires qui
+b.32 elle nomme les chefs de poste honoraires et les vice-consuls honoraires qui
 ne sont pas chefs de poste;
-c.32 elle pourvoit à l’activité législative et à l’application du droit et fournit des
+c.33 elle pourvoit à l’activité législative et à l’application du droit et fournit des
 conseils juridiques pour le DFAE, sous réserve des compétences de la Direction du droit international public et du SG-DFAE.
 
-31
 32
+33
 
 Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er mars 2015
 (RO 2015 357).
@@ -670,7 +672,7 @@ Conseil fédéral et administration fédérale
 
 4 Sont subordonnés à la Direction des ressources:
 
-a.33 le préposé à la sécurité de l’information, le conseiller à la protection des
+a.34 le préposé à la sécurité de l’information, le conseiller à la protection des
 données et le conseiller à la transparence du DFAE.
 b.
 
@@ -690,9 +692,9 @@ l’expulsion de ressortissants étrangers;
 
 c.
 
-prestations de services dans le cadre de l’organisation de conférences.34
+prestations de services dans le cadre de l’organisation de conférences.35
 
-Art. 1135
+Art. 1136
 
 Direction consulaire
 
@@ -704,9 +706,9 @@ tant que point de contact central, pour toutes les questions concernant les Suis
 l’étranger.
 2 A cet effet, elle exerce en particulier les fonctions suivantes:
 
-33
 34
 35
+36
 
 10
 
@@ -786,13 +788,13 @@ DFAE, sont autorisés à traiter directement avec les autorités ou les administ
 5 Elles sont subordonnées à la Direction politique, sous réserve des fonctions attri-
 
 buées à d’autres directions compétentes, notamment celles attribuées à la Direction
-des ressources par l’art. 10.36
+des ressources par l’art. 10.37
 
 Section 5
 
 …
 
-Art. 1337
+Art. 1338
 
 Chapitre 3
 
@@ -802,9 +804,9 @@ Art. 14
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 29 mars 2000 sur l’organisation du Département fédéral des affaires étrangères38 est abrogée.
-36
+L’ordonnance du 29 mars 2000 sur l’organisation du Département fédéral des affaires étrangères39 est abrogée.
 37
+38
 
 Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er mars 2015
 (RO 2015 357).
@@ -820,15 +822,15 @@ Conseil fédéral et administration fédérale
 
 Modification du droit en vigueur
 
-…39
+…40
 Art. 16
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 mai 2011.
 
-38
 39
+40
 
 12
 
