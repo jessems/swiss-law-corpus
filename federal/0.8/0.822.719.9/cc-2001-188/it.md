@@ -4,8 +4,8 @@ sr: "0.822.719.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/188"
 title: "Convenzione n. 98 del 1° luglio 1949 concernente l'applicazione dei principi del diritto sindacale e di negoziazione collettiva"
 lang: "it"
-version: "2010-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20100817/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-188-20100817-it-pdf-a.pdf"
+version: "2015-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20150325/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-188-20150325-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 18 marzo 1999 2
 Strumenti di ratifica depositati dalla Svizzera il 17 agosto 1999
 Entrata in vigore per la Svizzera il 17 agosto 2000
 
-(Stato 17 agosto 2010)
+(Stato 25 marzo 2015)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale
@@ -53,8 +53,7 @@ durante le ore di lavoro.
 
 RU 2001 1360; FF 1999 447
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2001 1359
 
@@ -225,7 +224,7 @@ fede.
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 17 agosto 20107
+Campo d’applicazione il 25 marzo 20157
 Stati partecipanti
 
 Ratifica
@@ -434,9 +433,9 @@ Congo (Kinshasa)
 
 Entrata in vigore
 
-RU 2001 1359, 2005 5015 e 2010 3813.
+RU 2001 1360, 2005 5015, 2010 3813 e 2015 1019.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 Principi del diritto sindacale e di negoziazione collettiva. Conv. n. 98
 
@@ -452,7 +451,7 @@ successione (S)
 Entrata in vigore
 
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
@@ -708,6 +707,7 @@ Macedonia
 Madagascar
 Malawi
 Malaysia
+Maldive
 Mali
 Malta
 Marocco
@@ -726,7 +726,6 @@ Norvegia
 Nuova Zelanda
 Paesi Bassi
 Pakistan
-Panama
 
 12 aprile
 27 giugno
@@ -752,6 +751,7 @@ Panama
 3 giugno
 22 marzo
 5 giugno
+4 gennaio
 2 marzo
 4 gennaio
 20 maggio
@@ -770,7 +770,6 @@ Panama
 9 giugno
 22 dicembre
 26 maggio
-16 maggio
 
 8
 
@@ -800,6 +799,7 @@ Entrata in vigore
 1998
 1965
 1961
+2013
 1964
 1965
 1957
@@ -818,7 +818,6 @@ Entrata in vigore
 2003
 1993
 1952
-1966
 
 12 aprile
 27 giugno
@@ -844,6 +843,7 @@ Entrata in vigore
 3 giugno
 22 marzo
 5 giugno
+4 gennaio
 2 marzo
 4 gennaio
 20 maggio
@@ -862,7 +862,6 @@ Entrata in vigore
 9 giugno
 22 dicembre
 26 maggio
-16 maggio
 
 1958
 1957
@@ -888,6 +887,7 @@ Entrata in vigore
 1999
 1966
 1962
+2014
 1965
 1966
 1958
@@ -906,7 +906,6 @@ Entrata in vigore
 2004
 1994
 1953
-1967
 
 Principi del diritto sindacale e di negoziazione collettiva. Conv. n. 98
 
@@ -917,6 +916,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Panama
 Papua Nuova Guinea
 Paraguay
 Perù
@@ -925,14 +925,14 @@ Portogallo
 Regno Unito
 Anguillaa
 Bermudaa
+Falkland, Isolea
 Gibilterraa
 Guerneseya
 Isola di Mana
-Isole Falklanda
-Isole Vergini britannichea
 Jerseya
 Montserrata
-Sant'Elenaa
+Sant’Elenaa
+Vergini britanniche, Isole a
 Rep. Centrafricana
 Romania
 Ruanda
@@ -940,6 +940,7 @@ Russia
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
+Salomone, Isole
 Samoa
 San Marino
 São Tomé e Príncipe
@@ -951,16 +952,15 @@ Singapore
 Siria
 Slovacchia
 Slovenia
+Somalia
 Spagna
 Sri Lanka
 Sudafrica
 Sudan
+Sudan del Sud
 Suriname
-Svezia
-Svizzera
-Swaziland
-Tagikistan
 
+16 maggio
 1° maggio
 21 marzo
 13 marzo
@@ -969,14 +969,14 @@ Tagikistan
 30 giugno
 4 febbraio
 15 gennaio
+18 febbraio
 19 giugno
 30 giugno
 30 giugno
-18 febbraio
-12 giugno
 30 giugno
 26 novembre
 17 giugno
+12 giugno
 9 giugno
 26 novembre
 8 novembre
@@ -984,6 +984,7 @@ Tagikistan
 4 settembre
 14 maggio
 21 ottobre
+13 aprile
 30 giugno
 19 dicembre
 17 giugno
@@ -995,20 +996,19 @@ Tagikistan
 7 giugno
 1° gennaio
 29 maggio
+20 marzo
 20 aprile
 13 dicembre
 19 febbraio
 18 giugno
+29 aprile
 5 giugno
-18 luglio
-17 agosto
-26 aprile
-26 novembre
 
 0.822.719.9
 
 Entrata in vigore
 
+1966
 1976
 1966
 1964
@@ -1017,14 +1017,14 @@ Entrata in vigore
 1950
 1963
 1963
+1963
 1958
 1950
 1950
-1963
-1964
 1950
 1962
 1966
+1964
 1964
 1958
 1988
@@ -1032,6 +1032,7 @@ Entrata in vigore
 2000
 1980
 1998 S
+2012
 2008
 1986
 1992
@@ -1043,16 +1044,15 @@ Entrata in vigore
 1957
 1993 S
 1992 S
+2014
 1977
 1972
 1996
 1957
+2012
 1996
-1950
-1999
-1978
-1993
 
+16 maggio
 1° maggio
 21 marzo
 13 marzo
@@ -1061,14 +1061,14 @@ Entrata in vigore
 18 luglio
 4 febbraio
 15 gennaio
+18 febbraio
 19 giugno
 30 giugno
 30 giugno
-18 febbraio
-12 giugno
 30 giugno
 26 novembre
 17 giugno
+12 giugno
 9 giugno
 26 novembre
 8 novembre
@@ -1076,6 +1076,7 @@ Entrata in vigore
 4 settembre
 14 maggio
 31 maggio
+13 aprile
 30 giugno
 19 dicembre
 17 giugno
@@ -1087,16 +1088,15 @@ Entrata in vigore
 7 giugno
 1° gennaio
 29 maggio
+20 marzo
 20 aprile
 13 dicembre
 19 febbraio
 18 giugno
+29 aprile
 5 giugno
-18 luglio
-17 agosto
-26 aprile
-26 novembre
 
+1967
 1977
 1967
 1965
@@ -1105,14 +1105,14 @@ Entrata in vigore
 1951
 1963
 1963
+1963
 1958
 1950
 1950
-1963
-1964
 1950
 1962
 1966
+1964
 1965
 1959
 1989
@@ -1120,6 +1120,7 @@ Entrata in vigore
 2001
 1981
 1995
+2013
 2009
 1987
 1993
@@ -1131,15 +1132,13 @@ Entrata in vigore
 1958
 1993
 1992
+2015
 1978
 1973
 1997
 1958
+2012
 1997
-1951
-2000
-1979
-1994
 
 9
 
@@ -1154,6 +1153,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Svezia
+Svizzera
+Swaziland
+Tagikistan
 Tanzania
 Timor-Leste
 Togo
@@ -1172,6 +1175,10 @@ Yemen
 Zambia
 Zimbabwe
 
+18 luglio
+17 agosto
+26 aprile
+26 novembre
 30 gennaio
 16 giugno
 8 novembre
@@ -1198,6 +1205,10 @@ Applicazione senza modifiche.
 
 Entrata in vigore
 
+1950
+1999
+1978
+1993
 1962
 2009
 1983
@@ -1216,6 +1227,10 @@ Entrata in vigore
 1996
 1998
 
+18 luglio
+17 agosto
+26 aprile
+26 novembre
 30 gennaio
 16 giugno
 8 novembre
@@ -1234,6 +1249,10 @@ Entrata in vigore
 2 settembre
 27 agosto
 
+1951
+2000
+1979
+1994
 1963
 2010
 1984

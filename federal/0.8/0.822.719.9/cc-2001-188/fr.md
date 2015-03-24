@@ -4,8 +4,8 @@ sr: "0.822.719.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/188"
 title: "Convention n<sup>o</sup> 98 du 1<sup>er</sup> juillet 1949 concernant l'application des principes du droit d'organisation et de négociation collective"
 lang: "fr"
-version: "2010-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20100817/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-188-20100817-fr-pdf-a.pdf"
+version: "2015-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20150325/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-188-20150325-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 18 mars 19991
 Instrument de ratification déposé par la Suisse le 17 août 1999
 Entrée en vigueur pour la Suisse le 17 août 2000
 
-(Etat le 17 août 2010)
+(Etat le 25 mars 2015)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -31,6 +31,7 @@ quatrième point à l’ordre du jour de la session;
 après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
 adopte, ce premier jour de juillet mil neuf cent quarante-neuf, la convention ci-après,
 qui sera dénommée Convention sur le droit d’organisation et de négociation collective, 1949.
+
 Art. 1
 1. Les travailleurs doivent bénéficier d’une protection adéquate contre tous actes de
 discrimination tendant à porter atteinte à la liberté syndicale en matière d’emploi.
@@ -93,7 +94,7 @@ ou à leur statut.
 
 RS 0.820.1
 
-Application des principes du droit d’organisation et de négociation collective –
+Application des principes du droit d’organisation et de négociation collective.
 Conv. no 98
 
 0.822.719.9
@@ -185,7 +186,7 @@ en vigueur.
 
 RS 0.820.1
 
-Application des principes du droit d’organisation et de négociation collective –
+Application des principes du droit d’organisation et de négociation collective.
 Conv. no 98
 
 0.822.719.9
@@ -229,7 +230,7 @@ RS 0.120
 
 Protection des travailleurs
 
-Champ d’application le 17 août 20106
+Champ d’application le 25 mars 20156
 Etats parties
 
 Ratification
@@ -438,11 +439,11 @@ Congo (Kinshasa)
 
 Entrée en vigueur
 
-RO 2001 1359, 2005 5015 et 2010 3813.
+RO 2001 1360, 2005 5015, 2010 3813, 2015 1019.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
-Application des principes du droit d’organisation et de négociation collective –
+Application des principes du droit d’organisation et de négociation collective.
 Conv. no 98
 
 0.822.719.9
@@ -711,6 +712,7 @@ Macédoine
 Madagascar
 Malaisie
 Malawi
+Maldives
 Mali
 Malte
 Maroc
@@ -730,7 +732,6 @@ Nouvelle-Zélande
 Ouganda
 Ouzbékistan
 Pakistan
-Panama
 
 4 juin
 15 juillet
@@ -755,6 +756,7 @@ Panama
 3 juin
 5 juin
 22 mars
+4 janvier
 2 mars
 4 janvier
 20 mai
@@ -774,7 +776,6 @@ Panama
 4 juin
 13 juillet
 26 mai
-16 mai
 
 8
 
@@ -803,6 +804,7 @@ Entrée en vigueur
 1998
 1961
 1965
+2013
 1964
 1965
 1957
@@ -822,7 +824,6 @@ Entrée en vigueur
 1963
 1992
 1952
-1966
 
 4 juin
 15 juillet
@@ -847,6 +848,7 @@ Entrée en vigueur
 3 juin
 5 juin
 22 mars
+4 janvier
 2 mars
 4 janvier
 20 mai
@@ -866,7 +868,6 @@ Entrée en vigueur
 4 juin
 13 juillet
 26 mai
-16 mai
 
 1956
 1953
@@ -891,6 +892,7 @@ Entrée en vigueur
 1999
 1962
 1966
+2014
 1965
 1966
 1958
@@ -910,9 +912,8 @@ Entrée en vigueur
 1964
 1993
 1953
-1967
 
-Application des principes du droit d’organisation et de négociation collective –
+Application des principes du droit d’organisation et de négociation collective.
 Conv. no 98
 
 Etats parties
@@ -922,6 +923,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
@@ -950,6 +952,7 @@ Saint-Kitts-et-Nevis
 Sainte-Lucie
 Saint-Marin
 Saint-Vincent-et-les Grenadines
+Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
 Sénégal
@@ -959,13 +962,12 @@ Sierra Leone
 Singapour
 Slovaquie
 Slovénie
+Somalie
 Soudan
+Soudan du Sud
 Sri Lanka
-Suède
-Suisse
-Suriname
-Swaziland
 
+16 mai
 1er mai
 21 mars
 22 décembre
@@ -994,6 +996,7 @@ Swaziland
 14 mai
 19 décembre
 21 octobre
+13 avril
 30 juin
 17 juin
 28 juillet
@@ -1003,17 +1006,16 @@ Swaziland
 25 octobre
 1er janvier
 29 mai
+20 mars
 18 juin
+29 avril
 13 décembre
-18 juillet
-17 août
-5 juin
-26 avril
 
 0.822.719.9
 
 Entrée en vigueur
 
+1966
 1976
 1966
 1993
@@ -1042,6 +1044,7 @@ Entrée en vigueur
 1980
 1986
 1998 S
+2012
 2008
 1992
 1961
@@ -1051,13 +1054,12 @@ Entrée en vigueur
 1965
 1993 S
 1992 S
+2014
 1957
+2012
 1972
-1950
-1999
-1996
-1978
 
+16 mai
 1er mai
 21 mars
 22 décembre
@@ -1086,6 +1088,7 @@ Entrée en vigueur
 14 mai
 19 décembre
 31 mai
+13 avril
 30 juin
 17 juin
 28 juillet
@@ -1095,13 +1098,12 @@ Entrée en vigueur
 25 octobre
 1er janvier
 29 mai
+20 mars
 18 juin
+29 avril
 13 décembre
-18 juillet
-17 août
-5 juin
-26 avril
 
+1967
 1977
 1967
 1994
@@ -1130,6 +1132,7 @@ Entrée en vigueur
 1981
 1987
 1995
+2013
 2009
 1993
 1962
@@ -1139,12 +1142,10 @@ Entrée en vigueur
 1966
 1993
 1992
+2015
 1958
+2012
 1973
-1951
-2000
-1997
-1979
 9
 
 0.822.719.9
@@ -1158,6 +1159,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Suède
+Suisse
+Suriname
+Swaziland
 Syrie
 Tadjikistan
 Tanzanie
@@ -1176,6 +1181,10 @@ Yémen
 Zambie
 Zimbabwe
 
+18 juillet
+17 août
+5 juin
+26 avril
 7 juin
 26 novembre
 30 janvier
@@ -1202,6 +1211,10 @@ Applicable sans modification.
 
 Entrée en vigueur
 
+1950
+1999
+1996
+1978
 1957
 1993
 1962
@@ -1220,6 +1233,10 @@ Entrée en vigueur
 1996
 1998
 
+18 juillet
+17 août
+5 juin
+26 avril
 7 juin
 26 novembre
 30 janvier
@@ -1238,6 +1255,10 @@ Entrée en vigueur
 2 septembre
 27 août
 
+1951
+2000
+1997
+1979
 1958
 1994
 1963
