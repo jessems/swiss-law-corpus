@@ -4,8 +4,8 @@ sr: "0.822.719.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/188"
 title: "Übereinkommen Nr. 98 vom 1. Juli 1949 über die Anwendung der Grundsätze des Vereinigungsrechtes und des Rechtes zu Kollektivverhandlungen"
 lang: "de"
-version: "2010-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20100817/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-188-20100817-de-pdf-a.pdf"
+version: "2015-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20150325/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-188-20150325-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 18. März 19992
 Schweizerische Ratifikationsurkunde hinterlegt am 17. August 1999
 In Kraft getreten für die Schweiz am 17. August 2000
 
-(Stand am 17. August 2010)
+(Stand am 25. März 2015)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrate des Internationalen Arbeitsamtes nach Genf einberufen
@@ -100,7 +100,7 @@ nachteiligen Sinn ausgelegt werden.
 SR 0.820.1
 
 Anwendung der Grundsätze des Vereinigungsrechtes
-und des Rechtes zu Kollektivverhandlungen
+und des Rechtes zu Kollektivverhandlungen. Übereink. Nr. 98
 
 0.822.719.9
 
@@ -193,7 +193,7 @@ Zeitpunkt aufmerksam machen, in dem dieses Übereinkommen in Kraft tritt.
 SR 0.820.1
 
 Anwendung der Grundsätze des Vereinigungsrechtes
-und des Rechtes zu Kollektivverhandlungen
+und des Rechtes zu Kollektivverhandlungen. Übereink. Nr. 98
 
 0.822.719.9
 
@@ -238,13 +238,12 @@ SR 0.120
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 17. August 20107
+Geltungsbereich am 25. März 20157
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -421,21 +420,20 @@ Dschibuti
 
 6
 
-AS 2001 1359, 2005 5015 und 2010 3813.
+AS 2001 1360, 2005 5015, 2010 3813 und 2015 1019.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 0.822.719.9
 
 Anwendung der Grundsätze des Vereinigungsrechtes
-und des Rechtes zu Kollektivverhandlungen
+und des Rechtes zu Kollektivverhandlungen. Übereink. Nr. 98
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -643,8 +641,7 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -667,6 +664,7 @@ Luxemburg
 Madagaskar
 Malawi
 Malaysia
+Malediven
 Mali
 Malta
 Marokko
@@ -690,7 +688,6 @@ Pakistan
 Panama
 Papua-Neuguinea
 Paraguay
-Peru
 
 31. März
 1992
@@ -727,6 +724,8 @@ Peru
 1965
 5. Juni
 1961
+4. Januar
+2013
 2. März
 1964
 4. Januar
@@ -766,8 +765,6 @@ Peru
 1976
 21. März
 1966
-13. März
-1964
 
 31. März
 1993
@@ -804,6 +801,8 @@ Peru
 1966
 5. Juni
 1962
+4. Januar
+2014
 2. März
 1965
 4. Januar
@@ -843,31 +842,30 @@ Peru
 1977
 21. März
 1967
-13. März
-1965
 
 8
 
 0.822.719.9
 
 Anwendung der Grundsätze des Vereinigungsrechtes
-und des Rechtes zu Kollektivverhandlungen
+und des Rechtes zu Kollektivverhandlungen. Übereink. Nr. 98
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Peru
 Philippinen
 Polen
 Portugal
 Ruanda
 Rumänien
 Russland
+Salomoninseln
 Sambia
 Samoa
 San Marino
@@ -882,6 +880,7 @@ Simbabwe
 Singapur
 Slowakei
 Slowenien
+Somalia
 Spanien
 Sri Lanka
 St. Kitts und Nevis
@@ -889,6 +888,7 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Südsudan
 Suriname
 Swasiland
 Syrien
@@ -901,11 +901,9 @@ Tschad
 Tschechische Republik
 Tunesien
 Türkei
-Turkmenistan
-Uganda
-Ukraine
-Ungarn
 
+13. März
+1964
 29. Dezember 1953
 25. Februar
 1957
@@ -915,6 +913,8 @@ Ungarn
 26. November 1958
 10. August
 1956
+13. April
+2012
 2. September 1996
 30. Juni
 2008
@@ -940,6 +940,8 @@ Ungarn
 1993 N
 29. Mai
 1992 N
+20. März
+2014
 20. April
 1977
 13. Dezember 1972
@@ -952,6 +954,8 @@ Ungarn
 1996
 18. Juni
 1957
+29. April
+2012
 5. Juni
 1996
 26. April
@@ -974,14 +978,9 @@ Ungarn
 1957
 23. Januar
 1952
-15. Mai
-1997
-4. Juni
-1963
-14. September 1956
-6. Juni
-1957
 
+13. März
+1965
 29. Dezember 1954
 25. Februar
 1958
@@ -991,6 +990,8 @@ Ungarn
 26. November 1959
 10. August
 1957
+13. April
+2013
 2. September 1997
 30. Juni
 2009
@@ -1017,6 +1018,8 @@ Ungarn
 1993
 29. Mai
 1992
+20. März
+2015
 20. April
 1978
 13. Dezember 1973
@@ -1029,6 +1032,8 @@ Ungarn
 1997
 18. Juni
 1958
+29. April
+2012
 5. Juni
 1997
 26. April
@@ -1051,13 +1056,6 @@ Ungarn
 1958
 23. Januar
 1953
-15. Mai
-1998
-4. Juni
-1964
-14. September 1957
-6. Juni
-1958
 9
 
 0.822.719.9
@@ -1068,11 +1066,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Turkmenistan
+Uganda
+Ukraine
+Ungarn
 Uruguay
 Usbekistan
 Vanuatu
@@ -1091,6 +1092,13 @@ St. Helenaa
 Zentralafrikanische Republik
 Zypern
 
+15. Mai
+1997
+4. Juni
+1963
+14. September 1956
+6. Juni
+1957
 18. März
 1954
 13. Juli
@@ -1124,6 +1132,13 @@ Zypern
 24. Mai
 1966
 
+15. Mai
+1998
+4. Juni
+1964
+14. September 1957
+6. Juni
+1958
 18. März
 1955
 13. Juli
