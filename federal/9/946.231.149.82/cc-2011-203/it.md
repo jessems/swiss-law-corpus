@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2014-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20140805/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20140805-it-pdf-a.pdf"
+version: "2015-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20150325/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20150325-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordinanza
 che istituisce provvedimenti nei confronti della Libia
-del 30 marzo 2011 (Stato 5 agosto 2014)
+del 30 marzo 2011 (Stato 25 marzo 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -70,11 +70,11 @@ RS 946.231
 
 Commercio con l’estero
 
-6 L’esportazione temporanea di indumenti di protezione, inclusi i giubbotti antipro-
+6 L’esportazione temporanea di indumenti di protezione, inclusi i giubbotti anti-
 
-iettile e i caschi, destinati ad un uso individuale da parte del personale delle Nazioni
-Unite, dell’Unione europea o della Confederazione, dei rappresentanti dei media e
-del personale umanitario è esclusa dai divieti di cui ai capoversi 1–3.
+proiettile e i caschi, destinati ad un uso individuale da parte del personale delle
+Nazioni Unite, dell’Unione europea o della Confederazione, dei rappresentanti dei
+media e del personale umanitario è esclusa dai divieti di cui ai capoversi 1–3.
 Art. 22
 
 Blocco degli averi e delle risorse economiche
@@ -174,11 +174,11 @@ Divieto di entrata e di transito
 1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche elencate negli allegati 4 e 5.
-2 L’Ufficio federale della migrazione (UFM) può concedere deroghe alle persone
+2 La Segreteria di Stato della migrazione (SEM)3 può concedere deroghe alle perso-
 
-fisiche di cui all’allegato 4 in conformità delle decisioni del competente Comitato
+ne fisiche di cui all’allegato 4 in conformità delle decisioni del competente Comitato
 del Consiglio di sicurezza dell’ONU.
-3 L’UFM può concedere deroghe alle persone fisiche di cui all’allegato 5:
+3 La SEM può concedere deroghe alle persone fisiche di cui all’allegato 5:
 
 a.
 
@@ -192,18 +192,20 @@ c.
 
 se la tutela di interessi svizzeri lo esige.
 
-Art. 53
+Art. 54
 Art. 6
 
 Divieto di soddisfare determinati crediti
 
 È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni
 se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene
-direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza o dall’ordinanza del 21 febbraio 20114 che istituisce provvedimenti nei
+direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza o dall’ordinanza del 21 febbraio 20115 che istituisce provvedimenti nei
 confronti di talune persone originarie della Libia:
 
 3
+
 4
+5
 
 a.
 
@@ -213,19 +215,21 @@ b.
 
 persone fisiche, imprese e organizzazioni in Libia;
 
-c.
-
-persone fisiche, imprese e organizzazioni che operano su incarico o a favore
-di persone, imprese e organizzazioni di cui alle lettere a e b.
-
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 27 ott. 2011 (RU 2011 4857).
 [RU 2011 869 961 1195]
 
 3
 
 946.231.149.82
+c.
 
 Commercio con l’estero
+
+persone fisiche, imprese e organizzazioni che operano su incarico o a favore
+di persone, imprese e organizzazioni di cui alle lettere a e b.
 
 Sezione 2: Esecuzione e disposizioni penali
 Art. 7
@@ -233,10 +237,10 @@ Art. 7
 Controllo ed esecuzione
 
 1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1, 2 e 6.
-2 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
+2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
 colo 4.
-3 …5
+3 …6
 4 Il controllo al confine è di competenza dell’Amministrazione federale delle doga-
 
 ne.
@@ -262,7 +266,7 @@ Disposizioni penali
 
 1 Chiunque viola gli articoli 1, 2, 4 o 6 della presente ordinanza è punito conforme-
 
-mente all’articolo 9 LEmb.6
+mente all’articolo 9 LEmb.7
 2 Chiunque
 
 viola l’articolo 8 della presente ordinanza è punito conformemente
@@ -272,8 +276,8 @@ all’articolo 10 LEmb.
 
 SECO; essa può ordinare sequestri o confische.
 
-5
 6
+7
 
 4
 
@@ -285,8 +289,8 @@ Provvedimenti nei confronti della Libia. O
 
 946.231.149.82
 
-Sezione 3: Pubblicazione ed entrata in vigore7
-Art. 9a8
+Sezione 3: Pubblicazione ed entrata in vigore8
+Art. 9a9
 
 Pubblicazione
 
@@ -296,13 +300,13 @@ Art. 10
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 21 febbraio 20119 che istituisce provvedimenti nei confronti di
+L’ordinanza del 21 febbraio 201110 che istituisce provvedimenti nei confronti di
 talune persone originarie della Libia è abrogata.
 Art. 11
 
 Disposizione transitoria
 
-Chiunque, in osservanza dell’articolo 4 dell’ordinanza del 21 febbraio 201110 che
+Chiunque, in osservanza dell’articolo 4 dell’ordinanza del 21 febbraio 201111 che
 istituisce provvedimenti nei confronti di talune persone originarie della Libia ha
 inviato una dichiarazione alla Direzione del diritto internazionale pubblico del
 DFAE, non deve dichiarare alla SECO gli stessi averi o le stesse risorse economiche
@@ -313,10 +317,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 31 marzo 2011.
 
-7
 8
 9
 10
+11
 
 Nuovo testo giusta il n. I 16 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
 degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
@@ -336,8 +340,8 @@ Allegato 1
 
 Beni che possono essere utilizzati per la repressione interna
 1 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del
-25 febbraio 199811 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza
-del 25 giugno 199712 sul controllo dei beni a duplice impiego (OBDI).
+25 febbraio 199812 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza
+del 25 giugno 199713 sul controllo dei beni a duplice impiego (OBDI).
 2 I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la
 lotta antincendio:
 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a
@@ -367,13 +371,13 @@ f. 2,4,6 trinitrotoluene (TNT).
 4 I seguenti equipaggiamenti di protezione, non menzionati al punto ML 13
 dell’allegato 3 OBDI e non appositamente progettati per discipline sportive o a
 fini di sicurezza e di lavoro:
-11
 12
+13
 
 6
 
 RS 514.511
-RS 946.202.1. L’All. 3 OBDI può essere consultato sul seguente sito Internet:
+RS 946.202.1. L’All. 3 OBDI può essere consultato sul seguente indirizzo Internet:
 www.seco.admin.ch (>Temi > Politica economica esterna > Controlli delle esportazioni >
 Prodotti industriali > Leggi ed elenchi dei beni).
 
@@ -405,9 +409,9 @@ somministrazione di scariche elettriche con tensione a vuoto superiore a 10 000
 V.
 11 Merci destinate alla contenzione degli esseri umani:
 11.1 sedie e tavoli di contenzione. Sono escluse le sedie di contenzione per disabili;
-11.2 ceppi, catene e manette o bracciali individuali. Sono escluse le manette aventi una dimensione totale massima in posizione allacciata (catene incluse) compresa tra 150 e 280 mm, misurata dal bordo esterno di un bracciale
-al bordo esterno dell’altro, e che non presentano modifiche atte a causare
-dolore o sofferenze fisiche;
+11.2 ceppi, catene e manette o bracciali individuali. Sono escluse le manette
+aventi una dimensione totale massima in posizione allacciata (catene incluse) compresa tra 150 e 280 mm, misurata dal bordo esterno di un bracciale al bordo esterno dell’altro, e che non presentano modifiche atte a
+causare dolore o sofferenze fisiche;
 11.3 serrapollici e viti schiacciapollici, compresi i serrapollici chiodati.
 12 Dispositivi portatili per la somministrazione di scariche elettriche tra cui manganelli e scudi a scarica elettrica, fucili con proiettili di gomma e storditori elettrici
 (taser) con tensione a vuoto superiore a 10 000 V, non menzionati al numero 1
@@ -438,26 +442,7 @@ articoli di cui al presente elenco.
 Provvedimenti nei confronti della Libia. O
 
 946.231.149.82
-Allegato 213
-(art. 2 cpv. 1)
-
-Persone fisiche, imprese e organizzazioni interessate
-dalle sanzioni finanziarie
-
-13
-
-Non pubblicato nella RU (vedi RU 2013 255 957 2707 3203 e 2014 2475). È possibile
-ordinare il contenuto degli allegati presso il settore Sanzioni della SECO, Holzikofenweg
-36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch >
-Temi > Politica economica esterna > Sanzioni / Embarghi.
-
-9
-
-946.231.149.82
-
-Commercio con l’estero
-
-Allegato 314
+Allegato 214
 (art. 2 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni interessate
@@ -465,27 +450,46 @@ dalle sanzioni finanziarie
 
 14
 
+Non pubblicato nella RU (RU 2013 255 957 2707 3203 e 2014 2475). È possibile
+ordinare il contenuto degli allegati presso il settore Sanzioni della SECO, Holzikofenweg
+36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch >
+Temi > Politica economica esterna > Sanzioni / Embarghi
+
+9
+
+946.231.149.82
+
+Commercio con l’estero
+
+Allegato 315
+(art. 2 cpv. 1)
+
+Persone fisiche, imprese e organizzazioni interessate
+dalle sanzioni finanziarie
+
+15
+
 10
 
-Non pubblicato nella RU (vedi RU 2013 255 957 2073 e 2014 541). È possibile ordinare
-il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
-Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi >
-Politica economica esterna > Sanzioni / Embarghi.
+Non pubblicato nella RU (RU 2013 255 957 2073, 2014 541 e 2015 985). È possibile
+ordinare il contenuto degli allegati presso il settore Sanzioni della SECO, Holzikofenweg
+36, 3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch >
+Temi > Politica economica esterna > Sanzioni / Embarghi
 
 Provvedimenti nei confronti della Libia. O
 
 946.231.149.82
-Allegato 415
+Allegato 416
 (art. 4)
 
 Persone fisiche interessate dal divieto di entrata e di transito
 
-15
+16
 
-Non pubblicato nella RU (vedi RU 2013 255 957 2707 3203 e 2014 2475). È possibile
+Non pubblicato nella RU (RU 2013 255 957 2707 3203 e 2014 2475). È possibile
 ordinare il contenuto degli allegati presso il settore Sanzioni della SECO, Holzikofenweg
 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch >
-Temi > Politica economica esterna > Sanzioni / Embarghi.
+Temi > Politica economica esterna > Sanzioni / Embarghi
 
 11
 
@@ -493,16 +497,16 @@ Temi > Politica economica esterna > Sanzioni / Embarghi.
 
 Commercio con l’estero
 
-Allegato 516
+Allegato 517
 (art. 4)
 
 Persone fisiche interessante dal divieto di entrata e di transito
 
-16
+17
 
 12
 
-Non pubblicato nella RU (vedi RU 2013 255 e 2073). È possibile ordinare il contenuto
-degli allegati presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
-oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
-economica esterna > Sanzioni / Embarghi.
+Non pubblicato nella RU (RU 2013 255 2073 e 2015 985). È possibile ordinare il
+contenuto degli allegati presso il settore Sanzioni della SECO, Holzikofenweg 36,
+3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch >
+Temi > Politica economica esterna > Sanzioni / Embarghi

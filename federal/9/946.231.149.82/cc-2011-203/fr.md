@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye"
 lang: "fr"
-version: "2014-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20140805/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20140805-fr-pdf-a.pdf"
+version: "2015-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20150325/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20150325-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordonnance
 instituant des mesures à l’encontre de la Libye
-du 30 mars 2011 (Etat le 5 août 2014)
+du 30 mars 2011 (Etat le 25 mars 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -56,7 +56,8 @@ d’autres biens d’équipement militaires et d’assistance, y compris de pers
 
 c.
 
-des armes de chasse et de sport, ainsi que leurs munitions, accessoires et pièces de rechange.
+des armes de chasse et de sport, ainsi que leurs munitions, accessoires et
+pièces de rechange.
 
 RO 2011 1305
 1
@@ -93,14 +94,11 @@ c.
 
 des entreprises et entités citées à l’annexe 3, partie B.
 
-2
+2 Il est interdit de fournir des avoirs aux personnes physiques, entreprises et entités
 
-Il est interdit de fournir des avoirs aux personnes physiques, entreprises et entités
 visées à l’al. 1, let. a et c, ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.
+3 Le SECO peut, exceptionnellement, après avoir consulté les services compétents
 
-3
-
-Le SECO peut, exceptionnellement, après avoir consulté les services compétents
 du DFAE et du Département fédéral des finances (DFF) et, le cas échéant, après
 notification au comité compétent du Conseil de sécurité de l’ONU et en conformité
 avec les décisions dudit comité, autoriser des versements prélevés sur des comptes
@@ -144,18 +142,18 @@ a.
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
-paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les
-options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
-ou autres revenus ou plus-values engendrés par des biens en capital; les créNouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 27 oct. 2011
+paiement, les dépôts, les créances et reconnaissances de dette, les titres et
+titres de dette, les certificats de titres, les obligations, les titres de créances,
+les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 27 oct. 2011
 (RO 2011 4857).
 
 Mesures à l’encontre de la Libye. O
 
 946.231.149.82
 
-dits, les droits à des compensations, les cautions, les garanties d’exécution
-de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
-fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
+les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à
+des fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
 b.
 
 gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
@@ -179,11 +177,11 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées aux annexes 4 et 5.
-2 L’Office fédéral des migrations (ODM) peut, en conformité avec les décisions du
+2 Le Secrétariat d’Etat aux migrations (SEM)3 peut, en conformité avec les décisions
 
-comité compétent du Conseil de sécurité de l’ONU, accorder des dérogations pour
-des personnes physiques visées à l’annexe 4.
-3 L’ODM peut, pour des personnes physiques visées à l’annexe 5, accorder des
+du comité compétent du Conseil de sécurité de l’ONU, accorder des dérogations
+pour des personnes physiques visées à l’annexe 4.
+3 Le SEM peut, pour des personnes physiques visées à l’annexe 5, accorder des
 
 exceptions:
 a.
@@ -198,18 +196,22 @@ c.
 
 si la sauvegarde d’intérêts suisses l’exige.
 
-Art. 53
+Art. 54
 Art. 6
 
 Interdiction d’honorer certaines créances
 
 Il est interdit d’honorer les créances des personnes physiques, entreprises et entités
 suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou affectée directement ou indirectement par des mesures imposées par la présente ordonnance ou l’ordonnance du 21 février 2011 instituant des
-mesures à l’encontre de certaines personnes originaires de la Libye4:
-
+mesures à l’encontre de certaines personnes originaires de la Libye5:
 3
-4
 
+4
+5
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 Abrogé par le ch. I de l’O du 26 oct. 2011, avec effet au 27 oct. 2011 (RO 2011 4857).
 [RO 2011 869 961 1195]
 
@@ -242,12 +244,12 @@ Art. 7
 Contrôle et exécution
 
 1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1, 2 et 6.
-2 L’ODM
+2 Le
 
-surveille l’exécution de l’interdiction d’entrée et de transit prévue à
-
+SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à
 l’art. 4.
-3 ...5
+
+3 …6
 4 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 5 Sur instruction du SECO, les autorités compétentes prennent les mesures néces-
 
@@ -270,7 +272,7 @@ Dispositions pénales
 
 1 Quiconque viole les dispositions des art. 1, 2, 4 ou 6 est puni conformément à
 
-l’art. 9 LEmb.6
+l’art. 9 LEmb.7
 2 Quiconque viole les dispositions de l’art. 8 est puni conformément à l’art. 10
 
 LEmb.
@@ -278,8 +280,8 @@ LEmb.
 
 ordonner des saisies ou des confiscations.
 
-5
 6
+7
 
 4
 
@@ -291,9 +293,9 @@ Mesures à l’encontre de la Libye. O
 
 Section 3
 
-Publication et entrée en vigueur7
+Publication et entrée en vigueur8
 
-Art. 9a8
+Art. 9a9
 
 Publication
 
@@ -306,7 +308,7 @@ Art. 10
 Abrogation du droit en vigueur
 
 L’ordonnance du 21 février 2011 instituant des mesures à l’encontre de certaines
-personnes originaires de la Libye9 est abrogée.
+personnes originaires de la Libye10 est abrogée.
 Art. 11
 
 Disposition transitoire
@@ -314,7 +316,7 @@ Disposition transitoire
 Quiconque a déclaré des avoirs ou des ressources économiques à la Direction du
 droit international public du DFAE en vertu de l’art. 4 de l’ordonnance du 21 février
 2011 instituant des mesures à l’encontre de certaines personnes originaires de la
-Libye10 n’est pas tenu de les déclarer à nouveau au SECO conformément à l’art. 8
+Libye11 n’est pas tenu de les déclarer à nouveau au SECO conformément à l’art. 8
 de la présente ordonnance.
 Art. 12
 
@@ -322,10 +324,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 31 mars 2011.
 
-7
 8
 9
 10
+11
 
 Nouvelle teneur selon le ch. I 16 de l’O du 19 déc. 2012 modifiant la publication des
 annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
@@ -344,28 +346,36 @@ Annexe 1
 (art. 1, al. 2 et 4)
 
 Biens susceptibles d’être utilisés à des fins de répression interne
-1 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance du
-25 février 1998 sur le matériel de guerre (OMG)11 et dans l’annexe 3 de
-l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)12.
-2 Véhicules autres que ceux spécialement conçus pour la lutte contre l’incendie,
-comme suit:
-2.1 véhicules équipés d’un canon à eau, spécialement conçus ou
-modifiés à des fins anti-émeutes;
-2.2 véhicules spécialement conçus ou modifiés pour être électrifiés
-en vue de repousser des assaillants;
-2.3 véhicules spécialement conçus ou modifiés pour l’enlèvement
-de barricades;
-2.4 véhicules spécialement conçus pour le transport ou le transfèrement de prisonniers et/ou de détenus;
-2.5 véhicules et remorques spécialement conçus pour la mise en place
-de barrages mobiles;
+1
+
+Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance
+du 25 février 1998 sur le matériel de guerre (OMG)12 et dans l’annexe 3 de
+l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)13.
+
+2
+
+Véhicules autres que ceux spécialement conçus pour la lutte contre
+l’incendie, comme suit:
+2.1 véhicules équipés d’un canon à eau, spécialement conçus ou modifiés à
+des fins anti-émeutes;
+2.2 véhicules spécialement conçus ou modifiés pour être électrifiés en vue
+de repousser des assaillants;
+2.3 véhicules spécialement conçus ou modifiés pour l’enlèvement de
+barricades;
+2.4 véhicules spécialement conçus pour le transport ou le transfèrement de
+prisonniers et/ou de détenus;
+2.5 véhicules et remorques spécialement conçus pour la mise en place de
+barrages mobiles;
 2.6 composants des véhicules mentionnés aux ch. 2.1 à 2.5 spécialement
 conçus pour lutter contre les troubles et les débordements.
-3 Explosifs et dispositifs connexes, autres que ceux cités dans l’annexe 1
-de l’OMG et dans l’annexe 3 de l’OCB, comme suit:
-3.1 appareils et dispositifs spécialement conçus pour déclencher des explosions par des moyens électriques ou non électriques, y compris les dispositifs de mise à feu, détonateurs, igniteurs, relais de détonation et cordeaux
-détonants, et leurs composants spécialement conçus;
-font exception les appareils et dispositifs qui sont utilisés dans les produits
-industriels, par exemple les gonfleurs de coussins d’air de voiture;
+
+3
+
+Explosifs et dispositifs connexes, autres que ceux cités dans l’annexe 1 de
+l’OMG et dans l’annexe 3 de l’OCB, comme suit:
+3.1 appareils et dispositifs spécialement conçus pour déclencher des explosions par des moyens électriques ou non électriques, y compris les dispositifs de mise à feu, détonateurs, igniteurs, relais de détonation et
+cordeaux détonants, et leurs composants spécialement conçus;
+font exception les appareils et dispositifs qui sont utilisés dans les produits industriels, par exemple les gonfleurs de coussins d’air de voiture;
 3.2 explosifs et substances connexes, comme suit:
 a. amatol,
 b. nitrocellulose (contenant plus de 12,5 % d’azote),
@@ -374,8 +384,8 @@ d. pentaérythritol tétranitrate (PETN),
 e. chlorure de picryle,
 f. 2,4,6-trinitrotoluène (TNT).
 
-11
 12
+13
 
 6
 
@@ -388,40 +398,68 @@ Mesures à l’encontre de la Libye. O
 
 946.231.149.82
 
-4 Equipements de protection autres que ceux cités dans la rubrique ML 13 de
-l’annexe 3 de l’OCB ou ceux spécialement conçus pour le sport et la
-protection au travail, comme suit:
-4.1 vêtements blindés offrant une protection balistique et/ou une
-protection contre les armes blanches;
+4
+
+Equipements de protection autres que ceux cités dans la rubrique ML 13 de
+l’annexe 3 de l’OCB ou ceux spécialement conçus pour le sport et la protection au travail, comme suit:
+4.1 vêtements blindés offrant une protection balistique et/ou une protection
+contre les armes blanches;
 4.2 casques offrant une protection balistique et/ou une protection contre les
 éclats, casques anti-émeutes, boucliers anti-émeutes et boucliers balistiques.
-5 Autres simulateurs que ceux cités dans la rubrique ML 14 de l’annexe 3
-de l’OCB pour l’entraînement à l’utilisation d’armes à feu et leurs logiciels spécialement conçus.
-6 Autres appareils de vision nocturne et d’image thermique et autres tubes intensificateurs d’image que ceux cités dans les annexes 3 et 5 de l’OCB.
-7 Barbelé rasoir.
-8 Couteaux militaires, couteaux de combat et baïonnettes munis d’une lame d’une
-longueur supérieure à 10 cm, autres que ceux cités au ch. 1 de l’annexe 5 de
-l’OCB.
-9 Biens conçus pour exécuter des êtres humains, comme suit:
+
+5
+
+Autres simulateurs que ceux cités dans la rubrique ML 14 de l’annexe 3 de
+l’OCB pour l’entraînement à l’utilisation d’armes à feu et leurs logiciels
+spécialement conçus.
+
+6
+
+Autres appareils de vision nocturne et d’image thermique et autres tubes
+intensificateurs d’image que ceux cités dans les annexes 3 et 5 de l’OCB.
+
+7
+
+Barbelé rasoir.
+
+8
+
+Couteaux militaires, couteaux de combat et baïonnettes munis d’une lame
+d’une longueur supérieure à 10 cm, autres que ceux cités au ch. 1 de
+l’annexe 5 de l’OCB.
+
+9
+
+Biens conçus pour exécuter des êtres humains, comme suit:
 9.1 potences et guillotines;
 9.2 chaises électriques;
 9.3 chambres hermétiques, en acier ou en verre par exemple, conçues pour
 l’exécution d’êtres humains par l’administration d’un gaz ou d’un agent
 mortel;
-9.4 systèmes d’injection automatique conçus pour l’exécution d’êtres humains
-par l’administration d’un agent chimique mortel.
-10 Ceinturons à décharge électrique conçus pour immobiliser des êtres humains par
-l’administration de décharges électriques et ayant une tension à vide supérieure à
-10 000 V.
-11 Biens conçus pour immobiliser des êtres humains, comme suit:
-11.1 chaises de contrainte et panneaux équipés de menottes; ne sont pas visées
-les chaises conçues pour les personnes handicapées;
-11.2 fers à entraver, chaînes multiples, manilles et menottes ou bracelets à manille individuels; ne sont pas visées les menottes dont la dimension totale,
-chaîne comprise, mesurée depuis le bord extérieur d’une menotte jusqu’au
-bord extérieur de l’autre menotte est comprise entre 150 et 280 mm en position verrouillée et qui n’ont pas été modifiées de façon à provoquer une
-douleur physique ou des
-souffrances;
+9.4 systèmes d’injection automatique conçus pour l’exécution d’êtres humains par l’administration d’un agent chimique mortel.
+
+10
+
+Ceinturons à décharge électrique conçus pour immobiliser des êtres humains
+par l’administration de décharges électriques et ayant une tension à vide supérieure à 10 000 V.
+
+11
+
+Biens conçus pour immobiliser des êtres humains, comme suit:
+11.1 chaises de contrainte et panneaux équipés de menottes; ne sont pas visées les chaises conçues pour les personnes handicapées;
+11.2 fers à entraver, chaînes multiples, manilles et menottes ou bracelets à
+manille individuels; ne sont pas visées les menottes dont la dimension
+totale, chaîne comprise, mesurée depuis le bord extérieur d’une menotte
+jusqu’au bord extérieur de l’autre menotte est comprise entre 150 et 280
+mm en position verrouillée et qui n’ont pas été modifiées de façon à
+provoquer une douleur physique ou des souffrances;
 11.3 poucettes et vis pour les pouces, y compris les poucettes dentelées.
+
+12
+
+Dispositifs portatifs à décharge électrique, notamment les matraques à
+décharge électrique, les boucliers à décharges électriques, les armes
+d’étourdissement et les armes à fléchettes à décharge électrique et ayant une
 
 7
 
@@ -429,25 +467,31 @@ souffrances;
 
 Commerce extérieur
 
-12 Dispositifs portatifs à décharge électrique, notamment les matraques à
-décharge électrique, les boucliers à décharges électriques, les armes
-d’étourdissement et les armes à fléchettes à décharge électrique et ayant une tension à vide supérieure à 10 000 V, autres que ceux cités au ch. 1 de l’annexe 5 de
-l’OCB;
-ne sont pas visés les dispositifs individuels à décharge électrique lorsqu’ils accompagnent leur utilisateur aux fins de la protection personnelle de
-celui-ci.
-13 Agents utilisés à des fins de lutte contre les émeutes ou d’autoprotection et équipement portatif de projection associé, comme suit:
+tension à vide supérieure à 10 000 V, autres que ceux cités au ch. 1 de
+l’annexe 5 de l’OCB;
+ne sont pas visés les dispositifs individuels à décharge électrique lorsqu’ils
+accompagnent leur utilisateur aux fins de la protection personnelle de celuici.
+13
+
+Agents utilisés à des fins de lutte contre les émeutes ou d’autoprotection et
+équipement portatif de projection associé, comme suit:
 13.1 dispositifs portatifs conçus à des fins de lutte contre les émeutes ou
-d’autoprotection par l’administration ou la projection d’un agent chimique
-incapacitant autres que ceux cités au ch. 1 de l’annexe 5
-de l’OCB;
+d’autoprotection par l’administration ou la projection d’un agent chimique incapacitant autres que ceux cités au ch. 1 de l’annexe 5 de
+l’OCB;
 ce point ne s’applique pas aux dispositifs portatifs individuels lorsqu’ils
-accompagnent leur utilisateur à des fins de protection
-de celui-ci, même s’ils renferment un agent chimique;
+accompagnent leur utilisateur à des fins de protection de celui-ci, même
+s’ils renferment un agent chimique;
 13.2 vanillylamide de l’acide pélargonique (PAVA) (CAS 2444-46-4);
 13.3 capsicum oléorésine (OC) (CAS 8023-77-6).
-14 Equipements spécialement conçus pour la production des biens cités dans
-la présente liste.
-15 Technologies spécifiques requises pour la mise au point, la production ou
+
+14
+
+Equipements spécialement conçus pour la production des biens cités dans la
+présente liste.
+
+15
+
+Technologies spécifiques requises pour la mise au point, la production ou
 l’utilisation des biens cités dans la présente liste.
 
 8
@@ -455,17 +499,17 @@ l’utilisation des biens cités dans la présente liste.
 Mesures à l’encontre de la Libye. O
 
 946.231.149.82
-Annexe 213
+Annexe 214
 (art. 2, al. 1)
 
-Personnes physiques, entreprises et entités visées
-par les sanctions financières
+Personnes physiques, entreprises et entités visées par les
+sanctions financières
 
-13
+14
 
-Non publiée au RO (voir RO 2013 255 957 2707 3203 2014 2475). Le texte de l’annexe
-peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou
-consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure >
+Non publiée au RO (RO 2013 255 957 2707 3203 2014 2475). Le texte de l’annexe peut
+être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
+sur www.seco.admin.ch > Thèmes > Politique économique extérieure >
 Sanctions/Embargos.
 
 9
@@ -474,34 +518,35 @@ Sanctions/Embargos.
 
 Commerce extérieur
 
-Annexe 314
+Annexe 315
 (art. 2, al. 1)
 
-Personnes physiques, entreprises et entités visées
-par les sanctions financières
+Personnes physiques, entreprises et entités visées par les
+sanctions financières
 
-14
+15
 
 10
 
-Non publiée au RO (voir RO 2013 255 957 2073, 2014 541). Le texte de l’annexe peut
-être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
-sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Non publiée au RO (RO 2013 255 957 2073, 2014 541, 2015 985). Le texte de l’annexe
+peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou
+consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure >
+Sanctions/Embargos
 
 Mesures à l’encontre de la Libye. O
 
 946.231.149.82
-Annexe 415
+Annexe 416
 (art. 4)
 
-Personnes physiques visées par l’interdiction d’entrée et
-de transit
+Personnes physiques visées par l’interdiction d’entrée et de
+transit
 
-15
+16
 
-Non publiée au RO (voir RO 2013 255 957 2707 3203 2014 2475). Le texte de l’annexe
-peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou
-consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure >
+Non publiée au RO (RO 2013 255 957 2707 3203 2014 2475). Le texte de l’annexe peut
+être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
+sur www.seco.admin.ch > Thèmes > Politique économique extérieure >
 Sanctions/Embargos.
 
 11
@@ -510,16 +555,15 @@ Sanctions/Embargos.
 
 Commerce extérieur
 
-Annexe 516
+Annexe 517
 (art. 4)
 
-Personnes physiques visées par l’interdiction d’entrée et
-de transit
+Personnes physiques visées par l’interdiction d’entrée et de
+transit
 
-16
+17
 
 12
 
-Non publiée au RO (voir RO 2013 255 2073). Le texte de l’annexe peut être commandé
-au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Non publiée au RO (RO 2013 255 2073, 2015 985). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos

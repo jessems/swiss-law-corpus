@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2014-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20140805/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20140805-de-pdf-a.pdf"
+version: "2015-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20150325/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20150325-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.149.82
 
-vom 30. März 2011 (Stand am 5. August 2014)
+vom 30. März 2011 (Stand am 25. März 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -49,17 +49,6 @@ Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den
 zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und, soweit anwendbar, in Übereinstimmung mit den Beschlüssen des
 zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen von den Verboten der
 Absätze 1–4 bewilligen für:
-
-AS 2011 1305
-1
-SR 946.231
-
-1
-
-946.231.149.82
-
-Aussenhandel
-
 a.
 
 nicht letales militärisches Gerät, das ausschliesslich für humanitäre Zwecke
@@ -72,6 +61,16 @@ sonstige Rüstungsgüter und damit zusammenhängende Unterstützung, einschliess
 c.
 
 Jagd- und Sportwaffen sowie Munition, Zubehör und Ersatzteile dafür.
+
+AS 2011 1305
+1
+SR 946.231
+
+1
+
+946.231.149.82
+
+Aussenhandel
 
 6 Die
 
@@ -107,11 +106,6 @@ Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
 
 des EDA und des Eidgenössischen Finanzdepartements (EFD) sowie, soweit anwendbar, nach Meldung an das zuständige Komitee des UNO-Sicherheitsrates und
 in Übereinstimmung mit den Beschlüssen dieses Komitees, Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen bewilligen zur:
-
-2
-
-2
-
 a.
 
 Vermeidung von Härtefällen;
@@ -137,28 +131,31 @@ f
 
 Wahrung schweizerischer Interessen.
 
-Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011 (AS 2011 4857).
-
-Massnahmen gegenüber Libyen. V
-
 Art. 3
-
-946.231.149.82
 
 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
 a.
 
+2
+
+2
+
 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
 Geldforderungen, Wechsel, Geldanweisungen oder anderer Zahlungsmittel,
 Guthaben, Schulden und Schuldenverpflichtungen, Wertpapieren und
 Schuldtiteln, Wertpapierzertifikaten, Obligationen, Schuldscheinen, Optionsscheinen, Pfandbriefen, Derivaten; Zinserträge, Dividenden oder andere
 Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf
+Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011 (AS 2011 4857).
+
+Massnahmen gegenüber Libyen. V
+
+946.231.149.82
+
 Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen,
 Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen
 Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
-
 b.
 
 Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
@@ -183,11 +180,11 @@ Ein- und Durchreiseverbot
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in den
 
 Anhängen 4 und 5 aufgeführten natürlichen Personen verboten.
-2 Das Bundesamt für Migration (BFM) kann in Übereinstimmung mit den Beschlüs-
+2 Das Staatssekretariat für Migration (SEM)3 kann in Übereinstimmung mit den
 
-sen des zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen für natürliche
-Personen nach Anhang 4 gewähren.
-3 Das BFM kann für natürliche Personen nach Anhang 5 Ausnahmen gewähren:
+Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen für
+natürliche Personen nach Anhang 4 gewähren.
+3 Das SEM kann für natürliche Personen nach Anhang 5 Ausnahmen gewähren:
 
 a.
 
@@ -201,26 +198,35 @@ c.
 
 zur Wahrung schweizerischer Interessen.
 
-Art. 53
-
-3
-
-Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011
-(AS 2011 4857).
-
-3
-
-946.231.149.82
+Art. 54
 Art. 6
-
-Aussenhandel
 
 Verbot der Erfüllung bestimmter Forderungen
 
 Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen und
 Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung durch Massnahmen nach dieser Verordnung oder
-nach der Verordnung vom 21. Februar 20114 über Massnahmen gegen gewisse
+nach der Verordnung vom 21. Februar 20115 über Massnahmen gegen gewisse
 Personen aus Libyen direkt oder indirekt verhindert oder beeinträchtigt wurde:
+3
+
+4
+5
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+
+Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011
+(AS 2011 4857).
+
+[AS 2011 869 961 1195]
+
+3
+
+946.231.149.82
+
+Aussenhandel
+
 a.
 
 der Regierung Libyens;
@@ -242,8 +248,8 @@ Kontrolle und Vollzug
 1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1, 2
 
 und 6.
-2 Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 4.
-3 …5
+2 Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 4.
+3 …6
 4 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 5 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
@@ -260,33 +266,31 @@ nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
-
-4
-5
-
-4
-
-[AS 2011 869 961 1195]
-
-Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011
-(AS 2011 4857).
-
-Massnahmen gegenüber Libyen. V
-
 Art. 9
-
-946.231.149.82
 
 Strafbestimmungen
 
-1 Wer gegen Artikel 1, 2, 4 oder 6 verstösst, wird nach Artikel 9 EmbG bestraft.6
+1 Wer gegen Artikel 1, 2, 4 oder 6 verstösst, wird nach Artikel 9 EmbG bestraft.7
 2 Wer gegen Artikel 8 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Veröffentlichung und Inkrafttreten7
-Art. 9a8
+6
+7
+
+4
+
+Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011
+(AS 2011 4857).
+Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011 (AS 2011 4857).
+
+Massnahmen gegenüber Libyen. V
+
+946.231.149.82
+
+3. Abschnitt: Veröffentlichung und Inkrafttreten8
+Art. 9a9
 
 Veröffentlichung
 
@@ -296,13 +300,13 @@ Art. 10
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 21. Februar 20119 über Massnahmen gegen gewisse Personen
+Die Verordnung vom 21. Februar 201110 über Massnahmen gegen gewisse Personen
 aus Libyen wird aufgehoben.
 Art. 11
 
 Übergangsbestimmung
 
-Wer in Befolgung von Artikel 4 der Verordnung vom 21. Februar 201110 über
+Wer in Befolgung von Artikel 4 der Verordnung vom 21. Februar 201111 über
 Massnahmen gegen gewisse Personen aus Libyen der Direktion für Völkerrecht des
 EDA eine Meldung erstattet hat, muss dem SECO dieselben Gelder oder wirtschaftlichen Ressourcen nicht nach Artikel 8 dieser Verordnung melden.
 Art. 12
@@ -311,13 +315,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 31. März 2011 in Kraft.
 
-6
-7
 8
 9
 10
-
-Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011 (AS 2011 4857).
+11
 
 Fassung gemäss Ziff. I 16 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
 der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
@@ -339,66 +340,76 @@ Güter, die zur internen Repression verwendet werden können
 1
 
 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung
-vom 25. Februar 199811 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199712 (GKV) erfasst werden.
+vom 25. Februar 199812 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199713 (GKV) erfasst werden.
 
 2
 
 Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte
 Fahrzeuge, wie folgt:
-2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders
-konstruiert oder geändert für die Bekämpfung von Ausschreitungen und
-Unruhen;
-2.2 Fahrzeuge, besonders konstruiert oder geändert für die Abgabe von
-Stromstössen zur Abwehr von Angreifern;
-2.3 Fahrzeuge, besonders konstruiert oder geändert für die Beseitigung von
-Barrikaden;
-2.4 Fahrzeuge, besonders konstruiert für den Transport oder die
+mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders
+konstruiert oder geändert für die Bekämpfung von Ausschreitungen und Unruhen;
+Fahrzeuge, besonders konstruiert oder geändert für die Abgabe von Stromstössen zur Abwehr von Angreifern;
+Fahrzeuge, besonders konstruiert oder geändert für die Beseitigung von Barrikaden;
+Fahrzeuge, besonders konstruiert für den Transport oder die
 Überstellung von Strafgefangenen und/oder inhaftierten Personen;
-2.5 Fahrzeuge und Anhänger, besonders konstruiert für die Errichtung mobiler Absperrungen;
-2.6 Bestandteile der in den Ziffern 2.1–2.5 aufgeführten Fahrzeuge, besonders konstruiert für die Bekämpfung von Ausschreitungen und Unruhen.
+Fahrzeuge und Anhänger, besonders konstruiert für die Errichtung mobiler
+Absperrungen;
+Bestandteile der in den Ziffern 2.1–2.5 aufgeführten Fahrzeuge, besonders
+konstruiert für die Bekämpfung von Ausschreitungen und Unruhen.
 
+2.1
+2.2
+2.3
+2.4
+2.5
+2.6
 3
+3.1
+
+3.2
+a.
+b.
+c.
+d.
+e.
+f.
+
+12
+13
+
+6
 
 Explosivstoffe und dazugehörige Ausrüstung, die nicht von Anhang 1 KMV
 und nicht von Anhang 3 GKV erfasst werden, wie folgt:
-3.1 Geräte und Ausrüstung, besonders konstruiert zum Auslösen von Explosionen durch elektrische oder nicht elektrische Mittel, einschliesslich
-Zündvorrichtungen, Sprengkapseln, Zündern, Zündverstärkern, Sprengschnüren, sowie besonders konstruierte Bestandteile hierfür.
-Ausgenommen sind Geräte und Ausrüstung, die in industriellen Produkten zur Anwendung kommen, zum Beispiel Anzünder für Airbags.
-3.2 Andere Explosivstoffe und dazugehörige Stoffe, wie folgt:
-a.
+Geräte und Ausrüstung, besonders konstruiert zum Auslösen von Explosionen
+durch elektrische oder nicht elektrische Mittel, einschliesslich Zündvorrichtungen, Sprengkapseln, Zündern, Zündverstärkern, Sprengschnüren, sowie besonders konstruierte Bestandteile hierfür.
+Ausgenommen sind Geräte und Ausrüstung, die in industriellen Produkten zur
+Anwendung kommen, zum Beispiel Anzünder für Airbags.
+Andere Explosivstoffe und dazugehörige Stoffe, wie folgt:
 Amatol;
-b.
 Nitrocellulose (mit mehr als 12,5 % Stickstoff)
-c.
 Nitroglykol;
-d.
 Pentaerythrittetranitrat (PETN);
-e.
 Pikrylchlorid;
-f.
 2,4,6-Trinitrotoluol (TNT).
-
-11
-12
 
 SR 514.511
 SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse:
 www.seco.admin.ch > Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen/Güterlisten.
 
-6
-
 Massnahmen gegenüber Libyen. V
 
-946.231.149.82
-
 4
+4.1
+4.2
+
+946.231.149.82
 
 Schutzausrüstung, die weder von Nummer ML 13 Anhang 3 GKV erfasst
 noch besonders konstruiert ist für den Sport oder als Arbeitsschutz,
 wie folgt:
-4.1 Körperpanzer mit ballistischem Schutz und/oder Stichschutz;
-4.2 Helme mit ballistischem Schutz und/oder Splitterschutz, Schutzhelme,
-Schutzschilde und ballistische Schutzschilde.
+Körperpanzer mit ballistischem Schutz und/oder Stichschutz;
+Helme mit ballistischem Schutz und/oder Splitterschutz, Schutzhelme, Schutzschilde und ballistische Schutzschilde.
 
 5
 
@@ -420,31 +431,32 @@ Militärmesser, Kampfmesser und Bajonette mit einer Klingenlänge von mehr
 als 10 cm, die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
 
 9
+9.1
+9.2
+9.3
 
 Güter, die für die Hinrichtung von Menschen konstruiert sind, wie folgt:
-9.1 Galgen und Fallbeile;
-9.2 elektrische Stühle;
-9.3 hermetisch verschliessbare Kammern, zum Beispiel hergestellt aus Stahl
-oder Glas, konstruiert zur Hinrichtung von Menschen durch Verabreichung von tödlichen Gasen oder Substanzen;
-9.4 automatische Injektionssysteme, konstruiert zur Hinrichtung von Menschen durch Verabreichung einer letalen chemischen Substanz.
+Galgen und Fallbeile;
+elektrische Stühle;
+hermetisch verschliessbare Kammern, zum Beispiel hergestellt aus Stahl oder
+Glas, konstruiert zur Hinrichtung von Menschen durch Verabreichung von
+tödlichen Gasen oder Substanzen;
+automatische Injektionssysteme, konstruiert zur Hinrichtung von Menschen
+durch Verabreichung einer letalen chemischen Substanz.
 
+9.4
 10
 
 Elektroschock-Gürtel, konstruiert, um durch Abgabe von Elektroschocks
 mit einer Leerlaufspannung von mehr als 10 000 Volt auf Menschen Zwang
 auszuüben.
 
-11
-
-Güter, konstruiert zur Fesselung von Menschen, wie folgt:
-11.1 Zwangsstühle und Fesselungsbretter. Nicht erfasst sind Stühle, die für
-behinderte Personen konstruiert sind;
-11.2 Fusseisen, Mehrpersonen-Fesseln, Fesseln und Einzelschellen oder Fesselarmbänder. Nicht erfasst sind Handschellen, deren Gesamtlänge einschliesslich Kette, gemessen im geschlossenen Zustand vom Aussenrand
-einer Schelle zum Aussenrand der anderen Schelle, zwischen 150 und
-280 mm beträgt und die nicht verändert wurden, um körperliche
-Schmerzen oder Leiden zu verursachen.
+11 Güter, konstruiert zur Fesselung von Menschen, wie folgt:
+11.1 Zwangsstühle und Fesselungsbretter. Nicht erfasst sind Stühle, die für behinderte Personen konstruiert sind;
+11.2 Fusseisen, Mehrpersonen-Fesseln, Fesseln und Einzelschellen oder Fesselarmbänder. Nicht erfasst sind Handschellen, deren Gesamtlänge einschliesslich Kette, gemessen im geschlossenen Zustand vom Aussenrand einer Schelle
+zum Aussenrand der anderen Schelle, zwischen 150 und 280 mm beträgt und
+die nicht verändert wurden, um körperliche Schmerzen oder Leiden zu verursachen.
 11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter Daumenschellen.
-
 12
 
 Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
@@ -463,11 +475,10 @@ Aussenhandel
 Substanzen zur Bekämpfung von Ausschreitungen und Unruhen oder zum
 Selbstschutz sowie dazugehörige tragbare Ausbringungsausrüstung,
 wie folgt:
-13.1 tragbare Geräte zur Bekämpfung von Ausschreitungen und Unruhen oder
-zum Selbstschutz durch Verabreichung oder Verbreitung einer handlungsunfähig machenden chemischen Substanz, die nicht von Ziffer 1
-des Anhangs 5 GKV erfasst werden.Nicht erfasst sind einzelne tragbare
-Geräte mit oder ohne chemische Substanz, wenn diese zum persönlichen
-Schutz mitgeführt werden.
+13.1 tragbare Geräte zur Bekämpfung von Ausschreitungen und Unruhen oder zum
+Selbstschutz durch Verabreichung oder Verbreitung einer handlungsunfähig
+machenden chemischen Substanz, die nicht von Ziffer 1 des Anhangs 5 GKV
+erfasst werden.Nicht erfasst sind einzelne tragbare Geräte mit oder ohne chemische Substanz, wenn diese zum persönlichen Schutz mitgeführt werden.
 13.2 Pelargonsäurevanillylamid (Nonivamid, PAVA)
 (CAS-Nr. 2444-46-4);
 13.3 Oleoresin Capsicum (OC) (CAS-Nr. 8023-77-6).
@@ -487,24 +498,7 @@ in dieser Liste aufgeführten Güter.
 Massnahmen gegenüber Libyen. V
 
 946.231.149.82
-Anhang 213
-(Art. 2 Abs. 1)
-
-Natürliche Personen, Unternehmen und Organisationen,
-gegen die sich die Finanzsanktionen richten
-
-13
-
-In der AS nicht veröffentlicht (siehe AS 2013 255 957 2707 3203, 2014 2475). Der Inhalt
-des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
-
-9
-
-946.231.149.82
-
-Aussenhandel
-
-Anhang 314
+Anhang 214
 (Art. 2 Abs. 1)
 
 Natürliche Personen, Unternehmen und Organisationen,
@@ -512,9 +506,27 @@ gegen die sich die Finanzsanktionen richten
 
 14
 
+In der AS nicht veröffentlicht (AS 2013 255 957 2707 3203, 2014 2475). Der Inhalt des
+Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt
+werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+
+9
+
+946.231.149.82
+
+Aussenhandel
+
+Anhang 315
+(Art. 2 Abs. 1)
+
+Natürliche Personen, Unternehmen und Organisationen,
+gegen die sich die Finanzsanktionen richten
+
+15
+
 10
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 957 2073, 2014 541).
+In der AS nicht veröffentlicht (AS 2013 255 957 2073, 2014 541, 2015 985).
 Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36,
 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft
 > Sanktionen/Embargos eingesehen werden.
@@ -522,24 +534,7 @@ Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36,
 Massnahmen gegenüber Libyen. V
 
 946.231.149.82
-Anhang 415
-(Art. 4)
-
-Natürliche Personen, gegen die sich das Ein- und
-Durchreiseverbot richtet
-
-15
-
-In der AS nicht veröffentlicht (siehe AS 2013 255 957 2707 3203, 2014 2475). Der Inhalt
-des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
-
-11
-
-946.231.149.82
-
-Aussenhandel
-
-Anhang 516
+Anhang 416
 (Art. 4)
 
 Natürliche Personen, gegen die sich das Ein- und
@@ -547,7 +542,26 @@ Durchreiseverbot richtet
 
 16
 
+In der AS nicht veröffentlicht (AS 2013 255 957 2707 3203, 2014 2475). Der Inhalt des
+Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt
+werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+
+11
+
+946.231.149.82
+
+Aussenhandel
+
+Anhang 517
+(Art. 4)
+
+Natürliche Personen, gegen die sich das Ein- und
+Durchreiseverbot richtet
+
+17
+
 12
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 2073). Der Inhalt des Anhangs kann
-beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+In der AS nicht veröffentlicht (AS 2013 255 2073, 2015 985). Der Inhalt des Anhangs
+kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos
+eingesehen werden.
