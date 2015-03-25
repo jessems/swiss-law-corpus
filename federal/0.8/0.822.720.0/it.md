@@ -4,8 +4,8 @@ sr: "0.822.720.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602"
 title: "Convenzione n. 100 del 29 giugno 1951 sulla parità di rimunerazione, per lavoro uguale, tra manodopera maschile e femminile"
 lang: "it"
-version: "2010-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20100625/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20100625-it-pdf-a.pdf"
+version: "2015-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20150326/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20150326-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,14 +21,14 @@ Approvata dall’Assemblea federale il 15 giugno 19722
 Ratificata con strumento depositato dalla Svizzera il 25 ottobre 1972
 Entrata in vigore per la Svizzera il 25 ottobre 1973
 
-(Stato 25 giugno 2010)
+(Stato 26 marzo 2015)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
-Lavoro, e ivi riunitasi il 6 giugno 1951 per la sua trentaquattresima sessione,
+Lavoro, e ivi riunitasi il 6 giugno 1951 per la sua trentaquattresima sessione;
 avendo deciso d’accettare diverse proposte circa il principio della parità di rimunerazione fra manodopera maschile e femminile per un lavoro equivalente, problema
-inserito al punto settimo dell’ordine del giorno della sessione,
-avendo deciso d’incorporare tali proposte in una convenzione internazionale,
+inserito al punto settimo dell’ordine del giorno della sessione;
+avendo deciso d’incorporare tali proposte in una convenzione internazionale;
 accetta, in questo ventinovesimo giorno del giugno millenovecentocinquantuno, la
 convenzione qui appresso, denominata Convenzione sulla parità di rimunerazione,
 1951.
@@ -50,11 +50,11 @@ Art. 2
 1. Ogni Membro dovrà, con mezzi adeguati ai metodi vigenti per la determinazione
 delle aliquote di rimunerazione, promuovere e, in quanto compatibile con detti
 metodi, garantire a tutti i lavoratori l’applicazione del principio della parità di rimunerazione, per lavoro uguale, fra manodopera maschile e femminile.
+2. Detto principio potrà essere applicato per mezzo:
 
 RU 1973 1602; FF 1971 II 1181
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1973 1601
 
@@ -64,7 +64,6 @@ RU 1973 1601
 
 Tutela dei lavoratori
 
-2. Detto principio potrà essere applicato per mezzo:
 a)
 
 della legislazione nazionale;
@@ -107,7 +106,8 @@ dodici mesi dopo la registrazione della sua ratificazione.
 
 2
 
-Parità salariale uomo-donna. Conv.
+Parità di rimunerazione, per lavoro uguale,
+tra manodopera maschile e femminile. Conv. n. 100
 
 0.822.720.0
 
@@ -206,7 +206,8 @@ convenzione non potrebbe più essere ratificata dai Membri.
 
 RS 0.120
 
-Parità salariale uomo-donna. Conv.
+Parità di rimunerazione, per lavoro uguale,
+tra manodopera maschile e femminile. Conv. n. 100
 
 0.822.720.0
 
@@ -222,7 +223,7 @@ parimente fede.
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 25 giugno 20106
+Campo d’applicazione il 26 marzo 20156
 Stati partecipanti
 
 Ratifica
@@ -266,7 +267,6 @@ Cina*
 Macaoa b
 Cipro
 Colombia
-Comore
 
 22 agosto
 3 giugno
@@ -305,7 +305,6 @@ Comore
 20 dicembre
 19 novembre
 7 giugno
-23 ottobre
 
 6
 
@@ -350,7 +349,6 @@ Entrata in vigore
 1999
 1987
 1963
-1978 S
 
 22 agosto
 3 giugno
@@ -389,12 +387,6 @@ Entrata in vigore
 20 dicembre
 19 novembre
 7 giugno
-23 ottobre
-
-Completa quelli in RU 1973 1606, 1975 2501, 1982 839, 1984 577, 1985 1774,
-1986 1192, 1989 1264, 2005 1749 e 2010 3437.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
 
 1970
 1958
@@ -433,11 +425,16 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1999
 1988
 1964
-1978
+
+RU 1973 1602, 1975 2501, 1982 839, 1984 577, 1985 1774, 1986 1192, 1989 1264, 2005
+1749, 2010 3437 e 2015 1077.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.822.720.0
 
-Parità salariale uomo-donna. Conv.
+Parità di rimunerazione, per lavoro uguale,
+tra manodopera maschile e femminile. Conv. n. 100
 
 Stati partecipanti
 
@@ -445,6 +442,7 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
@@ -487,9 +485,8 @@ Guinea-Bissau
 Guyana
 Haiti
 Honduras
-India
-Indonesia
 
+23 ottobre
 26 novembre
 16 giugno
 8 dicembre
@@ -532,11 +529,10 @@ Indonesia
 13 giugno
 4 marzo
 9 agosto
-25 settembre
-11 agosto
 
 Entrata in vigore
 
+1978 S
 1999
 1969
 1997
@@ -579,9 +575,8 @@ Entrata in vigore
 1975
 1958
 1956
-1958
-1958
 
+23 ottobre
 26 novembre
 16 giugno
 8 dicembre
@@ -624,9 +619,8 @@ Entrata in vigore
 13 giugno
 4 marzo
 9 agosto
-25 settembre
-11 agosto
 
+1978
 2000
 1970
 1998
@@ -669,8 +663,6 @@ Entrata in vigore
 1976
 1959
 1957
-1959
-1959
 7
 
 0.822.720.0
@@ -683,6 +675,8 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+India
+Indonesia
 Iran
 Iraq
 Irlanda
@@ -704,6 +698,7 @@ Macedonia
 Madagascar
 Malawi
 Malaysia
+Maldive
 Mali
 Malta
 Marocco
@@ -724,10 +719,9 @@ Nuova Zelanda*
 Tokelau
 Paesi Bassi
 Pakistan
-Panama
-Papua Nuova Guinea
-Paraguay
 
+25 settembre
+11 agosto
 10 giugno
 28 agosto
 18 dicembre
@@ -749,6 +743,7 @@ Paraguay
 10 agosto
 22 marzo
 9 settembre
+4 gennaio
 12 luglio
 9 giugno
 11 maggio
@@ -769,14 +764,13 @@ Paraguay
 3 giugno
 16 giugno
 11 ottobre
-3 giugno
-2 giugno
-24 giugno
 
 8
 
 Entrata in vigore
 
+1958
+1958
 1972
 1963
 1974
@@ -798,6 +792,7 @@ Entrata in vigore
 1962
 1965
 1997
+2013
 1968
 1988
 1979
@@ -818,10 +813,9 @@ Entrata in vigore
 1983
 1971
 2001
-1958
-2000
-1964
 
+25 settembre
+11 agosto
 10 giugno
 28 agosto
 18 dicembre
@@ -843,6 +837,7 @@ Entrata in vigore
 10 agosto
 22 marzo
 9 settembre
+4 gennaio
 12 luglio
 9 giugno
 11 maggio
@@ -863,10 +858,9 @@ Entrata in vigore
 3 giugno
 16 giugno
 11 ottobre
-3 giugno
-2 giugno
-24 giugno
 
+1959
+1959
 1973
 1964
 1975
@@ -888,6 +882,7 @@ Entrata in vigore
 1963
 1966
 1998
+2014
 1969
 1989
 1980
@@ -908,13 +903,11 @@ Entrata in vigore
 1984
 1972
 2002
-1959
-2001
-1965
 
 0.822.720.0
 
-Parità salariale uomo-donna. Conv.
+Parità di rimunerazione, per lavoro uguale,
+tra manodopera maschile e femminile. Conv. n. 100
 
 Stati partecipanti
 
@@ -922,6 +915,9 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Panama
+Papua Nuova Guinea
+Paraguay
 Perù
 Polonia
 Portogallo*
@@ -951,6 +947,7 @@ Spagna
 Sri Lanka
 Sudafrica
 Sudan
+Sudan del Sud
 Svezia
 Svizzera
 Swaziland
@@ -961,12 +958,10 @@ Togo
 Trinidad e Tobago
 Tunisia
 Turchia
-Turkmenistan
-Ucraina
-Uganda
-Ungheria
-Uruguay
 
+3 giugno
+2 giugno
+24 giugno
 1° febbraio
 25 ottobre
 20 febbraio
@@ -996,6 +991,7 @@ Uruguay
 1° aprile
 30 marzo
 22 ottobre
+29 aprile
 20 giugno
 25 ottobre
 5 giugno
@@ -1006,14 +1002,12 @@ Uruguay
 29 maggio
 11 ottobre
 19 luglio
-15 maggio
-10 agosto
-2 giugno
-8 giugno
-16 novembre
 
 Entrata in vigore
 
+1958
+2000
+1964
 1960
 1954
 1967
@@ -1043,6 +1037,7 @@ Entrata in vigore
 1993
 2000
 1970
+2012
 1962
 1972
 1981
@@ -1053,12 +1048,10 @@ Entrata in vigore
 1997
 1968
 1967
-1997
-1956
-2005
-1956
-1989
 
+3 giugno
+2 giugno
+24 giugno
 1° febbraio
 25 ottobre
 20 febbraio
@@ -1088,6 +1081,7 @@ Entrata in vigore
 1° aprile
 30 marzo
 22 ottobre
+29 aprile
 20 giugno
 25 ottobre
 5 giugno
@@ -1098,12 +1092,10 @@ Entrata in vigore
 29 maggio
 11 ottobre
 19 luglio
-15 maggio
-10 agosto
-2 giugno
-8 giugno
-16 novembre
 
+1959
+2001
+1965
 1961
 1955
 1968
@@ -1133,6 +1125,7 @@ Entrata in vigore
 1994
 2001
 1971
+2013
 1963
 1973
 1982
@@ -1143,11 +1136,6 @@ Entrata in vigore
 1998
 1969
 1968
-1998
-1957
-2006
-1957
-1990
 9
 
 0.822.720.0
@@ -1160,6 +1148,11 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Turkmenistan
+Ucraina
+Uganda
+Ungheria
+Uruguay
 Uzbekistan
 Vanuatu
 Venezuela
@@ -1168,6 +1161,11 @@ Yemen (Sana'a)
 Zambia
 Zimbabwe
 
+15 maggio
+10 agosto
+2 giugno
+8 giugno
+16 novembre
 13 luglio
 28 luglio
 10 agosto
@@ -1185,6 +1183,11 @@ b
 
 Entrata in vigore
 
+1997
+1956
+2005
+1956
+1989
 1992 S
 2006
 1982
@@ -1193,6 +1196,11 @@ Entrata in vigore
 1972
 1989
 
+15 maggio
+10 agosto
+2 giugno
+8 giugno
+16 novembre
 13 luglio
 28 luglio
 10 agosto
@@ -1201,6 +1209,11 @@ Entrata in vigore
 20 giugno
 14 dicembre
 
+1998
+1957
+2006
+1957
+1990
 1992
 2007
 1983
@@ -1212,10 +1225,8 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
 essere consultati sul sito internet dell’Organizzazione internazionale del lavoro:
-http://www.ilo.org/ilolex/french/convdisp1.htm oppure ottenuti presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+www.ilo.org/ilolex/french/convdisp1.htm oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Applicabile senza modifica.
-Dal 4 ott. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una
-Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 13 lug. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla
-RAS Macao.
+Dal 4 ott. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione
+d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
+cinese del 13 lug. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao.

@@ -4,8 +4,8 @@ sr: "0.822.720.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602"
 title: "Übereinkommen Nr. 100 vom 29. Juni 1951 über die Gleichheit des Entgelts männlicher und weiblicher Arbeitskräfte für gleichwertige Arbeit"
 lang: "de"
-version: "2010-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20100625/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20100625-de-pdf-a.pdf"
+version: "2015-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20150326/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20150326-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 15. Juni 19722
 Schweizerische Ratifikationsurkunde hinterlegt am 25. Oktober 1972
 In Kraft getreten für die Schweiz am 25. Oktober 1973
 
-(Stand am 25. Juni 2010)
+(Stand am 26. März 2015)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -34,6 +34,7 @@ dabei bestimmt, dass diese Anträge die Form eines internationalen Übereinkomme
 erhalten sollen.
 Die Konferenz nimmt heute, am 29. Juni 1951, das folgende Übereinkommen an, das
 als Übereinkommen über die Gleichheit des Entgelts, 1951, bezeichnet wird.
+
 Art. 1
 Für dieses Übereinkommen gelten folgende Begriffsbestimmungen:
 a)
@@ -48,7 +49,6 @@ Rücksicht auf den Unterschied des Geschlechts festgesetzt sind.
 
 Art. 2
 1. Jedes Mitglied hat mit den Mitteln, die den bestehenden Verfahren zur Festsetzung der Entgeltsätze entsprechen, die Anwendung des Grundsatzes der Gleichheit
-des Entgelts männlicher und weiblicher Arbeitskräfte für gleichwertige Arbeit auf
 AS 1973 1602; BBl 1971 II 1530
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
@@ -61,6 +61,7 @@ AS 1973 1601
 
 Arbeitnehmerschutz
 
+des Entgelts männlicher und weiblicher Arbeitskräfte für gleichwertige Arbeit auf
 alle Arbeitnehmer zu fördern und, soweit es mit diesen Verfahren vereinbar ist,
 sicherzustellen.
 2. Dieser Grundsatz kann verwirklicht werden durch
@@ -108,7 +109,7 @@ der Eintragung seiner Ratifikation in Kraft.
 2
 
 Gleichheit des Entgelts männlicher und weiblicher Arbeitskräfte
-für gleichwertige Arbeit
+für gleichwertige Arbeit. Übereink. Nr. 100
 
 0.822.720.0
 
@@ -199,7 +200,7 @@ teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
 SR 0.120
 
 Gleichheit des Entgelts männlicher und weiblicher Arbeitskräfte
-für gleichwertige Arbeit
+für gleichwertige Arbeit. Übereink. Nr. 100
 
 0.822.720.0
 
@@ -229,12 +230,11 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 25. Juni 20105
+Geltungsbereich am 26. März 20155
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -276,6 +276,7 @@ Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
+El Salvador
 
 22. August
 1969
@@ -344,6 +345,8 @@ Ecuador
 1978 N
 11. März
 1957
+12. Oktober
+2000
 
 22. August
 1970
@@ -412,30 +415,29 @@ Ecuador
 1978
 11. März
 1958
+12. Oktober
+2001
 
 5
 
 6
 
-Diese Veröffentlichung ergänzt die früheren in AS 1973 1606, 1975 2501, 1982 839,
-1984 577, 1985 1774, 1986 1192, 1989 1264, 2005 1749 und 2010 3437.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1973 1602, 1975 2501, 1982 839, 1984 577, 1985 1774, 1986 1192, 1989 1264,
+2005 1749, 2010 3437 und 2015 1077. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.822.720.0
 
 Gleichheit des Entgelts männlicher und weiblicher Arbeitskräfte
-für gleichwertige Arbeit
+für gleichwertige Arbeit. Übereink. Nr. 100
 
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-El Salvador
 Eritrea
 Estland
 Fidschi
@@ -478,9 +480,8 @@ Kirgisistan
 Kiribati
 Kolumbien
 Komoren
+Kongo (Brazzaville)
 
-12. Oktober
-2000
 22. Februar
 2000
 10. Mai
@@ -557,9 +558,8 @@ Komoren
 1963
 23. Oktober
 1978 N
+26. November 1999
 
-12. Oktober
-2001
 22. Februar
 2001
 10. Mai
@@ -636,6 +636,7 @@ Komoren
 1964
 23. Oktober
 1978
+26. November 2000
 7
 
 0.822.720.0
@@ -645,12 +646,10 @@ Arbeitnehmerschutz
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
@@ -665,6 +664,7 @@ Luxemburg
 Madagaskar
 Malawi
 Malaysia
+Malediven
 Mali
 Malta
 Marokko
@@ -695,7 +695,6 @@ Philippinen
 Polen
 Portugal*
 
-26. November 1999
 16. Juni
 1969
 8. Dezember 1997
@@ -721,6 +720,8 @@ Portugal*
 22. März
 1965
 9. September 1997
+4. Januar
+2013
 12. Juli
 1968
 9. Juni
@@ -775,7 +776,6 @@ Portugal*
 20. Februar
 1967
 
-26. November 2000
 16. Juni
 1970
 8. Dezember 1998
@@ -801,6 +801,8 @@ Portugal*
 22. März
 1966
 9. September 1998
+4. Januar
+2014
 12. Juli
 1969
 9. Juni
@@ -860,13 +862,12 @@ Portugal*
 0.822.720.0
 
 Gleichheit des Entgelts männlicher und weiblicher Arbeitskräfte
-für gleichwertige Arbeit
+für gleichwertige Arbeit. Übereink. Nr. 100
 
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -895,6 +896,7 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Südsudan
 Swasiland
 Syrien
 Tadschikistan
@@ -912,7 +914,6 @@ Ukraine
 Ungarn
 Uruguay
 Usbekistan
-Vanuatu
 
 2. Dezember 1980
 28. Mai
@@ -957,6 +958,8 @@ Vanuatu
 2000
 22. Oktober
 1970
+29. April
+2012
 5. Juni
 1981
 7. Juni
@@ -988,8 +991,6 @@ Vanuatu
 16. November 1989
 13. Juli
 1992 N
-28. Juli
-2006
 
 2. Dezember 1981
 28. Mai
@@ -1035,6 +1036,8 @@ Vanuatu
 2001
 22. Oktober
 1971
+29. April
+2013
 5. Juni
 1982
 7. Juni
@@ -1066,8 +1069,6 @@ Vanuatu
 16. November 1990
 13. Juli
 1992
-28. Juli
-2007
 9
 
 0.822.720.0
@@ -1077,11 +1078,11 @@ Arbeitnehmerschutz
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigtes Königreich*
@@ -1092,6 +1093,8 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+28. Juli
+2006
 10. August
 1982
 24. Februar
@@ -1108,6 +1111,8 @@ Zypern
 1964
 19. November 1987
 
+28. Juli
+2007
 10. August
 1983
 24. Februar
@@ -1124,20 +1129,20 @@ Zypern
 1965
 19. November 1988
 
-*
-
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation:
+http://www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 a
+
+Anwendbar ohne Änderung.
+
 b
 
-10
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: http://www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Anwendbar ohne Änderung.
 Vom 4. Oktober 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund
-einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember
-1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
-Auf Grund der chinesischen Erklärung vom 13. Juli 1999 ist das Übereinkommen seit
-dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
+einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999
+bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
+Grund der chinesischen Erklärung vom 13. Juli 1999 ist das Übereinkommen seit dem 20.
+Dezember 1999 auch in der SAR Macau anwendbar.
+
+10
