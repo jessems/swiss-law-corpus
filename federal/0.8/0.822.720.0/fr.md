@@ -4,8 +4,8 @@ sr: "0.822.720.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602"
 title: "Convention n<sup>o</sup> 100 du 29 juin 1951 concernant l'égalité de rémunération entre la main-d'œuvre masculine et la main-d'œuvre féminine pour un travail de valeur égale"
 lang: "fr"
-version: "2010-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20100625/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20100625-fr-pdf-a.pdf"
+version: "2015-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20150326/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20150326-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,19 +22,20 @@ Approuvée par l’Assemblée fédérale le 15 juin 19721
 Instrument de ratification déposé par la Suisse le 25 octobre 1972
 Entrée en vigueur pour la Suisse le 25 octobre 1973
 
-(Etat le 25 juin 2010)
+(Etat le 26 mars 2015)
 
 La Conférence générale de l’Organisation internationale du Travail,
-Convoquée à Genève par le Conseil d’administration du Bureau international du
+convoquée à Genève par le Conseil d’administration du Bureau international du
 Travail, et s’y étant réunie le 6 juin 1951, en sa trente-quatrième session,
-Après avoir décidé d’adopter diverses propositions relatives au principe de l’égalité
+après avoir décidé d’adopter diverses propositions relatives au principe de l’égalité
 de rémunération entre la main-d’œuvre masculine et la main-d’œuvre féminine pour
 un travail de valeur égale, question qui constitue le septième point à l’ordre du jour
 de la session,
-Après avoir décidé que ces propositions prendraient la forme d’une convention
+après avoir décidé que ces propositions prendraient la forme d’une convention
 internationale,
 adopte, ce vingt-neuvième jour de juin mil neuf cent cinquante et un, la convention
 ci-après, qui sera dénommée Convention sur l’égalité de rémunération, 1951.
+
 Art. 1
 Aux fins de la présente convention:
 a)
@@ -50,11 +51,6 @@ l’expression «égalité de rémunération entre la main-d’œuvre masculine 
 main-d’œuvre féminine pour un travail de valeur égale» se réfère aux taux
 de rémunération fixés sans discrimination fondée sur le sexe.
 
-Art. 2
-1. Chaque Membre devra, par des moyens adaptés aux méthodes en vigueur pour la
-fixation des taux de rémunération, encourager et, dans la mesure où ceci est compatible avec lesdites méthodes, assurer l’application à tous les travailleurs du principe
-de l’égalité de rémunération entre la main-d’œuvre masculine et la main-d’œuvre
-féminine pour un travail de valeur égale.
 RO 1973 1602; FF 1971 II 1541
 1
 RO 1973 1601
@@ -65,6 +61,11 @@ RO 1973 1601
 
 Protection des travailleurs
 
+Art. 2
+1. Chaque Membre devra, par des moyens adaptés aux méthodes en vigueur pour la
+fixation des taux de rémunération, encourager et, dans la mesure où ceci est compatible avec lesdites méthodes, assurer l’application à tous les travailleurs du principe
+de l’égalité de rémunération entre la main-d’œuvre masculine et la main-d’œuvre
+féminine pour un travail de valeur égale.
 2. Ce principe pourra être appliqué au moyen:
 a)
 
@@ -106,15 +107,15 @@ Art. 6
 du Travail dont la ratification aura été enregistrée par le Directeur général.
 2. Elle entrera en vigueur douze mois après que les ratifications de deux Membres
 auront été enregistrées par le Directeur général.
-3. Par la suite, cette convention entrera en vigueur pour chaque Membre douze mois
-après la date où sa ratification aura été enregistrée.
-
 2
 
-Egalité de rémunération homme-femme
+Egalité de rémunération entre la main-d’oeuvre masculine
+et la main-d’oeuvre féminine pour un travail de valeur égale. Conv. no 100
 
 0.822.720.0
 
+3. Par la suite, cette convention entrera en vigueur pour chaque Membre douze mois
+après la date où sa ratification aura été enregistrée.
 Art. 7
 1. Les déclarations qui seront communiquées au Directeur général du Bureau international du Travail, conformément au par. 2 de l’art. 35 de la Constitution de
 l’Organisation internationale du Travail2, devront faire connaître:
@@ -124,9 +125,7 @@ lés territoires pour lesquels le Membre intéressé s’engage à ce que les di
 
 b)
 
-les territoires pour lesquels il s’engage à ce que les dispositions de la
-convention soient appliquées avec des modifications, et en quoi consistent
-lesdites modifications;
+les territoires pour lesquels il s’engage à ce que les dispositions de la convention soient appliquées avec des modifications, et en quoi consistent lesdites modifications;
 
 c)
 
@@ -143,9 +142,10 @@ identiques.
 3. Tout Membre pourra renoncer, par une nouvelle déclaration, à tout ou partie des
 réserves contenues dans sa déclaration antérieure en vertu des al. b), c) et d) du
 premier paragraphe du présent article.
-4. Tout Membre pourra, pendant les périodes au cours desquelles la présente
-convention peut être dénoncée conformément aux dispositions de l’art. 9, communiquer au Directeur général une nouvelle déclaration modifiant à tout autre égard les
-termes de toute déclaration antérieure et faisant connaître la situation dans des territoires déterminés.
+4. Tout Membre pourra, pendant les périodes au cours desquelles la présente convention peut être dénoncée conformément aux dispositions de l’art. 9, communiquer
+au Directeur général une nouvelle déclaration modifiant à tout autre égard les termes
+de toute déclaration antérieure et faisant connaître la situation dans des territoires
+déterminés.
 Art. 8
 1. Les déclarations communiquées au Directeur général du Bureau international du
 Travail conformément aux par. 4 et 5 de l’art. 35 de la Constitution de l’Organisation internationale du Travail3 doivent indiquer si les dispositions de la convention
@@ -195,29 +195,28 @@ Le Directeur général du Bureau international du Travail communiquera au Secré
 général des Nations Unies aux fins d’enregistrement, conformément à l’art. 102 de la
 Charte des Nations Unies4, des renseignements complets au sujet de toutes ratifications, de toutes déclarations et de tous actes de dénonciation qu’il aura enregistrés
 conformément aux articles précédents.
-
+Art. 12
+Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bureau international du Travail présentera à la Conférence générale un rapport sur l’application
+de la présente convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la
+Conférence la question de sa revision totale ou partielle.
 4
 
 4
 
 RS 0.120
 
-Egalité de rémunération homme-femme
+Egalité de rémunération entre la main-d’oeuvre masculine
+et la main-d’oeuvre féminine pour un travail de valeur égale. Conv. no 100
 
 0.822.720.0
 
-Art. 12
-Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bureau international du Travail présentera à la Conférence générale un rapport sur l’application
-de la présente convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la
-Conférence la question de sa revision totale ou partielle.
 Art. 13
 1. Au cas où la Conférence adopterait une nouvelle convention portant revision
 totale ou partielle de la présente convention, et à moins que la nouvelle convention
 ne dispose autrement:
 a)
 
-la ratification par un Membre de la nouvelle convention portant revision entraînerait de plein droit, nonobstant l’art. 9 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention portant
-revision soit entrée en vigueur;
+la ratification par un Membre de la nouvelle convention portant revision entraînerait de plein droit, nonobstant l’art. 9 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention portant revision soit entrée en vigueur;
 
 b)
 
@@ -237,7 +236,7 @@ foi.
 
 Protection des travailleurs
 
-Champ d’application le 25 juin 20105
+Champ d’application le 26 mars 20155
 Etats parties
 
 Ratification
@@ -446,13 +445,12 @@ Entrée en vigueur
 1978
 
 RO 1973 1606, 1975 2501, 1982 839, 1984 577, 1985 1774, 1986 1192, 1989 1264,
-2005 1749 et 2010 3437
+2005 1749, 2010 3437, 2015 1077.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
-0.822.720.0
-
-Egalité de rémunération homme-femme
+Egalité de rémunération entre la main-d’oeuvre masculine
+et la main-d’oeuvre féminine pour un travail de valeur égale. Conv. no 100
 
 Etats parties
 
@@ -503,7 +501,6 @@ Indonésie
 Iran
 Iraq
 Irlande
-Islande
 
 26 novembre
 16 juin
@@ -548,7 +545,8 @@ Islande
 10 juin
 28 août
 18 décembre
-17 février
+
+0.822.720.0
 
 Entrée en vigueur
 
@@ -595,7 +593,6 @@ Entrée en vigueur
 1972
 1963
 1974
-1958
 
 26 novembre
 16 juin
@@ -640,7 +637,6 @@ Entrée en vigueur
 10 juin
 28 août
 18 décembre
-17 février
 
 2000
 1970
@@ -685,7 +681,6 @@ Entrée en vigueur
 1973
 1964
 1975
-1959
 7
 
 0.822.720.0
@@ -698,6 +693,7 @@ Ratification
 Déclaration de
 succession (S)
 
+Islande
 Israël
 Italie
 Jamaïque
@@ -718,6 +714,7 @@ Macédoine
 Madagascar
 Malaisie
 Malawi
+Maldives
 Mali
 Malte
 Maroc
@@ -740,9 +737,8 @@ Ouganda
 Ouzbékistan
 Pakistan
 Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
 
+17 février
 9 juin
 8 juin
 14 janvier
@@ -763,6 +759,7 @@ Paraguay
 10 août
 9 septembre
 22 mars
+4 janvier
 12 juillet
 9 juin
 11 mai
@@ -785,13 +782,12 @@ Paraguay
 13 juillet
 11 octobre
 3 juin
-2 juin
-24 juin
 
 8
 
 Entrée en vigueur
 
+1958
 1965
 1956
 1975
@@ -812,6 +808,7 @@ Entrée en vigueur
 1962
 1997
 1965
+2013
 1968
 1988
 1979
@@ -834,9 +831,8 @@ Entrée en vigueur
 1992 S
 2001
 1958
-2000
-1964
 
+17 février
 9 juin
 8 juin
 14 janvier
@@ -857,6 +853,7 @@ Entrée en vigueur
 10 août
 9 septembre
 22 mars
+4 janvier
 12 juillet
 9 juin
 11 mai
@@ -879,9 +876,8 @@ Entrée en vigueur
 13 juillet
 11 octobre
 3 juin
-2 juin
-24 juin
 
+1959
 1966
 1957
 1976
@@ -902,6 +898,7 @@ Entrée en vigueur
 1963
 1998
 1966
+2014
 1969
 1989
 1980
@@ -924,12 +921,9 @@ Entrée en vigueur
 1992
 2002
 1959
-2001
-1965
 
-0.822.720.0
-
-Egalité de rémunération homme-femme
+Egalité de rémunération entre la main-d’oeuvre masculine
+et la main-d’oeuvre féminine pour un travail de valeur égale. Conv. no 100
 
 Etats parties
 
@@ -937,6 +931,8 @@ Ratification
 Déclaration de
 succession (S)
 
+Papouasie-Nouvelle-Guinée
+Paraguay
 Pays-Bas
 Pérou
 Philippines
@@ -966,6 +962,7 @@ Singapour
 Slovaquie
 Slovénie
 Soudan
+Soudan du Sud
 Sri Lanka
 Suède
 Suisse
@@ -977,11 +974,9 @@ Tchad
 Thaïlande
 Togo
 Trinité-et-Tobago
-Tunisie
-Turkménistan
-Turquie
-Ukraine
 
+2 juin
+24 juin
 16 juin
 1er février
 29 décembre
@@ -1011,6 +1006,7 @@ Ukraine
 1er janvier
 29 mai
 22 octobre
+29 avril
 1er avril
 20 juin
 25 octobre
@@ -1022,13 +1018,13 @@ Ukraine
 8 février
 8 novembre
 29 mai
-11 octobre
-15 mai
-19 juillet
-10 août
+
+0.822.720.0
 
 Entrée en vigueur
 
+2000
+1964
 1971
 1960
 1953
@@ -1058,6 +1054,7 @@ Entrée en vigueur
 1993 S
 1992 S
 1970
+2012
 1993
 1962
 1972
@@ -1069,11 +1066,9 @@ Entrée en vigueur
 1999
 1983
 1997
-1968
-1997
-1967
-1956
 
+2 juin
+24 juin
 16 juin
 1er février
 29 décembre
@@ -1103,6 +1098,7 @@ Entrée en vigueur
 1er janvier
 29 mai
 22 octobre
+29 avril
 1er avril
 20 juin
 25 octobre
@@ -1114,11 +1110,9 @@ Entrée en vigueur
 8 février
 8 novembre
 29 mai
-11 octobre
-15 mai
-19 juillet
-10 août
 
+2001
+1965
 1972
 1961
 1954
@@ -1148,6 +1142,7 @@ Entrée en vigueur
 1993
 1992
 1971
+2013
 1994
 1963
 1973
@@ -1159,10 +1154,6 @@ Entrée en vigueur
 2000
 1984
 1998
-1969
-1998
-1968
-1957
 9
 
 0.822.720.0
@@ -1175,6 +1166,10 @@ Ratification
 Déclaration de
 succession (S)
 
+Tunisie
+Turkménistan
+Turquie
+Ukraine
 Uruguay
 Vanuatu
 Venezuela
@@ -1183,6 +1178,10 @@ Yémen
 Zambie
 Zimbabwe
 
+11 octobre
+15 mai
+19 juillet
+10 août
 16 novembre
 28 juillet
 10 août
@@ -1191,15 +1190,12 @@ Zimbabwe
 20 juin
 14 décembre
 
-*
-
-a
-b
-
-10
-
 Entrée en vigueur
 
+1968
+1997
+1967
+1956
 1989
 2006
 1982
@@ -1208,6 +1204,10 @@ Entrée en vigueur
 1972
 1989
 
+11 octobre
+15 mai
+19 juillet
+10 août
 16 novembre
 28 juillet
 10 août
@@ -1216,6 +1216,10 @@ Entrée en vigueur
 20 juin
 14 décembre
 
+1969
+1998
+1968
+1957
 1990
 2007
 1983
@@ -1224,15 +1228,14 @@ Entrée en vigueur
 1973
 1990
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de l’Organisation internationale
-du travail:
-http://www.ilo.org/ilolex/french/convdisp1.htm ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
-Applicable sans modification.
-Du 4 oct. 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une
-déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
-devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 13 juillet 1999, la conv. est également applicable
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du
+travail: www.ilo.org/ilolex/french/convdisp1.htm ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Applicable sans modification.
+b Du 4 oct. 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une
+Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la
+déclaration chinoise du 13 juillet 1999, la conv. est également applicable
 à la RAS Macao à partir du 20 déc. 1999.
+
+10
