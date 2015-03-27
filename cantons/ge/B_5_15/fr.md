@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/175949/fr"
+version: "2015-03-28"
+source: "https://www.lexfind.ch/tolv/175951/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
@@ -40,6 +40,12 @@ Chapitre I Détermination
 Art. 2 (29) Echelle des traitements
 1 Les traitements annuels, 13 e salaire inclus, sont déterminés selon l'échelle suivante, état au 31 décembre 2007 :
 Classe
+Pos.
+1 à 3 et
+Augmentations 12 à 22
+annuelles
+Pos.
+4 à 11
 
 4
 
@@ -49,12 +55,6 @@ Classe
 
 7
 
-Pos.
-Augmentations
-1 à 3 et
-annuelles
-12 à 22
-
 564
 
 562
@@ -62,9 +62,6 @@ annuelles
 566
 
 591
-
-Pos.
-4 à 11
 
 1'493 1'490 1'498 1'565
 
@@ -162,6 +159,12 @@ Position
 70'574 72'804 75'310 78'690
 
 Classe
+Pos.
+1 à 3 et
+Augmentations 12 à 22
+annuelles
+Pos.
+4 à 11
 
 8
 
@@ -177,12 +180,6 @@ Classe
 
 14
 
-Pos.
-Augmentations
-1 à 3 et
-annuelles
-12 à 22
-
 618
 
 633
@@ -197,12 +194,12 @@ annuelles
 
 788
 
-1'636 1'676 1'751 1'830 1'912 1'998
+1'636 1'676 1'751 1'830 1'912
+
+1'998
 
 2'088
 
-Pos.
-4 à 11
 Position
 0
 
@@ -297,6 +294,12 @@ Position
 82'241 85'494 89'330 93'354 97'552 101'934 106'523
 
 Classe
+Pos.
+1 à 3 et
+Augmentations 12 à 22
+annuelles
+Pos.
+4 à 11
 
 15
 
@@ -312,12 +315,6 @@ Classe
 
 21
 
-Pos.
-Augmentations
-1 à 3 et
-annuelles
-12 à 22
-
 824
 
 861
@@ -332,8 +329,7 @@ annuelles
 
 1'073
 
-Pos.
-4 à 11
+2'182
 
 2'280
 
@@ -346,8 +342,6 @@ Pos.
 2'719
 
 2'842
-
-2'182
 
 Position
 0
@@ -443,6 +437,12 @@ Position
 111'325 116'331 121'573 127'035 132'746 138'731 144'976
 
 Classe
+Pos.
+1 à 3 et
+Augmentations 12 à 22
+annuelles
+Pos.
+4 à 11
 
 22
 
@@ -456,12 +456,6 @@ Classe
 
 27
 
-Pos.
-Augmentations
-1 à 3 et
-annuelles
-12 à 22
-
 1'121
 
 1'171
@@ -474,8 +468,7 @@ annuelles
 
 1'397
 
-Pos.
-4 à 11
+2'970
 
 3'103
 
@@ -486,8 +479,6 @@ Pos.
 3'541
 
 3'701
-
-2'970
 
 Position
 0
@@ -597,10 +588,11 @@ Classe
 33
 
 Pos.
-Augmentations
 1 à 3 et
+Augmentations 12 à 22
 annuelles
-12 à 22
+Pos.
+4 à 11
 
 1'460
 
@@ -614,8 +606,7 @@ annuelles
 
 1'819
 
-Pos.
-4 à 11
+3'867
 
 4'041
 
@@ -628,9 +619,6 @@ Pos.
 4'819
 
 Position
-
-3'867
-
 0
 
 145'908 152'474 159'336 166'506 173'999 181'828
@@ -783,13 +771,13 @@ Rémunérations complémentaires
 ou d’indemnités quelconques, sans que ceux-ci soient fixés par l’autorité ou l’organe de nomination ou d’engagement.
 3 Les rémunérations complémentaires doivent être prévues au budget et figurer dans les états financiers de l'exercice écoulé. (42)
 Art. 10(2) Droit au traitement
+
 1 Le droit au traitement prend naissance le jour de l’entrée en fonctions et s’éteint le jour de la cessation des rapports de service.
 2 Le traitement est payé en 13 mensualités égales. (29)
 Art. 11(7) Traitement initial
 1 Durant une période probatoire, le traitement initial peut se situer au-dessous de celui fixé pour la fonction.
 2 L’autorité ou l’organe d’engagement ou de nomination fixe la durée de la période probatoire. Il détermine également le traitement initial en tenant compte, notamment, de l’âge de la
 personne candidate, des années consacrées à l’éducation des enfants, de l’absence de qualifications professionnelles requises ou, à l’inverse, de l’expérience professionnelle
-
 antérieure à l’engagement. (19)
 3 A l’échéance de la période probatoire et s’il donne satisfaction, le membre du personnel accède à sa classe de fonction. Les conséquences de l’absence de qualification
 professionnelle sont réservées.
@@ -877,7 +865,6 @@ Art. 20(2) Gratification pour années de service
 1 Les membres du personnel reçoivent, après 25 ans de service, une gratification de 2 000 F. Une nouvelle gratification de 2 000 F leur est versée après 30 ans de service. (13)
 2 Les années de service sont comptées conformément aux dispositions de l’article 17.
 3 Au 1 er janvier 1990, tous les membres du personnel qui ont plus de 25 ans de service reçoivent une gratification de 2 000 F. (13)
-
 Art. 21(30) Allocation à la naissance
 Les membres du personnel reçoivent une allocation de 500 F lors de la naissance ou de l’adoption de chacun de leurs enfants, sans préjudice des prestations prévues par la loi sur les
 allocations familiales, du 1er mars 1996.
@@ -887,10 +874,12 @@ complète de famille, reçoivent une allocation globale égale à 3 mois du dern
 Art. 23(41) Traitement doublé lors de la mise à la retraite
 1 Lors de leur mise à la retraite, et après au moins 10 ans d’activité au sein de l’administration, les membres du personnel reçoivent leur dernier traitement mensuel doublé.
 2 Le dernier traitement des membres du personnel qui touchent une rente-pont AVS n’est pas doublé.
-Art. 23A(29) Cadres supérieurs
-Dès le 1 er janvier 2009 et jusqu'à l'entrée en vigueur d'une nouvelle évaluation des fonctions, les cadres dès la classe 27 exerçant des responsabilités hiérarchiques peuvent percevoir
-une indemnité, égale à 8,3% de leur salaire annuel, versée en 13 mensualités. Le traitement, indemnité incluse, ne peut dépasser le montant correspondant à la classe 33, position 21,
-de l'échelle des traitements. Le Conseil d'Etat fixe par règlement la liste des bénéficiaires.
+Art. 23A(44)
+Art. 23B(44) Personnel médical
+Dès l'entrée en vigueur de la loi 11328, du 29 janvier 2015, et jusqu'à l'entrée en vigueur d'une nouvelle évaluation des fonctions mais au plus tard jusqu'au 31 décembre 2017, les
+médecins des HUG dès la classe 27 exerçant des responsabilités hiérarchiques peuvent percevoir une indemnité, égale à 8,3% de leur salaire annuel, versée en 13 mensualités. Le
+traitement, indemnité incluse, ne peut dépasser le montant correspondant à la classe 33, position 14, de l'échelle des traitements. Le Conseil d'Etat fixe par règlement la liste des
+bénéficiaires.
 
 Chapitre IV Dispositions spéciales
 Art. 24(2) Magistrats
@@ -945,6 +934,7 @@ universitaires.
 membres de la communauté universitaire qui assument des responsabilités particulières; nul ne peut cumuler 2 indemnités.
 4 Le Conseil d’Etat peut autoriser, sur dérogation et dans l’intérêt de l’enseignement et de la recherche, le rectorat à dépasser le traitement maximum pour la fonction afin de s’assurer
 ou de conserver la collaboration d’une professeure éminente ou d’un professeur éminent.
+
 Art. 40(40) Compétences du Conseil d’Etat et de la Haute école spécialisée de Suisse occidentale – Genève
 1 La Haute école spécialisée de Suisse occidentale – Genève fixe dans le règlement interne sur le personnel le traitement des enseignantes et enseignants et des collaboratrices et
 collaborateurs de l’enseignement et de la recherche.
@@ -1081,6 +1071,7 @@ vigueur
 03.10.2013
 04.10.2013
 23.01.2015
+29.01.2015
 
 25.08.2009
 01.06.2010
@@ -1096,6 +1087,7 @@ vigueur
 01.01.2014
 01.01.2014
 21.03.2015
+28.03.2015
 
 Modifications :
 1. n. : (d. : chap. IV (15-18) >> chap. V (28‑31) ) chap. IV (15-27), 32;
@@ -1153,3 +1145,4 @@ a. : 17/4, 19
 41. n.t. : 23
 42. n.t. : 9/3
 43. n.t. : 3/2
+44. n. : 23B; a. : 23A
