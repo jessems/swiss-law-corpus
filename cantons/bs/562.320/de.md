@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "562.320"
 title: "Verordnung betreffend Messen und Märkte in der Stadt Basel"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/14524/de"
+version: "2015-03-29"
+source: "https://www.lexfind.ch/tolv/14526/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3471"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Messen und Märkte: Verordnung
 562.320
 
 Verordnung betreffend Messen und Märkte in der Stadt Basel
-Vom 16. Juni 2009 (Stand 1. Januar 2014)
+Vom 16. Juni 2009 (Stand 29. März 2015)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 73 des Kantonalen Übertretungsstrafgesetzes 1) und
 gestützt auf § 1 des Gesetzes über die Inanspruchnahme der Allmend
@@ -271,8 +271,8 @@ dem Petersplatz und in seiner Umgebung dürfen Waren bis am Dienstag nach Schlus
 
 Messestandorte
 
-Die zur Durchführung der Basler Herbstmesse vom Kanton zur Verfügung gestellten Örtlichkeiten sind der Petersplatz mit Bernoullistrasse, der Spalen- und Petersgraben, der Barfüsserplatz, der Münsterplatz, der Claraplatz, der Messeplatz und die Rosentalanlage sowie
-das Kasernenareal.
+Die zur Durchführung der Basler Herbstmesse vom Kanton zur Verfügung gestellten Örtlichkeiten sind der Petersplatz mit Bernoullistrasse, der Spalen- und Petersgraben, der Barfüsserplatz, der Münsterplatz, der Claraplatz, der Messeplatz und die Rosentalanlage, das
+Kasernenareal sowie die Sperrstrasse (sofern die Halle 3 dazu gemietet wird). 3)
 1
 
 § 18.
@@ -305,26 +305,32 @@ Die Marktstände müssen der Adventszeit entsprechend gestaltet und
 geschmückt sein.
 1
 
-§ 21. 3)
+§ 21. 4)
 
 Marktstandort
 
-Der Basler Weihnachtsmarkt findet auf dem Barfüsserplatz statt.
-2
-Das zuständige Departement kann zudem den Theaterplatz
-und/oder den Münsterplatz zur Verfügung stellen.
+Der Basler Weihnachtsmarkt findet auf dem Barfüsserplatz und auf
+dem Münsterplatz statt. 5)
 1
 
-3)
-
+Fassung vom 24. März 2015, wirksam seit 29. März 2015 (KB 28.03.2015)
 § 21 in der Fassung des RRB vom 2. 2. 2010 (wirksam seit 1. 1. 2010).
+5)
+Fassung vom 24. März 2015, wirksam seit 29. März 2015 (KB 28.03.2015)
+3)
+4)
 
 5
 
 562.320
-§ 22.
 
 Handel / Märkte / Schaustellungen
+
+Das zuständige Departement kann zudem den Theaterplatz
+und/oder den Claraplatz zur Verfügung stellen. 6)
+2
+
+§ 22.
 
 Dauer
 
@@ -336,17 +342,13 @@ dem letzten Samstag im November und dauert bis zum 23. Dezember.
 
 Marktzeiten
 
-Die Stände müssen von Montag bis Sonntag von 11.00–20.00 Uhr geöffnet sein.
+Die Marktzeiten für die einzelnen Standorte werden in einer Vorschrift der Vollzugsbehörde festgehalten. 7)
 2
-Die Stände können ihren Betrieb bereits um 7.30 Uhr aufnehmen
-und bis spätestens 21.00 Uhr fortsetzen.
+… 8)
 3
-Am ersten Tag des Weihnachtsmarktes muss jeder Stand um 11.00
-Uhr geöffnet werden, am letzten Tag müssen alle Stände um 20.00
-Uhr schliessen.
+… 9)
 4
-Allfällige kurzfristige Änderungen der Marktzeiten durch die
-Vollzugsbehörde bleiben vorbehalten.
+… 10)
 1
 
 3. Abschnitt: Basler Stadtmarkt
@@ -355,13 +357,13 @@ Vollzugsbehörde bleiben vorbehalten.
 Begriff
 
 Am Basler Stadtmarkt werden Frischwaren zum Verkauf angeboten.
+2
 Verpflegungseinheiten können zur Ergänzung des Angebots bewilligt
 werden.
 3
 Der Verkauf von weiteren Marktwaren kann in Einzelfällen bewilligt
 werden.
 1
-2
 
 § 25.
 1
@@ -370,7 +372,7 @@ Marktstandort
 
 Der Basler Stadtmarkt findet ganzjährig auf dem Marktplatz statt.
 
-§ 26. 4)
+§ 26. 11)
 
 Marktzeiten
 
@@ -389,11 +391,20 @@ sind die Standbetreiberinnen bzw. Standbetreiber berechtigt, den
 Markt zwischen 14.00 und 15.00 Uhr zu verlassen.
 1
 
-4)
+Fassung vom 24. März 2015, wirksam seit 29. März 2015 (KB 28.03.2015)
+Fassung vom 24. März 2015, wirksam seit 29. März 2015 (KB 28.03.2015)
+Aufgehoben am 24. März 2015, wirksam seit 29. März 2015 (KB 28.03.2015)
+9)
+Aufgehoben am 24. März 2015, wirksam seit 29. März 2015 (KB 28.03.2015)
+10)
+Aufgehoben am 24. März 2015, wirksam seit 29. März 2015 (KB 28.03.2015)
+11)
+§ 26 in der Fassung des RRB vom 17. 9. 2013 (wirksam seit 1. 1. 2014).
+6)
+7)
+8)
 
 6
-
-§ 26 in der Fassung des RRB vom 17. 9. 2013 (wirksam seit 1. 1. 2014).
 
 Messen und Märkte: Verordnung
 
@@ -406,7 +417,7 @@ Marktzeiten und der vorübergehende Verzicht auf die Durchführung
 des Stadtmarktes müssen jeweils vier Wochen im Voraus kommuniziert werden.
 4
 
-§ 27. 5)
+§ 27. 12)
 
 Stammplatz
 
@@ -452,7 +463,7 @@ Die Bewilligungsbehörde (§ 3 Abs. 1) kann einen Stammplatz bewilligen, sofern 
 Die Bewilligung für einen Stammplatz ist ein Jahr gültig.
 1
 
-5)
+12)
 
 § 27 in der Fassung des RRB vom 17. 9. 2013 (wirksam seit 1. 1. 2014).
 
@@ -561,11 +572,11 @@ Plätzen durchgeführt.
 1
 
 8. Abschnitt: Zirkusse
-§ 41. 6)
+§ 41. 13)
 
 Begriff
 
-§ 42. 7)
+§ 42. 14)
 
 Standort
 
@@ -586,8 +597,8 @@ b)
 Wenn die Betriebsführung zu Beanstandungen Anlass gibt;
 1
 
-6)
-7)
+13)
+14)
 
 § 41 aufgehoben durch RRB vom 17. 9. 2013 (wirksam seit 1. 1. 2014).
 § 42 aufgehoben durch RRB vom 17. 9. 2013 (wirksam seit 1. 1. 2014).
