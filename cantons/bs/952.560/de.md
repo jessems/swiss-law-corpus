@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.560"
 title: "Verordnung über die Parkraumbewirtschaftung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.560/versions/3035/show_as_json"
+version: "2015-03-29"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.560/versions/3348/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3510"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Parkraumbewirtschaftung
 
 (Parkraumbewirtschaftungsverordnung, PRBV)
 
-Vom 19. August 2014 (Stand 1. Januar 2015)
+Vom 19. August 2014 (Stand 29. März 2015)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -113,13 +113,15 @@ beschliesst:
 
 <sup>5</sup> Eine Anwohnerinnen- oder Anwohnerparkkarte für Motorräder kann nur für diejenige Zone erteilt werden, wo das Fahrzeug seinen Standort hat.
 
-###### § 7 Pendlerinnen- und Pendlerkarten
+###### § 7 Pendlerinnen- und Pendlerparkkarten[^4]
 
 <sup>1</sup> Pendlerinnen- und Pendlerparkkarten werden für bestimmte Parkkarten-Zonen (in der Regel Postleitzahlkreise) erteilt.
 
 <sup>2</sup> Ansässige Geschäftsbetriebe können Pendlerinnen- oder Pendlerparkkarten für ihre Arbeitnehmerinnen und Arbeitnehmer beziehen, sofern deren Arbeitsweg (Tür-zu-Tür) mit öffentlichen Verkehrsmitteln mehr als 60 Minuten beträgt.
 
 <sup>3</sup> Für die Bestimmung des Arbeitsweges ist die bestmögliche Verbindung für die Hin- und Rückreise massgebend. Die Bezugsberechtigung wird nach der längeren Reisezeit beurteilt.
+
+<sup>3<sup>bis</sup></sup> Für schwangere Arbeitnehmerinnen können Pendlerinnenparkkarten[^5] bezogen werden, auch wenn deren Arbeitsweg Tür-zu-Tür mit öffentlichen Verkehrsmitteln weniger als 60 Minuten beträgt. Voraussetzung ist eine ärztliche Bestätigung der Schwangerschaft. \*
 
 <sup>4</sup> Die Anzahl der Pendlerinnen- und Pendlerparkkarten wird auf 20% der Arbeitnehmerinnen und Arbeitnehmer eines Geschäftsbetriebes begrenzt; pro Geschäftsbetrieb können mindestens eine bis maximal 50 Pendlerinnen- oder Pendlerparkkarten bezogen werden.
 
@@ -165,7 +167,7 @@ beschliesst:
 
 ###### § 11 Anwohnerinnen- und Anwohnerparkkarten, Pendlerinnen- und Pendlerparkkarten sowie Gewerbeparkkarten
 
-<sup>1</sup> Die Anwohnerinnen- und Anwohnerparkkarten, die Pendlerinnen- und Pendlerparkkarten sowie die Gewerbeparkkarten für Motorwagen gelten grundsätzlich für ein Jahr; sie können auch monatsweise bezogen werden.
+<sup>1</sup> Die Anwohnerinnen- und Anwohnerparkkarten, die Pendlerinnen- und Pendlerparkkarten sowie die Gewerbeparkkarten für Motorwagen gelten grundsätzlich für ein Jahr; sie können auch monatsweise bezogen werden. Pendlerinnenparkkarten[^6] für schwangere Arbeitnehmerinnen gelten für maximal sechs Monate. \*
 
 <sup>2</sup> Das Datum für den Beginn der Gültigkeit von Parkkarten für Motorwagen ist frei wählbar.
 
@@ -243,13 +245,13 @@ beschliesst:
 
 <sup>3</sup> Der Kanton orientiert sich bei den Parkgebühren für gebührenpflichtige Parkplätze an Kantonsstrassen in den Landgemeinden an den Gebührentarifen der Gemeinden.
 
-<sup>4</sup> Die Gebiete sind im Plan des Bau- und Verkehrsdepartements, Amt für Mobilität, Nr. 2012–01c vom 25.07.2013 dargestellt.[^4]
+<sup>4</sup> Die Gebiete sind im Plan des Bau- und Verkehrsdepartements, Amt für Mobilität, Nr. 2012–01c vom 25.07.2013 dargestellt.[^7]
 
 ###### § 19 Motorräder
 
 <sup>1</sup> Für das Parkieren gegen Gebühr während der ersten 30 Minuten werden Kontrollgebühren von Fr. 0.50 erhoben, für jede weitere Stunde ist eine Gebühr von Fr. 0.50 zu bezahlen.
 
-<sup>2</sup> Gebührenpflichtige Parkplätze werden im Gebiet mit hohem Parkierdruck durch Motorräder erstellt. Das Gebiet ist im Plan des Bau- und Verkehrsdepartements, Amt für Mobilität, BVD, Nr. 2012–01c vom 25.07.2013 dargestellt.[^5]
+<sup>2</sup> Gebührenpflichtige Parkplätze werden im Gebiet mit hohem Parkierdruck durch Motorräder erstellt. Das Gebiet ist im Plan des Bau- und Verkehrsdepartements, Amt für Mobilität, BVD, Nr. 2012–01c vom 25.07.2013 dargestellt.[^8]
 
 # D. Strafbestimmung
 
@@ -276,15 +278,22 @@ KB 23.08.2014
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 19.08.2014 | 01.01.2015 | Erlass | Erstfassung | KB 23.08.2014 |
+| 17.03.2015 | 29.03.2015 | § 7 Abs. 3<sup>bis</sup> | eingefügt | KB 28.03.2015 |
+| 17.03.2015 | 29.03.2015 | § 11 Abs. 1 | geändert | KB 28.03.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.08.2014 | 01.01.2015 | Erstfassung | KB 23.08.2014 |
+| § 7 Abs. 3<sup>bis</sup> | 17.03.2015 | 29.03.2015 | eingefügt | KB 28.03.2015 |
+| § 11 Abs. 1 | 17.03.2015 | 29.03.2015 | geändert | KB 28.03.2015 |
 
 [^1]: SG 724.100.
 [^2]: SG 780.100.
 [^3]: SG 153.800.
-[^4]: § 18 Abs. 4: Der Gebietsplan wird auf der Internetseite des Amts für Mobilität, BVD, publiziert.
-[^5]: § 19 Abs. 2: Der Gebietsplan wird auf der Internetseite des Amts für Mobilität, BVD, publiziert.
+[^4]: § 7 Titel: Redaktionell berichtigt (Pendlerinnen- und Pendlerkarten in Pendlerinnen- und Pendlerparkkarten).
+[^5]: § 7 Abs. 3<sup>bis</sup>: Redaktionell berichtigt (Pendlerinnenkarten in Pendlerinnenparkkarten).
+[^6]: § 11 Abs. 1: Redaktionell berichtigt (Pendlerinnenkarte in Pendlerinnenparkkarte).
+[^7]: § 18 Abs. 4: Der Gebietsplan wird auf der Internetseite des Amts für Mobilität, BVD, publiziert.
+[^8]: § 19 Abs. 2: Der Gebietsplan wird auf der Internetseite des Amts für Mobilität, BVD, publiziert.
