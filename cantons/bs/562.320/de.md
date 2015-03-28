@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "562.320"
 title: "Verordnung betreffend Messen und Märkte in der Stadt Basel"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/562.320/versions/2702/show_as_json"
+version: "2015-03-29"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/562.320/versions/3337/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3471"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend Messen und Märkte in der Stadt Basel
 
-Vom 16. Juni 2009 (Stand 1. Januar 2014)
+Vom 16. Juni 2009 (Stand 29. März 2015)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -139,7 +139,7 @@ beschliesst:
 
 ###### § 17 Messestandorte
 
-<sup>1</sup> Die zur Durchführung der Basler Herbstmesse vom Kanton zur Verfügung gestellten Örtlichkeiten sind der Petersplatz mit Bernoullistrasse, der Spalen- und Petersgraben, der Barfüsserplatz, der Münsterplatz, der Claraplatz, der Messeplatz und die Rosentalanlage sowie das Kasernenareal.
+<sup>1</sup> Die zur Durchführung der Basler Herbstmesse vom Kanton zur Verfügung gestellten Örtlichkeiten sind der Petersplatz mit Bernoullistrasse, der Spalen- und Petersgraben, der Barfüsserplatz, der Münsterplatz, der Claraplatz, der Messeplatz und die Rosentalanlage, das Kasernenareal sowie die Sperrstrasse (sofern die Halle 3 dazu gemietet wird). \*
 
 ###### § 18 Messezeiten
 
@@ -159,9 +159,9 @@ beschliesst:
 
 ###### § 21 \* Marktstandort
 
-<sup>1</sup> Der Basler Weihnachtsmarkt findet auf dem Barfüsserplatz statt.
+<sup>1</sup> Der Basler Weihnachtsmarkt findet auf dem Barfüsserplatz und auf dem Münsterplatz statt. \*
 
-<sup>2</sup> Das zuständige Departement kann zudem den Theaterplatz und/oder den Münsterplatz zur Verfügung stellen.
+<sup>2</sup> Das zuständige Departement kann zudem den Theaterplatz und/oder den Claraplatz zur Verfügung stellen. \*
 
 ###### § 22 Dauer
 
@@ -169,13 +169,13 @@ beschliesst:
 
 ###### § 23 Marktzeiten
 
-<sup>1</sup> Die Stände müssen von Montag bis Sonntag von 11.00–20.00 Uhr geöffnet sein.
+<sup>1</sup> Die Marktzeiten für die einzelnen Standorte werden in einer Vorschrift der Vollzugsbehörde festgehalten. \*
 
-<sup>2</sup> Die Stände können ihren Betrieb bereits um 7.30 Uhr aufnehmen und bis spätestens 21.00 Uhr fortsetzen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Am ersten Tag des Weihnachtsmarktes muss jeder Stand um 11.00 Uhr geöffnet werden, am letzten Tag müssen alle Stände um 20.00 Uhr schliessen.
+<sup>3</sup> … \*
 
-<sup>4</sup> Allfällige kurzfristige Änderungen der Marktzeiten durch die Vollzugsbehörde bleiben vorbehalten.
+<sup>4</sup> … \*
 
 ## 3. Abschnitt: Basler Stadtmarkt
 
@@ -350,13 +350,27 @@ KB 20.06.2009
 | 17.09.2013 | 01.01.2014 | § 27 | totalrevidiert | - |
 | 17.09.2013 | 01.01.2014 | § 41 | aufgehoben | - |
 | 17.09.2013 | 01.01.2014 | § 42 | aufgehoben | - |
+| 24.03.2015 | 29.03.2015 | § 17 Abs. 1 | geändert | KB 28.03.2015 |
+| 24.03.2015 | 29.03.2015 | § 21 Abs. 1 | geändert | KB 28.03.2015 |
+| 24.03.2015 | 29.03.2015 | § 21 Abs. 2 | geändert | KB 28.03.2015 |
+| 24.03.2015 | 29.03.2015 | § 23 Abs. 1 | geändert | KB 28.03.2015 |
+| 24.03.2015 | 29.03.2015 | § 23 Abs. 2 | aufgehoben | KB 28.03.2015 |
+| 24.03.2015 | 29.03.2015 | § 23 Abs. 3 | aufgehoben | KB 28.03.2015 |
+| 24.03.2015 | 29.03.2015 | § 23 Abs. 4 | aufgehoben | KB 28.03.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.06.2009 | 01.01.2010 | Erstfassung | KB 20.06.2009 |
+| § 17 Abs. 1 | 24.03.2015 | 29.03.2015 | geändert | KB 28.03.2015 |
 | § 21 | 02.02.2010 | 01.01.2010 | totalrevidiert | - |
+| § 21 Abs. 1 | 24.03.2015 | 29.03.2015 | geändert | KB 28.03.2015 |
+| § 21 Abs. 2 | 24.03.2015 | 29.03.2015 | geändert | KB 28.03.2015 |
+| § 23 Abs. 1 | 24.03.2015 | 29.03.2015 | geändert | KB 28.03.2015 |
+| § 23 Abs. 2 | 24.03.2015 | 29.03.2015 | aufgehoben | KB 28.03.2015 |
+| § 23 Abs. 3 | 24.03.2015 | 29.03.2015 | aufgehoben | KB 28.03.2015 |
+| § 23 Abs. 4 | 24.03.2015 | 29.03.2015 | aufgehoben | KB 28.03.2015 |
 | § 26 | 17.09.2013 | 01.01.2014 | totalrevidiert | - |
 | § 27 | 17.09.2013 | 01.01.2014 | totalrevidiert | - |
 | § 41 | 17.09.2013 | 01.01.2014 | aufgehoben | - |
