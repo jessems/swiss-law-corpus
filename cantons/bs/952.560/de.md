@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.560"
 title: "Verordnung über die Parkraumbewirtschaftung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/14725/de"
+version: "2015-03-29"
+source: "https://www.lexfind.ch/tolv/14728/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3510"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Parkraumbewirtschaftung: Verordnung
 
 Verordnung über die Parkraumbewirtschaftung
 (Parkraumbewirtschaftungsverordnung, PRBV)
-Vom 19. August 2014 (Stand 1. Januar 2015)
+Vom 19. August 2014 (Stand 29. März 2015)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 10 des Gesetzes über die Nutzung des öffentlichen
 Raumes (NöRG) vom 16. Oktober 2013 1), § 19 des Umweltschutzgesetzes Basel-Stadt vom 13. März 1991 2) und auf das Gesetz über die
@@ -213,7 +213,7 @@ Standort hat.
 
 § 7.
 
-Pendlerinnen- und Pendlerkarten
+Pendlerinnen- und Pendlerparkkarten 4)
 
 Pendlerinnen- und Pendlerparkkarten werden für bestimmte Parkkarten-Zonen (in der Regel Postleitzahlkreise) erteilt.
 2
@@ -221,19 +221,23 @@ Ansässige Geschäftsbetriebe können Pendlerinnen- oder Pendlerparkkarten für 
 sofern deren Arbeitsweg (Tür-zu-Tür) mit öffentlichen Verkehrsmitteln mehr als 60 Minuten beträgt.
 3
 Für die Bestimmung des Arbeitsweges ist die bestmögliche Verbindung für die Hin- und Rückreise massgebend. Die Bezugsberechtigung wird nach der längeren Reisezeit beurteilt.
+3bis
+Für schwangere Arbeitnehmerinnen können Pendlerinnenparkkarten 5) bezogen werden, auch wenn deren Arbeitsweg Tür-zu-Tür mit
+öffentlichen Verkehrsmitteln weniger als 60 Minuten beträgt. Voraussetzung ist eine ärztliche Bestätigung der Schwangerschaft. 6)
 4
 Die Anzahl der Pendlerinnen- und Pendlerparkkarten wird auf 20%
 der Arbeitnehmerinnen und Arbeitnehmer eines Geschäftsbetriebes
 begrenzt; pro Geschäftsbetrieb können mindestens eine bis maximal
 50 Pendlerinnen- oder Pendlerparkkarten bezogen werden.
-5
-Die Pendlerinnen- und Pendlerparkkarten können bezogen werden
-für:
-a)
-jeden auf eine Arbeitnehmerin oder einen Arbeitnehmer eingelösten leichten Motorwagen;
-b)
-jeden leichten Motorwagen des Geschäftsbetriebes (Firmenfahrzeug), sofern der Fahrzeugstandort gemäss Fahrzeugausweis beim Wohnsitz der Arbeitnehmerin oder des Arbeitnehmers liegt.
 1
+
+§ 7 Titel: Redaktionell berichtigt (Pendlerinnen- und Pendlerkarten in Pendlerinnen- und Pendlerparkkarten).
+§ 7 Abs. 3bis: Redaktionell berichtigt (Pendlerinnenkarten in Pendlerinnenparkkarten).
+6)
+Eingefügt am 17. März 2015, wirksam seit 29. März 2015 (KB 28.03.2015)
+4)
+
+5)
 
 4
 
@@ -241,12 +245,19 @@ Parkraumbewirtschaftung: Verordnung
 
 952.560
 
+Die Pendlerinnen- und Pendlerparkkarten können bezogen werden
+für:
+a)
+jeden auf eine Arbeitnehmerin oder einen Arbeitnehmer eingelösten leichten Motorwagen;
+b)
+jeden leichten Motorwagen des Geschäftsbetriebes (Firmenfahrzeug), sofern der Fahrzeugstandort gemäss Fahrzeugausweis beim Wohnsitz der Arbeitnehmerin oder des Arbeitnehmers liegt.
+6
 Pendlerinnen- und Pendlerparkkarten können entweder für die
 Parkkarten-Zone, in welcher der Geschäftsbetrieb Standort hat, oder
 für eine angrenzende Parkkarten-Zone bezogen werden, sofern diese
 auf derselben Rheinseite liegt. Die Innenstadt-Zone Nr. 4051 kann
 nicht als angrenzende Parkkarten-Zone erworben werden.
-6
+5
 
 § 8.
 
@@ -291,29 +302,28 @@ Das Fahrzeug muss während der Nutzung der Gewerbeparkkarte gut
 sichtbar mit dem Namen des Betriebs beschriftet sein.
 1
 
-III. Bezugsverfahren
-§ 10.
-Für den Vertrieb und die Bewirtschaftung der Parkkarten ist die
-Kantonspolizei, Abteilung Verkehr, zuständig. Sie kann andere Verkaufsstellen für den Vertrieb legitimieren oder elektronische Bezugssysteme betreiben.
-1
-
 5
 
 952.560
 
 Strassenverkehr
 
+III. Bezugsverfahren
+§ 10.
+Für den Vertrieb und die Bewirtschaftung der Parkkarten ist die
+Kantonspolizei, Abteilung Verkehr, zuständig. Sie kann andere Verkaufsstellen für den Vertrieb legitimieren oder elektronische Bezugssysteme betreiben.
+2
 Es ist Sache der gesuchstellenden Person, die Bezugsberechtigung
 nach den Vorgaben der Behörde mit geeigneten Mitteln nachzuweisen. Sie hat dabei vollständige und wahre Angaben zu machen.
-2
+1
 
 IV. Gültigkeit
 § 11.
 
 Anwohnerinnen- und Anwohnerparkkarten, Pendlerinnen- und Pendlerparkkarten sowie Gewerbeparkkarten
 
-Die Anwohnerinnen- und Anwohnerparkkarten, die Pendlerinnen- und Pendlerparkkarten sowie die Gewerbeparkkarten für
-Motorwagen gelten grundsätzlich für ein Jahr; sie können auch monatsweise bezogen werden.
+Die Anwohnerinnen- und Anwohnerparkkarten, die Pendlerinnenund Pendlerparkkarten sowie die Gewerbeparkkarten für Motorwagen gelten grundsätzlich für ein Jahr; sie können auch monatsweise
+bezogen werden. Pendlerinnenparkkarten 7) für schwangere Arbeitnehmerinnen gelten für maximal sechs Monate. 8)
 2
 Das Datum für den Beginn der Gültigkeit von Parkkarten für
 Motorwagen ist frei wählbar.
@@ -343,22 +353,28 @@ Erteilung nicht oder nicht mehr bestehen, wenn die Parkkarte missbräuchlich ver
 1
 
 § 14.
+1
 
 Besucherinnen- und Besucherparkkarten
 
 Es gibt Tages- und Halbtages-Parkkarten.
-2
-Die Tages-Parkkarte berechtigt zum Parkieren während eines Kalendertages.
-3
-Die Halbtages-Parkkarte kann als Vormittags-Parkkarte (gültig bis
-13.00 Uhr) oder als Nachmittags-Parkkarte (gültig ab 12.00 Uhr) bezogen werden.
-1
+
+§ 11 Abs. 1: Redaktionell berichtigt (Pendlerinnenkarte in Pendlerinnenparkkarte).
+8)
+Fassung vom 17. März 2015, wirksam seit 29. März 2015 (KB 28.03.2015)
+7)
 
 6
 
 Parkraumbewirtschaftung: Verordnung
 
 952.560
+
+Die Tages-Parkkarte berechtigt zum Parkieren während eines Kalendertages.
+3
+Die Halbtages-Parkkarte kann als Vormittags-Parkkarte (gültig bis
+13.00 Uhr) oder als Nachmittags-Parkkarte (gültig ab 12.00 Uhr) bezogen werden.
+2
 
 V. Gebühren für Parkkarten
 § 15.
@@ -424,18 +440,18 @@ Im Rahmen seiner Zuständigkeit kann der Regierungsrat Vereinbarungen mit andere
 Gewerbeparkkarten im Paket abschliessen.
 1
 
+7
+
+952.560
+
+Strassenverkehr
+
 VII. Rechtsmittel
 § 17.
 Gegen Entscheide der Kantonspolizei kann an das Justiz- und Sicherheitsdepartement rekurriert werden. Im Übrigen gelten die Bestimmungen von § 41 ff. des Gesetzes betreffend die Organisation des
 Regierungsrates und der Verwaltung des Kantons Basel-Stadt vom 22.
 April 1976.
 1
-
-7
-
-952.560
-
-Strassenverkehr
 
 C. Parkieren gegen Gebühr
 § 18.
@@ -461,7 +477,7 @@ Fr. 1 / h
 Der Kanton orientiert sich bei den Parkgebühren für gebührenpflichtige Parkplätze an Kantonsstrassen in den Landgemeinden an den Gebührentarifen der Gemeinden.
 4
 Die Gebiete sind im Plan des Bau- und Verkehrsdepartements, Amt
-für Mobilität, Nr. 2012–01c vom 25.07.2013 dargestellt. 4)
+für Mobilität, Nr. 2012–01c vom 25.07.2013 dargestellt. 9)
 1
 
 § 19.
@@ -472,8 +488,21 @@ Für das Parkieren gegen Gebühr während der ersten 30 Minuten
 werden Kontrollgebühren von Fr. 0.50 erhoben, für jede weitere Stunde ist eine Gebühr von Fr. 0.50 zu bezahlen.
 2
 Gebührenpflichtige Parkplätze werden im Gebiet mit hohem Parkierdruck durch Motorräder erstellt. Das Gebiet ist im Plan des Bauund Verkehrsdepartements, Amt für Mobilität, BVD, Nr. 2012–01c
-vom 25.07.2013 dargestellt. 5)
+vom 25.07.2013 dargestellt. 10)
 1
+
+9)
+
+10)
+
+8
+
+§ 18 Abs. 4: Der Gebietsplan wird auf der Internetseite des Amts für Mobilität, BVD, publiziert.
+§ 19 Abs. 2: Der Gebietsplan wird auf der Internetseite des Amts für Mobilität, BVD, publiziert.
+
+Parkraumbewirtschaftung: Verordnung
+
+952.560
 
 D. Strafbestimmung
 § 20.
@@ -493,24 +522,10 @@ E. Übergangs- und Schlussbestimmungen
 Übergangsbestimmung
 
 Nach bisherigem Recht ausgestellte Parkkarten behalten ihre Gültigkeit bis zu ihrem Ablauf.
-1
-
-4)
-
-5)
-
-8
-
-§ 18 Abs. 4: Der Gebietsplan wird auf der Internetseite des Amts für Mobilität, BVD, publiziert.
-§ 19 Abs. 2: Der Gebietsplan wird auf der Internetseite des Amts für Mobilität, BVD, publiziert.
-
-Parkraumbewirtschaftung: Verordnung
-
-952.560
-
+2
 Bis zur tatsächlichen Umsetzung der neuen Verkehrsanordnungen
 (z.B. Signalisationen, Markierungen, Parkuhren) werden die Gebühren für das gebührenpflichtige Parkieren auch nach Inkrafttreten dieser Verordnung gemäss den bisherigen Vorschriften erhoben.
-2
+1
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2015 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung über die
