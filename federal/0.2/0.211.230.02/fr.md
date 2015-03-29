@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Convention du 25 octobre 1980 sur les aspects civils de l'enlèvement international d'enfants (CLaH 80) (avec annexe et liste)"
 lang: "fr"
-version: "2014-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20140410/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20140410-fr-pdf-a.pdf"
+version: "2015-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20150330/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20150330-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 21 juin 19831
 Instrument de ratification déposé par la Suisse le 11 octobre 1983
 Entrée en vigueur pour la Suisse le 1er janvier 1984
 
-(Etat le 10 avril 2014)
+(Etat le 30 mars 2015)
 
 Les Etats signataires de la présente
 profondément convaincus que l’intérêt de l’enfant est d’une importance primordiale
@@ -662,7 +662,6 @@ a.
 
 L’enfant doit être remis à:
 nom et prénoms
-date et lieu de naissance
 
 14
 
@@ -672,6 +671,7 @@ b.
 
 0.211.230.02
 
+date et lieu de naissance
 adresse
 téléphone
 arrangements proposés pour le retour
@@ -726,7 +726,7 @@ Aspects civils de l’enlèvement international d’enfants. Conv.
 
 0.211.230.02
 
-Champ d’application le 10 avril 20145
+Champ d’application le 30 mars 20155
 Etats parties
 
 Ratification
@@ -757,6 +757,7 @@ Hong Kong*
 Macao*
 Chypre a
 Colombie a
+Corée (Sud)a
 Costa Rica a
 Croatie
 Danemark*
@@ -850,6 +851,7 @@ Géorgie a
 26 novembre
 4 novembre
 13 décembre
+13 décembre
 9 novembre
 23 avril
 17 avril
@@ -867,6 +869,7 @@ Géorgie a
 1999
 1994 A
 1995 A
+2012 A
 1998 A
 1993 S
 1991
@@ -884,6 +887,7 @@ Géorgie a
 20 décembre
 1er mai
 1er mai
+1er juin
 1er février
 1er décembre
 1er juillet
@@ -901,6 +905,7 @@ Géorgie a
 1999
 1997
 1997
+2015
 2001
 1991
 1991
@@ -920,7 +925,7 @@ Géorgie a
 
 Entrée en vigueur6
 
-RO 2004 3881, 2006 3259, 2008 1643, 2009 5375, 2012 97, 2014 961.
+RO 2004 3881, 2006 3259, 2008 1643, 2009 5375, 2012 97, 2014 961, 2015 1073.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 Date d’entrée en vigueur entre la Suisse et ce pays.
@@ -940,6 +945,7 @@ succession (S)
 
 Grèce*
 Guatemala* a
+Guinéea
 Honduras* a
 Hongrie a
 Irlande
@@ -960,13 +966,13 @@ Monaco* a
 Monténégro
 Nicaragua a
 Norvège*
-Nouvelle-Zélande* a
+Nouvelle-Zélande*a
 Ouzbékistan* a
 Panama* a
 Paraguay a
 Pays-Bas*
 Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)*
+Sint Eustatius et Saba) *
 Pérou a
 Pologne* a
 Portugal
@@ -980,10 +986,10 @@ Ile de Man
 Iles Cayman
 Iles Falkland*
 Jersey
-Montserrat
 
 19 mars
 6 février
+7 novembre
 20 décembre
 7 avril
 16 juillet
@@ -1012,6 +1018,7 @@ Montserrat
 
 1993
 2002 A
+2011 A
 1993 A
 1986 A
 1991
@@ -1040,6 +1047,7 @@ Montserrat
 
 1er juin
 1er novembre
+1er juin
 1er octobre
 1er septembre
 1er octobre
@@ -1068,6 +1076,7 @@ Montserrat
 
 1993
 2003
+2015
 1994
 1992
 1991
@@ -1108,7 +1117,6 @@ Montserrat
 8 mai
 26 mars
 19 décembre
-10 décembre
 
 2010
 2001 A
@@ -1124,7 +1132,6 @@ Montserrat
 1998
 1998
 2005
-1998
 
 1er janvier
 1er août
@@ -1139,7 +1146,6 @@ Montserrat
 1er septembre
 1er août
 1er juin
-1er mars
 1er mars
 
 2011
@@ -1156,7 +1162,6 @@ Montserrat
 1998
 1998
 2006
-1999
 
 18
 
@@ -1175,6 +1180,8 @@ succession (S)
 
 Entrée en vigueur
 
+Montserrat
+Russie* a
 Saint-Kitts-et-Nevis* a
 Saint-Marin*
 Seychelles a
@@ -1194,6 +1201,9 @@ Uruguay a
 Venezuela*
 Zimbabwe* a
 
+10 décembre 1998
+28 juillet
+2011 A
 31 mai
 1994 A
 14 décembre 2006 A
@@ -1225,6 +1235,8 @@ Zimbabwe* a
 4 avril
 1995 A
 
+1er mars
+1er juin
 1er mai
 1er avril
 1er janvier
@@ -1244,10 +1256,8 @@ Zimbabwe* a
 1er janvier
 1er mai
 
-*
-
-a
-
+1999
+2015
 1997
 2008
 2012
@@ -1267,12 +1277,12 @@ a
 1997
 1997
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye:
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye:
 http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
-En vertu de l’art. 38, l’adhésion n’a effet que dans les rapports entre l’Etat adhérant et
+a En vertu de l’art. 38, l’adhésion n’a effet que dans les rapports entre l’Etat adhérant et
 les Etats contractants qui auront déclaré accepter cette adhésion. Un tableau concernant
 les rapports individuels d’entrée en vigueur entre les Etats parties à la convention est
 disponible à l’adresse du site Internet de la Conférence de La Haye
