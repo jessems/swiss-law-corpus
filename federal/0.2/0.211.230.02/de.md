@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Übereinkommen vom 25. Oktober 1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung (mit Beilage und Verzeichnis)"
 lang: "de"
-version: "2014-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20140410/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20140410-de-pdf-a.pdf"
+version: "2015-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20150330/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20150330-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 21. Juni 19832
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Oktober 1983
 In Kraft getreten für die Schweiz am 1. Januar 1984
 
-(Stand am 10. April 2014)
+(Stand am 30. März 2015)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der festen Überzeugung, dass das Wohl des Kindes in allen Angelegenheiten des
@@ -39,8 +39,7 @@ Art. 1
 Ziel dieses Übereinkommens ist es,
 a)
 
-die sofortige Rückgabe widerrechtlich in einen Vertragsstaat verbrachter
-oder dort zurückgehaltener Kinder sicherzustellen, und
+die sofortige Rückgabe widerrechtlich in einen Vertragsstaat verbrachter oder dort zurückgehaltener Kinder sicherzustellen, und
 
 b)
 
@@ -768,16 +767,16 @@ CH-3003 BERN
 Tel.: Sekretariat: +41 (31) 323 88 64
 Fax: +41 (31) 322 78 64
 E-Mail: kindesschutz@bj.admin.ch
-URL: www.ofj.admin.ch/ (for child abduction, see:
-www.ofj.admin.ch/bj/en/home/themen/gesellschaft/internationale_
-kindesentfuehrung.html
+URL: http://www.ofj.admin.ch/ (for child abduction, see:
+http://www.ofj.admin.ch/bj/en/home/themen/gesellschaft/internationale_kindesentfu
+ehrung.html
 (Kommunikationssprache: deutsch, französisch, englisch, italienisch und spanisch)
 
 5
 
 AS 2009 5375. Das französische und englische Verzeichnis der Zentralen Behörden der
 andern Vertragsstaaten können auf der Internet-Seite der Haager Konferenz:
-www.hcch.net/index_fr.php?act=conventions.authorities&cid=24 eingesehen werden.
+http://www.hcch.net/index_de.php?act=conventions.authorities&cid=24 eingesehen werden.
 
 17
 
@@ -785,7 +784,7 @@ www.hcch.net/index_fr.php?act=conventions.authorities&cid=24 eingesehen werden.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Geltungsbereich am 10. April 20146
+Geltungsbereich am 30. März 20156
 Vertragsstaaten
 
 Ratifikation
@@ -822,6 +821,7 @@ Frankreich*
 Georgiena
 Griechenland*
 Guatemala* a
+Guineaa
 Honduras* a
 Irland
 Island* a
@@ -919,6 +919,7 @@ Inkrafttreten7
 1993
 6. Februar
 2002 B
+7. November 2011 B
 20. Dezember 1993 B
 16. Juli
 1991
@@ -950,6 +951,8 @@ Inkrafttreten7
 1. Juni
 1993
 1. November 2003
+1. Juni
+2015
 1. Oktober
 1994
 1. Oktober
@@ -962,7 +965,7 @@ Inkrafttreten7
 1. April
 2014
 
-AS 2004 3881, 2006 3259, 2008 1643, 2009 5376, 2012 97 und 2014 961.
+AS 2004 3881, 2006 3259, 2008 1643, 2009 5375, 2012 97, 2014 961 und 2015 1073.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 Datum des Inkrafttretens zwischen der Schweiz und diesem Staat.
@@ -981,6 +984,7 @@ Inkrafttreten7
 
 Kanada*
 Kolumbiena
+Korea (Süd-)a
 Kroatien
 Lettland* a
 Litauen* a
@@ -1006,6 +1010,7 @@ Perua
 Polen* a
 Portugal
 Rumäniena
+Russland* a
 San Marino*
 Schweden*
 Schweiz
@@ -1021,11 +1026,11 @@ St. Kitts und Nevis* a
 Südafrika* a
 Thailand* a
 Trinidad und Tobagoa
-Tschechische Republik*
 
 2. Juni
 1983
 13. Dezember 1995 B
+13. Dezember 2012 B
 23. April
 1993 N
 15. November 2001 B
@@ -1056,6 +1061,8 @@ Tschechische Republik*
 1. Dezember 1983
 1. Mai
 1997
+1. Juni
+2015
 1. Dezember 1991
 1. November 2003
 1. März
@@ -1097,6 +1104,8 @@ Tschechische Republik*
 1992 B
 29. September 1983
 20. November 1992 B
+28. Juli
+2011 B
 14. Dezember 2006 B
 22. März
 1989
@@ -1123,7 +1132,6 @@ Tschechische Republik*
 2002 B
 7. Juni
 2000 B
-15. Dezember 1997
 
 1. Januar
 2011
@@ -1141,6 +1149,8 @@ Tschechische Republik*
 1. Dezember 1983
 1. Oktober
 1994
+1. Juni
+2015
 1. April
 2008
 1. Juni
@@ -1167,9 +1177,6 @@ Tschechische Republik*
 1. November 2003
 1. Januar
 2012
-1. März
-1998
-
 19
 
 0.211.230.02
@@ -1184,6 +1191,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten7
 
+Tschechische Republik*
 Türkei*
 Turkmenistana
 Ukrainea
@@ -1202,6 +1210,7 @@ Kaimaninseln
 Montserrat
 Zyperna
 
+15. Dezember 1997
 31. Mai
 2000
 29. Dezember 1997 B
@@ -1231,6 +1240,8 @@ Zyperna
 10. Dezember 1998
 4. November 1994 B
 
+1. März
+1998
 1. August
 2000
 1. Februar
@@ -1263,17 +1274,14 @@ Zyperna
 1. Mai
 1997
 
-*
-
-a
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz:
+www.hcch.net/index_de.php eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
+a In Anwendung von Art. 38 wirkt der Beitritt nur im Verhältnis zwischen dem beitretenden
+Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt haben.
+Eine Übersicht der Vertragsbeziehungen zwischen der einzelnen Vertragsstaaten können
+auf der Internetseite der Haager Konferenz: www.hcch.net/index_de.php bezogen werden.
 
 20
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz:
-http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
-In Anwendung von Art. 38 wirkt der Beitritt nur im Verhältnis zwischen dem beitretenden Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt haben. Eine
-Übersicht der Vertragsbeziehungen zwischen der einzelnen Vertragsstaaten können auf
-der Internetseite der Haager Konferenz bezogen werden
-http://hcch.e-vision.nl/index_fr.php?act=conventions.publications&dtid=36&cid=24

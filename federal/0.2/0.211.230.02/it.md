@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Convenzione del 25 ottobre 1980 sugli aspetti civili del rapimento internazionale dei minori (con all. e lista)"
 lang: "it"
-version: "2014-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20140410/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20140410-it-pdf-a.pdf"
+version: "2015-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20150330/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20150330-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,11 +21,11 @@ Approvata dall’Assemblea federale il 21 giugno 19832
 Strumento di ratificazione depositato dalla Svizzera l’11 ottobre 1983
 Entrata in vigore per la Svizzera il 1° gennaio 1984
 
-(Stato 10 aprile 2014)
+(Stato 30 marzo 2015)
 
 Gli Stati firmatari della presente Convenzione,
 Profondamente convinti che l’interesse del minore è d’importanza primaria per ogni
-questione relativa alla sua custodia,
+questione relativa alla sua custodia;
 Desiderosi di proteggere il minore, sul piano internazionale, contro gli effetti nocivi di
 un trasferimento o di un mancato ritorno illeciti, di stabilire procedure che garantiscano il ritorno immediato del minore nello Stato della sua dimora abituale e di
 assicurare la protezione del diritto di visita,
@@ -49,13 +49,14 @@ Art. 2
 Gli Stati contraenti prendono ogni provvedimento atto ad assicurare, nei limiti del loro
 territorio, il conseguimento degli obiettivi della Convenzione. A tal fine devono
 ricorrere alle loro procedure d’urgenza.
-
+Art. 3
+Il trasferimento o il mancato ritorno di un minore è considerato illecito:
 RU 1983 1694; FF 1983 I 93
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
-2
+Dal testo originale francese.
 Art. 1 lett. b del DF del 21 giu. 1983 (RU 1983 1680).
+
+1
+2
 
 1
 
@@ -63,8 +64,6 @@ Art. 1 lett. b del DF del 21 giu. 1983 (RU 1983 1680).
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
-Art. 3
-Il trasferimento o il mancato ritorno di un minore è considerato illecito:
 a)
 
 quando avviene in violazione di un diritto di custodia attribuito a una persona,
@@ -107,6 +106,10 @@ un’Autorità centrale e di specificare l’estensione territoriale dei poteri 
 queste Autorità. Lo Stato che si avvale di questa facoltà designa l’Autorità centrale cui
 possono essere indirizzate le istanze affinché siano trasmesse all’Autorità centrale
 competente in seno a tale Stato.
+Art. 7
+Le Autorità centrali devono cooperare fra loro e promuovere la collaborazione fra le
+autorità competenti dei loro rispettivi Stati, per assicurare il ritorno immediato dei
+minori e realizzare gli altri obiettivi della presente Convenzione.
 
 2
 
@@ -114,10 +117,6 @@ Aspetti civili del rapimento internazionale di minori. Conv.
 
 0.211.230.02
 
-Art. 7
-Le Autorità centrali devono cooperare fra loro e promuovere la collaborazione fra le
-autorità competenti dei loro rispettivi Stati, per assicurare il ritorno immediato dei
-minori e realizzare gli altri obiettivi della presente Convenzione.
 In particolare, sia direttamente, sia con l’ausilio di qualsiasi intermediario, devono
 prendere tutti i provvedimenti atti a:
 a)
@@ -182,12 +181,6 @@ b)
 
 la data di nascita del minore, se è possibile procurarsela;
 
-3
-
-0.211.230.02
-
-Diritto delle persone, di famiglia e successorio. Diritti reali
-
 c)
 
 i motivi su cui si fonda l’instante per esigere il ritorno del minore;
@@ -201,6 +194,11 @@ L’istanza può essere corredata o completata da:
 e)
 
 una copia autenticata di qualsiasi decisione o accordo utili;
+3
+
+0.211.230.02
+
+Diritto delle persone, di famiglia e successorio. Diritti reali
 
 f)
 
@@ -236,19 +234,18 @@ minore.
 L’autorità giudiziaria o amministrativa deve ordinare il ritorno del minore pur se adita
 dopo lo scadere dell’anno di cui al capoverso precedente, salvo che sia accertato che il
 minore si è integrato nel suo nuovo ambiente.
-
-4
-
-Aspetti civili del rapimento internazionale di minori. Conv.
-
-0.211.230.02
-
 L’autorità giudiziaria o amministrativa dello Stato richiesto può sospendere il procedimento o respingere l’istanza di ritorno del minore qualora abbia motivo di credere
 che questi sia stato condotto in un altro Stato.
 Art. 13
 Nonostante il disposto del precedente articolo, l’autorità giudiziaria o amministrativa
 dello Stato richiesto non è tenuta ad ordinare il ritorno del minore qualora la persona,
 l’istituzione o l’ente che vi si oppone accerti:
+4
+
+Aspetti civili del rapimento internazionale di minori. Conv.
+
+0.211.230.02
+
 a)
 
 che la persona, l’istituzione o l’ente che aveva cura del minore non esercitava
@@ -285,12 +282,6 @@ Art. 16
 Le autorità giudiziarie o amministrative dello Stato contraente in cui il minore è stato
 trasferito o trattenuto, dopo essere state informate del suo trasferimento illecito o del
 suo mancato ritorno a norma dell’articolo 3, non possono statuire nel merito del diritto
-5
-
-0.211.230.02
-
-Diritto delle persone, di famiglia e successorio. Diritti reali
-
 di custodia finché non sia accertato l’inadempimento delle condizioni della presente
 Convenzione per la restituzione del minore, ovvero finché non sia trascorso un
 periodo ragionevole senza che sia stata presentata un’istanza in applicazione della
@@ -298,6 +289,12 @@ Convenzione.
 Art. 17
 Il mero fatto che una decisione riguardante la custodia sia stata presa o possa essere
 delibata nello Stato richiesto non giustifica il rifiuto di restituire il minore secondo
+5
+
+0.211.230.02
+
+Diritto delle persone, di famiglia e successorio. Diritti reali
+
 quanto previsto dalla presente Convenzione, ma le autorità giudiziarie o amministrative dello Stato richiesto possono prendere in considerazione i motivi di questa
 decisione che ricadessero nell’ambito dell’applicazione della Convenzione.
 Art. 18
@@ -325,18 +322,19 @@ Le Autorità centrali, direttamente o con l’ausilio di intermediari, possono a
 favorire un procedimento legale al fine di disciplinare o proteggere il diritto di visita e
 le condizioni cui l’esercizio di tale diritto fosse soggetto.
 
-6
-
-Aspetti civili del rapimento internazionale di minori. Conv.
-
-0.211.230.02
-
 Capo V
 Disposizioni generali
 Art. 22
 Per garantire il pagamento di spese e ripetibili nell’ambito dei procedimenti giudiziari
 o amministrativi considerati dalla Convenzione non si può imporre alcuna cauzione
 né alcun deposito, indipendentemente dalla loro denominazione.
+
+6
+
+Aspetti civili del rapimento internazionale di minori. Conv.
+
+0.211.230.02
+
 Art. 23
 Nell’ambito della Convenzione non è richiesta alcuna legalizzazione o formalità
 simile.
@@ -365,18 +363,19 @@ dichiarare d’essere tenuto al pagamento delle spese di cui al capoverso preced
 dovute alla partecipazione di un avvocato o di un consulente giuridico, ovvero delle
 spese giudiziarie, solamente in quanto dette spese possano essere coperte dal suo
 sistema di patrocinio giudiziario e giuridico.
-7
-
-0.211.230.02
-
-Diritto delle persone, di famiglia e successorio. Diritti reali
-
 L’autorità giudiziaria o amministrativa, ordinando il ritorno del minore o statuendo
 sul diritto di visita nell’ambito della Convenzione, può, se del caso, accollare tutte le
 spese necessarie sostenute dall’instante o da altri in suo nome, segnatamente le spese
 di viaggio, di rappresentanza giudiziaria dell’attore e di ritorno del minore, come pure
 tutte le spese e gli esbordi sostenuti per localizzare il minore, alla persona che ha
 trasferito o trattenuto il minore, o che ha impedito l’esercizio del diritto di visita.
+
+7
+
+0.211.230.02
+
+Diritto delle persone, di famiglia e successorio. Diritti reali
+
 Art. 27
 Qualora l’inadempimento delle condizioni poste dalla Convenzione, ovvero l’infondatezza dell’istanza risultino manifesti, l’Autorità centrale non tenuta ad accettare
 l’istanza. In tal caso, essa informa immediatamente l’instante delle proprie ragioni o,
@@ -398,9 +397,6 @@ sono ricevibili innanzi ai tribunali o alle autorità amministrative degli Stati
 Art. 31
 Nel caso di uno Stato dotato, in materia di custodia di minori, di due o più ordinamenti
 giuridici applicabili in unità territoriali diverse:
-
-8
-
 a)
 
 qualsiasi riferimento alla dimora abituale in questo Stato concerne la dimora
@@ -411,10 +407,6 @@ b)
 qualsiasi riferimento alla legge dello Stato della dimora abituale concerne la
 legge dell’unità territoriale in cui il minore ha la dimora abituale.
 
-Aspetti civili del rapimento internazionale di minori. Conv.
-
-0.211.230.02
-
 Art. 32
 Nel caso di uno Stato dotato, in materia di custodia di minori, di due o più ordinamenti
 giuridici applicabili a diverse categorie di persone, qualsiasi riferimento alla legge di
@@ -423,6 +415,13 @@ Art. 33
 Uno Stato in cui diverse unità territoriali hanno norme giuridiche proprie in materia di
 custodia di minori non è tenuto ad applicare la Convenzione qualora non lo fosse uno
 Stato a ordinamento giuridico unitario.
+
+8
+
+Aspetti civili del rapimento internazionale di minori. Conv.
+
+0.211.230.02
+
 Art. 34
 La presente Convenzione, nel suo campo di applicazione per materia, prevale sulla
 Convenzione del 5 ottobre 19613 riguardante la competenza delle autorità e la legge
@@ -447,17 +446,6 @@ Disposizioni finali
 Art. 37
 La Convenzione è aperta alla firma degli Stati membri della Conferenza dell’Aja di
 diritto internazionale privato al momento della sua Quattordicesima sessione.
-
-3
-
-RS 0.211.231.01
-
-9
-
-0.211.230.02
-
-Diritto delle persone, di famiglia e successorio. Diritti reali
-
 Essa sarà ratificata, accettata o approvata e gli strumenti di ratificazione, accettazione
 o approvazione depositati presso il Ministero degli Affari Esteri del Regno dei Paesi
 Bassi.
@@ -469,6 +457,16 @@ La Convenzione entra in vigore, per lo Stato aderente, il primo giorno del terzo
 civile dopo il deposito del suo strumento di adesione.
 L’adesione ha effetto soltanto nei rapporti fra lo Stato aderente e gli Stati contraenti
 che hanno dichiarato di accettarla. Tale dichiarazione deve essere fatta anche da ogni
+3
+
+RS 0.211.231.01
+
+9
+
+0.211.230.02
+
+Diritto delle persone, di famiglia e successorio. Diritti reali
+
 Stato membro che ratifichi, accetti o approvi la Convenzione dopo l’adesione. Questa
 dichiarazione è depositata presso il Ministero degli Affari Esteri del Regno dei Paesi
 Bassi, che, per via diplomatica, ne invia copia certificata conforme ad ogni Stato
@@ -493,12 +491,6 @@ applica.
 Art. 41
 Qualora uno Stato contraente abbia un sistema di governo per cui i poteri esecutivo,
 giudiziario e legislativo sono divisi fra Autorità centrali e altre esecutivo, giudiziario e
-10
-
-Aspetti civili del rapimento internazionale di minori. Conv.
-
-0.211.230.02
-
 legislativo sono divisi fra Autorità centrali e altre sue autorità, la firma, ratificazione,
 accettazione o approvazione della Convenzione, ovvero l’adesione a quest’ultima, o
 una dichiarazione fatta in virtù dell’articolo 40, non implica conseguenze circa la
@@ -510,6 +502,13 @@ articoli 39 o 40, avvalersi sia di una, sia di entrambe le riserve previste negl
 e 26 capoverso 3. Non sono ammesse altre riserve.
 Ogni Stato può, in qualunque momento, ritirare una riserva; il ritiro è notificato al
 Ministero degli Affari Esteri del Reno dei Paesi Bassi.
+
+10
+
+Aspetti civili del rapimento internazionale di minori. Conv.
+
+0.211.230.02
+
 L’effetto della riserva cessa il primo giorno del terzo mese civile dopo la notificazione
 di cui al capoverso precedente.
 Art. 43
@@ -536,13 +535,6 @@ Ministero degli Affari Esteri del Regno dei Paesi Bassi. Può limitarsi ad alcun
 territori o unità territoriali cui si applica la Convenzione. La denunzia ha effetto
 soltanto nei confronti dello Stato che l’ha notificata. La Convenzione permane in
 vigore per gli altri Stati contraenti.
-
-11
-
-0.211.230.02
-
-Diritto delle persone, di famiglia e successorio. Diritti reali
-
 Art. 45
 Il Ministero degli Affari Esteri del Regno dei Paesi Bassi notifica agli Stati Membri
 della Conferenza, nonché agli Stati che hanno aderito conformemente al disposto
@@ -577,6 +569,12 @@ previsto nell’articolo 42;
 
 le denunzie indicate nell’articolo 44.
 
+11
+
+0.211.230.02
+
+Diritto delle persone, di famiglia e successorio. Diritti reali
+
 In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
 Fatto all’Aja, il 25 ottobre 1980, in francese e inglese, entrambi i testi facendo
 egualmente fede, in unico esemplare che sarà depositato negli archivi del Governo del
@@ -592,6 +590,7 @@ Aspetti civili del rapimento internazionale di minori. Conv.
 
 0.211.230.02
 Appendice
+Formulario modello
 
 Richiesta in vista del ritorno
 Convenzione dell’Aia del 25 ottobre 1980 sugli aspetti civili del rapimento internazionale di minori
@@ -771,7 +770,7 @@ dell’Aja: www.hcch.net/index_fr.php?act=conventions.authorities&cid=24
 
 Aspetti civili del rapimento internazionale di minori. Conv.
 
-Campo d’applicazione il 10 aprile 20146
+Campo d’applicazione il 30 marzo 20156
 Stati partecipanti
 
 Ratifica
@@ -801,6 +800,7 @@ Hong Kong*
 Macao*
 Ciproa
 Colombiaa
+Corea del Suda
 Costa Ricaa
 Croazia
 Danimarca*
@@ -816,7 +816,6 @@ Germania*
 Giappone*
 Grecia*
 Guatemala* a
-Honduras* a
 
 4 maggio
 6 aprile
@@ -885,6 +884,7 @@ Honduras* a
 26 novembre
 4 novembre
 13 dicembre
+13 dicembre
 9 novembre
 23 aprile
 17 aprile
@@ -900,12 +900,12 @@ Honduras* a
 24 gennaio
 19 marzo
 6 febbraio
-20 dicembre
 
 1997
 1999
 1994 A
 1995 A
+2012 A
 1998 A
 1993 S
 1991
@@ -921,7 +921,6 @@ Honduras* a
 2014
 1993
 2002 A
-1993 A
 
 1° settembre 1997
 20 dicembre 1999
@@ -929,6 +928,8 @@ Honduras* a
 1997
 1° maggio
 1997
+1° giugno
+2015
 1° febbraio 2001
 1° dicembre 1991
 1° luglio
@@ -949,8 +950,6 @@ Honduras* a
 1° giugno
 1993
 1° novembre 2003
-1° ottobre
-1994
 
 6
 
@@ -958,9 +957,9 @@ Honduras* a
 
 Entrata in vigore7
 
-RU 2004 3881, 2006 3259, 2008 1643, 2009 5376, 2012 97 e 2014 961.
+RU 2004 3881, 2006 3259, 2008 1643, 2009 5375, 2012 97, 2014 961 e 2015 1073.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 Data dell’entrata in vigore tra la Svizzera e questo Paese.
 
 17
@@ -976,6 +975,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Guineaa
+Honduras* a
 Irlanda
 Islanda* a
 Israele*
@@ -1005,6 +1006,7 @@ Paesi Bassi-Parte caraibica
 (Bonaire, Sant'Eustachio e
 Saba)
 Romaniaa
+Russia* a
 Saint Kitts e Nevis* a
 San Marino* a
 Seicellea
@@ -1017,10 +1019,9 @@ Sri Lanka* a
 Stati Uniti*
 Sudafrica* a
 Svezia*
-Svizzera
-Thailandia* a
-Trinidad e Tobagoa
 
+7 novembre
+20 dicembre
 16 luglio
 14 agosto
 4 settembre
@@ -1047,6 +1048,8 @@ Trinidad e Tobagoa
 29 settembre
 20 maggio
 
+2011 A
+1993 A
 1991
 1996 A
 1991
@@ -1073,6 +1076,10 @@ Trinidad e Tobagoa
 1983
 1986
 
+1° giugno
+2015
+1° ottobre
+1994
 1° ottobre
 1991
 1° maggio
@@ -1115,6 +1122,7 @@ Trinidad e Tobagoa
 
 18 novembre
 20 novembre
+28 luglio
 31 maggio
 14 dicembre
 27 maggio
@@ -1127,12 +1135,10 @@ Trinidad e Tobagoa
 29 aprile
 8 luglio
 22 marzo
-11 ottobre
-14 agosto
-7 giugno
 
 2010
 1992 A
+2011 A
 1994 A
 2006 A
 2008 A
@@ -1145,13 +1151,12 @@ Trinidad e Tobagoa
 1988
 1997 A
 1989
-1983
-2002 A
-2000 A
 
 1° gennaio 2011
 1° ottobre
 1994
+1° giugno
+2015
 1° maggio
 1997
 1° aprile
@@ -1170,9 +1175,6 @@ Trinidad e Tobagoa
 1998
 1° giugno
 1989
-1° gennaio 1984
-1° novembre 2003
-1° gennaio 2012
 
 18
 
@@ -1189,6 +1191,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Svizzera
+Thailandia* a
+Trinidad e Tobagoa
 Turchia*
 Turkmenistana
 Ucrainaa
@@ -1198,6 +1203,9 @@ Uzbekistan* a
 Venezuela*
 Zimbabwe* a
 
+11 ottobre
+14 agosto
+7 giugno
 31 maggio
 29 dicembre
 2 giugno
@@ -1207,12 +1215,11 @@ Zimbabwe* a
 16 ottobre
 4 aprile
 
-*
-
-a
-
 Entrata in vigore7
 
+1983
+2002 A
+2000 A
 2000
 1997 A
 2006 A
@@ -1222,33 +1229,28 @@ Entrata in vigore7
 1996
 1995 A
 
+1° gennaio 1984
+1° novembre 2003
+1° gennaio 2012
 1° agosto
-1° febbraio
-1° gennaio
-1° settembre
-1° febbraio
-1° febbraio
-1° gennaio
-1° maggio
-
 2000
-2001
-2012
-1992
-2001
-2001
-1997
+1° febbraio 2001
+1° gennaio 2012
+1° settembre 1992
+1° febbraio 2001
+1° febbraio 2001
+1° gennaio 1997
+1° maggio
 1997
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
-dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-In virtù dell’art. 38, l’adesione ha effetto soltanto nei rapporti fra lo Stato aderente e gli
-Stati contraenti che hanno dichiarato di accettarla.Una tavola riassuntiva delle date di
-entrata in vigore della Convenzione nelle relazioni tra i singoli Stati partecipanti può essere
-consultata nel sito internet della Conferenza dell’Aja
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet della Conferenza dell’Aja:
+http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a In virtù dell’art. 38, l’adesione ha effetto soltanto nei rapporti fra lo Stato aderente e
+gli Stati contraenti che hanno dichiarato di accettarla.Una tavola riassuntiva delle date
+di entrata in vigore della Convenzione nelle relazioni tra i singoli Stati partecipanti
+può essere consultata nel sito internet della Conferenza dell’Aja:
 http://hcch.e-vision.nl/index_fr.php?act=conventions.publications&dtid=36&cid=24
 
 19
