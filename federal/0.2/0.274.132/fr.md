@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Convention du 18 mars 1970 sur l'obtention des preuves à l'étranger en matière civile ou commerciale"
 lang: "fr"
-version: "2014-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20140220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20140220-fr-pdf-a.pdf"
+version: "2015-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20150330/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20150330-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,13 +20,13 @@ Conclue à La Haye le 18 mars 1970
 Approuvée par l’Assemblée fédérale le 9 juin 19941
 Instrument de ratification déposé par la Suisse le 2 novembre 1994
 Entrée en vigueur pour la Suisse le 1er janvier 1995
-(Etat le 20 février 2014)
+(Etat le 30 mars 2015)
 
 Les Etats signataires de la présente Convention,
-Désirant faciliter la transmission et l’exécution des commissions rogatoires et promouvoir le rapprochement des diverses méthodes qu’ils utilisent à ces fins,
-Soucieux d’accroître l’efficacité de la coopération judiciaire mutuelle en matière
+désirant faciliter la transmission et l’exécution des commissions rogatoires et promouvoir le rapprochement des diverses méthodes qu’ils utilisent à ces fins,
+soucieux d’accroître l’efficacité de la coopération judiciaire mutuelle en matière
 civile ou commerciale,
-Ont résolu de conclure une Convention à ces effets et sont convenus des dispositions
+ont résolu de conclure une Convention à ces effets et sont convenus des dispositions
 suivantes:
 
 Chapitre I
@@ -45,6 +45,7 @@ Art. 2
 Chaque Etat contractant désigne une Autorité centrale qui assume la charge de recevoir les commissions rogatoires émanant d’une autorité judiciaire d’un autre Etat
 contractant et de les transmettre à l’autorité compétente aux fins d’exécution.
 L’Autorité centrale est organisée selon les modalités prévues par l’Etat requis.
+
 RO 1994 2824, 1995 1085 ; FF 1993 III 1185
 1
 Art. 2 al. 1 de l’ AF du 9 juin 1994 (RO 1994 2807)
@@ -269,8 +270,8 @@ Lorsque l’autorité compétente fait droit à la requête, elle applique les m
 contrainte appropriés et prévus par sa loi interne.
 Art. 19
 L’autorité compétente, en donnant l’autorisation prévue aux art. 15, 16 et 17 ou dans
-l’ordonnance prévue à l’art. 18, peut déterminer les conditions qu’elle juge convenables, relatives notamment aux heure, date et lieu de l’acte d’instruction. Elle peut de
-même demander que ces heure, date et lieu lui soient notifiés au préalable et en
+l’ordonnance prévue à l’art. 18, peut déterminer les conditions qu’elle juge convenables, relatives notamment aux heure, date et lieu de l’acte d’instruction. Elle peut
+de même demander que ces heure, date et lieu lui soient notifiés au préalable et en
 temps utile; en ce cas, un représentant de ladite autorité peut être présent à l’acte
 d’instruction.
 Art. 20
@@ -554,7 +555,7 @@ de La Haye de droit international privé.
 
 Procédure civile et entraide judiciaire
 
-Champ d’application le 20 février 20145
+Champ d’application le 30 mars 20155
 Etats parties
 
 Ratification
@@ -566,15 +567,18 @@ Afrique du Sud* a
 Albanie* a
 Allemagne*
 Argentine* a
+Arménie* a
 Australie* a
 Barbade a
 Bélarus* a
 Bosnie et Herzégovine a
+Brésil* a
 Bulgarie* a
 Chine* a
 Hong Kong* b
 Macao* c
 Chypre* a
+Colombiea
 Croatie* a
 Corée (Sud)* a
 Danemark*
@@ -597,23 +601,22 @@ Lettonie* a
 Liechtenstein* a
 Lituanie* a
 Luxembourg*
-Malte* a d
-Maroca
-Mexique* a
-Monaco* a
 
 8 juillet
 16 juillet
 27 avril
 8 mai
+27 juin
 23 octobre
 5 mars
 7 août
 16 juin
+9 avril
 23 novembre
 8 décembre
 16 juin
 16 décembre
+13 janvier
 13 janvier
 1er octobre
 14 décembre
@@ -637,10 +640,6 @@ Monaco* a
 12 novembre
 2 août
 26 juillet
-24 février
-24 mars
-27 juillet
-17 janvier
 
 5
 
@@ -652,15 +651,18 @@ Entrée en vigueur
 2010 A
 1979
 1987 A
+2012 A
 1992 A
 1981 A
 2001 A
 2008 A
+2014 A
 1999 A
 1997 A
 1997
 1999
 1983 A
+2012 A
 2009 A
 2009 A
 1972
@@ -683,24 +685,23 @@ Entrée en vigueur
 2008 A
 2000 A
 1977
-2011 A
-2011 A
-1989 A
-1986 A
 
 11 juillet
 22 novembre
 26 juin
 13 janvier
+19 mai
 13 janvier
 13 janvier
 12 mars
 23 novembre
+19 mai
 12 mars
 12 mars
 1er juillet
 20 décembre
 13 janvier
+19 mai
 22 novembre
 22 novembre
 7 octobre
@@ -728,15 +729,18 @@ Entrée en vigueur
 2011
 1979
 1995
+2015
 1995
 1995
 2002
 2009
+2015
 2002
 2002
 1997
 1999
 1995
+2015
 2011
 2011
 1972
@@ -760,16 +764,9 @@ Entrée en vigueur
 2002
 1977
 
-22 novembre
-13 janvier
-13 janvier
-
-2011
-1995
-1995
-
-RO 2005 1139 4989, 2012 101 et 2014 583. Une version du champ d’application mise à
-jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+RO 2005 1139 4989, 2012 101, 2014 583, 2015 1075.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 Obtention des preuves à l’étranger en matière civile ou commerciale. Conv.
 
@@ -782,6 +779,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Malte* a d
+Maroca
+Mexique* a
+Monaco* a
+Monténégro* a
 Norvège*
 Pays-Bas*
 Aruba*
@@ -813,6 +817,11 @@ Turquie*
 Ukraine* a
 Venezuela* a
 
+24 février
+24 mars
+27 juillet
+17 janvier
+16 janvier
 3 août
 8 avril
 28 mai
@@ -828,6 +837,11 @@ Venezuela* a
 16 avril
 16 septembre
 
+2011 A
+2011 A
+1989 A
+1986 A
+2012 A
 1972
 1981
 1986
@@ -843,6 +857,10 @@ Venezuela* a
 1980 A
 1980 A
 
+22 novembre
+13 janvier
+13 janvier
+19 mai
 7 octobre
 7 juin
 27 juillet
@@ -858,6 +876,10 @@ Venezuela* a
 15 juin
 15 novembre
 
+2011
+1995
+1995
+2015
 1972
 1981
 1986
@@ -933,33 +955,21 @@ Venezuela* a
 2002
 1998
 
-*
-
-a
-b
-
-Entrée en vigueur
-
-Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées
-au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site
-Internet de la Conférence de la Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à
-la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
-L’adhésion est soumise à une procédure d’acceptation. La date d’entrée en vigueur est
-celle entre la Suisse et cet Etat partie ou ce territoire.
-Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une
-déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration sino-britannique due 19 déc. 1984,
-les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République
-populaire de Chine demeurent applicables à la RAS.
+* Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de
+la Conférence de la Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a L’adhésion est soumise à une procédure d’acceptation. La date d’entrée en vigueur est celle
+entre la Suisse et cet Etat partie ou ce territoire.
 
 13
 
 0.274.132
 
 Etats parties
+
+b
 
 c
 
@@ -974,14 +984,18 @@ succession (S)
 
 Entrée en vigueur
 
+Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une
+déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration sino-britannique due 19 déc. 1984,
+les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République populaire de Chine demeurent applicables à la RAS.
 Suite à une déclaration de la République populaire de Chine du 16 déc. 1999,
 la convention est applicable à la Région administrative spéciale de Macao à partir du
 20 déc. 1999.
 Le 1er août 2012 Malte a déclaré que son adhésion à la Convention ne sera effective
 qu’après l’accomplissement des procédures relatives à ladite adhésion au sein de l’UE et,
 en particulier, l’adoption d’une décision du Conseil autorisant Malte à adhérer à la
-Convention. Lorsque cette décision aura été adoptée, Malte notifiera au dépositaire la date
-à laquelle ladite Convention s’appliquera à Malte.
+Convention. Lorsque cette décision aura été adoptée, Malte notifiera au dépositaire la date à
+laquelle ladite Convention s’appliquera à Malte.
 
 Réserves et déclarations
 Suisse
@@ -1005,11 +1019,6 @@ de l’autorité requise, c’est-à-dire en langue allemande, française ou ita
 accompagnées d’une traduction dans l’une de ces langues, en fonction de la région
 de Suisse dans laquelle elles doivent être exécutées. Les pièces constatant l’exécution seront libellées dans la langue officielle de l’autorité requise (cf. Liste des
 autorités suisses ci-après).
-4. Ad art. 8
-Conformément à l’art. 35, al. 2, la Suisse déclare, s’agissant de l’art. 8, que les
-magistrats de l’autorité requérante d’un autre Etat contractant peuvent assister à
-l’exécution d’une commission rogatoire s’ils ont obtenu l’autorisation préalable de
-l’autorité d’exécution.
 
 14
 
@@ -1017,6 +1026,11 @@ Obtention des preuves à l’étranger en matière civile ou commerciale. Conv.
 
 0.274.132
 
+4. Ad art. 8
+Conformément à l’art. 35, al. 2, la Suisse déclare, s’agissant de l’art. 8, que les
+magistrats de l’autorité requérante d’un autre Etat contractant peuvent assister à
+l’exécution d’une commission rogatoire s’ils ont obtenu l’autorisation préalable de
+l’autorité d’exécution.
 5. Ad art. 15, 16 et 17
 Conformément à l’art. 35, la Suisse déclare que l’obtention des preuves selon les
 art. 15, 16 et 17 est subordonnée à une autorisation préalable du Département fédéral

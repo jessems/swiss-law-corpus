@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Übereinkommen vom 18. März 1970 über die Beweisaufnahme im Ausland in Zivil- oder Handelssachen"
 lang: "de"
-version: "2014-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20140220/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20140220-de-pdf-a.pdf"
+version: "2015-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20150330/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20150330-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. Juni 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 2. November 1994
 Inkrafttreten für die Schweiz am 1. Januar 1995
 
-(Stand am 20. Februar 2014)
+(Stand am 30. März 2015)
 
 Die Unterzeichnerstaaten dieses Übereinkommens
 in dem Wunsch, die Übermittlung und Erledigung von Rechtshilfeersuchen zu
@@ -572,7 +572,7 @@ diplomatischem Weg eine beglaubigte Abschrift übermittelt wird.
 
 Beweisaufnahme im Ausland in Zivil- oder Handelssachen. Übereink.
 
-Geltungsbereich am 20. Februar 20146
+Geltungsbereich am 30. März 20156
 Vertragsstaaten
 
 Ratifikation
@@ -583,10 +583,12 @@ Inkrafttreten
 
 Albanien* a
 Argentinien* a
+Armenien* a
 Australien* a
 Barbadosa
 Belarus* a
 Bosnien und Herzegowinaa
+Brasilien* a
 Bulgarien* a
 China* a
 Hongkong* b
@@ -601,6 +603,7 @@ Indien* a
 Island* a
 Israel*
 Italien*
+Kolumbiena
 Korea (Süd-)* a
 Kroatien* a
 Kuwaita
@@ -612,18 +615,14 @@ Malta* a d
 Marokkoa
 Mexiko* a
 Monaco* a
-Niederlande*
-Aruba*
-Norwegen*
-Polen* a
-Portugal*
-Rumänien* a
-Russlanda
+Montenegro* a
 
 16. Juli
 2010 B
 8. Mai
 1987 B
+27. Juni
+2012 B
 23. Oktober
 1992 B
 5. März
@@ -632,6 +631,8 @@ Russlanda
 2001 B
 16. Juni
 2008 B
+9. April
+2014 B
 23. November 1999 B
 8. Dezember 1997 B
 16. Juni
@@ -656,6 +657,8 @@ Russlanda
 1979
 22. Juni
 1982
+13. Januar
+2012 B
 14. Dezember 2009 B
 1. Oktober
 2009 B
@@ -676,24 +679,14 @@ Russlanda
 1989 B
 17. Januar
 1986 B
-8. April
-1981
-28. Mai
-1986
-3. August
-1972
-13. Februar
-1996 B
-12. März
-1975
-21. August
-2003 B
-1. Mai
-2001 B
+16. Januar
+2012 B
 
 22. November 2011
 13. Januar
 1995
+19. Mai
+2015
 13. Januar
 1995
 13. Januar
@@ -701,6 +694,8 @@ Russlanda
 12. März
 2002
 23. November 2009
+19. Mai
+2015
 12. März
 2002
 12. März
@@ -725,6 +720,8 @@ Russlanda
 17. September 1979
 21. August
 1982
+19. Mai
+2015
 22. November 2011
 22. November 2011
 11. November 2005
@@ -742,21 +739,12 @@ Russlanda
 1995
 13. Januar
 1995
-7. Juni
-1981
-27. Juli
-1986
-7. Oktober
-1972
-11. Juli
-1998
-11. Mai
-1975
-11. November 2005
-12. März
-2002
+19. Mai
+2015
 
-AS 2005 1139 4989, 2012 101 und 2014 583. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2005 1139 4989, 2012 101, 2014 583 und 2015 1075.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -772,6 +760,13 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Niederlande*
+Aruba*
+Norwegen*
+Polen* a
+Portugal*
+Rumänien* a
+Russlanda
 Schweden*
 Schweiz*
 Serbien* a
@@ -803,6 +798,20 @@ Insel Man*
 Jersey*
 Kaimaninseln*
 
+8. April
+1981
+28. Mai
+1986
+3. August
+1972
+13. Februar
+1996 B
+12. März
+1975
+21. August
+2003 B
+1. Mai
+2001 B
 2. Mai
 1975
 2. November 1994
@@ -845,6 +854,19 @@ Kaimaninseln*
 3. Juli
 1986 B
 
+7. Juni
+1981
+27. Juli
+1986
+7. Oktober
+1972
+11. Juli
+1998
+11. Mai
+1975
+11. November 2005
+12. März
+2002
 1. Juli
 1975
 1. Januar
@@ -922,14 +944,6 @@ Zypern* a
 
 13. Januar
 
-*
-
-a
-b
-
-c
-d
-
 Inkrafttreten
 
 1983 B
@@ -938,26 +952,24 @@ Inkrafttreten
 
 1995
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Haager Konferenz: http://www.hcch.net/index_de.php eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Der Beitritt unterliegt dem Annahmeverfahren. Das Datum des Inkrafttretens ist jenes
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+der Haager Konferenz: www.hcch.net/index_de.php eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Der Beitritt unterliegt dem Annahmeverfahren. Das Datum des Inkrafttretens ist jenes
 zwischen der Schweiz und diesem Vertragsstaat, bzw. Hoheitsgebiet.
-Bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des
+b Bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des
 Vereinigten Königreiches in Hong Kong anwendbar. Seit dem 1. Juli 1997 bildet Hong
 Kong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
-chinesisch-britischen Erklärung vom 19. Dez. 1984 bleiben diejenigen Abkommen,
-welche vor der Rückgabe an die Volksrepublik China in Hong Kong anwendbar waren,
-auch in der SAR anwendbar.
-Auf Grund einer Erklärung der Volksrepublik China vom 16. Dez. 1999 ist das Übereink.
+chinesisch-britischen Erklärung vom 19. Dez. 1984 bleiben diejenigen Abkommen, welche
+vor der Rückgabe an die Volksrepublik China in Hong Kong anwendbar waren, auch in der
+SAR anwendbar.
+c Auf Grund einer Erklärung der Volksrepublik China vom 16. Dez. 1999 ist das Übereink.
 seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
-Am 1. August 2012 hat Malta erklärt, dass sein Beitritt zum Übereinkommen erst nach
-Abschluss der Verfahren innerhalb der EU betreffend den Beitritt zum erwähnten Übereinkommen erfolgen könne, insbesondere erst nachdem ein Beschluss des Rats vorliege,
-welcher Malta ermächtige, dem Übereinkommen beizutreten. Sobald dieser Beschluss
-gefasst sei, werde Malta dem Depositar das Datum mitteilen, ab welchem das erwähnte
-Übereinkommen für Malta anwendbar wird.
+d Am 1. August 2012 hat Malta erklärt, dass sein Beitritt zum Übereinkommen erst nach
+Abschluss der Verfahren innerhalb der EU betreffend den Beitritt zum erwähnten Übereinkommen erfolgen könne, insbesondere erst nachdem ein Beschluss des Rats vorliege, welcher Malta ermächtige, dem Übereinkommen beizutreten. Sobald dieser Beschluss gefasst
+sei, werde Malta dem Depositar das Datum mitteilen, ab welchem das erwähnte Übereinkommen für Malta anwendbar wird.
 
 Vorbehalte und Erklärungen
 Schweiz
@@ -1009,7 +1021,8 @@ Verfügungsgewalt befinden oder befunden haben; oder
 
 c)
 
-von einer Person verlangt wird, sie solle auch andere als die im Rechtshilfebegehren spezifizierten Urkunden vorlegen, die sich vermutlich in ihrem Besitz, ihrem Gewahrsam oder ihrer Verfügungsgewalt befinden; oder
+von einer Person verlangt wird, sie solle auch andere als die im Rechtshilfebegehren spezifizierten Urkunden vorlegen, die sich vermutlich in ihrem
+Besitz, ihrem Gewahrsam oder ihrer Verfügungsgewalt befinden; oder
 
 d)
 
