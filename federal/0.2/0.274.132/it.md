@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Convenzione del 18 marzo 1970 sull'assunzione all'estero delle prove in materia civile o commerciale"
 lang: "it"
-version: "2014-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20140220/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20140220-it-pdf-a.pdf"
+version: "2015-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20150330/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20150330-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,11 +21,11 @@ Approvata dall’Assemblea federale il 9 giugno 19942
 Istrumento di ratificazione depositato dalla Svizzera il 2 novembre 1994
 Entrata in vigore per la Svizzera il 1° gennaio 1995
 
-(Stato 20 febbraio 2014)
+(Stato 30 marzo 2015)
 
 Gli Stati firmatari della presente Convenzione,
 desiderando facilitare la trasmissione e l’esecuzione delle Commissioni rogatorie
-nonché promuovere l’armonizzazione dei diversi metodi che utilizzano a tali fini,
+nonché promuovere l’armonizzazione dei diversi metodi che utilizzano a tali fini;
 desiderando migliorare l’efficacia della cooperazione giudiziaria reciproca in materia
 civile o commerciale,
 hanno deciso di stipulare a tal fine una Convenzione ed hanno convenuto le seguenti
@@ -48,17 +48,17 @@ Ogni Stato contraente nomina una Autorità centrale che si assume l’incarico d
 di trasmetterle all’autorità competente ai fini dell’esecuzione. L’Autorità centrale è
 organizzata a seconda delle modalità previste dallo Stato richiesto.
 RU 1994 2824, 1995 1085; FF 1993 III 1005
+Dal testo originale francese.
+Art. 2 cpv. 1 del DF del 9 giu. 1994 (RU 1994 2807).
+
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
 2
-Art. 2 cpv. 1 del DF del 9 giu. 1994 (RU 1994 2807)
 
 1
 
 0.274.132
 
-Procedura civile ed assistenza giudiziaria
+Procedura civile e assistenza giudiziaria
 
 Le rogatorie vengono trasmesse all’Autorità centrale dello Stato richiesto senza l’intervento di un’altra autorità di tale Stato.
 Art. 3
@@ -162,7 +162,7 @@ richiesto o di una domanda formulata a tal fine da una parte interessata.
 
 0.274.132
 
-Procedura civile ed assistenza giudiziaria
+Procedura civile e assistenza giudiziaria
 
 Art. 11
 La rogatoria non viene eseguita se la persona interessata rifiuta di deporre in quanto
@@ -267,7 +267,7 @@ possono essere compiuti senza sua previa autorizzazione.
 
 0.274.132
 
-Procedura civile ed assistenza giudiziaria
+Procedura civile e assistenza giudiziaria
 
 Art. 18
 Ogni Stato contraente può dichiarare che un agente diplomatico o consolare o un
@@ -367,7 +367,7 @@ di eseguire gli atti ai quali essa si applica in condizioni meno restrittive;
 0.274.132
 c)
 
-Procedura civile ed assistenza giudiziaria
+Procedura civile e assistenza giudiziaria
 
 di permettere metodi a termini della propria legge o consuetudine interna, per
 ottenere le prove, diversi da quelli previsti dalla presente Convenzione.
@@ -482,7 +482,7 @@ strumento di ratifica previsto dal comma 2 dell’articolo 37.
 
 0.274.132
 
-Procedura civile ed assistenza giudiziaria
+Procedura civile e assistenza giudiziaria
 
 La Convenzione entrerà in vigore, per ogni Stato firmatario che la ratifichi successivamente, sessanta giorni dopo il deposito del proprio strumento di ratifica.
 Art. 39
@@ -568,9 +568,9 @@ sul diritto internazionale privato.
 
 0.274.132
 
-Procedura civile ed assistenza giudiziaria
+Procedura civile e assistenza giudiziaria
 
-Campo d’applicazione il 20 febbraio 20146
+Campo d’applicazione il 30 marzo 20156
 Stati partecipanti
 
 Ratifica
@@ -580,16 +580,19 @@ successione (S)
 
 Albania* a
 Argentina* a
+Armenia* a
 Australia* a
 Barbados a
 Belarus* a
 Bosnia ed Erzegovina
+Brasile* a
 Bulgaria* a
 Ceca, Repubblica*
 Cina* a
 Hong Kong* b
 Macao* c
 Cipro* a
+Colombiaa
 Corea del Sud* a
 Croazia* a
 Danimarca*
@@ -607,25 +610,21 @@ Lettonia* a
 Liechtenstein* a
 Lituania* a
 Lussemburgo*
-Malta* a d
-Maroccoa
-Messico* a
-Monaco* a
-Norvegia*
-Paesi Bassi*
-Aruba*
 
 16 luglio
 8 maggio
+27 giugno
 23 ottobre
 5 marzo
 7 agosto
 16 giugno
+9 aprile
 23 novembre
 28 gennaio
 8 dicembre
 16 giugno
 16 dicembre
+13 gennaio
 13 gennaio
 14 dicembre
 1° ottobre
@@ -644,13 +643,6 @@ Aruba*
 12 novembre
 2 agosto
 26 luglio
-24 febbraio
-24 marzo
-27 luglio
-17 gennaio
-3 agosto
-8 aprile
-28 maggio
 
 6
 
@@ -660,16 +652,19 @@ Entrata in vigore
 
 2010 A
 1987 A
+2012 A
 1992 A
 1981 A
 2001 A
 2008 A
+2014 A
 1999 A
 1993 S
 1997 A
 1997
 1999
 1983 A
+2012 A
 2009 A
 2009 A
 1972
@@ -687,26 +682,22 @@ Entrata in vigore
 2008 A
 2000 A
 1977
-2011 A
-2011 A
-1989 A
-1986 A
-1972
-1981
-1986
 
 22 novembre
 13 gennaio
+19 maggio
 13 gennaio
 13 gennaio
 12 marzo
 23 novembre
+19 maggio
 12 marzo
 1° gennaio
 12 marzo
 1° luglio
 20 dicembre
 13 gennaio
+19 maggio
 22 novembre
 22 novembre
 7 ottobre
@@ -727,16 +718,19 @@ Entrata in vigore
 
 2011
 1995
+2015
 1995
 1995
 2002
 2009
+2015
 2002
 1993
 2002
 1997
 1999
 1995
+2015
 2011
 2011
 1972
@@ -755,21 +749,7 @@ Entrata in vigore
 2002
 1977
 
-22 novembre
-13 gennaio
-13 gennaio
-7 ottobre
-7 giugno
-27 luglio
-
-2011
-1995
-1995
-1972
-1981
-1986
-
-RU 2005 1139 4989, 2012 101 e 2014 583.
+RU 2005 1139 4989, 2012 101, 2014 583 e 2015 1075.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -786,6 +766,14 @@ successione (S)
 
 Entrata in vigore
 
+Malta* a
+Maroccoa
+Messico* a
+Monaco* a
+Montenegro* a
+Norvegia*
+Paesi Bassi*
+Aruba*
 Polonia* a
 Portogallo*
 Regno Unito*
@@ -817,8 +805,15 @@ Svezia*
 Svizzera*
 Turchia*
 Ucraina* a
-Ungheria* a
 
+24 febbraio
+24 marzo
+27 luglio
+17 gennaio
+16 gennaio
+3 agosto
+8 aprile
+28 maggio
 13 febbraio
 12 marzo
 16 luglio
@@ -829,6 +824,14 @@ Ungheria* a
 16 aprile
 16 settembre
 
+2011 A
+2011 A
+1989 A
+1986 A
+2012 A
+1972
+1981
+1986
 1996 A
 1975
 1976
@@ -839,6 +842,14 @@ Ungheria* a
 1980 A
 1980 A
 
+22 novembre
+22 novembre
+13 gennaio
+13 gennaio
+19 maggio
+7 ottobre
+7 giugno
+27 luglio
 11 luglio
 11 maggio
 14 settembre
@@ -849,6 +860,14 @@ Ungheria* a
 15 giugno
 15 novembre
 
+2011
+2011
+1995
+1995
+2015
+1972
+1981
+1986
 1998
 1975
 1976
@@ -879,7 +898,6 @@ Ungheria* a
 2 novembre
 13 agosto
 1° febbraio
-13 luglio
 
 1979 A
 1987 A
@@ -901,7 +919,6 @@ Ungheria* a
 1994
 2004
 2001 A
-2004 A
 
 25 gennaio
 7 marzo
@@ -923,7 +940,6 @@ Ungheria* a
 1° gennaio
 12 ottobre
 12 marzo
-11 novembre
 
 1980
 1987
@@ -945,13 +961,12 @@ Ungheria* a
 1995
 2004
 2002
-2005
 
 13
 
 0.274.132
 
-Procedura civile ed assistenza giudiziaria
+Procedura civile e assistenza giudiziaria
 
 Stati partecipanti
 
@@ -960,46 +975,41 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ungheria* a
 Venezuela* a
 
+13 luglio
 1° novembre
-
-*
-
-a
-b
-
-c
-d
 
 Entrata in vigore
 
+2004 A
 1993 A
 
+11 novembre
 11 luglio
 
+2005
 1998
+
+*
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
-dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-L’adesione è sottoposta a una procedura d’accettazione. La data d’entrata in vigore è quella
+dell’Aja: www.hcch.net/index_fr.php oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a L’adesione è sottoposta a una procedura d’accettazione. La data d’entrata in vigore è quella
 tra la Svizzera e questo Stato parte o questo territorio.
-Fino al 30 giu. 1997, la Conv. era applicabile ad Hong Kong in base a une dichiarazione
+b Fino al 30 giu. 1997, la Conv. era applicabile ad Hong Kong in base a une dichiarazione
 d'estensione territoriale della Gran Bretagna. Dal 1° lug. 1997, Hong Kong è diventata una
 Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
 dichiarazione sino-britannica del 19 dic. 1984, gli accordi che erano applicabili ad Hong
 Kong prima della sua retrocessione alle Repubblica Popolare Cinese restano applicabili alla
 RAS.
-In base a una dichiarazione della Repubblica Popolare Cinese del 16 dic. 1999, la Conv. è
+c In base a una dichiarazione della Repubblica Popolare Cinese del 16 dic. 1999, la Conv. è
 applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
-Il 1° ago. 2012 Malta ha dichiarato che la sua adesione alla Conv. sarà effettiva soltanto
-dopo la conclusione delle procedure relative a detta adesione in seno all’UE e,
-in particolare, soltanto dopo che il Consiglio avrà adottato una dec. che autorizzi Malta ad
-aderire alla Conv. Non appena la dec. sarà adottata, Malta notificherà al depositario la data
-a partire dalla quale la Conv. si applicherà a Malta.
+d Il 1° ago. 2012 Malta ha dichiarato che la sua adesione alla Conv. sarà effettiva soltanto
+dopo la conclusione delle procedure relative a detta adesione in seno all’UE e, in particolare, soltanto dopo che il Consiglio avrà adottato una decisione che autorizzi Malta ad aderire alla Convenzione. Non appena la decisione sarà adottata, Malta notificherà al depositario la data a partire dalla quale la Convenzione si applicherà a Malta.
 
 Riserve e dichiarazioni
 Svizzera
@@ -1016,13 +1026,13 @@ giudiziario possono pure essere indirizzate al Dipartimento federale di giustizi
 polizia a Berna che si incarica di trasmetterle alle autorità centrali competenti.
 3. Ad art. 4 commi 2 e 3
 Conformemente agli articoli 33 e 35, la Svizzera dichiara che per quanto concerne
-l’articolo 4 commi 2 e 3 le rogatorie ed i loro allegati devono essere redatti nella lingua dell’autorità richiesta, vale a dire in tedesco, francese o italiano oppure accom14
+l’articolo 4 commi 2 e 3 le rogatorie ed i loro allegati devono essere redatti nella lin14
 
 Assunzione all’estero delle prove in materia civile o commerciale. Conv.
 
 0.274.132
 
-pagnati da una traduzione in una di queste lingue, a seconda della regione della
+gua dell’autorità richiesta, vale a dire in tedesco, francese o italiano oppure accompagnati da una traduzione in una di queste lingue, a seconda della regione della
 Svizzera in cui devono essere eseguite. I documenti che constatano l’esecuzione sono
 redatti nella lingua ufficiale dell’autorità richiesta (cfr. lista delle autorità svizzere più
 sotto).
@@ -1076,4 +1086,4 @@ Dipartimento federale di giustizia e polizia, DFGP, Ufficio federale di giustizi
 
 16
 
-Procedura civile ed assistenza giudiziaria
+Procedura civile e assistenza giudiziaria
