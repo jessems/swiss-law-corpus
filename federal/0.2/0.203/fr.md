@@ -4,8 +4,8 @@ sr: "0.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385"
 title: "Protocole du 25 septembre 1950 relatif à la Commission internationale de l'état civil (avec prot. add.)"
 lang: "fr"
-version: "2013-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20130426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20130426-fr-pdf-a.pdf"
+version: "2015-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20150331/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20150331-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,14 +19,15 @@ de l’état civil
 Conclu à Berne le 25 septembre 1950
 Entré en vigueur pour la Suisse le 1er octobre 1950
 
-(Etat le 26 avril 2013)
+(Etat le 31 mars 2015)
 
 Les Hautes Parties Contractantes,
 Considérant que, par échange de lettres, la Belgique, la France, le Luxembourg, les
 Pays-Bas et la Suisse ont reconnu la Commission Internationale de l’Etat Civil,
-Considérant qu’il convient de préciser les modalités de l’échange de documentation
+considérant qu’il convient de préciser les modalités de l’échange de documentation
 effectué par l’entremise de cette Commission.
-Sont convenues des dispositions suivantes:
+sont convenues des dispositions suivantes:
+
 Art. I
 En vue de la constitution et de la mise à jour de la documentation législative et
 jurisprudentielle relative au droit des personnes et à la nationalité, confiées à la
@@ -45,14 +46,13 @@ Art. IV
 Les Hautes Parties Contractantes feront parvenir aux autorités compétentes de leurs
 pays respectifs les instructions nécessaires pour l’application du présent accord qui
 entrera en vigueur le 1er octobre 1950.
-
 RO 1974 1385
 
 1
 
 0.203
 
-Organisations
+Organisations internationales du droit privé
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Protocole, qui sera déposé aux archives de la Confédération Suisse et dont une copie,
 certifiée conforme, sera remise par la voie diplomatique à chacune des Hautes Parties Contractantes.
@@ -63,9 +63,9 @@ Fait à Berne, le 25 septembre 1950.
 
 0.203
 
-Comission internationale de l'état civil
+Commission internationale de l’état civil. Prot.
 
-Champ d’application le 26 avril 20131
+Champ d’application le 31 mars 20151
 Etats parties
 
 Ratification
@@ -91,73 +91,73 @@ Royaume-Uni
 Suisse
 Turquie
 
-27 septembre
+31 décembre
 25 septembre
-25 mars
+21 juillet
 13 septembre
 25 septembre
 3 septembre
-4 septembre
+24 avril
 25 septembre
 15 septembre
 25 septembre
 9 septembre
-13 septembre
-11 septembre
+10 juillet
+22 août
 25 septembre
 24 septembre
 
-27 octobre
+30 juin
 1er octobre
-24 avril
+21 janvier
 13 octobre
 1er octobre
 3 octobre
-4 octobre
+2 octobre
 1er octobre
 15 octobre
 1er octobre
 9 octobre
-13 octobre
-11 octobre
+10 janvier
+22 février
 1er octobre
 24 décembre
 
 1
 
-1956 A
+2014
 1950 Si
-1999 A
+2014
 1974 A
 1950 Si
 1959 A
-1958 A
+2014
 1950 Si
 2010 A
 1950 Si
 1998 A
-1973 A
-1996 A
+2014
+2014
 1950 Si
 1953 A
 
-1956
+2015
 1950
-1999
+2015
 1974
 1950
 1959
-1958
+2014
 1950
 2010
 1950
 1998
-1973
-1996
+2015
+2015
 1950
 1953
 
-RO 1974 1385, 1976 1942, 2001 2516, 2009 2651, 2013 1317.
+RO 1974 1385, 1976 1942, 2001 2516, 2009 2651, 2013 1317, 2015 1071.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -165,7 +165,7 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.203
 
-Organisations
+Organisations internationales du droit privé
 
 Protocole additionnel
 Conclu à Luxembourg le 25 septembre 1952
@@ -174,9 +174,10 @@ Entré en vigueur pour la Suisse le 25 septembre 1952
 Les Hautes Parties Contractantes,
 Signataires du Protocole de Berne du 25 septembre 1950 relatif à la Commission
 Internationale de l’Etat Civil,
-Considérant que le développement des travaux de cette Commission fait envisager
+considérant que le développement des travaux de cette Commission fait envisager
 l’adhésion de nouveaux Etats,
-Sont convenues des dispositions suivantes:
+sont convenues des dispositions suivantes:
+
 Article unique
 1. Les Etats non signataires du Protocole de Berne du 25 septembre 1950 relatif à la
 Commission Internationale de l’Etat Civil pourront être admis à y adhérer.

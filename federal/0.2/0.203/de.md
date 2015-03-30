@@ -4,8 +4,8 @@ sr: "0.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385"
 title: "Protokoll vom 25. September 1950 über die Internationale Kommission für das Zivilstandswesen (mit Zusatzprotokoll)"
 lang: "de"
-version: "2013-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20130426/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20130426-de-pdf-a.pdf"
+version: "2015-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20150331/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20150331-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ das Zivilstandswesen
 Abgeschlossen in Bern am 25. September 1950
 In Kraft getreten für die Schweiz am 1. Oktober 1950
 
-(Stand am 26. April 2013)
+(Stand am 31. März 2015)
 
 Die Hohen Vertragsparteien,
 in der Erwägung, dass Belgien, Frankreich, Luxemburg, die Niederlande und die
@@ -27,6 +27,7 @@ Schweiz durch Briefwechsel die Internationale Kommission für das Zivilstandswes
 in der Erwägung, dass es zweckmässig ist, nähere Einzelheiten für den über diese
 Kommission durchzuführenden Dokumentationsaustausch festzulegen,
 sind wie folgt übereingekommen:
+
 Art. I
 Um der Internationalen Kommission für das Zivilstandswesen die Wahrnehmung
 der ihr übertragenen Aufgabe zu ermöglichen, eine Dokumentation der Gesetzgebung und Rechtsprechung auf dem Gebiet des Personen- und des Staatsangehörigkeitsrechts anzulegen und auf dem laufenden zu halten, verpflichten sich die Hohen
@@ -48,7 +49,7 @@ dieser Sammlung.
 
 0.203
 
-Organisationen
+Internationale Organisationen des Privatrechts
 
 Art. IV
 Die Hohen Vertragsparteien erteilen den zuständigen Behörden ihrer Staaten die
@@ -62,9 +63,9 @@ Geschehen zu Bern am 25. September 1950.
 
 0.203
 
-Internationale Kommission für das Zivilstandswesen
+Internationale Kommission für das Zivilstandswesen. Prot.
 
-Geltungsbereich am 26. April 20132
+Geltungsbereich am 31. März 20152
 Vertragsstaaten
 
 Ratifikation
@@ -91,34 +92,37 @@ Türkei
 Vereinigtes Königreich
 
 25. September 1950 U
-27. September 1956 B
+31. Dezember 2014
 25. September 1950 U
 3. September 1959 B
-4. September 1958 B
-25. März
-1999 B
+24. April
+2014
+21. Juli
+2014
 25. September 1950 U
 15. September 2010 B
 25. September 1950 U
 9. September 1998 B
-13. September 1973 B
+10. Juli
+2014
 25. September 1950 U
 13. September 1974 B
 24. September 1953 B
-11. September 1996 B
+22. August
+2013
 
 1. Oktober
 1950
-27. Oktober
-1956
+30. Juni
+2015
 1. Oktober
 1950
 3. Oktober
 1959
-4. Oktober
-1958
-24. April
-1999
+2. Oktober
+2014
+21. Januar
+2015
 1. Oktober
 1950
 15. Oktober
@@ -127,27 +131,27 @@ Vereinigtes Königreich
 1950
 9. Oktober
 1998
-13. Oktober
-1973
+10. Januar
+2015
 1. Oktober
 1950
 13. Oktober
 1974
 23. Dezember 1953
-11. Oktober
-1996
+22. Februar
+2014
 
 2
 
-AS 1974 1385, 1976 1942, 2001 2516, 2009 2651 und 2013 1317. Eine aktualisierte
-Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+AS 1974 1385, 1976 1942, 2001 2516, 2009 2651, 2013 1317 und 2015 1071.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 3
 
 0.203
 
-Organisationen
+Internationale Organisationen des Privatrechts
 
 Zusatzprotokoll
 Abgeschlossen in Luxemburg am 25. September 1952
