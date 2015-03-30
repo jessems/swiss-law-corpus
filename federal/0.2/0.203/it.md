@@ -4,8 +4,8 @@ sr: "0.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385"
 title: "Protocollo del 25 settembre 1950 relativo alla Commissione internazionale dello Stato civile (con Protocollo add.)"
 lang: "it"
-version: "2013-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20130426/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20130426-it-pdf-a.pdf"
+version: "2015-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20150331/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20150331-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ dello stato civile
 Concluso a Berna il 25 settembre 1950
 Entrato in vigore per la Svizzera il 1° ottobre 1950
 
-(Stato 26 aprile 2013)
+(Stato 31 marzo 2015)
 
 Le Alte Parti Contraenti,
 considerando che, mediante scambio di lettere, il Belgio, la Francia, il Lussemburgo,
@@ -28,6 +28,7 @@ Stato Civile,
 considerando che occorre precisare le modalità dello scambio di documentazione
 eseguito per l’intermediario di detta Commissione,
 hanno convenuto le disposizioni seguenti:
+
 Art. I
 Le Alte Parti Contraenti, allo scopo di costituire e aggiornare la documentazione
 legislativa e giurisprudenziale inerente ai diritti delle persone e alla cittadinanza,
@@ -45,14 +46,13 @@ spese di funzionamento della Commissione.
 
 RU 1974 1385
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Dal testo originale francese.
 
 1
 
 0.203
 
-Organizzazioni
+Organizzazioni internazionali del diritto privato
 
 Art. IV
 Le Alte Parti Contraenti comunicano alle autorità competenti dei loro paesi rispettivi
@@ -69,9 +69,9 @@ Fatto a Berna, il 25 settembre 1950.
 
 0.203
 
-Commissione internazionale dello stato civile
+Commissione internazionale dello stato civile. Prot.
 
-Campo d’applicazione il 26 aprile 20132
+Campo d’applicazione il 31 marzo 20152
 Stati partecipanti
 
 Ratifica
@@ -96,17 +96,17 @@ Svizzera
 Turchia
 
 25 settembre
-25 marzo
+21 luglio
 25 settembre
-27 settembre
+31 dicembre
 3 settembre
-4 settembre
+24 aprile
 25 settembre
 15 settembre
 25 settembre
 9 settembre
-13 settembre
-11 settembre
+10 luglio
+22 agosto
 13 settembre
 25 settembre
 24 settembre
@@ -116,54 +116,54 @@ Turchia
 Entrata in vigore
 
 1950 F
-1999 A
+2014
 1950 F
-1956 A
+2014
 1959 A
-1958 A
+2014
 1950 F
 2010 A
 1950 F
 1998 A
-1973 A
-1996 A
+2014
+2013
 1974 A
 1950 F
 1953 A
 
 1° ottobre
-24 aprile
+21 gennaio
 1° ottobre
-27 ottobre
+30 giugno
 3 ottobre
-4 ottobre
+2 ottobre
 1° ottobre
 15 ottobre
 1° ottobre
 9 ottobre
-13 ottobre
-11 ottobre
+10 gennaio
+22 febbraio
 13 ottobre
 1° ottobre
 23 dicembre
 
 1950
-1999
+2015
 1950
-1956
+2015
 1959
-1958
+2014
 1950
 2010
 1950
 1998
-1973
-1996
+2015
+2014
 1974
 1950
 1953
 
-RU 1974 1385, 1976 1942, 2001 2516, 2009 2651 e 2013 1317.
+RU 1974 1385, 1976 1942, 2001 2516, 2009 2651, 2013 1317 e 2015 1071.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -171,16 +171,15 @@ DFAE (www.dfae.admin.ch/trattati).
 
 0.203
 
-Organizzazioni
+Organizzazioni internazionali del diritto privato
 
 Protocollo addizionale
 Concluso a Lussemburgo il 25 settembre 1952
-
 Entrato in vigore per la Svizzera il 25 settembre 1952
 
 Le Alte Parti Contraenti,
 firmatarie del Protocollo di Berna dei 25 settembre 1950 relativo alla Commissione
-Internazionale dello Stato Civile,
+Internazionale dello Stato Civile;
 considerato che lo sviluppo dei lavori di detta Commissione faccia prevedere
 l’adesione di nuovi Stati,
 hanno convenuto le disposizioni seguenti:
