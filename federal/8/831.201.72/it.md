@@ -4,101 +4,64 @@ sr: "831.201.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/121"
 title: "Ordinanza dell'UFAS del 9 febbraio 2012 concernente il progetto pilota «Sportello unico per il mercato del lavoro»"
 lang: "it"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/121/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-121-20120401-it-pdf-a.pdf"
-format: "pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/121/20150401/it/xml/fedlex-data-admin-ch-eli-cc-2012-121-20150401-it-xml-6.xml"
+format: "akn"
 ---
 
-Ordinanza dell’UFAS
-concernente il progetto pilota «Sportello unico
-per il mercato del lavoro»
-
 831.201.72
 
-del 9 febbraio 2012 (Stato 1° aprile 2012)
+Ordinanza dell’UFAS <br>concernente il progetto pilota «Sportello unico per il mercato del lavoro»
+
+del 9 febbraio 2012 (Stato 1° aprile 2015)
 
 L’Ufficio federale delle assicurazioni sociali (UFAS),
-visto l’articolo 98 capoverso 1 lettera a dell’ordinanza del 17 gennaio 19611
-sull’assicurazione per l’invalidità (OAI),
+
+visto l’articolo 98 capoverso 1 lettera a dell’ordinanza del 17 gennaio 1961[^1] sull’assicurazione per l’invalidità (OAI),
+
 ordina:
-Art. 1
 
-Scopo del progetto pilota
+###### Art. 1 Scopo del progetto pilota
 
-Il progetto pilota «Sportello unico per il mercato del lavoro» (qui di seguito denominato «sportello unico») si prefigge di analizzare e valutare l’effetto dell’istituzione di
-un centro di competenza comune dell’assicurazione disoccupazione, dell’assicurazione invalidità e dell’aiuto sociale incaricato di provvedere all’integrazione professionale delle persone assicurate.
-Art. 2
+Il progetto pilota «Sportello unico per il mercato del lavoro» (qui di seguito denominato «sportello unico») si prefigge di analizzare e valutare l’effetto dell’istituzione di un centro di competenza comune dell’assicurazione disoccupazione, dell’assicurazione invalidità e dell’aiuto sociale incaricato di provvedere all’integrazione professionale delle persone assicurate.
 
-Partecipazione al progetto pilota
+###### Art. 2 Partecipazione al progetto pilota
 
 Possono partecipare al progetto pilota gli assicurati che:
-a.
 
-sono domiciliati nei Comuni di Beinwil am See, Burg (AG), Gontenschwil,
-Leimbach, Menziken, Oberkulm, Reinach (AG), Schlossrued, Unterkulm e
-Zetzwil;
+- a. sono domiciliati nei Comuni di Beinwil am See, Burg (AG), Gontenschwil, Leimbach, Menziken, Oberkulm, Reinach (AG), Schlossrued, Unterkulm e Zetzwil;
+- b. dopo l’entrata in vigore della presente ordinanza sono oggetto di una comunicazione o di una richiesta per l’ottenimento delle prestazioni AI previste agli articoli 3*a*–3*c*, 7*d* e 14*a*–18*c* della legge federale del 19 giugno 1959[^2] su l’assicurazione per l’invalidità (LAI); e
+- c. vi consentono per scritto.
 
-b.
+###### Art. 3 Compiti dello sportello unico
 
-dopo l’entrata in vigore della presente ordinanza sono oggetto di una comunicazione o di una richiesta per l’ottenimento delle prestazioni AI previste
-agli articoli 3a–3c, 7d e 14a–18c della legge federale del 19 giugno 19592 su
-l’assicurazione per l’invalidità (LAI); e
+<sup>1</sup> Lo sportello unico assume i compiti degli uffici AI previsti agli articoli 57 capoverso 1 lettere a–e LAI[^3] e 41 capoverso 1 lettere a, b ed e–g OAI nell’ambito del rilevamento tempestivo e dell’integrazione.
 
-c.
+<sup>2</sup> Lo sportello unico non è autorizzato a emanare decisioni negli ambiti di competenza attribuitigli.
 
-vi consentono per scritto.
+###### Art. 4 Trasmissione degli incarti
 
-Art. 3
+Se si ritiene incompetente, lo sportello unico trasmette senza ritardo l’incarto all’ufficio AI competente.
 
-Compiti dello sportello unico
-
-1 Lo sportello unico assume i compiti degli uffici AI previsti agli articoli 57 capo-
-
-verso 1 lettere a–e LAI3 e 41 capoverso 1 lettere a, b ed e–g OAI nell’ambito del
-rilevamento tempestivo e dell’integrazione.
-2 Lo sportello unico non è autorizzato a emanare decisioni negli ambiti di competen-
-
-za attribuitigli.
-
-RU 2012 799
-1
-RS 831.201
-2
-RS 831.20
-3
-RS 831.20
-
-1
-
-831.201.72
-Art. 4
-
-Assicurazione per l'invalidità
-
-Trasmissione degli incarti
-
-Se si ritiene incompetente, lo sportello unico trasmette senza ritardo l’incarto
-all’ufficio AI competente.
-Art. 5
-
-Archiviazione degli incarti
+###### Art. 5 Archiviazione degli incarti
 
 L’archiviazione degli incarti attinenti all’AI spetta all’ufficio AI competente.
-Art. 6
 
-Vigilanza
+###### Art. 6 Vigilanza
 
-Lo sportello unico è soggetto, per quanto attiene all’assicurazione invalidità, alla
-vigilanza dell’Ufficio federale delle assicurazioni sociali.
-Art. 7
+Lo sportello unico è soggetto, per quanto attiene all’assicurazione invalidità, alla vigilanza dell’Ufficio federale delle assicurazioni sociali.
 
-Durata del progetto pilota
+###### Art. 7[^4] Durata del progetto pilota
 
-Il progetto pilota dura dal 1° aprile 2012 al 31 marzo 2015.
-Art. 8
+<sup>1</sup> Il progetto pilota dura dal 1° aprile 2012 al 31 marzo 2015.
 
-Entrata in vigore
+<sup>2</sup> La durata del progetto pilota è prorogata fino al 31 marzo 2019.
+
+###### Art. 8 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2012.
 
-2
+[^1]: RS 831.201
+[^2]: RS 831.20
+[^3]: RS 831.20
+[^4]: Nuovo testo giusta il n. I dell’O dell’UFAS del 26 feb. 2015, in vigore dal 1° apr. 2015 (RU 2015 785).
