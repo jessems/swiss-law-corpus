@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.42"
 title: "Regierungsbeschluss über die Spitalliste Psychiatrie"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/72950/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/185196/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14433"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Psychiatrie
-vom 18. November 2014 (Stand 1. Januar 2015)
+vom 18. November 2014 (Stand 1. April 2015)
 
 Die Regierung des Kantons St.Gallen
 erlässt
 gestützt auf Art. 39 Abs. 1 Bst. d und e des Bundesgesetzes über die Krankenversicherung vom 18. März 19941 und auf Art. 4 Bst. b und c sowie Art. 6 bis 20 des Gesetzes über die Spitalplanung und -finanzierung vom 31. Januar 20122
-als Beschluss: 3
+als Beschluss:3
 Art. 1
 
 Spitalliste Psychiatrie
@@ -68,32 +68,34 @@ nGS 2015-047
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Anhang –
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2015-047
+Inhalt geändert 2015-061
 
 Erlassdatum Vollzugsbeginn
 18.11.2014
 01.01.2015
+28.04.2015
+01.04.2015
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum Vollzugsbeginn Bestimmung
 18.11.2014
 01.01.2015
+Erlass
+28.04.2015
+01.04.2015
+Anhang –
 
 2
 
-Bestimmung
-Erlass
-
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2015-047
+Inhalt geändert 2015-061
 
 331.42
 Anhang
@@ -118,7 +120,7 @@ Thurgau (PDT, STGAG)
 Clienia Littenheid AG
 
 Spitalverbund Appenzell
-Ausserrhoden
+Ausserrhoden 1
 
 Spitalregion
 Fürstenland Toggenburg
@@ -129,15 +131,10 @@ Psychiatrieverbund Nord
 
 Spitalliste Erwachsenenpsychiatrie
 
-b)
 a)
 
 F11– F19 Psychische Störungen
 durch illegale Suchtstoffe
-
-b)
-b)
-
 F2
 
 Schizophrenien / Wahnhafte
@@ -151,33 +148,20 @@ F4
 
 Neurotische-, Belastungsund somatoforme Störungen
 
-b)
-
 F6
 
 Persönlichkeits- und
 Verhaltensstörungen
 
-b)
-
 F5,
 F7– F9
 
 Übrige Störungen
-
-b)
-b)
-
-b)
-
 Forensik
 
 Zugeteilter Leistungsauftrag
 
 a) Alkoholkurzzeittherapie am Spital Wattwil
-b)	Leistungsauftrag erlischt per Ende März 2015, wenn bis dahin keine schriftliche
-Absichtserklärung über die Ausgestaltung der Zusammenarbeit zwischen dem
-Spitalverbund Appenzell Ausserrhoden und dem Psychiatrieverbund Nord vorliegt.
 Spitalstandorte der Leistungserbringer:
 Psychiatrieverbund Nord
 Psychiatrieverbund Süd
@@ -186,6 +170,10 @@ Spitalverbund Appenzell Ausserrhoden
 Clienia Littenheid AG
 Spital Thurgau AG, Psychiatrische Dienste Thurgau
 Psychiatrische Dienste Graubünden, Klinik Beverin
+
+1
+
+Geändert durch Nachtrag vom 28. April 2015, nGS 2015-061.
 
 Wil und St.Gallen
 Pfäfers
