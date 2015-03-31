@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub)"
 short: "LAPub"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20140101-it-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20150401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20150401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ sugli acquisti pubblici
 172.056.1
 
 (LAPub)
-del 16 dicembre 1994 (Stato 1° gennaio 2014)
+del 16 dicembre 1994 (Stato 1° aprile 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 85 numero 1 della Costituzione federale1 (Cost.);
-in esecuzione dell’Accordo GATT del 15 aprile 19942 sugli appalti pubblici
-(Accordo GATT);
-visto il messaggio del Consiglio federale del 19 settembre 19943,
+visto l’articolo 173 capoverso 2 della Costituzione federale1;
+in esecuzione dell’Accordo del 15 aprile 19942 sugli appalti pubblici (GPA);
+visto il messaggio del Consiglio federale del 19 settembre 19943,4
 decreta:
 
 Sezione 1: Scopo
@@ -64,11 +63,14 @@ i Politecnici federali ed i loro istituti di ricerca;
 
 RU 1996 508
 1
-[CS 1 3]. Vedi ora l’art. 164 cpv. 1 lett. g della Cost. del 18 apr. 1999 (RS 101).
+RS 101
 2
 RS 0.632.231.422
 3
 FF 1994 IV 923
+4
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015
+(RU 2015 773; FF 2013 4673 4689).
 
 1
 
@@ -76,21 +78,20 @@ FF 1994 IV 923
 
 Consiglio federale e Amministrazione federale
 
-d.4 i servizi postali e automobilistici della Posta svizzera, sempre che non esercitino attività in concorrenza con terzi non soggetti all’Accordo GATT. I
-servizi automobilistici della Posta svizzera sottostanno alla presente legge
-solo per commesse da essi appaltate per esercitare in Svizzera la loro attività
-nel settore del trasporto passeggeri;
-e.5 l’Ispettorato federale della sicurezza nucleare;
-f.6
+d.5 i servizi postali e automobilistici della Posta svizzera, sempre che non esercitino attività in concorrenza con terzi non soggetti al GPA6. I servizi automobilistici della Posta svizzera sottostanno alla presente legge solo per
+commesse da essi appaltate per esercitare in Svizzera la loro attività nel settore del trasporto passeggeri;
+e.7 l’Ispettorato federale della sicurezza nucleare;
+f.8
 
 il Museo nazionale svizzero;
 
-g.7 l’Istituto federale di metrologia.
+g.9 l’Istituto federale di metrologia.
 2 Il Consiglio federale designa le organizzazioni di diritto pubblico e privato che
 
 esercitano in Svizzera attività nei settori dell’erogazione dell’acqua e dell’energia,
 nonché dei trasporti e delle telecomunicazioni e che per tali attività sono soggette
-alla presente legge in virtù dell’Accordo GATT o di altri trattati internazionali.
+alla presente legge in virtù del GPA o di altri trattati internazionali.
+
 3 Esso può decidere di applicare la presente legge o singole disposizioni ad altre
 
 commesse pubbliche della Confederazione. L’applicazione è estesa agli offerenti
@@ -102,10 +103,12 @@ Eccezioni
 
 1 La presente legge non è applicabile:
 
-4
 5
 6
+
 7
+8
+9
 
 2
 
@@ -120,8 +123,8 @@ alle commesse emanate nell’ambito di programmi d’aiuto in materia di agricol
 c.
 
 alle commesse riguardanti oggetti di comune responsabilità ed attuazione in
-virtù di un trattato internazionale tra gli Stati parte all’Accordo GATT o tra
-la Svizzera ed altri Stati;
+virtù di un trattato internazionale tra gli Stati parte al GPA o tra la Svizzera
+ed altri Stati;
 
 d.
 
@@ -136,6 +139,9 @@ dell’esercito.
 
 Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
 30 apr. 1997, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
+Nuova espr. giusta il n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015
+(RU 2015 773; FF 2013 4673 4689). Di detta mod. è tenuto conto in tutto il presente
+testo.
 Introdotta dal n. 1 dell’art. 25 della LF del 22 giu. 2007 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2007 5635; FF 2006 8115).
 Introdotta dall’art. 27 della LF del 12 giu. 2009 sui musei e le collezioni, in vigore dal
@@ -147,9 +153,8 @@ Acquisti pubblici. LF
 
 172.056.1
 
-2 Nell’assegnazione delle commesse, il committente non è tenuto a seguire le dispo-
+2 Nell’assegnazione delle commesse, il committente non è tenuto a seguire le disposizioni della presente legge se:
 
-sizioni della presente legge se:
 a.
 
 sono minacciati i buoni costumi, l’ordine pubblico e la sicurezza;
@@ -170,7 +175,7 @@ Offerenti esteri
 La presente legge è applicabile alle offerte di persone di:
 a.
 
-Stati Parte all’Accordo GATT, sempre che questi Stati garantiscano la reciprocità;
+Stati Parte al GPA, sempre che questi Stati garantiscano la reciprocità;
 
 b.
 
@@ -193,13 +198,13 @@ b.
 
 commessa di servizi: il contratto tra il committente e un offerente riguardo la
 fornitura di prestazioni di servizio conformemente all’allegato 1, appendice
-4 dell’Accordo GATT;
+4 del GPA;
 
 c.
 
 commessa edile: il contratto tra il committente e un offerente riguardo l’esecuzione di lavori edilizi o del genio civile conformemente al numero 51 della
 classificazione centrale dei prodotti (elenco CPC) che figura nell’allegato 1,
-appendice 5 dell’Accordo GATT.
+appendice 5 del GPA.
 
 2 Un’opera edile è il risultato del complesso di lavori edilizi o del genio civile di cui
 
@@ -229,6 +234,7 @@ d.
 700 000 franchi per:
 1. forniture e servizi su incarico di un committente di cui all’articolo 2
 capoverso 2 LAPub,
+
 3
 
 172.056.1
@@ -238,12 +244,10 @@ Consiglio federale e Amministrazione federale
 2.
 
 commesse che i servizi automobilistici della Posta Svizzera appaltano
-in esecuzione della loro attività di trasporto passeggeri in Svizzera.8
+in esecuzione della loro attività di trasporto passeggeri in Svizzera.10
 
-2 D’intesa
-
-con il Dipartimento federale dell’economia, della formazione e della
-ricerca9, adegua periodicamente i valori soglia ai dati dell’Accordo GATT.
+2 D’intesa con il Dipartimento federale dell’economia, della formazione e della
+ricerca11, adegua periodicamente i valori soglia ai dati del GPA.
 
 Art. 7
 
@@ -252,13 +256,14 @@ Valore della commessa
 1 Una commessa non può essere suddivisa con l’intento di eludere l’applicazione
 
 della presente legge.
+
 2 Se, per la realizzazione di un’opera edile, il committente aggiudica diverse com-
 
 messe edili, è determinante il loro valore complessivo. Il Consiglio federale stabilisce l’ammontare delle singole commesse edili che in ogni caso sottostanno alla presente legge, nonché la loro parte percentuale nel valore globale (clausola bagattellare).
 3 Se il committente aggiudica diverse commesse di forniture o di servizi, simili fra di
+
 loro, o suddivide una commessa di forniture o di servizi in diverse commesse singole
 (lotti), simili fra di loro, il valore della commessa è calcolato in base:
-
 a.
 
 al valore effettivo delle commesse periodiche aggiudicate nel corso degli
@@ -282,9 +287,9 @@ Principi procedurali
 
 principi:
 
-8
+10
 
-9
+11
 
 4
 
@@ -330,19 +335,23 @@ Criteri di idoneità
 1 Il committente può esigere dall’offerente la prova dell’idoneità finanziaria, econo-
 
 mica e tecnica. A tal fine, precisa i criteri di idoneità.
+
 2 I criteri e le prove d’idoneità sono resi noti nel bando o nella relativa documenta-
 
 zione.
+
 Art. 10
 
 Sistema di verifica
 
-1 Il committente10 può disporre un sistema di verifica dell’idoneità al quale saranno
+1 Il committente12 può disporre un sistema di verifica dell’idoneità al quale saranno
 
 sottoposti gli offerenti.
+
 2 Gli offerenti che soddisfano i criteri di cui all’articolo 9 vengono iscritti in un
 
 elenco.
+
 3 Il Consiglio federale disciplina la procedura.
 
 Art. 11
@@ -382,7 +391,7 @@ Specificazioni tecniche
 1 Il committente definisce le necessarie specificazioni tecniche nella documentazione
 
 del bando, dell’aggiudicazione e del contratto.
-10
+12
 
 Termine rettificato dalla Commissione di redazione dell’AF (art. 33 LRC;
 RU 1974 1051).
@@ -394,7 +403,6 @@ RU 1974 1051).
 Consiglio federale e Amministrazione federale
 
 2 A tal fine tiene conto, per quanto possibile, delle norme internazionali o di quelle
-
 nazionali che traspongono norme internazionali.
 
 Sezione 4: Procedura di aggiudicazione
@@ -405,9 +413,11 @@ Tipi e scelta della procedura
 1 Il committente può appaltare una commessa pubblica nell’ambito di una procedura
 
 libera o selettiva o, a determinate condizioni, mediante trattativa privata.
-2 Il Consiglio federale fissa conformemente all’Accordo GATT le condizioni che
 
-consentono la scelta dell’aggiudicazione mediante trattativa privata.
+2 Il Consiglio federale fissa conformemente al GPA le condizioni che consentono la
+
+scelta dell’aggiudicazione mediante trattativa privata.
+
 3 Il Consiglio federale emana norme di concorrenza in materia di progettazione e di
 
 prestazione globale.
@@ -425,9 +435,11 @@ Procedura selettiva
 1 Il committente mette pubblicamente a concorso la commessa prevista.
 2 Tutti i candidati possono presentare una domanda di partecipazione.
 3 Il committente determina, in base all’idoneità giusta l’articolo 9 o 10, i candidati
-che possono presentare un’offerta.
-4 Esso può limitarne il numero, se l’aggiudicazione non può essere realizzata efficacemente. Una concorrenza efficace dev’essere tuttavia garantita.
 
+che possono presentare un’offerta.
+4 Esso può limitarne il numero, se l’aggiudicazione non può essere realizzata effica-
+
+cemente. Una concorrenza efficace dev’essere tuttavia garantita.
 Art. 16
 
 Aggiudicazione mediante trattativa privata
@@ -438,9 +450,8 @@ Art. 17
 
 Termini
 
-Il Consiglio federale fissa i termini che devono essere osservati secondo l’Accordo
-GATT nella procedura di aggiudicazione e nella pubblicazione della decisione di
-appalto.
+Il Consiglio federale fissa i termini che devono essere osservati secondo il GPA
+nella procedura di aggiudicazione e nella pubblicazione della decisione di appalto.
 Art. 18
 
 Bando
@@ -451,15 +462,15 @@ tiva deve essere messa a pubblico concorso singolarmente.
 2 I committenti di cui all’articolo 2 capoverso 2 e i servizi automobilistici della Posta
 
 svizzera, per quanto l’aggiudicazione avvenga in esecuzione delle loro attività di
+trasporto passeggeri in Svizzera, possono pubblicare le commesse previste per un
 6
 
 Acquisti pubblici. LF
 
 172.056.1
 
-trasporto passeggeri in Svizzera, possono pubblicare le commesse previste per un
 determinato periodo di tempo in un unico bando. Essi possono mettere a concorso
-queste commesse anche nell’ambito di un sistema di verifica giusta l’articolo 10.11
+queste commesse anche nell’ambito di un sistema di verifica giusta l’articolo 10.13
 Art. 19
 
 Requisiti formali
@@ -485,39 +496,45 @@ b.
 
 nessuna offerta risulti più conveniente dal profilo economico giusta l’articolo 21 capoverso 1.
 
-2 Il Consiglio federale disciplina la procedura secondo i principi della confidenzia-
+2 Il Consiglio federale disciplina la procedura secondo i principi della confidenzialità, della forma scritta e della parità di trattamento.
 
-lità, della forma scritta e della parità di trattamento.
 Art. 21
 
 Criteri d’aggiudicazione
 
 1 L’offerta più favorevole dal profilo economico ottiene l’appalto. Essa viene deter-
 
-minata considerando diversi criteri, segnatamente il termine, la qualità, il prezzo,
-l’economicità, i costi d’esercizio, il servizio clientela, l’opportunità della prestazione, l’estetica, la compatibilità ambientale e il valore tecnico.
+minata considerando diversi criteri, in particolare il termine, la qualità, il prezzo,
+l’economicità, i costi d’esercizio, il servizio clientela, l’idoneità della prestazione,
+l’estetica, la compatibilità ambientale, il valore tecnico e la formazione di persone
+nella formazione professionale di base. Quest’ultimo criterio può essere preso in
+considerazione soltanto per gli appalti non sottoposti a trattati internazionali.14
 1bis Se il committente ripartisce le prestazioni che intende acquistare in prestazioni
 parziali (lotti), può stabilire che un offerente riceva unicamente un numero limitato
-di lotti. Deve indicarlo nel bando.12
+di lotti. Deve indicarlo nel bando.15
 2 I criteri di aggiudicazione devono essere indicati nei documenti del bando, in
 
 ordine d’importanza.
+
 3 Trattandosi di beni ampiamente standardizzati, l’aggiudicazione dell’appalto può
 
 avvenire anche tenendo conto unicamente del criterio del minor prezzo.
 
-11
-12
+13
+14
+15
 
 Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
 30 apr. 1997, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015
+(RU 2015 773; FF 2013 4673 4689).
 Introdotto dal n. 1 dell’all. alla LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
 misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 
 7
 
 172.056.1
-Art. 2213
+Art. 2216
 
 Consiglio federale e Amministrazione federale
 
@@ -527,10 +544,11 @@ Conclusione del contratto
 
 caso in cui il Tribunale amministrativo federale abbia attribuito ad un ricorso effetto
 sospensivo giusta l’articolo 28 capoverso 2.
-2 Se è pendente una procedura di ricorso contro la decisione di aggiudicazione, il
 
+2 Se è pendente una procedura di ricorso contro la decisione di aggiudicazione, il
 committente comunica senza indugio la conclusione del contratto al Tribunale
 amministrativo federale.
+
 Art. 23
 
 Notificazione di decisioni
@@ -589,9 +607,9 @@ Art. 25
 
 Statistica
 
-Il committente elabora annualmente una statistica sui suoi acquisti conformemente
-all’Accordo GATT e la trasmette al servizio federale competente.
-13
+Il committente elabora annualmente una statistica sui suoi acquisti conformemente al
+GPA e la trasmette al servizio federale competente.
+16
 
 8
 
@@ -610,17 +628,18 @@ Diritto applicabile
 1 La procedura è retta dalle disposizioni generali in materia di procedura ammini-
 
 strativa federale, sempre che la presente legge non disponga altrimenti.
-2 Gli articoli 22a, 24 a 28, 30, 30a e 31 della legge federale del 20 dicembre 196814
+2 Gli articoli 22a, 24 a 28, 30, 30a e 31 della legge federale del 20 dicembre 196817
 
 sulla procedura amministrativa non si applicano alla procedura decisionale prevista
 nella sezione 4.
-Art. 2715
+Art. 2718
 
 Ricorso
 
 1 Contro le decisioni del committente è ammesso il ricorso al Tribunale amministra-
 
 tivo federale.
+
 2 Il Tribunale amministrativo federale informa senza indugio il committente sulla
 
 proposizione del ricorso.
@@ -631,7 +650,7 @@ Effetto sospensivo
 1 Il ricorso non ha effetto sospensivo.
 2 Il Tribunale amministrativo federale può accordare, su richiesta, l’effetto sospen-
 
-sivo.16
+sivo.19
 Art. 29
 
 Decisioni impugnabili
@@ -663,9 +682,9 @@ Termine di ricorso
 
 I ricorsi devono essere proposti entro 20 giorni dalla notifica della decisione.
 
-14
-15
-16
+17
+18
+19
 
 RS 172.021
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
@@ -683,18 +702,19 @@ Consiglio federale e Amministrazione federale
 Motivi di ricorso
 
 Nell’ambito della procedura di ricorso non può essere addotto il motivo dell’inadeguatezza.
-Art. 3217
+Art. 3220
 
 Decisione su ricorso
 
 1 Il Tribunale amministrativo federale decide esso stesso nel merito o rimanda la
 
 pratica al committente con istruzioni vincolanti.
-2 Se il ricorso si rivela giustificato e il contratto con l’offerente è già stato concluso,
 
+2 Se il ricorso si rivela giustificato e il contratto con l’offerente è già stato concluso,
 il Tribunale amministrativo federale accerta unicamente in quale misura la decisione
 impugnata violi il diritto federale.
-Art. 3318
+
+Art. 3321
 
 Revisione
 
@@ -711,9 +731,11 @@ o 33.
 2 La responsabilità di cui al capoverso 1 si limita alle spese indispensabili a carico
 
 dell’offerente, in relazione con la procedura di aggiudicazione e di ricorso.
-3 Per il rimanente, si applica la legge federale del 14 marzo 195819 sulla responsabi-
+
+3 Per il rimanente, si applica la legge federale del 14 marzo 195822 sulla responsabi-
 
 lità.
+
 Art. 35
 
 Domanda di risarcimento dei danni e termine
@@ -721,12 +743,13 @@ Domanda di risarcimento dei danni e termine
 1 L’offerente presenta una domanda di risarcimento dei danni presso il committente.
 
 Il Consiglio federale designa il servizio cui spetta la decisione.
-2 Contro la decisione è ammissibile il ricorso al Tribunale amministrativo federale.20
 
-17
-18
-19
+2 Contro la decisione è ammissibile il ricorso al Tribunale amministrativo federale.23
+
 20
+21
+22
+23
 
 10
 
@@ -747,7 +770,7 @@ Art. 36
 
 Modifica del diritto vigente
 
-…21
+…24
 Art. 37
 
 Disposizioni transitorie
@@ -763,10 +786,10 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199622
+Data dell’entrata in vigore: 1° gennaio 199625
 
-21
-22
+24
+25
 
 La mod. può essere consultata alla RU 1996 508.
 DCF dell’11 dic. 1995
