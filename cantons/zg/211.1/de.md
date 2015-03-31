@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/211.1/versions/1113/show_as_json"
+version: "2015-04-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/211.1/versions/1411/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20280"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug
 
-Vom 17. August 1911 (Stand 1. Januar 2013)
+Vom 17. August 1911 (Stand 1. April 2015)
 
 Der Kantonsrat,
 
@@ -959,6 +959,12 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat regelt die Einzelheiten in einer Verordnung. \*
 
+###### § 151a \* Elektronischer Geschäftsverkehr
+
+<sup>1</sup> Der Regierungsrat kann durch Verordnung den elektronischen Geschäftsverkehr mit dem Grundbuch- und Vermessungsamt einführen.
+
+<sup>2</sup> Er erlässt die erforderlichen Ausführungsbestimmungen.
+
 ###### § 152 Rechtsschutz – Art. 956a \*
 
 <sup>1</sup> Gegen eine vom Grundbuch- und Vermessungsamt erlassene Verfügung oder das unrechtmässige Verweigern oder Verzögern einer Amtshandlung kann beim Regierungsrat Beschwerde geführt werden. \*
@@ -1504,6 +1510,7 @@ GS 10, 21 (SH III, 13)
 | 29.03.2012 | 01.01.2013 | § 165 | aufgehoben | GS 31, 507 |
 | 29.03.2012 | 01.01.2013 | § 166 | aufgehoben | GS 31, 507 |
 | 29.03.2012 | 01.01.2013 | Titel 3. | aufgehoben | GS 31, 507 |
+| 11.12.2014 | 01.04.2015 | § 151a | eingefügt | GS 2015/006 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1759,6 +1766,7 @@ GS 10, 21 (SH III, 13)
 | § 151 | 27.10.2011 | 01.01.2012 | aufgehoben | GS 31, 377 |
 | § 151 Abs. 1 | 27.10.2011 | 01.01.2012 | geändert | GS 31, 377 |
 | § 151 Abs. 2 | 27.10.2011 | 01.01.2012 | eingefügt | GS 31, 377 |
+| § 151a | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
 | § 152 | 27.10.2011 | 01.01.2012 | Titel geändert | GS 31, 377 |
 | § 152 Abs. 1 | 29.08.2006 | 01.01.2007 | geändert | GS 28, 779 |
 | § 152 Abs. 1 | 27.10.2011 | 01.01.2012 | geändert | GS 31, 377 |
