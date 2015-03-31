@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.41"
 title: "Beschluss betreffend die Ausstellung der Heimatscheine"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21300/fr"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/21303/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4858"
 format: "pdf"
 ---
@@ -34,27 +34,22 @@ Etablissement de l’acte
 
 1 L’acte d’origine est dressé sur la formule officielle prévue à cet effet.
 2 Il est rédigé sur la base des indications fournies par l’officier de l’état
-
 civil au moyen d’une formule de service.
-Il est signé par le syndic et le secrétaire communal ou par leurs
+3 Il est signé par le syndic et le secrétaire communal ou par leurs
 remplaçants et muni du sceau communal.
-4 Le Service de l’état civil et des naturalisations (ci-après : le Service)
-pourvoit à la fourniture des formules d’actes d’origine et des formules de
-service.
-3
+4 Le Service des affaires institutionnelles, des naturalisations et de l’état
+civil (SAINEC) (ci-après : le Service) pourvoit à la fourniture des formules
+d’actes d’origine et des formules de service.
 
 Art. 3
 
 Emolument
 
 1 Pour la délivrance d’un acte d’origine, il est perçu un émolument de 30
-
 francs.
-L’émolument de l’officier de l’état civil et les frais concernant les
+2 L’émolument de l’officier de l’état civil et les frais concernant les
 formules cantonales sont compris dans ce montant.
 3 Les débours sont facturés séparément.
-
-2
 
 1
 
@@ -84,7 +79,6 @@ Procédure en cas de perte
 l’autorité qui le lui a délivré, en indiquant les circonstances de la perte.
 2 Cet avis est transmis au Service, qui décide de l’annulation de l’acte.
 3 L’annulation fait l’objet d’une publication dans la Feuille officielle, aux
-
 frais de l’intéressé.
 Art. 7
 Contrôle
@@ -119,10 +113,5 @@ Entrée en vigueur
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 
 imprimé en livrets.
+
 2
-
-Actes d'origine – A
-
-114.1.41
-
-3
