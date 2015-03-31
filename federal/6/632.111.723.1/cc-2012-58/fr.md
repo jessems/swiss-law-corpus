@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordonnance du DFF du 9 janvier 2012 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20150101-fr-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20150401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20150401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 9 janvier 2012 (Etat le 1er janvier 2015)
+du 9 janvier 2012 (Etat le 1er avril 2015)
 
 Le Département fédéral des finances (DFF),
 vu les art. 6, al. 2 à 4, et 7, al. 1, de l’ordonnance du 23 novembre 2011
@@ -86,12 +86,12 @@ douanes5
 Part de
 graisse du lait
 
-(a )
+a 
 
 Part de
 protéine du lait
 
-(b )
+b 
 
 ex 0402.1000
 ex 0402.2111/
@@ -153,30 +153,29 @@ selon prot. n° 26
 Différence de prix
 déterminante Suisse – UE
 
-204.60
-357.20
-729.90
+197.75
+356.00
+708.20
 
 15
 15
 15
 
-173.90
-303.60
-620.40
+168.10
+302.60
+601.95
 
-19.95
-170.25
-546.80
+79.30
+255.55
+665.70
 
-19.95
-170.25
-546.80
+79.30
+255.55
+601.95
 
-( )
+ 
 
-fr./100 kg c
-UE
+fr./100 kg cUE
 
 2.2 Exportations vers d’autres pays
 Sigle
@@ -201,9 +200,9 @@ Facteur de
 réduction
 en %
 
-199.05
-373.45
-772.00
+184.40
+360.20
+717.15
 
 15
 15
@@ -218,20 +217,20 @@ déterminante
 Suisse – autres pays
 fr./100 kg
 
-169.20
-317.45
-656.20
+155.90
+306.15
+609.60
 
-(c )
+c 
 monde
 
-169.20
-317.45
-656.20
+155.90
+306.15
+609.60
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 2 juin 2014 (RO 2014 1395). Mise à jour
-selon le ch. I de l’O du DFF du 6 mars 2015, en vigueur depuis le 1er janv. 2015
-(RO 2015 855).
+selon le ch. I de l’O du DFF du 23 avril 2015, en vigueur depuis le 1er avril 2015
+(RO 2015 1181).
 RS 632.10, annexe
 Prot. no 2 du 22 juillet 1972 concernant certains produits agricoles transformés
 (RS 0.632.401.2).
@@ -247,7 +246,7 @@ graisse du lait en relation avec la protéine du lait est inférieur à 1,04:
 Taux en fr.
 par 100 kg
 
-cUE ⋅ b
+cUE  b
 VMP
 
 Taux graisse du lait UE =
@@ -258,25 +257,25 @@ MMP
 
 MMP
 
-− cUE
+ cUE
 
-⋅ b VMP
+ b VMP
 
 VMP
 
-⋅ b MMP − a MMP ⋅ b VMP
+ b MMP  a MMP  b VMP
 
 cUE
 
 VMP
 
 MMP
-⋅ a MMP − cUE
-⋅ a VMP
+ a MMP  cUE
+ a VMP
 
 VMP
 
-⋅ a MMP − b MMP ⋅ a VMP
+ a MMP  b MMP  a VMP
 
 a
 
@@ -284,17 +283,17 @@ b
 
 =
 
-604.70
+767.50
 
 =
 
-52.10
+224.00
 
 3.2 Exportations vers d’autres pays, sous réserve de l’art. 2, al. 2
 Taux en fr.
 par 100 kg
 
-c monde ⋅ b
+c monde  b
 VMP
 
 Taux graisse du lait monde =
@@ -303,40 +302,41 @@ a
 
 VMP
 
-Taux protéine du lait monde =
-
+c monde  a
 b
 
 VMP
 
-− c monde ⋅ b
+ c monde  b
 MMP
 
 VMP
 
-⋅ b MMP − a MMP ⋅ b VMP
+ b MMP  a MMP  b VMP
 
-c monde ⋅ a
 VMP
 
-MMP
+Taux protéine du lait monde =
 
 MMP
 
-− cmonde ⋅ a
+ cmonde  a
+
+MMP
+
 MMP
 
 =
 
-752.70
+746.50
 
 =
 
-487.00
+448.20
 
 VMP
 
-⋅ a MMP − b MMP ⋅ a VMP
+ a MMP  b MMP  a VMP
 
 4. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
@@ -344,45 +344,49 @@ graisse du lait en relation avec la protéine du lait est égal ou supérieur à
 Taux en fr.
 par 100 kg
 
+c UE  b
+BUT
+
 Taux graisse du lait UE =
-
-Taux protéine du lait UE =
-
-c UE
-
-BUT
-
-BUT
-⋅ b VMP − c VMP
-UE ⋅ b
-
-BUT
-
-⋅ b VMP − a VMP ⋅ b BUT
-
-c UE
-
-BUT
-
-BUT
-⋅ a VMP − c VMP
-UE ⋅ a
-
-BUT
-
-⋅ a VMP − b VMP ⋅ a BUT
 
 a
 
+BUT
+
 b
 
+BUT
+
+ c UE  b
+VMP
+
+BUT
+
+ b VMP  a VMP  b BUT
+
+c UE  a
+BUT
+
+Taux protéine du lait UE =
+
+VMP
+
+VMP
+
+ c UE  a
+VMP
+
 =
 
-667.00
+730.90
 
 =
 
-–12.70
+262.10
+
+BUT
+
+ a VMP  b VMP  a BUT
 
 3
 
@@ -394,7 +398,7 @@ Tarifs douaniers
 Taux en fr.
 par 100 kg
 
-c monde ⋅ b
+c monde  b
 BUT
 
 Taux graisse du lait monde =
@@ -403,40 +407,40 @@ a
 
 BUT
 
+Taux protéine du lait monde =
+
 b
 
 BUT
 
-− c monde ⋅ b
+ c monde  b
 VMP
 
 BUT
 
-⋅ b VMP − a VMP ⋅ b BUT
+ b VMP  a VMP  b BUT
 
-c monde ⋅ a
+c monde  a
 BUT
 
-Taux protéine du lait monde =
-
 VMP
 
 VMP
 
-− c monde ⋅ a
+ c monde  a
 VMP
 
 =
 
-794.80
+737.80
 
 =
 
-443.20
+457.20
 
 BUT
 
-⋅ a VMP − b VMP ⋅ a BUT
+ a VMP  b VMP  a BUT
 
 5. En dérogation aux ch. 3 et 4, les réductions de taux suivants sont applicables pour
 les matières de base du lait ci-après, pour autant que le produit agricole transformé
@@ -466,10 +470,10 @@ les Etats membres de l’UE
 Pour les exportations
 vers les autres pays
 
-17 %
+37 %
 15 %
 
-53 %
+41 %
 15 %
 
 Taux des contributions à l’exportation de produits agricoles de base.
@@ -485,13 +489,13 @@ de base autres que celles du lait
 Les taux des contributions à l’exportation pour les produits agricoles de base suivants s’élèvent à:
 Numéro du tarif des douanes8
 
-1101. 0043
+1101.0043
 0048
-1102. 9044
-1103. 1199
+1102.9044
+1103.1199
 ex
 1919
-ex 1104. 1919
+ex 1104.1919
 2913
 ex
 2918
@@ -512,29 +516,30 @@ les Etats membres de l’UE
 Pour les exportations
 vers les autres pays
 
-44.00a
-44.00a
-44.00a
-44.00a
-44.00a
-44.00a
-44.00a
-44.00a
+45.80a
+45.80a
+45.80a
+45.80a
+45.80a
+45.80a
+45.80a
+45.80a
 24.50c
 
-40.40b
-40.40b
-40.40b
-40.40b
-40.40b
-40.40b
-40.40b
-40.40b
+43.20b
+43.20b
+43.20b
+43.20b
+43.20b
+43.20b
+43.20b
+43.20b
 24.50c
 
 Le taux des contributions à l’exportation se calcule sur la base de la
 différence de prix Suisse – UE pour la farine de blé tendre reprise
-dans le prot. no 2 du 22 juillet 1972 concernant certains produits agricoles transformés (RS 0.632.401.2). Il est réduit de 15 %.
+dans le prot. no 2 du 22 juillet 1972 concernant certains produits
+agricoles transformés (RS 0.632.401.2). Il est réduit de 15 %.
 Le taux des contributions à l’exportation se calcule sur la base de la
 différence de prix Suisse – Marché mondial pour la farine de blé
 tendre. Il est réduit de 15 %.
