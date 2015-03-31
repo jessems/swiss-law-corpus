@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150201-de-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Februar 2015)
+vom 4. April 2007 (Stand am 1. April 2015)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -712,8 +712,8 @@ vom 24. Mai 2013 (AS 2013 1539), vom 24. Juni 2013 (AS 2013 2063), vom 30. Juli
 2014 (AS 2014 985), vom 23. Mai 2014 (AS 2014 1331), vom 23. Juni 2014 (AS 2014
 2071), vom 28. Juli 2014 (AS 2014 2397), vom 21. Aug. 2014 (AS 2014 2637), vom 29.
 Sept. 2014 (AS 2014 3125), vom 24. Okt. 2014 (AS 2014 3681), vom 19. Dez. 2014 (AS
-2015 21), der V des EFD vom 19. Jan. 2015 (AS 2015 309) und der V des OZD vom 22.
-Jan. 2015, in Kraft seit 1. Febr. 2015 (AS 2015 363).
+2015 21), der V des EFD vom 19. Jan. 2015 (AS 2015 309), der V des OZD vom 22. Jan.
+2015 (AS 2015 363) und vom 27. März 2015, in Kraft seit 1. April 2015 (AS 2015 995).
 
 631.012
 
@@ -1517,7 +1517,7 @@ Futtermittelanfall
 40.—
 ––.35
 10.—
-10.80
+9.60
 10.—
 
 17
@@ -4161,10 +4161,6 @@ zur Verwendung in Spitälern und Kliniken
 
 ––.10
 
-––.10
-
-40.––
-
 zur Verwendung in Spitälern und Kliniken
 
 40.––
@@ -4198,6 +4194,10 @@ Wiedergewinnung von
 Edelmetallen
 
 8.––
+
+––.10
+
+40.––
 
 27.—
 
