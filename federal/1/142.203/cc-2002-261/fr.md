@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordonnance du 22 mai 2002 sur la libre circulation des personnes entre la Suisse et l'Union européenne et ses États membres, entre la Suisse et le Royaume-Uni, ainsi qu'entre les États membres de l'Association européenne de libre-échange (Ordonnance sur la libre circulation des personnes, OLCP)"
 short: "OLCP"
 lang: "fr"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20140601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20140601-fr-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20150401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20150401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ ainsi qu’entre les Etats membres de l’Association européenne
 de libre-échange
 (Ordonnance sur l’introduction de la libre circulation des personnes,
 OLCP)
-du 22 mai 2002 (Etat le 1er juin 2014)
+du 22 mai 2002 (Etat le 1er avril 2015)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)2,
@@ -38,9 +38,11 @@ l’Association européenne de libre-échange (Convention instituant l’AELE7),
 arrête:
 
 Section 1
-Art. 1
 
 Objet et champ d’application
+
+Art. 1
+
 Objet
 (art. 10 de l’ac. sur la libre circulation des personnes et art. 10 de l’annexe K
 de la conv. instituant l’AELE)
@@ -139,11 +141,11 @@ Nouvelle teneur selon le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5533).
 RS 142.201
-Abrogé par le ch. I de l’O du 30 avril 2014, avec effet au 1er juin 2014 (RO 2014 1099).
-Introduit par le ch. I de l’O du 25 avril 2012, en vigueur depuis le 1er mai 2012
+Abrogé par le ch. I de l’O du 30 avr. 2014, avec effet au 1er juin 2014 (RO 2014 1099).
+Introduit par le ch. I de l’O du 25 avr. 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 2391).
 
-Introduction de la libre circulation des personnes. O
+O sur l’introduction de la libre circulation des personnes
 
 142.203
 
@@ -192,12 +194,12 @@ exercent une activité lucrative en Suisse dont la durée ne dépasse pas trois 
 26
 
 Introduit par le ch. I de l’O du 22 mai 2013 (RO 2013 1443). Abrogé par le ch. I
-de l’O du 30 avril 2014, avec effet au 1er juin 2014 (RO 2014 1099).
-Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
+de l’O du 30 avr. 2014, avec effet au 1er juin 2014 (RO 2014 1099).
+Nouvelle teneur selon le ch. I de l’O du 30 avr. 2014, en vigueur depuis le 1er juin 2014
 (RO 2014 1099).
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er juin 2007
 (RO 2007 2231).
-Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
+Nouvelle teneur selon le ch. I de l’O du 30 avr. 2014, en vigueur depuis le 1er juin 2014
 (RO 2014 1099).
 Etats membres au moment de la signature du prot. du 26 oct. 2004 relatif à l’extension de
 l’accord sur la libre circulation des personnes aux nouveaux Etats membres de la
@@ -271,17 +273,17 @@ ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1371)
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5533).
 RS 142.201
-Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
+Nouvelle teneur selon le ch. I de l’O du 30 avr. 2014, en vigueur depuis le 1er juin 2014
 (RO 2014 1099).
-Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
+Nouvelle teneur selon le ch. I de l’O du 30 avr. 2014, en vigueur depuis le 1er juin 2014
 (RO 2014 1099).
 RS 142.201
-Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
+Nouvelle teneur selon le ch. I de l’O du 30 avr. 2014, en vigueur depuis le 1er juin 2014
 (RO 2014 1099).
 Nouvelle teneur selon le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1825).
 
-Introduction de la libre circulation des personnes. O
+O sur l’introduction de la libre circulation des personnes
 
 142.203
 
@@ -334,7 +336,7 @@ de travail déclarée de force obligatoire (art. 9, al. 1bis, 1re phrase, OLCP).
 45
 
 RS 142.204
-Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
+Nouvelle teneur selon le ch. I de l’O du 30 avr. 2014, en vigueur depuis le 1er juin 2014
 (RO 2014 1099).
 RS 142.201
 Nouvelle teneur selon le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1er juin 2009
@@ -347,7 +349,7 @@ Nouvelle teneur selon le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1e
 RS 823.20
 RS 823.201
 Introduit par le ch. I de l’O du 13 mars 2009 (RO 2009 1825). Nouvelle teneur selon le
-ch. 1 de l’annexe à l’O du 16 avril 2013, en vigueur depuis le 15 mai 2013
+ch. 1 de l’annexe à l’O du 16 avr. 2013, en vigueur depuis le 15 mai 2013
 (RO 2013 1259).
 Introduit par le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1825).
@@ -375,6 +377,7 @@ Séjour avec exercice d’une activité lucrative48
 Art. 1049
 
 Imputation sur les nombres maximums
+
 (art. 10, par. 4 et 4c, de l’accord sur la libre circulation des personnes)50
 
 Il n’y a pas imputation sur les nombres maximums fixés en application de l’accord
@@ -393,9 +396,8 @@ Art. 1152
 
 Nombres maximums
 
-L’Office fédéral des migrations (ODM) répartit les nombres maximums fixés en
-application de l’accord sur la libre circulation des personnes pour les ressortissants
-de Bulgarie et de Roumanie.
+Le Secrétariat d’Etat aux migrations (SEM)53 répartit les nombres maximums fixés
+en application de l’accord sur la libre circulation des personnes pour les ressortissants de Bulgarie et de Roumanie.
 
 46
 47
@@ -405,67 +407,70 @@ de Bulgarie et de Roumanie.
 50
 51
 52
+53
 
 6
 
 RS 142.513
-Nouvelle teneur selon le ch. 2 de l’annexe 3 à l’O du 12 avril 2006 sur le système
+Nouvelle teneur selon le ch. 2 de l’annexe 3 à l’O du 12 avr. 2006 sur le système
 d’information central sur la migration, en vigueur depuis le 29 mai 2006
 (RO 2006 1945).
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2013 (Maintien du contingent de permis
-B UE-8), en vigueur depuis le 1er mai 2013 (RO 2013 1247).
+Nouvelle teneur selon le ch. I de l’O du 24 avr. 2013 (Maintien du contingent de permis B
+UE-8), en vigueur depuis le 1er mai 2013 (RO 2013 1247).
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er juin 2007
 (RO 2007 2231).
-Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
+Nouvelle teneur selon le ch. I de l’O du 30 avr. 2014, en vigueur depuis le 1er juin 2014
 (RO 2014 1099).
-Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
+Nouvelle teneur selon le ch. I de l’O du 30 avr. 2014, en vigueur depuis le 1er juin 2014
 (RO 2014 1099).
-Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
+Nouvelle teneur selon le ch. I de l’O du 30 avr. 2014, en vigueur depuis le 1er juin 2014
 (RO 2014 1099).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
-Introduction de la libre circulation des personnes. O
+O sur l’introduction de la libre circulation des personnes
 
 Art. 12
 
 142.203
 
 Exceptions aux nombres maximums
-(art. 10, par. 4 et 4c, et 13 de l’accord sur la libre circulation des personnes)53
 
-1 Les exceptions prévues dans la LEtr et dans l’OASA54 s’appliquent par analogie
+(art. 10, par. 4 et 4c, et 13 de l’accord sur la libre circulation des personnes)54
 
-aux nombres maximums pour les ressortissants de Bulgarie et de Roumanie.55
+1 Les exceptions prévues dans la LEtr et dans l’OASA55 s’appliquent par analogie
+aux nombres maximums pour les ressortissants de Bulgarie et de Roumanie.56
 2 Les autorisations de séjour UE/AELE qui sont délivrées aux ressortissants de
 
 Bulgarie et de Roumanie en vertu de l’art. 27, par. 3, let. a, de l’annexe I de l’accord
-sur la libre circulation des personnes ne sont pas imputées sur les nombres maximums.56
+sur la libre circulation des personnes ne sont pas imputées sur les nombres maximums.57
 3 Les ressortissants de Bulgarie et de Roumanie qui exercent une activité lucrative
 
 en tant que doctorants ou post-doctorants dans une université, une haute école ou
 une haute école spécialisée suisse ne sont pas imputés sur les nombres maximums,
-même s’ils changent d’emploi ou de profession.57
-4 Les citoyens liechtensteinois ne sont pas imputés sur les nombres maximums.58
+même s’ils changent d’emploi ou de profession.58
+4 Les citoyens liechtensteinois ne sont pas imputés sur les nombres maximums.59
 5 Les ressortissants de Bulgarie et de Roumanie peuvent être admis pour une durée
 
 maximale de quatre mois sans imputation sur les nombres maximums d’autorisations de courte durée dans la mesure où ils remplissent les conditions en matière de
 qualification figurant à l’art. 23 LEtr. Si tel n’est pas le cas, ils peuvent être admis
-dans les limites du contingent59 réservé aux autorisations de courte durée.60
+dans les limites du contingent60 réservé aux autorisations de courte durée.61
 
 Section 5
 
 Prestations de services transfrontaliers
 
-Art. 1361
+Art. 1362
 
 Services fournis dans le cadre d’un accord sur les services
 (art. 5 de l’ac. sur la libre circulation des personnes et art. 5 de l’annexe K
 de la conv. instituant l’AELE)
 
 Les personnes qui fournissent des services transfrontaliers dans le cadre d’un accord
-sur les services passé entre la Suisse et l’UE62 ou entre les Etats membres de l’AELE
+sur les services passé entre la Suisse et l’UE63 ou entre les Etats membres de l’AELE
 n’ont pas besoin d’une autorisation de séjour de courte durée UE/AELE si leur
 séjour n’excède pas 90 jours ouvrables par année civile. Si la prestation de services
-53
 54
 55
 56
@@ -475,16 +480,17 @@ séjour n’excède pas 90 jours ouvrables par année civile. Si la prestation d
 60
 61
 62
+63
 
-Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
+Nouvelle teneur selon le ch. I de l’O du 30 avr. 2014, en vigueur depuis le 1er juin 2014
 (RO 2014 1099).
 RS 142.201
-Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
+Nouvelle teneur selon le ch. I de l’O du 30 avr. 2014, en vigueur depuis le 1er juin 2014
 (RO 2014 1099).
-Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
+Nouvelle teneur selon le ch. I de l’O du 30 avr. 2014, en vigueur depuis le 1er juin 2014
 (RO 2014 1099).
 Introduit par le ch. I de l’O du 18 fév. 2004 (RO 2004 1569). Nouvelle teneur selon le
-ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014 (RO 2014 1099).
+ch. I de l’O du 30 avr. 2014, en vigueur depuis le 1er juin 2014 (RO 2014 1099).
 Introduit par le ch. II de l’O du 10 déc. 2004 (RO 2004 5397). Nouvelle teneur selon le
 ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er juin 2007 (RO 2007 2231).
 Contingents selon l’art. 10, par. 3a et 4a, de l’ac. du 21 juin 1999 sur la libre circulation
@@ -504,7 +510,7 @@ Migration
 
 dépasse 90 jours ouvrables, elles obtiennent une autorisation de séjour de courte
 durée ou de séjour UE/AELE pour la durée de la prestation de services.
-Art. 1463
+Art. 1464
 
 Prestations de services de 90 jours ouvrables au maximum
 
@@ -519,10 +525,10 @@ par une société ayant son siège statutaire, son administration centrale ou so
 une prestation de services en Suisse, ont besoin d’une autorisation de séjour de
 courte durée UE/AELE si ces prestations touchent les secteurs des services annexes
 à la culture et aménagement des paysages, de la construction et des branches qui y
-sont liées, de la surveillance et de la sécurité ou du nettoyage industriel.64
+sont liées, de la surveillance et de la sécurité ou du nettoyage industriel.65
 L’autorisation est octroyée si leur admission sert les intérêts économiques du pays et
 que le contrôle des conditions de salaire et de travail ainsi que les exigences en
-matière de qualification figurant à l’art. 23 LEtr sont respectés.65
+matière de qualification figurant à l’art. 23 LEtr sont respectés.66
 Art. 15
 
 Prestations de services de plus de 90 jours ouvrables
@@ -530,54 +536,60 @@ Prestations de services de plus de 90 jours ouvrables
 de l’appendice 1 de l’annexe K de la conv. instituant l’AELE)
 
 1 En l’absence d’accord sur les services et dans la mesure où la durée de la prestation
+
 de services dépasse 90 jours ouvrables, une autorisation de séjour de courte durée ou
 de séjour UE/AELE, au sens de l’art. 4, peut être accordée à des ressortissants de
 l’UE et de l’AELE et aux personnes visées par l’art. 2, al. 3, pour la durée de la
-prestation de services.66
-2 L’admission est régie par les dispositions de la LEtr et de l’OASA67.68
+prestation de services.67
+2 L’admission est régie par les dispositions de la LEtr et de l’OASA68.69
 
-63
 64
 65
 66
 67
 68
+69
 
 8
 
-Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avril 2006
+Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avr. 2006
 (RO 2006 923).
 Nouvelle teneur selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er mai 2011
 (RO 2011 1371).
-Nouvelle teneur de la phrase selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le
-1er juin 2014 (RO 2014 1099).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 30 avr. 2014, en vigueur depuis le 1er
+juin 2014 (RO 2014 1099).
 Nouvelle teneur selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er mai 2011
 (RO 2011 1371).
 RS 142.201
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5533).
 
-Introduction de la libre circulation des personnes. O
+O sur l’introduction de la libre circulation des personnes
 
 Section 6
+
+Séjour sans exercice d’une activité lucrative
+
 Art. 16
+
+Moyens financiers
 
 142.203
 
-Séjour sans exercice d’une activité lucrative
-Moyens financiers
 (art. 24 de l’annexe I de l’ac. sur la libre circulation des personnes et art. 23
 de l’appendice 1 de l’annexe K de la conv. instituant l’AELE)
+1 Les moyens financiers des ressortissants de l’UE et de l’AELE ainsi que des
 
-1 Les moyens financiers des ressortissants de l’UE et de l’AELE ainsi que des membres de leur famille sont réputés suffisants s’ils dépassent les prestations d’assistance
-qui seraient allouées en fonction des directives «Aide sociale: concepts et normes de
-calcul» (directives CSIAS)69, à un ressortissant suisse, éventuellement aux membres
-de sa famille, suite à la demande de l’intéressé et compte tenu de sa situation personnelle.
+membres de leur famille sont réputés suffisants s’ils dépassent les prestations
+d’assistance qui seraient allouées en fonction des directives «Aide sociale: concepts
+et normes de calcul» (directives CSIAS)70, à un ressortissant suisse, éventuellement
+aux membres de sa famille, suite à la demande de l’intéressé et compte tenu de sa
+situation personnelle.
 2 Les moyens financiers d’un ayant droit à une rente, ressortissant de l’UE ou de
 
 l’AELE ainsi que les membres de sa famille, sont réputés suffisants s’ils dépassent
 le montant donnant droit à un ressortissant suisse qui en fait la demande, éventuellement aux membres de sa famille, à des prestations complémentaires au sens de la loi
-fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité70.
+fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité71.
 Art. 17
 
 Renouvellement de l’autorisation de séjour UE/AELE
@@ -599,14 +611,16 @@ journent en Suisse moins de trois mois pour y chercher un emploi.
 2 Si la recherche d’un emploi prend plus de trois mois, ils obtiennent une autorisa-
 
 tion de séjour de courte durée UE/AELE d’une durée de validité de trois mois par
-année civile.
+année civile, pour autant qu’ils disposent des moyens financiers nécessaires à leur
+entretien.72
 3 Cette autorisation peut être prolongée jusqu’à une année au plus pour autant qu’ils
 
 soient en mesure de prouver les efforts déployés à cet effet et qu’il existe une réelle
 perspective d’engagement.
-
-69
 70
+71
+
+72
 
 Disponibles auprès de la Conférence suisse des institutions d’action sociale (CSIAS),
 Mühlenplatz 3, 3000 Berne 13.
@@ -614,6 +628,8 @@ Mühlenplatz 3, 3000 Berne 13.
 1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 685 ch. I 5 701 ch. I 6
 3371 annexe ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV.
 RO 2007 6055 art. 35]. Voir actuellement la loi du 6 oct. 2006 sur les prestations complémentaires (RS 831.30).
+Nouvelle teneur selon le ch. I de l’O du 13 mars 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 849).
 
 9
 
@@ -627,6 +643,7 @@ Destinataires de services
 de l’appendice 1 de l’annexe K de la conv. instituant l’AELE)
 
 1 Les ressortissants de l’UE et de l’AELE se rendant en Suisse pour y bénéficier de
+
 services n’ont pas besoin d’autorisation si leur séjour n’excède pas trois mois.
 2 Ils reçoivent une autorisation de séjour de courte durée ou de séjour UE/AELE si la
 
@@ -641,8 +658,8 @@ l’AELE, une autorisation de séjour UE/AELE peut être délivrée lorsque des 
 importants l’exigent.
 
 Section 7
-Exercice d’une activité lucrative par un membre de la famille71
-Art. 2172
+Exercice d’une activité lucrative par un membre de la famille73
+Art. 2174
 Les dispositions afférentes aux conditions de rémunération et de travail figurant à
 l’art. 10, par. 2b, de l’accord sur la libre circulation des personnes régissent l’accès à
 une activité lucrative des membres de la famille des ressortissants de Bulgarie et de
@@ -660,27 +677,29 @@ droit de demeurer en Suisse selon l’accord sur la libre circulation des person
 selon la Convention instituant l’AELE, reçoivent une autorisation de séjour
 UE/AELE.
 
-71
-72
+73
+74
 
 10
 
-Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avril 2006
+Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avr. 2006
 (RO 2006 923).
 Nouvelle teneur selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er mai 2011
 (RO 2011 1371).
 
-Introduction de la libre circulation des personnes. O
-
-Section 9
-Art. 23
+O sur l’introduction de la libre circulation des personnes
 
 142.203
 
+Section 9
+
 Fin du séjour, mesures d’éloignement
+
+Art. 23
+
 Disparition des conditions nécessaires à l’octroi du droit au séjour
 (art. 6, par. 6, de l’annexe I de l’ac. sur la libre circulation des personnes et art. 6, par. 6,
-de l’appendice 1 de l’annexe K de la conv. instituant l’AELE)73
+de l’appendice 1 de l’annexe K de la conv. instituant l’AELE)75
 
 1 Les autorisations de séjour de courte durée, de séjour et frontalières UE/AELE
 
@@ -688,8 +707,8 @@ peuvent être révoquées ou ne pas être prolongées, si les conditions requise
 délivrance ne sont plus remplies.
 2 L’art. 63 LEtr est applicable lors de la délivrance d’une autorisation d’établisse-
 
-ment UE/AELE.74
-Art. 2475
+ment UE/AELE.76
+Art. 2477
 
 Mesures d’éloignement
 (art. 5 de l’annexe I de l’accord sur la libre circulation des personnes et art. 5 de l’appendice 1
@@ -715,17 +734,17 @@ Art. 26
 Compétence
 
 Les autorités cantonales compétentes délivrent les autorisations visées par la présente ordonnance.
-Art. 2776
+Art. 2778
 
 Décision préalable à l’octroi de l’autorisation
 
 Avant que les autorités cantonales compétentes n’accordent à un ressortissant de
 Bulgarie ou de Roumanie une autorisation en vue de l’exercice d’une activité lucrative salariée, l’autorité cantonale du marché du travail rend une décision précisant
 
-73
-74
 75
 76
+77
+78
 
 Nouvelle teneur selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er mai 2011
 (RO 2011 1371).
@@ -733,7 +752,7 @@ Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1e
 (RO 2007 5533).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5533).
-Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avril 2006
+Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avr. 2006
 (RO 2006 923).
 
 11
@@ -742,20 +761,20 @@ Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er
 
 Migration
 
-que les conditions relatives au marché du travail sont remplies.77 La procédure est
+que les conditions relatives au marché du travail sont remplies.79 La procédure est
 régie par le droit cantonal.
-Art. 2878
+Art. 2880
 
 Contrôle des autorisations
 
-Le contrôle par l’ODM des autorisations octroyées à des ressortissants de l’UE et de
+Le contrôle par le SEM des autorisations octroyées à des ressortissants de l’UE et de
 l’AELE est régi, par analogie, par l’art. 99 LEtr ainsi que par les art. 83
-et 85 OASA79.
+et 85 OASA81.
 Art. 29
 
-Compétence de l’ODM
+Compétence du SEM
 
-L’ODM est compétent pour:
+Le SEM est compétent pour:
 a.
 
 décider des exceptions aux mesures de limitation prévues à l’art. 12, al. 1;
@@ -770,29 +789,29 @@ c.
 
 contrôler les autorisations conformément à l’art. 28.
 
-Art. 3080
+Art. 3082
 
 Section 11
 
 …
 
-Art. 3181
+Art. 3183
 
 Section 12
 
-Dispositions pénales et sanctions administratives82
+Dispositions pénales et sanctions administratives84
 
-Art. 3283
+Art. 3285
 Les sanctions administratives sont régies par l’art. 122 LEtr.
 
-77
-78
 79
 80
 81
-
 82
 83
+
+84
+85
 
 12
 
@@ -810,11 +829,11 @@ Nouvelle teneur selon le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5533).
 
-Introduction de la libre circulation des personnes. O
+O sur l’introduction de la libre circulation des personnes
 
 142.203
 
-Art. 32a84
+Art. 32a86
 Est puni d’une amende de 5000 francs au plus quiconque contrevient, intentionnellement ou par négligence, aux obligations d’annonce prévues à l’art. 9, al. 1bis.
 
 Section 13
@@ -822,14 +841,14 @@ Section 13
 Exécution
 
 Art. 33
-L’ODM surveille l’exécution de la présente ordonnance.
+Le SEM surveille l’exécution de la présente ordonnance.
 
 Section 14
 
 Abrogation du droit en vigueur
 
 Art. 34
-L’ordonnance du 23 mai 2001 sur l’introduction de la libre circulation des personnes85 est abrogée.
+L’ordonnance du 23 mai 2001 sur l’introduction de la libre circulation des personnes87 est abrogée.
 
 Section 15
 
@@ -837,12 +856,14 @@ Modifications du droit en vigueur
 
 Art. 35
 Les actes législatifs mentionnés ci-après sont modifiés comme suit:
-…86
+…88
 
 Section 16
-Art. 36
 
 Dispositions transitoires
+
+Art. 36
+
 Autorisations selon le droit actuel
 (art. 10 de l’ac. sur la libre circulation des personnes et art. 10 de l’annexe K
 de la conv. instituant l’AELE)
@@ -853,9 +874,9 @@ de la conv. instituant l’AELE)
 
 libre circulation des personnes ou par la Convention instituant l’AELE.
 
-84
-85
 86
+87
+88
 
 Introduit par le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1825).
@@ -877,12 +898,12 @@ Art. 38
 
 Réglementation transitoire
 (art. 10 de l’ac. sur la libre circulation des personnes et 26 à 34 de l’annexe I de l’ac. sur la libre
-circulation des personnes)87
+circulation des personnes)89
 
-1 …88
-2 …89
-3 …90
-3bis …91
+1 …90
+2 …91
+3 …92
+3bis …93
 4 Les dispositions transitoires afférentes à la priorité des travailleurs indigènes, au
 
 contrôle de qualification et des conditions de salaire et de travail, aux contingents
@@ -891,33 +912,32 @@ retour et aux zones frontalières figurant dans l’accord sur la libre circulat
 personnes à l’égard de la Bulgarie et de la Roumanie s’appliquent au plus durant les
 sept premières années qui suivent l’entrée en vigueur du protocole du 27 mai 2008
 relatif à l’extension de l’accord sur la libre circulation des personnes à la Bulgarie et
-la Roumanie.92
+la Roumanie.94
 5 Les dispositions transitoires afférentes aux zones frontalières figurant dans l’accord
 
 sur la libre circulation des personnes à l’égard des frontaliers ressortissants de Bulgarie et de Roumanie qui exercent une activité lucrative indépendante sur le territoire suisse s’appliquent au plus durant les sept premières années qui suivent l’entrée
 en vigueur du protocole du 27 mai 2008 relatif à l’extension de l’accord sur la libre
-circulation des personnes à la Bulgarie et la Roumanie.93
-6 …94
-7 …95
+circulation des personnes à la Bulgarie et la Roumanie.95
+6 …96
+7 …97
 
-87
-88
 89
 90
 91
-
 92
 93
+
 94
 95
+96
+97
 
 14
 
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er juin 2007
 (RO 2007 2231).
 Abrogé par le ch. I de l’O du 18 fév. 2004, avec effet au 1er juin 2004 (RO 2004 1569).
-Abrogé par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er juin 2007
-(RO 2007 2231).
+Abrogé par le ch. I de l’O du 2 mai 2007, avec effet au le 1er juin 2007 (RO 2007 2231).
 Introduit par le ch. I de l’O du 2 nov. 2005 (RO 2006 923). Abrogé par le ch. I de l’O du
 30 mars 2011, avec effet au 1er mai 2011 (RO 2011 1371).
 Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er juin 2007
@@ -927,12 +947,12 @@ Introduit par le ch. I de l’O du 13 mars 2009 (RO 2009 1825). Nouvelle teneur 
 ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1371).
 Introduit par le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er juin 2011
 (RO 2011 1371).
-Introduit par le ch. I de l’O du 25 avril 2012 (RO 2012 2391). Abrogé par le ch. I de
-l’O du 30 avril 2014, avec effet au 1er juin 2014 (RO 2014 1099).
+Introduit par le ch. I de l’O du 25 avr. 2012 (RO 2012 2391). Abrogé par le ch. I de
+l’O du 30 avr. 2014, avec effet au 1er juin 2014 (RO 2014 1099).
 Introduit par le ch. I de l’O du 22 mai 2013 (RO 2013 1443). Abrogé par le ch. I de
-l’O du 30 avril 2014, avec effet au 1er juin 2014 (RO 2014 1099).
+l’O du 30 avr. 2014, avec effet au 1er juin 2014 (RO 2014 1099).
 
-Introduction de la libre circulation des personnes. O
+O sur l’introduction de la libre circulation des personnes
 
 Section 17
 
