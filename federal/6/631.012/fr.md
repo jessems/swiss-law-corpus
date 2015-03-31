@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150201-fr-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er février 2015)
+du 4 avril 2007 (Etat le 1er avril 2015)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -86,8 +86,8 @@ douanes (DGD), ou
 bénéficiant d’un allégement douanier et assortie d’une réserve d’emploi.
 
 Chapitre 2
-Réduction des taux de droits de douane et exonération des droits
-de douane lors de la taxation
+Réduction des taux de droits de douane et exonération des droits de
+douane lors de la taxation
 Art. 3
 
 Taux de droits de douane réduits
@@ -771,8 +771,8 @@ du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
 (RO 2014 985), du 23 mai 2014 (RO 2014 1331), du 23 juin 2014 (RO 2014 2071), du
 28 juil. 2014 (RO 2014 2397), du 21 août 2014 (RO 2014 2637), du 29 sept. 2014
 (RO 2014 3125), du 24 oct. 2014 (RO 2014 3681), du 19 déc. 2014 (RO 2015 21), du
-DFF du 19 janv. 2015 (RO 2015 309) et de la DGD du 22 janv. 2015, en vigueur depuis
-le 1er fév. 2015 (RO 2015 363).
+DFF du 19 janv. 2015 (RO 2015 309), de la DGD du 22 janv. 2015 (RO 2015 363) et du
+27 mars 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 995).
 
 11
 
@@ -1676,7 +1676,7 @@ humaine sans résidus
 pour l’affouragement
 
 10.—
-10.80
+9.60
 
 10.—
 10.—
