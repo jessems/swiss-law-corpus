@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "123.21"
 title: "Verordnung über die Geschäftsführung der Amtschreibereien"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/123.21/versions/4195/show_as_json"
+version: "2015-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/123.21/versions/4375/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15643"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Geschäftsführung der Amtschreibereien
 
 (Amtschreibereiverordnung, ASV)
 
-Vom 14.05.2013 (Stand 01.08.2013)
+Vom 14.05.2013 (Stand 01.04.2015)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -95,7 +95,7 @@ beschliesst:
 
 <sup>2</sup> Die Personenbezeichnung der Parteien soll enthalten:
 
-- a) bei natürlichen Personen: den Namen, die Vornamen, das Geburtsdatum, das Geschlecht, die Angabe, ob die Person verheiratet oder nicht verheiratet ist bzw. in eingetragener Partnerschaft lebt oder nicht, den Heimatort oder die Staatszugehörigkeit, den Wohnort und die Adresse sowie bei verheirateten Frauen den angestammten Namen oder den Namen, den sie vor der Heirat trugen;
+- a)\* bei natürlichen Personen: den Namen, die Vornamen, das Geburtsdatum, das Geschlecht, den Zivilstand, den Heimatort oder die Staatszugehörigkeit, den Wohnort und die Adresse sowie bei verheirateten bzw. in eingetragener Partnerschaft lebenden Personen den angestammten Namen oder den Namen, den sie vor der Heirat bzw. vor der Eintragung der Partnerschaft trugen;
 - b) bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder den Namen, den Sitz mit Adresse und die Rechtsform, wenn diese nicht aus dem Namen oder der Firma hervorgeht, sowie die UID.
 
 ###### § 10 Stumme, gehörlose oder blinde Partei
@@ -130,7 +130,7 @@ beschliesst:
 
 ###### § 14 Grundstücke in andern Grundbuchkreisen
 
-<sup>1</sup> Bei der Beurkundung von Rechtsgeschäften über Rechte an Grundstücken, von denen sich einzelne in andern Grundbuchkreisen des Kantons befinden, hat der Amtschreiber oder die Amtschreiberin von Amtes wegen und unter Zustellung eines Auszuges aus dem beurkundeten Rechtsgeschäft die Eintragung bei den andern Grundbuchämtern zu veranlassen.
+<sup>1</sup> Bei der Beurkundung von Rechtsgeschäften über Rechte an Grundstücken, von denen sich einzelne in andern Grundbuchkreisen des Kantons befinden, nimmt der Amtschreiber oder die Amtschreiberin von Amtes wegen die Eintragung bei den andern Grundbuchämtern vor.\*
 
 ###### § 15 Mehrere Urkunden
 
@@ -365,12 +365,16 @@ GS 2013, 15
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 14.05.2013 | 01.08.2013 | Erlass | Erstfassung | GS 2013, 15 |
+| 20.10.2014 | 01.04.2015 | § 9 Abs. 2, a) | geändert | GS 2014, 45 |
+| 20.10.2014 | 01.04.2015 | § 14 Abs. 1 | geändert | GS 2014, 45 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.05.2013 | 01.08.2013 | Erstfassung | GS 2013, 15 |
+| § 9 Abs. 2, a) | 20.10.2014 | 01.04.2015 | geändert | GS 2014, 45 |
+| § 14 Abs. 1 | 20.10.2014 | 01.04.2015 | geändert | GS 2014, 45 |
 
 [^1]: BGS 211.1.
 [^2]: BGS 122.111.
