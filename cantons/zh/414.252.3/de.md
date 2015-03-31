@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.252.3"
 title: "Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2012-08-01"
-source: "https://zh.odat.ch/cc/414.252.3-077.html"
+version: "2015-04-01"
+source: "https://zh.odat.ch/cc/414.252.3-088.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23531"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -146,18 +146,20 @@ Die Departementsleitung kann Regelstudienpläne festlegen.
 
 <sup>2</sup> Wird ein Modul nicht durchgeführt, können sich Studierende für andere Wahlpflicht- oder Wahlmodule nachmelden. Nachmeldungen werden im Rahmen der organisatorischen Möglichkeiten berücksichtigt.
 
-###### § 17[^3] Anrechnung von Vorkenntnissen, Studienleistungen
+###### § 17[^5] Anrechnung von Vorkenntnissen, Studienleistungen
 
-<sup>1</sup> Studierende können Antrag auf Dispensierung von einem Modul oder Kurs stellen unter Anrechnung der entsprechenden Leistung. Die Studienleitung bewilligt den Antrag, wenn die Studierenden
+<sup>1</sup> Studierende können Antrag auf Dispensierung von einem Modul oder Kurs stellen unter Anrechnung der entsprechenden Leistung. Der Antrag ist hinreichend zu dokumentieren. Die Studienleitung bewilligt den Antrag, wenn die Studierenden
 
 - a. ausreichende Kenntnisse vom Inhalt eines Moduls oder eines Kurses nachweisen oder
 - b. andernorts entsprechende Studienleistungen erbracht haben.
 
-<sup>2</sup> Für erlassene Lehreinheiten sind keine Leistungsnachweise zu erbringen.
+<sup>2</sup> Entsprechende Studienleistungen, die andernorts erbracht worden sind, werden angerechnet, sofern sich die dabei erlangten Lernergebnisse von denjenigen des Studiengangs, für den die Anrechnung beantragt wird, nicht wesentlich unterscheiden.
 
-<sup>3</sup> Erlassene Lehreinheiten werden nicht bewertet. Sie werden für die Berechnung einer allfälligen Gesamtnote nicht berücksichtigt.
+<sup>3</sup> Für erlassene Lehreinheiten sind keine Leistungsnachweise zu erbringen.
 
-<sup>4</sup> Die Hochschulleitung legt den Zeitrahmen für Anträge auf Dispensierung fest.
+<sup>4</sup> Erlassene Lehreinheiten werden nicht bewertet. Sie werden für die Berechnung einer allfälligen Gesamtnote nicht berücksichtigt.
+
+<sup>5</sup> Die Hochschulleitung legt den Zeitrahmen für Anträge auf Dispensierung fest.
 
 ###### § 18 Wechsel des Studiengangs
 
@@ -304,6 +306,14 @@ Die Studienordnungen regeln die im Masterstudium zu absolvierenden Module.
 
 <sup>3</sup> Die Studienordnungen regeln den Einsatz von Expertinnen und Experten.
 
+###### § 34a[^6] Nachteilsausgleich
+
+<sup>1</sup> Die ZHAW gewährt Studieninteressierten und Studierenden mit Behinderung im Aufnahmeverfahren, für Studienleistungen und Leistungsnachweise die Möglichkeit, einen Antrag auf Nachteilsausgleich zu stellen.
+
+<sup>2</sup> Den Studieninteressierten und Studierenden steht ein Beratungsangebot zur Verfügung.
+
+<sup>3</sup> Die ZHAW erlässt Bestimmungen über das Verfahren, die Zuständigkeiten und weitere Einzelheiten zum Nachteilsausgleich.
+
 ###### § 35 Versäumte Leistungsnachweise – a. Unbegründet
 
 <sup>1</sup> Ein unbegründet versäumter Leistungsnachweis gilt als nicht bestanden.
@@ -378,7 +388,7 @@ Wird unredliches Verhalten nachträglich aufgedeckt, kann die ZHAW auf Antrag de
 
 <sup>2</sup> Die Modulbeschreibungen regeln die Gewichtung der Kursnoten innerhalb eines Moduls.
 
-<sup>3</sup> ...[^5]
+<sup>3</sup> ...[^7]
 
 ###### § 44 d. Modulgruppennoten
 
@@ -539,4 +549,6 @@ Zu jedem Diplom wird ein Diplomzusatz (Diploma Supplement) ausgestellt, der Anga
 [^2]: LS 414.10.
 [^3]: Fassung gemäss B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In Kraft seit 1. August 2012.
 [^4]: Eingefügt durch B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In Kraft seit 1. August 2012.
-[^5]: Aufgehoben durch B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In Kraft seit 1. August 2012.
+[^5]: Fassung gemäss B vom 9. Dezember 2014 (OS 70, 55; ABl 2014-12-19). In Kraft seit 1. April 2015.
+[^6]: Eingefügt durch B vom 9. Dezember 2014 (OS 70, 55; ABl 2014-12-19). In Kraft seit 1. April 2015.
+[^7]: Aufgehoben durch B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In Kraft seit 1. August 2012.
