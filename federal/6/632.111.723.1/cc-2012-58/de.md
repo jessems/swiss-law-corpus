@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Verordnung des EFD vom 9. Januar 2012 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20150101-de-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20150401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20150401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 9. Januar 2012 (Stand am 1. Januar 2015)
+vom 9. Januar 2012 (Stand am 1. April 2015)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 6 Absätze 2–4 und 7 Absatz 1 der
@@ -37,8 +37,8 @@ Ausfuhren nach bestimmten Ländern
 
 nach den schweizerischen Zollausschlussgebieten werden den Ausfuhren nach EUMitgliedstaaten gleichgestellt.
 2 Für ausgeführte Waren, die im Rahmen eines bilateralen Abkommens mit der
-Schweiz ins Bestimmungsland eingeführt werden, unterliegen die Ausfuhrbeitragsansätze den Bestimmungen des betreffenden Abkommens.
 
+Schweiz ins Bestimmungsland eingeführt werden, unterliegen die Ausfuhrbeitragsansätze den Bestimmungen des betreffenden Abkommens.
 Art. 3
 
 Aufhebung bisherigen Rechts
@@ -84,12 +84,12 @@ Referenzprodukt (Kurzbezeichnung)
 Anteil
 Milchfett
 
-(a )
+a 
 
 Anteil
 Milchprotein
 
-(b )
+b 
 
 ex 0402.1000
 ex 0402.2111/
@@ -137,7 +137,7 @@ in %
 Preisunterschied
 nach Kürzung
 
-Massgebender PreisunterMaximaler Preisunterschied gemäss schied Schweiz – EU
+Maximaler PreisMassgebender Preisunterunterschied gemäss schied Schweiz – EU
 6
 Prot. Nr. 2
 Fr./100 kg c EU
@@ -146,30 +146,30 @@ MMP
 VMP
 BUT
 
-204.60
-357.20
-729.90
+197.75
+356.00
+708.20
 
 15
 15
 15
 
-173.90
-303.60
-620.40
+168.10
+302.60
+601.95
 
-19.95
-170.25
-546.80
+79.30
+255.55
+665.70
 
 Massgebender Preisunterschied Schweiz –
 andere Länder
 
-( )
+ 
 
-19.95
-170.25
-546.80
+79.30
+255.55
+601.95
 
 2.2 Ausfuhren in andere Länder
 Kurzbezeichnung
@@ -179,6 +179,7 @@ VMP
 BUT
 
 4
+
 5
 6
 
@@ -195,31 +196,30 @@ in %
 Preisunterschied
 nach Kürzung
 
-199.05
-373.45
-772.00
+184.40
+360.20
+717.15
 
 15
 15
 15
 
-169.20
-317.45
-656.20
+155.90
+306.15
+609.60
 
-Fr./100 kg
+ 
 
-(c )
-Welt
+Fr./100 kg cWelt
 
-169.20
-317.45
-656.20
+155.90
+306.15
+609.60
 
-Fassung gemäss Ziff. I der V des EFD vom 2. Juni 2014 (AS 2014 1395). Bereinigt gemäss Ziff. I der V des EFD vom 6. März 2015, in Kraft seit 1. Jan. 2015 (AS 2015 855).
+Fassung gemäss Ziff. I der V des EFD vom 2. Juni 2014 (AS 2014 1395). Bereinigt gemäss Ziff. I der V des EFD vom 23. April 2015, in Kraft seit 1. April 2015
+(AS 2015 1181).
 SR 632.10 Anhang
-Prot. Nr. 2 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse vom
-22. Juli 1972 (SR 0.632.401.2).
+Prot. Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (SR 0.632.401.2).
 
 632.111.723.1
 
@@ -232,32 +232,33 @@ Ansatz in
 Fr. je 100 kg
 
 Ansatz Milchfett EU =
+
 Ansatz Milchprotein EU =
 
 MMP
 MMP
 c VMP
-− c EU
-⋅ b VMP
-EU ⋅ b
+ c EU
+ b VMP
+EU  b
 
-a VMP ⋅ b MMP − a MMP ⋅ b VMP
+a VMP  b MMP  a MMP  b VMP
 MMP
 MMP
 c VMP
-− c EU
-⋅ a VMP
-EU ⋅ a
+ c EU
+ a VMP
+EU  a
 
-b VMP ⋅ a MMP − b MMP ⋅ a VMP
-
-=
-
-604.70
+b VMP  a MMP  b MMP  a VMP
 
 =
 
-52.10
+767.50
+
+=
+
+224.00
 
 3.2 Ausfuhren in andere Länder, unter Vorbehalt von Artikel 2 Absatz 2
 Ansatz in
@@ -270,27 +271,27 @@ Ansatz Milchprotein Welt =
 MMP
 MMP
 c VMP
-− c Welt
-⋅ b VMP
-Welt ⋅ b
+ c Welt
+ b VMP
+Welt  b
 
-a VMP ⋅ b MMP − a MMP ⋅ b VMP
+a VMP  b MMP  a MMP  b VMP
 MMP
 MMP
 c VMP
-− cWelt
-⋅ a VMP
-Welt ⋅ a
+ cWelt
+ a VMP
+Welt  a
 
-b VMP ⋅ a MMP − b MMP ⋅ a VMP
-
-=
-
-752.70
+b VMP  a MMP  b MMP  a VMP
 
 =
 
-487.00
+746.50
+
+=
+
+448.20
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -305,27 +306,27 @@ Ansatz Milchprotein EU =
 VMP
 BUT
 c BUT
-− c VMP
-EU ⋅ b
-EU ⋅ b
+ c VMP
+EU  b
+EU  b
 
-a BUT ⋅ b VMP − a VMP ⋅ b BUT
+a BUT  b VMP  a VMP  b BUT
 VMP
 BUT
 c BUT
-− c VMP
-EU ⋅ a
-EU ⋅ a
+ c VMP
+EU  a
+EU  a
 
-b BUT ⋅ a VMP − b VMP ⋅ a BUT
-
-=
-
-667.00
+b BUT  a VMP  b VMP  a BUT
 
 =
 
-–12.70
+730.90
+
+=
+
+262.10
 
 3
 
@@ -344,25 +345,25 @@ Ansatz Milchprotein Welt =
 BUT
 BUT
 c Welt
-⋅ b VMP − c VMP
-Welt ⋅ b
+ b VMP  c VMP
+Welt  b
 
-a BUT ⋅ b VMP − a VMP ⋅ b BUT
+a BUT  b VMP  a VMP  b BUT
 BUT
 BUT
 c Welt
-⋅ a VMP − c VMP
-Welt ⋅ a
+ a VMP  c VMP
+Welt  a
 
-b BUT ⋅ a VMP − b VMP ⋅ a BUT
-
-=
-
-794.80
+b BUT  a VMP  b VMP  a BUT
 
 =
 
-443.20
+737.80
+
+=
+
+457.20
 
 5. Abweichend von den Ziffern 3 und 4 gelten für die nachstehend genannten
 Milchgrundstoffe folgende Ansatz-Kürzungen, sofern das verarbeitete Landwirtschaftsprodukt einen Wassergehalt von mehr als 60 Gewichtsprozent aufweist:
@@ -390,10 +391,10 @@ in EU-Mitgliedstaaten
 Für Ausfuhren
 in andere Länder
 
-17 %
+37 %
 15 %
 
-53 %
+41 %
 15 %
 
 Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe. V des EFD
@@ -407,13 +408,13 @@ Ausfuhrbeitragsansätze für andere als Milchgrundstoffe
 Die Ausfuhrbeitragsansätze für folgende landwirtschaftliche Grundstoffe betragen:
 Zolltarifnummer8
 
-1101. 0043
+1101.0043
 0048
-1102. 9044
-1103. 1199
+1102.9044
+1103.1199
 ex
 1919
-ex 1104. 1919
+ex 1104.1919
 2913
 ex
 2918
@@ -433,24 +434,24 @@ in EU-Mitgliedstaaten
 Für Ausfuhren
 in andere Länder
 
-44.00a
-44.00a
-44.00a
-44.00a
-44.00a
-44.00a
-44.00a
-44.00a
+45.80a
+45.80a
+45.80a
+45.80a
+45.80a
+45.80a
+45.80a
+45.80a
 24.50c
 
-40.40b
-40.40b
-40.40b
-40.40b
-40.40b
-40.40b
-40.40b
-40.40b
+43.20b
+43.20b
+43.20b
+43.20b
+43.20b
+43.20b
+43.20b
+43.20b
 24.50c
 
 Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz
