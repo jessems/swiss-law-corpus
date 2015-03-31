@@ -4,8 +4,8 @@ sr: "946.231.176.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/121"
 title: "Verordnung vom 26. Februar 2014 über Massnahmen gegen gewisse Personen aus der Ukraine"
 lang: "de"
-version: "2015-01-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20150113/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20150113-de-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20150401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20150401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ aus der Ukraine
 
 946.231.176.7
 
-vom 26. Februar 2014 (Stand am 13. Januar 2015)
+vom 26. Februar 2014 (Stand am 1. April 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -30,6 +30,7 @@ Sperrung von Geldern und wirtschaftlichen Ressourcen
 
 trolle der natürlichen Personen, Unternehmen und Organisationen gemäss Anhang
 befinden, sind gesperrt.
+
 2 Ausnahmsweise kann die Direktion für Völkerrecht (DV) des Eidgenössischen
 
 Departements für auswärtige Angelegenheiten (EDA) nach Rücksprache mit den
@@ -91,6 +92,7 @@ Meldepflichten
 
 lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
 nach Artikel 1 Absatz 1 fallen, müssen dies der DV unverzüglich melden.
+
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
@@ -101,8 +103,8 @@ Art. 5
 
 Artikel 1 Absatz 1 verfügt oder diese ins Ausland überweist, wird mit Busse von bis
 zum zehnfachen Betrag dieser Gelder oder wirtschaftlichen Ressourcen bestraft.
-2 Wer vorsätzlich oder fahrlässig die Meldepflichten verletzt, wird mit Busse bis zu
 
+2 Wer vorsätzlich oder fahrlässig die Meldepflichten verletzt, wird mit Busse bis zu
 20 000 Franken bestraft.
 3 Das Bundesgesetz vom 22. März 19742 über das Verwaltungsstrafrecht ist an-
 
@@ -167,13 +169,13 @@ Volodymyr Vasylovych KOZAK, geboren am 9. August 1959,
 ehemaliger Minister für Infrastruktur
 Olena Leonidivna LUKASH, geboren am 12. November 1976,
 ehemalige Justizministerin
-
 3
 
 4
 
-Bereinigt gemäss Ziff. I der V des EDA vom 7. März 2014 (AS 2014 635) und Ziff. I und
-II der V des EDA vom 29. Dez. 2014, in Kraft seit 13. Jan. 2015 (AS 2015 51).
+Bereinigt gemäss Ziff. I der V des EDA vom 7. März 2014 (AS 2014 635), Ziff. I und II
+der V des EDA vom 29. Dez. 2014 (AS 2015 51) und Ziff. I der V des EDA vom
+13. März 2015, in Kraft seit 1. April 2015 (AS 2015 937).
 
 Massnahmen gegen gewisse Personen aus der Ukraine. V
 
@@ -195,12 +197,8 @@ Vitaly Yuriyovych ZAKHARCHENKO, geboren am 20. Januar 1963,
 ehemaliger Innenminister
 Oleksii Mykolayovych AZAROV,
 Sohn des ehemaligen Premierministers Azarov
-Ihor Oleksandrovych KALININ, geboren am 28. Dezember 1959,
-ehemaliger Berater des Staatspräsidenten der Ukraine
 Serhiy Vitaliyovych KURCHENKO, geboren am 21. September 1985,
 Geschäftsmann
-Andriy Volodymyrovych PORTNOV, geboren am 27. Oktober 1973,
-ehemaliger Berater des Staatspräsidenten der Ukraine
 Artem Viktorovych PSHONKA, geboren 19. März 1976,
 Sohn des ehemaligen Generalstaatsanwalts, stellvertretender Fraktionschef der
 Partei der Regionen im Werchowna Rada (ukrainisches Parlament)
@@ -208,8 +206,6 @@ Viktor Ivanovych RATUSHNIAK, geboren am 16. Oktober 1959,
 ehemaliger stellvertretender Innenminister
 Dmytro Volodymyrovych TABACHNYK, geboren 28. November 1963,
 ehemaliger Minister für Bildung und Wissenschaft
-Oleksandr Hryhorovych YAKYMENKO, geboren am 22. Dezember 1964,
-ehemaliger Leiter des Sicherheitsdienstes der Ukraine
 Viktor Viktorovych Yanukovych, geboren 16. Juli 1981,
 Sohn des ehemaligen Staatspräsidenten, Mitglied der Werchowna Rada
 (ukrainisches Parlament)
