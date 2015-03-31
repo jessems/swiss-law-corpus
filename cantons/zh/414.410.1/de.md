@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.410.1"
 title: "Weisung zu den Professuren an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2011-12-01"
-source: "https://www.lexfind.ch/tolv/133657/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/133659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23839"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Positionskriterien
 a. Thematische Positionskriterien
 1 Professorenstellen dienen der nationalen und internationalen Profilierung und Vernetzung der Pädagogischen Hochschule Zürich
 (PHZH).
-1. 1. 12 - 75
+1. 7. 15 - 89
 
 1
 
@@ -121,7 +121,7 @@ oder Experten beiziehen.
 der jährlichen Reportings der Stelleninhaberin oder des Stelleninhabers überprüft und wenn nötig angepasst.
 3 Die Aufhebung einer Professorenstelle setzt eine Evaluation voraus.
 
-1. 1. 12 - 75
+1. 7. 15 - 89
 
 3
 
@@ -150,35 +150,34 @@ ausgeschrieben werden.
 
 Ernennungskommission
 
-§ 16. 1 Die Kommission setzt sich zusammen aus:
-a. der Abteilungs- oder Zentrumsleitung, der die Professorenstelle
-nicht zugeordnet ist (Vorsitz),
+§ 16. 1 Die Kommission setzt sich zusammen aus:4
+a. der Prorektorin oder dem Prorektor, der oder dem die Professorenstelle zugeordnet ist (Vorsitz),
 b. der Abteilungs- oder Zentrumsleitung, der die Professorenstelle
 zugeordnet ist,
-c. zwei Bereichsleitungen bzw. Forschungsgruppenleitungen aus einem
-Fachgebiet des Forschungsclusters,
-d. einer Dozierendenvertretung aus einem Fachgebiet des Forschungsclusters,
-e. einer Mittelbauvertretung aus einem Fachgebiet des Forschungsclusters,
-f. einer Vertreterin oder eines Vertreters der Studierenden.
+c. einer Abteilungs- oder Zentrumsleitung aus dem anderen Prorektorat,
+d. zwei fachlich versierten Dozentinnen oder Dozenten der PHZH,
+vorzugsweise Bereichsleitungen oder Forschungsgruppenleitungen,
+e. einer Dozierendenvertretung aus einem Fachgebiet des Forschungsclusters,
+f. einer Mittelbauvertretung aus einem Fachgebiet des Forschungsclusters,
+g. einer Vertreterin oder einem Vertreter der Studierenden.
 2 Die Hochschulleitung kann in begründeten Fällen andere Personen bezeichnen.
 3 Zwei durch die Vorsitzende oder den Vorsitzenden beigezogene
 externe Expertinnen oder Experten aus dem Fachgebiet der Professur
 überprüfen die Bewerbungsdossiers und beurteilen den wissenschaftlichen Leistungsausweis und das wissenschaftliche Potenzial der Kandidatin oder des Kandidaten. Sie erstellen einen Bericht und geben der
 Ernennungskommission eine Empfehlung ab.
 
-Aufgaben der
-Ernennungskommission
-
-§ 17. 1 Das Ernennungsverfahren beinhaltet folgende Schritte:
-a. Sichtung der Bewerbungen (erübrigt sich beim direkten Ernennungsverfahren),
-b. Besprechung der valablen Bewerbungen,
-c. Interview mit ausgewählten Kandidatinnen oder Kandidaten,
 4
 
 Weisung zu den Professuren an der PHZH
 
 414.410.1
 
+§ 17. 1 Das Ernennungsverfahren beinhaltet folgende Schritte:
+Aufgaben der
+a. Sichtung der Bewerbungen (erübrigt sich beim direkten Ernennungs- Ernennungskommission
+verfahren),
+b. Besprechung der valablen Bewerbungen,
+c. Interview mit ausgewählten Kandidatinnen oder Kandidaten,
 d. fachliche Präsentation der Kandidatinnen oder Kandidaten (Seminar, Vorlesung, Kolloquium, Probelektion o. Ä.),
 e. Entscheidungssitzung,
 f. Antragstellung an die Hochschulleitung (wenn möglich aufgrund
@@ -201,8 +200,10 @@ rat. Ein Merkblatt regelt den hochschulinternen Prozess.
 OS 66, 855; Begründung siehe ABl 2011, 2958.
 Inkrafttreten: 1. Dezember 2011.
 3 LS 414.112.2.
+4 Fassung gemäss B vom 9. März 2015 (OS 70, 175; ABl 2015-04-10). In Kraft
+seit 1. April 2015.
 2
 
-1. 1. 12 - 75
+1. 7. 15 - 89
 
 5
