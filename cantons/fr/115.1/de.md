@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/24775/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/24777/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "pdf"
 ---
@@ -205,11 +205,11 @@ Abstimmungsvorgängen mitwirken.
 
 4
 
+115.1
+
 Politische Rechte – G
 
 Art. 8
-
-115.1
 
 Amtszwang und Dispens
 
@@ -235,9 +235,16 @@ g) das Personal der Staatskanzlei, der Oberämter und des für die
 politischen Rechte zuständigen Amts 1).
 3 Der Gemeinderat kann Personen, die einen wichtigen Verhinderungsgrund
 nachweisen, auf ihr schriftliches Gesuch hin dispensieren.
-1) Heute: Generalsekretariat der Direktion der Institutionen und der Land- und
+1) Heute:
 
-Forstwirtschaft.
+Amt für
+Zivilstandswesen.
+
+institutionelle
+
+Angelegenheiten, Einbürgerungen
+
+und
 
 Art. 9
 Unvereinbarkeit
