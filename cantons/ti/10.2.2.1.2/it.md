@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "10.2.2.1.2"
 title: "Decreto esecutivo concernente la riscossione e i tassi d’interesse delle imposte cantonali valevole per il 2015"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/128714/it"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/128715/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22928"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Decreto esecutivo
 concernente la riscossione e i tassi d’interesse delle imposte cantonali
 valevole per il 2015
-(del 10 dicembre 2014)
+(del 25 marzo 2015)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visto l’articolo 322 della Legge tributaria del 21 giugno 1994 (denominata qui di seguito LT);
@@ -62,7 +62,7 @@ L’imposta preventiva sui crediti fiscali sorti nel 2014 è accreditata nel con
 d’imposta del medesimo anno con valuta 30 giorni dopo l’intimazione della rata a conguaglio.
 Versamenti e restituzioni per imposte e interessi
 al contribuente, modalità e addebito delle spese
-1I versamenti e le restituzioni per imposte e interessi fino a 200.– franchi possono
+1I versamenti e le restituzioni per imposte e interessi fino a 200.- franchi possono
 Art. 5
 essere accreditati sulla partita fiscale del contribuente; fatta riserva dell’articolo 8; su tali accrediti è
 riconosciuto un interesse rimunerativo al tasso stabilito dall’articolo 3.
@@ -86,7 +86,7 @@ nel caso di restituzione di eccedenze.
 Importi minimi: rinuncia alla riscossione
 (art. 243a LT)
 Art. 8
-Gli interessi rimunerativi e di ritardo fino ad un importo di 20.– franchi non sono
+Gli interessi rimunerativi e di ritardo fino ad un importo di 20.- franchi non sono
 conteggiati.
 Validità temporale dei tassi di interesse
 1I tassi d’interesse rimunerativi degli articoli 2, 3 e 11 si applicano a tutti i crediti fiscali
@@ -108,78 +108,91 @@ Interesse rimunerativo sulle eccedenze da deposito
 (art. 253a LT)
 Art. 11
 Sulla parte di deposito che eccede l’imposta sugli utili immobiliari è corrisposto un
-interesse rimunerativo annuo dell’1.0% dal giorno in cui è pervenuto il pagamento fino al giorno
+interesse rimunerativo annuo dello 0.25% dal giorno in cui è pervenuto il pagamento fino al giorno
 della restituzione.
 Entrata in vigore
 1Questo decreto è pubblicato unitamente al suo allegato nel Bollettino ufficiale delle
 Art. 12
 leggi e degli atti esecutivi.
-2Esso entra in vigore il 1. gennaio 2015 e si applica nell’anno civile 2015 alle imposte dovute per
-gli anni fiscali 1995 e seguenti.
+2Esso entra in vigore il 1° aprile 2015 e si applica per l’anno civile 2015 a partire dalla medesima
+data.
 Tabella riassuntiva concernente i tassi d’interesse rimunerativi e di ritardo
 
 Periodo
-Anno
-civile*
+Anno civile*
 
 Interesse Interesse
+Interesse
+Interesse
 di ritardo rimunerativo sul
-(in %)
-rimborso delle
-somme riscosse in
-eccedenza (in %)
-
-Interesse
-Interesse
 rimunerativo sui
 rimunerativo
-pagamenti anticipati sul rimborso
-dal contribuente e delle
-sulle restituzioni di eccedenze da
+(in %)
+rimborso delle
+pagamenti
+sul rimborso
+somme riscosse in anticipati dal
+delle
+eccedenza (in %) contribuente e
+eccedenze da
+sulle restituzioni di deposito (in
 un’imposta non
-deposito (in %)
+%)
 dovuta o dovuta
 solo in parte (in %)
 
 2015
+2.5
+(dal 01.04.
+al
+31.12.2015)
+2015
+2.5
+(dal 01.01
+al
+
+1.5
+
+0.25
+
+0.25
+
+1.5
+
+0.25
+
+1
+
+31.03.2015)
 2014
+2.5
+1.5
+0.25
+1.5
 2013
+2.5
+1.5
+0.25
 2012
+2.5
+2.5
+1
 2011
+2.5
+2.5
+1
 2010
+3
+3
+1
 2009
+3
+3
+1.5
 2008
-
-2.5
-2.5
-2.5
-2.5
-2.5
 3
 3
-3
-
-0.25
-0.25
-0.25
-1
-1
-1
-1.5
 2
-
-1.5
-1.5
-1.5
-2.5
-2.5
-3
-3
-3
-
-1
-1.5
-
 2007
 3
 3
@@ -232,8 +245,8 @@ solo in parte (in %)
 5
 5
 3.5
-* A partire dal 1° gennaio 1995, gli interessi sono calcolati in base al tasso valido per ogni anno
-civile. Ai periodi fiscali antecedenti tale data sono applicati i tassi di interesse stabiliti dagli appositi
-decreti esecutivi del Consiglio di Stato.
+* A partire dal 1° gennaio 1995, gli interessi sono calcolati in base ai tassi validi per ogni anno
+civile o parte di esso. Ai periodi fiscali antecedenti tale data sono applicati i tassi di interesse
+stabiliti dagli appositi decreti esecutivi del Consiglio di Stato.
 
-Pubblicato nel BU 2014, 513.
+Pubblicato nel BU 2015, 94.
