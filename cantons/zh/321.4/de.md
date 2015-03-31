@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.4"
 title: "Verordnung über psychiatrische und psychologische Gutachten in Straf- und Zivilverfahren"
 lang: "de"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/125738/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/125740/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22516"
 format: "pdf"
 ---
@@ -39,10 +39,11 @@ a. in Strafverfahren gegen Erwachsene,
 b. im Justizvollzug im Hinblick auf Vollzugsentscheide,
 c. zur Beurteilung der Glaubhaftigkeit von Aussagen in Straf- und
 Zivilverfahren,
-d. zur gerichtlichen Beurteilung der fürsorgerischen Freiheitsentziehung in Fällen einer möglichen schwerwiegenden Fremdgefährdung
+d.13 zur gerichtlichen Beurteilung der fürsorgerischen Unterbringung
+in Fällen einer möglichen schwerwiegenden Fremdgefährdung
 durch Begehung von Straftaten gemäss Art. 10 Abs. 2 StGB10.
 
-1. 7. 14 - 85
+1. 4. 15 - 88
 
 1
 
@@ -125,7 +126,7 @@ a. Gutachten zur Beurteilung komplexer Problemstellungen oder Risiken, namentlic
 stationären Massnahme im Sinne der Art. 64 und 59 Abs. 3 StGB10,
 3. wenn aufgrund der Aktenlage Anzeichen für eine besondere
 oder erhöhte Gemeingefährlichkeit der zu begutachtenden Person bestehen,
-1. 7. 14 - 85
+1. 4. 15 - 88
 
 3
 
@@ -141,26 +142,25 @@ Eintragungsvoraussetzungen
 a. Grundsatz
 
 § 11. 1 Die Eintragung in das Sachverständigenverzeichnis setzt
-voraus, dass die einzutragende Person
-a. über einen eidgenössischen oder eidgenössisch anerkannten ausländischen Facharzttitel für Psychiatrie und Psychotherapie verfügt und eine Berufsausübungsbewilligung innehat oder einer Institution gemäss § 15 angehört, oder
-b.11 gemäss § 25 Abs. 1 und 2 des Gesundheitsgesetzes vom 2. April
-20079 über eine Bewilligung des Kantons Zürich zur Ausübung
-der Psychotherapie in eigener fachlicher Verantwortung verfügt
-bzw. ohne Bewilligung dazu berechtigt ist.
+voraus, dass die einzutragende Person13
+a. über einen eidgenössischen oder eidgenössisch anerkannten ausländischen Facharzttitel für Psychiatrie und Psychotherapie verfügt
+und
+b. eine Berufsausübungsbewilligung innehat oder einer Institution
+gemäss § 15 angehört.
 2 Die einzutragende Person muss ausserdem über einen guten Leumund und die persönliche Eignung zur Sachverständigentätigkeit verfügen und ausreichende Erfahrung in der gutachterlichen Tätigkeit
 nachweisen.
 3 Über ausreichende Erfahrung verfügt, wer zehn Gutachten erstellt
 hat, die den Richtlinien der Fachkommission und den Anforderungen
 der forensischen Lehre entsprechen.
 
-b. Besondere
-Voraussetzungen
+b. Gutachten
+gemäss § 10
+Abs. 2 lit. a
 
-§ 12. 1 Die Eintragung in das Sachverständigenverzeichnis für die
-Erstellung von Gutachten gemäss § 10 Abs. 2 lit. a steht nur Personen
-offen, die über einen eidgenössischen oder eidgenössisch anerkannten
-ausländischen Facharzttitel für Psychiatrie und Psychotherapie verfügen. Sie setzt zusätzlich zu den Voraussetzungen gemäss § 11 voraus,
-dass die einzutragende Person
+§ 12.13 1 Die Eintragung in das Sachverständigenverzeichnis für
+die Erstellung von Gutachten gemäss § 10 Abs. 2 lit. a setzt zusätzlich
+zu den Voraussetzungen gemäss § 11 voraus, dass die einzutragende
+Person
 a. in leitender Stellung in der forensischen Psychiatrie tätig ist oder
 über mindestens zehn Jahre Berufserfahrung in diesem Bereich
 verfügt,
@@ -169,6 +169,7 @@ Risk Assessment» oder «Forensic Expert Assessment» der Universität Zürich o
 Qualifikationen,
 c. mindestens fünf Gutachten im Sinne von § 10 Abs. 2 lit. a verfasst
 hat und
+d. über vertiefte Kenntnisse des Straf- und Massnahmenvollzugs verfügt.
 
 4
 
@@ -176,13 +177,21 @@ PPGV
 
 321.4
 
-d. über vertiefte Kenntnisse des Straf- und Massnahmenvollzugs verfügt.
 2 Werden neue Zertifikate, Weiterbildungsangebote oder Fachtitel
 im Sinne von Abs. 1 eingeführt, kann die Fachkommission die eingetragenen Sachverständigen verpflichten, innert fünf Jahren entsprechend ergänzende Nachweise zu erbringen. Sie trifft hierfür im Einzelfall die erforderlichen Anordnungen.
-3 Für die Erstellung von Gutachten gemäss § 10 Abs. 2 lit. b wird
-im Sachverständigenverzeichnis eingetragen, wer zusätzlich zu den
-Voraussetzungen gemäss § 11 eine anerkannte Ausbildung als Aussagepsychologin bzw. Aussagepsychologe abgeschlossen hat.
-§ 13. 1 Die Fachkommission lässt eine Person, die sich eintragen c. Kandidatur
+3 Eingetragene Sachverständige ohne ausreichende Berufserfahrung
+gemäss Abs. 1 lit. a, die aus ihrer leitenden Stellung ausscheiden, können der Fachkommission schriftlich die Aufrechterhaltung des Eintrags beantragen. Die Fachkommission legt im Einzelfall fest, welche
+Erfahrungs- und Eignungsnachweise zu erbringen sind, und entscheidet über die Aufrechterhaltung der Eintragung.
+
+§ 12 a.12 1 Die Eintragung in das Sachverständigenverzeichnis für c. Gutachten
+die Erstellung von Gutachten gemäss § 10 Abs. 2 lit. b setzt zusätzlich gemäss § 10
+zu den gemäss § 11 genannten Voraussetzungen voraus, dass die ein- Abs. 2 lit. b
+zutragende Person eine anerkannte Ausbildung in Aussagepsychologie abgeschlossen hat.
+2 Für die Erstellung von Gutachten gemäss § 10 Abs. 2 lit. b können
+auch Psychologinnen und Psychologen in das Sachverständigenverzeichnis eingetragen werden, wenn sie gemäss § 25 Abs. 1 und 2 des
+Gesundheitsgesetzes vom 2. April 20079 über eine Bewilligung des Kantons Zürich zur Ausübung der Psychotherapie in eigener fachlicher
+Verantwortung verfügen bzw. ohne Bewilligung dazu berechtigt sind.
+§ 13. 1 Die Fachkommission lässt eine Person, die sich eintragen Kandidatur13
 lassen will und die erforderliche Anzahl Gutachten im Sinne der §§ 11
 und 12 nicht vorweisen kann, für längstens fünf Jahre als Kandidatin
 oder Kandidat zu.
@@ -194,15 +203,8 @@ unter Aufsicht aus. Sie weisen bei der Auftragsannahme auf die Aufsichtsperson h
 5 Die Fachkommission kann im Einzelfall auf die Kandidatur verzichten oder die Zahl der erforderlichen Gutachten herabsetzen. Dies
 gilt insbesondere, wenn die besonderen Voraussetzungen im Sinne von
 § 12 Abs. 1 lit. b nachgewiesen sind.
-§ 14. 1 Wer in das Sachverständigenverzeichnis eingetragen wer- Eintragung
-den will, stellt einen schriftlichen Antrag, unter Beilage der von der a. Verfahren
-Fachkommission bezeichneten Unterlagen. Der Antrag kann auf die
-Sachverständigentätigkeit für bestimmte Fachgebiete oder Aufgabenstellungen beschränkt werden.
-2 Die einzutragende Person erklärt schriftlich, dass sie
-a. mit Abklärungen zu ihrem Leumund und ihrer Eignung einverstanden ist,
-b. sich auf den Gebieten der forensischen Psychiatrie, der Psychologie und des Strafrechts weiterbildet,
-c. Gutachten in Übereinstimmung mit den anerkannten Anforderungen der forensischen Lehre und Forschung erstellt.
-1. 7. 14 - 85
+
+1. 4. 15 - 88
 
 5
 
@@ -210,6 +212,16 @@ c. Gutachten in Übereinstimmung mit den anerkannten Anforderungen der forensisc
 
 PPGV
 
+Eintragung
+a. Verfahren
+
+§ 14. 1 Wer in das Sachverständigenverzeichnis eingetragen werden will, stellt einen schriftlichen Antrag, unter Beilage der von der
+Fachkommission bezeichneten Unterlagen. Der Antrag kann auf die
+Sachverständigentätigkeit für bestimmte Fachgebiete oder Aufgabenstellungen beschränkt werden.
+2 Die einzutragende Person erklärt schriftlich, dass sie
+a. mit Abklärungen zu ihrem Leumund und ihrer Eignung einverstanden ist,
+b. sich auf den Gebieten der forensischen Psychiatrie, der Psychologie und des Strafrechts weiterbildet,
+c. Gutachten in Übereinstimmung mit den anerkannten Anforderungen der forensischen Lehre und Forschung erstellt.
 3 Die Fachkommission kann zur Beurteilung der Qualifikation der
 einzutragenden Person aussenstehende Fachpersonen beiziehen.
 4 Das Verfahren vor der Fachkommission ist kostenlos.
@@ -219,12 +231,13 @@ von
 Institutionen
 
 § 15. 1 Chefärztinnen und Chefärzte, leitende Ärztinnen und Ärzte,
-hauptamtlich im forensisch-psychiatrischen Bereich tätige Oberärztinnen und Oberärzte der kantonalen psychiatrischen Kliniken und Polikliniken sowie der Kliniken mit einem regionalen Versorgungsauftrag
-werden auf Antrag unabhängig von den Voraussetzungen gemäss den
-§§ 11–13 in das Sachverständigenverzeichnis eingetragen, wenn sie sich
-zur Übernahme entsprechender Gutachtensaufträge bereit erklären.
+hauptamtlich im forensisch-psychiatrischen Bereich tätige Oberärztinnen und Oberärzte der psychiatrischen Kliniken und Polikliniken
+im Kanton Zürich gemäss der Zürcher Spitalliste Psychiatrie können
+auf Antrag unabhängig vom formellen Nachweis der Voraussetzungen
+gemäss § 11 Abs. 2 und 3 in das Sachverständigenverzeichnis eingetragen werden, wenn sie sich zur Übernahme entsprechender Gutachtensaufträge bereit erklären.13
 2 Für die Eintragung in das Sachverständigenverzeichnis gemäss
-§ 10 Abs. 2 lit. a gelten die Voraussetzungen gemäss § 12.
+§ 10 Abs. 2 lit. a und b müssen sie alle Voraussetzungen gemäss §§ 11–
+12 a nachweisen.13
 3 Scheiden Sachverständige aus ihrer Funktion gemäss Abs. 1 aus,
 können sie der Fachkommission schriftlich die Aufrechterhaltung des
 Eintrags beantragen. Die Fachkommission entscheidet im Einzelfall
@@ -241,10 +254,14 @@ c. Aus- und Fortbildung, berufliche Qualifikationen, gesundheitsrechtliche Bewil
 d. Umfang der Sachverständigeneignung gemäss § 10 Abs. 2,
 e. beschränkende Anordnungen gemäss § 22,
 f. eine vorsorgliche Sperrung gemäss § 21.
+6
 
-d. Wirkung
+PPGV
 
-§ 17. 1 Die öffentlichen Organe erteilen die Sachverständigenaufträge an eingetragene Personen.
+321.4
+
+§ 17. 1 Die öffentlichen Organe erteilen die Sachverständigenauf- d. Wirkung
+träge an eingetragene Personen.
 2 Sie können Sachverständigenaufträge ausnahmsweise nicht eingetragenen Personen erteilen, wenn
 a. keine eingetragene Person zur Verfügung steht, oder
 b. besondere Umstände es verlangen.
@@ -253,12 +270,6 @@ die Auftragserteilung der Fachkommission und kann deren Einschätzung zur nicht 
 4 Die Aufnahme in das Sachverständigenverzeichnis begründet
 keinen Anspruch auf Erteilung und keine Pflicht zur Übernahme von
 Sachverständigenaufträgen.
-6
-
-PPGV
-
-321.4
-
 § 18. 1 Der Eintrag im Sachverständigenverzeichnis wird gelöscht, e. Löschung
 wenn die eingetragene Person
 a. dies beantragt,
@@ -281,20 +292,21 @@ Kopie zu.
 § 20. 1 Die Fachkommission prüft beanstandete Gutachten, klärt b. Abklärungen
 ihr mitgeteilte Sachverhalte ab und lädt die betroffene Person zur Stellungnahme ein. Sie kann entsprechende Abklärungen auch von sich
 aus veranlassen.
-2 Sie ist berechtigt, bei den öffentlichen Organen Kopien von Gutachten anzufordern. Steht die fachliche Eignung einer Person infrage,
-kann die Fachkommission aussenstehende Fachpersonen beiziehen.
-3 Betreffen die Abklärungen Angehörige von Institutionen, informiert die Fachkommission deren Leitung. In Fällen schwerwiegender
-Pflichtverletzungen informiert sie überdies die Gesundheitsdirektion.
-4 Die Verfahrenshoheit der zuständigen öffentlichen Organe in
-hängigen Verfahren bleibt gewahrt.
 
-1. 7. 14 - 85
+1. 4. 15 - 88
 
 7
 
 321.4
 
 PPGV
+
+2 Sie ist berechtigt, bei den öffentlichen Organen Kopien von Gutachten anzufordern. Steht die fachliche Eignung einer Person infrage,
+kann die Fachkommission aussenstehende Fachpersonen beiziehen.
+3 Betreffen die Abklärungen Angehörige von Institutionen, informiert die Fachkommission deren Leitung. In Fällen schwerwiegender
+Pflichtverletzungen informiert sie überdies die Gesundheitsdirektion.
+4 Die Verfahrenshoheit der zuständigen öffentlichen Organe in
+hängigen Verfahren bleibt gewahrt.
 
 c. Vorsorgliche
 Sperrung
@@ -324,38 +336,36 @@ Abklärungen der mitteilenden Behörde schriftlich mit und sorgt, soweit notwend
 Einsicht in das
 Sachverständigenverzeichnis
 
-§ 24. Einsicht in das Sachverständigenverzeichnis haben
-a. öffentliche Organe gemäss § 2,
-b. die eingetragene Person in Bezug auf ihren Eintrag,
-c. Verfahrensparteien sowie die im Kanton Zürich tätigen Anwältinnen und Anwälte, die Personen in Verfahren im Sinne von § 2 vertreten, bei der für das Verfahren zuständigen Behörde,
-d. die Mitglieder der Fachkommission.
+a.
+b.
+c.
 
+d.
 Rechtsschutz
 
+§ 24. Einsicht in das Sachverständigenverzeichnis haben
+öffentliche Organe gemäss § 2,
+die eingetragene Person in Bezug auf ihren Eintrag,
+Verfahrensparteien sowie die im Kanton Zürich tätigen Anwältinnen und Anwälte, die Personen in Verfahren im Sinne von § 2 vertreten, bei der für das Verfahren zuständigen Behörde,
+die Mitglieder der Fachkommission.
+
 § 25. Gegen Entscheide der Fachkommission oder deren Ausschüsse ist der Rekurs nach §§ 19 ff. VRG3 an die Verwaltungskommission des Obergerichts zulässig.
-
-D. Auftragserteilung und -erfüllung
-§ 26.
-
-Pflichten der
-Auftraggeber
-
 8
-
-1
-
-Die Auftragserteilung erfolgt schriftlich.
 
 PPGV
 
 321.4
 
-2
-
-Sie enthält Angaben
+D. Auftragserteilung und -erfüllung
+§ 26. 1 Die Auftragserteilung erfolgt schriftlich.
+2 Sie enthält Angaben
 a. zum Abgabetermin,
 b. zu den Entschädigungsbedingungen,
 c. zu einem allfälligen Kostendach.
+
+Pflichten der
+Auftraggeber
+
 § 27. 1 Die beauftragte sachverständige Person ist für die fach- Pflichten der
 gerechte Begutachtung persönlich verantwortlich. Eine interne Weiter- Beauftragten
 leitung des Auftrags ist nur mit ausdrücklicher Zustimmung des Auftrag gebenden Organs und nur an sachverständige Personen gemäss
@@ -374,16 +384,11 @@ die Entschädigungsverordnung der obersten Gerichte vom 11. Juni
 20027 Anwendung.
 
 E. Gutachten des Instituts für Rechtsmedizin der Universität Zürich
-§ 29. 1 Dem Institut für Rechtsmedizin können unabhängig von
-Eintragungen seiner Mitarbeitenden im Sachverständigenverzeichnis
-Aufträge für Gutachten gemäss § 10 Abs. 2 lit. c erteilt werden.
-2 Die Gutachten werden in der Hauptverantwortung von Abteilungsleiterinnen und Abteilungsleitern, Oberärztinnen und Oberärzten und
-wissenschaftlichen Mitarbeitenden mbA erstellt, die über einen Facharzttitel für Rechtsmedizin oder Psychiatrie verfügen oder als praktische Ärztinnen und Ärzte FMH mindestens zehn Jahre forensische
-Berufserfahrung und entsprechende Erfahrung in der Gutachtertätigkeit aufweisen.
-3 Im Übrigen gelten die Bestimmungen über die Auftragserteilung
-und -erfüllung sinngemäss.
+§ 29.13 Den Mitarbeitenden des Instituts für Rechtsmedizin, die
+über einen Facharzttitel für Psychiatrie und Psychotherapie verfügen,
+können unabhängig von deren Eintragung im Sachverständigenverzeichnis Aufträge für Gutachten gemäss § 10 Abs. 2 lit. c erteilt werden.
 
-1. 7. 14 - 85
+1. 4. 15 - 88
 
 9
 
@@ -414,6 +419,10 @@ Inkrafttreten: 1. März 2011.
 10 SR 311.0.
 11 Fassung gemäss RRB vom 5. Februar 2014 und Beschluss des Obergerichts
 vom 5. März 2014 (OS 69, 185; ABl 2014-02-14). In Kraft seit 1. Mai 2014.
+12 Eingefügt durch RRB vom 26. November 2014 und Beschluss des Obergerichts
+vom 3. Dezember 2014 (OS 70, 9; ABl 2014-12-12). In Kraft seit 1. April 2015.
+13 Fassung gemäss RRB vom 26. November 2014 und Beschluss des Obergerichts
+vom 3. Dezember 2014 (OS 70, 9; ABl 2014-12-12). In Kraft seit 1. April 2015.
 2
 
 10
