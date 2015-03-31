@@ -1,0 +1,35 @@
+---
+jurisdiction: "CH"
+sr: "412.101.221.25"
+eli: "https://fedlex.data.admin.ch/eli/cc/2015/160"
+title: "Ordinanza della SEFRI del 10 febbraio 2015 sulla formazione professionale di base Operatrice/Operatore in orologeria con certificato federale di formazione pratica (CFP)"
+lang: "it"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/160/20150401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-160-20150401-it-pdf-a.pdf"
+format: "pdf"
+---
+
+412.101.221.25
+Ordinanza della SEFRI
+sulla formazione professionale di base
+Operatrice/Operatore in orologeria
+con certificato federale di formazione pratica (CFP)1
+del 10 febbraio 2015 (Stato 1° aprile 2015)
+
+Entrata in vigore: 1° aprile 2015
+
+1
+
+Questa ordinanza non è pubblicata nella RU (RU 2015 851). Può essere ottenuta presso
+l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni federali,
+3003 Berna, www.pubblicazionifederali.admin.ch. Il testo è pubblicato su Internet
+all’indirizzo www.sbfi.admin.ch > Temi > Formazione professionale > Elenco delle
+professioni > Formazione professionale di base
+
+1
+
+412.101.221.25
+
+2
+
+Istruzione professionale
