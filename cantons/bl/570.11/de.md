@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "570.11"
 title: "Kantonale Waldverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/7793/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/7795/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2133"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 1
 
 Kantonale Waldverordnung (kWaV)
-Vom 22. Dezember 1998 (Stand 1. Januar 2012)
+Vom 22. Dezember 1998 (Stand 1. April 2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -573,11 +573,11 @@ von Wald. Ist ein Gesamtentscheid im Sinne von Artikel 25 Absatz 2 WaG erforderl
 
 GS 33.0505
 
-11
-
 570.11
 
+11
 10 Forstliche Pflanzen
+
 § 40
 Forstliches Vermehrungsgut (Artikel 21 WaV)
 1
@@ -597,9 +597,10 @@ wahr.
 § 42 *
 Grundsatz
 1
-Das Forstamt ist zuständig für die Koordination der forstfachlichen Aus-, Fortund Weiterbildung des Forstpersonals sowie der Waldarbeiterinnen und Waldarbeiter.
+Das Amt für Wald beider Basel koordiniert die forstfachliche Fort- und Weiterbildung des Forstpersonals sowie der Waldarbeiterinnen und Waldarbeiter. *
 2
-Es arbeitet mit den Organisationen der Arbeitswelt Wald im Kanton Basel-Landschaft zusammen.
+Es arbeitet mit den kantonalen und regionalen Organisationen der Arbeitswelt
+Wald zusammen. *
 § 43
 Försterinnen und Förster
 1
@@ -607,18 +608,23 @@ Das Forstamt entscheidet über die Vergabe der Ausbildungsplätze, die dem
 Kanton an der Interkantonalen Försterschule zustehen.
 2
 Es kann Fortbildungskurse für Försterinnen und Förster als obligatorisch erklären.
-§ 44
-Forstwartinnen und Forstwarte
+§ 44 *
+
+…
+
+§ 45 *
+
+…
+
+§ 46 *
+
+…
+
+§ 47 *
+Waldarbeiterinnen und Waldarbeiter (§ 25 kWaG)
 1
-Das Amt für Berufsbildung und Berufsberatung
-a.
-organisiert die Schule, den Unterricht und die Prüfungen für die ForstwartAusbildung;
-*
-b.
-vollzieht Bundesrecht hinsichtlich der beruflichen Grundbildung.
-2
-Das Forstamt beantragt der kantonalen Prüfungskommission die Expertinnen
-und Experten der Lehrabschlussprüfung zur Wahl und sieht hiebei eine Vertreterin oder einen Vertreter des Forstamtes vor.
+Die Kurse für Waldarbeiterinnen und Waldarbeiter vermitteln Kenntnisse über
+die Grundregeln der Holzhauerei (Holzernte und Holzbringung).
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -628,44 +634,8 @@ GS 33.0505
 
 570.11
 
-§ 45
-Lehrlingskommission für Forstwartinnen und Forstwarte
-1
-Der Regierungsrat wählt eine Lehrlingskommission für Forstwartinnen und
-Forstwarte.
 2
-Die Kommission besteht aus mindestens 5 Mitgliedern. Ein Mitglied ist der
-Chefexperte oder die Chefexpertin, und je ein Mitglied gehört dem Forstamt,
-der Berufsschule sowie dem Amt für Berufsbildung und Berufsberatung an. Die
-übrigen Mitglieder sind Branchenvertreter oder Branchenvertreterinnen der
-Waldwirtschaft. *
-3
-Die Kommission
-a.
-prüft zuhanden des Amts für Berufsbildung und Berufsberatung die Eignung der Lehrbetriebe und des Lehrpersonals;
-*
-b.
-...
-c.
-führt die Aufsicht über die Einführungskurse, wenn diese von Dritten
-durchgeführt werden;
-d.
-führt selbständig Einführungskurse durch;
-e.
-führt fachspezifische Fortbildungskurse für Lehrmeisterinnen und Lehrmeister durch;
-f.
-informiert interessierte Personen über den Forstwartberuf.
-§ 46 *
-Forstarbeiterinnen und Forstarbeiter
-1
-Forstarbeiterin oder Forstarbeiter ist, wer eine zweijährige Attest-Lehre mit
-forstlichen Ausbildungsinhalten abgeschlossen hat.
-§ 47 *
-Waldarbeiterinnen und Waldarbeiter (§ 25 kWaG)
-1
-Die Kurse für Waldarbeiterinnen und Waldarbeiter vermitteln Kenntnisse über
-die Grundregeln der Holzhauerei (Holzernte und Holzbringung).
-2
+
 Das Schwergewicht ist auf Unfallverhütung, Erste Hilfe und Gesundheitsvorsorge sowie auf waldschonende Arbeitsausführung zu legen.
 § 47a *
 
@@ -680,17 +650,7 @@ forstliches Ausbildungs-Modul E 28 (5 Tage Holzernte mit Kompetenznachweis), for
 (2 Tage Nothilfe mit Kompetenznachweis);
 b.
 oder einen gleichwertigen schweizerischen oder ausländische Lehrgang.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0505
-
-13
-
-570.11
-
 2
-
 Eine der fachlichen Ausbildung gleichwertige praktische Erfahrung umfasst
 kumulativ:
 a.
@@ -718,6 +678,15 @@ Beitragsplanung
 1
 Das Forstamt führt eine mittelfristige Planung über die Beiträge, die voraussichtlich nachgesucht werden, sowie über die Kredite, die dazu dem Landrat zu
 beantragen sind. Es bringt dem Regierungsrat die Planung jährlich zur Kenntnis.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+13
+
+570.11
+
 § 51
 
 Vergütungen des Kantons an die Revierverbände (§ 28 Absatz 2 kWaG)
@@ -726,15 +695,6 @@ Die Vergütungen des Kantons an die Revierverbände für die Ausübung der
 Forstaufsicht im Forstrevier sowie für die Erteilung der Holzschlagbewilligungen für die nicht-betriebsplanpflichtigen Waldeigentümerinnen und Waldeigentümer und deren Beratung erfolgen jährlich und pauschal.
 2
 Die übrigen Vergütungen des Kantons an die Revierverbände erfolgen jährlich und nach den aufgewändeten Selbstkosten.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0505
-
-14
-
-570.11
-
 § 52
 
 Pauschale für die Forstaufsicht (§ 28 Absatz 2 Buchstabe a
@@ -773,6 +733,15 @@ a.
 7.85 Fr. pro nicht-betriebsplanpflichter Waldeigentümerin oder Waldeigentümer;
 b.
 7.85 Fr. pro ha Waldfläche der nicht-betriebsplanpflichtigen Waldeigentümerinnen und Waldeigentümer.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+14
+
+570.11
+
 § 54
 Beiträge der Einwohnergemeinden (§ 29 kWaG)
 1
@@ -785,14 +754,6 @@ Vergütungen der Einwohnergemeinden an den Revierverband
 1
 Die Vergütungen der Einwohnergemeinden an den Revierverband erfolgen
 jährlich und nach den aufgewändeten Selbstkosten.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0505
-
-15
-
-570.11
 
 13 Hoheitliche Forstorganisation
 § 56 *
@@ -833,7 +794,17 @@ e.
 Einwohnergemeinden Buus, Gelterkinden, Kilchberg, Maisprach, Rickenbach, Tecknau und Zeglingen.;
 f.
 Einwohnergemeinden Lausen und Liestal.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+15
+
+570.11
+
 3
+
 Der Forstkreis 3 (Jura) umfasst die wie folgt gebildeten Forstreviere:
 a.
 Einwohnergemeinden Arboldswil, Lampenberg, Liedertswil, Niederdorf,
@@ -854,14 +825,6 @@ h.
 Einwohnergemeinden Laufen und Wahlen;
 i.
 Einwohnergemeinden Liesberg und Roggenburg.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0505
-
-16
-
-570.11
-
 § 57 *
 Gebühren (§ 24 Absatz 2 VwVG)
 1
@@ -895,6 +858,14 @@ für Einspracheentscheide im Zusammenhang mit Rodungsverfahren,
 Waldfeststellungsverfahren im Einzelfall oder im Rahmen von Nutzungsplanverfahren und Bewilligungen zur Durchführung von Veranstaltungen
 im Wald 100 bis 2'000 Fr.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+16
+
+570.11
+
 14 Betriebliche Forstorganisation
 § 58
 Revierverbandsvertrag (§ 34 Absätze 1 und 2 kWaG)
@@ -914,17 +885,7 @@ die Verteilung der übrigen Kosten sowie die Verteilung von Gewinn oder
 Verlust,
 e.
 die Zusammensetzung, die Organisation, die Aufgaben, die Zuständigkeiten und das Stimmrecht in der Revierkommission,
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0505
-
-17
-
-570.11
-
 f.
-
 die Wahlbehörde und das Dienstrecht der Revierförsterin oder des Revierförsters und des Forstpersonals,
 g.
 die Rechnungsführung und die Rechnungsprüfung im Revierverband.
@@ -951,7 +912,17 @@ Vertreter müssen deren Exekutiven angehören. Die Vertreterinnen und Vertreter 
 Aufgaben der Revierkommission
 1
 Die Revierkommission regelt und organisiert den gesamten Revierforstbetrieb.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+17
+
+570.11
+
 2
+
 Für die Sitzungen der Revierkommission gelten die Bestimmungen des
 Gemeindegesetzes1).
 3
@@ -964,17 +935,7 @@ Die Rechnungsführung des Revierverbandes hat mittels einer Betriebsbuchhaltung 
 2
 Der Revierverband reicht dem Forstamt die Betriebsabrechnung zur Kenntnisnahme ein.
 
-1) SGS 180, GS 24.293
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0505
-
-570.11
-
-18
 15 Revierförsterin, Revierförster
-
 § 63
 Genehmigung (§ 35 Absatz 2 kWaG)
 1
@@ -997,32 +958,10 @@ Kantons.
 § 66
 Änderung der Genehmigungsverordnung
 1
-Die Verordnung vom 17. Februar 1987 1) über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ...2)
-§ 67
-Änderung der Jagdverordnung
-1
-Die Jagdverordnung vom 30. März 19933) wird wie folgt geändert: ...4)
-§ 68
-
-Änderung der Verordnung über Förderungsbeiträge nach dem
-Energiegesetz
-1
-Die Verordnung vom 28. März 19955) über die Förderungsbeiträge nach dem
-Energiegesetz wird wie folgt geändert: ...6)
-
-1)
-2)
-3)
-4)
-5)
-6)
-
-GS 29.397, SGS 140.25
-GS 33.520
-GS 31.211, SGS 520.11
-GS 33.521
-GS 32.161, SGS 490.10
-GS 33.521
+Die Verordnung vom 17. Februar 1987 2) über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ...3)
+1) SGS 180, GS 24.293
+2) GS 29.397, SGS 140.25
+3) GS 33.520
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1030,7 +969,19 @@ GS 33.0505
 
 570.11
 
-19
+18
+
+§ 67
+Änderung der Jagdverordnung
+1
+Die Jagdverordnung vom 30. März 19931) wird wie folgt geändert: ...2)
+§ 68
+
+Änderung der Verordnung über Förderungsbeiträge nach dem
+Energiegesetz
+1
+Die Verordnung vom 28. März 19953) über die Förderungsbeiträge nach dem
+Energiegesetz wird wie folgt geändert: ...4)
 § 69
 
 Aufhebung bisherigen Rechts
@@ -1038,10 +989,10 @@ Aufhebung bisherigen Rechts
 § 70
 Übergangsrecht
 1
-Solange kein rechtskräftiger Betriebsplan besteht, gelten die bisherigen Waldwirtschaftspläne.1)
+Solange kein rechtskräftiger Betriebsplan besteht, gelten die bisherigen Waldwirtschaftspläne.5)
 2
 Innerhalb von 2 Jahren nach Erlass des Waldentwicklungsplanes ist der
-Betriebsplan dem Forstamt zur Genehmigung einzureichen.2)
+Betriebsplan dem Forstamt zur Genehmigung einzureichen.6)
 3
 Solange die Revierverbände nicht gebildet sind, werden die Pauschalen für
 die Forstaufsicht gemäss § 52, die Pauschalen für die Holzschlagbewilligungen
@@ -1052,8 +1003,19 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-1) Vom Bund genehmigt am 2. August 2000.
-2) Vom Bund genehmigt am 2. August 2000.
+1)
+2)
+3)
+4)
+5)
+6)
+
+GS 31.211, SGS 520.11
+GS 33.521
+GS 32.161, SGS 490.10
+GS 33.521
+Vom Bund genehmigt am 2. August 2000.
+Vom Bund genehmigt am 2. August 2000.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1061,7 +1023,7 @@ GS 33.0505
 
 570.11
 
-20
+19
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1284,13 +1246,63 @@ totalrevidiert
 
 GS 37.834
 
+03.03.2015
+
+01.04.2015
+
+§ 42 Abs. 1
+
+geändert
+
+GS 2015.013
+
+03.03.2015
+
+01.04.2015
+
+§ 42 Abs. 2
+
+geändert
+
+GS 2015.013
+
+03.03.2015
+
+01.04.2015
+
+§ 44
+
+aufgehoben
+
+GS 2015.013
+
+03.03.2015
+
+01.04.2015
+
+§ 45
+
+aufgehoben
+
+GS 2015.013
+
+03.03.2015
+
+01.04.2015
+
+§ 46
+
+aufgehoben
+
+GS 2015.013
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0505
 
 570.11
 
-21
+20
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1403,6 +1415,36 @@ totalrevidiert
 
 GS 36.913
 
+§ 42 Abs. 1
+
+03.03.2015
+
+01.04.2015
+
+geändert
+
+GS 2015.013
+
+§ 42 Abs. 2
+
+03.03.2015
+
+01.04.2015
+
+geändert
+
+GS 2015.013
+
+§ 44
+
+03.03.2015
+
+01.04.2015
+
+aufgehoben
+
+GS 2015.013
+
 § 44 Abs. 1, lit. b.
 
 20.01.2009
@@ -1412,6 +1454,16 @@ GS 36.913
 geändert
 
 GS 36.913
+
+§ 45
+
+03.03.2015
+
+01.04.2015
+
+aufgehoben
+
+GS 2015.013
 
 § 45 Abs. 2
 
@@ -1442,6 +1494,16 @@ GS 36.913
 totalrevidiert
 
 GS 36.913
+
+§ 46
+
+03.03.2015
+
+01.04.2015
+
+aufgehoben
+
+GS 2015.013
 
 § 47
 
