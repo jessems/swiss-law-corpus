@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317"
 title: "Ordinanza del 20 novembre 1959 sull'assicurazione dei veicoli (OAV)"
 short: "OAV"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20140101-it-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20150401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20150401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione dei veicoli
 741.31
 
 (OAV)1
-del 20 novembre 1959 (Stato 1° gennaio 2014)
+del 20 novembre 1959 (Stato 1° aprile 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 25, 64, 67 capoverso 3, 70 capoverso 3, 72 capoverso 1,
@@ -51,6 +51,7 @@ prima, questo detentore è civilmente responsabile per il rimorchio.
 2 Se la persona civilmente responsabile detiene più veicoli a motore, idonei a trai-
 
 nare rimorchi, assicurati presso diversi assicuratori, la prestazione assicurativa
+incombe all’assicuratore del veicolo trainante al quale il rimorchio era attaccato al
 RU 1959 1317
 1
 Nuovo testo giusta il n. I dell’O del 6 ott. 1980, in vigore dal 1° gen. 1981
@@ -76,7 +77,6 @@ RS 744.21
 
 Cicolazione stradale
 
-incombe all’assicuratore del veicolo trainante al quale il rimorchio era attaccato al
 momento dell’incidente o immediatamente prima. Se nessuna relazione di tal genere
 esiste tra il rimorchio e un determinato veicolo trainante, i diversi assicuratori
 rispondono in solido verso la parte lesa per la prestazione dovuta; questa è suddivisa
@@ -735,8 +735,8 @@ equivalenti. Altre cauzioni non possono essere chieste.
 50
 51
 
-Nuovo testo giusta l’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla circolazione
-di persone e veicoli, in vigore dal 1° gen. 1977 (RU 1976 2423).
+Nuovo testo giusta l’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla
+circolazione di persone e veicoli, in vigore dal 1° gen. 1977 (RU 1976 2423).
 Ora: art. 44
 Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975 1857).
 Nuovo testo giusta il n. II dell’O del 15 apr. 1987, in vigore dal 1° mag. 1987
@@ -2423,7 +2423,7 @@ Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 197
 Cicolazione stradale
 
 Parte sesta:153 Disposizioni finali154
-Capo 1: Entrata in vigore155
+Capo primo: Entrata in vigore155
 Art. 61156
 1 Gli articoli 58–89 della legge (responsabilità civile e assicurazione) e la presente
 ordinanza entrano in vigore il 1° gennaio 1960; così pure gli articoli 96, 97 e 99
@@ -2657,6 +2657,10 @@ Circostanze particolari
 –
 
 Data d’inizio della validità
+
+–
+
+Data di scadenza (se l’attestato ha validità limitata)
 Nuovo testo giusta il n. II dell’O del 1° lug. 1992 (RU 1992 1338). Aggiornato dal n. III
 dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 83).
 
@@ -2665,10 +2669,6 @@ dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 83).
 741.31
 
 Cicolazione stradale
-
-–
-
-Data di scadenza (se l’attestato ha validità limitata)
 
 –
 
@@ -2687,9 +2687,10 @@ Nome, codice e indirizzo dell’assicuratore
 Numero di polizza
 
 3. All’assicuratore sono ritrasmessi per il tramite di MOFIS i seguenti dati:
-–
 
 40
+
+–
 
 Genere di veicolo
 
@@ -2797,11 +2798,11 @@ Peso complessivo
 
 Peso a vuoto
 
-Assicurazione dei veicoli. O
-
 –
 
 Forma di carrozzeria
+
+Assicurazione dei veicoli. O
 
 –
 
@@ -2848,11 +2849,12 @@ Police
 Interne Kontrollnummer des Versicherers Versicherungs-Nachweis für Unternehmnungen
 No de contrôle interne de l’assureur
 und Veranstaltungen
-No
-No di controllo interno dell’assicuratore
+o
+N di controllo interno dell’assicuratore
 Attestation d’assurance pour entreprises et manifestations
-Polizza
+No
 Attestato d’assicurazione per aziende e manifestazioni
+Polizza
 Art. 27
 
 VVV
@@ -3040,16 +3042,16 @@ Cicolazione stradale
 Allegato 2174
 
 Immatricolazione provvisoria
-A.175 Targhe
+A. Targhe
 1. La numerazione delle targhe dei veicoli a motore immatricolati provvisoriamente
 è indipendente da quella delle altre targhe. Questa numerazione può essere ripresa da
 capo purché sia garantito che due diversi autoveicoli o motoveicoli immatricolati
 provvisoriamente e con targhe valide aventi il medesimo numero non si trovino in
 circolazione contemporaneamente.
 2. Le targhe per l’immatricolazione provvisoria dei veicoli a motore sono di lamiera
-sottile e conformi, per quanto riguarda il colore, l’esecuzione e i caratteri, alle prescrizioni in vigore per le altre targhe (art. 83 e 85 OAC176). L’Ufficio federale delle
+sottile e conformi, per quanto riguarda il colore, l’esecuzione e i caratteri, alle prescrizioni in vigore per le altre targhe (art. 83 e 85 OAC175). L’Ufficio federale delle
 strade può permettere l’uso di altri materiali.
-3.177 Sulle targhe per l’immatricolazione provvisoria dei veicoli a motore, dopo il
+3.176 Sulle targhe per l’immatricolazione provvisoria dei veicoli a motore, dopo il
 numero di controllo, è apposta una striscia verticale rossa in rilievo. Le targhe dei
 veicoli non sdoganati sono inoltre muniti della lettera «Z». Sulla targa anteriore per
 gli autoveicoli e sulla targa per i motoveicoli e le motoleggere, la striscia rossa è
@@ -3071,11 +3073,8 @@ della marca di controllo con caratteri neri alti 3,3 cm e ha una larghezza di tr
 Nuovo testo giusta il n. II dell’O del 15 apr. 1987 (RU 1987 628). Aggiornato giusta
 il n. I delle O del 1° lug. 1992 (RU 1992 1338) e del 22 nov. 1995, in vigore dal
 1° gen. 1996 (RU 1995 5465).
-175 Nuovo testo giusta il n. II dell’O del 15 apr. 1987 (RU 1987 628). Aggiornato giusta
-il n. I delle O del 1° lug. 1992 (RU 1992 1338) e del 22 nov. 1995, in vigore dal 1° gen.
-1996 (RU 1995 5465).
-176 RS 741.51
-177 RU 1987 1388
+175 RS 741.51
+176 RU 1987 1388
 
 44
 
@@ -3091,12 +3090,12 @@ Assicurazione dei veicoli. O
 
 Cicolazione stradale
 
-Allegato 3178
+Allegato 3177
 (art. 35 cpv. 3)
 
 Contrassegno di assicurazione per ciclomotori
 
-178
+177
 
 46
 
@@ -3107,7 +3106,7 @@ Nuovo testo giusta il n. II dell’O del 12 ott. 2012, in vigore dal 1° gen. 20
 
 Assicurazione dei veicoli. O
 
-Allegato 4179
+Allegato 4178
 
 Esigenze minime per il rilascio di licenze
 di circolazione collettive
@@ -3169,14 +3168,14 @@ Conoscenze ed esperienze professionali del richiedente o di un’altra persona
 responsabile nell’azienda:
 – certificato di capacità di meccanico d’automobili e complessivamente
 5 anni d’attività nel ramo o in un’officina di riparazioni,
-– 6 anni di attività professionale nel ramo o in un’officina di riparazione.
 
-179
+178
 
 Abrogato dal n. I dell’O del 24 mag. 1989 (RU 1989 1189). Nuovo testo giusta il n. I
 dell’O del 1° lug. 1992 (RU 1992 1338). Aggiornato dal n. II 6 dell’all. 1 all’O del
-19 giu. 1995 conc. le esigenze tecniche per i veicoli stradali (RU 1995 4425) e dall’art. 1
-n. 6 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998 (RU 1998 1796).
+19 giu. 1995 conc. le esigenze tecniche per i veicoli stradali (RU 1995 4425), dall’art. 1 n.
+6 dell’O del 22 giu. 1998 (RU 1998 1796) e dal n. I dell’O del 21 gen. 2015, in vigore dal
+1° apr. 2015 (RU 2015 463).
 
 47
 
@@ -3184,12 +3183,13 @@ n. 6 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998 (RU 1998 1796).
 
 Cicolazione stradale
 
+–
 2.2
-
-Portata dell’azienda per
-
 2.21
 
+6 anni di attività professionale nel ramo o in un’officina di riparazione.
+
+Portata dell’azienda per
 una licenza di circolazione collettiva:
 importazione di almeno 20 veicoli nuovi all’anno;
 
@@ -3240,15 +3240,15 @@ Portata dell’azienda per
 
 una licenza di circolazione collettiva:
 vendita annua di almeno
-– 40 autoveicoli leggeri o
-– 10 autoveicoli pesanti o
-– 30 motoveicoli o
-– 20 veicoli agricoli o
-– 20 veicoli di lavoro o
-– 20 rimorchi;
-– 20 tricicli a motore o
+– 40 autoveicoli leggeri,
+– 10 autoveicoli pesanti,
+– 30 motoveicoli,
+– 20 veicoli agricoli,
+– 20 veicoli di lavoro,
+– 20 rimorchi,
+– 20 tricicli a motore,
 – 20 quadricicli a motore o
-– 20 quadricicli leggeri a motore
+– 20 quadricicli leggeri a motore;
 
 48
 
@@ -3259,6 +3259,9 @@ Assicurazione dei veicoli. O
 3.22
 
 ulteriori licenze di circolazione collettive:
+a. per autoveicoli leggeri: una licenza di circolazione collettiva ogni 40
+autoveicoli leggeri venduti annualmente;
+b. per i restanti tipi di veicoli:
 numero di licenze di circolazione collettive 
 
 1  8y  1
@@ -3268,14 +3271,13 @@ numero di licenze di circolazione collettive 
 
 numero di persone occupate come professione principale direttamente nel
 settore veicoli a motore. Inoltre devono essere venduti annualmente per
-ciascuna licenza di circolazione collettiva, ulteriori
-– 40 autoveicoli leggeri o
-– 10 autoveicoli pesanti o
-– 30 motoveicoli o
-– 20 veicoli agricoli o
-– 20 veicoli di lavoro o
-– 20 rimorchi o
-– 20 tricicli a motore o
+ciascuna licenza di circolazione collettiva ulteriori
+– 10 autoveicoli pesanti,
+– 30 motoveicoli,
+– 20 veicoli agricoli,
+– 20 veicoli di lavoro,
+– 20 rimorchi,
+– 20 tricicli a motore,
 – 20 quadricicli a motore o
 – 20 quadricicli leggeri a motore.
 3.3
@@ -3824,6 +3826,7 @@ Portata dell’azienda per
 14.21 una licenza di circolazione collettiva:
 lavori rimunerati che necessitano di corse di trasferimento di veicoli a
 motore o corse di prova, su almeno 50 veicoli all’anno;
+14.22 licenze di circolazione collettive supplementari:
 
 56
 
@@ -3831,7 +3834,6 @@ motore o corse di prova, su almeno 50 veicoli all’anno;
 
 Assicurazione dei veicoli. O
 
-14.22 licenze di circolazione collettive supplementari:
 numero di licenze di circolazione collettive 
 
 1  8y  1
@@ -3894,16 +3896,17 @@ Locali dell’azienda:
 – locale per la riparazione di almeno 2 veicoli,
 – area di stazionamento per almeno 5 altri veicoli e
 – ufficio con telefono.
+
+15.4
+
+Installazioni aziendali:
 57
 
 741.31
-15.4
 
 Cicolazione stradale
 
-Installazioni aziendali:
 installazioni e utensili per montare odocronografi.
-
 16
 
 Officina specializzata in veicoli Diesel
@@ -4099,7 +4102,7 @@ globalmente le esigenze fissate per ciascun tipo di attività.
 
 Assicurazione dei veicoli. O
 
-Allegato 5180
+Allegato 5179
 (art. 10b)
 
 Autorizzazione provvisoria di circolazione in Svizzera
@@ -4146,18 +4149,18 @@ circolazione
 
 d.
 
-Per i veicoli sottoposti alla TTPCP181: certificato di conformità
-(art. 16 cpv. 2 OTTP182) o dichiarazione di esenzione allestita a
+Per i veicoli sottoposti alla TTPCP180: certificato di conformità
+(art. 16 cpv. 2 OTTP181) o dichiarazione di esenzione allestita a
 nome del detentore dalla Direzione generale delle dogane (art. 15
 cpv. 5 OTTP)
 Firma (detentore):
 
-180
+179
 
 Abrogato dal n. II del DCF del 5 set. 1967 (RU 1967 1329). Nuovo testo giusta il n. I
 dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5083).
-181 Tassa sul traffico pesante commisurata alle prestazioni
-182 RS 641.811
+180 Tassa sul traffico pesante commisurata alle prestazioni
+181 RS 641.811
 
 61
 
