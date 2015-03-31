@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2014-12-17"
-source: "https://www.lexfind.ch/tolv/179885/fr"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/179886/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -30,12 +30,17 @@ a) de définir le référentiel comptable et les autres règles applicables à l
 b) d'édicter la liste des dérogations générales au référentiel comptable applicable;
 c) de définir les éléments particuliers qui doivent figurer dans les notes annexes aux états financiers;
 d) de délimiter le périmètre de consolidation des états financiers.
-Art. 2 Champ d'application
-Les entités tenues d'établir leurs états financiers selon le référentiel comptable défini par le présent règlement sont :
+Art. 2 (1) Champ d'application
+Matériel
+
+1 Les entités tenues d'établir leurs états financiers selon le référentiel comptable défini par le présent règlement sont :
 a) l'administration cantonale;
 b) le Grand Conseil, le pouvoir judiciaire et la Cour des comptes;
 c) les autres entités soumises aux normes IPSAS de par la loi ou par décision du Conseil d'Etat;
 d) les entités qui ont opté volontairement pour l'application des normes IPSAS.
+Temporel
+
+2 Le présent règlement est applicable aux opérations de bouclement des comptes portant sur les états financiers 2014.
 
 Chapitre II Normes comptables applicables
 Art. 3 Référentiel comptable principal
@@ -61,23 +66,27 @@ Normes applicables
 1 Les normes IPSAS applicables sont les normes publiées et en vigueur au 1 er janvier 2014, à savoir les normes IPSAS 1 à 14 et 16 à 32.
 Normes non applicables par anticipation
 
-2 Les normes et améliorations publiées postérieurement à l'entrée en vigueur du présent règlement ne sont pas applicables par anticipation.
+2 Les normes IPSAS 33, 34, 35, 36, 37 et 38 ainsi que les améliorations publiées postérieurement à l'entrée en vigueur du présent règlement ne sont pas applicables par
+anticipation.(1)
 Liste
 
 3 L'annexe II, qui fait partie intégrante du présent règlement, établit la liste des normes IPSAS ainsi que le régime qui leur est applicable.
 Art. 7 Dérogations aux normes IPSAS
 1 Les dérogations aux normes IPSAS pour l'établissement des états financiers sont les suivantes :
 a) les engagements de prévoyance relatifs aux avantages postérieurs à l'emploi liés aux institutions de prévoyance ne sont pas comptabilisés (IPSAS 25);
-b) le montant total des rémunérations et avantages accordés aux membres proches de la famille des principaux dirigeants n’est pas publié dans les états financiers (IPSAS 20);
-c) le montant qui doit être rétrocédé annuellement à la République française en application de l'Accord entre le Conseil fédéral suisse, agissant au nom de la République et
+b) une provision est comptabilisée dans la mesure de la capacité financière de l'Etat afin de couvrir le risque que les taux prévus par la lettre c, alinéa 2, des dispositions
+transitoires de la modification du 17 décembre 2010 (Financement des institutions de prévoyance de corporations de droit public) de la loi fédérale sur la prévoyance
+professionnelle vieillesse, survivants et invalidité, du 25 juin 1982, ne soient pas atteints (IPSAS 19); (1)
+c) le montant total des rémunérations et avantages accordés aux membres proches de la famille des principaux dirigeants n’est pas publié dans les états financiers (IPSAS 20); (1)
+d) le montant qui doit être rétrocédé annuellement à la République française en application de l'Accord entre le Conseil fédéral suisse, agissant au nom de la République et
 canton de Genève, et le Gouvernement de la République française sur la compensation financière relative aux frontaliers travaillant à Genève, du 29 janvier 1973, est
-comptabilisé en déduction des produits de l'impôt perçu à la source sur le revenu de l'activité lucrative dépendante (IPSAS 1 et 23).
+comptabilisé en déduction des produits de l'impôt perçu à la source sur le revenu de l'activité lucrative dépendante (IPSAS 1 et 23).(1)
 2 Si une entité choisit de ne pas appliquer les dérogations ci-dessus, elle doit alors faire une application intégrale des normes IPSAS.
 3 L'Etat mentionne dans l'annexe aux états financiers, de manière explicite et chiffrée :
 a) l'incidence de la dérogation à la norme IPSAS 25 en se basant sur les données produites par les caisses de pension (taux de couverture, capitaux de prévoyance, découvert).
 Les autres entités ne sont pas tenues de mentionner l'incidence de cette dérogation dans leurs états financiers. Elles peuvent néanmoins en faire mention, pour autant qu'elles se
 fondent sur des données produites par les caisses de pension et que l'information fournie n'induise pas en erreur l'utilisateur des états financiers;
-b) le montant de la déduction mentionnée à l'alinéa 1, lettre c.
+b) le montant de la déduction mentionnée à l'alinéa 1, lettre d. (1)
 
 Section 2 Dispositions particulières
 Art. 8 Mises à disposition de moyens à des tiers
@@ -93,18 +102,21 @@ b) les prestations de services sont évaluées selon le coût non facturé;
 c) les mises à disposition de moyens financiers sont évaluées selon la somme d’argent mobilisée à des conditions différentes du marché.
 Art. 9 Bâtiments mis à disposition
 1 Les Hôpitaux universitaires de Genève et l'Université de Genève ne comptabilisent pas à l'actif de leur bilan les bâtiments mis à disposition par l'Etat.
+
 2 L'Etat comptabilise à l'actif de son bilan, en immobilisations corporelles, les bâtiments mis à disposition des Hôpitaux universitaires de Genève et de l'Université de Genève.
 Art. 10 Part cantonale au bénéfice de la Banque nationale suisse
 La part cantonale au bénéfice de la Banque nationale suisse (ci-après : la banque) est comptabilisée dans les revenus de l’Etat l'année où les comptes annuels sur la base desquels
 les bénéfices de la banque sont distribués aux cantons sont approuvés.
 Art. 11 Prix de transfert et prix de cession
 L'acceptation par le corps électoral d'un transfert ou d'une cession d'actif est constitutive d'une juste valeur quant au prix de transfert.
-
 Art. 12 Entreprises publiques
 Les actifs détenus par des entreprises publiques au sens de l'article 4 sont des actifs générateurs de trésorerie au sens des normes IPSAS et font l'objet de tests de dépréciation selon
 la méthode des flux de trésorerie actualisés.
 Art. 13 Correction d'erreurs
 L'Etat doit uniquement identifier et comptabiliser selon la norme IPSAS 3 les corrections d'erreurs d'un montant supérieur à 10 millions de francs.
+Art. 13A(1) Liquidités en monnaies étrangères en dépôt, saisies ou confisquées
+Les liquidités en monnaies étrangères détenues par l'Etat à raison d'un dépôt à la caisse des consignations de l'Etat ainsi que d'une saisie ou confiscation opérée dans le cadre d'une
+procédure judiciaire sont présentées en placements financiers (« autres actifs financiers »).
 
 Chapitre IV Périmètre de consolidation
 Art. 14 Critères de consolidation
@@ -225,10 +237,10 @@ Intégration globale
 
 Fondation de droit privé
 16 Fondation des immeubles pour les organisations internationales (FIPOI)
-Société anonyme
 
 Mise en équivalence
 
+Société anonyme
 17 Palexpo SA
 
 Intégration globale
@@ -236,12 +248,12 @@ Intégration globale
 B. Cas particulier : motif d'exclusion de la Banque cantonale de Genève (BCGe)
 La Banque cantonale de Genève est exclue du périmètre de consolidation du fait que ses prestations ne font pas partie de l'une des politiques publiques publiées au budget (art. 14, al.
 1, lettre b).
-Annexe II Tableau des normes IPSAS applicables au 1 er janvier 2014 (sous réserve des dérogations prévues à l'article 7)
+Annexe II Tableau des normes IPSAS applicables (sous réserve des dérogations prévues à l'article 7) (1)
 N°
 
-Libellé
+Statut au 01.02.2015 (1)
 
-Statut au 01.01.2014
+Libellé
 
 1 Présentation des états financiers
 
@@ -368,6 +380,30 @@ Publiée, en vigueur
 
 Publiée, en vigueur
 
+33 Première adoption des normes IPSAS basées sur la comptabilité d'exercice
+
+Publiée, non en vigueur (non applicable par anticipation) (1)
+
+34 Etats financiers individuels
+
+Publiée, non en vigueur (non applicable par anticipation) (1)
+
+35 Etats financiers consolidés
+
+Publiée, non en vigueur (non applicable par anticipation) (1)
+
+36 Participations dans les sociétés associées et les entreprises conjointes
+
+Publiée, non en vigueur (non applicable par anticipation) (1)
+
+37 Accords conjoints
+
+Publiée, non en vigueur (non applicable par anticipation) (1)
+
+38 Informations à fournir sur les participations dans d’autres entités
+
+Publiée, non en vigueur (non applicable par anticipation) (1)
+
 Annexe III Référentiels comptables applicables aux entités
 N°
 
@@ -454,10 +490,18 @@ D 1 05.15
 
 R sur l'établissement des états financiers
 
-Modification : néant
-
 Date d'adoption
-10.12.2014
 
 Entrée en vigueur
+
+10.12.2014
+
 17.12.2014
+
+11.03.2015
+
+01.04.2015
+
+Modifications :
+1. n. : (d. : 7/1b-c >> 7/1c-d) 7/1b, 13A, annexe II (ch. 33, 34, 35, 36. 37, 38);
+n.t. : 2, 6/2, 7/3b, annexe II (intitulé, barre de titre)
