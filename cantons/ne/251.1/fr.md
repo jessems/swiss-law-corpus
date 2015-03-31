@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "251.1"
 title: "Loi d'introduction du code de procédure civile"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/60154/fr"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/60155/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11383"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'introduction du code de procédure civile (LI-CPC)
 
 Etat au
 er
-1 janvier 2011
+1 avril 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le code de procédure civile (CPC), du 19 décembre 20081);
@@ -156,8 +156,13 @@ Principes de procédure
 Principe de
 publicité (art. 54
 CPC)
+Jours fériés (art.
+142 CPC)
 
 Art. 10 Les délibérations de jugements ne sont pas publiques.
+Art. 10a3) Sont considérés comme fériés dans le canton les jours où les
+bureaux de l'administration cantonale sont fermés à raison d'au moins une
+demi-journée.
 
 CHAPITRE 5
 Frais
@@ -166,17 +171,22 @@ Frais (art. 96 CPC) Art. 11
 Le Grand Conseil fixe par décret le tarif des frais judiciaires et des
 dépens, sur proposition du Conseil d'Etat.
 
+3)
+
+2
+
+er
+
+Introduit par L du 20 janvier 2015 (FO 2015 N° 5) avec effet au 1 avril 2015
+
+251.1
 CHAPITRE 6
 Assistance judiciaire
 Compétence (art.
 119 et 120 CPC)
 
-2
-
 Art. 12 1Les requêtes d'assistance judiciaire sont instruites et tranchées par
 la présidente ou le président, ou le juge chargé de l'administration des
-
-251.1
 preuves, lorsqu'elles sont adressées à une section du Tribunal d'instance
 siégeant en collège ou à une cour du Tribunal cantonal.
 2
@@ -253,15 +263,16 @@ d'office dans une décision sommairement motivée.
 2
 
 La décision est notifiée au conseil juridique commis d'office, au bénéficiaire de
+3
+
+251.1
 l'assistance judiciaire ainsi qu'au département.
 4. Acomptes
 
 Art. 19 Le conseil juridique commis d'office demande à l'autorité saisie au
 moins chaque semestre le versement d'un acompte en justifiant de son
 activité.
-3
 
-251.1
 Remboursement
 des prestations de
 l'Etat
@@ -332,6 +343,9 @@ CHAPITRE 9
 Représentantes et représentants siégeant à la Chambre de
 conciliation (art. 200 CPC)
 Section première: Généralités
+4
+
+251.1
 Conditions de
 nomination
 
@@ -339,10 +353,6 @@ Art. 26 1Peuvent être nommées en qualité de représentantes ou de
 représentants siégeant à la Chambre de conciliation les personnes:
 a) de nationalité suisse ou qui sont au bénéficie d'une autorisation
 d'établissement;
-
-4
-
-251.1
 b) âgées de moins de 70 ans et ayant l'exercice des droits civils, et;
 c) domiciliées dans le canton depuis au moins une année.
 2
@@ -412,14 +422,15 @@ Art. 33 1Au début de chaque période de fonction des autorités judiciaires, le
 Conseil d'Etat nomme les représentantes et les représentants des bailleurs et
 des locataires, sur proposition des associations ou des groupements
 professionnels intéressés.
+
+5
+
+251.1
 2
 
 Il en détermine le nombre et tient compte d'une représentation équitable des
 différentes régions du canton.
 
-5
-
-251.1
 Section 4: Dispositions propres aux représentantes et aux représentants
 des employeurs et des employés des secteurs privé et public en matière
 d'égalité
@@ -480,14 +491,10 @@ en vigueur
 
 Les actes législatifs suivants sont abrogés:
 
-a) code de procédure civile neuchâtelois (CPCN), du 30 septembre 19913);
+a) code de procédure civile neuchâtelois (CPCN), du 30 septembre 19914);
 b) loi d'introduction de la loi fédérale sur la fusion, la scission, la transformation
-et le transfert de patrimoine (LILFus), du 28 mars 20064);
-c) loi sur l'arbitrage (LIA), du 5 octobre19705);
-d) décret au sujet de l'adhésion au concordat supprimant l'obligation de fournir
-caution pour les frais de procès, du 19 novembre 1903;
+et le transfert de patrimoine (LILFus), du 28 mars 20065);
 
-3)
 4)
 5)
 
@@ -495,29 +502,33 @@ caution pour les frais de procès, du 19 novembre 1903;
 
 RLN XVI 72
 FO 2006 N° 26
-RLN IV 398
 
 251.1
+c) loi sur l'arbitrage (LIA), du 5 octobre19706);
+d) décret au sujet de l'adhésion au concordat supprimant l'obligation de fournir
+caution pour les frais de procès, du 19 novembre 1903;
 e) décret portant adhésion au concordat sur l'entraide judiciaire en matière
-civile, du 8 décembre 19756);
+civile, du 8 décembre 19757);
 f) loi portant adhésion au concordat intercantonal sur l'exécution des
-jugements civils, du 20 octobre 19807);
+jugements civils, du 20 octobre 19808);
 g) décret portant adhésion au concordat intercantonal sur l'entraide judiciaire
-pour l'exécution des prétentions de droit public, du 13 octobre 19758).
+pour l'exécution des prétentions de droit public, du 13 octobre 19759).
 
-Entrée en vigueur: 1er janvier 20119).
+Entrée en vigueur: 1er janvier 201110).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
 6)
-7)
-8)
-9)
 
+RLN IV 398
 RLN VI 303
+8)
 RLN VII 831
+9)
 RLN VI 267
+10)
 Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et
 adaptation (première partie) de la législation cantonale à la réforme de la justice fédérale, du
 27 janvier 2010 (FO 2010 N° 5).
+7)
 
 7
