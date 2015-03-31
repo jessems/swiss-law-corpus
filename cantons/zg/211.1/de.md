@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/106860/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/106865/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20280"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 betreffend die Einführung des Schweizerischen
 Zivilgesetzbuches für den Kanton Zug
-Vom 17. August 1911 (Stand 1. Januar 2013)
+Vom 17. August 1911 (Stand 1. April 2015)
 
 Der Kantonsrat,
 in Vollziehung des Art. 52 der Übergangsbestimmungen zum Schweizerischen Zivilgesetzbuch1),
@@ -894,7 +894,7 @@ Willensvollstrecker, für Erbschaftsverwalter sowie für die Form der Erbbeschei
 § 86
 Gemeingebrauch – Art. 664
 1
-Der Zuger- und Ägerisee, die Reuss, Sihl, Lorze, Biber 1) und diejenigen
+Der Zuger- und Ägerisee, die Reuss, Sihl, Lorze, Biber1) und diejenigen
 Bäche, welche nicht nachweislich dem Privateigentum anheimgefallen sind,
 ferner Strassen, Brücken, Plätze und dergleichen sind öffentliche Sachen
 und als solche – vorbehältlich polizeilicher Verordnungen – dem Gemeingebrauch unterstellt.
@@ -1593,6 +1593,11 @@ Aufsicht
 Aufsichtsbehörde über das Grundbuch ist der Regierungsrat. Die Ausübung der Aufsicht erfolgt durch die zuständige Direktion. *
 2
 Der Regierungsrat regelt die Einzelheiten in einer Verordnung. *
+§ 151a * Elektronischer Geschäftsverkehr
+1
+Der Regierungsrat kann durch Verordnung den elektronischen Geschäftsverkehr mit dem Grundbuch- und Vermessungsamt einführen.
+2
+Er erlässt die erforderlichen Ausführungsbestimmungen.
 § 152
 Rechtsschutz – Art. 956a *
 1
@@ -1619,10 +1624,6 @@ Die Kosten der Bereinigung zur Einführung des Grundbuches sowie des
 2
 Erbringt das Grundbuch- und Vermessungsamt im Rahmen einer Bereinigung auf Wunsch der Auftraggeberin oder des Auftraggebers zusätzliche
 Dienstleistungen, erhebt es Gebühren gemäss Grundbuchgebührentarif1).
-3
-Dasselbe gilt, wenn durch das Verhalten mitwirkungspflichtiger Personen
-Mehrkosten entstehen. Diese sind der Verursacherin oder dem Verursacher
-aufzuerlegen.
 
 1)
 
@@ -1631,6 +1632,12 @@ aufzuerlegen.
 BGS 215.35
 
 211.1
+3
+
+Dasselbe gilt, wenn durch das Verhalten mitwirkungspflichtiger Personen
+Mehrkosten entstehen. Diese sind der Verursacherin oder dem Verursacher
+aufzuerlegen.
+
 2.5.8a. Öffentliches Bereinigungsverfahren *
 § 153c * Zuständigkeit
 1
@@ -1662,15 +1669,13 @@ Der Bereinigungsvorschlag ist den Berechtigten, soweit er von diesen
 nicht schriftlich genehmigt worden ist, durch Verfügung zu eröffnen.
 2
 Ist eine schriftliche Eröffnung nicht möglich, ist die Verfügung im Amtsblatt zu publizieren.
-§ 153g * Rechtsschutz
-1
-Gegen die Verfügung kann Einsprache beim Grundbuch- und Vermessungsamt erhoben werden.
-
 37
 
 211.1
+§ 153g * Rechtsschutz
+1
+Gegen die Verfügung kann Einsprache beim Grundbuch- und Vermessungsamt erhoben werden.
 2
-
 Gegen den Einspracheentscheid des Grundbuch- und Vermessungsamtes
 kann Beschwerde beim Regierungsrat erhoben werden.
 § 153h * Vollzug des Bereinigungsergebnisses
@@ -1729,11 +1734,11 @@ im Amtsblatt zu publizieren.
 
 …
 
+211.1
 § 164 *
 
 …
 
-211.1
 § 165 *
 
 …
@@ -3365,6 +3370,10 @@ Inkrafttreten
 
 01.01.2013
 
+11.12.2014
+
+01.04.2015
+
 211.1
 
 Änderungstabelle - Nach Artikel
@@ -4621,6 +4630,7 @@ Element
 § 151
 § 151 Abs. 1
 § 151 Abs. 2
+§ 151a
 § 152
 § 152 Abs. 1
 § 152 Abs. 1
@@ -4640,7 +4650,6 @@ Titel 2.5.8a.
 § 154
 § 154
 § 154
-§ 155
 
 Beschluss
 29.08.2006
@@ -4662,6 +4671,7 @@ Beschluss
 27.10.2011
 27.10.2011
 27.10.2011
+11.12.2014
 27.10.2011
 29.08.2006
 27.10.2011
@@ -4681,7 +4691,6 @@ Beschluss
 07.03.1940
 16.12.2004
 29.03.2012
-16.12.2004
 
 Inkrafttreten
 01.01.2007
@@ -4703,6 +4712,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.04.2015
 01.01.2012
 01.01.2007
 01.01.2012
@@ -4722,7 +4732,6 @@ Inkrafttreten
 07.03.1940
 26.02.2005
 01.01.2013
-26.02.2005
 
 Änderung
 geändert
@@ -4744,6 +4753,7 @@ eingefügt
 aufgehoben
 geändert
 eingefügt
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -4763,7 +4773,6 @@ eingefügt
 aufgehoben
 totalrevidiert
 aufgehoben
-totalrevidiert
 
 GS Fundstelle
 GS 28, 779
@@ -4785,6 +4794,7 @@ GS 31, 377
 GS 31, 377
 GS 31, 377
 GS 31, 377
+GS 2015/006
 GS 31, 377
 GS 28, 779
 GS 31, 377
@@ -4804,12 +4814,12 @@ GS 31, 377
 GS 14, 145
 GS 28, 303
 GS 31, 507
-GS 28, 303
 
 59
 
 211.1
 Element
+§ 155
 § 155
 § 155 Abs. 1, f)
 § 156
@@ -4848,11 +4858,11 @@ Titel 3.
 § 173
 § 174
 § 175
-§ 179
 
 60
 
 Beschluss
+16.12.2004
 29.03.2012
 05.07.2007
 07.03.1940
@@ -4891,9 +4901,9 @@ Beschluss
 27.10.2011
 27.10.2011
 27.04.1989
-27.10.2011
 
 Inkrafttreten
+26.02.2005
 01.01.2013
 01.01.2008
 07.03.1940
@@ -4932,9 +4942,9 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 22.09.1989
-01.01.2012
 
 Änderung
+totalrevidiert
 aufgehoben
 geändert
 aufgehoben
@@ -4973,9 +4983,9 @@ aufgehoben
 aufgehoben
 eingefügt
 aufgehoben
-aufgehoben
 
 GS Fundstelle
+GS 28, 303
 GS 31, 507
 GS 29, 331
 GS 14, 145
@@ -5014,10 +5024,10 @@ GS 27, 203
 GS 31, 377
 GS 31, 377
 GS 23, 353
-GS 31, 377
 
 211.1
 Element
+§ 179
 § 179 Abs. 2
 § 180
 § 181
@@ -5052,6 +5062,7 @@ Titel 3.4.3.
 § 193
 
 Beschluss
+27.10.2011
 29.08.2006
 07.03.1940
 07.03.1940
@@ -5086,6 +5097,7 @@ Beschluss
 16.12.2004
 
 Inkrafttreten
+01.01.2012
 01.01.2007
 07.03.1940
 07.03.1940
@@ -5120,6 +5132,7 @@ Inkrafttreten
 26.02.2005
 
 Änderung
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -5154,6 +5167,7 @@ aufgehoben
 aufgehoben
 
 GS Fundstelle
+GS 31, 377
 GS 28, 779
 GS 14, 145
 GS 14, 145
