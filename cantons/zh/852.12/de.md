@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.12"
 title: "Verordnung über die sonderpädagogischen Massnahmen im Vor- und Nachschulbereich"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/852.12-087.html"
+version: "2015-04-01"
+source: "https://zh.odat.ch/cc/852.12-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23847"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -52,10 +52,10 @@ Logopädie ist die Behandlung und Förderung von Kindern und Jugendlichen mit St
 
 ###### § 8 d. Umfang
 
-<sup>1</sup> Die Behandlung und Förderung umfasst in der Regel pro Woche höchstens
+<sup>1</sup> Die Behandlung und Förderung umfasst in der Regel pro Woche nicht mehr als[^4]
 
-- a. drei Einheiten für heilpädagogische Früherziehung und Audiopädagogik,
-- b. zwei Einheiten für Logopädie.
+- a. drei Stunden für heilpädagogische Früherziehung und Audiopädagogik,
+- b. zwei Stunden für Logopädie.
 
 <sup>2</sup> Pro Jahr können höchstens vier logopädische Verlaufskontrollen gemäss § 16 durchgeführt werden.
 
@@ -138,7 +138,7 @@ Ist der Befund bei einer logopädischen Abklärung nicht eindeutig, kann die Abk
 
 Die Leistungsanbieterinnen und -anbieter führen mit den Eltern ein Abschlussgespräch und verfassen für sie einen Schlussbericht.
 
-###### § 22[^4] Entschädigung
+###### § 22[^5] Entschädigung
 
 <sup>1</sup> Das Amt entschädigt die Leistungsanbieterinnen und -anbieter mit
 
@@ -152,9 +152,19 @@ Die Leistungsanbieterinnen und -anbieter führen mit den Eltern ein Abschlussges
 
 <sup>3</sup> Wegpauschalen gemäss Abs. 2 sind vom Amt im Voraus zu bewilligen.
 
-<sup>4</sup> Die Tarife beruhen auf dem Landesindex der Konsumentenpreise, Stand September 2011. Das Amt passt die Tarife alle vier Jahre auf den 1. Januar des folgenden Jahres dem Landesindex der Konsumentenpreise an. Massgebend ist der Indexstand von Ende September.
+<sup>4</sup> Die Entschädigungen beruhen auf dem Landesindex der Konsumentenpreise, Stand September 2011. Verändert sich der Landesindex seit der letzten Anpassung um mindestens 1%, passt das Amt die Entschädigungen auf den 1. Januar des folgenden Jahres der Teuerung an. Massgebend ist der Indexstand von Ende September.[^6]
 
 <sup>5</sup> Ausserkantonale Leistungsanbieterinnen und -anbieter dürfen höchstens zu diesen Tarifen abrechnen.
+
+###### § 22a[^7] Dolmetscherbeizug
+
+<sup>1</sup> Das Amt entschädigt die Leistungsanbieterinnen und -anbieter für den Beizug von Dolmetscherinnen und Dolmetschern, wenn diese
+
+- a. ein von der Schweizerischen Interessengemeinschaft für interkulturelles Dolmetschen und Vermitteln (Interpret) verliehenes Zertifikat besitzen,
+- b. einen vom Staatssekretariat für Bildung, Forschung und Innovation verliehenen eidgenössischen Fachausweis für interkulturelle Übersetzerinnen und Übersetzer besitzen oder
+- c. sich in der Ausbildung zu einem Abschluss gemäss Abs. 1 lit. a oder b befinden.
+
+<sup>2</sup> Pro Massnahme gemäss § 17 werden höchstens drei Stunden entschädigt. Die Höhe der Entschädigung richtet sich nach der Dolmetscherverordnung vom 26./27. November 2003[^8].[^9]
 
 ###### § 23 Transportkosten
 
@@ -219,7 +229,7 @@ Die Abklärung und Durchführung von sonderpädagogischen Massnahmen richtet sic
 
 # Übergangsbestimmung zur Änderung vom 3. Dezember 2014
 
-(OS 69, 603)[^5]
+(OS 69, 603)[^10]
 
 <sup>1</sup> Tarif und Wegpauschale gemäss § 22 Abs. 1 und 2 sind anwendbar
 
@@ -228,7 +238,7 @@ Die Abklärung und Durchführung von sonderpädagogischen Massnahmen richtet sic
 
 <sup>2</sup> Die Anpassung der Entschädigungen an den Landesindex der Konsumentenpreise gemäss § 22 Abs. 4 erfolgt erstmals auf den 1. Januar 2018.
 
-# Anhang[^5]
+# Anhang[^10]
 
 # Entschädigung (§ 22)
 
@@ -241,5 +251,10 @@ Die Abklärung und Durchführung von sonderpädagogischen Massnahmen richtet sic
 [^1]: OS 66, 1008; Begründung siehe ABl 2011, 3592.
 [^2]: Inkrafttreten: 1. Januar 2012.
 [^3]: LS 852.1.
-[^4]: Fassung gemäss RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. Januar 2012.
-[^5]: Eingefügt durch RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. Januar 2012.
+[^4]: Fassung gemäss RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. April 2015.
+[^5]: Fassung gemäss RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. Januar 2012.
+[^6]: Fassung gemäss RRB vom 30. September 2015 (OS 70, 421; ABl 2015-10-09). In Kraft seit 1. Januar 2012.
+[^7]: Eingefügt durch RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. April 2015.
+[^8]: LS 211.17.
+[^9]: Fassung gemäss RRB vom 30. September 2015 (OS 70, 421; ABl 2015-10-09). In Kraft seit 1. April 2015.
+[^10]: Eingefügt durch RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. Januar 2012.
