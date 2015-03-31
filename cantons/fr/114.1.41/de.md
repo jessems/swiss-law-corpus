@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.41"
 title: "Beschluss betreffend die Ausstellung der Heimatscheine"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21300/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/21303/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4858"
 format: "pdf"
 ---
@@ -41,16 +41,13 @@ Ausstellung
 
 ausgestellt.
 2 Er wird aufgrund der vom Zivilstandsbeamten mit einem Dienstformular
-
 mitgeteilten Angaben abgefasst.
-Er ist vom Gemeindeammann und vom Gemeindeschreiber oder von
+3 Er ist vom Gemeindeammann und vom Gemeindeschreiber oder von
 deren Stellvertretern zu unterzeichnen und mit dem Gemeindestempel zu
 versehen.
-4 Das Amt für Zivilstandswesen und Einbürgerungen (das Amt) sorgt für
-die Lieferung der Heimatschein- und der Dienstformulare an die
-Gemeinden.
-3
-
+4 Das Amt für institutionelle Angelegenheiten, Einbürgerungen und
+Zivilstandswesen (IAEZA) (das Amt) sorgt für die Lieferung der
+Heimatschein- und der Dienstformulare an die Gemeinden.
 Art. 3
 
 Gebühr
