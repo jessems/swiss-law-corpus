@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.16"
 title: "Verordnung über die Verwaltungsgebühren für Einbürgerungen"
 lang: "fr"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/24142/fr"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/24148/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5431"
 format: "pdf"
 ---
@@ -72,7 +72,8 @@ j) Diplôme de naturalisation
 k) Forfait de base pour envois postaux, téléphones,
 fax, etc.
 l) Cours d’instruction civique organisé par le Service
-de l’état civil et des naturalisations
+des affaires institutionnelles, des naturalisations et
+de l’état civil (SAINEC)
 m) Audition, établissement de faits particuliers, analyse
 juridique particulière
 Réintégration de personnes confédérées
@@ -88,17 +89,18 @@ de naturalisation en cours de procédure, etc.
 b) Délivrance de copies certifiées conformes
 et d’extraits de procès-verbaux
 c) Photocopie, par page de format A4
-d) Démarches entreprises par le Service de l’état civil
-et des naturalisations en faveur de personnes
+d) Démarches entreprises par le Service des affaires
+institutionnelles, des naturalisations et de l’état civil
+(SAINEC) en faveur de personnes
 et avis de droit
 
 114.1.16
-
 50 à 150.–
 
 80 à 100.–
 80 à 100.–
 20 à 50.–
+
 30 à 50.–
 120.–/heure
 100 à 200.–
@@ -114,18 +116,19 @@ et avis de droit
 
 Art. 2
 Les émoluments fixés par la présente ordonnance sont facturés par la
-Direction des institutions, de l’agriculture et des forêts ou par le Service de
-l’état civil et des naturalisations. L’encaissement est centralisé auprès du
-Service financier cantonal.
-Art. 3
-Une avance de frais est demandée à toute personne dès l’introduction de sa
-demande.
+Direction des institutions, de l’agriculture et des forêts ou par le Service des
+affaires institutionnelles, des naturalisations et de l’état civil (SAINEC).
+L’encaissement est centralisé auprès du Service financier cantonal.
+
 2
 
 Naturalisations, émoluments – O
 
 114.1.16
 
+Art. 3
+Une avance de frais est demandée à toute personne dès l’introduction de sa
+demande.
 Art. 4
 Le tarif du 8 juillet 1997 des émoluments en matière de naturalisation (RSF
 114.1.16) est abrogé.

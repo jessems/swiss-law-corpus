@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.16"
 title: "Verordnung über die Verwaltungsgebühren für Einbürgerungen"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/24142/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/24148/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5431"
 format: "pdf"
 ---
@@ -64,63 +64,61 @@ Einbürgerungen, Verwaltungsgebühren – V
 5.
 6.
 
+114.1.16
+
 h) Prüfung des Dossiers und Anhörung durch
 die Einbürgerungskommission des Grossen Rates
+50–150.–
 i) Abschluss des Einbürgerungsverfahrens,
 Registrierung in der Datenbank Infostar,
 Ausstellung des Einbürgerungsdokuments
+80–100.–
 j) Einbürgerungsdiplom
+80–100.–
 k) Pauschalbetrag für Postsendungen, Telefonanrufe,
 Faxe usw.
-l) vom Amt für Zivilstandswesen und Einbürgerungen
+20–50.–
+l) vom Amt für institutionelle Angelegenheiten,
+Einbürgerungen und Zivilstandswesen (IAEZA)
 durchgeführter Staatskundekurs
+30–50.–
 m) Anhörung, Feststellung eines besonderen
 Sachverhalts, besondere juristische Analyse
+120.–/Stunde
 Wiederaufnahme von Schweizerinnen und Schweizern
 in das freiburgische Bürgerrecht
+100–200.–
 Entlassung aus dem freiburgischen Bürgerrecht
 in Verbindung mit der Entlassung aus dem
 Schweizer Bürgerrecht
+100–250.–
 Entlassung von Schweizerinnen und Schweizern
 aus dem freiburgischen Bürgerrecht
+50–100.–
 Feststellungsverfahren
+100–300.–
 Erklärungen und Verschiedenes
 a) Ausstellung einer Bestätigung des Bürgerrechts,
 einer Bestätigung über eine laufende Einbürgerung
 usw.
+10–25.–
 b) Ausfertigung von beglaubigten Abschriften
 und von Auszügen aus dem Protokoll
-c) Fotokopie, pro A4-Seite
-d) Massnahmen des Amts für Zivilstandswesen
-und Einbürgerungen zugunsten von Privaten
-und Rechtsgutachten
-
-114.1.16
-
-50–150.–
-
-80–100.–
-80–100.–
-20–50.–
-30–50.–
-120.–/Stunde
-100–200.–
-
-100–250.–
-50–100.–
-100–300.–
-
-10–25.–
 3–5.–
+c) Fotokopie, pro A4-Seite
 0.50
-
+d) Massnahmen des Amts für institutionelle
+Angelegenheiten,
+Einbürgerungen
+und
+Zivilstandswesen (IAEZA) zugunsten von Privaten
+und Rechtsgutachten
 120.–/Stunde
 
 Art. 2
 Die in dieser Verordnung festgesetzten Verwaltungsgebühren werden von
 der Direktion der Institutionen und der Land- und Forstwirtschaft oder vom
-Amt für Zivilstandswesen und Einbürgerungen in Rechnung gestellt. Sie
-werden vom kantonalen Finanzdienst zentral einkassiert.
+Amt für institutionelle Angelegenheiten, Einbürgerungen und
 
 2
 
@@ -128,6 +126,8 @@ Einbürgerungen, Verwaltungsgebühren – V
 
 114.1.16
 
+Zivilstandswesen (IAEZA) in Rechnung gestellt. Sie werden vom
+kantonalen Finanzdienst zentral einkassiert.
 Art. 3
 Von allen Einbürgerungsbewerberinnen und -bewerbern wird bei der
 Einreichung des Gesuches ein Kostenvorschuss verlangt.
