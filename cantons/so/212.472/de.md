@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.472"
 title: "Verordnung über die Führung des Grundbuches"
 lang: "de"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/80708/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/80712/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16337"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 212.472
 Verordnung über die Führung des
 Grundbuches
-Vom 26. September 1995 (Stand 1. Mai 2012)
+Vom 26. September 1995 (Stand 1. April 2015)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf die Artikel 5 Absatz 1, 949 Absatz 2 und 953 des Schweizerischen Zivilgesetzbuches (ZGB) 1), auf Artikel 52 des Schlusstitels zum ZGB sowie auf §§ 10 Absatz 2 und 297 Absatz 3 des Gesetzes über die Einführung
+gestützt auf die Artikel 5 Absatz 1, 949 Absatz 2 und 953 des Schweizerischen Zivilgesetzbuches (ZGB)1), auf Artikel 52 des Schlusstitels zum ZGB sowie auf §§ 10 Absatz 2 und 297 Absatz 3 des Gesetzes über die Einführung
 des Schweizerischen Zivilgesetzbuches (EG ZGB) vom 4. April 1954 2)
 beschliesst:
 
@@ -44,7 +44,7 @@ Weg der elektronischen Übermittlung periodisch bezogen.*
 § 3
 Grundstücke in mehreren Gemeinden*
 1
-Liegt eine Liegenschaft in mehreren Gemeinden, so ist das Grundbuchblatt in derjenigen Gemeinde zu führen, in der der grössere Teil der Liegenschaft liegt. In der Grundstücksbeschreibung ist auf diesen Umstand
+Liegt eine Liegenschaft in mehreren Gemeinden, so ist das Grundbuchblatt in derjenigen Gemeinde zu führen, in der der grössere Teil der Lie genschaft liegt. In der Grundstücksbeschreibung ist auf diesen Umstand
 hinzuweisen.*
 
 1)
@@ -81,20 +81,16 @@ Regierungsrat verfügt.
 Gesetzliche Pfandrechte (Art. 76 Abs. 1 GBV)*
 1
 Der Ausweis für die Eintragung eines gesetzlichen Grundpfandrechts
-nach § 283 ff. EG ZGB wird durch die Urkunden geleistet, die zur Begründung der Forderungen, für die das Grundpfandrecht eingetragen werden
+nach § 283 ff. EG ZGB wird durch die Urkunden geleistet, die zur Begrün dung der Forderungen, für die das Grundpfandrecht eingetragen werden
 soll, nötig sind.*
 § 6
 Grundstücke in mehreren Grundbuchkreisen
 1
 Der Grundbuchverwalter, der als Amtschreiber ein Rechtsgeschäft über
 Rechte an Grundstücken beurkundet, von denen sich einzelne in anderen
-Grundbuchkreisen des Kantons befinden, veranlasst von Amtes wegen und
-unter Zustellung eines Auszuges aus dem beurkundeten Rechtsgeschäft die
-Eintragung bei den anderen Grundbuchämtern. Er zieht sämtliche Gebühren und Auslagen ein.
+Grundbuchkreisen des Kantons befinden, nimmt von Amtes wegen die Eintragung bei den anderen Grundbuchämtern vor. Er zieht sämtliche Gebühren und Auslagen ein und erlässt die erforderlichen Anzeigen an Beteiligte sowie die Meldungen nach § 15.*
 2
-Die erforderlichen Anzeigen an Beteiligte sowie die Meldungen nach § 15
-sind von den jeweiligen Grundbuchverwaltern zu erlassen, in deren Kreis
-die Grundstücke liegen.
+…*
 § 7
 Einschreibung in das Tagebuch (Art. 81 GBV)*
 1
@@ -111,6 +107,7 @@ fortlaufend numeriert und chronologisch abgelegt. Der Grundbuchverwalter führt 
 3
 Die übrigen Belege werden für jedes Jahr fortlaufend numeriert und
 chronologisch abgelegt.
+
 1)
 2)
 
@@ -138,7 +135,7 @@ Kontrolle des Grundbuchverwalters (Art. 91 Abs. 3 GBV)*
 1
 Jede Eintragung im Grundbuch ist durch den Grundbuchverwalter oder
 eine für die Grundbuchkontrolle ermächtigte Person (§ 297 Abs. 4 EG ZGB)
-im System zu validieren.*
+im System zu verifizieren.*
 § 12
 
 Stichwort für Dienstbarkeiten und Grundlasten (Art. 98 Abs. 3
@@ -152,7 +149,7 @@ Pfandrecht in mehreren Grundbuchkreisen (Art. 110 Abs. 4 GBV)*
 1
 Soll ein Grundpfandrecht auf mehreren in verschiedenen Grundbuchkreisen des Kantons gelegene Grundstücke errichtet werden, so hat der
 Grundbuchverwalter, der die erste Anmeldung entgegengenommen hat,
-von Amtes wegen die Eintragung des Pfandrechtes in den anderen Grundbuchkreisen zu veranlassen.
+von Amtes wegen die Eintragung des Pfandrechtes in den anderen Grundbuchkreisen vorzunehmen.*
 § 14
 Zinsfussvermerk
 1
@@ -212,7 +209,7 @@ bestehenden Pfandrechte zustimmen.
 1
 Die Aufsicht über die Geschäftsführung der Grundbuchämter richtet sich
 nach § 22 des Gesetzes über die Organisation des Regierungsrates und der
-Verwaltung vom 7. Februar 1999 und nach dem vom Obergericht erlassenen Pflichtenheft des Amtschreiberei-Inspektors oder der AmtschreibereiInspektorin.*
+Verwaltung vom 7. Februar 1999 und nach dem vom Obergericht erlassenen Pflichtenheft des Amtschreiberei-Inspektors oder der Amtschreiberei-Inspektorin.*
 
 7. Aufbewahrung und Sicherung, Daten*
 § 18*
@@ -243,11 +240,9 @@ SR 211.432.1.
 1
 Im Grundbuch werden folgende Personendaten aufgenommen:*
 a)*
-von natürlichen Personen: der Name, die Vornamen, das Geburtsdatum, das Geschlecht, die Angabe, ob die Person verheiratet oder
-nicht verheiratet ist bzw. in eingetragener Partnerschaft lebt oder
-nicht, der Heimatort oder die Staatszugehörigkeit, der Wohnort und
-die Adresse sowie bei verheirateten Frauen der angestammte Name
-oder der Name, den sie vor der Heirat trugen;
+von natürlichen Personen: der Name, die Vornamen, das Geburtsdatum, das Geschlecht, der Zivilstand, der Heimatort oder die Staatszugehörigkeit, der Wohnort und die Adresse sowie bei verheirateten
+bzw. in eingetragener Partnerschaft lebenden Personen der angestammte Name oder der Name, den sie vor der Heirat bzw. vor der
+Eintragung der Partnerschaft trugen;
 b)* von juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder der Name, der Sitz mit Adresse und die
 Rechtsform, sowie die UID.
 § 22*
@@ -284,8 +279,8 @@ elektronisch zu erfassen.*
 Zugriff im Abrufverfahren, Datenbezug, Meldewesen (Art. 28, 29
 und 30 GBV)*
 1
-Das Finanzdepartement bewilligt den Zugriff auf die Daten des informatisierten Grundbuchs im elektronischen Abrufverfahren. Das Finanzdepartement schliesst mit den Zugriffberechtigten eine Vereinbarung nach Art.
-29 der Grundbuchverordnung des Bundesrates vom 23. September 2011
+Das Finanzdepartement bewilligt den Zugriff auf die Daten des informatisierten Grundbuchs im elektronischen Abrufverfahren. Das Finanzdepartement schliesst mit den Zugriffberechtigten eine Vereinbarung nach Art. 29
+der Grundbuchverordnung des Bundesrates vom 23. September 2011
 (GBV)1) ab.*
 2
 Das Grundbuchamt darf die Daten der Grundstücksbeschreibung sowie
@@ -304,8 +299,8 @@ SR 211.432.1.
 § 28
 Meldung von Änderungen (Art. 15 GBV)*
 1
-Das Finanzdepartement meldet dem Eidgenössischen Amt für Grundbuch- und Bodenrecht wesentliche Änderungen des Systems zur Führung
-des EDV-Grundbuchs.*
+Das Finanzdepartement meldet dem Eidgenössischen Amt für Grundbuchund Bodenrecht wesentliche Änderungen des Systems zur Führung des
+EDV-Grundbuchs.*
 
 9. Schlussbestimmungen
 § 29
@@ -359,6 +354,7 @@ Beschluss
 01.06.2004
 23.10.2006
 23.10.2006
+06.11.2006
 24.02.2009
 24.02.2009
 23.01.2012
@@ -369,6 +365,7 @@ Inkrafttreten
 01.02.2000
 01.02.2000
 01.10.2004
+01.01.2007
 01.01.2007
 01.01.2007
 01.05.2009
@@ -383,6 +380,7 @@ Element
 § 15 Abs. 1, g)
 § 21 Abs. 1, a)
 § 26
+§ 27 Abs. 1
 § 19 Abs. 2
 § 24 Abs. 3
 § 1 Abs. 1
@@ -498,15 +496,12 @@ Titel 7.
 
 23.01.2012
 23.01.2012
-23.01.2012
 
-01.05.2012
 01.05.2012
 01.05.2012
 
 § 21 Abs. 1
 § 21 Abs. 1, a)
-§ 21 Abs. 1, b)
 
 Änderung
 eingefügt
@@ -515,6 +510,7 @@ totalrevidiert
 eingefügt
 geändert
 aufgehoben
+geändert
 aufgehoben
 eingefügt
 geändert
@@ -555,13 +551,11 @@ geändert
 eingefügt
 aufgehoben
 Sachüberschrift
-geändert
 geändert
 geändert
 geändert
 
 GS Fundstelle
-GS 2012, 3
 GS 2012, 3
 GS 2012, 3
 GS 2012, 3
@@ -603,6 +597,7 @@ Beschluss
 23.01.2012
 23.01.2012
 23.01.2012
+23.01.2012
 
 Inkrafttreten
 01.05.2012
@@ -611,8 +606,10 @@ Inkrafttreten
 01.05.2012
 01.05.2012
 01.05.2012
+01.05.2012
 
 Element
+§ 21 Abs. 1, b)
 § 22
 § 23
 § 24 Abs. 1
@@ -633,17 +630,30 @@ Element
 § 28
 
 23.01.2012
-06.11.2066
+20.10.2014
+20.10.2014
+20.10.2014
+20.10.2014
+20.10.2014
 
 01.05.2012
-01.01.2007
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
 
 § 28 Abs. 1
-§ 27 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 11 Abs. 1
+§ 13 Abs. 1
+§ 21 Abs. 1, a)
 
 8
 
 Änderung
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -654,6 +664,10 @@ geändert
 geändert
 geändert
 Sachüberschrift
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -669,7 +683,12 @@ GS 2012, 3
 GS 2012, 3
 GS 2012, 3
 GS 2012, 3
--
+GS 2012, 3
+GS 2014, 45
+GS 2014, 45
+GS 2014, 45
+GS 2014, 45
+GS 2014, 45
 
 212.472
 * Änderungstabelle - Nach Artikel
@@ -716,12 +735,18 @@ Inkrafttreten
 01.05.2012
 
 § 5 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 2
 §7
 
 23.01.2012
+20.10.2014
+20.10.2014
 23.01.2012
 
 01.05.2012
+01.04.2015
+01.04.2015
 01.05.2012
 
 §8
@@ -740,12 +765,15 @@ Inkrafttreten
 01.05.2012
 
 § 11 Abs. 1
+§ 11 Abs. 1
 § 12
 
 23.01.2012
+20.10.2014
 23.01.2012
 
 01.05.2012
+01.04.2015
 01.05.2012
 
 § 13
@@ -754,6 +782,7 @@ Inkrafttreten
 
 01.05.2012
 
+§ 13 Abs. 1
 § 15 Abs. 1, e)
 § 15 Abs. 1, f)
 § 15 Abs. 1, f)
@@ -766,6 +795,7 @@ Titel 7.
 § 18
 § 19
 
+20.10.2014
 23.01.2012
 18.05.1999
 23.01.2012
@@ -778,6 +808,7 @@ Titel 7.
 23.01.2012
 23.01.2012
 
+01.04.2015
 01.05.2012
 01.09.1999
 01.05.2012
@@ -810,24 +841,12 @@ Titel 7.
 
 § 21 Abs. 1
 § 21 Abs. 1, a)
-§ 21 Abs. 1, a)
-§ 21 Abs. 1, b)
-§ 22
-§ 23
 
 23.01.2012
 23.10.2006
-23.01.2012
-23.01.2012
-23.01.2012
-23.01.2012
 
 01.05.2012
 01.01.2007
-01.05.2012
-01.05.2012
-01.05.2012
-01.05.2012
 
 Änderung
 geändert
@@ -844,6 +863,8 @@ geändert
 Sachüberschrift
 geändert
 geändert
+geändert
+aufgehoben
 Sachüberschrift
 geändert
 Sachüberschrift
@@ -852,9 +873,11 @@ aufgehoben
 Sachüberschrift
 geändert
 geändert
+geändert
 Sachüberschrift
 geändert
 Sachüberschrift
+geändert
 geändert
 geändert
 eingefügt
@@ -876,10 +899,6 @@ Sachüberschrift
 geändert
 geändert
 geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
 
 GS Fundstelle
 GS 2012, 3
@@ -892,6 +911,17 @@ GS 2012, 3
 GS 2012, 3
 GS 2012, 3
 GS 2012, 3
+GS 2014, 45
+GS 2014, 45
+GS 2012, 3
+GS 2012, 3
+GS 2012, 3
+GS 2012, 3
+GS 2012, 3
+GS 2014, 45
+GS 2012, 3
+GS 2012, 3
+GS 2014, 45
 GS 2012, 3
 GS 2012, 3
 GS 2012, 3
@@ -904,22 +934,17 @@ GS 2012, 3
 GS 2012, 3
 GS 2012, 3
 GS 2012, 3
-GS 2012, 3
-GS 2012, 3
-GS 2012, 3
-GS 2012, 3
-GS 2012, 3
-GS 2012, 3
-GS 2012, 3
-GS 2012, 3
-GS 2012, 3
-GS 2012, 3
-GS 2012, 3
+-
 
 9
 
 212.472
 Element
+§ 21 Abs. 1, a)
+§ 21 Abs. 1, a)
+§ 21 Abs. 1, b)
+§ 22
+§ 23
 § 24 Abs. 1
 § 24 Abs. 2
 § 24 Abs. 3
@@ -929,6 +954,11 @@ Element
 
 Beschluss
 23.01.2012
+20.10.2014
+23.01.2012
+23.01.2012
+23.01.2012
+23.01.2012
 23.01.2012
 24.02.2009
 23.01.2012
@@ -936,6 +966,11 @@ Beschluss
 23.01.2012
 
 Inkrafttreten
+01.05.2012
+01.04.2015
+01.05.2012
+01.05.2012
+01.05.2012
 01.05.2012
 01.05.2012
 01.05.2009
@@ -948,13 +983,13 @@ Inkrafttreten
 § 27 Abs. 2
 § 28
 
+06.11.2006
 23.01.2012
-06.11.2066
 23.01.2012
 23.01.2012
 
-01.05.2012
 01.01.2007
+01.05.2012
 01.05.2012
 01.05.2012
 
@@ -967,6 +1002,11 @@ Inkrafttreten
 10
 
 Änderung
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -982,6 +1022,11 @@ geändert
 geändert
 
 GS Fundstelle
+GS 2012, 3
+GS 2014, 45
+GS 2012, 3
+GS 2012, 3
+GS 2012, 3
 GS 2012, 3
 GS 2012, 3
 GS 2012, 3
