@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/24775/fr"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/24777/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "pdf"
 ---
@@ -222,10 +222,9 @@ g) le personnel de la Chancellerie d’Etat, des préfectures et du service
 compétent en matière de droits politiques 1).
 3 Le conseil communal peut dispenser les personnes qui, sur demande
 écrite, justifient d’un empêchement majeur.
-1) Actuellement :
+1) Actuellement : Service des affaires institutionnelles, des naturalisations et de
 
-Secrétariat général de la Direction des institutions, de
-l’agriculture et des forêts.
+l’état civil.
 
 Art. 9
 
