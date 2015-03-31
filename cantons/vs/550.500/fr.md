@@ -1,88 +1,96 @@
 ---
 jurisdiction: "VS"
 number: "550.500"
-title: "Reglement Ausführungsreglement zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
+title: "Ausführungsreglement zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/99730/fr"
+version: "2015-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.500/versions/1467/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19497"
-format: "pdf"
+format: "lexwork"
 ---
 
 550.500
--1-
 
-Règlement
-d'application du Concordat instituant des mesures
-contre la violence lors de manifestations sportives
-du 17 août 2011
+Règlement<br>d'application du concordat instituant des mesures contre la violence lors de manifestations sportives
+
+du 17.08.2011 (état 01.04.2015)
+
 Le Conseil d'Etat du canton du Valais
-vu le concordat du 15 novembre 2007 sur la violence lors de manifestations
-sportives;
-vu la loi d'adhésion du canton du Valais du 10 novembre 2009 au concordat
-instituant des mesures contre la violence lors de manifestations sportives;
+
+vu le concordat sur la violence lors de manifestations sportives du 15 novembre 2007;
+
+vu la loi d'adhésion du canton du Valais au concordat instituant des mesures contre la violence lors de manifestations sportives du 10 novembre 2009;
+
 vu l'article 57 alinéa 1 de la Constitution cantonale;
-vu l'article 88 de la loi sur l'organisation des conseils et les rapports entre les
-pouvoirs du 28 mars 1996;
-sur la proposition du Département de la sécurité, des affaires sociales et de
-l'intégration,
+
+vu l'article 88 de la loi sur l'organisation des conseils et les rapports entre les pouvoirs du 28 mars 1996;
+
+sur la proposition du Département de la sécurité, des affaires sociales et de l'intégration,
+
 ordonne:
-Art. 1
-Généralités
-1
-Le présent règlement détermine la mise en oeuvre des dispositions de la loi
-d'adhésion au concordat instituant des mesures contre la violence lors de
-manifestations sportives.
-2
-Il détermine en particulier les autorités compétentes pour ordonner et
-exécuter les mesures prévues par ledit concordat.
-Art. 2
-Interdictions de périmètre (art. 4, 5 et 13 Concordat)
-1
-Les périmètres interdits sont déterminés par la Police cantonale et font l'objet
-d'un plan qui est remis à la personne faisant l'objet de l'interdiction.
-2
-L'interdiction de périmètre est prononcée par le Commandant de la Police
-cantonale ou un officier de l'Etat-major de la Police cantonale.
-3
-La décision d'interdiction de périmètre peut faire l'objet d'un recours auprès
-d'un juge de la Cour de droit public du Tribunal cantonal.
-Art. 3
-Obligation de se présenter à la police (art. 6 et 13 Concordat)
-1
-L'obligation de se présenter à la police est prononcée par le Commandant de
-la Police cantonale ou un officier de l'Etat-major de la Police cantonale.
-2
-Toute personne astreinte à ladite obligation doit se présenter à la base
-territoriale ou au poste de police qui sera désigné, aux heures indiquées dans
-la décision.
-3
-La décision d'obligation de se présenter peut faire l'objet d'un recours auprès
-d'un juge de la Cour de droit public du Tribunal cantonal.
 
-550.500
--2Art. 4
-Garde à vue (art. 8, 9 et 13 Concordat)
-1
-La garde à vue est prononcée par le Commandant de la Police cantonale ou
-un officier de l'Etat-major de la Police cantonale.
-2
-Toute personne visée par cette mesure doit se présenter, à la date et l'heure
-indiquées, à la base territoriale ou au poste de police qui sera désigné et doit y
-demeurer le temps de la garde à vue.
-3
-La décision de garde à vue peut faire l'objet d'un recours auprès d'un juge de
-la Cour de droit public du Tribunal cantonal.
-Art. 5
-Dispositions finales
-1
-Le présent règlement sera publié au Bulletin officiel pour entrer en vigueur le
-1er janvier 2010.
-2
-Le Département de la sécurité, des affaires sociales et de l'intégration est
-chargé de l'application de ce règlement.
-Ainsi arrêté en Conseil d'Etat, à Sion, le 17 août 2011.
-Le président du Conseil d'Etat: Jacques Melly
-Le chancelier d'Etat: Philipp Spörri
+###### Art. 1 Généralités
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>1</sup> Le présent règlement détermine la mise en oeuvre des dispositions de la loi d'adhésion au concordat instituant des mesures contre la violence lors de manifestations sportives.
+
+<sup>2</sup> Il détermine en particulier les autorités compétentes pour ordonner et exécuter les mesures prévues par ledit concordat.
+
+###### Art. 1a \* Régime de l'autorisation
+
+<sup>1</sup> L'autorité compétente pour délivrer des autorisations pour les matchs à risque, respectivement les assortir d'obligations, les retirer ou les refuser, est l'exécutif communal.
+
+<sup>2</sup> Les autorités cantonales peuvent collaborer à l'évaluation du risque.
+
+###### Art. 2 Interdictions de périmètre (art. 4, 5 et 13 Concordat)
+
+<sup>1</sup> Les périmètres interdits font l'objet d'indications permettant à la personne concernée d'avoir une connaissance détaillée du champ d'application géographique s'y rapportant. \*
+
+<sup>2</sup> L'interdiction de périmètre est prononcée par le Commandant de la Police cantonale ou un officier de l'Etat-major de la Police cantonale.
+
+<sup>3</sup> La décision d'interdiction de périmètre peut faire l'objet d'un recours auprès d'un juge de la Cour de droit public du Tribunal cantonal.
+
+###### Art. 3 Obligation de se présenter à la police (art. 6 et 13 Concordat)
+
+<sup>1</sup> L'obligation de se présenter est prononcée par le Commandant de la Police cantonale ou un officier de l'Etat-major de la Police cantonale. \*
+
+<sup>2</sup> Toute personne astreinte à ladite obligation doit se présenter à l'office qui sera désigné, aux heures indiquées dans la décision. \*
+
+<sup>3</sup> La décision d'obligation de se présenter peut faire l'objet d'un recours auprès d'un juge de la Cour de droit public du Tribunal cantonal.
+
+###### Art. 4 Garde à vue (art. 8, 9 et 13 Concordat)
+
+<sup>1</sup> La garde à vue est prononcée par le Commandant de la Police cantonale ou un officier de l'Etat-major de la Police cantonale.
+
+<sup>2</sup> Toute personne visée par cette mesure doit se présenter, à la date et l'heure indiquées, à l'office qui sera désigné et doit y demeurer le temps de la garde à vue. \*
+
+<sup>3</sup> La décision de garde à vue peut faire l'objet d'un recours auprès d'un juge de la Cour de droit public du Tribunal cantonal.
+
+###### Art. 5 Dispositions finales
+
+<sup>1</sup> Le présent règlement sera publié au Bulletin officiel pour entrer en vigueur le 1<sup>er</sup> janvier 2010.
+
+<sup>2</sup> Le Département de la sécurité, des affaires sociales et de l'intégration est chargé de l'application de ce règlement.
+
+RCV BO/Abl. 34/2011
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 17.08.2011 | 01.01.2010 | Acte législatif | première version | BO/Abl. 34/2011 |
+| 12.08.2015 | 01.04.2015 | Art. 1a | introduit | BO/Abl. 36/2015 |
+| 12.08.2015 | 01.04.2015 | Art. 2 al. 1 | modifié | BO/Abl. 36/2015 |
+| 12.08.2015 | 01.04.2015 | Art. 3 al. 1 | modifié | BO/Abl. 36/2015 |
+| 12.08.2015 | 01.04.2015 | Art. 3 al. 2 | modifié | BO/Abl. 36/2015 |
+| 12.08.2015 | 01.04.2015 | Art. 4 al. 2 | modifié | BO/Abl. 36/2015 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 17.08.2011 | 01.01.2010 | première version | BO/Abl. 34/2011 |
+| Art. 1a | 12.08.2015 | 01.04.2015 | introduit | BO/Abl. 36/2015 |
+| Art. 2 al. 1 | 12.08.2015 | 01.04.2015 | modifié | BO/Abl. 36/2015 |
+| Art. 3 al. 1 | 12.08.2015 | 01.04.2015 | modifié | BO/Abl. 36/2015 |
+| Art. 3 al. 2 | 12.08.2015 | 01.04.2015 | modifié | BO/Abl. 36/2015 |
+| Art. 4 al. 2 | 12.08.2015 | 01.04.2015 | modifié | BO/Abl. 36/2015 |
