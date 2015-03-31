@@ -4,8 +4,8 @@ sr: "0.142.115.981"
 eli: "https://fedlex.data.admin.ch/eli/cc/41/464_470_450"
 title: "Vertrag vom 9. Februar 1920 über Spitzbergen (mit Beilage)"
 lang: "de"
-version: "2010-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/41/464_470_450/20100525/de/pdf-a/fedlex-data-admin-ch-eli-cc-41-464_470_450-20100525-de-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/41/464_470_450/20150401/de/pdf-a/fedlex-data-admin-ch-eli-cc-41-464_470_450-20150401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,6 +18,8 @@ Vertrag
 Abgeschlossen in Paris am 9. Februar 1920
 Schweizerische Beitrittsurkunde hinterlegt am 30. Juni 1925
 In Kraft getreten für die Schweiz am 14. August 1925
+
+(Stand am 1. April 2015)
 
 Der Präsident der Vereinigten Staaten von Amerika; Seine Majestät der König
 von Grossbritannien und Irland und der Überseeischen Britischen Lande,
@@ -33,18 +35,19 @@ zum Abschluss eines diesbezüglichen Vertrags zu ihren Bevollmächtigten ernannt
 (Es folgen die Namen der Bevollmächtigten)
 die nach Austausch ihrer für gut und richtig befundenen Vollmachten folgende
 Bestimmungen vereinbart haben:
+
 Art. 1
 Die hohen vertragschliessenden Teile sind miteinander darüber einig, unter den im
 vorliegenden Vertrage festgesetzten Bedingungen Norwegens volle und uneingeschränkte Staatshoheit über die Spitzbergengruppe anzuerkennen, die mit Einschluss
 von Björnöen oder Bären-Eiland alle Inseln zwischen dem 10. und 35. Längengrad
-östlich von Greenwich und zwischen dem 74. und 81. nördlichen Breitengrad umfasst, insbesondere Westspitzbergen, das Nordostland, Barents-öy, Egde-öy, die
+östlich von Greenwich und zwischen dem 74. und 81. nördlichen Breitengrad
+umfasst, insbesondere Westspitzbergen, das Nordostland, Barents-öy, Egde-öy, die
 Wiche-Inseln, die Hoffnungs-Insel oder Hopen-Eiland und das Prinz-Karl-Land
 sowie alle dazugehörenden Inseln, Inselchen und Schären.
 Art. 2
 Die Schiffe und Staatsangehörigen aller hohen vertragschliessenden Teile sind
 innerhalb der im Artikel 1 genannten Gebiete und ihrer Hoheitsgewässer in gleicher
 Weise zur Ausübung der Fischerei- und Jagdrechte zugelassen.
-
 BS 11 713
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
@@ -53,7 +56,7 @@ Der französische Originaltext findet sich unter der gleichen Nummer in der ents
 
 0.142.115.981
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 Es ist Sache Norwegens, geeignete Massnahmen zur Erhaltung und nötigenfalls zur
 Wiederherstellung des Tier- und Pflanzenlebens innerhalb der genannten Gebiete
@@ -92,7 +95,7 @@ werden, als sie für die Ausfuhr von Waren der gleichen Art nach dem Gebiet eine
 
 2
 
-Norwegen (Spitzbergen)
+Spitzbergen. Vertrag
 
 0.142.115.981
 
@@ -132,7 +135,7 @@ Konvention der Internationalen Fernmeldeunion vom 22. Dez. 1992 (SR 0.784.01/02)
 
 0.142.115.981
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 schliessenden Teile eine Behandlung zukommen zu lassen, die sich auf vollkommene Gleichstellung gründet und den Bestimmungen des vorliegenden Vertrags entspricht.
 Enteignung kann nur zum öffentlichen Nutzen und gegen angemessenen Schadenersatz erfolgen.
@@ -168,7 +171,7 @@ auch keine Befestigung anzulegen.
 
 4
 
-Norwegen (Spitzbergen)
+Spitzbergen. Vertrag
 
 0.142.115.981
 
@@ -202,7 +205,7 @@ anderen Signatarmächten werden beglaubigte Abschriften zugestellt.
 
 0.142.115.981
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 Beilage
 §1
@@ -242,7 +245,7 @@ Kosten übersteigt, so wird der Überschuss zur Deckung der Kosten des unten vor
 9. Binnen drei Monaten nach dem Datum des Berichts, der in Ziffer 7 dieses Paragraphen vorgesehen ist, trifft die Norwegische Regierung die erforderlichen Massnahmen, um dem Antragsteller, dessen Forderung der Kommissar als berechtigt
 6
 
-Norwegen (Spitzbergen)
+Spitzbergen. Vertrag
 
 0.142.115.981
 
@@ -256,12 +259,14 @@ eine vorläufige Urkunde übergeben, die endgültige Kraft erlangt, sobald der A
 Die Forderungen, die der im Paragraphen 1 vorgesehene Kommissar aus irgendeinem Grunde nicht als unbegründet anerkannt hat, werden nach folgenden Bestimmungen geregelt:
 1. Binnen drei Monaten nach dem Datum des Berichts, der unter Ziffer 7 des vorigen Paragraphen vorgesehen ist, ernennt jede der Regierungen der Antragsteller,
 deren Forderungen nicht anerkannt worden sind, einen Schiedsrichter.
-Der Kommissar führt in dem so gebildeten Gerichtshofe den Vorsitz. Bei Stimmengleichheit hat er die entscheidende Stimme. Er ernennt einen Sekretär, dem es obliegt, die in Ziffer 2 dieses Paragraphen genannten Urkunden entgegenzunehmen
+Der Kommissar führt in dem so gebildeten Gerichtshofe den Vorsitz. Bei Stimmengleichheit hat er die entscheidende Stimme. Er ernennt einen Sekretär, dem es
+obliegt, die in Ziffer 2 dieses Paragraphen genannten Urkunden entgegenzunehmen
 und die erforderlichen Massnahmen für das Zusammentreffen des Gerichtshofes zu
 treffen.
 2. Binnen einem Monat nach der Ernennung des unter Ziffer 1 erwähnten Sekretärs
 lassen die Antragsteller ihm durch Vermittlung ihrer Regierungen ein Gesuch zugehen, in dem sie ihre Forderungen genau angeben und dem sie alle Urkunden und
-Beweisstücke beifügen, die sie zur Unterstützung ihres Gesuchs etwa geltend machen wollen.
+Beweisstücke beifügen, die sie zur Unterstützung ihres Gesuchs etwa geltend
+machen wollen.
 3. Binnen zwei Monaten nach der Ernennung des unter Ziffer 1 erwähnten Sekretärs
 tritt der Gerichtshof in Kopenhagen zusammen, um die ihm vorgelegten Forderungen zu prüfen.
 4. Das Gericht bedient sich der englischen Sprache. Die Parteien können ihm alle
@@ -271,16 +276,16 @@ jedem Falle eine englische Übersetzung beifügen.
 ist berechtigt, von den Antragstellern alle ergänzenden Erklärungen und Urkunden
 oder Beweisstücke anzufordern, die er etwa für nötig hält.
 6. Vor der Verhandlung fordert der Gerichtshof die Parteien zur Hinterlegung der
-Summe auf, die er für nötig hält, um den Anteil jedes Antragstellers an den Gerichtskosten zu decken, oder zur Bürgschaftsleistung dafür. Bei der Festsetzung des
-Betrags stützt sich der Gerichtshof hauptsächlich auf die Grösse des beanspruchten
-Gebiets. In Sachen, die besondere Kosten verursachen, kann er von den Parteien
+Summe auf, die er für nötig hält, um den Anteil jedes Antragstellers an den
+Gerichtskosten zu decken, oder zur Bürgschaftsleistung dafür. Bei der Festsetzung
+des Betrags stützt sich der Gerichtshof hauptsächlich auf die Grösse des beanspruchten Gebiets. In Sachen, die besondere Kosten verursachen, kann er von den Parteien
 auch eine Ergänzung der Hinterlage verlangen.
 
 7
 
 0.142.115.981
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 7. Die Höhe der Schiedsrichterhonorare wird monatlich festgesetzt und von den
 beteiligten Regierungen bestimmt. Der Vorsitzende bestimmt die Gehälter des
@@ -323,15 +328,16 @@ der Norwegischen Regierung festzusetzenden angemessenen Frist seinen Anteil an
 den Gerichtskosten bezahlt hat.
 §3
 Jede Forderung, die nicht gemäss Ziffer 1 des Paragraphen 1 beim Kommissar
-angemeldet oder, wenn er sie nicht anerkannt hat, gemäss Paragraph 2 dem Gerichtshof überwiesen worden ist, gilt als endgültig erloschen.
+angemeldet oder, wenn er sie nicht anerkannt hat, gemäss Paragraph 2 dem
+Gerichtshof überwiesen worden ist, gilt als endgültig erloschen.
 
 8
 
 0.142.115.981
 
-Norwegen (Spitzbergen)
+Spitzbergen. Vertrag
 
-Geltungsbereich am 25. Mai 20103
+Geltungsbereich am 1. April 20153
 Vertragsstaaten
 
 Ratifikation
@@ -362,6 +368,8 @@ Island
 Italien
 Japan
 Kanada
+Korea (Süd-)
+Litauen
 Monaco
 Neuseeland
 Niederlande
@@ -371,12 +379,11 @@ Polen
 Portugal
 Rumänien
 Russland
+Saudi-Arabien
 Schweden
 Schweiz
 Spanien
 Südafrika
-Tschechische Republik
-Ungarn
 
 13. September 1925 B
 23. November 1925 B
@@ -413,6 +420,9 @@ Ungarn
 2. April
 1925
 29. Dezember 1923
+7. September 2012 B
+17. Januar
+2013 B
 22. Juni
 1925 B
 29. Dezember 1923
@@ -428,15 +438,13 @@ Ungarn
 1925 B
 27. Januar
 1992 N
+14. August
+1925 B
 15. September 1924
 30. Juni
 1925 B
 12. November 1925 B
 29. Dezember 1923
-21. Juni
-2006 N
-29. Oktober
-1927 B
 
 13. September 1925
 23. November 1925
@@ -478,6 +486,9 @@ Ungarn
 1925
 14. August
 1925
+7. September 2012
+17. Januar
+2013
 14. August
 1925
 14. August
@@ -498,25 +509,23 @@ Ungarn
 1925
 14. August
 1925
+14. August
+1925
 12. November 1925
 14. August
 1925
-1. Januar
-1993
-29. Oktober
-1927
 
 3
 
-AS 1974 1826, 1977 1295, 2001 264 und 2010 2257. Eine aktualisierte Fassung des
-Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1974 1826, 1977 1295, 2001 264, 2010 2257 und 2015 1069.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 9
 
 0.142.115.981
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 Vertragsstaaten
 
@@ -526,22 +535,32 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Tschechische Republik
+Ungarn
 Venezuela
 Vereinigte Staaten
 Vereinigtes Königreich
 
+21. Juni
+2006 N
+29. Oktober
+1927 B
 8. Februar
 1928 B
 2. April
 1924
 29. Dezember 1923
 
+1. Januar
+29. Oktober
 8. Februar
 4. August
 14. August
 
 10
 
+1993
+1927
 1928
 1925
 1925
