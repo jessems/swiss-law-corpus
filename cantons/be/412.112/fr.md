@@ -1,179 +1,136 @@
 ---
 jurisdiction: "BE"
 number: "412.112"
-title: "Verordnung über die Zuordnung der vom Kanton entlöhnten römisch-katholischen Pfarr- und Hilfspfarrstellen"
+title: "Verordnung über die Zuordnung der vom Kanton besoldeten römisch-katholischen Pfarrstellen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/118232/fr"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/253510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21476"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-412.112
-19 septembre 2012
+Ordonnance concernant l’attribution des postes d’ecclésiastique catholique romain rémunérés par le canton
 
-Ordonnance
-concernant l'attribution des postes d'ecclésiastique ou
-d'ecclésiastique auxiliaire catholique romain rémunérés par le canton
+du 28.01.2015 (état au 01.04.2015)
+
 Le Conseil-exécutif du canton de Berne,
-vu l'article 19a, alinéa 1 de la loi du 6 mai 1945 sur les Eglises nationales bernoises (loi sur les Eglises,
-LEgl) [RSB 410.11],
-sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
+
+vu l’article 19a, alinéa 1 de la loi du 6 mai 1945 sur les Eglises nationales bernoises (loi sur les Eglises, LEgl)[^1], sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
+
 arrête:
-1. Dispositions générales
-Art. 1
-Principe
-1 Chaque poste d'ecclésiastique ou d'ecclésiastique auxiliaire rémunéré par le canton est soit attribué à
 
-une paroisse soit affecté à un ministère spécial.
-2 Une description de poste doit être rédigée pour chaque poste.
+# 1 Dispositions générales
 
-Art. 2
-Attribution
-Le délégué ou la déléguée aux affaires ecclésiastiques de la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques attribue les postes rémunérés par le canton en se fondant sur
-les propositions formulées par la commission préparatoire.
-Art. 3
-Commission préparatoire
-1 La commission préparatoire examine l'attribution des postes et soumet des propositions au délégué ou à
+###### Art. 1 Objet
 
-la déléguée aux affaires ecclésiastiques.
-2 Elle est composée d'un représentant ou d'une représentante du Conseil synodal et du vicariat épiscopal,
+<sup>1</sup> La présente ordonnance régit l’attribution des postes d’ecclésiastique catholique romain rémunérés par le canton.
 
-du délégué ou de la déléguée aux affaires ecclésiastiques ainsi que de deux représentants ou
-représentantes de paroisses délégués par le Conseil synodal, qui veille à ce que les régions urbaines et
-les régions rurales soient représentées de manière équitable.
-3 Elle peut inviter des experts et expertes à participer à ses séances avec voix consultative.
+###### Art. 2 Définitions
 
-2. Postes d'ecclésiastique de paroisse
-Art. 4
-Postes d'ecclésiastique de paroisse
-1 Les pourcentages de postes rémunérés par le canton sont attribués sur la base des données relatives
+<sup>1</sup> L’ensemble des postes d’ecclésiastique rémunérés par le canton se compose de postes d’ecclésiastique de paroisse et de postes affectés à des ministères spéciaux.
 
-au nombre de paroissiens et de paroissiennes établis par les contrôles des habitants.
-2 Afin de favoriser une utilisation plus efficace des ressources, des paroisses peuvent être regroupées en
+<sup>2</sup> Les postes d’ecclésiastique de paroisse sont consacrés à l’accompagnement spirituel au sein des paroisses.
 
-vue de l'attribution des postes.
-3 L'attribution de postes aux paroisses faisant partie d'une paroisse générale s'effectue par le biais d'un
+<sup>3</sup> Les postes affectés à des ministères spéciaux sont consacrés à l’accomplissement de tâches interparoissiales.
 
-contingent commun à la paroisse générale. Le nombre de paroissiens et de paroissiennes enregistrés
-dans la paroisse générale est déterminant.
-Art. 5
-Attribution des pour cent de poste
-1 L'attribution des postes aux paroisses est régie par les valeurs de référence suivantes:
+###### Art. 3 Description de poste
 
-a
+<sup>1</sup> Une description de poste conforme aux prescriptions de l’Evêché de Bâle doit être élaborée pour chaque poste d’ecclésiastique. La description de poste règle également la collaboration avec les paroisses voisines.
 
-pour les paroisses comptant jusqu'à 700 membres: 60 pour cent,
+<sup>2</sup> Les descriptions des postes d’ecclésiastique de paroisse sont élaborées par le conseil de paroisse, tandis que les descriptions des postes affectés à des ministères spéciaux le sont par l’Eglise nationale.
 
-b
+###### Art. 4 Commission de planification des postes d’ecclésiastique
 
-pour les paroisses comptant entre 701 et 1100 membres: 80 pour cent,
+<sup>1</sup> La Commission de planification des postes d’ecclésiastique conseille le délégué ou la déléguée aux affaires ecclésiastiques en ce qui concerne l’attribution des postes.
 
-c
+<sup>2</sup> Elle est composée du délégué ou de la déléguée aux affaires ecclésiastiques, d’un représentant ou d’une représentante du Conseil synodal et du vicariat épiscopal ainsi que de deux représentants ou représentantes de paroisses délégués par le Conseil synodal, qui veille à ce que les régions urbaines et les régions rurales soient représentées équitablement.
 
-pour les paroisses comptant entre 1101 et 2200 membres: 100 pour cent,
+<sup>3</sup> La présidence est exercée par le délégué ou la déléguée aux affaires ecclésiastiques. Au surplus, la commission se constitue elle-même.
 
-d
+# 2 Postes d’ecclésiastique de paroisse
 
-pour les paroisses comptant entre 2201 et 3000 membres: 150 pour cent,
+###### Art. 5 Attribution
 
-e
+<sup>1</sup> Le délégué ou la déléguée aux affaires ecclésiastiques attribue aux paroisses les postes d’ecclésiastique de paroisse rémunérés par le canton en accord avec le Conseil synodal. Les paroisses concernées doivent être entendues avant le prononcé de la décision.
 
-pour les paroisses comptant entre 3001 et 4000 membres: 180 pour cent,
+<sup>2</sup> Les paroisses transmettent au délégué ou à la déléguée aux affaires ecclésiastiques ainsi qu’au Conseil synodal toutes les informations nécessaires à l’attribution des postes.
 
-f
+###### Art. 6 Critères
 
-pour les paroisses comptant entre 4001 et 4800 membres: 200 pour cent,
+<sup>1</sup> Dans un premier temps, 100 pour cent de poste d’ecclésiastique de paroisse sont attribués à chaque cure constituée en vertu du droit canon.
 
-g
+<sup>2</sup> Les pourcentages restants sont répartis entre les paroisses au prorata de leurs membres sous la forme de postes d’ecclésiastique auxiliaire. Le nombre de membres établi par le contrôle des habitants compétent est déterminant.
 
-pour les paroisses comptant plus de 4800 membres: 50 pour cent par tranche de 1200 membres.
+<sup>3</sup> Il n’est procédé à aucun engagement lorsque le pourcentage est inférieur à 50 pour cent. Au-delà de 50 pour cent, le pourcentage est arrondi à la dizaine la plus proche.
 
-2 Une augmentation ou une diminution des pour cent de poste n'est possible que si le nombre de
+<sup>4</sup> Pour la conduite des unités pastorales, 3,6 postes affectés à des ministères spéciaux sont attribués en tant que postes d’ecclésiastique de paroisse aux paroisses désignées par le Conseil synodal.
 
-paroissiens et de paroissiennes est supérieur ou inférieur d'au moins 50 par rapport aux valeurs de
-référence.
-3 La répartition des postes attribués entre postes d'ecclésiastique et postes d'ecclésiastique auxiliaire est
+# 3 Ministères spéciaux
 
-effectuée sur la base des propositions de la commission préparatoire, qui veille à ce que l'attribution soit
-équilibrée et tient compte des besoins des unités pastorales.
-Art. 6
-Attribution commune
-1 Lorsque des paroisses sont regroupées pour l'attribution des postes, elles soumettent au délégué ou à
+###### Art. 7
 
-la déléguée aux affaires ecclésiastiques une proposition commune de répartition des postes entre elles.
-2 Si les paroisses ne parviennent pas à s'entendre, le délégué ou la déléguée aux affaires ecclésiastiques
+<sup>1</sup> Le délégué ou la déléguée aux affaires ecclésiastiques attribue les postes affectés à des ministères spéciaux en accord avec le Conseil synodal.
 
-répartit le contingent commun entre les différentes paroisses proportionnellement au nombre de
-paroissiens et de paroissiennes.
-Art. 7
-Attribution de postes après un regroupement de paroisses
-1 Si des paroisses se regroupent sans subvention du canton, les postes leur sont attribués pendant une
+<sup>2</sup> Un poste à plein temps est attribué au vicariat épiscopal Sainte- Vérène.
 
-durée de cinq ans à compter de la date du regroupement selon la structure des paroisses telle qu'elle se
-présentait avant celui-ci.
-2 Si des paroisses faisant partie de paroisses générales se regroupent sans subvention du canton, les
+# 4 Examen
 
-postes leur sont attribués pendant une durée de cinq ans à compter de la date du regroupement selon le
-nombre de paroissiens et de paroissiennes enregistré avant celui-ci.
-3. Ministères spéciaux
-Art. 8
-Postes régionaux
-Le vicariat épiscopal Sainte-Vérène dispose de cent pour cent de poste au maximum pour assurer la
-coopération régionale. Au minimum 50 pour cent de poste sont à disposition dans chacune des régions
-pastorales (Berne, Jura, Oberland et Mittelland) pour que les activités de direction de l'équipe pastorale
-soient assurées.
-Art. 9
-Tâches spéciales
-Le délégué ou la déléguée aux affaires ecclésiastiques peut décider, en accord avec le Conseil synodal et
-dans le cadre des postes autorisés par le Grand Conseil, d'affecter des postes à l'accomplissement de
-tâches spéciales.
-4. Examen
-Art. 10
-Examen de l'attribution
-1 L'attribution des postes doit faire l'objet d'un examen tous les dix ans ou à l'occasion d'une vacance de
+###### Art. 8 Examen des postes d’ecclésiastique
 
-poste sur la base des données relatives au nombre de paroissiens et de paroissiennes établies par les
-contrôles des habitants.
-2 Dans les paroisses et les paroisses générales de plus de 15 000 paroissiens et paroissiennes, un
+<sup>1</sup> Le délégué ou la déléguée aux affaires ecclésiastiques examine et arrête le nombre de postes attribués aux paroisses lors de l’entrée en vigueur de la présente ordonnance, puis tous les sept ans.
 
-examen général a lieu tous les cinq ans à la place de l'examen intervenant à l'occasion d'une vacance de
-poste.
-3 Si un examen au sens de l'alinéa 1 donne lieu à un ajustement des pour cent de poste attribués à une
+###### Art. 9 Procédure en cas de suppression de poste
 
-paroisse ou à une paroisse générale, celui-ci a lieu au plus tôt après trois ans.
-Art. 11
-Résiliation des rapports de travail pour cause de suppression de postes
-1 Si une diminution des pour cent de poste attribués donne lieu à une résiliation des rapports de travail en
+<sup>1</sup> La suppression éventuelle d’un pourcentage de poste intervient immédiatement en cas de vacance, quinze mois après l’examen si le poste est assorti d’une obligation de résidence et douze mois après l’examen s’il ne l’est pas.
 
-proportion de cette diminution, la décision de résiliation du conseil de paroisse doit comprendre un délai de
-résiliation d'au moins deux ans.
-2 A la suite d'une suppression de poste, le délégué ou la déléguée aux affaires ecclésiastiques soutient la
+###### Art. 10 Délais de résiliation des rapports de travail pour cause de suppression de poste
 
-personne concernée conformément aux principes de l'ordonnance du 20 avril 2005 sur le placement du
-personnel (OPlac) [RSB 153.011.2] .
-5. Dispositions transitoires et dispositions finales
-Art. 12
-Dispositions transitoires
-1 Les examens des attributions intervenant à l'occasion d'une vacance de poste au sens de l'article 10 ont
+<sup>1</sup> En cas de suppression d’un pourcentage de poste, la durée du délai de résiliation, dans les limites prévues à l’article 9, est de
 
-lieu à partir du 1er janvier 2014.
-2 Le prochain examen général au sens de l'article 10 est fixé au 30 juin 2015 pour les paroisses et les
+- a neuf mois pour les ecclésiastiques soumis à l’obligation de résidence,
+- b six mois pour les ecclésiastiques non soumis à l’obligation de résidence.
 
-paroisses générales de plus de 15 000 paroissiens et paroissiennes et au 30 juin 2020 pour toutes les
-autres paroisses.
-Art. 13
-Abrogation d'un acte législatif
-L'ordonnance du 19 juin 2002 concernant l'attribution des postes d'ecclésiastiques rémunérés par le
-canton aux paroisses catholiques romaines du canton de Berne (RSB 412.112) est abrogée.
-Art. 14
-Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er janvier 2013.
-Berne, le 19 septembre 2012
-Au nom du Conseil-exécutif,
-le président: Rickenbacher
-le chancelier: Nuspliger
-Appendice
-19.9.2012 O
-ROB 12–80; en vigueur dès le 1. 1. 2013
+<sup>2</sup> Le délégué ou la déléguée aux affaires ecclésiastiques soutient la personne concernée conformément aux principes de l’ordonnance du 20 avril 2005 sur le placement du personnel (OPlac)[^2].
+
+# 5 Dispositions transitoires
+
+###### Art. 11 Fixation du nouveau pourcentage de poste
+
+<sup>1</sup> Le délégué ou la déléguée aux affaires ecclésiastiques arrête le pourcentage de poste attribué à chaque paroisse lors de l’entrée en vigueur de la présente ordonnance. Le nombre de membres au 31 juillet 2014 est déterminant.
+
+###### Art. 12 Suppression de postes
+
+<sup>1</sup> La suppression de postes attribués aux paroisses découlant de l’application de la nouvelle formule de répartition inscrite à l’article 11 est mise en oeuvre de manière échelonnée entre le 1<sup>er</sup> janvier 2016 et le 31 décembre 2017.
+
+<sup>2</sup> Après avoir consulté la Commission de planification des postes d’ecclésiastique, le délégué ou la déléguée aux affaires ecclésiastiques arrête pour chaque paroisse le pourcentage qui lui a été attribué ainsi que la date à laquelle le pourcentage excédentaire doit avoir été supprimé.
+
+###### Art. 13 Vacance intervenant au cours de la période de transition
+
+<sup>1</sup> Si une vacance survient dans une paroisse pendant la période de transition, qui s’étend du 1<sup>er</sup> avril 2015 au 31 décembre 2017, la suppression est mise en oeuvre au moment où le poste est repourvu, indépendamment du délai arrêté applicable à la suppression.
+
+# 6 Dispositions finales
+
+###### Art. 14 Abrogation d’un acte législatif
+
+<sup>1</sup> L’ordonnance du 19 septembre 2012 concernant l’attribution des postes d’ecclésiastique ou d’ecclésiastique auxiliaire catholique romain rémunérés par le canton (RSB 412.112) est abrogée.
+
+###### Art. 15 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2015.
+
+Berne, le 28 janvier 2015 Au nom du Conseil-exécutif, la présidente: Egger-Jenzer le chancelier: Auer
+
+Tableau des modifications par date de décision
+
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 28.01.2015 | 01.04.2015 | Texte législatif | première version | 15-21 |
+
+Tableau des modifications par disposition
+
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 28.01.2015 | 01.04.2015 | première version | 15-21 |
+
+[^1]: RSB 410.11
+[^2]: RSB 153.011.2
