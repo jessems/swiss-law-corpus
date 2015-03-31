@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.630"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend Fernwärme"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.630/versions/2787/show_as_json"
+version: "2015-04-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.630/versions/3363/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3063"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührentarif der IWB Industrielle Werke Basel betreffend Fernwärme[^1]
 
-Vom 6. September 2010 (Stand 1. Januar 2014)
+Vom 6. September 2010 (Stand 1. April 2015)
 
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>2</sup> Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und aus einem Grundpreis, der sich nach der Netzbelastung der angeschlossenen Apparate richtet. Es gilt:
 
-- a) \* Einheitspreis = 8,53 Rp./kWh, inkl. Kosten für die Teilnahme am Emissionshandelssystem gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 23. Dezember 2011.
+- a) \* Einheitspreis = 8.00 Rp./kWh, inkl. Kosten für die Teilnahme am Emissionshandelssystem gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 23. Dezember 2011.
 - b) Grundpreis = CHF 15/kW/Jahr, im Minimum CHF 180/Jahr.
 
 <sup>3</sup> Besondere Bestimmungen:
@@ -62,14 +62,14 @@ KB 21.08.2010
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 06.09.2010 | 01.10.2010 | Erlass | Erstfassung | KB 21.08.2010 |
-| 14.11.2013 | 01.01.2014 | § 1 Abs. 2, lit. a) | geändert | - |
+| 13.02.2015 | 01.04.2015 | § 1 Abs. 2, lit. a) | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.09.2010 | 01.10.2010 | Erstfassung | KB 21.08.2010 |
-| § 1 Abs. 2, lit. a) | 14.11.2013 | 01.01.2014 | geändert | - |
+| § 1 Abs. 2, lit. a) | 13.02.2015 | 01.04.2015 | geändert | - |
 
 [^1]: Vom Regierungsrat genehmigt am 26. 10. 2010.
 [^2]: SG 772.300.
