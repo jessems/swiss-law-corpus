@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.472"
 title: "Verordnung über die Führung des Grundbuches"
 lang: "de"
-version: "2012-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/212.472/versions/3951/show_as_json"
+version: "2015-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/212.472/versions/4423/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16337"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Führung des Grundbuches
 
-Vom 26.09.1995 (Stand 01.05.2012)
+Vom 26.09.1995 (Stand 01.04.2015)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -57,9 +57,9 @@ beschliesst:
 
 ###### § 6 Grundstücke in mehreren Grundbuchkreisen
 
-<sup>1</sup> Der Grundbuchverwalter, der als Amtschreiber ein Rechtsgeschäft über Rechte an Grundstücken beurkundet, von denen sich einzelne in anderen Grundbuchkreisen des Kantons befinden, veranlasst von Amtes wegen und unter Zustellung eines Auszuges aus dem beurkundeten Rechtsgeschäft die Eintragung bei den anderen Grundbuchämtern. Er zieht sämtliche Gebühren und Auslagen ein.
+<sup>1</sup> Der Grundbuchverwalter, der als Amtschreiber ein Rechtsgeschäft über Rechte an Grundstücken beurkundet, von denen sich einzelne in anderen Grundbuchkreisen des Kantons befinden, nimmt von Amtes wegen die Eintragung bei den anderen Grundbuchämtern vor. Er zieht sämtliche Gebühren und Auslagen ein und erlässt die erforderlichen Anzeigen an Beteiligte sowie die Meldungen nach § 15.\*
 
-<sup>2</sup> Die erforderlichen Anzeigen an Beteiligte sowie die Meldungen nach § 15 sind von den jeweiligen Grundbuchverwaltern zu erlassen, in deren Kreis die Grundstücke liegen.
+<sup>2</sup> …\*
 
 ###### § 7 Einschreibung in das Tagebuch (Art. 81 GBV)\*
 
@@ -85,7 +85,7 @@ beschliesst:
 
 ###### § 11 Kontrolle des Grundbuchverwalters (Art. 91 Abs. 3 GBV)\*
 
-<sup>1</sup> Jede Eintragung im Grundbuch ist durch den Grundbuchverwalter oder eine für die Grundbuchkontrolle ermächtigte Person (§ 297 Abs. 4 EG ZGB) im System zu validieren.\*
+<sup>1</sup> Jede Eintragung im Grundbuch ist durch den Grundbuchverwalter oder eine für die Grundbuchkontrolle ermächtigte Person (§ 297 Abs. 4 EG ZGB) im System zu verifizieren.\*
 
 ###### § 12 Stichwort für Dienstbarkeiten und Grundlasten (Art. 98 Abs. 3 und 100 Abs. 3 GBV)\*
 
@@ -95,7 +95,7 @@ beschliesst:
 
 ###### § 13 Pfandrecht in mehreren Grundbuchkreisen (Art. 110 Abs. 4 GBV)\*
 
-<sup>1</sup> Soll ein Grundpfandrecht auf mehreren in verschiedenen Grundbuchkreisen des Kantons gelegene Grundstücke errichtet werden, so hat der Grundbuchverwalter, der die erste Anmeldung entgegengenommen hat, von Amtes wegen die Eintragung des Pfandrechtes in den anderen Grundbuchkreisen zu veranlassen.
+<sup>1</sup> Soll ein Grundpfandrecht auf mehreren in verschiedenen Grundbuchkreisen des Kantons gelegene Grundstücke errichtet werden, so hat der Grundbuchverwalter, der die erste Anmeldung entgegengenommen hat, von Amtes wegen die Eintragung des Pfandrechtes in den anderen Grundbuchkreisen vorzunehmen.\*
 
 ###### § 14 Zinsfussvermerk
 
@@ -149,7 +149,7 @@ beschliesst:
 
 <sup>1</sup> Im Grundbuch werden folgende Personendaten aufgenommen:\*
 
-- a)\* von natürlichen Personen: der Name, die Vornamen, das Geburtsdatum, das Geschlecht, die Angabe, ob die Person verheiratet oder nicht verheiratet ist bzw. in eingetragener Partnerschaft lebt oder nicht, der Heimatort oder die Staatszugehörigkeit, der Wohnort und die Adresse sowie bei verheirateten Frauen der angestammte Name oder der Name, den sie vor der Heirat trugen;
+- a)\* von natürlichen Personen: der Name, die Vornamen, das Geburtsdatum, das Geschlecht, der Zivilstand, der Heimatort oder die Staatszugehörigkeit, der Wohnort und die Adresse sowie bei verheirateten bzw. in eingetragener Partnerschaft lebenden Personen der angestammte Name oder der Name, den sie vor der Heirat bzw. vor der Eintragung der Partnerschaft trugen;
 - b)\* von juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder der Name, der Sitz mit Adresse und die Rechtsform, sowie die UID.
 
 ###### § 22\* …
@@ -224,6 +224,7 @@ GS 93, 655
 | 01.06.2004 | 01.10.2004 | § 15 Abs. 1, g) | eingefügt | - |
 | 23.10.2006 | 01.01.2007 | § 21 Abs. 1, a) | geändert | - |
 | 23.10.2006 | 01.01.2007 | § 26 | aufgehoben | - |
+| 06.11.2006 | 01.01.2007 | § 27 Abs. 1 | geändert | - |
 | 24.02.2009 | 01.05.2009 | § 19 Abs. 2 | aufgehoben | - |
 | 24.02.2009 | 01.05.2009 | § 24 Abs. 3 | eingefügt | - |
 | 23.01.2012 | 01.05.2012 | § 1 Abs. 1 | geändert | GS 2012, 3 |
@@ -267,7 +268,11 @@ GS 93, 655
 | 23.01.2012 | 01.05.2012 | § 27 Abs. 2 | geändert | GS 2012, 3 |
 | 23.01.2012 | 01.05.2012 | § 28 | Sachüberschrift geändert | GS 2012, 3 |
 | 23.01.2012 | 01.05.2012 | § 28 Abs. 1 | geändert | GS 2012, 3 |
-| 06.11.2066 | 01.01.2007 | § 27 Abs. 1 | geändert | - |
+| 20.10.2014 | 01.04.2015 | § 6 Abs. 1 | geändert | GS 2014, 45 |
+| 20.10.2014 | 01.04.2015 | § 6 Abs. 2 | aufgehoben | GS 2014, 45 |
+| 20.10.2014 | 01.04.2015 | § 11 Abs. 1 | geändert | GS 2014, 45 |
+| 20.10.2014 | 01.04.2015 | § 13 Abs. 1 | geändert | GS 2014, 45 |
+| 20.10.2014 | 01.04.2015 | § 21 Abs. 1, a) | geändert | GS 2014, 45 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -284,13 +289,17 @@ GS 93, 655
 | § 4 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 | § 5 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
 | § 5 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| § 6 Abs. 1 | 20.10.2014 | 01.04.2015 | geändert | GS 2014, 45 |
+| § 6 Abs. 2 | 20.10.2014 | 01.04.2015 | aufgehoben | GS 2014, 45 |
 | § 7 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
 | § 8 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
 | § 10 | 23.01.2012 | 01.05.2012 | aufgehoben | GS 2012, 3 |
 | § 11 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
 | § 11 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| § 11 Abs. 1 | 20.10.2014 | 01.04.2015 | geändert | GS 2014, 45 |
 | § 12 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
 | § 13 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
+| § 13 Abs. 1 | 20.10.2014 | 01.04.2015 | geändert | GS 2014, 45 |
 | § 15 Abs. 1, e) | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 | § 15 Abs. 1, f) | 18.05.1999 | 01.09.1999 | eingefügt | - |
 | § 15 Abs. 1, f) | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
@@ -310,6 +319,7 @@ GS 93, 655
 | § 21 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 | § 21 Abs. 1, a) | 23.10.2006 | 01.01.2007 | geändert | - |
 | § 21 Abs. 1, a) | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| § 21 Abs. 1, a) | 20.10.2014 | 01.04.2015 | geändert | GS 2014, 45 |
 | § 21 Abs. 1, b) | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 | § 22 | 23.01.2012 | 01.05.2012 | aufgehoben | GS 2012, 3 |
 | § 23 | 23.01.2012 | 01.05.2012 | aufgehoben | GS 2012, 3 |
@@ -319,8 +329,8 @@ GS 93, 655
 | § 25 | 23.01.2012 | 01.05.2012 | aufgehoben | GS 2012, 3 |
 | § 26 | 23.10.2006 | 01.01.2007 | aufgehoben | - |
 | § 27 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
+| § 27 Abs. 1 | 06.11.2006 | 01.01.2007 | geändert | - |
 | § 27 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
-| § 27 Abs. 1 | 06.11.2066 | 01.01.2007 | geändert | - |
 | § 27 Abs. 2 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 | § 28 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
 | § 28 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
