@@ -4,14 +4,13 @@ sr: "0.142.115.981"
 eli: "https://fedlex.data.admin.ch/eli/cc/41/464_470_450"
 title: "Traité du 9 février 1920 concernant le Spitzberg (Norvège) (avec annexe)"
 lang: "fr"
-version: "2010-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/41/464_470_450/20100525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-41-464_470_450-20100525-fr-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/41/464_470_450/20150401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-41-464_470_450-20150401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.142.115.981
+Texte original
 
 Traité
 concernant le Spitzberg
@@ -19,17 +18,17 @@ Conclu à Paris le 9 février 1920
 Instrument d’adhésion déposé par la Suisse le 30 juin 1925
 Entré en vigueur pour la Suisse le 14 août 1925
 
-(Etat le 25 mai 2010)
+(Etat le 1er avril 2015)
 
 Le Président des Etats-Unis dAmérique, Sa Majesté le Roi de Grande-Bretagne et
 dIrlande et des Territoires britanniques au delà des Mers, Empereur des Indes,
 Sa Majesté le Roi de Danemark, le Président de la République française, Sa Majesté
 le Roi dItalie, Sa Majesté l’Empereur du Japon, Sa Majesté le Roi de Norvège,
 Sa Majesté la Reine des Pays-Bas, Sa Majesté le Roi de Suède,
-Désireux, en reconnaissant la souveraineté de la Norvège sur l’archipel du Spitzberg,
+désireux, en reconnaissant la souveraineté de la Norvège sur l’archipel du Spitzberg,
 y compris l’île aux Ours, de voir ces régions pourvues d’un régime équitable propre
 à en assurer la mise en valeur et l’utilisation pacifique,
-Ont désigné pour leurs plénipotentiaires en vue de conclure un Traité à cet effet:
+ont désigné pour leurs plénipotentiaires en vue de conclure un Traité à cet effet:
 (Suivent les noms des plénipotentiaires)
 lesquels, après avoir échangé leurs pleins pouvoirs, reconnus en bonne et due forme,
 sont convenus des stipulations ci-après:
@@ -47,17 +46,17 @@ l’article premier et leurs eaux territoriales.
 Il appartiendra à la Norvège de maintenir, prendre ou édicter les mesures propres à
 assurer la conservation et, s’il y a lieu, la reconstitution de la faune et de la flore
 dans lesdites régions et leurs eaux territoriales, étant entendu que ces mesures
-devront toujours être également applicables aux ressortissants de toutes les Hautes
-Parties Contractantes sans exemptions, privilèges et faveurs quelconques, directs ou
-indirects, au profit de l’une quelconque d’entre elles.
 RS 11 674
 
 1
 
 0.142.115.981
 
-Amitié. Etablissement et séjour
+Migration
 
+devront toujours être également applicables aux ressortissants de toutes les Hautes
+Parties Contractantes sans exemptions, privilèges et faveurs quelconques, directs ou
+indirects, au profit de l’une quelconque d’entre elles.
 Les occupants dont les droits seront reconnus selon les termes des art. 6 et 7 jouiront
 du droit exclusif de chasse sur leurs fonds de terre: 1° à proximité des habitations,
 des maisons, des magasins, des usines, des installations aménagées aux fins de
@@ -79,26 +78,28 @@ retour, dans les ports norvégiens, pour embarquer ou débarquer des voyageurs o
 des marchandises en provenance ou à destination desdites régions, ou pour toute
 autre cause.
 Il est entendu qu’à tous égards, et notamment en tout ce qui concerne l’exportation,
-l’importation et le transit, les ressortissants de toutes les Hautes Parties Contractantes, leurs navires et leurs marchandises, ne seront soumis à aucune charge ni restriction quelconque, qui ne sera pas appliquée aux ressortissants, aux navires ou aux
-marchandises, jouissant en Norvège du traitement de la nation la plus favorisée, les
-ressortissants norvégiens, leurs navires et leurs marchandises étant dans ce but
+l’importation et le transit, les ressortissants de toutes les Hautes Parties Contractantes, leurs navires et leurs marchandises, ne seront soumis à aucune charge ni
+restriction quelconque, qui ne sera pas appliquée aux ressortissants, aux navires ou
+aux marchandises, jouissant en Norvège du traitement de la nation la plus favorisée,
+les ressortissants norvégiens, leurs navires et leurs marchandises étant dans ce but
 assimilés à ceux des autres Hautes Parties Contractantes, et ne jouissant d’un traitement plus favorable à aucun égard.
 L’exportation de toutes marchandises destinées au territoire d’une quelconque des
 Puissances contractantes ne devra être frappée d’aucune charge ni restriction qui
 puissent être différentes ou plus onéreuses que celles prévues à l’exportation de
 marchandises de la même espèce à destination du territoire d’une autre Puissance
 contractante (y compris la Norvège) ou de tout autre pays.
+
+2
+
+Spitzberg. Tr.
+
+0.142.115.981
+
 Art. 4
 Toute station publique de télégraphie sans fil établie ou à établir, avec l’autorisation
 ou par les soins du Gouvernement norvégien, dans les régions visées à l’art. 1 devra
 toujours être ouverte sur un pied de parfaite égalité aux communications des navires
 de tous pavillons et des ressortissants des Hautes Parties Contractantes dans les
-2
-
-Norvège (Spitzberg)
-
-0.142.115.981
-
 conditions prévues par la Convention radiotélégraphique du 5 juillet 19121 ou de la
 Convention internationale qui serait conclue pour être substituée à celle-ci.
 Sous réserve des obligations internationales résultant d’un état de guerre, les propriétaires d’un bien-fonds pourront toujours établir et utiliser pour leurs propres affaires
@@ -125,11 +126,8 @@ miniers, un traitement basé sur une parfaite égalité et conforme aux stipulat
 présent Traité.
 Il ne pourra être effectué d’expropriation que pour cause d’utilité publique et contre
 le versement d’une juste indemnité.
-Art. 8
-La Norvège s’engage à pourvoir les régions visées à l’article premier d’un régime
-minier qui, notamment au point de vue des impôts, taxes ou redevances de toutes
-natures, des conditions générales et particulières du travail, devra exclure tous privilèges, monopoles ou faveurs tant au profit de l’Etat qu’au profit des ressortissants
-d’une des Hautes Parties Contractantes, y compris la Norvège, et assurer au person1
+
+1
 
 [RO 39 102. RO 50 802]. Actuellement «les conv. internationales des télécommunications
 du 25 oct. 1973 (RO 1976 994) et du 6 nov. 1982 (RS 0.784.16) et les constitution et
@@ -140,17 +138,22 @@ conv. de l’Union internationale des télécommunications, du 22 déc. 1992
 
 0.142.115.981
 
-Amitié. Etablissement et séjour
+Migration
 
-nel salarié de toute catégorie les garanties de salaires et de protection nécessaires à
+Art. 8
+La Norvège s’engage à pourvoir les régions visées à l’article premier d’un régime
+minier qui, notamment au point de vue des impôts, taxes ou redevances de toutes
+natures, des conditions générales et particulières du travail, devra exclure tous privilèges, monopoles ou faveurs tant au profit de l’Etat qu’au profit des ressortissants
+d’une des Hautes Parties Contractantes, y compris la Norvège, et assurer au personnel salarié de toute catégorie les garanties de salaires et de protection nécessaires à
 leur bien-être physique, moral et intellectuel.
 Les impôts, taxes et droits qui seront perçus devront être exclusivement consacrés
 auxdites régions et ne pourront être établis que dans la mesure où ils seront justifiés
 par leur objet.
 En ce qui concerne spécialement l’exportation des minerais, le Gouvernement norvégien aura la faculté d’établir une taxe à l’exportation; toutefois, cette taxe ne
-pourra être supérieure à 1 p. 100 de la valeur maximum des minerais exportés jusqu’à concurrence de 100000 tonnes, et au-dessus de cette quantité, la taxe suivra une
-proportion décroissante. La valeur sera déterminée à la fin de la saison navigable en
-calculant le prix moyen franco-bord.
+pourra être supérieure à 1 p. 100 de la valeur maximum des minerais exportés
+jusqu’à concurrence de 100000 tonnes, et au-dessus de cette quantité, la taxe suivra
+une proportion décroissante. La valeur sera déterminée à la fin de la saison navigable
+en calculant le prix moyen franco-bord.
 Trois mois avant la date prévue pour sa mise en vigueur, le projet de régime minier
 devra être communiqué par le Gouvernement norvégien aux autres Puissances
 contractantes. Si, dans ce délai, une ou plusieurs desdites Puissances proposaient
@@ -173,18 +176,19 @@ Les réclamations qu’ils auraient à faire valoir dans les régions visées à
 premier seront présentées, dans les conditions stipulées par l’art. 6 et l’Annexe du
 présent Traité, par les soins du Gouvernement danois, qui consent à prêter, dans ce
 but, ses bons offices.
+
+4
+
+Spitzberg. Tr.
+
+0.142.115.981
+
 Le présent Traité, dont les textes français et anglais feront foi, sera ratifié.
 Le dépôt des ratifications sera effectué à Paris, le plus tôt qu’il sera possible.
 Les Puissances dont le Gouvernement a son siège hors d’Europe auront la faculté de
 se borner à faire connaître au Gouvernement de la République française, par leur
 représentant diplomatique à Paris, que leur ratification a été donnée et, dans ce cas,
 elles devront en transmettre l’instrument aussitôt que faire se pourra.
-4
-
-Norvège (Spitzberg)
-
-0.142.115.981
-
 Le présent Traité entrera en vigueur, en ce qui concerne les stipulations de l’article
 8, dès qu’il aura été ratifié par chacune des Puissances signataires, et, à tous autres
 égards, en même temps que le régime minier prévu audit article.
@@ -201,7 +205,7 @@ seront remises aux autres Puissances signataires.
 
 0.142.115.981
 
-Amitié. Etablissement et séjour
+Migration
 
 Annexe
 §1
@@ -233,18 +237,19 @@ frais occasionnés par l’examen des revendications, le Commissaire, si la reve
 titres du réclamant auront été reconnus justifiés.
 Si le montant des sommes déposées en vertu de l’al. 3 venait à dépasser celui desdits
 frais, le solde en serait affecté au paiement des frais de l’arbitrage prévu ci-après.
-9. Dans un délai de trois mois à dater du rapport prévu à l’al. 7 du présent paragraphe, le Gouvernement norvégien prendra les mesures nécessaires pour conférer au
-réclamant, dont le Commissaire aura reconnu la réclamation justifiée, un titre valable lui assurant la propriété exclusive sur le terrain en question, d’accord avec les
-lois et les règlements qui sont ou seront en vigueur dans les régions visées à l’article
+9. Dans un délai de trois mois à dater du rapport prévu à l’al. 7 du présent paragraphe, le Gouvernement norvégien prendra les mesures nécessaires pour conférer
+au réclamant, dont le Commissaire aura reconnu la réclamation justifiée, un titre
+valable lui assurant la propriété exclusive sur le terrain en question, d’accord avec
+les lois et les règlements qui sont ou seront en vigueur dans les régions visées à
 
 6
 
-Norvège (Spitzberg)
+Spitzberg. Tr.
 
 0.142.115.981
 
-premier du présent Traité et sous réserve des règlements miniers visés à l’art. 8 dudit
-Traité.
+l’article premier du présent Traité et sous réserve des règlements miniers visés à
+l’art. 8 dudit Traité.
 Toutefois, dans le cas où un versement complémentaire serait nécessaire en vertu de
 l’al. 8 ci-dessus, il ne sera délivré qu’un titre provisoire qui deviendra définitif dès
 que le réclamant aura effectué ledit versement dans tel délai convenable, que pourra
@@ -286,7 +291,7 @@ toutes autres personnes employées par le Tribunal.
 
 0.142.115.981
 
-Amitié. Etablissement et séjour
+Migration
 
 9. Dans l’examen des revendications, le Tribunal devra prendre en considération:
 a)
@@ -333,9 +338,9 @@ conformément au par. 2, sera considérée comme définitivement éteinte.
 
 0.142.115.981
 
-Norvège (Spitzberg)
+Spitzberg. Tr.
 
-Champ d’application le 25 mai 20102
+Champ d’application le 1er avril 20152
 Etats parties
 
 Ratification
@@ -347,6 +352,7 @@ Afghanistan
 Afrique du Sud
 Albanie
 Allemagne
+Arabie Saoudite
 Argentine
 Australie
 Autriche
@@ -355,6 +361,7 @@ Bulgarie
 Canada
 Chili
 Chine
+Corée (Sud)
 Danemark
 Egypte
 Espagne
@@ -369,6 +376,7 @@ Irlande
 Islande
 Italie
 Japon
+Lituanie
 Monaco
 Norvège
 Nouvelle-Zélande
@@ -379,12 +387,12 @@ République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
-Russie
 
 23 novembre
 29 décembre
 29 avril
 16 novembre
+14 août
 6 mai
 29 décembre
 12 mars
@@ -393,6 +401,7 @@ Russie
 29 décembre
 17 décembre
 1er juillet
+7 septembre
 24 janvier
 13 septembre
 12 novembre
@@ -407,6 +416,7 @@ Russie
 31 mai
 6 août
 2 avril
+17 janvier
 22 juin
 8 octobre
 29 décembre
@@ -417,7 +427,6 @@ Russie
 21 juin
 10 juillet
 29 décembre
-27 janvier
 
 2
 
@@ -427,6 +436,7 @@ Entreé en vigueur
 1923
 1930 A
 1925 A
+1925 A
 1927 A
 1923
 1930 A
@@ -435,6 +445,7 @@ Entreé en vigueur
 1923
 1928 A
 1925 A
+2012 A
 1924
 1925 A
 1925 A
@@ -449,6 +460,7 @@ Entreé en vigueur
 1994
 1924
 1925
+2013 A
 1925 A
 1924
 1923
@@ -459,12 +471,12 @@ Entreé en vigueur
 2006 S
 1925 A
 1923
-1992 S
 
 23 novembre
 14 août
 29 avril
 16 novembre
+14 août
 6 mai
 14 août
 12 mars
@@ -473,6 +485,7 @@ Entreé en vigueur
 14 août
 17 décembre
 14 août
+7 septembre
 14 août
 13 septembre
 12 novembre
@@ -487,6 +500,7 @@ Entreé en vigueur
 31 mai
 14 août
 14 août
+17 janvier
 14 août
 14 août
 14 août
@@ -497,11 +511,11 @@ Entreé en vigueur
 1er janvier
 14 août
 14 août
-21 décembre
 
 1925
 1925
 1930
+1925
 1925
 1927
 1925
@@ -511,6 +525,7 @@ Entreé en vigueur
 1925
 1928
 1925
+2012
 1925
 1925
 1925
@@ -525,6 +540,7 @@ Entreé en vigueur
 1994
 1925
 1925
+2013
 1925
 1925
 1925
@@ -535,17 +551,16 @@ Entreé en vigueur
 1993
 1925
 1925
-1991
 
-RO 1974 1826, 1977 1295, 2001 264 et 2010 2257.
+RO 1974 1826, 1977 1295, 2001 264, 2010 2257, 2015 1069.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 9
 
 0.142.115.981
 
-Amitié. Etablissement et séjour
+Migration
 
 Etats parties
 
@@ -554,24 +569,31 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entreé en vigueur
-
+Russie
 Suède
 Suisse
 Venezuela
 
-15 septembre 1924
+27 janvier
+15 septembre
 30 juin
-1925 A
-8 février
-1928 A
-
-14 août
-14 août
 8 février
 
 10
 
+Entreé en vigueur
+
+1992 S
+1924
+1925 A
+1928 A
+
+21 décembre
+14 août
+14 août
+8 février
+
+1991
 1925
 1925
 1928
