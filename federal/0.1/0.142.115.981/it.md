@@ -4,8 +4,8 @@ sr: "0.142.115.981"
 eli: "https://fedlex.data.admin.ch/eli/cc/41/464_470_450"
 title: "Trattato del 9 febbraio 1920 concernente lo Spitzberg (Norvegia) (con Annesso)"
 lang: "it"
-version: "2010-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/41/464_470_450/20100525/it/pdf-a/fedlex-data-admin-ch-eli-cc-41-464_470_450-20100525-it-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/41/464_470_450/20150401/it/pdf-a/fedlex-data-admin-ch-eli-cc-41-464_470_450-20150401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conchiuso a Parigi il 9 febbraio 1920
 Istrumento d’adesione depositato dalla Svizzera il 30 giugno 1925
 Entrato in vigore per la Svizzera il 14 agosto 1925
 
-(Stato 25 maggio 2010)
+(Stato 1° aprile 2015)
 
 Il Presidente degli Stati Uniti d’America, Sua Maestà il Re di Gran Bretagna
 e Irlanda e dei Territori Britannici di là dai Mari, Imperatore delle Indie,
@@ -33,6 +33,7 @@ con questo scopo:
 (Seguono i nomi dei plenipotenziari)
 i quali, scambiati i loro pieni poteri e riconosciutili in buona e debita forma,
 sono addivenuti alla stipulazione dei seguenti articoli:
+
 Art. 1
 Le Alte Parti Contraenti sono d’accordo nel riconoscere, alle condizioni stipulate dal
 presente Trattato, la piena e assoluta sovranità della Norvegia sull’arcipelago dello
@@ -49,14 +50,13 @@ Spetterà alla Norvegia mantenere, prendere o emanare le disposizioni atte ad as
 dette regioni e nelle loro acque territoriali, restando inteso che queste disposizioni
 CS 11 678
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 
 1
 
 0.142.115.981
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 dovranno sempre essere egualmente applicabili ai sudditi di tutte le Alte Parti Contraenti, senza esenzioni, privilegi e favori qualsiasi, diretti o indiretti, a profitto di
 una qualunque di esse.
@@ -97,7 +97,7 @@ o per cura del Governo norvegese, nelle regioni contemplate dall’articolo prim
 dovrà sempre essere aperta, con perfetta parità di trattamento, alle comunicazioni
 2
 
-Spitzberg
+Spitzberg. Tratt.
 
 0.142.115.981
 
@@ -139,7 +139,7 @@ la Conv. dell’Unione internazionale delle telecomunicazioni, del 22 dic. 1992
 
 0.142.115.981
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 curare al personale salariato di ogni categoria, in fatto di salari e di protezione, le
 garanzie necessarie al suo benessere fisico, morale e intellettuale.
@@ -176,7 +176,7 @@ caso, esse dovranno trasmetterne l’istrumento nel più breve tempo possibile.
 
 4
 
-Spitzberg
+Spitzberg. Tratt.
 
 0.142.115.981
 
@@ -195,7 +195,7 @@ autentiche alle altre Potenze firmatarie.
 
 0.142.115.981
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 Annesso
 §1
@@ -236,7 +236,7 @@ le leggi e i regolamenti che sono o saranno in vigore nelle regioni di cui all�
 
 6
 
-Spitzberg
+Spitzberg. Tratt.
 
 0.142.115.981
 
@@ -283,7 +283,7 @@ facoltà di regolare la propria procedura.
 
 0.142.115.981
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 9. Nell’esame delle rivendicazioni, il Tribunale dovrà prendere in considerazione:
 a)
@@ -327,9 +327,9 @@ sottoposto al Tribunale in conformità al paragrafo 2, sarà considerato come de
 
 0.142.115.981
 
-Spitzberg
+Spitzberg. Tratt.
 
-Campo d'applicazione il 25 maggio 20103
+Campo d’applicazione il 1° aprile 20153
 Stati partecipanti
 
 Ratifica
@@ -339,6 +339,7 @@ successione (S)
 
 Afghanistan
 Albania
+Arabia Saudita
 Argentina
 Australia
 Austria
@@ -348,6 +349,7 @@ Canada
 Ceca, Repubblica
 Cile
 Cina
+Corea del Sud
 Danimarca
 Dominicana, Repubblica
 Egitto
@@ -361,6 +363,7 @@ India
 Irlanda
 Islanda
 Italia
+Lituania
 Monaco
 Norvegia
 Nuova Zelanda
@@ -372,12 +375,10 @@ Romania
 Russia
 Spagna
 Stati Uniti
-Sudafrica
-Svezia
-Svizzera
 
 23 novembre
 29 aprile
+14 agosto
 6 maggio
 29 dicembre
 12 marzo
@@ -387,6 +388,7 @@ Svizzera
 21 giugno
 17 dicembre
 1° luglio
+7 settembre
 24 gennaio
 3 febbraio
 13 settembre
@@ -400,6 +402,7 @@ Svizzera
 29 dicembre
 31 maggio
 6 agosto
+17 gennaio
 22 giugno
 8 ottobre
 29 dicembre
@@ -411,9 +414,6 @@ Svizzera
 27 gennaio
 12 novembre
 2 aprile
-29 dicembre
-15 settembre
-30 giugno
 
 3
 
@@ -421,6 +421,7 @@ Entrata in vigore
 
 1925 A
 1930 A
+1925 A
 1927 A
 1923
 1930 A
@@ -430,6 +431,7 @@ Entrata in vigore
 2006 S
 1928 A
 1925 A
+2012 A
 1924
 1927 A
 1925 A
@@ -443,6 +445,7 @@ Entrata in vigore
 1923
 1994
 1924
+2013 A
 1925 A
 1924
 1923
@@ -454,12 +457,10 @@ Entrata in vigore
 1992 S
 1925 A
 1924
-1923
-1924
-1925 A
 
 23 novembre
 29 aprile
+14 agosto
 6 maggio
 14 agosto
 12 marzo
@@ -469,6 +470,7 @@ Entrata in vigore
 1° gennaio
 17 dicembre
 14 agosto
+7 settembre
 14 agosto
 3 febbraio
 13 settembre
@@ -482,6 +484,7 @@ Entrata in vigore
 14 agosto
 31 maggio
 14 agosto
+17 gennaio
 14 agosto
 14 agosto
 14 agosto
@@ -493,12 +496,10 @@ Entrata in vigore
 21 dicembre
 12 novembre
 14 agosto
-14 agosto
-14 agosto
-14 agosto
 
 1925
 1930
+1925
 1927
 1925
 1930
@@ -508,6 +509,7 @@ Entrata in vigore
 1993
 1928
 1925
+2012
 1925
 1927
 1925
@@ -521,6 +523,7 @@ Entrata in vigore
 1925
 1994
 1925
+2013
 1925
 1925
 1925
@@ -532,19 +535,16 @@ Entrata in vigore
 1991
 1925
 1925
-1925
-1925
-1925
 
-Completa quelli in RU 1974 1826, 1977 1295, 2001 264 e 2010 2257.
+RU 1974 1826, 1977 1295, 2001 264, 2010 2257 e 2015 1069.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 9
 
 0.142.115.981
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 Stati partecipanti
 
@@ -553,9 +553,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Sudafrica
+Svezia
+Svizzera
 Ungheria
 Venezuela
 
+29 dicembre
+15 settembre
+30 giugno
 29 ottobre
 8 febbraio
 
@@ -563,11 +569,20 @@ Venezuela
 
 Entrata in vigore
 
+1923
+1924
+1925 A
 1927 A
 1928 A
 
+14 agosto
+14 agosto
+14 agosto
 29 ottobre
 8 febbraio
 
+1925
+1925
+1925
 1927
 1928
