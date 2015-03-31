@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.11"
 title: "Reglement über das freiburgische Bürgerrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/20500/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/20503/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4698"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Reglement
 vom 19. Mai 2009
 
 über das freiburgische Bürgerrecht (BRR)
+
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 45 des Gesetzes vom 15. November 1996 über das
 freiburgische Bürgerrecht (BRG);
@@ -22,11 +23,14 @@ Forstwirtschaft,
 
 beschliesst:
 Art. 1
+
 Einreichung des Gesuchs
+
 1 Die Person, die eingebürgert werden möchte, reicht ihr Gesuch auf dem
+
 Formular für die eidgenössische Einbürgerungsbewilligung beim Amt für
-Zivilstandswesen und Einbürgerungen (das Amt) ein; dem Gesuch sind
-folgende Unterlagen beizulegen:
+institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen
+(IAEZA) (das Amt) ein; dem Gesuch sind folgende Unterlagen beizulegen:
 a) ein Schreiben, in dem die Beweggründe für die Einbürgerung dargelegt
 werden;
 b) ein aktuelles Passbild der gesuchstellenden Person und der in das
@@ -71,7 +75,6 @@ keine Einbürgerung beantragt, die das Amt ermächtigt, allfällige
 Auskünfte zu ihrer oder seiner Person einzuholen;
 l) weitere Unterlagen, die das Amt bei Bedarf einfordern kann.
 2 Eine Person schweizerischer Staatsangehörigkeit, die um die Aufnahme in
-
 das freiburgische Bürgerrecht ersucht, reicht das Gesuch grundsätzlich auf
 dem entsprechenden amtlichen Formular ein, dem folgende Unterlagen
 beizulegen sind:
@@ -91,11 +94,14 @@ Bürgerrecht beantragt wird.
 
 Freiburgisches Bürgerrecht – R
 
+Art. 2
+
 114.1.11
 
-Art. 2
 Erhebungsbericht
+
 1 Der vom Amt oder von der Kantonspolizei erstellte Erhebungsbericht hat
+
 die in den Artikeln 6 und 6a des Gesetzes vom 15. November 1996 über
 das freiburgische Bürgerrecht (BRG) festgelegten allgemeinen
 Bedingungen und die Integrationsvoraussetzungen zum Gegenstand.
@@ -164,8 +170,11 @@ Freiburg anerkannt:
 5. Jura
 6. Zürich.
 Art. 5
+
 Erwerb des Gemeindebürgerrechts
+
 1 Das Gemeindebürgerrecht, das die Gemeinde einer Person ausländischer
+
 oder schweizerischer Staatsangehörigkeit erteilt, wird grundsätzlich auf
 Ersuchen des Amts gewährt.
 2 Eine Kopie des Entscheids über die Erteilung des Gemeindebürgerrechts
@@ -200,11 +209,15 @@ allgemein verbindlichen Reglement festgelegt wird.
 
 Freiburgisches Bürgerrecht – R
 
+Art. 8
+
 114.1.11
 
-Art. 8
 Offizieller Empfang
-1 Die offiziellen Empfänge werden mindestens zweimal im Jahr
+
+1
+
+Die offiziellen Empfänge werden mindestens zweimal im Jahr
 durchgeführt.
 2 Vor jedem offiziellen Empfang bezeichnet der Staatsrat auf Antrag der
 Direktion der Institutionen und der Land- und Forstwirtschaft (die
@@ -216,13 +229,11 @@ an verschiedenen Orten des Kantons stattfinden.
 teilzunehmen.
 Art. 9
 Einbürgerungsblatt und Dekretsentwurf
-Zur Übermittlung des Dossiers der gesuchstellenden Person an den
+1 Zur Übermittlung des Dossiers der gesuchstellenden Person an den
 Staatsrat erstellt das Amt ein Einbürgerungsblatt und einen Dekretsentwurf,
 der dem Grossen Rat unterbreitet wird.
 2 Das Einbürgerungsblatt der gesuchstellenden Person enthält folgende
 Angaben:
-1
-
 a) ihre Personalien und die Personalien des Vaters und der Mutter;
 b) das Geburtsdatum und den Geburtsort;
 c) die Staatsangehörigkeit;
@@ -245,13 +256,20 @@ c) den Wohnsitz;
 
 Freiburgisches Bürgerrecht – R
 
+d)
+e)
+f)
+g)
+h)
+
 114.1.11
 
-d) das Geburtsdatum und den Geburtsort;
-e) den Zivilstand;
-f) den Beruf;
-g) das Gemeindebürgerrecht;
-h) die in das Einbürgerungsgesuch einbezogenen Personen.
+das Geburtsdatum und den Geburtsort;
+den Zivilstand;
+den Beruf;
+das Gemeindebürgerrecht;
+die in das Einbürgerungsgesuch einbezogenen Personen.
+
 Art. 10
 Einbürgerungsdokument und Diplom
 1 Das Einbürgerungsdokument wird vom Amt erstellt und für die
@@ -276,7 +294,6 @@ Mitteilungen
 
 Wiedereinbürgerung und Entlassung aus dem Bürgerrecht werden
 namentlich folgenden Stellen mitgeteilt:
-
 a) dem Amt für Bevölkerungsschutz und Militär;
 b) dem Amt für Bevölkerung und Migration;
 c) dem Oberamt des Wohnsitzes oder des Heimatortes;
@@ -289,6 +306,7 @@ Standesregister die nötigen Nachführungen vornimmt.
 3 Erhält das Amt einen von der Bundesbehörde erlassenen Entscheid über
 eine erleichterte Einbürgerung, eine Wiedereinbürgerung, eine Aufhebung
 oder einen Entzug des Bürgerrechts, so nimmt es davon Kenntnis und
+
 6
 
 Freiburgisches Bürgerrecht – R
@@ -312,8 +330,12 @@ b) eine Fotokopie des Passes oder der Identitätskarte;
 c) ein Brief, in dem die Beweggründe für die Wiedereinbürgerung
 dargelegt werden.
 Art. 13
+
 Entlassung aus dem freiburgischen Bürgerrecht
-1 Freiburgerinnen und Freiburger, die um Entlassung aus dem
+
+1
+
+Freiburgerinnen und Freiburger, die um Entlassung aus dem
 freiburgischen Bürgerrecht ersuchen, reichen die Verzichtserklärung
 grundsätzlich auf dem entsprechenden amtlichen Formular ein.
 2 Der Verzichtserklärung ist für alle ins Gesuch einbezogenen Personen
@@ -335,15 +357,7 @@ Aufhebung
 Das Ausführungsreglement vom 8. Juli 1997 zum Gesetz über das
 freiburgische Bürgerrecht (BRR) (SGF 114.1.11) wird aufgehoben.
 Art. 16
-
 Inkrafttreten
-
 Dieses Reglement tritt am 1. Juni 2009 in Kraft.
 
 7
-
-Freiburgisches Bürgerrecht – R
-
-114.1.11
-
-8
