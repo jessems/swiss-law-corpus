@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/1729/show_as_json"
+version: "2015-04-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/1741/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.01.2015)
+Vom 21.03.2006 (Stand 01.04.2015)
 
 Der Regierungsrat,
 
@@ -226,6 +226,15 @@ verordnet:
 <sup>2</sup> Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreiber oder die Ratsschreiberin kann für bestimmte Aufgabenbereiche des Departements bzw. der Staatskanzlei anderweitige Zeichnungsberechtigungen einräumen. Solche Berechtigungen sind zu Handen der Interessierten in angemessener Weise bekannt zu machen.
 
 <sup>3</sup> Zeichnungsberechtigt für die Hauptabteilungen, Abteilungen und Fachstellen sind die Leiter oder die Leiterinnen bzw. die Stellvertretungen. Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreiber oder die Ratsschreiberin kann für bestimmte Aufgabenbereiche anderweitige Zeichnungsberechtigungen einräumen. Solche Berechtigungen sind zu Handen der Interessierten in angemessener Weise bekannt zu machen.
+
+<sup>4</sup> Ausgabenbelege müssen von mindestens zwei Personen visiert werden. Folgende Visen sind dabei zwingend erforderlich: \*
+
+- a. bei Beträgen bis 1000 Franken: des Leiters oder der Leiterin der Fachstelle;
+- b. bei Beträgen zwischen 1001 und 5000 Franken: des Leiters oder der Leiterin der Abteilung;
+- c. bei Beträgen zwischen 5001 und 10'000 Franken: des Leiters oder der Leiterin der Hauptabteilung;
+- d. bei Beträgen über 10'000 Franken: des Departementsvorstehers oder der Departementsvorsteherin bzw. des Ratsschreibers oder der Ratsschreiberin.
+
+Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreiber oder die Ratsschreiberin regelt die Stellvertretung und kann für bestimmte Aufgabenbereiche anderweitige Visumsberechtigungen einräumen.
 
 ###### Art. 27 Eröffnungen und Veröffentlichungen
 
@@ -702,6 +711,7 @@ SBE IX/6 318
 | 16.12.2014 | 01.01.2015 | Art. A2-5 Abs. 1, b., 3.2. | geändert | SBE 2014 69 |
 | 16.12.2014 | 01.01.2015 | Art. A2-5 Abs. 1, b., 3.3. | aufgehoben | SBE 2014 69 |
 | 16.12.2014 | 01.01.2015 | Art. A2-5 Abs. 1, b., 3.4. | aufgehoben | SBE 2014 69 |
+| 03.02.2015 | 01.04.2015 | Art. 26 Abs. 4 | eingefügt | SBE 2015 02 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -711,6 +721,7 @@ SBE IX/6 318
 | Art. 4 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. 5 Abs. 3 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. 24a | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 22 |
+| Art. 26 Abs. 4 | 03.02.2015 | 01.04.2015 | eingefügt | SBE 2015 02 |
 | Art. A1-1 Abs. 1, n. | 25.01.2011 | 01.02.2011 | aufgehoben | SBE XII/1 8 |
 | Art. A1-1 Abs. 1, p. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A1-1 Abs. 1, q. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
