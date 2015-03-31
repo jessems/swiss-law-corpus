@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/29494/fr"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/29500/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -94,7 +94,6 @@ Direction des institutions, de l’agriculture et des forêts (DIAF)
 
 unités administratives subordonnées suivantes :
 a) le Secrétariat général (SG-DIAF) ;
-b) le Service de l’état civil et des naturalisations (SECiN) ;
 
 2
 
@@ -102,6 +101,8 @@ Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
+b) le Service des affaires institutionnelles, des naturalisations et de l’état
+civil (SAINEC) ;
 c) le Service des communes (SCom) ;
 d) le Service de l’agriculture (SAgri) ;
 e) le Service de la sécurité alimentaire et des affaires vétérinaires
@@ -142,14 +143,14 @@ Direction de la santé et des affaires sociales (DSAS)
 La Direction de la santé et des affaires sociales comprend les unités
 administratives subordonnées suivantes :
 a) le Secrétariat général (SG-DSAS) ;
-b) le Service de la santé publique (SSP) ;
-c) le Service du médecin cantonal (SMC) ;
 3
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
+b) le Service de la santé publique (SSP) ;
+c) le Service du médecin cantonal (SMC) ;
 d) le Service dentaire scolaire (SDS) ;
 e) …
 f) …
