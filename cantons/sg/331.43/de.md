@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.43"
 title: "Regierungsbeschluss über die Spitalliste Rehabilitation"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/85072/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/85074/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17249"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Rehabilitation
-vom 23. Dezember 2014 (Stand 1. Januar 2015)
+vom 23. Dezember 2014 (Stand 1. April 2015)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -59,32 +59,36 @@ nGS 2015-084
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Anhang –
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2015-084
+Inhalt geändert 2015-085
 
 Erlassdatum Vollzugsbeginn
 23.12.2014
 01.01.2015
+05.05.2015
+01.04.2015
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn
 23.12.2014
 01.01.2015
+05.05.2015
+01.04.2015
 
 2
 
 Bestimmung
 Erlass
+Anhang –
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2015-084
+Inhalt geändert 2015-085
 
 331.43
 Anhang
@@ -101,7 +105,7 @@ Q
 
 K
 
-SG Kliniken Valens
+PS
 
 IO
 
@@ -111,38 +115,26 @@ G
 
 NF
 
+a
+
+a
+
+a
+
+b
+
+b
+
 N
 
 PÄ
 
 NF
 
-d
-
-Klinik Oberwaid
-
-d
-
-Clinic Bad Ragaz
+SG Kliniken Valens 1
+Klinik Oberwaid1
+Clinic Bad Ragaz1
 AG Rehaklinik Bellikon
-
-PS
-
-d
-a
-
-d
-
-d
-
-a
-
-a
-
-b
-
-b
-
 AR Klinik Gais
 Rheinburg-Klinik
 BS REHAB Basel
@@ -158,10 +150,7 @@ c
 
 TG kneipp-hof Dussnang
 Rehaklinik Zihlschlacht
-ZH Zürcher Höhenklinik Wald
-
-d
-
+ZH Zürcher Höhenklinik Wald1
 Universitätsklinik Balgrist
 RehaClinic Zollikerberg
 RehaClinic Kilchberg
@@ -188,5 +177,6 @@ b:	Der Leistungsauftrag an das REHAB Basel beschränkt sich auf Wachkomapatient
 -patienten sowie auf Patientinnen und Patienten mit schweren traumatischen Hirnverletzungen
 (Doppeltrauma spinal und cranial).
 c:	Der Leistungsauftrag in Frührehabilitation an das Schweizer Paraplegikerzentrum Nottwil beschränkt sich auf das in der paraplegiologischen Rehabilitation definierte Leistungsspektrum.
-d:	Der Leistungsauftrag entfällt, falls die Betriebstätigkeit nicht bis 31. März 2015 aufgenommen wird
-oder der mit den Krankenversicherern ausgehandelte Tarif über dem zulässigen Tarif (Benchmark zuzüglich zehn Prozent) liegen sollte.
+1
+
+Geändert durch Nachtrag vom 5. Mai 2015, nGS 2015-085.
