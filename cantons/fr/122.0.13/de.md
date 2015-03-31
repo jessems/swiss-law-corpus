@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/29494/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/29500/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -84,15 +84,17 @@ Direktion der Institutionen und der Land- und Forstwirtschaft
 1 Der Direktion der Institutionen und der Land- und Forstwirtschaft sind
 folgende Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-ILFD);
-b) das Amt für Zivilstandswesen und Einbürgerungen (ZEA);
+b) das Amt für institutionelle Angelegenheiten, Einbürgerungen und
+Zivilstandswesen (IAEZA);
 c) das Amt für Gemeinden (GemA);
-d) das Amt für Landwirtschaft (LwA);
+
 2
 
 122.0.13
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
+d) das Amt für Landwirtschaft (LwA);
 e) das Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW);
 f) …
 g) das Amt für Wald, Wild und Fischerei (WaldA).
@@ -127,7 +129,6 @@ b) das Amt für Gesundheit (GesA);
 c) das Kantonsarztamt (KAA);
 d) der Schulzahnpflegedienst (SZPD);
 e) …
-f) …
 
 sind
 
@@ -139,6 +140,7 @@ folgende
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
+f) …
 g) …
 h) …
 i) das Sozialvorsorgeamt (SVA);
@@ -183,10 +185,11 @@ Art. 7
 
 Raumplanungs-, Umwelt- und Baudirektion (RUBD)
 
-Der Raumplanungs-, Umwelt und Baudirektion
+Der Raumplanungs-, Umwelt und
 Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-RUBD);
-b) das Bau- und Raumplanungsamt (BRPA);
+
+Baudirektion
 
 sind
 
@@ -198,6 +201,7 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
 
+b) das Bau- und Raumplanungsamt (BRPA);
 c) das Amt für Umwelt (AfU);
 cbis)das Amt für Mobilität (MobA);
 d) das Tiefbauamt (TBA);
@@ -329,52 +333,6 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 122.0.13
 
 Direktion der Institutionen und der Land- und Forstwirtschaft (ILFD)
-
-Direktion
-
-Direktion der Institutionen und
-der Land- und Forstwirtschaft
-(ILFD)
-
-Generalsekretariat
-
-Generalsekretariat
-(GS-ILFD)
-
-Unterstellte
-Verwaltungseinheit
-
-Amt für Zivilstandswesen
-und Einbürgerungen
-(ZEA)
-
-Amt für Gemeinden
-(GemA)
-
-Amt für
-Lebensmittelsicherheit
-und Veterinärwesen
-(LSVW)
-
-Amt für Wald, Wild
-und Fischerei
-(WaldA)
-
-Administrativ
-zugewiesene Einheit
-
-Oberämter
-
-Landwirtschaftliches
-Institut des Kantons
-Freiburg
-(LIG)
-
-Amt für Landwirtschaft
-(LwA)
-
-Nutztierversicherungsanstalt
-(Sanima)
 
 9
 
