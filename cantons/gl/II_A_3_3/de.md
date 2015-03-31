@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/37805/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/37806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. Januar 2015)
+Vom 21. März 2006 (Stand 1. April 2015)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -404,10 +404,9 @@ b.
 für die Zuweisung zur Hierarchiestufe die Bedeutung des Geschäfts
 und der vorhandene Beurteilungsspielraum.
 Art. 26
+1
 
 Zeichnungsberechtigung für Verwaltungseinheiten
-
-1
 
 Verwaltungsentscheide und andere wichtige Erklärungen des Departements werden vom Departementsvorsteher oder der Departementsvorsteherin bzw. der Stellvertretung unterzeichnet; die übrigen Verlautbarungen
 des Departements können auch vom Departementssekretär oder der Departementssekretärin bzw. der Stellvertretung unterzeichnet werden. Für die
@@ -419,6 +418,25 @@ Ratsschreiber oder die Ratsschreiberin kann für bestimmte Aufgabenbereiche des 
 Zeichnungsberechtigt für die Hauptabteilungen, Abteilungen und Fachstellen sind die Leiter oder die Leiterinnen bzw. die Stellvertretungen. Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreiber oder die Ratsschreiberin kann für bestimmte Aufgabenbereiche
 anderweitige Zeichnungsberechtigungen einräumen. Solche Berechtigungen
 sind zu Handen der Interessierten in angemessener Weise bekannt zu machen.
+4
+Ausgabenbelege müssen von mindestens zwei Personen visiert werden. Folgende Visen sind dabei zwingend erforderlich: *
+a.
+bei Beträgen bis 1000 Franken: des Leiters oder der Leiterin der Fachstelle;
+b.
+bei Beträgen zwischen 1001 und 5000 Franken: des Leiters oder der
+Leiterin der Abteilung;
+c.
+bei Beträgen zwischen 5001 und 10'000 Franken: des Leiters oder der
+Leiterin der Hauptabteilung;
+d.
+bei Beträgen über 10'000 Franken: des Departementsvorstehers oder
+der Departementsvorsteherin bzw. des Ratsschreibers oder der Ratsschreiberin.
+Der Departementsvorsteher oder die Departementsvorsteherin bzw. der
+Ratsschreiber oder die Ratsschreiberin regelt die Stellvertretung und kann
+für bestimmte Aufgabenbereiche anderweitige Visumsberechtigungen einräumen.
+8
+
+II A/3/3
 Art. 27
 
 Eröffnungen und Veröffentlichungen
@@ -427,16 +445,13 @@ Eröffnungen und Veröffentlichungen
 
 Für die Eröffnung und die Veröffentlichung von Entscheiden und Verlautbarungen der Verwaltungseinheiten gelten die Artikel 19 und 20 sinngemäss.
 Art. 28
-1
 
 Vertretung der Verwaltungseinheiten in Rechtsstreitigkeiten
 
+1
+
 Die Vorsteher oder Vorsteherinnen der Departemente und die Leiter oder
 Leiterinnen der übrigen Verwaltungseinheiten können Mitarbeitende ermächtigen, die Verwaltungseinheit in Rechtsstreitigkeiten zu vertreten, namentlich in deren Namen an Verhandlungen teilzunehmen und Rechtsschriften einzureichen.
-
-8
-
-II A/3/3
 Art. 29
 
 Zusammenarbeit zwischen Verwaltungseinheiten
@@ -481,7 +496,12 @@ Das Controlling ist ein begleitendes Instrument zur Steuerung der Zielerreichung
 2
 Der Regierungsrat wird bei seinem Controlling durch die Staatskanzlei, in
 Finanzfragen durch das Departement Finanzen und Gesundheit, unterstützt.
+
+9
+
+II A/3/3
 3
+
 Die Departemente und die Staatskanzlei sind für das Controlling in ihrem
 Aufgabenbereich besorgt. Sie stimmen ihr Controlling auf dasjenige des Regierungsrates ab.
 Art. 33
@@ -495,13 +515,7 @@ hierzu in Absprache mit dem Landesarchiv und der Fachstelle Informatik
 Weisungen erlassen.
 2
 Die Aufbewahrung und Archivierung der Akten richten sich nach der Archivgesetzgebung1).
-1)
 
-GS II A/7
-
-9
-
-II A/3/3
 4. Information und Kommunikation
 Art. 34
 
@@ -519,30 +533,33 @@ Die nachgeordneten Verwaltungseinheiten sind in ihrem Verantwortungsbereich die 
 4
 Die Staatskanzlei koordiniert die Information und Kommunikation im Verhältnis zwischen Regierung und nachgeordneten Verwaltungseinheiten.
 5
-Vorbehalten bleiben die Informations- und Kommunikationszuständigkeiten bei ausgegliederten Verwaltungseinheiten nach Massgabe der Spezialgesetzgebung sowie in ausserordentlichen Lagen nach Massgabe der Notrechtsgesetzgebung1).
+Vorbehalten bleiben die Informations- und Kommunikationszuständigkeiten bei ausgegliederten Verwaltungseinheiten nach Massgabe der Spezialgesetzgebung sowie in ausserordentlichen Lagen nach Massgabe der Notrechtsgesetzgebung2).
 Art. 35
+1
 
 Konzept zur Information und Kommunikation
 
-1
-
 Der Regierungsrat erlässt ein Konzept zur internen und externen Information und Kommunikation. Er gibt sich periodisch Rechenschaft ab über die
 Umsetzung und Bewährung des Konzepts.
+
+1)
+2)
+
+10
+
+GS II A/7
+GS V H
+
+II A/3/3
 Art. 36
-1
 
 Amtsbericht an den Landrat
+
+1
 
 Im jährlichen Amtsbericht legen der Regierungsrat sowie die Departemente
 und die Staatskanzlei gegenüber dem Landrat Rechenschaft über ihre Tätigkeit ab. Der Regierungsrat bestimmt im Rahmen der übergeordneten Vorgaben die Modalitäten.
 
-1)
-
-10
-
-GS V H
-
-II A/3/3
 5. Schlussbestimmungen
 Art. 37
 
@@ -593,14 +610,14 @@ m. Beglaubigungen und Apostillen,
 n. * ……
 o.
 Nutzung des Rathauses und des Rathausplatzes zu privaten Zwecken,
-p. * Weibeldienst, Beschaffung und Verwaltung Büromaterial sowie Vervielfältigungsgeräte, Postdienst,
-q. * Telefonie (Budget/Rechnung), Telefonzentrale,
-r.
-Protokollarisches, Verbindung mit den diplomatischen und konsularischen Korps.
 
 11
 
 II A/3/3
+p. * Weibeldienst, Beschaffung und Verwaltung Büromaterial sowie Vervielfältigungsgeräte, Postdienst,
+q. * Telefonie (Budget/Rechnung), Telefonzentrale,
+r.
+Protokollarisches, Verbindung mit den diplomatischen und konsularischen Korps.
 Art. A1-2 Departement Finanzen und Gesundheit
 1
 
@@ -664,20 +681,23 @@ h.
 Mittelschulen,
 i.
 Fach-/Hochschulen, Universitäten,
-k.
-Sport,
-l.
-Stipendienwesen,
-m. Landesarchiv,
-n.
-Kulturpflege,
-o.
-Ortsbildschutz und Denkmalpflege,
-p.
-Archäologie und naturwissenschaftliche Sammlung.
 12
 
 II A/3/3
+k.
+l.
+m.
+n.
+o.
+p.
+
+Sport,
+Stipendienwesen,
+Landesarchiv,
+Kulturpflege,
+Ortsbildschutz und Denkmalpflege,
+Archäologie und naturwissenschaftliche Sammlung.
+
 Art. A1-4 Departement Bau und Umwelt
 1
 
@@ -742,28 +762,29 @@ g.
 wirtschaftliche Landesversorgung,
 h.
 Handelsregister,
-i.
-Stiftungsaufsicht (klassische Stiftungen),
-k.
-Grundbuch,
-l.
-Sekretariat Schlichtungsbehörde für Mietverhältnisse,
-m. Konsumkredit,
-n.
-Arbeitsrecht,
-o.
-arbeitsmarktliche Massnahmen,
-p.
-Arbeitnehmerschutz,
 13
 
 II A/3/3
+i.
+k.
+l.
+m.
+n.
+o.
+p.
 q.
 r.
 s.
 t.
 u.
 
+Stiftungsaufsicht (klassische Stiftungen),
+Grundbuch,
+Sekretariat Schlichtungsbehörde für Mietverhältnisse,
+Konsumkredit,
+Arbeitsrecht,
+arbeitsmarktliche Massnahmen,
+Arbeitnehmerschutz,
 Seilbahnen und Skilifte,
 Sozialwesen, Kindes- und Erwachsenenschutz,
 Altersbetreuung,
@@ -810,6 +831,9 @@ Begleitung des Rechnungswesens und der Rechtsetzung im Justizbereich,
 t.
 Gebäudeversicherung und Kulturschadenfonds.
 
+14
+
+II A/3/3
 A2. Anhang II: Detailorganisation der Departemente und der
 Staatskanzlei (Art. 24 Abs. 2)1)
 Art. A2-1 Staatskanzlei
@@ -822,30 +846,16 @@ Staatskanzlei
 0.2. Controlling Regierungsgeschäfte
 0.3. Parlamentsdienst
 0.4. kantonales Wahlbüro
-1)
-
-14
-
-Buchstabe: Departementssekretariat/Hauptabteilung; 1. Zahl: Abteilung (0: direkt
-Hauptabteilung unterstellte Fachstelle); 2. Zahl: Fachstelle
-
-II A/3/3
-Informationsdienst
-Rechtsdienst
-Gesetzessammlung
-Weibeldienst
-Datenschutz (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
+0.5. Informationsdienst
+0.6. Rechtsdienst
+0.7. Gesetzessammlung
+0.8. Weibeldienst
+0.9. Datenschutz (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
 0.10. *
 Gleichstellungskommission und Schlichtungsstelle gemäss
 Gleichstellungsgesetz (gemäss Art. 25 Abs. 2 RVOG administrativ
 zugewiesen)
 0.11. Finanzkontrolle (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
-0.5.
-0.6.
-0.7.
-0.8.
-0.9.
-
 Art. A2-2 * Departement Finanzen und Gesundheit
 1
 
@@ -873,7 +883,14 @@ Abteilung Spezialsteuern
 5. * Abteilung Zentrale Dienste
 5.1. Quellensteuer
 5.2. * Prämienverbilligung
-d.
+1)
+
+Buchstabe: Departementssekretariat/Hauptabteilung; 1. Zahl: Abteilung (0: direkt
+Hauptabteilung unterstellte Fachstelle); 2. Zahl: Fachstelle
+
+15
+
+II A/3/3
 Hauptabteilung Gesundheit
 0.1. Gesundheitspolizei
 0.2. Gesundheitsversorgung
@@ -882,6 +899,8 @@ Hauptabteilung Gesundheit
 0.5. Lebensmittelkontrolle
 0.6. * Kantonstierärztlicher Dienst
 e. * ……
+d.
+
 Art. A2-3 * Departement Bildung und Kultur
 1
 
@@ -889,16 +908,8 @@ Das Departement Bildung und Kultur ist wie folgt gegliedert:
 a.
 Departementssekretariat
 0.1. Beschwerdewesen
-15
-
-II A/3/3
-b.
-
-c.
-
-d.
-
 0.2. Ausbildungsbeiträge
+b.
 Hauptabteilung Volksschule und Sport
 0.1. Sport
 0.2. Sonderpädagogik
@@ -912,6 +923,7 @@ Abteilung Volksschule
 Abteilung Abklärungsstelle
 2.1. Schulpsychologischer Dienst
 2.2. Logopädischer Dienst
+c.
 Hauptabteilung Höheres Schulwesen und Berufsbildung
 0.1. Berufsbildung
 0.1.1. Berufsbildungskommission (gemäss Art. 25 Abs. 2 RVOG
@@ -930,8 +942,12 @@ Pflegeschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 5.
 Schulisches Zusatzangebot (gemäss Art. 25 Abs. 2 RVOG
 administrativ zugewiesen)
+d.
 Hauptabteilung Kultur
 0.1. Landesarchiv
+16
+
+II A/3/3
 0.2. Kulturpflege
 0.3. Kommission zur Förderung des kulturellen Lebens (gemäss
 Art. 25 Abs. 2 RVOG administrativ zugewiesen)
@@ -940,7 +956,6 @@ Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 0.6. Archäologie
 1.
 Abteilung Landesbibliothek
-
 Art. A2-4 * Departement Bau und Umwelt
 1
 
@@ -949,15 +964,7 @@ a.
 Departementssekretariat
 0.1. Beschwerdewesen
 0.2. Submissionswesen
-16
-
-II A/3/3
 b.
-
-c.
-
-d.
-
 Hauptabteilung Tiefbau
 0.1. Tiefbauten
 0.2. Wasserbau
@@ -966,6 +973,7 @@ Hauptabteilung Tiefbau
 0.5. Wanderwege
 1.
 Abteilung Strassenunterhaltsdienst
+c.
 Hauptabteilung Hochbau
 1.
 Abteilung Hochbau
@@ -976,6 +984,7 @@ Abteilung Raumentwicklung und Geoinformation
 2.1. Raumentwicklung
 2.2. Geoinformation
 2.3. * Vermessung
+d.
 Hauptabteilung Umwelt, Wald und Energie
 1.
 Abteilung Umweltschutz und Energie
@@ -992,6 +1001,9 @@ Abteilung Jagd und Fischerei (Jagd- und Fischereiverwaltung)
 3.1. Kantonale Jägerprüfungskommission (gemäss Art. 25 Abs. 2
 RVOG administrativ zugewiesen)
 
+17
+
+II A/3/3
 Art. A2-5 * Departement Volkswirtschaft und Inneres
 1
 
@@ -1012,15 +1024,14 @@ Hauptabteilung Wirtschaft und Arbeit
 1.
 Abteilung Arbeit
 1.1. Kantonale Amtsstelle Arbeit
-17
-
-II A/3/3
-Arbeitslosenkasse
-Logistik arbeitsmarktliche Massnahmen
-Arbeitsinspektorat
+1.2. Arbeitslosenkasse
+1.3. Logistik arbeitsmarktliche Massnahmen
+1.4. Arbeitsinspektorat
+2.
 Abteilung Arbeitsvermittlung (RAV)
+3.
 Abteilung Landwirtschaft
-Kommission für Strukturverbesserungen und Betriebshilfe
+3.1. Kommission für Strukturverbesserungen und Betriebshilfe
 (administrativ zugewiesen)
 3.2. * Landwirtschaftskommission (administrativ zugewiesen)
 3.3. * ……
@@ -1045,18 +1056,22 @@ Abteilung Soziale Dienste
 2.4. strafrechtliche Mandate
 2.5. zivilrechtliche Mandate
 2.6. Pflegekinder
-d. * Sozialversicherungen Glarus (gemäss Art. 25 Abs. 3 RVOG
+
+18
+
+II A/3/3
+d. * Sozialversicherungen Glarus (gemäss Art. 25
 administrativ zugewiesen)
 1. * Ausgleichskasse/Familienausgleichskasse
 2. * IV-Stelle
 3. * ……
 4. * Zentrale Dienste
-1.2.
-1.3.
-1.4.
-2.
-3.
-3.1.
+
+Abs.
+
+3
+
+RVOG
 
 Art. A2-6 * Departement Sicherheit und Justiz
 1
@@ -1076,19 +1091,10 @@ Abteilung Kriminalpolizei
 c.
 Hauptabteilung Militär und Zivilschutz
 0.1. Militärverwaltung und Kreiskommando
-18
-
-II A/3/3
-
-d.
-
-e.
-
-f.
-
 0.2. Zivilschutz
 1.
 Abteilung Militärbetriebe
+d.
 Hauptabteilung Justiz
 1.
 Abteilung Verwaltungspolizei
@@ -1103,6 +1109,7 @@ Strassenverkehrs- und Schifffahrtsamt
 Betreibungs- und Konkursamt
 5.
 Zivilstandsamt und Zivilstands- und Bürgerrechtsdienst (Zivilstandsinspektorat)
+e.
 Hauptabteilung
 Staatsund
 Jugendanwaltschaft
@@ -1114,6 +1121,7 @@ Abteilung Allgemeines
 Abteilung Verkehr und Übertretungen
 3.
 Abteilung Jugend
+f.
 Kantonale
 Sachversicherung
 (gemäss
@@ -1654,6 +1662,16 @@ aufgehoben
 
 SBE 2014 69
 
+03.02.2015
+
+01.04.2015
+
+Art. 26 Abs. 4
+
+eingefügt
+
+SBE 2015 02
+
 21
 
 II A/3/3
@@ -1698,6 +1716,16 @@ Art. 24a
 eingefügt
 
 SBE 2014 22
+
+Art. 26 Abs. 4
+
+03.02.2015
+
+01.04.2015
+
+eingefügt
+
+SBE 2015 02
 
 Art. A1-1 Abs. 1, n.
 
@@ -2019,16 +2047,6 @@ eingefügt
 
 SBE 2014 08
 
-Art. A2-5
-
-25.01.2011
-
-01.02.2011
-
-totalrevidiert
-
-SBE XII/1 8
-
 0.10.
 
 22
@@ -2043,6 +2061,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. A2-5
+
+25.01.2011
+
+01.02.2011
+
+totalrevidiert
+
+SBE XII/1 8
 
 Art. A2-5
 
