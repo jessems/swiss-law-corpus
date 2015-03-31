@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/50165/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/50171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Geschäftsordnung des Grossen Rates (GGO)
-Vom 8. Dezember 2005 (Stand 1. August 2014)
+Vom 8. Dezember 2005 (Stand 1. April 2015)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 32 Abs. 1 der Kantonsverfassung 2) und Art. 69 des Gesetzes über
@@ -450,8 +450,9 @@ Art. 26
 Kommission für Justiz und Sicherheit
 1. Grösse, Aufgaben und Zuständigkeiten
 1
-Die Kommission für Justiz und Sicherheit prüft und überwacht die Geschäftsführung der kantonalen Gerichte sowie der Aufsichtskommissionen über die Notare und
-die Rechtsanwälte und berät deren Geschäftsberichte vor. Sie besteht aus elf Mitgliedern.
+Die Kommission für Justiz und Sicherheit prüft und überwacht die Geschäftsführung der kantonalen Gerichte sowie der Aufsichtskommissionen über die Notare
+und die Rechtsanwälte und berät deren Geschäftsberichte vor. Sie besteht aus elf
+Mitgliedern.
 2
 Sie berät zuhanden des Grossen Rates insbesondere folgende Angelegenheiten vor:
 a)
@@ -672,8 +673,8 @@ Taggeld und Spesenentschädigung
 1
 Die Mitglieder der Kommissionen des Grossen Rates erhalten für ihre Anwesenheit
 bei Sitzungen, die nicht während der Session stattfinden, die gleichen Taggelder,
-Spesen-, Reisekosten- und Reisezeitentschädigungen wie die Ratsmitglieder während der Session. Die Präsidentinnen und Präsidenten der ständigen Kommissionen
-erhalten zusätzlich 1000 Franken je Amtsjahr als Präsidialzulage. *
+Spesen-, Reisekosten- und Reisezeitentschädigungen wie die Ratsmitglieder
+während der Session. Die Präsidentinnen und Präsidenten der ständigen Kommissionen erhalten zusätzlich 1000 Franken je Amtsjahr als Präsidialzulage. *
 2
 Die Spesenentschädigung beträgt für die Teilnahme an Kommissionssitzungen ausserhalb der Session 60 Franken. Kann der Wohnsitz nach Schluss der Kommissions sitzung bei Benützung der öffentlichen Verkehrsmittel nicht erreicht werden, beträgt
 die Spesenentschädigung 210 Franken. Das Gleiche gilt, wenn ein Ratsmitglied bei
@@ -696,7 +697,8 @@ Art. 42
 1
 Die Mitglieder der Geschäftsprüfungskommission, welche an mindestens zwei
 Drittel der Sitzungen eines Amtsjahres teilnehmen, haben zudem Anspruch auf ein
-Fixum von 4000 Franken je Amtsjahr. Die Präsidentin oder der Präsident erhält zusätzlich 1000 Franken je Amtsjahr als Präsidialzulage.
+Fixum von 4000 Franken je Amtsjahr. Die Präsidentin oder der Präsident erhält
+zusätzlich 1000 Franken je Amtsjahr als Präsidialzulage.
 2
 Hinsichtlich der Spesen- und Reiseentschädigung bei Sitzungen ist die für andere
 Kommissionen geltende Regelung anwendbar. Davon ausgenommen sind Augenscheine und Besichtigungen, bei welchen die effektiven Spesen vergütet werden.
@@ -932,8 +934,8 @@ Art. 62a *
 Die elektronische Abstimmungsanlage zählt und speichert die abgegebenen Stimmen und die Stimmenthaltungen bei jeder Abstimmung. Das Stimmverhalten der
 Ratsmitglieder und das Resultat werden auf Anzeigetafeln angezeigt.
 2
-Die Ergebnisse der Schlussabstimmungen werden auf Namenslisten ausgedruckt
-und gespeichert. Die Namenslisten werden öffentlich zugänglich gemacht.
+Die Ergebnisse der Abstimmungen werden auf Namenslisten gespeichert. Diese
+Namenslisten werden auf der Internetseite des Kantons publiziert. *
 Art. 62b *
 3. Abstimmung durch Aufstehen
 1
@@ -957,7 +959,8 @@ werden, in Wiedererwägung gezogen werden.
 2
 
 Auf die Wiedererwägung ist einzutreten, wenn sie mit Zweidrittelmehrheit der
-Stimmenden beschlossen wird. Für die Abstimmung über den materiellen Antrag genügt die Mehrheit der Stimmen, wenn keine andere Vorschrift besteht.
+Stimmenden beschlossen wird. Für die Abstimmung über den materiellen Antrag
+genügt die Mehrheit der Stimmen, wenn keine andere Vorschrift besteht.
 3
 Bei Beschlüssen zur Geschäftsordnung genügt die einfache Mehrheit.
 4
@@ -1305,6 +1308,7 @@ Beschluss
 12.06.2014
 12.06.2014
 12.06.2014
+11.02.2015
 
 Inkrafttreten
 01.08.2006
@@ -1342,6 +1346,7 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.04.2015
 
 Element
 Erlass
@@ -1379,6 +1384,7 @@ Art. 40 Abs. 3
 Art. 41 Abs. 1
 Art. 41 Abs. 3
 Art. 43 Abs. 1
+Art. 62a Abs. 2
 
 Änderung
 Erstfassung
@@ -1416,11 +1422,12 @@ eingefügt
 geändert
 aufgehoben
 geändert
+geändert
 
 AGS Fundstelle
 2007, 1043
 2010, 4820
--
+2015-014
 
 27
 
@@ -1459,6 +1466,7 @@ Art. 62 Abs. 5
 Art. 62 Abs. 6
 Art. 62 Abs. 7
 Art. 62a
+Art. 62a Abs. 2
 Art. 62b
 Art. 69
 Art. 71 Abs. 2
@@ -1498,6 +1506,7 @@ Beschluss
 18.04.2012
 18.04.2012
 18.04.2012
+11.02.2015
 18.04.2012
 23.04.2013
 23.04.2013
@@ -1535,6 +1544,7 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.04.2015
 01.08.2012
 01.06.2013
 01.06.2013
@@ -1572,6 +1582,7 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
+geändert
 eingefügt
 totalrevidiert
 geändert
@@ -1580,4 +1591,5 @@ geändert
 AGS Fundstelle
 2007, 1043
 2010, 4820
+2015-014
 -
