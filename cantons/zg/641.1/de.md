@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "641.1"
 title: "Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/109591/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/109594/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20564"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ Kanton Zug
 
 Kantonsratsbeschluss über die Gebühren in Verwaltungsund Zivilsachen
 (Verwaltungsgebührentarif)
-Vom 11. März 1974 (Stand 1. Januar 2013)
+Vom 11. März 1974 (Stand 1. April 2015)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. e der Kantonsverfassung1) und in Ausführung der
 §§ 19 und 79 des Einführungsgesetzes zum ZGB vom 17. August 19112),
-beschliesst: die Erhebung nachfolgender Gebühren für Amtshandlungen in
+beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in
 Verwaltungs- und Zivilsachen:3)
 § 1
 
@@ -113,19 +113,21 @@ Amtsstellen
 der Sperrfrist: 105 bis 1150
 25. * …
 26. * …
-27. Beglaubigung der Unterschrift von Privaten: 20
-28. Beglaubigung der Unterschrift von Beamten und Urkundspersonen: 9
-28.bis Apostille: 20
-29. Erstellung von Protokollauszügen und Abschriften einschliesslich Beglaubigung je Normalformatseite: 30 bis 65
+27. * Beglaubigung der Unterschrift von Privaten: 15
+28. * Beglaubigung der Unterschrift von Mitarbeiterinnen und Mitarbeitern
+sowie Urkundspersonen: 15
+28.bis *
+Apostille: 30
+29. * Erstellung von Protokollauszügen und Abschriften einschliesslich Beglaubigung: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
 30. Erstellen von Photokopien je Normalformatseite: 2
-31. Beglaubigung von vorgelegten Protokollauszügen, Abschriften und
-Photokopien je Normalformatseite: 20
+31. * Beglaubigung von vorgelegten Protokollauszügen, Abschriften und
+Photokopien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
 32. Zeugnisse und Bescheinigungen aller Art: 20 bis 45
 33. Beglaubigung der Unterschriften eines Heimatscheines: 6
-34. Kraftloserklärung eines Heimatscheines: 45
 2
 
 641.1
+34. Kraftloserklärung eines Heimatscheines: 45
 35. Kraftloserklärung eines Passes: 45
 36. Persönlicher Steuerausweis: 9
 37. Prüfung der Jahresrechnung von Stiftungen pro Jahr: 50 bis 440
@@ -138,9 +140,7 @@ Der Polizeitransport einer Person, gegen die eine fürsorgerische
 Freiheitsentziehung angeordnet wurde, in eine geeignete Anstalt wird
 nach dem für die Benützung des Rettungsdienstes jeweils geltenden
 Gebührentarif1) in Rechnung gestellt.
-quinquies
-38.
-*
+38.quinquies *
 Verwaltungshandlungen im Zivilschutz: 50 bis 2400
 § 5
 
@@ -218,73 +218,61 @@ H. Amtshandlungen der Gemeinde- und Bürgerkanzleien
 1
 
 68. * Beglaubigung einer Unterschrift: 15
-69. Erstellung von Protokollauszügen und Abschriften einschliesslich Beglaubigung, je Normalformatseite: 20 bis 45
+68.bis *
+Beglaubigung einer Firma bei Einzelunterschrift: 25 bis 50, bei
+Kollektivunterschrift: 30 bis 50
+69. * Beglaubigung eines Protokollauszuges, einer Abschrift oder von Kopien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
 70. Erstellung von Photokopien je Normalformatseite: 2
-71. Beglaubigung von vorgelegten Protokollauszügen, Abschriften und
-Photokopien, je Normalformatseite: 9
+71. * Beglaubigung von vorgelegten Protokollauszügen, Abschriften und
+Photokopien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
 72. Lebensschein: 9
 73. * Niederlassungs-, Aufenthaltbestätigung, Handlungsfähigkeitszeugnis:
 15
 74. Zeugnisse und Bescheinigungen aller Art: 25 bis 230
-75. Amtliche Bekanntmachungen: 15 bis 50
-
 4
 
 641.1
-76.
-
-77.
-78.
-79.
-80.
-81.
-82.
-83.
-84.
-
-Aufnahme eines Wechselprotestes: 1 % des Betrages, mindestens
-Franken 18, höchstens 105 (nebst Zuschlag für den Zeitaufwand über
-1/2 Stunde, pro 1/2 Stunde: 25)
-Auskünfte an Drittpersonen: 6 bis 25
-Nachsenden der Ausweisschriften: 15
-Heimatschein: 25
-Heimatausweis: 15
-Verlängerung eines Heimatausweises: 6
-Bürgerrechtsbestätigung: 15
-...1)
-...2)
-
+75. Amtliche Bekanntmachungen: 15 bis 50
+76. * Aufnahme eines Wechselprotestes: 50 bis 500
+76.bis * Wissenserklärungen (z.B. Eidesstattliche Erklärungen): 100 bis 4000
+77. Auskünfte an Drittpersonen: 6 bis 25
+78. Nachsenden der Ausweisschriften: 15
+79. Heimatschein: 25
+80. Heimatausweis: 15
+81. Verlängerung eines Heimatausweises: 6
+82. Bürgerrechtsbestätigung: 15
+83. ...1)
+84. ...2)
 § 9
 
 J. Öffentliche Beurkundungen
 
 1
 
-85.
-86.
-
-Stiftungen (Art. 81 ZGB): 105 bis 1 150
-Abschluss, Abänderung und Aufhebung des Ehevertrages: 105 bis
-1 150
-87. Begründung der Gemeinderschaft (Art. 337 ZGB): 105 bis 1 150
-88. Letztwillige Verfügung (Art. 498 ZGB), Erb- und Verpfründungsvertrag: 105 bis 1 150
-89. Verträge betreffend Handänderung, Abtretung, Dienstbarkeiten, Kaufrecht, Vor- und Rückkaufsrecht: 105 bis 2 200
+85. * Errichtung und Änderung einer Stiftung: 500 bis 4000
+86. * Abschluss, Abänderung und Aufhebung eines Ehevertrages: 300 bis
+4000
+86.bis * Abschluss, Abänderung und Aufhebung eines Vermögensvertrages:
+300 bis 4000
+86.ter * Inventar mit Urkunde über Vermögenswerte der Ehegattin und des
+Ehegatten / eingetragenen Partnerin und Partner 300 bis 1000
+86.quater * Errichtung und Änderung eines Vorsorgeauftrages: 300 bis 2000
+87. * Begründung der Gemeinderschaft: 300 bis 4000
+88. * Öffentliche letztwillige Verfügung, Erb- und Verpfründungsvertrag:
+300 bis 4000
+89. * Vertrag auf Eigentumsübertragung, Vorvertrag, Begründung und
+Übertragung eines Kaufs-, Rückkaufs- und Vorkaufsrechts, Vermögensübertragung nach Fusionsgesetz: 300 bis 4000
 89.bis *
-Errichtung und Änderung von Pfanderrichtungsverträgen: 100 bis
-500
-90. Beschlüsse von Aktiengesellschaften, Kommanditaktiengesellschaften
-und Gesellschaften mit beschränkter Haftung 220 bis 10 700
-91. Bürgschaftserklärungen: 1 Promille des Betrages, im Rahmen von 105
-bis 2 200
-92. Wenn die Verhandlungen, Rechtsberatungen und die Ausfertigung der
-Urkunde mehr als eine Stunde beanspruchen, so kann ein Zuschlag
-von 10 bis 50 Prozent erhoben werden.
-§ 10 *
-
+Errichtung und Änderung eines Grundpfandrechts: 200 bis 800
+89.ter * Vertrag auf Errichtung von Dienstbarkeiten und Grundlasten: 300 bis
+4000
+89.quater *
+Begründung von Stockwerkeigentum: 800 bis 10'000
+89. quinquies * Ausschluss des Aufhebungsanspruchs bei Miteigentum, Aufhebung und Abänderung des gesetzlichen Vorkaufsrechts: 300 bis 800
+90. * Gründungen, Beschlüsse und Feststellungen im Gesellschaftsrecht sowie nach Fusionsgesetz: 400 bis 15000
+91. * Bürgschaftserklärung oder Vollmacht zur Abgabe einer Bürgschaftserklärung: 100 bis 500
 1)
 2)
-
-…
 
 Aufgehoben durch Bundesrecht zu den Ausweisschriften.
 Aufgehoben durch Bundesrecht zu den Ausweisschriften.
@@ -292,6 +280,24 @@ Aufgehoben durch Bundesrecht zu den Ausweisschriften.
 5
 
 641.1
+92.
+
+Wenn die Verhandlungen, Rechtsberatungen und die Ausfertigung der
+Urkunde mehr als eine Stunde beanspruchen, so kann ein Zuschlag
+von 10 bis 50 Prozent erhoben werden.
+93. * Feststellungsurkunden betreffend Trust: 300 bis 4000
+94. * Beurkundung auf Grund einer vertraglichen Abmachung: 300 bis 4000
+95. * Ersatz der Unterschrift: 100 bis 300
+96. * Übrige Urkunden über Tatbestände und -hergänge sowie rechtliche
+Verhältnisse (z.B. Entkräftung Schuldschein, Verlosung, Aktenvernichtung): 100 bis 4000
+97. * Ausarbeitung eines nicht beurkundungsbedürftigen Rechtsgrundausweises (z.B. Erbteilung, Entwurf für eigenhändige letztwillige Verfügung), inkl. Beratung: 200 bis 2000
+98. * Bei Nichtzustandekommen eines Rechtsgeschäfts: die Hälfte der im
+Falle des Zustandekommens geschuldeten Gebühr.
+99. * Alle übrigen Beurkundungen werden nach Aufwand verrechnet.
+§ 10 *
+
+…
+
 § 11
 
 L. Erbschaftssachen
@@ -315,6 +321,9 @@ einschliesslich Protokollierung: 50 bis 440 (Ausserdem für jede Eröffnungsverf
 105. Teilung des Nachlasses, Bildung von Losen und Anordnung der Versteigerung des reinen Nachlasses: 2 % des reinen Nachlasses, mindestens der Betrag zur Deckung der ausgewiesenen Aufwendungen
 105.bis *
 Begehren auf Verschollenerklärung: 50 bis 230
+6
+
+641.1
 § 12
 
 M. Öffentliche freiwillige Versteigerungen
@@ -334,10 +343,6 @@ eine Gebühr für die Entgegennahme des Auftrags einschliesslich der
 Erstellung der Steigerungsbedingungen zu entrichten:
 a) Für Fahrnis und lebende Inventur: 120 bis 240
 b) Für Grundstücke: 240 bis 700
-
-6
-
-641.1
 § 13
 
 N. Allgemeine Bestimmungen
@@ -356,6 +361,10 @@ Staatskasse.
 112. Die von den Gemeindebehörden bezogenen Gebühren fallen in die
 Gemeindekasse; durch Gemeindebeschluss können jedoch bestimmte
 Gebühren den Behördemitgliedern oder Beamten als sogenannte Sporteln überlassen werden.
+
+7
+
+641.1
 113. In Fällen nachgewiesener Bedürftigkeit können die festgesetzten Gebühren von der Behörde oder vom Beamten, welche sie zu beziehen
 haben, von Amtes wegen oder auf Gesuch hin herabgesetzt oder ganz
 erlassen werden, was in der Kontrolle vorzumerken ist.
@@ -372,9 +381,6 @@ a) Zivilstandswesen;
 b) Ausstellung von Pässen;
 c) * Amt für Migration;
 d) Untersuchungen des Kantonschemikers;
-7
-
-641.1
 e) Liegenschaftsschätzungen;
 f)
 kriegswirtschaftliche Gebühren;
@@ -437,6 +443,8 @@ Beschluss
 30.09.2010
 26.01.2012
 26.01.2012
+11.12.2014
+11.12.2014
 
 Inkrafttreten
 01.04.1974
@@ -473,6 +481,8 @@ Inkrafttreten
 01.01.2011
 01.01.2013
 01.01.2013
+01.04.2015
+01.04.2015
 
 Element
 Erlass
@@ -509,6 +519,8 @@ Erlass
 § 4 Abs. 1, 38.quinquies
 § 10
 § 13 Abs. 1, 114.
+§ 4 Abs. 1, 27.
+§ 4 Abs. 1, 28.
 
 Änderung
 Erstfassung
@@ -544,6 +556,8 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
+geändert
+geändert
 geändert
 
 GS Fundstelle
@@ -581,8 +595,168 @@ GS 29, 577
 GS 30, 755
 GS 31, 441
 GS 31, 441
+GS 2015/006
+GS 2015/006
 
 9
+
+641.1
+Beschluss
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+
+10
+
+Inkrafttreten
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+
+Element
+§ 4 Abs. 1, 28.bis
+§ 4 Abs. 1, 29.
+§ 4 Abs. 1, 31.
+§ 8 Abs. 1, 68.bis
+§ 8 Abs. 1, 69.
+§ 8 Abs. 1, 71.
+§ 8 Abs. 1, 76.
+§ 8 Abs. 1, 76.bis
+§ 9 Abs. 1, 85.
+§ 9 Abs. 1, 86.
+§ 9 Abs. 1, 86.bis
+§ 9 Abs. 1, 86.ter
+§ 9 Abs. 1, 86.quater
+§ 9 Abs. 1, 87.
+§ 9 Abs. 1, 88.
+§ 9 Abs. 1, 89.
+§ 9 Abs. 1, 89.bis
+§ 9 Abs. 1, 89.ter
+§ 9 Abs. 1, 89.quater
+§ 9 Abs. 1, 89. quinquies
+§ 9 Abs. 1, 90.
+§ 9 Abs. 1, 91.
+§ 9 Abs. 1, 93.
+§ 9 Abs. 1, 94.
+§ 9 Abs. 1, 95.
+§ 9 Abs. 1, 96.
+§ 9 Abs. 1, 97.
+§ 9 Abs. 1, 98.
+§ 9 Abs. 1, 99.
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
 
 641.1
 
@@ -598,6 +772,11 @@ Erlass
 § 4 Abs. 1, 23.
 § 4 Abs. 1, 25.
 § 4 Abs. 1, 26.
+§ 4 Abs. 1, 27.
+§ 4 Abs. 1, 28.
+§ 4 Abs. 1, 28.bis
+§ 4 Abs. 1, 29.
+§ 4 Abs. 1, 31.
 § 4 Abs. 1, 38.
 § 4 Abs. 1, 38.bis
 § 4 Abs. 1, 38.ter
@@ -612,18 +791,13 @@ Erlass
 § 6 Abs. 1, 62.
 § 6 Abs. 1, 63.
 § 8 Abs. 1, 68.
+§ 8 Abs. 1, 68.bis
+§ 8 Abs. 1, 69.
+§ 8 Abs. 1, 71.
 § 8 Abs. 1, 73.
-§ 9 Abs. 1, 89.bis
-§ 10
-§ 11 Abs. 1, 101.bis
-§ 11 Abs. 1, 104.
-§ 11 Abs. 1, 105.bis
-§ 12 Abs. 1, 106.
-§ 12 Abs. 1, 107.
-§ 13 Abs. 1, 114.
-§ 13 Abs. 1, 116., c)
-
-10
+§ 8 Abs. 1, 76.
+§ 8 Abs. 1, 76.bis
+§ 9 Abs. 1, 85.
 
 Beschluss
 11.03.1974
@@ -636,6 +810,11 @@ Beschluss
 29.06.2000
 29.06.2000
 29.06.2000
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
 25.01.1996
 26.11.2006
 26.11.2006
@@ -650,16 +829,13 @@ Beschluss
 30.08.2001
 30.08.2001
 27.09.2007
+11.12.2014
+11.12.2014
+11.12.2014
 30.08.2001
-27.09.2007
-26.01.2012
-30.08.2001
-30.08.2001
-30.08.2001
-28.08.2003
-28.08.2003
-26.01.2012
-26.11.2006
+11.12.2014
+11.12.2014
+11.12.2014
 
 Inkrafttreten
 01.04.1974
@@ -672,6 +848,11 @@ Inkrafttreten
 01.01.2001
 01.01.2001
 01.01.2001
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
 01.07.1996
 01.01.2008
 01.01.2008
@@ -686,16 +867,13 @@ Inkrafttreten
 17.11.2001
 17.11.2001
 22.12.2007
+01.04.2015
+01.04.2015
+01.04.2015
 17.11.2001
-22.12.2007
-01.01.2013
-17.11.2001
-17.11.2001
-17.11.2001
-01.01.2004
-01.01.2004
-01.01.2013
-01.01.2008
+01.04.2015
+01.04.2015
+01.04.2015
 
 Änderung
 Erstfassung
@@ -709,6 +887,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -722,15 +905,12 @@ geändert
 aufgehoben
 aufgehoben
 geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
 eingefügt
 geändert
 geändert
 geändert
+geändert
+eingefügt
 geändert
 
 GS Fundstelle
@@ -744,6 +924,11 @@ GS 26, 709
 GS 26, 709
 GS 26, 709
 GS 26, 709
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
 GS 25, 229
 GS 29, 22
 GS 29, 22
@@ -758,8 +943,165 @@ GS 25, 229
 GS 27, 203
 GS 27, 203
 GS 29, 577
+GS 2015/006
+GS 2015/006
+GS 2015/006
 GS 27, 203
+GS 2015/006
+GS 2015/006
+GS 2015/006
+
+11
+
+641.1
+Element
+§ 9 Abs. 1, 86.
+§ 9 Abs. 1, 86.bis
+§ 9 Abs. 1, 86.ter
+§ 9 Abs. 1, 86.quater
+§ 9 Abs. 1, 87.
+§ 9 Abs. 1, 88.
+§ 9 Abs. 1, 89.
+§ 9 Abs. 1, 89.bis
+§ 9 Abs. 1, 89.bis
+§ 9 Abs. 1, 89.ter
+§ 9 Abs. 1, 89.quater
+§ 9 Abs. 1, 89. quinquies
+§ 9 Abs. 1, 90.
+§ 9 Abs. 1, 91.
+§ 9 Abs. 1, 93.
+§ 9 Abs. 1, 94.
+§ 9 Abs. 1, 95.
+§ 9 Abs. 1, 96.
+§ 9 Abs. 1, 97.
+§ 9 Abs. 1, 98.
+§ 9 Abs. 1, 99.
+§ 10
+§ 11 Abs. 1, 101.bis
+§ 11 Abs. 1, 104.
+§ 11 Abs. 1, 105.bis
+§ 12 Abs. 1, 106.
+§ 12 Abs. 1, 107.
+§ 13 Abs. 1, 114.
+§ 13 Abs. 1, 116., c)
+
+12
+
+Beschluss
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+27.09.2007
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+26.01.2012
+30.08.2001
+30.08.2001
+30.08.2001
+28.08.2003
+28.08.2003
+26.01.2012
+26.11.2006
+
+Inkrafttreten
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+22.12.2007
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.01.2013
+17.11.2001
+17.11.2001
+17.11.2001
+01.01.2004
+01.01.2004
+01.01.2013
+01.01.2008
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
 GS 29, 577
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
 GS 31, 441
 GS 27, 203
 GS 27, 203
