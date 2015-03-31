@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.11"
 title: "Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/851.11/versions/766/show_as_json"
+version: "2015-04-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/851.11/versions/1128/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12794"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zum Krankenversicherungsgesetz
 
-vom 28.01.1999 (Stand 01.01.2014)
+vom 28.01.1999 (Stand 01.04.2015)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -87,7 +87,7 @@ beschliesst:
 
 <sup>1</sup> Anspruch auf Prämienverbilligung der Grundversicherung haben unter Vorbehalt abweichender Bestimmungen steuerpflichtige Personen, die am 1. Januar des Jahres, für welches die Prämienverbilligung geltend gemacht wird, ihren primären steuerrechtlichen Wohnsitz oder Aufenthalt im Kanton hatten, einem vom Bund anerkannten Krankenversicherer angeschlossen sind und die Voraussetzungen dieser Verordnung erfüllen.
 
-<sup>2</sup> Massgebend für die Beurteilung des Anspruchs sind die persönlichen, familiären und wirtschaftlichen Verhältnisse am 1. Januar des Jahres, für welches die Prämienverbilligung geltend gemacht wird. Im Laufe des Jahres eingetretene Änderungen werden im Folgejahr berücksichtigt. Im Todesfall erlischt der Anspruch auf Prämienverbilligung bereits mit Beginn des darauffolgenden Monats; auf eine Rückerstattung bereits ausbezahlter Prämienverbilligungen gemäss Art. 16 dieser Verordnung wird in diesem Fall verzichtet. \*
+<sup>2</sup> Massgebend für die Beurteilung des Anspruchs sind die persönlichen und familiären Verhältnisse am 1. Januar des Jahres, für welches die Prämienverbilligung geltend gemacht wird. Im Laufe des Jahres eingetretene Änderungen werden im Folgejahr berücksichtigt. Im Todesfall erlischt der Anspruch auf Prämienverbilligung bereits mit Beginn des darauffolgenden Monats. \*
 
 <sup>3</sup> Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch auf Prämienverbilligung.
 
@@ -177,7 +177,7 @@ beschliesst:
 
 ###### Art. 14 Auszahlung
 
-<sup>1</sup> Ist die Verfügung in Rechtskraft erwachsen, so veranlasst die zuständige kantonale Stelle die Auszahlung der Prämienverbilligung an den Versicherer oder allenfalls an Dritte. \*
+<sup>1</sup> Innert 14 Tagen nach Versand der Verfügung veranlasst die zuständige kantonale Stelle die Auszahlung der Prämienverbilligung an den Versicherer oder allenfalls an Dritte. \*
 
 <sup>2</sup> Ist die Prämienverbilligung gemäss Absatz 1 an verschiedene Versicherer auszuzahlen, wird die Prämienverbilligung im gleichen Verhältnis an die Versicherer ausbezahlt wie sich die kantonalen Richtprämien zusammensetzen, welche für die Berechnung der Prämienverbilligung massgebend waren. \*
 
@@ -229,11 +229,13 @@ beschliesst:
 
 <sup>5</sup> Wird die Krankenpflegeversicherung infolge Militärdienstes sistiert, so besteht für diese Zeit kein Anspruch auf eine Prämienverbilligung. Allfällig bereits ausgerichtete Prämienverbilligungen müssen die Versicherer der zuständigen kantonalen Stelle zurückerstatten. \*
 
+<sup>6</sup> Gegen den Rückerstattungsentscheid kann Einsprache im Sinne von Art. 13 dieser Verordnung erhoben werden. \*
+
 ## 2.4. Rechtsschutz
 
 ###### Art. 17 Rechtsschutz bei der Prämienverbilligung
 
-<sup>1</sup> Gegen Einspracheentscheide sowie Rückerstattungsentscheide gemäss Art. 13 und 16 dieser Verordnung kann innert 30 Tagen schriftlich und begründet beim kantonalen Verwaltungsgericht Beschwerde erhoben werden.
+<sup>1</sup> Gegen Einspracheentscheide gemäss Art. 13 dieser Verordnung kann innert 30 Tagen schriftlich und begründet beim kantonalen Verwaltungsgericht Beschwerde erhoben werden. \*
 
 # 3. Schluss- und Übergangsbestimmungen
 
@@ -262,7 +264,10 @@ geändert durch
 - Nachtrag vom 25. Januar 2008, in Kraft rückwirkend seit 1. Januar 2008 (OGS 2008, 13),
 - Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 27. Januar 2011, in Kraft rückwirkend seit 1. Januar 2011 (OGS 2011, 10 und 17),
 - Nachtrag zum Steuergesetz vom 1. Juli 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 86 und 59),
-- Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 25. April 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 27 und 32)
+- Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 25. April 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 27 und 32),
+- Nachtrag vom 12. März 2015, Bericht und Vorlage des Regierungsrats vom 3. Februar 2015, Kantonsratssitzung vom 12. März 2015 (23.15.02), in Kraft seit 1. April 2015 (OGS 2015, 10)
+
+Die Änderung der Verordnung durch den Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 28. Januar 2016 (OGS 2016, 9 und OGS 2016, 18 und 26) wurde an der Volksabstimmung vom 25. September 2016 (OGS 2016, 15, 52, 53 und 54) abgelehnt.
 
 OGS 1999, 65
 
@@ -350,6 +355,10 @@ OGS 1999, 65
 | 25.04.2013 | 01.01.2014 | Art. 16 Abs. 3 | geändert | OGS 2013, 27 |
 | 25.04.2013 | 01.01.2014 | Art. 16 Abs. 4 | eingefügt | OGS 2013, 27 |
 | 25.04.2013 | 01.01.2014 | Art. 16 Abs. 5 | eingefügt | OGS 2013, 27 |
+| 12.03.2015 | 01.04.2015 | Art. 6 Abs. 2 | geändert | OGS 2015, 10 |
+| 12.03.2015 | 01.04.2015 | Art. 14 Abs. 1 | geändert | OGS 2015, 10 |
+| 12.03.2015 | 01.04.2015 | Art. 16 Abs. 6 | eingefügt | OGS 2015, 10 |
+| 12.03.2015 | 01.04.2015 | Art. 17 Abs. 1 | geändert | OGS 2015, 10 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -374,6 +383,7 @@ OGS 1999, 65
 | Art. 5 Abs. 3 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
 | Art. 6 Abs. 2 | 16.12.1999 | 01.01.2000 | geändert | OGS 1999, 125 |
 | Art. 6 Abs. 2 | 02.12.2005 | 01.01.2006 | geändert | OGS 2005, 85 |
+| Art. 6 Abs. 2 | 12.03.2015 | 01.04.2015 | geändert | OGS 2015, 10 |
 | Art. 6 Abs. 4 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
 | Art. 7 | 18.01.2005 | 01.01.2005 | totalrevidiert | OGS 2005, 12 |
 | Art. 7 | 26.01.2007 | 01.01.2007 | totalrevidiert | OGS 2007, 6 |
@@ -420,6 +430,7 @@ OGS 1999, 65
 | Art. 14 Abs. 1 | 02.12.2005 | 01.01.2007 | geändert | OGS 2005, 85 |
 | Art. 14 Abs. 1 | 26.01.2007 | 01.01.2007 | geändert | OGS 2007, 6 |
 | Art. 14 Abs. 1 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
+| Art. 14 Abs. 1 | 12.03.2015 | 01.04.2015 | geändert | OGS 2015, 10 |
 | Art. 14 Abs. 2 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
 | Art. 14 Abs. 3 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
 | Art. 14 Abs. 4 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
@@ -435,6 +446,8 @@ OGS 1999, 65
 | Art. 16 Abs. 3 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
 | Art. 16 Abs. 4 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
 | Art. 16 Abs. 5 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
+| Art. 16 Abs. 6 | 12.03.2015 | 01.04.2015 | eingefügt | OGS 2015, 10 |
+| Art. 17 Abs. 1 | 12.03.2015 | 01.04.2015 | geändert | OGS 2015, 10 |
 
 [^1]: GDB 851.1
 [^2]: SR 832.10
