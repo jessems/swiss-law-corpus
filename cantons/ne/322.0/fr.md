@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.0"
 title: "Loi d’introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/58377/fr"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/58379/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11037"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ d’introduction du Code de procédure pénale suisse
 
 Etat au
 er
-1 janvier 2015
+1 avril 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le code de procédure pénale suisse (code de procédure pénale, CPP), du 5
@@ -221,6 +221,13 @@ al. 1 CPP)
 Art. 9 La procédure devant les autorités pénales est conduite en langue
 française.
 
+Jours fériés (art.
+90 CPP)
+
+Art. 9a9) Sont considérés comme fériés dans le canton, les jours où les
+bureaux de l’administration cantonale sont fermés à raison d’au moins une
+demi-journée.
+
 Chronique
 judiciaire (art. 72
 CPP)
@@ -230,7 +237,7 @@ pour édicter des règles sur l'admission des chroniqueurs judiciaires ainsi que
 sur leurs droits et leurs devoirs.
 
 Casier judiciaire
-Art. 10a9) Le Conseil d'Etat désigne l'autorité compétente en
+Art. 10a10) Le Conseil d'Etat désigne l'autorité compétente en matière de
 (art. 84, al. 6 CPP) casier judiciaire et édicte les dispositions d'exécution nécessaires
 Notification par
 voie électronique
@@ -239,26 +246,17 @@ Publication
 officielle (art. 88,
 al.1 CPP)
 
-matière de
-
 Art. 11 Le Conseil d’Etat règle la notification par voie électronique.
 Art. 12 La notification par publication officielle a lieu dans la Feuille officielle
 de la République et Canton de Neuchâtel (ci-après: la Feuille officielle).
 
-Collaboration avec Art. 12a10) Sur requête motivée, les autorités judiciaires transmettent aux
-les autorités
-autorités administratives chargées de la détention et de la probation copie de
-administratives
-
-tout ou partie des dossiers pénaux, nécessaires à l'accomplissement de leurs
-missions.
 8)
 
 er
 
 Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
 er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Introduit par L du 20 janvier 2015 (FO 2015 N° 5) avec effet au 1 avril 2015
 10)
 er
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
@@ -267,9 +265,16 @@ Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 3
 
 322.0
+Collaboration avec Art. 12a11) Sur requête motivée, les autorités judiciaires transmettent aux
+les autorités
+autorités administratives chargées de la détention et de la probation copie de
+administratives
+
+tout ou partie des dossiers pénaux, nécessaires à l'accomplissement de leurs
+missions.
+
 Consultation des Art. 13 1La consultation du dossier d'une procédure pénale définitivement
-dossiers en dehors
-terminée doit, si le dossier n'a pas encore été versé aux archives de l'Etat,
+dossiers en dehors terminée doit, si le dossier n'a pas encore été versé aux archives de l'Etat,
 de la procédure
 
 faire l'objet d'une demande écrite et motivée adressée au ministère public.
@@ -321,10 +326,13 @@ soumise aux dispositions du code des obligations.
 
 L'Etat ne répond pas des conséquences civiles des fautes commises par le
 défenseur d'office ou le conseil juridique gratuit.
-Indemnisation (art. Art. 17 1Le défenseur d'office ou le conseil juridique gratuit a droit à une
+Indemnisation (art. Art. 17
 135 et 138 CPP)
-indemnité calculée selon le tarif arrêté par le Grand Conseil, sur proposition du
 
+1
+
+Le défenseur d'office ou le conseil juridique gratuit a droit à une
+indemnité calculée selon le tarif arrêté par le Grand Conseil, sur proposition du
 Conseil d'Etat.
 2
 
@@ -337,6 +345,15 @@ complémentaires
 Art. 18 1A la fin de la procédure, l'autorité compétente requiert du défenseur
 d'office ou du conseil juridique gratuit tous renseignements complémentaires
 utiles à la fixation de sa rémunération.
+11)
+
+4
+
+er
+
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+
+322.0
 2
 
 Ces renseignements portent notamment sur les opérations donnant lieu à
@@ -347,9 +364,6 @@ les débours dont le remboursement est réclamé.
 L'autorité compétente informe le défenseur d'office ou le conseil juridique
 gratuit qu'à défaut d'obtenir ces renseignements, elle statuera au vu du dossier
 de la cause.
-4
-
-322.0
 2. Observations
 
 Art. 19 L'autorité compétente donne connaissance au bénéficiaire des
@@ -404,12 +418,19 @@ par voie d'exécution forcée.
 Le dispositif du jugement ou de la décision fixant les frais d'honoraires,
 dûment attestés, valent titre exécutoire en faveur de l'Etat, au sens de l'article
 80 de la loi fédérale sur la poursuite pour dettes et la faillite (LP), du 11 avril
-188911 ).
+188912 ).
 
+12)
+
+RS 281.1
+
+5
+
+322.0
 CHAPITRE 7
 Moyens de preuve
 Auditions par les
-Art. 2512) Les greffières et les greffiers rédacteurs ainsi que les procureures et
+Art. 2513) Les greffières et les greffiers rédacteurs ainsi que les procureures et
 collaborateurs (art. les procureurs assistants peuvent procéder à toute audition sur délégation de
 142, al. 1 CPP)
 
@@ -425,16 +446,6 @@ l'audition des prévenus et des personnes appelées à donner des
 renseignements ainsi que, sur mandat du ministère public, à l'audition de
 témoins.
 
-11)
-12)
-
-RS 281.1
-er
-Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
-
-5
-
-322.0
 Mesures visant à
 protéger des
 personnes en
@@ -499,6 +510,15 @@ aux particuliers ayant apporté une contribution déterminante aux recherches.
 
 Elle en fixe le montant définitivement.
 
+13)
+
+6
+
+er
+
+Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
+
+322.0
 3
 
 Elle ne peut toutefois octroyer une récompense supérieure à 15.000 francs
@@ -516,9 +536,6 @@ Mort suspecte (art. Art. 32 Les professionnels de la santé sont tenus d'annonce
 253, al. 4 CPP)
 les cas de morts suspectes à la police judiciaire ou au ministère public.
 
-6
-
-322.0
 CHAPITRE 9
 Procédure préliminaire
 Obligation de
@@ -536,7 +553,7 @@ Conduite de
 l’instruction (art.
 311, al. 1 CPP)
 
-Art. 3413) 1Hormis les mesures de contrainte qui doivent être soumises au
+Art. 3414) 1Hormis les mesures de contrainte qui doivent être soumises au
 tribunal des mesures de contrainte, les procureurs peuvent confier tous actes
 d'instruction aux greffières ou aux greffiers rédacteurs du ministère public ou
 aux procureures ou procureurs assistants.
@@ -553,7 +570,7 @@ Ministère public
 (art. 381, al. 2
 CPP)
 
-Art. 3514) Le procureur général et le procureur qui a procédé en première
+Art. 3515) Le procureur général et le procureur qui a procédé en première
 instance ont qualité pour:
 a) former recours;
 b) former des appels;
@@ -576,6 +593,18 @@ Art. 36 1Le Grand Conseil fixe le tarif des frais de procédure et des
 
 Ce tarif est établi par décret.
 
+14)
+15)
+
+er
+
+Teneur par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
+er
+Teneur par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
+
+7
+
+322.0
 CHAPITRE 12
 Exécution des décisions pénales
 Publications
@@ -592,33 +621,21 @@ en vigueur
 
 Les textes législatifs suivants sont abrogés:
 
-a) code de procédure pénale neuchâtelois (CPPN), du 19 avril 194515);
-13)
-14)
-
-er
-
-Teneur par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
-er
-Teneur par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
-
-7
-
-322.0
+a) code de procédure pénale neuchâtelois (CPPN), du 19 avril 194516);
 b) loi portant adhésion au concordat sur l'entraide judiciaire et la coopération
-intercantonale en matière pénale, du 1er février 199416).
+intercantonale en matière pénale, du 1er février 199417).
 
-Entrée en vigueur: 1er janvier 201117).
+Entrée en vigueur: 1er janvier 201118).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
-15)
+16)
 
 RLN II 3
 FO 1994 N° 12
-17)
+18)
 Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et
 adaptation (première partie) de la législation cantonale à la réforme de la justice fédérale, du
 27 janvier 2010 (FO 2010 N° 5).
-16)
+17)
 
 8
