@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20150101-de-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20150401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20150401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. Januar 2015)
+vom 9. November 2001 (Stand am 1. April 2015)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -34,7 +34,8 @@ a.
 
 Pharmacopoea Europaea, 8. Ausgabe7 (Ph. Eur. 8), vom November 2012,
 Nachtrag 8.1 zur Pharmacopoea Europaea vom März 2013, Nachtrag 8.2
-zur Pharmacopoea Europaea vom Juni 2013 und Nachtrag 8.3 zur Pharmacopoea Europaea vom November 2013;
+zur Pharmacopoea Europaea vom Juni 2013, Nachtrag 8.3 zur Pharmacopoea Europaea vom November 2013 und Nachtrag 8.4 zur Pharmacopoea
+Europaea vom März 2014;
 
 b.
 
@@ -55,21 +56,19 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 6
-Fassung gemäss Ziff. I der V des Institutsrats vom 12. Sept. 2014, in Kraft seit
-1. Jan. 2015 (AS 2014 3173).
+Fassung gemäss Ziff. I der V des Institutsrats vom 28. Nov. 2014, in Kraft seit
+1. April 2015 (AS 2015 235).
 7
-Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben.
-Die französische Originalausgabe kann beim BBL, Verkauf Bundespublikationen,
-3003 Bern, www.bundespublikationen.ch, zu den in der Gebührenverordnung
-Publikationen vom 23. Nov. 2005 (SR 172.041.11) vorgesehenen Bedingungen bezogen
-werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in deutscher
-Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen
-Heilmittelinstituts (Swissmedic) bezogen werden.
+Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben. Die französische Originalausgabe kann beim BBL, Verkauf Bundespublikationen, 3003 Bern,
+www.bundespublikationen.ch, zu den in der Gebührenverordnung Publikationen vom
+23. Nov. 2005 (SR 172.041.11) vorgesehenen Bedingungen bezogen werden. Bis zur
+Herausgabe der deutschen Fassung können einzelne Texte in deutscher Sprache als
+Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts
+(Swissmedic) bezogen werden.
 8
 Die Pharmacopoea Helvetica wird von der Swissmedic herausgegeben und kann beim
-BBL, Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch, zu den in
-der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11)
-vorgesehenen Bedingungen bezogen werden.
+BBL, Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch, zu den
+in der Gebührenverordnung Publikationen vorgesehenen Bedingungen bezogen werden.
 
 1
 
@@ -129,13 +128,12 @@ Herstellungsvorschriften Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 und 1213.
 
 Eingefügt durch Anhang 7 Ziff. II der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
-Dieses Arzneibuch kann beim Deutschen Apotheker Verlag Stuttgart unter der Internetadresse http://www.dav-buchhandlung.de oder beim Govi-Verlag – Pharmazeutischer
-Verlag GmbH Eschborn unter der Internetadresse http://www.govi.de bezogen werden.
+Dieses Arzneibuch kann beim Deutschen Apotheker Verlag Stuttgart unter www.davbuchhandlung.de oder beim Govi-Verlag/Pharmazeutischer Verlag GmbH Eschborn unter
+www.govi.de bezogen werden.
 Dieses Arzneibuch kann bei Le moniteur des pharmacies et des laboratoires unter der
-Internetadresse http://www.moniteurpharmacies.com/librairie bezogen werden.
+www.moniteurpharmacies.com/librairie bezogen werden.
 Dieses Arzneibuch kann bei British Association of Homoeopathic Manufacturers,
-The Old Vicarage, 65 Church Street, Langham, Rutland LE157JE, Grossbritannien unter
-ISBN 0-9521708-1-7 bezogen werden.
+The Old Vicarage, 65 Church Street, Langham, Rutland LE157JE, Grossbritannien bezogen werden (ISBN 0-9521708-1-7).
 
 3
 
