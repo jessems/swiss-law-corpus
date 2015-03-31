@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "522"
 title: "Studienordnung für die Weiterbildung an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/52861/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/52863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9938"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 522
 Studienordnung
 für die Weiterbildung an der Hochschule Luzern,
 FH Zentralschweiz
-vom 4. September 2013* (Stand 1. September 2014)
+vom 4. September 2013* (Stand 1. April 2015)
 
 Der Fachhochschulrat der Hochschule Luzern,
 gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011 1,
@@ -150,6 +150,7 @@ b. Genehmigung von CAS- und DAS-Programmen sowie Abschluss von Kooperationsverei
 c. Entscheid über die Erteilung der Diplome,
 d. Sicherstellung einer hochstehenden Qualität der Weiterbildung.
 2
+
 Sie oder er beschliesst die Studienreglemente und legt die operativen Zuständigkeiten
 innerhalb der Departemente entsprechend der jeweiligen Organisationsstruktur, namentlich der Leitung Weiterbildung sowie der Studiengangleitung, fest.
 
@@ -215,7 +216,6 @@ b. schriftliche (wissenschaftliche) Arbeiten, Projektarbeiten, Übungen, Publika
 und Berichte,
 c. Vorträge, Präsentationen, künstlerische Performances oder Konzerte, gestalterischkünstlerische Arbeiten, Ausstellungen.
 3
-
 Bei ausserhalb des Weiterbildungsangebotes erworbenen Kompetenzen und Berufserfahrungen, welche ECTS-Credits erhalten sollen, muss der Kompetenzerwerb überprüft
 werden.
 
@@ -307,6 +307,7 @@ Zulassungsvoraussetzungen
 
 Die Aufnahme in ein MAS-Programm setzt einen Hochschulabschluss oder eine
 gleichwertige Qualifikation voraus.
+
 2
 
 Die Aufnahme in ein DAS- oder ein CAS-Programm setzt einen Tertiärabschluss oder
@@ -398,11 +399,11 @@ Art. 25
 Titel
 
 Die verliehenen Titel lauten:
-a. für ein eidgenössisch anerkanntes MAS-Programm der geschützte Titel
+a. für ein MAS-Programm
 – «Master of Advanced Studies Hochschule Luzern/FHZ in [Bezeichnung der
 Richtung]» (Abkürzung: MAS Hochschule Luzern/FHZ) oder
 – «Executive Master of Business Administration Hochschule Luzern/FHZ»
-(Abkürzung: EMBA Hochschule Luzern/FHZ),
+(Abkürzung: EMBA Hochschule Luzern/FHZ), 3
 b. für ein DAS-Programm «Diploma of Advanced Studies Hochschule Luzern/FHZ in
 [Bezeichnung der Richtung]» (Abkürzung: DAS Hochschule Luzern/FHZ),
 c. für ein CAS-Programm «Certificate of Advanced Studies Hochschule Luzern/FHZ
@@ -442,6 +443,10 @@ Beendigung sind der zuständigen Leitung des Weiterbildungsprogrammes oder des W
 
 Die Studienreglemente regeln das Nähere.
 
+3
+
+Fassung gemäss Änderung vom 1. April 2015, in Kraft seit dem 1. April 2015 (G 2015 165).
+
 Nr. 522
 
 9
@@ -459,7 +464,7 @@ Die Einsprache ist gegen einen Notenentscheid zulässig, sofern sie sich gegen e
 Die Einsprache im Sinne dieser Ordnung verpflichtet die zuständige Instanz, den angefochtenen Entscheid zu überprüfen und nochmals über die Sache zu entscheiden.
 3
 
-Das Einspracheverfahren findet auf Weiterbildungskurse keine Anwendung. 3
+Das Einspracheverfahren findet auf Weiterbildungskurse keine Anwendung. 4
 
 Art. 29
 
@@ -507,7 +512,7 @@ Art. 33 Vernehmlassungen
 Wenn sich die Einsprache nicht sofort als unzulässig oder als unbegründet erweist, gibt
 die Einspracheinstanz involvierten Personen Gelegenheit zur Stellungnahme.
 
-3
+4
 
 Eingefügt durch Änderung vom 4. April 2014, in Kraft seit dem 1. September 2014 (G 2014 285).
 
@@ -551,7 +556,7 @@ Für das Einspracheverfahren werden keine amtlichen Kosten (Spruch- bzw. Schreib
 
 2
 
-Eine Parteientschädigung wird im Einspracheverfahren nicht zugesprochen. 4
+Eine Parteientschädigung wird im Einspracheverfahren nicht zugesprochen. 5
 
 VI. Schlussbestimmungen
 Art. 38
@@ -559,10 +564,10 @@ Art. 38
 Aufhebung bisherigen Rechts
 
 Die Aufnahme- und Prüfungsordnung für die Weiterbildung an der Hochschule Luzern
-(FH-Zentralschweiz) vom 2. September 2011 5 wird aufgehoben.
+(FH-Zentralschweiz) vom 2. September 2011 6 wird aufgehoben.
 
-4
 5
+6
 
 Fassung gemäss Änderung vom 4. April 2014, in Kraft seit dem 1. September 2014 (G 2014 285).
 G 2011 256 (SRL Nr. 521b)
