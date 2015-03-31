@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20150301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20150301-fr-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20150401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20150401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er mars 2015)
+du 26 octobre 2011 (Etat le 1er avril 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -7991,7 +7991,7 @@ douane par tarifaire
 1.00
 1.00
 1.10
-2.30
+1.85 *
 42.00
 0.00
 12.00
@@ -8080,7 +8080,7 @@ douane par tarifaire
 43.00
 1.20
 0.00
-1.00
+0.00 *
 13.00
 0.00
 0.10
@@ -8158,8 +8158,8 @@ douane par tarifaire
 13.00
 13.00
 13.00
-5.00
-10.00
+4.00 *
+8.00 *
 13.00
 3.00
 13.00
@@ -8242,12 +8242,12 @@ douane par
 10.00
 10.00
 11.00
-0.30
-1.50
+0.25 *
+1.20 *
 0.00
 13.00
 0.00
-1.00
+0.00 *
 7.00
 0.10
 13.00
@@ -8260,10 +8260,10 @@ douane par
 26.00
 0.00
 17.00
-18.00
+16.00 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 16 fév. 2015, en vigueur depuis le
-1er mars 2015 (RO 2015 621).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 23 mars 2015, en vigueur depuis le
+1er avr. 2015 (RO 2015 979).
 
 916.01
 
@@ -8333,16 +8333,16 @@ douane par tarifaire
 (CHF)
 [1]
 
-23.30
-7.00 *
-23.30
+22.65 *
+7.00
+22.65 *
 2.70
 4.70
 2.70
 0.00
 3.70
 24.35
-0.10 *
+0.10
 43.75
 0.10
 0.10
@@ -8451,7 +8451,7 @@ douane par tarifaire
 
 21.00
 28.35
-18.00
+16.00 *
 0.00
 0.00
 3.70
@@ -8492,7 +8492,7 @@ douane par tarifaire
 0.65
 2.70
 9.70
-0.00
+1.00 *
 0.00
 0.00
 0.00
@@ -8572,7 +8572,7 @@ douane par tarifaire
 9.70
 4.70
 1.70
-1.00 *
+1.00
 0.10
 0.10
 0.10
@@ -8763,9 +8763,6 @@ tarifaire
 2309.9041
 3505.1010
 3823.1210
-[1]
-
-62
 
 Production agricole
 
@@ -8786,7 +8783,7 @@ douane par tarifaire
 0.00
 0.00
 0.00
-0.00
+4.00 *
 0.00
 0.00
 0.00
@@ -8840,7 +8837,7 @@ douane par tarifaire
 0.00
 0.00
 7.00
-161.10
+161.05 *
 11.70
 0.00
 
@@ -8880,14 +8877,14 @@ douane par tarifaire
 0.00
 0.00
 0.00
+4.00 *
 0.00
-0.00
-1.00 *
+1.00
 0.00
 0.00
 2.70
 3.00
-6.50 *
+6.10 *
 17.70
 
 1513.2991
@@ -8926,18 +8923,20 @@ douane par
 1.70
 0.00
 0.00
-4.00
+8.00 *
 10.00
 0.00
 0.00
 5.00
 0.00
-6.50 *
-6.50 *
+6.10 *
+6.10 *
 0.00
 
-Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
+[1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
 sont signalés par un astérisque («*»).
+
+62
 
 916.01
 

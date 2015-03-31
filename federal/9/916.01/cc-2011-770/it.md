@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20150301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20150301-it-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20150401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20150401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° marzo 2015)
+del 26 ottobre 2011 (Stato 1° aprile 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -8304,6 +8304,20 @@ lordi
 (CHF)
 [1]
 
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
 4.70
 3.70
 2.00
@@ -8324,7 +8338,7 @@ lordi
 1.00
 1.00
 1.10
-2.30
+1.85 *
 42.00
 0.00
 12.00
@@ -8342,7 +8356,87 @@ lordi
 17.00
 17.00
 14.70
-23.30
+22.65 *
+
+4.70
+1.00
+0.20
+2.00
+1.00
+0.10
+1.00
+1.00
+0.10
+1.00
+2.00
+0.00
+0.00
+0.00
+0.00
+3.70
+11.90
+40.00
+55.00
+51.50
+13.00
+0.00
+43.00
+1.20
+0.00
+0.00 *
+13.00
+0.00
+0.10
+13.00
+13.00
+10.00
+24.30
+14.00
+15.00
+11.70
+15.00
+20.00
+21.00
+
+0.00
+12.00
+2.00
+1.00
+0.10
+1.00
+1.00
+0.10
+1.00
+2.00
+0.20
+0.00
+0.00
+0.00
+0.00
+0.00
+13.00
+13.00
+13.00
+4.00 *
+8.00 *
+13.00
+3.00
+13.00
+13.00
+13.00
+3.00
+0.00
+13.00
+10.00
+13.00
+0.30
+14.00
+1.70
+17.00
+20.00
+17.00
+15.00
+20.00
 
 0508.0091
 0708.9010
@@ -8384,53 +8478,6 @@ lordi
 1104.1290
 1104.1993
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
-4.70
-1.00
-0.20
-2.00
-1.00
-0.10
-1.00
-1.00
-0.10
-1.00
-2.00
-0.00
-0.00
-0.00
-0.00
-3.70
-11.90
-40.00
-55.00
-51.50
-13.00
-0.00
-43.00
-1.20
-0.00
-1.00
-13.00
-0.00
-0.10
-13.00
-13.00
-10.00
-24.30
-14.00
-15.00
-11.70
-15.00
-20.00
-21.00
-
 0511.9110
 0709.9991
 0713.1091
@@ -8470,53 +8517,6 @@ lordi
 1103.2022
 1104.1912
 1104.2220
-
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
-0.00
-12.00
-2.00
-1.00
-0.10
-1.00
-1.00
-0.10
-1.00
-2.00
-0.20
-0.00
-0.00
-0.00
-0.00
-0.00
-13.00
-13.00
-13.00
-5.00
-10.00
-13.00
-3.00
-13.00
-13.00
-13.00
-3.00
-0.00
-13.00
-10.00
-13.00
-0.30
-14.00
-1.70
-17.00
-20.00
-17.00
-15.00
-20.00
 
 0511.9911
 0712.9070
@@ -8584,12 +8584,12 @@ lordi
 10.00
 10.00
 11.00
-0.30
-1.50
+0.25 *
+1.20 *
 0.00
 13.00
 0.00
-1.00
+0.00 *
 7.00
 0.10
 13.00
@@ -8602,11 +8602,11 @@ lordi
 26.00
 0.00
 17.00
-18.00
+16.00 *
 14.70
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 16 feb. 2015, in vigore dal 1° mar. 2015
-(RU 2015 621).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 23 mar. 2015, in vigore dal 1° apr. 2015
+(RU 2015 979).
 
 61
 
@@ -8680,15 +8680,22 @@ lordi
 (CHF)
 [1]
 
-7.00 *
-23.30
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+7.00
+22.65 *
 2.70
 4.70
 2.70
 0.00
 3.70
 24.35
-0.10 *
+0.10
 43.75
 0.10
 0.10
@@ -8723,6 +8730,60 @@ lordi
 14.70
 0.00
 0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+28.35
+16.00 *
+0.00
+0.00
+3.70
+0.00
+4.70
+18.65
+5.70
+0.10
+61.80
+6.70
+0.10
+50.05
+0.00
+0.10
+60.00
+0.00
+0.10
+60.00
+0.00
+0.10
+65.60
+1.70
+0.10
+28.65
+8.70
+0.10
+71.40
+0.00
+0.10
+35.75
+10.70
+0.10
+57.15
+4.70
+0.10
+71.85
+0.00
+0.65
+2.70
+9.70
+1.00 *
 0.00
 0.00
 0.00
@@ -8787,67 +8848,6 @@ lordi
 1510.0010
 1512.1110
 1512.2910
-
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
-28.35
-18.00
-0.00
-0.00
-3.70
-0.00
-4.70
-18.65
-5.70
-0.10
-61.80
-6.70
-0.10
-50.05
-0.00
-0.10
-60.00
-0.00
-0.10
-60.00
-0.00
-0.10
-65.60
-1.70
-0.10
-28.65
-8.70
-0.10
-71.40
-0.00
-0.10
-35.75
-10.70
-0.10
-57.15
-4.70
-0.10
-71.85
-0.00
-0.65
-2.70
-9.70
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
 
 1104.2912
 1104.2993
@@ -8916,7 +8916,7 @@ lordi
 9.70
 4.70
 1.70
-1.00 *
+1.00
 0.10
 0.10
 0.10
@@ -9125,7 +9125,7 @@ lordi
 0.00
 0.00
 0.00
-0.00
+4.00 *
 0.00
 0.00
 0.00
@@ -9180,7 +9180,7 @@ lordi
 0.00
 0.00
 7.00
-161.10
+161.05 *
 11.70
 0.00
 
@@ -9221,14 +9221,14 @@ lordi
 0.00
 0.00
 0.00
+4.00 *
 0.00
-0.00
-1.00 *
+1.00
 0.00
 0.00
 2.70
 3.00
-6.50 *
+6.10 *
 17.70
 
 1513.2991
@@ -9268,14 +9268,14 @@ lordi
 1.70
 0.00
 0.00
-4.00
+8.00 *
 10.00
 0.00
 0.00
 5.00
 0.00
-6.50 *
-6.50 *
+6.10 *
+6.10 *
 0.00
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
@@ -9989,28 +9989,18 @@ Aliquote delle tasse nel traffico merci con l’estero
 Per le importazioni con PGI sono riscosse le seguenti tasse amministrative:
 Gruppo di merci
 
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-
-h.
-
-Frutta, ortaggi o legumi, compresi ortaggi o legumi congelati e piante
+a. Frutta, ortaggi o legumi, compresi ortaggi o legumi congelati e piante
 di cipolle
-Frutta da sidro e da distillazione, compresi prodotti di frutta
-Patate, comprese patate da semina e prodotti a base di patate
-Fiori recisi
-Latticini (esclusi formaggio e quark)
-Pollame, carni di pollame compresi preparati
-Animali vivi delle specie bovina, suina, ovina, caprina
+b. Frutta da sidro e da distillazione, compresi prodotti di frutta
+c. Patate, comprese patate da semina e prodotti a base di patate
+d. Fiori recisi
+e. Latticini (esclusi formaggio e quark)
+f. Pollame, carni di pollame compresi preparati
+g. Animali vivi delle specie bovina, suina, ovina, caprina
 Sperma di bovini
 Carni e frattaglie come pure insaccati e prodotti simili,
 comprese carne secca, conserve di carne ecc.
-Vino bianco e rosso, nonché succo d’uva
+h. Vino bianco e rosso, nonché succo d’uva
 
 Tassa per lotto di
 merci soggetto a
