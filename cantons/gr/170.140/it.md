@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "it"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/50165/it"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/50171/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Regolamento organico del Gran Consiglio (ROGC)
-del 8 dicembre 2005 (stato 1 agosto 2014)
+del 8 dicembre 2005 (stato 1 aprile 2015)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visti l'art. 32 cpv. 1 della Costituzione cantonale2) e l'art. 69 della legge sul Gran
@@ -43,7 +43,7 @@ il lunedì successivo alla terza domenica del mese di ottobre (sessione di ottob
 f)
 il lunedì successivo alla prima domenica del mese di dicembre (sessione di dicembre).
 2
-Se la mole di lavoro lo richiede, la Conferenza dei presidenti può diver gere dai
+Se la mole di lavoro lo richiede, la Conferenza dei presidenti può divergere dai
 giorni della settimana indicati al capoverso 1 per quanto riguarda l'apertura delle sessioni.
 3
 Il Gran Consiglio si riunisce di regola per tre giorni.
@@ -347,7 +347,7 @@ Commissione strategica e di politica statale
 La Commissione strategica e di politica statale è competente per l'elaborazione degli obiettivi politici e delle linee guida di ordine superiore del Gran Consiglio.
 2
 Essa esamina in via preliminare i progetti a medio termine presentati dal Governo
-nel settore dei compiti e in quello finanziario e provvede al coordinamento dei progetti.
+nel settore dei compiti e in quello finanziario e provvede al coordinamento dei pro getti.
 3
 Essa esamina i progetti a medio termine del Gran Consiglio e del Governo in merito al raggiungimento degli obiettivi fissati e all'efficacia delle misure ed è competente per il resoconto e per la richiesta di correttivi.
 Art. 22
@@ -417,7 +417,7 @@ sono sufficienti controlli all'interno dell'Amministrazione.
 Art. 24
 3. Controllo cantonale delle finanze *
 1
-Il Controllo cantonale delle finanze opera direttamente con la Commis sione della
+Il Controllo cantonale delle finanze opera direttamente con la Commissione della
 gestione. Esso le comunica qualsiasi informazione utile all'esercizio della supervisione.
 Art. 25
 4. Rapporto e protocolli
@@ -444,7 +444,7 @@ Commissione di giustizia e sicurezza
 La Commissione di giustizia e sicurezza esamina e sorveglia l'attività dei tribunali
 cantonali, nonché delle commissioni di vigilanza sui notai e sugli avvocati ed esami na in via preliminare i loro rapporti di gestione. Essa si compone di 11 membri.
 2
-Essa esamina in via preliminare all'indirizzo del Gran Consiglio in parti colare le
+Essa esamina in via preliminare all'indirizzo del Gran Consiglio in particolare le
 seguenti pratiche:
 a)
 domande di grazia;
@@ -624,7 +624,7 @@ a titolo di presidenza e di rappresentanza, il vicepresidente un'indennità unic
 Art. 38
 Indennità per pasti e pernottamento
 1
-I deputati al Gran Consiglio percepiscono per ogni seduta a Coira un'in dennità per
+I deputati al Gran Consiglio percepiscono per ogni seduta a Coira un'indennità per
 pasti di 60 franchi e in caso di pernottamento un'indennità supplementare di 150
 franchi.
 2
@@ -771,7 +771,7 @@ qualsiasi espressione di approvazione o di disapprovazione. Se il pubblico non d
 Ai rappresentanti della stampa è riservato uno spazio particolare. L'accesso alla
 sala non è consentito senza l'autorizzazione del presidente.
 3
-Le riprese e le registrazioni nella sala delle sedute, nell'atrio o sulla tri buna sono
+Le riprese e le registrazioni nella sala delle sedute, nell'atrio o sulla tribuna sono
 permesse solo con l'autorizzazione del presidente.
 4
 È vietato distribuire materiale di propaganda, portare con sé e affiggere manifesti e
@@ -801,7 +801,7 @@ Art. 51
 Nuovo esame
 1
 Terminata la deliberazione di dettaglio ogni deputato può proporre di ritornare su
-singoli articoli o sezioni. La proposta di ritornare su una deliberazione e la controproposta possono essere brevemente motivate; il Gran Consiglio decide senza ulteriori discussioni. Se accoglie la proposta, l'articolo o la sezione in questione è sottoposto ad una nuova deliberazione.
+singoli articoli o sezioni. La proposta di ritornare su una deliberazione e la contro proposta possono essere brevemente motivate; il Gran Consiglio decide senza ulteriori discussioni. Se accoglie la proposta, l'articolo o la sezione in questione è sottoposto ad una nuova deliberazione.
 Art. 52
 Seconda lettura
 1
@@ -859,13 +859,13 @@ oratori non possono di regola parlare per più di dieci minuti ciascuno e per pi
 due volte sulla stessa questione.
 2
 La proposta di chiudere la discussione su un determinato oggetto deve essere vota ta senza ulteriore discussione. Se il Gran Consiglio la approva con una maggioranza
-di due terzi, solo gli oratori già annunciati ed i membri del Governo ottengono ancora la parola. È fatto salvo l'articolo 57.
+di due terzi, solo gli oratori già annunciati ed i membri del Governo ottengono anco ra la parola. È fatto salvo l'articolo 57.
 3
 Il Gran Consiglio può decidere con una maggioranza di due terzi eccezioni alle restrizioni di cui al capoverso 1.
 4
 Le disposizioni di questo articolo non si applicano ai ricorsi.
 5
-Può essere sempre chiesta la parola per esigere il rispetto del regola mento organico, per presentare proposte d'ordine o per rispondere ad un'osservazione personale.
+Può essere sempre chiesta la parola per esigere il rispetto del regolamento organi co, per presentare proposte d'ordine o per rispondere ad un'osservazione personale.
 Art. 57
 Fine della discussione
 1
@@ -930,8 +930,8 @@ Art. 62a *
 1
 Il dispositivo per il voto elettronico conta e registra i voti emessi e le astensioni durante ogni votazione. I voti dei deputati e il risultato della votazione appaiono su tabelloni elettronici.
 2
-I risultati delle votazioni finali vengono stampati sotto forma di elenco nominativo
-e salvati. Gli elenchi nominativi sono resi accessibili al pubblico.
+I risultati delle votazioni vengono salvati sotto forma di elenco nominativo. Questi
+elenchi nominativi sono pubblicati sulla pagina internet del Cantone. *
 
 18
 
@@ -1281,6 +1281,7 @@ Decisione
 12.06.2014
 12.06.2014
 12.06.2014
+11.02.2015
 
 26
 
@@ -1320,6 +1321,7 @@ Entrata in vigore
 01.08.2014
 01.08.2014
 01.08.2014
+01.04.2015
 
 Elemento
 atto normativo
@@ -1357,6 +1359,7 @@ Art. 40 cpv. 3
 Art. 41 cpv. 1
 Art. 41 cpv. 3
 Art. 43 cpv. 1
+Art. 62a cpv. 2
 
 Cambiamento
 prima versione
@@ -1394,11 +1397,12 @@ introduzione
 modifica
 abrogazione
 modifica
+modifica
 
 Rimando AGS
 2007, 1043
 2010, 4820
--
+2015-014
 
 170.140
 
@@ -1435,6 +1439,7 @@ Art. 62 cpv. 5
 Art. 62 cpv. 6
 Art. 62 cpv. 7
 Art. 62a
+Art. 62a cpv. 2
 Art. 62b
 Art. 69
 Art. 71 cpv. 2
@@ -1472,6 +1477,7 @@ Decisione
 18.04.2012
 18.04.2012
 18.04.2012
+11.02.2015
 18.04.2012
 23.04.2013
 23.04.2013
@@ -1509,6 +1515,7 @@ Entrata in vigore
 01.08.2012
 01.08.2012
 01.08.2012
+01.04.2015
 01.08.2012
 01.06.2013
 01.06.2013
@@ -1546,6 +1553,7 @@ modifica
 introduzione
 abrogazione
 introduzione
+modifica
 introduzione
 revisione totale
 modifica
@@ -1554,6 +1562,7 @@ modifica
 Rimando AGS
 2007, 1043
 2010, 4820
+2015-014
 -
 
 27
