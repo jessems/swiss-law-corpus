@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.130"
 title: "Loi sur la procédure et la juridiction administratives"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/58448/fr"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/58450/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11050"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la procédure et la juridiction administratives (LPJA)
 
 Etat au
 er
-1 janvier 2011
+1 avril 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -355,7 +355,10 @@ restitution
 
 Art. 2012) Les dispositions du CPC relatives aux délais et à la restitution sont
 applicables par analogie.
+2
 
+Sont considérés comme fériés dans le canton les jours où les bureaux de
+l'administration cantonale sont fermés à raison d'au moins une demi-journée.
 F. Droit d'être
 entendu
 
@@ -409,23 +412,24 @@ c) l'intérêt d'une enquête officielle en cours l'exige.
 
 Le refus d'autoriser la consultation des pièces ne peut s'étendre qu'à celles
 qu'il y a lieu de garder secrètes. Il doit être motivé.
-3
-
-La consultation par les parties de leurs propres mémoires, des documents
-qu'elles ont produits comme moyen de preuves, des décisions qui leur auraient
-
 11)
 12)
 
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 er
-Teneur selon L du 2 octobre 2000 (FO 2000 N° 77) avec effet au 1 février 2001 et L du 27
+Teneur selon L du 2 octobre 2000 (FO 2000 N° 77) avec effet au 1 février 2001, L du 27
 er
-janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011 et L du 20 janvier 2015 (FO 2015
+er
+N° 5) avec effet au 1 avril 2015
 
 5
 
 152.130
+3
+
+La consultation par les parties de leurs propres mémoires, des documents
+qu'elles ont produits comme moyen de preuves, des décisions qui leur auraient
 été notifiées et des procès-verbaux relatifs aux déclarations qu'elles ont faites
 ne peut pas leur être refusée.
 III. Prise en
@@ -484,10 +488,6 @@ f) les mesures provisionnelles;
 g) l'effet suspensif du recours;
 h) le droit d'assistance en matière administrative.
 III. Exception
-
-Art. 2816) 1Les décisions du Conseil d'Etat ne peuvent faire l'objet d'un
-recours auprès d'une instance cantonale que dans les cas prévus par la loi.
-
 13)
 
 RS 281.1
@@ -504,6 +504,8 @@ effet au 1 janvier 2011
 6
 
 152.130
+Art. 2816) 1Les décisions du Conseil d'Etat ne peuvent faire l'objet d'un
+recours auprès d'une instance cantonale que dans les cas prévus par la loi.
 2
 
 Abrogé
@@ -570,18 +572,6 @@ c) l'inégalité de traitement;
 d) l'inopportunité si une loi spéciale le prévoit;
 e) le refus de statuer ou le retard important pris par une autorité.
 
-E. Délais
-
-Art. 3422)
-
-1
-
-Le délai de recours est de trente jours.
-
-2
-
-Sont réservés les délais différents du droit fédéral et du droit concordataire.
-
 16)
 
 er
@@ -607,12 +597,22 @@ er
 Abrogé par L du 25 mai 2004 (FO 2004 N° 42) avec effet au 1 septembre 2004
 21)
 Abrogé par L du 5 novembre 2008 (FO 2008 N° 52)
-22)
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
 
 7
 
 152.130
+E. Délais
+
+Art. 3422)
+
+1
+
+Le délai de recours est de trente jours.
+
+2
+
+Sont réservés les délais différents du droit fédéral et du droit concordataire.
+
 3
 
 Le délai de recours contre une décision incidente est de dix jours.
@@ -687,23 +687,25 @@ Le recours a un effet suspensif.
 Il en est toutefois dépourvu:
 
 a) si la décision attaquée le prévoit en raison d'un intérêt public important;
+22)
+
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°
+er
+5) avec effet au 1 janvier 2011
+24)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+23)
+
+8
+
+152.130
 b) si l'autorité de recours le décide, d'office ou sur requête, en raison de
 l'intérêt public.
 3
 
 La décision supprimant ou retirant l'effet suspensif doit être motivée.
 
-23)
-
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°
-er
-5) avec effet au 1 janvier 2011
-24)
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
-
-8
-
-152.130
 4
 
 L'effet suspensif ne peut pas être retiré aux recours dirigés contre une
@@ -770,20 +772,17 @@ Un nouveau délai de recours commence à courir dès l'interprétation.
 L'autorité de recours peut rectifier en tout temps les erreurs de rédaction,
 fautes de calculs ou autres inadvertances qui n'ont pas d'influence sur le
 dispositif ni sur le contenu essentiel des considérants.
-Art. 4627)
 
 25)
+26)
 
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
-27)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-26)
 
 9
 
 152.130
+Art. 4627)
 L. Frais et dépens
 I. Frais
 
@@ -847,11 +846,12 @@ la profession d'avocat ou d'avocate (LAv), du 19 juin 200234).
 
 Les dispositions du CPC concernant l'obligation de se faire représenter sont
 applicables par analogie.
-
-28)
+27)
 
 er
 
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+er
 Teneur selon L du 2 février 1999 (RSN 161.3) avec effet au 1 janvier 2000, L du 2
 er
 décembre 2003 (FO 2003 N° 95) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1
@@ -875,6 +875,7 @@ er
 Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 34)
 RSN 165.10
+28)
 
 10
 
@@ -945,9 +946,6 @@ Les autorités inférieures sont liées par les considérants et le dispositif d
 jugement.
 G. Révision
 
-Art. 5740) 1La cour concernée du Tribunal cantonal procède, d'office ou à la
-demande d'une partie, à la révision de sa décision lorsqu'un crime ou un délit
-l'a influencé.
 35)
 
 er
@@ -972,6 +970,9 @@ er
 11
 
 152.130
+Art. 5740) 1La cour concernée du Tribunal cantonal procède, d'office ou à la
+demande d'une partie, à la révision de sa décision lorsqu'un crime ou un délit
+l'a influencé.
 2
 
 Elle procède en outre à la révision, à la demande d'une partie, lorsque celleci:
