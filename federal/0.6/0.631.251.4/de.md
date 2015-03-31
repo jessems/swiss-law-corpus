@@ -4,8 +4,8 @@ sr: "0.631.251.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/719_749_752"
 title: "Zollabkommen vom 4. Juni 1954 über die vorübergehende Einfuhr privater Strassenfahrzeuge (mit Schlussakte)"
 lang: "de"
-version: "2008-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/719_749_752/20080905/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-719_749_752-20080905-de-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/719_749_752/20150401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-719_749_752-20150401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,11 +21,10 @@ Von der Bundesversammlung genehmigt am 6. März 19562
 Schweizerische Ratifikationsurkunde hinterlegt am 23. Mai 1956
 In Kraft getreten für die Schweiz am 15. Dezember 1957
 
-(Stand am 5. September 2008)
+(Stand am 1. April 2015)
 
 Die Vertragsparteien3
-vom Wunsche geleitet, die Entwicklung des internationalen Reiseverkehrs zu
-erleichtern und
+vom Wunsche geleitet, die Entwicklung des internationalen Reiseverkehrs zu erleichtern und
 unter Berücksichtigung der Ziele des Abkommens über den Strassenverkehr, das
 von der Konferenz der Vereinten Nationen über Strassen- und Autotransportfragen,
 die vorn 23. August bis 19. September 1949 in Genf tagte, angenommen worden ist
@@ -44,8 +43,7 @@ die Gebühren und Belastungen, die der Höhe nach auf die ungefähren Kosten der
 b.
 
 «Fahrzeuge», soweit sich aus dem nachfolgenden Text nichts anderes ergibt,
-alle Strassenmotorfahrzeuge (einschliesslich Fahrräder mit Motor) und
-Anhänger (mit dem Fahrzeug oder getrennt von diesem eingeführt), mit
+alle Strassenmotorfahrzeuge (einschliesslich Fahrräder mit Motor) und Anhänger (mit dem Fahrzeug oder getrennt von diesem eingeführt), mit ihren
 
 AS 1958 719; BBl 1955 II 689
 1
@@ -66,8 +64,8 @@ in Kraft getretenen Änd. (AS 1993 1159).
 
 Zollordnung im allgemeinen
 
-ihren Ersatzteilen, ihrem normalen Zubehör und ihrer normalen Ausrüstung,
-die mit dem Fahrzeug eingeführt werden;
+Ersatzteilen, ihrem normalen Zubehör und ihrer normalen Ausrüstung, die
+mit dem Fahrzeug eingeführt werden;
 c.
 
 «Eigener Gebrauch» die Benützung zu andern Zwecken als zur Beförderung
@@ -77,8 +75,7 @@ von Waren gegen oder ohne Entgelt;
 
 d.
 
-«Ausweis für die vorübergehende Einfuhr» das Zollpapier, aus dem ersichtlich ist, dass die Eingangsabgaben5 durch Bürgschaft oder Barhinterlage
-sichergestellt sind;
+«Ausweis für die vorübergehende Einfuhr» das Zollpapier, aus dem ersichtlich ist, dass die Eingangsabgaben5 durch Bürgschaft oder Barhinterlage sichergestellt sind;
 
 e.6 «Personen» natürliche und juristische Personen;
 f.7
@@ -92,8 +89,7 @@ Einfuhr auszugeben und dafür zu haften;
 i.10 «Vertragspartei» einen Staat oder eine regionale Organisation zur wirtschaftlichen Integration, die Vertragsparteien dieses Abkommens sind;
 j.11 «regionale Organisation zur wirtschaftlichen Integration» eine Organisation,
 die von den in Artikel 33 Absatz 1 dieses Abkommens genannten Staaten
-gegründet worden ist und sich aus diesen Staaten zusammensetzt und die
-befugt ist, ihre eigenen für ihre Mitgliedstaaten verbindlichen Rechtsvorschriften in Bezug auf die in diesem Abkommen geregelten Angelegenheiten
+gegründet worden ist und sich aus diesen Staaten zusammensetzt und die befugt ist, ihre eigenen für ihre Mitgliedstaaten verbindlichen Rechtsvorschriften in Bezug auf die in diesem Abkommen geregelten Angelegenheiten
 zu erlassen und nach ihrer eigenen Verfahrensordnung über den Beitritt zu
 diesem Abkommen zu entscheiden.
 
@@ -122,7 +118,7 @@ in Kraft getretene Änd. (AS 1993 1159).
 Eingefügt durch die vom BR am 20. Jan. 1993 genehmigte und am 30. Okt. 1992
 in Kraft getretene Änd. (AS 1993 1159).
 
-Vorübergehende Einfuhr privater Strassenfahrzeuge
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
 
 0.631.251.4
 
@@ -130,12 +126,12 @@ Kapitel II
 Einfuhr ohne Entrichtung der Eingangsabgaben
 und frei von Einfuhrverboten und -beschränkungen
 Art. 2
-1. Unter dem Vorbehalt der Wiederausfuhr und unter den andern in diesem
-Abkommen vorgesehenen Bedingungen wird jede Vertragspartei diejenigen Fahrzeuge ohne Entrichtung der Eingangsabgaben und ohne Anwendung von Einfuhrverboten und -beschränkungen vorübergehend zur Einfuhr zulassen, deren Eigentümer ihren gewöhnlichen Wohnort ausserhalb seines Gebietes haben; Voraussetzung
-ist, dass die Fahrzeuge von den Eigentümern selbst oder von andern Personen, die
-ihren gewöhnlichen Wohnort ausserhalb seines Gebietes haben, anlässlich eines
-vorübergehenden Aufenthaltes zu ihrem eigenen Gebrauch eingeführt und benützt
-werden.
+1. Unter dem Vorbehalt der Wiederausfuhr und unter den andern in diesem Abkommen vorgesehenen Bedingungen wird jede Vertragspartei diejenigen Fahrzeuge
+ohne Entrichtung der Eingangsabgaben und ohne Anwendung von Einfuhrverboten
+und -beschränkungen vorübergehend zur Einfuhr zulassen, deren Eigentümer ihren
+gewöhnlichen Wohnort ausserhalb seines Gebietes haben; Voraussetzung ist, dass
+die Fahrzeuge von den Eigentümern selbst oder von andern Personen, die ihren
+gewöhnlichen Wohnort ausserhalb seines Gebietes haben, anlässlich eines vorübergehenden Aufenthaltes zu ihrem eigenen Gebrauch eingeführt und benützt werden.
 2.12 Unter den in diesem Abkommen vorgesehenen Bedingungen können die Vertragsparteien bestimmen, dass für diese Fahrzeuge ein Zollpapier für die vorübergehende Einfuhr vorliegen muss, durch das die Entrichtung der Eingangsabgaben
 oder eines entsprechenden Betrages gesichert wird, wobei die besonderen Bestimmungen des Artikels 27 Absatz 4 zu beachten sind, falls die unter Verwendung
 dieses Zollpapiers eingeführten Fahrzeuge nicht fristgerecht wieder ausgeführt
@@ -152,7 +148,9 @@ für diese Teile die Abfertigung mit Ausweis für die vorübergehende Einfuhr vo
 2. Für die ersetzten, nicht wieder ausgeführten Teile sind die Eingangsabgaben zu
 entrichten, wenn sie nicht nach den Vorschriften des betreffenden Landes unentgeltlich dem Staat überlassen oder unter amtlicher Aufsicht auf Kosten der Beteiligten
 vernichtet werden.
-
+Art. 5
+Vordrucke für Ausweise für die vorübergehende Einfuhr und für die internationalen
+Zulassungspapiere werden frei von Eingangsabgaben und frei von Einfuhrverboten
 12
 
 Fassung gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
@@ -164,9 +162,6 @@ in Kraft getretenen Änd. (AS 1993 1159).
 
 Zollordnung im allgemeinen
 
-Art. 5
-Vordrucke für Ausweise für die vorübergehende Einfuhr und für die internationalen
-Zulassungspapiere werden frei von Eingangsabgaben und frei von Einfuhrverboten
 und -beschränkungen zugelassen, wenn sie zur Abgabe an im Einfuhrland wohnende
 Personen bestimmt sind, die andere Länder aufsuchen wollen, und wenn sie den
 ermächtigten Touristenverbänden von den mit ihnen in Verbindung stehenden
@@ -195,6 +190,9 @@ Zollpapiere entsprechend ihren Gesetzen und Vorschriften verwenden.
 4. Die Gültigkeitsdauer der Ausweise für die vorübergehende Einfuhr, die nicht
 nach Artikel 6 von den ermächtigten Verbänden abgegeben werden, kann von jeder
 Vertragspartei nach seinen Gesetzen und Vorschriften festgesetzt werden.
+5. Jede Vertragspartei wird den andern Vertragsparteien auf Wunsch Muster der
+Ausweise für die vorübergehende Einfuhr übersenden, die für sein Gebiet gültig sind
+und die nicht in den Anlagen dieses Abkommens enthalten sind.
 
 13
 
@@ -203,13 +201,9 @@ Vertragspartei nach seinen Gesetzen und Vorschriften festgesetzt werden.
 Fassung gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
 in Kraft getretenen Änd. (AS 1993 1159).
 
-Vorübergehende Einfuhr privater Strassenfahrzeuge
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
 
 0.631.251.4
-
-5. Jede Vertragspartei wird den andern Vertragsparteien auf Wunsch Muster der
-Ausweise für die vorübergehende Einfuhr übersenden, die für sein Gebiet gültig sind
-und die nicht in den Anlagen dieses Abkommens enthalten sind.
 
 Kapitel IV
 Angaben in den Ausweisen für die vorübergehende Einfuhr
@@ -237,18 +231,17 @@ Einfuhr dürfen nur mit Zustimmung des ausstellenden oder des haftenden Verbande
 geändert werden. Nach Abfertigung durch die Zollbehörden des Einfuhrlandes
 dürfen Änderungen in den Ausweisen nur noch mit Zustimmung dieser Behörden
 vorgenommen werden.
-
-5
+Art. 11
+1. Mit Ausweis für die vorübergehende Einfuhr abgefertigte Fahrzeuge dürfen auch
+von dritten Personen zu ihrem eigenen Gebrauch benützt werden, wenn diese von
+den Inhabern der Ausweise gehörig dazu ermächtigt worden sind, ihren gewöhnlichen Wohnort ausserhalb des Einfuhrlandes haben und auch die andern in diesem
+Abkommen festgelegten Bedingungen erfüllen. Die Zollbehörden der Vertragspar5
 
 0.631.251.4
 
 Zollordnung im allgemeinen
 
-Art. 11
-1. Mit Ausweis für die vorübergehende Einfuhr abgefertigte Fahrzeuge dürfen auch
-von dritten Personen zu ihrem eigenen Gebrauch benützt werden, wenn diese von
-den Inhabern der Ausweise gehörig dazu ermächtigt worden sind, ihren gewöhnlichen Wohnort ausserhalb des Einfuhrlandes haben und auch die andern in diesem
-Abkommen festgelegten Bedingungen erfüllen. Die Zollbehörden der Vertragsparteien haben das Recht, den Nachweis darüber zu verlangen, dass diese Personen von
+teien haben das Recht, den Nachweis darüber zu verlangen, dass diese Personen von
 den Inhabern der Ausweise gehörig ermächtigt worden sind und die vorerwähnten
 Bedingungen erfüllen. Erscheint dieser Nachweis nicht ausreichend, so können die
 Zollbehörden die Benützung der Fahrzeuge unter Verwendung dieser Ausweise in
@@ -273,21 +266,29 @@ auf dem Ausweis für die vorübergehende Einfuhr ordnungsgemäss angebracht
 haben.
 Art. 13
 1. Ungeachtet der in Artikel 12 festgelegten Verpflichtung zur Wiederausfuhr ist im
-Falle eines gehörig nachgewiesenen Unfalles die Wiederausfuhr eines schwer
-beschädigten Fahrzeuges nicht erforderlich, wenn je nach Verlangen der Zollbehörden
+Falle eines gehörig nachgewiesenen Unfalles die Wiederausfuhr eines schwer beschädigten Fahrzeuges nicht erforderlich, wenn je nach Verlangen der Zollbehörden
+
+14
 
 6
 
-Vorübergehende Einfuhr privater Strassenfahrzeuge
-
 a.
-
-0.631.251.4
 
 die auf die Fahrzeuge entfallenden Eingangsabgaben entrichtet werden oder
 
-b.14 die Fahrzeuge unentgeltlich dem Staat, in den sie vorübergehend eingeführt
-worden sind, überlassen werden; in diesem Fall wird dem Inhaber der Zollpapiere für die vorübergehende Einfuhr Befreiung von den Eingangsabgaben
+b.14
+
+die Fahrzeuge unentgeltlich dem Staat, in den sie vorübergehend eingeführt
+worden sind, überlassen werden; in diesem Fall wird dem Inhaber der Zoll-
+
+Fassung gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
+in Kraft getretenen Änd. (AS 1993 1159).
+
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
+
+0.631.251.4
+
+papiere für die vorübergehende Einfuhr Befreiung von den Eingangsabgaben
 gewährt, oder
 c.15 die Fahrzeuge unter amtlicher Aufsicht auf Kosten der Beteiligten vernichtet
 werden und die auf die geborgenen Teile und sonstigen Materialien entfallenden Eingangsabgaben entrichtet werden.
@@ -312,12 +313,11 @@ Bei Verwendung von Ausweisen für die vorübergehende Einfuhr, die keine bei
 jedem Grenzübertritt abtrennbaren Abschnitte aufweisen, haben die Bestätigungen
 der Zollbeamten zwischen dem ersten Eingang und dem endgültigen Ausgang nur
 provisorischen Charakter. Nichtsdestoweniger wird, wenn die letzte Bestätigung
+eine provisorische Ausgangsbestätigung ist, diese als Nachweis der Wiederausfuhr
+des Fahrzeuges oder der vorübergehend eingeführten Ersatzteile zugelassen.
 
-14
 15
 
-Fassung gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
-in Kraft getretenen Änd. (AS 1993 1159).
 Fassung gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
 in Kraft getretenen And. (AS 1993 1159).
 
@@ -327,8 +327,6 @@ in Kraft getretenen And. (AS 1993 1159).
 
 Zollordnung im allgemeinen
 
-eine provisorische Ausgangsbestätigung ist, diese als Nachweis der Wiederausfuhr
-des Fahrzeuges oder der vorübergehend eingeführten Ersatzteile zugelassen.
 Art. 17
 Bei Verwendung von Ausweisen für die vorübergehende Einfuhr, die für jeden
 Grenzübertritt einen abtrennbaren Abschnitt ausweisen, stellt vorbehältlich der
@@ -365,7 +363,7 @@ in Kraft getretenen Änd. (AS 1993 1159).
 Verweis gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
 in Kraft getretenen Änd. (AS 1993 1159).
 
-Vorübergehende Einfuhr privater Strassenfahrzeuge
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
 
 0.631.251.4
 
@@ -393,8 +391,8 @@ Art. 24
 1. Sind Ausweise für die vorübergehende Einfuhr nicht ordnungsgemäss erledigt
 worden, so werden die Zollbehörden des Einfuhrlandes (vor oder nach Ablauf der
 Gültigkeitsdauer der Ausweise) als Nachweis der Wiederausfuhr des Fahrzeuges
-oder der Ersatzteile die Vorlage einer Bescheinigung nach dem Muster in der
-Anlage 419 zu diesem Abkommen anerkennen, die von einer amtlichen Stelle (Konsul, Zollstelle, Polizei, Bürgermeister, Gerichtsbeamter u. dgl.) ausgestellt und in der
+oder der Ersatzteile die Vorlage einer Bescheinigung nach dem Muster in der Anlage 419 zu diesem Abkommen anerkennen, die von einer amtlichen Stelle (Konsul,
+Zollstelle, Polizei, Bürgermeister, Gerichtsbeamter u. dgl.) ausgestellt und in der
 bescheinigt ist, dass das betreffende Fahrzeug oder die betreffenden Ersatzteile
 dieser Stelle vorgeführt worden sind und sich ausserhalb des Einfuhrlandes befinden. Stattdessen werden sie auch einen anderen gültigen schriftlichen Nachweis,
 dass sich das Fahrzeug oder die Ersatzteile ausserhalb des Einfuhrlandes befinden,
@@ -414,14 +412,10 @@ in Kraft getretenen Änd. (AS 1993 1159).
 
 Zollordnung im allgemeinen
 
-schriftlichen Nachweis vorzulegen. Bei Carnets werden die Zollbehörden die
-Bescheinigungen, die von den Zollbehörden der später besuchten Länder abgegeben
-worden sind, als Nachweis der Wiederausfuhr der Fahrzeuge oder Ersatzteile
-annehmen.20
-2. Sind Ausweise für die vorübergehende Einfuhr, die nicht ordnungsgemäss erledigt worden sind, sich aber auf wiederausgeführte Fahrzeuge oder Ersatzteile
-beziehen, vernichtet, verloren oder gestohlen worden, so werden die Zollbehörden
-des Einfuhrlandes als Nachweis der Wiederausfuhr eine Bescheinigung nach dem
-Muster in der Anlage 421 zu diesem Abkommen anerkennen, die von einer amtlichen
+schriftlichen Nachweis vorzulegen. Bei Carnets werden die Zollbehörden die Bescheinigungen, die von den Zollbehörden der später besuchten Länder abgegeben
+worden sind, als Nachweis der Wiederausfuhr der Fahrzeuge oder Ersatzteile annehmen.20
+2. Sind Ausweise für die vorübergehende Einfuhr, die nicht ordnungsgemäss erledigt worden sind, sich aber auf wiederausgeführte Fahrzeuge oder Ersatzteile beziehen, vernichtet, verloren oder gestohlen worden, so werden die Zollbehörden des
+Einfuhrlandes als Nachweis der Wiederausfuhr eine Bescheinigung nach dem Muster in der Anlage 421 zu diesem Abkommen anerkennen, die von einer amtlichen
 Stelle (Konsul, Zollstelle, Polizei, Bürgermeister, Gerichtsbeamter u. dgl.) ausgestellt und in der bescheinigt ist, dass das betreffende Fahrzeug oder die betreffenden
 Ersatzteile dieser Stelle vorgeführt worden sind und dass sie sich nach Ablauf der
 Gültigkeitsdauer des Ausweises ausserhalb des Einfuhrlandes befinden. Stattdessen
@@ -460,7 +454,7 @@ und am 30. Okt. 1992 in Kraft getretenen Änd. (AS 1993 1159).
 Dritter Satz eingefügt durch die vom BR am 20. Jan. 1993 genehmigte und am
 30. Okt. 1992 in Kraft getretene Änd. (AS 1993 1159).
 
-Vorübergehende Einfuhr privater Strassenfahrzeuge
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
 
 0.631.251.4
 
@@ -551,7 +545,7 @@ zu erlassen, die in den zu dieser Union gehörenden Staaten wohnen.
 
 12
 
-Vorübergehende Einfuhr privater Strassenfahrzeuge
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
 
 0.631.251.4
 
@@ -581,8 +575,7 @@ und jeder andere Staat, der vom Wirtschafts- und Sozialrat der Vereinten Natione
 dazu eingeladen worden ist, diesem Abkommen beitreten. Der Beitritt ist auch im
 Namen jedes Treuhandgebietes, dessen Verwaltungsbehörde die Vereinten Nationen
 sind, möglich.
-1bis.29 Jede regionale Organisation zur wirtschaftlichen Integration kann nach
-Absatz 1 Vertragspartei dieses Abkommens werden. Die diesem Abkommen beigetretene Organisation unterrichtet den Generalsekretär der Vereinten Nationen über
+1bis.29 Jede regionale Organisation zur wirtschaftlichen Integration kann nach Absatz 1 Vertragspartei dieses Abkommens werden. Die diesem Abkommen beigetretene Organisation unterrichtet den Generalsekretär der Vereinten Nationen über
 ihre Zuständigkeit sowie über jede spätere Änderung dieser Zuständigkeit in Bezug
 auf die in diesem Abkommen geregelten Angelegenheiten. Die Organisation und
 ihre Mitgliedstaaten können, unbeschadet der sich aus diesem Abkommen ergebenden Pflichten, über ihre jeweiligen Aufgaben bei der Wahrnehmung der sich aus
@@ -637,14 +630,12 @@ das Abkommen auch für dieses Gebiet allein nach den Bestimmungen des Artikels
 Ausdruck eingefügt durch die vom BR am 20. Jan. 1993 genehmigte und am
 30. Okt. 1992 in Kraft getretene Änd. (AS 1993 1159).
 
-Vorübergehende Einfuhr privater Strassenfahrzeuge
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
 
 0.631.251.4
 
 Art. 39
-1. Vor der Unterzeichnung der Schlussakte gemachte Vorbehalte zu diesem
-Abkommen sind zulässig, wenn sie von der Mehrheit der Konferenzmitglieder
-angenommen und in der Schlussakte festgehalten worden sind.
+1. Vor der Unterzeichnung der Schlussakte gemachte Vorbehalte zu diesem Abkommen sind zulässig, wenn sie von der Mehrheit der Konferenzmitglieder angenommen und in der Schlussakte festgehalten worden sind.
 2. Nach Unterzeichnung der Schlussakte gemachte Vorbehalte sind nicht mehr
 zulässig, wenn ein Drittel der Signatarstaaten oder der Vertragsparteien unter den
 nachstehenden Bedingungen Einwendungen dagegen erhebt.
@@ -663,11 +654,9 @@ nicht ratifiziert hat, wird unwirksam, wenn der einwendende Staat das Abkommen
 innerhalb von neun Monaten vom Tage der Erhebung der Einwendung an nicht
 ratifiziert. Wenn eine Einwendung unwirksam wird und somit der Vorbehalt nach
 der vorstehenden Ziffer als angenommen gilt, so wird der Generalsekretär die in
-dieser Ziffer erwähnten Vertragsparteien davon unterrichten. Ungeachtet der
-Bestimmungen der vorstehenden Ziffer wird jedoch der Text eines Vorbehaltes
-einem Signatarstaat nicht mitgeteilt, wenn dieser Staat das Abkommen innerhalb
-von drei Jahren nach dem Tage der durch ihn vorgenommenen Unterzeichnung nicht
-ratifiziert hat.
+dieser Ziffer erwähnten Vertragsparteien davon unterrichten. Ungeachtet der Bestimmungen der vorstehenden Ziffer wird jedoch der Text eines Vorbehaltes einem
+Signatarstaat nicht mitgeteilt, wenn dieser Staat das Abkommen innerhalb von drei
+Jahren nach dem Tage der durch ihn vorgenommenen Unterzeichnung nicht ratifiziert hat.
 5. Die Vertragspartei, die einen Vorbehalt gemacht hat, kann ihn innerhalb von
 zwölf Monaten von dem Tage an zurückziehen, an dem der Generalsekretär nach
 Ziffer 3 mitgeteilt hat, dass der Vorbehalt nach dem in genannter Ziffer vorgesehenen Verfahren zurückgewiesen worden ist; in diesem Falle wird die Ratifikationsoder Beitrittsurkunde oder die Mitteilung nach Artikel 38 gegenüber einer solchen
@@ -728,7 +717,7 @@ Vereinten Nationen zu übermitteln, der ihn an alle Vertragsparteien weiterleite
 wird.
 16
 
-Vorübergehende Einfuhr privater Strassenfahrzeuge
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
 
 0.631.251.4
 
@@ -808,7 +797,7 @@ er die beglaubigten Abschriften den Staaten nach Artikel 44 dieses Abkommens
 
 18
 
-Vorübergehende Einfuhr privater Strassenfahrzeuge
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
 
 0.631.251.4
 
@@ -850,28 +839,26 @@ e.
 i)
 ii)
 
-f.
-
 zur Teilnahme an der Konferenz alle Mitgliedstaaten der Vereinten
 Nationen oder einer ihrer Spezialorganisationen einzuladen;
 die Regierungen der eingeladenen Staaten zu ersuchen, ihren Delegierten Vollmacht zu erteilen, die an der Konferenz allenfalls abgeschlossenen Abkommen mit dem Vorbehalt der Ratifikation zu unterzeichnen;
 
-nach seinem Ermessen die auf diesem Sachgebiet tätigen Spezialorganisationen, zwischenstaatlichen Regierungsorganisationen und internationalen
-Organisationen einzuladen, Beobachter zu dieser Konferenz zu entsenden;
+f.
 
+nach seinem Ermessen die auf diesem Sachgebiet tätigen Spezialorganisationen, zwischenstaatlichen Regierungsorganisationen und internationalen Organisationen einzuladen, Beobachter zu dieser Konferenz zu entsenden;
+
+g.
+
+Gebiete, die für ihre auswärtigen Angelegenheiten nicht voll verantwortlich
+sind, die sich aber auf den zur Zuständigkeit der Konferenz gehörenden
 19
 
 0.631.251.4
 
 Zollordnung im allgemeinen
 
-g.
-
-Gebiete, die für ihre auswärtigen Angelegenheiten nicht voll verantwortlich
-sind, die sich aber auf den zur Zuständigkeit der Konferenz gehörenden
 Sachgebieten selbst verwalten, zur Teilnahme an der Konferenz ohne
 Stimmrecht einzuladen;
-
 h.
 
 für die Konferenz einen geschäftsführenden Sekretär zu ernennen und der
@@ -891,9 +878,8 @@ Die Regierungen folgender Staaten haben zur Konferenz Beobachter entsandt:
 (Es folgt das Verzeichnis der Staaten)
 Die folgenden Organisationen waren an der Konferenz vertreten:
 (Es folgt das Verzeichnis der Organisationen)
-5. Nach den Artikeln 52, 54 und 55 der von der Konferenz angenommenen
-Geschäftsordnung haben die von den Staaten entsandten Beobachter und Vertreter
-der vorerwähnten Organisationen an den Arbeiten der Konferenz ohne Stimmrecht
+5. Nach den Artikeln 52, 54 und 55 der von der Konferenz angenommenen Geschäftsordnung haben die von den Staaten entsandten Beobachter und Vertreter der
+vorerwähnten Organisationen an den Arbeiten der Konferenz ohne Stimmrecht
 teilgenommen.
 6. Die Konferenz hat Herrn Philippe de Seynes (Frankreich) zum Vorsitzenden,
 Herrn A. S. Lall (Indien) zum ersten und Herrn Orencio Nodarse (Kuba) zum zweiten stellvertretenden Vorsitzenden gewählt.
@@ -905,14 +891,14 @@ Ferner wurde ein Rechtskomitee eingesetzt, das Herrn G. de Sydow (Schweden) zu
 seinem Vorsitzenden gewählt hat.
 8. Die Arbeitsgruppe I nahm als Besprechungsgrundlage die Bestimmungen des
 von der Wirtschaftskommission für Europa ausgearbeiteten Entwurfes eines internationalen Zollabkommens über den Reiseverkehr, soweit sie die Zollformalitäten
+für die vorübergehende Einfuhr privater Strassenmotorfahrzeuge betreffen; die
+Arbeitsgruppe II nahm als Besprechungsgrundlage den Entwurf des Abkommens
 20
 
-Vorübergehende Einfuhr privater Strassenfahrzeuge
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
 
 0.631.251.4
 
-für die vorübergehende Einfuhr privater Strassenmotorfahrzeuge betreffen; die
-Arbeitsgruppe II nahm als Besprechungsgrundlage den Entwurf des Abkommens
 über die den Reisenden zu gewährenden Befreiungen und Erleichterungen, der von
 der französischen Regierung, teilweise nach dem vorerwähnten Abkommensentwurf
 der Wirtschaftskommission für Europa, ausgearbeitet worden war.
@@ -923,24 +909,21 @@ Ein Abkommen über die Zollerleichterungen im Reiseverkehr36;
 ein Zusatzprotokoll zum Abkommen über die Zollerleichterungen im Reiseverkehr
 betreffend die Einfuhr von Werbeschriften und Werbematerial für den Fremdenverkehr37;
 ein Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge.
-11. Im Verlaufe ihrer Arbeiten hat die Konferenz die nachstehenden andern
-Beschlüsse, Empfehlungen und Erklärungen angenommen:
+11. Im Verlaufe ihrer Arbeiten hat die Konferenz die nachstehenden andern Beschlüsse, Empfehlungen und Erklärungen angenommen:
 
 36
 37
 
 I.
 
-Zum Abkommen über die Zollerleichterungen im Reiseverkehr, zum Zusatzprotokoll zum Abkommen über die Zollerleichterungen im Reiseverkehr
-betreffend die Einfuhr von Werbeschriften und Werbematerial für den Fremdenverkehr und zum Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge:
+Zum Abkommen über die Zollerleichterungen im Reiseverkehr, zum Zusatzprotokoll zum Abkommen über die Zollerleichterungen im Reiseverkehr betreffend die Einfuhr von Werbeschriften und Werbematerial für den Fremdenverkehr und zum Zollabkommen über die vorübergehende Einfuhr
+privater Strassenfahrzeuge:
 a. Die Bestimmungen dieser Abkommen legen Mindesterleichterungen
 fest, die geringer sind als die Erleichterungen, die viele Vertragsstaaten
 schon gewähren. Die Vertragsstaaten werden sich bemühen, die zurzeit
 gewährten Erleichterungen zu erweitern;
-b. die Vertragsstaaten behalten sich das Recht vor, dieselben Erleichterungen auch den in Nicht-Vertragsstaaten wohnenden Personen zu
-gewähren;
-c. es herrscht Einverständnis darüber, dass die Gewährung der Abgabenfreiheit die Erhebung geringer Beträge in Form von statistischen
-Gebühren nicht ausschliesst.
+b. die Vertragsstaaten behalten sich das Recht vor, dieselben Erleichterungen auch den in Nicht-Vertragsstaaten wohnenden Personen zu gewähren;
+c. es herrscht Einverständnis darüber, dass die Gewährung der Abgabenfreiheit die Erhebung geringer Beträge in Form von statistischen Gebühren nicht ausschliesst.
 
 II.
 
@@ -952,6 +935,8 @@ mit den in ihren Gebieten geltenden Bestimmungen und den den Reisenden zustehend
 b. die Vertragsstaaten werden sich bemühen, für die unter das Abkommen
 fallenden Waren und Gegenstände keine schriftliche Deklaration zu
 verlangen;
+c. i) Zulassung eines Vorbehaltes Ägyptens zum Abkommen über die
+Zollerleichterungen im Reiseverkehr, mit folgendem Inhalt:
 
 SR 0.631.250.21
 SR 0.631.250.211
@@ -961,12 +946,7 @@ SR 0.631.250.211
 Zollordnung im allgemeinen
 
 0.631.251.4
-c.
 
-i)
-
-Zulassung eines Vorbehaltes Ägyptens zum Abkommen über die
-Zollerleichterungen im Reiseverkehr, mit folgendem Inhalt:
 «Die ägyptische Delegation behält sich das Recht ihrer Regierung
 vor, von den im Abkommen über die Zollerleichterungen im Reiseverkehr vorgesehenen Erleichterungen Personen auszuschliessen, die während ihres Aufenthaltes in Ägypten als Reisende eine
 Beschäftigung gegen oder ohne Entgelt aufnehmen.»
@@ -976,12 +956,10 @@ mit folgendem Inhalt:
 «Die Regierung von Guatemala behält sich das Recht vor:
 1. Personen, die zu geschäftlichen Zwecken einreisen, nicht als
 Reisende im Sinne von Artikel 1 anzusehen;
-2. die Bestimmungen des Artikels 19 nicht auf Gebiete anzuwenden, deren Status umstritten ist und die de facto von
-einem andern Staat verwaltet werden.»
+2. die Bestimmungen des Artikels 19 nicht auf Gebiete anzuwenden, deren Status umstritten ist und die de facto von einem andern Staat verwaltet werden.»
 iii) Zulassung eines Vorbehaltes Haitis zum Abkommen über die Zollerleichterungen im Reiseverkehr, mit folgendem Inhalt:
 «Die Delegation von Haiti behält sich das Recht ihrer Regierung
-vor, von den im Abkommen über die Zollerleichterungen im Reiseverkehr vorgesehenen Erleichterungen Personen auszuschliessen, die während ihres Aufenthaltes in Haiti als Reisende eine
-Beschäftigung gegen Entgelt oder irgendeine andere gewinnbringende Tätigkeit aufnehmen.»
+vor, von den im Abkommen über die Zollerleichterungen im Reiseverkehr vorgesehenen Erleichterungen Personen auszuschliessen, die während ihres Aufenthaltes in Haiti als Reisende eine Beschäftigung gegen Entgelt oder irgendeine andere gewinnbringende Tätigkeit aufnehmen.»
 iv) Zulassung eines Vorbehaltes Libanons zum Abkommen über die
 Zollerleichterungen im Reiseverkehr, mit folgendem Inhalt:
 «Die Delegation Libanons behält sich das Recht vor, von den im
@@ -992,29 +970,30 @@ aufnehmen.»
 v) Zulassung eines Vorbehaltes Schwedens zu Artikel 3 des Abkommens über die Zollerleichterungen im Reiseverkehr, mit folgendem Inhalt:
 «Ungeachtet der Bestimmungen des Artikels 3 des Abkommens
 über die Zollerleichterungen im Reiseverkehr können die skandinavischen Länder besondere Bestimmungen für die in diesen Ländern wohnenden Personen erlassen.»
-
 III. Zum Zusatzprotokoll zum Abkommen über die Zollerleichterungen im Reiseverkehr betreffend die Einfuhr von Werbeschriften und Werbematerial für
 den Fremdenverkehr:
 a. Die Konferenz stellte fest, dass bereits zwei Vereinbarungen über ähnliche Gegenstände abgeschlossen worden sind, und zwar:
+Die Vereinbarung über die Einfuhr von Gegenständen erzieherischen,
+wissenschaftlichen und kulturellen Charakters38, die im Rahmen der
+38
 
 22
 
-Vorübergehende Einfuhr privater Strassenfahrzeuge
+SR 0.631.145.141
+
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
 
 b.
 
 0.631.251.4
 
-Die Vereinbarung über die Einfuhr von Gegenständen erzieherischen,
-wissenschaftlichen und kulturellen Charakters38, die im Rahmen der
 Organisation der Vereinten Nationen für Erziehung, Wissenschaft und
 Kultur angenommen wurde und am 21. Mai 1952 in Kraft getreten ist,
 sowie das Internationale Abkommen zur Erleichterung der Einfuhr von
 Warenmustern und von Werbematerial39, das im Rahmen der Vereinten
 Nationen abgeschlossen und in Genf am 7. November 1952 unterzeichnet worden ist.
-Zulassung eines Vorbehaltes des Vereinigten Königreichs von Grossbritannien und Nordirland zu Artikel 2 des Zusatzprotokolls zum
-Abkommen über die Zollerleichterungen im Reiseverkehr betreffend
-die Einfuhr von Werbeschriften und Werbematerial für den Fremdenverkehr, mit folgendem Inhalt:
+Zulassung eines Vorbehaltes des Vereinigten Königreichs von Grossbritannien und Nordirland zu Artikel 2 des Zusatzprotokolls zum Abkommen über die Zollerleichterungen im Reiseverkehr betreffend die
+Einfuhr von Werbeschriften und Werbematerial für den Fremdenverkehr, mit folgendem Inhalt:
 «Das Vereinigte Königreich ist durch Artikel 2 des Zusatzprotokolls
 nicht gebunden, soweit er sich auf nichtgerahmte Photographien und
 nichtgerahmte photographische Vergrösserungen bezieht; es verpflichtet sich jedoch, diese Gegenstände nach Artikel 3 des Protokolls ohne
@@ -1037,10 +1016,9 @@ ii) für den Transfer von Devisen, wenn Eingangsabgaben nach Artikel 27 dieses A
 iii) für den Transfer von Devisen zur Bezahlung von Vordrucken von
 Ausweisen für die vorübergehende Einfuhr oder der internationalen Zulassungspapiere, die den ermächtigten Verbänden von den
 mit ihnen in Verbindung stehenden Verbänden oder Vereinigungen zugesandt werden.
-38
+
 39
 
-SR 0.631.145.141
 SR 0.631.244.52
 
 23
@@ -1054,13 +1032,10 @@ d.
 
 24
 
-i)
-
 Zulassung eines Vorbehaltes Ceylons40 zu Artikel 2 des Zollabkommens über die vorübergehende Einfuhr privater Strassenfahrzeuge, mit folgendem Inhalt:
 «Ungeachtet der Bestimmungen des Artikels 2 dieses Abkommens
 behält sich die Regierung Ceylons das Recht vor, von den Vergünstigungen dieses Artikels Personen auszuschliessen, die ihren
-gewöhnlichen Wohnort ausserhalb Ceylons haben und die anlässlich eines vorübergehenden Aufenthaltes in diesem Land eine
-Beschäftigung gegen Entgelt oder irgendeine andere gewinnbringende Tätigkeit aufnehmen.»
+gewöhnlichen Wohnort ausserhalb Ceylons haben und die anlässlich eines vorübergehenden Aufenthaltes in diesem Land eine Beschäftigung gegen Entgelt oder irgendeine andere gewinnbringende Tätigkeit aufnehmen.»
 ii) Zulassung eines Vorbehaltes Guatemalas zu den Artikeln 1, 4 und
 38 des Zollabkommens über die vorübergehende Einfuhr privater
 Strassenfahrzeuge, mit folgendem Inhalt:
@@ -1070,8 +1045,7 @@ für natürliche Personen gelten und nicht auch für juristische
 Personen und Körperschaften, wie es in Kapitel I Artikel 1
 vorgesehen ist;
 2. vorzusehen, in ihrem Gebiet Artikel 4 nicht anzuwenden,
-3. die Bestimmungen des Artikels 38 nicht für Gebiete anzuwenden, deren Status umstritten ist und die de facto von
-einem andern Staat verwaltet werden.»
+3. die Bestimmungen des Artikels 38 nicht für Gebiete anzuwenden, deren Status umstritten ist und die de facto von einem andern Staat verwaltet werden.»
 iii) Zulassung eines Vorbehaltes Indiens zu einigen Bestimmungen
 des Zollabkommens über die vorübergehende Einfuhr privater
 Strassenfahrzeuge, mit folgendem Inhalt:
@@ -1085,18 +1059,17 @@ gewöhnlichen Wohnort ausserhalb Indiens haben und anlässlich
 eines vorübergehenden Aufenthaltes in Indien eine Beschäftigung
 gegen Entgelt oder irgendeine andere gewinnbringende Tätigkeit
 aufnehmen.»
-iv) Zulassung eines Vorbehaltes Mexikos zu Artikel 4 und andern
-Artikeln des Zollabkommens über die vorübergehende Einfuhr
-privater Strassenfahrzeuge, mit folgendem Inhalt:
+iv) Zulassung eines Vorbehaltes Mexikos zu Artikel 4 und andern Artikeln des Zollabkommens über die vorübergehende Einfuhr privater Strassenfahrzeuge, mit folgendem Inhalt:
 «Wie die Delegation Mexikos bereits bei der Besprechung dieser
 Frage in der Arbeitsgruppe I gehörig vorgebracht hat, behält sie
 sich ihre Stellungnahme zu Artikel 4 vor, der die vorübergehende
 Einfuhr von Ersatzteilen zur Instandsetzung von Motorfahrzeugen
 zulässt. Die Delegation kann diesem Artikel nicht zustimmen, weil
+i)
 
 Heute: Sri Lanka
 
-Vorübergehende Einfuhr privater Strassenfahrzeuge
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
 
 e.
 
@@ -1104,11 +1077,10 @@ e.
 
 das dort vorgesehene Verfahren der Gesetzgebung ihres Landes
 widerspricht und weil es im Allgemeinen nicht möglich ist, solche
-Ersatzteile so genau zu beschreiben, dass ihre Identität beim Ausgang festgestellt werden kann. Die Delegation Mexikos ist der
-Ansicht, dass das vorgesehene Verfahren die fiskalischen Interessen ihres Landes schädigen könnte, weil es auf diese Weise möglich wäre, neue Ersatzteile ohne Entrichtung des Zolles einzuführen und dafür alte Ersatzteile auszuführen, die von einem andern
-Fahrzeug als dem des Reisenden stammen. Es wurde daher als
-angebracht erachtet, in solchen Fällen die Entrichtung des auf den
-Ersatzteilen lastenden Zolles zu verlangen.
+Ersatzteile so genau zu beschreiben, dass ihre Identität beim Ausgang festgestellt werden kann. Die Delegation Mexikos ist der Ansicht, dass das vorgesehene Verfahren die fiskalischen Interessen
+ihres Landes schädigen könnte, weil es auf diese Weise möglich
+wäre, neue Ersatzteile ohne Entrichtung des Zolles einzuführen
+und dafür alte Ersatzteile auszuführen, die von einem andern Fahrzeug als dem des Reisenden stammen. Es wurde daher als angebracht erachtet, in solchen Fällen die Entrichtung des auf den Ersatzteilen lastenden Zolles zu verlangen.
 Derselbe Vorbehalt wird zu den andern Artikeln dieses Abkommens gemacht, die sich auf Ersatzteile zur Instandsetzung von
 Fahrzeugen beziehen.»
 Zulassung einer Empfehlung mit folgendem Inhalt:
@@ -1147,23 +1119,27 @@ er die beglaubigten Abschriften den Staaten nach Ziffer 13 übermittelt.
 
 26
 
-Vorübergehende Einfuhr privater Strassenfahrzeuge
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
 
 0.631.251.4
 Anlage 142
 
-Carnet de passages en douane
-Alle vorgedruckten Angaben im Carnet sind in englischer und französischer Sprache
-abzufassen.
+Carnet de passages en douane43
+Das in einem Gebiet verwendete Carnet de passage en douane kann in allen Amtssprachen der Vereinten Nationen abgefasst sein, wobei eine davon Englisch oder
+Französisch sein muss.
 Die Ausmasse sind 21 × 29,7 cm.
 Der ausstellende Verband hat auf jedem Blatt seinen Namen und anschliessend die
 Anfangsbuchstaben der internationalen Organisation zu vermerken, der er angehört.
 
 42
 
-Eingefügt. durch die vom BR am 20. Jan. 1993 genehmigte und am 30. Okt. 1992
-in Kraft getretene Änd. (AS 1993 1159). Die in der AS publizierte Abbildung des
-Formulars wird in der SR nicht wiedergegeben.
+43
+
+Eingefügt durch die vom BR am 20. Jan. 1993 genehmigte und am 30. Okt. 1992
+in Kraft getretene Änd. (AS 1993 1159). Bereinigt gemäss der von den Vertragsstaaten
+am 1. Jan. 2015 genehmigten und am 1. April 2015 in Kraft getretenen Änd.
+(AS 2015 831).
+Die in AS 1993 1159 publizierte Abbildung des Formulars wird in der SR nicht wiedergegeben.
 
 27
 
@@ -1171,40 +1147,142 @@ Formulars wird in der SR nicht wiedergegeben.
 
 Zollordnung im allgemeinen
 
-Anlage 243
+Anlage 244
 
 Triptyk
 Alle in Triptyk vorgedruckten Angaben sind in der Sprache des Einfuhrlandes
 abzufassen; sie können ausserdem auch in einer anderen Sprache gedruckt werden.
 Die Ausmasse sind 13 × 29,5 cm.
 
-43
+44
 
 28
 
 Eingefügt. durch die vom BR am 20. Jan. 1993 genehmigte und am 30. Okt. 1992
 in Kraft getretene Änd. (AS 1993 1159).
 
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
+
+0.631.251.4
+
+1 Volet d’entrée
+
+Visas de passage
+
+3 Volet à conserver par le titulaire
+
+Ce volet doit être détaché et conservé par le bureau
+de douane d’entrée.
+
+Signatures et timbres à date des bureaux de douane
+de passage
+
+Ce volet doit être conservé par le titulaire après avoir été
+timbré et signé par les autorités douanières au moment (1°) de
+la première entrée en ............... et (2°) de la réexportation définitive de ................. et doit être retourné à ................ (association qui à délivré le document au titulaire).
+
+Triptyque no
 pour (pays de validité) ............................................................
 
-29
-
-Moteur
-Sortie
-Sortie
-Sortie
 Sortie
 
-Entrée
-Entrée
-Entrée
+_______________________________________
+Valable jusqu’au ......................................................... inclus
+
+_______________________________________
+Garanti par ..............................................................................
+Délivré par ..............................................................................
+Titulaire ............................................................) (en
+Résidence normale ...........................................) lettres
+ou siège d’exploitation .....................................) majuscules)
+Pour une automobile à combustion interne,
+électrique, à vapeur; une remorque;
+Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
+
+)
+) Rayer
+) les mots
+) inutiles
+)
+
+Triptyque no
+
 Entrée
 
 Sortie
 
 Entrée
+
+Sortie
+
+________________________________________
+
+Entrée
+
+Sortie
+
+________________________________________
+
+Entrée
+
+Sortie
+
+Entrée
+
+Sortie
+
+Entrée
+
+Sortie
+
+pour (pays de validité) ............................................................
+Valable jusqu’au ......................................................... inclus
+
+Garanti par ..............................................................................
+Délivré par ..............................................................................
+Titulaire ............................................................) (en
+Résidence normale ...........................................) lettres
+ou siège d’exploitation .....................................) majuscules)
+
+Entrée
+
+Sortie
+
+Immatriculé en .......................... sous le no ............................
+
+Entrée
+
+Sortie
 
 Châssis
+
+Entrée
+
+Sortie
+
+Moteur
+
+Entrée
+
+Sortie
+
+Immatriculé en .......................... sous le no ............................
+
+Entrée
+
+Sortie
+
+Châssis
+
+Entrée
+
+Sortie
+
+Moteur
+
+Entrée
+
+Sortie
 
 Marque ..............................................................
 Numéro ..............................................................
@@ -1217,85 +1295,17 @@ Couleur ..............................................................
 Garniture intérieure ...........................................
 Nombre de places ou charge utile .....................
 
-Sortie
-
-Sortie
-
-Entrée
-Sortie
-
-Sortie
-
-Entrée
-
-Entrée
-
-Sortie
-
-Entrée
-
-)
-) Rayer
-) les mots
-) inutiles
-)
-
-Sortie
-
-Entrée
-
-Sortie
-
-Entrée
-Entrée
-
-Sortie
-
-Entrée
-
-Immatriculé en .......................... sous le no ............................
+29
 
 Pour une automobile à combustion interne,
 électrique, à vapeur; une remorque;
 Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
 
-Garanti par ..............................................................................
-Délivré par ..............................................................................
-Titulaire ........................................................... ) (en
-Résidence normale .......................................... ) lettres
-ou siège d’exploitation .................................... ) majuscules)
-
-_______________________________________
-
-Valable jusqu’au ......................................................... inclus
-
-_______________________________________
-
-Sortie
-
-Signatures et timbres à date des bureaux de douane
-de passage
-
-Ce volet doit être détaché et conservé par le bureau
-de douane d’entrée.
-
-Triptyque no
-
-Visas de passage
-
-1 Volet d’entrée
-
-Vorübergehende Einfuhr privater Strassenfahrzeuge
-
 )
 ) Rayer
 ) les mots
 ) inutiles
 )
-
-Moteur
-
-Châssis
 
 Marque ..............................................................
 Numéro ..............................................................
@@ -1304,53 +1314,7 @@ Numéro ..............................................................
 Nombre de cylindres .........................................
 Force en chevaux ..............................................
 
-Immatriculé en .......................... sous le no ............................
-
-Pour une automobile à combustion interne,
-électrique, à vapeur; une remorque;
-Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
-
-Garanti par ..............................................................................
-Délivré par ..............................................................................
-Titulaire ........................................................... ) (en
-Résidence normale .......................................... ) lettres
-ou siège d’exploitation .................................... ) majuscules)
-
-Valable jusqu’au ......................................................... inclus
-
-________________________________________
-
-________________________________________
-
-pour (pays de validité) ............................................................
-
-Triptyque no
-
-Ce volet doit être conservé par le titulaire après avoir été
-timbré et signé par les autorités douanières au moment (1°) de
-la première entrée en ............... et (2°) de la réexportation définitive de ................. et doit être retourné à ................ (association qui à délivré le document au titulaire).
-
-3 Volet à conserver par le titulaire
-
-0.631.251.4
-
-Signature de l’agent de la douane:
-
-30
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante des volets nos 1 et 2.
-
-Timbre
-du bureau
-de douane
-
-Date d’entrée ..........................................................................
-par le bureau de ......................................................................
-.................................................................................................
-Volet pris en charge sous le no ...............................................
-
-_______________________________________
+Zollordnung im allgemeinen
 
 Pneumatiques de rechange .....................................................
 Appareil de radio (indiquer la marque) ..................................
@@ -1360,37 +1324,20 @@ Divers .........................................................................
 Poids net du véhicule, en kg ...................................................
 Valeur du véhicule .................................................................
 
-Zollordnung im allgemeinen
+_______________________________________
 
-Signature de l’agent de la douane:
-
-Signature de l’agent de la douane:
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante du volet no 2.
+Date d’entrée ..........................................................................
+par le bureau de ......................................................................
+.................................................................................................
+Volet pris en charge sous le no ...............................................
 
 Timbre
 du bureau
 de douane
 
-Date de réexportation définitive ...............................................
-par le bureau de ........................................................................
+Signature de l’agent de la douane:
 
-Ne pas omettre de remplir de la même façon la partie
-correspondante des volets nos 1 et 2.
-__________________________________________________
-
-Timbre
-du bureau
-de douane
-
-Date d’entrée ............................................................................
-par le bureau de ........................................................................
-...................................................................................................
-Volet pris en charge sous le no .................................................
-
-________________________________________
-
+0.631.251.4
 Carrosserie Type ou forme .....................................................
 Couleur ................................................................
 Garniture intérieure .............................................
@@ -1403,22 +1350,90 @@ Divers .........................................................................
 Poids net du véhicule, en kg .....................................................
 Valeur du véhicule ...................................................................
 
+________________________________________
+
+Date d’entrée ............................................................................
+par le bureau de ........................................................................
+...................................................................................................
+Volet pris en charge sous le no .................................................
+Timbre
+du bureau
+de douane
+
+Signature de l’agent de la douane:
+
+Ne pas omettre de remplir de la même façon la partie
+correspondante des volets nos 1 et 2.
+___________________________________________________
+Date de réexportation définitive ...............................................
+par le bureau de ........................................................................
+Timbre
+du bureau
+de douane
+Ne pas omettre de remplir de la même façon la partie
+correspondante des volets nos 1 et 2.
+
+30
+
+Signature de l’agent de la douane:
+
+Ne pas omettre de remplir de la même façon la partie
+correspondante du volet no 2.
+
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
+
 0.631.251.4
 
-31
+Triptyque no
 
-Signature du titulaire ..............................................................
+2 Volet de sortie
 
+pour (pays de validité) ............................................................
+
+Ce volet doit être détaché et conservé par le bureau de
+douane de sortie pour être renvoyé au bureau de douane de
+première entrée.
+
+Ce véhicule est admis à l’importation, à charge pour le titulaire de le réexporter au plus tard à la date mentionnée cidessus et de se conformer aux lois et règlements de douane
+sur l’importation temporaire des véhicules à moteur dans le
+pays visité, sous la garantie de ..............................................
+(association garante), en vertu d’un engagement que cette
+association
+a
+pris
+envers
+........................................................... (autorités douanières).
+.................................................., le ................... 19 ...............
 Signature du Secrétaire
 de l’association garante ..........................................................
+Signature du titulaire ..............................................................
 
-.................................................., le ................... 19...............
+Triptyque no
+pour (pays de validité) ............................................................
+
+_______________________________________
+
+Valable jusqu’au ......................................................... inclus
+
+_______________________________________
+
+Garanti par ..............................................................................
+Délivré par ..............................................................................
+Titulaire ........................................................... ) (en
+Résidence normale ........................................... ) lettres
+ou siège d’exploitation ..................................... ) majuscules)
+Pour une automobile à combustion interne,
+électrique, à vapeur; une remorque;
+Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
 
 )
 ) Rayer
 ) les mots
 ) inutiles
 )
+
+Immatriculé en .......................... sous le no ............................
+Châssis
 
 Marque ...............................................................
 Numéro ..............................................................
@@ -1432,87 +1447,11 @@ Garniture intérieure ............................................
 Nombre de places ou charge utile .....................
 Moteur
 
-Châssis
-
-Immatriculé en .......................... sous le no ............................
-
-Pour une automobile à combustion interne,
-électrique, à vapeur; une remorque;
-Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
-
-Garanti par ..............................................................................
-Délivré par ..............................................................................
-Titulaire ........................................................... ) (en
-Résidence normale ........................................... ) lettres
-ou siège d’exploitation .................................... ) majuscules)
-
-_______________________________________
-
-Valable jusqu’au ......................................................... inclus
-
-_______________________________________
-
-pour (pays de validité) ............................................................
-
-Triptyque no
-
-Ce volet doit être détaché et conservé par le bureau de
-douane de sortie pour être renvoyé au bureau de douane de
-première entrée.
-
-pour (pays de validité) ............................................................
-
-Ce véhicule est admis à l’importation, à charge pour le titulaire de le réexporter au plus tard à la date mentionnée cidessus et de se conformer aux lois et règlements de douane
-sur l’importation temporaire des véhicules à moteur dans le
-pays visité, sous la garantie de ..............................................
-(association garante), en vertu d’un engagement que cette
-association
-a
-pris
-envers
-........................................................... (autorités douanières).
-
-2 Volet de sortie
-
-Triptyque no
-
-Vorübergehende Einfuhr privater Strassenfahrzeuge
-
-0.631.251.4
-
-32
+31
 
 Zollordnung im allgemeinen
 
-Signature de l’agent de la douane:
-
-Signature de l’agent de la douane:
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante du volet no 3.
-
-Timbre
-du bureau
-de douane
-
-Date de réexportation définitive .............................................
-par le bureau de .......................................................................
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante des volets nos 1 et 3.
-_________________________________________________
-
-Timbre
-du bureau
-de douane
-
-Date d’entrée ...........................................................................
-par le bureau de .......................................................................
-..................................................................................................
-Volet pris en charge sous le no ...............................................
-
-________________________________________
-
+0.631.251.4
 Pneumatiques de rechange ......................................................
 Appareil de radio (indiquer la marque) ..................................
 Divers ......................................................................................
@@ -1521,25 +1460,51 @@ Divers .........................................................................
 Poids net du véhicule, en kg ...................................................
 Valeur du véhicule ..................................................................
 
-0.631.251.4
+________________________________________
 
-Vorübergehende Einfuhr privater Strassenfahrzeuge
+Date d’entrée ...........................................................................
+par le bureau de .......................................................................
+..................................................................................................
+Volet pris en charge sous le no ...............................................
+Timbre
+du bureau
+de douane
+
+Signature de l’agent de la douane:
+
+Ne pas omettre de remplir de la même façon la partie
+correspondante des volets nos 1 et 3.
+__________________________________________________
+Date de réexportation définitive .............................................
+par le bureau de .......................................................................
+Timbre
+du bureau
+de douane
+
+Signature de l’agent de la douane:
+
+Ne pas omettre de remplir de la même façon la partie
+correspondante du volet no 3.
+
+32
+
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
 
 0.631.251.4
-Anlage 344
+Anlage 345
 
 Verlängerung der Gültigkeitsdauer von «Carnet de passages
 en douane»
 1 Der Stempelaufdruck für die Verlängerung der Gültigkeitsdauer hat dem Vordruck
 
 dieser Anlage zu entsprechen.
+
 Der Stempelaufdruck ist in englischer oder französischer Sprache zu halten. Der
 einzusetzende Wortlaut kann in einer anderen Sprache wiederholt werden.
 2 Die Person, die eine Verlängerung beantragt, und der haftende Verband, der diesen
-
 Antrag behandelt, haben folgende Verfahren zu beachten:
 
-44
+45
 
 a.
 
@@ -1587,8 +1552,7 @@ in Kraft getretene Änd. (AS 1993 1159).
 
 Zollordnung im allgemeinen
 
-eigenschaft einsetzt. Sodann versieht er den Stempelaufdruck mit seiner
-Unterschrift und dem Stempel des Zollamtes.
+eigenschaft einsetzt. Sodann versieht er den Stempelaufdruck mit seiner Unterschrift und dem Stempel des Zollamtes.
 g.
 
 Das Carnet wird sodann an den haftenden Verband zurückgesandt, der es an
@@ -1606,11 +1570,11 @@ das Carnet gültig ist, beantragt
 ............................................................
 (in Worten und Ziffern)
 
-bis ......................................................
-............................................................
+bis .......................................................
+.............................................................
 (in Worten und Ziffern)
 
-......................, den ................. 19......
+......................, den ................. 19 .....
 
 Stempel
 des haftenden
@@ -1630,21 +1594,22 @@ Unterschrift
 und Diensteigenschaft
 des Zollbeamten
 
-Vorübergehende Einfuhr privater Strassenfahrzeuge
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
 
 0.631.251.4
-Anlage 445
+Anlage 446
 
 Modèle de certificat pour la régularisation des titres
 d’importation temporaire non déchargés, détruits, perdus ou
-volés
+volés47
 (Certificat de présence)
 
-45
+46
+47
 
 Eingefügt durch die vom BR am 20. Jan. 1993 genehmigte und am 30. Okt. 1992
-in Kraft getretene Änd. (AS 1993 1159). Die in der AS publizierte Abbildung des
-Formulars wird in der SR nicht wiedergegeben.
+in Kraft getretene Änd. (AS 1993 1159).
+Die in AS 1993 1159 publizierte Abbildung des Formulars wird in der SR nicht wiedergegeben.
 
 35
 
@@ -1652,7 +1617,7 @@ Formulars wird in der SR nicht wiedergegeben.
 
 Zollordnung im allgemeinen
 
-Geltungsbereich des Abkommens am 5. September 200846
+Geltungsbereich des Abkommens am 5. September 200848
 Vertragsstaaten
 
 Ratifikation
@@ -1859,18 +1824,16 @@ Mali
 1957
 1974
 
-46
+48
 
 36
 
 Inkrafttreten
 
 Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+(www.eda.admin.ch/vertraege).
 
-0.631.251.4
-
-Vorübergehende Einfuhr privater Strassenfahrzeuge
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
 
 Vertragsstaaten
 
@@ -1921,7 +1884,6 @@ Tunesien*
 Türkei
 Uganda
 Ungarn*
-Vereinigte Arabische Emirate
 
 3. Juni
 25. September
@@ -1966,7 +1928,8 @@ Vereinigte Arabische Emirate
 26. April
 15. April
 4. Mai
-10. Januar
+
+0.631.251.4
 
 Inkrafttreten
 
@@ -2013,7 +1976,6 @@ Inkrafttreten
 1983 B
 1965 B
 1983 B
-2007 B
 
 21. September
 24. Dezember
@@ -2058,7 +2020,6 @@ Inkrafttreten
 25. Juli
 14. Juli
 2. August
-10. April
 
 1964
 1957
@@ -2103,7 +2064,7 @@ Inkrafttreten
 1983
 1965
 1983
-2007
+
 37
 
 0.631.251.4
@@ -2116,6 +2077,7 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Vereinigte Arabische Emirate
 Vereinigte Staaten
 Alaska
 Amerikanische Jungferninseln
@@ -2131,18 +2093,9 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+10. Januar
 25. Juli
 25. Juli
-
-1956
-1956 B
-
-15. Dezember
-15. Dezember
-
-1957
-1957
-
 25. Juli
 25. Juli
 25. Juli
@@ -2156,6 +2109,11 @@ Zypern
 15. Oktober
 16. Mai
 
+Inkrafttreten
+
+2007 B
+1956
+1956 B
 1956 B
 1955 B
 1956 B
@@ -2169,6 +2127,9 @@ Zypern
 1962 B
 1963 N
 
+10. April
+15. Dezember
+15. Dezember
 15. Dezember
 15. Dezember
 15. Dezember
@@ -2182,6 +2143,9 @@ Zypern
 13. Januar
 16. August
 
+2007
+1957
+1957
 1957
 1957
 1957
@@ -2195,27 +2159,22 @@ Zypern
 1963
 1960
 
-*
-a
-
-b
-
-Inkrafttreten
-
-Vorbehalte und Erklärungen siehe hiernach.
-Vom 9. Februar 1960 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
+* Vorbehalte und Erklärungen siehe hiernach.
+a Vom 9. Februar 1960 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen
-war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung
-betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs
-der Niederlande.
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
+China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen
+seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+b Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
+die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft
+nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der Niederlande.
 
 Vorbehalte und Erklärungen
 Algerien
 Algerien betrachtet sich durch Artikel 40 des Abkommens nicht als gebunden und
 erklärt, dass eine Meinungsverschiedenheit nur mit Zustimmung aller Parteien
 einem Schiedsverfahren unterworfen werden kann.
+
 El Salvador
 In Zusammenhang mit Artikel 4 behält sich EI Salvador seine Rechte bezüglich der
 vorübergehenden Einfuhr von Ersatzteilen für die Instandsetzung von Motorfahrzeugen vor, da solche Ersatzteile bei der Ausfuhr möglicherweise schwer zu identifizieren sind; es ist deshalb der Ansicht, dass in solchen Fällen die gesetzlich vorgeschriebenen Abgaben entrichtet werden sollten. Derselbe Vorbehalt wird im
@@ -2224,7 +2183,7 @@ Ersatzteile für Instandsetzungen beziehen.
 
 38
 
-Vorübergehende Einfuhr privater Strassenfahrzeuge
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
 
 0.631.251.4
 
@@ -2236,6 +2195,7 @@ Artikels Personen auszuschliessen, die ihren gewöhnlichen Wohnort ausserhalb
 Indiens haben und anlässlich eines vorübergehenden Aufenthaltes in Indien eine
 Beschäftigung gegen Entgelt oder irgendeine andere gewinnbringende Tätigkeit
 aufnehmen.
+
 Israel
 Art. 4 Absatz 1: Die Regierung von Israel ist nicht verpflichtet, die Einfuhr von
 Ersatzteilen zur Instandsetzung vorübergehend eingeführter Fahrzeuge ohne Entrichtung von Eingangsabgaben zuzulassen; ferner können die jeweils in Israel geltenden Einfuhrverbote und -beschränkungen auf die Einfuhr solcher Ersatzteile
@@ -2245,22 +2205,21 @@ Nachbarstaaten zur Zeit geschlossen sind und dass daher private Strassenfahrzeug
 nur über einen israelischen Hafen wiederausgeführt werden können, ist die Regierung von Israel nicht verpflichtet, eine der in Artikel 24 Absätze 1 und 2 genannten
 Urkunden als Nachweis für die Wiederausfuhr von Fahrzeugen oder ihrer Ersatzteile
 anzuerkennen.
+
 Kuba
 Kuba betrachtet sich bezüglich des in Artikel 40 Absätze 2 und 3 bezeichneten
 Schiedsspruchs als nicht gebunden. (Die Schweiz hat gegen diesen Vorbehalt Einspruch erhoben.)
+
 Mexiko
-Wie die Delegation Mexikos bereits bei der Besprechung dieser Frage in der
-Arbeitsgruppe I gehörig vorgebracht hat, behält sie sich ihre Stellungnahme zu
-Artikel 4 vor, der die vorübergehende Einfuhr von Ersatzteilen zu Instandsetzung
-von Motorfahrzeugen zulässt. Die Delegation kann diesem Artikel nicht zustimmen,
-weil das dort vorgesehene Verfahren der Gesetzgebung ihres Landes widerspricht
-und weil es im Allgemeinen nicht möglich ist, solche Ersatzteile so genau zu
-beschreiben, dass ihre Identität beim Ausgang festgestellt werden kann. Die Delegation Mexikos ist der Ansicht, dass das vorgesehene Verfahren die fiskalischen
-Interessen ihres Landes schädigen könnte, weil es auf diese Weise möglich wäre,
-neue Ersatzteile ohne Entrichtung des Zolles einzuführen und dafür alte Ersatzteile
-auszuführen, die von einem andern Fahrzeug als dem des Reisenden stammen. Es
-wurde daher als angebracht erachtet, in solchen Fällen die Entrichtung des auf den
-Ersatzteilen lastenden Zolles zu verlangen.
+Wie die Delegation Mexikos bereits bei der Besprechung dieser Frage in der Arbeitsgruppe I gehörig vorgebracht hat, behält sie sich ihre Stellungnahme zu Artikel 4 vor, der die vorübergehende Einfuhr von Ersatzteilen zu Instandsetzung von
+Motorfahrzeugen zulässt. Die Delegation kann diesem Artikel nicht zustimmen, weil
+das dort vorgesehene Verfahren der Gesetzgebung ihres Landes widerspricht und
+weil es im Allgemeinen nicht möglich ist, solche Ersatzteile so genau zu beschreiben, dass ihre Identität beim Ausgang festgestellt werden kann. Die Delegation
+Mexikos ist der Ansicht, dass das vorgesehene Verfahren die fiskalischen Interessen
+ihres Landes schädigen könnte, weil es auf diese Weise möglich wäre, neue Ersatzteile ohne Entrichtung des Zolles einzuführen und dafür alte Ersatzteile auszuführen,
+die von einem andern Fahrzeug als dem des Reisenden stammen. Es wurde daher als
+angebracht erachtet, in solchen Fällen die Entrichtung des auf den Ersatzteilen
+lastenden Zolles zu verlangen.
 Derselbe Vorbehalt wird zu den andern Artikeln dieses Abkommens gemacht, die
 sich auf Ersatzteile zur Instandsetzung von Fahrzeugen beziehen.
 
@@ -2278,15 +2237,18 @@ dem Streitfall beteiligten Parteien einem Schiedsverfahren unterworfen werden
 kann, und dass nur Personen, die auf Grund einmütiger Zustimmung der an dem
 Streitfall beteiligten Parteien ernannt worden sind, als Schiedsrichter tätig sein
 können. (Die Schweiz hat gegen diesen Vorbehalt Einspruch erhoben.)
+
 Russland
 Die Regierung der Sowjetunion erklärt in der Erwägung, dass Meinungsverschiedenheiten über die Auslegung oder Anwendung des Zollabkommens über die vorübergehende Einfuhr privater Strassenfahrzeuge durch einen Schiedsspruch entschieden werden können, dass eine Meinungsverschiedenheit einem Schiedsspruch
 nur mit Zustimmung aller am Streitfall beteiligten Parteien unterworfen werden darf
 und dass nur Personen, die einstimmig von diesen Parteien ernannt worden sind, als
 Schiedsrichter tätig sein dürfen. (Die Schweiz hat gegen diesen Vorbehalt Einspruch
 erhoben.)
+
 Schweiz
 Das Abkommen erstreckt sich auch auf das Fürstentum Liechtenstein, solange dieses
-durch einen Zollanschlussvertrag47 mit der Schweiz verbunden ist.
+durch einen Zollanschlussvertrag49 mit der Schweiz verbunden ist.
+
 Senegal
 1. Ungeachtet des Artikels 2 des genannten Abkommens behält sich die Regierung
 Senegals das Recht vor, diesen Artikel nicht auf Personen anzuwenden, die ihren
@@ -2311,20 +2273,22 @@ Ungeachtet der Bestimmungen des Artikels 2 dieses Abkommens behält sich die
 Regierung Sri Lankas das Recht vor, von den Vergünstigungen dieses Artikels
 Personen auszuschliessen, die ihren gewöhnlichen Wohnort ausserhalb Sri Lankas
 haben, und die anlässlich eines vorübergehenden Aufenthalts in diesem Land eine
-47
+49
 
 40
 
 Siehe SR 0.631.112.514
 
-Vorübergehende Einfuhr privater Strassenfahrzeuge
+Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge
 
 0.631.251.4
 
 Beschäftigung gegen Entgelt oder irgendeine andere gewinnbringende Tätigkeit
 aufnehmen.
+
 Tunesien
 Gleicher Vorbehalt wie Algerien.
+
 Ungarn
 Die Ungarische Volksrepublik betrachtet sich durch die in Artikel 40 Absatz 2
 enthaltenen Bestimmungen nicht als gebunden.
