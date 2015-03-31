@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Bundesgesetz vom 16. Dezember 1994 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20140101-de-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20150401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20150401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ Bundesgesetz
 172.056.1
 
 (BöB)
-vom 16. Dezember 1994 (Stand am 1. Januar 2014)
+vom 16. Dezember 1994 (Stand am 1. April 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,
-in Ausführung des GATT-Übereinkommens vom 15. April 19942
-über das öffentliche Beschaffungswesen (GATT-Übereinkommen),
-nach Einsicht in die Botschaft des Bundesrates vom 19. September 19943,
+gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
+in Ausführung des Übereinkommens vom 15. April 19942 über das öffentliche
+Beschaffungswesen (GPA),
+nach Einsicht in die Botschaft des Bundesrates vom 19. September 19943,4
 beschliesst:
 
 1. Abschnitt: Zweck
@@ -67,12 +67,14 @@ die Eidgenössischen Technischen Hochschulen und ihre Forschungsanstalten;
 
 AS 1996 508
 1
-[BS 1 3]. Der erwähnten Bestimmung entspricht heute Art. 164 Abs. 1 Bst. g der BV vom
-18. April 1999 (SR 101).
+SR 101
 2
 SR 0.632.231.422
 3
 BBl 1994 IV 950
+4
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2015
+(AS 2015 773; BBl 2013 5441 5457).
 
 1
 
@@ -80,44 +82,40 @@ BBl 1994 IV 950
 
 Bundesrat und Bundesverwaltung
 
-d.4 die Post- und Automobildienste der Schweizerischen Post, soweit sie nicht
-Tätigkeiten in Konkurrenz zu Dritten ausüben, welche dem GATT-Übereinkommen nicht unterstehen. Die Automobildienste der Schweizerischen Post
-unterstehen dem Gesetz zudem nur für Aufträge, die sie zur Durchführung
-ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des Personentransports
-vergeben;
-e.5 das Eidgenössische Nuklearsicherheitsinspektorat;
-f.6
+d.5 die Post- und Automobildienste der Schweizerischen Post, soweit sie nicht
+Tätigkeiten in Konkurrenz zu Dritten ausüben, welche dem GPA6 nicht unterstehen. Die Automobildienste der Schweizerischen Post unterstehen dem
+Gesetz zudem nur für Aufträge, die sie zur Durchführung ihrer in der
+Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben;
+e.7 das Eidgenössische Nuklearsicherheitsinspektorat;
+f.8
 
 das Schweizerische Nationalmuseum;
 
-g.7
-
-das Eidgenössische Institut für Metrologie.
-
+g.9 das Eidgenössische Institut für Metrologie.
 2 Der
 
 Bundesrat bezeichnet die öffentlich-rechtlichen und die privatrechtlichen
 Organisationen, die in der Schweiz Tätigkeiten in den Bereichen der Wasser-, der
 Energie- und der Verkehrsversorgung sowie der Telekommunikation ausüben und
-für diese Tätigkeiten nach dem GATT-Übereinkommen und andern völkerrechtlichen Verträgen auch unter dieses Gesetz fallen.
-
-3 Er kann dieses Gesetz oder einzelne Bestimmungen auf weitere öffentliche Auf-
-
-träge des Bundes anwendbar erklären. Gegenüber ausländischen Anbietern und
+für diese Tätigkeiten nach dem GPA und andern völkerrechtlichen Verträgen auch
+unter dieses Gesetz fallen.
+3 Er kann dieses Gesetz oder einzelne Bestimmungen auf weitere öffentliche Aufträge des Bundes anwendbar erklären. Gegenüber ausländischen Anbietern und
 Anbieterinnen gilt eine solche Ausdehnung des Geltungsbereiches nur, soweit
 schweizerischen Anbietern und Anbieterinnen im betreffenden Staat Gegenrecht
 gewährt wird. In jedem Fall gelten die Grundsätze nach Artikel 8. Die Anwendung
 des Rechtsmittelverfahrens (5. Abschnitt) auf solche Aufträge ist ausgeschlossen.
+
 Art. 3
 
 Ausnahmen
 
 1 Dieses Gesetz ist nicht anwendbar für:
 
-4
 5
 6
 7
+8
+9
 
 2
 
@@ -131,9 +129,7 @@ Aufträge, die im Rahmen von Agrar- oder Ernährungshilfsprogrammen erteilt werd
 
 c.
 
-Aufträge, die aufgrund eines völkerrechtlichen Vertrages zwischen den Vertragsstaaten des GATT-Übereinkommens oder der Schweiz und anderen
-Staaten über ein gemeinsam zu verwirklichendes und zu tragendes Objekt
-vergeben werden;
+Aufträge, die aufgrund eines völkerrechtlichen Vertrages zwischen den Vertragsstaaten des GPA oder der Schweiz und anderen Staaten über ein gemeinsam zu verwirklichendes und zu tragendes Objekt vergeben werden;
 
 d.
 
@@ -142,6 +138,8 @@ Organisation vergeben werden;
 
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
+Ausdruck gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2015
+(AS 2015 773; BBl 2013 5441 5457). Die Änd. wurde im ganzen Erlass berücksichtigt.
 Eingefügt durch Art. 25 Ziff. 1 des BG vom 22. Juni 2007 über das Eidgenössische
 Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2007 5635; BBl 2006 8831).
 Eingefügt durch Art. 27 des Museums- und Sammlungsgesetzes vom 12. Juni 2009, in
@@ -158,8 +156,8 @@ e.
 die Beschaffung von Waffen, Munition oder Kriegsmaterial und die Erstellung von Bauten der Kampf- und Führungsinfrastruktur von Gesamtverteidigung und Armee.
 
 2 Die Auftraggeberin braucht einen Auftrag nicht nach den Bestimmungen dieses
-
 Gesetzes zu vergeben, wenn:
+
 a.
 
 dadurch die Sittlichkeit oder die öffentliche Ordnung und Sicherheit gefährdet sind;
@@ -180,7 +178,7 @@ Ausländische Anbieter und Anbieterinnen
 Dieses Gesetz ist anwendbar auf Angebote von Anbietern und Anbieterinnen aus:
 a.
 
-den Vertragsstaaten des GATT-Übereinkommens über das öffentliche Beschaffungswesen, soweit diese Staaten Gegenrecht gewähren;
+den Vertragsstaaten des GPA über das öffentliche Beschaffungswesen, soweit diese Staaten Gegenrecht gewähren;
 
 b.
 
@@ -196,21 +194,20 @@ Begriffe
 
 a.
 
-Lieferauftrag: Vertrag zwischen der Auftraggeberin und einem Anbieter
-oder einer Anbieterin über die Beschaffung beweglicher Güter, namentlich
+Lieferauftrag: Vertrag zwischen der Auftraggeberin und einem Anbieter oder einer Anbieterin über die Beschaffung beweglicher Güter, namentlich
 durch Kauf, Leasing, Miete, Pacht oder Mietkauf;
 
 b.
 
 Dienstleistungsauftrag: Vertrag zwischen der Auftraggeberin und einem Anbieter oder einer Anbieterin über die Erbringung einer Dienstleistung nach
-Anhang 1 Annex 4 des GATT-Übereinkommens;
+Anhang 1 Annex 4 des GPA;
 
 c.
 
 Bauauftrag: Vertrag zwischen der Auftraggeberin und einem Anbieter oder
 einer Anbieterin über die Durchführung von Hoch- und Tiefbauarbeiten im
 Sinne von Ziffer 51 der zentralen Produkteklassifikation (CPC-Liste) nach
-Anhang 1 Annex 5 des GATT-Übereinkommens.
+Anhang 1 Annex 5 des GPA.
 
 2 Ein Bauwerk ist das Ergebnis der Gesamtheit von Hoch- und Tiefbauarbeiten nach
 
@@ -246,11 +243,11 @@ d.
 nach Artikel 2 Absatz 2 BöB,
 2. Aufträge, welche die Automobildienste der Schweizerischen Post zur
 Durchführung ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des
-Personentransports vergeben.8
+Personentransports vergeben.10
 
-2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)9
-passt die Schwellenwerte im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) periodisch den Vorgaben des GATT-Übereinkommens an.
+2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)11
 
+passt die Schwellenwerte im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) periodisch den Vorgaben des GPA an.
 Art. 7
 
 Auftragswert
@@ -258,6 +255,7 @@ Auftragswert
 1 Ein Auftrag darf nicht in der Absicht aufgeteilt werden, die Anwendbarkeit dieses
 
 Gesetzes zu umgehen.
+
 2 Vergibt die Auftraggeberin für die Realisierung eines Bauwerkes mehrere Bauauf-
 
 träge, so ist deren Gesamtwert massgebend. Der Bundesrat legt den Wert der einzelnen Bauaufträge fest, die auf jeden Fall den Bestimmungen dieses Gesetzes unterstehen. Er bestimmt, welchen prozentualen Anteil sie am Gesamtbauwerk ausmachen müssen (Bagatellklausel).
@@ -285,9 +283,9 @@ Verfahrensgrundsätze
 
 a.
 
-8
+10
 
-9
+11
 
 4
 
@@ -312,8 +310,7 @@ gewährleisten. Massgebend sind die Bestimmungen am Ort der Leistung.
 c.
 
 Sie vergibt den Auftrag nur an Anbieter oder Anbieterinnen, welche für jene
-Arbeitnehmer und Arbeitnehmerinnen, die Leistungen in der Schweiz
-erbringen, die Gleichbehandlung von Frau und Mann in Bezug auf die Lohngleichheit gewährleisten.
+Arbeitnehmer und Arbeitnehmerinnen, die Leistungen in der Schweiz erbringen, die Gleichbehandlung von Frau und Mann in Bezug auf die Lohngleichheit gewährleisten.
 
 d.
 
@@ -333,6 +330,7 @@ Eignungskriterien
 
 weis ihrer finanziellen, wirtschaftlichen und technischen Leistungsfähigkeit zu
 erbringen. Sie stellt dazu Eignungskriterien auf.
+
 2 Sie gibt die Eignungskriterien und die erforderlichen Nachweise in der Ausschrei-
 
 bung oder in den Ausschreibungsunterlagen bekannt.
@@ -344,10 +342,10 @@ Prüfungssystem
 
 Auftraggeberin kann ein Prüfungssystem einrichten und die Anbieter und
 Anbieterinnen auf ihre Eignung hin prüfen.
-
 2 Erfüllen diese die nach Artikel 9 verlangten Kriterien, so werden sie in ein Ver-
 
 zeichnis aufgenommen.
+
 3 Der Bundesrat regelt das Verfahren.
 
 Art. 11
@@ -394,6 +392,7 @@ Technische Spezifikationen
 1 Die Auftraggeberin bezeichnet die erforderlichen technischen Spezifikationen in
 
 den Ausschreibungs-, den Vergabe- und den Vertragsunterlagen.
+
 2 Sie berücksichtigt dabei soweit als möglich internationale Normen oder nationale
 
 Normen, die internationale Normen umsetzen.
@@ -406,11 +405,9 @@ Verfahrensarten und Wahl des Verfahrens
 1 Die Auftraggeberin kann einen öffentlichen Auftrag im offenen oder im selektiven
 
 Verfahren oder, unter bestimmten Voraussetzungen, freihändig vergeben.
-2 Der
+2 Der Bundesrat regelt die Voraussetzungen nach GPA, unter denen das freihändige
 
-Bundesrat regelt die Voraussetzungen nach GATT-Übereinkommen, unter
-denen das freihändige Verfahren gewählt werden darf.
-
+Verfahren gewählt werden darf.
 3 Er regelt den Planungs- und Gesamtleistungswettbewerb.
 
 Art. 14
@@ -426,12 +423,10 @@ Selektives Verfahren
 
 1 Die Auftraggeberin schreibt den geplanten Auftrag öffentlich aus.
 2 Alle Anbieter und Anbieterinnen können einen Antrag auf Teilnahme einreichen.
-3 Die Auftraggeberin bezeichnet aufgrund der Eignung nach Artikel 9 oder Arti-
-
-kel 10 die Anbieter und Anbieterinnen, die ein Angebot einreichen dürfen.
+3 Die Auftraggeberin bezeichnet aufgrund der Eignung nach Artikel 9 oder Artikel 10 die Anbieter und Anbieterinnen, die ein Angebot einreichen dürfen.
 4 Sie kann die Zahl der zur Angebotsabgabe Einzuladenden beschränken, wenn sonst
-
 die Auftragsvergabe nicht effizient abgewickelt werden kann. Dabei muss ein wirksamer Wettbewerb gewährleistet sein.
+
 Art. 16
 
 Freihändiges Verfahren
@@ -449,7 +444,8 @@ Art. 17
 
 Fristen
 
-Der Bundesrat regelt die Fristen, die nach GATT-Übereinkommen im Vergabeverfahren und bei der Bekanntgabe des Zuschlags einzuhalten sind.
+Der Bundesrat regelt die Fristen, die nach GPA im Vergabeverfahren und bei der
+Bekanntgabe des Zuschlags einzuhalten sind.
 Art. 18
 
 Ausschreibung
@@ -457,11 +453,12 @@ Ausschreibung
 1 Jeder geplante Auftrag, der im offenen oder im selektiven Verfahren vergeben
 
 wird, muss einzeln ausgeschrieben werden.
+
 2 Auftraggeberinnen nach Artikel 2 Absatz 2 und die Automobildienste der Schwei-
 
 zerischen Post, soweit sie Aufträge zur Durchführung ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben, dürfen statt dessen
 Aufträge, die für einen bestimmten Zeitraum geplant sind, gesamthaft in einer einzigen Publikation veröffentlichen. Sie dürfen diese Aufträge auch im Rahmen eines
-Prüfungssystems nach Artikel 10 ausschreiben.10
+Prüfungssystems nach Artikel 10 ausschreiben.12
 Art. 19
 
 Formvorschriften
@@ -470,6 +467,7 @@ Formvorschriften
 
 gebot schriftlich, vollständig und fristgerecht einreichen. Anträge auf Teilnahme am
 Verfahren können auch per Telegramm, Telex oder Telefax eingereicht werden.
+
 2 Der Bundesrat kann Ausnahmen vorsehen.
 3 Die Auftraggeberin schliesst Angebote und Anträge auf Teilnahme mit wesent-
 
@@ -489,8 +487,8 @@ b.
 kein Angebot erscheint als das wirtschaftlich günstigste nach Artikel 21 Absatz 1.
 
 2 Der Bundesrat regelt das Verfahren nach den Grundsätzen der Vertraulichkeit, der
-
 Schriftlichkeit und der Gleichbehandlung.
+
 Art. 21
 
 Zuschlagskriterien
@@ -499,12 +497,16 @@ Zuschlagskriterien
 
 wirtschaftlich günstigste Angebot erhält den Zuschlag. Es wird ermittelt,
 indem verschiedene Kriterien berücksichtigt werden, insbesondere Termin, Qualität,
-Preis, Wirtschaftlichkeit, Betriebskosten, Kundendienst, Zweckmässigkeit der Leistung, Ästhetik, Umweltverträglichkeit, technischer Wert.
-
-10
+Preis, Wirtschaftlichkeit, Betriebskosten, Kundendienst, Zweckmässigkeit der Leistung, Ästhetik, Umweltverträglichkeit, technischer Wert, Ausbildung von Lernenden
+in der beruflichen Grundbildung. Dieses letzte Kriterium kann nur ausserhalb des
+Staatsvertragsbereichs berücksichtigt werden.13
+12
+13
 
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2015
+(AS 2015 773; BBl 2013 5441 5457).
 
 7
 
@@ -512,23 +514,28 @@ in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
 
 Bundesrat und Bundesverwaltung
 
-1bis Teilt die Auftraggeberin die zu beschaffenden Leistungen in Teilleistungen
+1bis Teilt
+
+die Auftraggeberin die zu beschaffenden Leistungen in Teilleistungen
 (Lose) auf, so kann sie festlegen, dass ein einzelner Anbieter oder eine einzelne
 Anbieterin nur eine beschränkte Anzahl Lose erhalten kann. Sie kündigt dies in der
-Ausschreibung an.11
+Ausschreibung an.14
+
 2 Die Zuschlagskriterien sind in den Ausschreibungsunterlagen in der Reihenfolge
 
 ihrer Bedeutung aufzuführen.
+
 3 Der Zuschlag für weitgehend standardisierte Güter kann auch ausschliesslich nach
 
 dem Kriterium des niedrigsten Preises erfolgen.
-Art. 2212
+Art. 2215
 
 Vertragsschluss
 
 1 Der Vertrag mit dem Anbieter oder der Anbieterin darf nach dem Zuschlag abge-
 
 schlossen werden, es sei denn, das Bundesverwaltungsgericht habe einer Beschwerde die aufschiebende Wirkung nach Artikel 28 Absatz 2 erteilt.
+
 2 Ist ein Beschwerdeverfahren gegen die Zuschlagsverfügung hängig, so teilt die
 
 Auftraggeberin den Vertragsschluss umgehend dem Bundesverwaltungsgericht mit.
@@ -539,6 +546,7 @@ Eröffnung von Verfügungen
 1 Die Auftraggeberin eröffnet summarisch begründete Verfügungen nach Artikel 29
 
 durch Veröffentlichung nach Artikel 24 Absatz 1 oder durch Zustellung.
+
 2 Auf Gesuch hin muss die Auftraggeberin den nicht berücksichtigten Anbietern und
 
 Anbieterinnen umgehend folgendes bekanntgeben:
@@ -563,12 +571,13 @@ e.
 
 die ausschlaggebenden Merkmale und Vorteile des berücksichtigten Angebotes.
 
-3 Die Auftraggeberin muss Informationen nach Absatz 2 nicht liefern, wenn da-
+3 Die
 
-durch:
+Auftraggeberin muss Informationen nach Absatz 2 nicht liefern, wenn
+dadurch:
 
-11
-12
+14
+15
 
 8
 
@@ -596,6 +605,7 @@ Veröffentlichungen
 1 Veröffentlichungen erfolgen in einem vom Bundesrat bezeichneten Publikations-
 
 organ.
+
 2 Ausschreibung und Zuschlag sind immer zu veröffentlichen.
 3 Bei Bauaufträgen und damit verbundenen Lieferungen sowie Dienstleistungen im
 
@@ -609,8 +619,8 @@ Art. 25
 
 Statistik
 
-Die Auftraggeberin erstellt jährlich eine Statistik über ihre Beschaffungen nach
-GATT-Übereinkommen und übermittelt sie der zuständigen Bundesstelle.
+Die Auftraggeberin erstellt jährlich eine Statistik über ihre Beschaffungen nach GPA
+und übermittelt sie der zuständigen Bundesstelle.
 
 5. Abschnitt: Verfahren und Rechtsschutz
 Art. 26
@@ -620,11 +630,12 @@ Anwendbares Recht
 1 Das Verfahren richtet sich nach den allgemeinen Bestimmungen über die Bundes-
 
 verwaltungsrechtspflege, soweit dieses Gesetz nichts anderes bestimmt.
+
 2 Für das Verfügungsverfahren nach dem 4. Abschnitt sind zudem die Artikel 22a,
 
-24–28, 30, 30a und 31 des Bundesgesetzes vom 20. Dezember 196813 über das
+24–28, 30, 30a und 31 des Bundesgesetzes vom 20. Dezember 196816 über das
 Verwaltungsverfahren nicht anwendbar.
-Art. 2714
+Art. 2717
 
 Beschwerde
 
@@ -641,10 +652,10 @@ Aufschiebende Wirkung
 1 Die Beschwerde hat keine aufschiebende Wirkung.
 2 Das Bundesverwaltungsgericht kann die aufschiebende Wirkung auf Gesuch hin
 
-erteilen.15
-13
-14
-15
+erteilen.18
+16
+17
+18
 
 SR 172.021
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
@@ -695,17 +706,18 @@ Art. 31
 Beschwerdegründe
 
 Im Beschwerdeverfahren kann die Unangemessenheit nicht gerügt werden.
-Art. 3216
+Art. 3219
 
 Beschwerdeentscheid
 
 1 Das Bundesverwaltungsgericht entscheidet in der Sache selbst oder weist diese mit
 
 verbindlichen Weisungen an die Auftraggeberin zurück.
+
 2 Erweist sich die Beschwerde als begründet und ist der Vertrag mit dem Anbieter
 
 oder der Anbieterin bereits abgeschlossen worden, so stellt das Bundesverwaltungsgericht lediglich fest, inwiefern die angefochtene Verfügung Bundesrecht verletzt.
-Art. 3317
+Art. 3320
 
 Revision
 
@@ -720,8 +732,8 @@ Schadenersatz
 tung haften für einen Schaden, den sie durch eine Verfügung verursacht haben,
 deren Rechtswidrigkeit im Verfahren nach Artikel 32 Absatz 2 oder Artikel 33 festgestellt worden ist.
 
-16
-17
+19
+20
 
 10
 
@@ -737,7 +749,7 @@ in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 2 Die Haftung nach Absatz 1 beschränkt sich auf Aufwendungen, die dem Anbieter
 
 oder der Anbieterin im Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren erwachsen sind.
-3 Im Übrigen ist das Verantwortlichkeitsgesetz vom 14. März 195818 anwendbar.
+3 Im Übrigen ist das Verantwortlichkeitsgesetz vom 14. März 195821 anwendbar.
 
 Art. 35
 
@@ -746,11 +758,11 @@ Schadenersatzbegehren und Frist
 1 Der Anbieter oder die Anbieterin reicht das Schadenersatzbegehren bei der Auf-
 
 traggeberin ein. Der Bundesrat bezeichnet die für den Entscheid zuständige Stelle.
+
 2 Gegen
 
 deren Verfügung ist die Beschwerde an das Bundesverwaltungsgericht
-zulässig.19
-
+zulässig.22
 3 Das Schadenersatzbegehren muss spätestens ein Jahr nach Feststellung der Rechts-
 
 widrigkeit im Verfahren nach Artikel 32 Absatz 2 oder Artikel 33 eingereicht werden.
@@ -760,7 +772,7 @@ Art. 36
 
 Änderung bisherigen Rechts
 
-…20
+…23
 Art. 37
 
 Übergangsbestimmungen
@@ -776,12 +788,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199621
+Datum des Inkrafttretens: 1. Januar 199624
 
-18
-19
-20
 21
+22
+23
+24
 
 SR 170.32
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
