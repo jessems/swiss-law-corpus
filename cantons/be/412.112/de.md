@@ -1,174 +1,136 @@
 ---
 jurisdiction: "BE"
 number: "412.112"
-title: "Verordnung über die Zuordnung der vom Kanton entlöhnten römisch-katholischen Pfarr- und Hilfspfarrstellen"
+title: "Verordnung über die Zuordnung der vom Kanton besoldeten römisch-katholischen Pfarrstellen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/118232/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/253510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21476"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-412.112
-19. September 2012
+Verordnung über die Zuordnung der vom Kanton besoldeten römisch-katholischen Pfarrstellen (RPZV)
 
-Verordnung
-über die Zuordnung der vom Kanton entlöhnten römisch-katholischen
-Pfarr- und Hilfspfarrstellen
+vom 28.01.2015 (Stand 01.04.2015)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 19a Absatz 1 des Gesetzes vom 6. Mai 1945 über die bernischen Landeskirchen
-(Kirchengesetz, KG), [BSG 410.11]
-auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+
+gestützt auf Artikel 19a Absatz 1 des Gesetzes vom 6. Mai 1945 über die bernischen Landeskirchen (Kirchengesetz, KG)[^1], auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+
 beschliesst:
-1. Allgemeine Bestimmungen
-Art. 1
-Grundsatz
-1 Jede vom Kanton entlöhnte Pfarr- oder Hilfspfarrstelle wird entweder als Gemeindestelle oder als
 
-Spezialpfarrstelle zugeordnet.
-2 Für jede Stelle ist ein Stellenbeschrieb auszuarbeiten.
+# 1 Allgemeine Bestimmungen
 
-Art. 2
-Zuordnung
-Die oder der Beauftragte für kirchliche Angelegenheiten der Justiz-, Gemeinde- und Kirchendirektion
-ordnet die vom Kanton entlöhnten Stellen gestützt auf den Antrag der vorbereitenden Kommission zu.
-Art. 3
-Vorbereitende Kommission
-1 Die vorbereitende Kommission berät die Zuordnung der Stellen und stellt der oder dem Beauftragten für
+###### Art. 1 Gegenstand
 
-kirchliche Angelegenheiten Antrag.
-2 Sie besteht aus je einer Vertreterin oder einem Vertreter des Synodalrates und des Bischofsvikariates,
+<sup>1</sup> Diese Verordnung regelt die Zuordnung der vom Kanton besoldeten Pfarrstellen der römisch-katholischen Landeskirche.
 
-der oder dem Beauftragten für kirchliche Angelegenheiten sowie zwei durch den Synodalrat delegierten
-Vertreterinnen und Vertretern von Kirchgemeinden, wobei der Synodalrat auf eine ausgewogene
-Vertretung von städtischen und ländlichen Regionen zu achten hat.
-3 Sie kann Fachleute mit beratender Stimme beiziehen.
+###### Art. 2 Begriffe
 
-2. Gemeindepfarrstellen
-Art. 4
-Gemeindepfarrstellen
-1 Die Zuordnung der vom Kanton entlöhnten Stellenprozente erfolgt gestützt auf die in den
+<sup>1</sup> Die vom Kanton besoldeten Pfarrstellen setzen sich aus Gemeinde- und Spezialpfarrstellen zusammen.
 
-Einwohnerkontrollen registrierten Konfessionsangehörigenzahlen.
-2 Zur effizienteren Nutzung der Ressourcen können Kirchgemeinden für die Zuordnung von Stellen
+<sup>2</sup> Gemeindepfarrstellen dienen der pfarramtlichen Versorgung der Kirchgemeinden.
 
-zusammengefasst werden.
-3 Bei Gesamtkirchgemeinden werden die Stellen der Kirchgemeinden als Gesamtkontingent der
+<sup>3</sup> Spezialpfarrstellen erfüllen übergemeindliche Aufgaben.
 
-Gesamtkirchgemeinde zugeordnet. Massgebend ist die Zahl der Konfessionsangehörigen der
-Gesamtkirchgemeinde.
-Art. 5
-Zuordnung der Stellenprozente
-1 Für die Zuordnung der Stellenprozente an die Kirchgemeinden gelten folgende Richtwerte:
+###### Art. 3 Stellenbeschriebe
 
-a
+<sup>1</sup> Für jede Pfarrstelle wird ein Stellenbeschrieb nach den Vorgaben des Bistums Basel ausgestellt. Der Stellenbeschrieb regelt auch die Zusammenarbeit mit den Nachbargemeinden.
 
-bis 700 Konfessionsangehörige pro Kirchgemeinde: 60 Prozent
+<sup>2</sup> Die Stellenbeschriebe für die Gemeindepfarrstellen werden vom Kirchgemeinderat, jene für die Spezialpfarrstellen von der Landeskirche erstellt.
 
-b
+###### Art. 4 Pfarrstellenplanungskommission
 
-701 bis 1100 Konfessionsangehörige pro Kirchgemeinde: 80 Prozent
+<sup>1</sup> Die Pfarrstellenplanungskommission berät die oder den Beauftragten für kirchliche Angelegenheiten bei der Zuordnung der Stellen.
 
-c
+<sup>2</sup> Sie besteht aus der oder dem Beauftragten für kirchliche Angelegenheiten, je einer Vertreterin oder einem Vertreter des Synodalrates und des Bischofsvikariates sowie zwei durch den Synodalrat delegierten Vertreterinnen und Vertretern der Kirchgemeinden, wobei der Synodalrat auf eine ausgewogene Vertretung von städtischen und ländlichen Regionen achtet.
 
-1101 bis 2200 Konfessionsangehörige pro Kirchgemeinde: 100 Prozent
+<sup>3</sup> Die oder der Beauftragte für kirchliche Angelegenheiten hat den Vorsitz. Im Übrigen konstituiert sich die Kommission selbst.
 
-d
+# 2 Gemeindepfarrstellen
 
-2201 bis 3000 Konfessionsangehörige pro Kirchgemeinde: 150 Prozent
+###### Art. 5 Zuordnung
 
-e
+<sup>1</sup> Die oder der Beauftragte für kirchliche Angelegenheiten ordnet die vom Kanton besoldeten Gemeindepfarrstellen im Einvernehmen mit dem Synodalrat den Kirchgemeinden zu. Die betroffenen Kirchgemeinden sind vor dem Erlass der Verfügung anzuhören.
 
-3001 bis 4000 Konfessionsangehörige pro Kirchgemeinde: 180 Prozent
+<sup>2</sup> Die Kirchgemeinden erteilen der oder dem Beauftragten für kirchliche Angelegenheiten und dem Synodalrat alle für die Zuordnung erforderlichen Auskünfte.
 
-f
+###### Art. 6 Kriterien
 
-4001 bis 4800 Konfessionsangehörige pro Kirchgemeinde: 200 Prozent
+<sup>1</sup> Für jede kanonisch errichtete Pfarrei werden den Kirchgemeinden vorab 100 Pfarrstellenprozente zugeordnet.
 
-g
+<sup>2</sup> Die restlichen Gemeindepfarrstellen werden der Gesamtkirchgemeinde und den Kirchgemeinden anteilsmässig als Hilfspfarrstellen zugeordnet. Massgebend ist die in den zuständigen Einwohnerkontrollen registrierte Anzahl Angehöriger.
 
-ab 4801 Konfessionsangehörige pro Kirchgemeinde: 50 Prozent je 1200 Konfessionsangehörige.
+<sup>3</sup> Anstellungen mit weniger als 50 Stellenprozenten werden nicht errichtet. Anstellungen von 50 und mehr Stellenprozenten werden auf die nächsten zehn Prozent auf- oder abgerundet.
 
-2 Für eine Erhöhung oder Verminderung des Stellenanspruchs muss die Zahl der
+<sup>4</sup> 3,6 Spezialpfarrstellen stehen für die Leitung von Pastoralräumen und Dekanaten zur Verfügung und werden als Gemeindepfarrstellen den vom Synodalrat bezeichneten Kirchgemeinden zugeordnet.
 
-Konfessionsangehörigen die festgelegten Richtwerte um mindestens 50 über- oder unterschreiten.
-3 Die Aufteilung in Pfarr- oder Hilfspfarrstellen erfolgt gestützt auf die Anträge der vorbereitenden
+# 3 Spezialpfarrstellen
 
-Kommission, die dabei eine ausgewogene Zuordnung und die Bedürfnisse der Pastoralräume
-berücksichtigt.
-Art. 6
-Gemeinsame Zuordnung
-1 Werden Kirchgemeinden für die Zuordnung von Stellen zusammengefasst, unterbreiten sie der oder
+###### Art. 7
 
-dem Beauftragten für kirchliche Angelegenheiten einen gemeinsamen Vorschlag für die Verteilung der
-Stellen auf die einzelnen Kirchgemeinden.
-2 Kommt zwischen den Kirchgemeinden keine Einigung zustande, teilt die oder der Beauftragte für
+<sup>1</sup> Die oder der Beauftragte für kirchliche Angelegenheiten ordnet die Spezialpfarrstellen im Einvernehmen mit dem Synodalrat zu.
 
-kirchliche Angelegenheiten das Gesamtkontingent im Verhältnis der Konfessionsangehörigen auf die
-einzelnen Gemeinden auf.
-Art. 7
-Zuordnung nach einem Zusammenschluss von Kirchgemeinden
-1 Schliessen sich Kirchgemeinden ohne Beiträge des Kantons zu-sammen, werden die Stellen für eine
+<sup>2</sup> Für das Bischofsvikariat St. Verena stehen 100 Stellenprozente zur Verfügung.
 
-Dauer von fünf Jahren ab dem Zeitpunkt des Zusammenschlusses nach den Gemeindestrukturen
-zugeordnet, wie sie vor dem Zusammenschluss bestanden haben.
-2 Schliessen sich zu einer Gesamtkirchgemeinde gehörige Kirchgemeinden ohne Beiträge des Kantons
+# 4 Überprüfung
 
-zusammen, werden die Stellen für die Dauer von fünf Jahren ab dem Zeitpunkt des Zusammenschlusses
-aufgrund der Zahlen der Konfessionsangehörigen zugeordnet, wie sie vor dem Zusammenschluss ermittelt
-worden sind.
-3. Spezialpfarrstellen
-Art. 8
-Regionale Stellen
-Zur Sicherstellung der regionalen Zusammenarbeit stehen für das Bischofsvikariat St. Verena bis zu 100
-Stellenprozente und für die vier landeskirchlichen Regionen Bern, Jura, Oberland und Mittelland je
-mindestens 50 Stellenprozente für pastorale Leitungsaufgaben zur Verfügung.
-Art. 9
-Besondere Aufgaben
-Die oder der Beauftragte für kirchliche Angelegenheiten kann im Einvernehmen mit dem Synodalrat und
-im Rahmen des vom Grossen Rat bewilligten Stellenrahmens Stellen für besondere Aufgaben festlegen.
-4. Überprüfung
-Art. 10
-Überprüfung der Zuordnungen
-1 Die Zuordnung der Stellen ist alle zehn Jahre sowie bei einer Stellenvakanz gestützt auf die von den
+###### Art. 8 Überprüfung der Pfarrstellen
 
-Einwohnerkontrollen ermittelten Zahlen der Konfessionsangehörigen zu überprüfen.
-2 In Kirchgemeinden und Gesamtkirchgemeinden mit mehr als 15 000 Konfessionsangehörigen erfolgt
+<sup>1</sup> Die oder der Beauftragte für kirchliche Angelegenheiten überprüft und verfügt bei Inkrafttreten dieser Verordnung und von da an alle sieben Jahre die den Kirchgemeinden zugeordneten Pfarrstellen.
 
-anstelle einer Überprüfung bei einer Stellenvakanz alle fünf Jahre eine generelle Überprüfung.
-3 Führt die Überprüfung nach Absatz 1 zu einer Anpassung der einer Kirchgemeinde oder
+###### Art. 9 Vorgehen bei Stellenabbau
 
-Gesamtkirchgemeinde zugeordneten Stellenprozente, wird diese frühestens nach drei Jahren vollzogen.
+<sup>1</sup> Ein allfälliger Stellenabbau erfolgt bei einer Vakanz sofort, bei Pfarrstellen mit Dienstwohnungspflicht 15 Monate und bei Pfarrstellen ohne Dienstwohnungspflicht zwölf Monate nach der Überprüfung.
 
-Art. 11
-Kündigung wegen Stellenabbau
-1 Hat die Herabsetzung der zugeordneten Stellenprozente die Kündigung einer Stelle im entsprechenden
+###### Art. 10 Kündigungsfristen bei Stellenabbau
 
-Umfang zur Folge, hat die Kündigungsverfügung des Kirchgemeinderates eine Kündigungsfrist von
-mindestens zwei Jahren zu enthalten.
-2 Die oder der Beauftragte für kirchliche Angelegenheiten unterstützt die infolge Stellenabbaus gekündigte
+<sup>1</sup> Bei einem Stellenabbau beträgt die Kündigungsfrist innerhalb des in Artikel 9 festgelegten Zeitraums
 
-Person nach den Grundsätzen der Stellenvermittlungsverordnung vom 20. April 2005 (StvV) [BSG
-153.011.2].
-5. Übergangs- und Schlussbestimmungen
-Art. 12
-Übergangsbestimmungen
-1 Die Überprüfung der Zuordnungen bei Stellenvakanz gemäss Artikel 10 erfolgt ab 1. Januar 2014.
-2 Die nächste generelle Überprüfung gemäss Artikel 10 erfolgt für Kirchgemeinden und
+- a neun Monate bei Pfarrern, die der Dienstwohnungspflicht unterstehen,
+- b sechs Monate bei Pfarrern, die keiner Dienstwohnungspflicht unterstehen.
 
-Gesamtkirchgemeinden mit mehr als 15 000 Konfessionsangehörigen per 30. Juni 2015 und für alle
-übrigen Kirchgemeinden per 30. Juni 2020.
-Art. 13
-Aufhebung eines Erlasses
-Die Verordnung vom 19. Juni 2002 über die Zuordnung der vom Kanton besoldeten Pfarrstellen an die
-römisch-katholischen Kirchgemeinden des Kantons Bern (BSG 412.112) wird aufgehoben.
-Art. 14
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2013 in Kraft.
-Bern, 19. September 2012
-Im Namen des Regierungsrates
-Der Präsident: Rickenbacher
-Der Staatsschreiber: Nuspliger
-Anhang
-19.9.2012 V
-BAG 12–80, in Kraft am 1. 1. 2013
+<sup>2</sup> Die oder der Beauftragte für kirchliche Angelegenheiten unterstützt die betroffene Person nach den Grundsätzen der Stellenvermittlungsverordnung vom 20. April 2005 (StvV)[^2].
+
+# 5 Übergangsbestimmungen
+
+###### Art. 11 Erstmalige Zuordnung der Pfarrstellen
+
+<sup>1</sup> Bei Inkrafttreten dieser Verordnung verfügt die oder der Beauftragte für kirchliche Angelegenheiten die Zuordnung der Pfarrstellen. Massgebend dabei ist die Anzahl Angehöriger per 31. Juli 2014.
+
+###### Art. 12 Abbau der Pfarrstellen
+
+<sup>1</sup> Die aus der erstmaligen Zuordnung nach Artikel 11 resultierende Reduktion der den Kirchgemeinden zugeordneten Pfarrstellen wird gestaffelt zwischen dem 1. Januar 2016 und dem 31. Dezember 2017 vollzogen.
+
+<sup>2</sup> Nach Anhören der Pfarrstellenplanungskommission verfügt die oder der Beauftragte für kirchliche Angelegenheiten den Kirchgemeinden sowohl den Umfang der ihnen neu zugewiesenen Stellenprozente als auch den Zeitpunkt, auf den die Reduktion vollzogen wird.
+
+###### Art. 13 Vakanz während der Übergangsphase
+
+<sup>1</sup> Tritt in einer Kirchgemeinde während der Übergangsphase zwischen dem 1. April 2015 und dem 31. Dezember 2017 eine Vakanz ein, so wird der Stellenabbau ungeachtet des verfügten Termins bereits auf den Zeitpunkt der Neubesetzung der Stelle vollzogen.
+
+# 6 Schlussbestimmungen
+
+###### Art. 14 Aufhebung eines Erlasses
+
+<sup>1</sup> Die Verordnung vom 19. September 2012 über die Zuordnung der vom Kanton entlöhnten römisch-katholischen Pfarr- und Hilfspfarrstellen (BSG 412.112) wird aufgehoben.
+
+###### Art. 15 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. April 2015 in Kraft.
+
+Bern, 28. Januar 2015 Im Namen des Regierungsrates Die Präsidentin: Egger-Jenzer Der Staatsschreiber: Auer
+
+Änderungstabelle - nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 28.01.2015 | 01.04.2015 | Erlass | Erstfassung | 15-21 |
+
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.01.2015 | 01.04.2015 | Erstfassung | 15-21 |
+
+[^1]: BSG 410.11
+[^2]: RSB 153.011.2
