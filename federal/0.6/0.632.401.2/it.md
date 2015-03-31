@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati"
 lang: "it"
-version: "2014-02-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20140222/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20140222-it-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20150401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20150401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 3 ottobre 19722
 Ratificazione svizzera comunicata il 21 dicembre 1972
 Entrato in vigore per la Svizzera il 1° gennaio 1973
 
-(Stato 22 febbraio 2014)
+(Stato 1° aprile 2015)
 
 Art. 1
 
@@ -48,7 +48,6 @@ delle materie prime per le industrie di trasformazione, tali provvedimenti vanno
 in considerazione ai fini del calcolo degli importi di compensazione del prezzo.
 
 RU 1972 2997; FF 1972 II 437
-1
 Nuovo testo giusta l’art. 1 n. 2 dell’Acc. del 26 ott. 2004 tra la Confederazione Svizzera e la
 Comunità europea che modifica l’accordo del 22 lug. 1972 tra la Confederazione Svizzera e
 la Comunità economica europea per quanto concerne le disposizioni che si applicano ai
@@ -62,6 +61,7 @@ RS 0.632.401
 FF 1992 IV 1
 5
 RS 0.632.401
+1
 
 1
 
@@ -230,8 +230,8 @@ ex .10
 
 4
 
-Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE del 31 gen.
-2006 (RU 2006 1163).
+Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE del
+31 gen. 2006 (RU 2006 1163).
 
 Taluni prodotti agricoli trasformati. Prot. n. 2
 
@@ -419,8 +419,8 @@ ex .90
 
 6
 
-Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE del 31 gen.
-2006 (RU 2006 1163).
+Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE del
+31 gen. 2006 (RU 2006 1163).
 
 Taluni prodotti agricoli trasformati. Prot. n. 2
 
@@ -694,12 +694,12 @@ Aceti commestibili e loro succedanei commestibili ottenuti dall’acido acetico
 Tariffe doganali
 
 Tabella III8
-
-Prezzi di riferimento interni dell’UE e della Svizzera
+Prezzi interni di riferimento dell’UE e della Svizzera
 Materia prima agricola
 
-Prezzo di riferimento interno
-Svizzera
+Prezzo
+interno
+di riferimento svizzero
 
 Frumento tenero
 Frumento duro
@@ -719,8 +719,9 @@ Grasso vegetale
 
 10
 
-Prezzo di riferimento interno
-UE
+Prezzo interno
+di riferimento
+dell’UE
 
 Art. 4 par. 1
 applicato in
@@ -738,58 +739,58 @@ Differenza prezzo
 di riferimento
 Svizzera/UE
 
-fr. per 100 kg
-netti
+CHF per
+100 kg netti
 
-fr. per 100 kg
-netti
+CHF per
+100 kg netti
 
-fr. per 100 kg
-netti
+CHF per
+100 kg netti
 
-€ per 100 kg
-netti
+€ per
+100 kg netti
 
-50.60
+52.35
 –
-42.20
-–
-–
-94.60
-634.10
-421.15
-1068.00
+44.30
 –
 –
-44.10
-–
-
-24.30
-–
-18.95
+93.05
+648.75
+430.00
+1101.55
 –
 –
-46.65
-463.85
-401.20
-521.20
-–
-–
-27.75
+42.05
 –
 
-26.30
+22.60
+–
+19.25
+–
+–
+44.90
+393.20
+350.70
+435.85
+–
+–
+13.35
+–
+
+29.75
 1.20
-23.25
+25.05
 –
 –
-47.95
-170.25
-19.95
-546.80
+48.15
+255.55
+79.30
+665.70
 –
 38.00
-16.35
+28.70
 170.00
 
 0.00
@@ -806,8 +807,8 @@ netti
 0.00
 0.00
 
-Nuovo testo giusta l’art. 1 lett. a della Dec. n. 1/2014 del Comitato misto Svizzera–UE
-del 13 feb. 2014, in vigore dal 22 feb. 2014 (RU 2014 591).
+Nuovo testo giusta l’art. 1 lett. a della Dec. n. 1/2015 del Comitato misto UE–Svizzera del
+20 mar. 2015, in vigore dal 1° apr. 2015 (RU 2015 1173).
 
 0.632.401.2
 
@@ -823,7 +824,7 @@ netta. Le composizioni standard sono indicate nell’appendice.
 
 b)
 
-Importi di base per le materie prime agricole presi in considerazione per il
+Importi di base per le materie prime agricole presi in considerazione ai fini del
 calcolo delle componenti agricole:
 Materia prima agricola
 
@@ -845,13 +846,35 @@ Uova
 Patate fresche
 Grasso vegetale
 
+25.00
+1.00
+20.90
+–
+–
+41.00
+215.95
+67.00
+560.60
+–
+32.00
+
+Importo di base applicato
+nell’UE
+(art. 4 par. 2)
+
+CHF per 100 kg netti
+
 c)
+
+ex
+
+ex
 
 1901.9099
 1904.9020
 1905.9040
 2103.2000
-ex 2103.9000
+2103.9000
 2104.1000
 2106.9010
 2106.9024
@@ -859,38 +882,12 @@ ex 2103.9000
 2106.9030
 2106.9040
 2106.9099
+2202.9090
+2208.9010
+2208.9099
 
 10
 
-fr. per 100 kg netti
-
-€ per 100 kg netti
-
-22.00
-1.00
-20.00
-–
-–
-41.00
-145.00
-17.00
-465.00
-–
-32.00
-14.00
-145.00
-
-0.00
-0.00
-0.00
-–
-–
-0.00
-0.00
-0.00
-0.00
-–
-0.00
 0.00
 0.00
 
@@ -899,38 +896,47 @@ Voce tariffaria svizzera10
 
 9
 
-Importo di base applicato
-nell’UE
-(art. 4 par. 2)
+22.35
+145.00
+
+€ per 100 kg netti
+
+0.00
+0.00
+0.00
+–
+–
+0.00
+0.00
+0.00
+0.00
+–
+0.00
 
 Osservazioni
 
 Diverse dal «chutney» di mango liquido
 
+Contenenti componenti del latte delle voci 0401 e
+0402
+
 Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE del 31 gen.
-2006 (RU 2006 1163), dagli art. 1 lett. b delle Dec. n. 1/2011 del Comitato misto Svizzera–UE del 14 gen. 2011 (RU 2011 1217) e n. 1/2014 del Comitato misto Svizzera–UE del
-13 feb. 2014, in vigore dal 22 feb. 2014 (RU 2014 591).
+2006 (RU 2006 1163), dagli art. 1 lett. b delle Dec. n. 1/2011 del Comitato misto Svizzera–UE del 14 gen. 2011 (RU 2011 1217) e n. 1/2015 del Comitato misto UE–Svizzera del
+20 mar. 2015, in vigore dal 1° apr. 2015 (RU 2015 1173).
 RS 632.10, All.
 
 11
 
 0.632.401.2
-
 d)
 
-Voce tariffaria svizzera
-
-Osservazioni
-
-ex 2202.9090
-2208.9010
-2208.9099
-
-Contenenti componenti del latte delle voci 0401 e 0402
+Tariffe doganali
 
 Con l’applicazione del presente protocollo i dazi doganali per i prodotti
 elencati nella tabella qui di seguito sono ridotti a zero in tre fasi annue uguali.
-Voce tariffaria svizzera
+Voce tariffaria Dazio applicato
+svizzera
+dall’entrata in vigore
 
 2208.9021
 2208.9022
@@ -938,11 +944,6 @@ Voce tariffaria svizzera
 e)
 
 12
-
-Tariffe doganali
-
-Dazio applicato
-dall’entrata in vigore
 
 Dazio applicato un anno
 dopo l’entrata in vigore
@@ -1014,8 +1015,6 @@ Zucchero
 
 8
 
-15
-
 0403.9031
 
 20
@@ -1032,13 +1031,14 @@ Zucchero
 
 8
 
-0403.9061
-
-20
-
 Kg di materia prima per 100 kg netti di prodotto finito
 
+0403.9061
+
+15
 18
+
+20
 
 20
 
@@ -1388,7 +1388,13 @@ inferiore al 15 %
 
 52
 
+1704.9010
+
 16
+
+20
+
+45
 
 0.632.401.2
 
@@ -1427,12 +1433,6 @@ Grasso
 vegetale
 
 Kg di materia prima per 100 kg netti di prodotto finito
-
-1704.9010
-
-20
-
-45
 
 1704.9020
 
@@ -1506,9 +1506,27 @@ Kg di materia prima per 100 kg netti di prodotto finito
 
 1806.2011
 
+105
+
+1806.2012
+
+85
+
+15
+
+1806.2013
+
+45
+
+30
+
+1806.2014
+
 17
 
-105
+70
+
+10
 
 10
 
@@ -1550,32 +1568,13 @@ vegetale
 
 Kg di materia prima per 100 kg netti di prodotto finito
 
-1806.2012
-
-85
-
-15
-
-1806.2013
-
-45
-
-30
-
-1806.2014
-
-70
-
-10
-
 1806.2015
 
 25
 
-55
-
 1806.2019
 
+55
 70
 
 10
@@ -1627,15 +1626,49 @@ Avente tenore, in peso,
 di materie grasse
 superiore al 15 %
 
+6
+
+8
+
 45
 
 20
 
-18
+ex
+1806.2095
+
+Avente tenore, in peso,
+di materie grasse
+superiore al 2 % e uguale
+o inferiore al 15 %
 
 6
 
 8
+
+45
+
+8
+
+6
+
+8
+
+45
+
+1806.2096
+ex
+1806.2097
+
+18
+
+Avente tenore, in peso,
+di materie grasse
+superiore al 20 %
+
+45
+
+30
 
 0.632.401.2
 
@@ -1665,18 +1698,6 @@ in polvere
 
 Zucchero
 
-6
-
-8
-
-45
-
-6
-
-8
-
-45
-
 Uova
 
 Patate
@@ -1688,29 +1709,6 @@ vegetale
 Kg di materia prima per 100 kg netti di prodotto finito
 
 ex
-1806.2095
-
-Avente tenore, in peso,
-di materie grasse
-superiore al 2 % e uguale
-o inferiore al 15 %
-
-1806.2096
-
-8
-
-ex
-1806.2097
-
-Avente tenore, in peso,
-di materie grasse
-superiore al 20 %
-
-45
-
-30
-
-ex
 1806.2097
 
 Avente tenore, in peso,
@@ -1720,9 +1718,9 @@ o inferiore al 20 %
 
 45
 
-10
-
 1806.2099
+
+10
 
 55
 
@@ -1748,6 +1746,10 @@ o inferiore al 20 %
 
 1806.3129
 
+5
+
+15
+
 55
 
 1806.3211
@@ -1761,50 +1763,6 @@ o inferiore al 20 %
 17
 
 50
-
-19
-
-5
-
-15
-
-0.632.401.2
-
-Tariffe doganali
-
-Voce tariffaria Osservazioni
-svizzera
-
-Frumento Frumento Segala
-tenero
-duro
-
-Orzo
-
-Granturco Farina di
-frumento
-tenero
-
-Latte
-intero in
-polvere
-
-Latte
-Burro
-scremato
-in polvere
-
-Zucchero
-
-Uova
-
-Patate
-fresche
-
-Grasso
-vegetale
-
-Kg di materia prima per 100 kg netti di prodotto finito
 
 1806.3213
 
@@ -1847,6 +1805,56 @@ uguale o inferiore al 15 %
 
 12
 
+19
+
+0.632.401.2
+
+Tariffe doganali
+
+Voce tariffaria Osservazioni
+svizzera
+
+Frumento Frumento Segala
+tenero
+duro
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+Latte
+intero in
+polvere
+
+Latte
+Burro
+scremato
+in polvere
+
+Zucchero
+
+6
+
+8
+
+45
+
+6
+
+8
+
+Uova
+
+Patate
+fresche
+
+Grasso
+vegetale
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
 ex
 1806.9011
 
@@ -1855,21 +1863,12 @@ di materie grasse
 superiore al 2 % e uguale
 o inferiore all’8 %
 
-6
-
-8
-
-45
-
-6
-
-6
-
-8
-
-45
-
 1806.9019
+
+6
+
+45
+
 ex
 1806.9021
 
@@ -1893,7 +1892,47 @@ uguale o inferiore al 15 %
 
 12
 
+ex
+1806.9021
+
+Avente tenore, in peso,
+di materie grasse
+superiore al 2 % e uguale
+o inferiore all’8 %
+
+45
+
+6
+
+1806.9029
+
+55
+
+1901.1011
+ex
+1901.1012
+
 20
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 3 % e uguale o
+inferiore al 6 %
+
+30
+
+50
+
+40
+
+15
+
+20
+18
+
+20
+
+4
 
 0.632.401.2
 
@@ -1934,48 +1973,6 @@ vegetale
 Kg di materia prima per 100 kg netti di prodotto finito
 
 ex
-1806.9021
-
-Avente tenore, in peso,
-di materie grasse
-superiore al 2 % e uguale
-o inferiore all’8 %
-
-45
-
-1806.9029
-
-6
-
-55
-
-1901.1011
-
-30
-
-50
-
-20
-
-ex
-1901.1012
-
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 3 % e uguale o
-inferiore al 6 %
-
-40
-
-15
-
-18
-
-20
-
-4
-
-ex
 1901.1012
 
 Avente tenore, in peso,
@@ -2011,52 +2008,6 @@ inferiore all’ 1,5 %
 
 4
 
-21
-
-0.632.401.2
-
-Tariffe doganali
-
-Voce tariffaria Osservazioni
-svizzera
-
-Frumento Frumento Segala
-tenero
-duro
-
-Orzo
-
-Granturco Farina di
-frumento
-tenero
-
-Latte
-intero in
-polvere
-
-Latte
-Burro
-scremato
-in polvere
-
-Zucchero
-
-10
-
-18
-
-20
-
-Uova
-
-Patate
-fresche
-
-Grasso
-vegetale
-
-Kg di materia prima per 100 kg netti di prodotto finito
-
 ex
 1901.1013
 
@@ -2065,18 +2016,23 @@ di materie grasse provenienti dal latte superiore
 all’1,5 % e uguale o
 inferiore al 3 %
 
-1901.1021
-
 40
+
+10
+
+18
+
+20
+
+4
+
+1901.1021
+1901.1022
 
 30
 
-1901.1022
-
 55
 35
-
-4
 
 18
 
@@ -2116,8 +2072,6 @@ inferiore al 3 %
 
 50
 
-10
-
 8
 
 5
@@ -2126,43 +2080,16 @@ inferiore al 3 %
 
 55
 
+21
+
+10
 5
 
 40
 
-1901.2082
-
-70
-
-10
-
-20
-
-52
-
-6
-
-1
-
-8
-
-5
-
-ex
-1901.2083
-
-22
-
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-all’1 % e uguale o
-inferiore al 3 %
-
-15
-
 0.632.401.2
 
-Taluni prodotti agricoli trasformati. Prot. n. 2
+Tariffe doganali
 
 Voce tariffaria Osservazioni
 svizzera
@@ -2197,6 +2124,34 @@ Grasso
 vegetale
 
 Kg di materia prima per 100 kg netti di prodotto finito
+
+1901.2082
+
+70
+
+10
+
+20
+
+ex
+1901.2083
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+all’1 % e uguale o
+inferiore al 3 %
+
+52
+
+6
+
+1
+
+15
+
+8
+
+5
 
 ex
 1901.2083
@@ -2242,23 +2197,24 @@ inferiore al 12 %
 
 50
 
-50
-
 1901.2092
+ex
+1901.2093
+
+22
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+all’1 % e uguale o
+inferiore al 3 %
+
+50
 
 50
 
 22
 
 25
-
-ex
-1901.2093
-
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-all’1 % e uguale o
-inferiore al 3 %
 
 55
 
@@ -2268,27 +2224,9 @@ inferiore al 3 %
 
 10
 
-ex
-1901.2093
-
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 3 % e uguale o
-inferiore al 6 %
-
-55
-
-6
-
-20
-
-10
-
-23
-
 0.632.401.2
 
-Tariffe doganali
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Voce tariffaria Osservazioni
 svizzera
@@ -2323,6 +2261,22 @@ Grasso
 vegetale
 
 Kg di materia prima per 100 kg netti di prodotto finito
+
+ex
+1901.2093
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 3 % e uguale o
+inferiore al 6 %
+
+55
+
+6
+
+20
+
+10
 
 ex
 1901.2093
@@ -2414,185 +2368,17 @@ inferiore al 12 %
 
 40
 
-1901.9033
-
-30
-
-1901.9034
-
 5
 
 85
 
+1901.9033
+1901.9034
+
+23
+
+30
 10
-
-1901.9035
-
-5
-
-40
-
-55
-
-24
-
-0.632.401.2
-
-Taluni prodotti agricoli trasformati. Prot. n. 2
-
-Voce tariffaria Osservazioni
-svizzera
-
-Frumento Frumento Segala
-tenero
-duro
-
-Orzo
-
-Granturco Farina di
-frumento
-tenero
-
-Latte
-intero in
-polvere
-
-Latte
-Burro
-scremato
-in polvere
-
-Zucchero
-
-4
-
-40
-
-10
-
-40
-
-10
-
-Uova
-
-Patate
-fresche
-
-Grasso
-vegetale
-
-Kg di materia prima per 100 kg netti di prodotto finito
-
-1901.9036
-
-50
-
-1901.9037
-
-50
-
-1901.9041
-
-15
-
-25
-
-60
-
-1901.9042
-
-15
-
-40
-
-40
-
-1901.9043
-
-10
-
-40
-
-1901.9044
-
-40
-
-10
-
-1901.9045
-
-10
-
-1901.9046
-
-12
-
-1901.9047
-
-15
-20
-
-15
-
-1901.9081
-
-45
-
-5
-
-50
-
-1901.9082
-
-50
-
-15
-
-20
-
-1901.9089
-
-54
-
-10
-
-1901.9091
-
-35
-
-60
-
-5
-
-1901.9092
-
-50
-
-22
-
-25
-
-1901.9093
-
-25
-
-15
-
-55
-
-8
-
-15
-15
-
-20
-
-8
-
-5
-
-20
 
 0.632.401.2
 
@@ -2632,6 +2418,123 @@ vegetale
 
 Kg di materia prima per 100 kg netti di prodotto finito
 
+1901.9035
+
+5
+
+40
+
+55
+
+1901.9036
+
+50
+
+4
+
+1901.9037
+
+50
+
+1901.9041
+
+15
+
+25
+
+60
+
+1901.9042
+
+15
+
+40
+
+40
+
+40
+
+10
+
+40
+
+10
+
+40
+
+10
+
+1901.9043
+
+10
+
+40
+
+1901.9044
+1901.9045
+
+10
+
+1901.9046
+
+12
+
+1901.9047
+
+15
+20
+
+1901.9081
+
+45
+
+5
+
+15
+50
+
+1901.9082
+
+50
+
+15
+
+1901.9089
+
+54
+
+10
+
+1901.9091
+
+35
+
+60
+
+5
+
+50
+
+22
+
+25
+
+1901.9092
+
+20
+8
+
+15
+15
+
+1901.9093
+
+15
+
+55
+
+20
+
 1901.9094
 
 30
@@ -2639,6 +2542,52 @@ Kg di materia prima per 100 kg netti di prodotto finito
 60
 
 20
+
+24
+
+8
+
+5
+
+20
+
+0.632.401.2
+
+Taluni prodotti agricoli trasformati. Prot. n. 2
+
+Voce tariffaria Osservazioni
+svizzera
+
+Frumento Frumento Segala
+tenero
+duro
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+Latte
+intero in
+polvere
+
+Latte
+Burro
+scremato
+in polvere
+
+Zucchero
+
+Uova
+
+Patate
+fresche
+
+Grasso
+vegetale
+
+Kg di materia prima per 100 kg netti di prodotto finito
 
 1901.9095
 
@@ -2715,136 +2664,15 @@ Altri
 
 10
 
-26
-
-0.632.401.2
-
-Taluni prodotti agricoli trasformati. Prot. n. 2
-
-Voce tariffaria Osservazioni
-svizzera
-
-Frumento Frumento Segala
-tenero
-duro
-
-Orzo
-
-Granturco Farina di
-frumento
-tenero
-
-Latte
-intero in
-polvere
-
-Latte
-Burro
-scremato
-in polvere
-
-Zucchero
-
-Uova
-
-Patate
-fresche
-
-Grasso
-vegetale
-
-Kg di materia prima per 100 kg netti di prodotto finito
-
 ex
 1902.4010
+
+25
 
 Destinati
 all’alimentazione umana
 
-ex
-1902.4010
-
-Altri
-
 160
-30
-
-1902.4090
-
-130
-60
-
-1904.1010
-
-20
-
-25
-
-15
-
-1904.1090
-35
-
-5
-
-1904.3000
-
-120
-
-1904.9010
-
-80
-
-1904.9090
-
-100
-136
-
-1905.1020
-
-125
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-all’1 % e uguale o
-inferiore al 3 %
-
-5
-
-5
-
-20
-
-3
-
-2
-
-6
-
-5
-
-1905.1010
-
-27
-
-13
-
-110
-
-1904.2000
-
-ex
-1905.2010
-
-5
-
-10
-
-10
-35
-
-3
-
-25
 
 0.632.401.2
 
@@ -2885,6 +2713,88 @@ vegetale
 Kg di materia prima per 100 kg netti di prodotto finito
 
 ex
+1902.4010
+
+Altri
+
+30
+
+1902.4090
+
+130
+60
+
+1904.1010
+
+20
+
+25
+
+15
+
+1904.1090
+
+5
+
+13
+
+110
+
+1904.2000
+
+35
+
+5
+
+1904.3000
+
+120
+
+1904.9010
+
+80
+
+1904.9090
+
+100
+
+5
+
+20
+
+3
+
+2
+
+6
+
+5
+
+1905.1010
+
+136
+
+1905.1020
+
+125
+
+10
+
+ex
+1905.2010
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+all’1 % e uguale o
+inferiore al 3 %
+
+35
+
+3
+
+25
+
+ex
 1905.2010
 
 Avente tenore, in peso,
@@ -2897,6 +2807,49 @@ inferiore al 9 %
 8
 
 25
+
+26
+
+10
+5
+
+0.632.401.2
+
+Taluni prodotti agricoli trasformati. Prot. n. 2
+
+Voce tariffaria Osservazioni
+svizzera
+
+Frumento Frumento Segala
+tenero
+duro
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+Latte
+intero in
+polvere
+
+Latte
+Burro
+scremato
+in polvere
+
+Zucchero
+
+Uova
+
+Patate
+fresche
+
+Grasso
+vegetale
+
+Kg di materia prima per 100 kg netti di prodotto finito
 
 ex
 1905.2010
@@ -2957,11 +2910,40 @@ inferiore al 6 %
 
 9
 
-28
+ex
+1905.3110
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 6 % e uguale o
+inferiore al 15 %
+
+50
+
+15
+
+20
+
+3
+
+ex
+1905.3110
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 15 %
+
+50
+
+20
+
+20
+
+27
 
 0.632.401.2
 
-Taluni prodotti agricoli trasformati. Prot. n. 2
+Tariffe doganali
 
 Voce tariffaria Osservazioni
 svizzera
@@ -2996,33 +2978,6 @@ Grasso
 vegetale
 
 Kg di materia prima per 100 kg netti di prodotto finito
-
-ex
-1905.3110
-
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 6 % e uguale o
-inferiore al 15 %
-
-50
-
-15
-
-20
-
-ex
-1905.3110
-
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 15 %
-
-50
-
-20
-
-20
 
 ex
 1905.3190
@@ -3075,48 +3030,6 @@ di materie grasse superiore al 15 %
 
 20
 
-29
-
-3
-
-0.632.401.2
-
-Tariffe doganali
-
-Voce tariffaria Osservazioni
-svizzera
-
-Frumento Frumento Segala
-tenero
-duro
-
-Orzo
-
-Granturco Farina di
-frumento
-tenero
-
-Latte
-intero in
-polvere
-
-Latte
-Burro
-scremato
-in polvere
-
-Zucchero
-
-Uova
-
-Patate
-fresche
-
-Grasso
-vegetale
-
-Kg di materia prima per 100 kg netti di prodotto finito
-
 1905.3210
 
 95
@@ -3153,27 +3066,68 @@ Kg di materia prima per 100 kg netti di prodotto finito
 
 105
 
+28
+
+20
+
+25
+5
+
+0.632.401.2
+
+Taluni prodotti agricoli trasformati. Prot. n. 2
+
+Voce tariffaria Osservazioni
+svizzera
+
+Frumento Frumento Segala
+tenero
+duro
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+Latte
+intero in
+polvere
+
+Latte
+Burro
+scremato
+in polvere
+
+Zucchero
+
+Uova
+
+Patate
+fresche
+
+Grasso
+vegetale
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
 1905.9029
 
 16
+
+95
+
+1905.9031
 
 110
 
 1905.9032
 
 105
-16
-
-25
-5
-
-95
-
-1905.9031
 
 1905.9039
 
-20
+16
 
 95
 
@@ -3217,11 +3171,70 @@ Kg di materia prima per 100 kg netti di prodotto finito
 
 5
 
-30
+1905.9091
+
+5
+
+1905.9092
+
+85
+
+1905.9093
+
+35
+
+ex
+1905.9094
+
+Pangrattato
+
+105
+
+ex
+1905.9094
+
+Diversi dal pangrattato
+
+35
+
+ex
+1905.9095
+
+Pangrattato
+
+105
+
+ex
+1905.9095
+
+Diversi dal pangrattato
+
+50
+
+29
+
+370
+
+35
+10
+
+8
+
+25
+
+8
+
+25
+
+8
+
+25
+
+15
 
 0.632.401.2
 
-Taluni prodotti agricoli trasformati. Prot. n. 2
+Tariffe doganali
 
 Voce tariffaria Osservazioni
 svizzera
@@ -3255,62 +3268,7 @@ fresche
 Grasso
 vegetale
 
-370
-
-35
-
 Kg di materia prima per 100 kg netti di prodotto finito
-
-1905.9091
-
-5
-
-1905.9092
-
-85
-
-1905.9093
-
-35
-
-10
-8
-
-25
-
-8
-
-25
-
-8
-
-ex
-1905.9094
-
-Pangrattato
-
-105
-
-ex
-1905.9094
-
-Diversi dal pangrattato
-
-35
-
-ex
-1905.9095
-
-Pangrattato
-
-105
-
-ex
-1905.9095
-
-Diversi dal pangrattato
-
-50
 
 ex
 2004.1011
@@ -3352,71 +3310,27 @@ semolino o fiocchi
 
 570
 
-31
-
-15
-
-25
-
-0.632.401.2
-
-Tariffe doganali
-
-Voce tariffaria Osservazioni
-svizzera
-
-Frumento Frumento Segala
-tenero
-duro
-
-Orzo
-
-Granturco Farina di
-frumento
-tenero
-
-Latte
-intero in
-polvere
-
-Latte
-Burro
-scremato
-in polvere
-
-Zucchero
-
-Uova
-
-Patate
-fresche
-
-Grasso
-vegetale
-
-Kg di materia prima per 100 kg netti di prodotto finito
-
-2005.2011
-
 5
 
-2005.2012
-
 570
+
+2005.2011
+2005.2012
 
 2
 
 8
 
 2008.1110
+ex
+2101.1210
+
+30
 
 410
 
 2
 25
-
-ex
-2101.1210
 
 Avente tenore, in peso,
 di materie grasse provenienti dal latte uguale o
@@ -3431,25 +3345,6 @@ uguale o superiore al 5 %
 45
 
 15
-
-ex
-2101.1290
-
-Avente tenore, in peso,
-di materie grasse provenienti dal latte uguale o
-superiore all’1,5 %, di
-proteine del latte uguale o
-superiore al 2,5 %, di
-zucchero o di amido
-uguale o superiore al 5 %
-
-10
-
-35
-
-10
-
-32
 
 0.632.401.2
 
@@ -3487,11 +3382,22 @@ fresche
 Grasso
 vegetale
 
-40
-
-3
-
 Kg di materia prima per 100 kg netti di prodotto finito
+
+ex
+2101.1290
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte uguale o
+superiore all’1,5 %, di
+proteine del latte uguale o
+superiore al 2,5 %, di
+zucchero o di amido
+uguale o superiore al 5 %
+
+10
+
+35
 
 ex
 2101.2010
@@ -3524,27 +3430,16 @@ uguale o superiore al 5 %
 35
 
 2104.2000
-ex
-2105.0000
 
-33
+31
 
 5
-Non contenente materie
-grasse provenienti dal
-latte oppure avente
-tenore, in peso, di materie
-grasse provenienti da
-latte uguale o inferiore al
-3 %, non contenente altre
-materie grasse oppure
-avente tenore, in peso,
-di altre materie grasse
-uguale o inferiore al 3 %
 
 10
 
-20
+40
+
+3
 
 0.632.401.2
 
@@ -3588,6 +3483,25 @@ ex
 2105.0000
 
 Non contenente materie
+grasse provenienti dal
+latte oppure avente
+tenore, in peso, di materie
+grasse provenienti da
+latte uguale o inferiore al
+3 %, non contenente altre
+materie grasse oppure
+avente tenore, in peso,
+di altre materie grasse
+uguale o inferiore al 3 %
+
+10
+
+20
+
+ex
+2105.0000
+
+Non contenente materie
 grasse provenienti da
 latte oppure avente
 tenore, in peso, di materie
@@ -3602,42 +3516,9 @@ uguale o inferiore al 10 %
 
 20
 
-7
-
-ex
-2105.0000
-
-Non contenente materie
-grasse provenienti dal
-latte oppure avente
-tenore, in peso, di materie
-grasse provenienti dal
-latte uguale o inferiore al
-3 %, avente tenore, in
-peso, di altre materie
-grasse superiore al 10 %
-
-10
-
-20
-
-13
-
-ex
-2105.0000
-
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 3 % e uguale o
-inferiore al 7 %
-
-10
-
-34
+32
 
 7
-
-20
 
 0.632.401.2
 
@@ -3667,6 +3548,8 @@ in polvere
 
 Zucchero
 
+20
+
 Uova
 
 Patate
@@ -3676,6 +3559,35 @@ Grasso
 vegetale
 
 Kg di materia prima per 100 kg netti di prodotto finito
+
+ex
+2105.0000
+
+Non contenente materie
+grasse provenienti dal
+latte oppure avente
+tenore, in peso, di materie
+grasse provenienti dal
+latte uguale o inferiore al
+3 %, avente tenore, in
+peso, di altre materie
+grasse superiore al 10 %
+
+10
+
+ex
+2105.0000
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 3 % e uguale o
+inferiore al 7 %
+
+10
+
+7
+
+20
 
 ex
 2105.0000
@@ -3705,59 +3617,9 @@ inferiore al 13 %
 
 20
 
-ex
-2105.0000
+33
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 13 %
-
-10
-
-19
-
-20
-
-2106.1011
-
-10
-
-12
-
-10
-
-10
-
-2106.9021
-
-75
-
-2106.9022
-
-55
-
-2106.9023
-
-45
-
-2106.9070
-2106.9081
-
-35
-
-15
-
-1
-
-5
-100
-
-5
-
-5
-10
-
-5
+13
 
 0.632.401.2
 
@@ -3787,6 +3649,10 @@ in polvere
 
 Zucchero
 
+10
+
+20
+
 Uova
 
 Patate
@@ -3798,66 +3664,80 @@ vegetale
 Kg di materia prima per 100 kg netti di prodotto finito
 
 ex
-2106.9085
+2105.0000
 
 Avente tenore, in peso,
 di materie grasse provenienti dal latte superiore
-al 20 % e uguale o
-inferiore al 35 %
+al 13 %
 
-35
-
-40
-
-ex
-2106.9085
-
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 35 % e uguale o
-inferiore al 50 %
-
-50
-
-40
-
-ex
-2106.9086
-
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 20 % e uguale o
-inferiore al 35 %
-
-35
-
-ex
-2106.9086
-
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 35 % e uguale o
-inferiore al 50 %
-
-50
-
-ex
-2106.9087
-
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 3 % e uguale o
-inferiore al 6 %
-
-36
+2106.1011
 
 10
 
-6
+12
+
+19
+
+10
+
+10
+
+2106.9021
+
+75
+
+2106.9022
+
+55
+
+2106.9023
+
+45
+
+2106.9070
+
+15
+
+2106.9081
+
+1
+
+5
+100
 
 5
 
-30
+5
+
+5
+
+10
+
+ex
+2106.9085
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 20 % e uguale o
+inferiore al 35 %
+
+35
+
+40
+
+ex
+2106.9085
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 35 % e uguale o
+inferiore al 50 %
+
+50
+
+40
+
+34
 
 0.632.401.2
 
@@ -3896,6 +3776,42 @@ Grasso
 vegetale
 
 Kg di materia prima per 100 kg netti di prodotto finito
+
+ex
+2106.9086
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 20 % e uguale o
+inferiore al 35 %
+
+35
+
+ex
+2106.9086
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 35 % e uguale o
+inferiore al 50 %
+
+50
+
+ex
+2106.9087
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 3 % e uguale o
+inferiore al 6 %
+
+10
+
+6
+
+5
+
+30
 
 ex
 2106.9087
@@ -3928,6 +3844,46 @@ inferiore al 20 %
 5
 
 30
+
+35
+
+0.632.401.2
+
+Tariffe doganali
+
+Voce tariffaria Osservazioni
+svizzera
+
+Frumento Frumento Segala
+tenero
+duro
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+Latte
+intero in
+polvere
+
+Latte
+Burro
+scremato
+in polvere
+
+Zucchero
+
+Uova
+
+Patate
+fresche
+
+Grasso
+vegetale
+
+Kg di materia prima per 100 kg netti di prodotto finito
 
 ex
 2106.9088
@@ -3968,15 +3924,56 @@ Avente tenore, in peso,
 di materie grasse superiore al 40 % e uguale o
 inferiore al 60 %
 
-37
-
 20
 
 50
 
+ex
+2106.9091
+
+Avente tenore, in peso,
+di materie grasse
+superiore al 60 %
+
+20
+
+70
+
+ex
+2106.9092
+
+Avente tenore, in peso,
+di materie grasse superiore al 10 % e uguale o
+inferiore al 25 %
+
+15
+
+25
+
+6
+
+18
+
+ex
+2106.9092
+
+Avente tenore, in peso,
+di materie grasse superiore al 25 % e uguale o
+inferiore al 40 %
+
+15
+
+25
+
+6
+
+32
+
+36
+
 0.632.401.2
 
-Tariffe doganali
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Voce tariffaria Osservazioni
 svizzera
@@ -4013,45 +4010,6 @@ vegetale
 Kg di materia prima per 100 kg netti di prodotto finito
 
 ex
-2106.9091
-
-Avente tenore, in peso,
-di materie grasse
-superiore al 60 %
-
-20
-
-ex
-2106.9092
-
-Avente tenore, in peso,
-di materie grasse superiore al 10 % e uguale o
-inferiore al 25 %
-
-15
-
-25
-
-6
-
-18
-
-ex
-2106.9092
-
-Avente tenore, in peso,
-di materie grasse superiore al 25 % e uguale o
-inferiore al 40 %
-
-15
-
-25
-
-6
-
-32
-
-ex
 2106.9093
 
 Avente tenore, in peso,
@@ -4082,45 +4040,14 @@ inferiore al 10 %
 60
 
 2106.9095
-2106.9096
-
-38
-
-70
 
 5
+
+2106.9096
+
 40
 
-35
 20
-
-0.632.401.2
-
-Taluni prodotti agricoli trasformati. Prot. n. 2
-
-Voce tariffaria Osservazioni
-svizzera
-
-Frumento Frumento Segala
-tenero
-duro
-
-Orzo
-
-Granturco Farina di
-frumento
-tenero
-
-Latte
-intero in
-polvere
-
-Latte
-Burro
-scremato
-in polvere
-
-Kg di materia prima per 100 kg netti di prodotto finito
 
 ex
 3501.1010
@@ -4154,17 +4081,9 @@ caseiniche
 
 301
 
-39
+37
 
-Zucchero
-
-Uova
-
-Patate
-fresche
-
-Grasso
-vegetale
+35
 
 0.632.401.2
 
@@ -4204,7 +4123,7 @@ dell’altra parte contraente, connessa ad informazioni oggettive riguardanti ir
 o frodi.
 4. L’applicazione della sospensione temporanea è soggetta alle seguenti condizioni:
 
-40
+38
 
 a)
 
@@ -4241,10 +4160,10 @@ lettera a) della presente appendice, la parte contraente in questione è tenuta 
 importatori deve informarli che, per il prodotto in questione, sono state constatate
 sulla base di informazioni oggettive l’assenza di cooperazione e/o frodi o irregolarità.
 
-41
+39
 
 0.632.401.2
 
-42
+40
 
 Tariffe doganali

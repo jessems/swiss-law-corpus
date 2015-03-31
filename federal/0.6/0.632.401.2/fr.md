@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocole n<sup>o</sup> 2 du 22 juillet 1972 concernant certains produits agricoles transformés (avec tableaux)"
 lang: "fr"
-version: "2014-02-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20140222/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20140222-fr-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20150401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20150401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 3 octobre 19722
 Ratification suisse communiquée le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 22 février 2014)
+(Etat le 1er avril 2015)
 
 Art. 1
 
@@ -202,6 +202,7 @@ de cacao; hosties, cachets vides des types utilisés pour médicaments, pains
 similaires
 Autres légumes préparés ou conservés autrement qu’au vinaigre ou à l’acide
 acétique, congelés, autres que les produits du no 2006:
+– Pommes de terre:
 
 .10
 ex .10
@@ -226,7 +227,7 @@ ex .90
 1905
 
 2004
-
+.10
 6
 
 4
@@ -244,11 +245,9 @@ harmonisé
 
 Description des marchandises
 
-.10
 ex .10
 2005
 
-– Pommes de terre:
 – – sous forme de farines, semoules ou flocons
 Autres légumes préparés ou conservés autrement qu’au vinaigre ou à l’acide
 acétique, non congelés, autres que les produits du no 2006:
@@ -326,6 +325,8 @@ ex.90
 3501
 
 .10
+.90
+ex .90
 
 Alcool éthylique non dénaturé d’un titre alcoométrique volumique de moins de
 80 % vol; eaux-de-vie, liqueurs et autres boissons spiritueuses:
@@ -333,30 +334,15 @@ Alcool éthylique non dénaturé d’un titre alcoométrique volumique de moins 
 – – Autres que jus de raisin concentré avec addition d’alcool
 Caséines, caséinates et autres dérivés des caséines; colles de caséine:
 – Caséines
+– Autres:
+– – Autres que colles de caséine
 
 5
 
 0.632.401.2
 
-Code du
-système
-harmonisé
-
-.90
-ex .90
-
-6
-
-Description des marchandises
-
-– Autres:
-– – Autres que colles de caséine
-
 Tarifs douaniers
 
-Produits agricoles transformés. Prot. n° 2
-
-0.632.401.2
 Tableau II7
 
 Produits en libre-échange
@@ -437,14 +423,14 @@ ex .90
 
 7
 
+6
+
 Mis à jour selon l’art. 1 de la D no 2/2006 du Comité mixte Suisse-UE du 31 janv. 2006
 (RO 2006 1163 2797).
 
-7
+Produits agricoles transformés. Prot. n° 2
 
 0.632.401.2
-
-Tarifs douaniers
 
 Code du
 système
@@ -505,6 +491,7 @@ mélasses caramélisés:
 – Autres, y compris le sucre inverti (ou interverti) et autres mélanges de sirops
 de sucres contenant en poids à l’état sec 50 % de fructose:
 – – Maltose chimiquement pur (autre que destiné à l’alimentation)
+Pâte de cacao, même dégraissée
 
 1401
 1402
@@ -535,12 +522,13 @@ ex .00
 .50
 .90
 ex .90
+1803
 
-8
-
-Produits agricoles transformés. Prot. n° 2
+7
 
 0.632.401.2
+
+Tarifs douaniers
 
 Code du
 système
@@ -548,12 +536,10 @@ harmonisé
 
 Désignation des marchandises
 
-1803
 1804
 1805
 1903
 
-Pâte de cacao, même dégraissée
 Beurre, graisse et huile de cacao
 Poudre de cacao, sans addition de sucres ou d’autres édulcorants
 Tapioca et ses succédanés préparés à partir de fécules, sous forme de flocons,
@@ -604,6 +590,8 @@ de saccharose, d’isoglucose, de glucose, d’amidon ou de fécule ou contenant
 en poids moins de 1,5 % de matières grasses provenant du lait, moins
 de 2,5 % de protéines du lait, moins de 5 % de saccharose ou d’isoglucose,
 moins de 5 % de glucose ou d’amidon ou de fécule
+– Chicorée torréfiée et autres succédanés torréfiés du café et leurs extraits,
+essences et concentrés
 
 2001
 .90
@@ -632,7 +620,11 @@ ex .12
 .20
 ex .20
 
-9
+.30
+
+8
+
+Produits agricoles transformés. Prot. n° 2
 
 0.632.401.2
 
@@ -640,45 +632,10 @@ Code du
 système
 harmonisé
 
-.30
-2102
-ex .10
-ex .20
-.30
-2103
-.10
-.30
-ex .30
-.90
-ex .90
-2106
-.10
-ex .10
-2201
-2202
-.10
-.90
-ex.90
-2203
-2205
-2207
-2208
-.20
-.30
-.40
-.50
-.60
-.70
-2209
-
-10
-
-Tarifs douaniers
-
 Désignation des marchandises
 
-– Chicorée torréfiée et autres succédanés torréfiés du café et leurs extraits,
-essences et concentrés
+2102
+
 Levures (vivantes ou mortes); autres micro-organismes monocellulaires morts
 (à l’exception des vaccins du no 3002); poudres à lever préparées:
 – Levures vivantes (autres que la levure de panification et autres que destinées
@@ -725,14 +682,49 @@ alcooliques composées des types utilisés pour la fabrication des boissons:
 Vinaigres comestibles et succédanés de vinaigre comestibles obtenus à partir
 d’acide acétique
 
+ex .10
+ex .20
+.30
+2103
+.10
+.30
+ex .30
+.90
+ex .90
+2106
+.10
+ex .10
+2201
+2202
+.10
+.90
+ex.90
+2203
+2205
+2207
+2208
+.20
+.30
+.40
+.50
+.60
+.70
+2209
+
+9
+
 0.632.401.2
 
-Produits agricoles transformés. Prot. n° 2
+Tarifs douaniers
 
 Tableau III8
 
 Prix de référence intérieurs UE et suisses
 Matière première agricole
+
+Prix de
+référence
+intérieur suisse
 
 Blé tendre
 Blé dur
@@ -750,6 +742,12 @@ Graisse végétale
 
 8
 
+10
+
+Prix de
+référence
+intérieur UE
+
 Art. 4, par. 1
 Appliqué
 du côté suisse
@@ -758,14 +756,6 @@ Art. 3, par. 3
 Appliqué
 du côté UE
 
-Prix de
-référence
-intérieur suisse
-
-Prix de
-référence
-intérieur UE
-
 Différence prix
 de référence
 Suisse/UE
@@ -774,54 +764,58 @@ Différence prix
 de référence
 Suisse/UE
 
-fr. par 100 kg net
+CHF par
+100 kg net
 
-fr. par 100 kg net
+CHF par
+100 kg net
 
-fr. par 100 kg net
+CHF par
+100 kg net
 
-€ par 100 kg net
+€ par
+100 kg net
 
-50.60
+52.35
 –
-42.20
-–
-–
-94.60
-634.10
-421.15
-1068.00
+44.30
 –
 –
-44.10
-–
-
-24.30
-–
-18.95
+93.05
+648.75
+430.00
+1101.55
 –
 –
-46.65
-463.85
-401.20
-521.20
-–
-–
-27.75
+42.05
 –
 
-26.30
+22.60
+–
+19.25
+–
+–
+44.90
+393.20
+350.70
+435.85
+–
+–
+13.35
+–
+
+29.75
 1.20
-23.25
+25.05
 –
 –
-47.95
-170.25
-19.95
-546.80
+48.15
+255.55
+79.30
+665.70
 –
 38.00
-16.35
+28.70
 170.00
 
 0.00
@@ -838,14 +832,12 @@ fr. par 100 kg net
 0.00
 0.00
 
-Nouvelle teneur selon l’art. 1 let. a de la D no 1/2014 du Comité mixte Suisse-UE du
-13 fév. 2014, en vigueur depuis le 22 fév. 2014 (RO 2014 591).
-
-11
+Nouvelle teneur selon l’art. 1 let. a de la D no 1/2015 du Comité mixte Suisse-UE du
+20 mars 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 1173).
 
 0.632.401.2
 
-Tarifs douaniers
+Produits agricoles transformés. Prot. n° 2
 
 Tableau IV9
 
@@ -864,6 +856,37 @@ Matière première agricole
 Montant de base appliqué
 du côté suisse
 (art. 3, par. 2)
+CHF par 100 kg net
+
+€ par 100 kg net
+
+25.00
+1.00
+20.90
+–
+–
+41.00
+215.95
+67.00
+560.60
+–
+32.00
+22.35
+145.00
+
+0.00
+0.00
+0.00
+–
+–
+0.00
+0.00
+0.00
+0.00
+–
+0.00
+0.00
+0.00
 
 Blé tendre
 Blé dur
@@ -881,11 +904,27 @@ Graisse végétale
 
 c)
 
+Le droit de douane pour les produits énumérés dans le tableau ci-dessous est
+égal à zéro.
+N° du tarif douanier suisse10
+
+ex
+
+ex
+
+9
+
+10
+
+Montant de base appliqué
+du côté UE
+(art. 4, par. 2)
+
 1901.9099
 1904.9020
 1905.9040
 2103.2000
-ex 2103.9000
+2103.9000
 2104.1000
 2106.9010
 2106.9024
@@ -893,78 +932,41 @@ ex 2103.9000
 2106.9030
 2106.9040
 2106.9099
-ex 2202.9090
-2208.9010
-2208.9099
-
-10
-
-12
-
-fr. par 100 kg net
-
-€ par 100 kg net
-
-22.00
-1.00
-20.00
-–
-–
-41.00
-145.00
-17.00
-465.00
-–
-32.00
-14.00
-145.00
-
-0.00
-0.00
-0.00
-–
-–
-0.00
-0.00
-0.00
-0.00
-–
-0.00
-0.00
-0.00
-
-Le droit de douane pour les produits énumérés dans le tableau ci-dessous est
-égal à zéro.
-N° du tarif douanier suisse10
-
-9
-
-Montant de base appliqué
-du côté UE
-(art. 4, par. 2)
+2202.9090
 
 Observations
 
 Autres que chutney de mangue liquide
 
-Contenant des composants laitiers des no 0401 et 0402
+Contenant des composants laitiers des no 0401 et
+0402
 
 Mis à jour selon l’art. 1 de la D n° 2/2006 du 31 janv. 2006 du Comité mixte Suisse-UE
 (RO 2006 1163), les art. 1 let. b des D du Comité mixte Suisse-UE no 1/2011 du
-14 janv. 2011 (RO 2011 1217) et no 1/2014 du Comité mixte Suisse-UE du 13 fév. 2014,
-en vigueur depuis le 22 fév. 2014 (RO 2014 591).
+14 janv. 2011 (RO 2011 1217) et no 1/2015 du Comité mixte Suisse-UE du 20 mars 2015,
+en vigueur depuis le 1er avr. 2015 (RO 2015 1173).
 RS 632.10 annexe
+
+11
 
 0.632.401.2
 
-Produits agricoles transformés. Prot. n° 2
+Tarifs douaniers
+
+N° du tarif douanier suisse
+
+Observations
+
+2208.9010
+2208.9099
 
 d)
 
 A compter de l’application du présent Protocole, les droits de douane pour
 les produits énumérés dans le tableau ci-dessous sont réduits à zéro en trois
 étapes annuelles égales.
-N° du tarif douanier
+N° du tarif
+douanier
 suisse
 
 2208.9021
@@ -972,14 +974,15 @@ suisse
 
 e)
 
+12
+
 Droit appliqué à compter Droit appliqué après une
 de l’entrée en vigueur
 année à compter de
 l’entrée en vigueur
 
-Droit appliqué après
-deux années à compter
-de l’entrée en vigueur
+Droit appliqué après deux années à
+compter de l’entrée en vigueur
 
 CHF pour 100 kg brut
 
@@ -1001,12 +1004,9 @@ applicables en Suisse au 1er janvier 2002. Sans préjudice de l’art. 12bis de
 l’accord, les termes du présent tableau ne seront pas affectés par d’éventuels
 changements apportés à la nomenclature du tarif.
 
-13
+Produits agricoles transformés. Prot. n° 2
 
 0.632.401.2
-
-Tarifs douaniers
-
 Appendice au tableau IV
 
 Recettes standards suisses
@@ -1059,6 +1059,8 @@ Sucre
 
 15
 
+Kg de matières premières pour 100 kg net de produits finis
+
 0403.9031
 
 20
@@ -1077,11 +1079,9 @@ Sucre
 
 0403.9061
 
-20
-
-Kg de matières premières pour 100 kg net de produits finis
-
 18
+
+20
 
 20
 
@@ -1113,7 +1113,7 @@ matières grasses provenant du lait excédant 3 %
 
 15
 
-14
+13
 
 œufs
 
@@ -1124,7 +1124,9 @@ fraîches
 Graisse
 végétale
 
-Produits agricoles transformés. Prot. n° 2
+0.632.401.2
+
+Tarifs douaniers
 
 N° du tarif
 Observations
@@ -1133,7 +1135,6 @@ douanier suisse
 Blé
 tendre
 
-0.632.401.2
 Blé
 dur
 
@@ -1236,11 +1237,22 @@ n’excédant pas 15 %
 
 80
 
+ex
+1517.1071
+
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 10 % mais
+n’excédant pas 15 %
+
 15
 
-0.632.401.2
+40
 
-Tarifs douaniers
+14
+
+Produits agricoles transformés. Prot. n° 2
 
 N° du tarif
 Observations
@@ -1249,6 +1261,7 @@ douanier suisse
 Blé
 tendre
 
+0.632.401.2
 Blé
 dur
 
@@ -1283,19 +1296,6 @@ Graisse
 végétale
 
 Kg de matières premières pour 100 kg net de produits finis
-
-ex
-1517.1071
-
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 10 % mais
-n’excédant pas 15 %
-
-15
-
-40
 
 ex
 1517.1079
@@ -1349,9 +1349,24 @@ n’excédant pas 15 %
 
 10
 
-16
+ex
+1517.1099
 
-Produits agricoles transformés. Prot. n° 2
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 10 % mais
+n’excédant pas 15 %
+
+15
+
+10
+
+15
+
+0.632.401.2
+
+Tarifs douaniers
 
 N° du tarif
 Observations
@@ -1360,7 +1375,6 @@ douanier suisse
 Blé
 tendre
 
-0.632.401.2
 Blé
 dur
 
@@ -1395,19 +1409,6 @@ Graisse
 végétale
 
 Kg de matières premières pour 100 kg net de produits finis
-
-ex
-1517.1099
-
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 10 % mais
-n’excédant pas 15 %
-
-15
-
-10
 
 ex
 1517.9010
@@ -1464,19 +1465,40 @@ n’excédant pas 15 %
 
 40
 
-52
-
 1704.9010
 
-17
-
+52
 20
 
 45
 
-0.632.401.2
+1704.9020
 
-Tarifs douaniers
+21
+
+53
+
+1704.9031
+
+16
+
+40
+
+1704.9032
+
+16
+
+10
+
+1704.9041
+
+24
+
+80
+
+16
+
+Produits agricoles transformés. Prot. n° 2
 
 N° du tarif
 Observations
@@ -1485,6 +1507,7 @@ douanier suisse
 Blé
 tendre
 
+0.632.401.2
 Blé
 dur
 
@@ -1519,30 +1542,6 @@ Graisse
 végétale
 
 Kg de matières premières pour 100 kg net de produits finis
-
-1704.9020
-
-21
-
-53
-
-1704.9031
-
-16
-
-40
-
-1704.9032
-
-16
-
-10
-
-1704.9041
-
-24
-
-80
 
 1704.9042
 
@@ -1598,13 +1597,50 @@ Kg de matières premières pour 100 kg net de produits finis
 
 85
 
-18
+1806.2013
+
+45
 
 15
+30
+
+1806.2014
+
+70
 
 10
 
-Produits agricoles transformés. Prot. n° 2
+1806.2015
+
+25
+
+55
+
+1806.2019
+
+70
+
+10
+
+1806.2091
+
+28
+
+50
+
+1806.2092
+
+20
+
+50
+
+17
+
+10
+
+0.632.401.2
+
+Tarifs douaniers
 
 N° du tarif
 Observations
@@ -1613,7 +1649,6 @@ douanier suisse
 Blé
 tendre
 
-0.632.401.2
 Blé
 dur
 
@@ -1648,42 +1683,6 @@ Graisse
 végétale
 
 Kg de matières premières pour 100 kg net de produits finis
-
-1806.2013
-
-45
-
-30
-
-1806.2014
-
-70
-
-10
-
-1806.2015
-
-25
-
-55
-
-1806.2019
-
-70
-
-10
-
-1806.2091
-
-28
-
-50
-
-1806.2092
-
-20
-
-50
 
 1806.2093
 
@@ -1746,57 +1745,9 @@ pas 15 %
 
 8
 
-45
-
 1806.2096
 
-19
-
-0.632.401.2
-
-Tarifs douaniers
-
-N° du tarif
-Observations
-douanier suisse
-
-Blé
-tendre
-
-Blé
-dur
-
-Seigle
-
-Orge
-
-Maïs
-
-Farine
-de blé
-tendre
-
-Lait
-entier en
-poudre
-
-Lait
-Beurre
-écrémé en
-poudre
-
-Sucre
-
-œufs
-
-Pommes
-de terre
-fraîches
-
-Graisse
-végétale
-
-Kg de matières premières pour 100 kg net de produits finis
+45
 
 ex
 1806.2097
@@ -1840,53 +1791,9 @@ pas 20 %
 
 45
 
-1806.3121
-
-45
-
-1806.3129
-
-55
-
-1806.3211
-
-28
-
-50
-
-1806.3212
-
-17
-
-50
-
-1806.3213
-
-9
-
-55
-
-1806.3290
-ex
-1806.9011
-
-20
+18
 
 5
-
-15
-
-55
-D’une teneur en poids de
-graisses excédant 15 %
-
-6
-
-8
-
-45
-
-17
 
 Produits agricoles transformés. Prot. n° 2
 
@@ -1932,6 +1839,52 @@ Graisse
 végétale
 
 Kg de matières premières pour 100 kg net de produits finis
+
+1806.3121
+
+45
+
+1806.3129
+
+15
+
+55
+
+1806.3211
+
+28
+
+50
+
+1806.3212
+
+17
+
+50
+
+1806.3213
+
+9
+
+55
+
+1806.3290
+
+55
+
+ex
+1806.9011
+
+D’une teneur en poids de
+graisses excédant 15 %
+
+6
+
+8
+
+45
+
+17
 
 ex
 1806.9011
@@ -1993,28 +1946,7 @@ pas 15 %
 
 12
 
-ex
-1806.9021
-
-D’une teneur en poids de
-graisses excédant 2 %
-mais n’excédant pas 8 %
-
-45
-
-6
-
-1806.9029
-1901.1011
-
-21
-
-55
-30
-
-50
-
-20
+19
 
 0.632.401.2
 
@@ -2061,6 +1993,29 @@ Graisse
 végétale
 
 Kg de matières premières pour 100 kg net de produits finis
+
+ex
+1806.9021
+
+D’une teneur en poids de
+graisses excédant 2 %
+mais n’excédant pas 8 %
+
+45
+
+1806.9029
+
+6
+
+55
+
+1901.1011
+
+30
+
+50
+
+20
 
 ex
 1901.1012
@@ -2137,38 +2092,14 @@ n’excédant pas 3 %
 4
 
 1901.1021
-1901.1022
+
+20
 
 30
 
 55
-35
 
 18
-
-65
-
-1901.2011
-
-50
-
-10
-
-8
-
-5
-
-1901.2012
-
-50
-
-10
-
-8
-
-5
-
-22
 
 Produits agricoles transformés. Prot. n° 2
 
@@ -2214,6 +2145,32 @@ Graisse
 végétale
 
 Kg de matières premières pour 100 kg net de produits finis
+
+1901.1022
+
+35
+
+65
+
+1901.2011
+
+50
+
+10
+
+8
+
+5
+
+1901.2012
+
+50
+
+10
+
+8
+
+5
 
 1901.2018
 
@@ -2322,7 +2279,7 @@ n’excédant pas 12 %
 
 22
 
-23
+21
 
 25
 
@@ -2471,17 +2428,25 @@ n’excédant pas 12 %
 
 140
 
+20
+
 1901.9031
 
-24
-
 10
-
-20
 
 25
 
 100
+
+1901.9032
+
+15
+
+25
+
+70
+
+22
 
 Produits agricoles transformés. Prot. n° 2
 
@@ -2515,16 +2480,6 @@ Beurre
 écrémé en
 poudre
 
-15
-
-25
-
-70
-
-25
-
-40
-
 Sucre
 
 œufs
@@ -2538,8 +2493,11 @@ végétale
 
 Kg de matières premières pour 100 kg net de produits finis
 
-1901.9032
 1901.9033
+
+25
+
+40
 
 30
 
@@ -2595,6 +2553,8 @@ Kg de matières premières pour 100 kg net de produits finis
 
 1901.9043
 
+10
+
 40
 
 1901.9044
@@ -2634,11 +2594,38 @@ Kg de matières premières pour 100 kg net de produits finis
 
 20
 
-25
+1901.9089
+
+54
 
 10
 
+1901.9091
+
+35
+
+60
+
+5
+
+1901.9092
+
+50
+
+22
+
+25
+
+23
+
+8
+
 15
+15
+
+8
+
+5
 
 0.632.401.2
 
@@ -2677,34 +2664,6 @@ Sucre
 
 œufs
 
-1901.9089
-
-54
-
-10
-
-8
-
-15
-
-8
-
-1901.9091
-
-35
-
-60
-
-5
-
-1901.9092
-
-50
-
-22
-
-25
-
 Pommes
 de terre
 fraîches
@@ -2720,14 +2679,13 @@ Kg de matières premières pour 100 kg net de produits finis
 
 55
 
-20
-
 1901.9094
 
 30
 
 60
 
+20
 20
 
 1901.9095
@@ -2763,7 +2721,10 @@ pommes de terre; autre
 que destiné à
 l’alimentation
 
-26
+ex
+1902.1900
+
+Autres
 
 30
 
@@ -2780,11 +2741,31 @@ l’alimentation
 
 15
 
+30
+
 160
 
-5
-
 30
+
+130
+
+1902.2000
+
+60
+
+20
+
+10
+
+1902.3000
+
+60
+
+20
+
+10
+
+24
 
 Produits agricoles transformés. Prot. n° 2
 
@@ -2832,35 +2813,6 @@ végétale
 Kg de matières premières pour 100 kg net de produits finis
 
 ex
-1902.1900
-
-Autres
-
-30
-
-130
-
-1902.2000
-
-60
-
-20
-
-10
-
-1902.3000
-
-60
-
-20
-
-10
-
-20
-
-10
-
-ex
 1902.4010
 
 Destiné à la consommation humaine
@@ -2874,21 +2826,28 @@ Autres
 30
 
 1902.4090
-1904.1010
 
 130
 60
+
+1904.1010
+
+20
 
 25
 
 15
 
 1904.1090
-1904.2000
+
+5
 
 13
 
 110
+
+1904.2000
+
 35
 
 5
@@ -2907,11 +2866,12 @@ Autres
 
 5
 
-3
-
 5
 
 20
+
+3
+
 2
 
 6
@@ -2926,9 +2886,35 @@ Autres
 
 125
 
-27
+10
 
-5
+ex
+1905.2010
+
+D’une teneur en poids de
+matières grasses provenant du lait excédant 1 %
+mais n’excédant pas 3 %
+
+35
+
+3
+
+25
+
+ex
+1905.2010
+
+D’une teneur en poids de
+matières grasses provenant du lait excédant 3 %
+mais n’excédant pas 9 %
+
+35
+
+8
+
+25
+
+25
 
 10
 
@@ -2977,32 +2963,6 @@ Graisse
 végétale
 
 Kg de matières premières pour 100 kg net de produits finis
-
-ex
-1905.2010
-
-D’une teneur en poids de
-matières grasses provenant du lait excédant 1 %
-mais n’excédant pas 3 %
-
-35
-
-3
-
-25
-
-ex
-1905.2010
-
-D’une teneur en poids de
-matières grasses provenant du lait excédant 3 %
-mais n’excédant pas 9 %
-
-35
-
-8
-
-25
 
 ex
 1905.2010
@@ -3061,7 +3021,52 @@ mais n’excédant pas 6 %
 
 9
 
-28
+ex
+1905.3110
+
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 6 % mais
+n’excédant pas 15 %
+
+50
+
+15
+
+20
+
+3
+
+ex
+1905.3110
+
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 15 %
+
+50
+
+20
+
+20
+
+ex
+1905.3190
+
+D’une teneur en poids
+de matières grasses
+excédant 1 % mais
+n’excédant pas 3 %
+
+50
+
+26
+
+20
+
+2,5
 
 Produits agricoles transformés. Prot. n° 2
 
@@ -3109,49 +3114,6 @@ végétale
 Kg de matières premières pour 100 kg net de produits finis
 
 ex
-1905.3110
-
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 6 % mais
-n’excédant pas 15 %
-
-50
-
-15
-
-20
-
-ex
-1905.3110
-
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 15 %
-
-50
-
-20
-
-20
-
-ex
-1905.3190
-
-D’une teneur en poids
-de matières grasses
-excédant 1 % mais
-n’excédant pas 3 %
-
-50
-
-20
-
-2,5
-
-ex
 1905.3190
 
 D’une teneur en poids
@@ -3192,13 +3154,63 @@ excédant 15 %
 
 20
 
-1905.3210
+20
 
-29
+25
+
+1905.3210
 
 95
 
-3
+1905.3220
+
+40
+
+1905.4010
+
+90
+
+1905.4021
+
+80
+
+5
+
+5
+
+1905.4029
+
+40
+
+25
+
+15
+
+1905.9021
+
+105
+
+1905.9025
+
+105
+
+1905.9029
+
+16
+
+95
+
+1905.9031
+
+110
+
+1905.9032
+
+105
+
+27
+
+5
 
 0.632.401.2
 
@@ -3246,59 +3258,9 @@ végétale
 
 Kg de matières premières pour 100 kg net de produits finis
 
-1905.3220
-
-40
-
-1905.4010
-
-90
-
-1905.4021
-
-80
-
-5
-
-5
-
-1905.4029
-
-40
-
-25
-
-15
-
-1905.9021
-
-105
-
-1905.9025
-
-105
-
-1905.9029
-
-16
-
-110
-
-1905.9032
-
-105
-16
-
-25
-5
-
-95
-
-1905.9031
-
 1905.9039
 
-20
+16
 
 95
 
@@ -3346,57 +3308,6 @@ Kg de matières premières pour 100 kg net de produits finis
 
 5
 
-30
-
-370
-
-35
-
-Produits agricoles transformés. Prot. n° 2
-
-N° du tarif
-Observations
-douanier suisse
-
-Blé
-tendre
-
-0.632.401.2
-Blé
-dur
-
-Seigle
-
-Orge
-
-Maïs
-
-Farine
-de blé
-tendre
-
-Lait
-entier en
-poudre
-
-Lait
-Beurre
-écrémé en
-poudre
-
-Sucre
-
-œufs
-
-Pommes
-de terre
-fraîches
-
-Graisse
-végétale
-
-Kg de matières premières pour 100 kg net de produits finis
-
 1905.9092
 
 85
@@ -3404,6 +3315,8 @@ Kg de matières premières pour 100 kg net de produits finis
 1905.9093
 
 35
+
+370
 
 10
 8
@@ -3464,6 +3377,59 @@ semoules ou flocons
 
 570
 
+28
+
+35
+
+15
+
+25
+
+Produits agricoles transformés. Prot. n° 2
+
+N° du tarif
+Observations
+douanier suisse
+
+Blé
+tendre
+
+0.632.401.2
+Blé
+dur
+
+Seigle
+
+Orge
+
+Maïs
+
+Farine
+de blé
+tendre
+
+Lait
+entier en
+poudre
+
+Lait
+Beurre
+écrémé en
+poudre
+
+Sucre
+
+œufs
+
+Pommes
+de terre
+fraîches
+
+Graisse
+végétale
+
+Kg de matières premières pour 100 kg net de produits finis
+
 ex
 2004.1091
 ex
@@ -3474,34 +3440,271 @@ semoules ou flocons
 Sous forme de farines,
 semoules ou flocons
 
-5
-
-570
-
-5
-
-570
-
-5
-
-570
-
-25
-
 2005.2011
 2005.2012
 
-31
+5
 
-15
+570
+
+5
+
+570
+
+5
+
+570
 
 2
 
 8
 
+2008.1110
+
 410
 
 2
+25
+
+ex
+2101.1210
+
+Contenant en poids
+1,5 % ou plus de matières grasses provenant
+du lait, 2,5 % ou plus de
+protéines du lait, 5 % ou
+plus de sucre ou 5 % ou
+plus d’amidon
+
+20
+
+45
+
+15
+
+ex
+2101.1290
+
+Contenant en poids
+1,5 % ou plus de matières grasses provenant
+du lait, 2,5 % ou plus de
+protéines du lait, 5 % ou
+plus de sucre ou 5 % ou
+plus d’amidon
+
+10
+
+35
+
+10
+
+29
+
+0.632.401.2
+
+Tarifs douaniers
+
+N° du tarif
+Observations
+douanier suisse
+
+Blé
+tendre
+
+Blé
+dur
+
+Seigle
+
+Orge
+
+Maïs
+
+Farine
+de blé
+tendre
+
+Lait
+entier en
+poudre
+
+Lait
+Beurre
+écrémé en
+poudre
+
+Sucre
+
+œufs
+
+Pommes
+de terre
+fraîches
+
+Graisse
+végétale
+
+40
+
+3
+
+Kg de matières premières pour 100 kg net de produits finis
+
+ex
+2101.2010
+
+Contenant en poids
+1,5 % ou plus de matières grasses provenant
+du lait, 2,5 % ou plus de
+protéines du lait, 5 % ou
+plus de sucre ou 5 % ou
+plus d’amidon
+
+20
+
+55
+
+ex
+2101.2090
+
+Contenant en poids
+1,5 % ou plus de matières grasses provenant
+du lait, 2,5 % ou plus de
+protéines de lait, 5 % ou
+plus de sucre ou 5 % ou
+plus d’amidon
+
+10
+
+35
+
+2104.2000
+ex
+2105.0000
+
+30
+
+5
+Ne contenant pas de
+matières grasses provenant du lait ou contenant
+pas plus de 3 % en poids
+de matières grasses
+provenant du lait, ne
+contenant aucune autre
+matière grasse ou contenant pas plus 3 % en
+poids d’autres matières
+grasses
+
+10
+
+20
+
+Produits agricoles transformés. Prot. n° 2
+
+N° du tarif
+Observations
+douanier suisse
+
+Blé
+tendre
+
+0.632.401.2
+Blé
+dur
+
+Seigle
+
+Orge
+
+Maïs
+
+Farine
+de blé
+tendre
+
+Lait
+entier en
+poudre
+
+Lait
+Beurre
+écrémé en
+poudre
+
+Sucre
+
+œufs
+
+Pommes
+de terre
+fraîches
+
+Graisse
+végétale
+
+Kg de matières premières pour 100 kg net de produits finis
+
+ex
+2105.0000
+
+Ne contenant pas de
+matières grasses provenant du lait ou contenant
+pas plus de 3 % en poids
+de matières grasses
+provenant du lait, contenant plus de 3 % mais
+pas plus de 10 %
+d’autres matières grasses
+
+10
+
+20
+
+7
+
+ex
+2105.0000
+
+Ne contenant pas de
+matières grasses provenant du lait ou contenant
+en poids pas plus de 3 %
+de matières grasses
+provenant du lait, contenant plus de 10 % en
+poids d’autres matières
+grasses
+
+10
+
+20
+
+13
+
+ex
+2105.0000
+
+Contenant plus de 3 %
+mais pas plus de 7 % en
+poids de graisses provenant du lait
+
+10
+
+7
+
+20
+
+ex
+2105.0000
+
+Contenant plus de 7 %
+mais pas plus de 10 % en
+poids de graisses provenant du lait
+
+10
+
+11
+
+20
+
+31
 
 0.632.401.2
 
@@ -3549,55 +3752,96 @@ végétale
 
 Kg de matières premières pour 100 kg net de produits finis
 
-2008.1110
-
-25
-
 ex
-2101.1210
+2105.0000
 
-Contenant en poids
-1,5 % ou plus de matières grasses provenant du
-lait, 2,5 % ou plus de
-protéines du lait, 5 % ou
-plus de sucre ou 5 % ou
-plus d’amidon
+Contenant plus de 10 %
+mais pas plus de 13 % en
+poids de graisses provenant du lait
+
+10
+
+14
 
 20
+
+ex
+2105.0000
+
+Contenant plus de 13 %
+en poids de graisses
+provenant du lait
+
+10
+
+19
+
+20
+
+2106.1011
+
+10
+
+12
+
+10
+
+10
+
+2106.9021
+
+75
+
+2106.9022
+
+55
+
+2106.9023
+
+5
 
 45
 
+2106.9070
+
 15
 
-ex
-2101.1290
+2106.9081
 
-Contenant en poids
-1,5 % ou plus de matières grasses provenant du
-lait, 2,5 % ou plus de
-protéines du lait, 5 % ou
-plus de sucre ou 5 % ou
-plus d’amidon
+1
+
+5
+100
+
+5
+
+5
 
 10
+
+ex
+2106.9085
+
+Contenant en poids plus
+de 20 % mais pas plus de
+35 % de matières grasses
+provenant du lait
 
 35
 
-10
+40
 
 ex
-2101.2010
+2106.9085
 
-Contenant en poids
-1,5 % ou plus de matières grasses provenant du
-lait, 2,5 % ou plus de
-protéines du lait, 5 % ou
-plus de sucre ou 5 % ou
-plus d’amidon
+Contenant en poids plus
+de 35 % mais pas plus de
+50 % de matières grasses
+provenant du lait
 
-20
+50
 
-55
+40
 
 32
 
@@ -3644,290 +3888,7 @@ fraîches
 Graisse
 végétale
 
-40
-
-3
-
 Kg de matières premières pour 100 kg net de produits finis
-
-ex
-2101.2090
-
-Contenant en poids
-1,5 % ou plus de matières grasses provenant du
-lait, 2,5 % ou plus de
-protéines de lait, 5 % ou
-plus de sucre ou 5 % ou
-plus d’amidon
-
-2104.2000
-
-10
-
-35
-
-5
-
-ex
-2105.0000
-
-Ne contenant pas de
-matières grasses provenant du lait ou contenant
-pas plus de 3 % en poids
-de matières grasses
-provenant du lait, ne
-contenant aucune autre
-matière grasse ou contenant pas plus 3 % en
-poids d’autres matières
-grasses
-
-10
-
-20
-
-ex
-2105.0000
-
-Ne contenant pas de
-matières grasses provenant du lait ou contenant
-pas plus de 3 % en poids
-de matières grasses
-provenant du lait, contenant plus de 3 % mais
-pas plus de 10 %
-d’autres matières grasses
-
-10
-
-20
-
-33
-
-7
-
-0.632.401.2
-
-Tarifs douaniers
-
-N° du tarif
-Observations
-douanier suisse
-
-Blé
-tendre
-
-Blé
-dur
-
-Seigle
-
-Orge
-
-Maïs
-
-Farine
-de blé
-tendre
-
-Lait
-entier en
-poudre
-
-Lait
-Beurre
-écrémé en
-poudre
-
-Sucre
-
-20
-
-œufs
-
-Pommes
-de terre
-fraîches
-
-Graisse
-végétale
-
-Kg de matières premières pour 100 kg net de produits finis
-
-ex
-2105.0000
-
-Ne contenant pas de
-matières grasses provenant du lait ou contenant
-en poids pas plus de 3 %
-de matières grasses
-provenant du lait, contenant plus de 10 % en
-poids d’autres matières
-grasses
-
-10
-
-ex
-2105.0000
-
-Contenant plus de 3 %
-mais pas plus de 7 % en
-poids de graisses provenant du lait
-
-10
-
-7
-
-20
-
-ex
-2105.0000
-
-Contenant plus de 7 %
-mais pas plus de 10 % en
-poids de graisses provenant du lait
-
-10
-
-11
-
-20
-
-ex
-2105.0000
-
-Contenant plus de 10 %
-mais pas plus de 13 % en
-poids de graisses provenant du lait
-
-10
-
-14
-
-20
-
-ex
-2105.0000
-
-Contenant plus de 13 %
-en poids de graisses
-provenant du lait
-
-10
-
-19
-
-20
-
-2106.1011
-2106.9021
-
-34
-
-10
-
-12
-
-10
-
-10
-75
-
-13
-
-5
-
-Produits agricoles transformés. Prot. n° 2
-
-N° du tarif
-Observations
-douanier suisse
-
-Blé
-tendre
-
-0.632.401.2
-Blé
-dur
-
-Seigle
-
-Orge
-
-Maïs
-
-Farine
-de blé
-tendre
-
-Lait
-entier en
-poudre
-
-Lait
-Beurre
-écrémé en
-poudre
-
-Sucre
-
-œufs
-
-Pommes
-de terre
-fraîches
-
-Graisse
-végétale
-
-Kg de matières premières pour 100 kg net de produits finis
-
-2106.9022
-
-55
-
-2106.9023
-
-45
-
-2106.9070
-
-15
-
-1
-
-2106.9081
-
-5
-100
-
-5
-
-5
-
-10
-
-ex
-2106.9085
-
-Contenant en poids plus
-de 20 % mais pas plus de
-35 % de matières grasses
-provenant du lait
-
-35
-
-40
-
-ex
-2106.9085
-
-Contenant en poids plus
-de 35 % mais pas plus de
-50 % de matières grasses
-provenant du lait
-
-50
-
-40
 
 ex
 2106.9086
@@ -3945,10 +3906,6 @@ ex
 Contenant en poids plus
 de 35 % mais pas plus de
 50 % de matières grasses
-provenant du lait
-Contenant en poids plus
-de 3 % mais pas plus de
-6 % de matières grasses
 provenant du lait
 
 50
@@ -3956,7 +3913,10 @@ provenant du lait
 ex
 2106.9087
 
-35
+Contenant en poids plus
+de 3 % mais pas plus de
+6 % de matières grasses
+provenant du lait
 
 10
 
@@ -3966,6 +3926,53 @@ ex
 
 30
 
+ex
+2106.9087
+
+Contenant en poids plus
+de 6 % mais pas plus de
+12 % de matières grasses
+provenant du lait
+Contenant en poids plus
+de 12 % mais pas plus de
+20 % de matières grasses
+provenant du lait
+Contenant en poids plus
+de 1 % mais pas plus de
+1,5 % de matières
+grasses provenant du lait
+
+10
+
+12
+
+5
+
+30
+
+10
+
+20
+
+5
+
+30
+
+30
+
+30
+
+ex
+2106.9087
+ex
+2106.9088
+
+33
+
+10
+
+5
+
 0.632.401.2
 
 Tarifs douaniers
@@ -4001,6 +4008,12 @@ poudre
 
 Sucre
 
+10
+
+10
+
+30
+
 œufs
 
 Pommes
@@ -4013,68 +4026,12 @@ végétale
 Kg de matières premières pour 100 kg net de produits finis
 
 ex
-2106.9087
-
-Contenant en poids plus
-de 6 % mais pas plus de
-12 % de matières grasses
-provenant du lait
-
-10
-
-12
-
-5
-
-30
-
-ex
-2106.9087
-
-Contenant en poids plus
-de 12 % mais pas plus de
-20 % de matières grasses
-provenant du lait
-
-10
-
-20
-
-5
-
-30
-
-ex
-2106.9088
-
-Contenant en poids plus
-de 1 % mais pas plus de
-1,5 % de matières
-grasses provenant du lait
-
-10
-
-5
-
-30
-
-30
-
-ex
 2106.9088
 
 Contenant en poids plus
 de 1,5 % mais pas plus
 de 3 % de matières
 grasses provenant du lait
-
-10
-
-10
-
-30
-
-30
 
 ex
 2106.9091
@@ -4098,53 +4055,6 @@ grasses
 20
 
 70
-
-36
-
-Produits agricoles transformés. Prot. n° 2
-
-N° du tarif
-Observations
-douanier suisse
-
-Blé
-tendre
-
-0.632.401.2
-Blé
-dur
-
-Seigle
-
-Orge
-
-Maïs
-
-Farine
-de blé
-tendre
-
-Lait
-entier en
-poudre
-
-Lait
-Beurre
-écrémé en
-poudre
-
-Sucre
-
-œufs
-
-Pommes
-de terre
-fraîches
-
-Graisse
-végétale
-
-Kg de matières premières pour 100 kg net de produits finis
 
 ex
 2106.9092
@@ -4203,48 +4113,18 @@ de 5 % mais pas plus de
 10
 
 2106.9094
-
-60
-
 2106.9095
 
+34
+
+60
 5
-
-2106.9096
-
-40
-
-20
-
-ex
-3501.1010
-ex
-3501.1090
-
-Autres que les colles de
-caséine
-Autres que les colles de
-caséine
-
-301
-
-ex
-3501.9010
-
-Autres que les colles de
-caséine
-
-301
-
-37
 
 35
 
-301
+30
 
-0.632.401.2
-
-Tarifs douaniers
+Produits agricoles transformés. Prot. n° 2
 
 N° du tarif
 Observations
@@ -4253,6 +4133,7 @@ douanier suisse
 Blé
 tendre
 
+0.632.401.2
 Blé
 dur
 
@@ -4275,21 +4156,51 @@ Beurre
 écrémé en
 poudre
 
+Sucre
+
+œufs
+
 Kg de matières premières pour 100 kg net de produits finis
 
-ex
-3501.9090
+2106.9096
 
-38
+40
+
+20
+
+ex
+3501.1010
 
 Autres que les colles de
 caséine
 
 301
 
-Sucre
+ex
+3501.1090
 
-œufs
+Autres que les colles de
+caséine
+
+301
+
+ex
+3501.9010
+
+Autres que les colles de
+caséine
+
+301
+
+ex
+3501.9090
+
+Autres que les colles de
+caséine
+
+301
+
+35
 
 Pommes
 de terre
@@ -4300,7 +4211,7 @@ végétale
 
 0.632.401.2
 
-Prot. n° 2 concernant certains produits agricoles transformés
+Tarifs douaniers
 
 Appendice du protocole n° 2
 
@@ -4334,6 +4245,9 @@ apparaître une augmentation rapide, sans explication satisfaisante, de l’entr
 marchandises dépassant le niveau habituel de la capacité de production et
 d’exportation de l’autre Partie contractante.
 4. L’application d’une suspension temporaire est soumise aux conditions suivantes:
+
+36
+
 a)
 
 La Partie contractante qui a constaté, sur la base d’informations objectives,
@@ -4350,12 +4264,11 @@ acceptable dans un délai de 3 mois suivant la notification, la Partie contracta
 pertinent du ou des produit(s) concerné(s). Une suspension temporaire est
 notifiée sans délai au comité mixte.
 
-39
+Produits agricoles transformés. Prot. n° 2
 
-0.632.401.2
 c)
 
-Tarifs douaniers
+0.632.401.2
 
 Les suspensions temporaires prévues par le présent appendice ne peuvent
 aller au-delà de ce qui est nécessaire pour protéger les intérêts financiers de
@@ -4371,4 +4284,10 @@ importateurs dans son journal officiel. L’avis aux importateurs devrait indiqu
 pour le produit concerné, il a été constaté, sur la base d’informations objectives, un
 défaut de coopération administrative et/ou des irrégularités ou une fraude.
 
-40
+37
+
+0.632.401.2
+
+38
+
+Tarifs douaniers
