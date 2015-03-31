@@ -3,772 +3,698 @@ jurisdiction: "ZH"
 number: "415.21"
 title: "Personalverordnung der Universität Zürich"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/127425/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/127427/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22762"
 format: "pdf"
 ---
 
-Personalverordnung der Universität Zürich
+Personalverordnung der Universität Zürich (PVO-UZH)
 
 415.21
 
 Personalverordnung
-der Universität Zürich
-(vom 5. November 1999)1
-Der Universitätsrat beschliesst:
+der Universität Zürich (PVO-UZH)
+(vom 29. September 2014)1, 2
+Der Universitätsrat,
+gestützt auf § 11 Abs. 2 des Universitätsgesetzes (UniG) vom 15. März
+19986,
+beschliesst:
 
-1. Teil: Geltungsbereich und Zuständigkeiten
-§ 1. 1 Dieser Verordnung untersteht das Personal der Universität Geltungsbereich
-Zürich im öffentlichrechtlichen Arbeitsverhältnis.
-2 Auftragsverhältnisse, insbesondere Lehrauftragsverhältnisse von
-nebenamtlichen Dozentinnen und Dozenten, regelt der Universitätsrat, soweit diese Verordnung keine Bestimmungen enthält.
-§ 2. Soweit die Universitätsordnung6 und diese Verordnung keine Verhältnis zum
-abweichenden Regelungen treffen, ist das allgemeine kantonale Per- allgemeinen
-Personalrecht
-sonalrecht3 anwendbar.
-§ 3. Die im allgemeinen Personalrecht3 den Direktionen zuge- Zuständigkeit
-wiesenen Kompetenzen werden von der Universitätsleitung ausgeübt. im allgemeinen
-Personalrecht
+1. Abschnitt: Allgemeines
+§ 1. Dieser Verordnung untersteht das Personal der Universität Geltungsbereich
+im öffentlich-rechtlichen Arbeitsverhältnis.
+§ 2. Soweit die Universitätsordnung der Universität Zürich vom Verhältnis zum
+4. Dezember 1998 (UniO)7 und diese Verordnung keine abweichenden allgemeinen
+Regelungen treffen, ist das allgemeine kantonale Personalrecht anwend- Personalrecht
+bar.
+§ 3. 1 Überträgt das Personalrecht des Kantons Zürich die Zustän- Zuständigkeiten
+digkeit den Direktionen oder der Staatskanzlei, ist die Universitätslei- a. Im
+Allgemeinen
+tung zuständig.
+2 Universitätsrat und Universitätsleitung können im Rahmen des
+Gesetzes ihre Zuständigkeiten ganz oder teilweise an ihnen nachgeordnete Stellen delegieren.
+§ 4. Der Universitätsrat beschliesst über:
+b. Universitätsa. die Ernennung, Beförderung sowie Entlassung und den Rücktritt rat
+von Mitgliedern der Universitätsleitung sowie von Professorinnen
+und Professoren,
+b. die Verlängerung oder Aufhebung der Befristung von Professuren
+ad personam,
+c. die Verlängerung von Assistenzprofessuren.
+§ 5. 1 Die Universitätsleitung stellt das Universitätspersonal an. c. Universitäts2 Sie ernennt die Vorsteherinnen und Vorsteher sowie die Direk- leitung
+torinnen und Direktoren von Instituten, Kliniken und weiteren Organisationseinheiten. Für die Medizinische Fakultät ist § 6 UniG massgebend.
 
-§ 4. Universitätsrat und Universitätsleitung können im Rahmen Delegation von
-des Gesetzes ihre Zuständigkeiten ganz oder teilweise an ihnen nach- Zuständigkeiten
-geordnete Stellen delegieren.
-§ 5. 1 Das Anstellungsorgan für das Universitätspersonal ist die Anstellungsorgan
-Universitätsleitung.
-2 Ernennung, Beförderung sowie Entlassung und Rücktritt von Mitgliedern der Universitätsleitung sowie von Professorinnen und Professoren beschliesst der Universitätsrat.
-3 Die Beförderung von Professorinnen und Professoren innerhalb
-der Lohnklasse erfolgt durch die Universitätsleitung.
-§ 6. 1 Die Universitätsleitung ist für die Ernennung der Vorstehe- Institutsleitung
-rinnen und Vorsteher sowie der Direktorinnen und Direktoren von
-Instituten, Kliniken und weiteren Organisationseinheiten zuständig.
-2 Vorbehalten bleibt für die Medizinische Fakultät die Regelung
-gemäss § 6 Universitätsgesetz5.
-§ 7. 1 Die Universitätsleitung ist für die Festsetzung und Ände- Stellenpläne
-rung von Stellenplänen der Universität zuständig.
-
-1. 1. 08 - 59
+1. 4. 15 - 88
 
 1
 
 415.21
 
-Personalverordnung der Universität Zürich
+Personalverordnung der Universität Zürich (PVO-UZH)
 
-2
+3 Sie beschliesst über die individuelle Lohnerhöhung von Professorinnen und Professoren innerhalb der Lohnklasse.
+4 Sie regelt Anstellungsverhältnisse von Dozentinnen und Dozenten gemäss §§ 11–18 UniO.3
 
-Der Universitätsrat ist zuständig für
-1. die Schaffung neuer Stellen, für die das allgemeine Personalrecht
-keine Richtpositionen vorsieht,
-2. die Genehmigung neuer Stellen, die eine finanzielle Mehrbelastung bewirken,
-3. die Einreihung von Stellen ab Klasse 24.
-Sozialplan
-und Abfindung
+Stellenbudget
 
-§ 8. 1 Der Universitätsrat legt bei Kündigungen infolge Stellenabbaus unter Beizug der Personalverbände den Sozialplan fest.
-2 Das Anstellungsorgan legt die Abfindung gemäss § 26 Personalgesetz2 fest. Der Universitätsrat legt die Abfindung für die Rektorin
-oder den Rektor, die Verwaltungsdirektorin oder den Verwaltungsdirektor sowie die Professorinnen und Professoren fest.
+§ 6. 1 Die Universitätsleitung setzt für die universitären Einheiten
+das Stellenbudget fest. Dieses enthält die Anzahl der Stellen, geordnet
+nach folgenden Kategorien:
+a. Professuren,
+b. Mittelbau,
+c. administratives und technisches Personal.
+2 Die Anstellungen erfolgen in der Regel gemäss den Richtpositionen und Lohnklassen.
+3 Der Universitätsrat ist zuständig für
+a. die Schaffung neuer Stellen, für die das allgemeine Personalrecht
+keine Richtposition vorsieht,
+b. die Bewilligung neuer Stellen, die eine finanzielle Mehrbelastung
+bewirken.
 
-2. Teil: Arbeitsverhältnis
-1. Abschnitt: Art und Begründung der Anstellung
+Sozialplan und
+Abfindung
+
+§ 7. 1 Bei Kündigungen infolge Stellenabbaus legt der Universitätsrat unter Beizug der Personalverbände den Sozialplan fest.
+2 Die Abfindung gemäss § 26 des Personalgesetzes4 legt fest:
+a. der Universitätsrat für Mitglieder der Universitätsleitung sowie für
+Professorinnen und Professoren,
+b. die Universitätsleitung für das übrige Universitätspersonal.
+
+2. Abschnitt: Das Arbeitsverhältnis
 Rechtsnatur
-des Arbeitsverhältnisses
 
-§ 9. 1 Das Arbeitsverhältnis ist in der Regel öffentlichrechtlich
-und durch Verfügung begründet.
-2 Die privatrechtliche Anstellung ist in besonderen Fällen zulässig,
-namentlich für Personal, dessen Lohn durch Drittmittel finanziert wird.
-3 Das Arbeitsverhältnis ist privatrechtlich, wenn es durch einen
-privatrechtlichen Vertrag begründet wird.
+§ 8. 1 Das Arbeitsverhältnis ist in der Regel öffentlich-rechtlich
+und wird durch Verfügung begründet.
+2 Es kann in besonderen Fällen durch einen privatrechtlichen Vertrag begründet werden.
 
-Genehmigungsvorbehalt
-
-§ 10. Anstellungsverträge, die von nachgeordneten Stellen abgeschlossen werden, sind von der Universitätsleitung zu genehmigen.
-§ 11. Offene Stellen sind in der Regel auszuschreiben.
-
-Ausschreibung
-
-2. Abschnitt: Dauer und Beendigung der Anstellung
 Grundsatz
 
-§ 12. 1 Das Arbeitsverhältnis wird befristet oder unbefristet begründet.
-2 Befristete Arbeitsverhältnisse sind grundsätzlich für längstens ein
-Jahr zulässig. Wird das Arbeitsverhältnis weitergeführt, so gilt es als
-unbefristet. Die §§ 12 a, 13 und 14 bleiben vorbehalten.12
-3 Für zeitlich begrenzte Aufgaben, wie Forschungsprojekte, Nachwuchsförderung, kann eine längere Frist vereinbart werden.
-4 Die Möglichkeit der Kündigung bleibt in allen Fällen vorbehalten.
+§ 9. 1 Das Arbeitsverhältnis wird befristet oder unbefristet begründet.
+2 Jedes Arbeitsverhältnis ist kündbar.
+
 2
 
-Personalverordnung der Universität Zürich
+Personalverordnung der Universität Zürich (PVO-UZH)
 
 415.21
 
-§ 12 a.15 Die Stellen von ordentlichen und ausserordentlichen Professorinnen
-Professorinnen und Professoren ad personam sind in der Regel auf und Professoren
-sechs Jahre befristet. Eine Verlängerung um jeweils in der Regel sechs ad personam
-Jahre ist möglich.
-§ 13. Die Stellen von Assistenzprofessorinnen und -professoren Assistenzsind auf drei Jahre befristet. Verlängerungen um in der Regel ein bis professorinnen
-drei Jahre, in besonderen Fällen auf maximal neun Jahre, sind möglich. und
--professoren
-§ 14. 1 Die Qualifikationsstellen von Assistierenden und Dokto- Qualifikationsrierenden sind in der Regel auf maximal drei Jahre befristet. Verlänge- stellen im
-Mittelbau
-rungen auf maximal sechs Jahre sind möglich.15
-2 Die Qualifikationsstellen von Oberassistierenden sind in der
-Regel auf maximal sechs Jahre befristet. Verlängerungen auf maximal
-neun Jahre sind möglich.
-3 Die Fakultäten regeln die Einzelheiten, insbesondere bezüglich
-des Beschäftigungsgrades, nach Massgabe der besonderen Verhältnisse in ihrem Bereich.
-§ 15. 1 Die ersten drei Monate des Arbeitsverhältnisses gelten als Probezeit
-Probezeit.
-2 Für Professorinnen und Professoren besteht keine Probezeit.
-§ 16. 1 Das Arbeitsverhältnis kann jeweils auf Ende eines Monats Kündigungstermine
-gekündigt werden.
-2 Arbeitsverhältnisse von Professorinnen und Professoren können
-nur auf das Ende eines Semesters, das heisst auf Ende Januar oder
-Ende Juli, gekündigt werden.15
-§ 17. 1 Die Kündigungsfrist bei Arbeitsverhältnissen von Profes- Kündigungsfrist
-für
-sorinnen und Professoren beträgt ein Jahr.
-Professorinnen
-2 Assistenzprofessorinnen und Assistenzprofessoren haben das
-und Professoren
-Recht, die Universität ohne Kündigungsfrist auf das Ende eines akademischen Semesters zu verlassen.
+§ 10. 1 Ein befristetes Arbeitsverhältnis dauert in der Regel längs- Befristete
+tens ein Jahr. Wird es danach weitergeführt, gilt es als unbefristet. § 10 Arbeitsverhältnisse
+Abs. 2 sowie §§ 11–17 bleiben vorbehalten.
+a. Im
+2 Ein Arbeitsverhältnis für eine zeitlich oder finanziell begrenzte
+Allgemeinen
+Aufgabe, wie ein Forschungsprojekt oder die Nachwuchsförderung,
+kann auf längstens drei Jahre befristet werden. Es kann jeweils um bis
+zu drei Jahre bis zu einer Gesamtdauer von längstens neun Jahren verlängert werden.
+§ 11. 1 Die Arbeitsverhältnisse von ordentlichen und ausserordent- b. Professorinlichen Professorinnen und Professoren ad personam werden in der nen und
+Professoren
+Regel auf sechs Jahre befristet.
+ad personam
+2 Eine Verlängerung ist mehrmals möglich. Sie erfolgt in der Regel
+um sechs Jahre.
+§ 12. 1 Arbeitsverhältnisse von Assistenzprofessorinnen und -pro- c. Assistenzfessoren sind auf drei Jahre befristet. Sie können um ein bis drei Jahre professorinnen
+und -professoren
+verlängert werden.
+2 Auf begründeten Antrag können Arbeitsverhältnisse von Assistenzprofessorinnen und -professoren bis zu einer Gesamtdauer von
+längstens neun Jahren verlängert werden, wenn die wissenschaftliche
+Arbeit insbesondere aus familiären, gesundheitlichen oder militärischen
+Gründen langfristig verzögert wurde.
+§ 13. Arbeitsverhältnisse von Förderungsprofessorinnen und -pro- d. Förderungsfessoren sind befristet. Die Dauer der Anstellung richtet sich nach dem professorinnen
+und FörderungsFörderprojekt.
+professoren
+§ 14. Arbeitsverhältnisse von Gastprofessorinnen und -professo- e. Gastprofessorinnen und
+ren dauern mindestens einen Monat und längstens ein Jahr.
 
-3. Abschnitt: Versetzung
-§ 18. 1 Das Anstellungsorgan kann Angestellte, wenn es der Dienst Grundsatz
-oder der wirtschaftliche Personaleinsatz erfordert, im Rahmen der
-Zumutbarkeit versetzen.
-2 Eine tiefere Einstufung wird erst nach Ablauf der regulären Kündigungsfrist wirksam.
+Gastprofessoren
 
-1. 1. 08 - 59
+1
+
+§ 15.
+Arbeitsverhältnisse von Assistierenden und Doktorieren- f. Qualifikationsden sind in der Regel auf längstens drei Jahre befristet. Sie können um stellen im
+jeweils ein Jahr bis zu einer Gesamtdauer von sechs Jahren verlängert Mittelbau
+werden.
+2 Arbeitsverhältnisse von Postdoktorierenden sind auf längstens drei
+Jahre befristet. Sie können bis zu einer Gesamtdauer von sechs Jahren
+verlängert werden.
+3 Arbeitsverhältnisse von Oberassistierenden sind in der Regel auf
+längstens drei Jahre befristet. Sie können um jeweils bis zu drei Jahre
+bis zu einer Gesamtdauer von neun Jahren verlängert werden. Die Anstellungszeit als Postdoktorierende wird angerechnet.
+
+1. 4. 15 - 88
 
 3
 
 415.21
 
-Personalverordnung der Universität Zürich
+Personalverordnung der Universität Zürich (PVO-UZH)
 
-3 Die Versetzung von Professorinnen und Professoren ist nur
-zumutbar, wenn sie innerhalb des Lehrgebietes erfolgt.
+4 Arbeitsverhältnisse von Inhaberinnen und Inhabern von Qualifikationsstellen können auf begründeten Antrag über die in Abs. 1–3
+festgelegte Gesamtdauer hinaus angemessen verlängert werden, wenn
+die wissenschaftliche Arbeit insbesondere aus familiären, gesundheitlichen oder militärischen Gründen langfristig verzögert wurde.
+5 Die Fakultäten regeln die Einzelheiten, insbesondere bezüglich
+des Beschäftigungsgrades, unter Berücksichtigung der besonderen Verhältnisse in ihrem Bereich.
 
-3. Teil: Rechte und Pflichten des Personals
-1. Abschnitt: Lohn
-A. Allgemeines
-Grundsatz
+g. Hilfsassistierende
 
-§ 19. 1 Die lohnmässige Einreihung des Personals der Universität
-richtet sich nach den Grundsätzen und nach dem Lohnsystem des
-allgemeinen Personalrechts3. In besonderen Fällen kann davon abgewichen werden.
-2 Bei der individuellen Einstufung werden bisherige Tätigkeit, Erfahrung und spezielle Qualifikationen berücksichtigt.
+§ 16. Studierende, die Hilfsarbeiten für Professorinnen und Professoren, Institute oder Fakultäten ausführen, werden befristet angestellt.
 
-Rektorin
-oder Rektor
+h. Weiteres
+Lehrpersonal
 
-§ 20. Die Rektorin oder der Rektor wird in der Lohnklasse 29
-eingereiht. Der Universitätsrat regelt die Funktionszulage.
+§ 17.3 1 Für Lehrtätigkeiten, die nicht bereits im Rahmen einer
+anderen Anstellung an der Universität entschädigt werden, wird die
+Anstellung in der Regel auf ein akademisches Semester (sechs Monate)
+befristet. In begründeten Fällen ist eine längere Anstellung möglich.
+2 Haben diese Anstellungen insgesamt zwölf akademische Semester
+gedauert und fand die Lehrtätigkeit jeweils mindestens während eines
+Semesters pro Jahr statt, gilt die nächste Anstellung als unbefristet.
+3 Die Universitätsleitung regelt Einzelheiten und Ausnahmen, insbesondere im Sinne von § 13 Abs. 2 des Personalgesetzes4, und bestimmt
+die vertraglichen Bedingungen der Ausnahmefälle.
 
-Zuständigkeit
+Sonderregelungen für Professorinnen und
+Professoren
+a. Probezeit
 
-§ 21. 1 Die Einstufung des Universitätspersonals erfolgt durch
-das Anstellungsorgan.
-2 Die Einstufung der Rektorin oder des Rektors sowie der Verwaltungsdirektorin oder des Verwaltungsdirektors erfolgt durch den
-Universitätsrat.
+§ 18. Für Professorinnen und Professoren besteht keine Probezeit.
 
-B. Dozentinnen und Dozenten
-Professorinnen
+b. Beendigung
+des Arbeitsverhältnisses
+
+§ 19. 1 Arbeitsverhältnisse von Professorinnen und Professoren
+können auf das Ende eines akademischen Semesters (31. Januar und
+31. Juli) gekündigt werden.
+2 Die Kündigungsfrist beträgt ein Jahr.
+3 Assistenzprofessorinnen und Assistenzprofessoren haben das
+Recht, die Universität ohne Kündigungsfrist auf Ende eines akademischen Semesters zu verlassen.
+
+Versetzung
+
+§ 20. 1 Universitätspersonal kann vom für die Anstellung zuständigen Organ versetzt werden, wenn
+a. es der Betrieb oder der wirtschaftliche Personaleinsatz erfordert
 und
-Professoren12
-
-§ 22. Die Professorinnen und Professoren werden entsprechend
-den folgenden Lohnklassen eingereiht:
-1. ordentliche Professorinnen und Professoren: Klasse 27,
-2. ausserordentliche Professorinnen und Professoren: Klasse 26,
-3. Assistenzprofessorinnen und -professoren: Klasse 24,
-4.10 SNF-Förderungsprofessorinnen und -professoren: Klasse 24.
-
-Funktionszulagen
-
-§ 23. 1 Der Universitätsrat regelt die Funktionszulagen für Professorinnen und Professoren, insbesondere für
-1. die Prorektorinnen und Prorektoren,
-2. die Dekaninnen und Dekane sowie die Prodekaninnen und Prodekane,
+b. die Versetzung zumutbar ist.
 
 4
 
-Personalverordnung der Universität Zürich
+Personalverordnung der Universität Zürich (PVO-UZH)
 
 415.21
 
-3. die Vorsteherinnen und Vorsteher sowie die Direktorinnen und
-Direktoren von Instituten, Kliniken und weiteren Organisationseinheiten.
-2 Vorbehalten bleibt für die Medizinische Fakultät die Regelung
-gemäss § 6 Universitätsgesetz5.
-§ 24.13
-§ 25. Die Rechtsstellung der Privatdozentinnen und Privatdozen- Privatdozenten richtet sich nach dem Universitätsgesetz5 und der Universitätsord- tinnen und
-Privatdozenten
-nung6.
-§ 26. 1 Die mit der Fakultät vereinbarte Lehrtätigkeit der Privat- Entschädigung
-dozentinnen und Privatdozenten wird als Lehrauftrag entschädigt, der Privatfalls sie nicht im Rahmen der Anstellung oder anderweitig geregelt ist. dozentinnen
-und Privat2 Den Privatdozentinnen und Privatdozenten wird für ihre nicht im dozenten
-Lehrauftrag gehaltenen Lehrveranstaltungen eine Entschädigung ausgerichtet.
-3 Die Höhe der Entschädigungen wird durch den Universitätsrat
-festgelegt.
-4 Nach Vollendung des 65. Altersjahres bzw. – mit Bewilligung der
-Fakultät – nach Vollendung des 67. Altersjahres wird die Entschädigung in der Regel nicht mehr ausgerichtet.
-§ 26 a.10 Die Entschädigung für die Lehrtätigkeit von klinischen Klinische
-Dozentinnen
-Dozentinnen und Dozenten regelt der Universitätsrat.
+2 Die Versetzung von Professorinnen und Professoren ist nur zumutbar, wenn sie innerhalb des Lehrgebietes erfolgt.
+3 Eine tiefere Lohneinstufung als Folge der Versetzung wird erst
+nach Ablauf der regulären Kündigungsfrist wirksam.
 
+3. Abschnitt: Rechte und Pflichten des Universitätspersonals
+A. Lohn
+§ 21. Die lohnmässige Einreihung des Personals der Universität Grundsatz
+richtet sich nach den Grundsätzen und nach dem Lohnsystem des allgemeinen Personalrechts. In besonderen Fällen kann davon abgewichen
+werden.
+§ 22. Die Rektorin oder der Rektor wird in die Lohnklasse 29 Rektorin oder
+Rektor
+eingereiht. Der Universitätsrat legt die Funktionszulage fest.
+§ 23. 1 Die Professorinnen und Professoren werden wie folgt ein- Dozentinnen
 und Dozenten
+gereiht:
+a. Professorina. ordentliche Professorinnen und Professoren: Lohnklasse 27,
+nen und Profesb. ausserordentliche Professorinnen und Professoren: Lohnklasse 26, soren
+c. Assistenzprofessorinnen und -professoren: Lohnklasse 24,
+d. Förderungsprofessorinnen und -professoren: Lohnklasse 24.
+2 Der Universitätsrat regelt die Funktionszulagen für Professorinnen und Professoren, insbesondere für
+a. die Prorektorinnen und Prorektoren,
+b. die Dekaninnen und Dekane sowie die Prodekaninnen und Prodekane,
+d. die Vorsteherinnen und Vorsteher sowie die Direktorinnen und
+Direktoren von Instituten, Kliniken und weiteren Organisationseinheiten.
+3 Für die Medizinische Fakultät ist § 6 UniG massgebend.
+§ 24. 1 Der Universitätsrat regelt die Entschädigung für die Dozen- b. Dozentinnen
+tinnen und Dozenten gemäss §§ 11–18 der Universitätsordnung7, falls und Dozenten
+gemäss §§ 11–18
+sie nicht im Rahmen einer Anstellung oder anderweitig geregelt ist.
+der Universi2 Die Entschädigung wird bis zur Vollendung des 65. Altersjahres tätsordnung
+ausgerichtet. Liegt eine Bewilligung der Fakultät vor, kann sie bis zur
+Vollendung des 67. Altersjahres ausgerichtet werden.
 
-§ 27. Die Entschädigung für die Lehrtätigkeit von Lehrbeauf- Lehrbeauftragte
-tragten regelt der Universitätsrat.
-
-C. Mittelbau
-§ 28. 1 Die Oberassistierenden werden entsprechend den Klassen Oberassistierende
-19 bis 21 eingereiht.
-2 Habilitierte Oberassistierende werden entsprechend den Klassen
-20 bis 22 eingereiht.
-§ 29. Assistierende ohne Abschluss werden entsprechend den Assistierende
-Klassen 8 bis 10, Assistierende mit dem Lizenziats- oder Diplomabschluss entsprechend der Klasse 17 und Assistierende mit Promotion entsprechend der Klasse 18 eingereiht.
-
-1. 1. 08 - 59
+1. 4. 15 - 88
 
 5
 
 415.21
 
-Personalverordnung der Universität Zürich
+Personalverordnung der Universität Zürich (PVO-UZH)
 
-Doktorierende
+c. Gastprofessorinnen und
+Gastprofessoren
 
-§ 29 a.14 Personen, die als Doktorierende an der Universität angestellt sind, werden entsprechend den Entschädigungsansätzen des
-Schweizerischen Nationalfonds entlöhnt.
+§ 25. Gastprofessorinnen und Gastprofessoren erhalten im Rahmen einer Anstellung in der Regel eine Entschädigung gemäss Lohnklasse 24. Sind sie nicht angestellt, kann ihnen eine Entschädigung
+gemäss § 24 ausgerichtet werden.
 
-Inhaberinnen
-und Inhaber
-wissenschaftlicher Stabsstellen
+Mittelbau
+a. Oberassistierende
 
-§ 30. 1 Die wissenschaftlichen Abteilungsleiterinnen und -leiter
-werden entsprechend den Klassen 21 bis 23 eingereiht.
-2 Die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter werden
-entsprechend den Klassen 17 bis 20 eingereiht.
+§ 26. Oberassistierende werden in die Lohnklassen 19–22 eingereiht.
 
-2. Abschnitt: Arbeitszeit
-Zeitbuchhaltung
+b. Postdoktorierende
 
-§ 31. 1 Für Angehörige des Lehrkörpers und des Mittelbaus besteht eine Pflicht zur Führung einer persönlichen Zeitbuchhaltung nur
-auf Anordnung des Anstellungsorgans.
-2 Angehörige des administrativen und technischen Personals kann
-das Anstellungsorgan von der Pflicht zur Führung einer persönlichen
-Zeitbuchhaltung entbinden.
-3 Das Recht des gesamten Personals auf Führung einer Zeitbuchhaltung und monatliche Kenntnisnahme durch die oder den Vorgesetzten nach Massgabe des allgemeinen Personalrechts3 bleibt vorbehalten.
+§ 27. Postdoktorierende werden in Lohnklasse 18 eingereiht.
 
-3. Abschnitt: Rahmenpflichtenheft für Inhaberinnen und Inhaber
-von Qualifikationsstellen
-Grundsatz
+c. Assistierende
+mit Lizenziats-,
+Diplom- oder
+Masterabschluss
 
-§ 32. Die Rechte und Pflichten der Inhaberinnen und Inhaber
-von Qualifikationsstellen werden in einem Rahmenpflichtenheft festgehalten.
+§ 28. Assistierende mit Lizenziats-, Diplom- oder Masterabschluss
+werden in Lohnklasse 17 eingereiht.
+
+d. Doktorierende
+
+§ 29. Für Doktorierende, die von der Universität angestellt sind,
+gelten die Entschädigungsansätze des Schweizerischen Nationalfonds.
+
+e. Wissenschaftliche
+Abteilungsleitende und
+Mitarbeitende
+
+§ 30. 1 Wissenschaftliche Abteilungsleitende werden in die Lohnklassen 21–23 eingereiht.
+2 Wissenschaftliche Mitarbeitende werden in den Lohnklassen 16–
+20 eingereiht:
+a. mit einem Bachelorabschluss in die Lohnklassen 16–20,
+b. mit einem Lizenziats-, Diplom- oder Masterabschluss in die Lohnklassen 17–20.
+
+Hilfsassistierende
+
+§ 31. Hilfsassistierende werden in Lohnklasse 10 eingereiht. Verfügen sie über einen Bachelorabschluss, werden sie in Lohnklasse 13
+eingereiht.
 
 Zuständigkeit
+für die
+Einreihung
 
-§ 33. 1 Die Erweiterte Universitätsleitung legt die Inhalte der Rahmenpflichtenhefte der Fakultäten fest.
-2 Die Fakultäten erlassen ein Rahmenpflichtenheft gemäss ihren
-spezifischen Bedürfnissen unter Vorbehalt der Genehmigung durch
-die Erweiterte Universitätsleitung.
-3 Die Fakultäten bestimmen das für die Koordination der Rahmenpflichtenhefte verantwortliche Organ.
+§ 32. 1 Die Einreihung des Universitätspersonals erfolgt durch
+die Universitätsleitung.
+2 Die Einreihung der Rektorin und des Rektors sowie der Verwaltungsdirektorin oder des Verwaltungsdirektors erfolgt durch den Universitätsrat.
 
+B. Übrige Rechte und Pflichten des Universitätspersonals
+Zeitbuchhaltung
+
+§ 33. Angehörige des Lehrkörpers und des Mittelbaus sind nicht
+zur Führung einer persönlichen Zeitbuchhaltung gemäss § 129 Abs. 1
+der Vollzugsverordnung zum Personalgesetz vom 19. Mai 19995 verpflichtet. Sie haben nur dann Anspruch auf nicht bezogene Ferienguthaben oder Kompensation eines positiven Arbeitszeitsaldos, wenn
+sie eine solche führen.
 6
 
-Personalverordnung der Universität Zürich
+Personalverordnung der Universität Zürich (PVO-UZH)
 
 415.21
 
-4. Abschnitt: Mitsprache und Mitbestimmung des administrativen
-und technischen Personals
-§ 34. 1 Den universitären Personalverbänden, die wesentliche Teile Grundsatz
-des administrativen und technischen Personals vertreten, steht vor
-dem Erlass und vor der Änderung von personalrechtlichen Bestimmungen das Recht zur Vernehmlassung zu.
-2 Zwei Vertreterinnen oder Vertreter aus dem Kreis des administrativen und technischen Personals nehmen mit beratender Stimme
-an den Verhandlungen der Erweiterten Universitätsleitung teil.
-§ 35. 1 Den Mitsprache- und Mitbestimmungsrechten des admi- Institutsnistrativen und technischen Personals in den Institutsversammlungen versammlungen
-ist angemessen Rechnung zu tragen.
+§ 34. 1 Die Erweiterte Universitätsleitung erlässt für die Inhabe- Rahmenrinnen und Inhaber von Qualifikationsstellen Richtlinien über die Rah- pflichtenheft
+für Inhaberinmenpflichtenhefte der Fakultäten.
+nen und Inhaber
+2 Jede Fakultät erlässt ein ihren Bedürfnissen entsprechendes Rah- von Qualifikamenpflichtenheft. Dieses ist der Erweiterten Universitätsleitung zur tionsstellen
+Genehmigung vorzulegen.
+3 Die Fakultäten bestimmen das für die Koordination der Rahmenpflichtenhefte verantwortliche Organ.
+§ 35. Zwei Vertreterinnen oder Vertreter aus dem Kreis des ad- Mitsprache und
+ministrativen und technischen Personals nehmen mit beratender Mitbestimmung
+administraStimme an den Verhandlungen der Erweiterten Universitätsleitung des
+tiven und techteil.
+nischen Personals
+a. Erweiterte
+Universitätsleitung
+
+§ 36. 1 Dem administrativen und technischen Personal steht in b. Institutsden Institutsversammlungen ein angemessenes Mitsprache- und Mit- versammlungen
+bestimmungsrecht zu.
 2 Die Institutsordnungen regeln die Einzelheiten.
-
-5. Abschnitt: Beurteilung des Personals
-§ 36. 1 Die Beurteilung der Professorinnen und Professoren er- Professorinnen
-folgt regelmässig in Absprache mit der Dekanin oder dem Dekan und Professoren
-durch die Universitätsleitung.
-2 Der Universitätsrat regelt die Einzelheiten.
-§ 37. 1 Die oder der Vorgesetzte führt mit den ihr oder ihm unter- Übriges
-stellten Mitarbeiterinnen und Mitarbeitern mindestens alle zwei Jahre Personal
-ein Beurteilungs- und Förderungsgespräch.
-2 Die oder der Vorgesetzte erstellt die Arbeitszeugnisse der ihr
-oder ihm unterstellten Mitarbeiterinnen und Mitarbeiter.
-
-6. Abschnitt: Sexuelle Belästigung
-§ 38. 1 Die Universität sorgt durch geeignete präventive Mass- Schutz und
-nahmen für den Schutz der Angestellten gegen sexuelle Belästigung Verfahren
-sexueller
-und dafür, dass den Opfern sexueller Belästigung keine weiteren bei
-Belästigung
+§ 37. Den universitären Personalverbänden, die wesentliche Teile c. Vernehmdes administrativen und technischen Personals vertreten, steht vor dem lassungen
+Erlass und vor der Änderung von personalrechtlichen Bestimmungen
+das Recht zur Vernehmlassung zu.
+§ 38. 1 Die oder der Vorgesetzte führt mit den ihr oder ihm unter- Beurteilung des
+stellten Mitarbeiterinnen und Mitarbeitern in der Regel einmal jähr- Personals
+lich ein Beurteilungs- und Förderungsgespräch.
+2 Die oder der Vorgesetzte erstellt die Arbeitszeugnisse der ihr oder
+ihm unterstellten Mitarbeiterinnen und Mitarbeiter.
+3 Die Beurteilung der Professorinnen und Professoren richtet sich
+nach § 50.
+§ 39. 1 Die Universität sorgt durch geeignete präventive Mass- Schutz vor
+nahmen für den Schutz der Angestellten vor sexueller Belästigung. Sie sexueller
+stellt sicher, dass den Opfern sexueller Belästigung keine weiteren Belästigung
 Nachteile erwachsen.
-2 Die Universitätsleitung erlässt ein Reglement über Schutz und
-Verfahren bei sexueller Belästigung.
+2 Die Universitätsleitung erlässt ein Reglement über Schutz vor
+sexueller Belästigung.
 
-1. 1. 08 - 59
+1. 4. 15 - 88
 
 7
 
 415.21
+Abgabe von
+Erlassen
 
-Personalverordnung der Universität Zürich
+Personalverordnung der Universität Zürich (PVO-UZH)
 
-4. Teil: Nebenbeschäftigungen, Erfindungen und urheberrechtlich
-geschützte Werke
-1. Abschnitt: Allgemeines
-Grundsatz
+§ 40. Die Universitätsverwaltung übergibt den Angestellten bei
+Beginn des Arbeitsverhältnisses unentgeltlich die personalrechtlichen
+Erlasse und sorgt für die Information über Änderungen.
 
-§ 39. 1 Die Universität anerkennt die Bedeutung von universitätsnahen Nebenbeschäftigungen und von praxisbezogener Zusammenarbeit des Universitätspersonals mit Dritten.
+C. Besondere Rechte und Pflichten der Professorinnen und Professoren
+Antrittsvorlesung
+
+§ 41. 1 Professorinnen und Professoren halten innerhalb eines
+Jahres nach der Aufnahme der Lehrtätigkeit eine öffentliche Antrittsvorlesung.
+2 Sie können von der Universitätsleitung von dieser Verpflichtung
+entbunden werden, wenn sie bereits einen öffentlichen Vortrag an der
+Universität gehalten haben.
+
+Lehrverpflichtung
+
+§ 42. 1 Professorinnen und Professoren führen Lehrveranstaltungen durch.
+2 Die Lehrverpflichtung beträgt in der Regel
+a. 6–10 Semesterwochenstunden für ordentliche Professorinnen und
+Professoren,
+b. 4–6 Semesterwochenstunden für ausserordentliche Professorinnen
+und Professoren,
+c. 2–4 Semesterwochenstunden für Assistenzprofessorinnen und -professoren sowie für Förderungsprofessorinnen und -professoren.
+3 Die Universitätsleitung kann in begründeten Fällen Abweichungen verfügen.
+
+Gastprofessorinnen und
+Gastprofessoren
+
+§ 43. Die Fakultät legt für Gastprofessorinnen und Gastprofessoren die individuelle Lehrverpflichtung fest. Sie kann weitere Pflichten
+in einem Pflichtenheft festlegen.
+
+Anrechnung
+von Tätigkeit
+im Rahmen der
+Weiterbildung
+
+§ 44. Lehrveranstaltungen im Rahmen von Weiterbildungsangeboten der Universität werden ordentlichen und ausserordentlichen
+Professorinnen und Professoren im Umfang von bis zu zwei Semesterwochenstunden an die Lehrverpflichtung angerechnet, wenn:
+a. sie nicht separat entschädigt werden und
+b. die Dekanin oder der Dekan zustimmt.
+
+Prüfungen und
+Gutachten
+
+§ 45. 1 Professorinnen und Professoren nehmen Prüfungen in
+ihrem Fachgebiet ab.
+2 Sie begutachten Diplomarbeiten, Dissertationen und Habilitationsschriften in ihrem Fachgebiet und wirken als Gutachterinnen oder
+Gutachter in Berufungs- und ähnlichen Verfahren mit.
+
+8
+
+Personalverordnung der Universität Zürich (PVO-UZH)
+
+415.21
+
+§ 46. 1 Professorinnen und Professoren übernehmen Ämter und Selbstverwaltung der
+Aufgaben im Rahmen der Selbstverwaltung der Universität.
+Universität
+2 Sie nehmen an den Sitzungen des Senats und der Fakultät teil.
+§ 47. 1 Nach neun Semestern Tätigkeit an der Universität hat eine ForschungsProfessorin oder ein Professor durchschnittlich alle sechs Jahre Anspruch semester
+auf ein Forschungssemester. Im Forschungssemester sind sie insbesondere von der Lehrverpflichtung entbunden.
+2 In den letzten beiden Jahren vor dem Altersrücktritt besteht kein
+Anspruch auf Bezug eines Forschungssemesters.
+3 Die Universitätsleitung entscheidet abschliessend über die Gewährung eines Forschungssemesters. Sie kann in besonderen Fällen
+a. die Frist von sechs Jahren verkürzen und
+b. ein Forschungssemester in den letzten beiden Jahren vor dem Altersrücktritt bewilligen.
+§ 48. 1 Die Vorsteherinnen und Vorsteher sowie Direktorinnen Führungsund Direktoren sind für die Organisation und Führung ihres Instituts, aufgaben
+a. Im
+ihrer Klinik oder weiterer Organisationseinheiten verantwortlich.
+Allgemeinen
+2 Für die Medizinische Fakultät bleiben abweichende Regelungen
+gestützt auf § 6 UniG vorbehalten.
+§ 49. 1 Die Professorin oder der Professor ist für die Führung, b. Führung der
+Förderung und Betreuung der ihr oder ihm direkt unterstellten Mit- Mitarbeiterinnen und Mitarbeiterinnen und Mitarbeiter verantwortlich.
+arbeiter
+2 Sie oder er erstellt in Absprache mit den ihr oder ihm direkt unterstellten Mitarbeiterinnen oder Mitarbeitern deren Stellenbeschreibungen oder Pflichtenhefte.
+§ 50. 1 Die Beurteilung der Professorinnen und Professoren erfolgt Beurteilung der
+durch die Universitätsleitung in Absprache mit der Dekanin oder dem Professorinnen
+und Professoren
+Dekan.
+2 Der Universitätsrat regelt die Einzelheiten.
+§ 51. 1 Der Altersrücktritt erfolgt am Ende des Semesters, in dem Altersrücktritt
+die Professorin oder der Professor das 65. Altersjahr vollendet.
+a. Im
+2 Die Universitätsleitung kann Professorinnen und Professoren nach Allgemeinen
+ihrem Altersrücktritt ausnahmsweise und auf begrenzte Zeit im Rahmen eines privatrechtlichen Arbeitsverhältnisses weiter beschäftigen.
+Die Professorinnen und Professoren behalten für die Dauer der Anstellung ihre bisherige akademische Stellung.
+
+1. 4. 15 - 88
+
+9
+
+415.21
+b. Vorzeitiger
+Rücktritt
+
+Personalverordnung der Universität Zürich (PVO-UZH)
+
+§ 52. 1 Hat sich der Kanton oder die Universität an der Einkaufssumme beteiligt, ist der Altersrücktritt vor Vollendung des 65. Altersjahres in der Regel erst nach 15 tatsächlichen Dienstjahren möglich,
+frühestens auf das der Vollendung des 60. Altersjahres folgende Semesterende.
+2 Wer vor dem 65. Altersjahr zurücktreten will, teilt dies der Universitätsleitung zwei Jahre im Voraus mit.
+
+4. Abschnitt: Nebenbeschäftigungen, Erfindungen und urheberrechtlich geschützte Werke
+A. Grundsatz
+§ 53. 1 Die Universität anerkennt die Bedeutung von universitätsnahen Nebenbeschäftigungen und von praxisbezogener Zusammenarbeit des Universitätspersonals mit Dritten.
 2 Sie unterstützt die Entwicklung und Verwertung von Erfindungen
 und setzt sich für den Schutz des geistigen Eigentums ein.
+3 Die Universitätsleitung erlässt ein Reglement zu den Nebenbeschäftigungen von Professorinnen und Professoren.
+B. Nebenbeschäftigungen
+Begriff
 
-2. Abschnitt: Nebenbeschäftigungen
+§ 54. 1 Nebenbeschäftigungen sind Tätigkeiten, die von Angestellten der Universität im eigenen Namen, ausserhalb ihrer universitären
+Aufgaben und in der Regel gegen Entgelt erbracht werden.
+2 Als Nebenbeschäftigungen gelten insbesondere Beratungstätigkeiten, externe Lehrverpflichtungen, Verwaltungsratsmandate, die Übernahme von Geschäftsleitungen und andere Dienstleistungen oder arbeitsvertragliche Leistungen.
+
 Geltungsbereich
 
-§ 40. 1 Den Bestimmungen dieses Abschnitts untersteht das vollzeitlich angestellte wissenschaftliche Universitätspersonal. Vorbehalten bleiben spezielle Bestimmungen im Medizinalbereich.
-2 Teilzeitbeschäftigte unterstehen den Bestimmungen nur, sofern
-1. Arbeitszeit oder Infrastruktur der Universität beansprucht wird
-oder
-2. Personal gemäss § 46 in Anspruch genommen wird oder
-3. Verwaltungsratsmandate übernommen werden.
+§ 55. 1 §§ 53–61 gelten für das wissenschaftliche Universitätspersonal mit einem vollen Pensum. Vorbehalten bleiben besondere Bestimmungen im Medizinalbereich.
+2 Für wissenschaftliches Universitätspersonal mit einem Teilpensum
+gelten § 56 Abs. 1 lit. a–d. Die übrigen Bestimmungen dieses Abschnitts
+gelten nur, sofern
+a. Arbeitszeit, Infrastruktur oder Personal der Universität beansprucht
+werden,
+b. Verwaltungsratsmandate oder Geschäftsleitungen übernommen
+werden.
+10
 
-Definition
-der Nebenbeschäftigungen
+Personalverordnung der Universität Zürich (PVO-UZH)
 
-§ 41. Als Nebenbeschäftigungen gelten Beratungstätigkeiten,
-externe Lehrverpflichtungen, Verwaltungsratsmandate und andere
-Dienstleistungen oder arbeitsvertragliche Leistungen, die von Angestellten der Universität im eigenen Namen, das heisst nicht im Rahmen ihrer universitären Aufgaben erbracht werden.
+415.21
 
+§ 56. 1 Nebenbeschäftigungen sind zulässig, wenn sie
 Zulässigkeit
-
-§ 42. 1 Nebenbeschäftigungen sind zulässig, wenn sie
 die universitäre Aufgabenerfüllung nicht beeinträchtigen,
 mit der Stellung an der Universität vereinbar sind,
 die Universität nicht direkt konkurrenzieren,
 die Interessen der Universität und ihre Rechte als Arbeitgeberin
 sowie die Interessen der Universitätsangehörigen nicht beeinträchtigen,
-5. im Jahresmittel einen Tag je Kalenderwoche nicht überschreiten.
+e. im Jahresmittel einen Tag je Kalenderwoche nicht überschreiten.
 2 Die Universitätsleitung kann in begründeten Fällen Ausnahmen
 bewilligen.
-1.
-2.
-3.
-4.
+a.
+b.
+c.
+d.
 
-8
-
-Personalverordnung der Universität Zürich
-
-415.21
-
-§ 43. Die Professorinnen und Professoren deklarieren der Uni- Deklarationsversitätsleitung auf Ende jedes Kalenderjahres die Ausübung der pflicht der
-Nebenbeschäftigungen, deren Umfang, die damit verbundene Bean- Professorinnen
-und Professoren
-spruchung der Infrastruktur der Universität sowie die daraus erzielten
-Einnahmen.
-§ 44. 1 Eine Bewilligung der Universitätsleitung ist grundsätzlich Bewilligungserforderlich, wenn Arbeitszeit oder Infrastruktur der Universität be- pflicht
-ansprucht oder ein Verwaltungsratsmandat übernommen wird.
-2 Eine Nebenbeschäftigung einer Professorin oder eines Professors
-ist bewilligungspflichtig, wenn
-1. die gesamten Nebenbeschäftigungen im Durchschnitt eines Jahres mehr als einen halben Tag je Kalenderwoche beanspruchen
-oder
-2.15 aus den Nebenbeschäftigungen und damit zusammenhängenden
-finanziellen Beteiligungen der Professorin oder dem Professor
-voraussichtlich Nettoeinnahmen von mehr als Fr. 50 000 zufliessen oder
-3. Infrastruktur der Universität beansprucht wird.
-3 Die Übernahme von Verwaltungsratsmandaten ist in jedem Fall
-bewilligungspflichtig.
-4 Bestehen Zweifel, ob eine Nebenbeschäftigung mit den Vorschriften dieser Verordnung vereinbar ist, so ist vor deren Übernahme
-die Universitätsleitung zu informieren.
-§ 45. Bewilligungen für die Ausübung von Nebenbeschäftigun- Zuständigkeit
-gen erteilt die Universitätsleitung.
-§ 46. Die Beanspruchung von Personal der Universität zur Aus- Beanspruchung
-übung von Nebenbeschäftigungen von Professorinnen und Profes- von Personal
-soren ist nur ausnahmsweise zulässig und erfordert eine spezielle
-Bewilligung der Universitätsleitung.
-§ 47. 1 Das Bewilligungsgesuch ist rechtzeitig vor Beginn der Bewilligungsgesuch
+§ 57. 1 Für die Ausübung einer Nebenbeschäftigung ist eine Bewil- Bewilligung
+ligung der Universitätsleitung einzuholen:
+a. wenn Zweifel an der Zulässigkeit der Nebenbeschäftigung bestehen,
+b. wenn Arbeitszeit, Infrastruktur oder Personal der Universität beansprucht werden,
+c. für Verwaltungsratsmandate oder Geschäftsleitungen.
+2 Die Bewilligung kann mit der Auflage zur Reduktion des Beschäftigungsgrades verbunden werden.
+§ 58. Die Universitätsleitung kann die Bewilligung entziehen, Entzug der
+wenn die Voraussetzungen für ihre Erteilung dahinfallen oder wenn Bewilligung
+im Bewilligungsgesuch unzutreffende Angaben gemacht wurden.
+§ 59. 1 Das Bewilligungsgesuch ist rechtzeitig vor Beginn der Bewilligungsgesuch
 Nebenbeschäftigung einzureichen.
-2 Das Gesuch gibt Auskunft über
-1. die Art der Nebenbeschäftigung,
-2. die mutmassliche zeitliche Belastung,
-3. die voraussichtlichen Bruttoeinnahmen,
-4. den Umfang der Inanspruchnahme von Infrastruktur der Universität,
-5. die Entstehung weiterer Kosten für die Universität.
-
-1. 1. 08 - 59
-
-9
-
-415.21
-
-Personalverordnung der Universität Zürich
-
-Erteilung mit
-Auflagen und
-Entzug der
-Bewilligung
-
-§ 48.15 1 Die Bewilligung kann mit der Auflage zur Reduktion des
-Beschäftigungsgrades erteilt werden.
-2 Die Universitätsleitung kann die Bewilligung entziehen, wenn die
-Voraussetzungen für ihre Erteilung dahinfallen oder wenn im Bewilligungsgesuch unzutreffende Angaben gemacht wurden.
-
-Abgabepflicht
-und Freibetrag
-
-§ 49.15 1 Wer eine Nebenbeschäftigung ausübt, ist gegenüber der
-Universität abgabepflichtig.
-2 Nettoeinnahmen aus Nebenbeschäftigungen im Betrag bis zu
-Fr. 50 000 sind von der Abgabepflicht befreit. Für die den Freibetrag
-übersteigenden Nettoeinnahmen gilt ein Abgabesatz von 10%.
-3 Im Falle einer Reduktion des Beschäftigungsgrades wird die
-Abgabe in der Regel erlassen.
-
-Abgeltung von
-Infrastrukturkosten
-
-§ 50. Die Benutzung von Infrastruktur der Universität für die
-Ausübung von Nebenbeschäftigungen ist abzugelten. Die Universitätsleitung entscheidet über die Höhe der Abgaben.
-
-3. Abschnitt: Privatärztliche Tätigkeit von Zahnärztinnen
-und Zahnärzten
-Bewilligung
-
-§ 51. 1 Die Universitätsleitung kann Professorinnen und Professoren die Bewilligung erteilen, innerhalb des Zentrums für Zahn-,
-Mund- und Kieferheilkunde Patientinnen und Patienten auf eigene
-Rechnung zu behandeln.
-2 Leitenden Ärztinnen und Leitenden Ärzten, Oberärztinnen und
-Oberärzten, Oberassistentinnen und Oberassistenten kann die Bewilligung erteilt werden, wenn sie im Besitz eines schweizerisch anerkannten Zahnarztdiploms sind.
-3 Im Übrigen finden die Regelungen der Verordnung über das Zentrum für Zahn-, Mund- und Kieferheilkunde8 Anwendung.
-
-4. Abschnitt: Erfindungen
-Eigentum
-und Gewinnbeteiligung
-
-§ 52. 1 Erfindungen, welche das Universitätspersonal in Ausübung
-seiner dienstlichen Tätigkeit macht, stehen – vorbehältlich der in
-Forschungsaufträgen getroffenen Vereinbarungen – im Eigentum der
-Universität.
-2 Die Erfinderin oder der Erfinder ist angemessen am Gewinn zu
-beteiligen.
-
-10
-
-Personalverordnung der Universität Zürich
-
-415.21
-
-3 Bei Computerprogrammen, die von Universitätsangestellten in
-Ausübung ihrer dienstlichen Tätigkeit oder in Zusammenhang damit
-geschaffen werden, liegen die ausschliesslichen Verwendungsbefugnisse
-bei der Universität. Die Urheberin oder der Urheber ist angemessen
-am Gewinn zu beteiligen.15
-4 Die Gewinnbeteiligung wird von der Universitätsleitung festgelegt. Die Inanspruchnahme von Personal und Infrastruktur der Universität im Zusammenhang mit der Entstehung der Erfindung oder
-der Schaffung des Computerprogrammes sowie weitere Kosten sind
-anzurechnen.14
-
-§ 53. 1 Überträgt die Universität das Nutzungsrecht auf die Erfin- Übertragung
-derin oder den Erfinder, hat sie oder er auf den Einnahmen aus der des NutzungsVerwertung eine angemessene Abgabe zu leisten, die von der Univer- rechts
-sitätsleitung festgelegt wird.
-2 Dabei sind die Inanspruchnahme von Personal und Infrastruktur
-der Universität im Zusammenhang mit der Entstehung der Erfindung
-sowie weitere Kosten zu berücksichtigen.
-3 Jeweils auf Ende eines Jahres sind die aus der Verwertung erzielten Einnahmen der Universitätsleitung zu melden.
-
-5. Abschnitt: Urheberrechtlich geschützte Werke
-§ 54. Die Verwertungsrechte an einem urheberrechtlich ge- Grundsatz
-schützten Werk, das in Ausübung der arbeitsvertraglichen Verpflichtungen geschaffen wurde, bleiben bei der Urheberin oder beim Urheber, soweit keine anderslautenden Vereinbarungen getroffen wurden.
-§ 55. 1 Wenn aus der Nutzung von urheberrechtlich geschützten Abgabepflicht
-Werken, welche die oder der Angestellte in Ausübung ihrer oder
-seiner dienstlichen Tätigkeit geschaffen hat, Nettoeinnahmen von insgesamt mehr als Fr. 30 000 pro Werk erzielt werden, entsteht eine
-Abgabepflicht.
-2 Die oder der Abgabepflichtige setzt die Universitätsleitung darüber in Kenntnis und erteilt ihr über die Inanspruchnahme von Personal und Infrastruktur der Universität Auskunft.
-§ 56. 1 Die Abgabe wird von der Universitätsleitung festgelegt.
-2 Sie beträgt in der Regel 10% der Nettoeinnahmen.
-3 In besonderen Fällen kann sie bis auf 30% erhöht werden.
-
-1. 1. 08 - 59
+2 Es gibt Auskunft über
+a. die Art der Nebenbeschäftigung,
+b. die mutmassliche zeitliche Belastung,
+c. die voraussichtlichen Bruttoeinnahmen,
+d. den Umfang der Inanspruchnahme der Infrastruktur der Universität,
+e. weitere Kosten für die Universität.
+§ 60. 1 Wer eine Nebenbeschäftigung ausübt, ist gegenüber der Abgabepflicht
+Universität in der Regel abgabepflichtig.
+2 Nettoeinnahmen aus Nebenbeschäftigungen bis Fr. 50 000 sind von
+der Abgabepflicht befreit (Freibetrag). Für die den Freibetrag übersteigenden Nettoeinnahmen gilt ein Abgabesatz von 10%. Bei Beschäftigten mit Teilpensum reduziert sich der Freibetrag entsprechend ihrem
+Beschäftigungsgrad.
+1. 4. 15 - 88
 
 11
 
-Höhe
-der Abgabe
-
 415.21
 
-Personalverordnung der Universität Zürich
+Personalverordnung der Universität Zürich (PVO-UZH)
 
-6. Abschnitt: Gemeinsame Bestimmungen
-Vollzug
+3 Wer eine Nebenbeschäftigung ausübt, muss der Universität die
+Benutzung der Infrastruktur oder des Personals der Universität abgelten. Die Universitätsleitung entscheidet über die Höhe der Abgeltung.
 
-§ 57. Die gemäss dem 4. Teil festgesetzten Abgaben werden durch
-die Finanzabteilung der Universität erhoben.
+Ergänzende
+Bestimmungen
+für Professorinnen und Professoren
 
-5. Teil: Besondere Rechte und Pflichten der Professorinnen
-und Professoren
-1. Abschnitt: Allgemeines
-Antrittsvorlesung
+§ 61. 1 Eine Nebenbeschäftigung einer Professorin oder eines
+Professors ist bewilligungspflichtig, wenn
+a. die Summe der Nebenbeschäftigungen im Durchschnitt eines Jahres mehr als einen halben Tag je Kalenderwoche beansprucht,
+b. aus jeweils einer Nebenbeschäftigung und damit zusammenhängenden finanziellen Beteiligungen der Professorin oder dem Professor
+voraussichtlich Nettoeinnahmen von mehr als Fr. 50 000 zufliessen.
+2 Professorinnen und Professoren legen der Universitätsleitung auf
+Ende jedes Kalenderjahres dar:
+a. die Ausübung und den Umfang von Nebenbeschäftigungen,
+b. die Beanspruchung der Infrastruktur und des Personals der Universität,
+c. die erzielten Einnahmen.
+3 Das Reglement zu den Nebenbeschäftigungen von Professorinnen und Professoren regelt weitere Einzelheiten.
 
-§ 58. 1 Die Professorinnen und Professoren sind verpflichtet,
-innerhalb eines Jahres nach der Aufnahme der Lehrtätigkeit eine
-öffentliche Antrittsvorlesung zu halten.
-2 Es kann darauf verzichtet werden, sofern die betroffene Person
-bereits einen solchen Vortrag an der Universität gehalten hat.
+C. Privatärztliche Tätigkeit von Zahnärztinnen und Zahnärzten
+§ 62. 1 Die Universitätsleitung kann Professorinnen und Professoren die Bewilligung erteilen, innerhalb des Zentrums für Zahnmedizin Patientinnen und Patienten auf eigene Rechnung zu behandeln.
+2 Leitenden Ärztinnen und Leitenden Ärzten, Oberärztinnen und
+Oberärzten, Oberassistentinnen und Oberassistenten kann die Bewilligung erteilt werden, wenn sie im Besitz eines schweizerisch anerkannten Zahnarztdiploms sind.
+3 Im Übrigen gilt die Verordnung über das Zentrum für Zahnmedizin der Universität Zürich vom 28. Juni 20108.
 
-Lehrverpflichtungen
+D. Erfindungen
+Eigentum und
+Gewinnbeteiligung
 
-§ 59. 1 Die Professorinnen und Professoren sind zur Durchführung von Lehrveranstaltungen verpflichtet.
-2 Die Lehrverpflichtung beträgt in der Regel
-1. 6–10 Semesterwochenstunden für ordentliche Professorinnen und
-Professoren,
-2. 4–6 Semesterwochenstunden für ausserordentliche Professorinnen
-und Professoren,
-3.13
-4. 2–4 Semesterwochenstunden für Assistenzprofessorinnen und
-Assistenzprofessoren.
-3 Abweichungen können in begründeten Fällen von der Universitätsleitung verfügt werden.
+§ 63. 1 Erfindungen, die Universitätsangestellte in Ausübung ihrer
+dienstlichen Tätigkeit machen, stehen im Eigentum der Universität. In
+Forschungsaufträgen getroffene Vereinbarungen bleiben vorbehalten.
+2 Die Erfinderin oder der Erfinder ist angemessen am Gewinn zu
+beteiligen.
 
-Anrechnung
-von Weiterbildungstätigkeit
-
-§ 60.12 Ordentliche und ausserordentliche Professorinnen und Professoren können sich mit Zustimmung der Dekanin oder des Dekans
-Lehrveranstaltungen im Rahmen der Weiterbildung an der Universität im Umfang von bis zu zwei Semesterwochenstunden an die Lehrverpflichtung anrechnen lassen, sofern sie nicht separat entschädigt
-werden.
-
-Prüfungen
-und Gutachten
-
-§ 61. 1 Die Professorinnen und Professoren sind verpflichtet, Prüfungen in ihrem Fachgebiet abzunehmen.
-2 Sie haben für die Begutachtung von Diplomarbeiten, Dissertationen und Habilitationsschriften in ihrem Fachgebiet zur Verfügung
-zu stehen und als Gutachterinnen oder Gutachter in Berufungs- und
-ähnlichen Verfahren mitzuwirken.
 12
 
-Personalverordnung der Universität Zürich
+Personalverordnung der Universität Zürich (PVO-UZH)
 
 415.21
 
-§ 62. 1 Die Professorinnen und Professoren übernehmen Ämter Selbstverwaltung
-und Aufgaben im Rahmen der Selbstverwaltung der Universität.
-der Universität
-2 Sie sind zur Teilnahme an den Sitzungen des Senats und der
-Fakultät verpflichtet.
-§ 63. 1 Die Professorinnen und Professoren haben ab dem 9. Se- Forschungsmester im Durchschnitt alle sechs Jahre Anspruch auf ein Forschungs- semester
-semester, in dem sie insbesondere von der Lehrverpflichtung entbunden sind.
-2 . . .13
-3 Bei besonderer Belastung kann die Universitätsleitung auf Antrag der Fakultät die Frist verkürzen.
-4 In den letzten beiden Jahren vor dem Altersrücktritt ist der Bezug
-eines Forschungssemesters nur in begründeten Ausnahmefällen möglich.14
-5 Die Universitätsleitung entscheidet abschliessend über die Gewährung eines Forschungssemesters.14
+3 Schaffen Universitätsangestellte Computerprogramme in Ausübung ihrer dienstlichen Tätigkeit oder in Zusammenhang damit, liegen die ausschliesslichen Verwendungsbefugnisse bei der Universität.
+Die Urheberin oder der Urheber ist angemessen am Gewinn zu beteiligen.
+4 Die Universitätsleitung legt die Gewinnbeteiligung fest. Sie berücksichtigt dabei die Inanspruchnahme von Personal und Infrastruktur
+der Universität im Zusammenhang mit der Entstehung der Erfindung
+oder der Schaffung des Computerprogrammes und rechnet die weiteren Kosten an.
 
-2. Abschnitt: Führungsaufgaben
-§ 64. 1 Den Vorsteherinnen und Vorstehern und Direktorinnen Rechte und
-und Direktoren obliegt die Organisations- und Führungsverantwor- Pflichten der
-tung für ihr Institut, ihre Klinik und allfällige weitere Organisations- Vorsteherinnen
-und Vorsteher
-einheiten.
-und Direktorin2 Vorbehalten bleibt für die Medizinische Fakultät die Regelung nen und Direktoren von
-gemäss § 6 Universitätsgesetz5.
-Instituten und
-Kliniken
-1
+§ 64. 1 Die Universitätsleitung kann das Nutzungsrecht gegen eine Übertragung
+angemessene Entschädigung auf die Erfinderin oder den Erfinder über- des Nutzungsrechts
+tragen.
+2 Sie berücksichtigt bei der Bemessung der Entschädigung die Höhe
+der Einnahmen aus der Verwertung, die Inanspruchnahme von Personal und Infrastruktur der Universität sowie die weiteren Kosten im
+Zusammenhang mit der Entstehung der Erfindung.
+3 Die Erfinderin oder der Erfinder meldet der Universitätsleitung
+auf Ende eines Jahres die aus der Verwertung erzielten Einnahmen.
 
-§ 65.
-Die Professorin oder der Professor ist für die Führung, Führung der
-Förderung und Betreuung der ihr oder ihm direkt unterstellten Mit- Mitarbeiterinnen und
-arbeiterinnen und Mitarbeiter verantwortlich.
-Mitarbeiter
-2 Sie oder er erstellt auf Grund von Stellen- und Aufgabenbeschreibungen in Absprache mit den ihr oder ihm direkt unterstellten Mitarbeiterinnen und Mitarbeitern deren Pflichtenhefte.
+E. Urheberrechtlich geschützte Werke
+§ 65. Schaffen Universitätsangestellte in Ausübung ihrer arbeits- Grundsatz
+vertraglichen Verpflichtungen ein urheberrechtlich geschütztes Werk,
+stehen ihnen die Verwertungsrechte an diesem Werk zu. Abweichende
+Vereinbarungen bleiben vorbehalten.
+§ 66. 1 Übersteigen die Nettoeinnahmen eines Werks gemäss § 65 Abgabepflicht
+Fr. 30 000, hat die Universität Anspruch auf eine Abgabe.
+2 Die Urheberin oder der Urheber teilt der Universitätsleitung
+Erträge von mehr als Fr. 30 000 mit und gibt ihr über die Inanspruchnahme von Personal und Infrastruktur der Universität Auskunft.
+§ 67. 1 Die Universitätsleitung legt die Abgabe fest.
+Höhe der
+2 Diese beträgt in der Regel 10% der Nettoeinnahmen. Sie kann in Abgabe
+besonderen Fällen bis auf 30% der Nettoeinnahmen erhöht werden.
 
-3. Abschnitt: Altersrücktritt
-§ 66. 1 Der Altersrücktritt erfolgt am Ende des Semesters, in dem Altersrücktritt
-das 65. Altersjahr vollendet wird.
-
-1. 1. 08 - 59
+F. Vollzug
+§ 68. Die Abteilung Finanzen der Universität erhebt die von der
+Universitätsleitung festgesetzten Abgaben.
+1. 4. 15 - 88
 
 13
 
 415.21
 
-Personalverordnung der Universität Zürich
+Personalverordnung der Universität Zürich (PVO-UZH)
 
-2 Die Universitätsleitung kann Professorinnen und Professoren
-nach ihrem Altersrücktritt ausnahmsweise und auf begrenzte Zeit im
-Rahmen eines privatrechtlichen Arbeitsverhältnisses weiter beschäftigen. Sie behalten für die Dauer der Anstellung ihre bisherige akademische Stellung.11
-
-Vorzeitiger
-Rücktritt
-
-§ 67. 1 Hat sich der Staat oder die Universität an der Einkaufssumme beteiligt, ist der Altersrücktritt vor Vollendung des 65. Altersjahres in der Regel erst nach 15 tatsächlichen Dienstjahren, frühestens
-jedoch auf das der Vollendung des 60. Altersjahres folgende Semesterende möglich.
-2 Eine Professorin oder ein Professor, die oder der vor dem 65. Altersjahr zurücktreten will, hat dies der Universitätsleitung zwei Jahre
-im Voraus zu erklären.
-
-6. Teil: Vorsorgeeinrichtung
+5. Abschnitt: Vorsorgeeinrichtung
 Grundsatz
 
-§ 68. 1 Das Personal der Universität ist in der Regel bei der Versicherungskasse für das Staatspersonal4 zu versichern.
-2 In besonderen Fällen kann der Universitätsrat eine Professorin
-oder einen Professor von der Pflicht zum Beitritt zu dieser Vorsorgeeinrichtung befreien.
+§ 69. Das Personal der Universität wird bei der Personalvorsorge
+des Kantons Zürich (BVK) versichert.
 
-Angehörige
-des Mittelbaus
+Ausnahmen
 
-§ 69. Befristet angestellte Angehörige des Mittelbaus sind in der
-Regel bei der Vorsorgestiftung Verband Schweizerischer Assistenzund Oberärzte (VSAO) zu versichern.
+§ 70. 1 In besonderen Fällen kann der Universitätsrat eine Professorin oder einen Professor von der Pflicht zum Beitritt zur BVK befreien.
+2 Inhaberinnen und Inhaber von Qualifikationsstellen, Hilfsassistierende, Assistenz- und Oberärztinnen sowie Assistenz- und Oberärzte werden in der Regel bei der Vorsorgestiftung Verband Schweizerischer Assistenz- und Oberärztinnen und -ärzte (VSAO) versichert.
 
 Professorinnen
 und Professoren
 mit Ruhegehaltsanspruch
 
-§ 70. Der Universitätsrat beschliesst die Ruhegehaltsverordnung
-der Professorinnen und Professoren7, die in der Witwen-, Waisen- und
-Pensionskasse der Professoren (WWPK) versichert sind. Die Ruhegehaltsverordnung7 bedarf der Genehmigung durch den Regierungsrat9.
+§ 71. 1 Der Universitätsrat beschliesst die Ruhegehaltsverordnung
+der Professorinnen und Professoren, die bei der Witwen-, Waisen- und
+Pensionskasse der Professoren versichert sind.
+2 Die Ruhegehaltsverordnung bedarf der Genehmigung durch den
+Regierungsrat.
 
-7. Teil: Personalkommission
+6. Abschnitt: Personalkommission
 Aufgaben und
 Zusammensetzung
 
-§ 71. 1 Die Personalkommission ist
-1. Konsultativorgan der Universitätsleitung in personalpolitischen
-Fragen,
-2. Schlichtungsstelle bei Personalkonflikten.
+a.
+b.
+a.
+b.
+c.
 
-14
+Wahl, Amtsdauer und
+Konstituierung
 
-Personalverordnung der Universität Zürich
-
-415.21
-
-2 Sie setzt sich zusammen aus einem Mitglied der Universitätsleitung, der Leiterin oder dem Leiter der Personalabteilung sowie je zwei
-Vertreterinnen oder Vertretern, die an der Universität angestellt sind,
-aus dem Kreis folgender Personalgruppen:
+§ 72. 1 Die Personalkommission hat folgende Aufgaben:
+sie berät die Universitätsleitung in personalpolitischen Fragen,
+sie ist Schlichtungsstelle bei Personalkonflikten.
+2 Sie setzt sich zusammen aus:
+einem Mitglied der Universitätsleitung,
+der Leiterin oder dem Leiter der Abteilung Personal,
+je zwei an der Universität angestellten Vertreterinnen oder Vertretern folgender Personalgruppen:
 1. Professorinnen und Professoren,
 2. Privatdozentinnen und Privatdozenten,
 3. Mittelbau,
 4. administratives und technisches Personal.
 
-§ 72. 1 Die Erweiterte Universitätsleitung wählt die Präsidentin Wahl, Amtsoder den Präsidenten und, auf Vorschlag der Personalgruppen, die dauer und
-Mitglieder der Personalkommission. Die Amtsdauer beträgt zwei Konstituierung
-Jahre, Wiederwahl ist zulässig.
-2 Im Übrigen konstituiert sich die Personalkommission selbst.
-§ 73. 1 Die Personalkommission kann der Universitätsleitung Konsultativorgan der UniMassnahmen auf dem Gebiet der Personalpolitik vorschlagen.
-versitätsleitung
-2 Sie berücksichtigt dabei insbesondere die Grundsätze und Instrumente der Personalpolitik nach Massgabe des allgemeinen Personalrechts3 und dieser Verordnung.
-§ 74. Die Personalkommission kann von den Angestellten der SchlichtungsUniversität bei Arbeitskonflikten angerufen werden, insbesondere im stelle
-Verhältnis
-1. zwischen Vorgesetzten und Mitarbeitenden oder
-2. zwischen Mitarbeitenden.
-§ 75. 1 Die Personalkommission versucht eine unverzügliche Schlichtungsverfahren
-Schlichtung des Konfliktes.
-2 Sie kann, wenn sämtliche Beteiligten dazu ihr Einverständnis
-geben, insbesondere Urkunden heranziehen und Augenscheine vornehmen sowie weitere Angestellte als Auskunftspersonen anhören.
-3 Im Übrigen bestimmt die Personalkommission das Verfahren.
-§ 76. 1 Die Mitglieder der Personalkommission und sämtliche Schweigepflicht
-Beteiligte im Schlichtungsverfahren unterliegen der Schweigepflicht.
-2 Diese Schweigepflicht besteht auch im Rahmen allfälliger ausserhalb des Schlichtungsverfahrens durchgeführter Verfahren fort.
+§ 73. 1 Die Erweiterte Universitätsleitung wählt die Präsidentin
+oder den Präsidenten und die Mitglieder der Personalkommission. Die
+Personalgruppen haben ein Vorschlagsrecht für ihre Vertreterinnen
+und Vertreter.
+2 Die Amtsdauer beträgt zwei Jahre. Wiederwahl ist zulässig.
+3 Im Übrigen konstituiert sich die Personalkommission selbst.
 
-1. 1. 08 - 59
+14
 
-15
+Personalverordnung der Universität Zürich (PVO-UZH)
 
 415.21
 
-Personalverordnung der Universität Zürich
+§ 74. 1 Die Personalkommission kann der Universitätsleitung Beratung in
+Personalfragen
+Massnahmen auf dem Gebiet der Personalpolitik vorschlagen.
+2 Sie berücksichtigt dabei insbesondere die Grundsätze und Instrumente der Personalpolitik nach Massgabe des allgemeinen Personalrechts und dieser Verordnung.
+§ 75. Die Personalkommission kann von den Angestellten der SchlichtungsUniversität bei Arbeitskonflikten angerufen werden, insbesondere bei stelle
+a. Aufgabe
+Konflikten:
+a. zwischen Vorgesetzten und Mitarbeitenden,
+b. zwischen Mitarbeitenden.
+§ 76. 1 Die Personalkommission versucht unverzüglich, den Kon- b. Verfahren
+flikt zu schlichten.
+2 Sie kann, mit Einverständnis aller Beteiligten, den Sachverhalt
+klären, insbesondere Urkunden heranziehen, Augenscheine vornehmen und weitere Angestellte als Auskunftspersonen anhören.
+3 Die Personalkommission bestimmt das Verfahren.
+§ 77. Die Mitglieder der Personalkommission und alle am Schlich- c. Schweigepflicht
+tungsverfahren Beteiligten unterliegen der Schweigepflicht.
 
-8. Teil: Schluss- und Übergangsbestimmungen
-Abgabe
-der Erlasse
-
-§ 77. Die Universitätsverwaltung übergibt den Angestellten unentgeltlich die massgebenden personalrechtlichen Erlasse bei Beginn
-des Arbeitsverhältnisses und sorgt für die Information über Änderungen.
-
-Bestehende
-Arbeitsverhältnisse
-
-§ 78. 1 Diese Verordnung gilt ab Inkrafttreten für alle zu diesem
-Zeitpunkt bereits bestehenden Arbeitsverhältnisse.
-2 Professorinnen und Professoren mit Jahrgang 1939 und älter
-haben das Recht, bis zum Ende des Semesters nach Vollendung des
-67. Altersjahres im Amt zu bleiben.
-3 Professorinnen und Professoren, die zwischen dem 1. Januar 2008
-und dem 31. August 2009 ihr 65. Altersjahr vollenden, können wählen,
-ob sie nach alter Regelung des Semesterbeginns, das heisst auf Ende
-Februar oder Ende August, oder nach neuer Regelung gemäss § 16
-Abs. 2 zurücktreten möchten.14
-
-Nebenamtliche
-Professorinnen
-und Professoren
-
-§ 78 a.11 1 Während der Übergangsfrist gemäss § 84 der Universitätsordnung6 gehören bisherige nebenamtliche ordentliche und ausserordentliche Professorinnen und Professoren weiterhin zum Lehrkörper
-der Universität. Sie haben Sitz und Stimme in der Fakultätsversammlung.
-2 In dieser Funktion sind sie nicht an der Universität angestellt,
-unterstehen jedoch denselben Kündigungsbestimmungen wie die angestellten Professorinnen und Professoren.
-3 Für ihre Lehrtätigkeit erhalten sie eine Entschädigung, die vom
-Universitätsrat festgelegt wird. Die Entschädigung ist bei der Versicherungskasse für das Staatspersonal nicht versichert.
-4 Sie sind zur Durchführung von Lehrveranstaltungen in der Regel
-von 2 bis 4 Semesterwochenstunden verpflichtet.
-5 Sie haben ab dem 9. Semester im Durchschnitt alle sechs Jahre für
-begründete Weiterbildungs- und Forschungsvorhaben Anspruch auf
-ein vorlesungsfreies Semester. Die Entschädigung für die ausgefallene
-Lehrtätigkeit richtet sich nach der durchschnittlichen Semesterentschädigung in den vorangegangenen zwei Jahren.
-
-Unbefristet
-angestellte
-Oberassistierende
-
-§ 79. 1 Die Fakultäten entscheiden auf Antrag des Instituts innerhalb von sechs Monaten nach Inkrafttreten dieser Verordnung, ob die
-bisher unbefristet angestellten Oberassistierenden als unbefristet angestellte Inhaberinnen und Inhaber von wissenschaftlichen Stabsstellen oder als befristet oder unbefristet angestellte Oberassistierende
-weiterbeschäftigt werden sollen.
-
-16
-
-Personalverordnung der Universität Zürich
-
-415.21
-
-2 Der neue Status der vor Inkrafttreten dieser Verordnung unbefristet angestellten Oberassistierenden bewirkt keine Änderung der
-Stellenpläne.
-
-§ 80. Diese Verordnung tritt nach Genehmigung durch den Re- Inkrafttreten
-gierungsrat9 am 1. Januar 2000 in Kraft.
+7. Abschnitt: Übergangsbestimmung
+§ 78. Hilfsassistierende, die im Zeitpunkt des Inkrafttretens dieser Verordnung in die Lohnklasse 15 eingereiht sind, verbleiben in dieser Lohnklasse bis zum Ablauf ihrer befristeten Anstellung.
 
 1
 
-OS 55, 541.
-LS 177.10.
-3 LS 177.10; LS 177.11; LS 177.111.
-4 LS 177.21.
-5 LS 415.11.
-6 LS 415.111.
-7 LS 415.22.
+OS 70, 67; Begründung siehe ABl 2015-01-30. Vom Regierungsrat genehmigt
+am 11. März 2015.
+2 Inkrafttreten: 1. April 2015.
+3 Noch nicht in Kraft.
+4 LS 177.10.
+5 LS 177.111.
+6 LS 415.11.
+7 LS 415.111.
 8 LS 415.437.
-9 Vom Regierungsrat am 17. November 1999 genehmigt.
-10 Eingefügt durch URB vom 30. Oktober 2000 (OS 56, 371). In Kraft seit
-1. Januar 2001.
-11 Eingefügt durch URB vom 7. Juli 2003 (OS 58, 189). In Kraft seit 1. September
-2003.
-12 Fassung gemäss URB vom 7. Juli 2003 (OS 58, 189). In Kraft seit 1. September
-2003.
-13 Aufgehoben durch URB vom 7. Juli 2003 (OS 58, 189). In Kraft seit 1. September 2003.
-14 Eingefügt durch URB vom 17. September 2007 (OS 62, 558). In Kraft seit
-1. Januar 2008.
-15 Fassung gemäss URB vom 17. September 2007 (OS 62, 558). In Kraft seit
-1. Januar 2008.
-2
+1. 4. 15 - 88
 
-1. 1. 08 - 59
-
-17
+15
