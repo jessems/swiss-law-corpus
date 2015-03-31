@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.11"
 title: "Reglement über das freiburgische Bürgerrecht"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/20500/fr"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/20503/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4698"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Règlement
 du 19 mai 2009
 
 sur le droit de cité fribourgeois (RDCF)
+
 Le Conseil d’Etat du canton de Fribourg
 Vu l’article 45 de la loi du 15 novembre 1996 sur le droit de cité
 fribourgeois (LDCF) ;
@@ -22,11 +23,15 @@ forêts,
 
 Arrête :
 Art. 1
+
 Dépôt de la demande
+
 1 La personne requérant la naturalisation introduit sa demande auprès du
-Service de l’état civil et des naturalisations (ci-après : le Service) au moyen
-de la formule de demande d’autorisation fédérale de naturalisation,
-complétée des documents suivants :
+
+Service des affaires institutionnelles, des naturalisations et de l’état civil
+(SAINEC) (ci-après : le Service) au moyen de la formule de demande
+d’autorisation fédérale de naturalisation, complétée des documents
+suivants :
 a) une lettre exposant les motifs de la demande de naturalisation ;
 b) une photographie récente de la personne requérante et des membres de
 sa famille compris dans la demande ;
@@ -139,18 +144,24 @@ résidence dans les cantons suivants :
 
 Droit de cité fribourgeois – R
 
+Art. 5
+
 114.1.11
 
-Art. 5
 Acquisition du droit de cité communal
-1 Le droit de cité communal que la commune accorde à une personne
+
+1
+
+Le droit de cité communal que la commune accorde à une personne
 étrangère ou confédérée est octroyé en principe à la requête du Service.
 2 La décision d’octroi du droit de cité communal à une personne déjà
 originaire d’une commune fribourgeoise est communiquée en copie au
 Service, qui procède aux mises à jour nécessaires dans le registre
 informatisé de l’état civil.
 Art. 6
+
 Contrôle des données personnelles
+
 Avant de soumettre un dossier à l’examen du Conseil d’Etat, le Service
 vérifie que les données personnelles de la personne candidate n’ont pas
 changé depuis le début de la procédure, notamment son état civil, son
@@ -175,8 +186,7 @@ Art. 8
 Réception officielle
 
 1 Les réceptions officielles sont organisées au moins deux fois par année.
-
-Avant chaque réception officielle, le Conseil d’Etat désigne son
+2 Avant chaque réception officielle, le Conseil d’Etat désigne son
 représentant ou sa représentante, sur requête de la Direction des
 institutions, de l’agriculture et des forêts (ci-après : la Direction).
 3 La Direction règle les détails des réceptions officielles, en particulier leur
@@ -184,21 +194,23 @@ déroulement. Elle veille aussi à ce qu’elles soient régulièrement organis�
 dans différents lieux du canton.
 4 Les nouveaux citoyens et citoyennes sont tenus de participer à la
 réception officielle.
-2
 
 4
 
 Droit de cité fribourgeois – R
 
+Art. 9
+
 114.1.11
 
-Art. 9
 Fiche de naturalisation et projet de décret
-1 En communiquant le dossier de naturalisation au Conseil d’Etat, le
+
+1
+
+En communiquant le dossier de naturalisation au Conseil d’Etat, le
 Service établit une fiche de naturalisation et un projet de décret à l’attention
 du Grand Conseil.
 2 La fiche de naturalisation comprend les indications suivantes :
-
 a) l’identité de la personne et ses filiations paternelle et maternelle ;
 b) la date et le lieu de naissance ;
 c) la nationalité ;
@@ -268,8 +280,11 @@ individuel d’état civil ou certificat de famille) ;
 b) une photocopie de son passeport ou de sa carte d’identité ;
 c) une lettre exposant les motifs de la demande de réintégration.
 Art. 13
+
 Libération du droit de cité fribourgeois
+
 1 La personne requérant sa libération du droit de cité fribourgeois introduit
+
 en principe sa déclaration de renonciation au moyen de la formule
 officielle.
 
@@ -279,11 +294,11 @@ Droit de cité fribourgeois – R
 
 114.1.11
 
+2
+
 Un acte d’état civil attestant de la double origine fribourgeoise et
 confédérée est joint à la déclaration de renonciation, pour toutes les
 personnes comprises dans la requête.
-2
-
 Art. 14
 
 Libération du droit de cité communal
@@ -295,7 +310,9 @@ renonciation au moyen de la formule officielle.
 2 Est joint à la déclaration de renonciation un certificat de famille ou un
 certificat individuel d’état civil.
 Art. 15
+
 Abrogation
+
 Le règlement du 8 juillet 1997 d’exécution de la loi sur le droit de cité
 fribourgeois (RDCF) (RSF 114.1.11) est abrogé.
 Art. 16
