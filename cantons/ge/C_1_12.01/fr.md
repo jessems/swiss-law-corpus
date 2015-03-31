@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12.01"
 title: "Règlement sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 lang: "fr"
-version: "2014-11-26"
-source: "https://www.lexfind.ch/tolv/180026/fr"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/180027/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31895"
 format: "pdf"
 ---
@@ -103,16 +103,16 @@ Art. 10 Offre
 Conseil et soutien
 
 2 Cette prestation comprend l'intervention sporadique ou l'assistance ponctuelle auprès des enfants ou des jeunes ainsi qu'auprès de leur entourage par des intervenants pourvus d'une
-formation spécifique appropriée.
+formation spécifique appropriée ou par des assistants à l'intégration scolaire qualifiés.(6)
 Education précoce spécialisée
 
 3 Cette prestation comprend l'évaluation, le soutien préventif et éducatif, la stimulation adéquate des enfants à besoins éducatifs particuliers ou handicapés par du personnel disposant
 de qualifications spécifiques. Elle est dispensée en milieu familial ou dans une institution ordinaire ou spécialisée de la petite enfance, dès la naissance et jusqu'à l'entrée en scolarité.
 Mesures de pédagogie spécialisée en classe ordinaire
 
-4 Cette prestation comprend le soutien individuel à l'élève dispensé en classe ordinaire par des enseignants spécialisés ou des éducateurs sociaux ou spécialisés, par des assistants à
-l'intégration scolaire qualifiés ainsi que, subsidiairement à l'assurance-invalidité, par des interprètes en langue des signes française (LSF), des codeurs en langage parlé complété (LPC)
-et des spécialistes du soutien en basse vision.
+4 Cette prestation comprend le soutien individuel à l'élève dispensé en classe ordinaire par des enseignants spécialisés ou des éducateurs sociaux ou spécialisés, ainsi que,
+subsidiairement à l'assurance-invalidité, par des interprètes en langue des signes française (LSF), des codeurs en langage parlé complété (LPC) et des spécialistes du soutien en basse
+vision.(6)
 Enseignement spécialisé
 
 5 Cette prestation comprend l'enseignement permettant d'apporter des réponses pédagogiques aux élèves à besoins éducatifs particuliers ou handicapés. Elle est dispensée dans les
@@ -196,8 +196,8 @@ moyen des formules officielles mises à disposition.
 direction de l’institution le signale aux responsables légaux et les oriente vers le secrétariat à la pédagogie spécialisée.
 3 Lorsque l’école pressent chez un élève ou un jeune un besoin susceptible de faire l’objet d’une mesure individuelle renforcée en pédagogie spécialisée, elle le signale aux
 représentants légaux et leur propose sa collaboration pour le dépôt de la demande.
-4 Le secrétariat à la pédagogie spécialisée transmet à l'office médico-pédagogique une copie des demandes relatives à une mesure d'enseignement spécialisé déposées par les
 
+4 Le secrétariat à la pédagogie spécialisée transmet à l'office médico-pédagogique une copie des demandes relatives à une mesure d'enseignement spécialisé déposées par les
 représentants légaux, afin de permettre à cet office d'anticiper les besoins dans ce domaine.
 5 A défaut de dépôt de demande relative à une mesure d'enseignement spécialisé par les représentants légaux, la direction de l'établissement scolaire signale la situation à l'office
 médico-pédagogique et en informe par écrit les représentants légaux. Sur la base de l'évaluation scolaire de l'élève et si nécessaire, l'office médico-pédagogique signale la situation au
@@ -278,8 +278,8 @@ La direction générale de l'office de l’enfance et de la jeunesse (2) peut su
 sa délivrance ne sont plus réalisées.
 
 Section 3 Logopédistes et thérapeutes en psychomotricité exerçant à titre indépendant
-Art. 31 Conditions et procédure
 
+Art. 31 Conditions et procédure
 1 Pour être accrédités, les logopédistes et les thérapeutes en psychomotricité exerçant à titre indépendant doivent répondre aux conditions cumulatives suivantes :
 a) être en possession d'un diplôme reconnu par la Conférence suisse des directeurs cantonaux de l’instruction publique;
 b) être au bénéfice d'une autorisation de pratique délivrée par le département chargé de la santé;
@@ -470,9 +470,10 @@ dernière, selon les prestations à fournir à l'enfant ou au jeune, entre 1,75 
 mode de transport.
 
 Section 2 Participation financière des parents
-Art. 37 Contribution
+Art. 37(6) Contribution
 Il est perçu auprès des parents une contribution financière aux frais de prise en charge pour les repas et/ou le logement en structures de jour et en structures à caractère résidentiel,
-conformément au règlement fixant les frais de pension de mineurs placés hors du foyer familial, du 27 juillet 2011.
+conformément au règlement fixant la contribution des père et mère aux frais d'entretien du mineur placé hors du foyer familial ou en structures d'enseignement spécialisé de jour, du
+21 novembre 2012.
 
 Section 3 Participation financière du canton
 Art. 38(4) Compétence
@@ -517,11 +518,11 @@ Art. 43 Dispositions transitoires
 Logopédistes et thérapeutes en psychomotricité
 
 1 Les logopédistes et les thérapeutes en psychomotricité déjà en exercice au moment de l'entrée en vigueur du présent règlement sont d'ores et déjà accrédités.
+
 Allocation pour impotent
 
 2 Jusqu'au 31 décembre 2011, lorsque l'enfant ou le jeune à besoins éducatifs particuliers ou handicapé est pris en charge dans une structure à caractère résidentiel, accréditée et
 subventionnée par le département, et qu'il perçoit une allocation pour impotent, complétée par une contribution aux frais de pension, versée par l'assurance-invalidité, cette structure en
-
 refacture la moitié aux représentants légaux pour les jours passés dans l'institution.
 Art. 44 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
@@ -623,11 +624,11 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome de Camera-Lituania-Cohen (Q 87.8)
 – Syndrome de Cantalamessa-Baldini-Ambrosi
 – Syndrome de Caratalo-Cilio-Pessagno
+
 – Syndrome de Carpenter-Waziri
 – Syndrome de Cayler (Q 38.6)
 – Syndrome de Christian
 – Syndrome de Christianson
-
 – Syndrome de Chudley-Lowry
 – Syndrome de Chudley-Rozdilsky
 – Syndrome de Cockayne (Q 87.1)
@@ -733,11 +734,11 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome de Medrano-Roldan
 – Syndrome de MEHMO
 – Syndrome de Menkes (E 83.0)
+
 – Syndrome de Mietens
 – Syndrome de Miller-Dieker (Q 04.3
 – Syndrome de Mirhosseini-Holmes-Walton
 – Syndrome de Mollica-Pavone-Antener
-
 – Syndrome de Morillo-Cucci-Passarge
 – Syndrome de Mowat-Wilson (Q 43.1)
 – Syndrome de Moynahan
@@ -843,11 +844,11 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome NARP/MILS
 – Syndrome Ohaha (G 11.1)
 – Syndrome PEHO
+
 – Syndrome PIBIDS (Q 80.8)
 – Syndrome SCARF
 – Syndrome SeSAME
 – Syndrome SIBIDS
-
 – Syndrome XLAG
 – Tetrasomie (Q 99.8)
 – Toxoplasmose congénitale (P 37.1)
@@ -976,12 +977,12 @@ d)
 Troubles de la tonalité
 
 R 49.2 : Hypernasalité et hyponasalité
+
 e)
 
 Symptômes et signes relatifs au langage et à la voix
 
 R 47.0 : Dysphasie et aphasie (inclure : agrammatisme)
-
 R 47.1 : Dysarthrie et anarthrie
 R 48.0 : Dyslexie et alexie (inclure : anorthographie)
 R 48.1 : Agnosie auditive, verbale
@@ -1034,10 +1035,7 @@ R 48.0 → OIC 222 : Alexie
 R 48.1 → OIC 220 : Agnosie (auditive)
 → OIC 231 : Dysgnosie (auditive)
 R 49.0 → OIC 235 : Dysphonie
-R 49.1 → OIC 226 :
-
-Aphonie
-
+R 49.1 → OIC 226 : Aphonie
 R 49.2 → OIC 239 : Troubles de la tonalité (rhinolalie, rhinophonie)
 Commentaire :
 Afin de faciliter la transition de la codification OIC à la codification obligatoire CIM, les codes OIC peuvent être utilisés conjointement aux codes CIM jusqu'au 30.12.2013.
@@ -1135,6 +1133,7 @@ G 10 / G 11 / G 12 →
 OIC
 F 84.2
 383 : Affections hérédo-dégénératives du SNC
+
 G 80 à G 83
 
 →
@@ -1181,12 +1180,19 @@ et de la jeunesse » : 4, 5/3, 7/3, 28/3, 28/4, 29/2, 30, 31/2, 32, 41
 3. n.t. : rectification selon 7C/1, B 2 05 (40/2)
 4. n.t. : 38
 5. n.t. : 31/1c
+6. n.t. : 10/2, 10/4, 37
 
 09.11.2011 17.11.2011
 24.04.2013 01.05.2013
 
 Modifications :
 
-15.05.2014 15.05.2014
-23.07.2014 30.07.2014
-19.11.2014 26.11.2014
+15.05.2014
+23.07.2014
+19.11.2014
+25.03.2015
+
+15.05.2014
+30.07.2014
+26.11.2014
+01.04.2015
