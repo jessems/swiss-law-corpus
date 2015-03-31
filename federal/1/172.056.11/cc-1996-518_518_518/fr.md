@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/518_518_518"
 title: "Ordonnance du 11 décembre 1995 sur les marchés publics (OMP)"
 short: "OMP"
 lang: "fr"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/518_518_518/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-518_518_518-20100801-fr-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/518_518_518/20150401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-518_518_518-20150401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les marchés publics
 172.056.11
 
 (OMP)
-du 11 décembre 1995 (Etat le 1er août 2010)
+du 11 décembre 1995 (Etat le 1er avril 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 2 et 3, 7, al. 2, 10, al. 3, 13, al. 2 et 3, 17, 19, al. 2, 20, al. 2, 24, al. 1,
@@ -73,18 +73,19 @@ RS 0.632.31
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
 7
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le
-1er juin 2002 (RO 2002 886).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 886).
 
 1
 
 172.056.11
 
-Règlement pour l’administration
+Conseil fédéral et administration fédérale
 
 2 Elle ne s’applique pas aux services des automobiles de La Poste Suisse au sens de
 
 l’art. 2, al. 1, let. d, de la loi, lorsque ces services adjugent des marchés pour en vendre ou en louer l’objet à des tiers, sans être titulaires d’un droit spécial ou exclusif.8
+
 3 Elle ne s’applique pas aux services postaux et aux services des automobiles de La
 
 Poste Suisse dans le cas des marchés au sens du chap. 3 de la présente ordonnance,
@@ -121,23 +122,6 @@ une autorité compétente.
 
 2 Les activités visés à l’al. 1 sont les suivantes:
 
-a.
-
-la mise à disposition ou l’exploitation des réseaux publics de télécommunications ou la fourniture d’un service public de télécommunications;
-
-b.
-
-la construction ou l’exploitation d’installations ferroviaires par les CFF, par
-les entreprises dont ils détiennent la majorité, ou par d’autres opérateurs ferroviaires sous l’influence dominante de la Confédération; font exception toutes les activités de ces entreprises n’ayant pas de relation directe avec le secteur des transports;
-
-c.
-
-la mise à disposition ou l’exploitation de réseaux fixes destinés à fournir un
-service public dans le domaine de la production, du transport ou de la distribution d’électricité, et l’alimentation de ces réseaux en électricité.
-
-3 Les seuils visés à l’al. 1 sont les suivants (valeur estimée du marché public à adju-
-
-ger sans la taxe sur la valeur ajoutée):
 8
 9
 10
@@ -145,17 +129,36 @@ ger sans la taxe sur la valeur ajoutée):
 
 2
 
+a.
+
+la mise à disposition ou l’exploitation des réseaux publics de télécommunications ou la fourniture d’un service public de télécommunications;
+
+b.
+
+la construction ou l’exploitation d’installations ferroviaires par les CFF, par
+les entreprises dont ils détiennent la majorité, ou par d’autres opérateurs ferroviaires sous l’influence dominante de la Confédération; font exception
+toutes les activités de ces entreprises n’ayant pas de relation directe avec le
+secteur des transports;
+
+c.
+
+la mise à disposition ou l’exploitation de réseaux fixes destinés à fournir un
+service public dans le domaine de la production, du transport ou de la distribution d’électricité, et l’alimentation de ces réseaux en électricité.
+
 Nouvelle teneur selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
 1er janv. 1998 (RO 1997 2779).
-Nouvelle teneur selon le ch. I de l’O du 15 mai 2002 (RO 2002 1759).
+Nouvelle teneur selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1759).
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le
 1er juin 2002 (RO 2002 886).
 Introduit par le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 886).
 
-Marchés publics - O
+Marchés publics. O
 
 172.056.11
+
+3 Les seuils visés à l’al. 1 sont les suivants (valeur estimée du marché public à adjuger sans la taxe sur la valeur ajoutée):
 
 a.
 
@@ -181,11 +184,11 @@ e.
 9,575 millions de francs pour les ouvrages au sens de l’al. 2, let. c.
 
 4 Après entente avec le Département fédéral des finances et après consultation de la
-
 Commission «Marchés publics Confédération – cantons», le Secrétariat d’Etat à
 l’économie (SECO) adapte périodiquement ces valeurs seuils aux dispositions de
 l’accord du 15 avril 1994 sur les marchés publics (Accord du GATT)12 et de
 l’accord bilatéral.
+
 Art. 2b13
 
 Exemption du droit des marchés publics
@@ -196,6 +199,7 @@ partement fédéral de l’environnement, des transports, de l’énergie et de 
 2 Il consulte au préalable la Commission de la concurrence, les cantons et les milieux
 
 économiques concernés. La Commission de la concurrence peut publier son expertise.
+
 3 Le DETEC règle les détails dans une ordonnance.
 
 Art. 2c14
@@ -206,6 +210,7 @@ Adjudication commune
 
 commun à un marché public et qu’un adjudicateur de la Confédération supporte la
 part la plus importante du financement, le droit fédéral s’applique.
+
 2 Si plusieurs adjudicateurs de la Confédération qui sont soumis à la loi ou à la
 
 présente ordonnance et pour lesquels les seuils diffèrent participent à un marché, les
@@ -226,7 +231,7 @@ ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 614
 172.056.11
 Art. 2d15
 
-Règlement pour l’administration
+Conseil fédéral et administration fédérale
 
 Adjudication par un tiers
 
@@ -257,6 +262,7 @@ Droit de regard
 
 un million de francs, l’adjudicateur convient avec le soumissionnaire d’un droit de
 regard sur le calcul des prix.
+
 2 La direction responsable de l’acquisition statue sur les exceptions justifiées.18
 
 Art. 6
@@ -297,22 +303,19 @@ seulement lorsque l’article en question n’est pas mentionné dans l’ordonn
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
 
-Marchés publics - O
+Marchés publics. O
 
 172.056.11
 
-3 L’adjudicateur peut effectuer ou faire effectuer des contrôles en matière de condi-
-
-tions de travail. Il peut confier cette tâche à une autorité de surveillance prévue par la
+3 L’adjudicateur peut effectuer ou faire effectuer des contrôles en matière de conditions de travail. Il peut confier cette tâche à une autorité de surveillance prévue par la
 législation sur le droit du travail ou à une autre instance compétente, notamment à un
 organe de contrôle paritaire créé en vertu d’une convention collective.
 4 L’adjudicateur peut effectuer ou faire effectuer des contrôles en matière d’égalité
-
 de traitement entre hommes et femmes. Il peut notamment confier cette tâche aux
 bureaux fédéral, cantonaux ou communaux de l’égalité.
 5 Pour assurer le respect des principes mentionnés à l’art. 8 de la loi, l’adjudicateur
-inclut des peines conventionnelles dans le contrat.
 
+inclut des peines conventionnelles dans le contrat.
 Art. 7
 
 Conditions de travail
@@ -321,10 +324,11 @@ Conditions de travail
 
 tives et les contrats-types de travail ou, lorsque ceux-ci font défaut, les conditions de
 travail habituelles dans la région et dans la profession.
-2 Si la prestation est exécutée à l’étranger, le soumissionnaire respecte au moins les
 
+2 Si la prestation est exécutée à l’étranger, le soumissionnaire respecte au moins les
 conventions fondamentales de l’Organisation internationale du travail mentionnées à
 l’annexe 2a.19
+
 Art. 820
 
 Organe de publication
@@ -333,14 +337,17 @@ Organe de publication
 1 Les publications paraissent sur la plate-forme Internet pour les marchés publics
 
 gérée par l’association simap.ch21 (www.simap.ch).
+
 2 La consultation de cette plate-forme Internet est gratuite.
 
 Chapitre 2
 Section 1
-Art. 9
 
 Adjudication de marchés dans le cadre de la loi
 Conditions de participation
+
+Art. 9
+
 Evaluation de la qualification
 (art. 9)
 
@@ -366,7 +373,7 @@ Association pour un système d’information sur les marchés publics en Suisse.
 172.056.11
 Art. 10
 
-Règlement pour l’administration
+Conseil fédéral et administration fédérale
 
 Système de contrôle
 
@@ -412,9 +419,11 @@ Procédure sélective
 1 A condition que le nombre de soumissionnaires qualifiés le permette, l’adjudica-
 
 teur doit en inviter au moins trois à présenter une offre.
+
 2 L’adjudicateur qui tient une liste peut choisir sur celle-ci les soumissionnaires qu’il
 
 désire inviter à présenter une offre.
+
 3 L’adjudicateur doit également permettre aux soumissionnaires ne figurant pas en-
 
 core sur la liste de participer à la procédure d’adjudication pour autant que leur inscription sur cette liste ne retarde pas l’achat.
@@ -426,7 +435,7 @@ core sur la liste de participer à la procédure d’adjudication pour autant qu
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
 
-Marchés publics - O
+Marchés publics. O
 
 Art. 13
 
@@ -507,7 +516,7 @@ Introduite par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv.
 
 172.056.11
 
-Règlement pour l’administration
+Conseil fédéral et administration fédérale
 
 1.
 2.
@@ -562,19 +571,16 @@ Détermination de la valeur du marché
 
 1 L’adjudicateur estime la valeur globale maximale probable du marché.
 2 Il prend en considération toutes les prestations qui ont un rapport matériel ou
-
 juridique étroit.
 3 Il calcule tous les éléments de la rémunération, en particulier toutes les primes à
-
 verser, les émoluments, les commissions et les intérêts.
+
 Art. 1526
 
 Valeur du marché dans le cas de contrats à durée déterminée
 ou indéterminée
 
-1 Lorsque
-
-l’adjudicateur acquiert des prestations faisant l’objet d’un contrat, la
+1 Lorsque l’adjudicateur acquiert des prestations faisant l’objet d’un contrat, la
 valeur déterminante est:
 
 24
@@ -590,7 +596,7 @@ Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
 
-Marchés publics - O
+Marchés publics. O
 
 172.056.11
 
@@ -611,6 +617,7 @@ Durée contractuelle en cas de prestations périodiques
 1 En cas de prestations périodiques, le contrat ne peut en principe être conclu que
 
 pour une durée maximale de cinq ans.
+
 2 Dans les cas dûment motivés, une durée plus longue ou une prolongation modérée
 
 du contrat peuvent être convenues.
@@ -642,8 +649,8 @@ même organe que l’appel d’offres initial.
 
 soumissionnaire, il doit les communiquer suffisamment tôt à tous les autres soumissionnaires afin que ceux-ci puissent en tenir compte dans leur offre.
 5 L’appel d’offres sous la forme d’une publication groupée au sens de l’art. 18, al. 2,
-
 de la loi contiendra:
+
 a.
 
 toutes les indications mentionnées dans l’annexe 4, pour autant qu’elles
@@ -681,7 +688,7 @@ Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1e
 172.056.11
 Art. 16a30
 
-Règlement pour l’administration
+Conseil fédéral et administration fédérale
 
 Description de la prestation
 
@@ -690,9 +697,7 @@ Description de la prestation
 culier les spécifications techniques visées à l’art. 12 de la loi, de manière claire et
 exhaustive.
 2 Il peut aussi se limiter à décrire le but du marché.
-3 Il indique dans tous les cas les exigences auxquelles la prestation doit impérative-
-
-ment satisfaire.
+3 Il indique dans tous les cas les exigences auxquelles la prestation doit impérativement satisfaire.
 4 S’il utilise des marques ou des exigences qualitatives régionales ou nationales pour
 
 décrire une prestation, il précise que des prestations équivalentes peuvent aussi être
@@ -704,11 +709,13 @@ Documents concernant l’appel d’offres
 1 L’adjudicateur élabore des documents concernant l’appel d’offres dans la mesure
 
 où le marché le requiert.
+
 2 Il envoie les documents concernant l’appel d’offres aux soumissionnaires qui en
 
 font la demande. Il leur indique à cette occasion où il est possible de consulter ou
 d’obtenir des modèles, des échantillons et les documents trop volumineux pour être
 reproduits.
+
 3 Il répond dans les plus brefs délais aux questions ayant trait aux documents con-
 
 cernant l’appel d’offres, pour autant que les renseignements supplémentaires fournis
@@ -732,11 +739,8 @@ c.
 les conditions générales ou les conditions particulières au sens de l’art. 29,
 al. 3, fixées par l’adjudicateur et applicables au marché.
 
-2 L’adjudicateur fixe dans les documents concernant l’appel d’offres la durée pen-
-
-dant laquelle l’offre a force obligatoire. Cette durée n’excédera pas six mois.
+2 L’adjudicateur fixe dans les documents concernant l’appel d’offres la durée pendant laquelle l’offre a force obligatoire. Cette durée n’excédera pas six mois.
 3 L’adjudicateur peut fixer dans les documents concernant l’appel d’offres la date à
-
 partir de laquelle il ne sera plus répondu aux questions relatives à ces documents.
 4 Lorsqu’aucun document concernant l’appel d’offres n’est nécessaire pour adjuger
 
@@ -749,7 +753,7 @@ un marché selon la procédure ouverte, l’adjudicateur choisit les indications
 Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
 
-Marchés publics - O
+Marchés publics. O
 
 Art. 19
 
@@ -759,7 +763,6 @@ Délais
 (art. 17)
 
 1 L’adjudicateur fixe les délais de présentation des demandes de participation ou des
-
 offres de sorte que tous les soumissionnaires disposent de suffisamment de temps
 pour étudier les documents et rédiger leur demande de participation ou leur offre. Il
 tient notamment compte de la complexité du marché et du nombre des marchés de
@@ -793,12 +796,13 @@ Raccourcissement des délais
 
 40 jours à 24 jours s’il a annoncé dans un appel d’offres portant sur des prestations
 périodiques qu’il réduirait les délais dans les appels d’offres subséquents.
+
 2 Il peut, pour la présentation des offres, raccourcir le délai minimal de 40 jours à
 
 24 jours, exceptionnellement à dix jours, s’il a préalablement publié un avis annonçant l’appel d’offres. Cette annonce préalable doit:
 a.
 
-contenir les indications énumérées dans l’annexe 5a, et
+contenir les indications énumérées dans l’annexe 5a; et
 
 b.
 
@@ -814,7 +818,7 @@ ne pourrait pas être réalisé en temps opportun si le délai n’était pas ra
 33
 
 RS 0.632.231.422
-Cet alinéa est actuellement sans objet.
+Cet al. est actuellement sans objet.
 Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
 
@@ -823,7 +827,7 @@ Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 
 172.056.11
 Art. 2034
 
-Règlement pour l’administration
+Conseil fédéral et administration fédérale
 
 Exceptions des prescriptions de forme
 (art. 19, al. 2)
@@ -834,8 +838,8 @@ participation, leur offre et d’autres indications sous une forme usuelle dans 
 échanges commerciaux, notamment sous forme électronique. Il le signale dans
 l’appel d’offres.
 2 Il garantit la sécurité des données dès leur réception et veille à ce que celles-ci
-
 soient attribuées à leur expéditeur.
+
 Art. 21
 
 Communautés de soumissionnaires et statut juridique
@@ -854,8 +858,8 @@ Préimplication
 
 a.
 
-le soumissionnaire a participé à la préparation du marché et l’avantage
-concurrentiel ainsi acquis ne peut pas être compensé par des moyens appropriés, et
+le soumissionnaire a participé à la préparation du marché et l’avantage concurrentiel ainsi acquis ne peut pas être compensé par des moyens appropriés;
+et
 
 b.
 
@@ -881,15 +885,17 @@ Art. 2236
 
 Offres globales, lots et offres partielles
 
-1 L’adjudicateur
+1 L’adjudicateur exige en
 
-exige en principe une offre globale portant sur l’ensemble des
 prestations à acheter.
+
+principe une offre globale portant sur l’ensemble des
 
 2 Il peut diviser les prestations à acheter en prestations partielles (lots) et confier
 
 l’exécution de ces dernières à un ou plusieurs soumissionnaires. Il mentionne les lots
 dans l’appel d’offres.
+
 34
 35
 36
@@ -903,7 +909,7 @@ Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
 
-Marchés publics - O
+Marchés publics. O
 
 172.056.11
 
@@ -915,10 +921,11 @@ l’adjudicateur n’ait exclu cette possibilité dans l’appel d’offres.
 4 Si l’adjudicateur exige que les offres partielles soient accompagnées d’une offre
 
 globale, il l’indique dans l’appel d’offres.
-5 S’il se réserve le droit d’adjuger un marché partiel aux soumissionnaires qui n’ont
 
+5 S’il se réserve le droit d’adjuger un marché partiel aux soumissionnaires qui n’ont
 présenté qu’une offre globale ou d’exiger de ces derniers qu’ils collaborent avec des
 tiers, il l’indique dans l’appel d’offres.
+
 Art. 22a37
 
 Variantes
@@ -937,6 +944,7 @@ Droit du soumissionnaire à une indemnité38
 1 Le soumissionnaire n’a droit en principe à aucune indemnité, en particulier pour
 
 l’élaboration de l’offre. 39
+
 2 Des exceptions peuvent être faites, notamment pour des travaux d’étude préliminaires. L’adjudicateur mentionne ces exceptions dans l’appel d’offres.
 3 Si
 
@@ -944,7 +952,6 @@ l’adjudicateur demande exceptionnellement des prestations préalables qui
 dépassent les coûts des prestations habituellement fournies et qui sont usuellement
 rémunérées, le soumissionnaire a droit à une indemnité appropriée. Dans de tels cas
 l’adjudicateur précise dans les documents d’appel d’offres quelle indemnité il accordera pour ces prestations préalables. 40
-
 Art. 23a41
 
 Droits de propriété intellectuelle existants
@@ -975,7 +982,7 @@ Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 
 172.056.11
 Art. 24
 
-Règlement pour l’administration
+Conseil fédéral et administration fédérale
 
 Ouverture des offres
 
@@ -983,9 +990,10 @@ Ouverture des offres
 
 fournitures ou de services, deux représentants de l’adjudicateur vérifient si les offres
 ont été présentées dans le délai imparti et les ouvrent.
-2 Dans le cas de la procédure ouverte ou sélective d’adjudication de marchés de
 
+2 Dans le cas de la procédure ouverte ou sélective d’adjudication de marchés de
 construction, les offres sont ouvertes conformément aux règles suivantes:
+
 a.
 
 au moins deux représentants de l’adjudicateur ouvrent conjointement, à la
@@ -1005,9 +1013,9 @@ Art. 2542
 
 Rectification et évaluation des offres
 
-1 L’adjudicateur rectifie les offres du point de vue technique et comptable de maniè-
+1 L’adjudicateur rectifie les offres du point de vue technique et comptable de ma-
 
-re uniforme de façon qu’elles puissent être comparées objectivement.
+nière uniforme de façon qu’elles puissent être comparées objectivement.
 2 S’il prend contact à cette fin avec le soumissionnaire, il en garde une trace permet-
 
 tant d’en reconstituer la chronologie et la teneur.
@@ -1047,7 +1055,7 @@ les délais et les modalités de remise de l’offre écrite définitive.
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
 
-Marchés publics - O
+Marchés publics. O
 
 172.056.11
 
@@ -1068,8 +1076,8 @@ les résultats des négociations.
 
 4 Le procès-verbal doit être signé par toutes les personnes présentes.
 5 Jusqu’au moment de l’adjudication, l’adjudicateur n’est pas autorisé à transmettre
-
 aux soumissionnaires quelque information que ce soit sur les offres des concurrents.
+
 Art. 26a43
 
 Dialogue
@@ -1079,13 +1087,13 @@ Dialogue
 peut développer les propositions de solutions ou de procédés,
 lorsque le marché porte sur des prestations complexes ou sur des prestations intellectuelles, dans le cadre d’un dialogue avec les soumissionnaires, à condition qu’il ait
 mentionné cette possibilité dans l’appel d’offres.
+2 Il indique dans les documents d’appel d’offres comment la participation au dia-
 
-2 Il indique dans les documents d’appel d’offres comment la participation au dialo-
-
-gue et l’utilisation des solutions ou des procédés proposés ou développés sont rémunérées.
+logue et l’utilisation des solutions ou des procédés proposés ou développés sont
+rémunérées.
 3 Il choisit les soumissionnaires avec lesquels il veut mener un dialogue et leur
-
 fournit auparavant les renseignements suivants:
+
 a.
 
 la proposition de solution ou de procédé qui a été choisie;
@@ -1100,8 +1108,8 @@ les délais et les modalités de remise d’une offre définitive pour la soluti
 le procédé développés dans le cadre du dialogue.
 
 4 Il garde une trace du dialogue permettant d’en reconstituer la chronologie, la teneur
-ainsi que le temps que le soumissionnaire y a consacré.
 
+ainsi que le temps que le soumissionnaire y a consacré.
 Art. 2744
 
 Système d’évaluation
@@ -1115,27 +1123,23 @@ renoncer à la pondération.
 
 tères suivants: développement durable, innovation, fonctionnalité, service aprèsvente, compétence technique, efficacité de la méthode et coûts estimés pendant la
 durée de vie.
-
+3 …45
 43
 44
+45
 
 Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149, 2010 1565).
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
+Abrogé par le ch. I de l’O du 25 fév. 2015, avec effet au 1er avr. 2015 (RO 2015 775).
 
 15
 
 172.056.11
+Art. 2846
 
-Règlement pour l’administration
-
-3 Si
-
-des offres équivalentes sont présentées par des soumissionnaires suisses,
-l’adjudicateur prend en considération la mesure dans laquelle les soumissionnaires
-offrent des places de formation.
-Art. 2845
+Conseil fédéral et administration fédérale
 
 Publication de l’adjudication
 
@@ -1174,20 +1178,22 @@ Conclusion du contrat
 1 L’adjudicateur conclut les contrats par écrit.
 2 S’il a autorisé une autre forme pour les indications des soumissionnaires (art. 20,
 
-al. 1), il peut conclure le contrat dans cette forme. 46
+al. 1), il peut conclure le contrat dans cette forme. 47
+
 3 Il applique en principe ses conditions générales, sauf si la nature du marché exige
 
 l’application de conditions particulières.
-Art. 29a47
+Art. 29a48
 
 Délais de paiement
 
 1 En règle générale, l’adjudicateur convient avec le soumissionnaire d’un délai de
 
 paiement de 30 jours à compter de la réception des factures.
-2 Le Département fédéral des finances peut édicter des directives réglant les délais
 
+2 Le Département fédéral des finances peut édicter des directives réglant les délais
 de paiement.
+
 Art. 30
 
 Interruption, répétition et renouvellement de la procédure
@@ -1196,22 +1202,11 @@ d’adjudication
 1 L’adjudicateur interrompt la procédure s’il n’entend pas réaliser le projet.
 2 Il peut interrompre et répéter la procédure quand:
 
-45
 46
 47
+48
 
 16
-
-Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6149).
-Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6149).
-Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6149).
-
-Marchés publics - O
-
-172.056.11
 
 a.
 
@@ -1222,6 +1217,17 @@ b.
 
 il y a lieu de s’attendre à des offres plus avantageuses suite à une modification des conditions générales ou à la disparition de distorsions de concurrence.
 
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6149).
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6149).
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6149).
+
+Marchés publics. O
+
+172.056.11
+
 3 Il peut engager une nouvelle procédure d’adjudication lorsqu’il décide d’apporter
 
 une modification importante au projet.
@@ -1231,12 +1237,11 @@ Section 3
 Statistiques
 
 Art. 31
-
 (art. 25)
+1 Les adjudicateurs soumis à la loi établissent à l’intention du SECO49 les statis-
 
-1 Les adjudicateurs soumis à la loi établissent à l’intention du SECO48 les statisti-
+tiques afférentes aux marchés adjugés.
 
-ques afférentes aux marchés adjugés.
 2 Ils indiquent ce qui suit dans ces statistiques:
 
 a.
@@ -1257,37 +1262,17 @@ gré, ventilés en fonction des catégories mentionnées à la lettre b;
 d.
 
 le nombre et la valeur totale des marchés adjugés selon d’autres règles que
-celles de l’Accord du GATT49, conformément aux dérogations prévues dans
+celles de l’Accord du GATT50, conformément aux dérogations prévues dans
 ledit accord.
 
 3 Pour déterminer la valeur totale au sens de l’al. 2, let. a, les services postaux et les
 
 services des automobiles de La Poste Suisse doivent, dans le domaine mentionné à
 l’art. 2, al. 1, let. d, de la loi, prendre en compte uniquement les marchés dont la
-valeur est supérieure aux valeurs seuils.50
-4 Le
-
-SECO calcule les chiffres totaux, établit les statistiques conformément à
+valeur est supérieure aux valeurs seuils.51
+4 Le SECO calcule les chiffres totaux, établit les statistiques conformément à
 l’art. XIX, ch. 5, de l’Accord du GATT et les ventile en se fondant sur les annexes 2
 et 3 dudit accord.
-
-48
-
-49
-50
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
-RS 0.632.231.422
-Nouvelle teneur selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-
-17
-
-172.056.11
-
-Règlement pour l’administration
 
 Chapitre 3
 Section 1
@@ -1295,14 +1280,35 @@ Section 1
 Autres marchés
 Dispositions générales
 
-Art. 3251
+Art. 3252
 
 Champ d’application
 
 Sont soumis aux dispositions du présent chapitre:
-a. 52 les adjudicateurs qui relèvent de la présente loi, les unités de l’administration
+49
+
+50
+51
+52
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette mod. dans tout le texte.
+RS 0.632.231.422
+Nouvelle teneur selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6149).
+
+17
+
+172.056.11
+
+Conseil fédéral et administration fédérale
+
+a. 53 les adjudicateurs qui relèvent de la présente loi, les unités de l’administration
 fédérale visées aux art. 7 et 7a , al. 1, de l’ordonnance du 25 novembre 1998
-sur l’organisation du gouvernement et de l’administration (OLOGA)53 et La
+sur l’organisation du gouvernement et de l’administration (OLOGA)54 et La
 Poste Suisse, pour l’adjudication de prestations destinées à ses services postaux ou ses services des automobiles, lorsque le marché:
 1. a une valeur inférieure aux seuils fixés à l’art. 6 de la loi et à l’art. 2a,
 al. 3, de la présente ordonnance, ou
@@ -1324,11 +1330,10 @@ Réciprocité
 
 d’un Etat étranger ne doivent être pris en considération que si cet Etat accorde la
 réciprocité aux soumissionnaires suisses.
+
 2 Ne sont pas soumis au principe de la réciprocité les marchés adjugés dans le cadre
-
-de l’arrêté du 4 octobre 1991 sur le transit alpin54.
+de l’arrêté du 4 octobre 1991 sur le transit alpin55.
 3 Le SECO indique périodiquement aux services d’achat dans quelle mesure les
-
 Etats accordent la réciprocité. Il répond aux questions des soumissionnaires à ce
 sujet.
 
@@ -1344,43 +1349,46 @@ Types de procédures et choix de la procédure
 
 procédure ouverte ou sélective ou, sous certaines conditions, selon la procédure
 invitant à soumissionner ou selon la procédure de gré à gré.
+2 Sont applicables aux marchés adjugés selon la procédure ouverte ou sélective les
 
-51
-52
+dispositions de la loi et celles du chap. 2 de la présente ordonnance, à l’exception de
+la section 3. 56
+
+3 Sont applicables aux marchés adjugés selon la procédure ouverte ou sélective par
+les services des automobiles de La Poste Suisse et par les CFF, l’art. 18, al. 2, de la
+loi et l’art. 16, al. 5 et 6, de la présente ordonnance.57
+
 53
 54
+55
+56
+57
 
 18
 
-Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6149).
 Nouvelle teneur selon le ch. 2 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
 RS 172.010.1
 RS 742.104
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6149).
+Nouvelle teneur selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
 
-Marchés publics - O
-
-172.056.11
-
-2 Sont applicables aux marchés adjugés selon la procédure ouverte ou sélective les
-
-dispositions de la loi et celles du chap. 2 de la présente ordonnance, à l’exception de
-la section 3. 55
-3 Sont applicables aux marchés adjugés selon la procédure ouverte ou sélective par
-les services des automobiles de La Poste Suisse et par les CFF, l’art. 18, al. 2, de la
-loi et l’art. 16, al. 5 et 6, de la présente ordonnance.56
+Marchés publics. O
 
 Art. 35
+
+172.056.11
 
 Procédure invitant à soumissionner
 
 1 Dans le cas de la procédure invitant à soumissionner, l’adjudicateur invite des
 
 soumissionnaires, sans lancer d’appel d’offres, à présenter une offre.
-2 Il doit si possible demander au moins trois offres. Une au moins d’entre elles doit
 
-provenir d’un soumissionnaire d’une autre région. 57
+2 Il doit si possible demander au moins trois offres. Une au moins d’entre elles doit
+provenir d’un soumissionnaire d’une autre région. 58
 3 Peuvent être adjugés selon la procédure invitant à soumissionner:
 
 a.
@@ -1392,31 +1400,36 @@ b.
 les marchés de fournitures et de services dont la valeur n’atteint pas le seuil
 fixé à l’art. 6, al. 1, let. a et b, de la loi;
 
-c.58 les marchés de fournitures et de services des services des automobiles de La
+c.59 les marchés de fournitures et de services des services des automobiles de La
 Poste Suisse, dont la valeur n’atteint pas le seuil fixé à l’art. 6, al. 1, let. d, de
 la loi;
-d.59 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. a, dont
+d.60 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. a, dont
 la valeur n’atteint pas le seuil fixé à l’art. 2a, al. 3, let. a;
-e.60 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. b,
+e.61 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. b,
 dont la valeur n’atteint pas le seuil fixé à l’art. 2a, al. 3 let. b;
-f.61 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. c, dont
+f.62 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. c, dont
 la valeur n’atteint pas le seuil fixé à l’art. 2a, al. 3, let. c;
-g.62 les marchés de construction dont la valeur n’atteint pas 2 millions de francs;
-h.63 les marchés de construction au sens de l’art. 14.
-55
-56
-57
+g.63 les marchés de construction dont la valeur n’atteint pas 2 millions de francs;
+h.64 les marchés de construction au sens de l’art. 14.
+Art. 36
+
+Procédure de gré à gré
+
+1 L’adjudication de gré à gré est régie par les dispositions de l’art. 13, al. 1.
+2 L’adjudicateur peut en outre adjuger un marché directement, sans lancer d’appel
+
+d’offres, si l’une des conditions suivantes est remplie:
+a.65 le marché est adjugé dans les limites définies à l’art. 3, al. 1, let. a à d, et
+al. 2, de la loi;
 58
 59
 60
 61
 62
 63
+64
+65
 
-Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6149).
-Nouvelle teneur selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
@@ -1431,40 +1444,27 @@ Introduite par le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 
 (RO 2002 886).
 Introduite par le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 886).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 886).
 
 19
 
 172.056.11
-Art. 36
 
-Règlement pour l’administration
+Conseil fédéral et administration fédérale
 
-Procédure de gré à gré
-
-1 L’adjudication de gré à gré est régie par les dispositions de l’art. 13, al. 1.
-2 L’adjudicateur peut en outre adjuger un marché directement, sans lancer d’appel
-
-d’offres, si l’une des conditions suivantes est remplie:
-a.64 le marché est adjugé dans les limites définies à l’art. 3, al. 1, let. a à d, et
-al. 2, de la loi;
-b. 65 le marché est un marché de construction ou de services d’une valeur inférieure à 150 000 francs;
-c. 66 le marché est un marché de fournitures d’une valeur inférieure à
+b. 66 le marché est un marché de construction ou de services d’une valeur inférieure à 150 000 francs;
+c. 67 le marché est un marché de fournitures d’une valeur inférieure à
 50 000 francs;
-d. 67 le marché porte sur des prestations complémentaires à un marché qui a été
+d. 68 le marché porte sur des prestations complémentaires à un marché qui a été
 adjugé en procédure d’appel d’offres ou en procédure invitant à soumissionner, et un changement de soumissionnaire est impossible pour des raisons
 économiques ou techniques ou entraînerait pour l’adjudicateur des difficultés
 considérables ou une augmentation disproportionnée des frais;
-e.
-
-...68
-
-f.69
-
-il s’agit d’un marché selon l’art. 3, al. 1, let. e, de la loi, la procédure de gré à
+e.69 …
+f.70 il s’agit d’un marché selon l’art. 3, al. 1, let. e, de la loi, la procédure de gré à
 gré pour le maintien, dans le pays, d’entreprises importantes pour la défense
 nationale étant indispensable.
-
-3 Si des biens sont acquis avec des services, la valeur seuil des biens est applicable.70
+3 Si des biens sont acquis avec des services, la valeur seuil des biens est applicable.71
 
 Art. 37
 
@@ -1478,41 +1478,40 @@ Art. 38
 Conclusion du contrat
 
 La conclusion du contrat est régie par les dispositions de l’art. 29.
+Art. 3972
 
-64
-65
+Décisions en matière d’adjudication
+
+Les décisions prises dans le cadre de procédures d’adjudication prévues dans le
+présent chapitre ne sont pas sujettes à recours.
+
 66
 67
 68
 69
 70
+71
+72
 
 20
 
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 886).
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
 Nouvelle teneur selon par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6149).
-Abrogée par le ch. I de l’O du 18 nov. 2009, avec effet au 1er janv. 2010
-(RO 2009 6149).
-Introduite par le ch. I de l’O du 26 avril 2006 (RO 2006 1667).
+Abrogée par le ch. I de l’O du 18 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 6149).
+Introduite par le ch. I de l’O du 26 avril 2006, en vigueur depuis le 15 mai 2006
+(RO 2006 1667).
 Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
+Nouvelle teneur selon par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6149).
 
-Marchés publics - O
-
-Art. 3971
+Marchés publics. O
 
 172.056.11
-
-Décisions en matière d’adjudication
-
-Les décisions prises dans le cadre de procédures d’adjudication prévues dans le
-présent chapitre ne sont pas sujettes à recours.
 
 Chapitre 4
 Concours de projets et concours portant sur les études et la réalisation
@@ -1552,9 +1551,8 @@ b.
 pour des tâches clairement définies et pour l’identification de partenaires
 qualifiés qui concrétiseront en partie ou totalement ces propositions de solutions (concours de projets proprement dit).
 
-2 Les concours portant sur les études et la réalisation visent à susciter des proposi-
+2 Les concours portant sur les études et la réalisation visent à susciter des propositions en vue de la réalisation de tâches clairement définies et à permettre l’adjudication des activités liées à ces tâches.
 
-tions en vue de la réalisation de tâches clairement définies et à permettre l’adjudication des activités liées à ces tâches.
 Art. 43
 
 Procédure applicable
@@ -1564,17 +1562,6 @@ Procédure applicable
 sélective si la valeur du marché en question atteint le seuil déterminant fixé à l’art. 6,
 al. 1, de la loi ou 2 millions de francs dans le cas des concours portant sur les études
 et la réalisation de constructions.
-71
-
-Nouvelle teneur selon par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6149).
-
-21
-
-172.056.11
-
-Règlement pour l’administration
-
 2 Lorsque le seuil en question n’est pas atteint, le concours peut être réalisé selon la
 
 procédure invitant à soumissionner.
@@ -1587,6 +1574,12 @@ Valeur des concours
 a.
 
 dans le cas du concours d’idées, de la somme totale des prix;
+
+21
+
+172.056.11
+
+Conseil fédéral et administration fédérale
 
 b.
 
@@ -1611,9 +1604,11 @@ Travaux préparatoires
 1 L’adjudicateur recourt aux conseils d’un ou de plusieurs spécialistes internes ou
 
 externes.
+
 2 Ces spécialistes doivent connaître le système des concours et être aptes à conseiller
 
 judicieusement l’adjudicateur.
+
 3 Ils conseillent l’adjudicateur durant toute la procédure de concours, notamment en
 
 ce qui concerne:
@@ -1645,14 +1640,7 @@ Art. 46
 Appel d’offres
 
 L’appel d’offres lancé selon la procédure ouverte ou sélective contiendra les indications mentionnées dans l’annexe 6.
-
-22
-
-Marchés publics - O
-
 Art. 47
-
-172.056.11
 
 Encouragement de la relève
 
@@ -1664,10 +1652,18 @@ Art. 48
 Anonymat
 
 1 Les projets doivent être présentés sous forme anonyme.
+
+22
+
+Marchés publics. O
+
+172.056.11
+
 2 L’adjudicateur garantit l’anonymat jusqu’au moment où le jury a évalué et classé
 
 les projets, attribué les prix et formulé une éventuelle recommandation relative à la
 suite des opérations.
+
 3 Les participants qui ne respectent pas le principe de l’anonymat seront exclus du
 
 concours.
@@ -1696,10 +1692,15 @@ d’autres personnes que l’adjudicateur choisit librement.
 4 Les membres du jury et les experts auxquels il est fait appel doivent être indépen-
 
 dants des soumissionnaires participant au concours. Les motifs de récusation inscrits
-aux art. 22 et 23 de la loi fédérale d’organisation judiciaire du 16 décembre 194372
+aux art. 22 et 23 de la loi fédérale d’organisation judiciaire du 16 décembre 194373
 sont applicables par analogie. Au moins la moitié des juges spécialisés doivent par
 ailleurs être indépendants de l’adjudicateur.
-72
+5 Les membres du jury, les suppléants ainsi que les experts auxquels il est fait appel
+dès le début sont mentionnés dans l’appel d’offres et le programme du concours. 74
+
+73
+
+74
 
 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
@@ -1707,33 +1708,31 @@ ailleurs être indépendants de l’adjudicateur.
 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
 ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
-art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
-ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
+art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 app. ch. 5,
+1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
-ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 sur le Tribunal fédéral (RS 173.110).
+ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 sur le
+Tribunal fédéral (RS 173.110).
+Nouvelle teneur selon par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6149).
 
 23
 
 172.056.11
-
-Règlement pour l’administration
-
-5 Les membres du jury, les suppléants ainsi que les experts auxquels il est fait appel
-
-dès le début sont mentionnés dans l’appel d’offres et le programme du concours. 73
 Art. 51
+
+Conseil fédéral et administration fédérale
 
 Tâches du jury
 
 1 Le jury approuve le programme du concours et juge les projets présentés. Il garde
 
 une trace de l’évaluation permettant de la reconstituer. Il décide du classement et de
-l’attribution des prix. 74
+l’attribution des prix. 75
 2 Il émet en outre une recommandation à l’intention de l’adjudicateur concernant
-
 l’adjudication d’un marché d’étude supplémentaire, une adjudication ou la suite des
 opérations.
 3 Il peut attribuer des mentions si le montant maximal et les conditions de ces men-
@@ -1773,26 +1772,15 @@ Droits d’auteur
 Dans toutes les procédures de concours, les participants conservent leurs droits
 d’auteur sur les projets. Les documents accompagnant les projets récompensés par
 un prix ou une mention deviennent la propriété de l’adjudicateur.
-
-73
-74
-
-24
-
-Nouvelle teneur selon par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6149).
-Nouvelle teneur selon par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6149).
-
-Marchés publics - O
-
 Art. 55
-
-172.056.11
 
 Droits en matière de concours
 
 1 Le lauréat:
+
+75
+
+24
 
 a.
 
@@ -1804,7 +1792,14 @@ b.
 d’un concours de projets proprement dit a, en règle générale, le droit de se
 voir adjuger un marché d’étude supplémentaire;
 
+Nouvelle teneur selon par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6149).
+
+Marchés publics. O
+
 c.
+
+172.056.11
 
 d’un concours portant sur les études et la réalisation se voit, en règle générale, adjuger le marché.
 
@@ -1829,7 +1824,8 @@ Art. 56
 
 Modalités d’indemnisation
 
-L’adjudicateur mentionne expressément les modalités d’indemnisation dans le programme du concours.
+L’adjudicateur mentionne expressément les modalités d’indemnisation dans le
+programme du concours.
 Art. 57
 
 Publication
@@ -1838,34 +1834,46 @@ L’adjudicateur communique par écrit la décision du jury à tous les particip
 publie les résultats du concours de manière appropriée dans la presse. Il présente les
 projets au public dès la publication de la décision.
 
+Chapitre 5
+Section 1
+
+Organisation, compétences et autorité de surveillance76
+…
+
+Art. 58 et 5977
+Art. 59a78
+
+76
+77
+78
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 886).
+Abrogés par l’art. 30 al. 2 ch. 1 de l’O du 22 nov. 2006 sur l’organisation des marchés
+publics de la Confédération, avec effet au 1er janv. 2007 (RO 2006 5613).
+Introduit par le ch. I de l’O du 30 nov. 2001 (RO 2002 886). Abrogé par l’art. 30 al. 2
+ch. 1 de l’O du 22 nov. 2006 sur l’organisation des marchés publics de la Confédération,
+avec effet au 1er janv. 2007 (RO 2006 5613).
+
 25
 
 172.056.11
 
-Chapitre 5
-Section 1
+Section 2
 
-Règlement pour l’administration
-
-Organisation, compétences et autorité de surveillance75
-…
-
-Art. 58 et 5976
-Art. 59a77
-
-Section 278
+Conseil fédéral et administration fédérale
 
 …
 
-Art. 60 à 63
+Art. 60 à 6379
 
-Section 379
+Section 3
 
 …
 
-Art. 64 à 68
+Art. 64 à 6880
 
-Section 480
+Section 481
 
 Autorité de surveillance
 
@@ -1883,35 +1891,7 @@ Tâches
 
 a.
 
-75
-76
-77
-
-78
-79
-80
-
-26
-
 définir à l’intention du Conseil fédéral la position de la Suisse dans les instances internationales en matière de marchés publics et conseiller les délégations suisses dans les négociations internationales;
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 886).
-Abrogés par l’art. 30 al. 2 ch. 1 de l’O du 22 nov. 2006 sur l’organisation des marchés
-publics de la Confédération, avec effet au 1er janv. 2007 (RO 2006 5613).
-Introduit par le ch. I de l’O du 30 nov. 2001 (RO 2002 886). Abrogé par l’art. 30 al. 2
-ch. 1 de l’O du 22 nov. 2006 sur l’organisation des marchés publics de la Confédération,
-avec effet au 1er janv. 2007 (RO 2006 5613).
-Abrogée par l’art. 30 al. 2 ch. 1 de l’O du 22 nov. 2006 sur l’organisation des marchés
-publics de la Confédération, avec effet au 1er janv. 2007 (RO 2006 5613).
-Abrogée par l’art. 30 al. 2 ch. 1 de l’O du 22 nov. 2006 sur l’organisation des marchés
-publics de la Confédération, avec effet au 1er janv. 2007 (RO 2006 5613).
-Introduite par le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 886).
-
-Marchés publics - O
-
-172.056.11
 
 b.
 
@@ -1920,10 +1900,18 @@ en droit suisse des obligations internationales de la Suisse;
 
 c.
 
-soigner les contacts avec les autorités de surveillance étrangères, dans le cadre des accords internationaux en matière de marchés publics.
+soigner les contacts avec les autorités de surveillance étrangères, dans le
+cadre des accords internationaux en matière de marchés publics.
 
 2 La commission, accomplit les tâches suivantes, sans instructions des autorités qui
+
 nomment ses membres:
+
+79
+80
+81
+
+26
 
 a.
 
@@ -1937,7 +1925,21 @@ elle peut déposer une plainte pour violation d’obligations internationales au
 2. à la demande d’une autorité étrangère, si l’adjudicateur ne remédie pas
 à la situation.
 
-3 Dans l’exercice de ses tâches, la commission peut procéder elle-même à des expertises ou en faire effectuer par des experts.
+Abrogés par l’art. 30 al. 2 ch. 1 de l’O du 22 nov. 2006 sur l’organisation des marchés
+publics de la Confédération, avec effet au 1er janv. 2007 (RO 2006 5613).
+Abrogés par l’art. 30 al. 2 ch. 1 de l’O du 22 nov. 2006 sur l’organisation des marchés
+publics de la Confédération, avec effet au 1er janv. 2007 (RO 2006 5613).
+Introduite par le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 886).
+
+Marchés publics. O
+
+172.056.11
+
+3 Dans l’exercice de ses tâches, la commission peut procéder elle-même à des exper-
+
+tises ou en faire effectuer par des experts.
+
 4 Elle ne dispose pas du droit de consulter les dossiers.
 
 Art. 68c
@@ -1953,8 +1955,11 @@ Financement et indemnités
 1 Le SECO prend en charge la totalité des frais du secrétariat; il assume également
 
 les frais des experts externes, sous réserve d’une participation équivalente des cantons.
+
 2 Les départements prennent en charge les frais d’instruction occasionnés par les
+
 autorités d’adjudication qui sont soumises à leur surveillance.
+
 3 Les représentants de la Confédération au sein de la commission n’ont droit à au-
 
 cune indemnité.
@@ -1963,24 +1968,13 @@ Chapitre 6
 
 Dispositions finales
 
-Art. 6981
+Art. 6982
 
 Surveillance
 
 Les organes de contrôle internes des adjudicateurs veillent au respect de la présente
 ordonnance.
-
-81
-
-Nouvelle teneur selon par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6149).
-
-27
-
-172.056.11
 Art. 70
-
-Règlement pour l’administration
 
 Exécution
 
@@ -1992,29 +1986,47 @@ Abrogation du droit en vigueur
 Sont abrogées:
 a.
 
-l’ordonnance du 31 mars 197182 sur les soumissions;
+l’ordonnance du 31 mars 197183 sur les soumissions;
 
 b.
 
-l’ordonnance du 8 décembre 197583 sur les achats.
+l’ordonnance du 8 décembre 197584 sur les achats.
 
 Art. 72
 
 Modification du droit en vigueur
 
-... 84
-Art. 72a85
+…85
+82
+83
+84
+85
+
+Nouvelle teneur selon par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6149).
+[RO 1971 673, 1983 1518, 1993 2524]
+[RO 1975 2373, 1976 504, 1988 1206, 1993 2525]
+Les mod. peuvent être consultées au RO 1996 518.
+
+27
+
+172.056.11
+Art. 72a86
+
+Conseil fédéral et administration fédérale
 
 Dispositions transitoires de la modification du 30 novembre 2001
 
 1 Les procédures pour lesquelles l’appel d’offres s’effectue après l’entrée en vigueur
 
 de la présente modification et les marchés passés sans appel d’offres après l’entrée
-en vigueur de la présente modification mais pour lesquels aucun contrat n’a été conclu avant cette date sont régis par le nouveau droit.
+en vigueur de la présente modification mais pour lesquels aucun contrat n’a été
+conclu avant cette date sont régis par le nouveau droit.
+
 2 Les autres procédures sont régies par l’ancien droit et ne sont pas déterminantes
 
 pour le calcul des valeurs seuils.
-Art. 72b86
+Art. 72b87
 
 Dispositions transitoires concernant la modification
 du 18 novembre 2009
@@ -2036,27 +2048,21 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-82
-83
-84
-85
 86
+87
 
 28
 
-[RO 1971 673, 1983 1518, 1993 2524]
-[RO 1975 2373, 1976 504, 1988 1206, 1993 2525]
-Les modifications peuvent être consultées au RO 1996 518.
 Introduit par le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 886).
-Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6149).
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6149).
 
 172.056.11
 
-Marchés publics - O
+Marchés publics. O
 
-Annexe 187
+Annexe 188
 (art. 3, al. 1, et 32, let. b)
 
 Biens
@@ -2077,26 +2083,17 @@ Liste des matériels civils de la défense et de la protection civile
 Classement douanier
 (NCCD), n° de référence
 
-1.
-
-Sel; soufre; terres et pierres; plâtres; chaux et ciments
+1. Sel; soufre; terres et pierres; plâtres; chaux et ciments
 
 Chapitre 25
 
-2.
-
-Minerais métallurgiques, scories et cendres
+2. Minerais métallurgiques, scories et cendres
 
 Chapitre 26
 
-3.
-
-Combustibles minéraux, huiles minérales et produits de leur Chapitre 27
+3. Combustibles minéraux, huiles minérales et produits de leur Chapitre 27
 distillation; matières bitumineuses; cires minérales
-
-4.
-
-Produits chimiques inorganiques; composés inorganiques
+4. Produits chimiques inorganiques; composés inorganiques
 ou organiques de métaux précieux, d’éléments radioactifs,
 de métaux des terres rares et d’isotopes
 à l’exception de:
@@ -2110,25 +2107,23 @@ ex 28.50: produits toxicologiques
 ex 28.51: produits toxicologiques
 ex 28.54: produits toxicologiques
 
-87
+88
+
+Chapitre 28
 
 Introduite par le ch. II al. 1 de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
-
-Chapitre 28
 
 29
 
 172.056.11
 
-Règlement pour l’administration
+Conseil fédéral et administration fédérale
 
 Classement douanier
 (NCCD), n° de référence
 
-5.
-
-Produits chimiques organiques
+5. Produits chimiques organiques
 à l’exception de:
 ex 29.03: explosifs
 ex 29.04: explosifs
@@ -2148,40 +2143,24 @@ ex 29.29: explosifs
 
 Chapitre 29
 
-6.
-
-Produits pharmaceutiques
+6. Produits pharmaceutiques
 
 Chapitre 30
 
-7.
-
-Engrais
+7. Engrais
 
 Chapitre 31
 
-8.
-
-Extraits tannants ou tinctoriaux; tanins et leurs dérivés;
+8. Extraits tannants ou tinctoriaux; tanins et leurs dérivés;
+Chapitre 32
 matières colorantes, couleurs, peintures, vernis et teintures,
 mastics, encres
-
-Chapitre 32
-
-9.
-
-Huiles essentielles et résinoïdes; produits de parfumerie ou
+9. Huiles essentielles et résinoïdes; produits de parfumerie ou Chapitre 33
 de toilette et cosmétiques
-
-Chapitre 33
-
-10. Savons, produits organiques tensio-actifs, préparations
-pour lessives, préparations lubrifiantes, cires artificielles,
-cires préparées, produits d’entretien, bougies et articles
-similaires, pâtes à modeler et «cires pour l’art dentaire»
-
-Chapitre 34
-
+10. Savons, produits organiques tensio-actifs, préparations pour Chapitre 34
+lessives, préparations lubrifiantes, cires artificielles, cires
+préparées, produits d’entretien, bougies et articles similaires,
+pâtes à modeler et «cires pour l’art dentaire»
 11. Matières albuminoïdes; colles, enzymes
 
 Chapitre 35
@@ -2202,7 +2181,7 @@ Chapitre 37
 
 30
 
-Marchés publics - O
+Marchés publics. O
 
 172.056.11
 
@@ -2215,7 +2194,8 @@ ex 38.19: produits toxicologiques
 
 Chapitre 38
 
-15. Matières plastiques artificielles, éthers et esters de la cellulose, résines artificielles et ouvrages en ces matières
+15. Matières plastiques artificielles, éthers et esters de la
+cellulose, résines artificielles et ouvrages en ces matières
 à l’exception de:
 ex 39.03: explosifs
 
@@ -2245,11 +2225,8 @@ Chapitre 46
 
 Chapitre 47
 
-22. Papier et carton; ouvrages en pâte de cellulose, en papier et
+22. Papier et carton; ouvrages en pâte de cellulose, en papier et Chapitre 48
 en carton
-
-Chapitre 48
-
 23. Articles de librairie et produits des arts graphiques
 
 Chapitre 49
@@ -2263,11 +2240,8 @@ parties
 
 Chapitre 66
 
-26. Plumes et duvet apprêtés et articles en plumes ou en duvet;
+26. Plumes et duvet apprêtés et articles en plumes ou en duvet; Chapitre 67
 fleurs artificielles; ouvrages en cheveux
-
-Chapitre 67
-
 27. Ouvrages en pierres, plâtre, ciment, amiante, mica et
 matières analogues
 
@@ -2299,11 +2273,12 @@ Chapitre 75
 34. Aluminium
 
 Chapitre 76
+
 31
 
 172.056.11
 
-Règlement pour l’administration
+Conseil fédéral et administration fédérale
 
 Classement douanier
 (NCCD), n° de référence
@@ -2368,11 +2343,14 @@ ex 87.08: cars et automobiles blindés
 ex 87.02: camions lourds
 ex 87.09: motocycles
 ex 87.14: remorques
+
+Chapitre 87
+
 46. Navigation aérienne
 à l’exception de:
 ex 88.02: avions
 
-Chapitre 87
+Chapitre 88
 
 47. Navigation maritime et fluviale
 
@@ -2380,15 +2358,14 @@ Chapitre 89
 
 32
 
-Chapitre 88
-
-Marchés publics - O
+Marchés publics. O
 
 172.056.11
 
 Classement douanier
 (NCCD), n° de référence
 
+Chapitre 90
 48. Instruments et appareils d’optique, de photographie et de
 cinématographie, de mesure, de vérification, de précision;
 instruments et appareils médico-chirurgicaux
@@ -2396,11 +2373,7 @@ instruments et appareils médico-chirurgicaux
 ex 90.05: jumelles
 ex 90.13: instruments divers, lasers
 ex 90.14: télémètres
-ex 90.28: instruments de mesure électriques ou
-électroniques
-
-Chapitre 90
-
+ex 90.28: instruments de mesure électriques ou électroniques
 49. Horlogerie
 
 Chapitre 91
@@ -2423,20 +2396,12 @@ ex 93.07: projectiles et munitions
 
 Chapitre 93
 
-52. Meubles; mobilier médico-chirurgical; articles de literies
-et similaires
-
-Chapitre 94
-
-53. Matières à tailler et à mouler, à l’état travaillé (y compris
-les ouvrages)
-
-Chapitre 95
-
-54. Ouvrages de brosserie et pinceaux, balais, houppes et articles de tamiserie
-
-Chapitre 96
-
+52. Meubles; mobilier médico-chirurgical; articles de literies et Chapitre 94
+similaires
+53. Matières à tailler et à mouler, à l’état travaillé (y compris les Chapitre 95
+ouvrages)
+54. Ouvrages de brosserie et pinceaux, balais, houppes et articles Chapitre 96
+de tamiserie
 55. Ouvrages divers
 
 Chapitre 98
@@ -2454,9 +2419,9 @@ protection civile ou qui ne sont pas mentionnés dans cette liste.
 
 172.056.11
 
-Règlement pour l’administration
+Conseil fédéral et administration fédérale
 
-Annexe 1a88
+Annexe 1a89
 (art. 3, al. 2, et 32, let. a, ch. 2)
 
 Services
@@ -2467,82 +2432,60 @@ Classification centrale
 des produits (CPC prov.),
 no de référence
 
-1.
-
-Entretien au sens large (entretien, inspection, réparations)
-
-6112, 6122, 633, 886
-
-2.
-
-Transports terrestres, y compris les transports d’argent
-et les services de courrier, à l’exclusion du trafic postal
-et du transport ferroviaire
-
-712 (sauf 71235),
-7512, 87304
-
-3.
-
-Transport aérien: transport de voyageurs et de marchandises, à l’exclusion des transports de courrier
+1. Entretien au sens large (entretien, inspection, réparations) 6112, 6122, 633, 886
+2. Transports terrestres, y compris les transports d’argent et 712 (sauf 71235),
+les services de courrier, à l’exclusion du trafic postal et du 7512, 87304
+transport ferroviaire
+3. Transport aérien: transport de voyageurs et de
+marchandises, à l’exclusion des transports de courrier
 
 73 (sauf 7321)
 
-4.
-
-Transport de courrier par voie terrestre ou par avion
+4. Transport de courrier par voie terrestre ou par avion
 (à l’exclusion du transport ferroviaire)
 
 71235, 7321
 
-5.
-
-Télécommunications (à l’exclusion des services de
+5. Télécommunications (à l’exclusion des services de
 téléphonie vocale, de télex, de radiotéléphonie, de
 radiomessagerie et de télécommunication par satellite)
 
 752 (sauf 7524,
 7525, 7526)
 
-6.
-
-Services en matière d’assurance et services bancaires,
-à l’exclusion des services financiers relatifs à
-l’émission, à la vente, à l’achat ou au transfert de titres
-ou d’autres instruments financiers, ainsi que des
-services fournis par des banques centrales
-
+6. Services en matière d’assurance et services bancaires, à
 811, 812, 814
-
-7.
-
-Services informatiques et services connexes
+l’exclusion des services financiers relatifs à l’émission, à la
+vente, à l’achat ou au transfert de titres ou d’autres
+instruments financiers, ainsi que des services fournis par
+des banques centrales
+7. Services informatiques et services connexes
 
 84
 
-8.
-
-Services comptables, d’audit et de tenue de livres
+8. Services comptables, d’audit et de tenue de livres
 
 862
 
-9.
-
-Etudes de marché et sondages
+9. Etudes de marché et sondages
 
 864
 
 10. Conseil en gestion et services connexes
 
-865, 86689
+865, 86690
 
 11. Architecture, aménagement urbain et architecture
 paysagère
 
 867
 
-88
+12. Conseils et études techniques, services techniques intégrés, 867
+conseils afférents à caractère scientifique et technique,
+essais techniques et analyses concernant des projets de
+construction
 89
+90
 
 34
 
@@ -2552,18 +2495,11 @@ A l’exclusion des services d’arbitrage et de conciliation.
 
 172.056.11
 
-Marchés publics - O
+Marchés publics. O
 
 Classification centrale
 des produits (CPC prov.),
 no de référence
-
-12. Conseils et études techniques, services techniques
-intégrés, conseils afférents à caractère scientifique et
-technique, essais techniques et analyses concernant
-des projets de construction
-
-867
 
 13. Travaux d’étude (adjudication de marchés identiques à
 plusieurs soumissionnaires en vue d’obtenir différentes
@@ -2571,13 +2507,10 @@ propositions de solutions)
 
 867
 
-14. Conseils et études techniques, services techniques
-intégrés, conseils afférents à caractère scientifique et
-technique, essais et analyses techniques pour autant
-qu’ils ne concernent pas des projets de construction
-
-867
-
+14. Conseils et études techniques, services techniques intégrés, 867
+conseils afférents à caractère scientifique et technique,
+essais et analyses techniques pour autant qu’ils ne
+concernent pas des projets de construction
 15. Publicité
 
 871
@@ -2590,11 +2523,9 @@ qu’ils ne concernent pas des projets de construction
 
 88442
 
-18. Services d’enlèvement des ordures et d’élimination
-des eaux usées; services d’assainissement et services
-analogues
-
+18. Services d’enlèvement des ordures et d’élimination des
 94
+eaux usées; services d’assainissement et services analogues
 
 B. Services soumis au chap. 3 de la présente ordonnance
 Sont considérés comme des services soumis au chap. 3 de la présente ordonnance
@@ -2605,13 +2536,13 @@ présente ordonnance (let. A).
 
 172.056.11
 
-Règlement pour l’administration
+Conseil fédéral et administration fédérale
 
-Annexe 290
+Annexe 291
 (art. 3, al. 3)
 
-Prestations directement liées à l’édification de bâtiments
-ou d’ouvrages de génie civil (travaux de construction)
+Prestations directement liées à l’édification de bâtiments ou
+d’ouvrages de génie civil (travaux de construction)
 Classification centrale
 des produits (CPC prov.),
 no de référence.
@@ -2650,24 +2581,24 @@ compris
 
 518
 
-90
+91
 
 36
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 18 nov. 2009, en vigueur depuis le 1er janv.
 2010 (RO 2009 6149).
 
-Marchés publics - O
+Marchés publics. O
 
 172.056.11
-Annexe 2a91
+Annexe 2a92
 (art. 7, al. 2)
 
 Conventions fondamentales de l’OIT
 Par conventions fondamentales de l’Organisation internationale du travail (OIT) au
 sens de l’art. 7, al. 2, de la présente ordonnance, on entend les conventions suivantes:
 
-91
+92
 
 1.
 
@@ -2685,8 +2616,8 @@ du droit d’organisation et de négociation collective (RS 0.822.719.9)
 
 4.
 
-Convention no 100 du 29 juin 1951 concernant l’égalité de rémunération entre la main-d’œuvre masculine et la main-d’œuvre féminine pour un travail
-de valeur égale (RS 0.822.720.0)
+Convention no 100 du 29 juin 1951 concernant l’égalité de rémunération
+entre la main-d’œuvre masculine et la main-d’œuvre féminine pour un travail de valeur égale (RS 0.822.720.0)
 
 5.
 
@@ -2705,8 +2636,8 @@ Convention no 138 du 26 juin 1973 concernant l’âge minimum d’admission
 
 8.
 
-Convention no 182 du 17 juin 1999 concernant l’interdiction des pires formes de travail des enfants et l’action immédiate en vue de leur élimination
-(RS 0.822.728.2)
+Convention no 182 du 17 juin 1999 concernant l’interdiction des pires
+formes de travail des enfants et l’action immédiate en vue de leur élimination (RS 0.822.728.2)
 
 Introduite par le ch. II al. 3 de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6149).
@@ -2715,7 +2646,7 @@ Introduite par le ch. II al. 3 de l’O du 18 nov. 2009, en vigueur depuis le 1e
 
 172.056.11
 
-Règlement pour l’administration
+Conseil fédéral et administration fédérale
 
 Annexe 3
 (art. 9)
@@ -2736,12 +2667,13 @@ sein de l’entreprise durant les trois années qui ont précédé l’appel d�
 
 4.
 
-Déclaration portant sur les ressources humaines et les moyens techniques dont
-les entreprises disposent pour exécuter le travail prévu
+Déclaration portant sur les ressources humaines et les moyens techniques
+dont les entreprises disposent pour exécuter le travail prévu
 
 5.
 
-Diplômes et certificats attestant les capacités professionnelles des collaborateurs de l’entreprise et, voire ou, de ses cadres dirigeants, notamment des responsables prévus pour l’exécution du marché
+Diplômes et certificats attestant les capacités professionnelles des collaborateurs de l’entreprise et, voire ou, de ses cadres dirigeants, notamment des
+responsables prévus pour l’exécution du marché
 
 6.
 
@@ -2754,61 +2686,39 @@ l’appel d’offres
 
 8.
 
-Références auprès desquelles l’adjudicateur peut s’assurer de l’exécution conforme de ces travaux et obtenir notamment les renseignements suivants: coût
-des travaux; date et lieu de leur exécution; avis (de l’ancien adjudicateur) sur
-le bon déroulement des travaux et sur leur conformité avec les règles techniques reconnues
+Références auprès desquelles l’adjudicateur peut s’assurer de l’exécution
+conforme de ces travaux et obtenir notamment les renseignements suivants:
+coût des travaux; date et lieu de leur exécution; avis (de l’ancien adjudicateur) sur le bon déroulement des travaux et sur leur conformité avec les
+règles techniques reconnues
 
 9.
 
 Dans le cas des concours de projets, preuves de l’adéquation des prestations
 fournies dans le cadre de projets similaires, notamment en matière de formation, d’efficacité et de pratique
 
-10.
-
-Preuve de l’existence d’un mode reconnu de gestion de la qualité
-
-11.
-
-Bilans ou extraits des bilans de l’entreprise pour les trois exercices qui ont
+10. Preuve de l’existence d’un mode reconnu de gestion de la qualité
+11. Bilans ou extraits des bilans de l’entreprise pour les trois exercices qui ont
 précédé l’appel d’offres
-
-12.
-
-Chiffre d’affaires total réalisé par l’entreprise durant les trois années qui ont
+12. Chiffre d’affaires total réalisé par l’entreprise durant les trois années qui ont
 précédé l’appel d’offres
-
-13.
-
-Attestation bancaire garantissant l’octroi des crédits nécessaires au soumissionnaire en cas d’adjudication du marché
-
-14.
-
-Garantie bancaire
-
-15.
-
-Dernier rapport de l’organe de révision dans le cas des personnes morales
-
-16.
-
-Extrait du casier judiciaire des dirigeants et des responsables prévus pour
+13. Attestation bancaire garantissant l’octroi des crédits nécessaires au soumissionnaire en cas d’adjudication du marché
+14. Garantie bancaire
+15. Dernier rapport de l’organe de révision dans le cas des personnes morales
+16. Extrait du casier judiciaire des dirigeants et des responsables prévus pour
 l’exécution du marché
-
-17.
-
-Preuve du paiement des cotisations sociales et des impôts
+17. Preuve du paiement des cotisations sociales et des impôts
 
 38
 
 172.056.11
 
-Marchés publics - O
+Marchés publics. O
 
-Annexe 492
+Annexe 493
 (art. 16, al. 1 et 5, et annexe 5a)
 
-Indications minimales de l’appel d’offres public concernant
-une procédure ouverte ou sélective
+Indications minimales de l’appel d’offres public concernant une
+procédure ouverte ou sélective
 1 L’appel d’offres relatif à une procédure ouverte ou sélective doit contenir au moins
 
 les indications minimales suivantes :
@@ -2825,6 +2735,15 @@ indication précisant si la procédure est ouverte ou sélective;
 a.
 b.
 
+c.
+
+lieu de l’exécution,
+objet et ampleur du marché, y compris les options sur des quantités
+supplémentaires et, si possible, la date probable d’exécution de ces
+options. L’objet et l’ampleur des marchés périodiques et, si possible, le
+calendrier des appels d’offres prévus pour les futures adjudications,
+éventuel découpage en lots en cas de division du marché;
+
 4.
 
 délai d’exécution ou de livraison;
@@ -2837,17 +2756,7 @@ mesure où celui-ci est requis pour l’exécution du marché;
 6.
 
 a.
-
-c.
-
 b.
-
-lieu de l’exécution,
-objet et ampleur du marché, y compris les options sur des quantités
-supplémentaires et, si possible, la date probable d’exécution de ces
-options. L’objet et l’ampleur des marchés périodiques et, si possible, le
-calendrier des appels d’offres prévus pour les futures adjudications,
-éventuel découpage en lots en cas de division du marché;
 
 lieu et délai pour remettre la demande d’invitation à soumissionner, la
 demande de qualification en vue d’être inscrit sur une liste ou les offres,
@@ -2870,12 +2779,11 @@ principales conditions de financement et de paiement;
 11. prix des documents concernant l’appel d’offres et modalités de paiement;
 12. forme du marché faisant l’objet de l’appel d’offres: achat, crédit-bail, location ou location-vente ou combinaison de ces formes;
 13. mention indiquant si l’appel d’offres est conforme aux règles de l’Accord du
-GATT93 ou non;
-14. critères d’adjudication dans les cas où il n’est pas remis de documents
-concernant l’appel d’offres;
+GATT94 ou non;
+14. critères d’adjudication dans les cas où il n’est pas remis de documents concernant l’appel d’offres;
 15. le cas échéant, intention d’engager un dialogue (art. 26a, al. 1) ou des négociations;
-92
 93
+94
 
 Nouvelle teneur selon le ch. II al. 4 de l’O du 18 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6149).
@@ -2885,12 +2793,12 @@ RS 0.632.231.422
 
 172.056.11
 
-Règlement pour l’administration
+Conseil fédéral et administration fédérale
 
 16. le cas échéant, indication selon laquelle l’adjudicateur, sur la base de
 l’art. 13, al. 1, let. l, se réserve le droit d’adjuger la planification subséquente
 ou la coordination selon la procédure de gré à gré;
-17.94le cas échéant, intention de diviser le marché en plusieurs prestations (lots)
+17.95le cas échéant, intention de diviser le marché en plusieurs prestations (lots)
 (art. 22, al. 2);
 18. le cas échéant, indication selon laquelle seules des offres partielles sont
 admises ou selon laquelle les offres partielles doivent être accompagnées
@@ -2905,17 +2813,17 @@ variantes (art. 22a, al. 1).
 
 contenir en outre toutes les indications mentionnées dans l’annexe 5.
 
-94
+95
 
 40
 
-Ce chiffre est actuellement sans objet.
+Ce ch. est actuellement sans objet.
 
 172.056.11
 
-Marchés publics - O
+Marchés publics. O
 
-Annexe 595
+Annexe 596
 (art. 18, al. 1, let. a, et annexe 4)
 
 Indications minimales dans les documents d’appel d’offres remis
@@ -2966,7 +2874,7 @@ pour évaluer les prix mentionnés dans l’offre;
 monnaie du paiement et modalités de paiement;
 
 10. éventuelles conditions relatives à la présentation d’offres provenant de pays
-qui ne sont pas parties à l’Accord du GATT96 mais qui se conforment aux
+qui ne sont pas parties à l’Accord du GATT97 mais qui se conforment aux
 dispositions de l’art. XII de celui-ci;
 11. le cas échéant, indication selon laquelle les soumissionnaires peuvent remettre les indications sous une autre forme usuelle dans les échanges commerciaux (art. 20, al. 1);
 12. le cas échéant, indemnité, en particulier pour les prestations préalables
@@ -2975,8 +2883,8 @@ dispositions de l’art. XII de celui-ci;
 intellectuelle sont transférés en tout ou partie à l’adjudicateur (art. 23a,
 al. 2);
 
-95
 96
+97
 
 Nouvelle teneur selon le ch. II al. 4 de l’O du 18 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6149, 2010 1565).
@@ -2986,7 +2894,7 @@ RS 0.632.231.422
 
 172.056.11
 
-Règlement pour l’administration
+Conseil fédéral et administration fédérale
 
 14. en cas de dialogue: rémunération prévue pour la participation au dialogue et
 pour l’utilisation des solutions et des procédés proposés ou développés
@@ -2996,18 +2904,18 @@ pour l’utilisation des solutions et des procédés proposés ou développés
 
 172.056.11
 
-Marchés publics - O
+Marchés publics. O
 
-Annexe 5a97
+Annexe 5a98
 (art. 19a, al. 2, let. a)
 
 Indications minimales dans l’annonce préalable d’un marché
-en procédure ouverte ou sélective, conduisant
-à un raccourcissement du délai
+en procédure ouverte ou sélective, conduisant à un
+raccourcissement du délai
 L’annonce préalable d’un appel d’offres conduisant à un raccourcissement du délai
 (art. 19a, al. 2, let. a) doit contenir les indications minimales suivantes:
 
-97
+98
 
 1.
 
@@ -3043,15 +2951,14 @@ Introduite par le ch. II al. 5 de l’O du 18 nov. 2009, en vigueur depuis le
 
 172.056.11
 
-Règlement pour l’administration
+Conseil fédéral et administration fédérale
 
-Annexe 698
+Annexe 699
 (art. 46)
 
-Indications minimales dans l’appel d’offres
-en matière de concours
+Indications minimales dans l’appel d’offres en matière de
+concours
 1 L’appel d’offres en matière de concours doit contenir les indications permettant
-
 aux intéressés de demander le programme du concours et de participer à une procédure de sélection en procédure sélective ou à s’inscrire en procédure ouverte.
 2 Il doit contenir les indications minimales suivantes:
 
@@ -3108,14 +3015,14 @@ Indication précisant si la décision du jury lie l’adjudicateur
 10. Montant total des prix
 11. Indication précisant si les participants ont droit à une indemnité fixe
 
-98
+99
 
 44
 
 Nouvelle teneur selon le ch. II al. 6 de l’O du 18 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6149).
 
-Marchés publics - O
+Marchés publics. O
 
 172.056.11
 
@@ -3128,4 +3035,4 @@ Marchés publics - O
 
 46
 
-Règlement pour l’administration
+Conseil fédéral et administration fédérale
