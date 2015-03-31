@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.111"
 title: "Verordnung über die Arbeitsverhältnisse des Staatspersonals"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/73308/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/73311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14497"
 format: "pdf"
 ---
@@ -342,7 +342,7 @@ Pensionskasse erheben, haben der Anstellungsbehörde rechtzeitig
 
 Schaffhauser Rechtsbuch 1997
 
-1/2006
+1/2016
 
 7
 
@@ -370,6 +370,9 @@ AHV-Rentenalters in den Ruhestand treten.
 2 Die Anstellungsbehörde kann Mitarbeiterinnen und Mitarbeiter
 vorzeitig in den Ruhestand versetzen, sofern sie Anspruch auf eine
 Übergangsrente nach Abs. 1 haben.
+3
+Eine allfällige Abfindung gemäss § 18 wird um die Übergangsren13)
+te gekürzt.
 1
 
 § 18
@@ -377,7 +380,8 @@ Abfindung
 
 8
 
-1 Wird das Arbeitsverhältnis durch den Arbeitgeber aufgelöst, ohne
+1
+Wird das Arbeitsverhältnis durch den Arbeitgeber aufgelöst, ohne
 dass die Mitarbeiterin oder der Mitarbeiter daran ein überwiegendes Verschulden trifft, so beginnt der Anspruch auf Abfindung mit
 dem vollendeten 45. Altersjahr und beträgt bei 10 vollen Dienstjahren sechs Monatslöhne. Für jedes weitere Altersjahr erhöht sich die
 Abfindung um einen Monatslohn bis auf maximal 12 Monatslöhne.
@@ -387,23 +391,28 @@ Berechnungsbasis ist der zuletzt bezogene monatliche Grundlohn
 eine Abfindung entrichten. Im Übrigen richten sich die Voraussetzungen und Leistungen nach Abs. 1.
 3 Die Abfindung wird um jenen Betrag gekürzt, um den sie zusammen mit allfälligem Erwerbseinkommen und Sozialleistungen den
 zuletzt bezogenen Grundlohn zuzüglich Sozialzulagen übersteigt.
-Sie fällt dahin, wenn die betroffene Mitarbeiterin oder der Mitarbeiter
-a) eine angebotene zumutbare Anstellung nicht annimmt;
 
 Schaffhauser Rechtsbuch 1997
 
-180.111
-
 Personalverordnung
 
+180.111
+
+Sie fällt dahin, wenn die betroffene Mitarbeiterin oder der Mitarbeiter
+a) eine angebotene zumutbare Anstellung nicht annimmt;
 b) bei der Stellensuche die zumutbaren Anstrengungen nicht unternimmt;
 c) das Rücktrittsalter gemäss den Bestimmungen über die Pensionskasse erreicht hat.
-4 Wird die Mitarbeiterin oder der Mitarbeiter vorzeitig in den Ruhestand versetzt, treten die Leistungen gemäss § 17 anstelle einer
-Abfindung.
+4 Der Barwert der Abfindung wird auf Wunsch der Mitarbeiterin oder
+des Mitarbeiters vom Arbeitgeber gemäss Art. 24 des Vorsorgereglementes der Kantonalen Pensionskasse als Einlage auf das
+persönliche Altersguthaben bei der Kantonalen Pensionskasse
+einbezahlt. Die Höhe dieses Barwertes wird mit dem Zinssatz der
+Altersguthaben der Aktiv-Versicherten der Kantonalen Pensions14)
+kasse berechnet.
 5 Kommt es wegen Stellenabbau zur Kündigung einer grösseren
 Zahl von Arbeitsverhältnissen, können in einem Sozialplan zusätzliche oder andere Leistungen vorgesehen werden.
 § 19
-1 Der Arbeitgeber entrichtet ohne Anrechnung von VersicherungsLohnzahlung im
+1
+Der Arbeitgeber entrichtet ohne Anrechnung von Versicherungs- Lohnzahlung im
 leistungen den vollen Lohn für den laufenden Monat und die vier Todesfall
 dem Todesmonat folgenden Monate, wenn die Mitarbeiterin oder
 2)
@@ -422,27 +431,9 @@ Bei Mitarbeiterinnen und Mitarbeitern im Stundenlohn ist für die
 Berechnung der in den letzten zwölf Monaten bezogene Lohn
 massgebend.
 
-3. Abschnitt:
-
-Allgemeine Rechte und
-Pflichten im Arbeitsverhältnis
-
-§ 20
-1
-Der Regierungsrat erlässt Richtlinien zum Personalgespräch.
-2 Vorbehalten bleiben besondere Regelungen.
-
-Personalgespräch
-
-§ 21
-Sind Mitarbeiterinnen oder Mitarbeiter mit der Beurteilung nach § Vermittlung
-20 nicht einverstanden, können sie sich zur Vermittlung an die
-nächsthöhere vorgesetzte Person wenden. Für ein Vermittlungsgespräch kann das Personalamt beigezogen werden.
-1
-
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2016
 
 9
 
@@ -450,6 +441,22 @@ Schaffhauser Rechtsbuch 1997
 
 Personalverordnung
 
+3. Abschnitt:
+
+Personalgespräch
+
+Allgemeine Rechte und Pflichten im Arbeitsverhältnis
+
+§ 20
+1 Der Regierungsrat erlässt Richtlinien zum Personalgespräch.
+2 Vorbehalten bleiben besondere Regelungen.
+§ 21
+
+Vermittlung
+
+1 Sind Mitarbeiterinnen oder Mitarbeiter mit der Beurteilung nach §
+20 nicht einverstanden, können sie sich zur Vermittlung an die
+nächsthöhere vorgesetzte Person wenden. Für ein Vermittlungsgespräch kann das Personalamt beigezogen werden.
 2 Das Ergebnis der Vermittlung wird festgehalten. Erfordert es eine
 Änderung der Beurteilung, so ist diese zu berichtigen. Die nächsthöhere vorgesetzte Person erlässt die erforderlichen Massnahmen.
 3 Ist die Mitarbeiterin oder der Mitarbeiter mit dem Ergebnis nicht
@@ -457,7 +464,8 @@ einverstanden, kann die Angelegenheit der nächsthöheren Stelle,
 höchstens aber der Departementsvorsteherin oder dem Departementsvorsteher vorgelegt werden.
 4 Die Mitarbeiterin oder der Mitarbeiter kann sich durch eine Vertrauensperson begleiten lassen.
 5 Die Verwaltung kann, soweit erforderlich, Sachverständige beiziehen.
-6 Für die Gerichte sowie die Anstalten gelten diese Bestimmungen
+6
+Für die Gerichte sowie die Anstalten gelten diese Bestimmungen
 sinngemäss.
 
 § 22
@@ -465,7 +473,8 @@ Vorschlagswesen
 
 11)
 
-1 Die Mitarbeiterinnen und Mitarbeiter können konkrete Vorschläge
+1
+Die Mitarbeiterinnen und Mitarbeiter können konkrete Vorschläge
 zur Verbesserung der Verwaltung oder des Betriebes einreichen.
 2
 Sie können dafür mit einer Prämie belohnt werden.
@@ -473,27 +482,13 @@ Sie können dafür mit einer Prämie belohnt werden.
 § 23
 Rechtsbeistand
 
-1
+10
+
 Der Kanton übernimmt die Kosten für Rechtsstreitigkeiten, welche
 der Mitarbeiterin oder dem Mitarbeiter im Zusammenhang mit der
 dienstlichen Tätigkeit gegenüber Dritten erwachsen.
-2
-Der Rechtsstreit ist dem Regierungsrat bzw. dem Obergericht unverzüglich nach dem Entstehen anzuzeigen. Diese Instanzen haben ein Mitspracherecht bei der grundsätzlich freien Wahl der Anwältin oder des Anwaltes.
-3
-Ergibt sich aus dem Rechtsstreit, dass Mitarbeiterinnen oder Mitarbeiter vorsätzlich oder grobfahrlässig gehandelt haben, so haben
-sie für die Kosten ganz oder teilweise aufzukommen.
-
-§ 24
-Einschränkungen des
-Streikrechtes
-
-10
-
-1 Die wesentlichen Aufgaben zum Schutz der Sicherheit oder zur
-Versorgung mit lebensnotwendigen Gütern und Dienstleistungen
-sind jederzeit angemessen sicherzustellen. Der Regierungsrat erlässt nötigenfalls die erforderlichen Massnahmen.
-2
-Während eines Streiks wird auf Grund der fehlenden Arbeitsleistung kein Lohn entrichtet.
+2 Der Rechtsstreit ist dem Regierungsrat bzw. dem Obergericht unverzüglich nach dem Entstehen anzuzeigen. Diese Instanzen haben ein Mitspracherecht bei der grundsätzlich freien Wahl der Anwältin oder des Anwaltes.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -501,16 +496,26 @@ Personalverordnung
 
 180.111
 
-§ 25
+3 Ergibt sich aus dem Rechtsstreit, dass Mitarbeiterinnen oder Mitarbeiter vorsätzlich oder grobfahrlässig gehandelt haben, so haben
+sie für die Kosten ganz oder teilweise aufzukommen.
+
+§ 24
+Die wesentlichen Aufgaben zum Schutz der Sicherheit oder zur Einschränkundes
+Versorgung mit lebensnotwendigen Gütern und Dienstleistungen gen
+Streikrechtes
+sind jederzeit angemessen sicherzustellen. Der Regierungsrat erlässt nötigenfalls die erforderlichen Massnahmen.
+2 Während eines Streiks wird auf Grund der fehlenden Arbeitsleistung kein Lohn entrichtet.
 1
-Ausstand und Zeugnispflicht der Mitarbeiterinnen und Mitarbeiter Ausstand,
+
+§ 25
+1 Ausstand und Zeugnispflicht der Mitarbeiterinnen und Mitarbeiter Ausstand,
 richten sich nach dem Verwaltungsrechtspflegegesetz und nach Zeugnispflicht
 den Vorschriften der Straf- und der Zivilprozessordnung.
-2
-Hat die Mitarbeiterin oder der Mitarbeiter den Ausstand zu nehmen, ist die Sache der vorgesetzten Stelle bzw. deren Stellvertretung zur weiteren Amtshandlung zu überweisen.
+2 Hat die Mitarbeiterin oder der Mitarbeiter den Ausstand zu nehmen, ist die Sache der vorgesetzten Stelle bzw. deren Stellvertretung zur weiteren Amtshandlung zu überweisen.
 
 § 26
-1 Von der Schweigepflicht über Angelegenheiten aus dem Arbeits- Schweigepflicht
+1
+Von der Schweigepflicht über Angelegenheiten aus dem Arbeits- Schweigepflicht
 verhältnis ausgenommen sind der amtliche Verkehr innerhalb der
 Verwaltung und mit den Gemeinden im Rahmen der Bestimmungen über den Datenschutz (Amtshilfe) und die Auskunfterteilung an
 Aufsichtsorgane im Einverständnis mit der vorgesetzten Instanz.
@@ -521,23 +526,14 @@ können sie ohne Verletzung der Schweigepflicht an die nächsthöhere vorgesetzt
 Besondere Geheimhaltungs- oder Auskunftspflichten bleiben vorbehalten.
 
 § 27
-1 Die Mitarbeiterinnen und Mitarbeiter haben die Vorgesetzten zu Annahme von
+1
+Die Mitarbeiterinnen und Mitarbeiter haben die Vorgesetzten zu Annahme von
 informieren, wenn ihnen im Zusammenhang mit ihrer Arbeitsleis- Vorteilen
 tung Geschenke oder sonstige Vorteile für sich oder andere angeboten werden.
-2 Die Vorgesetzten bestimmen über das weitere Vorgehen. Sie
-sprechen sich nötigenfalls mit dem zuständigen Personaldienst ab.
-
-§ 28
-1
-Die Ausübung einer Nebenerwerbstätigkeit sowie die Tätigkeit als NebenbeVerwaltungsrats- oder Vorstandsmitglied einer Gesellschaft, die schäftigungen
-wirtschaftliche Zwecke verfolgt, ist für Mitarbeiterinnen und Mitarbeiter mit einem Vollpensum bewilligungspflichtig. Teilzeitbeschäftigte haben frühzeitig über die geplante Aufnahme einer Nebenerwerbstätigkeit zu informieren.
-2 Die Bewilligung wird von der Dienststellenleiterin oder dem
-Dienststellenleiter, für diese durch die Departementsvorsteherin
-oder den Departementsvorsteher, im Einvernehmen mit dem zu-
 
 Schaffhauser Rechtsbuch 1997
 
-1/2006
+1/2016
 
 11
 
@@ -545,7 +541,18 @@ Schaffhauser Rechtsbuch 1997
 
 Personalverordnung
 
-ständigen Personaldienst erteilt. Zweifelhafte Fälle sind der Anstellungsbehörde vorzulegen.
+2 Die Vorgesetzten bestimmen über das weitere Vorgehen. Sie
+sprechen sich nötigenfalls mit dem zuständigen Personaldienst ab.
+
+§ 28
+Nebenbeschäftigungen
+
+1 Die Ausübung einer Nebenerwerbstätigkeit sowie die Tätigkeit als
+Verwaltungsrats- oder Vorstandsmitglied einer Gesellschaft, die
+wirtschaftliche Zwecke verfolgt, ist für Mitarbeiterinnen und Mitarbeiter mit einem Vollpensum bewilligungspflichtig. Teilzeitbeschäftigte haben frühzeitig über die geplante Aufnahme einer Nebenerwerbstätigkeit zu informieren.
+2 Die Bewilligung wird von der Dienststellenleiterin oder dem
+Dienststellenleiter, für diese durch die Departementsvorsteherin
+oder den Departementsvorsteher, im Einvernehmen mit dem zuständigen Personaldienst erteilt. Zweifelhafte Fälle sind der Anstellungsbehörde vorzulegen.
 3 Eine Nebenerwerbstätigkeit kann verweigert oder eingeschränkt
 werden, wenn die Erfüllung der Dienstpflichten beeinträchtigt wird,
 insbesondere wenn
@@ -557,43 +564,41 @@ c) für die Nebenerwerbstätigkeit Arbeitszeit in Anspruch genommen wird.
 4 Die Bewilligung kann mit Auflagen verbunden werden. Sie regelt
 die Nutzung und Kompensation von Arbeitszeit und die Verwendung von Nebeneinnahmen.
 5 Unentgeltliche Tätigkeiten in Vereinen usw. müssen mit der Arbeits- und Treuepflicht vereinbar sein. Im Zweifelsfall ist die vorgesetzte Stelle zu informieren, welche die nötigen Massnahmen trifft.
+
 § 29
 Annahme eines
 öffentlichen
 Amtes
 
-1
-Die Anstellungsbehörde ist frühzeitig vor der geplanten Übernahme eines öffentlichen Amtes zu informieren.
-2 Die Übernahme bedarf einer Bewilligung der Anstellungsbehörde
+12
+
+1 Die Anstellungsbehörde ist frühzeitig vor der geplanten Übernahme eines öffentlichen Amtes zu informieren.
+2
+Die Übernahme bedarf einer Bewilligung der Anstellungsbehörde
 im Einvernehmen mit dem zuständigen Personaldienst, wenn die
 Gefahr eines Interessenskonfliktes besteht oder die Abwesenheit
 während der ordentlichen Arbeitszeit bei einem Vollpensum mehr
 als 15 Tage im Kalenderjahr beträgt. Die 15 Tage übersteigende
 Abwesenheit vom Arbeitsplatz ist zu kompensieren, oder der Lohn
 ist entsprechend zu reduzieren. Für Teilzeitbeschäftigte bestimmt
-sich die Grenze anteilmässig. Soweit der Regierungsrat Anstellungsbehörde ist, wird die Bewilligung durch die Departementsvorsteherin oder den Departementsvorsteher im Einvernehmen mit
-2)
-dem zuständigen Personaldienst erteilt.
-
-Vermögensrechtliche
-Verantwortung
-
-Für die vermögensrechtliche Verantwortung der Mitarbeiterinnen
-und Mitarbeiter gelten die Vorschriften des Haftungsgesetzes.
-2 Zur Deckung von Schäden aus der Amtsführung von Mitarbeiterinnen und Mitarbeitern kann der Regierungsrat auf Kosten des
-Kantons Versicherungen abschliessen.
-
-§ 30
-
-12
-
-1
+sich die Grenze anteilmässig. Soweit der Regierungsrat Anstel-
 
 Schaffhauser Rechtsbuch 1997
 
 180.111
 
 Personalverordnung
+
+lungsbehörde ist, wird die Bewilligung durch die Departementsvorsteherin oder den Departementsvorsteher im Einvernehmen mit
+2)
+dem zuständigen Personaldienst erteilt.
+§ 30
+Für die vermögensrechtliche Verantwortung der Mitarbeiterinnen Vermögensrechtliche
+und Mitarbeiter gelten die Vorschriften des Haftungsgesetzes.
+Verantwortung
+2 Zur Deckung von Schäden aus der Amtsführung von Mitarbeiterinnen und Mitarbeitern kann der Regierungsrat auf Kosten des
+Kantons Versicherungen abschliessen.
+1
 
 4. Abschnitt
 § 31
@@ -608,7 +613,8 @@ und Mitarbeiter beträgt 42 Stunden. Soweit es der Dienstbetrieb zulässt, kann 
 Arbeitsumfeld erfolgen. Pausen sind im Übrigen unbezahlt.
 2 Die Einteilung der Arbeitszeit kann soweit möglich flexibel gestaltet werden. Der Regierungsrat regelt besondere Modelle mit flexibler Arbeitszeit. Massgebend für die Anwendung sind die dienstlichen Bedürfnisse und Möglichkeiten. Diese haben Priorität gegenüber individuellen Wünschen der Mitarbeitenden. Ein Anspruch auf
 ein bestimmtes Modell besteht nicht.
-3 In Schichtbetrieben oder in Bereichen bzw. für Funktionen, bei
+3
+In Schichtbetrieben oder in Bereichen bzw. für Funktionen, bei
 denen der Diensteinsatz aus betriebsorganisatorischen Gründen
 festgelegt werden muss, wird nach festen Arbeitszeiten gearbeitet.
 Die Arbeitszeit wird mittels Dienstreglementen, Schicht- oder
@@ -619,26 +625,9 @@ kompensiert werden.
 5 Vorbehalten bleiben besondere Arbeitszeitmodelle oder Weisungen über die Arbeitszeit mit Zustimmung des zuständigen Departementes bzw. des Obergerichtes oder der Staatskanzlei für bestimmte Bereiche oder Personenkategorien, insbesondere für 24Stunden-Betriebe und Lehrpersonen. Die selbständigen öffentlichrechtlichen Anstalten können eigene Modelle vorsehen. Diese sollen sich soweit als möglich an den allgemeinen Regelungen orientieren.
 1
 
-§ 31a
-
-9)
-
-1 Die Anstellungsbehörde kann bewilligte Stellen in Teilzeitstellen Teilzeitarbeit
-aufteilen, wenn es die dienstlichen Verhältnisse zulassen.
-2 Ein Anspruch auf Änderung des Beschäftigungsgrades besteht
-nicht.
-
-§ 31b
-
-9)
-
-1
-Eine Stelle kann auf zwei oder mehr Personen aufgeteilt werden, Jobsharing
-welche für die Aufgabenerfüllung gemeinsam verantwortlich sind.
-
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2016
 
 13
 
@@ -646,6 +635,24 @@ Schaffhauser Rechtsbuch 1997
 
 Personalverordnung
 
+§ 31a
+Teilzeitarbeit
+
+9)
+
+1
+Die Anstellungsbehörde kann bewilligte Stellen in Teilzeitstellen
+aufteilen, wenn es die dienstlichen Verhältnisse zulassen.
+2 Ein Anspruch auf Änderung des Beschäftigungsgrades besteht
+nicht.
+
+9)
+
+§ 31b
+Jobsharing
+
+1 Eine Stelle kann auf zwei oder mehr Personen aufgeteilt werden,
+welche für die Aufgabenerfüllung gemeinsam verantwortlich sind.
 2 Die Anstellungsbehörde entscheidet, ob eine Stelle im Jobsharing besetzt wird. Zu berücksichtigen sind insbesondere die Arbeitsabläufe und -inhalte, der Informationsfluss unter den Beteiligten, die Möglichkeit zur gemeinsamen Wahrnehmung von Verantwortung und Kompetenzen sowie die Eignung der in Frage kommenden Personen.
 3 Es werden separate, voneinander unabhängige Arbeitsverhältnisse begründet. Diese sind personalrechtlich den teilzeitlichen Arbeitsverhältnissen gleichgestellt.
 4 In einer Zusatzvereinbarung sind insbesondere zu regeln: Arbeitszeiten, Arbeitsplatz, Aufgabenteilung mit gemeinsamer oder
@@ -658,14 +665,12 @@ Telearbeit
 1 Telearbeit liegt vor, wenn Mitarbeiterinnen und Mitarbeiter ihre
 Arbeitsleistung regelmässig ganz oder teilweise an einem auswärtigen, mit der kantonalen Informatikstruktur vernetzten Arbeitsort
 erbringen.
-2
-Die Dienststellenleiterin oder der Dienststellenleiter kann Telearbeit gestatten.
+2 Die Dienststellenleiterin oder der Dienststellenleiter kann Telearbeit gestatten.
 3 Die Mitarbeiterinnen und Mitarbeiter sind für eine optimale Leistungserbringung verantwortlich. Sie tragen gemeinsam mit den
 Vorgesetzten die Verantwortung für eine optimale Planung und Organisation der Telearbeit und regeln deren wesentliche Bedingungen schriftlich.
 
 § 32
-Ansprech8)
-zeiten
+Ansprechzeiten 8)
 
 14
 
@@ -673,16 +678,9 @@ zeiten
 
 8)
 
-Die Dienststellen legen Ansprechzeiten fest, während der sie erreichbar sein sollen. Während dieser Zeiten ist die Auskunfts- und
+1 Die Dienststellen legen Ansprechzeiten fest, während der sie erreichbar sein sollen. Während dieser Zeiten ist die Auskunfts- und
 Funktionsbereitschaft für die Öffentlichkeit und den internen Betrieb
 sicherzustellen. Die Ansprechzeiten beziehen sich nicht auf einzelne Personen, sondern auf die Dienststelle.
-2 Die Ansprechzeiten der Dienststellen sind in der Regel mindestens Montag bis Freitag von 8.00 bis 11.30 Uhr und von 14.00 bis
-17.00 Uhr.
-3 Vor Feiertagen sind die Büros und Schalter ab 16.00 Uhr geschlossen.
-4 Im Interesse der Öffentlichkeit und der Kundinnen und Kunden
-oder aus betrieblichen Gründen können die Dienststellen mit Zustimmung des Departementes bzw. des Obergerichtes oder der
-Staatskanzlei zusätzliche Ansprechzeiten festlegen.
-1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -690,6 +688,12 @@ Personalverordnung
 
 180.111
 
+2 Die Ansprechzeiten der Dienststellen sind in der Regel mindestens Montag bis Freitag von 8.00 bis 11.30 Uhr und von 14.00 bis
+17.00 Uhr.
+3 Vor Feiertagen sind die Büros und Schalter ab 16.00 Uhr geschlossen.
+4 Im Interesse der Öffentlichkeit und der Kundinnen und Kunden
+oder aus betrieblichen Gründen können die Dienststellen mit Zustimmung des Departementes bzw. des Obergerichtes oder der
+Staatskanzlei zusätzliche Ansprechzeiten festlegen.
 5 Reduktionen der Ansprechzeiten gemäss Absatz 2 bedürfen der
 Genehmigung des Regierungsrates bzw. des Obergerichtes.
 6 Die Ansprechzeiten sind in geeigneter Form bekannt zu machen.
@@ -704,36 +708,30 @@ ohne Lohneinbusse um eine Stunde, d. h. frühestens auf 15.00
 Uhr, vorverlegt. Für Teilzeitbeschäftigte wird die Stunde anteilmässig gewährt. Die bei den Krankenanstalten und bei der Polizei im
 unregelmässigen Dienst beschäftigten Personen, die am Nachmittag vor einem Feiertag arbeiten müssen, haben Anspruch auf eine
 entsprechende Zeitgutschrift.
-3 Feiertage, die in die Ferien fallen, können nachbezogen werden.
+3
+Feiertage, die in die Ferien fallen, können nachbezogen werden.
 Dagegen können sie bei Krankheit, Unfall oder Urlaub nicht geltend
 gemacht werden.
-4 Vorbehalten bleiben besondere Regelungen.
+4
+Vorbehalten bleiben besondere Regelungen.
 
 § 34
 
 8)
 
-1 Überstunden können nur kompensiert werden, wenn sie von der Überstundenzuständigen Vorgesetzten oder dem zuständigen Vorgesetzten im arbeit
+1
+Überstunden können nur kompensiert werden, wenn sie von der Überstundenzuständigen Vorgesetzten oder dem zuständigen Vorgesetzten im arbeit
 Voraus angeordnet oder nachträglich genehmigt worden sind. Die
 Kompensation erfolgt grundsätzlich mit Freizeit von gleicher Dauer.
-2
-Sofern angeordnete oder genehmigte Überstundenarbeit innerhalb eines Jahres nicht mit Freizeit kompensiert werden kann, wird
+2 Sofern angeordnete oder genehmigte Überstundenarbeit innerhalb eines Jahres nicht mit Freizeit kompensiert werden kann, wird
 sie mit einem Stundenansatz von 1/150 des Bruttomonatslohnes
 (ohne Sozialzulagen und ohne Spesenvergütungen) entschädigt.
 Der Regierungsrat kann bei ausserordentlich lange andauernder
 Überstundenarbeit ausnahmsweise eine Pauschalvergütung beschliessen.
-3
-Es werden höchstens 180 Überstunden im Kalenderjahr vergütet.
-4 Mitarbeiterinnen und Mitarbeiter ab Lohnband 12 oder mit einem
-Jahresgrundlohn über Fr. 130'000.-- haben grundsätzlich keinen
-Anspruch auf Kompensation oder Entschädigung von Überstunden.
-Im Einverständnis mit der vorgesetzten Stelle kann eine Kompensation durch Ersatzfreizeit im möglichen Rahmen erfolgen. Sofern
-in besonderen Fällen regelmässig oder während längerer Zeit
-Überstundenarbeit geleistet werden muss, ohne dass die Möglichkeit der Kompensierung durch Ersatzfreizeit besteht, kann der Regierungsrat eine angemessene Vergütung zusprechen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2016
 
 15
 
@@ -741,8 +739,17 @@ Schaffhauser Rechtsbuch 1997
 
 Personalverordnung
 
+Es werden höchstens 180 Überstunden im Kalenderjahr vergütet.
+Mitarbeiterinnen und Mitarbeiter ab Lohnband 12 oder mit einem
+Jahresgrundlohn über Fr. 130'000.-- haben grundsätzlich keinen
+Anspruch auf Kompensation oder Entschädigung von Überstunden.
+Im Einverständnis mit der vorgesetzten Stelle kann eine Kompensation durch Ersatzfreizeit im möglichen Rahmen erfolgen. Sofern
+in besonderen Fällen regelmässig oder während längerer Zeit
+Überstundenarbeit geleistet werden muss, ohne dass die Möglichkeit der Kompensierung durch Ersatzfreizeit besteht, kann der Regierungsrat eine angemessene Vergütung zusprechen.
 5 Die von teilzeitbeschäftigten Mitarbeiterinnen und Mitarbeitern geleistete Mehrarbeit bis zu einem vollen Arbeitspensum gibt keinen
 Anspruch auf Überstundenentschädigung.
+3
+4
 
 § 35
 Ferienanspruch
@@ -759,8 +766,7 @@ beziehen. Im Kalenderjahr nicht bezogene Ferien müssen spätestens im ersten Vi
 Die Vorgesetzten legen den Zeitpunkt der Ferien im Einvernehmen
 mit den Mitarbeiterinnen und Mitarbeitern fest, wobei auf die Interessen des Arbeitgebers Rücksicht zu nehmen ist.
 3 Während der Dauer eines unbezahlten Urlaubes entsteht kein Ferienanspruch.
-4
-Vorbehalten bleiben besondere Regelungen, insbesondere für
+4 Vorbehalten bleiben besondere Regelungen, insbesondere für
 Lehrpersonen und die Krankenanstalten.
 
 § 36
@@ -769,17 +775,11 @@ Ferien
 
 16
 
-1
-Bei Eintritt oder Austritt im Laufe des Kalenderjahres werden die
+1 Bei Eintritt oder Austritt im Laufe des Kalenderjahres werden die
 Ferien anteilmässig berechnet.
 2
 Ordnungsgemäss durch ärztliches Zeugnis gemeldete Krankheit
 oder Unfall unterbricht die Ferien, wenn der Erholungszweck vereitelt wird.
-3
-Übersteigt die Abwesenheit infolge von Militärdienst oder anderen
-Dienstleistungen, bezahltem Urlaub, Krankheit, Unfall oder
-Schwangerschaft im Kalenderjahr drei Monate oder dauert sie zusammenhängend mehr als drei Monate, so reduziert sich der Ferienanspruch für jeden weiteren ganzen Monat Abwesenheit um je
-einen Zwölftel.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -787,9 +787,13 @@ Personalverordnung
 
 180.111
 
+3 Übersteigt die Abwesenheit infolge von Militärdienst oder anderen
+Dienstleistungen, bezahltem Urlaub, Krankheit, Unfall oder
+Schwangerschaft im Kalenderjahr drei Monate oder dauert sie zusammenhängend mehr als drei Monate, so reduziert sich der Ferienanspruch für jeden weiteren ganzen Monat Abwesenheit um je
+einen Zwölftel.
+
 § 37
-1
-Eine finanzielle Abgeltung der Ferien ist nur möglich, wenn die Finanzielle
+1 Eine finanzielle Abgeltung der Ferien ist nur möglich, wenn die Finanzielle
 für
 Ferien aus dienstlichen Gründen oder wegen Krankheit oder Unfall Abgeltung
 nicht bezogene
@@ -809,11 +813,13 @@ Sofern der Dienstbetrieb es zulässt, kann die 13. Monatsrate des Umwandlung
 Lohnes im Einvernehmen mit der vorgesetzten Stelle ganz oder 13. Monatsrate
 teilweise in Form von zusätzlichen freien Tagen bezogen werden.
 Die Personaldienste sind bis Ende November des jeweiligen Kalenderjahres über den Entscheid zu informieren.
-2 Die 13. Monatsrate entspricht 20 Arbeitstagen.
+2
+Die 13. Monatsrate entspricht 20 Arbeitstagen.
 1
 
 § 39
-1 Zuständig für die Bewilligung von ganz oder teilweise bezahltem Urlaub
+1
+Zuständig für die Bewilligung von ganz oder teilweise bezahltem Urlaub
 Urlaub für Weiterbildung oder andere im Interesse des Kantons liegende ausserdienstliche Tätigkeiten sind
 a) die Dienststellenleiterin oder der Dienststellenleiter in Absprache mit dem Personalamt bis fünf Tage;
 b) das zuständige Departement bzw. die Staatskanzlei in Absprache mit dem Personalamt und die Gerichtspräsidentin oder der
@@ -822,15 +828,10 @@ c) der Regierungsrat, wenn der bezahlte Urlaub länger als 19 Tage dauert;
 d) die Krankenanstalten.
 2 Zuständig für die Bewilligung von unbezahltem Urlaub sind
 a) die Dienststellenleiterin oder der Dienststellenleiter und die Gerichtspräsidentin oder der Gerichtspräsident bis vier Monate;
-b) die Anstellungsbehörde, wenn der unbezahlte Urlaub länger als
-vier Monate dauert;
-c) die Krankenanstalten.
-3 Durch den Urlaub erfährt das Arbeitsverhältnis keinen Unterbruch.
-Den Personaldiensten ist die Dauer des Urlaubs mitzuteilen. Wäh-
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2016
 
 17
 
@@ -838,7 +839,11 @@ Schaffhauser Rechtsbuch 1997
 
 Personalverordnung
 
-rend eines unbezahlten Urlaubes ruhen die gegenseitigen Pflichten
+b) die Anstellungsbehörde, wenn der unbezahlte Urlaub länger als
+vier Monate dauert;
+c) die Krankenanstalten.
+3 Durch den Urlaub erfährt das Arbeitsverhältnis keinen Unterbruch.
+Den Personaldiensten ist die Dauer des Urlaubs mitzuteilen. Während eines unbezahlten Urlaubes ruhen die gegenseitigen Pflichten
 aus dem Arbeitsverhältnis.
 4 Der Urlaub ist in der Regel unbezahlt. Die Zubilligung der teilweisen oder vollen Lohnzahlung richtet sich nach den §§ 48 ff.
 5 Während eines unbezahlten Urlaubes läuft die Versicherung bei
@@ -847,12 +852,18 @@ des Mitarbeiters unverändert oder nur als Risikoversicherung weiter. Die unbeza
 und allfällige Einkaufsleistungen an die Pensionskasse. Ebenso ist
 sie für den rechtzeitigen Abschluss der Abredeversicherung gemäss Bundesgesetz über die Unfallversicherung zuständig und hat
 für die Prämien aufzukommen.
-6 Hat das Arbeitsverhältnis vor Beginn des Urlaubs mindestens fünf
-Jahre gedauert, so übernimmt der Arbeitgeber die Arbeitgeberprämien an die Pensionskasse für längstens sechs Monate. Bei
+6
+Hat das Arbeitsverhältnis vor Beginn des Urlaubes mindestens
+fünf Jahre gedauert, so übernimmt der Arbeitgeber die Arbeitgeberprämien an die Pensionskasse für längstens sechs Monate. Bei
 Nichtwiederaufnahme der Arbeit müssen die Beiträge durch die
-Mitarbeiterin oder den Mitarbeiter zurückerstattet werden.
+Mitarbeiterin oder den Mitarbeiter zurückerstattet werden. Der Regierungsrat kann in besonderen Fällen vorsehen, während eines
+unbezahlten Urlaubes bis sechs Monate oder darüber die Arbeitgeber- wie auch die Arbeitnehmerprämien an die Pensionskasse
+14)
+zu übernehmen.
 § 39a
 Auszeit
+
+18
 
 10)
 
@@ -865,14 +876,18 @@ Jahr vor Beginn.
 nicht statt.
 3 Die Auszeit ist grundsätzlich unbezahlt. Für einen ganz oder teilweise bezahlten Urlaub können Stunden aus einem positiven Zeitsaldo, Überstunden sowie der 13. Monatslohn oder eine allfällige
 Jubiläumsgabe verwendet werden.
-4 Die Zuständigkeit richtet sich nach § 39.
+4
+Die Zuständigkeit richtet sich nach § 39.
+
+Schaffhauser Rechtsbuch 1997
+
+Personalverordnung
+
+180.111
 
 § 40
-Kurzurlaub
-
-18
-
-1 Ohne Anrechnung an die Ferien und ohne Lohnkürzung wird
+1
+Ohne Anrechnung an die Ferien und ohne Lohnkürzung wird Kurzurlaub
 durch die Dienststellenleiterin oder den Dienststellenleiter Urlaub
 gewährt bei
 a) Tod der Lebensgefährtin oder des Lebensgefährten
@@ -880,13 +895,6 @@ und von eigenen Kindern
 3 Tage
 b) Tod eines Elternteils
 2 Tage
-
-Schaffhauser Rechtsbuch 1997
-
-180.111
-
-Personalverordnung
-
 c) Tod von Grosseltern, Geschwistern und Schwiegereltern 1 Tag
 6)
 d) eigener Heirat oder Eintragung der Partnerschaft
@@ -920,8 +928,7 @@ k) Erkrankung und Pflegebedürftigkeit eines
 eigenen Kindes, sofern die Betreuung nicht
 anderweitig sichergestellt werden kann
 bis zu 3 Tage im Jahr
-2
-Fallen diese Ereignisse in die Zeit von Krankheit, Unfall oder Urlaub, besteht kein Anspruch auf ausserordentlichen Urlaub.
+2 Fallen diese Ereignisse in die Zeit von Krankheit, Unfall oder Urlaub, besteht kein Anspruch auf ausserordentlichen Urlaub.
 3 Bei ausserordentlichen persönlichen Ereignissen kann die Dienststellenleiterin oder der Dienststellenleiter zudem maximal drei Tage
 Urlaub im Jahr gewähren.
 4 Erfolgt der Umzug gemäss Abs. 1 lit. f an einem Samstag, so
@@ -929,19 +936,9 @@ kann dieser Tag in der folgenden Woche nachbezogen werden.
 5 Urlaub für die Dienststellenleiterin oder den Dienststellenleiter
 wird durch die Departementsvorsteherin oder den Departementsvorsteher gewährt.
 
-5. Abschnitt
-
-Arbeitsverhinderung, Krankheit
-und Unfall, Schwangerschaft
-
-§ 41
-1 Krankheit, Unfall oder sonstige Arbeitsverhinderung ist der vorge- Arbeitssetzten Stelle sofort mitzuteilen. Dauert die Abwesenheit bei verhinderung
-Krankheit mehr als fünf und bei Unfall mehr als zwei Arbeitstage,
-ist der vorgesetzten Stelle unaufgefordert ein Arztzeugnis zuzustel-
-
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2016
 
 19
 
@@ -949,7 +946,17 @@ Schaffhauser Rechtsbuch 1997
 
 Personalverordnung
 
-len. Diese kann in begründeten Fällen früher ein Arztzeugnis verlangen.
+5. Abschnitt
+
+Arbeitsverhinderung, Krankheit
+und Unfall, Schwangerschaft
+
+§ 41
+Arbeitsverhinderung
+
+Krankheit, Unfall oder sonstige Arbeitsverhinderung ist der vorgesetzten Stelle sofort mitzuteilen. Dauert die Abwesenheit bei
+Krankheit mehr als fünf und bei Unfall mehr als zwei Arbeitstage,
+ist der vorgesetzten Stelle unaufgefordert ein Arztzeugnis zuzustellen. Diese kann in begründeten Fällen früher ein Arztzeugnis verlangen.
 2 Das Arztzeugnis soll sich zur Ursache (Krankheit, Unfall oder
 Schwangerschaft), zum Grad und zur voraussichtlichen Dauer der
 Arbeitsunfähigkeit äussern. Auf Anfrage soll es auch Angaben enthalten, ob und gegebenenfalls welche anderen Aufgaben die Mitarbeiterin oder der Mitarbeiter übernehmen kann.
@@ -957,6 +964,8 @@ Arbeitsunfähigkeit äussern. Auf Anfrage soll es auch Angaben enthalten, ob und
 Wiederaufnahme der Arbeit zu orientieren und über die definitive
 Arbeitsaufnahme in Kenntnis zu setzen. Bei längeren Absenzen
 sind in der Regel monatlich Arztzeugnisse einzureichen.
+1
+
 § 42
 Lohnzahlung
 bei Krankheit
@@ -966,11 +975,13 @@ und Unfall
 
 1 Der Lohnanspruch beginnt und endet vorbehältlich Abs. 6 mit
 dem Arbeitsverhältnis.
-2 Bei Arbeitsunfähigkeit infolge von Krankheit oder Unfall wird der
+2
+Bei Arbeitsunfähigkeit infolge von Krankheit oder Unfall wird der
 Mitarbeiterin oder dem Mitarbeiter der volle Lohn bis auf die Dauer
 von maximal 12 Monaten ausgerichtet. Verschiedene Absenzen
 und Ursachen werden zusammengerechnet. Nur teilweise Arbeitsverhinderung verlängert den Anspruch auf Lohnzahlung nicht.
-3 Hat die Mitarbeiterin oder der Mitarbeiter während sechs zusammenhängender Monate wieder das vereinbarte Pensum geleistet,
+3
+Hat die Mitarbeiterin oder der Mitarbeiter während sechs zusammenhängender Monate wieder das vereinbarte Pensum geleistet,
 besteht bei erneuter Arbeitsverhinderung ein neuer Anspruch auf
 Lohnzahlung gemäss Abs. 2.
 4 Im befristeten Arbeitsverhältnis besteht bei Arbeitsunfähigkeit Anspruch auf Lohnzahlung bis zur Hälfte der bereits geleisteten
@@ -980,14 +991,9 @@ zwölf Monaten, maximal bis zum Ablauf der Vertragsdauer.
 Unfall ihre Stelle nicht antreten können, und bei Arbeitsunfähigkeit
 in der Probezeit wird der volle Lohn bis auf die Dauer eines Monats
 ausgerichtet.
-6 In begründeten Ausnahmefällen kann die Anstellungsbehörde im
-Einvernehmen mit dem zuständigen Personaldienst auch nach Ablauf der Lohnzahlung und bei beendetem Arbeitsverhältnis weitere
-Leistungen erbringen, insbesondere bis zum Abschluss medizinischer Leistungen oder bis zur Ausrichtung einer Rente, längstens
-aber für weitere 12 Monate. Die Leistungen erfolgen in der Regel
-als Vorschuss und sind in einer schriftlichen Vereinbarung festzuhalten.
-7 Nach Ablauf der vorstehenden Fristen besteht unabhängig vom
-Weiterbestehen des Arbeitsverhältnisses kein Anspruch auf Lohn
-mehr bzw. nur im Ausmass der erbrachten Arbeit. Wird das Ar-
+6
+In begründeten Ausnahmefällen kann die Anstellungsbehörde im
+Einvernehmen mit dem zuständigen Personaldienst auch nach Ab-
 
 Schaffhauser Rechtsbuch 1997
 
@@ -995,10 +1001,16 @@ Personalverordnung
 
 180.111
 
-beitsverhältnis bei Teilarbeitsfähigkeit umgestaltet, besteht bei erneuter Arbeitsunfähigkeit Anspruch auf Lohnzahlung gemäss Abs.
+lauf der Lohnzahlung und bei beendetem Arbeitsverhältnis weitere
+Leistungen erbringen, insbesondere bis zum Abschluss medizinischer Leistungen oder bis zur Ausrichtung einer Rente, längstens
+aber für weitere 12 Monate. Die Leistungen erfolgen in der Regel
+als Vorschuss und sind in einer schriftlichen Vereinbarung festzuhalten.
+7 Nach Ablauf der vorstehenden Fristen besteht unabhängig vom
+Weiterbestehen des Arbeitsverhältnisses kein Anspruch auf Lohn
+mehr bzw. nur im Ausmass der erbrachten Arbeit. Wird das Arbeitsverhältnis bei Teilarbeitsfähigkeit umgestaltet, besteht bei erneuter Arbeitsunfähigkeit Anspruch auf Lohnzahlung gemäss Abs.
 2 für das neue Pensum.
 § 43
-Für die Berechnung der Lohnzahlung bei Krankheit und Unfall ist Berechnung,
+1 Für die Berechnung der Lohnzahlung bei Krankheit und Unfall ist Berechnung,
 von
 die tägliche Soll-Arbeitszeit, bei Mitarbeiterinnen und Mitarbeitern Anrechnung
 Leistungen,
@@ -1008,39 +1020,50 @@ zwölf Monate massgebend.
 Lohnbestandteile sind, insbesondere Inkonvenienzzulagen für
 Nacht-, Sonntags- und Bereitschaftsdienst, Spezialdienstzulagen,
 Überzeitentschädigungen sowie Zulagen mit Spesencharakter.
-3 Besitzt die Mitarbeiterin oder der Mitarbeiter gegenüber einer
+3
+Besitzt die Mitarbeiterin oder der Mitarbeiter gegenüber einer
 staatlich anerkannten Sozialversicherung einen gesetzlichen Anspruch auf ein Krankengeld, eine Invalidenrente oder dergleichen,
 so werden diese Versicherungsleistungen mit dem Lohn verrechnet. Sie sind dem Personaldienst unverzüglich bei Ankündigung
 oder Vollzug zu melden. Von der Verrechnung ausgenommen sind
 Leistungen, welche die Mitarbeiterin oder der Mitarbeiter mehrheitlich selbst finanziert.
-4 Die Lohnzahlung kann in Absprache mit dem Personalamt gekürzt werden, wenn
+4
+Die Lohnzahlung kann in Absprache mit dem Personalamt gekürzt werden, wenn
 a) sich die Mitarbeiterin oder der Mitarbeiter den von den zuständigen Stellen angeordneten medizinischen und organisatorischen Massnahmen widersetzt;
 b) die Mitarbeiterin oder der Mitarbeiter den Unfall oder die Krankheit, welche die Arbeitsverhinderung verursachte, grob verschuldet herbeigeführt hat.
-5 Ist ein Dritter für die Krankheit oder den Unfall der Mitarbeiterin
+5
+Ist ein Dritter für die Krankheit oder den Unfall der Mitarbeiterin
 oder dem Mitarbeiter gegenüber schadenersatzpflichtig, so geht
 der Anspruch der geschädigten Person bis zur Höhe der erbrachten Leistungen an den Kanton über. Die Mitarbeiterin oder der Mitarbeiter hat bei der Geltendmachung der Forderung mitzuwirken.
-§ 44
-1 Mitarbeiterinnen haben bei Schwangerschaft und Mutterschaft Lohnzahlung
-SchwangerAnspruch auf einen bezahlten Urlaub von vier Monaten, sofern das bei
-schaft und
-Arbeitsverhältnis bis zur Niederkunft über neun Monate gedauert Mutterschaft
-hat. Hat das Arbeitsverhältnis weniger als neun Monate gedauert,
-besteht Anspruch auf zwei Monate Lohnzahlung und Leistungen im
-Ausmass der Mutterschaftsentschädigung gemäss EO. Die Berechnung der Leistungen richtet sich nach § 43 bzw. der EO. Der
-Arbeitgeber bevorschusst die Taggeldleistungen der EO. Diese fal2)
-len dem Arbeitgeber zu.
-1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2016
 
 21
 
 180.111
 
+Lohnzahlung
+bei Schwangerschaft und
+Mutterschaft
+
+Lohnzahlung
+während Militärund anderen
+Dienstpflichten
+
+22
+
 Personalverordnung
 
+§ 44
+Mitarbeiterinnen haben bei Schwangerschaft und Mutterschaft
+Anspruch auf einen bezahlten Urlaub von vier Monaten, sofern das
+Arbeitsverhältnis bis zur Niederkunft über neun Monate gedauert
+hat. Hat das Arbeitsverhältnis weniger als neun Monate gedauert,
+besteht Anspruch auf zwei Monate Lohnzahlung und Leistungen im
+Ausmass der Mutterschaftsentschädigung gemäss EO. Die Berechnung der Leistungen richtet sich nach § 43 bzw. der EO. Der
+Arbeitgeber bevorschusst die Taggeldleistungen der EO. Diese fal2)
+len dem Arbeitgeber zu.
 2 Der bezahlte Schwangerschafts- bzw. Mutterschaftsurlaub beginnt in der Regel zwei Wochen vor dem errechneten Tag der Niederkunft. Die Vorgesetzte oder der Vorgesetzte kann der Mitarbeiterin ausnahmsweise gestatten, bis längstens zur Niederkunft zu
 arbeiten. Die Krankenanstalten und das Erziehungsdepartement für
 Lehrpersonen legen den Beginn des bezahlten Schwangerschafts2)
@@ -1048,14 +1071,12 @@ bzw. Mutterschaftsurlaubes in eigener Kompetenz fest.
 3 Freie Tage, die in die Zeit des Schwangerschafts- bzw. Mutterschaftsurlaubes fallen, können nicht nachbezogen werden.
 4 Das Arbeitsverhältnis kann von der Mitarbeiterin unter Einhaltung
 der ordentlichen Kündigungsfrist auf das Ende des bezahlten Urlaubes aufgelöst werden.
-5 Bei Wiederaufnahme der Arbeit vor Ablauf des bezahlten
+5
+Bei Wiederaufnahme der Arbeit vor Ablauf des bezahlten
 Schwangerschafts- bzw. Mutterschaftsurlaubes erlischt von diesem
 Zeitpunkt an der Anspruch auf die Lohnfortzahlung gemäss Abs. 1.
 Ausgenommen bleiben kurze, freiwillige bezahlte Einsätze im Interesse des Arbeitgebers.
-
-Lohnzahlung
-während Militärund anderen
-Dienstpflichten
+1
 
 § 45
 1 Während des obligatorischen Militärdienstes wird der volle Lohn
@@ -1063,69 +1084,44 @@ ausgerichtet. Vorbehalten bleibt § 46.
 2
 Als obligatorischer Militärdienst gilt jede Dienstleistung, zu welcher der Mitarbeiter auf Grund des Bundesrechtes verpflichtet werden kann, einschliesslich Kaderschulen und Beförderungsdienste.
 Dem Militärdienst gleichstellt sind der Zivildienst, der Zivilschutzdienst und der Feuerwehrdienst.
-3
-Mitarbeiterinnen, die in der Armee, im Rotkreuzdienst oder im Zivilschutz Dienst leisten, haben ebenfalls Anspruch auf den vollen
+3 Mitarbeiterinnen, die in der Armee, im Rotkreuzdienst oder im Zivilschutz Dienst leisten, haben ebenfalls Anspruch auf den vollen
 Lohn.
 4 Bei gleichwertigen Einsätzen im Dienst der Allgemeinheit, insbesondere bei Rettungs- oder Hilfsdiensten (Bevölkerungsschutz),
 auch im Ausland, können die vorstehenden Bestimmungen sinngemäss angewendet werden.
 5 Die Erwerbsausfallentschädigung fällt bis zur Höhe der Lohnzahlung an den Arbeitgeber.
-§ 46
-
-Voraussetzung
-für Lohnzahlung
-
-22
-
-1 Die während der Rekrutenschule, dem Zivildienst und während
-der Beförderungsdienste vorgesehenen Lohnanteile werden nur
-gewährt, wenn sich die Mitarbeiterin oder der Mitarbeiter unterschriftlich verpflichtet, mindestens während der doppelten Zeit des
-geleisteten Militärdienstes im bisherigen Arbeitsverhältnis zu bleiben. Erfolgt der Austritt aus dem Staatsdienst vorzeitig, so ist der
-Lohn anteilmässig zurückzuerstatten. Der Arbeitgeber ist berech-
-
 Schaffhauser Rechtsbuch 1997
-
-180.111
 
 Personalverordnung
 
-tigt, den noch geschuldeten Bezug mit dem Lohnguthaben zu verrechnen.
+180.111
+
+§ 46
+1
+Die während der Rekrutenschule, dem Zivildienst und während Voraussetzung
+der Beförderungsdienste vorgesehenen Lohnanteile werden nur für Lohnzahlung
+gewährt, wenn sich die Mitarbeiterin oder der Mitarbeiter unterschriftlich verpflichtet, mindestens während der doppelten Zeit des
+geleisteten Militärdienstes im bisherigen Arbeitsverhältnis zu bleiben. Erfolgt der Austritt aus dem Staatsdienst vorzeitig, so ist der
+Lohn anteilmässig zurückzuerstatten. Der Arbeitgeber ist berechtigt, den noch geschuldeten Bezug mit dem Lohnguthaben zu verrechnen.
 2 Für freiwillige Dienstleistungen (Militärdienst, Zivilschutz, J+SKurse, ausserschulische Jugendarbeit, Eidg. JungschützenleiterKurse usw.) können das zuständige Departement bzw. die Staatskanzlei im Einvernehmen mit dem Personalamt, die Gerichte sowie
 die Anstalten bis zu zehn Tagen bezahlten und darüber hinaus unbezahlten Urlaub pro Jahr gewähren. Bei unbezahltem Urlaub erhält die beurlaubte Person die volle Erwerbsausfallentschädigung.
 3 Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, Dauer und
 Art des bevorstehenden Militär-, Zivil- oder Zivilschutzdienstes der
 vorgesetzten Stelle frühzeitig zu melden. Diese ist dafür verantwortlich, dass die Meldekarte für den Erwerbsersatz an die zuständige Abrechnungsstelle weitergeleitet wird.
+
 § 47
 1 Das Finanzdepartement schliesst zur Durchführung der obligato- Unfallrischen Unfallversicherung der Mitarbeiterinnen und Mitarbeiter ei- versicherung
 nen Vertrag mit einem anerkannten Versicherer ab, soweit die Versicherung nicht der Schweizerischen Unfallversicherungsanstalt
 unterliegt.
 2 Es kann Zusatzversicherungen abschliessen oder anbieten.
-3
-Die Mitarbeiterinnen und Mitarbeiter tragen die Hälfte der Prämien
+3 Die Mitarbeiterinnen und Mitarbeiter tragen die Hälfte der Prämien
 für die Nichtberufsunfallversicherung gemäss dem jeweils tiefsten
 12)
 Ansatz der eingesetzten Versicherer.
 4 Vorbehalten bleiben besondere Regelungen in den Krankenanstalten mit Zustimmung des Regierungsrates.
 
-6. Abschnitt:
-
-Weiterbildung
-
-§ 48
-1 Die Vorgesetzten aller Stufen sowie die Mitarbeiterinnen und Mit- Förderung der
-Weiterbildung
-arbeiter sind für die berufliche Weiterbildung verantwortlich.
-2 Das Personalamt sowie die Anstalten veröffentlichen regelmässig
-Weiterbildungsangebote.
-3
-Liegt die Weiterbildung im Interesse des Arbeitgebers, hat die
-Mitarbeiterin oder der Mitarbeiter Anspruch auf angemessenen Urlaub und auf vollständige oder teilweise Vergütung der Kosten. Die
-Höhe der Kostenbeteiligung (Kurs- und Reisekosten, Kosten für
-Unterkunft und Verpflegung) richtet sich nach dem Interesse des
-Arbeitgebers an der Weiterbildung der Mitarbeiterin oder des Mitarbeiters. Folgende Interessengrade sind zu unterscheiden;
-
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2016
 
 23
 
@@ -1133,21 +1129,35 @@ Schaffhauser Rechtsbuch 1997
 
 Personalverordnung
 
-- Interessengrad 1: Weiterbildung im überwiegenden Interes-
+6. Abschnitt:
 
-se des Arbeitgebers;
+Weiterbildung
+
+§ 48
+Förderung der
+Weiterbildung
+
+1
+Die Vorgesetzten aller Stufen sowie die Mitarbeiterinnen und Mitarbeiter sind für die berufliche Weiterbildung verantwortlich.
+2 Das Personalamt sowie die Anstalten veröffentlichen regelmässig
+Weiterbildungsangebote.
+3 Liegt die Weiterbildung im Interesse des Arbeitgebers, hat die
+Mitarbeiterin oder der Mitarbeiter Anspruch auf angemessenen Urlaub und auf vollständige oder teilweise Vergütung der Kosten. Die
+Höhe der Kostenbeteiligung (Kurs- und Reisekosten, Kosten für
+Unterkunft und Verpflegung) richtet sich nach dem Interesse des
+Arbeitgebers an der Weiterbildung der Mitarbeiterin oder des Mitarbeiters. Folgende Interessengrade sind zu unterscheiden;
+- Interessengrad 1: Weiterbildung im überwiegenden Interesse des Arbeitgebers;
 - Interessengrad 2: Weiterbildung im beiderseitigen Interesse
-
 von Arbeitgeber und Mitarbeiterin oder
 Mitarbeiter;
 - Interessengrad 3: Weiterbildung im vorwiegend oder ausschliesslich privaten Interesse der Mitarbeiterin oder des Mitarbeiters.
 4 Der Besuch von externen Weiterbildungsveranstaltungen während der Arbeitszeit ist von der dafür zuständigen Vorgesetzten
 oder dem Vorgesetzten zu bewilligen.
+
 § 49
 Kostenübernahme
 
-Die Übernahme der Kosten wird nach folgendem Schema berechnet:
-1
+1 Die Übernahme der Kosten wird nach folgendem Schema berechnet:
 
 Kosten:
 Kurs- und Reisekosten,
@@ -1161,6 +1171,13 @@ Interessengrad:
 bis zu
 bis zu
 
+unbezahlter
+Urlaub
+2 Über die Höhe der Kostenbeteiligung entscheidet die Dienststelle
+im Einvernehmen mit dem Personaldienst.
+3
+Soweit eine Rückzahlung in Frage kommt und nichts anderes geregelt ist, dürfen Zahlungen erst erfolgen, wenn die Dienststellenlei24
+
 100 %
 100 %
 
@@ -1169,26 +1186,18 @@ bis zu
 50 %
 100 %
 
-unbezahlter
-Urlaub
-2 Über die Höhe der Kostenbeteiligung entscheidet die Dienststelle
-im Einvernehmen mit dem Personaldienst.
-3 Soweit eine Rückzahlung in Frage kommt und nichts anderes geregelt ist, dürfen Zahlungen erst erfolgen, wenn die Dienststellenleiterin oder der Dienststellenleiter mit der Mitarbeiterin oder dem Mitarbeiter und im Einvernehmen mit dem Personaldienst eine schriftliche Vereinbarung geschlossen hat. Diese enthält die Einzelheiten
-der Weiterbildung oder des Urlaubs sowie einer allfälligen Rückzahlung.
-§ 50
-Rückzahlungspflicht
-
-24
-
-1 Übersteigt der Beitrag des Arbeitgebers an die Kosten der Weiterbildung (Kurs- und Reisekosten, Kosten für Unterkunft und Verpflegung) Fr. 4'000.-- oder werden während des Urlaubs Lohn und
-Arbeitgeberbeiträge an Sozialversicherungen einschliesslich Pensionskasse bezahlt, so ist die Mitarbeiterin oder der Mitarbeiter unter den nachfolgenden Voraussetzungen zur Rückzahlung verpflichtet.
-
 Schaffhauser Rechtsbuch 1997
-
-180.111
 
 Personalverordnung
 
+180.111
+
+terin oder der Dienststellenleiter mit der Mitarbeiterin oder dem Mitarbeiter und im Einvernehmen mit dem Personaldienst eine schriftliche Vereinbarung geschlossen hat. Diese enthält die Einzelheiten
+der Weiterbildung oder des Urlaubs sowie einer allfälligen Rückzahlung.
+§ 50
+Übersteigt der Beitrag des Arbeitgebers an die Kosten der Wei- Rückzahlungsterbildung (Kurs- und Reisekosten, Kosten für Unterkunft und Ver- pflicht
+pflegung) Fr. 4'000.-- oder werden während des Urlaubs Lohn und
+Arbeitgeberbeiträge an Sozialversicherungen einschliesslich Pensionskasse bezahlt, so ist die Mitarbeiterin oder der Mitarbeiter unter den nachfolgenden Voraussetzungen zur Rückzahlung verpflichtet.
 2 Die Rückzahlungspflicht entsteht, wenn die Mitarbeiterin oder der
 Mitarbeiter den Staatsdienst innert zwei Jahren nach Beendigung
 der Weiterbildung oder des Urlaubs aus eigenem Antrieb verlässt.
@@ -1203,35 +1212,11 @@ formellen Abschluss nicht bestanden wird, weil die zumutbaren Anstrengungen nich
 4 Die Zweijahresfrist gemäss Abs. 2 kann ausnahmsweise verlängert werden. Die Fristverlängerung muss in der schriftlichen Vereinbarung enthalten sein.
 5 Vorbehalten bleiben besondere Regelungen des Regierungsrates
 sowie der Krankenanstalten mit Zustimmung der Departementsvorsteherin oder des Departementsvorstehers.
-
-7. Abschnitt:
-
-Schlussbestimmungen
-
-§ 51
-1 Diese Verordnung und die weiteren Ausführungsbestimmungen
-Übergangszum Personalgesetz vom 3. Mai 2004 finden Anwendung auf die im bestimmung
-Zeitpunkt des In-Kraft-Tretens bestehenden Arbeitsverhältnisse,
-soweit sie nicht bereits nach altem Recht gekündigt worden sind
-oder etwas anderes geregelt ist.
-
-§ 52
-In-Kraft-Treten
-Diese Verordnung tritt am 1. Januar 2005 in Kraft.
-Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben.
-3 Sie ersetzt insbesondere die gleichlautende Verordnung vom 24.
-4)
-Februar 1987. ...
-4
-Vom neuen Recht redaktionell abweichende personalrechtliche
-Bestimmungen und Bezeichnungen in weiteren Erlassen sind bis
-zu einer allfälligen Anpassung im Sinne des neuen Rechtes auszulegen.
 1
-2
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2016
 
 25
 
@@ -1239,13 +1224,35 @@ Schaffhauser Rechtsbuch 1997
 
 Personalverordnung
 
-Diese Verordnung ist im Amtsblatt zu veröffentlichen
+7. Abschnitt:
+
+Schlussbestimmungen
+
+§ 51
+Übergangsbestimmung
+
+1
+Diese Verordnung und die weiteren Ausführungsbestimmungen
+zum Personalgesetz vom 3. Mai 2004 finden Anwendung auf die im
+Zeitpunkt des In-Kraft-Tretens bestehenden Arbeitsverhältnisse,
+soweit sie nicht bereits nach altem Recht gekündigt worden sind
+oder etwas anderes geregelt ist.
+
+§ 52
+In-Kraft-Treten
+
+Diese Verordnung tritt am 1. Januar 2005 in Kraft.
+Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben.
+3 Sie ersetzt insbesondere die gleichlautende Verordnung vom 24.
+4)
+Februar 1987. ...
+4 Vom neuen Recht redaktionell abweichende personalrechtliche
+Bestimmungen und Bezeichnungen in weiteren Erlassen sind bis
+zu einer allfälligen Anpassung im Sinne des neuen Rechtes auszulegen.
+5 Diese Verordnung ist im Amtsblatt zu veröffentlichen 1) und in die
 kantonale Gesetzessammlung aufzunehmen.
-5
-
-1)
-
-und in die
+1
+2
 
 Fussnoten:
 1) Amtsblatt 2004, S. 1851.
@@ -1265,6 +1272,15 @@ am 1. November 2005 (Amtsblatt 2005, S. 1259).
 1. Januar 2011 (Amtsblatt 2010, S. 1755).
 9) Eingefügt durch RRB vom 31. August 2010, in Kraft getreten am
 1. Januar 2011 (Amtsblatt 2010, S. 1755).
+
+26
+
+Schaffhauser Rechtsbuch 1997
+
+Personalverordnung
+
+180.111
+
 10) Eingefügt durch RRB vom 31. August 2010, in Kraft getreten am
 1. Januar 2011 (Amtsblatt 2010, S. 1755). Für Urlaube gemäss §
 39a werden die bisherigen Dienstjahre angerechnet. Ein Bezug im
@@ -1273,7 +1289,13 @@ ersten Jahr nach Inkrafttreten kann nicht garantiert werden.
 1. August 2012 (Amtsblatt 2012, S. 775).
 12) Fassung gemäss RRB vom 3. Dezember 2013, in Kraft getreten am
 1. Januar 2014 (Amtsblatt 2013, S. 1799).
-
-26
+13) Eingefügt durch RRB vom 17. Februar 2015, in Kraft getreten am
+1. April 2015 (Amtsblatt 2015, S. 423).
+14) Fassung gemäss RRB vom 17. Februar 2015, in Kraft getreten am
+1. April 2015 (Amtsblatt 2015, S. 423).
 
 Schaffhauser Rechtsbuch 1997
+
+1/2016
+
+27
