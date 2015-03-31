@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "123.21"
 title: "Verordnung über die Geschäftsführung der Amtschreibereien"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/77866/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/77868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15643"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Geschäftsführung
 der Amtschreibereien
 (Amtschreibereiverordnung, ASV)
-Vom 14. Mai 2013 (Stand 1. August 2013)
+Vom 14. Mai 2013 (Stand 1. April 2015)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 10 Absatz 2 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) vom 4. April 1954 1) und § 20 Absatz 4
@@ -67,15 +67,16 @@ GS 2013, 15
 1
 
 123.21
+2
+
 Ausser den durch das Bundesrecht vorgeschriebenen Registern sind folgende Register zu führen:
 a)
-Register über die zur Aufbewahrung übergebenen letztwilligen Verfügungen und der Mitteilungen nach § 18 Absatz 2 EG ZGB 4): In diesem Register sind ferner alle von der Amtschreiberei selber beurkundeten Verfügungen von Todes wegen und Eheverträge zu verzeichnen sowie alle übrigen von der Amtschreiberei erstellten Urkunden,
+Register über die zur Aufbewahrung übergebenen letztwilligen Verfügungen und der Mitteilungen nach § 18 Absatz 2 EG ZGB 2): In diesem Register sind ferner alle von der Amtschreiberei selber beurkundeten Verfügungen von Todes wegen und Eheverträge zu verzeichnen sowie alle übrigen von der Amtschreiberei erstellten Urkunden,
 die güter- oder erbrechtliche Bedeutung haben;
 b)
 Register der Bürgschaften;
 c)
 Register der Wechselproteste.
-2
 
 2. Die öffentliche Beurkundung
 2.1. Form der Urkunde
@@ -105,12 +106,12 @@ oder des Amtschreibers ordnungshalber der Amtsstempel beizufügen.
 § 7
 Sprache
 1
-Die öffentliche Urkunde ist in der Regel in deutscher Sprache zu verfassen. Ausnahmsweise kann sie auch in einer der übrigen Amtssprachen des
+Die öffentliche Urkunde ist in der Regel in deutscher Sprache zu verfas sen. Ausnahmsweise kann sie auch in einer der übrigen Amtssprachen des
 Bundes verfasst werden.
 2
 Beglaubigungen können auch in anderen Sprachen erfolgen.
 
-4)
+2)
 
 2
 
@@ -126,7 +127,8 @@ Beurkundungsvoraussetzungen
 Der Amtschreiber oder die Amtschreiberin prüft die Identität der Parteien
 und weiteren Mitwirkenden, wenn ihm oder ihr diese nicht persönlich bekannt sind.
 2
-Der Amtschreiber oder die Amtschreiberin prüft, ob die Parteien und weiteren Mitwirkenden die zur öffentlichen Beurkundung erforderlichen Eigenschaften aufweisen.
+Der Amtschreiber oder die Amtschreiberin prüft, ob die Parteien und weiteren Mitwirkenden die zur öffentlichen Beurkundung erforderlichen
+Eigenschaften aufweisen.
 § 9
 Personenbezeichnung
 1
@@ -135,12 +137,11 @@ Zeuginnen, Vertreter und Vertreterinnen, Übersetzer und Übersetzerinnen
 sowie Sachverständigen zu bezeichnen.
 2
 Die Personenbezeichnung der Parteien soll enthalten:
-a)
-bei natürlichen Personen: den Namen, die Vornamen, das Geburtsdatum, das Geschlecht, die Angabe, ob die Person verheiratet oder
-nicht verheiratet ist bzw. in eingetragener Partnerschaft lebt oder
-nicht, den Heimatort oder die Staatszugehörigkeit, den Wohnort
-und die Adresse sowie bei verheirateten Frauen den angestammten
-Namen oder den Namen, den sie vor der Heirat trugen;
+a)*
+bei natürlichen Personen: den Namen, die Vornamen, das Geburtsdatum, das Geschlecht, den Zivilstand, den Heimatort oder die
+Staatszugehörigkeit, den Wohnort und die Adresse sowie bei verheirateten bzw. in eingetragener Partnerschaft lebenden Personen den
+angestammten Namen oder den Namen, den sie vor der Heirat bzw.
+vor der Eintragung der Partnerschaft trugen;
 b)
 bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder den Namen, den Sitz mit Adresse und die
 Rechtsform, wenn diese nicht aus dem Namen oder der Firma hervorgeht, sowie die UID.
@@ -193,8 +194,7 @@ Zeitpunkt der Beurkundung noch bedingt oder befristet, so ist in der Urkunde zu 
 Grundstücke in andern Grundbuchkreisen
 1
 Bei der Beurkundung von Rechtsgeschäften über Rechte an Grundstücken, von denen sich einzelne in andern Grundbuchkreisen des Kantons
-befinden, hat der Amtschreiber oder die Amtschreiberin von Amtes wegen
-und unter Zustellung eines Auszuges aus dem beurkundeten Rechtsgeschäft die Eintragung bei den andern Grundbuchämtern zu veranlassen.
+befinden, nimmt der Amtschreiber oder die Amtschreiberin von Amtes wegen die Eintragung bei den andern Grundbuchämtern vor.*
 § 15
 Mehrere Urkunden
 1
@@ -204,8 +204,9 @@ Anzahl der gleichzeitig erstellten Exemplare und deren Empfänger anzugeben.
 Aufbewahrung der Urkunden
 1
 Die Urkunden sind nach Geschäftsart geordnet und sicher aufzubewahren
-sowie fortlaufend zu nummerieren und periodisch einzubinden (§ 49 Kontrollen der beurkundeten Geschäfte). Sofern die sich auf die Beurkundung
-beziehenden Schriftstücke nicht bei der Originalurkunde aufbewahrt werden, ist der Ort der Aufbewahrung mit der Belegnummer auf der Originalurkunde anzugeben.
+sowie fortlaufend zu nummerieren und periodisch einzubinden (§ 49
+Kontrollen der beurkundeten Geschäfte). Sofern die sich auf die Beurkundung beziehenden Schriftstücke nicht bei der Originalurkunde aufbewahrt
+werden, ist der Ort der Aufbewahrung mit der Belegnummer auf der Originalurkunde anzugeben.
 
 3. Einzelne Amtschreibereigeschäfte
 3.1. Handänderungsverträge
@@ -239,7 +240,8 @@ Werden Grundpfandschulden von der erwerbenden Partei nicht übernommen, so ist d
 Pfandhaftung hinzuweisen.
 2
 Wird im Handänderungsvertrag die Schuldpflicht für eine Forderung
-übernommen, für die ein auf dem Grundstück errichteter Inhaber- oder Eigentümerschuldbrief als Pfand haftet, ist darauf hinzuwirken, dass die
+übernommen, für die ein auf dem Grundstück errichteter Inhaber- oder
+Eigentümerschuldbrief als Pfand haftet, ist darauf hinzuwirken, dass die
 Gläubiger- und Schuldnerschaft am Schuldbrief auf die Erwerbspartei übertragen werden.
 § 22
 Nutzen und Gefahr
@@ -248,8 +250,8 @@ Der Zeitpunkt des Übergangs von Nutzen und Gefahr ist zu bestimmen.
 § 23
 Mitverkauf von Beweglichkeiten
 1
-Werden mit der Liegenschaft Beweglichkeiten verkauft, sind die Gegenstände im Kauf oder einem besonderen Verzeichnis aufzuführen und der
-Preis hiefür auszuscheiden.
+Werden mit der Liegenschaft Beweglichkeiten verkauft, sind die Gegenstände im Kauf oder einem besonderen Verzeichnis aufzuführen und
+der Preis hiefür auszuscheiden.
 
 3.2. Vorkaufs-, Kaufs- und Rückkaufsrechte sowie
 Vorverträge
@@ -336,8 +338,7 @@ Der Amtschreiber oder die Amtschreiberin hat das Erbenverzeichnis anhand zivilst
 
 Feststellung von Verfügungen von Todes wegen und Eheverträgen
 1
-Der Amtschreiber oder die Amtschreiberin hat nach Möglichkeit abzuklären, ob der Erblasser oder die Erblasserin eine Verfügung von Todes wegen
-oder einen Ehevertrag hinterlassen hat.
+Der Amtschreiber oder die Amtschreiberin hat nach Möglichkeit abzuklären, ob der Erblasser oder die Erblasserin eine Verfügung von Todes wegen oder einen Ehevertrag hinterlassen hat.
 § 33
 Eröffnung von Verfügungen von Todes wegen und Eheverträgen
 1
@@ -369,7 +370,8 @@ Aufnahme der Aktiven und Passiven
 1
 Die Aufnahme der Aktiven im Inventar hat in der Regel nach der im Protokoll erzeigten Reihenfolge zu geschehen.
 2
-Im Inventar sind die Grundstücke einzeln mit vollständigem Grundstücksbeschrieb und mit der Schätzung des Gemeindepräsidenten oder der Gemeindepräsidentin aufzunehmen. Gegebenenfalls ist anzugeben, ob die
+Im Inventar sind die Grundstücke einzeln mit vollständigem Grundstücksbeschrieb und mit der Schätzung des Gemeindepräsidenten oder der
+Gemeindepräsidentin aufzunehmen. Gegebenenfalls ist anzugeben, ob die
 Grundstücke vor oder während der Ehe erworben worden sind. Bei jedem
 Grundstück ist der Erwerbsgrund anzugeben.
 3
@@ -384,7 +386,7 @@ Unterliegen Vermögenswerte einer Nutzniessung, ist der Kapitalwert der
 Nutzniessung zu errechnen. Dabei ist der vom Obergericht festgesetzte
 Zinsfuss anzuwenden.
 6
-Die Passiven sind gegliedert nach Grundpfandschulden, laufenden Schulden (inkl. Forderungen nach Art. 334 ZGB1)), Todesfallkosten, Bürgschaftsschulden und Garantieverpflichtungen aufzunehmen.
+Die Passiven sind gegliedert nach Grundpfandschulden, laufenden Schulden (inkl. Forderungen nach Art. 334 ZGB 1)), Todesfallkosten, Bürgschaftsschulden und Garantieverpflichtungen aufzunehmen.
 7
 Die gesamten Aktiven und Passiven sind Wert Todestag aufzurechnen.
 § 36
@@ -558,3 +560,51 @@ Publiziert im Amtsblatt vom 9. August 2013.
 BGS 124.11.
 
 11
+
+123.21
+* Änderungstabelle - Nach Beschluss
+Beschluss
+20.10.2014
+20.10.2014
+
+12
+
+Inkrafttreten
+01.04.2015
+01.04.2015
+
+Element
+§ 9 Abs. 2, a)
+§ 14 Abs. 1
+
+Änderung
+geändert
+geändert
+
+GS Fundstelle
+GS 2014, 45
+GS 2014, 45
+
+123.21
+* Änderungstabelle - Nach Artikel
+Element
+§ 9 Abs. 2, a)
+§ 14 Abs. 1
+
+Beschluss
+20.10.2014
+20.10.2014
+
+Inkrafttreten
+01.04.2015
+01.04.2015
+
+Änderung
+geändert
+geändert
+
+GS Fundstelle
+GS 2014, 45
+GS 2014, 45
+
+13
