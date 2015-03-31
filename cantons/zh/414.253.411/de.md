@@ -1,22 +1,22 @@
 ---
 jurisdiction: "ZH"
 number: "414.253.411"
-title: "Studienordnung für die Bachelorstudiengänge Übersetzen und Kommunikation an der Zürcher Hochschule für Angewandte Wissenschaften"
+title: "Studienordnung für die Bachelorstudiengänge Angewandte Sprachen und Kommunikation an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2014-08-01"
-source: "https://zh.odat.ch/cc/414.253.411-085.html"
+version: "2015-04-01"
+source: "https://zh.odat.ch/cc/414.253.411-088.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23660"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Studienordnung für die Bachelorstudiengänge Übersetzen und Kommunikation an der Zürcher Hochschule für Angewandte Wissenschaften
+Studienordnung für die Bachelorstudiengänge Angewandte Sprachen und Kommunikation an der Zürcher Hochschule für Angewandte Wissenschaften[^1]
 
-(vom 4. Juni 2009)[^1]
+(vom 4. Juni 2009)[^2]
 
 Die Hochschulleitung,
 
-gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^2],
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^3],
 
 beschliesst:
 
@@ -24,27 +24,30 @@ beschliesst:
 
 ###### § 1 Gegenstand
 
-Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^2] die Bachelorstudiengänge des Departements Angewandte Linguistik.
+Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^3] die Bachelorstudiengänge des Departements Angewandte Linguistik.
 
 ###### § 2 Anhang
 
 Einzelheiten zu den Studiengängen, insbesondere zu den angebotenen Studienrichtungen, zu den zu absolvierenden Modulen und zur Gewichtung der Modulnoten, werden in einem Anhang geregelt.
 
-###### § 3 Studiengänge
+###### § 3[^1] Studiengänge
 
-Die ZHAW bietet am Departement Angewandte Linguistik die Bachelorstudiengänge Übersetzen und Kommunikation an.
+Die ZHAW bietet am Departement Angewandte Linguistik die Bachelorstudiengänge Angewandte Sprachen und Kommunikation an.
 
-###### § 4 Studiengang Übersetzen
+###### § 4 Studiengang Angewandte Sprachen
 
-Der Studiengang Übersetzen kann in den folgenden Vertiefungen durchgeführt werden:
+Der Studiengang Angewandte Sprachen kann in den folgenden Vertiefungen durchgeführt werden:[^1]
 
 - a. Mehrsprachige Kommunikation,
 - b. Technikkommunikation,
 - c. Multimodale Kommunikation.
 
-###### § 5 Studiengang Kommunikation
+###### § 5[^1] Studiengang Kommunikation
 
-Der Studiengang Kommunikation wird mit der Vertiefung Journalismus/Organisationskommunikation geführt.
+Der Studiengang Kommunikation kann in den folgenden Vertiefungen durchgeführt werden:
+
+- a. Journalismus,
+- b. Organisationskommunikation.
 
 ###### § 6 Studienform
 
@@ -73,7 +76,7 @@ Der Studiengang Kommunikation wird mit der Vertiefung Journalismus/Organisations
 
 ###### § 9 Aufnahmeprüfung
 
-<sup>1</sup> Nicht prüfungsfrei zum Bachelorstudium zugelassene Studienanwärterinnen und Studienanwärter müssen eine studiengangspezifische Aufnahmeprüfung in Deutsch, Englisch und in einer weiteren Sprache ablegen.[^3]
+<sup>1</sup> Nicht prüfungsfrei zum Bachelorstudium zugelassene Studienanwärterinnen und Studienanwärter müssen eine studiengangspezifische Aufnahmeprüfung in Deutsch, Englisch und in einer weiteren Sprache ablegen.[^4]
 
 <sup>2</sup> Die Einzelheiten werden im Anhang geregelt.
 
@@ -113,7 +116,7 @@ Das Hauptstudium ist bestanden, wenn
 
 <sup>2</sup> Als Expertinnen und Experten werden studiengangunabhängige Fachleute eingesetzt. Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande, steht der Stichentscheid der oder dem prüfenden Dozierenden zu.
 
-###### § 15[^4] Wiederholung
+###### § 15[^5] Wiederholung
 
 Wer ein Modul nicht besteht, muss die Leistungsnachweise des Moduls nach Massgabe des Anhangs wiederholen.
 
@@ -132,12 +135,12 @@ Das Bachelordiplom wird erteilt, wenn
 
 <sup>2</sup> Die Modulnoten werden nach Credits gewichtet.
 
-###### § 18 Titel
+###### § 18[^1] Titel
 
 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
-- a. Bachelor of Arts ZFH in Übersetzen mit Vertiefung in [gewählte Vertiefungsrichtung],
-- b. Bachelor of Arts ZFH in Kommunikation mit Vertiefung in Journalismus/Organisationskommunikation.
+- a. Bachelor of Arts ZFH in Angewandten Sprachen mit Vertiefung in [gewählte Vertiefungsrichtung],
+- b. Bachelor of Arts ZFH in Kommunikation mit Vertiefung in [gewählte Vertiefungsrichtung].
 
 # G. Schlussbestimmung
 
@@ -153,7 +156,7 @@ Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
 Studierende, die ihr Bachelorstudium vor dem Herbstsemester 2009/2010 aufgenommen haben, unterstehen den nachfolgenden Übergangsbestimmungen.
 
-###### § 21[^3] Studierende in der Assessmentstufe
+###### § 21[^4] Studierende in der Assessmentstufe
 
 <sup>1</sup> Vollzeitstudierende, die im Studienjahr 2008/2009 die Assessmentstufe einmal nicht bestanden haben, wiederholen die Assessmentstufe nach der vorliegenden Studienordnung.
 
@@ -165,13 +168,13 @@ Studierende, die ihr Bachelorstudium vor dem Herbstsemester 2009/2010 aufgenomme
 
 <sup>1</sup> Studierende, die im Herbstsemester 2009/2010 das Hauptstudium beginnen oder bereits einen Teil des Hauptstudiums abgelegt haben, setzen das Studium nach der Studien- und Prüfungsordnung der Zürcher Hochschule Winterthur vom 8. Juni 2006 fort.
 
-<sup>2</sup> Vollzeitstudierende, die bis Ende Frühlingssemester 2012, und Teilzeitstudierende, die bis Ende Frühlingssemester 2015 das Studium nicht abgeschlossen haben, werden für das weitere Studium der vorliegenden Studienordnung unterstellt.[^3]
+<sup>2</sup> Vollzeitstudierende, die bis Ende Frühlingssemester 2012, und Teilzeitstudierende, die bis Ende Frühlingssemester 2015 das Studium nicht abgeschlossen haben, werden für das weitere Studium der vorliegenden Studienordnung unterstellt.[^4]
 
 <sup>3</sup> Die Studiengangleitung regelt die Anrechnung bereits erbrachter Leistungen.
 
-# Anhänge[^5] zur Studienordnung für die Bachelorstudiengänge Übersetzen und Kommunikation an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhänge[^6] zur Studienordnung für die Bachelorstudiengänge Angewandte Sprachen und Kommunikation an der Zürcher Hochschule für Angewandte Wissenschaften[^1]
 
-Die Anhänge zur Studienordnung für die Bachelorstudiengänge Übersetzen und Kommunikation an der Zürcher Hochschule für Angewandte Wissenschaften werden weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Sie können bei der
+Die Anhänge zur Studienordnung für die Bachelorstudiengänge Angewandte Sprachen und Kommunikation an der Zürcher Hochschule für Angewandte Wissenschaften[^1] werden weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Sie können bei der
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
@@ -185,8 +188,9 @@ Postfach
 
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-[^1]: OS 64, 413. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
-[^2]: LS 414.252.3.
-[^3]: Fassung gemäss B vom 26. August 2010 (OS 65, 699; ABl 2010, 2118). In Kraft seit 1. Januar 2011.
-[^4]: Fassung gemäss B vom 20. März 2014 (OS 69, 285; ABl 2014-04-25). In Kraft seit 1. August 2014.
-[^5]: Eingefügt durch B vom 20. März 2014 (OS 69, 285; ABl 2014-04-25). In Kraft seit 1. August 2014.
+[^1]: Fassung gemäss B vom 30. Oktober 2014 (OS 70, 13; ABl 2014-12-19). In Kraft seit 1. April 2015.
+[^2]: OS 64, 413. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
+[^3]: LS 414.252.3.
+[^4]: Fassung gemäss B vom 26. August 2010 (OS 65, 699; ABl 2010, 2118). In Kraft seit 1. Januar 2011.
+[^5]: Fassung gemäss B vom 20. März 2014 (OS 69, 285; ABl 2014-04-25). In Kraft seit 1. August 2014.
+[^6]: Eingefügt durch B vom 20. März 2014 (OS 69, 285; ABl 2014-04-25). In Kraft seit 1. August 2014.
