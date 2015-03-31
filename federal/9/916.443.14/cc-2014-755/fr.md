@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/755"
 title: "Ordonnance du 28 novembre 2014 concernant l'importation, le transit et l'exportation d'animaux de compagnie (OITE-AC)"
 short: "OITE-AC"
 lang: "fr"
-version: "2014-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20141229/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-755-20141229-fr-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20150401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-755-20150401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
