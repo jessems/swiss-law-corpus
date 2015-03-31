@@ -1,503 +1,199 @@
 ---
 jurisdiction: "BS"
 number: "153.200"
-title: "Verordnung über die Sicherstellung der Regierungs- und Verwaltungstätigkeit in besonderen und ausserordentlichen Lagen"
+title: "Verordnung über die Kantonale Krisenorganisation"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/9974/de"
+version: "2015-04-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.200/versions/3339/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2755"
-format: "pdf"
+format: "lexwork"
 ---
 
-Besondere und ausserordentliche Lagen: Verordnung
-
 153.200
 
-Verordnung über die Sicherstellung der Regierungs- und
-Verwaltungstätigkeit in besonderen und ausserordentlichen
-Lagen 1)
-Vom 27. Juni 2006 (Stand 1. Januar 2009)
+Verordnung über die Kantonale Krisenorganisation
+
+(KKO VO)
+
+Vom 24. März 2015 (Stand 1. April 2015)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf §§ 3 und 34 des Gesetzes betreffend die Organisation
-des Regierungsrates und der Verwaltung des Kantons Basel-Stadt
-(Organisationsgesetz) vom 22. April 1976 2), § 12 des Personalgesetzes
-vom 17. November 1999 3) und § 3 des Gesetzes betreffend die
-Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG) vom
-13. November 1996 4),
+
+gestützt auf Art. 6 Abs. 1 und 2 und Art. 9 Abs. 1 des Bundesgesetzes über den Bevölkerungs- und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG) vom 4. Oktober 2002[^1], den § 24 Abs. 2 der Verfassung des Kantons Basel-Stadt[^2] und § 3 des Gesetzes betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG) vom 13. November 1996[^3],
+
 beschliesst:
 
-§ 1.
-
-Zweck
-
-Diese Verordnung regelt die Regierungs- und Verwaltungstätigkeit
-und die Führung in besonderen und ausserordentlichen Lagen, die für
-deren Sicherstellung notwendigen Vorbereitungen sowie deren Rückführung in die normale Lage.
-1
-
-§ 2.
-
-Kantonale Krisenorganisation Basel-Stadt
-
-Die Kantonale Krisenorganisation Basel-Stadt ist das Stabs- und
-Führungsorgan des Regierungsrates für besondere und ausserordentliche Lagen.
-2
-Ist der Regierungsrat nicht mehr in der Lage, die Regierungstätigkeit ordentlich auszuüben, so fasst die Krisenorganisation die zwingend notwendigen Beschlüsse und erteilt die zwingend notwendigen
-Anordnungen.
-1
-
-§ 3.
-
-Organisation der Kantonalen Krisenorganisation BaselStadt
-
-Die Kantonale Krisenorganisation Basel-Stadt untersteht dem Regierungsrat.
-1
-
-Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 7 (wirksam seit 1. 1. 2009,
-publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende Verordnung an die
-damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 3 Abs. 2
-und 3, 9 Abs. 1 lit. b, 10 Abs. 1, 16 und Anhang 1).
-2)
-SG 153.100.
-3)
-SG 162.100.
-4)
-SG 510.100.
-1)
-
-1
-
-153.200
-
-Regierung und Verwaltung
-
-In besonderen und ausserordentlichen Lagen entscheidet anstelle
-des Regierungsrates die Vorsteherin oder der Vorsteher des Justizund Sicherheitsdepartementes über dringliche und unaufschiebbare
-Massnahmen.
-3
-Die Krisenorganisation Basel-Stadt wird von der Gesamtverantwortlichen oder vom Gesamtverantwortlichen geleitet und besteht aus
-a)
-dem Kantonalen Krisenstab, 5)
-b)
-einer oder mehreren Schadenplatzorganisationen und
-c)
-einer oder mehreren Sammelplatzorganisationen.
-Die Gesamtverantwortliche oder der Gesamtverantwortliche stellt
-den Kontakt zur Departementsvorsteherin oder zum Departementsvorsteher des Justiz- und Sicherheitsdepartementes sicher und informiert diese oder diesen zeitgerecht über die angeordneten Massnahmen.
-4
-In besonderen und ausserordentlichen Lagen amtet die Gesamtverantwortliche oder der Gesamtverantwortliche als Gesamteinsatzleiterin oder Gesamteinsatzleiter.
-5
-Die im Anhang wiedergegebenen Organigramme der «Kantonalen
-Krisenorganisation Basel-Stadt», «Kantonaler Krisenstab BaselStadt», «Schadenplatzorganisation» und «Sammelplatzorganisation»
-bilden integrierende Bestandteile dieser Verordnung.
-2
-
-§ 4.
-
-Organisation des Kantonalen Krisenstabes
-
-Der Kantonale Krisenstab wird von einer Stabschefin oder einem
-Stabschef geleitet und besteht aus
-a)
-dem Kernstab,
-b)
-den Fachbereichen mit ihren zugehörigen Diensten und
-c)
-der Anlagenbetriebsorganisation.
-2
-Der Krisenstab setzt sich aus folgenden Fachbereichen und Diensten
-zusammen:
-a)
-Fachbereich Rettung:
-1.
-Feuerwehr
-2.
-Rettungssanität
-3.
-Zivilschutz
-4.
-Kulturgüterschutz
-b)
-Fachbereich Gesundheit:
-1.
-Versorgung
-2.
-Betreuung
-3.
-Veterinär
-c)
-Fachbereich Sicherheit:
-1.
-Polizei
-2.
-Ermittlung
-d)
-Fachbereich ABC:
-1.
-Ereignisdienst
-2.
-Expertinnen und Experten
-3.
-Analytik
-1
-
-5)
-
-2
-
-Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und
--buchstaben.
-
-Besondere und ausserordentliche Lagen: Verordnung
-
-153.200
-
-e)
-
-Fachbereich Technik:
-1.
-Werke
-2.
-Bau
-3.
-Schifffahrt
-4.
-Gewässer
-5.
-Abwässer
-f)
-Fachbereich Führungsunterstützung:
-1.
-Übermittlung
-2.
-Lage (Nachrichtendienst)
-3.
-Informatik
-4.
-Koordination externe Hilfe
-5.
-Einsatzzentrale (Polizei)
-6.
-Recht
-g)
-Logistik
-1.
-Transport
-2.
-Material
-3.
-Verpflegung
-4.
-Finanzen
-5.
-Landesversorgung
-6.
-Anlagenbetrieb
-7.
-Kanzlei
-3
-Der Informations- und Mediendienst ist der Stabschefin oder dem
-Stabschef direkt zugeordnet.
-4
-Für den Betrieb des geschützten Standortes stellt der Zivilschutz der
-Krisenorganisation einen Übermittlungs-, einen Nachrichten- und
-einen Anlagebetriebszug zur Verfügung.
-5
-Falls es sich als notwendig erweist, stellen die kantonale Verwaltung
-und der Zivilschutz weiteres Personal zur Verfügung.
-§ 5.
-
-Organisation der Schadenplätze
-
-Die Schadenplatzorganisation ist für die Rettung und Bergung von
-Menschen sowie für die Schadenbegrenzung an Sachwerten zuständig.
-2
-Sie wird von einer Schadenplatzkommandantin oder einem Schadenplatzkommandanten geleitet.
-3
-Der Schadenplatzorganisation gehören in der Regel folgende Dienste aus den Fachbereichen an:
-a)
-Polizei
-b)
-Feuerwehr
-c)
-Rettungssanität
-d)
-Zivilschutz
-e)
-Ermittlung
-f)
-Logistik
-g)
-Technik
-h)
-Ereignisdienst (ABC)
-i)
-Lage (Nachrichtendienst)
-j)
-Information / Medien
-1
-
-3
-
-153.200
-§ 6.
-
-Regierung und Verwaltung
-
-Organisation der Sammelplätze
-
-Die Sammelplatzorganisation ist für die Betreuung und Registrierung der unverletzten Betroffenen zuständig.
-2
-Sie wird von einer Sammelplatzkommandantin oder einem Sammelplatzkommandanten geleitet.
-3
-Der Sammelplatzorganisation gehören in der Regel folgende Dienste aus den Fachbereichen an:
-a)
-Betreuung
-b)
-Ermittlung
-c)
-Zivilschutz
-d)
-Koordinierte Seelsorge
-1
-
-§ 7.
-
-Aufräumungs- und Wiederaufbauorganisation
-
-Die Aufräumungs- und Wiederaufbau-Organisation ist ein Stabsorgan des Regierungsrates für die Rückführung besonderer und ausserordentlicher Lagen in die normale Lage. Sie beantragt dem Regierungsrat die notwendigen Vorbereitungsmassnahmen.
-2
-Die Aufräumungs- und Wiederaufbau-Organisation und die Krisenorganisation arbeiten miteinander zusammen und stimmen ihre Tätigkeiten aufeinander ab.
-1
-
-§ 8.
-
-Aufgaben der Kantonalen Krisenorganisation BaselStadt
-
-Die Krisenorganisation Basel-Stadt hat unter der Führung der Gesamtverantwortlichen oder des Gesamtverantwortlichen folgende
-Aufgaben:
-a)
-Beratung des Regierungsrates in der Vorsorge und Bewältigung von besonderen und ausserordentlichen Lagen und
-trifft die dazu nötigen Vorbereitungen.
-b)
-Bereitet lage- und zeitgerecht Entwürfe zu Beschlüssen dem
-Regierungsrat vor und sorgt, wenn der Regierungsrat sie genehmigt hat, dafür, dass sie umgesetzt werden.
-c)
-Trifft die Vorbereitungen für die Bewältigung von besonderen und ausserordentlichen Lagen, bei welchen mit hoher
-sachlicher und zeitlicher Dringlichkeit ein koordinierter Einsatz aller notwendigen und verfügbaren Mittel erforderlich
-ist.
-d)
-Trifft im Einsatzfall im Rahmen der §§ 2 und 3 die erforderlichen Führungsmassnahmen zur Vermeidung und Begrenzung
-von Schäden sowie zur Schadensbehebung
-e)
-Koordiniert im Einsatzfall die nachbarliche Hilfeleistung sowie die Zusammenarbeit interkantonal, international, mit
-den Bundesbehörden und der Armee
-f)
-Leistet die notwendige Unterstützung für die «Aufräum- und
-Wiederaufbau-Phase» in der besonderen und ausserordentlichen Lage und arbeitet mit der Aufräumungs- und Wiederaufbau-Organisation zusammen
-1
-
-4
-
-Besondere und ausserordentliche Lagen: Verordnung
-
-§ 9.
-
-153.200
-
-Aufgebot der Kantonalen Krisenorganisation Basel-Stadt
-
-Befugt, die Kantonale Krisenorganisation Basel-Stadt aufzubieten,
-sind
-a)
-der Regierungsrat,
-b)
-die Vorsteherin oder der Vorsteher des Justiz- und Sicherheitsdepartementes,
-c)
-die Gesamtverantwortliche oder der Gesamtverantwortliche
-der Krisenorganisation Basel-Stadt,
-d)
-die Stellvertreterin oder der Stellvertreter der Gesamtverantwortlichen oder des Gesamtverantwortlichen
-e)
-die Stabschefin oder der Stabschef des Krisenstabes,
-f)
-die Stellvertreterin oder der Stellvertreter der Stabschefin
-oder des Stabschefs.
-2
-Wenn Ereignisse eintreten oder drohen, welche unverzügliche Entscheidungen und eine interdepartementale Koordination der Massnahmen erfordern, sind auch alle Polizei- und Berufsfeuerwehroffizierinnen und -offiziere zum Aufgebot befugt.
-3
-Das unverzügliche Aufgebot der Kantonalen Krisenorganisation
-wird durch «Katastrophenalarm» ausgelöst.
-1
-
-§ 10.
-
-Pflichtenhefte
-
-Der Regierungsrat erlässt auf Antrag des Justiz- und Sicherheitsdepartementes das Pflichtenheft
-a)
-der Gesamtverantwortlichen oder des Gesamtverantwortlichen der Krisenorganisation Basel-Stadt,
-b)
-der Stabschefin oder des Stabschefs der Krisenorganisation
-und
-c)
-der Leiterinnen oder Leiter der Fachbereiche.
-2
-Die Stabschefin oder der Stabschef der Krisenorganisation erlässt
-die weiteren Pflichtenhefte und legt sie der Gesamtverantwortlichen
-oder dem Gesamtverantwortlichen zur Genehmigung vor.
-1
-
-§ 11.
-
-Verpflichtung zur Mitarbeit in der Krisenorganisation
-Basel-Stadt
-
-Die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt sind
-verpflichtet, eine Funktion in der Krisenorganisation Basel-Stadt zu
-übernehmen.
-2
-Die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt sind
-im Rahmen ihrer in der Krisenorganisation Basel-Stadt übernommenen Funktionen für Vorbereitung, Ausbildung, Übungen, Einsatz und
-Auswertung frei zu stellen.
-3
-Die Gesamtverantwortliche oder der Gesamtverantwortliche, die
-Stabschefin oder der Stabschef der Krisenorganisation und die Leiterinnen und Leiter der Fachbereiche und Dienste sind berechtigt, Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt zu verpflichten, auch unter erschwerten Bedingungen andere oder zusätzliche
-Aufgaben zu übernehmen.
-1
-
-5
-
-153.200
-§ 12.
-
-Regierung und Verwaltung
-
-Nicht zum Personal des Kantons Basel-Stadt gehörende
-Mitglieder der Kantonalen Krisenorganisation BaselStadt
-
-Mitglieder der Kantonalen Krisenorganisation Basel-Stadt, die nicht
-Mitarbeiterinnen oder Mitarbeiter des Kantons Basel-Stadt sind, werden für ihre Tätigkeit entschädigt.
-2
-In besonderen und ausserordentlichen Lagen haben sie die gleichen
-Rechte und Pflichten wie zum Personal des Kantons Basel-Stadt gehörende Mitglieder der Krisenorganisation Basel-Stadt.
-1
-
-§ 13.
-
-Ernennungen
-
-Der Regierungsrat ernennt
-a)
-die Gesamtverantwortliche oder den Gesamtverantwortlichen und die Stellvertreterin oder den Stellvertreter der Krisenorganisation Basel-Stadt,
-b)
-die Stabschefin oder den Stabschef der Krisenorganisation
-und die Stellvertreterin oder den Stellvertreter der Krisenorganisation und
-c)
-auf Vorschlag der Gesamtverantwortlichen oder des Gesamtverantwortlichen die Leiterinnen und Leiter der Fachbereiche.
-2
-Die Gesamtverantwortliche oder der Gesamtverantwortliche ernennt im Einvernehmen mit der Vorsteherin oder dem Vorsteher des
-zuständigen Departementes die übrigen Mitglieder der Krisenorganisation Basel-Stadt.
-3
-Die Gesamtverantwortliche oder der Gesamtverantwortliche ernennt die Kommandantinnen und Kommandanten der Schadenplatzund Sammelplatzorganisation.
-4
-Die Mitglieder der Krisenorganisation Basel-Stadt werden auf die
-Dauer von zwei Jahren ernannt.
-5
-Der Regierungsrat nimmt die Ernennungen vor, wenn er den Tätigkeitsbericht der Krisenorganisation Basel-Stadt behandelt.
-1
-
-§ 14.
-
-Ausbildung
-
-Die Gesamtverantwortliche oder der Gesamtverantwortliche sorgt
-dafür, dass die Mitglieder der Krisenorganisation Basel-Stadt für ihren Einsatz in besonderen und ausserordentlichen Lagen ausgebildet
-und vorbereitet sind.
-2
-Der Zivilschutz bildet in Zusammenarbeit mit den Leiterinnen und
-Leitern der Fachbereiche und der Dienste die Angehörigen des Nachrichten-, des Übermittlungs-, des Anlagenbetriebszuges und weiteres
-Personal aus.
-3
-Die Gesamtverantwortliche oder der Gesamtverantwortliche und
-die Stabschefin oder der Stabschef der Krisenorganisation können zu
-Ausbildungen, Übungen, Sitzungen und weiteren vorbereitenden Tätigkeiten aufbieten.
-1
-
-6
-
-Besondere und ausserordentliche Lagen: Verordnung
-
-§ 15.
-
-153.200
-
-Koordination der Katastrophenvorsorge
-
-Eine Dienststelle der Kantonspolizei ist dafür besorgt, dass die
-Kantonale Krisenorganisation jederzeit aufgeboten werden kann und
-einsatzbereit ist. Sie trifft die dafür erforderlichen allgemeinen und
-grundsätzlichen Vorbereitungen. Sie ist der Stabschefin oder dem
-Stabschef der Kantonalen Krisenorganisation unterstellt.
-1
-
-§ 16.
-
-Kostenübernahme
-
-Die Kosten für die Tätigkeit der Krisenorganisation Basel-Stadt sind
-in das Budget und in die Rechnung des Justiz- und Sicherheitsdepartementes aufzunehmen.
-1
-
-§ 17.
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung betreffend Regierungs- und Verwaltungstätigkeit in
-ausserordentlichen Lagen vom 29. März 1989 wird aufgehoben.
-1
-
-§ 18.
-
-Publikation und Wirksamkeit
-
-Diese Verordnung ist zu publizieren; sie wird am 1. Mai 2006 wirksam. 6)
-1
-
-6)
-
-Publiziert am 1. 7. 2006.
-
-7
-
-Besondere und ausserordentliche Lagen: Verordnung
-
-1
-
-Anhang
-
-153.200
-
-Regierung und Verwaltung
-
-2
-
-Anhang
-
-153.200
-
-Besondere und ausserordentliche Lagen: Verordnung
-
-3
-
-Anhang
-
-153.200
-
-Regierung und Verwaltung
-
-4
-
-Anhang
-
-153.200
+# 1. Allgemeine Bestimmungen
+
+###### § 1 Zweck und Geltungsbereich
+
+<sup>1</sup> Mit dieser Verordnung sollen die Rahmenbedingungen vorgegeben werden, um die Bevölkerung und ihre Lebensgrundlagen, Tiere und Sachwerte bei Katastrophen und Notlagen zu schützen und zur Begrenzung und Bewältigung von Schadenereignissen beizutragen.
+
+<sup>2</sup> Die Kantonale Krisenorganisation (KKO) ist das Stabs- und Führungsorgan des Kantons für besondere und ausserordentliche Lagen. Sie untersteht dem Regierungsrat.
+
+<sup>3</sup> Ist der Regierungsrat nicht mehr in der Lage, die Regierungstätigkeit ordentlich auszuüben, so fasst die KKO die unaufschiebbaren Beschlüsse und erteilt die unaufschiebbaren Anordnungen.
+
+<sup>4</sup> Die Verordnung gilt bei einem Aufgebot der KKO oder Teilen davon.
+
+# 2. Organisatorische Bestimmungen
+
+###### § 2 Organisation der KKO
+
+<sup>1</sup> Die KKO ist eine Milizorganisation. Ihre Angehörigen, ausser die Mitarbeiterinnen und Mitarbeiter der Geschäftsstelle KKO, üben ihre Funktion nebenamtlich aus.
+
+<sup>2</sup> Die KKO ist organisatorisch dem Justiz- und Sicherheitsdepartement des Kantons Basel-Stadt angegliedert.
+
+<sup>3</sup> Die KKO wird in der normalen Lage von der oder dem Gesamtverantwortlichen geführt und besteht aus:
+
+- a) dem Kantonalen Krisenstab und
+- b) einer Geschäftsstelle KKO.
+
+<sup>4</sup> Die KKO wird in besonderen und ausserordentlichen Lagen von einer Gesamteinsatzleiterin oder einem Gesamteinsatzleiter geführt und kann zusätzlich zu den in Abs. 3 genannten Gremien bestehen aus:
+
+- a) einer oder mehreren Schadenplatzorganisationen und
+- b) einer oder mehreren Sammelplatzorganisationen.
+
+<sup>5</sup> Die oder der Gesamtverantwortliche legt die Organisation der KKO fest.
+
+###### § 3 Ernennungen und Wahlen
+
+<sup>1</sup> Der Regierungsrat ernennt die Gesamtverantwortliche oder den Gesamtverantwortlichen der KKO, deren oder dessen Stellvertreterin oder Stellvertreter und die Stabschefin oder der Stabschef des Kantonalen Krisenstabs sowie deren oder dessen Stellvertreterin oder Stellvertreter für jeweils vier Jahre.
+
+<sup>2</sup> Der Regierungsrat wählt die Fachbereichsleiterinnen und Fachbereichsleiter innerhalb des Kantonalen Krisenstabs für jeweils vier Jahre.
+
+<sup>3</sup> Die oder der Gesamtverantwortliche ernennt die bei besonderen und ausserordentlichen Lagen zum Einsatz kommenden Gesamteinsatzleiterinnen und Gesamteinsatzleiter sowie die weiteren Angehörigen der KKO für jeweils vier Jahre.
+
+<sup>4</sup> In der KKO sollen alle Departemente entsprechend ihren fachlichen Zuständigkeiten vertreten sein.
+
+<sup>5</sup> Die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt sind verpflichtet, auf Antrag eine Funktion in der KKO zu übernehmen.
+
+###### § 4 Kantonaler Krisenstab
+
+<sup>1</sup> Der Kantonale Krisenstab wird von der Stabschefin oder dem Stabschef geleitet. Diese oder dieser untersteht der oder dem Gesamtverantwortlichen bzw. der Gesamteinsatzleiterin oder dem Gesamteinsatzleiter.
+
+<sup>2</sup> Der Stab des Kantonalen Krisenstabs besteht aus der Geschäftsstelle KKO und den Adjutantinnen und Adjutanten. Diese sind der Geschäftsstelle KKO unterstellt.
+
+<sup>3</sup> Der Zivilschutz stellt dem Kantonalen Krisenstab Personal zur Führungsunterstützung sowie für den Betrieb des geschützten Standorts zur Verfügung.
+
+###### § 5 Schadenplatz
+
+<sup>1</sup> Der Schadenplatz wird von einer Schadenplatzkommandantin oder einem Schadenplatzkommandanten geleitet. Diese oder dieser untersteht der Gesamteinsatzleiterin oder dem Gesamteinsatzleiter.
+
+<sup>2</sup> Im Einsatz notwendige unaufschiebbare Entscheide liegen in der Verantwortung der Schadenplatzkommandantin oder des Schadenplatzkommandanten. Sie oder er informiert die Gesamteinsatzleiterin oder den Gesamteinsatzleiter über diese Entscheide.
+
+###### § 6 Sammelplatz
+
+<sup>1</sup> Der Sammelplatz wird von einer Sammelplatzkommandantin oder einem Sammelplatzkommandanten geleitet. Diese oder dieser untersteht der Gesamteinsatzleiterin oder dem Gesamteinsatzleiter.
+
+<sup>2</sup> Im Einsatz notwendige unaufschiebbare Entscheide liegen in der Verantwortung der Sammelplatzkommandantin oder des Sammelplatzkommandanten. Sie oder er informiert die Gesamteinsatzleiterin oder den Gesamteinsatzleiter über diese Entscheide.
+
+###### § 7 Geschäftsstelle KKO
+
+<sup>1</sup> Die Geschäftsstelle KKO wird von einer Leiterin oder einem Leiter geführt. Sie befasst sich vollamtlich mit der KKO und Themen des Bevölkerungsschutzes. Die Geschäftsstelle KKO ist der Stabschefin oder dem Stabschef des Kantonalen Krisenstabes unterstellt.
+
+# 3. Aufgaben
+
+###### § 8 Aufgaben der KKO
+
+<sup>1</sup> Die KKO hat in normalen Lagen folgende Aufgaben:
+
+- a) Sie berät den Regierungsrat in der Vorsorge und Bewältigung von besonderen und ausserordentlichen Lagen und trifft die dazu nötigen Vorbereitungen.
+- b) Sie bereitet lage- und zeitgerecht Beschluss-Entwürfe zuhanden des Regierungsrates vor und sorgt für deren Umsetzung.
+- c) Sie trifft die Vorbereitungen für die Bewältigung von besonderen und ausserordentlichen Lagen, bei denen mit hoher sachlicher und zeitlicher Dringlichkeit ein koordinierter Einsatz aller notwendigen und verfügbaren Mittel erforderlich ist.
+
+<sup>2</sup> Die KKO hat in besonderen und ausserordentlichen Lagen folgende Aufgaben:
+
+- a) Sie trifft im Einsatzfall die erforderlichen Führungsmassnahmen zur Vermeidung und Begrenzung von Schäden sowie zur Schadensbehebung.
+- b) Sie koordiniert im Einsatzfall die nachbarliche Hilfeleistung sowie die Zusammenarbeit interkantonal, international, mit den Bundesbehörden und der Armee.
+- c) Sie leistet die notwendige Unterstützung für die Aufräumungs- und Wiederaufbauorganisation in besonderen und ausserordentlichen Lagen und arbeitet mit ihr zusammen.
+
+<sup>3</sup> Die KKO erstattet dem Regierungsrat alle vier Jahre einen Bericht zu ihren Tätigkeiten.
+
+###### § 9 Aufgaben des Kantonalen Krisenstabs
+
+<sup>1</sup> Der Kantonale Krisenstab schafft die Rahmenbedingungen für einen erfolgreichen Einsatz.
+
+###### § 10 Aufgaben der Schadenplatzorganisation
+
+<sup>1</sup> Die Schadenplatzorganisation ist für die Rettung von Menschen und Tieren, für die Schadensbegrenzung an der Umwelt und an Sachwerten sowie für die Bergung von Menschen und Tieren zuständig.
+
+###### § 11 Aufgaben der Sammelplatzorganisation
+
+<sup>1</sup> Die Sammelplatzorganisation ist für die Registrierung, Betreuung und Befragung unverletzter Betroffener zuständig.
+
+###### § 12 Aufgaben der Geschäftsstelle KKO
+
+<sup>1</sup> Die Geschäftsstelle KKO ist für die fachliche und administrative Betreuung der Milizorganisation KKO zuständig. Sie erarbeitet Gefährdungsanalysen und Risikobeurteilungen und ist für folgende Belange verantwortlich:
+
+- a) Prävention: Recht, Raumplanung, organisatorische Massnahmen,
+- b) Vorsorge: Führung, Einsatz- und Notfallplanungen, Ausbildungen und Übungen,
+- c) Vorbereitung: Verhaltensempfehlungen.
+
+<sup>2</sup> Des Weiteren übernimmt sie folgende Aufgaben:
+
+- a) Sie koordiniert die Katastrophenvorsorge im Kanton.
+- b) Sie definiert Leistungsaufträge mit Dritten.
+
+<sup>3</sup> Die Geschäftsstelle KKO sorgt dafür, dass die Angehörigen der KKO für Ihren Einsatz in besonderen und ausserordentlichen Lagen ausgebildet und vorbereitet sind.
+
+# 4. Aufgebot
+
+###### § 13 Aufgebot der KKO und Sirenenalarm
+
+<sup>1</sup> Befugt, die KKO oder Teile davon in besonderen und ausserordentlichen Lagen aufzubieten, sind:
+
+- a) der Regierungsrat,
+- b) die Vorsteherin oder der Vorsteher des Justiz- und Sicherheitsdepartements,
+- c) die oder der Gesamtverantwortliche der KKO sowie die Stellvertreterin oder der Stellvertreter der oder des Gesamtverantwortlichen,
+- d) die Stabschefin oder der Stabschef des Kantonalen Krisenstabes sowie die Stellvertreterin oder der Stellvertreter der Stabschefin oder des Stabschefs.
+
+<sup>2</sup> Wenn Ereignisse eintreten oder drohen, die unaufschiebbare Entscheide und eine interdepartementale Koordination der Massnahmen erfordern, sind auch alle Offizierinnen und Offiziere der Polizei und Rettung, sowie die diensthabende Einsatzleiterin oder der diensthabende Einsatzleiter der Einsatzzentralen der Polizei, Feuerwehr und Sanität zum Aufgebot befugt.
+
+<sup>3</sup> Im Ereignisfall können die Gesamteinsatzleiterin oder Gesamteinsatzleiter, die Stabschefin oder der Stabschef situativ entscheiden, welche Mittel (personell, materiell) aus dem Kantonalen Krisenstab gebraucht werden und diese über die übliche Alarmierung aufbieten lassen.
+
+<sup>4</sup> Im Ereignisfall können die Offizierinnen und die Offiziere der Polizei oder der Rettung situativ beschliessen, die Schadenplatzorganisation aufzubieten. Die eingesetzte Schadenplatzkommandantin oder der eingesetzte Schadenplatzkommandant entscheidet situativ, ob der Sammelplatz notwendig ist.
+
+<sup>5</sup> Die oder der Gesamtverantwortliche der KKO und die Stabschefin oder der Stabschef des Kantonalen Krisenstabs sowie die Geschäftsstelle KKO können die Angehörigen der KKO zu Ausbildungen, Übungen, Sitzungen und weiteren vorbereitenden Tätigkeiten aufbieten.
+
+<sup>6</sup> Die unter Abs. 1 und 2 aufgezählten Personen sind zudem befugt den Sirenenalarm auszulösen. Die Auslösung des Sirenenalarms gilt als Aufgebot für die KKO.
+
+## 5. Rechte und Pflichten der Angehörigen der KKO
+
+###### § 14 Entschädigung
+
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt sind im Rahmen ihrer in der KKO übernommenen Funktionen für Vorbereitung, Ausbildung, Übungen, Einsatz und Auswertung frei zu stellen.
+
+<sup>2</sup> Die Entschädigung richtet sich nach der kantonalen Zulagenverordnung.[^4]
+
+###### § 15 Nicht zum Personal des Kantons Basel-Stadt gehörende Angehörige der KKO
+
+<sup>1</sup> Angehörige der KKO, die nicht Mitarbeiterinnen oder Mitarbeiter des Kantons Basel-Stadt sind, werden für ihre Tätigkeit entschädigt.
+
+<sup>2</sup> In besonderen und ausserordentlichen Lagen haben sie die gleichen Rechte und Pflichten wie zum Personal des Kantons Basel-Stadt gehörende Angehörige der KKO.
+
+# 6. Schlussbestimmungen
+
+###### § 16 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung über die Sicherstellung der Regierungs- und Verwaltungstätigkeit in besonderen und ausserordentlichen Lagen vom 27. Juni 2006 wird aufgehoben.
+
+Diese Verordnung ist zu publizieren; sie wird am 1. April 2015 wirksam.
+
+KB 28.03.2015
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 24.03.2015 | 01.04.2015 | Erlass | Erstfassung | KB 28.03.2015 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.03.2015 | 01.04.2015 | Erstfassung | KB 28.03.2015 |
+
+[^1]: SR 520.1.
+[^2]: SG 111.100.
+[^3]: SG 510.100.
+[^4]: SG 164.410.
