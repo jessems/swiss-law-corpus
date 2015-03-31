@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "641.1"
 title: "Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/641.1/versions/1133/show_as_json"
+version: "2015-04-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/641.1/versions/1413/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20564"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen
 
 (Verwaltungsgebührentarif)
 
-Vom 11. März 1974 (Stand 1. Januar 2013)
+Vom 11. März 1974 (Stand 1. April 2015)
 
 Der Kantonsrat des Kantons Zug,
 
 gestützt auf § 41 Bst. e der Kantonsverfassung[^1] und in Ausführung der §§ 19 und 79 des Einführungsgesetzes zum ZGB vom 17. August 1911[^2],
 
-beschliesst: die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltungs- und Zivilsachen:[^3]
+beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltungs- und Zivilsachen:[^3]
 
 ###### § 1 A. Entscheide des Regierungsrates
 
@@ -69,12 +69,12 @@ beschliesst: die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwalt
 - 24. Bewilligung zur Weiterveräusserung einer Liegenschaft vor Ablauf der Sperrfrist: 105 bis 1150
 - 25. \* …
 - 26. \* …
-- 27. Beglaubigung der Unterschrift von Privaten: 20
-- 28. Beglaubigung der Unterschrift von Beamten und Urkundspersonen: 9
-- 28.<sup>bis</sup> Apostille: 20
-- 29. Erstellung von Protokollauszügen und Abschriften einschliesslich Beglaubigung je Normalformatseite: 30 bis 65
+- 27. \* Beglaubigung der Unterschrift von Privaten: 15
+- 28. \* Beglaubigung der Unterschrift von Mitarbeiterinnen und Mitarbeitern sowie Urkundspersonen: 15
+- 28.<sup>bis</sup> \* Apostille: 30
+- 29. \* Erstellung von Protokollauszügen und Abschriften einschliesslich Beglaubigung: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
 - 30. Erstellen von Photokopien je Normalformatseite: 2
-- 31. Beglaubigung von vorgelegten Protokollauszügen, Abschriften und Photokopien je Normalformatseite: 20
+- 31. \* Beglaubigung von vorgelegten Protokollauszügen, Abschriften und Photokopien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
 - 32. Zeugnisse und Bescheinigungen aller Art: 20 bis 45
 - 33. Beglaubigung der Unterschriften eines Heimatscheines: 6
 - 34. Kraftloserklärung eines Heimatscheines: 45
@@ -136,14 +136,16 @@ beschliesst: die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwalt
 <sup>1</sup>
 
 - 68. \* Beglaubigung einer Unterschrift: 15
-- 69. Erstellung von Protokollauszügen und Abschriften einschliesslich Beglaubigung, je Normalformatseite: 20 bis 45
+- 68.<sup>bis</sup> \* Beglaubigung einer Firma bei Einzelunterschrift: 25 bis 50, bei Kollektivunterschrift: 30 bis 50
+- 69. \* Beglaubigung eines Protokollauszuges, einer Abschrift oder von Kopien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
 - 70. Erstellung von Photokopien je Normalformatseite: 2
-- 71. Beglaubigung von vorgelegten Protokollauszügen, Abschriften und Photokopien, je Normalformatseite: 9
+- 71. \* Beglaubigung von vorgelegten Protokollauszügen, Abschriften und Photokopien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
 - 72. Lebensschein: 9
 - 73. \* Niederlassungs-, Aufenthaltbestätigung, Handlungsfähigkeitszeugnis: 15
 - 74. Zeugnisse und Bescheinigungen aller Art: 25 bis 230
 - 75. Amtliche Bekanntmachungen: 15 bis 50
-- 76. Aufnahme eines Wechselprotestes: 1 % des Betrages, mindestens Franken 18, höchstens 105 (nebst Zuschlag für den Zeitaufwand über 1/2 Stunde, pro 1/2 Stunde: 25)
+- 76. \* Aufnahme eines Wechselprotestes: 50 bis 500
+- 76.<sup>bis</sup> \* Wissenserklärungen (z.B. Eidesstattliche Erklärungen): 100 bis 4000
 - 77. Auskünfte an Drittpersonen: 6 bis 25
 - 78. Nachsenden der Ausweisschriften: 15
 - 79. Heimatschein: 25
@@ -157,15 +159,28 @@ beschliesst: die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwalt
 
 <sup>1</sup>
 
-- 85. Stiftungen (Art. 81 ZGB): 105 bis 1 150
-- 86. Abschluss, Abänderung und Aufhebung des Ehevertrages: 105 bis 1 150
-- 87. Begründung der Gemeinderschaft (Art. 337 ZGB): 105 bis 1 150
-- 88. Letztwillige Verfügung (Art. 498 ZGB), Erb- und Verpfründungsvertrag: 105 bis 1 150
-- 89. Verträge betreffend Handänderung, Abtretung, Dienstbarkeiten, Kaufrecht, Vor- und Rückkaufsrecht: 105 bis 2 200
-- 89.<sup>bis</sup> \* Errichtung und Änderung von Pfanderrichtungsverträgen: 100 bis 500
-- 90. Beschlüsse von Aktiengesellschaften, Kommanditaktiengesellschaften und Gesellschaften mit beschränkter Haftung 220 bis 10 700
-- 91. Bürgschaftserklärungen: 1 Promille des Betrages, im Rahmen von 105 bis 2 200
+- 85. \* Errichtung und Änderung einer Stiftung: 500 bis 4000
+- 86. \* Abschluss, Abänderung und Aufhebung eines Ehevertrages: 300 bis 4000
+- 86.<sup>bis</sup> \* Abschluss, Abänderung und Aufhebung eines Vermögensvertrages: 300 bis 4000
+- 86.<sup>ter</sup> \* Inventar mit Urkunde über Vermögenswerte der Ehegattin und des Ehegatten / eingetragenen Partnerin und Partner 300 bis 1000
+- 86.<sup>quater</sup> \* Errichtung und Änderung eines Vorsorgeauftrages: 300 bis 2000
+- 87. \* Begründung der Gemeinderschaft: 300 bis 4000
+- 88. \* Öffentliche letztwillige Verfügung, Erb- und Verpfründungsvertrag: 300 bis 4000
+- 89. \* Vertrag auf Eigentumsübertragung, Vorvertrag, Begründung und Übertragung eines Kaufs-, Rückkaufs- und Vorkaufsrechts, Vermögensübertragung nach Fusionsgesetz: 300 bis 4000
+- 89.<sup>bis</sup> \* Errichtung und Änderung eines Grundpfandrechts: 200 bis 800
+- 89.<sup>ter</sup> \* Vertrag auf Errichtung von Dienstbarkeiten und Grundlasten: 300 bis 4000
+- 89.<sup>quater</sup> \* Begründung von Stockwerkeigentum: 800 bis 10'000
+- 89. <sup>quinquies</sup> \* Ausschluss des Aufhebungsanspruchs bei Miteigentum, Aufhebung und Abänderung des gesetzlichen Vorkaufsrechts: 300 bis 800
+- 90. \* Gründungen, Beschlüsse und Feststellungen im Gesellschaftsrecht sowie nach Fusionsgesetz: 400 bis 15000
+- 91. \* Bürgschaftserklärung oder Vollmacht zur Abgabe einer Bürgschaftserklärung: 100 bis 500
 - 92. Wenn die Verhandlungen, Rechtsberatungen und die Ausfertigung der Urkunde mehr als eine Stunde beanspruchen, so kann ein Zuschlag von 10 bis 50 Prozent erhoben werden.
+- 93. \* Feststellungsurkunden betreffend Trust: 300 bis 4000
+- 94. \* Beurkundung auf Grund einer vertraglichen Abmachung: 300 bis 4000
+- 95. \* Ersatz der Unterschrift: 100 bis 300
+- 96. \* Übrige Urkunden über Tatbestände und -hergänge sowie rechtliche Verhältnisse (z.B. Entkräftung Schuldschein, Verlosung, Aktenvernichtung): 100 bis 4000
+- 97. \* Ausarbeitung eines nicht beurkundungsbedürftigen Rechtsgrundausweises (z.B. Erbteilung, Entwurf für eigenhändige letztwillige Verfügung), inkl. Beratung: 200 bis 2000
+- 98. \* Bei Nichtzustandekommen eines Rechtsgeschäfts: die Hälfte der im Falle des Zustandekommens geschuldeten Gebühr.
+- 99. \* Alle übrigen Beurkundungen werden nach Aufwand verrechnet.
 
 ###### § 10 \* …
 
@@ -263,6 +278,37 @@ GS 20, 403
 | 30.09.2010 | 01.01.2011 | § 4 Abs. 1, 38.<sup>quinquies</sup> | eingefügt | GS 30, 755 |
 | 26.01.2012 | 01.01.2013 | § 10 | aufgehoben | GS 31, 441 |
 | 26.01.2012 | 01.01.2013 | § 13 Abs. 1, 114. | geändert | GS 31, 441 |
+| 11.12.2014 | 01.04.2015 | § 4 Abs. 1, 27. | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 4 Abs. 1, 28. | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 4 Abs. 1, 28.<sup>bis</sup> | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 4 Abs. 1, 29. | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 4 Abs. 1, 31. | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 8 Abs. 1, 68.<sup>bis</sup> | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 8 Abs. 1, 69. | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 8 Abs. 1, 71. | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 8 Abs. 1, 76. | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 8 Abs. 1, 76.<sup>bis</sup> | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 85. | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 86. | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 86.<sup>bis</sup> | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 86.<sup>ter</sup> | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 86.<sup>quater</sup> | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 87. | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 88. | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 89. | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 89.<sup>bis</sup> | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 89.<sup>ter</sup> | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 89.<sup>quater</sup> | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 89. <sup>quinquies</sup> | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 90. | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 91. | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 93. | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 94. | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 95. | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 96. | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 97. | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 98. | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 99. | eingefügt | GS 2015/006 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -278,6 +324,11 @@ GS 20, 403
 | § 4 Abs. 1, 23. | 29.06.2000 | 01.01.2001 | aufgehoben | GS 26, 709 |
 | § 4 Abs. 1, 25. | 29.06.2000 | 01.01.2001 | aufgehoben | GS 26, 709 |
 | § 4 Abs. 1, 26. | 29.06.2000 | 01.01.2001 | aufgehoben | GS 26, 709 |
+| § 4 Abs. 1, 27. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 4 Abs. 1, 28. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 4 Abs. 1, 28.<sup>bis</sup> | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 4 Abs. 1, 29. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 4 Abs. 1, 31. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 4 Abs. 1, 38. | 25.01.1996 | 01.07.1996 | geändert | GS 25, 229 |
 | § 4 Abs. 1, 38.<sup>bis</sup> | 26.11.2006 | 01.01.2008 | eingefügt | GS 29, 22 |
 | § 4 Abs. 1, 38.<sup>ter</sup> | 26.11.2006 | 01.01.2008 | eingefügt | GS 29, 22 |
@@ -292,8 +343,34 @@ GS 20, 403
 | § 6 Abs. 1, 62. | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
 | § 6 Abs. 1, 63. | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
 | § 8 Abs. 1, 68. | 27.09.2007 | 22.12.2007 | geändert | GS 29, 577 |
+| § 8 Abs. 1, 68.<sup>bis</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 8 Abs. 1, 69. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 8 Abs. 1, 71. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 8 Abs. 1, 73. | 30.08.2001 | 17.11.2001 | geändert | GS 27, 203 |
+| § 8 Abs. 1, 76. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 8 Abs. 1, 76.<sup>bis</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 9 Abs. 1, 85. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 9 Abs. 1, 86. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 9 Abs. 1, 86.<sup>bis</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 9 Abs. 1, 86.<sup>ter</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 9 Abs. 1, 86.<sup>quater</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 9 Abs. 1, 87. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 9 Abs. 1, 88. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 9 Abs. 1, 89. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 9 Abs. 1, 89.<sup>bis</sup> | 27.09.2007 | 22.12.2007 | eingefügt | GS 29, 577 |
+| § 9 Abs. 1, 89.<sup>bis</sup> | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 9 Abs. 1, 89.<sup>ter</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 9 Abs. 1, 89.<sup>quater</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 9 Abs. 1, 89. <sup>quinquies</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 9 Abs. 1, 90. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 9 Abs. 1, 91. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 9 Abs. 1, 93. | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 9 Abs. 1, 94. | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 9 Abs. 1, 95. | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 9 Abs. 1, 96. | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 9 Abs. 1, 97. | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 9 Abs. 1, 98. | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 9 Abs. 1, 99. | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
 | § 10 | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
 | § 11 Abs. 1, 101.<sup>bis</sup> | 30.08.2001 | 17.11.2001 | eingefügt | GS 27, 203 |
 | § 11 Abs. 1, 104. | 30.08.2001 | 17.11.2001 | geändert | GS 27, 203 |
