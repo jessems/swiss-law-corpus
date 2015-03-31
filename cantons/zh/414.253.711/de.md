@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.711"
 title: "Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/132830/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/132836/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23663"
 format: "pdf"
 ---
@@ -27,11 +27,9 @@ A. Allgemeine Bestimmungen
 § 1. Diese Studienordnung mit Anhang regelt in Ergänzung zur Gegenstand
 Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an
 der ZHAW vom 29. Januar 2008 (RPO)2 die Bachelorstudiengänge des
-Departements Technik und Informatik (School of Engineering), welche
-in den folgenden Vertiefungen durchgeführt werden können:
-a. Aviatik mit Vertiefung in
-– Operation & Management
-– Technics & Engineering
+Departements Technik und Informatik (School of Engineering), die in
+Vertiefungen durchgeführt werden können:9
+a.9 Aviatik
 b.5 Elektrotechnik
 c. Systemtechnik mit Vertiefung in
 – Mechatronik
@@ -41,11 +39,13 @@ d.5 Maschinentechnik mit Vertiefung in
 – Material- und Verfahrenstechnik
 e.3 Energie- und Umwelttechnik
 f. Informatik
-g. Verkehrssysteme mit Vertiefung in
-– Engineering
-– Verkehrsmanagement
+g.9 Verkehrssysteme
+h. Wirtschaftsingenieurwesen mit Vertiefung in
+– Wirtschaftsmathematik
+– Industrial Engineering
+– Service Engineering und Marketing
 
-1. 10. 13 - 82
+1. 4. 15 - 88
 
 1
 
@@ -53,10 +53,6 @@ g. Verkehrssysteme mit Vertiefung in
 
 Bachelorstudiengänge School of Engineering – ZHAW
 
-h. Wirtschaftsingenieurwesen mit Vertiefung in
-– Wirtschaftsmathematik
-– Industrial Engineering
-– Service Engineering und Marketing
 Anhang
 
 § 2. Einzelheiten zu den Studiengängen, insbesondere zu den zu
@@ -94,17 +90,20 @@ Abschluss
 
 § 7. Die Assessmentstufe bildet eine Modulgruppe. Die Assessmentstufe ist bestanden, wenn die Modulgruppe bestanden ist.
 
+D. Hauptstudium
+Besuch von
+Modulen des
+Hauptstudiums
+
+§ 8. Module des Hauptstudiums dürfen erst dann belegt werden,
+wenn das Assessment bestanden ist. Ausgenommen sind die Module
+aus der Modulkategorie «Studium Generale» sowie für Teilzeitstudierende die im Anhang aufgeführten Module.
 2
 
 Bachelorstudiengänge School of Engineering – ZHAW
 
 414.253.711
 
-D. Hauptstudium
-§ 8. Module des Hauptstudiums dürfen erst dann belegt werden, Besuch von
-wenn das Assessment bestanden ist. Ausgenommen sind die Module Modulen des
-aus der Modulkategorie «Studium Generale» sowie für Teilzeitstudie- Hauptstudiums
-rende die im Anhang aufgeführten Module.
 § 9. Werden in einer Modulgruppe mit Wahlpflichtmodulen mehr Überzählige
 Module als nötig belegt, so gelten als überzählige Module diejenigen Module
 mit der tiefsten Bewertung. Diese werden nicht zur Durchschnittsbildung in der Modulgruppennote und in der Abschlussnote herangezogen.
@@ -132,32 +131,29 @@ F. Studienabschluss und Bachelordiplom
 Bestehensa. alle Pflicht- und die erforderlichen Wahlpflichtmodule gemäss An- voraussetzungen
 hang bestanden sind und
 b. aus den Modulen gemäss Anhang mindestens 180 Credits erworben wurden und
+c. mindestens 60 Credits im Hauptstudium an der School of Engineering, im gewählten Studiengang, erreicht wurden.
+§ 15. Die Abschlussnote setzt sich aus den im gesamten Studien- Abschlussnote
+gang bewerteten Pflicht- und Wahlpflichtmodulen zusammen. Die
+Module werden nach Credits gewichtet.
 
-1. 10. 13 - 82
+1. 4. 15 - 88
 
 3
 
 414.253.711
+Titel
 
 Bachelorstudiengänge School of Engineering – ZHAW
 
-c. mindestens 60 Credits im Hauptstudium an der School of Engineering, im gewählten Studiengang, erreicht wurden.
-Abschlussnote
-
-§ 15. Die Abschlussnote setzt sich aus den im gesamten Studiengang bewerteten Pflicht- und Wahlpflichtmodulen zusammen. Die
-Module werden nach Credits gewichtet.
-
-Titel
-
 § 16. Die Bachelorstudiengänge werden mit folgenden Titeln
 abgeschlossen: Bachelor of Science ZFH in
-a. Aviatik mit Vertiefung in [Operation & Management oder Technics & Engineering],
+a.9 Aviatik,
 b.5 Elektrotechnik,
 c. Systemtechnik mit Vertiefung in [Mechatronik oder Medizintechnik],
 d.5 Maschinentechnik mit Vertiefung in [Allgemeine Maschinentechnik oder Material- und Verfahrenstechnik],
 e.3 Energie- und Umwelttechnik,
 f. Informatik,
-g. Verkehrssysteme mit Vertiefung in [Engineering oder Verkehrsmanagement],
+g.9 Verkehrssysteme,
 h. Wirtschaftsingenieurwesen mit Vertiefung in [Wirtschaftsmathematik, Industrial Engineering oder Service Engineering und Marketing].
 
 G. Übergangsbestimmungen
@@ -180,21 +176,25 @@ das Assessment begonnen haben, werden in diese Studienordnung
 3 Die Studiengangleitung regelt die Anrechnung bereits erbrachter
 Leistungen.
 
+Studierende im
+Hauptstudium
+(Studien- und
+Prüfungsordnung 2006)
+
+§ 19. 1 Studierende, die im Herbstsemester 2010/2011 das Hauptstudium begonnen oder bereits einen Teil des Hauptstudiums abgelegt
+haben, setzen das Studium nach der Studien- und Prüfungsordnung
+der Zürcher Hochschule Winterthur vom 8. Juni 2006 fort.
+2 Studierende, die bis Ende Frühlingssemester 2013 das Studium
+nicht abgeschlossen haben, werden für das weitere Studium dieser Studienordnung unterstellt.
+3 Die Studiengangleitung regelt die Anrechnung bereits erbrachter
+Leistungen.
+
 4
 
 Bachelorstudiengänge School of Engineering – ZHAW
 
 414.253.711
 
-§ 19. 1 Studierende, die im Herbstsemester 2010/2011 das Haupt- Studierende im
-studium begonnen oder bereits einen Teil des Hauptstudiums abgelegt Hauptstudium
-und
-haben, setzen das Studium nach der Studien- und Prüfungsordnung (StudienPrüfungsordder Zürcher Hochschule Winterthur vom 8. Juni 2006 fort.
-nung 2006)
-2 Studierende, die bis Ende Frühlingssemester 2013 das Studium
-nicht abgeschlossen haben, werden für das weitere Studium dieser Studienordnung unterstellt.
-3 Die Studiengangleitung regelt die Anrechnung bereits erbrachter
-Leistungen.
 § 20. 1 Studierende im Vollzeitstudium Verkehrssysteme, die im Studierende im
 Herbstsemester 2010/2011 das Assessment einmal nicht bestanden Assessment des
 Bachelorstudienhaben, wiederholen das Assessment nach dieser Studienordnung.
@@ -225,7 +225,14 @@ schule Winterthur vom 8. Juni 2006 und die Studienordnung für den
 Bachelorstudiengang Verkehrssysteme an der Zürcher Hochschule für
 Angewandte Wissenschaften vom 4. Juni 2009.
 
-1. 10. 13 - 82
+I. Übergangsbestimmungen zur Änderung vom 18. Oktober 20124
+§ 23.4 1 Studierende, die ihr Studium vor dem Herbstsemester Übergangs2013/2014 aufgenommen haben, setzen dieses nach den Studienmodel- bestimmungen
+len und Vertiefungen gemäss der vor der Änderung vom 18. Oktober
+2012 geltenden Regelung fort.
+2 Studierende im Teilzeitstudium, die ihr Studium vor dem Herbstsemester 2013/2014 aufgenommen haben und infolge Verzögerungen
+in einen Bachelorstudiengang übertreten, in welchem kein Teilzeitstudium mehr angeboten wird, besuchen die zu repetierenden Module
+mit den Vollzeitstudierenden.
+1. 4. 15 - 88
 
 5
 
@@ -233,15 +240,20 @@ Angewandte Wissenschaften vom 4. Juni 2009.
 
 Bachelorstudiengänge School of Engineering – ZHAW
 
-I. Übergangsbestimmungen zur Änderung vom 18. Oktober 20124
-Übergangsbestimmungen
+J. Übergangsbestimmungen zur Änderung vom 30. Oktober 20148
+Studiengang
+Aviatik
 
-§ 23.4 1 Studierende, die ihr Studium vor dem Herbstsemester
-2013/2014 aufgenommen haben, setzen dieses nach den Studienmodellen und Vertiefungen gemäss der vor der Änderung vom 18. Oktober
-2012 geltenden Regelung fort.
-2 Studierende im Teilzeitstudium, die ihr Studium vor dem Herbstsemester 2013/2014 aufgenommen haben und infolge Verzögerungen
-in einen Bachelorstudiengang übertreten, in welchem kein Teilzeitstudium mehr angeboten wird, besuchen die zu repetierenden Module
-mit den Vollzeitstudierenden.
+§ 24.8 Studierende im Studiengang Aviatik, die im Herbstsemester 2014/2015 das Hauptstudium begonnen oder bereits einen Teil des
+Hauptstudiums abgelegt haben, schliessen ihr Studium in der von ihnen
+gewählten Vertiefung mit dem Titel «Bachelor of Science ZFH in Aviatik mit Vertiefung in [Operation & Management oder Technics & Engineering]» ab.
+
+Studiengang
+Verkehrssysteme
+
+§ 25.8 Studierende im Studiengang Verkehrssysteme, die ihr Studium vor dem Herbstsemester 2015/2016 aufgenommen haben, schliessen es mit den Vertiefungen gemäss der vor der Änderung vom 30. Oktober 2014 geltenden Regelung ab. Ausgenommen sind jene Studierenden,
+die infolge Verzögerungen in einen Bachelorstudiengang übertreten,
+in dem keine Vertiefungen mehr angeboten werden.
 
 1
 
@@ -257,6 +269,10 @@ seit 1. September 2013.
 seit 1. September 2013.
 7 Fassung gemäss B vom 21. März 2013 (OS 68, 274; ABl 2013-04-26). In Kraft
 seit 1. September 2013.
+8 Eingefügt durch B vom 30. Oktober 2014 (OS 70, 15; ABl 2014-12-19). In Kraft
+seit 1. April 2015.
+9 Fassung gemäss B vom 30. Oktober 2014 (OS 70, 15; ABl 2014-12-19). In Kraft
+seit 1. April 2015.
 2
 
 6
@@ -281,6 +297,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 10. 13 - 82
+1. 4. 15 - 88
 
 7
