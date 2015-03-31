@@ -4,8 +4,8 @@ sr: "946.231.176.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/121"
 title: "Ordonnance du 26 février 2014 instituant des mesures à l'encontre de certaines personnes originaires de l'Ukraine"
 lang: "fr"
-version: "2015-01-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20150113/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20150113-fr-pdf-a.pdf"
+version: "2015-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20150401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20150401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de certaines personnes
 originaires de l’Ukraine
-du 26 février 2014 (Etat le 13 janvier 2015)
+du 26 février 2014 (Etat le 1er avril 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -30,12 +30,13 @@ Gel des avoirs et des ressources économiques
 1 Les avoirs et les ressources économiques appartenant à des personnes physiques,
 
 entreprises et entités citées dans l’annexe ou contrôlés par celles-ci sont gelés.
-2 La Direction du droit international public (DDIP) du Département fédéral des
 
+2 La Direction du droit international public (DDIP) du Département fédéral des
 affaires étrangères (DFAE) peut, exceptionnellement, après avoir consulté les services compétents du Secrétariat d’Etat à l’économie et du Département fédéral des
 finances (DFF), autoriser des versements prélevés sur des comptes bloqués, des
 transferts de biens en capital gelés et le déblocage de ressources économiques gelées
 afin de protéger des intérêts suisses ou de prévenir des cas de rigueur.
+
 Art. 2
 
 Définitions
@@ -99,6 +100,7 @@ Déclaration obligatoire
 
 connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le
 coup du gel des avoirs prévu à l’art. 1, al. 1, doivent le déclarer sans délai à la DDIP.
+
 2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
@@ -114,10 +116,8 @@ intentionnellement ou par négligence, dispose d’avoirs ou de ressources écon
 d’une amende de dix fois au plus la valeur de ces avoirs ou de ces ressources économiques.
 
 2 Quiconque, intentionnellement ou par négligence, viole l’obligation de déclarer est
-
 puni d’une amende de 20 000 francs au plus.
 3 La loi fédérale du 22 mars 1974 sur le droit pénal administratif2 est applicable. Le
-
 DFF est chargé de la poursuite et du jugement en cas d’infraction.
 
 2
@@ -183,13 +183,13 @@ Volodymyr Vasylovych KOZAK, né le 9 août 1959,
 ancien Ministre des infrastructures
 Olena Leonidivna LUKASH, née le 12 novembre 1976,
 ancienne Ministre de la justice
-
 3
 
 4
 
-Mise à jour selon le ch. I de l’O du DFAE du 7 mars 2014 (RO 2014 635) et les ch. I et II
-de l’O du DFAE du 29 déc. 2014, en vigueur depuis le 13 janv. 2015 (RO 2015 51).
+Mise à jour selon le ch. I de l’O du DFAE du 7 mars 2014 (RO 2014 635), les ch. I et II
+de l’O du DFAE du 29 déc. 2014 (RO 2015 51) et le ch. I de l’O du DFAE du 13 mars
+2015, en vigueur depuis le 1er avr. 2015 (RO 2015 935).
 
 Mesures à l’encontre de certaines personnes originaires de l’Ukraine. O
 
@@ -209,12 +209,8 @@ Vitaliy Yuriyovych ZAKHARCHENKO, né le 20 janvier 1963,
 ancien Ministre de l’intérieur
 Oleksii Mykolayovych AZAROV,
 fils de l’ancien premier ministre Azarov
-Ihor Oleksandrovych KALININ, né le 28 décembre 1959,
-ancien conseiller du président ukrainien
 Serhiy Vitaliyovych KURCHENKO, né le 21 septembre 1985,
 homme d’affaires
-Andriy Volodymyrovych PORTNOV, né le 27 octobre 1973,
-ancien conseiller du président ukrainien
 Artem Viktorovych PSHONKA, né le 19 mars 1976,
 fils de l’ancien procureur général, chef adjoint du groupe du Parti des régions
 à la Verkhovna Rada (Conseil suprême)
@@ -222,8 +218,6 @@ Viktor Ivanovych RATUSHNIAK, né le 16 octobre 1959,
 ancien vice-ministre de l’intérieur
 Dmytro Volodymyrovych TABACHNYK, né le 28 novembre 1963,
 ancien ministre de l’éducation et des sciences
-Oleksandr Hryhorovych YAKYMENKO, né le 22 décembre 1964,
-ancien chef du service de sécurité de l’Ukraine
 Viktor Viktorovych YANUKOVYCH, né le 16 juillet 1981,
 fils de l’ex-président Yanukovitch; membre de la Verkhovna Rada
 (Conseil suprême)
