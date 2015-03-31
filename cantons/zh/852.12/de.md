@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.12"
 title: "Verordnung über die sonderpädagogischen Massnahmen im Vor- und Nachschulbereich"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/133679/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/133685/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23847"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ Der Regierungsrat beschliesst:
 
 A. Allgemeines
 § 1. Diese Verordnung regelt den Vollzug der §§ 28–34 des Kin- Gegenstand
-der- und Jugendhilfegesetzes vom 14. März 2011 (KJHG)3 betreffend
+der- und Jugendhilfegesetzes vom 14. März 2011 (KJHG)4 betreffend
 sonderpädagogische Massnahmen im Vor- und Nachschulbereich.
 § 2. Das Amt für Jugend und Berufsberatung (Amt) vollzieht die Vollzug
 Verordnung, soweit nicht Dritte zuständig sind.
@@ -46,7 +46,7 @@ und Jugendlichen mit Störungen der mündlichen und schriftlichen
 Sprache, des Sprechens, der Kommunikation, des Redeflusses und der
 Stimme sowie des Schluckens oder mit entsprechenden Risiken.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 1
 
@@ -57,9 +57,9 @@ Sonderpädagogische Massnahmen im Vor- und Nachschulbereich
 d. Umfang
 
 § 8. 1 Die Behandlung und Förderung umfasst in der Regel pro
-Woche höchstens
-a. drei Einheiten für heilpädagogische Früherziehung und Audiopädagogik,
-b. zwei Einheiten für Logopädie.
+Woche nicht mehr als8
+a. drei Stunden für heilpädagogische Früherziehung und Audiopädagogik,
+b. zwei Stunden für Logopädie.
 2 Pro Jahr können höchstens vier logopädische Verlaufskontrollen
 gemäss § 16 durchgeführt werden.
 
@@ -135,7 +135,7 @@ festgelegten sonderpädagogischen Massnahme einen Änderungs- oder oder
 Verlängerungsbedarf (§§ 15 und 17), überweist die Leistungsanbiete- Verlängerung
 rin oder der Leistungsanbieter das Kind oder die oder den Jugendlichen mit Einverständnis der Eltern an die Abklärungsstelle zur Änderung oder Ergänzung des Entscheids.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 3
 
@@ -152,7 +152,7 @@ Eltern ein Abschlussgespräch und verfassen für sie einen Schlussbericht.
 
 Entschädigung
 
-§ 22.5 1 Das Amt entschädigt die Leistungsanbieterinnen und
+§ 22.6 1 Das Amt entschädigt die Leistungsanbieterinnen und
 -anbieter mit
 a. einem Tarif pro Stunde gemäss Anhang für die Durchführung der
 Massnahme,
@@ -166,27 +166,37 @@ b. die Versorgung nicht durch eine Leistungsanbieterin oder einen
 Leistungsanbieter mit Reisezeit unter 45 Minuten erbracht werden
 kann.
 3 Wegpauschalen gemäss Abs. 2 sind vom Amt im Voraus zu bewilligen.
-4 Die Tarife beruhen auf dem Landesindex der Konsumentenpreise,
-Stand September 2011. Das Amt passt die Tarife alle vier Jahre auf den
-1. Januar des folgenden Jahres dem Landesindex der Konsumentenpreise an. Massgebend ist der Indexstand von Ende September.
+4 Die Entschädigungen beruhen auf dem Landesindex der Konsumentenpreise, Stand September 2011. Verändert sich der Landesindex
+seit der letzten Anpassung um mindestens 1%, passt das Amt die Entschädigungen auf den 1. Januar des folgenden Jahres der Teuerung an.
+Massgebend ist der Indexstand von Ende September.9
 5 Ausserkantonale Leistungsanbieterinnen und -anbieter dürfen
 höchstens zu diesen Tarifen abrechnen.
 
-Transportkosten
+Dolmetscherbeizug
 
-§ 23. Auf Antrag der Eltern erstattet das Amt diesen die notwendigen Transportkosten zwischen Aufenthalts- und Massnahmeort für
+§ 22 a.7 1 Das Amt entschädigt die Leistungsanbieterinnen und
+-anbieter für den Beizug von Dolmetscherinnen und Dolmetschern,
+wenn diese
+a. ein von der Schweizerischen Interessengemeinschaft für interkulturelles Dolmetschen und Vermitteln (Interpret) verliehenes Zertifikat besitzen,
+b. einen vom Staatssekretariat für Bildung, Forschung und Innovation verliehenen eidgenössischen Fachausweis für interkulturelle
+Übersetzerinnen und Übersetzer besitzen oder
+4
+
+Sonderpädagogische Massnahmen im Vor- und Nachschulbereich
+
+852.12
+
+c. sich in der Ausbildung zu einem Abschluss gemäss Abs. 1 lit. a oder
+b befinden.
+2 Pro Massnahme gemäss § 17 werden höchstens drei Stunden entschädigt. Die Höhe der Entschädigung richtet sich nach der Dolmetscherverordnung vom 26./27. November 20033.10
+§ 23. Auf Antrag der Eltern erstattet das Amt diesen die notwen- Transportkosten
+digen Transportkosten zwischen Aufenthalts- und Massnahmeort für
 Kinder und Jugendliche und die erforderliche Begleitperson.
 
 D. Bewilligung
 § 24. Das Amt erteilt die Bewilligungen gemäss § 32 KJHG.
 
 Zuständigkeit
-
-4
-
-Sonderpädagogische Massnahmen im Vor- und Nachschulbereich
-
-852.12
 
 § 25. Voraussetzung für die Bewilligung ist ein von der Schweize- Voraussetzungen
 rischen Konferenz der kantonalen Erziehungsdirektoren (EDK) aner- a. Ausbildung
@@ -207,43 +217,48 @@ an eine einwandfreie Berufsausübung genügen.
 § 29. Bewilligungen werden für fünf Jahre erteilt, längstens bis Befristung
 zur Vollendung des 70. Altersjahres. Danach werden sie für längstens
 drei Jahre erteilt.
-§ 30. Im bewilligungspflichtigen Bereich dürfen nur Personen be- Unselbstschäftigt werden, die über einen Abschluss gemäss § 25 verfügen. Die ständige
+
+1. 1. 16 - 91
+
+5
+
+852.12
+
+Sonderpädagogische Massnahmen im Vor- und Nachschulbereich
+
+Unselbstständige
 Berufsausübung
+
+§ 30. Im bewilligungspflichtigen Bereich dürfen nur Personen beschäftigt werden, die über einen Abschluss gemäss § 25 verfügen. Die
 fachlich verantwortliche Person stellt die Aufsicht sicher.
-§ 31. Wer sich in der Ausbildung zu einem bewilligungspflichti- Personen in
-gen Beruf befindet, darf unter der Aufsicht der fachlich verantwort- Ausbildung
-lichen Person beschäftigt werden.
-§ 32. Die Leistungsanbieterinnen und -anbieter melden dem Amt Meldepflicht
+
+Personen in
+Ausbildung
+
+§ 31. Wer sich in der Ausbildung zu einem bewilligungspflichtigen Beruf befindet, darf unter der Aufsicht der fachlich verantwortlichen Person beschäftigt werden.
+
+Meldepflicht
+
+§ 32. Die Leistungsanbieterinnen und -anbieter melden dem Amt
 umgehend schriftlich:
 a. die Aufnahme der Tätigkeit unter Angabe des Standortes,
 b. die Verlegung des Standortes der Tätigkeit,
 c. die Ausübung der Tätigkeit an mehr als einem Standort,
 d. die Aufgabe der Tätigkeit,
-
-1. 1. 15 - 87
-
-5
-
-852.12
-e.
-f.
-g.
-h.
-
-Sonderpädagogische Massnahmen im Vor- und Nachschulbereich
-
-den Unterbruch und die Wiederaufnahme der Tätigkeit,
-Änderungen im Konzept,
-den Wechsel der fachlich verantwortlichen Person,
-den Abschluss einer sonderpädagogischen Massnahme.
+e. den Unterbruch und die Wiederaufnahme der Tätigkeit,
+f. Änderungen im Konzept,
+g. den Wechsel der fachlich verantwortlichen Person,
+h. den Abschluss einer sonderpädagogischen Massnahme.
 
 E. Übergangsbestimmung
 § 33. Die Abklärung und Durchführung von sonderpädagogischen
 Massnahmen richtet sich bis ein Jahr nach Inkrafttreten dieser Verordnung nach bisher geltendem Recht.
 
 Übergangsbestimmung zur Änderung vom 3. Dezember 2014
-(OS 69, 603)4
-1 Tarif und Wegpauschale gemäss § 22 Abs. 1 und 2 sind anwendbar
+(OS 69, 603)5
+1
+
+Tarif und Wegpauschale gemäss § 22 Abs. 1 und 2 sind anwendbar
 a. ab dem 1. April 2012 für Leistungsanbieterinnen und -anbieter mit
 einer Tarifverfügung gestützt auf § 58 e der Verordnung zum Jugendhilfegesetz vom 21. Oktober 1981 in der Fassung vom 1. Januar 2011,
 b. ab dem 1. Juli 2012 für die übrigen Leistungsanbieterinnen und
@@ -251,34 +266,43 @@ b. ab dem 1. Juli 2012 für die übrigen Leistungsanbieterinnen und
 2 Die Anpassung der Entschädigungen an den Landesindex der Konsumentenpreise gemäss § 22 Abs. 4 erfolgt erstmals auf den 1. Januar
 2018.
 
-1
-
-OS 66, 1008; Begründung siehe ABl 2011, 3592.
-Inkrafttreten: 1. Januar 2012.
-3 LS 852.1.
-4 Eingefügt durch RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12).
-In Kraft seit 1. Januar 2012.
-5 Fassung gemäss RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In
-Kraft seit 1. Januar 2012.
-2
-
 6
 
 Sonderpädagogische Massnahmen im Vor- und Nachschulbereich
 
 852.12
 
-Anhang4
+Anhang5
 Entschädigung (§ 22)
 1. Tarif pro Stunde (§ 22 Abs. 1 lit. a)
 2. Wegpauschale (§ 22 Abs. 1 lit. b und Abs. 2)
 2.1 Standardpauschale
 2.2 Erhöhte Pauschale
 
-1. 1. 15 - 87
-
 Fr. 176.50
 Fr. 82.30
 Fr. 174.90
+
+1
+
+OS 66, 1008; Begründung siehe ABl 2011, 3592.
+Inkrafttreten: 1. Januar 2012.
+3 LS 211.17.
+4 LS 852.1.
+5 Eingefügt durch RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12).
+In Kraft seit 1. Januar 2012.
+6 Fassung gemäss RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In
+Kraft seit 1. Januar 2012.
+7 Eingefügt durch RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12).
+In Kraft seit 1. April 2015.
+8 Fassung gemäss RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In
+Kraft seit 1. April 2015.
+9 Fassung gemäss RRB vom 30. September 2015 (OS 70, 421; ABl 2015-10-09).
+In Kraft seit 1. Januar 2012.
+10 Fassung gemäss RRB vom 30. September 2015 (OS 70, 421; ABl 2015-10-09).
+In Kraft seit 1. April 2015.
+2
+
+1. 1. 16 - 91
 
 7
