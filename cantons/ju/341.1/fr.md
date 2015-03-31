@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "341.1"
 title: "Loi sur l'exécution des peines et mesures"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/51093/fr"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/51097/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9677"
 format: "pdf"
 ---
@@ -26,9 +26,8 @@ d'application
 
 Article premier 1 La présente loi règle l’exécution des peines et des
 mesures, ainsi que l’assistance de probation.
-2
+2 La réglementation internationale, fédérale et intercantonale, en particulier le
 
-La réglementation internationale, fédérale et intercantonale, en particulier le
 droit pénal des mineurs, est réservée.
 Terminologie
 
@@ -40,15 +39,13 @@ Service juridique
 
 Art. 3 1 Le Service juridique est responsable de l'exécution des peines
 privatives de liberté, du travail d'intérêt général et des mesures.
-2
+2 Il est compétent en ces domaines, à moins que le droit fédéral ou le droit
 
-Il est compétent en ces domaines, à moins que le droit fédéral ou le droit
 cantonal ne prévoie expressément la compétence du juge, du tribunal ou
 d'une autre autorité.
+3 Il
 
-3
-
-Il est en particulier compétent dans les cas suivants prévus par le Code
+est en particulier compétent dans les cas suivants prévus par le Code
 pénal suisse1) :
 1. article 36, alinéas 1 et 5 : Conversion d'une peine pécuniaire en une peine
 privative de liberté;
@@ -58,8 +55,6 @@ conversion en une peine privative de liberté;
 1
 
 341.1
-3.
-
 article 38 : Fixation d'un délai pour l'accomplissement d'un travail d’intérêt
 général;
 4. article 39, alinéa 1 : Fixation de conditions et de charges en vue de
@@ -83,12 +78,13 @@ et des règles de conduite, requête de nouvelles règles de conduite;
 liberté de substitution;
 17. article 107, alinéa 3 : Notification d’un avertissement comminatoire de
 conversion d’un travail d’intérêt général en une amende.
+3.
+
 4
 
 Le Service juridique est le service cantonal de coordination pour le
 traitement des données enregistrées dans le casier judiciaire au sens de la
 législation fédérale (art. 367, al. 5, CP).
-
 Département de
 la Justice
 
@@ -128,28 +124,24 @@ conduite;
 13. article 89, alinéa 3 : Décision au sens de l'article 95, alinéa 4;
 14. article 92 : interruption de l’exécution d’une peine privative de liberté si
 celle-ci est supérieure à 6 mois ainsi que d’une mesure.
-2
+2 Le Service juridique procède à l'instruction des dossiers.
 
 Commission
 spécialisée
 
-Le Service juridique procède à l'instruction des dossiers.
-
 Art. 5 1 La commission spécialisée intervenant dans les cas prévus aux
-articles 62d, alinéa 2, 64b, alinéa 2, et 75a, alinéa 1, du Code pénal suisse1)
+articles 62d, alinéa 2, 64b, alinéa 2, et 75a, alinéa 1, du Code pénal suisse 1)
 est composée, outre d'un représentant des milieux de la psychiatrie, d'un
 procureur, du président de la Cour pénale, du bâtonnier de l’Ordre des
 avocats jurassiens et du chef du Service juridique ainsi que de quatre
 suppléants : un procureur, le vice-président de la Cour pénale, le vicebâtonnier de l’Ordre des avocats jurassiens et un remplaçant du chef du
 Service juridique désigné par le Département de la Justice. En cas de besoin,
 celui-ci peut désigner d’autres remplaçants.
-2
+2 La commission désigne, de cas en cas, le représentant des milieux de la
 
-La commission désigne, de cas en cas, le représentant des milieux de la
 psychiatrie qui a voix délibérative.
-3
+3 La commission est présidée par le président de la Cour pénale ou par son
 
-La commission est présidée par le président de la Cour pénale ou par son
 suppléant.
 4
 
@@ -162,9 +154,8 @@ de district
 Art. 6 1 La Recette et administration de district est compétente pour procéder
 au recouvrement des peines pécuniaires, des amendes et des frais de
 procédure.
-2
+2 Elle est chargée de fixer le délai de paiement, d'autoriser le paiement par
 
-Elle est chargée de fixer le délai de paiement, d'autoriser le paiement par
 acomptes, de prolonger les délais, d'exiger le paiement immédiat, de
 demander des sûretés et d'intenter une poursuite pour dettes en application
 de l'article 35, alinéas 1 à 3, du Code pénal suisse1).
@@ -207,21 +198,16 @@ morale en dehors du jugement pénal;
 17. article 87, alinéa 3 : Prolongation de l'assistance de probation et des
 règles de conduite, prononcé de nouvelles règles de conduite;
 18. article 107, alinéa 3 : Décision ordonnant l'exécution de l'amende.
-2
+2 Dans les cas où la décision à rendre au sens de l’alinéa premier, chiffres 1,
 
-Dans les cas où la décision à rendre au sens de l’alinéa premier, chiffres 1,
 2, 16 et 18, concerne un jugement rendu en première instance par le Tribunal
 pénal, le président seul est compétent.
+3 Le juge pénal statue sur les requêtes d’autorités administratives tendant au
 
-3
-
-Le juge pénal statue sur les requêtes d’autorités administratives tendant au
 prononcé de peines privatives de liberté de substitution pour des amendes ou
 des peines pécuniaires (art. 36, al. 2, et 106, al. 5, CP).
+4 Les compétences du Ministère public selon l'article 363, alinéa 2, du Code
 
-4
-
-Les compétences du Ministère public selon l'article 363, alinéa 2, du Code
 de procédure pénale suisse2) sont réservées.
 
 4
@@ -247,21 +233,13 @@ pour information, si un objet confisqué doit être vendu ou détruit;
 d) à l’Office des poursuites et faillites si un objet confisqué doit être vendu;
 e) à l'office de probation, si une assistance de probation est ordonnée ou si le
 condamné fait déjà l’objet d’une assistance de probation.
-2
+2 L'autorité communique au Service juridique les motifs lorsque ceux-ci ont été
 
-L'autorité communique au Service juridique les motifs lorsque ceux-ci ont été
 rédigés, ainsi que l'expertise si une mesure est ordonnée.
-3
+3 Sur demande du Service juridique ou de l'office de probation, l'autorité lui
 
-Sur demande du Service juridique ou de l'office de probation, l'autorité lui
 transmet le dossier pénal pour consultation.
-
-4
-
-Dans la mesure où cela est nécessaire, le Service juridique peut transmettre
-le dossier ou des éléments de celui-ci à la direction d’un établissement
-pénitentiaire ou à d’autres personnes ou organes intervenant dans le cadre de
-l’exécution des peines ou mesures.
+4 …9)
 
 Condamnation
 à une peine
@@ -282,7 +260,7 @@ financières
 
 Art. 10 1 La Recette et administration de district procède au recouvrement
 des montants dus conformément à l’article 442 du Code de procédure pénale
-suisse2), aux articles 35, 36 et 106 du Code pénal suisse1) et à l'article 6 de la
+suisse2), aux articles 35, 36 et 106 du Code pénal suisse 1) et à l'article 6 de la
 présente loi.
 
 5
@@ -300,23 +278,18 @@ condamnation
 Art. 11 1 Lorsqu'une confiscation a été ordonnée, le Service juridique en
 charge la Police cantonale; les dispositions concernant la perquisition et le
 séquestre doivent être observées.
-2
+2 Le Service juridique communique l'interdiction de conduire (art. 67b CP) à
 
-Le Service juridique communique l'interdiction de conduire (art. 67b CP) à
 l'Office des véhicules ainsi qu'à la Police cantonale.
-
 3
 
 Lorsque la destruction d'un objet confisqué est ordonnée, l'autorité de
 jugement peut elle-même procéder à la destruction. A défaut, elle transmet
 l'objet au Service juridique ou, lorsqu'il s'agit d'armes ou de stupéfiants, à la
 Police cantonale.
+4 L'autorité de jugement transmet à l'Office des poursuites et faillites les objets
 
-4
-
-L'autorité de jugement transmet à l'Office des poursuites et faillites les objets
 confisqués qui doivent être réalisés.
-
 Registre
 
 Art. 12 Le Service juridique tient un registre des décisions qui lui sont
@@ -330,14 +303,13 @@ Art. 13 1 A sa demande, la victime au sens de la loi fédérale du 23 mars 2007
 sur l'aide aux victimes d'infractions3) peut être informée à l’avance par le
 Service juridique de la date et de la durée d’un allégement ou d'une
 interruption de l’exécution.
-2
+2 Le Service juridique ou la Police cantonale peuvent la renseigner au sujet de
 
-Le Service juridique ou la Police cantonale peuvent la renseigner au sujet de
 l’évasion du détenu et de ses suites.
-3
-
 L’autorité détermine dans quelle mesure elle informe la victime en
 application du principe de la proportionnalité.
+3
+
 SECTION 2 : Peines privatives de liberté et mesures
 Buts de
 l'exécution
@@ -350,13 +322,11 @@ perspective d’une existence en conformité avec la loi au sein de la collectiv
 
 341.1
 
-2
+2 L’exécution doit faire prendre conscience au détenu des conséquences que
 
-L’exécution doit faire prendre conscience au détenu des conséquences que
 représente son acte pour lui-même, pour la victime et pour la collectivité.
-3
+3 Elle doit aller dans le sens d’une réparation des torts causés aux personnes
 
-Elle doit aller dans le sens d’une réparation des torts causés aux personnes
 lésées.
 Lieu d'exécution
 1. Peines
@@ -396,28 +366,65 @@ motifs de sûreté avant ou pendant une procédure judiciaire au sens des
 articles 62a, alinéa 3, 62c, alinéas 4 et 6, 64a, alinéa 3 ou 95, alinéa 5, CP, s'il
 y a urgence et si la protection de la collectivité ne peut pas être assurée par
 d'autres moyens.
-2
+2 Il adresse immédiatement, mais dans les 48 heures au plus, une demande
 
-Il adresse immédiatement, mais dans les 48 heures au plus, une demande
 au tribunal des mesures de contrainte afin de maintenir la détention pour des
 motifs de sûreté.
+Echange
+d’informations
+entre autorités
 
-Information
-à l'autorité
-compétente
-en matière
-d'étrangers
-
-Art. 20
-Le Service juridique avise l'autorité compétente en matière
-d’étrangers de la date de libération, conditionnelle ou définitive, de l'exécution
-d'une peine ou d'une mesure qui concerne une personne étrangère.
+Art. 2010) 1 Le Service juridique et l’autorité de probation sont tenus
+réciproquement de se communiquer tous les renseignements, y compris les
+données sensibles et les profils de la personnalité, nécessaires à
+l’accomplissement de leurs tâches.
 
 7
 
 341.1
 
+2 Les autorités judiciaires, la police, les autorités en charge de l’asile et des
+
+migrants et tout autre service désigné par le Gouvernement fournissent au
+Service juridique ainsi qu’à l’autorité de probation tous les renseignements, y
+compris les données sensibles et les profils de la personnalité, nécessaires à
+l’accomplissement de leurs tâches.
+3 Le Service juridique avise l’autorité compétente en matière de police des
+
+étrangers de la date de libération, conditionnelle ou définitive, de l’exécution
+d’une peine privative de liberté ou d’une mesure en milieu fermé subie par
+une personne étrangère.
+4
+
+Dans la mesure où cela est nécessaire, le Service juridique et les
+établissements de détention du Canton sont habilités à transmettre le dossier
+ou des éléments de celui-ci, y compris les données sensibles et les profils de
+la personnalité, à la direction d’un établissement pénitentiaire ou à d’autres
+personnes ou organes intervenant dans le cadre de l’exécution des peines et
+mesures.
+5
+
+Dans la mesure où cela est nécessaire, les autorités compétentes
+communiquent aux offices des poursuites et faillites le lieu de détention des
+personnes prévenues ou soumises à une sanction pénale.
+Libération du
+secret médical
+et de fonction
+
+Art. 20a11) Les autorités cantonales et communales, les médecins, les
+psychologues et tout autre intervenant thérapeutique en charge d’une
+personne qui s’est vu ordonner un traitement institutionnel (art. 59 CP), un
+traitement ambulatoire (art. 63 CP) ou un internement (art. 64 CP) ou dont le
+caractère dangereux est admis, ou encore lorsqu’il s’agit d’une personne sous
+assistance de probation (art. 93 CP) ou sous le coup de règles de conduite à
+caractère médical (art. 94 CP), sont libérés du secret de fonction et du secret
+médical dès lors qu’il s’agit d’informer l’autorité compétente sur des faits
+importants, y compris les données sensibles et les profils de la personnalité,
+pouvant avoir une influence sur les mesures en cours ou sur les allégements
+dans l’exécution ou, d’une manière générale, sur l’appréciation de la
+dangerosité de la personne considérée.
 SECTION 3 : Travail d'intérêt général
+
 Principe
 
 Art. 21 Le travail d’intérêt général doit être accompli conformément aux
@@ -428,11 +435,13 @@ compétente
 
 Art. 22 Le Service juridique a notamment les attributions suivantes :
 a) il désigne le bénéficiaire;
+8
+
+341.1
 b) il fixe la date du début de l’exécution et la période pendant laquelle le
 travail d'intérêt général doit être effectué;
 c) il fixe les charges et conditions applicables;
 d) il contrôle l’exécution du travail d’intérêt général.
-
 Décision et
 convention
 
@@ -443,6 +452,12 @@ la personne condamnée.
 
 La décision ou la convention peut notamment comporter les éléments
 suivants :
+
+
+
+
+
+
 le travail à accomplir;
 les droits et les devoirs des parties;
 les modalités de l’exécution;
@@ -450,9 +465,8 @@ le devoir de confidentialité du bénéficiaire;
 la personne responsable de l’organisation et de la surveillance du travail
 d’intérêt général.
 
-3
+3 Le Département de la Justice peut déléguer, par mandat, à des institutions
 
-Le Département de la Justice peut déléguer, par mandat, à des institutions
 d'utilité publique la tâche d'assurer l'exécution du travail d'intérêt général, sous
 la supervision du Service juridique. Le mandat règle les modalités de la
 délégation.
@@ -461,9 +475,8 @@ Durée du travail
 Art. 24 1 La durée des déplacements entre le domicile et le lieu de travail
 ainsi que celle des repas ne sont pas prises en considération dans la durée
 du travail à accomplir.
-2
+2 Si la personne condamnée manque à son travail, les heures perdues doivent
 
-Si la personne condamnée manque à son travail, les heures perdues doivent
 être rattrapées, même si l’absence a été excusée.
 Devoirs de
 la personne
@@ -472,26 +485,24 @@ condamnée
 Art. 25 Dans le cadre de l’exécution du travail, la personne condamnée doit
 se conformer aux instructions du Service juridique et à celles du bénéficiaire.
 
-8
-
-341.1
-
 Assistance et
 contrôle
 
 Art. 26 1 L'Office de probation offre, en cas de besoin, l'assistance
 nécessaire au condamné.
-2
+2 Le Service juridique s'assure, en collaboration avec l'Office de probation, de
 
-Le Service juridique s'assure, en collaboration avec l'Office de probation, de
 l’exécution du travail d’intérêt général, si nécessaire par une inspection sur le
 lieu de travail.
-3
 
-Le bénéficiaire informe sans délai le Service juridique de toute violation des
+9
+
+341.1
+
+3 Le bénéficiaire informe sans délai le Service juridique de toute violation des
+
 obligations incombant à la personne exécutant le travail d’intérêt général,
 ainsi que de tout incident que celle-ci a causé ou subi.
-
 Frais de
 déplacement
 et de repas
@@ -512,12 +523,10 @@ Assuranceaccidents
 Art. 29 1 L’Etat prend en charge, à titre supplétif, les conséquences
 économiques des accidents dont la personne condamnée est victime dans le
 cadre de l'exécution du travail d'intérêt général.
-2
+2 Il peut conclure une assurance à cette fin.
 
 Responsabilité
 civile
-
-Il peut conclure une assurance à cette fin.
 
 Art. 30 1 La responsabilité de la personne condamnée, de même que celle du
 bénéficiaire, pour le préjudice causé dans le cadre de l'exécution du travail
@@ -534,20 +543,19 @@ travail
 Art. 31 Lorsque la personne condamnée a accompli la totalité du travail
 d'intérêt général, le bénéficiaire l'atteste par écrit à l'adresse du Service
 juridique.
-
-9
-
-341.1
-
 CHAPITRE IV : Assistance de probation
+
 Service de
 l'action sociale
 
 Art. 32 1 L'assistance de probation est confiée au Service de l'action sociale,
 qui exerce ses compétences par l’entremise de l’office de probation.
-2
 
-A ce titre, il a notamment les tâches suivantes :
+10
+
+341.1
+
+2 A ce titre, il a notamment les tâches suivantes :
 
 a) il fournit l’assistance de probation au sens des articles 93 et suivants du
 Code pénal suisse1);
@@ -559,9 +567,8 @@ Information
 
 Art. 33 1 L’Office de probation informe l'autorité qui lui a confié le mandat de
 probation de toute démarche importante effectuée en cours de procédure.
-2
+2 Il adresse un rapport final à l'autorité qui lui a confié le mandat de probation
 
-Il adresse un rapport final à l'autorité qui lui a confié le mandat de probation
 lorsque l’assistance de probation prend fin. Ce rapport porte sur le
 comportement de la personne condamnée durant le délai du mandat et son
 évolution.
@@ -575,20 +582,14 @@ frais d'exécution
 Art. 34 1 La personne condamnée verse, conformément à l'article 380, alinéa
 2, du Code pénal suisse1) une participation aux frais d’exécution, dont le
 Gouvernement fixe le montant par voie d'arrêté.
-2
+2 Les accords intercantonaux sont réservés.
 
 Peines privatives
 de liberté
 
-Les accords intercantonaux sont réservés.
-
 Art. 35 Après déduction de la participation de la personne condamnée
 (art. 380, al. 2, CP), les frais découlant de l’exécution des peines privatives de
 liberté prononcées par les tribunaux jurassiens sont à la charge de l’Etat.
-
-10
-
-341.1
 
 Mesures
 
@@ -601,14 +602,17 @@ privative de liberté suspendue au profit de la mesure. Au-delà de cette durée
 les frais sont avancés par l’Etat et admis à la répartition des charges entre
 l’Etat et les communes conformément à la législation sur l’action sociale au
 titre de l’aide matérielle.
-2
 
-Les frais de traitement ambulatoire sont avancés par l'Etat et admis à la
+11
+
+341.1
+
+2 Les frais de traitement ambulatoire sont avancés par l'Etat et admis à la
+
 répartition des charges entre l’Etat et les communes au titre de l'action
 sociale. L'Etat est subrogé dans les droits de la personne condamnée vis-àvis des assurances sociales.
-3
+3 Il en va de même des frais découlant de l'internement subi après une peine
 
-Il en va de même des frais découlant de l'internement subi après une peine
 privative de liberté.
 Frais médicaux
 
@@ -627,12 +631,10 @@ frais
 Art. 38 1 En tenant compte de l’ensemble des circonstances, en particulier du
 rapport entre les frais à engager et le recouvrement que l’on peut escompter,
 le Service juridique décide s’il y a lieu de procéder à ce recouvrement.
-2
+2 Il peut, par voie de décision, fixer le montant des frais mis à la charge de la
 
-Il peut, par voie de décision, fixer le montant des frais mis à la charge de la
 personne condamnée.
 CHAPITRE VI : La grâce
-
 Autorités
 compétentes
 
@@ -640,21 +642,18 @@ Art. 39 1 Le droit de grâce appartient :
 a) au Gouvernement, pour les amendes d'un montant ne dépassant pas
 1 000 francs et pour les peines pécuniaires de 20 jours-amendes au plus;
 b) au Parlement, dans tous les autres cas.
-2
+2 Les autorités compétentes peuvent exercer le droit de grâce d'office ou sur
 
-Les autorités compétentes peuvent exercer le droit de grâce d'office ou sur
 requête.
-11
-
-341.1
-
 Procédure
 
 Art. 40 1 Le droit de recourir en grâce est régi par l'article 382 du Code pénal
 suisse1).
-2
+2 Le recours en grâce doit être formé par écrit devant le Gouvernement.
 
-Le recours en grâce doit être formé par écrit devant le Gouvernement.
+12
+
+341.1
 
 3
 
@@ -663,24 +662,17 @@ rapport écrit par le Service juridique, par le juge qui a prononcé la
 condamnation et par l’établissement de détention. Il soumet le recours au
 Parlement, avec ses propositions, à moins qu'il ne soit compétent pour
 statuer.
+4 Le recours en grâce n'a pas d'effet suspensif, à moins que le Gouvernement
 
-4
-
-Le recours en grâce n'a pas d'effet suspensif, à moins que le Gouvernement
 ne l’accorde sur requête.
-
 Etendue et effets
 de la grâce
 
 Art. 41 1 L’article 383 du Code pénal suisse1) règle les effets de la grâce.
-2
+2 S'il est fait grâce d'une amende, la part revenant à des tiers ne leur est pas
 
-S'il est fait grâce d'une amende, la part revenant à des tiers ne leur est pas
 payée par l'Etat.
-
-3
-
-Ne sont pas touchés par la grâce :
+3 Ne sont pas touchés par la grâce :
 
 a) les intérêts civils de la partie lésée;
 b) les dépens alloués à la partie plaignante;
@@ -690,9 +682,7 @@ grâce
 
 Art. 42 1 Aucun condamné ne peut décliner la grâce légalement prononcée à
 son égard.
-2
-
-En revanche, il peut refuser une commutation de la peine.
+2 En revanche, il peut refuser une commutation de la peine.
 
 CHAPITRE VII : Dispositions de procédure, transitoires et finales
 Voies de droit
@@ -701,23 +691,23 @@ Art. 43 1 Les décisions rendues par les autorités administratives en
 application de la présente loi, à l’exclusion des décisions du Gouvernement
 en matière de grâce, sont sujettes à opposition puis à recours devant la Cour
 administrative.
-
-12
-
-341.1
-
-2
-
 L'opposition et le recours n’ont pas d’effet suspensif et les dispositions
 relatives aux féries ne s’appliquent pas. Une décision contraire de l’autorité
 qui a rendu la décision ou de l’autorité de recours, d’office ou sur requête, est
 réservée. Si les circonstances le justifient, l'autorité de recours peut en tout
 temps retirer l'effet suspensif accordé ou prendre d'autres mesures
 provisionnelles.
+2
+
 3
 
 Pour le surplus, la procédure est régie par le Code de procédure
 administrative6).
+
+13
+
+341.1
+
 Concordat
 
 Art. 44 L'Etat peut adhérer à des concordats intercantonaux en matière
@@ -756,10 +746,6 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Alain Lachat
 Le secrétaire : Jean-Baptiste Maître
 
-13
-
-341.1
-
 1)
 2)
 3)
@@ -768,14 +754,22 @@ Le secrétaire : Jean-Baptiste Maître
 6)
 7)
 8)
+9)
+10)
+
+11)
 
 RS 311.0
 RS 312.0
 RS 312.5
 RSJU 342.1
-RS 220.0
+RS 220
 RSJU 175.1
 RSJU 321.1
 1er janvier 2014
+Abrogé par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1 er avril 2015
+Nouvelle teneur selon le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1 er avril
+2015
+Introduit par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1er avril 2015
 
 14
