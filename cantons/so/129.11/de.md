@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "129.11"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/77825/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/77827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15638"
 format: "pdf"
 ---
 
 129.11
 Notariatsverordnung
-Vom 21. August 1959 (Stand 1. Januar 2015)
+Vom 21. August 1959 (Stand 1. April 2015)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 11, 33 und 371 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 4. April 1954 1)
@@ -168,7 +168,11 @@ Der Notar hat sich unter Vorbehalt der bundesrechtlichen Ausstandsbestimmungen i
 a)
 in eigener Sache;
 b)* in Sachen der Ehefrau, der Verlobten, der eingetragenen Partnerin,
-der mit der Urkundsperson eine faktische Lebensgemeinschaft führenden Person, der Verwandten und Verschwägerten in auf- und absteigender Linie ohne Beschränkung sowie der Verwandten und Verschwägerten in der Seitenlinie bis zum dritten Grad römischer Berechnung;
+der mit der Urkundsperson eine faktische Lebensgemeinschaft
+führenden Person, der Verwandten und Verschwägerten in auf- und
+absteigender Linie ohne Beschränkung sowie der Verwandten und
+Verschwägerten in der Seitenlinie bis zum dritten Grad römischer
+Berechnung;
 c)
 in Sachen von Kollektiv- und Kommanditgesellschaften, an denen er
 beteiligt ist;
@@ -277,11 +281,10 @@ bezeichnen.
 2
 Die Personenbezeichnung soll enthalten:
 a)*
-bei natürlichen Personen: den Namen, die Vornamen, das Geburtsdatum, das Geschlecht, die Angabe, ob die Person verheiratet oder
-nicht verheiratet ist bzw. in eingetragener Partnerschaft lebt oder
-nicht, den Heimatort oder die Staatszugehörigkeit, den Wohnort
-und die Adresse sowie bei verheirateten Frauen den angestammten
-Namen oder den Namen, den sie vor der Heirat trugen;
+bei natürlichen Personen: den Namen, die Vornamen, das Geburtsdatum, das Geschlecht, den Zivilstand, den Heimatort oder die
+Staatszugehörigkeit, den Wohnort und die Adresse sowie bei verheirateten bzw. in eingetragener Partnerschaft lebenden Personen den
+angestammten Namen oder den Namen, den sie vor der Heirat bzw.
+vor der Eintragung der Partnerschaft trugen;
 b)* bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder den Namen, den Sitz mit Adresse und die
 Rechtsform, wenn diese nicht aus dem Namen oder der Firma hervorgeht, sowie die UID.
 5
@@ -476,7 +479,9 @@ beim Tode des Testators dem zuständigen Amtschreiber auszuhändigen.
 Erbverträge dürfen den Parteien nicht herausgegeben werden.
 § 45bis* 2bis. Vorsorgeaufträge
 1
-Die Originale der Vorsorgeaufträge sind gesondert aufzubewahren. Hierüber ist eine besondere Kontrolle zu führen. Dem zuständigen Zivilstandsamt ist auf Verlangen des Auftraggebers eine Mitteilung des Inhalts zukommen zu lassen, dass ein Vorsorgeauftrag errichtet wurde. Der Notar
+Die Originale der Vorsorgeaufträge sind gesondert aufzubewahren.
+Hierüber ist eine besondere Kontrolle zu führen. Dem zuständigen Zivilstandsamt ist auf Verlangen des Auftraggebers eine Mitteilung des Inhalts
+zukommen zu lassen, dass ein Vorsorgeauftrag errichtet wurde. Der Notar
 hat bei Eintritt des Vorsorgefalls der Erwachsenenschutzbehörde auf deren
 Verlangen eine beglaubigte Kopie zu übergeben.
 2
@@ -698,9 +703,11 @@ Versicherer ist eine der Aufsicht des Bundes unterstehende Versicherungseinricht
 b)*
 die Versicherungssumme beträgt mindestens 1 Million Franken pro
 Schadenereignis oder mindestens 2 Millionen Franken pro Jahr; sind
-mehrere Notare gemeinsam versichert (Kanzleiversicherung), beträgt die Versicherungssumme pro Jahr mindestens 2 Millionen Franken multipliziert mit deren Anzahl; bei Kanzleiversicherungen mit
-über 5 mitversicherten Notaren beträgt die Versicherungssumme pro
-Jahr mindestens 10 Millionen Franken;
+mehrere Notare gemeinsam versichert (Kanzleiversicherung),
+beträgt die Versicherungssumme pro Jahr mindestens 2 Millionen
+Franken multipliziert mit deren Anzahl; bei Kanzleiversicherungen
+mit über 5 mitversicherten Notaren beträgt die Versicherungssumme
+pro Jahr mindestens 10 Millionen Franken;
 c)
 ein allfällig vereinbarter Selbstbehalt für Vermögensschäden kann
 vom Versicherer dem Geschädigten gegenüber nicht geltend gemacht werden;
@@ -783,11 +790,12 @@ Notare, die eine Sicherheit nach den bisherigen Bestimmungen geleistet
 haben, sind gehalten, die Berufshaftpflichtversicherung nach § 61 dem Justiz-Departement vor dem 1. Januar 1993 zur Genehmigung vorzulegen.
 2
 Die geleisteten Sicherheiten werden vom Justiz-Departement verwahrt;
-nach Genehmigung der Haftpflichtversicherung werden sie dem Notar zurückgegeben.
+nach Genehmigung der Haftpflichtversicherung werden sie dem Notar
+zurückgegeben.
 3
 Beendigt ein solcher Notar die Berufsausübung vor dem 1. Januar 1993,
-so werden ihm die geleisteten Sicherheiten nach Ablauf eines Jahres zurückgegeben, sofern nicht eine Klage oder ein Disziplinarverfahren hängig
-ist.
+so werden ihm die geleisteten Sicherheiten nach Ablauf eines Jahres
+zurückgegeben, sofern nicht eine Klage oder ein Disziplinarverfahren hängig ist.
 § 72
 II. Genehmigung von Kompetenz-Delegationen
 1
@@ -921,12 +929,15 @@ Element
 § 51
 
 25.09.2012
+20.10.2014
 28.10.2014
 
 01.01.2013
+01.04.2015
 01.01.2015
 
 § 51bis
+§ 25 Abs. 2, a)
 § 61 Abs. 2, b)
 
 Änderung
@@ -970,6 +981,7 @@ Sachüberschrift
 geändert
 eingefügt
 geändert
+geändert
 
 GS Fundstelle
 GS 2012, 3
@@ -979,6 +991,7 @@ GS 2012, 69
 GS 2012, 69
 GS 2012, 69
 GS 2012, 69
+GS 2014, 45
 GS 2014, 48
 
 15
@@ -999,6 +1012,7 @@ Element
 § 24
 § 24 Abs. 2
 § 25
+§ 25 Abs. 2, a)
 § 25 Abs. 2, a)
 § 25 Abs. 2, b)
 § 28 Abs. 1
@@ -1031,6 +1045,7 @@ Beschluss
 09.11.2010
 09.11.2010
 23.01.2012
+20.10.2014
 23.01.2012
 09.11.2010
 27.11.1979
@@ -1062,6 +1077,7 @@ Inkrafttreten
 01.02.2011
 01.02.2011
 01.05.2012
+01.04.2015
 01.05.2012
 01.02.2011
 01.01.1980
@@ -1130,6 +1146,7 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
 totalrevidiert
 geändert
 geändert
@@ -1159,6 +1176,7 @@ GS Fundstelle
 GS 2012, 69
 GS 2012, 69
 GS 2012, 3
+GS 2014, 45
 GS 2012, 3
 GS 2012, 69
 GS 2012, 69
