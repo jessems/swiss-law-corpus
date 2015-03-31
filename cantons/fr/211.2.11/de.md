@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "211.2.11"
 title: "Zivilstandsreglement"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/24878/de"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/24881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5541"
 format: "pdf"
 ---
@@ -23,7 +23,6 @@ ERSTES KAPITEL
 Bezeichnungen und Verweise
 Art. 1
 1 In diesem Reglement bedeutet:
-
 a) ZGB: Schweizerisches Zivilgesetzbuch;
 b) ZStV: Eidgenössische Verordnung vom 28. April 2004 über das
 Zivilstandswesen;
@@ -33,8 +32,16 @@ d) ZStG: Zivilstandsgesetz vom 14. September 2004;
 e) PartG: Bundesgesetz vom 18. Juni 2004 über die eingetragene
 Partnerschaft.
 2 Die Direktion der Institutionen und der Land- und Forstwirtschaft und das
-Amt für Zivilstandswesen und Einbürgerungen werden in diesem
-Reglement als Direktion bzw. Amt bezeichnet.
+Amt für institutionelle Angelegenheiten, Einbürgerungen und
+Zivilstandswesen (IAEZA) werden in diesem Reglement als Direktion bzw.
+Amt bezeichnet.
+
+1
+
+Zivilstand – R
+
+211.2.11
+
 2. KAPITEL
 Organisation und Tätigkeiten der Zivilstandsämter
 Art. 2
@@ -42,12 +49,6 @@ Amtskreise (Art. 8 ZStG)
 Die Umschreibung der Amtskreise und die Bezeichnung der Sitzgemeinden
 sind Gegenstand des Anhangs, der integrierender Bestandteil dieses
 Reglements ist.
-1
-
-Zivilstand – R
-
-211.2.11
-
 Art. 3
 
 Vereidigung der Zivilstandsbeamtinnen und –beamten (Art. 9
@@ -81,6 +82,12 @@ Papierform auf.
 3 Es digitalisiert die Register.
 4 Es legt die Mindestanforderungen an die Sicherheit fest.
 
+2
+
+Zivilstand – R
+
+211.2.11
+
 Art. 6
 
 Zeiten für Trauungen und die Begründung eingetragener
@@ -92,14 +99,7 @@ a) im Amtskreis Saane: Montag, Mittwoch, Donnerstag, Freitag und jeder
 zweite Samstag des Monats;
 b) in den übrigen Amtskreisen: Mittwoch, Freitag und jeder zweite
 Samstag des Monats.
-2
-
-Zivilstand – R
-
-211.2.11
-
 2 Trauungen und Begründungen eingetragener Partnerschaften werden in
-
 jedem Amtskreis zwischen 9.30 und 11.45 Uhr und zwischen 14 und 17
 Uhr vorgenommen.
 3 Das Amt kann in Absprache mit den Zivilstandsämtern andere Zeiten
@@ -108,8 +108,7 @@ vereinbaren.
 gegen Bezahlung einer zusätzlichen Gebühr kann die Trauung oder die
 Begründung der eingetragenen Partnerschaft jedoch auch ausserhalb der
 Tage und Zeiten nach Absatz 1 und 2 vorgenommen werden.
-5 Die
-Brautleute oder die Partnerinnen oder Partner und die
+5 Die Brautleute oder die Partnerinnen oder Partner und die
 Zivilstandsbeamtin oder der Zivilstandsbeamte legen das Datum der
 Trauung oder der Begründung der eingetragenen Partnerschaft im
 gegenseitigen Einverständnis fest.
@@ -120,7 +119,6 @@ Ausländerinnen und Ausländern
 1 Das Amt prüft alle Akten für die Vorbereitung der Eheschliessung oder
 der eingetragenen Partnerschaft von Ausländerinnen oder Ausländern.
 2 Das Amt kann diese Überprüfung den Zivilstandsämtern übertragen.
-
 Art. 8
 
 Kompetenzverteilung zwischen den Zivilstandsbeamtinnen oder
@@ -132,6 +130,13 @@ a) von ausländischen Entscheidungen oder Urkunden über den Zivilstand
 aufgrund von Verfügungen der eigenen Aufsichtsbehörde;
 b) von Verfügungen der Verwaltungsbehörden des Kantons;
 c) von Einbürgerungsentscheiden;
+
+3
+
+Zivilstand – R
+
+211.2.11
+
 d) von Verwaltungsverfügungen des Bundes, wenn Kantonsbürgerinnen
 oder Kantonsbürger betroffen sind, oder von Bundesgerichtsurteilen,
 wenn erstinstanzlich ein Gericht des Kantons entschieden hat.
@@ -143,17 +148,10 @@ Umgehung des Ausländerrechts (Art. 97a ZGB, Art. 6 Abs. 2
 PartG, Art. 29a ZStG)
 1 Das Amt bezeichnet die Zivilstandsbeamtinnen und -beamten, die
 berechtigt sind, bei Eheschliessungsverfahren, die darauf ausgerichtet zu
-3
-
-Zivilstand – R
-
-211.2.11
-
 sein scheinen, die Bestimmungen über Zulassung und Aufenthalt von
 Ausländerinnen und Ausländern zu umgehen, die Anhörungen zu
 organisieren und den Sachverhalt festzustellen.
-2 Es kann
-gegebenenfalls den Ablauf der Instruktionsverfahren
+2 Es kann gegebenenfalls den Ablauf der Instruktionsverfahren
 überwachen.
 3 Die bezeichneten Zivilstandsbeamtinnen und -beamten sind dafür
 zuständig, die Trauung oder die eingetragene Partnerschaft zu bewilligen
@@ -183,26 +181,22 @@ Zivilstandsamtes.
 2 Ausserdem richtet es den Bericht nach Bundesrecht durch die Direktion
 an das Eidgenössische Justiz- und Polizeidepartement.
 
-3. KAPITEL
-Amtliche Mitteilungen und Bekanntgabe von Personendaten
-Art. 12
-
-Grundsatz
-
-Unabhängig von den im Bundesrecht vorgeschriebenen Mitteilungen
-veranlasst die Zivilstandsbeamtin oder der Zivilstandsbeamte die in diesem
-Reglement vorgesehenen Mitteilungen.
-Art. 13
-
-Unverzügliche Mitteilungen (Art. 55 ZStV, Art. 37 ZStG)
-
-Die Zivilstandsbeamtin oder der Zivilstandsbeamte meldet unverzüglich:
 4
 
 Zivilstand – R
 
 211.2.11
 
+3. KAPITEL
+Amtliche Mitteilungen und Bekanntgabe von Personendaten
+Art. 12
+Grundsatz
+Unabhängig von den im Bundesrecht vorgeschriebenen Mitteilungen
+veranlasst die Zivilstandsbeamtin oder der Zivilstandsbeamte die in diesem
+Reglement vorgesehenen Mitteilungen.
+Art. 13
+Unverzügliche Mitteilungen (Art. 55 ZStV, Art. 37 ZStG)
+Die Zivilstandsbeamtin oder der Zivilstandsbeamte meldet unverzüglich:
 a) den zuständigen Behörden: alle Zivilstandsereignisse gemäss der
 Zivilstandsverordnung und allfälligen dafür vorgesehenen besonderen
 Vereinbarungen;
@@ -230,6 +224,13 @@ betreffen.
 Friedensgericht innerhalb der ersten acht Tage jedes Monats alle
 Eheschliessungen von Eltern, deren Kind vor der Eheschliessung geboren
 wurde, im Kanton.
+
+5
+
+Zivilstand – R
+
+211.2.11
+
 Art. 15
 
 Mitteilung von fürs Ausland bestimmten Tatsachen (Art. 54
@@ -244,25 +245,24 @@ betreffenden ausländischen Vertretung mitgeteilt werden. Die Dokumente
 werden zuerst dem Amt und danach der betreffenden ausländischen
 Vertretung übermittelt.
 4 Allfällige internationale Vereinbarungen bleiben vorbehalten.
-
-5
-
-Zivilstand – R
-
-211.2.11
-
 Art. 16
+
 Bekanntgabe von Personendaten (Art. 44a und 45 ZStV)
+
 1 Die Bekanntgabe von Personendaten ist nur unter den Voraussetzungen
+
 und in den Formen gemäss Bundesrecht gestattet.
-2 Insbesondere die Mitteilung von Verzeichnissen über Geburten,
+Insbesondere die Mitteilung von Verzeichnissen über Geburten,
 Todesfälle, Trauungen, eingetragene Partnerschaften, Adressen und andere
 Daten gleicher Art an irgendwen ist untersagt.
+
+2
+
 4. KAPITEL
 Gebühren
 Art. 17
 Allgemeines
-1 Die von den Zivilstandsbeamtinnen und -beamten, dem Amt und der
+von den Zivilstandsbeamtinnen und -beamten, dem Amt und der
 Direktion erhobenen Gebühren sind im Bundesrecht geregelt; Artikel 18
 dieses Reglements bleibt vorbehalten. Die erhobenen Gebühren werden
 dem kantonalen Finanzdienst überwiesen.
@@ -271,6 +271,8 @@ Nachweis seiner Bedürftigkeit erbringen.
 3 Wird ein Adoptionsgesuch zurückgezogen, ausgesetzt oder abgewiesen,
 so bleibt die Gebühr für die bereits durchgeführten Verfahrensschritte
 geschuldet.
+1 Die
+
 Art. 18
 
 Vom Amt erhobene kantonale Gebühren
@@ -280,13 +282,18 @@ Vom Amt erhobene kantonale Gebühren
 Fr.
 
 a) Entscheid über eine Adoption
+
+100.– bis 1000.–
+6
+
+Zivilstand – R
+
 b) Entscheid über die Änderung
 eines Familiennamens oder eines Vornamens
-
-100.– bis 1000.–
-100.– bis 1000.–
-
 2 Im Übrigen gilt der Tarif der Verwaltungsgebühren.
+
+211.2.11
+100.– bis 1000.–
 
 5. KAPITEL
 Bestimmungen über die Adoption
@@ -298,15 +305,7 @@ Allgemein (Art. 268a ZGB, Art. 29c ZStG)
 
 der AdoV. Es führt die Untersuchung nach Artikel 268a ZGB durch, die
 jeder Aufnahme zur Adoption vorausgeht.
-
-6
-
-Zivilstand – R
-
-211.2.11
-
 2 Der Entscheid über eine Adoption oder das Urteil zur Aufhebung der
-
 Adoption wird dem Amt mitgeteilt, das die Mitteilungen nach Bundesrecht
 macht.
 Art. 20
@@ -329,7 +328,6 @@ Absehen von der Zustimmung eines Elternteils (Art. 265c und
 1 Wird von der Zustimmung eines Elternteils abgesehen, so teilt ihm das
 Friedensgericht den Entscheid mit.
 2 Im Entscheid werden die Beschwerdebehörde und die Frist angegeben.
-
 Art. 22
 
 Verfahren und Entscheid über eine Adoption (Art. 2 Abs. 2
@@ -339,20 +337,21 @@ a) Im Allgemeinen
 Jugendamt zuständig für das Bewilligungsverfahren zur Aufnahme von
 Kindern zur Adoption und die Begleitung und Beaufsichtigung des
 Pflegeverhältnisses bis zur Adoption.
-2 Es arbeitet namentlich mit dem Friedensgericht zusammen für die
-Ernennung einer Vormundin oder eines Vormunds oder einer Beiständin
-oder eines Beistands für das Kind sowie mit den Migrationsbehörden des
-Bundes und des Kantons für den Erhalt einer Aufenthaltsbewilligung für
-Kinder aus dem Ausland.
-3 Ist das Adoptionsdossier günstig und sind die Anforderungen des Bundes
-erfüllt, so beschliesst die Direktion die Adoption.
-
 7
 
 Zivilstand – R
 
 211.2.11
 
+2
+
+Es arbeitet namentlich mit dem Friedensgericht zusammen für die
+Ernennung einer Vormundin oder eines Vormunds oder einer Beiständin
+oder eines Beistands für das Kind sowie mit den Migrationsbehörden des
+Bundes und des Kantons für den Erhalt einer Aufenthaltsbewilligung für
+Kinder aus dem Ausland.
+3 Ist das Adoptionsdossier günstig und sind die Anforderungen des Bundes
+erfüllt, so beschliesst die Direktion die Adoption.
 Art. 23
 
 b) Durch die Ehegattin oder den Ehegatten (Art. 264a Abs. 3
@@ -381,23 +380,22 @@ c) Mündiger Personen
 1 Ein Ehepaar oder eine Einzelperson kann eine mündige Person adoptieren,
 
 wenn die Anforderungen des Bundesrechts erfüllt sind.
-
 2 Das Amt hört die betroffenen Personen an, nimmt die soziale Abklärung
-
 vor und erstellt einen Untersuchungsbericht.
-
 3 Das Dossier wird dem Jugendamt zur Stellungnahme übermittelt.
-
-Das Amt schliesst das Adoptionsdossier ab und übermittelt es der
+4 Das Amt schliesst das Adoptionsdossier ab und übermittelt es der
 Direktion für den Adoptionsentscheid.
-4
+
+8
+
+Zivilstand – R
+
+211.2.11
 
 6. KAPITEL
 Schlussbestimmungen
 Art. 25
-
 Aufhebung bisherigen Rechts
-
 Das Zivilstandsreglement vom 2. Dezember 1986 (SGF 211.2.11) wird
 aufgehoben.
 Art. 26
@@ -405,12 +403,6 @@ Art. 26
 Inkrafttreten
 
 Dieses Reglement tritt am 1. September 2013 in Kraft.
-
-8
-
-Zivilstand – R
-
-211.2.11
 
 Genehmigung
 Dieses Reglement ist vom Eidgenössischen Justiz- und Polizeidepartement

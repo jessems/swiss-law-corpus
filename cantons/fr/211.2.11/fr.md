@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "211.2.11"
 title: "Zivilstandsreglement"
 lang: "fr"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/24878/fr"
+version: "2015-04-01"
+source: "https://www.lexfind.ch/tolv/24881/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5541"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Règlement
 du 1er juillet 2013
 
 sur l’état civil (REC)
+
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 14 septembre 2004 sur l’état civil ;
 Sur la proposition de la Direction des institutions, de l’agriculture et des
@@ -24,22 +25,19 @@ CHAPITRE PREMIER
 Dénomination et références
 Art. 1
 1 Dans le présent règlement sont dénommés :
-
 a) CCS, le code civil suisse ;
 b) OEC, l’ordonnance fédérale du 28 avril 2004 sur l’état civil ;
 c) OAdo, l’ordonnance fédérale du 29 juin 2011 sur l’adoption ;
 d) LEC, la loi du 14 septembre 2004 sur l’état civil ;
 e) LPart, la loi du 18 juin 2004 sur le partenariat enregistré.
-2 La Direction des institutions, de l’agriculture et des forêts, le Service de
-l’état civil et des naturalisations, l’officier ou l’officière de l’état civil sont
-dénommés respectivement, dans le présent règlement, la Direction, le
-Service, l’officier ou l’officière.
+2 La Direction des institutions, de l’agriculture et des forêts, le Service des
+affaires institutionnelles, des naturalisations et de l’état civil (SAINEC),
+l’officier ou l’officière de l’état civil sont dénommés respectivement, dans
+le présent règlement, la Direction, le Service, l’officier ou l’officière.
 CHAPITRE 2
 Organisation et activités des offices
 Art. 2
-
 Arrondissements (art. 8 LEC)
-
 La délimitation des arrondissements et la désignation de la commune du
 siège font l’objet de l’annexe qui fait partie intégrante du présent
 règlement.
@@ -47,10 +45,11 @@ règlement.
 
 Etat civil – R
 
-211.2.11
-
 Art. 3
+
+211.2.11
 Assermentation des officiers et officières (art. 9 al. 2 LEC)
+
 Les officiers et officières sont assermentés par le conseiller d’EtatDirecteur ou la conseillère d’Etat-Directrice.
 Art. 4
 
@@ -60,7 +59,6 @@ al. 2 et 3 LEC)
 Une salle peut être agréée comme salle officielle si elle remplit
 notamment les conditions suivantes :
 a) elle doit être adéquate et appropriée à l’usage prévu ;
-
 b) elle doit se trouver dans un bâtiment dont la sécurité est garantie ;
 c) elle doit avoir un caractère solennel ou présenter un intérêt particulier ;
 d) elle doit pouvoir accueillir au minimum vingt personnes.
@@ -79,7 +77,6 @@ papier.
 2 Le Service prend des mesures pour la conservation des microfilms.
 3 Il procède à la numérisation des registres.
 4 Il fixe les exigences minimales relatives à la sécurité.
-
 Art. 6
 
 Temps pour la célébration des mariages et pour la conclusion
@@ -95,9 +92,11 @@ deuxième samedi du mois.
 chaque arrondissement de 9 h 30 à 11 h 45 et de 14 à 17 heures.
 2
 
+Etat civil – R
+
 211.2.11
 
-Etat civil – R
+3
 
 Le Service peut, en coordination avec les offices, convenir d’autres
 horaires.
@@ -107,8 +106,6 @@ consentement de l’officier ou de l’officière et moyennant le paiement d’u
 des heures prévus aux alinéas 1 et 2.
 5 Les fiancés ou les partenaires et l’officier ou l’officière s’entendent pour
 fixer la date du mariage ou de l’enregistrement du partenariat.
-3
-
 Art. 7
 
 Mariage et partenariat enregistré de personnes étrangères
@@ -117,9 +114,7 @@ Mariage et partenariat enregistré de personnes étrangères
 
 Service examine tous les dossiers de la procédure préparatoire du
 mariage et du partenariat enregistré concernant des personnes étrangères.
-
 2 Le Service peut déléguer cet examen aux offices de l’état civil.
-
 Art. 8
 
 Partage des compétences entre officiers et officières (art. 7 LEC)
@@ -159,16 +154,14 @@ Tenue des registres (art. 15a et 78 OEC)
 
 1 Le registre Infostar est tenu selon les dispositions du droit fédéral.
 2 La langue des éventuelles annotations ou mentions marginales à porter sur
-
 le registre tenu sur papier est celle de ce registre.
-
 3 La langue officielle est le français pour les arrondissements de la Sarine,
-
 de la Gruyère, de la Glâne, de la Broye et de la Veveyse et l’allemand pour
 les arrondissements de la Singine et du Lac.
 4 Toutefois, il est précisé que la langue officielle est l’allemand pour la
 commune de Jaun et le français pour les communes de Barberêche, BasVully, Courtepin, Cressier, Haut-Vully, Misery-Courtion, Villarepos et
 Wallenried.
+
 Art. 11
 Inspection et rapport (art. 85 al. 2 OEC, art. 4 al. 1 LEC)
 1 Le Service fait rapport à la Direction sur chaque inspection effectuée dans
@@ -206,8 +199,12 @@ reconnaissances de paternité survenues dans son arrondissement.
 Etat civil – R
 
 Art. 14
+
 Communications mensuelles
-1 L’officier ou l’officière communique dans les huit premiers jours de
+
+1
+
+L’officier ou l’officière communique dans les huit premiers jours de
 chaque mois au Service des impôts sur les successions et les donations :
 a) tous les décès de personnes domiciliées dans le canton survenus dans
 son arrondissement pendant le mois précédent ;
@@ -223,17 +220,21 @@ Communications de faits destinés à l’étranger (art. 54 OEC)
 1 Le Service reçoit les communications de faits d’état civil concernant des
 
 étrangers ; il les transmet au Service de la population et des migrants.
+
 2 Le Service et le Service de la population et des migrants procèdent aux
+
 échanges de vues utiles concernant des faits d’état civil.
 3 Les avis de décès pour les ressortissants étrangers doivent immédiatement
 être communiqués à la représentation étrangère concernée. Les documents
 sont transférés en premier lieu au Service, puis à la représentation étrangère
 concernée.
 4 Les éventuels accords internationaux sont réservés.
-
 Art. 16
+
 Divulgation de données personnelles (art. 44a et 45 OEC)
+
 1 La divulgation de données personnelles n’est autorisée qu’aux conditions
+
 et dans les formes prévues par le droit fédéral.
 2 En particulier, est interdite la communication à quiconque de listes de
 naissances, décès, mariages et enregistrements de partenariats, d’adresses
@@ -256,12 +257,10 @@ cantonal.
 211.2.11
 
 Etat civil – R
+3
 
 En cas de retrait, de renvoi ou de rejet de la demande d’adoption,
 l’émolument reste dû pour les étapes de la procédure effectuées.
-
-3
-
 Art. 18
 
 Emoluments cantonaux perçus par le Service
@@ -271,20 +270,18 @@ Emoluments cantonaux perçus par le Service
 Fr.
 
 a) prononcé de l’adoption
-
 de 100.– à 1000.–
-
 b) changement de nom de famille ou de prénom
-
 de 100.– à 1000.–
-
 2 Pour le surplus, le tarif des émoluments administratifs est applicable.
-
 CHAPITRE 5
 Dispositions relatives à l’adoption
 Art. 19
+
 En général (art. 268a CCS, art. 29c LEC)
+
 1 Le Service de l’enfance et de la jeunesse est l’autorité centrale cantonale
+
 compétente au sens de l’OAdo. Il procède à l’enquête prévue à l’article
 268a CCS qui précède tout placement en vue d’adoption.
 2 Le prononcé d’adoption ou le jugement d’annulation d’adoption est
@@ -312,9 +309,9 @@ justice de paix lui notifie la décision.
 
 6
 
-Etat civil – R
-
 211.2.11
+
+Etat civil – R
 
 Art. 22
 
@@ -352,8 +349,12 @@ Direction prononce l’adoption.
 1
 
 Art. 24
+
 c) De personnes majeures
-1 Un couple marié ou une personne seule peut adopter une personne
+
+1
+
+Un couple marié ou une personne seule peut adopter une personne
 majeure lorsque les conditions du droit fédéral sont remplies.
 2 Le Service auditionne les intéressés, procède à l’enquête sociale et établit
 un rapport d’enquête.
@@ -368,7 +369,6 @@ Etat civil – R
 4 Le Service finalise le dossier d’adoption et le transfère à la Direction pour
 
 le prononcé de l’adoption.
-
 CHAPITRE 6
 Dispositions finales
 Art. 25
