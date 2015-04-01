@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2015-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20150306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20150306-fr-pdf-a.pdf"
+version: "2015-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20150402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20150402-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 instituant des mesures visant à empêcher le contournement
 de sanctions internationales en lien avec
 la situation en Ukraine
-du 27 août 2014 (Etat le 6 mars 2015)
+du 27 août 2014 (Etat le 2 avril 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -30,10 +30,10 @@ Charges portant sur les biens à double usage et les biens militaires
 spécifiques
 
 1 En lien avec la situation en Ukraine, le Secrétariat d’Etat à l’économie (SECO)
+
 peut refuser d’octroyer un permis pour l’exportation de biens visés à l’annexe 2,
 partie 2, ou à l’annexe 33 de l’ordonnance du 25 juin 1997 sur le contrôle des biens
 (OCB)4 lorsque:
-
 a.
 
 la totalité ou une partie des biens sont destinés à un usage militaire;
@@ -49,8 +49,9 @@ les biens et technologies visés à l’al. 1 doit être déclarée sans délai 
 3 L’al. 2 ne s’applique pas aux opérations destinées à l’industrie aéronautique et
 
 spatiale.
+4 Les déclarations doivent contenir des indications détaillées sur les parties à l’opéra-
 
-4 Les déclarations doivent contenir des indications détaillées sur les parties à l’opération, son objet et sa valeur.
+tion, son objet et sa valeur.
 
 RO 2014 2803
 1
@@ -111,7 +112,6 @@ Importation de biens en provenance de Crimée et de Sébastopol
 1 L’importation de biens originaires de Crimée ou de Sébastopol est autorisée uni-
 
 quement s’ils sont assortis d’un certificat d’origine établi par les autorités ukrainiennes.
-
 2 Il est interdit de fournir des services financiers et de conclure des conventions
 
 d’assurance ou de réassurance en lien avec l’importation de biens originaires de
@@ -124,8 +124,8 @@ Exportation de biens à destination de la Crimée ou de Sébastopol
 
 interdits si ces biens sont destinés à des personnes, à des entreprises ou à des entités
 en Crimée ou à Sébastopol.
-
 2 Il est interdit de fournir une assistance technique, des services d’intermédiation et
+
 des services de construction et d’ingénierie ainsi qu’un financement ou une aide
 financière en lien avec les biens visés à l’annexe 1 à des personnes, à des entreprises
 ou à des entités en Crimée ou à Sébastopol.
@@ -150,7 +150,9 @@ en lien avec la situation en Ukraine. O
 activités menées pour les besoins officiels de missions consulaires ou
 d’organisations internationales ainsi que pour le soutien d’hôpitaux ou d’établissements scolaires ayant leur siège en Crimée ou à Sébastopol ne sont pas soumises aux
 interdictions prévues aux al. 1 et 2.
+
 4 Le SECO peut, après avoir consulté le Département fédéral des affaires étrangères
+
 (DFAE), accorder des dérogations aux interdictions prévues aux al. 1 et 2 dans la
 mesure où cela est nécessaire pour prévenir ou atténuer un événement susceptible
 d’avoir des effets graves et importants sur la santé et la sécurité humaines, la sécurité
@@ -166,8 +168,8 @@ Obligation d’obtenir une autorisation pour l’émission d’instruments
 financiers
 
 1 L’émission d’instruments financiers dont l’échéance est supérieure à 30 jours est
-soumise à autorisation lorsque l’émetteur est:
 
+soumise à autorisation lorsque l’émetteur est:
 a.
 
 une banque ou une autre entreprise sise en Russie visée à l’annexe 2;
@@ -185,6 +187,7 @@ d’une banque, d’une entreprise ou d’une entité visée aux let. a ou b.7
 
 1bis …8
 2 L’autorisation est accordée lorsque la levée de fonds prévue ne causera pas de
+
 dépassement de la valeur nominale moyenne des instruments financiers détenus par
 le requérant au cours des trois années précédentes. Des dépassements temporaires
 liés à des refinancements sont permis.9
@@ -238,7 +241,6 @@ plus de 50 % par des banques ou des entreprises visées à l’annexe 2.
 
 pas la valeur moyenne des prêts versés par le bailleur de fonds au cours des trois
 années précédentes.
-
 3 Le SECO accorde l’autorisation après avoir consulté les services compétents du
 
 DFAE et du Département fédéral des finances.
@@ -256,7 +258,6 @@ l’art. 5, al. 1, let. a à c.
 2 Le négoce d’instruments financiers émis en Suisse ou dans l’Union européenne
 
 n’est pas soumis à déclaration au SECO.
-
 3 Les déclarations sont effectuées à la fin de chaque mois.
 4 Les déclarations visées à l’al. 1 doivent contenir des indications détaillées sur les
 
@@ -288,11 +289,9 @@ Crimée et à Sébastopol
 1 Il est interdit d’accorder des prêts ou des crédits à des entreprises ou à des entités
 
 en Crimée ou à Sébastopol, ou de participer à de telles opérations.
-
 2 Il est interdit d’acquérir ou d’augmenter des participations dans des entreprises ou
 
 des biens immobiliers en Crimée et à Sébastopol et de créer des entreprises conjointes avec des entreprises ou des entités en Crimée ou à Sébastopol.
-
 3 Il est interdit de fournir des services d’investissement directement liés aux activités
 
 visées aux al. 1 et 2.
@@ -333,7 +332,6 @@ Déclaration obligatoire des relations d’affaires existantes
 personnes physiques, des entreprises ou des entités visées à l’art. 8, let. a à c, sont
 tenus de les déclarer sans délai au SECO.
 2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur de la
-
 relation d’affaires.
 
 13
@@ -365,11 +363,9 @@ Dispositions pénales
 1 Quiconque enfreint les dispositions des art. 1, 3 à 5, 7 ou 8 est puni conformément
 
 à l’art. 9 LEmb.
-
 2 Quiconque enfreint les dispositions des art. 2, 6 ou 9 est puni conformément à
 
 l’art. 10 LEmb.
-
 3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
 
 ordonner des saisies ou des confiscations.
@@ -435,16 +431,15 @@ Disposition transitoire de la modification du 6 mars 2015
 pléter l’art. 4, al. 2, ne s’applique pas aux opérations régies par un contrat antérieur
 au 6 mars 2015, 18 heures.
 2 L’obligation d’obtenir une autorisation prévue à l’art. 5a ne s’applique pas aux
-
 opérations régies par un contrat antérieur au 12 novembre 2014, 18 heures.
 3 L’extension des interdictions prévues à l’art. 7, al. 1, 3 et 4, ne s’applique pas aux
 
 opérations régies par un contrat antérieur au 6 mars 2015, 18 heures.
 4 L’interdiction d’acquérir ou d’augmenter des participations dans des entreprises ou
+
 des biens immobiliers en Crimée et à Sébastopol et de créer des entreprises conjointes avec des entreprises ou des entités en Crimée ou à Sébastopol prévue à
 l’art. 7, al. 2, ne s’applique pas aux opérations régies par un contrat antérieur au
 6 mars 2015, 18 heures.
-
 Art. 15
 
 Entrée en vigueur
@@ -1536,9 +1531,8 @@ par les mesures financières
 
 22
 
-Cette annexe et ses mod. ne sont pas publiées au RO (RO 2014 4059 4701, 2015 809). Le
-texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36,
-3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Cette annexe et ses mod. ne sont pas publiées au RO (RO 2014 4059 4701, 2015 809
+1015). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
 Mesures visant à empêcher le contournement de sanctions internationales
 en lien avec la situation en Ukraine. O

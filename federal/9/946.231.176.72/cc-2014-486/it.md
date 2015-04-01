@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordinanza del 27 agosto 2014 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2015-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20150306/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20150306-it-pdf-a.pdf"
+version: "2015-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20150402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20150402-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti per impedire l’aggiramento
 delle sanzioni internazionali in relazione
 alla situazione in Ucraina
-del 27 agosto 2014 (Stato 6 marzo 2015)
+del 27 agosto 2014 (Stato 2 aprile 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -115,7 +115,6 @@ Importazione di beni dalla Crimea e da Sebastopoli
 1 I beni originari della Crimea o di Sebastopoli possono essere importati solo se
 
 provvisti di un certificato d’origine rilasciato dalle autorità ucraine.
-
 2 È vietato fornire servizi finanziari e concludere assicurazioni o riassicurazioni in
 
 relazione all’importazione di beni originari della Crimea o di Sebastopoli privi di un
@@ -134,6 +133,7 @@ vietato fornire aiuto tecnico, servizi di intermediazione, servizi nel campo
 dell’edilizia e dell’ingegneria nonché mezzi finanziari o assistenza finanziaria in
 relazione a beni di cui all’allegato 1 a persone fisiche, imprese od organizzazioni in
 Crimea e a Sebastopoli.
+
 3 I divieti di cui ai capoversi 1 e 2 non si applicano alle azioni necessarie a garantire
 
 l’esercizio delle funzioni delle rappresentanze consolari o delle organizzazioni
@@ -142,7 +142,6 @@ Crimea e a Sebastopoli.
 4 Dopo aver consultato il Dipartimento federale degli affari esteri, la SECO può
 
 concedere deroghe ai divieti di cui ai capoversi 1 e 2 nella misura in cui ciò è necessario per prevenire o arginare un evento che potrebbe avere gravi e importanti ripercussioni sulla salute e sulla sicurezza dell’uomo, inclusa la sicurezza delle infrastrutture esistenti, oppure sull’ambiente.
-
 6
 
 2
@@ -179,12 +178,11 @@ imprese e organizzazioni che agiscono in nome o per conto di banche, imprese o o
 
 1bis ...8
 2 L’autorizzazione è rilasciata se l’aumento di capitale previsto non supera il valore
-
 nominale medio degli strumenti finanziari detenuti dal richiedente negli ultimi tre
 anni. Sono ammessi superamenti temporanei di tale valore in relazione a rifinanziamenti.9
 3 La SECO rilascia l’autorizzazione dopo aver consultato i servizi responsabili del
-Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze.
 
+Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze.
 Art. 5a10
 
 Obbligo di autorizzazione per la concessione di mutui
@@ -232,8 +230,8 @@ Introdotto dal n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015 (RU 2015
 Commercio con l’estero
 
 3 La SECO rilascia l’autorizzazione dopo aver consultato i servizi responsabili del
-Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze.
 
+Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze.
 Art. 611
 
 Obblighi di notifica
@@ -245,13 +243,13 @@ banche, imprese o organizzazioni di cui all’articolo 5 capoverso 1 lettere a�
 di cui all’articolo 5 capoverso 1 lettere a–c dopo il 12 novembre 2014 devono essere
 notificati alla SECO.
 2 Il commercio di strumenti finanziari emessi in Svizzera o nell’Unione europea non
+
 deve essere notificato alla SECO.
 3 Le notifiche devono essere presentate alla fine di ogni mese.
 4 Le notifiche di cui al capoverso 1 devono contenere indicazioni dettagliate sugli
 
 strumenti finanziari emessi o negoziati, sullo scopo, sul volume e sul valore delle
 transazioni ed eventualmente sui membri del consorzio creditizio.12
-
 Art. 713
 
 Divieto di finanziamenti, partecipazioni e servizi in Crimea
@@ -260,7 +258,6 @@ e a Sebastopoli
 1 È vietato concedere mutui e crediti a imprese e organizzazioni in Crimea e a Seba-
 
 stopoli nonché partecipare alla concessione di simili mutui e crediti.
-
 2 È vietato acquisire o aumentare partecipazioni a imprese e immobili in Crimea e a
 
 Sebastopoli nonché costituire joint venture con imprese od organizzazioni in Crimea
@@ -268,9 +265,10 @@ e a Sebastopoli.
 3 È vietato fornire servizi di investimento direttamente legati alle attività di cui ai
 
 capoversi 1 e 2.
-
 4 È vietato fornire servizi in relazione ad attività turistiche in Crimea e a Sebastopoli.
-5 I divieti di cui ai capoversi 1 e 2 non si applicano alle azioni necessarie ad assicurare l’esercizio delle funzioni delle rappresentanze consolari o delle organizzazioni
+5 I divieti di cui ai capoversi 1 e 2 non si applicano alle azioni necessarie ad assicu-
+
+rare l’esercizio delle funzioni delle rappresentanze consolari o delle organizzazioni
 internazionali nonché il funzionamento di ospedali o strutture educative con sede in
 Crimea o e Sebastopoli oppure che servono a garantire la sicurezza delle infrastrutture esistenti.
 
@@ -319,7 +317,6 @@ Obbligo di notifica per le relazioni d’affari esistenti
 
 imprese o organizzazioni di cui all’articolo 8 lettere a–c devono notificarle senza
 indugio alla SECO.
-
 2 La notifica deve contenere i nomi dei beneficiari, l’oggetto e il valore delle relazi-
 
 oni d’affari.
@@ -341,9 +338,9 @@ Disposizioni penali
 1 Chiunque viola l’articolo 1, 3–5, 7 o 8 è punito conformemente all’articolo 9
 
 LEmb.
-
 2 Chiunque viola l’articolo 2, 6 o 9 è punito conformemente all’articolo 10 LEmb.
 3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
+
 SECO; essa può ordinare sequestri e confische.
 
 Sezione 4: Pubblicazione e disposizioni finali
@@ -382,7 +379,6 @@ Disposizione transitoria della modifica del 12 novembre 2014
 1 L’articolo 1 capoverso 2 non si applica agli affari concordati in via contrattuale
 
 prima delle ore 18.00 del 12 novembre 2014.
-
 2 L’articolo 5 capoversi 1 e 2 nella versione della modifica del 12 novembre 201418
 
 non si applica agli affari concordati in via contrattuale prima delle ore 18.00 del
@@ -395,14 +391,9 @@ Disposizione transitoria della modifica del 6 marzo 2015
 
 dell’art. 4 cpv. 2) non si applica agli affari concordati in via contrattuale prima delle
 ore 18.00 del 6 marzo 2015.
-2 L’obbligo di autorizzazione di cui all’articolo 5a non si applica agli affari concor-
-
-dati in via contrattuale prima delle ore 18.00 del 12 novembre 2014.
-
+2 L’obbligo di autorizzazione di cui all’articolo 5a non si applica agli affari concordati in via contrattuale prima delle ore 18.00 del 12 novembre 2014.
 3 L’estensione dei divieti di cui all’articolo 7 capoversi 1, 3 e 4 non si applica agli
-
 affari concordati in via contrattuale prima delle 18.00 del 6 marzo 2015.
-
 4 Il divieto di acquisire o aumentare partecipazioni a immobili e costituire joint
 
 venture con imprese od organizzazioni in Crimea e a Sebastopoli (art. 7 cpv. 2) non
@@ -534,10 +525,10 @@ Nuovo testo giusta il n. II dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015
 
 946.231.176.72
 
+Commercio con l’estero
+
 Voce di tariffa
 doganale
-
-Commercio con l’estero
 
 Designazione delle merci
 
@@ -1511,8 +1502,11 @@ alle misure finanziarie
 
 23
 
-L’all. e le sue mod. non sono pubblicati nella RU (RU 2014 4059 4701, 2015 809).
-È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo sul sito www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi
+L’all. e le sue mod. non sono pubblicati nella RU (RU 2014 4059 4701, 2015 809 e
+1015).
+È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,
+Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi
 
 21
 

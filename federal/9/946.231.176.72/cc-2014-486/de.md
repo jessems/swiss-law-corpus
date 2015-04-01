@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Verordnung vom 27. August 2014 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2015-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20150306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20150306-de-pdf-a.pdf"
+version: "2015-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20150402/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20150402-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen zur Vermeidung der Umgehung
 internationaler Sanktionen im Zusammenhang
 mit der Situation in der Ukraine
-vom 27. August 2014 (Stand am 6. März 2015)
+vom 27. August 2014 (Stand am 2. April 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -45,7 +45,9 @@ für einen militärischen Endverwender bestimmt sind.
 dienstleistungen, oder von technischer Hilfe im Zusammenhang mit Gütern und
 Technologien nach Absatz 1 zugunsten von Unternehmen nach Anhang 4 muss dem
 SECO unverzüglich gemeldet werden.
-3 Absatz 2 ist nicht anwendbar auf Geschäfte, die für die Luft- und Raumfahrt bestimmt sind.
+3 Absatz 2 ist nicht anwendbar auf Geschäfte, die für die Luft- und Raumfahrt be-
+
+stimmt sind.
 4 Die Meldungen müssen detaillierte Angaben zu den am Geschäft beteiligten Par-
 
 teien sowie zu dessen Gegenstand und Wert enthalten.
@@ -227,7 +229,6 @@ die von Banken oder Unternehmen nach Anhang 2 zu über 50 Prozent beherrscht wer
 
 Darlehensbetrag den durchschnittlichen Wert der innerhalb der letzten drei Jahre
 gewährten Darlehensbeträge des jeweiligen Darlehensgebers nicht überschreitet.
-
 3 Das SECO erteilt die Bewilligung nach Rücksprache mit den zuständigen Stellen
 
 des Eidgenössischen Departementes für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements.
@@ -241,11 +242,9 @@ von Banken, Unternehmen oder Organisationen nach Artikel 5 Absatz 1 Buchstaben a
 Handel mit Finanzinstrumenten mit einer Laufzeit von mehr als 30 Tagen, die von
 Banken, Unternehmen oder Organisationen nach Artikel 5 Absatz 1 Buchstaben a–c
 nach dem 12. November 2014 begeben wurden, muss dem SECO gemeldet werden.
-
 2 Der Handel mit Finanzinstrumenten, die in der Schweiz oder der Europäischen
 
 Union begeben wurden, muss dem SECO nicht gemeldet werden.
-
 3 Die Meldungen haben monatlich jeweils auf das Monatsende zu erfolgen.
 4 Die Meldungen nach Absatz 1 müssen detaillierte Angaben zu den begebenen oder
 
@@ -275,6 +274,7 @@ Verbot von Finanzierungen, Beteiligungen und Dienstleistungen
 auf der Krim und in Sewastopol
 
 1 Die Gewährung von Darlehen und Krediten an Unternehmen und Organisationen
+
 auf der Krim und in Sewastopol sowie die Beteiligung an der Vergabe solcher
 Darlehen und Kredite ist verboten.
 2 Der Erwerb und die Ausweitung von Beteiligungen an Unternehmen und Immobi-
@@ -284,8 +284,8 @@ verboten.
 3 Die Erbringung von Wertpapierdienstleistungen, die direkt mit den Tätigkeiten
 
 nach den Absätzen 1 und 2 zusammenhängen, ist verboten.
-
 4 Die Erbringung von Dienstleistungen im Zusammenhang mit tourismusbezogenen
+
 Aktivitäten auf der Krim und in Sewastopol ist verboten.
 5 Ausgenommen von den Verboten nach den Absätzen 1 und 2 sind Handlungen, die
 
@@ -318,7 +318,6 @@ Meldepflichten für bestehende Geschäftsbeziehungen
 
 nehmen oder Organisationen nach Artikel 8 Buchstaben a–c unterhalten, müssen
 diese dem SECO unverzüglich melden.
-
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der Geschäftsbeziehungen enthalten.
@@ -349,7 +348,6 @@ Strafbestimmungen
 1 Wer gegen die Artikel 1, 3–5, 7 oder 8 verstösst, wird nach Artikel 9 EmbG be-
 
 straft.
-
 2 Wer gegen die Artikel 2, 6 oder 9 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
@@ -414,15 +412,14 @@ Art. 14b20
 Verbot von Bau- und Ingenieursdienstleistungen (Ergänzung von Art. 4
 Abs. 2) ist nicht auf Geschäfte anwendbar, die vor dem 6. März 2015, 18.00 Uhr,
 vertraglich vereinbart wurden.
+
 2 Die Bewilligungspflicht nach Artikel 5a ist nicht auf Geschäfte anwendbar, die vor
 
 dem 12. November 2014, 18.00 Uhr, vertraglich vereinbart wurden.
-
 3 Die Erweiterung der Verbote nach Artikel 7 Absätze 1, 3 und 4 ist nicht auf Ge-
 
 schäfte anwendbar, die vor dem 6. März 2015, 18.00 Uhr, vertraglich vereinbart
 wurden.
-
 4 Das Verbot des Erwerbs und der Ausweitung von Beteiligungen an Immobilien
 
 sowie der Gründung von Jointventures zusammen mit Unternehmen oder Organisationen auf der Krim und in Sewastopol (Art. 7 Abs. 2) ist nicht auf Geschäfte anwendbar, die vor dem 6. März 2015, 18.00 Uhr, vertraglich vereinbart wurden.
@@ -549,6 +546,8 @@ Bezeichnung
 
 Kupfer und Waren daraus
 
+946.231.176.72
+
 75
 
 Nickel und Waren daraus
@@ -564,8 +563,6 @@ Blei und Waren daraus
 79
 
 Zink und Waren daraus
-
-946.231.176.72
 
 80
 
@@ -1487,8 +1484,7 @@ gegen die sich die Finanzmassnahmen richten
 22
 
 Der Anhang und seine Änd. werden in der AS nicht veröffentlicht (AS 2014 4059 4701,
-2015 809). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft
-> Sanktionen/Embargos eingesehen werden.
+2015 809 1015). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 Massnahmen zur Vermeidung der Umgehung internationaler
 Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
