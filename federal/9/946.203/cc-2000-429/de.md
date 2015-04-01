@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2015-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20150325/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20150325-de-pdf-a.pdf"
+version: "2015-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20150402/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20150402-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 25. März 2015)
+vom 2. Oktober 2000 (Stand am 2. April 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -306,9 +306,9 @@ Lieferung von Rüstungsgütern richten
 
 Der Anhang und seine Änd. sind in der AS nicht veröffentlicht (AS 2013 255 465 691
 819 1217 1365 2069 2445 2705 3201 3281 4097 5493, 2014 393 631 933 1407 2149
-2471 2801 3053 3265 4417 4687, 2015 373 637 801 983). Der Inhalt des Anhangs kann
-beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder eingesehen
-werden unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/ Embargos.
+2471 2801 3053 3265 4417 4687, 2015 373 637 801 983 1013). Der Inhalt des Anhangs
+kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder eingesehen werden unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/
+Embargos.
 
 7
 
