@@ -4,8 +4,8 @@ sr: "0.193.212"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/305_271_293"
 title: "Abkommen vom 18. Oktober 1907 zur friedlichen Erledigung internationaler Streitfälle (mit Schlussakte)"
 lang: "de"
-version: "2011-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20110609/de/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20110609-de-pdf-a.pdf"
+version: "2015-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20150402/de/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20150402-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,9 +18,9 @@ zur friedlichen Erledigung internationaler Streitfälle
 Abgeschlossen im Haag am 18. Oktober 1907
 Von der Bundesversammlung genehmigt am 4. April 19102
 Schweizerische Ratifikationsurkunde hinterlegt am 12. Mai 1910
-In Kraft getreten für die Schweiz am 11. Juli 19 10
+In Kraft getreten für die Schweiz am 11. Juli 1910
 
-(Stand am 9. Juni 2011)
+(Stand am 2. April 2015)
 
 Seine Majestät der Deutsche Kaiser, König von Preussen; der Präsident der
 Vereinigten Staaten von Amerika; der Präsident der Argentinischen Republik;
@@ -55,8 +55,7 @@ entschlossen, mit allen ihren Kräften die friedliche Erledigung internationaler
 
 BS 11 207; BBl 1909 I 1
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
+Der Originaltext findet sich in der französischen Ausgabe dieser Sammlung.
 2
 BS 11 229
 
@@ -96,7 +95,7 @@ wie möglich zu verhüten, kommen die Vertragsmächte überein, all ihre Bemühu
 
 2
 
-Haager Abkommen von 1907
+Friedliche Erledigung internationaler Streitfälle. Abk.
 
 0.193.212
 
@@ -159,24 +158,15 @@ die Vertragsmächte es für nützlich und wünschenswert, dass die Parteien, die
 auf diplomatischem Wege nicht haben einigen können, soweit es die Umstände
 gestatten, eine internationale Untersuchungskommission einsetzen mit dem Auftrage, die Lösung dieser Streitigkeiten zu erleichtern, indem sie durch eine unparteiische und gewissenhafte Prüfung die Tatfragen aufkläre.
 Art. 10
-Die internationalen Untersuchungskommissionen
-Abkommen der streitenden Teile gebildet.
-
-werden
-
-durch
-
-besonderes
-
-Das Untersuchungsabkommen gibt die zu untersuchenden Tatsachen an; es
-bestimmt die Art und die Frist, in denen die Kommission gebildet wird, sowie den
+Die internationalen Untersuchungskommissionen werden durch besonderes Abkommen der streitenden Teile gebildet.
+Das Untersuchungsabkommen gibt die zu untersuchenden Tatsachen an; es bestimmt die Art und die Frist, in denen die Kommission gebildet wird, sowie den
 Umfang der Befugnisse der Kommissare.
 Es bestimmt gegebenenfalls ferner den Sitz der Kommission und die Befugnis, ihn
 zu verlegen, die Sprache, deren die Kommission sich bedienen wird, und die Sprachen, deren Gebrauch von ihr gestattet sein soll, den Tag, bis zu dem jede Partei ihre
 
 4
 
-Haager Abkommen von 1907
+Friedliche Erledigung internationaler Streitfälle. Abk.
 
 0.193.212
 
@@ -244,7 +234,7 @@ Die Kommission hat das Recht, von beiden Parteien alle Auskünfte oder Aufkläru
 
 6
 
-Haager Abkommen von 1907
+Friedliche Erledigung internationaler Streitfälle. Abk.
 
 0.193.212
 
@@ -317,7 +307,7 @@ gleichwohl gültig.
 
 8
 
-Haager Abkommen von 1907
+Friedliche Erledigung internationaler Streitfälle. Abk.
 
 0.193.212
 
@@ -395,7 +385,7 @@ Schiedshof erlassenen Sprüche dartun.
 
 10
 
-Haager Abkommen von 1907
+Friedliche Erledigung internationaler Streitfälle. Abk.
 
 0.193.212
 
@@ -476,12 +466,11 @@ allgemeinen Anordnungen.
 
 12
 
-Haager Abkommen von 1907
+Friedliche Erledigung internationaler Streitfälle. Abk.
 
 0.193.212
 
-Er entscheidet alle Verwaltungsfragen, die sich etwa in Beziehung auf den
-Geschäftsgang des Schiedshofes erheben.
+Er entscheidet alle Verwaltungsfragen, die sich etwa in Beziehung auf den Geschäftsgang des Schiedshofes erheben.
 Er hat volle Befugnis, die Beamten und Angestellten des Büros zu ernennen, ihres
 Dienstes vorläufig zu entheben oder zu entlassen.
 Er setzt die Gehälter und Löhne fest und beaufsichtigt das Kassenwesen.
@@ -559,7 +548,7 @@ so wird das Schiedsverfahren von ihm geregelt.
 
 Die Schweiz hat die Anwendbarkeit von Art. 53 Ziff. 2 abgelehnt.
 
-Haager Abkommen von 1907
+Friedliche Erledigung internationaler Streitfälle. Abk.
 
 0.193.212
 
@@ -630,7 +619,7 @@ welche etwa die Agenten oder Rechtsbeistände der Parteien seine Aufmerksamkeit
 lenken, in Betracht zu ziehen.
 16
 
-Haager Abkommen von 1907
+Friedliche Erledigung internationaler Streitfälle. Abk.
 
 0.193.212
 
@@ -701,7 +690,7 @@ entscheidet das Streitverhältnis endgültig und mit Ausschliessung der Berufung
 
 18
 
-Haager Abkommen von 1907
+Friedliche Erledigung internationaler Streitfälle. Abk.
 
 0.193.212
 
@@ -748,8 +737,7 @@ Art. 87
 Jede der streitenden Parteien ernennt einen Schiedsrichter. Die beiden so bestellten
 Schiedsrichter wählen einen Obmann. Wenn sie sich hierüber nicht einigen, so
 schlägt jeder zwei Personen vor, die aus der allgemeinen Liste der Mitglieder des
-ständigen Schiedshofs, mit Ausnahme der von den Parteien selbst benannten Mitglieder, genommen und nicht Staatsangehörige einer von ihnen sind; das Los
-bestimmt, welche unter den so vorgeschlagenen Personen der Obmann sein soll.
+ständigen Schiedshofs, mit Ausnahme der von den Parteien selbst benannten Mitglieder, genommen und nicht Staatsangehörige einer von ihnen sind; das Los bestimmt, welche unter den so vorgeschlagenen Personen der Obmann sein soll.
 Der Obmann sitzt dem Schiedsgericht vor, das seine Entscheidungen nach Stimmenmehrheit fällt.
 Art. 88
 In Ermangelung einer vorherigen Vereinbarung bestimmt das Schiedsgericht, sobald
@@ -778,7 +766,7 @@ Erledigung internationaler Streitfälle.
 
 SR 0.193.211
 
-Haager Abkommen von 1907
+Friedliche Erledigung internationaler Streitfälle. Abk.
 
 0.193.212
 
@@ -842,22 +830,23 @@ bleiben soll und wovon beglaubigte Abschriften den Vertragsmächten auf diplomat
 
 0.193.212
 
-Haager Abkommen von 1907
+Friedliche Erledigung internationaler Streitfälle. Abk.
 
-Geltungsbereich am 9. Juni 20115
+Geltungsbereich am 2. April 20155
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
 Ägypten
+Albanien
 Äthiopien
 Australien
 Bahrain
+Bangladesch
 Belarus
 Belgien
 Belize
@@ -877,6 +866,7 @@ Eritrea
 Estland
 Finnland
 Frankreich
+Georgien
 Guatemala
 Guyana
 Haiti
@@ -889,15 +879,16 @@ Japan*
 Jordanien
 Kambodscha
 Kamerun
-Kanada
-Katar
 
 5. September 1968 B
+28. Oktober
+2011 B
 30. Juli
 2003 B
 23. Dezember 1996 B
 30. Juni
 2008 B
+28. Dezember 2011 B
 4. Juni
 1962 B
 8. August
@@ -929,6 +920,8 @@ Katar
 1922 B
 7. Oktober
 1910
+21. Januar
+2015 B
 15. März
 1911
 26. November 1997 B
@@ -948,17 +941,16 @@ Katar
 1956 B
 1. August
 1961 B
-10. Mai
-1994
-3. Oktober
-2005 B
 
 4. November 1968
+27. Dezember 2011
 28. September 2003
 21. Februar
 1997
 29. August
 2008
+26. Februar
+2012
 4. Juni
 1962
 7. Oktober
@@ -993,6 +985,8 @@ Katar
 9. Juni
 1922
 6. Dezember 1910
+22. März
+2015
 14. Mai
 1911
 25. Januar
@@ -1016,15 +1010,12 @@ Katar
 1956
 1. August
 1961
-9. Juli
-1994
-2. Dezember 2005
 
 5
 
-AS 1971 1808, 1977 1466, 1982 2260, 1987 796, 1994 1118, 2004 2009, 2006 749, 2009
-3145 und 2011 3291. Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der
-Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 1971 1808, 1977 1466, 1982 2260, 1987 796, 1994 1118, 2004 2009, 2006 749,
+2009 3145, 2011 3291 und 2015 1121. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 23
 
@@ -1036,11 +1027,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kanada
+Katar
 Kenia
 Kirgisistan
 Kolumbien
@@ -1064,8 +1056,11 @@ Mexiko
 Nicaragua
 Neuseelanda
 Niederlande
+Aruba
 Curaçao
 Sint Maarten
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Nigeria
 Norwegen
 Österreich
@@ -1078,14 +1073,13 @@ Ruanda
 Rumänien*
 Russland
 Sambia
+São Tomé und Príncipe
 Saudi-Arabien
-Schweden
-Schweiz*
-Senegal
-Singapur
-Slowakei
-Slowenien
 
+10. Mai
+1994
+3. Oktober
+2005 B
 12. April
 2006 B
 4. Juni
@@ -1127,37 +1121,11 @@ Slowenien
 27. November 1909
 27. November 1909
 27. November 1909
-18. Dezember 1986 B
-19. September 1910
 27. November 1909
-11. September 1911
-25. April
-1933
-14. Juli
-2010 B
-27. März
-1922 B
-13. April
-1911
-29. April
-2011 B
-1. März
-1912
-27. November 1909
-1. November 1999 B
-21. November 2001 B
-27. November 1909
-12. Mai
-1910
-1. August
-1977 B
-13. Juli
-1993 B
-26. April
-1993 N
-23. Januar
-2004 B
 
+9. Juli
+1994
+2. Dezember 2005
 11. Juni
 2006
 31. August
@@ -1202,6 +1170,33 @@ Slowenien
 1910
 26. Januar
 1910
+26. Januar
+1910
+
+27. November 1909
+18. Dezember 1986 B
+19. September 1910
+27. November 1909
+11. September 1911
+25. April
+1933
+14. Juli
+2010 B
+27. März
+1922 B
+13. April
+1911
+29. April
+2011 B
+1. März
+1912
+27. November 1909
+1. November 1999 B
+5. September 2014 B
+21. November 2001 B
+
+26. Januar
+1910
 16. Februar
 1987
 18. November 1910
@@ -1222,34 +1217,30 @@ Slowenien
 26. Januar
 1910
 31. Dezember 1999
+4. November 2014
 20. Januar
 2002
-26. Januar
-1910
-11. Juli
-1910
-30. September 1977
-11. September 1993
-1. Januar
-1993
-29. März
-2004
 
 24
 
 0.193.212
 
-Haager Abkommen von 1907
+Friedliche Erledigung internationaler Streitfälle. Abk.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Schweden
+Schweiz*
+Senegal
+Singapur
+Slowakei
+Slowenien
 Spanien
 Südafrika
 Sudan
@@ -1263,8 +1254,20 @@ Ukraine
 Vereinigte Arabische Emirate
 Vereinigte Staaten*
 Vereinigtes Königreich*
+Vietnam
 Zypern
 
+27. November 1909
+12. Mai
+1910
+1. August
+1977 B
+13. Juli
+1993 B
+26. April
+1993 N
+23. Januar
+2004 B
 18. März
 1913
 22. Oktober
@@ -1289,8 +1292,19 @@ Zypern
 27. November 1909
 13. August
 1970
+29. Dezember 2011 B
 13. September 1993 B
 
+26. Januar
+1910
+11. Juli
+1910
+30. September 1977
+11. September 1993
+1. Januar
+1993
+29. März
+2004
 17. Mai
 1913
 21. Dezember 1998
@@ -1312,17 +1326,17 @@ Zypern
 1910
 12. Oktober
 1970
+27. Februar
+2012
 12. November 1993
 
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme der
+Schweiz. Die Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003
+Bern, bezogen werden.
 a
 
-*
-
 Das Abkommen gilt nicht für Tokelau.
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-der Schweiz. Die Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
-3003 Bern bezogen werden.
 
 Vorbehalt
 Schweiz6
@@ -1344,8 +1358,7 @@ Unterzeichnet im Haag am 18. Oktober 1907
 
 Die zweite internationale Friedenskonferenz, die zuerst von dem Herrn Präsidenten
 der Vereinigten Staaten von Amerika vorgeschlagen und sodann auf die Einladung
-Seiner Majestät des Kaisers aller Reussen von Ihrer Majestät der Königin der Niederlande einberufen worden war, ist im Haag am 15. Juni 1907 im Rittersaale
-zusammengetreten mit der Aufgabe, den Grundsätzen der Menschlichkeit, die dem
+Seiner Majestät des Kaisers aller Reussen von Ihrer Majestät der Königin der Niederlande einberufen worden war, ist im Haag am 15. Juni 1907 im Rittersaale zusammengetreten mit der Aufgabe, den Grundsätzen der Menschlichkeit, die dem
 Werke der ersten Konferenz von 1899 zur Grundlage gedient haben, eine weitere
 Entwicklung zu geben.
 Folgende Mächte haben an der Konferenz teilgenommen und dazu die nachstehend
@@ -1356,8 +1369,7 @@ In einer Reihe von Sitzungen während der Zeit vom 15. Juni bis zum 18. Oktober
 waren, in möglichst weitem Masse die hochherzigen Gedanken des Erlauchten
 Veranstalters der Konferenz und die Absichten ihrer Regierungen zu verwirklichen,
 hat die Konferenz den Wortlaut der Abkommen und der Erklärung festgestellt, die
-nachstehend aufgezählt und dieser Akte als Anlage beigegeben sind, um den
-Bevollmächtigten zur Unterzeichnung unterbreitet zu werden:
+nachstehend aufgezählt und dieser Akte als Anlage beigegeben sind, um den Bevollmächtigten zur Unterzeichnung unterbreitet zu werden:
 I.
 
 Abkommen zur friedlichen Erledigung internationaler Streitfälle7;
@@ -1407,7 +1419,7 @@ SR 0.515.21
 SR 0.515.122
 SR 0.515.123
 
-Haager Abkommen von 1907
+Friedliche Erledigung internationaler Streitfälle. Abk.
 
 0.193.212
 
@@ -1537,7 +1549,7 @@ SR 0.193.211 Schlussprot.
 Diesem Wunsch hat der Schweizerische Bundesrat nicht beigepflichtet.
 SR 0.515.112
 
-Haager Abkommen von 1907
+Friedliche Erledigung internationaler Streitfälle. Abk.
 
 0.193.212
 
