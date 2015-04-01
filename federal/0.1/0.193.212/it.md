@@ -4,8 +4,8 @@ sr: "0.193.212"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/305_271_293"
 title: "Convenzione del 18 ottobre 1907 per la risoluzione pacifica dei conflitti internazionali (con Atto finale)"
 lang: "it"
-version: "2011-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20110609/it/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20110609-it-pdf-a.pdf"
+version: "2015-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20150402/it/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20150402-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 4 aprile 19102
 Istrumento di ratificazione depositato dalla Svizzera il 12 maggio 1910
 Entrata in vigore per la Svizzera l’11 luglio 1910
 
-(Stato 9 giugno 2011)
+(Stato 2 aprile 2015)
 
 Sua Maestà l’Imperatore di Germania, Re di Prussia; il Presidente degli Stati Uniti
 d’America; il Presidente della Repubblica Argentina; Sua Maestà l’Imperatore
@@ -52,10 +52,10 @@ risoluti a favorire con tutti i loro sforzi la risoluzione amichevole dei confli
 riconoscendo la solidarietà che unisce i membri della società delle nazioni civili;
 volendo estendere l’impero del diritto e fortificare il sentimento della giustizia
 internazionale;
+
 CS 11 196; FF 1909 I l ediz. ted. 97 ediz. franc.
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 CS 11 217
 
@@ -63,7 +63,7 @@ CS 11 217
 
 0.193.212
 
-Componimento dei conflitti internazionale
+Componimento dei conflitti internazionali
 
 convinti che l’istituzione permanente di una giurisdizione arbitrale accessibile a tutti,
 nel seno delle Potenze indipendenti, può contribuire efficacemente a questo risultato;
@@ -92,15 +92,15 @@ assicurare la risoluzione pacifica delle vertenze internazionali.
 Titolo II
 Dei buoni uffici e della mediazione
 Art. 2
-In caso di grave dissenso o di conflitto, avanti di venire alle armi, le Potenze contraenti convengono di ricorrere, per quanto le circostanze lo permettano, ai buoni uffici
-o alla mediazione di una o più Potenze amiche.
+In caso di grave dissenso o di conflitto, avanti di venire alle armi, le Potenze contraenti convengono di ricorrere, per quanto le circostanze lo permettano, ai buoni
+uffici o alla mediazione di una o più Potenze amiche.
 Art. 3
 Indipendentemente da questo ricorso, le Potenze contraenti giudicano utile e desiderabile che una o più Potenze estranee al conflitto offrano di loro propria iniziativa, in
 quanto le circostanze vi si prestino, i loro buoni uffici e la loro mediazione agli Stati
 in conflitto.
 2
 
-Conv. dell’Aja del 1907
+Risoluzione pacifica dei conflitti internazionali. Conv.
 
 0.193.212
 
@@ -140,7 +140,7 @@ pace.
 
 0.193.212
 
-Componimento dei conflitti internazionale
+Componimento dei conflitti internazionali
 
 Titolo III
 Commissioni internazionali d’inchiesta
@@ -175,7 +175,7 @@ secondo il modo stabilito per la sua nomina.
 
 4
 
-Conv. dell’Aja del 1907
+Risoluzione pacifica dei conflitti internazionali. Conv.
 
 0.193.212
 
@@ -212,7 +212,7 @@ che desidera far esaminare.
 
 0.193.212
 
-Componimento dei conflitti internazionale
+Componimento dei conflitti internazionali
 
 Art. 20
 La Commissione ha facoltà, coi consenso delle Parti, di trasferirsi temporaneamente
@@ -247,7 +247,7 @@ I testimoni e i periti sono chiamati ad istanza delle Parti o d’ufficio dalla 
 trovano.
 6
 
-Conv. dell’Aja del 1907
+Risoluzione pacifica dei conflitti internazionali. Conv.
 
 0.193.212
 
@@ -287,7 +287,7 @@ presa col consenso delle Parti.
 
 0.193.212
 
-Componimento dei conflitti internazionale
+Componimento dei conflitti internazionali
 
 Art. 32
 Dopo che le Parti abbiano presentato tutti gli schiarimenti e le prove, e che tutti i
@@ -323,7 +323,7 @@ regolare le controversie che non siano state risolute nelle vie diplomatiche.
 
 8
 
-Conv. dell’Aja del 1907
+Risoluzione pacifica dei conflitti internazionali. Conv.
 
 0.193.212
 
@@ -361,7 +361,7 @@ Esse s’obbligano inoltre a comunicare all’Ufficio le leggi, i regolamenti e 
 
 0.193.212
 
-Componimento dei conflitti internazionale
+Componimento dei conflitti internazionali
 
 Art. 44
 Ciascuna Potenza contraente designa quattro persone al più, di riconosciuta competenza nelle questioni di diritto internazionale, che godano la più alta stima morale e
@@ -399,7 +399,7 @@ altri membri dei Tribunale.
 
 10
 
-Conv. dell’Aja del 1907
+Risoluzione pacifica dei conflitti internazionali. Conv.
 
 0.193.212
 
@@ -440,7 +440,7 @@ Fissa gli stipendi e i salari, e verifica la spesa generale.
 
 0.193.212
 
-Componimento dei conflitti internazionale
+Componimento dei conflitti internazionali
 
 La presenza di nove membri nelle riunioni debitamente convocate basta per permettere al Consiglio di deliberare validamente. Le decisioni sono prese a maggioranza
 di voti.
@@ -481,7 +481,7 @@ dopo che un accordo in via diplomatica sia stato tentato invano, quando si tratt
 di una controversia compresa in un Trattato generale d’arbitrato concluso o
 rinnovato dopo l’entrata in vigore di questa Convenzione e che prevede per
 
-Conv. dell’Aja del 1907
+Risoluzione pacifica dei conflitti internazionali. Conv.
 
 0.193.212
 
@@ -491,11 +491,9 @@ Il ricorso alla Corte non ha però luogo se l’altra Parte dichiara che, a suo
 avviso, non si tratta di una di quelle controversie che sono da sottoporre ad
 un arbitrato obbligatorio, salvo che il Trattato d’arbitrato non conferisca al
 Tribunale arbitrale il potere di decidere tale questione pregiudiziale;
-2.
-
-3 di una controversia derivante da debiti contrattuali reclamati ad una Potenza da un’altra Potenza come dovuti a’ suoi nazionali e per la soluzione della
+2. 3 di una controversia derivante da debiti contrattuali reclamati ad una Potenza
+da un’altra Potenza come dovuti a’ suoi nazionali e per la soluzione della
 quale sia stata accettata l’offerta d’arbitrato. Tale disposizione non è applicabile se l’accettazione è stata subordinata alla condizione che il compromesso sia stabilito secondo un altro modo.
-
 Art. 54
 Nei casi previsti all’articolo precedente, il compromesso sarà stabilito da una Commissione composta di cinque membri designati nel modo previsto all’articolo 45
 capoversi 3 a 6.
@@ -524,7 +522,7 @@ La Svizzera non ha aderito all’art. 53 n. 2.
 
 0.193.212
 
-Componimento dei conflitti internazionale
+Componimento dei conflitti internazionali
 
 Art. 59
 In caso di morte, di dimissione o d’impedimento, per qualunque causa, di uno degli
@@ -559,7 +557,7 @@ Tribunale.
 
 14
 
-Conv. dell’Aja del 1907
+Risoluzione pacifica dei conflitti internazionali. Conv.
 
 0.193.212
 
@@ -597,7 +595,7 @@ ulteriore.
 
 0.193.212
 
-Componimento dei conflitti internazionale
+Componimento dei conflitti internazionali
 
 Art. 72
 I membri dei Tribunale hanno diritto di fare delle domande agli agenti ed ai procuratori delle Parti e di domandare loro schiarimenti sui punti dubbi.
@@ -628,7 +626,7 @@ Dopo che gli agenti e i procuratori delle Parti avranno presentato tutti gli sch
 
 16
 
-Conv. dell’Aja del 1907
+Risoluzione pacifica dei conflitti internazionali. Conv.
 
 0.193.212
 
@@ -662,7 +660,7 @@ Il compromesso stabilisce il termine entro il quale la domanda di revisione dev�
 
 0.193.212
 
-Componimento dei conflitti internazionale
+Componimento dei conflitti internazionali
 
 Art. 84
 La sentenza arbitrale non è obbligatoria che per le Parti in lite.
@@ -696,7 +694,7 @@ d’intermediario fra il Tribunale e il Governo che l’ha designato.
 
 18
 
-Conv. dell’Aja del 1907
+Risoluzione pacifica dei conflitti internazionali. Conv.
 
 0.193.212
 
@@ -744,7 +742,7 @@ Rettificazione della traduzione italiana pubblicata nella RU.
 
 0.193.212
 
-Componimento dei conflitti internazionale
+Componimento dei conflitti internazionali
 
 Quest’ultimo manderà subito a tutte le altre Potenze, invitate alla Seconda Conferenza per la Pace, copia conforme della notificazione e dell’atto d’adesione, indicando il
 giorno in cui ha ricevuto la notificazione.
@@ -771,7 +769,7 @@ degli estratti certificati conformi.
 
 20
 
-Conv. dell’Aja del 1907
+Risoluzione pacifica dei conflitti internazionali. Conv.
 
 0.193.212
 
@@ -785,9 +783,9 @@ conformi saranno rimesse nelle vie diplomatiche alle Potenze contraenti.
 
 0.193.212
 
-Componimento dei conflitti internazionale
+Componimento dei conflitti internazionali
 
-Campo d'applicazione il 9 giugno 20116
+Campo d’applicazione il 2 aprile 20156
 Stati partecipanti
 
 Ratifica
@@ -795,10 +793,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Albania
 Arabia Saudita
 Australia
 Austria
 Bahrein
+Bangladesh
 Belarus
 Belgio
 Belize
@@ -830,13 +830,13 @@ Etiopia
 Filippine
 Finlandia
 Francia
-Germania
-Giappone*
 
+28 ottobre
 21 novembre
 23 dicembre
 27 novembre
 30 giugno
+28 dicembre
 4 giugno
 8 agosto
 22 novembre
@@ -868,8 +868,6 @@ Giappone*
 14 luglio
 10 aprile
 7 ottobre
-27 novembre
-13 dicembre
 
 6
 
@@ -877,10 +875,12 @@ Giappone*
 
 Entrata in vigore
 
+2011 A
 2001 A
 1996 A
 1909
 2008 A
+2011 A
 1962 A
 1910
 2002 A
@@ -912,13 +912,13 @@ Entrata in vigore
 2010 A
 1922 A
 1910
-1909
-1911
 
+27 dicembre
 20 gennaio
 21 febbraio
 26 gennaio
 29 agosto
+26 febbraio
 4 giugno
 7 ottobre
 21 gennaio
@@ -950,13 +950,13 @@ Entrata in vigore
 12 settembre
 9 giugno
 6 dicembre
-26 gennaio
-11 febbraio
 
+2011
 2002
 1997
 1910
 2008
+2012
 1962
 1910
 2003
@@ -988,17 +988,15 @@ Entrata in vigore
 2010
 1922
 1910
-1910
-1912
 
 RU 1971 1813, 1977 1466, 1982 2260, 1987 796, 1994 1118, 2004 2009, 2006 749, 2009
-3145 e 2011 3291.
+3145, 2011 3291 e 2015 1121.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 0.193.212
 
-Conv. dell’Aja del 1907
+Risoluzione pacifica dei conflitti internazionali. Conv.
 
 Stati partecipanti
 
@@ -1007,6 +1005,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Georgia
+Germania
+Giappone*
 Giordania
 Guatemala
 Guyana
@@ -1037,21 +1040,20 @@ Nigeria
 Norvegia
 Nuova Zelandaa
 Paesi Bassi
+Aruba
 Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Sint Maarten
 Panama
 Paraguay
 Polonia
 Portogallo
 Qatar
-Regno Unito
-Anguilla
-Romania*
-Ruanda
-Russia
-Senegal
-Singapore
 
+21 gennaio
+27 novembre
+13 dicembre
 28 novembre
 15 marzo
 26 novembre
@@ -1084,21 +1086,10 @@ Singapore
 27 novembre
 27 novembre
 27 novembre
-11 settembre
-25 aprile
-27 marzo
-13 aprile
-3 ottobre
-13 agosto
-13 agosto
-1° marzo
-29 aprile
-27 novembre
-1° agosto
-13 luglio
 
-Entrata in vigore
-
+2015 A
+1909
+1911
 1991 A
 1911
 1997 A
@@ -1131,19 +1122,10 @@ Entrata in vigore
 1909
 1909
 1909
-1911
-1933
-1922 A
-1911
-2005 A
-1970
-1970
-1912
-2011 A
-1909
-1977 A
-1993 A
 
+22 marzo
+26 gennaio
+11 febbraio
 27 gennaio
 14 maggio
 25 gennaio
@@ -1176,19 +1158,10 @@ Entrata in vigore
 26 gennaio
 26 gennaio
 26 gennaio
-10 novembre
-24 giugno
-26 maggio
-12 giugno
-2 dicembre
-12 ottobre
-12 ottobre
-30 aprile
-28 giugno
-26 gennaio
-30 settembre
-11 settembre
 
+2015
+1910
+1912
 1992
 1911
 1998
@@ -1221,23 +1194,44 @@ Entrata in vigore
 1910
 1910
 1910
+
+27 novembre
+27 novembre
+11 settembre
+25 aprile
+27 marzo
+13 aprile
+3 ottobre
+
+1909
+1909
+1911
+1933
+1922 A
+1911
+2005 A
+
+26 gennaio
+26 gennaio
+10 novembre
+24 giugno
+26 maggio
+12 giugno
+2 dicembre
+
+1910
+1910
 1911
 1933
 1922
 1911
 2005
-1970
-1970
-1912
-2011
-1910
-1977
-1993
+
 23
 
 0.193.212
 
-Componimento dei conflitti internazionale
+Componimento dei conflitti internazionali
 
 Stati partecipanti
 
@@ -1248,6 +1242,14 @@ successione (S)
 
 Entrata in vigore
 
+Regno Unito
+Anguilla
+Romania*
+Ruanda
+Russia
+São Tomé e Príncipe
+Senegal
+Singapore
 Slovacchia
 Slovenia
 Spagna
@@ -1262,8 +1264,23 @@ Thailandia
 Togo
 Ucraina
 Uganda
+Vietnam
 Zambia
 
+13 agosto
+1970
+13 agosto
+1970
+1° marzo
+1912
+29 aprile
+2011 A
+27 novembre 1909
+5 settembre 2014 A
+1° agosto
+1977 A
+13 luglio
+1993 A
 26 aprile
 1993 S
 23 gennaio
@@ -1290,8 +1307,17 @@ Zambia
 1962 A
 1° marzo
 1966 A
+29 dicembre 2011 A
 1° novembre 1999 A
 
+12 ottobre
+12 ottobre
+30 aprile
+28 giugno
+26 gennaio
+4 novembre
+30 settembre
+11 settembre
 1° gennaio
 29 marzo
 17 maggio
@@ -1306,17 +1332,14 @@ Zambia
 17 dicembre
 4 aprile
 30 aprile
+27 febbraio
 31 dicembre
 
-*
-
-a
-
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e le dichiarazioni, ad eccezione della riserva della Svizzera, non sono
 pubblicate nella RU. I testi si possono ottenere presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-La Conv. non si applica a Tokelau.
+a La Conv. non si applica a Tokelau.
 
 Riserva
 Svizzera7
@@ -1328,6 +1351,14 @@ Con riserva dell’articolo 53 numero 2.
 
 N. I del DF del 4 apr. 1910 (CS 11 217).
 
+1970
+1970
+1912
+2011
+1910
+2014
+1977
+1993
 1993
 2004
 1913
@@ -1342,9 +1373,10 @@ N. I del DF del 4 apr. 1910 (CS 11 217).
 2004
 1962
 1966
+2012
 1999
 
-Conv. dell’Aja del 1907
+Risoluzione pacifica dei conflitti internazionali. Conv.
 
 0.193.212
 
@@ -1421,7 +1453,7 @@ RS 0.515.124
 
 0.193.212
 
-Componimento dei conflitti internazionale
+Componimento dei conflitti internazionali
 
 IX.
 
@@ -1494,7 +1526,7 @@ Questa Conv. è stata ratificata solamente dal Nicaragua e non è mai entrata in
 RS 0.515.22
 RS 0.515.104
 
-Conv. dell’Aja del 1907
+Risoluzione pacifica dei conflitti internazionali. Conv.
 
 0.193.212
 
@@ -1550,7 +1582,7 @@ RS 0.515.112
 
 0.193.212
 
-Componimento dei conflitti internazionale
+Componimento dei conflitti internazionali
 
 In fede di che, i Plenipotenziari hanno sottoscritto il presente atto e vi hanno apposto
 i loro sigilli.

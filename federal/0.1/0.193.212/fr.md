@@ -4,14 +4,13 @@ sr: "0.193.212"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/305_271_293"
 title: "Convention du 18 octobre 1907 pour le règlement pacifique des conflits internationaux (avec acte final)"
 lang: "fr"
-version: "2011-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20110609/fr/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20110609-fr-pdf-a.pdf"
+version: "2015-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20150402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20150402-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.193.212
+Texte original
 
 Convention pour le règlement pacifique
 des conflits internationaux
@@ -20,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 4 avril 19101
 Instrument de ratification déposé par la Suisse le 12 mai 1910
 Entrée en vigueur pour la Suisse le 11 juillet 1910
 
-(Etat le 9 juin 2011)
+(Etat le 2 avril 2015)
 
 Sa Majesté l’Empereur d’Allemagne, Roi de Prusse; le Président des Etats-Unis
 d’Amérique; le Président de la République Argentine; Sa Majesté l’Empereur
@@ -46,12 +45,10 @@ République du Salvador, Sa Majesté le Roi de Serbie; Sa Majesté le Roi de Sia
 Sa Majesté le Roi de Suède; le Conseil Fédéral Suisse; Sa Majesté l’Empereur des
 Ottomans; le Président de la République Orientale de l’Uruguay; le Président des
 Etats-Unis de Venezuela,
-Animés de la ferme volonté de concourir au maintien de la paix générale;
-Résolus à favoriser de tous leurs efforts le règlement amiable des conflits internationaux;
-Reconnaissant la solidarité qui unit les membres de la société des nations civilisées;
-Voulant étendre l’empire du droit et fortifier le sentiment de la Justice internationale;
-Convaincus que l’institution permanente d’une juridiction arbitrale accessible à tous,
-au sein des Puissances indépendantes, peut contribuer efficacement à ce résultat;
+animés de la ferme volonté de concourir au maintien de la paix générale;
+résolus à favoriser de tous leurs efforts le règlement amiable des conflits internationaux;
+reconnaissant la solidarité qui unit les membres de la société des nations civilisées;
+voulant étendre l’empire du droit et fortifier le sentiment de la Justice internationale;
 
 RS 11 194; FF 1909 I 97
 1
@@ -63,14 +60,17 @@ RS 11 215
 
 Règlements des conflits internationaux
 
-Considérant les avantages d’une organisation générale et régulière de la procédure
+convaincus que l’institution permanente d’une juridiction arbitrale accessible à tous,
+au sein des Puissances indépendantes, peut contribuer efficacement à ce résultat;
+considérant les avantages d’une organisation générale et régulière de la procédure
 arbitrale;
-Estimant avec l’Auguste Initiateur de la Conférence internationale de la Paix qu’il
+estimant avec l’Auguste Initiateur de la Conférence internationale de la Paix qu’il
 importe de consacrer dans un accord international les principes d’équité et de droit
 sur lesquels reposent la sécurité des Etats et le bien-être des peuples;
-Désireux, dans ce but, de mieux assurer le fonctionnement pratique des Commissions d’enquête et des tribunaux d’arbitrage et de faciliter le recours à la justice
-arbitrale lorsqu’il s’agit de litiges de nature à comporter une procédure sommaire;
-Ont jugé nécessaire de reviser sur certains points et de compléter l’œuvre de la Première Conférence de la Paix pour le règlement pacifique des conflits internationaux;
+désireux, dans ce but, de mieux assurer le fonctionnement pratique des Commissions
+d’enquête et des tribunaux d’arbitrage et de faciliter le recours à la justice arbitrale
+lorsqu’il s’agit de litiges de nature à comporter une procédure sommaire;
+ont jugé nécessaire de reviser sur certains points et de compléter l’œuvre de la Première Conférence de la Paix pour le règlement pacifique des conflits internationaux;
 Les Hautes Parties contractantes ont résolu de conclure une nouvelle Convention à
 cet effet et ont nommé pour Leurs Plénipotentiaires, savoir:
 (Suivent les noms des plénipotentiaires)
@@ -95,13 +95,13 @@ Indépendamment de ce recours, les Puissances contractantes jugent utile et dés
 qu’une ou plusieurs Puissances étrangères au conflit offrent de leur propre initiative,
 en tant que les circonstances s’y prêtent, leurs bons offices ou leur médiation aux
 Etats en conflit.
-Le droit d’offrir les bons offices ou la médiation appartient aux Puissances étrangères au conflit, même pendant le cours des hostilités.
 2
 
-Convention de La Haye de 1907
+Règlement pacifique des conflits internationaux. Conv.
 
 0.193.212
 
+Le droit d’offrir les bons offices ou la médiation appartient aux Puissances étrangères au conflit, même pendant le cours des hostilités.
 L’exercice de ce droit ne peut jamais être considéré par l’une ou l’autre des Parties
 en litige comme un acte peu amical.
 Art. 4
@@ -166,7 +166,7 @@ son remplacement selon le mode fixé pour sa nomination.
 
 4
 
-Convention de La Haye de 1907
+Règlement pacifique des conflits internationaux. Conv.
 
 0.193.212
 
@@ -237,7 +237,7 @@ Commission, et, dans tous les cas, par l’intermédiaire du gouvernement de l�
 le territoire duquel ils se trouvent.
 6
 
-Convention de La Haye de 1907
+Règlement pacifique des conflits internationaux. Conv.
 
 0.193.212
 
@@ -309,7 +309,7 @@ sentence.
 
 8
 
-Convention de La Haye de 1907
+Règlement pacifique des conflits internationaux. Conv.
 
 0.193.212
 
@@ -382,7 +382,7 @@ Si l’accord ne s’établit pas à ce sujet, chaque Partie désigne une Puissa
 et le choix du sur-arbitre est fait de concert par les Puissances ainsi désignées.
 10
 
-Convention de La Haye de 1907
+Règlement pacifique des conflits internationaux. Conv.
 
 0.193.212
 
@@ -454,7 +454,7 @@ frais.
 
 12
 
-Convention de La Haye de 1907
+Règlement pacifique des conflits internationaux. Conv.
 
 0.193.212
 
@@ -533,7 +533,7 @@ Cour.
 
 14
 
-Convention de La Haye de 1907
+Règlement pacifique des conflits internationaux. Conv.
 
 0.193.212
 
@@ -606,7 +606,7 @@ Puissance contractante, le Tribunal s’adressera directement au Gouvernement de
 cette Puissance. Il en sera de même s’il s’agit de faire procéder sur place à l’établissement de tous moyens de preuve.
 16
 
-Convention de La Haye de 1907
+Règlement pacifique des conflits internationaux. Conv.
 
 0.193.212
 
@@ -682,7 +682,7 @@ lequel les deux Parties devront lui soumettre leurs mémoires respectifs.
 
 18
 
-Convention de La Haye de 1907
+Règlement pacifique des conflits internationaux. Conv.
 
 0.193.212
 
@@ -729,9 +729,7 @@ Règlements des conflits internationaux
 La Puissance qui désire adhérer notifie par écrit son intention au Gouvernement des
 Pays-Bas en lui transmettant l’acte d’adhésion qui sera déposé dans les archives
 dudit Gouvernement.
-Ce Gouvernement transmettra immédiatement à toutes les autres Puissances
-conviées à la Deuxième Conférence de la Paix copie certifiée conforme de la notification ainsi que de l’acte d’adhésion, en indiquant la date à laquelle il a reçu la
-notification.
+Ce Gouvernement transmettra immédiatement à toutes les autres Puissances conviées à la Deuxième Conférence de la Paix copie certifiée conforme de la notification ainsi que de l’acte d’adhésion, en indiquant la date à laquelle il a reçu la notification.
 Art. 94
 Les conditions, auxquelles les Puissances qui n’ont pas été conviées à la Deuxième
 Conférence de la Paix pourront adhérer à la présente Convention, formeront l’objet
@@ -743,9 +741,9 @@ dépôt et, pour les Puissances qui ratifieront ultérieurement ou qui adhérero
 soixante jours après que la notification de leur ratification ou de leur adhésion aura
 été reçue par le Gouvernement des Pays-Bas.
 Art. 96
-S’il arrivait qu’une des Puissances contractantes voulût dénoncer la présente
-Convention, la dénonciation sera notifiée par écrit au Gouvernement des Pays-Bas,
-qui communiquera immédiatement copie certifiée conforme de la notification à toutes les autres Puissances en leur faisant savoir la date à laquelle il l’a reçue.
+S’il arrivait qu’une des Puissances contractantes voulût dénoncer la présente Convention, la dénonciation sera notifiée par écrit au Gouvernement des Pays-Bas, qui
+communiquera immédiatement copie certifiée conforme de la notification à toutes
+les autres Puissances en leur faisant savoir la date à laquelle il l’a reçue.
 La dénonciation ne produira ses effets qu’à l’égard de la Puissance qui l’aura notifiée et un an après que la notification en sera parvenue au Gouvernement des PaysBas.
 Art. 97
 Un registre tenu par le Ministère des Affaires Etrangères des Pays-Bas indiquera la
@@ -757,7 +755,7 @@ en demander des extraits certifiés conformes.
 
 20
 
-Convention de La Haye de 1907
+Règlement pacifique des conflits internationaux. Conv.
 
 0.193.212
 
@@ -765,8 +763,7 @@ En foi de quoi, les Plénipotentiaires ont revêtu la présente Convention de le
 signatures.
 Fait à La Haye, le dix-huit octobre mil neuf cent sept, en un seul exemplaire qui
 restera déposé, dans les archives du Gouvernement des Pays-Bas et dont des copies
-certifiées conformes, seront remises par la voie diplomatique aux Puissances
-contractantes.
+certifiées conformes, seront remises par la voie diplomatique aux Puissances contractantes.
 (Suivent les signatures)
 
 21
@@ -775,7 +772,7 @@ contractantes.
 
 Règlements des conflits internationaux
 
-Champ d’application le 9 juin 20114
+Champ d’application le 2 avril 20154
 Etats parties
 
 Ratification
@@ -784,11 +781,13 @@ Déclaration de
 succession (S)
 
 Afrique du Sud
+Albanie
 Allemagne
 Arabie Saoudite
 Australie
 Autriche
 Bahreïn
+Bangladesh
 Bélarus
 Belgique
 Belize
@@ -818,15 +817,15 @@ Estonie
 Etats-Unis*
 Ethiopie
 Finlande
-France
-Guatemala
 
 22 octobre
+28 octobre
 27 novembre
 21 novembre
 23 décembre
 27 novembre
 30 juin
+28 décembre
 4 juin
 8 août
 22 novembre
@@ -856,8 +855,6 @@ Guatemala
 27 novembre
 30 juillet
 10 avril
-7 octobre
-15 mars
 
 4
 
@@ -866,11 +863,13 @@ Guatemala
 Entrée en vigueur
 
 1998 A
+2011 A
 1909
 2001 A
 1996 A
 1909
 2008 A
+2011 A
 1962 A
 1910
 2002 A
@@ -900,15 +899,15 @@ Entrée en vigueur
 1909
 2003 A
 1922 A
-1910
-1911
 
 21 décembre
+27 décembre
 26 janvier
 20 janvier
 21 février
 26 janvier
 29 août
+26 février
 4 juin
 7 octobre
 21 janvier
@@ -938,15 +937,15 @@ Entrée en vigueur
 26 janvier
 28 septembre
 9 juin
-6 décembre
-14 mai
 
 1998
+2011
 1910
 2002
 1997
 1910
 2008
+2012
 1962
 1910
 2003
@@ -976,17 +975,15 @@ Entrée en vigueur
 1910
 2003
 1922
-1910
-1911
 
 RO 1971 1813, 1977 1466, 1982 2260, 1987 796, 1994 1118, 2004 2009, 2006 749,
-2009 3145 et 2011 3291.
+2009 3145, 2011 3291, 2015 1121.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.193.212
 
-Convention de La Haye de 1907
+Règlement pacifique des conflits internationaux. Conv.
 
 Etats parties
 
@@ -995,6 +992,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+France
+Géorgie
+Guatemala
 Guyana
 Haïti
 Honduras
@@ -1028,18 +1030,18 @@ Ouganda
 Panama
 Paraguay
 Pays-Bas
-Antilles néerlandaises
+Aruba
 Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Sint Maarten
 Philippines
 Pologne
 Portugal
-Qatar
-Roumanie*
-Royaume-Uni*
-Anguilla
-République dominicaine
 
+7 octobre
+21 janvier
+15 mars
 26 novembre
 2 février
 1er décembre
@@ -1075,18 +1077,10 @@ République dominicaine
 27 novembre
 27 novembre
 27 novembre
-27 novembre
-14 juillet
-27 mars
-13 avril
-3 octobre
-1er mars
-13 août
-13 août
-9 juillet
 
-Entrée en vigueur
-
+1910
+2015 A
+1911
 1997 A
 1910
 1961 A
@@ -1122,16 +1116,10 @@ Entrée en vigueur
 1909
 1909
 1909
-1909
-2010 A
-1922 A
-1911
-2005 A
-1912
-1970
-1970
-1958
 
+6 décembre
+22 mars
+14 mai
 25 janvier
 3 avril
 30 janvier
@@ -1167,16 +1155,10 @@ Entrée en vigueur
 26 janvier
 26 janvier
 26 janvier
-26 janvier
-12 septembre
-26 mai
-12 juin
-2 décembre
-30 avril
-12 octobre
-12 octobre
-7 septembre
 
+1910
+2015
+1911
 1998
 1910
 1962
@@ -1212,15 +1194,30 @@ Entrée en vigueur
 1910
 1910
 1910
+
+27 novembre
+27 novembre
+14 juillet
+27 mars
+13 avril
+
+1909
+1909
+2010 A
+1922 A
+1911
+
+26 janvier
+26 janvier
+12 septembre
+26 mai
+12 juin
+
+1910
 1910
 2010
 1922
 1911
-2005
-1912
-1970
-1970
-1958
 23
 
 0.193.212
@@ -1234,9 +1231,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Qatar
+Roumanie*
+Royaume-Uni*
+Anguilla
+République dominicaine
 République tchèque
 Russie
 Rwanda
+Sao Tomé-et-Principe
 Sénégal
 Singapour
 Slovaquie
@@ -1249,11 +1252,18 @@ Swaziland
 Thaïlande
 Togo
 Ukraine
+Vietnam
 Zambie
 
+3 octobre
+1er mars
+13 août
+13 août
+9 juillet
 11 octobre
 7 mars
 29 avril
+5 septembre
 1er août
 13 juillet
 26 avril
@@ -1266,20 +1276,20 @@ Zambie
 12 mars
 18 octobre
 4 avril
+29 décembre
 1er novembre
 
-*
+Entrée en vigueur
 
-a
-
-Suisse5
-Sous réserve de l’art. 53, ch. 2.
-
-24
-
+2005 A
+1912
+1970
+1970
+1958
 1993 S
 1955 A
 2011 A
+2014 A
 1977 A
 1993 A
 1993 S
@@ -1292,11 +1302,18 @@ Sous réserve de l’art. 53, ch. 2.
 1910
 2004 A
 1962 A
+2011 A
 1999 A
 
+2 décembre
+30 avril
+12 octobre
+12 octobre
+7 septembre
 1er janvier
 7 mars
 28 juin
+4 novembre
 30 septembre
 11 septembre
 1er janvier
@@ -1309,11 +1326,18 @@ Sous réserve de l’art. 53, ch. 2.
 11 mai
 17 décembre
 4 avril
+27 février
 31 décembre
 
+2005
+1912
+1970
+1970
+1958
 1993
 1955
 2011
+2014
 1977
 1993
 1993
@@ -1326,27 +1350,28 @@ Sous réserve de l’art. 53, ch. 2.
 1910
 2004
 1962
+2012
 1999
 
-Réserves et déclarations
-Les réserves et déclarations, à l’exception de la réserve de la Suisse, ne sont pas publiées
-au RO. Les textes pourront être obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
-La convention ne s’applique pas à Tokelau.
+* Réserves et déclarations.
+Les réserves et déclarations, à l’exception de la réserve de la Suisse, ne sont pas publiées au
+RO. Les textes peuvent être obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+a La convention ne s’applique pas à Tokelau.
 
 Réserve
+Suisse5
+Sous réserve de l’art. 53, ch. 2.
 
 5
 
-Entrée en vigueur
+24
 
 Ch. I de l’AF du 4 avril 1910 (RS 11 215)
 
+Règlement pacifique des conflits internationaux. Conv.
+
 0.193.212
-
-Convention de La Haye de 1907
-
-Texte original
 
 Acte final
 de la Deuxième Conférence internationale de la Paix
@@ -1397,30 +1422,31 @@ Convention relative à la transformation des navires de commerce en bâtiments d
 
 VIII.
 
-Convention relative à la pose de mines sous-marines automatiques de
-contact.
+Convention relative à la pose de mines sous-marines automatiques de contact.
 
 IX.
 
 Convention concernant le bombardement par des forces navales en temps de
 guerre.
 
+X.
+
+Convention pour l’adaptation, à la guerre maritime, des principes de la
+Convention de Genève8.
+
 6
 7
+8
 
 Voir ci-devant.
 La Suisse n’a pas signé cette convention.
+[RS 11 491. RO 1951 209 art. 58]
 
 25
 
 0.193.212
 
 Règlements des conflits internationaux
-
-X.
-
-Convention pour l’adaptation, à la guerre maritime, des principes de la
-Convention de Genève8.
 
 XI.
 
@@ -1468,28 +1494,26 @@ l’humanité.
 En outre, la Conférence a adopté à l’unanimité la Résolution suivante:
 La Deuxième Conférence de la Paix confirme la Résolution adoptée par la Conférence de 1899 à l’égard de la limitation des charges militaires10; et, vu que les charges militaires se sont considérablement accrues dans presque tous les pays depuis
 ladite année, la Conférence déclare qu’il est hautement désirable de voir les Gouvernements reprendre l’étude sérieuse de cette question.
+Elle a, de plus, émis les Vœux suivants:
+1.
 
-8
 9
 10
 
 26
 
-[RS 11 491. RO 1951 209 art. 58]
+La Conférence recommande aux Puissances signataires l’adoption du projet
+ci-annexé de Convention pour l’établissement d’une Cour de Justice arbi-
+
 Seul le Nicaragua a ratifié cette convention qui n’est jamais entrée en vigueur.
 RS 0.193.211 acte final
 
-Convention de La Haye de 1907
+Règlement pacifique des conflits internationaux. Conv.
 
 0.193.212
 
-Elle a, de plus, émis les Vœux suivants:
-1.
-
-La Conférence recommande aux Puissances signataires l’adoption du projet
-ci-annexé de Convention pour l’établissement d’une Cour de Justice arbitrale, et sa mise en vigueur dès qu’un accord sera intervenu sur le choix des
+trale, et sa mise en vigueur dès qu’un accord sera intervenu sur le choix des
 juges et la constitution de la Cour.11
-
 2.
 
 La Conférence émet le vœu qu’en cas de guerre, les autorités compétentes,
@@ -1519,6 +1543,11 @@ par les Gouvernements de recueillir les diverses propositions à soumettre à la
 et de préparer un programme que les Gouvernements arrêteraient assez tôt pour qu’il
 pût être sérieusement étudié dans chaque pays. Ce Comité serait, en outre, chargé de
 proposer un mode d’organisation et de procédure pour la Conférence elle-même.
+En foi de quoi, les Plénipotentiaires ont signé le présent acte et y ont apposé leurs
+cachets.
+Fait à La Haye, le dix-huit octobre mil neuf cent sept, en un seul exemplaire qui sera
+déposé dans les archives du Gouvernement des Pays-Bas et dont les copies, certifiées conformes, seront délivrées à toutes les Puissances représentées à la Conférence.
+(Suivent les signatures)
 
 11
 12
@@ -1530,12 +1559,6 @@ RS 0.515.112
 
 0.193.212
 
-Règlements des conflits internationaux
-
-En foi de quoi, les Plénipotentiaires ont signé le présent acte et y ont apposé leurs
-cachets.
-Fait à La Haye, le dix-huit octobre mil neuf cent sept, en un seul exemplaire qui sera
-déposé dans les archives du Gouvernement des Pays-Bas et dont les copies, certifiées conformes, seront délivrées à toutes les Puissances représentées à la Conférence.
-(Suivent les signatures)
-
 28
+
+Règlements des conflits internationaux
