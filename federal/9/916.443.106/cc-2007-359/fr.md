@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150323/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150323-fr-pdf-a.pdf"
+version: "2015-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150402-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 23 mars 2015)
+du 16 mai 2007 (Etat le 2 avril 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -84,7 +84,6 @@ Conditions d’importation et de transit
 1 Les actes de l’Union européenne (UE) relatifs aux conditions d’importation et de
 
 transit figurent à l’annexe 1.
-
 2 En l’absence de réglementations de l’UE, l’Office fédéral de la sécurité alimentaire
 
 et des affaires vétérinaires fixe les conditions d’importation et de transit.9
@@ -115,6 +114,7 @@ que les animaux n’ont pas été vaccinés contre la maladie de Newcastle
 (chap. IV B, ch. 8, de l’Accord).
 
 2 Le certificat additionnel doit être mentionné par le vétérinaire officiel dans le
+
 certificat Traces.
 3 Si les animaux sont importés en provenance de pays tiers, le vétérinaire officiel
 
@@ -271,8 +271,9 @@ du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
 du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014 (RO 2014 4517), du 17 déc. 2014
 (RO 2015 43), du 9 fév. 2015 (RO 2015 561), du 10 fév. 2015 (RO 2015 565), du
 17 fév. 2015 (RO 2015 633), du 26 fév. 2015, en vigueur depuis le 28 dév. 2015
-(RO 2015 725), du 5 mars 2015 (RO 2015 793), du 6 mars 2015 (RO 2015 795) et du
-13 mars 2015, en vigueur depuis le 23 mars 2015 (RO 2015 931).
+(RO 2015 725), du 5 mars 2015 (RO 2015 793), du 6 mars 2015 (RO 2015 795), du
+13 mars 2015 (RO 2015 931) et du 31 mars 2015, en vigueur depuis le 2 avr. 2015
+(RO 2015 1011).
 
 916.443.106
 
@@ -335,7 +336,7 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-2015/342, JO L 60 du 4.3.2015, p. 31.
+2015/526, JO L 84 du 28.3.2015, p. 30.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
@@ -854,7 +855,7 @@ volailles peuvent être importés dans la Communauté et transiter
 par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-2015/342, JO L 60 du 4.3.2015, p. 31.
+2015/526, JO L 84 du 28.3.2015, p. 30.
 
 8. embryons d’animaux de
 l’espèce bovine
@@ -1632,8 +1633,8 @@ Boyaux, vessies et estomacs d’animaux,
 sauf de poissons
 Graisses de porc, y compris le saindoux et Toutes
 la graisse de volaille
-Graisses d’animaux des espèces bovine,
 Toutes
+Graisses d’animaux des espèces bovine,
 ovine ou caprine
 Stéarine solaire, huile de saindoux, oléo- Toutes
 stéarine, oléo-margarine et huile de suif
@@ -1720,8 +1721,8 @@ du lait ou des produits de
 la laiterie
 Sauces préparées et préparations pour
 Uniquement les
-sauces
 préparations contenant des
+sauces
 produits à base de viande,
 du lait ou des produits de
 la laiterie
@@ -1740,8 +1741,8 @@ produits à base de viande,
 du lait ou des produits de
 la laiterie
 Préparations alimentaires non mentionnées Uniquement les
-sous ch. II ou III
 préparations contenant des
+sous ch. II ou III
 produits à base de viande,
 du lait ou des produits de
 la laiterie
@@ -1823,22 +1824,22 @@ Origine
 
 Conditions
 
-Iles Féroé, Groenland, au maximum 10 kg
 a. Lait en poudre pour nourrissons,
-Islande
+Iles Féroé, Groenland, au maximum 10 kg
 aliments pour nourrissons et denrées
 par personne ou par
+Islande
 alimentaires spéciales requises pour des
 animal emporté avec soi
 raisons médicales pour l’homme et
 l’animal, à condition:
-autres pays tiers
 1. que ces produits se conservent à
 au maximum 2 kg
-température ambiante;
+autres pays tiers
 par personne ou par
-2. qu’il s’agisse de produits
+température ambiante;
 animal emporté avec soi
+2. qu’il s’agisse de produits
 conditionnés de marque déposée
 destinés à la vente directe au
 consommateur final;
@@ -1850,20 +1851,20 @@ tous les pays tiers,
 au maximum 20 kg par
 base de poisson
 excepté les îles Féroé et personne ou un poisson
-l’Islande
 entier éviscéré sans
+l’Islande
 limitation de poids par
 personne
 c. Denrées alimentaires non mentionnées Iles Féroé, Groenland, au maximum 10 kg par
-personne
 sous les ch. I, II ou III, let. a et b, telles Islande
+personne
 que œufs et miel
-au maximum 2 kg
 autres pays tiers
+au maximum 2 kg
 par personne
 d. Denrées alimentaires mentionnées sous Iles Féroé, Groenland, au maximum 10 kg
-le ch. I, let. b. et sous-produits animaux Islande
 par personne
+le ch. I, let. b. et sous-produits animaux Islande
 destinés à l’alimentation des animaux de
 compagnie
 

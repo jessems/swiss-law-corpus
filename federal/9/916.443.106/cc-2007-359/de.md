@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2015-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150323/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150323-de-pdf-a.pdf"
+version: "2015-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150402/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150402-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 23. März 2015)
+vom 16. Mai 2007 (Stand am 2. April 2015)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -82,7 +82,6 @@ Ein- und Durchfuhrbedingungen
 1 Die Erlasse der Europäischen Union (EU) über die Ein- und Durchfuhrbedingun-
 
 gen sind in Anhang 1 aufgeführt.
-
 2 Bestehen keine Regelungen der EU, so legt das Bundesamt für Lebensmittel-
 
 sicherheit und Veterinärwesen die Ein- und Durchfuhrbedingungen fest.9
@@ -166,8 +165,8 @@ Einfuhr im Reiseverkehr
 
 den Bestimmungen von Anhang 4.
 2 Die eingeführten Produkte dürfen ausschliesslich zum Eigengebrauch verwendet
-werden.
 
+werden.
 Art. 6
 
 Änderung bisherigen Rechts
@@ -255,8 +254,8 @@ vom 24. Sept. 2014 (AS 2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 10. Nov.
 4679), vom 17. Dez. 2014 (AS 2014 4683), vom 4. Dez. 2014 (AS 2014 4517), vom 17.
 Dez. 2014 (AS 2015 43), vom 9. Febr. 2015 (AS 2015 561), vom 10. Febr. 2015 (AS
 2015 565), vom 17. Febr. 2015 (AS 2015 633), vom 26. Febr. 2015 (AS 2015 725), vom
-5. März 2015 (AS 2015 793), vom 6. März 2015 (AS 2015 795) und vom 13. März 2015,
-in Kraft seit 23. März 2015 (AS 2015 931).
+5. März 2015 (AS 2015 793), vom 6. März 2015 (AS 2015 795), vom 13. März 2015 (AS
+2015 931) und vom 31. März 2015, in Kraft seit 2. April 2015 (AS 2015 1011).
 
 916.443.106
 
@@ -319,13 +318,13 @@ und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-2015/342, ABl. L 60 vom 4.3.2015, S. 31.
+2015/526, ABl. L 84 vom 28.3.2015, S. 30.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
 zuletzt geändert durch Durchführungsbeschluss 2014/891/EU,
-ABl. L 353 vom 10.12.2014, S. 17
+ABl. L 353 vom 10.12.2014, S. 17.
 
 5. Rinderembryonen
 
@@ -816,7 +815,7 @@ und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-2015/342, ABl. L 60 vom 4.3.2015, S. 31.
+2015/526, ABl. L 84 vom 28.3.2015, S. 30.
 
 8. Rinderembryonen
 
@@ -1564,17 +1563,17 @@ Alle
 Alle
 
 Malzextrakt sowie Lebensmittelzubereitun- Nur Fleisch-, Milch oder
-gen aus Mehl, Grütze, Griess, Stärke oder Molkereiprodukte enthaltende Zubereitungen
-Malzextrakt
-Nur Fleisch-, Milch oder
+gen aus Mehl, Grütze, Griess, Stärke oder Molkereiprodukte enthalMalzextrakt
+tende Zubereitungen
 Teigwaren, z.B. Spaghetti, Makkaroni,
+Nur Fleisch-, Milch oder
 Nudeln, Lasagne, Gnocchi, Ravioli,
 Molkereiprodukte enthalCannelloni oder Couscous
 tende Zubereitungen
-Nur Fleisch-, Milch oder
 Brot, Kuchen, Biscuits und andere
-Molkereiprodukte enthalBackwaren
-tende Zubereitungen
+Nur Fleisch-, Milch oder
+Backwaren
+Molkereiprodukte enthaltende Zubereitungen
 
 23
 
