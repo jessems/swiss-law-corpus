@@ -4,8 +4,8 @@ sr: "0.211.213.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620"
 title: "Convenzione del 2 ottobre 1973 sulla legge applicabile alle obbligazioni alimentari"
 lang: "it"
-version: "2012-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620/20121008/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1620_1620_1620-20121008-it-pdf-a.pdf"
+version: "2015-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620/20150402/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1620_1620_1620-20150402-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 4 marzo 19762
 Istrumento di ratificazione depositato dalla Svizzera il 18 maggio 1976
 Entrata in vigore per la Svizzera il 1° ottobre 1977
 
-(Stato 8 ottobre 2012)
+(Stato 2 aprile 2015)
 
 Gli Stati firmatari della presente Convenzione,
 Desiderosi di stabilire disposizioni comuni concernenti la legge applicabile alle
@@ -29,7 +29,7 @@ Desiderosi di coordinare queste disposizioni e quelle della Convenzione del 24 o
 hanno deciso di concludere una Convenzione a tal fine e hanno convenuto le
 seguenti disposizioni:
 
-Capitolo I
+Capitolo I:
 Campo d’applicazione della convenzione
 Art. 1
 La presente Convenzione si applica alle obbligazioni alimentari derivanti da rapporti
@@ -43,8 +43,7 @@ La legge designata dalla Convenzione s’applica indipendentemente da qualsiasi 
 
 RU 1977 1620; FF 1975 II 1365
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 del DF del 4 mar. 1976 (RU 1976 1557).
 3
@@ -56,7 +55,7 @@ RS 0.211.221.431
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
-Capitolo II
+Capitolo II:
 Legge applicabile
 Art. 4
 La legge interna della dimora abituale del creditore di alimenti regge le obbligazioni
@@ -92,7 +91,7 @@ se, in quale misura e a chi il creditore può chiedere gli alimenti;
 
 chi è ammesso a proporre l’azione alimentare e quali sono i termini per proporla;
 
-Legge applicabile alle obbligazioni alimentari
+L applicabile alle obbligazioni alimentari. Conv.
 
 3.
 
@@ -107,7 +106,7 @@ se manifestamente incompatibile con l’ordine pubblico.
 Tuttavia, anche se la legge applicabile dispone altrimenti, nella determinazione dell’ammontare della prestazione alimentare deve essere tenuto conto dei bisogni del
 creditore e delle risorse del debitore.
 
-Capitolo III
+Capitolo III:
 Disposizioni diverse
 Art. 12
 La Convenzione non si applica agli alimenti rivendicati in uno Stato contraente per il
@@ -169,7 +168,7 @@ La Convenzione non deroga agli strumenti internazionali di cui uno Stato contrae
 è o sarà partecipe e contenenti disposizioni sulle materie disciplinate nella presente
 Convenzione.
 
-Capitolo IV
+Capitolo IV:
 Disposizioni finali
 Art. 20
 La Convenzione è aperta alla firma degli Stati Membri della Conferenza dell’Aia di
@@ -183,7 +182,7 @@ Paesi Bassi.
 
 RS 0.211.221.431
 
-Legge applicabile alle obbligazioni alimentari
+L applicabile alle obbligazioni alimentari. Conv.
 
 0.211.213.01
 
@@ -290,7 +289,7 @@ le disdette di cui all’articolo 26;
 le riserve previste negli articoli 13 a 15 e 24 e il ritiro delle riserve previsto
 nell’articolo 24.
 
-Legge applicabile alle obbligazioni alimentari
+L applicabile alle obbligazioni alimentari. Conv.
 
 0.211.213.01
 
@@ -307,13 +306,11 @@ momento della sua Dodicesima sessione.
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
-Campo d’applicazione l’8 ottobre 20126
+Campo d’applicazione il 2 aprile 20156
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-
-Entrata in vigore
 
 Albania
 Andorra*
@@ -351,7 +348,7 @@ Turchia*
 12 dicembre
 12 dicembre
 
-2011
+2011 A
 2011 A
 2001 A
 1977
@@ -365,19 +362,25 @@ Turchia*
 1980
 1980
 
-1° dicembre
+1° novembre 2011
 1° luglio
-1° gennaio
+2012
+1° gennaio 2002
 1° ottobre
+1977
 1° aprile
-1° settembre
-1° settembre
-1° gennaio
-1° settembre
-1° gennaio
+1987
+1° settembre 1986
+1° settembre 2003
+1° gennaio 1982
+1° settembre 2001
+1° gennaio 1982
 1° marzo
+1981
 1° marzo
+1981
 1° marzo
+1981
 
 12 dicembre
 12 dicembre
@@ -409,21 +412,11 @@ Turchia*
 1977
 1° novembre 1983
 
-2012
-2012
-2002
-1977
-1987
-1986
-2003
-1982
-2001
-1982
-1981
-1981
-1981
+*
 
-* Riserve e dichiarazioni.
+Entrata in vigore
+
+Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
 dell’Aja: www.hcch.net/index_fr.php ottenuto presso la Direzione del diritto internazionale
@@ -443,7 +436,8 @@ cittadini svizzeri e il debitore dimori abitualmente in Svizzera.
 
 8
 
-RU 1977 1627, 1982 666, 1983 1435, 1987 428 836, 1993 2436, 2004 3221 e 2012 5601.
+RU 1977 1620, 1982 666, 1983 1435, 1987 428 836, 1993 2436, 2004 3221, 2012 5601 e
+2015 1171.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 Art. 1 cpv. 1 del DF del 4 mar. 1976 (RU 1976 1557).
