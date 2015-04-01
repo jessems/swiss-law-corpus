@@ -4,14 +4,13 @@ sr: "0.211.213.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620"
 title: "Convention du 2 octobre 1973 sur la loi applicable aux obligations alimentaires"
 lang: "fr"
-version: "2012-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620/20121008/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1620_1620_1620-20121008-fr-pdf-a.pdf"
+version: "2015-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620/20150402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1620_1620_1620-20150402-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.211.213.01
+Texte original
 
 Convention
 sur la loi applicable aux obligations alimentaires
@@ -20,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 4 mars 19761
 Instrument de ratification déposé par la Suisse le 18 mai 1976
 Entrée en vigueur pour la Suisse le 1er octobre 1977
 
-(Etat le 8 octobre 2012)
+(Etat le 2 avril 2015)
 
 Les Etats signataires de la présente Convention,
 désirant établir des dispositions communes concernant la loi applicable aux obligations alimentaires envers les adultes,
@@ -81,7 +80,7 @@ Le droit d’une institution publique d’obtenir le remboursement de la prestat
 
 2
 
-Loi applicable aux obligations alimentaires
+Loi applicable aux obligations alimentaires. Conv.
 
 0.211.213.01
 
@@ -176,7 +175,7 @@ par la présente Convention.
 
 RS 0.211.221.431
 
-Loi applicable aux obligations alimentaires
+Loi applicable aux obligations alimentaires. Conv.
 
 0.211.213.01
 
@@ -255,7 +254,7 @@ La dénonciation n’aura d’effet qu’à l’égard de l’Etat qui l’aura 
 
 6
 
-Loi applicable aux obligations alimentaires
+Loi applicable aux obligations alimentaires. Conv.
 
 0.211.213.01
 
@@ -307,11 +306,13 @@ international privé lors de sa Douzième session.
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Champ d’application de la convention le 8 octobre 20125
+Champ d’application de la convention le 2 avril 20155
 Etats parties
 
 Ratification
 Adhésion (A)
+
+Entrée en vigueur
 
 Albanie
 Allemagne*
@@ -350,7 +351,7 @@ Turquie*
 12 décembre
 12 décembre
 
-2011
+2011 A
 1987
 2011 A
 1986
@@ -365,7 +366,7 @@ Turquie*
 1980
 1980
 
-1er décembre
+1er novembre
 1er avril
 1er juillet
 1er octobre
@@ -380,7 +381,7 @@ Turquie*
 1er mars
 1er mars
 
-2012
+2011
 1987
 2012
 1986
@@ -423,13 +424,9 @@ Turquie*
 1977
 1983
 
-*
-
-Entrée en vigueur
-
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations, à l’exception de la réserve de la Suisse ne sont pas publiées
-au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site
+* Réserves et déclarations, voir ci-après.
+Les réserves et déclarations, à l’exception de la réserve de la Suisse ne sont pas publiées au
+RO. Les textes en français et en anglais pourront être consultés à l’adresse du site
 Internet de la Conférence de la Haye: www.hcch.net/index_fr.php ou obtenus à la
 Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
@@ -447,7 +444,8 @@ suisse et que le débiteur a sa résidence habituelle en Suisse.
 
 8
 
-RO 1977 1627, 1982 666, 1983 1435, 1987 428 836, 1993 2436, 2004 3221 et 2012 5601.
+RO 1977 1627, 1982 666, 1983 1435, 1987 428 836, 1993 2436, 2004 3221, 2012 5601,
+2015 1171.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 Art. 1 al. 1 de l’AF du 4 mars 1976 (RO 1976 1557)
