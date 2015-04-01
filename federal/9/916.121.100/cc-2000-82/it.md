@@ -4,8 +4,8 @@ sr: "916.121.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/82"
 title: "Ordinanza dell'UFAG del 12 gennaio 2000 concernente la determinazione di periodi e termini nonché la liberazione di quantitativi parziali dei contingenti doganali per l'importazione di verdura e frutta fresche nonché di fiori recisi freschi (Ordinanza sulla liberazione secondo l'OIEVFF)"
 lang: "it"
-version: "2015-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20150303/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20150303-it-pdf-a.pdf"
+version: "2015-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20150402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20150402-it-pdf-a.pdf"
 format: "pdf"
 ---
 
