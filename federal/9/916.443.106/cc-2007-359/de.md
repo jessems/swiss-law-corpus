@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2015-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150402/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150402-de-pdf-a.pdf"
+version: "2015-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150403/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150403-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 2. April 2015)
+vom 16. Mai 2007 (Stand am 3. April 2015)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -254,8 +254,8 @@ vom 24. Sept. 2014 (AS 2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 10. Nov.
 4679), vom 17. Dez. 2014 (AS 2014 4683), vom 4. Dez. 2014 (AS 2014 4517), vom 17.
 Dez. 2014 (AS 2015 43), vom 9. Febr. 2015 (AS 2015 561), vom 10. Febr. 2015 (AS
 2015 565), vom 17. Febr. 2015 (AS 2015 633), vom 26. Febr. 2015 (AS 2015 725), vom
-5. März 2015 (AS 2015 793), vom 6. März 2015 (AS 2015 795), vom 13. März 2015 (AS
-2015 931) und vom 31. März 2015, in Kraft seit 2. April 2015 (AS 2015 1011).
+5. März 2015 (AS 2015 793), vom 13. März 2015 (AS 2015 931), vom 31. März 2015
+(AS 2015 1011) und vom 1. April 2015, in Kraft seit 3. April 2015 (AS 2015 1047).
 
 916.443.106
 
@@ -269,17 +269,17 @@ EU-Erlass
 behandelte Mägen, Blasen
 und Därme für den menschlichen Verzehr
 
-Entscheidung 2007/777/EG der Kommission vom
-29. November 2007 zur Festlegung der Tiergesundheits- und
-Hygienebedingungen und der Musterveterinärbescheinigungen
-für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
+Entscheidung 2007/777/EG der Kommission vom 29. November 2007 zur Festlegung der Tiergesundheits- und Hygienebedingungen und der Musterveterinärbescheinigungen für die
+Einfuhr bestimmter Fleischerzeugnisse und behandelter
 Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
-zuletzt geändert durch Durchführungsbeschluss (EU)2015/349,
-ABl. L 60 vom 4.3.2015, S. 68.
-Entscheidung 2007/453/EG der Kommission vom
-29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSERisiko, ABl. L 172 vom 30.6.2007, S. 84;
+zuletzt geändert durch Durchführungsbeschluss (EU)
+2015/536, ABl. L 86 vom 31.3.2015, S. 154.
+Entscheidung 2007/453/EG der Kommission vom 29. Juni
+2007 zur Festlegung des BSE-Status von Mitgliedstaaten,
+Drittländern oder Gebieten davon nach ihrem BSE-Risiko,
+ABl. L 172 vom 30.6.2007, S. 84;
 zuletzt geändert durch Durchführungsbeschluss 2013/429/EU,
 ABl. L 217 vom 13.8.2013, S. 37.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
@@ -942,15 +942,12 @@ EU-Erlass
 behandelte Mägen, Blasen
 und Därme für den menschlichen Verzehr
 
-Entscheidung 2007/777/EG der Kommission vom
-29. November 2007 zur Festlegung der Tiergesundheits- und
-Hygienebedingungen und der Musterveterinärbescheinigungen
-für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
-Mägen, Blasen und Därme für den menschlichen Verzehr aus
-Drittländern sowie zur Aufhebung der Entscheidung
-2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
-zuletzt geändert durch Durchführungsbeschluss (EU) 2015/349,
-ABl. L 60 vom 4.3.2015, S. 68.
+Entscheidung 2007/777/EG der Kommission vom 29. November 2007 zur Festlegung der Tiergesundheits- und Hygienebedingungen und der Musterveterinärbescheinigungen für die
+Einfuhr bestimmter Fleischerzeugnisse und behandelter Mägen,
+Blasen und Därme für den menschlichen Verzehr aus Drittländern sowie zur Aufhebung der Entscheidung 2005/432/EG,
+ABl. L 312 vom 30.11.2007, S. 49;
+zuletzt geändert durch Durchführungsbeschluss (EU) 2015/536,
+ABl. L 86 vom 31.3.2015, S. 154.
 
 17. Fleischzubereitungen
 
