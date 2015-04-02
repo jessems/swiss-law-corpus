@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150402-fr-pdf-a.pdf"
+version: "2015-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150403/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150403-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 2 avril 2015)
+du 16 mai 2007 (Etat le 3 avril 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -271,9 +271,9 @@ du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
 du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014 (RO 2014 4517), du 17 déc. 2014
 (RO 2015 43), du 9 fév. 2015 (RO 2015 561), du 10 fév. 2015 (RO 2015 565), du
 17 fév. 2015 (RO 2015 633), du 26 fév. 2015, en vigueur depuis le 28 dév. 2015
-(RO 2015 725), du 5 mars 2015 (RO 2015 793), du 6 mars 2015 (RO 2015 795), du
-13 mars 2015 (RO 2015 931) et du 31 mars 2015, en vigueur depuis le 2 avr. 2015
-(RO 2015 1011).
+(RO 2015 725), du 5 mars 2015 (RO 2015 793), du 13 mars 2015 (RO 2015 931), du 31
+mars 2015 (RO 2015 1011) et du 1er avr. 2015, en vigueur depuis le 3 avr. 2015
+(RO 2015 1047).
 
 916.443.106
 
@@ -295,9 +295,9 @@ l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
 modifiée en dernier lieu par la décision d’exécution (UE)
-2015/349, JO L 60 du 4.3.2015, p. 68.
+2015/536, JO L 86 du 31.3.2015, p. 154.
 Décision 2007/453/CE de la Commission du 29 juin 2007
-déterminant le statut au regard de l’ESB des États membres ou
+déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
 modifiée en dernier lieu par la décision d’exécution
@@ -994,10 +994,10 @@ Décision 2007/777/CE de la Commission du
 29 novembre 2007 établissant les conditions sanitaires et
 de police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
-d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant
-la décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
+d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
+décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
 modifiée en dernier lieu par la décision d’exécution (UE)
-2015/349, JO L 60 du 4.3.2015, p. 68.
+2015/536, JO L 86 du 31.3.2015, p. 154.
 
 17. préparations de viandes
 
