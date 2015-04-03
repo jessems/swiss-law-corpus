@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Convention internationale du 2 décembre 1946 pour la réglementation de la chasse à la baleine (avec annexe)"
 lang: "fr"
-version: "2013-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20130415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20130415-fr-pdf-a.pdf"
+version: "2015-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20150404/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20150404-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,27 +20,30 @@ Approuvée par l’Assemblée fédérale le 4 mars 19802
 Adhésion de la Suisse notifiée le 29 mai 1980
 Entrée en vigueur pour la Suisse le 29 mai 1980
 
-(Etat le 15 avril 2013)
+(Etat le 4 avril 2015)
 
 Les Gouvernements dont les représentants dûment autorisés ont signé la présente
 Convention,
-Reconnaissant que les nations du monde ont intérêt à sauvegarder, au profit des générations futures, les grandes ressources naturelles représentées par l’espèce baleinière;
-Considérant que, depuis son début, la chasse à la baleine a donné lieu à l’exploitation excessive d’une zone après l’autre et à la destruction immodérée d’une espèce
-après l’autre, au point il est essentiel de protéger toutes les espèces de baleines
-contre la prolongation d’abus de cette nature;
-Reconnaissant qu’une réglementation appropriée de la chasse à la baleine serait de
+reconnaissant que les nations du monde ont intérêt à sauvegarder, au profit des générations futures, les grandes ressources naturelles représentées par l’espèce baleinière;
+considérant que, depuis son début, la chasse à la baleine a donné lieu à l’exploitation
+excessive d’une zone après l’autre et à la destruction immodérée d’une espèce après
+l’autre, au point il est essentiel de protéger toutes les espèces de baleines contre la
+prolongation d’abus de cette nature;
+reconnaissant qu’une réglementation appropriée de la chasse à la baleine serait de
 nature à assurer un accroissement naturel des peuplements baleiniers, ce qui permettrait d’augmenter le nombre des baleines pouvant être capturées sans compromettre ces ressources naturelles;
-Reconnaissant qu’il est dans l’intérêt général de faire en sorte que les peuplements
+reconnaissant qu’il est dans l’intérêt général de faire en sorte que les peuplements
 baleiniers atteignent leur niveau optimum aussi rapidement que possible, sans provoquer une pénurie plus ou moins généralisée sur les plans économique et alimentaire;
-Reconnaissant que, pour atteindre ces objectifs, il faut limiter les opérations de
-chasse aux espèces qui sont le mieux à même de supporter une exploitation, de manière à donner à certains peuplements baleiniers actuellement insuffisants le temps
-de se reconstituer;
-Désirant instituer un système de réglementation internationale de la chasse à la baleine qui soit de nature à assurer d’une manière appropriée et efficace la conservation et l’accroissement des peuplements baleiniers, sur la base des principes incorpo
+reconnaissant que, pour atteindre ces objectifs, il faut limiter les opérations de chasse
+aux espèces qui sont le mieux à même de supporter une exploitation, de manière à
+donner à certains peuplements baleiniers actuellement insuffisants le temps de se
+reconstituer;
+désirant instituer un système de réglementation internationale de la chasse à la baleine qui soit de nature à assurer d’une manière appropriée et efficace la conservation et l’accroissement des peuplements baleiniers, sur la base des principes incorpo
 rés dans les dispositions de l’Accord international pour la réglementation de la
 chasse à la baleine, signé à Londres le 8 juin 1937, et des protocoles audit Accord,
 signés à Londres le 24 juin 1938 et le 26 novembre 1945, et
-Ayant décidé de conclure une convention destinée à assurer la conservation appropriée des peuplements baleiniers et voulant ainsi donner à l’industrie baleinière la
+ayant décidé de conclure une convention destinée à assurer la conservation appropriée des peuplements baleiniers et voulant ainsi donner à l’industrie baleinière la
 possibilité de se développer d’une manière méthodique,
+
 RO 1980 1072; FF 1979 III 631
 1
 Traduction du texte original anglais.
@@ -54,6 +57,7 @@ Art. 1er de l’AF du 4 mars 1980 (RO 1980 1071)
 Chasse
 
 sont convenus des dispositions suivantes:
+
 Art. I
 1. La présente Convention comprend l’annexe jointe, qui en fait partie intégrante.
 Toutes mentions de la «Convention» viseront également ladite annexe, soit dans sa
@@ -93,15 +97,14 @@ sera requise pour les décisions prises en vertu de l’article V. Le règlement
 pourra disposer que les décisions pourront être prises autrement qu’au cours des
 séances de la Commission.
 3. La Commission pourra désigner son secrétaire et son personnel.
-
 3
 
 2
 
-Modifié par le Protocole du 19 novembre 1956 à la Convention internationale pour la
+Modifié par le Prot. du 19 nov. 1956 à la Convention internationale pour la
 réglementation de la chasse à la baleine.
 
-Réglementation de la chasse à la baleine. Conv. internat.
+Réglementation de la chasse à la baleine. Conv. internationale
 
 0.922.74
 
@@ -234,7 +237,7 @@ objection contre la modification, à tout moment avant l’expiration de ce
 Modifié par le Protocole du 19 novembre 1956 à la Convention internationale pour la
 réglementation de la chasse à la baleine.
 
-Réglementation de la chasse à la baleine. Conv. internat.
+Réglementation de la chasse à la baleine. Conv. internationale
 
 0.922.74
 
@@ -307,7 +310,7 @@ de Grande-Bretagne et d’Irlande du Nord et des Etats-Unis d’Amérique, auron
 
 6
 
-Réglementation de la chasse à la baleine. Conv. internat.
+Réglementation de la chasse à la baleine. Conv. internationale
 
 0.922.74
 
@@ -346,12 +349,12 @@ Annexe5
 
 8
 
-Non publiées au RO, cette annexe et ses modifications ne figurent pas dans le présent
-recueil. On peut en obtenir le texte original anglais auprès de l’Office vétérinaire fédéral,
-3003 Berne. (Voir RO 1980 1072, 1982 168, 2003 3831, 2011 833, 2012 4547, 2013
-1245).
+Cette annexe et ses mod. ne sont publiées ni au RO ni au RS (RO 1980 1072, 1982 168,
+2003 3831, 2011 833, 2012 4547, 2013 1245 3041, 2015 1243). On peut en obtenir le
+texte original anglais de l’annexe et de ses mod. auprès de Office fédéral de la sécurité
+alimentaire et des affaires vétérinaires, 3003 Berne.
 
-Réglementation de la chasse à la baleine. Conv. internat.
+Réglementation de la chasse à la baleine. Conv. internationale
 
 0.922.74
 
@@ -805,9 +808,7 @@ Saint-Marin**
 
 Entrée en vigueur
 
-0.922.74
-
-Réglementation de la chasse à la baleine. Conv. internat.
+Réglementation de la chasse à la baleine. Conv. internationale
 
 Etats parties
 
@@ -842,6 +843,8 @@ Uruguay
 
 *
 **
+
+0.922.74
 
 Entrée en vigueur
 

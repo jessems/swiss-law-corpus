@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Internationales Übereinkommen vom 2. Dezember 1946 zur Regelung des Walfangs (mit Anhang)"
 lang: "de"
-version: "2013-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20130415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20130415-de-pdf-a.pdf"
+version: "2015-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20150404/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20150404-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 4. März 19802
 Beitritt der Schweiz notifiziert am 29. Mai 1980
 In Kraft getreten für die Schweiz am 29. Mai 1980
 
-(Stand am 15. April 2013)
+(Stand am 4. April 2015)
 
 Die Regierungen, deren ordnungsgemäss bevollmächtigte Vertreter dieses Übereinkommen unterzeichnet haben,
 in Anerkennung des Interesses, das die Nationen der Welt daran haben, den kommenden Generationen den grossen natürlichen Reichtum zu erhalten, den die Walbestände darstellen;
@@ -279,9 +279,9 @@ Jagd
 2. Für Wale, deren Fang durch dieses Übereinkommen verboten ist, wird den Harpunierern und Mannschaften von Walfängern keine Fangprämie oder andere Vergütung bezahlt.
 3. Die Strafverfolgung von Verletzungen dieses Übereinkommens und von Verstössen dagegen wird von der Regierung eingeleitet, unter deren Gerichtsbarkeit die
 Straftat fällt.
-4. Jede vertragschliessende Regierung übermittelt der Kommission eine ausführliche Darstellung jedes von ihren Inspektoren berichteten Verstosses gegen die Bestimmungen dieses Übereinkommens durch Personen oder Schiffe unter der Gerichtsbarkeit dieser Regierung. Dieser Bericht soll auch eine Darlegung der
-Massnahmen, die im Zusammenhang mit dem Verstoss ergriffen wurden, und der
-ausgesprochenen Strafen enthalten.
+4. Jede vertragschliessende Regierung übermittelt der Kommission eine ausführliche Darstellung jedes von ihren Inspektoren berichteten Verstosses gegen die Bestimmungen dieses Übereinkommens durch Personen oder Schiffe unter der Gerichtsbarkeit dieser Regierung. Dieser Bericht soll auch eine Darlegung der Massnahmen,
+die im Zusammenhang mit dem Verstoss ergriffen wurden, und der ausgesprochenen
+Strafen enthalten.
 Art. X
 1. Dieses Übereinkommen unterliegt der Ratifizierung; die Ratifikationsurkunden
 werden bei der Regierung der Vereinigten Staaten von Amerika hinterlegt.
@@ -338,8 +338,9 @@ Anhang5
 8
 
 Dieser Anhang und seine Änd. werden in der AS nicht veröffentlicht. Der englische
-Originaltext ist beim Bundesamt für Veterinärwesen, 3003 Bern, erhältlich
-(s. AS 1980 1072, 1982 168, 2003 3831, 2011 833, 2012 4547 und 2013 1245).
+Originaltext ist beim Bundesamt für Lebensmittelsicherheit und Veterinärwesen,
+3003 Bern, erhältlich (s. AS 1980 1072, 1982 168, 2003 3831, 2011 833, 2012 4547,
+2013 1245, Bezeichnungsänderung des Bundesamts in AS 2013 3041, AS 2015 1243).
 
 0.922.74
 
@@ -867,7 +868,6 @@ Inkrafttreten
 
 * Vorbehalte und Erklärungen siehe hiernach.
 ** Einwendungen siehe hiernach.
-
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
 englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
 3003 Bern, bezogen werden.

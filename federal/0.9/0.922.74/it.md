@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Convenzione internazionale del 2 dicembre 1946 che regola la caccia alla balena (con All.)"
 lang: "it"
-version: "2013-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20130415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20130415-it-pdf-a.pdf"
+version: "2015-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20150404/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20150404-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 4 marzo 19802
 Adesione svizzera notificata il 29 maggio 1980
 Entrata in vigore per la Svizzera il 29 maggio 1980
 
-(Stato 15 aprile 2013)
+(Stato 4 aprile 2015)
 
 I Governi, i cui rappresentanti debitamente autorizzati hanno firmato la presente
 Convenzione,
@@ -47,7 +47,7 @@ baleniera la possibilità di svilupparsi in maniera metodica,
 hanno convenuto quanto segue:
 RU 1980 1072; FF 1979 III 603
 1
-Traduzione dal testo originale inglese.
+Dal testo originale inglese.
 2
 Art. 1 del DF del 4 mar. 1980 (RU 1980 1071).
 
@@ -361,9 +361,9 @@ Allegato6
 8
 
 La versione riveduta dell’all. alla Conv., modificata nell’estate 1981, il 14 ott. 2002,
-il 14 lug. 2011 ed il 6 lug. 2012, non è pubblicata nella RS. Il testo originale inglese può
-essere ottenuto all’Ufficio veterinario federale, 3000 Berna (RU 1980 1072, 1982 168,
-2003 3831, 2011 833, 2012 4547 e 2013 1245).
+il 14 lug. 2011, il 6 lug. 2012 ed il 7 ott. 2014 in vigore, per tutti gli Stati parte eccezion
+fatta per la Repubblica Ceca, dal 4 apr. 2015, non è pubblicata nella RU (RU 1980 1072,
+1982 168, 2003 3831, 2011 833, 2012 4547, 2013 1245 3041 e 2015 1243). Il testo originale, in inglese, è disponibile presso l’Ufficio federale della sicurezza alimentare e di veterinaria, 3003 Berna.
 
 0.922.74
 
@@ -413,6 +413,7 @@ Giappone
 Grenada
 Guatemala
 Guinea
+Guinea-Bissau
 
 21 luglio
 18 maggio
@@ -452,6 +453,7 @@ Guinea
 7 aprile
 16 maggio
 21 giugno
+29 maggio
 
 7
 
@@ -495,6 +497,7 @@ Entrata in vigore
 1993 A
 2006 A
 2000 A
+2007 A
 
 21 luglio
 18 maggio
@@ -534,6 +537,7 @@ Entrata in vigore
 7 aprile
 16 maggio
 21 giugno
+29 maggio
 
 1982
 1960
@@ -573,6 +577,7 @@ Entrata in vigore
 1993
 2006
 2000
+2007
 
 RU 1980 1072, 1982 168 1872, 1984 610, 1985 1862, 1989 1573, 1992 940, 2003 3831,
 2009 695 5387, 2012 4547 e 2013 1245.
@@ -590,7 +595,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Guinea-Bissau
 India
 Irlanda
 Islanda*
@@ -635,8 +639,8 @@ San Marino**
 Senegal
 Slovacchia
 Slovenia
+Spagna**
 
-29 maggio
 9 marzo
 2 gennaio
 10 ottobre
@@ -663,7 +667,6 @@ Slovenia
 9 gennaio
 14 giugno
 
-2007 A
 1981 A
 1985 A
 2002 A
@@ -690,7 +693,6 @@ Slovenia
 1986
 1977 A
 
-29 maggio
 9 marzo
 2 gennaio
 10 ottobre
@@ -717,7 +719,6 @@ Slovenia
 1° gennaio
 14 giugno
 
-2007
 1981
 1985
 2002
@@ -762,6 +763,7 @@ Slovenia
 15 luglio
 22 marzo
 20 settembre
+6 luglio
 
 1977 A
 1977 A
@@ -781,6 +783,7 @@ Slovenia
 1982 A
 2005 A
 2006 A
+1979 A
 
 14 giugno
 14 giugno
@@ -800,6 +803,7 @@ Slovenia
 15 luglio
 22 marzo
 20 settembre
+6 luglio
 
 1977
 1977
@@ -819,6 +823,7 @@ Slovenia
 1982
 2005
 2006
+1979
 
 10
 
@@ -833,7 +838,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Spagna**
 Stati Uniti
 Sudafrica
 Suriname
@@ -845,7 +849,6 @@ Tuvalu
 Ungheria
 Uruguay
 
-6 luglio
 18 luglio
 5 maggio
 14 luglio
@@ -862,7 +865,6 @@ Uruguay
 
 Entrata in vigore
 
-1979 A
 1947
 1948
 2004 A
@@ -874,7 +876,6 @@ Entrata in vigore
 2004 A
 2007 A
 
-6 luglio
 10 novembre
 10 novembre
 14 luglio
@@ -886,7 +887,6 @@ Entrata in vigore
 1° giugno
 27 settembre
 
-1979
 1948
 1948
 2004
@@ -898,11 +898,11 @@ Entrata in vigore
 2004
 2007
 
-Riserve ed obiezioni.
-Dichiarazione.
+Riserve e dichiarazioni.
+Obiezioni.
 Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
-possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
-Sezione trattati internazionali, 3003 Berna.
+possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE, Sezione
+trattati internazionali, 3003 Berna.
 
 11
 
