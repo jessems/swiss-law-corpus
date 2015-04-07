@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GE"
 number: "B 6 15.04"
-title: "Règlement concernant l’octroi de subventions en faveur de la formation sportive des jeunes"
+title: "Règlement concernant l’octroi de subventions en faveur de la formation sportive des jeunes --> C 1 50.04"
 lang: "fr"
-version: "2014-08-27"
-source: "https://www.lexfind.ch/tolv/173425/fr"
+version: "2015-04-08"
+source: "https://www.lexfind.ch/tolv/173426/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31237"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ du 16 janvier 1985
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale encourageant la gymnastique et les sports, du 17 mars 1972 (ci-après : la loi fédérale);
 vu l’ordonnance concernant « Jeunesse et Sport », du 10 novembre 1980;
-vu l’article 6 de la loi sur l’encouragement aux sports, du 13 septembre 1984,
+vu l’article 7 de la loi sur le sport, du 14 mars 2014, (4)
 arrête :
 Art. 1 (1) Principe
 1 L’Etat encourage l’encadrement et l’entraînement sportifs des jeunes âgés de 7 à 9 ans (soit du 1 er janvier de l’année où ils ont 7 ans jusqu’au 31 décembre de l’année où ils
@@ -44,8 +44,8 @@ Les activités sportives doivent se dérouler conformément aux programmes annon
 Art. 6 (3) Financement
 Le département inscrit chaque année au projet de budget de la politique publique et du programme concernés la somme totale nécessaire pour le versement des subventions prévues
 à l’article 3.
-Art. 7 Rapport d’activité
-Le département présente chaque année un rapport d’activité à la commission cantonale des sports; il en est fait mention dans le rapport annuel sur la gestion du Conseil d’Etat.
+Art. 7 (4) Rapport d’activité
+Le département présente chaque année un rapport d’activité au conseil consultatif du sport; il en est fait mention dans le rapport annuel sur la gestion du Conseil d’Etat.
 
 RSG
 
@@ -66,12 +66,15 @@ Entrée en vigueur
 13.06.1994
 18.05.2010
 20.08.2014
+01.04.2015
 
 01.07.1994
 18.05.2010
 27.08.2014
+08.04.2015
 
 Modifications :
 1. n.t. : 1
 2. n.t. : rectification selon 7C/1, B 2 05 (2)
 3. n.t. : 6
+4. n.t. : 3°cons., 7
