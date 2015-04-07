@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/179765/fr"
+version: "2015-04-08"
+source: "https://www.lexfind.ch/tolv/179766/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ a) la conférence de l'instruction publique;
 b) la commission consultative de soutien scolaire aux élèves en difficultés;
 c) la commission cantonale pour l’éducation et l’enseignement artistiques;
 d) la commission consultative du Fonds cantonal d'art contemporain;
-e) la commission cantonale des sports;
+e) le conseil consultatif du sport; (27)
 f) la commission cantonale d’aide au sport;
 g) la commission cantonale de la petite enfance, de l’enfance et de la jeunesse;
 h) la commission consultative d'éducation routière;
@@ -75,7 +75,7 @@ d) la commission d'évaluation de la dangerosité;
 e) la commission consultative de l'intégration;
 f) la commission de la protection de la population;
 g) la commission cantonale de tir;
-h) la commission consultative militaire;
+h) (28)
 i) la commission paritaire de gestion des fonds communaux affectés à l'assainissement, la modernisation et l'entretien des lignes de tir du canton;
 j) la commission pour la protection des biens culturels en cas de conflit armé;
 k) la commission consultative sur le ramonage et les contrôles spécifiques des émanations de fumée;
@@ -108,8 +108,8 @@ b) la commission d’attribution du fonds de compensation instituée par le règ
 c) la commission d'urbanisme;
 d) la commission d'architecture;
 e) la chambre des architectes et des ingénieurs;
-f) la commission d'attribution des subventions à la restauration des bâtiments à vocation d'habitation;
 
+f) la commission d'attribution des subventions à la restauration des bâtiments à vocation d'habitation;
 g) la commission d'attribution instituée par l'article 19 de la loi sur les démolitions, transformations et rénovations de maisons d'habitation;
 h) la commission consultative sur les questions énergétiques;
 i) la commission du standard énergétique;
@@ -200,8 +200,8 @@ Art. 14 Règlement interne
 Une commission peut édicter un règlement interne de fonctionnement lorsque la loi ou le règlement qui l’institue le prévoit.
 Art. 15 Présidence
 La présidence de la commission :
-a) assure la planification des tâches et leur suivi;
 
+a) assure la planification des tâches et leur suivi;
 b) convoque les séances, fixe l’ordre du jour et dirige les débats;
 c) traite les affaires courantes;
 d) représente, cas échéant, la commission.
@@ -281,8 +281,8 @@ par analogie en ce qui concerne le remboursement aux membres de la commission de
 Art. 29 Membres de la fonction publique
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
 Art. 30 Notion d’institution subventionnée
-Est considérée comme institution subventionnée, au sens de l’article 16, alinéa 3, lettre b, de la loi, celle qui perçoit une aide financière ou une indemnité au sens de la loi sur les
 
+Est considérée comme institution subventionnée, au sens de l’article 16, alinéa 3, lettre b, de la loi, celle qui perçoit une aide financière ou une indemnité au sens de la loi sur les
 indemnités et les aides financières, du 15 décembre 2005, pour autant que l’aide financière ou l’indemnité représente plus de la moitié des revenus de l’institution ou dépasse
 100 000 F.
 
@@ -373,6 +373,8 @@ Entrée en vigueur
 05.03.2014
 19.03.2014
 14.01.2015
+01.04.2015
+01.04.2015
 
 29.08.2012
 01.01.2013
@@ -388,6 +390,8 @@ Entrée en vigueur
 12.03.2014
 26.03.2014
 01.01.2015
+08.04.2015
+08.04.2015
 
 Modifications :
 1. n. : 7/k
@@ -420,3 +424,5 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 24. n.t. : 1/d
 25. n. : (d. : 24/9 >> 24/10) 24/9
 26. a. : 6/m
+27. n.t. : 3/e
+28. a. : 4/h
