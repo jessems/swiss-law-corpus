@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Convention internationale du 13 avril 2005 pour la répression des actes de terrorisme nucléaire"
 lang: "fr"
-version: "2014-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20140409/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20140409-fr-pdf-a.pdf"
+version: "2015-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20150409/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20150409-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 juin 20082
 Instrument de ratification déposé par la Suisse le 15 octobre 2008
 Entrée en vigueur pour la Suisse le 14 novembre 2008
 
-(Etat le 9 avril 2014)
+(Etat le 9 avril 2015)
 
 Les Etats parties à la présente Convention,
 ayant présents à l’esprit les buts et principes de la Charte des Nations Unies3 concernant le maintien de la paix et de la sécurité internationales et le développement des
@@ -79,6 +79,7 @@ l’exclusion de certains actes du champ d’application de la Convention n’ex
 ne rend licites des actes par ailleurs illicites et n’empêche pas davantage l’exercice
 de poursuites sous l’empire d’autres lois,
 sont convenus de ce qui suit:
+
 Art. 1
 Aux fins de la présente Convention:
 1. «Matière radioactive» s’entend de toute matière nucléaire ou autre substance
@@ -340,11 +341,9 @@ e)
 l’infraction est commise à bord d’un aéronef exploité par le gouvernement
 dudit Etat.
 
-3. Lors de la ratification, de l’acceptation ou de l’approbation de la présente
-Convention ou de l’adhésion à celle-ci, chaque Etat Partie informe le Secrétaire
-général de l’Organisation des Nations Unies de la compétence qu’il a établie en
-vertu de sa législation nationale conformément au par. 2 du présent article. En cas de
-modification, l’Etat Partie concerné en informe immédiatement le Secrétaire général.
+3. Lors de la ratification, de l’acceptation ou de l’approbation de la présente Convention ou de l’adhésion à celle-ci, chaque Etat Partie informe le Secrétaire général
+de l’Organisation des Nations Unies de la compétence qu’il a établie en vertu de sa
+législation nationale conformément au par. 2 du présent article. En cas de modification, l’Etat Partie concerné en informe immédiatement le Secrétaire général.
 4. Chaque Etat Partie adopte également les mesures qui peuvent être nécessaires
 pour établir sa compétence en ce qui concerne les infractions visées à l’art. 2 dans
 les cas où l’auteur présumé de l’infraction se trouve sur son territoire et où il ne
@@ -518,10 +517,11 @@ il est tenu compte de la période que l’intéressé a passée en détention da
 l’Etat vers lequel il a été transféré aux fins du décompte de la peine à purger
 dans l’Etat à partir duquel il a été transféré.
 
-3. A moins que l’Etat Partie à partir duquel une personne doit être transférée,
-conformément aux dispositions du présent article, ne donne son accord, ladite personne, quelle qu’en soit la nationalité, ne peut pas être poursuivie, détenue ou soumise à d’autres restrictions touchant sa liberté de mouvement sur le territoire de
-l’Etat auquel elle est transférée à raison d’actes ou condamnations antérieures à son
-départ du territoire de l’Etat à partir duquel elle a été transférée.
+3. A moins que l’Etat Partie à partir duquel une personne doit être transférée, conformément aux dispositions du présent article, ne donne son accord, ladite personne,
+quelle qu’en soit la nationalité, ne peut pas être poursuivie, détenue ou soumise à
+d’autres restrictions touchant sa liberté de mouvement sur le territoire de l’Etat
+auquel elle est transférée à raison d’actes ou condamnations antérieures à son départ
+du territoire de l’Etat à partir duquel elle a été transférée.
 Art. 18
 1. Après avoir saisi des matières ou engins radioactifs ou des installations nucléaires
 ou avoir pris d’une autre manière le contrôle de ces matières, engins ou installations
@@ -584,11 +584,11 @@ Etat n’est disposé à recevoir ces matières, engins ou installations conform
 par. 3 du présent article, le sort de ceux-ci fera l’objet d’une décision distincte,
 conformément à la let. b du par. 3 du présent article, prise après consultation entre
 les Etats et les organisations internationales intéressées.
-5. Aux fins des par. 1, 2, 3 et 4 du présent article, l’Etat Partie qui détient des matières ou engins radioactifs ou des installations nucléaires peut demander l’assistance et
-la coopération d’autres Etats Parties, et en particulier des Etats Parties concernés, et
-des organisations internationales compétentes, en particulier l’Agence internationale
-de l’énergie atomique. Les Etats Parties et les organisations internationales compétentes sont encouragés à fournir dans toute la mesure possible une assistance en
-application des dispositions du présent paragraphe.
+5. Aux fins des par. 1, 2, 3 et 4 du présent article, l’Etat Partie qui détient des matières ou engins radioactifs ou des installations nucléaires peut demander l’assistance
+et la coopération d’autres Etats Parties, et en particulier des Etats Parties concernés,
+et des organisations internationales compétentes, en particulier l’Agence internationale de l’énergie atomique. Les Etats Parties et les organisations internationales
+compétentes sont encouragés à fournir dans toute la mesure possible une assistance
+en application des dispositions du présent paragraphe.
 11
 
 0.353.23
@@ -664,9 +664,7 @@ Etats Parties à une conférence, qui ne s’ouvrira au plus tôt que trois mois
 l’envoi des convocations.
 3. La conférence ne néglige aucun effort pour que les amendements soient adoptés
 par consensus. Au cas où elle ne peut y parvenir, les amendements sont adoptés à la
-majorité des deux tiers de tous les Etats Parties. Tout amendement adopté à la
-Conférence est immédiatement communiqué par le dépositaire à tous les Etats
-Parties.
+majorité des deux tiers de tous les Etats Parties. Tout amendement adopté à la Conférence est immédiatement communiqué par le dépositaire à tous les Etats Parties.
 
 13
 
@@ -701,7 +699,7 @@ Répression des actes de terrorisme nucléaire. Conv. internationale
 
 0.353.23
 
-Champ d’application le 9 avril 20144
+Champ d’application le 9 avril 20154
 Etats parties
 
 Ratification
@@ -730,11 +728,13 @@ Macao
 Chypre
 Comores
 Congo (Kinshasa)
+Corée (Sud)
 Costa Rica*
 Côte d’Ivoire
 Croatie
 Cuba*
 Danemarka
+Djibouti
 El Salvador*
 Emirats arabes unis*
 Espagne
@@ -744,8 +744,6 @@ France
 Gabon
 Géorgie*
 Guinée-Bissau
-Hongrie
-Iles Salomon
 
 25 mars
 9 mai
@@ -770,11 +768,13 @@ Iles Salomon
 28 janvier
 12 mars
 23 septembre
+29 mai
 21 février
 12 mars
 30 mai
 17 juin
 20 mars
+25 avril
 27 novembre
 10 janvier
 22 février
@@ -784,8 +784,6 @@ Iles Salomon
 1er octobre
 23 avril
 6 août
-12 avril
-24 septembre
 
 4
 
@@ -814,11 +812,13 @@ Entrée en vigueur
 2008
 2007 A
 2010 A
+2014
 2013
 2012 A
 2007
 2009 A
 2007
+2014
 2006
 2008 A
 2007
@@ -828,8 +828,6 @@ Entrée en vigueur
 2007
 2010 A
 2008 A
-2007
-2009 A
 
 24 avril
 7 juillet
@@ -854,11 +852,13 @@ Entrée en vigueur
 27 février
 7 juillet
 23 octobre
+28 juin
 23 mars
 11 avril
 7 juillet
 17 juillet
 7 juillet
+25 mai
 7 juillet
 9 février
 7 juillet
@@ -868,8 +868,6 @@ Entrée en vigueur
 31 octobre
 23 mai
 5 septembre
-7 juillet
-24 octobre
 
 2013
 2007
@@ -894,11 +892,13 @@ Entrée en vigueur
 2008
 2007
 2010
+2014
 2013
 2012
 2007
 2009
 2007
+2014
 2007
 2008
 2007
@@ -908,10 +908,8 @@ Entrée en vigueur
 2007
 2010
 2008
-2007
-2009
 
-RO 2009 493, 2009 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989.
+RO 2009 493, 2009 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989, 2015 1123.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -926,7 +924,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Hongrie
+Iles Salomon
 Inde*
+Indonésie*
 Iraq
 Japon
 Jamaïque
@@ -962,17 +963,17 @@ Paraguay
 Pays-Bas** b
 Pérou
 Pologne
+Portugal
 Qatar*
 République centrafricaine
 République dominicaine
 République tchèque**
 Roumanie
-Royaume-Uni
-Russie*
-Saint-Vincent-et-les Grenadines*
-Sainte-Lucie*
 
+12 avril
+24 septembre
 1er décembre
+30 septembre
 13 mai
 3 août
 27 décembre
@@ -1008,21 +1009,21 @@ Sainte-Lucie*
 30 juin
 29 mai
 8 avril
+25 septembre
 15 janvier
 19 février
 11 juin
 25 juillet
 24 janvier
-24 septembre
-29 janvier
-8 juillet
-12 novembre
 
 16
 
 Entrée en vigueur
 
+2007
+2009 A
 2006
+2014 A
 2013 A
 2007
 2013
@@ -1059,16 +1060,16 @@ Entrée en vigueur
 2009
 2010
 2014
+2014
 2008 A
 2008 A
 2006
 2007
-2009
-2007
-2010 A
-2012 A
 
 7 juillet
+24 octobre
+7 juillet
+30 octobre
 12 juin
 2 septembre
 26 janvier
@@ -1104,17 +1105,17 @@ Entrée en vigueur
 30 juillet
 28 juin
 8 mai
+25 octobre
 14 février
 20 mars
 11 juillet
 7 juillet
 7 juillet
-24 octobre
-7 juillet
-7 août
-12 décembre
 
 2007
+2009
+2007
+2014
 2013
 2007
 2014
@@ -1151,14 +1152,11 @@ Entrée en vigueur
 2009
 2010
 2014
+2014
 2008
 2008
 2007
 2007
-2009
-2007
-2010
-2012
 
 Répression des actes de terrorisme nucléaire. Conv. internationale
 
@@ -1167,79 +1165,109 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Royaume-Uni
+Russie*
+Saint-Marin
+Saint-Vincent-et-les Grenadines*
+Sainte-Lucie*
 Serbie
 Slovaquie
 Slovénie
 Sri Lanka
+Suède
 Suisse
 Tunisie
 Turkménistan
 Turquie*
 Ukraine
+Yémen
 
+24 septembre
+29 janvier
+16 décembre
+8 juillet
+12 novembre
 26 septembre
 23 mars
 17 décembre
 27 septembre
+18 août
 15 octobre
 28 septembre
 28 mars
 24 septembre
 25 septembre
-
-*
-**
-
-a
-b
+13 octobre
 
 0.353.23
 
 Entrée en vigueur
 
+2009
+2007
+2014 A
+2010 A
+2012 A
 2006
 2006
 2009
 2007
+2014
 2008
 2010 A
 2008 A
 2012
 2007
+2014 A
 
+24 octobre
+7 juillet
+15 janvier
+7 août
+12 décembre
 7 juillet
 7 juillet
 16 janvier
 27 octobre
+17 septembre
 14 novembre
 28 octobre
 27 avril
 24 octobre
 25 octobre
+12 novembre
 
+2009
+2007
+2015
+2010
+2012
 2007
 2007
 2010
 2007
+2014
 2008
 2010
 2008
 2012
 2007
+2014
 
-Réserves et déclarations
-Objections.
+* Réserves et déclarations.
+** Objections.
 (Les * du champ d’application ci-dessus ne comprennent pas les déclarations de tous les
 Etats parties (voir art. 7, par. 4) concernant le nom de leurs organes et centres de liaison
 compétents chargés de communiquer et de recevoir les informations visées dans l’art. 7.
 Les * du champ d’application ci-dessus ne comprennent pas non plus les déclarations de
-tous les Etats parties (voir art. 9, par. 3) concernant la compétence que chaque Etat partie
-a établie en vertu de sa législation nationale conformément à l’art. 9, par. 2.
-Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes originaux peuvent être consultés sous: www.untreaty.un.org
-ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-La Convention ne s’applique pas aux îles Féroé et au Groenland.
-Pour le Royaume en Europe.
+tous les Etats parties (voir art. 9, par. 3) concernant la compétence que chaque Etat partie a
+établie en vertu de sa législation nationale conformément à l’art. 9, par. 2.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
+a La Convention ne s’applique pas aux îles Féroé et au Groenland.
+b Pour le Royaume en Europe.
 
 Déclarations de la Suisse
 Conformément à l’art. 7, par. 4, de la Convention internationale pour la répression
@@ -1252,7 +1280,6 @@ des actes de terrorisme nucléaire, la Suisse déclare qu’elle établit sa com
 pénale sur les infractions visées à l’art. 2 de la Convention dans les cas prévus aux
 al. a, b, d et e de l’art. 9, par. 2. S’agissant de l’alinéa c de l’art. 9, par. 2, la compétence est donnée si l’auteur se trouve en Suisse ou est extradé en Suisse.
 L’action susmentionnée a été effectuée le 15 octobre 2008.
-
 17
 
 0.353.23
