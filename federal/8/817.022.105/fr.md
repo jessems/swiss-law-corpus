@@ -4,15 +4,15 @@ sr: "817.022.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/798"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les huiles et graisses comestibles et leurs dérivés"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20140101-fr-pdf-a.pdf"
+version: "2015-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20150409/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20150409-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 817.022.105
 Ordonnance du DFI
 sur les huiles et graisses comestibles et leurs dérivés
-du 23 novembre 2005 (Etat le 1er janvier 2014)
+du 23 novembre 2005 (Etat le 9 avril 2015)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -65,7 +65,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depui
 Introduite par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 4943).
 4
-Introduite par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+Introduite par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avr. 2008
 (RO 2008 993).
 5
 RS 817.022.108
@@ -148,8 +148,8 @@ Art. 2b
 817.022.105
 
 Huile d’olive et huile de grignons d’olive: définitions,
-procédés de fabrication, classement et catégories autorisées pour
-la remise au consommateur
+procédés de fabrication, classement et catégories autorisées
+pour la remise au consommateur
 
 1 Dans la présente ordonnance, on entend par:
 
@@ -248,7 +248,8 @@ annexes I bis et II à XX du règlement (CEE) n° 2568/918 sont applicables.
 
 a.
 
-la mention «première pression à froid» peut figurer uniquement pour les huiles d’olive vierges extra ou vierges obtenues à moins de 27 °C, lors d’un
+la mention «première pression à froid» peut figurer uniquement pour les
+huiles d’olive vierges extra ou vierges obtenues à moins de 27 °C, lors d’un
 premier pressage mécanique de la pâte d’olives, par un système d’extraction
 de type traditionnel avec presses hydrauliques;
 
@@ -301,7 +302,7 @@ les matières premières sont transformées dans les 36 heures suivant le charge
 
 c.
 
-les critères de fraîcheur sont respectés, et que
+les critères de fraîcheur sont respectés; et que
 
 R (CEE) n° 2568/91 de la Commission du 11 juil. 1991 relatif aux caractéristiques des
 huiles d’olive et des huiles de grignons d’olive ainsi qu’aux méthodes d’analyse y
@@ -373,8 +374,8 @@ d’huiles végétales et d’huile d’olive» doit être utilisée.
 
 R (CE) n° 2074/2005 de la Commission du 5 déc. 2005 établissant les mesures
 d’application relatives à certains produits régis par le R (CE) n° 853/2004 du Parlement
-européen et du Conseil et à l’organisation des contrôles officiels prévus par les R (CE) n°
-854/2004 du Parlement européen et du Conseil et (CE) n° 882/2004 du Parlement
+européen et du Conseil et à l’organisation des contrôles officiels prévus par les R (CE)
+n° 854/2004 du Parlement européen et du Conseil et (CE) n° 882/2004 du Parlement
 européen et du Conseil, portant dérogation au R (CE) n° 852/2004 du Parlement européen
 et du Conseil et modifiant les R (CE) n° 853/2004 et (CE) n° 854/2004, JO L 338 du
 22.12.2005, p. 27; modifié en dernier lieu par le R (CE) n° 1022/2008, JO L 277 du
@@ -429,16 +430,17 @@ mécaniques»;
 
 c.
 
-l’huile d’olive composée d’hui- «huile contenant exclusivement des huiles
-les d’olive raffinées et d’huiles d’olive ayant subi un traitement de raffid’olive vierges:
-nage et des huiles obtenues directement
+l’huile d’olive composée
+d’huiles d’olive raffinées et
+d’huiles d’olive vierges:
+
+«huile contenant exclusivement des huiles
+d’olive ayant subi un traitement de raffinage et des huiles obtenues directement
 des olives»;
 
 d.
 
 l’huile de grignons d’olive:
-
-e.
 
 «huile contenant exclusivement des huiles
 provenant du traitement du produit obtenu
@@ -448,18 +450,22 @@ ou
 «huile contenant exclusivement des huiles
 provenant du traitement des grignons
 d’olive et des huiles obtenues directement
-des olives».
+des olives».11
 
-2 Seules les huiles d’olive vierges extra ou vierges peuvent porter des indications sur
+11
 
-les caractéristiques organoleptiques faisant référence au goût ou à l’odeur. Les
 6
+
+Erratum du 9 avr. 2015 (RO 2015 1033)
 
 Huiles et graisses comestibles et leurs dérivés. O du DFI
 
 817.022.105
 
-termes visés à l’annexe XII, point 3.3, du règlement (CEE) n° 2568/9111 ne peuvent
+2 Seules les huiles d’olive vierges extra ou vierges peuvent porter des indications sur
+
+les caractéristiques organoleptiques faisant référence au goût ou à l’odeur. Les
+termes visés à l’annexe XII, point 3.3, du règlement (CEE) n° 2568/9112 ne peuvent
 figurer sur l’étiquetage que s’ils sont fondés sur les résultats d’une évaluation organoleptique, prévue à ladite annexe.
 3 La mention de l’acidité ou de l’acidité maximale de l’huile d’olive, de l’huile
 
@@ -472,18 +478,18 @@ III, IX et XX du règlement (CEE) N° 2568/91.
 
 sence de l’huile d’olive sur l’étiquetage par des images ou des représentations
 graphiques que dans le cas où son pourcentage est supérieur à 50 %.
-5 Si il est fait état sur l’étiquetage, en dehors de la liste des ingrédients, de la présen-
+5 Si il est fait état sur l’étiquetage, en dehors de la liste des ingrédients, de la pré-
 
-ce d’huile d’olive ou d’huile de grignons d’olive dans une denrée alimentaire autre
-que celle visée à l’art. 4a, al. 2, par un texte, par des images ou des représentations
-graphiques, la dénomination spécifique de la denrée alimentaire est suivie directement par l’indication du pourcentage d’huile d’olive ou d’huile de grignons d’olive
-par rapport au poids net total de la denrée alimentaire. Le pourcentage d’huile
-d’olive ou d’huile de grignons d’olive par rapport au poids net total de la denrée
-alimentaire peut être remplacé par le pourcentage d’huile d’olive ou d’huile de
-grignons d’olive par rapport au poids total de matières grasses. Ne sont pas concernés par la présente disposition le thon contenant de l’huile d’olive et les sardines
+sence d’huile d’olive ou d’huile de grignons d’olive dans une denrée alimentaire
+autre que celle visée à l’art. 4a, al. 2, par un texte, par des images ou des représentations graphiques, la dénomination spécifique de la denrée alimentaire est suivie
+directement par l’indication du pourcentage d’huile d’olive ou d’huile de grignons
+d’olive par rapport au poids net total de la denrée alimentaire. Le pourcentage
+d’huile d’olive ou d’huile de grignons d’olive par rapport au poids net total de la
+denrée alimentaire peut être remplacé par le pourcentage d’huile d’olive ou d’huile
+de grignons d’olive par rapport au poids total de matières grasses. Ne sont pas concernés par la présente disposition le thon contenant de l’huile d’olive et les sardines
 contenant de l’huile d’olive.
 
-Section 2a12 Nouvelles huiles comestibles
+Section 2a13 Nouvelles huiles comestibles
 Art. 5b
 
 Définition
@@ -506,10 +512,8 @@ Huile de krill
 
 Euphausia superba. Elle est produite à partir de krill surgelé de l’Antarctique, broyé
 et soumis à une extraction par l’acétone, par l’alcool ou par tout autre procédé
-approprié. Les protéines et les morceaux de krill sont éliminés de l’extrait lipidique
-par filtrage. Les éventuels résidus de solvants et d’eau sont éliminés par évaporation.
-11
 12
+13
 
 Cf. note de bas de page ad art. 3a, al. 1
 Introduite par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014
@@ -521,6 +525,8 @@ Introduite par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1e
 
 Denrées alimentaires et objets usuels
 
+approprié. Les protéines et les morceaux de krill sont éliminés de l’extrait lipidique
+par filtrage. Les éventuels résidus de solvants et d’eau sont éliminés par évaporation.
 2 L’huile de krill doit être conforme aux exigences énoncées à l’annexe 3.
 3 Elle peut être mise sur le marché exclusivement pour les utilisations définies à
 
@@ -569,7 +575,6 @@ da (A. parviflora) ou A. stuhlmannii.
 destiné à être utilisé dans les matières grasses à tartiner et les pâtes à tartiner à base
 de crème.
 4 La dénomination spécifique est «huile d’Allanblackia raffinée».
-
 8
 
 Huiles et graisses comestibles et leurs dérivés. O du DFI
@@ -593,8 +598,8 @@ hydrocarbures aromatiques polycycliques (HAP).
 destiné à être utilisé dans les compléments alimentaires et dans les aliments
 d’appoint.
 5 La quantité maximale d’huile de colza concentrée en insaponifiable présente dans
-une ration quotidienne au sens de l’annexe 3 de l’ordonnance du DFI du 23 novembre 2005 sur l’addition de substances essentielles ou physiologiquement utiles aux
-denrées alimentaires13 ne doit pas excéder 1,5 g.
+une ration quotidienne au sens de l’annexe 3 de l’ordonnance du DFI du 23 novembre 2005 sur l’addition de substances essentielles ou physiologiquement utiles
+aux denrées alimentaires14 ne doit pas excéder 1,5 g.
 6 La dénomination spécifique est «extrait d’huile de colza».
 Art. 5h
 
@@ -625,7 +630,7 @@ exigences énoncées à l’annexe 9.
 destiné à être utilisé dans les compléments alimentaires et dans les aliments
 d’appoint.
 
-13
+14
 
 RS 817.022.32
 
@@ -637,7 +642,7 @@ Denrées alimentaires et objets usuels
 
 5 La quantité maximale d’huile de germe de maïs concentrée en insaponifiable présente dans une ration quotidienne au sens de l’annexe 3 de l’ordonnance du DFI du
 23 novembre 2005 sur l’addition de substances essentielles ou physiologiquement
-utiles aux denrées alimentaires14 ne doit pas excéder 2 g.
+utiles aux denrées alimentaires15 ne doit pas excéder 2 g.
 6 La dénomination spécifique est «extrait d’huile de germe de maïs».
 
 Art. 5j
@@ -652,7 +657,7 @@ gnon Mortierella alpina et est riche en acide arachidonique.
 
 destiné à être utilisé dans les préparations pour nourrissons et dans les préparations
 de suite au sens des art. 17 à 19 de l’ordonnance du DFI du 23 novembre 2005 sur
-les aliments spéciaux15.
+les aliments spéciaux16.
 4 L’ajout d’huile fongique de Mortierella alpina dans les préparations pour nourris-
 
 sons et les préparations de suite est limité en fonction de sa teneur en acide arachidonique, conformément à l’annexe 2 de l’ordonnance du DFI du 23 novembre 2005
@@ -671,7 +676,7 @@ Définition
 
 plantes, ou des tissus adipeux de carcasses propres à la consommation humaine ou
 de poissons. Elles se composent principalement d’esters glycériques des acides gras
-naturels. Elles sont à l’état solide à température ambiante.16
+naturels. Elles sont à l’état solide à température ambiante.17
 2 Les graisses animales fondues sont les graisses issues de la fonte des viandes, y
 
 compris de leurs os, et destinées à la consommation humaine.
@@ -687,9 +692,9 @@ Exigences
 d’acidité ne doit pas dépasser 2 ml NaOH (1 mol/l) par 100 g de graisse.
 2 Les graisses animales et les cretons doivent provenir de matières premières:
 
-14
 15
 16
+17
 
 10
 
@@ -713,14 +718,14 @@ b.
 consistant en des tissus adipeux ou des os contenant le moins possible de
 sang et d’impuretés.
 
-3 L’emploi de dissolvants pour fondre des graisses animales est interdit.17
+3 L’emploi de dissolvants pour fondre des graisses animales est interdit.18
 4 Les graisses animales fondues doivent satisfaire aux exigences de l’annexe 2.
 5 La graisse comestible peut être aromatisée au moyen d’ingrédients sapides tels
 
 qu’épices ou herbes aromatiques ou au moyen d’arômes.
 6 La somme des acides gras trans ne doit pas être supérieure à 2 g pour 100 g de
 
-graisse comestible végétale.18
+graisse comestible végétale.19
 Art. 8
 
 Dénomination spécifique
@@ -749,12 +754,12 @@ comme telle.
 2 La graisse totalement ou partiellement hydrogénée doit être désignée comme telle.
 3 Les al. 1 et 2 sont applicables par analogie à la graisse utilisée comme ingrédient.
 
-17
 18
+19
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
-1er avril 2008 (RO 2008 993).
-Introduit par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+1er avr. 2008 (RO 2008 993).
+Introduit par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avr. 2008
 (RO 2008 993).
 
 11
@@ -851,7 +856,7 @@ Indications complémentaires
 1 La teneur en matière grasse doit être indiquée en pour-cent, en sus des indications
 
 visées à l’art. 2 de l’ordonnance du DFI du 23 novembre 2005 sur l’étiquetage et la
-publicité des denrées alimentaires19.
+publicité des denrées alimentaires20.
 2 L’adjonction d’une graisse ou d’une huile définie (p. ex. huile de tournesol) ne
 
 peut être mentionnée que si l’ingrédient utilisé n’a pas été hydrogéné ni transesterifié.
@@ -878,7 +883,7 @@ Exigences
 
 La teneur en huile comestible doit atteindre au moins:
 
-19
+20
 
 a.
 
@@ -919,7 +924,7 @@ Les sauces à salade doivent contenir au moins 1 % masse d’acide acétique sou
 forme de vinaigre de fermentation ou au moins 1 % masse d’acides organiques
 (acide tartrique, acide citrique, acide lactique), rapportés à la phase aqueuse.
 
-Section 6a20 Succédanés de lait et de crème
+Section 6a21 Succédanés de lait et de crème
 Art. 17a
 
 Définition
@@ -944,15 +949,15 @@ Section 7
 
 Modification des annexes
 
-Art. 1821
+Art. 1822
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires adapte régulièrement les annexes de la présente ordonnance selon l’évolution des connaissances
 scientifiques et techniques et des législations des principaux partenaires commerciaux de la Suisse.
-20
 21
+22
 
 14
 
-Introduite par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+Introduite par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avr. 2008
 (RO 2008 993).
 Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 4943).
@@ -968,13 +973,13 @@ Entrée en vigueur
 Art. 19
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-Dispositions finales de la modification du 15 novembre 200622
+Dispositions finales de la modification du 15 novembre 200623
 Les denrées alimentaires concernées par les modifications visées au ch. I peuvent
 encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au
 31 décembre 2007. Elles peuvent encore être remises aux consommateurs jusqu’à
 épuisement des stocks.
 
-Dispositions transitoires de la modification du 7 mars 200823
+Dispositions transitoires de la modification du 7 mars 200824
 1 Les denrées alimentaires non conformes à la modification du 7 mars 2008 de la
 
 présente ordonnance peuvent être remises jusqu’au 31 mars 2009 selon l’ancien
@@ -994,20 +999,20 @@ aux exigences des art. 3, al. 5, et 7, al. 6, peuvent, passée cette date, être
 remises au consommateur jusqu’à épuisement des stocks. Pour les denrées
 alimentaires fabriquées après cette date, la teneur en acides gras trans ne doit
 pas dépasser au total 2 g pour 100 g d’huile ou de graisse comestible végétale dans le pourcentage d’huile ou de graisse comestible végétale contenue
-dans le produit fini.24
+dans le produit fini.25
 
 2 L’huile de poisson non conforme à la modification du 7 mars 2008
 
 de la présente
 ordonnance, provenant d’exploitations dans les pays tiers qui ont reçu une autorisation à cet effet avant l’entrée en vigueur du Règlement (CE) No 1664/2006 de la
-Commission du 6 novembre 200625 modifiant le règlement (CE) no 2074/2005 en ce
-qui concerne les mesures d’application relatives à certains produits d’origine animale destinés à la consommation humaine et abrogeant certaines mesures d’application
-peut être importée jusqu’au 31 mars 2009.
+Commission du 6 novembre 200626 modifiant le règlement (CE) no 2074/2005 en ce
+qui concerne les mesures d’application relatives à certains produits d’origine animale destinés à la consommation humaine et abrogeant certaines mesures
+d’application peut être importée jusqu’au 31 mars 2009.
 
-22
 23
 24
 25
+26
 
 RO 2006 4941
 RO 2008 993
@@ -1021,22 +1026,22 @@ JO L 320 du 18.11.2006, p. 13
 
 Denrées alimentaires et objets usuels
 
-Dispositions transitoires de la modification du 5 mars 200926
+Dispositions transitoires de la modification du 5 mars 200927
 1 L’huile
 
 de poisson provenant d’établissements hors des pays de l’UE et de
 l’Espace économique européen qui ont reçu, de la commission CE, l’autorisation
-correspondante avant l’entrée en vigueur du règlement (CE) no 1664/200627 peut
+correspondante avant l’entrée en vigueur du règlement (CE) no 1664/200628 peut
 être importée jusqu’au 30 avril 2009.
 
-2 L’huile de poisson provenant des Etats membres de l’UE ou de l’Espace économi-
+2 L’huile de poisson provenant des Etats membres de l’UE ou de l’Espace écono-
 
-que européen peut être importée jusqu’au 30 juin 2009, si elle est accompagnée des
-certificats qui satisfont aux dispositions nationales de ces pays avant l’entrée en
-vigueur du règlement (CE) no 2074/200528, et pour autant que ces certificats aient
+mique européen peut être importée jusqu’au 30 juin 2009, si elle est accompagnée
+des certificats qui satisfont aux dispositions nationales de ces pays avant l’entrée en
+vigueur du règlement (CE) no 2074/200529, et pour autant que ces certificats aient
 été dûment remplis et signés avant le 30 avril 2009.
 
-Dispositions transitoires de la modification du 25 novembre 201329
+Dispositions transitoires de la modification du 25 novembre 201330
 1 Les denrées alimentaires non conformes à la modification du 25 novembre 2013 de
 
 la présente ordonnance peuvent être fabriquées, importées et étiquetées selon
@@ -1045,24 +1050,24 @@ l’ancien droit jusqu’au 31 décembre 2015.
 
 ment des stocks.
 
-26
 27
-
 28
 
 29
 
+30
+
 16
 
 RO 2009 1023
-R (CE) no 1664/2006 de la Commission du 6 nov. 2006 modifiant le R (CE) no
-2074/2005 en ce qui concerne les mesures d’application relatives à certains produits
+R (CE) no 1664/2006 de la Commission du 6 nov. 2006 modifiant le R (CE)
+no 2074/2005 en ce qui concerne les mesures d’application relatives à certains produits
 d’origine animale destinés à la consommation humaine et abrogeant certaines mesures
 d’application, JO L 320 du 18.11.2006, p. 13.
 R (CE) no 2074/2005 de la Commission du 5 déc. 2005 établissant les mesures
 d’application relatives à certains produits régis par le R (CE) no 853/2004 du Parlement
-européen et du Conseil et à l’organisation des contrôles officiels prévus par les R (CE) no
-854/2004 du Parlement européen et du Conseil et (CE) no 882/2004 du Parlement
+européen et du Conseil et à l’organisation des contrôles officiels prévus par les R (CE)
+no 854/2004 du Parlement européen et du Conseil et (CE) no 882/2004 du Parlement
 européen et du Conseil, portant dérogation au R (CE) no 852/2004 du Parlement européen
 et du Conseil et modifiant les R (CE) no 853/2004 et (CE) no 854/2004, JO L 338 du
 22.12.2005, p. 27.
@@ -1072,17 +1077,21 @@ Huiles et graisses comestibles et leurs dérivés. O du DFI
 
 817.022.105
 
-Annexe 130
+Annexe 131
 (art. 2b, al. 1, let. d, et 3a, al. 1)
 
 Exigences applicables aux huiles d’olive, partie I
-Catégorie
+2 glyceril
+Stigmastadiène Différence
+Indice de Cires
+ECN42 HPLC peroxyde mg/kg (**) monopalmitate (%) mg/kg (1)
+et ECN42 Calcul
+(IP) mEq
+théorique
+O2 /kg (*)
 
-Esters méthyliques
-Acidité (%)
-d’acides gras (EMAG) (*)
-et esters éthyliques
-d’acides gras (EEAG)
+K 232
+(*)
 
 1. Huile d’olive Σ EMAG + EEAG ≤ 0,8
 vierge extra
@@ -1091,18 +1100,27 @@ mg/kg <Σ EMAG
 + EEAG ≤ 150
 mg/kg et (EEAG/
 EMAG) ≤ 1,5
+
+≤ 20
+
+≤ 0,2
+
+≤ 2,50 ≤ 0,22 ≤ 0,01 Md = 0
+
+Mf > 0
+
 2. Huile d’olive –
-≤ 2,0
 vierge
 
-2 glyceril monoIndice de Cires
-peroxyde mg/kg (**) palmitate (%)
-(IP) mEq
-O2 /kg (*)
+≤ 2,0
 
 ≤ 20
 
-≤ 20
+≤ 0,2
+
+≤ 2,60 ≤ 0,25 ≤ 0,01 Md ≤ 3,5
+
+Mf > 0
 
 3. Huile d’olive –
 lampante
@@ -1111,25 +1129,25 @@ lampante
 
 –
 
-4. Huile
-d’olive raffinée
-
 ≤ 0,3
-
-≤5
-
-30
-
-17
 
 –
 
-≤ 250
+–
 
-Stigmastadiène Différence
-mg/kg (1)
-ECN42 HPLC et ECN42 Calcul
-théorique
+Catégorie
+
+31
+
+17
+
+Esters méthyliques
+Acidité (%)
+d’acides gras (EMAG) (*)
+et esters éthyliques
+d’acides gras (EEAG)
+
+≤ 250
 
 ≤ 0,9 si % acide ≤ 0,10
 palmitique total
@@ -1150,64 +1168,26 @@ palmitique total
 ≤ 1,1 si % acide
 palmitique total
 > 14 %
-≤ 350
-≤ 0,9 si % a
-–
-acide palmitique
-total ≤ 14 %
-≤ 1,0 si % acide
-
-K 232
-(*)
 
 K 270
 (*)
 
-Delta-K Évaluation
-(*)
-organoleptique Médiane
-du défaut
-(Md) (*)
-
-Évaluation
-organoleptique
-Médiane du
-fruité (Mf) (*)
-
-≤ 0,2
-
-≤ 2,50 ≤ 0,22 ≤ 0,01 Md = 0
-
-Mf > 0
-
-≤ 0,2
-
-≤ 2,60 ≤ 0,25 ≤ 0,01 Md ≤ 3,5
-
-Mf > 0
-
-≤ 0,3
-
 –
-
-–
-
-–
-
-≤ 0,3
-
-–
-
-≤ 1,10 ≤ 0,16 –
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4943).
+
+Delta-K Évaluation
+Évaluation
+(*)
+organoleptiqu organoleptique
+e Médiane du Médiane du
+défaut (Md) fruité (Mf) (*)
+(*)
 
 –
 
 Md
 > 3,5 (2)
-
-–
 
 Huiles et graisses comestibles et leurs dérivés. O du DFI
 
@@ -1221,15 +1201,14 @@ d’acides gras (EEAG)
 
 817.022.105
 
-2 glyceril monoIndice de Cires
-peroxyde mg/kg (**) palmitate (%)
-(IP) mEq
-O2 /kg (*)
-
+2 glyceril
 Stigmastadiène Différence
-mg/kg (1)
-ECN42 HPLC et ECN42 Calcul
+Indice de Cires
+ECN42 HPLC peroxyde mg/kg (**) monopalmitate (%) mg/kg (1)
+et ECN42 Calcul
+(IP) mEq
 théorique
+O2 /kg (*)
 
 K 232
 (*)
@@ -1237,16 +1216,20 @@ K 232
 K 270
 (*)
 
-Delta-K Évaluation
-(*)
-organoleptique Médiane
-du défaut
-(Md) (*)
+≤ 0,3
 
-Évaluation
-organoleptique
-Médiane du
-fruité (Mf) (*)
+–
+
+≤ 1,10 ≤ 0,16 –
+
+–
+
+4. Huile d’olive –
+raffinée
+
+≤ 0,3
+
+≤5
 
 5. Huile d’olive –
 composée
@@ -1273,8 +1256,31 @@ d’olive
 
 –
 
+≤ 350
+
+Delta-K Évaluation
+Évaluation
+(*)
+organoleptiqu organoleptique
+e Médiane du Médiane du
+défaut (Md) fruité (Mf) (*)
+(*)
+
+≤ 0,3
+
 –
 
+≤ 0,90 ≤ 0,15 –
+
+–
+
+–
+
+≤ 0,9 si % a
+–
+acide palmitique
+total ≤ 14 %
+≤ 1,0 si % acide
 palmitique total
 > 14 %
 ≤ 350
@@ -1286,6 +1292,16 @@ total ≤ 14 %
 palmitique total
 > 14 %
 > 350 (4) ≤ 1,4
+–
+
+≤ 0,6
+
+–
+
+–
+
+–
+
 –
 
 ≤ 0,3
@@ -1324,57 +1340,65 @@ palmitique total
 
 –
 
-≤ 0,3
-
-–
-
-≤ 0,90 ≤ 0,15 –
-
-–
-
-≤ 0,6
-
-–
-
-–
-
-–
-
-–
-
 –
 
 (1) Somme des isomères qui pourrait (ou pas) être séparés par colonne capillaire.
 (2) Ou lorsque la médiane des défauts est inférieure ou égale à 2,5 et la médiane du fruité est égale à 0.
-(3) Les huiles avec une teneur en cires comprise entre 300mg/kg et 350 mg/kg sont considérées comme huile d’olive lampante si les alcools aliphatiques totaux
-sont inférieurs ou égaux à 350 mg/kg ou si le pourcentage en erytrodiol et uvaol est inférieur ou égal à 3,5.
-(4) Les huiles avec une teneur en cires comprise entre 300mg/kg et 350 mg/kg sont considérées comme huile de grignons d’olive brute si les alcools aliphatiques
-totaux sont supérieur à 350 mg/kg et si le pourcentage en erytrodiol et uvaol est supérieur à 3,5.
-Notes:
-a. Les résultats des analyses doivent être exprimés en indiquant le même nombre de décimales que ceux prévus pour chaque caractéristique. Le dernier chiffre
-doit être augmenté d’une unité si le chiffre suivant dépasse 4.
+(3) Les huiles avec une teneur en cires comprise entre 300mg/kg et 350 mg/kg sont considérées comme huile d’olive lampante si les alcools aliphatiques totaux sont
+inférieurs ou égaux à 350 mg/kg ou si le pourcentage en erytrodiol et uvaol est inférieur ou égal à 3,5.
 
 18
 
 Huiles et graisses comestibles et leurs dérivés. O du DFI
 
-b.
-c.
+Catégorie
 
-d.
+Esters méthyliques
+Acidité (%)
+d’acides gras (EMAG) (*)
+et esters éthyliques
+d’acides gras (EEAG)
 
-19
+2 glyceril
+Stigmastadiène Différence
+Indice de Cires
+ECN42 HPLC peroxyde mg/kg (**) monopalmitate (%) mg/kg (1)
+et ECN42 Calcul
+(IP) mEq
+théorique
+O2 /kg (*)
 
 817.022.105
 
-Il suffit qu’une seule caractéristique ne soit pas conforme aux valeurs indiquées pour que l’huile soit changée de catégorie ou déclarée non conforme quant à
+K 232
+(*)
+
+K 270
+(*)
+
+Delta-K Évaluation
+Évaluation
+(*)
+organoleptiqu organoleptique
+e Médiane du Médiane du
+défaut (Md) fruité (Mf) (*)
+(*)
+
+(4) Les huiles avec une teneur en cires comprise entre 300mg/kg et 350 mg/kg sont considérées comme huile de grignons d’olive brute si les alcools aliphatiques
+totaux sont supérieur à 350 mg/kg et si le pourcentage en erytrodiol et uvaol est supérieur à 3,5.
+Notes:
+a. Les résultats des analyses doivent être exprimés en indiquant le même nombre de décimales que ceux prévus pour chaque caractéristique. Le dernier chiffre
+doit être augmenté d’une unité si le chiffre suivant dépasse 4.
+b. Il suffit qu’une seule caractéristique ne soit pas conforme aux valeurs indiquées pour que l’huile soit changée de catégorie ou déclarée non conforme quant à
 sa pureté.
-Les caractéristiques indiquées avec astérisque (*), se référant à la qualité de l’huile, impliquent que:
+c. Les caractéristiques indiquées avec astérisque (*), se référant à la qualité de l’huile, impliquent que:
 – pour l’huile d’olive lampante, les limites y relatives peuvent ne pas être simultanément respectées;
 – pour les huiles d’olive vierges, le non-respect d’au moins une de ces limites comporte un changement de catégorie, tout en restant classées dans une des
 catégories des huiles d’olive vierges.
-Les caractéristiques indiquées avec deux astérisques (**), se référant à la qualité de l’huile, impliquent que, pour toutes les huiles de grignons d’olive, les
+d. Les caractéristiques indiquées avec deux astérisques (**), se référant à la qualité de l’huile, impliquent que, pour toutes les huiles de grignons d’olive, les
 limites y relatives peuvent ne pas être simultanément respectées.
+
+19
 
 Huiles et graisses comestibles et leurs dérivés. O du DFI
 
@@ -1385,29 +1409,7 @@ Catégorie
 
 Teneur en acides (1)
 
-Sommes Sommes Composition des stérols
-des
-des
-Isomères Isomères
-transo- Transliléiques noléi(%)
-ques+
-translinoléniques
-(%)
-
-Myristique (%)
-
-Linolénique
-(%)
-
-Arachidique
-(%)
-
-Eicosenoïque
-(%)
-
-Béhénique (%)
-
-Lignocérique (%)
+MyrisLitique (%) nolénique (%)
 
 1. Huile d’olive
 ≤ 0,05
@@ -1433,27 +1435,22 @@ d’olive raffiné
 8. Huile de grignons ≤ 0,05
 d’olive
 
-≤ 1,0
-
-≤ 0,6
-
-≤ 0,4
-
-≤ 0,2
-
-≤ 1,0
-
-≤ 0,6
-
-≤ 0,4
-
-≤ 1,0
-
-≤ 0,6
-
-≤ 1,0
-
 20
+
+Sommes Sommes Composition des stérols
+des
+des
+Isomères Isomères
+tranTranslisoléiques no(%)
+léiques+
+translinoléniques
+(%)
+Cholés- Brassitérol (%) castérol
+(%)
+
+CamStigpestérolo mastérol
+(%)
+(%)
 
 Betasitostérol
 (%) (2)
@@ -1466,32 +1463,22 @@ Erythrodiol et
 uvaol (%)
 (**)
 
-Choléstérol
+Arachidique
 (%)
 
-Brassicastérol
-(%)
+Eicoseno Béhéniïque (%) que (%)
 
-CamStigpestérolo mastérol
-(%)
-(%)
+Lignocériqu
+e (%)
 
 Delta-7stigmastérol
 (%)
 
-≤ 0,2
+≤ 1,0
 
-≤ 0,05 ≤ 0,05 ≤ 0,5
+≤ 0,6
 
-≤ 0,1
-
-≤ 4,0
-
-< Camp. ≥ 93,0 ≤ 0,5
-
-≥ 1000
-
-≤ 4,5
+≤ 0,4
 
 ≤ 0,2
 
@@ -1508,6 +1495,32 @@ Delta-7stigmastérol
 ≥ 1000
 
 ≤ 4,5
+
+≤ 1,0
+
+≤ 0,6
+
+≤ 0,4
+
+≤ 0,2
+
+≤ 0,2
+
+≤ 0,05 ≤ 0,05 ≤ 0,5
+
+≤ 0,1
+
+≤ 4,0
+
+< Camp. ≥ 93,0 ≤ 0,5
+
+≥ 1000
+
+≤ 4,5
+
+≤ 1,0
+
+≤ 0,6
 
 ≤ 0,4
 
@@ -1526,6 +1539,8 @@ Delta-7stigmastérol
 ≥ 93,0 ≤ 0,5
 
 ≥ 1000
+
+≤ 1,0
 
 ≤ 0,6
 
@@ -1646,8 +1661,8 @@ Huiles et graisses comestibles et leurs dérivés. O du DFI
 (1) Teneur en autres acides gras (%): palmitique: 7,5–20,0; palmitoléique: 0,3–3,5; heptadécanoïque: ≤ 0,3; heptadécénoïque: ≤ 0,3; stéarique: 0,5–5,0;
 oléique: 55,0–83,0; linoléique: 3,5–21,0
 (2) Somme de: Delta-5-23-Stigmastadiénol+Clérostérol+Bêta-Sitostérol+Sitostanol+Delta-5-Avénastérol+Delta-5-24-Stigmastadiénol.
-(3) Les huiles avec une teneur en cires comprise entre 300mg/kg et 350 mg/kg sont considérées comme huile d’olive lampante si les alcools aliphatiques totaux
-sont inférieurs ou égaux à 350 mg/kg ou si le pourcentage en erytrodiol et uvaol est inférieur ou égal à 3,5.
+(3) Les huiles avec une teneur en cires comprise entre 300mg/kg et 350 mg/kg sont considérées comme huile d’olive lampante si les alcools aliphatiques totaux sont
+inférieurs ou égaux à 350 mg/kg ou si le pourcentage en erytrodiol et uvaol est inférieur ou égal à 3,5.
 (4) Les huiles avec une teneur en cires comprise entre 300mg/kg et 350 mg/kg sont considérées comme huile de grignons d’olive brute si les alcools aliphatiques
 totaux sont supérieurs à 350 mg/kg et si le pourcentage en erytrodiol et uvaol est supérieur à 3,5.
 Notes:
@@ -1668,7 +1683,7 @@ limites y relatives peuvent ne pas être simultanément respectées.
 
 Denrées alimentaires et objets usuels
 
-Annexe 231
+Annexe 232
 (art. 7, al. 4, et art. 9, al. 1)
 
 Exigences s’appliquant aux graisses animales
@@ -1702,8 +1717,8 @@ raffiner
 
 Graisses
 Graisses
-comestià raffiner
-bles
+comesà raffiner
+tibles
 (mélanges
 de graisses
 comestibles)
@@ -1782,7 +1797,7 @@ a
 b
 c
 
-31
+32
 
 22
 
@@ -1798,7 +1813,7 @@ Nouvelle teneur selon le ch. II de l’O du DFI du 15 nov. 2006, en vigueur depu
 Huiles et graisses comestibles et leurs dérivés. O du DFI
 
 817.022.105
-Annexe 332
+Annexe 333
 (art. 5c)
 
 Extrait lipidique de krill de l’Antarctique Euphausia superba
@@ -1831,7 +1846,8 @@ Teneur maximale de la combinaison DHA et EPA
 Produits laitiers, à l’exception des boissons à base de lait
 Substituts laitiers, à l’exception des
 boissons
-Matières grasses à tartiner, assaisonnements pour salade
+Matières grasses à tartiner,
+assaisonnements pour salade
 Céréales pour petit déjeuner
 Compléments alimentaires et aliments
 d’appoint
@@ -1842,6 +1858,9 @@ hypocaloriques destinés à la perte de
 poids
 Produits de boulangerie (pains et petits
 pains)
+Boissons non alcoolisées, boissons à
+base de lait, boissons analogues aux
+boissons lactées
 
 200 mg/100 g ou 600 mg/100 g pour les
 produits fromagers
@@ -1849,7 +1868,7 @@ produits fromagers
 substituts des produits fromagers
 600 mg/100 g
 
-32
+33
 
 500 mg/100 g
 500 mg par ration quotidienne
@@ -1857,6 +1876,7 @@ Selon les besoins nutritionnels particuliers
 des personnes auxquelles ils sont destinés
 200 mg/substitut de repas
 200 mg/100g
+60 mg /100 g
 
 Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 4943).
@@ -1867,22 +1887,7 @@ Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depui
 
 Denrées alimentaires et objets usuels
 
-Catégorie de denrées alimentaires
-
-Teneur maximale de la combinaison DHA et EPA
-
-Boissons non alcoolisées, boissons à
-base de lait, boissons analogues aux
-boissons lactées
-
-60 mg /100 g
-
-24
-
-Huiles et graisses comestibles et leurs dérivés. O du DFI
-
-817.022.105
-Annexe 433
+Annexe 434
 (art. 5d)
 
 Huile extraite de la microalgue Schizochytrium sp.
@@ -1913,7 +1918,8 @@ Teneur maximale pour l’utilisation de DHA en DHA
 Produits laitiers à l’exception des boissons à base de lait
 Substituts laitiers à l’exception des
 boissons
-Matières grasses à tartiner, assaisonnements pour salade
+Matières grasses à tartiner,
+assaisonnements pour salade
 Céréales de petit déjeuner, barres de
 céréales
 Compléments alimentaires et aliments
@@ -1930,15 +1936,18 @@ usages médicaux particuliers
 Denrées alimentaires destinées à être
 utilisées dans les régimes hypocaloriques
 destinés à la perte de poids
-33
+
 34
+35
+
+24
 
 500 mg/100 g
 200 mg par ration journalière recommandée par le fabricant ou selon l’annexe 3 de
 l’ordonnance du 23 novembre 2005 sur
 l’addition de substances essentielles ou
 physiologiquement utiles aux denrées
-alimentaires34
+alimentaires35
 Selon les besoins nutritionnels particuliers
 des personnes auxquelles ils sont destinés
 200 mg/substitut de repas
@@ -1947,11 +1956,9 @@ Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depui
 1er janv. 2014 (RO 2013 4943).
 RS 817.022.32
 
-25
+Huiles et graisses comestibles et leurs dérivés. O du DFI
 
 817.022.105
-
-Denrées alimentaires et objets usuels
 
 Catégorie de denrées alimentaires
 
@@ -1991,15 +1998,17 @@ Catégorie de denrées alimentaires
 
 Teneur maximale pour l’utilisation de DHA
 
-Produits laitiers à l’exception des boissons à base de lait
+Produits laitiers à l’exception des
+boissons à base de lait
 Substituts laitiers, y c. à base de lait de
 soja, à l’exception des boissons
-Matières grasses à tartiner, assaisonnements pour salade
+Matières grasses à tartiner,
+assaisonnements pour salade
 Graisses comestibles
 Céréales de petit déjeuner, barres de
 céréales
-Produits de boulangerie (pains, petits
-pains et biscuits)
+Produits de boulangerie
+(pains, petits pains et biscuits)
 Boissons non alcoolisées
 (y c. boissons à base de lait)
 Compléments alimentaires et aliments
@@ -2010,9 +2019,6 @@ fromages affinés
 200 mg/100 g ou 600 mg/100 g pour les
 substituts des produits fromagers
 600 mg/100 g
-
-26
-
 360 mg/100 g
 500 mg/100 g
 200 mg/100 g
@@ -2022,11 +2028,13 @@ l’ordonnance sur l’addition de substances
 essentielles ou physiologiquement utiles
 aux denrées alimentaires
 
-Huiles et graisses comestibles et leurs dérivés. O du DFI
+25
+
+817.022.105
 
 Catégorie de denrées alimentaires
 
-817.022.105
+Denrées alimentaires et objets usuels
 
 Teneur maximale pour l’utilisation de DHA
 
@@ -2043,13 +2051,12 @@ une alimentation particulière (directive
 2009/39) hormis les préparations pour
 nourrissons et les préparations de suite
 
-27
+26
+
+Huiles et graisses comestibles et leurs dérivés. O du DFI
 
 817.022.105
-
-Denrées alimentaires et objets usuels
-
-Annexe 535
+Annexe 536
 (art. 5e)
 
 Huile d’Echium raffinée
@@ -2068,7 +2075,8 @@ Au maximum 0,6 mg KOH/g
 Au maximum 5 meq O2/kg
 Au maximum 2 %
 Au maximum 20 μg/mL
-Non détectables avec une limite de détection de 4 μg/kg
+Non détectables avec une limite de
+détection de 4 μg/kg
 
 Indice d’acidité
 Indice de peroxyde (IP)
@@ -2083,7 +2091,8 @@ Teneur maximale de l’acide stéaridonique (SDA)
 
 Produits à base de lait et produits de
 250 mg/100 g; 75 mg/100 g pour les
-type yaourt buvable présentés en doses boissons
+typeyaourt buvable présentés en doses
+boissons
 individuelles
 Préparations au fromage
 750 mg/100 g
@@ -2092,8 +2101,9 @@ ments pour salade
 Céréales de petit déjeuner
 625 mg/100 g
 Compléments alimentaires et aliments
-500 mg par ration journalière recommand’appoint
-dée par le fabricant
+500 mg par ration journalière
+d’appoint
+recommandée par le fabricant
 Aliments diététiques destinés à des fins Selon les besoins nutritionnels particuliers
 médicales spéciales
 des personnes auxquelles ils sont destinés
@@ -2102,17 +2112,18 @@ Denrées alimentaires destinées à être
 utilisées dans les régimes hypocaloriques
 destinés à la perte de poids
 
-35
-
-28
+36
 
 Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 4943).
 
-Huiles et graisses comestibles et leurs dérivés. O du DFI
+27
 
 817.022.105
-Annexe 636
+
+Denrées alimentaires et objets usuels
+
+Annexe 637
 (art. 5f)
 
 Huile d’Allanblackia raffinée
@@ -2153,18 +2164,17 @@ Moins de 46 g/100 g
 Au maximum 0,1 %
 185–198 mg KOH/g
 
-36
+37
+
+28
 
 Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 4943).
 
-29
+Huiles et graisses comestibles et leurs dérivés. O du DFI
 
 817.022.105
-
-Denrées alimentaires et objets usuels
-
-Annexe 737
+Annexe 738
 (art. 5g)
 
 Huile de colza concentrée en insaponifiable
@@ -2210,17 +2220,18 @@ Moins de 1000 μg/kg
 Moins de 100 μg/kg
 Moins de 2 μg/kg
 
-37
-
-30
+38
 
 Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 4943).
 
-Huiles et graisses comestibles et leurs dérivés. O du DFI
+29
 
 817.022.105
-Annexe 838
+
+Denrées alimentaires et objets usuels
+
+Annexe 839
 (art. 5h)
 
 Huile extraite de la microalgue Ulkenia sp.
@@ -2248,10 +2259,12 @@ Catégorie de denrées alimentaires
 
 Teneur maximale pour l’utilisation de DHA
 
-Produits laitiers à l’exception des boissons à base de lait
+Produits laitiers à l’exception des
+boissons à base de lait
 Substituts laitiers, à l’exception des
 boissons
-Matières grasses à tartiner, assaisonnements pour salade
+Matières grasses à tartiner,
+assaisonnements pour salade
 Céréales de petit déjeuner, barres de
 céréales
 Compléments alimentaires et aliments
@@ -2268,14 +2281,19 @@ usages médicaux particuliers
 Denrées alimentaires destinées à être
 utilisées dans les régimes hypocaloriques
 destinés à la perte de poids
-38
 39
+40
+
+30
 
 500 mg/100 g
-200 mg par ration journalière recommandée par le fabricant ou selon l’annexe 3 de
-l’ordonnance du DFI du 23 novembre
-2005 sur l’addition de substances essentielles ou physiologiquement utiles aux
-denrées alimentaires39
+200 mg par ration journalière
+recommandée par le fabricant ou selon
+l’annexe 3 de l’ordonnance du DFI du 23
+novembre 2005 sur l’addition de
+substances essentielles ou
+physiologiquement utiles aux denrées
+alimentaires40
 Selon les besoins nutritionnels particuliers
 des personnes auxquelles ils sont destinés
 200 mg/substitut de repas
@@ -2284,11 +2302,9 @@ Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depui
 1er janv. 2014 (RO 2013 4943).
 RS 817.022.32
 
-31
+Huiles et graisses comestibles et leurs dérivés. O du DFI
 
 817.022.105
-
-Denrées alimentaires et objets usuels
 
 Catégorie de denrées alimentaires
 
@@ -2300,15 +2316,15 @@ Boissons non alcoolisées
 (y compris boissons à base de lait)
 
 200 mg/100 g
-
-32
-
 60 mg/100 ml
 
-Huiles et graisses comestibles et leurs dérivés. O du DFI
+31
 
 817.022.105
-Annexe 940
+
+Denrées alimentaires et objets usuels
+
+Annexe 941
 (art. 5i)
 
 Huile de germe de maïs concentrée en insaponifiable
@@ -2345,7 +2361,9 @@ Moins de 3 %
 Moins de 7 %
 Plus de 6,5g/100 g
 
-40
+41
+
+32
 
 10–20 %
 Moins de 3,3 %
@@ -2361,13 +2379,10 @@ Moins de 2 μg/kg
 Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 4943).
 
-33
+Huiles et graisses comestibles et leurs dérivés. O du DFI
 
 817.022.105
-
-Denrées alimentaires et objets usuels
-
-Annexe 1041
+Annexe 1042
 (art. 5j)
 
 Huile fongique de Mortierella alpina
@@ -2383,9 +2398,9 @@ Indice d’anisidine
 Acides gras libres
 Composés insaponifiables
 Couleur (procédé Lovibond, cuve de
-50,8 mm): jaune42
+50,8 mm): jaune43
 Couleur (procédé Lovibond, cuve de
-50,8 mm): rouge43
+50,8 mm): rouge44
 
 Au moins 38 %
 Au maximum 5 meq O2/kg
@@ -2395,20 +2410,18 @@ Au maximum 0,4 %
 Au maximum 3,5 %
 Au maximum 50
 
-41
 42
-
 43
 
-34
+44
 
 Au maximum 10
 
 Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 4943).
 Les dispositions relatives à la couleur s’appliquent uniquement à l’huile fongique de
-Mortierella alpina au sens de la décision 2008/968/CE de la Commission du 12 décembre
-2008 autorisant la mise sur le marché d’huile riche en acide arachidonique extraite du
+Mortierella alpina au sens de la décision 2008/968/CE de la Commission du 12 déc. 2008
+autorisant la mise sur le marché d’huile riche en acide arachidonique extraite du
 champignon Mortierella alpina en tant que nouvel ingrédient alimentaire en application
 du R (CE) no 258/97 du Parlement européen et du Conseil, JO L 344 du 20.12.2008,
 p. 123.
@@ -2418,3 +2431,11 @@ Mortierella alpina au sens de la décision 2008/968/CE de la Commission du 12 d�
 champignon Mortierella alpina en tant que nouvel ingrédient alimentaire en application
 du R (CE) no 258/97 du Parlement européen et du Conseil, JO L 344 du 20.12.2008,
 p. 123.
+
+33
+
+817.022.105
+
+34
+
+Denrées alimentaires et objets usuels

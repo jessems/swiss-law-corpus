@@ -4,8 +4,8 @@ sr: "817.022.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/798"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente l'olio e il grasso commestibili nonché i prodotti da essi ottenuti"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20140101-it-pdf-a.pdf"
+version: "2015-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20150409/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20150409-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nonché i prodotti da essi ottenuti
 
 817.022.105
 
-del 23 novembre 2005 (Stato 1° gennaio 2014)
+del 23 novembre 2005 (Stato 9 aprile 2015)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 4 capoverso 2, 26 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza
@@ -50,6 +50,7 @@ f.4
 prodotti analoghi a latte e panna.
 
 2 La presente ordinanza non si applica ai grassi del latte e ai prodotti da essi derivati;
+
 a questi si applica l’ordinanza del DFI del 23 novembre 20055 sulle derrate alimentari di origine animale.
 
 RU 2005 6009
@@ -414,27 +415,28 @@ d.
 
 olio di sansa d’oliva:
 
-e.
-
 «– contenente esclusivamente oli derivati
 dalla lavorazione del prodotto ottenuto
 dopo l’estrazione dell’olio d’oliva e oli
 ottenuti direttamente dalle olive»; oppure
 «– contenente esclusivamente oli provenienti dal trattamento della sansa d’oliva e
-oli ottenuti direttamente dalle olive».
+oli ottenuti direttamente dalle olive».10
 
 2 Le indicazioni delle caratteristiche organolettiche relative al sapore o all’odore
-
 possono figurare unicamente per gli oli d’oliva vergini extra e per gli oli d’oliva
-vergini. I termini di cui all’allegato XII punto 3.3 del regolamento (CEE) n.
+
+10
 
 6
+
+Correzione del 9 apr. 2015 (RU 2015 1033).
 
 Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
 
 817.022.105
 
-2568/9110 possono essere utilizzati per la caratterizzazione unicamente se sono
+vergini. I termini di cui all’allegato XII punto 3.3 del regolamento (CEE) n.
+2568/9111 possono essere utilizzati per la caratterizzazione unicamente se sono
 fondati sui risultati di una valutazione organolettica prevista all’allegato XII del
 regolamento (CEE) n. 2568/91.
 3 Per l’olio d’oliva, l’olio d’oliva vergine, l’olio d’oliva vergine extra e l’olio di
@@ -455,7 +457,7 @@ totale. L’indicazione della percentuale di olio d’oliva rispetto al peso net
 essere sostituita dalla percentuale di olio d’oliva rispetto al peso totale delle materie
 grasse. Sono fatti salvi il tonno all’olio d’oliva e le sardine all’olio d’oliva.
 
-Sezione 2a:11 Nuovi oli commestibili
+Sezione 2a:12 Nuovi oli commestibili
 Art. 5b
 
 Definizione
@@ -482,8 +484,8 @@ sostanze del krill vengono rimosse dall’estratto lipidico tramite filtrazione.
 residui di solventi e acqua sono rimossi tramite evaporazione.
 2 L’olio di Krill deve soddisfare i requisiti di cui all’allegato 3.
 
-10
 11
+12
 
 Vedi nota a pié di pagina dell’art. 3a cpv. 1.
 Introdotta dal n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
@@ -516,9 +518,9 @@ all’allegato 4.
 
 tare può essere commercializzato nelle derrate alimentari esclusivamente per gli usi
 e i livelli massimi elencati nell’allegato 4.
-4 La stabilità ossidativa delle derrate alimentari contenenti olio derivato dalla micro-
+4 La stabilità ossidativa delle derrate alimentari contenenti olio derivato dalla mi-
 
-alga Schizochtryum sp. deve essere dimostrata conformemente ad un’adeguata
+croalga Schizochtryum sp. deve essere dimostrata conformemente ad un’adeguata
 metodologia d’analisi riconosciuta e approvata a livello nazionale o internazionale
 (ad esempio metodo dell’«Association of Official Analytical Chemists» [AOAC]).
 5 La denominazione specifica è «olio derivato dalla microalga Schizochtryum sp.».
@@ -578,7 +580,7 @@ all’allegato 7.
 
 quale ingrediente alimentare da utilizzare esclusivamente negli integratori alimentari
 e negli alimenti di complemento.
-5 Conformemente all’allegato 3 dell’ordinanza del DFI del 23 novembre 200512
+5 Conformemente all’allegato 3 dell’ordinanza del DFI del 23 novembre 200513
 
 sull’aggiunta di sostanze essenziali o fisiologicamente utili a derrate alimentari la
 quantità massima di olio di colza ad alto tenore di insaponificabili contenuta in una
@@ -617,7 +619,7 @@ insaponificabili).
 posto a un trattamento con carbone attivo per evitare l’accumulo di idrocarburi
 policiclici aromatici (IPA) nella sua produzione.
 
-12
+13
 
 RS 817.022.32
 
@@ -633,7 +635,7 @@ requisiti di cui all’allegato 9.
 4 L’olio di germi di granturco ad alto tenore di insaponificabili può essere immesso
 
 sul mercato esclusivamente quale ingrediente alimentare da utilizzare negli integratori alimentari e negli alimenti di complemento.
-5 Conformemente all’allegato 3 dell’ordinanza del DFI del 23 novembre 200513
+5 Conformemente all’allegato 3 dell’ordinanza del DFI del 23 novembre 200514
 
 sull’aggiunta di sostanze essenziali o fisiologicamente utili a derrate alimentari la
 quantità massima di olio di germi di granturco ad alto tenore di insaponificabili
@@ -654,7 +656,7 @@ all’allegato 10.
 
 esclusivamente quale ingrediente alimentare da utilizzare negli alimenti per lattanti e
 negli alimenti di proseguimento di cui agli articoli 17–19 dell’ordinanza del DFI del
-23 novembre 200514 sugli alimenti speciali.
+23 novembre 200515 sugli alimenti speciali.
 4 L’aggiunta di olio fungino estratto da Mortierella alpina in alimenti per lattanti e
 
 alimenti di proseguimento è limitata in funzione del suo tenore di acido arachidonico, in conformità alle disposizioni dell’allegato 2 dell’ordinanza del DFI del
@@ -670,16 +672,16 @@ Definizione
 
 adiposi di animali da macello e pesci idonei al consumo umano. Essi sono costituiti
 prevalentemente da esteri glicerici degli acidi grassi naturali. I grassi commestibili
-sono liquidi a temperatura ambiente.15
+sono liquidi a temperatura ambiente.16
 2 Il grasso animale fuso destinato al consumo umano è grasso ricavato per fusione
 
 dalla carne, comprese le ossa.
 3 I ciccioli sono residui proteici della fusione, previa separazione parziale di grassi e
 
 acqua.
-13
 14
 15
+16
 
 10
 
@@ -710,7 +712,7 @@ b.
 
 essere costituite da tessuti adiposi e ossa contenenti il meno possibile di sangue e di impurità.
 
-3 Durante la fusione di grassi animali è vietato l’uso di solventi.16
+3 Durante la fusione di grassi animali è vietato l’uso di solventi.17
 4 Il
 
 grasso fuso di origine animale deve soddisfare i requisiti minimi di cui
@@ -721,7 +723,7 @@ all’allegato 2.
 sapore quali spezie o erbe aromatiche come pure con aromi.
 6 Il totale di transacidi grassi non deve superare i 2 g per 100 g di grasso commesti-
 
-bile vegetale.17
+bile vegetale.18
 Art. 8
 
 Denominazione specifica
@@ -747,13 +749,13 @@ Ulteriore caratterizzazione
 1 Il grasso commestibile i cui requisiti coincidono ai requisiti dell’allegato 2 può
 
 essere caratterizzato nel modo corrispondente.
-2 Il grasso totalmente o parzialmente idrogenato deve essere designato come tale.18
+2 Il grasso totalmente o parzialmente idrogenato deve essere designato come tale.19
 3 Per quanto concerne il grasso utilizzato come ingrediente, sono applicabili per
 
 analogia i capoversi 1 e 2.
-16
 17
 18
+19
 
 Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
 (RU 2008 993).
@@ -855,7 +857,7 @@ Ulteriore caratterizzazione
 tenore di grasso in per cento.
 2 L’aggiunta di un determinato grasso od olio (p. es. olio di girasole) può essere
 
-menzionata soltanto se questo non è idrogenato né interesterificato.19
+menzionata soltanto se questo non è idrogenato né interesterificato.20
 3 La margarina, la minarina e i grassi da spalmare con oltre lo 0,5 per cento in massa
 
 di sale commestibile devono essere designati come «salati». Il tenore di sale deve essere indicato in per cento nell’elenco degli ingredienti.
@@ -891,7 +893,7 @@ Definizione
 zione o acidi organici (acido tartarico, citrico o lattico), nonché eventuali altri ingredienti.
 
 3
-19
+20
 
 RS 817.022.21
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
@@ -913,7 +915,7 @@ Requisiti
 Le salse per insalata devono contenere almeno l’1 per cento in massa di acido acetico in forma di aceto di fermentazione oppure almeno l’1 per cento in massa di acidi
 organici (acido tartarico, citrico, lattico), riferito alla fase acquosa.
 
-Sezione 6a:20 Prodotti analoghi a latte e panna
+Sezione 6a:21 Prodotti analoghi a latte e panna
 Art. 17a
 
 Definizione
@@ -934,7 +936,7 @@ La denominazione specifica deve essere scelta in funzione della destinazione e d
 genere di fabbricazione del prodotto.
 
 Sezione 7: Adeguamento degli allegati
-Art. 1821
+Art. 1822
 L’Ufficio federale della sicurezza alimentare e di veterinaria adegua regolarmente
 gli allegati alla presente ordinanza allo stato attuale della scienza e della tecnica
 nonché al diritto dei più importanti partner commerciali della Svizzera.
@@ -946,8 +948,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-20
 21
+22
 
 14
 
@@ -960,13 +962,13 @@ Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
 
 817.022.105
 
-Disposizioni finali della modifica del 15 novembre 200622
+Disposizioni finali della modifica del 15 novembre 200623
 Le derrate alimentari interessate dalle modifiche di cui alla cifra I possono essere
 importate, fabbricate e caratterizzate secondo il diritto anteriore fino al 31 dicembre
 2007. Esse possono essere consegnate ai consumatori fino ad esaurimento delle
 scorte.
 
-Disposizioni transitorie della modifica del 7 marzo 200823
+Disposizioni transitorie della modifica del 7 marzo 200824
 1 Le derrate alimentari non conformi alle modifiche del 7 marzo 2008 della presente
 
 ordinanza possono essere consegnate sino al 31 marzo 2009 secondo il diritto anteriore. Per quanto attiene agli articoli 3 capoverso 5 e 7 capoverso 6, per queste
@@ -983,20 +985,20 @@ capoverso 6 possono essere consegnati al consumatore anche dopo tale data
 fino a esaurimento delle scorte. Nelle derrate alimentari fabbricate dopo tale
 data il tenore di transacidi grassi nella quota complessiva degli oli o dei
 grassi commestibili vegetali del prodotto finale non deve superare la somma
-di 2 g per 100 g di olio o grasso commestibile vegetale. 24
+di 2 g per 100 g di olio o grasso commestibile vegetale. 25
 
 2 L’olio di pesce non conforme alla modifica del 7 marzo 2008 della presente ordi-
 
 nanza può essere importato sino al 31 marzo 2009 da aziende di Paesi terzi che
 erano state autorizzate a tal fine prima dell’entrata in vigore del regolamento (CE)
-n. 1664/2006 della Commissione, del 6 novembre 200625, che modifica il regolamento (CE) n. 2074/2005 per quanto riguarda le misure di attuazione per taluni
+n. 1664/2006 della Commissione, del 6 novembre 200626, che modifica il regolamento (CE) n. 2074/2005 per quanto riguarda le misure di attuazione per taluni
 prodotti di origine animale destinati al consumo umano e che abroga talune misure
 di attuazione.
 
-22
 23
 24
 25
+26
 
 RU 2006 4941
 RU 2008 993
@@ -1010,36 +1012,35 @@ GU L 320 del 18.11.2006, pag. 13
 
 Derrate alimentari e oggetti d'uso
 
-Disposizioni transitorie della modifica del 5 marzo 200926
+Disposizioni transitorie della modifica del 5 marzo 200927
 1 L’olio di pesce può essere importato sino al 30 aprile 2009 da aziende ubicate in
 
 Paesi al di fuori dell’UE e dello Spazio economico europeo autorizzate a tale scopo
 dalla Commissione UE prima dell’entrata in vigore del regolamento (CE)
-n. 1664/200627.
+n. 1664/200628.
 2 Da Stati membri dell’UE o dello Spazio economico europeo l’olio di pesce può
 
 essere importato sino al 30 giugno 2009 corredato da certificati conformi alle disposizioni nazionali di tali Stati prima dell’entrata in vigore del regolamento (CE)
-n. 2074/200528, se tali certificati sono stati compilati correttamente e firmati prima
+n. 2074/200529, se tali certificati sono stati compilati correttamente e firmati prima
 del 30 aprile 2009.
 
-Disposizioni transitorie della modifica del 25 novembre 201329
-1
+Disposizioni transitorie della modifica del 25 novembre 201330
+1 Le
 
-Le derrate alimentari non conformi alla modifica del 25 novembre 2013 della
+derrate alimentari non conformi alla modifica del 25 novembre 2013 della
 presente ordinanza possono essere fabbricate, importate e caratterizzate secondo il
 diritto anteriore fino al 31 dicembre 2015.
 
-2
+2 Esse possono essere consegnate ai consumatori fino ad esaurimento delle scorte
 
-Esse possono essere consegnate ai consumatori fino ad esaurimento delle scorte
 secondo il diritto anteriore.
 
-26
 27
-
 28
 
 29
+
+30
 
 16
 
@@ -1059,7 +1060,7 @@ RU 2013 4943
 
 Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
 
-Allegato 130
+Allegato 131
 (art. 2b cpv 1 lett. d e 3a cpv. 1)
 
 Requisiti per gli oli d’oliva: parte 1
@@ -1100,7 +1101,7 @@ raffinato
 
 ≤5
 
-30
+31
 
 17
 
@@ -1628,7 +1629,7 @@ corrispondenti valori limite possono non essere rispettati simultaneamente.
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 231
+Allegato 232
 (art. 7 cpv. 4 e 9 cpv. 1)
 
 Requisiti posti ai grassi di origine animale
@@ -1704,7 +1705,7 @@ Normale
 2
 3
 
-31
+32
 
 22
 
@@ -1754,7 +1755,7 @@ Nuovo testo giusta il n. II dell’O del DFI del 15 nov. 2006, in vigore dal 1°
 Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
 
 817.022.105
-Allegato 332
+Allegato 333
 (art. 5c)
 
 Estratto lipidico ottenuto dal krill antartico Euphausia superba
@@ -1808,7 +1809,7 @@ dei prodotti caseari 600 mg/100 g
 600 mg/100 g
 500 mg/100 g
 
-32
+33
 
 500 mg per dose giornaliera
 Secondo le particolari esigenze nutrizionali delle persone cui sono destinati
@@ -1825,7 +1826,7 @@ Introdotto dal n. II cpv. 2 dell’O del DFI del 25 nov. 2013, in vigore dal 1°
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 433
+Allegato 434
 (art. 5d)
 
 Olio derivato dalla microalga Schizochytrium sp.
@@ -1869,22 +1870,22 @@ dei formaggi 600 mg/100 g
 500 mg/100 g
 200 mg per dose giornaliera secondo le
 indicazioni del fabbricante o dell’allegato 3 dell’ordinanza del DFI del
-23 novembre 200534 sull’aggiunta di
+23 novembre 200535 sull’aggiunta di
 sostanze essenziali o fisiologicamente
 utili a derrate alimentari
 Alimenti dietetici per fini medici speciali Conformemente ai particolari requisiti
 (diete bilanciate)
 nutrizionali delle persone cui sono destinati
-200 mg/pasto sostitutivo
 Alimenti destinati a diete dimagranti
+200 mg/pasto sostitutivo
 ipocaloriche
 Articoli di panetteria (pane e panini)
 200 mg/100 g
 Bevande analcoliche (incluse le bevande 60 mg/100 ml
 a base di latte)
 
-33
 34
+35
 
 24
 
@@ -1961,7 +1962,7 @@ per lattanti e gli alimenti di proseguimento
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 535
+Allegato 536
 (art. 5e)
 
 Olio di Echium raffinato
@@ -2010,7 +2011,7 @@ medici speciali
 Alimenti destinati a diete dimagranti
 ipocaloriche
 
-35
+36
 
 26
 
@@ -2029,7 +2030,7 @@ Introdotto dal n. II cpv. 2 dell’O del DFI del 25 nov. 2013, in vigore dal 1°
 Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
 
 817.022.105
-Allegato 636
+Allegato 637
 (art. 5f)
 
 Olio di semi di Allanblackia raffinato
@@ -2070,7 +2071,7 @@ Meno di 46 g/100 g
 Non superiore allo 0,1 %
 185–198 mg KOH/g
 
-36
+37
 
 Introdotto dal n. II cpv. 2 dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4943).
@@ -2081,7 +2082,7 @@ Introdotto dal n. II cpv. 2 dell’O del DFI del 25 nov. 2013, in vigore dal 1°
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 737
+Allegato 738
 (art. 5g)
 
 Olio di colza ad alto tenore di parti non saponificabili
@@ -2127,7 +2128,7 @@ Meno di 1000 μg/kg
 Meno di 100 μg/k
 Meno di 2 μg/kg
 
-37
+38
 
 28
 
@@ -2137,7 +2138,7 @@ Introdotto dal n. II cpv. 2 dell’O del DFI del 25 nov. 2013, in vigore dal 1°
 Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
 
 817.022.105
-Allegato 838
+Allegato 839
 (art. 5h)
 
 Olio derivato dalla microalga Ulkenia sp.
@@ -2188,12 +2189,12 @@ ipocaloriche
 Articoli di panetteria (pane e panini)
 Bevande analcoliche
 (incluse le bevande a base di latte)
-38
 39
+40
 
 200 mg per dose giornaliera secondo le
 indicazioni del fabbricante o dell’allegato 3 dell’ordinanza del DFI del
-23 novembre 200539 sull’aggiunta di
+23 novembre 200540 sull’aggiunta di
 sostanze essenziali o fisiologicamente
 utili a derrate alimentari
 Conformemente ai particolari requisiti
@@ -2212,7 +2213,7 @@ RS 817.022.32
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 940
+Allegato 941
 (art. 5i)
 
 Olio di germi di granturco ad alto tenore di parti
@@ -2259,7 +2260,7 @@ Meno di 1500 μg/kg
 Meno di 100 μg/kg
 Meno di 2 μg/kg
 
-40
+41
 
 30
 
@@ -2269,7 +2270,7 @@ Introdotto dal n. II cpv. 2 dell’O del DFI del 25 nov. 2013, in vigore dal 1°
 Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
 
 817.022.105
-Allegato 1041
+Allegato 1042
 (art. 5j)
 
 Olio fungino estratto da Mortierella alpina
@@ -2284,8 +2285,8 @@ Indice d’acidità
 Indice d’anisidina
 Acidi grassi liberi
 Parti non saponificabili
-Colore (lovibond 50,8 mm per cella) giallo42
-Colore (lovibond 50,8 mm per cella) rosso43
+Colore (lovibond 50,8 mm per cella) giallo43
+Colore (lovibond 50,8 mm per cella) rosso44
 
 Non inferiore al 38 %
 Non superiore a 5 meq O2//kg
@@ -2296,10 +2297,10 @@ Non superiore al 3,5 %
 Non superiore a 50
 Non superiore a 10
 
-41
 42
-
 43
+
+44
 
 Introdotto dal n. II cpv. 2 dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4943).
