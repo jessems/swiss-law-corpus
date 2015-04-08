@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Convenzione internazionale del 13 aprile 2005 per la repressione degli atti di terrorismo nucleare"
 lang: "it"
-version: "2014-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20140409/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20140409-it-pdf-a.pdf"
+version: "2015-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20150409/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20150409-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 giugno 20083
 Strumenti di ratificazione depositati dalla Svizzera il 15 ottobre 2008
 Entrata in vigore per la Svizzera il 14 novembre 2008
 
-(Stato 9 aprile 2014)
+(Stato 9 aprile 2015)
 
 Gli Stati Parte alla presente Convenzione,
 avendo presenti gli obiettivi e i principi dello Statuto delle Nazioni Unite4 relativi al
@@ -44,11 +44,12 @@ tenendo presente che la Dichiarazione invita altresì gli Stati a esaminare urge
 prevenzione, alla repressione e all’eliminazione del terrorismo in ogni sua forma e
 manifestazione, al fine di accertarsi dell’esistenza di un ambito giuridico generale
 che includa tutti gli aspetti della questione;
-
+ricordando la risoluzione 51/210 dell’Assemblea generale del 17 dicembre 1996 e la
+Dichiarazione complementare alla Dichiarazione del 1994 sulle misure intese a
+eliminare il terrorismo internazionale annessa a quest’ultima;
 RU 2009 493; FF 2008 985
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2009 2793
 3
@@ -62,9 +63,6 @@ RS 0.120
 
 Estradizione
 
-ricordando la risoluzione 51/210 dell’Assemblea generale del 17 dicembre 1996 e la
-Dichiarazione complementare alla Dichiarazione del 1994 sulle misure intese a
-eliminare il terrorismo internazionale annessa a quest’ultima;
 ricordando inoltre che, conformemente alla risoluzione 51/210 dell’Assemblea
 generale, è stato istituito un Comitato speciale incaricato di elaborare, tra le altre
 cose, una convenzione internazionale per la repressione degli atti di terrorismo
@@ -80,6 +78,7 @@ diritto internazionale che esulano dall’ambito della presente Convenzione e ch
 l’esclusione di alcuni atti dal campo di applicazione della Convenzione non giustifica né legittima atti peraltro illeciti e non impedisce l’esercizio di azioni giudiziarie
 in virtù di altre leggi,
 convengono quanto segue:
+
 Art. 1
 Ai fini della presente Convenzione:
 1. per «materia radioattiva» s’intende qualsiasi materia nucleare o altra sostanza
@@ -100,14 +99,14 @@ a)
 2
 
 ogni reattore nucleare, compreso un reattore imbarcato a bordo di una nave,
-di un veicolo, di un aeromobile o di un veicolo spaziale quale fonte di ener-
+di un veicolo, di un aeromobile o di un veicolo spaziale quale fonte di energia adibita alla propulsione della nave, del veicolo, dell’aeromobile o del
+veicolo spaziale, o a qualsiasi altro scopo,
 
 Repressione degli atti di terrorismo nucleare. Conv. internazionale
 
-0.353.23
-
-gia adibita alla propulsione della nave, del veicolo, dell’aeromobile o del veicolo spaziale, o a qualsiasi altro scopo,
 b)
+
+0.353.23
 
 ogni dispositivo o mezzo di trasporto utilizzato allo scopo di produrre,
 immagazzinare, ritrattare o trasportare materie radioattive;
@@ -158,16 +157,17 @@ a)
 minacci, in circostanze che rendono la minaccia credibile, di commettere un
 reato previsto nel paragrafo 1 lettera b; o
 
-3
-
-0.353.23
 b)
-
-Estradizione
 
 esiga illecitamente e intenzionalmente la consegna di materie od ordigni
 radioattivi o impianti nucleari ricorrendo alla minaccia, in circostanze che la
 rendono credibile, o all’impiego della forza.
+
+3
+
+0.353.23
+
+Estradizione
 
 3. Commette altresì reato chiunque tenti di commettere un reato previsto nel paragrafo 1.
 4. Commette altresì reato chiunque:
@@ -669,7 +669,7 @@ la sede dell’Organizzazione delle Nazioni Unite a New York, il 14 settembre 20
 
 Repressione degli atti di terrorismo nucleare. Conv. internazionale
 
-Campo d’applicazione il 9 aprile 20145
+Campo d’applicazione il 9 aprile 20155
 Stati partecipanti
 
 Ratifica
@@ -697,6 +697,7 @@ Macao
 Cipro
 Comore
 Congo (Kinshasa)
+Corea del Sud
 Costa d’Avorio
 Costa Rica*
 Croazia
@@ -713,7 +714,7 @@ Georgia*
 Germania
 Giamaica
 Giappone
-Guinea-Bissau
+Gibuti
 
 25 marzo
 3 marzo
@@ -737,6 +738,7 @@ Guinea-Bissau
 28 gennaio
 12 marzo
 23 settembre
+29 maggio
 12 marzo
 21 febbraio
 30 maggio
@@ -753,7 +755,7 @@ Guinea-Bissau
 8 febbraio
 27 dicembre
 3 agosto
-6 agosto
+25 aprile
 
 5
 
@@ -781,6 +783,7 @@ Entrata in vigore
 2008
 2007 A
 2010 A
+2014
 2012 A
 2013
 2007
@@ -797,7 +800,7 @@ Entrata in vigore
 2008
 2013
 2007
-2008 A
+2014
 
 24 aprile
 2013
@@ -838,6 +841,8 @@ Entrata in vigore
 2007
 23 ottobre
 2010
+28 giugno
+2014
 11 aprile
 2012
 23 marzo
@@ -869,11 +874,12 @@ Entrata in vigore
 26 gennaio
 2014
 2 settembre 2007
-5 settembre 2008
+25 maggio
+2014
 
-RU 2009 493 5667, 2010 3525, 2011 4613, 2013 1483 e 2014 989. Una versione
-aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(www.dfae.admin.ch/trattati).
+RU 2009 493 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989 e 2015 1123.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 15
 
@@ -886,7 +892,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Guinea-Bissau
 India*
+Indonesia*
 Iraq
 Kazakstan
 Kenya
@@ -919,6 +927,7 @@ Panama
 Paraguay
 Perù
 Polonia
+Portogallo
 Qatar*
 Regno Unito
 Repubblica centrafricana
@@ -926,13 +935,12 @@ Romania
 Russia*
 Saint Vincent e Grenadine*
 Salomone, Isole
+San Marino
 Santa Lucia*
-Serbia
-Slovacchia
-Slovenia
-Spagna
 
+6 agosto
 1° dicembre
+30 settembre
 13 maggio
 31 luglio
 13 aprile
@@ -965,6 +973,7 @@ Spagna
 29 gennaio
 29 maggio
 8 aprile
+25 settembre
 15 gennaio
 24 settembre
 19 febbraio
@@ -972,17 +981,16 @@ Spagna
 29 gennaio
 8 luglio
 24 settembre
+16 dicembre
 12 novembre
-26 settembre
-23 marzo
-17 dicembre
-22 febbraio
 
 16
 
 Entrata in vigore
 
+2008 A
 2006
+2014 A
 2013 A
 2008
 2006
@@ -1016,20 +1024,21 @@ Entrata in vigore
 2009
 2010
 2014
+2014
 2009
 2008 A
 2007
 2007
 2010 A
 2009 A
+2014 A
 2012 A
-2006
-2006
-2009
-2007
 
+5 settembre 2008
 7 luglio
 2007
+30 ottobre
+2014
 12 giugno
 2013
 30 agosto
@@ -1089,6 +1098,8 @@ Entrata in vigore
 2009
 8 maggio
 2010
+25 ottobre
+2014
 14 febbraio
 2014
 24 ottobre
@@ -1103,15 +1114,9 @@ Entrata in vigore
 2010
 24 ottobre
 2009
+15 gennaio
+2015
 12 dicembre 2012
-7 luglio
-2007
-7 luglio
-2007
-16 gennaio
-2010
-7 luglio
-2007
 
 0.353.23
 
@@ -1122,8 +1127,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Serbia
+Slovacchia
+Slovenia
+Spagna
 Sri Lanka
 Sudafrica
+Svezia
 Svizzera
 Tunisia
 Turchia*
@@ -1131,9 +1141,15 @@ Turkmenistan
 Ukraina
 Ungheria
 Uzbekistan*
+Yemen
 
+26 settembre
+23 marzo
+17 dicembre
+22 febbraio
 27 settembre
 9 maggio
+18 agosto
 15 ottobre
 28 settembre
 24 settembre
@@ -1141,6 +1157,7 @@ Uzbekistan*
 25 settembre
 12 aprile
 29 aprile
+13 ottobre
 
 *
 **
@@ -1150,8 +1167,13 @@ b
 
 Entrata in vigore
 
+2006
+2006
+2009
 2007
 2007
+2007
+2014
 2008
 2010 A
 2012
@@ -1159,9 +1181,15 @@ Entrata in vigore
 2007
 2007
 2008 A
+2014 A
 
+7 luglio
+7 luglio
+16 gennaio
+7 luglio
 27 ottobre
 7 luglio
+17 settembre
 14 novembre
 28 ottobre
 24 ottobre
@@ -1169,9 +1197,15 @@ Entrata in vigore
 25 ottobre
 7 luglio
 29 maggio
+12 novembre
 
 2007
 2007
+2010
+2007
+2007
+2007
+2014
 2008
 2010
 2012
@@ -1179,19 +1213,15 @@ Entrata in vigore
 2007
 2007
 2008
+2014
 
 Riserve e dichiarazioni.
 Obiezioni.
-(Gli * del campo di applicazione non comprendono le dichiarazioni di tutti gli Stati parte
-(v. art. 7 par. 4) concernenti il nome dei loro organi e i centri di collegamento competenti
-incaricati di comunicare e ricevere le informazioni di cui all’art. 7.
-Gli * del campo di applicazione non comprendono nemmeno le dichiarazioni di tutti gli
-Stati parte (v. art. 9 par. 3) concernenti la competenza che ogni Stato parte ha stabilito
-sulla base della sua legislazione nazionale, conformemente all’art. 9 par. 2).
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
-Svizzera. I testi originali possono essere consultati sotto: www.untreaty.un.org/ oppure
-ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
+Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU, eccetto quelle della
+Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto pres-so la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati interna-zionali, 3003
+Berna.
 La Conv. non si applica alle Isole Färöer e alla Groenlandia.
 Per il Regno in Europa.
 
