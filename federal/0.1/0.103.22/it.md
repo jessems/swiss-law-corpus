@@ -4,13 +4,14 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Secondo protocollo facoltativo al Patto internazionale relativo ai diritti civili e politici, volto ad abolire la pena di morte, del 15 dicembre 1989"
 lang: "it"
-version: "2014-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20140526/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20140526-it-pdf-a.pdf"
+version: "2015-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20150410/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20150410-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.103.22
 Traduzione1
+
+0.103.22
 
 Secondo Protocollo facoltativo
 al Patto internazionale relativo ai diritti civili
@@ -20,7 +21,7 @@ Approvato dall’Assemblea federale il 17 dicembre 19932
 Istrumento di adesione depositato dalla Svizzera il 16 giugno 1994
 Entrato in vigore per la Svizzera il 16 settembre 1994
 
-(Stato 26 maggio 2014)
+(Stato 10 aprile 2015)
 
 Gli Stati parte al presente Protocollo,
 Persuasi che l’abolizione della pena di morte contribuisca a promuovere la dignità
@@ -34,15 +35,18 @@ Persuasi che ogni misura adottata in vista dell’abolizione della pena di morte
 considerare un progresso riguardo alla tutela del diritto alla vita,
 Animati dal desiderio d’assumere, con il presente Protocollo, l’impegno internazionale per l’abolizione della pena di morte;
 Hanno convenuto quanto segue:
+
 Art. 1
 1. Nessuna persona soggetta alla giurisdizione di uno Stato parte al presente Protocollo può essere giustiziata.
 2. Ogni Stato parte adotta tutte le misure necessarie ai fini dell’abolizione della pena
 di morte nella sua giurisdizione.
+Art. 2
+1. Non è ammessa alcuna riserva al presente Protocollo, fatta salva quella formulata
+in occasione della ratifica o dell’adesione, che prevede l’applicazione della pena di
 
 RU 1994 2202; FF 1993 I 787
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1994 2201
 3
@@ -54,9 +58,6 @@ RS 0.103.2
 
 Diritti dell’uomo e libertà fondamentali
 
-Art. 2
-1. Non è ammessa alcuna riserva al presente Protocollo, fatta salva quella formulata
-in occasione della ratifica o dell’adesione, che prevede l’applicazione della pena di
 morte in tempo di guerra a seguito di una condanna per un crimine di carattere
 militare, di estrema gravità, commesso in tempo di guerra.
 2. Lo Stato parte che formula tale riserva comunicherà al Segretario generale delle
@@ -85,6 +86,7 @@ aggiuntive al Patto6.
 2. Impregiudicata la possibilità di formulare la riserva ai sensi dell’articolo 2 del
 presente Protocollo, il diritto garantito dall’articolo 1 paragrafo 1 del presente Protocollo non può essere oggetto di nessuna delle deroghe contemplate dall’articolo 4 del
 Patto.
+
 4
 5
 6
@@ -173,7 +175,7 @@ RS 0.103.2
 
 Abolizione della pena di morte. Secondo Prot. facoltativo
 
-Campo d’applicazione il 26 maggio 201410
+Campo d’applicazione il 10 aprile 201510
 Stati partecipanti
 
 Ratifica
@@ -185,7 +187,7 @@ Albania
 Andorra
 Argentina
 Australia
-Austria
+Austria**
 Azerbaigian*
 Belgio
 Benin
@@ -207,7 +209,7 @@ El Salvador*
 Estonia
 Filippine
 Finlandia**
-Francia
+Francia**
 Gabon
 Georgia
 Germania**
@@ -217,8 +219,7 @@ Guinea-Bissau*
 Honduras
 Irlanda
 Islanda
-Italia
-Kirghizistan
+Italia**
 
 17 ottobre
 22 settembre
@@ -257,7 +258,6 @@ Kirghizistan
 18 giugno
 2 aprile
 14 febbraio
-6 dicembre
 
 10
 
@@ -300,7 +300,6 @@ Entrata in vigore
 1993 A
 1991
 1995
-2010 A
 
 17 gennaio
 22 dicembre
@@ -339,7 +338,6 @@ Entrata in vigore
 18 settembre
 11 luglio
 14 maggio
-6 marzo
 
 2008
 2006
@@ -378,9 +376,9 @@ Entrata in vigore
 1993
 1991
 1995
-2011
 
-RU 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289, 2012 3597 e 2014 1363.
+RU 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289, 2012 3597, 2014 1363 e
+2015 1221.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -397,6 +395,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kirghizistan
 Lettonia
 Liberia
 Liechtenstein
@@ -413,17 +412,17 @@ Mozambico
 Namibia
 Nepal
 Nicaragua
-Norvegia
+Norvegia**
 Nuova Zelanda
-Paesi Bassi** a
+Paesi Bassi**
 Curaçao
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Sint Maarten
 Panama
 Paraguay
-Polonia
-Portogallo
+Polonia**
+Portogallo**
 Regno Unito
 Guernesey
 Isola di Man
@@ -435,13 +434,13 @@ Seicelle
 Serbia
 Slovacchia
 Slovenia
-Spagna
+Spagna**
 Sudafrica
 Svezia**
-Svizzera
+Svizzera**
 Timor-Leste
-Turchia
 
+6 dicembre
 19 aprile
 16 settembre
 10 dicembre
@@ -463,6 +462,7 @@ Turchia
 26 marzo
 26 marzo
 
+2010 A
 2013 A
 2005 A
 1998 A
@@ -484,6 +484,7 @@ Turchia
 1991
 1991
 
+6 marzo
 19 luglio
 16 dicembre
 10 marzo
@@ -505,6 +506,7 @@ Turchia
 11 luglio
 11 luglio
 
+2011
 2013
 2005
 1999
@@ -548,7 +550,6 @@ Turchia
 11 maggio
 16 giugno
 18 settembre
-2 marzo
 
 1991
 1991
@@ -572,7 +573,6 @@ Turchia
 1990
 1994 A
 2003 A
-2006
 
 11 luglio
 11 luglio
@@ -596,7 +596,6 @@ Turchia
 11 luglio
 16 settembre
 18 dicembre
-2 giugno
 
 1991
 1991
@@ -620,7 +619,6 @@ Turchia
 1991
 1994
 2003
-2006
 
 6
 
@@ -637,6 +635,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Turchia
 Turkmenistan
 Ucraina
 Ungheria
@@ -644,6 +643,7 @@ Uruguay
 Uzbekistan
 Venezuela
 
+2 marzo
 11 gennaio
 25 luglio
 24 febbraio
@@ -658,6 +658,7 @@ a
 
 Entrata in vigore
 
+2006
 2000 A
 2007 A
 1994 A
@@ -665,6 +666,7 @@ Entrata in vigore
 2008 A
 1993
 
+2 giugno
 11 aprile
 25 ottobre
 24 maggio
@@ -672,6 +674,7 @@ Entrata in vigore
 23 marzo
 22 maggio
 
+2006
 2000
 2007
 1994
@@ -681,10 +684,10 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e
+inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 Al Regno in Europa.
 
 7

@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Deuxième protocole facultatif du 15 décembre 1989 se rapportant au Pacte international relatif aux droits civils et politiques, visant à abolir la peine de mort"
 lang: "fr"
-version: "2014-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20140526/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20140526-fr-pdf-a.pdf"
+version: "2015-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20150410/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20150410-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 17 décembre 19931
 Instrument d’adhésion déposé par la Suisse le 16 juin 1994
 Entré en vigueur pour la Suisse le 16 septembre 1994
 
-(Etat le 26 mai 2014)
+(Etat le 10 avril 2015)
 
 Les Etats parties au présent Protocole,
 convaincus que l’abolition de la peine de mort contribue à promouvoir la dignité
@@ -38,6 +38,7 @@ doivent être considérées comme un progrès quant à la jouissance du droit à
 désireux de pendre, par le présent Protocole, l’engagement international d’abolir la
 peine de mort,
 sont convenus de ce qui suit:
+
 Art. 1
 1. Aucune personne relevant de la juridiction d’un Etat partie au présent Protocole
 ne sera exécutée.
@@ -157,7 +158,7 @@ certifiée conforme du présent Protocole à tous les Etats visés à l’art. 4
 
 Abolition de la peine de mort. Deuxième prot. facultatif
 
-Champ d’application le 26 mai 20143
+Champ d’application le 10 avril 20153
 Etats parties
 
 Ratification
@@ -171,7 +172,7 @@ Allemagne**
 Andorre
 Argentine
 Australie
-Autriche
+Autriche**
 Azerbaïdjan*
 Belgique
 Bénin
@@ -190,10 +191,10 @@ Danemark
 Djibouti
 El Salvador*
 Equateur
-Espagne
+Espagne**
 Estonie
 Finlande**
-France
+France**
 Gabon
 Géorgie
 Grèce*
@@ -202,7 +203,6 @@ Honduras
 Hongrie
 Irlande
 Islande
-Italie
 
 28 août
 17 octobre
@@ -241,7 +241,6 @@ Italie
 24 février
 18 juin
 2 avril
-14 février
 
 3
 
@@ -284,7 +283,6 @@ Entrée en vigueur
 1994 A
 1993 A
 1991
-1995
 
 28 novembre
 17 janvier
@@ -323,7 +321,6 @@ Entrée en vigueur
 24 mai
 18 septembre
 11 juillet
-14 mai
 
 2002
 2008
@@ -362,9 +359,9 @@ Entrée en vigueur
 1994
 1993
 1991
-1995
 
-RO 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289, 2012 3597, 2014 1363.
+La présente publication complète celles qui figurent au RO 1994 2202, 2006 1649,
+2007 4667, 2008 4195, 2009 1289, 2012 3597, 2014 1363, 2015 1221.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -381,6 +378,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Italie**
 Kirghizistan
 Lettonie
 Libéria
@@ -398,7 +396,7 @@ Mozambique
 Namibie
 Népal
 Nicaragua
-Norvège
+Norvège**
 Nouvelle-Zélande
 Ouzbékistan
 Panama
@@ -410,8 +408,8 @@ Partie caraïbe (Bonaire, Sint
 Eustatius et Saba)
 Sint Maarten
 Philippines
-Pologne
-Portugal
+Pologne**
+Portugal**
 République tchèque
 Roumanie
 Royaume-Uni
@@ -424,8 +422,8 @@ Serbie
 Seychelles
 Slovaquie
 Slovénie
-Suède**
 
+14 février
 6 décembre
 19 avril
 16 septembre
@@ -452,6 +450,7 @@ Suède**
 26 mars
 26 mars
 
+1995
 2010 A
 2013 A
 2005 A
@@ -478,6 +477,7 @@ Suède**
 1991
 1991
 
+14 mai
 6 mars
 19 juillet
 16 décembre
@@ -504,6 +504,7 @@ Suède**
 11 juillet
 11 juillet
 
+1995
 2011
 2013
 2005
@@ -547,7 +548,6 @@ Suède**
 15 décembre
 22 juin
 10 mars
-11 mai
 
 1991
 1991
@@ -566,7 +566,6 @@ Suède**
 1994 A
 1999
 1994
-1990
 
 11 juillet
 11 juillet
@@ -585,7 +584,6 @@ Suède**
 15 mars
 22 septembre
 10 juin
-11 juillet
 
 1991
 1991
@@ -604,7 +602,6 @@ Suède**
 1995
 1999
 1994
-1991
 
 6
 
@@ -621,7 +618,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Suisse
+Suède**
+Suisse**
 Timor-Leste
 Turkménistan
 Turquie
@@ -629,6 +627,7 @@ Ukraine
 Uruguay
 Venezuela
 
+11 mai
 16 juin
 18 septembre
 11 janvier
@@ -637,13 +636,9 @@ Venezuela
 21 janvier
 22 février
 
-*
-**
-
-a
-
 Entrée en vigueur
 
+1990
 1994 A
 2003 A
 2000 A
@@ -652,6 +647,7 @@ Entrée en vigueur
 1993
 1993
 
+11 juillet
 16 septembre
 18 décembre
 11 avril
@@ -660,6 +656,7 @@ Entrée en vigueur
 21 avril
 22 mai
 
+1991
 1994
 2003
 2000
@@ -668,13 +665,13 @@ Entrée en vigueur
 1993
 1993
 
-Réserves et déclarations.
-Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP),
+* Réserves et déclarations.
+** Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
+en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Pour le Royaume en Europe.
+a Pour le Royaume en Europe.
 
 7
 

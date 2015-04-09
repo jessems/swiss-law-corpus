@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Zweites Fakultativprotokoll vom 15. Dezember 1989 zum Internationalen Pakt über bürgerliche und politische Rechte zur Abschaffung der Todesstrafe"
 lang: "de"
-version: "2014-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20140526/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20140526-de-pdf-a.pdf"
+version: "2015-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20150410/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20150410-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 19932
 Schweizerische Beitrittsurkunde hinterlegt am 16. Juni 1994
 In Kraft getreten für die Schweiz am 16. September 1994
 
-(Stand am 26. Mai 2014)
+(Stand am 10. April 2015)
 
 Die Vertragsstaaten dieses Protokolls,
 im Vertrauen darauf, dass die Abschaffung der Todesstrafe zur Förderung der Menschenwürde und zur fortschreitenden Entwicklung der Menschenrechte beiträgt,
@@ -36,6 +36,7 @@ die Wahrung des Rechtes auf Leben einen Fortschritt bedeuten,
 in dem Wunsch, hiermit eine internationale Verpflichtung zur Abschaffung der
 Todesstrafe einzugehen,
 haben folgendes vereinbart:
+
 Art. 1
 1. Niemand, der der Hoheitsgewalt eines Vertragsstaats dieses Fakultativprotokolls
 untersteht, darf hingerichtet werden.
@@ -147,7 +148,7 @@ Paktes bezeichneten Staaten beglaubigte Abschriften dieses Protokolls.
 
 Abschaffung der Todesstrafe. Zweites Fakultativprotokoll
 
-Geltungsbereich am 26. Mai 20144
+Geltungsbereich am 10. April 20154
 Vertragsstaaten
 
 Ratifikation
@@ -176,7 +177,7 @@ Ecuador
 El Salvador*
 Estland
 Finnland**
-Frankreich
+Frankreich**
 Gabun
 Georgien
 Griechenland*
@@ -184,7 +185,7 @@ Guinea-Bissau*
 Honduras
 Irland
 Island
-Italien
+Italien**
 Kanada
 Kap Verde
 Kirgisistan
@@ -324,9 +325,8 @@ Liechtenstein
 
 4
 
-AS 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289, 2012 3597 und 2014 1363.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289, 2012 3597, 2014 1363 und
+2015 1221. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 5
 
@@ -362,23 +362,23 @@ Curaçao
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Sint Maarten
-Norwegen
-Österreich
+Norwegen**
+Österreich**
 Panama
 Paraguay
 Philippinen
-Polen
-Portugal
+Polen**
+Portugal**
 Ruanda
 Rumänien
 San Marino
 Schweden**
-Schweiz
+Schweiz**
 Serbien
 Seychellen
 Slowakei
 Slowenien
-Spanien
+Spanien**
 Südafrika
 Timor-Leste
 Tschechische Republik
@@ -592,16 +592,13 @@ Zypern
 2000
 10. Dezember 1999
 
-*
-**
-
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
 a
 
-Vorbehalte und Erklärungen.
-Einwendungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
 
 7
