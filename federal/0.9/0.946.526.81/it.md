@@ -4,8 +4,8 @@ sr: "0.946.526.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/276"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità (con all. e atto finale)"
 lang: "it"
-version: "2014-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/276/20140401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-276-20140401-it-pdf-a.pdf"
+version: "2015-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/276/20150414/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-276-20150414-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 1° aprile 2014)
+(Stato 14 aprile 2015)
 
 La Confederazione Svizzera, in appresso denominata «Svizzera»,
 e
@@ -589,8 +589,7 @@ Apparecchi a pressione
 
 Capitolo 7
 
-Apparecchiature radio e apparecchiature terminali di
-telecomunicazione
+Apparecchiature radio e apparecchiature terminali di telecomunicazione
 
 Capitolo 8
 
@@ -619,12 +618,12 @@ Trattori agricoli o forestali
 
 Capitolo 14
 
-Buona pratica di laboratorio - Good Laboratory Practice
+Buona pratica di laboratorio (Good laboratory practice – GLP)
 
 Capitolo 15
 
-Ispezioni della buona pratica di fabbricazione e certificazione delle
-partite dei medicinali
+Ispezioni della buona pratica di fabbricazione (Good manufacturing
+practice – GMP) e certificazione delle partite dei medicinali
 
 Capitolo 16
 
@@ -653,8 +652,8 @@ Esplosivi per uso civile
 Nuovo testo giusta il n. 1 della Dec. n. 2/2008 del Comitato del 16 mag. 2008 (RU 2009
 4621). Aggiornato dalle Dec. del Comitato n. 1/2009 del 21 dic. 2009 (RU 2010 4003),
 n. 1/2010 del 18 ott. 2010 (RU 2011 1355), n. 1/2011 del 20 dic. 2011 (RU 2012 2379),
-n. 1/2012 del 17 dic. 2012 (RU 2013 2039) e n. 1/2014 del 1° apr. 2014, in vigore per la
-Svizzera dal 1° apr. 2014 (RU 2014 3065).
+n. 1/2012 del 17 dic. 2012 (RU 2013 2039), n. 1/2014 del 1° apr. 2014 (RU 2014 3065) e
+del n. 1/2015, in vigore per la Svizzera dal 14 apr. 2015 (RU 2015 2645).
 
 Reciproco riconoscimento in materia di valutazione della conformità.
 Acc. con la CE
@@ -734,7 +733,7 @@ essere stabilita nel territorio della Parte in oggetto.
 Le Parti riconoscono reciprocamente tale persona. Il fabbricante, i suoi mandatari, o,
 in caso di assenza di entrambi, le persone responsabili dell’immissione dei prodotti
 sul mercato di una delle Parti, non hanno l’obbligo di designare come persona autorizzata a costituire la documentazione tecnica una persona residente sul territorio
-dell’altra Parte.»
+dell’altra Parte.
 
 Capitolo 2 Dispositivi di protezione individuale
 Sezione I
@@ -1479,7 +1478,8 @@ a pressione trasportabile, di ritirarla dal mercato o di richiamarla.
 Tali informazioni comprendono tutti i dettagli disponibili, in particolare i dati
 necessari all’identificazione dell’attrezzatura a pressione trasportabile non
 conforme, l’origine dell’attrezzatura, la natura della presunta non conformità
-e del rischio connesso, la natura e la durata dei provvedimenti nazionali adottati e gli argomenti addotti dall’operatore economico interessato. Occorre
+e del rischio connesso, la natura e la durata dei provvedimenti nazionali
+adottati e gli argomenti addotti dall’operatore economico interessato. Occorre
 inoltre specificare se la non conformità sia dovuta:
 – alla mancata rispondenza dell’attrezzatura a pressione trasportabile ai
 requisiti relativi alla salute o alla sicurezza delle persone o ad altri aspetti
@@ -1520,7 +1520,8 @@ Obiezioni riguardo alle misure nazionali
 Qualora, a conclusione della procedura di cui alla sezione 5, paragrafo 3, uno
 Stato membro o la Svizzera sollevino obiezioni riguardo a una misura adottata
 dalla Svizzera o da uno Stato membro o qualora la Commissione europea ritenga che una misura nazionale non sia conforme alla legislazione pertinente
-di cui alla sezione I, la Commissione europea avvia immediatamente consultazioni con gli Stati membri, la Svizzera e l’operatore o gli operatori economici interessati e procede ad una valutazione della misura nazionale per
+di cui alla sezione I, la Commissione europea avvia immediatamente consultazioni con gli Stati membri, la Svizzera e l’operatore o gli operatori
+economici interessati e procede ad una valutazione della misura nazionale per
 determinare se sia giustificata o meno. Se la misura nazionale è giudicata:
 – giustificata, tutti gli Stati membri e la Svizzera adottano le misure necessarie ad assicurare il ritiro delle attrezzature a pressione trasportabili
 dai loro mercati e ne informano la Commissione,
@@ -2863,15 +2864,15 @@ interessati si impegnano a risolvere la controversia. La Commissione e il comita
 sono tenuti informati e procedono, se del caso, alle opportune consultazioni per
 trovare una soluzione.
 
-Capitolo 14 Buona pratica di laboratorio - Good Laboratory Practice
+Capitolo 14 Buona pratica di laboratorio (Good laboratory practice –
+GLP)
 Campo di applicazione e prodotti contemplati
 Le disposizioni del presente capitolo si applicano alle prove a norma della GLP dei
 prodotti chimici, siano essi sostanze o preparati, contemplati dalle disposizioni
 legislative, regolamentari e amministrative di cui alla sezione I. Ai fini del presente
 capitolo, non si applicano le disposizioni dell’articolo 4 del presente Accordo relative
 all’origine.
-Se non si forniscono definizioni specifiche, si applicano le definizioni dei «Principi
-OCSE della buona pratica di laboratorio», rivisti nel 1997 [ENV/MC/CHEM(98)17],
+
 52
 
 Reciproco riconoscimento in materia di valutazione della conformità.
@@ -2879,6 +2880,8 @@ Acc. con la CE
 
 0.946.526.81
 
+Se non si forniscono definizioni specifiche, si applicano le definizioni dei «Principi
+OCSE della buona pratica di laboratorio», rivisti nel 1997 [ENV/MC/CHEM(98)17],
 basati sulla decisione del Consiglio OCSE del 12 maggio 1981 [C(81)30(Final)],
 modificata il 26 novembre 1997 [C(97) 186 FINAL], sulla decisione/raccomandazione del Consiglio dell’OCSE del 2 ottobre 1989 [C(89)87(Final)], modificata il
 9 marzo 1995 [C(95)8(Final)] e sui documenti consensuali GLP, Serie OCSE sui
@@ -2897,26 +2900,31 @@ ispezioni dei centri di saggio svolte dalle autorità di controllo della GLP.
 
 Sezione I
 Disposizioni legislative, regolamentari e amministrative
-Per quanto riguarda le prove dei prodotti chimici conformemente alla GLP, si applicano le parti pertinenti delle disposizioni legislative, regolamentari e amministrative
-elencate qui di seguito.
-Disposizioni di cui all’articolo 1, paragrafo 1
+Per quanto riguarda le prove dei prodotti chimici secondo la GLP, si applicano le parti
+pertinenti delle disposizioni legislative, regolamentari e amministrative elencate qui
+di seguito.
+Disposizioni di cui all’articolo 1, paragrafo 2
 Unione
 europea
 
-Additivi in alimenti per animali:
+Alimenti e mangimi
 1.
 
-Direttiva 83/228/CEE del Consiglio del 18 aprile 1983 che
-stabilisce linee direttrici per la valutazione di alcuni prodotti
-utilizzati nell’alimentazione degli animali (GU L 126 del
-13.5.1983, pag. 23) e successive modifiche
+Regolamento (CE) n. 429/2008 della Commissione, del
+25 aprile 2008, sulle modalità di applicazione del regolamento (CE) n. 1831/2003 del Parlamento europeo e del
+Consiglio per quanto riguarda la preparazione e la presentazione delle domande e la valutazione e l’autorizzazione di
+additivi per mangimi (GU L 133 del 22.5.2008, pag. 1).
 
 2.
 
-Direttiva 87/153/CEE del Consiglio del 16 febbraio 1987 che
-fissa le linee direttrici per la valutazione degli additivi
-nell’alimentazione degli animali (GU L 64 del 7.2.1987,
-pag. 19) e successive modifiche
+Regolamento (UE) n. 234/2011 della Commissione, del
+10 marzo 2011, che attua il regolamento (CE) n. 1331/2008
+del Parlamento europeo e del Consiglio che istituisce una
+procedura uniforme di autorizzazione per gli additivi, gli
+enzimi e gli aromi alimentari (GU L 64 dell’11.3.2011,
+pag. 15), modificato da ultimo dal regolamento di esecuzione
+(UE) n. 562/2012 della Commissione (GU L 168 del
+28.6.2012, pag. 21).
 
 53
 
@@ -2924,142 +2932,184 @@ pag. 19) e successive modifiche
 
 Commercio con l’estero
 
-Prodotti alimentari:
 3.
 
-Svizzera
+Regolamento di esecuzione (UE) n. 503/2013 della Commissione, del 3 aprile 2013, relativo alle domande di autorizzazione di alimenti e mangimi geneticamente modificati in
+applicazione del regolamento (CE) n. 1829/2003 del Parlamento europeo e del Consiglio e che modifica i regolamenti
+della Commissione (CE) n. 641/2004 e (CE) n. 1981/2006
+(GU L 157 dell’8.6.2013, pag. 1).
 
-Regolamento (CE) n. 882/2004 del Parlamento europeo e del
-Consiglio del 29 aprile 2004 relativo ai controlli ufficiali
-intesi a verificare la conformità alla normativa in materia di
-mangimi e di alimenti e alle norme sulla salute e sul
-benessere degli animali (GU L 165 del 30.4.2004, pag. 1;
-rettifiche nella GU L 191 del 28.5.2004, pag. 1 e nella GU L
-204 del 4.8.2007, pag. 29), modificato da ultimo dal regolamento (CE) 776/2006 della Commissione del 23 maggio 2006
-(GU L 136 del 24.5.2006, pag. 3)
-Non ci sono disposizioni legislative relative alla GLP
-
-Disposizioni di cui all’articolo 1, paragrafo 2
-Unione
-europea
-
-54
-
-Prodotti chimici nuovi ed esistenti:
 4.
 
-Direttiva 92/32/CEE del Consiglio del 30 aprile 1992 recante
-settima modifica della direttiva 67/548/CEE concernente il
-ravvicinamento delle disposizioni legislative, regolamentari e
-amministrative relative alla classificazione, all’imballaggio e
-all’etichettatura delle sostanze pericolose
-(GU L 154 del 5.6.1992, pag. 1)
+Direttiva 67/548/CEE, del 27 giugno 1967, concernente il
+ravvicinamento delle disposizioni legislative, regolamentari
+ed amministrative relative alla classificazione, all’ imballaggio e all’etichettatura delle sostanze pericolose, modificata
+dalla direttiva 92/32/CEE del Consiglio del 30 aprile 1992
+(GU L 154 del 5.6.1992, pag. 1).
 
 5.
 
-Regolamento (CEE) n. 793/93 del Consiglio del 23 marzo
-1993 relativo alla valutazione e al controllo dei rischi presentati dalle sostanze esistenti (GU L 84 del 5.4.1993, pag. 1;
-rettifica nella GU L 224 del 3.9.1993, pag. 34), modificato da
-ultimo dal regolamento (CE) n. 1882/2003 del Parlamento
-europeo e del Consiglio del 29 settembre 2003 recante
-adeguamento alla decisione 1999/468/CE del Consiglio delle
-disposizioni relative ai comitati che assistono la Commissione
-nell’esercizio delle sue competenze di esecuzione previste
-negli atti soggetti alla procedura prevista all’articolo 251 del
-trattato CE (GU L 284 del 31.10.2003, pag. 1)
+Regolamento (CE) n. 1907/2006 del Parlamento europeo e
+del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione
+delle sostanze chimiche (REACH), che istituisce un’Agenzia
+europea per le sostanze chimiche, che modifica la direttiva
+1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del
+Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le
+direttive della Commissione 91/155/CEE, 93/67/CEE,
+93/105/CE e 2000/21/CE (GU L 396 del 30.12.2006, pag. 1),
+modificato da ultimo dal regolamento (UE) n. 895/2014 della
+Commissione, del 14 agosto 2014 (GU L 244 del 19.8.2014,
+pag. 6).
 
 6.
 
-Direttiva 1999/45/CE del Parlamento europeo e del Consiglio
-del 31 maggio 1999 concernente il ravvicinamento delle
+Regolamento (CE) n. 1272/2008 del Parlamento europeo e
+del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle
+miscele, che modifica e abroga le direttive 67/548/CEE e
+1999/45/CE e che reca modifica al regolamento (CE)
+n. 1907/2006 (GU L 353 del 31.12.2008, pag. 1), modificato
+da ultimo dal regolamento (UE) n. 605/2014 della Commissione, del 5 giugno 2014 (GU L 167 del 6.6.2014, pag. 36).
+
+7.
+
+Direttiva 1999/45/CE del Parlamento europeo e del Consiglio, del 31 maggio 1999, concernente il ravvicinamento delle
 disposizioni legislative, regolamentari e amministrative degli
 Stati membri relative alla classificazione, all’imballaggio e
 all’etichettatura dei preparati pericolosi (GU L 200 del
-30.7.1999, pag. 1; rettifica nella GU L 6 del 10.1.2002,
-pag. 70), modificata da ultimo dalla direttiva 2006/08/CE del
-23 gennaio 2006 (GU L 19 del 24.1.2006, pag. 12)
+30.7.1999, pag. 1), modificata da ultimo dalla direttiva
+2006/8/CE del 23 gennaio 2006 (GU L 19 del 24.1.2006, pag.
+12).
+
+Prodotti chimici nuovi ed esistenti
+
+54
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+8.
+
+0.946.526.81
+
+Direttiva 2004/10/CE del Parlamento europeo e del Consiglio, dell’11 febbraio 2004, concernente il ravvicinamento
+delle disposizioni legislative, regolamentari ed amministrative relative all’applicazione dei principi di buona pratica di
+laboratorio e al controllo della loro applicazione per le prove
+sulle sostanze chimiche (GU L 50 del 20.2.2004, pag. 44).
+Medicinali
+
+9.
+
+Direttiva 2001/83/CE del Parlamento europeo e del Consiglio, del 6 novembre 2001, recante un codice comunitario
+relativo ai medicinali per uso umano (GU L 311 del
+28.11.2001, pag. 67), modificata da ultimo dalla direttiva
+2012/26/UE del Parlamento europeo e del Consiglio, del
+25 ottobre 2012 (GU L 299 del 27.10.2012, pag. 1). NB: La
+direttiva 2001/83/CE è stata modificata e la disposizione sulla
+buona prassi di laboratorio è ora contenuta nella sezione
+«Introduzione e principi generali» della direttiva 2003/63/CE
+della Commissione, del 25 giugno 2003, che modifica la
+direttiva 2001/83/CE del Parlamento europeo e del Consiglio
+recante un codice comunitario relativo ai medicinali per uso
+umano (GU L 159 del 27.6.2003, pag. 46).
+
+10.
+
+Regolamento (UE) n. 536/2014 del Parlamento europeo e del
+Consiglio, del 16 aprile 2014, sulla sperimentazione clinica di
+medicinali per uso umano e che abroga la direttiva
+2001/20/CE (GU L 158 del 27.5.2014, pag. 1).
+Medicinali veterinari
+
+11.
+
+Direttiva 2001/82/CE del Parlamento europeo e del Consiglio, del 6 novembre 2001, recante un codice comunitario
+relativo ai medicinali veterinari (GU L 311 del 28.11.2001,
+pag. 1), modificato da ultimo dalla direttiva 2009/9/CE della
+Commissione, del 10 febbraio 2009 (GU L 44 del 14.2.2009,
+pag. 10).
+Prodotti fitosanitari
+
+12.
+
+Regolamento (CE) n. 1107/2009 del Parlamento europeo e
+del Consiglio, del 21 ottobre 2009, relativo all’immissione sul
+mercato dei prodotti fitosanitari e che abroga le direttive del
+Consiglio 79/117/CEE e 91/414/CEE (GU L 309 del
+24.11.2009, pag. 1).
+
+55
+
+0.946.526.81
+
+Commercio con l’estero
+
+13.
+
+Regolamento (UE) n. 283/2013 della Commissione, del
+1° marzo 2013, che stabilisce i requisiti relativi ai dati applicabili alle sostanze attive, conformemente al regolamento
+(CE) n. 1107/2009 del Parlamento europeo e del Consiglio
+relativo all’immissione sul mercato dei prodotti fitosanitari
+(GU L 93 del 3.4.2013, pag. 1).
+
+14.
+
+Regolamento (UE) n. 284/2013 della Commissione, del
+1° marzo 2013, che stabilisce i requisiti relativi ai dati applicabili ai prodotti fitosanitari, conformemente al regolamento
+(CE) n. 1107/2009 del Parlamento europeo e del Consiglio
+relativo all’immissione sul mercato dei prodotti fitosanitari
+(GU L 93 del 3.4.2013, pag. 85).
+Biocidi
+
+15.
+
+Regolamento (UE) No 528/2012 del Parlamento europeo e
+del Consiglio, del 22 maggio 2012, relativo alla messa a
+disposizione sul mercato e all’uso dei biocidi (GU L 167
+del 27.6.2012, pag. 1).
+Prodotti cosmetici
+
+16.
+
+Regolamento (CE) n. 1223/2009 del Parlamento europeo e
+del Consiglio, del 30 novembre 2009, sui prodotti cosmetici
+(GU L 342 del 22.12.2009, pag. 59).
+Detergenti
+
+17.
+
+Svizzera
+
+Regolamento (CE) n. 648/2004 del Parlamento europeo e
+del Consiglio, del 31 marzo 2004, relativo ai detergenti (GU
+L 104 dell’8.4.2004, pag. 1).
+
+100. Legge federale del 7 ottobre 1983 sulla protezione
+dell’ambiente (RU 1984 1122), modificata da ultimo il
+22 marzo 2013 (RU 2012 8671).
+101. Legge federale del 15 dicembre 2000 sulla protezione contro
+le sostanze e i preparati pericolosi (RU 2004 4763), modificata da ultimo il 17 giugno 2005 (RU 2006 2197).
+102. Ordinanza del 18 maggio 2005 sulla protezione contro le
+sostanze e i preparati pericolosi (RU 2005 2721), modificata
+da ultimo il 20 giugno 2014 (RU 2014 2073).
+103. Ordinanza del 18 maggio 2005 concernente l’immissione sul
+mercato e l’utilizzazione di biocidi (RU 2005 2821), modificata da ultimo il 15 luglio 2014 (RU 2014 2073).
+104. Ordinanza del 18 maggio 2005 concernente l’immissione sul
+mercato di prodotti fitosanitari (RU 2005 3035), modificata
+da ultimo l’11 dicembre 2012 (RU 2013 249).
+
+56
 
 Reciproco riconoscimento in materia di valutazione della conformità.
 Acc. con la CE
 
 0.946.526.81
 
-Prodotti medicinali:
-7.
-
-Direttiva 2001/83/CE del Parlamento europeo e del Consiglio
-del 6 novembre 2001 recante un codice comunitario relativo
-ai medicinali per uso umano (GU L 311 del 28.11.2001,
-pag. 67), modificata da ultimo dalla direttiva 2004/27/CE del
-Parlamento europeo e del Consiglio del 31 marzo 2004 che
-modifica la direttiva 2001/83/CE recante un codice comunitario relativo ai medicinali per uso umano (GU L 136 del
-30.4.2004, pag. 34). NB: La direttiva 2001/83/CE è stata
-modificata e il requisito in materia di GLP è ora contenuto nel
-capitolo con l’introduzione e i principi generali della direttiva
-2003/63/CE della commissione, del 25 giugno 2003, che
-modifica la direttiva 2001/83/CE del Parlamento europeo e
-del Consiglio recante un codice comunitario relativo ai
-medicinali per uso umano (GU L 159 del 27.6.2003, pag. 46)
-Medicinali veterinari:
-
-8.
-
-Direttiva 2001/82/CE del Parlamento europeo e del Consiglio
-del 6 novembre 2001 recante un codice comunitario relativo
-ai medicinali veterinari (GU L 311 del 28.11.2001, pag. 1),
-modificata da ultimo dalla direttiva 2004/28/CE del Parlamento europeo e del Consiglio del 31 marzo 2004 che modifica la direttiva 2001/82/CE recante un codice comunitario
-relativo ai medicinali veterinari (GU L 136 del 30.4.2004,
-pag. 58)
-Prodotti fitosanitari:
-
-9.
-
-Direttiva 91/414/CEE del Consiglio del 15 luglio 1991
-relativa all’immissione in commercio dei prodotti fitosanitari
-(GU L 230 del 19.8.1991, pag. 1; rettifica nella GU L 170 del
-25.6.1992, pag. 40), modificata da ultimo dalla direttiva
-2006/64/CE della Commissione, del 18 luglio 2006, che
-modifica la direttiva 91/414/CEE del Consiglio per
-l’iscrizione delle sostanze attive clopiralid, ciprodinil, fosetil
-e trinexapac (GU L 206 del 27.7.2006, pag. 107)
-Biocidi:
-
-10.
-
-Direttiva 98/8/CE del Parlamento europeo e del Consiglio del
-16 febbraio 1998 relativa all’immissione sul mercato dei
-biocidi (GU L 123 del 24.4.1998, pag. 1; rettifica nella GU
-L 150 dell’8.6.2002, pag. 71), modificata da ultimo dalla
-direttiva 2006/50/CE della Commissione del 29 maggio 2006
-che modifica gli allegati IV A e IV B della direttiva 98/8/CE
-del Parlamento europeo e del Consiglio relativa
-all’immissione sul mercato dei biocidi (GU L 142 del
-30.5.2006, p. 6)
-55
-
-0.946.526.81
-
-Svizzera
-
-Commercio con l’estero
-
-100. Legge federale del 7 ottobre 1983 sulla protezione
-dell’ambiente (RU 1984 1122), modificata da ultimo il
-19 marzo 2010 (RU 2010 3233)
-101. Legge federale del 15 dicembre 2000 sulla protezione contro
-le sostanze e i preparati pericolosi (RU 2004 4763), modificata da ultimo il 17 giugno 2005 (RU 2006 2197)
-102. Ordinanza del 18 maggio 2005 sulla protezione contro le
-sostanze e i preparati pericolosi (RU 2005 2721), modificata
-da ultimo il 10 novembre 2010 (RU 2010 5223)
-103. Ordinanza del 18 maggio 2005 concernente l’omologazione
-dei prodotti fitosanitari (RU 2005 3035), modificata da ultimo
-il 17 giugno 2011 (RU 2011 2927)
-104. Legge federale del 15 dicembre 2000 sui medicamenti e i
-dispositivi medici (RU 2001 2790), modificata da ultimo il 12
-gennaio 2011 (RU 2011 725)
-105. Ordinanza del 17 ottobre 2001 sui medicamenti (RU 2001
+105. Legge federale del 15 dicembre 2000 sui medicamenti e i
+dispositivi medici (RU 2001 2790), modificata da ultimo il 21
+giugno 2013 (RU 2013 4137).
+106. Ordinanza del 17 ottobre 2001 sui medicamenti (RU 2001
 3420), modificata da ultimo l’8 settembre 2010 (RU 2010
-4039)
+4039).
 
 Sezione II
 Organismi di valutazione della conformità
@@ -3073,17 +3123,10 @@ Autorità designatrici
 Ai fini del presente allegato settoriale, per «autorità designatrici» si intendono le
 autorità di controllo GLP delle Parti. I riferimenti delle autorità di controllo GLP degli
 Stati membri dell’Unione europea e della Svizzera figurano nei seguenti siti web:
-Per la Comunità europea:
-http://ec.europa.eu/enterprise/sectors/chemicals/documents/classification/laboratorypractice/
+Per l’Unione europea:
+http://ec.europa.eu/growth/sectors/chemicals/good-laboratory-practice/index_en.htm
 Per la Svizzera:
 www.glp.admin.ch
-
-56
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
-
-0.946.526.81
 
 Sezione IV
 Principi particolari per la designazione degli organismi di valutazione
@@ -3093,37 +3136,42 @@ GLP riconoscono che i centri di saggio sono conformi ai principi GLP. A tal fine
 applicano i principi e le procedure delle loro disposizioni elencate qui di seguito, che
 sono riconosciuti equivalenti e conformi ai summenzionati atti del Consiglio
 dell’OCSE C(81)30 (Final) e C(89)87 (Final):
+
+57
+
+0.946.526.81
+
 Unione
 europea
 
 Svizzera
 
+Commercio con l’estero
+
 1.
 
-Direttiva 2004/10/CE del Parlamento europeo e del Consiglio
-dell’11 febbraio 2004 concernente il ravvicinamento delle
-disposizioni legislative, regolamentari ed amministrative
-relative all’applicazione dei principi di buona pratica di
+Direttiva 2004/10/CE del Parlamento europeo e del Consiglio, dell’11 febbraio 2004, concernente il ravvicinamento
+delle disposizioni legislative, regolamentari ed amministrative relative all’applicazione dei principi di buona pratica di
 laboratorio e al controllo della loro applicazione per le prove
-sulle sostanze chimiche (GU L 50 del 20.2.2004, pag. 44)
+sulle sostanze chimiche (GU L 50 del 20.2.2004, pag. 44).
 
 2.
 
-Direttiva 2004/9/CE del Parlamento europeo e del Consiglio
-dell’11 febbraio 2004 concernente l’ispezione e la verifica
+Direttiva 2004/9/CE del Parlamento europeo e del Consiglio,
+dell’11 febbraio 2004, concernente l’ispezione e la verifica
 della buona pratica di laboratorio (BPL) (GU L 50 del
-20.2.2004, pag. 28)
+20.2.2004, pag. 28).
 
 100. Legge federale del 7 ottobre 1983 sulla protezione
 dell’ambiente (RU 1984 1122), modificata da ultimo il
-20 marzo 2008 (RU 2008 3437)
+22 marzo 2013 (FF 2012 8671).
 101. Legge federale del 15 dicembre 2000 sulla protezione contro
-le sostanze e i preparati pericolosi (RU 2004 4763),
-modificata da ultimo il 17 giugno 2005 (RU 2006 2197)
+le sostanze e i preparati pericolosi (RU 2004 4763), modificata da ultimo il 17 giugno 2005 (RU 2006 2197).
 102. Legge federale del 15 dicembre 2000 sui medicamenti e i
-dispositivi medici (RU 2001 2790), modificata da ultimo il
-20 dicembre 2006 (RU 2006 5599)
-103. Ordinanza del 18 maggio 2005 sulla buona prassi di laboratorio (RU 2005 2795)
+dispositivi medici (RU 2001 2790), modificata da ultimo il 21
+giugno 2013 (RU 2013 4137).
+103. Ordinanza del 18 maggio 2005 sulla buona prassi di laboratorio (RU 2005 2795), modificata da ultimo l’11 novembre
+2012 (RU 2012 6103).
 
 Sezione V
 Disposizioni aggiuntive
@@ -3132,13 +3180,6 @@ Conformemente all’articolo 12 dell’accordo, le parti si forniscono in partic
 almeno una volta l’anno, un elenco dei centri di saggio che, alla luce dei risultati delle
 ispezioni e delle revisioni degli studi, risultano conformi alla buona pratica di laboratorio nonché delle date di ispezione o verifica delle revisioni e della loro situazione
 dal punto di vista della conformità.
-
-57
-
-0.946.526.81
-
-Commercio con l’estero
-
 Conformemente all’articolo 6 dell’Accordo, se un centro di saggio di cui alla sezione
 II del presente capitolo settoriale che dichiara di applicare la buona pratica di laboratorio non risulta conforme a tale pratica in misura tale da rischiare di compromettere
 l’integrità o l’autenticità degli studi che effettua le Parti se ne danno reciprocamente e
@@ -3146,6 +3187,13 @@ tempestivamente comunicazione.
 Le Parti si forniscono reciprocamente ogni ulteriore informazione su un’ispezione di
 un centro di saggio o una revisione di uno studio in risposta ad una ragionevole
 richiesta dell’altra Parte.
+
+58
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+0.946.526.81
 
 2. Ispezioni dei centri di saggio
 Ciascuna Parte può chiedere ulteriori ispezioni dei centri di saggio o revisioni di studi
@@ -3171,28 +3219,28 @@ qualità di osservatore a un’ispezione di un centro di saggio effettuata dalle
 dell’altra parte con il consenso del centro di saggio interessato al fine di assicurare una
 comprensione continuativa delle procedure di ispezione dell’altra Parte.
 
-Capitolo 15 Ispezioni della buona pratica di fabbricazione e
-certificazione delle partite dei medicinali
+Capitolo 15 Ispezioni della buona pratica di fabbricazione (Good
+manufacturing practice – GMP) e certificazione delle
+partite dei medicinali
 Campo di applicazione e prodotti contemplati
 Le disposizioni del presente capitolo settoriale coprono tutti i medicinali prodotti
 industrialmente in Svizzera e nella Comunità europea ed ai quali si applicano i
 requisiti della buona pratica di fabbricazione (Good Manufacturing Practice, GMP).
 Per il prodotti medicinali contemplati dal presente capitolo, ciascuna delle Parti
 riconosce le conclusioni delle ispezioni dei produttori eseguite dai servizi ispettivi
-
-58
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
-
-0.946.526.81
-
 competenti dell’altra Parte e le relative autorizzazioni di fabbricazione rilasciate dalle
 autorità competenti dell’altra Parte.
 I certificati di conformità dei produttori di ciascuna partita alle relative specifiche
 sono riconosciuti dall’altra Parte senza ulteriori controlli all’importazione.
 Inoltre, i rilasci ufficiali delle partite eseguiti da un’autorità della Parte esportatrice
 sono riconosciuti dall’altra Parte.
+
+59
+
+0.946.526.81
+
+Commercio con l’estero
+
 Per «medicinali» si intendono tutti i prodotti disciplinati dalla legislazione farmaceutica della Comunità europea e della Svizzera elencati nella sezione I del presente
 capitolo. La definizione del termine «medicinali» comprende tutti i prodotti per uso
 umano e veterinario, quali i prodotti farmaceutici chimici e biologici, immunologici, i
@@ -3231,13 +3279,6 @@ elencati nella sezione I del presente capitolo. Qualora si utilizzino come rifer
 
 I certificati specificano inoltre il sito (i siti) di fabbricazione (e gli eventuali laboratori
 d’analisi operanti in appalto).
-
-59
-
-0.946.526.81
-
-Commercio con l’estero
-
 I certificati vengono rilasciati celermente, e il tempo richiesto non deve superare i
 30 giorni di calendario. In casi eccezionali, ad esempio quando si deve procedere a
 una nuova ispezione, il suddetto periodo può essere portato a 60 giorni.
@@ -3247,6 +3288,13 @@ fabbricante (autocertificazione) dopo un’esauriente analisi qualitativa, un’
 quantitativa di tutti i costituenti attivi e tutte le altre prove o verifiche necessarie per
 garantire la qualità del prodotto conformemente ai requisiti dell’autorizzazione per
 l’immissione in commercio (omologazione). Detto certificato attesta che la partita
+60
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+0.946.526.81
+
 soddisfa le relative specifiche e viene conservato dall’importatore della partita che, a
 richiesta, lo mette a disposizione dell’autorità competente.
 Nel compilare un certificato, il produttore tiene conto delle disposizioni del sistema di
@@ -3269,13 +3317,6 @@ specificata nell’articolo 17 della legge federale sui medicamenti e i disposit
 e negli articoli 18–21 dell’ordinanza dell’Istituto svizzero per gli agenti terapeutici
 per l’omologazione di medicamenti.
 
-60
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
-
-0.946.526.81
-
 Sezione I
 Disposizioni legislative, regolamentari e amministrative
 Disposizioni di cui all’articolo 1, paragrafo 2
@@ -3291,7 +3332,15 @@ europea per i medicinali (GU L 136 del 30.4.2004, pag. 1),
 modificato da ultimo dal regolamento (UE) n. 1027/2012 del
 Parlamento europeo e del Consiglio, del 25 ottobre 2012, che
 modifica il regolamento (CE) n. 726/2004 per quanto riguarda
-la farmacovigilanza (GU L 316 del 14.11.2012, pag. 38)
+la farmacovigilanza (GU L 316 del 14.11.2012, pag. 38).
+
+61
+
+0.946.526.81
+
+62
+
+Commercio con l’estero
 
 2.
 
@@ -3301,15 +3350,15 @@ relativo ai medicinali per uso umano (GU L 311 del
 2012/26/UE del Parlamento europeo e del Consiglio, del
 25 ottobre 2012, che modifica la direttiva 2001/83/CE per
 quanto riguarda la farmacovigilanza (GU L 299 del
-27.10.2012, pag. 1)
+27.10.2012, pag. 1).
 
 3.
 
 Direttiva 2002/98/CE del Parlamento europeo e del Consiglio, del 27 gennaio 2003, che stabilisce norme di qualità e di
 sicurezza per la raccolta, il controllo, la lavorazione, la
 conservazione e la distribuzione del sangue umano e dei suoi
-componenti e che modifica la direttiva 2001/83/CE
-(GU L 33 dell’8.2.2003, pag. 30)
+componenti e che modifica la direttiva 2001/83/CE (GU L 33
+dell’8.2.2003, pag. 30).
 
 4.
 
@@ -3318,7 +3367,7 @@ relativo ai medicinali veterinari (GU L 311 del 28.11.2001,
 pag. 1), modificata da ultimo dalla direttiva 2004/28/CE del
 Parlamento europeo e del Consiglio, del 31 marzo 2004, che
 modifica la direttiva 2001/82/CE recante un codice comunitario relativo ai medicinali veterinari (GU L 136 del
-30.4.2004, pag. 58)
+30.4.2004, pag. 58).
 
 5.
 
@@ -3326,62 +3375,68 @@ Direttiva 2003/94/CE della Commissione, dell’8 ottobre
 2003, che stabilisce i principi e le linee direttrici delle buone
 prassi di fabbricazione relative ai medicinali per uso umano e
 ai medicinali per uso umano in fase di sperimentazione (GU L
-262 del 14.10.2003, pag. 22)
+262 del 14.10.2003, pag. 22).
 
 6.
 
 Direttiva 91/412/CEE della Commissione, del 23 luglio 1991,
 che stabilisce i principi e le direttrici sulle buone prassi di
 fabbricazione dei medicinali veterinari (GU L 228 del
-17.8.1991, pag. 70)
-
-61
-
-0.946.526.81
-
-Svizzera
-
-Commercio con l’estero
+17.8.1991, pag. 70).
 
 7.
 
-Linee guida in materia di buona pratica di distribuzione dei
-medicinali (GU C 63 dell’1.3.1994, pag. 4) (pubblicate sul
-sito web della Commissione europea)
+Linee guida sulle buone pratiche di distribuzione dei medicinali per uso umano (GU C 343 del 23.11.2013, pag. 1).
 
 8.
 
-EudraLex Volume 4 – Linee guide UE per le norme di buona
-fabbricazione per i medicinali ad uso umano e veterinario
-(pubblicate sul sito web della Commissione europea)
+EudraLex Volume 4 – Medicinali per uso umano e veterinario: Linee guida UE per le norme di buona fabbricazione
+(pubblicate sul sito web della Commissione europea).
 
 9.
 
 Direttiva 2001/20/CE del Parlamento europeo e del Consiglio, del 4 aprile 2001, concernente il ravvicinamento delle
-disposizioni legislative, regolamentari e amministrative degli
-Stati membri relative all’applicazione della buona pratica
-clinica nell’esecuzione della sperimentazione clinica di
-medicinali ad uso umano (GU L 121 dell’1.5.2001, pag. 34)
+disposizioni legislative, regolamentari ed amministrative
+degli Stati membri relative all’applicazione della buona
+pratica clinica nell’esecuzione della sperimentazione clinica
+di medicinali ad uso umano (GU L 121 dell’1.5.2001,
+pag. 34).
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+Svizzera
+
+0.946.526.81
 
 10.
 
 Direttiva 2005/28/CE della Commissione, dell’8 aprile 2005,
 che stabilisce i principi e le linee guida dettagliate per la
-buona pratica clinica relativa ai medicinali in fase di sperimentazione a uso umano nonché i requisiti per l’autorizzazione alla fabbricazione o importazione di tali medicinali (GU
-L 91 del 9.4.2005, pag. 13)
+buona pratica clinica relativa ai medicinali in fase di sperimentazione a uso umano nonché i requisiti per
+l’autorizzazione alla fabbricazione o importazione di tali
+medicinali (GU L 91 del 9.4.2005, pag. 13).
+
+11.
+
+Regolamento delegato (UE) n. 1252/2014 della Commissione, del 28 maggio 2014, che integra la direttiva 2001/83/CE
+del Parlamento europeo e del Consiglio, per quanto concerne i
+principi e gli orientamenti sulle buone prassi di fabbricazione
+delle sostanze attive dei medicinali per uso umano (GU L 337
+del 25.11.2014, pag. 1).
 
 100. Legge federale del 15 dicembre 2000 sui medicamenti e i
-dispositivi medici (RU 2001 2790), modificata da ultimo il 1°
-luglio 2013 (RU 2013 1493)
-101. Ordinanza del 17 ottobre 2001 sulle autorizzazioni (RU 2001
-3399), modificata da ultimo il 1° gennaio 2013 (RU 2012
-3631)
-102. Ordinanza del 9 novembre 2001 dell’Istituto svizzero per gli
-agenti terapeutici concernente i requisiti per l’omologazione
-di medicamenti (RU 2001 3437), modificata da ultimo il
-1° gennaio 2013 (RU 2012 5651)
-103. Ordinanza del 20 settembre 2013 sulla sperimentazioni
-cliniche nella ricerca umana (RU 2013 3407)
+dispositivi medici (RU 2001 2790), modificata da ultimo il
+1° luglio 2013 (RU 2013 1493).
+101. Ordinanza del 17 ottobre 2001 sulle autorizzazioni nel settore
+dei medicamenti (RU 2001 3399), modificata da ultimo il
+1° gennaio 2013 (RU 2012 3631)30.
+102. Ordinanza dell’Istituto svizzero per gli agenti terapeutici
+concernente i requisiti per l’omologazione di medicamenti
+(RU 2001 3437), del 9 novembre 2001, modificata da ultimo
+il 1° gennaio 2013 (RU 2012 5651).
+103. Ordinanza del 20 settembre 2013 sulle sperimentazioni
+cliniche nella ricerca umana (RU 2013 3407).
 
 Sezione II
 Organismi di valutazione della conformità
@@ -3390,18 +3445,23 @@ intendono i servizi ufficiali di ispezione GMP di ciascuna Parte.
 I riferimenti dei servizi ufficiali di ispezione delle autorità di controllo GMP degli
 Stati membri dell’Unione europea e della Svizzera figurano nei seguenti siti web:
 www.hma.eu/index.php?id=148
-
-62
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
-
-0.946.526.81
-
 Per gli organismi svizzeri di valutazione della conformità:
 Per tutti i prodotti per uso umano e veterinario (tranne i prodotti immunologici per uso
 veterinario):
 www.swissmedic.ch/?lang=2
+
+30
+
+La Svizzera notifica senza indugio all’Unione europea la modifica corrispondente alle linee
+guida dell’UE sulle buone pratiche di distribuzione dei medicinali per uso umano (GU
+C 343 del 23.11.2013, pag. 1).
+
+63
+
+0.946.526.81
+
+Commercio con l’estero
+
 Per i prodotti immunobiologici per uso veterinario:
 www.bvet.admin.ch/ivi/index.html?lang=en
 Per gli organismi di valutazione della conformità della Comunità europea:
@@ -3439,24 +3499,24 @@ della propria GMP o, in assenza di specifici requisiti GMP, sulla base della
 GMP applicabile della Parte importatrice.
 Per specifiche categorie di prodotti (quali i prodotti medicinali destinati ad
 essere utilizzati in prove cliniche o i materiali di partenza non limitati agli
-
-63
-
-0.946.526.81
-
-Commercio con l’estero
-
 ingredienti farmaceutici attivi), l’equivalenza dei requisiti GMP è stabilita
 tramite una procedura definita dal comitato.
 
 4. Natura delle ispezioni
 a)
 
+64
+
 Le ispezioni periodiche volte a verificare il rispetto della GMP da parte del
 produttore sono dette ispezioni GMP generali (o anche ispezioni ordinarie,
 periodiche o di routine).
 
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
 b)
+
+0.946.526.81
 
 Le ispezioni «di prodotto» o «di processo» (che possono eventualmente
 essere ispezioni «prima dell’immissione in commercio») si concentrano sulla
@@ -3492,19 +3552,18 @@ dell’Accordo si informano reciprocamente dei suddetti corsi.
 9. Ispezioni congiunte
 Conformemente all’articolo 12 del presente Accordo, e di reciproca intesa tra le Parti,
 si possono organizzare ispezioni congiunte. Dette ispezioni mirano a sviluppare una
-64
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
-
-0.946.526.81
-
 comprensione e interpretazione comuni delle pratiche e dei requisiti. L’organizzazione e la forma di tali ispezioni sono convenute tramite procedure approvate dal
 comitato istituito ai sensi dell’articolo 10 dell’Accordo.
 
 10. Sistema di allerta
 Tra le Parti vengono concordati dei punti di contatto per permettere alle autorità e ai
 produttori di informare le autorità dell’altra Parte con l’opportuna tempestività in caso
+65
+
+0.946.526.81
+
+Commercio con l’estero
+
 di qualità difettosa, ritiro delle partite, contraffazioni e altri problemi relativi alla
 qualità che possano richiedere ulteriori controlli o la sospensione della distribuzione
 della partita. Viene concordata una procedura di allerta particolareggiata.
@@ -3527,12 +3586,15 @@ Entrambe le parti si adoperano per risolvere eventuali divergenze d’opinione r
 in particolare alla conformità dei produttori e alle conclusioni dei rapporti di ispezione. Le divergenze d’opinione irrisolte sono sottoposte al comitato istituito ai sensi
 dell’articolo 10 del presente Accordo.
 
-Capitolo 16 Prodotti da costruzione
+Capitolo 16
+Prodotti da costruzione
 Sezione I
 Disposizioni legislative, regolamentari e amministrative
-Disposizioni di cui all’articolo 1, paragrafi 1 e 2
+Disposizioni di cui all’articolo 1, paragrafo 2:
 Unione
 europea
+
+66
 
 1.
 
@@ -3540,52 +3602,51 @@ Regolamento (UE) n. 305/2011 del Parlamento europeo e del
 Consiglio, del 9 marzo 2011, che fissa condizioni armonizzate
 per la commercializzazione dei prodotti da costruzione e che
 abroga la direttiva 89/106/CEE del Consiglio (GU L 88 del
-4.4.2011, pag. 5)
+4.4.2011, pag. 5), modificato da ultimo dal regolamento
+delegato (UE) n. 574/2014 della Commissione, del 21 febbraio 2014 (GU L 159 del 28.5.2014, pag. 41), nonché gli atti
+delegati e di esecuzione della Commissione adottati a norma
+di tale regolamento fino al 15.12.2014 (di seguito denominati
+congiuntamente «regolamento (UE) n. 305/2011»).
 
-65
+2.
+
+Decisione 94/23/CE della Commissione, del 17 gennaio
+1994, relativa alle regole procedurali comuni per i benestare
+tecnici europei (GU L 17 del 20.1.1994, pag. 34).
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
-Commercio con l’estero
-
-Misure di esecuzione:
-2.
-
-Decisione 94/23/CE della Commissione, del 17 gennaio 1994,
-relativa alle regole procedurali comuni per i benestare tecnici
-europei (GU L 17 del 20.1.1994, pag. 34)
-
 2bis. Decisione 94/611/CE della Commissione, del 9 settembre
 1994, che attua l’articolo 20 della direttiva 89/106/CEE sui
-prodotti da costruzione (GU L 241 del 16.9.1994, pag. 25)
-
-66
-
+prodotti da costruzione (GU L 241 del 16.9.1994, pag. 25).
 2ter.
 
 Decisione 95/204/CE della Commissione, del 31 maggio
 1995, recante disposizioni applicative dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio sui prodotti
-da costruzione (GU L 129 del 14.6.1995, pag. 23)
+da costruzione (GU L 129 del 14.6.1995, pag. 23).
 
 3.
 
 Decisione 95/467/CE della Commissione, del 24 ottobre
 1995, recante applicazione dell’articolo 20, paragrafo 2, della
-direttiva 89/106/CEE del Consiglio sui prodotti da costruzione (GU L 268 del 10.11.1995, pag. 29)
+direttiva 89/106/CEE del Consiglio sui prodotti da costruzione (GU L 268 del 10.11.1995, pag. 29).
 
 4.
 
 Decisione 96/577/CE della Commissione, del 24 giugno
-1996, relativa alla procedura per l’attestazione di conformità
+1996, relativa alla procedura per l’attuazione di conformità
 dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
-sistemi fissi antincendio (GU L 254 dell’8.10.1996, pag. 44)
+sistemi fissi antincendio (GU L 254 dell’8.10.1996, pag. 44).
 
 5.
 
 Decisione 96/578/CE della Commissione, del 24 giugno
 1996, relativa alla procedura per l’attestazione di conformità
 dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2 della direttiva 89/106/CEE del Consiglio, riguardo ai
-prodotti igienico-sanitari (GU L 254 dell’8.10.1996, pag. 49)
+prodotti igienico-sanitari (GU L 254 dell’8.10.1996, pag. 49).
 
 6.
 
@@ -3593,86 +3654,22 @@ Decisione 96/579/CE della Commissione, del 24 giugno
 1996, relativa alla procedura per l’attestazione di conformità
 dei prodotti di costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo
 alle attrezzature fisse per la circolazione stradale (GU L 254
-dell’8.10.1996, pag. 52)
+dell’8.10.1996, pag. 52).
 
 7.
 
 Decisione 96/580/CE della Commissione, del 24 giugno
-1996, relativa alla procedura per l’attestazione di conformità
+1996, relativa alla procedura per l’attuazione di conformità
 dei prodotti di costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo
 ai sistemi di tamponamento (GU L 254 dell’8.10.1996,
-pag. 56)
+pag. 56).
 
 8.
 
 Decisione 96/581/CE della Commissione, del 24 giugno
 1996, relativa alla procedura per l’attuazione di conformità
 dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
-geotessili (GU L 254 dell’8.10.1996, pag. 59)
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
-
-0.946.526.81
-
-9.
-
-Decisione 96/582/CE della Commissione, del 24 giugno
-1996, relativa alla procedura per l’attuazione di conformità
-dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
-sistemi di vetrazioni strutturali incollate e ancoraggi di
-metallo da utilizzare nel calcestruzzo (GU L 254
-dell’8.10.1996, pag. 62)
-
-10.
-
-Decisione 96/603/CE della Commissione, del 4 ottobre 1996,
-recante l’elenco di prodotti delle classi A «nessun contributo
-all’incendio» di cui alla decisione 94/611/CE che attua
-l’articolo 20 della direttiva 89/106/CEE del Consiglio sui
-prodotti da costruzione (GU L 267 del 19.10.1996, pag. 23)
-
-11.
-
-Decisione 97/161/CE della Commissione, del 17 febbraio
-1997, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2, della direttiva 89/106/CEE del Consiglio, riguardo agli
-ancoraggi metallici per il fissaggio di sistemi leggeri nel
-calcestruzzo (GU L 62 del 4.3.1997, pag. 41)
-
-12.
-
-Decisione 97/176/CE della Commissione, del 17 febbraio
-1997, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2, della direttiva 89/106/CEE del Consiglio, riguardo ai
-prodotti di legno per impiego strutturale e componenti ausiliari (GU L 73 del 14.3.1997, pag. 19)
-
-13.
-
-Decisione 97/177/CE della Commissione, del 17 febbraio
-1997, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2, della direttiva 89/106/CEE del Consiglio, riguardo agli
-ancoraggi a iniezione metallica per l’utilizzo in muratura (GU
-L 73 del 14.3.1997, pag. 24)
-
-14.
-
-Decisione 97/462/CE della Commissione, del 27 giugno
-1997, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
-pannelli a base di legno (GU L 198 del 25.7.1997, pag. 27)
-
-15.
-
-Decisione 97/463/CE della Commissione, del 27 giugno
-1997, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2, della direttiva 89/106/CEE del Consiglio, riguardo agli
-ancoraggi di plastica da utilizzare nel calcestruzzo e in
-muratura (GU L 198 del 25.7.1997, pag. 31)
+geotessili (GU L 254 dell’8.10.1996, pag. 59).
 
 67
 
@@ -3682,14 +3679,73 @@ muratura (GU L 198 del 25.7.1997, pag. 31)
 
 Commercio con l’estero
 
+9.
+
+Decisione 96/582/CE della Commissione, del 24 giugno
+1996, relativa alla procedura per l’attuazione di conformità
+dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
+sistemi di vetrazioni strutturali incollate e ancoraggi di
+metallo da utilizzare nel calcestruzzo (GU L 254
+dell’8.10.1996, pag. 62).
+
+10.
+
+Decisione 96/603/CE della Commissione, del 4 ottobre 1996,
+recante l’elenco di prodotti delle classi A «nessun contributo
+all’incendio» di cui alla decisione 94/611/CE che attua
+l’articolo 20 della direttiva 89/106/CE del Consiglio sui
+prodotti da costruzione (GU L 267 del 19.10.1996, pag. 23).
+
+11.
+
+Decisione 97/161/CE della Commissione, del 17 febbraio
+1997, relativa alla procedura per l’attestazione di conformità
+dei prodotti da costruzione a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo
+agli ancoraggi metallici per il fissaggio di sistemi leggeri nel
+calcestruzzo (GU L 62 del 4.3.1997, pag. 41).
+
+12.
+
+Decisione 97/176/CE della Commissione, del 17 febbraio
+1997, relativa alla procedura per l’attestazione di conformità
+dei prodotti da costruzione a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
+prodotti di legno per impiego strutturale e componenti ausiliari (GU L 73 del 14.3.1997, pag. 19).
+
+13.
+
+Decisione 97/177/CE della Commissione, del 17 febbraio
+1997, relativa alla procedura per l’attestazione di conformità
+dei prodotti da costruzione a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo
+agli ancoraggi a iniezione metallica per l’utilizzo in muratura
+(GU L 73 del 14.3.1997, pag. 24).
+
+14.
+
+Decisione 97/462/CE della Commissione, del 27 giugno
+1997, relativa alla procedura per l’attestazione di conformità
+dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
+pannelli a base di legno (GU L 198 del 25.7.1997, pag. 27).
+
+15.
+
+Decisione 97/463/CE della Commissione, del 27 giugno
+1997, relativa alla procedura per l’attestazione di conformità
+dei prodotti da costruzione a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo
+agli ancoraggi di plastica da utilizzare nel calcestruzzo e in
+muratura (GU L 198 del 25.7.1997, pag. 31).
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+0.946.526.81
+
 16.
 
 Decisione 97/464/CE della Commissione, del 27 giugno
 1997, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2, della direttiva 89/106/CEE del Consiglio, riguardo ai
-prodotti per il trattamento delle acque ref lue (GU L 198 del
-25.7.1997, pag. 33)
+dei prodotti da costruzione a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
+prodotti per il trattamento delle acque reflue (GU L 198 del
+25.7.1997, pag. 33).
 
 17.
 
@@ -3698,7 +3754,7 @@ relativa alla procedura per l’attestazione di conformità dei
 prodotti da costruzione a norma dell’articolo 20, paragrafo 2,
 della direttiva 89/106/CEE del Consiglio per quanto riguarda
 cementi, calci da costruzione e altri leganti idraulici (GU L
-229 del 20.8.1997, pag. 9)
+229 del 20.8.1997, pag. 9).
 
 18.
 
@@ -3706,14 +3762,14 @@ Decisione 97/556/CE della Commissione, del 14 luglio 1997,
 relativa alla procedura per l’attestazione di conformità dei
 prodotti da costruzione a norma dell’articolo 20, paragrafo 2,
 della direttiva 89/106/CEE del Consiglio, riguardo ai sistemi/kit complessi per l’isolamento termico esterno, supporti di
-intonaco (denominati «a cappotto») (ETICS)
-(GU L 229 del 20.8.1997, pag. 14)
+intonaco (denominati «a cappotto») (ETICS) (GU L 229 del
+20.8.1997, pag. 14).
 
 19.
 
 Decisione 97/571/CE della Commissione, del 22 luglio 1997,
 relativa allo schema generale di benestare tecnico europeo per
-i prodotti da costruzione (GU L 236 del 27.8.1997, pag. 7)
+i prodotti da costruzione (GU L 236 del 27.8.1997, pag. 7).
 
 20.
 
@@ -3722,93 +3778,23 @@ relativa alla procedura per l’attestazione di conformità dei
 prodotti da costruzione a norma dell’articolo 20, paragrafo 2,
 della direttiva 89/106/CEE del Consiglio, riguardo ai prodotti
 di acciaio per cemento armato e precompresso (GU L 240 del
-2.9.1997, pag. 4)
+2.9.1997, pag. 4).
 
 21.
 
 Decisione 97/638/CE della Commissione, del 19 settembre
 1997, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2, della direttiva 89/106/CEE del Consiglio, riguardo ai
+dei prodotti da costruzione a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
 dispositivi di fissaggio per prodotti di legno per impiego
-strutturale (GU L 268 dell’1.10.1997, pag. 36)
+strutturale (GU L 268 dell’1.10.1997, pag. 36).
 
 22.
 
 Decisione 97/740/CE della Commissione, del 14 ottobre
 1997, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2, della direttiva 89/106/CEE del Consiglio, riguardo alle
-murature e ai prodotti correlati (GU L 299 del 4.11.1997, pag.
-42)
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
-
-0.946.526.81
-
-23.
-
-Decisione 97/808/CE della Commissione, del 20 novembre
-1997, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2 della direttiva 89/106/CEE del Consiglio, per quanto
-riguarda i rivestimenti per pavimentazioni (GU L 331 del
-3.12.1997, pag. 18)
-
-24.
-
-Decisione 98/143/CE della Commissione, del 3 febbraio
-1998, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2, della direttiva 89/106/CEE del Consiglio, riguardo ai
-sistemi di membrane f lessibili per l’impermeabilizzazione
-dei tetti a fissaggio meccanico (GU L 42 del 14.2.1998,
-pag. 58)
-
-25.
-
-Decisione 98/213/CE della Commissione, del 9 marzo 1998,
-relativa alla procedura per l’attestazione di conformità dei
-prodotti da costruzione a norma dell’articolo 20, paragrafo 2,
-della direttiva 89/106/CEE del Consiglio (GU L 80 del
-18.3.1998, pag. 41)
-
-26.
-
-Decisione 98/214/CE della Commissione, del 9 marzo 1998,
-relativa alla procedura per l’attestazione di conformità dei
-prodotti da costruzione a norma dell’articolo 20, paragrafo 2,
-della direttiva 89/106/CEE del Consiglio, riguardo ai prodotti
-metallici per impiego strutturale e loro accessori (GU L 80 del
-18.3.1998, pag. 46)
-
-27.
-
-Decisione 98/279/CE della Commissione, del 5 dicembre
-1997, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2, della direttiva 89/106/CEE del Consiglio, riguardo ai
-sistemi/kit permanenti di casseforme non portanti costituiti da
-blocchi forati e pannelli di materiale isolante e, talvolta,
-cemento (GU L 127 del 29.4.1998, pag. 26)
-
-28.
-
-Decisione 98/436/CE della Commissione, del 22 giugno
-1998, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2, della direttiva 89/106/CEE del Consiglio, riguardo a
-rivestimenti per tetti, lucernari, abbaini e prodotti accessori
-(GU L 194 del 10.7.1998, pag. 30)
-
-29.
-
-Decisione 98/437/CE della Commissione, del 30 giugno
-1998, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo
-alle pareti interne ed esterne e finiture dei soffitti (GU L 194
-del 10.7.1998, pag. 39)
+dei prodotti da costruzione a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo
+alle murature e ai prodotti correlati (GU L 299 del 4.11.1997,
+pag. 42).
 
 69
 
@@ -3818,6 +3804,70 @@ del 10.7.1998, pag. 39)
 
 Commercio con l’estero
 
+23.
+
+Decisione 98/143/CE della Commissione, del 3 febbraio
+1998, relativa alla procedura per l’attestazione di conformità
+dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio riguardo ai
+sistemi di membrane flessibili per l’impermeabilizzazione dei
+tetti a fissaggio meccanico (GU L 42 del 14.02.1998, pag. 58).
+
+24.
+
+Decisione 97/808/CE della Commissione, del 20 novembre
+1997, relativa alla procedura per l’attestazione di conformità
+dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio per quanto
+riguarda i rivestimenti per pavimentazioni (GU L 331 del
+3.12.1997, pag. 18).
+
+25.
+
+Decisione 98/213/CE della Commissione, del 9 marzo 1998,
+relativa alla procedura per l’attestazione di conformità dei
+prodotti da costruzione a norma dell’articolo 20, paragrafo 2,
+della direttiva 89/106/CEE del Consiglio (GU L 80 del
+18.3.1998, pag. 41).
+
+26.
+
+Decisione 98/214/CE della Commissione, del 9 marzo 1998,
+relativa alla procedura per l’attestazione di conformità dei
+prodotti da costruzione a norma dell’articolo 20, paragrafo 2,
+della direttiva 89/106/CEE del Consiglio, riguardo ai prodotti
+metallici per impiego strutturale e loro accessori (GU L 80 del
+18.3.1998, pag. 46).
+
+27.
+
+Decisione 98/279/CE della Commissione, del 5 dicembre
+1997, relativa alla procedura per l’attestazione di conformità
+dei prodotti da costruzione a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
+sistemi-kit permanenti di casseforme non portanti costituiti da
+blocchi forati e pannelli di materiale isolante e, talvolta,
+cemento (GU L 127 del 29.4.1998, pag. 26).
+
+28.
+
+Decisione 98/436/CE della Commissione, del 22 giugno
+1998, relativa alla procedura per l’attestazione di conformità
+dei prodotti da costruzione a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo a
+rivestimenti per tetti, lucernari, abbaini e prodotti accessori
+[notificata con il numero C(1998) 1598] (GU L 194 del
+10.7.1998, pag. 30).
+
+29.
+
+Decisione 98/437/CE della Commissione, del 30 giugno
+1998, relativa alla procedura per l’attestazione di conformità
+dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo
+alle pareti interne ed esterne e finiture dei soffitti (GU L 194
+del 10.7.1998, pag. 39).
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+0.946.526.81
+
 30.
 
 Decisione 98/456/CE della Commissione, del 3 luglio 1998,
@@ -3825,7 +3875,7 @@ relativa alla procedura per l’attestazione di conformità dei
 prodotti da costruzione a norma dell’articolo 20, paragrafo 2,
 della direttiva 89/106/CEE del Consiglio, riguardo ai kit per il
 post-tensionamento di strutture precompresse (GU L 201 del
-17.7.1998, pag. 112)
+17.7.1998, pag. 112).
 
 31.
 
@@ -3833,7 +3883,7 @@ Decisione 98/457/CE della Commissione, del 3 luglio 1998,
 relativa alla prova «incendio di singoli oggetti in un locale»
 (SBI) di cui alla decisione 94/611/CE che attua l’articolo 20
 della direttiva 89/106/CEE del Consiglio sui prodotti da
-costruzione (GU L 201 del 17.7.1998, pag. 114)
+costruzione (GU L 201 del 17.7.1998, pag. 114).
 
 32.
 
@@ -3841,34 +3891,31 @@ Decisione 98/598/CE della Commissione, del 9 ottobre 1998,
 relativa alla procedura per l’attestazione di conformità dei
 prodotti da costruzione a norma dell’articolo 20, paragrafo 2,
 della direttiva 89/106/CEE del Consiglio, riguardo agli
-aggregati (GU L 287 del 24.10.1998, pag. 25)
+aggregati (GU L 287 del 24.10.1998, pag. 25).
 
 33.
 
 Decisione 98/599/CE della Commissione, del 12 ottobre
 1998, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2, della direttiva 89/106/CEE del Consiglio, riguardo ai kit di
-impermeabilizzazione per tetti applicati allo stato liquido (GU
-L 287 del 24.10.1998, pag. 30)
+dei prodotti da costruzione a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
+kit di impermeabilizzazione per tetti applicati allo stato
+liquido (GU L 287 del 24.10.1998, pag. 30).
 
 34.
 
 Decisione 98/600/CE della Commissione, del 12 ottobre
 1998, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2, della direttiva 89/106/CEE del Consiglio, riguardo ai kit di
-tetti traslucidi autoportanti, eccetto i kit a base di vetro (GU L
-287 del 24.10.1998, pag. 35)
+dei prodotti da costruzione a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
+kit di tetti traslucidi autoportanti, eccetto i kit a base di vetro
+(GU L 287 del 24.10.1998, pag. 35).
 
 35.
 
 Decisione 98/601/CE della Commissione, del 13 ottobre
 1998, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2, della direttiva 89/106/CEE del Consiglio, riguardo ai
+dei prodotti da costruzione a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
 prodotti per la costruzione di strade (GU L 287 del
-24.10.1998, pag. 41)
+24.10.1998, pag. 41).
 
 36.
 
@@ -3878,35 +3925,35 @@ dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della dire
 kit di montaggio di scale prefabbricate (GU L 29 del 3.2.1999,
 pag. 34).
 
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
+71
 
 0.946.526.81
+
+Commercio con l’estero
 
 37.
 
 Decisione 1999/90/CE della Commissione, del 25 gennaio
 1999, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2, della direttiva 89/106/CEE del Consiglio, riguardo ai
-rivestimenti (GU L 29 del 3.2.1999, pag. 38)
+dei prodotti da costruzione a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
+rivestimenti [notificata con il numero C(1999) 114] (GU L 29
+del 3.2.1999, pag. 38).
 
 38.
 
 Decisione 1999/91/CE della Commissione, del 25 gennaio
 1999, relativa alla procedura per l’attestazione di conformità
 dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
-prodotti per l’isolamento termico (GU L 29 del 3.2.1999, pag.
-44)
+prodotti per l’isolamento termico (GU L 29 del 3.2.1999,
+pag. 44).
 
 39.
 
 Decisione 1999/92/CE della Commissione, del 25 gennaio
 1999, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2, della direttiva 89/106/CEE del Consiglio, riguardo a travi e
-colonne leggere composte a base di legno (GU L 29 del
-3.2.1999, pag. 49)
+dei prodotti da costruzione a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo a
+travi e colonne leggere composte a base di legno [notificata
+con il numero C(1999) 116] (GU L 29 del 3.2.1999, pag. 49).
 
 40.
 
@@ -3914,7 +3961,7 @@ Decisione 1999/93/CE della Commissione, del 25 gennaio
 1999, relativa alla procedura per l’attestazione di conformità
 dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo a
 porte, finestre, imposte, persiane, portoni e relativi accessori
-(GU L 29 del 3.2.1999, pag. 51)
+(GU L 29 del 3.2.1999, pag. 51).
 
 41.
 
@@ -3922,7 +3969,7 @@ Decisione 1999/94/CE della Commissione, del 25 gennaio
 1999, relativa alla procedura per l’attestazione di conformità
 dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
 calcestruzzi prefabbricati normali, leggeri o porosi (GU L 29
-del 3.2.1999, pag. 55)
+del 3.2.1999, pag. 55).
 
 41bis. Decisione 1999/453/CE della Commissione, del 18 giugno
 1999, che modifica le decisioni 96/579/CE e 97/808/CE
@@ -3930,23 +3977,21 @@ del 3.2.1999, pag. 55)
 prodotti da costruzione a norma dell’articolo 20, paragrafo 2,
 della direttiva 89/106/CEE del Consiglio, per quanto riguarda
 rispettivamente le attrezzature fisse e i rivestimenti per
-pavimentazioni) (GU L 178 del 14.7.1999, pag. 50)
+pavimentazioni) (GU L 178 del 14.7.1999, pag. 50).
 42.
-
-Decisione 1999/454/CE della Commissione, del 22 giugno
-1999, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio riguardo ai
-prodotti intesi a impedire la propagazione del fuoco e i
-prodotti di protezione dal fuoco (GU L 178 del 14.7.1999,
-pag. 52)
-
-71
-
-0.946.526.81
 
 72
 
-Commercio con l’estero
+Decisione 1999/454/CE della Commissione, del 22 giugno
+1999, relativa alla procedura per l’attestazione di conformità
+dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
+prodotti intesi a impedire la propagazione del fuoco e prodotti
+di protezione dal fuoco (GU L 178 del 14.7.1999, pag. 52).
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+0.946.526.81
 
 43.
 
@@ -3954,16 +3999,15 @@ Decisione 1999/455/CE della Commissione, del 22 giugno
 1999, relativa alla procedura per l’attestazione di conformità
 dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
 kit per prefabbricati costituiti da strutture e travi di legno (GU
-L 178 del 14.7.1999, pag. 56)
+L 178 del 14.7.1999, pag. 56).
 
 44.
 
 Decisione 1999/469/CE della Commissione, del 25 giugno
 1999, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2, della direttiva 89/106/CEE del Consiglio, riguardo ai
-prodotti relativi a calcestruzzo, malta, boiacca (GU L 184 del
-17.7.1999, pag. 27)
+dei prodotti da costruzione a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
+prodotti relativi a calcestruzzo, malta, boiacca (GU L 184
+del 17.7.1999, pag. 27).
 
 45.
 
@@ -3971,15 +4015,15 @@ Decisione 1999/470/CE della Commissione, del 29 giugno
 1999, relativa alla procedura per l’attestazione di conformità
 dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo
 agli adesivi per la costruzione (GU L 184 del 17.7.1999,
-pag. 32)
+pag. 32).
 
 46.
 
 Decisione 1999/471/CE della Commissione, del 29 giugno
 1999, relativa alla procedura per l’attestazione di conformità
 dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo
-agli apparecchi di riscaldamento per ambienti (GU L 184 del
-17.7.1999, pag. 37)
+agli apparecchi di riscaldamento per ambienti (GU L 184
+del 17.7.1999, pag. 37).
 
 47.
 
@@ -3988,29 +4032,29 @@ Decisione 1999/472/CE della Commissione, del 1° luglio
 dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo a
 tubazioni, serbatoi e relativi accessori non in contatto con
 acqua destinata al consumo umano (GU L 184 del 17.7.1999,
-pag. 42)
+pag. 42).
 
 48.
 
-Decisione 2000/147/CE della Commissione, dell’8 febbraio
+Decision 2000/147/CE della Commissione, dell’8 febbraio
 2000, che attua la direttiva 89/106/CEE del Consiglio per
 quanto riguarda la classificazione della reazione all’azione
 dell’incendio dei prodotti da costruzione (GU L 50 del
-23.2.2000, pag. 14)
+23.2.2000, pag. 14).
 
 49.
 
 Decisione 2000/245/CE della Commissione, del 2 febbraio
 2000, relativa alla procedura per l’attestazione di conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-4, della direttiva 89/106/CEE del Consiglio, riguardo
-ai prodotti di vetro piatto, vetro profilato e vetro in blocchi
-(GU L 77 del 28.3.2000, pag. 13)
+dei prodotti da costruzione a norma dell’articolo 20, paragrafo 4, della direttiva 89/106/CEE del Consiglio, riguardo ai
+prodotti di vetro piatto, vetro profilato e vetro in blocchi (GU
+L 77 del 28.3.2000, pag. 13).
 
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
+73
 
 0.946.526.81
+
+Commercio con l’estero
 
 50.
 
@@ -4018,14 +4062,14 @@ Decisione 2000/273/CE della Commissione, del 27 marzo
 2000, relativa alla procedura di attestazione di conformità dei
 prodotti da costruzione, a norma dell’articolo 20, paragrafo 2,
 della direttiva 89/106/CEE del Consiglio, per quanto riguarda
-sette prodotti per il benestare tecnico europeo senza orientamenti (GU L 86 del 7.4.2000, pag. 15)
+sette prodotti per il benestare tecnico europeo senza orientamenti (GU L 86 del 7.4.2000, pag. 15).
 
 51.
 
 Decisione 2000/367/CE della Commissione, del 3 maggio
 2000, che attua la direttiva 89/106/CEE del Consiglio per
 quanto riguarda la classificazione della resistenza all’azione
-del fuoco dei prodotti da costruzione, delle opere di costruzione e dei loro elementi (GU L 133 del 6.6.2000, pag. 26)
+del fuoco dei prodotti da costruzione, delle opere di costruzione e dei loro elementi (GU L 133 del 6.6.2000, pag. 26).
 
 52.
 
@@ -4034,28 +4078,30 @@ Decisione 2000/447/CE della Commissione, del 13 giugno
 dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo ai
 pannelli portanti prefabbricati a base di legno a rivestimento
 rinforzato e ai pannelli leggeri autoportanti a struttura mista
-(GU L 180 del 19.7.2000, pag. 40)
+(GU L 180 del 19.7.2000, pag. 40).
 
 53.
 
 Decisione 2000/553/CE della Commissione, del 6 settembre
 2000, che attua la direttiva 89/106/CEE del Consiglio,
-riguardo alla resistenza esterna all’azione del fuoco dei
-rivestimenti per tetti (GU L 235 del 19.9.2000, pag. 19)
+riguardo alla resistenza esterna all’azione del fuoco dei rivestimenti per tetti (GU L 235 del 19.9.2000, pag. 19).
 
 53bis. Decisione 2000/605/CE della Commissione, del 26 settembre
 2000, che modifica la decisione 96/603/CE recante l’elenco di
 prodotti delle classi A «nessun contributo all’incendio» di cui
 alla decisione 94/611/CE che attua l’articolo 20 della direttiva
 89/106/CEE del Consiglio sui prodotti da costruzione (GU L
-258 del 12.10.2000, pag. 36)
+258 del 12.10.2000, pag. 36).
+
+74
+
 54.
 
 Decisione 2000/606/CE della Commissione, del 26 settembre
 2000, relativa alla procedura di attestazione della conformità
 dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, per quanto
 riguarda sei prodotti per il benestare tecnico europeo senza
-orientamenti (GU L 258 del 12.10.2000, pag. 38)
+orientamenti (GU L 258 del 12.10.2000, pag. 38).
 
 55.
 
@@ -4063,20 +4109,19 @@ Decisione 2001/19/CE della Commissione, del 20 dicembre
 2000, relativa alla procedura di attestazione della conformità
 dei prodotti da costruzione, a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio, riguardo a
 giunti di dilatazione per ponti stradali (GU L 5 del 10.1.2001,
-pag. 6)
+pag. 6).
 
-73
-
-0.946.526.81
-
-Commercio con l’estero
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 56.
+
+0.946.526.81
 
 Decisione 2001/308/CE della Commissione, del 31 gennaio
 2001, relativa alla procedura per l’attestazione della conformità dei prodotti da costruzione denominati «vetures» a
 norma dell’articolo 20, paragrafo 2, della direttiva
-89/106/CEE del Consiglio (GU L 107 del 18.4.2001, pag. 25)
+89/106/CEE del Consiglio (GU L 107 del 18.4.2001, pag. 25).
 
 56bis. Decisione 2001/596/CE della Commissione, dell’8 gennaio
 2001, che modifica le decisioni 95/467/CE, 96/578/CE,
@@ -4087,17 +4132,14 @@ norma dell’articolo 20, paragrafo 2, della direttiva
 1999/470/CE, 1999/471/CE, 1999/472/CE, 2000/245/CE,
 2000/273/CE e 2000/447/CE relative alla procedura di
 attestazione di conformità di determinati prodotti da costruzione a norma dell’articolo 20 della direttiva 89/106/CEE del
-Consiglio (GU L 209 del 2.8.2001, pag. 33)
-
-74
-
+Consiglio (GU L 209 del 2.8.2001, pag. 33).
 57.
 
 Decisione 2001/671/CE della Commissione, del 21 agosto
 2001, che attua la direttiva 89/106/CEE del Consiglio per
-quanto riguarda la classificazione della resistenza agli incendi
-esterni dei tetti e delle coperture di tetti (GU L 235 del
-4.9.2001, pag. 20)
+quanto riguarda la classificazione della resistenza agli
+incendi esterni dei tetti e delle coperture di tetti (GU L 235 del
+4.9.2001, pag. 20).
 
 58.
 
@@ -4106,7 +4148,7 @@ Decisione 2002/359/CE della Commissione, del 13 maggio
 dei prodotti da costruzione a contatto con le acque destinate al
 consumo umano, a norma dell’articolo 20, paragrafo 2, della
 direttiva 89/106/CEE del Consiglio (GU L 127 del 14.5.2002,
-pag. 16)
+pag. 16).
 
 59.
 
@@ -4117,85 +4159,14 @@ di conformità dei prodotti da costruzione a norma
 dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del
 Consiglio riguardo, rispettivamente, ai prodotti a base di
 gesso, ai sistemi fissi antincendio, ai prodotti igienico-sanitari
-e agli aggregati (GU L 192 del 20.7.2002, pag. 57)
+e agli aggregati (GU L 192 del 20.7.2002, pag. 57).
 
 60.
 
 Decisione 2003/43/CE della Commissione, del 17 gennaio
 2003, che determina le classi di reazione all’azione
-dell’incendio per taluni prodotti da costruzione (GU L 13 del
-18.1.2003, pag. 35)
-
-61.
-
-Decisione 2003/312/CE della Commissione, del 9 aprile
-2003, sulla pubblicazione dei riferimenti delle norme relative
-ai prodotti per l’isolamento termico, ai geotessili, agli impianti fissi di estinzione degli incendi e ai blocchi di gesso
-conformemente alla direttiva 89/106/CEE del Consiglio
-(GU L 114 dell’8.5.2003, pag. 50)
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
-
-0.946.526.81
-
-62.
-
-Decisione 2003/424/CE della Commissione, del 6 giugno
-2003, che modifica la decisione 96/603/CE recante l’elenco di
-prodotti delle classi A «nessun contributo all’incendio» di cui
-alla decisione 94/611/CE che attua l’articolo 20 della direttiva
-89/106/CEE del Consiglio sui prodotti da costruzione (GU L
-144 del 12.6.2003, pag. 9)
-
-63.
-
-Decisione 2003/593/CE della Commissione, del 7 agosto
-2003, che modifica la decisione 2003/43/CE che determina le
-classi di reazione all’azione dell’incendio per taluni prodotti
-da costruzione (GU L 201 dell’8.8.2003, pag. 25)
-
-64.
-
-Decisione 2003/629/CE della Commissione, del 27 agosto
-2003, che modifica la decisione 2000/367/CE sulla classificazione della resistenza all’azione del fuoco dei prodotti da
-costruzione per quanto riguarda l’inclusione dei prodotti di
-controllo del fumo e del calore (GU L 218 del 30.8.2003, pag.
-51)
-
-65.
-
-Decisione 2003/632/CE della Commissione, del 26 agosto
-2003, che modifica la decisione 2000/147/CE che attua la
-direttiva 89/106/CEE del Consiglio per quanto riguarda la
-classificazione della reazione all’azione dell’incendio dei
-prodotti da costruzione (GU L 220 del 3.9.2003, pag. 5)
-
-66.
-
-Decisione 2003/639/CE della Commissione, del 4 settembre
-2003, relativa alla procedura di attestazione di conformità dei
-prodotti da costruzione, a norma dell’articolo 20, paragrafo 2,
-della direttiva 89/106/CEE del Consiglio per quanto riguarda
-perni per giunti strutturali (GU L 226 del 10.9.2003, pag. 18)
-
-67.
-
-Decisione 2003/640/CE della Commissione, del 4 settembre
-2003, relativa alla procedura di attestazione di conformità dei
-prodotti da costruzione, a norma dell’articolo 20, paragrafo 2,
-della direttiva 89/106/CEE del Consiglio per quanto riguarda
-kit di rivestimento delle pareti esterne (GU L 226 del
-10.9.2003, pag. 21)
-
-68.
-
-Decisione 2003/655/CE della Commissione, del 12 settembre
-2003, relativa alla procedura di attestazione di conformità dei
-prodotti da costruzione, a norma dell’articolo 20, paragrafo 2,
-della direttiva 89/106/CEE del Consiglio, per quanto riguarda
-kit di rivestimento impermeabile per pavimenti e pareti di
-ambienti umidi (GU L 231 del 17.9.2003, pag. 12)
+dell’incendio per taluni prodotti da costruzione (GU L 13
+del 18.1.2003, pag. 35).
 
 75
 
@@ -4205,13 +4176,84 @@ ambienti umidi (GU L 231 del 17.9.2003, pag. 12)
 
 Commercio con l’estero
 
+61.
+
+Decisione 2003/312/CE della Commissione, del 9 aprile
+2003, sulla pubblicazione dei riferimenti delle norme relative
+ai prodotti per l’isolamento termico, ai geotessili, agli impianti fissi di estinzione degli incendi e ai blocchi di gesso
+conformemente alla direttiva 89/106/CEE del Consiglio
+(GU L 114 dell’8.5.2003, pag. 50).
+
+62.
+
+Decisione 2003/424/CE della Commissione, del 6 giugno
+2003, che modifica la decisione 96/603/CE recante l’elenco di
+prodotti delle classi A «nessun contributo all’incendio» di cui
+alla decisione 94/611/CE che attua l’articolo 20 della direttiva
+89/106/CEE del Consiglio sui prodotti da costruzione (GU L
+144 del 12.6.2003, pag. 9).
+
+63.
+
+Decisione 2003/593/CE della Commissione, del 7 agosto
+2003, che modifica la decisione 2003/43/CE che determina le
+classi di reazione all’azione dell’incendio per taluni prodotti
+da costruzione (GU L 201 dell’8.8.2003, pag. 25).
+
+64.
+
+Decisione 2003/629/CE della Commissione, del 27 agosto
+2003, che modifica la decisione 2000/367/CE sulla classificazione della resistenza all’azione del fuoco dei prodotti da
+costruzione per quanto riguarda l’inclusione dei prodotti di
+controllo del fumo e del calore (GU L 218 del 30.8.2003,
+pag. 51).
+
+65.
+
+Decisione 2003/632/CE della Commissione, del 26 agosto
+2003, che modifica la decisione 2000/147/CE che attua la
+direttiva 89/106/CEE del Consiglio per quanto riguarda la
+classificazione della reazione all’azione dell’incendio dei
+prodotti da costruzione (GU L 220 del 3.9.2003, pag. 5).
+
+66.
+
+Decisione 2003/639/CE della Commissione, del 4 settembre
+2003, relativa alla procedura di attestazione di conformità dei
+prodotti da costruzione, a norma dell’articolo 20, paragrafo 2,
+della direttiva 89/106/CEE del Consiglio per quanto riguarda
+perni per giunti strutturali (GU L 226 del 10.9.2003, pag. 18).
+
+67.
+
+Decisione 2003/640/CE della Commissione, del 4 settembre
+2003, relativa alla procedura di attestazione di conformità dei
+prodotti da costruzione, a norma dell’articolo 20, paragrafo 2,
+della direttiva 89/106/CEE del Consiglio per quanto riguarda
+kit di rivestimento delle pareti esterne (GU L 226 del
+10.9.2003, pag. 21).
+
+68.
+
+Decisione 2003/655/CE della Commissione, del 12 settembre
+2003, relativa alla procedura di attestazione di conformità dei
+prodotti da costruzione, a norma dell’articolo 20, paragrafo 2,
+della direttiva 89/106/CEE del Consiglio, per quanto riguarda
+kit di rivestimento impermeabile per pavimenti e pareti di
+ambienti umidi (GU L 231 del 17.9.2003, pag. 12).
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+0.946.526.81
+
 69.
 
 Decisione 2003/656/CE della Commissione, del 12 settembre
 2003, relativa alla procedura di attestazione di conformità dei
 prodotti da costruzione, a norma dell’articolo 20, paragrafo 2,
 della direttiva 89/106/CEE del Consiglio per quanto riguarda
-sette prodotti per il benestare tecnico europeo senza orientamenti (GU L 231 del 17.9.2003, pag. 15)
+sette prodotti per il benestare tecnico europeo senza orientamenti (GU L 231 del 17.9.2003, pag. 15).
 
 70.
 
@@ -4220,7 +4262,7 @@ Decisione 2003/722/CE della Commissione, del 6 ottobre
 prodotti da costruzione, a norma dell’articolo 20, paragrafo 2,
 della direttiva 89/106/CEE del Consiglio per quanto riguarda
 kit d’impermeabilizzazione dell’impalcato da applicare allo
-stato liquido (GU L 260 dell’11.10.2003, pag. 32)
+stato liquido (GU L 260 dell’11.10.2003, pag. 32).
 
 71.
 
@@ -4229,8 +4271,8 @@ Decisione 2003/728/CE della Commissione, del 3 ottobre
 prodotti da costruzione di cui all’articolo 20, paragrafo 2,
 della direttiva 89/106/CEE del Consiglio per quanto riguarda
 strutture metalliche prefabbricate, strutture di cemento
-prefabbricate, edifici prefabbricati, celle frigorifere prefabbricate e strutture di protezione dalla caduta di massi
-(GU L 262 del 14.10.2003, pag. 34)
+prefabbricate, edifici prefabbricati, celle frigorifere prefabbricate e strutture di protezione dalla caduta di massi (GU
+L 262 del 14.10.2003, pag. 34).
 
 72.
 
@@ -4239,15 +4281,15 @@ Decisione 2004/663/CE della Commissione, del 20 settembre
 procedura per l’attestazione di conformità dei prodotti da
 costruzione a norma dell’articolo 20, paragrafo 2, della
 direttiva 89/106/CEE del Consiglio, riguardo ai prodotti per il
-trattamento delle acque ref lue (GU L 302 del 29.9.2004, pag.
-6)
+trattamento delle acque reflue (GU L 302 del 29.9.2004,
+pag. 6).
 
 73.
 
 Decisione 2005/403/CE della Commissione, del 25 maggio
 2005, che determina le classi di resistenza agli incendi esterni
 dei tetti e delle coperture di tetti per taluni prodotti da costruzione a norma della direttiva 89/106/CEE del Consiglio
-(GU L 135 del 28.5.2005, pag. 37)
+(GU L 135 del 28.5.2005, pag. 37).
 
 74.
 
@@ -4256,75 +4298,13 @@ Decisione 2005/484/CE della Commissione, del 4 luglio
 dei prodotti da costruzione a norma dell’articolo 20, paragrafo
 2, della direttiva 89/106/CEE del Consiglio per quanto
 riguarda i sistemi di edifici frigoriferi e i sistemi di involucro
-per edifici frigoriferi (GU L 173 del 6.7.2005, pag. 15)
+per edifici frigoriferi (GU L 173 del 6.7.2005, pag. 15).
 
 75.
 
 Decisione 2005/610/CE della Commissione, del 9 agosto
 2005, che determina le classi di reazione al fuoco di alcuni
-prodotti da costruzione (GU L 208 dell’11.8.2005, pag. 21)
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
-
-0.946.526.81
-
-76.
-
-Decisione 2005/823/CE della Commissione, del 22 novembre
-2005, che modifica la decisione 2001/671/CE che attua la
-direttiva 89/106/CEE del Consiglio per quanto riguarda la
-classificazione della resistenza agli incendi esterni dei tetti e
-delle coperture di tetti (GU L 307 del 25.11.2005, pag. 53)
-
-77.
-
-Decisione 2006/190/CE della Commissione del 1° marzo
-2006, che modifica la decisione 97/808/CE relativa alla
-procedura per l’attestazione di conformità dei prodotti da
-costruzione a norma dell’articolo 20, paragrafo 2, della
-direttiva 89/106/CEE del Consiglio, per quanto riguarda i
-rivestimenti per pavimentazioni (GU L 66 dell’8.3.2006, pag.
-47)
-
-78.
-
-Decisione 2006/213/CE della Commissione, del 6 marzo
-2006, che determina le classi di reazione al fuoco di alcuni
-prodotti da costruzione per quanto concerne le pavimentazioni in legno e i rivestimenti e i pannelli in legno massiccio
-(GU L 79 del 16.3.2006, pag. 27)
-
-79.
-
-Decisione 2006/600/CE della Commissione, del 4 settembre
-2006, che definisce la classificazione della resistenza
-all’azione esterna del fuoco di determinati prodotti da costruzione relativamente ai pannelli sandwich a doppio rivestimento metallico destinati alle coperture dei tetti (GU L 244
-del 7.9.2006, pag. 24)
-
-80.
-
-Decisione 2006/673/CE della Commissione, del 5 ottobre
-2006, che modifica la decisione 2003/43/CE, che determina le
-classi di reazione all’azione dell’incendio per taluni prodotti
-da costruzione, per quanto riguarda i pannelli di cartongesso
-(GU L 276 del 7.10.2006, pag. 77)
-
-81.
-
-Decisione 2006/751/CE della Commissione, del 27 ottobre
-2006, che modifica la decisione 2000/147/CE che attua la
-direttiva 89/106/CEE del Consiglio per quanto riguarda la
-classificazione della reazione all’azione dell’incendio dei
-prodotti da costruzione (GU L 305 del 4.11.2006, pag. 8)
-
-82.
-
-Decisione 2006/893/CE della Commissione, del 5 dicembre
-2006, relativa alla cancellazione del riferimento alla norma
-EN 10080:2005 «Acciaio per cemento armato – Acciaio
-saldabile – Generalità» conformemente alla direttiva
-89/106/CEE del Consiglio (GU L 343 dell’8.12.2006,
-pag. 102)
+prodotti da costruzione (GU L 208 dell’11.8.2005, pag. 21).
 
 77
 
@@ -4334,19 +4314,82 @@ pag. 102)
 
 Commercio con l’estero
 
+76.
+
+Decisione 2005/823/CE della Commissione, del 22 novembre
+2005, che modifica la decisione 2001/671/CE che attua la
+direttiva 89/106/CEE del Consiglio per quanto riguarda la
+classificazione della resistenza agli incendi esterni dei tetti e
+delle coperture di tetti (GU L 307 del 25.11.2005, pag. 53).
+
+77.
+
+Decisione 2006/190/CE della Commissione del 1° marzo
+2006, che modifica la decisione 97/808/CE relativa alla
+procedura per l’attestazione di conformità dei prodotti da
+costruzione a norma dell’articolo 20, paragrafo 2, della
+direttiva 89/106/CEE del Consiglio, per quanto riguarda i
+rivestimenti per pavimentazioni (GU L 66 dell’8.3.2006,
+pag. 47).
+
+78.
+
+Decisione 2006/213/CE della Commissione, del 6 marzo
+2006, che determina le classi di reazione al fuoco di alcuni
+prodotti da costruzione per quanto concerne le pavimentazioni in legno e i rivestimenti e i pannelli in legno massiccio
+(GU L 79 del 16.3.2006, pag. 27).
+
+79.
+
+Decisione 2006/600/CE della Commissione, del 4 settembre 2006, che definisce la classificazione della resistenza
+all’azione esterna del fuoco di determinati prodotti da
+costruzione relativamente ai pannelli sandwich a doppio
+rivestimento metallico destinati alle coperture dei tetti (GU
+L 244 del 7.9.2006, pag. 24).
+
+80.
+
+Decisione 2006/673/CE della Commissione, del 5 ottobre
+2006, che modifica la decisione 2004/43/CE, che determina le
+classi di reazione all’azione dell’incendio per taluni prodotti
+da costruzione, per quanto riguarda i pannelli di cartongesso
+(GU L 276 del 7.10.2006, pag. 77).
+
+81.
+
+Decisione 2006/751/CE della Commissione, del 27 ottobre
+2006, che modifica la decisione 2000/147/CE che attua la
+direttiva 89/106/CEE del Consiglio per quanto riguarda la
+classificazione della reazione all’azione dell’incendio dei
+prodotti da costruzione (GU L 305 del 4.11.2006, pag. 8).
+
+82.
+
+Decisione 2006/893/CE della Commissione, del 5 dicembre
+2006, relativa alla cancellazione del riferimento alla norma
+EN 10080:2005 «Acciaio per cemento armato – Acciaio
+saldabile – Generalità» conformemente alla direttiva
+89/106/CEE del Consiglio (GU L 343 dell’8.12.2006,
+pag. 102).
+
 83.
 
 Decisione 2007/348/CE della Commissione, del 15 maggio
 2007, che modifica la decisione 2003/43/CE che determina le
 classi di reazione all’azione dell’incendio per taluni prodotti
-da costruzione riguardo ai pannelli a base di legno
-(GU L 131 del 23.5.2007, pag. 21)
+da costruzione riguardo ai pannelli a base di legno (GU L 131
+del 23.5.2007, pag. 21).
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+0.946.526.81
 
 84.
 
 Decisione 2010/81/UE della Commissione, del 9 febbraio
 2010, che determina le classi di reazione al fuoco di alcuni
-prodotti da costruzione relativamente agli adesivi per piastrelle ceramiche (GU L 38 dell’11.2.2010, pag. 9)
+prodotti da costruzione relativamente agli adesivi per piastrelle ceramiche (GU L 38 dell’11.2.2010, pag. 9).
 
 85.
 
@@ -4354,15 +4397,15 @@ Decisione 2010/82/UE della Commissione, del 9 febbraio
 2010, che determina le classi di reazione all’azione
 dell’incendio per taluni prodotti da costruzione riguardo ai
 rivestimenti murali decorativi sotto forma di rotoli e pannelli
-(GU L 38 dell’11.2.2010, pag. 11)
+(GU L 38 dell’11.2.2010, pag. 11).
 
 86.
 
 Decisione 2010/83/UE della Commissione, del 9 febbraio
 2010, che determina le classi di reazione all’azione
 dell’incendio di alcuni prodotti da costruzione per quanto
-riguarda i sigillati che essicano all’aria (GU L 38
-dell’11.2.2010, pag. 13)
+riguarda i sigillati che essiccano all’aria (GU L 38
+dell’11.2.2010, pag. 13).
 
 87.
 
@@ -4371,43 +4414,46 @@ Decisione 2010/85/UE della Commissione, del 9 febbraio
 dell’incendio per taluni prodotti da costruzione riguardo ai
 massetti a base di cemento, ai massetti a base di solfato di
 calcio e ai massetti a base di resina sintetica (GU L 38
-dell’11.2.2010, pag. 17)
+dell’11.2.2010, pag. 17).
 
 88.
 
-Decisione 2010/679/UE della Commissione, dell’8 novembre
-2010, che modifica la decisione 95/467/CE recante applicazione dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE
-del Consiglio sui prodotti da costruzione
-(GU L 292 del 10.11.2010, pag. 55)
+Decisione 2010/679/UE della Commissione, dell’8 novembre 2010, che modifica la decisione 95/467/CE recante
+applicazione dell’articolo 20, paragrafo 2, della direttiva
+89/106/CEE del Consiglio sui prodotti da costruzione
+(GU L 292 del 10.11.2010, pag. 55).
 
 89.
 
 Decisione 2010/683/UE della Commissione, del 9 novembre
-2010, che modifica la decisione 97/555/CE relativa alla
+2006, che modifica la decisione 97/555/CE relativa alla
 procedura per l’attestazione di conformità dei prodotti da
 costruzione a norma dell’articolo 20, paragrafo 2, della
-direttiva 89/106/CEE del Consiglio per quanto riguarda
-cementi, calci da costruzione e altri leganti idraulici
-(GU L 293 dell’11.11.2010, pag. 60)
+direttiva 89/106/CEE del Consiglio, per quanto riguarda
+cementi, calci da costruzione e altri leganti idraulici (GU
+L 293 dell’11.11.2010, pag. 60).
 
 90.
 
 Decisione 2010/737/UE della Commissione, del 2 dicembre
 2010, che determina le classi di reazione al fuoco di determinati prodotti da costruzione relativamente alle lamiere di
 acciaio rivestite in poliestere o plastisol (GU L 317 del
-3.12.2010, pag. 39)
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
-
-0.946.526.81
+3.12.2010, pag. 39).
 
 91.
 
 Decisione 2010/738/UE della Commissione, del 2 dicembre
 2010, che determina le classi di reazione al fuoco di determinati prodotti da costruzione relativamente all’intonaco a
 base di gesso rinforzato con fibre (GU L 317 del 3.12.2010,
-pag. 42)
+pag. 42).
+
+79
+
+0.946.526.81
+
+80
+
+Commercio con l’estero
 
 92.
 
@@ -4416,19 +4462,18 @@ Decisione 2011/14/UE della Commissione, del 13 gennaio
 procedura per l’attestazione di conformità dei prodotti da
 costruzione a norma dell’articolo 20, paragrafo 2, della
 direttiva 89/106/CEE del Consiglio, riguardo ai sistemi/kit
-complessi per l’isolamento termico esterno, supporti di
-intonaco (denominati «a cappotto») (ETICS) (GU L 10 del
-14.1.2011, pag. 5)
+complessi per l’isolamento termico esterno, supporti
+di intonaco (denominati «a cappotto») (ETICS) (GU L 10
+del 14.1.2011, pag. 5).
 
 93.
 
 Decisione 2011/19/UE della Commissione, del 14 gennaio
 2011, relativa alla procedura di attestazione della conformità
-dei prodotti da costruzione a norma dell’articolo 20, paragrafo
-2, della direttiva 89/106/CEE del Consiglio per quanto
+dei prodotti da costruzione a norma dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del Consiglio per quanto
 riguarda i sigillanti per impiego non strutturale nei giunti di
-edifici e di piani di camminamento pedonali (GU L 11 del
-15.1.2011, pag. 49)
+edifici e di piani di camminamento pedonali (GU L 11
+del 15.1.2011, pag. 49).
 
 94.
 
@@ -4436,7 +4481,7 @@ Decisione 2011/232/UE della Commissione, dell’11 aprile
 2011, che modifica la decisione 2000/367/CE che stabilisce
 un sistema di classificazione della resistenza all’azione del
 fuoco dei prodotti da costruzione, delle opere di costruzione e
-dei loro elementi (GU L 97 del 12.4.2011, pag. 49)
+dei loro elementi (GU L 97 del 12.4.2011, pag. 49).
 
 95.
 
@@ -4446,7 +4491,7 @@ procedura per l’attestazione di conformità dei prodotti da
 costruzione a norma dell’articolo 20, paragrafo 2, della
 direttiva 89/106/CEE del Consiglio per quanto riguarda porte,
 finestre, imposte, persiane, portoni e relativi accessori (GU L
-103 del 19.4.2011, pag. 114)
+103 del 19.4.2011, pag. 114).
 
 96.
 
@@ -4454,7 +4499,7 @@ Decisione 2011/284/UE della Commissione, del 12 maggio
 2011, relativa alla procedura di attestazione della conformità
 dei prodotti da costruzione a norma dell’articolo 20, paragrafo
 2, della direttiva 89/106/CEE del Consiglio per quanto
-riguarda i cavi di alimentazione, di comando e di comunicazione (GU L 131 del 18.5.2011, pag. 22)
+riguarda i cavi di alimentazione, di comando e di comunicazione (GU L 131 del 18.5.2011, pag. 22).
 
 97.
 
@@ -4463,105 +4508,53 @@ del 26 marzo 2012, che modifica la decisione 98/213/CE
 relativa alla procedura per l’attestazione di conformità dei
 prodotti da costruzione a norma dell’articolo 20, paragrafo 2,
 della direttiva 89/106/CEE del Consiglio, per quanto riguarda
-i kit di tramezzi interni (GU L 109 del 21.4.2012, pag. 20)
-79
+i kit di tramezzi interni (GU L 109 del 21.4.2012, pag. 20).
 
-0.946.526.81
-
-Commercio con l’estero
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 98.
+
+Svizzera
+
+0.946.526.81
 
 Decisione di esecuzione 2012/202/UE della Commissione,
 del 29 marzo 2012, che modifica la decisione 1999/94/CE
 relativa alla procedura per l’attestazione di conformità dei
 prodotti da costruzione a norma dell’articolo 20, paragrafo 2,
 della direttiva 89/106/CEE del Consiglio, per quanto riguarda
-i calcestruzzi prefabbricati normali, leggeri o porosi
-(GU L 109 del 21.4.2012, pag. 22)
+i calcestruzzi prefabbricati normali, leggeri o porosi (GU L
+109 del 21.4.2012, pag. 22).
 
-99.
-
-Regolamento di esecuzione (UE) n. 1062/2013 della Commissione, del 30 ottobre 2013, relativo al formato della
-valutazione tecnica europea per i prodotti da costruzione (GU
-L 289 del 31.10.2013, pag. 42)
-
-Svizzera
+100. Legge federale del 21 marzo 2014 sui prodotti da costruzione
+(RU 2014 2867).
+101. Ordinanza del 27 agosto 2014 sui prodotti da costruzione (RU
+2014 2887).
+102. Ordinanza del 10 settembre 2014 dell’UFCL (Ufficio federale
+delle costruzioni e della logistica) sulla designazione di atti
+normativi d’esecuzione e atti normativi delegati europei
+relativi a prodotti da costruzione, modificata da ultimo il
+2 febbraio 2015 (RU 2015 515).
+103. Ordinanza del 17 giugno 1996 sul sistema svizzero di accreditamento e la designazione di laboratori di prova e di organismi di valutazione della conformità, di registrazione e
+d’omologazione (RU 1996 1904), modificata da ultimo il
+1° luglio 2014 (RU 2014 1411).
+104. Concordato intercantonale concernente l’eliminazione
+degli ostacoli tecnici al commercio del 23 ottobre 1998
+(RU 2003 270).
 
 Sezione II
 Organismi di valutazione della conformità
-1. Il comitato istituito a norma dell’articolo 10 del presente accordo stabilisce e tiene
-aggiornato un elenco degli organismi di valutazione della conformità, secondo la
-procedura descritta all’articolo 11 dell’accordo.
-2. Gli organismi di valutazione della conformità possono essere differenziati in tre
-diversi organismi partecipanti alla valutazione e alla verifica della costanza della
-prestazione: l’organismo di certificazione del prodotto, l’organismo di certificazione
-del controllo della produzione in fabbrica e il laboratorio di prova. Ai fini del presente
-accordo si applicano le definizioni dell’allegato V, sezione 2, del regolamento (UE) n.
-305/2011.
-
-Sezione III
-Autorità designatrici
-Il comitato istituito a norma dell’articolo 10 del presente accordo stabilisce e tiene
-aggiornato un elenco delle autorità di designazione e delle autorità competenti notificate dalle parti.
-
-Sezione IV
-Principi particolari per la designazione degli organismi di valutazione
-della conformità
-Per la designazione degli organismi di valutazione della conformità, le autorità di
-designazione rispettano i principi generali contenuti nell’allegato 2 del presente
-accordo nonché i criteri di valutazione definiti nell’articolo 43 del regolamento (UE)
-n. 305/2011.
-
-80
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
-
-0.946.526.81
-
-Sezione V
-Disposizioni aggiuntive
-1. Norme armonizzate europee per i prodotti da costruzione
-Ai fini del presente accordo, la Svizzera pubblica i riferimenti alle norme armonizzate
-europee per i prodotti da costruzione dopo la loro pubblicazione nella Gazzetta
-ufficiale dell’Unione europea, in conformità all’articolo 17, paragrafo 5, del regolamento (UE) n. 305/2011.
-Per indicare l’equivalenza dei sistemi svizzeri di valutazione e verifica della costanza
-della prestazione, la Svizzera aggiunge a ciascuna norma armonizzata una tabella di
-conversione. Tale tabella garantisce la comparabilità dei sistemi svizzero ed europeo
-di valutazione e verifica della costanza della prestazione e ne descrive le rispettive
-procedure.
-
-2. Valutazioni tecniche europee
-a)
-
-La Svizzera ha il diritto di designare gli organismi svizzeri per il rilascio delle
-valutazioni tecniche europee. Essa provvede affinché gli organismi designati
-diventino membri dell’Organizzazione europea per le valutazioni tecniche
-(EOTA – European Organisation for Technical Assessment) e partecipino ai
-suoi lavori, in particolare all’elaborazione e all’adozione dei documenti per la
-valutazione europea (EAD – European Assessment Documents), in conformità all’articolo 19 del regolamento (UE) n. 305/2011.
-La Svizzera comunica al comitato istituito a norma dell’articolo 10 del presente accordo i nomi e gli indirizzi di tali organismi.
-Le decisioni dell’EOTA si applicano anche ai fini del presente accordo.
-Le valutazioni tecniche europee sono emesse dagli organismi di valutazione
-tecnica e sono riconosciute da entrambe le parti ai fini del presente accordo.
-
-b)
-
-Per «organismo di valutazione tecnica» si intende un organismo di diritto
-pubblico o privato autorizzato a emettere le valutazioni tecniche europee.
-Gli organismi di valutazione tecnica sono designati dalle parti secondo le loro
-rispettive procedure. Per la designazione degli organismi di valutazione tecnica, le autorità di designazione rispettano i principi generali contenuti
-nell’allegato 2 del presente accordo nonché i criteri di valutazione definiti
-nella tabella 2 dell’allegato IV del regolamento (UE) n. 305/2011.
-Il comitato istituito a norma dell’articolo 10 del presente accordo stabilisce e
-tiene aggiornato un elenco degli organismi di valutazione tecnica, secondo la
-procedura descritta all’articolo 11 dell’accordo. Le parti riconoscono che gli
-organismi indicati in tale elenco ai fini del presente accordo soddisfano le
-condizioni previste per emettere le valutazioni tecniche europee.
-
-3. Scambio di informazioni
-Conformemente all’articolo 9 del presente accordo, le parti scambiano le informazioni necessarie per la corretta attuazione del presente capitolo.
+1. Ai fini del presente capitolo e conformemente alla legislazione delle Parti elencata
+nella sezione I del presente capitolo, per «organismi di valutazione della conformità»
+si intendono gli organismi designati per svolgere compiti nel processo di valutazione e
+di verifica della costanza della prestazione nonché gli organismi di valutazione
+tecnica (Technical Assessment Bodies – TAB) che sono membri dell’Organizzazione
+europea per la valutazione tecnica (European Organisation for Technical Assessment
+– EOTA).
+2. Il Comitato istituito a norma dell’articolo 10 del presente Accordo stabilisce e
+tiene aggiornato un elenco degli organismi di valutazione della conformità, secondo la
+procedura descritta all’articolo 11 del presente Accordo.
 
 81
 
@@ -4569,20 +4562,331 @@ Conformemente all’articolo 9 del presente accordo, le parti scambiano le infor
 
 Commercio con l’estero
 
-4. Documentazione tecnica
-Per quanto riguarda la documentazione tecnica richiesta dalle autorità nazionali a fini
-d’ispezione, è sufficiente che i fabbricanti, i loro mandatari o le persone responsabili
-dell’immissione dei prodotti sul mercato la tengano a loro disposizione sul territorio
-di una delle parti per almeno dieci anni a decorrere dalla data d’immissione del
-prodotto sul mercato di una delle parti.
-Le parti s’impegnano a trasmettere tutta la documentazione tecnica pertinente su
-richiesta delle autorità dell’altra parte.
+Sezione III
+Autorità designatrici
+Il Comitato istituito a norma dell’articolo 10 del presente Accordo stabilisce e tiene
+aggiornato un elenco delle autorità di designazione e delle autorità competenti
+notificate dalle Parti.
 
-5. Persona responsabile dell’immissione sul mercato e dell’etichettatura
-dei prodotti
-Il fabbricante non è tenuto a designare un mandatario o una persona responsabile
-dell’immissione dei prodotti sul mercato stabiliti sul territorio dell’altra parte, né a
-indicare il nome e l’indirizzo di un mandatario, una persona responsabile o un importatore sull’etichetta, sull’imballaggio esterno o sulle istruzioni per l’uso.
+Sezione IV
+Principi particolari per la designazione degli organismi di valutazione
+della conformità
+Per la designazione degli organismi di valutazione della conformità, le autorità
+designatrici rispettano i principi generali contenuti nel presente Accordo.
+
+Sezione V
+Disposizioni aggiuntive
+1. Modifiche delle disposizioni legislative, regolamentari e
+amministrative della sezione I
+Fatto salvo l’articolo 12, paragrafo 2, del presente Accordo, l’Unione europea notifica
+alla Svizzera gli atti delegati e di esecuzione della Commissione adottati dopo il
+15.12.2014 a norma del regolamento (UE) n. 305/2011, senza indugio in seguito alla
+loro pubblicazione nella Gazzetta ufficiale dell’Unione europea.
+La Svizzera notifica senza indugio all’Unione europea le pertinenti modifiche della
+legislazione svizzera.
+
+2. Attuazione
+Le autorità competenti delle Parti e le organizzazioni incaricate di determinare, in
+conformità al regolamento (UE) n. 305/2011:
+–
+
+le caratteristiche essenziali per le quali il costruttore dichiara la prestazione
+dei prodotti,
+
+–
+
+le classi di prestazione e i livelli di soglia in relazione alle caratteristiche
+essenziali dei prodotti da costruzione,
+
+–
+
+le condizioni alle quali si ritiene che un prodotto da costruzione soddisfi un
+certo livello o una certa classe di prestazione, o
+
+–
+
+i sistemi di valutazione e verifica della costanza della prestazione applicabili a
+un dato prodotto da costruzione,
+
+rispettano reciprocamente le esigenze di regolamentazione degli Stati membri e della
+Svizzera.
+
+82
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+0.946.526.81
+
+3. Norme armonizzate europee per i prodotti da costruzione
+a)
+
+Ai fini del presente Accordo, la Svizzera pubblicherà il riferimento alle norme
+armonizzate europee per i prodotti da costruzione in seguito alla loro pubblicazione nella Gazzetta ufficiale dell’Unione europea, in conformità
+all’articolo 17, paragrafo 5, del regolamento (UE) n. 305/2011, che indicano i
+metodi e i criteri di valutazione della prestazione dei prodotti da costruzione,
+inclusi:
+– le classi di prestazione e i livelli di soglia in relazione alle caratteristiche
+essenziali dei prodotti da costruzione,
+– le condizioni alle quali si ritiene che un prodotto da costruzione soddisfi
+un certo livello o una certa classe di prestazione senza prove.
+
+b)
+
+Qualora la Svizzera ritenga che una norma armonizzata non soddisfi completamente i requisiti stabiliti nella legislazione elencata nella sezione I,
+l’autorità competente della Svizzera può chiedere alla Commissione europea
+di esaminare il caso secondo la procedura di cui all’articolo 18 del regolamento (UE) n. 305/2011.
+
+La Svizzera può sottoporre la questione all’esame del Comitato, presentando le
+proprie motivazioni. Il Comitato esamina il caso e può chiedere all’Unione europea di
+agire secondo la procedura di cui all’articolo 18 del regolamento (UE) n. 305/2011.
+
+4. Valutazioni tecniche europee
+a)
+
+La Svizzera ha il diritto di designare organismi di valutazione tecnica (TAB)
+per il rilascio di valutazioni tecniche europee (ETA – European Technical
+Assessments). Essa provvede affinché i TAB designati diventino membri
+dell’EOTA e partecipino ai suoi lavori, in particolare all’elaborazione e
+all’adozione dei documenti per la valutazione europea, in conformità all’articolo 19 del regolamento (UE) n. 305/2011.
+Le procedure e le decisioni dell’EOTA si applicano anche ai fini del presente
+Accordo.
+
+b)
+
+I documenti per la valutazione europea elaborati dall’EOTA e le valutazioni
+tecniche europee rilasciate dai TAB sono riconosciute da entrambe le Parti ai
+fini del presente Accordo.
+
+c)
+
+Se al TAB perviene una richiesta di valutazione tecnica europea per un prodotto che non rientra interamente nell’ambito di applicazione di una norma
+armonizzata secondo quanto indicato all’articolo 21, paragrafo 1, del regolamento (UE) n. 305/2011, esso informa l’EOTA e la Commissione del contenuto della richiesta e del riferimento ad un atto giuridico della Commissione
+pertinente per la valutazione e la verifica della costanza della prestazione che
+il TAB intende applicare a tale prodotto, o della mancanza di un tale atto
+giuridico.
+
+d)
+
+Se il documento per la valutazione europea non viene approvato dai TAB nei
+termini previsti, l’EOTA sottopone la questione alla Commissione. In caso di
+83
+
+0.946.526.81
+
+Commercio con l’estero
+
+disaccordo riguardante un TAB svizzero, la Commissione può consultare
+l’autorità designatrice svizzera quando risolve una questione in conformità
+all’articolo 23 del regolamento (UE) n. 305/2011.
+e)
+
+Qualora la Svizzera ritenga che un documento per la valutazione europea non
+risponda completamente alle esigenze da soddisfare in relazione ai requisiti di
+base delle opere di costruzione stabiliti nella legislazione elencata nella sezione I del presente capitolo, l’autorità competente svizzera può chiedere alla
+Commissione europea di agire secondo la procedura di cui all’articolo 25 del
+regolamento (UE) n. 305/2011.
+
+La Svizzera può sottoporre la questione al Comitato, presentando le proprie motivazioni. Il Comitato esamina il caso e può chiedere all’Unione europea di agire secondo
+la procedura di cui all’articolo 25 del regolamento (UE) n. 305/2011.
+
+5. Scambio di informazioni
+a)
+
+In conformità all’articolo 9 del presente Accordo, le Parti scambiano le
+informazioni necessarie alla corretta attuazione del presente capitolo.
+
+b)
+
+A norma dell’articolo 12, paragrafo 3, del presente Accordo, gli Stati membri
+e la Svizzera designano punti di contatto di prodotti da costruzione, che si
+scambiano informazioni pertinenti su richiesta.
+
+c)
+
+Qualora la Svizzera abbia esigenze di regolamentazione, essa può proporre
+l’adozione di disposizioni, in particolare per determinare le caratteristiche
+essenziali per le quali va dichiarata la prestazione o per stabilire le classi di
+prestazione, i livelli di soglia in relazione alle caratteristiche essenziali dei
+prodotti da costruzione o le condizioni alle quali si ritiene che un prodotto da
+costruzione soddisfi un dato livello o una data classe di prestazione senza
+prove, come stabilito all’articolo 3 e all’articolo 27 del regolamento (UE)
+n. 305/2011.
+
+6. Accesso al mercato e documentazione tecnica
+a)
+
+84
+
+Ai fini della presente capitolo si applicano le seguenti definizioni:
+– importatore: qualsiasi persona fisica o giuridica stabilita nell’Unione o in
+Svizzera che immetta sul mercato dell’Unione o sul mercato svizzero un
+prodotto da costruzione proveniente da un Paese terzo;
+– mandatario: qualsiasi persona fisica o giuridica stabilita nell’Unione
+europea o in Svizzera che abbia ricevuto da un fabbricante un mandato
+scritto che la autorizza ad agire per suo conto in relazione a determinati
+compiti;
+– distributore: qualsiasi persona fisica o giuridica nella catena di fornitura,
+diversa dal fabbricante o dall’importatore, che metta un prodotto da costruzione a disposizione sul mercato dell’Unione europea o della Svizzera.
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+0.946.526.81
+
+b)
+
+Conformemente alla legislazione elencata nella sezione I del presente capitolo, i fabbricanti e gli importatori indicano sul prodotto da costruzione
+oppure, ove ciò non sia possibile, sul suo imballaggio o in un documento di
+accompagnamento il loro nome, la loro denominazione commerciale registrata o il loro marchio registrato e l’indirizzo al quale possono essere contattati.
+
+c)
+
+È sufficiente che i fabbricanti, i loro mandatari o gli importatori tengano la
+dichiarazione di prestazione e la documentazione tecnica a disposizione delle
+autorità nazionali per il periodo richiesto dalla legislazione elencata nella sezione I, a decorrere dalla data d’immissione del prodotto sul mercato di una
+delle Parti.
+
+d)
+
+Su richiesta motivata di un’autorità nazionale competente, i fabbricanti, i loro
+mandatari o gli importatori le forniscono tutte le informazioni e la documentazione necessarie a dimostrare la conformità del prodotto da costruzione
+alla dichiarazione di prestazione e la sua rispondenza agli altri requisiti applicabili indicati nel presente capitolo, in una lingua che può essere facilmente
+compresa da tale autorità. Essi cooperano con detta autorità, su sua richiesta,
+per qualsiasi misura adottata, al fine di eliminare i rischi derivanti dai prodotti
+da costruzione che hanno immesso sul mercato.
+
+7. Scambio di esperienze
+Le autorità nazionali svizzere possono partecipare allo scambio di esperienze tra le
+autorità nazionali degli Stati membri di cui all’articolo 54 del regolamento (UE)
+n. 305/2011.
+
+8. Coordinamento degli organismi notificati designati
+Gli organismi notificati svizzeri possono partecipare ai sistemi di coordinamento e
+cooperazione di cui all’articolo 55 del regolamento (UE) n. 305/2011, direttamente o
+mediante rappresentanti designati.
+
+9. Procedura applicabile ai prodotti da costruzione che presentano un
+rischio dovuto alla non conformità che non si limita al loro territorio
+nazionale
+A norma dell’articolo 12, paragrafo 4, del presente Accordo, qualora le autorità di
+vigilanza del mercato di uno Stato membro o della Svizzera abbiano adottato provvedimenti o abbiano sufficienti ragioni per ritenere che, a causa della non conformità
+alle disposizioni della legislazione elencata nella sezione I del presente capitolo, un
+prodotto da costruzione presenti un rischio dovuto alla non conformità che ritengono
+non limitato al territorio nazionale, si informano reciprocamente e informano la
+Commissione europea senza indugio:
+
+85
+
+0.946.526.81
+
+Commercio con l’estero
+
+–
+
+dei risultati della valutazione che hanno effettuato e i provvedimenti che
+hanno imposto all’operatore economico interessato;
+
+–
+
+delle opportune misure provvisorie adottate al fine di vietare o limitare la
+messa a disposizione del prodotto da costruzione sul loro mercato nazionale,
+ritirarlo da tale mercato o richiamarlo qualora l’operatore economico interessato non adotti provvedimenti correttivi appropriati. Tali informazioni
+comprendono i particolari indicati all’articolo 56, paragrafo 5, del regolamento (UE) n. 305/2011.
+
+Gli Stati membri o la Svizzera informano senza indugio la Commissione europea e le
+altre autorità nazionali di tutti i provvedimenti adottati e di tutte le altre informazioni a
+loro disposizione sulla non conformità del prodotto da costruzione in questione.
+Gli Stati membri e la Svizzera provvedono affinché siano adottate senza indugio le
+opportune misure restrittive in relazione al prodotto da costruzione in questione, quali
+il ritiro del prodotto dal loro mercato.
+
+10. Procedura di salvaguardia in caso di obiezioni nei confronti di
+misure nazionali
+In caso di disaccordo in merito alla misura nazionale di cui al precedente punto 9, la
+Svizzera o uno Stato membro trasmettono le proprie obiezioni alla Commissione
+europea entro 15 giorni lavorativi dal ricevimento delle informazioni.
+Qualora, in esito alla procedura di cui al punto 9, vengano sollevate obiezioni da parte
+di uno Stato membro o della Svizzera riguardo a una misura adottata rispettivamente
+dalla Svizzera o da uno Stato membro o qualora la Commissione ritenga una misura
+nazionale non conforme alla pertinente legislazione elencata nella sezione I, la
+Commissione avvia senza indugio consultazioni con gli Stati membri, la Svizzera e
+l’operatore o gli operatori economici interessati e valuta la misura nazionale per
+determinare se sia giustificata o no. Se la misura nazionale è considerata:
+–
+
+giustificata, tutti gli Stati membri e la Svizzera adottano le misure necessarie
+affinché il prodotto da costruzione non conforme sia ritirato dai rispettivi
+mercati e ne informano la Commissione;
+
+–
+
+ingiustificata, lo Stato membro interessato o la Svizzera ritira la misura.
+
+In entrambi i casi una Parte può sottoporre la questione al Comitato in conformità al
+punto 12.
+
+11. Prodotti da costruzione conformi ma che comportano rischi per la
+salute e la sicurezza
+Se uno Stato membro o la Svizzera ritiene che un prodotto da costruzione, sebbene sia
+stato messo a disposizione sul mercato dell’UE e della Svizzera in conformità alla
+legislazione di cui alla sezione I del presente capitolo, presenti un rischio per quanto
+riguarda il rispetto dei requisiti di base delle opere di costruzione, la salute o la
+sicurezza delle persone o altri aspetti di tutela del pubblico interesse, essa adotta tutte
+86
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+0.946.526.81
+
+le misure appropriate e ne informa immediatamente la Commissione, gli altri Stati
+membri e la Svizzera. Tali informazioni comprendono tutti i particolari disponibili, in
+particolare i dati necessari all’identificazione del prodotto da costruzione interessato,
+l’origine e la catena di fornitura del prodotto, la natura dei rischi connessi, nonché la
+natura e la durata delle misure nazionali adottate.
+La Commissione avvia senza indugio consultazioni con gli Stati membri, la Svizzera
+e l’operatore o gli operatori economici interessati e valuta le misure nazionali adottate, al fine di determinare se la misura nazionale sia giustificata o no.
+Una Parte può sottoporre la questione al Comitato in conformità al punto 12.
+
+12. Clausola di salvaguardia in caso di disaccordo tra le Parti
+In caso di disaccordo tra le Parti riguardo alle misure di cui ai punti 10 e 11, la
+questione è sottoposta al Comitato, il quale decide un piano di azione appropriato,
+compresa la possibilità di fare effettuare una perizia.
+Se il Comitato ritiene che la misura sia:
+a)
+
+giustificata, le Parti adottano le misure necessarie affinché il prodotto sia
+ritirato dai rispettivi mercati;
+
+b)
+
+ingiustificata, l’autorità nazionale dello Stato membro o della Svizzera ritira
+la misura.
+
+Dichiarazione della Commissione europea
+Al fine di garantire l’effettiva applicazione ed attuazione del capitolo sui prodotti da
+costruzione dell’allegato 1 dell’Accordo e a condizione che la Svizzera abbia adottato
+l’acquis dell’UE pertinente o le misure equivalenti di cui al capitolo sui prodotti da
+costruzione, la Commissione consulterà, in conformità alla dichiarazione del Consiglio relativa alla partecipazione della Svizzera ai comitati 31 e all’articolo 100
+dell’Accordo sullo Spazio economico europeo, gli esperti della Svizzera nelle fasi
+preparatorie dei progetti delle misure da sottoporre successivamente al comitato
+istituito dall’articolo 64 del regolamento (UE) n. 305/2011 per assistere la Commissione nell’esercizio dei suoi poteri esecutivi.
+La Commissione rileva inoltre che il presidente del comitato istituito dall’articolo 64
+del regolamento (UE) n. 305/2011 può decidere, su richiesta di un membro o di
+propria iniziativa, di invitare esperti della Svizzera a discutere su particolari questioni,
+in particolare su questioni di rilevanza diretta per la Svizzera.
+
+31
+
+Dichiarazione relativa alla partecipazione della Svizzera ai comitati (GU L 114 del
+30.4.2002, pag. 429).
+
+87
+
+0.946.526.81
+
+Commercio con l’estero
 
 Capitolo 17 Ascensori
 Sezione I
@@ -4617,12 +4921,6 @@ Organismi di valutazione della conformità
 Il comitato istituito a norma dell’articolo 10 dell’Accordo elabora e tiene aggiornato
 un elenco degli organismi di valutazione della conformità secondo la procedura
 descritta nell’articolo 11 dell’Accordo.
-82
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
-
-0.946.526.81
 
 Sezione III
 Autorità designatrici
@@ -4636,6 +4934,13 @@ Per la designazione degli organismi di valutazione della conformità le autorit�
 designatrici rispettano i principi generali contenuti nell’allegato 2 del presente
 Accordo, nonché i criteri di valutazione definiti nell’allegato VII della direttiva
 95/16/CE.
+
+88
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+0.946.526.81
 
 Sezione V
 Disposizioni aggiuntive
@@ -4661,12 +4966,6 @@ Nei casi di cui all’articolo 8, paragrafo 2, punti i), ii) e iii), della diret
 persona responsabile per la progettazione dell’ascensore deve fornire alla persona
 responsabile della costruzione, dell’installazione e delle prove da eseguire sull’ascensore tutta la documentazione e le indicazioni necessarie affinché queste
 operazioni si possano svolgere in piena sicurezza.
-83
-
-0.946.526.81
-
-Commercio con l’estero
-
 2. Documentazione tecnica
 Per quanto riguarda la documentazione tecnica necessaria alle autorità nazionali ai
 fini delle ispezioni, è sufficiente che i fabbricanti di un componente di sicurezza, i loro
@@ -4677,6 +4976,13 @@ periodo di almeno dieci anni a decorrere dall’ultima data di fabbricazione del
 Quanto all’installatore dell’ascensore, è sufficiente che conservi, insieme alla documentazione tecnica, copia della dichiarazione di conformità e delle relative aggiunte
 nonché, se del caso, l’attestato di esame finale per un periodo di dieci anni a decorrere
 dalla commercializzazione dell’ascensore.
+
+89
+
+0.946.526.81
+
+Commercio con l’estero
+
 Qualora l’installatore dell’ascensore non sia stabilito nell’Unione o in Svizzera,
 l’obbligo summenzionato incombe all’organismo notificato.
 Le Parti s’impegnano a trasmettere tutta la documentazione pertinente su domanda
@@ -4687,264 +4993,323 @@ preposte all’esercizio delle attività di sorveglianza connesse all’esecuzio
 rispettivi atti legislativi elencati nella sezione I.
 Ciascuna delle Parti informa l’altra Parte sulle proprie attività in materia di sorveglianza del mercato nel quadro degli organismi a tal fine previsti.
 
-Capitolo 18 Biocidi
+Capitolo 18
+Biocidi
 Ambito di applicazione e prodotti contemplati
-Le disposizioni del presente capitolo settoriale coprono i biocidi, quali definiti nella
-direttiva 98/8/CE, ad eccezione:
+1. Le disposizioni del presente capitolo settoriale si applicano ai principi attivi, ai
+biocidi, alle famiglie di biocidi e agli articoli trattati, definiti all’articolo 3 del regolamento (UE) n. 528/2012, relativo alla messa a disposizione sul mercato e all’uso dei
+biocidi (in seguito «regolamento sui biocidi»), fatte salve le procedure del regolamento sui biocidi e delle disposizioni svizzere equivalenti, eccetto:
 –
 
-dei biocidi che sono o che contengono microrganismi geneticamente modificati o patogeni, e
+i biocidi che sono o contengono microrganismi geneticamente modificati e
 
 –
 
-degli avicidi, dei pescicidi e dei biocidi per il controllo di altri vertebrati.
+gli avicidi, i pescicidi e i biocidi per il controllo di altri vertebrati.
 
-Le direttive della Commissione che hanno come oggetto l’inclusione delle sostanze
-attive negli allegati I, IA o IB fanno parte del presente capitolo.
-La Svizzera può limitare l’accesso al proprio mercato, conformemente alla normativa
+2. Gli atti di esecuzione della Commissione di cui all’articolo 9, all’articolo 14,
+paragrafo 4, e all’articolo 15, paragrafo 1, del regolamento sui biocidi, riguardanti
+l’approvazione dei principi attivi, e gli atti delegati di cui all’articolo 28, paragrafi 1 e
+3, del regolamento sui biocidi, riguardanti l’inclusione dei principi attivi
+nell’allegato I del regolamento sui biocidi, fanno parte del presente capitolo.
+3. La Svizzera può limitare l’accesso al suo mercato conformemente alla legislazione
 nazionale vigente alla data di entrata in vigore del presente capitolo, di:
 –
 
-biocidi contenenti ottilfenolo o i suoi etossilati, e
+biocidi contenenti ottilfenolo o i suoi etossilati e
 
 –
 
-aerosol contenenti sostanze stabili nell’aria.
-
-Le parti riesamineranno congiuntamente la situazione nel 2013.
-
-84
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
-
-0.946.526.81
+aerosol contenenti sostanze stabili nell’aria
 
 Sezione I
 Disposizioni legislative, regolamentari e amministrative
 Disposizioni di cui all’articolo 1, paragrafo 2
+
+90
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+0.946.526.81
+
 Unione
 europea
 
-Svizzera
-
 1.
 
-Direttiva 98/8/CE del Parlamento europeo e del Consiglio, del
-16 febbraio 1998, relativa all’immissione sul mercato dei
-biocidi (GU L 123 del 24.4.1998, pag. 1), modificata da
-ultimo dalla direttiva 2009/107/CE del Parlamento europeo e
-del Consiglio, del 16 settembre 2009 (GU L 262 del
-6.10.2009, pag. 40), qui di seguito «la direttiva 98/8/CE»
+Regolamento (UE) n. 528/2012 del Parlamento europeo e del
+Consiglio, del 22 maggio 2012, relativo alla messa a disposizione sul mercato e all’uso dei biocidi (GU L 167 del
+27.6.2012, pag. 1), modificato da ultimo dal regolamento
+(UE) n. 334/2014 del Parlamento europeo e del Consiglio,
+dell’11 marzo 2014 (GU L 103 del 5.4.2014, pag. 22), nonché
+gli atti delegati e di esecuzione della Commissione adottati a
+norma di tale regolamento fino al 10.10.2014.
 
-2.
-
-Regolamento (CE) n. 1896/2000 della Commissione, del
-7 settembre 2000, concernente la prima fase del programma
-di cui all’articolo 16, paragrafo 2, della direttiva 98/8/CE del
-Parlamento europeo e del Consiglio sui biocidi (GU L 228
-dell’8.9.2000, pag. 6)
-
-3.
-
-Regolamento (CE) n. 1687/2002 della Commissione, del
-25 settembre 2002, relativo a un ulteriore termine di cui
-all’articolo 4, paragrafo 1, del regolamento (CE) n. 1896/2000
-per la notifica di alcuni principi attivi già in commercio da
-utilizzare nei biocidi (GU L 258 del 26.9.2002, pag. 15)
-
-4.
-
-Regolamento (CE) n. 1451/2007 della Commissione, del
-4 dicembre 2007, concernente la seconda fase del programma
-di lavoro decennale di cui all’articolo 16, paragrafo 2, della
-direttiva 98/8/CE del Parlamento europeo e del Consiglio
-relativa all’immissione sul mercato dei biocidi (GU L 325
-dell’11.12.2007, pag. 3)
+Svizzera
 
 100. Legge federale del 15 dicembre 2000 sulla protezione contro
-le sostanze e i preparati pericolosi (RU 2004 4763), modificata da ultimo il 17 giugno 2005 (RU 2006 2197)
+le sostanze e i preparati pericolosi (RU 2004 4763), modificata da ultimo il 13 giugno 2006 (RU 2006 2197).
 101. Legge federale del 7 ottobre 1983 sulla protezione
-dell’ambiente (RU 1984 1122), modificata da ultimo
-il 19 marzo 2010 (RU 2010 3233)
-102. Ordinanza del 18 maggio 2005 sulla commercializzazione
-e sull’impiego dei biocidi (RU 2005 2821), modificata da
-ultimo il 4 aprile 2011 (RU 2011 1403)
+dell’ambiente (RU 1984 1122), modificata da ultimo il
+1° agosto 2010 (RU 2010 3233).
+102. Ordinanza del 18 maggio 2005 concernente l’immissione sul
+mercato e l’utilizzazione dei biocidi (ordinanza sui biocidi,
+RU 2005 2821), modificata da ultimo il 15.7.2014
+(RU 2014 2073) (in seguito «ordinanza sui biocidi»).
+103. Ordinanza del Dipartimento federale dell’interno del
+15 agosto 2014 concernente l’esecuzione dell’ordinanza sui
+biocidi (RU 2014 2755).
 
 Sezione II
 Organismi di valutazione della conformità
-Ai fini del presente capitolo per «organismi di valutazione della conformità» si
-intendono le autorità competenti degli Stati membri dell’Unione europea e della
-Svizzera per la commercializzazione dei biocidi.
+Ai fini del presente capitolo, per «organismi di valutazione della conformità» si
+intendono le autorità dell’Unione europea e le autorità competenti degli Stati membri
+dell’UE e della Svizzera responsabili dell’applicazione della legislazione elencata
+nella sezione I.
+I recapiti delle autorità competenti delle Parti sono disponibili sui seguenti siti web.
+Unione europea
+Biocidi:
+–
 
-85
+«Autorità competenti e altri punti di contatto»
+http://ec.europa.eu/environment/chemicals/biocides/regulation/comp_authori
+ties_en.htm
+
+–
+
+www.echa.europa.eu/regulations/biocidal-products-regulation
+
+Svizzera
+Ufficio federale della sanità pubblica, Autorità di notifica per i prodotti chimici:
+www.bag.admin.ch/biocide.
+
+91
 
 0.946.526.81
 
 Commercio con l’estero
-
-I riferimenti delle autorità competenti degli Stati membri e della Svizzera figurano nei
-seguenti siti web:
-Stati membri
-Biocidi: «Competent Authorities and other Contact Points»
-http://ec.europa.eu/environment/biocides/pdf/ca_contact.pdf
-Svizzera
-Ufficio federale della sanità pubblica, autorità di notifica per i prodotti chimici
-www.bag.admin.ch/biocide
 
 Sezione III
 Disposizioni aggiuntive
-Ai fini dei paragrafi da 2–5 della presente sezione, ogni riferimento alla direttiva
-98/8/CE è intesa, per quanto riguarda la Svizzera, come facente riferimento anche alle
-disposizioni svizzere equivalenti.
+1. Modifiche delle disposizioni legislative, regolamentari e
+amministrative della sezione I
+Fatto salvo l’articolo 12, paragrafo 2, del presente Accordo, l’Unione europea notifica
+alla Svizzera gli atti delegati e di esecuzione della Commissione adottati dopo il
+10.10.2014 a norma del regolamento (UE) n. 528/2012 senza indugio in seguito alla
+loro pubblicazione nella Gazzetta ufficiale dell’Unione europea.
+La Svizzera notifica senza indugio all’Unione europea le pertinenti modifiche della
+legislazione svizzera.
 
-1. Iscrizione dei principi attivi nell’allegato I, IA o IB
-L’articolo 11 della direttiva 98/8/CE è applicabile tra le parti con i seguenti adattamenti:
-L’iscrizione o le modifiche successive all’iscrizione di una sostanza attiva nell’allegato I, IA o IB sono prese in considerazione anche se un richiedente ha presentato il
-fascicolo prescritto alle autorità competenti della Svizzera e se tali autorità hanno
-inviato la valutazione richiesta alla Commissione.
+2. Procedure del regolamento sui biocidi e dei suoi atti di esecuzione che
+si applicano tra le Parti
+a)
 
-2. Reciproco riconoscimento di autorizzazioni tra gli Stati membri e la
-Svizzera
-1. Fatto salvo l’articolo 12 della direttiva 98/8/CE, un biocida che sia già stato
-autorizzato o registrato in uno Stato membro o in Svizzera è autorizzato o registrato in
-un altro Stato membro o in Svizzera rispettivamente entro 120 giorni o 60 giorni dal
-momento in cui tale Stato membro o la Svizzera riceve la domanda, a condizione che
-il principio attivo del biocida sia incluso nell’allegato I o IA della direttiva 98/8/CE e
-sia conforme alle prescrizioni ivi fissate. Ai fini del riconoscimento reciproco delle
-autorizzazioni la domanda deve contenere una sintesi del fascicolo di cui all’articolo
-8, paragrafo 2, lettera a), e all’allegato IIB, sezione X della direttiva 98/8/CE e una
-copia certificata conforme della prima autorizzazione concessa. Ai fini del reciproco
-riconoscimento della registrazione dei biocidi a basso rischio, la domanda deve
-includere i dati richiesti a norma dell’articolo 8, paragrafo 3, della direttiva 98/8/CE
-ad eccezione dei dati relativi all’efficacia per i quali è sufficiente un sunto.
-L’autorizzazione può essere soggetta a disposizioni derivanti dall’applicazione di
-altre misure basate sulla normativa delle parti, relative alle condizioni di distribuzione
-e uso di biocidi destinati a proteggere la salute dei distributori, degli utilizzatori e dei
-lavoratori interessati.
+Ai fini del presente capitolo, le procedure di seguito specificate del regolamento sui biocidi e dei suoi atti delegati e di esecuzione elencati nella
+sezione I si applicano come procedure comuni per completare le disposizioni
+considerate equivalenti.
 
-86
+Nel presente paragrafo, i riferimenti a uno «Stato membro» o agli «Stati membri» o
+alle loro autorità competenti negli articoli del regolamento sui biocidi che «si applicano tra le Parti» comprendono, oltre al significato che hanno nel regolamento, la
+Svizzera. Ai fini del presente capitolo,
+–
+
+i «titolari delle autorizzazioni» e le persone di cui all’articolo 95 del regolamento sui biocidi possono essere stabiliti nell’Unione europea o in Svizzera;
+
+–
+
+i richiedenti utilizzano il registro per i biocidi (in seguito «il registro») per
+presentare le domande e i dati per tutte le procedure, conformemente
+all’articolo 71, paragrafo 3, del regolamento sui biocidi. Non è necessario che
+i richiedenti siano stabiliti nell’Unione europea o in Svizzera.
+
+Tra le Parti si applicano le procedure del regolamento sui biocidi e dei seguenti atti
+delegati e di esecuzione:
+
+92
+
+–
+
+i capitoli II e III e il regolamento delegato (UE) n. 1062/2014 della Commissione, per quanto riguarda l’approvazione dei principi attivi. I candidati
+possono proporre l’autorità competente svizzera quale autorità di valutazione
+competente;
+
+–
+
+l’articolo 27 per quanto riguarda i biocidi autorizzati secondo la procedura
+semplificata;
+
+–
+
+gli articoli da 32 a 34 e il regolamento delegato (UE) n. 492/2014 della
+Commissione per quanto riguarda il riconoscimento reciproco delle autorizzazioni e il loro rinnovo;
+
+–
+
+gli articoli da 35 a 37 sulle obiezioni e sulle deroghe;
+
+–
+
+gli articoli da 43 a 46 sulle autorizzazioni dell’Unione, con i seguenti adeguamenti: quando la Commissione concede, rinnova o modifica un’autorizzazione dell’Unione per un biocida o decide di non concederla o di revocarla o
 
 Reciproco riconoscimento in materia di valutazione della conformità.
 Acc. con la CE
 
 0.946.526.81
 
-La procedura di reciproco riconoscimento lascia impregiudicate le misure adottate
-dagli Stati membri e dalla Svizzera in base alla normativa delle parti destinate a
-proteggere la salute dei lavoratori.
-2. Se, a norma dell’articolo 5 della direttiva 98/8/CE, uno Stato membro o la Svizzera
-stabilisce che:
-a)
+ne rifiuta il rinnovo, la Svizzera, fermo restando il ricorso legale, prende una
+decisione entro 30 giorni, in conformità all’articolo 14a dell’ordinanza sui
+biocidi, in merito al rilascio, al rinnovo, alla revoca o alla modifica di
+un’autorizzazione per tale prodotto;
+–
 
-la specie bersaglio non è presente in quantità nociva,
+gli articoli da 47 a 50 e il regolamento di esecuzione (UE) n. 354/2013 della
+Commissione per quanto riguarda la notifica degli effetti nocivi e le norme
+sulla revoca o sulla modifica;
+
+–
+
+l’articolo 53 sul commercio parallelo;
+
+–
+
+l’articolo 54 per quanto riguarda la determinazione dell’equivalenza tecnica
+dei principi attivi;
+
+–
+
+gli articoli da 62 a 63 sulla condivisione dei dati. Qualora sia stata presentata
+una richiesta all’autorità competente della Svizzera, il richiedente va rinviato
+all’Agenzia e iscrive la sua domanda nel registro;
+
+–
+
+l’articolo 69, paragrafo 2, per quanto riguarda il nome e l’indirizzo del titolare
+dell’autorizzazione e il numero dell’autorizzazione da riportare sulle
+etichette;
+
+–
+
+l’articolo 88 per quanto riguarda le misure adottate sulla base di nuove prove;
+
+–
+
+l’articolo 95 [come nel regolamento (UE) n. 334/2014], con il periodo transitorio di cui all’articolo 95, paragrafo 2, che va fino al 1° settembre 2016, per
+la messa a disposizione del prodotto sul mercato svizzero.
 
 b)
 
-è dimostrata una resistenza o tolleranza inaccettabile al biocida da parte
-dell’organismo bersaglio, o
+Qualora la Svizzera intenda discostarsi da una decisione adottata in conformità all’articolo 35, paragrafo 3, e all’articolo 37 paragrafo 2, in caso di
+autorizzazioni dell’Unione a norma dell’articolo 44, paragrafo 5, dell’articolo
+45, paragrafi 4 e 5, e degli articoli da 47 a 50, o da decisioni a norma
+dell’articolo 88 del regolamento sui biocidi, o qualora essa voglia adeguare
+alcune condizioni specificamente per il suo territorio in conformità all’articolo 12, paragrafo 2, dell’ordinanza sui biocidi, essa può adottare le misure
+opportune e ne informa immediatamente la Commissione, specificandone i
+motivi. Ove pertinente, il caso sarà sottoposto al comitato misto, che definirà
+una linea d’azione appropriata.
 
-c)
+3. Scambio di informazioni
+Conformemente all’articolo 9 del presente Accordo, le Parti si scambiano in particolare le informazioni necessarie al coordinamento delle procedure di cui al presente
+capitolo, come previsto all’articolo 71 del regolamento sui biocidi.
+In conformità all’articolo 29, paragrafo 4, del regolamento sui biocidi, fuorché nei
+casi in cui si applica il regolamento di esecuzione (UE) n. 414/2013 della Commissione, la Svizzera rifiuta la valutazione della domanda se un’altra autorità competente
+sta esaminando una domanda relativa al medesimo biocida o lo ha già autorizzato.
 
-le condizioni d'uso, come il clima o il periodo di riproduzione delle specie
-bersaglio, sono notevolmente diverse da quelle dello Stato membro in cui
-il biocida è stato originariamente autorizzato o della Svizzera e un’autorizzazione invariata può pertanto presentare rischi inaccettabili per l’uomo o per
-l’ambiente,
-
-lo Stato membro o la Svizzera può chiedere che talune condizioni di cui all’articolo 20, paragrafo 3, lettere e), f), h), j) e l), della direttiva 98/8/CE siano adattate alle
-diverse situazioni affinché siano soddisfatte le condizioni per la concessione
-dell’autorizzazione di cui all’articolo 5 della direttiva 98/8/CE.
-3. Qualora uno Stato membro o la Svizzera ritenga che un biocida a basso rischio che
-è stato registrato da un altro Stato membro o dalla Svizzera non corrisponda alla
-definizione di cui all’articolo 2, paragrafo 1, lettera b), della direttiva 98/8/CE, esso
-può rifiutarne provvisoriamente la registrazione; comunica immediatamente i suoi
-dubbi alla competente autorità responsabile della verifica del fascicolo.
-Se entro un periodo massimo di 90 giorni le autorità interessate non raggiungono un
-accordo, la questione è sottoposta alla Commissione perché adotti una decisione
-secondo la procedura di cui al paragrafo 4.
-4. Fatti salvi i paragrafi 2 e 3, qualora uno Stato membro o la Svizzera ritenga che un
-biocida autorizzato da un altro Stato membro o dalla Svizzera non sia tale da soddisfare le condizioni di cui all’articolo 5, paragrafo 1, della direttiva 98/8/CE e proponga pertanto un rifiuto dell’autorizzazione o della registrazione o una limitazione
-dell’autorizzazione a determinate condizioni, lo notifica alla Commissione, agli altri
-Stati membri, alla Svizzera e al richiedente e fornisce loro un documento esplicativo
-che indichi la denominazione e le caratteristiche del prodotto e i motivi del rifiuto o
-della limitazione dell’autorizzazione.
-La Commissione prepara una proposta su tali questioni a norma dell’articolo 27 della
-direttiva 98/8/CE per l’adozione di una decisione secondo la procedura di cui
-all’articolo 28, paragrafo 2, della direttiva 98/8/CE.
-5. Se la procedura di cui al paragrafo 4 si conclude con la conferma del rifiuto di una
-seconda o successiva registrazione da parte di uno Stato membro o della Svizzera, lo
-Stato membro che aveva precedentemente registrato il biocida a basso rischio o la
-Svizzera, ove il comitato permanente lo ritenga opportuno, tiene conto di tale rifiuto e
-riesamina la sua registrazione a norma dell’articolo 6 della direttiva 98/8/CE.
-
-87
+93
 
 0.946.526.81
 
 Commercio con l’estero
 
-Se tale procedura conferma la registrazione iniziale, lo Stato membro che ha avviato
-la procedura o la Svizzera registra il biocida a basso rischio in questione.
-6. In deroga al paragrafo 1, gli Stati membri o la Svizzera possono rifiutare, nel
-rispetto del trattato, il riconoscimento reciproco delle autorizzazioni concesse per
-prodotti appartenenti ai tipi 15, 17 e 23 di cui all’allegato V della direttiva 98/8/CE,
-purché tale limitazione possa essere giustificata e non ostacoli l’obiettivo del presente
-capitolo.
-Gli Stati membri e la Svizzera si informano reciprocamente e informano la Commissione di qualsiasi decisione adottata al riguardo indicandone le motivazioni.
+Le Parti concordano che le autorizzazioni e le altre decisioni relative all’applicazione
+del presente capitolo possono essere notificate dalle autorità competenti direttamente
+al richiedente nel territorio dell’altra parte.
+Le autorità competenti delle Parti proteggono e trattano le informazioni in conformità
+agli articoli 59, 64, 66 e 67 del regolamento sui biocidi.
 
-3. Accesso al mercato
-Il richiedente indica il suo nome o denominazione commerciale e indirizzo
-sull’etichetta dei biocidi. Ai fini dell’articolo 8 della direttiva 98/8/CE è sufficiente
-che il richiedente abbia un ufficio permanente nell’Unione europea o in Svizzera. Le
-parti concordano che le autorizzazioni e le altre decisioni relative all’applicazione del
-presente capitolo possono essere notificate da parte delle autorità competenti direttamente al richiedente nel territorio dell’altra parte.
+4. Contributo finanziario per i servizi prestati dall’Agenzia europea per
+le sostanze chimiche (ECHA)
+a)
 
-4. Scambio di informazioni
-Conformemente all’articolo 9 dell’accordo, le parti si scambiano in particolare le
-informazioni di cui all’articolo 18 della direttiva 98/8/CE. Le informazioni riservate
-sono definite e trattate a norma dell’articolo 19 della direttiva 98/8/CE.
+La Svizzera contribuisce alle spese dell’Agenzia per le attività menzionate nel
+presente capitolo con un contributo finanziario annuo da aggiungere alla
+sovvenzione dell’UE di cui all’articolo 78, paragrafo 1 del regolamento sui
+biocidi. Tale contributo finanziario annuo sarà calcolato in base al suo prodotto interno lordo (PIL), come percentuale del PIL di tutti gli Stati partecipanti, secondo la formula descritta nell’appendice 1. Il contributo annuo sarà
+versato all’Agenzia sulla base di una nota di addebito emessa dall’ECHA.
 
-5. Clausola di salvaguardia
-Se ha un motivo valido per ritenere che un biocida che esso ha autorizzato, registrato o
-è tenuto ad autorizzare a norma degli articoli 3 o 4 della direttiva 98/8/CE, rappresenti
-un rischio inaccettabile per la salute dell’uomo o degli animali o per l’ambiente, uno
-Stato membro o la Svizzera può limitarne o proibirne provvisoriamente l’uso o la
-vendita nel proprio territorio. Esso informa immediatamente la Commissione, gli altri
-Stati membri e la Svizzera di tale decisione e ne indica i motivi. Una decisione sulla
-questione viene presa entro 90 giorni, secondo la procedura di cui all’articolo 28,
-paragrafo 3. Se la Svizzera contesta la decisione della Commissione, il caso è sottoposto al comitato misto che deciderà i provvedimenti appropriati, tra cui la possibilità
-di convocare una riunione di esperti. Se una soluzione non è raggiunta entro 90 giorni,
-le parti possono sospendere il capitolo sui biocidi in parte o integralmente.
-Il ricorso alla presente clausola di salvaguardia dovrebbe costituire un’eccezione.
+b)
 
-6. Periodo transitorio
-L’articolo 16, paragrafo 1, della direttiva 98/8/CE è applicabile tra le parti con un
-periodo transitorio per la Svizzera fino al 14 maggio 2014.
+Il contributo finanziario di cui alla lettera a) è dovuto dal giorno successivo
+all’entrata in vigore della presente decisione. Il primo contributo finanziario è
+ridotto proporzionalmente alla porzione di anno rimanente dopo la sua entrata
+in vigore.
 
-88
+Appendice 1
+Contributo finanziario della Svizzera per i servizi prestati dall’Agenzia
+europea per le sostanze chimiche (ECHA)
+1. Il contributo finanziario annuo della Svizzera alla sovvenzione di cui all’articolo 78 del regolamento sui biocidi è calcolato nel modo seguente: gli importi definitivi più aggiornati del prodotto interno lordo (PIL) della Svizzera disponibili al
+31 marzo di ogni anno sono divisi per la somma degli importi del PIL, disponibili per
+lo stesso anno, di tutti gli Stati partecipanti a tali attività. La percentuale ottenuta si
+applica alla sovvenzione dell’Unione di cui all’articolo 78, paragrafo 1, lettera a), del
+regolamento sui biocidi al fine di ottenere l’importo del contributo finanziario della
+Svizzera.
+2. Il contributo finanziario è versato in euro.
+3. La Svizzera versa il proprio contributo finanziario entro 45 giorni dalla ricezione
+della nota di addebito. Eventuali ritardi di pagamento comportano per la Svizzera la
+corresponsione di interessi di mora sull’importo dovuto a decorrere dalla data di
+scadenza del pagamento. Il tasso d’interesse è il tasso applicato dalla Banca centrale
+europea alle sue principali operazioni di rifinanziamento e pubblicato nella Gazzetta
+ufficiale dell’Unione europea, serie C, in vigore il primo giorno di calendario del
+mese di scadenza, maggiorato di 1,5 punti percentuali.
+4. Il contributo finanziario della Svizzera viene adeguato nel caso in cui la sovvenzione dell’Unione europea iscritta nel bilancio generale dell’Unione europea, come
+stabilito all’articolo 78, paragrafo 1, lettera a), del regolamento sui biocidi, sia
+94
 
 Reciproco riconoscimento in materia di valutazione della conformità.
 Acc. con la CE
 
 0.946.526.81
 
+aumentata a norma degli articoli 26, 27 o 41 del regolamento (UE, Euratom)
+n. 966/2012 del Parlamento europeo e del Consiglio, del 25 ottobre 2012, che stabilisce le regole finanziarie applicabili al bilancio generale dell’Unione e che abroga il
+regolamento (CE, Euratom) n. 1605/2002 del Consiglio. In tal caso la differenza è
+dovuta entro 45 giorni dalla ricezione della nota di addebito.
+5 Qualora la sovvenzione ricevuta dall’ECHA a norma dell’articolo 78, paragrafo 1,
+lettera a), del regolamento sui biocidi relativa a un anno N non sia stata spesa entro
+il 31 dicembre dell’anno N o qualora il bilancio dell’ECHA per l’esercizio N sia stato
+ridotto a norma degli articoli 26, 27 o 41 del regolamento (UE, Euratom) n. 966/2012,
+la parte di questi stanziamenti di pagamento non spesi o ridotti corrispondente alla
+percentuale del contributo versato dalla Svizzera è trasferita al bilancio dell’anno N+1
+dell’Agenzia. Il contributo della Svizzera alla sovvenzione dell’Agenzia dell’anno
+N+1 sarà ridotto di conseguenza.
+
 Dichiarazione della Commissione europea
-Al fine di garantire l’applicazione efficace del capitolo sui biocidi da includere
-nell’allegato 1 dell’accordo, e nella misura in cui la Svizzera abbia adottato l’acquis
-comunitario pertinente o le misure equivalenti a norma del capitolo sui biocidi, la
-Commissione, conformemente alla dichiarazione del Consiglio sulla partecipazione
-svizzera ai comitati30 e all’articolo 100 dell’accordo sullo Spazio economico europeo,
-consulterà gli esperti svizzeri durante le fasi preparatorie delle proposte di misure da
-presentare successivamente al comitato istituito dall’articolo 28 della direttiva
-98/8/CE per assistere la Commissione nell’esercizio dei suoi poteri esecutivi.
-Inoltre la Commissione nota che gli esperti svizzeri sono invitati a partecipare al
-gruppo di esperti delle autorità competenti per i biocidi che assiste la Commissione
-nell’applicazione armonizzata della direttiva 98/8/CE. La Commissione nota inoltre
-che il presidente del comitato istituito a norma dell’articolo 28 della direttiva 98/8/CE
-può, su richiesta di un membro o su propria iniziativa, invitare gli esperti svizzeri ad
-esprimersi su questioni particolari, in particolare nei casi in cui le discussioni
-sull’applicazione degli articoli 4 e 11 della direttiva 98/8/CE abbiano una pertinenza
-diretta per la Svizzera.
+Al fine di garantire l’effettiva applicazione ed attuazione del capitolo sui biocidi
+dell’allegato 1 dell’Accordo e a condizione che la Svizzera abbia adottato l’acquis
+dell’UE pertinente o le misure equivalenti di cui al capitolo sui biocidi, la Commissione consulta, in conformità alla dichiarazione del Consiglio relativa alla partecipazione della Svizzera ai comitati32 e all’articolo 100 dell’Accordo sullo Spazio economico europeo, gli esperti della Svizzera nelle fasi preparatorie dei progetti delle
+misure da sottoporre successivamente al comitato istituito dall’articolo 82 del regolamento (UE) n. 528/2012 per assistere la Commissione nell’esercizio dei suoi poteri
+esecutivi.
+La Commissione rileva anche che il presidente del comitato istituito dall’articolo 82
+del regolamento (UE) n. 528/2012 può decidere, su richiesta di un membro o di
+propria iniziativa, di invitare esperti della Svizzera a discutere su particolari questioni,
+in particolare su questioni di rilevanza diretta per la Svizzera.
+Inoltre, la Commissione rileva che gli esperti della Svizzera sono invitati a partecipare
+al gruppo delle autorità competenti per l’attuazione del regolamento sui biocidi che
+assiste la Commissione nell’applicazione armonizzata del regolamento (UE)
+n. 528/2012 e, se del caso, al comitato di cui all’articolo 75 del regolamento (UE)
+n. 528/2012 e al gruppo di coordinamento di cui all’articolo 35 del regolamento (UE)
+n. 528/2012 per le questioni connesse al capitolo sui biocidi.
+
+32
+
+Dichiarazione relativa alla partecipazione della Svizzera ai comitati (GU L 114 del
+30.4.2002, pag. 429).
+
+95
+
+0.946.526.81
+
+Commercio con l’estero
 
 Capitolo 19 Impianti a fune
 Sezione I
@@ -4970,16 +5335,6 @@ l’11 giugno 2010 (RU 2010 2749).
 Sezione II
 Organismi di valutazione della conformità
 Il comitato istituito dall’articolo 10 del presente accordo stabilisce e aggiorna, conformemente alla procedura di cui all’articolo 11 dell’accordo, una lista degli organismi di valutazione della conformità.
-30
-
-Dichiarazione relativa alla partecipazione della Svizzera ai comitati, GU L 114 del
-30.4.2002, pag. 429.
-
-89
-
-0.946.526.81
-
-Commercio con l’estero
 
 Sezione III
 Autorità di designazione
@@ -4999,6 +5354,13 @@ Disposizioni aggiuntive
 1. Scambio di informazioni
 Conformemente agli articoli 9 e 12 del presente accordo, le parti si scambiano le
 informazioni necessarie alla corretta applicazione del presente capitolo.
+96
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+0.946.526.81
+
 Le autorità competenti della Svizzera e degli Stati membri nonché la Commissione
 europea si scambiano in particolare le informazioni di cui agli articoli 11 e 14 della
 direttiva 2000/9/CE.
@@ -5018,13 +5380,6 @@ preposte all’esercizio delle attività di sorveglianza connesse all’esecuzio
 rispettivi atti legislativi elencati nella sezione I.
 Ciascuna delle parti informa l’altra parte sulle proprie attività in materia di sorveglianza del mercato attraverso gli organismi preposti a tale fine.
 
-90
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
-
-0.946.526.81
-
 Capitolo 20 Esplosivi per uso civile
 Sezione I
 Disposizioni legislative, regolamentari e amministrative
@@ -5032,7 +5387,7 @@ Disposizioni di cui all’articolo 1, paragrafo 2
 Unione
 europea
 
-Svizzera
+33
 
 1.
 
@@ -5042,7 +5397,19 @@ sul mercato e al controllo degli esplosivi per uso civile [nella
 versione della GU L 121 del 15.5.1993, pag. 20, rettificata
 nella GU L 79 del 7.4.1995, pag. 34 (ES, DA, DE, EL, EN,
 FR, IT, NL, PT, FI, SV) e nella GU L 59 dell’1.3.2006, pag.
-43 (DE)]31, di seguito «direttiva 93/15/CEE»
+43 (DE)]33, di seguito «direttiva 93/15/CEE»
+
+Il presente capitolo non si applica agli esplosivi destinati ad essere utilizzati, in conformità
+della legislazione nazionale, dalle forze armate e dalla polizia, agli art. pirotecnici e alle
+munizioni.
+
+97
+
+0.946.526.81
+
+Svizzera
+
+Commercio con l’estero
 
 2.
 
@@ -5075,18 +5442,6 @@ Il Comitato istituito dall’articolo 10 del presente Accordo stabilisce e aggio
 conformemente alla procedura di cui all’articolo 11 dell’Accordo, una lista degli
 organismi di valutazione della conformità.
 
-31
-
-Il presente capitolo non si applica agli esplosivi destinati ad essere utilizzati, in conformità
-della legislazione nazionale, dalle forze armate e dalla polizia, agli art. pirotecnici e alle
-munizioni.
-
-91
-
-0.946.526.81
-
-Commercio con l’estero
-
 Sezione III
 Autorità designatrici
 Il Comitato istituito dall’articolo 10 del presente Accordo stabilisce e aggiorna un
@@ -5099,6 +5454,13 @@ Per la designazione degli organismi di valutazione della conformità, le autorit
 designatrici rispettano i principi generali contenuti nell’Allegato 2 del presente
 Accordo, nonché i criteri di valutazione di cui all’articolo 6, paragrafo 2, della
 direttiva 93/15/CEE e al suo Allegato III.
+
+98
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+0.946.526.81
 
 Sezione V
 Disposizioni aggiuntive
@@ -5123,14 +5485,6 @@ europea e la Svizzera solamente in conformità delle disposizioni dei seguenti p
 punto 2, rientrano unicamente nell’ambito delle normali procedure di controllo
 effettuate in modo non discriminatorio su tutto il territorio dell’Unione europea o
 della Svizzera.
-
-92
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
-
-0.946.526.81
-
 3. Per poter trasferire esplosivi, l’acquirente deve ottenere una licenza di trasferimento dall’autorità competente del luogo di destinazione. L’autorità competente
 verifica che il destinatario sia legalmente abilitato ad acquisire esplosivi e che detenga
 le licenze o autorizzazioni necessarie. Il transito di esplosivi attraverso il territorio di
@@ -5142,7 +5496,13 @@ in questione o la Svizzera trasmette le informazioni disponibili in materia alla
 Commissione europea che adisce senza indugio il comitato previsto all’articolo 13
 della direttiva 93/15/CEE. La Commissione europea informa la Svizzera di conseguenza mediante il comitato istituito dall’articolo 10 del presente Accordo.
 5. Se l’autorità competente del luogo di destinazione autorizza il trasferimento,
-rilascia al destinatario un documento contenente tutte le informazioni di cui al paragrafo 7. Tale documento deve accompagnare gli esplosivi sino al punto di destinazione previsto. Esso deve essere presentato ogniqualvolta venga richiesto dalle
+rilascia al destinatario un documento contenente tutte le informazioni di cui al para99
+
+0.946.526.81
+
+Commercio con l’estero
+
+grafo 7. Tale documento deve accompagnare gli esplosivi sino al punto di destinazione previsto. Esso deve essere presentato ogniqualvolta venga richiesto dalle
 autorità competenti. Una copia del documento è conservata dal destinatario che
 lo presenterà all’autorità competente del luogo di destinazione, su richiesta di
 quest’ultima.
@@ -5176,11 +5536,6 @@ una descrizione completa dell’esplosivo in questione e dei mezzi di identifica
 
 le informazioni relative al rispetto delle condizioni di immissione sul mercato,
 quando è prevista tale immissione;
-93
-
-0.946.526.81
-
-Commercio con l’estero
 
 –
 
@@ -5206,6 +5561,13 @@ territorio, i destinatari e gli operatori del settore degli esplosivi trasmetton
 autorità competenti dello Stato membro di partenza nonché a quelle dello Stato
 membro di transito, su loro richiesta, qualsiasi informazione utile di cui dispongano in
 merito ai trasferimenti di esplosivi.
+100
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+0.946.526.81
+
 9. Nessun fornitore può trasferire esplosivi senza che il destinatario abbia ottenuto le
 necessarie autorizzazioni a tale effetto conformemente alle disposizioni dei paragrafi
 3, 5, 6 e 7.
@@ -5232,12 +5594,11 @@ fabbricante, un rappresentante autorizzato o, in caso di assenza di questi ultim
 persona responsabile dell’immissione del prodotto sul mercato, sia stabilito nel
 territorio di una delle parti.
 
-94
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
+101
 
 0.946.526.81
+
+Commercio con l’estero
 
 Allegato 2
 
@@ -5284,11 +5645,12 @@ incontri di coordinamento, partecipazione ad accordi di reciproco riconoscimento
 riunioni di appositi gruppi di lavoro. Le Parti incoraggiano inoltre gli organismi di
 accreditamento a partecipare ad accordi di reciproco riconoscimento.
 
-95
+102
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
-
-Commercio con l’estero
 
 B. Sistema per verificare la competenza degli organismi di valutazione
 della conformità
@@ -5329,18 +5691,15 @@ b)
 Altre modalità
 In assenza di sistemi di accreditamento o per altri motivi le autorità responsabili chiedono agli organismi di valutazione della conformità di dimostrare la
 loro competenza in altro modo, ad esempio tramite:
-
-96
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
-
-–
-–
-–
-–
+103
 
 0.946.526.81
+–
+–
+–
+–
+
+Commercio con l’estero
 
 la partecipazione ad accordi regionali o internazionali di reciproco riconoscimento o a sistemi di certificazione;
 periodiche valutazioni dai pari, basate su criteri trasparenti e svolte con le
@@ -5383,11 +5742,12 @@ f)
 
 mezzi utilizzati per accertare la competenza dell’organismo.
 
-97
+104
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
-
-Commercio con l’estero
 
 Atto finale
 I plenipotenziari della Confederazione Svizzera
@@ -5416,12 +5776,11 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-98
-
-Reciproco riconoscimento in materia di valutazione della conformità.
-Acc. con la CE
+105
 
 0.946.526.81
+
+Commercio con l’estero
 
 Dichiarazione comune delle parti contraenti relativa alla revisione
 dell’articolo 4
@@ -5455,20 +5814,21 @@ entrata in vigore.
 Dichiarazione comune in merito a futuri negoziati supplementari
 La Comunità europea e la Confederazione svizzera dichiarano che intendono avviare
 negoziati per la conclusione di accordi nei settori di comune interesse quali
-l’aggiornamento del protocollo n. 232 dell’accordo di libero scambio del 1972 e la
+l’aggiornamento del protocollo n. 234 dell’accordo di libero scambio del 1972 e la
 partecipazione svizzera a determinati programmi comunitari per la formazione, la
 gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati
 rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
 
-32
+34
+
+106
 
 RS 0.632.401.2
 
-99
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
-
-Commercio con l’estero
 
 Dichiarazione relativa alla partecipazione della Svizzera ai comitati
 Il Consiglio accetta che i rappresentanti della Svizzera partecipino in veste di osservatori, per i punti che li riguardano, alle riunioni dei seguenti comitati e gruppi di
@@ -5495,10 +5855,16 @@ I rappresentanti della Svizzera non presenziano alle votazioni dei comitati.
 Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dei
 presenti accordi, per i quali la Svizzera ha ripreso l’acquis comunitario o lo applica
 per equivalenza, la Commissione consulterà gli esperti della Svizzera in conformità
-dell’articolo 100 dell’accordo SEE33.
+dell’articolo 100 dell’accordo SEE35.
 
-33
-
-100
+35
 
 FF 1992 IV 481
+
+107
+
+0.946.526.81
+
+108
+
+Commercio con l’estero
