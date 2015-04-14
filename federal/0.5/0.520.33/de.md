@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Zweites Protokoll vom 26. März 1999 zum Haager Abkommen von 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2012-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20121127/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20121127-de-pdf-a.pdf"
+version: "2015-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20150415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20150415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 19. März 20043
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Juli 2004
 In Kraft getreten für die Schweiz am 9. Oktober 2004
 
-(Stand am 27. November 2012)
+(Stand am 15. April 2015)
 
 Die Vertragsparteien,
 im Bewusstsein der Notwendigkeit, den Schutz von Kulturgut bei bewaffneten
@@ -134,7 +134,7 @@ anwendet.
 
 2
 
-Zweites Protokoll zum Haager Abkommen
+Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
 
 Art. 4
 
@@ -266,7 +266,7 @@ Teil besetzt hält, in Bezug auf das besetzte Gebiet Folgendes:
 
 4
 
-Zweites Protokoll zum Haager Abkommen
+Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
 
 0.520.33
 
@@ -364,7 +364,7 @@ Aufnahme von Kulturgut in die Liste.
 
 6
 
-Zweites Protokoll zum Haager Abkommen
+Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
 
 Art. 12
 
@@ -433,7 +433,8 @@ Art. 15
 
 Schwere Verstösse gegen dieses Protokoll
 
-(1) Eine Straftat im Sinne dieses Protokolls begeht, wer vorsätzlich und unter Verstoss gegen das Abkommen oder dieses Protokoll
+(1) Eine Straftat im Sinne dieses Protokolls begeht, wer vorsätzlich und unter
+Verstoss gegen das Abkommen oder dieses Protokoll
 a)
 
 Kulturgut unter verstärktem Schutz zum Ziel eines Angriffs macht;
@@ -488,7 +489,7 @@ schliesst dieses Protokoll weder aus, dass nach anwendbarem innerstaatlichen Rec
 begründet oder Gerichtsbarkeit ausgeübt wird, noch berührt es die Ausübung
 der Gerichtsbarkeit nach dem Völkergewohnheitsrecht;
 
-Zweites Protokoll zum Haager Abkommen
+Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
 
 b)
 
@@ -584,7 +585,7 @@ jede unerlaubte Ausfuhr oder sonstige Entfernung von Kulturgut oder die
 unerlaubte Übertragung des Eigentums an Kulturgut aus besetztem Gebiet
 unter Verstoss gegen das Abkommen oder dieses Protokoll.
 
-Zweites Protokoll zum Haager Abkommen
+Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
 
 0.520.33
 
@@ -683,7 +684,7 @@ mit Kulturgut, das von einem bewaffneten Konflikt berührt wird, an dem sie bete
 
 12
 
-Zweites Protokoll zum Haager Abkommen
+Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
 
 Art. 27
 
@@ -805,7 +806,7 @@ Zweck werden die Vertragsparteien gegebenenfalls
 
 14
 
-Zweites Protokoll zum Haager Abkommen
+Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
 
 0.520.33
 
@@ -916,7 +917,7 @@ Art. 37
 übermitteln dem Generaldirektor diese amtlichen Übersetzungen.
 16
 
-Zweites Protokoll zum Haager Abkommen
+Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
 
 0.520.33
 
@@ -1002,7 +1003,6 @@ Registrierung bei den Vereinten Nationen
 
 Dieses Protokoll wird auf Ersuchen des Generaldirektors nach Artikel 102 der
 Charta der Vereinten Nationen beim Sekretariat der Vereinten Nationen registriert.
-
 Zu Urkund dessen haben die gehörig befugten Unterzeichneten dieses Protokoll
 unterschrieben.
 Geschehen zu Den Haag am 26. März 1999 in einer Urschrift, die im Archiv der
@@ -1011,15 +1011,16 @@ UNESCO hinterlegt wird; beglaubigte Abschriften werden allen Hohen Vertragsparte
 
 18
 
+Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
+
 0.520.33
 
-Zweites Protokoll zum Haager Abkommen
-
-Geltungsbereich am 27. November 20126
+Geltungsbereich am 15. April 20156
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1053,6 +1054,7 @@ Iran*
 Italien
 Japan
 Jordanien
+Kambodscha
 Kanada
 Katar
 Kolumbien
@@ -1061,7 +1063,6 @@ Libyen
 Litauen
 Luxemburg
 Malia
-Mazedonien
 
 3. August
 2005
@@ -1115,6 +1116,7 @@ Mazedonien
 10. September 2007
 5. Mai
 2009 B
+17. September 2013
 29. November 2005 B
 4. September 2000
 24. November 2010
@@ -1127,8 +1129,6 @@ Mazedonien
 30. Juni
 2005
 15. November 2012 B
-19. April
-2002
 
 3. November 2005
 9. März
@@ -1182,6 +1182,7 @@ Mazedonien
 10. Dezember 2007
 5. August
 2009
+17. Dezember 2013
 28. Februar
 2006
 9. März
@@ -1196,14 +1197,12 @@ Mazedonien
 2004
 30. September 2005
 15. November 2012
-9. März
-2004
 
 6
 
-AS 2005 149 4787, 2007 431, 2008 4125, 2010 845 und 2013 279.Eine aktualisierte
-Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+Diese Veröffentlichung ergänzt die früheren in AS 2005 149 4787, 2007 431, 2008 4125,
+2010 845, 2013 279 und 2015 1227. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 19
 
@@ -1215,11 +1214,15 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Marokko
+Mazedonien
 Mexiko
 Montenegro
+Neuseelandb
 Nicaragua
 Niederlande
 Niger
@@ -1238,6 +1241,7 @@ Serbien
 Slowakei
 Slowenien
 Spanien
+Südafrika
 Tadschikistan
 Tschechische Republik
 Ungarn
@@ -1245,10 +1249,15 @@ Uruguay
 Vereinigte Staaten*
 Zypern
 
+5. Dezember 2013
+19. April
+2002
 7. Oktober
 2003 B
 26. April
 2007 N
+23. Oktober
+2013 B
 1. Juni
 2001 B
 30. Januar
@@ -1282,6 +1291,8 @@ Zypern
 2004 B
 6. Juli
 2001
+11. Februar
+2015 B
 21. Februar
 2006 B
 8. Juni
@@ -1295,10 +1306,16 @@ Zypern
 16. Mai
 2001
 
+5. März
+2014
+9. März
+2004
 9. März
 2004
 3. Juni
 2006
+23. Januar
+2014
 9. März
 2004
 30. April
@@ -1333,6 +1350,8 @@ Zypern
 2004
 9. März
 2004
+11. Mai
+2015
 21. Mai
 2006
 8. September 2007
@@ -1347,13 +1366,18 @@ Zypern
 
 *
 
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
+Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und
+Kultur (UNESCO): http://portal.unesco.org (siehe «Resources/Conventions») eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+
 a
 
-20
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org (siehe
-«conventions & recommandations») eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Beitritt mit sofortiger Anwendung gemäss Art. 44 des Protokolls.
+
+b
+
+Das Protokoll gilt nicht für Tokelau.
+
+20

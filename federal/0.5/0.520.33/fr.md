@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Deuxième Protocole du 26 mars 1999 relatif à la Convention de la Haye de 1954 pour la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2012-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20121127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20121127-fr-pdf-a.pdf"
+version: "2015-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20150415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20150415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvé par l’Assemblée fédérale le 19 mars 20041
 Instrument de ratification déposé par la Suisse le 9 juillet 2004
 Entré en vigueur pour la Suisse le 9 octobre 2004
 
-(Etat le 27
+(Etat le 15
 
-novembre 2012)
+avril 2015)
 
 Les Parties,
 conscientes de la nécessité d’améliorer la protection des biens culturels en cas de
@@ -143,7 +143,7 @@ a)
 l’application des dispositions du chap. I de la Convention et du chap. 2 du
 présent Protocole;
 
-Conv. de la Haye. 2e Prot.
+Protection des biens cultutrels en cas de conflit armé. Deuxième Prot. de La Haye
 
 b)
 
@@ -278,7 +278,7 @@ toute transformation, ou changement d’utilisation, de biens culturels visant �
 dissimuler ou à détruire des éléments de témoignage de caractère culturel,
 historique ou scientifique.
 
-Conv. de la Haye. 2e Prot.
+Protection des biens cultutrels en cas de conflit armé. Deuxième Prot. de La Haye
 
 0.520.33
 
@@ -331,18 +331,19 @@ d’inviter une Partie à demander l’inscription de ce bien culturel sur la Li
 une souveraineté ou une juridiction revendiqué par plus d’un Etat, ni l’inscription
 d’un tel bien, ne portent en aucune manière préjudice aux droits des parties au différend.
 (5) Lorsque le Comité a reçu une demande d’inscription sur la Liste, il en informe
-toutes les Parties. Les Parties peuvent soumettre au Comité, dans un délai de soixante jours, leurs représentations relatives à une telle demande. Ces représentations
-seront fondées seulement sur les critères mentionnés à l’art. 10. Elles doivent être
-spécifiques et porter sur les faits. Le Comité examine ces représentations en fournissant à la Partie qui demande l’inscription l’occasion de répondre avant de prendre sa
-décision. Lorsque de telles représentations ont été soumises au Comité, la décision
+toutes les Parties. Les Parties peuvent soumettre au Comité, dans un délai de
+soixante jours, leurs représentations relatives à une telle demande. Ces représentations seront fondées seulement sur les critères mentionnés à l’art. 10. Elles doivent
+être spécifiques et porter sur les faits. Le Comité examine ces représentations en
+fournissant à la Partie qui demande l’inscription l’occasion de répondre avant de
+prendre sa décision. Lorsque de telles représentations ont été soumises au Comité, la
 5
 
 0.520.33
 
 Protection des biens culturels
 
-quant à l’inscription sur la Liste est prise, nonobstant l’art. 26, à la majorité des
-quatre cinquièmes des membres du Comité présents et votant.
+décision quant à l’inscription sur la Liste est prise, nonobstant l’art. 26, à la majorité
+des quatre cinquièmes des membres du Comité présents et votant.
 (6) En statuant sur une demande, le Comité devrait demander l’avis d’organisations
 gouvernementales et non gouvernementales, ainsi que d’experts individuels.
 (7) La décision d’octroyer ou de refuser la protection renforcée peut seulement être
@@ -395,7 +396,7 @@ a)
 cette attaque est le seul moyen pratiquement possible de mettre fin à
 l’utilisation de ce bien envisagée au par. 1 al. b);
 
-Conv. de la Haye. 2e Prot.
+Protection des biens cultutrels en cas de conflit armé. Deuxième Prot. de La Haye
 
 0.520.33
 
@@ -410,8 +411,8 @@ c)
 à moins que les circonstances ne le permettent pas, en raison des exigences
 de la légitime défense immédiate:
 i) l’ordre d’attaquer est donné au niveau le plus élevé du commandement
-opérationnel;
-ii) un avertissement a été donné aux forces adverses, par des moyens efficaces, leur enjoignant de mettre fin à l’utilisation visée au par. 1, al. b);
+opérationnel,
+ii) un avertissement a été donné aux forces adverses, par des moyens efficaces, leur enjoignant de mettre fin à l’utilisation visée au par. 1, al. b),
 et
 iii) un délai raisonnable est accordé aux forces adverses pour redresser la
 situation.
@@ -469,8 +470,8 @@ l’objet d’une attaque;
 
 e)
 
-le vol, le pillage ou le détournement de biens culturels protégés par la
-Convention, et les actes de vandalisme dirigés contre des biens culturels protégés par la Convention.
+le vol, le pillage ou le détournement de biens culturels protégés par la Convention, et les actes de vandalisme dirigés contre des biens culturels protégés
+par la Convention.
 
 (2) Chaque Partie adopte les mesures qui pourraient être nécessaires pour incriminer
 dans son droit interne les infractions visées au présent article et réprimer de telles
@@ -525,7 +526,7 @@ aux règles pertinentes du droit international.
 
 8
 
-Conv. de la Haye. 2e Prot.
+Protection des biens cultutrels en cas de conflit armé. Deuxième Prot. de La Haye
 
 0.520.33
 
@@ -618,7 +619,7 @@ l’art. 15.
 
 10
 
-Conv. de la Haye. 2e Prot.
+Protection des biens cultutrels en cas de conflit armé. Deuxième Prot. de La Haye
 
 0.520.33
 
@@ -744,7 +745,7 @@ des Parties.
 
 12
 
-Conv. de la Haye. 2e Prot.
+Protection des biens cultutrels en cas de conflit armé. Deuxième Prot. de La Haye
 
 0.520.33
 
@@ -794,10 +795,10 @@ les contributions volontaires des Parties;
 b)
 
 les contributions, dons ou legs émanant:
-i) d’autres Etats;
+i) d’autres Etats,
 ii) de l’UNESCO ou des autres organisations du système des Nations
-Unies;
-iii) des autres organisations intergouvernementales ou non gouvernementales;
+Unies,
+iii) des autres organisations intergouvernementales ou non gouvernementales,
 iv) des organismes publics ou privés ou des personnes privées;
 
 13
@@ -876,7 +877,7 @@ visées à l’art. 10.
 
 RS 0.120
 
-Conv. de la Haye. 2e Prot.
+Protection des biens cultutrels en cas de conflit armé. Deuxième Prot. de La Haye
 
 0.520.33
 
@@ -982,7 +983,7 @@ auprès du Directeur général.
 
 16
 
-Conv. de la Haye. 2e Prot.
+Protection des biens cultutrels en cas de conflit armé. Deuxième Prot. de La Haye
 
 Art. 42
 
@@ -1050,11 +1051,11 @@ contractantes.
 
 18
 
+Protection des biens cultutrels en cas de conflit armé. Deuxième Prot. de La Haye
+
 0.520.33
 
-Conv. de la Haye. 2e Prot.
-
-Champ d’application le 27 novembre 20125
+Champ d’application le 15 avril 20155
 Etats parties
 
 Ratification
@@ -1063,6 +1064,7 @@ Déclaration de
 succession (S)
 
 Allemagne
+Afrique du Sud
 Arabie Saoudite
 Argentine
 Arménie
@@ -1077,6 +1079,7 @@ Bénin
 Bosnie et Herzégovine
 Brésil
 Bulgarie
+Cambodge
 Canada
 Chili
 Chypre
@@ -1098,9 +1101,9 @@ Guinée équatoriale
 Honduras
 Hongrie
 Iran*
-Italie
 
 25 novembre
+11 février
 6 novembre
 7 janvier
 18 mai
@@ -1115,6 +1118,7 @@ Italie
 22 mai
 23 septembre
 14 juin
+17 septembre
 29 novembre
 11 septembre
 16 mai
@@ -1136,13 +1140,13 @@ Italie
 26 janvier
 26 octobre
 24 mai
-10 juillet
 
 5
 
 Entrée en vigueur
 
 2009
+2015 A
 2007 A
 2002 A
 2006
@@ -1157,6 +1161,7 @@ Entrée en vigueur
 2009 A
 2005 A
 2000
+2013
 2005 A
 2008 A
 2001
@@ -1178,9 +1183,9 @@ Entrée en vigueur
 2003 A
 2005
 2005 A
-2009
 
 25 février
+11 mai
 6 février
 9 mars
 18 août
@@ -1195,6 +1200,7 @@ Entrée en vigueur
 22 août
 23 décembre
 9 mars
+17 décembre
 28 février
 11 décembre
 9 mars
@@ -1216,9 +1222,9 @@ Entrée en vigueur
 9 mars
 26 janvier
 24 août
-10 octobre
 
 2010
+2015
 2008
 2004
 2006
@@ -1233,6 +1239,7 @@ Entrée en vigueur
 2009
 2005
 2004
+2013
 2006
 2008
 2004
@@ -1254,9 +1261,8 @@ Entrée en vigueur
 2004
 2006
 2005
-2009
 
-RO 2005 149 4787, 2007 431, 2008 4125, 2010 845, 2013 279.
+RO 2005 149 4787, 2007 431, 2008 4125, 2010 845, 2013 279, 2015 1227.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1273,6 +1279,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Italie
 Japon
 Jordanie
 Libye
@@ -1280,11 +1287,13 @@ Lituanie
 Luxembourg
 Macédoine
 Malia
+Maroc
 Mexique
 Monténégro
 Nicaragua
 Niger
 Nigéria
+Nouvelle-Zélandeb
 Oman
 Panama
 Paraguay
@@ -1302,6 +1311,7 @@ Suisse
 Tadjikistan
 Uruguay
 
+10 juillet
 10 septembre
 5 mai
 20 juillet
@@ -1309,11 +1319,13 @@ Uruguay
 30 juin
 19 avril
 15 novembre
+5 décembre
 7 octobre
 26 avril
 1er juin
 16 juin
 21 octobre
+23 octobre
 16 mai
 8 mars
 9 novembre
@@ -1331,14 +1343,9 @@ Uruguay
 21 février
 3 janvier
 
-*
-
-a
-
-20
-
 Entrée en vigueur
 
+2009
 2007
 2009 A
 2001 A
@@ -1346,11 +1353,13 @@ Entrée en vigueur
 2005
 2002
 2012 A
+2013
 2003 A
 2007 S
 2001 A
 2006 A
 2005
+2013 A
 2011
 2001 A
 2004 A
@@ -1368,6 +1377,7 @@ Entrée en vigueur
 2006 A
 2007 A
 
+10 octobre
 10 décembre
 5 août
 9 mars
@@ -1375,11 +1385,13 @@ Entrée en vigueur
 30 septembre
 9 mars
 15 novembre
+5 mars
 9 mars
 3 juin
 9 mars
 16 septembre
 21 janvier
+23 janvier
 16 août
 9 mars
 9 février
@@ -1397,6 +1409,7 @@ Entrée en vigueur
 21 mai
 3 avril
 
+2009
 2007
 2009
 2004
@@ -1404,11 +1417,13 @@ Entrée en vigueur
 2005
 2004
 2012
+2014
 2004
 2006
 2004
 2006
 2006
+2014
 2011
 2004
 2005
@@ -1426,10 +1441,13 @@ Entrée en vigueur
 2006
 2007
 
-Réserves et déclarations
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations
-Unies pour l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voir
-«conventions et recommandations») ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
-Adhésion avec application à effet immédiat selon art. 44 du protocole.
+* Réserves et déclarations
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour
+l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voir
+«Ressources/Conventions») ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+a Adhésion avec application à effet immédiat selon art. 44 du protocole.
+b Le protocole ne s’applique pas à Tokélaou.
+
+20

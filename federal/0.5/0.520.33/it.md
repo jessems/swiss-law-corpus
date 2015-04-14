@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Secondo Protocollo del 26 marzo 1999 relativo alla Convenzione dell'Aia del 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2012-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20121127/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20121127-it-pdf-a.pdf"
+version: "2015-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20150415/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20150415-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,14 +21,15 @@ Approvato dall’Assemblea federale il 19 marzo 20042
 Strumento di ratifica depositato dalla Svizzera il 9 luglio 2004
 Entrato in vigore per la Svizzera il 9 ottobre 2004
 
-(Stato 27 novembre 2012)
+(Stato 15 aprile 2015)
 
 Le Parti,
 coscienti della necessità di migliorare la protezione dei beni culturali in caso di
 conflitto armato e di allestire un sistema rafforzato di protezione a favore di beni
 culturali specialmente designati;
 riaffermando l’importanza delle disposizioni della Convenzione per la protezione dei
-beni culturali in caso di conflitto armato adottata all’Aia il 14 maggio 19543 e sottolineando la necessità di completarle con misure che ne rafforzino l’attuazione;
+beni culturali in caso di conflitto armato adottata all’Aia il 14 maggio 1954 3 e
+sottolineando la necessità di completarle con misure che ne rafforzino l’attuazione;
 desiderose di offrire alle Alte Parti contraenti della Convenzione un mezzo per
 partecipare più strettamente alla protezione dei beni culturali in caso di conflitto
 armato attuando procedure adeguate;
@@ -57,24 +58,24 @@ c)
 «Convenzione», la Convenzione per la protezione dei beni culturali in caso di
 conflitto armato, adottata all’Aia il 14 maggio 1954;
 
+d)
+
+«Alta Parte contraente», uno Stato parte alla Convenzione;
+
 RU 2005 149; FF 2003 5299
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
-2
+Dal testo originale francese.
 RU 2005 147
-3
 RS 0.520.3
+
+1
+2
+3
 
 1
 
 0.520.33
 
 Protezione dei beni culturali
-
-d)
-
-«Alta Parte contraente», uno Stato parte alla Convenzione;
 
 e)
 
@@ -134,23 +135,26 @@ Relazione tra il capitolo 3 e altre disposizioni della Convenzione e del
 presente Protocollo
 
 L’applicazione delle disposizioni del capitolo 3 del presente Protocollo non pregiudica:
-a)
 
 2
+
+a)
 
 l’applicazione delle disposizioni del capitolo I della Convenzione e del
 capitolo 2 del presente Protocollo;
 
-Secondo Prot. alla Conv. dell’Aia
-
 b)
-
-0.520.33
 
 l’applicazione del capitolo II della Convenzione sia tra le Parti al presente
 Protocollo sia tra una Parte e uno Stato che accetta e applica il presente
 Protocollo conformemente all’articolo 3 paragrafo 2, tenendo presente che se
 un bene culturale è posto sia sotto la protezione speciale sia sotto la protezione
+
+Protezione dei beni culturali in caso di conflitto armato.
+Secondo Prot. dell’Aia
+
+0.520.33
+
 rafforzata sono applicabili solo le disposizioni relative alla protezione rafforzata.
 
 Capitolo 2: Disposizioni generali concernenti la protezione
@@ -280,7 +284,8 @@ ogni trasformazione o cambiamento di utilizzazione di beni culturali volti a
 dissimulare o a distruggere testimonianze di carattere culturale, storico o
 scientifico.
 
-Secondo Prot. alla Conv. dell’Aia
+Protezione dei beni culturali in caso di conflitto armato.
+Secondo Prot. dell’Aia
 
 0.520.33
 
@@ -335,7 +340,6 @@ fondate unicamente sui criteri menzionati nell’articolo 10. Devono essere spec
 riguardare i fatti. Il Comitato le esamina fornendo alla Parte che chiede l’iscrizione di
 un bene nell’Elenco l’occasione di rispondere prima di decidere. Una volta sottoposte
 le osservazioni al Comitato, la decisione riguardo all’iscrizione nell’Elenco è presa,
-
 5
 
 0.520.33
@@ -392,7 +396,8 @@ a)
 questo attacco è il solo mezzo praticamente possibile per porre fine
 all’utilizzazione di questo bene secondo il paragrafo 1 comma b);
 
-Secondo Prot. alla Conv. dell’Aia
+Protezione dei beni culturali in caso di conflitto armato.
+Secondo Prot. dell’Aia
 
 0.520.33
 
@@ -521,7 +526,8 @@ persona nei confronti della quale è avviata una procedura in virtù della Conve
 del presente Protocollo beneficia della garanzia di un trattamento e di un procedimento equi, in tutte le fasi della procedura, conformemente al diritto interno e al
 8
 
-Secondo Prot. alla Conv. dell’Aia
+Protezione dei beni culturali in caso di conflitto armato.
+Secondo Prot. dell’Aia
 
 0.520.33
 
@@ -624,7 +630,8 @@ non influisce sullo statuto giuridico delle parti in conflitto.
 (7) L’UNESCO può offrire i suoi servizi alle parti in conflitto.
 10
 
-Secondo Prot. alla Conv. dell’Aia
+Protezione dei beni culturali in caso di conflitto armato.
+Secondo Prot. dell’Aia
 
 0.520.33
 
@@ -751,7 +758,8 @@ Croce Rossa (CICR).
 
 12
 
-Secondo Prot. alla Conv. dell’Aia
+Protezione dei beni culturali in caso di conflitto armato.
+Secondo Prot. dell’Aia
 
 Art. 28
 
@@ -838,7 +846,8 @@ integrano nei loro regolamenti militari orientamenti e istruzioni sulla protezio
 b)
 
 elaborano e attuano, in cooperazione con l’UNESCO e le organizzazioni
-governative e non governative competenti, programmi d’istruzione e di educazione in tempo di pace;
+governative e non governative competenti, programmi d’istruzione e di
+educazione in tempo di pace;
 
 c)
 
@@ -884,7 +893,8 @@ preparatorie da adottare per assicurare la tutela dei beni culturali, le misure 
 
 RS 0.120
 
-Secondo Prot. alla Conv. dell’Aia
+Protezione dei beni culturali in caso di conflitto armato.
+Secondo Prot. dell’Aia
 
 0.520.33
 
@@ -934,14 +944,16 @@ Traduzioni e rapporti
 
 (1) Le Parti traducono il presente Protocollo nelle lingue ufficiali del loro Paese e
 trasmettono le traduzioni ufficiali al Direttore generale.
-(2) Ogni quattro anni, le Parti sottopongono al Comitato un rapporto sull’attuazione
-del presente Protocollo.
+
 15
 
 0.520.33
-Art. 38
 
 Protezione dei beni culturali
+
+(2) Ogni quattro anni, le Parti sottopongono al Comitato un rapporto sull’attuazione
+del presente Protocollo.
+Art. 38
 
 Responsabilità degli Stati
 
@@ -986,7 +998,15 @@ Entrata in vigore
 di ratifica, accettazione, approvazione o adesione.
 (2) Successivamente entra in vigore, per ogni Parte, tre mesi dopo il deposito del suo
 strumento di ratifica, accettazione, approvazione o adesione.
+
+16
+
+Protezione dei beni culturali in caso di conflitto armato.
+Secondo Prot. dell’Aia
+
 Art. 44
+
+0.520.33
 
 Entrata in vigore in situazioni di conflitto armato
 
@@ -994,13 +1014,7 @@ Le condizioni previste negli articoli 18 e 19 della Convenzione danno effetto im
 quest’ultimo, depositate dalle parti in conflitto, prima o dopo l’inizio delle ostilità o
 dell’occupazione. In questi casi, il Direttore generale trasmette, per la via più rapida,
 le comunicazioni previste nell’articolo 46.
-16
-
-Secondo Prot. alla Conv. dell’Aia
-
 Art. 45
-
-0.520.33
 
 Disdetta
 
@@ -1038,11 +1052,13 @@ copie del quale, certificate conformi, saranno rimesse a tutte le Alte Parti con
 
 Protezione dei beni culturali
 
-Campo d'applicazione il 27 novembre 20125
+Campo d’applicazione il 15 aprile 20155
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Arabia Saudita
 Argentina
@@ -1058,6 +1074,7 @@ Benin
 Bosnia ed Erzegovina
 Brasile
 Bulgaria
+Cambogia
 Canada
 Ceca, Repubblica
 Cile
@@ -1081,8 +1098,6 @@ Guatemala
 Guinea equatoriale
 Honduras
 Iran*
-Italia
-Libia
 
 6 novembre
 7 gennaio
@@ -1098,6 +1113,7 @@ Libia
 22 maggio
 23 settembre
 14 giugno
+17 settembre
 29 novembre
 8 giugno
 11 settembre
@@ -1121,8 +1137,6 @@ Libia
 19 novembre
 26 gennaio
 24 maggio
-10 luglio
-20 luglio
 
 5
 
@@ -1144,6 +1158,7 @@ Entrata in vigore
 2009 A
 2005 A
 2000
+2013
 2005 A
 2007 A
 2008 A
@@ -1167,8 +1182,6 @@ Entrata in vigore
 2003 A
 2003 A
 2005 A
-2009
-2001 A
 
 6 febbraio
 9 marzo
@@ -1184,6 +1197,7 @@ Entrata in vigore
 22 agosto
 23 dicembre
 9 marzo
+17 dicembre
 28 febbraio
 8 settembre
 11 dicembre
@@ -1207,8 +1221,6 @@ Entrata in vigore
 9 marzo
 9 marzo
 24 agosto
-10 ottobre
-9 marzo
 
 2008
 2004
@@ -1224,6 +1236,7 @@ Entrata in vigore
 2009
 2005
 2004
+2013
 2006
 2007
 2008
@@ -1247,31 +1260,36 @@ Entrata in vigore
 2004
 2004
 2005
-2009
-2004
 
-RU 2005 149 4787, 2007 431, 2008 4125, 2010 845 e 2013 279.
+RU 2005 149 4787, 2007 431, 2008 4125, 2010 845, 2013 279 e 2015 1227.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
 0.520.33
 
-Secondo Prot. alla Conv. dell’Aia
+Protezione dei beni culturali in caso di conflitto armato.
+Secondo Prot. dell’Aia
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Italia
+Libia
 Lituania
 Lussemburgo
 Macedonia
 Malia
+Marocco
 Messico
 Montenegro
 Nicaragua
 Niger
 Nigeria
+Nuova Zelandab
 Oman
 Paesi Bassi
 Panama
@@ -1285,20 +1303,25 @@ Slovacchia
 Slovenia
 Spagna
 Stati Uniti*
+Sudafrica
 Svizzera
 Tagikistan
 Ungheria
 Uruguay
 
+10 luglio
+20 luglio
 13 marzo
 30 giugno
 19 aprile
 15 novembre
+5 dicembre
 7 ottobre
 26 aprile
 1° giugno
 16 giugno
 21 ottobre
+23 ottobre
 16 maggio
 30 gennaio
 8 marzo
@@ -1312,6 +1335,7 @@ Uruguay
 13 aprile
 6 luglio
 13 marzo
+11 febbraio
 9 luglio
 21 febbraio
 26 ottobre
@@ -1320,18 +1344,23 @@ Uruguay
 *
 
 a
+b
 
 Entrata in vigore
 
+2009
+2001 A
 2002 A
 2005
 2002
 2012 A
+2013
 2003 A
 2007 S
 2001 A
 2006 A
 2005
+2013 A
 2011
 2007
 2001 A
@@ -1345,20 +1374,25 @@ Entrata in vigore
 2004 A
 2001
 2009
+2015 A
 2004
 2006 A
 2005
 2007 A
 
+10 ottobre
+9 marzo
 9 marzo
 30 settembre
 9 marzo
 15 novembre
+5 marzo
 9 marzo
 3 giugno
 9 marzo
 16 settembre
 21 gennaio
+23 gennaio
 16 agosto
 30 aprile
 9 marzo
@@ -1372,20 +1406,25 @@ Entrata in vigore
 13 luglio
 9 marzo
 13 marzo
+11 maggio
 9 ottobre
 21 maggio
 26 gennaio
 3 aprile
 
+2009
+2004
 2004
 2005
 2004
 2012
+2014
 2004
 2006
 2004
 2006
 2006
+2014
 2011
 2007
 2004
@@ -1399,6 +1438,7 @@ Entrata in vigore
 2004
 2004
 2009
+2015
 2004
 2006
 2006
@@ -1407,10 +1447,10 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
 essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione,
-la scienza e la cultura (UNESCO): http://portal.unesco.org
-(vedi «conventions et recommandations») oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Adesione con applicazione che da effetto immediato nel senso dell’art. 44 del Prot..
+la scienza e la cultura (UNESCO): http://portal.unesco.org (vedi «conventions et recommandations») oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
+Sezione Trattati internazionali, 3003 Berna.
+Adesione con applicazione che da effetto immediato nel senso dell’art. 44 del Prot.
+Il Prot. non si applica a Tokelau.
 
 19
 
