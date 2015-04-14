@@ -4,8 +4,8 @@ sr: "0.520.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045"
 title: "Convenzione dell'Aia del 14 maggio 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2010-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20100218/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20100218-it-pdf-a.pdf"
+version: "2015-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20150415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20150415-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,25 +21,24 @@ Approvata dall’Assemblea federale il 15 marzo 19622
 Istrumento di ratificazione depositato dalla Svizzera il 15 maggio 1962
 Entrata in vigore per la Svizzera il 15 agosto 1962
 
-(Stato 18 febbraio 2010)
+(Stato 15 aprile 2015)
 
 Le Alte Parti contraenti,
-Riscontrato che i beni culturali hanno subito gravi danni nel corso degli ultimi
-conflitti e che, a cagione dello sviluppo della tecnica della guerra, essi sono vieppiù
+riscontrato che i beni culturali hanno subito gravi danni nel corso degli ultimi conflitti e che, a cagione dello sviluppo della tecnica della guerra, essi sono vieppiù
 minacciati di distruzione;
-Convinte che i danni recati ai beni culturali, qualunque sia il popolo cui appartengano, pregiudicano il patrimonio culturale dell’umanità intera, poiché ogni popolo
+convinte che i danni recati ai beni culturali, qualunque sia il popolo cui appartengano, pregiudicano il patrimonio culturale dell’umanità intera, poiché ogni popolo
 contribuisce alla cultura mondiale;
-Considerato che la conservazione del patrimonio culturale è di grande importanza
-per tutti i popoli del mondo e che interessa assicurarne la protezione internazionale;
-Guidate dai principi su cui fondasi la protezione dei beni culturali in caso di conflitto
+considerato che la conservazione del patrimonio culturale è di grande importanza per
+tutti i popoli del mondo e che interessa assicurarne la protezione internazionale;
+guidate dai principi su cui fondasi la protezione dei beni culturali in caso di conflitto
 armato, stabiliti nelle convenzioni dell’Aia del 18993 e del 19074 e nel Patto di
 Washington del 15 aprile 19355;
-Considerato che, per essere efficace, la protezione dì detti beni deve essere ordinata
+considerato che, per essere efficace, la protezione dì detti beni deve essere ordinata
 fin dal tempo di pace con misure sia nazionali sia internazionali;
-Risolute di prendere tutte le disposizioni possibili per proteggere i beni culturali;
-Hanno convenuto le disposizioni seguenti:
+risolute di prendere tutte le disposizioni possibili per proteggere i beni culturali,
+hanno convenuto le disposizioni seguenti:
 
-Capitolo I
+Capitolo I:
 Disposizioni generali concernenti la protezione
 Art. 1
 
@@ -47,11 +46,14 @@ Definizione di bene culturale
 
 Ai fini della presente Convenzione, sono considerati beni culturali, qualunque ne sia
 l’origine o il proprietario:
+a)
+
+i beni, mobili o immobili, che siano di grande importanza per il patrimonio
+culturale dei popoli, come i monumenti architettonici, artistici o storici, reli-
 
 RU 1962 1045; FF 1961 II 1204 ediz. ted. 1197 ediz. franc.
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1962 1043
 3
@@ -67,14 +69,10 @@ La Svizzera non è Stato partecipante di questo Patto.
 
 Protezione dei beni culturali
 
-a)
-
-i beni, mobili o immobili, che siano di grande importanza per il patrimonio
-culturale dei popoli, come i monumenti architettonici, artistici o storici, religiosi o laici, i luoghi archeologici, gli insiemi di costruzioni che, come tali,
+giosi o laici, i luoghi archeologici, gli insiemi di costruzioni che, come tali,
 offrono un interesse storico o artistico, le opere d’arte, i manoscritti, libri e
 altri oggetti d’interesse artistico, storico o archeologico, le collezioni scientifiche e le collezioni importanti di libri, di archivi o di riproduzioni di tali
 beni;
-
 b)
 
 gli edifici destinati principalmente e realmente a conservare o esporre i beni
@@ -120,7 +118,7 @@ applicato le misure di tutela, prescritte nell’articolo 3.
 
 2
 
-Convenzione dell’Aia
+Protezione dei beni culturali in caso di conflitto armato. Conv. dell’Aia
 
 Art. 5
 
@@ -151,16 +149,14 @@ Art. 7
 Misure militari
 
 1. Le Alte Parti contraenti si obbligano a introdurre, fin dal tempo di pace, nei
-regolamenti o istruzioni per le loro truppe, disposizioni atte ad assicurare
-l’osservanza della presente Convenzione, e ad inculcare fin dal tempo di pace, nel
-personale delle loro forze armate, uno spirito di rispetto verso le culture e i beni
-culturali di tutti i popoli.
+regolamenti o istruzioni per le loro truppe, disposizioni atte ad assicurare l’osservanza della presente Convenzione, e ad inculcare fin dal tempo di pace, nel personale delle loro forze armate, uno spirito di rispetto verso le culture e i beni culturali di
+tutti i popoli.
 2. Esse si obbligano a predisporre o istituire, sin dal tempo di pace, nell’ambito
 delle proprie forze armate, servizi o personale specializzati, aventi il compito di
 assicurare il rispetto dei beni culturali e di collaborare con le autorità civili incaricate
 della loro tutela.
 
-Capitolo II
+Capitolo II:
 Protezione speciale
 Art. 8
 
@@ -226,7 +222,7 @@ internazionale in conformità del Regolamento di esecuzione7.
 RS 0.520.31
 RS 0.520.31
 
-Convenzione dell’Aia
+Protezione dei beni culturali in caso di conflitto armato. Conv. dell’Aia
 
 Art. 11
 
@@ -245,17 +241,16 @@ Tale necessità può essere accertata soltanto dal comandante di una formazione 
 importanza pari o superiore a quella di una divisione. Quando le circostanze lo
 permettano, la decisione di sospendere l’immunità è notificata per tempo alla Parte
 avversa.
-3. La Parte che sospende l’immunità deve, nel più breve termine possibile, informare per iscritto il Commissario generale per i beni culturali previsto dal Regolamento
-di esecuzione8, indicandone i motivi.
+3. La Parte che sospende l’immunità deve, nel più breve termine possibile, informare per iscritto il Commissario generale per i beni culturali previsto dal Regolamento di esecuzione8, indicandone i motivi.
 
-Capitolo III
+Capitolo III:
 Trasporto dei beni culturali
 Art. 12
 
 Trasporto sotto protezione speciale
 
-1. Il trasporto destinato esclusivamente al trasferimento di beni culturali, sia nell’interno di un territorio, sia in un altro territorio, può, a richiesta dell’Alta Parte contraente interessata, essere operato sotto protezione speciale, alle condizioni previste nel
-Regolamento d’esecuzione9.
+1. Il trasporto destinato esclusivamente al trasferimento di beni culturali, sia nell’interno di un territorio, sia in un altro territorio, può, a richiesta dell’Alta Parte contraente interessata, essere operato sotto protezione speciale, alle condizioni previste
+nel Regolamento d’esecuzione9.
 2. Il trasporto sotto protezione speciale avverrà sotto la vigilanza internazionale
 prevista dal Regolamento d’esecuzione e sarà provveduto del contrassegno definito
 nell’articolo 16.
@@ -301,7 +296,7 @@ i mezzi di trasporto esclusivamente adoperati per il trasferimento di tali beni.
 2. Le disposizioni del presente articolo non limitano punto il diritto di visita e di
 controllo.
 
-Capitolo IV
+Capitolo IV:
 Del personale
 Art. 15
 
@@ -312,7 +307,7 @@ con le esigenze della sicurezza, essere risparmiato nell’interesse dei medesim
 esso e i beni culturali di cui risponde cadono in potere della parte avversa, deve poter
 continuare nell’esercizio delle sue funzioni.
 
-Capitolo V
+Capitolo V:
 Contrassegno
 Art. 16
 
@@ -328,21 +323,22 @@ Art. 17
 Uso del contrassegno
 
 1. Il contrassegno ripetuto tre volte può essere adoperato soltanto per:
-a.
 
 6
 
+a.
+
 i beni culturali immobili sotto protezione speciale;
-
-Convenzione dell’Aia
-
-0.520.3
 
 b.
 
 i trasporti di beni culturali, nelle condizioni previste negli articoli 12 e 13;
 
+Protezione dei beni culturali in caso di conflitto armato. Conv. dell’Aia
+
 c.
+
+0.520.3
 
 i rifugi improvvisati, nelle condizioni previste nel Regolamento d’esecuzione10.
 
@@ -371,7 +367,7 @@ sia lo scopo, un contrassegno che gli assomigli.
 unitamente all’approvazione datata e firmata dall’autorità competente dell’Alta Parte
 contraente.
 
-Capitolo VI
+Capitolo VI:
 Campo d’applicazione della Convenzione
 Art. 18
 
@@ -392,7 +388,8 @@ Conflitti non internazionali
 Parti contraenti, ognuna delle parti in conflitto sarà tenuta ad applicare almeno
 quelle disposizioni della presente Convenzione che si riferiscono al rispetto dei beni
 culturali.
-
+2. Le parti in conflitto si sforzeranno di mettere in vigore mediante accordi speciali
+tutto o parte delle altre disposizioni della presente Convenzione.
 10
 
 RS 0.520.31
@@ -403,18 +400,16 @@ RS 0.520.31
 
 Protezione dei beni culturali
 
-2. Le parti in conflitto si sforzeranno di mettere in vigore mediante accordi speciali
-tutto o parte delle altre disposizioni della presente Convenzione.
 3. L’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura
 può offrire i suoi servigi alle parti in conflitto.
 4. L’applicazione delle disposizioni che precedono non avrà effetto sullo stato
 giuridico delle parti in conflitto.
 
-Capitolo VII
+Capitolo VII:
 Esecuzione della Convenzione
 Art. 20
 
-Regolamento di esecuzione
+Reglamento di esecuzione
 
 Le norme d’applicazione della presente Convenzione sono stabilite nel Regolamento
 d’esecuzione11, che ne è parte integrante.
@@ -448,7 +443,8 @@ Art. 23
 Concorso dell’Unesco
 
 1. Le Alte Parti contraenti possono valersi della collaborazione tecnica dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura sia per
-11
+ordinare la protezione dei loro beni culturali sia per ogni altro problema derivante
+dalla applicazione della presente Convenzione e del suo Regolamento d’esecu11
 12
 13
 
@@ -458,12 +454,11 @@ RS 0.520.31
 RS 0.520.31
 RS 0.520.31
 
-Convenzione dell’Aia
+Protezione dei beni culturali in caso di conflitto armato. Conv. dell’Aia
 
 0.520.3
 
-ordinare la protezione dei loro beni culturali sia per ogni altro problema derivante
-dalla applicazione della presente Convenzione e del suo Regolamento d’esecuzione14. L’Organizzazione collabora nei limiti del suo programma e delle sue possibilità.
+zione14. L’Organizzazione collabora nei limiti del suo programma e delle sue possibilità.
 2. A questo riguardo l’Organizzazione può presentare proposte alle Alte Parti contraenti.
 Art. 24
 
@@ -501,11 +496,14 @@ Adunanze
 scienza e la cultura può, con l’approvazione del Consiglio esecutivo, convocare delle
 adunanze di rappresentanti delle Alte Parti contraenti. Egli è tenuto a convocarle
 quando siano domandate da almeno un quinto delle Alte Parti contraenti.
+2. Salvo ogni altro ufficio conferitole dalla presente Convenzione o dal suo Regolamento d’esecuzione17, l’adunanza ha il compito di studiare i problemi d’applicazione di questi atti e fare delle raccomandazioni in proposito.
 
 14
 15
 16
+17
 
+RS 0.520.31
 RS 0.520.31
 RS 0.520.31
 RS 0.520.31
@@ -516,7 +514,6 @@ RS 0.520.31
 
 Protezione dei beni culturali
 
-2. Salvo ogni altro ufficio conferitole dalla presente Convenzione o dal suo Regolamento d’esecuzione17, l’adunanza ha il compito di studiare i problemi d’applicazione di questi atti e fare delle raccomandazioni in proposito.
 3. L’adunanza può inoltre imprendere la revisione della Convenzione e del suo
 Regolamento d’esecuzione, conformemente alle disposizioni dell’articolo 39, se sia
 rappresentata la maggioranza delle Alte Parti contraenti.
@@ -560,17 +557,6 @@ Adesione
 A contare dal giorno dell’entrata in vigore, la presente Convenzione sarà aperta
 all’adesione di tutti gli Stati, indicati nell’articolo 30, che non l’abbiano firmata, e a
 quella di ogni altro Stato invitato ad aderirvi dal Consiglio esecutivo dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura. L’adesione
-
-17
-
-10
-
-RS 0.520.31
-
-Convenzione dell’Aia
-
-0.520.3
-
 si opera con il deposito di uno strumento d’adesione presso il Direttore generale
 dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura.
 Art. 33
@@ -579,12 +565,18 @@ Entrata in vigore
 
 1. La presente Convenzione entrerà in vigore tre mesi dopo il deposito di cinque
 strumenti di ratificazione.
+10
+
+Protezione dei beni culturali in caso di conflitto armato. Conv. dell’Aia
+
+0.520.3
+
 2. Successivamente, essa entrerà in vigore per ogni Alta Parte contraente, tre mesi
 dopo il deposito del suo strumento di ratificazione o di adesione.
-3. Le condizioni previste negli articoli 18 e 19 daranno effetto immediato alle
-ratificazioni e adesioni depositate dalle Parti in conflitto, prima o dopo l’inizio delle
+3. Le condizioni previste negli articoli 18 e 19 daranno effetto immediato alle ratificazioni e adesioni depositate dalle Parti in conflitto, prima o dopo l’inizio delle
 ostilità o dell’occupazione. In questi casi, il Direttore generale dell’Organizzazione
-delle Nazioni Unite per l’educazione, la scienza e la cultura farà, per la via più rapida, le comunicazioni previste nell’articolo 38.
+delle Nazioni Unite per l’educazione, la scienza e la cultura farà, per la via più
+rapida, le comunicazioni previste nell’articolo 38.
 Art. 34
 
 Applicazione effettiva
@@ -613,26 +605,28 @@ Regolamento annesso, e la Convenzione dell’Aia del 18 ottobre 1907 concernente
 bombardamento con forze navali in tempo di guerra (IX)19 tra le Potenze che partecipano tanto a essa come a quelle Convenzioni, e sostituisce il contrassegno previsto
 nel suo articolo 16 a quello previsto nell’articolo 5 della Convenzione summenzionata (IX) nei casi in cui essa e il suo Regolamento d’esecuzione20 ne prevedono
 l’impiego.
-18
-19
-20
-
-RS 0.515.111 e 0.515.112
-RS 0.515.125
-RS 0.520.31
-
-11
-
-0.520.3
-
-Protezione dei beni culturali
-
 2. La presente Convenzione completa il Patto di Washington del 15 aprile 193521
 per la protezione di istituzioni artistiche e scientifiche e di monumenti storici (Patto
 Roerich) tra le Potenze che partecipano a entrambi, e sostituisce il contrassegno
 previsto nel suo articolo 16 al vessillo distintivo previsto nell’articolo III del Patto,
 nei casi in cui essa e il suo Regolamento d’esecuzione ne prevedono l’impiego.
+
+18
+19
+20
+21
+
+RS 0.515.111 e 0.515.112
+RS 0.515.125
+RS 0.520.31
+La Svizzera non è Stato partecipante di questo Patto.
+
+11
+
+0.520.3
 Art. 37
+
+Protezione dei beni culturali
 
 Disdetta
 
@@ -662,7 +656,8 @@ l’educazione, la scienza e la cultura, che ne trasmetterà il testo a tutte le
 contraenti chiedendo di fargli conoscere entro quattro mesi:
 a)
 
-se desiderano sia convocata una conferenza per studiare l’emendamento proposto;
+se desiderano sia convocata una conferenza per studiare l’emendamento
+proposto;
 
 b)
 
@@ -674,26 +669,23 @@ se respingono l’emendamento proposto senza la convocazione di una conferenza.
 
 2. Il Direttore generale trasmetterà a tutte le Alte Parti contraenti le risposte ricevute
 in applicazione dei primo paragrafo del presente articolo.
-
-21
-22
-
-12
-
-La Svizzera non è Stato partecipante di questo Patto.
-RS 0.520.31
-
-Convenzione dell’Aia
-
-0.520.3
-
 3. Se tutte le Alte Parti contraenti che, nel termine previsto, abbiano comunicato al
 Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
 scienza e la cultura le loro intenzioni conformemente alla lettera b del paragrafo 1
 del presente articolo, lo informano che intendono approvare l’emendamento senza la
 convocazione di una conferenza, questa risoluzione sarà notificata dal medesimo, in
-conformità dell’articolo 38. L’emendamento avrà effetto per tutte le Alte Parti
-contraenti, 90 giorni dopo quella notificazione.
+conformità dell’articolo 38. L’emendamento avrà effetto per tutte le Alte Parti contraenti, 90 giorni dopo quella notificazione.
+
+22
+
+12
+
+RS 0.520.31
+
+Protezione dei beni culturali in caso di conflitto armato. Conv. dell’Aia
+
+0.520.3
+
 4. Il Direttore generale, a domanda di più di un terzo delle Alte Parti contraenti,
 convocherà una conferenza delle stesse per studiare l’emendamento proposto.
 5. Gli emendamenti della Convenzione o del suo Regolamento d’esecuzione, trattati
@@ -730,7 +722,7 @@ RS 0.120
 
 Protezione dei beni culturali
 
-Campo di applicazione il 18 febbraio 201024
+Campo d’applicazione il 15 aprile 201524
 Stati partecipanti
 
 Ratifica
@@ -739,6 +731,7 @@ Dichiarazione di
 successione (S)
 
 Albania
+Angola
 Arabia Saudita
 Argentina
 Armenia
@@ -750,6 +743,7 @@ Bangladesh
 Barbados
 Belarus
 Belgio
+Benin
 Bolivia
 Bosnia e Erzegovina
 Botswana
@@ -772,10 +766,9 @@ Croazia
 Cuba
 Danimarca
 Dominicana, Repubblica
-Ecuador
-Egitto
 
 20 dicembre
+7 febbraio
 20 gennaio
 22 marzo
 5 settembre
@@ -787,6 +780,7 @@ Egitto
 9 aprile
 7 maggio
 16 settembre
+17 aprile
 17 novembre
 12 luglio
 3 gennaio
@@ -809,8 +803,6 @@ Egitto
 26 novembre
 26 marzo
 5 gennaio
-2 ottobre
-17 agosto
 
 24
 
@@ -819,6 +811,7 @@ Egitto
 Entrata in vigore
 
 1960 A
+2012 A
 1971 A
 1989 A
 1993 S
@@ -830,6 +823,7 @@ Entrata in vigore
 2002 A
 1957
 1960
+2012 A
 2004 A
 1993 S
 2002 A
@@ -852,10 +846,9 @@ Entrata in vigore
 1957
 2003
 1960 A
-1956
-1955
 
 20 marzo
+7 maggio
 20 aprile
 22 giugno
 21 dicembre
@@ -867,6 +860,7 @@ Entrata in vigore
 9 luglio
 7 agosto
 16 dicembre
+17 luglio
 17 febbraio
 6 marzo
 3 aprile
@@ -889,13 +883,9 @@ Entrata in vigore
 26 febbraio
 26 giugno
 5 aprile
-2 gennaio
-7 agosto
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
 
 1961
+2012
 1971
 1989
 1991
@@ -907,6 +897,7 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 2002
 1957
 1960
+2012
 2005
 1992
 2002
@@ -929,12 +920,15 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 1958
 2003
 1960
-1957
-1956
+
+RU 1962 1045, 1971 1820, 1979 961, 1982 1318, 1985 1613, 1989 347, 1991 2076, 2005
+1215, 2006 4697, 2010 841 e 2015 1223.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.520.3
 
-Convenzione dell’Aia
+Protezione dei beni culturali in caso di conflitto armato. Conv. dell’Aia
 
 Stati partecipanti
 
@@ -943,6 +937,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ecuador
+Egitto
 El Salvador
 Eritrea
 Estonia
@@ -983,9 +979,9 @@ Maurizioa
 Messico
 Moldova
 Monaco
-Mongolia
-Montenegro
 
+2 ottobre
+17 agosto
 19 luglio
 6 agosto
 4 aprile
@@ -1026,11 +1022,11 @@ Montenegro
 7 maggio
 9 dicembre
 10 dicembre
-4 novembre
-26 aprile
 
 Entrata in vigore
 
+1956
+1955
 2001 A
 2004 A
 1995 A
@@ -1071,9 +1067,9 @@ Entrata in vigore
 1956
 1999 A
 1957
-1964 A
-2007 S
 
+2 gennaio
+7 agosto
 19 ottobre
 6 novembre
 4 luglio
@@ -1114,9 +1110,9 @@ Entrata in vigore
 7 agosto
 9 marzo
 10 marzo
-4 febbraio
-3 giugno
 
+1957
+1956
 2001
 2004
 1995
@@ -1157,8 +1153,6 @@ Entrata in vigore
 1956
 2000
 1958
-1965
-2006
 
 15
 
@@ -1173,6 +1167,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Mongolia
+Montenegro
 Myanmar
 Nicaragua
 Niger
@@ -1182,6 +1178,7 @@ Nuova Zelandab
 Oman
 Paesi Bassi
 Pakistan
+Palestina
 Panama
 Paraguay
 Perù
@@ -1212,10 +1209,9 @@ Thailandia
 Tunisia
 Turchia
 Ucraina
-Ungheria
-Uruguay
-Uzbekistan
 
+4 novembre
+26 aprile
 10 febbraio
 25 novembre
 6 dicembre
@@ -1225,6 +1221,7 @@ Uzbekistan
 26 ottobre
 14 ottobre
 27 marzo
+22 marzo
 17 luglio
 9 novembre
 21 luglio
@@ -1255,14 +1252,13 @@ Uzbekistan
 28 gennaio
 15 dicembre
 6 febbraio
-17 maggio
-24 settembre
-21 febbraio
 
 16
 
 Entrata in vigore
 
+1964 A
+2007 S
 1956
 1959
 1976 A
@@ -1272,6 +1268,7 @@ Entrata in vigore
 1977 A
 1958
 1959 A
+2012 A
 1962 A
 2004 A
 1989 A
@@ -1302,10 +1299,9 @@ Entrata in vigore
 1981 A
 1965 A
 1957
-1956
-1999
-1996 A
 
+4 febbraio
+3 giugno
 7 agosto
 25 febbraio
 6 marzo
@@ -1315,6 +1311,7 @@ Entrata in vigore
 26 gennaio
 14 gennaio
 27 giugno
+22 giugno
 17 ottobre
 9 febbraio
 21 ottobre
@@ -1345,10 +1342,9 @@ Entrata in vigore
 28 aprile
 15 marzo
 6 maggio
-17 agosto
-24 dicembre
-21 maggio
 
+1965
+2006
 1956
 1960
 1977
@@ -1358,6 +1354,7 @@ Entrata in vigore
 1978
 1959
 1959
+2012
 1962
 2005
 1989
@@ -1388,13 +1385,10 @@ Entrata in vigore
 1981
 1966
 1957
-1956
-1999
-1996
 
 0.520.3
 
-Convenzione dell’Aia
+Protezione dei beni culturali in caso di conflitto armato. Conv. dell’Aia
 
 Stati partecipanti
 
@@ -1403,33 +1397,51 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ungheria
+Uruguay
+Uzbekistan
 Venezuela
 Yemen
 Zimbabwe
 
+17 maggio
+24 settembre
+21 febbraio
 9 maggio
 6 febbraio
 9 giugno
 
+a
+
+b
+
 Entrata in vigore
 
+1956
+1999
+1996 A
 2005 A
 1970 A
 1998 A
 
+17 agosto
+24 dicembre
+21 maggio
 9 agosto
 6 maggio
 9 settembre
 
+1956
+1999
+1996
 2005
 1970
 1998
 
-a La Conv. si applica all’isola di Maurizio, a Rodrigues, Agalega, Tromelin, Cargados Carajos
-
-e all’archipelo Chagos con Diego Garcia, e a ogni isola che fa parte dello Stato di Maurizio.
-
-b La Conv. non si applica a Tokelau.
+La Conv. si applica all’isola di Maurizio, a Rodrigues, Agalega, Tromelin, Cargados
+Carajos e all’archipelo Chagos con Diego Garcia, e a ogni isola che fa parte dello Stato di
+Maurizio.
+La Conv. non si applica a Tokelau.
 
 17
 

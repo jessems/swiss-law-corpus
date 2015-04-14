@@ -4,8 +4,8 @@ sr: "0.520.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045"
 title: "Haager Abkommen vom 14. Mai 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2010-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20100218/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20100218-de-pdf-a.pdf"
+version: "2015-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20150415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20150415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,13 @@ format: "pdf"
 0.520.3
 
 Haager Abkommen
-für den Schutz von Kulturgut
-bei bewaffneten Konflikten
+für den Schutz von Kulturgut bei bewaffneten Konflikten
 Abgeschlossen in Den Haag am 14. Mai 1954
 Von der Bundesversammlung genehmigt am 15. März 19622
 Schweizerische Beitrittsurkunde hinterlegt am 15. Mai 1962
 In Kraft getreten für die Schweiz am 15. August 1962
 
-(Stand am 18. Februar 2010)
+(Stand am 15. April 2015)
 
 Die Hohen Vertragsparteien –
 In der Erkenntnis, dass das Kulturgut während der letzten bewaffneten Konflikte
@@ -42,8 +41,7 @@ haben folgendes vereinbart:
 
 AS 1962 1007; BBl 1961 II 1204
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 AS 1962 1005
 3
@@ -111,7 +109,7 @@ denjenigen Fällen abgewichen werden, in denen die militärische Notwendigkeit d
 zwingend erfordert.
 2
 
-Haager Abkommen
+Schutz von Kulturgut bei bewaffneten Konflikten. Haager Abk.
 
 0.520.3
 
@@ -207,7 +205,7 @@ Umleitung schon in Friedenszeiten vorbereitet werden.
 
 4
 
-Haager Abkommen
+Schutz von Kulturgut bei bewaffneten Konflikten. Haager Abk.
 
 0.520.3
 
@@ -312,7 +310,7 @@ Durchsuchung und Kontrolle.
 
 SR 0.520.31
 
-Haager Abkommen
+Schutz von Kulturgut bei bewaffneten Konflikten. Haager Abk.
 
 0.520.3
 
@@ -423,7 +421,7 @@ den Konflikt verwickelten Parteien unberührt.
 
 8
 
-Haager Abkommen
+Schutz von Kulturgut bei bewaffneten Konflikten. Haager Abk.
 
 0.520.3
 
@@ -534,7 +532,7 @@ SR 0.520.31
 SR 0.520.31
 SR 0.520.31
 
-Haager Abkommen
+Schutz von Kulturgut bei bewaffneten Konflikten. Haager Abk.
 
 0.520.3
 
@@ -634,7 +632,7 @@ Roerich-Pakt und ersetzt die in Artikel III des Paktes beschriebene Flagge durch
 SR 0.520.31
 Die Schweiz ist diesem Vertrag nicht beigetreten.
 
-Haager Abkommen
+Schutz von Kulturgut bei bewaffneten Konflikten. Haager Abk.
 
 0.520.3
 
@@ -735,9 +733,9 @@ SR 0.120
 
 0.520.3
 
-Haager Abkommen
+Schutz von Kulturgut bei bewaffneten Konflikten. Haager Abk.
 
-Geltungsbereich am 18. Februar 201022
+Geltungsbereich am 15. April 201522
 Vertragsstaaten
 
 Ratifikation
@@ -748,6 +746,7 @@ Inkrafttreten
 
 Ägypten
 Albanien
+Angola
 Äquatorialguinea
 Argentinien
 Armenien
@@ -758,6 +757,7 @@ Bangladesch
 Barbados
 Belarus
 Belgien
+Benin
 Bolivien
 Bosnien und Herzegowina
 Botsuana
@@ -782,11 +782,12 @@ Georgien
 Ghana
 Griechenland
 Guatemala
-Guinea
 
 17. August
 1955
 20. Dezember 1960 B
+7. Februar
+2012 B
 19. November 2003 B
 22. März
 1989 B
@@ -802,6 +803,8 @@ Guinea
 7. Mai
 1957
 16. September 1960
+17. April
+2012 B
 17. November 2004 B
 12. Juli
 1993 N
@@ -843,12 +846,13 @@ Guinea
 1981
 2. Oktober
 1985 B
-20. September 1960 B
 
 7. August
 1956
 20. März
 1961
+7. Mai
+2012
 19. Februar
 2004
 22. Juni
@@ -863,6 +867,8 @@ Guinea
 7. August
 1957
 16. Dezember 1960
+17. Juli
+2012
 17. Februar
 2005
 6. März
@@ -902,12 +908,11 @@ Guinea
 1981
 2. Januar
 1986
-20. Dezember 1960
 
 22
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1962 1007, 1971 1815, 1979 961, 1982 1318, 1985 1613, 1989 347, 1991 2076, 2005
+1215, 2006 4697, 2010 841 und 2015 1223. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 15
 
@@ -923,6 +928,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Guinea
 Heiliger Stuhl
 Honduras
 Indien
@@ -966,6 +972,7 @@ Myanmar
 Neuseelandb
 Nicaragua
 
+20. September 1960 B
 24. Februar
 1958 B
 25. Oktober
@@ -1038,6 +1045,7 @@ Nicaragua
 2008
 25. November 1959
 
+20. Dezember 1960
 24. Mai
 1958
 25. Januar
@@ -1117,7 +1125,7 @@ Nicaragua
 
 0.520.3
 
-Haager Abkommen
+Schutz von Kulturgut bei bewaffneten Konflikten. Haager Abk.
 
 Vertragsstaaten
 
@@ -1134,6 +1142,7 @@ Norwegen
 Oman
 Österreich
 Pakistan
+Palästina
 Panama
 Paraguay
 Peru
@@ -1182,6 +1191,8 @@ Venezuela
 1964
 27. März
 1959 B
+22. März
+2012 B
 17. Juli
 1962 B
 9. November 2004 B
@@ -1257,6 +1268,8 @@ Venezuela
 1964
 27. Juni
 1959
+22. Juni
+2012
 17. Oktober
 1962
 9. Februar
@@ -1319,7 +1332,6 @@ Venezuela
 1996
 9. August
 2005
-
 17
 
 0.520.3
@@ -1347,11 +1359,12 @@ Zypern
 
 a
 
+Das Übereinkommen gilt für die Insel Mauritius, Rodrigues, Agalega, Tromelin,
+Cargados Carjos und den Archipel Chagos, einschliesslich Diego Garcia und jedwede andere Insel im
+Hoheitsgebiet des Staates Mauritius.
+
 b
 
-18
-
-Das Übereinkommen gilt für die Insel Mauritius, Rodrigues, Agalega, Tromelin,
-Cargados Carjos und den Archipel Chagos, einschliesslich Diego Garcia und jedwede
-andere Insel im Hoheitsgebiet des Staates Mauritius.
 Das Übereinkommen gilt nicht für Tokelau.
+
+18
