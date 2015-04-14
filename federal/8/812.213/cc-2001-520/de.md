@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/520"
 title: "Medizinprodukteverordnung vom 17. Oktober 2001 (MepV)"
 short: "MepV"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/520/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-520-20100701-de-pdf-a.pdf"
+version: "2015-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/520/20150415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-520-20150415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Medizinprodukteverordnung
 812.213
 
 (MepV)
-vom 17. Oktober 2001 (Stand am 1. Juli 2010)
+vom 17. Oktober 2001 (Stand am 15. April 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 4 Absatz 2, 45 Absatz 3, 46 Absatz 2,
@@ -58,7 +58,8 @@ SR 812.21
 2
 SR 734.0
 3
-SR 941.20
+[AS 1977 2394, 1993 3149, 2006 2197 Anhang Ziff. 134, 2010 5003 Anhang Ziff. 6.
+AS 2012 6235 Art. 25]. Siehe heute: das BG vom 17. Juni 2011 (SR 941.20).
 4
 SR 930.11
 5
@@ -209,9 +210,8 @@ Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
 (AS 2010 1215).
 ABl. L 311 vom 28.11.2001, S. 67; zuletzt geändert durch die Richtlinie 2009/53/EG,
 ABl. L 168 vom 30.6.2009, S. 33. Die erwähnten Richtlinien und Verordnungen können
-beim Schweiz. Informationszentrum für technische Regeln (switec), Bürglistr. 29,
-8400 Winterthur; Telefon 052 224 54 54; www.snv.ch bezogen oder unter
-http://eur-lex.europa.eu/RECH_legislation.do abgerufen werden.
+eingesehen und bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV),
+Bürglistrasse 29, 8400 Winterthur, www.snv.ch; sie sind auch abrufbar auf http://eurlex.europa.eu/RECH_legislation.do.
 Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
 (AS 2010 1215).
 
@@ -261,8 +261,7 @@ f.17 Drittstaat: Staat, mit dem die Schweiz keine völkerrechtliche Vereinbarung
 zur gegenseitigen Anerkennung von Konformitätsbewertungen und -verfahren für Medizinprodukte geschlossen hat.
 2 Ein erstmaliges Inverkehrbringen liegt vor, wenn ein neues Produkt oder ein Pro-
 
-dukt, das so wiederaufbereitet oder abgeändert wurde, dass es nicht mehr dem vorgesehenen Zweck dient oder die vorgesehene Leistung erbringt, in der Schweiz
-erstmals entgeltlich oder unentgeltlich überlassen oder übertragen wird. Als erstma13
+dukt, das so wiederaufbereitet oder abgeändert wurde, dass es nicht mehr dem vor13
 14
 15
 16
@@ -276,14 +275,17 @@ Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
 (AS 2010 1215).
 Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
 (AS 2010 1215).
-Eingefügt durch Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
-Eingefügt durch Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
+Eingefügt durch Ziff. I 5 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+Eingefügt durch Ziff. I 5 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
 
 Medizinprodukteverordnung
 
 812.213
 
-liges Inverkehrbringen gilt auch die Anwendung durch Fachpersonen eines direkt
+gesehenen Zweck dient oder die vorgesehene Leistung erbringt, in der Schweiz
+erstmals entgeltlich oder unentgeltlich überlassen oder übertragen wird. Als erstmaliges Inverkehrbringen gilt auch die Anwendung durch Fachpersonen eines direkt
 aus einem Drittstaat eingeführten Medizinprodukts oder eines betriebsintern hergestellten Medizinprodukts.18
 
 2. Abschnitt: Voraussetzungen für das Inverkehrbringen
@@ -319,8 +321,7 @@ vom 17. Mai 200623 über Maschinen und zur Änderung der Richtlinie 95/16/EG
 
 dukt als auch zur Verwendung entsprechend den Vorschriften über persönliche
 Schutzausrüstungen im Sinne der Richtlinie 89/686/EWG des Rates vom
-21. Dezember 198925 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
-für persönliche Schutzausrüstungen bestimmt sind, müssen auch den einschlägigen
+
 18
 19
 20
@@ -328,7 +329,6 @@ für persönliche Schutzausrüstungen bestimmt sind, müssen auch den einschläg
 22
 23
 24
-25
 
 Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
 (AS 2010 1215).
@@ -344,8 +344,6 @@ ABl. L 157 vom 9.6.2006, S. 24, zuletzt geändert durch die Verordnung (EG)
 Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
 Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
 (AS 2010 1215).
-ABl. L 399 vom 30.12.1989, S. 18, zuletzt geändert durch die Verordnung (EG)
-Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
 
 5
 
@@ -353,6 +351,8 @@ Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
 
 Heilmittel
 
+21. Dezember 198925 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
+für persönliche Schutzausrüstungen bestimmt sind, müssen auch den einschlägigen
 grundlegenden Gesundheits- und Sicherheitsanforderungen dieser Richtlinie entsprechen.26
 2 Die Einhaltung der grundlegenden Anforderungen, die durch technische Normen27,
 
@@ -380,6 +380,7 @@ Klassifizierung
 
 Hinblick auf den vorgesehenen Verwendungszweck aufweisen, von der Person, die
 
+25
 26
 27
 
@@ -394,13 +395,14 @@ Hinblick auf den vorgesehenen Verwendungszweck aufweisen, von der Person, die
 
 6
 
+ABl. L 399 vom 30.12.1989, S. 18, zuletzt geändert durch die Verordnung (EG)
+Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
 Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
 (AS 2010 1215).
-Die Texte dieser Normen (ausser elektrotechnische) können beim switec bezogen werden.
-Bezugsquelle für elektrotechnische Normen: Schweiz. Elektrotechnischer Verein (SEV),
-Normen- und Drucksachen, Luppmenstrasse 1, 8320 Fehraltdorf; Telefon 044 956 11 65;
-www.electrosuisse.ch.
-Die gemeinsamen technischen Spezifikationen sind beim switec erhältlich.
+Die Texte dieser Normen (ausser elektrotechnische) können bei der Schweizerischen
+Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch, die elektrotechnische Normen beim Verband Electrosuisse, Luppmenstrasse 1, 8320 Fehraltorf,
+www.electrosuisse.ch bezogen werden.
+Die gemeinsamen technischen Spezifikationen sind bei der SNV erhältlich.
 SR 812.211
 SR 814.01
 SR 814.91
@@ -410,7 +412,8 @@ ABl L 200 vom 30.7.1999, S. 1–68, zuletzt geändert durch die Verordnung (EG)
 Nr. 1272/2008, ABl. L 353 vom 31.12.2008, S. 1.
 Eingefügt durch Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037). Fassung gemäss
 Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010 (AS 2010 1215).
-Fassung gemäss Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
+Fassung gemäss Ziff. I 5 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
 
 Medizinprodukteverordnung
 
@@ -735,20 +738,20 @@ Voraussetzungen
 
 1 Die Konformitätsbewertungsstellen müssen:
 
-a.
-
-nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
-199650 akkreditiert sein;
-
-b.
-
-durch andere bundesrechtliche Vorschriften ermächtigt sein; oder
-
+a.50 nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
+199651 (AkkBV) von der Schweizerischen Akkreditierungsstelle akkreditiert
+und, sofern ein internationales Abkommen dies vorsieht, durch das Institut
+als solche bezeichnet sein; oder
+b.52 …
 c.
 
 von der Schweiz im Rahmen eines internationalen Abkommens anerkannt
 sein.
 
+1bis Das Institut bezeichnet nur Konformitätsbewertungsstellen, die zusätzlich zu den
+in der AkkBV vorgesehenen Anforderungen die Voraussetzungen nach Anhang 3a
+erfüllen. Es bewertet dazu die betreffende Konformitätsbewertungsstelle umfassend;
+die Bewertung enthält eine Vor-Ort-Bewertung.53
 2 Ausländische Stellen, die nicht nach Absatz 1 anerkannt sind, können beigezogen
 
 werden, wenn dem Institut glaubhaft dargelegt werden kann, dass:
@@ -766,21 +769,73 @@ Schweiz geforderten gleichwertig ist.
 ordnen, dass Stellen im Sinne von Absatz 2 oder von diesen ausgestellte Bescheinigungen nicht anerkannt werden, wenn geeignete schweizerische Stellen oder von
 solchen ausgestellte Bescheinigungen im Staat der ausländischen Stelle nicht anerkannt werden. Dabei sind neben den gesundheitspolitischen auch die gesamt- und
 aussenwirtschaftlichen Interessen der Schweiz zu berücksichtigen.
-Art. 1251
+
+50
+51
+52
+53
+
+Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 15. April 2015
+(AS 2015 999).
+SR 946.512
+Aufgehoben durch Ziff. I der V vom 1. April 2015, mit Wirkung seit 15. April 2015
+(AS 2015 999).
+Eingefügt durch Ziff. I der V vom 1. April 2015, in Kraft seit 15. April 2015
+(AS 2015 999).
+
+11
+
+812.213
+Art. 11a54
+
+Heilmittel
+
+Dauer, Verlängerung und Erweiterung der Bezeichnung
+
+1 Die Bezeichnung wird befristet erteilt und gilt höchstens fünf Jahre.
+2 Sie kann jeweils um höchstens fünf Jahre verlängert werden. Dazu ist vor Ablauf
+
+ihrer Gültigkeitsdauer ein Gesuch zu stellen.
+3 Der Geltungsbereich der Bezeichnung kann durch das Institut auf Gesuch hin
+
+erweitert werden.
+4 Sowohl für die Verlängerung der Bezeichnung als auch für die Erweiterung von
+
+deren Geltungsbereich führt das Institut die gleichen Bewertungen durch, einschliesslich einer Vor-Ort-Bewertung, wie für die Bezeichnung. Für die Verlängerung der Bezeichnung kann es zudem ein Audit beobachten, das die Konformitätsbewertungsstelle in den Räumlichkeiten einer ihrer Kundinnen durchführt.
+Art. 11b55
+
+Zusammenarbeit mit der Europäischen Kommission
+und den Mitgliedstaaten der Europäischen Union
+
+Das Institut arbeitet gemäss Anhang 3b im Verfahren zur Bezeichnung oder zu
+deren Verlängerung oder Erweiterung mit der Europäischen Kommission und den
+Mitgliedstaaten der Europäischen Union zusammen, sofern ein internationales
+Abkommen dies vorsieht.
+Art. 1256
 
 Gültigkeit der Bescheinigungen
 
 1 Entscheide und Bescheinigungen gemäss den Verfahren nach den Anhängen II, III,
 
-V und VI der Richtlinien 93/42/EWG52, nach den Anhängen 2, 3 und 5 der Richtlinie 90/385/EWG53 und den Anhängen III, IV, V und VII der Richtlinie 98/79/EG54
+V und VI der Richtlinien 93/42/EWG57, nach den Anhängen 2, 3 und 5 der Richtlinie 90/385/EWG58 und den Anhängen III, IV, V und VII der Richtlinie 98/79/EG59
 dürfen von den Konformitätsbewertungsstellen mit einer Geltungsdauer von höchstens fünf Jahren getroffen beziehungsweise ausgestellt werden. Die Bescheinigungen können auf Antrag um jeweils höchstens fünf Jahre verlängert werden.
-50
-51
-52
-53
-54
+2 Die Konformitätsbewertungsstellen müssen eine von ihnen ausgestellte Bescheini-
 
-SR 946.512
+gung aussetzen, widerrufen oder beschränken, wenn die Voraussetzungen zur Ausstellung nicht mehr erfüllt sind.
+
+54
+55
+56
+57
+58
+59
+
+12
+
+Eingefügt durch Ziff. I der V vom 1. April 2015, in Kraft seit 15. April 2015
+(AS 2015 999).
+Eingefügt durch Ziff. I der V vom 1. April 2015, in Kraft seit 15. April 2015
+(AS 2015 999).
 Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
 (AS 2010 1215).
 ABl. L 169 vom 12.7.1993, S. 1, zuletzt geändert durch die Richtlinie 2007/47/EG,
@@ -790,16 +845,11 @@ ABl. L 247 vom 21.9.2007, S. 21.
 ABl. L 331 vom 7.12.1998, S. 1, zuletzt geändert durch die Verordnung (EG)
 Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
 
-11
+Medizinprodukteverordnung
+
+Art. 1360
 
 812.213
-
-Heilmittel
-
-2 Die Konformitätsbewertungsstellen müssen eine von ihnen ausgestellte Bescheini-
-
-gung aussetzen, widerrufen oder beschränken, wenn die Voraussetzungen zur Ausstellung nicht mehr erfüllt sind.
-Art. 1355
 
 Melde- und Informationspflicht
 
@@ -814,9 +864,27 @@ oder verweigerten Bescheinigungen unter Angabe der betroffenen Medizinprodukte.
 stellen die ausgesetzten, widerrufenen oder verweigerten Bescheinigungen unter
 Angabe der betroffenen Medizinprodukte. Auf Anfrage geben sie diesen auch Auskunft über ausgestellte, geänderte, ergänzte Bescheinigungen und stellen weitere
 relevante Informationen zur Verfügung.
+Art. 13a61
+
+Nachkontrolle der Konformitätsbewertungsstellen
+
+1 Das
+
+Institut überwacht die Konformitätsbewertungsstellen gemäss Artikel 32
+AkkBV62 und Anhang 3c.
+
+2 Es kann jederzeit:
+
+a.
+
+mit oder ohne Voranmeldung Vor-Ort-Bewertungen durchführen;
+
+b.
+
+Audits beobachten, die die Konformitätsbewertungsstelle in den Räumlichkeiten ihrer Kundinnen durchführt.
 
 5. Abschnitt: Produktebeobachtung
-Art. 1456
+Art. 1463
 
 Selbstkontrolle
 
@@ -838,6 +906,12 @@ das Produkt zurückzuverfolgen.
 2 Zu diesem Zweck führt sie ein Produktebeobachtungssystem und erfasst darin
 
 produktespezifisch:
+
+60
+61
+62
+63
+
 a.
 
 Beanstandungen;
@@ -854,7 +928,19 @@ d.
 
 eigene Untersuchungsergebnisse;
 
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Eingefügt durch Ziff. I der V vom 1. April 2015, in Kraft seit 15. April 2015
+(AS 2015 999).
+SR 946.512
+Fassung gemäss Ziff. I 7 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
+
+13
+
+812.213
 e.
+
+Heilmittel
 
 Korrekturmassnahmen.
 
@@ -865,23 +951,10 @@ geeignete Korrekturmassnahmen treffen.
 4 Jede Person, die das Produkt weiter in Verkehr bringt, hat zur Einhaltung der
 
 Sicherheitsanforderungen beizutragen und an der Überwachung der Sicherheit der in
-55
-56
-
-12
-
-Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1215).
-Fassung gemäss Ziff. I 7 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
-
-Medizinprodukteverordnung
-
-812.213
-
 Verkehr gebrachten Produkte mitzuwirken. Dazu sammelt sie Beanstandungen und
 relevante Erfahrungen über Anwendung und Wirksamkeit und liefert diese für das
 Produktebeobachtungssystem.
-Art. 1557
+Art. 1564
 
 Meldung schwerwiegender Vorkommnisse
 
@@ -916,35 +989,35 @@ in den übrigen Fällen: unverzüglich, auf jeden Fall aber innerhalb von
 
 sicherung, bezeichnen eine geeignete sachkundige Person mit medizinischer oder
 technischer Ausbildung, welche die Meldepflicht gegenüber dem Institut wahrnimmt, und melden diese Person dem Institut.
-Art. 15a58
+Art. 15a65
 
 Summarische Meldungen
 
 Das Institut kann auf Antrag bewilligen, dass die Person, die ein Medizinprodukt
-erstmals in Verkehr bringt, die Meldungen periodisch in summarischer Form einreicht, wenn die Fehlerursache bekannt ist oder sich nach der Umsetzung von Rückrufen und anderen Sicherheitsmassnahmen nach Artikel 15c weiterhin fehlerhafte
-Produkte in Verkehr befinden.
+erstmals in Verkehr bringt, die Meldungen periodisch in summarischer Form ein64
+65
 
-57
-58
+14
 
 Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
 (AS 2010 1215).
 Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
 (AS 2010 1215).
 
-13
+Medizinprodukteverordnung
 
 812.213
-Art. 15b59
 
-Heilmittel
+reicht, wenn die Fehlerursache bekannt ist oder sich nach der Umsetzung von Rückrufen und anderen Sicherheitsmassnahmen nach Artikel 15c weiterhin fehlerhafte
+Produkte in Verkehr befinden.
+Art. 15b66
 
 Trendbericht
 
 Stellt die Person, die ein Medizinprodukt erstmals in Verkehr bringt, im Rahmen der
 Produktbeobachtung eine deutliche Erhöhung der Rate von Vorkommnissen fest, so
 muss sie dies und allfällig getroffene Massnahmen dem Institut in einem Trendbericht zur Kenntnis bringen.
-Art. 15c60
+Art. 15c67
 
 Massnahmen aufgrund von schwerwiegenden Vorkommnissen
 
@@ -975,12 +1048,28 @@ c.
 
 alle verfügbaren Angaben darüber, von wem das Produkt bezogen worden
 ist und, ausgenommen bei der direkten Abgabe an Verwenderinnen und
-Verwender, an wen es weitergeliefert worden ist.61
+Verwender, an wen es weitergeliefert worden ist.68
 
 3 Sie hat in angemessener Frist dem Institut einen Abschlussbericht über die getrof-
 
 fenen Massnahmen und ihre Wirkungen einzureichen.
-Art. 15d62
+
+66
+67
+68
+
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Eingefügt durch Ziff. I 7 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
+
+15
+
+812.213
+Art. 15d69
+
+Heilmittel
 
 Pflicht zur Weiterverbreitung von Rückrufen und
 anderen Sicherheitsmassnahmen
@@ -988,27 +1077,7 @@ anderen Sicherheitsmassnahmen
 Die Person, die ein Medizinprodukt weiter in Verkehr gebracht hat, ist verpflichtet,
 die Informationen zu Rückrufen oder anderen Sicherheitsmassnahmen an sich im
 Verkehr befindlichen Produkten auf geeignete Weise an die betroffenen Anwenderinnen und Anwender und gegebenenfalls Patientinnen und Patienten weiterzuleiten.
-
-59
-60
-61
-62
-
-14
-
-Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1215).
-Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1215).
-Eingefügt durch Ziff. I 7 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
-Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1215).
-
-Medizinprodukteverordnung
-
-Art. 15e63
-
-812.213
+Art. 15e70
 
 Sammlung und Auswertung der Meldungen
 
@@ -1047,28 +1116,29 @@ den Angaben der Person, die sie erstmals in Verkehr bringt.
 Medizinprodukte, die in Selbstbedienung zur Eigenanwendung bezogen werden und
 nicht der Klasse I angehören, sowie Medizinprodukte für die In-vitro-Diagnostik,
 die zur Eigenanwendung dienen, dürfen nur abgegeben werden, wenn die Abgabestelle die fachliche Beratung gewährleisten kann bzw. die betrieblichen Voraussetzungen erfüllt sind.
+
+69
+70
+
+16
+
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+
+Medizinprodukteverordnung
+
+812.213
+
 3 Die Abgabe von Medizinprodukten für die In-vitro-Diagnostik zur Erkennung von
 
 übertragbaren Krankheiten des Menschen an das Publikum ist verboten. Das Institut
 kann im Interesse der öffentlichen Gesundheit Ausnahmen bewilligen.
 4 Die Abgabe von betriebsintern hergestellten Medizinprodukten für die In-vitro-
 
-Diagnostik ist verboten.64
-
-63
-64
-
-Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1215).
-Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1215).
-
-15
-
-812.213
-Art. 1865
-
-Heilmittel
+Diagnostik ist verboten.71
+Art. 1872
 
 Anwendung
 
@@ -1082,7 +1152,7 @@ fachlichen und betrieblichen Voraussetzungen angewendet werden.
 
 passen und mit Produktegruppen zu ergänzen, die zur Anwendung durch Fachpersonen bestimmt sind und die bei nicht sachgemässer Anwendung die Gesundheit von
 Menschen gefährden können.
-Art. 1966
+Art. 1973
 
 Wiederaufbereitung
 
@@ -1109,6 +1179,23 @@ Durchführung der Instandhaltung und der damit verbundenen Prüfungen.
 2 Die Instandhaltung hat nach den Grundsätzen der Qualitätssicherung zu erfolgen,
 
 ist betriebsintern zweckmässig zu planen und zu organisieren und richtet sich insbesondere:
+71
+72
+73
+
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Fassung gemäss Ziff. I 5 der V vom 18. Aug. 2004 , in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+
+17
+
+812.213
+
+Heilmittel
+
 a.
 
 nach den Anweisungen der Person, die das Produkt erstmals in Verkehr gebracht hat;
@@ -1121,18 +1208,6 @@ nach dem Risiko, das dem Produkt und seiner Verwendung eigen ist.
 
 gestellte Mängel und Störungen sowie getroffene Massnahmen sind aufzuzeichnen
 für:
-
-65
-66
-
-16
-
-Fassung gemäss Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
-Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1215).
-
-Medizinprodukteverordnung
-
 a.
 
 aktive Medizinprodukte;
@@ -1141,12 +1216,10 @@ b.
 
 kalibrierbare Medizinprodukte mit Messfunktion;
 
-812.213
+4 Für Medizinprodukte mit Messfunktion können Prüfverfahren gemäss der Mess-
 
-4 Für Medizinprodukte mit Messfunktion können Prüfverfahren gemäss der Eich-
-
-verordnung vom 17. Dezember 198467 vorgesehen werden.
-Art. 20a68
+mittelverordnung vom 15. Februar 200674 vorgesehen werden.75
+Art. 20a76
 
 Abänderung
 
@@ -1187,6 +1260,22 @@ Absatz 2 HMG ausstellen.
 2 Es kann für die Einfuhr von Medizinprodukten gegen Beibringung der entspre-
 
 chenden Unterlagen ein Einfuhrzertifikat ausstellen, wenn ein Drittstaat einen Nachweis über die Verkehrsfähigkeit verlangt.
+74
+75
+76
+
+18
+
+SR 941.210
+Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 15. April 2015
+(AS 2015 999).
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+
+Medizinprodukteverordnung
+
+812.213
+
 3 In begründeten Fällen kann es die Ausstellung eines Zertifikates mit besonderen
 
 Auflagen verbinden.
@@ -1194,23 +1283,7 @@ Auflagen verbinden.
 
 a.
 
-67
-
-68
-
 es auf Grund falscher Unterlagen ausgestellt wurde;
-
-[AS 1985 56, 1996 987 Art. 20 Abs. 2, 1997 2761 Ziff. II Bst. b, 1999 133 Ziff. III 1.
-AS 2006 1453 Art. 36]. Siehe heute: die Messmittelverordnung vom 15. Febr. 2006
-(SR 941.210).
-Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1215).
-
-17
-
-812.213
-
-Heilmittel
 
 b.
 
@@ -1230,7 +1303,7 @@ Grundsatz
 1 Die Kontrolle im Rahmen der Marktüberwachung (nachträgliche Kontrolle) stellt
 
 sicher, dass die in Verkehr gebrachten Medizinprodukte, deren Verfahren zur Inverkehrbringung, die Produktebeobachtung sowie der Umgang mit Medizinprodukten
-den Vorschriften dieser Verordnung entsprechen. Die nachträgliche Kontrolle umfasst auch Medizinprodukte, die von Personen mit Sitz in der Schweiz in Vertragsstaaten in Verkehr gebracht werden, sowie die Verfahren zu deren Inverkehrbringung und die Produktebeobachtung.69
+den Vorschriften dieser Verordnung entsprechen. Die nachträgliche Kontrolle umfasst auch Medizinprodukte, die von Personen mit Sitz in der Schweiz in Vertragsstaaten in Verkehr gebracht werden, sowie die Verfahren zu deren Inverkehrbringung und die Produktebeobachtung.77
 2 Die
 
 nachträgliche Kontrolle wird in Form von Stichproben oder auf Grund
@@ -1257,18 +1330,26 @@ und von Behandlungseinheiten;
 c.
 
 der Instandhaltung und Wiederaufbereitung von Medizinprodukten bei den
-anwendenden Fachpersonen, ausser in Spitälern.70
+anwendenden Fachpersonen, ausser in Spitälern.78
 
 Art. 25
 
 Koordinationsorgan
 
 1 Das Institut kann ein Koordinationsorgan einsetzen. Dieses:
+77
+78
 
-69
-70
+Fassung gemäss Ziff. I 5 der V vom 18. Aug. 2004 , in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
 
-18
+19
+
+812.213
+
+Heilmittel
 
 a.
 
@@ -1279,15 +1360,7 @@ b.
 
 ist als einheitliche Anlaufstelle für Fragen und Meldungen im Zusammenhang mit Medizinprodukten tätig;
 
-Fassung gemäss Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
-Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1215).
-
-Medizinprodukteverordnung
-
 c.
-
-812.213
 
 informiert die im Einzelfall für die nachträgliche Kontrolle zuständigen Organe über Meldungen, die nach Artikel 6 eingegangen sind.
 
@@ -1316,11 +1389,14 @@ c.
 
 Prüfungen veranlassen;
 
-d.71 während der üblichen Arbeitszeit die Geschäftsräume und Einrichtungen
+d.79
+
+während der üblichen Arbeitszeit die Geschäftsräume und Einrichtungen
 auskunftspflichtiger Personen betreten und besichtigen;
-e.72 Unterlagen sichten und verlangen, dass diese oder weitere Informationen in
+
+e.80 Unterlagen sichten und verlangen, dass diese oder weitere Informationen in
 einer der Amtssprachen oder in Englisch abgefasst werden.
-Art. 26a73
+Art. 26a81
 
 Bearbeiten von Personendaten
 
@@ -1328,37 +1404,35 @@ Bearbeiten von Personendaten
 
 beiten, die sie benötigen, um alle ihnen nach dieser Verordnung übertragenen Aufgaben zu erfüllen. Dazu gehören auch Daten über die Gesundheit, die im Zusammenhang mit der behördlichen Marktüberwachung (Art. 58 und 59 HMG) erhoben
 werden.
-2 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199274 über
-
+2 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199282 über
 den Datenschutz.
-Art. 26b75
+
+79
+80
+81
+82
+
+20
+
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Eingefügt durch Ziff. I 5 der V vom 18. Aug. 2004 , in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+SR 235.1
+
+Medizinprodukteverordnung
+
+Art. 26b83
+
+812.213
 
 Mitwirkungs- und Auskunftspflicht
 
 Die Person, die ein Produkt in der Schweiz oder in einem Vertragsstaat erstmals in
 Verkehr bringt, sowie jede Person, die das Produkt weiter in Verkehr bringt, ist beim
 Vollzug, soweit notwendig, zur Mitwirkung verpflichtet. Sie hat insbesondere den
-
-71
-72
-73
-74
-75
-
-Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1215).
-Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1215).
-Eingefügt durch Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
-SR 235.1
-Eingefügt durch Ziff. I 7 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
-
-19
-
-812.213
-
-Heilmittel
-
 Vollzugsorganen unentgeltlich alle erforderlichen Auskünfte zu erteilen sowie die
 erforderlichen Nachweise und Unterlagen herauszugeben.
 Art. 27
@@ -1379,7 +1453,19 @@ und Anwendern oder von Dritten ausgeht, so treffen die im Einzelfall zuständige
 Vollzugsorgane unverzüglich Massnahmen, um das Medizinprodukt vom Markt zu
 nehmen, sein Inverkehrbringen zu verbieten oder es zu beschlagnahmen. Das Institut
 leitet anschliessend die nötigen Massnahmen nach Artikel 66 HMG ein. Sofern dies
-zum Schutz der Bevölkerung erforderlich ist, erlässt es die Massnahmen als Allgemeinverfügung.76
+zum Schutz der Bevölkerung erforderlich ist, erlässt es die Massnahmen als Allgemeinverfügung.84
+Art. 27a85
+
+Änderung der Anhänge
+
+1 Das Eidgenössische Departement des Innern kann die Anhänge zu dieser Verord-
+
+nung der internationalen oder technischen Entwicklung anpassen.
+2 Anpassungen,
+
+die sich als technische Handelshemmnisse auswirken können,
+nimmt es im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft,
+Bildung und Forschung vor.
 
 8. Abschnitt: Schlussbestimmungen
 Art. 28
@@ -1388,14 +1474,28 @@ Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
 a.
+83
+84
+85
+86
 
-die Medizinprodukteverordnung vom 24. Januar 199677;
+die Medizinprodukteverordnung vom 24. Januar 199686;
+Eingefügt durch Ziff. I 7 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
+Fassung gemäss Ziff. I 7 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
+Eingefügt durch Ziff. I der V vom 1. April 2015, in Kraft seit 15. April 2015
+(AS 2015 999).
+[AS 1996 987 1868, 1998 1496]
 
+21
+
+812.213
 b.
 
-die Verordnung vom 24. Februar 199378 über In-vitro-Diagnostika.
+Heilmittel
 
-Art. 2979
+die Verordnung vom 24. Februar 199387 über In-vitro-Diagnostika.
+
+Art. 2988
 
 Übergangsbestimmungen zur Änderung vom 24 März 2010
 
@@ -1411,15 +1511,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-76
-77
-78
-79
+87
+88
 
-20
+22
 
-Fassung gemäss Ziff. I 7 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
-[AS 1996 987 1868, 1998 1496]
 [AS 1993 967, 1996 2348]
 Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
 (AS 2010 1215).
@@ -1440,16 +1536,16 @@ Konformitätskennzeichen auch ihre Kennnummer anzugeben.
 
 MD nnnnn
 
-21
+23
 
 812.213
 
 Heilmittel
 
-Anhang 280
+Anhang 289
 (Art. 8 Abs. 1)
-Das folgende Konformitätskennzeichen ist definiert in den Richtlinien 93/42/EWG81
-Anhang XII, 98/79/EG82 Anhang X und 90/385/EWG83 Anhang 9. Die Abbildung
+Das folgende Konformitätskennzeichen ist definiert in den Richtlinien 93/42/EWG90
+Anhang XII, 98/79/EG91 Anhang X und 90/385/EWG92 Anhang 9. Die Abbildung
 hat informativen Charakter.
 
 Sofern eine Konformitätsbewertungsstelle beigezogen werden muss, ist neben ihrem
@@ -1457,12 +1553,12 @@ Konformitätskennzeichen auch ihre Kennnummer anzugeben.
 
 nnnn
 
-80
-81
-82
-83
+89
+90
+91
+92
 
-22
+24
 
 Fassung gemäss Ziff. III Abs. 2der V vom 24. März 2010, in Kraft seit 1. April 2010
 (AS 2010 1215).
@@ -1477,7 +1573,7 @@ ABl. L 247 vom 21.9.2007, S. 21.
 
 Medizinprodukteverordnung
 
-Anhang 384
+Anhang 393
 (Art. 10 Abs. 1)
 
 Die Verfahren der Konformitätsbewertung
@@ -1485,17 +1581,17 @@ Die Verfahren der Konformitätsbewertung
 bringt. Die anzuwendenden Definitionen und Verfahren finden sich:
 a.
 
-für aktive implantierbare Medizinprodukte in den Anhängen 2–5 der Richtlinie 90/385/EWG85;
+für aktive implantierbare Medizinprodukte in den Anhängen 2–5 der Richtlinie 90/385/EWG94;
 
 b.
 
 für klassische Medizinprodukte in den Anhangen II–X der Richtlinie
-93/42/EWG86;
+93/42/EWG95;
 
 c.
 
 für Medizinprodukte für die In-vitro-Diagnostik in den Anhängen II–VIII
-der Richtlinie 98/79/EG87.
+der Richtlinie 98/79/EG96.
 
 2. Eine Konformitätsbewertungsstelle ist beizuziehen:
 a.
@@ -1519,10 +1615,10 @@ eine Messfunktion haben.
 
 3. Keine Konformitätsbewertungsstelle muss beigezogen werden für:
 
-84
-85
-86
-87
+93
+94
+95
+96
 
 a.
 
@@ -1546,7 +1642,7 @@ ABl. L 247 vom 21.9.2007, S. 21.
 ABl. L 331 vom 7.12.1998, S. 1, zuletzt geändert durch die Verordnung (EG)
 Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
 
-23
+25
 
 812.213
 
@@ -1603,7 +1699,7 @@ Die Konformitätsbewertung ist wahlweise nach einem der folgenden Verfahren
 gemäss der Richtlinie 93/42/EWG durchzuführen:
 a.
 
-24
+26
 
 nach dem Verfahren des vollständigen Qualitätssicherungssystems (EGKonformitätsbewertung gemäss Anhang II dieser Richtlinie); in diesem Fall
 findet Abschnitt 4 des Anhangs II keine Anwendung;
@@ -1663,7 +1759,7 @@ EWG durchzuführen.
 11. Konformitätsbewertung für alle Medizinprodukte für die In-vitro-Diagnostik
 ausser denjenigen, die in Anhang II der Richtlinie 98/79/EG aufgeführt sind, den-
 
-25
+27
 
 812.213
 
@@ -1722,7 +1818,7 @@ Richtlinie in Verbindung mit dem Verfahren der Qualitätssicherung Produktion ge
 
 Vor dem erstmaligen Inverkehrbringen ist die erforderliche Konformitätserklärung
 zu erstellen.
-26
+28
 
 Medizinprodukteverordnung
 
@@ -1749,7 +1845,7 @@ Erklärung, dass das Produkt den grundlegenden Anforderungen entspricht.
 Der herstellende Betrieb muss über ein geeignetes Qualitätssicherungssystem nach
 national oder international anerkannten Normen verfügen (z.B. die Gute Praxis in
 mikrobiologischen und serologischen Laboratorien gemäss der Verordnung vom
-26. Juni 199688 über mikrobiologische und serologische Laboratorien, die Europäische Norm EN ISO/IEC 17025 2000 [Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien] oder EA-04/10: 2002 [Accreditation for
+26. Juni 199697 über mikrobiologische und serologische Laboratorien, die Europäische Norm EN ISO/IEC 17025 2000 [Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien] oder EA-04/10: 2002 [Accreditation for
 Microbiological Laboratories]).
 Die das Produkt betreffende Dokumentation muss belegen, dass das Produkt den
 grundlegenden Anforderungen gemäss Anhang I der Richtlinie 98/79/EG entspricht
@@ -1773,7 +1869,7 @@ es dafür keine gemeinsamen technischen Spezifikationen gibt.
 durch Dritte:
 a.
 
-88
+97
 
 Für das wiederaufbereitete Produkt muss eine Erklärung ausgestellt werden
 mit folgenden Angaben:
@@ -1784,11 +1880,11 @@ Produkt erstmals in Verkehr gebracht hat, wiederaufbereitet worden ist,
 oder Erklärung, dass mit einer Risikoanalyse und einem Validierungsverfahren der Nachweis erbracht worden ist, dass das eigene Wiederaufbereitungsverfahren gleich sicher und wirksam angewendet wird.
 SR 818.123.1
 
-27
+29
 
 812.213
 
-28
+30
 
 Heilmittel
 
@@ -1801,14 +1897,84 @@ c.
 Die Dokumentation der Wiederaufbereitung muss belegen, dass das Produkt
 gemäss Buchstabe a Ziffer 3 wiederaufbereitet worden ist.
 
+Medizinprodukteverordnung
+
+812.213
+Anhang 3a98
+(Art. 11 Abs. 1bis)
+
+Voraussetzungen für die Bezeichnung
+von Konformitätsbewertungsstellen
+Es können nur Konformitätsbewertungsstellen bezeichnet werden, die die Voraussetzungen nach Anhang I der Durchführungsverordnung (EU) Nr. 920/201399 erfüllen.
+
+98
+99
+
+Eingefügt durch Ziff. II der V vom 1. April 2015, in Kraft seit 15. April 2015
+(AS 2015 999).
+Durchführungsverordnung (EU) Nr. 920/2013 der Kommission vom 24. September 2013
+über die Benennung und Beaufsichtigung benannter Stellen gemäss der Richtlinie
+90/385/EWG des Rates über aktive implantierbare medizinische Geräte und der Richtlinie
+93/42/EWG des Rates über Medizinprodukte, Fassung gemäss ABl. L 253 vom
+25.9.2013, S. 8.
+
+31
+
+812.213
+
+Heilmittel
+
+Anhang 3b100
+(Art. 11b)
+
+Zusammenarbeit mit der Europäischen Kommission
+und den Mitgliedstaaten der Europäischen Union
+Eine Vertreterin oder ein Vertreter der Europäischen Kommission sowie Vertreterinnen und Vertreter der Bezeichnungsbehörden von zwei Mitgliedstaaten der Europäischen Union können an den durch das Institut durchgeführten Bewertungen der
+Konformitätsbewertungsstellen, einschliesslich der Vor-Ort-Bewertungen, teilnehmen. Sie erhalten Zugang zu den Dokumenten, die für die Bewertung der Konformitätsbewertungsstellen erforderlich sind.
+
+100
+
+32
+
+Eingefügt durch Ziff. II der V vom 1. April 2015, in Kraft seit 15. April 2015
+(AS 2015 999).
+
 812.213
 
 Medizinprodukteverordnung
 
-Anhang 489
+Anhang 3c101
+(Art. 13a)
+
+Nachkontrolle der Konformitätsbewertungsstellen
+Das Institut überprüft die von den Konformitätsbewertungsstellen durchgeführten
+Bewertungen, führt Vor-Ort-Bewertungen durch und beobachtet Audits:
+
+101
+
+a.
+
+mindestens alle 12 Monate: bei Konformitätsbewertungsstellen mit mehr als
+100 Kunden;
+
+b.
+
+mindestens alle 18 Monate: bei allen anderen Konformitätsbewertungsstellen.
+
+Eingefügt durch Ziff. II der V vom 1. April 2015, in Kraft seit 15. April 2015
+(AS 2015 999).
+
+33
+
+812.213
+
+Heilmittel
+
+Anhang 4102
 
 Entsprechungen von Ausdrücken in den EG-Richtlinien
-90/385/EWG90, 93/42/EWG91 sowie 98/79/EG92 und in der MepV
+90/385/EWG103, 93/42/EWG104 sowie 98/79/EG105 und in der
+MepV
 Für die korrekte Auslegung der Anhänge der EG-Richtlinien, auf die in dieser Verordnung verwiesen wird, gelten die folgenden Entsprechungen von Ausdrücken:
 EG-Ausdruck
 
@@ -1818,10 +1984,10 @@ benannte Stelle
 
 Konformitätsbewertungsstelle
 
-Richtlinie 80/181/EWG93
+Richtlinie 80/181/EWG106
 
 Einheiten-Verordnung vom 23. November
-199494
+1994107
 
 EG-Konformitätserklärung
 (Anhang 2 bzw. II, vollständiges
@@ -1852,12 +2018,14 @@ EG-Baumusterprüfbescheinigung
 
 Baumusterprüfbescheinigung
 
-89
-90
-91
-92
-93
-94
+102
+103
+104
+105
+106
+107
+
+34
 
 Fassung gemäss Ziff. III Abs. 2 der V vom 24. März 2010, in Kraft seit 1. April 2010
 (AS 2010 1215).
@@ -1870,25 +2038,23 @@ Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
 ABl Nr. L 39 vom 15.02.1980. S. 4
 SR 941.202
 
-29
+Medizinprodukteverordnung
+
+812.213
+Anhang 5108
+
+108
+
+Aufgehoben durch Ziff. III Abs. 3 der V vom 24. März 2010, mit Wirkung seit 1. April
+2010 (AS 2010 1215).
+
+35
 
 812.213
 
 Heilmittel
 
-Anhang 595
-
-95
-
-30
-
-Aufgehoben durch Ziff. III Abs. 3 der V vom 24. März 2010, mit Wirkung seit 1. April
-2010 (AS 2010 1215).
-
-Medizinprodukteverordnung
-
-812.213
-Anhang 696
+Anhang 6109
 (Art. 18)
 
 1. Produktegruppen
@@ -1902,7 +2068,7 @@ Produkte zur Injektion, die dazu bestimmt sind, länger als 30 Tage im Körper d
 
 b.
 
-Laser der Klasse 4 gemäss Norm EN 60825-1:199497 und Änderungen
+Laser der Klasse 4 gemäss Norm EN 60825-1:1994110 und Änderungen
 A1:2002 und A2:2001 (hochenergetische Laser);
 
 c.
@@ -1911,9 +2077,7 @@ Hochenergetische gepulste nichtkohärente Lichtquellen, wie z.B. hochenergetisch
 
 2. Anforderungen an die Ausbildung:
 
-96
-
-97
+109
 
 a.
 
@@ -1933,12 +2097,7 @@ sind vor und nach der Behandlung ärztlich zu betreuen.
 Eingefügt durch Ziff. II Abs. 2 der V vom 18. Aug. 2004 (AS 2004 4037). Bereinigt
 gemäss Ziff. III Abs. 1 der V vom 24. März 2010, in Kraft seit 1. April 2010
 (AS 2010 1215).
-Diese Norm kann beim switec bezogen werden.
+110 Die aufgeführte Norm kann eingesehen und bezogen werden bei der Schweizerischen
+Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
 
-31
-
-812.213
-
-32
-
-Heilmittel
+36
