@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-04-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150403/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150403-it-pdf-a.pdf"
+version: "2015-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150415/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150415-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 3 aprile 2015)
+del 16 maggio 2007 (Stato 15 aprile 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -262,8 +262,8 @@ lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU 
 4 dic. 2014 (RU 2014 4517), del 17 dic. 2014 (RU 2015 43), del 9 feb. 2015 (RU 2015
 561), del 10 feb. 2015, (RU 2015 565), del 17 feb. 2015 (RU 2015 633), del 26 feb. 2015
 (RU 2015 725), del 5 mar. 2015 (RU 2015 793), del 13 mar. 2015 (RU 2015 931), del
-31 mar. 2015 (RU 2015 1011) e del 1° apr. 2015, in vigore dal 3 apr. 2015 (RU 2015
-1047).
+31 mar. 2015 (RU 2015 1011), del 1° apr. 2015 (RU 2015 1047) e del 13 apr. 2015, in
+vigore dal 15 apr. 2015 (RU 2015 1107).
 
 916.443.106
 
@@ -308,8 +308,8 @@ Decisione 2004/211/CE della Commissione, del
 parti di territorio dei paesi terzi da cui gli Stati membri autorizzano le importazioni di equidi vivi nonché di sperma, ovuli ed
 embrioni della specie equina e che modifica le decisioni
 93/195/CEE e 94/63/CE, GU L 73 dell’11.3.2004, pag. 1;
-modificata in ultimo dalla decisione di esecuzione
-2014/523/UE, GU L 233 del 6.8.2014, pag. 33.
+modificata in ultimo dalla decisione di esecuzione (UE)
+2015/557, GU L 92 dell’8.4.2015, pag. 107.
 
 4. pollame; pulcini di un
 giorno; uova da cova; uova
