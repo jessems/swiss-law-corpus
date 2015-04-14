@@ -4,8 +4,8 @@ sr: "0.520.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071"
 title: "Haager Protokoll vom 14. Mai 1954 über den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2010-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20100218/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20100218-de-pdf-a.pdf"
+version: "2015-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20150415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20150415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 15. März 19622
 Schweizerische Beitrittsurkunde hinterlegt am 15. Mai 1962
 In Kraft getreten für die Schweiz am 15. August 1962
 
-(Stand am 18. Februar 2010)
+(Stand am 15. April 2015)
 
 Die Hohen Vertragsparteien haben folgendes vereinbart:
 I
@@ -45,7 +45,6 @@ ist, zu entschädigen.
 II
 5. Kulturgut aus dem Hoheitsgebiet einer Hohen Vertragspartei, das von dieser in
 dem Hoheitsgebiet einer anderen Hohen Vertragspartei deponiert wurde, um es
-gegen die Gefahren eines bewaffneten Konflikts zu schützen, ist von der letzteren
 AS 1962 1033; BBl 1961 II 1204
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
@@ -61,6 +60,7 @@ SR 0.520.3
 
 Schutz von Kulturgut
 
+gegen die Gefahren eines bewaffneten Konflikts zu schützen, ist von der letzteren
 nach Beendigung der Feindseligkeiten den zuständigen Behörden des Herkunftsgebietes zu übergeben.
 III
 6. Dieses Protokoll trägt das Datum des 14. Mai 1954 und liegt bis zum 31. Dezember 1954 für alle zu der Haager Konferenz vom 21. April bis 14. Mai 1954 eingeladenen Staaten zur Unterzeichnung auf.
@@ -106,7 +106,7 @@ Für diejenigen Staaten, die ihre Ratifikations- oder Beitrittsurkunde nach
 dem Inkrafttreten des Protokolls hinterlegen, beträgt die Frist sechs Monate,
 vom Tage der Hinterlegung der Ratifikations- oder Beitrittsurkunde an gerechnet.
 
-Haager Protokoll
+Schutz von Kulturgut bei bewaffneten Konflikten. Haager Prot.
 
 0.520.32
 
@@ -181,9 +181,9 @@ SR 0.120
 
 0.520.32
 
-Haager Protokoll
+Schutz von Kulturgut bei bewaffneten Konflikten. Haager Prot.
 
-Geltungsbereich am 18. Februar 20105
+Geltungsbereich am 15. April 20155
 Vertragsstaaten
 
 Ratifikation
@@ -202,6 +202,7 @@ Bangladesch
 Barbados
 Belarus
 Belgien
+Benin
 Bosnien und Herzegowina
 Brasilien
 Bulgarien
@@ -228,9 +229,6 @@ Honduras
 Indien
 Indonesien
 Irak
-Iran
-Israel
-Italien
 
 17. August
 1955
@@ -248,6 +246,8 @@ Italien
 7. Mai
 1957
 16. September 1960
+17. April
+2012 B
 12. Juli
 1993 N
 12. September 1958
@@ -293,12 +293,6 @@ Italien
 26. Juli
 1967
 21. Dezember 1967
-22. Juni
-1959
-1. April
-1958 B
-9. Mai
-1958
 
 7. August
 1956
@@ -315,6 +309,8 @@ Italien
 7. August
 1957
 16. Dezember 1960
+17. Juli
+2012
 6. März
 1992
 12. Dezember 1958
@@ -359,16 +355,12 @@ Italien
 1967
 21. März
 1968
-22. September 1959
-1. Juli
-1958
-9. August
-1958
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (http://www.eda.admin.ch/vertraege).
+Diese Veröffentlichung ergänzt die früheren in AS 1962 1033, 1971 1817, 1979 962,
+1982 1319, 1985 1614, 1987 1038, 1989 348, 2005 1217, 2006 4699, 2010 843 und
+2015 1225. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 5
 
@@ -384,6 +376,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Iran
+Israel
+Italien
 Japan*
 Jemen
 Jordanien
@@ -412,6 +407,7 @@ Moldau
 Monaco
 Montenegro
 Myanmar
+Neuseelanda
 Nicaragua
 Niederlande
 Niger
@@ -419,16 +415,17 @@ Nigeria
 Norwegen
 Österreich
 Pakistan
+Palästina
 Panama
 Paraguay
 Peru
-Polen
-Portugal
-Rumänien
-Russland
-San Marino
-Saudi-Arabien
 
+22. Juni
+1959
+1. April
+1958 B
+9. Mai
+1958
 10. September 2007 B
 6. Februar
 1970 B
@@ -475,6 +472,8 @@ Saudi-Arabien
 2007 N
 10. Februar
 1956
+17. Oktober
+2013 B
 25. November 1959
 14. Oktober
 1958
@@ -486,23 +485,19 @@ Saudi-Arabien
 1964
 27. März
 1959 B
+22. März
+2012 B
 8. März
 2001 B
 9. November 2004 B
 21. Juli
 1989 B
-6. August
-1956
-18. Februar
-2005 B
-21. März
-1958 B
-4. Januar
-1957
-9. Februar
-1956
-6. November 2007 B
 
+22. September 1959
+1. Juli
+1958
+9. August
+1958
 10. Dezember 2007
 6. Mai
 1970
@@ -552,6 +547,8 @@ Saudi-Arabien
 2006
 7. August
 1956
+17. Januar
+2014
 25. Februar
 1960
 14. Januar
@@ -564,29 +561,20 @@ Saudi-Arabien
 1964
 27. Juni
 1959
+22. Juni
+2012
 8. Juni
 2001
 9. Februar
 2005
 21. Oktober
 1989
-6. November 1956
-18. Mai
-2005
-21. Juni
-1958
-4. April
-1957
-7. August
-1956
-6. Februar
-2008
 
 6
 
 0.520.32
 
-Haager Protokoll
+Schutz von Kulturgut bei bewaffneten Konflikten. Haager Prot.
 
 Vertragsstaaten
 
@@ -596,6 +584,12 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Polen
+Portugal
+Rumänien
+Russland
+San Marino
+Saudi-Arabien
 Schweden
 Schweiz
 Senegal
@@ -614,6 +608,17 @@ Ungarn
 Uruguay
 Zypern
 
+6. August
+1956
+18. Februar
+2005 B
+21. März
+1958 B
+4. Januar
+1957
+9. Februar
+1956
+6. November 2007 B
 22. Januar
 1985 B
 15. Mai
@@ -644,6 +649,17 @@ Zypern
 24. September 1999
 9. September 1964 B
 
+6. November 1956
+18. Mai
+2005
+21. Juni
+1958
+4. April
+1957
+7. August
+1956
+6. Februar
+2008
 22. April
 1985
 15. August
@@ -676,10 +692,14 @@ Zypern
 *
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org (siehe
-«conventions & recommandations») eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
+Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und
+Kultur (UNESCO): http://portal.unesco.org (siehe «Resources/Conventions») eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+
+a
+
+Das Protokoll gilt nicht für Tokelau.
 
 7
 
