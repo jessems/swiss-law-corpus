@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2015-04-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150403/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150403-de-pdf-a.pdf"
+version: "2015-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 3. April 2015)
+vom 16. Mai 2007 (Stand am 15. April 2015)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -255,7 +255,8 @@ vom 24. Sept. 2014 (AS 2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 10. Nov.
 Dez. 2014 (AS 2015 43), vom 9. Febr. 2015 (AS 2015 561), vom 10. Febr. 2015 (AS
 2015 565), vom 17. Febr. 2015 (AS 2015 633), vom 26. Febr. 2015 (AS 2015 725), vom
 5. März 2015 (AS 2015 793), vom 13. März 2015 (AS 2015 931), vom 31. März 2015
-(AS 2015 1011) und vom 1. April 2015, in Kraft seit 3. April 2015 (AS 2015 1047).
+(AS 2015 1011), vom 1. April 2015 (AS 2015 1047) und vom 13. April 2015, in Kraft
+seit 15. April 2015 (AS 2015 1107).
 
 916.443.106
 
@@ -299,8 +300,8 @@ Einfuhr von lebenden Equiden sowie von Equidensperma,
 -eizellen und -embryonen zulassen, und zur Änderung der
 Entscheidungen 93/195/EWG und 94/63/EG, ABl. L 73 vom
 11.3.2004, S. 1;
-zuletzt geändert durch Durchführungsbeschluss 2014/523/EU,
-ABl. L 233 vom 6.8.2014, S. 33.
+zuletzt geändert durch Durchführungsbeschluss (EU)
+2015/557, ABl. L 92 vom 8.4.2015, S. 107.
 
 4. Geflügel; Eintagsküken;
 Bruteier; spezifiziert

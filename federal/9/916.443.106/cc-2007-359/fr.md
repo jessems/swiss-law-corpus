@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-04-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150403/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150403-fr-pdf-a.pdf"
+version: "2015-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 3 avril 2015)
+du 16 mai 2007 (Etat le 15 avril 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -271,9 +271,9 @@ du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
 du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014 (RO 2014 4517), du 17 déc. 2014
 (RO 2015 43), du 9 fév. 2015 (RO 2015 561), du 10 fév. 2015 (RO 2015 565), du
 17 fév. 2015 (RO 2015 633), du 26 fév. 2015, en vigueur depuis le 28 dév. 2015
-(RO 2015 725), du 5 mars 2015 (RO 2015 793), du 13 mars 2015 (RO 2015 931), du 31
-mars 2015 (RO 2015 1011) et du 1er avr. 2015, en vigueur depuis le 3 avr. 2015
-(RO 2015 1047).
+(RO 2015 725), du 5 mars 2015 (RO 2015 793), du 13 mars 2015 (RO 2015 931), du
+31 mars 2015 (RO 2015 1011), du 1er avr. 2015 (RO 2015 1047) et du 13 avr. 2015, en
+vigueur depuis le 15 avr. 2015 (RO 2015 1107).
 
 916.443.106
 
@@ -318,8 +318,8 @@ ces pays en provenance desquels les Etats membres autorisent
 les importations d’équidés vivants et de sperme, d’ovules et
 d’embryons de l’espèce équine, et modifiant les décisions
 93/195/CEE et 94/63/CE, JO L 73 du 11.3.2004, p. 1;
-modifiée en dernier lieu par la décision d’exécution
-2014/523/UE, JO L 233 du 6.8.2014, p. 33.
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/557, JO L 92 du 8.4.2015, p. 107.
 
 4. volailles; poussins d’un
 jour; œufs à couver; œufs
