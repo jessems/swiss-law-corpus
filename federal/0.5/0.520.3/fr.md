@@ -4,8 +4,8 @@ sr: "0.520.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045"
 title: "Convention de La Haye du 14 mai 1954 pour la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2010-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20100218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20100218-fr-pdf-a.pdf"
+version: "2015-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20150415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20150415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,23 +21,24 @@ Approuvée par l’Assemblée fédérale le 15 mars 19621
 Instrument d’adhésion déposé par la Suisse le 15 mai 1962
 Entrée en vigueur pour la Suisse le 15 août 1962
 
-(Etat le 18 février 2010)
+(Etat le 15 avril 2015)
 
 Les Hautes Parties contractantes,
-Constatant que les biens culturels ont subi de graves dommages au cours des derniers conflits et qu’ils sont, par suite du développement de la technique de la guerre,
-de plus en plus menacés de destruction,
-Convaincues que les atteintes portées aux biens culturels, à quelque peuple qu’ils
+constatant que les biens culturels ont subi de graves dommages au cours des derniers
+conflits et qu’ils sont, par suite du développement de la technique de la guerre, de
+plus en plus menacés de destruction,
+convaincues que les atteintes portées aux biens culturels, à quelque peuple qu’ils
 appartiennent, constituent des atteintes au patrimoine culturel de l’humanité entière,
 étant donné que chaque peuple apporte sa contribution à la culture mondiale,
-Considérant que la conservation du patrimoine culturel présente une grande importance pour tous les peuples du monde et qu’il importe d’assurer à ce patrimoine une
+considérant que la conservation du patrimoine culturel présente une grande importance pour tous les peuples du monde et qu’il importe d’assurer à ce patrimoine une
 protection internationale,
-Guidées par les principes concernant la protection des biens culturels en cas de
+guidées par les principes concernant la protection des biens culturels en cas de
 conflit armé établis dans les Conventions de La Haye de 18992 et de 19073 et dans le
 Pacte de Washington du 15 avril 19354;
-Considérant que, pour être efficace, la protection de ces biens doit être organisée dès
+considérant que, pour être efficace, la protection de ces biens doit être organisée dès
 le temps de paix par des mesures tant nationales qu’internationales,
-Résolues à prendre toutes les dispositions possibles pour protéger les biens culturels,
-Sont convenues des dispositions qui suivent:
+résolues à prendre toutes les dispositions possibles pour protéger les biens culturels,
+sont convenues des dispositions qui suivent:
 
 RO 1962 1041
 1
@@ -67,11 +68,9 @@ a)
 
 les biens, meubles ou immeubles, qui présentent une grande importance pour
 le patrimoine culturel des peuples, tels que les monuments d’architecture,
-d’art ou d’histoire, religieux ou laïques, les sites archéologiques, les ensembles de constructions qui, en tant que tels, présentent un intérêt historique ou
-artistique, les œuvres d’art, les manuscrits, livres et autres objets d’intérêt
-artistique, historique ou archéologique, ainsi que les collections scientifiques
-et les collections importantes de livres, d’archives ou de reproductions des
-biens définis ci-dessus;
+d’art ou d’histoire, religieux ou laïques, les sites archéologiques, les ensembles de constructions qui, en tant que tels, présentent un intérêt historique ou artistique, les œuvres d’art, les manuscrits, livres et autres objets
+d’intérêt artistique, historique ou archéologique, ainsi que les collections
+scientifiques et les collections importantes de livres, d’archives ou de reproductions des biens définis ci-dessus;
 
 b)
 
@@ -113,13 +112,14 @@ une telle dérogation.
 
 2
 
-Convention de La Haye
+Protection des biens culturels en cas de conflit armé. Conv. de La Haye
 
 0.520.3
 
 3. Les Hautes Parties contractantes s’engagent en outre à interdire, à prévenir et, au
 besoin, à faire cesser tout acte de vol, de pillage ou de détournement de biens culturels, pratiqué sous quelque forme que ce soit, ainsi que tout acte de vandalisme à
-l’égard des dits biens. Elles s’interdisent de réquisitionner les biens culturels meubles situés sur le territoire d’une autre Haute Partie contractante.
+l’égard des dits biens. Elles s’interdisent de réquisitionner les biens culturels
+meubles situés sur le territoire d’une autre Haute Partie contractante.
 4. Elles s’interdisent toute mesure de représailles à l’encontre des biens culturels.
 5. Une Haute Partie contractante ne peut se dégager des obligations stipulées au
 présent article, à l’égard d’une autre Haute Partie contractante, en se fondant sur le
@@ -138,8 +138,9 @@ situés en territoire occupé et endommagés par des opérations militaires, et 
 autorités nationales compétentes ne peuvent pas s’en charger, la Puissance
 occupante prend, autant que possible, les mesures conservatoires les plus nécessaires
 en étroite collaboration avec ces autorités.
-3. Toute Haute Partie contractante dont le gouvernement est considéré par les membres d’un mouvement de résistance comme leur gouvernement légitime, attirera si
-possible l’attention de ces membres sur l’obligation d’observer celles des dispositions de la Convention qui ont trait au respect des biens culturels.
+3. Toute Haute Partie contractante dont le gouvernement est considéré par les
+membres d’un mouvement de résistance comme leur gouvernement légitime, attirera
+si possible l’attention de ces membres sur l’obligation d’observer celles des dispositions de la Convention qui ont trait au respect des biens culturels.
 Art. 6
 
 Signalisation des biens culturels
@@ -151,9 +152,10 @@ Art. 7
 Mesures d’ordre militaire
 
 1. Les Hautes Parties contractantes s’engagent à introduire dès le temps de paix
-dans les règlements ou instructions à l’usage de leurs troupes des dispositions propres à assurer l’observation de la présente Convention, et à inculquer dès le temps de
-paix au personnel de leurs forces armées un esprit de respect à l’égard des cultures et
-des biens culturels de tous les peuples.
+dans les règlements ou instructions à l’usage de leurs troupes des dispositions
+propres à assurer l’observation de la présente Convention, et à inculquer dès le
+temps de paix au personnel de leurs forces armées un esprit de respect à l’égard des
+cultures et des biens culturels de tous les peuples.
 2. Elles s’engagent à préparer ou à établir, dès le temps de paix, au sein de leurs
 forces armées, des services ou un personnel spécialisé dont la mission sera de veiller
 au respect des biens culturels et de collaborer avec les autorités civiles chargées de la
@@ -175,8 +177,10 @@ Octroi de la protection spéciale
 a)
 
 qu’ils se trouvent à une distance suffisante d’un grand centre industriel ou de
-tout objectif militaire important constituant un point sensible, tel par exemple qu’un aérodrome, une station de radiodiffusion, un établissement travaillant pour la défense nationale, un port ou une gare de chemin de fer d’une
-certaine importance ou une grande voie de communication,
+tout objectif militaire important constituant un point sensible, tel par
+exemple qu’un aérodrome, une station de radiodiffusion, un établissement
+travaillant pour la défense nationale, un port ou une gare de chemin de fer
+d’une certaine importance ou une grande voie de communication,
 
 b)
 
@@ -193,13 +197,11 @@ avec les opérations militaires, le cantonnement du personnel militaire ou la pr
 des biens culturels énumérés au paragraphe premier, par des gardiens armés spécialement habilités à cet effet, ou la présence auprès de ce bien culturel de forces de
 police normalement chargées d’assurer l’ordre public.
 5. Si l’un des biens culturels énumérés au premier paragraphe du présent article est
-situé près d’un objectif militaire important au sens de ce paragraphe, il peut néanmoins être mis sous protection spéciale si la Haute Partie contractante qui en présente la demande s’engage à ne faire, en cas de conflit armé, aucun usage de l’objectif
-en cause, et notamment, s’il s’agit d’un port, d’une gare ou d’un aérodrome, à en
-détourner tout trafic. Dans ce cas, le détournement doit être organisé dès le temps de
-paix.
+situé près d’un objectif militaire important au sens de ce paragraphe, il peut néanmoins être mis sous protection spéciale si la Haute Partie contractante qui en présente la demande s’engage à ne faire, en cas de conflit armé, aucun usage de
+l’objectif en cause, et notamment, s’il s’agit d’un port, d’une gare ou d’un aérodrome, à en détourner tout trafic. Dans ce cas, le détournement doit être organisé dès
+le temps de paix.
 6. La protection spéciale est accordée aux biens culturels par leur inscription au
-«Registre international des biens culturels sous protection spéciale». Cette inscription ne peut être effectuée que conformément aux dispositions de la présente
-Convention et dans les conditions prévues au Règlement d’exécution5.
+«Registre international des biens culturels sous protection spéciale». Cette inscription ne peut être effectuée que conformément aux dispositions de la présente Convention et dans les conditions prévues au Règlement d’exécution5.
 
 5
 
@@ -207,7 +209,7 @@ Convention et dans les conditions prévues au Règlement d’exécution5.
 
 RS 0.520.31
 
-Convention de La Haye
+Protection des biens culturels en cas de conflit armé. Conv. de La Haye
 
 Art. 9
 
@@ -320,7 +322,7 @@ la partie adverse.
 
 6
 
-Convention de La Haye
+Protection des biens culturels en cas de conflit armé. Conv. de La Haye
 
 0.520.3
 
@@ -439,7 +441,7 @@ au conflit.
 
 RS 0.520.31
 
-Convention de La Haye
+Protection des biens culturels en cas de conflit armé. Conv. de La Haye
 
 Art. 22
 
@@ -557,7 +559,7 @@ russe, les quatre textes faisant également foi.
 RS 0.520.31
 RS 0.520.31
 
-Convention de La Haye
+Protection des biens culturels en cas de conflit armé. Conv. de La Haye
 
 0.520.3
 
@@ -574,8 +576,7 @@ Art. 31
 
 Ratification
 
-1. La présente Convention sera soumise à la ratification des Etats signataires
-conformément à leurs procédures constitutionnelles respectives.
+1. La présente Convention sera soumise à la ratification des Etats signataires conformément à leurs procédures constitutionnelles respectives.
 2. Les instruments de ratification seront déposés auprès du Directeur général de
 l’Organisation des Nations Unies pour l’éducation, la science et la culture.
 Art. 32
@@ -641,9 +642,10 @@ les cas dans lesquels celle-ci et son Règlement d’exécution18 prévoient l�
 ce signe distinctif.
 2. Dans les rapports entre Puissances liées par le Pacte de Washington du 15 avril
 193519 pour la protection d’institutions artistiques et scientifiques et de monuments
-historiques (Pacte Roerich) et qui sont Parties à la présente Convention, cette dernière complétera le Pacte Roerich et remplacera le drapeau distinctif défini à l’Art. III
-du Pacte par le signe défini à l’art. 16 de la présente Convention, pour les cas dans
-lesquels celle-ci et son Règlement d’exécution prévoient l’emploi de ce signe distinctif.
+historiques (Pacte Roerich) et qui sont Parties à la présente Convention, cette dernière complétera le Pacte Roerich et remplacera le drapeau distinctif défini à
+l’Art. III du Pacte par le signe défini à l’art. 16 de la présente Convention, pour les
+cas dans lesquels celle-ci et son Règlement d’exécution prévoient l’emploi de ce
+signe distinctif.
 Art. 37
 
 Dénonciation
@@ -667,7 +669,7 @@ RS 0.515.125
 RS 0.520.31
 La Suisse n’est pas partie à ce pacte.
 
-Convention de La Haye
+Protection des biens culturels en cas de conflit armé. Conv. de La Haye
 
 Art. 38
 
@@ -675,10 +677,11 @@ Art. 38
 
 Notifications
 
-Le Directeur général de l’Organisation des Nations Unies pour l’éducation, la science et la culture informera les Etats visés aux art. 30 et 32, ainsi que l’Organisation
-des Nations Unies, du dépôt de tous les instruments de ratification, d’adhésion ou
-d’acceptation mentionnés aux art. 31, 32 et 39, de même que des notifications et
-dénonciations respectivement prévues aux art. 35, 37 et 39.
+Le Directeur général de l’Organisation des Nations Unies pour l’éducation, la
+science et la culture informera les Etats visés aux art. 30 et 32, ainsi que
+l’Organisation des Nations Unies, du dépôt de tous les instruments de ratification,
+d’adhésion ou d’acceptation mentionnés aux art. 31, 32 et 39, de même que des
+notifications et dénonciations respectivement prévues aux art. 35, 37 et 39.
 Art. 39
 
 Revision de la Convention et de son Règlement d’exécution
@@ -687,8 +690,7 @@ Revision de la Convention et de son Règlement d’exécution
 présente Convention et à son Règlement d’exécution20. Tout amendement ainsi
 proposé sera communiqué au Directeur général de l’Organisation des Nations Unies
 pour l’éducation, la science et la culture, qui en transmettra le texte à toutes les
-Hautes Parties contractantes auxquelles il demandera en même temps de faire
-connaître dans les quatre mois:
+Hautes Parties contractantes auxquelles il demandera en même temps de faire connaître dans les quatre mois:
 a)
 
 si Elles désirent qu’une conférence soit convoquée pour étudier l’amendement proposé;
@@ -756,9 +758,9 @@ RS 0.120
 
 0.520.3
 
-Convention de La Haye
+Protection des biens culturels en cas de conflit armé. Conv. de La Haye
 
-Champ d’application le 18 février 201022
+Champ d’application le 15 avril 201522
 Etats parties
 
 Ratification
@@ -769,6 +771,7 @@ succession (S)
 Afrique du Sud
 Albanie
 Allemagne
+Angola
 Arabie Saoudite
 Argentine
 Arménie
@@ -780,6 +783,7 @@ Bangladesh
 Barbade
 Bélarus
 Belgique
+Bénin
 Bolivie
 Bosnie et Herzégovine
 Botswana
@@ -801,11 +805,11 @@ Cuba
 Danemark
 Egypte
 El Salvador
-Equateur
 
 18 décembre
 20 décembre
 11 août
+7 février
 20 janvier
 22 mars
 5 septembre
@@ -817,6 +821,7 @@ Equateur
 9 avril
 7 mai
 16 septembre
+17 avril
 17 novembre
 12 juillet
 3 janvier
@@ -838,7 +843,6 @@ Equateur
 26 mars
 17 août
 19 juillet
-2 octobre
 
 22
 
@@ -847,6 +851,7 @@ Entrée en vigueur
 2003 A
 1960 A
 1967
+2012 A
 1971 A
 1989 A
 1993 S
@@ -858,6 +863,7 @@ Entrée en vigueur
 2002 A
 1957
 1960
+2012 A
 2004 A
 1993 S
 2002 A
@@ -879,11 +885,11 @@ Entrée en vigueur
 2003
 1955
 2001 A
-1956
 
 18 mars
 20 mars
 11 novembre
+7 mai
 20 avril
 22 juin
 21 décembre
@@ -895,6 +901,7 @@ Entrée en vigueur
 9 juillet
 7 août
 16 décembre
+17 juillet
 17 février
 6 mars
 3 avril
@@ -916,11 +923,11 @@ Entrée en vigueur
 26 juin
 7 août
 19 octobre
-2 janvier
 
 2004
 1961
 1967
+2012
 1971
 1989
 1991
@@ -932,6 +939,7 @@ Entrée en vigueur
 2002
 1957
 1960
+2012
 2005
 1992
 2002
@@ -953,10 +961,11 @@ Entrée en vigueur
 2003
 1956
 2001
-1957
 
+RO 1962 1041, 1971 1820, 1979 961, 1982 1318, 1985 1613, 1989 347, 1991 2076,
+2005 1215, 2006 4697, 2010 841, 2015 1223.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 15
 
@@ -971,6 +980,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Equateur
 Erythrée
 Espagne
 Estonie
@@ -1013,7 +1023,9 @@ Mexique
 Moldova
 Monaco
 Mongolie
+Monténégro
 
+2 octobre
 6 août
 7 juillet
 4 avril
@@ -1056,11 +1068,13 @@ Mongolie
 9 décembre
 10 décembre
 4 novembre
+26 avril
 
 16
 
 Entrée en vigueur
 
+1956
 2004 A
 1960
 1995 A
@@ -1103,7 +1117,9 @@ Entrée en vigueur
 1999 A
 1957
 1964 A
+2007 S
 
+2 janvier
 6 novembre
 7 octobre
 4 juillet
@@ -1146,7 +1162,9 @@ Entrée en vigueur
 9 mars
 10 mars
 4 février
+3 juin
 
+1957
 2004
 1960
 1995
@@ -1189,10 +1207,11 @@ Entrée en vigueur
 2000
 1958
 1965
+2006
 
 0.520.3
 
-Convention de La Haye
+Protection des biens culturels en cas de conflit armé. Conv. de La Haye
 
 Etats parties
 
@@ -1201,7 +1220,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Monténégro
 Myanmar
 Nicaragua
 Niger
@@ -1211,6 +1229,7 @@ Nouvelle-Zélandeb
 Oman
 Ouzbékistan
 Pakistan
+Palestine
 Panama
 Paraguay
 Pays-Bas
@@ -1242,8 +1261,10 @@ Thaïlande
 Tunisie
 Turquie
 Ukraine
+Uruguay
+Venezuela
+Yémen
 
-26 avril
 10 février
 25 novembre
 6 décembre
@@ -1253,6 +1274,7 @@ Ukraine
 26 octobre
 21 février
 27 mars
+22 mars
 17 juillet
 9 novembre
 14 octobre
@@ -1284,10 +1306,12 @@ Ukraine
 28 janvier
 15 décembre
 6 février
+24 septembre
+9 mai
+6 février
 
 Entrée en vigueur
 
-2007 S
 1956
 1959
 1976 A
@@ -1297,6 +1321,7 @@ Entrée en vigueur
 1977 A
 1996 A
 1959 A
+2012 A
 1962 A
 2004 A
 1958
@@ -1328,8 +1353,10 @@ Entrée en vigueur
 1981 A
 1965 A
 1957
+1999
+2005 A
+1970 A
 
-3 juin
 7 août
 25 février
 6 mars
@@ -1339,6 +1366,7 @@ Entrée en vigueur
 26 janvier
 21 mai
 27 juin
+22 juin
 17 octobre
 9 février
 14 janvier
@@ -1370,8 +1398,10 @@ Entrée en vigueur
 28 avril
 15 mars
 6 mai
+24 décembre
+9 août
+6 mai
 
-2006
 1956
 1960
 1977
@@ -1381,6 +1411,7 @@ Entrée en vigueur
 1978
 1996
 1959
+2012
 1962
 2005
 1959
@@ -1412,7 +1443,9 @@ Entrée en vigueur
 1981
 1966
 1957
-
+1999
+2005
+1970
 17
 
 0.520.3
@@ -1426,14 +1459,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Uruguay
-Venezuela
-Yémen
 Zimbabwe
 
-24 septembre
-9 mai
-6 février
 9 juin
 
 a
@@ -1444,22 +1471,11 @@ b
 
 Entrée en vigueur
 
-1999
-2005 A
-1970 A
 1998 A
 
-24 décembre
-9 août
-6 mai
-9 septembre
+9 septembre 1998
 
-1999
-2005
-1970
-1998
-
-La convention s’applique à l’Ile Maurice, Rodrigues, Agalega, Tromelin, Cargados
-Carjos et l’Archipel de Chagos y compris Diego Garcia et toute autre île faisant partie de
-l’Etat de Maurice.
+La convention s’applique à l’Ile Maurice, Rodrigues, Agalega, Tromelin, Cargados Carjos
+et l’Archipel de Chagos y compris Diego Garcia et toute autre île faisant partie de l’Etat de
+Maurice.
 La convention ne s’applique pas au Tokélaou.
