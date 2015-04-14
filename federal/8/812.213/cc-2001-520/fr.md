@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/520"
 title: "Ordonnance du 17 octobre 2001 sur les dispositifs médicaux (ODim)"
 short: "ODim"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/520/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-520-20100701-fr-pdf-a.pdf"
+version: "2015-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/520/20150415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-520-20150415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les dispositifs médicaux
 812.213
 
 (ODim)
-du 17 octobre 2001 (Etat le 1er juillet 2010)
+du 17 octobre 2001 (Etat le 15 avril 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 2, 4, al. 2, 45, al. 3, 46, al. 2, 47, al. 2, 48, 49, al. 2, 50, al. 1, 51 et 82
@@ -58,7 +58,8 @@ RS 812.21
 2
 RS 734.0
 3
-RS 941.20
+[RO 1977 2394, 1993 3149, 2006 2197 annexe ch. 134, 2010 5003 annexe ch. 6.
+RO 2012 6235 art. 25]. Voir actuellement: LF du 17 juin 2011 (RS 941.20).
 4
 RS 930.11
 5
@@ -66,9 +67,9 @@ RS 814.50
 6
 RS 946.51
 7
-Nouvelle teneur selon le ch. I 7 de l'O du 11 juin 2010 portant adaptation d’ordonnances
-sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
-1er juillet 2010 (RO 2010 2749).
+Nouvelle teneur selon le ch. I 7 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
+dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
+(RO 2010 2749).
 
 1
 
@@ -83,7 +84,7 @@ qui servent:
 ou à compenser des handicaps,
 3. à analyser ou à modifier la structure anatomique, à remplacer des parties de la structure anatomique ou à analyser, modifier ou remplacer un
 processus physiologique,
-4. à réglementer la conception ou à poser des diagnostics liés à la conception. 8
+4. à réglementer la conception ou à poser des diagnostics liés à la conception.8
 
 2 Les dispositifs médicaux sont subdivisés en:
 
@@ -133,7 +134,7 @@ pesanteur;
 b.
 
 qui sont conçus pour être implantés, en tout ou partie, par une intervention
-chirurgicale ou médicale dans le corps humain ou par une intervention médicale dans un orifice naturel, et
+chirurgicale ou médicale dans le corps humain ou par une intervention médicale dans un orifice naturel; et
 
 c.
 
@@ -148,10 +149,10 @@ diagnostic in vitro.
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
 (RO 2010 1215).
 
-Dispositifs médicaux
+Dispositifs médicaux. O
 
 Art. 1a9
 
@@ -191,7 +192,7 @@ des composants de médicaments ou comme des médicaments dérivés du
 sang ou du plasma humains au sens de l’art. 1 de la directive 2001/83/CE du
 Parlement européen et du Conseil, du 6 novembre 200111, instituant un code
 communautaire relatif aux médicaments à usage humain et qui peuvent produire un effet sur le corps humain s’ajoutant à celui du dispositif;
-b. 12 aux organes, tissus ou cellules viables d’origine humaine, ni aux transplants
+b.12 aux organes, tissus ou cellules viables d’origine humaine, ni aux transplants
 standardisés;
 c.
 
@@ -204,16 +205,16 @@ c.
 aux organes, tissus ou cellules d’origine animale, sauf s’il s’agit de dispositifs médicaux fabriqués à partir de tissus dévitalisés d’origine animale ou à
 partir de produits dévitalisés provenant de tissus d’origine animale.
 
-Introduit par le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
+Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
 (RO 2010 1215).
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
 (RO 2010 1215).
 JO L 311 du 28.11.2001, p. 67; modifiée en dernier lieu par la directive 2009/53/CE,
 JO L 168 du 30.6.2009, p. 33. Les textes des directives ou règlements mentionnés dans la
-présente ordonnance peuvent être obtenus auprès du Centre suisse d’information pour les
-règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (tél.: 052 224 54 54,
-Internet: www.snv.ch).
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
+présente O peuvent être obtenus auprès du Centre suisse d’information pour les règles
+techniques (switec), Association Suisse de Normalisation (SNV), Bürglistrasse 29,
+8400 Winterthour (tél.: 052 224 54 54, Internet: www.snv.ch).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
 (RO 2010 1215).
 
 3
@@ -233,17 +234,13 @@ accessoire: tout composant qui, bien que n’étant pas un dispositif médical e
 soi, doit, selon l’emploi auquel le destine son fabricant, être utilisé avec un
 dispositif médical selon les instructions du fabricant dudit dispositif;
 
-b.
-
-...13
-
+b.13 …
 bbis.14 dispositif médical fabriqué dans l’établissement: un dispositif médical dont
 l’utilisation n’est prévue que dans l’établissement qui l’a fabriqué ou dans un
 établissement partenaire intégré au système d’assurance de la qualité de
 l’établissement fabricant;
-bter.15 système et unité de traitement: assemblage de plusieurs dispositifs médicaux classiques pour lesquels le fournisseur dispose des déclarations de
-conformité correspondantes et destiné à l’emploi prévu par le responsable de
-la première mise sur le marché;
+bter.15 système et unité de traitement: assemblage de plusieurs dispositifs médicaux classiques pour lesquels le fournisseur dispose des déclarations de conformité correspondantes et destiné à l’emploi prévu par le responsable de la
+première mise sur le marché;
 c.
 
 évaluation des performances: toute investigation visant à établir la preuve
@@ -265,6 +262,8 @@ international portant sur la reconnaissance mutuelle des évaluations et procéd
 
 qui a subi un retraitement ou une modification de telle sorte qu’il ne sert plus au but
 prévu ou ne fournit plus la performance prévue et qu’il est remis ou transféré la
+première fois en Suisse à titre onéreux ou non. Est également considérée comme une
+première mise sur le marché l’utilisation par des professionnels d’un dispositif
 
 13
 14
@@ -274,21 +273,20 @@ prévu ou ne fournit plus la performance prévue et qu’il est remis ou transf�
 
 4
 
-Abrogée par le ch. I de l'O du 24 mars 2010, avec effet au 1er avril 2010
+Abrogée par le ch. I de l’O du 24 mars 2010, avec effet au 1er avr. 2010 (RO 2010 1215).
+Introduite par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
 (RO 2010 1215).
-Introduite par le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
+Introduite par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
 (RO 2010 1215).
-Introduite par le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-Introduite par le ch. I 5 de l’O du 18 août 2004 (RO 2004 4037).
-Introduite par le ch. I 5 de l’O du 18 août 2004 (RO 2004 4037).
+Introduite par le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
+(RO 2004 4037).
+Introduite par le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
+(RO 2004 4037).
 
-Dispositifs médicaux
+Dispositifs médicaux. O
 
 812.213
 
-première fois en Suisse à titre onéreux ou non. Est également considérée comme une
-première mise sur le marché l’utilisation par des professionnels d’un dispositif
 médical importé directement d’un Etat tiers ou d’un dispositif médical fabriqué dans
 l’établissement.18
 
@@ -318,18 +316,18 @@ c.
 
 les dispositifs médicaux implantables actifs visés à l’annexe 1 de la directive
 90/385/CEE du Conseil, du 20 juin 1990, concernant le rapprochement des
-législations des Etats membres relatives aux dispositifs médicaux implantables actifs (directive 90/385/CEE)21. 22
+législations des Etats membres relatives aux dispositifs médicaux implantables actifs (directive 90/385/CEE)21.22
 
 1bis Les dispositifs médicaux classiques et implantables actifs qui constituent également des machines au sens de la directive 2006/42/CE du Parlement européen et du
 Conseil, du 17 mai 2006, relative aux machines23 et modifiant la directive 95/16/CE
 (refonte) doivent satisfaire aux exigences essentielles de santé et de sécurité figurant
-à l’annexe I de cette directive, si ces dernières sont plus spécifiques que les exigences essentielles fixées à l’al. 1. 24
+à l’annexe I de cette directive, si ces dernières sont plus spécifiques que les exigences essentielles fixées à l’al. 1.24
 1ter Les dispositifs médicaux classiques qui, outre leur emploi de dispositif médical,
 
 sont destinés à une utilisation conforme aux prescriptions sur les équipements de
 protection individuelle au sens de la directive 89/686/CEE du Conseil, du
 21 décembre 1989, concernant le rapprochement des législations des États membres
-
+relatives aux équipements de protection individuelle25, doivent également satisfaire
 18
 19
 20
@@ -337,21 +335,24 @@ protection individuelle au sens de la directive 89/686/CEE du Conseil, du
 22
 23
 24
+25
 
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
 (RO 2010 1215).
 JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE,
 JO L 247 du 21.9.2007, p. 21.
-JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le règlement (CE) no 596/2009,
+JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le R (CE) no 596/2009,
 JO L 188 du 18.7.2009, p. 14.
 JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE,
 JO L 247 du 21.9.2007, p. 21.
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
 (RO 2010 1215).
-JO L 157 du 9.6.2006, p. 24, modifiée en dernier lieu par le règlement (CE) no 596/2009,
+JO L 157 du 9.6.2006, p. 24, modifiée en dernier lieu par le R (CE) no 596/2009,
 JO L 188 du 18.7.2009, p. 14.
-Introduit par le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
+Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
 (RO 2010 1215).
+JO L 399 du 30.12.1989, p. 18, modifiée en dernier lieu par le R (CE) no 596/2009,
+JO L 188du 18.7.2009 p. 14
 
 5
 
@@ -359,9 +360,8 @@ Introduit par le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 20
 
 Substances thérapeutiques
 
-relatives aux équipements de protection individuelle25, doivent également satisfaire
 aux exigences essentielles de santé et de sécurité correspondantes figurant dans cette
-directive. 26
+directive.26
 2 Les exigences essentielles concrétisées par des normes techniques27, des spécifications techniques communes28 ou des prescriptions de la pharmacopée29 sont présumées respectées si le dispositif médical est conforme auxdites normes, spécifications
 ou prescriptions.
 3 L’Institut suisse des produits thérapeutiques (institut) fixe les normes techniques et
@@ -381,8 +381,14 @@ in vitro et des dispositifs médicaux classiques non invasifs ou n’entrant pas
 99/45/CE du Parlement européen et du Conseil, du 31 mai 1999, concernant le
 rapprochement des dispositions législatives, réglementaires et administratives des
 Etats membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses.33 34
+Art. 535
 
-25
+Classification
+
+1 Le responsable de la première mise sur le marché attribue les dispositifs médicaux
+
+classiques aux classes I, IIa, IIb et III en fonction des risques qu’ils peuvent présenter, compte tenu de l’emploi auquel ils sont destinés. Cette classification doit être
+conforme aux dispositions de l’annexe IX de la directive 93/42/CEE36.37 38
 26
 27
 
@@ -393,40 +399,36 @@ Etats membres relatives à la classification, à l’emballage et à l’étique
 32
 33
 34
+35
+36
 
 6
 
-JO L 399 du 30.12.1989, p. 18, modifiée en dernier lieu par le règlement (CE)
-no 596/2009, JO L 188du 18.7.2009 p. 14
-Introduit par le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
+Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
 (RO 2010 1215).
-Les normes techniques peuvent être obtenues auprès de switec, ou, pour les appareils
-électriques à usage médical, auprès de l’Association suisse de normalisation ou, pour l
-es appareils électriques à application médicale, auprès de l’Association suisse des
-électriciens (ASE).
-Les spécifications techniques communes peuvent être obtenues auprès de switec.
+Les normes techniques ou pour les appareils électriques à usage médical, peuvent être
+obtenues auprès de l’Association Suisse de Normalisation (SNV), Bürglistrasse 29,
+8400 Winterthur, et pour les appareils électriques à application médicale, auprès de
+l’Association suisse des électriciens (ASE), Luppmenstrasse 1, 8320 Fehraltorf.
+Les spécifications techniques communes peuvent être obtenues auprès de SNV.
 RS 812.211
 RS 814.01
 RS 814.91
 Nouvelle teneur selon le ch. 2 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
 dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
-JO L 200 du 30.7.1999, p. 1 à 68, modifiée en dernier lieu par le règlement (CE)
-no 1272/2008, JO L 353 du 31.12.2008, p. 1.
+JO L 200 du 30.7.1999, p. 1 à 68, modifiée en dernier lieu par le R (CE) no 1272/2008,
+JO L 353 du 31.12.2008, p. 1.
 Introduit par le ch. I 5 de l’O du 18 août 2004 (RO 2004 4037). Nouvelle teneur selon le
-ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010 (RO 2010 1215).
+ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+Nouvelle teneur selon le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE,
+JO L 247 du 21.9.2007, p. 21.
 
-Dispositifs médicaux
-
-Art. 535
+Dispositifs médicaux. O
 
 812.213
 
-Classification
-
-1 Le responsable de la première mise sur le marché attribue les dispositifs médicaux
-
-classiques aux classes I, IIa, IIb et III en fonction des risques qu’ils peuvent présenter, compte tenu de l’emploi auquel ils sont destinés. Cette classification doit être
-conforme aux dispositions de l’annexe IX de la directive 93/42/CEE36.37 38
 2 Toute classification déjà effectuée au sens de l’al. 1 peut être reprise pour les dispositifs médicaux importés d’un Etat contractant.
 
 Art. 6
@@ -449,23 +451,12 @@ ou implantables actifs;
 
 c.
 
-systèmes et unités de traitement. 40
+systèmes et unités de traitement.40
 
 2 Quiconque, ayant son siège en Suisse, met sur le marché pour la première fois, en
 
 Suisse ou dans un Etat contractant, un dispositif médical de diagnostic in vitro doit
 déclarer à l’institut, au plus tard au moment de la mise sur le marché:
-
-35
-36
-37
-38
-39
-
-40
-41
-42
-
 a.
 
 son nom et son adresse;
@@ -477,40 +468,13 @@ le dispositif destiné à être mis sur le marché, y compris les indications g�
 c.
 
 pour les dispositifs visés à l’annexe II de la directive 98/79/CE41 et pour les
-dispositifs d’autodiagnostic: 42
+dispositifs d’autodiagnostic:42
 1. la désignation du dispositif,
 2. toutes les données permettant l’identification du dispositif,
-
-Nouvelle teneur selon le ch. I 5 de l’O du 18 août 2004 (RO 2004 4037).
-JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE,
-JO L 247 du 21.9.2007, p. 21.
-Les reclassifications arrêtées dans le cadre de la directive 93/42/CEE font également foi
-pour la présente ordonnance.
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-Nouvelle expression selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le
-1er avril 2010 (RO 2010 1215). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le règlement (CE) no 596/2009,
-JO L 188 du 18.7.2009, p. 14.
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-
-7
-
-812.213
-3.
-4.
-5.
-
-Substances thérapeutiques
-
-ses caractéristiques de performance selon l’annexe I, section A, ch. 3,
+3. ses caractéristiques de performance selon l’annexe I, section A, ch. 3,
 de la directive 98/79/CE,
-les résultats de l’évaluation de ses performances,
-les certificats de conformité.
+4. les résultats de l’évaluation de ses performances,
+5. les certificats de conformité.
 
 2bis Il est uniquement nécessaire de déclarer les dispositifs médicaux de diagnostic in
 
@@ -518,13 +482,39 @@ vitro fabriqués dans l’établissement lorsqu’il s’agit de dispositifs mé
 l’annexe II de la directive 98/79/CE. S’il s’agit de produits au sens de la liste A de
 cette annexe, l’établissement est tenu de joindre aux documents visés à l’al. 2, let. c,
 une attestation de son accréditation, de son autorisation ou de sa reconnaissance:
+37
+38
+39
+40
+41
+42
+
+Les reclassifications arrêtées dans le cadre de la directive 93/42/CEE font également foi
+pour la présente ordonnance.
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+Nouvelle expression selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le
+1er avr. 2010 (RO 2010 1215). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le R (CE) no 596/2009,
+JO L 188 du 18.7.2009, p. 14.
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+
+7
+
+812.213
+
+Substances thérapeutiques
+
 a.
 
 si l’établissement fabricant a été désigné comme laboratoire national de référence ou est un laboratoire disposant de qualifications équivalentes; et
 
 b.
 
-si aucune spécification technique commune n’existe pour le dispositif médical concerné. 43
+si aucune spécification technique commune n’existe pour le dispositif médical concerné.43
 
 3 Quiconque met sur le marché en Suisse un dispositif médical au sens de l’art. 2,
 
@@ -565,34 +555,41 @@ directive 98/79/CE46.47
 
 L’usage de symboles, concrétisés par des normes harmonisées, en lieu et place de
 textes écrits est admis.
+3 L’information sur le produit peut être rédigée en moins de trois langues officielles,
+
+voire uniquement en anglais, pour autant:48
+a.49 que le dispositif médical soit destiné à être remis exclusivement à des professionnels ou qu’il s’agisse d’un dispositif sur mesure ou d’un dispositif
+médical fabriqué dans l’établissement;
+
 43
 44
 45
 46
 47
+48
+49
 
 8
 
-Introduit par le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
+Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
 (RO 2010 1215).
 JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE,
 JO L 247 du 21.9.2007, p. 21.
 JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE,
 JO L 247 du 21.9.2007, p. 21.
-JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le règlement (CE) no 596/2009,
+JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le R (CE) no 596/2009,
 JO L 188 du 18.7.2009, p. 14.
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
 (RO 2010 1215).
 
-Dispositifs médicaux
+Dispositifs médicaux. O
 
 812.213
 
-3 L’information sur le produit peut être rédigée en moins de trois langues officielles,
-
-voire uniquement en anglais, pour autant: 48
-a. 49 que le dispositif médical soit destiné à être remis exclusivement à des professionnels ou qu’il s’agisse d’un dispositif sur mesure ou d’un dispositif
-médical fabriqué dans l’établissement;
 b.
 
 que l’utilisateur possède les compétences techniques et linguistiques nécessaires et qu’il soit d’accord avec la ou les langues de rédaction choisies;
@@ -600,7 +597,7 @@ que l’utilisateur possède les compétences techniques et linguistiques néces
 c.
 
 que la protection des patients, des utilisateurs et des tiers soit néanmoins
-assurée, et
+assurée; et
 
 d.
 
@@ -647,27 +644,6 @@ les produits destinés à l’évaluation des performances.
 
 une marque de conformité est uniquement nécessaire s’il s’agit de dispositifs médicaux selon l’annexe II de la directive 98/79/CE51. Aucune marque de conformité
 n’est par contre nécessaire pour un produit figurant sur la liste A de cette annexe:
-
-48
-49
-50
-51
-
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le règlement (CE) no 596/2009,
-JO L 188 du 18.7.2009, p. 14.
-
-9
-
-812.213
-
-Substances thérapeutiques
-
 a.
 
 lorsque l’établissement fabricant a été désigné comme laboratoire national
@@ -681,6 +657,21 @@ lorsqu’il n’existe aucune spécification technique commune.
 
 doit être évaluée par un organe d’évaluation de la conformité selon l’annexe 3 doivent porter le numéro d’identification dudit organe. Dans le cas des marques de
 conformité étrangères, l’institut peut accepter, à la place des numéros d’identification, d’autres indications concernant l’organe d’évaluation de la conformité.
+
+50
+51
+
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le R (CE) no 596/2009,
+JO L 188 du 18.7.2009, p. 14.
+
+9
+
+812.213
+
+Substances thérapeutiques
+
 5 La marque de conformité et, s’il y a lieu, le numéro d’identification doivent figurer
 
 sur le dispositif médical même ou, lorsque cela n’est pas possible ni approprié, sur
@@ -736,18 +727,16 @@ Procédure et certificat
 1 La procédure d’évaluation de la conformité, le certificat de conformité et la décla-
 
 ration de conformité sont régis par l’annexe 3.
-10
-
-Dispositifs médicaux
-
-812.213
-
 2 En cas de recours à un organe d’évaluation de la conformité, toutes les informa-
 
 tions nécessaires à cette évaluation doivent lui être fournies.
 3 Les certificats modifiés, suspendus ou révoqués par un organe d’évaluation de la
 
 conformité ne doivent plus être utilisés dans leur forme originale.
+
+10
+
+Dispositifs médicaux. O
 
 Section 4
 
@@ -757,20 +746,23 @@ Art. 11
 
 Conditions
 
+812.213
+
 1 Les organes d’évaluation de la conformité doivent être:
 
-a.
-
-accrédités selon l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation52;
-
-b.
-
-habilités en vertu d’autres dispositions du droit fédéral, ou
-
+a.52 accrédités par le Service d’accréditation suisse conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation (OAccD)53 et,
+lorsqu’un accord international le prévoit, désignés comme tels par l’institut;
+ou
+b.54 …
 c.
 
 reconnus par la Suisse en vertu d’une convention internationale.
 
+1bis L’institut ne désigne que les organes d’évaluation de la conformité qui remplis-
+
+sent, en sus des conditions prévues par l’OAccD, les conditions visées à l’annexe 3a.
+Il évalue pour ce faire les organes d’évaluation de la conformité concernés de façon
+approfondie; l’évaluation comprend une évaluation sur place.55
 2 Le recours à des organes étrangers non reconnus au sens de l’al. 1 est admis si on
 
 peut démontrer avec vraisemblance à l’institut:
@@ -789,27 +781,30 @@ les organes suisses homologues ou les certificats qu’ils ont délivrés ne son
 reconnus par l’Etat dans lequel sont établis ces organes étrangers. Ce faisant, il tient
 compte non seulement des intérêts liés à la politique de la santé, mais aussi des intérêts relevant de l’économie nationale et des relations économiques extérieures de la
 Suisse.
-Art. 1253
+Art. 11a56
 
-Validité des certificats
+Durée, renouvellement et extension de la désignation
 
-1 Les décisions prises et les certificats délivrés par les organes d’évaluation de la
+1 La désignation est octroyée pour une durée limitée qui n’excède pas cinq ans.
+2 Elle peut être renouvelée pour des périodes n’excédant pas cinq ans chacune. Pour
 
-conformité dans le cadre des procédures définies aux annexes II, III, V et VI de la
-directive 93/42/CEE54, aux annexes 2, 3 et 5 de la directive 90/385/CEE55 et aux
+cela, une demande doit être déposée avant l’expiration de sa période de validité.
+3 La portée de la désignation peut, sur demande, être étendue par l’institut.
 
 52
 53
 54
 55
+56
 
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015
+(RO 2015 999).
 RS 946.512
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE,
-JO L 247 du 21.9.2007, p. 21.
-JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE,
-JO L 247 du 21.9.2007, p. 21.
+Abrogée par le ch. I de l’O du 1er avr. 2015, avec effet au 15 avr. 2015 (RO 2015 999).
+Introduit par le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015
+(RO 2015 999).
+Introduit par le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015
+(RO 2015 999).
 
 11
 
@@ -817,12 +812,35 @@ JO L 247 du 21.9.2007, p. 21.
 
 Substances thérapeutiques
 
-annexes III, IV, V et VII de la directive 98/79/CE56 sont valables cinq ans au maximum. Sur demande, la durée des certificats peut être prolongée de cinq ans au plus à
+4 L’institut procède aux mêmes évaluations, y compris une évaluation sur place,
+
+pour le renouvellement et pour l’extension de la portée de la désignation que pour la
+désignation. Pour le renouvellement de la désignation, il peut de surcroît superviser
+un audit effectué par l’organe d’évaluation de la conformité dans les locaux de l’un
+de ses clients.
+Art. 11b57
+
+Collaboration avec la Commission européenne et les Etats membres
+de l’Union européenne
+
+Dans la procédure de désignation, y compris le renouvellement et l’extension de la
+désignation, l’institut collabore avec la Commission européenne et les Etats
+membres de l’Union européenne selon l’annexe 3b lorsqu’un accord international le
+prévoit.
+Art. 1258
+
+Validité des certificats
+
+1 Les décisions prises et les certificats délivrés par les organes d’évaluation de la
+
+conformité dans le cadre des procédures définies aux annexes II, III, V et VI de la
+directive 93/42/CEE59, aux annexes 2, 3 et 5 de la directive 90/385/CEE60 et aux
+annexes III, IV, V et VII de la directive 98/79/CE61 sont valables cinq ans au maximum. Sur demande, la durée des certificats peut être prolongée de cinq ans au plus à
 chaque fois.
 2 Les organes d’évaluation de la conformité doivent suspendre, révoquer ou limiter
 
 tout certificat délivré par leurs soins si les conditions d’octroi ne sont plus remplies.
-Art. 1357
+Art. 1362
 
 Obligation de déclarer et d’informer
 
@@ -830,18 +848,61 @@ Obligation de déclarer et d’informer
 
 délivrés, modifiés, complétés, suspendus, limités, révoqués ou refusés par leurs soins
 en indiquant les dispositifs médicaux concernés.
-2 Les organes d’évaluation de la conformité déclarent aux autres organes homolo-
+2 Les organes d’évaluation de la conformité déclarent aux autres organes homo-
 
-gues tous les certificats suspendus, révoqués ou refusés par leurs soins en indiquant
-les dispositifs médicaux concernés. Sur demande, ils les renseignent également sur
-les certificats délivrés, modifiés ou complétés, et leur donnent d’autres informations
-à ce sujet.
+logues tous les certificats suspendus, révoqués ou refusés par leurs soins en indiquant les dispositifs médicaux concernés. Sur demande, ils les renseignent également sur les certificats délivrés, modifiés ou complétés, et leur donnent d’autres
+informations à ce sujet.
+
+57
+58
+59
+60
+61
+62
+
+12
+
+Introduit par le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015
+(RO 2015 999).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE,
+JO L 247 du 21.9.2007, p. 21.
+JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE,
+JO L 247 du 21.9.2007, p. 21.
+JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le R (CE) no 596/2009,
+JO L 188 du 18.7.2009, p. 14.
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+
+Dispositifs médicaux. O
+
+Art. 13a63
+
+812.213
+
+Contrôle des organes d’évaluation de la conformité
+
+1 L’institut
+
+contrôle les organes d’évaluation de la conformité selon l’art. 32
+OAccD64 et l’annexe 3c.
+2 Il peut, en tout temps:
+
+a.
+
+procéder à des évaluations sur place, avec ou sans préavis;
+
+b.
+
+superviser des audits effectués par les organes d’évaluation de la conformité
+dans les locaux de leurs clients.
 
 Section 5
 
 Observation des produits
 
-Art. 1458
+Art. 1465
 
 Contrôle autonome
 
@@ -864,13 +925,6 @@ tracer le produit.
 2 Il met en place à cette fin un système d’observation et y recueille, pour chaque
 
 dispositif:
-
-56
-57
-58
-
-12
-
 a.
 
 les réclamations;
@@ -891,18 +945,6 @@ e.
 
 les mesures correctives.
 
-JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le règlement (CE) no 596/2009,
-JO L 188 du 18.7.2009, p. 14.
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-Nouvelle teneur selon le ch. I 7 de l'O du 11 juin 2010 portant adaptation d’ordonnances
-sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
-1er juillet 2010 (RO 2010 2749).
-
-Dispositifs médicaux
-
-812.213
-
 3 Il doit examiner avec soin les réclamations relatives à la sécurité du produit et, le
 
 cas échéant, effectuer des contrôles par sondage et prendre des mesures correctives.
@@ -912,7 +954,24 @@ contribuer au respect des exigences de sécurité et de participer à la surveil
 sécurité dudit dispositif. Elle recueille à cette fin les réclamations ainsi que les
 expériences faites concernant l’utilisation et l’efficacité du dispositif et les transmet
 au système d’observation.
-Art. 1559
+
+63
+64
+65
+
+Introduit par le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015
+(RO 2015 999).
+RS 946.512
+Nouvelle teneur selon le ch. I 7 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
+dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
+(RO 2010 2749).
+
+13
+
+812.213
+Art. 1566
+
+Substances thérapeutiques
 
 Déclaration des incidents graves
 
@@ -948,29 +1007,15 @@ dans les autres cas: sans délai, mais en tout cas dans les 30 jours civils suiv
 
 principes de l’assurance de la qualité, ils désignent un responsable compétent, disposant d’une formation médicale ou technique appropriée, et en informent l’institut;
 cette personne assume l’obligation de déclarer.
-Art. 15a60
+Art. 15a67
 
 Déclarations sommaires
 
 Sur demande, l’institut peut accepter que le responsable de la première mise sur le
-marché d’un dispositif médical lui remette périodiquement des déclarations sommaires si la cause des incidents est connue ou si, après la mise en œuvre des retraits et
-d’autres mesures de sécurité visées à l’art. 15c, des produits comportant un défaut se
-trouvent encore sur le marché.
-
-59
-60
-
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215 3439).
-Introduit par le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-
-13
-
-812.213
-Art. 15b61
-
-Substances thérapeutiques
+marché d’un dispositif médical lui remette périodiquement des déclarations sommaires si la cause des incidents est connue ou si, après la mise en œuvre des retraits
+et d’autres mesures de sécurité visées à l’art. 15c, des produits comportant un défaut
+se trouvent encore sur le marché.
+Art. 15b68
 
 Rapport de tendances
 
@@ -978,7 +1023,25 @@ Si le responsable de la première mise sur le marché constate, dans le cadre de
 l’observation des produits, une augmentation significative du taux d’incidents, il doit
 le signaler à l’institut dans un rapport de tendances et lui communiquer les mesures
 éventuellement prises.
-Art. 15c62
+
+66
+67
+68
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215 3439).
+Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+
+Dispositifs médicaux. O
+
+Art. 15c69
+
+812.213
 
 Mesures concernant les incidents graves
 
@@ -1007,42 +1070,18 @@ c.
 toutes les informations disponibles concernant l’identité de la personne qui a
 fourni le produit au responsable de la première mise sur le marché, et, sauf
 s’il l’a vendu directement à des utilisateurs, les personnes auxquelles il l’a
-livré. 63
+livré.70
 
 3 Il est tenu de remettre à l’institut, dans un délai approprié, un rapport final concer-
 
 nant les mesures prises et les effets obtenus.
-Art. 15d64
+Art. 15d71
 
 Devoir de transmettre les informations relatives aux retraits
 et autres mesures de sécurité
 
-Toute personne qui a mis un dispositif médical sur le marché est tenue de transmettre, de façon appropriée, aux utilisateurs concernés et, le cas échéant, aux patients,
-les informations relatives aux retraits ou aux autres mesures de sécurité concernant
-ce produit.
-
-61
-62
-63
-
-64
-
-14
-
-Introduit par le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-Introduit par le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-Introduit par le ch. I 7 de l'O du 11 juin 2010 portant adaptation d’ordonnances sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le 1er juillet 2010
-(RO 2010 2749).
-Introduit par le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-
-Dispositifs médicaux
-
-Art. 15e65
-
-812.213
+Toute personne qui a mis un dispositif médical sur le marché est tenue de transmettre, de façon appropriée, aux utilisateurs concernés et, le cas échéant, aux patients, les informations relatives aux retraits ou aux autres mesures de sécurité concernant ce produit.
+Art. 15e72
 
 Collecte et évaluation des déclarations
 
@@ -1055,6 +1094,25 @@ besoins, des incidents graves. Il les informe dans tous les cas des retraits eff
 des autres mesures de sécurité concernant les produits mis sur le marché.
 3 Au besoin, l’institut publie de manière appropriée les retraits et les autres mesures
 de sécurité concernant les produits mis sur le marché.
+69
+70
+71
+72
+
+Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+Introduit par le ch. I 7 de l’O du 11 juin 2010 portant adaptation d’O sectorielles dans le
+domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2749).
+Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+
+15
+
+812.213
+
+Substances thérapeutiques
 
 Section 6
 Dispositions particulières concernant l’utilisation
@@ -1091,22 +1149,8 @@ exigences relatives à l’exploitation.
 maladies humaines transmissibles est interdite. L’institut peut accorder des dérogations dans l’intérêt de la santé publique.
 4 La remise de dispositifs médicaux de diagnostic in vitro fabriqués dans l’éta-
 
-blissement est interdite. 66
-
-65
-66
-
-Introduit par le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-Introduit par le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-
-15
-
-812.213
-Art. 1867
-
-Substances thérapeutiques
+blissement est interdite.73
+Art. 1874
 
 Utilisation
 
@@ -1120,7 +1164,22 @@ qualifications professionnelles.
 
 ajouter des groupes de dispositifs médicaux destinés à être utilisés par des professionnels et susceptibles de mettre en danger la santé humaine lorsqu’ils ne sont pas
 utilisés dans les règles de l’art.
-Art. 1968
+
+73
+74
+
+16
+
+Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+Nouvelle teneur selon le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+
+Dispositifs médicaux. O
+
+Art. 1975
+
+812.213
 
 Retraitement
 
@@ -1165,19 +1224,6 @@ des risques inhérents au dispositif considéré et à son utilisation.
 3 Les résultats des travaux de maintenance et des tests correspondants, les défauts et
 
 les dysfonctionnements constatés ainsi que les mesures prises pour y remédier doivent être consignés, et ce pour les catégories suivantes:
-67
-68
-
-16
-
-Nouvelle teneur selon le ch. I 5 de l’O du 18 août 2004 (RO 2004 4037).
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-
-Dispositifs médicaux
-
-812.213
-
 a.
 
 les dispositifs médicaux actifs;
@@ -1186,16 +1232,35 @@ b.
 
 les dispositifs médicaux avec fonction de mesure et pouvant être étalonnés.
 
-4 Pour les dispositifs médicaux avec fonction de mesure, les méthodes de contrôle
+4 Pour les dispositifs médicaux avec fonction de mesure, les procédures de contrôle
 
-visées par l’ordonnance du 17 décembre 1984 sur les vérifications69 peuvent être
-prévues.
-Art. 20a70
+visées par l’ordonnance du 15 février 2006 sur les instruments de mesure76 peuvent
+être prévues.77
+Art. 20a78
 
 Modification
 
 Toute personne qui modifie ou fait modifier ou qui remet à neuf ou fait remettre à
 neuf un dispositif médical de manière non conforme au but prévu ou de manière à en
+75
+76
+77
+78
+
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+RS 941.210
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015
+(RO 2015 999).
+Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+
+17
+
+812.213
+
+Substances thérapeutiques
+
 modifier les performances doit satisfaire aux exigences régissant la première mise
 sur le marché.
 Art. 21
@@ -1236,23 +1301,6 @@ autorisé à être mis sur le marché en Suisse.
 3 Dans les cas dûment motivés, il peut lier l’octroi d’un certificat à certaines condi-
 
 tions.
-
-69
-
-70
-
-[RO 1985 56, 1996 987 art. 20 al. 2, 1997 2761 ch. II let. b, 1999 133 ch. III 1.
-RO 2006 1453 art. 36]. Voir actuellement l’O du 15 fév. 2006 sur instruments de mesure
-(RS 941.210).
-Introduit par le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-
-17
-
-812.213
-
-Substances thérapeutiques
-
 4 Il révoque un certificat:
 
 a.
@@ -1280,8 +1328,15 @@ Principe
 rieur) a pour but d’assurer que les dispositifs médicaux mis sur le marché, les procédures de mise sur le marché, l’observation des produits et l’utilisation des dispositifs
 médicaux sont conformes aux dispositions de la présente ordonnance. Le contrôle
 ultérieur porte également sur les dispositifs médicaux qui sont mis sur le marché
+
+18
+
+Dispositifs médicaux. O
+
+812.213
+
 dans un Etat contractant par quiconque ayant son siège en Suisse, de même que sur
-la procédure de mise sur le marché et l’observation desdits dispositifs.71
+la procédure de mise sur le marché et l’observation desdits dispositifs.79
 2 Le contrôle ultérieur est effectué par prise d’échantillons ou à la suite d’incidents
 graves.
 
@@ -1306,7 +1361,7 @@ et des unités de traitement;
 
 c.
 
-de la maintenance et du retraitement des dispositifs médicaux par les professionnels qui s’en servent, hormis dans les hôpitaux. 72
+de la maintenance et du retraitement des dispositifs médicaux par les professionnels qui s’en servent, hormis dans les hôpitaux.80
 
 Art. 25
 
@@ -1316,23 +1371,11 @@ Organe de coordination
 
 a.
 
-71
-72
-
-18
-
 coordonne le contrôle ultérieur et, le cas échéant, la vérification des fonctions de mesure des dispositifs médicaux ainsi que la notification des décisions prises par différentes autorités;
-Nouvelle teneur selon le ch. I 5 de l’O du 18 août 2004 (RO 2004 4037).
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-
-Dispositifs médicaux
-
-812.213
 
 b.
 
-fait office de centre d’information pour toute question ou déclaration73 ayant
+fait office de centre d’information pour toute question ou déclaration81 ayant
 trait aux dispositifs médicaux;
 
 c.
@@ -1354,8 +1397,23 @@ Attributions
 Afin de vérifier la conformité des dispositifs médicaux, les organes chargés du
 contrôle ultérieur peuvent, à titre gratuit:
 a.
+79
+80
+81
 
 exiger les preuves et les informations nécessaires;
+Nouvelle teneur selon le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+Nouvelle expression selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le
+1er avr. 2010 (RO 2010 1215). Il a été tenu compte de cette mod. dans tout le texte.
+
+19
+
+812.213
+
+Substances thérapeutiques
 
 b.
 
@@ -1365,10 +1423,13 @@ c.
 
 faire procéder à des contrôles;
 
-d. 74 pénétrer, pendant les heures usuelles de travail, dans les locaux commerciaux des personnes tenues de renseigner ainsi que visiter leurs installations;
-e. 75 demander à voir leurs documents et exiger que ceux-ci ou des compléments
+d.82
+
+pénétrer, pendant les heures usuelles de travail, dans les locaux commerciaux des personnes tenues de renseigner ainsi que visiter leurs installations;
+
+e.83 demander à voir leurs documents et exiger que ceux-ci ou des compléments
 d’information soient rédigés dans l’une des langues officielles ou en anglais.
-Art. 26a76
+Art. 26a84
 
 Traitement des données personnelles
 
@@ -1380,31 +1441,8 @@ sont recueillies dans le cadre de la surveillance officielle du marché (art. 58
 LPTh).
 2 Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992
 
-sur la protection des données77.
-
-73
-
-74
-75
-76
-77
-
-Nouvelle expression selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le
-1er avril 2010 (RO 2010 1215). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-Introduit par le ch. I 5 de l’O du 18 août 2004 (RO 2004 4037).
-RS 235.1
-
-19
-
-812.213
-Art. 26b78
-
-Substances thérapeutiques
+sur la protection des données85.
+Art. 26b86
 
 Obligation de collaborer et d’informer
 
@@ -1428,7 +1466,40 @@ criptions légales, présente un danger immédiat et grave pour la santé ou la 
 des patients, des utilisateurs ou de tiers, les organes d’exécution concernés prennent
 immédiatement les dispositions nécessaires pour retirer le dispositif du marché,
 interdire sa mise sur le marché ou le mettre sous séquestre. L’institut prend ensuite
-les mesures nécessaires conformément à l’art. 66 LPTh. Si la protection de la population l’exige, il prend les mesures sous la forme d’une décision de portée générale.79
+les mesures nécessaires conformément à l’art. 66 LPTh. Si la protection de la popu82
+83
+84
+85
+86
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
+Introduit par le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
+(RO 2004 4037).
+RS 235.1
+Introduit par le ch. I 7 de l’O du 11 juin 2010 portant adaptation d’O sectorielles dans le
+domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2749).
+
+Dispositifs médicaux. O
+
+812.213
+
+lation l’exige, il prend les mesures sous la forme d’une décision de portée générale.87
+Art. 27a88
+
+Modification des annexes
+
+1 Le Département fédéral de l’intérieur peut adapter les annexes de la présente
+
+ordonnance à l’évolution des normes internationales ou des connaissances techniques.
+2 Il procède aux adaptations susceptibles de constituer des entraves techniques au
+
+commerce avec l’accord du Département fédéral de l’économie, de la formation et
+de la recherche.
 
 Section 8
 
@@ -1441,44 +1512,20 @@ Abrogation du droit en vigueur
 Les actes législatifs suivants sont abrogés:
 a.
 
-l’ordonnance du 24 janvier 1996 sur les dispositifs médicaux80;
+l’ordonnance du 24 janvier 1996 sur les dispositifs médicaux89;
 
 b.
 
 l’ordonnance du 24 février 1993 concernant les trousses de diagnostic in
-vitro81.
+vitro90.
 
-Art. 2982
+Art. 2991
 
 Dispositions transitoires de la modification du 24 mars 2010
 
 1 Les hôpitaux mettent en place leur système interne de déclaration obéissant aux
 
 principes de l’assurance de la qualité jusqu’au 1er juillet 2011.
-78
-
-79
-
-80
-81
-82
-
-20
-
-Introduit par le ch. I 7 de l'O du 11 juin 2010 portant adaptation d’ordonnances sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le 1er juillet 2010
-(RO 2010 2749).
-Nouvelle teneur selon le ch. I 7 de l'O du 11 juin 2010 portant adaptation d’ordonnances
-sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
-1er juillet 2010 (RO 2010 2749).
-[RO 1996 987 1868, 1998 1496 ch. I et II]
-[RO 1993 967 1350, 1996 2348]
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-
-Dispositifs médicaux
-
-812.213
-
 2 Les cantons procèdent au contrôle de la maintenance et du retraitement des dispo-
 
 sitifs médicaux par les professionnels qui s’en servent à partir du 1er juillet 2011.
@@ -1487,6 +1534,23 @@ Art. 30
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
+
+87
+
+88
+89
+90
+91
+
+Nouvelle teneur selon le ch. I 7 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
+dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
+(RO 2010 2749).
+Introduit par le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015
+(RO 2015 999).
+[RO 1996 987 1868, 1998 1496 ch. I et II]
+[RO 1993 967 1350, 1996 2348]
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
+(RO 2010 1215).
 
 21
 
@@ -1510,12 +1574,12 @@ MD nnnnn
 
 812.213
 
-Dispositifs médicaux
+Dispositifs médicaux. O
 
-Annexe 283
+Annexe 292
 (art. 8, al. 1)
-La marque de conformité suivante est définie dans les directives 93/42/CEE84
-annexe XII, 98/79/CE85 annexe X et 90/385/CEE86 annexe 9. La représentation
+La marque de conformité suivante est définie dans les directives 93/42/CEE93
+annexe XII, 98/79/CE94 annexe X et 90/385/CEE95 annexe 9. La représentation
 graphique revêt un caractère informatif.
 
 Si la conformité a été établie par un organe d’évaluation, le numéro d’identification
@@ -1523,16 +1587,16 @@ dudit organe est ajouté en regard de la marque de conformité.
 
 nnnn
 
-83
-84
-85
-86
+92
+93
+94
+95
 
-Nouvelle teneur selon le ch. III al. 2 de l'O du 24 mars 2010, en vigueur depuis le
-1er avril 2010 (RO 2010 1215).
+Nouvelle teneur selon le ch. III al. 2 de l’O du 24 mars 2010, en vigueur depuis le
+1er avr. 2010 (RO 2010 1215).
 JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE,
 JO L 247 du 21.9.2007, p. 21.
-JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le règlement (CE) no 596/2009,
+JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le R (CE) no 596/2009,
 JO L 188 du 18.7.2009, p. 14.
 JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE,
 JO L 247 du 21.9.2007, p. 21.
@@ -1543,7 +1607,7 @@ JO L 247 du 21.9.2007, p. 21.
 
 Substances thérapeutiques
 
-Annexe 387
+Annexe 396
 (art. 10, al. 1)
 
 Les procédures d’évaluation de la conformité
@@ -1552,15 +1616,15 @@ procédure d’évaluation de la conformité et à l’établissement de la déc
 conformité. Les définitions et les procédures à suivre figurent:
 a.
 
-dans les annexes 2 à 5 de la directive 90/385/CEE pour les dispositifs médicaux implantables actifs88;
+dans les annexes 2 à 5 de la directive 90/385/CEE pour les dispositifs médicaux implantables actifs97;
 
 b.
 
-dans les annexes II à X de la directive 93/42/CEE pour les dispositifs médicaux classiques89;
+dans les annexes II à X de la directive 93/42/CEE pour les dispositifs médicaux classiques98;
 
 c.
 
-dans les annexes II à VIII de la directive 98/79/CE pour les dispositifs médicaux de diagnostic in vitro90.
+dans les annexes II à VIII de la directive 98/79/CE pour les dispositifs médicaux de diagnostic in vitro99.
 
 2. Un organe d’évaluation de la conformité doit être consulté:
 a.
@@ -1586,10 +1650,10 @@ avec fonction de mesure.
 
 3. Aucun organe d’évaluation de la conformité ne doit être consulté pour:
 
-87
-88
-89
-90
+96
+97
+98
+99
 
 24
 
@@ -1603,15 +1667,15 @@ b.
 les dispositifs médicaux de diagnostic in vitro selon l’annexe II de la directive 98/79/CE, si:
 
 Mise à jour selon le ch. I 5 de l’O du 18 août 2004 (RO 2004 4037) et le ch. III al. 1 de
-l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010 (RO 2010 1215).
+l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
 JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE,
 JO L 247 du 21.9.2007, p. 21.
 JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE,
 JO L 247 du 21.9.2007, p. 21.
-JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le règlement (CE) no 596/2009,
+JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le R (CE) no 596/2009,
 JO L 188 du 18.7.2009, p. 14.
 
-Dispositifs médicaux
+Dispositifs médicaux. O
 
 1.
 2.
@@ -1736,7 +1800,7 @@ L’évaluation de la conformité doit être effectuée selon la procédure déf
 l’annexe VIII de la directive 93/42/CEE ou, pour les dispositifs médicaux implantables actifs, selon l’annexe VI de la directive 90/385/CEE.
 26
 
-Dispositifs médicaux
+Dispositifs médicaux. O
 
 812.213
 
@@ -1824,9 +1888,8 @@ déclaration selon laquelle le produit satisfait aux exigences essentielles.
 L’établissement fabricant doit disposer d’un système d’assurance de la qualité
 adéquat, conformément aux normes reconnues sur le plan national ou international
 (p. ex. Bonnes pratiques de laboratoire de microbiologie et de sérologie au sens de
-l’ordonnance du 26 juin 1996 sur les laboratoires de microbiologie et de sérologie91,
-norme européenne EN ISO/IEC 17025 2000 [Prescriptions générales concernant la
-compétence des laboratoires d’étalonnages et d’essais] ou EA-04/10: 2002 [Accreditation for Microbiological Laboratories]).
+l’ordonnance du 26 juin 1996 sur les laboratoires de microbiologie et de sérologie100, norme européenne EN ISO/IEC 17025 2000 [Prescriptions générales concernant la compétence des laboratoires d’étalonnages et d’essais] ou EA-04/10: 2002
+[Accreditation for Microbiological Laboratories]).
 La documentation concernant le dispositif doit prouver qu’il est conforme aux
 exigences essentielles selon l’annexe I de la directive 98/79/CE et qu’il présente
 bien les performances revendiquées.
@@ -1848,7 +1911,7 @@ si aucune spécification technique commune n’existe.
 des tiers:
 a.
 
-91
+100
 
 28
 
@@ -1860,7 +1923,7 @@ données suivantes:
 du responsable de la première mise sur le marché, ou déclaration selon
 RS 818.123.1
 
-Dispositifs médicaux
+Dispositifs médicaux. O
 
 812.213
 
@@ -1883,11 +1946,82 @@ conformément à la let. a, ch. 3.
 
 Substances thérapeutiques
 
-Annexe 492
+Annexe 3a101
+(art. 11, al. 1bis)
+
+Conditions de désignation des organes d’évaluation
+de la conformité
+Seuls les organes d’évaluation de la conformité qui satisfont aux conditions figurant
+à l’annexe I du règlement d’exécution (UE) no 920/2013102 peuvent être désignés.
+
+101
+
+Introduite par le ch. II de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015
+(RO 2015 999).
+102 R d’ex. (UE) no 920/2013 de la Commission du 24 sept. 2013 relatif à la désignation et au
+contrôle des organismes notifiés au titre de la directive 90/385/CEE du Conseil
+concernant les dispositifs médicaux implantables actifs et de la directive 93/42/CEE du
+Conseil relative aux dispositifs médicaux, version du JO L 253 du 25.9.2013, p. 8.
+
+30
+
+812.213
+
+Dispositifs médicaux. O
+
+Annexe 3b103
+(art. 11b)
+
+Collaboration avec la Commission européenne et les Etats
+membres de l’Union européenne
+Un représentant de la Commission européenne et des représentants d’autorités de
+désignation de deux Etats membres de l’Union européenne peuvent participer aux
+évaluations des organes d’évaluation de la conformité faites par l’institut, y compris
+aux évaluations sur place. Ils ont accès aux documents nécessaires pour évaluer les
+organes concernés.
+
+103
+
+Introduite par le ch. II de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015
+(RO 2015 999).
+
+31
+
+812.213
+
+Substances thérapeutiques
+
+Annexe 3c104
+(art. 13a)
+
+Contrôle des organes d’évaluation de la conformité
+L’institut examine des évaluations faites par les organes d’évaluation de la conformité, procède à des évaluations sur place et supervise des audits:
+
+104
+
+32
+
+a.
+
+au moins tous les 12 mois: pour les organes d’évaluation de la conformité
+comptant plus de 100 clients;
+
+b.
+
+au moins tous les 18 mois: pour les autres organes d’évaluation de la conformité.
+
+Introduite par le ch.II de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015
+(RO 2015 999).
+
+812.213
+
+Dispositifs médicaux. O
+
+Annexe 4105
 
 Equivalences des termes utilisés dans l’ODim et
-des termes utilisés dans les annexes des directives 90/385/CEE93,
-93/42/CEE94 et 98/79/CE95
+des termes utilisés dans les annexes des directives 90/385/CEE106,
+93/42/CEE107 et 98/79/CE108
 Afin d’interpréter correctement les annexes des directives CE auxquelles renvoie la
 présente ordonnance, on tiendra compte des équivalences suivantes:
 Terme CE
@@ -1898,28 +2032,25 @@ organisme notifié
 
 organe d’évaluation de la conformité
 
-directive 80/181/CEE96
+directive 80/181/CEE109
 
-ordonnance du 23 novembre 1994 sur
-les unités97
+ordonnance du 23 novembre 1994 sur les
+unités110
 
-déclaration CE de conformité
-(annexe II, système complet
-d’assurance de la qualité)
-
-déclaration de conformité relative au
+déclaration CE de conformité (annexe II, déclaration de conformité relative au
+système complet d’assurance de
 système complet d’assurance de la qualité
-
+la qualité)
 personne responsable selon l’art. 14,
 par. 2, de la directive 93/42/CEE
 
-responsable de la première mise sur
-le marché
+responsable de la première mise sur le
+marché
 
 mandataire
 
-responsable de la première mise sur
-le marché
+responsable de la première mise sur le
+marché
 
 autorité compétente
 
@@ -1934,43 +2065,43 @@ certificat d’examen CE de type
 
 certificat d’examen de type
 
-92
-93
-94
-95
-96
-97
+105
+106
+107
+108
+109
+110
 
-30
-
-Nouvelle teneur selon le ch. III al. 2 de l'O du 24 mars 2010, en vigueur depuis le
-1er avril 2010 (RO 2010 1215).
+Nouvelle teneur selon le ch. III al. 2 de l’O du 24 mars 2010, en vigueur depuis le
+1er avr. 2010 (RO 2010 1215).
 JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE,
 JO L 247 du 21.9.2007, p. 21.
 JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE,
 JO L 247 du 21.9.2007, p. 21.
-JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le règlement (CE) no 596/2009,
+JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le R (CE) no 596/2009,
 JO L 188 du 18.7.2009, p. 14.
 JO L 39 du 15.02.1980. p. 4.
 RS 941.202
 
-Dispositifs médicaux
-
-812.213
-Annexe 598
-
-98
-
-Abrogée le ch. III al. 3 de l'O du 24 mars 2010, avec effet au 1er avril 2010
-(RO 2010 1215).
-
-31
+33
 
 812.213
 
 Substances thérapeutiques
 
-Annexe 699
+Annexe 5111
+
+111
+
+34
+
+Abrogée le ch. III al. 3 de l’O du 24 mars 2010, avec effet au 1er avr. 2010
+(RO 2010 1215).
+
+Dispositifs médicaux. O
+
+812.213
+Annexe 6112
 (art. 18)
 
 1. Groupes de dispositifs médicaux
@@ -1984,7 +2115,7 @@ humain (dispositifs longue durée);
 
 b.
 
-les lasers de la classe 4 selon la norme EN 60825-1:1994100 et ses amendements A1:2002 et A2:2001 (lasers de forte puissance).
+les lasers de la classe 4 selon la norme EN 60825-1:1994113 et ses amendements A1:2002 et A2:2001 (lasers de forte puissance).
 
 c.
 
@@ -1992,9 +2123,6 @@ les sources de lumière pulsée et non cohérente de forte puissance, comme les
 lampes flash de forte puissance.
 
 2. Exigences de formation
-
-99
-
 a.
 
 les dispositifs injectables longue durée peuvent être utilisés par les professionnels diplômés en soins infirmiers et au bénéfice d’une spécialisation
@@ -2015,9 +2143,16 @@ les patients traités avec des lasers de forte puissance ou des sources de
 lumière pulsée et non cohérente de forte puissance doivent bénéficier d’une
 assistance médicale avant et après le traitement.
 
-Introduite par le ch. II al. 2 de l’O du 18 août 2004 (RO 2004 4037). Mise à jour selon
-le ch. III al. 1 de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 1215).
-100 Cette norme peut être obtenue auprès de switec.
+112
 
-32
+Introduite par le ch. II al. 2 de l’O du 18 août 2004 (RO 2004 4037). Mise à jour selon le
+ch. III al. 1 de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+113 Cette norme peut être obtenue auprès de SNV, Bürglistrasse 29, 8400 Winterthour.
+
+35
+
+812.213
+
+36
+
+Substances thérapeutiques
