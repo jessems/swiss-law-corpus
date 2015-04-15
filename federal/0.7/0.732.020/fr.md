@@ -4,8 +4,8 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Convention du 17 juin 1994 sur la sûreté nucléaire"
 lang: "fr"
-version: "2011-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20111215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20111215-fr-pdf-a.pdf"
+version: "2015-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20150416/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20150416-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 20 juin 19961
 Instrument de ratification déposé par la Suisse le 12 septembre 1996
 Entrée en vigueur pour la Suisse le 11 décembre 1996
 
-(Etat le 15
+(Etat le 16
 
-décembre 2011)
+avril 2015)
 
 Préambule
 Les Parties contractantes,
@@ -70,7 +70,7 @@ RS 0.732.321.2
 
 0.732.020
 
-Energie
+Energie nucléaire
 
 ix) affirmant la nécessité d’entreprendre rapidement l’élaboration d’une convention internationale sur la sûreté de la gestion des déchets radioactifs dès
 que le processus d’élaboration des fondements de la sûreté de la gestion des
@@ -91,18 +91,18 @@ Objectifs
 Les objectifs de la présente Convention sont les suivants:
 i)
 
-Atteindre et maintenir un haut niveau de sûreté nucléaire dans le monde
+atteindre et maintenir un haut niveau de sûreté nucléaire dans le monde
 entier grâce à l’amélioration des mesures nationales et de la coopération
 internationale, et notamment, s’il y a lieu, de la coopération technique en
 matière de sûreté;
 
 ii)
 
-Etablir et maintenir, dans les installations nucléaires, des défenses efficaces
+établir et maintenir, dans les installations nucléaires, des défenses efficaces
 contre les risques radiologiques potentiels afin de protéger les individus, la
 société et l’environnement contre les effets nocifs des rayonnements ionisants émis par ces installations;
 
-iii) Prévenir les accidents ayant des conséquences radiologiques et atténuer ces
+iii) prévenir les accidents ayant des conséquences radiologiques et atténuer ces
 conséquences au cas où de tels accidents se produiraient.
 Art. 2
 
@@ -114,24 +114,23 @@ Aux fins de la présente Convention:
 
 i)
 
-Par «installation nucléaire», il faut entendre, pour chaque Partie contractante,
-toute centrale électronucléaire civile fixe relevant de sa juridiction, y compris les installations de stockage, de manutention et de traitement des matières radioactives qui se trouvent sur le même site et qui sont directement liées
-à l’exploitation de la centrale électronucléaire. Une telle centrale cesse d’être
-une installation nucléaire lorsque tous les éléments combustibles nucléaires
-ont été retirés définitivement du cœur du réacteur et stockés de façon sûre
-conformément aux procédures approuvées, et qu’un programme de déclassement a été approuvé par l’organisme de réglementation;
+par «installation nucléaire», il faut entendre, pour chaque Partie contractante,
+toute centrale électronucléaire civile fixe relevant de sa juridiction, y compris les installations de stockage, de manutention et de traitement des matières radioactives qui se trouvent sur le même site et qui sont directement
+liées à l’exploitation de la centrale électronucléaire. Une telle centrale cesse
+d’être une installation nucléaire lorsque tous les éléments combustibles nucléaires ont été retirés définitivement du cœur du réacteur et stockés de façon
+sûre conformément aux procédures approuvées, et qu’un programme de déclassement a été approuvé par l’organisme de réglementation;
 
 ii)
 
-Par «organisme de réglementation», il faut entendre, pour chaque Partie contractante, un ou plusieurs organismes investis par celle-ci du pouvoir juridique de délivrer des autorisations et d’élaborer la réglementation en matière
+par «organisme de réglementation», il faut entendre, pour chaque Partie contractante, un ou plusieurs organismes investis par celle-ci du pouvoir juridique de délivrer des autorisations et d’élaborer la réglementation en matière
+
+Sûreté nucléaire. Conv.
 
 0.732.020
 
-Sûreté nucléaire
-
 de choix de site, de conception, de construction, de mise en service,
 d’exploitation ou de déclassement des installations nucléaires;
-iii) Par «autorisation», il faut entendre toute autorisation que l’organisme de
+iii) par «autorisation», il faut entendre toute autorisation que l’organisme de
 réglementation délivre au requérant et qui lui confère la responsabilité du
 choix de site, de la conception, de la construction, de la mise en service, de
 l’exploitation ou du déclassement d’une installation nucléaire.
@@ -175,7 +174,7 @@ possibles, ainsi que des conséquences sociales, environnementales et économiqu
 
 0.732.020
 
-Energie
+Energie nucléaire
 
 b) Législation et réglementation
 Art. 7
@@ -187,16 +186,16 @@ réglementaire pour régir la sûreté des installations nucléaires.
 2. Le cadre législatif et réglementaire prévoit:
 i)
 
-L’établissement de prescriptions et de règlements de sûreté nationaux pertinents;
+l’établissement de prescriptions et de règlements de sûreté nationaux pertinents;
 
 ii)
 
-Un système de délivrance d’autorisations pour les installations nucléaires et
+un système de délivrance d’autorisations pour les installations nucléaires et
 l’interdiction d’exploiter une installation nucléaire sans autorisation;
 
-iii) Un système d’inspection et d’évaluation réglementaires des installations
+iii) un système d’inspection et d’évaluation réglementaires des installations
 nucléaires pour vérifier le respect des règlements applicables et des conditions des autorisations;
-iv) Des mesures destinées à faire respecter les règlements applicables et les conditions des autorisations, y compris la suspension, la modification ou le
+iv) des mesures destinées à faire respecter les règlements applicables et les conditions des autorisations, y compris la suspension, la modification ou le
 retrait de celles-ci.
 Art. 8
 
@@ -225,11 +224,11 @@ Chaque Partie contractante prend les mesures appropriées pour que toutes les or
 
 4
 
-0.732.020
-
-Sûreté nucléaire
+Sûreté nucléaire. Conv.
 
 Art. 11
+
+0.732.020
 
 Ressources financières et humaines
 
@@ -258,13 +257,15 @@ Evaluation et vérification de la sûreté
 Chaque Partie contractante prend les mesures appropriées pour qu’il soit procédé à:
 i)
 
-Des évaluations de sûreté approfondies et systématiques avant la construction et la mise en service d’une installation nucléaire et pendant toute la
-durée se sa vie. Ces évaluations sont solidement étayées, actualisées ultérieurement compte tenu de l’expérience d’exploitation et d’informations nouvelles importantes concernant la sûreté, et examinées sous l’autorité de
-l’organisme de réglementation;
+des évaluations de sûreté approfondies et systématiques avant la construction
+et la mise en service d’une installation nucléaire et pendant toute la durée se
+sa vie. Ces évaluations sont solidement étayées, actualisées ultérieurement
+compte tenu de l’expérience d’exploitation et d’informations nouvelles importantes concernant la sûreté, et examinées sous l’autorité de l’organisme
+de réglementation;
 
 ii)
 
-Des vérifications par analyse, surveillance, essais et inspection afin de veiller
+des vérifications par analyse, surveillance, essais et inspection afin de veiller
 à ce que l’état physique et l’exploitation d’une installation nucléaire restent
 conformes à sa conception, aux exigences nationales de sûreté applicables et
 aux limites et conditions d’exploitation.
@@ -285,7 +286,7 @@ niveau national.
 0.732.020
 Art. 16
 
-Energie
+Energie nucléaire
 
 Organisation pour les cas d’urgence
 
@@ -312,48 +313,48 @@ Chaque Partie contractante prend les mesures nécessaires pour que les procédur
 appropriées soient mises en place et appliquées en vue:
 i)
 
-D’évaluer tous les facteurs pertinents liés au site qui sont susceptibles
+d’évaluer tous les facteurs pertinents liés au site qui sont susceptibles
 d’influer sur la sûreté d’une installation nucléaire pendant la durée de sa vie
 prévue;
 
 ii)
 
-D’évaluer les incidences qu’une installation nucléaire en projet est susceptible d’avoir, du point de vue de la sûreté, sur les individus, la société et
+d’évaluer les incidences qu’une installation nucléaire en projet est susceptible d’avoir, du point de vue de la sûreté, sur les individus, la société et
 l’environnement;
 
-iii) De réévaluer, selon les besoins, tous les facteurs pertinents mentionnés aux
+iii) de réévaluer, selon les besoins, tous les facteurs pertinents mentionnés aux
 al. i) et ii) de manière à garantir que l’installation nucléaire reste acceptable
 du point de vue de la sûreté;
-iv) De consulter les Parties contractantes voisines d’une installation nucléaire en
+iv) de consulter les Parties contractantes voisines d’une installation nucléaire en
 projet dans la mesure où cette installation est susceptible d’avoir des conséquences pour elles, et, à leur demande, de leur communiquer les informations nécessaires afin qu’elles puissent évaluer et apprécier elles-mêmes
 l’impact possible sur leur propre territoire de l’installation nucléaire du point
 de vue de la sûreté.
 
 6
 
-0.732.020
-
-Sûreté nucléaire
+Sûreté nucléaire. Conv.
 
 Art. 18
+
+0.732.020
 
 Conception et construction
 
 Chaque Partie contractante prend les mesures appropriées pour que:
 i)
 
-Lors de la conception et de la construction d’une installation nucléaire, plusieurs niveaux et méthodes de protection fiables (défense en profondeur)
+lors de la conception et de la construction d’une installation nucléaire, plusieurs niveaux et méthodes de protection fiables (défense en profondeur)
 soient prévus contre le rejet de matières radioactives, en vue de prévenir les
 accidents et d’atténuer leurs conséquences radiologiques au cas où de tels
 accidents se produiraient;
 
 ii)
 
-Les technologies utilisées dans la conception et la construction d’une installation nucléaire soient éprouvées par l’expérience ou qualifiées par des
-essais ou des analyses;
+les technologies utilisées dans la conception et la construction d’une installation nucléaire soient éprouvées par l’expérience ou qualifiées par des essais
+ou des analyses;
 
-iii) La conception d’une installation nucléaire permette un fonctionnement fiable, stable et facilement maîtrisable, les facteurs humains et l’interface
-homme-machine étant pris tout particulièrement en considération.
+iii) la conception d’une installation nucléaire permette un fonctionnement fiable,
+stable et facilement maîtrisable, les facteurs humains et l’interface hommemachine étant pris tout particulièrement en considération.
 Art. 19
 
 Exploitation
@@ -361,38 +362,36 @@ Exploitation
 Chaque Partie contractante prend les mesures appropriées afin que:
 i)
 
-L’autorisation initiale d’exploiter une installation nucléaire se fonde sur une
+l’autorisation initiale d’exploiter une installation nucléaire se fonde sur une
 analyse de sûreté appropriée et un programme de mise en service démontrant
 que l’installation, telle que construite, est conforme aux exigences de conception et de sûreté;
 
 ii)
 
-Les limites et conditions d’exploitation découlant de l’analyse de sûreté, des
+les limites et conditions d’exploitation découlant de l’analyse de sûreté, des
 essais et de l’expérience d’exploitation soient définies et révisées si besoin
 est pour délimiter le domaine dans lequel l’exploitation est sûre;
 
-iii) L’exploitation, la maintenance, l’inspection et les essais d’une installation
-nucléaire soient assurés conformément à des procédures approuvées;
-iv) Des procédures soient établies pour faire face aux incidents de fonctionnement prévus et aux accidents;
+iii) l’exploitation, la maintenance, l’inspection et les essais d’une installation nucléaire soient assurés conformément à des procédures approuvées;
+iv) des procédures soient établies pour faire face aux incidents de fonctionnement prévus et aux accidents;
 v)
 
-L’appui nécessaire en matière d’ingénierie et de technologie dans tous les
-domaines liés à la sûreté soit disponible pendant toute la durée de la vie
-d’une installation nucléaire;
+l’appui nécessaire en matière d’ingénierie et de technologie dans tous les domaines liés à la sûreté soit disponible pendant toute la durée de la vie d’une
+installation nucléaire;
 
-vi) Les incidents significatifs pour la sûreté soient notifiés en temps voulu par le
+vi) les incidents significatifs pour la sûreté soient notifiés en temps voulu par le
 titulaire de l’autorisation correspondante à l’organisme de réglementation;
-vii) Des programmes de collecte et d’analyse des données de l’expérience
+vii) des programmes de collecte et d’analyse des données de l’expérience
 d’exploitation soient mis en place, qu’il soit donné suite aux résultats obtenus et aux conclusions tirées, et que les mécanismes existants soient utilisés
 pour mettre les données d’expérience importantes en commun avec des
 organismes internationaux et avec d’autres organismes exploitants et organismes de réglementation;
-viii) La production de déchets radioactifs résultant de l’exploitation d’une installation nucléaire soit aussi réduite que possible compte tenu du procédé considéré, du point de vue à la fois de l’activité et du volume, et que, pour toute
+viii) la production de déchets radioactifs résultant de l’exploitation d’une installation nucléaire soit aussi réduite que possible compte tenu du procédé considéré, du point de vue à la fois de l’activité et du volume, et que, pour toute
 opération nécessaire de traitement et de stockage provisoire de combustible
 7
 
 0.732.020
 
-Energie
+Energie nucléaire
 
 irradié et de déchets directement liés à l’exploitation et se trouvant sur le
 même site que celui de l’installation nucléaire, il soit tenu compte du conditionnement et du stockage définitif.
@@ -429,20 +428,20 @@ financières. Les Parties contractantes fixent en particulier et conformément a
 Règles de procédure:
 i)
 
-Des principes directeurs concernant la forme et la structure des rapports à
+des principes directeurs concernant la forme et la structure des rapports à
 présenter en application de l’art. 5;
 
 ii)
 
-Une date pour la présentation des rapports en question;
+une date pour la présentation des rapports en question;
 
-iii) La procédure d’examen de ces rapports.
+iii) la procédure d’examen de ces rapports.
 
 8
 
-0.732.020
+Sûreté nucléaire. Conv.
 
-Sûreté nucléaire
+0.732.020
 
 2. Aux réunions d’examen, les Parties contractantes peuvent, au besoin, réexaminer
 les arrangements pris en vertu des al. i) à iii) ci-dessus et adopter des révisions par
@@ -455,13 +454,13 @@ Réunions extraordinaires
 Une réunion extraordinaire des Parties contractantes se tient:
 i)
 
-S’il en est ainsi décidé par la majorité des Parties contractantes présentes et
+s’il en est ainsi décidé par la majorité des Parties contractantes présentes et
 votantes lors d’une réunion, les abstentions étant considérées comme des
 votes;
 
 ii)
 
-Sur demande écrite d’une Partie contractante, dans un délai de six mois à
+sur demande écrite d’une Partie contractante, dans un délai de six mois à
 compter du moment où cette demande a été communiquée aux Parties contractantes et où le secrétariat visé à l’art. 28 a reçu notification du fait que la
 demande a été appuyée par la majorité d’entre elles.
 
@@ -498,7 +497,7 @@ de la réunion.
 0.732.020
 Art. 27
 
-Energie
+Energie nucléaire
 
 Confidentialité
 
@@ -521,12 +520,12 @@ fait fonction de secrétariat des réunions des Parties contractantes.
 2. Le secrétariat:
 i)
 
-Convoque les réunions des Parties contractantes, les prépare et en assure le
+convoque les réunions des Parties contractantes, les prépare et en assure le
 service;
 
 ii)
 
-Transmet aux Parties contractantes les informations reçues ou préparées conformément aux dispositions de la présente Convention.
+transmet aux Parties contractantes les informations reçues ou préparées conformément aux dispositions de la présente Convention.
 
 Les dépenses encourues par l’Agence pour s’acquitter des tâches prévues aux al. i) et
 ii) ci-dessus sont couvertes par elle au titre de son budget ordinaire.
@@ -547,11 +546,11 @@ de régler ce désaccord.
 
 10
 
-0.732.020
-
-Sûreté nucléaire
+Sûreté nucléaire. Conv.
 
 Art. 30
+
+0.732.020
 
 Signature, ratification, acceptation, approbation, adhésion
 
@@ -605,7 +604,7 @@ réunion extraordinaire.
 
 0.732.020
 
-Energie
+Energie nucléaire
 
 2. Le texte de tout amendement proposé et les motifs de cet amendement sont communiqués au dépositaire qui transmet la proposition aux Parties contractantes dans
 les meilleurs délais, mais au moins quatre-vingt-dix jours avant la réunion à laquelle
@@ -646,21 +645,21 @@ Dépositaire
 
 i)
 
-De la signature de la présente Convention et du dépôt d’instruments de ratification, d’acceptation, d’approbation ou d’adhésion, conformément à
+de la signature de la présente Convention et du dépôt d’instruments de ratification, d’acceptation, d’approbation ou d’adhésion, conformément à
 l’art. 30;
 
 ii)
 
-De la date à laquelle la Convention entre en vigueur, conformément à
+de la date à laquelle la Convention entre en vigueur, conformément à
 l’art. 31;
+
+Sûreté nucléaire. Conv.
 
 0.732.020
 
-Sûreté nucléaire
-
-iii) Des notifications de dénonciation de la Convention faites conformément à
+iii) des notifications de dénonciation de la Convention faites conformément à
 l’art. 33 et de la date de ces notifications;
-iv) Des projets d’amendements à la présente Convention soumis par des Parties
+iv) des projets d’amendements à la présente Convention soumis par des Parties
 contractantes, des amendements adoptés par la conférence diplomatique correspondante ou la réunion des Parties contractantes et de la date d’entrée en
 vigueur desdits amendements, conformément à l’art. 32.
 Art. 35
@@ -679,9 +678,9 @@ Fait à Vienne, le 17 juin 1994.
 
 0.732.020
 
-Energie
+Energie nucléaire
 
-Champ d’application le 15 décembre 20115
+Champ d’application le 16 avril 20155
 Etats parties
 
 Ratification
@@ -702,6 +701,7 @@ Belgique
 Bosnie et Herzégovine
 Brésil
 Bulgarie
+Cambodge
 Canada
 Chili
 Chine
@@ -722,6 +722,10 @@ Ghana
 Grèce
 Hongrie
 Inde
+Indonésie
+Irlande
+Islande
+Italie
 
 24 décembre
 29 juin
@@ -738,6 +742,7 @@ Inde
 21 juin
 4 mars
 8 novembre
+5 avril
 12 décembre
 20 décembre
 9 avril
@@ -758,6 +763,7 @@ Inde
 2010 A
 1997
 1995
+2012 A
 1995
 1996
 1996
@@ -778,6 +784,7 @@ Inde
 19 septembre
 2 juin
 24 octobre
+4 juillet
 24 octobre
 20 mars
 24 octobre
@@ -798,6 +805,7 @@ Inde
 2010
 1997
 1996
+2012
 1996
 1997
 1996
@@ -817,6 +825,10 @@ Inde
 20 juin
 18 mars
 31 mars
+12 avril
+11 juillet
+4 juin
+15 avril
 
 2000 A
 1995
@@ -832,6 +844,10 @@ Inde
 1997
 1996
 2005
+2002
+1996
+2008
+1998
 
 30 avril
 24 octobre
@@ -847,6 +863,10 @@ Inde
 18 septembre
 24 octobre
 29 juin
+11 juillet
+24 octobre
+2 septembre
+14 juillet
 
 2000
 1996
@@ -862,6 +882,10 @@ Inde
 1997
 1996
 2005
+2002
+1996
+2008
+1998
 
 5
 
@@ -869,23 +893,19 @@ Inde
 
 Entrée en vigueur
 
-RO 1997 2392, 2003 3314, 2007 2053, 2010 2189 et 2012 381.
+RO 1997 2392, 2003 3314, 2007 2053, 2010 2189, 2012 381, 2015 1229.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 0.732.020
 
-Sûreté nucléaire
+Sûreté nucléaire. Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Indonésie
-Irlande
-Islande
-Italie
 Japon
 Jordanie
 Kazakhstan
@@ -902,7 +922,9 @@ Mexique
 Moldova
 Nigéria
 Norvège
+Oman
 Pakistan
+Paraguay
 Pays-Bas*
 Pérou
 Pologne
@@ -927,10 +949,6 @@ Ukraine*
 Uruguay
 Vietnam
 
-12 avril
-11 juillet
-4 juin
-15 avril
 12 mai
 12 juin
 10 mars
@@ -947,7 +965,9 @@ Vietnam
 7 mai
 4 avril
 29 septembre
+28 mai
 30 septembre
+9 janvier
 15 octobre
 1er juillet
 14 juin
@@ -974,10 +994,6 @@ Vietnam
 
 Entrée en vigueur
 
-2002
-1996
-2008
-1998
 1995
 2009
 2010
@@ -994,7 +1010,9 @@ Entrée en vigueur
 1998 A
 2007
 1994
+2013 A
 1997
+2014 A
 1996
 1997
 1995
@@ -1019,10 +1037,6 @@ Entrée en vigueur
 2003
 2010 A
 
-11 juillet
-24 octobre
-2 septembre
-14 juillet
 24 octobre
 10 septembre
 8 juin
@@ -1039,7 +1053,9 @@ Entrée en vigueur
 5 août
 3 juillet
 24 octobre
+26 août
 29 décembre
+9 avril
 13 janvier
 29 septembre
 24 octobre
@@ -1064,10 +1080,6 @@ Entrée en vigueur
 2 décembre
 15 juillet
 
-2002
-1996
-2008
-1998
 1996
 2009
 2010
@@ -1084,7 +1096,9 @@ Entrée en vigueur
 1998
 2007
 1996
+2013
 1997
+2014
 1997
 1997
 1996
@@ -1119,7 +1133,7 @@ Etats parties
 
 16
 
-Energie
+Energie nucléaire
 
 Ratification
 Adhésion (A)
@@ -1128,7 +1142,7 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
+en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
