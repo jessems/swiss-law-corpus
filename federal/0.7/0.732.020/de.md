@@ -4,8 +4,8 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Übereinkommen vom 17. Juni 1994 über nukleare Sicherheit"
 lang: "de"
-version: "2011-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20111215/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20111215-de-pdf-a.pdf"
+version: "2015-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20150416/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20150416-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. Juni 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 12. September 1996
 In Kraft getreten für die Schweiz am 11. Dezember 1996
 
-(Stand am 15. Dezember 2011)
+(Stand am 16. April 2015)
 
 Präambel
 Die Vertragsparteien
@@ -63,7 +63,7 @@ SR 0.732.321.2
 
 0.732.020
 
-Energie
+Kernenergie
 
 viii) in der Erkenntnis, dass dieses Übereinkommen eine Verpflichtung zur Anwendung von Grundsätzen der Sicherheit für Kernanlagen und nicht so sehr
 von Sicherheitsanforderungen im einzelnen schafft und dass es international
@@ -108,13 +108,12 @@ i)
 
 «Kernanlage» für jede Vertragspartei jedes ortsgebundene zivile Kernkraftwerk unter ihrer Hoheitsgewalt einschliesslich solcher Lagerungs-, Handhabungs- und Bearbeitungseinrichtungen für radioaktives Material, die sich
 auf demselben Gelände befinden und mit dem Betrieb des Kernkraftwerks
-unmittelbar zusammenhängen. Ein solches Werk gilt nicht mehr als Kernan-
 
-Nukleare Sicherheit
+Nukleare Sicherheit. Übereink.
 
 0.732.020
 
-lage, sobald alle nuklearen Brennelemente endgültig aus dem Reaktorkern
+unmittelbar zusammenhängen. Ein solches Werk gilt nicht mehr als Kernanlage, sobald alle nuklearen Brennelemente endgültig aus dem Reaktorkern
 entfernt, in Übereinstimmung mit genehmigten Verfahren sicher gelagert
 worden sind und die staatliche Stelle einem Stillegungsprogramm zugestimmt hat;
 ii)
@@ -160,12 +159,11 @@ Verbesserungen dringend vorgenommen werden, um die Sicherheit der Kernanlage
 zu erhöhen. Kann eine solche Verbesserung nicht erreicht werden, sollen Pläne
 durchgeführt werden, die Kernanlage so bald wie praktisch möglich abzuschalten.
 Bei der zeitlichen Festlegung der Abschaltung können der ganze energiewirtschaftliche Zusammenhang und mögliche Alternativen sowie die sozialen, umweltbezogenen und wirtschaftlichen Auswirkungen berücksichtigt werden.
-
 3
 
 0.732.020
 
-Energie
+Kernenergie
 
 b) Rahmen für Gesetzgebung und Vollzug
 Art. 7
@@ -217,7 +215,7 @@ Vorrang einräumen.
 
 4
 
-Nukleare Sicherheit
+Nukleare Sicherheit. Übereink.
 
 Art. 11
 
@@ -275,7 +273,7 @@ innerstaatlich vorgeschriebenen Grenzwerte überschreitet.
 0.732.020
 Art. 16
 
-Energie
+Kernenergie
 
 Notfallvorsorge
 
@@ -319,7 +317,7 @@ selbst beurteilen und eigene Bewertungen vornehmen können.
 
 6
 
-Nukleare Sicherheit
+Nukleare Sicherheit. Übereink.
 
 Art. 18
 
@@ -368,14 +366,13 @@ der Kernanlage zur Verfügung steht;
 
 vi) dass für die Sicherheit bedeutsame Ereignisse vom Inhaber der entsprechenden Genehmigung der staatlichen Stelle rechtzeitig gemeldet werden;
 vii) dass Programme zur Sammlung und Analyse von Betriebserfahrungen aufgestellt werden, die erzielten Ergebnisse und Schlussfolgerungen als Grundlage des Handelns dienen und dass vorhandene Mechanismen dazu genutzt
-werden, um wichtige Erfahrungen mit internationalen Gremien, anderen
-Betreiberorganisationen und staatlichen Stellen auszutauschen;
+werden, um wichtige Erfahrungen mit internationalen Gremien, anderen Betreiberorganisationen und staatlichen Stellen auszutauschen;
 
 7
 
 0.732.020
 
-Energie
+Kernenergie
 
 viii) dass die Erzeugung radioaktiven Abfalls durch den Betrieb einer Kernanlage
 sowohl hinsichtlich der Aktivität als auch des Volumens auf das für das jeweilige Verfahren mögliche Mindestmass beschränkt wird und dass bei jeder
@@ -418,7 +415,7 @@ i)
 
 Richtlinien hinsichtlich Form und Gliederung der nach Artikel 5 vorzulegenden Berichte;
 
-Nukleare Sicherheit
+Nukleare Sicherheit. Übereink.
 
 ii)
 
@@ -479,7 +476,7 @@ nichts anderes vorgesehen ist.
 
 0.732.020
 
-Energie
+Kernenergie
 
 anderen als der bezeichneten Landessprache vorgelegt werden, stellt die Vertragspartei eine Übersetzung des Berichts in die bezeichnete Sprache zur Verfügung.
 (3) Ungeachtet des Absatzes 2 wird das Sekretariat gegen Kostenerstattung die
@@ -522,7 +519,7 @@ möglich sein, kann die Organisation solche Dienstleistungen erbringen, falls fr
 
 10
 
-Nukleare Sicherheit
+Nukleare Sicherheit. Übereink.
 
 0.732.020
 
@@ -576,7 +573,7 @@ Charakter, die dieses Übereinkommen nach Hinterlegung der letzten, zur Erfüllu
 
 0.732.020
 
-Energie
+Kernenergie
 
 der in Absatz 1 genannten Bedingungen notwendigen Urkunde ratifizieren, annehmen, genehmigen oder ihm beitreten, tritt das Übereinkommen am neunzigsten Tag
 nach Hinterlegung der entsprechenden Urkunde beim Depositar durch diesen Staat
@@ -619,7 +616,7 @@ oder zu einem späteren in der Notifikation festgelegten Zeitpunkt wirksam.
 
 12
 
-Nukleare Sicherheit
+Nukleare Sicherheit. Übereink.
 
 Art. 34
 
@@ -660,9 +657,9 @@ Geschehen zu Wien am 17. Juni 1994.
 
 0.732.020
 
-Energie
+Kernenergie
 
-Geltungsbereich am 15. Dezember 20116
+Geltungsbereich am 16. April 20156
 Vertragsstaaten
 
 Ratifikation
@@ -699,6 +696,7 @@ Island
 Italien
 Japan
 Jordanien
+Kambodscha
 Kanada
 Kasachstan
 Korea (Süd-)
@@ -707,6 +705,8 @@ Kuwait
 Lettland
 Libanon
 Libyen
+Litauen
+Luxemburg
 
 29. Juni
 2011 B
@@ -788,6 +788,8 @@ Libyen
 1995
 12. Juni
 2009
+5. April
+2012 B
 12. Dezember 1995
 10. März
 2010
@@ -802,6 +804,10 @@ Libyen
 1996
 13. August
 2009 B
+12. Juni
+1996
+7. April
+1997
 
 30. April
 2000
@@ -824,6 +830,8 @@ Libyen
 24. Oktober
 1996
 10. September 2009
+4. Juli
+2012
 24. Oktober
 1996
 8. Juni
@@ -839,18 +847,22 @@ Libyen
 24. Oktober
 1996
 11. November 2009
+24. Oktober
+1996
+6. Juli
+1997
 
 6
 
 14
 
-AS 1997 2392, 2003 3314, 2007 2053, 2010 2189 und 2012 381.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+Diese Veröffentlichung ergänzt die früheren in AS 1997 2380, 2003 3314, 2007 2053,
+2010 2189, 2012 381 und 2015 1229. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.732.020
 
-Nukleare Sicherheit
+Nukleare Sicherheit. Übereink.
 
 Vertragsstaaten
 
@@ -859,8 +871,6 @@ Beitritt (B)
 
 Inkrafttreten
 
-Litauen
-Luxemburg
 Mali
 Malta
 Mazedonien
@@ -869,8 +879,10 @@ Moldau
 Niederlande*
 Nigeria
 Norwegen
+Oman
 Österreich**
 Pakistan
+Paraguay
 Peru
 Polen
 Portugal
@@ -898,11 +910,8 @@ Vereinigtes Königreich*
 Guernsey
 Insel Man
 Jersey
+Vietnam
 
-12. Juni
-1996
-7. April
-1997
 13. Mai
 1996
 15. November 2007 B
@@ -917,9 +926,13 @@ Jersey
 4. April
 2007
 29. September 1994
+28. Mai
+2013 B
 26. August
 1997
 30. September 1997
+9. Januar
+2014 B
 1. Juli
 1997
 14. Juni
@@ -966,11 +979,9 @@ Jersey
 1996
 17. Januar
 1996
+16. April
+2010 B
 
-24. Oktober
-1996
-6. Juli
-1997
 24. Oktober
 1996
 13. Februar
@@ -987,8 +998,12 @@ Jersey
 2007
 24. Oktober
 1996
+26. August
+2013
 24. November 1997
 29. Dezember 1997
+9. April
+2014
 29. September 1997
 24. Oktober
 1996
@@ -1039,40 +1054,41 @@ Jersey
 1996
 24. Oktober
 1996
+15. Juli
+2010
 
 15
 
 0.732.020
 
-Energie
+Kernenergie
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-Vietnam
 Zypern
 
-16. April
 17. März
-
-* Vorbehalte und Erklärungen
-** Einwendung.
 
 Inkrafttreten
 
-2010 B
 1999 B
 
-15. Juli
 15. Juni
 
-2010
 1999
 
-Die Vorbehalte Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
-französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+*
+
+Vorbehalte und Erklärungen
+
+**
+
+Einwendung.
+Die Vorbehalte Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und
+englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder
+bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 16
