@@ -4,8 +4,8 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Convenzione del 17 giugno 1994 sulla sicurezza nucleare"
 lang: "it"
-version: "2011-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20111215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20111215-it-pdf-a.pdf"
+version: "2015-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20150416/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20150416-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 20 giugno 19962
 Ratificata dalla Svizzera con strumento depositato il 12 settembre 1996
 Entrata in vigore per la Svizzera l’11 dicembre 1996
 
-(Stato 15 dicembre 2011)
+(Stato 16 aprile 2015)
 
 Preambolo
 Le Parti contraenti,
@@ -55,8 +55,7 @@ un elevato livello di sicurezza;
 
 RU 1997 2380; FF 1995 IV 1224
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1997 2379
 3
@@ -70,7 +69,7 @@ RS 0.732.321.2
 
 0.732.020
 
-Energia
+Energia nucleare
 
 ix) affermando la necessità di intraprendere rapidamente l’elaborazione di una
 convenzione internazionale sulla sicurezza della gestione dei detriti radioattivi, non appena il processo in corso di elaborazione delle fondamenta per la
@@ -80,7 +79,7 @@ x)
 in considerazione dell’utilità di proseguire i lavori tecnici sulla sicurezza di
 altri fasi del ciclo del combustibile nucleare e del fatto che questi lavori
 potrebbero, a termine, facilitare lo sviluppo degli strumenti internazionali
-attuali o futuri;
+attuali o futuri,
 hanno convenuto quanto segue:
 
 Capitolo 1:
@@ -109,9 +108,10 @@ Art. 2
 Definizioni
 
 Ai fini della presente Convenzione:
-i)
 
 2
+
+i)
 
 Per «impianto nucleare» si intende, per quanto riguarda ciascuna Parte contraente, ogni centrale elettronucleare civile fissa sotto la sua giurisdizione,
 compresi gli impianti di stoccaggio, di manutenzione e di lavorazione di
@@ -120,17 +120,17 @@ connesse all’utilizzazione della centrale elettronucleare. Tale centrale cessa
 di essere un impianto nucleare quando tutti gli elementi combustibili nucleari sono stati ritirati definitivamente dal cuore del reattore ed immagazzinati
 in maniera sicura, in conformità con le procedure approvate, ed un programma di declassamento è stato approvato dall’organismo di regolamentazione.
 
-Sicurezza nucleare
-
 ii)
+
+Per «organismo di regolamentazione» si intende, per ciascuna Parte contraente, uno o più organismi da quest’ultima investiti della facoltà giuridica
+di rilasciare autorizzazioni e di elaborare la regolamentazione relativa al sito,
+
+Sicurezza nucleare. Conv.
 
 0.732.020
 
-Per «organismo di regolamentazione» si intende, per ciascuna Parte contraente, uno o più organismi da quest’ultima investiti della facoltà giuridica di
-rilasciare autorizzazioni e di elaborare la regolamentazione relativa al sito,
 alla progettazione, alla costruzione, all’entrata in funzione, all’utilizzazione
 o al declassamento degli impianti nucleari.
-
 iii) Per «autorizzazione» si intende ogni autorizzazione rilasciata al richiedente
 dall’organismo di regolamentazione e che conferisce responsabilità per la
 scelta del sito, la progettazione, la costruzione, l’entrata in funzione,
@@ -174,7 +174,7 @@ sostituzione nonché le possibili conseguenze sociali, ambientali ed economiche.
 
 0.732.020
 
-Energia
+Energia nucleare
 
 b) Legislazione e regolamentazione
 Art. 7
@@ -226,7 +226,7 @@ che svolgono attività direttamente attinenti agli impianti nucleari stabiliscan
 
 4
 
-Sicurezza nucleare
+Sicurezza nucleare. Conv.
 
 Art. 11
 
@@ -285,7 +285,7 @@ irradiamento superiori ai limiti di dose stabiliti a livello nazionale.
 0.732.020
 Art. 16
 
-Energia
+Energia nucleare
 
 Organizzazione per i casi d’emergenza
 
@@ -335,7 +335,7 @@ i)
 
 al momento della progettazione e costruzione di un impianto nucleare, vengano previsti diversi metodi e livelli di protezione affidabili (difesa in profondità) contro la fuoruscita di materie radioattive, in vista di prevenire inci-
 
-Sicurezza nucleare
+Sicurezza nucleare. Conv.
 
 0.732.020
 
@@ -391,7 +391,7 @@ trovano sullo stesso sito dell’impianto nucleare, dovranno prendersi in consid
 
 0.732.020
 
-Energia
+Energia nucleare
 
 Capitolo 3:
 Riunioni delle Parti contraenti
@@ -435,18 +435,18 @@ iii) la procedura d’esame di questi rapporti.
 intese adottate ai sensi dei capoversi i) a iii) di cui sopra ed approvare per consenso
 eventuali revisioni, salvo diversamente disposto delle regole di procedura. Esse
 possono inoltre emendare per consenso le regole di procedura e le regole finanziarie.
-
-8
-
-Sicurezza nucleare
-
 Art. 23
-
-0.732.020
 
 Riunioni straordinarie
 
 Una riunione straordinaria delle Parti contraenti ha luogo:
+
+8
+
+Sicurezza nucleare. Conv.
+
+0.732.020
+
 i)
 
 quando lo decide la maggioranza delle Parti contraenti presenti e votanti in
@@ -495,14 +495,14 @@ Riservatezza
 
 1. Le disposizioni della presente Convenzione non pregiudicano i diritti e gli obblighi delle Parti contraenti, in base alla loro legislazione, di proteggere talune informazioni dalla divulgazione. Ai fini del presente articolo, il termine «informazioni»
 comprende in particolare: i) i dati di natura personale; ii) le informazioni protette da
+diritti di proprietà intellettuale o dal segreto industriale o commerciale; iii) le informazioni relative alla sicurezza nazionale o alla protezione fisica delle materie e degli
+impianti nucleari.
 9
 
 0.732.020
 
-Energia
+Energia nucleare
 
-diritti di proprietà intellettuale o dal segreto industriale o commerciale; iii) le informazioni relative alla sicurezza nazionale o alla protezione fisica delle materie e degli
-impianti nucleari.
 2. Quando una Parte contraente fornisce informazioni ai sensi della presente Convenzione, precisando che sono protette come indicato al paragrafo 1, tali informazioni saranno utilizzate solo per i fini per i quali sono state fornite e dovrà rispettarsi
 il loro carattere confidenziale.
 3. Il contenuto dei dibattiti che hanno luogo durante l’esame dei rapporti da parte
@@ -546,23 +546,22 @@ dell’Agenzia a Vienna a decorrere dal 20 settembre 1994, fino alla sua entrata
 vigore.
 2. La presente Convenzione è soggetta alla ratifica, accettazione o approvazione
 dagli Stati firmatari.
-
-10
-
-Sicurezza nucleare
-
-0.732.020
-
 3. Dopo la sua entrata in vigore, la presente Convenzione è aperta all’adesione di
 tutti gli Stati.
 4. i)
 
+10
+
 La presente Convenzione è aperta alla firma o all’adesione di organizzazioni
 regionali aventi carattere d’integrazione o altro, a condizione che ciascuna di
+
+Sicurezza nucleare. Conv.
+
+0.732.020
+
 tali organizzazioni sia costituita da Stati sovrani ed abbia competenza per
 negoziare, concludere ed applicare accordi internazionali vertenti su settori
 previsti dalla presente Convenzione.
-
 ii)
 
 Nei loro settori di competenza, tali organizzazioni esercitano i diritti ed
@@ -603,16 +602,16 @@ massima sollecitudine, in tutti i casi almeno novanta giorni prima della riunion
 corso della quale la proposta di emendamento è sottoposta per essere approvata.
 Tutte le osservazioni ricevute a tale riguardo sono comunicate dal depositario alle
 Parti contraenti.
-11
-
-0.732.020
-
-Energia
-
 3. Dopo aver esaminato la proposta di emendamento, le Parti contraenti decidono se
 sia il caso di approvarla per consenso o, in assenza di consenso, di sottoporla ad una
 Conferenza diplomatica. Ogni decisione di sottoporre una proposta di emendamento
 ad una Conferenza diplomatica deve essere adottata a maggioranza di due terzi delle
+11
+
+0.732.020
+
+Energia nucleare
+
 Parti contraenti presenti e votanti alla riunione, con riserva che almeno la metà delle
 Parti contraenti sia presente al momento della votazione. Le astensioni sono considerate voti.
 4. La Conferenza diplomatica incaricata di esaminare e di adottare gli emendamenti
@@ -654,20 +653,19 @@ l’articolo 33 e della data di queste notifiche;
 iv) dei progetti di emendamento alla presente Convenzione sottoposti da Parti
 contraenti, degli emendamenti adottati dalla Conferenza diplomatica corrispondente o dalla riunione delle Parti contraenti, e della data di entrata in
 vigore di tali emendamenti in conformità con l’articolo 32.
-
-12
-
-Sicurezza nucleare
-
 Art. 35
-
-0.732.020
 
 Testi autentici
 
 L’originale della presente Convenzione, le cui versioni in lingua araba, cinese,
 francese, inglese, russa e spagnola fanno ugualmente fede, è depositato presso il
 depositario che ne indirizza copie certificate conformi alle Parti contraenti.
+12
+
+Sicurezza nucleare. Conv.
+
+0.732.020
+
 In fede di che, i sottoscritti, debitamente abilitati a tal fine, hanno firmato la presente
 convenzione.
 Fatto a Vienna, il 17 giugno 1994.
@@ -677,9 +675,9 @@ Fatto a Vienna, il 17 giugno 1994.
 
 0.732.020
 
-Energia
+Energia nucleare
 
-Campo d’applicazione il 15 dicembre 20116
+Campo d’applicazione il 16 aprile 20156
 Stati partecipanti
 
 Ratifica
@@ -698,6 +696,7 @@ Belgio
 Bosnia ed Erzegovina
 Brasile
 Bulgaria
+Cambogia
 Canada
 Ceca, Repubblica
 Cile
@@ -721,6 +720,8 @@ India
 Indonesia
 Irlanda
 Islanda
+Italia
+Kazakistan
 
 29 giugno
 18 marzo
@@ -735,12 +736,12 @@ Islanda
 21 giugno
 4 marzo
 8 novembre
+5 aprile
 12 dicembre
 18 settembre
 20 dicembre
 9 aprile
 17 marzo
-31 gennaio
 
 2011 A
 2010 A
@@ -755,12 +756,12 @@ Islanda
 2010 A
 1997
 1995
+2012 A
 1995
 1995
 1996
 1996
 1999 A
-2000 A
 
 27 settembre
 16 giugno
@@ -775,12 +776,12 @@ Islanda
 19 settembre
 2 giugno
 24 ottobre
+4 luglio
 24 ottobre
 24 ottobre
 20 marzo
 24 ottobre
 15 giugno
-30 aprile
 
 2011
 2010
@@ -795,13 +796,14 @@ Islanda
 2010
 1997
 1996
+2012
 1996
 1996
 1997
 1996
 1999
-2000
 
+31 gennaio
 19 settembre
 18 aprile
 13 novembre
@@ -818,7 +820,10 @@ Islanda
 12 aprile
 11 luglio
 4 giugno
+15 aprile
+10 marzo
 
+2000 A
 1995
 1996
 1998
@@ -835,7 +840,10 @@ Islanda
 2002
 1996
 2008
+1998
+2010
 
+30 aprile
 24 ottobre
 24 ottobre
 11 febbraio
@@ -852,7 +860,10 @@ Islanda
 11 luglio
 24 ottobre
 2 settembre
+14 luglio
+8 giugno
 
+2000
 1996
 1996
 1999
@@ -869,6 +880,8 @@ Islanda
 2002
 1996
 2008
+1998
+2010
 
 6
 
@@ -876,21 +889,19 @@ Islanda
 
 Entrata in vigore
 
-RU 1997 2392, 2003 3314, 2007 2053, 2010 2189 e 2012 381.
+RU 1997 2380, 2003 3314, 2007 2053, 2010 2189, 2012 381 e 2015 1229.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 0.732.020
 
-Sicurezza nucleare
+Sicurezza nucleare. Conv.
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Italia
-Kazakistan
 Kuwait
 Lettonia
 Libano
@@ -904,8 +915,10 @@ Messico
 Moldova
 Nigeria
 Norvegia
+Oman
 Paesi Bassi*
 Pakistan
+Paraguay
 Perù
 Polonia
 Portogallo
@@ -930,8 +943,6 @@ Turchia
 Ucraina*
 Ungheria
 
-15 aprile
-10 marzo
 11 maggio
 25 ottobre
 5 giugno
@@ -945,8 +956,10 @@ Ungheria
 7 maggio
 4 aprile
 29 settembre
+28 maggio
 15 ottobre
 30 settembre
+9 gennaio
 1° luglio
 14 giugno
 20 maggio
@@ -973,8 +986,6 @@ Ungheria
 
 Entrata in vigore
 
-1998
-2010
 2006 A
 1996 A
 1996
@@ -988,8 +999,10 @@ Entrata in vigore
 1998 A
 2007
 1994
+2013 A
 1996
 1997
+2014 A
 1997
 1995
 1998
@@ -1014,8 +1027,6 @@ Entrata in vigore
 1998
 1996
 
-14 luglio
-8 giugno
 9 agosto
 23 gennaio
 24 ottobre
@@ -1029,8 +1040,10 @@ Entrata in vigore
 5 agosto
 3 luglio
 24 ottobre
+26 agosto
 13 gennaio
 29 dicembre
+9 aprile
 29 settembre
 24 ottobre
 18 agosto
@@ -1055,8 +1068,6 @@ Entrata in vigore
 7 luglio
 24 ottobre
 
-1998
-2010
 2006
 1997
 1996
@@ -1070,8 +1081,10 @@ Entrata in vigore
 1998
 2007
 1996
+2013
 1997
 1997
+2014
 1997
 1996
 1998
@@ -1100,7 +1113,7 @@ Entrata in vigore
 
 0.732.020
 
-Energia
+Energia nucleare
 
 Stati partecipanti
 
