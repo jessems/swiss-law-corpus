@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordonnance de lOSAV du 21 octobre 2014 instituant des mesures destinées à prévenir l'introduction de la peste porcine africaine présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2015-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20150224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20150224-fr-pdf-a.pdf"
+version: "2015-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20150416/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20150416-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir la propagation
 de la peste porcine africaine présente dans certains
 Etats membres de l’Union européenne
-du 21 octobre 2014 (Etat le 24 février 2015)
+du 21 octobre 2014 (Etat le 16 avril 2015)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -282,8 +282,8 @@ la commune de Surju;
 
 la commune de Suure-Jaani;
 
-Mise à jour selon le ch. I de l’O de l’OSAV du 23 fév. 2015, en vigueur depuis le
-24 fév. 2015 (RO 2015 677).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 13 avr. 2015, en vigueur depuis le
+16 avr. 2015 (RO 2015 1109).
 
 Mesures destinées à prévenir la propagation de la peste porcine africaine
 présente dans certains Etats membres de l’UE. O de l’OSAV
@@ -341,12 +341,12 @@ l’arrondissement d’Aizkraukle;
 
 –
 
-l’arrondissement d’Aloja;
+dans l’arrondissement d’Alūksne, les communes d’Ilzene, de Zeltiņi, de
+Kalncempji, d’Anna, de Maliena, de Jaunanna, de Mālupe et de Liepna;
 
 –
 
-dans l’arrondissement d’Alūksne, les communes d’Ilzene, de Zeltiņi, de
-Kalncempji, d’Anna, de Maliena, de Jaunanna, de Mālupe et de Liepna;
+dans l’arrondissement de Krimulda, la commune de Krimulda;
 
 –
 
@@ -394,14 +394,6 @@ l’arrondissement de Ķegums;
 
 –
 
-l’arrondissement de Kocēni;
-
-–
-
-l’arrondissement de Krimulda;
-
-–
-
 l’arrondissement de Lielvārde;
 
 –
@@ -410,18 +402,7 @@ l’arrondissement de Līgatne;
 
 –
 
-l’arrondissement de Limbaži;
-
-5
-
-916.443.107
-–
-
-l’arrondissement de Mālpils;
-
-–
-
-l’arrondissement de Mazsalaca;
+l’arrondissement de Mālpils
 
 –
 
@@ -431,10 +412,9 @@ l’arrondissement de Nereta;
 
 l’arrondissement d’Ogre;
 
-–
+5
 
-l’arrondissement de Pārgauja;
-
+916.443.107
 –
 
 l’arrondissement de Priekuļi;
@@ -450,10 +430,6 @@ l’arrondissement de Ropaži;
 –
 
 l’arrondissement de Rugāji;
-
-–
-
-l’arrondissement de Salacgrīva;
 
 –
 
@@ -489,11 +465,7 @@ l’arrondissement de Viesīte;
 
 –
 
-l’arrondissement de Viļaka;
-
-–
-
-la ville républicaine de Valmiera.
+l’arrondissement de Vilaka.
 
 1.3
 
@@ -523,7 +495,15 @@ Sidabravo;
 
 –
 
-la municipalité urbaine de Kaunas;
+dans la municipalité du district de Kaunas, les communes d’Akademijos,
+Alšėnų, Babtų, Batniavos, Čekiškės, Ežerėlio, Garliavos, Garliavos apylinkių, Kačerginės, Kulautuvos, Linksmakalnio, Raudondvario, Ringaudų,
+Rokų, Taurakiemio, Vilkijos, Vilkijos apylinkių et Zapyškio;
+
+–
+
+dans la municipalité du district de Kaišiadorys, les communes de Kruonio,
+Nemaitonių, Žiežmarių, Žiežmarių apylinkės et la partie de la commune de
+Rumšiškių située au sud de la route N. A1;
 
 –
 
@@ -531,18 +511,7 @@ la municipalité urbaine de Panevežys;
 
 –
 
-la municipalité du district de Kaišiadorys;
-
-–
-
-la municipalité du district de Kaunas;
-
-–
-
 la municipalité du district de Pasvalys;
-
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
 
 –
 
@@ -560,13 +529,16 @@ la municipalité de Kalvarija;
 
 la municipalité de Kazlu Ruda;
 
-–
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
 
-la municipalité de Marijampole.
+–
 
 1.4
 
 916.443.107
+
+la municipalité de Marijampole.
 
 Pologne
 
@@ -632,8 +604,8 @@ la ville de Wysokie Mazowieckie, de Nowe Piekuty, de Szepietowo, de Klukowo et d
 2
 2.1
 
-Risque découlant de la population de porcs sauvages
-contaminée par le virus de la peste porcine africaine
+Risque découlant de la population de porcs sauvages contaminée
+par le virus de la peste porcine africaine
 Estonie
 
 Les zones suivantes en Estonie:
@@ -641,9 +613,6 @@ Les zones suivantes en Estonie:
 
 le comté d’Ida-Virumaa;
 
-7
-
-916.443.107
 –
 
 le comté de Valgamaa;
@@ -660,6 +629,9 @@ la commune de Halliste;
 
 la commune de Karksi;
 
+7
+
+916.443.107
 –
 
 la commune de Paistu;
@@ -725,6 +697,14 @@ dans l’arrondissement d’Ape, les communes de Gaujiena, Trapene et Ape;
 
 –
 
+dans l’arrondissement de Krimulda, la commune de Lēdurga;
+
+–
+
+l’arrondissement d’Aloja;
+
+–
+
 l’arrondissement de Cesvaine;
 
 –
@@ -761,7 +741,19 @@ l’arrondissement de Lubāna;
 
 –
 
+l’arrondissement de Limbaži;
+
+–
+
 l’arrondissement de Madona;
+
+–
+
+l’arrondissement de Mazsalaca;
+
+–
+
+l’arrondissement de Pārgauja;
 
 –
 
@@ -769,10 +761,18 @@ l’arrondissement de Pļaviņi;
 
 –
 
-l’arrondissement de Varakļāni.
+l’arrondissement de Salacīgrva;
 
 Mesures destinées à prévenir la propagation de la peste porcine africaine
 présente dans certains Etats membres de l’UE. O de l’OSAV
+
+–
+
+l’arrondissement de Varakļāni;
+
+–
+
+la ville républicaine de Valmiera.
 
 2.3
 
@@ -801,6 +801,18 @@ Kupiškis, Noriūnai et Subačius;
 
 dans la municipalité du district de Panevėžys, les communes de Ramygalos,
 Vadoklių et Raguvos;
+
+–
+
+dans la municipalité du district de Kaunas, les communes de Domeikavos,
+Karmėlavos, Kauno miesto, Lapių, Neveronių, Samylų, Užliedžių et
+Vandžiogalos;
+
+–
+
+dans la municipalité du district de Kaišiadorys, les communes de Kaišiadorių
+miesto, Kaišiadorių apylinkės, Palomenės, Paparčių, Pravieniškių, Žąslių et
+la partie de la commune de Rumšiškių située au nord de la route N. A1;
 
 –
 
@@ -855,21 +867,18 @@ Sejny;
 –
 
 dans le district d’Augustów, les communes de Lipsk et de Płaska;
+9
 
+916.443.107
 –
 
-dans le district de Białystok, les communes de Czarna Białostocka, de
-Gródek, de Supraśl, de Wasilków et de Michałowo;
+dans le district de Białystok, les communes de Czarna Białostockade Supraśl
+et de Wasilków;
 
 –
 
 dans le district de Sokółka, les communes de Dąbrowa Białostocka, de
-Janów, de Krynki, de Kuźnica, de Nowy Dwór, de Sidra, de Sokółka et de
-Szudziałowo.
-
-9
-
-916.443.107
+Janów, de Nowy Dwór et de Sidra.
 
 3
 3.1
@@ -880,6 +889,11 @@ africaine: zones où la situation épidémiologique est instable
 Lettonie
 
 Les zones suivantes en Lettonie:
+
+10
+
+Production agricole
+
 –
 
 l’arrondissement d’Aglonas;
@@ -964,16 +978,16 @@ la ville républicaine de Daugavpils;
 
 la ville républicaine de Rēzekne.
 
-3.3
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
+
+3.2
+
+916.443.107
 
 Lituanie
 
 Les zones suivantes en Lituanie:
-
-10
-
-Production agricole
-
 –
 
 la municipalité du district d’Ignalina;
@@ -994,13 +1008,6 @@ la municipalité du district de Švencionys;
 
 la municipalité du district d’Utena;
 
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
-
-4
-
-916.443.107
-
 –
 
 la municipalité du district de Zarasai;
@@ -1019,12 +1026,29 @@ Skapiškis;
 dans la municipalité du district de Anykščiai, la partie de la commune de
 Svėdasai située au nord de la route n° 118.
 
+3.3
+
+Pologne
+
+Les zones suivantes en Pologne, situées dans la voïvodie de Podlachie:
+
+4
+
+–
+
+dans le district de Białystok, les communes de Gródek et de Michałowo;
+
+–
+
+dans le district de Sokółka, les communes de Krynki, de Kuźnica, de
+Sokółka et de Szudziałowo.
+
 Risque découlant des exploitations porcines et de la population
 de porcs sauvages contaminées par le virus de la peste porcine
 africaine: zones où la maladie est endémique
 
 Les zones suivantes en Italie:
-toutes les zones de la Sardaigne.
+Toutes les zones de la Sardaigne.
 
 11
 
