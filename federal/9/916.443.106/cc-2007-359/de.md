@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2015-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150415-de-pdf-a.pdf"
+version: "2015-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150417/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150417-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 15. April 2015)
+vom 16. Mai 2007 (Stand am 17. April 2015)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -255,8 +255,8 @@ vom 24. Sept. 2014 (AS 2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 10. Nov.
 Dez. 2014 (AS 2015 43), vom 9. Febr. 2015 (AS 2015 561), vom 10. Febr. 2015 (AS
 2015 565), vom 17. Febr. 2015 (AS 2015 633), vom 26. Febr. 2015 (AS 2015 725), vom
 5. März 2015 (AS 2015 793), vom 13. März 2015 (AS 2015 931), vom 31. März 2015
-(AS 2015 1011), vom 1. April 2015 (AS 2015 1047) und vom 13. April 2015, in Kraft
-seit 15. April 2015 (AS 2015 1107).
+(AS 2015 1011), vom 1. April 2015 (AS 2015 1047), vom 13. April 2015 (AS 2015 1107)
+und vom 15. April 2015, in Kraft seit 17. April 2015 (AS 2015 1141).
 
 916.443.106
 
@@ -271,8 +271,7 @@ behandelte Mägen, Blasen
 und Därme für den menschlichen Verzehr
 
 Entscheidung 2007/777/EG der Kommission vom 29. November 2007 zur Festlegung der Tiergesundheits- und Hygienebedingungen und der Musterveterinärbescheinigungen für die
-Einfuhr bestimmter Fleischerzeugnisse und behandelter
-Mägen, Blasen und Därme für den menschlichen Verzehr aus
+Einfuhr bestimmter Fleischerzeugnisse und behandelter Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
 zuletzt geändert durch Durchführungsbeschluss (EU)
@@ -349,10 +348,10 @@ ABl. L 172 vom 25.6.2013, S. 32.
 6. Rindersperma
 
 Durchführungsbeschluss 2011/630/EU der Kommission vom
-20. September 2011 über die Einfuhr von Rindersperma in die
-Europäische Union, ABl. L 247 vom 24.9.2011, S. 32;
-zuletzt geändert durch Durchführungsbeschluss 2014/199/EU,
-ABl. L 108 vom 11.4.2014, S. 56.
+20. September 2011 über die Einfuhr von Rindersperma in
+die Europäische Union, ABl. L 247 vom 24.9.2011, S. 32;
+zuletzt geändert durch Durchführungsbeschluss (EU)
+2015/569, ABl. L 93 vom 9.4.2015, S. 72.
 
 7. Sperma von Hausschweinen
 
@@ -830,10 +829,10 @@ ABl. L 172 vom 25.6.2013, S. 32.
 9. Rindersperma
 
 Durchführungsbeschluss 2011/630/EU der Kommission vom
-20. September 2011 über die Einfuhr von Rindersperma in die
-Europäische Union, ABl. L 247 vom 24.9.2011, S. 32;
-zuletzt geändert durch Durchführungsbeschluss 2014/199/EU,
-ABl. L 108 vom 11.4.2014, S. 56.
+20. September 2011 über die Einfuhr von Rindersperma in
+die Europäische Union, ABl. L 247 vom 24.9.2011, S. 32;
+zuletzt geändert durch Durchführungsbeschluss (EU) 2015/569,
+ABl. L 93 vom 9.4.2015, S. 72.
 Entscheidung 2005/290/EG der Kommission vom
 4. April 2005 über vereinfachte Veterinärbescheinigungen für
 die Einfuhr von Rindersperma und frischem Schweinefleisch

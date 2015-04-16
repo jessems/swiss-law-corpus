@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150415-fr-pdf-a.pdf"
+version: "2015-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150417/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150417-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 15 avril 2015)
+du 16 mai 2007 (Etat le 17 avril 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -272,8 +272,8 @@ du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014 (RO 2014 4517), du 17 déc. 201
 (RO 2015 43), du 9 fév. 2015 (RO 2015 561), du 10 fév. 2015 (RO 2015 565), du
 17 fév. 2015 (RO 2015 633), du 26 fév. 2015, en vigueur depuis le 28 dév. 2015
 (RO 2015 725), du 5 mars 2015 (RO 2015 793), du 13 mars 2015 (RO 2015 931), du
-31 mars 2015 (RO 2015 1011), du 1er avr. 2015 (RO 2015 1047) et du 13 avr. 2015, en
-vigueur depuis le 15 avr. 2015 (RO 2015 1107).
+31 mars 2015 (RO 2015 1011), du 1er avr. 2015 (RO 2015 1047), du 13 avr. 2015
+(RO 2015 1107) et du 15 avr. 2015, en vigueur depuis le 17 avr. 2015 (RO 2015 1141).
 
 916.443.106
 
@@ -373,8 +373,8 @@ Décision d’exécution 2011/630/UE de la Commission du
 20 septembre 2011 relative aux importations dans l’Union de
 sperme d’animaux domestiques de l’espèce bovine, JO L 247
 du 24.9.2011, p. 32;
-modifiée en dernier lieu par la décision d’exécution
-2014/199/UE, JO L 108 du 11.4.2014, p. 56.
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/569, JO L 93 du 9.4.2015, p. 72.
 
 7. sperme de porcs
 domestiques
@@ -886,8 +886,8 @@ Décision d’exécution 2011/630/UE de la Commission du
 20 septembre 2011 relative aux importations dans l’Union de
 sperme d’animaux domestiques de l’espèce bovine, JO L 247
 du 24.9.2011, p. 32.
-modifiée en dernier lieu par la décision d’exécution
-2014/199/UE, JO L 108 du 11.4.2014, p. 56.
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/569, JO L 93 du 9.4.2015, p. 72.
 Décision 2005/290/CE de la Commission du 4 avril 2005
 établissant des certificats simplifiés pour l’importation de
 sperme de l’espèce bovine et de viandes fraîches de l’espèce
@@ -1235,18 +1235,14 @@ l’importation d’animaux vivants et de produits animaux en
 provenance de Nouvelle-Zélande, JO L 338 du 5.12.2006,
 p. 45.
 
-5. Mesures de protection concernant la santé animale et la sécurité
-alimentaire
-Catégorie
-
-Texte législatif de l’UE
-
 17
 
 916.443.106
 
 Production agricole
 
+5. Mesures de protection concernant la santé animale et la sécurité
+alimentaire
 Catégorie
 
 Texte législatif de l’UE
