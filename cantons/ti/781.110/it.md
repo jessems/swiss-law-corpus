@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "781.110"
 title: "Regolamento della legge cantonale d’applicazione alla legge federale 3 ottobre 1975 sulla navigazione interna del 22 novembre 1982"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/123686/it"
+version: "2015-04-17"
+source: "https://www.lexfind.ch/tolv/123691/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22247"
 format: "pdf"
 ---
@@ -26,15 +26,15 @@ Autorità competente per la vigilanza
 sulla navigazione sui porti e pontili
 1Il Dipartimento delle istituzioni è l’autorità competente per l’esecuzione delle norme legali
 Art. 1
-concernenti la navigazione. Riservate le competenze demandategli dal presente regolamento, procede
-per il tramite della Sezione della circolazione (in seguito Sezione circolazione).
+concernenti la navigazione. Riservate le competenze demandategli dal presente regolamento,
+procede per il tramite della Sezione della circolazione (in seguito Sezione circolazione).
 2La vigilanza sui porti e pontili di approdo adibiti a servizio: pubblico è esercitata dalla Sezione
 circolazione in unione con il Dipartimento del territorio, Sezione economico-amministrativa.
 3…1
 Laghi e corsi d’acqua
-1Nelle acque svizzere del Ceresio e del Verbano è ammessa la navigazione di tutti i natanti,
+1Nelle acque svizzere del Ceresio e del Verbano è ammessa la navigazione di tutti i
 Art. 2
-con le riserve stabilite dal presente regolamento.
+natanti, con le riserve stabilite dal presente regolamento.
 2Sugli altri laghi nonché sui laghi artificiali del Cantone la navigazione può essere autorizzata dalla
 Sezione circolazione.
 3Sui fiumi e corsi d’acqua naturali è ammessa unicamente la navigazione di natanti destinati a tale
@@ -45,8 +45,8 @@ Art. 3
 della larghezza di 150 m, nella quale i natanti a motore non possono navigare, a meno che vogliano
 approdare, partire, stazionare o attraversare passaggi stretti; queste manovre vanno eseguite
 seguendo la via più breve, ad una velocità massima di 10 km/h.
-2Nella zona rivierasca interna, in deroga al cpv. 1, è autorizzato l’uso di barche a motore per esercitare
-la pesca alla traina.
+2Nella zona rivierasca interna, in deroga al cpv. 1, è autorizzato l’uso di barche a motore per
+esercitare la pesca alla traina.
 Segnaletica
 1Per la decisione di posa o rimozione della segnaletica è competente la Sezione
 Art. 4
@@ -62,8 +62,6 @@ Lago Verbano: Isole di Brissago.
 1
 
 Cpv. abrogato dal R 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 676.
-
-1
 
 2Sotto il ponte di Melide, il passaggio dei natanti appartenenti a imprese titolari di una concessione
 
@@ -128,8 +126,6 @@ Art. modificato dal R 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 676; precede
 3
 Lett. modificata dal R 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 676.
 
-2
-
 d)
 
 per i natanti destinati al trasporto professionale delle persone o delle merci, relativamente al
@@ -141,7 +137,7 @@ Luogo di applicazione delle targhe
 1Le targhe ufficiali devono essere applicate in modo ben visibile verso prua e sui due lati
 Art. 11
 esterni dello scafo.
-2È vietata l’applicazione sul parabrezza.5
+2È vietata l’applicazione sul parabrezza. 5
 6
 
 Targhe
@@ -159,11 +155,11 @@ Art. 14
 I natanti immatricolati in altri Cantoni e temporaneamente utilizzati in Ticino, devono essere
 muniti, prima della messa in navigazione, di un contrassegno da richiedersi alla Sezione circolazione.
 Locazione di natanti
-1La locazione di natanti di qualsiasi genere, deve essere notificata dal locatore alla Sezione
+1La locazione di natanti di qualsiasi genere, deve essere notificata dal locatore alla
 Art. 15
-circolazione, con l’indicazione dei suoi dati personali, il genere ed il numero di natanti, l’area in cui
-viene esercitata l’attività; vanno allegati l’attestato di assicurazione per le conseguenze derivanti dalla
-responsabilità civile, nei limiti fissati dall’art. 155 dell’O.N.I., nonché la dichiarazione comunale
+Sezione circolazione, con l’indicazione dei suoi dati personali, il genere ed il numero di natanti, l’area
+in cui viene esercitata l’attività; vanno allegati l’attestato di assicurazione per le conseguenze derivanti
+dalla responsabilità civile, nei limiti fissati dall’art. 155 dell’O.N.I., nonché la dichiarazione comunale
 9
 attestante l’autorizzazione ad occupare l’area pubblica e lo svolgimento dell’attività.
 2La Sezione circolazione interviene quando l’ubicazione dell’area di noleggio pregiudica la sicurezza o
@@ -179,11 +175,11 @@ dell’autorizzazione della Sezione circolazione.
 circolazione.
 Lavori di manutenzione, rifornimenti carburante
 e acque luride
-1È vietata, ai natanti stazionati sulle acque, l’esecuzione di tutti i lavori di manutenzione e di
+1È vietata, ai natanti stazionati sulle acque, l’esecuzione di tutti i lavori di manutenzione e
 Art. 17
-riparazione che possono provocare inquinamenti; sono segnatamente proibiti i travasi di carburante al
-di fuori delle zone appositamente autorizzate (stazioni di rifornimento), nonché l’esecuzione di cambi di
-olio del motore o di altri aggregati e la pulizia dei natanti con detergenti o sostanze chimiche.
+di riparazione che possono provocare inquinamenti; sono segnatamente proibiti i travasi di carburante
+al di fuori delle zone appositamente autorizzate (stazioni di rifornimento), nonché l’esecuzione di
+cambi di olio del motore o di altri aggregati e la pulizia dei natanti con detergenti o sostanze chimiche.
 2Lo scarico diretto delle acque oleose di sentina è vietato; queste vanno raccolte in appositi contenitori
 e successivamente eliminate facendo capo al Servizio organizzato dal Dipartimento del territorio (artt.
 71 e 72 LALIA).
@@ -204,21 +200,22 @@ Cpv. modificato dal R 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 676.
 Cpv. modificato dal R 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 676.
 5
 
-3
-
 3Le acque residuali provenienti da installazioni sanitarie (WC, lavelli), come pure i residui di WC
 
 chimici o simili, vanno raccolte in appositi contenitori, ed eliminate in luoghi autorizzati dall’autorità
 competente.
 4I difetti ai natanti che provocano perdite di olio o di carburante sono da eliminare immediatamente.
 Tasse
+11
 1La Sezione circolazione riscuote le tasse stabilite dal presente regolamento.
 Art. 18
 a) principio
-2Per la mancata presentazione senza alcuna giustificazione agli esami di condurre, al collaudo, al
-controllo e agli esami successivi dei natanti è riscosso un importo pari al 50% della tassa dovuta.
+2Per la mancata presentazione senza valida giustificazione agli esami di condurre, al collaudo, al
+controllo e agli esami successivi dei natanti è riscosso l’intero importo della tassa dovuta.
+3L’intera tassa dovuta viene riscossa anche nei casi in cui la prestazione non può essere fornita per
+altre cause da ascrivere all’utente.
 b) tariffario
-11
+12
 Art. 19
 1.
 
@@ -260,8 +257,8 @@ per conducenti di imbarcazioni di diporto
 del permesso di condurre in sostituzione di un permesso di altri
 Cantoni o federale
 c)
-Sostituzione o emissione di un duplicato del permesso di condurre o
-del certificato internazionale di capacità
+Sostituzione o emissione di un duplicato del permesso di condurre o del
+certificato internazionale di capacità
 d)
 Modifica del permesso di condurre o del certificato internazionale di
 capacità ad eccezione del cambiamento d’indirizzo
@@ -304,13 +301,11 @@ natanti motorizzati:
 con potenza propulsiva fino a 6 kW
 –
 con potenza propulsiva compresa fra 6 kW e 30 kW
-–
-con potenza propulsiva superiore a 30 kW
-d)
-Ispezioni di natanti non sdoganati
-e)
-Misurazione dei rumori, dei gas di scarico, altre perizie e controlli
 11
+12
+
+Art. modificato dal R 14.4.2015; in vigore dal 17.4.2015 - BU 2015, 138.
+Art. modificato dal R 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 676.
 
 fr.
 fr.
@@ -390,18 +385,15 @@ fr.
 
 fr.
 fr.
-fr.
-fr.
 
 60.–
 80.–
-110.–
-30.–
 
-Art. modificato dal R 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 676.
+–
 
-4
-
+con potenza propulsiva superiore a 30 kW
+Ispezioni di natanti non sdoganati
+Misurazione dei rumori, dei gas di scarico, altre perizie e controlli
 diversi, secondo il genere del natante, le apparecchiature utilizzate ed il
 tempo consacrato
 da
@@ -465,6 +457,14 @@ Esame e decisione concernente il rilascio di una licenza di navigazione
 collettiva
 e)
 Dichiarazioni ed attestazioni diverse
+d)
+e)
+
+fr.
+fr.
+
+110.–
+30.–
 
 fr.
 fr.
@@ -536,11 +536,10 @@ o con altri interessi degni di protezione.
 Obbligo di contrassegni
 1I natanti stazionati sul demanio pubblico devono essere provvisti di regolari contrassegni.
 Art. 22
+
 2Fanno eccezione i natanti appartenenti alle categorie elencate nell’art. 16 cpv. 2 lett. b), c) e d)
+
 dell’O.N.I..
-
-5
-
 Messa in acqua
 1I natanti possono essere messi in acqua o a terra solo negli appositi impianti autorizzati o
 Art. 23
@@ -594,11 +593,9 @@ Art. 29
 Un interesse pubblico per la revoca di una concessione è dato in particolare quando esiste
 la possibilità di riordinare attracchi singoli o boe in impianti collettivi o quando essi compromettono la
 realizzazione e l’uso di opere di interesse pubblico.
+
 TITOLO III
 Salvataggio, ricerca e ricupero
-
-6
-
 Competenza
 Art. 30
 L’organizzazione ed il coordinamento delle operazioni di ricerca e ricupero nelle acque del
@@ -651,15 +648,13 @@ e) indennità per materiale per ogni intervento o giorno fr. 70.--;
 f) indennità per veicoli di appoggio fr. 2.-- al km.
 2Tali indennità vincolano le Società di salvataggio finché è in atto la collaborazione con la Polizia
 cantonale.
+
 Fatture
 Art. 38
 Le fatture, stilate dalle Società di salvataggio al termine di un intervento di ricerca e
-ricupero, devono essere vistate dal capo ricerche e ricupero della Polizia cantonale e quindi trasmesse
-
-7
-
-al Comando della Polizia cantonale tramite il Delegato di polizia del settore ove si è verificata
-l’operazione.
+ricupero, devono essere vistate dal capo ricerche e ricupero della Polizia cantonale e quindi
+trasmesse al Comando della Polizia cantonale tramite il Delegato di polizia del settore ove si è
+verificata l’operazione.
 Spese
 Art. 39
 Le spese per le ricerche e i ricuperi sono garantite dallo Stato, riservato il diritto di regresso
@@ -679,17 +674,18 @@ fr.
 80.-indennità giornaliera;
 importo illimitato durante un periodo di 2 anni per spese di cura.
 b) sussidi
-1Alle Sezioni ticinesi della Società svizzera di salvataggio è concesso un sussidio annuo, da
+1Alle Sezioni ticinesi della Società svizzera di salvataggio è concesso un sussidio annuo,
 Art. 41
-prelevare dal fondo lotteria intercantonale.
-2Il Consiglio di Stato, su proposta del Dipartimento dell’istruzione e della cultura12 , stabilisce di anno in
-anno, in sede di preventivo, l’importo del sussidio, in considerazione dell’attività di prevenzione e
-d’istruzione e delle relative spese di organizzazione; l’aiuto finanziario è versato dopo l’esame del
-consuntivo e del rapporto di attività.
+da prelevare dal fondo lotteria intercantonale.
+2Il Consiglio di Stato, su proposta del Dipartimento dell’educazione, della cultura e dello sport,
+stabilisce di anno in anno, in sede di preventivo, l’importo del sussidio, in considerazione dell’attività di
+prevenzione e d’istruzione e delle relative spese di organizzazione; l’aiuto finanziario è versato dopo
+13
+l’esame del consuntivo e del rapporto di attività.
 3In caso di comprovata necessità possono pure essere concessi dei sussidi, sino a un massimo del
 50% della spesa riconosciuta sussidiabile, per l’acquisto di natanti di soccorso o per l’eventuale
 sostituzione di pezzi o parti degli stessi, di compressori e di apparecchiature tecniche di
-13
+14
 comunicazione; sono escluse dal sussidiamento le spese per la manutenzione ordinaria.
 Delega
 Art. 42
@@ -711,21 +707,19 @@ Denuncia all’autorità federale
 Art. 44
 La Sezione circolazione denuncia all’autorità federale competente le infrazioni commesse
 dalle imprese titolari di una concessione federale.
-TITOLO V
-Norme finali
-12
 
-Denominazione modificata in “Dipartimento dell’educazione, della cultura e dello sport” DE del 9.7.2002 in
-vigore dal 12.7.2002 - BU 2002, 195.
 13
+14
+
+Cpv. modificato dal DE 9.7.2002; in vigore dal 12.7.2002 - BU 2002, 195.
 Cpv. modificato dal R 28.1.1997; in vigore dal 4.2.1997 - BU 1997, 58.
 
-8
-
+TITOLO V
+Norme finali
 Concessioni e autorizzazioni vigenti
 Art. 45
-Concessioni e autorizzazioni rilasciate prima dell’entrata in vigore del presente regolamento
-mantengono la loro validità fino alla loro scadenza o fino alla revoca.
+Concessioni e autorizzazioni rilasciate prima dell’entrata in vigore del presente
+regolamento mantengono la loro validità fino alla loro scadenza o fino alla revoca.
 Abrogazione
 Art. 46
 Sono abrogati il Regolamento della legge cantonale d’applicazione alla legge federale 3
@@ -734,13 +728,11 @@ infrazioni commesse con la pratica della canoa del 2 luglio 1985.
 Entrata in vigore
 Art. 47
 Il presente Regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
-14
+15
 ed entra immediatamente in vigore.
 
 Pubblicato nel BU 1993, 131.
 
-14
+15
 
 Entrata in vigore: 6 aprile 1993 - BU 1993, 131.
-
-9
