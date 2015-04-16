@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2014-09-19"
-source: "https://www.lexfind.ch/tolv/123364/it"
+version: "2015-04-17"
+source: "https://www.lexfind.ch/tolv/123369/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -1038,8 +1038,6 @@ L
 
 L
 
-DFE
-
 Sezione della logistica
 Area di gestione
 
@@ -1107,10 +1105,19 @@ SI
 
 L
 
+2.5.4.4
+
+SRU
+
+NO
+
+L
+
 2.5.5.1
 
-17
-
+decisione di restituzione delle trattenute salariali (3%) e CdS
+rideterminazione della carriera; correzione della
+retribuzione a seguito di sentenze o errori amministrativi
 fissazione della scadenza per il pagamento della 13.ma CdS
 mensilità ai pensionati
 
@@ -1130,6 +1137,10 @@ Ufficio dell’ispettorato del lavoro
 
 NO
 
+Competenza
+originaria
+CdS
+
 Delega a
 
 Reclamo
@@ -1138,9 +1149,9 @@ USE
 
 NO
 
-USE
+17
 
-NO
+DFE
 
 CdS
 
@@ -1180,10 +1191,6 @@ DL
 
 concessione di sussidi
 
-Competenza
-originaria
-CdS
-
 DL
 
 7.1.1.1.4
@@ -1193,6 +1200,10 @@ DL
 destinatario delle richieste di sussidio
 
 CdS
+
+USE
+
+NO
 
 DL
 
@@ -1375,6 +1386,10 @@ IACM
 
 SI
 
+Sezione agricoltura
+
+NO
+
 VOLUME 8
 Atto
 
@@ -1400,20 +1415,17 @@ L
 
 8.1.1.1
 
+16 cpv. 1
+e5
+
 sussidi per smercio della produzione
 
 CdS
-
-Sezione agricoltura
-
-NO
 
 L
 
 8.1.1.1
 
-16 cpv. 1
-e5
 17 cpv. 2
 
 sussidio agli enti qualificati riconosciuti dal Consiglio di
@@ -1602,26 +1614,21 @@ da fr. 5000.– a fr. 10'000.– DR
 
 NO
 
+Art.
+
+Oggetto
+
 Competenza
 originaria
-CdS
 
 Delega a
 
 Reclamo
 
-DFE
-
-NO
-
 VOLUME 10
 Atto
 
 No.
-
-Art.
-
-Oggetto
 
 L
 
@@ -1630,6 +1637,12 @@ L
 22
 
 prolungamento degli orari di apertura dei negozi
+
+CdS
+
+DFE
+
+NO
 
 L
 
@@ -4632,11 +4645,19 @@ Sezione enti locali
 
 NO
 
+Competenza
+originaria
+CdS
+
 Delega a
 
 Reclamo
 
-Divisione della giustizia
+Ufficio dell’incasso e delle pene
+alternative per la dilazione e la
+sospensione
+Divisione della giustizia per il
+condono fino a fr. 10 000.–
 
 NO
 
@@ -4651,29 +4672,11 @@ Oggetto
 
 L
 
-3.2.2.1
+3.1.1.5
 
-36
+27a
 
-svincolo cauzione notarile
-
-Competenza
-originaria
-CdS
-
-L
-
-3.3.3.4
-
-22
-
-condono multe amministrative
-
-CdS
-
-Divisione della giustizia
-
-NO
+dilazione, sospensione e condono di tasse e spese
 
 L
 
@@ -4681,7 +4684,8 @@ L
 
 9
 
-condono multe inflitte da autorità amministrative
+condono di multe, tasse e spese inflitte da autorità
+amministrative
 
 CdS
 
@@ -4696,12 +4700,6 @@ CdS
 Delega a
 
 Reclamo
-
-Divisione della giustizia
-
-NO
-
-CdS
 
 Divisione della giustizia
 
@@ -4733,6 +4731,12 @@ L
 
 riconoscimento di misurazioni provvisorie idonee per
 l’introduzione dei registri fondiari prodefinitivi
+
+CdS
+
+Divisione della giustizia
+
+NO
 
 L
 
@@ -6318,5 +6322,5 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 155; BU 2010, 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 101; BU 2011, 127; BU 2011, 168; BU 2011, 188; BU 2011,
 285; BU 2011, 461; BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
-BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456.
-L’allegato è aggiornato al 19 settembre 2014.
+BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139.
+L’allegato è aggiornato al 17 aprile 2015.
