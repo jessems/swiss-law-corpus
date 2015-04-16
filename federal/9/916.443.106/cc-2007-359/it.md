@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150415/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150415-it-pdf-a.pdf"
+version: "2015-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150417/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150417-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 15 aprile 2015)
+del 16 maggio 2007 (Stato 17 aprile 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -262,8 +262,8 @@ lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU 
 4 dic. 2014 (RU 2014 4517), del 17 dic. 2014 (RU 2015 43), del 9 feb. 2015 (RU 2015
 561), del 10 feb. 2015, (RU 2015 565), del 17 feb. 2015 (RU 2015 633), del 26 feb. 2015
 (RU 2015 725), del 5 mar. 2015 (RU 2015 793), del 13 mar. 2015 (RU 2015 931), del
-31 mar. 2015 (RU 2015 1011), del 1° apr. 2015 (RU 2015 1047) e del 13 apr. 2015, in
-vigore dal 15 apr. 2015 (RU 2015 1107).
+31 mar. 2015 (RU 2015 1011), del 1° apr. 2015 (RU 2015 1047), del 13 apr. 2015 (RU
+2015 1107) e del 15 apr. 2015, in vigore dal 17 apr. 2015 (RU 2015 1141).
 
 916.443.106
 
@@ -359,8 +359,8 @@ Decisione di esecuzione 2011/630/UE della Commissione,
 del 20 settembre 2011, relativa alle importazioni nell’Unione
 di sperma di animali della specie bovina, GU L 247 del
 24.9.2011, pag. 32;
-modificata in ultimo dalla decisione di esecuzione
-2014/199/UE, GU L 108 dell’11.4.2014, pag. 56.
+modificata in ultimo dalla decisione di esecuzione (UE)
+2015/569, GU L 93 del 9.4.2015, pag. 72.
 
 7. sperma di suini
 domestici
@@ -855,8 +855,8 @@ Decisione di esecuzione 2011/630/UE della Commissione,
 del 20 settembre 2011, relativa alle importazioni nell’Unione
 di sperma di animali della specie bovina, GU L 247 del
 24.9.2011, pag. 32;
-modificata in ultimo dalla decisione di esecuzione
-2014/199/UE, GU L 108 dell’11.4.2014, pag. 56.
+modificata in ultimo dalla decisione di esecuzione (UE)
+2015/569, GU L 93 del 9.4.2015, pag. 72.
 Decisione 2005/290/CE della Commissione, del 4 aprile 2005,
 che stabilisce certificati semplificati per l’importazione di
 sperma della specie bovina e di carni fresche della specie
