@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "730.110"
 title: "Regolamento di applicazione della legge sulle commesse pubbliche e del concordato intercantonale sugli appalti pubblici"
 lang: "it"
-version: "2014-04-18"
-source: "https://www.lexfind.ch/tolv/125350/it"
+version: "2015-04-17"
+source: "https://www.lexfind.ch/tolv/125352/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22459"
 format: "pdf"
 ---
@@ -976,29 +976,32 @@ mediante incarico diretto.
 Pubblicazione della lista delle commesse del Cantone
 21
 Art. 64a 1La lista delle commesse pubbliche a invito o incarico con importi superiori a fr. 5000.-ai sensi dell’art. 7 cpv. 3 LCPubb contiene i dati seguenti:
-a) committente,
-b) tipo di commessa,
-c) data dell’aggiudicazione,
-d) oggetto della commessa,
-e) nome e sede dell’aggiudicatario,
+a) committente;
+b) tipo di commessa;
+c) data dell’aggiudicazione;
+d) oggetto della commessa;
+e) nome e sede dell’aggiudicatario;
 f) importo della commessa.
-2Su richiesta, la lista è consultabile, su supporto informatico e cartaceo, presso l’Ufficio della
-legislazione, delle pari opportunità e della trasparenza a Bellinzona, per un anno, dopo la
-presentazione dei conti consuntivi e dei rendiconti dell’anno di riferimento.
-3La pubblicazione della nuova lista annuale è annunciata sul Foglio ufficiale e sul sito internet del
-Cantone.
+2Dopo l’approvazione da parte del Consiglio di Stato, la lista è trasmessa alla Commissione della
+gestione delle finanze su supporto informatico, per l’adempimento dei compiti di esame, verifica e
+preavviso dei conti consuntivi del Cantone.
+
 19
 
 Cpv. introdotto dal R 8.2.2011; in vigore dall’11.2.2011 - BU 2011, 103.
 Lett. modificata dal R 22.10.2013; in vigore dal 25.10.2013 - BU 2013, 437.
 21
-Art. modificato dal R 22.10.2013; in vigore dal 25.10.2013 - BU 2013, 437; precedente modifica: BU
-2009, 157.
+Art. modificato dal R 14.4.2015; in vigore dal 17.4.2015 - BU 2015, 137; precedenti modifiche: BU
+2009, 157; BU 2013, 437.
 20
 
-4La lista è messa a disposizione della Commissione della gestione delle finanze su supporto
+3Con l’approvazione da parte del Gran Consiglio dei conti consuntivi e dei rendiconti dell’anno di
 
-informatico.
+riferimento, la lista viene pubblicata sul sito internet del Cantone per un periodo di cinque anni; la
+pubblicazione è annunciata sul Foglio ufficiale e in Internet.
+4Gli interessati possono richiedere all’Ufficio della legislazione, delle pari opportunità e della
+trasparenza la trasmissione di copia della lista in formato cartaceo o elettronico, previo pagamento
+di un corrispettivo.
 5L’Ufficio dei lavori sussidiati e degli appalti ne cura l’allestimento, la pubblicazione e
 l’archiviazione in collaborazione con i Dipartimenti e la Cancelleria dello Stato.
 Norma abrogativa
@@ -1054,9 +1057,6 @@ obbligatoriamente da elencare solo quando sono condizioni contrattuali).
 
 4.
 5.
-6.
-7.
-8.
 22
 
 Nome, indirizzo, numeri di telefono e di fax del committente.
@@ -1067,13 +1067,13 @@ e successive norme integrative, e sarà aggiudicato nell’ambito di una procedu
 selettiva.
 Criteri di idoneità.
 Termini di esecuzione dei lavori (inizio, termini intermedi, fine).
+
+Entrata in vigore: 15 settembre 2006 - BU 2006, 326.
+
 Informazioni su varianti, offerte parziali e suddivisione dell’opera in lotti.
 Indicazioni concernenti i requisiti particolari dei concorrenti, o che limitano la partecipazione a
 certe categorie professionali, o che vietano la formazione di consorzi.
-Servizio presso il quale possono essere richieste informazioni supplementari.
-
-Entrata in vigore: 15.9.2006 - BU 2006, 326.
-
+8. Servizio presso il quale possono essere richieste informazioni supplementari.
 9. Termine e modalità d’iscrizione al concorso.
 10. Termine e modalità di consegna degli atti di prequalifica.
 11. Luogo, data e ora dell’eventuale sopralluogo.
@@ -1083,6 +1083,9 @@ Entrata in vigore: 15.9.2006 - BU 2006, 326.
 15. Luogo, data e ora dell’apertura delle offerte.
 16. Termini e modalità di ricorso.
 [..]* Indicare la legge (LCPubb o CIAP) alla quale il concorso è assoggettato
+6.
+7.
+
 Avviso di concorso per forniture: procedura libera
 
 Allegato 2
@@ -1140,14 +1143,10 @@ consorzi.
 13. Luogo, data e ora dell’apertura delle offerte.
 14. Termini e modalità di ricorso.
 [..]* Indicare la legge (LCPubb o CIAP) alla quale il concorso è assoggettato
+
 Commesse soggette agli accordi internazionali
 Lavori edilizi e genio civile (prestazioni edili)
 
-Allegato 4
-Classificazione
-centrale dei prodotti (CPC)
-
-N. di riferimento
 1.
 2.
 3.
@@ -1156,6 +1155,11 @@ N. di riferimento
 6.
 7.
 8.
+
+Allegato 4
+Classificazione
+centrale dei prodotti (CPC)
+N. di riferimento
 
 Preparazione dei luoghi e dei cantieri di costruzione
 511
