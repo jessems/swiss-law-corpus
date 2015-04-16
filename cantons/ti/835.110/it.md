@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "835.110"
 title: "Regolamento sull’organizzazione della lotta contro gli incendi, gli inquinamenti ed i danni della natura"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/102542/it"
+version: "2015-04-17"
+source: "https://www.lexfind.ch/tolv/102546/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19857"
 format: "pdf"
 ---
@@ -368,11 +368,19 @@ quando le esigenze lo giustificano.
 2Le spese di consumo per il materiale impiegato e quelle per l’uso di attrezzature impianti e veicoli
 e il risarcimento di eventuali danni sono a carico dei Dipartimenti competenti e vengono
 conteggiati nelle spese di intervento.
-e) Materiale comunale
+e) Equipaggiamento, materiale, attrezzature
+5
+e veicoli comunali
+6
+1Il Comune, con l’accordo dei Dipartimenti competenti e sentita la Federazione
 Art. 21
-Il Comune può dotare i corpi pompieri di materiale supplementare previo notifica ai
-Dipartimenti competenti. La proprietà di questo materiale resta del Comune che si assume ogni
-onere e responsabilità derivanti dalla manutenzione e dall’uso.
+cantonale ticinese dei corpi pompieri, può dotare il corpo pompieri di equipaggiamento, materiale e
+veicoli supplementari. La proprietà resta del Comune che si assume ogni onere e responsabilità
+derivanti dalla manutenzione e dall’uso.
+2I corpi pompieri non possono derogare alle competenze e ai compiti definiti per la rispettiva
+categoria tramite l’acquisizione in forma privata, comunale o regionale di materiale,
+equipaggiamento e di mezzi non contemplati nella propria dotazione standard per l’esecuzione dei
+compiti di legge.
 f) Elicotteri
 Art. 22
 Il Dipartimento del territorio stipula le convenzioni necessarie con l’esercito e con le
@@ -382,7 +390,7 @@ g) Rete idrica e idranti
 Art. 23
 I comuni devono predisporre, sul proprio territorio, un’adeguata rete di idranti e di
 captazioni d’acqua nonché di riserve d’acqua, secondo le direttive dei Dipartimenti competenti.
-CAPITOLO VL
+CAPITOLO VI
 Finanziamento
 Finanziamento
 a) Principio
@@ -391,21 +399,24 @@ Art. 24
 dello Stato.
 2Lo Stato garantisce inoltre gli oneri relativi agli interventi richiesti nell’ambito degli interventi retti
 dalla Legge sullo stato di necessità, riservata la facoltà di recupero delle spese.
+
+5
+6
+
+Nota marginale modificata dal R 14.4.2015; in vigore dal 17.4.2015 - BU 2015, 145.
+Art. modificato dal R 14.4.2015; in vigore dal 17.4.2015 - BU 2015, 145.
+
 3Lo Stato rimborsa integralmente ai singoli corpi pompieri i costi relativi agli interventi di lotta
+
 contro gli incendi di bosco e in caso di inquinamenti e incidenti chimici.
 b) Recupero
-5
+7
 1I Dipartimenti competenti procedono, nei limiti stabiliti dalla legge, all’allestimento della
 Art. 25
 casistica per la quale è previsto il recupero delle spese. Per le spese derivanti da interventi in caso
 di inquinamenti da idrocarburi e da sostanze chimiche o tossiche valgono inoltre le disposizioni
 delle legislazioni speciali.
-5
-
-Art. modificato dal R 5.8.1998; in vigore dall'11.8.1998 - BU 1998, 268.
-
 2La procedura di recupero delle spese per lo spegnimento di incendi e per altri interventi di
-
 competenza del Dipartimento delle finanze e dell’economia ai sensi dell’art. 15 della legge è
 affidata, fino a fr. 50 000.--, all’Ufficio della difesa contro gli incendi e, oltre fr. 50 000.--, alla
 Divisione delle risorse.
@@ -453,6 +464,11 @@ Regolamento è subordinata al preavviso degli Ispettori di zona, della Federazio
 Ticinese dei Corpi Pompieri e della Commissione consultiva del Fondo Incendi e dev’essere
 attuata entro due anni dall’entrata in vigore del presente Regolamento.
 Entrata in vigore
+
+7
+
+Art. modificato dal R 5.8.1998; in vigore dall'11.8.1998 - BU 1998, 268.
+
 Art. 33
 Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti
 esecutivi del Cantone Ticino ed entra in vigore retroattivamente al 1 gennaio 1998.
