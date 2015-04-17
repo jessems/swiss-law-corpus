@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2015-02-15"
-source: "https://www.lexfind.ch/tolv/174468/fr"
+version: "2015-04-18"
+source: "https://www.lexfind.ch/tolv/174469/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -161,14 +161,14 @@ l’activité scolaire, compte tenu des périodes d’enseignement hebdomadaires
 4 Pendant la première année du cycle élémentaire du degré primaire, le département peut autoriser un élève à fréquenter l’école uniquement le matin, sur demande des parents et
 sous leur responsabilité, pour tout ou partie de l’année scolaire.(131)
 
-Chapitre IIA(41) Assurance-accidents des élèves et étudiants
+Chapitre IIA(145) Assurance-accidents des élèves
 Art. 8A (41) Obligation
-1 Les élèves et étudiants des degrés primaire, secondaire I et II et universitaire doivent être assurés contre les accidents survenant pendant les activités scolaires et universitaires ainsi
-que sur le trajet direct pour se rendre de leur résidence au lieu où elles se déroulent et pour en revenir. (133)
+1 Les élèves des degrés primaire, secondaire I et II et tertiaire ne relevant pas des hautes écoles doivent, s’ils ne sont pas assurés en vertu de la loi fédérale sur l’assurance-accidents,
+du 20 mars 1981, être assurés contre les accidents survenant pendant les activités scolaires ainsi que sur le trajet direct pour se rendre de leur résidence au lieu où elles se déroulent
+et pour en revenir.(145)
 2 A cet effet, le Conseil d’Etat conclut une police d’assurance collective pour couvrir les frais de guérison et les indemnités en cas de décès ou d’invalidité.
 3 Les modalités d’application sont fixées par un règlement.
-4 L’assurance est obligatoire et la prime est à la charge de l’élève ou de l’étudiant; cependant, celui qui justifie être au bénéfice de prestations au moins équivalentes à celles indiquées
-dans le règlement est dispensé d’adhérer à l’assurance prévue à l’alinéa 2 du présent article.
+4 L’assurance est obligatoire et la prime est à la charge de l’Etat. (145)
 
 Chapitre III Instruction obligatoire
 Art. 9 (133) Principe(43)
@@ -1428,6 +1428,7 @@ a. : chap. II du titre II, 24, chap. III du titre II ( d. : chap. IV et VI du ti
 142. n.t. : rectification selon 7C/1, B 2 05 (7/3, 16/6a)
 143. n.t. : rectification selon 7C/1, B 2 05 (90/2)
 144. n.t. : rectification selon 7C/1, B 2 05 (53B/2)
+145. n.t. : chap. IIA du titre I, 8A/1, 8A/4
 
 18.05.2010 18.05.2010
 02.07.2010 31.08.2010
@@ -1454,3 +1455,4 @@ a. : chap. II du titre II, 24, chap. III du titre II ( d. : chap. IV et VI du ti
 01.04.2014 01.04.2014
 01.09.2014 01.09.2014
 15.02.2015 15.02.2015
+19.02.2015 18.04.2015
