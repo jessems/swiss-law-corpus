@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "671.120.1"
 title: "Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/86004/de"
+version: "2015-04-21"
+source: "https://www.lexfind.ch/tolv/86006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17496"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ Kultureinrichtungen 1
 
 Die Regierungen der Kantone Schwyz, Luzern, Zug und Zürich schliessen die
 folgende Vereinbarung ab:
+
 I. Allgemeines
 Art. 1
 
@@ -66,7 +67,7 @@ Liste fest, welche Kultureinrichtungen als überregional im Sinne dieser Vereinb
 
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 1
 
@@ -89,6 +90,7 @@ Art. 6
 
 Verhältnis zu den Kultureinrichtungen
 
+1
 Die Abgeltungen werden vom Standortkanton vereinnahmt und dienen der
 Entlastung seiner Staatskasse. Die Regelung der finanziellen Beziehungen mit
 dem einzelnen Instituten und der innerkantonal zuständigen Trägergemeinde ist
@@ -103,7 +105,6 @@ Form auf die Abgeltungsleistungen aufmerksam machen.
 4
 Der Standortkanton gewährleistet den Einbezug der Anliegen der Institute und
 der innerkantonal zuständigen Gemeinde im Rahmen dieser Vereinbarung.
-1
 
 Art. 7
 
@@ -184,7 +185,9 @@ Die Abgeltung wird wie folgt berechnet:
 a) von den anrechenbaren Kosten wird ein Standortvorteil von 25 Prozent abgezogen,
 b) an den restlichen Kosten beteiligen sich die zahlungspflichtigen Kantone im
 Verhältnis der Kantonsanteile am Publikum der überregionalen Kultureinrichtungen.
-SRSZ 1.1.2015
+c)
+
+SRSZ 1.2.2016
 
 3
 
@@ -193,12 +196,12 @@ Art. 12
 
 Zahlung
 
+1
 Der Standortkanton stellt jedem zahlungspflichtigen Kanton jährlich Rechnung.
 2
 Die Abgeltung ist am 30. September fällig.
 3
 Standortkantone können ihre Abgeltungen gegenseitig verrechnen.
-1
 
 III. Schlussbestimmungen
 Art. 13
@@ -241,7 +244,7 @@ Inkrafttreten
 
 Die Vereinbarung tritt auf den Beginn des Kalenderjahres in Kraft, nachdem
 mindestens die vier Kantone Schwyz, Luzern, Zug und Zürich den Beitritt erklärt
-haben, frühestens auf 2004.2
+haben, frühestens auf 2004. 2
 2
 Die erste Abgeltungsperiode beginnt in dem Jahr, in dem die Vereinbarung in
 Kraft tritt.
@@ -270,12 +273,46 @@ Die Kantone Luzern und Zug erklären zu Artikel 2 Absatz 3 Folgendes:
 Unter Berücksichtigung des eigenen Angebotes im Theater Casino Zug hat der
 Kanton Zug nur für 60 % der vorgesehenen 80 % (= 100 %) des kulturellen
 Angebotes des KKL mit überregionaler Ausstrahlung Abgeltungen zu leisten.
+
+Anhang 3 zur Vereinbarung:
+Zusatzprotokoll der Kantone Zürich und Schwyz 3
+
+Die Kantone Zürich und Schwyz erklären zu Art. 11 Folgendes:
 1
+Aufgrund des Kulturangebots des Kantons Schwyz, das auch von Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird,
+reduziert sich die errechnete Abgeltung um 7.3%.
 2
+Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird
+über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
 
-GS 21-15.
-1. Januar 2010 (Abl 2010 4).
+Anhang 4 zur Vereinbarung
+Zusatzprotokoll der Kantone Luzern und Schwyz 4
 
-SRSZ 1.1.2015
+Die Kantone Luzern und Schwyz erklären zu Art. 11 Folgendes:
+1
+Aufgrund des Kulturangebots des Kantons Schwyz, das auch von Luzerner
+Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird,
+reduziert sich die errechnete Abgeltung um 11.9%.
+
+SRSZ 1.2.2016
 
 5
+
+671.120.1
+Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird
+über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+
+2
+
+1
+
+GS 21-15 mit Änderungen vom 21. April 2015 (GS 24-32).
+1. Januar 2010 (Abl 2010 4); Änderungen vom 21. April 2015 am 21. April 2015 (Abl 2015
+914) in Kraft getreten.
+3
+Neu eingefügt am 21. April 2015.
+4
+Neu eingefügt am 21. April 2015.
+2
+
+6
