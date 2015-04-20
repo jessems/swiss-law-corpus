@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "671.120.1"
 title: "Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/86004/de"
+version: "2015-04-21"
+source: "https://www.lexfind.ch/tolv/86006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17496"
 format: "pdf-layout"
 ---
@@ -110,6 +110,7 @@ Die Abgeltung wird wie folgt berechnet:
 
 - a) von den anrechenbaren Kosten wird ein Standortvorteil von 25 Prozent abgezogen,
 - b) an den restlichen Kosten beteiligen sich die zahlungspflichtigen Kantone im Verhältnis der Kantonsanteile am Publikum der überregionalen Kultureinrichtungen.
+- c)
 
 ###### Art. 12 Zahlung
 
@@ -165,5 +166,23 @@ Die Kantone Luzern und Zug erklären zu Artikel 2 Absatz 3 Folgendes:
 
 Unter Berücksichtigung des eigenen Angebotes im Theater Casino Zug hat der Kanton Zug nur für 60 % der vorgesehenen 80 % (= 100 %) des kulturellen Angebotes des KKL mit überregionaler Ausstrahlung Abgeltungen zu leisten.
 
-[^1]: GS 21-15.
-[^2]: 1. Januar 2010 (Abl 2010 4).
+# Anhang 3 zur Vereinbarung: Zusatzprotokoll der Kantone Zürich und Schwyz[^3]
+
+Die Kantone Zürich und Schwyz erklären zu Art. 11 Folgendes:
+
+<sup>1</sup> Aufgrund des Kulturangebots des Kantons Schwyz, das auch von Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird, reduziert sich die errechnete Abgeltung um 7.3%.
+
+<sup>2</sup> Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+
+# Anhang 4 zur Vereinbarung Zusatzprotokoll der Kantone Luzern und Schwyz[^4]
+
+Die Kantone Luzern und Schwyz erklären zu Art. 11 Folgendes:
+
+<sup>1</sup> Aufgrund des Kulturangebots des Kantons Schwyz, das auch von Luzerner Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird, reduziert sich die errechnete Abgeltung um 11.9%.
+
+<sup>2</sup> Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+
+[^1]: GS 21-15 mit Änderungen vom 21. April 2015 (GS 24-32).
+[^2]: 1. Januar 2010 (Abl 2010 4); Änderungen vom 21. April 2015 am 21. April 2015 (Abl 2015 914) in Kraft getreten.
+[^3]: Neu eingefügt am 21. April 2015.
+[^4]: Neu eingefügt am 21. April 2015.
