@@ -4,8 +4,8 @@ sr: "0.192.110.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/664"
 title: "Convention du 21 novembre 1947 sur les privilèges et immunités des institutions spécialisées (avec annexes)"
 lang: "fr"
-version: "2012-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/664/20120925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-664-20120925-fr-pdf-a.pdf"
+version: "2015-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/664/20150422/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-664-20150422-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclue à New York le 21 novembre 1947
 Instrument d’adhésion déposé par la Suisse le 25 septembre 2012
 Entrée en vigueur pour la Suisse le 25 septembre 2012
 
-(Etat le 25 septembre 2012)
+(Etat le 22 avril 2015)
 
 Considérant que l’Assemblée générale de l’Organisation des Nations Unies a adopté
 le 13 février 1946 une résolution tendant à l’unification, dans la mesure du possible,
@@ -46,16 +46,14 @@ ii)
 les mots «institutions spécialisées» visent:
 a) l’Organisation internationale du Travail;
 b) l’Organisation des Nations Unies pour l’alimentation et l’agriculture;
-c) l’Organisation des Nations Unies pour l’éducation, la science et la
-culture;
+c) l’Organisation des Nations Unies pour l’éducation, la science et la culture;
 d) l’Organisation de l’aviation civile internationale;
 e) le fonds monétaire et international;
 f) la Banque internationale pour la reconstruction et la mise en valeur;
 g) l’Organisation mondiale de la santé;
 h) l’Union postale universelle;
 i) l’Union internationale des télécommunications;
-j) toute autre institution reliée à l’Organisation des Nations Unies
-conformément aux art. 57 et 63 de la Charte1.
+j) toute autre institution reliée à l’Organisation des Nations Unies conformément aux art. 57 et 63 de la Charte1.
 
 RO 2012 5695
 1
@@ -116,7 +114,7 @@ c)
 
 d’ester en justice.
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 Art. III
 
@@ -222,7 +220,7 @@ a)
 
 immunité d’arrestation ou de détention et de saisie de leurs bagages personnels et, en ce qui concerne les actes accomplis par eux en leur qualité officielle (y compris leurs paroles et écrits), immunité de toute juridiction;
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 0.192.110.03
 
@@ -280,11 +278,11 @@ Organisations internationales
 Fonctionnaires
 
 Section 18
-Chaque institution spécialisée déterminera les catégories de fonctionnaires auxquelles s’appliquent les dispositions du présent article ainsi que celles de l’art. VIII. Elle
-en donnera communication aux gouvernements de tous les Etats parties à la présente
-Convention en ce qui concerne ladite institution ainsi qu’au Secrétaire général des
-Nations Unies. Les noms des fonctionnaires compris dans ces catégories seront
-communiqués de temps à autre aux gouvernements précités.
+Chaque institution spécialisée déterminera les catégories de fonctionnaires auxquelles s’appliquent les dispositions du présent article ainsi que celles de l’art. VIII.
+Elle en donnera communication aux gouvernements de tous les Etats parties à la
+présente Convention en ce qui concerne ladite institution ainsi qu’au Secrétaire
+général des Nations Unies. Les noms des fonctionnaires compris dans ces catégories
+seront communiqués de temps à autre aux gouvernements précités.
 Section 19
 Les fonctionnaires des institutions spécialisées:
 a)
@@ -334,7 +332,7 @@ de chaque institution spécialisée, ainsi que tout fonctionnaire agissant en so
 pendant son absence, tant en ce qui le concerne qu’en ce qui concerne ses conjoints
 6
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 0.192.110.03
 
@@ -359,8 +357,7 @@ d’une immunité accordés par la présente Convention, des consultations auron
 entre cet Etat et l’institution spécialisée intéressée en vue de déterminer si un tel
 abus s’est produit et, dans l’affirmative, d’essayer d’en prévenir la répétition. Si de
 telles consultations n’aboutissent pas à un résultat satisfaisant pour l’Etat et
-l’institution spécialisée intéressée, la question de savoir s’il y a eu abus d’un privilège ou d’une immunité sera portée devant la Cour internationale de Justice,
-conformément à la section 32. Si la Cour internationale de Justice constate qu’un tel
+l’institution spécialisée intéressée, la question de savoir s’il y a eu abus d’un privilège ou d’une immunité sera portée devant la Cour internationale de Justice, conformément à la section 32. Si la Cour internationale de Justice constate qu’un tel
 abus s’est produit, l’Etat partie à la présente Convention et affecté par ledit abus aura
 le droit, après notification à l’institution spécialisée intéressée, de cesser d’accorder,
 dans ses rapports avec cette institution, le bénéfice du privilège ou de l’immunité
@@ -429,7 +426,7 @@ rang comparable.
 
 8
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 Art. IX
 
@@ -452,14 +449,13 @@ spécialisée qui, du fait de sa situation officielle, jouit de l’immunité, s
 immunité n’a pas été levée conformément aux dispositions de la section 22.
 
 Section 32
-Toute contestation portant sur l’interprétation ou l’application de la présente
-Convention sera portée devant la Cour internationale de Justice, à moins que, dans
-un cas donné, les parties ne conviennent d’avoir recours à un autre mode de règlement. Si un différend surgit entre une des institutions spécialisées d’une part, et un
-Etat membre d’autre part, un avis consultatif sur tout point de droit soulevé sera
-demandé en conformité de l’art. 96 de la Charte et de l’art. 65 du Statut de la Cour
-internationale de Justice du 26 juin 19452, ainsi que des dispositions correspondantes
-des accords conclus entre les Nations Unies et l’institution spécialisée intéressée.
-L’avis de la Cour sera accepté par les parties comme décisif.
+Toute contestation portant sur l’interprétation ou l’application de la présente Convention sera portée devant la Cour internationale de Justice, à moins que, dans un
+cas donné, les parties ne conviennent d’avoir recours à un autre mode de règlement.
+Si un différend surgit entre une des institutions spécialisées d’une part, et un Etat
+membre d’autre part, un avis consultatif sur tout point de droit soulevé sera demandé
+en conformité de l’art. 96 de la Charte et de l’art. 65 du Statut de la Cour internationale de Justice du 26 juin 19452, ainsi que des dispositions correspondantes des
+accords conclus entre les Nations Unies et l’institution spécialisée intéressée. L’avis
+de la Cour sera accepté par les parties comme décisif.
 Art. X
 
 Annexes et application de la Convention à chaque institution
@@ -506,8 +502,7 @@ autres Etats membres des institutions spécialisées des copies certifiées conf
 toutes les annexes qui lui auraient été transmises en vertu de la présente section,
 ainsi que des annexes révisées transmises en vertu de la section 38.
 Section 38
-Si une institution spécialisée, après avoir transmis le texte final d’une annexe
-conformément à la section 36, adopte conformément à sa procédure constitutionnelle
+Si une institution spécialisée, après avoir transmis le texte final d’une annexe conformément à la section 36, adopte conformément à sa procédure constitutionnelle
 certains amendements à cette annexe, elle transmettra le texte révisé de l’annexe au
 Secrétaire général des Nations Unies.
 Section 39
@@ -528,7 +523,7 @@ texte final (ou révisé) de l’annexe.
 
 10
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 0.192.110.03
 
@@ -606,8 +601,7 @@ ladite Convention à une institution spécialisée qui cesse d’être reliée �
 Etats membres parties à la présente Convention de toute notification qui lui sera
 transmise conformément aux dispositions de la présente section.
 Section 48
-A la demande du tiers des Etats parties à la présente Convention, le Secrétaire général des Nations Unies convoquera une conférence en vue de la révision de la
-Convention.
+A la demande du tiers des Etats parties à la présente Convention, le Secrétaire général des Nations Unies convoquera une conférence en vue de la révision de la Convention.
 Section 49
 Le Secrétaire général transmettra copie de la présente Convention à chacune des
 institutions spécialisées et aux gouvernements de chacun des Membres des Nations
@@ -616,7 +610,7 @@ Unies.
 
 12
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 0.192.110.03
 Annexe I
@@ -677,7 +671,7 @@ elle estimera que cette immunité gênerait l’action de la justice et qu’ell
 
 14
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 0.192.110.03
 Annexe II
@@ -740,7 +734,7 @@ clauses standard seront accordés au directeur général adjoint ainsi qu’aux 
 
 16
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 0.192.110.03
 Annexe III
@@ -836,7 +830,7 @@ Texte authentique reçu par le Secrétaire général le 7 février 1949.
 RS 0.401; Constitution de l’Organisation des Nations Unies pour l’Education, la Science
 et la Culture du 16 novembre 1945.
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 ii)
 
@@ -879,15 +873,15 @@ toute autre disposition.
 Texte authentique reçu par le Secrétaire général le 9 mai 1949.
 RS 0.979.1; Statuts du Fonds monétaire international, du 22 juil. 1944.
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 0.192.110.03
 Annexe VI
 
 Banque internationale pour la reconstruction et
 le développement13
-La Convention (y compris la présente annexe) s’appliquera à la Banque internationale pour la reconstruction et le développement14 (ci-après désignée sous le nom de «la
-Banque») sous réserve des dispositions suivantes:
+La Convention (y compris la présente annexe) s’appliquera à la Banque internationale pour la reconstruction et le développement14 (ci-après désignée sous le nom de
+«la Banque») sous réserve des dispositions suivantes:
 1. Le texte suivant remplacera celui de la section 4:
 «La Banque ne peut être poursuivie que devant un tribunal ayant juridiction
 sur les territoires d’un Etat membre où la Banque possède une succursale, où
@@ -968,7 +962,7 @@ elle estimera que cette immunité gênerait l’action de la justice et qu’ell
 Texte authentique reçu par le Secrétaire général le 25 juillet 1958.
 RS 0.810.1; Constitution de l’Organisation mondiale de la santé du 22 juil. 1946.
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 0.192.110.03
 
@@ -998,7 +992,7 @@ Les clauses standard s’appliqueront sans modification18.
 Texte authentique reçu par le Secrétaire général le 11 juillet 1949.
 RS 0.783.51; Constitution de l’Union postale universelle du 10 juillet 1964.
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 0.192.110.03
 Annexe IX
@@ -1030,7 +1024,7 @@ Organisation internationale pour les réfugiés21
 
 L’Organisation a été dissoute le 15 février 1952.
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 0.192.110.03
 Annexe XI
@@ -1053,14 +1047,13 @@ Organisations internationales
 Annexe XII
 
 Organisation maritime internationale24
-1. Le Secrétaire général de l’Organisation25, le Secrétaire général adjoint, le Secrétaire du Comité de la sécurité maritime et les Directeurs de la Division administrative, de la Division de la coopération technique, de la Division des affaires juridiques et des relations extérieures, de la Division des conférences et de la Division du
-milieu marin jouiront des privilèges, immunités, exemptions et facilités mentionnés
-à la section 21 de l’art. VI des clauses standard, sous réserve que les dispositions du
-présent paragraphe n’obligeront pas l’Etat membre sur le territoire duquel se trouve
-le siège de l’Organisation à appliquer à ses nationaux la section 21 de l’art. VI des
-clauses standard. Si l’Organisation modifie à un moment quelconque le titre des
-postes de directeur, les titulaires des postes à l’époque de la modification continueront de bénéficier des privilèges, immunités, exemptions et facilités mentionnés dans
-le présent paragraphe.
+1. Le Secrétaire général de l’Organisation25, le Secrétaire général adjoint, le Secrétaire du Comité de la sécurité maritime et les Directeurs de la Division administrative, de la Division de la coopération technique, de la Division des affaires juridiques et des relations extérieures, de la Division des conférences et de la Division
+du milieu marin jouiront des privilèges, immunités, exemptions et facilités mentionnés à la section 21 de l’art. VI des clauses standard, sous réserve que les dispositions
+du présent paragraphe n’obligeront pas l’Etat membre sur le territoire duquel se
+trouve le siège de l’Organisation à appliquer à ses nationaux la section 21 de l’art.
+VI des clauses standard. Si l’Organisation modifie à un moment quelconque le titre
+des postes de directeur, les titulaires des postes à l’époque de la modification continueront de bénéficier des privilèges, immunités, exemptions et facilités mentionnés
+dans le présent paragraphe.
 2. a)
 
 24
@@ -1094,7 +1087,7 @@ Texte authentique reçu par le Secrétaire général le 8 avril 2002.
 RS 0.747.305.91; Conv. du 6 mars 1948 portant création de l’Organisation maritime
 internationale.
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 0.192.110.03
 
@@ -1152,7 +1145,7 @@ de la Société ou d’une division politique dudit membre, ou par toute autre d
 Texte authentique reçu par le Secrétaire général le 22 avril 1959.
 RS 0.979.4; Statuts de la Société Financière Internationale, du 25 mai 1955.
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 0.192.110.03
 Annexe XIV
@@ -1240,7 +1233,7 @@ Texte authentique reçu par le Secrétaire général le 19 octobre 1977.
 RS 0.230; Conv. du 14 juil. 1967 instituant l’Organisation Mondiale de la Propriété
 intellectuelle.
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 0.192.110.03
 Annexe XVI
@@ -1326,7 +1319,8 @@ ou par valises scellées;
 b)
 
 En ce qui concerne les dispositions figurant aux points iv) et v) de la let. a)
-du par. 1 ci-dessus, il sera appliqué le principe énoncé dans la dernière phrase de la section 12 des clauses standard;
+du par. 1 ci-dessus, il sera appliqué le principe énoncé dans la dernière
+phrase de la section 12 des clauses standard;
 
 c)
 
@@ -1347,7 +1341,7 @@ Texte authentique reçu par le Secrétaire général le 15 sept. 1987.
 RS 0.974.11; Acte constitutif de l’Organisation des Nations Unies pour le développement
 industriel, du 8 avril 1979.
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 0.192.110.03
 Annexe XVIII
@@ -1432,9 +1426,9 @@ Membres affiliés en mission pour l’Organisation en qualité d’experts.
 
 0.192.110.03
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
-Champ d’application le 25 septembre 2012
+Champ d’application le 22 avril 201538
 Etats parties
 
 Ratification
@@ -1475,13 +1469,11 @@ Côte d’Ivoire*
 Danemark
 Dominique
 Egypte
+El Salvador*
 Emirats arabes unis
 Equateur
 Espagne
 Estonie
-Fidji
-Finlande
-France*
 
 30 août
 15 décembre
@@ -1516,13 +1508,13 @@ France*
 25 janvier
 24 juin
 28 septembre
+24 septembre
 11 décembre
 8 juin
 26 septembre
 8 octobre
-21 juin
-31 juillet
-2 août
+
+38
 
 Entrée en vigueur
 
@@ -1559,13 +1551,11 @@ Entrée en vigueur
 1950 A
 1988 A
 1954 A
+2012 A
 2003 A
 1951 A
 1974 A
 1997 A
-1971 S
-1958 A
-2000 A
 
 30 août
 15 décembre
@@ -1600,13 +1590,11 @@ Entrée en vigueur
 25 janvier
 24 juin
 28 septembre
+24 septembre
 11 décembre
 8 juin
 26 septembre
 8 octobre
-10 octobre
-31 juillet
-2 août
 
 2002
 2003
@@ -1641,13 +1629,15 @@ Entrée en vigueur
 1950
 1988
 1954
+2012
 2003
 1951
 1974
 1997
-1970
-1958
-2000
+
+RO 2012 5695, 2015 1283.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 37
 
@@ -1662,6 +1652,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Fidji
+Finlande
+France*
 Gabon*
 Gambie
 Ghana
@@ -1702,9 +1695,10 @@ Maroc
 Maurice
 Moldova
 Mongolie
-Monténégro
-Mozambique
 
+21 juin
+31 juillet
+2 août
 29 juin
 1er août
 9 septembre
@@ -1745,13 +1739,14 @@ Mozambique
 18 juillet
 2 septembre
 3 mars
-23 octobre
-6 octobre
 
 38
 
 Entrée en vigueur
 
+1971 S
+1958 A
+2000 A
 1961 A
 1966 S
 1958 A
@@ -1792,9 +1787,10 @@ Entrée en vigueur
 1969 S
 2011 A
 1970 A
-2006 S
-2011 A
 
+10 octobre
+31 juillet
+2 août
 29 juin
 18 février
 9 septembre
@@ -1835,9 +1831,10 @@ Entrée en vigueur
 12 mars
 2 septembre
 3 mars
-3 juin
-6 octobre
 
+1970
+1958
+2000
 1961
 1965
 1958
@@ -1878,12 +1875,10 @@ Entrée en vigueur
 1968
 2011
 1970
-2006
-2011
 
 0.192.110.03
 
-Privilèges et immunités des institutions spécialisées
+Privilèges et immunités des institutions spécialisées. Conv.
 
 Etats parties
 
@@ -1892,6 +1887,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Monténégro
+Mozambique
 Nicaragua
 Niger
 Nigéria
@@ -1906,6 +1903,8 @@ Paraguay
 Pays-Bas**
 Philippines
 Pologne
+Portugal
+Qatar*
 Roumanie*
 Royaume-Uni*
 Russie*
@@ -1913,6 +1912,7 @@ Rwanda
 République centrafricaine
 République tchèque
 Sainte-Lucie
+Samoa
 Serbie
 Seychelles
 Sierra Leone
@@ -1930,8 +1930,9 @@ Trinité-et-Tobago
 Tunisie
 Ukraine*
 Uruguay
-Vanuatu
 
+23 octobre
+6 octobre
 6 avril
 15 mai
 26 juin
@@ -1946,6 +1947,8 @@ Vanuatu
 2 décembre
 20 mars
 19 juin
+8 novembre
+10 janvier
 15 septembre
 16 août
 10 janvier
@@ -1953,6 +1956,7 @@ Vanuatu
 15 octobre
 22 février
 2 septembre
+17 décembre
 12 mars
 24 juillet
 13 mars
@@ -1970,10 +1974,11 @@ Vanuatu
 3 décembre
 13 avril
 29 décembre
-2 janvier
 
 Entrée en vigueur
 
+2006 S
+2011 A
 1959 A
 1968 A
 1961 S
@@ -1988,6 +1993,8 @@ Entrée en vigueur
 1948 A
 1950 A
 1969 A
+2012 A
+2014 A
 1970 A
 1949 A
 1966 A
@@ -1995,6 +2002,7 @@ Entrée en vigueur
 1962 A
 1993 S
 1986 A
+2014 A
 2001 S
 1985 A
 1962 S
@@ -2012,8 +2020,9 @@ Entrée en vigueur
 1957 A
 1966 A
 1977 A
-2008 A
 
+3 juin
+6 octobre
 6 avril
 15 mai
 1er octobre
@@ -2028,6 +2037,8 @@ Entrée en vigueur
 2 décembre
 20 mars
 19 juin
+8 novembre
+10 janvier
 15 septembre
 16 août
 10 janvier
@@ -2035,6 +2046,7 @@ Entrée en vigueur
 15 octobre
 1er janvier
 2 septembre
+17 décembre
 27 avril
 24 juillet
 27 avril
@@ -2052,8 +2064,9 @@ Entrée en vigueur
 3 décembre
 13 avril
 29 décembre
-2 janvier
 
+2006
+2011
 1959
 1968
 1960
@@ -2068,6 +2081,8 @@ Entrée en vigueur
 1948
 1950
 1969
+2012
+2014
 1970
 1949
 1966
@@ -2075,6 +2090,7 @@ Entrée en vigueur
 1962
 1993
 1986
+2014
 1992
 1985
 1961
@@ -2092,7 +2108,6 @@ Entrée en vigueur
 1957
 1966
 1977
-2008
 
 39
 
@@ -2107,28 +2122,30 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Vanuatu
 Zambie
 Zimbabwe
 
+2 janvier
 16 juin
 5 mars
 
-*
-**
-
 Entrée en vigueur
 
+2008 A
 1975 S
 1991 A
 
+2 janvier
 24 octobre
 5 mars
 
+2008
 1964
 1991
 
-Réserves et déclarations
-Objections
+* Réserves et déclarations.
+** Objections
 Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception de celles
 de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site
 Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.

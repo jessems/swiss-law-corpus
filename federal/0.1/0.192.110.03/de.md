@@ -4,8 +4,8 @@ sr: "0.192.110.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/664"
 title: "Übereinkommen vom 21. November 1947 über die Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen (mit Anhängen)"
 lang: "de"
-version: "2012-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/664/20120925/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-664-20120925-de-pdf-a.pdf"
+version: "2015-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/664/20150422/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-664-20150422-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in New York am 21. November 1947
 Schweizerische Beitrittsurkunde hinterlegt am 25. September 2012
 In Kraft getreten für die Schweiz am 25. September 2012
 
-(Stand am 25. September 2012)
+(Stand am 22. April 2015)
 
 Da die Generalversammlung der Vereinten Nationen am 13. Februar 1946 eine
 Entschliessung angenommen hat, wonach die Vorrechte und Immunitäten, welche
@@ -28,8 +28,11 @@ die Vereinten Nationen und die verschiedenen Sonderorganisationen geniessen, so
 weit wie möglich vereinheitlicht werden sollen;
 da zwischen den Vereinten Nationen und den Sonderorganisationen Beratungen über
 die Durchführung dieser Entschliessung stattgefunden haben;
-hat demgemäss die Generalversammlung durch die am 21. November 1947 angenommene Entschliessung das folgende Übereinkommen genehmigt, das den Sonderorganisationen zur Annahme und jedem Mitglied der Vereinten Nationen sowie
-jedem anderen Mitglied einer oder mehrerer Sonderorganisation zum Beitritt vorgelegt wird.
+hat demgemäss die Generalversammlung durch die am 21. November 1947
+angenommene Entschliessung das folgende Übereinkommen genehmigt, das den
+Sonderorganisationen zur Annahme und jedem Mitglied der Vereinten Nationen
+sowie jedem anderen Mitglied einer oder mehrerer Sonderorganisation zum Beitritt
+vorgelegt wird.
 Art. I
 
 Begriffsbestimmungen und Geltungsbereich
@@ -67,12 +70,15 @@ Weltpostverein,
 Internationale Fernmeldeunion,
 jede andere Organisation, die den Vereinten Nationen gemäss den Artikeln 57 und 63 der Charta der Vereinten Nationen2 angeschlossen ist;
 
-(iii) Übereinkommen: mit Bezug auf eine bestimmte Sonderorganisation die allgemeinen Bestimmungen, die durch den endgültigen (oder revidierten)
+(iii) Übereinkommen: mit Bezug auf eine bestimmte Sonderorganisation die
+allgemeinen Bestimmungen, die durch den endgültigen (oder revidierten)
 Wortlaut des Anhangs abgeändert wurden, den diese Sonderorganisation
 gemäss den Abschnitten 36 und 38 übermittelt hat;
 (iv) Vermögenswerte und Guthaben: im Sinne von Artikel III auch Vermögenswerte und Mittel, die durch eine Sonderorganisation in Ausübung ihrer satzungsmässigen Befugnisse verwaltet werden;
-(v) Vertreter der Mitglieder: im Sinne der Artikel V und VII alle Vertreter, Ersatzmänner, Berater, technischen Sachverständigen und Delegationssekretäre;
-(vi) durch eine Sonderorganisation einberufene Tagungen: im Sinne der Abschnitte 13, 14, 15 und 25:
+(v) Vertreter der Mitglieder: im Sinne der Artikel V und VII alle Vertreter,
+Ersatzmänner, Berater, technischen Sachverständigen und Delegationssekretäre;
+(vi) durch eine Sonderorganisation einberufene Tagungen: im Sinne der
+Abschnitte 13, 14, 15 und 25:
 1. die Mitgliederversammlung oder die Tagung des Vorstandes der Sonderorganisation (ohne Rücksicht auf die Bezeichnung dieser Organe),
 2. die Zusammenkunft jedes durch die Satzung der Sonderorganisation
 vorgesehenen Ausschusses,
@@ -95,7 +101,8 @@ ordnungsgemäss übermittelt hat.
 
 SR 0.120
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 Art. II
 
@@ -203,7 +210,8 @@ und diplomatisches Kuriergepäck.
 
 4
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 0.192.110.03
 
@@ -313,7 +321,8 @@ d.
 geniessen in Bezug auf Devisenerleichterungen dieselben Vorrechte wie die
 in vergleichbarem Rang stehenden Angehörigen der diplomatischen Missionen;
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 0.192.110.03
 
@@ -359,13 +368,13 @@ Missbrauch der Vorrechte
 
 Abschnitt 24
 Ist ein Staat, der Partei dieses Übereinkommens ist, der Auffassung, dass ein Missbrauch der durch dieses Übereinkommen gewährten Vorrechte oder Immunitäten
-vorgekommen ist, so finden zwischen diesem Staat und der beteiligten Sonderorga7
+7
 
 0.192.110.03
 
 Internationale Organisationen
 
-nisation Beratungen statt, um festzustellen, ob ein solcher Missbrauch stattgefunden
+vorgekommen ist, so finden zwischen diesem Staat und der beteiligten Sonderorganisation Beratungen statt, um festzustellen, ob ein solcher Missbrauch stattgefunden
 hat, und um gegebenenfalls eine Wiederholung zu vermeiden. Führen diese Beratungen nicht zu einem für den Staat und die beteiligte Sonderorganisation befriedigenden Ergebnis, so wird die Frage, ob ein Missbrauch eines Vorrechts oder einer
 Immunität vorgelegen hat, gemäss Abschnitt 32 dem Internationalen Gerichtshof
 vorgelegt. Stellt der Internationale Gerichtshof fest, dass ein Missbrauch vorgelegen
@@ -406,7 +415,8 @@ jedem Staate, der Partei dieses Übereinkommens ist, die getroffenen Verwaltungs
 
 8
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 0.192.110.03
 
@@ -448,10 +458,6 @@ Jede Streitigkeit über die Auslegung oder Anwendung dieses Übereinkommens wird
 dem Internationalen Gerichtshof vorgelegt, sofern nicht die Parteien im Einzelfall
 ein anderes Beilegungsverfahren vereinbaren. Entsteht zwischen einer Sonderorganisation und einem Mitgliedstaat eine Streitigkeit, so wird ein Gutachten über
 jede aufgeworfene Rechtsfrage eingeholt, im Einklang mit Artikel 96 der Charta,
-Artikel 65 des Statuts des Internationalen Gerichtshofs vom 26. Juni 19453 sowie
-3
-
-SR 0.193.501
 
 9
 
@@ -459,13 +465,14 @@ SR 0.193.501
 
 Internationale Organisationen
 
+Artikel 65 des Statuts des Internationalen Gerichtshofs vom 26. Juni 19453 sowie
 den einschlägigen Bestimmungen der zwischen den Vereinten Nationen und der
 beteiligten Sonderorganisation geschlossenen Übereinkommen. Das Gutachten des
 Gerichtshofs wird von den Parteien als bindend anerkannt.
 Art. X
 
-Anhänge und Anwendung des Übereinkommens auf die einzelnen
-Sonderorganisationen
+Anhänge und Anwendung des Übereinkommens
+auf die einzelnen Sonderorganisationen
 
 Abschnitt 33
 Auf jede Sonderorganisation finden die allgemeinen Bestimmungen mit denjenigen
@@ -496,10 +503,14 @@ Der Generalsekretär übersendet allen Mitgliedern der Vereinten Nationen sowie
 allen sonstigen Staaten, die Mitglieder der Sonderorganisationen sind, beglaubigte
 Abschriften aller Anhänge, die ihm gemäss dem vorliegenden Abschnitt, sowie aller
 revidierten Anhänge, die ihm gemäss Abschnitt 38 übermittelt worden sind.
+3
 
 10
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+SR 0.193.501
+
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 0.192.110.03
 
@@ -534,9 +545,7 @@ Beitrittsurkunde beim Generalsekretär der Vereinten Nationen und wird mit dem
 Tage der Hinterlegung der Beitrittsurkunde wirksam.
 Abschnitt 42
 Jede beteiligte Sonderorganisation übermittelt den Wortlaut des vorliegenden Übereinkommens sowie der sie betreffenden Anhänge denjenigen ihrer Mitglieder, die
-nicht Mitglieder der Vereinten Nationen sind; sie fordert sie auf, dem Übereinkommen, soweit es sich auf die betreffende Sonderorganisation bezieht, durch Hinterle-
-
-11
+nicht Mitglieder der Vereinten Nationen sind; sie fordert sie auf, dem Übereinkommen, soweit es sich auf die betreffende Sonderorganisation bezieht, durch Hinterle11
 
 0.192.110.03
 
@@ -570,7 +579,8 @@ angenommen hat. Handelt es sich um einen revidierten Anhang, so erfolgt die Anna
 
 12
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 0.192.110.03
 
@@ -617,7 +627,8 @@ die in Ausschüssen der Organisation tätig sind, oder Aufträge für die Organi
 dies zur wirksamen Wahrnehmung ihrer Aufgaben notwendig ist, und zwar
 auch auf Reisen, die sie anlässlich ihrer Tätigkeit in Verbindung mit diesen
 Ausschüssen oder Aufträgen unternehmen:
-a. Immunität von persönlicher Festnahme und von der Beschlagnahme ihres persönlichen Gepäcks;
+a. Immunität von persönlicher Festnahme und von der Beschlagnahme
+ihres persönlichen Gepäcks;
 b. Immunität von Rechtsverfahren jeder Art in Bezug auf die von ihnen in
 Wahrnehmung ihrer amtlichen Aufgaben vorgenommenen Handlungen
 einschliesslich ihrer mündlichen und schriftlichen Äusserungen, und
@@ -625,12 +636,14 @@ zwar auch dann, wenn sie nicht mehr in Ausschüssen der Organisation
 tätig sind und keine Aufträge mehr für dieselbe erledigen;
 c. in Bezug auf Währungs- und Devisenbestimmungen und auf ihr persönliches Gepäck dieselben Erleichterungen wie Bedienstete ausländischer
 Regierungen in vorübergehendem amtlichem Auftrag;
-d. Unverletzlichkeit ihrer Papiere und Schriftstücke, die sich auf ihre Arbeit im Dienst der Organisation beziehen.
+d. Unverletzlichkeit ihrer Papiere und Schriftstücke, die sich auf ihre
+Arbeit im Dienst der Organisation beziehen.
 
 (ii) Der Grundsatz nach Abschnitt 12 letzter Satz findet auf Ziffer i Buchstabe d
 Anwendung.
 (iii) Die Vorrechte und Immunitäten werden den Sachverständigen der Organisation im Interesse der Organisation und nicht zu ihrem persönlichen Vorteil
-gewährt. Die Organisation ist berechtigt und verpflichtet, die Immunität eines Sachverständigen in allen Fällen aufzuheben, in denen sie nach ihrer
+gewährt. Die Organisation ist berechtigt und verpflichtet, die Immunität
+eines Sachverständigen in allen Fällen aufzuheben, in denen sie nach ihrer
 Auffassung verhindern würde, dass der Gerechtigkeit Genüge geschieht, und
 in denen sie ohne Schädigung der Interessen der Organisation aufgehoben
 werden kann.
@@ -642,9 +655,11 @@ werden kann.
 Text in französischer Originalfassung vom Generalsekretär am 14. Sept. 1948 erhalten.
 SR 0.820.1; Verfassung vom 28. Juni 1919 der Internationalen Arbeitsorganisation
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 0.192.110.03
+
 Anhang II
 
 Ernährungs- und Landwirtschaftsorganisation
@@ -656,24 +671,28 @@ Mitglieder Anwendung; nur der Rat der Organisation kann die Immunität des Vorsi
 2. (i)
 
 Sachverständige (mit Ausnahme von Bediensteten im Sinne von Artikel VI),
-die in Ausschüssen der Organisation tätig sind oder Aufträge für dieselbe erledigen, geniessen folgende Vorrechte und Immunitäten, soweit dies zur
+die in Ausschüssen der Organisation tätig sind oder Aufträge für dieselbe
+erledigen, geniessen folgende Vorrechte und Immunitäten, soweit dies zur
 wirksamen Wahrnehmung ihrer Aufgaben notwendig ist, und zwar auch auf
 Reisen, die sie anlässlich ihrer Tätigkeit in Verbindung mit diesen Ausschüssen oder Aufträgen unternehmen:
-a. Immunität von persönlicher Festnahme und von der Beschlagnahme ihres persönlichen Gepäcks;
+a. Immunität von persönlicher Festnahme und von der Beschlagnahme
+ihres persönlichen Gepäcks;
 b. Immunität von Rechtsverfahren jeder Art in Bezug auf die von ihnen in
 Wahrnehmung ihrer Aufgaben vorgenommenen Handlungen einschliesslich ihrer mündlichen und schriftlichen Äusserungen, und zwar
 auch dann, wenn sie nicht mehr in Ausschüssen der Organisation tätig
 sind und keine Aufträge mehr für dieselbe erledigen;
 c. in Bezug auf Währungs- und Devisenbeschränkungen und auf ihr persönliches Gepäck dieselben Erleichterungen wie Bedienstete ausländischer Regierungen in vorübergehendem amtlichem Auftrag;
-d. Unverletzlichkeit ihrer Papiere und Schriftstücke, die sich auf ihre Arbeit im Dienst der Organisation beziehen, sowie das Recht, bei ihrem
+d. Unverletzlichkeit ihrer Papiere und Schriftstücke, die sich auf ihre
+Arbeit im Dienst der Organisation beziehen, sowie das Recht, bei ihrem
 Verkehr mit der Organisation Verschlüsselungen zu verwenden und
 Schriftstücke durch Kurier oder in versiegelten Behältern zu empfangen.
 
 (ii) Der Grundsatz nach Abschnitt 12 letzter Satz findet auf Ziffer i Buchstabe d
 Anwendung.
 (iii) Die Vorrechte und Immunitäten werden den Sachverständigen im Interesse
-der Organisation und nicht zu ihrem persönlichen Vorteil gewährt. Die Organisation ist berechtigt und verpflichtet, die Immunität eines Sachverständigen in allen Fällen aufzuheben, in denen sie nach ihrer Auffassung verhindern würde, dass der Gerechtigkeit Genüge geschieht, und in denen sie ohne
-Schädigung der Interessen der Organisation aufgehoben werden kann.
+der Organisation und nicht zu ihrem persönlichen Vorteil gewährt. Die
+Organisation ist berechtigt und verpflichtet, die Immunität eines Sachverständigen in allen Fällen aufzuheben, in denen sie nach ihrer Auffassung
+verhindern würde, dass der Gerechtigkeit Genüge geschieht, und in denen
 
 6
 7
@@ -688,15 +707,19 @@ Nationen vom 16. Okt. 1945
 
 Internationale Organisationen
 
+sie ohne Schädigung der Interessen der Organisation aufgehoben werden
+kann.
 3. Die Vorrechte, Immunitäten, Befreiungen und Erleichterungen nach Abschnitt 21
 werden dem Stellvertretenden Generaldirektor und den Unter-Generaldirektoren der
 Organisation gewährt.
 
 16
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 0.192.110.03
+
 Anhang III
 
 Internationale Zivilluftfahrt-Organisation8
@@ -706,10 +729,12 @@ werden auch dem Präsidenten des Rats der Organisation gewährt.
 2. (i)
 
 Sachverständige (mit Ausnahme von Bediensteten im Sinne von Artikel VI),
-die in Ausschüssen der Organisation tätig sind oder Aufträge für dieselbe erledigen, geniessen folgende Vorrechte und Immunitäten, soweit dies zur
+die in Ausschüssen der Organisation tätig sind oder Aufträge für dieselbe
+erledigen, geniessen folgende Vorrechte und Immunitäten, soweit dies zur
 wirksamen Wahrnehmung ihrer Aufgaben notwendig ist, und zwar auch auf
 Reisen, die sie anlässlich ihrer Tätigkeit in Verbindung mit diesen Ausschüssen oder Aufträgen unternehmen:
-a. Immunität von persönlicher Festnahme und von der Beschlagnahme ihres persönlichen Gepäcks;
+a. Immunität von persönlicher Festnahme und von der Beschlagnahme
+ihres persönlichen Gepäcks;
 b. Immunität von Rechtsverfahren jeder Art in Bezug auf die von ihnen in
 Wahrnehmung ihrer amtlichen Aufgaben vorgenommenen Handlungen
 einschliesslich ihrer mündlichen und schriftlichen Äusserungen, und
@@ -717,12 +742,14 @@ zwar auch dann, wenn sie nicht mehr in Ausschüssen der Organisation
 tätig sind und keine Aufträge mehr für dieselbe erledigen;
 c. in Bezug auf Währungs- und Devisenbestimmungen und auf ihr persönliches Gepäck dieselben Erleichterungen wie Bedienstete ausländischer
 Regierungen in vorübergehendem amtlichem Auftrag;
-d. Unverletzlichkeit ihrer Papiere und Schriftstücke, die sich auf ihre Arbeit im Dienst der Organisation beziehen.
+d. Unverletzlichkeit ihrer Papiere und Schriftstücke, die sich auf ihre
+Arbeit im Dienst der Organisation beziehen.
 
 (ii) Der Grundsatz nach Abschnitt 12 letzter Satz findet auf Ziffer i Buchstabe d
 Anwendung.
 (iii) Die Vorrechte und Immunitäten werden den Sachverständigen der Organisation im Interesse der Organisation und nicht zu ihrem persönlichen Vorteil
-gewährt. Die Organisation ist berechtigt und verpflichtet, die Immunität eines Sachverständigen in allen Fällen aufzuheben, in denen sie nach ihrer
+gewährt. Die Organisation ist berechtigt und verpflichtet, die Immunität
+eines Sachverständigen in allen Fällen aufzuheben, in denen sie nach ihrer
 Auffassung verhindern würde, dass der Gerechtigkeit Genüge geschieht, und
 in denen sie ohne Schädigung der Interessen der Organisation aufgehoben
 werden kann.
@@ -757,10 +784,12 @@ werden.
 3. (i)
 
 Sachverständige (mit Ausnahme von Bediensteten im Sinne von Artikel VI),
-die in Ausschüssen der Organisation tätig sind oder Aufträge für dieselbe erledigen, geniessen folgende Vorrechte und Immunitäten, soweit dies zur
+die in Ausschüssen der Organisation tätig sind oder Aufträge für dieselbe
+erledigen, geniessen folgende Vorrechte und Immunitäten, soweit dies zur
 wirksamen Wahrnehmung ihrer Aufgaben notwendig ist, und zwar auch auf
 Reisen, die sie anlässlich ihrer Tätigkeit in Verbindung mit diesen Ausschüssen oder Aufträgen unternehmen:
-a. Immunität von persönlicher Festnahme und von der Beschlagnahme ihres persönlichen Gepäcks;
+a. Immunität von persönlicher Festnahme und von der Beschlagnahme
+ihres persönlichen Gepäcks;
 b. Immunität von Rechtsverfahren jeder Art in Bezug auf die von ihnen in
 Wahrnehmung ihrer amtlichen Aufgaben vorgenommenen Handlungen,
 einschliesslich ihrer mündlichen und schriftlichen Äusserungen, und
@@ -770,7 +799,8 @@ c. in Bezug auf Währungs- und Devisenbestimmungen und auf ihr persönliches Gep
 Regierungen in vorübergehendem amtlichem Auftrag;
 
 (ii) Die Vorrechte und Immunitäten werden den Sachverständigen der Organisation im Interesse der Organisation und nicht zu ihrem persönlichen Vorteil
-gewährt. Die Organisation ist berechtigt und verpflichtet, die Immunität eines Sachverständigen in allen Fällen aufzuheben, in denen sie nach ihrer
+gewährt. Die Organisation ist berechtigt und verpflichtet, die Immunität
+eines Sachverständigen in allen Fällen aufzuheben, in denen sie nach ihrer
 Auffassung verhindern würde, dass der Gerechtigkeit Genüge geschieht, und
 in denen sie ohne Schädigung der Interessen der Organisation aufgehoben
 werden kann.
@@ -783,9 +813,11 @@ werden kann.
 Text in französischer Originalfassung vom Generalsekretär am 7. Febr. 1949 erhalten.
 SR 0.401; Verfassung der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur vom 16. Nov. 1945
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 0.192.110.03
+
 Anhang V
 
 Internationaler Währungsfonds12
@@ -846,9 +878,11 @@ Text in französischer Originalfassung vom Generalsekretär am 29. April 1949 er
 SR 0.979.2; Abk. vom 22. Juli 1944 über die Internationale Bank für Wiederaufbau und
 Entwicklung
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 0.192.110.03
+
 Anhang VII
 
 Weltgesundheitsorganisation16
@@ -877,9 +911,11 @@ zu verwenden und Schriftstücke durch Kurier oder in versiegelten Behältern zu 
 (ii) Die Vorrechte und Immunitäten nach Ziffer i Buchstaben b und e werden
 den Personen, die den beratenden Sachverständigengruppen der Organisation angehören, bei der Wahrnehmung ihrer diesbezüglichen Aufgaben gewährt.
 (iii) Die Vorrechte und Immunitäten werden den Sachverständigen im Interesse
-der Organisation und nicht zu ihrem persönlichen Vorteil gewährt. Die Organisation ist berechtigt und verpflichtet, die Immunität eines Sachverständigen in allen Fällen aufzuheben, in denen sie nach ihrer Auffassung verhindern würde, dass der Gerechtigkeit Genüge geschieht, und in denen sie ohne
-Schädigung der Interessen der Organisation aufgehoben werden kann.
-
+der Organisation und nicht zu ihrem persönlichen Vorteil gewährt. Die
+Organisation ist berechtigt und verpflichtet, die Immunität eines Sachverständigen in allen Fällen aufzuheben, in denen sie nach ihrer Auffassung
+verhindern würde, dass der Gerechtigkeit Genüge geschieht, und in denen
+sie ohne Schädigung der Interessen der Organisation aufgehoben werden
+kann.
 16
 17
 
@@ -901,9 +937,11 @@ und jedem Regionaldirektor der Organisation gewährt.
 
 22
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 0.192.110.03
+
 Anhang VIII
 
 Weltpostverein18
@@ -938,9 +976,11 @@ bevorzugte Behandlung für sich in Anspruch.
 Text in französischer Originalfassung vom Generalsekretär am 6. Jan. 1951 erhalten.
 SR 0.784.01; Konstitution der Internationalen Fernmeldeunion vom 22. Dez. 1992
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 0.192.110.03
+
 Anhang X
 
 Internationale Flüchtlingsorganisation22
@@ -969,9 +1009,11 @@ ohne Änderung Anwendung.
 Text in französischer Originalfassung vom Generalsekretär am 29. Dez. 1951 erhalten.
 SR 0.429.01; Übereink. vom 11. Okt. 1947 über die Weltorganisation für Meteorologie
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 0.192.110.03
+
 Anhang XII
 
 Internationale Seeschifffahrts-Organisation25
@@ -994,7 +1036,8 @@ einschliesslich ihrer mündlichen und schriftlichen Äusserungen, und
 zwar auch dann, wenn sie nicht mehr in Ausschüssen der Organisation
 tätig sind und keine Aufträge mehr für dieselbe erledigen;
 (iii) in Bezug auf Währungs- und Devisenbeschränkungen und auf ihr persönliches Gepäck dieselben Erleichterungen wie Bedienstete ausländischer Regierungen in vorübergehendem amtlichem Auftrag;
-(iv) Unverletzlichkeit aller Papiere und Schriftstücke, die sich auf ihre Arbeit im Dienst der Organisation beziehen;
+(iv) Unverletzlichkeit aller Papiere und Schriftstücke, die sich auf ihre
+Arbeit im Dienst der Organisation beziehen;
 (v) das Recht, für ihren Verkehr mit der Organisation Verschlüsselungen
 zu verwenden und Schriftstücke durch Kurier oder in versiegelten Behältern zu empfangen.
 Der Grundsatz nach Abschnitt 12 letzter Satz findet auf Ziffern iv und v
@@ -1020,9 +1063,11 @@ Die Vorrechte und Immunitäten werden den Sachverständigen im Interesse
 der Organisation und nicht zu ihrem persönlichen Vorteil gewährt. Die Organisation ist berechtigt und verpflichtet, die Immunität eines Sachverständigen in allen Fällen aufzuheben, in denen sie nach ihrer Auffassung verhindern würde, dass der Gerechtigkeit Genüge geschieht, und in denen sie ohne
 Schädigung der Interessen der Organisation aufgehoben werden kann.
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 0.192.110.03
+
 Anhang XIII
 
 Internationale Finanz-Corporation27
@@ -1090,9 +1135,11 @@ gewährt werden.
 Text in französischer Originalfassung vom Generalsekretär am 15. Febr. 1962 erhalten.
 SR 0.979.3; Abk. vom 26. Jan. 1960 über die Internationale Entwicklungsorganisation
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 0.192.110.03
+
 Anhang XV
 
 Weltorganisation für geistiges Eigentum31
@@ -1106,14 +1153,16 @@ die in Ausschüssen der Organisation tätig sind oder Aufträge für dieselbe er
 Wahrnehmung ihrer Aufgaben notwendig sind, und zwar auch auf Reisen,
 die sie anlässlich ihrer Tätigkeit in Verbindung mit diesen Ausschüssen oder
 Aufträgen unternehmen. Insbesondere geniessen sie:
-(i) Immunität von persönlicher Festnahme und von der Beschlagnahme ihres persönlichen Gepäcks;
+(i) Immunität von persönlicher Festnahme und von der Beschlagnahme
+ihres persönlichen Gepäcks;
 (ii) Immunität von Rechtsverfahren jeder Art in Bezug auf die von ihnen in
 Wahrnehmung ihrer amtlichen Aufgaben vorgenommenen Handlungen
 einschliesslich ihrer mündlichen und schriftlichen Äusserungen, und
 zwar auch dann, wenn sie nicht mehr in Ausschüssen der Organisation
 tätig sind und keine Aufträge mehr für dieselbe erledigen;
 (iii) in Bezug auf Währungs- und Devisenbeschränkungen und auf ihr persönliches Gepäck dieselben Erleichterungen wie Bedienstete ausländischer Regierungen in vorübergehendem amtlichem Auftrag;
-(iv) Unverletzlichkeit aller Papiere und Schriftstücke, die sich auf ihre Arbeit im Dienst der Organisation beziehen;
+(iv) Unverletzlichkeit aller Papiere und Schriftstücke, die sich auf ihre
+Arbeit im Dienst der Organisation beziehen;
 (v) das Recht, für ihren Verkehr mit der Organisation Verschlüsselungen
 zu verwenden und Schriftstücke durch Kurier oder in versiegelten Behältern zu empfangen.
 Der Grundsatz nach Abschnitt 12 letzter Satz findet auf die Ziffern iv und v
@@ -1151,7 +1200,8 @@ werden auch jedem stellvertretenden Direktor der Organisation gewährt.
 Sachverständige (mit Ausnahme von Bediensteten im Sinne von Artikel VI),
 die in Ausschüssen des Fonds tätig sind oder Aufträge für denselben erledigen, geniessen folgende Vorrechte und Immunitäten, soweit dies zur wirksamen Wahrnehmung ihrer Aufgaben notwendig ist, und zwar auch auf Reisen, die sie anlässlich ihrer Tätigkeit in Verbindung mit diesen Ausschüssen
 oder Aufträgen unternehmen:
-(i) Immunität von persönlicher Festnahme und von der Beschlagnahme ihres persönlichen Gepäcks;
+(i) Immunität von persönlicher Festnahme und von der Beschlagnahme
+ihres persönlichen Gepäcks;
 (ii) Immunität von Rechtsverfahren jeder Art in Bezug auf die von ihnen in
 Wahrnehmung ihrer amtlichen Aufgaben vorgenommenen Handlungen
 einschliesslich ihrer mündlichen und schriftlichen Äusserungen, und
@@ -1185,9 +1235,11 @@ Text in französischer Originalfassung vom Generalsekretär am 16. Dez. 1977 erh
 SR 0.972.0; Vereinb. vom 13. Juni 1976 über die Errichtung des Internationalen Fonds
 für landwirtschaftliche Entwicklung
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 0.192.110.03
+
 Anlage XVII
 
 Organisation der Vereinten Nationen für industrielle
@@ -1201,7 +1253,8 @@ die in Ausschüssen der Organisation tätig sind oder Aufträge für dieselbe er
 Wahrnehmung ihrer Aufgaben notwendig sind, und zwar auch auf Reisen,
 die sie anlässlich ihrer Tätigkeit in Verbindung mit diesen Ausschüssen oder
 Aufträgen unternehmen. Insbesondere geniessen sie:
-(i) Immunität von persönlicher Festnahme und von der Beschlagnahme ihres persönlichen Gepäcks;
+(i) Immunität von persönlicher Festnahme und von der Beschlagnahme
+ihres persönlichen Gepäcks;
 (ii) Immunität von jeder Gerichtsbarkeit in Bezug auf die von ihnen in
 Wahrnehmung ihrer amtlichen Aufgaben vorgenommenen Handlungen
 einschliesslich ihrer mündlichen und schriftlichen Äusserungen, und
@@ -1289,7 +1342,8 @@ dann, wenn die Betreffenden nicht mehr in Organen oder Stellen der Organisation 
 
 c.
 
-Unverletzlichkeit aller Papiere und Schriftstücke, die sich auf die Arbeit beziehen, mit der sie für die Organisation befasst sind;
+Unverletzlichkeit aller Papiere und Schriftstücke, die sich auf die Arbeit
+beziehen, mit der sie für die Organisation befasst sind;
 
 d.
 
@@ -1299,7 +1353,8 @@ versiegelten Behältern zu empfangen;
 Text in französischer Originalfassung vom Generalsekretär am 30. Juli 2008 erhalten.
 SR 0.935.21; Statuten vom 27. Sept. 1970 der Weltorganisation für Tourismus
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 e.
 
@@ -1323,7 +1378,7 @@ seinem Ehegatten und minderjährigen Kindern gewährt.
 
 Internationale Organisationen
 
-Geltungsbereich am 25. September 201239
+Geltungsbereich am 22. April 201539
 Vertragsstaaten
 
 Ratifikation
@@ -1357,6 +1412,7 @@ Deutschland*
 Dominica
 Dänemark
 Ecuador
+El Salvador*
 Estland
 Fidschi
 Finnland
@@ -1411,6 +1467,7 @@ Guyana
 1950 B
 8. Juni
 1951 B
+24. September 2012 B
 8. Oktober
 1997 B
 21. Juni
@@ -1476,6 +1533,7 @@ Guyana
 1950
 8. Juni
 1951
+24. September 2012
 8. Oktober
 1997
 10. Oktober
@@ -1503,10 +1561,12 @@ Guyana
 
 36
 
+AS 2012 5695 und 2015 1283
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 0.192.110.03
 
@@ -1532,6 +1592,7 @@ Japan
 Jordanien
 Kambodscha
 Kamerun
+Katar*
 Kenia
 Kongo (Kinshasa)
 Korea (Süd-)
@@ -1587,6 +1648,8 @@ Tokelau
 1953 B
 30. April
 1992 B
+10. Januar
+2014 B
 1. Juli
 1965 B
 8. Dezember 1964 B
@@ -1661,6 +1724,8 @@ Tokelau
 1953
 30. April
 1992
+10. Januar
+2014
 1. Juli
 1965
 8. Dezember 1964
@@ -1706,7 +1771,6 @@ Tokelau
 1954
 25. November 1960
 25. November 1960
-
 37
 
 0.192.110.03
@@ -1731,10 +1795,12 @@ Pakistan*
 Paraguay
 Philippinen
 Polen
+Portugal
 Ruanda
 Rumänien*
 Russland*
 Sambia
+Samoa
 Schweden
 Schweiz*
 Senegal
@@ -1762,7 +1828,6 @@ Uruguay
 Usbekistan
 Vanuatu
 Vereinigte Arabische Emirate
-Vereinigtes Königreich*
 
 6. April
 1959 B
@@ -1783,6 +1848,7 @@ Vereinigtes Königreich*
 1950 B
 19. Juni
 1969 B
+8. November 2012 B
 15. April
 1964 B
 15. September 1970 B
@@ -1790,6 +1856,7 @@ Vereinigtes Königreich*
 1966 B
 16. Juni
 1975 N
+17. Dezember 2014 B
 12. September 1951 B
 25. September 2012 B
 2. März
@@ -1837,8 +1904,6 @@ Vereinigtes Königreich*
 2. Januar
 2008 B
 11. Dezember 2003 B
-16. August
-1949 B
 
 6. April
 1959
@@ -1859,6 +1924,7 @@ Vereinigtes Königreich*
 1950
 19. Juni
 1969
+8. November 2012
 15. April
 1964
 15. September 1970
@@ -1866,6 +1932,7 @@ Vereinigtes Königreich*
 1966
 24. Oktober
 1964
+17. Dezember 2014
 12. September 1951
 25. September 2012
 2. März
@@ -1913,12 +1980,13 @@ Vereinigtes Königreich*
 2. Januar
 2008
 11. Dezember 2003
-16. August
-1949
 
 38
 
-Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen
+0.192.110.03
+
+Vorrechte und Immunitäten der Sonderorganisationen
+der Vereinten Nationen. Übereink.
 
 Vertragsstaaten
 
@@ -1926,30 +1994,30 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Vereinigtes Königreich*
 Zentralafrikanische Republik
 Zypern
 
+16. August
 15. Oktober
 6. Mai
 
-*
-**
-
-0.192.110.03
-
 Inkrafttreten
 
+1949 B
 1962 B
 1964 N
 
+16. August
 15. Oktober
 16. August
 
+1949
 1962
 1960
 
-Vorbehalte und Erklärungen
-Einwendungen
+* Vorbehalte und Erklärungen
+** Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
 mit Ausnahme jener der Schweiz. Die Originaltexte können unter: http://treaties.un.org/
 eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
@@ -2003,7 +2071,6 @@ Internationale Fernmeldeunion (ITU)
 15. Internationale Fonds für landwirtschaftliche Entwicklung (IFAD)
 16. Organisation der Vereinten Nationen für industrielle Entwicklung (UNIDO)
 17. Weltorganisation für Tourismus (WTO).
-
 39
 
 0.192.110.03

@@ -4,8 +4,8 @@ sr: "0.192.110.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/664"
 title: "Convenzione del 21 novembre 1947 sui privilegi e le immunità delle istituzioni specializzate (con all.)"
 lang: "it"
-version: "2012-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/664/20120925/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-664-20120925-it-pdf-a.pdf"
+version: "2015-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/664/20150422/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-664-20150422-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclusa a New York il 21 novembre 1947
 Strumento di adesione depositato dalla Svizzera il 25 settembre 2012
 Entrata in vigore per la Svizzera il 25 settembre 2012
 
-(Stato 25 settembre 2012)
+(Stato 22 aprile 2015)
 
 Considerato che il 13 febbraio 1946 l’Assemblea generale dell’Organizzazione delle
 Nazioni Unite ha adottato una risoluzione volta a unificare, nella misura del possibile, i privilegi e le immunità di cui godono l’Organizzazione delle Nazioni Unite e
@@ -53,21 +53,18 @@ f) la Banca internazionale per la ricostruzione e lo sviluppo,
 g) l’Organizzazione mondiale della Sanità,
 h) l’Unione postale universale,
 i) l’Unione internazionale delle telecomunicazioni,
+j) qualsiasi altra istituzione collegata all’Organizzazione delle Nazioni
+Unite ai sensi degli articoli 57 e 63 dello Statuto2;
 
 RU 2012 5695
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 
 1
 
 0.192.110.03
-j)
 
 Organizzazioni internazionali
-
-qualsiasi altra istituzione collegata all’Organizzazione delle Nazioni
-Unite ai sensi degli articoli 57 e 63 dello Statuto2;
 
 iii) «Convenzione»: applicandosi ad una determinata istituzione specializzata, le
 clausole standard modificate dal testo finale (o riveduto) dell’allegato trasmesso da detta istituzione ai sensi delle sezioni 36 e 38;
@@ -98,11 +95,6 @@ Personalità giuridica
 
 Sezione 3
 Le istituzioni specializzate hanno personalità giuridica. Esse hanno la facoltà di:
-
-2
-
-2
-
 a)
 
 contrattare;
@@ -115,19 +107,23 @@ c)
 
 stare in giudizio.
 
-RS 0.120
-
-Privilegi e immunità delle istituzioni specializzate
-
 Art. III
-
-0.192.110.03
 
 Beni, fondi e averi
 
 Sezione 4
 Le istituzioni specializzate con i loro beni e averi, indipendentemente dal luogo in
 cui si trovano e dal loro detentore, godono dell’immunità di giurisdizione, salvo
+2
+
+2
+
+RS 0.120
+
+Privilegi e immunità delle istituzioni specializzate. Conv.
+
+0.192.110.03
+
 esplicita rinuncia da parte delle stesse a tale immunità in un caso particolare. Resta
 tuttavia inteso che tale rinuncia non può estendersi alle misure esecutive.
 Sezione 5
@@ -169,12 +165,7 @@ il proprio uso ufficiale. Rimane tuttavia inteso che gli articoli così importat
 in franchigia non sono venduti sul territorio del Paese di importazione, salvo
 che ciò avvenga alle condizioni stabilite dal Governo di detto Paese;
 
-3
-
-0.192.110.03
 c)
-
-Organizzazioni internazionali
 
 da qualsiasi dazio, divieto e limitazione di importazione o di esportazione
 delle loro pubblicazioni.
@@ -184,6 +175,12 @@ Sebbene le istituzioni specializzate non rivendichino in linea di principio l’
 dalle accise e dalle tasse sulle vendite comprese nei prezzi di beni mobili e immobili,
 gli Stati Parte della presente Convenzione provvedono a stabilire, ove possibile,
 adeguati accordi amministrativi volti a garantire loro l’esenzione o il rimborso di
+3
+
+0.192.110.03
+
+Organizzazioni internazionali
+
 dette accise e tasse, qualora incluse nel prezzo di acquisti importanti cui esse procedano per i propri impieghi ufficiali.
 Art. IV
 
@@ -228,10 +225,6 @@ c)
 
 diritto di fare uso di codici e di ricevere documenti o corrispondenza per corrieri o valigie sigillate;
 
-Privilegi e immunità delle istituzioni specializzate
-
-0.192.110.03
-
 d)
 
 esenzione, per sé e per i congiunti, da qualsiasi misura restrittiva in materia
@@ -246,6 +239,10 @@ f)
 
 stesse immunità e agevolazioni concesse agli agenti diplomatici di rango
 analogo, quanto ai loro bagagli personali.
+
+Privilegi e immunità delle istituzioni specializzate. Conv.
+
+0.192.110.03
 
 Sezione 14
 Al fine di garantire ai rappresentanti dei Membri delle istituzioni specializzate,
@@ -277,13 +274,6 @@ Ogni istituzione specializzata determina le categorie di funzionari a cui sono a
 detta istituzione, e al Segretario generale delle Nazioni Unite. I nomi dei funzionari
 corrispondenti a tali categorie sono comunicati periodicamente ai Governi di cui
 sopra.
-
-5
-
-0.192.110.03
-
-Organizzazioni internazionali
-
 Sezione 19
 I funzionari delle istituzioni specializzate:
 a)
@@ -299,6 +289,11 @@ stipendi e le gratificazioni versate dalle istituzioni specializzate;
 c)
 
 unitamente ai loro congiunti e familiari a carico, non sono soggetti alle misure restrittive per l’immigrazione né alle formalità di registrazione degli stranieri;
+5
+
+0.192.110.03
+
+Organizzazioni internazionali
 
 d)
 
@@ -334,13 +329,6 @@ delle istituzioni specializzate e non già a loro vantaggio personale. Ogni isti
 specializzata può e deve revocare l’immunità concessa a un funzionario in tutti i casi
 in cui ritenga che questa ostacoli l’azione della giustizia e qualora possa essere
 revocata senza pregiudicare gli interessi dell’istituzione specializzata.
-
-6
-
-Privilegi e immunità delle istituzioni specializzate
-
-0.192.110.03
-
 Sezione 23
 L’istituzione specializzata collabora in qualsiasi momento con le competenti autorità
 degli Stati Parti onde facilitare la buona amministrazione della giustizia, garantire
@@ -357,6 +345,12 @@ avviate consultazioni tra tale Stato e l’istituzione specializzata interessata
 accertare se sia stato effettivamente commesso l’abuso e, nel caso affermativo, di
 prevenirne la reiterazione. Se tali consultazioni non dovessero produrre un risultato
 soddisfacente per lo Stato o l’istituzione specializzata interessata, la questione
+6
+
+Privilegi e immunità delle istituzioni specializzate. Conv.
+
+0.192.110.03
+
 dell’accertamento dell’abuso è portata dinanzi alla Corte internazionale di Giustizia
 conformemente ai disposti della sezione 32. Qualora la Corte internazionale di
 Giustizia constati che si è verificato un simile abuso, lo Stato Parte della presente
@@ -384,12 +378,7 @@ degli affari esteri di quel Paese, concessa previa consultazione con il direttor
 avviata una procedura d’espulsione contro un funzionario, il direttore generale dell’istituzione specializzata ha il diritto di intervenire a favore della
 persona contro cui è diretta tale procedura.
 
-7
-
-0.192.110.03
 Art. VIII
-
-Organizzazioni internazionali
 
 Lasciapassare
 
@@ -406,7 +395,13 @@ presente Convenzione.
 Sezione 28
 Le domande di visto (qualora sia necessario un visto) presentate dai funzionari delle
 istituzioni specializzate titolari di lasciapassare delle Nazioni Unite e munite di un
-certificato attestante che i funzionari viaggiano per conto di un’istituzione specializzata, devono essere esaminate entro il più breve tempo possibile. Ai titolari dei
+certificato attestante che i funzionari viaggiano per conto di un’istituzione specializ7
+
+0.192.110.03
+
+Organizzazioni internazionali
+
+zata, devono essere esaminate entro il più breve tempo possibile. Ai titolari dei
 lasciapassare sono inoltre concesse agevolazioni di viaggio rapido.
 Sezione 29
 Agli esperti e alle altre persone che, senza essere in possesso di un lasciapassare
@@ -424,9 +419,6 @@ Composizione delle controversie
 
 Sezione 31
 Ogni istituzione specializzata prevede procedure adeguate per comporre:
-
-8
-
 a)
 
 le controversie in materia di contratti o altre controversie di diritto privato in
@@ -435,10 +427,6 @@ cui l’istituzione specializzata sia parte in causa;
 b)
 
 le controversie in cui sia coinvolto un funzionario di un’istituzione specializzata che, in virtù della sua situazione ufficiale, gode dell’immunità, qualora questa non sia stata revocata in conformità con le disposizioni della sezione 22.
-
-Privilegi e immunità delle istituzioni specializzate
-
-0.192.110.03
 
 Sezione 32
 Ogni divergenza sull’interpretazione o l’applicazione della presente Convenzione è
@@ -457,6 +445,16 @@ Sezione 33
 Le clausole standard sono applicate a ogni istituzione specializzata, fatte salve
 eventuali modifiche incluse nel testo finale (o riveduto) dell’allegato relativo
 all’istituzione in questione, come previsto alle sezioni 36 e 38.
+3
+
+8
+
+RS 0.193.501
+
+Privilegi e immunità delle istituzioni specializzate. Conv.
+
+0.192.110.03
+
 Sezione 34
 Le disposizioni della Convenzione sono interpretate per ciascuna istituzione specializzata alla luce delle finalità assegnatele dal proprio atto costitutivo.
 Sezione 35
@@ -476,16 +474,6 @@ modificate dall’allegato e il proprio impegno ad applicare le sezioni 8, 18, 2
 24, 31, 32, 42 e 45 (fatti salvi gli emendamenti che potrebbe essere necessario
 apportare alla sezione 32 nel testo finale dell’allegato affinché questo sia conforme
 all’atto costitutivo dell’istituzione) e tutte le disposizioni dell’allegato che impongono obblighi all’istituzione. Il Segretario generale invia a tutti i Membri
-3
-
-RS 0.193.501
-
-9
-
-0.192.110.03
-
-Organizzazioni internazionali
-
 dell’Organizzazione delle Nazioni Unite e a tutti gli altri Stati Parte delle istituzioni
 specializzate le copie conformi certificate di tutti gli allegati trasmessigli in virtù
 della presente sezione, e degli allegati riveduti trasmessi in virtù della sezione 38.
@@ -504,6 +492,12 @@ e un’istituzione specializzata allo scopo di emendare disposizioni della prese
 Convenzione e di estendere o limitare i privilegi o le immunità da essa concessi.
 Sezione 40
 Resta inteso che le clausole standard modificate dal testo finale di un allegato trasmesso da un’istituzione specializzata al Segretario generale dell’Organizzazione
+9
+
+0.192.110.03
+
+Organizzazioni internazionali
+
 delle Nazioni Unite in virtù della sezione 36 (o di un allegato riveduto trasmesso in
 virtù della sezione 38) devono essere in armonia con le disposizioni previste
 dall’atto costitutivo dell’istituzione allora in vigore e che se a tal fine dovesse essere
@@ -527,12 +521,6 @@ Sezione 42
 Ogni istituzione specializzata interessata comunica il testo della presente Convenzione e degli allegati che la concernono ai suoi Membri che non fanno parte
 dell’Organizzazione delle Nazioni Unite, e li invita ad aderire alla Convenzione, per
 quanto la concerne, mediante deposito dello strumento di adesione richiesto presso il
-10
-
-Privilegi e immunità delle istituzioni specializzate
-
-0.192.110.03
-
 Segretario generale dell’Organizzazione delle Nazioni Unite o del direttore generale
 di detta istituzione.
 Sezione 43
@@ -549,7 +537,13 @@ impegnato ad applicare le disposizioni della presente Convenzione a tale istituz
 ai sensi della sezione 43.
 Sezione 45
 Il Segretario generale dell’Organizzazione delle Nazioni Unite informa tutti gli Stati
-Membri dell’Organizzazione delle Nazioni Unite, tutti gli Stati Membri delle istituzioni specializzate e i loro direttori generali del deposito di ogni strumento di adesione ricevuto in virtù della sezione 41, e di tutte le ulteriori notifiche ricevute in
+Membri dell’Organizzazione delle Nazioni Unite, tutti gli Stati Membri delle istituzioni specializzate e i loro direttori generali del deposito di ogni strumento di ade10
+
+Privilegi e immunità delle istituzioni specializzate. Conv.
+
+0.192.110.03
+
+sione ricevuto in virtù della sezione 41, e di tutte le ulteriori notifiche ricevute in
 virtù della sezione 43. Il direttore generale di ciascuna istituzione specializzata
 informa il Segretario generale dell’Organizzazione delle Nazioni Unite e i Membri
 dell’istituzione specializzata del deposito di ogni strumento di adesione depositato
@@ -569,12 +563,6 @@ indirizzata al Segretario generale delle Nazioni Unite, che acquista validità i
 della sua ricezione da parte del Segretario generale.
 2. Ogni Stato Parte alla presente Convenzione che non è o non è più Membro di
 un’istituzione specializzata può tuttavia indirizzare una notifica scritta al Segretario
-11
-
-0.192.110.03
-
-Organizzazioni internazionali
-
 generale delle Nazioni Unite e al direttore generale dell’istituzione interessata per
 informarli dell’intenzione di cessare di concederle il beneficio della presente Convenzione a partire da una determinata data che non può precedere di meno di tre
 mesi la ricezione della notifica.
@@ -592,11 +580,12 @@ Il Segretario generale trasmette copia della presente Convenzione a ogni istituz
 specializzata e ai Governi di ciascun Membro delle Nazioni Unite.
 (Seguono le firme)
 
-12
-
-Privilegi e immunità delle istituzioni specializzate
+11
 
 0.192.110.03
+
+Organizzazioni internazionali
+
 Allegato I
 
 Organizzazione internazionale del Lavoro4
@@ -635,8 +624,18 @@ Il principio enunciato nell’ultima frase della sezione 12 delle clausole stand
 4
 5
 
+12
+
 Traduzione dal testo originale francese ricevuto dal Segretario generale il 14 set. 1948.
-RS 0.820.1; Cost. dell’Organizzazione internazionale del Lavoro, del 28 giu. 1919
+RS 0.820.1; Cost. dell’Organizzazione internazionale del Lavoro, del 28 giu. 1919.
+
+Privilegi e immunità delle istituzioni specializzate. Conv.
+
+0.192.110.03
+
+iii) I privilegi e le immunità sono concessi ai periti nell’interesse dell’Organizzazione e non già a loro vantaggio personale. L’Organizzazione può e deve
+revocare l’immunità concessa a un perito in tutti i casi in cui ritenga che
+ostacoli l’azione della giustizia e che possa essere revocata senza pregiudicare gli interessi dell’Organizzazione.
 
 13
 
@@ -644,15 +643,6 @@ RS 0.820.1; Cost. dell’Organizzazione internazionale del Lavoro, del 28 giu. 1
 
 Organizzazioni internazionali
 
-iii) I privilegi e le immunità sono concessi ai periti nell’interesse dell’Organizzazione e non già a loro vantaggio personale. L’Organizzazione può e deve
-revocare l’immunità concessa a un perito in tutti i casi in cui ritenga che ostacoli l’azione della giustizia e che possa essere revocata senza pregiudicare
-gli interessi dell’Organizzazione.
-
-14
-
-Privilegi e immunità delle istituzioni specializzate
-
-0.192.110.03
 Allegato II
 
 Organizzazione delle Nazioni Unite per l’Alimentazione
@@ -674,7 +664,8 @@ oralmente, gli scritti o gli atti compiuti nell’esercizio delle loro funzioni
 ufficiali; detta immunità deve continuare a essere applicata anche quando l’interessato non siede più nei comitati dell’Organizzazione o non è
 più incaricato delle missioni per conto di quest’ultima;
 c) sono concessi gli stessi esoneri in materia di restrizioni sul cambio e
-bagagli personali di cui godono i rappresentanti ufficiali dei Governi esteri in missione temporanea di carattere ufficiale;
+bagagli personali di cui godono i rappresentanti ufficiali dei Governi
+esteri in missione temporanea di carattere ufficiale;
 d) inviolabilità di tutte le pratiche e i documenti relativi ai lavori da loro
 svolti per conto dell’Organizzazione e a fini di comunicazione con
 l’Organizzazione, diritto di utilizzare codici e ricevere documenti o corrispondenza per corrieri o valigie diplomatici.
@@ -693,16 +684,15 @@ clausole standard sono inoltre concessi al direttore generale aggiunto e ai vice
 6
 7
 
+14
+
 Traduzione dal testo originale francese ricevuto dal Segretario generale il 28 dic. 1965.
 RS 0.910.5; Statuto dell’Organizzazione delle Nazioni Unite per l’Alimentazione e
-l’Agricoltura (FAO), del 16 ott. 1945
+l’Agricoltura (FAO), del 16 ott. 1945.
 
-15
+Privilegi e immunità delle istituzioni specializzate. Conv.
 
 0.192.110.03
-
-Organizzazioni internazionali
-
 Allegato III
 
 Organizzazione dell’aviazione civile internazionale8
@@ -741,14 +731,15 @@ pregiudicare gli interessi dell’Organizzazione.
 8
 9
 
-16
-
 Traduzione dal testo originale inglese ricevuto dal Segretario generale l’11 ago. 1948.
-RS 0.748.0; Conv. relativa all’aviazione civile internazionale, del 7 dic. 1944
+RS 0.748.0; Conv. relativa all’aviazione civile internazionale, del 7 dic. 1944.
 
-Privilegi e immunità delle istituzioni specializzate
+15
 
 0.192.110.03
+
+Organizzazioni internazionali
+
 Allegato IV
 
 Organizzazione delle Nazioni Unite per l’educazione,
@@ -790,16 +781,15 @@ ostacoli l’azione della giustizia e qualora possa essere revocata senza pregiu
 10
 11
 
+16
+
 Traduzione dal testo originale francese ricevuto dal Segretario generale il 7 feb. 1949.
 RS 0.401; Cost. dell’Organizzazione delle Nazioni Unite per l’educazione, le scienze e la
-cultura, del 16 nov. 1945
+cultura, del 16 nov. 1945.
 
-17
+Privilegi e immunità delle istituzioni specializzate. Conv.
 
 0.192.110.03
-
-Organizzazioni internazionali
-
 Allegato V
 
 Fondo monetario internazionale12
@@ -818,14 +808,15 @@ statuto, legge o regolamento di un qualsiasi membro del Fondo o di uno schierame
 12
 13
 
-18
-
 Traduzione dal testo originale francese ricevuto dal Segretario generale il 9 mag. 1949.
-RS 0.979.1; Statuto del Fondo monetario internazionale, del 22 lug. 1944
+RS 0.979.1; Statuto del Fondo monetario internazionale, del 22 lug. 1944.
 
-Privilegi e immunità delle istituzioni specializzate
+17
 
 0.192.110.03
+
+Organizzazioni internazionali
+
 Allegato VI
 
 Banca Internazionale per la Ricostruzione e lo Sviluppo14
@@ -855,16 +846,15 @@ politico di detto membro, o da qualsiasi altra disposizione.
 14
 15
 
+18
+
 Traduzione dal testo originale francese ricevuto dal Segretario generale il 29 apr. 1949.
 RS 0.979.2; Statuto della Banca Internazionale per la Ricostruzione e lo Sviluppo, del
-22 lug. 1944
+22 lug. 1944.
 
-19
+Privilegi e immunità delle istituzioni specializzate. Conv.
 
 0.192.110.03
-
-Organizzazioni internazionali
-
 Allegato VII
 
 Organizzazione mondiale della Sanità16
@@ -905,14 +895,14 @@ pregiudicare gli interessi dell’Organizzazione.
 16
 17
 
-20
-
 Traduzione dal testo originale francese ricevuto dal Segretario generale il 25 lug. 1958.
-RS 0.810.1; Cost. dell’Organizzazione mondiale della Sanità, del 22 lug. 1946
+RS 0.810.1; Cost. dell’Organizzazione mondiale della Sanità, del 22 lug. 1946 .
 
-Privilegi e immunità delle istituzioni specializzate
+19
 
 0.192.110.03
+
+Organizzazioni internazionali
 
 3. Le disposizioni dell’articolo V e della sezione 25 paragrafi 1 e 2. i) dell’articolo VII sono estese ai rappresentanti dei membri associati che partecipano ai lavori
 dell’Organizzazione, ai sensi degli articoli 8 e 47 della Costituzione.
@@ -920,12 +910,11 @@ dell’Organizzazione, ai sensi degli articoli 8 e 47 della Costituzione.
 citati alla sezione 21 delle clausole standard è inoltre concesso a tutti i direttori
 generali aggiunti, vicedirettori generali e direttori regionali dell’Organizzazione.
 
-21
+20
+
+Privilegi e immunità delle istituzioni specializzate. Conv.
 
 0.192.110.03
-
-Organizzazioni internazionali
-
 Allegato VIII
 
 Unione postale universale18
@@ -934,14 +923,15 @@ Le clausole standard si applicano senza alcuna modifica19.
 18
 19
 
-22
-
 Traduzione dal testo originale francese ricevuto dal Segretario generale l’11 lug. 1949.
-RS 0.783.51; Cost. dell’Unione postale universale, del 10 lug. 1964
+RS 0.783.51; Cost. dell’Unione postale universale, del 10 lug. 1964.
 
-Privilegi e immunità delle istituzioni specializzate
+21
 
 0.192.110.03
+
+Organizzazioni internazionali
+
 Allegato IX
 
 Unione internazionale delle telecomunicazioni20
@@ -952,8 +942,21 @@ privilegiato previsto nella sezione 11 dell’articolo IV per le «Agevolazioni 
 20
 21
 
+22
+
 Traduzione dal testo originale francese ricevuto dal Segretario generale il 16 gen. 1951.
-RS 0.784.01; Cost. dell’Unione internazionale delle telecomunicazioni, del 22 dic. 1992
+RS 0.784.01; Cost. dell’Unione internazionale delle telecomunicazioni, del 22 dic. 1992.
+
+Privilegi e immunità delle istituzioni specializzate. Conv.
+
+0.192.110.03
+Allegato X
+
+Organizzazione internazionale per i rifugiati22
+
+22
+
+L’Organizzazione internazionale per i rifugiati è stata sciolta il 15 feb. 1952.
 
 23
 
@@ -961,19 +964,6 @@ RS 0.784.01; Cost. dell’Unione internazionale delle telecomunicazioni, del 22 
 
 Organizzazioni internazionali
 
-Allegato X
-
-Organizzazione internazionale per i rifugiati22
-
-22
-
-24
-
-L’Organizzazione internazionale per i rifugiati è stata sciolta il 15 feb. 1952.
-
-Privilegi e immunità delle istituzioni specializzate
-
-0.192.110.03
 Allegato XI
 
 Organizzazione meteorologica mondiale23
@@ -982,15 +972,14 @@ Le clausole standard si applicano senza alcuna modifica24.
 23
 24
 
-Traduzione dal testo originale francese ricevuto dal Segretario generale il 29 dic. 1951.
-RS 0.429.01; Conv. per l’Organizzazione meteorologica mondiale, dell’11 ott. 1947
+24
 
-25
+Traduzione dal testo originale francese ricevuto dal Segretario generale il 29 dic. 1951.
+RS 0.429.01; Conv. per l’Organizzazione meteorologica mondiale, dell’11 ott. 1947.
+
+Privilegi e immunità delle istituzioni specializzate. Conv.
 
 0.192.110.03
-
-Organizzazioni internazionali
-
 Allegato XII
 
 Organizzazione marittima internazionale25
@@ -1028,29 +1017,27 @@ Il principio enunciato nell’ultima frase della sezione 12 delle clausole stand
 25
 26
 
-26
-
 Traduzione dal testo originale francese ricevuto dal Segretario generale l’8 apr. 2002.
 RS 0.747.305.91; Conv. istitutiva dell’Organizzazione marittima internazionale, del
-6 mar. 1948
+6 mar. 1948.
 
-Privilegi e immunità delle istituzioni specializzate
-
-b)
+25
 
 0.192.110.03
+b)
+
+26
+
+Organizzazioni internazionali
 
 I privilegi e le immunità sono concessi agli esperti nell’interesse dell’Organizzazione e non a loro vantaggio personale. L’Organizzazione può e deve
 revocare l’immunità concessa a un esperto in tutti i casi in cui ritenga che
 essa ostacoli l’azione della giustizia e qualora possa essere revocata senza
 pregiudicare gli interessi dell’Organizzazione.
 
-27
+Privilegi e immunità delle istituzioni specializzate. Conv.
 
 0.192.110.03
-
-Organizzazioni internazionali
-
 Allegato XIII
 
 Società finanziaria internazionale27
@@ -1081,14 +1068,15 @@ membro, o da qualsiasi altra disposizione.
 27
 28
 
-28
-
 Traduzione dal testo originale francese ricevuto dal Segretario generale il 22 apr. 1959.
-RS 0.979.4; Statuto della Società finanziaria internazionale, del 25 mag. 1955
+RS 0.979.4; Statuto della Società finanziaria internazionale, del 25 mag. 1955.
 
-Privilegi e immunità delle istituzioni specializzate
+27
 
 0.192.110.03
+
+Organizzazioni internazionali
+
 Allegato XIV
 
 Associazione Internazionale di sviluppo29
@@ -1114,15 +1102,14 @@ disposizione.
 29
 30
 
-Traduzione dal testo originale francese ricevuto dal Segretario generale il 15 feb. 1962.
-RS 0.979.3; Statuto dell’Associazione Internazionale di Sviluppo, del 26 gen. 1960
+28
 
-29
+Traduzione dal testo originale francese ricevuto dal Segretario generale il 15 feb. 1962.
+RS 0.979.3; Statuto dell’Associazione Internazionale di Sviluppo, del 26 gen. 1960.
+
+Privilegi e immunità delle istituzioni specializzate. Conv.
 
 0.192.110.03
-
-Organizzazioni internazionali
-
 Allegato XV
 
 Organizzazione Mondiale della Proprietà Intellettuale31
@@ -1157,8 +1144,6 @@ b)
 31
 32
 
-30
-
 I privilegi e le immunità sono concessi agli esperti di cui alla lettera a)
 nell’interesse dell’Organizzazione e non a loro vantaggio personale. L’Organizzazione può e deve revocare l’immunità concessa a un esperto in tutti i
 casi in cui ritenga che essa ostacoli l’azione della giustizia e qualora possa
@@ -1166,11 +1151,14 @@ essere revocata senza pregiudicare gli interessi dell’Organizzazione.
 
 Traduzione dal testo originale francese ricevuto dal Segretario generale il 19 ott. 1977.
 RS 0.230; Conv. istitutiva dell’Organizzazione Mondiale della Proprietà Intellettuale, del
-14 lug. 1967
+14 lug. 1967.
 
-Privilegi e immunità delle istituzioni specializzate
+29
 
 0.192.110.03
+
+Organizzazioni internazionali
+
 Allegato XVI
 
 Fondo internazionale di sviluppo agricolo33
@@ -1212,16 +1200,15 @@ l’immunità concessa a un esperto in tutti i casi in cui ritenga che essa osta
 33
 34
 
+30
+
 Traduzione dal testo originale francese ricevuto dal Segretario generale il 16 dic. 1977.
 RS 0.972.0; Acc. per l’istituzione di un Fondo internazionale di sviluppo agricolo,
-del 13 giu. 1976
+del 13 giu. 1976.
 
-31
+Privilegi e immunità delle istituzioni specializzate. Conv.
 
 0.192.110.03
-
-Organizzazioni internazionali
-
 Allegato XVII
 
 Organizzazione delle Nazioni Unite per lo sviluppo industriale35
@@ -1265,15 +1252,16 @@ clausole standard sono inoltre concessi a tutti i direttori generali aggiunti de
 35
 36
 
-32
-
 Traduzione dal testo originale francese ricevuto dal Segretario generale il 15 set. 1987.
 RS 0.974.11; Atto costitutivo dell’Organizzazione delle Nazioni Unite per lo sviluppo
-industriale, dell’8 apr. 1979
+industriale, dell’8 apr. 1979.
 
-Privilegi e immunità delle istituzioni specializzate
+31
 
 0.192.110.03
+
+Organizzazioni internazionali
+
 Allegato XVIII
 
 Organizzazione mondiale del turismo37
@@ -1303,6 +1291,8 @@ durante i viaggi intrapresi in relazione alla loro appartenenza a tali organi e 
 37
 38
 
+32
+
 a)
 
 immunità da arresto o da sequestro dei bagagli personali;
@@ -1325,12 +1315,11 @@ diritto di trasmettere messaggi cifrati e di ricevere documenti o corrispondenza
 Traduzione dal testo originale francese ricevuto dal Segretario generale il 30 lug. 2008.
 RS 0.935.21; Statuti dell’Organizzazione mondiale del turismo (OMT), del 27 set. 1970
 
-33
+Privilegi e immunità delle istituzioni specializzate. Conv.
 
-0.192.110.03
 e)
 
-Organizzazioni internazionali
+0.192.110.03
 
 le stesse agevolazioni concesse ai rappresentanti dei Governi stranieri in
 missione ufficiale temporanea in materia di disciplinamenti valutari e cambiari e di bagagli personali.
@@ -1344,13 +1333,13 @@ senza pregiudicare gli interessi dell’Organizzazione.
 figli minorenni sono concessi i privilegi, le immunità, le esenzioni e le agevolazioni
 di cui alla sezione 21 delle clausole standard.
 
-34
+33
 
 0.192.110.03
 
-Privilegi e immunità delle istituzioni specializzate
+Organizzazioni internazionali
 
-Campo d’applicazione il 25 settembre 2012
+Campo d’applicazione il 22 aprile 201539
 Stati partecipanti
 
 Ratifica
@@ -1385,21 +1374,17 @@ Hong Kong
 Cipro
 Congo (Kinshasa)
 Corea del Sud
+Costa d’Avorio*
 Croazia
 Cuba*
-Costa d’Avorio*
 Danimarca
 Dominica
 Ecuador
 Egitto
+El Salvador*
 Emirati Arabi Uniti
 Estonia
 Figi
-Filippine
-Finlandia
-Francia*
-Gabon*
-Gambia
 
 15 dicembre
 25 marzo
@@ -1428,21 +1413,21 @@ Gambia
 6 maggio
 8 dicembre
 13 maggio
+8 settembre
 12 ottobre
 13 settembre
-8 settembre
 25 gennaio
 24 giugno
 8 giugno
 28 settembre
+24 settembre
 11 dicembre
 8 ottobre
 21 giugno
-20 marzo
-31 luglio
-2 agosto
-29 giugno
-1° agosto
+
+39
+
+34
 
 Entrata in vigore
 
@@ -1473,21 +1458,17 @@ Entrata in vigore
 1964 S
 1964 A
 1977 A
+1961 A
 1992 A
 1972 A
-1961 A
 1950 A
 1988 A
 1951 A
 1954 A
+2012 A
 2003 A
 1997 A
 1971 S
-1950 A
-1958 A
-2000 A
-1961 A
-1966 S
 
 15 dicembre 2003
 25 marzo
@@ -1535,10 +1516,10 @@ Entrata in vigore
 8 dicembre 1964
 13 maggio
 1977
+8 settembre 1961
 8 ottobre
 1991
 13 settembre 1972
-8 settembre 1961
 25 gennaio
 1950
 24 giugno
@@ -1546,26 +1527,20 @@ Entrata in vigore
 8 giugno
 1951
 28 settembre 1954
+24 settembre 2012
 11 dicembre 2003
 8 ottobre
 1997
 10 ottobre
 1970
-20 marzo
-1950
-31 luglio
-1958
-2 agosto
-2000
-29 giugno
-1961
-18 febbraio
-1965
-35
+
+RU 2012 5695 e 2015 1283.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.192.110.03
 
-Organizzazioni internazionali
+Privilegi e immunità delle istituzioni specializzate. Conv.
 
 Stati partecipanti
 
@@ -1574,6 +1549,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Filippine
+Finlandia
+Francia*
+Gabon*
+Gambia
 Georgia
 Germania*
 Ghana
@@ -1612,12 +1592,12 @@ Marocco
 Maurizio
 Moldova
 Mongolia
-Montenegro
-Mozambico
-Nepal
-Nicaragua
-Niger
 
+20 marzo
+31 luglio
+2 agosto
+29 giugno
+1° agosto
 18 luglio
 10 ottobre
 9 settembre
@@ -1656,16 +1636,14 @@ Niger
 18 luglio
 2 settembre
 3 marzo
-23 ottobre
-6 ottobre
-23 febbraio
-6 aprile
-15 maggio
-
-36
 
 Entrata in vigore
 
+1950 A
+1958 A
+2000 A
+1961 A
+1966 S
 2007 A
 1957 A
 1958 A
@@ -1704,12 +1682,12 @@ Entrata in vigore
 1969 S
 2011 A
 1970 A
-2006 S
-2011 A
-1954 A
-1959 A
-1968 A
 
+20 marzo
+31 luglio
+2 agosto
+29 giugno
+18 febbraio
 18 luglio
 10 ottobre
 9 settembre
@@ -1748,12 +1726,12 @@ Entrata in vigore
 12 marzo
 2 settembre
 3 marzo
-3 giugno
-6 ottobre
-23 febbraio
-6 aprile
-15 maggio
 
+1950
+1958
+2000
+1961
+1965
 2007
 1957
 1958
@@ -1792,15 +1770,12 @@ Entrata in vigore
 1968
 2011
 1970
-2006
-2011
-1954
-1959
-1968
+
+35
 
 0.192.110.03
 
-Privilegi e immunità delle istituzioni specializzate
+Organizzazioni internazionali
 
 Stati partecipanti
 
@@ -1809,6 +1784,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Montenegro
+Mozambico
+Nepal
+Nicaragua
+Niger
 Nigeria
 Norvegia*
 Nuova Zelanda*
@@ -1817,10 +1797,13 @@ Paesi Bassi**
 Pakistan*
 Paraguay
 Polonia
+Portogallo
+Qatar*
 Regno Unito*
 Romania*
 Ruanda
 Russia*
+Samoa
 Santa Lucia
 Seicelle
 Senegal
@@ -1844,10 +1827,12 @@ Uganda
 Ungheria
 Uruguay
 Uzbekistan
-Vanuatu
-Zambia
-Zimbabwe
 
+23 ottobre
+6 ottobre
+23 febbraio
+6 aprile
+15 maggio
 26 giugno
 25 gennaio
 25 novembre
@@ -1856,10 +1841,13 @@ Zimbabwe
 23 luglio
 13 gennaio
 19 giugno
+8 novembre
+10 gennaio
 16 agosto
 15 settembre
 15 aprile
 10 gennaio
+17 dicembre
 2 settembre
 24 luglio
 2 marzo
@@ -1883,15 +1871,16 @@ Zimbabwe
 2 agosto
 29 dicembre
 18 febbraio
-2 gennaio
-16 giugno
-5 marzo
 
-*
-**
+36
 
 Entrata in vigore
 
+2006 S
+2011 A
+1954 A
+1959 A
+1968 A
 1961 S
 1950 A
 1960 A
@@ -1900,10 +1889,13 @@ Entrata in vigore
 1951 A
 2006 A
 1969 A
+2012 A
+2014 A
 1949 A
 1970 A
 1964 A
 1966 A
+2014 A
 1986 A
 1985 A
 1966 A
@@ -1927,10 +1919,12 @@ Entrata in vigore
 1967 A
 1977 A
 1997 A
-2008 A
-1975 S
-1991 A
 
+3 giugno
+6 ottobre
+23 febbraio
+6 aprile
+15 maggio
 1° ottobre
 25 gennaio
 25 novembre
@@ -1939,10 +1933,13 @@ Entrata in vigore
 23 luglio
 13 gennaio
 19 giugno
+8 novembre
+10 gennaio
 16 agosto
 15 settembre
 15 aprile
 10 gennaio
+17 dicembre
 2 settembre
 24 luglio
 2 marzo
@@ -1966,10 +1963,12 @@ Entrata in vigore
 2 agosto
 29 dicembre
 18 febbraio
-2 gennaio
-24 ottobre
-5 marzo
 
+2006
+2011
+1954
+1959
+1968
 1960
 1950
 1960
@@ -1978,10 +1977,13 @@ Entrata in vigore
 1951
 2006
 1969
+2012
+2014
 1949
 1970
 1964
 1966
+2014
 1986
 1985
 1966
@@ -2005,21 +2007,46 @@ Entrata in vigore
 1967
 1977
 1997
+
+0.192.110.03
+
+Privilegi e immunità delle istituzioni specializzate. Conv.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Vanuatu
+Zambia
+Zimbabwe
+
+2 gennaio
+16 giugno
+5 marzo
+
+Entrata in vigore
+
+2008 A
+1975 S
+1991 A
+
+2 gennaio
+24 ottobre
+5 marzo
+
 2008
 1964
 1991
 
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto quelle
-della Svizzera. I testi originali possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuti presso il DDIP/DFAE,
-Sezione Trattati internazionali, 3003 Berna.
-
-37
-
-0.192.110.03
-
-Organizzazioni internazionali
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto la
+dichiarazione della Svizzera. I testi originali possono essere consultati sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuti presso il
+DDIP/DFAE, Sezione Trattati internazionali, 3003 Berna.
 
 Dichiarazione
 Svizzera
@@ -2072,4 +2099,10 @@ Unione internazionale delle telecomunicazioni (UIT)
 16. Organizzazione delle Nazioni Unite per lo sviluppo industriale (ONUSI)
 17. Organizzazione mondiale del turismo (OMT).
 
+37
+
+0.192.110.03
+
 38
+
+Organizzazioni internazionali
