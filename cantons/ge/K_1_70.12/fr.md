@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.12"
 title: "Règlement d'application de l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques"
 lang: "fr"
-version: "2014-11-05"
-source: "https://www.lexfind.ch/tolv/171639/fr"
+version: "2015-04-22"
+source: "https://www.lexfind.ch/tolv/171640/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31054"
 format: "pdf"
 ---
@@ -35,11 +35,7 @@ fédérale.(1)
 Art. 2 Autorisations
 1 Le pharmacien cantonal délivre les autorisations citées à l'article 4 de l'ordonnance fédérale, une fois qu'il a obtenu le préavis favorable de la direction générale de l’agriculture (2) ou
 de la direction générale de la nature et du paysage (2) selon le domaine d'application.
-2 Le pharmacien cantonal délivre les autorisations relatives à l'utilisation de fluides frigorigènes dans les installations stationnaires, ainsi que prévu au chapitre 3.3 de l'annexe 2.10 de
-l'ordonnance fédérale. Cette délivrance se déroule selon une procédure fixée avec les autres autorités concernées, soit :
-a) l’office des autorisations de construire, pour les installations ayant un impact constructif; (7)
-b) l’office cantonal de l’énergie (5), pour les installations de climatisation.
-3 La direction générale de la nature et du paysage (2) délivre les autorisations exceptionnelles mentionnées au chapitre 1.2, alinéa 3, de l'annexe 2.5 de l'ordonnance fédérale.
+2 La direction générale de la nature et du paysage (2) délivre les autorisations exceptionnelles mentionnées au chapitre 1.2, alinéa 3, de l'annexe 2.5 de l'ordonnance fédérale. (8)
 Art. 3 Prélèvements d'échantillons
 1 A titre d'expertise, les autorités visées à l'article 1 peuvent prélever des échantillons.
 2 Les analyses requises sont confiées au service de toxicologie de l’environnement bâti (2), qui est consulté au préalable sur le choix des campagnes d'analyses.
@@ -90,6 +86,7 @@ Entrée en vigueur
 04.03.2013
 17.04.2013
 29.10.2014
+15.04.2015
 
 01.01.2008
 11.11.2008
@@ -98,6 +95,7 @@ Entrée en vigueur
 04.03.2013
 24.04.2013
 05.11.2014
+22.04.2015
 
 Modifications :
 1. n.t. : 1/3
@@ -107,3 +105,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (2/2b)
 6. n.t. : 7/3
 7. n.t. : 2/2a
+8. a. : 2/2 (d. : 2/3 >> 2/2)
