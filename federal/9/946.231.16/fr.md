@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre du Libéria"
 lang: "fr"
-version: "2014-04-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20140411/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20140411-fr-pdf-a.pdf"
+version: "2015-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20150422/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20150422-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Libéria
 
 946.231.16
 
-du 19 janvier 2005 (Etat le 11 avril 2014)
+du 19 janvier 2005 (Etat le 22 avril 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -60,7 +60,8 @@ usage humanitaire ou de protection, ni à l’assistance technique ou à la form
 d.
 
 à l’exportation temporaire de vêtements de protection, y compris les gilets et
-casques pare-balles, par le personnel des Nations Unies ou de la Confé-
+casques pare-balles, par le personnel des Nations Unies ou de la Confédération, les représentants des médias et les agents humanitaires, pour leur
+usage personnel.
 
 RO 2005 313
 1
@@ -82,8 +83,6 @@ Nouvelle teneur selon le ch. I de l’O du 17 fév. 2010, en vigueur depuis le 1
 
 Commerce extérieur
 
-dération, les représentants des médias et les agents humanitaires, pour leur
-usage personnel.
 4 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens5 et de la
 
 loi fédérale du 13 décembre 1996 sur le matériel de guerre6 sont réservées.
@@ -119,11 +118,14 @@ a.
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
-paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les
-options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
-ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution
-de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
-fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
+paiement, les dépôts, les créances et reconnaissances de dette, les titres et
+titres de dette, les certificats de titres, les obligations, les titres de créances,
+les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
+les crédits, les droits à des compensations, les cautions, les garanties
+d’exécution de contrats ou autres engagements financiers; les accréditifs, les
+connaissements, les contrats d’assurance, les documents de titrisation de
+parts à des fonds ou à d’autres ressources financières et tout autre instrument
+de financement des exportations;
 
 b.
 
@@ -156,10 +158,10 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées à l’annexe 2.
-2 L’Office fédéral des migrations peut accorder des dérogations en conformité avec
+2 Le Secrétariat d’Etat aux migrations9 peut accorder des dérogations en conformité
 
-les décisions du Comité compétent du Conseil de sécurité des Nations Unies ou si la
-protection d’intérêts suisses l’exige.
+avec les décisions du Comité compétent du Conseil de sécurité des Nations Unies ou
+si la protection d’intérêts suisses l’exige.
 
 Section 2
 
@@ -173,14 +175,15 @@ Contrôle et exécution
 
 Conformément à la résolution 1903 (2009), il notifie préalablement au Comité
 compétent du Conseil de sécurité de l’ONU la fourniture de biens et services prévue
-à l’art. 1, al. 3, let. b et c.9
-2 L’Office fédéral des migrations surveille l’exécution de l’interdiction d’entrée et
+à l’art. 1, al. 3, let. b et c.10
+2 Le Secrétariat d’Etat aux migrations surveille l’exécution de l’interdiction d’entrée
 
-de transit selon l’art. 6.
+et de transit selon l’art. 6.
 3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
-4 Sur instruction du SECO, les autorités compétentes prennent les mesures nécessai-
+4 Sur instruction du SECO, les autorités compétentes prennent les mesures néces-
 
-res pour le gel des ressources économiques, p.ex. la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé des biens de luxe.
+saires pour le gel des ressources économiques, p.ex. la mention d’un blocage du
+registre foncier ou la saisie ou la mise sous scellé des biens de luxe.
 Art. 8
 
 Déclaration obligatoire
@@ -194,15 +197,19 @@ coup du gel selon l’art. 2, al. 1, doivent le déclarer sans délai au SECO.
 avoirs et des ressources économiques gelés.
 3 La fourniture de biens et services prévue à l’art. 1, al. 3, let. b et c, doit être notifiée
 
-au SECO au moins 30 jours à l’avance.10
-
+au SECO au moins 30 jours à l’avance.11
 7
 8
 9
+
 10
+11
 
 Abrogé par le ch. I de l’O du 30 mai 2007, avec effet au 5 juin 2007 (RO 2007 2425).
 Abrogé par le ch. I de l’O du 15 nov. 2006, avec effet au 1er déc. 2006 (RO 2006 4687).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 17 fév. 2010, en vigueur depuis le 1er mars 2010
 (RO 2010 683).
 Introduit par le ch. I de l’O du 17 fév. 2010, en vigueur depuis le 1er mars 2010
@@ -219,7 +226,7 @@ Dispositions pénales
 
 1 Quiconque viole les dispositions des art. 1, 2 ou 6 est puni conformément à l’art. 9
 
-LEmb.11
+LEmb.12
 2 Quiconque viole les dispositions de l’art. 8 est puni conformément à l’art. 10
 LEmb.
 3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
@@ -228,9 +235,9 @@ ordonner des saisies ou des confiscations.
 
 Section 3
 
-Publication et dispositions finales12
+Publication et dispositions finales13
 
-Art. 9a13
+Art. 9a14
 
 Publication
 
@@ -240,7 +247,7 @@ Art. 10
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 27 juin 2001 instituant des mesures à l’encontre du Libéria14 est
+L’ordonnance du 27 juin 2001 instituant des mesures à l’encontre du Libéria15 est
 abrogée.
 Art. 11
 
@@ -248,10 +255,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 20 janvier 2005.
 
-11
 12
 13
 14
+15
 
 4
 
@@ -266,17 +273,17 @@ relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 Mesures à l’encontre du Libéria. O
 
 946.231.16
-Annexe 115
+Annexe 116
 (art. 2, al. 1)
 
 Personnes physiques, entreprises et entités visées
 par les sanctions financières
 
-15
+16
 
-Non publiée au RO (voir RO 2013 255 1223, 2014 395). Le texte de l’annexe peut être
-commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Non publiée au RO (RO 2013 255 1223, 2014 395, 2015 1145). Le texte de l’annexe peut
+être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
+sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
 5
 
@@ -284,17 +291,17 @@ www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Emba
 
 Commerce extérieur
 
-Annexe 216
+Annexe 217
 (art. 6, al. 1)
 
 Personnes physiques visées par l’interdiction d’entrée et
 de transit
 
-16
+17
 
 6
 
-Non publiée au RO (voir RO 2013 255 1223 2709 3287 4099 5501, 2014 395 935). Le
-texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36,
-3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique
-extérieure > Sanctions/Embargos.
+Non publiée au RO (voir RO 2013 255 1223 2709 3287 4099 5501, 2014 395 935,
+2015 1145). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions,
+Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique
+économique extérieure > Sanctions/Embargos.
