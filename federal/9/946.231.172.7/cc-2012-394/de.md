@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2015-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20150318/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20150318-de-pdf-a.pdf"
+version: "2015-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20150422/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20150422-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 8. Juni 2012 (Stand am 18. März 2015)
+vom 8. Juni 2012 (Stand am 22. April 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -387,21 +387,21 @@ besteht insbesondere, wenn die Güter in den Bestandesverzeichnissen von öffent
 religiösen Einrichtungen aufgeführt sind.
 3 Das Verbot nach Absatz 1 gilt nicht, wenn nachgewiesen werden kann, dass:
 
+a.12 die Kulturgüter vor dem 15. März 2011 aus Syrien ausgeführt wurden;
+b.
+
 11
+12
 
 6
-
-a.
-
-die Kulturgüter vor dem 19. Mai 2011 aus Syrien ausgeführt wurden;
-
-b.
 
 die Kulturgüter der rechtmässigen Eigentümerin oder dem rechtmässigen
 Eigentümer in Syrien auf sichere Weise zurückgegeben werden.
 
 Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
 (AS 2015 45).
+Fassung gemäss Ziff. I der V vom 22. April 2015, in Kraft seit 22. April 2015
+(AS 2015 1219).
 
 Massnahmen gegenüber Syrien. V
 
@@ -441,16 +441,16 @@ d.
 
 Wahrung schweizerischer Interessen;
 
-e.12
+e.13
 
 finanziellen Unterstützung syrischer Staatsbürger, die nicht in Anhang 7
 aufgeführt sind und die in der Schweiz:
 1. eine allgemeine oder berufliche Ausbildung durchlaufen, oder
 2. in der akademischen Forschung tätig sind;
 
-f.13 Verwendung für humanitäre Zwecke;
-g.14 Vernichtung chemischer Waffen oder Zerstörung von Anlagen zur Herstellung chemischer Waffen;
-h.15 Erfüllung der amtlichen Tätigkeit syrischer diplomatischer oder konsularischer Vertretungen.
+f.14 Verwendung für humanitäre Zwecke;
+g.15 Vernichtung chemischer Waffen oder Zerstörung von Anlagen zur Herstellung chemischer Waffen;
+h.16 Erfüllung der amtlichen Tätigkeit syrischer diplomatischer oder konsularischer Vertretungen.
 4 Das SECO kann die Freigabe von gesperrten Geldern und wirtschaftlichen Res-
 
 sourcen der syrischen Zentralbank oder von gesperrten Geldern und wirtschaftlichen
@@ -458,10 +458,10 @@ Ressourcen, die von der syrischen Zentralbank gehalten werden, oder die Bereitst
 ausnahmsweise bewilligen für:
 a.
 
-12
 13
 14
 15
+16
 
 die Versorgung von Kredit- und Finanzinstituten mit Liquidität für die Finanzierung von Handelsgeschäften;
 Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
@@ -534,7 +534,7 @@ lungsdienste im Zusammenhang mit staatlich garantierten Anleihen, die nach Inkra
 gabe von staatlichen oder staatlich garantierten Anleihen durch Vermittlungsdienste,
 Werbung oder sonstige Dienstleistungen im Zusammenhang mit diesen Anleihen zu
 unterstützen.
-Art. 12a16
+Art. 12a17
 
 Beschränkung der finanziellen Unterstützung des Handels
 
@@ -544,7 +544,7 @@ Verpflichtungen zur Deckung von Geschäften mit Syrien ein.
 2 Sie übt Zurückhaltung, wenn sie kurzfristige Verpflichtungen zur Deckung von
 
 Geschäften mit Syrien eingeht.
-16
+17
 
 8
 
@@ -588,7 +588,7 @@ b.
 
 eine Beteiligung oder ein sonstiges Eigentumsrecht an einer Bank zu erwerben.
 
-Art. 13a17
+Art. 13a18
 
 Ausnahmen zu humanitären Zwecken
 
@@ -624,7 +624,7 @@ entsprechenden Rückversicherungen.
 Eigentümer von Schiffen, Luft- oder Kraftfahrzeugen, die von einer in Absatz 1
 Buchstabe a genannten Person oder Organisation gechartert oder angemietet wurden.
 
-17
+18
 
 Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
 (AS 2015 45).
@@ -641,7 +641,7 @@ oder Rückversicherungsvereinbarungen, die vor Inkrafttreten
 dieser Verordnung geschlossen wurden, dürfen erfüllt werden.
 
 4. Abschnitt: Weitere Beschränkungen
-Art. 1518
+Art. 1519
 
 Verbote betreffend den Luftverkehr
 
@@ -653,7 +653,7 @@ Flüge gesperrt.
 Frachtflüge gesperrt, ausgenommen sind gemischte Passagier- und Frachtflüge.
 3 Flüge zu humanitären Zwecken sind gestattet.
 
-Art. 1619
+Art. 1620
 
 Verbot der Erfüllung bestimmter Forderungen
 
@@ -685,11 +685,11 @@ Ein- und Durchreiseverbot
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in
 
 Anhang 7 aufgeführten natürlichen Personen verboten.
-2 Das Staatssekretariat für Migration (SEM)20 kann Ausnahmen gewähren:
+2 Das Staatssekretariat für Migration (SEM)21 kann Ausnahmen gewähren:
 
-18
 19
 20
+21
 
 10
 
@@ -717,7 +717,7 @@ Massnahmen gegenüber Syrien. V
 946.231.172.7
 
 5. Abschnitt: Vollzug und Strafbestimmungen
-Art. 1821
+Art. 1822
 
 Kontrolle und Vollzug
 
@@ -757,7 +757,7 @@ Strafbestimmungen
 
 dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-21
+22
 
 Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
 (AS 2015 45).
@@ -768,8 +768,8 @@ Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
 
 Aussenhandel
 
-6. Abschnitt: Veröffentlichung und Schlussbestimmungen22
-Art. 20a23
+6. Abschnitt: Veröffentlichung und Schlussbestimmungen23
+Art. 20a24
 
 Veröffentlichung
 
@@ -779,7 +779,7 @@ Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Mai 201124 über Massnahmen gegenüber Syrien wird
+Die Verordnung vom 18. Mai 201125 über Massnahmen gegenüber Syrien wird
 aufgehoben.
 Art. 22
 
@@ -787,9 +787,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 9. Juni 2012 in Kraft.
 
-22
 23
 24
+25
 
 12
 
@@ -809,7 +809,7 @@ Güter, die zur internen Repression verwendet werden können
 1
 
 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung
-vom 25. Februar 199825 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199726 (GKV) erfasst werden.
+vom 25. Februar 199826 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199727 (GKV) erfasst werden.
 
 2
 
@@ -848,8 +848,8 @@ Pikrylchlorid;
 f.
 2,4,6-Trinitrotoluol (TNT).
 
-25
 26
+27
 
 SR 514.511
 SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse:
@@ -1378,11 +1378,11 @@ Sprechererkennungs- und Sprecherverarbeitungsausrüstung
 
 Aussenhandel
 
-IMSI27, MSISDN28, IMEI29 und TMSI30 Abhör- und Überwachungsausrüstung
+IMSI28, MSISDN29, IMEI30 und TMSI31 Abhör- und Überwachungsausrüstung
 Taktische Ausrüstung zum Abhören und zur Überwachung von
-SMS31/GSM32/GPS33/GPRS34/UMTS35/ CDMA36/PSTN37
-Ausrüstung zum Abhören und zur Überwachung von DHCP38/SMTP39 und
-GTP40-Informationen
+SMS32/GSM33/GPS34/GPRS35/UMTS36/ CDMA37/PSTN38
+Ausrüstung zum Abhören und zur Überwachung von DHCP39/SMTP40 und
+GTP41-Informationen
 Ausrüstung für die Mustererkennung und die Erstellung von Musterprofilen
 Ferngesteuerte Forensikausrüstung
 Ausrüstung für die semantische Verarbeitung
@@ -1398,13 +1398,12 @@ Ausrüstung, Technologie und Software, die unter diese Kategorien fällt, ist nu
 insoweit Gegenstand des vorliegenden Anhangs, als sie von der allgemeinen Beschreibung für «Systeme für das Abhören und die Überwachung des Internets, des
 Telefonverkehrs und der Satellitenkommunikation» erfasst wird.
 
-27
-
 28
 
 29
 
 30
+
 31
 32
 33
@@ -1415,6 +1414,7 @@ Telefonverkehrs und der Satellitenkommunikation» erfasst wird.
 38
 39
 40
+41
 
 26
 
@@ -1503,7 +1503,7 @@ zur Wiedergewinnung von Edelmetallen verwendet werden.
 Massnahmen gegenüber Syrien. V
 
 946.231.172.7
-Anhang 741
+Anhang 742
 (Art. 10 Abs. 1 und 17 Abs. 1)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
@@ -1511,7 +1511,7 @@ das Ein- und Durchreiseverbot richten, sowie
 Unternehmen und Organisationen, gegen die sich die
 Finanzsanktionen richten
 
-41
+42
 
 Der Anhang und seine Änd. werden in der AS nicht veröffentlicht (AS 2013 255 583
 1369 3675, 2014 1891 2477 2941 4699, 2015 807 987). Der Text kann beim SECO,
@@ -1525,7 +1525,7 @@ werden.
 
 Aussenhandel
 
-Anhang 842
+Anhang 843
 (Art. 9)
 
 Luxusgüter
@@ -1579,7 +1579,7 @@ ex 7118 90
 ex 8214, ex 8215,
 ex 9370
 
-42
+43
 
 30
 
@@ -1733,7 +1733,7 @@ betriebene Spiele mit einem Verkaufspreis von mehr als Fr. 600.–/Stück
 Massnahmen gegenüber Syrien. V
 
 946.231.172.7
-Anhang 943
+Anhang 944
 (Art. 9a Abs. 1)
 
 Kulturgüter
@@ -1803,7 +1803,7 @@ gedruckte Landkarten, die älter als 200 Jahre sind;
 Archive aller Art, mit Archivalien, die älter als 50 Jahre sind, auf allen
 Trägern;
 
-43
+44
 
 Eingefügt durch Ziff. II der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
 (AS 2015 45).
@@ -1851,7 +1851,7 @@ b. mehr als 100 Jahre alte Antiquitäten.
 Massnahmen gegenüber Syrien. V
 
 946.231.172.7
-Anhang 1044
+Anhang 1045
 (Art. 4a)
 
 Flugturbinenkraftstoffe und Kraftstoffzusätze
@@ -1897,7 +1897,7 @@ Mineralien von mindestens 70 GHT).
 3811 29 00
 3811 90 90
 
-44
+45
 
 Antioxidationsmittel
 Antioxidationsmittel, die in Kraftstoffzusätzen für Schmieröle
