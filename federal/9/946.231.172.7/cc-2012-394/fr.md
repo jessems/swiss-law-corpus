@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2015-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20150318/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20150318-fr-pdf-a.pdf"
+version: "2015-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20150422/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20150422-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 18 mars 2015)
+du 8 juin 2012 (Etat le 22 avril 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -405,21 +405,21 @@ notamment lorsqu’ils figurent sur les inventaires de collections publiques, mu
 archives, bibliothèques ou institutions religieuses syriens.
 3 L’interdiction prévue à l’al. 1 ne s’applique pas s’il est établi:
 
+a.12 que les biens culturels ont été exportés de Syrie avant le 15 mars 2011;
+b.
+
 11
+12
 
 6
-
-a.
-
-que les biens culturels ont été exportés de Syrie avant le 19 mai 2011,
-
-b.
 
 que ces biens seront restitués en toute sécurité à leur propriétaire légitime en
 Syrie.
 
 Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
 (RO 2015 45).
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2015, en vigueur depuis le 22 avril 2015
+(RO 2015 1219).
 
 Mesures à l’encontre de la Syrie. O
 
@@ -456,13 +456,13 @@ d.
 
 de sauvegarder des intérêts suisses; ou
 
-e.12 de fournir un appui financier à des ressortissants syriens non inscrits sur la
+e.13 de fournir un appui financier à des ressortissants syriens non inscrits sur la
 liste figurant à l’annexe 7 qui:
 1. suivent un enseignement ou une formation professionnelle en Suisse, ou
 2. y sont engagés dans la recherche universitaire;
-f.13 de les utiliser à des fins humanitaires;
-g.14 de détruire des armes chimiques ou des installations destinées à la fabrication d’armes chimiques;
-h.15 de permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires syriennes.
+f.14 de les utiliser à des fins humanitaires;
+g.15 de détruire des armes chimiques ou des installations destinées à la fabrication d’armes chimiques;
+h.16 de permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires syriennes.
 4 Le SECO peut, exceptionnellement, autoriser la libération d’avoirs et de ressources
 
 économiques gelés de la Banque centrale de Syrie ou d’avoirs et de ressources
@@ -471,14 +471,13 @@ disposition d’avoirs et de ressources économiques destinées à la Banque cen
 Syrie pour permettre:
 a.
 
-12
 13
 14
 15
+16
 
 d’approvisionner en liquidités des établissements financiers ou de crédit
 pour le financement de transactions commerciales;
-
 Introduite par le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
 (RO 2013 55).
 Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
@@ -546,7 +545,7 @@ ou à une entité visée à l’al. 1.
 
 d’obligations de l’Etat ou garanties par l’Etat, en fournissant des services de courtage, en faisant de la publicité pour ces obligations ou en fournissant tout autre
 service relatif à celles-ci.
-Art. 12a16
+Art. 12a17
 
 Restrictions au soutien financier des échanges commerciaux
 
@@ -557,7 +556,7 @@ engagements à moyen ou long terme pour couvrir des opérations avec la Syrie.
 
 terme pour couvrir des opérations avec la Syrie.
 
-16
+17
 
 8
 
@@ -600,7 +599,7 @@ b.
 
 d’acquérir une participation ou toute autre part de capital dans une banque.
 
-Art. 13a17
+Art. 13a18
 
 Dérogations à des fins humanitaires
 
@@ -639,7 +638,7 @@ une personne ou une entité visée à l’al. 1, let. a.
 
 présente ordonnance peuvent être honorés.
 
-17
+18
 
 Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
 (RO 2015 45).
@@ -654,7 +653,7 @@ Section 4
 
 Autres restrictions
 
-Art. 1518
+Art. 1519
 
 Interdictions concernant le trafic aérien
 
@@ -666,7 +665,7 @@ Arab Airlines.
 à l’exception des vols mixtes pour les passagers et le fret.
 3 Les vols à but humanitaire sont autorisés.
 
-Art. 1619
+Art. 1620
 
 Interdiction d’honorer certaines créances
 
@@ -699,11 +698,11 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées à l’annexe 7.
-2 Le Secrétariat d’Etat aux migrations (SEM)20 peut accorder des dérogations:
+2 Le Secrétariat d’Etat aux migrations (SEM)21 peut accorder des dérogations:
 
-18
 19
 20
+21
 
 10
 
@@ -733,7 +732,7 @@ Section 5
 
 Exécution et dispositions pénales
 
-Art. 1821
+Art. 1822
 
 Contrôle et exécution
 
@@ -787,7 +786,7 @@ l’art. 10 LEmb.
 3 Le SECO poursuit et juge les infractions au sens des al. 1 et 2; il peut ordonner des
 saisies ou des confiscations.
 
-21
+22
 
 Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
 (RO 2015 45).
@@ -800,9 +799,9 @@ Commerce extérieur
 
 Section 6
 
-Publication et dispositions finales22
+Publication et dispositions finales23
 
-Art. 20a23
+Art. 20a24
 
 Publication
 
@@ -812,7 +811,7 @@ Art. 21
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 18 mai 2011 instituant des mesures à l’encontre de la Syrie24 est
+L’ordonnance du 18 mai 2011 instituant des mesures à l’encontre de la Syrie25 est
 abrogée.
 Art. 22
 
@@ -820,9 +819,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 9 juin 2012.
 
-22
 23
 24
+25
 
 12
 
@@ -842,8 +841,8 @@ Biens susceptibles d’être utilisés à des fins de répression interne
 1
 
 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance
-du 25 février 1998 sur le matériel de guerre (OMG)25 et dans l’annexe 3 de
-l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)26.
+du 25 février 1998 sur le matériel de guerre (OMG)26 et dans l’annexe 3 de
+l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)27.
 
 2
 
@@ -884,8 +883,8 @@ d. pentaérythritol tétranitrate (PETN),
 e. chlorure de picryle,
 f. 2,4,6-trinitrotoluène (TNT).
 
-25
 26
+27
 
 RS 514.511
 RS 946.202.1. L’annexe 3 peut être consultée sur le site Internet suivant:
@@ -1440,8 +1439,6 @@ Equipements de reconnaissance et de traitement de la voix.
 
 946.231.172.7
 
-27
-
 28
 
 29
@@ -1449,6 +1446,7 @@ Equipements de reconnaissance et de traitement de la voix.
 30
 
 31
+
 32
 33
 34
@@ -1458,6 +1456,7 @@ Equipements de reconnaissance et de traitement de la voix.
 38
 39
 40
+41
 
 26
 
@@ -1465,18 +1464,18 @@ Commerce extérieur
 
 –
 
-Equipements d’interception et de surveillance IMSI27, MSISDN28, IMEI29 et
-TMSI30.
+Equipements d’interception et de surveillance IMSI28, MSISDN29, IMEI30 et
+TMSI31.
 
 –
 
 Equipements tactiques d’interception et de surveillance
-SMS31/GSM32/GPS33/GPRS34/UMTS35/CDMA36/PSTN37.
+SMS32/GSM33/GPS34/GPRS35/UMTS36/CDMA37/PSTN38.
 
 –
 
-Equipements d’interception et de surveillance de données DHCP38/SMTP39
-et GTP40.
+Equipements d’interception et de surveillance de données DHCP39/SMTP40
+et GTP41.
 
 –
 
@@ -1599,14 +1598,14 @@ ou des composés de métaux précieux du type de ceux utilisés principalement p
 Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
-Annexe 741
+Annexe 742
 (art. 10, al. 1 et 17, al. 1)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
 
-41
+42
 
 Cette annexe et ses mod. ne sont pas publiées au RO (RO 2013 255 583 1369 3675,
 2014 1891 2477 2941 4699, 2015 807 987).
@@ -1620,7 +1619,7 @@ extérieure > Sanctions / Embargos.
 
 Commerce extérieur
 
-Annexe 842
+Annexe 843
 (art. 9)
 
 Articles de luxe
@@ -1677,7 +1676,7 @@ ex 9370
 6911 10 00,
 ex 6912 00 30,
 ex 6912 00 50
-42
+43
 
 30
 
@@ -1827,7 +1826,7 @@ prix de vente unitaire est supérieur à 600 CHF
 Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
-Annexe 943
+Annexe 944
 (art. 9a, al. 1)
 
 Biens culturels
@@ -1902,7 +1901,7 @@ tout support;
 
 a.
 
-43
+44
 
 collections et spécimens provenant de collections de zoologie, de botanique, de minéralogie ou d’anatomie;
 
@@ -1946,7 +1945,7 @@ b. ayant plus de 100 ans.
 Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
-Annexe 1044
+Annexe 1045
 (art. 4a)
 
 Carburéacteurs et additifs pour carburants
@@ -1992,7 +1991,7 @@ d’huiles de pétrole ou de minéraux bitumineux).
 3811 29 00
 3811 90 90
 
-44
+45
 
 Inhibiteurs d’oxydation
 Inhibiteurs d’oxydation utilisés dans les additifs pour huiles
