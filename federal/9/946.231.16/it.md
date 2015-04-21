@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Liberia"
 lang: "it"
-version: "2014-04-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20140411/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20140411-it-pdf-a.pdf"
+version: "2015-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20150422/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20150422-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ che istituisce provvedimenti nei confronti della Liberia
 
 946.231.16
 
-del 19 gennaio 2005 (Stato 11 aprile 2014)
+del 19 gennaio 2005 (Stato 22 aprile 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -59,8 +59,8 @@ caschi, per l’uso individuale del personale delle Nazioni Unite e della Confed
 dei rappresentanti dei mass media e del personale umanitario.
 
 4 Sono fatte salve le disposizioni della legge del 13 dicembre 19965 sul controllo dei beni a
-
 duplice impiego e della legge del 13 dicembre 19966 sul materiale bellico.
+
 RU 2005 313
 1
 RS 946.231
@@ -93,10 +93,9 @@ al blocco, oppure mettere a loro disposizione, direttamente o indirettamente, av
 economiche.
 3 D’intesa con gli uffici competenti del Dipartimento federale degli affari esteri e del Diparti-
 
-mento federale delle finanze, la Segreteria di Stato dell'economia (SECO) può eccezionalmente
-autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la
-liberazione delle risorse economiche bloccate per tutelare interessi svizzeri o per prevenire casi
-di rigore.
+mento federale delle finanze, la Segreteria di Stato dell'economia (SECO) può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché
+la liberazione delle risorse economiche bloccate per tutelare interessi svizzeri o per prevenire
+casi di rigore.
 Art. 3
 
 Definizioni
@@ -147,10 +146,10 @@ Provvedimenti nei confronti della Liberia. O
 
 946.231.16
 
-2 L’Ufficio federale della migrazione può concedere deroghe in conformità alle decisioni del
+2 La Segreteria di Stato della migrazione9 può concedere deroghe in conformità alle decisioni
 
-competente comitato del Consiglio di sicurezza delle Nazioni Unite oppure per tutelare interessi
-svizzeri.
+del competente comitato del Consiglio di sicurezza delle Nazioni Unite oppure per tutelare
+interessi svizzeri.
 
 Sezione 2: Esecuzione e disposizioni penali
 Art. 7
@@ -161,10 +160,10 @@ Controllo ed esecuzione
 
 mente alla risoluzione 1903 (2009) essa notifica in via preliminare al Comitato competente del
 Consiglio di sicurezza dell’ONU la fornitura di beni e servizi di cui all’articolo 1 capoverso 3
-lettere b e c.9
-2 L’Ufficio federale della migrazione sorveglia l’esecuzione del divieto di entrata e di transito di
+lettere b e c.10
+2 La Segreteria di Stato della migrazione sorveglia l’esecuzione del divieto di entrata e di
 
-cui all’articolo 6.
+transito di cui all’articolo 6.
 3 Il controllo al confine è di competenza dell’Amministrazione federale delle dogane.
 4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al
 
@@ -183,7 +182,7 @@ all’articolo 2 capoverso 1, li dichiarano senza indugio alla SECO.
 economiche bloccati.
 3 La fornitura di beni e servizi di cui all’articolo 1 capoverso 3 lettere b e c deve essere notificata
 
-alla SECO con almeno 30 giorni di anticipo.10
+alla SECO con almeno 30 giorni di anticipo.11
 Art. 9
 
 Disposizioni penali
@@ -191,31 +190,35 @@ Disposizioni penali
 1 Chiunque
 
 viola gli articoli 1, 2 o 6 della presente ordinanza è punito conformemente
-all’articolo 9 LEmb.11
+all’articolo 9 LEmb.12
 
 2 Chiunque viola l’articolo 8 della presente ordinanza è punito conformemente all’articolo 10
 LEmb.
 3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; esso può
 
 ordinare sequestri e confische.
-
 9
+
 10
 11
+12
 
-3
-
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del l7 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 17 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 683).
 Introdotto dal n. I dell’O del 17 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 683).
 Nuovo testo giusta il n. I dell’O del 30 mag. 2007, in vigore dal 5 giu. 2007
 (RU 2007 2425).
 
+3
+
 946.231.16
 
 Commercio con l’estero
 
-Sezione 3: Pubblicazione e disposizioni finali12
-Art. 9a13
+Sezione 3: Pubblicazione e disposizioni finali13
+Art. 9a14
 
 Pubblicazione
 
@@ -225,7 +228,7 @@ Art. 10
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 27 giugno 200114 che istituisce provvedimenti nei confronti della Liberia è
+L’ordinanza del 27 giugno 200115 che istituisce provvedimenti nei confronti della Liberia è
 abrogata.
 Art. 11
 
@@ -233,9 +236,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 20 gennaio 2005.
 
-12
 13
 14
+15
 
 4
 
@@ -248,35 +251,35 @@ ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 Provvedimenti nei confronti della Liberia. O
 
 946.231.16
-Allegato 115
+Allegato 116
 (art. 2 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni interessate
 dalle sanzioni finanziarie
 
-15
+16
+
+Non pubblicato nella RU (vedi RU 2013 255 1223, 2014 395 e 2015 1145). È possibile ordinare il
+contenuto degli all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
+consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
+Sanzioni / Embarghi.
 
 5
-
-Non pubblicato nella RU (vedi RU 2013 255 1223 e 2014 395). È possibile ordinare il contenuto degli
-allegati presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al
-seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni /
-Embarghi.
 
 946.231.16
 
 Commercio con l’estero
 
-Allegato 216
+Allegato 217
 (art. 6 cpv. 1)
 
 Persone fisiche interessate dal divieto di entrata e di transito
 
-16
+17
 
 6
 
-Non pubblicato nella RU (vedi RU 2013 255 1223 2709 3287 4099 5501, 2014 395 e 935). È possibile
-ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
-Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
-economica esterna > Sanzioni / Embarghi.
+Non pubblicato nella RU (vedi RU 2013 255 1223 2709 3287 4099 5501, 2014 395 935 e 2015 1145).
+È possibile ordinare il contenuto degli all. presso il settore Sanzioni della SECO, Holzikofenweg 36,
+3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
+economica esterna > Sanzioni / Embarghi
