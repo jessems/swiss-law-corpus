@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.01"
 title: "Règlement d’exécution de la loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2015-02-04"
-source: "https://www.lexfind.ch/tolv/170924/fr"
+version: "2015-04-22"
+source: "https://www.lexfind.ch/tolv/170926/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30991"
 format: "pdf"
 ---
@@ -20,58 +20,60 @@ du 30 janvier 1989
 (Entrée en vigueur : 15 février 1989)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi d’application de la législation fédérale sur la circulation routière, du 18 décembre 1987, notamment les articles 21 et 22,
+vu la loi d’application de la législation fédérale sur la circulation routière, du 18 décembre 1987, notamment les articles 21 et 22;
+
+vu l'article 2, alinéa 4, de la la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993,(26)
 arrête :
 
 Chapitre I Autorités compétentes
 Art. 1(9) Autorités compétentes
-1 Le département de l’environnement, des transports et de l’agriculture(24) (ci-après : département) est l'autorité d'exécution de la loi fédérale sur la circulation routière, du 19
+1 Le département de l’environnement, des transports et de l’agriculture(24) (ci-après : département) est l'autorité d'exécution de la loi fédérale sur la circulation
 
-décembre 1958, et de ses dispositions d'application, pour autant que la législation fédérale ou cantonale ne désigne pas une autre autorité.(12)
-2 Le département est également l’autorité compétente pour accorder toutes autorisations ou prendre toutes décisions ne concernant pas les conducteurs et les véhicules au sens de
-l’article 9 de la loi d’application de la législation fédérale sur la circulation routière, du 18 décembre 1987 (ci-après : la loi) et que la législation fédérale n’attribue pas à une autre autorité.
-3 La police est compétente pour placer les signaux indiquant des mesures temporaires ne dépassant pas 8 jours ainsi que pour placer ou enlever les signaux ne faisant pas l’objet d’une
-
-réglementation locale du trafic au sens de l’article 3 de la loi.
-4 Toutefois, le département est l'autorité compétente pour les mesures temporaires de chantier, y incluses celles ne dépassant pas 8 jours. Il est également habilité, en sus de la police, à
-dénoncer les chauffeurs de camions qui commettent des infractions liées aux chantiers.
-5 Le département de la sécurité et de l’économie(24) est l'autorité d'exécution des articles 9 à 12 de la loi.(12)
+routière, du 19 décembre 1958, et de ses dispositions d'application, pour autant que la législation fédérale ou cantonale ne désigne pas une autre autorité.(12)
+2 Le département est également l'autorité compétente pour accorder toutes autorisations ou prendre toutes décisions concernant les conducteurs et les
+véhicules au sens de l'article 9 de la loi d'application de la législation fédérale sur la circulation routière, du 18 décembre 1987 (ci-après : la loi), et que la
+législation fédérale n'attribue pas à une autre autorité.(26)
+3 La police est compétente pour placer les signaux indiquant des mesures temporaires ne dépassant pas 8 jours ainsi que pour placer ou enlever les signaux ne
+faisant pas l’objet d’une réglementation locale du trafic au sens de l’article 3 de la loi.
+4 Toutefois, le département est l'autorité compétente pour les mesures temporaires de chantier, y incluses celles ne dépassant pas 8 jours. Il est également
+habilité, en sus de la police, à dénoncer les chauffeurs de camions qui commettent des infractions liées aux chantiers.
+5 Le département de la sécurité et de l'économie est l'autorité d'exécution des articles 9A à 11 de la loi.(26)
 
 Chapitre II Réglementation locale du trafic
 Art. 2 Enquête publique
-1 Le département désigne ceux de ses services auprès desquels les dossiers des projets de réglementation locale du trafic faisant l’objet d’une enquête publique peuvent être consultés.
+1 Le département désigne ceux de ses services auprès desquels les dossiers des projets de réglementation locale du trafic faisant l’objet d’une enquête publique
+peuvent être consultés.
 2 Le département peut également prévoir la consultation de ces dossiers auprès de l’autorité administrative de la commune de site.
-
 Art. 3(12) Préavis du département de la sécurité et de l’économie(24)
 
-Le préavis du département de la sécurité et de l’économie(24), au sens de l’article 5, alinéa 2, de la loi, se fonde sur une analyse des conséquences économiques de la réglementation
-envisagée et doit tenir compte, notamment, de l’accessibilité du public dans les zones d’intense activité commerciale prises en considération.
+Le préavis du département de la sécurité et de l’économie(24), au sens de l’article 5, alinéa 2, de la loi, se fonde sur une analyse des conséquences
+économiques de la réglementation envisagée et doit tenir compte, notamment, de l’accessibilité du public dans les zones d’intense activité commerciale prises en
+considération.
 Art. 4 Coordination
-1 Lorsqu’un projet de réglementation locale du trafic implique des aménagements de voirie ou d’autres modifications des lieux, le département ainsi que les autres départements
-
-intéressés coordonnent les publications de leurs enquêtes publiques et de leurs décisions y relatives.
-2 Lorsqu’un projet de réglementation locale du trafic est lié à une demande d'autorisation de construire, l'article 3A de la loi sur les constructions et les installations diverses, du 14 avril
-1988, s'applique.(25)
+1 Lorsqu’un projet de réglementation locale du trafic implique des aménagements de voirie ou d’autres modifications des lieux, le département ainsi que les
+autres départements intéressés coordonnent les publications de leurs enquêtes publiques et de leurs décisions y relatives.
+2 Lorsqu’un projet de réglementation locale du trafic est lié à une demande d'autorisation de construire, l'article 3A de la loi sur les constructions et les
+installations diverses, du 14 avril 1988, s'applique.(25)
 
 Art. 5(21) Parcomètres
-Aux endroits où la durée de parcage des voitures automobiles est contrôlée au moyen de parcomètres ou horodateurs, le conducteur doit acquitter une taxe horaire selon le tarif
-suivant :
-a) 2,80 F à l’intérieur de la zone délimitée par les rues et places de la Ville de Genève, énumérées ci-après, y compris dans celles-ci : quai du Mont-Blanc, quai Wilson, avenue de
-France, route de Ferney, chemin Briquet, chemin Moïse-Duboule, chemin du Pommier, chemin des Coudriers, avenue Louis-Casaï, avenue Edmond-Vaucher, avenue Henri-Golay,
-avenue de l’Ain sur la rive droite du lac et du Rhône, rue Hans-Wilsdorf, rue François-Dussaud, route des Acacias, rue des Epinettes, rue des Mouettes, quai du Cheval-Blanc du
-numéro 3 à la route des Acacias sur la rive gauche du Rhône et de l'Arve, route de Vessy, route du Bout-du-Monde, avenue Louis-Aubert, chemin Rieu, avenue de l’Amandolier, route
-de Chêne, avenue Godefroy, avenue de la Gare-des-Eaux-Vives, chemin Frank-Thomas, route de Frontenex, avenue William-Favre, rue des Eaux-Vives, quai Gustave-Ador jusqu’à la
-place de Traînant sur la rive droite de l’Arve et la rive gauche du Rhône et du lac;
+Aux endroits où la durée de parcage des voitures automobiles est contrôlée au moyen de parcomètres ou horodateurs, le conducteur doit acquitter une taxe
+horaire selon le tarif suivant :
+a) 2,80 F à l’intérieur de la zone délimitée par les rues et places de la Ville de Genève, énumérées ci-après, y compris dans celles-ci : quai du Mont-Blanc,
+quai Wilson, avenue de France, route de Ferney, chemin Briquet, chemin Moïse-Duboule, chemin du Pommier, chemin des Coudriers, avenue Louis-Casaï,
+avenue Edmond-Vaucher, avenue Henri-Golay, avenue de l’Ain sur la rive droite du lac et du Rhône, rue Hans-Wilsdorf, rue François-Dussaud, route des
+Acacias, rue des Epinettes, rue des Mouettes, quai du Cheval-Blanc du numéro 3 à la route des Acacias sur la rive gauche du Rhône et de l'Arve, route de
+Vessy, route du Bout-du-Monde, avenue Louis-Aubert, chemin Rieu, avenue de l’Amandolier, route de Chêne, avenue Godefroy, avenue de la Gare-desEaux-Vives, chemin Frank-Thomas, route de Frontenex, avenue William-Favre, rue des Eaux-Vives, quai Gustave-Ador jusqu’à la place de Traînant sur la
+rive droite de l’Arve et la rive gauche du Rhône et du lac;
 b) 1,50 F en dehors de la zone définie à la lettre a et dans tout le reste du canton.
 Art. 5A(15) Facilité de paiement de la taxe de parcage à disposition des personnes handicapées
-1 Tout conducteur handicapé est dispensé de s'acquitter de la taxe horaire visée à l'article 5 s'il est détenteur d'une vignette de stationnement payant pour personnes handicapées.
-2 La vignette, collée sur la carte de stationnement pour personnes handicapées, doit être placée bien en vue derrière le pare-brise du véhicule, de même qu'un disque de stationnement
+1 Tout conducteur handicapé est dispensé de s'acquitter de la taxe horaire visée à l'article 5 s'il est détenteur d'une vignette de stationnement payant pour
+personnes handicapées.
+2 La vignette, collée sur la carte de stationnement pour personnes handicapées, doit être placée bien en vue derrière le pare-brise du véhicule, de même qu'un
 
-dont la flèche doit être positionnée sur le trait qui suit l'heure d'arrivée effective sur la place. Pour le surplus, l'article 20a, alinéa 1, lettre b, de l'ordonnance fédérale sur les règles de la
-circulation routière, du 13 novembre 1962, s'applique.
-3 La vignette peut être obtenue auprès du service financier de la police par tout conducteur handicapé, sur présentation de son permis de conduire et de sa carte de stationnement pour
-
-personnes handicapées, et contre paiement d'une redevance due pour toute l'année civile et non remboursable de 50 F.(20)
+disque de stationnement dont la flèche doit être positionnée sur le trait qui suit l'heure d'arrivée effective sur la place. Pour le surplus, l'article 20a, alinéa 1, lettre
+b, de l'ordonnance fédérale sur les règles de la circulation routière, du 13 novembre 1962, s'applique.
+3 La vignette peut être obtenue auprès du service financier de la police par tout conducteur handicapé, sur présentation de son permis de conduire et de sa carte
+de stationnement pour personnes handicapées, et contre paiement d'une redevance due pour toute l'année civile et non remboursable de 50 F.(20)
 4 La durée de validité de la vignette s'étend du 1er décembre qui précède l'année qui y est imprimée jusqu’au 31 janvier de l'année suivante.
 Art. 6 Heures de pointe
 1 Les heures de pointe de la circulation sont :
@@ -79,135 +81,142 @@ a) de 7 h à 8 h 30;
 b) de 11 h 30 à 14 h 30;
 c) de 17 h à 19 h 30.
 
-2 Le département peut, pour des raisons sérieuses, modifier en tout ou partie le régime des heures de pointe pour une durée n’excédant pas 6 mois. La décision est publiée dans la Feuille
-d’avis officielle.
+2 Le département peut, pour des raisons sérieuses, modifier en tout ou partie le régime des heures de pointe pour une durée n’excédant pas 6 mois. La décision
+est publiée dans la Feuille d’avis officielle.
 
 Art. 7(14) Signalisation pour des tiers
 Le département perçoit un émolument de 400 F pour les frais de procédure relatifs aux décisions prises en application de l'article 8 de la loi.
 
 Chapitre IIA(6) Zones de parcage
 Art. 7A(12) Secteurs
-1 Dans les secteurs délimités par le plan annexé, la réglementation locale du trafic limite la durée du parcage des véhicules automobiles sur la voie publique, au moins du lundi au vendredi
-et de 9 h à 17 h, à l'exception des voitures automobiles des résidents ou identifiées par un macaron multizones.
-2 A l'extérieur des secteurs délimités par le plan annexé, une réglementation locale du trafic édictée par le département en collaboration avec les communes concernées peut limiter la
-durée du parcage des voitures automobiles sur la voie publique, à l'exception de celles des résidents ou identifiées par un macaron multizones.
+1 Dans les secteurs délimités par le plan annexé, la réglementation locale du trafic limite la durée du parcage des véhicules automobiles sur la voie publique, au
+moins du lundi au vendredi et de 9 h à 17 h, à l'exception des voitures automobiles des résidents ou identifiées par un macaron multizones.
+2 A l'extérieur des secteurs délimités par le plan annexé, une réglementation locale du trafic édictée par le département en collaboration avec les communes
 
+concernées peut limiter la durée du parcage des voitures automobiles sur la voie publique, à l'exception de celles des résidents ou identifiées par un macaron
+multizones.
 Art. 7B(9) Ayants droit
 Sont considérées comme voitures automobiles des résidents :
 a) les voitures automobiles dont le titulaire du permis de circulation a son domicile à l'intérieur du secteur et y réside effectivement (habitants);
-b) les voitures automobiles utilisées professionnellement pour l'exercice d'une activité établie dans le secteur, jusqu'à deux véhicules par exploitation. Le département, sur préavis du
-département de la sécurité et de l'économie(24), peut, dans des cas dûment justifiés, admettre un nombre supplémentaire de voitures automobiles par exploitation.(12)
+b) les voitures automobiles utilisées professionnellement pour l'exercice d'une activité établie dans le secteur, jusqu'à deux véhicules par exploitation. Le
+
+département, sur préavis du département de la sécurité et de l'économie(24), peut, dans des cas dûment justifiés, admettre un nombre supplémentaire
+de voitures automobiles par exploitation.(12)
 Art. 7C(9) Macarons
-1 Les voitures automobiles des résidents sont identifiées par un macaron placé bien en vue sous le pare-brise qui comporte le numéro d'immatriculation, la désignation du secteur et la
-date de fin de validité de cette autorisation.
+1 Les voitures automobiles des résidents sont identifiées par un macaron placé bien en vue sous le pare-brise qui comporte le numéro d'immatriculation, la
+désignation du secteur et la date de fin de validité de cette autorisation.
 2 La réglementation locale du trafic peut étendre la validité du macaron des résidents d’un secteur à un secteur adjacent.
 3 Un macaron interchangeable peut être établi pour deux voitures automobiles du même ayant droit.
 
 4 Le macaron ne donne aucun droit à une place de parc; l’application de l’article 8 du présent règlement est réservée.
 Art. 7D(6) Procédure
 1 La gestion des macarons est effectuée par la Fondation des parkings.(9)
-2 Le département exerce une tâche de surveillance. Il rend au besoin une décision motivée et comportant l’indication de la voie de recours sur la qualité d’ayant droit; un émolument de
 
-100 F est perçu.
+2 Le département exerce une tâche de surveillance. Il rend au besoin une décision motivée et comportant l’indication de la voie de recours sur la qualité d’ayant
+droit; un émolument de 100 F est perçu.
 
 Art. 7E(21) Tarif
 1 Les ayants droit peuvent obtenir un macaron valable 12 mois contre paiement d'une taxe de 200 F pour les habitants et de 400 F pour les exploitations.
 2 En cas de restitution anticipée du macaron la fraction de la taxe correspondant aux mois non utilisés est remboursée.
-
 Art. 7F(6) Disposition pénale
-La contrefaçon, la falsification, l’obtention d’un macaron non conforme aux conditions du présent règlement ou sa non-restitution lorsque les conditions de sa délivrance ne sont plus
-
-remplies sont punissables.
+La contrefaçon, la falsification, l’obtention d’un macaron non conforme aux conditions du présent règlement ou sa non-restitution lorsque les conditions de sa
+délivrance ne sont plus remplies sont punissables.
 Art. 7G(18) Macarons multizones
-1 Des macarons à la demi-journée (jusqu'à 13 h 30 ou dès 11 h 30) et à la journée (de 9 h 00 à 19 h 00) multizones « tout public » sont disponibles pour toute personne en faisant la
-demande.
-2 Des macarons à la demi-journée (jusqu'à 13 h 30 ou dès 11 h 30) et à la journée (de 8 h 00 à 19 h 00) multizones « plus » sont disponibles pour les personnes usant de
+1 Des macarons à la demi-journée (jusqu'à 13 h 30 ou dès 11 h 30) et à la journée (de 9 h 00 à 19 h 00) multizones « tout public » sont disponibles pour
+toute personne en faisant la demande.
+2 Des macarons à la demi-journée (jusqu'à 13 h 30 ou dès 11 h 30) et à la journée (de 8 h 00 à 19 h 00) multizones « plus » sont disponibles pour les
 
-camionnettes-outil, de véhicules approvisionnant les chantiers, ainsi que de véhicules pour des interventions d'urgence, dans le cadre de leur activité professionnelle. Ce type de macaron
-permet aux bénéficiaires de stationner leur véhicule utilitaire et sérigraphié, dans les secteurs délimités par le plan annexé, tant en zone bleue qu'aux endroits où la durée de parcage des
-voitures automobiles est contrôlée au moyen de parcomètres ou d'horodateurs.
-3 Si les informations indiquées au moment du stationnement sur le macaron sont ambiguës, les macarons ne donnent droit à aucune dérogation aux règles générales de stationnement
-
-en zone bleue et aux endroits où la durée de parcage est contrôlée au moyen de parcomètres ou d’horodateurs, pour les véhicules cités à l'alinéa 2.
+personnes usant de camionnettes-outil, de véhicules approvisionnant les chantiers, ainsi que de véhicules pour des interventions d'urgence, dans le cadre de leur
+activité professionnelle. Ce type de macaron permet aux bénéficiaires de stationner leur véhicule utilitaire et sérigraphié, dans les secteurs délimités par le plan
+annexé, tant en zone bleue qu'aux endroits où la durée de parcage des voitures automobiles est contrôlée au moyen de parcomètres ou d'horodateurs.
+3 Si les informations indiquées au moment du stationnement sur le macaron sont ambiguës, les macarons ne donnent droit à aucune dérogation aux règles
+générales de stationnement en zone bleue et aux endroits où la durée de parcage est contrôlée au moyen de parcomètres ou d’horodateurs, pour les véhicules
+cités à l'alinéa 2.
 4 Les macarons multizones « tout public » et « plus » peuvent être obtenus contre paiement d'une taxe de 10 F à la demi-journée, et de 20 F à la journée.
-
 5 Les articles 7C, alinéa 4, 7D et 7F sont réservés.
 
 Chapitre IIB(23) Gestion de la compensation
 Art. 7H(23) Définitions
-1 Par prise en compte de la structure et du contexte géographique du quartier, il faut entendre que l'application du principe de compensation doit s'effectuer selon la situation du quartier
-concerné, à savoir son caractère principal (par exemple : résidentiel, commercial ou mixte).
+1 Par prise en compte de la structure et du contexte géographique du quartier, il faut entendre que l'application du principe de compensation doit s'effectuer
+selon la situation du quartier concerné, à savoir son caractère principal (par exemple : résidentiel, commercial ou mixte).
 2 Par possibilités de mutualisation, il faut entendre tout moyen permettant des usages différenciés d’une seule et même place de stationnement.
+
 3 L’adaptation de la typologie désigne toute mutation du régime d’une place de stationnement vers un autre régime (par exemple : durée, tarification).
 
 Art. 7I(23) Equivalence
 1 La compensation, au sens de l'article 7B, alinéa 1, lettre b, de la loi doit permettre le stationnement d’un nombre équivalent d’usagers. Elle s'exerce par :
 a) le marquage de nouvelles places de stationnement sur voirie;
 b) la création de places en ouvrage;
-c) la modification, dans un parking privé en ouvrage, de la typologie des places à usage privé en places à usage public, places dont les propriétaires auront préalablement accepté la
-mise à disposition;
-d) la prise en compte de places de stationnement disponibles en surface et dans les parkings existants publics ou privés à usage public ou privé et selon les modalités énoncées à
-l'article 7J.
+c) la modification, dans un parking privé en ouvrage, de la typologie des places à usage privé en places à usage public, places dont les propriétaires auront
+préalablement accepté la mise à disposition;
+d) la prise en compte de places de stationnement disponibles en surface et dans les parkings existants publics ou privés à usage public ou privé et selon les
+modalités énoncées à l'article 7J.
 2 Une compensation peut combiner deux ou plusieurs modes énoncés à l’alinéa précédent.
 3 Le changement de typologie d'une place de stationnement ne constitue pas une suppression de place.
 
-4 La compensation ne s'applique pas lorsque la suppression intervient de manière temporaire dans le cadre de travaux dûment autorisés par les autorités compétentes. Une
+4 La compensation ne s'applique pas lorsque la suppression intervient de manière temporaire dans le cadre de travaux dûment autorisés par les autorités
 
-communication est faite par le requérant sur les possibilités de parcage dans le périmètre d'influence concerné pendant la période, étant entendu que ces places supprimées à titre
-provisoire sont à restituer à la fin des travaux.
-5 La compensation de places supprimées dans le cadre de projets urbains à l'essai s'effectue tel que mentionné à l'article 7J, alinéa 1, mais n'entre pas dans le 1% autorisé chaque année
-tel que prévu par l'article 7J, alinéa 2.
+compétentes. Une communication est faite par le requérant sur les possibilités de parcage dans le périmètre d'influence concerné pendant la période, étant
+entendu que ces places supprimées à titre provisoire sont à restituer à la fin des travaux.
+5 La compensation de places supprimées dans le cadre de projets urbains à l'essai s'effectue tel que mentionné à l'article 7J, alinéa 1, mais n'entre pas dans le
+1% autorisé chaque année tel que prévu par l'article 7J, alinéa 2.
 6 En cas de compensation par du stationnement destiné aux véhicules deux-roues motorisés, 1 place voiture équivaut à 4 places deux-roues motorisés.
 
-Art. 7J(23) Modalités de prise en compte de places de stationnement disponibles dans des parkings en ouvrage publics ou privés à usage public existants
-1 S'agissant de la prise en compte du nombre de places disponibles dans les parkings en ouvrage publics ou privés à usage public existants utile pour la compensation, ce nombre est
-déterminé annuellement pour chaque parking sur la base d’une analyse détaillée de son taux d’occupation moyen pendant les jours ouvrables (du lundi au vendredi). La compensation
-dans de tels parkings n’intervient que si le taux d’occupation ne dépasse pas 80% sur la période horaire 8 h 00 - 18 h 00.
+Art. 7J(23) Modalités de prise en compte de places de stationnement disponibles dans des parkings en ouvrage publics ou privés à usage public
+existants
+1 S'agissant de la prise en compte du nombre de places disponibles dans les parkings en ouvrage publics ou privés à usage public existants utile pour la
+
+compensation, ce nombre est déterminé annuellement pour chaque parking sur la base d’une analyse détaillée de son taux d’occupation moyen pendant les
+jours ouvrables (du lundi au vendredi). La compensation dans de tels parkings n’intervient que si le taux d’occupation ne dépasse pas 80% sur la période horaire
+8 h 00 - 18 h 00.
 2 Le nombre de places qu'il est possible de compenser dans de tels parkings en ouvrage existants ne doit pas excéder 1% de l'offre de référence par année.
-3 S'agissant de la prise en compte des places dans des parkings privés à usage privé, la compensation s'exerce sur la base des places vacantes communiquées par les différents
-propriétaires immobiliers ou leurs représentants. Une base de données est établie par le département et est mise à jour annuellement.
-Art. 7K (23) Zones denses
-Les zones denses sont représentées par le plan figurant en annexe 2. Le Conseil d'Etat adapte son périmètre en fonction de l'évolution du nombre de logements et d’emplois.
+3 S'agissant de la prise en compte des places dans des parkings privés à usage privé, la compensation s'exerce sur la base des places vacantes communiquées
+par les différents propriétaires immobiliers ou leurs représentants. Une base de données est établie par le département et est mise à jour annuellement.
+
+Art. 7K(23) Zones denses
+Les zones denses sont représentées par le plan figurant en annexe 2. Le Conseil d'Etat adapte son périmètre en fonction de l'évolution du nombre de logements
+et d’emplois.
 Art. 7L(23) Offre de référence
-L'offre de référence 2011 est constituée de 22 289 places de stationnement existantes en surface sur domaine public et situées dans la zone dense. Elle comprend les places en zones
-bleues et les places blanches munies ou non de parcomètres.
+L'offre de référence 2011 est constituée de 22 289 places de stationnement existantes en surface sur domaine public et situées dans la zone dense. Elle
+comprend les places en zones bleues et les places blanches munies ou non de parcomètres.
 Art. 7M(23) Recensement des places disponibles
-1 Un recensement des places disponibles est effectué chaque année par le département et est constitué des places disponibles en surface, ainsi que de celles en ouvrage entrant dans la
-comptabilité de la compensation pour l’année écoulée. Le résultat du recensement doit correspondre à l’offre de référence 2011.
-2 Le département tient à jour un tableau de bord, prévoyant notamment les projets urbains, le nombre de places à compenser, les modes et lieux de compensation selon les indications
-communiquées par le maître d'ouvrage.
+1 Un recensement des places disponibles est effectué chaque année par le département et est constitué des places disponibles en surface, ainsi que de celles en
+ouvrage entrant dans la comptabilité de la compensation pour l’année écoulée. Le résultat du recensement doit correspondre à l’offre de référence 2011.
+2 Le département tient à jour un tableau de bord, prévoyant notamment les projets urbains, le nombre de places à compenser, les modes et lieux de
+compensation selon les indications communiquées par le maître d'ouvrage.
 
 Art. 7N(23) Simultanéité
-1 Lors de la réalisation de projets urbains supprimant des places à usage public sur voirie, la compensation intervient en principe immédiatement, selon les modes énoncés à l'article 7I,
-alinéa 1.
-2 Lorsque la compensation s’opère par la création de places en ouvrage, elle intervient au plus tôt au démarrage des travaux de terrassement du parking, sous réserve de circonstances
-particulières préalablement communiquées au comité de suivi, au sens de l’article 7O, alinéa 2. La suppression des places de stationnement à usage public sur voirie n’intervient qu'à ce
-moment.
+1 Lors de la réalisation de projets urbains supprimant des places à usage public sur voirie, la compensation intervient en principe immédiatement, selon les
+
+modes énoncés à l'article 7I, alinéa 1.
+2 Lorsque la compensation s’opère par la création de places en ouvrage, elle intervient au plus tôt au démarrage des travaux de terrassement du parking, sous
+réserve de circonstances particulières préalablement communiquées au comité de suivi, au sens de l’article 7O, alinéa 2. La suppression des places de
+stationnement à usage public sur voirie n’intervient qu'à ce moment.
 
 Art. 7O(23) Comité de suivi
-1 Un comité de suivi sous l’égide du département, comprenant les villes de Genève et de Carouge, les membres du Conseil des déplacements, la Fondation des parkings, Socopark, des
-représentants de la Gérance immobilière municipale et de la Caisse de prévoyance de l’Etat de Genève, se réunit 2 fois par an pour examiner la mise en œuvre du principe de
-compensation. Sa composition évolue en fonction de l'extension de la zone dense.
-2 Le comité de suivi a un rôle consultatif et a pour mission d'examiner, suivant les projets urbains qui lui sont soumis, le dispositif de compensation à mettre en œuvre parmi les modes
-énoncés à l'article 7I, alinéa 1.
+1 Un comité de suivi sous l’égide du département, comprenant les villes de Genève et de Carouge, les membres du Conseil des déplacements, la Fondation des
+
+parkings, Socopark, des représentants de la Gérance immobilière municipale et de la Caisse de prévoyance de l’Etat de Genève, se réunit 2 fois par an pour
+examiner la mise en œuvre du principe de compensation. Sa composition évolue en fonction de l'extension de la zone dense.
+2 Le comité de suivi a un rôle consultatif et a pour mission d'examiner, suivant les projets urbains qui lui sont soumis, le dispositif de compensation à mettre en
+œuvre parmi les modes énoncés à l'article 7I, alinéa 1.
 3 Le choix de la compensation incombe au département.
 
 Chapitre III Utilisation de la voie publique
 Art. 8 Enlèvement de véhicules
-1 En prévision de travaux ou d’une manifestation, les véhicules parqués sur la voie publique aux endroits où la durée de parcage n’est pas limitée, peuvent être enlevés sur ordre de la
+1 En prévision de travaux ou d’une manifestation, les véhicules parqués sur la voie publique aux endroits où la durée de parcage n’est pas limitée, peuvent être
 
-police et mis à disposition de leur détenteur dans un garage, à l’échéance du délai imparti par la signalisation provisoire placée à cet effet. Ce délai est d’au moins 3 jours, dimanches et
-jours fériés non compris.
-2 Les frais d’enlèvement et de garde des véhicules enlevés sur ordre de la police, ainsi que les émoluments d’intervention de police et de mise en fourrière et les droits de garde sont à la
+enlevés sur ordre de la police et mis à disposition de leur détenteur dans un garage, à l’échéance du délai imparti par la signalisation provisoire placée à cet effet.
+Ce délai est d’au moins 3 jours, dimanches et jours fériés non compris.
+2 Les frais d’enlèvement et de garde des véhicules enlevés sur ordre de la police, ainsi que les émoluments d’intervention de police et de mise en fourrière et les
 
-charge de leur détenteur.(1)
-3 Toutefois, les véhicules parqués avant le placement de la signalisation mentionnée à l’alinéa 1 sont enlevés aux frais du maître de l’ouvrage ou de l’organisateur de la manifestation. Les
-émoluments rappelés à l’alinéa 2 sont également dus par lui.(1)
+droits de garde sont à la charge de leur détenteur.(1)
+3 Toutefois, les véhicules parqués avant le placement de la signalisation mentionnée à l’alinéa 1 sont enlevés aux frais du maître de l’ouvrage ou de l’organisateur
+de la manifestation. Les émoluments rappelés à l’alinéa 2 sont également dus par lui.(1)
 Art. 9(8) Caravanes et autres remorques
-1 Le parcage des caravanes, autres véhicules de camping et remorques sur les places de parc et voies publiques des communes de Genève, Avully, Bellevue, Bernex, Carouge, Chêne-
-
-Bourg, Grand-Saconnex, Lancy, Meyrin, Onex, Pregny-Chambésy, Thônex, Satigny et Vernier n’est autorisé que pour une durée ne dépassant pas 24 heures, dimanches et jours fériés
-non compris.(11)
+1 Le parcage des caravanes, autres véhicules de camping et remorques sur les places de parc et voies publiques des communes de Genève, Avully, Bellevue,
+Bernex, Carouge, Chêne-Bourg, Grand-Saconnex, Lancy, Meyrin, Onex, Pregny-Chambésy, Thônex, Satigny et Vernier n’est autorisé que pour une durée ne
+dépassant pas 24 heures, dimanches et jours fériés non compris.(11)
 2 Demeure réservée toute durée inférieure de parcage prescrite en application de la législation fédérale sur la circulation routière et dûment signalée.
 
 Chapitre IIIA(3) Conducteurs et véhicules
@@ -221,26 +230,28 @@ pour l’instruction pratique de base pour motocyclistes (8 h) : chacune des qua
 52 F(5)
 62 F(5)
 
-2 Ce tarif plafond n’inclut pas le prix du manuel d’enseignement nécessaire à l’élève pendant le cours, ni la mise à disposition de motocycles pour l’instruction pratique.
-3 Le moniteur ou l’école de conduite doit établir à l’intention de chaque élève une facture mentionnant le prix du cours et celui des éventuelles prestations fournies en relation avec celui-ci.
+2 Ce tarif plafond n’inclut pas le prix du manuel d’enseignement nécessaire à l’élève pendant le cours, ni la mise à disposition de motocycles pour l’instruction
+pratique.
+3 Le moniteur ou l’école de conduite doit établir à l’intention de chaque élève une facture mentionnant le prix du cours et celui des éventuelles prestations
+fournies en relation avec celui-ci.
 
 Chapitre IV Organismes consultatifs
-
 Art. 10(20)
 Art. 11(10) Conseil des déplacements
 1 Le Conseil des déplacements est formé de 12 membres titulaires. Il est composé de :
 a) 4 personnes désignées par le Groupement transports et économie;
 b) 4 personnes désignées par la Coordination transports;
 c) 4 personnes désignées par le Conseil d'Etat.
+2 Le Conseil des déplacements peut par ailleurs, en fonction des sujets traités, faire appel à différentes collaborations, notamment celles de représentants des
 
-2 Le Conseil des déplacements peut par ailleurs, en fonction des sujets traités, faire appel à différentes collaborations, notamment celles de représentants des communes, d’autres
-personnes, prises au sein du département ou d’autres départements de l’administration cantonale et de représentants d'autres milieux intéressés aux questions de la circulation et de la
-mobilité.
+communes, d’autres personnes, prises au sein du département ou d’autres départements de l’administration cantonale et de représentants d'autres milieux
+intéressés aux questions de la circulation et de la mobilité.
+
 Art. 11A(10) Nomination et durée du mandat
-Les membres du Conseil des déplacements sont nommés par le Conseil d’Etat pour une durée de 4 ans, renouvelable, sur proposition de chacun des milieux concernés.
+Les membres du Conseil des déplacements sont nommés par le Conseil d’Etat pour une durée de 4 ans, renouvelable, sur proposition de chacun des milieux
+concernés.
 Art. 11B(10) Présidence et secrétariat
 1 Le Conseil d'Etat désigne le président du Conseil des déplacements.
-
 2 Le secrétariat du Conseil des déplacements est assuré par le département.
 Art. 11C(10) Fonctionnement
 1 Le Conseil des déplacements se réunit aussi souvent que nécessaire, mais au moins 5 fois par an, sur convocation de son président.
@@ -260,30 +271,32 @@ Le règlement sur la circulation publique, du 25 janvier 1963, est abrogé.
 Art. 15 Entrée en vigueur
 Le présent règlement entre en vigueur le 15 février 1989.
 Art. 16 Dispositions transitoires
-1 Les nouvelles taxes de parcage (parcomètres) mentionnées à l’article 5 entrent en vigueur au fur et à mesure de la pose de nouveaux parcomètres ou de la transformation de ceux
-déjà en service.
+1 Les nouvelles taxes de parcage (parcomètres) mentionnées à l’article 5 entrent en vigueur au fur et à mesure de la pose de nouveaux parcomètres ou de la
+
+transformation de ceux déjà en service.
 2 Dans l’intervalle, les taxes de parcage (parcomètres) sont, dans tout le canton, de :
 a) 0,60 F pour 1 heure;
 b) 0,30 F pour 30 minutes.
 
 Modification du 18 décembre 2002
 
-3 Les recours interjetés avant le 1er janvier 2003 contre les décisions prises sur requête pendants devant le Conseil d'Etat sont transmis d'office au Tribunal administratif. Toutefois, le
+3 Les recours interjetés avant le 1er janvier 2003 contre les décisions prises sur requête pendants devant le Conseil d'Etat sont transmis d'office au Tribunal
 
-Conseil d'Etat reste saisi si toutes les parties en font la demande et que la cause est en état d'être jugée; l'arrêté par lequel il tranche le recours est alors sujet à recours au Tribunal
-administratif.(9)
+administratif. Toutefois, le Conseil d'Etat reste saisi si toutes les parties en font la demande et que la cause est en état d'être jugée; l'arrêté par lequel il tranche
+le recours est alors sujet à recours au Tribunal administratif.(9)
 Modification du 17 décembre 2003
 
-4 La Commission consultative de la circulation continue son mandat en gardant ses précédentes attributions jusqu'au terme de la législature en cours. Le Conseil des déplacements débute
+4 La Commission consultative de la circulation continue son mandat en gardant ses précédentes attributions jusqu'au terme de la législature en cours. Le Conseil
+des déplacements débute son mandat dès la nomination de ses membres.(10)
 
-son mandat dès la nomination de ses membres.(10)
 Modification du 30 janvier 2008
 
-5 Le montant de la redevance, contre paiement de laquelle la brigade du trafic délivre la vignette annuelle prévue à l'article 5A, est diminué si les conducteurs handicapés n'ont pas la
+5 Le montant de la redevance, contre paiement de laquelle la brigade du trafic délivre la vignette annuelle prévue à l'article 5A, est diminué si les conducteurs
 
-possibilité d'acquérir ladite vignette dès le 1er janvier de l'année de sa mise à disposition. La diminution du montant est de 5 F par mois de retard et intervient dès le 2e jour de chaque
-mois. Les principales associations de défense des intérêts des personnes handicapées sont dûment informées de la date de mise à disposition de la vignette, au plus tard deux semaines
-avant cette date.(15)
+handicapés n'ont pas la possibilité d'acquérir ladite vignette dès le 1er janvier de l'année de sa mise à disposition. La diminution du montant est de 5 F par mois
+de retard et intervient dès le 2e jour de chaque mois. Les principales associations de défense des intérêts des personnes handicapées sont dûment informées de
+la date de mise à disposition de la vignette, au plus tard deux semaines avant cette date.(15)
+
 Annexe 1(12)
 
 Annexe 2(23)
@@ -462,3 +475,9 @@ Modifications :
 28.01.2015
 
 04.02.2015
+
+26. n. : 2°cons.; n.t. : 1/2, 1/5
+
+15.04.2015
+
+22.04.2015
