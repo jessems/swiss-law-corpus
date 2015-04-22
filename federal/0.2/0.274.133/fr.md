@@ -4,8 +4,8 @@ sr: "0.274.133"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835"
 title: "Convention du 25 octobre 1980 tendant à faciliter l'accès international à la justice (avec annexe)"
 lang: "fr"
-version: "2009-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20090529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20090529-fr-pdf-a.pdf"
+version: "2015-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20150423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20150423-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 9 juin 19941
 Instrument de ratification déposé par la Suisse le 28 octobre 1994
 Entrée en vigueur pour la Suisse le 1er janvier 1995
 
-(Etat le 29 mai 2009)
+(Etat le 23 avril 2015)
 
 Les Etats signataires de la présente Convention,
 désirant faciliter l’accès international à la justice,
@@ -55,7 +55,7 @@ Art. 3 al. 1 de l’AF du 9 juin 1994 (RO 1994 2807)
 
 0.274.133
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Art. 3
 Chaque Etat contractant désigne une Autorité centrale chargée de recevoir les
@@ -91,7 +91,7 @@ l’Autorité centrale réceptrice de l’Etat requis.
 
 2
 
-Accès international à la justice
+Accès international à la justice. Conv.
 
 0.274.133
 
@@ -132,7 +132,7 @@ demandes d’assistance judiciaire en vertu du présent chapitre est gratuite.
 
 0.274.133
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Art. 12
 L’instruction des demandes d’assistance judiciaire est effectuée d’urgence.
@@ -166,7 +166,7 @@ transmettre les demandes d’exequatur visées par l’art. 15 à l’Autorité 
 
 4
 
-Accès international à la justice
+Accès international à la justice. Conv.
 
 0.274.133
 
@@ -218,7 +218,7 @@ dans un autre Etat contractant.
 
 0.274.133
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Chapitre IV Contrainte par corps et sauf-conduit
 Art. 19
@@ -250,16 +250,16 @@ sera partie.
 
 6
 
-Accès international à la justice
+Accès international à la justice. Conv.
 
 0.274.133
 
 Art. 22
-La présente Convention remplace, dans les rapports entre les Etats qui l’auront ratifiée, les art. 17 à 24 de la Convention relative à la procédure civile, signée à La
-Haye le 17 juillet 19052, ou les art. 17 à 26 de la Convention relative à la procédure
-civile, signée à La Haye le 1er mars 19543, pour les Etats qui sont Parties à l’une ou
-l’autre de ces Conventions, même si la réserve du deuxième alinéa de l’art. 28, let. c,
-est faite.
+La présente Convention remplace, dans les rapports entre les Etats qui l’auront ratifiée, les art. 17 à 24 de la Convention relative à la procédure civile, signée à La Haye
+le 17 juillet 19052, ou les art. 17 à 26 de la Convention relative à la procédure civile,
+signée à La Haye le 1er mars 19543, pour les Etats qui sont Parties à l’une ou l’autre
+de ces Conventions, même si la réserve du deuxième alinéa de l’art. 28, let. c, est
+faite.
 Art. 23
 Les accords additionnels aux Conventions de 1905 et de 1954, conclus par les Etats
 contractants, sont considérés comme également applicables à la présente Convention, dans la mesure où ils sont compatibles avec celle-ci, à moins que les Etats intéressés n’en conviennent autrement.
@@ -283,14 +283,15 @@ des Pays-Bas et indiqueront expressément les unités territoriales auxquelles l
 2
 3
 
-RS 0.274.11
+[RS 12 249. RO 2009 7101]
+
 RS 0.274.12
 
 7
 
 0.274.133
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Art. 27
 Lorsqu’un Etat contractant a un système de gouvernement en vertu duquel les pouvoirs exécutif, judiciaire et législatif sont partagés entre des Autorités centrales et
@@ -348,7 +349,7 @@ cette notification.
 
 8
 
-Accès international à la justice
+Accès international à la justice. Conv.
 
 0.274.133
 
@@ -391,7 +392,7 @@ Royaume des Pays-Bas.
 
 0.274.133
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Art. 32
 Tout autre Etat pourra adhérer à la Convention.
@@ -430,7 +431,7 @@ La Convention sera renouvelée tacitement de cinq ans en cinq ans, sauf dénonci
 
 10
 
-Accès international à la justice
+Accès international à la justice. Conv.
 
 0.274.133
 
@@ -482,7 +483,7 @@ ayant participé à l’élaboration de la présente Convention lors de cette Se
 
 0.274.133
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Annexe à la convention
 
@@ -511,7 +512,7 @@ Signature et/ou cachet
 
 0.274.133
 
-Accès international à la justice
+Accès international à la justice. Conv.
 
 Formule annexée à la convention
 
@@ -569,7 +570,7 @@ Rayer les mentions inutiles.
 
 0.274.133
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Annexe à la demande
 d’assistance judiciaire
@@ -603,7 +604,7 @@ résidence)
 
 0.274.133
 
-Accès international à la justice
+Accès international à la justice. Conv.
 
 II. Situation financière
 18 activité professionnelle
@@ -673,7 +674,7 @@ fonds de commerce, etc.)
 
 23
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 dettes et autres charges
 financières
@@ -722,9 +723,9 @@ l’intéressé(e)
 
 0.274.133
 
-Accès international à la justice
+Accès international à la justice. Conv.
 
-Champ d’application de la convention le 29 mai 20094
+Champ d’application de la convention le 23 avril 20154
 Etats parties
 
 Ratification
@@ -735,6 +736,7 @@ succession (S)
 Albanie*
 Bélarus*
 Bosnie et Herzégovine*
+Brésil*
 Bulgarie*
 Chypre*
 Croatie*
@@ -742,10 +744,12 @@ Espagne*
 Estonie*
 Finlande*
 France*
+Kazakhstan
 Lettonie*
 Lituanie*
 Luxembourg*
 Macédoine*
+Malte*
 Monténégro
 Pays-Bas*
 Pologne*
@@ -760,6 +764,7 @@ Suisse*
 15 octobre
 18 décembre
 1er octobre
+15 novembre
 23 novembre
 27 juillet
 23 avril
@@ -767,10 +772,12 @@ Suisse*
 2 février
 13 juin
 22 décembre
+29 janvier
 20 décembre
 4 août
 6 février
 23 septembre
+24 février
 1er mars
 2 mars
 10 août
@@ -787,6 +794,7 @@ Entrée en vigueur
 2007 A
 1997 A
 1993 S
+2011 A
 1999 A
 2000 A
 1993 S
@@ -794,10 +802,12 @@ Entrée en vigueur
 1996 A
 1988
 1982
+2014 A
 1999 A
 2000 A
 2003
 1993 S
+2011 A
 2007 S
 1992
 1992 A
@@ -813,19 +823,22 @@ Entrée en vigueur
 1er mars
 6 mars
 1er février
+1er février
 1er octobre
 8 octobre
 1er mai
 1er mai
 1er septembre
 1er mai
+1er avril
 1er mars
 1er novembre
 1er mai
 8 septembre
+1er mai
 3 juin
 1er juin
-1er décembre
+1er novembre
 1er juillet
 1er novembre
 27 avril
@@ -837,6 +850,7 @@ Entrée en vigueur
 2008
 1998
 1992
+2012
 2000
 2000
 1991
@@ -844,10 +858,12 @@ Entrée en vigueur
 1996
 1988
 1988
+2015
 2000
 2000
 2003
 1991
+2011
 2006
 1992
 1992
@@ -859,25 +875,23 @@ Entrée en vigueur
 1988
 1995
 
-*
-
-Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées
-au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site
-Internet de la Conférence de la Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à
-la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+* Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de
+la Conférence de La Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 4
 
+RO 1995 962, 2002 2822, 2005 1143, 2009 3641, 2015 1289.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 17
 
 0.274.133
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Réserves et déclarations
 Suisse5
@@ -896,43 +910,44 @@ Département fédéral de justice et police.
 Conformément à l’art. 29, al. 1, la Suisse déclare que les autorités désignées en vertu
 de l’art. 3 prennent également en charge les tâches des autorités expéditrices au sens
 de l’art. 4, al. 1, et de l’art. 16, al. 1.
-3. Ad art.s 5 et 9
+3. Ad art. 5 et 9
 Conformément à l’art. 29, al. 2, la Suisse déclare, s’agissant des art. 5 et 9, que
 l’autorité centrale réceptrice suisse accepte également les requêtes qui lui sont
 transmises directement par la poste ou par une représentation diplomatique ou consulaire.
 4. Ad art. 7, al. 2, 24 et 25
 Conformément aux art. 28 et 29, la Suisse déclare, s’agissant des art. 7, 24 et 25, que
-la demande d’assistance judiciaire et ses annexes doivent être rédigées dans la langue de l’autorité requise, c’est-à-dire en langue allemande, française ou italienne, ou
-accompagnées d’une traduction dans l’une de ces langues, en fonction de la région
-de Suisse dans laquelle la demande doit être exécutée (cf. Liste des autorités suisses
-ci-après). Les documents rédigés dans une autre langue que celle de l’autorité
-requise, ou accompagnés d’une traduction dans une autre langue, peuvent aussi être
-refusés lorsqu’une traduction dans la langue de l’autorité requise n’est que difficilement réalisable dans l’Etat requérant.
+la demande d’assistance judiciaire et ses annexes doivent être rédigées dans la
+langue de l’autorité requise, c’est-à-dire en langue allemande, française ou italienne,
+ou accompagnées d’une traduction dans l’une de ces langues, en fonction de la
+région de Suisse dans laquelle la demande doit être exécutée (cf. Liste des autorités
+suisses ci-après). Les documents rédigés dans une autre langue que celle de l’autorité requise, ou accompagnés d’une traduction dans une autre langue, peuvent
+aussi être refusés lorsqu’une traduction dans la langue de l’autorité requise n’est que
+difficilement réalisable dans l’Etat requérant.
 5. Ad art. 17, al. 1, 24 et 25
 Conformément à l’art. 29, la Suisse déclare que, s’agissant des art. 17, al. 1, 24 et 25,
 la demande d’exequatur de la condamnation aux frais et dépens et ses annexes
 doivent être rédigées dans la langue de l’autorité requise, c’est-à-dire en langue
+allemande, française ou italienne, ou accompagnées d’une traduction dans l’une de
 5
 
 18
 
 Art. 3 al. 3 de l’AF du 9 juin 1994 (RO 1994 2807)
 
-Accès international à la justice
+Accès international à la justice. Conv.
 
 0.274.133
 
-allemande, française ou italienne, ou accompagnées d’une traduction dans l’une de
 ces langues, en fonction de la région de Suisse dans laquelle la demande doit être
 exécutée (cf. Liste des autorités suisses ci-après).
 Liste des autorités suisses
 a) Autorités centrales cantonales
 Une liste mise à jour des autorités centrales cantonales avec leurs coordonnées peut
 être consultée en ligne à l’adresse suivante:
-http://www.rhf.admin.ch/rhf/fr/home/zivil/behoerden/zentral.html
+www.rhf.admin.ch/rhf/fr/home/zivil/behoerden/zentral.html
 Pour déterminer l’autorité centrale compétente à raison du lieu, on peut consulter en
 ligne la banque de données des localités et tribunaux suisses à l’adresse suivante:
-http:/www.elorge.admin.ch
+www.elorge.admin.ch
 b) Autorités fédérales
 Département fédéral de justice et police, DFJP, Office fédéral de la justice, 3003
 Berne
@@ -943,4 +958,4 @@ Berne
 
 20
 
-Procédure civile
+Procédure civile et entraide judiciaire
