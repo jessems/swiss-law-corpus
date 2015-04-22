@@ -4,8 +4,8 @@ sr: "0.748.127.194.76"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/17"
 title: "Luftverkehrsabkommen vom 28. Juni 2010 zwischen dem Schweizerischen Bundesrat und der Regierung des Staates Kuwait (mit Anhang)"
 lang: "de"
-version: "2013-09-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/17/20130929/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-17-20130929-de-pdf-a.pdf"
+version: "2015-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/17/20150423/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-17-20150423-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ der Regierung des Staates Kuwait
 Abgeschlossen am 28. Juni 2010
 In Kraft getreten durch Notenaustausch am 29. September 2013
 
-(Stand am 29. September 2013)
+(Stand am 23. April 2015)
 
 Der Schweizerische Bundesrat
 und
@@ -32,6 +32,7 @@ vom Wunsche geleitet, für die Errichtung von regelmässigen Luftverkehrslinien
 zwischen den Gebieten ihrer Staaten und darüber hinaus ein Abkommen zu treffen,
 haben ihre gehörig ausgewiesenen Bevollmächtigten bezeichnet, die
 folgendes vereinbart haben:
+
 Art. 1
 
 Begriffe
@@ -50,8 +51,7 @@ Zivilluftfahrt, und im Falle des Staates Kuwait, die Generaldirektion für Zivil
 c.
 
 der Ausdruck «bezeichnetes Luftverkehrsunternehmen» ein Luftverkehrsunternehmen, das eine Vertragspartei in Übereinstimmung mit Artikel 5 dieses
-Abkommens bezeichnet hat, um die vereinbarten Luftverkehrslinien zu
-betreiben;
+Abkommens bezeichnet hat, um die vereinbarten Luftverkehrslinien zu betreiben;
 
 AS 2014 131
 1
@@ -182,11 +182,11 @@ nachzuweisen, dass es in der Lage ist, die Bedingungen zu erfüllen, die gemäss
 von diesen Behörden üblicherweise angewandten Gesetzen und Verordnungen in
 Übereinstimmung mit den Bestimmungen des Übereinkommens für den Betrieb der
 internationalen Luftverkehrslinien vorgeschrieben werden.
-4. Jede Vertragspartei hat das Recht, sich zu weigern, die Bezeichnung eines Luftverkehrsunternehmens anzunehmen und die Verleihung der in Absatz 2 des Artikels
-2 dieses Abkommens festgelegten Rechte an das Luftverkehrsunternehmen vorzuenthalten oder zu widerrufen oder die Bedingungen aufzuerlegen, welche die Vertragspartei für die Ausübung dieser Rechte durch das bezeichnete Luftverkehrsunternehmen für nötig hält, wenn sie nicht überzeugt ist, dass der wesentliche Teil des
-Eigentums und die tatsächliche Verfügungsgewalt dieses Luftverkehrsunternehmens
-in den Händen der das Luftverkehrsunternehmen bezeichnenden Vertragspartei oder
-ihrer Staatsangehörigen liegen.
+4.2 Jede Vertragspartei ist berechtigt, die in Absatz 2 dieses Artikels vorgesehene
+Betriebsbewilligung zu verweigern oder Bedingungen aufzustellen, die ihr für die
+Ausübung der in Artikel 2 dieses Abkommens festgelegten Rechte als nötig erscheinen, wenn die genannte Vertragspartei nicht den Beweis besitzt, dass die Luftverkehrsunternehmen den Hauptsitz ihrer geschäftlichen Tätigkeiten im Gebiet der
+Vertragspartei haben, welche sie bezeichnet hat, und dass sie ein gültiges, von
+besagter Vertragspartei ausgestelltes Luftverkehrsbetreiberzeugnis (AOC) besitzen.
 5. Das so bezeichnete und ermächtigte Luftverkehrsunternehmen kann den Betrieb
 der vereinbarten Linien jederzeit aufnehmen, vorausgesetzt, dass ein in Übereinstimmung mit den Bestimmungen des Artikels 17 dieses Abkommens aufgestellter
 Tarif für diese Linien in Kraft ist.
@@ -194,25 +194,48 @@ Art. 6
 
 Widerruf und Aussetzung der Betriebsbewilligung
 
-1. Jede Vertragspartei hat das Recht, die Ausübung der in Absatz 2 des Artikels 2
-dieses Abkommens festgelegten Rechte des genannten Luftverkehrsunternehmens
-auszusetzen oder die Bedingungen aufzuerlegen, die sie für die Ausübung dieser
-Rechte durch das Luftverkehrsunternehmen für nötig hält, wenn das bezeichnete
-Luftverkehrsunternehmen die Gesetze und Verordnungen der die Rechte verleihenden Vertragspartei nicht erfüllt oder seinen Betrieb in anderer Weise nicht gemäss
-den in diesem Abkommen festgelegten Bedingungen gestaltet.
+1.3 Jede Vertragspartei ist berechtigt, die Betriebsbewilligung für die Ausübung der
+in Artikel 2 dieses Abkommens aufgeführten Rechte durch die von der anderen
+Vertragspartei bezeichneten Luftverkehrsunternehmen zu widerrufen, auszusetzen
+oder einzuschränken oder Bedingungen aufzuerlegen, die sie für die Ausübung
+dieser Rechte als erforderlich erachtet, wenn:
+a.
+
+2
+3
+
+4
+
+sie nicht den Beweis besitzt, dass die besagten Luftverkehrsunternehmen ihren Hauptgeschäftssitz im Gebiet der Vertragspartei haben, welche sie bezeichnet hat, und sie ein gültiges, von besagter Vertragspartei ausgestelltes
+Luftverkehrsbetreiberzeugnis (AOC) besitzen; oder
+
+Fassung gemäss Änd. vom 28. Juni 2010, in Kraft getreten durch Notenaustausch am
+23. April 2015 (AS 2015 1373).
+Fassung gemäss Änd. vom 28. Juni 2010, in Kraft getreten durch Notenaustausch am
+23. April 2015 (AS 2015 1373).
+
+Luftverkehrsabkommen mit Kuwait
+
+0.748.127.194.76
+
+b.
+
+die besagten Luftverkehrsunternehmen die Gesetze und Verordnungen der
+Vertragspartei, welche diese Rechte gewährt hat, nicht befolgen oder in
+schwerer Weise missachtet haben; oder
+
+c.
+
+die besagten Luftverkehrsunternehmen die vereinbarten Linien nicht nach
+den in diesem Abkommen aufgestellten Bedingungen betreiben.
+
 2. Ausser wenn eine sofortige Aussetzung oder die Auflage von Bedingungen nötig
 ist, um neue Verstösse gegen Gesetze und Verordnungen zu verhüten oder wenn es
 im Interesse der Flugsicherheit liegt, wird dieses Recht erst nach Beratung mit der
 anderen Vertragspartei ausgeübt werden.
 3. Im Falle von Massnahmen einer Vertragspartei im Rahmen dieses Artikels werden die in diesem Abkommen zugestandenen Rechte der anderen Vertragspartei
 nicht beeinträchtigt.
-4
-
-Luftverkehrsabkommen mit Kuwait
-
 Art. 7
-
-0.748.127.194.76
 
 Sicherheit der Luftfahrt
 
@@ -221,30 +244,21 @@ Pflichten nach internationalem Recht, dass ihre gegenseitige Verpflichtung, die
 Sicherheit der Zivilluftfahrt gegen widerrechtliche Eingriffe zu schützen, integrierender Bestandteil dieses Abkommens bildet. Ohne die Gesamtheit ihrer Rechte und
 Pflichten nach internationalem Recht zu beschränken, handeln die Vertragsparteien
 insbesondere in Übereinstimmung mit den Bestimmungen des Abkommens über
-strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen, unterzeichnet am 14. September 19632 in Tokio, den Bestimmungen des Übereinkommens zur Bekämpfung der widerrechtlichen Inbesitznahme von Luftfahrzeugen, unterzeichnet am 16. Dezember 19703 in Den Haag sowie den Bestimmungen
+strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen, unterzeichnet am 14. September 19634 in Tokio, den Bestimmungen des Übereinkommens zur Bekämpfung der widerrechtlichen Inbesitznahme von Luftfahrzeugen, unterzeichnet am 16. Dezember 19705 in Den Haag sowie den Bestimmungen
 des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die
-Sicherheit der Zivilluftfahrt, unterzeichnet am 23. September 19714 in Montreal, den
+Sicherheit der Zivilluftfahrt, unterzeichnet am 23. September 19716 in Montreal, den
 Bestimmungen des dazugehörigen Zusatzprotokolls zur Bekämpfung widerrechtlicher gewalttätiger Handlungen auf Flughäfen, die der internationalen Zivilluftfahrt
-dienen, unterzeichnet am 24. Februar 19885 in Montreal sowie aller weiteren Übereinkommen über die Sicherheit der Zivilluftfahrt, welchen die beiden Vertragsparteien beitreten.
+dienen, unterzeichnet am 24. Februar 19887 in Montreal sowie aller weiteren Übereinkommen über die Sicherheit der Zivilluftfahrt, welchen die beiden Vertragsparteien beitreten.
 2. Die Vertragsparteien gewähren sich gegenseitig auf Ersuchen hin jede erforderliche Unterstützung, um Handlungen zur widerrechtlichen Inbesitznahme von zivilen
 Luftfahrzeugen sowie andere widerrechtliche Handlungen gegen die Sicherheit
 solcher Luftfahrzeuge, ihrer Fluggäste und Besatzungsmitglieder, gegen Flughäfen
 und Einrichtungen der Flugsicherung sowie jede andere Bedrohung der Sicherheit
 der Zivilluftfahrt zu verhindern.
 3. Die Vertragsparteien handeln in ihren gegenseitigen Beziehungen in Übereinstimmung mit den Sicherheitsbestimmungen der Zivilluftfahrt und, soweit von ihnen
-angewandt, den empfohlenen Massnahmen, die von der Internationalen Zivilluftfahrt-Organisation festgelegt und als Anhänge zum Übereinkommen bezeichnet
-sind. Sie verlangen, dass bei ihnen eingetragene Luftfahrzeughalter oder Luftfahrzeughalter, die den Hauptsitz ihrer geschäftlichen Beziehungen oder ihren dauernden Aufenthalt in ihrem Gebiet haben und Flughafenhalter in ihrem Gebiet in Übereinstimmung mit solchen Bestimmungen über die Sicherheit der Luftfahrt handeln.
-Der Bezug auf Sicherheitsstandards in diesem Absatz schliesst Abweichungen mit
-ein, die von der betroffenen Vertragspartei mitgeteilt wurden.
-4. Jede Vertragspartei stellt sicher, dass in ihrem Gebiet zweckmässige Massnahmen wirkungsvoll angewandt werden, um Luftfahrzeuge zu schützen, Fluggäste und
-ihr Handgepäck zu durchleuchten und zweckmässige Kontrollen von Besatzungsmitgliedern, Fracht (einschliesslich von Handgepäck) und Bordvorräten vor und
-während des Besteigens der Luftfahrzeuge oder der Beladung durchzuführen und
-diese Massnahmen erhöhter Bedrohung anzupassen. Jede Vertragspartei erklärt sich
-damit einverstanden, dass ihr bezeichnetes Luftverkehrsunternehmen zur Einhaltung
-2
-3
-4
+angewandt, den empfohlenen Massnahmen, die von der Internationalen Zivilluft4
 5
+6
+7
 
 SR 0.748.710.1
 SR 0.748.710.2
@@ -257,6 +271,15 @@ SR 0.748.710.31
 
 Luftfahrt
 
+fahrt-Organisation festgelegt und als Anhänge zum Übereinkommen bezeichnet
+sind. Sie verlangen, dass bei ihnen eingetragene Luftfahrzeughalter oder Luftfahrzeughalter, die den Hauptsitz ihrer geschäftlichen Beziehungen oder ihren dauernden Aufenthalt in ihrem Gebiet haben und Flughafenhalter in ihrem Gebiet in Übereinstimmung mit solchen Bestimmungen über die Sicherheit der Luftfahrt handeln.
+Der Bezug auf Sicherheitsstandards in diesem Absatz schliesst Abweichungen mit
+ein, die von der betroffenen Vertragspartei mitgeteilt wurden.
+4. Jede Vertragspartei stellt sicher, dass in ihrem Gebiet zweckmässige Massnahmen wirkungsvoll angewandt werden, um Luftfahrzeuge zu schützen, Fluggäste und
+ihr Handgepäck zu durchleuchten und zweckmässige Kontrollen von Besatzungsmitgliedern, Fracht (einschliesslich von Handgepäck) und Bordvorräten vor und
+während des Besteigens der Luftfahrzeuge oder der Beladung durchzuführen und
+diese Massnahmen erhöhter Bedrohung anzupassen. Jede Vertragspartei erklärt sich
+damit einverstanden, dass ihr bezeichnetes Luftverkehrsunternehmen zur Einhaltung
 der in Absatz 3 enthaltenen Bestimmungen über die Sicherheit der Luftfahrt aufgefordert wird, die von der anderen Vertragspartei für die Einreise in ihr Gebiet, die
 Ausreise oder den Aufenthalt im Gebiet dieser anderen Vertragspartei verlangt
 werden. Jede Vertragspartei überprüft des weitern wohlwollend jedes Begehren der
@@ -276,7 +299,14 @@ um sicherzustellen, dass ein Luftfahrzeug, welches widerrechtlich in Besitz geno
 ihrem Gebiet gelandet ist, am Boden festgehalten wird, bis sein Abflug auf Grund
 übergeordneter Pflicht zum Schutz menschlichen Lebens erforderlich ist. Wenn
 immer machbar, sind solche Massnahmen auf der Grundlage gegenseitiger Besprechungen zu ergreifen.
+
+6
+
+Luftverkehrsabkommen mit Kuwait
+
 Art. 8
+
+0.748.127.194.76
 
 Sicherheit von Reisedokumenten
 
@@ -290,12 +320,6 @@ welche von ihr ausgestellt wurden, von solcher Beschaffenheit sind, dass sie nic
 leicht missbraucht und schnell unrechtmässig geändert, nachgebildet oder ausgestellt
 werden können.
 4. Gemäss den vorgängig erwähnten Zielen stellt jede Vertragspartei ihre Reisepässe und andere Reisedokumente in Übereinstimmung mit den einschlägigen Dokumenten der Internationalen Zivilluftfahrt-Organisation aus.
-6
-
-Luftverkehrsabkommen mit Kuwait
-
-0.748.127.194.76
-
 5. Jede Vertragspartei erklärt sich ferner bereit, zusätzliche betriebliche Informationen über gefälschte oder nachgemachte Reisedokumente auszutauschen und mit der
 anderen Vertragspartei zusammenzuarbeiten, um den Widerstand zu verstärken
 gegen den Betrug mit Reisedokumenten, einschliesslich der Fälschung und Nachahmung von Reisedokumenten, den Gebrauch von gefälschten oder nachgeahmten
@@ -316,7 +340,13 @@ den Brief über «betrügerische, gefälschte oder nachgeahmte Reisedokumente od
 unverfälschte, von Betrügern vorgewiesene Dokumente», wie in Appendix 9 b) zum
 Anhang 9 festgehalten, je nach Fall auszustellen oder anzunehmen, wenn sie Handlungen gemäss den entsprechenden Absätzen des Kapitels 3 des Annex über die
 Beschlagnahme von unrechtmässigen, gefälschten oder nachgeahmten Reisedokumenten unternimmt.
+
+7
+
+0.748.127.194.76
 Art. 10
+
+Luftfahrt
 
 Technische Sicherheit
 
@@ -332,12 +362,6 @@ Staat ausgestellt oder als gültig anerkannt worden sind.
 oder deren Betrieb verlangen. Solche Beratungen müssen innerhalb von dreissig
 (30) Tagen nach Erhalt des Gesuchs stattfinden.
 4. Stellt eine Vertragspartei nach solchen Beratungen fest, dass die andere Vertragspartei in den erwähnten Bereichen die Sicherheitsstandards, welche mindestens
-7
-
-0.748.127.194.76
-
-Luftfahrt
-
 den zu diesem Zeitpunkt im Übereinkommen festgelegten Mindestanforderungen
 entsprechen, nicht wirksam aufrechterhält und vollzieht, wird die erste Vertragspartei der anderen Vertragspartei diese Feststellung und die notwendigen Schritte zur
 Erfüllung dieser Mindestanforderungen bekannt geben, und die andere Vertragspartei hat geeignete Massnahmen zu deren Abhilfe zu ergreifen. Unterlässt es die andere Vertragspartei, innerhalb von fünfzehn (15) Tagen oder für den Fall einer länger
@@ -354,6 +378,9 @@ genannt), vorausgesetzt, dass die Überprüfung keine ungebührliche Verzögerun
 sich bringt.
 6. Wenn eine solche Rampinspektion oder mehrere solche Rampinspektionen
 Anlass zu ernsten Bedenken geben, dass:
+
+8
+
 a.
 
 ein Luftfahrzeug oder der Betrieb eines Luftfahrzeuges nicht nach den zu
@@ -363,6 +390,10 @@ betrieben wird; oder
 b.
 
 ein Mangel an tatsächlichem Unterhalt und am Vollzug der zu diesem Zeitpunkt im Übereinkommen aufgestellten Sicherheitsanforderungen besteht;
+
+Luftverkehrsabkommen mit Kuwait
+
+0.748.127.194.76
 
 steht es der Vertragspartei, welche die Inspektion ausführt, zum Zwecke von Artikel 33 des Übereinkommens frei anzunehmen, dass die Anforderungen, unter welchen die Zeugnisse oder Ausweise für dieses Luftfahrzeug oder für die Besatzung
 dieses Luftfahrzeuges ausgestellt oder anerkannt worden sind oder die Anforderungen, unter welchen dieses Luftfahrzeug betrieben wird, nicht den Mindestanforderungen entsprechen oder höher sind als diejenigen, welche in Übereinstimmung mit
@@ -375,12 +406,6 @@ Schlussfolgerungen ziehen.
 8. Jede Vertragspartei behält sich vor, die Betriebsbewilligung eines Luftverkehrsunternehmens oder der Luftverkehrsunternehmen der anderen Vertragspartei sofort
 auszusetzen oder abzuändern für den Fall, dass die erste Vertragspartei aufgrund der
 Rampinspektion, einer Serie von Rampinspektionen, der Verweigerung des Zutritts
-8
-
-Luftverkehrsabkommen mit Kuwait
-
-0.748.127.194.76
-
 für eine Rampinspektion, von Gesprächen oder anderweitig zum Schluss kommt,
 dass dringliche Massnahmen zur Sicherheit des Betriebes eines Luftverkehrsunternehmens erforderlich sind.
 9. Jede in Übereinstimmung mit den Absätzen 4 oder 8 von einer Vertragspartei
@@ -402,6 +427,12 @@ Befreiung von Zollabgaben und anderen Abgaben
 1. Die von dem bezeichneten Luftverkehrsunternehmen einer Vertragspartei auf den
 internationalen Linien eingesetzten Luftfahrzeuge sowie ihre ordentliche Ausrüstung, ihre Ersatzteile, Vorräte an Treib- und Schmierstoffen und Bordvorräte (einschliesslich Lebensmittel, Getränke und Tabak) an Bord solcher Luftfahrzeuge, sind
 beim Eintritt in das Gebiet der anderen Vertragspartei von allen Zollabgaben, Inspektionsgebühren und anderen Abgaben oder Gebühren befreit, vorausgesetzt, dass
+9
+
+0.748.127.194.76
+
+Luftfahrt
+
 diese Ausrüstung und diese Vorräte an Bord der Luftfahrzeuge bleiben, bis sie
 wieder ausgeführt werden.
 2. Vorräte an Treibstoff, Schmierstoffe, Ersatzteile, ordentliche Ausrüstung und
@@ -415,13 +446,7 @@ selbst wenn diese Vorräte auf demjenigen Teil der Reise verbraucht werden, der
 werden. Die vorstehend erwähnten Materialien können unter die Aufsicht oder
 Kontrolle der Zollbehörden gestellt werden.
 3. Die ordentliche Bordausrüstung, Ersatzteile, Flugzeugteile und Vorräte an Treibund Schmierstoffen, die sich an Bord der Luftfahrzeuge einer Vertragspartei befinden, können im Gebiet der anderen Vertragspartei nur mit Zustimmung der Zollbehörden dieser Vertragspartei ausgeladen werden, welche verlangen können, dass
-diese Materialien solange unter ihre Aufsicht gestellt werden, bis sie wieder ausge9
-
-0.748.127.194.76
-
-Luftfahrt
-
-führt werden oder bis darüber in Übereinstimmung mit den Zollvorschriften in
+diese Materialien solange unter ihre Aufsicht gestellt werden, bis sie wieder ausgeführt werden oder bis darüber in Übereinstimmung mit den Zollvorschriften in
 anderer Weise verfügt worden ist.
 4. Die erforderlichen Dokumente, die von den bezeichneten Luftverkehrsunternehmen einer Vertragspartei gebraucht werden, unter Einschluss von Beförderungsscheinen, Luftfrachtbriefen und Werbematerial sowie Fahrzeugen, Material und
 Ausrüstungen, die von den bezeichneten Luftverkehrsunternehmen für geschäftliche
@@ -445,6 +470,12 @@ Benützungsgebühren
 die den bezeichneten Luftverkehrsunternehmen der anderen Vertragspartei von ihren
 zuständigen Behörden auferlegt werden oder zur Belastung zugelassen werden,
 gerecht und vernünftig sind. Sie beruhen auf gesunden Wirtschaftlichkeitsgrundsätzen.
+10
+
+Luftverkehrsabkommen mit Kuwait
+
+0.748.127.194.76
+
 2. Gebühren für die Benützung von Flughäfen, von Flugsicherungseinrichtungen
 oder Dienstleistungen, die eine Vertragspartei den bezeichneten Luftverkehrsunternehmen der anderen Vertragspartei zur Verfügung stellt, sind nicht höher als diejenigen, welche für die Luftfahrzeuge des eigenen Landes, die auf internationalen
 Linien eingesetzt werden, zu entrichten sind.
@@ -458,13 +489,6 @@ zusammensetzt.
 2. Für die Geschäftstätigkeit gilt der Grundsatz des Gegenrechts. Die zuständigen
 Behörden jeder Vertragspartei unternehmen alles, um sicherzustellen, dass die
 Vertretungen der von der anderen Vertragspartei bezeichneten Luftverkehrsunternehmen ihre Tätigkeiten ordnungsgemäss ausüben können.
-
-10
-
-Luftverkehrsabkommen mit Kuwait
-
-0.748.127.194.76
-
 3. Im speziellen räumt jede Vertragspartei den bezeichneten Luftverkehrsunternehmen der anderen Vertragspartei in Übereinstimmung mit ihren Gesetzen und Verordnungen das Recht ein, sich am Verkauf von Beförderungen in seinem Gebiet
 unmittelbar oder mittels Agenten zu beteiligen. Die Luftverkehrsunternehmen sind
 ermächtigt, solche Beförderungen zu verkaufen, und jedermann kann solche Beförderungen in der Währung jenes Gebietes oder in frei konvertierbaren Währungen
@@ -477,38 +501,47 @@ Die bezeichneten Luftverkehrsunternehmen haben das Recht, Einnahmenüberschüsse
 Gepäck, Fracht und Postsendungen stehen, zum amtlichen Kurs umzurechnen und in
 ihr Land zu überweisen. Ist der Zahlungsverkehr zwischen den Vertragsparteien
 durch ein besonderes Abkommen geregelt, so ist dieses anwendbar.
-Art. 17
+Art. 178
 
 Tarife
 
-1. Die Tarife für jede vereinbarte Linie sind in vernünftiger Höhe festzusetzen,
-wobei alle bestimmenden Einflüsse, inbegriffen die Betriebskosten, ein vernünftiger
-Gewinn, die besonderen Merkmale jeder Linie und die Tarife, die durch andere
-Luftverkehrsunternehmen angewandt werden, in Betracht zu ziehen sind.
-2. Die in Absatz 1 dieses Artikels erwähnten Tarife sind wenn möglich in gegenseitigem Einvernehmen durch die bezeichneten Luftverkehrsunternehmen der beiden
-Vertragsparteien und nach Beratung mit den anderen Luftverkehrsunternehmen, die
-ganz oder teilweise dieselbe Strecke betreiben, festzusetzen. Die bezeichneten
-Luftverkehrsunternehmen haben dieses Einvernehmen wenn möglich durch das
-Tariffestsetzungsverfahren des Internationalen Lufttransportverbandes oder einer
-ähnlichen internationalen Organisation zu erreichen.
-3. Die derart festgesetzten Tarife unterliegen der Genehmigung der Luftfahrtbehörden der Vertragsparteien und sind diesen mindestens dreissig (30) Tage vor dem für
-ihr Inkrafttreten vorgesehenen Zeitpunkt zur Genehmigung zu unterbreiten. In
-besonderen Fällen kann diese Frist unter Vorbehalt der Zustimmung der genannten
-Behörden verkürzt werden.
-4. Können sich die bezeichneten Luftverkehrsunternehmen nicht einigen oder
-werden die Tarife durch die Luftfahrtbehörden einer Vertragspartei nicht genehmigt,
-so bemühen sich die Luftfahrtbehörden der beiden Vertragsparteien, den Tarif in
-gegenseitigem Einvernehmen festzusetzen.
-5. Bei Fehlen eines solchen Einvernehmens wird die Meinungsverschiedenheit dem
-in Artikel 23 dieses Abkommens vorgesehenen Schiedsgerichtsverfahren unterworfen.
-6. Die bereits festgesetzten Tarife bleiben in Kraft, bis neue Tarife in Übereinstimmung mit den Bestimmungen dieses Artikels oder des Artikels 23 dieses Abkommens festgesetzt worden sind.
+1. Jede Vertragspartei kann verlangen, dass Tarife für internationale Luftverkehrslinien, die in Übereinstimmung mit diesem Abkommen betrieben werden, ihren
+Luftfahrtbehörden mitgeteilt oder unterbreitet werden.
+2. Ohne die Anwendung des allgemeinen Wettbewerbsrechts im Gebiet jeder Vertragspartei zu beschränken, sind Eingriffe durch die Vertragsparteien beschränkt auf:
+
+8
+
+a.
+
+die Verhinderung von unbilligen Diskriminierungstarifen oder -praktiken;
+
+b.
+
+den Schutz der Konsumentinnen und Konsumenten vor unangemessen hohen oder unangemessen restriktiven Tarifen infolge Missbrauchs einer
+
+Fassung gemäss der Änd. vom 28. Juni 2010, in Kraft getreten durch Notenaustausch am
+23. April 2015 (AS 2015 1373).
 
 11
 
 0.748.127.194.76
-Art. 18
 
 Luftfahrt
+
+marktbeherrschenden Stellung oder infolge von Preisabsprachen unter den
+Luftverkehrsunternehmen; und
+c.
+
+den Schutz der Luftverkehrsunternehmen vor Tarifen, die aufgrund direkter
+oder indirekter staatlicher Subventionen oder Unterstützung künstlich niedrig gehalten werden.
+
+3. Keine Vertragspartei trifft einseitig Vorkehrungen, um die Einführung oder
+Beibehaltung eines Tarifs zu verhindern, der von den bezeichneten Luftverkehrsunternehmen einer Vertragspartei für die Durchführung internationaler Luftverkehrslinien zwischen den Gebieten der Vertragsparteien erhoben oder zur Belastung
+vorgeschlagen wird. Wenn eine Vertragspartei glaubt, dass ein Tarif nicht in Übereinstimmung mit den in diesem Artikel festgeschriebenen Überlegungen steht, kann
+sie Beratungen verlangen und der anderen Vertragspartei innerhalb von vierzehn
+(14) Tagen nach Erhalt der Eingabe die Gründe für ihre Ablehnung mitteilen. Solche
+Beratungen finden spätestens vierzehn (14) Tage nach Erhalt des Begehrens statt.
+Art. 18
 
 Unterbreitung der Flugpläne
 
@@ -539,6 +572,13 @@ Art. 21
 Beratungen
 
 Im Geiste enger Zusammenarbeit beraten sich die Luftfahrtbehörden der Vertragsparteien von Zeit zu Zeit, um sich zu vergewissern, dass die in diesem Abkommen
+
+12
+
+Luftverkehrsabkommen mit Kuwait
+
+0.748.127.194.76
+
 festgehaltenen Grundsätze angewandt und dessen Ziele in befriedigender Weise
 erreicht werden.
 Art. 22
@@ -552,13 +592,6 @@ sobald die beiden Vertragsparteien einander die Erfüllung ihrer betreffenden re
 2. Änderungen des Anhanges zu diesem Abkommen können unmittelbar zwischen
 den Luftfahrtbehörden der Vertragsparteien vereinbart werden und treten in Kraft,
 nachdem sie durch einen Austausch diplomatischer Noten bestätigt worden sind.
-
-12
-
-Luftverkehrsabkommen mit Kuwait
-
-0.748.127.194.76
-
 3. Dieses Abkommen und sein Anhang werden mit jedem mehrseitigen Übereinkommen, das für die beiden Vertragsparteien verbindlich ist, in Übereinstimmung
 gebracht.
 Art. 23
@@ -583,7 +616,13 @@ des Rates der Internationalen Zivilluftfahrt-Organisation ersuchen, die erforder
 4. Die Vertragsparteien verpflichten sich, sich jedem in Anwendung dieses Artikels
 gefällten Entscheid zu unterziehen.
 5. Das Schiedsgericht entscheidet über die Verteilung der aus dem Verfahren entstehenden Kosten.
+
+13
+
+0.748.127.194.76
 Art. 24
+
+Luftfahrt
 
 Kündigung
 
@@ -597,13 +636,7 @@ Art. 25
 Hinterlegung
 
 Dieses Abkommen und spätere Änderungen werden bei der Internationalen Zivilluftfahrt-Organisation hinterlegt.
-
-13
-
-0.748.127.194.76
 Art. 26
-
-Luftfahrt
 
 Inkrafttreten
 
@@ -611,7 +644,7 @@ Dieses Abkommen tritt in Kraft, sobald sich die Vertragsparteien einander die
 Erfüllung ihrer rechtlichen Vorschriften über den Abschluss und das Inkrafttreten
 von Staatsverträgen angezeigt haben.
 Mit dem Inkrafttreten dieses Abkommens wird das Abkommen zwischen der
-Schweiz und Kuwait über den regelmässigen Luftverkehr vom 24. Januar 19686
+Schweiz und Kuwait über den regelmässigen Luftverkehr vom 24. Januar 19689
 aufgehoben.
 Um das zu beurkunden, haben die durch ihre Regierungen entsprechend bevollmächtigten Unterzeichnenden dieses Abkommen unterzeichnet.
 Geschehen in doppelter Urschrift in Montego Bay (Jamaika) am 28. Juni 2010 in
@@ -628,7 +661,7 @@ Laurence Fontana Jungo
 
 Eng. Nabil Al-Zamel
 
-6
+9
 
 14
 

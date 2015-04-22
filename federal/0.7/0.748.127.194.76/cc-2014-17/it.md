@@ -4,8 +4,8 @@ sr: "0.748.127.194.76"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/17"
 title: "Accordo del 28 giugno 2010 tra il Consiglio federale svizzero e il Governo dello Stato del Kuwait concernente i trasporti aerei (con all.)"
 lang: "it"
-version: "2013-09-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/17/20130929/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-17-20130929-it-pdf-a.pdf"
+version: "2015-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/17/20150423/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-17-20150423-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ trasporti aerei
 Concluso il 28 giugno 2010
 Entrato in vigore mediante scambio di note il 29 settembre 2013
 
-(Stato 29 settembre 2013)
+(Stato 23 aprile 2015)
 
 Il Consiglio federale svizzero
 e
@@ -34,6 +34,7 @@ animati dal desiderio di concludere un accordo inteso a stabilire servizi aerei 
 tra i loro territori e oltre;
 hanno designato i loro plenipotenziari che, debitamente autorizzati,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Definizioni
@@ -57,8 +58,7 @@ designata) indica un’impresa di trasporti aerei che una Parte ha designato
 
 RU 2014 131
 1
-Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente
-Raccolta.
+Dal testo originale tedesco.
 2
 RS 0.748.0
 
@@ -178,18 +178,19 @@ dell’altra Parte la necessaria autorizzazione d’esercizio.
 dall’altra Parte provi di essere in grado di adempiere alle condizioni prescritte per
 l’esercizio dei servizi aerei internazionali in virtù delle leggi e dei regolamenti
 applicati abitualmente da dette autorità in conformità con le disposizioni della Convenzione.
-4. Ciascuna Parte ha il diritto di rifiutare di accettare la designazione di un’impresa
-di trasporti aerei e di sospendere o revocare la concessione a detta impresa dei diritti
+
 3
 
 0.748.127.194.76
 
 Aviazione
 
-di cui al paragrafo 2 dell’articolo 2 del presente Accordo, oppure vincolare
-l’esercizio di detti diritti da parte di quest’ultima alle condizioni che reputa necessarie, qualora non avesse la prova che la parte sostanziale della proprietà e il controllo
-effettivo dell’impresa di trasporti aerei appartengano alla Parte che l’ha designata o a
-suoi cittadini.
+4.3 Ciascuna Parte ha il diritto di rifiutare un’autorizzazione d’esercizio di cui al
+paragrafo 2 del presente articolo oppure, nei limiti che essa ritiene necessari, di
+vincolare a condizioni l’esercizio dei diritti definiti nell’articolo 2 del presente
+Accordo, qualora non abbia la prova che le imprese di trasporti aerei hanno la sede
+principale delle loro attività nel territorio della Parte che le ha designate e che sono
+titolari di un certificato di operatore aereo (AOC) valido rilasciato da detta Parte.
 5. L’impresa di trasporti aerei così designata e autorizzata può iniziare a esercitare i
 servizi convenuti in ogni momento, sempre che sia in vigore, per i servizi in questione, una tariffa stabilita conformemente alle disposizioni dell’articolo 17 del
 presente Accordo.
@@ -197,12 +198,25 @@ Art. 6
 
 Revoca e sospensione dell’autorizzazione d’esercizio
 
-1. Ciascuna Parte ha la facoltà di sospendere un’impresa designata dall’esercizio dei
-diritti di cui al paragrafo 2 dell’articolo 2 del presente Accordo, oppure di vincolarla
-alle condizioni che reputa necessarie, se l’impresa designata non si conforma alle
-leggi e ai regolamenti della Parte che le ha accordato i diritti oppure se, in altro
-modo, essa disattende le condizioni prescritte in virtù del presente Accordo per
-l’esercizio dei servizi convenuti.
+1.4 Ciascuna Parte ha il diritto di revocare, sospendere temporaneamente o limitare
+l’autorizzazione per l’esercizio, a opera delle imprese designate dell’altra Parte, dei
+diritti menzionati nell’articolo 2 del presente Accordo, oppure di imporre le condizioni che reputa necessarie per l’esercizio di questi diritti se:
+a.
+
+non ha la prova che dette imprese di trasporti aerei hanno la sede di attività
+principale nel territorio della Parte che le ha designate e che sono titolari di
+un certificato di operatore aereo valido (AOC) rilasciato da detta Parte;
+oppure
+
+b.
+
+dette imprese di trasporti aerei hanno disatteso o gravemente infranto le
+leggi e i regolamenti della Parte che ha accordato i diritti; oppure
+
+c.
+
+dette imprese di trasporti aerei non esercitano i servizi convenuti conformemente alle condizioni prescritte nel presente Accordo.
+
 2. A meno che la sospensione o il condizionamento non siano urgenti al fine di
 evitare altre infrazioni a leggi e regolamenti o non siano dettati da motivi di sicurezza, tale diritto può essere esercitato solamente previa consultazione dell’altra
 Parte.
@@ -216,29 +230,28 @@ Sicurezza dell’aviazione
 riaffermano che i loro obblighi reciproci di proteggere la sicurezza dell’aviazione
 civile contro gli atti di intervento illeciti sono parte integrante del presente Accordo.
 Senza limitare il complesso dei loro diritti e obblighi in virtù del diritto internazionale, le Parti agiscono in particolare conformemente alle disposizioni della Convenzione concernente le infrazioni e taluni altri atti commessi a bordo di aeromobili,
-firmata a Tokyo il 14 settembre 19633, della Convenzione per la repressione della
-cattura illecita di aeromobili, firmata all’Aia il 16 dicembre 19704, della Convenzione per la repressione di atti illeciti contro la sicurezza dell’aviazione civile, firmata a Montreal il 23 settembre 19715, del relativo Protocollo aggiuntivo per la
-repressione degli atti illeciti di violenza negli aeroporti adibiti all’aviazione civile
-internazionale, firmato a Montreal il 24 febbraio 19886, e di ogni altra convenzione
-o protocollo relativi alla sicurezza dell’aviazione civile ai quali le Parti aderiscono.
-2. Le Parti si accordano reciprocamente, su richiesta, tutta l’assistenza necessaria
-per prevenire gli atti di cattura illecita di aeromobili civili e altri atti illeciti diretti
+
 3
 4
-5
-6
 
 4
 
-RS 0.748.710.1
-RS 0.748.710.2
-RS 0.748.710.3
-RS 0.748.710.31
+Nuovo testo giusta la mod. del 28 giu. 2010, in vigore mediante scambio di note del
+23 apr. 2015 (RU 2015 1373).
+Nuovo testo giusta la mod. del 28 giu. 2010, in vigore mediante scambio di note del
+23 apr. 2015 (RU 2015 1373).
 
 Trasporti aerei Acc. con il Kuwait
 
 0.748.127.194.76
 
+firmata a Tokyo il 14 settembre 19635, della Convenzione per la repressione della
+cattura illecita di aeromobili, firmata all’Aia il 16 dicembre 19706, della Convenzione per la repressione di atti illeciti contro la sicurezza dell’aviazione civile, firmata a Montreal il 23 settembre 19717, del relativo Protocollo aggiuntivo per la
+repressione degli atti illeciti di violenza negli aeroporti adibiti all’aviazione civile
+internazionale, firmato a Montreal il 24 febbraio 19888, e di ogni altra convenzione
+o protocollo relativi alla sicurezza dell’aviazione civile ai quali le Parti aderiscono.
+2. Le Parti si accordano reciprocamente, su richiesta, tutta l’assistenza necessaria
+per prevenire gli atti di cattura illecita di aeromobili civili e altri atti illeciti diretti
 contro la sicurezza di detti aeromobili, dei loro passeggeri e membri d’equipaggio,
 degli aeroporti, delle installazioni e dei servizi di navigazione aerea, nonché qualsiasi altra minaccia per la sicurezza dell’aviazione civile.
 3. Nei loro rapporti reciproci, le Parti si conformano alle disposizioni concernenti la
@@ -263,6 +276,23 @@ o di altri atti illeciti diretti contro la sicurezza di detti aeromobili, dei lo
 e membri d’equipaggio, degli aeroporti o degli impianti e dei servizi di navigazione
 aerea, le Parti si aiutano facilitando il traffico reciproco e altri provvedimenti appropriati per porre fine con rapidità e sicurezza a un simile incidente o a una simile
 minaccia di incidente.
+
+5
+6
+7
+8
+
+RS 0.748.710.1
+RS 0.748.710.2
+RS 0.748.710.3
+RS 0.748.710.31
+
+5
+
+0.748.127.194.76
+
+Aviazione
+
 6. Se una Parte ha ragionevole motivo di ritenere che l’altra abbia derogato alle
 disposizioni previste nel presente articolo, la prima Parte può chiedere che siano
 subito avviate consultazioni con quest’altra Parte. Queste consultazioni mirano a
@@ -275,13 +305,7 @@ di garantire che un aeromobile oggetto di una cattura illecita o di altri atti i
 atterrato sul suo territorio venga trattenuto al suolo, a meno che il decollo non si
 renda indispensabile a seguito di motivi superiori di protezione della vita umana.
 Sempre che attuabili, simili misure vanno adottate sulla base di colloqui reciproci.
-
-5
-
-0.748.127.194.76
 Art. 8
-
-Aviazione
 
 Sicurezza dei documenti di viaggio
 
@@ -309,6 +333,13 @@ Passeggeri non ammessi e privi di documenti e persone espulse
 2. A questo scopo, ciascuna Parte si dichiara disposta ad applicare gli standard e le
 raccomandazioni dell’Allegato 9 («Facilitation») della Convenzione concernente i
 passeggeri non ammessi e privi di documenti e le persone espulse, al fine di rafforzare la collaborazione nella lotta alla migrazione illegale.
+
+6
+
+Trasporti aerei Acc. con il Kuwait
+
+0.748.127.194.76
+
 3. Secondo gli obiettivi summenzionati, ciascuna Parte si dichiara disposta a rilasciare o accettare, a seconda dei casi, la lettera relativa a «documenti di viaggio
 fraudolenti, falsificati o contraffatti o a documenti autentici esibiti da impostori»,
 come sancito nell’appendice 9 b) dell’Allegato 9, quando essa agisce in virtù dei
@@ -323,13 +354,6 @@ riconoscere come validi i certificati di navigabilità, i brevetti d’idoneità
 rilasciati o riconosciuti dall’altra Parte e ancora validi, a condizione che le esigenze
 richieste per ottenere questi documenti corrispondano almeno alle esigenze minime
 stabilite in base alla Convenzione.
-
-6
-
-Trasporti aerei Acc. con il Kuwait
-
-0.748.127.194.76
-
 2. Ciascuna Parte può tuttavia rifiutare di riconoscere, per i voli effettuati sopra il
 suo territorio, i brevetti di idoneità e le licenze rilasciati o riconosciuti validi ai
 propri cittadini dall’altra Parte o da un altro Stato.
@@ -360,6 +384,11 @@ b.
 
 sussiste una lacuna a livello di manutenzione effettiva ed esecuzione delle
 esigenze di sicurezza stabilite a quel momento conformemente alla Convenzione,
+7
+
+0.748.127.194.76
+
+Aviazione
 
 la Parte che effettua l’ispezione, in virtù dell’articolo 33 della Convenzione, è libera
 di desumere che le esigenze in base alle quali sono stati rilasciati o riconosciuti i
@@ -373,12 +402,6 @@ rappresentanti di questa o queste imprese di trasporti aerei, l’altra Parte è
 desumere che sussistono seri motivi del genere di quelli menzionati nel paragrafo 6
 del presente articolo e di trarne le conclusioni previste in quel paragrafo.
 8. Ciascuna Parte si riserva il diritto di sospendere o modificare subito l’autorizzazione d’esercizio di un’impresa o delle imprese di trasporti aerei dell’altra Parte nel
-7
-
-0.748.127.194.76
-
-Aviazione
-
 caso in cui la prima Parte, a seguito di un’ispezione o di una serie di ispezioni
 dell’area di traffico, di un accesso negato per un’ispezione dell’area di traffico, di
 consultazioni o altrimenti, giunga alla conclusione che sono necessarie misure
@@ -394,8 +417,7 @@ Leasing
 menzionati nel presente Accordo se non soddisfano le disposizioni degli articoli 7
 (Sicurezza dell’aviazione ) e 10 (Sicurezza tecnica).
 2. Fatto salvo il precedente paragrafo 1, le imprese designate di ciascuna Parte
-possono prendere in leasing aeromobili (oppure aeromobili ed equipaggi) da qualsiasi impresa di trasporti aerei, comprese altre imprese di trasporti aerei, a condizione
-che ciò non permetta all’impresa di trasporti aerei che concede gli aeromobili in
+possono prendere in leasing aeromobili (oppure aeromobili ed equipaggi) da qualsiasi impresa di trasporti aerei, comprese altre imprese di trasporti aerei, a condizione che ciò non permetta all’impresa di trasporti aerei che concede gli aeromobili in
 leasing di esercitare diritti di traffico che non le spettano.
 Art. 12
 
@@ -411,6 +433,12 @@ e parti di aeromobile che sono stati introdotti sul territorio di ciascuna Parte
 dall’impresa designata dell’altra Parte o a suo nome o che sono stati portati a bordo
 di un aeromobile esercitato da una simile impresa designata e che sono impiegati
 soltanto nell’esercizio di servizi aerei internazionali, sono esentati da qualsiasi tassa
+8
+
+Trasporti aerei Acc. con il Kuwait
+
+0.748.127.194.76
+
 ed emolumento, compresi i dazi doganali e le tasse d’ispezione riscossi sul territorio
 della prima Parte, anche se dette riserve sono utilizzate nella parte del viaggio effettuato sopra il territorio della Parte nel quale sono state prese a bordo. Il materiale di
 cui sopra può essere posto sotto la vigilanza o il controllo delle autorità doganali.
@@ -420,12 +448,6 @@ Parte possono essere scaricati sul territorio dell’altra Parte soltanto previa
 materiale sia posto sotto la loro vigilanza fino a che non venga riesportato o fino a
 che per esso non sia stato deciso altrimenti conformemente alle disposizioni doganali.
 4. I documenti necessari alle imprese designate di una Parte, inclusi i titoli di trasporto, le lettere di trasporto aereo e il materiale pubblicitario, nonché i veicoli, il
-8
-
-Trasporti aerei Acc. con il Kuwait
-
-0.748.127.194.76
-
 materiale e le attrezzature utilizzati dalle imprese designate a fini commerciali e
 operativi all’interno dell’aeroporto sono parimenti esentati da qualsiasi dazio doganale, tassa d’ispezione o altra tassa, a condizione che simile materiale e simili attrezzature servano al trasporto dei passeggeri e delle merci.
 Art. 13
@@ -456,6 +478,13 @@ Attività commerciale
 1. Le imprese designate di una Parte hanno il diritto di tenere sul territorio dell’altra
 Parte rappresentanze adeguate che possono comprendere personale amministrativo,
 operativo e tecnico, trasferito o assunto sul posto.
+
+9
+
+0.748.127.194.76
+
+Aviazione
+
 2. Per l’attività commerciale si applica il principio della reciprocità. Le autorità
 competenti di ciascuna Parte prendono tutti i provvedimenti del caso per assicurare
 che le rappresentanze dell’impresa designata dell’altra Parte funzionino in modo
@@ -474,38 +503,49 @@ Le imprese designate hanno il diritto di convertire e trasferire nel loro Paese,
 ufficiale, le eccedenze di introiti realizzate sulle spese locali con il trasporto di
 passeggeri, bagagli, merci e invii postali. Se il traffico dei pagamenti tra le Parti è
 disciplinato da un accordo speciale, questo è applicabile.
-
-9
-
-0.748.127.194.76
-Art. 17
-
-Aviazione
+Art. 179
 
 Tariffe
 
-1. Le tariffe per i servizi convenuti sono fissate a prezzi ragionevoli, tenendo conto
-di tutti gli elementi di valutazione e, in particolare, delle spese d’esercizio, della
-realizzazione di un utile normale, delle caratteristiche particolari presentate da ogni
-servizio aereo e delle tariffe applicate da altre imprese di trasporti aerei.
-2. Le tariffe di cui al paragrafo 1 del presente articolo sono, nella misura del possibile, fissate d’intesa fra le imprese designate delle due Parti e dopo consultazione
-delle altre imprese di trasporti aerei che servono, completamente o parzialmente, la
-stessa linea. Le imprese designate devono raggiungere tale accordo se possibile
-secondo la procedura di allestimento delle tariffe seguita dall’Associazione del
-trasporto aereo internazionale o da un’altra organizzazione internazionale analoga.
-3. Le tariffe così fissate soggiacciono all’approvazione delle autorità aeronautiche
-delle Parti e devono essere loro sottoposte per approvazione almeno trenta (30)
-giorni prima della data prevista per la loro entrata in vigore. In casi speciali tale
-termine può essere ridotto, fatta salva l’approvazione di dette autorità.
-4. Se le imprese designate non riescono a raggiungere un’intesa o se le autorità
-aeronautiche di una Parte non approvano le tariffe, le autorità aeronautiche delle due
-Parti provvedono a fissare la tariffa di comune accordo.
-5. Se il disaccordo persiste, la controversia è sottoposta alla procedura arbitrale
-conformemente all’articolo 23 del presente Accordo.
-6. Le tariffe già fissate restano in vigore fino a quando non vengono stabilite nuove
-tariffe conformemente alle disposizioni del presente articolo o dell’articolo 23 del
-presente Accordo.
+1. Ciascuna Parte può esigere che le tariffe per i servizi aerei internazionali esercitati conformemente al presente Accordo siano notificate o sottoposte alle sue
+autorità aeronautiche.
+2. Senza limitare l’applicazione della normativa generale in materia di concorrenza
+nel territorio di ciascuna Parte, gli interventi delle Parti si limitano a:
+a.
+
+impedire tariffe o pratiche discriminanti inique;
+
+b.
+
+proteggere i consumatori da tariffe esageratamente elevate o eccessivamente
+restrittive ottenute con l’abuso di una posizione dominante o di accordi in
+materia di prezzi tra le imprese; e
+
+c.
+
+proteggere le imprese da tariffe mantenute artificialmente basse grazie a sussidi statali diretti o indiretti o ad aiuti.
+
+3. Nessuna delle Parti intraprende passi unilaterali per impedire l’introduzione o il
+mantenimento di una tariffa riscossa o proposta dalle imprese di trasporti aerei
+designate di una Parte per l’esercizio di servizi aerei internazionali tra i loro territori.
+Se ritiene che una tariffa non sia conforme alle considerazioni enunciate nel presente
+articolo, una Parte può chiedere consultazioni e notificare all’altra le ragioni del
+proprio disaccordo entro un termine di quattordici (14) giorni dal ricevimento della
+domanda. Simili negoziati si svolgono al più tardi quattordici (14) giorni dopo il
+ricevimento della domanda.
+
+9
+
+10
+
+Nuovo testo giusta la mod. del 28 giu. 2010, in vigore mediante scambio di note del
+23 apr. 2015 (RU 2015 1373).
+
+Trasporti aerei Acc. con il Kuwait
+
 Art. 18
+
+0.748.127.194.76
 
 Approvazione degli orari
 
@@ -530,12 +570,6 @@ Protezione dell’ambiente
 
 Le Parti sostengono la necessità di proteggere l’ambiente promuovendo lo sviluppo
 sostenibile dell’aviazione. Relativamente all’esercizio dei servizi aerei tra i rispettivi
-10
-
-Trasporti aerei Acc. con il Kuwait
-
-0.748.127.194.76
-
 territori, le Parti convengono di attenersi ai principi e alle direttive per la protezione
 dell’ambiente emanati dall’Organizzazione dell’aviazione civile internazionale.
 Art. 21
@@ -562,6 +596,12 @@ Composizione delle controversie
 
 1. In caso di controversie fra le Parti sull’interpretazione o l’applicazione del presente Accordo e del suo Allegato, le Parti si impegnano in primo luogo a giungere a
 una soluzione negoziale.
+11
+
+0.748.127.194.76
+
+Aviazione
+
 2. Se non pervengono a un’intesa, le Parti possono sottoporre la vertenza al giudizio
 di persone od organismi oppure, su richiesta di una delle Parti, di un tribunale arbitrale composto di tre membri così designati: ciascuna Parte designa un arbitro e i due
 arbitri procedono alla cooptazione del presidente che dovrà essere cittadino di uno
@@ -581,12 +621,6 @@ Denuncia
 
 Ciascuna Parte può, in ogni momento, informare l’altra della propria intenzione di
 disdire il presente Accordo; la notifica va fatta simultaneamente all’Organizzazione
-11
-
-0.748.127.194.76
-
-Aviazione
-
 dell’aviazione civile internazionale. In tal caso la disdetta ha effetto dopo dodici (12)
 mesi dalla consegna della notifica all’altra Parte, sempre che nel frattempo essa non
 sia stata ritirata di comune accordo. Qualora l’altra Parte non confermasse la notifica, si reputa che essa l’abbia ricevuta dopo quattordici (14) giorni dalla ricezione
@@ -604,7 +638,18 @@ Il presente Accordo entra in vigore non appena le due Parti si sono notificate l
 l’altra l’adempimento delle formalità giuridiche che consentono la conclusione e
 l’entrata in vigore degli accordi internazionali.
 Con l’entrata in vigore del presente Accordo è abrogato l’Accordo del 24 gennaio
-19687 tra la Confederazione Svizzera e il Kuwait concernente i trasporti aerei regolari.
+196810 tra la Confederazione Svizzera e il Kuwait concernente i trasporti aerei regolari.
+
+10
+
+12
+
+[RU 1970 1299, 2001 1660 1691]
+
+Trasporti aerei Acc. con il Kuwait
+
+0.748.127.194.76
+
 In fede di che, i sottoscritti, debitamente incaricati dai rispettivi Governi, hanno
 firmato il presente Accordo.
 Fatto a Montego Bay (Giamaica) il 28 giugno 2010, in doppio esemplare, in lingua
@@ -621,15 +666,11 @@ Laurence Fontana Jungo
 
 Eng. Nabil Al-Zamel
 
-7
-
-12
-
-[RU 1970 1299, 2001 1660 1691]
+13
 
 0.748.127.194.76
 
-Trasporti aerei Acc. con il Kuwait
+Aviazione
 
 Allegato
 
@@ -677,13 +718,7 @@ Canada*
 
 *
 
-Diritti di traffico in 5a libertà verso gli USA (ad eccezione di Washington D.C. e di New
-York) e/o verso il Canada possono essere esercitati solamente via Ginevra e/o Basilea.
-
-13
-
-0.748.127.194.76
-
 14
 
-Aviazione
+Diritti di traffico in 5a libertà verso gli USA (ad eccezione di Washington D.C. e di New
+York) e/o verso il Canada possono essere esercitati solamente via Ginevra e/o Basilea.
