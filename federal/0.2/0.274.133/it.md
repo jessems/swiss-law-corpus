@@ -4,13 +4,14 @@ sr: "0.274.133"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835"
 title: "Convenzione del 25 ottobre 1980 volta a facilitare l'accesso internazionale alla giustizia (con all.)"
 lang: "it"
-version: "2009-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20090529/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20090529-it-pdf-a.pdf"
+version: "2015-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20150423/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20150423-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.274.133
 Traduzione1
+
+0.274.133
 
 Convenzione
 volta a facilitare l’accesso internazionale
@@ -20,7 +21,7 @@ Approvata dall’Assemblea federale il 9 giugno 19942
 Istrumento di ratificazione depositato dalla Svizzera il 28 ottobre 1994
 Entrata in vigore per la Svizzera il 1° gennaio 1995
 
-(Stato 29 maggio 2009)
+(Stato 23 aprile 2015)
 
 Gli Stati firmatari della presente Convenzione,
 animati dal desiderio di agevolare l’accesso internazionale alla giustizia,
@@ -45,17 +46,17 @@ L’articolo 1 si applica alla consulenza giuridica, a condizione che il richied
 presente nello Stato in cui è chiesta la consulenza.
 
 RU 1994 2835, 1995 962; FF 1993 III 1005
+Dal testo originale francese.
+Art. 3 cpv. 1 del DF del 9 giu. 1994 (RU 1994 2807).
+
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
 2
-Art. 3 cpv. 1 del DF del 9 giu. 1994 (RU 1994 2807)
 
 1
 
 0.274.133
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Art. 3
 Ciascuno Stato contraente designa un’Autorità centrale incaricata di accogliere le
@@ -90,7 +91,7 @@ ricevente dello Stato richiesto.
 
 2
 
-Accesso internazionale alla giustizia
+Accesso internazionale alla giustizia. Conv.
 
 0.274.133
 
@@ -131,7 +132,7 @@ domande di patrocinio gratuito in virtù del presente capitolo è anch’esso gr
 
 0.274.133
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Art. 12
 L’istruzione delle domande di patrocinio gratuito avviene d’urgenza.
@@ -173,7 +174,7 @@ merito.
 
 4
 
-Accesso internazionale alla giustizia
+Accesso internazionale alla giustizia. Conv.
 
 0.274.133
 
@@ -224,7 +225,7 @@ semplicemente cautelare, non potrà, in materia civile o commerciale, essere app
 
 0.274.133
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 ai cittadini di uno Stato contraente o alle persone residenti abitualmente in uno Stato
 contraente nel caso in cui non sarebbe applicabile ai cittadini di detto Stato. Qualsiasi
@@ -264,10 +265,10 @@ Convenzione, anche qualora sia fatta la riserva del capoverso 2 dell’articolo 
 
 6
 
-RS 0.274.11
+[CS 12 257. RU 2009 7101]
 RS 0.274.12
 
-Accesso internazionale alla giustizia
+Accesso internazionale alla giustizia. Conv.
 
 0.274.133
 
@@ -312,7 +313,7 @@ diverso da quello oggetto della riserva oppure che hanno abitualmente risieduto 
 
 0.274.133
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Stato che ha fatto la riserva, qualora non esista reciprocità tra lo Stato che ha fatto la
 riserva e lo Stato di cui è cittadino il richiedente l’assistenza giudiziaria.
@@ -382,7 +383,7 @@ I modelli allegati alla presente Convenzione potranno essere emendati mediante
 decisione di una Commissione speciale cui saranno invitati tutti gli Stati contraenti e
 8
 
-Accesso internazionale alla giustizia
+Accesso internazionale alla giustizia. Conv.
 
 0.274.133
 
@@ -425,7 +426,7 @@ Ministero degli Affari Esteri del Regno dei Paesi Bassi.
 
 0.274.133
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Art. 34
 La Convenzione entrerà in vigore il primo giorno del terzo mese civile a contare dal
@@ -488,7 +489,7 @@ le comunicazioni notificate in applicazione dell’articolo 29;
 
 le denunzie di cui all’articolo 35.
 
-Accesso internazionale alla giustizia
+Accesso internazionale alla giustizia. Conv.
 
 0.274.133
 
@@ -505,7 +506,7 @@ preparazione della presente Convenzione in occasione della Sessione.
 
 0.274.133
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Allegato alla Convenzione
 
@@ -535,7 +536,7 @@ Firma e/o timbro
 
 0.274.133
 
-Accesso internazionale alla giustizia
+Accesso internazionale alla giustizia. Conv.
 
 Modulo
 
@@ -592,7 +593,7 @@ Stralciare quanto non fa al caso.
 
 0.274.133
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Allegato alla domanda di patrocinio gratuito
 
@@ -625,7 +626,7 @@ separato(a))
 
 0.274.133
 
-Accesso internazionale alla giustizia
+Accesso internazionale alla giustizia. Conv.
 
 II. Situazione finanziaria
 18. Professione
@@ -690,7 +691,7 @@ capitale d’esercizio ecc.)
 
 0.274.133
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 23. Debiti o altri oneri finanziari
 a.
@@ -738,9 +739,9 @@ esatti.
 
 0.274.133
 
-Accesso internazionale alla giustizia
+Accesso internazionale alla giustizia. Conv.
 
-Campo d'applicazione il 29 maggio 20095
+Campo d’applicazione il 23 aprile 20155
 Stati partecipanti
 
 Ratifica
@@ -751,6 +752,7 @@ successione (S)
 Albania*
 Belarus*
 Bosnia e Erzegovina*
+Brasile*
 Bulgaria*
 Ceca, Repubblica
 Cipro*
@@ -758,10 +760,12 @@ Croazia*
 Estonia*
 Finlandia*
 Francia*
+Kazakistan
 Lettonia*
 Lituania*
 Lussemburgo*
 Macedonia*
+Malta*
 Montenegro
 Paesi Bassi*
 Polonia*
@@ -776,6 +780,7 @@ Svizzera*
 15 ottobre
 18 dicembre
 1° ottobre
+15 novembre
 23 novembre
 3 aprile
 27 luglio
@@ -783,10 +788,12 @@ Svizzera*
 2 febbraio
 13 giugno
 22 dicembre
+29 gennaio
 20 dicembre
 4 agosto
 6 febbraio
 23 settembre
+24 febbraio
 1° marzo
 2 marzo
 10 agosto
@@ -803,6 +810,7 @@ Entrata in vigore
 2007 A
 1997 A
 1993 S
+2011 A
 1999 A
 2001
 2000 A
@@ -810,10 +818,12 @@ Entrata in vigore
 1996 A
 1988
 1982
+2014 A
 1999 A
 2000 A
 2003
 1993 S
+2011 A
 2007 S
 1992
 1992 A
@@ -830,6 +840,7 @@ Entrata in vigore
 1998
 6 marzo
 1992
+1° febbraio 2012
 1° febbraio 2000
 1° luglio
 2001
@@ -837,17 +848,20 @@ Entrata in vigore
 2000
 8 ottobre
 1991
-1° maggio
-1996
+1° maggio 1996
 1° settembre 1988
 1° maggio
 1988
+1° aprile
+2015
 1° marzo
 2000
 1° novembre 2000
 1° maggio
 2003
 8 settembre 1991
+1° maggio
+2011
 3 giugno
 2006
 1° giugno
@@ -860,8 +874,7 @@ Entrata in vigore
 2003
 25 giugno
 1991
-1° maggio
-1988
+1° maggio 1988
 1° maggio
 1988
 1° gennaio 1995
@@ -871,19 +884,20 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
-dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 5
 
+RU 1995 962, 2002 2822, 2005 1143, 2009 3641 e 2015 1289.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 17
 
 0.274.133
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Riserve e dichiarazioni
 Svizzera6
@@ -922,17 +936,17 @@ soltanto difficilmente nello Stato richiedente.
 5. Ad articoli 17 paragrafo 1, 24 e 25
 Conformemente all’articolo 29, la Svizzera dichiara che, in merito agli articoli 17
 paragrafo 1, 24 e 25, la domanda d’exequatur della condanna al pagamento delle spese
-e degli esborsi e i suoi allegati devono essere redatti nella lingua dell’autorità richie6
+e degli esborsi e i suoi allegati devono essere redatti nella lingua dell’autorità richiesta, vale a dire in lingua tedesca, francese o italiana o accompagnate da una traduzione
+6
 
 18
 
 Art. 3 cpv. 3 del DF del 9 giu. 1994 (RU 1994 2807).
 
-Accesso internazionale alla giustizia
+Accesso internazionale alla giustizia. Conv.
 
 0.274.133
 
-sta, vale a dire in lingua tedesca, francese o italiana o accompagnate da una traduzione
 in una di queste lingue, in funzione della regione della Svizzera nella quale la
 domanda deve essere eseguita (cfr. lista delle autorità svizzere qui appresso).
 Elenco delle autorità svizzere
@@ -953,4 +967,4 @@ Berna
 
 20
 
-Procedura civile
+Procedura civile e assistenza giudiziaria

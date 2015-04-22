@@ -4,13 +4,14 @@ sr: "0.274.133"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835"
 title: "Übereinkommen vom 25. Oktober 1980 über den internationalen Zugang zur Rechtspflege (mit Anhang)"
 lang: "de"
-version: "2009-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20090529/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20090529-de-pdf-a.pdf"
+version: "2015-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20150423/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20150423-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.274.133
 Übersetzung1
+
+0.274.133
 
 Übereinkommen
 über den internationalen Zugang zur Rechtspflege
@@ -19,7 +20,7 @@ Von der Bundesversammlung genehmigt am 9. Juni 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 28. Oktober 1994
 Inkrafttreten für die Schweiz am 1. Januar 1995
 
-(Stand am 29. Mai 2009)
+(Stand am 23. April 2015)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in dem Wunsch, den internationalen Zugang zur Rechtspflege zu erleichtern,
@@ -33,20 +34,18 @@ Angehörige eines Vertragsstaats und Personen, die ihren gewöhnlichen Aufenthal
 einem Vertragsstaat haben, werden zur unentgeltlichen Rechtspflege in Zivil- und
 Handelssachen in jedem Vertragsstaat unter denselben Voraussetzungen zugelassen
 wie Angehörige dieses Staates, die dort ihren gewöhnlichen Aufenthalt haben.
-Personen, auf die Absatz 1 keine Anwendung findet, die jedoch früher ihren
-gewöhnlichen Aufenthalt in einem Vertragsstaat hatten, in dem ein gerichtliches
-Verfahren anhängig ist oder anhängig gemacht werden soll, werden gleichwohl
-unter den in Absatz 1 vorgesehenen Voraussetzungen zur unentgeltlichen Rechtspflege zugelassen, wenn der geltend gemachte Anspruch mit dem früheren gewöhnlichen Aufenthalt in diesem Staat in Zusammenhang steht.
+Personen, auf die Absatz 1 keine Anwendung findet, die jedoch früher ihren gewöhnlichen Aufenthalt in einem Vertragsstaat hatten, in dem ein gerichtliches Verfahren anhängig ist oder anhängig gemacht werden soll, werden gleichwohl unter
+den in Absatz 1 vorgesehenen Voraussetzungen zur unentgeltlichen Rechtspflege
+zugelassen, wenn der geltend gemachte Anspruch mit dem früheren gewöhnlichen
+Aufenthalt in diesem Staat in Zusammenhang steht.
 In Staaten, in denen die unentgeltliche Rechtspflege in verwaltungs-, sozial- oder
 steuerrechtlichen Verfahren gewährt wird, findet dieser Artikel auf Angelegenheiten
 Anwendung, die vor die hierfür zuständigen Gerichte gebracht werden.
-Art. 2
-Artikel 1 findet auf die unentgeltliche Rechtsberatung Anwendung, wenn sich der
-Antragsteller in dem Staat aufhält, in dem sie beantragt wird.
+
 AS 1994 2835, 1995 962; BBl 1993 III 1261
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung
+entsprechenden Ausgabe dieser Sammlung.
 2
 Art. 3 Abs. 1 des BB vom 9. Juni 1994 (AS 1994 2807).
 
@@ -54,8 +53,11 @@ Art. 3 Abs. 1 des BB vom 9. Juni 1994 (AS 1994 2807).
 
 0.274.133
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
+Art. 2
+Artikel 1 findet auf die unentgeltliche Rechtsberatung Anwendung, wenn sich der
+Antragsteller in dem Staat aufhält, in dem sie beantragt wird.
 Art. 3
 Jeder Vertragsstaat bestimmt eine zentrale Behörde, welche die ihr nach diesem
 Übereinkommen übermittelten Anträge auf Bewilligung der unentgeltlichen Rechtspflege entgegennimmt und das Weitere veranlasst.
@@ -77,18 +79,19 @@ ist. Ihm sind alle notwendigen Schriftstücke beizufügen; dem ersuchten Staat b
 vorbehalten, erforderlichenfalls ergänzende Angaben oder Schriftstücke zu verlangen.
 Jeder Vertragsstaat kann erklären, dass seine zentrale Empfangsbehörde auch Anträge entgegennimmt, die ihr auf anderem Weg oder in anderer Weise übermittelt
 werden.
+
+2
+
+Internationaler Zugang zur Rechtspflege. Übereink.
+
+0.274.133
+
 Art. 6
 Die Übermittlungsbehörde ist dem Antragsteller behilflich, um sicherzustellen, dass
 der Antrag alle Schriftstücke und Angaben umfasst, die nach Kenntnis dieser Behörde für seine Beurteilung notwendig sind. Sie prüft, ob die Formerfordernisse erfüllt sind.
 Die Übermittlungsbehörde kann die Weiterleitung des Antrags ablehnen, falls sie
 ihn für offensichtlich unbegründet hält.
 Sie ist dem Antragsteller gegebenenfalls beim Beschaffen einer kostenlosen Übersetzung der Schriftstücke behilflich.
-2
-
-Internationaler Zugang zur Rechtspflege
-
-0.274.133
-
 Sie beantwortet Anfragen, mit denen die zentrale Empfangsbehörde des ersuchten
 Staates ergänzende Angaben verlangt.
 Art. 7
@@ -110,19 +113,19 @@ Rechtspflege oder veranlasst das Erforderliche, damit die zuständige Behörde d
 ersuchten Staates über den Antrag entscheiden kann.
 Sie leitet Anfragen, mit denen ergänzende Angaben verlangt werden, an die Übermittlungsbehörde weiter und unterrichtet diese über Schwierigkeiten bei der Prüfung
 des Antrags sowie über die getroffene Entscheidung.
+
+3
+
+0.274.133
+
+Zivilprozess und Rechtshilfe
+
 Art. 9
 Hat die Person, die unentgeltliche Rechtspflege begehrt, ihren Aufenthalt nicht in
 einem Vertragsstaat, so kann sie den Antrag auf dem konsularischen Weg einreichen; alle sonstigen Übermittlungswege, die ihr zur Einreichung des Antrags bei der
 zuständigen Behörde des ersuchten Staates offen stehen, bleiben unberührt.
 Jeder Vertragsstaat kann erklären, dass seine zentrale Empfangsbehörde auch Anträge entgegennimmt, die ihr auf anderem Weg oder in anderer Weise übermittelt
 werden.
-
-3
-
-0.274.133
-
-Zivilrechtspflege
-
 Art. 10
 Alle nach diesem Kapitel übermittelten Schriftstücke sind von der Beglaubigung
 oder jeder ähnlichen Förmlichkeit befreit.
@@ -146,18 +149,17 @@ Sicherheitsleistung für die Prozesskosten und Vollstreckbarerklärung
 von Kostenentscheidungen
 Art. 14
 Treten natürliche oder juristische Personen, die ihren gewöhnlichen Aufenthalt in
-einem Vertragsstaat haben, vor den Gerichten eines anderen Vertragsstaats als Kläger oder Intervenienten auf, so darf ihnen allein wegen ihrer Eigenschaft als Ausländer oder wegen des Fehlens eines Wohnsitzes oder Aufenthalts in dem Staat, in dem
+einem Vertragsstaat haben, vor den Gerichten eines anderen Vertragsstaats als Klä4
+
+Internationaler Zugang zur Rechtspflege. Übereink.
+
+0.274.133
+
+ger oder Intervenienten auf, so darf ihnen allein wegen ihrer Eigenschaft als Ausländer oder wegen des Fehlens eines Wohnsitzes oder Aufenthalts in dem Staat, in dem
 die Klage erhoben wird, eine Sicherheitsleistung oder Hinterlegung, gleich welcher
 Bezeichnung, nicht auferlegt werden.
 Absatz 1 gilt auch für Vorschüsse, die von den Klägern oder Intervenienten zur
 Deckung der Gerichtskosten einzufordern wären.
-
-4
-
-Internationaler Zugang zur Rechtspflege
-
-0.274.133
-
 Art. 15
 War eine Person nach Artikel 14 oder nach den im Staat der Klageerhebung geltenden Rechtsvorschriften von der Sicherheitsleistung, der Hinterlegung oder der Vorschusspflicht befreit, so wird eine Entscheidung über die Kosten des Verfahrens, die
 in einem Vertragsstaat gegen sie ergangen ist, auf Antrag des Gläubigers in jedem
@@ -189,16 +191,17 @@ c)
 eine beglaubigte Übersetzung dieser Urkunden in die Sprache des ersuchten
 Staates, sofern sie nicht in dieser Sprache abgefasst sind.
 
+5
+
+0.274.133
+
+Zivilprozess und Rechtshilfe
+
 Die zuständige Behörde im ersuchten Staat entscheidet über die Anträge auf Vollstreckbarerklärung, ohne die Parteien anzuhören. Sie beschränkt sich darauf zu prüfen, ob die erforderlichen Schriftstücke vorgelegt worden sind. Auf Ersuchen des
 Antragstellers bestimmt sie die Höhe der Kosten von Bescheinigungen, Übersetzungen und Beglaubigungen; sie gelten als Kosten des Rechtsstreits. Eine Beglaubigung
 oder eine ähnliche Förmlichkeit darf nicht verlangt werden.
 Die Parteien können gegen die Entscheidung der zuständigen Behörde nur die nach
 dem Recht des ersuchten Staates zulässigen Rechtsmittel einlegen.
-5
-
-0.274.133
-
-Zivilrechtspflege
 
 Kapitel III:
 Registerauszüge und Abschriften gerichtlicher Entscheidungen
@@ -224,17 +227,17 @@ wegen eines dort anhängigen Verfahrens namentlich vorgeladen, so darf er wegen
 Handlungen oder Verurteilungen aus der Zeit vor seiner Einreise in den ersuchenden
 Staat dort weder verfolgt noch in Haft gehalten noch einer sonstigen Beschränkung
 seiner persönlichen Freiheit unterworfen werden.
+6
+
+Internationaler Zugang zur Rechtspflege. Übereink.
+
+0.274.133
+
 Der in Absatz 1 vorgesehene Schutz beginnt sieben Tage vor dem für die Vernehmung des Zeugen oder Sachverständigen festgesetzten Zeitpunkt; er endet nach
 Ablauf von sieben Tagen, nachdem der Zeuge oder Sachverständige durch die
 Justizbehörden davon unterrichtet wurde, dass seine Anwesenheit nicht mehr erforderlich ist, vorausgesetzt, dass er während der genannten Frist die Möglichkeit hatte,
 das Hoheitsgebiet zu verlassen, er aber dort geblieben oder nach Verlassen dieses
 Gebiets freiwillig dorthin zurückgekehrt ist.
-
-6
-
-Internationaler Zugang zur Rechtspflege
-
-0.274.133
 
 Kapitel V:
 Allgemeine Bestimmungen
@@ -249,8 +252,7 @@ Dieses Übereinkommen ersetzt zwischen den Staaten, die es ratifiziert haben, di
 Artikel 17–24 der am 17. Juli 19053 in Den Haag unterzeichneten beziehungsweise
 die Artikel 17–26 der am 1. März 19544 in Den Haag unterzeichneten Übereinkunft
 betreffend Zivilprozessrecht, soweit diese Staaten Vertragsparteien einer dieser
-Übereinkünfte sind, und zwar auch dann, wenn ein Vorbehalt nach Artikel 28
-Absatz 2 Buchstabe c angebracht wird.
+Übereinkünfte sind, und zwar auch dann, wenn ein Vorbehalt nach Artikel 28 Absatz 2 Buchstabe c angebracht wird.
 Art. 23
 Zusatzvereinbarungen zu den Übereinkünften von 1905 und 1954, die zwischen
 Vertragsstaaten geschlossen wurden, sind auch auf das vorliegende Übereinkommen
@@ -260,25 +262,25 @@ Art. 24
 Jeder Vertragsstaat kann durch eine Erklärung eine oder mehrere andere als die in
 den Artikeln 7 und 17 vorgesehenen Sprachen bezeichnen, die für die Abfassung
 oder die Übersetzung der an seine zentrale Behörde gerichteten Schriftstücke verwendet werden können.
-Art. 25
-Ein Vertragsstaat mit mehreren Amtssprachen, der aus Gründen seines innerstaatlichen Rechts die in den Artikeln 7 und 17 genannten Schriftstücke nicht für sein
-gesamtes Hoheitsgebiet in einer dieser Sprachen entgegennehmen kann, bezeichnet
-durch eine Erklärung die Sprache, die für die Abfassung oder die Übersetzung der
-Schriftstücke zur Vorlage in bestimmten Teilen seines Hoheitsgebiets verwendet
-werden muss.
 
 3
 4
 
-SR 0.274.11
+[BS 12 277. AS 2009 7101]
 SR 0.274.12
 
 7
 
 0.274.133
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
+Art. 25
+Ein Vertragsstaat mit mehreren Amtssprachen, der aus Gründen seines innerstaatlichen Rechts die in den Artikeln 7 und 17 genannten Schriftstücke nicht für sein
+gesamtes Hoheitsgebiet in einer dieser Sprachen entgegennehmen kann, bezeichnet
+durch eine Erklärung die Sprache, die für die Abfassung oder die Übersetzung der
+Schriftstücke zur Vorlage in bestimmten Teilen seines Hoheitsgebiets verwendet
+werden muss.
 Art. 26
 Ein Vertragsstaat, der aus zwei oder mehr Gebietseinheiten besteht, in denen für die
 in diesem Übereinkommen behandelten Angelegenheiten unterschiedliche Rechtssysteme gelten, kann bei der Unterzeichnung, der Ratifikation, der Annahme, der
@@ -301,6 +303,9 @@ gewöhnlichen Aufenthalt in einem anderen als dem den Vorbehalt anbringenden
 Vertragsstaat haben oder früher dort hatten; dies gilt jedoch nur, wenn zwischen dem
 den Vorbehalt anbringenden Staat und dem Staat, dessen Angehöriger die unentgeltliche Rechtspflege beantragt, keine Gegenseitigkeit besteht.
 Jeder Vertragsstaat kann sich bei der Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt das Recht vorbehalten, folgendes auszuschliessen:
+
+8
+
 a)
 
 die Verwendung des Englischen oder Französischen oder beider Sprachen
@@ -314,34 +319,28 @@ c)
 
 die Anwendung des Kapitels II;
 
+Internationaler Zugang zur Rechtspflege. Übereink.
+
 d)
+
+0.274.133
 
 die Anwendung des Artikels 20.
 
 Hat ein Staat
 e)
 
-8
-
 durch einen Vorbehalt nach Absatz 2 Buchstabe a die Verwendung sowohl
 der englischen als auch der französischen Sprache ausgeschlossen, so kann
 jeder andere von dem Vorbehalt betroffene Staat gegenüber dem den Vorbehalt anbringenden Staat entsprechend verfahren;
 
-Internationaler Zugang zur Rechtspflege
-
-0.274.133
-
 f)
 
-einen Vorbehalt nach Absatz 2 Buchstabe b angebracht, so kann es jeder
-andere Staat ablehnen, Artikel 13 Absatz 2 auf Personen anzuwenden, die
-Angehörige des den Vorbehalt anbringenden Staates sind oder dort ihren
-gewöhnlichen Aufenthalt haben;
+einen Vorbehalt nach Absatz 2 Buchstabe b angebracht, so kann es jeder andere Staat ablehnen, Artikel 13 Absatz 2 auf Personen anzuwenden, die Angehörige des den Vorbehalt anbringenden Staates sind oder dort ihren gewöhnlichen Aufenthalt haben;
 
 g)
 
-einen Vorbehalt nach Absatz 2 Buchstabe c angebracht, so kann es jeder
-andere Staat ablehnen, Kapitel II auf Personen anzuwenden, die Angehörige
+einen Vorbehalt nach Absatz 2 Buchstabe c angebracht, so kann es jeder andere Staat ablehnen, Kapitel II auf Personen anzuwenden, die Angehörige
 des den Vorbehalt anbringenden Staates sind oder dort ihren gewöhnlichen
 Aufenthalt haben.
 
@@ -376,6 +375,13 @@ der Einberufung beigefügte Tagesordnung gesetzt.
 und abstimmenden Vertragsstaaten angenommen; sie treten für alle Vertragsstaaten
 am ersten Tag des siebenten Monats in Kraft, der auf den Tag folgt, an dem der
 Generalsekretär die Änderungen allen Vertragsstaaten mitgeteilt hat.
+
+9
+
+0.274.133
+
+Zivilprozess und Rechtshilfe
+
 Während der in Absatz 2 vorgesehenen Frist kann jeder Vertragsstaat durch eine an
 das Ministerium für Auswärtige Angelegenheiten des Königreichs der Niederlande
 gerichtete schriftliche Notifikation einen Vorbehalt zu der betreffenden Änderung
@@ -383,21 +389,13 @@ anbringen. Ein Staat, der einen solchen Vorbehalt angebracht hat, wird bezüglic
 dieser Änderung bis zur Rücknahme des Vorbehalts wie ein Staat behandelt, der
 nicht Vertragspartei des Übereinkommens ist.
 
-9
-
-0.274.133
-
-Zivilrechtspflege
-
 Kapitel VI:
 Schlussbestimmungen
 Art. 31
 Dieses Übereinkommen liegt für die Staaten zur Unterzeichnung auf, die zum Zeitpunkt der Vierzehnten Tagung der Haager Konferenz für Internationales Privatrecht
 Mitglied der Konferenz waren, sowie für Nichtmitgliedstaaten, die eingeladen
 waren, an der Ausarbeitung des Übereinkommens mitzuwirken.
-Es bedarf der Ratifikation, Annahme oder Genehmigung; die Ratifikations-,
-Annahme- oder Genehmigungsurkunden werden beim Ministerium für Auswärtige
-Angelegenheiten des Königreichs der Niederlande hinterlegt.
+Es bedarf der Ratifikation, Annahme oder Genehmigung; die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Ministerium für Auswärtige Angelegenheiten des Königreichs der Niederlande hinterlegt.
 Art. 32
 Jeder andere Staat kann dem Übereinkommen beitreten.
 Die Beitrittsurkunde wird beim Ministerium für Auswärtige Angelegenheiten des
@@ -408,13 +406,18 @@ Ziffer 2 erwähnten Notifikation keinen Einspruch gegen den Beitritt erhoben hab
 Ein solcher Einspruch kann von einem Mitgliedstaat auch dann erhoben werden,
 wenn er das Übereinkommen nach einem Beitritt ratifiziert, annimmt oder genehmigt. Jeder derartige Einspruch wird dem Ministerium für Auswärtige Angelegenheiten des Königreichs der Niederlande notifiziert.
 Art. 33
-Jeder Staat kann bei der Unterzeichnung, der Ratifikation, der Annahme, der
-Genehmigung oder dem Beitritt erklären, dass sich das Übereinkommen auf alle
-oder auf einzelne der Hoheitsgebiete erstreckt, deren internationale Beziehungen er
-wahrnimmt. Eine solche Erklärung wird wirksam, sobald das Übereinkommen für
-den betreffenden Staat in Kraft tritt.
+Jeder Staat kann bei der Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt erklären, dass sich das Übereinkommen auf alle oder
+auf einzelne der Hoheitsgebiete erstreckt, deren internationale Beziehungen er wahrnimmt. Eine solche Erklärung wird wirksam, sobald das Übereinkommen für den
+betreffenden Staat in Kraft tritt.
 Eine solche Erklärung sowie jede spätere Erstreckung wird dem Ministerium für
 Auswärtige Angelegenheiten des Königreichs der Niederlande notifiziert.
+
+10
+
+Internationaler Zugang zur Rechtspflege. Übereink.
+
+0.274.133
+
 Art. 34
 Das Übereinkommen tritt am ersten Tag des dritten Kalendermonats nach der in den
 Artikeln 31 und 32 vorgesehenen Hinterlegung der dritten Ratifikations-, Annahme-,
@@ -422,16 +425,10 @@ Genehmigungs- oder Beitrittsurkunde in Kraft.
 Danach tritt das Übereinkommen in Kraft
 1.
 
-10
-
 für jeden Staat, der es später ratifiziert, annimmt oder genehmigt oder der
 ihm später beitritt, am ersten Tag des dritten Kalendermonats nach Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde;
 
-Internationaler Zugang zur Rechtspflege
-
 2.
-
-0.274.133
 
 für jedes Hoheitsgebiet oder jede Gebietseinheit, auf die es nach Artikel 26
 oder 33 erstreckt worden ist, am ersten Tag des dritten Kalendermonats nach
@@ -478,12 +475,11 @@ jede Mitteilung nach Artikel 29;
 7.
 
 jede Kündigung nach Artikel 35.
-
 11
 
 0.274.133
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen in Den Haag am 25. Oktober 1980 in französischer und englischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
@@ -497,7 +493,7 @@ diplomatischem Weg eine beglaubigte Abschrift übermittelt wird.
 
 0.274.133
 
-Internationaler Zugang zur Rechtspflege
+Internationaler Zugang zur Rechtspflege. Übereink.
 
 Anhang zu dem Übereinkommen
 
@@ -525,7 +521,7 @@ Unterschrift und/oder Stempel
 
 0.274.133
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 Formular zu dem Übereinkommen
 
@@ -583,7 +579,7 @@ Unzutreffendes streichen
 
 0.274.133
 
-Internationaler Zugang zur Rechtspflege
+Internationaler Zugang zur Rechtspflege. Übereink.
 
 Anhang zu dem Antrag
 auf unentgeltliche Rechtspflege
@@ -618,7 +614,7 @@ Antragstellers
 
 0.274.133
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 II. Finanzielle Lage
 18. Ausgeübter Beruf
@@ -673,7 +669,7 @@ Personen
 
 0.274.133
 
-Internationaler Zugang zur Rechtspflege
+Internationaler Zugang zur Rechtspflege. Übereink.
 
 des Antragstellers
 
@@ -720,9 +716,9 @@ Angaben belehrt worden und erkläre hiermit, dass die obigen Angaben vollständi
 
 0.274.133
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
-Geltungsbereich des Übereinkommens am 29. Mai 20096
+Geltungsbereich des Übereinkommens am 23. April 20156
 Vertragsstaaten
 
 Ratifikation
@@ -732,14 +728,17 @@ Nachfolgeerklärung (N)
 Albanien*
 Belarus*
 Bosnien und Herzegowina*
+Brasilien*
 Bulgarien*
 Estland*
 Finnland*
 Frankreich*
+Kasachstan
 Kroatien*
 Lettland*
 Litauen*
 Luxemburg*
+Malta*
 Mazedonien*
 Montenegro
 Niederlande*
@@ -757,14 +756,17 @@ Zypern*
 15. Oktober
 18. Dezember
 1. Oktober
+15. November
 23. November
 2. Februar
 13. Juni
 22. Dezember
+29. Januar
 23. April
 20. Dezember
 4. August
 6. Februar
+24. Februar
 23. September
 1. März
 2. März
@@ -779,71 +781,75 @@ Zypern*
 3. April
 27. Juli
 
-*
-
 Inkrafttreten
 
 2007 B
+1. Januar
 1997 B
-1993 N
-1999 B
-1996 B
-1988
-1982
-1993 N
-1999 B
-2000 B
-2003
-1993 N
-2007 N
-1992
-1992 B
-2003 B
-1987
-1994
-2001 N
-2003
-1992 N
-1988
-2001
-2000 B
-
-1. Januar
 1. März
+1993 N
 6. März
+2011 B
 1. Februar
+1999 B
+1. Februar
+1996 B
 1. Mai
+1988
 1. September
+1982
 1. Mai
+2014 B
+1. April
+1993 N
 8. Oktober
+1999 B
 1. März
+2000 B
 1. November
+2003
 1. Mai
+2011 B
+1. Mai
+1993 N
 8. September
+2007 N
 3. Juni
+1992
 1. Juni
-1. Dezember
+1992 B
 1. November
+2003 B
+1. November
+1987
 1. Mai
+1994
 1. Januar
-27. April
+2001 N 27. April
+2003
 1. Juni
-25. Juni
+1992 N 25. Juni
+1988
 1. Mai
+2001
 1. Juli
+2000 B
 1. Oktober
 
 2008
 1998
 1992
+2012
 2000
 1996
 1988
 1988
+2015
 1991
 2000
 2000
 2003
+2011
 1991
 2006
 1992
@@ -858,30 +864,31 @@ Inkrafttreten
 2001
 2000
 
-Vorbehalte und Erklärungen.
+*
+
+Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+
+6
+
+AS 1995 962, 2002 2822, 2005 1143, 2009 3641 und AS 2015 1289.
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
+
+18
+
+Internationaler Zugang zur Rechtspflege. Übereink.
+
+0.274.133
 
 Vorbehalte und Erklärungen
 Schweiz7
 1. Zu den Artikeln 3 und 16
 Gemäss Artikel 29 Absatz 1 bezeichnet die Schweiz als Zentralbehörden im Sinne
 der Artikel 3 und 16 des Übereinkommens die nachstehend genannten kantonalen
-6
-7
-
-18
-
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
-Art. 3 Abs. 3 des BB vom 9. Juni 1994 (AS 1994 2807)
-
-Internationaler Zugang zur Rechtspflege
-
-0.274.133
-
 Behörden. Aus dem Ausland stammende Gesuche um Erteilung der unentgeltlichen
 Prozessführung oder Anträge auf Vollstreckbarerklärungen von Kostenentscheiden
 werden nebst den genannten Zentralbehörden auch vom Eidgenössischen Justiz- und
@@ -906,6 +913,17 @@ je nachdem in welchem Teil der Schweiz das Gesuch zu erledigen ist (s. nachstehe
 der Sprache der ersuchten Behörde abgefasst oder von einer Übersetzung in eine andere als diese Sprache begleitet werden, können auch dann zurückgewiesen werden,
 wenn eine Übersetzung in die Sprache der ersuchten Behörde im ersuchenden Staat
 nur schwer erhältlich ist.
+
+7
+
+Art. 3 Abs. 3 des BB vom 9. Juni 1994 (AS 1994 2807)
+
+19
+
+0.274.133
+
+Zivilprozess und Rechtshilfe
+
 5. Zu Artikel 17 Absatz 1, Artikel 24 und 25
 Gemäss Artikel 29 erklärt die Schweiz zu den Artikeln 17 Absatz 1, 24 und 25, dass
 Gesuche um Vollstreckbarerklärung von Kostenentscheiden und deren Beilagen in
@@ -913,13 +931,6 @@ der Sprache der ersuchten Behörde, d. h. auf deutsch, französisch oder italien
 abgefasst oder mit einer Übersetzung in eine dieser Sprachen versehen sein müssen,
 je nachdem in welchem Teil der Schweiz das Gesuch zu erledigen ist
 (s. nachstehende Liste der schweizerischen Behörden).
-
-19
-
-0.274.133
-
-Zivilrechtspflege
-
 Liste der schweizerischen Behörden
 a) kantonale Zentralbehörden
 Eine aktualisierte Liste der kantonalen Zentralebehörden mit den vollständigen
