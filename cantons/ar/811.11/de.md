@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.11"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2014-10-21"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.11/versions/867/show_as_json"
+version: "2015-04-24"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.11/versions/906/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1951"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesundheitsgesetz
 
-vom 11.12.2007 (Stand 21.10.2014)
+vom 11.12.2007 (Stand 24.04.2015)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -188,6 +188,17 @@ verordnet:
 
 <sup>1</sup> Der Gesundheitsunterricht gemäss Art. 18 Gesundheitsgesetz umfasst namentlich den Unterricht über gesunde Ernährungs- und Lebensweise, Bewegung, natürliche Heilmethoden, psychische Gesundheit, Sexualkunde, Zahnhygiene sowie Ursachen und Folgen des Suchtmittelkonsums.
 
+# (4a.) IVa. Vergütung ärztlicher Todesbescheinigungen \*
+
+###### Art. 18a \*
+
+<sup>1</sup> Das Departement Gesundheit vergütet Todesbescheinigungen von ambulant tätigen Ärztinnen und Ärzten mit Fr. 50.-.
+
+<sup>2</sup> Ärztinnen und Ärzte sind ambulant tätig, wenn sie
+
+- a) als Leistungserbringer nach Art. 36 des Bundesgesetzes über die Krankenversicherung[^27] zugelassen sind,
+- b) in nach Art. 36a des Bundesgesetzes über die Krankenversicherung zugelassenen Einrichtungen arbeiten.
+
 # (5.) V. Schlussbestimmungen
 
 ###### Art. 19 Frist
@@ -221,6 +232,8 @@ Lf. Nr. / Abl. 1061
 | 13.12.2011 | 01.01.2012 | Art. 4 | aufgehoben | 1200 / 2011, S. 1452 |
 | 13.12.2011 | 01.01.2012 | Art. 7 Abs. 1, b) | aufgehoben | 1200 / 2011, S. 1452 |
 | 21.10.2014 | 21.10.2014 | Art. 2 | aufgehoben | 1275 / 2014, S. 1116 |
+| 21.04.2015 | 24.04.2015 | Titel 4a. | eingefügt | 1286 / 2015, S. 492 |
+| 21.04.2015 | 24.04.2015 | Art. 18a | eingefügt | 1286 / 2015, S. 492 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -241,6 +254,8 @@ Lf. Nr. / Abl. 1061
 | Art. 17 Abs. 4 | 13.04.2010 | 01.05.2010 | geändert | 1152 / 2010, S. 430 |
 | Art. 17 Abs. 5 | 15.12.2009 | 01.05.2010 | eingefügt | 1146 / 2009, S. 1673 |
 | Art. 17 Abs. 5 | 13.04.2010 | 01.05.2010 | aufgehoben | 1152 / 2010, S. 430 |
+| Titel 4a. | 21.04.2015 | 24.04.2015 | eingefügt | 1286 / 2015, S. 492 |
+| Art. 18a | 21.04.2015 | 24.04.2015 | eingefügt | 1286 / 2015, S. 492 |
 
 [^1]: bGS 811.1
 [^2]: Art. 39 lit. c Organisationsgesetz (bGS 142.12) und Art. 44 Abs. 4 Organisationsverordnung (bGS 142.121)
@@ -268,3 +283,4 @@ Lf. Nr. / Abl. 1061
 [^24]: Vgl. Art. 8 Abs. 3 Gesundheitsgesetz
 [^25]: Vgl. Art. 16 Abs. 2 Gesundheitsgesetz
 [^26]: Vgl. Art. 17 Gesundheitsgesetz
+[^27]: KVG (SR 832.10)
