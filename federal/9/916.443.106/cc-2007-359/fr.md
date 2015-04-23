@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150417/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150417-fr-pdf-a.pdf"
+version: "2015-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150424/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150424-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 17 avril 2015)
+du 16 mai 2007 (Etat le 24 avril 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -219,13 +219,10 @@ Catégorie
 
 Texte législatif de l’UE
 
-1. artiodactyles,
-périssodactyles (sans
-équidés) et proboscidiens
-vivants; viandes fraîches
-provenant d’artiodactyles,
-de périssodactyles,
-d’équidés et de
+1. artiodactyles, périssodactyles (sans équidés) et
+proboscidiens vivants;
+viandes fraîches provenant
+d’artiodactyles, de périssodactyles, d’équidés et de
 proboscidiens; abeilles et
 bourdons
 
@@ -237,7 +234,7 @@ viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73 du
 20.3.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 1044/2013, JO L 284 du 26.10.2013, p. 12.
+2015/604, JO L 100 du 17.4.2015, p. 60.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -249,7 +246,7 @@ relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
-2014/891/UE, JO L 353 du 10.12.2014, p. 17.
+2014/355/UE, JO L 175 du 14.6.2014, p. 32.
 
 20
 
@@ -267,13 +264,13 @@ du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
 15 mai 2014 (RO 2014 1209), du 26 mai 2014 (RO 2014 1265), du 12 juin 2014
 (RO 2014 1711), du 30 juil. 2014 (RO 2014 2469), du 15 sept. 2014 (RO 2014 3017), du
 24 sept. 2014 (RO 2014 3139), du 7 oct. 2014 (RO 2014 3191), du 10 nov. 2014
-(RO 2014 4051), du 2 déc. 2014 (RO 2014 4413), du 10 déc. 2014 (RO 2014 4679),
-du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014 (RO 2014 4517), du 17 déc. 2014
-(RO 2015 43), du 9 fév. 2015 (RO 2015 561), du 10 fév. 2015 (RO 2015 565), du
-17 fév. 2015 (RO 2015 633), du 26 fév. 2015, en vigueur depuis le 28 dév. 2015
-(RO 2015 725), du 5 mars 2015 (RO 2015 793), du 13 mars 2015 (RO 2015 931), du
-31 mars 2015 (RO 2015 1011), du 1er avr. 2015 (RO 2015 1047), du 13 avr. 2015
-(RO 2015 1107) et du 15 avr. 2015, en vigueur depuis le 17 avr. 2015 (RO 2015 1141).
+(RO 2014 4051), du 10 déc. 2014 (RO 2014 4679), du 17 déc. 2014 (RO 2014 4683), du
+4 déc. 2014 (RO 2014 4517), du 17 déc. 2014 (RO 2015 43), du 9 fév. 2015 (RO 2015
+561), du 10 fév. 2015 (RO 2015 565), du 17 fév. 2015 (RO 2015 633), du 26 fév. 2015,
+en vigueur depuis le 28 dév. 2015 (RO 2015 725), du 5 mars 2015 (RO 2015 793), du
+13 mars 2015 (RO 2015 931), du 1er avr. 2015 (RO 2015 1047), du 13 avr. 2015
+(RO 2015 1107), du 15 avr. 2015 (RO 2015 1141) et du 22 avr. 2015, en vigueur depuis
+le 24 avr. 2015 (RO 2015 1211).
 
 916.443.106
 
@@ -757,7 +754,7 @@ viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73 du
 20.3.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 1218/2014, JO L 329 du 14.11.2014, p. 20.
+2015/604, JO L 100 du 17.4.2015, p. 60.
 Décision 2005/290/CE de la Commission du 4 avril 2005
 établissant des certificats simplifiés pour l’importation de
 sperme de l’espèce bovine et de viandes fraîches de l’espèce

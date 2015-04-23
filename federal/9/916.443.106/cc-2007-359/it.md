@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150417/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150417-it-pdf-a.pdf"
+version: "2015-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150424/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150424-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 17 aprile 2015)
+del 16 maggio 2007 (Stato 24 aprile 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -219,15 +219,15 @@ Testo normativo dell’UE
 (senza equidae) e proboscidati; carni fresche di animali
 dell’ordine artiodattili,
 perissodattili e proboscidati
-e della famiglia equidae;
-api e bombi
+e della famiglia equidae; api
+e bombi
 
 Regolamento (UE) n. 206/2010 della Commissione, del
 12 marzo 2010, che istituisce elenchi di paesi terzi, territori o
 loro parti autorizzati a introdurre nell’Unione europea determinati animali e carni fresche e che definisce le condizioni di
 certificazione veterinaria, GU L 73 del 20.3.2010, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
-n. 1044/2013, GU L 284 del 26.10.2013, pag. 12.
+2015/604, GU L 100 del 17.4.2015, pag. 60.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una
@@ -240,7 +240,7 @@ Decisione 2011/163/UE della Commissione, del
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata da ultimo dalla decisione di esecuzione
-2014/891/UE, GU L 353 del 10.12.2014, pag. 17.
+2014/355/UE, GU L 175 del 14.6.2014, pag. 32.
 
 20
 
@@ -257,13 +257,13 @@ del 29 nov. 2012 (RU 2012 6883), del 28 feb. 2013 (RU 2013 801), del 26 mar. 201
 18 feb. 2014 (RU 2014 509), del 13 mar. 2014 (RU 2014 705), del 15 mag. 2014 (RU
 2014 1209), del 26 mag. 2014 (RU 2014 1265), del 12 giu. 2014 (RU 2014 1711), del 30
 lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU 2014
-3139), del 7 ott. 2014 (RU 2014 3191), del 10 nov. 2014 (RU 2014 4051), del 2 dic. 2014
-(RU 2014 4413), del 10 dic. 2014 (RU 2014 4679), del 17 dic. 2014 (RU 2014 4683), del
-4 dic. 2014 (RU 2014 4517), del 17 dic. 2014 (RU 2015 43), del 9 feb. 2015 (RU 2015
-561), del 10 feb. 2015, (RU 2015 565), del 17 feb. 2015 (RU 2015 633), del 26 feb. 2015
-(RU 2015 725), del 5 mar. 2015 (RU 2015 793), del 13 mar. 2015 (RU 2015 931), del
-31 mar. 2015 (RU 2015 1011), del 1° apr. 2015 (RU 2015 1047), del 13 apr. 2015 (RU
-2015 1107) e del 15 apr. 2015, in vigore dal 17 apr. 2015 (RU 2015 1141).
+3139), del 7 ott. 2014 (RU 2014 3191), del 10 nov. 2014 (RU 2014 4051), del 10 dic.
+2014 (RU 2014 4679), del 17 dic. 2014 (RU 2014 4683), del 4 dic. 2014 (RU 2014 4517),
+del 17 dic. 2014 (RU 2015 43), del 9 feb. 2015 (RU 2015 561), del 10 feb. 2015, (RU
+2015 565), del 17 feb. 2015 (RU 2015 633), del 26 feb. 2015 (RU 2015 725), del 5 mar.
+2015 (RU 2015 793), del 13 mar. 2015 (RU 2015 931), del 1° apr. 2015 (RU 2015 1047),
+del 13 apr. 2015 (RU 2015 1107), del 15 apr. 2015 (RU 2015 1141) e del 22 apr. 2015, in
+vigore dal 24 apr. 2015 (RU 2015 1211).
 
 916.443.106
 
@@ -716,27 +716,25 @@ perissodattili, proboscidati e
 della famiglia equidae; api e
 bombi
 
-Direttiva 2004/68/CE del Consiglio, del 26 aprile 2004,
-che stabilisce norme di polizia sanitaria per le importazioni e
-il transito nella Comunità di determinati ungulati vivi,
-che modifica le direttive 90/426/CEE e 92/65/CEE e che
-abroga la direttiva 72/462/CEE, GU L 139 del 30.4.2004,
-pag. 321;
+Direttiva 2004/68/CE del Consiglio, del 26 aprile 2004, che
+stabilisce norme di polizia sanitaria per le importazioni e il
+transito nella Comunità di determinati ungulati vivi, che
+modifica le direttive 90/426/CEE e 92/65/CEE e che abroga la
+direttiva 72/462/CEE, GU L 139 del 30.4.2004, pag. 321;
 modificata in ultimo dalla decisione di esecuzione
 2012/253/UE, GU L 125 del 12.5.2012, pag. 51.
 Regolamento (UE) n. 206/2010 della Commissione, del
-12 marzo 2010, che istituisce elenchi di paesi terzi, territori
-o loro parti autorizzati a introdurre nell’Unione europea
+12 marzo 2010, che istituisce elenchi di paesi terzi, territori o
+loro parti autorizzati a introdurre nell’Unione europea
 determinati animali e carni fresche e che definisce le
 condizioni di certificazione veterinaria, GU L 73 del 20.3.2010,
 pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 1218/2014, GU L 329 del 14.11.2014, pag. 20.
+2015/604, GU L 100 del 17.4.2015, pag. 60.
 Decisione 2005/290/CE della Commissione, del 4 aprile 2005,
 che stabilisce certificati semplificati per l’importazione di
 sperma della specie bovina e di carni fresche della specie
-porcina provenienti dal Canada e recante modifica della
-decisione 2004/639/CE, GU L 93 del 12.4.2005, pag. 34;
+porcina provenienti dal Canada e recante modifica della decisione 2004/639/CE, GU L 93 del 12.4.2005, pag. 34;
 modificata in ultimo dalla decisione di esecuzione
 2011/630/UE, GU L 247 del 24.9.2011, pag. 32.
 
