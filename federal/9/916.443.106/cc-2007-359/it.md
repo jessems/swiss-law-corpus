@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150424/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150424-it-pdf-a.pdf"
+version: "2015-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150425/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150425-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 24 aprile 2015)
+del 16 maggio 2007 (Stato 25 aprile 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -262,8 +262,8 @@ lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU 
 del 17 dic. 2014 (RU 2015 43), del 9 feb. 2015 (RU 2015 561), del 10 feb. 2015, (RU
 2015 565), del 17 feb. 2015 (RU 2015 633), del 26 feb. 2015 (RU 2015 725), del 5 mar.
 2015 (RU 2015 793), del 13 mar. 2015 (RU 2015 931), del 1° apr. 2015 (RU 2015 1047),
-del 13 apr. 2015 (RU 2015 1107), del 15 apr. 2015 (RU 2015 1141) e del 22 apr. 2015, in
-vigore dal 24 apr. 2015 (RU 2015 1211).
+del 13 apr. 2015 (RU 2015 1107), del 15 apr. 2015 (RU 2015 1141), del 22 apr. 2015 (RU
+2015 1211) e del 23 apr. 2015, in vigore dal 25 apr. 2015 (RU 2015 1215).
 
 916.443.106
 
@@ -324,7 +324,7 @@ importazioni e il transito nella Comunità di pollame e
 prodotti a base di pollame e che definisce le condizioni di
 certificazione veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
-2015/526, GU L 84 del 28.3.2015, pag. 30.
+2015/608, GU L 101 del 18.4.2015, pag. 1.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
@@ -820,11 +820,11 @@ e selvaggina da penna selvatica; uova e ovoprodotti
 Regolamento (CE) n. 798/2008 della Commissione,
 dell’8 agosto 2008, che istituisce un elenco di paesi terzi,
 loro territori, zone o compartimenti da cui sono consentiti le
-importazioni e il transito nella Comunità di pollame e
-prodotti a base di pollame e che definisce le condizioni di
-certificazione veterinaria, GU L 226 del 23.8.2008, pag. 1;
+importazioni e il transito nella Comunità di pollame e prodotti
+a base di pollame e che definisce le condizioni di certificazione
+veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
-2015/526, GU L 84 del 28.3.2015, pag. 30.
+2015/608, GU L 101 del 18.4.2015, pag. 1.
 
 8. embrioni di bovini
 

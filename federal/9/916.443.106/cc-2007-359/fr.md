@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150424/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150424-fr-pdf-a.pdf"
+version: "2015-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150425/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150425-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 24 avril 2015)
+du 16 mai 2007 (Etat le 25 avril 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -269,8 +269,8 @@ du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
 561), du 10 fév. 2015 (RO 2015 565), du 17 fév. 2015 (RO 2015 633), du 26 fév. 2015,
 en vigueur depuis le 28 dév. 2015 (RO 2015 725), du 5 mars 2015 (RO 2015 793), du
 13 mars 2015 (RO 2015 931), du 1er avr. 2015 (RO 2015 1047), du 13 avr. 2015
-(RO 2015 1107), du 15 avr. 2015 (RO 2015 1141) et du 22 avr. 2015, en vigueur depuis
-le 24 avr. 2015 (RO 2015 1211).
+(RO 2015 1107), du 15 avr. 2015 (RO 2015 1141), du 22 avr. 2015 (RO 2015 1211) et du
+23 avr. 2015, en vigueur depuis le 25 avr. 2015 (RO 2015 1215).
 
 916.443.106
 
@@ -333,7 +333,7 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-2015/526, JO L 84 du 28.3.2015, p. 30.
+2015/608, JO L 101 du 18.4.2015, p. 1.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
@@ -847,12 +847,14 @@ plumes sauvage, œufs et
 ovoproduits
 
 Règlement (CE) no 798/2008 de la Commission du 8 août 2008
-établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de
-volailles peuvent être importés dans la Communauté et transiter
-par celle-ci ainsi que les règles en matière de certification
-vétérinaire, JO L 226 du 23.8.2008, p. 1;
+établissant une liste des pays tiers, territoires, zones ou
+compartiments en provenance desquels les volailles et les
+produits de volailles peuvent être importés dans la
+Communauté et transiter par celle-ci ainsi que les règles en
+matière de certification vétérinaire, JO L 226 du 23.8.2008,
+p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-2015/526, JO L 84 du 28.3.2015, p. 30.
+2015/608, JO L 101 du 18.4.2015, p. 1.
 
 8. embryons d’animaux de
 l’espèce bovine
