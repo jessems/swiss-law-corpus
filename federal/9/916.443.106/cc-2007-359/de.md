@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2015-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150424/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150424-de-pdf-a.pdf"
+version: "2015-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150425/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150425-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 24. April 2015)
+vom 16. Mai 2007 (Stand am 25. April 2015)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -261,8 +261,8 @@ vom 24. Sept. 2014 (AS 2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 10. Nov.
 Febr. 2015 (AS 2015 561), vom 10. Febr. 2015 (AS 2015 565), vom 17. Febr. 2015 (AS
 2015 633), vom 26. Febr. 2015 (AS 2015 725), vom 5. März 2015 (AS 2015 793), vom
 13. März 2015 (AS 2015 931), vom 1. April 2015 (AS 2015 1047), vom 13. April 2015
-(AS 2015 1107), vom 15. April 2015 (AS 2015 1141) und vom 23. April 2015, in Kraft
-seit 24. April 2015 (AS 2015 1211).
+(AS 2015 1107), vom 15. April 2015 (AS 2015 1141), vom 23. April 2015 (AS 2015
+1211) und 23. April 2015, in Kraft seit 25. April 2015 (AS 2015 1215).
 
 916.443.106
 
@@ -317,7 +317,7 @@ und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-2015/526, ABl. L 84 vom 28.3.2015, S. 30.
+2015/608, ABl. L 101 vom 18.4.2015, S. 1.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
@@ -424,9 +424,10 @@ Kategorie
 
 EU-Erlass
 
-12. Landschnecken, Froschschenkel, Gelatine, Honig
-und Gelee Royal zum
-menschlichen Verzehr
+12. Landschnecken,
+Froschschenkel, Gelatine,
+Honig und Gelee Royal
+zum menschlichen Verzehr
 
 Entscheidung 2003/812/EG der Kommission vom 17. November 2003 zur Festlegung der Listen von Drittländern, aus denen
 die Mitgliedstaaten die Einfuhr von bestimmten Erzeugnissen
@@ -801,7 +802,9 @@ zuletzt geändert durch Durchführungsbeschluss 2014/332/EU,
 ABl. L 167 vom 4.6.2014, S. 52.
 
 7. Geflügel; Eintagsküken;
-Bruteier; spezifiziert pathogenfreie Eier; Fleisch, Hackfleisch und Separatorenfleisch von Geflügel,
+Bruteier; spezifiziert
+pathogenfreie Eier; Fleisch,
+Hackfleisch und Separatorenfleisch von Geflügel,
 einschliesslich Laufvögeln
 und Wildgeflügel; Eier und
 Eiprodukte
@@ -814,7 +817,7 @@ und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-2015/526, ABl. L 84 vom 28.3.2015, S. 30.
+2015/608, ABl. L 101 vom 18.4.2015, S. 1.
 
 8. Rinderembryonen
 
