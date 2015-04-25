@@ -3,237 +3,174 @@ jurisdiction: "AI"
 number: "916.500"
 title: "Alpgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/2805/de"
+version: "2015-04-26"
+source: "https://ai.clex.ch/api/de/texts_of_law/916.500/versions/1479/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/906"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-1
 
 916.500
 
 Alpgesetz
-vom 30. April 19951
 
-Die Landsgemeinde des Kantons Appenzell I. Rh.,
-gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+vom 30.04.1995 (Stand 26.04.2015)
+
+Die Landsgemeinde des Kantons Appenzell I.Rh.,
+
+gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
 
-l. Allgemeines
+# l. Allgemeines
 
-Art. 1
-Dieses Gesetz bezweckt den Schutz und die Erhaltung des Alpgebietes als Lebensund Erholungsraum für Menschen, Tiere und Pflanzen sowie die Sicherung einer
-geordneten Bewirtschaftung. Zudem regelt es die touristische Nutzung und die Verbesserung der alpwirtschaftlichen Betriebsverhältnisse. Den allgemeinen Interessen
-der Umwelt, insbesondere der Erhaltung des Grundwassers und der damit verbundenen Trinkwasserversorgung sowie dem Schutze der Natur unter Wahrung des
-Landschaftsbildes ist Rechnung zu tragen.
+###### Art. 1 Zweck
 
-Zweck
+<sup>1</sup> Dieses Gesetz bezweckt den Schutz und die Erhaltung des Alpgebietes als Lebens- und Erholungsraum für Menschen, Tiere und Pflanzen sowie die Sicherung einer geordneten Bewirtschaftung. Zudem regelt es die touristische Nutzung und die Verbesserung der alpwirtschaftlichen Betriebsverhältnisse. Den allgemeinen Interessen der Umwelt, insbesondere der Erhaltung des Grundwassers und der damit verbundenen Trinkwasserversorgung sowie dem Schutze der Natur unter Wahrung des Landschaftsbildes ist Rechnung zu tragen.
 
-Art. 23
-Der örtliche Geltungsbereich dieses Gesetzes wird durch den Grossen Rat festgelegt.
+###### Art. 2 \* Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Der örtliche Geltungsbereich dieses Gesetzes wird durch den Grossen Rat festgelegt.
 
-Art. 34
-Der Vollzug dieses Gesetzes obliegt, soweit nichts anderes bestimmt ist, dem Landund Forstwirtschaftsdepartement (nachfolgend Departement genannt).
+###### Art. 3 \* Zuständigkeiten
 
-1 Mit Revisionen vom 28. April 1996, 30. April 2000, 24. April 2005 und 26. April 2009.
-2 Ingress abgeändert durch LdsgB vom 24. April 2005.
-3 Abgeändert durch LdsgB vom 24. April 2005.
-4 Abgeändert durch LdsgB vom 24. April 2005.
+<sup>1</sup> Der Vollzug dieses Gesetzes obliegt, soweit nichts anderes bestimmt ist, dem Land- und Forstwirtschaftsdepartement (nachfolgend Departement genannt).
 
-Zuständigkeiten
+# II. Nutzungsgrundsätze
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+## II.1. Landwirtschaftliche Nutzung
 
-916.500
+###### Art. 4 Bewirtschaftung
 
-2
+<sup>1</sup> Die Alpen sind ausgewogen und umweltschonend zu bewirtschaften. Insbesondere ist dabei darauf zu achten, dass die standorttypischen Pflanzenarten nicht gefährdet werden.
 
-II. Nutzungsgrundsätze
-1. Landwirtschaftliche Nutzung
-Art. 41
-Bewirtschaftung
+<sup>2</sup> Der Auftrieb von Schafen ist nur mit entsprechender Bewilligung des Departementes möglich. \*
 
-1
+<sup>3</sup> Es dürfen keine organischen Dünger zugeführt werden. Die Verwendung von Handelsdünger ist nur im Rahmen von bewilligten Bodenverbesserungsprogrammen zulässig.
 
-Die Alpen sind ausgewogen und umweltschonend zu bewirtschaften. Insbesondere
-ist dabei darauf zu achten, dass die standorttypischen Pflanzenarten nicht gefährdet
-werden.
-2
+<sup>4</sup> Im Alpgebiet dürfen keine Stoffe verwendet werden, die höher eingestuft sind als Gifte der Klasse 5 im Sinne der Bundesgesetzgebung über den Verkehr mit Giften. Flächenbehandlungen gegen Unkraut sind verboten.
 
-Der Auftrieb von Schafen ist nur mit entsprechender Bewilligung des Departementes möglich.
-3
+###### Art. 5 \* Bewirtschaftungszwang
 
-Es dürfen keine organischen Dünger zugeführt werden. Die Verwendung von Handelsdünger ist nur im Rahmen von bewilligten Bodenverbesserungsprogrammen
-zulässig.
-4
+<sup>1</sup> Sofern ein wesentliches öffentliches Interesse besteht, kann das Departement die Bewirtschaftung von unbewirtschafteten Alpen durch staatliche Organe oder Dritte anordnen. Hiefür sind die vorhandenen Gebäulichkeiten zur Verfügung zu stellen. In diesem Falle ist dem säumigen Eigentümer[^1] oder Pächter keine Entschädigung auszurichten. Zudem hat dieser für die durch die Ersatzvornahme entstehenden Kosten aufzukommen.
 
-Im Alpgebiet dürfen keine Stoffe verwendet werden, die höher eingestuft sind als
-Gifte der Klasse 5 im Sinne der Bundesgesetzgebung über den Verkehr mit Giften.
-Flächenbehandlungen gegen Unkraut sind verboten.
-Art. 52
-Bewirtschaftungszwang
+###### Art. 6 Bestossung
 
-Sofern ein wesentliches öffentliches Interesse besteht, kann das Departement die
-Bewirtschaftung von unbewirtschafteten Alpen durch staatliche Organe oder Dritte
-anordnen. Hiefür sind die vorhandenen Gebäulichkeiten zur Verfügung zu stellen. In
-diesem Falle ist dem säumigen Eigentümer* oder Pächter keine Entschädigung
-auszurichten. Zudem hat dieser für die durch die Ersatzvornahme entstehenden
-Kosten aufzukommen.
+<sup>1</sup> Die Anzahl der auf einer Alp gehaltenen Tiere und die Dauer der Alpung haben sich nach der Ertragsfähigkeit der Alp zu richten. Die Alpzeit dauert längstens bis zum 30. September.
 
-Bestossung
+<sup>2</sup> Futterzufuhren zur Verlängerung der Alpzeit sind verboten.
 
-1
+## II.2. Übrige Nutzung
 
-Art. 6
-Die Anzahl der auf einer Alp gehaltenen Tiere und die Dauer der Alpung haben sich
-nach der Ertragsfähigkeit der Alp zu richten. Die Alpzeit dauert längstens bis zum
-30. September.
-2
+###### Art. 7 Spezielle Schutzmassnahmen
 
-Futterzufuhren zur Verlängerung der Alpzeit sind verboten.
-2. Übrige Nutzung
-Art. 7
+<sup>1</sup> Der Grosse Rat kann in bezug auf die Haltung von alpfremden Tieren während der Alpzeit besondere Bestimmungen erlassen.
 
-Spezielle
-Schutzmassnahmen
+<sup>2</sup> Das Entfachen von Feuer an brandgefährdeten Stellen im Freien und in der Nähe von Gebäuden ist verboten.
 
-1
+###### Art. 8 Sportliche Tätigkeiten
 
-Der Grosse Rat kann in bezug auf die Haltung von alpfremden Tieren während der
-Alpzeit besondere Bestimmungen erlassen.
+<sup>1</sup> Das Alpgebiet darf mit Ausnahme der bewilligten Routen nicht mit Fahrrädern befahren werden.
 
-1 Abgeändert (Abs. 2) durch LdsgB vom 24. April 2005.
-2 Abgeändert durch LdsgB vom 24. April 2005.
-* Die Verwendung der männlichen Bezeichnungen gilt singemäss für beide Geschlechter.
+<sup>2</sup> Das Starten und Landen mit Deltaseglern oder anderen Fluggeräten ist im Alpgebiet mit Ausnahme bewilligter Start- und Landegebiete verboten.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-3
+<sup>3</sup> Das Departement regelt in Zusammenarbeit mit dem Justiz-, Polizei- und Militärdepartement sowie dem Volkswirtschaftsdepartement die Routen bzw. die Start- und Landegebiete im Sinne dieses Artikels. \*
 
-916.500
+<sup>4</sup> Der Grosse Rat kann für weitere Tätigkeiten, die die Alpen besonders belasten, Vorschriften erlassen. \*
 
-2
+# III. Beitragsleistungen und Unterhalt
 
-Das Entfachen von Feuer an brandgefährdeten Stellen im Freien und in der Nähe
-von Gebäuden ist verboten.
-Art. 81
-1
+###### Art. 9 \* Beiträge für Infrastruktur- und Bodenverbesserungsmassnahmen
 
-Das Alpgebiet darf mit Ausnahme der bewilligten Routen nicht mit Fahrrädern befahren werden.
+<sup>1</sup> Der Kanton fördert die Erhaltung und Bewirtschaftung der Alpen insbesondere mit Beiträgen an Infrastruktur- und Bodenverbesserungsmassnahmen. Er kann zudem unabhängig zu den Leistungen des Bundes für die Sömmerung Beiträge ausrichten.
 
-Sportliche Tätigkeiten
+###### Art. 10 \* Definition der Sömmerung
 
-2
+<sup>1</sup> Als Sömmerung gilt die zeitweilige Nutzung der Alpgebiete im Sinne dieses Gesetzes mit Gross- und/oder Kleinvieh.
 
-Das Starten und Landen mit Deltaseglern oder anderen Fluggeräten ist im Alpgebiet mit Ausnahme bewilligter Start- und Landegebiete verboten.
-3
+###### Art. 11 \* …
 
-Das Departement regelt in Zusammenarbeit mit dem Justiz-, Polizei- und Militärdepartement sowie dem Volkswirtschaftsdepartement die Routen bzw. die Start- und
-Landegebiete im Sinne dieses Artikels.
-4
+###### Art. 12 \* Hilfe bei Naturkatastrophen
 
-Der Grosse Rat kann für weitere Tätigkeiten, die die Alpen besonders belasten,
-Vorschriften erlassen.
-III. Beitragsleistungen und Unterhalt
+<sup>1</sup> Das Departement kann in Fällen von Naturkatastrophen sowohl die Eigentümer als auch die Bewirtschafter von Alpen sowie Alprechtsbesitzer verpflichten, sich an den notwendigen Instandstellungs- und Aufräumungsarbeiten finanziell oder durch eigene Arbeitsleistungen angemessen zu beteiligen.
 
-Art. 92
-Der Kanton fördert die Erhaltung und Bewirtschaftung der Alpen insbesondere mit
-Beiträgen an Infrastruktur- und Bodenverbesserungsmassnahmen. Er kann zudem
-unabhängig zu den Leistungen des Bundes für die Sömmerung Beiträge ausrichten.
-Art. 103
+<sup>2</sup> Die Verteilung allfälliger Kosten für die Aufräumungsarbeiten wird vorgängig vom Departement geregelt.
 
-Beiträge für Infrastruktur- und
-Bodenverbesserungsmassnahmen
+# IV. Gemeine Alpen des Kantons \*
 
-Als Sömmerung gilt die zeitweilige Nutzung der Alpgebiete im Sinne dieses Gesetzes mit Gross- und/oder Kleinvieh.
+###### Art. 13 Bewerbungsrecht
 
-Definition der
-Sömmerung
+<sup>1</sup> Schweizerbürgerinnen und Schweizerbürger mit Wohnsitz im Kanton Appenzell I. Rh. sind berechtigt, sich in den gemeinen Alpen um ein Hüttenrecht zu bewerben.
 
-Art. 11
-Von den Sömmerungsbeiträgen, die den Bewirtschaftern ausbezahlt werden, kann
-auf entsprechendes Gesuch hin ein Drittel den Eigentümern ausgerichtet werden.
-Ist der Grundeigentümer nicht identisch mit dem Eigentümer der Gebäulichkeiten,
-werden die entsprechenden Beiträge zwischen diesen je zur Hälfte aufgeteilt.
+###### Art. 14 \* Weitere Vorschriften
 
-Beitragsempfänger
+<sup>1</sup> Die Einzelheiten wie Art der Nutzung, Entschädigungen, Frondienstleistungen usw. werden vom Grossen Rat geregelt.
 
-Art. 124
-1
+# V. Rekursrecht und Strafverfolgung
 
-Das Departement kann in Fällen von Naturkatastrophen sowohl die Eigentümer als
-auch die Bewirtschafter von Alpen sowie Alprechtsbesitzer verpflichten, sich an den
-notwendigen Instandstellungs- und Aufräumungsarbeiten finanziell oder durch eigene Arbeitsleistungen angemessen zu beteiligen.
-1 Abgeändert (Abs. 3 und 4) durch LdsgB vom 24. April 2005.
-2 Abgeändert durch LdsgB vom 24. April 2005.
-3 Abgeändert durch LdsgB vom 24. April 2005.
-4 Abgeändert durch LdsgB vom 24. April 2005.
+###### Art. 15 \* …
 
-Hilfe bei Naturkatastrophen
+###### Art. 16 Strafbestimmungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+<sup>1</sup> Widerhandlungen gegen Vorschriften dieses Gesetzes sowie der dazugehörenden Ausführungsbestimmungen und gestützt der darauf erlassenen Verfügungen werden mit Busse bestraft. Das Strafverfahren richtet sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung. \*
 
-916.500
+<sup>2</sup> Wird die Widerhandlung im Betrieb einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft begangen, so sind die Strafbestimmungen auf die Mitglieder der Organe oder der Gesellschaft anwendbar, die für sie gehandelt haben oder hätten handeln sollen, jedoch unter solidarischer Mithaftung der juristischen Personen oder der Gesellschaft für Bussen und Kosten.
 
-4
+# VI. Ausführungs- und Schlussbestimmungen
 
-2
+###### Art. 17 Ausführungsbestimmungen
 
-Die Verteilung allfälliger Kosten für die Aufräumungsarbeiten wird vorgängig vom
-Departement geregelt.
-IV. Gemeine Alpen des Kantons1
+<sup>1</sup> Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
 
-Art. 13
-Bewerbungsrecht
-
-Schweizerbürgerinnen und Schweizerbürger mit Wohnsitz im Kanton Appenzell
-I. Rh. sind berechtigt, sich in den gemeinen Alpen um ein Hüttenrecht zu bewerben.
-Art. 142
-
-Weitere Vorschriften
-
-Die Einzelheiten wie Art der Nutzung, Entschädigungen, Frondienstleistungen usw.
-werden vom Grossen Rat geregelt.
-V. Rekursrecht und Strafverfolgung
-
-Art. 153
-Art. 164
-Strafbestimmungen
-
-1
-
-Widerhandlungen gegen Vorschriften dieses Gesetzes sowie der dazugehörenden
-Ausführungsbestimmungen und gestützt der darauf erlassenen Verfügungen werden mit Busse bestraft. Das Strafverfahren richtet sich nach dem Einführungsgesetz
-zur Schweizerischen Strafprozessordnung.
-2
-
-Wird die Widerhandlung im Betrieb einer juristischen Person oder einer Kollektivoder Kommanditgesellschaft begangen, so sind die Strafbestimmungen auf die Mitglieder der Organe oder der Gesellschaft anwendbar, die für sie gehandelt haben
-oder hätten handeln sollen, jedoch unter solidarischer Mithaftung der juristischen
-Personen oder der Gesellschaft für Bussen und Kosten.
-VI. Ausführungs- und Schlussbestimmungen
-
-Art. 17
-Ausführungsbestimmungen
-
-Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
-1 Titel geändert durch LdsgB vom 28. April 1996 (Inkrafttreten: 1. Januar 1997).
-2 Abgeändert durch LdsgB vom 24. April 2005.
-3 Aufgehoben durch VerwVG vom 30. April 2000.
-4 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005 (Inkrafttreten: 1. Januar 2007). Abgeändert
-(Abs. 1) durch EG StPO vom 26. April 2009 (Inkrafttreten: 1. Januar 2011).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-5
-
-916.500
-
-Art. 181
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde auf den 1. Januar
-1996 in Kraft.
-
-1 Abgeändert durch LdsgB vom 24. April 2005.
-
-Inkrafttreten
+###### Art. 18 \* Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Landsgemeinde auf den 1. Januar 1996 in Kraft.
+
+cGS -
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 30.04.1995 | 01.01.1996 | Erlass | Erstfassung | - |
+| 28.04.1996 | 01.01.1997 | Titel IV. | geändert | - |
+| 30.04.2000 | 30.04.2000 | Art. 15 | aufgehoben | - |
+| 24.04.2005 | 24.04.2005 | Ingress | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 2 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 3 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 4 Abs. 2 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 5 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 8 Abs. 3 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 8 Abs. 4 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 9 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 10 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 12 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 14 | geändert | - |
+| 24.04.2005 | 01.01.2007 | Art. 16 Abs. 1 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 18 | geändert | - |
+| 26.04.2009 | 01.01.2011 | Art. 16 Abs. 1 | geändert | - |
+| 26.04.2015 | 26.04.2015 | Art. 11 | aufgehoben | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 30.04.1995 | 01.01.1996 | Erstfassung | - |
+| Ingress | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 2 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 3 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 4 Abs. 2 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 5 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 8 Abs. 3 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 8 Abs. 4 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 9 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 10 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 11 | 26.04.2015 | 26.04.2015 | aufgehoben | - |
+| Art. 12 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Titel IV. | 28.04.1996 | 01.01.1997 | geändert | - |
+| Art. 14 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 15 | 30.04.2000 | 30.04.2000 | aufgehoben | - |
+| Art. 16 Abs. 1 | 24.04.2005 | 01.01.2007 | geändert | - |
+| Art. 16 Abs. 1 | 26.04.2009 | 01.01.2011 | geändert | - |
+| Art. 18 | 24.04.2005 | 24.04.2005 | geändert | - |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
