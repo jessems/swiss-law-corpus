@@ -3,822 +3,522 @@ jurisdiction: "AI"
 number: "725.000"
 title: "Strassengesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/181905/de"
+version: "2015-04-26"
+source: "https://ai.clex.ch/api/de/texts_of_law/725.000/versions/1768/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32183"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-1
-
 725.000
 
-Strassengesetz (StrG)
-vom 26. April 19981
+Strassengesetz \*
+
+(StrG)
+
+vom 26.04.1998 (Stand 26.04.2015)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
-gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+
+gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
-1
+# I. Allgemeine Bestimmungen
 
-Dieses Gesetz gilt für alle öffentlichen Strassen, Trottoirs, Wege und Plätze, wofür
-im folgenden der Sammelbegriff Strasse verwendet wird.
+###### Art. 1 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Dieses Gesetz gilt für alle öffentlichen Strassen, Trottoirs, Wege und Plätze, wofür im folgenden der Sammelbegriff Strasse verwendet wird.
 
-2
+<sup>2</sup> Öffentlich sind alle Strassen, die dem Gemeingebrauch offen stehen.
 
-Öffentlich sind alle Strassen, die dem Gemeingebrauch offen stehen.
+<sup>3</sup> Das Gesetz gilt auch für Güter- und Waldstrassen, für Strassen von Flurgenossenschaften sowie für private Strassen und Wege zur Erschliessung von Baugebieten, sofern dieses Gesetz keine Ausnahmen vorsieht und die Spezialgesetzgebung keine abweichenden Vorschriften festlegt.
 
-3
+<sup>4</sup> Das Gesetz gilt nicht für Fuss- und Wanderwege im Sinne der Gesetzgebung über die Fuss- und Wanderwege sowie für Strassen, welche im privaten Eigentum stehen und für die Öffentlichkeit nicht zugänglich sind.
 
-Das Gesetz gilt auch für Güter- und Waldstrassen, für Strassen von Flurgenossenschaften sowie für private Strassen und Wege zur Erschliessung von Baugebieten,
-sofern dieses Gesetz keine Ausnahmen vorsieht und die Spezialgesetzgebung keine abweichenden Vorschriften festlegt.
-4
+###### Art. 2 Allgemeine Grundsätze
 
-Das Gesetz gilt nicht für Fuss- und Wanderwege im Sinne der Gesetzgebung über
-die Fuss- und Wanderwege sowie für Strassen, welche im privaten Eigentum stehen und für die Öffentlichkeit nicht zugänglich sind.
-Art. 2
-Planung, Bau und Unterhalt der Strassen sind auf deren Funktion auszurichten.
-Daneben sind insbesondere folgende weitere Interessen zu berücksichtigen:
-a. die Verkehrssicherheit, insbesondere auch der schwächeren Verkehrsteilnehmer wie Fussgänger*, Radfahrer und Behinderte;
-b. die Bedürfnisse des öffentlichen Verkehrs;
-c. die Anliegen des Umweltschutzes, insbesondere der Schutz der von Strassen
-betroffenen Bevölkerung vor Lärm- und Luftimmissionen;
-d. der Schutz der Siedlungen und Ortsbilder sowie von Natur und Landschaft vor
-übermässigen Eingriffen;
-e. der sparsame Umgang mit dem Boden;
-f. die finanziellen Möglichkeiten der Gemeinwesen, Körperschaften und Privaten
-sowie die wirtschaftliche Verwendung der Mittel.
+<sup>1</sup> Planung, Bau und Unterhalt der Strassen sind auf deren Funktion auszurichten. Daneben sind insbesondere folgende weitere Interessen zu berücksichtigen:
 
-1 Mit Revisionen vom 30. April 2000, 25. April 2004, 30. April 2006, 25. April 2010 und 29. April 2012.
-2 Titel und Ingress abgeändert durch LdsgB vom 25. April 2004.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+- a) die Verkehrssicherheit, insbesondere auch der schwächeren Verkehrsteilnehmer wie Fussgänger[^1] , Radfahrer und Behinderte;
+- b) die Bedürfnisse des öffentlichen Verkehrs;
+- c) die Anliegen des Umweltschutzes, insbesondere der Schutz der von Strassen betroffenen Bevölkerung vor Lärm- und Luftimmissionen;
+- d) der Schutz der Siedlungen und Ortsbilder sowie von Natur und Landschaft vor übermässigen Eingriffen;
+- e) der sparsame Umgang mit dem Boden;
+- f) die finanziellen Möglichkeiten der Gemeinwesen, Körperschaften und Privaten sowie die wirtschaftliche Verwendung der Mittel.
 
-Allgemeine
-Grundsätze
+###### Art. 3 Einteilung und Funktion der Strassen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+<sup>1</sup> Die Strassen werden eingeteilt in:
 
-725.000
+- a) Staatsstrassen;
+- b) Bezirksstrassen;
+- c) öffentlich zugängliche Privatstrassen.
 
-2
+<sup>2</sup> Staatsstrassen bilden das übergeordnete Strassennetz. Die Kriterien für die Zuteilung ins Strassennetz werden in der Verordnung geregelt. \*
 
-Art. 31
-Einteilung und
-Funktion der
-Strassen
+<sup>3</sup> Bezirksstrassen dienen vorwiegend dem lokalen Verkehr und können in Sammel- und Erschliessungsstrassen unterteilt werden.
 
-1
+<sup>4</sup> Als öffentlich zugängliche Privatstrassen gelten Strassen, deren Boden sich in privatem Eigentum befindet und die dem Gemeingebrauch offenstehen.
 
-Die Strassen werden eingeteilt in:
-a. Staatsstrassen;
-b. Bezirksstrassen;
-c. öffentlich zugängliche Privatstrassen.
-2
+###### Art. 4 Übernahme und Abtretung von Staatsstrassen
 
-Staatsstrassen bilden das übergeordnete Strassennetz. Die Kriterien für die Zuteilung ins Strassennetz werden in der Verordnung geregelt.
-3
+<sup>1</sup> Neu zu erstellende Staatsstrassen werden mit dem Kreditbeschluss der zuständigen Behörde ins Staatsstrassennetz aufgenommen.
 
-Bezirksstrassen dienen vorwiegend dem lokalen Verkehr und können in Sammelund Erschliessungsstrassen unterteilt werden.
-4
+<sup>2</sup> Bei bestehenden Strassen anderer Eigentümer beschliesst der Grosse Rat über die Aufnahme ins Staatsstrassennetz oder über deren Abtretung. \*
 
-Als öffentlich zugängliche Privatstrassen gelten Strassen, deren Boden sich in privatem Eigentum befindet und die dem Gemeingebrauch offenstehen.
-Art. 42
-Übernahme und
-Abtretung von
-Staatsstrassen
+###### Art. 5 Übernahme und Abtretung von Bezirksstrassen
 
-1
+<sup>1</sup> Vom Bezirk neu zu erstellende Strassen werden mit dem Kreditbeschluss der zuständigen Behörde ins Bezirksstrassennetz aufgenommen. Die Absätze 2 und 3 dieses Artikels bleiben vorbehalten. \*
 
-Neu zu erstellende Staatsstrassen werden mit dem Kreditbeschluss der zuständigen Behörde ins Staatsstrassennetz aufgenommen.
-2
+<sup>2</sup> Wird eine neue Strasse im Rahmen eines Quartierplanes projektiert, ist im Plan zu bezeichnen, welche Strassen oder Teile davon von der Öffentlichkeit übernommen werden sollen. Mit der Annahme des Quartierplanes durch die nach Baugesetz zuständige Behörde gelten die im Plan bezeichneten Strassen als Bestandteil des Bezirksstrassennetzes.
 
-Bei bestehenden Strassen anderer Eigentümer beschliesst der Grosse Rat über
-die Aufnahme ins Staatsstrassennetz oder über deren Abtretung.
-Art. 53
+<sup>3</sup> Wird eine neue Strasse durch die Feuerschaugemeinde Appenzell erstellt, erfolgt die Übernahme der Strasse ins Bezirksstrassennetz durch Beschluss des Bezirksrates. Dieser Beschluss untersteht dem fakultativen Referendum. Seine Rechtskraft ist eine zwingende Voraussetzung für den Baubeginn an der betreffenden Strasse.
 
-Übernahme und
-Abtretung von
-Bezirksstrassen
+<sup>4</sup> Bestehende Strassen können mit Beschluss der Bezirksgemeinde ins Bezirksstrassennetz übernommen oder an einen anderen Eigentümer abgetreten werden.
 
-1
+<sup>5</sup> … \*
 
-Vom Bezirk neu zu erstellende Strassen werden mit dem Kreditbeschluss der zuständigen Behörde ins Bezirksstrassennetz aufgenommen. Die Absätze 2 und 3
-dieses Artikels bleiben vorbehalten.
-2
+###### Art. 6 Bedingungen für die Übernahme einer Strasse
 
-Wird eine neue Strasse im Rahmen eines Quartierplanes projektiert, ist im Plan zu
-bezeichnen, welche Strassen oder Teile davon von der Öffentlichkeit übernommen
-werden sollen. Mit der Annahme des Quartierplanes durch die nach Baugesetz zuständige Behörde gelten die im Plan bezeichneten Strassen als Bestandteil des
-Bezirksstrassennetzes.
-3
+<sup>1</sup> Bei der Übernahme von Strassen hat der bisherige Eigentümer keine Auslösungszahlung zu entrichten. Die Übernahme erfolgt unentgeltlich und nur, wenn Ausbaugrad und Zustand der Strasse ihrer bisherigen Funktion entsprechen.
 
-Wird eine neue Strasse durch die Feuerschaugemeinde Appenzell erstellt, erfolgt
-die Übernahme der Strasse ins Bezirksstrassennetz durch Beschluss des Bezirksrates. Dieser Beschluss untersteht dem fakultativen Referendum. Seine Rechtskraft
-ist eine zwingende Voraussetzung für den Baubeginn an der betreffenden Strasse.
-4
+<sup>2</sup> Bei der Übernahme von Staats- bzw. Bezirksstrassen sind Ausnahme von Abs. 1 möglich. \*
 
-Bestehende Strassen können mit Beschluss der Bezirksgemeinde ins Bezirksstrassennetz übernommen oder an einen anderen Eigentümer abgetreten werden.
+###### Art. 7 Bestandteile der Strasse
 
-1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-2 Aufgehoben (Abs. 2 Satz 2) durch VerwVG vom 30. April 2000.
-3 Aufgehoben (Abs. 5) durch VerwVG vom 30. April 2000. Abgeändert (Abs. 1) durch LdsgB vom
-25. April 2004 (vom Eidg. Justiz- und Polizeidepartement genehmigt am 2. Juni 2006 [Abs. 2]).
+<sup>1</sup> Bestandteile der Strasse sind alle Bauten und Anlagen, die zur Erfüllung ihrer Funktion aus technischen, betrieblichen oder gestalterischen Gründen notwendig sind.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-3
+<sup>2</sup> Separat entlang zum Staats- und Bezirksstrassennetz geführte Fuss- und Radwege gehören zum Staats- bzw. zum Bezirksstrassennetz, wenn ihnen sinngemäss die gleiche Funktion zukommt wie einer Staats- bzw. Bezirksstrasse.
 
-725.000
+###### Art. 8 \* Vermarkung
 
-Art. 61
-1
+<sup>1</sup> Staats- und neue Bezirksstrassen und die ihnen zugeordneten flächigen Bestandteile nach Art. 7 dieses Gesetzes sind als selbständige Grundstücke zu vermarken und zu Eigentum zu übernehmen. In begründeten Einzelfällen können Trottoirs sowie Fuss- und Radwege als Dienstbarkeit ins Grundbuch eingetragen werden.
 
-Bei der Übernahme von Strassen hat der bisherige Eigentümer keine Auslösungszahlung zu entrichten. Die Übernahme erfolgt unentgeltlich und nur, wenn Ausbaugrad und Zustand der Strasse ihrer bisherigen Funktion entsprechen.
+<sup>2</sup> Grundstücke, auf denen sich bestehende Bezirksstrassen und -wege befinden, die nicht im Sinne von Abs. 1 dieses Artikels als selbständige Grundstücke vermarkt sind, können durch den Bezirk mit einer öffentlich-rechtlichen Eigentumsbeschränkung belastet werden. Die Eigentumsbeschränkung ist im Grundbuch anzumerken.
 
-Bedingungen für
-die Übernahme
-einer Strasse
+<sup>3</sup> Bestehende Flurstrassen, die ins Bezirksstrassennetz aufgenommen werden, sind zu vermessen. Soweit erforderlich, sind sie zu vermarken.
 
-2
+# II. Strassenbenützung
 
-Bei der Übernahme von Staats- bzw. Bezirksstrassen sind Ausnahme von Abs. 1
-möglich.
-Art. 7
-1
+###### Art. 9 Gemeingebrauch
 
-Bestandteile der Strasse sind alle Bauten und Anlagen, die zur Erfüllung ihrer
-Funktion aus technischen, betrieblichen oder gestalterischen Gründen notwendig
-sind.
+<sup>1</sup> Öffentliche Strassen stehen im Rahmen ihrer Zweckbestimmung jedermann zum Gebrauch offen.
 
-Bestandteile der
-Strasse
+<sup>2</sup> Der Gebrauch hat schonend und unter Rücksichtnahme auf Verkehrsteilnehmer und Umgebung zu erfolgen.
 
-2
+###### Art. 10 Beschränkung des Gemeingebrauchs
 
-Separat entlang zum Staats- und Bezirksstrassennetz geführte Fuss- und Radwege gehören zum Staats- bzw. zum Bezirksstrassennetz, wenn ihnen sinngemäss
-die gleiche Funktion zukommt wie einer Staats- bzw. Bezirksstrasse.
-Art. 82
-1
+<sup>1</sup> Der Gemeingebrauch von Strassen kann durch den Eigentümer im öffentlichen Interesse beschränkt oder aufgehoben werden. Vorbehalten bleiben die Zuständigkeiten nach der Gesetzgebung über den Strassenverkehr.
 
-Staats- und neue Bezirksstrassen und die ihnen zugeordneten flächigen Bestandteile nach Art. 7 dieses Gesetzes sind als selbständige Grundstücke zu vermarken
-und zu Eigentum zu übernehmen. In begründeten Einzelfällen können Trottoirs sowie Fuss- und Radwege als Dienstbarkeit ins Grundbuch eingetragen werden.
+###### Art. 11 Gesteigerter Gemeingebrauch
 
-Vermarkung
+<sup>1</sup> Der gesteigerte Gemeingebrauch öffentlicher Strassen bedarf der Bewilligung durch den Bezirk. Allfällige Ausnahmen werden in der Verordnung geregelt. Vorbehalten bleiben die Zustimmung der nach der Gesetzgebung über den Strassenverkehr zuständigen Behörde sowie jene des Strasseneigentümers. Diese werden vom Bezirk eingeholt.
 
-2
+###### Art. 12 Sondernutzung
 
-Grundstücke, auf denen sich bestehende Bezirksstrassen und -wege befinden, die
-nicht im Sinne von Abs. 1 dieses Artikels als selbständige Grundstücke vermarkt
-sind, können durch den Bezirk mit einer öffentlich-rechtlichen Eigentumsbeschränkung belastet werden. Die Eigentumsbeschränkung ist im Grundbuch anzumerken.
-3
+<sup>1</sup> Die Sondernutzung bedarf bei einer Staatsstrasse der Konzession durch das Bau- und Umweltdepartement, bei den übrigen öffentlichen Strassen durch den Bezirksrat, wobei die Zustimmung privater Eigentümer vorbehalten bleibt.
 
-Bestehende Flurstrassen, die ins Bezirksstrassennetz aufgenommen werden, sind
-zu vermessen. Soweit erforderlich, sind sie zu vermarken.
-II. Strassenbenützung
-Art. 9
-1
+<sup>2</sup> Eine Konzession ist insbesondere nötig für bleibende Bauten und Anlagen sowohl unter als auch auf oder über Strassen und Wegen.
 
-Öffentliche Strassen stehen im Rahmen ihrer Zweckbestimmung jedermann zum
-Gebrauch offen.
-2
+<sup>3</sup> Eine Konzession kann erteilt werden, wenn dafür ein Bedürfnis ausgewiesen ist und keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
 
-Der Gebrauch hat schonend und unter Rücksichtnahme auf Verkehrsteilnehmer
-und Umgebung zu erfolgen.
+<sup>4</sup> Im öffentlichen Interesse stehende Leitungen der Ver- und Entsorgung bedürfen lediglich einer Bewilligung, welche beim Strasseneigentümer einzuholen ist.
 
-1 Abs. 2 angefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-2 Abgeändert durch LdsgB vom 25. April 2004 und LdsgB vom 30. April 2006 (Abs. 2 vom Eidg. Justiz- und Polizeidepartement genehmigt am 2. Juni 2006).
+<sup>5</sup> Die Verlegung und die Erneuerung von Leitungen, die im öffentlichen Interesse liegen, sind vom Strasseneigentümer entschädigungslos zu dulden. Den Leitungsersteller trifft nach Beendigung des Leitungsbaus eine Wiederherstellungspflicht.
 
-Gemeingebrauch
+###### Art. 13 Gebühren
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+<sup>1</sup> Für gesteigerten Gemeingebrauch und Sondernutzung können Gebühren erhoben werden. Sie bemessen sich insbesondere nach der Nutzungsintensität und -dauer sowie nach dem wirtschaftlichen Nutzen für den Berechtigten.
 
-725.000
+<sup>2</sup> Für Bauten und Anlagen des öffentlichen Verkehrs sowie für im öffentlichen Interesse liegende Anlagen der Ver- und Entsorgung werden keine Gebühren erhoben.
 
-4
+###### Art. 14 Eigentum und Pflichten
 
-Art. 10
-Beschränkung
-des Gemeingebrauchs
+<sup>1</sup> Bewilligte oder konzessionierte Bauten und Anlagen stehen im Eigentum des Berechtigten.
 
-Der Gemeingebrauch von Strassen kann durch den Eigentümer im öffentlichen Interesse beschränkt oder aufgehoben werden. Vorbehalten bleiben die Zuständigkeiten nach der Gesetzgebung über den Strassenverkehr.
-Art. 11
+<sup>2</sup> Der Berechtigte hat alle durch ihn verursachten Kosten vollumfänglich, bei gemeinsamem Bau anteilig, zu übernehmen. Weiter obliegt ihm auch die Anpassungspflicht bei Veränderungen an der Strasse durch den Strasseneigentümer.
 
-Gesteigerter
-Gemeingebrauch
+###### Art. 15 Entzug der Bewilligung oder Konzession
 
-Der gesteigerte Gemeingebrauch öffentlicher Strassen bedarf der Bewilligung durch
-den Bezirk. Allfällige Ausnahmen werden in der Verordnung geregelt. Vorbehalten
-bleiben die Zustimmung der nach der Gesetzgebung über den Strassenverkehr
-zuständigen Behörde sowie jene des Strasseneigentümers. Diese werden vom Bezirk eingeholt.
-Art. 12
+<sup>1</sup> Bewilligungen können entschädigungslos und Konzessionen nach den Grundsätzen des Enteignungsrechtes entzogen werden, wenn wichtige öffentliche oder private Interessen es erfordern.
 
-Sondernutzung
+# III. Strassenbau und -unterhalt
 
-1
+## III.1. Allgemeines
 
-Die Sondernutzung bedarf bei einer Staatsstrasse der Konzession durch das Bauund Umweltdepartement, bei den übrigen öffentlichen Strassen durch den Bezirksrat, wobei die Zustimmung privater Eigentümer vorbehalten bleibt.
-2
+###### Art. 16 \* Zuständigkeit
 
-Eine Konzession ist insbesondere nötig für bleibende Bauten und Anlagen sowohl
-unter als auch auf oder über Strassen und Wegen.
-3
+<sup>1</sup> Bau und Unterhalt von öffentlichen Strassen obliegen dem jeweiligen Eigentümer. Art. 17 sowie die Bestimmungen des Baugesetzes betreffend Erschliessungsstrassen bleiben vorbehalten.
 
-Eine Konzession kann erteilt werden, wenn dafür ein Bedürfnis ausgewiesen ist
-und keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
-4
+###### Art. 17 \* Abweichende Vereinbarungen
 
-Im öffentlichen Interesse stehende Leitungen der Ver- und Entsorgung bedürfen
-lediglich einer Bewilligung, welche beim Strasseneigentümer einzuholen ist.
-5
+<sup>1</sup> Der Eigentümer kann den Unterhalt von Strassen und Wegen mit vertraglicher Vereinbarung an Dritte abtreten.
 
-Die Verlegung und die Erneuerung von Leitungen, die im öffentlichen Interesse
-liegen, sind vom Strasseneigentümer entschädigungslos zu dulden. Den Leitungsersteller trifft nach Beendigung des Leitungsbaus eine Wiederherstellungspflicht.
-Art. 13
-Gebühren
+<sup>2</sup> Die Standeskommission kann mit Dritten, insbesondere mit dem Bund und anderen Kantonen, Vereinbarungen über die Übernahme und Übertragung des Baus und Unterhalts von National- und Staatsstrassen auf dem Gebiet des Kantons Appenzell I.Rh. und anderer Kantone abschliessen.
 
-1
+###### Art. 18 Baukosten
 
-Für gesteigerten Gemeingebrauch und Sondernutzung können Gebühren erhoben
-werden. Sie bemessen sich insbesondere nach der Nutzungsintensität und -dauer
-sowie nach dem wirtschaftlichen Nutzen für den Berechtigten.
-2
+<sup>1</sup> Zu den Baukosten zählen insbesondere die Aufwendungen für Projektierung, Landerwerb, Bauarbeiten, Bauleitung, Bauzinsen, Vermarkung und Vermessung.
 
-Für Bauten und Anlagen des öffentlichen Verkehrs sowie für im öffentlichen Interesse liegende Anlagen der Ver- und Entsorgung werden keine Gebühren erhoben.
-Art. 14
-Eigentum und
-Pflichten
+###### Art. 19 Richtplan
 
-1
+<sup>1</sup> Grössere Strassenbauvorhaben setzen voraus, dass sie im kantonalen bzw. im Bezirksrichtplan vorgesehen sind.
 
-Bewilligte oder konzessionierte Bauten und Anlagen stehen im Eigentum des Berechtigten.
-2
+###### Art. 20 \* Öffentlich zugängliche Abstellplätze für Motorfahrzeuge
 
-Der Berechtigte hat alle durch ihn verursachten Kosten vollumfänglich, bei gemeinsamem Bau anteilig, zu übernehmen. Weiter obliegt ihm auch die Anpassungspflicht bei Veränderungen an der Strasse durch den Strasseneigentümer.
+<sup>1</sup> Die Baubewilligungsbehörde kann unabhängig von Art. 70 des Baugesetzes grössere Abstellplätze für Motorfahrzeuge bewilligen, sofern sie im Richtplan des Kantons oder des Bezirks vorgesehen sind.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-5
+## III.2. Planverfahren
 
-725.000
+###### Art. 21 Grundsatz
 
-Art. 15
-Bewilligungen können entschädigungslos und Konzessionen nach den Grundsätzen
-des Enteignungsrechtes entzogen werden, wenn wichtige öffentliche oder private
-Interessen es erfordern.
+<sup>1</sup> Für Strassenbauvorhaben, ausgenommen Unterhaltsmassnahmen, wird das Planverfahren durchgeführt.
 
-Entzug der Bewilligung oder
-Konzession
+###### Art. 22 Vorhaben ausserhalb Bauzonen
 
-III. Strassenbau und -unterhalt
-1. Allgemeines
-Art. 161
-Bau und Unterhalt von öffentlichen Strassen obliegen dem jeweiligen Eigentümer.
-Art. 17 sowie die Bestimmungen des Baugesetzes betreffend Erschliessungsstrassen bleiben vorbehalten.
+<sup>1</sup> Alle Strassenbauvorhaben ausserhalb der Bauzonen, die über den reinen Unterhalt hinausgehen, sind dem Bau- und Umweltdepartement zu melden. Dieses entscheidet, ob ein Verfahren nach dem Bundesgesetz über die Raumplanung durchzuführen ist.
 
-Zuständigkeit
+###### Art. 23 Zuständigkeit
 
-Art. 172
-1
+<sup>1</sup> Das Strassenprojekt wird bei Staatsstrassen vom Bau- und Umweltdepartement, bei den übrigen Strassen vom Bezirk erstellt. Vorbehalten bleiben die Bestimmungen der Baugesetzgebung bei Erschliessungsstrassen.
 
-Der Eigentümer kann den Unterhalt von Strassen und Wegen mit vertraglicher
-Vereinbarung an Dritte abtreten.
+###### Art. 24 Strassenprojekt
 
-Abweichende
-Vereinbarungen
+<sup>1</sup> Das Strassenprojekt besteht aus:
 
-2
+- a) den Projektplänen und nötigenfalls einem Projektbeschrieb, aus denen Lage, Ausmasse und Gestaltung der Verkehrsflächen sowie der übrigen Strassenbestandteile mit den erforderlichen Anpassungen ersichtlich sind;
+- b) nötigenfalls dem Kostenvoranschlag und dem Beschrieb;
+- c) einem allfälligen Baulinienplan;
+- d) den allfälligen Perimeterunterlagen.
 
-Die Standeskommission kann mit Dritten, insbesondere mit dem Bund und anderen Kantonen, Vereinbarungen über die Übernahme und Übertragung des Baus
-und Unterhalts von National- und Staatsstrassen auf dem Gebiet des Kantons Appenzell I.Rh. und anderer Kantone abschliessen.
-Art. 18
-Zu den Baukosten zählen insbesondere die Aufwendungen für Projektierung, Landerwerb, Bauarbeiten, Bauleitung, Bauzinsen, Vermarkung und Vermessung.
+###### Art. 25 Anhörung
 
-Baukosten
+<sup>1</sup> Bei Staatsstrassen hört das Bau- und Umweltdepartement die betroffenen Bezirke zum Projekt an.
 
-Art. 19
-Grössere Strassenbauvorhaben setzen voraus, dass sie im kantonalen bzw. im
-Bezirksrichtplan vorgesehen sind.
+<sup>2</sup> Ist von einer Bezirks- oder einer übrigen Strasse auch ein anderer Bezirk betroffen, so wird dieser vom zuständigen Bezirksrat angehört.
 
-Richtplan
+###### Art. 26 Visierung
 
-Art. 20
-Die Baubewilligungsbehörde kann unabhängig von Art. 58 des Baugesetzes grössere Abstellplätze für Motorfahrzeuge bewilligen, sofern sie im Richtplan des Kantons oder des Bezirks vorgesehen sind.
-2. Planverfahren
+<sup>1</sup> Spätestens mit Beginn der öffentlichen Auflage ist das Projekt im Gelände auszustecken oder zu markieren. Bei Projekten, die im Gelände nur unwesentlich in Erscheinung treten, kann auf die Visierung verzichtet werden.
 
-Öffentlich zugängliche Abstellplätze für
-Motorfahrzeuge
+###### Art. 27 Öffentliche Auflage
 
-Art. 21
-Für Strassenbauvorhaben, ausgenommen Unterhaltsmassnahmen, wird das Planverfahren durchgeführt.
+<sup>1</sup> Das Strassenprojekt wird bei Staatsstrassen vom Bau- und Umweltdepartement, bei den übrigen Strassen vom Bezirk bzw. von der Feuerschaugemeinde Appenzell während 20 Tagen öffentlich aufgelegt. Die Eigentümer der direkt angrenzenden Grundstücke sind von der Auflage schriftlich zu benachrichtigen.
 
-1 Abgeändert durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-2 Neue Fassung durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+###### Art. 28 \* …
 
-Grundsatz
+###### Art. 29 Koordination
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+<sup>1</sup> Strassenprojekte der Bezirke und der Feuerschaugemeinde Appenzell sind mit dem Bau- und Umweltdepartement zu koordinieren.
 
-725.000
+###### Art. 30 Trasseefreihaltung
 
-6
+<sup>1</sup> Trassees für geplante Strassen können bei Staatsstrassen von der Standeskommission, bei allen übrigen Strassen vom Bezirksrat mit einem Baulinienplan freigehalten werden. Art. 27 und 28 dieses Gesetzes sind sinngemäss anwendbar.
 
-Art. 22
-Vorhaben
-ausserhalb
-Bauzonen
+<sup>2</sup> Liegt die Strasse in einem Gebiet, für welches ein Quartierplan nach Art. 50 ff. des Baugesetzes vom 29. April 2012 (BauG) erstellt wird, kann die Trasseefreihaltung im Rahmen dieses Quartierplanes und nach den dafür geltenden Verfahren erfolgen. \*
 
-Alle Strassenbauvorhaben ausserhalb der Bauzonen, die über den reinen Unterhalt
-hinausgehen, sind dem Bau- und Umweltdepartement zu melden. Dieses entscheidet, ob ein Verfahren nach dem Bundesgesetz über die Raumplanung durchzuführen ist.
-Art. 23
+<sup>3</sup> Innerhalb des durch Baulinien gesicherten Strassentrassees können Bauten und Anlagen nur mit Bewilligung des Bau- und Umweltdepartementes bzw. des Bezirks erstellt oder verändert werden. Die Bewilligung wird erteilt, wenn die spätere Realisierung der Strasse nicht erschwert oder verunmöglicht wird. Die Bewilligung kann befristet und mit einem Beseitigungsrevers versehen werden, welcher im Grundbuch auf Kosten des Gesuchstellers anzumerken ist. \*
 
-Zuständigkeit
+###### Art. 31 Entschädigung aufgrund von Baulinien
 
-Das Strassenprojekt wird bei Staatsstrassen vom Bau- und Umweltdepartement,
-bei den übrigen Strassen vom Bezirk erstellt. Vorbehalten bleiben die Bestimmungen der Baugesetzgebung bei Erschliessungsstrassen.
-Art. 24
+<sup>1</sup> Erhebliche Nachteile, die dadurch entstehen, dass eine Baute beim Wiederaufbau auf eine im Interesse einer Strasse festgelegte Baulinie zurückversetzt werden muss, werden entschädigt. Die Behörde, welche die Baulinie erlassen hat, legt die Höhe der Entschädigung fest.
 
-Strassenprojekt
+## III.3. Ausführung
 
-Das Strassenprojekt besteht aus:
-a. den Projektplänen und nötigenfalls einem Projektbeschrieb, aus denen Lage,
-Ausmasse und Gestaltung der Verkehrsflächen sowie der übrigen Strassenbestandteile mit den erforderlichen Anpassungen ersichtlich sind;
-b. nötigenfalls dem Kostenvoranschlag und dem Beschrieb;
-c. einem allfälligen Baulinienplan;
-d. den allfälligen Perimeterunterlagen.
-Art. 25
+###### Art. 32 \* Landerwerb
 
-Anhörung
+<sup>1</sup> Für den Bau benötigte Rechte sind freihändig oder im Landumlegungs- oder Grenzbereinigungsverfahren nach den Bestimmungen des Baugesetzes oder nötigenfalls im Enteignungsverfahren zu erwerben.
 
-1
+<sup>2</sup> Das Landumlegungsverfahren kann bei Staatsstrassen vom Bau- und Umweltdepartement, bei den übrigen Strassen vom Bezirksrat angeordnet werden. Es wird sinngemäss das Verfahren nach Art. 56 des Baugesetzes vom 29. April 2012 (BauG) angewendet. \*
 
-Bei Staatsstrassen hört das Bau- und Umweltdepartement die betroffenen Bezirke
-zum Projekt an.
-2
+<sup>3</sup> Bei bestehenden nicht vermarkten Bezirksstrassen und -wegen kann ein zusätzlicher oder veränderter Landbedarf vom Bezirk mittels einer öffentlich-rechtlichen Eigentumsbeschränkung zu Lasten der betreffenden Grundstücke sichergestellt werden. Die Eigentumsbeschränkung ist im Grundbuch anzumerken.
 
-Ist von einer Bezirks- oder einer übrigen Strasse auch ein anderer Bezirk betroffen,
-so wird dieser vom zuständigen Bezirksrat angehört.
-Art. 26
-Visierung
+<sup>4</sup> Das Enteignungsrecht steht bei Staatsstrassen dem Kanton, bei Bezirksstrassen dem Bezirk zu. Der Bezirksrat kann dieses Recht auch privaten Erstellern öffentlicher Strassen einräumen.
 
-Spätestens mit Beginn der öffentlichen Auflage ist das Projekt im Gelände auszustecken oder zu markieren. Bei Projekten, die im Gelände nur unwesentlich in Erscheinung treten, kann auf die Visierung verzichtet werden.
-Art. 27
+###### Art. 33 Baubeginn
 
-Öffentliche
-Auflage
+<sup>1</sup> Mit dem Bau darf erst begonnen werden, wenn:
 
-Das Strassenprojekt wird bei Staatsstrassen vom Bau- und Umweltdepartement,
-bei den übrigen Strassen vom Bezirk bzw. von der Feuerschaugemeinde Appenzell
-während 20 Tagen öffentlich aufgelegt. Die Eigentümer der direkt angrenzenden
-Grundstücke sind von der Auflage schriftlich zu benachrichtigen.
+- a) Strassen- und Baulinienpläne rechtskräftig sind;
+- b) die perimeterpflichtigen Grundstücke und deren prozentuale Anteile rechtskräftig festgelegt sind;
+- c) die Abtretung privater Rechte geregelt ist, wobei Art. 30 des Enteignungsgesetzes vorbehalten ist, oder wenn derjenige, der private Rechte abtreten muss, dem Baubeginn schriftlich zugestimmt hat;
+- d) der Kreditbeschluss vorliegt.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-7
+# IV. Verhältnis zu angrenzenden Grundstücken
 
-725.000
+###### Art. 34 Rechtsstellung der Anstösser
 
-Art. 281
-Art. 29
-Strassenprojekte der Bezirke und der Feuerschaugemeinde Appenzell sind mit dem
-Bau- und Umweltdepartement zu koordinieren.
+<sup>1</sup> Anstösser haben keine besonderen Rechte an Strassen und Wegen, soweit dieses Gesetz nichts anderes bestimmt.
 
-Koordination
+###### Art. 35 Bewilligungspflichtige Vorhaben
 
-Art. 302
-1
+<sup>1</sup> Auf den an Strassen angrenzenden Grundstücken unterstehen der Bewilligungspflicht:
 
-Trassees für geplante Strassen können bei Staatsstrassen von der Standeskommission, bei allen übrigen Strassen vom Bezirksrat mit einem Baulinienplan freigehalten werden. Art. 27 und 28 dieses Gesetzes sind sinngemäss anwendbar.
+- a) Bau oder Änderung von Zufahrten, Zugängen und Einmündungen;
+- b) Einleitung von Abwasser oder ständig fliessendem Wasser auf die Strasse oder in die Strassenkanalisation.
 
-Trasseefreihaltung
+<sup>2</sup> Bewilligungsbehörde ist bei Staatsstrassen das Bau- und Umweltdepartement, bei den übrigen Strassen der Bezirksrat. Die Bewilligung wird erteilt, wenn weder die Strasse beeinträchtigt noch der Verkehr gefährdet wird und wenn das zusätzliche Abwasser von der Strassenkanalisation aufgenommen werden kann.
 
-2
+###### Art. 36 Kostentragung bei Anpassungsarbeiten
 
-Liegt die Strasse in einem Gebiet, für welches ein Quartierplan nach Art. 50 ff. des
-Baugesetzes vom 29. April 2012 (BauG) erstellt wird, kann die Trasseefreihaltung
-im Rahmen dieses Quartierplanes und nach den dafür geltenden Verfahren erfolgen.
-3
+<sup>1</sup> Die wegen dem Bau oder der Änderung von Strassen erforderliche Anpassung von bestehenden Zufahrten, Zugängen und Einmündungen sowie von Anschlüssen an die Strassenkanalisation sind Sache des Strasseneigentümers. Erhebliche Verbesserungen gegenüber dem ursprünglichen Zustand können den beteiligten Grundeigentümern im Perimeterverfahren überbunden werden.
 
-Innerhalb des durch Baulinien gesicherten Strassentrassees können Bauten und
-Anlagen nur mit Bewilligung des Bau- und Umweltdepartementes bzw. des Bezirks
-erstellt oder verändert werden. Die Bewilligung wird erteilt, wenn die spätere Realisierung der Strasse nicht erschwert oder verunmöglicht wird. Die Bewilligung kann
-befristet und mit einem Beseitigungsrevers versehen werden, welcher im Grundbuch auf Kosten des Gesuchstellers anzumerken ist.
-Art. 31
-Erhebliche Nachteile, die dadurch entstehen, dass eine Baute beim Wiederaufbau
-auf eine im Interesse einer Strasse festgelegte Baulinie zurückversetzt werden
-muss, werden entschädigt. Die Behörde, welche die Baulinie erlassen hat, legt die
-Höhe der Entschädigung fest.
+<sup>2</sup> Die Kosten für neue Zufahrten, Zugänge und Einmündungen sowie für Anschlüsse an die Strassenkanalisation gehen einschliesslich allfälliger Anpassungs- und Wiederherstellungsarbeiten am Strassenbauwerk zulasten der Grundeigentümer bzw. der Verursacher.
 
-Entschädigung
-aufgrund von
-Baulinien
+###### Art. 37 Anschlussgebühren
 
-3. Ausführung
-Art. 323
-1
+<sup>1</sup> Wenn ein Grundstück neu an die Strassenkanalisation angeschlossen wird oder auf dem Grundstück Massnahmen getroffen werden, welche die bisherigen Einleitungsmengen wesentlich erhöhen, erhebt der Strasseneigentümer beim Grundeigentümer bzw. beim Verursacher eine Anschlussgebühr. Diese beträgt mindestens Fr. 300.-- und höchstens Fr. 3'000.-- und wird nach der Menge des von der Strassenkanalisation neu oder zusätzlich aufzunehmenden Abwassers bemessen.
 
-Für den Bau benötigte Rechte sind freihändig oder im Landumlegungs- oder
-Grenzbereinigungsverfahren nach den Bestimmungen des Baugesetzes oder nötigenfalls im Enteignungsverfahren zu erwerben.
-2
+<sup>2</sup> Bei Grundstücken, für welche bereits eine Anschlussgebühr nach dem Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer entrichtet worden ist, entfällt die Anschlussgebühr nach Abs. 1 oder sie wird angemessen reduziert. \*
 
-Das Landumlegungsverfahren kann bei Staatsstrassen vom Bau- und Umweltdepartement, bei den übrigen Strassen vom Bezirksrat angeordnet werden. Es wird
-sinngemäss das Verfahren nach Art. 56 des Baugesetzes vom 29. April 2012
-(BauG) angewendet.
-1 Aufgehoben durch VerwVG vom 30. April 2000.
-2 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 2) durch Baugesetz vom
-29. April 2012 (Inkrafttreten: 1. Januar 2013).
-3 Abgeändert durch LdsgB vom 30. April 2006 (Abs. 3 vom Eidg. Justiz- und Polizeidepartement genehmigt am 2. Juni 2006). Abgeändert (Abs. 2) durch Baugesetz vom 29. April 2012 (Inkrafttreten:
-1. Januar 2013).
+###### Art. 38 Fahr- und Wegrechte
 
-Landerwerb
+<sup>1</sup> Durch die Aufhebung von Strassen nach diesem Gesetz dürfen keine Fahr- und Wegrechte entzogen werden.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+###### Art. 39 Zufahrt für Hinterlieger
 
-725.000
+<sup>1</sup> Um hinterliegenden Grundstücken die Einfahrt zu Strassen nach diesem Gesetz zu ermöglichen, sind die Eigentümer der vorderliegenden Grundstücke verpflichtet, gegen volle Entschädigung die notwendigen Fahr- und Wegrechte zu erteilen oder den notwendigen Boden zu Eigentum abzutreten.
 
-8
+<sup>2</sup> Kommt zwischen den beteiligten Grundeigentümern keine Einigung zustande, entscheidet der Bezirksrat der gelegenen Sache.
 
-3
+###### Art. 40 Beanspruchung des Grundeigentums
 
-Bei bestehenden nicht vermarkten Bezirksstrassen und -wegen kann ein zusätzlicher oder veränderter Landbedarf vom Bezirk mittels einer öffentlich-rechtlichen
-Eigentumsbeschränkung zu Lasten der betreffenden Grundstücke sichergestellt
-werden. Die Eigentumsbeschränkung ist im Grundbuch anzumerken.
-4
+<sup>1</sup> An die Strasse angrenzende Grundstücke können beansprucht werden für:
 
-Das Enteignungsrecht steht bei Staatsstrassen dem Kanton, bei Bezirksstrassen
-dem Bezirk zu. Der Bezirksrat kann dieses Recht auch privaten Erstellern öffentlicher Strassen einräumen.
-Art. 33
-Baubeginn
+- a) die Schneeablagerung sowie für Vorrichtungen gegen Schneeverwehungen;
+- b) das von der Strasse abfliessende unverschmutzte Oberflächenwasser;
+- c) das Anbringen von Signalen und anderen Einrichtungen für den Verkehr;
+- d) Massnahmen an Strassen oder an Gebäuden nach der Gesetzgebung über den Umweltschutz;
+- e) Massnahmen zur Abwendung von Gefahren für Strasse und Verkehr.
 
-Mit dem Bau darf erst begonnen werden, wenn:
-a. Strassen- und Baulinienpläne rechtskräftig sind;
-b. die perimeterpflichtigen Grundstücke und deren prozentuale Anteile rechtskräftig festgelegt sind;
-c. die Abtretung privater Rechte geregelt ist, wobei Art. 30 des Enteignungsgesetzes vorbehalten ist, oder wenn derjenige, der private Rechte abtreten muss,
-dem Baubeginn schriftlich zugestimmt hat;
-d. der Kreditbeschluss vorliegt.
-IV. Verhältnis zu angrenzenden Grundstücken
-Art. 34
+<sup>2</sup> Im Zusammenhang mit Strassenprojektierung und -bau können Grundstücke vorübergehend in Anspruch genommen werden für Vermessungen, Baugrundsondierungen und ähnliche Vorbereitungsarbeiten, Visierung, Bauinstallationen, die Lagerung von Material, das Überprofil für den Strassenkoffer sowie für Massnahmen zur Aufrechterhaltung des Verkehrs. \*
 
-Rechtsstellung
-der Anstösser
+<sup>3</sup> Die Interessen der Grundeigentümer werden angemessen berücksichtigt. Schäden und wesentliche Beeinträchtigungen werden vom Verursacher entschädigt. Können sich die Beteiligten über die Entschädigungshöhe nicht einigen, werden die Bestimmungen des Gesetzes über die Enteignung sinngemäss angewendet.
 
-Anstösser haben keine besonderen Rechte an Strassen und Wegen, soweit dieses
-Gesetz nichts anderes bestimmt.
-Art. 35
+###### Art. 41 Abstandsvorschriften
 
-Bewilligungspflichtige
-Vorhaben
+<sup>1</sup> Ober- und unterirdische Bauten und Anlagen, offene und geschlossene Einfriedungen, Stützmauern, Abgrabungen, Reklamen, Ablagerungen und ähnliche Vorkehren haben gegenüber Strassen die Verkehrssicherheit gewährleistende Abstände einzuhalten. Zu diesem Zweck können auch Baulinien festgelegt werden.
 
-1
+<sup>2</sup> Bäume, Sträucher und Hecken sind so zu pflanzen und zu schneiden, dass die Verkehrssicherheit jederzeit gewährleistet ist.
 
-Auf den an Strassen angrenzenden Grundstücken unterstehen der Bewilligungspflicht:
-a. Bau oder Änderung von Zufahrten, Zugängen und Einmündungen;
-b. Einleitung von Abwasser oder ständig fliessendem Wasser auf die Strasse oder
-in die Strassenkanalisation.
-2
+###### Art. 42 Einfriedungen
 
-Bewilligungsbehörde ist bei Staatsstrassen das Bau- und Umweltdepartement, bei
-den übrigen Strassen der Bezirksrat. Die Bewilligung wird erteilt, wenn weder die
-Strasse beeinträchtigt noch der Verkehr gefährdet wird und wenn das zusätzliche
-Abwasser von der Strassenkanalisation aufgenommen werden kann.
-Art. 36
-Kostentragung
-bei Anpassungsarbeiten
+<sup>1</sup> Erstellung und Unterhalt von Einfriedungen an Strassen sind in der Regel Sache der Anstösser.
 
-1
+# V. Kostentragung und Finanzierung
 
-Die wegen dem Bau oder der Änderung von Strassen erforderliche Anpassung von
-bestehenden Zufahrten, Zugängen und Einmündungen sowie von Anschlüssen an
-die Strassenkanalisation sind Sache des Strasseneigentümers. Erhebliche Verbesserungen gegenüber dem ursprünglichen Zustand können den beteiligten Grundeigentümern im Perimeterverfahren überbunden werden.
-2
+## V.1. Staatsstrassen
 
-Die Kosten für neue Zufahrten, Zugänge und Einmündungen sowie für Anschlüsse
-an die Strassenkanalisation gehen einschliesslich allfälliger Anpassungs- und Wie-
+###### Art. 43 \* Grundsatz
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-9
+<sup>1</sup> Die Kosten für Bau und Unterhalt der Staatsstrassen fallen unter Vorbehalt von Art. 45 dieses Gesetzes zulasten des Kantons.
 
-725.000
+###### Art. 44 \* Beiträge Dritter
 
-derherstellungsarbeiten am Strassenbauwerk zulasten der Grundeigentümer bzw.
-der Verursacher.
-Art. 371
-1
+<sup>1</sup> Erfolgt der Bau einer Staatsstrasse weitgehend im Interesse von Dritten, können ihnen Beiträge auferlegt werden. Die Beitragshöhe ist in einer Vereinbarung oder im Perimeterverfahren nach Art. 51 ff. dieses Gesetzes festzulegen.
 
-Wenn ein Grundstück neu an die Strassenkanalisation angeschlossen wird oder
-auf dem Grundstück Massnahmen getroffen werden, welche die bisherigen Einleitungsmengen wesentlich erhöhen, erhebt der Strasseneigentümer beim Grundeigentümer bzw. beim Verursacher eine Anschlussgebühr. Diese beträgt mindestens
-Fr. 300.— und höchstens Fr. 3'000.— und wird nach der Menge des von der Strassenkanalisation neu oder zusätzlich aufzunehmenden Abwassers bemessen.
+## V.2. Bezirksstrassen
 
-Anschlussgebühren
+###### Art. 45 \* Beiträge an die Strassenlasten der Bezirke
 
-2
+<sup>1</sup> Der Kanton leistet Beiträge an die Strassenlasten der Bezirke. Die Beiträge werden finanziert aus dem Kantonsanteil an den nicht werkgebundenen Mineralölsteueranteilen sowie aus der Leistungsabhängigen Schwerverkehrsabgabe (LSVA).
 
-Bei Grundstücken, für welche bereits eine Anschlussgebühr nach dem Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer entrichtet worden
-ist, entfällt die Anschlussgebühr nach Abs. 1 oder sie wird angemessen reduziert.
-Art. 38
-Durch die Aufhebung von Strassen nach diesem Gesetz dürfen keine Fahr- und
-Wegrechte entzogen werden.
+<sup>2</sup> Einzelheiten regelt die Verordnung.
 
-Fahr- und Wegrechte
+###### Art. 46 Grundeigentümerbeiträge a. Grundsatz
 
-Art. 39
-1
+<sup>1</sup> Soweit den Grundeigentümern durch den Bau einer Bezirksstrasse ein Sondervorteil entsteht, haben sie sich an den Baukosten zu beteiligen.
 
-Um hinterliegenden Grundstücken die Einfahrt zu Strassen nach diesem Gesetz zu
-ermöglichen, sind die Eigentümer der vorderliegenden Grundstücke verpflichtet,
-gegen volle Entschädigung die notwendigen Fahr- und Wegrechte zu erteilen oder
-den notwendigen Boden zu Eigentum abzutreten.
+<sup>2</sup> Der von den Grundeigentümern insgesamt zu tragende Anteil beträgt:
 
-Zufahrt für
-Hinterlieger
+- a) \* Die vollen Kosten bei reinen Erschliessungsstrassen, unter Vorbehalt von Art. 55 Abs. 3 des Baugesetzes vom 29. April 2012 (BauG);
+- b) einen angemessenen, tieferen Anteil bei den übrigen Erschliessungs- und Bezirksstrassen.
 
-2
+<sup>3</sup> Der Bezirk kann auch bei den übrigen Bezirksstrassen bis zu 100% der Kosten überwälzen, wenn deren Bau oder Änderung weitgehend im Interesse einzelner Bauten und Anlagen, welche ein grosses Verkehrsaufkommen verursachen, erforderlich ist.
 
-Kommt zwischen den beteiligten Grundeigentümern keine Einigung zustande, entscheidet der Bezirksrat der gelegenen Sache.
-Art. 402
-1
+<sup>4</sup> Die auf die Grundeigentümer entfallenden Beiträge werden im Perimeterverfahren nach Art. 51 ff. dieses Gesetzes festgelegt. Die Genehmigung des Bezirksbeitrages durch die Bezirksgemeinde bleibt vorbehalten. \*
 
-An die Strasse angrenzende Grundstücke können beansprucht werden für:
-a. die Schneeablagerung sowie für Vorrichtungen gegen Schneeverwehungen;
-b. das von der Strasse abfliessende unverschmutzte Oberflächenwasser;
-c. das Anbringen von Signalen und anderen Einrichtungen für den Verkehr;
-d. Massnahmen an Strassen oder an Gebäuden nach der Gesetzgebung über
-den Umweltschutz;
-e. Massnahmen zur Abwendung von Gefahren für Strasse und Verkehr.
-2
+###### Art. 47 b. Nachträgliche Beiträge
 
-Im Zusammenhang mit Strassenprojektierung und -bau können Grundstücke vorübergehend in Anspruch genommen werden für Vermessungen, Baugrundsondierungen und ähnliche Vorbereitungsarbeiten, Visierung, Bauinstallationen, die Lagerung von Material, das Überprofil für den Strassenkoffer sowie für Massnahmen zur
-Aufrechterhaltung des Verkehrs.
+<sup>1</sup> Grundeigentümer können nachträglich zu Beiträgen nach Art. 46 dieses Gesetzes verpflichtet werden, wenn ihnen innert 15 Jahren nach dem Bau der Strasse ein Sondervorteil entsteht. \*
 
-1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
-2 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
+<sup>2</sup> Die Beiträge werden für Bau und Unterhalt der betreffenden Strassen verwendet.
 
-Beanspruchung
-des Grundeigentums
+<sup>3</sup> Sie werden vom Bezirk verwaltet, wenn der Unterhalt nicht gemeinschaftlich besorgt wird. Trägt der Bezirk den Unterhalt, fallen die Beiträge ihm zu.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+###### Art. 48 Strassen in mehreren Bezirken
 
-725.000
+<sup>1</sup> Führt eine zu bauende Bezirksstrasse über das Gebiet von zwei oder mehreren Bezirken und können sich diese über die Notwendigkeit des Baus, die Art der Ausführung oder die Verteilung der Kosten nicht einigen, so entscheidet darüber die Standeskommission endgültig.
 
-10
+## V.3. Übrige Strassen
 
-3
+###### Art. 49 \* Güter- und Waldstrassen
 
-Die Interessen der Grundeigentümer werden angemessen berücksichtigt. Schäden
-und wesentliche Beeinträchtigungen werden vom Verursacher entschädigt. Können
-sich die Beteiligten über die Entschädigungshöhe nicht einigen, werden die Bestimmungen des Gesetzes über die Enteignung sinngemäss angewendet.
-Art. 41
-Abstandsvorschriften
+<sup>1</sup> Die Beiträge von Kanton und Bezirken an Bau und Sanierung von Güter- und Waldstrassen richten sich nach der Verordnung über Strukturverbesserungen und Betriebshilfe in der Landwirtschaft und dem kantonalen Waldgesetz.
 
-1
+###### Art. 50 \* Private Erschliessungsstrassen
 
-Ober- und unterirdische Bauten und Anlagen, offene und geschlossene Einfriedungen, Stützmauern, Abgrabungen, Reklamen, Ablagerungen und ähnliche Vorkehren haben gegenüber Strassen die Verkehrssicherheit gewährleistende Abstände einzuhalten. Zu diesem Zweck können auch Baulinien festgelegt werden.
-2
+<sup>1</sup> Unter den Voraussetzungen von Art. 55 Abs. 3 des Baugesetzes vom 29. April 2012 (BauG) können die Bezirke ausnahmsweise auch an den Bau privater Erschliessungsstrassen Beiträge leisten.
 
-Bäume, Sträucher und Hecken sind so zu pflanzen und zu schneiden, dass die
-Verkehrssicherheit jederzeit gewährleistet ist.
-Art. 42
-Einfriedungen
+## V.3a. Sanierung bestehender Bahnübergänge \*
 
-Erstellung und Unterhalt von Einfriedungen an Strassen sind in der Regel Sache
-der Anstösser.
-V. Kostentragung und Finanzierung
-1. Staatsstrassen
-Art. 431
+###### Art. 50<sup>bis</sup> \* Beiträge des Kantons und der Bezirke
 
-Grundsatz
+<sup>1</sup> Die Kosten für Anpassung und Aufhebung von Bahnübergängen haben Bahnunternehmung und Strasseneigentümer in dem Verhältnis zu tragen, als die Entwicklung des Verkehrs auf ihren Anlagen sie bedingt. Lässt sich die Entwicklung nicht feststellen, leisten der Kanton und die Bezirke Beiträge nach diesem Artikel.
 
-Die Kosten für Bau und Unterhalt der Staatsstrassen fallen unter Vorbehalt von
-Art. 45 dieses Gesetzes zulasten des Kantons.
-Art. 442
+<sup>2</sup> Der Kanton leistet Beiträge an die Kosten der Aufhebung oder Anpassung bestehender Bahnübergänge auf Bezirks- und Privatstrassen, welche der Verordnung über Bau und Betrieb der Eisenbahnen vom 23. November 1983 (EBV) nicht entsprechen und gemäss Art. 37f EBV aufzuheben oder anzupassen sind.
 
-Beiträge Dritter
+<sup>3</sup> Die Bezirke leisten Beiträge an die Kosten der Aufhebung oder Anpassung bestehender Bahnübergänge auf Privatstrassen.
 
-Erfolgt der Bau einer Staatsstrasse weitgehend im Interesse von Dritten, können
-ihnen Beiträge auferlegt werden. Die Beitragshöhe ist in einer Vereinbarung oder im
-Perimeterverfahren nach Art. 51 ff. dieses Gesetzes festzulegen.
-2. Bezirksstrassen
-Art. 453
+<sup>4</sup> Sofern Privatpersonen die Kostentragung unter Berücksichtigung der gemäss diesem Artikel zu leistenden Kantons- und Bezirksbeiträge nicht oder nur teilweise zumutbar ist, werden die Beiträge des Kantons und der Bezirke entsprechend erhöht.
 
-Beiträge an die
-Strassenlasten
-der Bezirke
+<sup>5</sup> Die von Kanton und Bezirk zu leistenden Beiträge können gekürzt oder verweigert werden, wenn die geplante Sanierungsmassnahme im Vergleich zu anderen möglichen Massnahmen unverhältnismässig oder unzweckmässig erscheint.
 
-1
+<sup>6</sup> Der Kanton kann die von Privatpersonen zu tragenden Kosten der Aufhebung oder Anpassung bestehender Bahnübergänge auf Privatstrassen bevorschussen. Für die bevorschussten Kosten samt Zinsen besteht ein allen anderen Pfandrechten vorangehendes gesetzliches Grundpfandrecht ohne Eintragung im Grundbuch.
 
-Der Kanton leistet Beiträge an die Strassenlasten der Bezirke. Die Beiträge werden
-finanziert aus dem Kantonsanteil an den nicht werkgebundenen Mineralölsteueranteilen sowie aus der Leistungsabhängigen Schwerverkehrsabgabe (LSVA).
-2
+<sup>7</sup> Der Grosse Rat erlässt die erforderlichen Ausführungsbestimmungen.
 
-Einzelheiten regelt die Verordnung.
+## V.4. Perimeterverfahren
 
-1 Abgeändert durch LdsgB vom 25. April 2004.
-2 Abgeändert durch LdsgB vom 25. April 2004.
-3 Neue Fassung durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+###### Art. 51 Durchführung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-11
+<sup>1</sup> Das Perimeterverfahren wird in folgenden Fällen durchgeführt:
 
-725.000
+- a) \* Festlegen von Beiträgen an den Bau von Staatsstrassen bei Bauten und Anlagen, die ein hohes Verkehrsaufkommen nach sich ziehen (Art. 44 dieses Gesetzes);
+- b) \* Festlegen der Grundeigentümerbeiträge an Bezirksstrassen (Art. 46 dieses Gesetzes);
+- c) Aufteilung der Bau- und Unterhaltskosten bei Privatstrassen.
 
-Art. 461
-1
+<sup>2</sup> Auf das Perimeterverfahren kann verzichtet werden, wenn die Kostenverteilung durch Vertrag gesichert ist.
 
-Soweit den Grundeigentümern durch den Bau einer Bezirksstrasse ein Sondervorteil entsteht, haben sie sich an den Baukosten zu beteiligen.
-2
+###### Art. 52 Grundsätze für die Kostenverteilung
 
-Der von den Grundeigentümern insgesamt zu tragende Anteil beträgt:
-a. Die vollen Kosten bei reinen Erschliessungsstrassen, unter Vorbehalt von
-Art. 55 Abs. 3 des Baugesetzes vom 29. April 2012 (BauG);
-b. einen angemessenen, tieferen Anteil bei den übrigen Erschliessungs- und Bezirksstrassen.
+<sup>1</sup> Die den Grundeigentümern im Perimeterverfahren belasteten Beiträge dürfen gesamthaft den durch den Strassenbau geschaffenen Sondervorteil nicht übersteigen.
 
-Grundeigentümerbeiträge
-a. Grundsatz
+<sup>2</sup> Die Verteilung auf die einzelnen Grundstücke erfolgt nach Massgabe der anrechenbaren Grundstücksfläche. Zusätzlich können weitere Kriterien berücksichtigt werden wie zum Beispiel:
 
-3
+- a) die Nutzungsmöglichkeiten, wenn die Grundstücke in unterschiedlichen Nutzungszonen liegen;
+- b) die Lage des Grundstücks zur beitragspflichtigen Strasse;
+- c) bereits vorhandene Erschliessungen eines Grundstücks.
 
-Der Bezirk kann auch bei den übrigen Bezirksstrassen bis zu 100% der Kosten
-überwälzen, wenn deren Bau oder Änderung weitgehend im Interesse einzelner
-Bauten und Anlagen, welche ein grosses Verkehrsaufkommen verursachen, erforderlich ist.
-4
+###### Art. 53 Pfandrecht
 
-Die auf die Grundeigentümer entfallenden Beiträge werden im Perimeterverfahren
-nach Art. 51 ff. dieses Gesetzes festgelegt. Die Genehmigung des Bezirksbeitrages
-durch die Bezirksgemeinde bleibt vorbehalten.
-Art. 472
-1
+<sup>1</sup> Die Perimeterpflicht an öffentlichen Strassen und Wegen gilt als öffentlich-rechtliche Grundlast. Für Perimeterbeiträge besteht ein Pfandrecht, das allen anderen im Grundbuch eingetragenen Pfandrechten vorangeht.
 
-Grundeigentümer können nachträglich zu Beiträgen nach Art. 46 dieses Gesetzes
-verpflichtet werden, wenn ihnen innert 15 Jahren nach dem Bau der Strasse ein
-Sondervorteil entsteht.
+###### Art. 54 \* …
 
-b. Nachträgliche
-Beiträge
+# VI. Übergangs- und Schlussbestimmungen
 
-2
+###### Art. 55 \* …
 
-Die Beiträge werden für Bau und Unterhalt der betreffenden Strassen verwendet.
+###### Art. 56 \* …
 
-3
+###### Art. 57 Strafbestimmungen
 
-Sie werden vom Bezirk verwaltet, wenn der Unterhalt nicht gemeinschaftlich besorgt wird. Trägt der Bezirk den Unterhalt, fallen die Beiträge ihm zu.
-Art. 48
-Führt eine zu bauende Bezirksstrasse über das Gebiet von zwei oder mehreren
-Bezirken und können sich diese über die Notwendigkeit des Baus, die Art der Ausführung oder die Verteilung der Kosten nicht einigen, so entscheidet darüber die
-Standeskommission endgültig.
+<sup>1</sup> Zuwiderhandlungen gegen die Vorschriften dieses Gesetzes sowie dessen Ausführungsbestimmungen und gestützt darauf erlassener Verfügungen werden mit Busse von Fr. 100.-- bis Fr. 10'000.-- bestraft. Zuständig ist bei Staatsstrassen die Standeskommission, bei den übrigen Strassen der Bezirksrat.
 
-Strassen in mehreren Bezirken
+<sup>2</sup> Wird die Widerhandlung von einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft begangen, so sind die Strafbestimmungen auf die Mitglieder der Organe oder der Gesellschaft anwendbar, die für sie gehandelt haben oder hätten handeln sollen, für Bussen und Kosten jedoch unter solidarischer Mithaftung der juristischen Person oder der Gesellschaft.
 
-3. Übrige Strassen
-Art. 493
-Die Beiträge von Kanton und Bezirken an Bau und Sanierung von Güter- und Waldstrassen richten sich nach der Verordnung über Strukturverbesserungen und Betriebshilfe in der Landwirtschaft und dem kantonalen Waldgesetz.
+###### Art. 58 Ausführungsbestimmungen
 
-1 Abgeändert (Abs. 4) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 2 lit. a) durch Baugesetz
-vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
-2 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
-3 Abgeändert durch LdsgB vom 25. April 2004.
+<sup>1</sup> Der Grosse Rat erlässt auf dem Verordnungsweg die erforderlichen Ausführungsbestimmungen.
 
-Güter- und
-Waldstrassen
+###### Art. 59 Übergangsbestimmungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+<sup>1</sup> Für Verfahren, die sich auf das Gesetz über das Strassenwesen vom 24. April 1960 abstützen und beim Inkrafttreten des vorliegenden Gesetzes noch nicht abgeschlossen sind, gilt das bisherige Recht.
 
-725.000
+###### Art. 60 \* …
 
-12
+###### Art. 61 \* …
 
-Art. 501
-Private
-Erschliessungsstrassen
+###### Art. 62 Inkrafttreten
 
-Unter den Voraussetzungen von Art. 55 Abs. 3 des Baugesetzes vom 29. April
-2012 (BauG) können die Bezirke ausnahmsweise auch an den Bau privater Erschliessungsstrassen Beiträge leisten.
-3a. Sanierung bestehender Bahnübergänge
-Art. 50bis2
+<sup>1</sup> Der Grosse Rat bestimmt das Inkrafttreten dieses Gesetzes.[^2]
 
-Beiträge des
-Kantons und der
-Bezirke
+cGS -
 
-1
+# Änderungstabelle – Nach Beschluss
 
-Die Kosten für Anpassung und Aufhebung von Bahnübergängen haben Bahnunternehmung und Strasseneigentümer in dem Verhältnis zu tragen, als die Entwicklung des Verkehrs auf ihren Anlagen sie bedingt. Lässt sich die Entwicklung nicht
-feststellen, leisten der Kanton und die Bezirke Beiträge nach diesem Artikel.
-2
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 26.04.1998 | 01.01.1999 | Erlass | Erstfassung | - |
+| 30.04.2000 | 30.04.2000 | Art. 4 Abs. 2 | geändert | - |
+| 30.04.2000 | 30.04.2000 | Art. 5 Abs. 5 | aufgehoben | - |
+| 30.04.2000 | 30.04.2000 | Art. 28 | aufgehoben | - |
+| 30.04.2000 | 30.04.2000 | Art. 55 | aufgehoben | - |
+| 30.04.2000 | 30.04.2000 | Art. 56 | aufgehoben | - |
+| 25.04.2004 | 25.04.2004 | Erlasstitel | geändert | - |
+| 25.04.2004 | 25.04.2004 | Ingress | geändert | - |
+| 25.04.2004 | 25.04.2000 | Art. 5 Abs. 1 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 8 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 30 Abs. 3 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 37 Abs. 2 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 40 Abs. 2 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 43 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 44 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 46 Abs. 4 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 47 Abs. 1 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 49 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 51 Abs. 1, a) | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 51 Abs. 1, b) | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 60 | aufgehoben | - |
+| 25.04.2004 | 25.04.2004 | Art. 61 | aufgehoben | - |
+| 30.04.2006 | 30.04.2006 | Art. 8 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 32 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Titel V.3a. | eingefügt | - |
+| 30.04.2006 | 30.04.2006 | Art. 50<sup>bis</sup> | eingefügt | - |
+| 25.04.2010 | 01.01.2011 | Art. 3 Abs. 2 | geändert | - |
+| 25.04.2010 | 01.01.2011 | Art. 6 Abs. 2 | eingefügt | - |
+| 25.04.2010 | 01.01.2011 | Art. 16 | geändert | - |
+| 25.04.2010 | 01.01.2011 | Art. 17 | geändert | - |
+| 25.04.2010 | 01.01.2011 | Art. 45 | geändert | - |
+| 25.04.2010 | 01.01.2011 | Art. 54 | aufgehoben | - |
+| 29.04.2012 | 01.01.2013 | Art. 30 Abs. 2 | geändert | - |
+| 29.04.2012 | 01.01.2013 | Art. 32 Abs. 2 | geändert | - |
+| 29.04.2012 | 01.01.2013 | Art. 46 Abs. 2, a) | geändert | - |
+| 29.04.2012 | 01.01.2013 | Art. 50 | geändert | - |
+| 26.04.2015 | 26.04.2015 | Art. 20 | geändert | - |
 
-Der Kanton leistet Beiträge an die Kosten der Aufhebung oder Anpassung bestehender Bahnübergänge auf Bezirks- und Privatstrassen, welche der Verordnung
-über Bau und Betrieb der Eisenbahnen vom 23. November 1983 (EBV) nicht entsprechen und gemäss Art. 37f EBV aufzuheben oder anzupassen sind.
-3
+# Änderungstabelle – Nach Artikel
 
-Die Bezirke leisten Beiträge an die Kosten der Aufhebung oder Anpassung bestehender Bahnübergänge auf Privatstrassen.
-4
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 26.04.1998 | 01.01.1999 | Erstfassung | - |
+| Erlasstitel | 25.04.2004 | 25.04.2004 | geändert | - |
+| Ingress | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 3 Abs. 2 | 25.04.2010 | 01.01.2011 | geändert | - |
+| Art. 4 Abs. 2 | 30.04.2000 | 30.04.2000 | geändert | - |
+| Art. 5 Abs. 1 | 25.04.2004 | 25.04.2000 | geändert | - |
+| Art. 5 Abs. 5 | 30.04.2000 | 30.04.2000 | aufgehoben | - |
+| Art. 6 Abs. 2 | 25.04.2010 | 01.01.2011 | eingefügt | - |
+| Art. 8 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 8 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 16 | 25.04.2010 | 01.01.2011 | geändert | - |
+| Art. 17 | 25.04.2010 | 01.01.2011 | geändert | - |
+| Art. 20 | 26.04.2015 | 26.04.2015 | geändert | - |
+| Art. 28 | 30.04.2000 | 30.04.2000 | aufgehoben | - |
+| Art. 30 Abs. 2 | 29.04.2012 | 01.01.2013 | geändert | - |
+| Art. 30 Abs. 3 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 32 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 32 Abs. 2 | 29.04.2012 | 01.01.2013 | geändert | - |
+| Art. 37 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 40 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 43 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 44 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 45 | 25.04.2010 | 01.01.2011 | geändert | - |
+| Art. 46 Abs. 2, a) | 29.04.2012 | 01.01.2013 | geändert | - |
+| Art. 46 Abs. 4 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 47 Abs. 1 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 49 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 50 | 29.04.2012 | 01.01.2013 | geändert | - |
+| Titel V.3a. | 30.04.2006 | 30.04.2006 | eingefügt | - |
+| Art. 50<sup>bis</sup> | 30.04.2006 | 30.04.2006 | eingefügt | - |
+| Art. 51 Abs. 1, a) | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 51 Abs. 1, b) | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 54 | 25.04.2010 | 01.01.2011 | aufgehoben | - |
+| Art. 55 | 30.04.2000 | 30.04.2000 | aufgehoben | - |
+| Art. 56 | 30.04.2000 | 30.04.2000 | aufgehoben | - |
+| Art. 60 | 25.04.2004 | 25.04.2004 | aufgehoben | - |
+| Art. 61 | 25.04.2004 | 25.04.2004 | aufgehoben | - |
 
-Sofern Privatpersonen die Kostentragung unter Berücksichtigung der gemäss diesem Artikel zu leistenden Kantons- und Bezirksbeiträge nicht oder nur teilweise zumutbar ist, werden die Beiträge des Kantons und der Bezirke entsprechend erhöht.
-5
-
-Die von Kanton und Bezirk zu leistenden Beiträge können gekürzt oder verweigert
-werden, wenn die geplante Sanierungsmassnahme im Vergleich zu anderen möglichen Massnahmen unverhältnismässig oder unzweckmässig erscheint.
-6
-
-Der Kanton kann die von Privatpersonen zu tragenden Kosten der Aufhebung oder
-Anpassung bestehender Bahnübergänge auf Privatstrassen bevorschussen. Für die
-bevorschussten Kosten samt Zinsen besteht ein allen anderen Pfandrechten vorangehendes gesetzliches Grundpfandrecht ohne Eintragung im Grundbuch.
-7
-
-Der Grosse Rat erlässt die erforderlichen Ausführungsbestimmungen.
-4. Perimeterverfahren
-Art. 513
-
-Durchführung
-
-1
-
-Das Perimeterverfahren wird in folgenden Fällen durchgeführt:
-a. Festlegen von Beiträgen an den Bau von Staatsstrassen bei Bauten und Anlagen, die ein hohes Verkehrsaufkommen nach sich ziehen (Art. 44 dieses Gesetzes);
-b. Festlegen der Grundeigentümerbeiträge an Bezirksstrassen (Art. 46 dieses
-Gesetzes);
-1 Abgeändert durch Baugesetz vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
-2 Eingefügt durch LdsgB vom 30. April 2006.
-3 Abgeändert (Abs. 1 lit. a und b) durch LdsgB vom 25. April 2004.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-13
-
-c.
-
-725.000
-
-Aufteilung der Bau- und Unterhaltskosten bei Privatstrassen.
-
-2
-
-Auf das Perimeterverfahren kann verzichtet werden, wenn die Kostenverteilung
-durch Vertrag gesichert ist.
-Art. 52
-1
-
-Die den Grundeigentümern im Perimeterverfahren belasteten Beiträge dürfen gesamthaft den durch den Strassenbau geschaffenen Sondervorteil nicht übersteigen.
-2
-
-Die Verteilung auf die einzelnen Grundstücke erfolgt nach Massgabe der anrechenbaren Grundstücksfläche. Zusätzlich können weitere Kriterien berücksichtigt
-werden wie zum Beispiel:
-a. die Nutzungsmöglichkeiten, wenn die Grundstücke in unterschiedlichen Nutzungszonen liegen;
-b. die Lage des Grundstücks zur beitragspflichtigen Strasse;
-c. bereits vorhandene Erschliessungen eines Grundstücks.
-
-Grundsätze für
-die Kostenverteilung
-
-Art. 53
-Die Perimeterpflicht an öffentlichen Strassen und Wegen gilt als öffentlichrechtliche Grundlast. Für Perimeterbeiträge besteht ein Pfandrecht, das allen anderen im Grundbuch eingetragenen Pfandrechten vorangeht.
-
-Pfandrecht
-
-Art. 541
-
-VI. Übergangs- und Schlussbestimmungen
-Art. 55 - 562
-Art. 57
-1
-
-Zuwiderhandlungen gegen die Vorschriften dieses Gesetzes sowie dessen Ausführungsbestimmungen und gestützt darauf erlassener Verfügungen werden mit Busse
-von Fr. 100.— bis Fr. 10'000.— bestraft. Zuständig ist bei Staatsstrassen die Standeskommission, bei den übrigen Strassen der Bezirksrat.
-2
-
-Wird die Widerhandlung von einer juristischen Person oder einer Kollektiv- oder
-Kommanditgesellschaft begangen, so sind die Strafbestimmungen auf die Mitglieder der Organe oder der Gesellschaft anwendbar, die für sie gehandelt haben oder
-hätten handeln sollen, für Bussen und Kosten jedoch unter solidarischer Mithaftung
-der juristischen Person oder der Gesellschaft.
-
-1 Aufgehoben durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-2 Aufgehoben durch VerwVG vom 30. April 2000.
-
-Strafbestimmungen
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-725.000
-
-14
-
-Art. 58
-Ausführungsbestimmungen
-
-Der Grosse Rat erlässt auf dem Verordnungsweg die erforderlichen Ausführungsbestimmungen.
-Art. 59
-
-Übergangsbestimmungen
-
-Für Verfahren, die sich auf das Gesetz über das Strassenwesen vom 24. April 1960
-abstützen und beim Inkrafttreten des vorliegenden Gesetzes noch nicht abgeschlossen sind, gilt das bisherige Recht.
-Art. 60 - 611
-
-Art. 62
-Inkrafttreten
-
-Der Grosse Rat bestimmt das Inkrafttreten dieses Gesetzes.
-Vom Grossen Rat am 30. November 1998 per 1. Januar 1999 in Kraft gesetzt.
-
-1 Aufgehoben durch LdsgB vom 25. April 2004.
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+[^2]: Vom Grossen Rat am 30. November 1998 per 1. Januar 1999 in Kraft gesetzt.
