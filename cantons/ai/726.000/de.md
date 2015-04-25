@@ -3,93 +3,252 @@ jurisdiction: "AI"
 number: "726.000"
 title: "Gesetz über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2004-04-25"
-source: "https://www.lexfind.ch/tolv/187767/de"
+version: "2015-04-26"
+source: "https://www.lexfind.ch/tolv/4373/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1243"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-1
+Kanton Appenzell Innerrhoden
 
-755
+726.000
 
-Gesetz
-über das öffentliche Beschaffungswesen
+Gesetz über das öffentliche
+Beschaffungswesen
 (GöB)
-vom 29. April 20011
+vom 29. April 2001 (Stand 26. April 2015)
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
-gestützt auf Art. 11 Abs. 1 des Bundesgesetzes über den Binnenmarkt vom 6. Oktober 1995 (BGBM) und Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
-1872,2
+gestützt auf Art. 11 Abs. 1 des Bundesgesetzes über den Binnenmarkt vom
+6. Oktober 1995 (BGBM) und Art. 20 Abs. 1 der Kantonsverfassung vom
+24. Wintermonat 1872, *
 beschliesst:
 Art. 1
-Dieses Gesetz regelt das öffentliche Beschaffungswesen sowie den Vollzug:
-a) des eidgenössischen Binnenmarktgesetzes vom 6. Oktober 1995 im Bereich
-des öffentlichen Beschaffungswesens (BGBM);
-b) der internationalen und interkantonalen Vereinbarungen über das öffentliche Beschaffungswesen.
 
 Zweck
+
+Dieses Gesetz regelt das öffentliche Beschaffungswesen sowie den
+Vollzug:
+1
+
+a)
+b)
 
 Art. 2
 1
 
-Dieses Gesetz gilt für:
-a) die kantonale Verwaltung.
-b) Bezirke, Gemeinden und Körperschaften des kantonalen Rechts im Sinne von
-Art. 30 Abs. 1 EG ZGB sowie weitere Träger* von hoheitlichen Aufgaben.
-c) Unternehmen und Organisationen, die in der Wasser-, Energie- und Verkehrsversorgung sowie in der Telekommunikation tätig sind, soweit diese internationalen und interkantonalen Vereinbarungen unterstehen.
-
+des eidgenössischen Binnenmarktgesetzes vom 6. Oktober 1995 im
+Bereich des öffentlichen Beschaffungswesens (BGBM);
+der internationalen und interkantonalen Vereinbarungen über das öffentliche Beschaffungswesen.
 Geltungsbereich
 
+Dieses Gesetz gilt für:
+
+a)
+b) *
+c)
+
+die kantonale Verwaltung.
+Bezirke, Gemeinden und Körperschaften des kantonalen Rechts im
+Sinne von Art. 15 Abs. 1 EG ZGB sowie weitere Träger von hoheitlichen Aufgaben.
+Unternehmen und Organisationen, die in der Wasser-, Energie- und
+Verkehrsversorgung sowie in der Telekommunikation tätig sind, soweit diese internationalen und interkantonalen Vereinbarungen unterstehen.
+
+Es findet zudem Anwendung bei Objekten und Leistungen, an welche die
+öffentliche Hand (Bund, Kanton, Bezirke, Gemeinden) Beiträge in der Höhe
+von mehr als 50% der veranschlagten Gesamtkosten leistet.
 2
 
-Es findet zudem Anwendung bei Objekten und Leistungen, an welche die öffentliche
-Hand (Bund, Kanton, Bezirke, Gemeinden) Beiträge in der Höhe von mehr als 50 %
-der veranschlagten Gesamtkosten leistet.
-Art. 3
-Die Standeskommission kann mit Kantonen und Staaten Gegenrechtsvereinbarungen über die Vergabe von Bau-, Liefer- und Dienstleistungsaufträgen an Anbieter mit
-Wohnsitz oder Sitz im Gebiet der Vereinbarungspartner abschliessen.
-1 Mit Revision vom 25. April 2004.
-2 Ingress abgeändert durch LdsgB vom 25. April 2004.
-* Die Verwendung der männlichen Bezeichnung gilt sinngemäss für beide Geschlechter.
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
 
+726.000
+Art. 3
+
+Kanton Appenzell Innerrhoden
 Gegenrecht
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-
-755
-
-2
+Die Standeskommission kann mit Kantonen und Staaten Gegenrechtsvereinbarungen über die Vergabe von Bau-, Liefer- und Dienstleistungsaufträgen an Anbieter mit Wohnsitz oder Sitz im Gebiet der Vereinbarungspartner
+abschliessen.
+1
 
 Art. 4
+
 Haftung des Auftraggebers
 
-Der Auftraggeber haftet dem Anbieter für Schaden, den er durch eine rechtswidrige
-Verfügung verursacht hat. Die Haftung ist auf die Aufwendungen beschränkt, die
-dem Anbieter im Zusammenhang mit dem Rechtsmittelverfahren erwachsen sind.
+Der Auftraggeber haftet dem Anbieter für Schaden, den er durch eine
+rechtswidrige Verfügung verursacht hat. Die Haftung ist auf die Aufwendungen beschränkt, die dem Anbieter im Zusammenhang mit dem Rechtsmittelverfahren erwachsen sind.
+1
+
 Art. 5
 
 Rechtsmittel
 
+Gegen Verfügungen des Auftraggebers ist innert zehn Tagen die Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht zulässig.
 1
 
-Gegen Verfügungen des Auftraggebers ist innert zehn Tagen die Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht zulässig.
+Das Rechtsmittelverfahren (Rechtsschutz) gemäss der Interkantonalen
+Vereinbarung über das öffentliche Beschaffungswesen vom 25. November
+1994 findet ungeachtet der Schwellenwerte auf alle Verfahren dieses Gesetzes und seine Ausführungsvorschriften sinngemäss Anwendung.
 2
 
-Das Rechtsmittelverfahren (Rechtsschutz) gemäss der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994 findet ungeachtet der Schwellenwerte auf alle Verfahren dieses Gesetzes und seine Ausführungsvorschriften sinngemäss Anwendung.
+Im Übrigen ist das Verwaltungsgerichtsgesetz vom 25. April 2010 anwendbar, wobei jedoch die Gerichtsferien nicht gelten. *
 3
 
-Im Übrigen ist das Verwaltungsgerichtsgesetz vom 25. April 1999 anwendbar, wobei jedoch die Gerichtsferien nicht gelten.
 Art. 6
+
 Ausführungsbestimmungen
 
 Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
-Art. 71
+1
+
+Art. 7 *
+
+…
+
 Art. 8
 
 Inkrafttreten
 
-Der Grosse Rat bestimmt nach Annahme durch die Landsgemeinde das Inkrafttreten dieses Gesetzes.
+Der Grosse Rat bestimmt nach Annahme durch die Landsgemeinde das
+Inkrafttreten dieses Gesetzes.1)
+1
+
+1)
+
+2
+
 Vom Grossen Rat am 1. Oktober 2001 per 1. Januar 2002 in Kraft gesetzt.
 
-1 Aufgehoben durch LdsgB vom 25. April 2004.
+726.000
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+29.04.2001
+
+01.01.2002
+
+Erlass
+
+Erstfassung
+
+-
+
+25.04.2004
+
+25.04.2004
+
+Ingress
+
+geändert
+
+-
+
+25.04.2004
+
+25.04.2004
+
+Art. 7
+
+aufgehoben
+
+-
+
+26.04.2015
+
+26.04.2015
+
+Art. 2 Abs. 1, b)
+
+geändert
+
+-
+
+26.04.2015
+
+26.04.2015
+
+Art. 5 Abs. 3
+
+geändert
+
+-
+
+3
+
+726.000
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+29.04.2001
+
+01.01.2002
+
+Erstfassung
+
+-
+
+Ingress
+
+25.04.2004
+
+25.04.2004
+
+geändert
+
+-
+
+Art. 2 Abs. 1, b)
+
+26.04.2015
+
+26.04.2015
+
+geändert
+
+-
+
+Art. 5 Abs. 3
+
+26.04.2015
+
+26.04.2015
+
+geändert
+
+-
+
+Art. 7
+
+25.04.2004
+
+25.04.2004
+
+aufgehoben
+
+-
+
+4
