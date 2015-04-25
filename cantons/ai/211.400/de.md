@@ -3,155 +3,158 @@ jurisdiction: "AI"
 number: "211.400"
 title: "Gesetz über die Verpfändung der Liegenschaften"
 lang: "de"
-version: "2003-04-27"
-source: "https://www.lexfind.ch/tolv/187462/de"
+version: "2015-04-26"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.400/versions/1503/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/807"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-1
+211.400
 
-202
+Gesetz über die Verpfändung der Liegenschaften
 
-Gesetz
-über die Verpfändung der Liegenschaften
 (Zeddelgesetz; ZeG)
-vom 27. April 18841
 
-Erster Abschnitt
-Über die Errichtung von Kapitalbriefen
+vom 27.04.1884 (Stand 26.04.2015)
 
-Art. 1 - Art. 7
-Zweiter Abschnitt
-Zeddelklassen
+Die Landsgemeinde des Kantons Appenzell I.Rh.,
 
-Art. 8
-Es gibt in Hinsicht auf die Zahlbarkeit:
-1. Unaufkündbare Zeddel;
-2. Handwechselzeddel;
-3. Terminzeddel;
-4. Kündbare Zeddel (zahlbar auf Verlangen) und
-5. Zeddel mit zufälligem Kündigungsrecht (zahlbar "bei Ableben des Kreditors").
-Art. 9
-Art. 10
-Unaufkündbare (liegende) Zeddel, sie mögen auf Heimaten, Häusern oder Weiden
-haften, können vom Gläubiger nicht gekündigt, dagegen vom Schuldner jederzeit
-(nach Art. 19) ganz oder teilweise abbezahlt werden.
-Art. 11
-1
+gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
 
-Kapitalbriefe, welche bei Handwechsel zahlbar sind, müssen nach Verkauf des
-Unterpfandes und nach erfolgter gesetzlicher Kündigung abbezahlt werden, widri-
+beschliesst:
 
-1 Aufgehoben durch LdsgB vom 25. April 1993 (negative Rechtskraft der Gesetzessammlung), in
-revidierter Fassung wieder aufgenommen durch LdsgB vom 27. April 2003 (aufgehoben: Art. 1 Art. 7, Art. 9, Art. 21 und Schlussartikel; abgändert: Titel, Art. 11 - Art. 20 und Art. 22).
+# I. Über die Errichtung von Kapitalbriefen
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+###### Art. 1 \* …
 
-202
+###### Art. 2 \* …
 
-2
+###### Art. 3 \* …
 
-genfalls der Gläubiger das Recht hat, den neuen Eigentümer der Liegenschaft zu
-betreiben.
-2
+###### Art. 4 \* …
 
-Macht der Gläubiger von diesem Rechte keinen Gebrauch, sei es, dass er die Zahlung nicht begehrt oder dass er diesfalls ein Übereinkommen mit dem Schuldner
-getroffen hat, so kann er auch in der Folgezeit die Zahlung nur nach vorgängiger,
-halbjährlicher, schriftlicher Kündigung verlangen oder den Handwechselbrief bis zu
-einer neuen Handänderung in Kraft belassen.
-Art. 12
-Für Zeddel, welche auf bestimmte Termine zahlbar lauten, ist eine vorherige Kündigung nicht erforderlich, sondern es können dieselben nach Verfall sofort, nötigenfalls
-betreibungsrechtlich, eingezogen werden. Unternimmt der Kreditor innert drei Monaten vom Verfall eines Terminzeddels (beziehungsweise eines Termins) an keine
-Schritte für den Einzug, gilt in der Folge die Kündigungspflicht auf ein halbes Jahr.
-Art. 13
-Für Kapitalbriefe, welche auf Verlangen zahlbar lauten, kann die Abzahlung nach
-vorausgegangener halbjährlicher Kündigung verlangt und nötigenfalls betreibungsrechtlich eingezogen werden.
-Art. 14
-Bei allen vor diesem Gesetze bestandenen Zeddeln bleibt in Hinsicht der Zahlbarkeit
-der Wortlaut des Briefes geschützt.
-Art. 15
-Die Kündigung von Kapitalbriefen bleibt bei allfälliger Handänderung des Unterpfandes auch für den neuen Eigentümer verbindlich, ebenso auch die für eine Kapitalforderung angehobene Betreibung.
-Dritter Abschnitt
-Währung der Zeddel und ihre Verzinsung
+###### Art. 5 \* …
 
-Art. 16
-Sind Kapitalbriefe mit weniger als 100 Rappen für den Franken zahlbar abgelöst
-worden, rücken die hinteren Titel in die hierdurch entstandene Lücke vor.
-Art. 17
-1
+###### Art. 6 \* …
 
-Gläubiger und Schuldner können verlangen, dass der verabredete Zinsfuss im Kapitalbrief vorgemerkt werde; derselbe darf aber 5 % nicht übersteigen.
+###### Art. 7 \* …
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-3
+# II. Zeddelklassen
 
-202
+###### Art. 8
 
-2
+<sup>1</sup> Es gibt in Hinsicht auf die Zahlbarkeit:
 
-Martinizinse können im innern Landesteile erst vom St. Johannistag des folgenden
-Jahres an betreibungsrechtlich eingezogen werden, es sei denn, dass zwei Zinse
-zusammen kommen, in welchem Falle für beide Betreibung angehoben werden
-kann, oder im Falle das Kapital abbezahlt wird.
-3
+- 1. Unaufkündbare Zeddel;
+- 2. Handwechselzeddel;
+- 3. Terminzeddel;
+- 4. Kündbare Zeddel (zahlbar auf Verlangen) und
+- 5. Zeddel mit zufälligem Kündigungsrecht (zahlbar "bei Ableben des Kreditors").
 
-Der Bezug von sogenanntem Ratazins ist nur bei unaufkündbaren Zeddeln zulässig.
-Art. 18
-Jede Erschwerung bestehender Kapitalbriefe (Veränderung der Währung, Erhöhung
-des Zinsfusses, oder Kündbarmachung unkündbarer oder beschränkt kündbarer
-Zeddel) ist ohne Einwilligung der übrigen Pfandgläubiger, welche dadurch in ihrem
-Vorgang Beeinträchtigung oder sonst Nachteil erleiden könnten, unzulässig.
-Vierter Abschnitt
-Abzahlung und Tilgung von Kapitalbriefen
+###### Art. 9 \* …
 
-Art. 19
-1
+###### Art. 10
 
-Ein Zeddel kann vom Debitor mit der nämlichen Summe wieder abgelöst werden,
-die im Zeddel angemerkt ist. Bei Abzahlung kann der Kreditor verlangen, dass Zeddel bis auf 500 Franken auf einmal und bei Zeddeln von mehreren Tausend Franken
-wenigstens 1000 Franken bezahlt werden.
-2
+<sup>1</sup> Unaufkündbare (liegende) Zeddel, sie mögen auf Heimaten, Häusern oder Weiden haften, können vom Gläubiger nicht gekündigt, dagegen vom Schuldner jederzeit (nach Art. 19) ganz oder teilweise abbezahlt werden.
 
-Bei Abzahlung von liegendem unkündbarem Kapital im vollen Wert zu 100 Rappen
-den Franken, sind die liegenden Zinse mit 5 %, die laufenden oder Ratazinse nach
-gewöhnlichem Zinsfuss zu vergüten.
-3
+###### Art. 11
 
-Für ältere und bis Martini 1884 errichtete Zeddel sind hingegen bei Abzahlung von
-kündbarem Kapital und von solchem, das auf weniger als 100 Rappen für den Franken lautet und wieder nach dem Wortlaut abbezahlt werden kann, die liegenden Zinse nur mit 4½ % zu vergüten, und sofern nicht ein besonderes schriftliches Übereinkommen diesfalls getroffen wurde, keine Ratazinse vom letzten Zinsverfall bis zum
-Zahltag zu entrichten.
-Art. 20
-1
+<sup>1</sup> Kapitalbriefe, welche bei Handwechsel zahlbar sind, müssen nach Verkauf des Unterpfandes und nach erfolgter gesetzlicher Kündigung abbezahlt werden, widrigenfalls der Gläubiger das Recht hat, den neuen Eigentümer der Liegenschaft zu betreiben.
 
-Jede teilweise Abzahlung ist auf dem betreffenden Zeddel vorzumerken.
+<sup>2</sup> Macht der Gläubiger von diesem Rechte keinen Gebrauch, sei es, dass er die Zahlung nicht begehrt oder dass er diesfalls ein Übereinkommen mit dem Schuldner getroffen hat, so kann er auch in der Folgezeit die Zahlung nur nach vorgängiger, halbjährlicher, schriftlicher Kündigung verlangen oder den Handwechselbrief bis zu einer neuen Handänderung in Kraft belassen.
 
-2
+###### Art. 12
 
-Ein Zeddel kann nur durch grundbuchamtliche Löschung entkräftet werden.
+<sup>1</sup> Für Zeddel, welche auf bestimmte Termine zahlbar lauten, ist eine vorherige Kündigung nicht erforderlich, sondern es können dieselben nach Verfall sofort, nötigenfalls betreibungsrechtlich, eingezogen werden. Unternimmt der Kreditor innert drei Monaten vom Verfall eines Terminzeddels (beziehungsweise eines Termins) an keine Schritte für den Einzug, gilt in der Folge die Kündigungspflicht auf ein halbes Jahr.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+###### Art. 13
 
-202
+<sup>1</sup> Für Kapitalbriefe, welche auf Verlangen zahlbar lauten, kann die Abzahlung nach vorausgegangener halbjährlicher Kündigung verlangt und nötigenfalls betreibungsrechtlich eingezogen werden.
 
-4
+###### Art. 14
 
-Art. 21
-Fünfter Abschnitt
-Rechte der Zeddelgläubiger in Bezug auf Verkauf, Teilung und bei
-Schwächung des Unterpfandes
+<sup>1</sup> Bei allen vor diesem Gesetze bestandenen Zeddeln bleibt in Hinsicht der Zahlbarkeit der Wortlaut des Briefes geschützt.
 
-Art. 22
-1
+###### Art. 15
 
-Das Unterpfand darf nie zum Schaden des Pfandgläubigers geschwächt werden.
+<sup>1</sup> Die Kündigung von Kapitalbriefen bleibt bei allfälliger Handänderung des Unterpfandes auch für den neuen Eigentümer verbindlich, ebenso auch die für eine Kapitalforderung angehobene Betreibung.
 
-2
+# III. Währung der Zeddel und ihre Verzinsung
 
-Werden Teile des Unterpfandes verkauft, so hat der Gläubiger das Recht, auf den
-Erlös zu greifen oder den Zeddel zu kündigen.
-3
+###### Art. 16
 
-Bei Teilung eines Zeddelunterpfandes können die Gläubiger Zahlung ihrer Zeddel
-verlangen.
+<sup>1</sup> Sind Kapitalbriefe mit weniger als 100 Rappen für den Franken zahlbar abgelöst worden, rücken die hinteren Titel in die hierdurch entstandene Lücke vor.
+
+###### Art. 17
+
+<sup>1</sup> Gläubiger und Schuldner können verlangen, dass der verabredete Zinsfuss im Kapitalbrief vorgemerkt werde; derselbe darf aber 5% nicht übersteigen.
+
+<sup>2</sup> Martinizinse können im innern Landesteile erst vom St. Johannistag des folgenden Jahres an betreibungsrechtlich eingezogen werden, es sei denn, dass zwei Zinse zusammen kommen, in welchem Falle für beide Betreibung angehoben werden kann, oder im Falle das Kapital abbezahlt wird.
+
+<sup>3</sup> Der Bezug von sogenanntem Ratazins ist nur bei unaufkündbaren Zeddeln zulässig.
+
+###### Art. 18
+
+<sup>1</sup> Jede Erschwerung bestehender Kapitalbriefe (Veränderung der Währung, Erhöhung des Zinsfusses, oder Kündbarmachung unkündbarer oder beschränkt kündbarer Zeddel) ist ohne Einwilligung der übrigen Pfandgläubiger, welche dadurch in ihrem Vorgang Beeinträchtigung oder sonst Nachteil erleiden könnten, unzulässig.
+
+# IV. Abzahlung und Tilgung von Kapitalbriefen
+
+###### Art. 19
+
+<sup>1</sup> Ein Zeddel kann vom Debitor mit der nämlichen Summe wieder abgelöst werden, die im Zeddel angemerkt ist. Bei Abzahlung kann der Kreditor verlangen, dass Zeddel bis auf 500 Franken auf einmal und bei Zeddeln von mehreren Tausend Franken wenigstens 1000 Franken bezahlt werden.
+
+<sup>2</sup> Bei Abzahlung von liegendem unkündbarem Kapital im vollen Wert zu 100 Rappen den Franken, sind die liegenden Zinse mit 5%, die laufenden oder Ratazinse nach gewöhnlichem Zinsfuss zu vergüten.
+
+<sup>3</sup> Für ältere und bis Martini 1884 errichtete Zeddel sind hingegen bei Abzahlung von kündbarem Kapital und von solchem, das auf weniger als 100 Rappen für den Franken lautet und wieder nach dem Wortlaut abbezahlt werden kann, die liegenden Zinse nur mit 4½% zu vergüten, und sofern nicht ein besonderes schriftliches Übereinkommen diesfalls getroffen wurde, keine Ratazinse vom letzten Zinsverfall bis zum Zahltag zu entrichten.
+
+###### Art. 20
+
+<sup>1</sup> Jede teilweise Abzahlung ist auf dem betreffenden Zeddel vorzumerken.
+
+<sup>2</sup> Ein Zeddel kann nur durch grundbuchamtliche Löschung entkräftet werden.
+
+###### Art. 21 \* …
+
+# V. Rechte der Zeddelgläubiger in Bezug auf Verkauf, Teilung und bei Schwächung des Unterpfandes
+
+###### Art. 22
+
+<sup>1</sup> Das Unterpfand darf nie zum Schaden des Pfandgläubigers geschwächt werden.
+
+<sup>2</sup> Werden Teile des Unterpfandes verkauft, so hat der Gläubiger das Recht, auf den Erlös zu greifen oder den Zeddel zu kündigen.
+
+<sup>3</sup> Bei Teilung eines Zeddelunterpfandes können die Gläubiger Zahlung ihrer Zeddel verlangen.
+
+cGS -
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 27.04.1884 | 27.04.1884 | Erlass | Erstfassung | - |
+| 27.04.2003 | 27.04.2003 | Art. 1 | aufgehoben | - |
+| 27.04.2003 | 27.04.2003 | Art. 2 | aufgehoben | - |
+| 27.04.2003 | 27.04.2003 | Art. 3 | aufgehoben | - |
+| 27.04.2003 | 27.04.2003 | Art. 4 | aufgehoben | - |
+| 27.04.2003 | 27.04.2003 | Art. 5 | aufgehoben | - |
+| 27.04.2003 | 27.04.2003 | Art. 6 | aufgehoben | - |
+| 27.04.2003 | 27.04.2003 | Art. 7 | aufgehoben | - |
+| 27.04.2003 | 27.04.2003 | Art. 9 | aufgehoben | - |
+| 27.04.2003 | 27.04.2003 | Art. 21 | aufgehoben | - |
+| 26.04.2015 | 26.04.2015 | Ingress | geändert | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 27.04.1884 | 27.04.1884 | Erstfassung | - |
+| Ingress | 26.04.2015 | 26.04.2015 | geändert | - |
+| Art. 1 | 27.04.2003 | 27.04.2003 | aufgehoben | - |
+| Art. 2 | 27.04.2003 | 27.04.2003 | aufgehoben | - |
+| Art. 3 | 27.04.2003 | 27.04.2003 | aufgehoben | - |
+| Art. 4 | 27.04.2003 | 27.04.2003 | aufgehoben | - |
+| Art. 5 | 27.04.2003 | 27.04.2003 | aufgehoben | - |
+| Art. 6 | 27.04.2003 | 27.04.2003 | aufgehoben | - |
+| Art. 7 | 27.04.2003 | 27.04.2003 | aufgehoben | - |
+| Art. 9 | 27.04.2003 | 27.04.2003 | aufgehoben | - |
+| Art. 21 | 27.04.2003 | 27.04.2003 | aufgehoben | - |
