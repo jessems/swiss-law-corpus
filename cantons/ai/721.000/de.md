@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "721.000"
 title: "Wasserbaugesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/5239/de"
+version: "2015-04-26"
+source: "https://www.lexfind.ch/tolv/5243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1408"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2015
 1
 
 721.000
@@ -48,8 +48,8 @@ Dieses Gesetz gilt für alle öffentlichen, oberirdischen Gewässer.
 
 2
 
-Oberirdische Gewässer sind im Sinne von Art. 135 des Einführungsgesetzes zum
-Schweizerischen Zivilgesetzbuch vom 30. April 1911 (EG ZGB) öffentlich.
+Oberirdische Gewässer sind im Sinne von Art. 66 des Einführungsgesetzes zum
+Schweizerischen Zivilgesetzbuch vom 29. April 2012 (EG ZGB) öffentlich.
 3
 
 Als oberirdische Gewässer gelten alle dauernd oder zeitweilig Wasser führenden,
@@ -57,13 +57,13 @@ fliessenden oder stehenden Gewässer, auch wenn sie eingedolt sind und wenn sie
 gemäss Gewässerschutzgesetzgebung nicht als Meteorwasserkanäle bezeichnet
 sind.
 
-1 Mit Revisionen vom 25. April 2004, 24. April 2005, 26. April 2009 und 29. April 2012.
+1 Mit Revisionen vom 25. April 2004, 24. April 2005, 26. April 2009, 29. April 2012 und 26. April 2015.
 2 Titel und Ingress abgeändert durch LdsgB vom 25. April 2004.
-3 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
+3 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004 und 26. April 2015.
 
 Geltungsbereich
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2015
 
 721.000
 
@@ -122,16 +122,18 @@ Die Ergebnisse von Gefahrenkarten und weiteren Gefahren- und Risikoabklärungen 
 Baubewilligungen zu berücksichtigen.
 2
 
-Die Bezirke und die Feuerschaugemeinde Appenzell berücksichtigen in ihren Nutzungsplänen die Gefahrengebiete durch die Ausscheidung überlagerter Gefahrenzonen. In diesen Zonen muss die Nutzung dem vorhandenen Gefahrenpotential
-angepasst sein.
+Die Bezirke und die Feuerschaugemeinde Appenzell berücksichtigen in ihren Nutzungsplänen die Gefahrengebiete durch die Ausscheidung überlagerter Gefahren-
+
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2015
 3
 
 721.000
 
+zonen. In diesen Zonen muss die Nutzung dem vorhandenen Gefahrenpotential
+angepasst sein.
 3
 
 Beschränkungen gemäss Abs. 2 dieses Artikels können aufgehoben werden, wenn
@@ -186,7 +188,7 @@ vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
 Begriffe
 a) Gewässerunterhalt
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2015
 
 721.000
 
@@ -254,7 +256,7 @@ Die Ausarbeitung eines Gewässerbauprojektes und dessen Ausführung sind Sache d
 
 1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2015
 5
 
 721.000
@@ -309,7 +311,7 @@ Bei Hochwasserkatastrophen kann die Standeskommission ausserordentliche Beiträg
 
 c) Ausserordentliche Beiträge
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2015
 
 721.000
 
@@ -376,7 +378,7 @@ der Entnahmemenge eine angemessene Gebühr erhoben werden kann.
 
 1 Abgeändert durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2015
 7
 
 721.000
@@ -433,7 +435,7 @@ oder hätten handeln sollen, für Bussen und Kosten jedoch unter solidarischer M
 
 Strafbestimmungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2015
 
 721.000
 
