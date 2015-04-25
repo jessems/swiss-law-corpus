@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "440.400"
 title: "Gesetz über das Universitätsgut"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/440.400/versions/3143/show_as_json"
+version: "2015-04-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/440.400/versions/3407/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3190"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Universitätsgut
 
 (Universitätsgutsgesetz)
 
-Vom 16. Juni 1999 (Stand 1. Januar 2001)
+Vom 16. Juni 1999 (Stand 26. April 2015)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -49,6 +49,10 @@ beschliesst:
 
 <sup>2</sup> Für die Veräusserung von Gegenständen der Sammlungen der Museen gelten die Vorschriften des Museumsgesetzes.
 
+###### § 4a \* Grundsatz der örtlichen Gebundenheit des Universitätsguts
+
+<sup>1</sup> Das Universitätsgut ist grundsätzlich örtlich an die Stadt Basel gebunden. Der Regierungsrat erlässt auf dem Verordnungsweg besondere Vorschriften über die Lagerung von Sammlungsgegenständen ausserhalb der Stadt.
+
 ###### § 5 Schlussbestimmungen
 
 <sup>1</sup> Das Gesetz über das Universitätsgut und die Sammlungen und Anstalten der Universität vom 16. Oktober 1919 wird aufgehoben.
@@ -64,11 +68,13 @@ KB 19.06.1999
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 16.06.1999 | 01.01.2001 | Erlass | Erstfassung | KB 19.06.1999 |
+| 11.03.1999 | 26.04.2015 | § 4a | eingefügt | KB 14.03.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.06.1999 | 01.01.2001 | Erstfassung | KB 19.06.1999 |
+| § 4a | 11.03.1999 | 26.04.2015 | eingefügt | KB 14.03.2015 |
 
 [^1]: Wirksam seit 1. 1. 2001.
