@@ -3,494 +3,364 @@ jurisdiction: "AI"
 number: "910.000"
 title: "Landwirtschaftsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/4382/de"
+version: "2015-04-26"
+source: "https://ai.clex.ch/api/de/texts_of_law/910.000/versions/1476/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1244"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-1
-
 910.000
 
-Landwirtschaftsgesetz (LaG)
-vom 30. April 20001
+Landwirtschaftsgesetz
+
+(LaG)
+
+vom 30.04.2000 (Stand 26.04.2015)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
-in Ausführung der Bundesgesetzgebung über die Landwirtschaft, Art. 36 des Tierschutzgesetzes vom 9. März 1978 (TSchG) sowie gestützt auf Art. 20 Abs. 1 der
-Kantonsverfassung vom 24. Wintermonat 1872,2
+
+in Ausführung der Bundesgesetzgebung über die Landwirtschaft, Art. 32 des Tierschutzgesetzes vom 16. Dezember 2005 (TSchG) sowie gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
+# I. Allgemeine Bestimmungen
 
-Art. 13
-Dieses Gesetz bezweckt:
-a) die Förderung und Stärkung überlebensfähiger Haupt- und Nebenerwerbsbetriebe im Rahmen der kantonalen Volkswirtschaft;
-b) die Förderung einer marktorientierten, tiergerechten und umweltschonenden
-Landwirtschaft;
-c) die Erhaltung der natürlichen Produktionsgrundlagen;
-d) die Förderung der Produktion gesunder Nahrungsmittel und deren Absatz;
-e) die Sicherstellung der Kulturlandschaft in ihrer Schönheit durch nachhaltige
-Bewirtschaftung.
+###### Art. 1 \* Zweck
 
-Zweck
+<sup>1</sup> Dieses Gesetz bezweckt:
 
-Art. 24
-1
+- a) die Förderung und Stärkung überlebensfähiger Haupt- und Nebenerwerbsbetriebe im Rahmen der kantonalen Volkswirtschaft;
+- b) die Förderung einer marktorientierten, tiergerechten und umweltschonenden Landwirtschaft;
+- c) die Erhaltung der natürlichen Produktionsgrundlagen;
+- d) die Förderung der Produktion gesunder Nahrungsmittel und deren Absatz;
+- e) die Sicherstellung der Kulturlandschaft in ihrer Schönheit durch nachhaltige Bewirtschaftung.
 
-Dieses Gesetz gilt für alle landwirtschaftlichen Gewerbe und Grundstücke - einschliesslich Alpen und Weiden - sowie für Betriebe mit Nutztierhaltung und des produzierenden Gartenbaus.
-2
+###### Art. 2 Geltungsbereich
 
-Das Gesetz gilt ferner für weitere einzelbetriebliche oder gemeinschaftliche Projekte, die gemäss Bundesrecht im Geltungsbereich der landwirtschaftlichen Strukturverbesserungsmassnahmen liegen.
+<sup>1</sup> Dieses Gesetz gilt für alle landwirtschaftlichen Gewerbe und Grundstücke – einschliesslich Alpen und Weiden – sowie für Betriebe mit Nutztierhaltung und des produzierenden Gartenbaus. \*
 
-1 Mit Revisionen vom 30. April 2000, 24. April 2005, 27. April 2008 und 25. April 2010.
-2 Ingress abgeändert durch LdsgB vom 24. April 2005.
-3 Abgeändert durch LdsgB vom 24. April 2005.
-4 Bisheriger Abs. 1 abgeändert, Absatzzahl 1 gestrichen und der bisherige Abs. 2 aufgehoben durch
-LdsgB vom 24. April 2005. Eingefügt (Abs. 2) durch LdsgB vom 27. April 2008.
+<sup>2</sup> Das Gesetz gilt ferner für weitere einzelbetriebliche oder gemeinschaftliche Projekte, die gemäss Bundesrecht im Geltungsbereich der landwirtschaftlichen Strukturverbesserungsmassnahmen liegen. \*
 
-Geltungsbereich
+# II. Zuständigkeiten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+###### Art. 3 Grosser Rat
 
-910.000
+<sup>1</sup> Dem Grossen Rat obliegt:
 
-2
+- a) der Erlass der notwendigen Ausführungsbestimmungen;
+- b) die Bewilligung der notwendigen Kredite im Rahmen des Budgets;
+- c) die Wahl einer kantonalen Bodenrechtskommission und einer kantonalen Landwirtschaftskommission mit je fünf Mitgliedern. Der Landeshauptmann führt in beiden Kommissionen von Amtes wegen den Vorsitz.
 
-II. Zuständigkeiten
+###### Art. 4 \* Standeskommission
 
-Art. 3
-Grosser Rat
+<sup>1</sup> Die Standeskommission übt die Oberaufsicht über die Landwirtschaftspolitik aus.
 
-Dem Grossen Rat obliegt:
-a) der Erlass der notwendigen Ausführungsbestimmungen;
-b) die Bewilligung der notwendigen Kredite im Rahmen des Budgets;
-c) die Wahl einer kantonalen Bodenrechtskommission und einer kantonalen Landwirtschaftskommission mit je fünf Mitgliedern. Der Landeshauptmann führt in
-beiden Kommissionen von Amtes wegen den Vorsitz.
-Art. 41
+<sup>2</sup> Sie kann zur Erfüllung wichtiger Aufgaben
 
-Standeskommission
+- a) Verträge mit anderen Kantonen oder mit Organisationen abschliessen;
+- b) Aufträge für Projekte und Arbeiten vergeben;
+- c) eine sinnvolle, überregionale Erledigung von Aufgaben festlegen.
 
-1
+<sup>3</sup> Sie kann das Land- und Forstwirtschaftsdepartement (nachfolgend Departement genannt) ermächtigen, Aufgaben an öffentliche oder private Leistungserbringer zu übertragen. \*
 
-Die Standeskommission übt die Oberaufsicht über die Landwirtschaftspolitik aus.
+<sup>4</sup> Sie wählt eine Kommission für Beiträge und Betriebshilfe. \*
 
-2
+###### Art. 5 Land- und Forstwirtschaftsdepartement \*
 
-Sie kann zur Erfüllung wichtiger Aufgaben
-a) Verträge mit anderen Kantonen oder mit Organisationen abschliessen;
-b) Aufträge für Projekte und Arbeiten vergeben;
-c) eine sinnvolle, überregionale Erledigung von Aufgaben festlegen.
-3
+<sup>1</sup> Das Departement \*
 
-Sie kann das Land- und Forstwirtschaftsdepartement (nachfolgend Departement
-genannt) ermächtigen, Aufgaben an öffentliche oder private Leistungserbringer zu
-übertragen.
-4
+- a) vollzieht die Landwirtschafts-, die Tierseuchen- und die Tierschutzgesetzgebung;
+- b) organisiert einen landwirtschaftlichen Beratungsdienst;
+- c) regelt die Zusicherung von Hilfen und Krediten;
+- d) organisiert Viehschauen und Viehabsatzveranstaltungen, sofern ein Bedürfnis besteht.
 
-Sie wählt eine Kommission für Beiträge und Betriebshilfe.
-Art. 52
+###### Art. 6 Bezirke
 
-Land- und
-Forstwirtschaftsdepartement
+<sup>1</sup> Die Bezirke
 
-Das Departement
-a) vollzieht die Landwirtschafts-, die Tierseuchen- und die Tierschutzgesetzgebung;
-b) organisiert einen landwirtschaftlichen Beratungsdienst;
-c) regelt die Zusicherung von Hilfen und Krediten;
-d) organisiert Viehschauen und Viehabsatzveranstaltungen, sofern ein Bedürfnis
-besteht.
-Art. 63
+- a) \* stellen Notschlachtanlagen zur Verfügung;
+- b) erheben und kontrollieren die landwirtschaftlichen Betriebsdaten;
+- c) wirken bei Massnahmen für die Tiergesundheit und den Tierschutz mit;
+- d) beteiligen sich an Aufwendungen im Rahmen dieses Gesetzes und der entsprechenden Verordnungen.
 
-Bezirke
+# III. Produktion und Absatz \*
 
-Die Bezirke
-a) stellen Notschlachtanlagen zur Verfügung;
-b) erheben und kontrollieren die landwirtschaftlichen Betriebsdaten;
-c) wirken bei Massnahmen für die Tiergesundheit und den Tierschutz mit;
+###### Art. 7 Bodennutzung
 
-1 Abgeändert durch LdsgB vom 24. April 2005. Abgeändert (Abs. 3) und eingefügt (Abs. 4) durch
-LdsgB vom 27. April 2008.
-2 Abgeändert (Marginalie und Einleitungssatz) durch LdsgB vom 24. April 2005 und 27. April 2008.
-3 Abgeändert (lit. a) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+<sup>1</sup> Der Boden, der für die landwirtschaftliche Nutzung zur Verfügung steht, ist flächendeckend seiner Eignung entsprechend zu nutzen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-3
+<sup>2</sup> Die Bodenfruchtbarkeit und die natürlichen Eigenschaften sind zu erhalten. Als Beurteilungskriterium gilt unter anderem eine ausgeglichene Nährstoffbilanz nach den Vorgaben des Bundes. Düngerverträge und andere, vom Amt für Umweltschutz anerkannte Massnahmen zur Anpassung des Nährstoffaustrages, sind anrechenbar.
 
-d)
+###### Art. 8 \* …
 
-910.000
+###### Art. 9 \* Qualitäts- und Absatzförderung
 
-beteiligen sich an Aufwendungen im Rahmen dieses Gesetzes und der entsprechenden Verordnungen.
-III. Produktion und Absatz1
+<sup>1</sup> Der Kanton fördert die Selbsthilfe und kann Institutionen unterstützen, welche die Qualitäts- und Absatzförderung landwirtschaftlicher Produkte bezwecken.
 
-Art. 7
-1
+<sup>2</sup> Er kann Anbau, Herstellung, Kennzeichnung und Vermarktung regionaler Spezialitäten und innovativer Produkte nach den Kriterien der Gesetzgebung über die Wirtschaftsförderung unterstützen.
 
-Der Boden, der für die landwirtschaftliche Nutzung zur Verfügung steht, ist flächendeckend seiner Eignung entsprechend zu nutzen.
+###### Art. 10 \* Förderung Viehzucht
 
-Bodennutzung
+<sup>1</sup> Der Kanton fördert die Viehzucht und -haltung. Er kann Förderungsmassnahmen organisieren, unterstützen oder daran Beiträge ausrichten.
 
-2
+###### Art. 11 Viehabsatz
 
-Die Bodenfruchtbarkeit und die natürlichen Eigenschaften sind zu erhalten. Als Beurteilungskriterium gilt unter anderem eine ausgeglichene Nährstoffbilanz nach den
-Vorgaben des Bundes. Düngerverträge und andere, vom Amt für Umweltschutz
-anerkannte Massnahmen zur Anpassung des Nährstoffaustrages, sind anrechenbar.
-Art. 82
-Art. 93
-1
+<sup>1</sup> Der Kanton kann für Massnahmen und Projekte im Bereich Viehabsatz Leistungen erbringen. \*
 
-Der Kanton fördert die Selbsthilfe und kann Institutionen unterstützen, welche die
-Qualitäts- und Absatzförderung landwirtschaftlicher Produkte bezwecken.
+<sup>2</sup> Er kann die Unterstützung von der Beteiligung der Tierhalter[^1] abhängig machen.
 
-Qualitäts- und
-Absatzförderung
+###### Art. 12 Viehzuchtgenossenschaften
 
-2
+<sup>1</sup> Rindvieh-, Kleinvieh- und Pferdezuchtgenossenschaften können von der Standeskommission als juristische Personen des öffentlichen Rechts erklärt werden. Sie unterstehen der Aufsicht durch die Standeskommission.
 
-Er kann Anbau, Herstellung, Kennzeichnung und Vermarktung regionaler Spezialitäten und innovativer Produkte nach den Kriterien der Gesetzgebung über die Wirtschaftsförderung unterstützen.
-Art. 104
-Der Kanton fördert die Viehzucht und -haltung. Er kann Förderungsmassnahmen
-organisieren, unterstützen oder daran Beiträge ausrichten.
+###### Art. 13 Viehversicherungen
 
-Förderung Viehzucht
+<sup>1</sup> Der Kanton unterstützt die freiwilligen Viehversicherungen.
 
-Art. 115
-1
+<sup>2</sup> Er leistet jährlich einen auf Grund der Versicherungssumme errechneten Kantonsbeitrag.
 
-Der Kanton kann für Massnahmen und Projekte im Bereich Viehabsatz Leistungen
-erbringen.
-Er kann die Unterstützung von der Beteiligung der Tierhalter* abhängig machen.
+<sup>3</sup> Die Höhe des Beitrages wird durch Verordnung festgesetzt. \*
 
-2
+###### Art. 14 \* Milchwirtschaft
 
-1 Bisheriger Abschnittstitel durch Titel des bisherigen Abschnittes IV. ersetzt.
-2 Aufgehoben durch LdsgB vom 24. April 2005.
-3 Abgeändert durch LdsgB vom 24. April 2005.
-4 Neue Fassung durch LdsgB vom 27. April 2008.
-5 Abgeändert (Abs. 1) durch LdsgB vom 27. April 2008.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+<sup>1</sup> Der Kanton fördert und sichert die Qualität der Milch und der Milchprodukte.
 
-Viehabsatz
+<sup>2</sup> Er legt die Grundsätze fest, welche bei der Vermarktung milchwirtschaftlicher Produkte im Alpgebiet einzuhalten sind.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+###### Art. 15 \*
 
-910.000
+###### Art. 16 \* Obstbau / Pflanzenschutz
 
-4
+<sup>1</sup> Der Kanton unterhält eine Fachstelle für Obstbau und Pflanzenschutz.
 
-Art. 12
-Viehzuchtgenossenschaften
+<sup>2</sup> Er kann Vorschriften und Massnahmen zur Bekämpfung und Überwachung bedrohlicher Krankheiten und Schädlingen erlassen.
 
-Rindvieh-, Kleinvieh- und Pferdezuchtgenossenschaften können von der Standeskommission als juristische Personen des öffentlichen Rechts erklärt werden. Sie
-unterstehen der Aufsicht durch die Standeskommission.
-Art. 131
+# IV. Tierhaltung \*
 
-Viehversicherungen
+###### Art. 17 \* Tierschutz
 
-1
+<sup>1</sup> Der Kanton vollzieht die eidgenössische Tierschutzgesetzgebung. Er stellt eine angemessene Information sicher.
 
-Der Kanton unterstützt die freiwilligen Viehversicherungen.
+<sup>2</sup> Der Tierschutz obliegt dem Kantonstierarzt.
 
-2
+<sup>3</sup> Für bauliche Massnahmen und die notwendigen Kontrollen ist das kantonale Meliorationsamt zuständig.
 
-Er leistet jährlich einen auf Grund der Versicherungssumme errechneten Kantonsbeitrag.
-3
+<sup>4</sup> Den behördlichen Tierschutzorganen steht das Zutritts- und Kontrollrecht zu.
 
-Die Höhe des Beitrages wird durch Verordnung festgesetzt.
-Art. 142
+###### Art. 18 Tiergesundheit
 
-Milchwirtschaft
+<sup>1</sup> Der Kanton fördert nach Massgabe des Bundesrechts und dieses Gesetzes den Aufbau und die Erhaltung gesunder Nutztierbestände.
 
-1
+<sup>2</sup> Er kann Gesundheitsdienste organisieren und Vorkehren von Selbsthilfeorganisationen zur Verhütung und Bekämpfung von Krankheiten bei landwirtschaftlichen Nutztieren unterstützen.
 
-Der Kanton fördert und sichert die Qualität der Milch und der Milchprodukte.
+###### Art. 19 Bekämpfung von Tierseuchen
 
-2
+<sup>1</sup> Der Kanton vollzieht die Bundesgesetzgebung über die Bekämpfung von Tierseuchen und schafft die dafür notwendige Organisation.
 
-Er legt die Grundsätze fest, welche bei der Vermarktung milchwirtschaftlicher Produkte im Alpgebiet einzuhalten sind.
-Art. 153
-Art. 164
-Obstbau /
-Pflanzenschutz
+<sup>2</sup> Zur Erfüllung der finanziellen Obliegenheiten, die aus dem Vollzug der Tierseuchengesetzgebung erwachsen besteht eine kantonale Tierseuchenkasse. Sie wird als Spezialfinanzierung in der Staatsrechnung geführt.
 
-1
+<sup>3</sup> Der Kanton, die Bezirke, die Viehhalter und die Viehhandelsbetriebe haben jährlich einen Beitrag in die Tierseuchenkasse zu entrichten. Der Beitrag der Viehhalter und Viehhandelsbetriebe beträgt höchstens Fr. 10.-- je Grossvieheinheit.
 
-Der Kanton unterhält eine Fachstelle für Obstbau und Pflanzenschutz.
+<sup>4</sup> Der Kantonstierarzt vollzieht das Viehhandelskonkordat.
 
-2
+# V. Beiträge und Hilfen \*
 
-Er kann Vorschriften und Massnahmen zur Bekämpfung und Überwachung bedrohlicher Krankheiten und Schädlingen erlassen.
-IV. Tierhaltung5
+###### Art. 20 Strukturverbesserungen
 
-Art. 176
-Tierschutz
+<sup>1</sup> Der Kanton fördert Strukturverbesserungsmassnahmen im Sinne des Bundesrechts, soweit der Bund eine finanzielle Leistung erbringt und hiefür eine kantonale Gegenleistung voraussetzt.
 
-1
+<sup>2</sup> Der Kanton kann an seine Leistung eine Beteiligung des zuständigen Bezirks voraussetzen.
 
-Der Kanton vollzieht die eidgenössische Tierschutzgesetzgebung. Er stellt eine
-angemessene Information sicher.
-2
+###### Art. 21 Kantonale Leistungen
 
-Der Tierschutz obliegt dem Kantonstierarzt.
+<sup>1</sup> An unterstützungswürdige Erschliessungsprojekte oder landwirtschaftliche Hochbauten können auch ohne Bundesleistungen Beiträge ausgerichtet werden.
 
-1 Abgeändert (Abs. 3) durch LdsgB vom 24. April 2005.
-2 Bisheriger Abs. 1 und 2 zum neuen Abs. 1 zusammengefasst, bisheriger Abs. 3 abgeändert und wird
-neuer Abs. 2 durch LdsgB vom 24. April 2005.
-3 Abgeändert durch LdsgB vom 24. April 2005. Aufgehoben durch LdsgB vom 27. April 2008.
-4 Bisheriger Abs. 2 aufgehoben, bisheriger Abs. 3 abgeändert und wird neuer Abs. 2 durch LdsgB vom
-24. April 2005.
-5 Neue Abschnittsnummerierung durch LdsgB vom 24. April 2005.
-6 Neue Fassung durch LdsgB vom 24. April 2005.
+<sup>2</sup> Die Unterstützung setzt eine anteilsmässige Beteiligung des Bezirks voraus.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-5
+###### Art. 22 Verantwortlichkeit
 
-910.000
+<sup>1</sup> Aus der Genehmigung eines Strukturverbesserungsprojektes und der Gewährung von Investitionshilfen kann keine Verantwortung seitens des Kantons oder Bezirkes für das Projekt, die Bauausführung sowie die wirtschaftliche Tragbarkeit abgeleitet werden.
 
-3
+###### Art. 23 Nicht ausgeführte Projekte
 
-Für bauliche Massnahmen und die notwendigen Kontrollen ist das kantonale Meliorationsamt zuständig.
-4
+<sup>1</sup> An Projekte, die nicht zur Ausführung gelangen, werden keine Beiträge ausgerichtet.
 
-Den behördlichen Tierschutzorganen steht das Zutritts- und Kontrollrecht zu.
-Art. 18
+###### Art. 24 Publikation
 
-1
+<sup>1</sup> Projekte, die mit Beiträgen von Bund und Kanton unterstützt werden, sind im amtlichen Publikationsorgan zusammen mit dem baurechtlichen Verfahren gemäss kantonalem Baugesetz zu publizieren.
 
-Der Kanton fördert nach Massgabe des Bundesrechts und dieses Gesetzes den
-Aufbau und die Erhaltung gesunder Nutztierbestände.
+###### Art. 25 Investitionsdarlehen
 
-Tiergesundheit
+<sup>1</sup> Die Gewährung von zinslosen Investitionsdarlehen erfolgt nach den Ausführungsbestimmungen des Bundes. \*
 
-2
+<sup>2</sup> Die Gesuchseingabe hat beim Departement zu erfolgen.
 
-Er kann Gesundheitsdienste organisieren und Vorkehren von Selbsthilfeorganisationen zur Verhütung und Bekämpfung von Krankheiten bei landwirtschaftlichen
-Nutztieren unterstützen.
-Art. 19
-1
+<sup>3</sup> Dieses behandelt die Gesuche, regelt den Zahlungsverkehr und die Erstellung des Jahresabschlusses zu Handen des Bundes. \*
 
-Der Kanton vollzieht die Bundesgesetzgebung über die Bekämpfung von Tierseuchen und schafft die dafür notwendige Organisation.
+###### Art. 26 \* Betriebshilfedarlehen
 
-Bekämpfung
-von Tierseuchen
+<sup>1</sup> Der Kanton unterstützt betriebliche Sanierungen mit zinslosen Betriebshilfedarlehen gemäss Bundesrecht.
 
-2
+###### Art. 27 Sicherheiten / Kosten
 
-Zur Erfüllung der finanziellen Obliegenheiten, die aus dem Vollzug der Tierseuchengesetzgebung erwachsen besteht eine kantonale Tierseuchenkasse. Sie wird
-als Spezialfinanzierung in der Staatsrechnung geführt.
-3
+<sup>1</sup> Die Bewilligungsinstanz hat bei den gewährten Investitions- oder Betriebshilfedarlehen für die notwendigen Sicherheiten zu sorgen.
 
-Der Kanton, die Bezirke, die Viehhalter und die Viehhandelsbetriebe haben jährlich
-einen Beitrag in die Tierseuchenkasse zu entrichten. Der Beitrag der Viehhalter und
-Viehhandelsbetriebe beträgt höchstens Fr. 10.— je Grossvieheinheit.
-4
+<sup>2</sup> Der Kanton hat die Kosten der Verwaltung zu tragen und haftet nach Massgabe des Bundesrechts für allenfalls zu deckende Verluste.
 
-Der Kantonstierarzt vollzieht das Viehhandelskonkordat.
-V. Beiträge und Hilfen1
+###### Art. 28 Rückerstattungen
 
-Art. 20
-1
+<sup>1</sup> Bezogene Beiträge oder Leistungen sind ganz oder teilweise zurückzuerstatten, wenn der Bezug zu Unrecht erfolgte, die Zusicherungsvoraussetzungen nicht mehr erfüllt sind oder mit dem Entscheid verfügte Auflagen nicht erfüllt wurden.
 
-Der Kanton fördert Strukturverbesserungsmassnahmen im Sinne des Bundesrechts, soweit der Bund eine finanzielle Leistung erbringt und hiefür eine kantonale
-Gegenleistung voraussetzt.
+<sup>2</sup> Die Rückforderung fällt in die Zuständigkeit der Amtsstelle, welche den Beitrag oder die Leistung zugesprochen hat. \*
 
-Strukturverbesserungen
+<sup>3</sup> Der Rückerstattungsanspruch verjährt nach den Vorschriften des Bundesrechts.
 
-2
+# VI. Berufsbildung – Betriebsberatung \*
 
-Der Kanton kann an seine Leistung eine Beteiligung des zuständigen Bezirks voraussetzen.
-Art. 21
-1
+###### Art. 29 \* Berufsbildung
 
-An unterstützungswürdige Erschliessungsprojekte oder landwirtschaftliche Hochbauten können auch ohne Bundesleistungen Beiträge ausgerichtet werden.
-2
+<sup>1</sup> Der Kanton fördert die landwirtschaftliche und die hauswirtschaftliche Berufs- und Weiterbildung.
 
-Die Unterstützung setzt eine anteilsmässige Beteiligung des Bezirks voraus.
+<sup>2</sup> Er organisiert zu diesem Zweck eine landwirtschaftliche Berufsschule, welche zur Erreichung einer angemessenen Schülerzahl zusammen mit anderen Kantonen geführt werden kann.
 
-1 Neue Abschnittsnummerierung durch LdsgB vom 24. April 2005.
+<sup>3</sup> Er kann für die hauswirtschaftliche Ausbildung zusammen mit anderen Kantonen Sonderkurse organisieren.
 
-Kantonale
-Leistungen
+###### Art. 30 Weiterbildung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+<sup>1</sup> Für die berufliche Weiterbildung schliesst der Kanton mit der Trägerschaft von Fachschulen und Fachhochschulen Vereinbarungen über den freien Zutritt ab. \*
 
-910.000
+<sup>2</sup> Er übernimmt die Kosten des Schulgeldes im Rahmen der schweizerischen Schulgeldvereinbarung.
 
-6
+###### Art. 31 Beratungsdienst
 
-Art. 22
-Verantwortlichkeit
+<sup>1</sup> Der Kanton unterhält einen landwirtschaftlichen Beratungsdienst.
 
-Aus der Genehmigung eines Strukturverbesserungsprojektes und der Gewährung
-von Investitionshilfen kann keine Verantwortung seitens des Kantons oder Bezirkes
-für das Projekt, die Bauausführung sowie die wirtschaftliche Tragbarkeit abgeleitet
-werden.
-Art. 23
+<sup>2</sup> Der Beratungsdienst bezweckt die Verbesserung der wirtschaftlichen und sozialen Lage der Landwirtschaft.
 
-Nicht ausgeführte Projekte
+<sup>3</sup> Er hat der Weiterbildung und der Beratung der Landwirte in allen Fachfragen zu dienen. Er soll zu einem vertieften Verständnis für eine markt- und tiergerechte, sowie umweltschonende Produktion beitragen.
 
-An Projekte, die nicht zur Ausführung gelangen, werden keine Beiträge ausgerichtet.
-Art. 24
+# VII. Kosten und Gebühren \*
 
-Publikation
+###### Art. 32 Höhe und Verrechnung
 
-Projekte, die mit Beiträgen von Bund und Kanton unterstützt werden, sind im amtlichen Publikationsorgan zusammen mit dem baurechtlichen Verfahren gemäss kantonalem Baugesetz zu publizieren.
-Art. 251
+<sup>1</sup> Für den Vollzug der eidgenössischen und kantonalen Landwirtschaftsgesetzgebung werden Gebühren und Kosten bis Fr. 3000.-- erhoben. Die Höhe der Gebühren und Kosten werden auf dem Verordnungswege festgelegt.
 
-Investitionsdarlehen
+<sup>2</sup> Sonderleistungen von beauftragten Fachstellen werden separat verrechnet.
 
-1
+<sup>3</sup> Die Verrechnung der Gebühren und Kosten mit Direktzahlungen ist zulässig.
 
-Die Gewährung von zinslosen Investitionsdarlehen erfolgt nach den Ausführungsbestimmungen des Bundes.
-2
+# VIII. Arbeitsvertragsrecht \*
 
-Die Gesuchseingabe hat beim Departement zu erfolgen.
+###### Art. 33 Normalarbeitsvertrag
 
-3
+<sup>1</sup> Die Standeskommission erlässt im Sinne des Bundesrechts Normalarbeitsverträge über die Arbeitsverhältnisse in der Landwirtschaft.
 
-Dieses behandelt die Gesuche, regelt den Zahlungsverkehr und die Erstellung des
-Jahresabschlusses zu Handen des Bundes.
-Art. 262
-Betriebshilfedarlehen
+# IX. Schlussbestimmungen
 
-Der Kanton unterstützt betriebliche Sanierungen mit zinslosen Betriebshilfedarlehen
-gemäss Bundesrecht.
-Art. 27
+###### Art. 34 \* …
 
-Sicherheiten /
-Kosten
+###### Art. 35 \* Ausführungsbestimmungen
 
-1
+<sup>1</sup> Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
 
-Die Bewilligungsinstanz hat bei den gewährten Investitions- oder Betriebshilfedarlehen für die notwendigen Sicherheiten zu sorgen.
-2
+###### Art. 36 \* Inkrafttreten
 
-Der Kanton hat die Kosten der Verwaltung zu tragen und haftet nach Massgabe
-des Bundesrechts für allenfalls zu deckende Verluste.
-Art. 283
-Rückerstattungen
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
 
-1
+###### Art. 37 \* …
 
-Bezogene Beiträge oder Leistungen sind ganz oder teilweise zurückzuerstatten,
-wenn der Bezug zu Unrecht erfolgte, die Zusicherungsvoraussetzungen nicht mehr
-erfüllt sind oder mit dem Entscheid verfügte Auflagen nicht erfüllt wurden.
+cGS -
 
-1 Abgeändert (Abs. 1 und 3) durch LdsgB vom 24. April 2005.
-2 Bisheriger Abs. 1 abgeändert, Absatzzahl 1 gestrichen und bisherige Abs. 2 und 3 aufgehoben durch
-LdsgB vom 24. April 2005.
-3 Abgeändert (Abs. 2) durch LdsgB vom 24. April 2005.
+# Änderungstabelle – Nach Beschluss
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-7
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 30.04.2000 | 30.04.2000 | Erlass | Erstfassung | - |
+| 30.04.2000 | 30.04.2000 | Art. 34 | aufgehoben | - |
+| 24.04.2005 | 24.04.2005 | Ingress | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 1 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 2 Abs. 1 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 2 Abs. 2 | aufgehoben | - |
+| 24.04.2005 | 24.04.2005 | Art. 4 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 5 | Titel geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 5 Abs. 1 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Titel III. | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 8 | aufgehoben | - |
+| 24.04.2005 | 24.04.2005 | Art. 9 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 13 Abs. 3 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 14 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 15 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 16 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Titel IV. | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 17 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Titel V. | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 25 Abs. 1 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 25 Abs. 3 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 26 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 28 Abs. 2 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Titel VI. | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 29 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 30 Abs. 1 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Titel VII. | geändert | - |
+| 24.04.2005 | 24.04.2005 | Titel VIII. | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 35 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 36 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 37 | aufgehoben | - |
+| 27.04.2008 | 27.04.2008 | Art. 2 Abs. 2 | eingefügt | - |
+| 27.04.2008 | 27.04.2008 | Art. 4 Abs. 3 | geändert | - |
+| 27.04.2008 | 27.04.2008 | Art. 4 Abs. 4 | eingefügt | - |
+| 27.04.2008 | 27.04.2008 | Art. 5 | Titel geändert | - |
+| 27.04.2008 | 27.04.2008 | Art. 5 Abs. 1 | geändert | - |
+| 27.04.2008 | 27.04.2008 | Art. 10 | geändert | - |
+| 27.04.2008 | 27.04.2008 | Art. 11 Abs. 1 | geändert | - |
+| 27.04.2008 | 27.04.2008 | Art. 15 | aufgehoben | - |
+| 25.04.2010 | 01.01.2011 | Art. 6 Abs. 1, a) | geändert | - |
+| 26.04.2015 | 26.04.2015 | Ingress | geändert | - |
 
-910.000
+# Änderungstabelle – Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 30.04.2000 | 30.04.2000 | Erstfassung | - |
+| Ingress | 24.04.2005 | 24.04.2005 | geändert | - |
+| Ingress | 26.04.2015 | 26.04.2015 | geändert | - |
+| Art. 1 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 2 Abs. 1 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 2 Abs. 2 | 24.04.2005 | 24.04.2005 | aufgehoben | - |
+| Art. 2 Abs. 2 | 27.04.2008 | 27.04.2008 | eingefügt | - |
+| Art. 4 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 4 Abs. 3 | 27.04.2008 | 27.04.2008 | geändert | - |
+| Art. 4 Abs. 4 | 27.04.2008 | 27.04.2008 | eingefügt | - |
+| Art. 5 | 24.04.2005 | 24.04.2005 | Titel geändert | - |
+| Art. 5 | 27.04.2008 | 27.04.2008 | Titel geändert | - |
+| Art. 5 Abs. 1 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 5 Abs. 1 | 27.04.2008 | 27.04.2008 | geändert | - |
+| Art. 6 Abs. 1, a) | 25.04.2010 | 01.01.2011 | geändert | - |
+| Titel III. | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 8 | 24.04.2005 | 24.04.2005 | aufgehoben | - |
+| Art. 9 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 10 | 27.04.2008 | 27.04.2008 | geändert | - |
+| Art. 11 Abs. 1 | 27.04.2008 | 27.04.2008 | geändert | - |
+| Art. 13 Abs. 3 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 14 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 15 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 15 | 27.04.2008 | 27.04.2008 | aufgehoben | - |
+| Art. 16 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Titel IV. | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 17 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Titel V. | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 25 Abs. 1 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 25 Abs. 3 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 26 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 28 Abs. 2 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Titel VI. | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 29 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 30 Abs. 1 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Titel VII. | 24.04.2005 | 24.04.2005 | geändert | - |
+| Titel VIII. | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 34 | 30.04.2000 | 30.04.2000 | aufgehoben | - |
+| Art. 35 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 36 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 37 | 24.04.2005 | 24.04.2005 | aufgehoben | - |
 
-Die Rückforderung fällt in die Zuständigkeit der Amtsstelle, welche den Beitrag oder
-die Leistung zugesprochen hat.
-3
-
-Der Rückerstattungsanspruch verjährt nach den Vorschriften des Bundesrechts.
-VI. Berufsbildung - Betriebsberatung1
-
-Art. 292
-1
-
-Der Kanton fördert die landwirtschaftliche und die hauswirtschaftliche Berufs- und
-Weiterbildung.
-
-Berufsbildung
-
-2
-
-Er organisiert zu diesem Zweck eine landwirtschaftliche Berufsschule, welche zur
-Erreichung einer angemessenen Schülerzahl zusammen mit anderen Kantonen
-geführt werden kann.
-3
-
-Er kann für die hauswirtschaftliche Ausbildung zusammen mit anderen Kantonen
-Sonderkurse organisieren.
-Art. 303
-1
-
-Für die berufliche Weiterbildung schliesst der Kanton mit der Trägerschaft von
-Fachschulen und Fachhochschulen Vereinbarungen über den freien Zutritt ab.
-
-Weiterbildung
-
-2
-
-Er übernimmt die Kosten des Schulgeldes im Rahmen der schweizerischen Schulgeldvereinbarung.
-Art. 31
-1
-
-Der Kanton unterhält einen landwirtschaftlichen Beratungsdienst.
-
-2
-
-Der Beratungsdienst bezweckt die Verbesserung der wirtschaftlichen und sozialen
-Lage der Landwirtschaft.
-3
-
-Er hat der Weiterbildung und der Beratung der Landwirte in allen Fachfragen zu
-dienen. Er soll zu einem vertieften Verständnis für eine markt- und tiergerechte, sowie umweltschonende Produktion beitragen.
-
-1 Neue Abschnittsnummerierung durch LdsgB vom 24. April 2005.
-2 Bisheriger Abs. 2 ergänzt, bisheriger Abs. 3 aufgehoben und bisheriger Abs. 4 wird neuer Abs. 3
-durch LdsgB vom 24. April 2005.
-3 Ergänzt (Abs. 1) durch LdsgB vom 24. April 2005.
-
-Beratungsdienst
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-
-910.000
-
-8
-
-VII. Kosten und Gebühren1
-
-Art. 32
-Höhe und Verrechnung
-
-1
-
-Für den Vollzug der eidgenössischen und kantonalen Landwirtschaftsgesetzgebung werden Gebühren und Kosten bis Fr. 3000.— erhoben. Die Höhe der Gebühren und Kosten werden auf dem Verordnungswege festgelegt.
-2
-
-Sonderleistungen von beauftragten Fachstellen werden separat verrechnet.
-
-3
-
-Die Verrechnung der Gebühren und Kosten mit Direktzahlungen ist zulässig.
-VIII. Arbeitsvertragsrecht2
-
-Art. 33
-Normalarbeitsvertrag
-
-Die Standeskommission erlässt im Sinne des Bundesrechts Normalarbeitsverträge
-über die Arbeitsverhältnisse in der Landwirtschaft.
-IX. Schlussbestimmungen
-
-Art. 343
-Art. 354
-Ausführungsbestimmungen
-
-Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
-Art. 365
-
-Inkrafttreten
-
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
-Art. 376
-
-1 Neue Abschnittsnummerierung durch LdsgB vom 24. April 2005.
-2 Neue Abschnittsnummerierung durch LdsgB vom 24. April 2005.
-3 Aufgehoben durch VerwVG vom 30. April 2000.
-4 Ergänzt durch LdsgB vom 24. April 2005.
-5 Abgeändert durch LdsgB vom 24. April 2005.
-6 Aufgehoben durch LdsgB vom 24. April 2005.
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
