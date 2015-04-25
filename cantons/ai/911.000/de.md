@@ -3,158 +3,139 @@ jurisdiction: "AI"
 number: "911.000"
 title: "Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht"
 lang: "de"
-version: "2009-04-26"
-source: "https://www.lexfind.ch/tolv/1753/de"
+version: "2015-04-26"
+source: "https://ai.clex.ch/api/de/texts_of_law/911.000/versions/1662/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/680"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
-1
-
 911.000
 
-Einführungsgesetz
-zum Bundesgesetz über das bäuerliche Bodenrecht
-vom 24. April 19941
+Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht
+
+vom 24.04.1994 (Stand 26.04.2015)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
-gestützt auf Art. 90 des Bundesgesetzes über das bäuerliche Bodenrecht vom
-4. Oktober 1991 (BGBB) sowie Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+
+gestützt auf Art. 90 des Bundesgesetzes über das bäuerliche Bodenrecht vom 4. Oktober 1991 (BGBB) sowie Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
 
-l. Zuständigkeiten
-Art. 1
-Über die Zuweisung landwirtschaftlicher Gewerbe und Grundstücke, Kaufs- und
-Vorkaufsrechte sowie Gewinnansprüche an solchen Liegenschaften (Art. 11–57
-BGBB) entscheiden im Streitfalle die für die zivilrechtlichen Streitigkeiten zuständigen richterlichen Behörden.
+# l. Zuständigkeiten
 
-Richterliche Behörden
+###### Art. 1 Richterliche Behörden
 
-Art. 23
-1
+<sup>1</sup> Über die Zuweisung landwirtschaftlicher Gewerbe und Grundstücke, Kaufs- und Vorkaufsrechte sowie Gewinnansprüche an solchen Liegenschaften (Art. 11–57 BGBB) entscheiden im Streitfalle die für die zivilrechtlichen Streitigkeiten zuständigen richterlichen Behörden.
 
-Das Land- und Forstwirtschaftsdepartement (nachfolgend Departement genannt)
-ist die zuständige Bewilligungsbehörde im Sinne von Art. 90 BGBB.
-2
+###### Art. 2 \* Land- und Forstwirtschaftsdepartement
 
-Ausserdem trifft das Departement auf Antrag einer Partei, die daran ein schutzwürdiges Interesse hat oder auf Antrag des Grundbuchamtes Feststellungsverfügungen
-im Rahmen seiner Zuständigkeit nach Abs. 1 dieses Artikels (Art. 84 BGBB).
-3
+<sup>1</sup> Das Land- und Forstwirtschaftsdepartement (nachfolgend Departement genannt) ist die zuständige Bewilligungsbehörde im Sinne von Art. 90 BGBB.
 
-Das Departement teilt den Grundbuchämtern von Amtes wegen mit, ob die von ihr
-erteilten Bewilligungen in Rechtskraft erwachsen sind.
-4
+<sup>2</sup> Ausserdem trifft das Departement auf Antrag einer Partei, die daran ein schutzwürdiges Interesse hat oder auf Antrag des Grundbuchamtes Feststellungsverfügungen im Rahmen seiner Zuständigkeit nach Abs. 1 dieses Artikels (Art. 84 BGBB).
 
-Über Anmerkungen im Grundbuch bei landwirtschaftlichen Grundstücken in der
-Bauzone und bei nichtlandwirtschaftlichen Grundstücken ausserhalb der Bauzonen
-im Sinne von Art. 86 Abs. 1 BGBB sowie über die Erteilung von Bewilligungen für
-Darlehen, die durch ein die Belastungsgrenze übersteigendes Pfandrecht gesichert
-sind, entscheidet ebenfalls das Departement.
+<sup>3</sup> Das Departement teilt den Grundbuchämtern von Amtes wegen mit, ob die von ihr erteilten Bewilligungen in Rechtskraft erwachsen sind.
 
-1 Mit Revisionen vom 30. April 2000, 27. April 2003, 24. April 2005, 30. April 2006 und 26. April 2009.
-2 Ingress abgeändert durch LdsgB vom 24. April 2005.
-3 Abgeändert durch LdsgB vom 24. April 2005.
+<sup>4</sup> Über Anmerkungen im Grundbuch bei landwirtschaftlichen Grundstücken in der Bauzone und bei nichtlandwirtschaftlichen Grundstücken ausserhalb der Bauzonen im Sinne von Art. 86 Abs. 1 BGBB sowie über die Erteilung von Bewilligungen für Darlehen, die durch ein die Belastungsgrenze übersteigendes Pfandrecht gesichert sind, entscheidet ebenfalls das Departement.
 
-Land- und
-Forstwirtschaftsdepartement
+###### Art. 3 \* Bodenrechtskommission
 
-Gesetzessammlung Appenzell I. Rh. –April 2009
+<sup>1</sup> Die Bodenrechtskommission entscheidet über Ausnahmen vom Realteilungs- und Zerstückelungsverbot gemäss Art. 60 Abs. 1 lit. e, f und g BGBB sowie gemäss Art. 60 Abs. 2 lit. a BGBB.
 
-911.000
+<sup>2</sup> In allen übrigen Fällen nach Art. 60 BGBB entscheidet der Präsident[^1] der Bodenrechtskommission.
 
-2
+###### Art. 4 \* Grundstückschatzungskommission
 
-Art. 31
-Bodenrechtskommission
+<sup>1</sup> Die Schätzung des Ertragswertes oder deren Genehmigung im Sinne von Art. 87 BGBB erfolgt durch die Grundstückschatzungskommission für landwirtschaftliche Grundstücke.
 
-1
+###### Art. 5 \* Justiz-, Polizei- und Militärdepartement
 
-Die Bodenrechtskommission entscheidet über Ausnahmen vom Realteilungs- und
-Zerstückelungsverbot gemäss Art. 60 Abs. 1 lit. e, f und g BGBB sowie gemäss
-Art. 60 Abs. 2 lit. a BGBB.
-In allen übrigen Fällen nach Art. 60 BGBB entscheidet der Präsident* der Bodenrechtskommission.
+<sup>1</sup> Aufsichtsbehörde im Sinne des BGBB ist das Justiz-, Polizei- und Militärdepartement.
 
-2
+###### Art. 6 \* Schatzungsamt
 
-Art. 42
-Grundstückschatzungskommission
+<sup>1</sup> Das Schatzungsamt hat zuhanden der zuständigen Behörden bzw. Amtsstellen, insbesondere zuhanden des Landwirtschaftsdepartementes eine Statistik über die Verkaufspreise der landwirtschaftlichen Gewerbe bzw. Grundstücke (Art. 62 ff. BGBB) zu führen.
 
-Die Schätzung des Ertragswertes oder deren Genehmigung im Sinne von Art. 87
-BGBB erfolgt durch die Grundstückschatzungskommission für landwirtschaftliche
-Grundstücke.
-Art. 53
+###### Art. 7 \* Präsident des Bezirksgerichtes
 
-Justiz-, Polizeiund Militärdepartement
+<sup>1</sup> Für den Entscheid anstelle der fehlenden oder verweigerten Zustimmung des Ehegatten oder des eingetragenen Partners zur Veräusserung eines landwirtschaftlichen Gewerbes (Art. 40 Abs. 2 BGBB) ist der Präsident des Bezirksgerichtes der gelegenen Sache zuständig.
 
-Aufsichtsbehörde im Sinne von Art. 83 Abs. 3 BGBB ist das Justiz-, Polizei- und
-Militärdepartement.
-Art. 64
+###### Art. 8 \* Abteilung des Kantonsgerichtes
 
-Schatzungsamt
+<sup>1</sup> Beschwerdeinstanz ist das Kantonsgericht, Abteilung Verwaltungsgericht.
 
-Das Schatzungsamt hat zuhanden der zuständigen Behörden bzw. Amtsstellen,
-insbesondere zuhanden des Landwirtschaftsdepartementes eine Statistik über die
-Verkaufspreise der landwirtschaftlichen Gewerbe bzw. Grundstücke (Art. 62 ff.
-BGBB) zu führen.
-Art. 75
+# II. Ergänzendes kantonales Recht
 
-Präsident des
-Bezirksgerichtes
+###### Art. 9 \* Landwirtschaftliche Betriebe
 
-Für den Entscheid anstelle der fehlenden oder verweigerten Zustimmung des Ehegatten oder des eingetragenen Partners zur Veräusserung eines landwirtschaftlichen Gewerbes (Art. 40 Abs. 2 BGBB) ist der Präsident des Bezirksgerichtes der
-gelegenen Sache zuständig.
-Art. 86
+<sup>1</sup> Den Bestimmungen des BGBB über landwirtschaftliche Gewerbe unterstehen landwirtschaftliche Ganzjahresbetriebe mit einer Gesamtheit von Grundstück, Bauten und Anlagen, für deren ortsübliche Bewirtschaftung mindestens 0.75 Standardarbeitskräfte nötig sind. Für die Berechnung der Betriebsgrösse nach Standardarbeitskräften gelten die Bestimmungen des Bundes.
 
-Abteilung des
-Kantonsgerichtes
+###### Art. 10 Gebühren
 
-Beschwerdeinstanz ist das Kantonsgericht, Abteilung Verwaltungsgericht.
+<sup>1</sup> Für amtliche Verrichtungen im Sinne des BGBB und dieses Gesetzes sowie für die Prüfung bzw. Erteilung entsprechender Bewilligungen werden Gebühren von minimal Fr. 50.-- bis Fr. 6'000.-- entsprechend dem Aufwand erhoben.
 
-1 Angefügt (Abs. 3) durch LdsgB vom 27. April 2003. Neue Fassung durch LdsgB vom 24. April 2005.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-2 Abgeändert durch LdsgB vom 24. April 2005.
-3 Abgeändert durch LdsgB vom 24. April 2005.
-4 Abgeändert durch LdsgB vom 24. April 2005.
-5 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-6 Abgeändert durch LdsgB vom 24. April 2005.
+# III. Rechtsmittel
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
-3
+###### Art. 11 \* Rechtsmittel
 
-911.000
+<sup>1</sup> Gegen Entscheide des Präsidenten des Bezirksgerichtes im Sinne von Art. 7 dieses Gesetzes kann innert 20 Tagen schriftlich und begründet beim Präsidenten des Kantonsgerichtes Beschwerde erhoben werden.
 
-II. Ergänzendes kantonales Recht
-Art. 91
-Den Bestimmungen des BGBB über landwirtschaftliche Gewerbe unterstehen landwirtschaftliche Ganzjahresbetriebe mit einer Gesamtheit von Grundstück, Bauten
-und Anlagen, für deren ortsübliche Bewirtschaftung mindestens 0.75 Standardarbeitskräfte nötig sind. Für die Berechnung der Betriebsgrösse nach Standardarbeitskräften gelten die Bestimmungen des Bundes.
+# IV. Schlussbestimmung
 
-Landwirtschaftliche Betriebe
+###### Art. 12 \* …
 
-Art. 10
-Für amtliche Verrichtungen im Sinne des BGBB und dieses Gesetzes sowie für die
-Prüfung bzw. Erteilung entsprechender Bewilligungen werden Gebühren von minimal Fr. 50.— bis Fr. 6000.— entsprechend dem Aufwand erhoben.
+###### Art. 13 Inkrafttreten \*
 
-Gebühren
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Landsgemeinde unter dem Vorbehalt der Genehmigung durch den Bund[^2] in Kraft. \*
 
-III. Rechtsmittel
-Art. 112
-Gegen Entscheide des Präsidenten des Bezirksgerichtes im Sinne von Art. 7 dieses
-Gesetzes kann innert 20 Tagen schriftlich und begründet beim Präsidenten des
-Kantonsgerichtes Beschwerde erhoben werden.
+<sup>2</sup> … \*
 
-Rechtsmittel
+cGS -
 
-IV. Schlussbestimmung
-Art. 123
-Art. 134
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde unter dem Vorbehalt
-der Genehmigung durch den Bund in Kraft.
-Vom Eidg. Justiz- und Polizeidepartement genehmigt am 6. Mai 1994.
+# Änderungstabelle – Nach Beschluss
 
-1 Neue Fassung durch LdsgB vom 24. April 2005. Abgeändert durch LdsgB vom 26. April 2009.
-2 Aufgehoben (Abs. 1) durch VerwVG vom 30. April 2000.
-3 Aufgehoben durch LdsgB vom 24. April 2005.
-4 Marginalie und bisheriger Abs. 1 abgeändert, Absatzzahl bei Abs. 1 und bisheriger Abs. 2 aufgehoben durch LdsgB vom 24. April 2005.
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 24.04.1994 | 24.04.1994 | Erlass | Erstfassung | - |
+| 30.04.2000 | 30.04.2000 | Art. 11 | geändert | - |
+| 27.04.2003 | 27.04.2003 | Art. 3 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Ingress | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 2 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 3 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 4 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 5 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 6 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 8 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 9 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 12 | aufgehoben | - |
+| 24.04.2005 | 24.04.2005 | Art. 13 | Titel geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 13 Abs. 1 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 13 Abs. 2 | aufgehoben | - |
+| 30.04.2006 | 01.01.2007 | Art. 7 | geändert | - |
+| 26.04.2009 | 26.04.2009 | Art. 9 | geändert | - |
+| 26.04.2015 | 26.04.2015 | Art. 5 | geändert | - |
 
-Inkrafttreten
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 24.04.1994 | 24.04.1994 | Erstfassung | - |
+| Ingress | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 2 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 3 | 27.04.2003 | 27.04.2003 | geändert | - |
+| Art. 3 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 4 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 5 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 5 | 26.04.2015 | 26.04.2015 | geändert | - |
+| Art. 6 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 7 | 30.04.2006 | 01.01.2007 | geändert | - |
+| Art. 8 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 9 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 9 | 26.04.2009 | 26.04.2009 | geändert | - |
+| Art. 11 | 30.04.2000 | 30.04.2000 | geändert | - |
+| Art. 12 | 24.04.2005 | 24.04.2005 | aufgehoben | - |
+| Art. 13 | 24.04.2005 | 24.04.2005 | Titel geändert | - |
+| Art. 13 Abs. 1 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 13 Abs. 2 | 24.04.2005 | 24.04.2005 | aufgehoben | - |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+[^2]: Vom Eidg. Justiz- und Polizeidepartement genehmigt am 6. Mai 1994.
