@@ -3,149 +3,119 @@ jurisdiction: "AI"
 number: "280.100"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/2215/de"
+version: "2015-04-26"
+source: "https://ai.clex.ch/api/de/texts_of_law/280.100/versions/1501/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/780"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-1
-
 280.100
 
-Einführungsgesetz
-zum Bundesgesetz über Schuldbetreibung
-und Konkurs (EG SchKG)
-vom 28. April 19961
+Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
+
+(EG SchKG)
+
+vom 28.04.1996 (Stand 26.04.2015)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
-gestützt auf Art. 1 der Schlussbestimmung des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889 sowie Art. 20 Abs. 1 der Kantonsverfassung
-vom 24. Wintermonat 1872,2
+
+gestützt auf Art. 1 der Schlussbestimmung des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889 sowie Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
 
-l. Organisation
-Art. 1
-1
+# l. Organisation
 
-Der Kanton Appenzell I. Rh. bildet für die Durchführung der Schuldbetreibung zwei
-Betreibungskreise, nämlich
-a) den Betreibungskreis Appenzell mit den Bezirken Appenzell, Schwende, Rüte,
-Schlatt-Haslen und Gonten;
-b) den Betreibungskreis Oberegg mit dem Bezirk Oberegg.
+###### Art. 1 Betreibungskreise
 
-Betreibungskreise
+<sup>1</sup> Der Kanton Appenzell I. Rh. bildet für die Durchführung der Schuldbetreibung zwei Betreibungskreise, nämlich
 
-2
+- a) den Betreibungskreis Appenzell mit den Bezirken Appenzell, Schwende, Rüte, Schlatt-Haslen und Gonten;
+- b) den Betreibungskreis Oberegg mit dem Bezirk Oberegg.
 
-Die Betreibungsämter haben ihren Sitz in Appenzell bzw. Oberegg.
-Art. 2
+<sup>2</sup> Die Betreibungsämter haben ihren Sitz in Appenzell bzw. Oberegg.
 
-Der Kanton Appenzell I. Rh. bildet für die Durchführung der Konkurse einen Konkurskreis. Der Sitz des Konkursamtes befindet sich in Appenzell.
+###### Art. 2 Konkurskreis
 
-Konkurskreis
+<sup>1</sup> Der Kanton Appenzell I. Rh. bildet für die Durchführung der Konkurse einen Konkurskreis. Der Sitz des Konkursamtes befindet sich in Appenzell.
 
-Art. 3
-Für jeden Betreibungskreis wird von der Standeskommission ein Betreibungsbeamter* gewählt. Der Betreibungsbeamte des Betreibungskreises Appenzell ist gleichzeitig Konkursbeamter für den ganzen Kanton. Zudem bestimmt die Standeskommission für die beiden Ämter je einen Stellvertreter.
+###### Art. 3 Betreibungsbeamter und Stellvertreter
 
-Betreibungsbeamter und
-Stellvertreter
+<sup>1</sup> Für jeden Betreibungskreis wird von der Standeskommission ein Betreibungsbeamter[^1] gewählt. Der Betreibungsbeamte des Betreibungskreises Appenzell ist gleichzeitig Konkursbeamter für den ganzen Kanton. Zudem bestimmt die Standeskommission für die beiden Ämter je einen Stellvertreter.
 
-Art. 4
-Depositenanstalt im Sinne von Art. 24 SchKG ist die Appenzell-Innerrhodische Kantonalbank.
-1 Mit Revisionen vom 27. April 2003 und 25. April 2010.
-2 Ingress abgeändert durch LdsgB vom 27. April 2003.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+###### Art. 4 Depositenanstalt
 
-Depositenanstalt
+<sup>1</sup> Depositenanstalt im Sinne von Art. 24 SchKG ist die Appenzell-Innerrhodische Kantonalbank.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+###### Art. 5 Aufsichtsbehörde
 
-280.100
+<sup>1</sup> Die Aufsichtsbehörde im Sinne von Art. 13 Abs. 1 SchKG besteht aus drei Mitgliedern des Kantonsgerichtes, welche von diesem jeweils für eine Amtsperiode bestimmt werden.
 
-2
+# II. Besondere Bestimmungen
 
-Art. 5
-Aufsichtsbehörde
+###### Art. 6 Grundpfandhaftung
 
-Die Aufsichtsbehörde im Sinne von Art. 13 Abs. 1 SchKG besteht aus drei Mitgliedern des Kantonsgerichtes, welche von diesem jeweils für eine Amtsperiode bestimmt werden.
-II. Besondere Bestimmungen
-Art. 6
+<sup>1</sup> Für Pfandtitel alten Rechts haftet das Unterpfand für den Zeddel, so wie er lautet und für zwei verfallene Jahreszinse und den laufenden Zins.
 
-Grundpfandhaftung
+###### Art. 7 Rechtsöffnungstitel
 
-Für Pfandtitel alten Rechts haftet das Unterpfand für den Zeddel, so wie er lautet
-und für zwei verfallene Jahreszinse und den laufenden Zins.
-Art. 7
+<sup>1</sup> Vollstreckbaren gerichtlichen Urteilen gemäss Art. 80 Abs. 2 Ziff. 3 SchKG sind gleichgestellt:
 
-Rechtsöffnungstitel
+- a) \* Rechtskräftige und mit einer Rechtsmittelbelehrung versehene Verfügungen und Entscheide der zuständigen Behörden des Kantons Appenzell I.Rh., der Bezirke, Spezialgemeinden und anderer öffentlich-rechtlicher Körperschaften im Sinne von Art. 15 Abs. 1 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 für den Kanton Appenzell I.Rh. vom 29. April 2012 über öffentlich-rechtliche Verpflichtungen wie Steuern, Bussen, Gebühren etc.;
+- b) Rechtskräftige und mit einer Rechtsmittelbelehrung versehene Verfügungen und Entscheide ausserkantonaler Behörden über öffentlich-rechtliche Verpflichtungen wie Steuern, Bussen, Gebühren etc. soweit es interkantonale Abkommen vorsehen.
 
-Vollstreckbaren gerichtlichen Urteilen gemäss Art. 80 Abs. 2 Ziff. 3 SchKG sind
-gleichgestellt:
-a) Rechtskräftige und mit einer Rechtsmittelbelehrung versehene Verfügungen
-und Entscheide der zuständigen Behörden des Kantons Appenzell I. Rh., der
-Bezirke, Spezialgemeinden und anderer öffentlich-rechtlicher Körperschaften im
-Sinne von Art. 30 Abs. 1 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 für den Kanton Appenzell
-I. Rh. vom 30. April 1911 über öffentlich-rechtliche Verpflichtungen wie Steuern,
-Bussen, Gebühren etc.;
-b) Rechtskräftige und mit einer Rechtsmittelbelehrung versehene Verfügungen
-und Entscheide ausserkantonaler Behörden über öffentlich-rechtliche Verpflichtungen wie Steuern, Bussen, Gebühren etc. soweit es interkantonale Abkommen vorsehen.
-Art. 8
+###### Art. 8 Eigentumsvorbehaltsregister und Viehverschreibungsprotokolle
 
-Eigentumsvorbehaltsregister und
-Viehverschreibungsprotokolle
+<sup>1</sup> Die Betreibungsämter haben auch die Register über Eigentumsvorbehalte und die Viehverschreibungsprotokolle zu führen.
 
-Die Betreibungsämter haben auch die Register über Eigentumsvorbehalte und die
-Viehverschreibungsprotokolle zu führen.
+###### Art. 9 Anzeigepflicht
 
-Anzeigepflicht
+<sup>1</sup> Die Betreibungs- und Konkursbeamten sowie deren Stellvertreter haben Betreibungs- und Konkursdelikte den zuständigen Untersuchungsbehörden anzuzeigen. Ausgenommen bleibt Art. 165 Ziff. 2 des Schweizerischen Strafgesetzbuches.
 
-Die Betreibungs- und Konkursbeamten sowie deren Stellvertreter haben Betreibungs- und Konkursdelikte den zuständigen Untersuchungsbehörden anzuzeigen.
-Ausgenommen bleibt Art. 165 Ziff. 2 des Schweizerischen Strafgesetzbuches.
+# III. Verfahren
 
-Art. 9
+###### Art. 10 \* Gerichtliches Verfahren
 
-III. Verfahren
-Art. 101
-Gerichtliches
-Verfahren
+<sup>1</sup> Für das Verfahren vor den kantonalen Gerichtsorganen gelten die entsprechenden Bestimmungen der Zivilprozessgesetzgebung.
 
-Für das Verfahren vor den kantonalen Gerichtsorganen gelten die entsprechenden
-Bestimmungen der Zivilprozessgesetzgebung.
-1 Abgeändert durch EG ZPO vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+###### Art. 11 Beschwerden
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-3
+<sup>1</sup> Beschwerden im Sinne von Art. 17 SchKG sind schriftlich bei der Aufsichtsbehörde einzureichen. Ein Parteivorstand findet in der Regel nicht statt.
 
-280.100
+###### Art. 12 Schadenersatzansprüche
 
-Art. 11
-Beschwerden im Sinne von Art. 17 SchKG sind schriftlich bei der Aufsichtsbehörde
-einzureichen. Ein Parteivorstand findet in der Regel nicht statt.
+<sup>1</sup> Ansprüche gegen den Kanton im Sinne von Art. 5 Abs. 1 und 4 SchKG sind auf dem Zivilweg geltend zu machen.
 
-Beschwerden
+<sup>2</sup> Der Kanton behält sich den Rückgriff auf Personen im Sinne von Art. 5 Abs. 1 und 3 SchKG vor.
 
-Art. 12
-1
+# IV. Schlussbestimmung \*
 
-Ansprüche gegen den Kanton im Sinne von Art. 5 Abs. 1 und 4 SchKG sind auf
-dem Zivilweg geltend zu machen.
+###### Art. 13 \* Inkrafttreten und Aufhebung bisherigen Rechts
 
-Schadenersatzansprüche
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Landsgemeinde unter Vorbehalt der Genehmigung durch den Bund[^2] auf den 1. Januar 1997 in Kraft. Mit dem Inkrafttreten werden alle diesem Gesetz widersprechenden Bestimmungen aufgehoben.
 
-2
+cGS -
 
-Der Kanton behält sich den Rückgriff auf Personen im Sinne von Art. 5 Abs. 1
-und 3 SchKG vor.
-IV. Schlussbestimmung1
-Art. 132
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde unter Vorbehalt der
-Genehmigung durch den Bund auf den 1. Januar 1997 in Kraft. Mit dem Inkrafttreten
-werden alle diesem Gesetz widersprechenden Bestimmungen aufgehoben.
-Vom Eidg. Justiz- und Polizeidepartement am 28. Juni 1996 genehmigt.
+# Änderungstabelle – Nach Beschluss
 
-1 Titel abgeändert durch LdsgB vom 27. April 2003.
-2 Neue Fassung durch LdsgB vom 27. April 2003.
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 28.04.1996 | 01.01.1997 | Erlass | Erstfassung | - |
+| 27.04.2003 | 27.04.2003 | Ingress | geändert | - |
+| 27.04.2003 | 27.04.2003 | Titel IV. | geändert | - |
+| 27.04.2003 | 27.04.2003 | Art. 13 | geändert | - |
+| 25.04.2010 | 01.01.2011 | Art. 10 | geändert | - |
+| 26.04.2015 | 26.04.2015 | Art. 7 Abs. 1, a) | geändert | - |
 
-Inkrafttreten und
-Aufhebung bisherigen Rechts
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 28.04.1996 | 01.01.1997 | Erstfassung | - |
+| Ingress | 27.04.2003 | 27.04.2003 | geändert | - |
+| Art. 7 Abs. 1, a) | 26.04.2015 | 26.04.2015 | geändert | - |
+| Art. 10 | 25.04.2010 | 01.01.2011 | geändert | - |
+| Titel IV. | 27.04.2003 | 27.04.2003 | geändert | - |
+| Art. 13 | 27.04.2003 | 27.04.2003 | geändert | - |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+[^2]: Vom Eidg. Justiz- und Polizeidepartement am 28. Juni 1996 genehmigt.
