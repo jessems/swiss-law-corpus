@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Ordonnance du 27 juin 1995 sur l'assurance-maladie (OAMal)"
 short: "OAMal"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20150101-fr-pdf-a.pdf"
+version: "2015-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20150428/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20150428-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-maladie
 832.102
 
 (OAMal)
-du 27 juin 1995 (Etat le 1er janvier 2015)
+du 27 juin 1995 (Etat le 28 avril 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale des assurances
@@ -253,8 +253,8 @@ Introduit par le ch. I de l’O du 3 juil. 2001, en vigueur depuis le 1er juin 2
 (RO 2013 4523). Voir aussi les disp. trans. de cette mod. à la fin du texte.
 Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3139).
-Introduit par le ch. I de l’O du 3 juil. 2001 (RO 2002 915). Nouvelle teneur selon le
-ch. I de l’O du 2 nov. 2011, en vigueur depuis le 1er avr. 2012 (RO 2012 955).
+Introduit par le ch. I de l’O du 3 juil. 2001 (RO 2002 915). Nouvelle teneur selon le ch. I
+de l’O du 2 nov. 2011, en vigueur depuis le 1er avr. 2012 (RO 2012 955).
 
 Assurance-maladie. O
 
@@ -317,8 +317,8 @@ nationale de sécurité sociale, la prolongation de l’assurance correspond à 
 34
 35
 
-Introduit par le ch. I de l’O du 3 juil. 2001 (RO 2002 915). Nouvelle teneur selon le
-ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1633).
+Introduit par le ch. I de l’O du 3 juil. 2001 (RO 2002 915). Nouvelle teneur selon le ch. I
+de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1633).
 Introduit par le ch. I de l’O du 3 juil. 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 915).
 Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002
@@ -523,8 +523,8 @@ Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 7 déc. 2007 sur l’E
 vigueur depuis le 1er janv. 2008 (RO 2007 6657).
 RS 0.142.112.681
 RS 0.632.31
-Introduit par le ch. I de l’O du 3 juil. 2001 (RO 2002 915). Nouvelle teneur selon le
-ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1633).
+Introduit par le ch. I de l’O du 3 juil. 2001 (RO 2002 915). Nouvelle teneur selon le ch. I
+de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1633).
 
 Assurance-maladie. O
 
@@ -647,17 +647,17 @@ annonce à son assureur la durée probable de l’assujettissement à l’assura
 
 10
 
-Introduit par le ch. I de l’O du 3 juil. 2001 (RO 2002 915). Nouvelle teneur selon le
-ch. I de l’O du 2 nov. 2011, en vigueur depuis le 1er avr. 2012 (RO 2012 955).
+Introduit par le ch. I de l’O du 3 juil. 2001 (RO 2002 915). Nouvelle teneur selon le ch. I
+de l’O du 2 nov. 2011, en vigueur depuis le 1er avr. 2012 (RO 2012 955).
 Nouvelle teneur selon le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3139).
 Introduit par le ch. I de l’O du 3 juil. 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 915).
 Anciennement avant l’art. 11. Nouvelle teneur selon le ch. I de l’O du 11 déc. 2000, en
 vigueur depuis le 1er janv. 2001 (RO 2001 138).
-Introduit par le ch. I de l’O du 11 déc. 2000 (RO 2001 138). Nouvelle teneur selon le
-ch. I de l’O du 26 avr. 2006, en vigueur depuis le 1er mai 2006 (RO 2006 1717). Voir
-aussi les disp. fin. de cette mod. à la fin du texte.
+Introduit par le ch. I de l’O du 11 déc. 2000 (RO 2001 138). Nouvelle teneur selon le ch. I
+de l’O du 26 avr. 2006, en vigueur depuis le 1er mai 2006 (RO 2006 1717). Voir aussi les
+disp. fin. de cette mod. à la fin du texte.
 RS 833.1
 
 Assurance-maladie. O
@@ -2926,8 +2926,8 @@ tion tarifaire respecte notamment les principes suivants:
 181
 
 Introduit par le ch. I de l’O du 4 juil. 2012 (RO 2012 4089). Nouvelle teneur selon le
-ch. I de l’O du 14 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4391). Voir
-aussi les disp. trans. de cette mod.
+ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4391,
+2015 1177). Voir aussi les disp. trans. de cette mod.
 Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 4089).
 RS 235.11
@@ -6411,8 +6411,8 @@ RO 2012 955
 RO …
 RS 0.632.31
 RO 2012 4089
-Nouvelle teneur selon le ch. II de l’O du 14 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4391).
+Nouvelle teneur selon le ch. II de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4391, RO 2015 1177).
 391 RO 2013 1353
 392 RO 2013 4523
 393 RO 2010 6161
