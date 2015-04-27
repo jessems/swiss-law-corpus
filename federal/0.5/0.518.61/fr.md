@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Traité du 2 avril 2013 sur le commerce des armes"
 lang: "fr"
-version: "2015-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20150130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20150130-fr-pdf-a.pdf"
+version: "2015-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20150428/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20150428-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,14 +17,14 @@ Traité sur le commerce des armes
 Conclu à New York le 2 avril 2013
 Approuvé par l’Assemblée fédérale le 26 septembre 20141
 Instrument de ratification déposé par la Suisse le 30 janvier 2015
-Application provisoire des art. 6 et 7 par la Suisse à partir du 30 janvier 20152
+Application provisoire des art. 6 et 7 par la Suisse à partir du 30 janvier 2015
 Entré en vigueur pour la Suisse le 30 avril 2015
 
-(Etat le 30 janvier 2015)
+(Etat le 28 avril 2015)
 
 Préambule
 Les Etats Parties au présent Traité,
-guidés par les buts et principes de la Charte des Nations Unies3,
+guidés par les buts et principes de la Charte des Nations Unies2,
 rappelant l’art. 26 de la Charte des Nations Unies, qui vise à favoriser l’établissement et le maintien de la paix et de la sécurité internationales en ne détournant
 vers les armements que le minimum des ressources humaines et économiques du
 monde,
@@ -44,17 +44,14 @@ la Commission du désarmement de l’Organisation des Nations Unies et adoptées
 l’Assemblée générale dans sa résolution 46/36H du 6 décembre 1991,
 prenant note de la contribution apportée par le Programme d’action des Nations
 Unies en vue de prévenir, combattre et éliminer le commerce illicite des armes
-légères sous tous ses aspects, par le Protocole du 31 mai 20014 contre la fabrication
-RO 2015 595; FF 2014 1485
+légères sous tous ses aspects, par le Protocole du 31 mai 20013 contre la fabrication
+et le trafic illicites d’armes à feu, de leurs pièces, éléments et munitions, additionnel
+à la Convention des Nations Unies du 15 novembre 2000 contre la criminalité transRO 2015 595; FF 2014 1485
 1
 RO 2015 593
 2
-Application provisoire: selon l’art. 23, la Suisse appliquera à partir du 30 janv. 2015 les
-art. 6 et 7 à titre provisoire en attendant l’entrée en vigueur du présent Traité pour la
-Suisse.
-3
 RS 0.120
-4
+3
 RS 0.311.544
 
 1
@@ -63,8 +60,7 @@ RS 0.311.544
 
 Protection des victimes de la guerre
 
-et le trafic illicites d’armes à feu, de leurs pièces, éléments et munitions, additionnel
-à la Convention des Nations Unies du 15 novembre 2000 contre la criminalité transnationale organisée5, et par l’Instrument international visant à permettre aux Etats de
+nationale organisée4, et par l’Instrument international visant à permettre aux Etats de
 procéder à l’identification et au traçage rapides et fiables des armes légères et de
 petit calibre illicites,
 reconnaissant les conséquences sécuritaires, sociales, économiques et humanitaires
@@ -93,7 +89,7 @@ Traité,
 résolus à agir conformément aux principes suivants:
 Principes
 
-5
+4
 
 2
 
@@ -108,19 +104,18 @@ le règlement des différends internationaux par des moyens pacifiques, de
 manière à ne pas mettre en danger la paix et la sécurité internationales ainsi
 que la justice, conformément à l’art. 2 (3) de la Charte des Nations Unies,
 
+–
+
+l’abstention, dans leurs relations internationales, du recours à la menace ou à
+l’emploi de la force, soit contre l’intégrité territoriale ou l’indépendance politique de tout Etat, soit de toute autre manière incompatible avec les buts
 RS 0.311.54
 
 Commerce des armes. Tr.
 
 0.518.61
 
-–
-
-l’abstention, dans leurs relations internationales, du recours à la menace ou à
-l’emploi de la force, soit contre l’intégrité territoriale ou l’indépendance politique de tout Etat, soit de toute autre manière incompatible avec les buts
 des Nations Unies, conformément à l’art. 2 (4) de la Charte des Nations
 Unies,
-
 –
 
 la non-intervention dans des affaires relevant essentiellement de la compétence nationale de tout Etat, conformément à l’art. 2 (7) de la Charte des
@@ -129,7 +124,7 @@ Nations Unies,
 –
 
 l’obligation de respecter et faire respecter le droit international humanitaire,
-conformément, entre autres, aux Conventions de Genève de 19496, et de respecter et faire respecter les droits de l’homme, conformément, entre autres, à
+conformément, entre autres, aux Conventions de Genève de 19495, et de respecter et faire respecter les droits de l’homme, conformément, entre autres, à
 la Charte des Nations Unies et à la Déclaration universelle des droits de
 l’homme,
 
@@ -167,7 +162,7 @@ détournement de ces armes;
 
 afin de:
 
-6
+5
 
 –
 
@@ -182,6 +177,7 @@ réduire la souffrance humaine;
 promouvoir la coopération, la transparence et l’action responsable des Etats
 Parties dans le commerce international des armes classiques et bâtir ainsi la
 confiance entre ces Etats.
+
 RS 0.518.12; 0.518.23; 0.518.42; 0.518.51
 
 3
@@ -736,7 +732,7 @@ Fait à New York, le deux avril deux mil treize.
 
 Protection des victimes de la guerre
 
-Champ d’application le 30 janvier 20157
+Champ d’application le 28 avril 20156
 Etats parties
 
 Ratification
@@ -750,10 +746,12 @@ Australie
 Autriche
 Bahamas
 Belgique*
+Belize
 Bosnie et Herzégovine
 Bulgarie
 Burkina Faso
 Costa Rica
+Côte d’Ivoire
 Croatie
 Danemarka
 El Salvador
@@ -771,6 +769,7 @@ Italie
 Jamaïque
 Japon
 Lettonie
+Libéria
 Liechtenstein*
 Lituanie
 Luxembourg
@@ -778,10 +777,6 @@ Macédoine
 Mali
 Malte
 Mexique
-Monténégro
-Nigéria
-Norvège
-Nouvelle-Zélande* b
 
 22 décembre
 19 mars
@@ -792,10 +787,12 @@ Nouvelle-Zélande* b
 3 juin
 25 septembre
 3 juin
+19 mars
 25 septembre
 2 avril
 3 juin
 25 septembre
+26 février
 2 avril
 2 avril
 2 avril
@@ -813,6 +810,7 @@ Nouvelle-Zélande* b
 3 juin
 9 mai
 2 avril
+21 avril
 16 décembre
 18 décembre
 3 juin
@@ -820,12 +818,8 @@ Nouvelle-Zélande* b
 3 décembre
 2 avril
 25 septembre
-18 août
-12 août
-12 février
-2 septembre
 
-7
+6
 
 14
 
@@ -840,24 +834,12 @@ Entrée en vigueur
 2014
 2014
 2014
+2015
 2014
 2014
 2014
 2013
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2013
-2014
-2013
-2014
-2014
-2013
-2014
+2015
 2014
 2014
 2014
@@ -869,9 +851,20 @@ Entrée en vigueur
 2014
 2013
 2014
+2014
 2013
 2014
 2014
+2014
+2014
+2015
+2014
+2014
+2014
+2014
+2013
+2014
+2013
 
 24 décembre
 24 décembre
@@ -882,10 +875,12 @@ Entrée en vigueur
 24 décembre
 24 décembre
 24 décembre
+17 juin
 24 décembre
 24 décembre
 24 décembre
 24 décembre
+27 mai
 24 décembre
 24 décembre
 24 décembre
@@ -903,10 +898,7 @@ Entrée en vigueur
 24 décembre
 24 décembre
 24 décembre
-24 décembre
-24 décembre
-24 décembre
-24 décembre
+20 juillet
 24 décembre
 24 décembre
 24 décembre
@@ -924,6 +916,12 @@ Entrée en vigueur
 2014
 2014
 2014
+2015
+2014
+2014
+2014
+2014
+2015
 2014
 2014
 2014
@@ -941,14 +939,7 @@ Entrée en vigueur
 2014
 2014
 2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
+2015
 2014
 2014
 2014
@@ -957,8 +948,9 @@ Entrée en vigueur
 2014
 2014
 
-RO 2015 595. Une version du champ d'application mise à jour est publiée sur le site web
-du DFAE (www.dfae.admin.ch/traites).
+RO 2015 595 1291.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.518.61
 
@@ -970,7 +962,12 @@ Ratification
 
 Entrée en vigueur
 
+Monténégro
+Nigéria
+Norvège
+Nouvelle-Zélande* b
 Panama
+Paraguay
 Pays-Bas
 Partie caraïbe (Bonaire, Sint
 Eustatius et Saba)
@@ -991,19 +988,40 @@ Slovénie
 Suède
 Suisse*
 Sénégal
+Tchad
 Trinité-et-Tobago
 Uruguay
 
+18 août
+12 août
+12 février
+2 septembre
 11 février
+9 avril
 18 décembre
 
 2014
+2013
+2014
+2014
+2014
+2015
 2014
 
 24 décembre
+24 décembre
+24 décembre
+24 décembre
+24 décembre
+8 juillet
 14 décembre
 
 2014
+2014
+2014
+2014
+2014
+2015
 2014
 
 18 décembre
@@ -1024,6 +1042,7 @@ Uruguay
 16 juin
 30 janvier
 25 septembre
+25 mars
 25 septembre
 25 septembre
 
@@ -1045,6 +1064,7 @@ Uruguay
 2014
 2015
 2014
+2015
 2013
 2014
 
@@ -1066,6 +1086,7 @@ Uruguay
 24 décembre
 30 avril
 24 décembre
+23 juin
 24 décembre
 24 décembre
 
@@ -1087,6 +1108,7 @@ Uruguay
 2014
 2015
 2014
+2015
 2014
 2014
 
@@ -1120,8 +1142,8 @@ par des accords internationaux auxquels il est partie» à l’art. 6, par. 3, r
 actes commis dans le cadre de conflits armés internationaux et non internationaux, et
 englobe, notamment, les violations graves de l’art. 3 commun aux Conventions de
 Genève de 1949, ainsi que, pour les Etats parties aux accords pertinents, les crimes
-de guerre tels que décrits dans la Convention IV de La Haye de 19078 et son Règlement, les Protocoles additionnels de 1977 aux Conventions de Genève9 et le Statut
-de Rome de la Cour pénale internationale de 199810.
+de guerre tels que décrits dans la Convention IV de La Haye de 19077 et son Règlement, les Protocoles additionnels de 1977 aux Conventions de Genève8 et le Statut
+de Rome de la Cour pénale internationale de 19989.
 Déclaration portant sur l’art. 6, par. 3
 Selon l’interprétation de la Suisse, le terme «connaissance» à l’art. 6, par. 3,
 implique, à la lumière de l’objet et du but de ce traité et suivant le sens ordinaire à
@@ -1136,9 +1158,9 @@ autoriser l’exportation quand il estime qu’une des conséquences négatives 
 au par. 1 dudit article a plus de chances de se produire que de ne pas se produire,
 même s’il a examiné l’effet attendu des mesures d’atténuation des risques.
 
+7
 8
 9
-10
 
 16
 
@@ -1156,9 +1178,9 @@ puisse être invoqué dans un litige de droit privé pour déclarer invalides le
 existants ou futurs de coopération en matière de défense conclus entre Etats parties
 et, par conséquent, ce traité reste applicable pour tout Etat partie, quelles que soient
 les obligations qui lui incombent en vertu d’un accord de coopération en matière de
-défense, conformément à la Convention de Vienne de 1969 sur le droit des traités11.
+défense, conformément à la Convention de Vienne de 1969 sur le droit des traités10.
 
-11
+10
 
 RS 0.111
 
