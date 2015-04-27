@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV)"
 short: "KVV"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20150101-de-pdf-a.pdf"
+version: "2015-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20150428/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20150428-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 832.102
 
 (KVV)
-vom 27. Juni 1995 (Stand am 1. Januar 2015)
+vom 27. Juni 1995 (Stand am 28. April 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -1417,11 +1417,10 @@ Das Departement bezeichnet nach Anhören der zuständigen Kommission:
 a.
 
 die von Ärzten und Ärztinnen oder Chiropraktoren und Chiropraktorinnen
-erbrachten Leistungen, deren Kosten nicht oder nur unter bestimmten
-Bedingungen von der obligatorischen Krankenpflegeversicherung übernommen werden;
+erbrachten Leistungen, deren Kosten nicht oder nur unter bestimmten Bedingungen von der obligatorischen Krankenpflegeversicherung übernommen
+werden;
 
-b.96 die nicht von Ärzten und Ärztinnen oder Chiropraktoren und Chiropraktorinnen erbrachten Leistungen nach den Artikeln 25 Absatz 2 und 25a
-Absätze 1 und 2 des Gesetzes;
+b.96 die nicht von Ärzten und Ärztinnen oder Chiropraktoren und Chiropraktorinnen erbrachten Leistungen nach den Artikeln 25 Absatz 2 und 25a Absätze 1 und 2 des Gesetzes;
 c.
 
 die neuen oder umstrittenen Leistungen, deren Wirksamkeit, Zweckmässigkeit oder Wirtschaftlichkeit sich in Abklärung befinden; es bestimmt die Voraussetzungen und den Umfang der Kostenübernahme durch die obligatorische Krankenpflegeversicherung;
@@ -1430,8 +1429,7 @@ d.
 
 die medizinischen Präventionsmassnahmen nach Artikel 26 des Gesetzes,
 die Leistungen bei Mutterschaft nach Artikel 29 Absatz 2 Buchstaben a und
-c des Gesetzes und die zahnärztlichen Behandlungen nach Artikel 31
-Absatz 1 des Gesetzes;
+c des Gesetzes und die zahnärztlichen Behandlungen nach Artikel 31 Absatz 1 des Gesetzes;
 
 e.
 
@@ -1515,20 +1513,21 @@ von Grenzgängern und Grenzgängerinnen, entsandten Arbeitnehmern und Arbeitnehm
 (Art. 3–5) wird höchstens der doppelte Betrag der Kosten übernommen, die in der
 Schweiz vergütet würden, in den Fällen von Absatz 3 höchstens der einfache Betrag.
 Für Versicherte nach den Artikeln 4 und 5 richtet sich die Kostenübernahme nach
-den Tarifen und Preisen an ihrem letzten Wohnort in der Schweiz. Sofern die
-Behandlung für Versicherte nach Artikel 1 Absatz 2 Buchstaben d und e nicht nach
-den Regeln über die internationale Leistungsaushilfe erfolgt, richtet sich die Kostenübernahme nach den Tarifen und Preisen an ihrem letzten Wohn- oder Arbeitsort in
-der Schweiz; lässt sich keiner dieser Orte ermitteln, so richtet sich die Kostenüber-
+den Tarifen und Preisen an ihrem letzten Wohnort in der Schweiz. Sofern die Behandlung für Versicherte nach Artikel 1 Absatz 2 Buchstaben d und e nicht nach den
+Regeln über die internationale Leistungsaushilfe erfolgt, richtet sich die Kostenübernahme nach den Tarifen und Preisen an ihrem letzten Wohn- oder Arbeitsort in der
+Schweiz; lässt sich keiner dieser Orte ermitteln, so richtet sich die Kostenübernahme
+nach den Tarifen und Preisen des Kantons, in dem der Versicherer seinen Sitz hat.99
+99
+
+Dritter Satz eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2002 915). Fassung
+gemäss Ziff. I der V vom 22. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 1633).
 
 23
 
 832.102
+5 Vorbehalten
 
 Kranken- und Unfallversicherung
-
-nahme nach den Tarifen und Preisen des Kantons, in dem der Versicherer seinen
-Sitz hat.99
-5 Vorbehalten
 
 bleiben die Bestimmungen über die internationale Leistungsaus-
 
@@ -1549,7 +1548,7 @@ Pilotprojekts einzureichen.
 a.102 Die Projektdauer beträgt vier Jahre ab der Genehmigung durch das Departement; sie kann zweimal um bis zu vier Jahre verlängert werden; Gesuche
 für neue Pilotprojekte können bis zum 31. Dezember 2012 eingereicht werden.
 
-99
+100
 
 b.
 
@@ -1580,10 +1579,9 @@ Die Tarife und die Preise für die im Ausland erbrachten Leistungen:
 1. werden zwischen den Versicherern und den ausländischen Leistungserbringern vereinbart,
 2. liegen zwischen den für die soziale Krankenversicherung im Ausland
 geltenden üblichen Tarifen und den in der Schweiz verbindlichen Tarifen,
+3. erfüllen die Anforderungen der Artikel 43, 49 und 52 des Gesetzes entsprechend.
 
-Dritter Satz eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2002 915). Fassung
-gemäss Ziff. I der V vom 22. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 1633).
-100 Eingefügt durch Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002
+Eingefügt durch Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002
 (AS 2002 915).
 101 Eingefügt durch Ziff. I der V vom 26. April 2006, in Kraft seit 10. Mai 2006
 (AS 2006 1717).
@@ -1594,11 +1592,7 @@ gemäss Ziff. I der V vom 22. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 1633
 
 Krankenversicherung. V
 
-3.
-
 832.102
-
-erfüllen die Anforderungen der Artikel 43, 49 und 52 des Gesetzes entsprechend.
 
 g.
 
@@ -1655,6 +1649,10 @@ b.
 die Eidgenössische Kommission für Analysen, Mittel und Gegenstände
 (Analysen-, Mittel- und Gegenständekommission);
 
+c.
+
+die Eidgenössische Arzneimittelkommission.
+
 103
 
 Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. April 2012
@@ -1667,13 +1665,9 @@ Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. April 2012
 25
 
 832.102
-c.
+Art. 37b106
 
 Kranken- und Unfallversicherung
-
-die Eidgenössische Arzneimittelkommission.
-
-Art. 37b106
 
 Allgemeine Bestimmungen
 
@@ -1717,11 +1711,16 @@ Ausarbeitung der Bestimmungen nach den Artikeln 36 Absatz 1, 77 Absatz 4 und
 105 Absatz 4109 sowie bei der Beurteilung von Grundsatzfragen in der Krankenversicherung unter Berücksichtigung der ethischen Aspekte bei der Leistungsbezeichnung.
 2 Sie hat insbesondere die folgenden Aufgaben:
 
-a.
-
 106
 
+a.
+
 Definition von Grundsätzen im Leistungsbereich sowie Beratung und Vorschlag von Verordnungsbestimmungen zu Grundsätzen im Leistungsbereich;
+
+b.
+
+Festsetzung von Grundsätzen, damit der Datenschutz und die Interessen der
+Versicherten bei der Leistungsbezeichnung in der Krankenversicherung gewahrt werden;
 
 Fassung gemäss Ziff. I 2.10 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
 107 Aufgehoben durch Ziff. I der V vom 27. Juni 2007, mit Wirkung seit 1. Jan. 2008
@@ -1734,14 +1733,9 @@ Fassung gemäss Ziff. I 2.10 der V vom 9. Nov. 2011 (Überprüfung der ausserpar
 
 Krankenversicherung. V
 
-832.102
-
-b.
-
-Festsetzung von Grundsätzen, damit der Datenschutz und die Interessen der
-Versicherten bei der Leistungsbezeichnung in der Krankenversicherung gewahrt werden;
-
 c.
+
+832.102
 
 Ausarbeitung von Kriterien für die Beurteilung von Leistungen nach Artikel 33 Absatz 3 des Gesetzes und Artikel 70.
 
@@ -1822,6 +1816,14 @@ d.
 
 eine Person die Spitäler;
 
+e.
+
+zwei Personen die Krankenversicherer;
+
+f.
+
+zwei Personen die Versicherten;
+
 110
 
 Fassung gemäss Ziff. I 2.10 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
@@ -1834,14 +1836,6 @@ Fassung gemäss Ziff. I 2.10 der V vom 9. Nov. 2011 (Überprüfung der ausserpar
 832.102
 
 Kranken- und Unfallversicherung
-
-e.
-
-zwei Personen die Krankenversicherer;
-
-f.
-
-zwei Personen die Versicherten;
 
 g.
 
@@ -1863,15 +1857,6 @@ Departement bei der Erstellung der Analysenliste nach Artikel 34, bei der Beurte
 Buchstabe e sowie bei der Ausarbeitung der Bestimmungen nach den Artikeln 36
 Absatz 1, 75, 77 Absatz 4 und 105 Absatz 4116, die ihren Bereich betreffen.117
 2 Sie besteht aus 15 Mitgliedern. Davon vertreten:
-
-113
-114
-115
-116
-117
-118
-
-28
 
 a.
 
@@ -1913,6 +1898,18 @@ j.
 
 zwei Personen die Hersteller und Vertreiber von Mitteln und Gegenständen.118
 
+Art. 37g119
+
+113
+114
+115
+116
+117
+118
+119
+
+28
+
 Eingefügt durch Ziff. I der V vom 18. Jan. 2012, in Kraft seit 1. Febr. 2012
 (AS 2012 459).
 Fassung gemäss Ziff. I 2.10 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
@@ -1922,12 +1919,12 @@ Heute: und 104a Abs. 4.
 Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 3573).
 Fassung gemäss Ziff. I 2.10 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+Aufgehoben durch Ziff. I der V vom 27. Juni 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 3573).
 
 Krankenversicherung. V
 
 832.102
-
-Art. 37g119
 
 4. Titel: Leistungserbringer
 1. Kapitel: Zulassung
@@ -1962,7 +1959,7 @@ Gleichwertigkeit wissenschaftlicher Befähigungsausweise
 
 Apothekerinnen und Apothekern mit eidgenössischem Diplom gleichgestellt sind
 Apothekerinnen und Apotheker, die über ein nach Artikel 15 des MedBG124 anerkanntes ausländisches Diplom oder über eine kantonale Bewilligung zur selbstständigen Berufsausübung gemäss Artikel 36 Absatz 3 MedBG verfügen.
-119
+
 120
 
 121
@@ -1971,8 +1968,6 @@ Apothekerinnen und Apotheker, die über ein nach Artikel 15 des MedBG124 anerkan
 
 124
 
-Aufgehoben durch Ziff. I der V vom 27. Juni 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 3573).
 Fassung gemäss Art. 17 der V vom 27. Juni 2007 über Diplome, Ausbildung,
 Weiterbildung und Berufsausübung in den universitären Medizinalberufen, in Kraft seit
 1. Sept. 2007 (AS 2007 4055).
@@ -2840,8 +2835,8 @@ Verschlüsselung darf nur durch den Vertrauensarzt oder die Vertrauensärztin er
 
 SR 235.1
 Eingefügt durch Ziff. I der V vom 4. Juli 2012 (AS 2012 4089). Fassung gemäss Ziff. I
-der V vom 14. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4391). Siehe auch die UeB
-dieser Änd. am Schluss des Textes.
+der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4391, 2015 1177). Siehe
+auch die UeB dieser Änd. am Schluss des Textes.
 175 Eingefügt durch Ziff. I der V vom 4. Juli 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 4089).
 176 SR 235.11
@@ -5760,31 +5755,26 @@ Verfügung
 
 Wird eine Verfügung auf Grund von Artikel 51 Absatz 2 ATSG verlangt, so hat der
 Versicherer sie innerhalb von 30 Tagen zu erlassen.
-Art. 128–129347
+
 343
-344
-345
-346
-347
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3908).
+344 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003
+(AS 2002 3908).
+345 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3908).
+346 Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2911). Fassung gemäss
+Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3908).
 
 86
 
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3908).
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003
-(AS 2002 3908).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3908).
-Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2911). Fassung gemäss
-Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3908).
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003
-(AS 2002 3908).
-
 Krankenversicherung. V
 
-Art. 130348
-
 832.102
+
+Art. 128–129347
+Art. 130348
 
 Kosten der Bekanntgabe und Publikation von Daten349
 
@@ -5825,15 +5815,20 @@ licher Basis eine Fortdauer des Versicherungsschutzes nach dem 31. Dezember 1996
 anbieten. Der Vertrag kann bei der gleichen Krankenkasse oder bei einem anderen
 Versicherer nach Artikel 11 des Gesetzes abgeschlossen werden. Die Finanzierung
 von Leistungen, welche denjenigen der obligatorischen Krankenpflegeversicherung
-
+347
 348
+349
+350
+351
 
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003
+(AS 2002 3908).
 Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2911).
-349 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3908).
-350 SR 172.041.0
-351 Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+SR 172.041.0
+Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 87
@@ -6291,8 +6286,8 @@ satz 2 Buchstabe c in der Fassung der Änderung vom 3. Dezember 2010397. Massgeb
 
 394
 
-Fassung gemäss Ziff. I der V vom 14. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4391).
+Fassung gemäss Ziff. II der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4391, 2015 1177).
 395 AS 2013 1353
 396 AS 2013 4523
 397 AS 2010 6161
@@ -6312,21 +6307,14 @@ Fr.
 1. Gebühren pro galenische Form für Verfügungen über Gesuche um:
 a. Aufnahme von Arzneimitteln oder Limitierungsänderungen, welche
 der Eidgenössischen Arzneimittelkommission vorgelegt werden
-
-5000
-
 b. Aufnahme von Arzneimitteln, welche der Eidgenössischen
 Arzneimittelkommission nicht vorgelegt werden
-
-2500
-
 c. Aufnahme von Arzneimitteln oder Limitierungsänderungen,
 welche im beschleunigten Verfahren behandelt werden
-
-7000
-
 d. Preiserhöhung
 
+2500
+7000
 2500
 
 e. Änderung der Packungsgrössen
@@ -6341,10 +6329,11 @@ g. Wiedererwägung
 
 2500
 
-2. Jahresgebühr pro aufgenommenes Arzneimittel und aufgeführte
-Packung
+2. Jahresgebühr pro aufgenommenes Arzneimittel und aufgeführte Packung
 
 398
+
+5000
 
 30
 
