@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Vertrag vom 2. April 2013 über den Waffenhandel"
 lang: "de"
-version: "2015-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20150130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20150130-de-pdf-a.pdf"
+version: "2015-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20150428/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20150428-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,18 +17,18 @@ Vertrag über den Waffenhandel
 Abgeschlossen in New York am 2. April 2013
 Von der Bundesversammlung genehmigt am 26. September 20142
 Schweizerische Ratifikationsurkunde hinterlegt am 30. Januar 2015
-Vorläufige Anwendung von Artikel 6 und 7 durch die Schweiz ab dem 30. Januar 20153
+Vorläufige Anwendung von Artikel 6 und 7 durch die Schweiz ab dem 30. Januar 2015
 In Kraft getreten für die Schweiz am 30. April 2015
 
-(Stand am 30. Januar 2015)
+(Stand am 28. April 2015)
 
 Präambel
 Die Vertragsstaaten dieses Vertrags,
 geleitet von den Zielen und Grundsätzen der Charta der Vereinten Nationen vom
-26. Juni 19454;
+26. Juni 19453;
 eingedenk des Artikels 26 der Charta der Vereinten Nationen, der darauf abzielt, die
 Herstellung und Wahrung des Weltfriedens und der internationalen Sicherheit so zu
-fördern, dass von den menschlichen und wirtschaftlichen Ressourcen5 der Welt
+fördern, dass von den menschlichen und wirtschaftlichen Ressourcen4 der Welt
 möglichst wenig für Rüstungszwecke abgezweigt wird;
 unter Hervorhebung der Notwendigkeit, den unerlaubten Handel mit konventionellen Waffen zu verhüten und zu beseitigen und deren Umleitung auf den illegalen
 Markt oder für nicht genehmigte Endverwendung und Endverwender, einschliesslich
@@ -44,18 +44,15 @@ miteinander verflochten sind und einander gegenseitig verstärken;
 eingedenk der von der Abrüstungskommission der Vereinten Nationen aufgestellten
 Leitlinien für internationale Waffentransfers im Sinne der Resolution 46/36 H der
 Generalversammlung vom 6. Dezember 1991;
+
 AS 2015 595; BBl 2014 1541
 1
-Übersetzung des französischen Originaltextes
+Übersetzung des französischen Originaltextes.
 2
 AS 2015 593
 3
-Vorläufige Anwendung: gemäss Art. 23 wendet die Schweiz ab dem 30. Jan. 2015 die
-Bestimmungen in Art. 6 und 7 vorläufig, bis zum Inkrafttreten des Vertrags über den
-Waffenhandel, an.
-4
 SR 0.120
-5
+4
 Deutschland (D): Hilfsquellen
 
 1
@@ -66,11 +63,11 @@ Schutz der Kriegsopfer
 
 in Anbetracht des Beitrags des Aktionsprogramms der Vereinten Nationen zur
 Verhütung, Bekämpfung und Beseitigung des unerlaubten Handels mit Kleinwaffen
-und leichten Waffen unter allen Aspekten, des Zusatzprotokolls vom 31. Mai 20016
+und leichten Waffen unter allen Aspekten, des Zusatzprotokolls vom 31. Mai 20015
 gegen die unerlaubte Herstellung von Schusswaffen dazugehörigen Teilen und
-Komponenten und Munition und gegen den unerlaubten Handel damit zum Übereinkommen der Vereinten Nationen vom 15. November 20007 gegen die grenzüberschreitende organisierte Kriminalität8 wie auch des Internationalen Instruments zur
+Komponenten und Munition und gegen den unerlaubten Handel damit zum Übereinkommen der Vereinten Nationen vom 15. November 20006 gegen die grenzüberschreitende organisierte Kriminalität7 wie auch des Internationalen Instruments zur
 raschen und verlässlichen Identifikation und Rückverfolgung illegaler Kleinwaffen
-und leichter Waffen9;
+und leichter Waffen8;
 in Erkenntnis der Auswirkungen des unerlaubten und ungeregelten Handels mit
 konventionellen Waffen auf die Sicherheit sowie seiner sozialen, wirtschaftlichen
 und humanitären Auswirkungen;
@@ -93,11 +90,11 @@ Durchführung zu unterstützen;
 in der Erkenntnis, dass die Regelung des internationalen Handels mit konventionellen Waffen und die Verhütung ihrer Umleitung nicht die internationale Zusammenarbeit und den rechtmässigen Handel mit Material, Ausrüstung und Technologie für
 friedliche Zwecke behindern sollen;
 
+5
 6
 7
-8
 
-9
+8
 
 2
 
@@ -138,7 +135,7 @@ Zuständigkeit eines Staates gehören (nach Art. 2 Abs. 7 der Charta der Vereint
 
 –
 
-die Einhaltung und die Durchsetzung der Einhaltung des humanitären Völkerrechts unter anderem nach den Genfer Abkommen von 194910 sowie die
+die Einhaltung und die Durchsetzung der Einhaltung des humanitären Völkerrechts unter anderem nach den Genfer Abkommen von 19499 sowie die
 Achtung und die Durchsetzung der Achtung vor den Menschenrechten unter
 anderem nach der Charta der Vereinten Nationen und der Allgemeinen Erklärung der Menschenrechte,
 
@@ -160,7 +157,7 @@ die Durchführung dieses Vertrags in einer einheitlichen, objektiven und
 nichtdiskriminierenden Art und Weise,
 sind wie folgt übereingekommen:
 
-10
+9
 
 SR 0.518.12; 0.518.23; 0.518.42; 0.518.51
 
@@ -232,7 +229,7 @@ Kriegsschiffe;
 g)
 
 Flugkörper mit Sprengwirkung und Abschussgeräte für Flugkörper mit
-Sprengwirkung11;
+Sprengwirkung10;
 
 h)
 
@@ -244,7 +241,7 @@ Handels die Ausfuhr, die Einfuhr, die Durchfuhr, die Umladung und die Vermittlun
 eigenen Verwendung, vorausgesetzt, die konventionellen Waffen verbleiben im
 Eigentum dieses Vertragsstaats.
 
-11
+10
 
 4
 
@@ -278,8 +275,8 @@ Allgemeine Durchführung
 nichtdiskriminierenden Art und Weise durch und ist sich dabei der in diesem Vertrag genannten Grundsätze bewusst.
 2. Jeder Vertragsstaat schafft und unterhält ein nationales Kontrollsystem einschliesslich einer nationalen Kontrollliste, um diesen Vertrag durchzuführen.
 3. Jeder Vertragsstaat wird ermutigt, diesen Vertrag auf die grösstmögliche Bandbreite konventioneller Waffen anzuwenden. Nationale Begriffsbestimmungen der in
-Artikel 2 Absatz 1 Buchstaben a–g bezeichneten Kategorien dürfen keinen engeren12 Bedeutungsumfang haben als die zum Zeitpunkt des Inkrafttretens dieses
-Vertrags im Register der Vereinten Nationen für konventionelle Waffen verwendeten Beschreibungen. Was die in Artikel 2 Absatz 1 Buchstabe h bezeichnete Kategorie anbelangt, so dürfen nationale Begriffsbestimmungen keinen engeren13 Bedeutungsumfang haben als die zum Zeitpunkt des Inkrafttretens dieses Vertrags in
+Artikel 2 Absatz 1 Buchstaben a–g bezeichneten Kategorien dürfen keinen engeren11 Bedeutungsumfang haben als die zum Zeitpunkt des Inkrafttretens dieses
+Vertrags im Register der Vereinten Nationen für konventionelle Waffen verwendeten Beschreibungen. Was die in Artikel 2 Absatz 1 Buchstabe h bezeichnete Kategorie anbelangt, so dürfen nationale Begriffsbestimmungen keinen engeren12 Bedeutungsumfang haben als die zum Zeitpunkt des Inkrafttretens dieses Vertrags in
 einschlägigen Instrumenten der Vereinten Nationen verwendeten Beschreibungen.
 4. Jeder Vertragsstaat übermittelt dem Sekretariat im Einklang mit seinen innerstaatlichen Gesetzen seine nationale Kontrollliste, die das Sekretariat den anderen
 Vertragsstaaten zur Verfügung stellt. Die Vertragsstaaten werden ermutigt, ihre
@@ -291,8 +288,8 @@ konventionellen Waffen im Sinne des Artikels 2 Absatz 1 und Gütern im Sinne der
 Artikel 3 und 4 geregelt wird.
 6. Jeder Vertragsstaat bestimmt eine oder mehrere nationale Kontaktstellen, um
 Informationen über Angelegenheiten betreffend die Durchführung dieses Vertrags
-auszutauschen. Jeder Vertragsstaat notifiziert dem nach Artikel 18 errichteten Sekre12
-13
+auszutauschen. Jeder Vertragsstaat notifiziert dem nach Artikel 18 errichteten Sekre11
+12
 
 D: begrenzteren
 D: begrenzteren
@@ -618,13 +615,13 @@ Es führt die Liste der nationalen Kontaktstellen und stellt sie den Vertragssta
 
 c)
 
-Es unterstützt14 die Zusammenführung von Angeboten für und Ersuchen um
+Es unterstützt13 die Zusammenführung von Angeboten für und Ersuchen um
 Unterstützung bei der Durchführung des Vertrags und fördert auf Ersuchen
 die internationale Zusammenarbeit.
 
 d)
 
-Es unterstützt15 die Arbeit der Konferenz der Vertragsstaaten; hierzu gehört,
+Es unterstützt14 die Arbeit der Konferenz der Vertragsstaaten; hierzu gehört,
 dass es Vorkehrungen für die Abhaltung der im Rahmen dieses Vertrags
 vorgesehenen Sitzungen trifft und die dafür erforderlichen Dienste bereitstellt.
 
@@ -637,8 +634,8 @@ Art. 19
 Beilegung von Streitigkeiten
 
 1. Die Vertragsstaaten konsultieren einander und arbeiten, soweit Einvernehmen
-besteht, zusammen im Hinblick auf die Beilegung von etwa zwischen ihnen auftre14
-15
+besteht, zusammen im Hinblick auf die Beilegung von etwa zwischen ihnen auftre13
+14
 
 12
 
@@ -770,7 +767,7 @@ Geschehen zu New York am 2. April 2013.
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 30. Januar 201516
+Geltungsbereich am 28. April 201515
 Vertragsstaaten
 
 Ratifikation
@@ -783,13 +780,15 @@ Argentinien
 Australien
 Bahamas
 Belgien*
+Belize
 Bosnien und Herzegowina
 Bulgarien
 Burkina Faso
 Costa Rica
+Côte d’Ivoire
+Dänemarka
 Deutschland
 Dominikanische Republik
-Dänemarka
 El Salvador
 Estland
 Finnland
@@ -804,6 +803,7 @@ Jamaika
 Japan
 Kroatien
 Lettland
+Liberia
 Liechtenstein*
 Litauen
 Luxemburg
@@ -813,11 +813,6 @@ Mazedonien
 Mexiko
 Montenegro
 Neuseeland* b
-Niederlande
-Karibische Gebiete (Bonaire,
-Sint Eustatius und Saba)
-Nigeria
-Norwegen
 
 19. März
 2014
@@ -829,17 +824,21 @@ Norwegen
 25. September 2014
 3. Juni
 2014
+19. März
+2015
 25. September 2014
 2. April
 2014
 3. Juni
 2014
 25. September 2013
+26. Februar
+2015
+2. April
+2014
 2. April
 2014
 7. August
-2014
-2. April
 2014
 2. April
 2014
@@ -869,6 +868,8 @@ Norwegen
 2014
 2. April
 2014
+21. April
+2015
 16. Dezember 2014
 18. Dezember 2014
 3. Juni
@@ -882,7 +883,6 @@ Norwegen
 18. August
 2014
 2. September 2014
-18. Dezember 2014
 
 24. Dezember 2014
 24. Dezember 2014
@@ -890,10 +890,14 @@ Norwegen
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
+17. Juni
+2015
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
+27. Mai
+2015
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
@@ -912,6 +916,8 @@ Norwegen
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
+20. Juli
+2015
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
@@ -921,22 +927,12 @@ Norwegen
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
-14. Dezember 2014
 
-18. Dezember 2014
-12. August
-2013
-12. Februar
-2014
-
-24. Dezember 2014
-24. Dezember 2014
-24. Dezember 2014
+15
 
 16
 
-16
-
+AS 2015 595 und 1291.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -950,8 +946,14 @@ Ratifikation
 
 Inkrafttreten
 
+Niederlande
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Nigeria
+Norwegen
 Österreich
 Panama
+Paraguay
 Polen
 Portugal
 Rumänien
@@ -969,15 +971,27 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Trinidad und Tobago
+Tschad
 Tschechische Republik
 Ungarn
 Uruguay
 Vereinigtes Königreich
 
+18. Dezember 2014
+
+14. Dezember 2014
+
+18. Dezember 2014
+12. August
+2013
+12. Februar
+2014
 3. Juni
 2014
 11. Februar
 2014
+9. April
+2015
 17. Dezember 2014
 25. September 2014
 2. April
@@ -1004,6 +1018,8 @@ Vereinigtes Königreich
 2014
 22. Dezember 2014
 25. September 2013
+25. März
+2015
 25. September 2014
 2. April
 2014
@@ -1013,6 +1029,11 @@ Vereinigtes Königreich
 
 24. Dezember 2014
 24. Dezember 2014
+24. Dezember 2014
+24. Dezember 2014
+24. Dezember 2014
+8. Juli
+2015
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
@@ -1031,14 +1052,18 @@ Vereinigtes Königreich
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
+23. Juni
+2015
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
 
 * Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
-Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
+Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 a Der Vertrag gilt nicht für die Färöer und Grönland.
 b Der Vertrag gilt nicht für Tokelau.
 
@@ -1066,9 +1091,9 @@ Verletzungen der Genfer Abkommen von 1949, Angriffen auf zivile Objekte oder
 Zivilpersonen, die als solche geschützt werden, oder anderen Kriegsverbrechen im
 Sinne völkerrechtlicher Übereinkünfte, deren Vertragspartei er ist» in Artikel 6
 Absatz 3 Handlungen mit ein, die im Rahmen internationaler oder nicht internationaler bewaffneter Konflikte begangen werden. Die Formulierung umfasst insbesondere schwere Verstösse gegen den gemeinsamen Artikel 3 der Genfer Abkommen
-von 1949 sowie für die Vertragsstaaten der einschlägigen Abkommen Kriegsverbrechen, wie sie im IV. Haager Abkommen von 190717 sowie in dessen beigefügten
-Ordnung, in den Zusatzprotokollen von 197718 zu den Genfer Abkommen und im
-Römer Statut des Internationalen Strafgerichtshofs von 199819 beschrieben sind.
+von 1949 sowie für die Vertragsstaaten der einschlägigen Abkommen Kriegsverbrechen, wie sie im IV. Haager Abkommen von 190716 sowie in dessen beigefügten
+Ordnung, in den Zusatzprotokollen von 197717 zu den Genfer Abkommen und im
+Römer Statut des Internationalen Strafgerichtshofs von 199818 beschrieben sind.
 Erklärung zu Art. 6 Abs. 3
 Gemäss der Auslegung der Schweiz bedeutet der Begriff «Kenntnis» in Artikel 6
 Absatz 3 im Lichte von Ziel und Zweck dieses Vertrags und in Übereinstimmung
@@ -1079,9 +1104,9 @@ der aufgeführten Verbrechen verwendet würden.
 Erklärung zu Art. 7 Abs. 3
 Gemäss der Auslegung der Schweiz beinhaltet der Begriff «überwiegendes Risiko»
 in Artikel 7 Absatz 3 im Lichte von Ziel und Zweck dieses Vertrags und in Übereinstimmung mit der diesem Begriff in diesem Vertrag in allen gleichermassen verbindlichen Sprachversionen gewöhnlich zukommenden Bedeutung die Verpflichtung für
+16
 17
 18
-19
 
 18
 
@@ -1101,9 +1126,9 @@ Gemäss der Auslegung der Schweiz soll Artikel 26 Absatz 2 gewährleisten, dass
 dieser Vertrag im Rahmen einer privatrechtlichen Streitigkeit nicht als Begründung
 herangezogen werden kann, um bestehende oder zukünftige Übereinkünfte über
 Verteidigungszusammenarbeit zwischen Vertragsstaaten für ungültig zu erklären.
-Folglich bleibt dieser Vertrag ungeachtet der Verpflichtungen aus einer Übereinkunft über Verteidigungszusammenarbeit im Einklang mit dem Wiener Übereinkommen von 196920 über das Recht der Verträge für alle Vertragsstaaten anwendbar.
+Folglich bleibt dieser Vertrag ungeachtet der Verpflichtungen aus einer Übereinkunft über Verteidigungszusammenarbeit im Einklang mit dem Wiener Übereinkommen von 196919 über das Recht der Verträge für alle Vertragsstaaten anwendbar.
 
-20
+19
 
 SR 0.111
 
