@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII B/1/5"
 title: "Verordnung über die Durchführung der Umweltverträglichkeitsprüfung (UVP)"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/35717/de"
+version: "2015-04-29"
+source: "https://www.lexfind.ch/tolv/243282/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7158"
 format: "pdf"
 ---
@@ -12,42 +12,43 @@ format: "pdf"
 VIII B/1/5
 Verordnung über die Durchführung der
 Umweltverträglichkeitsprüfung (UVP) *
-Vom 25. März 1996 (Stand 1. Januar 2009)
+Vom 25. März 1996 (Stand 29. April 2015)
 
 Der Regierungsrat,
-gestützt auf Artikel 10 des Kantonalen Umweltschutzgesetzes 1),
+gestützt auf Artikel 10 des Kantonalen Umweltschutzgesetzes1),
 beschliesst:
 Art. 1 *
-1
-
 Die kantonale Umweltschutzfachstelle (Umweltschutzfachstelle) beurteilt
 die Berichte zu Projekten, die von einer kantonalen oder kommunalen Behörde geprüft werden.
-Art. 2 *
 1
 
+Art. 2 *
 Die Umweltschutzfachstelle leitet die bei den betroffenen Verwaltungsbehörden durchzuführenden Mitberichtsverfahren.
 2
 Sie nimmt innert zweier Monate zum Pflichtenheft Stellung.
 3
 Sie beurteilt innert dreier Monate die Berichte. *
-Art. 3 *
 1
 
+Art. 3 *
 Im UVP-Verfahren vor Bundesbehörden nimmt das Departement Bau und
 Umwelt nach Anhörung der Umweltschutzfachstelle Stellung zuhanden des
 Bundesamtes für Umwelt.
+1
+
 Art. 4 *
-1
-
 Soweit das kantonale Recht zum massgeblichen Verfahren die Veröffentlichung des Gesuches und des Entscheides nicht regelt, teilt die zuständige
-Behörde durch Veröffentlichung im Amtsblatt mit, wo der Umweltverträglichkeitsbericht, die Beurteilung durch die Umweltschutzfachstelle, die Ergebnisse der Prüfung und der Entscheid der zuständigen Behörden während 30 Tagen eingesehen werden können.
-Art. 5
+Behörde durch Veröffentlichung im Amtsblatt mit, wo der Umweltverträglichkeitsbericht, die Beurteilung durch die Umweltschutzfachstelle, die Ergebnisse der Prüfung und der Entscheid der zuständigen Behörden während
+30 Tagen eingesehen werden können.
 1
 
+Art. 5
 Stellt die zuständige Behörde fest, dass die Verwirklichung eines Projektes
 eine andere Bewilligung voraussetzt (Rodungsbewilligung, Bewilligung nach
 Natur- und Heimatschutzgesetz, Gewässerschutzgesetz, Fischereigesetz
-usw.), so stellt sie der Bewilligungsbehörde alle nötigen Unterlagen zu, for dert sie zur Stellungnahme auf und leitet diese an die Umweltschutzfachstelle weiter.
+usw.), so stellt sie der Bewilligungsbehörde alle nötigen Unterlagen zu, fordert sie zur Stellungnahme auf und leitet diese an die Umweltschutzfachstelle weiter.
+1
+
 1)
 
 GS VIII B/1/3
@@ -57,8 +58,6 @@ SBE VI/3 217
 1
 
 VIII B/1/5
-2
-
 Behörden, die für die Bewilligungen zuständig sind, erteilen bei Projekten,
 die auf ihre Umweltverträglichkeit geprüft werden müssen, die Bewilligung
 erst nach Abschluss der Prüfung.
@@ -66,9 +65,9 @@ erst nach Abschluss der Prüfung.
 Hat die Bewilligungsbehörde gegenüber der zuständigen Behörde eine
 Stellungnahme abgegeben, so ist sie bei der von ihr zu erteilenden Bewilligung daran gebunden, sofern sich die Voraussetzungen für die Beurteilung
 in der Zwischenzeit nicht geändert haben.
-Art. 6 *
-1
+2
 
+Art. 6 *
 Die massgeblichen Verfahren im Sinne der eidgenössischen Verordnung
 vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung werden im
 Anhang bezeichnet.
@@ -76,26 +75,23 @@ Anhang bezeichnet.
 Erweisen sich die im Anhang bezeichneten Verfahren beim Vorliegen besonderer Verhältnisse als unzweckmässig, so bezeichnet der Regierungsrat
 auf Antrag des Departements für Bau und Umwelt ein Verfahren als massgeblich, das die Anforderungen an eine zweckmässige Durchführung der
 UVP am besten erfüllt. Vorgängig ist das Einverständnis der in Aussicht genommenen, neuen Prüfbehörde einzuholen. *
+1
+
 Art. 7 *
+Bei Bauvorhaben, die der UVP unterstellt sind und die eine Nutzungsplanänderung bzw. ein Sondernutzungsplanverfahren gemäss Raumentwicklungs- und Baugesetz (RBG)2) benötigen, ist das Departement Bau und Umwelt im Rahmen seiner Genehmigung (Art. 28 RBG) Prüfbehörde. *
 1
 
-Bei Bauvorhaben, die der UVP unterstellt sind und die eine Nutzungsplanänderung bzw. ein Sondernutzungsplanverfahren gemäss kantonalem
-Raumplanungs- und Baugesetz (RBG)1) benötigen, ist der Regierungsrat im
-Rahmen seiner Genehmigung (Art. 16 RBG) Prüfbehörde2).
 Art. 8
-1
-
 Diese Verordnung tritt am 1. November 1996 in Kraft. *
 Der gleichlautende Beschluss vom 23. Oktober 1990 wird damit aufgehoben.
+1
 2
 
-1)
 2)
 
 2
 
-GS VII B/1/1; nun Raumentwicklungs- und Baugesetz
-Nun ist laut Art. 28 RBG das Departement Prüfbehörde.
+GS VII B/1/1
 
 VIII B/1/5
 
@@ -210,6 +206,26 @@ totalrevidiert
 
 SBE XI/2 100
 
+20.01.2015
+
+29.04.2015
+
+Art. 7 Abs. 1
+
+geändert
+
+SBE 2015 11
+
+20.01.2015
+
+29.04.2015
+
+Anhang 1
+
+Inhalt geändert
+
+SBE 2015 11
+
 3
 
 VIII B/1/5
@@ -315,6 +331,16 @@ totalrevidiert
 
 SBE XI/2 100
 
+Art. 7 Abs. 1
+
+20.01.2015
+
+29.04.2015
+
+geändert
+
+SBE 2015 11
+
 Art. 8 Abs. 1
 
 21.03.2006
@@ -325,59 +351,69 @@ geändert
 
 SBE IX/7 386
 
+Anhang 1
+
+20.01.2015
+
+29.04.2015
+
+Inhalt geändert
+
+SBE 2015 11
+
 4
 
-VIII B/1/5
 Anhang: Massgebliches Verfahren für die UVP
-Stand: 01.01.2009
+Stand: Datum der Genehmigung des Bundes
 Nr.
 
 Anlagetyp
 
-Massgebliches Verfahren
-(Prüfbehörde)
 11.2
-Hauptstrassen, die mit Bundeshilfe Genehmigung, Art. 60, 67 Strassenausgebaut werden
-gesetz VII C/11/1 (Regierungsrat)
+
+Hauptstrassen, die mit Bundeshilfe
+ausgebaut werden
+
 11.3
-Andere Hochleistungs- und Haupt- Genehmigung, Art. 60, 67 Strassenverkehrsstrassen
-gesetz VII C/11/1 (Regierungsrat)
+
+Andere Hochleistungs- und
+Hauptverkehrsstrassen
+
 11.4
-Parkhäuser und -plätze für mehr als Baubewilligung, Art. 66, 67 RBG
+
+Parkhäuser und -plätze für mehr als
 500 Motorwagen
-VII B/1/1 (Gemeinderat)
+Industriehafen mit ortsfesten Ladeund Entlade-Einrichtungen
+
 13.2
-Industriehafen mit ortsfesten Lade- Konzession, Art. 5 Walenseegesetz
-und Entlade-Einrichtungen
-VII B/6/1 (Departement Bau und
-Umwelt)
-a.: Konzession, Art. 5 Walenseege13.3
+
+13.3
+
 Bootshafen mit mehr als
-a. 100 Bootsplätzen in Seen oder setz VII B/6/1 (Departement Bau
+a. 100 Bootsplätzen in Seen oder
 b. mehr als 50 Bootsplätzen in
-und Umwelt) / b.: Baubewilligung,
 Fliessgewässern
-Art. 66, 67 RBG VII B/1/1 (Gemeinderat)
-22.1
-Anlagen zur thermischen Energie- Bewilligung, Art. 5 Energiegesetz
-erzeugung mit einer FeuerungsVII E/1/1 (Regierungsrat)
-wärmeleistung oder einer pyrolytischen Leistung von
+
+Anlagen zur thermischen Energieerzeugung mit einer
+Feuerungswärmeleistung oder einer
+pyrolytischen Leistung von
 - mehr als 100 MWth bei fossilen
 Energieträgern
-- mehr als 20 MWth bei erneuerbaren Energieträgern
-- mehr als 20 MWth bei kombinierten Energieträgern (fossil
-und erneuerbar)
-Bewilligung, Art. 5 Energiegesetz
-21.2a Vergärungsanlagen mit einer Behandlungskapazität von mehr als
-VII E/1/1 (Regierungsrat)
+- mehr als 20 MWth bei
+erneuerbaren Energieträgern
+- mehr als 20 MWth bei
+kombinierten Energieträgern
+(fossil und erneuerbar)
+21.2a Vergärungsanlagen mit einer
+Behandlungskapazität von mehr als
 5000 t Substrat (Frischsubstrat) pro
 Jahr
-
-1
-
-VIII B/1/5
-Nr.
 21.3
+Speicher- und Laufkraftwerke sowie
+Pumpspeicherwerke mit einer
+installierten Leistung von mehr als 3
+MW
+21.2
 
 21.4
 
@@ -389,112 +425,160 @@ Nr.
 
 22.3
 
-30.1
-
-30.2
-
-2
-
-Anlagetyp
+Anlagen zur Nutzung der Erdwärme
+(einschliesslich der Wärme von
+Grundwasser) mit mehr als 5 MWth
+Erdölraffinerien
 
 Massgebliches Verfahren
 (Prüfbehörde)
-Speicher- und Laufkraftwerke sowie 1. Stufe a.: Beschluss über die Verwertung von Wasserkräften im KanPumpspeicherwerke mit einer installierten Leistung von mehr als 3 ton Glarus VII B/531/1 (Landrat) /
-b.: Bewilligung, Art. 13 GewässerMW 1. Stufe
-a. landrätlicher Entscheid gestützt schutzgesetz VIII B/21/1 (Departeauf den Beschluss über die Ver- ment Bau und Umwelt)
-wertung von Wasserkräften im 2. Stufe: Bewilligung, Art. 5 EnergieKanton Glarus erforderlich
-gesetz VII E/1/1 (Regierungsrat)
-b. kein diesbezüglicher Entscheid
-notwendig
-2. Stufe
-Anlagen zur Nutzung der Erdwärme Bewilligung, Art. 5 Energiegesetz
-(einschliesslich der Wärme von
-VII E/1/1 (Regierungsrat)
-Grundwasser) mit mehr als 5 MWth
-Erdölraffinerien
+Genehmigung, Art. 60, 67
+Strassengesetz VII C/11/1
+(Regierungsrat)
+Genehmigung, Art. 60, 67
+Strassengesetz VII C/11/1
+(Regierungsrat)
 Baubewilligung, Art. 66, 67 RBG
-VII B/1/1 (Gemeinderat)
-Anlagen zur Gewinnung von Erdöl, Bewilligung, Art. 3 Gesetz über den
-Erdgas oder Kohle
-Bergbau IX B/42/1 (Regierungsrat)
-Anlagen zur Nutzung der Windener- Bewilligung, Art. 5 Energiegesetz
-gie mit einer installierten Leistung
-VII E/1/1 (Regierungsrat)
-von mehr als 5 MW
+VII B/1/1 (Gemeinde)
+Konzession, Art. 5 Walenseegesetz
+VII B/6/1 (Departement Bau und
+Umwelt)
+a.: Konzession, Art. 5
+Walenseegesetz VII B/6/1
+(Departement Bau und Umwelt) / b.:
+Baubewilligung, Art. 66, 67 RBG VII
+B/1/1 (Gemeinde)
 Bewilligung, Art. 5 Energiegesetz
-Photovoltaikanlagen mit einer installierten Leistung von mehr als 5 VII E/1/1 (Regierungsrat)
-MW, die nicht an Gebäuden angebracht sind
-Lager für Gas, Brenn- und TreibBaubewilligung, Art. 66, 67 RBG
-stoff, die bei Normalbedingungen
-VII B/1/1 (Gemeinderat)
-mehr als 50 000 m³ Gas bzw. 5000
-m³ Flüssigkeit enthalten
-Werke zur Regulierung des Wasser- a.: Konzession, Art. 5 Walenseestandes oder des Abflusses von
-gesetz VII B/6/1 (Departement Bau
-natürlichen Seen von mehr als 3 km² und Umwelt / b.: Baubewilligung,
-mittlerer Seeoberfläche einschliess- Art. 66, 67 VII B/1/1 (Gemeinderat)
-lich Betriebsvorschriften
-a. Walensee / b. andere Seen
-Wasserbauliche Massnahmen wie: Baubewilligung, Art. 66, 67 RBG
-Verbauungen, Eindämmungen, Kor- B/1/1 (Gemeinderat)
-rektionen, Geschiebe- und Hochwasserrückhalteanlagen im Kostenvoranschlag von mehr als 10 Millionen Franken
+VII E/1/1 (Regierungsrat)
 
-VIII B/1/5
+Bewilligung, Art. 5 Energiegesetz
+VII E/1/1 (Regierungsrat)
+
+1. Stufe: Beschluss über die
+Verwertung von Wasserkräften im
+Kanton Glarus VII B/531/1 (Landrat) /
+Bewilligung, Art. 13
+Gewässerschutzgesetz VIII B/21/1
+(Departement Bau und Umwelt)
+2. Stufe: Bewilligung, Art. 5
+Energiegesetz VII E/1/1
+(Regierungsrat)
+Bewilligung, Art. 5 Energiegesetz
+VII E/1/1 (Regierungsrat)
+Baubewilligung, Art. 66, 67 RBG
+VII B/1/1 (Gemeinde)
+Bewilligung, Art. 3 Gesetz über den
+Bergbau IX B/42/1 (Regierungsrat)
+Bewilligung, Art. 5 Energiegesetz
+VII E/1/1 (Regierungsrat)
+
+Anlagen zur Gewinnung von Erdöl,
+Erdgas oder Kohle
+Anlagen zur Nutzung der
+Windenergie mit einer installierten
+Leistung von mehr als 5 MW
+Fotovoltaikanlagen mit einer
+Bewilligung, Art. 5 Energiegesetz
+installierten Leistung von mehr als 5 VII E/1/1 (Regierungsrat)
+MW, die nicht an Gebäuden
+angebracht sind
+Lager für Gas, Brenn- und Treibstoff, Baubewilligung, Art. 66, 67 RBG
+die bei Normalbedingungen mehr als VII B/1/1 (Gemeinde)
+50‘000 m³ Gas bzw. 5000 m³
+Flüssigkeit enthalten
+
 Nr.
 
 Anlagetyp
 
-30.3
+30.1
 
+Werke zur Regulierung des
+Wasserstandes oder des Abflusses
+von natürlichen Seen von mehr als
+3 km² mittlerer Seeoberfläche
+einschliesslich Betriebsvorschriften
+a. Walensee / b. andere Seen
+Wasserbauliche Massnahmen wie:
+Verbauungen, Eindämmungen,
+Korrektionen, Geschiebe- und
+Hochwasserrückhalteanlagen im
+Kostenvoranschlag von mehr als 10
+Millionen Franken
 Schüttungen in Seen von mehr als
-10 000 m³
+10‘000 m³
 a. Walensee / b. andere Seen
 
-30.4
+30.2
+
+30.3
+
+Massgebliches Verfahren
+(Prüfbehörde)
+a.: Konzession, Art. 5 Walenseegesetz VII B/6/1 (Departement Bau
+und Umwelt) / b.: Baubewilligung,
+Art. 66, 67 RBG VII B/1/1 (Gemeinde)
+
+Baubewilligung, Art. 66, 67 RBG
+VII B/1/1 (Gemeinde)
+
+a.: Konzession, Art. 5 Walenseegesetz VII B/6/1 (Departement Bau
+und Umwelt) / b.: Baubewilligung,
+Art. 66, 67 RBG VII B/1/1 (Gemeinde)
+Bewilligung, Art. 12 EG GSchG
+VIII B 21/1 (zuständige kant.
+Verwaltungsbehörde)
+
+40.5
 
 Ausbeutung von Kies, Sand und
 anderem Material aus Gewässern
-von mehr als 50 000 m³ pro Jahr
+von mehr als 50‘000 m³ pro Jahr
 (ohne einmalige Entnahme aus
 Gründen der Hochwassersicherheit)
-Inertstoffdeponien mit einem Depo- Baubewilligung, Art. 66, 67 RBG
-nievolumen von mehr als 500 000 m³ B/1/1 (Gemeinderat)
+Inertstoffdeponien mit einem
+Deponievolumen von mehr als
+500‘000 m³
 Reaktordeponien
-Baubewilligung, Art. 66, 67 RBG
-VII B/1/1 (Gemeinderat)
+
+40.6
+
 Reststoffdeponien
-Baubewilligung, Art. 66, 67 RBG
-VII B/1/1 (Gemeinderat)
-Baubewilligung, Art. 66, 67 RBG
+
+40.7
+
 Abfallanlagen
 a. Anlage für die Trennung oder
-VII B/1/1 (Gemeinderat)
 mechanische Behandlung von
 mehr als 10 000 t Abfällen pro
 Jahr
-b. Anlagen für die biologische Behandlung von mehr als 5000 t
+b. Anlagen für die biologische
+Behandlung von mehr als 5000 t
 Abfällen pro Jahr
-c. Anlagen für die thermischeoder chemische Behandlung
-von mehr als 1000 t Abfällen pro
-Jahr
-Zwischenlager für mehr als 5000 t Baubewilligung, Art. 66, 67 RBG
-Sonderabfälle
-VII B/1/1 (Gemeinderat)
-Abwasserreinigungsanlagen für eine Baubewilligung, Art. 66, 67 RBG
-Kapazität von mehr als 20 000 Ein- VII B/1/1 (Gemeinderat)
-wohnergleichwerten
+c. Anlagen für die thermische- oder
+chemische Behandlung von mehr
+als 1000 t Abfällen pro Jahr
+Zwischenlager für mehr als 5000 t
 Baubewilligung, Art. 66, 67 RBG
+Sonderabfälle
+VII B/1/1 (Gemeinde)
+Abwasserreinigungsanlagen für eine Baubewilligung, Art. 66, 67 RBG
+Kapazität von mehr als 20‘000
+VII B/1/1 (Gemeinde)
+Einwohnergleichwerten
 Skilifte zur Erschliessung neuer
-Geländekammern oder für den Zu- VII B/1/1 (Gemeinderat)
-sammenschluss von Schneesportgebieten
+Baubewilligung, Art. 66, 67 RBG
+Geländekammern oder für den
+VII B/1/1 (Gemeinde)
+Zusammenschluss von
+Schneesportgebieten
 Terrainveränderungen von mehr als Baubewilligung, Art. 66, 67 RBG
 5000 m² für Schneesportanlagen
-VII B/1/1 (Gemeinderat)
+VII B/1/1 (Gemeinde)
+
+30.4
 
 40.4
-40.5
-40.6
-40.7
 
 40.8
 40.9
@@ -503,172 +587,220 @@ VII B/1/1 (Gemeinderat)
 
 60.3
 
-Massgebliches Verfahren
-(Prüfbehörde)
-a.: Konzession, Art. 5 Walenseegesetz VII B/6/1 (Departement Bau
-und Umwelt) / b.: Baubewilligung,
-Art. 66, 67 RBG VII B/1/1 (Gemeinderat)
-Bewilligung, Art. 12 EG GSchG
-VIII B 21/1 (zuständige kant. Verwaltungsbehörde)
-
-3
-
-VIII B/1/5
-Nr.
-
-Massgebliches Verfahren
-(Prüfbehörde)
-Bewilligung, Art. 26 Energiegesetz
 60.4
-Beschneiungsanlagen, sofern die
-beschneibare Fläche über 5 ha be- VII E/1/1 (Departement Bau und
-trägt
-Umwelt)
+
 60.5
-Sportstadien mit ortsfesten Tribü- Baubewilligung, Art. 66, 67 RBG
-nenanlagen für mehr als 20 000 Zu- VII B/1/1 (Gemeinderat)
-schauer
+
 60.6
-Vergnügungsparks mit einer Fläche Baubewilligung, Art. 66, 67 RBG
-von mehr als 75 000 m2 oder für
-VII B/1/1 (Gemeinderat)
-eine Kapazität von mehr als 4000
-Besucher pro Tag
+
 60.7
+
+Baubewilligung, Art. 66, 67 RBG
+VII B/1/1 (Gemeinde)
+Baubewilligung, Art. 66, 67 RBG
+VII B/1/1 (Gemeinde)
+Baubewilligung, Art. 66, 67 RBG
+VII B/1/1 (Gemeinde)
+Baubewilligung, Art. 66, 67 RBG
+VII B/1/1 (Gemeinde)
+
+Beschneiungsanlagen, sofern die
+Bewilligung, Art. 26 Energiegesetz
+2
+beschneibare Fläche über 50‘000 m VII E/1/1 (Departement Bau und
+beträgt
+Umwelt)
+Sportstadien mit ortsfesten
+Baubewilligung, Art. 66, 67 RBG
+Tribünenanlagen für mehr als 20 000 VII B/1/1 (Gemeinde)
+Zuschauer
+Vergnügungsparks mit einer Fläche Baubewilligung, Art. 66, 67 RBG
+2
+von mehr als 75 000 m oder für eine VII B/1/1 (Gemeinde)
+Kapazität von mehr als 4000
+Besucher pro Tag
 Golfplätze mit 9 und mehr Löcher
 Baubewilligung, Art. 66, 67 RBG
-VII B/1/1 (Gemeinderat)
+VII B/1/1 (Gemeinde)
+
+Nr.
+
+Anlagetyp
+
 60.8
-Pistenanlagen für motorsportliche Baubewilligung, Art. 66, 67 RBG
-Veranstaltungen
-VII B/1/1 (Gemeinderat)
 70.1
+
+Pistenanlagen für motorsportliche
+Veranstaltungen
 Aluminiumhütten
-Baubewilligung, Art. 66, 67 RBG
-VII B/1/1 (Gemeinderat)
+
 70.2
+
 Stahlwerke
-Baubewilligung, Art. 66, 67 RBG
-VII B/1/1 (Gemeinderat)
+
 70.3
+
 Buntmetallwerke
-Baubewilligung, Art. 66, 67 RBG
-VII B/1/1 (Gemeinderat)
-70.4
-Anlagen zur Aufbereitung und Ver- Baubewilligung, Art. 66, 67 RBG
-hüttung von Schrott und Altmetallen VII B/1/1 (Gemeinderat)
-Baubewilligung, Art. 66, 67 RBG
+
+Anlagen zur Aufbereitung und
+Verhüttung von Schrott und
+Altmetallen
 70.5
-Anlagen zur Synthese von chemischen Produkten mit mehr als
-VII B/1/1 (Gemeinderat)
+Anlagen zur Synthese von
+chemischen Produkten mit mehr als
 5000 m² Betriebsfläche oder einer
 Produktionskapazität von mehr als
 1000 t pro Jahr
-70.5a Anlagen mit einer Produktionskapa- Baubewilligung, Art. 66, 67 RBG
-zität von mehr als 100 t pro Jahr zur VII B/1/1 (Gemeinderat)
-Synthese von Pflanzenschutzmittel-,
-Biozid- und Arzneimittelwirkstoffen
+70.5a Anlagen mit einer
+Produktionskapazität von mehr als
+100 t pro Jahr zur Synthese von
+Pflanzenschutzmittel-, Biozid- und
+Arzneimittelwirkstoffen
 70.6
 Anlagen für die Verarbeitung von
-Baubewilligung, Art. 66,67 RBG
-chemischen Produkten mit mehr als VII B/1/1 (Gemeinderat)
+chemischen Produkten mit mehr als
 5000 m² Betriebsfläche oder einer
 Produktionskapazität von mehr als
-10 000 t pro Jahr
+10‘000 t pro Jahr nach den
+Anlagetypen Nrn. 70.5 und 70.5a
 70.7
-Chemikalienlager mit einer LagerBaubewilligung, Art. 66, 67 RBG
-kapazität von mehr als 1000 t
-VII B/1/1 (Gemeinderat)
+Chemikalienlager mit einer
+Lagerkapazität von mehr als 1000 t
 70.8
-Sprengstoff- und Munitionsfabriken Baubewilligung, Art. 66, 67 RBG
-VII B/1/1 (Gemeinderat)
-
-4
-
-Anlagetyp
-
-VIII B/1/5
-Nr.
-
-Anlagetyp
+Sprengstoff- und Munitionsfabriken
+70.4
 
 Massgebliches Verfahren
 (Prüfbehörde)
-70.9
-Schlächtereien und fleischverarbei- Baubewilligung, Art. 66, 67 RBG
-tende Betriebe mit einer ProdukVII B/1/1 (Gemeinderat)
-tionskapazität von mehr als 5000 t
-im Jahr
+Baubewilligung, Art. 66, 67 RBG
+VII B/1/1 (Gemeinde)
+Baubewilligung, Art. 66, 67 RBG
+VII B/1/1 (Gemeinde)
+Baubewilligung, Art. 66, 67 RBG
+VII B/1/1 (Gemeinde)
+Baubewilligung, Art. 66, 67 RBG
+VII B/1/1 (Gemeinde)
+Baubewilligung, Art. 66, 67 RBG
+VII B/1/1 (Gemeinde)
+Baubewilligung, Art. 66, 67 RBG
+VII B/1/1 (Gemeinde)
+
+Baubewilligung, Art. 66, 67 RBG
+VII B/1/1 (Gemeinde)
+
+Baubewilligung, Art. 66,67 RBG
+VII B/1/1 (Gemeinde)
+
+Baubewilligung, Art. 66, 67 RBG
+VII B/1/1 (Gemeinde)
+Baubewilligung, Art. 66, 67 RBG
+VII B/1/1 (Gemeinde)
+Baubewilligung, Art. 66, 67 RBG
+VII B/1/1 (Gemeinde)
+
+Schlächtereien und
+fleischverarbeitende Betriebe mit
+einer Produktionskapazität von mehr
+als 5000 t im Jahr
 70.10 Zementfabriken
 Baubewilligung, Art. 66, 67 RBG
-VII B/1/1 (Gemeinderat)
-70.10a Belagswerke mit einer Produktions- Baubewilligung, Art. 66, 67 RBG
-kapazität von mehr als 20 000 t pro VII B/1/1 (Gemeinderat)
-Jahr
-70.11 Glashütten mit einer Produktionska- Baubewilligung, Art. 66, 67 RBG
-pazität von mehr als 30 000 t im Jahr VII B/1/1 (Gemeinderat)
+VII B/1/1 (Gemeinde)
+70.10a Belagswerke mit einer
+Baubewilligung, Art. 66, 67 RBG
+Produktionskapazität von mehr als
+VII B/1/1 (Gemeinde)
+20‘000 t pro Jahr
+70.11 Glashütten mit einer
+Baubewilligung, Art. 66, 67 RBG
+Produktionskapazität von mehr als
+VII B/1/1 (Gemeinde)
+30‘000 t im Jahr
 70.12 Zellstoff- (Zellulose-) Fabriken mit
 Baubewilligung, Art. 66, 67 RBG
-einer Produktionskapazität von
-VII B/1/1 (Gemeinderat)
-mehr als 50 000 t im Jahr
+einer Produktionskapazität von mehr VII B/1/1 (Gemeinde)
+als 50 000 t im Jahr
 70.14 Spanplattenwerke
 Baubewilligung, Art. 66, 67 RBG
-VII B/1/1 (Gemeinderat)
-Genehmigung, Art. 67 Strassen80.1
+VII B/1/1 (Gemeinde)
+80.1
 Gesamtmeliorationen:
-a. Gesamtmeliorationen von mehr gesetz VII C/11/1 (Gemeinderat)
+Genehmigung, Art. 67
+a. Gesamtmeliorationen von mehr Strassengesetz VII C/11/1
 als 400 ha
-b. Gesamtmeliorationen mit Bewässerungen oder Entwässerungen von Kulturland von mehr
-als 20 ha oder Terrainveränderungen von mehr als 5 ha
-c. Landwirtschaftliche Gesamterschliessungsprojekte von
-mehr als 400 ha
+(Gemeinderat)
+b. Gesamtmeliorationen mit
+Bewässerungen oder
+Entwässerungen von Kulturland
+von mehr als 20 ha oder
+Terrainveränderungen von mehr
+als 5 ha
+c. Landwirtschaftliche Gesamterschliessungsprojekte von mehr
+als 400 ha
 80.2
-Forstliche Erschliessungsprojekte Genehmigung, Art. 67 Strassenvon mehr als 400 ha
-gesetz VII C/11/1 (Gemeinderat)
-80.3
-a. Kies- und Sandgruben mit eiBaubewilligung, Art. 66, 67 RBG
-nem abbaubaren Gesamtvolu- VII B/1/1 (Gemeinderat)
-men von mehr als 300 000 m³
-b. Steinbrüche und andere nicht
-der Energiegewinnung dienende
-Materialentnahmen aus dem
-Boden mit einem abbaubaren
-Gesamtvolumen von mehr als
-300 000 m³
-80.5
-Einkaufszentren und Fachmärkte
-Baubewilligung, Art. 66, 67 RBG
-mit mehr als 7500 m² Verkaufsfläche VII B/1/1 (Gemeinderat)
+Forstliche Erschliessungsprojekte
+Genehmigung, Art. 67
+von mehr als 400 ha
+Strassengesetz VII C/11/1
+(Gemeinderat)
+70.9
 
-5
-
-VIII B/1/5
 Nr.
 
 Anlagetyp
 
-80.6
+80.3
 
-Güterumschlagplätze und Verteilzentren mit mehr als 20 000 m² Lagerfläche oder einem Lagervolumen
-von mehr als 120 000 m³
-Ortsfeste Funkanlagen (nur Sende- Baubewilligung, Art. 66, 67 RBG
-einrichtungen) mit 500 kW oder
-VII B/1/1 (Gemeinderat)
-mehr Sendeleistung
+Kies- und Sandgruben,
+Steinbrüche und andere nicht der
+Energiegewinnung dienende
+Materialentnahmen aus dem Boden
+mit einem abbaubaren
+Gesamtvolumen von mehr als
+300‘000 m³
+Anlagen für die Haltung
+Baubewilligung, Art. 66, 67 RBG
+landwirtschaftlicher Nutztiere, wenn VII B/1/1 (Gemeinde)
+die Gesamtkapazität des Betriebs
+125 Grossvieheinheiten (GVE)
+übersteigt. Ausgenommen sind
+Alpställe. Raufutter verzehrende Tiere
+zählen nur mit dem halben GVEFaktor gemäss der
+Landwirtschaftlichen
+Begriffsverordnung, LBV vom 7.
+Dezember 1998
+Einkaufszentren und Fachmärkte mit Baubewilligung, Art. 66, 67 RBG
+mehr als 7500 m² Verkaufsfläche
+VII B/1/1 (Gemeinde)
+Güterumschlagplätze und
+Baubewilligung, Art. 66, 67 RBG
+Verteilzentren mit mehr als 20‘000 m² VII B/1/1 (Gemeinde)
+Lagerfläche oder einem
+Lagervolumen von mehr als 120‘000
+m³
+Ortsfeste Funkanlagen (nur
+Baubewilligung, Art. 66, 67 RBG
+Sendeeinrichtungen) mit 500 kW
+VII B/1/1 (Gemeinde)
+oder mehr Sendeleistung
 Betriebe, in denen mit gentechnisch Baubewilligung, Art. 66, 67 RBG
-veränderten oder pathogenen OrVII B/1/1 (Gemeinderat)
-ganismen eine Tätigkeit der Klassen
-3 oder 4 nach der Erschliessungsverordnung vom 25. August 1999
-durchgeführt werden soll.
+veränderten, pathogenen oder
+VII B/1/1 (Gemeinde)
+gebietsfremden Organismen eine
+Tätigkeit der Klassen 3 oder 4 nach
+der Erschliessungsverordnung vom
+9. Mai 2012 durchgeführt werden
+soll.
+
+80.4
+
+80.5
+80.6
 
 80.7
 
 80.8
 
-6
-
 Massgebliches Verfahren
 (Prüfbehörde)
 Baubewilligung, Art. 66, 67 RBG
-VII B/1/1 (Gemeinderat)
+VII B/1/1 (Gemeinde)
