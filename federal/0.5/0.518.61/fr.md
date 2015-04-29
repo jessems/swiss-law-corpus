@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Traité du 2 avril 2013 sur le commerce des armes"
 lang: "fr"
-version: "2015-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20150428/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20150428-fr-pdf-a.pdf"
+version: "2015-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20150430/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20150430-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Instrument de ratification déposé par la Suisse le 30 janvier 2015
 Application provisoire des art. 6 et 7 par la Suisse à partir du 30 janvier 2015
 Entré en vigueur pour la Suisse le 30 avril 2015
 
-(Etat le 28 avril 2015)
+(Etat le 30 avril 2015)
 
 Préambule
 Les Etats Parties au présent Traité,
@@ -732,7 +732,7 @@ Fait à New York, le deux avril deux mil treize.
 
 Protection des victimes de la guerre
 
-Champ d’application le 28 avril 20156
+Champ d’application le 30 janvier 20156
 Etats parties
 
 Ratification
@@ -746,12 +746,10 @@ Australie
 Autriche
 Bahamas
 Belgique*
-Belize
 Bosnie et Herzégovine
 Bulgarie
 Burkina Faso
 Costa Rica
-Côte d’Ivoire
 Croatie
 Danemarka
 El Salvador
@@ -769,7 +767,6 @@ Italie
 Jamaïque
 Japon
 Lettonie
-Libéria
 Liechtenstein*
 Lituanie
 Luxembourg
@@ -777,6 +774,10 @@ Macédoine
 Mali
 Malte
 Mexique
+Monténégro
+Nigéria
+Norvège
+Nouvelle-Zélande* b
 
 22 décembre
 19 mars
@@ -787,12 +788,10 @@ Mexique
 3 juin
 25 septembre
 3 juin
-19 mars
 25 septembre
 2 avril
 3 juin
 25 septembre
-26 février
 2 avril
 2 avril
 2 avril
@@ -810,7 +809,6 @@ Mexique
 3 juin
 9 mai
 2 avril
-21 avril
 16 décembre
 18 décembre
 3 juin
@@ -818,6 +816,10 @@ Mexique
 3 décembre
 2 avril
 25 septembre
+18 août
+12 août
+12 février
+2 septembre
 
 6
 
@@ -834,12 +836,10 @@ Entrée en vigueur
 2014
 2014
 2014
-2015
 2014
 2014
 2014
 2013
-2015
 2014
 2014
 2014
@@ -857,7 +857,6 @@ Entrée en vigueur
 2014
 2014
 2014
-2015
 2014
 2014
 2014
@@ -865,6 +864,10 @@ Entrée en vigueur
 2013
 2014
 2013
+2014
+2013
+2014
+2014
 
 24 décembre
 24 décembre
@@ -875,12 +878,10 @@ Entrée en vigueur
 24 décembre
 24 décembre
 24 décembre
-17 juin
 24 décembre
 24 décembre
 24 décembre
 24 décembre
-27 mai
 24 décembre
 24 décembre
 24 décembre
@@ -898,7 +899,10 @@ Entrée en vigueur
 24 décembre
 24 décembre
 24 décembre
-20 juillet
+24 décembre
+24 décembre
+24 décembre
+24 décembre
 24 décembre
 24 décembre
 24 décembre
@@ -916,12 +920,6 @@ Entrée en vigueur
 2014
 2014
 2014
-2015
-2014
-2014
-2014
-2014
-2015
 2014
 2014
 2014
@@ -939,7 +937,14 @@ Entrée en vigueur
 2014
 2014
 2014
-2015
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
 2014
 2014
 2014
@@ -948,9 +953,8 @@ Entrée en vigueur
 2014
 2014
 
-RO 2015 595 1291.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
+RO 2015 595. Une version du champ d'application mise à jour est publiée sur le site web
+du DFAE (www.dfae.admin.ch/traites).
 
 0.518.61
 
@@ -962,12 +966,7 @@ Ratification
 
 Entrée en vigueur
 
-Monténégro
-Nigéria
-Norvège
-Nouvelle-Zélande* b
 Panama
-Paraguay
 Pays-Bas
 Partie caraïbe (Bonaire, Sint
 Eustatius et Saba)
@@ -988,40 +987,19 @@ Slovénie
 Suède
 Suisse*
 Sénégal
-Tchad
 Trinité-et-Tobago
 Uruguay
 
-18 août
-12 août
-12 février
-2 septembre
 11 février
-9 avril
 18 décembre
 
 2014
-2013
-2014
-2014
-2014
-2015
 2014
 
 24 décembre
-24 décembre
-24 décembre
-24 décembre
-24 décembre
-8 juillet
 14 décembre
 
 2014
-2014
-2014
-2014
-2014
-2015
 2014
 
 18 décembre
@@ -1042,7 +1020,6 @@ Uruguay
 16 juin
 30 janvier
 25 septembre
-25 mars
 25 septembre
 25 septembre
 
@@ -1064,7 +1041,6 @@ Uruguay
 2014
 2015
 2014
-2015
 2013
 2014
 
@@ -1086,7 +1062,6 @@ Uruguay
 24 décembre
 30 avril
 24 décembre
-23 juin
 24 décembre
 24 décembre
 
@@ -1108,7 +1083,6 @@ Uruguay
 2014
 2015
 2014
-2015
 2014
 2014
 
