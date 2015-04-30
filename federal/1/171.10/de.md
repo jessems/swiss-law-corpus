@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG)"
 short: "ParlG"
 lang: "de"
-version: "2013-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20131125/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20131125-de-pdf-a.pdf"
+version: "2015-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20150501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20150501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 171.10
 
 (Parlamentsgesetz, ParlG)
-vom 13. Dezember 2002 (Stand am 25. November 2013)
+vom 13. Dezember 2002 (Stand am 1. Mai 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 164 Absatz 1 Buchstabe g der Bundesverfassung1,
@@ -447,7 +447,7 @@ Die Ratsmitglieder können für ihre Äusserungen in den Räten und in deren Org
 rechtlich nicht zur Verantwortung gezogen werden.
 Art. 1712
 
-Relative Immunität
+Relative Immunität: Begriff und Zuständigkeiten
 
 1 Gegen ein Ratsmitglied kann ein Strafverfahren wegen einer strafbaren Handlung,
 
@@ -3619,8 +3619,9 @@ Bundesversammlung
 
 formiert diese Kommissionen über den Stand der Realisierung dieser Vorhaben und
 über den Fortgang der Verhandlungen.
-3bis Der Bundesrat konsultiert die zuständigen Kommissionen, bevor er einen internationalen Vertrag, für dessen Genehmigung die Bundesversammlung zuständig ist,
-vorläufig anwendet.110
+3bis Der Bundesrat konsultiert die zuständigen Kommissionen, bevor er einen völkerrechtlichen Vertrag, für dessen Genehmigung die Bundesversammlung zuständig ist,
+vorläufig anwendet. Sprechen sich die zuständigen Kommissionen beider Räte
+dagegen aus, so verzichtet er auf die vorläufige Anwendung.110
 4 Der Bundesrat konsultiert in dringlichen Fällen die Präsidentinnen oder die Präsi-
 
 denten der für die Aussenpolitik zuständigen Kommissionen. Diese informieren
@@ -3656,13 +3657,12 @@ lassen.
 
 Tagen bei der Präsidentin oder beim Präsidenten desjenigen Rates Einsprache erhoben werden, dem die verfügende Kommissionspräsidentin beziehungsweise der
 verfügende Kommissionspräsident angehört. Die Einsprache hat keine aufschiebende Wirkung. Stellt die Ratspräsidentin oder der Ratspräsident fest, dass die
-Verfügung rechtswidrig oder unverhältnismässig ist, kann sie oder er der Einsprecherin oder dem Einsprecher eine Genugtuung zusprechen. Der Einspracheentscheid
-ist endgültig.
 110
 
 Eingefügt durch Ziff. I 2 des BG vom 8. Okt. 2004 über die vorläufige Anwendung von
-völkerrechtlichen Verträgen, in Kraft seit 1. April 2005 (AS 2005 1245; BBl 2004 761
-1017).
+völkerrechtlichen Verträgen (AS 2005 1245; BBl 2004 761 1017). Fassung gemäss
+Ziff. I 2 des BG vom 26. Sept. 2014 über die Kompetenz zum Abschluss völkerrechtlicher Verträge von beschränkter Tragweite und vorläufige Anwendung völkerrechtlicher
+Verträge, in Kraft seit 1. Mai 2015 (AS 2015 969; BBl 2012 7465).
 111 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte
 der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817
 1839).
@@ -3675,6 +3675,8 @@ der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1
 
 Parlamentsgesetz
 
+Verfügung rechtswidrig oder unverhältnismässig ist, kann sie oder er der Einsprecherin oder dem Einsprecher eine Genugtuung zusprechen. Der Einspracheentscheid
+ist endgültig.
 5 Bevor die Aufsichtskommissionen ein Mitglied des Bundesrates befragen, infor-
 
 mieren sie es über den Gegenstand der Befragung. Bevor sie Personen befragen, die
@@ -3726,24 +3728,22 @@ und die Vorführung gilt Artikel 153 Absätze 3 und 4 sinngemäss.114
 3 Die Finanzdelegation und die Geschäftsprüfungsdelegation erhalten laufend sämt-
 
 liche Beschlüsse des Bundesrates einschliesslich der Anträge und der Mitberichte.
-Sie legen gemeinsam die Einzelheiten der Zustellung, der Einsichtnahme und der
-Aufbewahrung fest.115
 
 114
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte
 der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537;
 BBl 2011 1817 1839).
-115 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte
-der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537;
-BBl 2011 1817 1839).
 
 55
 
 171.10
-Art. 154a116
 
 Bundesversammlung
+
+Sie legen gemeinsam die Einzelheiten der Zustellung, der Einsichtnahme und der
+Aufbewahrung fest.115
+Art. 154a116
 
 Wirkungen von Untersuchungen der Geschäftsprüfungsdelegation
 auf andere Verfahren und Abklärungen
@@ -3786,17 +3786,13 @@ vorgelegt.
 6 Für das Verfahren und die Rechte der Betroffenen sind die Artikel 166–171 an-
 
 wendbar.
-Art. 156
 
-Stellung von Personen im Dienst des Bundes
+115
 
-1 Personen im Dienst des Bundes sind verpflichtet, vollständig und wahrheitsgemäss
-
-Auskunft zu erteilen sowie alle zweckdienlichen Unterlagen zu nennen.
-
-116
-
-Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte
+der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537;
+BBl 2011 1817 1839).
+116 Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005
 (AS 2005 4793; BBl 2004 1469 1477).
 117 SR 273
 
@@ -3806,6 +3802,13 @@ Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005
 
 Parlamentsgesetz
 
+Art. 156
+
+Stellung von Personen im Dienst des Bundes
+
+1 Personen im Dienst des Bundes sind verpflichtet, vollständig und wahrheitsgemäss
+
+Auskunft zu erteilen sowie alle zweckdienlichen Unterlagen zu nennen.
 2 Das Recht zur Zeugnisverweigerung nach Artikel 42 Absatz 1 des Bundesgesetzes
 
 vom 4. Dezember 1947118 über den Bundeszivilprozess ist sinngemäss anwendbar.
@@ -3852,14 +3855,6 @@ gehört.
 oder von Sachverständigen begleiten lassen. Diesen kann ausnahmsweise auf Antrag
 des Mitgliedes des Bundesrats zu Angelegenheiten, die besondere fachtechnische
 Kenntnisse erfordern, das Wort erteilt werden.
-Art. 160
-
-Teilnahme des Bundesrates an den Kommissionssitzungen
-
-1 Bei der Behandlung von Beratungsgegenständen, die der Bundesrat eingebracht
-
-oder zu welchen er Stellung genommen hat, nimmt in der Regel ein Mitglied des
-Bundesrates an den Kommissionssitzungen teil.
 
 118
 
@@ -3871,6 +3866,14 @@ SR 273
 
 Bundesversammlung
 
+Art. 160
+
+Teilnahme des Bundesrates an den Kommissionssitzungen
+
+1 Bei der Behandlung von Beratungsgegenständen, die der Bundesrat eingebracht
+
+oder zu welchen er Stellung genommen hat, nimmt in der Regel ein Mitglied des
+Bundesrates an den Kommissionssitzungen teil.
 2 Die Mitglieder des Bundesrates können sich im Einvernehmen mit der Kommis-
 
 sionspräsidentin oder dem Kommissionspräsidenten durch Personen im Dienste des
@@ -3921,22 +3924,21 @@ im Dienst des Bundes begleiten oder im Einvernehmen mit der Kommissionspräsiden
 
 lungnahme, wenn von ihnen vorberatene Erlassentwürfe die Zuständigkeiten, die
 Organisation oder die Verwaltung der eidgenössischen Gerichte betreffen.
-5 Die Absätze 1–4 gelten für die Aufsichtsbehörde über die Bundesanwaltschaft
-
-sinngemäss.120
 
 119
 
+58
+
 Fassung gemäss Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom
 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-120 Eingefügt durch Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom
-19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-
-58
 
 171.10
 
 Parlamentsgesetz
+
+5 Die Absätze 1–4 gelten für die Aufsichtsbehörde über die Bundesanwaltschaft
+
+sinngemäss.120
 
 9. Titel: Parlamentarische Untersuchungskommission
 Art. 163
@@ -3987,6 +3989,18 @@ Aufsichtskommissionen (Art. 150 und 153–156).
 
 die Beweiserhebung einsetzen. Die Untersuchungsbeauftragten arbeiten gemäss
 Auftrag und Weisung der Kommission.
+
+120
+
+Eingefügt durch Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom
+19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+
+59
+
+171.10
+
+Bundesversammlung
+
 3 Die Untersuchungskommission kann das Recht zur Zeugeneinvernahme nicht an
 
 die Untersuchungsbeauftragten delegieren.
@@ -3995,12 +4009,6 @@ die Untersuchungsbeauftragten delegieren.
 durch Untersuchungsbeauftragte befragten Personen haben das Recht, die
 Aussage sowie die Übergabe von Unterlagen zu verweigern. In diesem Fall werden
 die Personen von der Untersuchungskommission befragt.
-
-59
-
-171.10
-
-Bundesversammlung
 
 5 Für die Beweiserhebungen finden die Artikel 42–48 und 51–54 des Bundesgeset-
 
@@ -4048,13 +4056,7 @@ das gesamte Verfahren oder für einzelne Sitzungen eine Anwältin oder einen Anw
 beizuziehen, wenn dies zum Schutz berechtigter Interessen der Betroffenen erforderlich erscheint. Die Anwältin oder der Anwalt kann nur Beweisanträge und Ergänzungsfragen stellen.
 5 Nach Abschluss der Ermittlungen und vor der Berichterstattung an die Räte erhal-
 
-ten die Personen, gegen die Vorwürfe erhoben werden, Einsicht in die entsprechenden Teile des Berichtsentwurfs. Sie erhalten Gelegenheit, sich dazu innert einer
-angemessenen Frist mündlich oder schriftlich vor der Untersuchungskommission zu
-äussern.
-6 Die mündlichen oder schriftlichen Stellungnahmen müssen im Bericht sinngemäss
-
-wiedergegeben werden.
-121
+ten die Personen, gegen die Vorwürfe erhoben werden, Einsicht in die entsprechen121
 
 60
 
@@ -4064,6 +4066,12 @@ SR 273
 
 Parlamentsgesetz
 
+den Teile des Berichtsentwurfs. Sie erhalten Gelegenheit, sich dazu innert einer
+angemessenen Frist mündlich oder schriftlich vor der Untersuchungskommission zu
+äussern.
+6 Die mündlichen oder schriftlichen Stellungnahmen müssen im Bericht sinngemäss
+
+wiedergegeben werden.
 Art. 169
 
 Schweigepflicht
@@ -4105,20 +4113,12 @@ beschlossen, so sind weitere Abklärungen der im Auftrag an die Untersuchungskom
 
 zivil- und verwaltungsgerichtlichen Verfahren sowie von Voruntersuchungen und
 Gerichtsverfahren in Strafsachen nicht.
-3 Disziplinaruntersuchungen124 oder Administrativuntersuchungen des Bundes, die
-Sachverhalte oder Personen betreffen, welche Gegenstand der parlamentarischen
-Untersuchung sind oder waren, dürfen nur mit Ermächtigung der Untersuchungskommission angehoben werden. Laufende Verfahren sind zu unterbrechen, bis die
-Untersuchungskommission die Fortsetzung bewilligt.
-4 Ist streitig, ob die Ermächtigung erforderlich ist, so entscheidet darüber die Untersuchungskommission. Ist die Untersuchungskommission aufgelöst, so entscheiden
 
 122
 123
-124
 
 SR 152.1
 SR 311.0
-Ausdruck gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005
-(AS 2005 4793; BBl 2004 1469 1477).
 
 61
 
@@ -4126,6 +4126,11 @@ Ausdruck gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005
 
 Bundesversammlung
 
+3 Disziplinaruntersuchungen124 oder Administrativuntersuchungen des Bundes, die
+Sachverhalte oder Personen betreffen, welche Gegenstand der parlamentarischen
+Untersuchung sind oder waren, dürfen nur mit Ermächtigung der Untersuchungskommission angehoben werden. Laufende Verfahren sind zu unterbrechen, bis die
+Untersuchungskommission die Fortsetzung bewilligt.
+4 Ist streitig, ob die Ermächtigung erforderlich ist, so entscheidet darüber die Untersuchungskommission. Ist die Untersuchungskommission aufgelöst, so entscheiden
 die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident
 der Geschäftsprüfungsdelegation.
 
@@ -4156,6 +4161,18 @@ Für Beratungsgegenstände, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes
 einem Rat hängig sind, gilt weiterhin das bisherige Recht.
 4. Übergangsbestimmung zum 9. Titel (Parlamentarische Untersuchungskommission)
 Die Artikel 163–171 werden auf die parlamentarischen Untersuchungskommissionen angewendet, die nach Inkrafttreten des Gesetzes eingesetzt werden.
+
+124
+
+62
+
+Ausdruck gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005
+(AS 2005 4793; BBl 2004 1469 1477).
+
+171.10
+
+Parlamentsgesetz
+
 5.125 Übergangsbestimmung zu Art. 40a (Gerichtskommission)
 1 Die Gerichtskommission ist zuständig für die erstmalige Bestellung der Abteilun-
 
@@ -4163,19 +4180,6 @@ gen des Bundesverwaltungsgerichts.
 2 Bei der Bestellung sind die fachlichen Kenntnisse der Richter und Richterinnen
 
 sowie die Amtssprachen angemessen zu berücksichtigen.
-
-125
-
-62
-
-Eingefügt durch Art. 5 Ziff. 1 des BG vom 18. März 2005 über den Aufbau des
-Bundesverwaltungsgerichts, in Kraft vom 1. Okt. 2005 bis zum 31. Dez. 2006
-(AS 2005 4603; BBl 2004 4787).
-
-171.10
-
-Parlamentsgesetz
-
 6.126 Übergangsbestimmung zu Art. 86 Abs. 4, 97 Abs. 2 und 101 Abs. 2 und 3
 (Volksinitiativen)
 Die Änderungen der Artikel 86 Absatz 4, 97 Absatz 2 und 101 Absätze 2 und 3 gelten für Volksinitiativen, zu welchen der Bundesrat zum Zeitpunkt des Inkrafttretens
@@ -4200,10 +4204,7 @@ Datum des Inkrafttretens: 1. Dezember 2003130
 Artikel 122 gilt in der neuen Fassung vom 5. Oktober 2007 für Motionen, welche
 zum Zeitpunkt des Inkrafttretens dieser Änderung noch nicht von beiden Räten
 angenommen worden sind.
-
-Übergangsbestimmung zur Änderung vom 17. Juni 2011132
-Für die Behandlung von Gesuchen um die Aufhebung der Immunität und von ähnlichen Gesuchen, die zum Zeitpunkt des Inkrafttretens der Änderung vom 17. Juni
-2011 dieses Gesetzes hängig sind, gilt das bisherige Recht.
+125
 
 126
 127
@@ -4211,8 +4212,10 @@ Für die Behandlung von Gesuchen um die Aufhebung der Immunität und von ähnlic
 129
 130
 131
-132
 
+Eingefügt durch Art. 5 Ziff. 1 des BG vom 18. März 2005 über den Aufbau des
+Bundesverwaltungsgerichts, in Kraft vom 1. Okt. 2005 bis zum 31. Dez. 2006
+(AS 2005 4603; BBl 2004 4787).
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2008 (Parlamentsrecht. Verschiedene
 Änderungen), in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
 Eingefügt durch Ziff. II des BG vom 25. Sept. 2009 (Bedingter Rückzug einer Volksinitiative), in Kraft seit 1. Febr. 2010 (AS 2010 271; BBl 2009 3591 3609).
@@ -4220,7 +4223,6 @@ Eingefügt durch Ziff. II des BG vom 25. Sept. 2009 (Bedingter Rückzug einer Vo
 SR 161.1
 Verfügt durch die Koordinationskonferenz der BVers vom 16. Sept. 2002
 AS 2008 2113; BBl 2007 1457 2149
-AS 2011 4627; BBl 2010 7345 7385
 
 63
 
@@ -4228,15 +4230,21 @@ AS 2011 4627; BBl 2010 7345 7385
 
 Bundesversammlung
 
+Übergangsbestimmung zur Änderung vom 17. Juni 2011132
+Für die Behandlung von Gesuchen um die Aufhebung der Immunität und von ähnlichen Gesuchen, die zum Zeitpunkt des Inkrafttretens der Änderung vom 17. Juni
+2011 dieses Gesetzes hängig sind, gilt das bisherige Recht.
+
 Übergangsbestimmung zu den Artikeln 109 Absätze 2 und 3bis und 116
 Absatz 3bis gemäss der Änderung vom 21. Juni 2013133
 Für parlamentarische Initiativen und Standesinitiativen, die zum Zeitpunkt des
 Inkrafttretens dieser Änderung bereits einer Kommission zur Vorberatung zugewiesen worden sind, gilt das bisherige Recht.
 
+132
 133
 
 64
 
+AS 2011 4627; BBl 2010 7345 7385
 AS 2013 3687; BBl 2011 6793 6829
 
 Parlamentsgesetz

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Legge federale del 13 dicembre 2002 sull'Assemblea federale (Legge sul Parlamento, LParl)"
 short: "LParl"
 lang: "it"
-version: "2013-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20131125/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20131125-it-pdf-a.pdf"
+version: "2015-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20150501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20150501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’Assemblea federale
 171.10
 
 (Legge sul Parlamento, LParl)
-del 13 dicembre 2002 (Stato 25 novembre 2013)
+del 13 dicembre 2002 (Stato 1° maggio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 164 capoverso 1 lettera g della Costituzione federale1;
@@ -73,6 +73,10 @@ b.
 
 mozioni di ugual tenore presentate nelle due Camere;
 
+c.
+
+elezioni;
+
 RU 2003 3543
 1
 RS 101
@@ -84,14 +88,9 @@ FF 2001 4867
 1
 
 171.10
+d.
 
 Assemblea federale
-
-c.
-
-elezioni;
-
-d.
 
 dichiarazioni del Consiglio federale o progetti di dichiarazione del Consiglio
 nazionale e del Consiglio degli Stati di ugual tenore presentati nelle due
@@ -149,7 +148,9 @@ c.
 il Consiglio federale.
 
 3 La deliberazione sulla proposta stessa è pure segreta.
+4 Chiunque partecipi a una deliberazione segreta deve serbare il segreto sul contenu-
 
+to della medesima.
 4
 
 5
@@ -167,9 +168,6 @@ procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3687; FF 2011 604
 
 L sul Parlamento
 
-4 Chiunque partecipi a una deliberazione segreta deve serbare il segreto sul contenu-
-
-to della medesima.
 Art. 5
 
 Informazione
@@ -215,6 +213,8 @@ parlamentare.
 
 6
 
+7
+
 a.
 
 inerenti alle procedure di corapporto e alle deliberazioni delle sedute del
@@ -225,19 +225,22 @@ b.
 classificate come confidenziali o segrete nell’interesse della protezione dello
 Stato o dei servizi delle attività informative, oppure la cui trasmissione a persone non autorizzate può causare un danno agli interessi nazionali;
 
+c.
+
+che devono essere trattate in modo confidenziale per ragioni inerenti alla
+protezione della personalità.7
 Introdotto dal n. I della LF del 21 giu. 2013 (Miglioramento dell’organizzazione e delle
 procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3687; FF 2011 6049
 6085).
+Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Precisazione dei diritti
+d’informazione delle commissioni di vigilanza), in vigore dal 1° nov. 2011
+(RU 2011 4537; FF 2011 1683 1705).
 
 3
 
 171.10
-c.
 
 Assemblea federale
-
-che devono essere trattate in modo confidenziale per ragioni inerenti alla
-protezione della personalità.7
 
 3 Se tra un parlamentare e il Consiglio federale non vi è unanimità di vedute circa
 
@@ -283,24 +286,14 @@ Indicazione delle relazioni d’interesse
 1 All’entrata in funzione e all’inizio di ogni anno, ciascun parlamentare informa per
 
 scritto l’Ufficio su:
-a.
-
-7
 
 8
 
 4
 
+a.
+
 le sue attività professionali;
-
-Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Precisazione dei diritti
-d’informazione delle commissioni di vigilanza), in vigore dal 1° nov. 2011
-(RU 2011 4537; FF 2011 1683 1705).
-RS 171.21
-
-171.10
-
-L sul Parlamento
 
 b.
 
@@ -311,6 +304,12 @@ pubblico e privato;
 c.
 
 le sue attività di consulenza o perizia per servizi federali;
+
+RS 171.21
+
+171.10
+
+L sul Parlamento
 
 d.
 
@@ -366,10 +365,6 @@ espellerlo, ma al massimo per il tempo rimanente della seduta.
 2 Se un parlamentare contravviene gravemente alle norme disciplinari e procedurali
 
 o viola il segreto d’ufficio, l’Ufficio competente può:
-
-9
-10
-
 a.
 
 ammonirlo; o
@@ -377,6 +372,11 @@ ammonirlo; o
 b.
 
 escluderlo fino a sei mesi dalle Commissioni della Camera.
+
+3 La Camera decide sulle opposizioni del parlamentare interessato.
+
+9
+10
 
 RS 311.0
 Introdotto dal n. I della LF del 17 giu. 2011 (Precisazione dei diritti d’informazione
@@ -388,8 +388,6 @@ delle commissioni di vigilanza), in vigore dal 1° nov. 2011 (RU 2011 4537; FF 2
 171.10
 
 Assemblea federale
-
-3 La Camera decide sulle opposizioni del parlamentare interessato.
 
 Capitolo 2: Incompatibilità
 Art. 14
@@ -1388,8 +1386,7 @@ corredato di proposte.46
 
 5 Decide a maggioranza dei membri votanti.
 
-Sezione 4:
-Relazione alla Camera47
+Sezione 4: Relazione alla Camera47
 Art. 5448
 Art. 55
 
@@ -2319,7 +2316,7 @@ Proroga dei termini
 
 tivo strettamente connesso all’iniziativa, l’Assemblea federale può prorogare di un
 anno il termine di trattazione.
-1bis ...64
+1bis …64
 2 Se le decisioni delle Camere in merito alla proroga del termine divergono, la
 
 proroga è considerata non riuscita.
@@ -2380,17 +2377,17 @@ di commissione sottostanno a un esame preliminare.
 
 decide, entro un anno dall’attribuzione dell’iniziativa, se darle seguito o se proporre
 alla Camera di non darle seguito. Se la Camera approva la proposta della commissione, l’iniziativa è liquidata.66
-3bis La commissione dell’altra Camera e, in mancanza di una decisione concorde, le
-competenti commissioni delle Camere dispongono di un anno a partire dall’ultima
-decisione presa da una commissione o da una Camera in merito all’iniziativa, per
-prendere la decisione di cui al capoverso 3 o per sottoporre la loro proposta alla loro
-Camera.67
 3 La decisione di dare seguito all’iniziativa o di elaborare un’iniziativa di commis-
 
 sione richiede il consenso della commissione competente della seconda Camera.
 Questa commissione invita la commissione della prima Camera a far difendere la
 sua decisione da una delegazione. Se questa commissione non dà il proprio consenso, la decisione di dare seguito all’iniziativa richiede l’approvazione delle due Camere. Se la seconda Camera non dà il proprio consenso, l’iniziativa è considerata
-definitivamente respinta.68
+definitivamente respinta.67
+3bis La commissione dell’altra Camera e, in mancanza di una decisione concorde, le
+competenti commissioni delle Camere dispongono di un anno a partire dall’ultima
+decisione presa da una commissione o da una Camera in merito all’iniziativa, per
+prendere la decisione di cui al capoverso 3 o per sottoporre la loro proposta alla loro
+Camera.68
 4 Se non è membro della commissione, l’autore dell’iniziativa o il deputato che ha
 
 presentato una proposta di elaborazione di un’iniziativa ha il diritto di partecipare
@@ -2400,18 +2397,18 @@ dell’esame preliminare.69
 66
 
 67
-
 68
+
 69
 
 Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Miglioramento dell’organizzazione e
 delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3687; FF 2011
 6049 6085). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+Per. introdotto dal n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
+in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 Introdotto dal n. I della LF del 21 giu. 2013 (Miglioramento dell’organizzazione e delle
 procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3687; FF 2011 6049
 6085). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-Per. introdotto dal n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
-in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Miglioramento dell’organizzazione e
 delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3687; FF 2011
 6049 6085).
@@ -2885,12 +2882,11 @@ Disposizioni generali
 1 La commissione competente di ogni Camera decide se dare seguito a una petizione
 
 o se proporre alla propria Camera di non darle seguito.
-2 Se un petizione può essere formulata come proposta relativa a un oggetto in delibe-
+2 Se una petizione può essere formulata come proposta relativa a un oggetto in
 
-razione già pendente dinanzi all’Assemblea federale, la commissione riferisce alla
-Camera sulla petizione nell’ambito della trattazione di tale oggetto. La commissione
-decide se presentare una proposta relativa all’oggetto in deliberazione. La petizione
-è tolta dal ruolo senza decisione della Camera quando l’oggetto è liquidato.
+deliberazione già pendente dinanzi all’Assemblea federale, la commissione riferisce
+alla Camera sulla petizione nell’ambito della trattazione di tale oggetto. La commissione decide se presentare una proposta relativa all’oggetto in deliberazione. La
+petizione è tolta dal ruolo senza decisione della Camera quando l’oggetto è liquidato.
 3 Al termine della trattazione della petizione, i Servizi del Parlamento informano i
 petenti del modo in cui è stato tenuto conto della loro richiesta.
 4 I presidenti delle commissioni incaricate dell’esame preliminare possono rispon-
@@ -3584,19 +3580,21 @@ Consiglio federale consulta le commissioni competenti per la politica estera. Le
 informa altresì sullo stato di realizzazione dei progetti e sul proseguimento dei
 negoziati.
 3bis Il Consiglio federale consulta le commissioni competenti prima di applicare a
-titolo provvisorio un trattato internazionale la cui approvazione è di competenza
-dell’Assemblea federale.112
+titolo provvisorio un trattato internazionale la cui approvazione è di competenza dell’Assemblea federale. Rinuncia all’applicazione provvisoria se vi si oppongono le
+commissioni competenti di ambo le Camere.112
 4 In casi urgenti il Consiglio federale consulta i presidenti delle commissioni compe-
 
 tenti per la politica estera. I presidenti informano immediatamente le loro commissioni.
 5 Le commissioni competenti per la politica estera o altre commissioni interessate
 
 possono esigere che il Consiglio federale le informi o consulti.
-
 112
 
 Introdotto dal n. I 2 della LF dell’8 ott. 2004 sull’applicazione provvisoria di trattati
-internazionali, in vigore dal 1° apr. 2005 (RU 2005 1245; FF 2004 665 883).
+internazionali (RU 2005 1245; FF 2004 665 883). Nuovo testo giusta il n. I 2 della LF
+del 26 set. 2014 sulla competenza di concludere trattati internazionali di portata limitata e
+sull’applicazione provvisoria dei trattati internazionali, in vigore dal 1° mag. 2015
+(RU 2015 969; FF 2012 969).
 
 53
 
