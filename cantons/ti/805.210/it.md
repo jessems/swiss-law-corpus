@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "805.210"
 title: "Decreto esecutivo concernente le tasse per decisioni amministrative, controlli, visite e ispezioni previste dalla legislazione sanitaria federale e cantonale"
 lang: "it"
-version: "2014-06-27"
-source: "https://www.lexfind.ch/tolv/102845/it"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/102850/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19883"
 format: "pdf"
 ---
 
-6.1.1.2
+805.210
+
 Decreto esecutivo
 concernente le tasse per decisioni amministrative,
 controlli, visite e ispezioni previste dalla legislazione sanitaria
@@ -26,14 +27,13 @@ le disposizioni della Legge federale del 15 dicembre 2000 sui medicamenti e i di
 (Legge sugli agenti terapeutici, LATer) e delle relative ordinanze
 decreta:
 Principio
-1
 1Per l’istruzione delle pratiche di concessione e revoca di autorizzazioni, per quelle
-Art. 1
+Art. 11
 relative a provvedimenti disciplinari e amministrativi e per controlli, visite, ispezioni e consulenze
 relativi al settore sanitario vengono prelevate le tasse di cui ai seguenti articoli.
-2In casi motivati, e in particolare quando l’istante risiede all’estero, può essere chiesto un congruo
-anticipo sulle tasse previste da questo regolamento; in caso di mancato pagamento dell’anticipo la
-relativa istanza può essere dichiarata priva d’oggetto.
+2Le tasse dovute per l’istruzione delle pratiche di concessione di un’autorizzazione vanno
+anticipate dall’istante; l’esame della pratica da parte delle autorità prende avvio con la ricezione
+del giustificativo del pagamento.2
 Operatori sanitari
 Art. 2
 a) autorizzazione per l’applicazione di metodi di
@@ -54,9 +54,8 @@ e) nulla osta al libero esercizio di una professione da fr. 450.–
 sanitaria quale prestatore di servizi
 a fr. 1500.–
 transfrontalieri per un periodo non superiore ai per le professioni
-2
-90 giorni (art. 35 LPMed; LDPS)
 universitarie;
+90 giorni (art. 35 LPMed; LDPS)3
 da fr. 250.– a
 600.–
 per le professioni
@@ -75,23 +74,23 @@ autorizzazione
 h) esame e valutazione dei protocolli di ricerca e
 fino a fr. 7000.–
 dei relativi emendamenti da parte del Comitato
-3
-etico
+Art. modificato dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
+Cpv. modificato dal DE 1.4.2015; in vigore dal 3.4.2015 - BU 2015, 99.
+3 Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
+1
+2
+
 1
 
-Art. modificato dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
-Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
-3
-Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
-2
+805.210
 
 i)
 
-sanzioni disciplinari (richiamo, ammonimento,
-revoca); (art. 59 Lsan, 43 LPMed)
-
 l)
 
+etico4
+sanzioni disciplinari (richiamo, ammonimento,
+revoca); (art. 59 Lsan, 43 LPMed)
 revoca di un’autorizzazione per motivi
 amministrativi
 
@@ -125,8 +124,7 @@ ispezioni
 d) autorizzazione d’esercizio per servizi di
 fr. 1300.–
 assistenza e cura a domicilio, centri terapeutici + le spese per
-4
-somatici diurni e notturni
+somatici diurni e notturni5
 collaudi e
 ispezioni
 e) rinnovi e modifiche di autorizzazioni per
@@ -176,14 +174,18 @@ delle sue ordinanze
 a fr. 5000.–
 b) controlli, visite e ispezioni
 le spese effettive
-Polizia mortuaria
 4
-
-Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
-
 5
 
-Art. 5a
+2
+
+Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
+Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
+
+805.210
+
+Polizia mortuaria
+Art. 5a6
 a) autorizzazione d’esercizio per aziende di pompe fr. 600.–
 funebri
 b) rinnovi e modifiche di autorizzazioni per
@@ -204,6 +206,17 @@ d) revoca di un’autorizzazione
 fino a fr. 500.– +
 spese per
 eventuali perizie
+e) autorizzazione per l’esumazione di una salma
+fr. 200.-nei 20 anni successivi alla sepoltura7
+f)
+autorizzazione per il trasporto di salme8
+fr. 50.– per
+l’autorizzazione
+comunale;
+da 100.– a fr.
+250.– per
+l’autorizzazione
+cantonale
 Fotocopie e lavori di cancelleria
 Art. 6
 a) fotocopie
@@ -232,9 +245,12 @@ Entrata in vigore
 Art. 8
 Il presente Decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi e degli atti
 esecutivi ed entra in vigore il 1° gennaio 2009.
-
 Pubblicato nel BU 2008, 720.
 
-5
-
 Art. introdotto dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
+Lett. introdotta dal DE 1.4.2015; in vigore dal 1.5.2015 - BU 2015, 134.
+8 Lett. introdotta dal DE 1.4.2015; in vigore dal 1.5.2015 - BU 2015, 134.
+6
+7
+
+3
