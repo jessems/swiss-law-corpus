@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordinanza del 30 novembre 2012 sulla riduzione delle emissioni di CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20150101-it-pdf-a.pdf"
+version: "2015-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20150501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20150501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla riduzione delle emissioni di CO2
 641.711
 
 (Ordinanza sul CO2)
-del 30 novembre 2012 (Stato 1° gennaio 2015)
+del 30 novembre 2012 (Stato 1° maggio 2015)
 
 Il Consiglio federale svizzero,
 vista la legge del 23 dicembre 20111 sul CO2 (legge sul CO2),
@@ -156,8 +156,7 @@ le imprese e le persone autorizzate ai sensi della presente ordinanza.
 
 a.
 
-sono attestate da un certificato di riduzione ai sensi della Convenzione
-quadro delle Nazioni Unite del 9 maggio 19926 sui cambiamenti climatici; e
+sono attestate da un certificato di riduzione ai sensi della Convenzione quadro delle Nazioni Unite del 9 maggio 19926 sui cambiamenti climatici; e
 
 b.
 
@@ -2934,8 +2933,7 @@ carbone;
 
 b.
 
-altri combustibili secondo l’articolo 2 capoverso 1 della legge sul CO2,
-purché siano assoggettati all’imposta sugli oli minerali conformemente alla
+altri combustibili secondo l’articolo 2 capoverso 1 della legge sul CO2, purché siano assoggettati all’imposta sugli oli minerali conformemente alla
 legge federale del 21 giugno 199685 sull’imposizione degli oli minerali.
 
 Art. 94
@@ -3781,7 +3779,7 @@ Controlli e obbligo di informare
 
 so, in particolare presso le imprese SSQE, le imprese con impegno di riduzione, le
 imprese e le persone soggette al pagamento della tassa nonché le imprese e le persone che presentano una domanda di restituzione della tassa sul CO2.
-2 Su richiesta devono essere forniti alle autorità esecutive:
+
 108
 
 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
@@ -3795,6 +3793,8 @@ Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2
 641.711
 
 Imposte
+
+2 Su richiesta devono essere forniti alle autorità esecutive:
 
 a.
 
@@ -3856,10 +3856,6 @@ c.
 l’allegato 5 numero 3: per stabilire il peso a vuoto medio delle automobili
 immatricolate per la prima volta il rispettivo anno precedente;
 
-d.
-
-l’allegato 7: se altri settori economici sottostanno a condizioni quadro analoghe;
-
 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
 (RU 2014 3293).
 112 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
@@ -3872,6 +3868,10 @@ Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2
 641.711
 
 O sul CO2
+
+d.
+
+l’allegato 7: se altri settori economici sottostanno a condizioni quadro analoghe;
 
 dbis.114 l’allegato 9 numero 3: se la decisione 2010/2/UE115 è modificata;
 e.
@@ -3923,8 +3923,6 @@ Conversione dei diritti di emissione non utilizzati
 
 diritti di emissione non utilizzati nel periodo 2008–2012 sono convertiti il
 30 giugno 2014 per:
-a.
-
 114
 115
 
@@ -3934,8 +3932,6 @@ a.
 119
 120
 121
-
-le imprese SSQE: in diritti di emissione secondo la presente ordinanza;
 
 Introdotta dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
 Decisione 2010/2/UE della Commissione, del 24 dicembre 2009, che determina, a norma
@@ -3956,6 +3952,10 @@ La mod. può essere consultata alla RU 2012 7005.
 641.711
 
 Imposte
+
+a.
+
+le imprese SSQE: in diritti di emissione secondo la presente ordinanza;
 
 b.
 
@@ -4411,7 +4411,6 @@ Allegato 4
 
 Calcolo delle emissioni di CO2 determinanti delle automobili in
 mancanza di dati di cui all’articolo 24 o 25 capoverso 1
-
 1
 
 Calcolo delle emissioni di CO2 determinanti
@@ -4419,37 +4418,40 @@ Calcolo delle emissioni di CO2 determinanti
 1.1
 
 Motore a benzina e cambio a comando manuale134:
+CO2 = 0,047 m + 0,561 p + 56,621
 
 1.2
 
 Motore a benzina e cambio automatico:
+CO2 = 0,102 m + 0,328 p + 9,481
 
 1.3
 
 Motore a benzina e propulsione ibrida-elettrica:
+CO2 = 0,116 m – 57,147
 
 1.4
 
 Motore diesel e cambio a comando manuale:
+CO2 = 0,108 m – 11,371
 
 1.5
 
 Motore diesel e cambio automatico:
-
-CO2 = 0,047 m + 0,561 p + 56,621
-CO2 = 0,102 m + 0,328 p + 9,481
-CO2 = 0,116 m – 57,147
-CO2 = 0,108 m – 11,371
 CO2 = 0,116 m – 6,432
-CO2:
-m:
-p:
 
 2
 
+CO2:
+
 massa combinata delle emissioni di CO2 in g/km
-peso a vuoto del veicolo in prontezza di marcia in kg secondo
-l’articolo 7 OETV135
+
+m:
+
+peso a vuoto del veicolo in prontezza di marcia in kg secondo l’articolo 7 OETV135
+
+p:
+
 potenza massima del motore in kW
 
 Arrotondamento della massa di CO2
@@ -4474,15 +4476,13 @@ di cambio puramente meccanico con codice «m?» conformemente all’elenco delle
 
 60
 
-641.711
-
 O sul CO2
 
+641.711
 Allegato 5136
 (art. 28 cpv. 1)
 
 Calcolo dell’obiettivo
-
 1
 
 Calcolo dell’obiettivo per i piccoli importatori e
@@ -4514,26 +4514,16 @@ Svizzera nel penultimo anno civile precedente l’anno di riferimento
 Peso a vuoto medio
 
 Il peso a vuoto medio era nel:
-2010
-
-di 1453 kg
-
-2011
-
-di 1465 kg
-
-2012
-
-di 1493 kg
-
-2013
-
-di 1492 kg
+2010 di 1453 kg
+2011 di 1465 kg
+2012 di 1493 kg
+2013 di 1492 kg
+2014 di 1507 kg
 
 136
 
-Aggiornato dal n. I dell’O del DATEC del 9 mag. 2014, in vigore dal 1° giu. 2014
-(RU 2014 1103).
+Aggiornato dai n. I delle O del DATEC del 9 mag. 2014 (RU 2014 1103) e del 25 mar.
+2015, in vigore dal 1° mag. 2015 (RU 2015 1043).
 137 RS 741.41
 
 61
@@ -4594,10 +4584,12 @@ combustione con una potenza termica totale superiore a 20 MW;
 10. produzione di clinker di cemento in forni rotativi con una capacità di produzione installata superiore a 500 t al giorno o in altri forni con una capacità di
 produzione superiore a 50 t al giorno;
 11. produzione di calce o calcinazione di dolomite o magnesite in forni rotativi o
-in altri forni con una capacità di produzione installata superiore a 50 t al giorno;
+in altri forni con una capacità di produzione installata superiore a 50 t al
+giorno;
 12. fabbricazione di vetro, comprese le fibre di vetro, con una capacità di fusione superiore a 20 t al giorno;
 13. fabbricazione di prodotti ceramici, come tegole, mattoni, mattoni refrattari,
 piastrelle, gres o porcellane, mediante cottura con una capacità di produzione installata superiore a 75 t al giorno;
+
 138
 139
 
@@ -4690,13 +4682,13 @@ prodotti a base di asfalto;
 13. fabbricazione e lavorazione di metalli, finitura superficiale e trattamento
 termico nonché verniciatura di carrozzerie, tranne in officine meccaniche e
 di fabbro;
-14. fabbricazione di radiatori, di pezzi fucinati e pezzi profilati, di prodotti
-fabbricati con fili metallici, di catene e molle;
+14. fabbricazione di radiatori, di pezzi fucinati e pezzi profilati, di prodotti fabbricati con fili metallici, di catene e molle;
 15. fabbricazione di generatori, trasformatori, apparecchi domestici elettrici e
 fili e cavi elettrici;
 16. fabbricazione di orologi;
 17. fabbricazione di macchine per attività di cui ai numeri 1–16, di pompe,
 compressori, automobili, altri veicoli e motori;
+
 140
 
 64
@@ -4729,13 +4721,17 @@ Calcolo della quantità massima di diritti di emissione disponibili
 delle imprese SSQE è calcolata come segue:
 Capi = [ ∑ Øes + ∑ Øemissioni ] * [1 - (i-2010) * 0,0174]
 Capi
-∑ Øes:
-∑ Øemissioni:
 
 limite massimo delle emissioni per l’anno i
+
+∑ Øes:
+
 somma delle emissioni di CO2 assegnate in media annualmente
 degli impianti fissi che sono stati già considerati nel SSQE negli
 anni 2008–2012 e che continueranno a esserlo dal 2013
+
+∑ Øemissioni:
+
 somma dei gas serra emessi in media annualmente nel periodo
 2009–2011 quanto agli impianti fissi e alle emissioni di gas serra
 che saranno considerati nel SSQE dal 2013
@@ -4758,7 +4754,6 @@ Allegato 9142
 (art. 46 cpv. 1, 46c cpv. 3)
 
 Calcolo dei diritti di emissione da assegnare a titolo gratuito
-
 1
 
 Parametri di riferimento
@@ -4812,6 +4807,9 @@ Fenolo/acetone
 S-PVC
 E-PVC
 Soda
+Prodotti di raffineria
+Acciaio al carbonio da forni elettrici ad arco
+Acciaio alto legato da forni elettrici ad arco
 
 0,286
 0,171
@@ -4851,6 +4849,9 @@ Soda
 0,085
 0,238
 0,843
+0,0295
+0,283
+0,352
 
 142
 
@@ -4868,9 +4869,6 @@ Parametro di riferimento
 (numero di diritti di emissione
 per t di prodotto)
 
-Prodotti di raffineria
-Acciaio al carbonio da forni elettrici ad arco
-Acciaio alto legato da forni elettrici ad arco
 Getto di ghisa
 Lana minerale
 Pannelli in cartongesso
@@ -4883,9 +4881,6 @@ Idrogeno
 Gas di sintesi
 Ossido di etilene/glicoli etilenici
 
-0,0295
-0,283
-0,352
 0,325
 0,682
 0,131
@@ -4953,8 +4948,8 @@ quota di attività (riferita al rispettivo parametro di riferimento)
 
 FAi
 
-fattore di adeguamento nell’anno i conformemente
-all’allegato 9 numero 3
+fattore di adeguamento nell’anno i conformemente all’allegato 9
+numero 3
 
 FCIi
 
@@ -4997,6 +4992,8 @@ per i seguenti fattori di adeguamento:
 Decisione 2010/2/UE della Commissione, del 24 dicembre 2009, che determina, a norma
 della direttiva 2003/87/CE del Parlamento europeo e del Consiglio, un elenco dei settori e
 dei sottosettori ritenuti esposti a un rischio elevato di rilocalizzazione delle emissioni di
+carbonio, GU L 1 del 5.1.2010, pag. 10; modificata da ultimo dalla decisione 2014/9/UE,
+GU L 9 del 14.1.2014, pag. 9.
 
 69
 
@@ -5040,20 +5037,22 @@ In questi casi, la quantità di diritti di emissione assegnati annualmente a
 titolo gratuito è calcolata come segue:
 Assegnazionei = (Edirette/(Edirette+Eindirette))*PR * QA * FAi * FCIi
 Assegnazionei assegnazione nell’anno i
+
+70
+
 Edirette
 
-emissioni dirette all’interno del rispettivo elemento di
-assegnazione con parametro di riferimento relativo al prodotto nel periodo di riferimento scelto. Comprendono le
-emissione del calore consumato all’interno dell’elemento di
-assegnazione prelevato direttamente da altre imprese SSQE.
+emissioni dirette all’interno del rispettivo elemento di assegnazione con parametro di riferimento relativo al prodotto nel
+periodo di riferimento scelto. Comprendono le emissione del
+calore consumato all’interno dell’elemento di assegnazione prelevato direttamente da altre imprese SSQE.
 
 Eindirette
 
-emissioni indirette del calore consumato all’interno del
-rispettivo elemento di assegnazione con parametro di riferimento relativo al prodotto, prelevato da terzi al di fuori del
-SSQE, nonché dell’energia elettrica consumata all’interno
-dell’elemento di assegnazione nel periodo di riferimento
-scelto.
+emissioni indirette del calore consumato all’interno del rispettivo
+elemento di assegnazione con parametro di riferimento relativo
+al prodotto, prelevato da terzi al di fuori del SSQE, nonché
+dell’energia elettrica consumata all’interno dell’elemento di
+assegnazione nel periodo di riferimento scelto.
 
 PR
 
@@ -5061,27 +5060,22 @@ parametro di riferimento
 
 QA
 
-quota di attività (riferita al rispettivo parametro di riferimento)
+quota di attività (riferita al rispettivo parametro di riferi mento)
 
-carbonio, GU L 1 del 5.1.2010, pag. 10; modificata da ultimo dalla decisione 2014/9/UE,
-GU L 9 del 14.1.2014, pag. 9.
+FAi
 
-70
+fattore di adeguamento nell’anno i conformemente all’allegato 9
+numero 3
 
-641.711
+FCIi
+
+fattore di correzione intersettoriale nell’anno i
 
 O sul CO2
 
 4.2
 
-FAi
-
-fattore di adeguamento nell’anno i conformemente
-all’allegato 9 numero 3
-
-FCIi
-
-fattore di correzione intersettoriale nell’anno i
+641.711
 
 I processi di produzione considerati dai seguenti parametri di riferimento
 relativi al prodotto possono essere alimentati sia con combustibili sia con
@@ -5141,27 +5135,27 @@ Benzina avio
 
 3,14
 
-2710. 1911
+2710.1911
 
 Petrolio, incl.
 cherosene
 
 3,15
 
-2710. 1912
+2710.1912
 
 Olio diesel
 
 3,15
 
-2711. 1110
+2711.1110
 
 Gas naturale
 liquefatto
 
 2,56
 
-2711. 2110
+2711.2110
 
 Gas naturale allo
 stato gassoso
@@ -5173,18 +5167,14 @@ propano)
 
 3,01
 
-2710. 1211
-ex 2710. 1211
+2710.1211
+ex 2710.1211
 
 ex 2711
-
 *
-**
-***
-
 a 15 °C
-a –161.5 °C
-a 0 °C, 1 bar
+** a –161.5 °C
+*** a 0 °C, 1 bar
 
 144 RS 632.10, All.
 
@@ -5265,11 +5255,10 @@ ogni 1000 kg
 1900
 2000
 2702.
-2704.
 
 1000
 2000
-0000
+2704. 0000
 
 Carboni fossili; mattonelle, ovoidi e combustibili solidi simili
 ottenuti da carboni fossili:

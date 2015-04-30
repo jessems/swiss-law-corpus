@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "en"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20150101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20150101-en-pdf-a.pdf"
+version: "2015-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20150501/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20150501-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ provided for information purposes only and has no legal force.
 Ordinance
 for the Reduction of CO2 Emissions
 (CO2 Ordinance)
-of 30 November 2012 (Status as of 1 January 2015)
+of 30 November 2012 (Status as of 1 May 2015)
 
-Please note: this translation does not yet include the amendments of 1.5.2015
+Please note: this translation does not yet include the amendments of 1.1.2016
 
 The Swiss Federal Council,
 on the basis of the CO2 Act of 23 December 20111 (CO2 Act),
@@ -1173,8 +1173,8 @@ SFOE annually informs the public in appropriate form about the targets
 achieved, the penalties imposed and administrative expenses.
 
 Section 5:
-Use of the Revenue from the Penalty in accordance with Article 13
-of the CO2 Act
+Use of the Revenue from the Penalty in accordance with Article 13 of
+the CO2 Act
 Art. 38
 
 Use
@@ -1383,7 +1383,8 @@ paragraph 2, then the FOEN reduces the emission allowances allocated to individu
 ETS companies pro rata.
 Art. 46a43
 
-Allocating emission allowances free of charge to new ETS participants
+Allocating emission allowances free of charge to new ETS
+participants
 
 1 A company that participates for the first time in the ETS after 1 January 2013
 
@@ -1721,8 +1722,8 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 Taxation
 
 Section 4:
-Obligation to Surrender Emission Allowances and
-Emission Reduction Certificates
+Obligation to Surrender Emission Allowances and Emission Reduction
+Certificates
 Art. 55
 
 Obligation
@@ -2201,7 +2202,6 @@ together they have emitted a total of more than 100 tonnes CO2eq of greenhouse g
 4 The companies are deemed a single company. They must designate a representa-
 
 tive.
-
 Art. 67
 
 Emissions target
@@ -2245,16 +2245,16 @@ g.
 
 on the portion of district heating or cooling produced;
 
+h.
+
+on the extent to which CO2 levies can be saved.
+
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 
 641.711
 
 CO2 Ordinance
-
-h.
-
-on the extent to which CO2 levies can be saved.
 
 4 A company that was under a reduction commitment in the years 2008–2012 and
 
@@ -3383,8 +3383,8 @@ SR 616.1
 CO2 Ordinance
 
 Section 2:
-Promotion of Technologies for the Reduction
-of Greenhouse Gas Emissions
+Promotion of Technologies for the Reduction of Greenhouse Gas
+Emissions
 Art. 114
 
 Guarantee
@@ -4216,8 +4216,7 @@ CO2 Ordinance
 Annex 1
 (Art. 1 para. 2)
 
-Warming effect of greenhouse gases on the climate
-in CO2eq
+Warming effect of greenhouse gases on the climate in CO2eq
 Greenhouse gas
 
 Chemical formula
@@ -4409,8 +4408,8 @@ CO2 Ordinance
 Annex 3133
 (Art. 5 let. a)
 
-Domestic emission reductions
-for which no attestations will be issued
+Domestic emission reductions for which no attestations will be
+issued
 No attestations are issued for a domestic emission-reduction project or programme if
 the emission reductions have been achieved through:
 a.
@@ -4454,9 +4453,8 @@ Taxation
 Annex 4
 (Art. 25 para. 2)
 
-Calculation of decisive CO2 emissions from
-passenger cars lacking the information listed in Article 24 or 25
-paragraph 1
+Calculation of decisive CO2 emissions from passenger cars
+lacking the information listed in Article 24 or 25 paragraph 1
 1
 
 Calculation of decisive CO2 emissions
@@ -4521,10 +4519,11 @@ with FEDRO’s list of abbreviations are deemed to have manual gear change.
 
 60
 
+641.711
+
 CO2 Ordinance
 
-641.711
-Annex 5
+Annex 5137
 (Art. 28 para. 1)
 
 Calculation of the target
@@ -4547,7 +4546,7 @@ a:
 
 0.0457 (gradient of the straight line of the target value)
 
-m: unladen weight of the passenger car in accordance with Article 7 VTS137 on
+m: unladen weight of the passenger car in accordance with Article 7 VTS138 on
 Technical Requirements for Road Vehicles in running condition in kg
 Mi,t: average unladen weight of the importer’s passenger cars registered for the
 first time in the reference year i in kg
@@ -4563,10 +4562,13 @@ In 2010 , 1453 kg
 In 2011 , 1465 kg
 In 2012 , 1493 kg
 In 2013, 1492 kg
+In 2014 , 1507 kg
 
 137
 
-SR 741.41
+Revised by No I of the DETEC Ordinance of 9 May 2014 (AS 2014 1103) and
+5 March 2015, in force since 1 May 2015 (AS 2015 1043).
+138 SR 741.41
 
 61
 
@@ -4574,7 +4576,7 @@ SR 741.41
 
 Taxation
 
-Annex 6138
+Annex 6139
 (Art. 40 para. 1)
 
 Companies obliged to participate in the ETS
@@ -4586,7 +4588,7 @@ Combustion of fossil or partial fossil fuels with a total rated thermal input of
 over 20 MW; excluded is the combustion of fossil or partial fossil fuels in
 fixed installations whose main function is the disposal of municipal waste in
 accordance with Article 3 paragraph 1 of the Technical Ordinance on Waste
-of 10 December 1990139;
+of 10 December 1990140;
 
 2.
 
@@ -4631,11 +4633,11 @@ day;
 12. Manufacture of glass including glass fibre with a melting capacity of over
 20 tonnes per day;
 
-138
+139
 
 Revised in accordance with No II of the Ordinance of 8 Oct. 2014, in force since 1 Dec.
 2014 (AS 2014 3293).
-139 SR 814.600
+140 SR 814.600
 
 62
 
@@ -4673,7 +4675,7 @@ over 100 tonnes per day;
 
 Taxation
 
-Annex 7140
+Annex 7141
 (Art. 42 para. 1 letter a and 66 para. 1 letter a)
 
 Activities that qualify for participation in the ETS or for
@@ -4733,7 +4735,7 @@ of wire products, chain and springs;
 wires and cables;
 16. Manufacture of watches and clocks;
 
-140
+141
 
 64
 
@@ -4760,7 +4762,7 @@ cooling networks or is delivered to companies that are engaged in the activities
 
 Taxation
 
-Annex 8141
+Annex 8142
 (Art. 45 para. 1)
 
 Calculation of the maximum available quantity
@@ -4788,7 +4790,7 @@ in 2013
 2. The quantity referred to in number 1 is reduced if an ETS company that produced
 its needed heat from fossil fuels draws the heat for the first time from a fossilthermal power plant under Article 22 of the CO2 Act.
 
-141
+142
 
 66
 
@@ -4799,7 +4801,7 @@ Revised in accordance with No II of the Ordinance of 8 Oct. 2014, in force since
 
 CO2 Ordinance
 
-Annex 9142
+Annex 9143
 (Art. 46 para. 1)
 
 Calculation of emission allowances to be allocated free of charge
@@ -4882,7 +4884,7 @@ Uncoated paperboard
 0.248
 0.237
 
-142
+143
 
 Revised in accordance with No II of the Ordinance of 8 Oct 2014, in force since 1 Dec.
 2014 (AS 2014 3293).
@@ -5041,10 +5043,10 @@ Adaptation factors
 3.1
 
 For sectors and subsectors that are not listed in the Annex to Decision
-2010/2/EU143, the quantities calculated in accordance with numbers 2 and 4
+2010/2/EU144, the quantities calculated in accordance with numbers 2 and 4
 are multiplied by the following of adaptation factors:
 
-143
+144
 
 2010/2/EU COMMISSION DECISION of 24 December 2009 determining, pursuant to
 Directive 2003/87/EC of the European Parliament and of the Council, a list of sectors and
@@ -5165,7 +5167,7 @@ Annex 10
 
 Motor fuels for which CO2 emissions must be compensated
 Customs tariff
-number144
+number145
 
 2710. 1211
 
@@ -5214,7 +5216,7 @@ at 15 °C
 at –161.5 °C
 at 0 °C, 1 bar
 
-144
+145
 
 SR 632.10 Annex
 
@@ -5293,13 +5295,13 @@ of 540 kg/m3
 
 CO2 Ordinance
 
-Annex 11145
+Annex 11146
 (Art. 94 para. 2)
 
 Tariff of the CO2 levy for thermal fuels:
 60 francs per tonne CO2
 Customs tariff
-number146
+number147
 
 Description
 
@@ -5385,18 +5387,18 @@ per 1000 kg
 
 190.20
 
-145
+146
 
 Amended by No II of the DETEC Ordinance of 7 Nov. 2013, in force since 1 Jan. 2014
 (AS 2013 3841).
-146 SR 632.10 Annex
+147 SR 632.10 Annex
 
 73
 
 641.711
 
 Customs tariff
-number146
+number147
 
 Taxation
 
