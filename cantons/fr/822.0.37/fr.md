@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.37"
 title: "Verordnung über die Referenztarife der Spitäler und Geburtshäuser"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/31610/fr"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/31612/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6502"
 format: "pdf"
 ---
@@ -59,13 +59,11 @@ Fribourg répertoriés dans la liste hospitalière
 fribourgeoise
 b) pour les autres prestations
 
-9 550.–
-10 600.–
+9 132.–
+10 350.–
 
 Art. 1a
-Le tarif de référence selon l’article 41 al. 1bis, 2e phr., LAMal pour les
-hospitalisations somatiques aiguës à la Aeskulap-Klinik, à Brunnen
-(Schwytz), est de 6596 francs par cas.
+…
 Art. 2
 1 Les tarifs de référence selon l’article 41 al. 1bis, 2e phr., LAMal pour les
 
@@ -75,45 +73,48 @@ Fr.
 
 a) réadaptation générale, générale de type neurologique et
 pulmonaire
-685.–
+675.–
 b) réadaptation gériatrique
-682.–
+675.–
 c) réadaptation cardio-vasculaire
 636.–
 d) réadaptation en paraplégie
-1 328.–
+1 343.–
 e) neuroréhabilitation intensive
 763.–
 f) autres formes de réadaptation
-673.–
+675.–
 g) soins palliatifs
-722.–
+675.–
 2 Le jour d’admission et tous les jours du séjour hospitalier, sans le jour de
 sortie et sans les jours entiers de congé, font partie de la durée du séjour
 (application des règles et définitions pour la facturation SwissDRG).
 Art. 3
 1 Les tarifs de référence selon l’article 41 al. 1bis, 2e phr., LAMal pour les
+
 hospitalisations psychiatriques sont des forfaits journaliers et sont fixés
 comme il suit :
+
 Fr.
-
-2
-
-Hôpitaux et maisons de naissance, tarifs de référence – O
 
 –
 
 psychiatrie
 
-822.0.37
 715.–
+
+2
+
+Hôpitaux et maisons de naissance, tarifs de référence – O
+
+822.0.37
 
 2 Le jour d’admission et tous les jours du séjour hospitalier, sans le jour de
 
 sortie et sans les jours entiers de congé, font partie de la durée du séjour
 (application des règles et définitions pour la facturation SwissDRG).
-
 Art. 4
+
 Le tarif de référence est un tarif maximal. Il est appliqué uniquement
 lorsque le tarif de l’hôpital ou de la maison de naissance hors canton est
 égal au tarif de référence ou lui est supérieur. Lorsque le tarif de
