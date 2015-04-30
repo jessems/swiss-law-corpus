@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "492.110"
 title: "Sprachenverordnung des Kantons Graubünden"
 lang: "rm"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/51374/rm"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/51377/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9749"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 492.110
 
 Ordinaziun da linguas dal chantun Grischun (OLing)
-dals 11-12-2007 (versiun dals 01-08-2014)
+dals 11-12-2007 (versiun dals 01-05-2015)
 
 sa basond sin l'art. 45 da la constituziun chantunala1)
 relaschada da la regenza ils 11 da december 2007
@@ -413,6 +413,28 @@ DG 492.100
 7
 
 492.110
+Art. 19a *
+Retschertga da datas
+1
+Sin dumonda da vischnancas che han – tar l'ultima retschertga da datas – surpassà
+respectivamain sutpassà la valur minimala tenor l'artitgel 16 alinea 2 da la lescha da
+linguas1) per fin a 10 puncts procentuals u che han surpassà quella da
+l'artitgel 16 alinea 3 da la lescha da linguas per fin a 10 puncts procentuals fa il
+chantun retschertgas da datas correspundentas en il senn d'ina retschertga cumplaina
+analogamain a l'artitgel 16 alinea 4 da la lescha da linguas.
+2
+En vischnancas ch'èn sa furmadas or da fusiuns da vischnancas monolinguas e/u
+plurilinguas cun vischnancas tudestgas ston las datas vegnir retschertgadas
+separadamain entaifer il perimeter da las anteriuras vischnancas. Las datas dastgan
+vegnir retschertgadas mo, sche tut las anteriuras vischnancas sa chattan entaifer las
+dimensiuns fixadas tenor l'alinea 1.
+3
+Ils custs per far ina retschertga da datas portan il chantun e la vischnanca petenta
+mintgamai per la mesadad.
+4
+Retschertgas da datas tenor l'alinea 1 dastgan vegnir repetidas il pli baud suenter 10
+onns.
+
 5. Disposiziuns finalas
 Art. 20
 Aboliziun dal dretg vertent
@@ -438,17 +460,22 @@ vischnanca ad in territori linguistic, procura il chantun ch'i vegnian fatgas en
 supplementaras en questa vischnanca.
 2
 Resalvà resta il relasch da regulaziuns chantunalas en il rom da la realisaziun
-definitiva da la nova lescha federala davart la dumbraziun federala dal pievel 1).
+definitiva da la nova lescha federala davart la dumbraziun federala dal pievel 2).
+1)
+2)
+
+8
+
+DG 492.100
+fegl uffizial federal 2007 4559
+
+492.110
 Art. 23
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur il 1. da schaner 2008.
 
-1)
-
-8
-
-fegl uffizial federal 2007 4559
+9
 
 492.110
 
@@ -458,29 +485,33 @@ Conclus
 22-12-2009
 22-12-2009
 14-01-2014
+24-03-2015
+
+10
 
 Entrada en vigur
 01-01-2008
 01-01-2010
 01-01-2010
 01-08-2014
+01-05-2015
 
 Element
 relasch
 Art. 5 al. 1, e)
 Art. 6
 Art. 16 al. 1
+Art. 19a
 
 Modificaziun
 emprima versiun
 midada
 revisiun totala
 midada
+integraziun
 
 Publicaziun en la CUL
--
-
-9
+2015-015
 
 492.110
 
@@ -490,26 +521,30 @@ relasch
 Art. 5 al. 1, e)
 Art. 6
 Art. 16 al. 1
-
-10
+Art. 19a
 
 Conclus
 11-12-2007
 22-12-2009
 22-12-2009
 14-01-2014
+24-03-2015
 
 Entrada en vigur
 01-01-2008
 01-01-2010
 01-01-2010
 01-08-2014
+01-05-2015
 
 Modificaziun
 emprima versiun
 midada
 revisiun totala
 midada
+integraziun
 
 Publicaziun en la CUL
--
+2015-015
+
+11

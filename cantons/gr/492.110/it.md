@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "492.110"
 title: "Sprachenverordnung des Kantons Graubünden"
 lang: "it"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/51374/it"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/51377/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9749"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 492.110
 
 Ordinanza sulle lingue del Cantone dei Grigioni (OCLing)
-del 11 dicembre 2007 (stato 1 agosto 2014)
+del 11 dicembre 2007 (stato 1 maggio 2015)
 
 emanata dal Governo l'11 dicembre 2007
 visto l'art. 45 della Costituzione cantonale1)
@@ -345,15 +345,31 @@ sottoposte al Governo per l'approvazione.
 2
 Nell'ambito della procedura di approvazione, il Governo esamina se sono state rispettate le direttive del diritto di rango superiore, in particolare lo svolgimento regolare della votazione popolare conformemente all'articolo 24 capoverso 2 della legge
 sulle lingue1).
+Art. 19a *
+Rilevamento di dati
+1
+Su richiesta di comuni che in occasione dell'ultimo rilevamento di dati si situavano
+fino a 10 punti percentuali al di sopra o al di sotto del valore soglia conformemente all'articolo 16 capoverso 2 della legge sulle lingue2) oppure superavano fino a 10
+punti percentuali quello conformemente all'articolo 16 capoverso 3 della legge sulle
+lingue, il Cantone procede a corrispondenti rilevamenti di dati nel senso di un rilevamento completo secondo l'articolo 16 capoverso 4 della legge sulle lingue.
+2
+Nei comuni risultati da aggregazioni di comuni monolingui e/o plurilingui con comuni di lingua tedesca, i dati vanno rilevati separatamente entro i perimetri dei co muni precedenti. Un rilevamento di dati può avvenire soltanto se tutti i comuni precedenti rientrano nelle fasce fissate conformemente al capoverso 1.
+3
+Le spese per lo svolgimento dei rilevamenti di dati sono a carico del Cantone e del
+comune richiedente, in ragione della metà ciascuno.
+4
+Rilevamenti di dati conformemente al capoverso 1 possono essere ripetuti al più
+presto dopo dieci anni.
 
 5. Disposizioni finali
 Art. 20
 Abrogazione del diritto previgente
 1
 Le direttive del Governo concernenti la traduzione di testi ufficiali in lingua italiana e romancia del 21 gennaio 1991 sono abrogate.
-
 1)
+2)
 
+CSC 492.100
 CSC 492.100
 
 7
@@ -394,27 +410,31 @@ Decisione
 22.12.2009
 22.12.2009
 14.01.2014
+24.03.2015
 
 Entrata in vigore
 01.01.2008
 01.01.2010
 01.01.2010
 01.08.2014
+01.05.2015
 
 Elemento
 atto normativo
 Art. 5 cpv. 1, e)
 Art. 6
 Art. 16 cpv. 1
+Art. 19a
 
 Cambiamento
 prima versione
 modifica
 revisione totale
 modifica
+introduzione
 
 Rimando AGS
--
+2015-015
 
 9
 
@@ -426,6 +446,7 @@ atto normativo
 Art. 5 cpv. 1, e)
 Art. 6
 Art. 16 cpv. 1
+Art. 19a
 
 10
 
@@ -434,18 +455,21 @@ Decisione
 22.12.2009
 22.12.2009
 14.01.2014
+24.03.2015
 
 Entrata in vigore
 01.01.2008
 01.01.2010
 01.01.2010
 01.08.2014
+01.05.2015
 
 Cambiamento
 prima versione
 modifica
 revisione totale
 modifica
+introduzione
 
 Rimando AGS
--
+2015-015
