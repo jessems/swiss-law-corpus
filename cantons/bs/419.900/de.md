@@ -3,19 +3,19 @@ jurisdiction: "BS"
 number: "419.900"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/17441/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/17443/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4022"
 format: "pdf"
 ---
 
-Anerk. von Ausbildungsabschlüssen: Interkant. Vereinbarung
+Anerkennung von Ausbildungsabschlüssen: Interkant. Vereinbarung
 
 419.900
 
 Interkantonale Vereinbarung über die Anerkennung von
 Ausbildungsabschlüssen 1)
-Vom 18. Februar 1993 (Stand 1. September 2014)
+Vom 18. Februar 1993 (Stand 1. Mai 2015)
 Art. 1.
 
 Zweck
@@ -44,7 +44,8 @@ Art. 3.
 
 Zusammenarbeit mit dem Bund 2)
 
-In den Bereichen, in denen sowohl der Bund wie die Kantone zuständig sind, sind gemeinsame Lösungen anzustreben.
+In den Bereichen, in denen sowohl der Bund wie die Kantone
+zuständig sind, sind gemeinsame Lösungen anzustreben.
 2
 Die Zusammenarbeit mit dem Bund erfolgt insbesondere in den Bereichen
 a)
@@ -147,7 +148,7 @@ die Qualifikation des Lehrpersonals.
 
 2
 
-Anerk. von Ausbildungsabschlüssen: Interkant. Vereinbarung
+Anerkennung von Ausbildungsabschlüssen: Interkant. Vereinbarung
 
 Art. 8.
 
@@ -261,7 +262,7 @@ Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen (e
 
 4
 
-Anerk. von Ausbildungsabschlüssen: Interkant. Vereinbarung
+Anerkennung von Ausbildungsabschlüssen: Interkant. Vereinbarung
 
 419.900
 
@@ -368,7 +369,7 @@ Im Namen der Schweizerischen Konferenz
 
 6
 
-Anerk. von Ausbildungsabschlüssen: Interkant. Vereinbarung
+Anerkennung von Ausbildungsabschlüssen: Interkant. Vereinbarung
 
 419.900
 
@@ -379,13 +380,13 @@ Die Änderungen vom 16. Juni 2005 sind am 1. Januar 2008 in Kraft getreten.
 
 7
 
-Anerk. von Ausbildungsabschlüssen: Interkant. Vereinbarung
+Anerkennung von Ausbildungsabschlüssen: Interkant. Vereinbarung
 
 Anhang
 
 419.900
 
-Anhang 1)
+Anhang1)
 
 Anhang gemäss Artikel 12ter Absatz 1 IKV:
 
@@ -396,7 +397,7 @@ Bachelor/Master of Science FH in Ergotherapie
 Bachelor of Science FH in Hebamme
 Bachelor/Master of Science FH in Physiotherapie
 Bachelor/Master of Science FH in Pflege/Master of Science in
-Nursing 2)
+Nursing2)
 Bachelor of Science FH in Optometrie
 Augenoptikerin und Augenoptiker HFP
 Aktivierungsfachfrau und Aktivierungsfachmann HF
@@ -406,24 +407,23 @@ Dentalhygienikerin und Deantalhygieniker HF
 Drogistin und Drogist HF
 Fachfrau und Fachmann für medizinisch-technische Radiologie
 HF/Bachelor of Science HES-SO en technique en radiologie
-médicale 3)
+médicale3)
 Fachfrau und Fachmann Operationstechnik HF
 Orthoptistin und Orthoptist HF
 Pflegefachfrau und Pflegefachmann HF
 Podologin und Podologe HF
 Rettungssanitäterin und Rettungssanitäter HF
-Augenoptikerin und Augenoptiker EFZ
+Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
 Medizinische Masseurin und medizinischer Masseur mit eidg.
 Fachausweis
 
 1)
-
-Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren vom 26. Juni 2014; Inkrafttreten per 1. September
-2014.
+Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren vom 9. April 2015; Inkrafttreten per 1. Mai 2015.
 2)
 Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
 3)
 Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z. Zt.
 ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener
 Studiengang.
+
 1
