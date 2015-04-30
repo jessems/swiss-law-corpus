@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "648.11"
 title: "Ordonnance d'exécution concernant l'impôt fédéral direct"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/47800/fr"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/47802/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8998"
 format: "pdf"
 ---
@@ -154,9 +154,8 @@ Il dénonce au juge pénal, avec l’accord du Service des contributions, les
 délits fiscaux et représente l'Etat dans la procédure (art. 188, al. 1, LIFD).
 3
 
-La poursuite des délits fiscaux est réglée conformément à la loi
-d'organisation judiciaire4) et au Code de procédure pénale de la République et
-Canton du Jura5).
+La poursuite des délits fiscaux se déroule conformément au Code de
+procédure pénale suisse4).5)
 4. Recettes et
 Administrations
 de district
@@ -257,7 +256,7 @@ l'impôt fédéral direct.
 1bis
 
 Les décisions de la Commission cantonale des recours en matière
-d'impôts sont sujettes à recours à la Chambre administrative (art. 145 LIFD).7)
+d'impôts sont sujettes à recours à la Cour administrative13) (art. 145 LIFD).7)
 4
 
 648.11
@@ -297,6 +296,7 @@ Le chancelier : Sigismond Jacquod
 3)
 4)
 5)
+
 6)
 7)
 8)
@@ -304,8 +304,9 @@ Le chancelier : Sigismond Jacquod
 RS 642.11
 RSJU 101
 RS 642.118.2
-RSJU 181.1
-RSJU 321.1
+RS 312.0
+Nouvelle teneur selon le ch. l de l'ordonnance du 17 mars 2015, en vigueur depuis le
+1er mai 2015
 RSJU 214.431
 Introduit par le ch. l de l'ordonnance du 4 mai 2004
 Nouvelle teneur selon le ch. l de l'ordonnance du 29 octobre 2013, en vigueur depuis le
@@ -325,5 +326,8 @@ RS 642.121
 RSJU 641.741
 12)
 RSJU 641.11
+13)
+Nouvelle dénomination selon l'article 75, alinéa 2, de la loi d'organisation judiciaire, en
+vigueur depuis le 1er janvier 2011 (RSJU 181.1)
 
 6
