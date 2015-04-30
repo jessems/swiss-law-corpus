@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20150101-de-pdf-a.pdf"
+version: "2015-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20150501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20150501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 641.711
 
 (CO2-Verordnung)
-vom 30. November 2012 (Stand am 1. Januar 2015)
+vom 30. November 2012 (Stand am 1. Mai 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf das CO2-Gesetz vom 23. Dezember 20111 (CO2-Gesetz),
@@ -58,16 +58,6 @@ Stickstofftrifluorid (NF3).
 
 lente (CO2eq) umgerechnet. Die Werte sind in Anhang 1 aufgeführt.
 
-AS 2012 7005
-1
-SR 641.71
-
-1
-
-641.711
-
-Steuern
-
 2. Abschnitt: Begriffe
 Art. 2
 Im Sinne dieser Verordnung bedeuten:
@@ -77,9 +67,24 @@ Personenwagen: Personenwagen nach Artikel 11 Absatz 2 Buchstabe a der
 Verordnung vom 19. Juni 19952 über die technischen Anforderungen an
 Strassenfahrzeuge (VTS), wobei der Zustand bei der definitiven Zulassung
 zum Verkehr massgebend ist; nicht als Personenwagen gelten:
-1. beschussgeschützte Fahrzeuge nach Anlage 2 von Anhang XI der
+
+AS 2012 7005
+1
+SR 641.71
+2
+SR 741.41
+
+1
+
+641.711
+1.
+2.
+
+Steuern
+
+beschussgeschützte Fahrzeuge nach Anlage 2 von Anhang XI der
 Richtlinie 2007/46/EG3, und
-2. Fahrzeuge mit bewilligten Plätzen für den Transport von Personen in
+Fahrzeuge mit bewilligten Plätzen für den Transport von Personen in
 Behindertenfahrstühlen;
 
 b.
@@ -126,12 +131,11 @@ im Sektor Industrie: höchstens 93 Prozent der Emissionen des Jahres 1990.
 Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
 (UVEK) nach Anhörung der Kantone und der betroffenen Kreise dem Bundesrat
 weitere Massnahmen.
-2
+
 3
 
 2
 
-SR 741.41
 Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. Sept. 2007 zur
 Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für
 diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert
@@ -168,7 +172,8 @@ Genehmigungsschreiben für Projekte
 
 für ein Projekt zur Emissionsverminderung im Ausland Emissionsminderungszertifikate erhalten möchte, kann das nach den Regeln von Artikel 6 Absatz 3
 oder von Artikel 12 Absatz 5 des Protokolls von Kyoto vom 11. Dezember 19978
-zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (Kyoto-Protokoll) dafür notwendige Genehmigungsschreiben beim Bundesamt für Umwelt (BAFU) beantragen.
+zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (Kyoto-Protokoll) dafür notwendige Genehmigungsschreiben beim Bundesamt für
+Umwelt (BAFU) beantragen.
 2 Das BAFU stellt das Genehmigungsschreiben aus, wenn die Voraussetzung nach
 
 Artikel 4 Absatz 2 Buchstabe b erfüllt ist.
@@ -198,6 +203,7 @@ Anhang 3 dies nicht ausschliesst;
 b.
 
 das Projekt oder die Vorhaben des Programms:
+1. ohne den Erlös aus dem Verkauf der Bescheinigungen nicht wirtschaftlich wären,
 
 Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
 (AS 2014 3293).
@@ -213,13 +219,11 @@ Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
 3
 
 641.711
-1.
 2.
 3.
 
 Steuern
 
-ohne den Erlös aus dem Verkauf der Bescheinigungen nicht wirtschaftlich wären,
 mindestens dem Stand der Technik entsprechen, und
 Massnahmen vorsehen, die, gemessen an der Referenzentwicklung
 nach Artikel 6 Absatz 2 Buchstabe d, zu einer zusätzlichen Emissionsverminderung führen;
@@ -275,16 +279,12 @@ Validierung von Projekten und Programmen
 1 Wer für ein Projekt oder ein Programm zur Emissionsverminderung Bescheinigun-
 
 gen beantragen möchte, muss dieses durch eine vom BAFU zugelassene Validierungsstelle auf eigene Kosten validieren lassen.
-
-4
-
-641.711
-
-CO2-Verordnung
-
 2 Der Validierungsstelle ist eine Beschreibung des Projekts oder des Programms
 
 einzureichen. Diese muss Angaben enthalten über:
+
+4
+
 a.
 
 die Massnahmen zur Emissionsverminderung;
@@ -292,6 +292,10 @@ die Massnahmen zur Emissionsverminderung;
 b.
 
 die eingesetzten Technologien;
+
+641.711
+
+CO2-Verordnung
 
 c.
 
@@ -359,12 +363,6 @@ das Programm für die Ausstellung von Bescheinigungen geeignet ist.
 hungsweise des Programms (Kreditierungsperiode).
 3 Für Vorhaben von Programmen werden keine Bescheinigungen ausgestellt, wenn:
 
-5
-
-641.711
-
-Steuern
-
 a.
 
 eine Änderung massgebender gesetzlicher Bestimmungen dazu führt, dass
@@ -375,13 +373,17 @@ b.
 
 die für die Ausstellung von Bescheinigungen geltend gemachten Emissionsverminderungen auf die Umsetzung der Massnahmen nach Buchstabe a zurückzuführen sind; und
 
-c.
+5
 
-mit der Umsetzung der Vorhaben erst nach dem Inkrafttreten der Änderung
-der gesetzlichen Bestimmungen begonnen wurde.
+641.711
+c.
 
 Art. 8a
 
+Steuern
+
+mit der Umsetzung der Vorhaben erst nach dem Inkrafttreten der Änderung
+der gesetzlichen Bestimmungen begonnen wurde.
 Verlängerung der Kreditierungsperiode
 
 1 Die Kreditierungsperiode wird um jeweils drei weitere Jahre verlängert, wenn der
@@ -424,13 +426,6 @@ Ausstellung der Bescheinigungen
 1 Das BAFU entscheidet gestützt auf den Monitoringbericht und den dazugehörigen
 
 Verifizierungsbericht über die Ausstellung der Bescheinigungen.
-
-6
-
-641.711
-
-CO2-Verordnung
-
 2 Bei Projekten werden Bescheinigungen im Umfang der Emissionsverminderungen
 
 ausgestellt, die bis zum Ende der Kreditierungsperiode nachweislich erzielt wurden.
@@ -441,6 +436,12 @@ betreffenden Vorhabens während der Kreditierungsperiode begonnen wurde.
 4 Emissionsverminderungen, die auf nichtrückzahlbare Geldleistungen von Bund,
 
 Kantonen oder Gemeinden zur Förderung erneuerbarer Energien, der Energieeffizienz oder des Klimaschutzes zurückzuführen sind, werden dem Gesuchsteller nur
+6
+
+641.711
+
+CO2-Verordnung
+
 bescheinigt, wenn dieser nachweist, dass das zuständige Gemeinwesen die Emissionsverminderungen nicht anderweitig geltend macht. Nicht bescheinigt werden
 Emissionsverminderungen, die auf die Ausrichtung von Mitteln aus dem Zuschlag
 nach Artikel 15b des Energiegesetzes vom 26. Juni 199810 zurückzuführen sind.
@@ -568,7 +569,8 @@ worden ist;
 
 b.
 
-das Unternehmen jährlich bis zum 31. Mai einen Monitoringbericht nach Artikel 72 einreicht;
+das Unternehmen jährlich bis zum 31. Mai einen Monitoringbericht nach
+Artikel 72 einreicht;
 
 c.
 
@@ -2015,7 +2017,7 @@ Registerführung
 1 Das BAFU führt das Emissionshandelsregister elektronisch und protokolliert alle
 
 Transaktionen und Versteigerungsgebote.
-2 Es stellt sicher, dass anhand der Protokolle die Transaktionen und Versteigungs-
+2 Es stellt sicher, dass anhand der Protokolle die Transaktionen und Versteigerungs-
 
 gebote jederzeit nachvollzogen werden können.
 
@@ -2417,7 +2419,8 @@ Unternehmens den Reduktionspfad wegen einer wesentlichen und dauerhaften
 
 a.
 
-in drei aufeinanderfolgenden Jahren um mindestens 10 Prozent pro Jahr; oder
+in drei aufeinanderfolgenden Jahren um mindestens 10 Prozent pro Jahr;
+oder
 
 b.
 
@@ -3980,12 +3983,13 @@ Die Änderung kann unter AS 2012 7005 konsultiert werden.
 55
 
 641.711
-Art. 139
 
 Steuern
 
-Übertragung nicht verwendeter Emissionsminderungszertifikate
-aus dem Zeitraum 2008–2012123
+Art. 139
+
+Übertragung nicht verwendeter Emissionsminderungszertifikate aus
+dem Zeitraum 2008–2012123
 
 1 EHS-Unternehmen,
 
@@ -4151,8 +4155,8 @@ es in der vom BAFU geführten Datenbank ausgestellt hat, bis zum 30. Juni 2015 i
 Emissionshandelsregister.
 Art. 146b
 
-Emissionsminderungszertifikate, die nicht mehr
-ins Emissionshandelsregister eingetragen werden können
+Emissionsminderungszertifikate, die nicht mehr ins
+Emissionshandelsregister eingetragen werden können
 
 1 Emissionsminderungszertifikate nach Artikel 60 Absatz 3, die vor dem Inkraft-
 
@@ -4380,8 +4384,8 @@ CO2-Verordnung
 Anhang 3133
 (Art. 5 Abs. 1 Bst. a)
 
-Emissionsverminderungen im Inland,
-für die keine Bescheinigungen ausgestellt werden
+Emissionsverminderungen im Inland, für die keine
+Bescheinigungen ausgestellt werden
 Für ein Projekt oder Programm zur Emissionsverminderung im Inland werden keine
 Bescheinigungen ausgestellt, wenn die Emissionsverminderungen erzielt werden
 durch:
@@ -4427,7 +4431,6 @@ Anhang 4
 
 Berechnung der massgebenden CO2-Emissionen von
 Personenwagen ohne Angaben nach Artikel 24 oder 25 Absatz 1
-
 1
 
 Berechnung der massgebenden CO2-Emissionen
@@ -4456,16 +4459,21 @@ CO2 = 0,108 m – 11,371
 
 Dieselmotor und automatisches Getriebe:
 CO2 = 0,116 m – 6,432
-CO2:
-m:
-p:
 
 2
 
+CO2:
+
 kombinierte Masse der CO2-Emissionen in g/km
+
+m:
+
 Leergewicht des Personenwagens nach Artikel 7 VTS136 über die
 technischen Anforderungen an Strassenfahrzeuge in fahrbereitem
 Zustand in kg
+
+p:
+
 Motorhöchstleistung in kW
 
 Rundung der CO2-Masse
@@ -4491,15 +4499,13 @@ Code «m?» gemäss Liste der Abkürzungen des ASTRA.
 CO2-Verordnung
 
 641.711
-Anhang 5
+Anhang 5137
 (Art. 28 Abs. 1)
 
 Berechnung der Zielvorgabe
-
 1
 
-Berechnung der Zielvorgabe für Kleinimporteure
-und Hersteller
+Berechnung der Zielvorgabe für Kleinimporteure und Hersteller
 
 Die Zielvorgabe für Kleinimporteure und Hersteller wird anhand der folgenden
 Formel für jeden Personenwagen einzeln berechnet:
@@ -4516,7 +4522,7 @@ a:
 
 0,0457 (Steigung der Zielwertgerade)
 
-m: Leergewicht des Personenwagens nach Artikel 7 VTS137 über die technischen Anforderungen an Strassenfahrzeuge in fahrbereitem Zustand in kg
+m: Leergewicht des Personenwagens nach Artikel 7 VTS138 über die technischen Anforderungen an Strassenfahrzeuge in fahrbereitem Zustand in kg
 Mi,t: durchschnittliches Leergewicht der im Referenzjahr erstmals in Verkehr gesetzten Personenwagen des Importeurs i in kg
 Mt-2:durchschnittliches Leergewicht der in der Schweiz im vorletzten Kalenderjahr vor dem Referenzjahr erstmals in Verkehr gesetzten Personenwagen in
 kg
@@ -4542,9 +4548,15 @@ Das durchschnittliche Leergewicht betrug im Jahr:
 
 1492 kg
 
+2014
+
+1507 kg
+
 137
 
-SR 741.41
+Bereinigt gemäss Ziff. I der V vom UVEK vom 9. Mai 2014 (AS 2014 1103) und
+5. März 2015, in Kraft seit 1. Mai 2015 (AS 2015 1043).
+138 SR 741.41
 
 63
 
@@ -4552,7 +4564,7 @@ SR 741.41
 
 Steuern
 
-Anhang 6138
+Anhang 6139
 (Art. 40 Abs. 1)
 
 Zur Teilnahme am EHS verpflichtete Unternehmen
@@ -4564,7 +4576,7 @@ Verbrennung von fossilen oder teilweise fossilen Energieträgern mit einer
 Gesamtfeuerungswärmeleistung von über 20 MW; ausgenommen ist die
 Verbrennung von fossilen oder teilweise fossilen Energieträgern in ortsfesten Anlagen, deren Hauptzweck die Entsorgung von Siedlungsabfällen
 nach Artikel 3 Absatz 1 der Technischen Verordnung vom 10. Dezember
-1990139 über Abfälle ist;
+1990140 über Abfälle ist;
 
 2.
 
@@ -4607,11 +4619,11 @@ Produktionskapazität von über 50 t pro Tag;
 11. Herstellung von Kalk oder Brennen von Dolomit oder Magnesit in Drehrohröfen oder in anderen Öfen mit einer installierten Produktionskapazität
 von über 50 t pro Tag;
 
-138
+139
 
 Bereinigt gemäss Ziff. II der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
 (AS 2014 3293).
-139 SR 814.600
+140 SR 814.600
 
 64
 
@@ -4649,7 +4661,7 @@ pro Tag;
 
 Steuern
 
-Anhang 7140
+Anhang 7141
 (Art. 42 Abs. 1 Bst. a, 66 Abs. 1 Bst. a und b und 66 Abs. 3 Bst. a und b)
 
 Tätigkeiten, die zur Teilnahme am EHS oder zur
@@ -4705,8 +4717,9 @@ Werkstätten und Schlossereien;
 14. Herstellung von Heizkörpern, Schmiede- und Stanzteilen, Drahtwaren, Ketten und Federn;
 15. Herstellung von Generatoren, Transformatoren, elektrischen Haushaltgeräten und elektrischen Drähten und Kabeln;
 16. Herstellung von Uhren;
-
-140
+17. Herstellung von Maschinen für Tätigkeiten nach den Ziffern 1–16, von
+Pumpen, Kompressoren, Automobilen, sonstigen Fahrzeugen und Motoren;
+141
 
 66
 
@@ -4717,8 +4730,6 @@ CO2-Verordnung
 
 641.711
 
-17. Herstellung von Maschinen für Tätigkeiten nach den Ziffern 1–16, von
-Pumpen, Kompressoren, Automobilen, sonstigen Fahrzeugen und Motoren;
 18. Betrieb von Bädern, Kunsteisbahnen, touristisch genutzten Hotels und
 dampfbetriebenen Schiffen;
 19. Lagerbetrieb in Verteilzentralen;
@@ -4734,7 +4745,7 @@ Ziffern 1–19 und 21 ausüben;
 
 Steuern
 
-Anhang 8141
+Anhang 8142
 (Art. 45 Abs. 1)
 
 Berechnung der maximal zur Verfügung stehenden Menge
@@ -4743,15 +4754,18 @@ der Emissionsrechte
 stehende Menge der Emissionsrechte wird wie folgt berechnet:
 Capi = [∑ ØFZ + ∑ ØEmissionen ] * [1 – (i-2010) * 0.0174]
 Capi
-∑ ØFZ:
-
-∑ ØEmissionen:
 
 Emissionsobergrenze für das Jahr i
+
+∑ ØFZ:
+
 Summe der im Durchschnitt im Zeitraum 2008–2012 jährlich
 zugeteilten Emissionsrechte der ortsfesten Anlagen, die bereits
 in den Jahren 2008–2012 im EHS berücksichtigt wurden und ab
 2013 weiterhin im EHS berücksichtigt werden
+
+∑ ØEmissionen:
+
 Summe der im Durchschnitt im Zeitraum 2009–2011 jährlich
 ausgestossenen Treibhausgase in Bezug auf die ortsfesten Anlagen und die Treibhausgasemissionen, die ab 2013 neu im EHS
 berücksichtigt werden
@@ -4760,7 +4774,7 @@ berücksichtigt werden
 benötigte Wärme, die es aus fossilen Energieträgern erzeugt hat, neu von einem
 fossil-thermischen Kraftwerk nach Artikel 22 des CO2-Gesetzes bezieht.
 
-141
+142
 
 68
 
@@ -4771,11 +4785,10 @@ Bereinigt gemäss Ziff. II der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
 
 CO2-Verordnung
 
-Anhang 9142
+Anhang 9143
 (Art. 46 Abs. 1 und 46c Abs. 3)
 
 Berechnung der kostenlos zugeteilten Emissionsrechte
-
 1
 
 Benchmarks
@@ -4788,8 +4801,7 @@ Produkt
 
 Produktbenchmark
 (Anzahl Emissionsrechte
-pro Tonne hergestellter
-Produkte)
+pro Tonne hergestellterProdukte)
 
 Koks
 Eisenerzsinter
@@ -4820,6 +4832,8 @@ Ungestrichenes Feinpapier
 Gestrichenes Feinpapier
 Tissuepapier
 Testliner und Fluting
+Ungestrichener Karton
+Gestrichener Karton
 
 0,286
 0,171
@@ -4850,8 +4864,10 @@ Testliner und Fluting
 0,318
 0,334
 0,248
+0,237
+0,273
 
-142
+143
 
 Bereinigt gemäss Ziff. II der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
 (AS 2014 3293).
@@ -4866,11 +4882,8 @@ Produkt
 
 Produktbenchmark
 (Anzahl Emissionsrechte
-pro Tonne hergestellter
-Produkte)
+pro Tonne hergestellterProdukte)
 
-Ungestrichener Karton
-Gestrichener Karton
 Salpetersäure
 Adipinsäure
 Vinylchloridmonomer (VCM)
@@ -4893,8 +4906,6 @@ Wasserstoff
 Synthesegas
 Ethylenoxid und Ethylenglycole
 
-0,237
-0,273
 0,302
 2,79
 0,204
@@ -5010,9 +5021,9 @@ Anpassungsfaktoren
 3.1
 
 Für Sektoren und Teilsektoren, die nicht im Anhang des Beschlusses
-2010/2/EU143 aufgeführt sind, werden die nach den Ziffern 2 und 4 berechneten Mengen mit den folgenden Anpassungsfaktoren multipliziert:
+2010/2/EU144 aufgeführt sind, werden die nach den Ziffern 2 und 4 berechneten Mengen mit den folgenden Anpassungsfaktoren multipliziert:
 
-143
+144
 
 Beschluss 2010/2/EU der Kommission vom 24. Dezember 2009 zur Festlegung eines
 Verzeichnisses der Sektoren und Teilsektoren, von denen angenommen wird, dass sie einem erheblichen Risiko einer Verlagerung von CO2-Emissionen ausgesetzt sind, gemäss
@@ -5050,8 +5061,8 @@ des Wärmebezügers massgebend.
 
 4
 
-Besondere Anpassungsfaktoren bei mit Brennstoffen und
-Strom betriebenen Produktionsprozessen
+Besondere Anpassungsfaktoren bei mit Brennstoffen und Strom
+betriebenen Produktionsprozessen
 
 4.1
 
@@ -5063,25 +5074,21 @@ MWh abgezogen.
 Die Menge der jährlich kostenlos zugeteilten Emissionsrechte wird in diesen
 Fällen wie folgt berechnet:
 Zuteilungi = (Edirekt/(Edirekt+Eindirekt))*BM * AR * AFi * SKFi
+Zuteilungi Zuteilung im Jahr i
 
 72
 
-Zuteilungi
-
-Zuteilung im Jahr i
-
 Edirekt
 
-Direkte Emissionen innerhalb des entsprechenden Zuteilungselements mit Produktbenchmark in der gewählten
-Bezugsperiode. Darin enthalten sind die Emissionen aus der
-innerhalb des Zuteilungselements konsumierten Wärme, die
-direkt von anderen EHS-Unternehmen bezogen wurde.
+Direkte Emissionen innerhalb des entsprechenden Zuteilungselements mit Produktbenchmark in der gewählten Bezugsperiode. Darin enthalten sind die Emissionen aus der innerhalb des
+Zuteilungselements konsumierten Wärme, die direkt von anderen EHS-Unternehmen bezogen wurde.
 
 Eindirekt
 
-Indirekte Emissionen aus der innerhalb des entsprechenden
-Zuteilungselements mit Produktbenchmark konsumierten
-Wärme, die von Dritten ausserhalb des EHS bezogen wurde, sowie aus dem innerhalb des Zuteilungselements konsumierten Strom in der gewählten Bezugsperiode.
+Indirekte Emissionen aus der innerhalb des entsprechenden Zuteilungselements mit Produktbenchmark konsumierten Wärme,
+die von Dritten ausserhalb des EHS bezogen wurde, sowie aus
+dem innerhalb des Zuteilungselements konsumierten Strom in
+der gewählten Bezugsperiode.
 
 BM
 
@@ -5146,14 +5153,14 @@ Anhang 10
 (Art. 86 Abs. 1 und 89 Abs. 2)
 
 Treibstoffe, deren CO2-Emissionen kompensiert werden müssen
-Zolltarifnummer144
+Zolltarifnummer145
 
 Warenbezeichnung
 
 Emissionsfaktor
 t CO2 je 1000 kg
 
-2710. 1211
+2710.1211
 
 Benzin und seine
 Fraktionen, ohne
@@ -5162,55 +5169,49 @@ Flugbenzin
 
 3.14
 
-2710. 1911
+2710.1911
 
 Petroleum, inkl.
 Flugpetrol
 
 3.15
 
-2710. 1912
+2710.1912
 
 Dieselöl
 
 3.15
 
-2711. 1110
+2711.1110
 
 Erdgas verflüssigt
 
 2.56
 
-2711. 2110
+2711.2110
 
-Erdgas in gasförmigem Zustand
-
+Erdgas in
 2.56
+gasförmigem Zustand
 
-LPG (Butan,
-Propan)
-
-3.01
-
-ex 2710. 1211
+ex 2710.1211
 
 ex 2711
 
+LPG (Butan, Propan) 3.01
+
 *
-**
-***
-
 bei 15 °C
-bei –161.5 °C
-bei 0 °C, 1 bar
+** bei –161.5 °C
+*** bei 0 °C, 1 bar
 
-144
-
-SR 632.10 Anhang
+145
 
 74
 
 3.17
+
+SR 632.10 Anhang
 
 Emissionsfaktor
 t CO2 je TJ
@@ -5276,15 +5277,16 @@ von 0.793 kg/m3
 bei einer Dichte*
 von 540 kg/m3
 
+641.711
+
 CO2-Verordnung
 
-641.711
-Anhang 11145
+Anhang 11146
 (Art. 94 Abs. 2)
 
 Tarif der CO2-Abgabe auf Brennstoffen:
 60 Franken pro Tonne CO2
-Zolltarifnummer146
+Zolltarifnummer147
 
 Warenbezeichnung
 
@@ -5293,10 +5295,13 @@ Fr.
 je 1000 kg
 
 2701.
+
+1900
+
 1100
 1200
-1900
 2000
+
 2702.
 
 1000
@@ -5313,8 +5318,8 @@ aus Steinkohle:
 Braunkohle, auch agglomeriert, ausgenommen Jett:
 – Braunkohle, auch in Pulverform, aber nicht agglomeriert
 – Braunkohle, agglomeriert
-Koks und Schwelkoks, aus Steinkohle, Braunkohle oder
-Torf, auch agglomeriert; Retortenkohle
+Koks und Schwelkoks, aus Steinkohle, Braunkohle oder Torf,
+auch agglomeriert; Retortenkohle
 
 141.60
 141.60
@@ -5338,13 +5343,12 @@ Erdöle oder Öle aus bituminösen Mineralien, andere als rohe
 Öle; anderweit weder genannte noch inbegriffene Zubereitungen mit einem Gewichtsanteil an Erdölen oder Ölen aus
 bituminösen Mineralien von 70 % oder mehr, in denen diese
 Öle den wesentlichen Bestandteil bilden; Ölabfälle:
-– Erdöle oder Öle aus bituminösen Mineralien (andere als
-rohe Öle) und anderweit weder genannte noch inbegriffene
+– Erdöle oder Öle aus bituminösen Mineralien (andere als rohe
+Öle) und anderweit weder genannte noch inbegriffene
 Zubereitungen mit einem Gewichtsanteil an Erdölen oder
-Ölen aus bituminösen Mineralien von 70 % oder mehr,
-in denen diese Öle den wesentlichen Bestandteil bilden,
-andere als solche die Biodiesel enthalten und andere
-als Ölabfälle:
+Ölen aus bituminösen Mineralien von 70 % oder mehr, in
+denen diese Öle den wesentlichen Bestandteil bilden, andere
+als solche die Biodiesel enthalten und andere als Ölabfälle:
 – – Leichtöle und Zubereitungen:
 – – – zu andern Zwecken:
 – – – – Benzin und seine Fraktionen
@@ -5367,11 +5371,11 @@ je 1000 kg
 
 190.20
 
-145
+146
 
 Fassung gemäss Ziff. II der V des UVEK vom 7. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3841).
-146 SR 632.10 Anhang
+147 SR 632.10 Anhang
 
 75
 
@@ -5411,8 +5415,8 @@ bei 15 °C
 1490
 1990
 
-– Erdöle oder Öle aus bituminösen Mineralien (andere als
-rohe Öle) und anderweit weder genannte noch inbegriffene
+– Erdöle oder Öle aus bituminösen Mineralien (andere als rohe
+Öle) und anderweit weder genannte noch inbegriffene
 Zubereitungen mit einem Gewichtsanteil an Erdölen oder
 Ölen aus bituminösen Mineralien von 70 % oder mehr, in
 denen diese Öle den wesentlichen Bestandteil bilden,
