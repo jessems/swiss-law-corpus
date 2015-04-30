@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.37"
 title: "Verordnung über die Referenztarife der Spitäler und Geburtshäuser"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/31610/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/31612/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6502"
 format: "pdf"
 ---
@@ -56,42 +56,40 @@ des Kantons Freiburg der Freiburger Spitalliste erbracht
 werden können
 b) für alle übrigen Leistungen
 
-9 550.–
-10 600.–
+9 132.–
+10 350.–
 
 Art. 1a
-Der Referenztarif gemäss Artikel 41 Abs. 1bis, 2. Satz, KVG für
-akutsomatische Spitalaufenthalte in der Aeskulap-Klinik in Brunnen
-(Schwyz) beträgt 6596 Franken pro Fall.
+…
 Art. 2
 1 Die Referenztarife gemäss Artikel 41 Abs. 1bis, 2. Satz, KVG für nicht
+
 akute somatische Spitalaufenthalte sind Tagespauschalen und werden wie
 folgt festgesetzt:
+
 Fr.
 
 a) Allgemeine Rehabilitation, allgemeine
 Neurorehabilitation und respiratorische Rehabilitation
-685.–
+675.–
 b) Geriatrische Rehabilitation
-682.–
+675.–
 c) Kardiovaskuläre Rehabilitation
 636.–
 d) Rehabilitation von Paraplegikern
-1 328.–
+1 343.–
 e) Intensive Neurorehabilitation
 763.–
 f) Andere Formen der Rehabilitation
-673.–
+675.–
 g) Palliativpflege
-722.–
+675.–
 2 Der Eintrittstag sowie jeder weitere Tag des Spitalaufenthalts, ohne
 Austrittstag und ohne vollständige Urlaubstage, werden bei der
 Aufenthaltsdauer mitgezählt (Anwendung der Regeln und Definitionen zur
 Fallabrechnung unter SwissDRG).
 Art. 3
-1
-
-Die Referenztarife gemäss Artikel 41 Abs. 1bis, 2. Satz, KVG für
+1 Die Referenztarife gemäss Artikel 41 Abs. 1bis, 2. Satz, KVG für
 psychiatrische Spitalaufenthalte sind Tagespauschalen und werden wie
 folgt festgesetzt:
 Fr.
@@ -102,6 +100,8 @@ Psychiatrie
 715.–
 Der Eintrittstag sowie jeder weitere Tag des Spitalaufenthalts, ohne
 Austrittstag und ohne vollständige Urlaubstage, werden bei der
+Aufenthaltsdauer mitgezählt (Anwendung der Regeln und Definitionen zur
+Fallabrechnung unter SwissDRG).
 2
 
 2
@@ -110,8 +110,6 @@ Spitäler und Geburtshäuser, Referenztarife – V
 
 822.0.37
 
-Aufenthaltsdauer mitgezählt (Anwendung der Regeln und Definitionen zur
-Fallabrechnung unter SwissDRG).
 Art. 4
 Der Referenztarif ist ein Höchsttarif. Er wird nur dann angewandt, wenn
 der Tarif des ausserkantonalen Spitals oder Geburtshauses mindestens hoch
