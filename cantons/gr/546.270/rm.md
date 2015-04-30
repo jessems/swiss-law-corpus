@@ -3,16 +3,17 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "rm"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/44457/rm"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/44460/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
 
 546.270
 
-Disposiziuns executivas tar la lescha chantunala da sustegn
-dals 08-11-2005 (versiun dals 01-08-2013)
+Disposiziuns executivas tar la lescha chantunala da
+sustegn * (DEtLS)
+dals 08-11-2005 (versiun dals 01-05-2015)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) e sin l'art. 18 da la lescha
 chantunala da sustegn2)
@@ -262,6 +263,21 @@ disposiziuns executivas.
 4
 
 546.270
+Art. 10c *
+Persunas cun permissiun da dimora curta
+1
+Persunas che han ina permissiun da dimora curta survegnan da la vischnanca
+exclusivamain l'agid d'urgenza tenor l'artitgel 12 da la constituziun federala. Ultra da
+quai n'exista nagin dretg da survegnir agid social.
+2
+Sch'il viadi da return è pussaivel ord vista medicinala, sa restrenscha l'agid
+d'urgenza al sustegn tar il return en il stadi da domicil, da segiurn u d'origin.
+3
+Questa disposiziun vala er per persunas che tschertgan lavur tenor l'artitgel 2 alinea
+1 agiunta I tar la cunvegna dals 21 da zercladur 1999 tranter la confederaziun svizra
+e la communitad europeica cun ses stadis commembers davart la libra circulaziun da
+persunas1) e tenor l'artitgel 2 alinea 1 agiunta K supplement 1 tar la convenziun dals
+4 da schaner 1960 per la fundaziun da l'associaziun europeica da commerzi liber 2).
 Art. 11
 Reducziun da prestaziuns da sustegn
 1
@@ -292,6 +308,12 @@ Questas disposiziuns executivas entran en vigur il 1. da schaner 2006.
 Ils cas da sustegn pendents ston vegnir liquidads tenor questas disposiziuns
 executivas a partir dal 1. da mars 2006.
 
+1)
+2)
+
+CS 0.142.112.681
+CS 0.632.31
+
 5
 
 546.270
@@ -313,6 +335,8 @@ Conclus
 06-11-2012
 18-06-2013
 18-06-2013
+14-04-2015
+14-04-2015
 
 6
 
@@ -332,6 +356,8 @@ Entrada en vigur
 01-01-2013
 01-08-2013
 01-08-2013
+01-05-2015
+01-05-2015
 
 Element
 relasch
@@ -349,6 +375,8 @@ Art. 10b al. 1
 Art. 3
 Art. 9a al. 1
 Art. 9a al. 2
+titel dal relasch
+Art. 10c
 
 Modificaziun
 emprima versiun
@@ -366,15 +394,19 @@ midada
 revisiun totala
 midada
 integraziun
+midada
+integraziun
 
 Publicaziun en la CUL
--
+2015-016
+2015-016
 
 546.270
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+titel dal relasch
 Art. 3
 Art. 4 al. 1
 Art. 6 al. 1, b)
@@ -388,10 +420,12 @@ Art. 10a al. 2
 Art. 10b
 Art. 10b
 Art. 10b al. 1
+Art. 10c
 Art. 11 al. 1, a)
 
 Conclus
 08-11-2005
+14-04-2015
 06-11-2012
 12-12-2006
 12-12-2006
@@ -405,10 +439,12 @@ Conclus
 12-12-2006
 11-12-2007
 25-09-2012
+14-04-2015
 12-12-2006
 
 Entrada en vigur
 01-01-2006
+01-05-2015
 01-01-2013
 01-01-2007
 01-01-2007
@@ -422,10 +458,12 @@ Entrada en vigur
 01-01-2007
 01-01-2008
 01-11-2012
+01-05-2015
 01-01-2007
 
 Modificaziun
 emprima versiun
+midada
 revisiun totala
 midada
 midada
@@ -439,9 +477,12 @@ integraziun
 integraziun
 midada dal titel
 midada
+integraziun
 midada
 
 Publicaziun en la CUL
+2015-016
+2015-016
 -
 
 7

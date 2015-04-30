@@ -3,16 +3,17 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "it"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/44457/it"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/44460/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
 
 546.270
 
-Disposizioni esecutive della legge cantonale sull'assistenza
-del 8 novembre 2005 (stato 1 agosto 2013)
+Disposizioni esecutive della legge cantonale sull'assistenza *
+(DELCAss)
+del 8 novembre 2005 (stato 1 maggio 2015)
 
 emanate dal Governo l'8 novembre 2005
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 18 della legge cantonale
@@ -47,7 +48,6 @@ Art. 3 *
 Forfait
 1
 Il forfait per il mantenimento ammonta a
-
 1)
 2)
 
@@ -230,6 +230,18 @@ presenti disposizioni esecutive.
 4
 
 546.270
+Art. 10c *
+Persone con permesso di breve durata
+1
+Il comune concede alle persone in possesso di un permesso di soggiorno di breve
+durata esclusivamente l'aiuto d'urgenza conformemente all'articolo 12 della Costituzione federale. Oltre a ciò non esiste alcun diritto ad aiuto sociale.
+2
+Se dal punto di vista medico il rientro è possibile, l'aiuto d'urgenza si limita al sostegno per il rientro nel Paese di domicilio, di residenza o di origine.
+3
+La presente disposizione vale anche per persone alla ricerca di impiego secondo
+l'articolo 2 capoverso 1 allegato I all'Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri,
+dall'altra, sulla libera circolazione delle persone 1) e l'articolo 2 capoverso 1 allegato K appendice 1 della Convenzione del 4 gennaio 1960 istitutiva dell'Associazione
+europea di libero scambio2).
 Art. 11
 Riduzione delle prestazioni assistenziali
 1
@@ -254,6 +266,12 @@ Le presenti disposizioni esecutive entrano in vigore il 1° gennaio 2006.
 I casi di assistenza in corso devono essere gestiti dal 1° marzo 2006 in base alle
 presenti disposizioni esecutive.
 
+1)
+2)
+
+RS 0.142.112.681
+RS 0.632.31
+
 5
 
 546.270
@@ -275,6 +293,8 @@ Decisione
 06.11.2012
 18.06.2013
 18.06.2013
+14.04.2015
+14.04.2015
 
 6
 
@@ -294,6 +314,8 @@ Entrata in vigore
 01.01.2013
 01.08.2013
 01.08.2013
+01.05.2015
+01.05.2015
 
 Elemento
 atto normativo
@@ -311,6 +333,8 @@ Art. 10b cpv. 1
 Art. 3
 Art. 9a cpv. 1
 Art. 9a cpv. 2
+titolo dell'atto normativo
+Art. 10c
 
 Cambiamento
 prima versione
@@ -328,15 +352,19 @@ modifica
 revisione totale
 modifica
 introduzione
+modifica
+introduzione
 
 Rimando AGS
--
+2015-016
+2015-016
 
 546.270
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+titolo dell'atto normativo
 Art. 3
 Art. 4 cpv. 1
 Art. 6 cpv. 1, b)
@@ -350,10 +378,12 @@ Art. 10a cpv. 2
 Art. 10b
 Art. 10b
 Art. 10b cpv. 1
+Art. 10c
 Art. 11 cpv. 1, a)
 
 Decisione
 08.11.2005
+14.04.2015
 06.11.2012
 12.12.2006
 12.12.2006
@@ -367,10 +397,12 @@ Decisione
 12.12.2006
 11.12.2007
 25.09.2012
+14.04.2015
 12.12.2006
 
 Entrata in vigore
 01.01.2006
+01.05.2015
 01.01.2013
 01.01.2007
 01.01.2007
@@ -384,10 +416,12 @@ Entrata in vigore
 01.01.2007
 01.01.2008
 01.11.2012
+01.05.2015
 01.01.2007
 
 Cambiamento
 prima versione
+modifica
 revisione totale
 modifica
 modifica
@@ -401,9 +435,12 @@ introduzione
 introduzione
 modifica titolo
 modifica
+introduzione
 modifica
 
 Rimando AGS
+2015-016
+2015-016
 -
 
 7
