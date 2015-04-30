@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/12/2"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/36053/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/36055/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7212"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV B/1/12/2
 Interkantonale Vereinbarung über die Anerkennung von
 Ausbildungsabschlüssen
-Vom 18. Februar 1993 (Stand 1. Januar 2013)
+Vom 18. Februar 1993 (Stand 1. Mai 2015)
 
 (Beschlossen von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren)
 Art. 1
@@ -319,50 +319,60 @@ Art. A1-1a *
 
 a.
 b.
-c.
-d.
-e.
-f.
-g.
+c. *
+d. *
+e. *
+f. *
+g. *
 h.
 i.
 j.
 k.
-l.
+l. *
 m.
 n.
 o.
 p.
 q.
-r.
-s.
+r. *
+1)
 
 6
 
 Osteopathin und Osteopath mit interkantonalem Diplom GDK
 Diplomierte Logopädin und diplomierter Logopäde (EDK)
-Ernährungsberaterin und Ernährungsberater FH*
-Ergotherapeutin und Ergotherapeut FH*
-Hebamme FH*
-Physiotherapeutin und Physiotherapeut FH*
-Pflegefachfrau und Pflegefachmann (HF/FH*)
+Bachelor of Science FH in Ernährung und Diätetik
+Bachelor/Master of Science FH in Ergotherapie
+Bachelor of Science FH in Hebamme
+Bachelor/Master of Science FH in Physiotherapie
+Pflegefachfrau und Pflegefachmann HF
 Aktivierungsfachfrau und Aktivierungsfachmann HF
 Biomedizinische Analytikerin und biomedizinischer Analytiker HF
 Dentalhygienikerin und Deantalhygieniker HF
 Drogistin und Drogist HF
 Fachfrau und Fachmann für medizinisch-technische Radiologie
-HF/Bachelor of Science HES-SO en Technique en radiologie médicale*
-**
+HF/Bachelor of Science HES-SO en Technique en radiologie médicale1)
 Fachfrau und Fachmann Operationstechnik HF
 Orthoptistin und Orthoptist HF
 Podologin und Podologe HF
 Rettungssanitäterin und Rettungssanitäter HF
 Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
-Augenoptikerin und Augenoptiker EFZ
-Gesundheitsschwester und Gesundheitspfleger* ***
+Augenoptikerin und Augenoptiker HFP
+
+Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt. ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
 
 IV B/1/12/2
+s. *
+t. *
+
+Bachelor/Master of Science FH in Pflege / Master of Science in Nursing2)
+Bachelor/Master of Science FH in Optometrie
+
 Datum des Inkrafttretens: 1. Januar 1995
+
+2)
+
+Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
 
 7
 
@@ -378,6 +388,96 @@ Element
 Änderung
 
 SBE Fundstelle
+
+09.04.2005
+
+01.05.2015
+
+Art. A1-1a Abs. 1, c.
+
+geändert
+
+SBE 2015 09
+
+09.04.2005
+
+01.05.2015
+
+Art. A1-1a Abs. 1, d.
+
+geändert
+
+SBE 2015 09
+
+09.04.2005
+
+01.05.2015
+
+Art. A1-1a Abs. 1, e.
+
+geändert
+
+SBE 2015 09
+
+09.04.2005
+
+01.05.2015
+
+Art. A1-1a Abs. 1, f.
+
+geändert
+
+SBE 2015 09
+
+09.04.2005
+
+01.05.2015
+
+Art. A1-1a Abs. 1, g.
+
+geändert
+
+SBE 2015 09
+
+09.04.2005
+
+01.05.2015
+
+Art. A1-1a Abs. 1, l.
+
+geändert
+
+SBE 2015 09
+
+09.04.2005
+
+01.05.2015
+
+Art. A1-1a Abs. 1, r.
+
+geändert
+
+SBE 2015 09
+
+09.04.2005
+
+01.05.2015
+
+Art. A1-1a Abs. 1, s.
+
+geändert
+
+SBE 2015 09
+
+09.04.2005
+
+01.05.2015
+
+Art. A1-1a Abs. 1, t.
+
+eingefügt
+
+SBE 2015 09
 
 19.05.2005
 
@@ -693,5 +793,95 @@ Art. A1-1a
 eingefügt
 
 SBE 2013 47
+
+Art. A1-1a Abs. 1, c.
+
+09.04.2005
+
+01.05.2015
+
+geändert
+
+SBE 2015 09
+
+Art. A1-1a Abs. 1, d.
+
+09.04.2005
+
+01.05.2015
+
+geändert
+
+SBE 2015 09
+
+Art. A1-1a Abs. 1, e.
+
+09.04.2005
+
+01.05.2015
+
+geändert
+
+SBE 2015 09
+
+Art. A1-1a Abs. 1, f.
+
+09.04.2005
+
+01.05.2015
+
+geändert
+
+SBE 2015 09
+
+Art. A1-1a Abs. 1, g.
+
+09.04.2005
+
+01.05.2015
+
+geändert
+
+SBE 2015 09
+
+Art. A1-1a Abs. 1, l.
+
+09.04.2005
+
+01.05.2015
+
+geändert
+
+SBE 2015 09
+
+Art. A1-1a Abs. 1, r.
+
+09.04.2005
+
+01.05.2015
+
+geändert
+
+SBE 2015 09
+
+Art. A1-1a Abs. 1, s.
+
+09.04.2005
+
+01.05.2015
+
+geändert
+
+SBE 2015 09
+
+Art. A1-1a Abs. 1, t.
+
+09.04.2005
+
+01.05.2015
+
+eingefügt
+
+SBE 2015 09
 
 9
