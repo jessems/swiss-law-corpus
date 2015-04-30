@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "411.2-A1"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Anhang)"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/117562/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/117565/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21382"
 format: "pdf"
 ---
@@ -16,9 +16,9 @@ Kanton Zug
 Interkantonale Vereinbarung
 über die Anerkennung von Ausbildungsabschlüssen
 (Anhang)
-Vom 18. Februar 1993 (Stand 1. Januar 1995)
+Vom 9. April 2015 (Stand 1. Mai 2015)
 
-Anhang gemäss Art. 12ter Abs. 1
+Anhang gemäss Art. 12ter Abs. 1 IKV
 
 § 1
 1
@@ -37,6 +37,7 @@ k)
 l)
 m)
 n)
+
 o)
 p)
 q)
@@ -44,47 +45,54 @@ r)
 s)
 t)
 u)
-v)
-w)
+1)
+2)
 
-Chiropraktorinnen und Chiropraktoren
-Osteopathinnen und Osteopathen
-Pflegefachfrauen und -fachmänner
-Krankenschwestern und -pfleger in allgemeiner Krankenpflege
-Krankenschwestern und -pfleger in psychiatrischer Krankenpflege
-Krankenschwestern und -pfleger in Kinderkrankenpflege, Wochenund Säuglingspflege
-Krankenschwestern und -pfleger in integrierter Krankenpflege
-Pflegefachfrauen und -fachmänner DNI
-Krankenpflegerinnen und -pfleger FA SRK
-Gesundheitsschwestern und -pfleger
-Technische Operationsfachfrauen und -fachmänner
-Rettungssanitäterinnen und Rettungssanitäter
-Hebammen
-Medizinische Laborantinnen und Laboranten
-Podologinnen und Podologen
-Medizinische Masseurinnen und Masseure
-Fachleute in medizinisch-technischer Radiologie
-Orthoptistinnen und Orthoptisten
-Ernährungsberaterinnen und -berater
-Ergotherapeutinnen und Ergotherapeuten
-Physiotherapeutinnen und Physiotherapeuten
-Dentalhygienikerinnen und Dentalhygieniker
-Fachangestellte Gesundheit
+Osteopathin und Osteopath mit interkantonalem Diplom GDK
+Diplomierte Logopädin und diplomierter Logopäde (EDK)
+Bachelor of Science FH in Ernährung und Diätetik
+Bachelor/Master of Science FH in Ergotherapie
+Bachelor of Science FH in Hebamme
+Bachelor/Master of Science FH in Physiotherapie
+Bachelor/Master of Science FH in Pflege/Master of Science in Nursing1)
+Bachelor of Science FH in Optometrie
+Augenoptikerin und Augenoptiker HFP
+Aktivierungsfachfrau und Aktivierungsfachmann HF
+Biomedizinische Analytikerin und biomedizinischer Analytiker HF
+Dentalhygienikerin und Dentalhygieniker HF
+Drogistin und Drogist HF
+Fachfrau und Fachmann für medizinisch-technische Radiologie
+HF/Bachelor of Science HES-SO en technique en radiologie médicale2)
+Fachfrau und Fachmann Operationstechnik HF
+Orthoptistin und Orthoptist HF
+Pflegefachfrau und Pflegefachmann HF
+Podologin und Podologe HF
+Rettungssänitäterin und Rettungssänitäter HF
+Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
+Medizinische Masseurin und medizinischer Masseur mit eidgenössischem Fachausweis
 
-GS 25, 93
+Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
+Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, zur Zeit ausschliesslich
+an der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
+
+GS 2015/034
 
 1
+
+411.2-A1
+Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren vom 9. April 2015; Inkrafttreten per 1. Mai
+2015.
+
+2
 
 411.2-A1
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-18.02.1993
-
-2
+09.04.2015
 
 Inkrafttreten
-01.01.1995
+01.05.2015
 
 Element
 Erlass
@@ -93,7 +101,9 @@ Erlass
 Erstfassung
 
 GS Fundstelle
-GS 25, 93
+GS 2015/034
+
+3
 
 411.2-A1
 
@@ -101,16 +111,16 @@ GS 25, 93
 Element
 Erlass
 
+4
+
 Beschluss
-18.02.1993
+09.04.2015
 
 Inkrafttreten
-01.01.1995
+01.05.2015
 
 Änderung
 Erstfassung
 
 GS Fundstelle
-GS 25, 93
-
-3
+GS 2015/034
