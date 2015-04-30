@@ -1,166 +1,134 @@
 ---
 jurisdiction: "BS"
 number: "RiE 153.150"
-title: "Ordnung über die Entschädigung der Mitglieder des Gemeinderats der Einwohnergemeinde Riehen."
+title: "Ordnung über die Entschädigung der Mitglieder des Gemeinderats der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/21612/de"
+version: "2015-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20153.150/versions/4872/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4928"
-format: "pdf"
+format: "lexwork"
 ---
 
-Entschädigung des Gemeinderats: Ordnung
-
 RiE 153.150
 
-Ordnung über die Entschädigung der Mitglieder des
-Gemeinderats der Einwohnergemeinde Riehen.
-Vom 25. März 2009 (Stand 1. Januar 2009)
+Ordnung über die Entschädigung der Mitglieder des Gemeinderats der Einwohnergemeinde Riehen
+
+Vom 25. März 2009 (Stand 1. Mai 2015)
+
 Der Einwohnerrat Riehen
-erlässt auf Antrag seiner Spezialkommission und gestützt auf § 9
-Abs. 1 Ziff. 6 des Gemeindegesetzes vom 17. Oktober 1985 1) sowie §
-21 Abs. 3 lit. b der Gemeindeordnung vom 27. Februar 2002 2) folgende
-Ordnung:
-§ 1.
 
-Grundsatz
+erlässt auf Antrag der Spezialkommission und gestützt auf § 9 Abs. 1 Ziff. 6 des Gemeindegesetzes vom 17. Oktober 1985[^1] sowie § 21 Abs. 3 lit. b der Gemeindeordnung vom 27. Februar 2002[^2] folgende Ordnung: \*
 
-Die Mitglieder des Gemeinderats werden für ihre Amtstätigkeit entschädigt. Die Entschädigung setzt sich zusammen aus einer Jahrespauschale und aus Sitzungsgeldern. Vorbehalten bleibt eine ausserordentliche Entschädigung gemäss § 4.
-2
-Überdies werden Familien- und Unterhaltszulagen gemäss den Bestimmungen der Ordnung über das Gehalt der Mitarbeiterinnen und
-Mitarbeiter der Gemeinde Riehen (Lohnordnung) vom 24. September 2008 vergütet, soweit solche nicht bereits von dritter Seite ausgerichtet werden.
-1
+###### § 1 Grundsatz
 
-§ 2.
+<sup>1</sup> Die Mitglieder des Gemeinderats werden für ihre Amtstätigkeit mit einer Jahrespauschale entschädigt. Vorbehalten bleibt eine ausserordentliche Entschädigung gemäss § 4. \*
 
-Jahrespauschale
+<sup>2</sup> Überdies werden Familien- und Unterhaltszulagen gemäss den Bestimmungen der Ordnung über das Gehalt der Mitarbeiterinnen und Mitarbeiter der Gemeinde Riehen (Lohnordnung) vom 24. September 2008 vergütet, soweit solche nicht bereits von dritter Seite ausgerichtet werden.
 
-Die Jahrespauschalen der einzelnen Mitglieder des Gemeinderats
-werden wie folgt festgesetzt 3):
-a)
-Gemeindepräsidentin oder Gemeindepräsident: CHF 92'760
-b)
-Vizepräsidentin oder Vizepräsident: CHF 46'380
-c)
-Übrige Mitglieder des Gemeinderats: CHF 38'652
-2
-Mit den Jahrespauschalen werden Sitzungen des Gemeinderats mit
-Vor- und Nachbereitung, Aktenstudium, Besprechungen mit den zuständigen Mitarbeitenden der Verwaltung, Erledigung der reglementarischen Geschäfte sowie Kommunikations- und Repräsentationsaufgaben entschädigt.
-3
-Die Pauschalen werden gemäss den Bestimmungen der Lohnordnung an die Teuerung angepasst.
-1
+###### § 2 Jahrespauschale
 
-§ 3.
+<sup>1</sup> Die Jahrespauschalen der einzelnen Mitglieder des Gemeinderats werden wie folgt festgesetzt: \*
 
-Sitzungsgelder
+- a) \* Gemeindepräsidentin oder Gemeindepräsident: CHF 110'000
+- b) \* Vizepräsidentin oder Vizepräsident: CHF 63'000
+- c) \* Übrige Mitglieder des Gemeinderats: CHF 55'000
 
-Vorsitz oder Mitwirkung in gemeinderätlichen Kommissionen und
-Ausschüssen, Teilnahme an Sitzungen des Einwohnerrats und seiner
-Kommissionen sowie Teilnahme an Sitzungen von externen Gremien
-und Institutionen werden mit einem Sitzungsgeld entschädigt.
-2
-Die Bemessung des Sitzungsgeldes richtet sich nach den jeweils für
-die Mitglieder des Einwohnerrats geltenden Ansätzen.
-1
+<sup>2</sup> Mit den Jahrespauschalen werden sämtliche Sitzungen des Gemeinderats sowie die Teilnahme an den Sitzungen von Einwohnerrat, Kommissionen und Arbeitsgruppen mit Vor- und Nachbereitung, Aktenstudium, Besprechungen mit den zuständigen Mitarbeitenden der Verwaltung, Erledigung der reglementarischen Geschäfte sowie Kommunikations- und Repräsentationsaufgaben entschädigt. \*
 
-SG 170.100.
-RiE 111.100.
-3)
-Stand 2009.
-1)
-2)
+<sup>3</sup> Die Pauschalen werden gemäss den Bestimmungen der Lohnordnung an die Teuerung angepasst.
 
-1
+###### § 2<sup>bis</sup> \* Abgabepflicht
 
-RiE 153.150
+<sup>1</sup> Erhält ein Mitglied des Gemeinderats Entschädigungen für ein Mandat, welches ihm vom Gemeinderat erteilt worden ist, besteht eine Abgabepflicht zuhanden der Gemeindekasse.
 
-Reihen: Einwohnergemeinde
+###### § 3 \* …
 
-Über die zu entschädigenden Sitzungen der Mitglieder des Gemeinderats wird Buch geführt.
-3
+###### § 4 Ausserordentliche Entschädigung
 
-§ 4.
+<sup>1</sup> Zur Entschädigung von ausserordentlichem Aufwand oder zum Ausgleich eines erlittenen wesentlichen Verdienstausfalls kann einem Mitglied des Gemeinderats eine oder mehrere Tagespauschalen (in der Höhe von CHF 400) zugesprochen werden. \*
 
-Ausserordentliche Entschädigung
+<sup>2</sup> Als ausserordentlich gilt ein Aufwand insbesondere im Zusammenhang mit der Realisierung von bedeutenden Projektarbeiten und zur Erreichung wichtiger Ziele. Der Aufwand geht dabei deutlich über das zu erwartende Mass an Aufwand, Ertrag, Umfang oder Ideenleistung hinaus. \*
 
-Das Ratsbüro kann einem Mitglied des Gemeinderats, welches durch
-seine Amtstätigkeit einen wesentlichen Verdienstausfall erleidet, auf
-entsprechendes Gesuch eine zusätzliche Entschädigung zusprechen.
-Diese beträgt im Maximum die Hälfte der Jahrespauschale gemäss § 2
-Abs. 1 lit. c. Ist das Erwerbseinkommen höher als CHF 200'000, kann
-keine ausserordentliche Entschädigung zugesprochen werden.
-1
+<sup>3</sup> Über den Zuspruch und die Höhe (Anzahl Tagespauschalen) einer solchen Aufwands- oder Verdienstausfallsentschädigung entscheidet auf begründetes Gesuch das Ratsbüro. Antragsberechtigt ist der Gesamtgemeinderat. \*
 
-§ 5.
+<sup>4</sup> Die ausserordentliche Entschädigung beträgt im Maximum die Hälfte der Jahrespauschale gemäss § 2 Abs. 1 lit. c. Ist das Erwerbseinkommen höher als CHF 200'000, kann keine ausserordentliche Entschädigung wegen erlittenen wesentlichen Verdienstausfalls zugesprochen werden. \*
 
-Spesen
+###### § 5 Spesen
 
-Zur Abgeltung der mit dem Amt verbundenen Unkosten wie private
-Büroinfrastruktur und IT-Ausrüstung, Fahrspesen und Repräsentationskosten erhalten die Mitglieder des Gemeinderats eine jährliche
-Spesenpauschale wie folgt:
-a)
-Gemeindepräsidentin oder Gemeindepräsident: CHF 7'500
-b)
-Vizepräsidentin oder Vizepräsident: CHF 4'500
-c)
-Übrige Mitglieder des Gemeinderats: CHF 4'000
-2
-Die Spesenpauschalen werden gemäss den Bestimmungen der Lohnordnung an die Teuerung angepasst.
-3
-Auslagen für die Teilnahme an Tagungen, Sitzungen oder anderen
-geschäftlichen Verpflichtungen, die ausserhalb der Region Basel stattfinden, können separat geltend gemacht werden. Das Spesenreglement der Gemeindeverwaltung Riehen gilt sinngemäss.
-1
+<sup>1</sup> Zur Abgeltung der mit dem Amt verbundenen Unkosten wie private Büroinfrastruktur und IT-Ausrüstung, Fahrspesen und Repräsentationskosten erhalten die Mitglieder des Gemeinderats eine jährliche Spesenpauschale wie folgt:
 
-§ 6.
+- a) Gemeindepräsidentin oder Gemeindepräsident: CHF 7'500
+- b) Vizepräsidentin oder Vizepräsident: CHF 4'500
+- c) Übrige Mitglieder des Gemeinderats: CHF 4'000
 
-Zahlungsmodalitäten
+<sup>2</sup> Die Spesenpauschalen werden gemäss den Bestimmungen der Lohnordnung an die Teuerung angepasst.
 
-Die Jahrespauschale wird in 12 monatlichen Teilzahlungen vergütet.
-Die Sitzungsgelder werden jährlich, die Spesen halbjährlich ausbezahlt.
-1
+<sup>3</sup> Auslagen für die Teilnahme an Tagungen, Sitzungen oder anderen geschäftlichen Verpflichtungen, die ausserhalb der Region Basel stattfinden, können separat geltend gemacht werden. Das Spesenreglement der Gemeindeverwaltung Riehen gilt sinngemäss.
 
-§ 7.
+###### § 6 Zahlungsmodalitäten
 
-Leistungen bei Krankheit oder Unfall
+<sup>1</sup> Die Jahrespauschale wird in 12 monatlichen Teilzahlungen vergütet. Die Spesen werden halbjährlich ausbezahlt. \*
 
-Die Mitglieder des Gemeinderats haben bei Krankheit oder Unfall
-Anspruch auf Fortzahlung oder Ersatz ihrer Entschädigung. Die für
-die Angestellten der Gemeinde geltenden Bestimmungen finden sinngemässe Anwendung.
-1
+###### § 7 Leistungen bei Krankheit oder Unfall
 
-§ 8.
+<sup>1</sup> Die Mitglieder des Gemeinderats haben bei Krankheit oder Unfall Anspruch auf Fortzahlung oder Ersatz ihrer Entschädigung. Die für die Angestellten der Gemeinde geltenden Bestimmungen finden sinngemässe Anwendung.
 
-Berufliche Vorsorge
+###### § 8 Berufliche Vorsorge
 
-Die berufliche Vorsorge der Mitglieder des Gemeinderats richtet sich
-nach den für das Gemeindepersonal geltenden Bestimmungen.
-2
-Das Ratsbüro vertritt die Arbeitgeberin gegenüber der Vorsorgeeinrichtung.
-1
+<sup>1</sup> Die berufliche Vorsorge der Mitglieder des Gemeinderats richtet sich nach den für das Gemeindepersonal geltenden Bestimmungen.
 
-2
+<sup>2</sup> Das Ratsbüro vertritt die Arbeitgeberin gegenüber der Vorsorgeeinrichtung.
 
-Entschädigung des Gemeinderats: Ordnung
+###### § 9 Anpassung an veränderte Verhältnisse
 
-§ 9.
+<sup>1</sup> Das Ratsbüro überprüft periodisch die Entschädigung und die berufliche Vorsorge der Mitglieder des Gemeinderats sowie die Spesenansätze gemäss § 5 und stellt gegebenenfalls Antrag an den Einwohnerrat.
 
-RiE 153.150
+###### § 10 Rechtskraft und Wirksamkeit
 
-Anpassung an veränderte Verhältnisse
+<sup>1</sup> Diese Ordnung wird publiziert. Sie unterliegt dem Referendum und wird rückwirkend per 1. Januar 2009 wirksam.[^3]
 
-Das Ratsbüro überprüft periodisch die Entschädigung und die berufliche Vorsorge der Mitglieder des Gemeinderats sowie die Spesenansätze gemäss § 5 und stellt gegebenenfalls Antrag an den Einwohn errat.
-1
+KB 01.04.2009
 
-§ 10.
+# Änderungstabelle - Nach Beschluss
 
-Rechtskraft und Wirksamkeit
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 25.03.2009 | 01.01.2009 | Erlass | Erstfassung | KB 01.04.2009 |
+| 27.05.2015 | 01.05.2015 | Ingress | geändert | KB 03.06.2015 |
+| 27.05.2015 | 01.05.2015 | § 1 Abs. 1 | geändert | KB 03.06.2015 |
+| 27.05.2015 | 01.05.2015 | § 2 Abs. 1 | geändert | KB 03.06.2015 |
+| 27.05.2015 | 01.05.2015 | § 2 Abs. 1, lit. a) | geändert | KB 03.06.2015 |
+| 27.05.2015 | 01.05.2015 | § 2 Abs. 1, lit. b) | geändert | KB 03.06.2015 |
+| 27.05.2015 | 01.05.2015 | § 2 Abs. 1, lit. c) | geändert | KB 03.06.2015 |
+| 27.05.2015 | 01.05.2015 | § 2 Abs. 2 | geändert | KB 03.06.2015 |
+| 27.05.2015 | 01.05.2015 | § 2<sup>bis</sup> | eingefügt | KB 03.06.2015 |
+| 27.05.2015 | 01.05.2015 | § 3 | aufgehoben | KB 03.06.2015 |
+| 27.05.2015 | 01.05.2015 | § 4 Abs. 1 | geändert | KB 03.06.2015 |
+| 27.05.2015 | 01.05.2015 | § 4 Abs. 2 | eingefügt | KB 03.06.2015 |
+| 27.05.2015 | 01.05.2015 | § 4 Abs. 3 | eingefügt | KB 03.06.2015 |
+| 27.05.2015 | 01.05.2015 | § 4 Abs. 4 | eingefügt | KB 03.06.2015 |
+| 27.05.2015 | 01.05.2015 | § 6 Abs. 1 | geändert | KB 03.06.2015 |
 
-Diese Ordnung wird publiziert. Sie unterliegt dem Referendum und
-wird rückwirkend per 1. Januar 2009 wirksam. 4)
-1
+# Änderungstabelle - Nach Artikel
 
-4)
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.03.2009 | 01.01.2009 | Erstfassung | KB 01.04.2009 |
+| Ingress | 27.05.2015 | 01.05.2015 | geändert | KB 03.06.2015 |
+| § 1 Abs. 1 | 27.05.2015 | 01.05.2015 | geändert | KB 03.06.2015 |
+| § 2 Abs. 1 | 27.05.2015 | 01.05.2015 | geändert | KB 03.06.2015 |
+| § 2 Abs. 1, lit. a) | 27.05.2015 | 01.05.2015 | geändert | KB 03.06.2015 |
+| § 2 Abs. 1, lit. b) | 27.05.2015 | 01.05.2015 | geändert | KB 03.06.2015 |
+| § 2 Abs. 1, lit. c) | 27.05.2015 | 01.05.2015 | geändert | KB 03.06.2015 |
+| § 2 Abs. 2 | 27.05.2015 | 01.05.2015 | geändert | KB 03.06.2015 |
+| § 2<sup>bis</sup> | 27.05.2015 | 01.05.2015 | eingefügt | KB 03.06.2015 |
+| § 3 | 27.05.2015 | 01.05.2015 | aufgehoben | KB 03.06.2015 |
+| § 4 Abs. 1 | 27.05.2015 | 01.05.2015 | geändert | KB 03.06.2015 |
+| § 4 Abs. 2 | 27.05.2015 | 01.05.2015 | eingefügt | KB 03.06.2015 |
+| § 4 Abs. 3 | 27.05.2015 | 01.05.2015 | eingefügt | KB 03.06.2015 |
+| § 4 Abs. 4 | 27.05.2015 | 01.05.2015 | eingefügt | KB 03.06.2015 |
+| § 6 Abs. 1 | 27.05.2015 | 01.05.2015 | geändert | KB 03.06.2015 |
 
-Publiziert am 1. 4. 2009.
-
-3
+[^1]: SG 170.100.
+[^2]: RiE 111.100.
+[^3]: Publiziert am 1. 4. 2009.
