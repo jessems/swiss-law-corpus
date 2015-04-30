@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "313.320"
 title: "Dekret über die Entschädigung von nebenamtlich tätigen Personen im Gesundheitswesen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/1111/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/1112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/369"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über die Entschädigung von nebenamtlich tätigen Personen
 im Gesundheitswesen (DEPG)
-Vom 15. März 2005 (Stand 1. Januar 2015)
+Vom 15. März 2005 (Stand 1. Mai 2015)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung,
@@ -36,7 +36,8 @@ des Bunds zwingend vorgeschriebenen Rahmen ausgerichtet.
 Amtsärztinnen und -ärzte;
 a) Jahresentschädigung *
 1
-Die Amtsärztinnen und -ärzte erhalten eine Jahresentschädigung von Fr. 20'000.–. *
+Die Amtsärztinnen und -ärzte erhalten eine Jahresentschädigung von Fr. 20'000.–
+.*
 2
 Die Jahresentschädigung ist das Entgelt für:
 a)
@@ -68,11 +69,10 @@ Fr. 300.– und für Wochenend- und Feiertage eine Entschädigung von Fr. 800.�
 2
 Die Pikettentschädigung ist das Entgelt für die an den Pikettdienst-Tagen gewährleistete jederzeitige Erreichbarkeit für amtsärztliche Tätigkeiten sowie für die jederzeitige Bereitschaft zu einem Einsatz im Rahmen des aargauischen sanitätsdienstlichen Katastrophenbewältigungskonzepts. *
 § 4a * Einsatzleiterinnen und -leiter Sanität
+1
 Die Einsatzleiterinnen und -leiter Sanität erhalten für die effektiv geleistete Einsatzzeit eine Entschädigung von Fr. 50.– pro Stunde.
 2
 Für Pikettdienst wird eine jährliche pauschale Entschädigung von Fr. 4'000.– ausgerichtet.
-1
-
 § 5*
 
 …
@@ -95,6 +95,9 @@ d)
 Blutprobe bei Zuchtstier über 2 Jahre alt
 e)
 Einzelmilchprobe oder Kotprobe
+f)
+Sammelmilch- oder Sammelkotproben von höchstens 5
+Einzelgemelken oder Kotproben
 
 2
 
@@ -103,20 +106,17 @@ Fr. 7.–
 Fr. 8.50
 Fr. 17.–
 Fr. 7.50
+Fr. 20.–
 
 313.320
-f)
-
-Sammelmilch- oder Sammelkotproben von höchstens 5
-Einzelgemelken oder Kotproben
-Fr. 20.–
 g)
+h)
+i)
+
 Entnahme von Nachgeburtsmaterial, je Tier
 Fr. 17.–
-h)
 Reihenimpfungen, je Tier (Schutzimpfung)
 Fr. 5.–
-i)
 Vorbeugende oder therapeutische Behandlung der Hypodermose, je Tier
 Fr. 5.–
 j)
@@ -176,18 +176,18 @@ Fr. 130.–
 gemäss § 6
 k)
 Spezialaufträge des Kantonalen Veterinäramtes 1)
-
+l)
+schriftliche Meldung bezüglich Tierschutz- und Tierseuchenüberwachung gemäss Art. 53 der FleischhygieFr. 8.–
+neverordnung (FHyV) vom 1. März 1995 2)
 1)
+2)
 
 Heute: Amt für Verbraucherschutz
+AS 1995 1666; aufgehoben (AS 2005 5493)
 
 3
 
 313.320
-l)
-
-schriftliche Meldung bezüglich Tierschutz- und Tierseuchenüberwachung gemäss Art. 53 der FleischhygieFr. 8.–
-neverordnung (FHyV) vom 1. März 1995 1)
 m) * Hausgeflügel, Hauskaninchen (Schlachttieruntersuchung und Fleischuntersuchung) je Tier
 Fr. 0.08
 n) * Entnahme von Gehirnmaterial für BSE-Beprobung
@@ -234,16 +234,7 @@ d)
 Koordinationsfunktion im Seuchenfall;
 e)
 nicht einzelfallbezogene administrative Tätigkeiten.
-
-1)
-
-4
-
-AS 1995 1666; aufgehoben (AS 2005 5493)
-
-313.320
 3
-
 Die Jahresentschädigung der Kreisinspektorinnen und Kreisinspektoren ist das
 Entgelt für:
 a)
@@ -255,12 +246,20 @@ Führung des Verzeichnisses über die Standorte der Bienenvölker gemäss
 Art.309 der Tierseuchenverordnung (TSV) vom 27. Juni 1995 1);
 d)
 nicht einzelfallbezogene administrative Tätigkeiten.
+
+1)
+
+4
+
+SR 916.401
+
+313.320
 § 11
-b) Übrige Verrichtungen und Hilfkräfte
-Die übrigen Verrichtungen im Auftrag des Kantons werden mit Fr. 35.– pro Stunde
-entschädigt.
+b) Übrige Verrichtungen und Hilfskräfte *
+Die übrigen Verrichtungen im Auftrag des Kantons werden mit Fr. 45.– pro Stunde
+entschädigt. *
 2
-Hilfskräfte werden mit Fr. 25.– pro Stunde entschädigt.
+Hilfskräfte werden mit Fr. 35.– pro Stunde entschädigt. *
 1
 
 § 12
@@ -279,27 +278,14 @@ sowie für andere Verrichtungen im Auftrag der Kantonsapothekerin beziehungsweis
 Spesen
 1
 Soweit dieses Dekret nichts Abweichendes bestimmt, werden Spesen entsprechend
-den in der kantonalen Verwaltung üblichen Ansätzen gemäss dem Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 2) und der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom 31. Januar
-2001 3) vergütet.
-
-1)
-2)
-3)
-
-SR 916.401
-SAR 165.170
-SAR 165.171
-
-5
-
-313.320
+den in der kantonalen Verwaltung üblichen Ansätzen gemäss dem Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 1) und der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom 31. Januar
+2001 2) vergütet.
 § 15
 Taggelder
+1
 Für die Teilnahme an Kursen, Konferenzen, Kongressen und anderen Veranstaltungen im Auftrag der vorgesetzten Behörde wird eine Ent-schädigung von
 Fr. 200.– für den halben und Fr. 400.– für den ganzen Tag ausgerichtet. Allfällige
 Kursgelder übernimmt der Kanton.
-1
-
 § 16
 Dienstfahrten
 1
@@ -307,7 +293,17 @@ Für Dienstfahrten innerhalb des Kantons dürfen private Motorfahrzeuge benützt
 werden.
 2
 Mit der Grundtaxe gemäss §§ 7–9 des Dekrets ist sowohl die Kilometerentschädigung wie auch die Fahrzeit abgegolten.
+1)
+2)
+
+SAR 165.170
+SAR 165.171
+
+5
+
+313.320
 3
+
 Mit der Entschädigung gemäss §§ 12 und 13 des Dekrets ist auch die Kilometerentschädigung abgegolten.
 4
 Bezirksärztinnen und -ärzte sowie deren Stellvertreterinnen und Stellvertreter werden für Dienstfahrten gemäss Tarmed zu dem gemäss § 3 des Dekrets anwendbaren
@@ -327,20 +323,11 @@ allfällige Veränderungen im Aufgabenbereich angemessen berücksichtigen.
 Aufhebung bisherigen Rechts
 1
 Das Dekret über die Entschädigung der Medizinalpersonen für amtliche Verrichtungen vom 6. Dezember 1988 1) wird aufgehoben.
-
-1)
-
-6
-
-AGS Bd. 12 S. 711; Bd. 13 S. 671
-
-313.320
-
 § 19
 Publikation und Inkrafttreten
+1
 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. Mai 2005
 in Kraft.
-1
 
 Aarau, 15. März 2005
 
@@ -349,7 +336,11 @@ LÜPOLD
 Staatsschreiber
 i.V. MEIER
 
-7
+1)
+
+6
+
+AGS Bd. 12 S. 711; Bd. 13 S. 671
 
 313.320
 
@@ -386,8 +377,9 @@ Beschluss
 10.05.2011
 10.05.2011
 04.11.2014
-
-8
+11.03.2015
+11.03.2015
+11.03.2015
 
 Inkrafttreten
 01.09.2007
@@ -421,6 +413,9 @@ Inkrafttreten
 01.07.2011
 01.04.2012
 01.01.2015
+01.05.2015
+01.05.2015
+01.05.2015
 
 Element
 § 8 Abs. 1, lit. b)
@@ -454,6 +449,9 @@ Titel 4.
 § 17b
 § 17b
 § 4a
+§ 11
+§ 11 Abs. 1
+§ 11 Abs. 2
 
 Änderung
 aufgehoben
@@ -487,6 +485,9 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
+Titel geändert
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2007 S. 136
@@ -520,6 +521,11 @@ AGS 2011/3-27
 AGS 2011/3-27
 AGS 2011/3-27
 AGS 2014/6-14
+AGS 2015/2-4
+AGS 2015/2-4
+AGS 2015/2-4
+
+7
 
 313.320
 
@@ -551,11 +557,16 @@ Element
 § 8 Abs. 5
 § 8 Abs. 6
 §9
+§ 11
+§ 11 Abs. 1
+§ 11 Abs. 2
 Titel 4.
 § 17a
 § 17a
 § 17b
 § 17b
+
+8
 
 Beschluss
 10.05.2011
@@ -584,6 +595,9 @@ Beschluss
 04.07.2007
 04.07.2007
 04.07.2007
+11.03.2015
+11.03.2015
+11.03.2015
 10.05.2011
 10.05.2011
 10.05.2011
@@ -617,6 +631,9 @@ Inkrafttreten
 01.09.2007
 01.09.2007
 01.09.2007
+01.05.2015
+01.05.2015
+01.05.2015
 01.07.2011
 01.04.2012
 01.07.2011
@@ -650,6 +667,9 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+Titel geändert
+geändert
+geändert
 geändert
 aufgehoben
 eingefügt
@@ -683,10 +703,11 @@ AGS 2007 S. 137
 AGS 2007 S. 137
 AGS 2007 S. 137
 AGS 2007 S. 137
+AGS 2015/2-4
+AGS 2015/2-4
+AGS 2015/2-4
 AGS 2011/3-27
 AGS 2011/3-27
 AGS 2011/3-27
 AGS 2011/3-27
 AGS 2011/3-27
-
-9
