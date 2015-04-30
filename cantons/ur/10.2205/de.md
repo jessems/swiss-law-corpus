@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2205"
 title: "REGLEMENT über die Ausrichtung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2015-02-01"
-source: "https://www.lexfind.ch/tolv/89536/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/89538/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18074"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Ausrichtung von Ausbildungsbeiträgen
 (Stipendienreglement)
-(vom 8. Juli 2003 1 ; Stand am 1. Februar 2015)
+(vom 8. Juli 2003 1 ; Stand am 1. Mai 2015)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 24 der Verordnung vom 11. Dezember 2002 über die
@@ -407,17 +407,20 @@ Verzinsung
 
 folgenden Monat zu verzinsen. Der Beginn der Verzinsung kann in begründeten Fällen aufgeschoben werden.
 2 Das Direktionssekretariat der Bildungs- und Kulturdirektion setzt den Beginn der Zinspflicht in Form einer Verfügung schriftlich fest.
+3 Sofern das Darlehen innert vier Monaten ab Beginn der Zinspflicht vollständig zurückbezahlt wird, entfällt die Zahlung eines Zinses. 30
 Artikel 18
 
 Zinssatz
 
 Der Zinssatz entspricht dem Satz für variable 1. Hypotheken der Urner Kantonalbank. Stichtag für die Festlegung des Satzes ist jeweils der 1. Januar.
-
 ___________
 29
 
 Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 19. November 2010).
+30
+Eingefügt durch RRB vom 14. April 2015, in Kraft gesetzt auf den 1. Mai 2015 (AB vom
+24. April 2015).
 
 8
 
@@ -469,9 +472,9 @@ Ausfertigung des Darlehensvertrages
 1 Das Direktionssekretariat der Bildungs- und Kulturdirektion fertigt den Dar-
 
 lehensvertrag aus und unterbreitet ihn der Darlehensnehmerin oder dem
-Darlehensnehmer zur Unterzeichnung. 30
+Darlehensnehmer zur Unterzeichnung. 31
 ___________
-30
+31
 
 Fassung gemäss RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
 (AB vom 23. April 2004).
@@ -498,7 +501,7 @@ Artikel 25
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 7. Dezember 1987 über die Ausrichtung von Ausbildungsbeiträgen (Stipendienreglement) 31 wird aufgehoben.
+Das Reglement vom 7. Dezember 1987 über die Ausrichtung von Ausbildungsbeiträgen (Stipendienreglement) 32 wird aufgehoben.
 Artikel 26
 
 Inkrafttreten
@@ -510,7 +513,7 @@ Frau Landammann: Dr. Gabi Huber
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-31
+32
 
 RB 10.2205
 
