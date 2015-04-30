@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "230.31"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/82635/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/82637/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16754"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Interkantonale Vereinbarung
 über die Anerkennung von Ausbildungsabschlüssen
 (Diplomanerkennungsvereinbarung)
-vom 18. Februar 1993 (Stand 1. Januar 2008)
+vom 18. Februar 1993 (Stand 1. Mai 2015)
 1
 
 Art. 1
@@ -35,7 +35,8 @@ ausländischer Ausbildungsabschlüsse.*
 Sie fördert den freien Zugang zu weiterführenden Schulen und zur Berufsausübung. Sie hilft mit, die Qualität der Ausbildungen für die gesamte Schweiz sicherzustellen.
 3
 
-Sie bildet die Grundlage für Vereinbarungen zwischen Bund und Kantonen gemäss Art. 16 Abs. 2 des Fachhochschulgesetzes des Bundes.*
+Sie bildet die Grundlage für Vereinbarungen zwischen Bund und Kantonen
+gemäss Art. 16 Abs. 2 des Fachhochschulgesetzes des Bundes.*
 4
 
 Art. 2
@@ -235,8 +236,10 @@ mitzuteilen.
 1
 
 Die Liste enthält den Namen der Lehrperson, das Datum des Diploms oder der
-Berufsausübungsbewilligung, das Datum der Entzugsverfügung, die Entzugsbehörde und die Dauer des Entzugs gegebenenfalls das Datum des Entzugs des Lehrdiploms. Kantonale und kommunale Behörden im Bildungsbereich erhalten auf
-schriftliche Anfrage hin Auskunft über eine allfällige Eintragung, wenn sie ein berechtigtes Interesse nachweisen und sich die Anfrage auf eine bestimmte Person
+Berufsausübungsbewilligung, das Datum der Entzugsverfügung, die Entzugsbehörde und die Dauer des Entzugs gegebenenfalls das Datum des Entzugs des
+Lehrdiploms. Kantonale und kommunale Behörden im Bildungsbereich erhalten
+auf schriftliche Anfrage hin Auskunft über eine allfällige Eintragung, wenn sie ein
+berechtigtes Interesse nachweisen und sich die Anfrage auf eine bestimmte Person
 bezieht.
 2
 
@@ -349,6 +352,7 @@ Art. 10
 Art. 12
 Art. 12bis
 Art. 12ter
+Anhang 1
 
 Änderungstyp
 Grunderlass
@@ -363,10 +367,11 @@ geändert
 geändert
 geändert
 geändert
+Inhalt geändert
 
 nGS-Fundstelle
 42-114
--
+---
 
 Erlassdatum
 18.02.1993
@@ -381,6 +386,7 @@ Erlassdatum
 16.06.2005
 16.06.2005
 16.06.2005
+09.04.2015
 
 Vollzugsbeginn
 01.01.1995
@@ -395,6 +401,7 @@ Vollzugsbeginn
 01.01.2008
 01.01.2008
 01.01.2008
+01.05.2015
 
 Änderungstyp
 Grunderlass
@@ -409,10 +416,11 @@ geändert
 geändert
 geändert
 geändert
+Inhalt geändert
 
 nGS-Fundstelle
 42-114
--
+---
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -428,6 +436,7 @@ Erlassdatum
 16.06.2005
 16.06.2005
 16.06.2005
+09.04.2015
 
 8
 
@@ -444,6 +453,7 @@ Vollzugsbeginn
 01.01.2008
 01.01.2008
 01.01.2008
+01.05.2015
 
 Bestimmung
 Erlass
@@ -458,33 +468,36 @@ Art. 10
 Art. 12
 Art. 12bis
 Art. 12ter
+Anhang 1
 
 230.31
 Anhang1
-Anhang nach Art. 12ter Abs. 1
+Anhang gemäss Artikel 12 ter Absatz 1 IKV
 Osteopathin und Osteopath mit interkantonalem Diplom GDK
 Diplomierte Logopädin und diplomierter Logopäde (EDK)
-Ernährungsberaterin und Ernährungsberater FH2
-Ergotherapeutin und Ergotherapeut FH2
-Hebamme FH2
-Physiotherapeutin und Physiotherapeut FH2
-Pflegefachfrau und Pflegefachmann (HF / FH)2
+Bachelor of Science FH in Ernährung und Diätetik
+Bachelor/Master of Science FH in Ergotherapie
+Bachelor of Science FH in Hebamme
+Bachelor/Master of Science FH in Physiotherapie
+Bachelor/Master of Science FH in Pflege/Master of Science in Nursing 2
+Bachelor of Science FH in Optometrie
+Augenoptikerin und Augenoptiker HFP
 Aktivierungsfachfrau und Aktivierungsfachmann HF
 Biomedizinische Analytikerin und biomedizinischer Analytiker HF
 Dentalhygienikerin und Dentalhygieniker HF
 Drogistin und Drogist HF
-Fachfrau und Fachmann für medizinisch-technische Radiologie HF / Bachelor
-of Science HES-SO en Technique en radiologie médicale 2, 3
+Fachfrau und Fachmann für medizinisch-technische Radiologie HF/Bachelor of
+Science HES-SO en technique en radiologie médicale 3
 Fachfrau und Fachmann Operationstechnik HF
 Orthoptistin und Orthoptist HF
+Pflegefachfrau und Pflegefachmann HF
 Podologin und Podologe HF
 Rettungssanitäterin und Rettungssanitäter HF
+Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
 Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
-Augenoptikerin und Augenoptiker EFZ
-Gesundheitsschwester und Gesundheitspfleger 2, 4
 
-1	Fassung gemäss Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren vom 8. März 2012; in Vollzug ab 1. Januar 2013.
-2 Erfassung aktuell nur im Register des Schweizerischen Roten Kreuzes (SRK).
-3	Bis zum Beginn des Wintersemesters 2014 / 15 befristet bewilligter, z. Zt. ausschliesslich an der
+1	Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und
+-direktoren vom 9. April 2015; Inkrafttreten per 1. Mai 2015.
+2 Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
+3	Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z. Zt. ausschliesslich an der
 Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
-4 Erteilung von Diplomen läuft Ende 2013 aus.
