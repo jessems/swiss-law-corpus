@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.112"
 title: "Ausführungsbestimmungen über die Anstellungsbefugnisse und das Personaldossier"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/141.112/versions/217/show_as_json"
+version: "2015-05-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/141.112/versions/959/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13575"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Anstellungsbefugnisse
 
-vom 22.06.1999 (Stand 01.01.2013)
+vom 22.06.1999 (Stand 01.05.2015)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ###### Art. 4 Personalamt
 
-<sup>1</sup> Das Personalamt stellt die Lehrlinge und Lehrtöchter der kantonalen Verwaltung an.
+<sup>1</sup> Das Personalamt stellt die Lernenden der kantonalen Verwaltung an. \*
 
 ###### Art. 5 Inhalt der Anstellungsbefugnis
 
@@ -64,6 +64,12 @@ beschliesst:
 <sup>3</sup> Soll eine Anstellung durch die für die Anstellung zuständige Stelle gekündigt werden, so ist das Personalamt von Beginn weg beizuziehen. Es begleitet sämtliche Verfahrensschritte.
 
 # 2. Verfahren
+
+###### Art. 5a \* Prüfung der Stellenbesetzung
+
+<sup>1</sup> Vor der Wiederbesetzung einer Stelle überprüft die für die Anstellung zuständige Stelle die Notwendigkeit der Wiederbesetzung, teilt das Überprüfungsergebnis dem Personalamt mit und ersucht dieses um Einleitung der Stellenausschreibung bzw. des Wiederbesetzungsverfahrens. Ist das Personalamt die anstellende Behörde, leitet es sein Überprüfungsergebnis, ausser bei der Anstellung der Lernenden, der Departementsvorsteherin oder dem Departementsvorsteher bzw. der Landschreiberin oder dem Landschreiber weiter.
+
+<sup>2</sup> Besteht über die Notwendigkeit einer Wiederbesetzung zwischen dem Amt als anstellender Behörde und dem Personalamt keine Einigkeit, entscheidet die Departementsvorsteherin oder der Departementsvorsteher des anstellenden Amts bzw. die Landschreiberin oder der Landschreiber; in den andern Fällen entscheidet der Regierungsrat.
 
 ###### Art. 6 Stellenausschreibung
 
@@ -107,7 +113,8 @@ Ursprüngliche Fundstelle: OGS 1999, 86
 
 geändert durch
 
-- Nachtrag vom 4. Dezember 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 74)
+- Nachtrag vom 4. Dezember 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 74),
+- Nachtrag vom 17. März 2015, in Kraft seit 1. Mai 2015 (OGS 2015, 16)
 
 OGS 1999, 86
 
@@ -123,6 +130,8 @@ OGS 1999, 86
 | 04.12.2012 | 01.01.2013 | Art. 7 Abs. 3 | geändert | OGS 2012, 74 |
 | 04.12.2012 | 01.01.2013 | Art. 7 Abs. 4 | geändert | OGS 2012, 74 |
 | 04.12.2012 | 01.01.2013 | Art. 7 Abs. 5 | eingefügt | OGS 2012, 74 |
+| 17.03.2015 | 01.05.2015 | Art. 4 Abs. 1 | geändert | OGS 2015, 16 |
+| 17.03.2015 | 01.05.2015 | Art. 5a | eingefügt | OGS 2015, 16 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -132,6 +141,8 @@ OGS 1999, 86
 | Art. 1 Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 74 |
 | Art. 2 | 04.12.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 74 |
 | Art. 3 | 04.12.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 74 |
+| Art. 4 Abs. 1 | 17.03.2015 | 01.05.2015 | geändert | OGS 2015, 16 |
+| Art. 5a | 17.03.2015 | 01.05.2015 | eingefügt | OGS 2015, 16 |
 | Art. 7 Abs. 2 | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 74 |
 | Art. 7 Abs. 3 | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 74 |
 | Art. 7 Abs. 4 | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 74 |
