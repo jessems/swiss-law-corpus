@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GE"
 number: "J 1 50.60"
-title: "Arrêté étendant selon l’article 1a LECCT le champ d’application de la convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture conclue à Genève le 1er janvier 2008"
+title: "Arrêté étendant selon l’article 1a LECCT le champ d’application de la convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture conclue à Genève le 21 février 2007"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/179165/fr"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/179166/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31774"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Arrêté étendant selon l’article 1a LECCT le champ
 d’application de la convention collective de
 travail du secteur des parcs et jardins, des
 pépinières et de l’arboriculture conclue à Genève
-le 1er janvier 2008
+le 21 février 2007
 (ArCCT-PJ)
 
 J 1 50.60
@@ -28,7 +28,7 @@ vu la loi sur l’inspection et les relations du travail, du 12 mars 2004;
 vu le constat en date du 13 février 2014 par la commission tripartite cantonale, soit le Conseil de surveillance du marché de l’emploi (CSME), d'une sous-enchère salariale abusive et
 répétée dans le secteur des parcs et jardins, des pépinières et de l’arboriculture;
 vu la demande du CSME du 13 février 2014, complétée le 9 octobre 2014, d'étendre le champ d'application, conformément à l'article 1a LECCT, des clauses de la convention
-collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture, conclue à Genève le 1er janvier 2008;
+collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture conclue à Genève le 21 février 2007;
 vu l'accord des partenaires sociaux du 26 septembre 2014 qui formule par ailleurs la même demande;
 vu les publications des requêtes dans les Feuilles d’avis officielles du canton de Genève N° 52 du 4 juillet 2014 et N° 83 du 24 octobre 2014, publications signalées respectivement
 dans les Feuilles officielles suisses du commerce N° 128 du 7 juillet 2014 et N° 207 du 27 octobre 2014;
@@ -37,7 +37,7 @@ considérant que les conditions de la loi fédérale précitée sont remplies;
 sur proposition du département de la sécurité et de l’économie,
 arrête :
 Art. 1
-Le champ d’application de la convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture conclue à Genève le 1 er janvier 2008, reproduite en
+Le champ d’application de la convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture conclue à Genève le 21 février 2007, reproduite en
 annexe, est étendu, à l’exception des passages imprimés en caractères italiques.
 Art. 2
 Le présent arrêté s’applique à tout le territoire du canton de Genève.
@@ -65,16 +65,64 @@ précédent. A défaut, l’entrée en vigueur est reportée au 1er du mois d’
 2 Le présent arrêté est publié dans la Feuille d’avis officielle et inséré dans le Recueil officiel systématique de la législation genevoise.
 Approuvé par le Département fédéral de l’économie, de la formation et de la recherche le 24 novembre 2014.
 
+Arrêté étendant selon l’article 1a LECCT le champ d’application de diverses modifications à la convention
+collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture conclue à Genève
+le 21 février 2007
+du 18 mars 2015 (1)
+(Entrée en vigueur : 1 er mai 2015)
+
+LE CONSEIL D’ÉTAT,
+vu la loi fédérale permettant d’étendre le champ d’application de la convention collective de travail, du 28 septembre 1956, notamment son article 7, alinéa 2;
+vu la loi sur l’inspection et les relations du travail, du 12 mars 2004;
+vu son arrêté du 12 novembre 2014 étendant selon l’article 1a LECCT le champ d’application de la convention collective de travail du secteur des parcs et jardins, des pépinières et de
+l’arboriculture, conclue le 21 février 2007, jusqu’au 31 décembre 2015;
+vu la demande du 6 février 2015 du Conseil de surveillance du marché de l’emploi (CSME), commission tripartite cantonale, de prononcer l’extension facilitée du champ d’application
+des modifications salariales à la convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture, jusqu’au 31 décembre 2015;
+vu l'accord des partenaires sociaux du 18 décembre 2014 qui formule par ailleurs la même demande;
+vu la publication de la requête dans la Feuille d’avis officielle du canton de Genève N° 014 du 17 février 2015, publication signalée dans la Feuille officielle suisse du commerce N° 37
+du 24 février 2015;
+considérant qu’aucune opposition n’a été formée contre cette demande dans le délai de 15 jours à dater de la publication susmentionnée;
+considérant que les conditions de la loi fédérale précitée sont remplies;
+sur la proposition du département de la sécurité et de l’économie,
+arrête :
+Art. 1
+Le champ d'application des clauses reproduites en annexe, qui modifient la convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture est
+étendu, à l'exception des passages imprimés en caractères italiques.
+Art. 2
+Le présent arrêté s’applique à tout le territoire du canton de Genève.
+Art. 3
+Les clauses étendues s’appliquent aux rapports de travail entre,
+d’une part :
+toutes les entreprises exécutant, à titre principal, les travaux de parcs et jardins (création et entretien), des pépinières, de l’arboriculture, terrains de sport et de jeux, pose de piscines
+préfabriquées, l’arrosage intégré et, dans les garden center, les travaux de parcs et jardins réalisés à l’extérieur de l’établissement,
+ayant leur siège, une succursale ou un établissement dans le canton de Genève;
+
+et, d’autre part :
+l’ensemble du personnel d’exploitation actif dans les domaines susmentionnés et occupé par l’une des entreprises mentionnées ci-dessus, ainsi que les apprentis, sauf, pour ces
+derniers, l’article 4, alinéa 1, lettre c.
+Art. 4
+Les dispositions étendues de la CCT relatives aux conditions minimales de travail et de salaire, au sens de l’article 2 de la loi fédérale sur les travailleurs détachés, du 8 octobre 1999
+(Ldét – RS 823.20), et des articles 1, 2 et 8d de son ordonnance, du 21 mai 2003 (Odét – 823.201), sont également applicables aux employeurs ayant leur siège en Suisse, mais à
+l’extérieur du canton de Genève, ainsi qu’à leurs employés, pour autant qu’ils exécutent un travail dans le canton de Genève. La commission paritaire de la CCT du secteur des parcs et
+jardins, des pépinières et de l’arboriculture est compétente pour effectuer le contrôle de ces dispositions étendues.
+Art. 5
+Chaque année, les comptes annuels détaillés, ainsi que le budget pour le prochain exercice, seront présentés à l’office cantonal de l’inspection et des relations du travail. Ces comptes
+doivent être complétés par le rapport d’une institution de révision reconnue. L’office susmentionné peut en outre requérir la consultation d’autres pièces et demander des
+renseignements complémentaires.
+Art. 6
+1 Le présent arrêté entre en vigueur le 1 er du mois suivant son approbation par la Confédération, pour autant que cette approbation intervienne au plus tard le 15 du mois précédent. A
+défaut, l’entrée en vigueur est reportée au 1 er du mois d’après. Il porte effet jusqu’au 31 décembre 2015.
+2 Il est publié dans la Feuille d’avis officielle et inséré dans le Recueil officiel systématique de la législation genevoise.
+Approuvé par le Département fédéral de l’économie, de la formation et de la recherche le 13 avril 2015.
+
 RSG
 
 Intitulé
 
 J 1 50.60
 
-Arrêté étendant selon l’article 1a LECCT le champ d’application de la convention collective de travail du secteur
-des parcs et jardins, des pépinières et de l’arboriculture conclue à Genève le 1er janvier 2008
-
-Modification : néant
+Arrêté étendant selon l’article 1a LECCT le champ d’application de la convention collective de travail du
+secteur des parcs et jardins, des pépinières et de l’arboriculture conclue à Genève le 21 février 2007
 
 Date
 d'adoption
@@ -83,3 +131,9 @@ Entrée en
 vigueur
 
 12.11.2014 01.01.2015
+
+Modification :
+1. arrêté étendant selon l’article 1a LECCT le champ d’application de diverses modifications à la convention collective de travail du secteur des parcs et jardins, des
+pépinières et de l’arboriculture conclue à Genève le 21 février 2007
+
+18.03.2015 01.05.2015
