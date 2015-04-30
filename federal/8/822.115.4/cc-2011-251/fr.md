@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Ordonnance du DEFR du 21 avril 2011 concernant les dérogations à l'interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale"
 lang: "fr"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20131201-fr-pdf-a.pdf"
+version: "2015-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20150501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20150501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ la formation professionnelle initiale
 
 822.115.4
 
-du 21 avril 2011 (Etat le 1er décembre 2013)
+du 21 avril 2011 (Etat le 1er mai 2015)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu l’art. 14 de l’ordonnance du 28 septembre 2007 sur la protection
 des jeunes travailleurs2,
 arrête:
+
 Art. 1
 
 Exemption de l’obligation de requérir une autorisation
@@ -77,7 +78,7 @@ d’examen hôtellerie-gastronomie-tourisme;
 RO 2011 1661
 1
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
 été tenu compte de cette mod. dans tout le texte.
 2
 RS 822.115
@@ -153,11 +154,6 @@ dès 17 ans révolus: au maximum cinq nuits par semaine à partir de 3 heures
 3 Les personnes en formation sont autorisées à travailler le dimanche dans les limites
 
 ci-dessous:
-
-4
-
-2
-
 a.
 
 dès 16 ans révolus: au maximum un dimanche par mois;
@@ -166,19 +162,23 @@ b.
 
 dès 17 ans révolus: au maximum deux dimanches par mois.
 
-Introduite par le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le 1er mai 2013
-(RO 2013 1057).
-
-Dérogations à l’interdiction du travail de nuit et du dimanche pendant
-la formation professionnelle initiale. O du DEFR
-
 Art. 4
-
-822.115.4
 
 Commerce de détail dans la boulangerie, la pâtisserie et la confiserie
 
 1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
+
+4
+
+2
+
+Introduite par le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le
+1er mai 2013 (RO 2013 1057).
+
+Dérogations à l’interdiction du travail de nuit et du dimanche pendant
+la formation professionnelle initiale. O du DEFR
+
+822.115.4
 
 a.
 
@@ -256,6 +256,7 @@ a.
 les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
 travailler au maximum cinq nuits par semaine et au maximum 90 nuits par
 an, dont 25 nuits jusqu’à 1 heure et 25 nuits à partir de 3 heures;
+
 Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis
 le 1er mai 2013 (RO 2013 1057).
 Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis
@@ -419,12 +420,6 @@ travailler au maximum deux nuits par semaine et au maximum dix nuits par an.
 
 travailler au maximum un dimanche ou jour férié assimilé à un dimanche par mois,
 mais au maximum deux jours fériés autres que des dimanches par an.
-Art. 11
-
-Construction de voies ferrées
-
-Les dispositions suivantes s’appliquent aux personnes en formation dans la formation professionnelle initiale de constructrice de voies ferrées CFC/constructeur de
-voies ferrées CFC (champ professionnel construction de voies de communication):
 
 8
 9
@@ -437,9 +432,27 @@ Introduit par le ch. I de l’O du DEFR du 3 fév. 2012, en vigueur depuis le 1e
 5
 
 822.115.4
+Art. 1110
 
 Protection des travailleurs
 
+Construction de voies ferrées
+
+1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
+
+a.
+
+constructrice de voies ferrées CFC/constructeur de voies ferrées CFC
+(champ professionnel construction de voies de communication);
+
+b.
+
+assistante-constructrice de voies ferrées AFP/assistant-constructeur de voies
+ferrées AFP (champ professionnel construction de voies de communication).
+
+2 Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en
+
+formation:
 a.
 
 les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
@@ -454,10 +467,10 @@ l’espace de deux mois et au maximum 60 nuits par an;
 
 c.
 
-une semaine de travail de nuit doit être suivie d’au moins une semaine de
-travail de jour.
+une semaine comportant du travail de nuit doit être suivie d’au moins une
+semaine sans travail de nuit.
 
-Art. 11a10
+Art. 11a11
 
 Electricité de réseau
 
@@ -488,9 +501,24 @@ tion professionnelle initiale d’électricienne de réseau CFC/électricien de 
 dans le domaine spécifique des lignes de contact:
 a.
 
+10
+11
+
+6
+
 les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
 travailler au maximum quatre nuits par semaine, au maximum quinze nuits
 en l’espace de deux mois et au maximum 40 nuits par an;
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 20 mars 2015, en vigueur depuis le
+1er mai 2015 (RO 2015 1087).
+Introduit par le ch. I de l’O du DEFR du 29 oct. 2013, en vigueur depuis le 1er déc. 2013
+(RO 2013 3859).
+
+Dérogations à l’interdiction du travail de nuit et du dimanche pendant
+la formation professionnelle initiale. O du DEFR
+
+822.115.4
 
 b.
 
@@ -503,6 +531,49 @@ c.
 une semaine comportant du travail de nuit doit être suivie d’au moins une
 semaine sans travail de nuit.
 
+Art. 11b12
+
+Transports publics
+
+1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
+
+a.
+
+agente de transports publics CFC/agent de transports publics CFC;
+
+b.
+
+employée de commerce CFC/employé de commerce CFC (formation initiale
+de base et formation initiale élargie) dans la branche de formation et d’examen des transports publics, dans les domaines du conseil et de la vente.
+
+2 Les personnes en formation visées à l’al. 1, let. a, peuvent travailler la nuit comme
+
+suit, dès l’âge de 16 ans révolus:
+a.
+
+au maximum deux nuits par mois à partir de 4 h 30 et au maximum huit
+nuits par an à partir de 4 h 30; et
+
+b.
+
+au maximum quatre nuits par mois et au maximum 32 nuits par an, dont au
+maximum trois nuits par mois jusqu’à 24 heures et au maximum une nuit par
+mois jusqu’à 2 heures.
+
+3 Les
+
+personnes en formation visées à l’al. 1 peuvent travailler comme suit le
+dimanche et les jours fériés assimilés à un dimanche:
+a.
+
+dès 16 ans révolus: au maximum quatre dimanches ou jours fériés par an;
+
+b.
+
+dès 17 ans révolus: au maximum deux dimanches ou jours fériés par mois et
+au maximum douze dimanches ou jours fériés par an, dont au maximum
+deux jours fériés par an autres que des dimanches.
+
 Art. 12
 
 Technique de la scène
@@ -510,22 +581,14 @@ Technique de la scène
 1 Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en
 
 formation dans la formation professionnelle initiale de techniscéniste CFC:
+
+12
+
 a.
-
-10
-
-6
 
 les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
 travailler au maximum cinq nuits par semaine et au maximum dix nuits par
 an;
-Introduit par le ch. I de l’O du DEFR du 29 oct. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 3859).
-
-Dérogations à l’interdiction du travail de nuit et du dimanche pendant
-la formation professionnelle initiale. O du DEFR
-
-822.115.4
 
 b.
 
@@ -537,6 +600,14 @@ c.
 
 une semaine comportant du travail de nuit doit être suivie d’au moins une
 semaine sans travail de nuit.
+Introduit par le ch. I de l’O du DEFR du 20 mars 2015, en vigueur depuis le
+1er mai 2015 (RO 2015 1087).
+
+7
+
+822.115.4
+
+Protection des travailleurs
 
 2 Les dispositions suivantes s’appliquent à l’occupation de personnes en formation le
 
@@ -557,7 +628,7 @@ Art. 13
 Abrogation du droit en vigueur
 
 L’ordonnance du DEFR du 29 mai 2008 concernant les dérogations à l’interdiction
-du travail de nuit et du dimanche pendant la formation professionnelle initiale11 est
+du travail de nuit et du dimanche pendant la formation professionnelle initiale13 est
 abrogée.
 Art. 14
 
@@ -565,14 +636,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 mai 2011.
 
-11
-
-[RO 2008 2473, 2009 1613, 2010 533 1507]
-
-7
-
-822.115.4
+13
 
 8
 
-Protection des travailleurs
+[RO 2008 2473, 2009 1613, 2010 533 1507]
