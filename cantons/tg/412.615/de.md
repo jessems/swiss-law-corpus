@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.615"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/89693/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/89701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Interkantonale Vereinbarung über die Anerkennung von
 Ausbildungsabschlüssen
-vom 18. Februar 1993 (Stand 1. September 2014)
+vom 18. Februar 1993 (Stand 1. Mai 2015)
 
 Art. 1
 Zweck
@@ -27,7 +27,8 @@ ausländischer Ausbildungsabschlüsse. *
 Artikel 16 Absatz 2 des Fachhochschulgesetzes des Bundes1). *
 Art. 2
 Geltungsbereich
-1 Die Vereinbarung gilt für alle Ausbildungen und Berufe, deren Regelung in die Zuständigkeit der Kantone fällt.
+1 Die Vereinbarung gilt für alle Ausbildungen und Berufe, deren Regelung in die
+Zuständigkeit der Kantone fällt.
 Art. 3 * Zusammenarbeit mit dem Bund
 1 In den Bereichen, in denen sowohl der Bund wie die Kantone zuständig sind, sind
 gemeinsame Lösungen anzustreben.
@@ -143,11 +144,9 @@ der Sonderpädagogik, ABl. 2008, Seite 1658 ff.; Anerkennung und Nachprüfung vo
 Interkant. Vereinbarung Anerkennung von Ausbildungsabschlüssen
 
 Art. 10 * Rechtsschutz
-1 Über
-die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den
-Kantonen entscheidet auf Klage hin das Bundesgericht gemäss Artikel 120 des Bundesgerichtsgesetzes1).
+1 Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf Klage hin das Bundesgericht gemäss Artikel 120 des Bundesgerichtsgesetzes1).
 2 Gegen Entscheide der Anerkennungsbehörden kann von betroffenen Privaten binnen 30 Tagen seit Eröffnung bei einer vom Vorstand der jeweiligen Konferenz eingesetzten Rekurskommission schriftlich und begründet Beschwerde erhoben werden.
-Die Vorschriften des Verwaltungsgerichtsgesetzes2) finden sinngemäss Anwendung.
+Die Vorschriften des Verwaltungsgerichtsgesetzes 2) finden sinngemäss Anwendung.
 Entscheide der Rekurskommissionen können gemäss Artikel 82 des Bundesgerichtsgesetzes beim Bundesgericht mit Beschwerde angefochten werden.
 3 Der Vorstand der jeweiligen Konferenz regelt die Zusammensetzung und die Organisation der Rekurskommission in einem Reglement 3).
 Art. 11
@@ -164,7 +163,6 @@ getragen.
 2 Für Entscheide und Beschwerdeentscheide betreffend die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms oder die Anerkennung
 ausländischer Berufsdiplome können Entscheidgebühren in der Höhe von mindestens Fr. 100.– bis höchstens Fr. 2 000.– erhoben werden. Die Entscheidgebühr bemisst sich nach dem Zeit- und Arbeitsaufwand für die Bearbeitung des Anerkennungsgesuchs.
 3 Der Vorstand der jeweiligen Konferenz legt die einzelnen Entscheidgebühren in einem Gebührenreglement4) fest.
-
 1)
 2)
 3)
@@ -172,9 +170,10 @@ ausländischer Berufsdiplome können Entscheidgebühren in der Höhe von mindest
 SR 173.110
 SR 173.32
 Reglement über die Rekurskommission der EDK und der GDK vom 6. September 2007,
-ABl. 2009, Seite 3082.
+ABl. 2009, Seite 3082 und ABl. 2015, Seite 1683 f.
 4)
-Gebührenverordnung der GDK vom 6. Juli 2006, ABl. 2009, Seite 2009 ff.; Gebührenreglement der EDK vom 7. September 2006, ABl. 2009, Seite 3083 ff.
+Gebührenverordnung der GDK vom 6. Juli 2006, ABl. 2009, Seite 2009 ff.; Gebührenreglement der EDK vom 7. September 2006, ABl. 2009, Seite 3083 ff. und ABl. 2014, Seite
+2484 f.
 
 4
 
@@ -198,7 +197,8 @@ oder nach Vollendung des 70. Altersjahrs wird der Eintrag gelöscht.
 5 Betroffene Lehrpersonen können sich gegen den Listeneintrag innert 30 Tagen seit
 Zustellung des Eintragungsbescheides bei der Rekurskommission gemäss Artikel 10
 Absatz 2 schriftlich und begründet beschweren.
-6 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern sinngemäss Anwendung.
+6 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern
+sinngemäss Anwendung.
 Art. 12ter *Register über Gesundheitsfachpersonen
 1 Die GDK führt ein Register über die Inhaberinnen und Inhaber von in- und ausländischen Ausbildungsabschlüssen in den im Anhang zu dieser Vereinbarung aufgeführten Gesundheitsberufen. Sie kann diese Aufgabe an Dritte delegieren.
 2 Das Zentralsekretariat der GDK passt den Anhang jeweils dem neuesten Stand an.
@@ -226,7 +226,8 @@ oder wenn eine Behörde deren Ableben meldet aus dem Register entfernt. Verwarnu
 von Einschränkungen der Berufsausübung fünf Jahre nach deren Aufhebung im Register mit dem Vermerk „gelöscht“ versehen. Beim Eintrag eines befristeten Berufsausübungsverbotes wird zehn Jahre nach dessen Aufhebung der Vermerk „gelöscht“
 angebracht.
 9 Das Einsichtsrecht der betroffenen Gesundheitsfachpersonen ist jederzeit gewährleistet.
-10 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern sinngemäss Anwendung.
+10 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern
+sinngemäss Anwendung.
 5
 
 Art. 13 Beitritt/Kündigung
@@ -262,6 +263,7 @@ Art. 12
 Art. 12bis
 Art. 12ter
 Anhang 1
+Anhang 1
 
 Beschluss
 18.02.1993
@@ -277,6 +279,7 @@ Beschluss
 16.06.2005
 16.06.2005
 26.04.2014
+09.04.2015
 
 Inkrafttreten
 01.01.1995
@@ -292,6 +295,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.09.2014
+01.05.2015
 
 Änderung
 Erstfassung
@@ -307,6 +311,7 @@ geändert
 geändert
 geändert
 eingefügt
+Inhalt geändert
 
 Amtsblatt
 11/2006
@@ -321,6 +326,7 @@ Amtsblatt
 11/2006
 11/2006
 43/2014
+19/2015
 
 7
 
@@ -338,7 +344,7 @@ Bachelor of Science FH in Optometrie
 Augenoptikerin und Augenoptiker HFP
 Aktivierungsfachfrau und Aktivierungsfachmann HF
 Biomedizinische Analytikerin und biomedizinischer Analytiker HF
-Dentalhygienikerin und Deantalhygieniker HF
+Dentalhygienikerin und Dentalhygieniker HF
 Drogistin und Drogist HF
 Fachfrau und Fachmann für medizinisch-technische Radiologie HF/Bachelor of
 Science HES-SO en technique en radiologie médicale3)
@@ -347,13 +353,13 @@ Orthoptistin und Orthoptist HF
 Pflegefachfrau und Pflegefachmann HF
 Podologin und Podologe HF
 Rettungssanitäterin und Rettungssanitäter HF
-Augenoptikerin und Augenoptiker EFZ
+Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
 Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
 
 1)
 
 Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen
-und -direktoren vom 26. Juni 2014; Inkrafttreten per 1. September 2014.
+und -direktoren vom 9. April 2015; Inkrafttreten per 1. Mai 2015.
 2) Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
 3) Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt. ausschliesslich an
 der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
