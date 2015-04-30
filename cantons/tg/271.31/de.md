@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "271.31"
 title: "Verordnung des Obergerichts über die Information in Zivil- und Strafgerichtsverfahren und die Akteneinsicht durch Dritte"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/271.31/versions/1555/show_as_json"
+version: "2015-05-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/271.31/versions/1556/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17750"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Obergerichts über die Information in Zivil- und Strafgerichtsver
 
 (Informationsverordnung)
 
-vom 24.10.2006 (Stand 01.01.2013)
+vom 24.10.2006 (Stand 01.05.2015)
 
 # 1. Allgemeines
 
@@ -111,7 +111,7 @@ vom 24.10.2006 (Stand 01.01.2013)
 
 <sup>2</sup> Wird der Entscheid mündlich eröffnet, stellt das Gericht den Medienleuten, die an der Verhandlung anwesend waren, auf Verlangen den begründeten Entscheid oder das Dispositiv zu.
 
-<sup>3</sup> Solche Zustellungen von Entscheiden an die Medien dürfen frühestens neun Tage nach dem Versand des Entscheids an die Parteien erfolgen.
+<sup>3</sup> Solche Zustellungen von Entscheiden an die Medien dürfen frühestens neun Tage nach dem Versand des Entscheids an die Parteien erfolgen. In Verfahren, in welchen ein grosses Interesse der Öffentlichkeit besteht, kann die Zustellung an die Medien vor Ablauf dieser Frist erfolgen, sofern dies den Parteien frühzeitig mitgeteilt wird. \*
 
 <sup>4</sup> Zugelassene Medienleute, die an der Verhandlung nicht anwesend waren und dieselben Unterlagen verlangen, erhalten sie nur mit einer weiteren zeitlichen Verzögerung.
 
@@ -184,15 +184,25 @@ vom 24.10.2006 (Stand 01.01.2013)
 
 <sup>3</sup> Werden Verhandlungen in Strafsachen nicht öffentlich durchgeführt, sorgen die Gerichtsvorsitzenden nach Möglichkeit durch Mitteilungen an die Medien über die ausgefällten Entscheide für eine angemessene Information der Öffentlichkeit. Auf solche Medienmitteilungen kann aus triftigen Gründen verzichtet werden, insbesondere zum Schutz der Identität und der Persönlichkeitsrechte der Betroffenen sowie der berechtigten Interessen Dritter.
 
-<sup>4</sup> Für Medienmitteilungen gilt § 12 Absatz 3 sinngemäss. Im Übrigen können Sperrfristen festgesetzt werden.
+<sup>4</sup> Mitteilungen an die Medien haben das Recht auf faires Verfahren, die Unschuldsvermutung, die Objektivität und den Schutz der Persönlichkeit zu wahren. \*
 
-<sup>5</sup> Die Gerichtsvorsitzenden können für die Abfassung von Medienmitteilungen die Beratung des Informationsdienstes der Staatskanzlei in Anspruch nehmen.
+<sup>5</sup> Für Medienmitteilungen finden die §§ 12 Absatz 3 und 13 Absatz 2 sinngemäss Anwendung. \*
 
-<sup>6</sup> Medienmitteilungen werden in der Regel durch den Informationsdienst der Staatskanzlei elektronisch versandt.
+<sup>6</sup> Medienmitteilungen werden in der Regel elektronisch versandt. \*
 
 ###### § 22 Auskunfterteilung
 
 <sup>1</sup> Für den Kontakt mit den Medien und die Erteilung von Auskünften über Verfahren sind die Gerichtsvorsitzenden zuständig. Sie können diese Befugnis im Einzelfall an ein anderes Mitglied des Gerichts oder an eine Gerichtsschreiberin oder einen Gerichtsschreiber delegieren.
+
+###### § 22a \* Medienstelle des Obergerichts
+
+<sup>1</sup> Die Medienstelle untersteht dem Obergerichtspräsidium und besteht aus einer oder einem Medienverantwortlichen und einer Stellvertretung.
+
+<sup>2</sup> Die Medienstelle des Obergerichts kann in Absprache mit den zuständigen Gerichtsvorsitzenden Medienmitteilungen verfassen und verbreiten sowie die Gerichte bei der Medienarbeit unterstützen. Sie arbeitet soweit nötig mit dem Informationsdienst der Staatskanzlei zusammen.
+
+<sup>3</sup> Die Medienstelle unterstützt und ergänzt die Gerichtsberichterstattung der Medien; sie kann im Auftrag des Obergerichtspräsidiums weitere Aufgaben im Bereich der Öffentlichkeitsarbeit wahrnehmen.
+
+<sup>4</sup> Die Medienstelle hat im Rahmen ihrer Tätigkeit Akteneinsicht. Sie führt ein Journal zur Dokumentation der Öffentlichkeitsarbeit.
 
 # 4. Information von Gerichten und Behörden
 
@@ -319,11 +329,16 @@ ABl. 48/2006
 | § 8 Abs. 5 | 27.05.2010 | 01.01.2011 | geändert | 24/2010 |
 | § 10 Abs. 2 | 23.11.2011 | 01.01.2012 | aufgehoben | 50/2011 |
 | § 12 | 23.11.2011 | 01.01.2012 | geändert | 50/2011 |
+| § 12 Abs. 3 | 24.04.2015 | 01.05.2015 | geändert | 19/2015 |
 | § 13 | 27.05.2010 | 01.01.2011 | geändert | 24/2010 |
 | § 14 | 27.05.2010 | 01.01.2011 | geändert | 24/2010 |
 | § 18 Abs. 3 | 23.11.2011 | 01.01.2012 | geändert | 50/2011 |
 | § 21 | 23.11.2011 | 01.01.2012 | geändert | 50/2011 |
 | § 21 Abs. 2 | 27.05.2010 | 01.01.2011 | geändert | 24/2010 |
+| § 21 Abs. 4 | 24.04.2015 | 01.05.2015 | geändert | 19/2015 |
+| § 21 Abs. 5 | 24.04.2015 | 01.05.2015 | geändert | 19/2015 |
+| § 21 Abs. 6 | 24.04.2015 | 01.05.2015 | geändert | 19/2015 |
+| § 22a | 24.04.2015 | 01.05.2015 | eingefügt | 19/2015 |
 | § 23 Abs. 1 | 23.11.2011 | 01.01.2012 | geändert | 50/2011 |
 | § 23 Abs. 2 | 27.05.2010 | 01.01.2011 | geändert | 24/2010 |
 | § 23 Abs. 2, 2. | 22.10.2012 | 01.01.2013 | aufgehoben | 45/2012 |
