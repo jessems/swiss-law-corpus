@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.211"
 title: "Verordnung über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/4820/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/4823/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1326"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Berufs- und Weiterbildung (VBW)
-Vom 7. November 2007 (Stand 1. März 2015)
+Vom 7. November 2007 (Stand 1. Mai 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 3, 5 Abs. 3, 9 Abs. 3, 10 Abs. 1, 11 Abs. 3, 16 Abs. 2 und
@@ -92,9 +92,8 @@ Der Leistungsvertrag beinhaltet messbare Leistungsziele, die in der Regel aus de
 Entwicklungszielen im Rahmenvertrag abgeleitet werden.
 § 5
 Controlling
-Die Vertragsparteien überprüfen mindestens einmal jährlich gemeinsam den Erfüllungsgrad des Leistungsvertrags und stellen die Auswirkungen auf den Leistungsvertrag des Folgejahrs fest.
 1
-
+Die Vertragsparteien überprüfen mindestens einmal jährlich gemeinsam den Erfüllungsgrad des Leistungsvertrags und stellen die Auswirkungen auf den Leistungsvertrag des Folgejahrs fest.
 § 6
 Amortisationsverlauf
 1
@@ -119,6 +118,7 @@ Die Abteilung Berufsbildung und Mittelschule kann die Bewilligungen befristen
 oder mit Bedingungen oder Auflagen verbinden.
 § 9
 Aufsicht
+1
 Die Aufsicht wird namentlich wahrgenommen durch
 a)
 Betriebsbesuche,
@@ -130,8 +130,6 @@ d)
 Auswertung der Ergebnisse der Qualifikationsverfahren.
 2
 Die Anbietenden der Bildung in beruflicher Praxis haben dem Berufsbildungsinspektorat und den von diesem beigezogenen Fachpersonen die erforderlichen Auskünfte zu erteilen und den Besuch der Lernorte zuzulassen.
-1
-
 § 10
 Anordnung von qualitätssichernden Massnahmen
 1
@@ -175,10 +173,11 @@ Die Kosten für Organisation und Durchführung der obligatorisch erklärten Vera
 
 § 14
 Mitsprache der Lernenden
-1
 Das Organisationsstatut regelt die Mitsprache der Lernenden.
 2
 Zur Wahrnehmung der Mitsprache können sich die Lernenden organisieren.
+1
+
 § 15
 Schulabsenzen
 Als Entschuldigungsgründe für Schulversäumnisse gelten insbesondere:
@@ -500,8 +499,7 @@ Die mit der Durchführung des Qualifikationsverfahrens Beauftragten melden alle
 erfassten Noten der Abteilung Berufsbildung und Mittelschule, die über Bestehen
 oder Nichtbestehen entscheidet.
 2
-Zeichnet sich aufgrund der erfassten Noten ein negativer Qualifikationsentscheid
-ab, lädt die Abteilung Berufsbildung und Mittelschule vor dessen formellen Eröffnung die Kandidatin beziehungsweise den Kandidaten zur Anhörung ein. Gleichzeitig ist Einsicht in die Prüfungsakten zu gewähren.
+…*
 
 3.2. Nachholbildung
 § 43
@@ -528,12 +526,14 @@ erworbener Bildung Dritten übertragen.
 Abgabe der Ausweise der beruflichen Grundbildung
 Die Abteilung Berufsbildung und Mittelschule stellt die Ausweise in der Regel den
 Anbietenden der Bildung in beruflicher Praxis zu.
+
 1
 
 § 45
 Diplome an höheren Fachschulen
-1
 Das Diplom wird von der Schule ausgestellt und von der Schulleiterin beziehungsweise dem Schulleiter sowie bei kantonalen Schulen von der Vorsteherin beziehungsweise dem Vorsteher des Departements Bildung, Kultur und Sport unterzeichnet.
+
+1
 
 11
 
@@ -942,8 +942,9 @@ ein Gesuch um Zusicherung des Kantonsbeitrags zu stellen.
 Das Gesuch hat den Bedürfnisnachweis und den Entwurf des Mietvertrags zu enthalten.
 § 77
 Anrechenbare Mietzinse
-1
 Anrechenbar sind 90 % der marktüblichen Nettomietzinse.
+
+1
 
 4.3.3. Zweckentfremdung
 § 78
@@ -1066,6 +1067,7 @@ Beschluss
 14.05.2014
 14.01.2015
 14.01.2015
+11.03.2015
 
 22
 
@@ -1114,6 +1116,7 @@ Inkrafttreten
 01.08.2014
 01.03.2015
 01.03.2015
+01.05.2015
 
 Element
 § 23
@@ -1160,6 +1163,7 @@ Titel 4.2.6.
 § 69 Abs. 1, lit. c)
 § 46 Abs. 1, lit. c)
 § 47
+§ 42 Abs. 2
 
 Änderung
 totalrevidiert
@@ -1201,6 +1205,7 @@ aufgehoben
 geändert
 aufgehoben
 geändert
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1252,6 +1257,7 @@ AGS 2014/3-18
 AGS 2014/3-18
 AGS 2015/1-6
 AGS 2015/1-6
+AGS 2015/2-5
 
 422.211
 
@@ -1267,6 +1273,7 @@ Element
 § 34 Abs. 3
 § 36 Abs. 1
 § 36 Abs. 3
+§ 42 Abs. 2
 § 43 Abs. 2
 § 46
 § 46 Abs. 1, lit. a)
@@ -1313,6 +1320,7 @@ Beschluss
 19.05.2010
 14.05.2014
 14.05.2014
+11.03.2015
 19.05.2010
 19.05.2010
 14.05.2014
@@ -1359,6 +1367,7 @@ Inkrafttreten
 01.08.2010
 01.08.2014
 01.08.2014
+01.05.2015
 01.08.2010
 01.08.2010
 01.08.2014
@@ -1406,6 +1415,7 @@ geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
 totalrevidiert
 geändert
 aufgehoben
@@ -1451,6 +1461,7 @@ AGS 2014/3-18
 AGS 2010 S. 89
 AGS 2014/3-18
 AGS 2014/3-18
+AGS 2015/2-5
 AGS 2010 S. 89
 AGS 2010 S. 89
 AGS 2014/3-18
