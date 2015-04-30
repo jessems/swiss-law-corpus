@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "411.251"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/77340/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/77342/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15516"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 411.251
 Interkantonale Vereinbarung über die
 Anerkennung von Ausbildungsabschlüssen
-vom 18. Februar 1993 (Stand 1. September 2014)
+vom 18. Februar 1993 (Stand 1. Mai 2015)
 
 Art. 1
 Zweck
@@ -335,6 +335,7 @@ Inkrafttreten der Änderungen vom:
 - 16. Juni 2006 am 1. Januar 2007;
 - 8. März 2012 am 1. Januar 2013 (Anhang);
 - 26. Juni 2014 am 1. September 2014 (Anhang).
+- 9. April 2015 am 1. Mai 2015 (Anhang).
 
 411.251
 Anhang1)
@@ -359,8 +360,6 @@ Orthoptistin und Orthoptist HF
 Pflegefachfrau und Pflegefachmann HF
 Podologin und Podologe HF
 Rettungssanitäterin und Rettungssanitäter HF
-Augenoptikerin und Augenoptiker EFZ
-Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
 
 ________________
 
@@ -373,7 +372,7 @@ ________________
 2
 3
 
-Anhang Fassung vom 26. Juni 2014.
+Anhang Fassung vom 9. April 2015.
 Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
 Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt. ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
 
