@@ -3,78 +3,44 @@ jurisdiction: "BE"
 number: "721.2"
 title: "Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe und Messweisen (IVHB)"
 lang: "de"
-version: "2008-03-12"
-source: "https://www.lexfind.ch/tolv/133008/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/242559/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23697"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe und Messweisen (IVHB)
 
-721.2
-
-Regierungsratsbeschluss
-betreffend den Beitritt zur Interkantonalen Vereinbarung über die
-Harmonisierung der Baubegriffe und Messweisen (IVHB)
-vom 12.03.2008 (Stand 12.03.2008)
+vom 12.03.2008 (Stand 01.05.2015)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 88 Absatz 4 der Kantonsverfassung 1),
+
+gestützt auf Artikel 88 Absatz 4 der Kantonsverfassung[^1],
+
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+
 beschliesst:
-Art. 1
-1
-Der Kanton Bern tritt der unter der BSG-Nummer 721.2-1 veröffentlichten Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB)
-vom 22. September 2005 bei.
 
-Bern, 12. März 2008
+###### Art. 1
 
-1)
+<sup>1</sup> Der Kanton Bern tritt der unter der BSG-Nummer 721.2-1 veröffentlichten Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) vom 22. September 2005 bei.
 
-Im Namen des Regierungsrates
-Der Präsident: Gasche
-Der Staatsschreiber: Nuspliger
+<sup>2</sup> Er stimmt der Änderung vom 1. April 2015 der IVHB zu. \*
 
-BSG 101.1
-* Änderungstabellen am Schluss des Erlasses
-11-54
-
-721.2
-
-2
+Bern, 12. März 2008 Im Namen des Regierungsrates Der Präsident: Gasche Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-12.03.2008
 
-Inkrafttreten
-12.03.2008
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-11-54
-
-3
-
-721.2
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 12.03.2008 | 12.03.2008 | Erlass | Erstfassung | 11-54 |
+| 24.05.2017 | 01.05.2015 | Art. 1 Abs. 2 | eingefügt | 17-021 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-12.03.2008
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.03.2008 | 12.03.2008 | Erstfassung | 11-54 |
+| Art. 1 Abs. 2 | 24.05.2017 | 01.05.2015 | eingefügt | 17-021 |
 
-Inkrafttreten
-12.03.2008
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-11-54
+[^1]: BSG 101.1
